@@ -95,7 +95,8 @@ def _kinematics(P, rad, L, v, vu):
     split=_hypot((s11-s22)/2,s12)
     return dict(support=R*N[0]/area, curvature=_abs(half)+split,
                 kmin=half-split,kmax=half+split, area_ratio=area/(L*r),
-                B=ff/(L*r), C=g/(r*r)-1, ell=ell, mix=mix, enn=enn)
+                B=ff/(L*r), C=g/(r*r)-1, ell=ell, mix=mix, enn=enn,
+                s11=s11,s12=s12,s22=s22)
 
 
 def geometry(t,u,P,radial,L,path,dP=None,dr=None,dL=None,dpath=None,

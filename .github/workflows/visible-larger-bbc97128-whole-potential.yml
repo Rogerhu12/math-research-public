@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        arm: [compatible]
+        arm: [fixed-slow]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -51,9 +51,9 @@ jobs:
           python - <<'PY'
           import hashlib,json,subprocess,time,zipfile
           from pathlib import Path
-          path=Path('input/actual.zip');sha='6190acf74918286c4c41fe4e77a7ce3a003f17c773539e014c1329bf07855d2d'
+          path=Path('input/actual.zip');sha='732781486048e43a529f703151294c6063996f147f63020cc1f7261a688e2956'
           for attempt in range(6):
-              with path.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15773499917/zip'],stdout=f)
+              with path.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15781319188/zip'],stdout=f)
               if q.returncode==0 and hashlib.sha256(path.read_bytes()).hexdigest()==sha:break
               time.sleep(min(5*2**attempt,45))
           else:raise RuntimeError('actual stored scalar input unavailable')
@@ -62,40 +62,22 @@ jobs:
               if len(names)!=1:raise RuntimeError('ambiguous initial state')
               data=z.read(names[0])
           digest=hashlib.sha256(data).hexdigest()
-          if digest!='7a69a37c1c3affffb0a27abdbd6a973f387f594368d1ecbe132b8ba3ca266a9e':raise RuntimeError('different completed design')
+          if digest!='8cb83da74203d21ef620c416b1d9cbd90b1348c093fa39a3415797be4f5ffa19':raise RuntimeError('different completed design')
           Path('input/initial.npz').write_bytes(data)
-          print(json.dumps(dict(run=47205394941,artifact=15773499917,zip_sha256=sha,source_sha256=digest)))
+          print(json.dumps(dict(run=47221910235,artifact=15781319188,zip_sha256=sha,source_sha256=digest)))
           PY
-      - name: Continue the screened whole potential with a physical smooth flat collar
+      - name: Continue the same metric with an independent slow potential and actual world geometry
         shell: bash
-        env:
-          ARM: ${{ matrix.arm }}
         run: |
           set -euo pipefail
           D=topics/visible-flex-larger-amplitude/computations
           script="$D/bbc97128_whole_potential.py"
           python "$script" audit input/initial.npz --nu 128 | tee output/input-audit.json
-          cp input/initial.npz output/start.npz
-          if [ "$ARM" = support ]; then
-            python - <<'PY' | tee output/waist-insertion.jsonl
-          import json,sys
-          sys.path.insert(0,'topics/visible-flex-larger-amplitude/computations')
-          from bbc97128_support_waist_seed import State,insert,check
-          old=State('input/initial.npz')
-          for fraction in (1.,.5,.25):
-              state,phase=insert(old,.60,fraction,-.6,22,.90)
-              audit=check(old,state,phase,.60,-.6,.90)
-              print(json.dumps(dict(fraction=fraction,**audit)),flush=True)
-              if audit['minimum_sample_r']>0 and audit['minimum_sample_W2']>0:
-                  state.save('output/start.npz')
-                  break
-          else:raise RuntimeError('no valid support-waist initial star chart')
-          PY
-          fi
-          python "$script" design output/start.npz output/solved.npz --J 30 --K 22 --steps 90 --peak .02 --world-metric --hard-amplitude --hard-quarter --flat-collar-width .04 --flat-collar-transition .12 --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
+          python "$script" fixed input/initial.npz output/solved.npz --J 30 --K 22 --slow-degree 6 --steps 90 --peak .02 --world-metric --world-geometry --hard-amplitude --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
           python "$script" audit output/solved.npz --nu 160 | tee output/scalar-audit.json
           python "$script" develop output/solved.npz output/developed.npz --nt 201 --nu 256 | tee output/world-audit.json
           python "$D/bbc97128_potential_transport.py" output/solved.npz --world output/developed.npz --nt 201 --nu 256 --jac-check | tee output/transport-audit.json
+          python "$D/bbc97128_world_shape.py" output/solved.npz output/developed.npz | tee output/actual-shape.json
       - name: Record actual outputs
         if: always()
         run: |
@@ -105,7 +87,7 @@ jobs:
           import numpy,scipy
           out=Path('output');out.mkdir(exist_ok=True)
           rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
-          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='New design from the screened actual 7a69 checkpoint, with the complete physical C-infinity collar in both P and r. Its raw radial mesh and physical activation widths belong to the serialized metric identity. Independent 201 by 256 world and cap-jet audits. This is not fixed-metric refinement.')
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Same serialized 8cb83 fixed metric, raw radial mesh and physical collar widths, with an independent zero-extended slow potential. Actual world support and PSD curvature constraints; physical pole position is an embedding variable. This is a first solve in the enlarged space, not yet a refinement convergence result.')
           (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
           print(json.dumps(data))
           PY

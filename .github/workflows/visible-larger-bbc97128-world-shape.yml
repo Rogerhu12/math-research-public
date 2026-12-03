@@ -1,11 +1,6 @@
 name: Visible larger bbc97128 actual world support and curvatures
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/visible-larger-bbc97128-world-shape.yml'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_potential_transport.py'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_world_shape.py'
 permissions:
   contents: read
   actions: read

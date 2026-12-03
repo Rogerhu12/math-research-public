@@ -18,6 +18,7 @@ from scipy.linalg import qr,solve
 from scipy.optimize import brentq
 from bbc97128_weak_cylindrical import Cap,CurvedRaw,SLOTS
 from bbc97128_arclength_clock import clock
+from bbc97128_slow_collar import add_slow
 
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
@@ -90,12 +91,20 @@ class State:
             self.pc=q["pc"];self.rj=int(q["rj"]);self.rc=q["rc"];self.p=float(q["p"])
             self.cap=Cap(**json.loads(str(q["cap"])));self.origin=str(q["origin"])
             self.metric_id=str(q["metric_id"]) if "metric_id" in q else ""
+            if "slow_degree" in q:
+                self.slow_degree=int(q["slow_degree"]);self.slow_coef=q["slow_coef"]
             self.collar_width=float(q["collar_width"]) if "collar_width" in q else 0.
             self.collar_transition=float(q["collar_transition"]) if "collar_transition" in q else 0.
         else:
             self.__dict__.update(kw)
         self.collar_width=getattr(self,"collar_width",0.)
         self.collar_transition=getattr(self,"collar_transition",0.)
+        self.slow_degree=getattr(self,"slow_degree",-1)
+        self.slow_coef=np.asarray(getattr(self,"slow_coef",np.zeros((0,self.K+1))),dtype=float)
+        if self.slow_degree< -1 or self.slow_coef.shape!=(self.slow_degree+1,self.K+1):
+            raise ValueError("wrong serialized slow potential layer")
+        if self.slow_degree>=0 and not self.collar_width:
+            raise ValueError("a slow potential layer requires a physical flat collar")
         self.ps=BSpline(knots(self.J),self.pc,5)
         self.sigma=BSpline(knots(self.rj),self.rc,5);self.rs=self.sigma
         if self.collar_width:
@@ -114,7 +123,8 @@ class State:
         from bbc97128_flat_collar import blend
         t,u=np.atleast_1d(t),np.atleast_1d(u)
         r=np.stack([np.repeat(self.sigma(t,i),len(u)) for i in range(3)])
-        return blend(t,u,self.L,self.cap,self.p,self.collar_width,self.collar_transition,P,r)[0]
+        P=blend(t,u,self.L,self.cap,self.p,self.collar_width,self.collar_transition,P,r)[0]
+        return add_slow(P,t,u,self.L,self.collar_width,self.collar_transition,self.slow_coef)
     def save(self,path):
         identity=np.asarray([self.L],dtype="<f8").tobytes()+np.asarray(self.rc,dtype="<f8").tobytes()+str(self.rj).encode()
         if self.collar_width:
@@ -123,9 +133,10 @@ class State:
                      width=self.collar_width,transition=self.collar_transition),sort_keys=True).encode()
         ident=hashlib.sha256(identity).hexdigest()
         self.metric_id=ident
+        extra=dict(slow_degree=self.slow_degree,slow_coef=self.slow_coef) if self.slow_degree>=0 else {}
         np.savez_compressed(path,J=self.J,K=self.K,L=self.L,pc=self.pc,rj=self.rj,rc=self.rc,p=self.p,
                             cap=json.dumps(dict(rho=self.cap.rho,**self.cap.description()),sort_keys=True),
-                            origin=self.origin,metric_id=ident,collar_width=self.collar_width,collar_transition=self.collar_transition)
+                            origin=self.origin,metric_id=ident,collar_width=self.collar_width,collar_transition=self.collar_transition,**extra)
 
 class Model:
     def __init__(self,state,J,K,free_metric,nt,nu,args):
@@ -144,8 +155,15 @@ class Model:
         self.rnf=len(self.rrad.free)
         self.world=bool(getattr(args,"world_metric",False))
         self.free_pole=bool(getattr(args,"free_pole",False))
-        if self.free_pole and not free_metric:raise ValueError("free pole is currently a metric design parameter")
-        self.rsl=slice(self.np,self.np+self.rnf);self.pindex=self.np+self.rnf if self.free_pole else None
+        if getattr(args,"world_geometry",False) and not self.world:raise ValueError("actual world geometry requires world transport")
+        requested_degree=getattr(args,"slow_degree",None)
+        self.slow_degree=state.slow_degree if requested_degree is None else requested_degree
+        if self.slow_degree< -1 or (self.slow_degree>=0 and not self.collar_width):
+            raise ValueError("slow_degree requires a real serialized or designed physical collar")
+        self.slow_shape=(self.slow_degree+1,K+1);self.ns=int(np.prod(self.slow_shape))
+        self.rsl=slice(self.np,self.np+(self.rnf if free_metric else 0))
+        self.ssl=slice(self.rsl.stop,self.rsl.stop+self.ns)
+        self.pindex=self.ssl.stop if self.free_pole else None
         self.t=np.unique(np.r_[np.linspace(0,1,nt),1-np.linspace(0,state.cap.width,25)/state.L])
         if self.collar_width:
             self.t=np.unique(np.r_[self.t,1-(self.collar_width+np.linspace(0,1,17)*self.collar_transition)/state.L])
@@ -154,7 +172,7 @@ class Model:
             from bbc97128_potential_transport import midpoint_grid
             self.t=midpoint_grid(self.t)
         self.u=np.linspace(0,np.pi/2,nu);self.nt=len(self.t);self.nu=nu
-        self.nr=self.nt*nu;self.m=self.np+(self.rnf+1+int(self.free_pole) if free_metric else 0)
+        self.nr=self.nt*nu;self.m=self.ssl.stop+int(self.free_pole)+int(free_metric)
         modes=2*np.arange(nu);U=self.u[:,None]
         self.De=(-modes[None,:]*np.sin(U*modes[None,:]))@np.linalg.inv(np.cos(U*modes[None,:]))
         inner=2*np.arange(1,nu-1);self.Do=np.zeros((nu,nu))
@@ -191,15 +209,22 @@ class Model:
             if b==0:base[i]+=np.repeat(self.B[i]@pc,self.nu)
         self.cacheKey=(L,p);self.cacheBase=(base,rc)
         return self.cacheBase
+    def packed(self,z,L):
+        old=self.old.slow_coef;slow=np.zeros(self.slow_shape)
+        h=min(old.shape[0],slow.shape[0]);k=min(old.shape[1],slow.shape[1])
+        if np.any(old[h:]) or np.any(old[:h,k:]):
+            raise ValueError("refinement must retain all nonzero slow potential coefficients")
+        slow[:h,:k]=old[:h,:k];z=np.r_[z,slow.ravel()]
+        if self.free_pole:z=np.r_[z,self.old.p]
+        if self.free_metric:z=np.r_[z,np.log(L)]
+        return z
     def initial(self):
         if self.old.J==self.J and self.old.K<=self.K and (not self.free_metric or self.old.rj==self.J):
             coeff=np.zeros((self.nf,self.K+1));coeff[:,:self.old.K+1]=self.old.pc[self.rad.free,:]
             z=coeff.ravel()
             if self.free_metric:
                 z=np.r_[z,self.old.rc[self.rrad.free]]
-                if self.free_pole:z=np.r_[z,self.old.p]
-                z=np.r_[z,np.log(self.old.L)]
-            return z
+            return self.packed(z,self.old.L)
         t=np.linspace(0,1,12*self.J+1);u=np.arange(max(128,8*self.K))*2*np.pi/max(128,8*self.K)
         L=self.old.L;pc,rc=self.parts(L);B=self.rad.sp(t);A=B@self.rad.T
         raw=self.old.free_fields(t,u)[0].reshape(len(t),len(u))-polar_lift(self.cap,self.p,L,t,u)[0].reshape(len(t),len(u))
@@ -214,9 +239,7 @@ class Model:
             old_radius=self.old.sigma if self.collar_width else self.old.rs
             rz=np.linalg.lstsq(B@self.rrad.T,old_radius(t)-B@rc,rcond=1e-12)[0]
             z=np.r_[z,rz]
-            if self.free_pole:z=np.r_[z,self.old.p]
-            z=np.r_[z,np.log(L)]
-        return z
+        return self.packed(z,L)
     def project(self,z):
         z=np.array(z,copy=True);L=np.exp(z[-1]) if self.free_metric else self.old.L
         if not .5<L<4:raise ValueError("meridian length outside the regular chart")
@@ -258,6 +281,7 @@ class Model:
             if self.collar_width:
                 from bbc97128_flat_collar import blend
                 P,r,_,_=blend(self.t,self.u,L,self.cap,p,self.collar_width,self.collar_transition,P,r)
+                add_slow(P,self.t,self.u,L,self.collar_width,self.collar_transition,z[self.ssl].reshape(self.slow_shape))
             return P,r,L
         dP=np.zeros((6,self.nr,self.m))
         for i in range(6):dP[i,:,:self.np]=self.D[i]
@@ -294,6 +318,8 @@ class Model:
             dpole=np.zeros(self.m)
             if self.free_pole:dpole[self.pindex]=1.
             P,r,dP,dr=blend(self.t,self.u,L,self.cap,p,self.collar_width,self.collar_transition,P,r,dP,dr,dL,dpole)
+            add_slow(P,self.t,self.u,L,self.collar_width,self.collar_transition,z[self.ssl].reshape(self.slow_shape),
+                     dP,self.ssl,self.m-1 if self.free_metric else None)
         return P,r,L,dP,dr,dL
     def quantities(self,z,jac=False):
         val=self.fields(z,jac)
@@ -322,10 +348,41 @@ class Model:
         dk=(np.sign(A+C)[:,None]*(dA+dC)/2+((A-C)[:,None]*(dA-dC)/4+B[:,None]*dB)/np.maximum(root[:,None],1e-14))/W[:,None]-num[:,None]*dW/W[:,None]**2
         ans.update(dP=dP,dr=dr,dL=dL,dMA=dMA,dW=dW,dR=dR,dk=dk)
         return ans
+    def physical_rows(self,q,path,dpath,jac):
+        """True world support and C1 positive-semidefinite curvature penalties."""
+        from bbc97128_world_shape import geometry
+        kw=dict(dP=q["dP"],dr=q["dr"],dL=q["dL"],dpath=dpath) if jac else {}
+        vals,dvals=geometry(self.t,self.u,q["P"],[q["r"],q["rt"],q["rtt"]],q["L"],path,
+                            fields=("support","s11","s12","s22"),**kw)
+        v={k:x.ravel() for k,x in vals.items()}
+        if jac:dv={k:x.reshape(-1,self.m) for k,x in dvals.items()}
+        a=self.args;w=np.ones(((self.nt+1)//2,self.nu));w[:,[0,-1]]=np.sqrt(.5);w=w.ravel()
+        # This C1 replacement has exactly the same zero set as the positive part.
+        def positive(x,eps):
+            y=np.maximum(x,0.);return y*y/(y+eps),y*(y+2*eps)/(y+eps)**2
+        support,ds=positive(a.support-v["support"],1e-5)
+        res=[a.geometry*w*support];der=[-a.geometry*(w*ds)[:,None]*dv["support"]] if jac else []
+        k=a.curvature;half=(v["s11"]+v["s22"])/(2*k)
+        split=(v["s11"]-v["s22"])/(2*k);off=v["s12"]/k
+        square=split*split+off*off
+        if jac:
+            dh=(dv["s11"]+dv["s22"])/(2*k)
+            dd=(dv["s11"]-dv["s22"])/(2*k);do=dv["s12"]/k
+            dq=2*(split[:,None]*dd+off[:,None]*do)
+        for sign in (-1.,1.):
+            tau=1+sign*half
+            for value,derivative in ((-tau,-sign*dh if jac else None),
+                                     (square-tau*tau,dq-2*(sign*tau)[:,None]*dh if jac else None)):
+                z,dz=positive(value,1e-4)
+                scale=a.curve_weight*k*w
+                res.append(scale*z)
+                if jac:der.append((scale*dz)[:,None]*derivative)
+        return np.concatenate(res),np.vstack(der) if jac else None
     def energy(self,z,jac=False):
         q=self.quantities(z,jac)
         if q is None:return None
         a=self.args;ma=q["MA"];R=q["R"];W=q["W"];kp=q["kappa"]
+        actual=bool(getattr(a,"world_geometry",False))
         wt=np.ones(self.nr);wt.reshape(self.nt,self.nu)[:,[0,-1]]=np.sqrt(.5)
         ma_fac=np.sqrt(1+(ma/a.peak)**2) if a.peak>0 else np.ones(self.nr)
         rm=ma*ma_fac
@@ -342,9 +399,13 @@ class Model:
             from bbc97128_potential_transport import transport
             args=(self.t,self.u,q["P"],[q["r"],q["rt"],q["rtt"]],q["L"])
             if jac:
-                BB,CC,dBB,dCC,vend,dvend=transport(*args,q["dP"],q["dr"],q["dL"],return_end=True)
+                transported=transport(*args,q["dP"],q["dr"],q["dL"],return_end=True,return_path=actual)
             else:
-                BB,CC,_,_,vend,_=transport(*args,return_end=True)
+                transported=transport(*args,return_end=True,return_path=actual)
+            BB,CC,dBB,dCC,vend,dvend=transported[:6]
+            if actual:
+                try:physical,physical_jac=self.physical_rows(q,transported[6],transported[7],jac)
+                except (ValueError,FloatingPointError):return None
             for value,der in ((BB,dBB if jac else None),(CC,dCC if jac else None)):
                 v=value.ravel();fac=np.sqrt(1+(v/a.peak)**2) if a.peak>0 else np.ones_like(v)
                 extra.append(v*fac)
@@ -361,11 +422,13 @@ class Model:
                     jet=a.cap_jet_weight*(q["dR"][-self.nu:,None,:]*dv[:,:,None]+re[:,None,None]*ddv)
                     extra_j.append(jet.reshape(-1,self.m))
             res[:self.nr]*=a.scalar_weight
+        if actual:res=np.r_[res[:2*self.nr],physical,res[4*self.nr:]]
         if not jac:return np.r_[*extra,res]
         dm=q["dMA"]*((1+2*(ma/a.peak)**2)/ma_fac)[:,None] if a.peak>0 else q["dMA"]
         rows=[wt[:,None]*dm*(a.scalar_weight if self.world else 1.),wt[:,None]*a.geometry*(rawR>0)[:,None]*q["dR"],
               -wt[:,None]*a.geometry*(rawW>0)[:,None]*q["dW"],
               wt[:,None]*a.curve_weight*(rawk>0)[:,None]*q["dk"]]
+        if actual:rows=rows[:2]+[physical_jac]
         da=-a.anchor_weight*sg*(q["dR"][i]-q["dR"][j]) if amp else np.zeros(self.m)
         dp=q["dP"][0,:self.nu];dpu=q["dP"][2,:self.nu];dr=q["dr"][0,:self.nu]
         dc=(2*r[:,None]*dr/S[:,None]-2*r[:,None]**2*dp/S[:,None]**2-2*pu[:,None]*dpu/S[:,None]**2+4*pu[:,None]**2*dp/S[:,None]**3)/(2*c[:,None])
@@ -379,7 +442,8 @@ class Model:
         if self.free_metric:rj=self.J;rc=rc+self.rrad.T@z[self.rsl]
         else:rj=self.old.rj;rc=self.old.rc.copy()
         return State(J=self.J,K=self.K,L=L,pc=pc,rj=rj,rc=rc,p=p,cap=self.cap,origin=self.old.origin,metric_id=self.old.metric_id,
-                     collar_width=self.collar_width,collar_transition=self.collar_transition)
+                     collar_width=self.collar_width,collar_transition=self.collar_transition,
+                     slow_degree=self.slow_degree,slow_coef=z[self.ssl].reshape(self.slow_shape).copy())
 
 def prepare(path,out,J,K):
     raw=CurvedRaw(path);nt=601;nu=768;t=np.linspace(0,1,nt);u=np.arange(nu)*2*np.pi/nu
@@ -506,7 +570,9 @@ def objective_costs(b,res):
         n=((b.nt+1)//2)*b.nu
         pieces.extend([("world_B",n),("world_C",n),("cap_frame",3*b.nu)])
         if getattr(b.args,"cap_jet_weight",0.)>0:pieces.append(("cap_angular_jet",2*b.nu))
-    pieces.extend([("scalar",b.nr),("radius",b.nr),("support",b.nr),("curvature",b.nr),("amplitude",1),("period",1)])
+    actual=bool(getattr(b.args,"world_geometry",False));nworld=((b.nt+1)//2)*b.nu
+    pieces.extend([("scalar",b.nr),("radius",b.nr),("support",nworld if actual else b.nr),
+                   ("curvature",4*nworld if actual else b.nr),("amplitude",1),("period",1)])
     result={};offset=0
     for name,n in pieces:
         value=res[offset:offset+n];result[name]=float(value@value/2);offset+=n
@@ -515,12 +581,28 @@ def objective_costs(b,res):
 
 def solve_model(state,out,args):
     b=Model(state,args.J,args.K,args.mode=="design",(2 if args.world_metric else 3)*args.J+1,4*args.K+1,args);z=b.initial()
+    if b.ns:
+        from bbc97128_slow_collar import check_slow
+        print(json.dumps(dict(stage="slow_layer_independent_jets",**check_slow())),flush=True)
     res=b.energy(z)
     if res is None:raise ValueError("initial scalar star chart is invalid")
     if b.collar_width:
         initial=b.state(z);start=Path(out).with_name("activated-initial.npz");initial.save(start);saved=State(start)
         fields,radial,L=b.fields(z)
-        six=abs(saved.fields(b.t,b.u)-fields).max(axis=1)
+        saved_fields=saved.fields(b.t,b.u)
+        six=abs(saved_fields-fields).max(axis=1)
+        if b.ns:
+            cf=saved.slow_coef
+            if not np.array_equal(cf,z[b.ssl].reshape(b.slow_shape)):raise ArithmeticError("slow coefficients failed roundtrip")
+            common=dict(degree=saved.slow_degree,dimension=b.ns,retained_nonzero=int(np.count_nonzero(cf)),
+                        metric_id=saved.metric_id,original_metric_id=state.metric_id,coefficient_roundtrip=True)
+            if not np.any(cf):
+                saved.slow_coef=np.zeros((0,saved.K+1))
+                no_layer=saved.fields(b.t,b.u);saved.slow_coef=cf
+                common["zero_extension_equal"]=bool(np.array_equal(saved_fields,no_layer))
+                if not common["zero_extension_equal"]:raise ArithmeticError("zero slow layer changed the physical map")
+            if not b.free_metric and state.metric_id and state.metric_id!=saved.metric_id:raise ArithmeticError("slow layer changed frozen metric identity")
+            print(json.dumps(dict(stage="slow_layer_roundtrip",**common)),flush=True)
         three=[float(abs(np.repeat(saved.rs(b.t,j),b.nu)-radial[j]).max()) for j in range(3)]
         print(json.dumps(dict(stage="activated_state_roundtrip",metric_id=saved.metric_id,
                               six_jet_error=six.tolist(),three_metric_jet_error=three)),flush=True)
@@ -638,13 +720,15 @@ def main():
     p.add_argument("--support",type=float,default=.257);p.add_argument("--curvature",type=float,default=3.88)
     p.add_argument("--amplitude",type=float,default=.520);p.add_argument("--geometry",type=float,default=2.)
     p.add_argument("--curve-weight",type=float,default=.08);p.add_argument("--anchor-weight",type=float,default=40.)
-    p.add_argument("--world-metric",action="store_true");p.add_argument("--hard-amplitude",action="store_true")
+    p.add_argument("--world-metric",action="store_true");p.add_argument("--world-geometry",action="store_true")
+    p.add_argument("--hard-amplitude",action="store_true")
     p.add_argument("--hard-quarter",action="store_true");p.add_argument("--cap-frame-weight",type=float,default=10.)
     p.add_argument("--scalar-weight",type=float,default=.01)
     p.add_argument("--cap-jet-weight",type=float,default=0.);p.add_argument("--free-pole",action="store_true")
     p.add_argument("--compatible-cap",action="store_true")
     p.add_argument("--flat-collar-width",type=float)
     p.add_argument("--flat-collar-transition",type=float)
+    p.add_argument("--slow-degree",type=int,help="Legendre degree of an independent slow potential transition")
     p.add_argument("--closure-weight",type=float,default=8.);p.add_argument("--nt",type=int,default=161);p.add_argument("--nu",type=int,default=192)
     a=p.parse_args()
     if a.mode=="prepare":
