@@ -410,3 +410,5 @@
 - **已证明（条件构造）：** [任意非单调共同经向坡度的正密度正常场](results/R938-a-positive-latitude-density-for-every-slope-of-a-fixed-meridian-with-both-noncircular-end-jets.md)。三个点值积分给全域$j>0$、$|Y|<1$和两真实端数据；全T、位置、闭面厚度另付。
 - **数值证据；未完成：** [三个真非圆帽的两轮六轴、三全角和三闭位置](notes/R938-actual-three-spindle-caps-on-one-meridian-and-the-returned-closed-Cartesian-maps.md)，run47179132925。全角均退化，另造闭图的Gram/曲率失败。另以精确初腰和两个实际极点证明保此姿态的所有新桥也不满足厚度；必须释放极高。
 - **数值证据；未完成：** [第19两条真实镜子午的等长容量](notes/the-nineteenth-physical-sphere-equalizes-two-meridians-but-the-changed-states-exceed-the-curvature-budget.md)，run47180039432。四射线达到有限等长但几何失败；另一工作态把两轴度量下界降至.057568而五网曲率预算+.023508、原g误差3.848，故仍保第18作几何输入。
+
+- **条件整数证书与数值证据：** [三份完整位置的多纬宽度与8个早硬口](notes/2026-12-03-47181255791-the-three-returned-position-width-certificates-and-the-earlier-released-rim.md)，run47181255791。分别恢复cddff/7c8/cdcb并各付72证，0旧拟合；±.001/r=.28全身必要g误差分别≥.65782960/.04691650/.40601398。选择释放至cut68，完整新桥和母图包盒仍待做；补回先前未执行的五圈二jet盒，未排格如实列出。
