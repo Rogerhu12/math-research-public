@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1841：固定完整射线仍能张满真实 CM 增广理想**：[R1841](results/R1841-original-fixed-ray-commutators-and-prescribed-CM-return.md) 原 $R=\mathbb T$ 变形的剩余核具有两个实际不共线非对角方向；逐次交换子在所有 $K_0$ 阿贝尔扩张上恒等，却依次读出 $q^{2j}$。Chebotarev 遂在同一 $6p^2$ 生成元射线选真分裂素度，差算子张满 $(M)\subset\kappa[M]/M^{h_\chi}$，两水平臂整同余至 $p^2$。真实整 Hecke 组合可指定任一 CM 返回；链长足够时精确返回原 $w_*$，全部下降差等于其完整 $G_\star-N_y$。尚未求出该非零返回的最终值。
+
 - **R1840：指定真实 CM 前驱的完整下降迹差确非零**：[R1840](results/R1840-original-CM-predecessor-and-complete-descending-difference.md) 在 $h_\chi>\dim e_\chi U$ 的真实支上，原标定 $w_*$ 确属 whole。以 $a_s=2+6s+\sqrt{-3}$ 与 $a_s+6p$ 的两条实际射线选真分裂素度；所有共轭角组成的子群和原全纯低行保证某个指定 $s$ 的水平差 $E_s(w_*)\ne0$。两整 Hecke 像之差在 $p\mathcal M$，故两组全部下降分支差除 $p$ 恰为 $-E_s(w_*)$，保全正 $p$ 补。完整返回的 $N_y$ 仍为零，未知是前驱本身的完整下一行。
 
 - **R1839：实际 CM 行可见性的两次回返与唯一简单候选**：[R1839](results/R1839-original-CM-row-plane-and-fixed-predecessor-window.md) 在真实 $r_M=n,d_+=2$ 的负行平面中，CM 可见迫指定前驱 $w_*$ 属该平面，并有 $M^2L=\lambda ML$、$M^2A_y=\lambda MA_y$，$\lambda\in\mathbf F_p$。两个实际固定周期输入的二阶子式非零即可统一排此情形；若 $ML=0$ 则保共同 CM 本征支。再给 $w_*$ 的全部真实节点多项式，把可见性化为固定长度窗中的单位或唯一简单有理候选，保留 $w_*\parallel L$ 的全局比例例外。真实惰性三次返回可到正母，但未代完整 $N_y$。
