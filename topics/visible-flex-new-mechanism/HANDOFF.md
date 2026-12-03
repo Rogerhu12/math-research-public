@@ -24,7 +24,7 @@ R=.31/宽.15，固定腰半弦差>.9323。保护原6fd6至cut68/A=.3013154110224
 [硬D族](results/R938-an-exact-diameter-budget-for-the-whole-clamped-wide-sphere-by-a-radial-map.md)：R0=1.43内恒等，外ψ→5r，完整尾/极D<10r。94变量[实际六步](notes/R938-six-physical-steps-on-a-wide-closed-cap-with-a-hard-diameter-bound.md)47096316259/job144218110933，r=.3042306819487545、严格D<3.0423068194875458；fine D下读3.02630436/common.09128844/phase.18491019/κ3.81919479/focal1.161916/弦1.098468。state2548/14cc91f0，art15714085909/38394380/6de0b033；三整图dd558115/cd447516/c6eb0aa0。首次缺括号0science已记录。旧Jac五项两幅中心差分≤1.014e−10，非已见Jac错误。真极1.929127911022494，非极bump到1.75结束。
 锁肩σ−r=−.1335614，所以普通原点支撑门不能用于此输入。[新横截流全管定理](results/R938-a-transverse-flow-certifies-the-entire-signed-normal-tube-of-a-closed-surface.md)：全域|κ|<1/r且N·V(X−rN)>0，V=AλX或合规单调轴向f，得整个有符号法管；须真普通法向和连续认证。
 [47099167784实测](notes/R938-the-measured-axial-flow-interval-and-true-spatial-shells-of-the-hard-diameter-wide-sphere.md)：三个整图107809/168385/309889点λ窗(.0654258469,.4534703366)，λ≈.229507裕量.134235，固定.23可用。各单调f最大有限裕量.1421566；无需再拟f。曲率峰空间半径1.30260在ψ恒等区；壳s1.448任意共同径斜率的有限剪切门≥.0576298。改XYZ，不再只改ψ。0旧PDE/fit；summary80854/5b618eb0，art15715606159/13063298/394a4554。
-[球内有限回缩证明](results/R938-a-diameter-preserving-retraction-with-all-Cartesian-infinitesimal-directions.md)Da(0)=I，所有Cartesian六导方向仍自由，每步严格保同一5r球。已审发03b43a8e源/ab701691配置/16794630工作流，触发41a54f1a82e6fe5522e9d2f8a807e01b9c840529。全1824变量最多8步；两个位置工作网同时接受，三持出与2原位置差分，锁14cc及λ=.23，旧六步不重做。待实际返回，cap继续。
+[球内有限回缩证明](results/R938-a-diameter-preserving-retraction-with-all-Cartesian-infinitesimal-directions.md)Da(0)=I，所有Cartesian六导方向仍自由，每步严格保同一5r球。已审发03b43a8e源/ab701691配置/16794630工作流，触发41a54f1a82e6fe5522e9d2f8a807e01b9c840529。全1824变量最多8步；两个位置工作网同时接受，三持出与2原位置差分，锁14cc及λ=.23，旧六步不重做。实际47101084032运行中，cap继续。
 
 ## J12：真实出口、短领与完整桥
 
@@ -33,7 +33,7 @@ rho=.36+.64J12，角频44，材料半差>.94。原真quartic p=1+t⁴/64至.327�
 加权原u导[47095752888](notes/R938-J12-quartic-true-second-form-derivatives-at-the-registered-bridge-inlet-20261203.md)全部444：ell_u/m_u/n_u/n_uu误<8.778/.3713/.03125/146.1，art15713282115/185881/fd016ad2。445真实时间结点与74空间环是两维，schema无错勿改。
 [整周Wiener误差](results/R938-measured-summable-Fourier-errors-of-all-three-true-J12-inlet-traces.md)47098297244/job144225026487：真ell/m/n对旧硬缝全j含无限尾，误<.05023092015682781/.002109772439089856/.00014999553522530027；有限谱42949/e9e4a56c，art15714331352/47034/b569373c。这是原物料全周，不是256点假定尾。
 旧首桥47092037104实际33eval、6154b472，Gauss5.718/缝6.0127/MA.289，未闭。旧硬全角缝与MA盘47096094525实际24eval，盘MA2.0753e−5、三缝约1e−13，但Gauss2.83156/RMS.41061/κ5.33131、极散.34035。state3863/4bfdbe4e，held2205875/c826c3b4，盘3021/e97e9f56，art15711873819/7213938/48d57357。勿重旧33/24/盘solve。
-全高模无角导损失Hermite端层已证；[带符号真实高频响应](results/R938-the-signed-high-frequency-response-of-the-returned-J12-hard-seam.md)仅适旧cf29 p。实际47099994763/job144230928169完成，j≥13全连续signed响应上界ell/m/n .05093001/.05068695/.09905082，真误差部分 .00772009/.01182613/.01728367；art15715308602/4256/6622b449，summary19845/b3870ee5。只作一次实际回执，不继续压旧失败p的gain，不能挪新p。
+全高模无角导损失Hermite端层已证；[带符号真实高频响应](results/R938-the-signed-high-frequency-response-of-the-returned-J12-hard-seam.md)仅适旧cf29 p。实际47099994763/job144230928169完成，j≥13全连续signed响应上界ell/m/n .05093001/.05068695/.09905082，原最大Gauss纬圈响应 .00772009/.01182613/.01728367；art15715308602/4256/6622b449，summary19845/b3870ee5。只作一次实际回执，不继续压旧失败p的gain，不能挪新p。
 
 ## 新J12领已可行，后桥的实际尖峰须修
 
