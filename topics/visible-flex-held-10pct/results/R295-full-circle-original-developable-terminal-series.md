@@ -3,7 +3,7 @@
 **2026-12-03；Astra-held10-980f70e5-20261202。当前是已核的严格端口计算接口，
 不是已付清的 bf5e 肩—锥接缝，也不是完成声明。**
 它消除把原外延当成直圆锥、把原曲线角当材料角、或微分未知 C² 余项的三种错误。
-自身肩部与 Cartesian 后验数据尚未返还，实际接缝证和所用宽度尚未生成。
+自身肩部全域度量已由R296支付；Cartesian后验仍在运行，实际接缝证和所用宽度尚未生成。
 
 源码 [certified_developable_terminal_series.cjs](../scripts/resume_980f70e5/certified_developable_terminal_series.cjs)
 于 **8da4db5c2dcd3107eca39b2adcf3f3f3ce6aea0d** 推；
@@ -227,3 +227,129 @@ Horner全值上界5.833141010846731e−18，
 新版重新真实执行第5节同1278项独立核对，全数通过。
 正在运行的角盒工作流内旧源核验已完成，保留其原冻结源回执；
 不能把这次实现变化改写为那个旧运行的源。
+
+
+## 7. 不微分 C⁰ 后验的显式端口九 jet
+
+新增 [uniform_shoulder_terminal_jets.cjs](../scripts/resume_980f70e5/uniform_shoulder_terminal_jets.cjs)
+保留每个有限 Fourier 中心及其 **C⁰ 上确界误差**，将这种值显式标记为 Uniform。
+底层整数 Ball 的加乘仍安全：中心的加权范数上界控制普通上确界，
+交叉项和截频舍入均向外收费。代码拒绝把 Uniform 后验球提升为加权输入或直接微分。
+
+仅对原有限字先精确构造 $f_u,f_{uu}$，再以第4、6节组合。
+对原已付加权函数 $a(\theta)$，转物理角只用
+$D_u=V D_\theta$ 与
+$D_u^2=V^2D_\theta^2+VV_\theta D_\theta$。
+二阶权重余项的 $d$ 阶角导代价为 $16^d\mathrm{err}$，仅用于 $d=0,1,2$；
+实际帧误差 $E$、位置误差 $Z$ 以及 body 的 $A,B,A_u,B_u$ 始终另行收费。
+
+在原 chart 已不活跃、原 meridian 真正满足 $r_{ss}=0$ 的端点，
+记真 body 量为 $(a,b,c)$、$(P,Q,S_b)$，这里 $S_b$ 与坡参数 $S$ 无关。令
+
+$$
+\alpha=r_s+c,\quad \beta=M-b,\quad \gamma=N/r+a,\quad
+L=M^2/N .
+$$
+
+采用原正交标架 $(A,T,n)$，由原发展方程直接得到
+
+$$
+\begin{aligned}
+A_u&=\alpha T+\beta n,&
+T_u&=-\alpha A+\gamma n,&
+n_u&=-\beta A-\gamma T,\\
+A_{uu}&=-(\alpha^2+\beta^2)A+
+(c_u-\beta\gamma)T+(\alpha\gamma+M_u-b_u)n,\\
+n_{uu}&=(-M_u+b_u+\gamma\alpha)A+
+(-\beta\alpha-N_u/r-a_u)T-(\beta^2+\gamma^2)n.
+\end{aligned}
+$$
+
+另有
+
+$$
+\begin{aligned}
+X_u&=PA+(r+Q)T+S_b n,\\
+X_{uu}&=P_uA+PA_u+Q_uT+(r+Q)T_u+(S_b)_un+S_bn_u,\\
+X_{ss}&=Ln,\quad
+(X_{ss})_u=L_un+Ln_u,\\
+(X_{ss})_{uu}&=L_{uu}n+2L_un_u+Ln_{uu}.
+\end{aligned}
+$$
+
+$L_u,L_{uu}$ 通过原有限 $M,N$ 及其一、二角导的商法则构造。
+因此得到三个子包
+$(X,X_u,X_{uu})$、$(X_s,(X_s)_u,(X_s)_{uu})$、
+$(X_{ss},(X_{ss})_u,(X_{ss})_{uu})$；
+最高未知后验只用了已有的一阶 body 误差，
+没有凭空要求或制造 $E_u,Z_{uu}$ 等界。
+
+### 法向/切向投影的完整误差
+
+对每个径向 jet，设 $\delta$ 为肩与平移后原锥的差，
+三个显式角导的中心为 $\widehat\delta_d$，
+真实向量差满足 $|\delta^{(d)}-\widehat\delta_d|\le\rho_d$。
+取原锥端口真单位法向 $n_0$，令 $n_1\ge|(n_0)_u|$、
+$n_2\ge|(n_0)_{uu}|$。法向标量 $\delta\cdot n_0$ 的三项后验代价为
+
+$$
+\rho_0,\quad \rho_1+n_1\rho_0,\quad
+\rho_2+2n_1\rho_1+n_2\rho_0.
+$$
+
+向量投影 $\Pi=n_0n_0^T$ 及 $I-\Pi$ 都具有算子范数1，
+且 $|\Pi_u|\le2n_1$、$|\Pi_{uu}|\le2n_2+2n_1^2$。
+所以两个向量投影共用的三项代价为
+
+$$
+\rho_0,\quad \rho_1+2n_1\rho_0,\quad
+\rho_2+4n_1\rho_1+(2n_2+2n_1^2)\rho_0.
+$$
+
+中心函数仍在完整 Fourier 代数内计算。
+这一步避免在 $\delta-\Pi\delta$ 中重复收取同一 C⁰ 误差，
+并未删除任何角导或法向变化项。
+
+### 已执行核对、实际字读取与续算身份
+
+当前 Uniform 源在 **e8582e1ee40cfe83d5f4287bc87d8ef226d67b0c**，
+SHA256
+**47f8f721d9cf79951fee18939ff80e4c52fa634cb31d1c2d23cbf4020eaea62b**。
+[独立核对源](../scripts/resume_980f70e5/verify_uniform_shoulder_terminal_jets.cjs)
+在 **4e3edeeb04d9e86c0deeac6c3cb37d9331904726**，
+SHA256
+**bba353d292f8015d74124c298a481695c3287215672b715f3d44148bbdb1cacb**。
+真实 V8 已通过 **177** 项断言，包括完整圆 Fourier 包、
+非零 $M=2/7,N=-3/11$ 的独立转动标架公式、
+只给 C⁰ 帧/位置误差时的108项点包含及六项拒绝守卫。
+非零标架例的27分量全函数差界不超过
+$1.961817850054744\times10^{-44}$。
+这些核对验证公式和语义，未冒实际 bf5e 端口结果。
+
+实际提取器
+[extract_paid_shoulder_terminal_packet.cjs](../scripts/resume_980f70e5/extract_paid_shoulder_terminal_packet.cjs)
+已在 **c9208a43aa1ced7aa06ddf478764e03c05322fce** 保存，
+SHA256
+**b8415fdf94b401886306970a83862622c5872e752b2b4d5139ddc6b05ee06463**。
+它逐项绑定 R296 自身整肩与同 bf5e Cartesian 工件；
+body 的第 $k$ Laurent 系数对应物理频率 $2k$，Cartesian 对应 $k$。
+原 $M,N$ 在准确 cut
+$7182982917234425/4503599627370496$
+上评价；其原格内有理坐标不得以最后存储节点替换。
+真实 meridian 的 $r,r_s,r_{ss}=0$、共同 mean、原字和完整1182格均先核身份。
+
+消费者
+[certify_paid_shoulder_terminal.cjs](../scripts/resume_980f70e5/certify_paid_shoulder_terminal.cjs)
+已在 **86a0566e65d065aef7cb9bed93153b338f30a5a3** 保存，
+SHA256
+**2d2eae456244f747c6d41324f9b5db3d4e25217984f4cbee68020fd351ff759e**。
+30次原有限组合各自保存完整系列/误差；
+缓存同时绑定完整 packet、源码、实际运行时及整个 phase Ball，
+不是只比一个显示小数或原半径中心。完成回执可以逐字复用；
+未登记的残留文件保留并拒绝静默覆盖。
+
+工作流 **f2cde9f00d7f723f9067dc13ec2031fd1b993118**
+只在自身 frame run47052684562 成功后消费，
+另严格指定已完成 metric run47048069684/art15695486759。
+实际真端口回执、六个桥宽及全闭图尚未返还；
+本节付清的是显式后验消费公式与实现，不是完成声明。
