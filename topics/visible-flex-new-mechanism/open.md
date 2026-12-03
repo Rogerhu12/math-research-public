@@ -134,3 +134,12 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 ## 新实际高度图已付，接着改真实固定边界
 
 [47178064354完整两步](notes/2026-12-03-47178064354-the-physical-height-bridge-and-the-actual-right-seam-curvature.md)先付旧峰五项拆解，再付新72/107列的10实幅和五完整图。末manifest取值失败不抹去已付科学，下一只读恢复5图/未付门。新κ11.923/common .756仍败，保7c8；左口π/2实际迹κ约3.5802也提示硬界须释放。新[多纬真弦差图](results/R938-a-near-chord-and-a-distant-meridian-between-two-hard-latitudes-bound-the-common-metric-error.md)先决定仍需保哪些真实圈。新真实等长容量#19与非圆帽全T运行继续，未作任何完成宣称。
+
+
+## 全部新实返之后的实际后继
+
+三非圆帽run47179132925的全角域退化与三个真闭位置均已回读；固定初腰和两极又有独立严格厚度冲突。下轮采用[正密度全场](results/R938-a-positive-latitude-density-for-every-slope-of-a-fixed-meridian-with-both-noncircular-end-jets.md)保持全$j>0,|Y|<1$，固定小$\eta$层须真实解析；联合[完整DtN自由帽](results/R938-one-Dirichlet-to-Neumann-mismatch-measures-both-complete-polar-rim-shape-traces-and-the-registered-spatial-seam.md)的边界系数和实际极高，强解全T与全圈XYZ。一次标量竖平移不隐藏非恒缝差；内部Gauss、正常管和全时间逐项付款。
+
+第19run47180039432的八实态/五guard及两新独立图均已付。保留第18真厚候选和第19f5323b4c方向；后者只有长度方面改进，原g误差3.848且几何超限。下一完整纬圈先按真弧长付G，再用全圈刚体姿态检验F的真实六列容量，E和两端整体姿态还须解。不能重第19四射线或两轮45优化。
+
+早硬口reader47181255791完成三份各72条件位置宽度证和此前未付五圈盒，0旧科学。根已官核：保留到.4183095已经包含.3170664的实际κ3.66884；保留至.50005的指定±.001位置盒/r=.28有正误差下界.00829147。cut68=.3013154110在这8个候选中作为释放选择，真正盘替换7c8坏尾；不是关于所有左边界的唯一性定理，也未自动包住数值母图。继续完整XYZ新桥，不在被排固定边界重复拟合。
