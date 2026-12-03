@@ -90,12 +90,54 @@ jobs:
             --parameters "$RUNNER_TEMP/parameters.json" --artifact "$RUNNER_TEMP/source.zip" --original-l48-zip "$RUNNER_TEMP/original-l48.zip" \
             --regional "$RUNNER_TEMP/regional.json" --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" --work "$RUNNER_TEMP/work"
           python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case H150 --level P-F24-meridian --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - name: Prepare the external memory observer
+        run: |
+          cat > "$RUNNER_TEMP/observe-memory.py" <<'PY'
+          import json, os, resource, subprocess, sys, time
+          from pathlib import Path
+          folder=Path(sys.argv[1])
+          p=subprocess.Popen([sys.executable,*sys.argv[2:]])
+          levels={}; start=time.monotonic(); hwm=0
+          def sample():
+              global hwm
+              try:
+                  stage=json.loads((folder/"meridian_local16.json").read_bytes())["stage"]
+              except (OSError,KeyError,ValueError):
+                  stage="before_numerical_receipt"
+              try:
+                  readings={k:int(v.strip().split()[0]) for k,v in
+                            (s.split(":",1) for s in Path(f"/proc/{p.pid}/status").read_text().splitlines()
+                             if s.startswith(("VmRSS:","VmHWM:")))}
+              except (OSError,ValueError):
+                  readings={}
+              hwm=max(hwm,readings.get("VmHWM",0))
+              levels[stage]=max(levels.get(stage,0),readings.get("VmRSS",0))
+              row=dict(stage=stage,elapsed_s=round(time.monotonic()-start,2),
+                       sampled_physical_pid_peak_RSS_KiB=hwm,maximum_sampled_RSS_KiB_by_last_published_stage=levels,
+                       sample_interval_s=15,process_returncode=p.returncode,
+                       source="Linux /proc for the one numerical child. Stage labels follow its last written receipt.")
+              if p.returncode is not None:
+                  row["terminal_maximum_resident_set_KiB"]=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
+              tmp=folder/"physical_memory.tmp"
+              tmp.write_text(json.dumps(row,indent=2)+"\n");os.replace(tmp,folder/"physical_memory.json")
+          while p.poll() is None:
+              try:sample()
+              except (OSError,ValueError,KeyError):
+                  pass
+              try:p.wait(timeout=15)
+              except subprocess.TimeoutExpired:
+                  continue
+          try:sample()
+          except (OSError,ValueError,KeyError):
+              pass
+          raise SystemExit(p.returncode)
+          PY
       - name: Compare only the selected adjacent pair
         run: |
           set -euo pipefail
           python "$FROZEN/scripts/amplitude_cloud_supervisor.py" \
             --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" --case H150 --level P-F24-meridian --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
-            timeout --signal=TERM --kill-after=20s 310m env GITHUB_SHA="$NUMERIC_SHA" python "$FROZEN/scripts/run_meridian_followon_c813950b.py" solve \
+            timeout --signal=TERM --kill-after=20s 310m env GITHUB_SHA="$NUMERIC_SHA" python "$RUNNER_TEMP/observe-memory.py" "$RUNNER_TEMP/output" "$FROZEN/scripts/run_meridian_followon_c813950b.py" solve \
             --parameters "$RUNNER_TEMP/parameters.json" --artifact "$RUNNER_TEMP/source.zip" --original-l48-zip "$RUNNER_TEMP/original-l48.zip" \
             --regional "$RUNNER_TEMP/regional.json" --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" --work "$RUNNER_TEMP/work"
       - name: Publish small adjacent-level receipts
