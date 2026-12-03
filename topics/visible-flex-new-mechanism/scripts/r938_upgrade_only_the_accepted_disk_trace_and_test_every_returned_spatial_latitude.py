@@ -52,6 +52,8 @@ def lift(jets,t,u,B,width,original,refined):
         archived=original.eval(t[inside],u,hard.END,1.)
         audit['parent_hard_map_minus_native_original']=[float(np.linalg.norm(a[inside]-b,axis=-1).max())
                                                         for a,b in zip(jets,archived,strict=True)]
+        if max(audit['parent_hard_map_minus_native_original'])>2e-8:
+            raise ValueError('The retained donor differs from the old finite hard-patch definition')
         for target,part in zip(out,updated,strict=True):target[inside]=part
     audit['changed_six_maxima']=[float(np.linalg.norm(a-b,axis=-1).max()) for a,b in zip(out,jets,strict=True)]
     return out,audit
@@ -182,27 +184,29 @@ def main():
         tmp=out/'summary.tmp';tmp.write_text(json.dumps(doc,allow_nan=False,default=old.serial)+'\n');tmp.replace(out/'summary.json')
     try:
         first,second=cfg['first'],cfg['second'];disk0=cfg['disk'];root=args.input
-        s0=json.loads(old.checked(root,first['summary']).read_bytes())
-        s1=json.loads(old.checked(root,second['summary']).read_bytes())
-        for obj,state,maps in [(s0,first['state'],first['maps']),(s1,second['state'],second['maps'])]:
+        s0=json.loads(old.checked(root/'first',first['summary']).read_bytes())
+        s1=json.loads(old.checked(root/'second',second['summary']).read_bytes())
+        for sub,obj,state,maps in [('first',s0,first['state'],first['maps']),('second',s1,second['state'],second['maps'])]:
             key='winner' if 'winner' in obj else 'state'
             if obj[key]!=state or [j['file'] for j in obj['final']['layouts']]!=maps:raise ValueError('Map provenance mismatch')
-            old.checked(root,state)
+            old.checked(root/sub,state)
         if s1['refinements'][1]['state']!=cfg['refined_disk'] or not all(s1['refinements'][1]['hard_extent_rational_bounds'][i]
                  ['proves_entire_hard_disk_unclipped'] for i in range(3)):raise ValueError('Different refined disk or contraction')
-        original=hard.ShallowDisk(old.checked(root,disk0),disk0['sha256'],cfg['P'],cfg['height'])
-        refined=restore_disk(old.checked(root,cfg['refined_disk']))
+        original=hard.ShallowDisk(old.checked(root/'disk',disk0),disk0['sha256'],cfg['P'],cfg['height'])
+        refined=restore_disk(old.checked(root/'second',cfg['refined_disk']))
         if (refined.rim!=original.rim or not 3*cfg['width']<refined.rim
                 or Fraction.from_float(refined.L)!=Fraction(cfg['D_upper_exact'])/2):
             raise ValueError('Donor clock or common global radius differs')
         for label,refs,modified,expected in [('43-parent',first['maps'],False,s0),('2aaf-parent',second['maps'],False,s1),
                                               ('43-with-refined-disk',first['maps'],True,None)]:
-            row=read_class(label,refs,root,cfg,out,(original,refined),modified)
+            sub='second' if label=='2aaf-parent' else 'first'
+            row=read_class(label,refs,root/sub,cfg,out,(original,refined),modified)
+            doc['cases'].append(dict(name=label,**row));save()
             if expected is not None:
                 for key,x in [('k',row['geometry']['k'][0]),('common',row['common'][0]),('phase',row['phase'][0])]:
                     if abs(expected['final'][key]-x)>6e-8:raise ValueError('Parent full read mismatch at '+label+' '+key)
             else:doc['new_twojet_lifts']+=1
-            doc['cases'].append(dict(name=label,**row));save()
+            save()
         doc['status']='complete';save()
     except Exception as exc:
         doc.update(status='partial',error=repr(exc),traceback=traceback.format_exc());save();raise
