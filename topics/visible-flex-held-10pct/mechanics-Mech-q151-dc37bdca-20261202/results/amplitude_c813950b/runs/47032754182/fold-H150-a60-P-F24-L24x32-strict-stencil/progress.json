@@ -1,0 +1,16 @@
+{
+  "run_id": "47032754182",
+  "source_commit": "8bff74224917e3c157ab7dfbf85c1e119eac77b6",
+  "case": "H150",
+  "level": "P-F24-L24x32",
+  "mode": "fold",
+  "label": "fold-H150-a60-P-F24-L24x32-strict-stencil",
+  "at_utc": "2026-12-03T04:24:32.829376+00:00",
+  "elapsed_s": 180.80025280600003,
+  "process_returncode": null,
+  "output_lines": 1,
+  "last_output": [
+    "native_grid_verified f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477 87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3 verified_original_cap_witness"
+  ],
+  "status": "progress only; not acceptance"
+}

@@ -1,0 +1,11 @@
+{
+  "source_zip_sha256": "a4f8516017ca3bda1a1f987f5fbbe43a41ea30247e8bf6ebafce713d4f26b686",
+  "source_event_sha256": "c91c90f4da70b435d117b82060e26d275a49e7f7f0d875414b60bb1f50dcf5cb",
+  "prior_native_sections": 56,
+  "verified_seed_fields": 3,
+  "verified_archived_section_fields": 56,
+  "expected_strict_dual": 1e-09,
+  "old_h_reference": 0.02500275056861249,
+  "derived_qualification": [],
+  "stage": "terminal_archive_verified"
+}
