@@ -76,3 +76,5 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 **同一材料新的可继续区间。** [有效低阈值定理](results/R938-the-actual-noncircular-negative-shoulder-crosses-its-original-minimum-curvature-slope.md)已证明原c=.07肩能越过p′=.30；在.90真实全圆h_min>b²，重启合作系统和加权梯度可继续至p′=(b+β)/2。待原真实.5态返回后，仅接算.65/.8/.90/1/旧门及新出口，保存完整15列、β、位置Gram、水平曲率与面积。原.5法管不能借给新长段；仍须同g完整远帽。
 
 - **实际外域失败后续，不重已完前缀：** [首次 full-site 残差及真实恢复](notes/2026-12-03-actual-exterior-projection-failure-and-full-site-resume.md)锁定47004183517/art15674739368；5aae恢复同一852site、原gate、唯一已完NPZ，并首次记录真实坏查询。尚无cut/H/完整叶。恢复官方返回后直接消费新prefix或cut，不能重整旧拟合。
+
+- **已严格排除原完整桥材料中的全部盘参数：** [真实有向高度证明](results/R938-the-physical-pole-height-excludes-the-returned-spindle-from-the-global-thickness-target.md)排除真.5肩、W=.9、R=π/2−181/400、两镜及上下反射下全σ∈[0,.70]达到reach≥D/10；与Gauss残差无关。停止未发a91固定σ和仅放σ后继。新输入须实际改变桥长/极盘固有半径/出口或对称类，并先用两真实轴位姿与共H可达约束消除新空目标。
