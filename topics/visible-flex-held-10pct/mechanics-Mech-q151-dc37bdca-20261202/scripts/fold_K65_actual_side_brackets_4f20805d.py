@@ -28,7 +28,14 @@ def restore_segments(a,tmp,contract):
     mf=json.loads((a.base/'results'/'runs'/run/f'extension-{att}-{case}'/'run.json').read_bytes())
     require(mf['script_sha256']==radial.sha(Path(__file__)),'Different side continuation')
     files=mf['outputs']
-    pointers=[name for name in files if name.startswith('points/') and name.endswith('/progress.json')]
+    pointers=[]
+    for name in files:
+        parts=Path(name).parts
+        if (len(parts)==5 and parts[0]=='points' and parts[1] in
+                ('force_minimum','saddle','minimum','left_probe','right_probe') and
+                parts[2] in ('G3','G5') and parts[3].startswith('segment-') and
+                len(parts[3][8:])==5 and parts[3][8:].isdigit() and parts[4]=='progress.json'):
+            pointers.append(name)
     first=['side_contract.json',*pointers]
     root,proof=spectra.fetch_members(a,a.resume,first,tmp)
     require(json.loads((root/'side_contract.json').read_bytes())['contract']==contract,
@@ -45,6 +52,9 @@ def restore_segments(a,tmp,contract):
         folder=Path(name).parent
         v=json.loads((root/name).read_bytes())
         take.update([name,str(folder/v['checkpoint_file'])])
+        outcome=str(folder/'stage_outcome.json')
+        if outcome in files:
+            take.add(outcome)
         if v['status']!='solved':
             bank=str(folder/'source_block_receipts.json')
             if bank in files:
@@ -70,7 +80,12 @@ def segment_state(folder,a,label,order,mode):
     if m['status']=='solved':
         require(m['latest_observation']['all_fixed_coefficients']==2152 and
             m['latest_observation']['fixed_section_minimum_resolved'],'Incomplete physical fixed-section stability')
-    return path,x,m,e,dict(label=label,order=order,checkpoint_sha256=v['checkpoint_sha256'])
+    outcome=folder/'stage_outcome.json'
+    detail=json.loads(outcome.read_bytes()) if outcome.exists() else {}
+    if detail:
+        require(detail['checkpoint_sha256']==v['checkpoint_sha256'] and detail['x_sha256']==v['x_sha256'],
+                'Side termination receipt does not match the physical field')
+    return path,x,m,e,dict(label=label,order=order,checkpoint_sha256=v['checkpoint_sha256'],termination=detail)
 
 
 def portable_side(a,actual,tag):
@@ -128,8 +143,10 @@ def side_stage(a,name,mode,order,seed):
             fold.trusted_parent(actual[2])
             child.out.rmdir()
             return actual
-        require(actual[2]['status'] in ('assembling_source_section','assessed_source_section','outer_iteration_budget'),
-                'This side stopped for a measured physical reason; saved stage retained')
+        if (actual[2]['status'] not in ('assembling_source_section','assessed_source_section','outer_iteration_budget')
+                or actual[4].get('termination',{}).get('kind')=='line_search_stalled'):
+            child.out.rmdir()
+            return actual
         if not (level/'source_block_receipts.json').exists():
             fold.save_block_manifest(level)
         bank=level/'source_block_receipts.json'
@@ -143,6 +160,15 @@ def side_stage(a,name,mode,order,seed):
         child.from_state,child.from_sha=seed[0],radial.sha(seed[0])
     try:
         fold.run(child,a.fold_plan)
+    except ValueError as exc:
+        messages={'Requested section Newton budget exhausted; use the saved field':'inner_iteration_budget',
+                  'Section descent failed; the last field and original inertia are preserved':'line_search_stalled'}
+        kind=messages.get(str(exc))
+        if kind is None or not (child.out/'progress.json').exists():
+            raise
+        witness=json.loads((child.out/'progress.json').read_bytes())
+        radial.save(child.out/'stage_outcome.json',dict(kind=kind,message=str(exc),
+            checkpoint_sha256=witness['checkpoint_sha256'],x_sha256=witness['x_sha256']))
     finally:
         fold.save_block_manifest(child.out)
     require((child.out/'progress.json').exists(),'No true side checkpoint was produced')
@@ -180,7 +206,7 @@ def predictor(a,contract,record,case,center,model,off,rows,lift,x,w,vh):
 
 
 def summary(root,result):
-    path,x,m,_,_=result
+    path,x,m,_,details=result
     obs=m.get('latest_observation')
     values=None
     if obs:
@@ -190,7 +216,7 @@ def summary(root,result):
               'gauge_inf','registration_min_eigen_mm2','min_area_ratio','energy_J','membrane_J','bending_J',
               'mid_abs','exterior_abs','interior_abs','radial_type','directional_hessian_derivatives')
         values={k:obs[k] for k in keys if k in obs}
-    return dict(status=m['status'],mode=m['mode'],order=m['order'],h_mm=m['h_mm'],C_mm=m['C_mm'],
+    return dict(status=m['status'],termination=details.get('termination',{}),mode=m['mode'],order=m['order'],h_mm=m['h_mm'],C_mm=m['C_mm'],
         state=str(path.relative_to(root)),x_sha256=radial.digest(x),npz_sha256=radial.sha(path),
         progress_sha256=radial.sha(path.parent.parent/'progress.json'),observation=values)
 
@@ -248,6 +274,13 @@ def qualify(side,points):
             obs=dict(G3=u,G5=v,absolute_difference=diff,relative_to_abs_G5=diff/abs(v) if v else None)
             obs['adjacent_2pct']=None if not v else bool(obs['relative_to_abs_G5']<=.02)
             observables[k][key]=obs
+    if side=='lower':
+        u,v=(out[g]['lower_saddle_to_well_barrier_J'] for g in ('G3','G5'))
+        diff=abs(u-v)
+        rel=diff/abs(v) if v else None
+        out['lower_barrier_adjacent_rule_check']=dict(G3_J=u,G5_J=v,absolute_difference_J=diff,
+            relative_to_abs_G5=rel,adjacent_2pct=None if rel is None else bool(rel<=.02),
+            included_in_side_or_thickness_gate=False)
     out['same_branch_observables_G3_G5']=observables
     source_root_locations=all(observables[k]['C_mm']['adjacent_2pct'] and observables[k]['h_mm']['adjacent_2pct']
                               for k in required)
