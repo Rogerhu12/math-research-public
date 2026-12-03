@@ -513,7 +513,23 @@ def main():
             result["levels"].append(rec);save()
             rec["whole_finite_map_bound"]=coarse_continuum(raw);save()
             rec["position"]=measure(raw,int(spec["angles"]),int(spec["radial"]),int(spec["waist_order"]),root,stem)
-            save();print("CLOSED_TRUE_POSITION_AND_WHOLE_COEFFICIENT_BOUND",json.dumps(rec),flush=True)
+            save()
+            if spec.get("directed_checks"):
+                import r938_directed_local_gram_of_the_one_closed_hermite_position as verifier
+                rec["local_directed_Gram"]=[]
+                with np.load(coeffpath,allow_pickle=False) as stored:
+                    definition={k:stored[k] for k in stored.files}
+                for setting in spec["directed_checks"]:
+                    bound=verifier.assess(definition,rec["position"],setting)
+                    frontier=bound.pop("open_rectangles",[])
+                    bound["open_rectangle_count"]=len(frontier)
+                    if frontier:
+                        path=root/(stem+"-open-rectangles-"+str(len(rec["local_directed_Gram"]))+".json")
+                        path.write_text(json.dumps(frontier)+"\n")
+                        bound["frontier_archive"]=dict(name=path.name,sha256=digest(path),bytes=path.stat().st_size)
+                    rec["local_directed_Gram"].append(bound);save()
+                    if bound["cover_passed"] or bound["proven_Gram_threshold_violation"]:break
+            print("CLOSED_TRUE_POSITION_AND_WHOLE_COEFFICIENT_BOUND",json.dumps(rec),flush=True)
         result["status"]="completed on the returned states";save()
     except Exception as exc:
         result.update(status="partial",error=repr(exc),traceback=traceback.format_exc());save()
