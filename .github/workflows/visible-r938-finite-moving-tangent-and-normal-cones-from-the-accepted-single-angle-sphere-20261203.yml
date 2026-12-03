@@ -1,0 +1,151 @@
+name: Fit finite tangent and ordered normal cones on the accepted material sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-finite-moving-tangent-and-normal-cones-from-the-accepted-single-angle-sphere-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/finite-moving-tangent-and-normal-ball-steps-from-the-accepted-single-angle-sphere-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  finite-physical-sphere:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 95
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/finite-moving-tangent-and-normal-ball-steps-from-the-accepted-single-angle-sphere-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_three_accepted_spatial_steps_with_finite_tangent_and_ordered_normal_cones.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_the_finite_metric_phase_and_covariant_curvature_cones_on_the_returned_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_ordered_physical_normal_balls_on_both_reflected_halves_of_an_affine_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_returned_spatial_sphere_with_one_integrable_material_clock_and_two_free_end_windows.py
+            /topics/visible-flex-new-mechanism/scripts/r938_exchange_metric_and_curvature_rays_after_varying_smooth_end_windows_and_one_global_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_both_true_cartesian_collars_and_the_integrable_angular_clock_on_one_bounded_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compute_one_positive_angular_clock_from_two_spectral_cones_on_the_same_cartesian_rings.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_signed_circulation_and_normal_speed_on_returned_complete_cartesian_latitudes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_release_a_whole_registered_donor_inside_the_actual_bounded_cartesian_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_mix_a_true_spatial_donor_into_a_convex_cartesian_control_net.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_actual_ordered_angle_chords_and_shared_metric_rays_on_a_control_net.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_one_bounded_control_surface_after_the_five_physical_Cartesian_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_a_free_Cartesian_control_net_between_two_actual_closed_surface_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_release_the_whole_Cartesian_bridge_from_the_actual_wide_cut_to_the_extended_positive_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_shared_velocity_frames_and_signed_curvatures_on_a_free_Cartesian_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_the_spatial_bridge_by_complete_latitude_velocity_and_curvature_equations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_velocity_and_curvature_of_a_complete_physical_latitude_in_equal_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_complete_wide_sphere_with_the_full_positive_disk_clamped_at_its_physical_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_positive_nonrotational_polar_disk_as_one_bounded_Cartesian_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_a_circle_orbit_tail_to_the_actual_wide_sphere_and_solve_its_physical_acceleration.py
+            /topics/visible-flex-new-mechanism/scripts/r938_upgrade_only_the_accepted_disk_trace_and_test_every_returned_spatial_latitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_same_shallow_Smyth_disk_by_radial_series_and_high_order_registered_transport.py
+            /topics/visible-flex-new-mechanism/computations/finite-moving-tangent-and-normal-ball-steps-from-the-accepted-single-angle-sphere-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the accepted joint position, all five maps and the shared physical metric
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          for ref in cfg['sources']:
+              b=(base/ref['path']).read_bytes()
+              assert sha(b)==ref['sha256']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==ref['blob']
+              compile(b,ref['path'],'exec')
+          for name in ('spatial','disk','width','bounded','joint_parent'):
+              pin=cfg[name] if name in ('bounded','joint_parent') else cfg['previous'][name]
+              folder=Path('returned')/name;folder.mkdir(parents=True)
+              z=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              with z.open('rb') as f:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==pin['zip_sha256']
+              with zipfile.ZipFile(z) as ar:
+                  manifest=[]
+                  files=[pin['summary']]
+                  if name=='bounded':files.append(pin['state'])
+                  if name=='joint_parent':files.extend([pin['state'],pin['clocks'],*pin['maps']])
+                  if name=='spatial':files.extend([pin['state'],*pin['maps']])
+                  if name=='disk':files.append(pin['field'])
+                  for ref in files:
+                      matches=[x for x in ar.infolist() if not x.is_dir() and Path(x.filename).name==ref['name']]
+                      assert len(matches)==1
+                      b=ar.read(matches[0]);h=sha(b)
+                      if 'sha256' in ref:assert h==ref['sha256'] and len(b)==ref['bytes']
+                      (folder/ref['name']).write_bytes(b)
+                      manifest.append(dict(name=ref['name'],bytes=len(b),sha256=h))
+              print('FINITE_CONE_PARENT',name,json.dumps(manifest),flush=True)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3
+      - name: Fit complete Cartesian fields and test the finite moving-tangent and normal-ball inequalities
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,subprocess,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);p=root/os.environ['CFG'];cfg=json.loads(p.read_bytes())
+          out=Path('spatial-results');out.mkdir();start=time.perf_counter_ns()
+          try:
+              code=subprocess.call([sys.executable,str(root/cfg['source']),'--config',str(p),'--input','returned','--out',str(out)],timeout=75*60)
+          except subprocess.TimeoutExpired:
+              code=124
+          doc=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],outer_ns=time.perf_counter_ns()-start,
+                   rc=code,source=cfg['sources'][0],config_sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+          sp=out/'summary.json'
+          if sp.exists():
+              raw=sp.read_bytes();d=json.loads(raw)
+              keys=('status','old_solves','old_LPs','old_line_searches','parent_state','five_layout_errors','whole_D_bound',
+                    'material_clock','cartesian_certificate','state','profile','final_frozen_common','science_ns','scope','exception','traceback')
+              doc.update({k:d[k] for k in keys if k in d},summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+              def metrics(v):
+                  return {k:v[k] for k in ('k','common','phase','flow','D_sample_lower','actual_merit','files','clocks') if k in v}
+              for k in ('old_metrics','final'):
+                  if k in d:doc[k]=metrics(d[k])
+              for k in ('final_separated_curvature',):
+                  if k in d:doc[k]=d[k]
+              stages=[]
+              for row in d.get('stages',[]):
+                  keep=('index','targets','frozen_common','old_merit','old_thickness_budget','initial_ordinal_pairs','selected',
+                        'selected_state','full_profile','profile_increment','accepted_finite_screen')
+                  q={k:row[k] for k in keep if k in row}
+                  q['exchanges']=[{k:z[k] for k in ('exchange','rows','status','message','epigraph','value','trust','direction',
+                          'working_material_sites','shared_stations','curvature_target','epsilon_target','ordered_target') if k in z}
+                          for z in row.get('exchanges',[])]
+                  q['trials']=[]
+                  for tr in row.get('trials',[]):
+                      entry={k:tr[k] for k in ('exchange','fraction','max_absolute_projection','failure','merit','thickness_budget','frozen_common') if k in tr}
+                      if 'metrics' in tr:entry['metrics']=metrics(tr['metrics'])
+                      if 'ordered_normals' in tr:
+                          entry['pair_read']={k:tr['ordered_normals'][k] for k in ('physical_pairs_above_floor','physical_pairs_below_floor','unresolved_zero_chords')}
+                      q['trials'].append(entry)
+                  stages.append(q)
+              doc['stages']=stages
+          (out/'receipt.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
+          print('RETURNED_FINITE_TANGENT_NORMAL_CONES '+json.dumps(doc,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: finite-tangent-and-normal-cones-${{ github.run_id }}-${{ github.run_attempt }}
+          path: spatial-results/
+          if-no-files-found: warn
+          retention-days: 7
