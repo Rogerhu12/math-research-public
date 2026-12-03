@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_original_A15_forward_to30_4f20805d.json",
+    "--plan-sha",
+    "86f1ed54a5fe102a50b6a34c579a63847ea3b11911563892aaa9294c7cec325c",
+    "--minutes",
+    "265",
+    "--max-steps",
+    "65"
+  ],
+  "name": "H060-L2-real-A15-forward-to-20-25-30",
+  "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py"
+}
