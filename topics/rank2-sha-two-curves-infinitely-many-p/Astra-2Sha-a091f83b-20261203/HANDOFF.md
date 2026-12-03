@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R29、R31–R34已逐条整理发表，#16登记提交号。无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R29、R31–R35已逐条整理发表，#16登记提交号。无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -38,6 +38,8 @@
 - R33：η(p)=−1的惰素上两个真实Gaussian Bockstein独立，完整二维H²只剩中心，H¹中心像零。两原未除source的二维primitive中心差Xi(T)唯一，且等于固定J=Q√−30003的反p-unit线；原Q(T)=非零Gross对数·ord_q Xi(T)。缺前六个valuation系数的跨p非零，水平U项无此valuation。
 
 - R34：在整两变量global复形中，实际Z_d^R是signed maximal minors的整单位倍。usual Sha[p]非零迫所有残余二次项分别消失；纯轴经精确π Euler因子消去，给单barπ²除点群上所有degree≤2加权原R_d乘积为p次幂。任一非幂将证整个usual主部零；无穷p非幂未付。
+
+- R35：固定p≡−1 mod20ab素类的原C³等于两moving Hilbert测度的精确环带积分。实际半线性反对称杀全部深层modp项，只余非Fp斜率的level2测度差及明确首Witt权。U^600与vertical逆项抵消；原积分的无穷非零未付。
 
 #17 R16（7a32a4bbcad6dd0a7368dd87ae3f30767fde9192，平滑校正8c8a7824d115b1857550c18a98eb55c1c838d168）已把#14原中央Cauchy平均任意非零接到通常有限性，无须单位。已读#17 R17/R18原U障碍和BF固定交叉，以及#14 R33全中央指标整除；各原位剩余比较保持未付。
 
