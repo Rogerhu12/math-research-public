@@ -1,13 +1,13 @@
 # Open：大振幅新机制
 
-## 2026-12-03 22:47 UTC 当前紧接（未完成）
+## 2026-12-03 23:13 UTC 当前紧接（未完成）
 
-1. 原g＋原硬圆扇的严格厚度排除已登记，不再重原九LS/22d878。主线为新的完整缓负肩、同一解析正盘及一张真实厚整桥；同闭族、全材料/全时共同g、全部有向法球、标记异像缺一不可。
-2. [16384同肩新层](notes/2026-12-03-47216830443-one-new-refinement-of-the-identical-relieved-shoulder.md)实际末fullθGram4.463e−7、κ3.39123、闭合约1e−12；8k→16k的Xuu差仍.77249/移位1.29772。正在run47219506625只做同g/同参数的32768新层，旧层不重演化。
-3. [六初形与首四步整桥](notes/2026-12-03-47219606984-six-whole-bridge-seeds-and-four-actual-physical-steps.md)run47219606984已完成。旧原形只接受首步1/16，持出Gram1.084/1.115、κ40.28/37.75及两向球仍失败。已付localized同H/L分支在两网κ8.03/8.46，Gram仅比原基准增约.00414而被原种子筛选拒；下一转此真实不同分支，作全纬等弧注册及新的完整物理步，不重6seed、12LP、28trial。线性目标0不代表有限双锥可行。
-4. 另一run47219835820/job144658839411从已接受2733闭面继续：固定Θ/真实领μ，同变XYZ和共享λ,p，用实际有限双锥、协变Hessian及反射/跨片法球。旧3步12trial全付。等官返后只接实际接受态；新增自由纬度注册须写在同一个固定目标(s,θ)度量上并验证全域反标，不能把改变工作坐标的pullback称为固定材料g。
-5. [全有向锥的二次冻结损失](results/R938-the-frozen-ordered-normal-and-metric-cones-lose-only-quadratic-room-near-a-true-thick-bridge.md)已严格覆盖任意小弦：真实Q、冻结切向损失L、弦线性化E满足sqrt(Q²+L²)+E≤1。真厚精确桥附近只损O(C²距离²)，但星形初体到目标的真实路径未有。global继续整体可行输入，包含真实正供体向外扩展的完整非圆平展段。
-6. 首寻允许一次选择共同参考；出现合格候选后冻结全部g、原材料及参数再精化。既有全q正盘、#21–23、C²等弧归一密度等已付不重。所有科学源、对象、成本和每小时真pull见[HANDOFF](HANDOFF.md)，完整未解量词见[GAPS](GAPS.md)。
+1. 同一新肩的[32768层](notes/2026-12-03-47219506625-the-next-fixed-shoulder-refinement-at-32768-angles.md)已完成：末全转角Gram1.30264e−9、κ3.39110，16→32k原站Xuu差.001916、移位仍.01717。这个有限出口可直接用于新整桥；没有连续C²误差证，暂不无理由再跑64k。
+2. [同一真盘到宽口的完整证明](results/R938-the-actual-nonrotational-spindle-disk-extends-isometrically-to-a-wide-ruled-rim-with-its-full-normal-tube.md)固定H1.218、δ=2^-38，把原P=.21解析盘真正延到P=.75；包含全部材料度量、自身有号管>.25及与负肩/下盘管的分离。现运行[47224463106](https://github.com/Rogerhu12/math-research-public/actions/runs/47224463106)：只读已付32k肩，新增128/256层真实taper/母线盘、五宽口镜截面转向容量、六完整初形和一新物理方向。未解的是整中桥的同g/厚度及全部跨片，不是宽盘自身。
+3. [.21口局部化两步](results/R938-the-complete-localized-bridge-after-two-material-arclength-steps-on-the-small-spindle-rim.md)已付12种子/8LP/12试幅；独立g .9347/.9353、κ7.922/8.996和负内球仍失败。先前原桥6种子/12LP/28试幅亦全付，均不重跑。新宽口是改变真实输入，不能把它称为原桥的同g精化。
+4. [另一闭面的有限锥两接受步](notes/2026-12-03-47219835820-two-accepted-finite-metric-and-normal-ball-steps-from-the-three-step-sphere.md)已存2a4c：固定已选轮廓g .368759、phase1.091508、κ5.659401；12LP/48trial全付。其后[双材料坐标实算47224526104](https://github.com/Rogerhu12/math-research-public/actions/runs/47224526104/job/144675195370)又有6LP/18trial，接受.2/.5，末1aec9b74在824实际新纬上g .362554、phase1.026707、κ5.608509。新位置atlas须与旧2a4c分列：零态X差.0001331、Xtt差.92495。当前曲率峰t=.3397在自由场.368之前，必须真实释放此处；两向法球仍有内穿，不能停在改善度量。
+5. 该双坐标首发的非极参考由一次正样条定义并冻结，但有限盘Parseval周长没有自动给真极p'(0)=1。下一先以明确圆极领p=sin(ωr)/ω补成正规目标，并只消费已付1aec9b74，作新极区/必要连续极Gram读数，不重复六LP和十八试幅。之后把这一完整g固定；任一换g都明确记为新目标。用[双坐标有限凸门](results/a-finite-convex-metric-step-for-both-material-coordinates-of-one-registered-sphere.md)时，真正F=X∘Ψ⁻¹、同纬比较必须反解到同一个新径标签。
+6. 原g硬扇严格排除、全q盘、#21–23、C²等弧密度和全部旧科学均已登记，不重做。全有向锥二次损失只给真厚解附近局部完备，仍未证明当前初体能到达目标。最终须同一完整闭族、全材料/全时间共同g、全部法管和固定标记异像，按README完成后继续.5D。实际同步及对象入口见[HANDOFF](HANDOFF.md)，整体缺口见[GAPS](GAPS.md)。
 
 **进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。** [GAPS](GAPS.md)记录三个尚未核销的整体缺口；[HANDOFF](HANDOFF.md)记录实际双库pull、已读规矩和当前真实输入。此前完整清单存入[本次归档](notes/2026-12-03-open-before-the-true-J12-hard-trace-and-full-position-affine-routes.md)，并串接所有旧open；归档不撤结论、不把未解整体问题算完成。旧计算与已登记结论不得重复。
 
