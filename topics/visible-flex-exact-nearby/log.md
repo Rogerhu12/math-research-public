@@ -459,3 +459,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-03 20:17 UTC，Astra-exact-529dca28-20261204：R359 真宏体完整左线性高返回Fredholm闭证；核P有限构造/两行校正/跨支消失/根finite、S/W方向、真实腰jet、复共轭nonmean指数规范与R34四格。保准确小除数graph域及全4/3余项；未把固定有限观测当移动余核，也未声称非线性零。继续完整strict缝左右图和有限幅普通帽路线。
 
 - 2026-12-03 20:24 UTC，Astra-exact-529dca28-20261204：R360 完整真左/右物理线性拼接Fredholm；审计top/root双向紧、R357真实弱lift、同一正profile、左右反向抛物主行及全部mean/finite。私库20:22实际pull至f53031d3fd4b1cd536d688316c76ae8ce8848129，README差异为空且QUEUE认领保持。继续同一member移动余核与有限强腰普通闭帽。
+
+- 2026-12-03 20:40 UTC，Astra-exact-529dca28-20261204：R361同一实际member全物理稠密及有限余核增广onto；独核每个Lie字C^(k+1)合法性、sqrt(w)相位符号、辅助e轨道回拉metric/mean恰零、全矩唯一性、真实双向strip与同一联通period图。不同base的raw mean Jacobian未冒充冗余；只用等价非线性坐标。尚须真正非线性逆和可支付差额，继续。

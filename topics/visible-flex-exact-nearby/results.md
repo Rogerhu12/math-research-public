@@ -622,3 +622,5 @@
 - [R359. 原宏幅真平腰的完整线性Fredholm高返回](results/R359-genuine-macroscopic-planar-waist-linear-Fredholm-return.md)：R357真两端/负接收校正全Airy双行，真root有限常数0与腰shear0保全，完整β=−X/4可避四根危险格；余项得4/3角增益，小除数graph域上compact perturbation，只余有限kernel/cokernel。未解实际有限行/左右帽非线性。
 
 - [R360. 两个真实宏幅侧的完整物理线性拼接为Fredholm](results/R360-full-physical-linear-matching-of-the-actual-macroscopic-sides-is-Fredholm.md)：左准确小除数graph域、右定独立height全帽；top↔root两方向紧性由真R357/严格正内正则付清，剩余主符号为(gL−gR)−(kL+kR)J，全部finite/mean/period保留。未消实际移动余核，未授非线性零。
+
+- [R361. 同一真实宏幅member消其移动有限余核](results/R361-one-actual-phase-fixed-member-controls-its-moving-finite-cokernel.md)：早负窗C^k且无任何C^(k+1)开段的实际径向metric使所有真对偶switching Lie字消失，sqrt(a″)先剥离phase；辅助真实短轨道/精确holonomy/全频Wronskian迫同一个初covector为零。全物理period图上稠密，R360同一背景有限增广线性onto；未给非线性半径或旧差额纠正。
