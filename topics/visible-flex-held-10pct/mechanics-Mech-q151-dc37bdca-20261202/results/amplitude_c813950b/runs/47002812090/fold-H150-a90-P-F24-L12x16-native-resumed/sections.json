@@ -1,0 +1,429 @@
+{
+  "source": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+  "run": "47002812090",
+  "alpha_deg": 90,
+  "size": "H150",
+  "mesh": {
+    "name": "P-F24-L12x16",
+    "order": 1,
+    "n_meridian": 12,
+    "n_angular": 16,
+    "quad": 4,
+    "source_stride": 8,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "gauge_n_angle": 1024,
+    "control_n_angle": 1024
+  },
+  "seed_sha256": "1cd6c05d1df49463c17ce094d1955b6ef71370c9f42a817063d4069e8422f2a2",
+  "control_signature": "polar_caps/cap1024/ring1024",
+  "native_quadrature": {
+    "angular_rule": "cell_gauss",
+    "angular_cells": 64,
+    "angular_order": 4,
+    "radial_common_n": 48,
+    "peak_n_angle": 512
+  },
+  "scope": "Intermediate native fixed-C equilibria and their native Schur curvatures",
+  "sections": [
+    {
+      "C_mm": 7.646247559249808,
+      "h_mm": 0.05722528513754533,
+      "force_N": -0.003040654101680495,
+      "U_J": 0.00014251817123088218,
+      "projected_residual": 5.694591143369163e-07,
+      "constraint_inf": 3.559208361648852e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 0.0002979590391969696,
+      "state": {
+        "file": "section_000.npy",
+        "sha256": "d09fc2ea258812dac6eb4e39a35a2430f157920bee539f5c3422bb583e638c32",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.6518135643840175,
+      "h_mm": 0.05722528513754533,
+      "force_N": -0.0030387798134253754,
+      "U_J": 0.00014250125187199912,
+      "projected_residual": 5.749278751439628e-07,
+      "constraint_inf": 1.065807442585324e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 0.00037548867340253414,
+      "rms_step_mm": 0.002410453373490247,
+      "state": {
+        "file": "section_001.npy",
+        "sha256": "e8466d11996c29c960c435010c7793d13408b4425660ffff670bb259d6948030",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.640681554115599,
+      "h_mm": 0.05722528513754533,
+      "force_N": -0.003042098087155582,
+      "U_J": 0.0001425350998222172,
+      "projected_residual": 5.6405261737783e-07,
+      "constraint_inf": 3.552713678800501e-15,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 0.00022087076194911778,
+      "rms_step_mm": 0.002410554016202816,
+      "state": {
+        "file": "section_002.npy",
+        "sha256": "a02250609ea5d72423b323224ecc6244703358b1c6aba0c583dbaaf1f9ecbdfa",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.646247559249808,
+      "h_mm": 0.05740128513754533,
+      "force_N": -0.002958694302062436,
+      "U_J": 0.00014373213473615446,
+      "projected_residual": 5.703607212094189e-07,
+      "constraint_inf": 1.6755391313837525e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 0.00030676280281864064,
+      "rms_step_mm": 8.193535620433142e-07,
+      "state": {
+        "file": "section_003.npy",
+        "sha256": "e3a35e4f921d014558c89510bbb2f5b8a618c489a176710511684e8113769957",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.646247559249808,
+      "h_mm": 0.05704928513754533,
+      "force_N": -0.0031217753007012133,
+      "U_J": 0.0001413113312114856,
+      "projected_residual": 5.685548893814999e-07,
+      "constraint_inf": 2.819156034037759e-19,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 0.00028922770590159784,
+      "rms_step_mm": 8.168894519282999e-07,
+      "state": {
+        "file": "section_004.npy",
+        "sha256": "dcf5012979f91c64c0511ce790a4591cd19eb150bd5b2c425e37bda8bce18b32",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.60420121793977,
+      "h_mm": 0.06312704589731195,
+      "force_N": 0.0001680154586327647,
+      "U_J": 0.00018724151641128994,
+      "projected_residual": 5.579074760695577e-07,
+      "constraint_inf": 1.1823508002229895e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 1.837148581778498e-06,
+      "rms_step_mm": 0.018196811781523402,
+      "state": {
+        "file": "section_005.npy",
+        "sha256": "478dc300571b86993d3c0f72033010bc897787c6664c754edca1c662135f1827",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.6097672230739795,
+      "h_mm": 0.06312704589731195,
+      "force_N": 0.00016825431950049703,
+      "U_J": 0.00018724245196541508,
+      "projected_residual": 5.631614346775774e-07,
+      "constraint_inf": 3.332614396391955e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 8.396252003865315e-05,
+      "rms_step_mm": 0.0024083752080138344,
+      "state": {
+        "file": "section_006.npy",
+        "sha256": "ef8b5a6f8bc46be72fa8aae6f69c26f0dd2c47c9ded911ea7f677c8dc9750e8f",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.5986352128055605,
+      "h_mm": 0.06312704589731195,
+      "force_N": 0.00016823239054097945,
+      "U_J": 0.00018724058091572728,
+      "projected_residual": 5.527141039174884e-07,
+      "constraint_inf": 3.552713678800501e-15,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": -7.981429458741232e-05,
+      "rms_step_mm": 0.002408044510036676,
+      "state": {
+        "file": "section_007.npy",
+        "sha256": "93e9cfdb046a7794be00b8e31e17435716a334b787faa2e4a9e17c87931d8859",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.60420121793977,
+      "h_mm": 0.06330304589731195,
+      "force_N": 0.00027914954082095233,
+      "U_J": 0.00018870235098688903,
+      "projected_residual": 5.587200326868513e-07,
+      "constraint_inf": 1.1160134998522408e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 1.1380031490431268e-05,
+      "rms_step_mm": 8.98850855454673e-07,
+      "state": {
+        "file": "section_008.npy",
+        "sha256": "4a7137dd0ff0a33e58e8ae39f57bced548ecdb72ddd4f8645f26a0012e165c0f",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.60420121793977,
+      "h_mm": 0.06295104589731196,
+      "force_N": 5.7803095490736184e-05,
+      "U_J": 0.00018578850103320686,
+      "projected_residual": 5.570921043669086e-07,
+      "constraint_inf": 4.04938997240944e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": -7.626304508911501e-06,
+      "rms_step_mm": 8.964100518777296e-07,
+      "state": {
+        "file": "section_009.npy",
+        "sha256": "fec811771cc00ff76d2e9e2cd918cc8d58ffa5c26bccab90c093948ecb3de9c0",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.605050521892565,
+      "h_mm": 0.062861591874086,
+      "force_N": 2.1336567162394415e-06,
+      "U_J": 0.0001850529811456101,
+      "projected_residual": 5.574460956954509e-07,
+      "constraint_inf": 4.83272269901267e-19,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 4.0556089630954096e-08,
+      "rms_step_mm": 0.0003673918363261398,
+      "state": {
+        "file": "section_010.npy",
+        "sha256": "f1c7f0a5c427dc93e6b7156efbf616910a942ec0de786f19fa0c29bd65faa2c9",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.6106165270267745,
+      "h_mm": 0.062861591874086,
+      "force_N": 2.361723102694323e-06,
+      "U_J": 0.0001850529933714123,
+      "projected_residual": 5.627278572168343e-07,
+      "constraint_inf": 1.591358647911976e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 8.188175702017446e-05,
+      "rms_step_mm": 0.0024084258619831607,
+      "state": {
+        "file": "section_011.npy",
+        "sha256": "5d3ba67737b26e4747f80de2b6b442b99be7ced48937437fd4b83e9936e56a31",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.599484516758356,
+      "h_mm": 0.062861591874086,
+      "force_N": 2.359799040579097e-06,
+      "U_J": 0.00018505296892270558,
+      "projected_residual": 5.522827943739118e-07,
+      "constraint_inf": 2.1607934995312142e-19,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": -8.132846018145203e-05,
+      "rms_step_mm": 0.0020407036113512357,
+      "state": {
+        "file": "section_012.npy",
+        "sha256": "177f05500118a43bfb35a5718136dc3cfbf9a6fdf37314706709304efbbcdab8",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.605050521892565,
+      "h_mm": 0.063037591874086,
+      "force_N": 0.00011188655171970236,
+      "U_J": 0.00018650212389125631,
+      "projected_residual": 5.582619332183555e-07,
+      "constraint_inf": 1.9658556193964914e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 9.499685242541857e-06,
+      "rms_step_mm": 0.00036754049490524316,
+      "state": {
+        "file": "section_013.npy",
+        "sha256": "3ecfd169de2a061fd74f4fa932b0ae7d0405a3e59c09f819461f095c66d6f76b",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.605050521892565,
+      "h_mm": 0.06268559187408601,
+      "force_N": -0.00010670133122361281,
+      "U_J": 0.00018361162550243552,
+      "projected_residual": 5.566573692847107e-07,
+      "constraint_inf": 3.552713678800501e-15,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": -9.339467215026006e-06,
+      "rms_step_mm": 8.927852756677287e-07,
+      "state": {
+        "file": "section_014.npy",
+        "sha256": "8d650fb7f94c65ad129f98a15af54ad06d7aaf2693392d8b3a525b78b4b9b9be",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.605060297182335,
+      "h_mm": 0.06285815625933708,
+      "force_N": 3.6139609303110054e-10,
+      "U_J": 0.0001850247706577022,
+      "projected_residual": 5.574670294100882e-07,
+      "constraint_inf": 1.4110493437331683e-18,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 8.583506125530995e-12,
+      "rms_step_mm": 4.226641995001653e-06,
+      "state": {
+        "file": "section_015.npy",
+        "sha256": "27e33c9169257c7ed42f50785d01fddca74cd92c2609286fc3a51c61fefe95b6",
+        "coefficients": 574
+      },
+      "requires_current_native_recheck": true
+    }
+  ]
+}

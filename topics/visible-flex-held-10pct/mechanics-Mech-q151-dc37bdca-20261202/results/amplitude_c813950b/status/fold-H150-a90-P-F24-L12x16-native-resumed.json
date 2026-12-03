@@ -2,10 +2,25 @@
   "run_id": "47002812090",
   "source_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
   "label": "fold-H150-a90-P-F24-L12x16-native-resumed",
-  "stage": "start",
-  "at_utc": "2026-12-03T01:39:49.382997+00:00",
+  "stage": "progress",
+  "at_utc": "2026-12-03T01:43:09.610309+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
-  "hashes": {},
-  "copied_small_files": []
+  "hashes": {
+    "progress.json": "2ae5c5ab13b89b0659e2c1a802251c2a814eb04ce1ef41c5dec66dd2524185ab",
+    "resume_inputs.json": "26d05b50aa02f66db6616d7ee85b9d283415ee4ee6abec35bcdaa3edcd592cb7",
+    "sections.json": "7e8e96f93a442948d0a87a25c09e6ddd25f64f53026faba64e5cea54abc725f0",
+    "seed_from_A.json": "1cd6c05d1df49463c17ce094d1955b6ef71370c9f42a817063d4069e8422f2a2",
+    "terminal_zip_tables.json": "61c54338effdf92b87d837121809eccd5e3290fdd83d75b9fed6002c9cf73260",
+    "states/seed_0.npy": "a97da245c66d5c94f4dd1b444c202b39b8bdf268ec42fdcf40f9afac828cd7ad",
+    "states/seed_1.npy": "aac660829bf14a0af1d04cce81f461e63696aed32c4b7b16632ccaadd95a64d2",
+    "states/seed_2.npy": "2c9dfbc1a0d78c4966ee531f9ab554f0583c6eb183a8c747c89ef96970e02bb6"
+  },
+  "copied_small_files": [
+    "progress.json",
+    "resume_inputs.json",
+    "sections.json",
+    "seed_from_A.json",
+    "terminal_zip_tables.json"
+  ]
 }

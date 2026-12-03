@@ -1,0 +1,19 @@
+{
+  "run_id": "47002812090",
+  "source_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
+  "case": "H150",
+  "level": "P-F24-L12x16",
+  "mode": "fold",
+  "label": "fold-H150-a90-P-F24-L12x16-native-resumed",
+  "at_utc": "2026-12-03T01:43:09.562680+00:00",
+  "elapsed_s": 180.120332992,
+  "process_returncode": null,
+  "output_lines": 4,
+  "last_output": [
+    "native_grid_verified f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477 87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3 verified_original_cap_witness",
+    "{\"stage\": \"from_full_seed\", \"fraction\": 1.0, \"force\": 0.016682477598448334, \"residual\": 1.2666839475533753e-06}",
+    "{\"stage\": \"from_full_seed\", \"fraction\": 0.9258596041888432, \"force\": 0.001013209674354624, \"residual\": 1.1578102338791461e-09}",
+    "{\"stage\": \"from_full_seed\", \"fraction\": 0.8517192083776862, \"force\": -0.003041919538764759, \"residual\": 7.022285502163941e-10}"
+  ],
+  "status": "progress only; not acceptance"
+}
