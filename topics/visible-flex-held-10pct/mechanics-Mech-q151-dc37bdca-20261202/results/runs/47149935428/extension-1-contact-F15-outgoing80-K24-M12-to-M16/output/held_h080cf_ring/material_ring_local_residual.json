@@ -1,0 +1,771 @@
+{
+  "schema": "q151-held-outer-skin-background-residual-at-actual-pressure-peaks-v1",
+  "producer_sha256": "ff836c8ad5dff3b7f781e894482aea15d5a395bddb1f54e4192c16624b1ab5cd",
+  "source": {
+    "run": "47136847566",
+    "case": "contact-H080-compliant-free-270-source-and-actual-K24-pair",
+    "source_sha": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91",
+    "receipt_path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/run.json",
+    "receipt_sha256": "a1d5400633132ee6c32f34186e30b364ca35030a9656bc997f09309480aa6256",
+    "artifact_id": 15744614643,
+    "zip_bytes": 6158292,
+    "zip_sha256": "04e6040f4b4083ac7313ca1ca7fdb5efb10942086325977b3a1d7dc53bb8f8a6",
+    "worker_sha256": "d28013eaac8f7245eb03754dfc0b2b861646c8f9c198f1f81b941dbec483b97e",
+    "summary_member": "compliant_source_summary.json",
+    "summary_sha256": "f3e30b03f0a32b377dfc345f90427bcc0fb5be6613391c1900b37fb7bfebebb5",
+    "endpoint": "states/daa5aa8b9f56ecda4e4e3a9f38dc3780c30b7f2f8d4a84ad6bf7e1791863a860.npz",
+    "endpoint_sha256": "daa5aa8b9f56ecda4e4e3a9f38dc3780c30b7f2f8d4a84ad6bf7e1791863a860",
+    "x_sha256": "7f3c6feedbae4bfc7941a047adb434cda3655dcbab39705c9629ca863e935c88",
+    "d_sha256": "33f7d64755598eff62432a8fa33bc108112955ab1a6518cb3c7d0cb1206cda16"
+  },
+  "plan_sha256": "b61853a742a1deb23ed49f6d476f3cf269aa19258535922c398154fd4e76d3d0",
+  "new_equilibria": 0,
+  "new_source_integrals": 0,
+  "independent_finger_travel_mm": [
+    9.987480428137989,
+    9.987480428135418
+  ],
+  "two_component_amplitude_ratio": 0.1102512230579482,
+  "readings": {
+    "plus": {
+      "pressure_peak_material": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.011227794642981143,
+        "u": 3.141592653589793
+      },
+      "peak_overlap_mm": 0.05042724109322094,
+      "phase_family_inward_mm": 8.328323371747222,
+      "current_outer_body_mm": [
+        -62.23167990596217,
+        2.402578763228327e-11,
+        0.05661670374450016
+      ],
+      "ring_levels": {
+        "256": {
+          "angular_nodes": 256,
+          "actual_touch_nodes_each": [
+            1,
+            1
+          ],
+          "fits": {
+            "all_ring_m2": {
+              "retained_nodes": 256,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2223439570133032,
+                1.1313048473078359e-12,
+                -2.7679452179314493e-11,
+                7.817350492413933,
+                2.274205871286785e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2223439570133032,
+                -1.1313048473078393e-12,
+                7.817350492413933
+              ],
+              "largest_to_smallest_singular_value": 1.414213562373095,
+              "background_inward_mm": 6.595006535399499,
+              "residual_inward_mm": 1.7333168363477238,
+              "rms_of_fit_on_retained_arc_mm": 0.8875286930078223
+            },
+            "all_ring_m4": {
+              "retained_nodes": 256,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.2223439570133032,
+                1.1328160631762785e-12,
+                -2.7679587491930426e-11,
+                7.817350492413933,
+                2.274088686486586e-11,
+                1.0457619604622706e-13,
+                -3.299220111405258e-12,
+                1.2048616760029465,
+                6.916892582836406e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2223439570133032,
+                -1.132816063176282e-12,
+                7.817350492413933,
+                -1.0457619604622827e-13,
+                1.2048616760029465
+              ],
+              "largest_to_smallest_singular_value": 1.4142135623730954,
+              "background_inward_mm": 7.799868211402339,
+              "residual_inward_mm": 0.5284551603448833,
+              "rms_of_fit_on_retained_arc_mm": 0.2487194237727666
+            },
+            "outside_both_active_pads_m2": {
+              "retained_nodes": 254,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2362104917040861,
+                1.1306511282782594e-12,
+                -2.7679155825135045e-11,
+                7.789617423032373,
+                2.274212197473955e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2362104917040861,
+                -1.1306511282782629e-12,
+                7.789617423032373
+              ],
+              "largest_to_smallest_singular_value": 1.420077815894309,
+              "background_inward_mm": 6.553406931327157,
+              "residual_inward_mm": 1.774916440420066,
+              "rms_of_fit_on_retained_arc_mm": 0.8773170743110458
+            },
+            "outside_both_active_pads_m4": {
+              "retained_nodes": 254,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.2266403404307413,
+                1.1315393066979595e-12,
+                -2.7678448936256746e-11,
+                7.808757725579063,
+                2.2742178178212694e-11,
+                1.0530349749292592e-13,
+                -3.2989535038785576e-12,
+                1.196268909168068,
+                6.91635022833459e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2266403404307413,
+                -1.131539306697963e-12,
+                7.808757725579063,
+                -1.0530349749292713e-13,
+                1.196268909168068
+              ],
+              "largest_to_smallest_singular_value": 1.431747177039327,
+              "background_inward_mm": 7.778386294315152,
+              "residual_inward_mm": 0.5499370774320704,
+              "rms_of_fit_on_retained_arc_mm": 0.24507167421918755
+            }
+          }
+        },
+        "512": {
+          "angular_nodes": 512,
+          "actual_touch_nodes_each": [
+            3,
+            3
+          ],
+          "fits": {
+            "all_ring_m2": {
+              "retained_nodes": 512,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2223439570133037,
+                1.1306511282782594e-12,
+                -2.7679211808572837e-11,
+                7.817350492413938,
+                2.2743944686863037e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2223439570133037,
+                -1.1306511282782629e-12,
+                7.817350492413938
+              ],
+              "largest_to_smallest_singular_value": 1.4142135623730951,
+              "background_inward_mm": 6.595006535399504,
+              "residual_inward_mm": 1.7333168363477185,
+              "rms_of_fit_on_retained_arc_mm": 0.8875286930078212
+            },
+            "all_ring_m4": {
+              "retained_nodes": 512,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.2223439570133037,
+                1.1317613513028846e-12,
+                -2.7680971982381942e-11,
+                7.817350492413938,
+                2.2741772157165802e-11,
+                1.0704154619567402e-13,
+                -3.2993666960674315e-12,
+                1.2048616760029465,
+                6.913966561113232e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2223439570133037,
+                -1.131761351302888e-12,
+                7.817350492413938,
+                -1.0704154619567523e-13,
+                1.2048616760029465
+              ],
+              "largest_to_smallest_singular_value": 1.414213562373095,
+              "background_inward_mm": 7.799868211402342,
+              "residual_inward_mm": 0.5284551603448806,
+              "rms_of_fit_on_retained_arc_mm": 0.24871942377276496
+            },
+            "outside_both_active_pads_m2": {
+              "retained_nodes": 506,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2433651681932003,
+                1.1306511282782594e-12,
+                -2.7678682196159068e-11,
+                7.775316505620168,
+                2.2742165244408787e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2433651681932003,
+                -1.1306511282782629e-12,
+                7.775316505620168
+              ],
+              "largest_to_smallest_singular_value": 1.4232641444073657,
+              "background_inward_mm": 6.531951337425837,
+              "residual_inward_mm": 1.7963720343213856,
+              "rms_of_fit_on_retained_arc_mm": 0.8719136353693182
+            },
+            "outside_both_active_pads_m4": {
+              "retained_nodes": 506,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.2289021663975828,
+                1.1315393066979595e-12,
+                -2.767624494003248e-11,
+                7.804236703495921,
+                2.2741902640839704e-11,
+                1.0542821474428691e-13,
+                -3.299352426704111e-12,
+                1.1917557750524141,
+                6.9133689869657846e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2289021663975828,
+                -1.131539306697963e-12,
+                7.804236703495921,
+                -1.0542821474428812e-13,
+                1.1917557750524141
+              ],
+              "largest_to_smallest_singular_value": 1.4412240364051674,
+              "background_inward_mm": 7.767090312149515,
+              "residual_inward_mm": 0.5612330595977078,
+              "rms_of_fit_on_retained_arc_mm": 0.24310199576343225
+            }
+          }
+        },
+        "1024": {
+          "angular_nodes": 1024,
+          "actual_touch_nodes_each": [
+            5,
+            5
+          ],
+          "fits": {
+            "all_ring_m2": {
+              "retained_nodes": 1024,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.222343957013303,
+                1.13420384195706e-12,
+                -2.7681719173847682e-11,
+                7.817350492413936,
+                2.274228759188458e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.222343957013303,
+                -1.1342038419570634e-12,
+                7.817350492413936
+              ],
+              "largest_to_smallest_singular_value": 1.4142135623730951,
+              "background_inward_mm": 6.595006535399499,
+              "residual_inward_mm": 1.7333168363477238,
+              "rms_of_fit_on_retained_arc_mm": 0.887528693007821
+            },
+            "all_ring_m4": {
+              "retained_nodes": 1024,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.222343957013303,
+                1.1333156635373598e-12,
+                -2.7679076520172594e-11,
+                7.817350492413935,
+                2.2740664903787227e-11,
+                1.062501651231318e-13,
+                -3.2994031790395204e-12,
+                1.2048616760029451,
+                6.914322800724152e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.222343957013303,
+                -1.1333156635373632e-12,
+                7.817350492413935,
+                -1.0625016512313301e-13,
+                1.2048616760029451
+              ],
+              "largest_to_smallest_singular_value": 1.4142135623730956,
+              "background_inward_mm": 7.799868211402337,
+              "residual_inward_mm": 0.528455160344885,
+              "rms_of_fit_on_retained_arc_mm": 0.2487194237727651
+            },
+            "outside_both_active_pads_m2": {
+              "retained_nodes": 1014,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2397623765911145,
+                1.1288747714388592e-12,
+                -2.7679229163025036e-11,
+                7.7825188954466595,
+                2.274223792217729e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2397623765911145,
+                -1.1288747714388626e-12,
+                7.7825188954466595
+              ],
+              "largest_to_smallest_singular_value": 1.4216479199940513,
+              "background_inward_mm": 6.542756518854416,
+              "residual_inward_mm": 1.7855668528928064,
+              "rms_of_fit_on_retained_arc_mm": 0.8746540893946563
+            },
+            "outside_both_active_pads_m4": {
+              "retained_nodes": 1014,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.227757192209867,
+                1.1306511282782594e-12,
+                -2.7677804151633112e-11,
+                7.80652564993285,
+                2.2742316843206426e-11,
+                1.0675829249126233e-13,
+                -3.2996519902882404e-12,
+                1.19404171642487,
+                6.914125470212079e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.227757192209867,
+                -1.1306511282782629e-12,
+                7.80652564993285,
+                -1.0675829249126354e-13,
+                1.19404171642487
+              ],
+              "largest_to_smallest_singular_value": 1.436417256561933,
+              "background_inward_mm": 7.772810174146616,
+              "residual_inward_mm": 0.5555131976006065,
+              "rms_of_fit_on_retained_arc_mm": 0.24410869464570126
+            }
+          }
+        }
+      },
+      "adjacent_ring_quadrature": {
+        "256_to_512": {
+          "all_ring_m2": {
+            "absolute_difference_mm": 5.329070518200751e-15,
+            "relative_to_fine": 3.0744930219622543e-15
+          },
+          "all_ring_m4": {
+            "absolute_difference_mm": 2.6645352591003757e-15,
+            "relative_to_fine": 5.042121752319432e-15
+          },
+          "outside_both_active_pads_m2": {
+            "absolute_difference_mm": 0.02145559390131968,
+            "relative_to_fine": 0.0119438476503699
+          },
+          "outside_both_active_pads_m4": {
+            "absolute_difference_mm": 0.01129598216563732,
+            "relative_to_fine": 0.020127079067178057
+          }
+        },
+        "512_to_1024": {
+          "all_ring_m2": {
+            "absolute_difference_mm": 5.329070518200751e-15,
+            "relative_to_fine": 3.0744930219622448e-15
+          },
+          "all_ring_m4": {
+            "absolute_difference_mm": 4.440892098500626e-15,
+            "relative_to_fine": 8.403536253865649e-15
+          },
+          "outside_both_active_pads_m2": {
+            "absolute_difference_mm": 0.010805181428579225,
+            "relative_to_fine": 0.006051401218091439
+          },
+          "outside_both_active_pads_m4": {
+            "absolute_difference_mm": 0.005719861997101283,
+            "relative_to_fine": 0.010296536647206091
+          }
+        }
+      }
+    },
+    "minus": {
+      "pressure_peak_material": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.011227794642981143,
+        "u": 0.0
+      },
+      "peak_overlap_mm": 0.050427241093219166,
+      "phase_family_inward_mm": 8.328323371749805,
+      "current_outer_body_mm": [
+        62.23167990595958,
+        2.6747387860172794e-11,
+        0.056616703742329924
+      ],
+      "ring_levels": {
+        "256": {
+          "angular_nodes": 256,
+          "actual_touch_nodes_each": [
+            1,
+            1
+          ],
+          "fits": {
+            "all_ring_m2": {
+              "retained_nodes": 256,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2223439570133032,
+                1.1313048473078359e-12,
+                -2.7679452179314493e-11,
+                7.817350492413933,
+                2.274205871286785e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2223439570133032,
+                1.1313048473078359e-12,
+                7.817350492413933
+              ],
+              "largest_to_smallest_singular_value": 1.414213562373095,
+              "background_inward_mm": 6.595006535401761,
+              "residual_inward_mm": 1.7333168363480445,
+              "rms_of_fit_on_retained_arc_mm": 0.8875286930078223
+            },
+            "all_ring_m4": {
+              "retained_nodes": 256,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.2223439570133032,
+                1.1328160631762785e-12,
+                -2.7679587491930426e-11,
+                7.817350492413933,
+                2.274088686486586e-11,
+                1.0457619604622706e-13,
+                -3.299220111405258e-12,
+                1.2048616760029465,
+                6.916892582836406e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2223439570133032,
+                1.1328160631762785e-12,
+                7.817350492413933,
+                1.0457619604622706e-13,
+                1.2048616760029465
+              ],
+              "largest_to_smallest_singular_value": 1.4142135623730954,
+              "background_inward_mm": 7.799868211404814,
+              "residual_inward_mm": 0.5284551603449916,
+              "rms_of_fit_on_retained_arc_mm": 0.2487194237727666
+            },
+            "outside_both_active_pads_m2": {
+              "retained_nodes": 254,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2362104917040861,
+                1.1306511282782594e-12,
+                -2.7679155825135045e-11,
+                7.789617423032373,
+                2.274212197473955e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2362104917040861,
+                1.1306511282782594e-12,
+                7.789617423032373
+              ],
+              "largest_to_smallest_singular_value": 1.420077815894309,
+              "background_inward_mm": 6.553406931329418,
+              "residual_inward_mm": 1.7749164404203874,
+              "rms_of_fit_on_retained_arc_mm": 0.8773170743110458
+            },
+            "outside_both_active_pads_m4": {
+              "retained_nodes": 254,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.2266403404307413,
+                1.1315393066979595e-12,
+                -2.7678448936256746e-11,
+                7.808757725579063,
+                2.2742178178212694e-11,
+                1.0530349749292592e-13,
+                -3.2989535038785576e-12,
+                1.196268909168068,
+                6.91635022833459e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2266403404307413,
+                1.1315393066979595e-12,
+                7.808757725579063,
+                1.0530349749292592e-13,
+                1.196268909168068
+              ],
+              "largest_to_smallest_singular_value": 1.431747177039327,
+              "background_inward_mm": 7.7783862943176265,
+              "residual_inward_mm": 0.5499370774321788,
+              "rms_of_fit_on_retained_arc_mm": 0.24507167421918755
+            }
+          }
+        },
+        "512": {
+          "angular_nodes": 512,
+          "actual_touch_nodes_each": [
+            3,
+            3
+          ],
+          "fits": {
+            "all_ring_m2": {
+              "retained_nodes": 512,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2223439570133037,
+                1.1306511282782594e-12,
+                -2.7679211808572837e-11,
+                7.817350492413938,
+                2.2743944686863037e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2223439570133037,
+                1.1306511282782594e-12,
+                7.817350492413938
+              ],
+              "largest_to_smallest_singular_value": 1.4142135623730951,
+              "background_inward_mm": 6.595006535401765,
+              "residual_inward_mm": 1.73331683634804,
+              "rms_of_fit_on_retained_arc_mm": 0.8875286930078212
+            },
+            "all_ring_m4": {
+              "retained_nodes": 512,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.2223439570133037,
+                1.1317613513028846e-12,
+                -2.7680971982381942e-11,
+                7.817350492413938,
+                2.2741772157165802e-11,
+                1.0704154619567402e-13,
+                -3.2993666960674315e-12,
+                1.2048616760029465,
+                6.913966561113232e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2223439570133037,
+                1.1317613513028846e-12,
+                7.817350492413938,
+                1.0704154619567402e-13,
+                1.2048616760029465
+              ],
+              "largest_to_smallest_singular_value": 1.414213562373095,
+              "background_inward_mm": 7.79986821140482,
+              "residual_inward_mm": 0.5284551603449854,
+              "rms_of_fit_on_retained_arc_mm": 0.24871942377276496
+            },
+            "outside_both_active_pads_m2": {
+              "retained_nodes": 506,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2433651681932003,
+                1.1306511282782594e-12,
+                -2.7678682196159068e-11,
+                7.775316505620168,
+                2.2742165244408787e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2433651681932003,
+                1.1306511282782594e-12,
+                7.775316505620168
+              ],
+              "largest_to_smallest_singular_value": 1.4232641444073657,
+              "background_inward_mm": 6.531951337428098,
+              "residual_inward_mm": 1.7963720343217071,
+              "rms_of_fit_on_retained_arc_mm": 0.8719136353693182
+            },
+            "outside_both_active_pads_m4": {
+              "retained_nodes": 506,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.2289021663975828,
+                1.1315393066979595e-12,
+                -2.767624494003248e-11,
+                7.804236703495921,
+                2.2741902640839704e-11,
+                1.0542821474428691e-13,
+                -3.299352426704111e-12,
+                1.1917557750524141,
+                6.9133689869657846e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2289021663975828,
+                1.1315393066979595e-12,
+                7.804236703495921,
+                1.0542821474428691e-13,
+                1.1917557750524141
+              ],
+              "largest_to_smallest_singular_value": 1.4412240364051674,
+              "background_inward_mm": 7.767090312151989,
+              "residual_inward_mm": 0.5612330595978161,
+              "rms_of_fit_on_retained_arc_mm": 0.24310199576343225
+            }
+          }
+        },
+        "1024": {
+          "angular_nodes": 1024,
+          "actual_touch_nodes_each": [
+            5,
+            5
+          ],
+          "fits": {
+            "all_ring_m2": {
+              "retained_nodes": 1024,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.222343957013303,
+                1.13420384195706e-12,
+                -2.7681719173847682e-11,
+                7.817350492413936,
+                2.274228759188458e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.222343957013303,
+                1.13420384195706e-12,
+                7.817350492413936
+              ],
+              "largest_to_smallest_singular_value": 1.4142135623730951,
+              "background_inward_mm": 6.595006535401767,
+              "residual_inward_mm": 1.7333168363480382,
+              "rms_of_fit_on_retained_arc_mm": 0.887528693007821
+            },
+            "all_ring_m4": {
+              "retained_nodes": 1024,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.222343957013303,
+                1.1333156635373598e-12,
+                -2.7679076520172594e-11,
+                7.817350492413935,
+                2.2740664903787227e-11,
+                1.062501651231318e-13,
+                -3.2994031790395204e-12,
+                1.2048616760029451,
+                6.914322800724152e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.222343957013303,
+                1.1333156635373598e-12,
+                7.817350492413935,
+                1.062501651231318e-13,
+                1.2048616760029451
+              ],
+              "largest_to_smallest_singular_value": 1.4142135623730956,
+              "background_inward_mm": 7.799868211404816,
+              "residual_inward_mm": 0.528455160344989,
+              "rms_of_fit_on_retained_arc_mm": 0.2487194237727651
+            },
+            "outside_both_active_pads_m2": {
+              "retained_nodes": 1014,
+              "background_harmonic_order": 2,
+              "coefficients_mm": [
+                -1.2397623765911145,
+                1.1288747714388592e-12,
+                -2.7679229163025036e-11,
+                7.7825188954466595,
+                2.274223792217729e-11
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.2397623765911145,
+                1.1288747714388592e-12,
+                7.7825188954466595
+              ],
+              "largest_to_smallest_singular_value": 1.4216479199940513,
+              "background_inward_mm": 6.542756518856674,
+              "residual_inward_mm": 1.7855668528931314,
+              "rms_of_fit_on_retained_arc_mm": 0.8746540893946563
+            },
+            "outside_both_active_pads_m4": {
+              "retained_nodes": 1014,
+              "background_harmonic_order": 4,
+              "coefficients_mm": [
+                -1.227757192209867,
+                1.1306511282782594e-12,
+                -2.7677804151633112e-11,
+                7.80652564993285,
+                2.2742316843206426e-11,
+                1.0675829249126233e-13,
+                -3.2996519902882404e-12,
+                1.19404171642487,
+                6.914125470212079e-12
+              ],
+              "harmonic_contributions_at_pressure_peak_mm": [
+                -1.227757192209867,
+                1.1306511282782594e-12,
+                7.80652564993285,
+                1.0675829249126233e-13,
+                1.19404171642487
+              ],
+              "largest_to_smallest_singular_value": 1.436417256561933,
+              "background_inward_mm": 7.7728101741490905,
+              "residual_inward_mm": 0.5555131976007148,
+              "rms_of_fit_on_retained_arc_mm": 0.24410869464570126
+            }
+          }
+        }
+      },
+      "adjacent_ring_quadrature": {
+        "256_to_512": {
+          "all_ring_m2": {
+            "absolute_difference_mm": 4.440892098500626e-15,
+            "relative_to_fine": 2.5620775183014035e-15
+          },
+          "all_ring_m4": {
+            "absolute_difference_mm": 6.217248937900877e-15,
+            "relative_to_fine": 1.1764950755409674e-14
+          },
+          "outside_both_active_pads_m2": {
+            "absolute_difference_mm": 0.02145559390131968,
+            "relative_to_fine": 0.011943847650367764
+          },
+          "outside_both_active_pads_m4": {
+            "absolute_difference_mm": 0.01129598216563732,
+            "relative_to_fine": 0.02012707906717417
+          }
+        },
+        "512_to_1024": {
+          "all_ring_m2": {
+            "absolute_difference_mm": 1.7763568394002505e-15,
+            "relative_to_fine": 1.0248310073205625e-15
+          },
+          "all_ring_m4": {
+            "absolute_difference_mm": 3.552713678800501e-15,
+            "relative_to_fine": 6.722829003091197e-15
+          },
+          "outside_both_active_pads_m2": {
+            "absolute_difference_mm": 0.010805181428575672,
+            "relative_to_fine": 0.006051401218088347
+          },
+          "outside_both_active_pads_m4": {
+            "absolute_difference_mm": 0.005719861997101283,
+            "relative_to_fine": 0.010296536647204082
+          }
+        }
+      }
+    }
+  },
+  "fitted_phase_deg": 8.29494624465713e-11,
+  "fitted_family_global_rms_mm": 3.354694584186306,
+  "center_positions_body_mm": [
+    [
+      -72.18109157870126,
+      -7.926895760195467e-15,
+      0.0
+    ],
+    [
+      72.18109157869868,
+      -2.750452974087137e-15,
+      0.0
+    ]
+  ],
+  "elapsed_seconds": 18.99790436100011,
+  "interpretation": "Positive residual is inward of the fitted low-harmonic background. It contains all remaining angular deformation at this material ring, including any distributed higher harmonics. The all-ring and contact-excluded backgrounds and m=4 sensitivity are reported alongside m=2.",
+  "plot": {
+    "file": "outer_skin_and_local_residual.png",
+    "sha256": "1e9dbe6646ec35f6cc16ccf83097a04a76198a2452b8ad9516a423618b858dcc",
+    "bytes": 254321,
+    "displayed_angular_nodes": 1024,
+    "source": "709bdb22ad117caa114f88cd8626a9fc32231c347ddb3464210fcb4790eba7bb",
+    "background_fit": "outside_both_active_pads_m2"
+  }
+}
