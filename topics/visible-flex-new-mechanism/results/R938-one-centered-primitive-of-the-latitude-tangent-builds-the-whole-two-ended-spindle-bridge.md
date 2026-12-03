@@ -42,6 +42,34 @@ $$
 $$
 the full relative metric error is bounded by $(D_1+\sqrt{D_1^2+4D_2^2})/2$, directly from the two eigenvalues of the relative error matrix in the $g$-orthonormal frame. Choosing different radial references is permitted in the initial search. Subsequent refinement is evaluated against a single fixed $p,\lambda$.
 
+## A simultaneous convex solve for the actual bridge, clock, and tube
+
+Fix the angular tangent template in (1). In the following subproblem the variables are the physical circumferential scale $p$, centroid $c$ and positive meridian speed $\lambda$. They can vary in a finite smooth radial basis with the given two donor collars fixed. Use $U=p_tJ+pJ_t+c_t e_Z$, so $U=X_t$ is affine in the variables. Fix any trial unit director $n\perp e$, pointing in the intended positive meridian direction. For $0<\varepsilon<1$ impose
+$$
+ \left\|(U,(U\cdot e)/\sqrt\varepsilon)\right\|
+       \le\sqrt{1+\varepsilon}\,\lambda,\qquad
+ \left\|(\sqrt{1-\varepsilon}\,\lambda,\sqrt{1/\varepsilon-1}\,U\cdot e)\right\|
+       \le U\cdot n .                                              \tag{5}
+$$
+Both are convex second-order cones. The upper Loewner inequality on the Gram of $(U/\lambda,e)$ is precisely the first inequality, by its Schur complement on the angular diagonal. The lower Loewner inequality requires
+$\lvert U-(U\cdot e)e\rvert^2\ge(1-\varepsilon)\lambda^2+(1/\varepsilon-1)(U\cdot e)^2$.
+The second cone suffices and is exact when $n$ is the actual normalized component of $U$ perpendicular to $e$. At any immersed reference with a feasible error one can choose that reference direction without losing its metric feasibility. If an earlier choice of $n$ is inconsistent with the geometry, infeasibility of its inner problem does not rule out a new template or director.
+
+The actual radius condition $\|c e_Z+pJ\|\le1.25$ is also convex. End germs are affine, including the one free translation $H$ of the positive disk; $H\in[.85,1.22]$ is a linear interval. A common lower bound on positive $p,\lambda$ may be imposed over the bridge. Those coordinates need not be used at the genuine poles. Use the closed material surface with the actual fixed shoulder, the bridge (1), and the two registered caps, including their reflected copies where appropriate. In regular charts all its positions and first differentials are affine in these same radial variables.
+
+One more convex constraint controls every **true normal chord** on this closed map. Let $X_0$ be an embedded reference position of the same marked surface. For each ordered pair $x\ne y$ fix
+$$
+ D_0=X_0(y)-X_0(x),\qquad
+ \xi_{xy}=(DX_0(x))^\dagger D_0\in T_xM .
+$$
+The symbol denotes the unique material tangent whose image is the orthogonal projection of $D_0$ onto the reference tangent plane; it can be computed in any regular chart. For $D=X(y)-X(x)$ impose the single cone
+$$
+       2r\,\|D-DX(x)\xi_{xy}\|\ \le\ 2D_0\cdot D-|D_0|^2.        \tag{6}
+$$
+The norm of the true normal projection of $D$ is bounded by the norm on the left before multiplication by $2r$, and $2D_0\cdot D-|D_0|^2=|D|^2-|D-D_0|^2$. Thus both tangent balls of radius $r$ at $X(x)$ exclude $X(y)$. Also $D=0$ is impossible because $D_0\ne0$. Under (5), immersion and compact injectivity therefore give an embedding. For completeness, if two different points were nearest to a point at distance $\delta<r$, the connecting vector of length $\delta$ at the first would be normal there, and equality of squared distances would give $|D|^2\le2\delta|\Pi^\perp_xD|$, contrary to (6). This proves reach at least $r$. At $X_0$ the cone reduces to the exact ordered normal-chord inequality, with no extra efficiency factor. For close pairs in regular charts $\xi_{xy}=(y-x)+O(|y-x|^2)$; the tangent subtraction makes the norm quadratic in material distance for every smooth trial. Cone (6) is required also across seams and for any donor pairs not separately proved to satisfy the ordered inequalities. Injectivity of material normal lines on an open donor alone is not used as a replacement for those pairs.
+
+Thus, on any frozen tangent template, radial functions, pole placement, a physical diameter upper bound, metric accuracy and global reach can be constrained together in one convex subproblem. A semi-infinite constraint over all labels is distinct from a finite working list. Violated ordered pairs or physical metric directions can be used to enlarge such a list; a continuous certificate still needs all labels, including the near-diagonal limit. As a local alternative when screening focal points, the [affine second-form curvature cone](R938-convex-constraints-that-control-the-actual-curvature-and-phase-metric-of-an-affine-position-change.md) applies to this same position. For $r>.25$ a solution inside $B(1.25)$ has strict reach over $D/10$. Any true solution with the strict radius and symmetric tangent-chart assumptions belongs to its own inner problem by taking its own position for $X_0$ and its true director for $n$. This identifies a constructive sufficient search with no extra restriction at an exact feasible reference. It supplies neither that reference nor an existence proof for the unresolved bridge.
+
 ## A vector defect for a frozen reference
 
 Set $v=p_t/\lambda$ and $k=|e_u|$. On a branch with $k>|v|$ choose
