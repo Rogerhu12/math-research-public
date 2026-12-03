@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1130（已证明）**：[R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md)。任意深n=p^b、指定原本原点P的真d+1素射线使整个trace Sha=0、点格W[C_n]Y⊕WQ，且NY=P、Norm=WP+nMW；旧点strict时用第一批射线后新建的partial relaxed β完整处理π² obstruction。替成实际Sel_n旧a_b提升，整个WC restriction kernel恰Wa_b、点范数=nMW。纯两轴无mixed点时联合cap exponent≤n，同线时恰Wa_b；未把任意深变扩张当原Div源。
+
 - **R1129（已证明）**：[R1129：同一无分歧迹核的whole Sha每块恰π^p](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)。在R1128同p²平面任意unit mixed L，真U/L trace B_*同时下降两轴；F[π]=X1⊕X2=S，true split kernel=M=k²。T1T2F⊂M、两Ti杀M、Σj²=0给p=N1+N2；actual dual res互补⇒两个cor联合满，故pF=F[π]、F≈(O/π^p)^{d+2}。构造同一C_U[p]对所有unit mixed C_L[p]的满norm；preimageDiv恰M⊕D，不能把finite p-source当divisible。
 
 - **R1128（已证明）**：[R1128：完整双迹核、任意深共范数与两素数轴的整个通常群](results/R1128-full-double-trace-kernels-and-all-depth-norms-of-the-original-usual-sha.md)。在同一真实C_n²中，2与d个independent rows偶块使完整双augmentation usual Sel=0及T1T2 C_U=0；所有unit slopes之N=N1+N2−n、whole mixed群为同一old WC subgroup，有限local defect(W/n)^{d−c}、每finite Smith+b。两q轴还给实际全residual Sel只剩old、whole trace Sha≈C_H[n]≈(W/n)^d、其[t]≈base A[n]；pureDiv时整个t=0。未给sublinear b指数或原base primitive Div norm。

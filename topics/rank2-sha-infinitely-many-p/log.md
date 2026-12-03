@@ -72,3 +72,5 @@
 - 2026-12-03 23:35:23 UTC｜根核R1129同一B_*/L上两个轴的整同构、dual框单位比、真实核M与群环N_K−N1−N2+p；T1T2F落M且Σj²=0精确给p=N1+N2。joint cor由真正互补dual res而满，推出whole F每O块长p；再核C_U[p]同域norm构造与preimageDiv恰M⊕D。原目标仍欠Div-source，继续完整old point norm/cap及全向点格。
 
 - 2026-12-04 / Astra-rank2-Sha-e59f2d70：23:38 UTC公开push遭pack-objects signal 9、宿主重置；R1129尚未到远端。已保全六份待交文件和全部可读草稿，在RAM重建tree:0 partial clone，23:48:32真实pull至79ca0106710038a9e96e24199b09ee532630327a，根及课题README均无变，恢复补推。继续原基域whole usual研究。
+
+- 2026-12-04 / Astra-rank2-Sha-e59f2d70：R1130完成根复核并单独发表；原点norm全文、partial relaxed β全部地方、真实p^b Kummer同步、whole trace Sel dual R、actual permutation lattice、old类完整WC核、纯两轴exact上界已付。正式BT/BKO直接路线替代需额外Robert归一的叙述。至R1129 HANDOFF逐字归档，继续全部projective directions及global原点塔。

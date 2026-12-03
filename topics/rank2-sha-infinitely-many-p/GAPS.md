@@ -194,3 +194,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 同一无分歧中间域已算出整谱
 
 [R1129：同一无分歧迹核的whole Sha每块恰π^p](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)的F每个O块恰长p，给同一个C_U[p]的mixed满norm；这些明确的finite p-source尚非Div-source。原p²-plane base norm的目标仍不能换成mixed L，preimageDiv的M⊕D限制已精确付清。
+
+## 原点与原类供体已完整，联合域仍需新输入
+
+[R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md) 的whole trace Sha=0和exact cap均已证明，strict旧点情形也补齐；目前所缺为同一联合域的混合点整gluing及对原base Div的非零范数。pure两轴指数≤n是严格限制，不据单轴任意深cap宣称基域Div为零。

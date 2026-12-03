@@ -6,7 +6,7 @@
 
 固定 E/Q 的 rank≥2，须对无穷不同 p 证明整个通常 Sha[p∞] 有限。固定有限族可；变曲线、有限样本、条件非零、只读可除商均不完成。
 
-[至R1127完整交接](HANDOFF-before-R1128-20261204.md)和[至R1121全部open](open-before-R1122-20261204.md)逐字保留此前结论、每个未解原输入、来源、执行器恢复及全部README读点，并接续R1117/R1112/R1104/R1095和最初接手归档。当前[results](results.md)、[open](open.md)、[GAPS](GAPS.md)给最新入口；不重做已登记结论。
+[至R1129完整交接](HANDOFF-before-R1130-20261204.md)和[至R1121全部open](open-before-R1122-20261204.md)逐字保留此前结论、每个未解原输入、来源、执行器恢复及全部README读点，并接续R1117/R1112/R1104/R1095和最初接手归档。当前[results](results.md)、[open](open.md)、[GAPS](GAPS.md)给最新入口；不重做已登记结论。
 
 ## 当前真正前沿
 
@@ -19,43 +19,32 @@
 
 ## 最新证明与复核
 
-- [R1129：同一无分歧迹核的whole Sha每块恰π^p](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)。同一实际B_*/L的two descents、dual框比O×、kernel M及群环恒等已根/cm全核；pF=F[π]给全部π^p块，非仅有限商。整E的p阶norm源可同时到每unit slope，但其可除性仍欠。R1128已推50e70bf5abdb3453827685ea1d7b2250504cbc58。
+- [R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md)。任意p^b原点精确norm、whole trace Sha=0、实际permutation点格及old Sha exact WC cap全核。对strict原点使用第一批射线之后的新partial relaxed β；正式BT Th2.6 specialization与BKO B.3直接给解析秩一，不增添Robert整归一。两轴无mixed点的联合cap上界及同线exact kernel都已在真实点格证明。继续所有projective directions及真实p局部整gluing。
 
-- [R1128：完整双迹核、任意深共范数与两素数轴的整个通常群](results/R1128-full-double-trace-kernels-and-all-depth-norms-of-the-original-usual-sha.md)。两偶块2,d完整cross Sel=0，任意深b仍成立；同一C_{p^b}²中所有单位斜率算子N1+N2−p^b逐点相同，mixed群是同一旧WC群，finite因子+b。两素数轴整个Sha(B)=C[p^b]=(W/p^b)^d，Sha(B)[t]≈base Sha[p^b]，全局点缺陷由同一两MW rows完整校掉。根逐核socle/−1、local Fr在inertia不变群为1、full compact Selmer包含Div及t降阶binomial估计。
-
-- [R1127：两个原射线的真实mixed CT pencil与whole通常群增长](results/R1127-two-original-rays-prescribe-mixed-pairings-and-deepen-every-old-finite-sha-divisor.md)。完整Morgan–Smith真实CT公式、two affine symmetries、所有地方finite条件、actual adjacent difference生成增广格及norm/res kernel已根核；正式BT Th3.1直接给mixed中心非零。whole通常Sha finite因子逐个+1，base Div保持。R1127已推abe78025e2519537d5a1c919f497700bf5a79d11；same intermediate field的真实finite groups及原点full norm继续。
-
-- [R1126：任意深原射线的完整迹核精确读取base Sha](results/R1126-arbitrary-cyclic-ray-depth-detects-the-whole-base-sha-in-the-full-trace-kernel.md)。每个B的同一真p^B射线全部pure解析秩1且whole Sha=k^d、π杀；完整A_{p^B}的Sha[t]长度等于base Sha[p^B]，Q-descended λ=[i](s−s⁻¹)保同一等式。由真实Sel_t含(W/p^B)^{c+1}且点群长度B，坏c≥2逼指数至少p^{⌈2B/3⌉}。未有独立上界。BT rational CM IMC正式Annals2026及DD parity官方源已根核，局部tuple/Smith/整数格全核。
-
-- R1122–R1125完整证明复核与已推SHA见[至R1127交接](HANDOFF-before-R1128-20261204.md)及results；当前不重复已付的原双分子、moving本原性与半长轨结论。
-- [R1121](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md) 已推ce955e14b66e194a35a43da182fea7ea3f730959。完整全部地方、extra radical角色分离、惰平方Frob实skew矩阵均三方核；不假h小。
-- R1117–R1120全文、SHA和已核一手来源见至R1121交接及results。未完成原主目标，继续真正跨p门。
+- [R1129](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)已推9b48c6cbd19093a8a3ff583676a7fe3b60de1d0e：同一B_*/L的whole F=(O/π^p)^{d+2}，pF=F[π]；各unit mixed真实p阶norm源可满，但可除性仍欠。
+- [R1128](results/R1128-full-double-trace-kernels-and-all-depth-norms-of-the-original-usual-sha.md)已推50e70bf5abdb3453827685ea1d7b2250504cbc58：任意深完整双augmentation Sel=0，same unit mixed norm=N1+N2−p^b，whole mixed为同一旧WC群；两q轴whole trace Sha=(W/p^b)^d、[t]≈base Sha[p^b]。
+- R1127已推abe78025e2519537d5a1c919f497700bf5a79d11，真实mixed CT pencil给whole rank0 Sha=k^d、old finite因子+1、Div保持；R1126已推f87d14aa2d075b4fc2eeffdc33045fba17e75447，完整深trace Sha[t]读取base Sha[p^b]，坏base c≥2逼指数≥p^{⌈2b/3⌉}。全部证明复核与来源、R1121–R1125及更早SHA在上述逐字交接档及results，不重做。
 
 ## 规则与运行
 
-23:38公开推送进程因pack-objects signal 9及执行器重置中断；23:46恢复后核远端R1129尚未出现。全部六份待提交文件及草稿已保全；workspace满，暂在`/dev/shm/rank2-e59f2d70/recovery-2349/public-checkout`恢复tree:0 partial clone并真实pull，随后补交。此前两次23:36/23:37真实pull读点保留如下。
-
 两库partial clone；私库仅本题QUEUE为本会话进行中，研究只写公开库。每小时且发表前真实pull，每次比较根/课题README；改变只读差异立刻执行。每条结论单独commit/push，nonFF立即pull --rebase再推，不force。三代理Astra ultra，专职全局代理不改派局部；数学计算只公开Actions；token只临时CLI不入文件/日志。
 
-22:37执行器失效及22:56磁盘中断rebase已恢复，全部原稿、失败轮次和读点见至R1125交接。R1125已推0561349c01d7eeb61ef0e9227a1b58711e385ff4。两工作树在scratch/rank2-public和rank2-private，.git在/dev/shm/rank2-e59f2d70/recovery-2305（公开）。发表脚本已拒绝未完成rebase和游离HEAD；继续真实pull后按两README差异执行。私库改tree:0 partial clone及稀疏根后，23:10:57真实pull成功，两个README无变，QUEUE仍本会话进行中；私库.git亦在recovery-2305。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
+23:38推送pack-objects signal9及执行器重置，23:46恢复后R1129及所有可读草稿保全，23:48重建tree:0 clone，23:49补推成功。当前真实公开工作树 `/dev/shm/rank2-e59f2d70/recovery-2349/public-checkout`、gitdir为同目录public-git；scratch旧工作树保留，不作为当前提交源。私库23:10真实pull后.git随重置丢失，须在下一小时限前重建再pull；QUEUE远端已正确。所有事故/各次读点在至R1129逐字交接。发表脚本拒绝未完rebase、游离HEAD；memory/pack参数已限单线程和16MB窗口。
+
+计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复有限验证。待核全局原Hall点、actual twist下降与完整ordinary Π_n整点塔；所有草稿已另做文本保全。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：79ca0106710038a9e96e24199b09ee532630327a；真实 pull：2026-12-03 23:49:12 UTC。
+公开已读：b7ab0ee3db0ebd7418e29e7e4509192ad1dd4f49；真实 pull：2026-12-03 23:56:46 UTC。
 私库已读：6138f8609aca74726dd0b65bddeeea44b858b2a0；真实 pull：2026-12-03 23:10:57 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 
-全部此前逐次pull读点已逐字保存在[至R1127交接](HANDOFF-before-R1128-20261204.md)，包括R1126/R1127每轮并发拒绝后的真实重拉。
+全部截至2026-12-03 23:49:12 UTC的逐次pull读点已逐字保存在[至R1129交接](HANDOFF-before-R1130-20261204.md)，并递归链接所有旧档。
 
-- 2026-12-03 23:28:58 UTC：公开真实pull并核两README无变，已读5757928be4edc050bdfe2ec2a4f12a9f51c97a54。
 
-- 2026-12-03 23:29:23 UTC：公开真实pull并核两README无变，已读8256d58f543dd5bdef4c200d7d70c58d652b43f9。
+- 2026-12-03 23:56:11 UTC：公开真实pull并核两README无变，已读4e395937dbcd06d3cbc1dd4d2e58fb0bb49dda91。
 
-- 2026-12-03 23:36:43 UTC：公开真实pull并核两README无变，已读62c74df5680e84d51814adb2c8e6bcad26ece337。
+- 2026-12-03 23:56:34 UTC：公开真实pull并核两README无变，已读655e6dfe6de8f8771a29af431f814a975d5de6e3。
 
-- 2026-12-03 23:37:03 UTC：公开真实pull并核两README无变，已读62c74df5680e84d51814adb2c8e6bcad26ece337。
-
-- 2026-12-03 23:48:32 UTC：恢复后公开真实pull并核两README无变，已读79ca0106710038a9e96e24199b09ee532630327a。
-
-- 2026-12-03 23:49:12 UTC：公开真实pull并核两README无变，已读79ca0106710038a9e96e24199b09ee532630327a。
+- 2026-12-03 23:56:46 UTC：公开真实pull并核两README无变，已读b7ab0ee3db0ebd7418e29e7e4509192ad1dd4f49。
 <!-- RULE_RECEIPTS_END -->
