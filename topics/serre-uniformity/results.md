@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际 Hecke 平移的固定长度检验与唯一简单候选**：[R1823](results/R1823-original-actual-Hecke-translate-fixed-window-and-simple-candidate.md)在r_M=n、d₊2的所有主/非主支，用R1768长度二除子分离给绝对固定高单项窗。共同根迫真实h*L进入span(L,A_y)；若h*L全局不比例于L而窗内比例则全排，否则窗内三阶子式在非零参数上的gcd只能为1或平方自由一次式，候选在Fp。只读实际h_j=A₁L(hT_j)，不虚算增长的A(hT_j;y)。共同本征L支及真Hecke值保留，旧47/59/83探针不重做。
+
 - **有理首根处负 Abel 截断赋值与唯一低域的下降**：[R1822](results/R1822-original-negative-Abel-truncated-valuation-and-eigenfield-descent.md)保原αe=ue和完美周期型，先在完整R核σϑ(r)=ϑ(u²α_A r)，再由原负首行的物理Frobenius得到α_AΓ₋≡cΓ₋ modpA、c为实际单位。故每个算术轨上的min(1,v_p)相同；余一唯一低域α稳定，下降为Qp上同次数全歧域。υ、u均先在完整环再投活跃商，未声称Γ₋本身属于下降域或模p²有理。
 
 - **原全部深角的同一有理留数及真实 Frobenius 精度**：[R1821](results/R1821-original-deep-angle-rational-residue-and-exact-Frobenius-precision.md)以真实S̃=(Y^q−Φ)/p证明原F与S̃/Y的双精度，给A=Ψ_S/S^p至q−1并保首角边界。每个L_{q+i−1}+T_i是同一有理微分在Y0的留数，只需原Φ模p³；S和Ψ_S真为多项式，deg S=2q−1、deg Ψ_S≤3pq。参考w1与S零点碰撞必须合算；四临界点之外至少(p−5)/2个单根，不能擅删其留数或据临界点数声称全支撑有界。原校准总和仍待排零。
