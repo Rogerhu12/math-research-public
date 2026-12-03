@@ -1,0 +1,206 @@
+# 原终端圆的两轴角向后验
+
+本条是 R297 后续端口消费者的局部论证。它不改变原有限 $M,N$、真实物理 meridian 或原曲面，不重新积分整肩。输入是已付同场终端 packet，保留全部 384 个最高物理频率以内的 body 字；只允许把作为验证对象的有限 Cartesian 迹作明确的反射投影或截取。所得误差都是 $C^0$ 误差，不授权对误差半径微分。
+
+源码为 `certify_terminal_angular_bvp.cjs`，SHA256
+`7f88ae453886dbf056b8f568c968273d1425a222c0a8e38c69ce002a4cf51a9b`。
+它同时报告直接残差积分和准确有限原函数积分两种有效上界，使用较小者。
+
+## 1. 原问题给出的两个准确切向轴
+
+在固定真终点 $\ell_m$，原 chart 已不活跃，故 $u=\xi$。写真实框架
+
+$$
+F=(A,T,n),\qquad F^TF=I,\qquad\det F=-1.
+$$
+
+原反射使 $M(\ell,0)=M(\ell,\pi/2)=0$。沿这两条物理径线，原径向式 $T_\ell=(M/r)n$ 因而保持初始切向量；R288 的自由赤道给出
+
+$$
+T(0)=e_y,\qquad T(\pi/2)=-e_x.
+$$
+
+原 Cartesian 反射是：$X,A,n$ 的 $x,z$ 分量关于 $u=0$ 为偶，$y$ 分量为奇；$T$ 的相应符号相反。半周旋转使 $x,y$ 分量反号，$z$ 分量不变。因此有限验证迹的 $x,y$ 只保留奇频、$z$ 只保留偶频，与其原 cos/sin 类型相配。删去的每一个准确有限系数都按绝对值收费；这不是假定原浮点数组已经精确满足这些对称。
+
+设验证框架为 $\widehat F$，它与原已付有限迹之间的完整 Frobenius 统一差界为 $\Psi$。R297 给出的旧统一框架误差 $E_{\rm old}$ 只在以下乘子中使用：
+
+$$
+\|\widehat F\|_{\rm op}\leq 1+E_{\rm old}+\Psi=:H.
+$$
+
+它不作为本条新初值误差线性加入。
+
+## 2. 角向反对称方程与全部 body 字
+
+真实角向框架方程为
+
+$$
+F_u=F\Omega,\qquad
+\Omega=
+\begin{pmatrix}
+0&-\alpha&-\beta\\
+\alpha&0&-\gamma\\
+\beta&\gamma&0
+\end{pmatrix},
+$$
+
+$$
+\alpha=r_\ell+c,\qquad
+\beta=M-b,\qquad
+\gamma=N/r+a.
+$$
+
+这里 $(a,b,c)$ 是 R250/R286 的真实 body 三体，$r,r_\ell$ 是 R277 真 meridian 在同一真终点的准确区间，$r_{\ell\ell}=0$。全部有限 $\widehat a,\widehat b,\widehat c$ 保留，不作组合 Taylor。$\widehat\Omega$ 仅把 body 三体换成已付有限迹；其余原 $M,N,r,r_\ell$ 不变。
+
+已付 $A_m$ 是三体的 Euclidean 统一误差，所以
+
+$$
+\|\Omega-\widehat\Omega\|_F\leq\sqrt2 A_m,\qquad
+\|\Omega-\widehat\Omega\|_{\rm op}\leq A_m.
+$$
+
+计算完整有限残差
+
+$$
+\rho=\widehat F_u-\widehat F\widehat\Omega.
+$$
+
+256 频验证框架乘完整 384 频 body 时，残差最高到 640。所有导数均先对准确有限字求导，然后转换为 $2^{-240}$ 包围；没有微分任何统一余项。这里只需常数半径倒数，不需要 $N$ 或 $J$ 的全角最小分母。
+
+取 $L=11/7>\pi/2$。设 $R_\rho$ 为 $\rho$ 的完整 Frobenius 统一上界，$\omega_\star$ 为真实 $\|\Omega\|_{\rm op}$ 上界。直接残差费用为 $L R_\rho$。
+
+## 3. 残差原函数与第二种费用
+
+若残差的一个分量以一个有限 Laurent 中心及统一余项表示，对每个非零频准确除以 $ik$，并选择原函数在 $u=0$ 为零。零频项准确保留为该常数乘 $u$；原统一余项的积分只收费 $L$ 倍，绝不当成零均值。
+
+这给出
+
+$$
+I_\star\geq
+\sup_{0\leq u\leq\pi/2}
+\left\|\int_0^u\rho(v)\,dv\right\|_F.
+$$
+
+对误差方程先减去这个原函数，再用反对称输运的范数守恒，得到另一个残差费用
+
+$$
+(1+L\omega_\star)I_\star.
+$$
+
+因此可取
+
+$$
+C_\rho=\min\{LR_\rho,\ (1+L\omega_\star)I_\star\}.
+$$
+
+这个最小值是同一验证迹的两种独立有效估计。它能保留高频微分误差的可积结构；不是从有限角点推断抵消。
+
+## 4. 用两个切向轴固定初始旋转
+
+在 $u=0$，反射投影后的 $\widehat A$ 位于 $xz$ 平面。把它准确归一化为 $A_\star$，令
+
+$$
+T_\star=e_y,\qquad n_\star=e_y\times A_\star,\qquad
+F_\star=(A_\star,T_\star,n_\star).
+$$
+
+准确付 $\eta_0\geq\|F_\star-\widehat F(0)\|_F$。源码用
+
+$$
+\big||\widehat A(0)|-1\big|
+=\frac{\big||\widehat A(0)|^2-1\big|}{|\widehat A(0)|+1}
+$$
+
+及有向平方根下界，不引入未付的归一化误差。
+
+真实 $F(0)$ 与 $F_\star$ 具有相同第二列和行列式，所以唯一相差一个绕 $y$ 轴的旋转 $R$。置 $G=R^{-1}F$。它与 $F$ 满足相同右侧角方程，且 $G(0)=F_\star$。反对称传播及第 3 节给出
+
+$$
+\sup_{[0,\pi/2]}\|G-\widehat F\|_F
+\leq D:=\eta_0+C_\rho+LH\sqrt2 A_m.
+$$
+
+再设
+
+$$
+\eta_q\geq|\widehat T(\pi/2)+e_x|.
+$$
+
+由准确终轴 $T(\pi/2)=-e_x$，
+
+$$
+\|R-I\|_{\rm op}
+=|R^{-1}e_x-e_x|
+\leq D+\eta_q=:C_R.
+$$
+
+故在四分圈上
+
+$$
+\|F-\widehat F\|_{\rm op}\leq D+C_R,\qquad
+\|F-\widehat F\|_F\leq D+\sqrt2 C_R.
+$$
+
+真实和验证反射把这些界延伸至整圆，左右乘的反射矩阵均正交。返回原有限迹时，再加入各列的已付删除量；整矩阵加入 $\Psi$。所有角向高导继续由原方程和已付 body 后验显式构造，不能从这些 $C^0$ 界取导数。
+
+## 5. 位置与竖直均值
+
+记有限 body 位置三体为
+
+$$
+\widehat v=(\widehat P,r+\widehat Q,\widehat S)^T.
+$$
+
+由原真实式 $X_u=Fv$、同场 Euclidean body 误差 $|v-\widehat v|\leq B_m$，以及完整有限位置残差
+
+$$
+\rho_X=\widehat X_u-\widehat F\widehat v,
+$$
+
+可取
+
+$$
+\Gamma\geq
+\|\rho_X\|_\infty+(D+C_R)\|\widehat v\|_\infty+B_m
+$$
+
+作为整圈 $|(X-\widehat X)_u|$ 的统一上界。真实框架正交使最后一项正好收费 $B_m$。
+
+原反射固定 $X_y(0)=0$、$X_x(\pi/2)=0$。验证位置具有相同准确零值，故分别从相应轴积分得到水平误差
+
+$$
+|(X-\widehat X)_{xy}|\leq L\Gamma.
+$$
+
+竖直位置不能由角向方程确定一个常数。设两者各自减去真实物理角 $u$ 的均值。反射使均值等于四分圈平均；对任意零均值 Lipschitz 函数 $f$，
+
+$$
+|f(u)|\leq
+\frac1{\pi/2}\int_0^{\pi/2}|f(u)-f(v)|\,dv
+\leq\frac{\pi}{4}\|f_u\|_\infty.
+$$
+
+因此竖直居中后的误差至多 $L\Gamma/2$。返回原有限位置迹时，再加准确删除量。源码明确返回 `position_has_an_unfixed_vertical_mean:true`，不把这个结果说成原二进制竖移下的绝对位置界。
+
+若原有限竖直常数项为 $\widehat\mu_z$，R297 的旧位置界仍给出
+
+$$
+\mu_z^{\rm true}\in
+[\widehat\mu_z-Z_{\rm old},\widehat\mu_z+Z_{\rm old}].
+$$
+
+它可用于另行定义完整帽/锥的放置区间。改变竖移定义必须明确登记；角向本条本身没有改变已有放置。
+
+## 6. 独立准确核验与实际消费约束
+
+`verify_terminal_angular_bvp.cjs` 已在实际 V8 数学环境通过 63 项独立核验，包括：
+
+- 有理圆锥圆上的全部有限框架及位置残差；
+- 另加竖直常数只改变均值、不改变居中误差；
+- 被截去的真实非零高频必须进入返回原迹的费用；
+- 有理绕 $y$ 轴旋转及 17 个有理单位圆点上的原框架误差包围；
+- 31 组准确三体的反对称矩阵 Frobenius 恒等式；
+- 非零残差原函数及其零频积分费用；
+- 6 类不合法语义输入拒绝。
+
+这些核验验证公式实现，不代替原 bf5e 的实际消费。原消费者必须守卫原 packet SHA、同场 field/curve/joint/meridian、两份父清单及准确算术源。它只比较两个明确有限验证框架（全 256 频和截取 128 频），全部原 body 字在两者中都保留。数组仍只在工件；没有新增原方程返回层，也没有据此宣布肩锥桥或完整闭族完成。
