@@ -50,21 +50,23 @@ The equalities include the rim. The calculation also gives $H_{\max}^2\le\max\{\
 
 ## Physical embeddedness and all ordered normal pairs, including boundary feet
 
-Assume $2Bs_0\le\pi/2$. The round material disk is geodesically convex: it is a geodesic ball in an open hemisphere and the shorter spherical arc lies in it (equivalently, the gnomonic chart sends these arcs to straight chords). For any two distinct material points, this arc has length $0<\ell\le2s_0$. Denote its physical unit tangent by $V(s)$. It is an intrinsic geodesic, so (2) gives $|V'|\le B$.
+Assume $2Bs_0\le\pi$. The round material disk is geodesically convex: it is a geodesic ball in an open hemisphere and the shorter spherical arc lies in it (equivalently, the gnomonic chart sends these arcs to straight chords). For any two distinct material points this arc has length $0<\ell\le2s_0$. Denote its physical unit tangent by $V(s)$. It is an intrinsic geodesic, so (2) gives $|V'|\le B$.
 
-Let $d=X(q)-X(p)$. A projection on the midpoint tangent gives the first of the following two inequalities. For the second, use *any* unit direction $n$ with $n\cdot V(0)\le0$:
+Let $d=X(q)-X(p)$ and let $c(s)$ denote this physical arc from $p$. Projection of $d$ on its midpoint tangent gives
 $
- |d|\ \ge\ \int_0^\ell \cos(B|s-\ell/2|)\,ds
-       =2\sin(B\ell/2)/B,\qquad
- n\cdot d\ \le\ \int_0^\ell\sin(Bs)\,ds
-       =(1-\cos(B\ell))/B.
+ |d|\ge\int_0^\ell\cos(B|s-\ell/2|)\,ds=2\sin(B\ell/2)/B>0.
 $
-For the first estimate use the bound on spherical angular distance between tangent vectors. For the second the spherical angle from $n$ to $V(s)$ is at least $\pi/2-Bs\ge0$. Both estimates use *the very same* geodesic length $\ell$; $2\sin^2(B\ell/2)=1-\cos(B\ell)$ yields $n\cdot d\le B|d|^2/2$. The first bound excludes coincident physical points, giving an embedding of the compact disk. If an ambient point has a closest point $X(p)$ at distance $a\in(0,1/B)$, its unit direction $n$ from $X(p)$ satisfies $n\cdot V(0)\le0$ for every such inward or tangent initial arc by first variation of squared distance. This includes a boundary foot and every one-sided outward conormal component; no two-sided tangent-space assumption is necessary there. For every other $q$,
+For *any* unit direction $n$ with $n\cdot V(0)\le0$, put $o=c(0)+n/B$ and $y=(|c-o|^2-B^{-2})/2$. By the bound on the very same arc and concavity of the square root,
+$
+ y''=1+(c-o)\cdot c''\ge1-\sqrt{1+2B^2 y}\ge-B^2y,\qquad
+ y(0)=0,\quad y'(0)=-n\cdot V(0)/B\ge0 .
+$
+The variation-of-constants formula has initial-velocity term $y'(0)\sin(Bs)/B$ and integral kernel $\sin(B(s-t))/B$ on $0\le t\le s\le\ell\le\pi/B$. Both are nonnegative against $y''+B^2y\ge0$, so $y(\ell)\ge0$. Expanding this inequality gives $n\cdot d\le B|d|^2/2$ exactly. The first bound excludes coincident physical points, giving an embedding of the compact disk. If an ambient point has a closest point $X(p)$ at distance $a\in(0,1/B)$, its unit direction $n$ from $X(p)$ satisfies $n\cdot V(0)\le0$ for every such inward or tangent initial arc by first variation of squared distance. This includes a boundary foot and every one-sided outward conormal component; no two-sided tangent-space assumption is necessary there. For every other $q$,
 $
  |X(q)-[X(p)+an]|^2-a^2
       \ge (1-aB)|d|^2>0 .
 $
-Every point at distance below $1/B$ therefore has a unique closest foot and the **compact disk as a subset** has reach at least $1/B$. The argument also applies on any other geodesically convex disk with such a curvature bound and intrinsic diameter at most $\pi/(2B)$.
+Every point at distance below $1/B$ therefore has a unique closest foot and the **compact disk as a subset** has reach at least $1/B$. The argument also applies on any other geodesically convex disk with such a curvature bound and intrinsic diameter at most $\pi/B$.
 
 For instance, $k=1,\ s_0=1/5,\ h(u)=6/5+\cos(2u)/40$ meet the round-disk hypothesis and $h_*<5/4$, hence $B<2$, $2Bs_0<.8$, and each registered solution has reach $>1/2$. This exact example gives a thick whole positive cap and a nonconstant physical boundary mean. It does not prescribe the embedding of its complementary annulus.
 
