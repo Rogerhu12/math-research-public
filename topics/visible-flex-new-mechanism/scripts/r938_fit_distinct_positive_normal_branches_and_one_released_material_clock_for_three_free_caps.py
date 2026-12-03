@@ -110,6 +110,11 @@ class Radial:
             x=np.asarray(x);idx=np.clip(np.searchsorted(self.edges,x,'right')-1,0,len(self.dx)-1)
             z=2*(x-self.edges[idx])/self.dx[idx]-1
             return before[idx]+.5*self.dx[idx]*np.einsum('ij,ij->i',legendre.legvander(z,self.n),coeff[idx])
+        def derivative(x):
+            x=np.asarray(x);idx=np.clip(np.searchsorted(self.edges,x,'right')-1,0,len(self.dx)-1)
+            z=2*(x-self.edges[idx])/self.dx[idx]-1
+            return np.einsum('ij,ij->i',legendre.legvander(z,self.n-1),C[idx])
+        take.derivative=derivative
         return take
 
     def new(self,c):
@@ -131,6 +136,18 @@ class Radial:
             dd=self.C.L/oldp*np.exp(self.basis(x,self.nfree,self.turns)@c+z*v*(4*x*(1-x))**2)
             p=self.R*np.exp(-pr(x))
             return v,vx,p,dd,ss(x)
+        def derivative_check(x):
+            v,vx,p,d,s=read(x)
+            a=pr.derivative(x);sx=ss.derivative(x);pd=p*d
+            log_error=-a+v*d
+            speed_error=sx-pd
+            def maximum(values):
+                i=np.argmax(abs(values))
+                return dict(signed_value=float(values[i]),x=float(x[i]),s=float(s[i]))
+            return dict(log_p_x_plus_vd=maximum(log_error),s_x_minus_pd=maximum(speed_error),
+                        normalized_p_s_plus_v=maximum(v-p*a/sx) if np.all(sx>0) else None,
+                        relative_clock_speed=maximum(speed_error/pd),minimum_s_x=float(sx.min()))
+        read.derivative_check=derivative_check
         return read,float(z)
 
 
@@ -512,6 +529,7 @@ def main():
                                 terminal_target=[clk.rim,clk.rim/clk.cap_radius**2])
         # Independent integration of the frozen material clock, without changing its root.
         xx,wt=free.gp(edges,rad.n+5);v,_,pp,dd,ss=clock(xx)
+        doc['held_piecewise_clock_derivative_errors']=clock.derivative_check(xx)
         doc['held_radial_log_moment_error']=float(wt@(v*dd)-rad.target)
         doc['held_meridian_length_difference']=float(wt@(pp*dd)-doc['metric_ends']['s'][-1])
         doc['status']='complete';save()
