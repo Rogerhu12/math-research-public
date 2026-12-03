@@ -295,3 +295,6 @@
 
 
 [整张真 J12 球面的严格原点支撑](results/the-free-spherical-bridge-can-preserve-the-strict-origin-support-on-the-entire-J12-sphere.md)：分支II以f=acos(.30/R)把支持>.30化为球面|∇f|<1；两真实边值各有全域严格Lipschitz延拓，跨圈值差<.437、距离>.44，保真C²端领的延拓/平滑给整面支持及D<2.94。真实材料端二jet保留。自由环的Hessian/双侧曲率与固定circle g仍未由此解决。
+
+
+[真浅盘凸Gauss像、相反切球及原位闭凸延拓](results/R938-a-convex-Gauss-image-and-a-rolling-ball-completion-of-each-true-shallow-polar-disk.md)：当p′>2e^(−τ)/(1+e^(−τ))、N_z>0，真边高斯转率正、转数一和度数给全盘Gauss像测地凸；沿短球弧积分S⁻¹得两点支撑≥(1−ξ·η)/κ*。内移点凸包+r球保整盘且边界reach≥r；V=−.95、τ=.14、P=2/3或.37均可r=.30。凸补一般C1,1，未替代带负曲率肩的闭拼合。
