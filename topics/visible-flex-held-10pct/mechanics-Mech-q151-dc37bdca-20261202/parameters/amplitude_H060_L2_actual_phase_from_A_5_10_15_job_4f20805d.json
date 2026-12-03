@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-L2-true-A-forward-phase-5-10-15",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_phase_from_A_5_10_15_4f20805d.json",
+        "--plan-sha",
+        "968ed43308b58ab5829cd420ed1510c36e022d99e5eccc663c98f955488aaf4a",
+        "--minutes",
+        "265",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue only actual unresolved axes: outgoing80 K24 M8 to M12, registered F1.875 K49 transfer, actual phase45 active correction, same48-ring a30/a45 K49 folds, and true natural-A forward phase5/10/15. Receive already-returned hand/low-amplitude/thickness states without re-solving them.",
+  "source_parameters": [
+    "parameters/contact_F15_80deg_K24_M8_M12_4f20805d.json",
+    "parameters/amplitude_H010_phase5_actual_F1p875_K41_to_K49_4f20805d.json",
+    "parameters/amplitude_H060_phase45_actual_active_correction_4f20805d.json",
+    "parameters/fold_source_a45_actual_K33_to_K49_4f20805d.json",
+    "parameters/fold_source_a30_actual_K33_to_K49_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_phase_from_A_5_10_15_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-F15-outgoing80-K24-M8-to-M12",
+      "script": "contact_F15_80deg_K24_M12_from_terminal_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_80deg_K24_M8_M12_4f20805d.json",
+        "--parent-plan-sha256",
+        "8c1ac6e36692a3408db8f17d4e2ddd2662cfcbe9ea64c5994a2c6d49064169f4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_phase5_actual_F1p875_K41_to_K49_4f20805d.json",
+        "--plan-sha",
+        "1b81f74c14d084425b8adbb094536442ec420728f2659be5cf59c7c8025ed27a",
+        "--minutes",
+        "275",
+        "--max-steps",
+        "65"
+      ],
+      "name": "H010-phase5-F1p875-K41-to-K49-registered-transfer-probes",
+      "script": "amplitude_actual_F1p875_registered_K41_to_K49_4f20805d.py"
+    },
+    {
+      "name": "H060-L2-actual-stalled-phase45-active-section",
+      "script": "amplitude_H060_phase45_actual_active_correction_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_phase45_actual_active_correction_4f20805d.json",
+        "--plan-sha",
+        "0757c8dbb2f945aa3c1e5cb908ca9abdf8d31fe2655f28928723d985fbf00321",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "70"
+      ]
+    },
+    {
+      "name": "fold-source-a45-actual-48ring-K33-to-K49-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a45_actual_K33_to_K49_4f20805d.json",
+        "--request-sha",
+        "97f8ddd66cff4b12e9f3a2835e555c406be6291bcf6ce9c09d00b0bd7c718f42",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-source-a30-actual-48ring-K33-to-K49-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a30_actual_K33_to_K49_4f20805d.json",
+        "--request-sha",
+        "23abb61dfc0d3967d4d3d00fcb39be8ec266d65f426844df7ab66ada286e0a8f",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-L2-true-A-forward-phase-5-10-15",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_phase_from_A_5_10_15_4f20805d.json",
+        "--plan-sha",
+        "968ed43308b58ab5829cd420ed1510c36e022d99e5eccc663c98f955488aaf4a",
+        "--minutes",
+        "265",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

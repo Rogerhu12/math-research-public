@@ -1,0 +1,26 @@
+{
+  "run": 47122671430,
+  "job": 144310668192,
+  "source": "aa3a8472cd7ed0a8da9dd622c07c809a09a427b9",
+  "case": "H010-phase5-actual-F1p875-K41-to-K49",
+  "script_sha256": "a2c5cf8d5678f511875a9b60bfeb2d114aa3a215aa64e9477375e96d4dfc351a",
+  "run_receipt": "results/runs/47122671430/extension-1-H010-phase5-actual-F1p875-K41-to-K49/run.json",
+  "run_receipt_sha256": "bcbbacd7ad445b873947fcc14a4e980354807b092b469d83d4ea11a439abf7b5",
+  "archive": 15731002472,
+  "zip_sha256": "4023d8213a3266185e0da73814f976fe815657fce7e880e7095093fdabf7781c",
+  "bytes": 226,
+  "outputs": {
+    "incomplete.json": {
+      "bytes": 97,
+      "sha256": "0070407880a3729e6e590f55ce8bdfe764b760c53ea1e13d5fdfa6b5931259ca"
+    }
+  },
+  "incomplete": {
+    "status": "failed",
+    "reason": "Unknown material coordinate",
+    "exception": "ValueError"
+  },
+  "actual_new_K49_source_equilibria": 0,
+  "original_finite_gate_unchanged": true,
+  "code_inspection": "The only source of this literal is ExtendedShell.material_table.sample for an unregistered latitude. The precontract fold sampled_jets witness requests four arbitrary q values per chart. The error file contains no stack trace. The revised check registers just these exact independent latitudes without regrouping any original quadrature or state; it preserves the original six jets, gauge and control tolerances."
+}
