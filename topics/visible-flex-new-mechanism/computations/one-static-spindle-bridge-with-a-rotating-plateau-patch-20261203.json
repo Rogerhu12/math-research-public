@@ -67,7 +67,7 @@
     },
     {
       "path": "scripts/r938_fit_a_single_static_spindle_bridge_with_an_exactly_transportable_waist_patch.py",
-      "blob": "f9ed41125f28fb38e730c697bc32cfab2b1e6e30"
+      "blob": "36ad7d87f732734738912a016df6503b242123da"
     }
   ],
   "axis_config": "computations/hairpin-three-spindles-full-registered-torsion-20261203.json",
