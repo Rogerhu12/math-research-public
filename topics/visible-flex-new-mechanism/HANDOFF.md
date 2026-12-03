@@ -4,8 +4,8 @@
 
 ## 规矩、实际同步与历史
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 02:04:32 UTC / 6ea3a6b3f2103d66241d69cd03e212c2f3081fb7**。
-私库最近实际终端 pull 为 **2026-12-03 02:04:29 UTC / 7ef212215fa84ad8b695985af2f78512694cedcf**；QUEUE本会话2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 03:08:13 UTC / 1e8b0575cec6adc1db6c28844899cdf8059644cc**。
+私库最近实际终端 pull 为 **2026-12-03 03:08:01 UTC / 2e4bd92e6d6361f6ac622af51b57c1071ab56261**；QUEUE本会话2026-12-02进行中。
 native47014992968/job143942121743：02:04:30 pull、02:04:31 NFF即rebase、02:04:32双README未变、02:04:34 push3e7a59ca；art15677292698/ZIP35aeb113，科学0。下次≤03:04:32 UTC。02:39首发小时请求47021485049/job143964012842（71d92f），2:43 queued，未冒actual pull；旧x64重试143936574758待返。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-the-exterior-adjoint-return.md)及其全部archive链保留旧哈希/失败/成本；open历史仍有效。active log-2026-12-03.md；旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含外时不相加。
