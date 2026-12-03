@@ -1,0 +1,80 @@
+{
+  "observation_utc": "2026-12-03T03:40:40Z",
+  "workflow_run_id": 46926975423,
+  "repository": "Rogerhu12/math-research-public",
+  "main_commit_for_receipts": "5f76095fbfc2149db653ee525d14136788346612",
+  "source_urls": [
+    "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46926975423/jobs?per_page=20",
+    "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46926975423/artifacts",
+    "https://api.github.com/repos/Rogerhu12/math-research-public/contents/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423?ref=5f76095fbfc2149db653ee525d14136788346612"
+  ],
+  "queried_jobs": [
+    {
+      "name": "contact-h020-compliant-sync-L2",
+      "id": 143624525628,
+      "started_at": "2026-12-03T01:14:36Z",
+      "status": "in_progress",
+      "conclusion": null,
+      "current_step": [
+        [
+          6,
+          "Run the requested shell calculation",
+          "2026-12-03T01:14:56Z"
+        ]
+      ],
+      "artifact": null,
+      "published_receipt": null
+    },
+    {
+      "name": "contact-h020-compliant-free-L2",
+      "id": 143624525731,
+      "started_at": "2026-12-03T00:17:53Z",
+      "status": "in_progress",
+      "conclusion": null,
+      "current_step": [
+        [
+          6,
+          "Run the requested shell calculation",
+          "2026-12-03T00:18:15Z"
+        ]
+      ],
+      "artifact": null,
+      "published_receipt": null
+    },
+    {
+      "name": "contact-h020-fixed-sync-L2",
+      "id": 143624525865,
+      "started_at": "2026-12-03T00:33:04Z",
+      "status": "in_progress",
+      "conclusion": null,
+      "current_step": [
+        [
+          6,
+          "Run the requested shell calculation",
+          "2026-12-03T00:33:27Z"
+        ]
+      ],
+      "artifact": null,
+      "published_receipt": null
+    }
+  ],
+  "entire_run_artifact_count": 5,
+  "entire_run_published_receipt_directories": [
+    "extension-1-contact-h020-fixed-free-L2",
+    "extension-1-contact-h060-compliant-free-L2",
+    "extension-1-contact-h060-compliant-sync-L2",
+    "extension-1-contact-h060-fixed-free-L2",
+    "extension-1-contact-h060-fixed-sync-L2"
+  ],
+  "other_older_h020_fixed_free_artifact": [
+    {
+      "id": 15675139739,
+      "name": "q151-extension-46926975423-1-contact-h020-fixed-free-L2",
+      "sha256": "a23575dfbd231fc9b27a7feea36baf6bea82a6284bfd4a5c0c07d5ba30966012",
+      "size_bytes": 598437
+    }
+  ],
+  "binary_artifacts_read": 0,
+  "earlier_matrix_observation_utc": "2026-12-03T03:04:00Z",
+  "scope": "Separate metadata observation for three older original L2 jobs. The earlier 16-case matrix retains its original snapshot."
+}
