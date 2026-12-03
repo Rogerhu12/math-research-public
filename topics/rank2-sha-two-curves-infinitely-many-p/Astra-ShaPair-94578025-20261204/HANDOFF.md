@@ -78,14 +78,15 @@
 
 21:12 UTC私库实际pull并核根差异空：`808df540405ae33ad5287a91c497cf99e5086c7d`。R24/R25在#52 comment7392455977登记。
 
-R26已推 `950f2ff324800f0d107f2d7799bfdfe8e8d3720d`，R27已推 `2e68c6d596fba483a0a473a071cae0542637e935`，#52 comment7392854146已登记。R28证明两条真中央行的全部大两列外积非零及固定Gaussian相位的消去上界；仍无无穷素数非消失。
 
-R28已推 `e8fd78dfa270c68b10a3340138f45b57851714cb`。R29证明两原elliptic/theta全权只有一个固定相对符号，精确未平方比较同一原secondary；局部signed branch用真正则化迭代选择。没有无穷非消失结论。
 
-R29已推 `5b7ed8d5c1878b90d5fffdd226080ebad423e77f`。R30给同一径向正则单位的完整第二壳、log系数新全界和饱和类；不改变原K。R28以后issue评论待21:36 UTC secondary限流退避补发。
 
-R30已推 `1f3b7dade66e642c7767edde8d75f014005f6eb1`。R31完整原Hall↔MT及单一X₀(32)绝对类；该类非零推出一原usual主部为零，∞p非零仍缺。
 
-R31已推 `fa892bb24c3fd81c6d9affa4ed675932569758d3`。R32准确c平方类与Witt-Frobenius共同单位分解，使R6同一map在密度1/4普通族上全wild分支、原端点、NP及角逆半径无消取min；未证明原端点∞非零。
 
 规则差异核验后的实际 pull 主线提交：`b4092f0b93b6aa1dbd76f7d88d33faa5129a1cc0`（根与题面无变化）。
+
+R28–R32（全部中间）：真两列非零/消去界；全局未平方符号；原Miller第二壳；原Hall↔MT及固定X₀(32)绝对类；同一map普通全wild无消分离。R32推 `102d41e6a17aba7792d85865ff709789d5ab778d`。R33把完整原matching p⁴条件准确压成九个真实primitive系数，仍无∞非零。完整量词及路线变化见 [GAPS.md](GAPS.md)。
+
+21:54 UTC私库在workspace新部分克隆恢复后实际pull至 `dfb8e3213a32d8c5ad04b3e9bcc7e751939e31dc`；根blob仍f91824ac60d4bc6180e9920d249caacfde83f714，规则无变。repos/private别名已恢复；先前/tmp只读checkout已消失。21:54评论再次secondary限流，R28–R32登记待更长退避，已存原文。
+
+规则差异核验后的实际 pull 主线提交：`b1a09ed1c47aeba100ac62cf1a4073cccaa13b1e`（根与题面无变化）。

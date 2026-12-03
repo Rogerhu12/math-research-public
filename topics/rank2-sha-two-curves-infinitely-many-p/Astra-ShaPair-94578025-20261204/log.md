@@ -81,3 +81,5 @@
 - 2026-12-04（台北）：R30推1f3b7dade66e642c7767edde8d75f014005f6eb1。R31根全文审原#55 R26/R32，核实际dyadic CRT、primitive Dirichlet/CM twist、Gauss逆单位、MT全部norm/functional equation及固定分母；只用Bullach–Honnor §2.1基础式，不误用其SL₂满像主定理。亏格一补核两primitive符号角色、−219同一短模型、全部缺Euler单位、绝对边界精确CRT零、两sign轴period及真实p挠点lift独立性。
 
 - 2026-12-04（台北）：R31推fa892bb24c3fd81c6d9affa4ed675932569758d3。R32根复读R6完整G_I标记下降和R12同一paired-basis测度；核χ137χ219(det gσ)与Weil pairing、E3中心二次扭消去，故c准确平方类。两个真实period因子仅在同一有限权比中消掉；再用σ(C)/C∈Zp×和逐Witt系数σ−1满射构造共同V_a，所有wild点/NP及t-角逆半径均保真，未引入tame-full额外假设来证明非消失。
+
+- 2026-12-04（台北）：R32推102d41e6a17aba7792d85865ff709789d5ab778d。21:54 UTC重建失效的本会private只读部分克隆并实际pull dfb8e3213a32d8c5ad04b3e9bcc7e751939e31dc，根blob不变、index1.2KB；原private别名已恢复，不删他会文件。R28–R32的#52合并补发再次secondary限流，继续退避。R33根核truncated Dwork的乘子同余、唯一p+1共振、全Lie半径、matching小度解及两geometric基；elliptic独立审同一原输入并补Teich外投影的代表说明。GAPS更新为精确跨p命题与R27–R32实际缺口变化。

@@ -81,3 +81,5 @@
 - **R31（已证明，中间结果）**：[原cyclotomic Robert投影的精确Mazur–Tate恒等式](results/R31-the-original-cyclotomic-robert-projection-and-mazur-tate.md)，含[同一X₀(32)绝对cycle](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md)。原惰辅助q、普通p|(q−1)的全Hall投影等于真MT元素乘显式单位、translation与inversion；原B₂是一个指定二次模符号和。137正、−219负character将两测试放入同一固定亏格一绝对同调类的两轴，非零等价至少一个原B₂非零并推出原usual Sha[p∞]=0。尚未证明无穷p有此非零。
 
 - **R32（已证明，中间结果）**：[同一个原共同800映射在正密度普通素数上的分离](results/R32-the-same-original-map-on-a-positive-density-ordinary-ray.md)，含[Frobenius投影与全wild分支](results/R32-supplement-frobenius-projection-of-the-genuine-ordinary-mellin-function.md)。真实第四系数比属于√30003·Q(i)，故p≡1 mod4且(30003/p)=−1的密度1/4族上，R6同一固定map的原ordinary derivative及所有wild点首系数无消取min。完整真Mellin H_i=c_i V_a G_i，V_a为共同bounded unit、G_i∈Zp[[T]]，保全部Frobenius稳定ideal与NP；原t角逆半径也精确取min。usual坏推出延拓的tame条件仍保留。
+
+- **R33（已证明，中间结果）**：[原完整tame matching投影与九个primitive系数](results/R33-the-full-original-tame-projection-and-nine-primitive-coefficients.md)。在同一digit加权格中，所有正次数原matching条目统一得(s_d−1)(1+min(v_p k,v_p l))+1层；去掉准确临界指数后，全格p⁴条件恰等价九个原B^∘_(pa+b,a+pb)在1≤a+b≤3的指定整除。真实R11基、全部高阶factorial及Frobenius尾均保留，尚未证无穷p违反这些条件。

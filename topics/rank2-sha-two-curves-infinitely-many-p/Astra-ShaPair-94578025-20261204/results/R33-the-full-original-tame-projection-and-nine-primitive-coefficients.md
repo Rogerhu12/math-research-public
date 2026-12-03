@@ -1,0 +1,65 @@
+# R33. The full original tame projection in the digit-weighted lattice and its nine primitive coefficients through level four
+
+**已证明（中间结果）；主目标尚未证明。**
+
+Use [the original even-box theorem](R27-all-even-digit-boxes-of-the-original-kronecker-kernels.md)'s $p,\lambda=p/(p^2-1),\xi,\pi$, and $w(n)=s_p(n)/(2(p-1))$. Put $M=p^2-1$ and $s_d=2+\operatorname{corank}_{\mathbf Z_p}\Sha(E_d/\mathbf Q)[p^\infty]$. The coefficient array below is the genuine augmented $H_d$ of [the original R70](../../Astra-TwoSha-421b40c0-20261203/results/R70-actual-kronecker-kernel-and-nonzero-original-finite-moment-matrices.md); a positive first index gives the original raw derivative. Let $P_0$ retain precisely the matching monomials $u^kz^l$ with $l=pk\bmod M$. It preserves the critical exponential $E(u,z)=\exp(\pi(u^pz+uz^p))$. Define the actual unsmoothed remainder in the unscaled Lie coordinates by
+$$
+     B_d^\circ(U,Z)=H_d(U,Z)\exp[-(p+1)b_{(p+1)/4}(U^p Z+UZ^p)].
+$$
+Then $B_d/\xi=B_d^\circ(\xi u,\xi z)$ in the even-box note. At all sufficiently large inert primes:
+$$
+ v_p\left(\xi^{k+l}\frac{h_{k,l,d}}{k!l!}\right)-w(k)-w(l)
+     \ \ge\ (s_d-1)(1+\min(v_p(k),v_p(l)))+1                         \tag{1}
+$$
+for every positive-total-degree matching pair, with $v_p(0)=+\infty$. At the origin the coefficient vanishes. In particular the **whole** matching coefficient array of $H_d(\xi u,\xi z)$, and the matching overconvergent remainder $B_d^\circ(\xi u,\xi z)$, have weighted valuation at least $s_d$. No far-index precision loss in $k!,l!$ or in either digit weight occurs.
+
+For fixed level four, weighted divisibility of the entire projected array by $p^4$ is equivalent to the following nine conditions on the unscaled primitive coefficients:
+$$
+  v_p[U^{pa+b}Z^{a+pb}]B_d^\circ(U,Z)\ge4-a-b,
+           \qquad a,b\ge0,\quad 1\le a+b\le3.                        \tag{2}
+$$
+The nine coefficients are in the original unramified marking field. They determine the uniform level-four condition on all the infinite matching grid, with the sharper depth-dependent version (1) retained separately. The equality of conditions is about the original local arrays; no converse from (2) to infinitude of the usual primary group is asserted.
+
+## Uniform Lie-coordinate radius and the integral initial segment after the exact exponential
+
+First $t(w)/w$, $t=\ell^{-1}$, has its coefficient of index $n$ of valuation at least $-\lfloor n/M\rfloor$. Indeed in $\ell$ the coefficient of $t^{4j+1}$ is $a_j/(4j+1)$, $a_j=4^{-j}\binom{2j}j$. If $p^b\mid4j+1$, the first $b$ digits of $j$ are those of $-1/4\in\mathbf Z_p$. Writing $p=4m+3$, these alternate $3m+2,m,3m+2,m,\ldots$ from the lowest digit: $4(3m+2)+1=3p$ and $4m+3=p$. Doubling creates a carry at every even-position digit, at least $\lceil b/2\rceil$ in total by Kummer. Thus the denominator costs at most $\lfloor b/2\rfloor\le (p^b-1)/M$ for $b\ge2$, with no cost at $b=1$. The rescaled strict logarithm at valuation $1/M$ is integral, so is its inverse; the coefficients before this scalar extension have integral valuations, giving the floor. In particular $(w/t(w))^2$ is integral up to degree $M-1$. Writing $q_W=[w^W](w/t(w))^2$ and $L_W=[w^W]\log S(w)$ with $S(w)=\sigma(w)/w$, the identity $(\log S)''=-\wp(w)+w^{-2}$ gives
+$$
+ L_W=-q_W/(W(W-1)),\quad 4\mid W,\quad v_p(q_W)\ge-\lfloor W/M\rfloor .
+$$
+The resonant $L_{p+1}$ is $b_{(p+1)/4}$ up to the effect of the change from $t$ to $w$ and the prefactor $t(w)/w$. In fact their difference is integral at $p$, since $t(w)/w$ is $p$-integral through degree $p+1$, the logarithm of that integral unit has integral degree-$p+1$ coefficient ($p\nmid p+1$), and all subcritical $b_n$ are integral. We keep exactly the original $b_{(p+1)/4}$ in $B_d^\circ$.
+
+Set $\rho=1/(3(p-1))$. The nonresonant $L_W$ satisfy $W\rho+v(L_W)>1/(p-1)$. If $W<M$, $q_W$ is integral; $W\ge4$ pays the exponential denominator when $p\nmid W(W-1)$. For a remaining multiple of $p$ in $W$ or $W-1$, the first possible index after the resonance is $4p$, and the cost is only one. If $W\ge M$ use $W(\rho-1/M)-\log_p W>1/(p-1)$, valid for $p\ge17$: at $W=M$ it exceeds $(p+1)/3-1-2$ and its derivative is positive thereafter. The corrections $L_{p+1}-b_{(p+1)/4}$ and the middle binomials of $(u+z)^{p+1}$ times $b_{(p+1)/4}$ are integral of degree $p+1$ and satisfy the same strict bound after the indicated scaling. The algebraic torsion factors have integral expansions in $t$, and $t(w)/w$ and its inverse are bounded units at $v(w)=\rho>1/M$. The divided difference $(t(w_1)-t(w_0))/(w_1-w_0)$ is also an integral unit at this scaling: invert the divided difference of the scaled strict logarithm, whose positive-degree coefficients are strictly small by the stronger $1/M$-bound already proved. The explicit divided-difference formula for the marked numerator in the even-box note (6) therefore shows, for the actual units and their integral geometric combinations,
+$$
+                       v_p[U^iZ^j]B^\circ\ \ge -(i+j)\rho .            \tag{3}
+$$
+For very large total degree this gains a positive multiple of $i+j$ on the critical digit-weighted scale.
+
+In fact all coefficients in (3) of total degree $<M$ are integral. We verify this for the sigma remainder, since all the algebraic $t$ and $g_T$ factors and their divided differences are integral there. Choose a Gaussian integer $\alpha$ reducing to a generator of $\mathbf F_{p^2}^\times$, and write $b=\alpha\bar\alpha$. Its norm is prime to $p$. The square of $\sigma(\alpha w)/\sigma(w)^b$ is elliptic: the square kills the quasi-period signs, and in the exponential multipliers $\overline{\alpha\mu}\alpha=b\bar\mu$ and $|\alpha\mu|^2=b|\mu|^2$. Its normalized leading Laurent coefficient is $\alpha^2$. It is the algebraic function of its division-kernel divisor, by the same normalized-divisor argument as #53 R8. All nonidentity kernel points stay disjoint from the identity in the special fiber, since $p\nmid b$. On a smooth elliptic model over the unramified extension containing them the only possible extra vertical divisor is a multiple of the entire geometrically integral special fiber; the leading Laurent coefficient at the identity is a unit, forcing this multiple to be zero. Thus in the parameter $t$ the Laurent function times $t^{2b-2}/\alpha^2$ is an integral unit of constant one. Since $w/t(w)$ and its inverse are integral through degree $M-1$, the truncated original series
+$$
+                     (S(\alpha w)/S(w)^b)^2
+$$
+is an integral unit there as well. The same smooth-divisor argument gives integrality of $t^N(\sigma_T/\sigma)^N$ at each chosen study prime for R11's local prime-to-$p$ torsion marks, even when their order is allowed to vary; the fixed normalized leading coefficient is one and the unique $N$th root at one is integral.
+
+Write $L'_n=2(\alpha^n-b)L_n$. For the logarithm of the last truncated unit, the usual finite degree exponential integrality congruences give $pL'_n\in p\mathcal O$ when $p\nmid n$, and $pL'_{pm}\equiv\sigma(L'_m)\bmod p$ when $pm<M$, $\sigma$ the unramified Frobenius. Here $m<p$ and $L'_m$ is integral. These statements follow by lifting the truncation to an integral unit $F$, using $F(w)^p/F^\sigma(w^p)\in1+p\mathcal O[[w]]$ and taking its logarithm. The converse on a finite initial segment follows by induction: after cancelling the factors $(1+a_iw^i)$ from lower degrees, if the first remaining term is $cw^n$, its logarithmic Frobenius difference has coefficient $pc$ there. Thus divisibility by $p$ forces $c$ integral.
+
+For $0<n<M$, the multiplier $\alpha^n-b$ is a unit except at $n=p+1$, since $b=\alpha^{p+1}\bmod p$. For $pm<M$ the multiplier is congruent to $\sigma(\alpha^m-b)$ modulo $p$, and neither multiplier is exceptional. It follows that the same truncated logarithmic congruences hold for $\sum L_n w^n-b_{(p+1)/4}w^{p+1}$, since its lone modified coefficient is integral. Consequently $S(w)\exp(-b_{(p+1)/4}w^{p+1})$ is integral through this segment, as is its inverse. Mixed middle-binomial terms in the critical expansion have integral coefficients and degree $p+1$, so their exponential is integral through degree $M-1$ because $p(p+1)>M$. This proves
+$$
+                    [U^iZ^j] B^\circ\in\mathcal O\quad (i+j<M).        \tag{4}
+$$
+In testing the divided difference of $t$ in top degree $M-1$ one uses the coefficients of $t(w)/w$ up to degree $M-1$, exactly as available; the same indexing applies to the algebraic divided difference.
+
+## All weights and the genuine local input
+
+For a matching nonzero pair $i,j$ of total degree less than $M$, write $i=pa+b,j=a+pb$. The integers $a=(pi-j)/M$, $b=(pj-i)/M$ are nonnegative: a negative numerator divisible by $M$ would force $i$ or $j$ at least $M$. Then $r=a+b<p-1$ and $s(i)=s(j)=r$. Its normalized remainder coefficient has weighted valuation exactly
+$$
+                       r+v_p[U^iZ^j]B^\circ .                         \tag{5}
+$$
+For matching or nonmatching pairs with $i+j=n\ge M$, the weighted bound from (3) is at least $n(\lambda-\rho)-\log_p(n)-1$, using $w(i)+w(j)\le\log_p(n)+1$. For all sufficiently large $p$ this is $>4$ already at $n=M$ and is increasing thereafter. Thus on the entire matching projection $P_0B^\circ(\xi u,\xi z)$ the constant is $f_R(O)$ and every positive-degree coefficient has weighted valuation at least one. Multiplying by $E$ preserves the weighted bound, because $P_0(EF)=E P_0(F)$ and $v_*(E)\ge0$ coefficientwise by the two digit-sum inequalities in the even-box note. The same holds for $E^{-1}$; these two statements use coefficientwise bounded series, for which each finite convolution exists, without requiring weighted tails of $E$ to tend to zero.
+
+Use the pre-projection geometric representatives of R11's two integral basis elements $B_1,B_2$, with the same external integral linear change of basis giving $f_{B_2}(O)=0$ in characteristic zero. The true matching functionals $\mathcal T_{l+1,k}$ have exactly the character selected by the external $e_\omega$ projection, and $f_0$ has that character as well. Their evaluations on the geometric representatives and on the projected classes consequently agree. For the auxiliary basis the following uses only these matching values and constants of the actual geometric representatives; no algebraic action on the nonmatching geometric kernel by general Teichmüller units is required. With this convention the preceding estimate shows the complete matching arrays of $H_{B_1}(\xi u,\xi z)$ and $H_{B_2}(\xi u,\xi z)$ have weighted valuation at least zero and one respectively. For $l>k$ with $l=pk\bmod M$, the exact smoothed-and-desmoothed [R8 functional](R8-integral-mixed-readouts-of-the-original-local-units.md) $\mathcal T_{l+1,k}$ acts on the original local class with principal character $\gamma^l/\bar\gamma^k$ after the twist. The matching congruence ensures $l-k\ge p-1$, so its absolute-convergence comparison applies including $k=0$. Thus $P_d\in I^{s_d}$ and $Q_d\in I^{s_d-1}$ from R11, in the same basis, contribute at least $s_d(1+g)$ and $(s_d-1)(1+g)+1$ respectively after the common weighted scaling, where $g=\min(v_p(k),v_p(l))$. This proves (1) on this half. For $k>l$ the actual R70 (4) transposition at even total degree costs a unit; total degree is a multiple of $p+1$ on this grid. All the scalings in (1) are symmetric. At $k=l>0$, $k$ is divisible by $p+1$ and the genuine [R5-supplement identity](R5-supplement-signed-diagonals-and-noncentral-congruences.md) with the actual reference multiplies it by the integral signed scalar of order at least $s_d$, up to the fixed finite-exception unit. This gives the stronger $s_d(1+g)$ using the reference's weighted zero bound. Finally $h_{0,0,d}=0$. This proves (1), and multiplying the entire matching array by $E^{-1}$ gives the uniform $s_d$ bound on its remainder as claimed.
+
+Since $E$ and $E^{-1}$ both have nonnegative weighted valuation, uniform level four on the array is equivalent to it on the remainder. Equations (3)–(5) dispose of all $r\ge4$ and all total degrees $\ge M$, leaving exactly (2). More generally any fixed level $t$ is decided at all sufficiently large $p$ by $1\le a+b<t$ with threshold $t-a-b$. Obtaining a failure of (2) for infinitely many primes for the actual pair, or converting their simultaneous fulfillment into a divergent excess on the fixed growing determinant, would require new arithmetic information.
+
+## Review record
+
+The root checked the height-two logarithm carrying estimate, the finite Dwork congruences and their exceptional degree, the full digit-weighted radius bound, and the exact division thresholds in (5). A separate review checked that varying prime-to-$p$ torsion orders in the actual integral geometric basis introduce no vertical divisor or $p$-denominator. Its exterior Teichmüller projection is used only through the matching character functionals, as specified above. The proof gives an exact finite set of original local conditions for level four, not a supply of study primes violating them.
