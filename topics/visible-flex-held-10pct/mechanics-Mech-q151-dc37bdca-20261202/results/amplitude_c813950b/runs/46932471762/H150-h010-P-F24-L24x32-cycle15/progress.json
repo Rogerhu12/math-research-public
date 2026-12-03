@@ -5,12 +5,11 @@
   "level": "P-F24-L24x32",
   "mode": "cycle",
   "label": "H150-h010-P-F24-L24x32-cycle15",
-  "at_utc": "2026-12-03T03:41:51.928317+00:00",
-  "elapsed_s": 5764.84416404,
+  "at_utc": "2026-12-03T03:44:56.199324+00:00",
+  "elapsed_s": 5949.115174138,
   "process_returncode": null,
-  "output_lines": 24,
+  "output_lines": 25,
   "last_output": [
-    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"forward\", \"alpha\": 105.0, \"C_mm\": 2.7993407080477135e-20, \"U_J\": 0.00021829320531394238, \"converged\": true}",
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"forward\", \"alpha\": 120.0, \"C_mm\": -8.887022890939682e-16, \"U_J\": 0.00021829320531394233, \"converged\": true}",
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"forward\", \"alpha\": 135.0, \"C_mm\": -4.980472646545859e-19, \"U_J\": 0.00021829320531394233, \"converged\": true}",
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"forward\", \"alpha\": 150.0, \"C_mm\": 4.148231114833172, \"U_J\": 0.00017458626057725217, \"converged\": true}",
@@ -25,7 +24,8 @@
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 90.0, \"C_mm\": -2.9975301650740475e-35, \"U_J\": 0.000218293205313942, \"converged\": true}",
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 75.0, \"C_mm\": 2.1521977216997372e-19, \"U_J\": 0.00021829320531394205, \"converged\": true}",
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 60.0, \"C_mm\": -8.307891454036762e-20, \"U_J\": 0.000218293205313942, \"converged\": true}",
-    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 45.0, \"C_mm\": 5.364127138918049e-20, \"U_J\": 0.000218293205313942, \"converged\": true}"
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 45.0, \"C_mm\": 5.364127138918049e-20, \"U_J\": 0.000218293205313942, \"converged\": true}",
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 30.0, \"C_mm\": 4.148231114977283, \"U_J\": 0.00017458626057724878, \"converged\": true}"
   ],
   "status": "progress only; not acceptance"
 }
