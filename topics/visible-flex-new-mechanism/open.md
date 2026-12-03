@@ -150,3 +150,8 @@ cb618 / cfg5f6c / wf542fd只消费47037350679的第二接受材料，完整原�
 [1536/3072完整负场](notes/2026-12-03-two-complete-negative-angular-fields-still-fail-the-true-metric.md)均到T，真谱Gram最大1.14954/.0597432、真κ582.33/308.62，指定场不代物理位置，不能喂中片。658a0/d6c62/35e071只冻结两个已存场作周期真位置恢复和同标六jet读取，0PDE。ε=.15更宽初腰是另一个外在边界；同p时内g相同，但不冒同边界精化。
 
 [原端/外皮官返](notes/actual-genuine-ruling-end-budgets-and-original-entropy-exterior-before-the-first-map.md)47039234799显示384/384端平面可达，K_min峰3.725811，原19969外点κ峰4.458716<4.556820；首Φ使789点失厚。保原解析外皮而以全二阶新截面替掉旧肩，选K4.15并核混合II及开领/短弦；平面可达不等于全主曲率或reach。
+
+
+### 单个真实整肩首算：新解析三导、全材料二jet与对数开领（2026-12-03）
+
+[303923解析恒等式](results/the-analytic-third-entropy-derivative-and-all-angular-jets-of-the-optimal-ruling-profile.md)和f61691/43e97模块已发布。b5383e6d/45b9885a首次构造K4.15、转折宽.004的一张肩，保原解析外皮；真实可行开集cutoff含A_s/A_ss，高度饱和落在既证.045管内，两个端的对数领及动转折全二jet均读取。384端的q_ss使用新全site三次矩，非旧角差；其余旧投影/Frenet/H不重复。有限全主曲率若失败，按真实最坏标签继续改全纵/横几何，不把平面曲率预算称全厚。
