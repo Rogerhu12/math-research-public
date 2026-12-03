@@ -46,7 +46,15 @@ export function receive(p,read,sha) {
                 c.G5.sign_and_inertia_conditions_met,'Unresolved fixed-wall signs');
             result.side_gates={G3:c.G3,G5:c.G5,minimum_observed_side_margin_N:c.minimum_observed_side_margin_N,
                 source_rule_force_difference_N:c.source_rule_force_difference_N,force_resolution_floor_N:c.force_resolution_floor_N};
-            result.delta_energy_G3_G5=c.lower_barrier_source_quadrature??null;
+            result.delta_energy_G3_G5=c.lower_barrier_adjacent_rule_check??null;
+            if(p.side==='lower'){
+                const lo=points.saddle.G3.energy_J-points.minimum.G3.energy_J;
+                const hi=points.saddle.G5.energy_J-points.minimum.G5.energy_J;
+                const check=result.delta_energy_G3_G5;
+                need(check&&check.G3_J===lo&&check.G5_J===hi&&check.absolute_difference_J===Math.abs(hi-lo)&&
+                     check.relative_to_abs_G5===Math.abs(hi-lo)/Math.abs(hi)&&check.adjacent_2pct===(check.relative_to_abs_G5<=.02)&&
+                     !check.included_in_side_or_thickness_gate,'Different observed saddle-to-well source difference');
+            }
         }
     }else{
         const b=w.common_wall_barrier;
