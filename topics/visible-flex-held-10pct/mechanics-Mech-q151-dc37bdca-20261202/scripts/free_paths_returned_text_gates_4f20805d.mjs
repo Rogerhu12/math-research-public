@@ -29,7 +29,10 @@ function auditText(run, docPairs, source, archive) {
     const sig=native.checkpoint_signature, parents=new Map();
     const prefix='states/'+nativeName.slice(0,-5)+'-checkpoints/'+sig.slice(0,16)+'/';
     const keys=Object.keys(measures(reader.records[0].fine));
-    check(keys.length===9,'Global metric coverage');
+    const requiredKeys=['membrane_J','bending_J','shell_J','middle_min','middle_max',
+      'interior_min','interior_max','exterior_min','exterior_max'];
+    const completeMetrics = o => Object.keys(o).length===requiredKeys.length && requiredKeys.every(k=>Object.hasOwn(o,k));
+    check(completeMetrics(measures(reader.records[0].fine)),'Global metric coverage');
     const peaks=Object.fromEntries(keys.map(k=>[k,Math.max(...reader.records.map(r=>Math.abs(measures(r.fine)[k])))]));
     const counts={native:0,fine:0,producer_global:0,producer_regional:0,producer_three:0,
       strict_global:0,strict_global_failed:0,strict_global_undefined:0,strict_three:0};
@@ -37,6 +40,7 @@ function auditText(run, docPairs, source, archive) {
     for (let i=0;i<8;i++) { const k=i.toString(2).padStart(3,'0'); combos.producer[k]=combos.strict[k]=0; }
     const failures={},zeroFine=[],endpoints=[],matched=new Set();
     const gate=native.stationarity_gate;
+    check(Number.isFinite(gate) && gate>0,'Stationarity threshold');
     for (let i=0;i<reader.records.length;i++) {
       const r=reader.records[i],s=native.states[i];
       check(r.ordinal===i && ['degree','branch','index','target_mm'].every(k=>r[k]===s[k]),'State order or material control');
@@ -49,6 +53,7 @@ function auditText(run, docPairs, source, archive) {
         Object.keys(saved.npy_raw_payload_sha256).sort().join(',')==='parent.npy,record.npy,x.npy','Ancestry or manifest disagreement');
       parents.set(group,r.x_sha256); matched.add(name); allMembers.add(name);
       const coarse=measures(r.coarse), fine=measures(r.fine);
+      check(completeMetrics(coarse)&&completeMetrics(fine),'Coarse and fine metric coverage');
       const failed=[],undefinedKeys=[];
       for(const k of keys) {
         const a=coarse[k],b=fine[k]; check(Number.isFinite(a)&&Number.isFinite(b),'Nonfinite metric');
@@ -59,7 +64,9 @@ function auditText(run, docPairs, source, archive) {
         }else if(frac>.02) {failed.push(k);failures[k]=(failures[k]||0)+1;}
       }
       const strict=failed.length?false:undefinedKeys.length?null:true;
-      const ng=s.projected_gradient<=gate, fg=r.projected_gradient_fine.projected_inf<=gate;
+      const residuals=[s.projected_gradient,r.projected_gradient_fine.projected_inf];
+      check(residuals.every(v=>Number.isFinite(v)&&v>=0),'Missing or invalid projected gradient');
+      const ng=residuals[0]<=gate, fg=residuals[1]<=gate;
       check(ng===s.stationary && fg===r.fine_residual_within_native_gate &&
         r.regional_2pct===(r.failed_regional_metrics.length===0),'Native or readback gate');
       counts.native+=+ng;counts.fine+=+fg;counts.producer_global+=+r.global_2pct;counts.producer_regional+=+r.regional_2pct;
