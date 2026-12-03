@@ -1,6 +1,6 @@
 'use strict';
 // Full endpoint derivative after eliminating the collocated original interior equations.
-function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSolve,hex}, selectedModes=null) {
+function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSolve,hex}, selectedModes=null, observe=null) {
     const nx=grid.length,d=2*K+1;
     const base=read(y,endpoints(co),1,true);
     const interior=base.F.reduce((m,x)=>Math.max(m,Math.abs(x)),0);
@@ -37,6 +37,7 @@ function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSo
     }
     const J=[1,...eq.core_frequencies.map((m,i)=>(1-m*m)*hex(eq.core_coefficients_hex[i]))],mean=[1,...Array.from({length:K},(_,i)=>.5*(J[i+1]||0))];
     const directions=bandSolve(base.cells,K,mean,rhs);
+    if(observe) observe({K,grid,y,eq,raw,hex,radius},directions,columns);
     const index=[...Array.from({length:K},(_,i)=>i),...Array.from({length:K},(_,i)=>(nx-1)*d+i),(nx-1)*d+K];
     const jac=index.map((row,i)=>columns.map((_,j)=>directions[row][j]-direct[j][i]));
     const n=y[0].slice(K),L=J.length+n.length-1;
