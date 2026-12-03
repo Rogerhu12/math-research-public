@@ -1,0 +1,98 @@
+name: Assemble the completed same-point high modes and fit both complete spatial sides
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-common-134-consumer.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-common-134-consumer-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: 27affdc31de9fa0db35d454227aedb0f3a2e31ac
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  assemble-and-fit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Prepare the numerical consumer
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        python -m py_compile "$S/assemble_common_response_packets.py" "$S/assemble_and_fit_common_high_modes.py" "$S/fit_common_continuous_space.py"
+        python -m pip install numpy scipy
+    - name: Download the already complete original 78-column common model and seeds
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47034703263'
+        artifact-ids: '15684029991'
+        path: ${{ runner.temp }}/old-common-paid
+        merge-multiple: true
+    - name: Download the already complete original 56-column shoulder packet
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47039810871'
+        artifact-ids: '15688381411'
+        path: ${{ runner.temp }}/new-shoulder-paid
+        merge-multiple: true
+    - name: Download the already complete original 56-column cap packet
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47039374254'
+        artifact-ids: '15688630589'
+        path: ${{ runner.temp }}/new-cap-paid
+        merge-multiple: true
+    - name: Pull actual current rules separately from the source checkout
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/common-134-consumer"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/common-134-rules" HEAD
+        git -C "$RUNNER_TEMP/common-134-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/common-134-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/common-134-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/common-134-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/common-134-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+        python -c 'import json,numpy,scipy,sys; print(json.dumps(dict(python=sys.version,numpy=numpy.__version__,scipy=scipy.__version__)))' > "$P/python-runtime.json"
+    - name: Assemble literal matching original packets and fit all 134 complete variables
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/common-134-consumer"
+        python -u "$S/held10_rule_command.py" \
+          --repo "$RUNNER_TEMP/common-134-rules" --baseline "$RULES_READ" --topic "$TOPIC" \
+          --record "$P/rules-periodic.json" -- \
+          python -u "$S/assemble_and_fit_common_high_modes.py" \
+          --scripts "$S" --paid "$RUNNER_TEMP/old-common-paid" \
+          --shoulder-append "$RUNNER_TEMP/new-shoulder-paid" --cap-append "$RUNNER_TEMP/new-cap-paid" \
+          --cap-response-sha d71c781fefda662eeff43ec69ef88034701eab994f60cd7cebb680586cee8b1d --cap-space-sha 2b2a83021b76f563f22c381f21723d9eae5922d38e0999ecc5eacc19c006df4f \
+          --cap-inputs-sha 8262d9a802211522e594cf094b0898a4a2119f7a4e3163586e7e5ad30fecc6c3 --out "$P"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-common-134-complete-consumer-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/common-134-consumer
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
