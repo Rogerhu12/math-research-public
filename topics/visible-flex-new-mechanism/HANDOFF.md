@@ -12,29 +12,29 @@
 
 ## 完成门与完整旧记录
 
-同一闭连通M，全时C²连续嵌入；D=diamF0，全O3+平移后δmat≥.3D、δE>0、全时reach≥.1D；一个固定g全M×时间相对Gram≤1e−6，再同g/参数/时间精化到机器/solver容差；若干完整mesh各<5MB，严格差距如实。全部过后接.5D/最大比例。当前候选均未同时完成；三个时刻、有限曲率或辅助法向场不能当全时真闭嵌入。
-[本轮前完整HANDOFF](notes/2026-12-03-state-before-the-positive-free-cap-and-fully-released-cartesian-solves.md)串接全部旧记录、身份、预算、#13–19与规矩。active log-2026-12-03-2.md。GAPS主线v31，根已读实际差异；R9032全相<.171259，R9036的10%族不能当30%，R9037无定量Θ不可借角。
-root独审/官返/main/小时pull；global整体职责与真扫片球，cap球内全XYZ桥，exact分支正密度/自由帽/共径钟。工具重置后从原回执恢复，未重做科学。
+同一闭连通M，全时C²连续嵌入；D=diamF0，全O3+平移后δmat≥.3D、δE>0、全时reach≥.1D；一个固定g全M×时间相对Gram≤1e−6，再同g/参数/时间精化到机器/solver容差；若干完整mesh各<5MB，严格差距如实。全部过后接.5D/最大比例。当前候选均未同时完成；有限时刻或辅助场不能当全时真闭嵌入。
+[本轮前完整HANDOFF](notes/2026-12-03-state-before-the-distinct-branch-clock-and-cylindrical-pole-returns.md)串接全部旧记录、身份、预算、#13–19与规矩。active log-2026-12-03-2.md。GAPS主线v32，根已读实际差异；R9032全相<.171259，R9036的10%族不能当30%，R9037无定量Θ不可借角。
+root独审/官返/main/小时pull；global真扫片球，cap球内XYZ桥，exact分支/自由帽/共钟；重置后从原回执恢复。
 
-## 单真扫片球：第二十次已付，必须更换不相容旧极
+## 单真扫片球：第21同g圆柱全盘正式成功，整体仍未解
 
-[第20全圈实体](notes/the-twentieth-physical-sphere-tests-the-complete-rigid-motion-of-every-latitude.md)，main ba790890；run47184000804/job144530750192，trigger03f0954e，源6f995b1d/cfg09561c3e/wfbd6a85e8。
-五幅0/.25/.5/.75/1均实测，.25在五网合并R1.37127712、κ3.57201250、支撑.30417437，预算−.020356/支撑余+.029919；两整轴2.098383/1.639322、必要误差.241988，固定g误差1.078044。原形固定g .686316。两有限几何过关不等于连续reach；.2904仅条件折返假设，.25本身κ>1/.2904。
-两形逐圈七列真平移/旋转/相移及全部角速比例：有界持出对偶.106586/.201331；固定速度界/当前离散行才有效。角钟单独不改像；8张改周长/姿态实图全部超曲率预算，原形全姿态κ15.56345，.25全姿态κ7.06511且支撑余−.049285。十二C²定义、两组工作/持出矩阵与四新全场已存；无旧fit/Green/ODE。
-summary66313/3771d32a；art15765362543/17587679/2c4f7118；外18871203861含18320794864ns。留19方向1868/9bf631a1、18state3199/22d7a278，绝不重拟旧两轴/整圈姿态。
-[全圈七列容量](results/the-full-mixed-metric-capacity-of-rigid-latitude-motions-on-one-fixed-material-sphere.md)main ddc9416f：整角F=0线性，E横向仍非线性；有界对偶不借数值rank作无界严格阻碍。
+[第20全圈实体](notes/the-twentieth-physical-sphere-tests-the-complete-rigid-motion-of-every-latitude.md)main ba790890/run47184000804：.25固定g1.078044；7速度对偶只对指定界有效，8改姿态实体均超曲率。所有状态/成本/身份已存，0旧fit/Green/ODE；.2904仅条件半径，实际κ3.572已超倒数。
 
-**新的结构诊断**：旧固定reference在s≥.94T整盘为σ[ds²+(T−s)²dθ²]，σ1.032563069536256，K=0；旧实极#15两主值数值.217802/2.017164。#17–20保护旧极，所以同旧实形/同标号不能达精确平g；严格有限系数正K证器将由新程序首先执行，未返前不冒已证数值。旧#21 03ad0bc源码从未首发。
-新#21 0e2c17e1/cfg9e5f9524/wf93ed2b54已根全读/双peer：同g两极整盘改成k=2真圆柱，六宽过渡各五网，新132个全XYZ控制止于.94T；保存原/新极误差、两真形独立126×144，必要时先恢复几何。首步先精确筛同g的K和腰均值，违门则0新LP并换g；全g、全管仍须实付。
+[第21真圆柱极盘与全XYZ](notes/the-twenty-first-sphere-replaces-both-polar-disks-and-fits-the-full-cartesian-latitude-fields.md)，maindcb8eebc；trigger54a6a5963279fbca4777afa16ae20ad9bf055809/run47190432185/job144554105418成功。源0e2c17e1/cfg9e5f9524/wf93ed2b54，旧9ba/03ad从未运行。
+原固定g在s≥.94T为σ[ds²+(T−s)²dθ²]，K=0。旧有限极已用真实Bernstein dyadic+exp有理包严格得κx>.21、κy>2、K>.42，保护此极不可能精确同g。新两整圆柱盘真k=2，完全同g，实际H1.26、rp.10632122，片法管开半径.5；跨片另证。
+同一个原g已704全格有向包|K|<6.022755，区外0；两真极D≥2.52给B²<15.747040，单点腰均值门0击中，不能把此g判不可能。参考state1598/4852b6ec。
+两实际父形各6新轮已付，分别选择过渡.82T/.52T；独立g误差.551212789/.677422423，phase必要下读.459455842/.448728。五网合并κ3.449141/3.398082，R1.429447/1.373561，支撑.298391/.300647，预算−.013927/−.066505，都是有限读数。
+新真定义4822/3f2a772f98d3e30a7319a4eba88f12dc63c2a05e1961183fe47b2293bb37b14e、4775/2380c273482cf190dbe8011383d9b7e27c74907fbb55eddf1a174e8856baa34f；两独立field3645257/b5f14733、3637327/c975d61d。summary59662/4b55c877；art15767452492/7171032/315892dd；外55892897466含55295216251ns。不得重6LP/旧全圈运动。
+global下一#22只接这两真形，在实际I上求两个夹紧调和标x,θ并与真实XYZ联合；同g保持、全三Gram和新材料叶相位独查。两坐标调和是必要条件，不当保全g；J>0与真开领要另验。R135已给有限正K面积排除，不重证不移本g。
 
-## 从早肩到真盘：五次整XYZ已返，新球内控制网运行
+## 从早肩到真盘：五次整XYZ已返，新球内控制网已返
 
-[旧保留7c8](notes/2026-12-03-47163542843-the-first-spatial-latitude-velocity-step-on-the-retained-polar-bridge.md)common .137727936/phase .319270610/κ5.203447922；cdcb/cddff均未胜；全部真5图已恢复，不重拟。
-[早硬口位置盒](notes/2026-12-03-47181255791-the-three-returned-position-width-certificates-and-the-earlier-released-rim.md)：run47181255791/14dc6f47，三个各72检查，±.001/r.28的g必要误差7c8 .04691650、cdcb .40601398、cddff .65782960。只对指定位置盒与注册g，不是数值母图自动包络。保留至.50005即有正下界，至.41831已含κ3.66884峰；8试选cut68=.301315411，非全部连续口唯一。cddff末5盒已补：1.3排除、其余仍未解。
-[整XYZ五步官返](notes/2026-12-03-47185418159-five-cartesian-steps-from-the-earlier-waist-to-the-hard-disk.md)，main b773a67e；run47185418159/job144535905199，triggerb56f25d3；源8e1e1ddf/core1b53bf4e/cfg5b98bea4/wf54971b0d。496真实位置控制、3seed、5步25trial全付，接受1,1,.27,.27,1。
-finalκ59.63216/common .869172/phase13.28726，flow−.031125，Dlow3.05899997；末.27另已付κ66.31453/common.470221/phase1.766990。原点截压17134节点且rawR1.59424，压缩导数仍坏。state8388/7e37c7ae，末.27state4058/469c25d4，summary36834/49b91dc9；art15764949858/102319750/9411e585；外187538273183含186843274052ns。完整地图/共钟身份见note，0旧fit/PDE/ODE。
+[7c8及所有后继完整身份](notes/2026-12-03-state-before-the-distinct-branch-clock-and-cylindrical-pole-returns.md)：7c8 common.137728/phase.319271/κ5.203448，cdcb/cddff未胜；指定±.001位置盒才有严格下界，不包母图。整XYZ47185418159的5步25trial已付，截压曲率失败，state7e37c7ae/469c25d4保留，不重做。
+
 **新有界控制网47188618052已成功**，trigger a36e69552ba691733c5569ce42fb34053372e86a；corec65d52f1、entry14f26e0a、cfg28001f53、wfd15ca82d。682控制、4种子、5轮新方向；左完整开领.094、右真盘开领.045，最大盘arc .530628在已证.543311范围。根全源/配置/wf及双peer通过。
-[连续球内证明](results/R938-the-entire-bounded-control-net-inherits-the-true-centered-ball-of-its-two-registered-collars.md)main95a0a8a8：原7c8完整保球半径6868847718148713/4503599627370496；真盘R≤839437230163793/562949953421312；全部非负周期/径B样条控制R≤1.518，三凸权直接真XYZ，精确dyadic逐控制验球。D≤3.050382；没有逐点径向截压。真返5步25trial：κ8.79584/common.585279/phase2.82250/flow+.067474/0clip，state6868/b225d157，art15766584247/89994266/0a6f80e7。目标reach .30505未证，旧前缀只.3005；完整身份见最新note。
+[连续球内证明](results/R938-the-entire-bounded-control-net-inherits-the-true-centered-ball-of-its-two-registered-collars.md)main95a0a8a8：原7c8完整保球半径6868847718148713/4503599627370496；真盘R≤839437230163793/562949953421312；全部非负周期/径B样条控制R≤1.518，三凸权直接真XYZ，精确dyadic逐控制验球。D≤3.050382；没有逐点径向截压。真返5步25trial：κ8.79584/common.585279/phase2.82250/flow+.067474/0clip，state6868/b225d157，art15766584247/89994266/0a6f80e7。目标reach .30505未证，旧前缀只.3005；完整身份见[实返](notes/2026-12-03-47188618052-five-finite-steps-on-the-bounded-cartesian-control-net.md)。
+新实供体场源3c8f5f19/core150746b2/门57ed4bfe/cfg77518eee/wf7dd9b5cf，triggere745c672/run47192228131运行：0旧拟合，保同b225、按点|b|≤(1−a)R/0≤a≤1，ΣN(b+aP)可真实恢复7c8局部。其左领原κ不能当合格，新三片曲率必须分解实读，四priority/新角弦门只为有限更新。
+
 [有角近弦容量](results/R938-ordered-material-angles-bound-the-distance-between-and-along-complete-latitudes.md)mainfc85a222：横向注册后Kij(δ)单调，近弦角容量可沿纬圈图累加；需同g/全reach/位置盒，未知混合F不得漏水平角移。可接新真实形状位置门。
 
 ## Hairpin：正全域已返，改独立分支密度和共同径钟
@@ -42,11 +42,11 @@ finalκ59.63216/common .869172/phase13.28726，flow−.031125，Dlow3.05899997�
 旧短宽p/Codazzi、浅圆帽反向唯一性已严排，对应0运行；整腰带|v|≤.49有D<2.49/法管.25/材差>.828，尚非闭球。
 [三真不同spindle盘](results/R938-three-genuinely-different-spatial-polar-caps-on-one-round-metric-and-their-complete-receiving-traces.md)同g、κ<3.68/local法管>1/3.68。旧47179132925的六轴/三全T已付；其初H1.310973与固定腰κ>3.91严格不可能厚。新H硬[1.03,1.24]，不得复用坏极位。
 [完整自由帽DtN](results/R938-one-Dirichlet-to-Neumann-mismatch-measures-both-complete-polar-rim-shape-traces-and-the-registered-spatial-seam.md)已根/双peer/CNS原文核；辅助MA盘及ell/m标量投影不等于真全空间闭合。局部自由帽存在、整体Gauss/全T仍未付。
-[自由正盘实际结果](notes/R938-actual-free-Dirichlet-caps-on-the-returned-meridian-and-the-negative-slope-recrossing.md)，main6fe9a55c：run47185454386/job144536037899，triggerb1a44cde，diskd0bf6246/positiveab9b453c/entry4139ee16/cfg2b31e415/wf554eaa7a。
-三持出jmin .313369/.557059/.307695，|Y|max .953/.946/.943，全极H1.24；但T32.34/40.01/9640.96，dN180.86/267.92/839456.35，全在负v回零层；末腰层6.813e−5迫使回访j0，定位s≈.4809。真实闭图Gram5023/5961/6.05527e8，D实弦13.13/4.48/105.94，单盘Gram2.66e−6/1.15e−5/5.28e−5。正图只修域，未修可积性或全g。
-全部三盘、初末状态、真closed定义/normal场/完整rim证已存；summary36392/0dcb55c7，art15764634648/18245619/73937e9e；外24197516183含23502943522ns。0旧轴/旧角fit；不得重跑。
+[前三自由帽实际结果](notes/R938-actual-free-Dirichlet-caps-on-the-returned-meridian-and-the-negative-slope-recrossing.md)，main6fe9a55c/run47185454386/job144536037899。正j已修域，三持出T32.34/40.01/9640.96，真实闭图Gram5023/5961/6.05527e8；坏峰在负v回零重置j0。真三盘/closed/normal/rim定义皆存，单盘Gram2.66e−6/1.15e−5/5.28e−5；全身份/cost在note，art15764634648/18245619/73937e9e，不重旧拟合。
 [新分支运输与共同clock](results/transporting-the-full-normal-density-on-distinct-meridian-branches-and-releasing-one-common-clock.md)，maind97bf9d7，根/双peer：四均匀卷积正分布使真腰j0→1且点wise∫j=1，末j_t=j_tt=0；每一单调v分支独立端Y/j，内部回v0不重置j0。严格q=(Y1−Y0)/Δv>0、末σ′零矩修补，正域/两端2jets相容。原材料u积分避免尖峰FFT alias。
-共同d=(ds/dx)/p使p=Rexp(−∫vd)，一个新固定g；dT=G+dM给全角投影余量，真实p dN Schur给clock下界。改d须新验全部位姿/三矩/H/全桥与真帽。exact正在实现，复用最近三盘controls，不重新旧fit。
+共同d=(ds/dx)/p使p=Rexp(−∫vd)，一个新固定g；dT=G+dM给全角投影余量，真实p dN Schur给clock下界。改d须新验全部位姿/三矩/H/全桥与真帽。首跑47190389901/job144553943439已付4GN全接受，目标3.33847→2.81299；真共钟38406/c49b2773、phase0field5019268/00a2e1a4已存。首held T156.746/dN193.674/gap.328304，真腰j误2.01e−5；空间在t0严格零位/间距门停，0闭图。summary12872/310142c4，art15768300267/5065202/1928916c；外23072886729含22506844912ns。恢复包77e73833/cfg7d4449d8/wf175873df，triggercc034c8d/run47192096604/job144560071529在逐位重选节点门停，0新科学，summary2161/2ab143bb，art15768308394/1728/d9b8cb09，外2110820411含1361949836ns。新恢复aa9a4cda/cfg3df12f66/wf4c05eedb将直接归档turns/quads/节点及付过y/root；先报逐项差和p,d,s重放，复用首held，只补两held和3位置，0GN/0root/0盘重解。
+
+[同一真实位置的Gram原函数](results/the-vector-primitive-of-torsion-gives-the-actual-metric-of-a-registered-position-including-both-closed-rim-corrections.md)main1969017e，根双peer已核：R=Qα−pje，含p_x+pdv、s_x−pd和角场B/C/D及Wα全部残量，真X_u/p=e+R/(pj)，真X_s含χ和W；两端Hermite必须加C_s/C_u。非零T或dN不能单独排实际Gram，下一优化转真向量积分与全Gram。
 
 ## 其余有效整族
 
