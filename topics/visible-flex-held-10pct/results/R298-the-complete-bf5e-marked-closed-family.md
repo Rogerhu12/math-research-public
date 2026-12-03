@@ -15,7 +15,7 @@ $$
 完整保留其历史身份；初版冻结正文SHA为
 `da1babfd7e4ec8634a0e9507f4149abfa8236b16c02512cf5b443d8f19674181`，
 提交为 `9417d9e2d9f022a91a2ab0160c286b06f30d374b`。
-实际五网格交付仍在执行，不能只凭数学门齐备宣布课题收尾。
+实际五网格及同字证明包已在§14全部交付，原README数值完成条件已齐；更强比例目标继续，精确存在性缺口仍如实保留。
 
 
 本文把同一 bf5e 的 [R293 完整帽](R293-the-complete-bf5e-cap-below-the-original-tolerance.md)、[R296 原肩](R296-the-complete-bf5e-original-shoulder-certificate.md)、[R297 自身空间几何](R297-bf5e-paid-cartesian-geometry.md) 和 [R295 §14 的实际肩锥桥](R295-full-circle-original-developable-terminal-series.md) 接成一张真正覆盖原材料球面的闭图。这里完成的是这些已付输入的准确粘合与全局推论，不重新求任何组件场。
@@ -530,10 +530,9 @@ $$
 新的 [write_bf5e_terminal_tolerance_ledger.cjs](../scripts/resume_980f70e5/write_bf5e_terminal_tolerance_ledger.cjs)
 在保留该父ledger和原十二文件身份的基础上，追加本节证明及新实际来源，
 只更新本图的度量上界、终容差状态和严格下降倍数；几何定义与有限显示不变。
-新ledger本身仍须由实际只读消费者生成到Actions工件，
-源码准备不冒作其CLI已经执行。
+该新源首次登记时不冒称CLI已执行；§14现在给出真实二十输入生成、完整文件审核与交付工件。
 
-本条数学数值门已经支付，但实际五网格尚未通过输出检查。
+§13发布时数学数值门已经支付，而实际五网格尚未通过输出检查；随后§14已全部完成。
 run47083188546在成功绑定十二输入后，被有限三角面严格朝向检查拦住，
 未完成交付；后继修复仅处理有限材料网采样和输出，
 不删除检查、不重求原肩帽、不改变准确图。
@@ -548,3 +547,109 @@ run47083188546在成功绑定十二输入后，被有限三角面严格朝向检
 review.json由日志逐字重建后SHA也相同。
 本机终端在10:08:29的实际pull重试及10:19附近的恢复探测仍在启动前失败；
 最近本机成功pull仍为第12节记录，不把上述云头或API读头冒作本机pull。
+
+
+## 14. 本图五网格及同字终容差证明包：实际完成
+
+### 14.1 网格身份与有限采样修复的范围
+
+[R294 §16–18](R294-registered-full-time-family-and-material-mesh-generator.md)
+已完整记录两次真实失败、原有限点缓存及唯一冗余环的诊断。
+初次失败的面不是负号被忽略：相邻采样标签
+$1/100000$ 与 $2951479051793529/295147905179352825856$
+只相差约 $1.694\times10^{-21}$，部分浮点坐标重合，准确行列式为0。
+
+后继只在五时共同的有限采样表里保留后一环。
+原连续材料点没有被等同，准确分支、cut、桥核和曲面定义不改。
+每个保留点直接取原缓存中的同字坐标，不求场、不重新评价原图。
+完整old→new映射保存14146个旧ID到14018个新ID，
+其中14018项对应同一个原准确材料标签，另128项明确是被省去采样的绘图代表。
+五时保留索引完全相同。
+
+唯一成功生成是run47086231780、job144182914317。
+其工件15708997387、ZIP
+`0318f45d5bbd5273cc6e9a6ffcc867fac94f34fcecc6c7b51cf8eb5cbdcaca9b`
+保留原mesh.json、recipe、完整材料映射和五份文件。
+以下最终打包逐字复制这些文件，不产生另一组坐标。
+
+### 14.2 最终只读包与独立准确面检查
+
+最终唯一消费者为
+[run47087820888](https://github.com/Rogerhu12/math-research-public/actions/runs/47087820888)，
+job144188500123，冻结源
+`e11db68183f6a88fb42c8e26fbc28088e64da0e4`。
+[package_bf5e_registered_family.cjs](../scripts/resume_980f70e5/package_bf5e_registered_family.cjs)
+的SHA256为
+`53bfbe3cd68a2cc3ac96d637f7de43cdfe8ce2b77e94e259a2dcede0e0c3d804`。
+它实际调用§13的新ledger CLI，
+同时按原binary64分量的**准确有理数**检查全部140160个面。
+每面使用原x、y、z_base与单独marker_z_offset，
+全部行列式严格正，使用浮点快判的面数为0。
+
+每份网格有14018顶点、28032面、42048边，
+每条无向边恰有两个反向入射面，Euler特征数为2。
+五时材料列共同SHA为
+`5a916b04c45306bac5a391bbd895079edf629748490000487c1eedb65cc33ff6`，
+面索引共同SHA为
+`8f573e6a00d240c882a8dc28c516e7ae08b716deac41f6d7328cd253dd73b583`。
+每时四个marker ID与四个赤道axis ID均分别恰出现一次。
+完整映射的覆盖、唯一准确父ID、128项绘图代表及共同索引检查全部通过。
+
+| 文件 | 时间 | bytes | SHA256 |
+| --- | --- | ---: | --- |
+| mesh/t-0-of-4.ply | $0$ | 2397893 | b87e5ba9e3999c987b3cf221ece29f7b180ab9c29a7823b3d27ffa0a0d0af1b2 |
+| mesh/t-1-of-4.ply | $1/4$ | 2398431 | 0133566fadec16c6fcf2e298119a5ce24c7d166abb7d312ad23a7b8598b71f4b |
+| mesh/t-2-of-4.ply | $1/2$ | 2398463 | bf9eb019032488f4ef09ae69e4afefec095a906879401b88aa038b7ec4c8a7f4 |
+| mesh/t-3-of-4.ply | $3/4$ | 2398413 | f5591cc85702bae0d95d09acbdf1add9478feaf2bbbeefa920b14479b3e155ab |
+| mesh/t-4-of-4.ply | $1$ | 2398136 | f9985ec7841b05edf57084686a6bbbefddf4f2d922f435562e78b9b9010db30c |
+
+全部严格小于5 MB，且五个SHA与生成任务逐字相同。
+
+### 14.3 实际新ledger、保留的历史与复现范围
+
+[最终工件15708387991](https://github.com/Rogerhu12/math-research-public/actions/runs/47087820888/artifacts/15708387991)
+名称为held10-bf5e-registered-family-delivery-47087820888-1，
+大小2746456字节，ZIP SHA256为
+
+`eb3a482bf9feaaaa323619bfb44642a9d12cb0d41e8770bac7057d43c232a55b`。
+
+| 工件内记录 | SHA256 |
+| --- | --- |
+| closure-ledger.json | 3114c111b083b12b0b76b5b6c0d4a821e1e43fdb97f419dcd3bd37a3a79605c3 |
+| delivery.json | dbd8f9b92a4e0ac87fd1d21c28ab76be10d3e88d6ceba2392afa482f5b58c7fb |
+| family-recipe-with-terminal-certificate.json | 461ebce5bf4e1bedfabd5e25856d7fa2364c2f89e0d97b31f44d08a393180340 |
+| finite-mesh-audit.json | b179c1b650fbb254b04831b676051118c26dc586a1a7c3eb17269e0073e2c661 |
+| 原mesh/mesh.json | 9a7a464545458063b44954f7d521cf9f354403b1f358022a2dfc3dd776562454 |
+| 原mesh/family-recipe.json | 7ed28d6217fe73cb40310b6829e218a580010119df7ce3a168330e656c97f42f |
+
+新ledger源SHA为
+`d9f04a24f8d742329705591fc5209ace3745d4f5db9b8eed450eaceeda1ed15f`，
+原十二输入与新增八输入全部由实际文件SHA守卫通过。
+其父ledger仍是旧6308，旧171c生成源及初版da1正文保持；
+新增证明使用§13发表时的冻结数学快照
+`4ab9e4cc044bfd4d892b5ff1139361d22f8d4e18bf4d0ddea4a6510744ea2917`。
+本文件后续显示格式和实际交付记录的补充，不改变该冻结快照的数学结论。
+
+新ledger实际写入 terminal_tolerance_met=true、
+metric_upper_exact=600171258471/100000000000000000000000、
+strict_error_ratio_to_R222_less_than=1/2500。
+same_accurate_surface为true，new_refinement_field为false；
+原组件几何界、真实均值、六宽和有限坐标均未改。
+旧ledger的false标志没有被覆盖。
+本代理亲读实际小JSON，并从已核全局聚合和明确来源逐字重建
+ledger及delivery两个完整小文件，两者SHA均与实际输出相同。
+
+工件含20个原/新增证明输入、生成源、两版账本身份与五份网格。
+复现使用上述源和已登记的原组件工作流，不需要用新场替换任何已付数组。
+当前实际只读打包的git pull于2026-12-03 10:37:31 UTC到
+`c2068a5453f97bdbc6fb5e46feff74e40984c993`，双README差为空。
+
+这些PLY是准确连续配方的有限采样，三角网本身不称为 $C^2$ 面。
+标准查看器的merged z可舍入掉极小标高，因此仍保留z_base与marker_z_offset。
+真实族的竖移是 $d_*$，显示值是原有限中点；有限trial、反解和浮点评价
+误差未被冒作零或完整顶点误差包围。
+全域全时、reach与误差结论来自前述连续证明，不由五个采样时刻外推。
+
+至此原README的数值完成条件全部达到，交付已实际完成。
+更强比例继续按R299及全局GAPS推进，现有最大保证不冒作全局最优；
+精确等距闭族的无限维存在/正则性定理仍未证明。
