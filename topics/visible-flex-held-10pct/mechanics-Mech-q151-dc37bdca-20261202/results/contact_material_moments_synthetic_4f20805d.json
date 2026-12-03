@@ -1,0 +1,86 @@
+{
+  "schema": "q151-nonlinear-weighted-trial-shoulder-moment-software-check-v1",
+  "scope": "Synthetic numerical checks of the finite trigonometric product identity and a normalized associated-Legendre recurrence on independently sampled interior arcs. These do not exercise the actual SciPy basis, a deformed shell, contact, or an equilibrium.",
+  "weighted_products": [
+    {
+      "source_rings": 41,
+      "source_angular": 64,
+      "effective_rings": 33,
+      "effective_angular": 17,
+      "coarse_M": 4,
+      "coarse_K": 5,
+      "matrix_relative_Frobenius": 3.1952012222868834e-15,
+      "matrix_max_absolute": 2.0463630789890885e-12
+    },
+    {
+      "source_rings": 97,
+      "source_angular": 128,
+      "effective_rings": 57,
+      "effective_angular": 33,
+      "coarse_M": 8,
+      "coarse_K": 7,
+      "matrix_relative_Frobenius": 3.137060732503577e-15,
+      "matrix_max_absolute": 1.0913936421275139e-11
+    },
+    {
+      "source_rings": 47,
+      "source_angular": 128,
+      "effective_rings": 117,
+      "effective_angular": 65,
+      "coarse_M": 16,
+      "coarse_K": 14,
+      "matrix_relative_Frobenius": 5.556868993800432e-15,
+      "matrix_max_absolute": 7.844391802791506e-12
+    }
+  ],
+  "radial_derivatives": [
+    {
+      "K": 16,
+      "M": 8,
+      "periodic_nodes": 93,
+      "source_check_angles": 141,
+      "maximum_absolute_per_derivative": [
+        2.8310687127941492e-14,
+        4.007905118896815e-13,
+        7.844391802791506e-12
+      ],
+      "normalized_max_per_derivative": [
+        2.8310687127941492e-14,
+        4.1561776338760877e-14,
+        4.57922513858128e-14
+      ]
+    },
+    {
+      "K": 24,
+      "M": 20,
+      "periodic_nodes": 173,
+      "source_check_angles": 141,
+      "maximum_absolute_per_derivative": [
+        6.872280522429719e-14,
+        1.5543122344752192e-12,
+        4.46789272245951e-11
+      ],
+      "normalized_max_per_derivative": [
+        6.872280522429719e-14,
+        1.0426010338431279e-13,
+        8.841542891665958e-14
+      ]
+    },
+    {
+      "K": 24,
+      "M": 24,
+      "periodic_nodes": 189,
+      "source_check_angles": 141,
+      "maximum_absolute_per_derivative": [
+        9.414691248821327e-14,
+        1.8243184740640572e-12,
+        6.065192792448215e-11
+      ],
+      "normalized_max_per_derivative": [
+        9.414691248821327e-14,
+        1.2163197492960487e-13,
+        1.0547047664989735e-13
+      ]
+    }
+  ]
+}

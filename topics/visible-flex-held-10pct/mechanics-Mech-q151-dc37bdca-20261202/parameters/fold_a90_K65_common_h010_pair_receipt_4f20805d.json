@@ -1,0 +1,18 @@
+{
+  "path": "results/runs/47161130215/extension-1-escape-a90-original64-K65-true-saddle-well-h0p010",
+  "run": 47161130215,
+  "job": 144448674243,
+  "artifact": 15759469371,
+  "archive_bytes": 305866098,
+  "archive_sha256": "cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+  "manifest_bytes": 180216,
+  "manifest_git_blob_sha1": "af70babe4136a8a84005ea8eba65d83e7f16b8fb",
+  "producer": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+  "wall_results_sha256": "b59039aef754275d45402d790598b6ee35a241a79bfabf27605ed906d17425a9",
+  "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+  "degree": 90,
+  "K": 65,
+  "kind": "common_thin_wall",
+  "side": "lower",
+  "result_file": "free_shell_fold_a90_K65_common_h010_pair_received_4f20805d.json"
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "q151-fixed-free-actual-terminal-and-torque-source-release-v1",
+  "thickness_mm": 0.2,
+  "original": {
+    "run": "47024586442",
+    "case": "resume-contact-h020-fixed-free-L2",
+    "source_sha": "61d215769cadac16357d101d06b05bf7d8a561ed",
+    "receipt_path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+    "receipt_sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162",
+    "artifact_id": 15702469732,
+    "zip_sha256": "346fdcab0f4158164dd347a4833495dcdce968da00961e7845904b1d95b4f696",
+    "zip_bytes": 1362568
+  },
+  "source_producer_plan": "parameters/contact_H020_fixed_free_source_force_surface_4f20805d.json",
+  "source_producer_plan_sha256": "1287075b57787844ab41c2dcfdabb26a306a3c8cea51e03c34147f987976a288",
+  "source_corrector_sha256": "762ef5d325d944762ee4ed22d482dec3d868145924ba25d71ff75d8b27ed0c58",
+  "source_producer_script_sha256": "d90d7a1feb3386876ffcacecd855cb0f22ef5c70926cf57f11a47d32c4953331",
+  "source_read_producer": {
+    "run": "47156224346",
+    "case": "contact-H020-fixed-free-90-force-and-surface-source",
+    "source_sha": "4f883b27cfd0105c336eed6419096eb7dc3181c7",
+    "receipt_path": "results/runs/47156224346/extension-1-contact-H020-fixed-free-90-force-and-surface-source/run.json",
+    "receipt_sha256": "ed24bb7f9cf9e7bc736a6c7003cfaa8e59f9d8286c3d21f7135acd656a11592e",
+    "artifact_id": 15752719528,
+    "zip_bytes": 6155378,
+    "zip_sha256": "5b248e4eaf78bfc7f1781e3bb668233ad0a0668af85b04218cca77484365efe5",
+    "producer_solver_step": "success",
+    "worker_sha256": "d90d7a1feb3386876ffcacecd855cb0f22ef5c70926cf57f11a47d32c4953331",
+    "summary_sha256": "4155de99f4b4d8e7f9c0bad28fce823b0ef5870d80b2bf7aeeeac24dee8d98f6"
+  },
+  "correct": [
+    "return_zero",
+    "maximum_abs_torque"
+  ],
+  "states": {
+    "return_zero": {
+      "index": 144,
+      "theta_deg": 0,
+      "direction": "decreasing",
+      "x_sha256": "d8ba13c686d15e8c04a4945371123b2e3dfffb94cccca4662360552564a48bf2",
+      "plus_force_N": 0.13871490743949652,
+      "minus_force_N": 0.13871095962393834,
+      "amplitude_ratio": 1.0606775900182117,
+      "total_potential_J": 0.0005881283676287557,
+      "control_torque_Nm": -0.0014285686778351212
+    },
+    "maximum_abs_torque": {
+      "index": 90,
+      "theta_deg": 270,
+      "direction": "decreasing",
+      "x_sha256": "3fe040e0437b7321d03e7fa8f4d462a5a89fdf466199c5800bfdeade6ab0bfe3",
+      "plus_force_N": 1.5643772475303213,
+      "minus_force_N": 1.564375590992556,
+      "amplitude_ratio": 1.3158675992274418,
+      "total_potential_J": 0.009406764318444108,
+      "control_torque_Nm": -0.04012672382197157
+    }
+  },
+  "material_gradient_sha256": {
+    "return_zero": "3d5892fc842dc2eca299ea2aeca9eea52d2092b5a4b0ba1e92c39bbd32e23882",
+    "maximum_abs_torque": "1faee58d7aeae18e522126bbceeaa95e1fb19999c5ac8017c6b16a4c7637f438"
+  },
+  "source_projected_inf": {
+    "return_zero": 0.004780587487674098,
+    "maximum_abs_torque": 0.11501841047973788
+  },
+  "release_after": {
+    "return_zero": [
+      "waist",
+      "polar"
+    ]
+  },
+  "release_helper_sha256": {
+    "contact_source_releases_measured_4f20805d.py": "3562847915e29f1de764cf894dd5791da460af4c01eb37de585c4aff5f1bd1ae",
+    "contact_source_release_measured_control_4f20805d.py": "81d7ba1421d3936244e082db5cc852ba9afda9a773391c6adde5216c6186b281",
+    "contact_released_pose_tangent_4f20805d.py": "d0d17e709d2c539d7b64f9ffe8df581f717a8a3751533223810783c1f1879900",
+    "contact_source_face_axes_4f20805d.py": "e1256ea2a12e5b0ee163685b134ba0cdbf7031475a995c6727b1c1552e4a5806",
+    "contact_source_path_history_4f20805d.py": "ced3ee64d259a9a1eadcf5b6208ec17e0150711801d8242c7ed8c59292b82df1"
+  },
+  "scope": "Use the two actual return histories and their signed material reads. Release each hand separately from the corrected held return-zero field. Preserve the original fixed-gap model, independently check each source configuration and classify stability in its own allowed coordinates."
+}

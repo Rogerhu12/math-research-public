@@ -1,0 +1,173 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue three actual held-history tasks; finish six preserved complete M7 spectra by numerical coordinate recovery with no reassembly; independently refine the original 60-degree fold angular space; continue both actual 90-degree thin pairs to h=.005; refine only the failed h=.010 barrier quantities in the same physical thickness.",
+  "source_parameters": [
+    "parameters/contact_H040_soft_i54_K12_K16_4f20805d.json",
+    "parameters/contact_H040_compliant_force_surface_saved_sources_4f20805d.json",
+    "parameters/contact_H020_fixed_return_zero_and_torque_sources_4f20805d.json",
+    "parameters/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.json",
+    "parameters/fold_source_a60_K65_original48_actual_M5_to_M7_4f20805d.json",
+    "parameters/fold_true_a90_K65_common_h0005_4f20805d.json",
+    "parameters/fold_true_a90_K49_common_h0005_4f20805d.json",
+    "parameters/fold_actual_a90_common_h010_K65_to_K81_4f20805d.json",
+    "parameters/fold_actual_a90_K65_measured_48_64_rings_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H040-compliant-free-270-K12-to-K16",
+      "script": "contact_thin_compliant_history_K12_K16_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_soft_i54_K12_K16_4f20805d.json",
+        "--plan-sha256",
+        "97beb81ba12b8c82c2b091ad8d169dd83afe021608430d4a818d6aef077c14e9",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H040-compliant-free-actual-force59-surface89",
+      "script": "contact_thin_compliant_saved_source_extrema_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_compliant_force_surface_saved_sources_4f20805d.json",
+        "--plan-sha256",
+        "41410b409e8ba87468bd610dc18686ca40485cdcafa7c15bfbe5058bcd69a10b",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H020-fixed-return-zero-two-releases-and-torque90",
+      "script": "contact_fixed_return_source_and_releases_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_fixed_return_zero_and_torque_sources_4f20805d.json",
+        "--plan-sha256",
+        "656019e6a670d5a430efdef35088363266948925ff76dc7c83594f3a318becbb",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H060-M7-finish-six-saved-spectra-direct-coordinate-recovery",
+      "script": "amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.json",
+        "--plan-sha",
+        "020555fbfbd71659f3fae4e9954648e7d436efef05723f211a69569a6316904e",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-source-a60-actual-original48-K65-M5-to-M7",
+      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_K65_original48_actual_M5_to_M7_4f20805d.json",
+        "--request-sha",
+        "6a534aeb39a7e3f7a25331ef041eaad864b8bcdd43a8a88ce66e94882b504086",
+        "--minutes",
+        "278"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation",
+      "script": "fold_true_common_wall_continuation_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_true_a90_K65_common_h0005_4f20805d.json",
+        "--request-sha",
+        "fb28487a3b7376b8d077ec1d913747f6e06b6d0370bd9f8c20ddccf06bc66dff",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-K49-h010-to-h005-true-pair",
+      "script": "fold_true_common_wall_continuation_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_true_a90_K49_common_h0005_4f20805d.json",
+        "--request-sha",
+        "ffc50f2f75e5e1bff26a42926aa833331f70849eb5617204da2212a66629d1d8",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-actual-h010-K65-to-K81",
+      "script": "fold_actual_common_wall_K65_to_K81_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_actual_a90_common_h010_K65_to_K81_4f20805d.json",
+        "--request-sha",
+        "73a4ca0b20289bb2597cfff75dbf4432aec77402d52df7239aa03c5e1a63f5be",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}

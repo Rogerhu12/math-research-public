@@ -1,0 +1,93 @@
+{
+  "schema": "q151-handed-received-physical-certificates-from-published-text-v1",
+  "cases": {
+    "h040_source": {
+      "folder": "results/runs/47168598134/extension-1-contact-H040-compliant-free-270-actual-amplitude-minimum",
+      "run_receipt_sha256": "1564a71d6eb374948b4a2dfe87a32164f5da38fc5184267813df3fda449cb8bc",
+      "registration": {
+        "run": 47168598134,
+        "case": "contact-H040-compliant-free-270-actual-amplitude-minimum",
+        "source": "5079bb469903838e9ebf074cf86feff94d666b07",
+        "job": 144475538684,
+        "worker_sha256": "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4"
+      },
+      "artifact": {
+        "id": 15760580172,
+        "name": "q151-extension-47168598134-1-contact-H040-compliant-free-270-actual-amplitude-minimum",
+        "size_in_bytes": 6141032,
+        "digest": "sha256:8ecf47d1fd852b05613d87ba12882173c0556b9c35a7a3ffed24655f0607cdc8",
+        "workflow_run": {
+          "id": 47168598134,
+          "head_sha": "5079bb469903838e9ebf074cf86feff94d666b07"
+        },
+        "job_id": 144475538684
+      },
+      "producer_plan": "parameters/contact_H040_compliant_free_minimum_amplitude_4f20805d.json",
+      "descriptor": {
+        "mode": "soft-source",
+        "run": "results/runs/47168598134/extension-1-contact-H040-compliant-free-270-actual-amplitude-minimum/run.json",
+        "plan": "parameters/contact_H040_compliant_free_minimum_amplitude_4f20805d.json",
+        "head": "results/runs/47168598134/extension-1-contact-H040-compliant-free-270-actual-amplitude-minimum/output/soft_history_summary.json",
+        "branches": {
+          "minimum_amplitude": "results/runs/47168598134/extension-1-contact-H040-compliant-free-270-actual-amplitude-minimum/output/branches/minimum_amplitude/branch_summary.json"
+        },
+        "spectra": {
+          "minimum_amplitude": "results/runs/47168598134/extension-1-contact-H040-compliant-free-270-actual-amplitude-minimum/output/branches/minimum_amplitude/spectrum.json"
+        }
+      }
+    },
+    "h080_K24": {
+      "folder": "results/runs/47170403207/extension-1-contact-H080-compliant-free-270-K20-to-K24",
+      "run_receipt_sha256": "d21541ae1f030097d3e1bb7b862d45972bb8020ffbcee1c9756cc767594cf96b",
+      "registration": {
+        "run": 47170403207,
+        "case": "contact-H080-compliant-free-270-K20-to-K24",
+        "source": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c",
+        "job": 144481966728,
+        "worker_sha256": "76bbc4f15bb87b79b9ba4e4e7e4d06c26a80e90c4b18b5c325d362596c3a2cf2"
+      },
+      "artifact": {
+        "id": 15761596818,
+        "name": "q151-extension-47170403207-1-contact-H080-compliant-free-270-K20-to-K24",
+        "size_in_bytes": 19645838,
+        "digest": "sha256:5fc773612db76c9f6b0752df6485d369f341c0c69e55b6ace0223300e84408ec",
+        "workflow_run": {
+          "id": 47170403207,
+          "head_sha": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c"
+        },
+        "job_id": 144481966728
+      },
+      "producer_plan": "parameters/contact_H080_compliant_K20_K24_at_270_4f20805d.json"
+    },
+    "h080_original": {
+      "folder": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume",
+      "run_receipt_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+      "registration": {
+        "run": 47149935428,
+        "case": "contact-h080-fixed-sync-L2-actual88-resume",
+        "source": "a501e9c68dbce889a10ad1119beec817c00ce730",
+        "job": 144408446712,
+        "worker_sha256": "170f0db8649c2a3b0ff518d50fb1beaee6104f02dae0808446361c179bbe8efd"
+      },
+      "artifact": {
+        "id": 15761737653,
+        "name": "q151-extension-47149935428-1-contact-h080-fixed-sync-L2-actual88-resume",
+        "size_in_bytes": 1424079,
+        "digest": "sha256:af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4",
+        "workflow_run": {
+          "id": 47149935428,
+          "head_sha": "a501e9c68dbce889a10ad1119beec817c00ce730"
+        },
+        "job_id": 144408446712
+      },
+      "producer_plan": "parameters/contact_original_H080_fixed_sync_resume_4f20805d.json"
+    }
+  },
+  "outputs": {
+    "contact_H040_soft_i54_actual_source_received_4f20805d.json": "c89b52409052e1ef082bac9aef1a47961ed6bd7ccfe1033f6b514f5f8b03c7fb",
+    "contact_H080_compliant_K20_K24_270_received_4f20805d.json": "dd9ba31076ab2038feb18754708b024549f1594ca461cdf132ea96e731afd052",
+    "contact_h080_fixed_sync_full_cycle_received_4f20805d.json": "9a540c65b842e4841a2f417cb7268d0ebc8ae045417953ff2d672c85ef155012",
+    "contact_h080_fixed_sync_88_to_145_lineage_4f20805d.json": "c710571efde3a40b5d7f1ddfaa69630d29eeaa02ee470b03c5a2e1ef2748c37a"
+  },
+  "lineage_scope": "The archived source producer verified and preserved 88 original controlled states. Each of 57 appended loading links and ten release links was checked against its signed original shell coefficients x, two fixed finger coordinates and published compact table. The full source NPZ and full cycle are verified by the producer that ran inside Actions."
+}

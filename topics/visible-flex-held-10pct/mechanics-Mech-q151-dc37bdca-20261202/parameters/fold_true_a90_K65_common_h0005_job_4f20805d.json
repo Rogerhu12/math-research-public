@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation",
+      "script": "fold_true_common_wall_continuation_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_true_a90_K65_common_h0005_4f20805d.json",
+        "--request-sha",
+        "fb28487a3b7376b8d077ec1d913747f6e06b6d0370bd9f8c20ddccf06bc66dff",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}
