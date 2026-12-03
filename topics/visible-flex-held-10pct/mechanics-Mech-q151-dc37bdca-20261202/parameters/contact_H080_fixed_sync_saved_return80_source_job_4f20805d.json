@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-fixed-sync-surface-return80-from-signed-source",
+  "script": "contact_H080_fixed_sync_saved_return80_source_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_saved_return80_source_4f20805d.json",
+    "--plan-sha256",
+    "b65eb7a3d455d64d0e5e3477023e059edda719db4581fe5832aa111571bc32f2",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

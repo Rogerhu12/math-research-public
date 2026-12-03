@@ -1,0 +1,84 @@
+{
+  "schema": "q151-fixed-free-fine-pad-measured-M28-shape-v1",
+  "anchor": {
+    "run": "47197802046",
+    "case": "contact-H060-fixed-free-30-K24-M24-to-M28",
+    "source_sha": "72297cdb8e512f06441cbb6f1b451a6a75a62aad",
+    "receipt_path": "results/runs/47197802046/extension-1-contact-H060-fixed-free-30-K24-M24-to-M28/run.json",
+    "receipt_sha256": "a19c4eb6a0e9a4ce37ab9b11265c5f31bb86495b19cddec44ebd8ca2fc63ff93",
+    "artifact_id": 15774058612,
+    "zip_bytes": 206059773,
+    "zip_sha256": "de048786e0dd1f3440c75a86786bf60f19c0feeac542a8f4b882335314ce3883",
+    "kind": "registered-angular-peak",
+    "h_mm": 0.6,
+    "index": 6,
+    "theta_deg": 29.999999999999996,
+    "direction": "increasing",
+    "producer_sha256": "e382e86d3a38369c554aba706e84720b176efa3a69dd10a60aff4c3c72d5f452",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "219e555e8b296f1ff23aa0245694453196b467316b80d0cff766f0ed0fea4c94",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "cb47c94f79bc0ee724852632d05cd909dea8a23bdd9e29e99c7f7a0e16f746b7",
+    "endpoint": "completed/ced78c12bcafea644b137331836ddda34f13ca12a876d3a4d5efa317b27d7584.npz",
+    "endpoint_sha256": "ced78c12bcafea644b137331836ddda34f13ca12a876d3a4d5efa317b27d7584",
+    "x_sha256": "6a627f0e70a003258d8200ce3e71774e5cb90e5d7ac248ecf6e5c511b90fd92f",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "registered_parent_x_sha256": "e382200060c30a7f013afa5df28e65edd0f3ccca04524a9d924eaf50c8bac28e",
+    "registered_control": {
+      "K": 24,
+      "M": 28,
+      "theta_deg": 29.999999999999996,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "A_sha256": "d071877045664d7197ae115be3936cb402fb1a18504281f9609f854223568376",
+      "W_sha256": "ec1c5060c6eab6fc47a2d7fa02bcb56f1b7f488908fbc58ce7af374ce81cd4b7"
+    },
+    "declared_spectrum": {
+      "dimension": 4113,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.03946115499963078,
+      "tolerance": 0.0002,
+      "projected_inf": 2.249084340988361e-08
+    },
+    "effective_classification": "resolved_positive",
+    "matrix_block_rows": 128,
+    "original_source": {
+      "run": 46979218720,
+      "case": "resume-contact-h060-fixed-free-L2",
+      "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+      "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+      "artifact_id": 15670344876,
+      "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+      "zip_bytes": 1337051
+    }
+  },
+  "original": {
+    "run": 46979218720,
+    "case": "resume-contact-h060-fixed-free-L2",
+    "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+    "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+    "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+    "artifact_id": 15670344876,
+    "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+    "zip_bytes": 1337051
+  },
+  "source_rule": "g5t512",
+  "loader_sha256": "ff1c7704c61595a9e029bf38a6fc38ef389d9d68277b60a0656e199c0695de94",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "contact_readback_sha256": "63a37e2eaca93f3afbae041cdefc038cabf96330ef80a6f542f2b18cc958143c",
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "matched_face_grid": [
+    96,
+    512
+  ],
+  "scope": "Check the pad integration at the measured outgoing 30-degree K24/M28 source equilibrium. Replay the coarse pad and three registered derivatives; use the archived material force to obtain every new allowed force. Correct on the finer pad only when required, retaining all six controlled means, the original shell space, fixed zero fingertip travels and constant penalty. Check the measured material source axes and surface peaks at both fields. Keep the old M24/M28 displacement discrepancies separately."
+}

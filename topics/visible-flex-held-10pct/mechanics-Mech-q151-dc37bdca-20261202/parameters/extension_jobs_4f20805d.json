@@ -1,20 +1,44 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue six actual hand-state contact and phase-space successors; read the remaining two M11 angular and five actual fixed-path membrane sampling axes; finish two M7 JSON scalar receipts from sealed full spectra while excluding only two signed atomic-JSON temporary remnants. Preserve all passed axes and accepted records.",
+  "purpose": "Continue four measured hand-contact states, one thin-shell phase state, three fold centers, and four recovered amplitude histories in two jobs. Qualify one fixed material phase dictionary with a separate polar diagnostic before its natural reference border or equilibria.",
   "source_parameters": [
-    "parameters/contact_H020_fixed_free_measured_90_K20_K24_4f20805d.json",
-    "parameters/contact_H040_soft_i54_K16_fine_pad_4f20805d.json",
-    "parameters/contact_H020_soft_out295_K16_K20_4f20805d.json",
-    "parameters/contact_H020_soft_return295_K16_K20_4f20805d.json",
-    "parameters/contact_H020_soft_actual_out295_K16_direct_midphase_4f20805d.json",
-    "parameters/contact_H080_actual_K24_M12_at_270_fine_pad_4f20805d.json",
-    "parameters/amplitude_H_D_five_actual_source_midpeaks_512_4f20805d.json",
-    "parameters/amplitude_H060_actual_M11_two_low_G5_angular_128_to256_4f20805d.json",
-    "parameters/amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.json"
+    "parameters/contact_H080_fixed_sync_saved_return80_source_4f20805d.json",
+    "parameters/contact_H040_fixed_free_measured_75_K20_K24_4f20805d.json",
+    "parameters/contact_H060_fixed_free_out30_M28_finer_pad_4f20805d.json",
+    "parameters/contact_F15_80deg_K24_M24_M28_4f20805d.json",
+    "parameters/amplitude_H010_phase5_K57_actual_local_meridian_4f20805d.json",
+    "parameters/fold_source_a60_K65_original48_actual_M5_to_M7_4f20805d.json",
+    "parameters/fold_a45_original48_K65_M7_actual_shared_reference_4f20805d.json",
+    "parameters/fold_a30_original48_K81_M7_actual_shared_reference_4f20805d.json",
+    "parameters/amplitude_H150_h010_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+    "parameters/amplitude_H150_h020_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+    "parameters/amplitude_H060_actual_canonical_F5_geometry_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H020-fixed-free-90-K20-to-K24",
+      "name": "contact-H080-fixed-sync-surface-return80-from-signed-source",
+      "script": "contact_H080_fixed_sync_saved_return80_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_sync_saved_return80_source_4f20805d.json",
+        "--plan-sha256",
+        "b65eb7a3d455d64d0e5e3477023e059edda719db4581fe5832aa111571bc32f2",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-free-75-K20-to-K24",
       "script": "contact_thin_fixed_peak_K20_K24_4f20805d.py",
       "args": [
         "--cache",
@@ -24,9 +48,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H020_fixed_free_measured_90_K20_K24_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_free_measured_75_K20_K24_4f20805d.json",
         "--plan-sha256",
-        "a45df28c3388f1e9ce00ddb491a1008363d0b5bd84ab1227b6fb5a36b4aa8559",
+        "994593066a00d8a7cff223073ef0c3b41b84ce99b5068b91c7d0da80b8b4a73c",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -36,6 +60,8 @@
       ]
     },
     {
+      "name": "contact-H060-fixed-free-30-K24-M28-finer-pads",
+      "script": "contact_H060_30_M28_fixed_fine_pad_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -44,99 +70,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H040_soft_i54_K16_fine_pad_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_free_out30_M28_finer_pad_4f20805d.json",
         "--plan-sha256",
-        "7d052fa6d0c01b2466f84cc20733588a4e6e5901624635a74afc7475195068d1",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ],
-      "name": "contact-H040-soft-270-K16-signed-finer-pad-replay",
-      "script": "contact_thin_soft_measured_fine_pad_replay_4f20805d.py"
-    },
-    {
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "{task}/parameters/contact_H020_soft_out295_K16_K20_4f20805d.json",
-        "--plan-sha256",
-        "f7f2cca2314d7e7dcf076ea8c0b05b7682b88a735d9268bd6fde05e36e32cf25",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ],
-      "name": "contact-H020-compliant-free-out295-K16-to-K20",
-      "script": "contact_thin_compliant_history_K16_K20_4f20805d.py"
-    },
-    {
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "{task}/parameters/contact_H020_soft_return295_K16_K20_4f20805d.json",
-        "--plan-sha256",
-        "feabffb4ab34105c078bb3e81e12e5b8367f62b8d827e778705a8ca87e2a1dae",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ],
-      "name": "contact-H020-compliant-free-return295-K16-to-K20",
-      "script": "contact_thin_compliant_history_K16_K20_4f20805d.py"
-    },
-    {
-      "name": "contact-H020-soft-out295-K16-fixed-phase-family-halfstep",
-      "script": "contact_measured_soft_midphase_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "{task}/parameters/contact_H020_soft_actual_out295_K16_direct_midphase_4f20805d.json",
-        "--plan-sha256",
-        "3be665e732a5f18639cd0570f7dbfd0261357d5ebd026dfa3c588176d2f2bf2b",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "6500"
-      ]
-    },
-    {
-      "name": "contact-H080-soft-270-K24-M12-measured-finer-pads",
-      "script": "contact_H080_soft_K24_M12_fine_pad_from_measured_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "{task}/parameters/contact_H080_actual_K24_M12_at_270_fine_pad_4f20805d.json",
-        "--plan-sha256",
-        "cac4f228b17df9d485e36f3c8d6852f27b9fe162169228f654c72e7eae6e105b",
+        "d2af00f7131cd1eba1bfeab32ac29a265459f62565fdd72994595ef52c3b3875",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -146,8 +82,30 @@
       ]
     },
     {
-      "name": "H-D-five-actual-L2-membrane-peaks-256-to-512-read-only",
-      "script": "amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py",
+      "name": "contact-H060-fixed-free-80-K24-M24-to-M28",
+      "script": "contact_F15_80deg_K24_M28_from_signed_M24_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_80deg_K24_M24_M28_4f20805d.json",
+        "--parent-plan-sha256",
+        "e06a8209ea0cd8332fd33a5a950286066e8821f90711dc707ce9d98db11dea40",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H010-actual-phase5-K57-F1p875-free-local-meridian",
+      "script": "amplitude_H010_actual_K57_free_local_meridian_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -156,16 +114,74 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H_D_five_actual_source_midpeaks_512_4f20805d.json",
+        "parameters/amplitude_H010_phase5_K57_actual_local_meridian_4f20805d.json",
         "--plan-sha",
-        "c24cfcb0d1171bb5451b2d8af11b6472c0b1c0f437cfb0d83c55fe2dec2f510f",
+        "8d114664b5d1f6912278c0f2bb935b4dda9c506a3086b31cb4bec127c2016f26",
         "--minutes",
-        "258"
+        "260",
+        "--max-steps",
+        "60"
       ]
     },
     {
-      "name": "H060-two-actual-M11-low-fields-G5-angular-128-to256",
-      "script": "amplitude_actual_M11_low_source_angular_union_4f20805d.py",
+      "name": "fold-a60-original48-K65-M7-continue-actual-G3-budget",
+      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_K65_original48_actual_M5_to_M7_4f20805d.json",
+        "--request-sha",
+        "6a534aeb39a7e3f7a25331ef041eaad864b8bcdd43a8a88ce66e94882b504086",
+        "--minutes",
+        "278",
+        "--resume",
+        "47180386168/1/fold-source-a60-actual-original48-K65-M5-to-M7/15775505382/f01746ae01c17b022f99d9649638a4311d39481c1732619b44c7b340f986c800"
+      ]
+    },
+    {
+      "name": "fold-a45-original48-K65-M5-to-M7-shared-natural",
+      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_original48_K65_M7_actual_shared_reference_4f20805d.json",
+        "--request-sha",
+        "9dd48aa16507079ae0ed0cf99ea8dac7f8c20e968c31044faf9e675a448055f4",
+        "--minutes",
+        "278"
+      ]
+    },
+    {
+      "name": "fold-a30-original48-K81-M5-to-M7-shared-natural",
+      "script": "fold_K81_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_original48_K81_M7_actual_shared_reference_4f20805d.json",
+        "--request-sha",
+        "08d05ea5135616f3b7697a16bb7316582fac4a059ab688c34fa4349e88bc55d2",
+        "--minutes",
+        "278"
+      ]
+    },
+    {
+      "name": "H150-h010-actual-restored-angles-i3-to12",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -174,16 +190,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_actual_M11_two_low_G5_angular_128_to256_4f20805d.json",
+        "parameters/amplitude_H150_h010_recovered_actual_missing_angles_i3_to12_4f20805d.json",
         "--plan-sha",
-        "7f00a4b9aaf30d60038610d94c0c28fe29d6db27b22f3c36e757fc3f1d44525d",
+        "0a46f0ce9bdcc4b2e5fcc793557d9f732214fe34887fc1a37b28508edd6fff7a",
         "--minutes",
-        "270"
+        "270",
+        "--max-steps",
+        "110"
       ]
     },
     {
-      "name": "H060-M7-finish-two-well-JSON-ignore-signed-temporary-files",
-      "script": "amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.py",
+      "name": "H150-h020-actual-restored-angles-i3-to12",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -192,11 +210,33 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.json",
+        "parameters/amplitude_H150_h020_recovered_actual_missing_angles_i3_to12_4f20805d.json",
         "--plan-sha",
-        "e097803cd05f75fef0aaaf4b36934c25e0d498b17080e551390f82107f4dbea2",
+        "ee1d267905bc9d8afda78db8232b7cc0f444a7f5bf4be847506c7ed26e857315",
         "--minutes",
-        "270"
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H060-actual-one-F5-to-fixed-canonical-material-F5-geometry",
+      "script": "amplitude_actual_canonical_F5_geometry_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_canonical_F5_geometry_4f20805d.json",
+        "--plan-sha",
+        "9db435907cce33a347bf19b5e14408dc3d848d4ec4a536f6ce0d4b726d9737f0",
+        "--minutes",
+        "270",
+        "--tile-rows",
+        "16"
       ]
     }
   ]

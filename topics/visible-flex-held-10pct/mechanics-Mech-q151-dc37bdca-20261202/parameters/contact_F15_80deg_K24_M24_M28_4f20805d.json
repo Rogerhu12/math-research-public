@@ -1,0 +1,49 @@
+{
+  "schema": "q151-M24-to-M28-at-signed-K24-outgoing80-v1",
+  "fixed_K": 24,
+  "target_M": 28,
+  "anchor": {
+    "kind": "K24-M24-terminal-80",
+    "direction": "increasing",
+    "index": 16,
+    "registered_parent_x_sha256": "8face49d896cebe30b9d5aa297813ad7808312c4f3c161b0defea53dfa789a2f",
+    "run": "47200813531",
+    "case": "contact-H060-fixed-free-80-K24-M20-to-M24",
+    "source_sha": "6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855",
+    "producer_sha256": "a33a9bd6ac2e1684d66d4958f061169be964f36cd7c336efb7f0f1596cf70751",
+    "receipt_path": "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/run.json",
+    "receipt_sha256": "8c37feb712d946bf1c34077f339df1469ac88faf54d397dd0252dd01dea6de7d",
+    "artifact_id": 15775944485,
+    "zip_bytes": 153284208,
+    "zip_sha256": "6752f52a6f20a153876f1d74c070bdc4310f7d9a8f4a49b56635119a064c420f",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "1463eccb13de55babff701d87b8872051d8b540fb4c2f65d2a2b589557ef13e4",
+    "endpoint": "completed/cac7f9ae7832a9ab10cfaf010b2c86321d0edaf2d24b3e53af89a3da9077eec0.npz",
+    "endpoint_sha256": "cac7f9ae7832a9ab10cfaf010b2c86321d0edaf2d24b3e53af89a3da9077eec0",
+    "x_sha256": "1d8bdedc7cd69b164e388540e1bb942e661bb6ed1127c6c64fc9c9791f1c9bea",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.000653963889901456,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 24,
+      "theta_deg": 80,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 256,
+      "A_sha256": "77bbc6336ed8bdd6f93c7c523bfaa0492a8cacafc4550bfa32d53ddf0f341b9a",
+      "W_sha256": "b9149fccaf3d824cec15f1d924855d7944f572367ce70e76adcd3ec014da1cac"
+    }
+  },
+  "terminal_loader_sha256": "43a98a4135db0588373688d2fe4f65b2ca8b9df5e999262a6184093e05fe65d4",
+  "order_map_sha256": "f06e79933f1fca514da5ff01cf6f3e5cc4d41dd4c0761026ddae0ba473ceda0f",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "peak_read_grid": [
+    96,
+    512
+  ],
+  "scope": "Continue the measured outgoing 80-degree M24 source field. Retain its fine finger integration, penalty 256, radial space K24, all source/actuator definitions and its measured 96 by 512 strain grid. Add only circumferential orders 25 through 28. The M20 to M24 matched middle and interior face strains changed by 11.73875 and 3.17363 percent, respectively.",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4"
+}

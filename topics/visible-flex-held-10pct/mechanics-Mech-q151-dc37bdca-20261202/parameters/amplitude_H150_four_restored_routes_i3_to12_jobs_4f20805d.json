@@ -1,0 +1,44 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h010-actual-restored-angles-i3-to12",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+        "--plan-sha",
+        "0a46f0ce9bdcc4b2e5fcc793557d9f732214fe34887fc1a37b28508edd6fff7a",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H150-h020-actual-restored-angles-i3-to12",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h020_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+        "--plan-sha",
+        "ee1d267905bc9d8afda78db8232b7cc0f444a7f5bf4be847506c7ed26e857315",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    }
+  ]
+}

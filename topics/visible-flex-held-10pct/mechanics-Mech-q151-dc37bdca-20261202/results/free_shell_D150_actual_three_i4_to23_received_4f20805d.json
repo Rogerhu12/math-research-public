@@ -1,0 +1,60 @@
+{
+  "source": {
+    "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+    "job": "D150-L2-actual-positive-i4-to23-a0-a30-a45",
+    "archive_bytes": 6771536,
+    "source_sha": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c",
+    "script_sha256": "a29a43061d9ce6476e2e9e1e536ac51857aaef16b1a808f7f1cb0dd64b5c956c",
+    "manifest_sha256": "00ba12c9003bd1fb46490b69b9bc6e31fdd57c2a55ecb7f3bb6522a35f121fdb",
+    "summary_sha256": "5f816ee2f43799d77c639b94cd3f51f8fe7a54565fa2f37d21a7a2a2d10eaf57",
+    "physical_plan": "parameters/amplitude_D150_actual_secant_i3_to_i23_a0_a30_a45_4f20805d.json",
+    "physical_plan_sha256": "a5954f4c1db312fc9d6fc3c84b4fcefa5a83b28858cdf1b4f8a6b7e4b6904eaf",
+    "result_basename": "free_shell_D150_actual_three_i4_to23_received_4f20805d"
+  },
+  "requested": 60,
+  "actual_states": 60,
+  "source_stationary": 60,
+  "all_listed_G3_G5_comparisons_passed": 60,
+  "routes": [
+    {
+      "size": "D150",
+      "h_mm": 0.6,
+      "degree": 0,
+      "first": 4,
+      "states_seen": 20,
+      "stationarity_prefix_last_index": 23,
+      "source_quantities_prefix_last_index": 23,
+      "last_received_x_sha256": "b6ece91c87d4ba9064c493812c7a422a517e992ee43a4e25541e6ba94d9ab7cf",
+      "minimum_sampled_G5_C_reaction_N": -10.132906936707268,
+      "maximum_sampled_G5_C_reaction_N": -2.409471645157541
+    },
+    {
+      "size": "D150",
+      "h_mm": 0.6,
+      "degree": 30,
+      "first": 4,
+      "states_seen": 20,
+      "stationarity_prefix_last_index": 23,
+      "source_quantities_prefix_last_index": 23,
+      "last_received_x_sha256": "572f58b2941a6cd3cfac86015504fce4c12b4a00b191e3ac49f9909444d2a269",
+      "minimum_sampled_G5_C_reaction_N": -4.8126104371870415,
+      "maximum_sampled_G5_C_reaction_N": 4.734586511231675
+    },
+    {
+      "size": "D150",
+      "h_mm": 0.6,
+      "degree": 45,
+      "first": 4,
+      "states_seen": 20,
+      "stationarity_prefix_last_index": 23,
+      "source_quantities_prefix_last_index": 23,
+      "last_received_x_sha256": "6cb092ae37b7a26f7168a9d0d40fea72560838f3bdc6ed7609eabc904774be76",
+      "minimum_sampled_G5_C_reaction_N": 0.45197397394193667,
+      "maximum_sampled_G5_C_reaction_N": 10.107270587102786
+    }
+  ],
+  "actual_source_table_sha256": "3519290ff759fe98824ce3117a7472940e3fa477d1364fab034b4c52a51e5576",
+  "source_job_complete": true,
+  "displacement_or_complete_spectrum_verified": false,
+  "reopened_binary_fields": false
+}

@@ -1,0 +1,60 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a60-original48-K65-M7-continue-actual-G3-budget",
+      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_K65_original48_actual_M5_to_M7_4f20805d.json",
+        "--request-sha",
+        "6a534aeb39a7e3f7a25331ef041eaad864b8bcdd43a8a88ce66e94882b504086",
+        "--minutes",
+        "278",
+        "--resume",
+        "47180386168/1/fold-source-a60-actual-original48-K65-M5-to-M7/15775505382/f01746ae01c17b022f99d9649638a4311d39481c1732619b44c7b340f986c800"
+      ]
+    },
+    {
+      "name": "fold-a45-original48-K65-M5-to-M7-shared-natural",
+      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_original48_K65_M7_actual_shared_reference_4f20805d.json",
+        "--request-sha",
+        "9dd48aa16507079ae0ed0cf99ea8dac7f8c20e968c31044faf9e675a448055f4",
+        "--minutes",
+        "278"
+      ]
+    },
+    {
+      "name": "fold-a30-original48-K81-M5-to-M7-shared-natural",
+      "script": "fold_K81_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_original48_K81_M7_actual_shared_reference_4f20805d.json",
+        "--request-sha",
+        "08d05ea5135616f3b7697a16bb7316582fac4a059ab688c34fa4349e88bc55d2",
+        "--minutes",
+        "278"
+      ]
+    }
+  ]
+}

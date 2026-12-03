@@ -1,0 +1,62 @@
+{
+  "schema": "q151-fixed-sync-continue-signed-source-surface-return80-v1",
+  "thickness_mm": 0.8,
+  "original": {
+    "run": "47149935428",
+    "case": "contact-h080-fixed-sync-L2-actual88-resume",
+    "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+    "receipt_path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+    "receipt_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+    "artifact_id": 15761737653,
+    "zip_sha256": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4",
+    "zip_bytes": 1424079
+  },
+  "source_producer_plan": "parameters/contact_H080_fixed_sync_310_paired_sources_4f20805d.json",
+  "source_producer_plan_sha256": "9d07c2e0ffd804afc924938e8a6f42ababdec7fddfee5881092f6ebd649b1ecc",
+  "source_corrector_sha256": "d132ab02fd7ba8c22737f9c5418ea872933960a26f3e8b87fb7110558a11bcba",
+  "archive_reader_sha256": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7",
+  "source_read_producer": {
+    "run": "47191054342",
+    "case": "contact-H080-fixed-sync-310-actual-force-torque-pair-and-surface",
+    "source_sha": "ed6927c738519820a4a5e6b411cbbebdbf52cab7",
+    "receipt_path": "results/runs/47191054342/extension-1-contact-H080-fixed-sync-310-actual-force-torque-pair-and-surface/run.json",
+    "receipt_sha256": "826afc14fc5ecaf1e17eef5b0f37b51d88b9265c73deb4b7d8f3f30d22342ea4",
+    "artifact_id": 15775940121,
+    "zip_bytes": 6187327,
+    "zip_sha256": "3f8d3090f1f7666bb02f0f56230b3e8f1e1169c06578b15e556b1b75bf860be3",
+    "producer_solver_step": "success",
+    "worker_sha256": "d132ab02fd7ba8c22737f9c5418ea872933960a26f3e8b87fb7110558a11bcba",
+    "summary_sha256": "5cc78f140b3bba4fdbfe479b42e028b24149017b5726ca6ba46fc7e561701cb7"
+  },
+  "correct": [
+    "surface_candidate"
+  ],
+  "states": {
+    "surface_candidate": {
+      "index": 128,
+      "theta_deg": 80,
+      "direction": "decreasing",
+      "x_sha256": "41ac4793b3fbd09d01d083d4f65f044a83bb25c1d39bd1bb20c773d8cee2f665",
+      "finger_travel_mm": [
+        0,
+        0
+      ],
+      "finger_force_N": [
+        21.878224376379528,
+        21.878231370105254
+      ],
+      "amplitude_ratio": 1.1149094753870885,
+      "total_potential_J": 0.3684619933351185,
+      "torque_Nm": 0.33954541112935965,
+      "upper_drive_torque_Nm": 0.17276586898609478,
+      "lower_drive_torque_Nm": 0.16677954214326488
+    }
+  },
+  "material_gradient_sha256": {
+    "surface_candidate": "1e52de3cb0db48b2a2fa2369dd67a8ea9da23c22658e37f79e957c42ba49ac5b"
+  },
+  "measured_original_full_projected_inf": {
+    "surface_candidate": 0.1425115155858784
+  },
+  "scope": "Correct the original returning 80 degree state selected by its independent whole-cycle face strain envelope. Replay its saved G5 shell energy and full source gradient with both fixed spherical pads, the seven original mean-pose and synchronous-end controls and all 620 allowable coordinates. Retain upper, lower and total actuator torque, membrane and both face strains, angular and radial source checks, the current allowed spectrum and restarting fields."
+}
