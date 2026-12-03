@@ -1,0 +1,119 @@
+name: Fit the complete nonrotational polar disk on the returned wide sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-actual-hard-positive-disk-wide-sphere-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/actual-hard-positive-disk-on-the-returned-wide-sphere-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  hard-cap:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 135
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/actual-hard-positive-disk-on-the-returned-wide-sphere-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_complete_wide_sphere_with_the_full_positive_disk_clamped_at_its_physical_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_positive_nonrotational_polar_disk_as_one_bounded_Cartesian_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_a_circle_orbit_tail_to_the_actual_wide_sphere_and_solve_its_physical_acceleration.py
+            /topics/visible-flex-new-mechanism/computations/actual-hard-positive-disk-on-the-returned-wide-sphere-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the four physical maps and independent normalized disk
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=json.loads((root/os.environ['CFG']).read_bytes())
+          for ref in cfg['sources']:
+              b=(root/ref['path']).read_bytes()
+              assert hashlib.sha256(b).hexdigest()==ref['sha256']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==ref['blob']
+              compile(b,ref['path'],'exec')
+          folder=Path('returned');folder.mkdir()
+          def download(pin,tag):
+              dest=Path(tag+'.zip')
+              with dest.open('wb') as f:
+                  subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                    '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],
+                    os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip'],stdout=f,check=True)
+              assert dest.stat().st_size==pin['zip_bytes'] and hashlib.sha256(dest.read_bytes()).hexdigest()==pin['zip_sha256']
+              return zipfile.ZipFile(dest)
+          def member(z,ref,suffix=None):
+              matches=[p for p in z.namelist() if Path(p).name==ref['name'] and
+                       (suffix is None or p==suffix or p.endswith('/'+suffix)) and z.getinfo(p).file_size==ref['bytes']]
+              matches=[p for p in matches if hashlib.sha256(z.read(p)).hexdigest()==ref['sha256']]
+              assert len(matches)==1,(ref['name'],matches)
+              return z.read(matches[0])
+          op=cfg['orbit_parent'];dp=cfg['disk_parent']
+          with download(op,'orbit') as z:
+              for ref in [op['summary'],op['state'],*op['maps']]:
+                  (folder/ref['name']).write_bytes(member(z,ref))
+              m=json.loads((folder/'summary.json').read_bytes())
+              assert m['winner']=='baseline' and m['state']==op['state']
+              for q in m['tested']:
+                  rows=q['metrics'].get('layouts',[])
+                  print('PRIOR_ORBIT_SIGNED_CURVATURE',q['tag'],json.dumps([dict(layout=x['layout'],
+                        both=x['opposite_signs_on_one_circle'],rot=x['near_rotational_station_count'],
+                        pure_rotational_signed=x.get('near_rotational_signed_angular_range')) for x in rows]),flush=True)
+          with download(dp,'positive') as z:
+              old=json.loads(member(z,dp['original_summary']))
+              assert old['normalized_disk']['file']['sha256']==cfg['disk']['sha256']
+              src=cfg['disk']
+              (folder/src['name']).write_bytes(member(z,src,dp['original_path']))
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3
+      - name: Fit and read the new hard-disk class
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfgpath=root/os.environ['CFG'];cfg=json.loads(cfgpath.read_bytes())
+          out=Path('readings');out.mkdir();tick=time.perf_counter_ns()
+          rc=subprocess.call([sys.executable,str(root/cfg['source']),'--config',str(cfgpath),'--input','returned','--out',str(out)])
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],returncode=rc,
+                   outer_ns=time.perf_counter_ns()-tick,config_sha256=hashlib.sha256(cfgpath.read_bytes()).hexdigest(),sources=cfg['sources'])
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();d=json.loads(raw);metric=['common','phase','focal','k','free_flow','D_sample_lower','min_area']
+              def pack(x):return {k:x[k] for k in metric if k in x}
+              rec.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
+                 status=d['status'],inner_ns=d.get('contained_ns'),error=d.get('error'),traceback=d.get('traceback'),
+                 disk_bound=d.get('disk_bound'),rim=d.get('physical_rim'),pole=d.get('pole'),radius=d.get('D_upper_exact'),
+                 polar_reads=d.get('polar_reads'),hard_seeds=[dict(rotation=x['rotation'],start=x['start'],metric=pack(x.get('metrics',{})),error=x.get('error')) for x in d['hard_seeds']],
+                 stages=d['stages'],trials=[dict(stage=x['stage'],fraction=x['fraction'],metric=pack(x.get('metrics',{})),controls=x['controls'],error=x.get('error')) for x in d['trials']],
+                 complete_winner=d.get('winner'),accepted_improvements=d.get('accepted_improvements'),final=d.get('final'),
+                 source_disk_symmetry_adjustment=d.get('source_disk_symmetry_adjustment'),parameters=d.get('parameters'),
+                 ball_parameter_bound=d.get('uniform_ball_parameter_bound'))
+          (out/'receipt.json').write_text(json.dumps(rec,allow_nan=False)+'\n')
+          print('WIDE_HARD_POSITIVE_DISK_RETURN '+json.dumps(rec,allow_nan=False),flush=True)
+          sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-wide-sphere-one-hard-positive-disk-${{ github.run_id }}-${{ github.run_attempt }}
+          path: readings/
+          if-no-files-found: warn
+          retention-days: 7
