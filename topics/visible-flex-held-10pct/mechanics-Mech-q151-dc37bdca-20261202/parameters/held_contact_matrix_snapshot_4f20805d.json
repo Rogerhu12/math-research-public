@@ -1,0 +1,650 @@
+{
+  "fetched_utc": "2026-12-03 03:04:58 UTC",
+  "l2_resume_020_fetched_utc": "2026-12-03 03:06:00 UTC",
+  "older_resume_fetched_utc": "2026-12-03 03:07:28 UTC",
+  "runs": {
+    "46921753317": {
+      "jobs": [
+        {
+          "id": 143604924784,
+          "name": "contact-h060-fixed-free-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143604924829,
+          "name": "contact-h060-compliant-free-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143604924832,
+          "name": "contact-h060-compliant-sync-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143604924846,
+          "name": "contact-h060-fixed-sync-L1",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15629495708,
+          "name": "q151-extension-46921753317-1-contact-h060-compliant-free-L1",
+          "bytes": 215818,
+          "created_at": "2026-12-02T16:05:29Z",
+          "expired": false,
+          "digest": "sha256:16dc02d33494b58aee9f81233a3283c7df437eb00ebff7862eabd74dded02e7a",
+          "run_head_sha": "2dbfd5ae0002e0ccff069ff78026f31084988ea0"
+        },
+        {
+          "id": 15629410784,
+          "name": "q151-extension-46921753317-1-contact-h060-compliant-sync-L1",
+          "bytes": 213653,
+          "created_at": "2026-12-02T16:05:33Z",
+          "expired": false,
+          "digest": "sha256:3bc9bf87aa476e1afd7aee8ae3b64344a00069cdb99b61b4bba3f1d3d20fd0aa",
+          "run_head_sha": "2dbfd5ae0002e0ccff069ff78026f31084988ea0"
+        },
+        {
+          "id": 15628726531,
+          "name": "q151-extension-46921753317-1-contact-h060-fixed-sync-L1",
+          "bytes": 211349,
+          "created_at": "2026-12-02T16:06:13Z",
+          "expired": false,
+          "digest": "sha256:f9493b5f8620060e648bbe40050710542d7d1bced823ebda88d7e31121ecbcb0",
+          "run_head_sha": "2dbfd5ae0002e0ccff069ff78026f31084988ea0"
+        },
+        {
+          "id": 15627858159,
+          "name": "q151-extension-46921753317-1-contact-h060-fixed-free-L1",
+          "bytes": 204809,
+          "created_at": "2026-12-02T16:04:58Z",
+          "expired": false,
+          "digest": "sha256:70348308a9b5c5d74a4d16bb073f3ae476a55475383fb7ad1c674cdda885b625",
+          "run_head_sha": "2dbfd5ae0002e0ccff069ff78026f31084988ea0"
+        }
+      ]
+    },
+    "46923338874": {
+      "jobs": [
+        {
+          "id": 143611005418,
+          "name": "contact-h040-fixed-sync-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005423,
+          "name": "contact-h040-compliant-free-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005429,
+          "name": "contact-h080-compliant-free-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005448,
+          "name": "contact-h020-compliant-free-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005468,
+          "name": "contact-h020-fixed-free-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005473,
+          "name": "contact-h020-fixed-sync-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005480,
+          "name": "contact-h080-fixed-free-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005485,
+          "name": "contact-h040-fixed-free-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005488,
+          "name": "contact-h080-compliant-sync-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005519,
+          "name": "contact-h080-fixed-sync-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005522,
+          "name": "contact-h020-compliant-sync-L1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143611005600,
+          "name": "contact-h040-compliant-sync-L1",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15631079129,
+          "name": "q151-extension-46923338874-1-contact-h080-fixed-free-L1",
+          "bytes": 207086,
+          "created_at": "2026-12-02T16:25:34Z",
+          "expired": false,
+          "digest": "sha256:777c48cd819bf3db00836f55f58a5f9fe3215679cb9c40e3147fbba588d3fecd",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15631078730,
+          "name": "q151-extension-46923338874-1-contact-h080-compliant-free-L1",
+          "bytes": 216702,
+          "created_at": "2026-12-02T16:23:51Z",
+          "expired": false,
+          "digest": "sha256:42c690b7f3b221d6465b29a2a60cbd01a5f756644200af7639e0fda12dec424f",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15630948403,
+          "name": "q151-extension-46923338874-1-contact-h040-fixed-free-L1",
+          "bytes": 204155,
+          "created_at": "2026-12-02T16:22:03Z",
+          "expired": false,
+          "digest": "sha256:d54e870db4cc72af2ce72d164e76760ad9171a11af42b5f0e7ceae0af5edcd1a",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15630712564,
+          "name": "q151-extension-46923338874-1-contact-h020-fixed-free-L1",
+          "bytes": 219192,
+          "created_at": "2026-12-02T16:19:16Z",
+          "expired": false,
+          "digest": "sha256:82ba92f8a0afc45df8f19b83f9a5f3cf57e4f629e4585edad5505453f3429267",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15630706677,
+          "name": "q151-extension-46923338874-1-contact-h020-fixed-sync-L1",
+          "bytes": 227279,
+          "created_at": "2026-12-02T16:18:45Z",
+          "expired": false,
+          "digest": "sha256:55a188aa20dbf5be9be35403b146774ebcc0d093e9c54ce69a3e8b0f2c5776d7",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15630041963,
+          "name": "q151-extension-46923338874-1-contact-h020-compliant-sync-L1",
+          "bytes": 228575,
+          "created_at": "2026-12-02T16:19:05Z",
+          "expired": false,
+          "digest": "sha256:8d15e7bfd8eb2fb42295536d0ac699292ef3b42cb592a69cbd88679bf536c45f",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15629982905,
+          "name": "q151-extension-46923338874-1-contact-h080-fixed-sync-L1",
+          "bytes": 215466,
+          "created_at": "2026-12-02T16:25:55Z",
+          "expired": false,
+          "digest": "sha256:9c68ff5111d0e692bafd3bc4e8e03803ce70475bc410280a99c9a4ce2c43a189",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15629972449,
+          "name": "q151-extension-46923338874-1-contact-h040-compliant-free-L1",
+          "bytes": 221345,
+          "created_at": "2026-12-02T16:22:06Z",
+          "expired": false,
+          "digest": "sha256:a3c016f3828b3b5a7bed1d265e79550b1d7460e103bd9db9f89c61675904831a",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15629903700,
+          "name": "q151-extension-46923338874-1-contact-h040-compliant-sync-L1",
+          "bytes": 224649,
+          "created_at": "2026-12-02T16:22:17Z",
+          "expired": false,
+          "digest": "sha256:45a5b96063b92a97c5eac53912411922408401b74871db5a254931b0c47e698f",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15629897044,
+          "name": "q151-extension-46923338874-1-contact-h020-compliant-free-L1",
+          "bytes": 230129,
+          "created_at": "2026-12-02T16:19:20Z",
+          "expired": false,
+          "digest": "sha256:68ec1b318ce710c153dee0135069a0dc66bff474bef7f2a21a62b3a532cfe9cf",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15629598337,
+          "name": "q151-extension-46923338874-1-contact-h080-compliant-sync-L1",
+          "bytes": 219363,
+          "created_at": "2026-12-02T16:24:44Z",
+          "expired": false,
+          "digest": "sha256:105552b7b9f51bab58ff5df19396f360dbc8b239430fadf6b2782ecf10facc97",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "id": 15629133336,
+          "name": "q151-extension-46923338874-1-contact-h040-fixed-sync-L1",
+          "bytes": 212307,
+          "created_at": "2026-12-02T16:22:56Z",
+          "expired": false,
+          "digest": "sha256:ec44ff2b8dfeec38188ee00d14264e980ec4736264a84b0dc11d558501982798",
+          "run_head_sha": "a067014248261f9946eefe80df18ff9eae04c6db"
+        }
+      ]
+    },
+    "46926975423": {
+      "jobs": [
+        {
+          "id": 143624525509,
+          "name": "contact-h060-fixed-sync-L2",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 143624525551,
+          "name": "contact-h060-compliant-sync-L2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143624525560,
+          "name": "contact-h060-compliant-free-L2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143624525592,
+          "name": "contact-h060-fixed-free-L2",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 143624525601,
+          "name": "contact-h040-fixed-free-L2",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143624525628,
+          "name": "contact-h020-compliant-sync-L2",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 143624525639,
+          "name": "contact-h040-fixed-sync-L2",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143624525686,
+          "name": "contact-h020-fixed-free-L2",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 143624525731,
+          "name": "contact-h020-compliant-free-L2",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 143624525736,
+          "name": "contact-h040-compliant-sync-L2",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143624525752,
+          "name": "contact-h080-fixed-free-L2",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143624525791,
+          "name": "contact-h040-compliant-free-L2",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143624525865,
+          "name": "contact-h020-fixed-sync-L2",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 143624525872,
+          "name": "contact-h080-compliant-free-L2",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143624532151,
+          "name": "contact-h080-fixed-sync-L2",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143624532480,
+          "name": "contact-h080-compliant-sync-L2",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15675139739,
+          "name": "q151-extension-46926975423-1-contact-h020-fixed-free-L2",
+          "bytes": 598437,
+          "created_at": "2026-12-03T01:58:41Z",
+          "expired": false,
+          "digest": "sha256:a23575dfbd231fc9b27a7feea36baf6bea82a6284bfd4a5c0c07d5ba30966012",
+          "run_head_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696"
+        },
+        {
+          "id": 15657932637,
+          "name": "q151-extension-46926975423-1-contact-h060-fixed-free-L2",
+          "bytes": 869603,
+          "created_at": "2026-12-02T21:36:26Z",
+          "expired": false,
+          "digest": "sha256:d49b93fc55e39790692b8b640450b828daab0b7a892616af3b3cf384d23add27",
+          "run_head_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696"
+        },
+        {
+          "id": 15656258014,
+          "name": "q151-extension-46926975423-1-contact-h060-fixed-sync-L2",
+          "bytes": 592956,
+          "created_at": "2026-12-02T21:36:41Z",
+          "expired": false,
+          "digest": "sha256:e481d5dfb7c222b9caa7a1bd69f413625e028f50a726991cc24f9685c56a6635",
+          "run_head_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696"
+        },
+        {
+          "id": 15651655783,
+          "name": "q151-extension-46926975423-1-contact-h060-compliant-free-L2",
+          "bytes": 1355394,
+          "created_at": "2026-12-02T20:37:16Z",
+          "expired": false,
+          "digest": "sha256:2556a520cacb953b8046b02fb404ee32de8c2775700ea2e990dffcd72ca3ed82",
+          "run_head_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696"
+        },
+        {
+          "id": 15642571593,
+          "name": "q151-extension-46926975423-1-contact-h060-compliant-sync-L2",
+          "bytes": 1373015,
+          "created_at": "2026-12-02T19:08:04Z",
+          "expired": false,
+          "digest": "sha256:8e2d8c4207ee09dce5acf5aa985cfbaeee9622460232e3a2d86048ddc31c6124",
+          "run_head_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696"
+        }
+      ]
+    },
+    "46979218720": {
+      "jobs": [
+        {
+          "id": 143816586032,
+          "name": "resume-contact-h060-fixed-sync-L2",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 143816586122,
+          "name": "resume-contact-h060-fixed-free-L2",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15670344876,
+          "name": "q151-extension-46979218720-1-resume-contact-h060-fixed-free-L2",
+          "bytes": 1337051,
+          "created_at": "2026-12-03T00:29:33Z",
+          "expired": false,
+          "digest": "sha256:31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+          "run_head_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e"
+        }
+      ]
+    },
+    "47024586442": {
+      "jobs": [],
+      "artifacts": []
+    }
+  },
+  "related": {
+    "46978155586": {
+      "jobs": [
+        {
+          "id": 143811393843,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143957403022,
+          "name": "resume-contact-h060-fixed-free-L2",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143957403030,
+          "name": "audit-frozen-fold-a90-K21",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143957403046,
+          "name": "resume-contact-h060-fixed-sync-L2",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "artifacts": []
+    },
+    "46957360340": {
+      "jobs": [
+        {
+          "id": 143735332248,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143870463995,
+          "name": "yaw-formula-python-check",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143870464018,
+          "name": "H060-K17-r96-phase-frozen-corrections",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143870464019,
+          "name": "render-H060-K17-provisional-free-paths",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143870464031,
+          "name": "validate-grid-transfer-nested-smoke",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143870464046,
+          "name": "yaw-relax-h060-compliant-sync-L2-90-smoke",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143870464084,
+          "name": "natural-horizontal-escape-four-thicknesses",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143870464129,
+          "name": "H060-K17-r96-fixed-frozen-corrections",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 143870464147,
+          "name": "material-release-L1-recovery",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "artifacts": []
+    }
+  },
+  "request_identity": [
+    {
+      "ref": "adc76289a94a96450ba356c700ade0ec2e60caf8",
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "blob": "cb81525255e9b8da2d58636300110a830a4e6deb",
+      "sha256": "7e455b43d31a0b0a45b2631e8ef5338caa156a0351b13718afb3727846d2001e",
+      "requested": [
+        {
+          "name": "resume-contact-h060-fixed-free-L2",
+          "script": "contact_resume_4f20805d.py",
+          "args": [
+            "--case",
+            "contact-h060-fixed-free-L2",
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}"
+          ]
+        },
+        {
+          "name": "resume-contact-h060-fixed-sync-L2",
+          "script": "contact_resume_4f20805d.py",
+          "args": [
+            "--case",
+            "contact-h060-fixed-sync-L2",
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "adc76289a94a96450ba356c700ade0ec2e60caf8",
+      "path": "scripts/contact_resume_4f20805d.py",
+      "blob": "f248f1361c34ad6597f58ea89234b27918d7b57e",
+      "sha256": "c41404b8dc336aadc58c379d97af8223b1d05b4aa3d63c31ea73e651a8a4a710"
+    },
+    {
+      "ref": "adc76289a94a96450ba356c700ade0ec2e60caf8",
+      "path": "parameters/contact_resume_parents_4f20805d.json",
+      "blob": "911fc473fc2c76b8e882d9920eca53f8a6c1361a",
+      "sha256": "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+    },
+    {
+      "ref": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "blob": "cb81525255e9b8da2d58636300110a830a4e6deb",
+      "sha256": "7e455b43d31a0b0a45b2631e8ef5338caa156a0351b13718afb3727846d2001e",
+      "requested": [
+        {
+          "name": "resume-contact-h060-fixed-free-L2",
+          "script": "contact_resume_4f20805d.py",
+          "args": [
+            "--case",
+            "contact-h060-fixed-free-L2",
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}"
+          ]
+        },
+        {
+          "name": "resume-contact-h060-fixed-sync-L2",
+          "script": "contact_resume_4f20805d.py",
+          "args": [
+            "--case",
+            "contact-h060-fixed-sync-L2",
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "path": "scripts/contact_resume_4f20805d.py",
+      "blob": "f248f1361c34ad6597f58ea89234b27918d7b57e",
+      "sha256": "c41404b8dc336aadc58c379d97af8223b1d05b4aa3d63c31ea73e651a8a4a710"
+    },
+    {
+      "ref": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "path": "parameters/contact_resume_parents_4f20805d.json",
+      "blob": "911fc473fc2c76b8e882d9920eca53f8a6c1361a",
+      "sha256": "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+    }
+  ],
+  "scope": "GitHub Actions list-jobs and list-artifacts snapshot. Main runs contain only held contact job/artifact entries. Related runs include all jobs. Fetched times apply per collection.",
+  "fourteenth_run": {
+    "id": "47024586442",
+    "head_sha": "61d215769cadac16357d101d06b05bf7d8a561ed",
+    "status": "queued",
+    "listed_matching_job_ids": [],
+    "request": "parameters/extension_jobs_4f20805d_fourteenth.json",
+    "case": "resume-contact-h020-fixed-free-L2"
+  },
+  "older_run_cancellation": {
+    "id": "46978155586",
+    "attempted_utc": "2026-12-03 03:08:57 UTC",
+    "reported_by": "root agent using standard Actions cancel API",
+    "http_code": 403,
+    "response": "API rate limit exceeded for user ID 199914264",
+    "cancelled_by_this_attempt": false,
+    "subsequent_status_query": false
+  },
+  "older_run_equivalence": {
+    "older_source": "adc76289a94a96450ba356c700ade0ec2e60caf8",
+    "newer_source": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+    "K21_solver_sha256_at_both_refs": "d787206ee94fd5a3edf21e022fce92af38f7a45875fd3a3a6489e1a71804b3dd",
+    "K21_later_success_file": "results/runs/46979218720/extension-1-audit-frozen-fold-a90-K21/output/fold_K21_frozen.json",
+    "K21_later_success_sha256": "a6d3c8e6a73e7cadc93ce9ededb3b4c46e99e47aaf8baca0f5ea8cfc636fd17c"
+  }
+}
