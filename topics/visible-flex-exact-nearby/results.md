@@ -626,3 +626,5 @@
 - [R361. 同一真实宏幅member消其移动有限余核](results/R361-one-actual-phase-fixed-member-controls-its-moving-finite-cokernel.md)：早负窗C^k且无任何C^(k+1)开段的实际径向metric使所有真对偶switching Lie字消失，sqrt(a″)先剥离phase；辅助真实短轨道/精确holonomy/全频Wronskian迫同一个初covector为零。全物理period图上稠密，R360同一背景有限增广线性onto；未给非线性半径或旧差额纠正。
 
 - [R362. 同一有限强度真负带的固定握区与大法球](results/R362-finite-exact-negative-belt-with-a-fixed-open-grip-and-large-normal-balls.md)：κ=.30、w=.70恒弧卵腰的真实全非线性带，闭H含内部且diam>1.978，偏心半弧度相位的whole-set held≥.55；crop|s|≤10/3全材料对双侧面法球.40，靠延拓s±5与严格凸水平切片的全签法偏移嵌套闭证。仍缺真实闭帽/转肩接合及跨帽全体tube/D。
+
+- [R363. 有限真负带的精确sine–Gordon及两条材料接缝](results/R363-exact-finite-negative-sine-Gordon-and-both-material-seam-traces.md)：两质量特征均值恰为物质θ，τ_YY−τ_θθ=−κ²sinτcosτ；真实非解析腰允许，全标签Duhamel值/特征导误差有界，完整正交和raw二形行显式恢复。另给μ(t)混合散度势，仅在实际hodograph非退化处使用；未授正帽焊接。
