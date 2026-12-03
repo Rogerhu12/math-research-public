@@ -71,6 +71,8 @@ RECEIPTS = (
      ("hand_actual_fine80_K20_received", "H080_fixed_free_original_header_received", "batch39_actual80_K24_and_signed_original_H080_read", "batch38_actual_five_jobs_started", "executor_retry_1318_unavailable",)),
     ("extension_progress46_actual_L4_phase_and_thickness_4f20805d.json", "490a614c011696137d9637092ac6222e75e8ef1ffc5f637bfeaa731459db2ec6",
      ("free_H060_full90_L4_actual_received", "free_H010_actual_F1p875_phase_axis_received", "free_fold_a60_48ring_K33_received", "free_fold_a90_64ring_K65_received", "free_H060_actual_L2_middle_phase_received", "free_H060_L2_zero_arc_reuse", "H080_compliant_free_original_header_received", "H040_fixed_sync_original_return_observed", "batch40_actual_parent_followups", "rules_1335_executor_1350",)),
+    ("extension_progress47_actual_fold_sides_and_L2_tails_4f20805d.json", "0f7a1d26bfc2b7ea856c1c4a1924004ab0ae86cdcda93ff1672bce4a94c829a8",
+     ("batch40_started_and_phase_interface_failure", "batch41_same_K65_actual_sides", "batch41_real_L2_fixed_tail_points", "existing_H060_full_amplitude_descent_necessary_condition",)),
 )
 
 
