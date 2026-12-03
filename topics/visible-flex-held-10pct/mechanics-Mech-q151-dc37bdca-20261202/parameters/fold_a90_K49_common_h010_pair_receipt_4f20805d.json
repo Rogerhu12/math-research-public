@@ -1,0 +1,18 @@
+{
+  "path": "results/runs/47161130215/extension-1-escape-a90-original64-K49-true-saddle-well-h0p010",
+  "run": 47161130215,
+  "job": 144448674612,
+  "artifact": 15760828478,
+  "archive_bytes": 175664364,
+  "archive_sha256": "1d3fb4caca26e387c71c13450e38463f5bb01d783e2804ef295a8829670c93c6",
+  "manifest_bytes": 132925,
+  "manifest_git_blob_sha1": "65ed0a4aa3872f822b53a681cbf67898eab9f2fb",
+  "producer": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+  "wall_results_sha256": "bb72dfa491fca0b3429500c5a7e610856116b6243ed3746445ead3e5a8406a36",
+  "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+  "degree": 90,
+  "K": 49,
+  "kind": "common_thin_wall",
+  "side": "lower",
+  "result_file": "free_shell_fold_a90_K49_common_h010_pair_received_4f20805d.json"
+}

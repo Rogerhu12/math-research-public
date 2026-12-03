@@ -1,0 +1,5 @@
+{
+  "name": "H060-M7-finish-six-saved-spectra-direct-coordinate-recovery",
+  "script": "scripts/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.py",
+  "args": "--cache {cache} --grid-dir {grid} --out {out} --plan {task}/parameters/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.json --plan-sha 020555fbfbd71659f3fae4e9954648e7d436efef05723f211a69569a6316904e --minutes 270"
+}

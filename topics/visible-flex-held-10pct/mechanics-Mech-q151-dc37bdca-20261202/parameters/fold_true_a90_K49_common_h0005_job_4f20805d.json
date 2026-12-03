@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "escape-a90-original64-K49-h010-to-h005-true-pair",
+      "script": "fold_true_common_wall_continuation_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_true_a90_K49_common_h0005_4f20805d.json",
+        "--request-sha",
+        "ffc50f2f75e5e1bff26a42926aa833331f70849eb5617204da2212a66629d1d8",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}

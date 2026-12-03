@@ -1,0 +1,79 @@
+{
+  "model_plan": "parameters/fold_source_center_4f20805d.json",
+  "model_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "old_h_mm": 0.01,
+  "reported_original_center_h_mm": 0.014742302733978568,
+  "actual_pair": {
+    "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "manifest_bytes": 180216,
+    "manifest_git_blob_sha1": "af70babe4136a8a84005ea8eba65d83e7f16b8fb",
+    "report": "wall_results.json",
+    "report_sha256": "b59039aef754275d45402d790598b6ee35a241a79bfabf27605ed906d17425a9",
+    "states": {
+      "saddle": {
+        "field": "points/saddle/G5/states/099e4753a96686b569462c072798dc972ba8b4bf03324be204a89e874ca3a1c6.npz",
+        "npz_sha256": "099e4753a96686b569462c072798dc972ba8b4bf03324be204a89e874ca3a1c6",
+        "x_sha256": "3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66",
+        "progress": "points/saddle/G5/progress.json",
+        "progress_sha256": "6c73d848c4703ae6678d13844324889d3d00ee0c8a0de592e349bf84af4d16bc",
+        "index": "points/saddle/G5/states/blocks/full_section/index.json",
+        "index_sha256": "5cf29905d59ef365839e1ea9b8e7c71921b44bb6f05e0929db07e556f83ee6e0",
+        "G3_progress": "points/saddle/G3/progress.json",
+        "G3_progress_sha256": "3885919676585d5d9eaac1b36d2fa0509a9e67c6328e0fb9a0866648f2f3d2df"
+      },
+      "minimum": {
+        "field": "points/minimum/G5/states/1f4c0182a64f2fa0fcc1452ac32f1df38ad6f470b93d0fcc4e37396927b3f63e.npz",
+        "npz_sha256": "1f4c0182a64f2fa0fcc1452ac32f1df38ad6f470b93d0fcc4e37396927b3f63e",
+        "x_sha256": "cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3",
+        "progress": "points/minimum/G5/progress.json",
+        "progress_sha256": "5c13cfa4f9584db2ceaf2e9f64d32cfff9d0b696f5eb7cc589659b5a66130082",
+        "index": "points/minimum/G5/states/blocks/full_section/index.json",
+        "index_sha256": "83b0ed7947d772106a621e19377be752dc421a87a89969440ef7e44ee8f01b2e",
+        "G3_progress": "points/minimum/G3/progress.json",
+        "G3_progress_sha256": "867e49e49c97c59f9eea56e5945627c97cbd34f5d23ff51f69febe7b98f7a4bf"
+      }
+    }
+  },
+  "existing_H0": {
+    "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "manifest_bytes": 180216,
+    "manifest_git_blob_sha1": "af70babe4136a8a84005ea8eba65d83e7f16b8fb",
+    "identity": "59a601363c4c37b09471bff0404adc0a1b66ec5d5032eed30f3994984ed517fc",
+    "matrix_sha256": "6401feaea8a33008a95dc716f4edaba6d1c8bda15570cbd9d4400684c620c798",
+    "material_replay_sha256": "b3a0707876113b04dc3f0da9a601c4d972399679f4444f0ed2c28b37027c5951",
+    "index_sha256": "f203f0fafa5d7dcf61b91714a4e1a0e9f1787c49962d5845af0128c93286ad66"
+  },
+  "operators": {
+    "scripts/fold_true_common_wall_root_inputs_4f20805d.py": "5e3cdf1689236d9555ba342814a9cc3006a9c7e793400a36a77dc9006e06660e",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_a90_ring_pair_existing_arrays_4f20805d.py": "7b665d27288094d08445f6e066b0af8e808b30a00b77592909be1236e84ed7b0",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_wall_meridian_tangent_border_4f20805d.py": "0d9fdadf049cbd3958074d8a28534d94fcb8716e0fbd8b5bc6c61c09f38b3a64",
+    "scripts/fold_wall_K81_native_reference_border_4f20805d.py": "b58b5c92b28eff8cbc27a155497762df78c204f2fea57ea5ed10040ccb82cd24",
+    "scripts/fold_K65_angular_deformed_border_4f20805d.py": "615afec2250a25612461b218d5375d51fc5d75b0ecbeaaed4af5542641e9d680",
+    "scripts/ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+    "scripts/amplitude_nested_equilibria_4f20805d.py": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e"
+  },
+  "K": [
+    65,
+    81
+  ],
+  "M": 5,
+  "target_h_mm": 0.01,
+  "additional_G3": {
+    "saddle": {
+      "index": "points/saddle/G3/states/blocks/full_section/index.json",
+      "index_sha256": "7c3242e17c5c0e4fa8720cd35010fa28ac0e36a97ddceb5480f4cc8753877001"
+    },
+    "minimum": {
+      "index": "points/minimum/G3/states/blocks/full_section/index.json",
+      "index_sha256": "619c7396bfa6300bb30d0427faff6c08fc751c0479a7d50025582526b2b24671"
+    }
+  }
+}
