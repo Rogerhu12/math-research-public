@@ -295,6 +295,30 @@ def project(q,z):
     return z+min(rr,key=abs)*d if rr else None
 
 
+def extremal_on_ball(A,g,radius):
+    """A finite trust-region extremizer, including the singular hard case."""
+    e,V=np.linalg.eigh(A)
+    h=V.T@g*.5
+    lo=max(0.,-float(e[0]))
+    den=e+lo
+    singular=abs(den)<1e-11*max(1.,abs(e).max(),lo)
+    x=np.divide(-h,den,out=np.zeros_like(h),where=~singular)
+    if (not singular.any() or np.linalg.norm(h[singular])<1e-10) and np.linalg.norm(x)<=radius:
+        if lo>0:
+            q=np.flatnonzero(singular)
+            if len(q):x[q[0]]+=np.sqrt(max(0.,radius**2-x@x))
+        return V@x
+    hi=max(1.,2*lo+1.)
+    while np.linalg.norm(h/(e+hi))>radius:
+        hi*=2
+    for _ in range(84):
+        mid=(lo+hi)/2
+        if mid==lo or mid==hi:break
+        if np.linalg.norm(h/(e+mid))>radius:lo=mid
+        else:hi=mid
+    return V@(-h/(e+hi))
+
+
 def root_bank(model):
     c,g,A=model.quad
     e,V=np.linalg.eigh(A);D=len(g)
@@ -303,7 +327,12 @@ def root_bank(model):
     # independently. Mixed directions are necessary at a symmetric equilibrium.
     rng=np.random.default_rng(20261203)
     dirs.extend(rng.standard_normal((48,D)))
-    bases=[]
+    ra=model.cfg['root_norm_limit']
+    za=extremal_on_ball(A,g,ra);zb=extremal_on_ball(-A,-g,ra)
+    va=quadratic(model.quad,za);vb=quadratic(model.quad,zb)
+    line=zb-za
+    bases=[za+t*line for t in roots(line@A@line,(g+2*A@za)@line,va) if 0<=t<=1]
+    dirs.extend((za,zb))
     for row in dirs:
         length=np.linalg.norm(row)
         if length<1e-13:continue
@@ -314,7 +343,8 @@ def root_bank(model):
                 bases.append(z)
     bases.sort(key=np.linalg.norm)
     return bases,dict(zero=c,linear_norm=np.linalg.norm(g),eigenvalues=e,
-                      within_norm=len(bases),norm_limit=model.cfg['root_norm_limit'])
+                      within_norm=len(bases),norm_limit=ra,finite_signed_ball_extrema=[va,vb],
+                      extremizers=[za,zb])
 
 
 class Work:
@@ -519,9 +549,11 @@ def run(o,cfg,report,push):
                 _,frozen=numerical_read(fine,z);record['rediscretized_same_z_fine']=frozen
             except ArithmeticError as exc:record['rediscretized_same_z_fine_error']=repr(exc)
         root=project(fine.quad,z) if qr['positive_read_count'] else None
+        admitted=root is not None
         if root is None:
-            record['status']='no admitted whole scalar root'
-            push('held',dict(index=idx,status=record['status'],scalar=delta));continue
+            record['status']='no admitted whole scalar root; attempt zero-control geometry separately'
+            root=z.copy()
+            push('held',dict(index=idx,status=record['status'],scalar=delta))
         try:
             f,rec=numerical_read(fine,root)
         except ArithmeticError as exc:
@@ -529,7 +561,7 @@ def run(o,cfg,report,push):
             push('held',dict(index=idx,status=record['status'],error=repr(exc)));continue
         rec['scalar_projection_move']=np.linalg.norm(root-z)
         record['fine']=rec
-        if abs(rec['direct_endpoint_squared'])>2e-8:
+        if admitted and abs(rec['direct_endpoint_squared'])>2e-8:
             raise ArithmeticError('polarized scalar root disagrees with direct mean quadrature')
         cp=cap_scaled(fine,cap)
         np.savez_compressed(path/'hard-trace-all-mean-shapes.npz',**f,root=root,
@@ -541,7 +573,9 @@ def run(o,cfg,report,push):
         prior_cap=cap.sampled_shape_max
         record['support']=prior.support_read(path/'new-real-meridian-and-variable-cap-development.npz',
                                            max(rec['kappa'],prior_cap/cp.R))
-        record['status']='whole new finite geometry and registered spatial tracks read'
+        record['scalar_root_admitted']=admitted
+        record['status']=('whole new finite geometry and registered spatial tracks read' if admitted else
+                         'zero-control geometry read with unresolved endpoint scalar')
         push('geometry',dict(index=idx,status=record['status'],read=rec,
                              development=record['development'],support=record['support']))
     report['status']='finished every newly fixed hard-trace mean-Gauss bridge geometry'
