@@ -5,3 +5,5 @@
 - 2026-12-04 01:31 台北：完成并核源 R1；对每个好奇 p 计算完整 mixed Hom/Tate tensor 的 finite Selmer 与 p-relaxed exact sequence，保留原单位及原角色/Tate扭。未把松弛 Hom 类宣称为两曲通常 Selmer 比较。继续核重量三 Kato 原文和共同属场的 integral derivative。
 
 - 2026-12-04 01:34 台北：完成 R2，逐项核 Kato 原文12.5(1)、13.12及14.10的几何Frobenius、Tate扭和CM适用范围；同一重量三角向类在每个好p有非零双指数，未推论原Sha有限。R1已推3babd6c。私库pull的merge被系统signal9终止，正在改用根目录稀疏索引副本继续真实pull。
+
+- 2026-12-04 01:36 台北：核完R3，与母题完整阶和partial-order原证明逐项比对；对新共同场和两真实属包补全全旗/奇延拓/局部比较。R2已推6f1f954。私库重建锥稀疏索引后实际pull至74178505，根README未变。

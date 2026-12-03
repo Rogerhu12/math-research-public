@@ -31,15 +31,18 @@
 
 ## 已证结果与当前缺口
 
-本会 R1 已给完整四维 mixed Hom 有限 Selmer 消失、对偶 Tate tensor 恰为原交叉单位线，以及 p 处松弛空间的两条全局线；证明见 results.md。Newton–Thorne 5.5(2) 和 Bellaïche 2.2 原文已逐项核验。R2 又用同一个重量三 CM newform 的 Kato 类，在每个好 p 上明确生成其中角向线，固定有理归一的双指数非零且Euler分子为p单位；已亲核Kato12.5(1)、14.10。这不直接控制任一原 Sha。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
+本会 R1 已给完整四维 mixed Hom 有限 Selmer 消失、对偶 Tate tensor 恰为原交叉单位线，以及 p 处松弛空间的两条全局线；证明见 results.md。Newton–Thorne 5.5(2) 和 Bellaïche 2.2 原文已逐项核验。R2 又用同一个重量三 CM newform 的 Kato 类，在每个好 p 上明确生成其中角向线，固定有理归一的双指数非零且Euler分子为p单位；已亲核Kato12.5(1)、14.10。这不直接控制任一原 Sha。R3 将两原属类严格置于同一 F=Q√−150015 环类塔，并对任何正p阶给通常Sha指数界；新共同场的原旗与奇角色符号、全部通常局部条件已独立核准。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
 
 ## 同步与环境
 
 - 重置前公开真实 partial clone/pull：bda408ce00c638dbcb20789159ea13c543d4c2f3；私库真实 pull：1f4445b27c990d1ea34642820f9eb6a66c12636d。
-- 执行环境重置后，公库重建并真实 pull 至37dd8d5d35c1c86c6c84d56f72a76c214d27987a。私库已重建，clone 读点4002debc42cf9dfb28c220bf4c661d9327fdbe01，首次 pull 超时，正在重试；不把 clone/API 读点冒称 pull。
+- 执行环境重置后，公库重建并真实 pull 至37dd8d5d35c1c86c6c84d56f72a76c214d27987a。私库非锥稀疏索引副本在pull时merge被signal9终止；改建根目录锥稀疏索引副本后，真实pull成功至74178505af2e6fa84f59589382a42d08eb2fa0cf（根README blob不变）。
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次 pull 后核差异，至少每小时实际拉取。
-- 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前工作副本 /tmp/rank2-shapair-83a984dc/{public,private}。
+- 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前公库工作副本 /tmp/rank2-shapair-83a984dc/public，私库 /tmp/rank2-shapair-83a984dc/private-root；旧private只读可重算副本已清理以释放空间。
 - 仅提交研究小文本/必要脚本；不存可重算数据。每篇完整结论单独推，非快进立即 pull --rebase 再推，不强推。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: 54dc76de4e5491d44656dbb86af8934f7b595789
-public_pull_utc: 2026-12-03T17:35:13.856541+00:00
+public_read_commit: bb00b4444102548c161610395b48eb096a8ffb85
+public_pull_utc: 2026-12-03T17:45:49.148439+00:00
+
+private_read_commit: 74178505af2e6fa84f59589382a42d08eb2fa0cf
+private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714

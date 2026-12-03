@@ -46,3 +46,17 @@ $$Y_q=2(1-c)\sum_{a\in\operatorname{Pic}\mathcal O_D}\gamma(a)x_{a,q},\qquad
 已核公开三会话的结果及交接、#14 正文和 87 条评论，私库 19 份同题来源交接，以及私库路线审计中“整个 Ш 有限”“无穷多素数处主群有限”两节。私库已付的 $+39x$ 曲线在 $59$ 的通常主部有限、$\pm34$ 系列的一阶矩以及低秩辅助曲线的整个主群有限，各有指定原曲线。它们没有给本题的横向量词。#14 评论 36 更正了 #16 R18 的素集，它包含于其 R16 四混合高度适用的素集；不相交的结论限于 #14 R28 另选的中心 $-\mathrm{Id}$ 素集。
 
 Wei Zhang, *Selmer groups and the indivisibility of Heegner points* (2014), Theorem 1.1 假设 $\bar\rho_{E,p}$ 满射到 $\mathrm{GL}_2(\mathbf F_p)$，并给某个平方自由辅助乘积 $n$ 的非消失。这里两曲线有 Gaussian CM，对大 $p$ 残余像在 Cartan 的正规化子中，而且上面的整属类需要单素导子 $q$。该定理不能直接关闭第二节的缺口。[作者原文，定理 1.1](https://math.mit.edu/~wz2113/math/online/Kconj.pdf)
+
+## 6. 新结论对缺口的影响
+
+本会 R1 算出全混合 $\operatorname{Hom}(V_{137},V_{219})$ 的有限 Selmer 空间为零，对偶张量的有限 Selmer 空间由原交叉单位生成。放开 $p$ 处后，原 $\xi$ 与非 Artin 方向各给一条直线。R2 给出同一个有理权三新形式和 Betti 标记，在每个好 $p$ 上生成其中的非 Artin 直线，其对偶指数在固定有理框中的赋值几乎总为 $-2$。这缩小的是混合取向的算术输入。**还缺的蕴含**是两条原曲线的通常主部均无限是否迫使这个特定 Kato 类或其明确读数消失，或者迫使它与原两属类满足不可解的关系。当前没有这类蕴含。[本会 R1](results/R1-full-mixed-finite-selmer-and-relaxed-hom.md) · [本会 R2](results/R2-weight-three-kato-class-on-the-angular-line.md)
+
+母题已在旧场 $D=-959$ 明确把“两辅助素的负号类”纳入反证。在整个 $p$ 主群无限时，每个合适的 $q,t$ 及每个共同精度 $p^j$ 都有 $c_{qt,j}^-=0$。因此同一整点甚至满足二阶差分方程 $(\sigma+\sigma^{-1}-2)T_q=16Y_q$。其证明显式保留共同父提升，不能从任意第一阶类直接迭代。[旧场整 Laplacian](../../rank2-sha-infinitely-many-p/results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md)
+
+该结论提示新 $F$ 的另一直接入口。除一次原类外，可尝试使两个合适辅助素给出的某一负号二次导数非零。两次导数均需对应同一相应原曲线系数和导子处真实有限–奇异关系。若两个低一层导数都为零，上述负号类满足通常条件的比较一旦成立，在例外集外便落到相应补曲线 $E_{1095}$ 或 $E_{685}$ 的一维有理 Kummer 像。可先选 $q$ 再取 $t\equiv-1\bmod(q+1)$，容许同一个 $q$ 上的 $t$ 变化。目前没有证明这个指定负号类在跨研究素数时非零。
+
+Burungale–Castella–Grossi–Skinner，*Non-vanishing of Kolyvagin systems and Iwasawa theory*，Cambridge J. Math. 14 (2026), 285–348，Theorem A 和 Corollary A 的 Heegner 部分在相应普通、分裂等前提下允许不可约而非满像的残余表示。定理给某个平方自由导子的非零，且最小支撑数等于两共轭 Selmer 余秩的最大值减一。其 Heegner 假设要求曲线导子的每个素因子在辅助域分裂。原 $E_{137},E_{219}$ 的奇坏素在 $F$ 中分歧；对级 $32$ 基曲线直接使用时给的是平凡属包。理论未直接给本节指定的一素或二素属类。[作者原文](https://web.math.ucsb.edu/~castella/Kolyvagin.pdf)
+
+#52 R1–R2 把复/有限地方界和普通双 Vandermonde 估价接到同一非零 Kronecker 子式；其下界在两原主部是否同时无限的两种情形都成立。R3 以两个固定特征零芽和任意给定精度的系数读回原除 $p$ 位。尚无同时无限假设所特有的额外增益或原系数的无穷非零结论。[#52 索引](../Astra-ShaPair-94578025-20261204/results.md)
+
+本会[R3](results/R3-two-original-integral-genus-classes-in-one-ring-class-tower.md)已把共同F的两包置于同一有限整商，并完成任意正p阶到原通常Sha指数界的证明。这里已经没有新场的局部比较缺口；剩余的是这些**指定整类**的联合阶素支撑无限。

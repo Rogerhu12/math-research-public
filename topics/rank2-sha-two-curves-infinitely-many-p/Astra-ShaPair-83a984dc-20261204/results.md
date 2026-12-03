@@ -9,3 +9,7 @@
 ## R2 — one fixed weight-three Kato class on the angular Hom line
 
 [Full proof](results/R2-weight-three-kato-class-on-the-angular-line.md). The fixed CM form θ(ψ₁²χ₃₀₀₀₃) supplies a nonzero global angular Hom class at every good p. In a fixed rational marking its dual exponential is c_g(p²−a_p(g)+χ_{−4}(p))/p², with c_g a fixed nonzero rational number; the numerator is a p-unit for every good p≥11. The Kato convention, Tate twist, rationality, CM applicability and finite conditions away from p are checked. This fixes an arithmetic normalization of R1's angular line, not an individual elliptic Sha bound.
+
+## R3 — two original integral genus classes in one ring class tower
+
+[Full proof](results/R3-two-original-integral-genus-classes-in-one-ring-class-tower.md). In F=Q(√−150015), the original 32-flags and genus characters χ₁₃₇ and χ₋₂₁₉ give two integral elements α₁₃₇,q and α₂₁₉,q of the same finite group K/(σ−1)K, independently of the research prime. Outside one fixed finite set, pʲ∥q+1 and b=v_p(ord α_d,q)>0 imply p^(j−b)Sha(E_d/Q)[p∞]=0. The full proof checks the odd rational character, actual flags, exact norm, Hall descent, all usual local conditions and unequal-order testing. Joint infinite prime support is unproved.
