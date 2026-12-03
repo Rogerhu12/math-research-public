@@ -27,7 +27,7 @@ jobs:
           PYTHONUNBUFFERED: '1'
         run: |
           python - <<'PY'
-          import datetime,json,os,re,subprocess
+          import datetime,json,os,re,signal,subprocess
           from pathlib import Path
           TOPIC='topics/visible-flex-new-mechanism'
           EXPECTED={'README.md':'7995ed481ede27c17bd5bc67b80604612403a328',TOPIC+'/README.md':'54ea7190110fd3437ef032ea4d51363d401ac264'}
@@ -42,7 +42,15 @@ jobs:
           def run(cwd,*args,check=True):
            visible=args[0] in ('clone','fetch','pull','push')
            if visible:print('GIT_BEGIN',args[0],utc(),flush=True)
-           p=subprocess.run(['git',*args],cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,timeout=240)
+           proc=subprocess.Popen(['git',*args],cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,start_new_session=True)
+           try:
+            out,err=proc.communicate(timeout=120);code=proc.returncode
+           except subprocess.TimeoutExpired:
+            try:os.killpg(proc.pid,signal.SIGKILL)
+            except ProcessLookupError:pass
+            out,err=proc.communicate();code=124
+            err+='\nNative git command timed out after 120 seconds; the complete child process group was stopped.'
+           p=subprocess.CompletedProcess(['git',*args],code,out,err)
            if visible:print('GIT_END',args[0],p.returncode,utc(),flush=True)
            if check and p.returncode:raise RuntimeError('git '+args[0]+' returned '+str(p.returncode)+' '+p.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:])
            return p
@@ -163,4 +171,4 @@ jobs:
           retention-days: 30
           if-no-files-found: error
 
-# Actual synchronization request: 2026-12-02 23:54 UTC; no scientific evaluations.
+# Native synchronization only. Timeout results still pass through the post-pull README checks.
