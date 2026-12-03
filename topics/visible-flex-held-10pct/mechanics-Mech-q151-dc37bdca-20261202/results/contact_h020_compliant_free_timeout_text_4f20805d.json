@@ -1,0 +1,74 @@
+{
+  "schema": "q151-original-h020-text-timeout-prefix-v1",
+  "case": "contact-h020-compliant-free-L2",
+  "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "run_id": "46926975423",
+  "run_receipt_sha256": "5145a83cb227e4173d96607cfbf8636aa673b09a01c46a1938c6c60e12fec2f1",
+  "wrapper_sha256": "dcfbcf130c987d92b457f42c089496012cbcf70a744a46a2ad92741855fb6cb6",
+  "trace_sha256": "12ecece4edea1b58bee530b2f09fc9be9712b0d8ca56404827e7351ab0021750",
+  "artifact_id": 15687678613,
+  "artifact_advertised_zip_sha256": "f409c060f93d20fa80453ae35c825429efda32c74689d5b56cfda5423df13d04",
+  "artifact_bytes": 650400,
+  "cycle_sha256": "b8d65bccfd93ffdfe3820161909e9b3d91e101444334b9444f0a285dc3de2c40",
+  "states_npz_sha256": "901a099b55f6efb8cdc6a82299e8d2f5987c6dc8c4879263dd2903d98fa490e9",
+  "states_bytes": 551280,
+  "native_raw_x_sha256_from_manifest": "5c11e6536d0079d92b95f0324a23ef52bbbb8f1425b1e341d1893db5f004bc5b",
+  "native_raw_d_sha256_from_manifest": "59a06c16d7c94262d98bfb2b453ad3d87f593e46a9775138f721b8db7dffacfc",
+  "all_original_trace_rows_examined": 94,
+  "native_stationary_count": 94,
+  "native_nonstationary_indices": [],
+  "native_improper_indices": [],
+  "native_max_grad_inf_scaled": 0.000004996103877863103,
+  "producer_spectral_labels": {
+    "no_resolved_negative": 92,
+    "inconclusive": 2
+  },
+  "other_producer_spectral_rows": [
+    {
+      "index": 14,
+      "theta_deg": 70,
+      "label": "inconclusive"
+    },
+    {
+      "index": 50,
+      "theta_deg": 250,
+      "label": "inconclusive"
+    }
+  ],
+  "max_abs_total_energy_decomposition_J": 1.1655173354219173e-18,
+  "max_abs_upper_plus_lower_minus_total_Nm": 0,
+  "max_abs_spring_energy_formula_J": 2.168404344971009e-19,
+  "max_abs_compliant_finger_Euler_N": [
+    0.0000046615349713619025,
+    0.000004952749279030222
+  ],
+  "max_compliant_finger_Euler_excess_over_native_joint_residual": 0,
+  "last_state": {
+    "index": 93,
+    "theta_deg": 255.00000000000003,
+    "total_potential_J": 0.005796420999595327,
+    "membrane_J": 0.00006257437233126393,
+    "bending_J": 0.005624317324517703,
+    "contact_J": 0.0000019482982681918272,
+    "finger_J": 0.00010758100447816773,
+    "drive_torque_Nm": 0.000609583128525976,
+    "upper_drive_torque_Nm": 0.000609583128525976,
+    "lower_drive_torque_Nm": 0,
+    "grad_inf_scaled": 0.0000034242518310620607,
+    "plus_outward_center_force_N": 0.3279916629607438,
+    "minus_outward_center_force_N": 0.32800090180139985,
+    "plus_center_travel_mm": 0.32799200528447836,
+    "minus_center_travel_mm": 0.3279988619276021,
+    "direction": "decreasing",
+    "producer_stationary": true,
+    "producer_proper": true,
+    "producer_spectral_label": "no_resolved_negative"
+  },
+  "next_index": 94,
+  "next_theta_deg": 250,
+  "remaining_loaded_count": 51,
+  "releases_returned": 0,
+  "independent_readback_returned": false,
+  "original_binary_opened_in_this_check": false,
+  "new_equilibrium_solves": 0
+}
