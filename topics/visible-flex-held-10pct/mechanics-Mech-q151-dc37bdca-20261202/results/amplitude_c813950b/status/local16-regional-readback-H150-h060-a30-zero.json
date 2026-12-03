@@ -2,15 +2,17 @@
   "run_id": "47021935977",
   "source_commit": "df0ba14177d86be8ec669f82448df83616b8ad4b",
   "label": "local16-regional-readback-H150-h060-a30-zero",
-  "stage": "progress",
-  "at_utc": "2026-12-03T03:43:57.269912+00:00",
-  "status": "running",
+  "stage": "finish",
+  "at_utc": "2026-12-03T03:46:05.619773+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
+    "local16_regional_change_G6_c813950b.json": "80c9ce276adaead926399f9eb0006419ffc5623a6945faded25b354454f89ea1",
     "local16_regional_change_c813950b.json": "091ed5b0999eba461dc54eb43bf8f211dad5a51d9679703dd3edbf3a9d23fcbc",
-    "progress.json": "3378ebd4158a2e6cb799d4c18b37c02d9441b9253384c5eae460ad5992cfd8ae"
+    "progress.json": "41e9b9e673c7baf7aba7ede941fccf28bf6f145d02601450f494208797e15b9c"
   },
   "copied_small_files": [
+    "local16_regional_change_G6_c813950b.json",
     "local16_regional_change_c813950b.json",
     "progress.json"
   ]

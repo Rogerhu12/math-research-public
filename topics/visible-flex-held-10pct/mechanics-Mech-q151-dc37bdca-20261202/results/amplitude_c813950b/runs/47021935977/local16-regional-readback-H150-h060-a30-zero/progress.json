@@ -5,9 +5,9 @@
   "level": "local16-regions",
   "mode": "fixed",
   "label": "local16-regional-readback-H150-h060-a30-zero",
-  "at_utc": "2026-12-03T03:43:57.227872+00:00",
-  "elapsed_s": 363.90986456999997,
-  "process_returncode": null,
+  "at_utc": "2026-12-03T03:46:05.572613+00:00",
+  "elapsed_s": 492.254597667,
+  "process_returncode": 0,
   "output_lines": 0,
   "last_output": [],
   "status": "progress only; not acceptance"
