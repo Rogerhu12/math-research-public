@@ -91,3 +91,30 @@ $$
                          \qquad(0\le u<2\pi).
 $$
 The shear is already realized exactly by the complete solved disk. Its positive tangential entry and spherical Gauss equation fix the last normal entry. Agreement of the angular position/frame ODE after one rigid registration matches the entire rim, and uniqueness of the regular transfers preserves that registration on the wide end. A physical bridge anchored to the given shoulder must still realize an allowed global pose and height, and all of its own and cross-piece normal inequalities. This reduction removes the need to prescribe two independent angular shape functions from an arbitrarily frozen receiver. It does not prove the remaining function vanishes. The existence of a sufficiently small common taper width is analytical; a numerical implementation using a particular positive dyadic width must check that width and its actual traces.
+
+## A specified positive taper width for the reference spindle
+
+For the original $h=.94$ disk one can take exactly $\delta=2^{-38}$ in the preceding construction. This estimate, using the two reciprocal-shape variables, makes the reference input reproducible without a guess about the size of the analytic existence neighborhood. Other Robin caps on this particular width can be admitted by verifying the same strip and physical margins for their actual traces; the qualitative neighborhood argument above also permits choosing a smaller common width.
+
+Set $A=1/\ell,\ B=m/\ell$ in (2). Direct substitution gives
+$$
+ \begin{aligned}
+ p A_t&=B A_u-A B_u-v A(K A^2+B^2-1),\\
+ p B_t&=K A A_u+B B_u-v B(1+B^2+K A^2),\qquad v=p'.
+ \end{aligned}
+$$
+No reciprocal of an evolved shape variable occurs on the right. Initially $A_0=Shbd^3/D,\ B_0=\beta$. On $|\operatorname{Im}u|\le.08$ we have $|\sin u|,|\cos u|<1.004$. Both analytic square roots $d,b$ are the continuations of their positive real branches (the squared quantities stay in the right half-plane). The displayed polynomial for $D$ gives $|D_u|<1.91$ on that strip and $D>.436$ on the real circle, hence $|D|>.283$. The formulas give $|A_0|<2.2,\ |B_0|<.34$ on the strip.
+
+For two-sided complex Fourier coefficients set $\|f\|_\rho=\sum_j|\widehat f_j|e^{\rho|j|}$, $\Phi=\|A\|_\rho+\|B\|_\rho$, and let $\Psi$ denote the corresponding sum with an extra factor $|j|$. Parseval on both lines $\operatorname{Im}u=\pm.08$, then Cauchy–Schwarz with $\sum_{j\in\mathbb Z}e^{-.08|j|}=\coth(.04)$, imply $\Phi(0)<2.54\sqrt{2\coth(.04)}<18.1$ at width $.04$. On $[0,\delta]$, the scalar radial system with $0\le K<9$ has $p>.2,\ 0<v\le.8$; for instance the bootstrap $p\le.211$ costs at most $9(.211)\delta$ in $v$ and $.8\delta$ in $p$, which closes it. Use $\rho(t)=.04-1100t$. For the Fourier Galerkin equations contraction of projection in this norm, convolution, and the upper derivative of each absolute coefficient give, as long as $\Phi\le20$,
+$$
+ D^+\Phi\le [-1100+(1+9)\Phi/p]\Psi+5(\Phi+10\Phi^3)
+             \le -100\Psi+401000 .
+$$
+Indeed the transport products are bounded in sum by $(1+K)\Phi\Psi$ and the cubic terms by $(1+K)\Phi^3$. Since $18.1+401000\delta<20$, the bound closes independently of the truncation. On the smaller width $.02$, the loss of one angular derivative is $1/[e(\rho(t)-.02)]<20$, yielding $\|A_t\|_{.02}+\|B_t\|_{.02}<801000$. The uniform exponential coefficient tails and bounded time derivatives give a subsequential limit on a smaller strip; the convolution tails there converge absolutely, so the limit solves the equations and retains the original data. The analytic uniqueness above identifies the same reference solution. Equivalently one can apply these bounds on its initial analytic existence interval and continue by the same strip theorem. Lower semicontinuity gives the same integrated $.02$ estimate in the limit.
+
+In particular at every real angle throughout the taper,
+$$
+  |A-A_0|+|B-B_0|<3\cdot10^{-6},\qquad
+  |A_u-(A_0)_u|+|B_u-(B_0)_u|<5.5\cdot10^{-5}.
+$$
+For the second bound use the integrated $.02$ estimate $801000\delta$ and the derivative multiplier bound $1/(e\cdot .02)$. Since $A_0\ge1/3.68$, $\ell=1/A,\ m=B/A,\ n=KA+B^2/A$ differ from $1/A_0,\ B_0/A_0,\ KA_0+B_0^2/A_0$ by less than $.00005,.00002,.000031$, respectively. In particular all taper principal curvatures are below $3.681$, the positive outward margin (1) remains substantial, and the changes in $T,e,N$ from their initial values are individually at most $4\delta$ by the radial frame equations. The radial position change is at most $\delta$. These bounds preserve the declared strict estimates on $V_z,V_h,N_z,\gamma$ and both mirrors. At $K=0$ the genuine end data, not the unadvanced core data, are used by the ruled continuation. A numerical evaluator may use the separate normalized interval $[0,1]$ for $t/\delta$ so that the width does not disappear in the long annular grid. The bounds in this paragraph are mathematical enclosures for the reference input, not a report that a numerical endpoint file has already been returned.
