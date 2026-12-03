@@ -2,8 +2,7 @@
 
 **Proved.** A genuine Hu polar disk can be joined to a genuinely planar outer shoulder by solving the entire odd seam in one fixed Sobolev space, at a fixed sufficiently small nonzero parameter. The closed reflected sphere has one exact induced metric and a continuous isometric phase family. After four explicitly controlled stationary marks, it satisfies the topic's grip and thickness conditions and has positive Hausdorff displacement and positive full Euclidean quotient, including reflections. In the normalization below, $D<4.7$, the fixed grip has diameter $>1.5$, and every marked image has reach at least $.143>.03D$.
 
-**The quantitative amplitude remains open.** No lower bound $delta_{
-m hold}ge .05D$ is proved. This is not completion under the README, nor a claim that the existence of thick small flexes itself is new. Its new input for further work is an actual complete seam correction using sources confined to a discarded positive-curvature region, together with a fixed-space nonlinear contraction that retains the full cap and both period conditions.
+**The quantitative amplitude remains open.** No lower bound $\delta_{\rm hold}\ge .05D$ is proved. This is not completion under the README, nor a claim that the existence of thick small flexes itself is new. Its new input for further work is an actual complete seam correction using sources confined to a discarded positive-curvature region, together with a fixed-space nonlinear contraction that retains the full cap and both period conditions.
 
 ## Inputs and conventions
 

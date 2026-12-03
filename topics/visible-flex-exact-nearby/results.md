@@ -608,3 +608,5 @@
 - [R352. 原真实解的根迹与完整周期腰角解析](results/R352-angular-analyticity-of-the-genuine-turning-trace-and-whole-periodic-waist.md)：在同一R347真半面上，短正片退化Dirichlet图范数、真实顶端角钟的两阶紧增益及全零模反馈<.14给角平移解析；跨真根后以实特征生成函数传播至全腰，实际Fourier尾指数衰减。带宽仅正，径向控制逆/平腰/宏幅移交仍待。
 
 - [R353. 原真实正帽在任意严格正切口的完整局部Cauchy图](results/R353-complete-outer-cap-chart-at-every-actual-strict-positive-cut.md)：物理双迹/独立mean的Fredholm问题、伴随开集延拓和终端Z稠密给真实定高光滑图；有限秩预消后原split far为H8真压缩，所选有限正体/height图局部Lipschitz。保全远帽及两metric，不套旧窄body门；与平腰真左体两迹相交仍待。
+
+- [R354. 原宏幅真平腰的任意预给有限独立观测可控](results/R354-generic-finite-observations-of-the-true-macroscopic-planar-waist.md)：精确缩放在零尺度给全角模Sturm响应；径向应力jet的完整矩唯一性给稠密像，解析参数行列式使任意近原腰的真非线性支上有限读出满秩。保全空间周期/腰mean，未冻结folded相位，未声称完整右逆或旧误差落在局部像。
