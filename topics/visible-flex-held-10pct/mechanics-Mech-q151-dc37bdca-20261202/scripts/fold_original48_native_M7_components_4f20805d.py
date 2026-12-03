@@ -48,8 +48,17 @@ def common_components(a,model,p,tmp):
             dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(storage/n,dest)
     previous=None
     start=0
+    lane=nested.signature(raw)
+    lane_pointer=base/('original48_M7_partial_'+lane+'.json')
+    selected=pointer
     if pointer.exists():
-        prev=json.loads(pointer.read_bytes())
+        published=json.loads(pointer.read_bytes())
+        require(published['identity']==identity,'Unrecognized published reference')
+        if published['done']<count and published['lane']!=lane:
+            # Its signed rows remain on disk. A changed grid may own a separate partial sum.
+            selected=lane_pointer
+    if selected.exists():
+        prev=json.loads(selected.read_bytes())
         previous=prev['state']
         start=prev['done']
         require(prev['identity']==identity and 0<=start<=count and start%2==0 and
@@ -65,15 +74,16 @@ def common_components(a,model,p,tmp):
         nonlocal previous
         if previous is not None and done==start:
             return
-        tag=identity+'-'+str(done)
+        tag=identity+'-'+lane+'-'+str(done)
         if tag==previous:
             return
         archive.retain_metric(a.out,tag,dict(membrane_per_h=(gm+gm.T)/2,bending_per_h3=(gb+gb.T)/2),
               dict(structural_identity=identity,done=done,raw_native_grid=raw,reference_h_mm=model.h))
-        val=dict(identity=identity,state=tag,done=done,total=count,index_sha256=radial.sha(base/tag/'index.json'))
-        temp=pointer.with_suffix('.tmp')
-        temp.write_text(json.dumps(val,sort_keys=True)+'\n')
-        os.replace(temp,pointer)
+        val=dict(identity=identity,state=tag,lane=lane,done=done,total=count,index_sha256=radial.sha(base/tag/'index.json'))
+        for dest in (lane_pointer,pointer):
+            temp=dest.with_suffix('.tmp')
+            temp.write_text(json.dumps(val,sort_keys=True)+'\n')
+            os.replace(temp,dest)
         if previous is not None and previous!=tag:
             shutil.rmtree(base/previous)
         previous=tag
