@@ -24,6 +24,8 @@
 
 [R1103](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md) 已证 v_p(a_p)=e_p+log_p|原 whole Ш[p∞]|（有限时），原点筛一处非零读数的精确阶给 whole 群确切阶。现有已知点与严格对偶群之间的有限指数已全部计入；仍须新的跨 p 非零输入。
 
+[R1104](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md) 已在每个精度、每个射线数给原 raw 系统的最大阶：strict 余秩 h 以下全零，其后按有限块尾和递增，且真实射线达到全部上界；usual 的可除余秩=h−1、有限块由 f_2,f_4,… 成对读取。剩余仍是无穷研究 p 上 h=1，或一个有限、实际的原一射线非零输入。
+
 ## 原超奇异低阶候选已排除
 
 已证明：原 E137 的完整混合函数 K 对所有充分大 p≡3 mod4 满足 [z^p]K≡[z^(2p−1)]K≡0 modp。先前单Fricke、全二步树角、P¹留数和绕行首p商中等价的低阶单位判据，均不能在充分大惰素数给出所需实例；旧文的条件比较公式保留，非零频率问题由此消去，主目标并未完成。证明来自每一极小global列的实际finite local row与完整Coleman Γ作用，见[全低系数消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。新的原整读数是 R_p=[z^(2p)]K2+2Bp[z^p]K；Bp估价−1，必须保Kp/p，bad维至少4迫R_p≡0，rank2下未自动消失。继续原全标记的更高读数及真实双Γ方向，不把辅助单位或抽象det当非零。

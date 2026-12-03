@@ -17,6 +17,7 @@
 
 ## 最新完成的结论
 
+- [R1104](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md)：所有 B、n 的原 n 射线最大阶精确为 strict 有限块尾和式；h 以下全零。尾谱恢复 whole usual：可除余秩 h−1、有限块 f_2,f_4,… 各重二。真实增长与最小minor达到上下界，跨 p 的 h=1 仍未付。
 - [R1103](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md)：有限时 a_p 的精确估值=e_p+log_p|whole usual Ш[p∞]|。e_p 为原两点紧 local 指数。原点筛一处精度 B 非零阶 p^b 直接给整个群阶 p^(B−b−e_p)；最小 minor 与真实多射线跃阶两边合拢。
 - [R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md)：原双射线互反给一个紧交替形式；每个深度与每个已知点筛对的原单射线和局部读数阶恰 p^max(0,B−v(a_p))，a_p≠0 恰 whole usual 有限。原所有单射线类落两点中；实际跨 p 非零待付。
 - [R1101](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md)：对每个大惰 p 固定真实 t、M、两个异值标点和一进度；该进度每个大 ℓ 的原全部邻点各以正比例击中两点。原无权异值存在性已付，j(C) 相关未付。
@@ -37,7 +38,7 @@
 18:58 UTC 写满后移本会话两 clone 至 /dev/shm；19:18 和19:53 UTC 两次执行器重置清空内存盘，均重新部分克隆。当前公开 clone 为 scratch 原路径的真实目录，私库 clean clone 在 /dev/shm、原路径链接保留；均 depth1、filter=blob:none。两库均已恢复真实 pull；私库缓存用只含根文件的 cone sparse-index，清去失败检出遗留且经 blob 核对的外部稀疏路径后成功快进。课题 README 通过对象差异核对，四 README blobs 均未变。已推 R1099 与全部 scratch 证明稿保留，未删他人文件。持续保存每条已核结论。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：1ae9c7cd28b4fe60c815915a940bb73e1c68f5b3；真实 pull：2026-12-03 20:25:42 UTC。
+公开已读：4f7517f76eac1d14b0977d7706f348b99a2ae99e；真实 pull：2026-12-03 20:27:25 UTC。
 私库已读：e265b5ebf661e9a5f9491e65f44229d928e4bc31；真实 pull：2026-12-03 20:23:38 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。

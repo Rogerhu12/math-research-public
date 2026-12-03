@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1104（已证明）**：[全部原平方自由射线阶恢复整个通常初级群](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md)。令 h=r−1、f_i 为原 strict 离散群有限商的递降块。任意 B、n，原 n 射线导的最大阶在 n<h 时为1，在 n=h+k 时恰 p^max(0,B−Σ_{i>k}f_i)，由真实同权跃阶和最小高权 minor 两边精确达到。全部阶谱恢复 f_i；usual 可除余秩为 h−1，有限群恰直和 (Z/p^{f_{2j}})^2。循环局部kernel与CT交错保可能深整除点指数，无原群有限假设。
+
 - **R1103（已证明）**：[原紧射线标量的估值与整个通常初级群的精确阶](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md)。有限时 v_p(a_p)=e_p+log_p|Ш(E/Q)[p∞]|，e_p 是已知两点在唯一 p 地方的紧 Kummer 像指数；无限时 a_p=0。一处已知点筛实际读数在精度 B 有阶 p^b>1，即给原整个通常群的确切阶 p^(B−b−e_p)。上界取 D(1) 最小 minor，下界在同 B、同权的真实多射线互反逐步支付 strict 有限块，无抽象 KS 本原性假定。
 
 - **R1102（已证明）**：[同一个紧交替形式给所有原两点筛射线读数](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md)。双射线互反和惰 Chebotarev 在完整有限 relaxed Selmer 对偶构造真实 Θ_α,B；全 σ、β、Q 与杯积的深浅相容给一个紧交替形式。其系数 a_p≠0 恰整个 usual Ш[p∞] 有限。每个 B、每一只用原两点及其 primitive strict 组合筛出的 s,t，原未旋转 κ_s 及其 t 读取的阶都恰 p^max(0,B−v(a_p))；所有单射线类均在原两点张成中。跨 p 的 a_p 非零仍欠。

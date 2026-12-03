@@ -11,3 +11,5 @@
 - 2026-12-03 20:23:26 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐读 R1103 及 R1089(3)、R1094 的 actual high-weight jump。取 D(1) 最小非零 minor 长度 c 而非任意C，上界 N>B+2s 规约保 B−c；下界原同精度对 strict F 的各块逐个真互反，终阶≤B给全长。核局部紧像 e_p 的循环kernel，I/Q两同构二次支与 W/Qp 次数2给 length_W F=e_p+log_p|Ш_Q|。只在原群有限时作群阶式，未推跨素数成功。
 
 - 2026-12-03 20:23:38 UTC｜私库真实 pull 成功至 e265b5ebf661e9a5f9491e65f44229d928e4bc31；根与课题 README 均未变，QUEUE 仍为本会话进行中。此前网络 pack 超时、浅边界缺对象与被杀的 checkout，改用新部分 clone 的 cone sparse-index、核同 blob 后清单个稀疏外缓存文件并快进恢复；仅清本会话失败且 clean 的旧 clone。
+
+- 2026-12-03 20:27:15 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核 R1104 的全B上界：先将新dual检测类规约至min(e,a′)，若a′≤e即与原非零矛盾，否则得真增阶≥e，毋须预设长层。每一截层的cyclic rows给sorted kernel tail；下界选原D(1)最小minor且tail<B，套同一R1094高权构造并规约。最后原usual可除部分到local线满，其strict有限商只差一循环；CT成对与逐层rank交错严格恢复f偶数序。没有把变n非零当一射线非零。

@@ -95,3 +95,5 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 [R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md) 将原射线读数统一为一个紧交替形式与一个 a_p；每个精度、每一已知两点筛 s,t 的阶均恰 p^max(0,B−v(a_p))，所有单射线类落在原两点中。已有点的 p 局部同时深整除仍可取 primitive 紧 strict 核。下一门是该真实标量的跨 p 非零；不能把紧相容本身当横向输入。
 
 [R1103](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md) 已证 v_p(a_p)=e_p+log_p|原 whole Ш[p∞]|（有限时），原点筛一处非零读数的精确阶给 whole 群确切阶。现有已知点与严格对偶群之间的有限指数已全部计入；仍须新的跨 p 非零输入。
+
+[R1104](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md) 已在每个精度、每个射线数给原 raw 系统的最大阶：strict 余秩 h 以下全零，其后按有限块尾和递增，且真实射线达到全部上界；usual 的可除余秩=h−1、有限块由 f_2,f_4,… 成对读取。剩余仍是无穷研究 p 上 h=1，或一个有限、实际的原一射线非零输入。
