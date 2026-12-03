@@ -75,4 +75,4 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 
 - [R26](results/R26-the-actual-split-diagonal-family-vanishes-at-the-dyadic-place.md)：对原 $(\psi\chi_a,\psi\chi_b,\psi^{-1}\chi_b)$ 的真实BSV split diagonal证明所有三变量CM分支及所有tame old向量的全局Galois类均零。Prasad的2处符号、全dyadic层的几何等变和规范余循环传播分别给完整证明；不依赖未刊Chow消失定理，也不把其他Castella三元组混同。
 
-- [R27](results/R27-two-common-fixed-weight-one-forms-and-the-original-kato-scalars.md)及[增广支撑与控制补篇](results/R27-supplement-support-and-control-at-the-original-augmentation.md)：一次选择共同固定g,h，两个f相差χ30003；在密度可任意接近1/2的ordinary研究集合得到两原Castella指定类。每类唯一为原两独立点的strict对数组合乘c_d,p，c非零与原通常主部有限双向等价。补篇只用增广DVR的支撑和紧专门化单射；没有以局部高度、共同Hecke空间或新增条件偷换非同时消失。
+- [R27](results/R27-two-common-fixed-weight-one-forms-and-the-original-kato-scalars.md)及[完整张量Frobenius补篇](results/R27-supplement-one-integral-frobenius-test-separates-the-two-full-triples.md)：一次选择共同固定g,h，两个f相差χ30003；在密度可任意接近1/2的ordinary研究集合得到两原Castella指定类。每类唯一为原两独立点的strict对数组合乘c_d,p，c非零与原通常主部有限双向等价。紧专门化注入与增广支撑直接引用a091既有校正；新补篇用Frob5的单个整算子，在一个固定非零整数的素支撑外分离两完整8维张量。未证明非同时消失。

@@ -49,7 +49,7 @@
 
 - R26：真 $(u,v,v^{-1})$ 三CM分支的BSV分裂模曲线大类全族为零。2处Prasad号−1，连unramified quadratic号亦−1；真实对角的level trace构成det赋值零子群不变泛函，零值经规范余循环及平衡权稠密传播。不同于旧a091 R25的四个权一中央分支。
 
-- R27：两原Castella类可共享预先固定的权一g,h；Rohrlich/Jia有限例外与Chebotarev给密度任意逼近1/2的研究支。指定类唯一等于已知MW严格对数组合乘c_d,p，c非零恰为原usual有限；尚未证非同时零。补篇逐步付原增广支撑/紧专门化注入，固定T5分开两f。
+- R27：两原Castella类可共享预先固定的权一g,h；Rohrlich/Jia有限例外与Chebotarev给密度任意逼近1/2的研究支。指定类唯一等于已知MW严格对数组合乘c_d,p，c非零恰为原usual有限；尚未证非同时零。增广支撑/紧专门化注入直接引a091旧校正；新补篇以Frob5整算子分开两个完整8维张量。
 
 当前工作：Shimizu–seesaw保两原toric测试的四角色构造；有真正原usual上界的固定Castella辅助三元组；(2,2,0)三重迹的全族dyadic零。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
 
@@ -65,5 +65,5 @@
 本目录 results.md 定位已登记各编号的完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`25037cc2235b76624e3e7c40006638a7b2d79723`；根与本题 README 差异均为空；检查时间 2026-12-04T07:51:58.718566+08:00。
+最近实际公库 pull/rebase：`655e6dfe6de8f8771a29af431f814a975d5de6e3`；根与本题 README 差异均为空；检查时间 2026-12-04T07:56:29.798836+08:00。
 <!-- LIVE_PULL_END -->
