@@ -61,8 +61,10 @@ def inputs(a):
             return val
         grad=head['terminal_gradient_arrays']
         check(grad['x_sha256']==raw(x) and grad['d_sha256']==raw(d),'Gradient and field identities differ')
+        check(grad['files']==plan['terminal_gradients'] and grad['W_sha256']==plan['parent_W_sha256'],'Terminal gradient plan differs')
         g={k:array(v) for k,v in grad['files'].items()}
         cmeta=head['frame_identity']['current_reference_arrays']
+        check(cmeta==plan['terminal_frame'],'Source upper control and frame plan differs')
         archive_frame={k:array(cmeta[k]) for k in ('A','W','H0')}
         check(raw(archive_frame['W'])==grad['W_sha256']==meta['model_contract']['actual_W_sha256'],
               'Gradient and archived allowed coordinates differ')
@@ -85,13 +87,24 @@ def run(a):
         save(a.out/'contact_grid_result.json',r)
         small={k:r[k] for k in ('schema','stage','source','new_equilibria','initial_residual','final','endpoint','same_field_hand_changes',
              'two_equilibria_hand_changes','shape_and_energy_changes','spectrum','frame','independent_source','physical_sampling',
-             'contact_grid_quantities','twice_penalty_on_final_fixed_field','terminal_gradient_arrays','between_equilibria_face_values','physical_items','spectral_bound') if k in r}
+             'contact_grid_quantities','twice_penalty_on_final_fixed_field','terminal_gradient_arrays','held_archive_readback','between_equilibria_face_values','physical_items','spectral_bound') if k in r}
         if 'spectrum' in small:
             sp=small['spectrum']
             small['spectrum']={k:sp[k] for k in ('classification','dimension','active_side_lowest','active_side_lowest_lower_bound','tolerance') if k in sp}
         small['detailed_sha256']=digest(a.out/'contact_grid_result.json')
         save(a.out/'contact_grid_summary.json',small)
-    flush();deadline=time.monotonic()+60*a.minutes
+    flush()
+    if a.held_read_plan:
+        tool=BASE/'scripts/contact_held_physical_readback_received_4f20805d.py'
+        try:
+            check(digest(tool)=='e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb','Different held archive reader')
+            rc=subprocess.run([sys.executable,str(tool),'--plan',str(a.held_read_plan),'--plan-sha256',a.held_read_plan_sha256,
+                   '--include-original-compact','--grid-dir',str(a.grid_dir),'--out',str(a.out/'held_archive_readback')],check=False)
+            r['held_archive_readback']=dict(exit_code=rc.returncode,plan_sha256=a.held_read_plan_sha256)
+        except (OSError,ValueError,RuntimeError) as issue:
+            r['held_archive_readback']=dict(status=type(issue).__name__,message=str(issue)[:240])
+        flush()
+    deadline=time.monotonic()+60*a.minutes
     def guard():
         if time.monotonic()>=deadline:
             raise TimeoutError('The last accepted contact-grid physical state is preserved')
@@ -272,12 +285,14 @@ def main():
     for k in ('cache','grid-dir','out','parent-plan'):
         p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--parent-plan-sha256',required=True);p.add_argument('--minutes',type=float,default=270.)
+    p.add_argument('--held-read-plan',type=Path);p.add_argument('--held-read-plan-sha256')
     p.add_argument('--fine-radial',type=int,choices=(96,),default=96)
     p.add_argument('--fine-angular',type=int,choices=(3072,),default=3072)
     p.add_argument('--tile-rings',type=int,default=4);p.add_argument('--kernel-cache-mib',type=float,default=6500.)
     p.add_argument('--resume-artifact-id',type=int);p.add_argument('--resume-sha256');p.add_argument('--resume-zip-sha256')
     a=p.parse_args()
-    if min(a.tile_rings,a.minutes)<=0 or a.kernel_cache_mib<0 or not (bool(a.resume_artifact_id)==bool(a.resume_sha256)==bool(a.resume_zip_sha256)):
+    if (min(a.tile_rings,a.minutes)<=0 or a.kernel_cache_mib<0 or bool(a.held_read_plan)!=bool(a.held_read_plan_sha256)
+            or not (bool(a.resume_artifact_id)==bool(a.resume_sha256)==bool(a.resume_zip_sha256))):
         p.error('Invalid refinement time, cache or partial physical-state identity')
     try:
         return run(a)
