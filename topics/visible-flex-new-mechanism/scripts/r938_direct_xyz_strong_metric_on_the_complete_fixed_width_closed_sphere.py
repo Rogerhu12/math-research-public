@@ -20,49 +20,84 @@ from scipy.sparse.linalg import LinearOperator, lsmr
 import r938_one_closed_hermite_position_from_the_actual_short_polar_bridge as closed
 
 
-def install_waist(numer,denom):
-    from fractions import Fraction
-    val=Fraction(int(numer),int(denom))
-    if val not in (Fraction(3,10),Fraction(4,25)):
-        raise ValueError("Unspecified physical waist curvature")
+def certificate_for_new_waist():
+    """Rational physical waist and full constant-sector curvature checks on the same compact p."""
+    from fractions import Fraction as F
+    R=F(299,1000);low=F(11,40);eps=F(1,25)
+    x=F(3299,10000);pi_lower=F(333,106);pi_upper=F(355,113)
+    angle=lambda pi:low*(1-R)*pi/(2*(1-low*R))
+    if not x<angle(pi_lower)<angle(pi_upper)<F(3301,10000):raise ArithmeticError("Turning-angle enclosure")
+    gap=(1/low-R)*(x-x*x/2-x**3/6)-(1/R-low)*eps**2/3
+    if gap<=3*R:raise ArithmeticError("The true waist fails the conditional 0.3D chord margin")
+    L=F(38,100);A=F(1,10);k=F(15,100)
+    def S(z):return z**4*(35-84*z+70*z*z-20*z**3)
+    def Sd(z):return 140*z**3*(1-z)**3
+    def a(z):return F(28,100)*(A+L*z)**3
+    bins=list(map(F,("0",".4",".47",".50",".53",".56",".60",".70","1")))
+    rows=[]
+    for left,right in zip(bins,bins[1:]):
+        peak=min(right,max(left,F(1,2)))
+        v=a(right)+(k-a(right))*S(right)
+        q=F(84,100)*(A+L*right)**2*(1-S(left))+(k-a(left))*Sd(peak)/L
+        margin=low**2-v*v-R*R*q*q
+        if margin<=0:raise ArithmeticError("Constant-sector curvature exceeds the available focal budget")
+        rows.append(dict(interval=[str(left),str(right)],velocity_upper=str(v),acceleration_upper=str(q),
+                         squared_budget_slack=str(margin)))
+    return dict(physical_R=str(R),physical_k_low=str(low),physical_k_high=str(1/R),
+                quarter_turn_chord_lower=str(gap),conditional_maximum_D=str(10*R),
+                constant_sector_checks=rows,whole_nonaxisymmetric_surface_thickness_proved=False)
+
+
+def install_waist(radius,low):
+    from fractions import Fraction as F
+    radius=F(radius);low=F(low)
+    if (radius,low) not in ((F(8,25),F(3,10)),(F(299,1000),F(11,40))):
+        raise ValueError("Unsupported physical waist radius or curvature")
     lower=closed.parent.lower
-    lower.K_LOW=float(val)
-    rad=1/lower.K_HIGH
-    angle=float(val)*(1-rad)*np.pi/(2*(1-float(val)*rad))
-    lower.SWITCH=rad*(np.pi/2-angle)
+    lower.K_LOW=float(low);lower.K_HIGH=float(1/radius)
+    angle=float(low)*(1-float(radius))*np.pi/(2*(1-float(low*radius)))
+    lower.SWITCH=float(radius)*(np.pi/2-angle)
 
 
 def directed_read(definition,position,spec):
-    from fractions import Fraction
+    from fractions import Fraction as F
     from functools import lru_cache
     import r938_directed_local_gram_of_the_one_closed_hermite_position as verified
-    p=Fraction(int(definition["true_waist_curvature_numerator"]),int(definition["true_waist_curvature_denominator"]))
-    if p==Fraction(3,10):
+    low=F(int(definition["true_waist_curvature_numerator"]),int(definition["true_waist_curvature_denominator"]))
+    rr=F(int(definition["true_waist_radius_numerator"]),int(definition["true_waist_radius_denominator"]))
+    if (rr,low)==(F(8,25),F(3,10)):
         return verified.assess(definition,position,spec)
-    if p!=Fraction(4,25):
+    if (rr,low)!=(F(299,1000),F(11,40)):
         raise ValueError("The directed waist formula lacks these physical data")
-    # Only the exact true waist convolution changes during this synchronous
-    # read. The parent's compiled verifier stays fixed for the prior input.
     original=verified.Waist
     class ReleasedWaist(original):
         @lru_cache(maxsize=32768)
         def theta(self,q):
             b=verified.b;pi=verified.arb.pi()
-            j=(2*q+Fraction(1,2))//1
+            j=(2*q+F(1,2))//1
             x=pi*b(2*q-j)
-            switch=b(Fraction(8,25))*(pi/2-34*pi/593)
-            eps=b(Fraction(1,25));lo=b(p);jump=b(Fraction(25,8)-p)
+            angle=b(low*(1-rr)/(2*(1-low*rr)))*pi
+            switch=b(rr)*(pi/2-angle)
+            eps=b(F(1,25));jump=b(1/rr-low)
             if x<=-switch-eps:raw=-switch
             elif x>=switch+eps:raw=switch
             elif x>=-switch+eps and x<=switch-eps:raw=x
             else:
                 Ma,Pa=self.cum((x-switch)/eps);Mb,Pb=self.cum((x+switch)/eps);M=self.K[-1][0]
                 raw=(switch*Ma+x*(Mb-Ma)-eps*(Pb-Pa)-switch*(M-Mb))/M
-            return j*pi+lo*x+jump*raw
+            return j*pi+b(low)*x+jump*raw
+
+        def traces(self,lo,hi):
+            # The updated curvature jump <3.08 still gives |k'|<616,
+            # |k''|<30800, |k'''|<14631000 and |(exp(i theta))''''|<2e7.
+            b=verified.b;rad=verified.arb.pi()*b(hi-lo);q=(lo+hi)/2
+            gamma=verified.sub(self.arc(q),self.center);tangent=self.tangent(q)
+            return ([v+verified.sym(rad) for v in gamma]+[b(F(1,100))],
+                    [v+verified.sym(b(1/rr)*rad) for v in tangent]+[verified.arb(0)])
     try:
         verified.Waist=ReleasedWaist
         answer=verified.assess(definition,position,spec)
-        answer["positive_physical_waist_curvatures"]=["4/25","25/8"]
+        answer["true_curvatures"]=[str(low),str(1/rr)]
         return answer
     finally:
         verified.Waist=original
@@ -387,7 +422,7 @@ def main():
         out["science_ns"]=time.perf_counter_ns()-beg
         tmp=root/"summary.tmp";tmp.write_text(json.dumps(out,allow_nan=False)+"\n");tmp.replace(root/"summary.json")
     save()
-    old_waist=(closed.parent.lower.K_LOW,closed.parent.lower.SWITCH)
+    old_waist=(closed.parent.lower.K_LOW,closed.parent.lower.K_HIGH,closed.parent.lower.SWITCH)
     try:
         ref=cfg["parent"];summary=opt.parent/"summary.json"
         if closed.digest(summary)!=ref["summary_sha256"]:raise ValueError("Different closed-sphere parent")
@@ -406,13 +441,21 @@ def main():
                        int(definition.get("true_waist_curvature_denominator",10)))
         if str(prior)!=str(ref["physical_waist_low"]):
             raise ValueError("Prior true waist does not match its archived identity")
-        install_waist(requested.numerator,requested.denominator)
+        radius=Fraction(cfg["physical_waist_radius"])
+        oldradius=Fraction(int(definition.get("true_waist_radius_numerator",8)),
+                           int(definition.get("true_waist_radius_denominator",25)))
+        if str(oldradius)!=str(ref["physical_waist_radius"]):raise ValueError("Different prior physical waist radius")
+        install_waist(radius,requested)
+        definition["true_waist_radius_numerator"]=np.array(radius.numerator)
+        definition["true_waist_radius_denominator"]=np.array(radius.denominator)
+        if (radius,requested)==(Fraction(299,1000),Fraction(11,40)):
+            out["new_waist_exact_budget"]=certificate_for_new_waist()
         definition["true_waist_curvature_numerator"]=np.array(requested.numerator)
         definition["true_waist_curvature_denominator"]=np.array(requested.denominator)
         out.update(prior_physical_waist_low=str(prior),selected_physical_waist_low=str(requested),
-            replaced_physical_boundary=(prior!=requested),old_lower_Cauchy_trace_assumed_exact=False,
-            protected_waist_material_pair_strict_lower=(.961 if requested==Fraction(4,25) else None),
-            conditional_reach_implies_macro=(requested==Fraction(4,25)))
+            replaced_physical_boundary=(prior!=requested or oldradius!=radius),old_lower_Cauchy_trace_assumed_exact=False,
+            selected_physical_waist_radius=str(radius),prior_physical_waist_radius=str(oldradius),
+            conditional_reach_implies_macro=(radius==Fraction(299,1000) and requested==Fraction(11,40)))
         original=definition["real_Fourier_coefficients"]
         out["source_definition_sha256"]=ref["definition_sha256"]
         out["incoming_parent_directed_Gram"]=row.get("local_directed_Gram",[])
@@ -476,7 +519,7 @@ def main():
         out.update(status="partial",error=repr(exc),traceback=traceback.format_exc());save()
         print("DIRECT_CLOSED_XYZ_FAILURE",out["traceback"],flush=True);raise
     finally:
-        closed.parent.lower.K_LOW,closed.parent.lower.SWITCH=old_waist
+        closed.parent.lower.K_LOW,closed.parent.lower.K_HIGH,closed.parent.lower.SWITCH=old_waist
 
 
 if __name__=="__main__":
