@@ -17,3 +17,5 @@
 - [R7](results/R7-exact-inert-rank-of-the-original-diagonal-hankel-matrix.md)：同一原对角序列在每个充分大惰p处模p的最后非零项恰为t=(p²−4p−1)/4，故该阶加一的首Hankel子式是p单位；得到无穷显式非零子式，排除对所有n,p一致的惯性n²/p整除界，并核实际三项比例36/25不合单位角测度。未给通常共坏的附加增益。
 
 - [R8](results/R8-two-variable-inert-divisibility-on-the-unchanged-pivot.md) 及 [二阶预算补篇](results/R8-supplement-the-second-order-budget-after-the-inert-deduction.md)：在原两变量 sigma 核证明同时含两阶乘的惰素估价，同一实际 pivot 的固定惰p斜率至少4/(p²−1)；将这些真实无条件因子扣除后精确计算总二阶常数及清极复上界。未把未扣基线当作坏素额外增益；尚无剩余预算的次二次界。
+
+- [R9](results/R9-a-fixed-pure-angular-genus-three-correspondence.md) 及 [étale 非零补篇](results/R9-supplement-two-nonzero-etale-realizations-of-the-fixed-cross-correspondence.md)：一条固定属三曲线同时经过原P、Q，第三椭圆商的指定有理除子经纯角向对应Γ映到原cross cycle的两倍；q=47/79的真实Frobenius影证明同一Γ在p=7/11的整与有理AJ均非零，故Γ几何非挠。附精确脚本；没有将此混合类非零换作原通常Sha结论。

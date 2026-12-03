@@ -17,3 +17,11 @@
 ## 与已登记的原对象对接
 
 截至开工快照，#17 讨论已至评论 131。该会 R16 已建立原 Cauchy 平均非零到通常主部有限的充分性；#14 R67 已在导子 800 的同一曲线上给两曲各自的第二 primitive 与已非零的参考值比较。两个分子的径向积分依赖实际移动核与端点，其共同承载曲线与四阶接触本身均未给无穷 $p$ 上至少一个非零。#16 R42 在大惰素处给通常主部有限与该曲原 signed 挠长度为零的等价。上述新稿均未给这些原对象的水平非消失。本次核对限于所读版本和目录。
+
+
+## 03:14 增量原文核对
+
+- [Sgobba, *Unconditional results for Artin-type problems over number fields*](https://doi.org/10.1017/S0305004126102370)，2026-12-01已刊；[arXiv:2508.08996](https://arxiv.org/abs/2508.08996) Theorem 8的Möbius变换尾和要求 $\sum_{n>z}|g(n)|/\varphi(n)\ll z^{-\kappa}$。本题满生成指标及正指数矩不满足这个输入，不能借该平均结果付全tame缺口。
+- [Pineda Montoya, *Residual indices of finitely generated subgroups: power savings and moment obstructions*](https://hexagonmath.org/abs/2611.01069)，原PDF所用一般Kummer复合域的Dedekind GRH不是给定Lean所证明的Dirichlet GRH。该未公认外部论证未用入本会定理。
+- 指定Lean提交a6ac91a412dcbaab31801355ec5707024a71bf65的Main.lean五条主定理由专职全局代理逐项核名与Statements；后三条的对象是DirichletCharacter，不包含任意Artin/Hecke或Dedekind扩张。不能扩用其范围。
+- [Ellenberg–Logan–Srinivasan, *Certifying nontriviality of Ceresa classes of curves*](https://arxiv.org/abs/2412.02015)，根核原PDF§2 Propositions2.10–2.11、Remark7及§3 Proposition3.3。其shadow收缩、Kummer及specialization是标准函子性；R9在自己的三重h1投影上直接解释其实现，不使用§3.2的GSp大单值群非零定理。

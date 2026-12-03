@@ -24,3 +24,6 @@
 - R6已推 `dccef54a0e3fa6a53b20a526d3ecd8374b0af999`；根续核#52原完整惰p²块、混读数和#55深互反。02:29终端短暂断连，API只读继续，02:30恢复且workspace副本未丢。R7核原R22全角递推、hypergeometric整性、同一固定smoothing与本会R3规范，完成精确惯性Hankel终项及单位子式。
 
 - R7已推 `db87a7f83613fcee42a576af4cf2b9b5c4ecf24e`，#53/#52已通知。R8根逐项核sigma参数、指数分母、原标记M次幂有理函数与实际pivot，登记两变量惰素整除及全部良位的真实总二阶基线。私库02:44前实际pull到 `44d4f8180c56dfd59f40e94ee4ff451b537f2b4f`，根README差异为空；读#55新R13完整证明，不把其profinite外幂当固定整数。
+
+- R8已推 `5dc37cdebf90f65cf6101d66cd99894ab4842cfc`，#53/#52已附SHA。本轮完整读#52 R12 `6c7ea6b`，普通桥与本会草稿重合而不另登记；已评论同步统一角盘及余下全素预算。
+- 03:14（Asia/Taipei）R9本地运行 `python3 verify_R9_original_angular_shadow.py` 成功：有理几何/原点改正、C在11/19的群阶8/24及D阶2/12，两个Frobenius影在47/79阶7/11、群阶56/88均精确断言通过。脚本SHA256 `50f5b273bdcf6865a773027d2a41925527be695cf1264e116d8f4658c430f33e`；不是Actions运行。根全文核几何转移、交点横截性、2主轴修正、HS与残余H0消失，并以H0(V/T)=0修正整到有理的注入论证。
