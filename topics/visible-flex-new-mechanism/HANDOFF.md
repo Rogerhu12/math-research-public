@@ -25,7 +25,7 @@ R=.31/宽.15，固定腰半弦差>.9323；原6fd6保护至cut68/A=.3013154110224
 [全六jet双向仿射位置](results/R938-signed-affine-Cartesian-variations-inside-a-single-global-ball.md)的[c199八实步](notes/R938-the-accepted-signed-affine-wide-sphere-and-its-joint-metric.md)47117178709/job144291183973得11574327/4555B，单H f10285e0，art15726434166/38698514/2ab451f6；外794794536837ns含794027953674。同物理纬跨网联合H，common .04496058、phase .09399519，但κ3.55302317；全D<3.050048921、材料比>.3056672。
 [有限位置凸约束](results/R938-convex-constraints-that-control-the-actual-curvature-and-phase-metric-of-an-affine-position-change.md)及[法向帽更尖界](results/R938-a-sharper-convex-curvature-bound-from-the-actual-range-of-the-normal.md)控制同一实际六jet：真Gram=L+DᵀD，冻结连接Hessian；法帽3×3LMI与全方向凸支撑上界，连续成立才给全管。不是独立改frame。
 [四次三项真同步下降](notes/R938-four-simultaneous-metric-phase-and-curvature-decreases-on-the-wide-sphere.md)47123476220/job144313414539，源18df2b11/cfg1c12e4ce/wff6a0f267，11574327→8b40bc86/4940B；joint common .04466420424、phase .09338934986、rκ−1 .08665044915，fine κ3.55114526，峰(.3783524,4.6633016)，flow+.08649208。连续D<3.050144742、比>.3056576，未过全管/度量。3图0c91e0bc/21424656/8970913d、H b4bc983c，summary114964/4d8e1bbf，art15732238332/39160119/7d8464fa；外941789183174ns含940991299033。
-40已存LP、48锥读、12真XYZ均已付；4接受各.032。每轮仅两.012/一.032做真检验，12/12三项改善；.095/.24/.5/1从未真测，不得说被拒。cap直接恢复末两个dc及原parent补这八个新幅度、近峰二分，再对赢家读新法帽/重定共同H；0旧LP/PDE。待源6d5cbe34/cfgce3a536a/wf1b9e5d08根审后发布。
+40已存LP、48锥读、12真XYZ均已付；4接受各.032。每轮仅两.012/一.032做真检验，12/12三项改善；.095/.24/.5/1从未真测，不得说被拒。cap直接恢复末两个dc及原parent补这八个新幅度、近峰二分，再对赢家读新法帽/重定共同H；0旧LP/PDE。源c45762f5/cfg9c8b411d/wf1b9e5d08已根/exact全审并发布；四轮40方向逐文件锁SHA，重现原state字节及每方向原parent，真收益对8b40计算。
 
 
 ## J12：真原材料口、全桥及完整帽
