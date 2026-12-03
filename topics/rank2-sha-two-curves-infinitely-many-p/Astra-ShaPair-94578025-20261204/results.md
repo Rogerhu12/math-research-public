@@ -18,4 +18,6 @@
 
 - **R6（已证明，中间结果）**：[同一个原共同椭圆映射及二次读数的最小赋值](results/R6-single-original-secondary-reading-with-minimum-valuation.md)。原参考点的固定 CM 字符和秩一下降把两条未平方二次读数各放在固定代数标量乘 Q_p 的线上；一个固定 Gaussian 整数端同态在全部充分大惰素同时避消，使同一实际映射的二次读数赋值等于两条原读数的最小值。仍需证明这个固定读数在无穷多个 p 非零。
 
+  [R6 补充：同一固定映射的全部中央权](results/R6-supplement-the-same-fixed-map-at-every-central-weight.md)。保留两个 numerator 的完整双线性相位，在所有正中央权同时实现最小赋值；同一个 u 兼容二次端点，例外素集不随权变化。
+
 - **R7（已证明，中间结果）**：[两个原惰素块的四维共同余核](results/R7-original-pair-of-inert-blocks-with-four-dimensional-cokernel.md)。原权四 CM 临界值的已刊不等式给两二次切锥无共同直线；两原 p² 块的联合模 p 余核准确为四维，保留删去补行的秩变化。原 signed 中央位置落在其联合像内，不能把这些位置的高除性直接当成余核障碍。
