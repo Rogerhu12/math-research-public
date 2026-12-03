@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 01:12:01 UTC / 8a3823e9e8a1acf04c3bc2e26a63e6dbfb857655**。
 私库最近实际终端 pull 为 **2026-12-03 01:11:59 UTC / 5251ea0d32913453ba481fdf213580c558d79062**；QUEUE本会话2026-12-02进行中。
-root官读native47006599257/job143913280722真pull/01:12:03真push7ccaf53ecc234a9a8ed07edd9aaf9600623d6cd4；科学0，下次≤2026-12-03 02:12:01 UTC。此前x64私pull124后核私根，新ARM已恢复；完整两回执/art/hash与缓存恢复见下列全态archive及active log。
+root官读native47006599257/job143913280722真pull/01:12:03真push7ccaf53ecc234a9a8ed07edd9aaf9600623d6cd4；科学0，下次≤2026-12-03 02:12:01 UTC。此前x64私pull124后核私根，新ARM已恢复；01:39:18 UTC已重试该失败同步job，run47005028442新job143936574758排队，科学0，不新建科学分支。完整回执在archive/log。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force；根8只小UTF8 API发表。无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-the-closed-thick-short-shoulder.md)及其中所有archive链保留全部旧哈希/成本/失败；open全历史有效。active log-2026-12-03.md，旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含于外时不相加。
 
@@ -40,7 +40,7 @@ dbefd真极值前沿：r/s达R_k iff整[u−J_k,u+J_k]初态恒k；b=.17短.30�
 ## 全传递材料与R935
 
 signed e957的h47/400严失厚、h1/200初管严过但旧终oval禁例保留。首有限SL2叶7d842两paired降I3约1e−8/I5约1e−6，直接I5相减同阶误差，不链微步。全肩连续预算51e5已证；5de627首47004333229/a5fe9ad3实返43/75/123格B2共同相对下降仅约2.2e−7，末dual求积2.278e−7，三控制0099bad8等留，浮矩/求积不充连续严格证。
-新b91244[释放真实极参数](results/R938-releasing-the-spherical-scale-angle-and-first-mode-amplitude-in-the-cubic-and-fifth-residuals.md)给全q变化的d/x核、15态端角+Jd链项、三waist Schur与首模自由幅，真R_j=−I_j/a_e导数防幅缩。87fd/f539/a054首新全六段15节点：同时降I3/I5/R32/R52与原终腰weak窗，真D/κ/TV/Xi和极参数随材重算；有限试步+冻系数复读，最多3更新，0旧搜索，待首发官返。
+新b91244[释放真实极参数](results/R938-releasing-the-spherical-scale-angle-and-first-mode-amplitude-in-the-cubic-and-fifth-residuals.md)给全q变化的d/x核、15态端角+Jd链项、三waist Schur与首模自由幅，真R_j=−I_j/a_e导数防幅缩。87fd/f539/a054首新全六段15节点：同时降I3/I5/R32/R52与原终腰weak窗，真D/κ/TV/Xi和极参数随材重算；首run47013205038/job143936050082已有共同线性fraction .802318、plan dac95ec6，但新probe读内存整数键时KeyError('3')；summary3e6e08e，0接受新材。修两类索引，从已存plan续，不重原LP/adjoint；原弱窗真正超量.5521保留。
 bounded首新单方向46996977084/c1515f的大步I3仍正346962且κD/10样1.27370失败，无cross/R32/I5，不重旧根/此方向。3b8d/46d5全频与全非线性/有限宏支仍开；旧inverse49slice/18path/ff0c不重，完整态在archive/open。
 
 R935旧f071170c/J4/J8节点λmin−.05711/−.01177无g；新5fde/46997806643/506ff682有两独立全域(.5,2)G，d3态00bc93d1/LC24630e5f，节点全时Gauss8.47997/Codazzi23.99976/full25.19006仍失败。18472/f542/8eb4已76b5d15首发：冻真G和LC校准det、6幂零96幅度/51弱矩/四真弦，P24/D6清分子全时30阶，最后全系数冻独读XYZ Gram/缝/极。四弦尺度不是初D，无全闭XYZ。既有c6e8/d15/13353/b780有限预算/角损失/时间多项式只能恒定仍有效。
