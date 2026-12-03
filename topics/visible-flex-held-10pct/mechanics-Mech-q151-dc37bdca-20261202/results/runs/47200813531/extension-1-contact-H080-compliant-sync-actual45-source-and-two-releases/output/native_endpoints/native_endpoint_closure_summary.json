@@ -1,0 +1,255 @@
+{
+  "schema": "q151-16-native-path-endpoint-shapes-v1",
+  "producer_sha256": "2553af052208a4bf78aad97ea94fce4c710d19defcdeaa0304992eb3da5832ad",
+  "plan_sha256": "bb6697fd2ab6aa76ef5379bf3dcb1453768f533516380e9c4df962918d79db52",
+  "material_source_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "new_equilibria": 0,
+  "scope": "Native 16 by 128 F15 material sample, measured held hand controls modulo one turn. A difference in bytes is recorded separately from shape and relative pose. The observation contains no independent high-order endpoint convergence or second-cycle continuation.",
+  "cases": {
+    "h020-compliant-free": {
+      "file": "h020-compliant-free.json",
+      "sha256": "bf791ffa6ddae08193c31b623ae5cd6a82e0e387e1e6cf09e04585e8f08291b1",
+      "signed_zip": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": false,
+      "raw_to_terminal_max_material_displacement_mm": 4.185036012576485,
+      "terminal_aligned_rms_mm": 1.638679678110571,
+      "terminal_active_difference": 22,
+      "terminal_travel_difference_mm": [
+        0.12444570182110803,
+        0.12444362955929504
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h020-compliant-sync": {
+      "file": "h020-compliant-sync.json",
+      "sha256": "cfeec6eb1f3e00ae398d3318dc27d3550facd8fa09564aa7cb0075eee0f28054",
+      "signed_zip": "92b9efcc2e4acb88cd59d534a33a9c53788cb0333d03ddb1d8748f97c7d8ed8d",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": false,
+      "raw_to_terminal_max_material_displacement_mm": 4.185268930570286,
+      "terminal_aligned_rms_mm": 1.6387196020841026,
+      "terminal_active_difference": 22,
+      "terminal_travel_difference_mm": [
+        0.12445184316564412,
+        0.12445337090760408
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h020-fixed-free": {
+      "file": "h020-fixed-free.json",
+      "sha256": "f760e2dccaf27927d7773052a584d4d2dc81b0ed4fac86d36f715e5790228efe",
+      "signed_zip": "346fdcab0f4158164dd347a4833495dcdce968da00961e7845904b1d95b4f696",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": true,
+      "raw_to_terminal_max_material_displacement_mm": 4.3221752775460915,
+      "terminal_aligned_rms_mm": 1.6920136056622603,
+      "terminal_active_difference": 22,
+      "terminal_travel_difference_mm": [
+        0.0,
+        0.0
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h020-fixed-sync": {
+      "file": "h020-fixed-sync.json",
+      "sha256": "7f70d92f01182f5a3aa4a49e836e9f08e2b657c7061545a6209ee0f25677bb9a",
+      "signed_zip": "775631c84cc44beb0b3583851e3b28ea7db6ea2cb68d152afabef159ff977ab5",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": true,
+      "raw_to_terminal_max_material_displacement_mm": 4.322417055874931,
+      "terminal_aligned_rms_mm": 1.6920557019059648,
+      "terminal_active_difference": 22,
+      "terminal_travel_difference_mm": [
+        0.0,
+        0.0
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h040-compliant-free": {
+      "file": "h040-compliant-free.json",
+      "sha256": "76d0adf1f8b420e098cbaf4910c6798c560ffebb44acd0cc458d084079cd546e",
+      "signed_zip": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": false,
+      "raw_to_terminal_max_material_displacement_mm": 1.746369806684994e-07,
+      "terminal_aligned_rms_mm": 7.052995371450179e-08,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        5.025605246747333e-07,
+        5.025603669675527e-07
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h040-compliant-sync": {
+      "file": "h040-compliant-sync.json",
+      "sha256": "309fedc7fcecaae8a2f789b8bff74b805b95b93821edd0f8907db61e43f3fbdf",
+      "signed_zip": "8fa946932074ede63ffce2d88ae661b90f9c91ddfc983294df756ecca98d93f1",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": false,
+      "raw_to_terminal_max_material_displacement_mm": 1.7462807037428306e-07,
+      "terminal_aligned_rms_mm": 7.052896915475468e-08,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        5.025677862306732e-07,
+        5.025673250891316e-07
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h040-fixed-free": {
+      "file": "h040-fixed-free.json",
+      "sha256": "3c915a29e8127689db1bb0e4b4f530bc760d10d146dcd32528632cfbef34f569",
+      "signed_zip": "4c642bd59568b6caf59309a39ab7e7a425372c8afab471fcf4c1f7bc22d1c591",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": true,
+      "raw_to_terminal_max_material_displacement_mm": 2.788544259163918e-06,
+      "terminal_aligned_rms_mm": 1.1506337621870112e-06,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        0.0,
+        0.0
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h040-fixed-sync": {
+      "file": "h040-fixed-sync.json",
+      "sha256": "5ef103c195250221ea89170b5d7ec10ff7fb421081d795cb5e247cf19fbda04b",
+      "signed_zip": "6cd1e97ca8205f1bc652634491757389c9ff83d725efc241eee709f74e794c34",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": true,
+      "raw_to_terminal_max_material_displacement_mm": 2.78865987656802e-06,
+      "terminal_aligned_rms_mm": 1.1506867817430385e-06,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        0.0,
+        0.0
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h060-compliant-free": {
+      "file": "h060-compliant-free.json",
+      "sha256": "4873070e36e52c4522bf43b60173a4ad7cc9c0cba9511ba89a8f532e2cac1b73",
+      "signed_zip": "2556a520cacb953b8046b02fb404ee32de8c2775700ea2e990dffcd72ca3ed82",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": false,
+      "raw_to_terminal_max_material_displacement_mm": 3.0980414601585915e-06,
+      "terminal_aligned_rms_mm": 1.2662971777642974e-06,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        2.1516181609240737e-06,
+        2.15162157495008e-06
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h060-compliant-sync": {
+      "file": "h060-compliant-sync.json",
+      "sha256": "90a9e5f3a5d6a9d91d2ec93476daa8eb0c3da9d8f9804b920477b80fb3b5b53b",
+      "signed_zip": "8e2d8c4207ee09dce5acf5aa985cfbaeee9622460232e3a2d86048ddc31c6124",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": false,
+      "raw_to_terminal_max_material_displacement_mm": 3.0980031276350314e-06,
+      "terminal_aligned_rms_mm": 1.2662816952404306e-06,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        2.1515992853216037e-06,
+        2.1516024974396752e-06
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h060-fixed-free": {
+      "file": "h060-fixed-free.json",
+      "sha256": "8a8783cb045575c8ba4f0c2d62da625ae6986dd9801c1cefe27a3d12e5025775",
+      "signed_zip": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": true,
+      "raw_to_terminal_max_material_displacement_mm": 1.709796514999851e-07,
+      "terminal_aligned_rms_mm": 7.268210706239533e-08,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        0.0,
+        0.0
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h060-fixed-sync": {
+      "file": "h060-fixed-sync.json",
+      "sha256": "09b2ac6c19977e9bb86b061bfbef84f59f819a684c8a4cee264500bfa9decd35",
+      "signed_zip": "5dbf81292ba92424e11a4bf24ca1cdc850bd8d673da34c67d05a9e68dd8879fc",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": true,
+      "raw_to_terminal_max_material_displacement_mm": 1.709550201363354e-07,
+      "terminal_aligned_rms_mm": 7.268192935330493e-08,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        0.0,
+        0.0
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h080-compliant-free": {
+      "file": "h080-compliant-free.json",
+      "sha256": "3c9301ad173a45e8ca7ac088ffbcab112fb3a29d71b026b12383ca9ce6d85ea5",
+      "signed_zip": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": false,
+      "raw_to_terminal_max_material_displacement_mm": 1.9295987435787496e-07,
+      "terminal_aligned_rms_mm": 7.914845356478029e-08,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        3.148126706403742e-07,
+        3.148125191435036e-07
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h080-compliant-sync": {
+      "file": "h080-compliant-sync.json",
+      "sha256": "4321c37448690f8bccf8d21b09c29c497307979e83592446cc6798e8e3bbacb8",
+      "signed_zip": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": false,
+      "raw_to_terminal_max_material_displacement_mm": 1.929599813610249e-07,
+      "terminal_aligned_rms_mm": 7.914874570469699e-08,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        3.148220932211454e-07,
+        3.1482216690525977e-07
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h080-fixed-free": {
+      "file": "h080-fixed-free.json",
+      "sha256": "c9bf081731851a6043b8ab13d1fd9945cbd2b05ee17a60a43d79013ba42527a2",
+      "signed_zip": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": true,
+      "raw_to_terminal_max_material_displacement_mm": 1.6610626877946713e-07,
+      "terminal_aligned_rms_mm": 6.924192683112751e-08,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        0.0,
+        0.0
+      ],
+      "actual_terminal_release_hands": []
+    },
+    "h080-fixed-sync": {
+      "file": "h080-fixed-sync.json",
+      "sha256": "7524b14c90836527654e92f0cbb207128f224f05ceb2321a9af78e6974f64d15",
+      "signed_zip": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4",
+      "same_terminal_x_bytes": false,
+      "same_terminal_travel_bytes": true,
+      "raw_to_terminal_max_material_displacement_mm": 1.6612476436922177e-07,
+      "terminal_aligned_rms_mm": 6.925167751112838e-08,
+      "terminal_active_difference": 0,
+      "terminal_travel_difference_mm": [
+        0.0,
+        0.0
+      ],
+      "actual_terminal_release_hands": []
+    }
+  }
+}

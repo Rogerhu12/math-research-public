@@ -1,0 +1,480 @@
+{
+  "fixture": [
+    0.2,
+    "compliant",
+    "free"
+  ],
+  "source": {
+    "run": "47044728558",
+    "case": "resume-contact-h020-compliant-free-L2",
+    "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+    "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+    "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+    "artifact_id": 15699112427,
+    "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+    "zip_bytes": 1402318
+  },
+  "raw_members": {
+    "cycle.json": "f818d163556ad62630000a5d60b9d5c2e6557f51f6f69652a53976813d8c249d",
+    "states.npz": "6bbc7bc4349f7ee90a3572d5e90a98ce6faa6046859716d98cbf2436e5e193ed",
+    "readback.json.gz": "25f6ff2e131e53ea678fca08d0d9269efd8ff1d92503706d2789c0d24fa27b55"
+  },
+  "indices": {
+    "0": {
+      "x_sha256": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "travel_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "theta_deg": 0.0,
+      "travel_mm": [
+        0.0,
+        0.0
+      ],
+      "force_N": [
+        -0.0,
+        -0.0
+      ],
+      "active_counts": [
+        0,
+        0
+      ],
+      "active_sha256": null,
+      "projected_C_mm": 8.977281029530705,
+      "projected_S_mm": 0.0,
+      "amplitude_ratio": 1.0,
+      "native_projected_inf": 0.0,
+      "stationary": true,
+      "proper_pose": true,
+      "potential_J": 0.0,
+      "torque_Nm": 0.0
+    },
+    "72": {
+      "x_sha256": "8b24eda321da2ac947426615a55ef96635f630cf8fab482692dda7768aaa1bd2",
+      "travel_sha256": "deda8c9b7dfd020138564b69db5228e80f87de210920e2d3d1d8161fe0d9ca90",
+      "theta_deg": 360.0,
+      "travel_mm": [
+        0.12444654535239028,
+        0.12444636912306417
+      ],
+      "force_N": [
+        0.12444650949655087,
+        0.12445065343588546
+      ],
+      "active_counts": [
+        11,
+        11
+      ],
+      "active_sha256": "27bc8737b13c224cbc8ae63e8999058f3961fd4868222efefa2d0e5144942657",
+      "projected_C_mm": 8.476954272653012,
+      "projected_S_mm": 4.011737266754597,
+      "amplitude_ratio": 1.0446720817220063,
+      "native_projected_inf": 4.5898810673660266e-06,
+      "stationary": true,
+      "proper_pose": true,
+      "potential_J": 0.0005709297126053576,
+      "torque_Nm": 0.001284126624543227
+    },
+    "144": {
+      "x_sha256": "068c4ac2465bb3b99d1fdd89a285310531e8179fa772398f62acd7db8988cc2f",
+      "travel_sha256": "87e93850e59a191a6c71893e10af08ea1e24ec08cc90cab2b4cea96db1b8e73f",
+      "theta_deg": 0.0,
+      "travel_mm": [
+        0.12444570182110803,
+        0.12444362955929504
+      ],
+      "force_N": [
+        0.1244474894300788,
+        0.12444410906678277
+      ],
+      "active_counts": [
+        11,
+        11
+      ],
+      "active_sha256": "65145af9516f01539e433dd49ebed3dbd776f3a5d3ed0fbef3bd0286f8229f5b",
+      "projected_C_mm": 8.476954735678799,
+      "projected_S_mm": -4.011745305091755,
+      "amplitude_ratio": 1.0446725113693573,
+      "native_projected_inf": 3.2540631002496887e-06,
+      "stationary": true,
+      "proper_pose": true,
+      "potential_J": 0.0005709297125859586,
+      "torque_Nm": -0.001284099113044538
+    }
+  },
+  "pairs": {
+    "0-72": {
+      "indices": [
+        0,
+        72
+      ],
+      "same_x_raw": false,
+      "same_travel_raw": false,
+      "coefficient_l2_difference": 13.29018657858888,
+      "finger_travel_difference_mm": [
+        0.12444654535239028,
+        0.12444636912306417
+      ],
+      "finger_force_difference_N": [
+        0.12444650949655087,
+        0.12445065343588546
+      ],
+      "six_jet_max_euclidean_norm": [
+        4.1850341738070895,
+        7.268565260307505,
+        11.785123245418221,
+        30.868164213094413,
+        24.725071603723105,
+        37.95723986922068
+      ],
+      "six_jet_material_weighted_rms": [
+        1.6412233633991522,
+        2.730589569953793,
+        2.4413728281546967,
+        9.612221157490094,
+        4.607214292083096,
+        6.776991145226738
+      ],
+      "max_position_change_material_point": {
+        "q": 0.00831537587620746,
+        "u": 0.5890486225480862,
+        "side": -1,
+        "chart": "shoulder"
+      },
+      "same_control_body_shape": {
+        "centroid_difference_mm": [
+          1.0760370668608341e-05,
+          8.438260568097626e-07,
+          0.060676255656493955
+        ],
+        "rotation_vector_deg": [
+          6.511598620005354e-07,
+          -8.222809653490442e-06,
+          0.06307127191494649
+        ],
+        "proper_rotation_determinant": 1.0,
+        "cross_moment_singular_values_mm2": [
+          2515.1844914531052,
+          2080.6562956811053,
+          1775.0067435101423
+        ],
+        "aligned_rms_residual_mm": 1.6386764075266251
+      },
+      "patch_poses": {
+        "upper_control_patch": {
+          "centroid_difference_mm": [
+            -3.434752482434078e-16,
+            -8.061043152429725e-16,
+            1.4210854715202004e-13
+          ],
+          "rotation_vector_deg": [
+            6.80546557518672e-16,
+            -4.339500107384865e-16,
+            -2.4686480194539126e-15
+          ],
+          "proper_rotation_determinant": 0.9999999999999997,
+          "cross_moment_singular_values_mm2": [
+            82.15230235740573,
+            82.06174268353048,
+            0.05967731763635437
+          ],
+          "aligned_rms_residual_mm": 0.03029860794700772
+        },
+        "lower_patch": {
+          "centroid_difference_mm": [
+            2.14713311532614e-05,
+            1.699981634042144e-06,
+            0.12133027370686023
+          ],
+          "rotation_vector_deg": [
+            7.782169688786927e-07,
+            -9.176706863322205e-06,
+            -0.0007461772456798489
+          ],
+          "proper_rotation_determinant": 1.0000000000000004,
+          "cross_moment_singular_values_mm2": [
+            82.1523106475233,
+            82.06173465705461,
+            0.0596792905399806
+          ],
+          "aligned_rms_residual_mm": 0.030253877415252244
+        }
+      },
+      "contact": {
+        "exact_symmetric_difference": 22,
+        "intersection": 0,
+        "basis": "An archived empty active set has zero intersection with every set."
+      },
+      "energy_difference_J": 0.0005709297126053576,
+      "amplitude_ratio_difference": 0.04467208172200632
+    },
+    "0-144": {
+      "indices": [
+        0,
+        144
+      ],
+      "same_x_raw": false,
+      "same_travel_raw": false,
+      "coefficient_l2_difference": 13.290211183378938,
+      "finger_travel_difference_mm": [
+        0.12444570182110803,
+        0.12444362955929504
+      ],
+      "finger_force_difference_N": [
+        0.1244474894300788,
+        0.12444410906678277
+      ],
+      "six_jet_max_euclidean_norm": [
+        4.185036012576485,
+        7.268572589508177,
+        11.785146638889401,
+        30.868212259128207,
+        24.725119351080842,
+        37.957328630222676
+      ],
+      "six_jet_material_weighted_rms": [
+        1.6412266570461895,
+        2.730594963823879,
+        2.4413776750474407,
+        9.612239657952237,
+        4.607223371181553,
+        6.7770049623255915
+      ],
+      "max_position_change_material_point": {
+        "q": 0.00831537587620746,
+        "u": 2.552544031041707,
+        "side": -1,
+        "chart": "shoulder"
+      },
+      "same_control_body_shape": {
+        "centroid_difference_mm": [
+          -1.5802623851218713e-06,
+          1.2293994647737928e-06,
+          0.060676890755726
+        ],
+        "rotation_vector_deg": [
+          9.437445611362731e-07,
+          1.2206881101248568e-06,
+          -0.06307137661204582
+        ],
+        "proper_rotation_determinant": 1.0000000000000002,
+        "cross_moment_singular_values_mm2": [
+          2515.184462189471,
+          2080.656310439341,
+          1775.0067166832832
+        ],
+        "aligned_rms_residual_mm": 1.638679678110571
+      },
+      "patch_poses": {
+        "upper_control_patch": {
+          "centroid_difference_mm": [
+            -1.5265566588595902e-16,
+            3.110576032860912e-16,
+            9.947598300641403e-14
+          ],
+          "rotation_vector_deg": [
+            -7.172810769894271e-16,
+            4.319988240277597e-16,
+            2.135659400422329e-15
+          ],
+          "proper_rotation_determinant": 0.9999999999999994,
+          "cross_moment_singular_values_mm2": [
+            82.15230235301043,
+            82.06174268363661,
+            0.059677317133345106
+          ],
+          "aligned_rms_residual_mm": 0.03029864062029589
+        },
+        "lower_patch": {
+          "centroid_difference_mm": [
+            -3.1736194697623565e-06,
+            2.459843531467127e-06,
+            0.12133154069908869
+          ],
+          "rotation_vector_deg": [
+            1.0733805679734159e-06,
+            1.424171941008117e-06,
+            0.0007462052665476273
+          ],
+          "proper_rotation_determinant": 0.9999999999999998,
+          "cross_moment_singular_values_mm2": [
+            82.15231064498406,
+            82.06173465487157,
+            0.059679289946449186
+          ],
+          "aligned_rms_residual_mm": 0.03025391802617558
+        }
+      },
+      "contact": {
+        "exact_symmetric_difference": 22,
+        "intersection": 0,
+        "basis": "An archived empty active set has zero intersection with every set."
+      },
+      "energy_difference_J": 0.0005709297125859586,
+      "amplitude_ratio_difference": 0.04467251136935735
+    },
+    "72-144": {
+      "indices": [
+        72,
+        144
+      ],
+      "same_x_raw": false,
+      "same_travel_raw": false,
+      "coefficient_l2_difference": 25.688453372908832,
+      "finger_travel_difference_mm": [
+        -8.435312822407948e-07,
+        -2.7395637691302044e-06
+      ],
+      "finger_force_difference_N": [
+        9.799335279336852e-07,
+        -6.544369102690073e-06
+      ],
+      "six_jet_max_euclidean_norm": [
+        8.27396744147421,
+        14.350800586049324,
+        20.663372544043373,
+        58.44687417444641,
+        42.228991104120716,
+        57.49180153380477
+      ],
+      "six_jet_material_weighted_rms": [
+        3.2502859838750937,
+        5.398884201106719,
+        4.78809812134448,
+        18.897495412112004,
+        8.83682459230521,
+        12.556586845005658
+      ],
+      "max_position_change_material_point": {
+        "q": 0.00831537587620746,
+        "u": 2.6016314162540475,
+        "side": 1,
+        "chart": "shoulder"
+      },
+      "same_control_body_shape": {
+        "centroid_difference_mm": [
+          -1.2340633053730212e-05,
+          3.8557340796403017e-07,
+          6.350992320450222e-07
+        ],
+        "rotation_vector_deg": [
+          2.958009372726374e-07,
+          9.444114741601852e-06,
+          -0.11940155896877995
+        ],
+        "proper_rotation_determinant": 1.0000000000000013,
+        "cross_moment_singular_values_mm2": [
+          2512.0184860722825,
+          2070.385191387438,
+          1781.0109660201626
+        ],
+        "aligned_rms_residual_mm": 3.2477119562529406
+      },
+      "patch_poses": {
+        "upper_control_patch": {
+          "centroid_difference_mm": [
+            1.9081958235744878e-16,
+            1.1171619185290638e-15,
+            -4.263256414560601e-14
+          ],
+          "rotation_vector_deg": [
+            1.8792286012711443e-10,
+            -2.1807081488299834e-10,
+            4.000170660968356e-07
+          ],
+          "proper_rotation_determinant": 0.9999999999999998,
+          "cross_moment_singular_values_mm2": [
+            82.14852129120587,
+            82.06486096687502,
+            0.0586160101367505
+          ],
+          "aligned_rms_residual_mm": 0.059091095149766994
+        },
+        "lower_patch": {
+          "centroid_difference_mm": [
+            -2.4644950623023756e-05,
+            7.59861897424983e-07,
+            1.2669922284658242e-06
+          ],
+          "rotation_vector_deg": [
+            2.950524930909291e-07,
+            1.06008353263713e-05,
+            0.0014927785165648618
+          ],
+          "proper_rotation_determinant": 1.0000000000000007,
+          "cross_moment_singular_values_mm2": [
+            82.14855480284791,
+            82.06482799917501,
+            0.05862219868191446
+          ],
+          "aligned_rms_residual_mm": 0.059006957843109636
+        }
+      },
+      "contact": {
+        "exact_symmetric_difference": 44,
+        "intersection": 0,
+        "basis": "Original contact inequality on both actual endpoint fields and their actual finger travels."
+      },
+      "energy_difference_J": -1.939897895097964e-14,
+      "amplitude_ratio_difference": 4.2964735103012686e-07
+    }
+  },
+  "release_selection": [
+    {
+      "index": 0,
+      "from_index": 9,
+      "hand": "waist"
+    },
+    {
+      "index": 1,
+      "from_index": 9,
+      "hand": "polar"
+    },
+    {
+      "index": 2,
+      "from_index": 18,
+      "hand": "waist"
+    },
+    {
+      "index": 3,
+      "from_index": 18,
+      "hand": "polar"
+    },
+    {
+      "index": 4,
+      "from_index": 21,
+      "hand": "waist"
+    },
+    {
+      "index": 5,
+      "from_index": 21,
+      "hand": "polar"
+    },
+    {
+      "index": 6,
+      "from_index": 72,
+      "hand": "waist"
+    },
+    {
+      "index": 7,
+      "from_index": 72,
+      "hand": "polar"
+    },
+    {
+      "index": 8,
+      "from_index": 90,
+      "hand": "waist"
+    },
+    {
+      "index": 9,
+      "from_index": 90,
+      "hand": "polar"
+    }
+  ],
+  "jets": [
+    "position_mm",
+    "q",
+    "u",
+    "qq",
+    "qu",
+    "uu"
+  ],
+  "polar_material_parameter_units": "The last five entries are material-coordinate derivatives of displacement in millimetres."
+}

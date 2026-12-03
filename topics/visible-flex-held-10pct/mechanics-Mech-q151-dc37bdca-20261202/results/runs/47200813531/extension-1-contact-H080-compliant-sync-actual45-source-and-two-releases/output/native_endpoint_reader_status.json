@@ -1,0 +1,8 @@
+{
+  "plan_sha256": "bb6697fd2ab6aa76ef5379bf3dcb1453768f533516380e9c4df962918d79db52",
+  "reader_sha256": "2553af052208a4bf78aad97ea94fce4c710d19defcdeaa0304992eb3da5832ad",
+  "stage": "completed independent reader",
+  "primary_result_unchanged": true,
+  "exit_status": 0,
+  "partial_or_final_summary_sha256": "42641413396a4be1d14b4df806105e84d4be3945e08bc8496a8d6ace216ce4c3"
+}
