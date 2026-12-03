@@ -10,7 +10,7 @@ The two original maps therefore give a $\mathbf Q$-isogeny of $J$ with a product
 \[
 F[n]\simeq G[n]\quad\hbox{over }\mathbf Q.
 \]
-The maps from $C$ obtained by its Abel–Jacobi embedding followed by the two quotient maps $J\to F^\vee,G^\vee$ have degree $n$, since the composite of pushforward with pullback on each elliptic Jacobian is $[n]$. Degree one would give an isomorphism of curves of different genera. Equivalently this is the optimal polarized $(n,n)$ splitting of Bruin–Doerksen, *The arithmetic of genus two curves with (4,4)-split Jacobians*, §2, Lemma 2.6 and Corollary 2.9. [Article](https://doi.org/10.4153/CJM-2011-039-3).
+The maps from $C$ obtained by its Abel–Jacobi embedding followed by the two quotient maps $J\to F^\vee,G^\vee$ have degree $n$, since the composite of pushforward with pullback on each elliptic Jacobian is $[n]$. Degree one would give an isomorphism of curves of different genera. Equivalently this is the optimal polarized $(n,n)$ splitting of Bruin–Doerksen, *The arithmetic of genus two curves with (4,4)-split Jacobians*, §2, Lemma 2.6 and Proposition 2.8. [Article](https://doi.org/10.4153/CJM-2011-039-3).
 
 If an odd prime $p$ divides $n$, choose $\ell\in\{73,137\}$ different from $p$. The inertia element acting by $1$ on one $p$-torsion and by $-1$ on the other contradicts the displayed isomorphism. If $4\mid n$, the same contradiction holds on $4$-torsion at 73. Thus $n=2$.
 
