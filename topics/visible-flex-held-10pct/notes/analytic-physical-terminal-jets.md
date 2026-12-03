@@ -33,7 +33,7 @@ Cartesian 十二分量只做全谱插值取值，$P,Q,S$ 做全谱插值及一�
 | 源 | SHA256 |
 |---|---|
 | analytic_shoulder_terminal_jets.cjs | e99ffadfdcdce140cbb147798b313367cd543b8a7b3575d175b74998b0694736 |
-| read_analytic_shoulder_terminal_jets.cjs | eba63bc27bb0f02df897532ffb4e49d7652b3626d99017856b0d7d4cacfa5b7b |
+| read_analytic_shoulder_terminal_jets.cjs | 085dc2218405c9eee5027cc2033f173e9b62b0b994401617c85306d93a10746f |
 | verify_analytic_shoulder_terminal_jets.cjs | 53ec26aba78b915102b93b0824e6b2c1d6977574b4b87729d4410858d9f12f39 |
 
 code-mode V8 已实际核验97个解析单位球、129个非零 $P,Q,S$ 的解析扰动圆柱完整两阶 jet，137个含 Nyquist 项的全谱值/一次导数，以及原存储终端逐字一致和活动角图拒绝。
@@ -50,3 +50,5 @@ node read_analytic_shoulder_terminal_jets.cjs \
 ~~~
 
 两个输出分别存有限积分来源/全部 SHA 与原材料节点六 jet。旧字段和其他已付读回不覆盖；生成数组只在计算工件保存。
+
+位置投影报告明确分列：normal为法向有号分量，angular_tangent为角向一维有号分量，radial_tangent为将原径切向对角切向正交化后的有号分量，full_tangent为完整二维切平面投影的长度。只有full_tangent的RMS/峰值与R291既有tangent观测同定义；不把一维分量直接冒作整个切平面误差。
