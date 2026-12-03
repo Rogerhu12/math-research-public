@@ -484,3 +484,5 @@
 - [完整闭Hermite图的有向Gram真实失败点](notes/2026-12-03-the-fixed-width-closed-Hermite-spheres-and-their-directed-Gram-violation.md)：同形场的两XYZ离散定义都闭C²，但Arb真标签严格失败；完整状态ac9cd716被强XYZ新求解直接消费。
 
 - [完整compact镜腰到固定小盘的厚度目标不可能](results/R938-the-true-compact-mirror-waist-cannot-reach-its-small-spindle-with-the-original-long-negative-turn.md)：任意C²镜实现而非某条自然肩，负Gauss前缀迫真实向外转，剩余材料弧长在一个斜方向上的最优三维位移仍不够。需>1.413、允许<1.402。原.30/.32及新.275/.299均排，第一.10自由不救。真极端与局部宏引理不受影响，继续选择新完整输入。
+
+- [一个正隐式长度根使全周向Gram与双真轴二jet精确成立](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)：统一严格弦图、固定短端领、非零Δ、Lλ正界给同一C²实体图，真弧长u使Guu=p²。给λ两阶导、全六jet、两剩强场及其真实变分，端反射和单盘接入，附完整Gram谱公式。仍须真正求解两场与全嵌入/法管。
