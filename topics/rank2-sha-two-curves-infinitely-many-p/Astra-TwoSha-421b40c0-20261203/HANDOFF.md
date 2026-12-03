@@ -30,7 +30,8 @@
 | R30 | 同一theta截面的真实共轭/同源式、固定Stark单位尖点Cauchy组合及p符号两极点奇偶；保留2πi | 8457a27e45eba89da7ed3ed174361eb5ef7a4263 |
 | R31 | 原native全层角质量=偶层Cauchy留数，整插值有控重构原二次端点 | 3059237920d7a0832aea938f1595ce6466b6329f |
 | R32 | 真实tame Fricke精确交换两refinement/sign的unit测度，含完整tame扭曲与辅助twist非零引理 | f2ca16456b37fcd3e6f4f304bbf3d5b142697eb6 |
-| R34 | 同一signed Katz/普通符号period在权一为解析单位；保留两sign和两refinement | 本次提交 |
+| R33 | 原平滑Robert列的真正整signed系数逐权精确等于已定标中央平方；全部odd角质量为零 | 本次提交 |
+| R34 | 同一signed Katz/普通符号period在权一为解析单位；保留两sign和两refinement | da9e07ff535cccfa13b5576af631e6ec75e54d46 |
 
 ## 正在研究的准确缺口
 
@@ -38,7 +39,7 @@
 
 当前原反例在全部大素p强迫两曲线的整块中央平方根被p²整除。R17–R22已给同一BU核、真节点、固定Hecke/Gram矩阵及角首位；坏假设尚仅加强一个中央角，固定全球额外估值仅O(n)。R23–R26已付统一signed theta来源、实际整角坐标、精确零阶4和完整移动纤维的T_p=0，详见索引。
 
-R27的长径向signed斜率是原CM首商Cauchy均值Iθ*；原unsigned二次端点为其平方。R31又把同一端点以有误差界的整插值接回原native全层角质量。#17 R16已全文读（校勘提交8c8a7824d115b1857550c18a98eb55c1c838d168，blob c0283661eb21638efb585cde830ce228317f4443）：Iθ*任意非零即通常群有限；直接引用，不重做。我们继续真实Γ协变、完整几何列关系与奇偶层质量。
+R27的长径向signed斜率是原CM首商Cauchy均值Iθ*；原unsigned二次端点为其平方。R31又把同一端点以有误差界的整插值接回原native全层角质量。#17 R16已全文读（校勘提交8c8a7824d115b1857550c18a98eb55c1c838d168，blob c0283661eb21638efb585cde830ce228317f4443）：Iθ*任意非零即通常群有限；直接引用，不重做。R33现证明真实Γ协变、finite angular行杀twisted cyclotomic商核，原平滑signed群环系数逐权精确给C√ℓ·ℓ^(-m)R_m²，二次系数精确为Iθ*²的已定标倍数；原全部odd角质量为零，偶层留数直接读unit angular质量。
 
 R28及两补充给同一Artin表示另CM域的固定Stark单位log、联合独立和全部非平凡p幂导子Dirichlet扭曲Katz绝对非零；Ferrara v2的符号/Gauss保留。R30付同一theta的固定尖点Cauchy组合、2πi及两refinement混合。R32现精确给相反refinement/sign的tame Fricke单位测度与完整tame twists，并证明辅助二次twist非零。R34已付同一Katz/符号period在权一解析且非零（倒p后的local-ring单位，不声称p单位），现在核真实HT商点的单个测试；HT和R27的GH周期图不同，尚需真实端点比较，不能凭同一表示代入。
 
@@ -49,11 +50,11 @@ R28及两补充给同一Artin表示另CM域的固定Stark单位log、联合独�
 - 两库均已部分克隆并真实 pull。私库 QUEUE 唯一登记由本会话 native push：90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”；不重复添加。
 - 本题 README 由 #17 在 24bb65edc6db7dbb257a0fe05cfba07a200609a0 先创建；保留三节原文，不改。
 - 最后成功实际 public pull：27bf354d381a9986ede1fa76ac38539d2146dbf1；private pull：01ae810543d67dfe6eacc92aa2826ec486c7afcc。每次 pull 均比较规则。
-- 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（含第18条）、topic README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private README blob f91824ac60d4bc6180e9920d249caacfde83f714（含第17条）。2026-12-03 17:21台北时间 API 再核两根和题面未变，终端重试仍 unavailable；API 不记作实际 pull。
+- 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（含第18条）、topic README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private README blob f91824ac60d4bc6180e9920d249caacfde83f714（含第17条）。2026-12-03 18:06台北时间 API 再核两根和题面未变，终端重试仍 unavailable；API 不记作实际 pull。
 - 公开 native push 遇非快进均立即 pull --rebase 重试，未强推。初次公开只读附认证被自动审查拒绝后，改无认证公开读成功；私库及写入使用已授权认证，凭据不落盘。
-- 首次磁盘/执行端中断后新实例已重新部分克隆。第二次约14:43执行端 unavailable，R5本地847dc85无 push 回执，远端404后按根8/17用小文本API发表为0a9c38b4。R6同样成功发表。17:45最新终端重试仍无可用执行环境；保持退避，同时继续数学工作和有父提交/非快进保护的文本发表。
+- 首次磁盘/执行端中断后新实例已重新部分克隆。第二次约14:43执行端 unavailable，R5本地847dc85无 push 回执，远端404后按根8/17用小文本API发表为0a9c38b4。R6同样成功发表。18:06最新终端重试仍无可用执行环境；保持退避，同时继续数学工作和有父提交/非快进保护的文本发表。
 - 恢复后从最新远端同步；不要把未发表847dc85当成功或覆盖后续API文件。每项结论单独提交，并在相关 issue 给实际提交号。
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R32、R34 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R34 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。

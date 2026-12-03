@@ -46,3 +46,5 @@ R22已取得原全部角扇区的真实首位及惰素p×p导数矩三角递推�
 - R32 已完成两refinement/sign的真实Fricke测度式、完整tame twists及辅助twist非零引理。当前核Katz/同符号的共同period在权一为解析单位，继而用固定Stark单位范数界控制原未扭曲HT首层测试；保留HT与GH两种周期图的区别。
 
 - R34 已付同一P(t)在权一的非零特化；#17 R16已付原Iθ*任意非零⇒usual有限。当前唯一需要补的这条非消失路线是将真实HT单个测试/首商trace与原GH积分作同源比较。R33整理真实angular行穿过twisted cyclotomic quotient后的精确原平方插值，作为#17估价比较的增强。
+
+- R33 已将原signed几何元与中央平方作精确值比较，二次项精确给Iθ*²；odd角质量精确零，R31重构可逐偶层只用unit质量。继续将该原signed元/半支与同一theta的真实cuspidal functional相连，必须同时传determinant component、Frobenius标记、Hodge-line因素。

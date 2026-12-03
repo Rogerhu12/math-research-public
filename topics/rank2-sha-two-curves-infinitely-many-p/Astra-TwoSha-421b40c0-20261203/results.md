@@ -97,6 +97,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R28 全圆分扭曲补充 | 398d0c2b03967f66db4fc7763413416a91c68f90 |
 | R31 | 3059237920d7a0832aea938f1595ce6466b6329f |
 | R32 | f2ca16456b37fcd3e6f4f304bbf3d5b142697eb6 |
+| R34 | da9e07ff535cccfa13b5576af631e6ec75e54d46 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -143,3 +144,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R34 — 同一 signed Katz/符号周期在权一的非零特化
 
 [R34 完整证明](results/R34-nonzero-specialization-of-the-signed-katz-symbol-period.md) 对两sign及两ordinary refinement证明同一比较因子P(t)在weight1解析且非零。原符号bounded总质量的残余class非边界，Kramer–Miller的n=0检测配合R32辅助twist给一个tame测试，其总质量与精确Euler因子在1均非零，故Katz/符号方向的P无极点；R28真实分歧Katz值再排除P(1)=0。密集权比较保留固定CM周期对、primitive Gauss、ψ(−1)和cyclotomic因子。原minus符号x⁻¹矩在α=+1非零，在α=−1因确切Euler为零。尚未将该cuspidal功能等同原GH积分。
+
+
+## R33 — 原中央平方的精确 signed 群环插值与真实留数奇偶
+
+[R33 完整证明](results/R33-exact-original-central-square-interpolation-and-residue-parity.md) 复用#17 R16已付的通常群判据和signed正线整基，新增同一几何归一的精确恒等。所有finite angular行都杀twisted cyclotomic quotient理想；真Γ协变及R31偶层值唯一性使两原几何列的关系给A_geom(ϑ^m)=C√ℓ·ℓ^(−m)(R_mθ)²，保留完整平滑、框和无除法系数式。其m²系数严格为Ccθ²√ℓ·Iθ*²/F_b(0)²，归一后全m系数下降Q_p。完整dyadic inverse induction与arch根号给奇层μ₀(L_n)=0，所以偶层原Cauchy留数直接等于单位角质量的明确倍数。仍未证明其二次项在无穷p非零。

@@ -198,3 +198,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 在p惰I且(ℓ/p)=−1的p-regular支，BD étale/Ferrara给原signed analytic eigensymbol。它的有界测度规范成primitive后，总质量的modϖ符号非零；中心Frob−Id与h≡1modtame·p给Hecke−2，排除所有边界的2。用KM §§3.1的n=0矩阵/角色检测（正文自证不需primitive diamond），负根得到Euler非零tame测试，正根先用R32的非零辅助twist。由同一CM周期对在密集k≥3比较，Katz/(Euler·mass)定义的P在1无极点；R28全分歧非零通过精确二变量式排除P(1)=0。结论只为倒p后的解析单位。原minus α=+1的x⁻¹矩严格非零，α=−1严格为零。接下来将原未tame扭测度配真实HT首层点，利用固定单位范数上界付单个测试非零；但HT位置和R27 GH primitive仍是不同功能，必须另证比较。
 
 #17校勘后的R16已全文读并引用：原Iθ*任意非零⇒原usual Sha[p∞]有限，等价原Rubin元恰二阶。其实际正号整线及rank-zero参考基已经付，不再把这一已知桥列为本会未完成任务。
+
+
+## R33：逐权估价加强为同一原几何signed元的精确值
+
+对物理列任意u，finite angular行满足L_C([γ]u)=γL_(γC)(u)，故逐行杀[ a ]−a（a∈1+pZp）的twisted cyclotomic理想。两实际Robert截面的Γ作用在偶层匹配R31，积分系数和整幂级数边缘零点唯一性给原signed正线关系的完整central coefficient恒等。不为任意local列假设modular germ。复用#17 R16整参考基后，得到精确A_geom(ϑ^m)=C√ℓ ℓ^(−m)R_m²及二次系数的实际Iθ*²；不只是赋值相等。原完整dyadic单位角色在2m+1≡−1 mod8时共轭诱导相同而arch sign翻转，故odd angular谱整段零；全部even留数可直接用原unit质量。此为原功能的精确插值，尚无跨p低阶非零。
