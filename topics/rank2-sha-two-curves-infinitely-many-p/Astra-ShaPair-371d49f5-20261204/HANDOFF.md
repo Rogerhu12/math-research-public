@@ -48,6 +48,10 @@
 
 01:52 台北附近 `/tmp` 再次清除，已推R1/R2不受影响，scratch暂存证明保留；本会恢复至工作区 `checkout-public3`、`checkout-private3`，public实际pull `42aa47c88a591172a12ca3b81c759e1adf24940c`，两README blobs与既读版本相同。
 
+
+
+R4：共同800首奇层各行的原始循环模含 Q(ζ_((p+1)/4))，且137处真Artin符号给两行直和。其点角色及向原E_d的四次下降另核，未把辅助点当作通常Ш非零见证。
+
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`febd3b8aa089272f602a71cb87e4cdf5a2d3da21`；根与本题 README 差异均为空；检查时间 2026-12-04T01:55:40.917885+08:00。
+最近实际公库 pull/rebase：`b87706ba068cce792ccde0f8485a7eb3c6d47367`；根与本题 README 差异均为空；检查时间 2026-12-04T01:58:30.195348+08:00。
 <!-- LIVE_PULL_END -->
