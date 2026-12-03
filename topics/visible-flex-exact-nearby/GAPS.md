@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–358。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–359。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -52,3 +52,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R357](results/R357-true-short-positive-Jacobi-inverse-and-finite-loss-negative-reception.md) 已付宏平腰真实Jacobi在短严格正领圈的两端逆和根回负侧有限损失，保全独立mean、ordinary双源及实际共同流。此为构建完整左图提供真实局部逆，不能把任意正缝双迹当独立自由输入。剩下实际腰返回/有限余核、与右帽的全非线性接合和同一闭面的宏幅几何。
 
 [R358](results/R358-unbounded-true-strict-finite-part-with-exact-phase-and-finite-values.md) 已付真实phase与任意已选有限值固定时，完整strict两波有限部的连续半线变化；两实际根减项保留，正主项来自q′²。要据此处理完整高频，尚须真root/waist端接及完整返回系数的识别，再处理剩余有限行与非线性误差；strict scalar不能独自当whole β。
+
+[R359](results/R359-genuine-macroscopic-planar-waist-linear-Fredholm-return.md) 已在真实宏平腰、原动力phase及选定有限值上完成左侧腰—短正Dirichlet的Fredholm高返回。完整root/waist首项识别后β=−X/4，R358可避四根离散格；完整4/3余项在准确小除数graph域为紧。真正有限kernel/cokernel及所有非齐次行仍未消，且R355–356的预给固定观察不自动消移动余核。下一项为与R353定高右图的完整拼接，以及能容纳既有差额的非线性论证。

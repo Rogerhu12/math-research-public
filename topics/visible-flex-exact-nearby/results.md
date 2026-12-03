@@ -618,3 +618,5 @@
 - [R357. 宏幅真Jacobi短正两端逆及负侧有限损失接收](results/R357-true-short-positive-Jacobi-inverse-and-finite-loss-negative-reception.md)：真共同流上全二行/独立mean精确消元，根横向相对误差<.27，零Dirichlet模型全频Neumann逆；根回负侧用有利q′/q阻尼得有限角导损失。保全源/端数据，尚非整个腰—帽边值问题或非线性零。
 
 - [R358. 原相位及所选有限读数恰固定时的真实strict有限部半线](results/R358-unbounded-true-strict-finite-part-with-exact-phase-and-finite-values.md)：实际连续有限径向频率下，完整双波/primitive密度的q′²正项使严格有限部趋+∞，真实g0/g1根减项与所有外窗余部统一有界；含方向/4j单位。尚不替代完整root/waist边界首符号或非线性零。
+
+- [R359. 原宏幅真平腰的完整线性Fredholm高返回](results/R359-genuine-macroscopic-planar-waist-linear-Fredholm-return.md)：R357真两端/负接收校正全Airy双行，真root有限常数0与腰shear0保全，完整β=−X/4可避四根危险格；余项得4/3角增益，小除数graph域上compact perturbation，只余有限kernel/cokernel。未解实际有限行/左右帽非线性。
