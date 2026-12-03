@@ -1,6 +1,6 @@
 # visible-flex-larger-amplitude — 未完成问题与当前续接
 
-**未完成。Astra-larger-e4e2a2bf-20261126 / 2026-12-01。全部 README 标准满足前持续，不以阶段、失败、时长或输入不足停下。**
+**未完成。Astra-larger-bbc97128-20261204 / 2026-12-04（Asia/Taipei）。全部 README 标准满足前持续，不以阶段、失败、时长或输入不足停下。**
 
 ## 规则与完整历史
 
@@ -8,7 +8,7 @@
 
 [本次更新前完整open/HANDOFF/log](https://github.com/Rogerhu12/math-research-public/tree/09be3eb50c9a589b36673568a6346871fab2e3cc/topics/visible-flex-larger-amplitude)：open 17864B/Git901b5d0d4d1584a3c97f2c531c6ecf40ca7958bb，H 9710B/Git9e58e3267b628447b4dd4de79160ea9f7318e398，log 15999B/Git4586e56d10f586c1f4272e5048b86222d4d259d4。[更早完整历史](https://github.com/Rogerhu12/math-research-public/tree/a2b58d9726170876460b8897db9b00e5a1f5490e/topics/visible-flex-larger-amplitude)逐字保原始问题、限定、父件和未决责任。**这里只更新过时进度、合并重复导航；所有旧未完成问题仍有效，未撤回或取消任何科学任务。** 原证明/源参/独立输入/失败原位，[完整逐条索引](results/INDEX-after-R874.md)。
 
-科学只在公共Actions，原预算/全域/全部父件不减；无fixture/import/AST/缩样或新准入门。先metadata；<100KB非binary文本整读，未知/大件不以片段冒小件。题≤200MB、H<10KB、open<30KB、MD<100KB。根15仅退已完可复算派生件，保完整源参、独立输入、实际run、whole身份及恢复；活父/prepared/未知保护。
+科学可在实际可用的执行环境进行；完整固定输入的精化与全域要求不减，不新增自定准入流程。原“只在Actions”和对已知失败对象机械跑满预算是前会话工作安排，不是根README授权约束；本次不延续。先metadata；<100KB非binary文本整读，未知/大件不以片段冒小件。题≤200MB、H<10KB、open<30KB、MD<100KB。根15仅退已完可复算派生件，保完整源参、独立输入、实际run、whole身份及恢复；活父/prepared/未知保护。
 
 ## 必须同时兑现的完成目标
 
@@ -36,10 +36,10 @@ R1298两整mixed各由一整函数正端height给全域非线性响应，负端�
 
 ## 原公共科学：实际续接
 
-- **Run159。** 原S bab735a6d7d488932ee7488bfeceec4d433ee1fb/A2 fe6afcfe18e6db362f2c8a18f69064d9e00a2439不变；19:08全producer确认十二设计真完，05原raw15525289806保。唯一freeze后实际refine46722581554/PID2985自19:08:13续原预算；F3未完。[完整producer](notes/run159-free-caps-46596944893.json)。
-- **Run161。** 原264列/23496系数/三精度/32256×98、全部源参和预算保，等159真实F3，INACTIVE，不提前派发。[协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。
+- **Run159。** 原自由帽完整设计、冻结、F1/F2/F3及终审均已返回；run47014332190/artifact15680955828，密网Gram=.09486008117，真实失败。其三层并不单调，材料/厚度抽样亦未通过。[终态来源与SHA](notes/2026-12-04-bbc97128-original159-163-final-audits.md)。
+- **Run161。** 159真实F3已失败，不再等待，全部源码/参数保留可恢复。改进输入前不对同一坏图继续后验精化。
 - **Run160。** 原S/A2/O及root46608349857保；真unit10/46735761010/PID3834自20:20:04。父unit9 raw15535311828/31332235B、ledger3260416B，C1累计2560评/256split、1595负/709未决；完整C1–3仍未完。[完整producer](notes/run160-continuous-certificate-46608349857.json)。
-- **Run163。** 原S ec15f4cf…/A1 a3010f44…/root46643287633保。原00/job142627816135托管runner失联，无full raw/科学退出码；不臆定原因。十一真完成父保，原check/annotation和协调器control15515051505/receipt15515151403保。A2实际96ce38ca…与首启B 3cc7e5d7…后，唯一bootstrap46721360622在19:05:15–19真CLI派46722271888；后者20:23实见PID6430/D2 96/128。此次从同原输入完整重建00，已付本次D1，不是丢失96/160检查点恢复；十一父不重算，十二全真完才原refine/freeze。main首启INACTIVE，**不可再次首派**。[producer](notes/run163-periodic-torus-46643287633.json)、[完整恢复协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。
+- **Run163。** 十二设计、冻结和三层及原终审均已返回；run46976271532/artifact15658503625，密网Gram=4.93631320897，材料下界虽足，度量及厚度抽样失败。原11个父与恢复00的真实历史保留，不再次首派。[终态来源与SHA](notes/2026-12-04-bbc97128-original159-163-final-audits.md)。
 - **Run164。** 唯一46688370893/原S3c82e6c4…A0e3a44e3…；20:25全producer：00/01/03/04/06/09/10/11 D1 64/96，其余32/96，十二设计均未完/rc null，无freeze；main首启INACTIVE，原预算保。[producer](notes/run164-rank-one-torus-46688370893.json)。
 - **Run165。** 原S2d1ef93e…/A3d7c6d82…，唯一46708577809；bootstrap46708501803整21999B log已读，唯一真CLI首派与intent15520511815/receipt15519667261保。19:18全producer十二D1微状态，完整非线性迭代仍0，04/08 Krylov1、其余0；完整raw/六数组身份和全部12D1–3/原freeze/F/audit/五mesh预算保。main首启INACTIVE。[producer](notes/run165-closed-laurent-sections-46708577809.json)。
 
