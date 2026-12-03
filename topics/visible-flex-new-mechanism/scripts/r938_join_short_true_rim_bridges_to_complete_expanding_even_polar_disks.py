@@ -177,11 +177,13 @@ def read_disk(cap,rings,path):
         eta_d=(outer[-1,:,2]-latitude*(ss*outer[-1]).sum(axis=1))/nr
         phi_d=(Z[:,0]*outer[-1,:,1]-Z[:,1]*outer[-1,:,0])/np.maximum(horizontal,1e-300)
         rate=(eta_d-eta_u*phi_d/theta) if theta.min()>1e-8 else None
+        radial_rate=((ss*outer[-1]).sum(1)-(ss*Zu).sum(1)*phi_d/theta) if theta.min()>1e-8 else None
         nextz=np.roll(Z,-1,axis=0)
         winding=np.arctan2(Z[:,0]*nextz[:,1]-Z[:,1]*nextz[:,0],(Z[:,:2]*nextz[:,:2]).sum(axis=1)).sum()/(2*np.pi)
         rim.append(dict(offset=delta,support_min=(support+delta).min(),XY_radius_min=np.sqrt(horizontal.min()),
                azimuth_rate_range=[theta.min(),theta.max()],polygon_winding=winding,
-               latitude_offset_derivative_at_fixed_azimuth_range=(None if rate is None else [rate.min(),rate.max()])))
+               latitude_offset_derivative_at_fixed_azimuth_range=(None if rate is None else [rate.min(),rate.max()]),
+               radius_offset_derivative_at_fixed_azimuth_range=(None if radial_rate is None else [radial_rate.min(),radial_rate.max()])))
     # Finite surface-only ordered chords; skip the multiple coordinates
     # of the same smooth pole, and monitor every distinct positive separation.
     xx=np.concatenate([X[:1,:1].reshape(1,3),X[1::4,::8].reshape(-1,3)])
