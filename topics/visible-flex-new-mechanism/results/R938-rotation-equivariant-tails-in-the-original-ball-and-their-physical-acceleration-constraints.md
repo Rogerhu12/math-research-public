@@ -66,3 +66,29 @@ $$
 For $p>0$ this is an open interval, the empty set being allowed. A single linear inequality suffices at $p=0$. Intersect the complements with $a\in(1-c)[\min_j r_j,\max_j r_j]/c$. The test uses no radial derivatives or curvature estimates, and remains necessary on any finite sample of angles. In the exact zero-error case all the points $(B_i,C_i)$ must lie on one straight line $C+2aB=\text{constant}$.
 
 In particular, suppose all donor radii stay strictly positive through a proposed transition that finishes at a nonpolar station. A path starting at $c=1$ and reaching $c=0$ at that station has a continuous $a$ from zero to arbitrarily large positive values before its first zero of $c$. If some fixed $a_*>0$ violates (4)'s ordered-pair test at every possible crossing station, no such fully rotational transition can finish there. Inferring an entire forbidden radial range from discrete stations needs a separate continuous enclosure. This argument does not exclude partial blending or a more general angular displacement.
+
+## Free angular labels on a transition
+
+The obstruction (4) uses the given material longitudes. If the marking of a free annulus may change, its own arclength gives a different, genuine angular coordinate. Compare the previous examples of [a periodic angle on a whole neck](../../visible-flex-larger-amplitude/results/R1223-one-periodic-material-angle-strictly-reduces-the-whole-gram-error-on-the-same-fixed-ellipse-sphere-metric.md) and [an orthogonal periodic coordinate on a closed carrier](../../visible-flex-larger-amplitude/results/R1205-two-moving-developable-disks-a-macroscopic-grip-rotation-and-a-periodic-orthogonal-coordinate-flow-on-the-whole-thick-sphere.md). Here both surviving conditions can be posed directly on the weight velocities of (2).
+
+For a regular latitude define $h=|Y_u|$, $e=Y_u/h$, $ds=h\,du$, $k_c=e_u/h$, $s(t,u)=\int_0^u h(t,v)\,dv$ and $P(t)=s(t,2\pi)/(2\pi)$. Set $\theta=s/P$ and use the mirror axis at $u=0$ as the origin. Holding $\theta$ fixed changes the velocity to $Y_t+U_tY_u$, with $hU_t=\theta P'-s_t$. Its tangential component along the curve is
+$$
+ \varphi=Y_t\cdot e+\theta P'-s_t,\qquad
+ \partial_s\varphi=Y_t\cdot k_c+P'/P.                                \tag{5}
+$$
+The second identity follows by cancelling $e\cdot Y_{tu}=h_t$. Reflection gives $\varphi=0$ at the two ends of each quadrant. The true Gram in the new labels is
+$$
+ \begin{pmatrix}S+\varphi^2&P\varphi\\P\varphi&P^2\end{pmatrix},
+ \qquad S=|Y_t-(Y_t\cdot e)e|^2.
+$$
+Consequently it is the same diagonal matrix over the whole circle precisely when $S$ and $Y_t\cdot k_c$ are each constant there. Indeed (5) then has a constant right-hand side, whose integral on a quadrant vanishes. Conversely equal diagonal Gram forces $\varphi=0$ and then the two scalar conditions. More generally the primitive of any zero-mean function $f$ on a segment of length $l$ is bounded by $l\,\mathrm{osc}(f)/4$: at an interior split of length $a$ its primitive equals $a(l-a)/l$ times the difference of the two means. Hence $|\varphi|\le(\pi P/8)\,\mathrm{osc}(Y_t\cdot k_c)$ on each quadrant. A reference $\operatorname{diag}(d^2,P^2)$ gives relative error exactly $(|v|+\sqrt{v^2+4\varphi^2/d^2})/2$ at that point, where $v=(S+\varphi^2)/d^2-1$. This is an error in the new material chart, with the same physical image.
+
+For (2), at fixed weight values $e,k_c$ are known. Constancy of $Y_t\cdot k_c$ is linear in the weight velocities and the unknown constant. Constancy of $S$ is a system of quadratic equations in the same velocities and its scalar constant. The acceleration constraints (3) apply unchanged in the original variables because principal curvatures are geometric. These give pointwise tests on the same trajectory, without committing to a reference radius or meridian clock in advance.
+
+On each regular compact annulus a $C^2$ position suffices for the $C^2$ change of angle. Although differentiating $h$ twice in $t$ pointwise seems to call for a third derivative, the primitive satisfies
+$$
+ s_{tt}(t,u)=[e\cdot Y_{tt}]_0^u-
+ \int_0^u e_v\cdot Y_{tt}\,dv+
+ \int_0^u\frac{|Y_{tv}-(e\cdot Y_{tv})e|^2}{h}\,dv .
+$$
+Smooth approximation in $C^2$ on a slightly smaller annulus proves this identity and continuity, since $h$ has a positive lower bound. The other second derivatives are direct. The inverse angular map is $C^2$ since $\theta_u=h/P>0$. To retain an old protected collar exactly, use the lift $(1-\chi(t))u+\chi(t)\theta$ with a smooth radial cutoff from zero to one. Its angular derivative stays positive and it preserves all old material labels where $\chi=0$. A second cutoff can protect an old polar chart. Where the donor is rotational, its own normalized arclength already agrees with $u$. The interpolating cutoff zones require their actual Gram tests; (5)'s reduced test applies where $\chi=1$.
