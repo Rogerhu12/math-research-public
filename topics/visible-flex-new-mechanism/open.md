@@ -203,3 +203,6 @@ d1c813已核新.11和原.06两形的全局nearest normal graph及全部mixed短�
 
 
 完整真实外域首计算：source edef28abacf8a9b6bc4bfd6d8f91deff039e150b、cfg61126ef8088e690b8bbe36da0c78818fce6a8455、workflow3fbcbe14fc505f58be2b41dc8798a0089310a683。root全文核，cap旧整体/exact最终独核；原2e45闭合盒上阶30真Frenet逐新缝定址，完整KKT投影与二环有向link，全部正则PL容量与21整叶全phase Q/AC。保存投影/切网/H/叶实际态，真曲面离散误差未证，不能把有限PL门当全连续Gram。下一读实际返回再改形状或叶，禁重旧22fit。
+
+
+[完整二阶导数预算定理](results/R938-the-continuum-acceleration-budget-for-simultaneous-cubic-and-fifth-descent.md)：在固定真实7d842材料，K_i=P_i/4−∫_s^bP_iω，clamped与SL2共五矩，最大两相对下降的较小值=B min_{λ∈[0,1]} dist_L1(λg1+(1−λ)g2,span{1,s,K1,K2,K3})；C∞紧支精确五矩同sup。root/exact全文核source5de6278a89de6ea9ae42b9352a79cc98b81798d0、cfg115942ff6e1e9bbab9bc012572af9d16ee7e8e52/wfe384139da25134c293240a58f1202d2d9d5e961e后首发。原对偶只数值求积，连续严上下界须真右逆/余量/有向误差；预算B=2不是曲率或厚度证。
