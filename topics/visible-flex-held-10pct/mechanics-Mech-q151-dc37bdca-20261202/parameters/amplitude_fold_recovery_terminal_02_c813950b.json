@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "repository": "Rogerhu12/math-research-public",
+  "source_run": 46933018738,
+  "numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "snapshot_commit": "543d041d8cfebffe767b8a88e78ca1a69ac7a1af",
+  "backup_helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+  "canonical_G4_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "canonical_G4_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "cases": [
+    {
+      "label": "fold-H150-a60-P-F24-L12x16",
+      "alpha_deg": 60,
+      "level": "P-F24-L12x16",
+      "job_id": 143646939421,
+      "status_sha256": "1cc7517e3b088f0a1b68fb04ed7208c5ff46bba9ddb33059180b8bd2bb44e154",
+      "seed_sha256": "991d25b84805350b77323b702143b1d3f84823b49ff1af8c70a747e89c629407",
+      "sections_sha256": "39a6e247dd35dc52823d66126ca608a21e779bd54b23271defb308778740029e",
+      "expected_seeds": 3,
+      "expected_sections": 11,
+      "entry": {
+        "C_mm": 7.563391680844406,
+        "h_mm": 0.07044590112897797,
+        "state_sha256": "2ad7e0add2e637b28764f0bdc4932cc66174d74c45f479d0692c1fcf3637b73a"
+      },
+      "terminal_conclusion": "cancelled",
+      "terminal_artifact": {
+        "id": 15668191987,
+        "sha256": "953c2e70aee7267b2ba9c7862d642097cb46e09742c9697d2c67fdf949275d7e"
+      },
+      "recovery_window": {
+        "C_mm": [
+          6.85,
+          8.15
+        ],
+        "h_mm": [
+          0.052,
+          0.09
+        ],
+        "href_mm": 0.07044590112897797,
+        "reason": "The constrained center moved from .0706252 to .0704459 mm. Near the first center the two neighboring amplitudes had opposite Schur signs. Both sides of the positive parent remain inside this search interval.",
+        "parent_section_index": 10,
+        "original_C_fraction_window": [
+          0.66,
+          0.97
+        ],
+        "original_h_mm": [
+          0.025,
+          0.115
+        ],
+        "parent_force_N": 9.220953064680015e-07,
+        "parent_K_N_per_mm": 6.23332958410135e-08
+      }
+    },
+    {
+      "label": "fold-H150-a60-P-F24-L24x32",
+      "alpha_deg": 60,
+      "level": "P-F24-L24x32",
+      "job_id": 143646939411,
+      "status_sha256": "f6af65dcdb93fa64a7b629e17d4771c02d7ade0f209eed4ba977efe5555b6c59",
+      "seed_sha256": "b901c676c306a9b9cca082a0e66917cb519b9f24405d659bafa7797d7c132b88",
+      "sections_sha256": "73f3b31c94aa3306551ae03a689d4af943e6c303b03ed57f4259ade7cf30f73f",
+      "expected_seeds": 3,
+      "expected_sections": 43,
+      "entry": {
+        "C_mm": 7.471199849100928,
+        "h_mm": 0.02500275056861249,
+        "state_sha256": "9273b64d1344faf90454f11e07e02552813133fc9202eb4255afdc8b62e1c531"
+      },
+      "terminal_conclusion": "cancelled",
+      "terminal_artifact": {
+        "id": 15668740279,
+        "sha256": "bc2a83d969ba7c31cd15bab5abc62e93a8e49e1aecc3f4bdcdc061d7f23ad0c2"
+      },
+      "recovery_window": {
+        "C_mm": [
+          6.7,
+          8.5
+        ],
+        "h_mm": [
+          0.01,
+          0.035
+        ],
+        "href_mm": 0.02500275056861249,
+        "reason": "The measured force valley approaches the old .025 mm lower bound with F still positive. Its surrounding curvatures at .02500275 mm are -2.216e-6/+2.238e-6 N/mm. Finite-thickness extrapolations from successive measured neighboring stencils locate the next search below .025 mm; none constitutes a thickness bracket or verifies a fold.",
+        "parent_section_index": 40,
+        "original_C_fraction_window": [
+          0.66,
+          0.97
+        ],
+        "original_h_mm": [
+          0.025,
+          0.115
+        ],
+        "parent_force_N": 0.0003671199335448394,
+        "parent_K_N_per_mm": 4.119124120110421e-09
+      }
+    }
+  ],
+  "scope": "Terminal jobs only. True parent fields and local positive search windows. The windows guide the search and do not establish a fold.",
+  "prelaunch_terminal_archive_verification": "worker_verification_pending"
+}
