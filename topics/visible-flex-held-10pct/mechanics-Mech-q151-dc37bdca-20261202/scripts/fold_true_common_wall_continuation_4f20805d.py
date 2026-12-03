@@ -131,8 +131,9 @@ def run(a,p,tmp):
             center_h_mm=p['reported_original_center_h_mm'],previous_common_h_mm=p['old_h_mm'],
             actual_parent=p['actual_pair']['producer'],points=points,common_wall_barrier=measured,
             new_center_computed=False,global_uniqueness_or_thin_limit_claimed=False))
-    if ring and ring['status']=='failed':
-        raise ValueError('The separate material-ring observation failed: '+ring['reason'])
+    radial.save(a.out/'stage_completion.json',dict(common_wall_pair_both_rules=measured['real_pair_both_rules'],
+        ring_observation=ring,all_requested_stages_complete=bool(measured['real_pair_both_rules'] and
+            (ring is None or ring['status'] in ('observed','reused')))))
 
 
 def main():
