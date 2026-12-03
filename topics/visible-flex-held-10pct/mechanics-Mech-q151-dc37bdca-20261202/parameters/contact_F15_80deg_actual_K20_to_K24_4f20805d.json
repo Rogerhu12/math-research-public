@@ -1,0 +1,45 @@
+{
+  "schema": "q151-80deg-kp256-K20-to-K24-with-matched-96-ring-peak-comparison-v1",
+  "target_K": 24,
+  "anchor": {
+    "kind": "K20-terminal-80",
+    "direction": "increasing",
+    "index": 16,
+    "registered_parent_x_sha256": "653ee56ea36d6c3a3d5757038ba9a1bdea52ee63e937a5607a5f6459719988a3",
+    "run": "47106720222",
+    "case": "contact-F15-outgoing80-kp256-K16-to-K20",
+    "source_sha": "bbcdbeb25cdf2901a58e8b906116fa2fedcd56ff",
+    "producer_sha256": "0b0a440fa1658bebedfdf7ca69a2fb8e2746d151e2e88756d18c2e8dc759d66a",
+    "receipt_path": "results/runs/47106720222/extension-1-contact-F15-outgoing80-kp256-K16-to-K20/run.json",
+    "receipt_sha256": "a11dc254b40b3834a8f0d45f92a2082df1f614b69f7a20abf5892ac8f04a5a2f",
+    "artifact_id": 15723806187,
+    "zip_bytes": 14195720,
+    "zip_sha256": "40f41d3171d0680c26864d5199063c42e798be6799bf984c9bf71c14c1fad7dc",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "819dc9b5f39c5edc7d1635fbe40ff3c1eec867cd0cda10731c4fb801382c2b17",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "6fd5f35b5ff3c990974f6a7f984b294feb5353b0ed1ad9d7ab16a21ecc460609",
+    "endpoint": "completed/c5d80bc0075fc9cc5d219e8e7b68a8478c5bbf995e4924e09db8e0ac226fa696.npz",
+    "endpoint_sha256": "c5d80bc0075fc9cc5d219e8e7b68a8478c5bbf995e4924e09db8e0ac226fa696",
+    "x_sha256": "fe371c625d334235c5aaafc7bc9e40d14eaa17045059b024b6ba4d8dc1232dd1",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.0010782223250520354,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 20,
+      "M": 8,
+      "theta_deg": 80,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 256,
+      "A_sha256": "9238c05d8c4a2342b0e63074d6130620255255c7a6f98ae71af52fcf65b31493",
+      "W_sha256": "cc7e14b0e7f8235199ed33549bae191121ad550f7abf6488512b31d32d6d91a5"
+    }
+  },
+  "receive_original_archive": {
+    "plan": "parameters/contact_h080_fixed_free_returned_archive_4f20805d.json",
+    "plan_sha256": "7e64515271ad068ff47456c31e896d0aad90dc1c4ddb3486853101534bc63d81",
+    "worker_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb"
+  },
+  "scope": "One K20 to K24 radial displacement comparison at fixed M8/F15, pad mesh 96x3072, and penalty 256 N/mm^3. The measured K20 field needs one 96x512 face read for its radial inner surface peak. Both equilibria are compared at 96x512; no old equilibrium, old spectrum or completed independent source-axis solve is repeated. Native H080 archive reception runs in a separate directory."
+}
