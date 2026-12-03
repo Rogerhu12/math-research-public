@@ -8,6 +8,12 @@ import os
 from pathlib import Path
 import tempfile
 import time
+import io
+import re
+import subprocess
+import sys
+import zipfile
+from pathlib import PurePosixPath
 
 import numpy as np
 import scipy
@@ -39,9 +45,8 @@ def fsync_dir(folder):
         os.close(fd)
 
 
-def publish(path, data):
-    """POSIX immutable publication. Readers see either a whole fsynced receipt or no receipt."""
-    packed = canonical({'payload': data, 'payload_sha256': sha(canonical(data))}) + b'\n'
+def immutable(path, packed):
+    """Publish complete bytes once; simultaneous retries must agree exactly."""
     with tempfile.NamedTemporaryFile(dir=path.parent, prefix='.publish-', delete=False) as f:
         tmp = Path(f.name)
         try:
@@ -63,12 +68,20 @@ def publish(path, data):
     return sha(packed)
 
 
-def receipt(path):
-    raw = path.read_bytes()
+def publish(path, data):
+    packed = canonical({'payload':data,'payload_sha256':sha(canonical(data))}) + b'\n'
+    return immutable(path,packed)
+
+
+def verified(raw, path):
     obj = json.loads(raw)
     if sha(canonical(obj['payload'])) != obj['payload_sha256']:
         raise ValueError(f'Payload digest mismatch: {path}')
     return obj['payload'], sha(raw)
+
+
+def receipt(path):
+    return verified(path.read_bytes(),path)
 
 
 @contextmanager
@@ -96,10 +109,6 @@ def combine(a, b):
         np.maximum(a[k],b[k],out=a[k])
 
 
-def pack(a):
-    return {k:v.tolist() for k,v in a.items()}
-
-
 def unpack(obj, shape):
     if set(obj) != set(shape):
         raise ValueError('Unexpected accumulator columns')
@@ -109,6 +118,105 @@ def unpack(obj, shape):
     if np.any(a['area_min'] <= 0) or np.any(a['L'] < 0):
         raise ValueError('Invalid area minimum or second-derivative bound')
     return a
+
+
+def array_file(folder, end, a, kind='cumulative'):
+    path = folder/f'{kind}-{end:06}.npz'
+    if path.exists():
+        with np.load(path,allow_pickle=False) as old:
+            if set(old.files)!=set(a) or any(not np.array_equal(old[k],v) for k,v in a.items()):
+                raise ValueError(f'Conflicting unsealed cumulative state: {path}')
+        raw = path.read_bytes()
+    else:
+        stream = io.BytesIO()
+        np.savez_compressed(stream,**a)
+        raw = stream.getvalue()
+        immutable(path,raw)
+    hashes={k:sha(np.ascontiguousarray(v,dtype='<f8').tobytes()) for k,v in a.items()}
+    return {'name':path.name,'bytes':len(raw),'sha256':sha(raw),'raw_float64_sha256':hashes}
+
+
+def checkpoint_array(folder, file, end, shape, kind='cumulative'):
+    if file['name']!=f'{kind}-{end:06}.npz':
+        raise ValueError('Checkpoint numeric filename differs')
+    path=folder/file['name']
+    if path.stat().st_size!=file['bytes']:
+        raise ValueError('Checkpoint numeric size differs')
+    verify_file(path,file['sha256'])
+    with np.load(path,allow_pickle=False) as bank:
+        values=unpack({k:bank[k] for k in bank.files},shape)
+    hashes={k:sha(np.ascontiguousarray(v,dtype='<f8').tobytes()) for k,v in values.items()}
+    if hashes!=file['raw_float64_sha256']:
+        raise ValueError('Cumulative or pending member payload hash differs')
+    return values
+
+
+def restore_level(archive,folder,level,identity):
+    """Import only a matching numerical level; ZIP member names never become destination paths."""
+    with zipfile.ZipFile(archive) as z:
+        roots=[PurePosixPath(k).parent for k in z.namelist()
+               if PurePosixPath(k).parts[-2:]==(level,'identity.json')]
+        if not roots:
+            return False
+        if len(roots)!=1 or roots[0].is_absolute() or '..' in roots[0].parts:
+            raise ValueError('Ambiguous or invalid level directory in resume archive')
+        root=roots[0]
+        _,archived_identity=verified(z.read(str(root/'identity.json')),level)
+        if archived_identity!=identity:
+            raise ValueError(f'Changed source, quadrature or code in archived {level}')
+        entries={}
+        for item in z.infolist():
+            member=PurePosixPath(item.filename)
+            if member.parent!=root or item.is_dir():
+                continue
+            name=member.name
+            if not re.fullmatch(r'((?:cumulative|delta)-\d{6}\.npz|(?:block|prefix)-\d{6}\.json|complete\.json)',name):
+                continue
+            if name in entries:
+                raise ValueError(f'Duplicate numerical entry: {name}')
+            entries[name]=item
+        # Bind each imported array to its small signed receipt before exposing any new prefix.
+        signed_arrays=set()
+        for name,item in entries.items():
+            if not name.endswith('.json'):
+                continue
+            payload,_=verified(z.read(item),name)
+            if payload['identity']!=identity:
+                raise ValueError(f'Archived {level}/{name} belongs to another identity')
+            if name=='complete.json':
+                continue
+            number=int(name.split('-')[1].split('.')[0])
+            is_prefix=name.startswith('prefix-')
+            tag='cumulative' if is_prefix else 'delta'
+            field=payload[tag+'_npz']
+            expected=f'{tag}-{number:06}.npz'
+            if (field['name']!=expected or expected not in entries or
+                    entries[expected].file_size!=field['bytes'] or sha(z.read(entries[expected]))!=field['sha256']):
+                raise ValueError(f'Missing or altered signed numeric member {expected}')
+            signed_arrays.add(expected)
+        priority={'cumulative':0,'delta':0,'block':1,'prefix':2,'complete.json':3}
+        for name in sorted(entries,key=lambda k:(priority[k.split('-')[0]],k)):
+            if name.endswith('.npz') and name not in signed_arrays:
+                # A hard stop may occur between the numeric write and its JSON commit marker.
+                continue
+            immutable(folder/name,z.read(entries[name]))
+    return True
+
+
+def resume_zip(args, scratch):
+    source=args.resume_archive
+    if source is None and args.resume_artifact_id is None:
+        if args.resume_archive_sha256:
+            raise ValueError('Archive digest was supplied without a resume artifact')
+        return None
+    if not args.resume_archive_sha256:
+        raise ValueError('A resume artifact requires its official ZIP SHA-256')
+    if source is None:
+        source=scratch/(str(args.resume_artifact_id)+'.zip')
+        fetch=args.base.parent/'scripts/resume_a1252693/recover_artifacts.py'
+        subprocess.run([sys.executable,str(fetch),'--out',str(scratch),str(args.resume_artifact_id)],check=True)
+    verify_file(source,args.resume_archive_sha256)
+    return source
 
 
 def blocks(rule, points):
@@ -161,7 +269,7 @@ def sealed(folder, identity, n, size, shape):
         if (data['identity'] != identity or data['parent'] != parent or data['first_block'] != last+1
                 or data['last_block'] != end or len(data['block_receipt_sha256']) != end-last):
             raise ValueError('Broken cumulative checkpoint chain')
-        a = unpack(data['cumulative'],shape)
+        a = checkpoint_array(folder,data['cumulative_npz'],end,shape)
         last,parent = end,digest
         remaining.remove(path)
     if remaining:
@@ -180,6 +288,10 @@ def journal(folder, identity, descriptions, shape, size, evaluate, max_groups=0,
             raise ValueError('Unexpected block file')
         if number <= last:
             path.unlink()
+    for path in folder.glob('delta-*.npz'):
+        number=int(path.stem.split('-')[-1])
+        if number<=last:
+            path.unlink()
     start = last+1
     pending = []
     groups = 0
@@ -190,30 +302,32 @@ def journal(folder, identity, descriptions, shape, size, evaluate, max_groups=0,
             saved,h = receipt(path)
             if (saved['identity'],saved['block'],saved['location']) != (identity,number,desc):
                 raise ValueError('Stale pending block')
-            part = unpack(saved['contribution'],shape)
+            part = checkpoint_array(folder,saved['delta_npz'],number,shape,'delta')
         else:
             part = evaluate(desc)
             # Reject nonfinite or wrong-shape output before signing any progress.
-            unpack(pack(part),shape)
-            h = publish(path,dict(identity=identity,block=number,location=desc,contribution=pack(part)))
+            unpack(part,shape)
+            field = array_file(folder,number,part,'delta')
+            h = publish(path,dict(identity=identity,block=number,location=desc,delta_npz=field))
         combine(a,part)
         pending.append((path,h))
         if number % size == 0 or number == n:
             row = dict(identity=identity,first_block=last+1,last_block=number,parent=parent,
-                       block_receipt_sha256=[h for _,h in pending],cumulative=pack(a))
+                       block_receipt_sha256=[h for _,h in pending],cumulative_npz=array_file(folder,number,a))
             parent = publish(folder/f'prefix-{number:06}.json',row)
             for old,_ in pending:
                 old.unlink(missing_ok=True)
+                (folder/(old.stem.replace('block-','delta-')+'.npz')).unlink(missing_ok=True)
             pending.clear()
             groups += 1
             last = number
             print(f'sealed {last}/{n} blocks {parent}',flush=True)
             if (max_groups and groups>=max_groups) or (minutes and time.monotonic()-began>=60*minutes):
                 break
-    return a,last,parent
+    return a,last,parent,groups
 
 
-def source_identity(args, plan, detail, xs, geom, rule, blocks_, ts):
+def source_identity(args, plan, detail, xs, geom, rule, blocks_, ts, label):
     records = []
     if len(xs)!=25 or len(detail['states'])!=25:
         raise ValueError('Incomplete prescribed F90 ray')
@@ -240,7 +354,7 @@ def source_identity(args, plan, detail, xs, geom, rule, blocks_, ts):
                    t=ts.tolist(),code=plan['pinned_files'],wrapper_sha256=sha(Path(__file__).read_bytes()),
                    plan_sha256=sha(args.plan.read_bytes()))
     return dict(schema='q151-frozen-F90-span-level-v1', common=physics,common_sha256=sha(canonical(physics)),
-                level=args.level,rule=rule.meta,rule_sha256=sha(canonical(rule.meta)),
+                level=label,rule=rule.meta,rule_sha256=sha(canonical(rule.meta)),
                 original_shoulder_spans=len(geom.data['knots'])-1,all_blocks=len(blocks_),
                 order_sha256=sha(canonical(blocks_)),seal_each=plan['blocks_per_seal'])
 
@@ -280,25 +394,49 @@ def summarize(a, ts, reference):
                 physical_Emin_C_established=False)
 
 
-def integrate(args,plan):
+def integrate(args,plan,levels,old):
     from amplitude_feasible_path_4f20805d import source_fields
     from amplitude_radial_equilibrium_4f20805d import RadialRule
-    folder = args.work/args.level
-    folder.mkdir(parents=True,exist_ok=True)
-    ts = np.linspace(0,1,plan['t_intervals']+1)
-    with writer(folder),tempfile.TemporaryDirectory(prefix='q151-f90-fields-') as tmp:
-        shell,geom,xs,detail = source_fields(args,Path(tmp))
-        order,nt,cap = plan['levels'][args.level]
-        rule = RadialRule(geom,order,nt,cap)
-        desc = blocks(rule,plan['max_points_per_block'])
-        identity = source_identity(args,plan,detail,xs,geom,rule,desc,ts)
-        h = publish(folder/'identity.json',identity)
-        a,last,parent = journal(folder,h,desc,empty(25,len(ts)),identity['seal_each'],
-                          lambda d:compute(shell,geom,xs,rule,d,ts),args.max_groups,args.minutes)
-        if last==len(desc):
-            summary = summarize(a,ts,identity['common']['F90_J'])
-            publish(folder/'complete.json',dict(identity=h,terminal_prefix=parent,summary=summary))
-            print(f'{args.level}: complete, {last} signed blocks',flush=True)
+    ts=np.linspace(0,1,plan['t_intervals']+1)
+    groups_left=args.max_groups
+    with tempfile.TemporaryDirectory(prefix='q151-f90-fields-') as tmp:
+        temp=Path(tmp)
+        archive=resume_zip(args,temp)
+        if archive:
+            with zipfile.ZipFile(archive) as z:
+                found={PurePosixPath(k).parts[-2] for k in z.namelist()
+                       if len(PurePosixPath(k).parts)>=2 and PurePosixPath(k).name=='identity.json'}
+            if not found.intersection(levels):
+                raise ValueError('The resume archive contains none of the requested levels')
+        shell,geom,xs,detail=source_fields(args,temp)
+        began=time.monotonic()
+        for label in levels:
+            folder=args.work/label
+            folder.mkdir(parents=True,exist_ok=True)
+            with writer(folder):
+                order,nt,cap=plan['levels'][label]
+                rule=RadialRule(geom,order,nt,cap)
+                desc=blocks(rule,plan['max_points_per_block'])
+                identity=source_identity(args,plan,detail,xs,geom,rule,desc,ts,label)
+                h=publish(folder/'identity.json',identity)
+                if archive and label in found:
+                    restore_level(archive,folder,label,h)
+                minutes_left=args.minutes-(time.monotonic()-began)/60 if args.minutes else 0
+                if args.minutes and minutes_left<=0:
+                    return
+                a,last,parent,used=journal(folder,h,desc,empty(25,len(ts)),identity['seal_each'],
+                               lambda d:compute(shell,geom,xs,rule,d,ts),groups_left,minutes_left)
+                if last!=len(desc):
+                    return
+                summary=summarize(a,ts,identity['common']['F90_J'])
+                publish(folder/'complete.json',dict(identity=h,terminal_prefix=parent,summary=summary))
+                print(f'{label}: complete, {last} signed blocks',flush=True)
+                if args.max_groups:
+                    groups_left-=used
+                    if not groups_left and label!=levels[-1]:
+                        return
+        if levels in plan['comparison_pairs']:
+            compare(args,plan,old,levels)
 
 
 def complete(folder,n):
@@ -341,8 +479,8 @@ def differences(x,y):
                 all_point_relative_2pct=False if nzfail else None if zero.any() else True)
 
 
-def compare(args,plan,old):
-    coarse,fine = args.compare
+def compare(args,plan,old,levels):
+    coarse,fine = levels
     if [coarse,fine] not in plan['comparison_pairs']:
         raise ValueError('A comparison must change one designated radial or angular rule')
     n=plan['t_intervals']
@@ -381,10 +519,17 @@ def compare(args,plan,old):
 
 
 def self_test():
+    from types import SimpleNamespace
     from amplitude_feasible_path_4f20805d import self_test as frame_test
     frame_test()
     with tempfile.TemporaryDirectory() as t:
         folder=Path(t)
+        first=folder/'original'/'A'
+        moved=folder/'recovered'/'A'
+        first.mkdir(parents=True)
+        moved.mkdir(parents=True)
+        identity=publish(first/'identity.json',{'test':'manufactured'})
+        publish(moved/'identity.json',{'test':'manufactured'})
         desc=[[j] for j in range(1,11)]
         calls=[]
         def block(d):
@@ -393,14 +538,41 @@ def self_test():
             for v in a.values():
                 v.fill(d[0])
             return a
-        a,stop,_=journal(folder,'manufactured',desc,empty(2,3),4,block,max_groups=1)
+        a,stop,_,_=journal(first,identity,desc,empty(2,3),4,block,max_groups=1)
         assert stop==4 and calls==[1,2,3,4]
         pending=block([5])
-        publish(folder/'block-000005.json',dict(identity='manufactured',block=5,location=[5],contribution=pack(pending)))
-        a,stop,_=journal(folder,'manufactured',desc,empty(2,3),4,block)
+        field=array_file(first,5,pending,'delta')
+        publish(first/'block-000005.json',dict(identity=identity,block=5,location=[5],delta_npz=field))
+        archive=folder/'prior-artifact.zip'
+        with zipfile.ZipFile(archive,'w') as z:
+            for path in first.iterdir():
+                z.write(path,'artifact/A/'+path.name)
+        valid=SimpleNamespace(resume_archive=archive,resume_artifact_id=None,resume_archive_sha256=sha(archive.read_bytes()))
+        assert resume_zip(valid,folder)==archive
+        bad=SimpleNamespace(resume_archive=archive,resume_artifact_id=None,resume_archive_sha256='0'*64)
+        try:
+            resume_zip(bad,folder)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError('Altered external ZIP identity was accepted')
+        corrupt=folder/'corrupt.zip'
+        with zipfile.ZipFile(archive) as good,zipfile.ZipFile(corrupt,'w') as broken:
+            for name in good.namelist():
+                raw=good.read(name)
+                broken.writestr(name,raw+b'x' if name.endswith('cumulative-000004.npz') else raw)
+        try:
+            restore_level(corrupt,moved,'A',identity)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError('Altered numerical archive member was accepted')
+        assert restore_level(archive,moved,'A',identity)
+        a,stop,_,_=journal(moved,identity,desc,empty(2,3),4,block)
         assert stop==10 and calls==list(range(1,11)) and np.all(a['sum']==55) and min(a['area_min'])==1
         before=list(calls)
-        journal(folder,'manufactured',desc,empty(2,3),4,block)
+        assert restore_level(archive,moved,'A',identity)
+        journal(moved,identity,desc,empty(2,3),4,block)
         assert calls==before
         v=differences([0,1.02,1.0],[0,1.,0.])
         assert v['zero_fine_count']==2 and v['zero_fine_max_abs']==1.
@@ -410,14 +582,17 @@ def self_test():
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     mode=p.add_mutually_exclusive_group(required=True)
-    mode.add_argument('--level')
+    mode.add_argument('--level','--levels',help='One level or an ordered comma-separated pair on one runner')
     mode.add_argument('--compare',nargs=2)
     mode.add_argument('--self-test',action='store_true')
     p.add_argument('--base',type=Path,default=HERE.parent)
     p.add_argument('--plan',type=Path,default=DEFAULT_PLAN)
     p.add_argument('--cache',type=Path)
     p.add_argument('--grid-dir',type=Path)
-    p.add_argument('--archive',type=Path)
+    p.add_argument('--archive',type=Path,help='Original signed 25-state source ZIP')
+    p.add_argument('--resume-archive',type=Path,help='Previous numerical readback progress ZIP')
+    p.add_argument('--resume-artifact-id',type=int,help='Download the earlier readback progress ZIP by artifact ID')
+    p.add_argument('--resume-archive-sha256')
     p.add_argument('--work',type=Path)
     p.add_argument('--max-groups',type=int,default=0)
     p.add_argument('--minutes',type=float,default=0.)
@@ -434,14 +609,17 @@ def main():
         verify_file(args.base/name,h)
     old_path=args.base/plan['prior_summary']['path']
     verify_file(old_path,plan['prior_summary']['sha256'])
+    old=json.loads(old_path.read_bytes())
     if args.compare:
-        compare(args,plan,json.loads(old_path.read_bytes()))
+        compare(args,plan,old,args.compare)
         return
-    if args.level not in plan['levels'] or args.cache is None:
+    labels=args.level.split(',')
+    if (len(labels)>2 or len(set(labels))!=len(labels) or set(labels)-set(plan['levels']) or args.cache is None
+            or (len(labels)==2 and labels not in plan['comparison_pairs'])):
         p.error('Choose a plan level and provide the original natural-data --cache')
     for name,h in plan['material_files'].items():
         verify_file(args.cache/name,h)
-    integrate(args,plan)
+    integrate(args,plan,labels,old)
 
 
 if __name__=='__main__':
