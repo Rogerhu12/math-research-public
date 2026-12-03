@@ -36,20 +36,29 @@ def native_data(o,cfg):
     with np.load(o.shoulder,allow_pickle=False) as f:
         six=f['world_sixjets']
         if six.ndim!=4 or six.shape[1]!=6 or six.shape[-1]!=3: raise ValueError('old shoulder layout changed')
+        if f['t'][0]!=0. or np.max(np.abs(six[0,0,:,2]-.01))>1e-10:
+            raise ValueError('initial physical station is not the top of the J12 waist cylinder')
         src=(six[:,0],old.unit(np.cross(six[:,2],six[:,1])))
     # Normals/signs from the true terminal material frame, not from a secant estimate.
     yy=(Y[:,0],old.unit(np.cross(Y[:,2],Y[:,1])))
     prefix=(np.r_[src[0].reshape(-1,3),yy[0]],np.r_[src[1].reshape(-1,3),yy[1]])
     small=(np.r_[src[0][::6,::8].reshape(-1,3),yy[0][::4]],
            np.r_[src[1][::6,::8].reshape(-1,3),yy[1][::4]])
-    w=src[0][0];w=np.concatenate([w,w*np.array([-1,-1,1])])
-    # The archived mass-grid waist can place its first label at either reflected seed.
-    phi=np.arctan2(w[:,1],w[:,0])
-    order=np.argsort(phi)
-    pp=phi[order]; vv=norm(w[order,:2])
-    keep=np.r_[True,np.diff(pp)>1e-10]
-    if pp[keep][-1]-pp[keep][0]>=TAU-1.e-10:keep[np.flatnonzero(keep)[-1]]=False
-    waist=periodic(pp[keep],vv[keep])
+    # True J12 waist projected to z=0, with the explicit finite turning-mass
+    # coefficients of 5e76dbcc. The t=0 physical shoulder starts at z=.01.
+    theta=TAU*np.arange(4096)/4096
+    mass={j:12-abs(j) for j in range(-11,12)}
+    z=np.zeros(len(theta),dtype=complex)
+    for j in range(-22,23):
+        cj=(old.Q(9,25) if j==0 else old.Q(0))+old.Q(16*(-1 if j%2 else 1),25*1156)*sum(
+            val*mass.get(j-k,0) for k,val in mass.items())
+        z+=float(cj/(1+2*j))*np.exp(1j*(1+2*j)*theta)
+    w=np.c_[z.real,z.imag,np.zeros(len(z))];wn=np.c_[np.cos(theta),np.sin(theta),np.zeros(len(z))]
+    waist=periodic(np.angle(z),abs(z))
+    edge=src[0][0];foot_error=np.max(np.abs(waist(np.arctan2(edge[:,1],edge[:,0]))-norm(edge[:,:2])))
+    if foot_error>1e-7: raise ValueError('wrong actual J12 waist-cylinder footprint')
+    prefix=(np.r_[prefix[0],w],np.r_[prefix[1],wn])
+    small=(np.r_[small[0],w[::16]],np.r_[small[1],wn[::16]])
     return Y,src,prefix,small,waist,ts,parent
 
 def extrema(v):
@@ -130,6 +139,7 @@ class Model:
                     independent_margins=independent,active_lower=max(lower,key=lower.get),
                     active_upper=min(upper,key=upper.get),retained_shoulder_samples=len(self.src),
                     retained_disk_samples=len(self.x),material_rim_samples=len(self.ids),fermi_checked=fermi,
+                    waist_source='Exact finite turning-mass polynomial evaluated at z=0; vertical cylinder 0<=z<=.01 has the same footprint and horizontal normals. t=0 upper shoulder height checked separately.',
                     fixed_shoulder_mirror_radius=self.mirror_radius,raw_shoulder_mirror_margin=np.min(self.src[:,2]-r*abs(self.szn)),
                     fixed_shoulder_z_range=extrema(self.src[:,2]),fixed_shoulder_same_waist_zeros=int(np.count_nonzero((self.src[:,2]==0)&(self.szn==0))))
 
