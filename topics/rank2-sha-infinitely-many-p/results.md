@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1099（已证明）**：[原单位的有限超奇异顶点值与必要的 CM 定向](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md)。每条原一射线在固定测试 t 处的真正剩余等于全部 ℓ+1 个 cyclic 邻点函数值带原 j(C) 的乘积；常数因子和零点face由真实平衡权消去。对每个充分大惰研究 p，实际最小非零 squarefree 类迫某测图上的原函数非恒。两个真正路径可到同一全标顶点而搬来不同甚至不差符号的 CM Cartan，随后角颜色也不能由相位/生成元改变识别；有限顶点值并未使原角算子成为其上的普通 Hecke 算子。
+
 - **R1098（已证明）**：[固定惰剩余域读取原射线单位的完整阶](results/R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md)。固定允许奇 m 后，取一次虚单位 Kummer 域及两个反射的 Frobenius 生成元；有限个预选有理惰测试 t 的 F_(t²) 中实际 U 的 m 次幂余阶之 lcm 恰原 K_(ℓ,m) 的整阶，对每条 ℓ 都有效。所有 t 自动在每个原环类域分裂，故无 Y 零残数或新理想分解问题。两反射在 γ²=− 的原坐标上共同湮灭子为0；两个同Frobenius测试可避 ℓ=t。列表随 m 变，固定有限 t 不能覆盖无界研究 p。
 
 - **R1097（已证明）**：[原两差分态射的整个通常分裂核及椭圆推前](results/R1097-the-entire-usual-splitting-kernel-of-the-two-difference-morphism.md)。在 R1096 的实际 U/K 上取 B=Res E、D=ker N、A=ker((s−1,t−1):B²→D)。A 连通，完整 WC 分裂核恰 Z/n²，且全部通常；局部按实际循环分解群与 coset 求和核对。两个整态射 aug(a)/n、aug(b)/n 推出原 usual 平面的两基，全部 A→E 推前共同核恰 nZ/n²。所有中间域限制为降模，原每个类 period=index，并由同一 U 的中间域实现。A 与域随 n 变，不给固定 E 的无穷有限性。

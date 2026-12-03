@@ -10,13 +10,14 @@
 
 ## 当前实际前沿
 
-1. **原 full-m 单位及指定射线理想。** R1090–R1092 已给先选辅助 ℓ 的一个实际单位、明确整数和射线类，任意奇 d|m 的原类严格兼容。R1091 的二阶矩或指定射线类的阶 p^b 给 whole usual 指数界。R1093 将原单位的实际增广指数精确化为相对类群长度；还欠无穷研究 p 上的长度上界或指定类非零。R1098 已把原单位阶读为固定 m 的有限个惰剩余域中的实际取值。有限标记超奇异图及完整角权正逐项核入库，尚无原角和的跨 p 非零。
+1. **原 full-m 单位及指定射线理想。** R1090–R1092 已给先选辅助 ℓ 的一个实际单位、明确整数和射线类，任意奇 d|m 的原类严格兼容。R1091 的二阶矩或指定射线类的阶 p^b 给 whole usual 指数界。R1093 将原单位的实际增广指数精确化为相对类群长度；还欠无穷研究 p 上的长度上界或指定类非零。R1098 已把原单位阶读为固定 m 的有限个惰剩余域中的实际取值。R1099 给有限标记超奇异顶点值及完整原角乘积，每个惰 p 有实际非恒顶点函数；后续角需要另外的 CM 定向，尚无原角和的跨 p 非零。
 2. **共同中央首位。** R1086 证明无进位高权全共用一个首位，不能当独立试验。原 E137、E219 的实际非零仍欠。专职全局代理核兄弟课题原 conductor-800 方程的真实分母预算、复端与单值性；不把变向量的局部半径当全局非零。
 3. **通常群与原非 CM 点。** R1095 的原 K_N=Q(i)(E[p^N]) 普通类群之 ψ_N coinvariant C_N，在同一 N 恢复全部较浅 usual 截断；层因子数 t_j=2⌈u_j/2⌉，某 N 的 u_N≤2 恰 whole Ш 有限。仍缺跨 p 成功精度。R1096 完成 E389 原反向纯轴的一般 n=p^m，见下。
 4. **继续原群的真来源。** 原 squarefree 最小非零步数已由 R1094 确定，Div 余秩2时实际三素类阻止所需重复矩下降。完整整点格不迫坏假设矛盾；须找真的 base-divisible 范数源或原角和非零，不能凭维数、任意类群元素或抽象模型取代。
 
 ## 最新完成的结论
 
+- [R1099](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md)：同一原单位剩余等于有限超奇异标点函数的完整 j(C) 角乘积。每个大惰 p 上函数真实非恒；同标终点的 CM 定向可不同且后续角不由该有限状态决定。继续原未旋转角全和，不以某顶点非零或自由换向代替。
 - [R1098](results/R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md)：一次固定 m 的有限惰剩余域读出每条实际射线单位的整阶。全虚单位 Kummer 对偶及 c、γcγ⁻¹ 两反射共同检测 γ²=− 原坐标；t 自动在所有原环类域分裂，直接用真单位。固定 t 列表只见 t+1 的素因子，尚需跨 m 源。
 - [R1097](results/R1097-the-entire-usual-splitting-kernel-of-the-two-difference-morphism.md)：在 R1096 真 U 的两差分态射核 A 上，整个 WC 分裂核为通常 Z/n²，原各类 period=index，所有中间域限制精确降模。两个实际 A→E 推前给旧平面两基，其共同核为 nZ/n²。该变簇的阶增长没有给原 fixed E 的新成功素数。
 - [R1096](results/R1096-the-complete-prime-power-reverse-axis-and-all-intermediate-point-norms.md)：对任意 n=p^m 和预定精度，原完整反向纯轴的全部旧行可在 Zp[C_n] 一并杀去。整切线通过 Z/n 校准，I² 的带权群代数处理所有低根；有限预算先于新标数。所得真实 z 给 M_U=M_K⊕V，V=Zp[G]/ZpN_G。所有中间域 whole WC 核恰为原 usual 平面之相应子群，大小为次数；任意 F⊂F′ 的点范数为 [F′:F]M_K⊕V^{Gal(U/F)}。指定旧 z₀ 真为 U/C₀ 范数，原 norm-kernel Ш 类为零。导子可依赖精度，仍与 base bad 假设相容。
@@ -32,7 +33,7 @@
 18:58 UTC 写满后把本会话两 clone 移至 /dev/shm 并保原路径链接；19:18 UTC 后执行器再报502，恢复时内存盘已清空。已以 depth1、filter=blob:none 重新部分克隆两库到原链接目标，并真实 pull；所有既有提交和 scratch 证明稿均保留。未删他人文件。后续须持续保存已完成结论。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：ed7f9d8bd7960ac01f3d5631724393b1051512c8；真实 pull：2026-12-03 19:44:59 UTC。
+公开已读：aceff2ba427e6bbc87d2b23d6873d197055d0a63；真实 pull：2026-12-03 19:50:30 UTC。
 私库已读：7bc0b1c34f4d7180298264547b7d913434659bba；真实 pull：2026-12-03 19:32:36 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。

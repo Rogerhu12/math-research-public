@@ -245,3 +245,5 @@
 - 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1097 实现两差分态射的连通核并精确计算整个通常分裂核 Z/n²。根核循环局部 coset criterion、两个 aug/n 实际态射及自然 Tate 维移；全中间限制为模群阶，period=index在同一U中实现。保存旧E389本节正文，当前门移到真正原base-divisible源。
 
 - 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1098 用全虚单位 Kummer 域、两个真正反射和 rational inert Chebotarev 读同一原整数整阶。核每个 t 在全部H_(m,ℓ)自动分裂、U=Y^m/R清除零残数、γ²反号共同湮灭子及避碰重复测试。测试列表固定m后不随ℓ变，但不能固定有限t覆盖无界p。
+
+- 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1099 将每个实际剩余写成完整超奇异 ℓ邻点角乘积，以原最小squarefree类证明每p存在真非恒函数；根核虚单位条件及missing-face权和为0。两个同标终点的原quasi-CM结构通过centralizer及t处范数奇偶证不同，后续角不能由有限标记恢复。原未旋转角相关仍欠。

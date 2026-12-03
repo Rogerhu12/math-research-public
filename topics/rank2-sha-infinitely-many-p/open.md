@@ -14,6 +14,8 @@
 
 [R1098](results/R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md) 已将每个固定 m 的全部原射线证书化为有限预选 F_(t²) 中真实单位的幂余阶。下一输入可用同一完整原函数在有限带标超奇异顶点的值，但必须保源处实际 CM Cartan 角 j(C)；单顶点非零或无权 Hecke 混合不等于原一射线非零。固定有限 t 无法探测 p∤∏(t+1)。
 
+[R1099](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md) 已给该有限顶点函数及原全角乘积，并对每个大惰 p 证明存在实际非恒函数。已证明同一有限标记终点可来自不同真 CM 定向，故后续角算子不能仅依该状态定义。当前继续完整未旋转角和，或能强迫其非零的实际算术输入。
+
 ## 原超奇异低阶候选已排除
 
 已证明：原 E137 的完整混合函数 K 对所有充分大 p≡3 mod4 满足 [z^p]K≡[z^(2p−1)]K≡0 modp。先前单Fricke、全二步树角、P¹留数和绕行首p商中等价的低阶单位判据，均不能在充分大惰素数给出所需实例；旧文的条件比较公式保留，非零频率问题由此消去，主目标并未完成。证明来自每一极小global列的实际finite local row与完整Coleman Γ作用，见[全低系数消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。新的原整读数是 R_p=[z^(2p)]K2+2Bp[z^p]K；Bp估价−1，必须保Kp/p，bad维至少4迫R_p≡0，rank2下未自动消失。继续原全标记的更高读数及真实双Γ方向，不把辅助单位或抽象det当非零。
