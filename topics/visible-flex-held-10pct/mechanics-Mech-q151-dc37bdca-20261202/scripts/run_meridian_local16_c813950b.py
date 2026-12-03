@@ -95,7 +95,10 @@ def finished_rule(info,order,n,plan,tol,states):
     if "final" not in info or (order==4 and "angular_peak_doubling" not in info):
         return None
     v=info["final"];ine=info["inertia"];ref=info["native_dual"]
-    if (not ine["full_inertia_checked"] or ine["positive"]!=n-8 or ine["negative"] or ine["near_zero"]
+    obs=info["controls"];frame=info["frame"]
+    if (not frame["frame_proper"] or frame["rigid_orbit_rank"]!=6 or
+            max(map(abs,obs["rigid_gauge_mm"]+obs["q_xy_mm"]))>1e-8 or v["min_area_ratio"]<=0 or
+            not ine["full_inertia_checked"] or ine["positive"]!=n-8 or ine["negative"] or ine["near_zero"]
             or info["state"]["sha256"]!=ref["state_sha256"] or ref["native_quadrature_identity"]!=plan.metadata()["integration_sha256"]
             or v["native_quadrature_identity"]!=plan.metadata()["integration_sha256"]
             or v["native_peak_grid_identity"]!=plan.metadata()["peak_rule_sha256"] or not v["native_peak_search_performed"]
@@ -207,6 +210,14 @@ def run(a):
             obs=audit_injection(sets["uniform_L48x64"][4],initial,m,plans[(4,512)])
             level["injection"]=dict(obs,source_state_sha256=state_sha(sets["uniform_L48x64"][4]),
                                         injected=save(a.states,"Central16_exact_injection",initial))
+            oldin=prev.get("injection",{})
+            if 4 in sets[label]:
+                if (oldin.get("source_state_sha256")!=state_sha(sets["uniform_L48x64"][4]) or
+                        oldin.get("injected",{}).get("sha256")!=state_sha(initial) or
+                        max(map(abs,oldin["energy_change_on_common_G4_J"].values()))>1e-10):
+                    raise ValueError("completed refined G4 lacks its original source-to-injected energy check")
+                level["injection"].update(energy_change_on_common_G4_J=oldin["energy_change_on_common_G4_J"],
+                                          controls=oldin["controls"])
             if not obs["passed"]:
                 stage("six_jet_injection_unresolved")
                 raise ArithmeticError("inserted six-jet field differs")
@@ -270,14 +281,14 @@ def run(a):
                 raise ArithmeticError("conditional original tangent has nonpositive or unresolved directions")
             rp,gp=readback_many(m,[x],controls=[ctrl],return_gradients=True,peak_search=True,**opts)
             final=rp[0];audit=ref.audit(m,x,gp[0],final)
-            obs=controls(m,x)
+            obs=controls(m,x);frame=m.polar_frame_record(x)
             if (max(final["projected_gradient_dual_norm"],audit["dual"])>tol or final["min_area_ratio"]<=0
-                    or not m.polar_frame_record(x)["frame_proper"] or not final["native_peak_search_performed"]
+                    or not frame["frame_proper"] or frame["rigid_orbit_rank"]!=6 or not final["native_peak_search_performed"]
                     or max(map(abs,obs["rigid_gauge_mm"]+obs["q_xy_mm"]))>1e-8
                     or final["native_quadrature_identity"]!=plan.metadata()["integration_sha256"]
                     or final["native_peak_grid_identity"]!=plan.metadata()["peak_rule_sha256"]):
                 raise ArithmeticError("final proper frame, duals, axes or peak search failed")
-            info.update(state=field,final=final,native_dual=audit,inertia=ine,controls=obs,
+            info.update(state=field,final=final,native_dual=audit,inertia=ine,controls=obs,frame=frame,
                         original_Hessian_sha256=sparse_sha(H),q_hessian_N_per_mm=diag["d2U_dq2_N_per_mm"])
             sets[label][order]=x
             if order==4:
