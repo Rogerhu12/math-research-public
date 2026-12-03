@@ -1,0 +1,46 @@
+{
+  "source_revision": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+  "argv": [
+    "--cache",
+    "/home/runner/work/_temp/q151-cache",
+    "--grid-dir",
+    "/home/runner/work/_temp/q151-grid",
+    "--out",
+    "/home/runner/work/_temp/q151-output",
+    "--budget-minutes",
+    "300",
+    "--readback-nr",
+    "48",
+    "--readback-nt",
+    "128",
+    "--",
+    "--case",
+    "H150:.6",
+    "--grid",
+    "48,128,17,5",
+    "--kind",
+    "cycle",
+    "--step-deg",
+    "5",
+    "--stability",
+    "endpoints",
+    "--maxiter",
+    "1000",
+    "--family-step-deg",
+    "5"
+  ],
+  "status": "completed",
+  "phase": "done",
+  "scripts_sha256": {
+    "free_paths_run_4f20805d.py": "bb1045122ef677989f323d792e0821beeb364e90dd06e04bab03c1c3569eafd7",
+    "amplitude_paths_4f20805d.py": "5c8b8b53885f0ce57c68548763da2bf616e9bb0bd29247aab78ffdfcf81b4472",
+    "free_paths_readback_4f20805d.py": "1bd6fe39232a4b0110658494a594d26a87f86b57629722df09be3f8f8e486736"
+  },
+  "paths": [
+    {
+      "file": "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-family5.json",
+      "kind": "cycle",
+      "states": 74
+    }
+  ]
+}
