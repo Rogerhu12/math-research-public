@@ -1,0 +1,203 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue six actual hand-state contact and phase-space successors; read the remaining two M11 angular and five actual fixed-path membrane sampling axes; finish two M7 JSON scalar receipts from sealed full spectra while excluding only two signed atomic-JSON temporary remnants. Preserve all passed axes and accepted records.",
+  "source_parameters": [
+    "parameters/contact_H020_fixed_free_measured_90_K20_K24_4f20805d.json",
+    "parameters/contact_H040_soft_i54_K16_fine_pad_4f20805d.json",
+    "parameters/contact_H020_soft_out295_K16_K20_4f20805d.json",
+    "parameters/contact_H020_soft_return295_K16_K20_4f20805d.json",
+    "parameters/contact_H020_soft_actual_out295_K16_direct_midphase_4f20805d.json",
+    "parameters/contact_H080_actual_K24_M12_at_270_fine_pad_4f20805d.json",
+    "parameters/amplitude_H_D_five_actual_source_midpeaks_512_4f20805d.json",
+    "parameters/amplitude_H060_actual_M11_two_low_G5_angular_128_to256_4f20805d.json",
+    "parameters/amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H020-fixed-free-90-K20-to-K24",
+      "script": "contact_thin_fixed_peak_K20_K24_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_fixed_free_measured_90_K20_K24_4f20805d.json",
+        "--plan-sha256",
+        "a45df28c3388f1e9ce00ddb491a1008363d0b5bd84ab1227b6fb5a36b4aa8559",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_soft_i54_K16_fine_pad_4f20805d.json",
+        "--plan-sha256",
+        "7d052fa6d0c01b2466f84cc20733588a4e6e5901624635a74afc7475195068d1",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ],
+      "name": "contact-H040-soft-270-K16-signed-finer-pad-replay",
+      "script": "contact_thin_soft_measured_fine_pad_replay_4f20805d.py"
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_soft_out295_K16_K20_4f20805d.json",
+        "--plan-sha256",
+        "f7f2cca2314d7e7dcf076ea8c0b05b7682b88a735d9268bd6fde05e36e32cf25",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ],
+      "name": "contact-H020-compliant-free-out295-K16-to-K20",
+      "script": "contact_thin_compliant_history_K16_K20_4f20805d.py"
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_soft_return295_K16_K20_4f20805d.json",
+        "--plan-sha256",
+        "feabffb4ab34105c078bb3e81e12e5b8367f62b8d827e778705a8ca87e2a1dae",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ],
+      "name": "contact-H020-compliant-free-return295-K16-to-K20",
+      "script": "contact_thin_compliant_history_K16_K20_4f20805d.py"
+    },
+    {
+      "name": "contact-H020-soft-out295-K16-fixed-phase-family-halfstep",
+      "script": "contact_measured_soft_midphase_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_soft_actual_out295_K16_direct_midphase_4f20805d.json",
+        "--plan-sha256",
+        "3be665e732a5f18639cd0570f7dbfd0261357d5ebd026dfa3c588176d2f2bf2b",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "6500"
+      ]
+    },
+    {
+      "name": "contact-H080-soft-270-K24-M12-measured-finer-pads",
+      "script": "contact_H080_soft_K24_M12_fine_pad_from_measured_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H080_actual_K24_M12_at_270_fine_pad_4f20805d.json",
+        "--plan-sha256",
+        "cac4f228b17df9d485e36f3c8d6852f27b9fe162169228f654c72e7eae6e105b",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H-D-five-actual-L2-membrane-peaks-256-to-512-read-only",
+      "script": "amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H_D_five_actual_source_midpeaks_512_4f20805d.json",
+        "--plan-sha",
+        "c24cfcb0d1171bb5451b2d8af11b6472c0b1c0f437cfb0d83c55fe2dec2f510f",
+        "--minutes",
+        "258"
+      ]
+    },
+    {
+      "name": "H060-two-actual-M11-low-fields-G5-angular-128-to256",
+      "script": "amplitude_actual_M11_low_source_angular_union_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_M11_two_low_G5_angular_128_to256_4f20805d.json",
+        "--plan-sha",
+        "7f00a4b9aaf30d60038610d94c0c28fe29d6db27b22f3c36e757fc3f1d44525d",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-M7-finish-two-well-JSON-ignore-signed-temporary-files",
+      "script": "amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.json",
+        "--plan-sha",
+        "e097803cd05f75fef0aaaf4b36934c25e0d498b17080e551390f82107f4dbea2",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "operation": "one_F5",
+  "expected_points": 5,
+  "producers": [
+    {
+      "run": 47168598134,
+      "job": 144475538821,
+      "case": "H150-actual-first-phase-with-one-true-F5",
+      "path": "results/runs/47168598134/extension-1-H150-actual-first-phase-with-one-true-F5",
+      "source_revision": "5079bb469903838e9ebf074cf86feff94d666b07",
+      "script_sha256": "589c337325aa92344e703f684a22ca23af8feec315f33651344c783ed449a3d6",
+      "artifact": 15771640474,
+      "ZIP_SHA256": "f5184e720f8335cc3d0867bce3cfa5d939a824be3ad956d2b4b1b7832f618e81",
+      "run_sha256": "f138cd32790e3a91d76aac483b0a312c23ef4fddbcae010d6f985c26e789b8ff"
+    },
+    {
+      "run": 47168598134,
+      "job": 144475538967,
+      "case": "D150-actual-first-phase-with-one-true-F5",
+      "path": "results/runs/47168598134/extension-1-D150-actual-first-phase-with-one-true-F5",
+      "source_revision": "5079bb469903838e9ebf074cf86feff94d666b07",
+      "script_sha256": "589c337325aa92344e703f684a22ca23af8feec315f33651344c783ed449a3d6",
+      "artifact": 15769688018,
+      "ZIP_SHA256": "b99000141ee4b3993e222a910539a51c5859761b610d54facbbb4295c7a20f2b",
+      "run_sha256": "d650366dda13046cec2932f4213fcedfa6bd53790655012e3f555f32ad0b3b0d"
+    }
+  ]
+}

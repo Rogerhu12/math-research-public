@@ -1,0 +1,13 @@
+{
+  "run": "47197802046",
+  "job": 144580776370,
+  "case": "D150-L2-positive-actual-path-source-angular-128-to256",
+  "path": "results/runs/47197802046/extension-1-D150-L2-positive-actual-path-source-angular-128-to256",
+  "source_revision": "72297cdb8e512f06441cbb6f1b451a6a75a62aad",
+  "script_sha256": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+  "manifest_sha256": "7822d3c197b20616c926738007d653508b68218dffca5f2362654f66b834bf3b",
+  "artifact": 15771031643,
+  "zip_sha256": "0b67a4a9a0a262ebb80f70548000ce6593e6dfb7ab7bf2c22ef56db0241530d4",
+  "archive_bytes": 368969,
+  "expected_points": 15
+}

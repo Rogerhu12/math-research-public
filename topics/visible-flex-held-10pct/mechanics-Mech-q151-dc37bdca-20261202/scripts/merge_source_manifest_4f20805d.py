@@ -96,6 +96,8 @@ RECEIPTS = (
      ("batch53_H060_out30_actual_M24_and_M28_successor", "batch53_a30_actual_original48_K81_two_sides_prepared", "batch53_fixed_amplitude_47_actual_fields_source_angular_prepared", "batch53_D150_H150_ten_feasible_competitors", "batch53_H080_soft_M12_fixed_only_helper_removed", "batch53_four_actual_source_followups")),
     ("extension_progress60_hand_successors_and_resolved_M11_low_anchors_4f20805d.json", "b078ed58b352f4239d28aab40b7758ae7e91629bbb86d7c0ab512e8cee7ad836",
      ("batch54_five_remaining_actual_followups", "batch54_H040_fixed75_actual_K16", "batch54_H060_fixed80_actual_M20", "batch54_H080_soft_sync_actual_held_and_two_releases", "batch54_native_sixteen_actual_endpoints_read_prepared", "batch54_H010_actual_K57_and_membrane_location", "batch54_H060_M11_low_M_axes_passed_full90_remaining_peak")),
+    ('extension_progress61_actual_hand_neighbors_and_phase_geometry_4f20805d.json', '875ee58cc31f1b9cfae6ab43818f48d740d194e2c9ca8c46d19cf2b99c13dec2',
+     ('batch55_four_actual_held_neighbors', 'batch55_contact_fine_pad_and_material_phase_followups', 'batch55_H_D_47_actual_source_angular_fields', 'batch55_H060_original_F15_actual_cycle', 'batch55_H_D_five_true_F5_first_states', 'batch55_H060_M7_actual_angular_and_M11_low_reads', 'batch55_two_M7_well_JSON_only_recovery', 'batch55_H010_actual_membrane_location', 'batch55_canonical_material_geometry_and_polar_reader', 'batch55_execution_and_rules')),
 )
 
 
