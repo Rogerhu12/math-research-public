@@ -11,3 +11,5 @@
 R20/R21的真实BF/CM成分输入仅给已说明的零化、转移障碍及消失阶下界。固定5-torsion迹一标记和留数常数已在R30证明；当前检查原低矩、固定残域的精确AS读数、不同辅助层的实际分布，以及full p-adic CM角色的全深Fitting/原局部互反接口。未审完材料保留在notes。
 
 R36已证明配对ratio层的实际reference G是E685/E1095的整MW群环基，全部这些层的通常p-primary Sha为零。原F在这同一个基下的augmentation一次坐标仍未知；全rank增长和范数满不能替代此指定坐标的低阶非消失。
+
+R37已消去实际paired平方中的companion周期与log指数：同一个真G基下K_d(0)=unit·ι(Z)²在整个O[P]成立。当前必须控制这个原Z的I/I²坐标；参考点自身为基及非平凡character不为零，均未证明此一次坐标在无穷p上存活。

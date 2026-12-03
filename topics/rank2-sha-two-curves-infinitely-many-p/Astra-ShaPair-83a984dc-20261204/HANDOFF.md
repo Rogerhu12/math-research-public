@@ -39,7 +39,7 @@
 - R25/R32：finite determinant和原first jet的usual维数蕴含仍成立；新R32把单inert q的原Hall投影精确化为根数−1的中心L值，故其char0恒零。所有k<p的B_k无条件被p^{v_p(q+1)}整除，B1/B2 content恰此阶，单inert低矩不能再作临界秩区分。其余Gaussian辅助需独立分析。
 - R26：约束扩到任意Gaussian辅助。已刊squarefree筛给≫X/log^(3/2)X个split ℓ，其ℓ−1奇部仅含避任有限集的普通素数。若原目标失败，同一整数环两行均有(σ−1)^3W_d=128C f_d(Sℓ)，W_d整；尚未证明这些真三差整原像不可能同时存在。
 
-- R30：原函数的固定5-torsion迹一标记与留数给D_d/λ=c_d barλ−b_ray，c_d≠0经两prime field完整精确证书。筛族有无限同一ordinary p、同一素位使两原相关同时非零；μ4平均另有更强固定ray公式D_d⁴/λ=c_d⁴(barλ+1)，对每个充分大ordinary p给无穷真实双admissible辅助且所有p上位同时unit。剩余Hall平凡投影、原B1/B2仍未付，不能认作usual成功素数。
+- R30：固定5-torsion标记的精确相关D_d/λ=c_d barλ−b_ray；μ4平均为c_d⁴(barλ+1)。已付常数非零、无限共同研究p的相关unit及每大ordinary p的双admissible ray。剩余Hall/原低矩未由此去掉。
 
 - R33：split λ、p|Nλ−1、p>(Nλ)^0.67的真全部Hall平均，两行在同p同位为unit，且任一普通轴/惰性位的辅助Frob均非1；已付峰值、Gaussian短积计数、范数、固定+1素族。p的分裂型未预定，原B1/B2和I阶≤2未证。
 
@@ -51,6 +51,8 @@
 
 - R36：配对split ratio的实际reference G经同一quartic下降到E685/E1095；真Hecke norm为单位倍固定rank1生成元。通常Selmer整控制与modp socle直接证每个p^e层MW各CM轴由该G生成、原层通常Sha[p∞]=0；已刊BT4.4再给各primitive简单零及全Sha有限。原F仍有待算的I/I²坐标，未推出两原成功。
 
+- R37：在R36真G整基写原P′F=Z·P′G，aug Z=0。完整p-root mean给H_F=unit·ι(Z)H_G；非平凡character处H_G均非零由unramified log/有理primitive点证明，不需log单位。原R14平方与literal原grid trace零遂给全O[P]中K_d(0)=unit·ι(Z)²；原Z的一次增广坐标仍未证低阶。
+
 已核具体类群、finite-complex与R31实际几何/局部输入；其他塔/高度稿仍存notes。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无满足原usual有限性要求的无限素数见证。**
 
 ## 同步与环境
@@ -60,8 +62,8 @@
 - 终端及满盘曾中断，已发表结果均保留远端。21:37运行时重置清空`/tmp`和`/dev/shm`后，在原工作区重建极小shallow/tree-filter部分clone；公私真实pull成功，三份规则blob均未变。新的研究稿由代理备份恢复，未删除其他会话文件。评论曾触发secondary限流，退避后补发。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: 12cbccd9b35fb547891f5dbac094e0f6450ea347
-public_pull_utc: 2026-12-03T22:00:29.728443+00:00
+public_read_commit: 1acdf8ef683e8e32089dba4a78a7886962e42f52
+public_pull_utc: 2026-12-03T22:05:16.578678+00:00
 private_read_commit: 1c72c67aa8b23eaa022f515c1237f5d9b44162fd
 private_pull_utc: recovery pull completed and collected 2026-12-03 before 21:46:45 UTC
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
