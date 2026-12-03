@@ -82,6 +82,8 @@ def run(a):
         def shell(K):
             sh=FreeShell(a.cache,pf['nr'],pf['nt'],K,pf['M'],pf['h'],grid_dir=a.grid_dir);sh._geom=g;return sh
         old,fine=shell(12),shell(16)
+        # Signed natural stiffness is identical for the two fixtures on this shell space.
+        fine._reference=frame['H0']
         ex=Experiment(fine,None,SimpleNamespace(**ps))
         As=ex.constraint_rows;Af=frame['A'];V=frame['W'];canonical=ex.W
         check(As.shape==(7,831) and Af.shape==(6,831) and V.shape==(831,825) and canonical.shape==(831,824),

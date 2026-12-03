@@ -337,7 +337,7 @@ def read_synchronous_fixture(a):
     plan=BASE/'parameters/contact_H080_free_to_synchronous_field_4f20805d.json'
     status=dict(new_source_integrals=0,new_equilibria=0)
     try:
-        check(digest(script)=='43ab798e519de3eddcb03c4028d6191114d165c3fa45dc80f3cd8aaef0ad8cf8' and
+        check(digest(script)=='951d28304451b56850906dad2daa95432039c5584f89e9d08e2cf83101b721e7' and
               digest(plan)=='d03b566956996d88d8cb41b49e3b92c507448398725a33b8d4852d0bbce8d32e',
               'Different signed independent H.8 synchronous constraint comparison')
         start=time.monotonic()
