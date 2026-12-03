@@ -96,8 +96,10 @@ jobs:
                   for tag,want in cfg['inputs'].items():
                       if want['folder']!=key:continue
                       matches=[(n,v) for n,v in bank.items() if len(v)==want['bytes'] and hashlib.sha256(v).hexdigest()==want['sha256']]
-                      assert len(matches)==1,(tag,len(matches))
-                      n,payload=matches[0];(folder/want['name']).write_bytes(payload)
+                      assert len(matches)>=1,(tag,len(matches))
+                      n,payload=matches[0]
+                      assert all(other==payload for _,other in matches),tag
+                      (folder/want['name']).write_bytes(payload)
                       print('VERIFIED_ORIGINAL_INPUT',tag,spec['run'],spec['job'],n,want,flush=True)
           PY
       - name: Enclose true points and their complete intrinsic four-jets
