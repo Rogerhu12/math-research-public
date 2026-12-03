@@ -84,3 +84,5 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 - 新完整Codazzi图见[e3e64证明](results/R938-a-complete-clamped-scalar-Codazzi-chart-for-the-two-true-rims-of-the-mixed-bridge.md)：新桥可同时使用所有固定端迹偶频和均值，需实际强Gauss解及单盘全rim位置/框匹配。原W=.9模板严格排除，不能发旧a91或仅σ后继；选新g之后固定同g做精化。
 
 - **负转平的真实几何已补齐：** [55b412完整证明](results/R938-a-true-noncircular-negative-shoulder-crosses-to-a-developed-flat-cone-with-its-normal-tube.md)给同一原.5肩后一次选新p的真K=0跨越、非零shear和平锥全XYZ及短法管。当前新闭桥设计优先消费归档.10实际入口；该证明是可用替代输入，不得只继续扩展条件性局部结论而回避完整Gauss/闭帽。
+
+- **首次完整外域官返成功，未达等距：** [47016611888完整记录](notes/2026-12-03-actual-complete-exterior-and-its-full-harmonic-leaf-return.md)：5376旧点保留、全22228投影，19969/38582外域及双真实rim，H/全部18614正则PL高度单圈、21整叶；H=.1请求log-Gram7.9577，仍大。真正接续def0网格到±.015形成全补域，或直接从3e53旧H取方差/adjoint；旧外H/投影0重做。新材料计算与negative-shoulder run仍在列，完成标准未过。
