@@ -5,12 +5,11 @@
   "level": "P-F24-L24x32",
   "mode": "cycle",
   "label": "serial-D150-h060-P-F24-L24x32-46962873926",
-  "at_utc": "2026-12-03T03:42:08.359355+00:00",
-  "elapsed_s": 15196.447982214,
-  "process_returncode": null,
-  "output_lines": 1506,
+  "at_utc": "2026-12-03T03:42:56.970387+00:00",
+  "elapsed_s": 15245.059011537001,
+  "process_returncode": 0,
+  "output_lines": 1507,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 45.407172203063965}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 47.82026195526123}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 1, \"elapsed_s\": 47.97202444076538}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3500, \"states\": 1, \"elapsed_s\": 50.830718755722046}",
@@ -25,7 +24,8 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 3500, \"states\": 1, \"elapsed_s\": 84.26056694984436}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 88.05571007728577}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 90.4051923751831}",
-    "{\"event\": \"native_polish\", \"iteration\": 1, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 212.000586271286}"
+    "{\"event\": \"native_polish\", \"iteration\": 1, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 212.000586271286}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 45.46875, \"C_mm\": -1.1729904368137804e-17, \"native_U_J\": 0.0456903059452326, \"state\": \"e74062589189c6749395e0feb8d7ac99e4164b309dcd45dfc19b3f8890370ff2\", \"predecessor\": \"2391b62f45a396e77e3d91222c2555fe879dc2f44985103e3806e37b898c175a\"}"
   ],
   "status": "progress only; not acceptance"
 }
