@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 13:19 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 13:39 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -81,4 +81,6 @@
 
 宽腰从8e52的同一完整位置继续，新的空间可变凸组合在8次LP/48次真实试验中接受3步；完整细图的最优共同度量误差为.056381708（均值共同为.065379333），全相位.119484158，曲率3.485655572，.306乘曲率仍大于1。连续位置构造保直径<3.047240、腰见证比例>.305949；有限正横截余量仍须升为全域证。现接新ff3417完整位置和有精确球域的双向仿射Cartesian坐标，继续处理真实度量与曲率，不能把已有球界当reach。[三步完整实返](notes/R938-the-three-accepted-spatial-convex-updates-of-the-complete-wide-sphere.md) · [仿射位置空间](results/R938-signed-affine-Cartesian-variations-inside-a-single-global-ball.md)
 
-真J12口的第六完整计算已使301圈角均Gauss≤3.155e−15，剩余Gauss峰1.557830/RMS.405620；完整正盘的剪缝约2.077e−13，但ℓ/n缝.08515047/.03936558、两路位置差.47047569、极点散布.32625804均未闭。试验发展D3.803286也不能支持宏幅目标。新的固定p硬双迹图用一条实际平方根积分精确付掉全部径站均值，末迹只剩一个二次标量；正根须在全径严格保持，非零Gauss、正盘与真实开发仍须联合解，并允许改变实际桥长与盘大小。[全口实返](notes/2026-12-03-true-J12-free-mean-gauss-shoot-and-whole-robin-disks-actual.md) · [硬双迹精确均值空间](results/a-fixed-meridian-hard-trace-annulus-solves-every-angular-mean-gauss-equation-with-one-quadratic-scalar.md)
+第六次真口Volterra已消每圈均值；[第七次硬双迹六种真实尺寸](notes/2026-12-03-six-fixed-meridians-with-actual-hard-cap-traces-and-the-radial-mean-gauss-roots.md)继续在五案找到通过15785积分节点的正根号分支，端平方残差≤3.11e−15、完整非零迹约1e−14；真实连续正根号和近似盘的n均值缝仍分别计。原长候选Gauss RMS.480949/峰2.075024、κ6.335987、径纬位差.452544、试验选点D3.829375；缩至桥.74/盘.86虽Dpair3.098384，Gauss峰却24.403、κ15.349，全部实体仍未闭。保持同一物理M/p的细读与另行再闭矩/标量已分开记录。后继改变真实正盘边形和全经向曲率分布，不能只重复缩旧盘或三个小步。
+
+[偶单谐的完整精确极盘](results/an-exact-even-single-harmonic-polar-cap-with-variable-gaussian-curvature-and-both-normal-balls.md)在明确的全参数盒给出正则极、全部角Gauss/Codazzi、全盘嵌入、.35<κ<1.4和每个有序盘内点对的两法球。它允许真正变化的K与真实二形口，整桥及跨片正常球、闭族宏幅/异像仍需另做。[固定p硬双迹空间](results/a-fixed-meridian-hard-trace-annulus-solves-every-angular-mean-gauss-equation-with-one-quadratic-scalar.md)和[W的有号全腰至极恒等式](results/R938-a-signed-curvature-gradient-balance-for-a-complete-waist-to-pole-annulus.md)提供完整剩余方程与曲率梯度积分门，没有把近似解或局部正盘当作本题完成。
