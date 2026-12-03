@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 02:04:32 UTC / 6ea3a6b3f2103d66241d69cd03e212c2f3081fb7**。
 私库最近实际终端 pull 为 **2026-12-03 02:04:29 UTC / 7ef212215fa84ad8b695985af2f78512694cedcf**；QUEUE本会话2026-12-02进行中。
-root官读native47014992968/job143942121743：02:04:30 pull、02:04:31 NFF即rebase、02:04:32双README未变、02:04:34 push3e7a59ca；art15677292698/ZIP35aeb113，科学0。下次≤03:04:32 UTC；旧x64重试143936574758待返。
+root官读native47014992968/job143942121743：02:04:30 pull、02:04:31 NFF即rebase、02:04:32双README未变、02:04:34 push3e7a59ca；art15677292698/ZIP35aeb113，科学0。下次≤03:04:32 UTC；02:39已首发main小时请求47021485049（71d92f），2:41 queued，未冒actual pull；旧x64重试143936574758待返。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force；根8只小UTF8 API发表。无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-the-complete-positive-end.md)及其中所有archive链保留全部旧哈希/成本/失败；open全历史有效。active log-2026-12-03.md，旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含于外时不相加。
 
@@ -37,10 +37,12 @@ eebd5[固定宽位置闭合](results/R938-a-fixed-width-physical-two-jet-polar-j
 
 ## 全传递材料与正G
 
-signed e957的h47/400严失厚/h1/200初管过但终oval禁例；bounded46996977084/c1515f大步I3仍346962且κD/10样1.27370，无cross。旧inverse49slice/18path/ff0c不重。
-有限SL2叶7d842的paired微降只I3~1e−8/I5~1e−6，不链微步。5de627全肩43/75/123格B2相对增益~2.2e−7，末dual2.278e−7仅浮求积，控制0099bad8等留。51e5全肩连续预算已证。
-b91244[释放真极参数伴随](results/R938-releasing-the-spherical-scale-angle-and-first-mode-amplitude-in-the-cubic-and-fifth-residuals.md)给d/x核、15态端角和Jd链、三waist Schur、首模自由幅及真R_j=−I_j/a_e导数；原weak窗完整保留。87fd首47013205038/3e6e08e给新共同线性fraction.802318，plan dac95ec6，但新probe读整数键KeyError('3')，0接受新材。66688/6ed6/9278真恢复run47014082535/job143939045132待返，八数组同一、初LP/adjoint0重复，新lower/upper先存，再真D/κ/原weak窗/四残差；不把线性预测当80%实际改善。
-R935旧J4/J8非正。新5fde/46997806643/506ff682有两独立全域(.5,2)G，d3 00bc93d1/LC24630e5f，但Gauss8.47997/Codazzi23.99976/full25.19006失败。18472/f542/8eb4首run47004863786/job143907123128待返，冻真G/LC、Gausscofactor校准/96幅/51弱矩/四真弦；全时分子30阶后全系数冻读XYZ/缝/极。四弦不是初D，未闭。旧有限预算/角损失/时间多项式只能恒定的证不重。
+旧signed/bounded/51弱窗预算的实际失败、所有源/控制/费用保archive；不重49slice/18path/微步或只升分片。b91244真d/x/a_e全伴随与waist Schur已证。87fd首47013205038/3e6e08e只给线性fraction.802318，plan dac95ec6；KeyError('3')前0接受新材。66688/6ed6/9278真恢复47014082535/job143939045132，八数组同一、初LP/adjoint0重复，新lower/upper先存，再核四障碍、原weak窗、实际D/κ；不把预测当80%实际改善。
+R935旧J4/J8非正。5fde/46997806643/506ff682给两全域正G，d3 00bc93d1/LC24630e5f，但Gauss8.48/Codazzi24/full25.19失败。18472/f542/8eb4首47004863786/job143907123128待返，冻G/LC，96幅/51弱矩/四真弦，末冻全时节点及XYZ/缝/极；四弦非D，未闭。旧预算/角损失/时间多项式恒定证不重。
+
+## 待实返后直接消费的代码
+
+fd53dd真极端恢复：锁244末field/position/single-disk三个SHA，0旧BVP/肩积分，独立sphere验证后只新.04与整flat外rim六jet；2141b8真实联合凸形状：只9baa整补域H+force，真保护/凸包D不增，同时J/κ/ordered弦；记录有限对偶λ供失败后改实际锚或基。均已main、尚无后态配置/运行，等对应唯一首返。57d4固定宽闭图位置后处理已读，exact正加可收紧全域界；粗系数Gram界≥1不能认证阈值。
 
 ## 持续执行
 
