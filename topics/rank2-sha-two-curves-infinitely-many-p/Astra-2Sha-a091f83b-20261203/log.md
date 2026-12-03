@@ -189,3 +189,7 @@ R40原普通Lang9e4183f6a1ea04fdc37caaf5b1ed0c90815a5660已发。根逐式核loc
 R41推06d252fb2a02e967858cb39a344e7ac2947c0449，初次pull超时后再pull成功，读规则1b5d92f344734c498b98e0f7f12511c24415980c；根已全文读母题weight-p²首位R1082并核两个原source的单位transport。R42 API推921c411688aa3424628c87bd481692f8b4697d46，完整PT的原signed线零homotopy、usual中心与奇kernel均已读。三issue回执7379361019/7379361708/7379362053。
 
 R43推c05b380a37ab80eb6e7085ee5b70f2db2d172b49，真实pull读37ee3fea16faf00dc031eb5ee3b85eecde798617，规则无变。根逐式核全h exponent factor、正规闭包upper bound、ψ_n转换、真正等特征截断、LT norm及tame下降。R44根全文读并核原rectangular Euler、Y²W=Norm、Sah和canonical étale lifts；已亲读Katz wittchar25.pdf Lemma1.1及§3完整证明，不用直觉替Swan等式。主目标仍未解决，继续完整反轴与分离一次权及rank0块的实际全局消元。
+
+## 2026-12-03 21:21:32（台北）
+
+完成R45正文及同一普通高度pencil比较。亲读母题R40 §3–4、#17 R9 §4；注册证明直接引用，不复做广义Jacobian高度。R43/R44在#16/#17/#14评论7379655713/7379656068/7379656399同步。新读BLV原文p.2满像假设，已记文献现状；不满足于CM曲线。继续原固定有理函数的两素Fourier读数及惰素有限Kummer首break。

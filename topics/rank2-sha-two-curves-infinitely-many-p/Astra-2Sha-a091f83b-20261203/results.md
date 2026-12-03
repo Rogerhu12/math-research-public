@@ -94,3 +94,5 @@
 - [R43：全精度原Robert检验的兼容Witt惯性](results/R43-the-all-depth-original-robert-tests-as-compatible-witt-inertia-classes.md)（c05b380a37ab80eb6e7085ee5b70f2db2d172b49）：深层等特征环、真范数过渡和角权下降给同一A¹上的兼容Witt字符；零惯性⇔基本层原乘积为p^h幂，全部零⇔原整X_d∈I³。任意精度非零足够，仍未给无穷非零。
 
 - [R44：全深普通原乘积与canonical lifts的精确分歧](results/R44-the-all-depth-ordinary-product-and-exact-canonical-lift-ramification.md)：原纯轴除Y²中心ν_d逐h给字面Kummer乘积。全曲线Frobenius值是同一原G的canonical-lift log/p与β_h的迹，明示单位不丢；Sah使restriction全h单射，Swan恰p^{h−v_pν}−1。étale trace保留proper线。ν的有限估价可检测，不需首位单位；无穷p仍未证明。
+
+- [R45：普通原反对角乘积与分离线性权](results/R45-the-full-ordinary-anticyclotomic-product-and-separated-linear-weights.md)：R45把普通原loc的aX²+bXY+cY²精确接到完整高度pencil：a=c，det(J)c=det(M)ν⁻，ν⁻=a−b+c≠0恰等价通常主部有限。全原矩形上的B(ℓu−ℓv)及ℓuℓv权逐h读取ν⁻及b，不丢p整除的分解指数；pure为零时混合项仍可检测。ν⁻与#14 Kθ′仅比较零集，不混同独立周期。无穷p的非零尚未证明。

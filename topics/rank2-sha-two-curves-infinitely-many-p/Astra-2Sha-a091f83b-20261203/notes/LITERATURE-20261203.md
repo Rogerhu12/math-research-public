@@ -38,3 +38,7 @@ M.Calonge Fabregat，[arXiv:2611.09192v1](https://arxiv.org/html/2611.09192v1)�
 D.De,D.Majumdar,S.Mondal，Relative p-class groups and p-Selmer groups，Journal of Pure and Applied Algebra230(4)(2026),108222，DOI10.1016/j.jpaa.2026.108222。[原文v1§2](https://arxiv.org/html/2412.13022v1#S2) Thms2.3/2.4与Prop2.7给指定除点域类群multiplicity与通常有限层Selmer的关系；[出版页](https://www.sciencedirect.com/science/article/abs/pii/S0022404926000538)。其对象随$p$变化，无水平上界。本会话新同场及全深推导与原刊假设分别列证。
 
 用户允许的TomasOrtega/RH固定提交尚未用于本会话证明；若用则核对Main.lean精确陈述与公理。
+
+## 2026-12-03增量：BLV反圆分主猜想的实际适用范围
+
+亲读[Bertolini–Longo–Venerucci, arXiv:2306.17784v2](https://arxiv.org/pdf/2306.17784)，2026-02-05，§1 pp.2–3，Hypothesis 1.1(3)要求G_Q在E[p]上的表示满GL₂(F_p)。本题四条Gaussian CM曲线的像在Cartan正规化子内，p≥5时不满GL₂，故不能由其Th A–C直接得到原τ的界。另原CM基域K=Q(i)与E的导子在2共同分歧，不满足介绍中(N,disc K)=1。换辅助虚二次域不消除G_Q满像失败。该文inert局部Th5.2采用BKO原局部结果；本会R42已保留相同已知局部输入。刊本DOI：[10.1007/s00208-026-03381-0](https://doi.org/10.1007/s00208-026-03381-0)。这项增量未提供无穷研究p的结论。

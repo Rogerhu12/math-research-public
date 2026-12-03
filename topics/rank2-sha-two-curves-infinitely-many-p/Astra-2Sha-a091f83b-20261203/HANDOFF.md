@@ -12,13 +12,13 @@
 
 开工已检查arXiv原文、已发表文献、作者稿及公开GitHub、Hexagon、Zenodo、openai/math；范围内未找到原横向问题的完整证明。精确版本与检索见notes/LITERATURE-20261203.md；未检得不等于不存在。
 
-CLS I Th2.2须原临界值估价，II只给五曲线p<30000。Banwait 2609.08431v1的Lean主定理带未构造ClassicalInputs、Global.lean固定torsSqOverTam=1；Chang–Xiao 2611.38422v1是39曲线有限p计算。Kim 2609.15328v2要求非CM满像，SW2013不提供无穷p。Castella 2026-02-13稿仍需原广义Kato类非零。Calonge Fabregat 2611.09192的q_p=q_∞仍为猜想。RH/Dirichlet GRH仅按Lean主定理范围使用，不升为任意数域GRH。
+CLS I Th2.2须原临界值估价，II只给五曲线p<30000。Banwait 2609.08431v1的Lean主定理带未构造ClassicalInputs、Global.lean固定torsSqOverTam=1；Chang–Xiao 2611.38422v1是39曲线有限p计算。Kim 2609.15328v2要求非CM满像，SW2013不提供无穷p。Castella 2026-02-13稿仍需原广义Kato类非零。Calonge Fabregat 2611.09192的q_p=q_∞仍为猜想。RH/Dirichlet GRH仅按Lean主定理范围使用。新核BLV2306.17784v2要求模p满GL₂，Gaussian CM不满足，不能由其主猜想得本题水平界。
 
 DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima II RNT11,79(2025)的BGK常数单位与原二三矩比较未付。BHTY2408.13932 Th1.5只控制原inert Rubin系列μ，不控制增广零阶。compact笔记b5a23c3...仅否定反向compact满射，不能把char长度当modS维数。
 
 ## 已发表的原对象比较
 
-逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R44已发表或随本次单篇提交。
+逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R45已发表或随本次单篇提交。
 
 - R1–R15：共同除点域、通常Sha全深度比较、固定联合级数、双互反、整双Frobenius及低Mellin原标记算子已付；原指定系数跨p非零未付。低阶jet不等于完整p曲率或长截断整性。
 - R16–R19、R22、R25：四个实际mixed高度在适用p为Qbar线性独立；原交叉U=ε^−15360，完整卷积R_30003(Z+C)^4。真BSV/Katz测试、第二CM支和四中心全部零已付；共同除参晶格仍有二维缺口。R18素集是R16子集，不误称不交。
@@ -38,17 +38,19 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 - R43（c05b380a37ab80eb6e7085ee5b70f2db2d172b49）：各h原D_{n,h}按范数为基本层的restriction；高层导子<(绝对e_n)后在真等特征环给同一A¹上的兼容Z_p Witt字符。零惯性⇔原D_{h+1,h}为p^h幂，全部零⇔原整X_d∈I³。任何精度非零可证通常有限；跨p非零未付。
 
-- R44（本次）：普通原pure除Y²中心ν_d的全hKummer乘积、canonical-lift log G/p完整迹及Frob单位均精确。Sah保证全h单射；若v_pν有限，每mark的Swan=p^{h−v}−1。原étale[π]trace排除proper歧义，固定U仍被Frob投影杀；无穷非零未付。
+- R44（14bfe8b980a751b5a0bbde06458a95dec4b8e146）：普通原pure除Y²中心ν_d的全hKummer乘积、canonical-lift log G/p完整迹及Frob单位均精确。Sah保证全h单射；若v_pν有限，每mark的Swan=p^{h−v}−1。原étale[π]trace排除proper歧义，固定U仍被Frob投影杀；无穷非零未付。
+
+- R45（本次）：原普通loc=aX²+bXY+cY²有a=c；完整高度pencil给det(J)c=det(M)ν⁻，ν⁻=a−b+c非零⇔通常有限。ν⁻=2(1−χ/π)ν_pure−b；全原矩形的反对角二次权及分离一次×一次权逐h读取ν⁻、b。pure退化时保留混合检测；跨p非零未付。
 
 ## 当前推进
 
 继续证明无穷p上min(τ137,τ219)=0或原Lang–Witt系统至少一个非零。全深惰/普通公式保留同一原函数、精确norm与所有p^h，避免把目标加强成首位单位。R43全深惰性Witt类及R44普通全深公式均已付，未得跨p非零不当作完成。
 
-#17 R26的固定项数算子收缩已全文读，保留boundary与原外φ；#14 R52是anti Serre–Tate导数，R40是单barπ轴，不在未证明的比较下混用。#17 R16（7a32a4bb...，平滑校正8c8a7824...）已把原中央平均任意非零接到通常有限性，无须单位。
+#17 R26的固定项数算子收缩已全文读，保留boundary与原外φ；#14 R52是anti Serre–Tate导数，R40是单barπ轴；R45现给精确pure/mixed桥及anti零集比较。#17 R16（7a32a4bb...，平滑校正8c8a7824...）已把原中央平均任意非零接到通常有限性，无须单位。
 
 ## 规则与真实pull回执
 
-最近成功真实 pull：公开 5f460e9ab16fdc5e2bf367b937ff14e4475b2347（台北21:10:09）；私库 043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（20:51:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
+最近成功真实 pull：公开 3623fec151d12020ea28f6b46f640fef6d569ba7（台北21:27:33）；私库 043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（20:51:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
 
 副本在/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。20:13–20:50环境停机期间用Contents API逐篇发表，记录见log。恢复后保留重复R34本地3bdc070b...在原分支，从已发表基点建整合分支并真实pull；私库确认无git进程后清掉旧index.lock，启用cone sparse index及仅根文件，两库第一次重试均成功。
 

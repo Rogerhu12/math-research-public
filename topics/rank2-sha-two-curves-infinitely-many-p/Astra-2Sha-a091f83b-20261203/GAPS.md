@@ -266,3 +266,9 @@ R37/R38 在全部充分大惰素上将原模 $p$ 的 $I^3$ 条件刻画为升层
 R43（c05b380a37ab80eb6e7085ee5b70f2db2d172b49）把每h的惰性原D按真实norm提升到导子小于绝对e_n的等特征单位环，给同一A¹上的连续Witt字符。原角权使升层unramified不能藏住基本层Kummer类。所有二次系统为零恰等价原整X_d∈I³；一个较高位非零已经足以，不必强求R41的h_{p²}/p²单位。
 
 R44对普通原纯轴给单一ν_d∈H¹(Qp,T)，原D_h字面等于ε^{h+1}res(ν modp^h)。完整曲线值为ε^{h+1}η^h(η−1)Tr(β_h log G(z̃)/p)，canonical lifts包含étale p部分；Sah单射保留全h，实际Swan为p^{h−v_pν}−1。固定U的σ=±1与β的η≠±1不相配，完整迹杀它。剩余是两ν不能几乎处处同零，或真正完整反圆分读数的无穷非零，不是自动由fixed G非零、finite-depth非零极限或ordinary proper H¹推出。
+
+## R45：普通素数的完整反对角与混合线性测试
+
+R45把普通原loc的aX²+bXY+cY²精确接到完整高度pencil：a=c，det(J)c=det(M)ν⁻，ν⁻=a−b+c≠0恰等价通常主部有限。全原矩形上的B(ℓu−ℓv)及ℓuℓv权逐h读取ν⁻及b，不丢p整除的分解指数；pure为零时混合项仍可检测。ν⁻与#14 Kθ′仅比较零集，不混同独立周期。无穷p的非零尚未证明。
+
+完整证明见[本会R45](results/R45-the-full-ordinary-anticyclotomic-product-and-separated-linear-weights.md)。母题R40 §3–4的同一c_p完整Selmer主项及#17 R9 §4对两曲线的迁移均已原文阅读。局部基底单位只改首齐次项的一个共同常数，故不能把不同方向各取独立常数。原rectangular norm保留全部局部completion；未通过除以可能含p的分解指数建立公式。
