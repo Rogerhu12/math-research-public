@@ -155,3 +155,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 多中心全局原函数的算术性
 
 [R1120](results/R1120-the-original-euler-primitives-lose-arithmeticity-at-every-second-gaussian-center.md)排除了原Euler primitive在第二Gaussian中心的全代数Taylor展开，且积分常数/图像torsion不救正次项。这关闭同一D^(−e)J直接套多中心容量的方案。保持未解的是balanced CRT或差分方程的共同全局代表，其局部principal parts、代数参数兼容及正净容量都必须另证；不得用分别重新center的函数冒充同一个全局曲线。
+
+## 真实类群长度已压到允许的最小值
+
+[R1121](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md)用固定p的底cochain Heisenberg域，证明原R1093真辅助族有正密度使s=h−1、最大块b≤1。这已支付R1119所需的小块选择，并给原指定完整角色的长upper轨。R1093 h≤2 iff whole Sha[p∞]=0与J判据于是成为精度一的双向证书（成立时正密度）。真正剩余的是无穷p上h≤2或别的whole有限性输入；长轨p−o(p)本身允许每个p都h≥3，不能宣称目标已近乎完成或用任意角色非零替代。

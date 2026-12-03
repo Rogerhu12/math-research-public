@@ -45,3 +45,5 @@
 - 2026-12-03 21:52:28 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1119，同读R1082实际两log整格和R1093(7)–(10)的原底单位指数、ambiguous-class生成。global unit norm的Kummer corestriction与Artin transfer逐式相同，所有ℓ地方p幂残余及p地方定义杀类；full Fp空间后才延k，避免虚拟k根扩张。TC的Frobenius共轭块限cyclic strict kernel；U2的j≥2确只使B模p零，余为原upper。修正上一日志时间为R1118实际pull/push时间21:50:24。新Heisenberg/Cheb小s构造仍双审，未入结论。
 
 - 2026-12-03 21:54:34 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1120，直接从Nesterenko原publisher landing点击有效英文PDF读Th1（旧hash重定向未当读完）；手核E6′(i)、dτ/dZ及C的准确尺度。isogeny两投影在fine cover内点étale保代数formal parameter；L最高C^e项与微分杀常数排每个正次系数全代数，periodic rational cusp contradiction闭合。多中心Th2.8算术假设保留；Gaussian差分和balanced CRT不在排除范围，继续实际净容量。
+
+- 2026-12-03 21:58:21 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根与usual独立全审R1121：TC_F深块→实际两层M满商，Sah杀inflation H¹/H²，p处满tame Δ杀unram Frobenius而使Z全层strict；ℓ底inertia由原unit-residue测试排、ambiguous prime杀Frob。全局z1 cup b−η cup u的局部式、extra radical cyclotomic-isotype分离、commutator保持两Artin测试及精确p深度均付。平方Frob的实skew增量与h−1×h矩阵det每变量次数≤2给所有h，不偷假u有c奇偶。根直接读R1082指定central-twist(8)(9)及终段、R1093(10)，确认density-one和liminf量词；旧Heisenberg是D4/Kato，非本原Hall类群。精度一J双向证书已付但跨p成功未付。

@@ -13,9 +13,11 @@
 
 5. **实际解析秩一忠实点格的新门。** [R1118](results/R1118-the-original-faithful-hall-class-has-the-exact-relative-point-lattice-index.md)把原Hall权一z_H的真实O指数精确写成d_eta=e′_eta+length whole Sha′_eta。R1082解析秩一族有无界p，且各d有限；须证无穷这些p有d≤1，即原二阶矩J模p非零，由R1091给whole基域Sha[p∞]=0。两处各一π已精确抵消，不把主猜想的归一化迹除以p。惰p的原division单位s满足min(d,p−1)=min(s,p−1)，可寻同一个单位的模p本原输入。解析族与R1093额外Artin测试的相交、以及任何跨p的d上界均未声称。
 
-6. **同一完整角色的实际upper轨已有定量损失界。** [R1119](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)给n−r≤min(b,p−1)，n=max(0,p−1−s)，其中s=length TC_F、b最大块、r原Hall在全部p地方的模p轨长。首导零令所有r均在真实upper坐标。须在同一允许辅助族压小s、b；全upper零才迫Cl(F)的p-rank≥(p−1)/2，原坏p的terminal D/J零不足以触发该下界。固定p的Heisenberg governing-fields选择尚未核完，不记为已证。
+6. **同一完整角色的实际upper轨已有定量损失界。** [R1119](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)给n−r≤min(b,p−1)，n=max(0,p−1−s)，其中s=length TC_F、b最大块、r原Hall在全部p地方的模p轨长。首导零令所有r均在真实upper坐标。须在同一允许辅助族压小s、b；全upper零才迫Cl(F)的p-rank≥(p−1)/2，原坏p的terminal D/J零不足以触发该下界。R1121已证明固定p的Heisenberg governing-fields可在原正密度族达到s=h−1、b≤1；所以下一步不能再停在压平类群，而需无穷p的h≤2，或将真实长upper块与其他全局约束结合。
 
 7. **同一Euler原函数的第二CM中心路线已排。** [R1120](results/R1120-the-original-euler-primitives-lose-arithmeticity-at-every-second-gaussian-center.md)证明原D^(−1)J、D^(−2)J在所有不同Gaussian中心gi（含同一点的不同lift）均有正次Taylor系数超越，允许任意积分常数及torsion图像。故不能以搬中心获取同一算术formal curve的第二容量项。balanced CRT修正或Gaussian差分方程改变了ODE，其真实算术性与净容量仍待付；多角free syzygy短不等于指定local principal parts可短。
+
+8. **原相对类群最小长度已达到。** [R1121](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md)每个大惰p有真正密度辅助ℓ使T²C_F=0、s=h−1。指定fullω模p upper轨在密度一p有≥(7/8−o)p、某无穷序列为p−o(p)，但terminal J仍只在h≤2成功。whole通常Sha=0精确等价某原J在精度一非零，存在时同一族正密度。需跨p证明成功或结合原点格的其他输入；无任何uniform辅助密度假设。
 
 以下旧分支仍按原未解状态保留；完整旧说明与新证明链接均在上述归档，不重做已登记结论。
 

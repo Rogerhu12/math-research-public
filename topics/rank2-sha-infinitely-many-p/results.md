@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1121（已证明）**：[固定Heisenberg Frobenius使原相对Hall类群只剩长度一块](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md)。每个充分大惰p，原R1093真辅助族有正密度子族使T²C_F=0，TC_F≅k^{h−1}，原单位指数s=h−1。固定底strict/relaxed cochains给真实两层class-field lift障碍；额外split条件用cyclotomic type清，commutators保持两测试与p∥ℓ+1，惰Frob平方给全部实skew增量，relaxed额外列消奇偶缺口。R1119得指定fullω真upper轨p−h−1≤r≤p−h；密度一p有r≥(7/8−o)p，无穷子序列r/p→1。whole Sha[p∞]=0 iff某原J模p非零，成立时正密度；未给无穷p的h≤2。
+
 - **R1120（已证明）**：[原Euler一次、二次原函数不能在第二Gaussian中心保算术Taylor系数](results/R1120-the-original-euler-primitives-lose-arithmeticity-at-every-second-gaussian-center.md)。同一conductor800 J、原X=C(τ−i)/(τ+i)、D=X∂X，e=1,2的D^(−e)J在任意gi≠i及任意积分常数下，至少一个正次代数参数系数超越。Nesterenko给C超越；搬至新中心的L=(AC+Bx+Ex²/C)∂x，微分后最高C^e系数迫若全系数代数则Y为多项式，继而非零cusp differential成为周期有理函数，矛盾。故同一Euler primitive的多中心容量不能直接使用；未排balanced CRT或Gaussian差分解。
 
 - **R1119（已证明）**：[相对类群的深度界定原完整角色上端的模p损失](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)。同一R1093真Hall单位，令s=length_B TC_F，b为最大π块长，n=max(0,p−1−s)，r为所有p地方的真实Kummer轨长；则n−r≤min(b,p−1)，故r≥max(0,p−1−s−b)。norm-one与ℓ处底单位p整除使全局strict Kummer kernel杀extended/ramified ideals，双对偶落在TC_F的共轭块。Hall首导零使该整个模p轨只在真实upper坐标；全upper零迫同一Cl(F)_χ的p-rank≥(p−1)/2。尚未给无穷p上小s，坏Sha仅迫末端零，不能套全轨零的下界。
