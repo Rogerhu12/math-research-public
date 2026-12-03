@@ -188,3 +188,8 @@
 [Volterra共同经向](results/a-free-meridian-volterra-chart-eliminates-the-whole-angular-mean-gauss-and-selects-its-positive-cap.md)由完整给定n解p,v,M,Q,L；两Codazzi与每个真实半径的平均Gauss恒成立，剩完整零均值Gauss和真实端口匹配。P,V决定真材料正盘R/α；真闭左圈使平SE3连接在整柱单值，全部三迹给C²缝。
 
 [跨赤道完整正盘](results/positive-round-material-caps-with-small-shear-extend-across-the-equator-and-fit-expanding-outlets.md)在半转类证明任意0<α<π的局部小剪切Robin分支；包括半球、扩张的出口。证明逐模消核及指数0、极点与完整正盘真实嵌入；不假定当前J12口在定量邻域内，不省全圈和标量匹配及全闭厚度。
+
+
+## 2026-12-03 · 新真实J12原材料完整出口
+
+[真实四次领后的全原标三形和位置](results/R938-a-certified-full-original-material-J12-rim-after-the-quartic-bridge-collar.md)47108500588：全96新残差盒，3×1025明确二进制三角系数，真实整周C0界8.342272e−5/3.231089e−6/2.503168e−7，另有256原标真实六jet区间。仅新增.028，0重复旧肩74/444、旧Cauchy、原bridge。原标签比较的局部合式仍可收紧；完整闭合尚待完成。
