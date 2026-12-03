@@ -8,7 +8,9 @@
 
 ## 原权一导数、二阶矩与横向非零
 
-[R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md) 将每个充分大惰性 p 的 whole usual 有限性等价为某原一素 κ_(λ,B) 非零，阶给指数界。[R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md) 用先于研究 p 的 full-m 完整纤维构造一个真实 K_ℓ，其每个 split 或 inert 非零主部都给原群指数，并降到 Q(i)(E[m]) 的明确整数 R_(ℓ,t)。[R1091](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md) 允许检测原 raw 二阶矩，阶 p^b 给 p^(B−⌈b/2⌉)Ш[p∞]=0；指定 x_ℓ=[𝔟/(m)]∈Cl_ℓ(Q(i)(E[m]))[m] 的 p 部分阶亦给此界。若所有 p|m 失败，则 A∈(σ−1)²V，R 的 m 次根须在所有 ℓ 处同时与 m 同余。[R1092](results/R1092-one-physical-unit-and-ray-ideal-work-compatibly-at-every-divisor-of-the-inert-degree.md) 把两个坐标收为一个共轭轨道，并保任意 d|m 的兼容，可固定 K_m 改变 ℓ。[R1093](results/R1093-the-original-relative-elliptic-unit-index-is-the-exact-relative-class-group-length.md) 精确把一族辅助素上的原单位指数识别为相对类群长度；二阶证书只需长度≤1。当前要证指定射线理想的非零素支撑无界，或原单位指数在无穷 p 足够小。任意非零类、整个目标商非零、复非零单位及固定 p 的辅助素密度均不付此命题。
+[R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md) 给 whole usual 有限性的原一素导数充要条件；[R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md) 将所有 p 放到一个 full-m 类。[R1091](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md) 的原二阶矩、指定 x_ℓ=[𝔟/(m)] 射线类，其阶 p^b 给 p^(B−⌈b/2⌉)Ш[p∞]=0。[R1092](results/R1092-one-physical-unit-and-ray-ideal-work-compatibly-at-every-divisor-of-the-inert-degree.md) 保任意 d|m 的兼容，两个坐标字面共轭，可固定 K_m 改变 ℓ。[R1093](results/R1093-the-original-relative-elliptic-unit-index-is-the-exact-relative-class-group-length.md) 在一族辅助素上把原单位指数精确化为相对类群长度；二阶测试恰要求长度≤1。当前须证指定射线理想的非零素支撑无界，或实际指数在无穷 p 足够小。
+
+[R1094](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md) 已给原最小非零平方自由步数=usual余秩−1；若原Div余秩2，真实三素类阻止所需重复矩下降。不得免费迭代高矩、以目标商非零替代指定向量，或以固定 p 的辅助素密度代研究 p 无穷。
 
 ## 原超奇异低阶候选已排除
 
@@ -176,8 +178,7 @@ stationary mixed inverse现覆盖nonuniform blocks，但cap subspace仍与该nor
 
 ### R1086 后的单一中央首位缺口（2026-12-04）
 
-[R1086](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md) 已把 E137 的两共振条件合为全部充分大惰性素数上的 $v_p(R_{p+1})=1$，并排除真实行估值3。对任意 $X$ 找到满足该式的 $p>X$ 仍未证明。无进位的 $j$ 若 $p
-mid j$，$R_{j(p+1)}$ 恰一位整除与原 $R_{p+1}$ 等价，不能靠增添权重提高成功机会。固定导子复中央值最终非零只排除数本身为零；不得替代其变素数整除频率。
+[R1086](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md) 已把 E137 的两共振条件合为全部充分大惰性素数上的 $v_p(R_{p+1})=1$，并排除真实行估值3。对任意 $X$ 找到满足该式的 $p>X$ 仍未证明。无进位的 $j$ 若 $p\nmid j$，$R_{j(p+1)}$ 恰一位整除与原 $R_{p+1}$ 等价，不能靠增添权重提高成功机会。固定导子复中央值最终非零只排除数本身为零；不得替代其变素数整除频率。
 
 ### R1087 后的生成元条件（2026-12-04）
 

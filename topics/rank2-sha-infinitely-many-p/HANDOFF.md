@@ -19,6 +19,8 @@
 
 ## 本次新结论
 
+- [R1094](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md)：原 raw 系统的最小非零平方自由步数为 usual 余秩−1，残差层为 strict Sel_p 维数，且真实有理惰辅助实现。原Div余秩2时真实三素类阻止所需重复矩下降；不能无限迭代二阶证明。
+
 - [R1093](results/R1093-the-original-relative-elliptic-unit-index-is-the-exact-relative-class-group-length.md)：对每个惰性 p 的正密度辅助 ℓ，原单位位于准确的一维 capitulation 商，其实际 π 指数等于相对类群长度；二阶矩非零恰指数≤1。最大整环 SSC 半单限制及完整导子因子已核。h≤2 本身等价原 Ш=0，不冒称新横向输入；仍需指定单位指数的跨 p 上界。
 
 - [R1092](results/R1092-one-physical-unit-and-ray-ideal-work-compatibly-at-every-divisor-of-the-inert-degree.md)：两个实际整数/射线理想字面共轭，只须一个；任意 d|m|ℓ+1 的原类严格兼容，可截去部分 p 次幂。单位开根以未分歧/全分歧消补度，故可固定 K_m 随 ℓ 研究。未给指定类非零。
@@ -40,10 +42,10 @@
 
 ## 规矩、状态和读点
 
-两库部分克隆；真实终端 git 已恢复。本次 18:28 UTC 附近一次执行端 502 已退避重试恢复，暂存及提交均未丢失。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
+两库部分克隆；真实终端 git 已恢复。本次 18:28 UTC 附近执行端 502 已重试恢复；18:58 UTC 工作区写满后，将本会话两检出搬至 /dev/shm/rank2-e59f2d70 并保留原路径符号链接，核 HEAD 与工作区清洁，恢复写入。没有删除其他工作或已提交资料。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：b47a760476f6746f87f48185002dabe5ace7ac3f；真实 pull：2026-12-03 18:54:07 UTC。
+公开已读：60d98dbdb64906e943ecb074b741bfa554d8f382；真实 pull：2026-12-03 19:09:22 UTC。
 私库已读：4901a468f8cf7646f52e4d2ce5f70792ca672b87；真实 pull：2026-12-03 18:51:34 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
