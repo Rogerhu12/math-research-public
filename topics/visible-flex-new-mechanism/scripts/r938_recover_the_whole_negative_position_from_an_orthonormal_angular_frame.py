@@ -92,7 +92,7 @@ class AngularPosition:
     def definition(self):
         """Save these exact binary64 coefficients once. All evaluator refinements
         then use the very same continuous Hermite/trigonometric frame and
-        untruncated analytic waist, rather than recomputing any boundary jet.
+        untruncated smooth waist, rather than recomputing any boundary jet.
         """
         return dict(t=self.t.copy(),controls=np.array([self.prof.T,self.prof.peak]),
                     angular_samples=np.array(self.n),tangent_radial_jets=self.e.copy(),
@@ -164,8 +164,11 @@ class AngularPosition:
         im=int(np.argmax(err))
         rec=dict(t=float(t),Gram=np.max(abs(defect),axis=1).tolist(),true_Gram_op=float(np.max(
             (abs(Eu0-1)+np.hypot(Eu0-1,2*cross))/2)),velocity_error=float(err[im]),worst_velocity_label=float(self.bg.u[im]),
-            least_rank=float(area.min()),sampled_curvature=peak,worst_curvature_label=None if hot is None else float(self.bg.u[hot]),
-            diameter_lower=float(2*max(norm(X))),frame_pivots=[piv1,piv2],raw_parity_cleanup=self.parity,
+            normalized_area_min=float(area.min()),
+            smallest_singular_value=float(np.min(area/np.sqrt(
+                (Eu0+1+np.hypot(Eu0-1,2*cross))/2))),sampled_curvature=peak,worst_curvature_label=None if hot is None else float(self.bg.u[hot]),
+            upper_strip_half_turn_chord_lower=float(2*np.max(norm(X[:,:2]))),
+            two_reflected_shoulders_diameter_lower=float(2*np.max(norm(X))),frame_pivots=[piv1,piv2],raw_parity_cleanup=self.parity,
             normalizing_period_mean_after_projection=np.mean(E,axis=0).tolist())
         return (X,Xt,Xu,Xtt,Xtu,Xuu),rec
 
