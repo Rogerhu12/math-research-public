@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际 CM 系数次数、整数迹与 Hilbert 真椭圆参考**：[R1820](results/R1820-original-CM-coefficient-degrees-integer-traces-and-Hilbert-elliptic-reference.md)把低层角色还原后，对类阶r的每个分裂q证明r/gcd(r,m)整除系数次数且次数≤r，并以原实际局部好迹给非主q的p<4q^(mr/2)。m1时实系数域次数准确h_K；p∤h_K时p分解型是类群角色ξ↦ξ^(−p)，度一位数|Cl(K)[p+1]|。Yang原定理及显式满序升同源给每变化K的预固定B_K/H_K，真实扭后A[p]与B_K[p]在H_K同构；Nw<p²/16的共同好位整迹相等。H_K、D及分离位仍变化，不误把p进有理性当全局有理性。
+
 - **全部异常素数的低权与判别式线性层 CM 比较**：[R1819](results/R1819-original-all-prime-low-weight-linear-level-CM-comparison.md)对任意j及全部p>37取m=gcd(12,p+1)/2=1,3,2,6；真实λ^m经有理符号与δ^m修正后仅在2,p分歧。获得权2/4/3/7、层≤16D的固定有限CM参考，与原Sym^m E[p]的纯幂二维分量准确比较。偶m且v₂(D)≠2时层D，v₂(D)2有D/4D两轨；p3 mod8或K=Q(i)强迫非平凡轨。m偶的辅助扭不冒作原曲线扭的m次幂。所有局部型与全局单位已付，仍缺变化D或分离素位的绝对控制。
 
 - **实际线性射线标记、固定二处符号与低导子 CM 参考**：[R1818](results/R1818-original-linear-ray-class-marking-and-prescribed-dyadic-CM-reference.md)对p1 mod12、任意有理j，以真实Cartan字符和δ扭得λ′；精确分裂Cl_K(8p)→Cl_K(8)，保p²−1完整惯性和同一dyadic符号。转移锁η|Z₂×=χ₋₄，一次有理±1/±2扭可预定全部容许二处型；最小导子范数为4/16。每个变化K可在p前固定至多h_K个CM权二参考，准确层4D/16D、nebε_Kχ₋₄，在Q(i)上以明确四次角色与原F[p]比较。参考系数未假定有理，D仍无绝对界。
