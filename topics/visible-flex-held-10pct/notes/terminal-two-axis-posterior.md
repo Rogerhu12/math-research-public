@@ -237,3 +237,56 @@ $$
 
 真实 `git pull` 及双规则核对于 2026-12-03 08:36:01 UTC 读到
 `13cabd9e4cd932725a4cbf79e14dacd8094aae7b`，双 README 相对已读基线无变化。完整闭族和肩锥桥仍未在本条中宣布完成。
+
+## 8. 只收 operator 费用，以及位置残差的准确原函数
+
+后继 `refine_terminal_angular_bvp.cjs` 的 SHA256 为
+`142850ac958dc8cc414414d69c26975edbbaf7e2ce7b5583265b52ea0f7380a4`。
+它冻结并消费第 7 节已有 $\rho$ 和 $I_\star$，没有重算框架残差。
+
+矩阵 operator 范数同样在左右正交输运下保持。因而只要求该范数时，第 4 节可独立改为
+
+$$
+D_{\rm op}=\eta_0+C_\rho+LH A_m,
+\qquad
+C_{R,{\rm op}}=D_{\rm op}+\eta_q,
+$$
+
+$$
+\|F-\widehat F\|_{\rm op}
+\leq D_{\rm op}+C_{R,{\rm op}}.
+$$
+
+这里原来的 Frobenius 残差和原函数上界仍可作为 operator 上界使用，初始 $\eta_0$ 也保留原有效上界；只有 body 误差项使用准确 $\|\Omega-\widehat\Omega\|_{\rm op}\leq A_m$。这不把新的 operator 界标成 Frobenius 界。第 7 节的旧 Frobenius 结论保持原样。
+
+对第 5 节的每个位置残差，写准确有限 Laurent 中心 $\rho_{X,0}$ 与统一运算余项 $\varepsilon_X$。反射强制中心零均值；逐频准确积分得到 $K=(K_x,K_y,K_z)$，常数选为
+
+$$
+K_x(\pi/2)=0,\qquad K_y(0)=0,\qquad
+\operatorname{mean}_u K_z=0.
+$$
+
+奇频 cos、奇频 sin、偶频零均值 cos 分别自动给出这三个准确条件。消费者显式检查频率、奇偶和零频，不把未知常数丢掉。
+
+设 $E_{\rm op}$ 是相对于当前有限验证框架的 operator 误差，令
+
+$$
+\Gamma_0
+=E_{\rm op}\|\widehat v\|_\infty+B_m+\varepsilon_X.
+$$
+
+把 $K$ 从位置误差中剥离后，剩余项才按轴或均值条件积分。因此
+
+$$
+|(\Delta X)_{xy}|
+\leq\|K_{xy}\|_\infty+L\Gamma_0,
+$$
+
+$$
+|\Delta X_z-\operatorname{mean}_u\Delta X_z|
+\leq\|K_z\|_\infty+\frac L2\Gamma_0.
+$$
+
+这里 $\Delta X=X-\widehat X$，并非仅对真实 $X$ 去均值。返回原 packet 完整 256 频位置时仍逐项加入删除费用。所有 body 字保持到 384，原物理半径、三体和真实图均不变。
+
+11 项独立准确核验已通过：真圆、分别在 $x,y,z$ 加一个已知频率的显式原函数（其误差按振幅而不是频率计）、operator body 费用缩小、非零积分常数拒绝，以及原已付位置残差身份改变的拒绝。真实 bf5e 消费另外核对输入 packet 和原 BVP 报告的完整 SHA；这次收紧没有重新提取或组合原迹。
