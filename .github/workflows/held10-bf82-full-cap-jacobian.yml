@@ -1,0 +1,130 @@
+name: Restore bf82 and solve its full continuous cap Jacobian
+on:
+  workflow_run:
+    workflows:
+      - Restore the exact 5d3a field and certify signed Cartan transport
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      restore_run:
+        description: Run containing the exact restored 5d3a annulus artifact
+        type: string
+        default: "47029259050"
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf82-full-cap-jacobian
+  cancel-in-progress: false
+jobs:
+  actual-bf82-jacobian:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.id == 47029259050
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+      RESTORE_RUN: ${{ github.event.workflow_run.id || inputs.restore_run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common-full-space-r256/
+      - name: Pull current main and check both rules
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/held10-bf82/annulus" "$RUNNER_TEMP/held10-bf82/inputs" "$RUNNER_TEMP/held10-bf82/response"
+          HELD10_READ_BEFORE=$(git rev-parse HEAD)
+          git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+          git diff "$HELD10_READ_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md > "$RUNNER_TEMP/held10-bf82/readme-diff.txt"
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-bf82/source.txt"
+          sha256sum "$SRC/common_cap_quintic_trial.cjs" "$SRC/common_cap_quintic_inputs.cjs" "$SRC/common_cap_quintic_tangent.cjs" "$SRC/common_cap_quintic_response.cjs" >> "$RUNNER_TEMP/held10-bf82/source.txt"
+          test "$(sha256sum "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" | cut -d ' ' -f 1)" = e3b7bf9f7f259b110b2246bd63309bdc2985d394e5aa53f636155ab184c2e08d
+      - name: Select the already restored 5d3a artifact
+        id: artifact
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run_id = Number(process.env.RESTORE_RUN);
+            if (!Number.isSafeInteger(run_id) || run_id <= 0) throw new Error("Missing restore run");
+            const artifacts = await github.paginate(github.rest.actions.listWorkflowRunArtifacts, {...context.repo, run_id, per_page: 100});
+            const active = artifacts.filter(a => !a.expired);
+            const restored = active.filter(a => a.name.startsWith("held10-5d3a-restored-")).sort((a,b) => b.id-a.id)[0];
+            const fallback = active.filter(a => a.name.startsWith("held10-5d3a-signed-")).sort((a,b) => b.id-a.id)[0];
+            const artifact = restored || fallback;
+            if (!artifact) throw new Error("This completed run has no restored field artifact");
+            core.setOutput("name", artifact.name);
+            core.setOutput("run", String(run_id));
+            core.info(JSON.stringify({id:artifact.id,name:artifact.name,digest:artifact.digest,run_id}));
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ steps.artifact.outputs.run }}
+          name: ${{ steps.artifact.outputs.name }}
+          path: ${{ runner.temp }}/held10-5d3a-restored
+      - name: Install the same actual runtime
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+      - name: Recover the existing bf82 626-cell field from the exact old seed
+        shell: bash
+        run: |
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-restored/annulus/quintic.json" | cut -d ' ' -f 1)" = 8726381086a2d3ae0562d4516ac80efee455aa80dbc87863305fb779cdd5c003
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/common_cap_quintic_trial.cjs" return \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-5d3a-restored/annulus/quintic.json" \
+            "$RUNNER_TEMP/held10-bf82/annulus"
+          test "$(sha256sum "$RUNNER_TEMP/held10-bf82/annulus/quintic.json" | cut -d ' ' -f 1)" = 56271fdcf9b93dd0d9c0db6d94ceae01506d0c8d0e5b4860ed74f04945af85eb
+      - name: Differentiate all 72 original Cartesian Cauchy inputs and six rational poles
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/common_cap_quintic_inputs.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-bf82/annulus" "$RUNNER_TEMP/held10-bf82/inputs"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-bf82-primal-inputs-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-bf82
+          if-no-files-found: error
+          retention-days: 60
+      - name: Solve all 78 actual full quintic Jacobian directions
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/common_cap_quintic_response.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-bf82/annulus/quintic.json" \
+            "$RUNNER_TEMP/held10-bf82/inputs/inputs.json" \
+            "$RUNNER_TEMP/held10-bf82/response" all
+          python -c 'import json,os; p=os.path.join(os.environ["RUNNER_TEMP"],"held10-bf82/response/response.json"); q=json.load(open(p)); assert len(q["variations"])==78 and q["identity"]["canonical"]=="bf82dfa13aeb5c98ed43c79d464851bf73ae382b8a8295984ac458965c3ce65e"; print({"columns":78,"max_projected":max(v["max_linear_residual"] for v in q["variations"]),"max_relative":max(v["relative_linear_residual"] for v in q["variations"]),"max_full_angular":max(v["full_angular_linear_residual"] for v in q["variations"])})'
+      - name: Check the independent whole-chart tangent implementation
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-read "$SRC/verify_common_cap_cartan_tangent.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            > "$RUNNER_TEMP/held10-bf82/whole-chart-implementation-check.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-bf82-full-quintic-jacobian-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-bf82
+          if-no-files-found: error
+          retention-days: 60
