@@ -1,0 +1,69 @@
+{
+  "schema": "q151-H060-L2-path-segments-v1",
+  "contract": "964f3d89c4aec68946be5e3b97851ebb93c9cd79668102dbc3c64425608b0681",
+  "natural_metric": {
+    "source_blocks": 328,
+    "skew": 1.0687829293113461e-16,
+    "maximum_native_HVP_relative": 6.450203584089071e-15,
+    "wall_seconds": 251.51488299200003,
+    "physical_matrix_sha256": "55e35aef5d2503911ff4cec21e2f4ef3d115b2e9db9ffb7ed498623d5ba7e35b",
+    "used_as_metric_only": true
+  },
+  "routes": {
+    "phase-forward-from-real-A15-to30": {
+      "original_history": "forward",
+      "initial": "actual_forward_from_natural_at_15",
+      "points": [
+        "phase_forward_from_A_a20",
+        "phase_forward_from_A_a25",
+        "phase_forward_from_A_a30"
+      ],
+      "complete": true
+    }
+  },
+  "points": {
+    "phase_forward_from_A_a20": {
+      "result": "points/phase_forward_from_A_a20/source_result.json",
+      "sha256": "ffb3a3ccdd4a1bac93b18c82f1b08804bcc7584493bc91baeb168bab409f3c9b",
+      "state": {
+        "member": "points/phase_forward_from_A_a20/states/8931b046bf6ea60d4f3f357c88f073ea885029dce7e9e0117f1e3f70e449fc35.npz",
+        "x_sha256": "8931b046bf6ea60d4f3f357c88f073ea885029dce7e9e0117f1e3f70e449fc35",
+        "npz_sha256": "85c411de47afa0bb682d3b065594f36e02a9bbef916f254e203c48c3bca0088d",
+        "iteration": 29
+      },
+      "source_stationarity": true,
+      "energy_and_force_2pct": true,
+      "strain_2pct": true
+    },
+    "phase_forward_from_A_a25": {
+      "result": "points/phase_forward_from_A_a25/source_result.json",
+      "sha256": "c5083fc86bd688dca3b3b131d9510460de5dd8f5e4460fc4ece479bb8f9faa58",
+      "state": {
+        "member": "points/phase_forward_from_A_a25/states/2301e611fdb01f69c92d149faeee5cc3d8f58dcd3e01a2ff83a55bf99d7f50be.npz",
+        "x_sha256": "2301e611fdb01f69c92d149faeee5cc3d8f58dcd3e01a2ff83a55bf99d7f50be",
+        "npz_sha256": "0735c372849475ac59205554521a68ad363e1a4c79501761f33b38e03276b720",
+        "iteration": 38
+      },
+      "source_stationarity": true,
+      "energy_and_force_2pct": true,
+      "strain_2pct": true
+    },
+    "phase_forward_from_A_a30": {
+      "result": "points/phase_forward_from_A_a30/source_result.json",
+      "sha256": "6bc6bec0d5c33680405a7fa944b9e0dc499b7730445921959a24cf3fc18db0ff",
+      "state": {
+        "member": "points/phase_forward_from_A_a30/states/4d75b61ac284a216fa56c73da37d36c172d0fba9578b070431e1bdd3f1ffcdd7.npz",
+        "x_sha256": "4d75b61ac284a216fa56c73da37d36c172d0fba9578b070431e1bdd3f1ffcdd7",
+        "npz_sha256": "0f2a47686774525393f2318a960bd3d6bb9e629eff7f3d12ce2375e0efc3cc35",
+        "iteration": 41
+      },
+      "source_stationarity": true,
+      "energy_and_force_2pct": true,
+      "strain_2pct": true
+    }
+  },
+  "sampled_force_intervals": [],
+  "full_five_curves_complete": false,
+  "full_phase_cycle_complete": false,
+  "complete_angular_or_displacement_space_verified": false
+}
