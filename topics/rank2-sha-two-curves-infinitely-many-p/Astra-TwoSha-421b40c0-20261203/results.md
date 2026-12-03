@@ -265,3 +265,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R51：真实两步primitive及偶壳切向值
 
 [R51完整证明](results/R51-oriented-two-step-primitive-and-even-tangent-values.md)。对每一真实首步D，I(x)+Σ_{q′≠q_D∨}I(q′q_Dx)=M I*，保留[-p]传递标记及原归一。排一首线后得到(p+U_geom²)I=pM I*和指定relative divisor。偶壳同源传来的切向均值精确为(1−(−p)^−h)I*；改为代数判别式切向则减L₂h/(6e₂h)。统一K=I−FB logX同时给odd/even常数，但仍含u logu，未成为解析函数。裸微分的无限非零even极点阻止经Gauss边界亚纯延拓；完整trace可消极，尚无其固定尖点值。
+
+
+## R53：真实原系数最终非零及factorial分母
+
+[R53完整证明](results/R53-nonzero-signed-theta-coefficients-and-factorial-denominators.md)。Greenberg刊本Th1和四原角色的准确正号给所有充分大4|m的κ_m≠0；固定A使A^(m+1)m!κ_m整。对(n/2,n]内4倍指标，p>n的正估价总质量≤(3/32)n²log n+O(n²)，而p≤n的负估价总质量/n²趋∞；后者从R49/R50实际普通测度、全部tame Mellin支非恒零与任意有限全射线素集得出。两种高度严格分开，不能以复指数界假定原κ的Weil高度O(m)，也未把有限多角的二次分母质量与n²log n上界倒置。

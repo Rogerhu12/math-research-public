@@ -317,3 +317,8 @@ R50完整普通迹已付；它的全p-root正则化不逐项赋值于log极。�
 ## R51：真实相对端点而非裸全局微分
 
 [R51](results/R51-oriented-two-step-primitive-and-even-tangent-values.md)给逐首步的原两步恒等式与具体relative divisor。无bad假设时同源切向已消掉R38独立log，而代数切向保留它；这两种读数不能互换。裸ω的even极点在Gauss边界聚集，不能直接沿其亚纯延拓至固定尖点。要计算常数pM I*，须对真正消极的全trace或其他带原标点的全局构造另证比较。
+
+
+## R53：不能省去原系数的阶乘分母
+
+[R53](results/R53-nonzero-signed-theta-coefficients-and-factorial-denominators.md)证明原κ_m在充分大4倍指标非零，并分别控制large-prime正估价和small-prime负估价。后者确实使真实Weil高度块超二次；前者仅给3n²log n/32+O(n²)上界。因此R47有限角的任意固定二次常数不能靠增大有限输入自动压倒此界。仍需usual反设到非central分子抵消的实际传递；残余角色不匹配另文核查。
