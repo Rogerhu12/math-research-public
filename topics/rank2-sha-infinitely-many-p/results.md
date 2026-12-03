@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1115（已证明）**：[全部原普通分支在每个wild余类上的测度独立](results/R1115-all-wild-residue-measures-of-the-original-ordinary-branches-are-independent.md)。Howe的真实圆作用保每个单位球投影为整Katz函数，固定cusp系数及CM满Cartan/Chebotarev给每球modp非恒。Hida分离全部实际旋转，得e=p^t层全部e(p−1)/4条restricted measures在Fpbar上线性独立，且在每个更小球仍独立；点乘连续权精确保最小估值。各原H_a的Cartier层维e，故modp超越；所有divided derivative系列均μ=0。指定H′_0(0)仍可因总质量抵消而零。
+
 - **R1114（已证明）**：[每个原普通Mellin准许分支均有Iwasawa μ=0](results/R1114-every-original-ordinary-mellin-branch-has-iwasawa-mu-zero.md)。真实f=D_qJ是代数Igusa芽，固定首项使其在所有大p非恒。Hida Th3.20分离μ_(p−1)/μ₄的实际旋转，原Hecke环带递推把某分支全p整除传播成该非零芽的全p整除，矛盾。故每个4|a原H_a都有单位系数；φ(p^h)>λ_(p,a)时v(H_a(ξ−1))=λ_(p,a)/φ(p^h)。未给变p的λ上界或指定中心导数非零。
 
 - **R1113（已证明）**：[固定Gaussian双逆在整个普通盘的精确整性条件](results/R1113-the-fixed-gaussian-double-primitive-is-integral-on-the-entire-ordinary-disc.md)。原conductor800 J、固定γ无需CRT；H′_0=0在joint tame生成且非Wieferich时等价于同一Y₂整导数/全盘解析。一般γ的精确障碍是全部s₀|a、4|a及ξ^(p^k)=1的原H_a二重零。实际Hecke测度递推、角Iwasawa整除、全annuli有界拼合与反向有限Fourier证明均保原坐标；完整finite-vector的compact phases使结论涵盖所有ordinary marking。未证所需跨p生成或全部低根消失。

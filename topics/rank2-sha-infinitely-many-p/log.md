@@ -33,3 +33,5 @@
 - 2026-12-03 21:16:13 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1113角measure B=γ[γ]−1、每annulus递推及总质量0的有界拼合；一般k指定多项式除法与有限Qχ-D^m反向界。再次读原R67全finite-vector、R12、R50，任意determinant分量以各自中心消平移，未用反收缩跨分量常值。H/open到上限前原位逐字归档至R1112并压缩入口，保所有旧未解分支。
 
 - 2026-12-03 21:17:54 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根直接读Hida Th3.20 pp98–99、(3.18) rational stabilizer和(4.5)后的KS/Katz标准化。核原dJ变weight2的modp algebraic Igusa芽、首项非恒及Gaussian根单位仅μ₄。原tame projector的η^(a−1)与x⁻¹ unit扭一致；annuli递推加total mass0覆盖含0 clopen。得R1114实际所有branch μ=0，保λ无统一界及原中心未闭。
+
+- 2026-12-03 21:28:39 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1115，并由cm代理独核Howe的physical/dual基、所有Tate cusp的频率作用及有限Igusa层modp下降。直接读Lombardo Th6.6(i)完整Cartan条件、Hida Th3.20与Christol原文入口；det L与trace非零在同一G_K元素兼容。μ₄四项和、实际u^r旋转的复绝对值分离、Cartier三角基变换和有限系数域还原均核完。私库21:21:09真实pull至5845825c07fb00aae689b5a754f3765c6bfc623d，README无变、QUEUE正确；未以备用clone替代pull。主中心尚未闭。
