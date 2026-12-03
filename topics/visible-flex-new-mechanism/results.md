@@ -423,3 +423,5 @@
 
 
 - [完整实际外域的调和通量与材料相位](results/whole-analytic-exterior-harmonic-flux-and-material-phase-on-the-projected-physical-mesh.md)：真光滑谐中部AC逐叶常数；PL完整叶的含wrap全时log-Gram极值由相区端点精确枚举，全部标高容量由单面帽与双节点跳求和。连续几何误差与有限元读数分开；实际首计算已发。
+
+- [同一真实有限材料的完整二阶导数预算](results/R938-the-continuum-acceleration-budget-for-simultaneous-cubic-and-fifth-descent.md)：以五真实弱核得连续极值的L¹商空间精确公式，C∞紧支精确约束同sup，并给|f|≤BL²/16、|f′|≤BL/2。首次全肩原对偶测量已发；数值求积、真实新曲率与非线性零点不互相替代。
