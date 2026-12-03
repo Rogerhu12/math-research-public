@@ -1,0 +1,13 @@
+{
+  "run": "47168598134",
+  "case": "H060-actual-L2-return-135-to-zero-and-three-meetings",
+  "job": 144475538934,
+  "path": "results/runs/47168598134/extension-1-H060-actual-L2-return-135-to-zero-and-three-meetings",
+  "previous_path": "results/runs/47161130215/extension-1-H060-true-L2-decreasing-phase-actual180-to135",
+  "source_revision": "5079bb469903838e9ebf074cf86feff94d666b07",
+  "script_sha256": "bf5a3f7ebb6145a54bf411ce734f38ad5be4cd122dc69bf51d7755b0400e7fa3",
+  "manifest_sha256": "cb3f5f7450536198452163deb395b6046249d06497ee940c79f9e71f6172c8b2",
+  "artifact": 15770168072,
+  "archive_bytes": 1188557,
+  "zip_sha256": "6d11678430cba58be97258793d64e5397a0df925ae15d91e1f91e5b869c9acfd"
+}
