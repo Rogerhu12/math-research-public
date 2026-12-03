@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际线性射线标记、固定二处符号与低导子 CM 参考**：[R1818](results/R1818-original-linear-ray-class-marking-and-prescribed-dyadic-CM-reference.md)对p1 mod12、任意有理j，以真实Cartan字符和δ扭得λ′；精确分裂Cl_K(8p)→Cl_K(8)，保p²−1完整惯性和同一dyadic符号。转移锁η|Z₂×=χ₋₄，一次有理±1/±2扭可预定全部容许二处型；最小导子范数为4/16。每个变化K可在p前固定至多h_K个CM权二参考，准确层4D/16D、nebε_Kχ₋₄，在Q(i)上以明确四次角色与原F[p]比较。参考系数未假定有理，D仍无绝对界。
+
 - **原平方 Frobenius 的完整 Dwork–Cartier 余项及同一算术位**：[R1817](results/R1817-original-square-Frobenius-Dwork-Cartier-remainder-and-arithmetic-digit.md)保真实LT坐标及真实[−p]，得全形式盘X−P=X^q A^p，P仅在四分歧点有极。双Cartier的全纯常数u_b由原多项式欧除精确支付，原各角成为t_b f′_i+Δ_i{L_{q+i−1}+T_i}；首角保T_p−T_1与q(p+1)末槽。真正H_*与Ξ_C逐点合并，不自由选整数提升。未收缩A的统一有界线性微分方程被排，但此结论不传给Cartier输出或总和；四点共同零仍未排。
 
 - **整立方 j、全导子和任意有限 CM 窗口的准确边界**：[R1816](results/R1816-original-integral-cube-j-exact-conductor-and-arbitrary-local-CM-windows.md)对任意p>37、p1 mod12且在Q√−19惰、任意有限S和B，构造非CM满像F：j为整立方，真二挠符号域K_t虚且D_t>B，N_F=D_t²，S∪{2,3,p}的射影地方模p与同一CM参考一致，p处更有线性同构。CRT取t≡12+r modr²锁r|D_t；窗口外用真实Frob₅类的分裂异根和非零迹排Nns。它不是异常反例，说明上述局部与导子数据不能替代同一个真实全局Cartan标记。
