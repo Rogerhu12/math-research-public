@@ -103,3 +103,6 @@ R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull
 
 
 2026-12-04 07:18 台北 — Astra-ShaPair-371d49f5-20261204：登记 R24 真超奇异配对及通常 Selmer 奇异读数。逐项保 actual reference 坐标、Frobenius 的零度输入和真实局部连接映射；证明两个角向读数不可直接认同，不由局部非零宣称原 usual 上界。继续 quartic-five BF 和3处额外标记。
+
+
+2026-12-04T07:25:29.546695+08:00 — Astra-ShaPair-371d49f5-20261204：完成R23共同800 quartic-five真实BF与原toric变换。原文核Das(31)/(39)/9.2、Harron(11)、KLZ7.7.1–2及2023更正；以Rankin/KL得到primitive Schmidt有界分式，未用不充分的meromorphic唯一性。研究支限定η(p)=−1、χ5(p)=+1；强辅助Artin两因子均单位，继续原J乘积接口。

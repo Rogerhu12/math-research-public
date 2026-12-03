@@ -64,7 +64,7 @@ R18已确定同Q角向单位的第一矩由两个Euler零自动消失，第二�
 R19现已解决同一实际ratio布局的angular供给：单Q二阶或双Q的(2,2)项必可非零，兼容R16的旧符号和Hilbert分裂。这个供给不再依赖self-spin。然而原R16族的J mod p已无条件在I²（原strict余秩r≥1），故一次点不是测试；共坏迫I³。须构造保四次首项及原标记的真正双源比较，或在R17一般族付清同样的原通常接口，不能直接将独立angular单位的非零算作原J非零。
 
 
-R20给非零angular BF首导；R21现已付清真Gaussian水平系统、整除cyclotomic平滑零与固定p的统一格。generic η(Q)=−1支可删Artin单位，R16强支η(Q)=+1不行。R22已在generic支通过有限除子立方比较得到真BF单ratio二阶或双ratio(2,2)非零。当前须保原common800双toric测试，证明原J因式或原usual上界；强R16与generic支的Artin差仍须实际支付，不能把角向表示等同原曲线系数。
+R20给非零angular BF首导；R21现已付清真Gaussian水平系统、整除cyclotomic平滑零与固定p的统一格。generic η(Q)=−1支可删Artin单位，R16强支η(Q)=+1不行。R22已在generic支通过有限除子立方比较得到真BF单ratio二阶或双ratio(2,2)非零。R23已用实际共同800 quartic-five输入补齐强R16支的Artin单位和primitive非零，并分别保原两toric坐标。当前仍须原J因式或原usual上界；两项各自的toric变换不等于Rankin配对比较。
 
 
 R24 已给两种准确而不同的读数：固定外测 r 上，以 central z0 配对两原轨道并除参考，恰为 J137^#⊗J219^#；R19 的 ramified zW 则可检测任意两个原 usual Selmer 线性泛函。z0 与 zW 的 Frobenius 值可独立变化，不能直接认同这两个读数。后者定义的真实扩张在所选辅助处有非零局部连接映射，连原 finite 条件的满射都不成立；缺少全局补偿时不能诉诸 Cassels–Tate 的可除根基。当前仍须有保原标记的几何比较或独立通常上界。

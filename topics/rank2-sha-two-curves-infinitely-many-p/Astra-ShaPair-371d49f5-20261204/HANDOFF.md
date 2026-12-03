@@ -42,9 +42,10 @@
 - R20：真ordinary权零companion满足θg0=f_b,β，完整tame Hida值非零；KLZ平滑类中心恰一次零，唯一相除给真Kato线非零类，已纳入2023更正。
 - R21：LLZ整Gaussian ray相容基和Kato所有有限place的非中央有限性，给真BF水平系统与整cyclotomic除零；generic η(Q)=−1可删额外Artin单位，固定p比例损失不随ray增长。
 - R22：有限除子立方的primitive base读数唯一确定KS；恢复含pure-square的完整最低项，generic实际BF单ratio二阶或双ratio(2,2)项非零。尚无原J因式。
+- R23：共同800 quartic-five真输入保angular T、把强R16的额外Artin变成单位；primitive有界分式与函数方程付清dyadic零，故强族真BF首项非零。分别保原toric轨与J，未给乘积比较。
 - R24：固定惰r的central angular配对除reference恰读J137^#⊗J219^#；另用真ramified首项读全部原residual usual Selmer张量。两读数不可直接等同；后者扩张在辅助处不满射原finite条件，不能用Cassels–Tate可除根基。
 
-当前工作：quartic-five共同800真输入的primitive非零与强族Artin单位；原两toric向量在3处标准Rankin局部零的准确范围；允许额外χ3标记的真实比较。R23仍在原文核对，未登记。不得把新角向类或改变局部条件的群作为完成标准。
+当前工作：原两toric向量在3处所有对角Rankin读数的局部零；真实相对位移/第四标记是否仍受原usual共坏约束。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
 
 ## 同步、规则与环境
 
@@ -58,5 +59,5 @@
 本目录 results.md 定位已登记各编号的完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`351b810a17c7a153fe1c02596f388052454353e4`；根与本题 README 差异均为空；检查时间 2026-12-04T07:18:51.386798+08:00。
+最近实际公库 pull/rebase：`ae9bfa0f941edb5224e2dfc484bfd6975532e598`；根与本题 README 差异均为空；检查时间 2026-12-04T07:26:49.387356+08:00。
 <!-- LIVE_PULL_END -->
