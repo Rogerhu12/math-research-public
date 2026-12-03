@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1852：真实 Hasse 反元、模尖 p-depletion 与全部 L+E 的同一 SS 迹**：[R1852](results/R1852-original-Hasse-Lame-inverse-and-complete-three-row-SS-trace.md) 真实 CM 标记的 $H=xyh(x^3)$ 满足 $D^2H=-xH/4$，全部零简单，$C(\omega/H^2)=\omega$。$P_{\rm ss}=-D^{p-2}H^{-2}$ 的模尖公式严格支付原窗及唯一 $Y^{p^2}$ 平移。两次同一 $p$-基常数投影把全部高项、一次投影把全部有限对数低项合并为(23)：至多 $p-1$ 个真正 Hasse 点、每点至多 $p+1$ 阶极部，无活动根余迹或全纯常数。总值未证非零。
+
 - **R1851：全 D 的真实外型除子、整小基与反向高度**：[R1851](results/R1851-original-full-Cartan-discriminant-and-outer-elliptic-divisor-height.md) 在 $X_{\rm ns}^+(p)$ 的外型四阶固定除子上取 $s\asymp p$，Riemann–Roch 无基点性支付每个实际非 CM 点的非零截面。权一 Eisenstein 整生成元、CM jet 与有理 Cramer 子式给 $O(p^3\log p)$ 系数高度；逐位正规整性覆盖全部 $q\ge5\mid D$，得到 $s\sum v_q(j-1728)\log q\le h(j)+Cp^3\log p$，从而 $\log D\ll h(j)/p+p^2\log p$。非图分解交集；无绝对上界。
 
 - **R1850：二次极大边界、纤维积与深一邻分量的完整补项**：[R1850](results/R1850-original-quadratic-CM-boundary-and-maximal-neighbour-supplement.md) 用余切维数与 Nakayama 证明原二次边界同为 $B=\mathcal O\times_\kappa W$，故统一全部 $t\ge2$。真实 Smith 长度为 $(e,1)$；$e=1$ 的指定 whole 有明确非零邻分量补，$e\ge2$ 恰消掉且唯一裸方向由原周期决定。完整 even/CM 最高幂、原标度和同一 $\delta$ 均保留，未宣称整个行非零。
