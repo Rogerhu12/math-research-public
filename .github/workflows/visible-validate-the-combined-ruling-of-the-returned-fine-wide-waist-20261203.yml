@@ -1,0 +1,163 @@
+name: Certify the Jacobian and curvature radius of the fine registered conical patch in one angular variable
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-validate-the-combined-ruling-of-the-returned-fine-wide-waist-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/validate-the-joint-angular-model-of-the-fine-marked-wide-waist-cone-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/validate-the-joint-angular-model-of-the-fine-marked-wide-waist-cone-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_fine_marked_cone_with_joint_angular_ruling_invariants.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_combined_conical_ruling_jacobian_and_radius_in_one_angular_Taylor_model.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_exact_developable_of_the_returned_nonround_cone_entrance.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_continuous_curvature_budget_of_one_frozen_Codazzi_potential.py
+            /topics/visible-flex-new-mechanism/computations/validate-the-joint-angular-model-of-the-fine-marked-wide-waist-cone-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+      - name: Restore the fine generator definition and the matching original angular chart bounds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p received/0 received/1
+          for lev in 0 1; do
+            id=$(jq -er ".parents[$lev].artifact" "$PROJECT/$CFG")
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "received/$lev.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=json.loads((root/os.environ['CFG']).read_bytes())
+          for name,want in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              data=(root/name).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==want,name
+              compile(data,str(root/name),'exec')
+          for i,p in enumerate(cfg['parents']):
+              folder=Path('received')/str(i);archive=folder.with_suffix('.zip')
+              assert archive.stat().st_size==p['zip_bytes'] and hashlib.sha256(archive.read_bytes()).hexdigest()==p['zip_sha256']
+              with zipfile.ZipFile(archive) as z:
+                  files=[dict(name='summary.json',bytes=p['summary_bytes'],sha256=p['summary_sha256']),*p['files']]
+                  for f in files:
+                      matches=[n for n in z.namelist() if Path(n).name==f['name']]
+                      assert len(matches)==1,matches
+                      payload=z.read(matches[0])
+                      assert len(payload)==f['bytes'] and hashlib.sha256(payload).hexdigest()==f['sha256']
+                      (folder/f['name']).write_bytes(payload)
+                      print('VERIFIED_PHYSICAL_PARENT',i,p['run'],p['job'],f,flush=True)
+          PY
+      - name: Read the already completed continuous Gram receipt without recomputing it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o signed-history.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15695288341/zip"
+          python - <<'PY'
+          from fractions import Fraction
+          import hashlib,json,math,zipfile
+          from pathlib import Path
+          raw=Path('signed-history.zip').read_bytes()
+          assert len(raw)==22013 and hashlib.sha256(raw).hexdigest()=='40c634932e7d4b91cbe5b72bae3edab12a598306bf4da0b4c26aaffdfd83702f'
+          def bad(x):raise ValueError('nonfinite JSON token '+x)
+          with zipfile.ZipFile('signed-history.zip') as z:
+              names=[n for n in z.namelist() if Path(n).name=='summary.json']
+              assert len(names)==1
+              raw=z.read(names[0])
+          assert len(raw)==137260 and hashlib.sha256(raw).hexdigest()=='7d7a6551fd848061b424e5c8440a3e9e87c7d57e3ef75dd1fd2ce28365108b60'
+          d=json.loads(raw,parse_constant=bad)
+          assert d['status']=='continuous estimates returned for the frozen physical position' and not d.get('error')
+          assert d['source_sha256']=='14472b81f9ff978ee57dc58e300e64c0735b4969d4760fffd57209f652c7e04d'
+          assert d['fixed_definition']==dict(name='moment-time-1-physical_shape_moment.npz',bytes=921728,sha256='6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3')
+          assert d['repeated_PDE_steps']==d['repeated_position_developments']==0
+          count=0
+          def rational(x):
+              assert x['finite'] is True and isinstance(x['numerator'],str) and isinstance(x['power_of_ten'],int)
+              n=int(x['numerator']);e=x['power_of_ten']
+              return Fraction(n)*Fraction(10)**e
+          def walk(x):
+              global count
+              if isinstance(x,dict):
+                  if 'finite' in x:rational(x);count+=1
+                  for y in x.values():walk(y)
+              elif isinstance(x,list):
+                  for y in x:walk(y)
+              elif isinstance(x,float):assert math.isfinite(x)
+          walk(d)
+          assert len(d['readings'])==1
+          r=d['readings'][0];rings=r['rings'];out=r['result']
+          assert [x['index'] for x in rings]==list(range(1,75))
+          assert out['number_of_time_cells']==151 and out['spatial_degree']==2686
+          peak=Fraction(0)
+          for x in rings:
+              peak=max(peak,rational(x['whole_cell_Gram_upper']))
+              assert peak==rational(x['prefix_Gram_upper']) and peak<Fraction(1,10**6)
+              assert x['all_angles_and_time_through_this_circle'] is True
+          assert rational(out['global_upper'])==peak
+          assert out['global_upper']['numerator']=='77115945974500400054173516901566993682194'
+          assert out['global_upper']['power_of_ten']==-47
+          audit=dict(original_run=47055245033,original_summary_sha256=hashlib.sha256(raw).hexdigest(),
+                     directed_finite_records=count,original_time_intervals=len(rings),original_time_cells=151,
+                     every_prefix_strictly_below_one_millionth=True,all_prefixes_are_running_maxima=True,
+                     global_upper=out['global_upper'],cut68=rings[67]['prefix_Gram_upper'],
+                     PDE_calls=0,interval_recomputations=0,old_position_reads=0)
+          Path('result').mkdir(exist_ok=True)
+          Path('result/original-continuous-history-audit.json').write_text(json.dumps(audit,allow_nan=False)+'\n')
+          print('ORIGINAL_SIGNED_HISTORY_AUDIT '+json.dumps(audit,allow_nan=False),flush=True)
+          PY
+      - name: Enclose two combined Laurent-invariant functions on every continuous generatrix label
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);config=root/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          source=root/cfg['source_script'];sys.path.insert(0,str(root/'scripts'))
+          result=Path('result');result.mkdir(exist_ok=True)
+          sys.argv=[str(source),'--config',str(config),'--parents','received','--out',str(result)]
+          start=time.perf_counter_ns()
+          try:
+              runpy.run_path(str(source),run_name='__main__')
+          finally:
+              receipt=dict(entry_wall_ns_including_import=time.perf_counter_ns()-start,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                           commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'])
+              f=result/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();a=json.loads(data)
+                  receipt.update(contained_inner_ns=a.get('science_ns'),status=a.get('status'),error=a.get('error'),
+                                 summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+                  for row in a.get('coverage',[]):
+                      one_result=row.get('result',{});passed=[x['width'] for x in one_result.get('widths',[]) if x['embedded']]
+                      print('SAVED_COMBINED_DARBOUX_WIDTHS',row.get('settings'),row.get('completed_angular_nodes'),passed,flush=True)
+              (result/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('ACTUAL_NUMERIC_RECEIPT',json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: combined-angular-model-of-the-fine-true-inlet-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
