@@ -1,36 +1,17 @@
 # 未解决问题与当前原始输入
 
-当前全局缺口及必要的来源校正见 [GAPS.md](GAPS.md)；前会话未闭门继续保留。
+会话：Astra-rank2-Sha-e59f2d70-20261204。**主目标未完成，继续研究。** 固定rank≥2的E/Q须对无穷不同p证明整个通常Sha[p∞]有限；固定有限族可，变曲线、条件桥和有限样本不可。
 
-会话：Astra-rank2-Sha-e59f2d70-20261204。**主目标未完成；继续研究，不等回复。** 完成标准是固定 $E/\mathbf Q$、$\operatorname{rank}E(\mathbf Q)\ge2$，对无穷不同 $p$ 证明整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。有限素数、变曲线、条件桥及数值证据不算完成。
+[至R1112全部open](open-before-R1113-20261204.md)逐字保留每个原输入、前沿及旧归档链。[HANDOFF](HANDOFF.md)、[results](results.md)、[GAPS](GAPS.md)给最新入口；归档不代复核。
 
-[此前完整 open 逐字归档](notes/OPEN-before-fixed-original-tame-source-20261130.md)，含全部旧门、公式、未闭分支与更早归档链；归档不代表其中问题已解决。当前状态见 [HANDOFF](HANDOFF.md)、[新增结论](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。以下只压缩接续入口，不更改任何原证明或否定结论。
+## 已付输入与当前具体门
 
-## 原单位、原点与跨素数非零
+1. **原whole usual与原一射线。** R1089给原权一κ_ℓ≠0恰whole usual有限；R1102紧交替形式的a_p统一所有点筛读数，R1103给有限时v(a_p)=e_p+log_p|Sha_Q[p∞]|。R1104全部n/B阶谱恢复whole通常群。R1105–R1106保full-m实际单位跨模理想及符号向量，但其非零坐标比为椭圆log比，未成固定代数点。
+2. **当前真正横向输入。** R1110原scalar-line值h≪logℓ，所有大惰p可选Linnikℓ使整I^ab非p幂。R1111在同一V、ℓ隔离指定H_m角色并有长ray，m≤logp/(8loglogp)。R1112半维筛给无穷双惰p,ℓ，p∥ℓ+1且Hall u≪p^(1−ε)；真degree-p Hall norm仍非p幂、许多全阶Δ角色有长ray。**剩余：同一原ω全角色及末端D_ℓ。** 多个H_m的限制不可合并为一个full角色，全阶不可代指定。
+3. **原方向图输入。** R1100惰无权Hecke为零，R1101每个大原packet非恒；R1107固定四元数格给原Gaussian壳乘积。R1108非零运输角可由真同源环达到，但入射全平均未付。R1109固定r=11塔有实际深层新角色，其canonical旧迹始终是原κ_ℓ乘单位；坏时仍零。不可用变方向或变角色非零代原基域。
+4. **固定全局解析输入。** 原conductor800 J_F137/J_F219保持。R1113给同一个固定Gaussian双逆在每个ordinary prime的全部真实字符障碍：每个指定resonant tame a及低阶wild ξ均需原H_{J,a}二重零。生成且非Wieferich时仅剩原中心H′_0(0)；有限固定角仍有正密度缺口。下一目标仍为指定中心无穷p非零，或同一全局代表的strict容量增益。CRT全tame图目前仅临界degree0，普通二圈簇增益未净支付全局误差。
 
-[此节至 R1104 的完整状态](open-before-R1105-20261204.md) 保原矩、指定射线理想、完整图和全部已闭细节。
-
-原权一一射线非零恰whole usual有限（R1089）；R1090–R1092给一次选定的真实full-m单位、明确整数、指定射线类及任意d|m的严格兼容。R1093的实际单位指数等于相对类群长度。R1098–R1101将其读作有限域原函数及全加标图：完整惰Hecke无权和为零，但原每个大单射线包含不同顶点值。后续角需要实际CM定向，不能由同一有限终点或无权混合代替。
-
-[R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md)给一个原紧交替形式；固定两点筛下，所有B的原单导和局部读数阶为p^max(0,B−v(a_p))。[R1103](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md)给有限时v(a_p)=e_p+log_p|whole Ш[p∞]|。所有单射线类均落原两点中，局部共同深整除已计入e_p。[R1104](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md)给每个B、每个射线数的最大阶精确尾和，恢复strict余秩h及有限块f_i，whole usual可除余秩为h−1、有限块f_2,f_4,…各重二。原真实三素类的重复矩下降障碍仍有效（R1094）。
-
-[R1105](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)用两条互换的真实full-m单位，按固定两点的Kummer行列式选s,t，精确给各p标量理想的一次共同读取。无需原未知Sha、strict α或p进log选辅助；D(m)满足强gcd兼容。它尚未是固定非零有理数，兼容性不迫无穷非零分量。
-
-[R1106](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)用两条实际full-m单位带标的值，连同真finite–singular/Tate单位，重建整个带符号b(m)并跨模相容，非仅理想。它的非零p分量严格在两点log核，坐标比超越，故不能直接认作固定代数点；纯标量的横向来源仍须另证。
-
-[R1107](results/R1107-the-original-unrotated-ray-is-a-gaussian-residue-of-fixed-quaternion-shells.md) 将原未旋转全角读数严格变为固定四元数格壳产生的Gaussian整数G_ℓ在F_(ℓ²)的m次幂余阶；不更换方向。当前可以针对该具体范数壳乘积证非幂，但尚无所需跨p/ℓ频度。
-
-[R1108](results/R1108-the-original-angular-vector-is-nonzero-after-a-true-transported-isogeny-loop.md) 已把某个非零运输角实现为实际split同源环或两条惰同源边；PGL₂角轨张全augmentation。此结论不含入射方向的完整Artin平均，仍未给原Cartan在基域非零。
-
-[R1109](results/R1109-a-fixed-tame-tower-has-new-original-ray-components-and-an-exact-zero-old-trace.md) 在固定r=11塔给全部深层真实本原角色，且canonical原类逐层norm相容、基域迹恒(1+r⁻¹)κ_ℓ。已付new characters的非零；原invariant仍恰旧门，不以无限变角色或塔层替代固定族。
-
-[R1110](results/R1110-small-height-proves-horizontal-primitivity-of-the-original-scalar-line-units.md) 另给真实横向输入：每个大惰p的原完整scalar-line L_C及奇比V_C非p次幂，h≪logp，单ray轨长度≫p loglogp/log²p。此处p幂检测在整个I^ab，原常数已付；但完整Δ指定ψ及末端D_ℓ仍可能消失。继续把小高度约束带到这两项，不能将原值本原直接替代κ_ℓ本原。
-
-[R1111](results/R1111-small-integral-selectors-preserve-the-prescribed-growing-tame-character.md) 进一步保原ω在指定H_m上的角色，无需另选有利Frobenius轨；同一V、ℓ对m≤logp/(8loglogp)全部有长非零ray。完整Δ的目标角色仍可能不出现：多个限制可由不同full角色供给，全Δ的selector高度界失效。
-
-[R1112](results/R1112-large-inert-factors-give-primitive-original-degree-p-ray-units-at-infinitely-many-p.md) 已在无穷研究p真正去掉整个prime-to-p射线角色：双惰大因子半维筛给Hall u≪p^(1−ε)，原degree-p单位非幂，且多条全阶Δ角色带长ray。目标现在可在这同一真底层单位的指定ω列及末端D研究；不能把“全阶”替代“指定”，也不能把p^ε长度当p−1。
-
-**当前要付：** 证明同一实际a_p在无穷研究p非零，或等价地原一射线非零阶的素支撑无界。继续实际单位、原角相关或固定全局解析方程的新算术输入；不把更高射线度、固定p辅助密度或形式adelic兼容当所需横向结论。
+以下旧分支仍按原未解状态保留；完整旧说明与新证明链接均在上述归档，不重做已登记结论。
 
 ## 原超奇异低阶候选已排除
 

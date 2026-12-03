@@ -123,3 +123,7 @@ Linnik给所有大惰p的原ℓ，原单位高度O(logp)、非根1及I^ab的Bogo
 ### R1112：完整Hall已实际去除
 
 半维筛无条件给无穷p的原true degree-p单位非幂，稀疏全本原滤子及二次packing保许多全阶Δ长列。prime-to-p射线角色不再是这一路线的缺口；指定ω与末端导仍欠。筛的短区间上界保O(δ)，未将其误估成O(1)。
+
+### R1113：固定双逆的真实低角色障碍
+
+同一个固定Gaussian双逆的全盘整性可精确读为实际H_a在全部resonant tame/wild低根二重零。原usual-bad只支付a=0,ξ=1。任意ordinary marking的phase已付，不再缺整germ比较；有限固定角的Kummer缺口及其额外角色仍实在。

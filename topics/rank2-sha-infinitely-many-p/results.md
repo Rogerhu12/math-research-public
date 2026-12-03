@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1113（已证明）**：[固定Gaussian双逆在整个普通盘的精确整性条件](results/R1113-the-fixed-gaussian-double-primitive-is-integral-on-the-entire-ordinary-disc.md)。原conductor800 J、固定γ无需CRT；H′_0=0在joint tame生成且非Wieferich时等价于同一Y₂整导数/全盘解析。一般γ的精确障碍是全部s₀|a、4|a及ξ^(p^k)=1的原H_a二重零。实际Hecke测度递推、角Iwasawa整除、全annuli有界拼合与反向有限Fourier证明均保原坐标；完整finite-vector的compact phases使结论涵盖所有ordinary marking。未证所需跨p生成或全部低根消失。
+
 - **R1112（已证明）**：[无穷研究p上真正degree-p射线原单位非幂](results/R1112-large-inert-factors-give-primitive-original-degree-p-ray-units-at-infinitely-many-p.md)。半维下筛得每个大[X,2X]中≫X/log^(3/2)X对惰ℓ,p，p∥ℓ+1且p>X^(1/2+δ)。短k区间双素上筛的O(δ)小于下筛Ω(√δ)，完整支付选择。Hall阶u≪p^(1−ε)，原V取真Hall范数后h=o(p)，故整I^ab非p次幂、真ray长度≫p^ε/logp。稀疏Q_(p²−1)及两次短packing还给≥p^(ε/2−o(1))条不同全阶Δ角色，每条ray长度同样≥p^(ε/2−o(1))；半数保指定μ₄。完整指定ω与末端D仍未确定。
 
 - **R1111（已证明）**：[短整数投影保指定且增长的原tame角色](results/R1111-small-integral-selectors-preserve-the-prescribed-growing-tame-character.md)。固定原V及同一ℓ，物理素𝔭的短整数盒向量配Ramanujan全阶投影只保指定Frobenius轨；高度为O(D²2^ν(m)p^(1−f/D)logp)。AZ与真ray子集packing给指定ω|H_m的非零迭代。对全部m|p²−1、m≤logp/(8loglogp)同时得ray长度≫log⁴p；不同m可由不同full角色贡献，完整Δ处估计尚无正界。
