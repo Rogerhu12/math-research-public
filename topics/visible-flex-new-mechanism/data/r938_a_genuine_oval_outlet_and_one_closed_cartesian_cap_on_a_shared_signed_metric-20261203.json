@@ -1,0 +1,61 @@
+{
+  "source_path": "scripts/r938_a_genuine_oval_outlet_and_one_closed_cartesian_cap_on_a_shared_signed_metric.py",
+  "source_sha256": "46ba2b447733531b463752d997d7fc1a9009fb437cd17ff5b4644bde8c1d5fc9",
+  "source_blob": "b7ded61948d298c69e6c81c928c211d1cdafd8c5",
+  "constants": [
+    0.08,
+    0.000001,
+    0.96,
+    0.92,
+    0.6,
+    0.004,
+    0.005,
+    0.035
+  ],
+  "negative": [
+    [
+      512,
+      48
+    ],
+    [
+      1024,
+      96
+    ]
+  ],
+  "radial_basis": 9,
+  "largest_harmonic": 7,
+  "initial_material_controls": [
+    -0.55,
+    0.24,
+    -0.15,
+    0.18,
+    -0.22
+  ],
+  "fit_levels": [
+    [
+      40,
+      36,
+      13
+    ],
+    [
+      63,
+      52,
+      11
+    ]
+  ],
+  "validation": [
+    [
+      64,
+      64
+    ],
+    [
+      112,
+      112
+    ]
+  ],
+  "proof_blobs": [
+    "9ce89d6fe0cbc0a5e516cd33b57f505fffe0cdfa",
+    "60913bcf71faf78ec83c33d516f3bd69f3fbd410"
+  ],
+  "scope": "A single new signed common material is frozen after two fitting levels. No old Cauchy trajectory or incompatible positive terminal is consumed."
+}
