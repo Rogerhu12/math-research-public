@@ -430,3 +430,5 @@
 
 - [全补域的形状目标与一次真实伴随](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)：完整补域J=0与保护带相位的全局等距延拓双向等价；全通量、C²双缝、横向period、形状导和有条件L²→sup均已证明，实际J及厚度未达标。
 - [消去原圆弧区的短真肩](results/R938-exact-extremal-fronts-and-a-short-physical-shoulder-that-consumes-the-circular-inlet.md)：完整极值前沿充要条件给新.30真负肩，水平凸片给嵌入及自身闭载体D<3.14/材>.946；远帽共同度量与定量reach仍开放。
+
+- [真.5肩达到入口焦距的法管](results/R938-the-full-half-length-true-shoulder-has-a-signed-tube-to-its-first-focal-distance.md)：两整个肩及腰的全signed半径.32管单射和自身D<2.97已证明，突破旧.43/.28界；真实混合桥和远帽仍独需检验。
