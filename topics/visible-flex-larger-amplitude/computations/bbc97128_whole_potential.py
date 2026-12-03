@@ -44,6 +44,19 @@ class Radial:
     def particular(self,end):
         return self.right@np.r_[0.,end]
 
+class CapCompatibleRadial:
+    """Quintic radial profile equal to the flat polar metric on the entire final knot span."""
+    def __init__(self,J):
+        self.J=J;self.n=J+5;self.sp=BSpline(knots(J),np.eye(self.n),5)
+        self.greville=np.array([np.mean(knots(J)[i+1:i+6]) for i in range(self.n)])
+        self.free=np.r_[0,np.arange(2,self.n-6)]
+        self.T=np.zeros((self.n,len(self.free)))
+        self.T[self.free,np.arange(len(self.free))]=1.;self.T[1,0]=1.
+    def particular(self,end):
+        rho,slope,_=end
+        out=np.zeros(self.n);out[-6:]=rho+slope*(self.greville[-6:]-1.)
+        return out
+
 def polar_lift(cap,p,L,t,u):
     """All derivatives are in t and the true end material angle u."""
     t=np.atleast_1d(t);u=np.atleast_1d(u);r=cap.rho+L*(1-t)
@@ -99,17 +112,20 @@ class Model:
     def __init__(self,state,J,K,free_metric,nt,nu,args):
         self.old=state;self.cap=state.cap;self.p=state.p;self.J=J;self.K=K
         self.free_metric=free_metric;self.args=args;self.rad=Radial(J);self.nf=len(self.rad.free);self.np=self.nf*(K+1)
+        self.compatible_cap=free_metric and bool(getattr(args,"compatible_cap",False))
+        self.rrad=CapCompatibleRadial(J) if self.compatible_cap else self.rad
+        self.rnf=len(self.rrad.free)
         self.world=bool(getattr(args,"world_metric",False))
         self.free_pole=bool(getattr(args,"free_pole",False))
         if self.free_pole and not free_metric:raise ValueError("free pole is currently a metric design parameter")
-        self.rsl=slice(self.np,self.np+self.nf);self.pindex=self.np+self.nf if self.free_pole else None
+        self.rsl=slice(self.np,self.np+self.rnf);self.pindex=self.np+self.rnf if self.free_pole else None
         self.t=np.unique(np.r_[np.linspace(0,1,nt),1-np.linspace(0,state.cap.width,25)/state.L])
         self.t=self.t[(self.t>=0)&(self.t<=1)]
         if self.world:
             from bbc97128_potential_transport import midpoint_grid
             self.t=midpoint_grid(self.t)
         self.u=np.linspace(0,np.pi/2,nu);self.nt=len(self.t);self.nu=nu
-        self.nr=self.nt*nu;self.m=self.np+(self.nf+1+int(self.free_pole) if free_metric else 0)
+        self.nr=self.nt*nu;self.m=self.np+(self.rnf+1+int(self.free_pole) if free_metric else 0)
         modes=2*np.arange(nu);U=self.u[:,None]
         self.De=(-modes[None,:]*np.sin(U*modes[None,:]))@np.linalg.inv(np.cos(U*modes[None,:]))
         inner=2*np.arange(1,nu-1);self.Do=np.zeros((nu,nu))
@@ -128,14 +144,14 @@ class Model:
         self.odd=(self.D[0][0]-self.D[0][self.nu-1])/2
         candidates=np.arange(self.nf)*(self.K+1)+1
         self.apivot=int(candidates[np.argmax(abs(self.odd[candidates]))])
-        row=self.rad.sp(0.)@self.rad.T
+        row=self.rrad.sp(0.)@self.rrad.T
         self.rpivot=int(np.argmax(abs(row)));self.rpivot_value=float(row[self.rpivot])
         wa=self.old.fields([0.],[0.,np.pi/2])[0]
         self.asign=1. if wa[0]>=wa[1] else -1.
     def parts(self,L,p=None):
         p=self.p if p is None else p
         pc=self.rad.particular([.5*(p*p+self.cap.rho**2),-L*self.cap.rho,L*L])
-        rc=self.rad.particular([self.cap.rho,-L,0.])
+        rc=self.rrad.particular([self.cap.rho,-L,0.])
         return pc,rc
     def base(self,L,p=None):
         p=self.p if p is None else p
@@ -146,10 +162,11 @@ class Model:
         self.cacheKey=(L,p);self.cacheBase=(base,rc)
         return self.cacheBase
     def initial(self):
-        if self.old.J==self.J and self.old.K==self.K and (not self.free_metric or self.old.rj==self.J):
-            z=self.old.pc[self.rad.free,:].ravel().copy()
+        if self.old.J==self.J and self.old.K<=self.K and (not self.free_metric or self.old.rj==self.J):
+            coeff=np.zeros((self.nf,self.K+1));coeff[:,:self.old.K+1]=self.old.pc[self.rad.free,:]
+            z=coeff.ravel()
             if self.free_metric:
-                z=np.r_[z,self.old.rc[self.rad.free]]
+                z=np.r_[z,self.old.rc[self.rrad.free]]
                 if self.free_pole:z=np.r_[z,self.old.p]
                 z=np.r_[z,np.log(self.old.L)]
             return z
@@ -164,7 +181,7 @@ class Model:
             coeff.append(np.linalg.lstsq(A,y,rcond=1e-12)[0])
         z=np.column_stack(coeff).ravel()
         if self.free_metric:
-            rz=np.linalg.lstsq(A,self.old.rs(t)-B@rc,rcond=1e-12)[0]
+            rz=np.linalg.lstsq(B@self.rrad.T,self.old.rs(t)-B@rc,rcond=1e-12)[0]
             z=np.r_[z,rz]
             if self.free_pole:z=np.r_[z,self.old.p]
             z=np.r_[z,np.log(L)]
@@ -193,7 +210,7 @@ class Model:
             upper=max(2.,2*lower)
             while length(upper)<np.pi/2:upper*=2
             chosen=brentq(lambda r:length(r)-np.pi/2,lower,upper,xtol=2e-14)
-            current=float(self.rad.sp(0.)@(rc+self.rad.T@z[self.rsl]))
+            current=float(self.rad.sp(0.)@(rc+self.rrad.T@z[self.rsl]))
             z[self.np+self.rpivot]+=(chosen-current)/self.rpivot_value
         return z
     def fields(self,z,jac=False):
@@ -203,7 +220,7 @@ class Model:
         p=z[self.pindex] if self.free_pole else self.p
         base,rc=self.base(L,p);P=base+np.array([D@z[:self.np] for D in self.D])
         if self.free_metric:
-            rcoef=rc+self.rad.T@z[self.rsl]
+            rcoef=rc+self.rrad.T@z[self.rsl]
             r=[np.repeat(B@rcoef,self.nu) for B in self.RB]
         else:r=self.fixedr
         if not jac:return P,r,L
@@ -211,7 +228,7 @@ class Model:
         for i in range(6):dP[i,:,:self.np]=self.D[i]
         dr=np.zeros((3,self.nr,self.m));dL=np.zeros(self.m)
         if self.free_metric:
-            for i in range(3):dr[i,:,self.rsl]=np.repeat(self.RB[i]@self.rad.T,self.nu,axis=0)
+            for i in range(3):dr[i,:,self.rsl]=np.repeat(self.RB[i]@self.rrad.T,self.nu,axis=0)
             ep=2e-6;plus,rcp=self.base(L*np.exp(ep),p);minus,rcm=self.base(L*np.exp(-ep),p)
             dP[:,:,-1]=(plus-minus)/(2*ep)
             for i in range(3):dr[i,:,-1]=np.repeat(self.RB[i]@(rcp-rcm)/(2*ep),self.nu)
@@ -236,7 +253,7 @@ class Model:
             slope=float(simpson(r0/(S*c),x=self.u))
             goal=-simpson(dc,x=self.u,axis=0)/slope
             correction=(goal-dr[0,0])/self.rpivot_value
-            for i in range(3):dr[i]+=np.repeat(self.RB[i]@self.rad.T[:,self.rpivot],self.nu)[:,None]*correction
+            for i in range(3):dr[i]+=np.repeat(self.RB[i]@self.rrad.T[:,self.rpivot],self.nu)[:,None]*correction
         return P,r,L,dP,dr,dL
     def quantities(self,z,jac=False):
         val=self.fields(z,jac)
@@ -319,7 +336,7 @@ class Model:
         L=np.exp(z[-1]) if self.free_metric else self.old.L
         p=z[self.pindex] if self.free_pole else self.p
         pc,rc=self.parts(L,p);pc=pc[:,None]*np.eye(1,self.K+1)+self.rad.T@z[:self.np].reshape(self.nf,self.K+1)
-        if self.free_metric:rj=self.J;rc=rc+self.rad.T@z[self.rsl]
+        if self.free_metric:rj=self.J;rc=rc+self.rrad.T@z[self.rsl]
         else:rj=self.old.rj;rc=self.old.rc.copy()
         return State(J=self.J,K=self.K,L=L,pc=pc,rj=rj,rc=rc,p=p,cap=self.cap,origin=self.old.origin,metric_id=self.old.metric_id)
 
@@ -388,6 +405,10 @@ def report(state,per=7,nu=128):
                 quadrant_round_length=float(simpson(c,x=b.u)),octant_round_area=area,octant_area_defect=area-np.pi/2,
                 radial_K_range=[float(q["K"].min()),float(q["K"].max())],
                 waist_Gauss=float(-state.rs(0.,2)/(state.L**2*state.rs(0.))),
+                cap_metric_derivatives_2_to_5=[float(state.rs(1.,d)) for d in range(2,6)],
+                cap_exterior_Gauss_linear_coefficient=float(state.rs(1.,3)/(state.L**3*state.cap.rho)),
+                cap_exterior_Gauss_cubic_coefficient_if_lower_jets_zero=float(state.rs(1.,5)/(6*state.L**5*state.cap.rho)),
+                cap_sixth_control_offset=float(state.rc[-6]-(state.cap.rho+state.L*(1-np.mean(knots(state.rj)[state.rj:state.rj+5])))),
                 scope="Scalar residual and local differential invariants; develop and verify the actual world surface independently.")
 
 def jacobian_check(b,z):
@@ -395,6 +416,16 @@ def jacobian_check(b,z):
     h=2e-7;J=b.energy(z,True);f=b.energy(z+h*d);g=b.energy(z-h*d)
     if J is None or f is None or g is None:return None
     fd=(f-g)/(2*h);an=J@d;err=float(np.linalg.norm(fd-an)/max(1,np.linalg.norm(fd)))
+    details=dict(stage="model_jacobian",random_relative=err,
+                 block_absolute={k:float(np.sqrt(2*v)) for k,v in objective_costs(b,fd-an).items()})
+    if b.free_pole:
+        direction=np.zeros(len(z));direction[b.pindex]=1.
+        plus=b.energy(z+h*direction);minus=b.energy(z-h*direction)
+        polefd=(plus-minus)/(2*h);polean=J[:,b.pindex]
+        details["pole_relative"]=float(np.linalg.norm(polefd-polean)/max(1,np.linalg.norm(polefd)))
+        details["pole_block_absolute"]={k:float(np.sqrt(2*v)) for k,v in objective_costs(b,polefd-polean).items()}
+        if details["pole_relative"]>3e-4:raise ArithmeticError("pole derivative mismatch "+str(details))
+    print(json.dumps(details),flush=True)
     if err>3e-4:raise ArithmeticError("scalar derivative mismatch "+str(err))
     return err
 
@@ -526,6 +557,7 @@ def main():
     p.add_argument("--hard-quarter",action="store_true");p.add_argument("--cap-frame-weight",type=float,default=10.)
     p.add_argument("--scalar-weight",type=float,default=.01)
     p.add_argument("--cap-jet-weight",type=float,default=0.);p.add_argument("--free-pole",action="store_true")
+    p.add_argument("--compatible-cap",action="store_true")
     p.add_argument("--closure-weight",type=float,default=8.);p.add_argument("--nt",type=int,default=161);p.add_argument("--nu",type=int,default=192)
     a=p.parse_args()
     if a.mode=="prepare":

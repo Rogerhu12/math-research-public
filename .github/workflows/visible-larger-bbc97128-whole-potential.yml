@@ -11,11 +11,11 @@ permissions:
 jobs:
   continue:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        arm: [design]
+        arm: [compatible, support]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -32,6 +32,17 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install numpy scipy
+      - name: Verify tracked topic byte budget
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          tree=subprocess.check_output(['git','rev-parse','HEAD:topics/visible-flex-larger-amplitude'],text=True).strip()
+          d=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1'],text=True))
+          if d.get('truncated'):raise RuntimeError('incomplete topic tree')
+          total=sum(x.get('size',0) for x in d['tree'] if x['type']=='blob')
+          print(json.dumps(dict(topic_tree=tree,tracked_topic_bytes=total,limit=200000000)))
+          if total>=200000000:raise RuntimeError('topic byte budget exceeded')
+          PY
       - name: Recover the actual completed world-metric design
         shell: bash
         run: |
@@ -40,9 +51,9 @@ jobs:
           python - <<'PY'
           import hashlib,json,subprocess,time,zipfile
           from pathlib import Path
-          path=Path('input/actual.zip');sha='86b1c9b2935af3c43c5828cefb20f0782afeadf5740a6bc4001f2494dd698a93'
+          path=Path('input/actual.zip');sha='6190acf74918286c4c41fe4e77a7ce3a003f17c773539e014c1329bf07855d2d'
           for attempt in range(6):
-              with path.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15771054765/zip'],stdout=f)
+              with path.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15773499917/zip'],stdout=f)
               if q.returncode==0 and hashlib.sha256(path.read_bytes()).hexdigest()==sha:break
               time.sleep(min(5*2**attempt,45))
           else:raise RuntimeError('actual stored scalar input unavailable')
@@ -51,11 +62,11 @@ jobs:
               if len(names)!=1:raise RuntimeError('ambiguous initial state')
               data=z.read(names[0])
           digest=hashlib.sha256(data).hexdigest()
-          if digest!='65115f64a3180a9f7a72f26641b1f21fa9eedceec2737dbd703382127ca8a541':raise RuntimeError('different completed design')
+          if digest!='7a69a37c1c3affffb0a27abdbd6a973f387f594368d1ecbe132b8ba3ca266a9e':raise RuntimeError('different completed design')
           Path('input/initial.npz').write_bytes(data)
-          print(json.dumps(dict(run=47202760840,artifact=15771054765,zip_sha256=sha,source_sha256=digest)))
+          print(json.dumps(dict(run=47205394941,artifact=15773499917,zip_sha256=sha,source_sha256=digest)))
           PY
-      - name: Close cap angular jets while freeing the true polar separation
+      - name: Continue with a flat metric collar and a separately changed waist
         shell: bash
         env:
           ARM: ${{ matrix.arm }}
@@ -64,11 +75,26 @@ jobs:
           D=topics/visible-flex-larger-amplitude/computations
           script="$D/bbc97128_whole_potential.py"
           python "$script" audit input/initial.npz --nu 128 | tee output/input-audit.json
-          extra=()
-          if [ "$ARM" = design ]; then extra+=(--hard-quarter); fi
-          python "$script" "$ARM" input/initial.npz output/solved.npz --J 30 --K 14 --steps 120 --peak .02 --world-metric --hard-amplitude --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --closure-weight 30 "${extra[@]}" | tee output/world-solve.jsonl
-          python "$script" audit output/solved.npz --nu 128 | tee output/scalar-audit.json
-          python "$script" develop output/solved.npz output/developed.npz --nt 161 --nu 192 | tee output/world-audit.json
+          cp input/initial.npz output/start.npz
+          if [ "$ARM" = support ]; then
+            python - <<'PY' | tee output/waist-insertion.jsonl
+          import json,sys
+          sys.path.insert(0,'topics/visible-flex-larger-amplitude/computations')
+          from bbc97128_support_waist_seed import State,insert,check
+          old=State('input/initial.npz')
+          for fraction in (1.,.5,.25):
+              state,phase=insert(old,.60,fraction,-.6,22,.90)
+              audit=check(old,state,phase,.60,-.6,.90)
+              print(json.dumps(dict(fraction=fraction,**audit)),flush=True)
+              if audit['minimum_sample_r']>0 and audit['minimum_sample_W2']>0:
+                  state.save('output/start.npz')
+                  break
+          else:raise RuntimeError('no valid support-waist initial star chart')
+          PY
+          fi
+          python "$script" design output/start.npz output/solved.npz --J 30 --K 22 --steps 90 --peak .02 --world-metric --hard-amplitude --hard-quarter --compatible-cap --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
+          python "$script" audit output/solved.npz --nu 160 | tee output/scalar-audit.json
+          python "$script" develop output/solved.npz output/developed.npz --nt 201 --nu 256 | tee output/world-audit.json
           python "$D/bbc97128_potential_transport.py" output/solved.npz --world output/developed.npz --jac-check | tee output/transport-audit.json
       - name: Record actual outputs
         if: always()
@@ -79,7 +105,7 @@ jobs:
           import numpy,scipy
           out=Path('output');out.mkdir(exist_ok=True)
           rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
-          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Continuation of the actual design with cap angular-jet closure and free physical pole separation. The metric is still being designed; actual world geometry is independently developed.')
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='New design input with a genuine flat radial metric collar and optional prescribed support waist. Same initial checkpoint, exact angular zero extension, independent world and cap-jet audits. This is not fixed-metric refinement.')
           (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
           print(json.dumps(data))
           PY

@@ -68,3 +68,5 @@ R1301同一整柱上真外标距²=7.84−τ与半角独立；世界frame三分�
 ## R1303 — 已付与缺口
 
 真实固定双half有限角传输全原graph逆在[-1,1]除有限坏集成立，某θ∈[.5,.75]好；保metric controls/尾/返回。大forcing未解，非shape-only或宏闭族。 [完整证明](results/R1303-finite-angle-transmission-has-a-full-all-mode-inverse-outside-a-discrete-exceptional-set.md)。
+
+2026-12-04：原g+原真帽已由R1306完全排除；P新输入用末整径格真平度量领，另一臂再改支撑腰，均明示设计g。实际p/H¹120步world.049976/帽缝.047864已近平台，详见[实际回执与完整改形](notes/2026-12-04-bbc97128-flat-collar-potential.md)。
