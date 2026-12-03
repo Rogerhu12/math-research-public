@@ -175,3 +175,10 @@ R41 push非快进，立即pull --rebase到5599c7c25c35b6a4e55c33c9f2ed182437b56f
 R41已推5cbd53185eb786d907a15ab7307b8aec15ca9f25。独立审0b666c402ea650caf2e9939f75099648fb82c370全文：geometric Cartan矩阵、裸det修正、源Tate子格与polarized HT、cyclic weight1的1+1/p规范、even缩放、odd[i]标记及Serre导数交换子逐式通过。完整保留局部log与绝对Čech有限点CRT界限。19:35重新搜所有题名前缀issue，仍仅#14/#16/#17；读取两issue最新评论，同行已推进原normal Taylor模板与原Robert cubic整除，继续交叉协调。
 
 R42 push非快进，立即pull --rebase到e1d5c52255ed63a4d85edfea08668f1107431f3b，根与题面blob未变。
+
+
+## 2026-12-03 19:40 台北：R44固定Gaussian方程
+
+R42已推52aa1a3df7620be4f6eb8e97236d1c1019ee72a5，#17评论7377012310。独立审核542add084b269f91c4fa1b9b1743d43b534b04e5：单轨道Volkenborn极限保留非s整除指数、首B零点极均值、全coprime同源方块与共同解析域、真实λT恒等、tame/full生成及Neumann反演逐项成立。式(4)未改为无证的复同源恒等。同步读两同行当前HANDOFF及R19–R22/R26–R28 issue说明。
+
+R44 push非快进/竞态后立即pull --rebase到0fb68e35b797041d7a00cdca2f277b7cbb8cc6b6；根与题面blob未变，继续推送。

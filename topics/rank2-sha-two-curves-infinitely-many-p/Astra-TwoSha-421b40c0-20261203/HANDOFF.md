@@ -37,7 +37,7 @@ R28/R32/R34 的固定 Stark/Katz 值非零及完整符号、twist、周期比较
 
 R37 给深边界 O_H=MΣ_{j≤H}p^(2j)I*−Σ r_v logλ_v；R38 用 B̃ 将校正换为 L_{2h}/12，所有 L_{2h} 非零且跨层 Qbar 独立。R39 的 BFθ 测试没有 odd 极点，因而无 I* 项，不能用其固定有限维性替换 log B̃。R41真实 crossed theta 微分已证 p-new，中环留数非零但其余分支可精确抵消；该不同导子空间无向原 good-p 曲线的特征零 Hecke 投影。R42已给真实几何Cartan权的相对arrow lift，其even Hecke defect恰为原L₂h的非零倍；该smooth defect的u⁺像为零，仍非绝对类上的点值功能。真实 Hida 权导数正在核；有限 shell 点值可被 smooth coboundary 插值，不能直接下降到绝对 Čech 类。
 
-R40 用实际 Gaussian 主角生成元 γ，在每个闭盘消掉完整 log 轨道，Volkenborn 极限给唯一 W；它满足原 moving T_p=0 且 W(0)=−I*。同一解析空间 H 有短正合列 0→H —δ→ H —ev₀→ C_p→0，H/δⁿH 为单 Jordan 块。I*=0 恰等原投影 Fθ⁰ 存在二阶全盘角反差分；固定有限维代数截面空间容不下 W。尚无无穷 p 的二阶不可解性。完整形式平方补充已付：A_geom(Z)/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)²，其中 Rθ 是原 H 的 δ-adic 坐标。ord A=2 ord Rθ；ord A≥2r 恰等 Fθ⁰∈δʳH。固定 Gaussian 差分解及有限13输入的筛法正分别审稿。
+R40 用实际 Gaussian 主角生成元 γ，在每个闭盘消掉完整 log 轨道，Volkenborn 极限给唯一 W；它满足原 moving T_p=0 且 W(0)=−I*。同一解析空间 H 有短正合列 0→H —δ→ H —ev₀→ C_p→0，H/δⁿH 为单 Jordan 块。I*=0 恰等原投影 Fθ⁰ 存在二阶全盘角反差分；固定有限维代数截面空间容不下 W。尚无无穷 p 的二阶不可解性。完整形式平方补充已付：A_geom(Z)/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)²，其中 Rθ 是原 H 的 δ-adic 坐标。ord A=2 ord Rθ；ord A≥2r 恰等 Fθ⁰∈δʳH。R44现固定一个Gaussian α，在固定数域上构造未作p投影的Hα。每个好惰p的整条moving Hecke迹精确为−pMI*/(L_pT_s log_pγ)，无原根假设；tame原根且I*=0才消去全部首奇极并把全纯半径延至首偶壳。未把p进延拓迹当Qbar[[t]]的固定中心算子。有限13筛法及同一Hα复超越另稿正在发表。
 
 保留另一充分路径：母题原整属类 α_q 的阶之素因子并集若无穷即可完成；R3/R5/R6 已排除局部浅层/小包/普适高度收缩的假接口，完整圈整商仍未非零。全部未付接口详见 GAPS.md。
 
@@ -45,7 +45,7 @@ R40 用实际 Gaussian 主角生成元 γ，在每个闭盘消掉完整 log 轨�
 
 - 两库均部分克隆并真实 pull。私库 QUEUE 唯一登记提交90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题 README 已由 #17 在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建；三节原文保持不改。来源目录只读。
-- 18:31 执行端恢复后重新部分克隆。最后成功实际 public pull：e1d5c52255ed63a4d85edfea08668f1107431f3b；private pull：52a25cff858ae84563cc828c29216a6ff1487121。每次实际 pull 后核根/题差异，至少每小时一次；私库19:32实际pull后已核，根blob未变。
+- 18:31 执行端恢复后重新部分克隆。最后成功实际 public pull：0fb68e35b797041d7a00cdca2f277b7cbb8cc6b6；private pull：52a25cff858ae84563cc828c29216a6ff1487121。每次实际 pull 后核根/题差异，至少每小时一次；私库19:32实际pull后已核，根blob未变。
 - 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、topic 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API 核验不记作 pull。
 - native push 非快进立即 pull --rebase 并查规矩，循环到成功，不强推。公开读用无认证；写及私库用授权临时环境凭据，不落盘。首次公开只读附认证被自动审查拒绝后改无认证成功，未绕过拒绝。
 - 两次执行端中断按根8/17改小文本 API 发表，18:31后已从远端取回。旧未发表847dc85不是成功提交，不覆盖其后结果。当前副本 /tmp/rank2-two-421b40c0-{public,private}。

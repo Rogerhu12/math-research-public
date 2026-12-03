@@ -205,3 +205,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R42 — 真奇异权相对同源提升及判别式Hecke余项
 
 [完整证明](results/R42-singular-weight-isogeny-lift-and-discriminant-hecke-defect.md)：先直接算出裸determinant规范的geometric Cartan缺项，再用完整源塔与σ_q=(q*)⁻¹ω源构造真权提升。球面迹扣源值的smooth余项精确等于原ΣP_q log U_q，even处是L₂h非零倍，odd处由完整[i]及tame标记精确相消。其无log导数部分恰为固定weight3 Serre-Hecke交换子。局部u⁺像为零；有限点CRT说明无相对刚化时不能用这些点值读绝对Čech类。
+
+
+## R44 — 固定Gaussian差分方程及原整条moving Hecke迹
+
+[完整证明](results/R44-fixed-gaussian-difference-equation-and-original-moving-hecke-trace.md)：一个与p无关的代数同源差分方程给固定数域系数的Hα。单循环Volkenborn平均在首偶壳之前保留所有m，首奇节点值是各真轨道的I均值；全moving迹恰为−pMI*/(L_pT_s log_pγ)，usual无限时恒零，不需原根假设。tame原根才使I*=0消去全部首奇极；若进一步生成完整紧角群则有全盘二阶可解性。未把有限tame原根等同wild生成，未把各p的解析fiber值当固定代数数。

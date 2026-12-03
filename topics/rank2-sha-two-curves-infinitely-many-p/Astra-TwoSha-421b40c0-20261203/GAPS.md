@@ -253,3 +253,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R42：实际Pan型相对lift已付但绝对点值不能跳过
 
 [R42](results/R42-singular-weight-isogeny-lift-and-discriminant-hecke-defect.md) 保持源塔/全arrow而构造真正geometric Cartan本征的奇异权局部提升，非只给广义权。其全cyclic Hecke defect精确为原Δ单位的even校正，u⁺像为零。有限点值能由smooth零cochain任意改变，故这不是无选择的绝对Čech功能；需要真正全局相对类或校正边界。Serre导数给同一固定weight3空间，却尚有带log的完整导数项，不能删掉。
+
+
+## R44：同一固定特征零差分解的真实全Hecke约束
+
+[R44](results/R44-fixed-gaussian-difference-equation-and-original-moving-hecke-trace.md) 的Hα未依p作角投影。每个好惰p均有原全moving迹公式，因此两坏反设确实约束同一固定germ；其目标fiber点离开formal center，值是p进无限延拓和，尚非Qbar[[t]]的局部Hecke算子。primitive tame时全极均值变成单极值，使坏条件增加全纯半径；非primitive时只有全极均值零。即使无坏条件，Hα已亚纯延拓至首偶壳，故不能把去极增益直接搬给允许亚纯uniformization的André准则。真正缺的是系数算术大小或另一个同源全局算子比较。
