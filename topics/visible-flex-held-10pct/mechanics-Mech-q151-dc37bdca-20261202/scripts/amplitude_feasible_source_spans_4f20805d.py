@@ -4,6 +4,7 @@ from contextlib import contextmanager
 import fcntl
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import tempfile
@@ -625,8 +626,9 @@ def main():
     p.add_argument('--cache',type=Path)
     p.add_argument('--grid-dir',type=Path)
     p.add_argument('--archive',type=Path,help='Original signed 25-state source ZIP')
-    p.add_argument('--resume-archive',type=Path,help='Previous numerical readback progress ZIP')
-    p.add_argument('--resume-artifact-id',type=int,help='Download the earlier readback progress ZIP by artifact ID')
+    resume=p.add_mutually_exclusive_group()
+    resume.add_argument('--resume-archive',type=Path,help='Previous numerical readback progress ZIP')
+    resume.add_argument('--resume-artifact-id',type=int,help='Download the earlier readback progress ZIP by artifact ID')
     p.add_argument('--resume-archive-sha256')
     p.add_argument('--work',type=Path)
     p.add_argument('--max-groups',type=int,default=0)
@@ -635,8 +637,8 @@ def main():
     if args.self_test:
         self_test()
         return
-    if args.work is None or args.max_groups<0 or args.minutes<0:
-        p.error('Provide a persistent --work directory and nonnegative interruption limits')
+    if args.work is None or args.max_groups<0 or not math.isfinite(args.minutes) or args.minutes<0:
+        p.error('Provide a persistent --work directory and finite, nonnegative interruption limits')
     plan=json.loads(args.plan.read_bytes())
     if plan['schema']!='q151-prescribed-F90-frozen-source-span-path-plan-v1':
         p.error('Unknown plan schema')
