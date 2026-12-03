@@ -341,3 +341,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 21:47 台北：R63原GM/Hasse相对曲率
 
 根全文核393ccf2dfee15c8867edad609d549ba7d233e45d：核frame genericT极点的(p−1)阶导数、cusp logarithmic basis的N^p−N、Hasse三项系数及末项递推、简单根、固定cover的有界branch/divisor、D^p=0及两F的spreadout线性独立。未用全曲率替代原中心。21:42私库实际pull5864bc4c0bda5259df50d20282af464d9a43160f，根blob f91824ac60d4bc6180e9920d249caacfde83f714未变，下次不晚于22:42。R62allh native0acdb2f91dc09914754a538fbc1cf2ae6ca16da4，pull8b57b0d5e443aed246142da1907b99352f4ce755，首次成功，两public规则未变。全文回读#16R45/R46原文，复用其usual与fixed f精确接口。
+
+
+## 2026-12-03 21:52 台北：R64原中心Cartier
+
+根全文核9552e1a81ef5c0852a7c8420f8691970339c2d2c：独立核Cayley residue指数、F order4容许的≤p−3低jet、h/t、Frobenius取常数的精度、原node符号、R_p部分分式与cusp留数、Bezout式符号及charp常数/奇性余项。R63 nativedbe1b2b12f777c4a58677d1fe829c6fd2cca086a，实际pull158ef8efea454ccb1b1a1367c9d081d968c507e3，首次成功，两规则未变。

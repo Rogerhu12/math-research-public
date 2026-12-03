@@ -166,3 +166,6 @@ R62全h精确比较完成，任意正估价均允许。复用#16R45/R46的origin
 
 
 R63原相对曲率及两行rank2已完整证明。R64的中心Cartier与两个cusp logarithm、relativeFrobenius低jet及fixed输出空间均已审，正逐条发表；继续把真实全U dividedFrobenius替换有限截断，并探索保原O的固定surface比较。
+
+
+R64原O的Cartier首位已证。对应period jet已在原相对Frobenius矩阵识别，double Cartier可落于固定有限维pole空间；更强的global divided Hodge Frobenius列及O(p)极阶正在审。下一须保原O将relative操作接向fixed absolute比较，而非仅固定输出维数。

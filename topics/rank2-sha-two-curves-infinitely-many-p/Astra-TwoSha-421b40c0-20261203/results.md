@@ -345,3 +345,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R63：原Gauss–Manin叶与真Hasse水平列的相对曲率](results/R63-original-gauss-manin-foliation-and-relative-hasse-curvature.md)。已证明。原Picard–Fuchs系统、normalized Wronskian、显式Hasse多项式及其所有简单根完全推导；raw additive primitive在frame bundle和去掉base曲率的真实Hasse水平列上都有非零relative p曲率。两行在共同fine cover的Hasse残数列对每个大惰p秩二。它说明全曲率与原中心平均是不同读数，不由原I*=0推出whole Hasse曲率零。
+
+
+- [R64：原出生中心的精确Cartier首digit与固定两cusp对数](results/R64-original-central-cartier-evaluation-and-the-two-cusp-logarithm.md)。已证明。真实Cayley系数κ_(p+1)等于Cartier(F b_< dt/(d h²))在同一marked O的读数之p次幂，原I*/p还带−1/(M c_b^node)。所需B/U低jet确为p整，h是原Hasse列；全局部分分式给唯一规范Bezout多项式P及固定两cusp log，明确特征p的pth-power歧义为何不影响原系数。不以全Hasse残数非零替代中央读数，无穷非零未证。
