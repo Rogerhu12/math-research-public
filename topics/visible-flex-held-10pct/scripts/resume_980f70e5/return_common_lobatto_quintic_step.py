@@ -13,6 +13,8 @@ import shutil
 import subprocess
 import sys
 
+import numpy as np
+
 
 MODEL_SHA = "0508edc25e1d691ed871fc70eee4146f23e16f04dcc13fb2b11901acdeb80b30"
 BASE_FIELD = "2db4044bf3adf377c165927c6de4465e62cd8089b0df93fc5f9ca22e5d651d7a"
@@ -33,6 +35,38 @@ def save(path, data):
     temp = path.with_suffix(path.suffix + ".partial")
     temp.write_text(json.dumps(data, indent=2) + "\n")
     temp.replace(path)
+
+
+
+def position_spectrum(value, target):
+    """All raw-angle samples; spectral blocks are diagnostics, never filters."""
+    value, target = np.asarray(value), np.asarray(target)
+    normal = np.cross(target[:, 1], target[:, 2])
+    normal /= np.linalg.norm(normal, axis=1)[:, None]
+    scalar = np.einsum("nc,nc->n", value, normal)
+    tangent = value - scalar[:, None] * normal
+
+    def spectral(x):
+        if x.ndim == 1:
+            x = x[:, None]
+        n = len(x)
+        coeff = np.fft.rfft(x, axis=0) / n
+        amplitude = 2 * np.linalg.norm(coeff, axis=1)
+        amplitude[[0, -1]] /= 2
+        weight = np.full(len(coeff), 2.)
+        weight[[0, -1]] = 1.
+        energy = weight * np.sum(abs(coeff)**2, axis=1)
+        indices = np.argsort(amplitude)[-16:][::-1]
+        return dict(
+            rms=float(np.sqrt(np.mean(np.sum(x*x, axis=1)))),
+            peak=float(np.linalg.norm(x, axis=1).max()),
+            raw_angle_modes=[dict(mode=int(k), amplitude=float(amplitude[k]),
+                                 real=coeff[k].real.tolist(), imag=coeff[k].imag.tolist())
+                             for k in indices],
+            rms_above={str(cut): float(np.sqrt(energy[cut+1:].sum()))
+                       for cut in [36, 72, 96, 144, 192]})
+    return dict(normal=spectral(scalar), tangent=spectral(tangent),
+                meaning="Finite complete residual projected on its stated reference; frequency blocks identify remaining directions and are not acceptance quantities")
 
 
 def main():
@@ -92,6 +126,20 @@ def main():
         cap_whole_chart_sources=cs["identity"]["sources"], trials={},
         scope="True full and half original common returns; finite spatial comparisons plus own continuous cap rows")
     shutil.copyfile(model_path, out / "common-model.json")
+    matrix_file = shoulder_response / "cartesian-response.npz"
+    if sha(matrix_file) != model["sources"]["shoulder_space"]:
+        raise ValueError("Changed original full shoulder matrix")
+    x = np.asarray(model["candidates"][a.candidate]["coordinates"])[6:]
+    with np.load(matrix_file) as matrix:
+        baseline = matrix["base"][0]
+        predicted = baseline + np.einsum("nck,k->nc", matrix["jacobian"][0], x)
+        target = matrix["target"].transpose(1, 0, 2)
+        diagnostics = dict(
+            raw=model["raw"], candidate=a.candidate,
+            baseline=position_spectrum(baseline, target),
+            linear_trial=position_spectrum(predicted, target))
+    save(out / "position-model-diagnostics.json", diagnostics)
+    print(json.dumps(dict(position_model_diagnostics=diagnostics)), flush=True)
 
     def checkpoint():
         save(out / "trial-ledger.json", ledger)
@@ -144,6 +192,11 @@ def main():
             if load(edge)["field_sha256"] != field_sha or load(field)["field"]["final"]["f"] >= 2e-10:
                 raise ValueError("Incomplete or changed own original shoulder return")
             trial["shoulder_field"] = field_sha
+            actual_edge = load(edge)
+            actual_position = np.asarray(actual_edge["final"])[:, 0] - np.asarray(actual_edge["target"])[:, 0]
+            actual_position[:, 2] -= actual_edge["dz"]
+            trial["position_spectrum"] = position_spectrum(actual_position, actual_edge["target"])
+            save(shoulder / "position-spectrum.json", trial["position_spectrum"])
             signed = node + [s / "read_signed_shoulder_body.cjs"]
             for key, value in fixed_inputs.items():
                 signed += ["--" + key, value]
