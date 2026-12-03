@@ -1,7 +1,7 @@
 {
   "identity": "One joint shape on all 30145 saved curvature jets, all indexed ordered short pairs and the two nonzero marked second harmonics",
   "source_script": "scripts/torsion_helix_all_saved_jets_joint_constraint_generation.py",
-  "source_git_blob": "d2d282f857d2e37c08ec10ab8db297a79550ae89",
+  "source_git_blob": "ecf22c358128262663ab79b052d03717a0170cff",
   "dependency_blobs": {
     "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
     "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
@@ -266,5 +266,5 @@
     "--output",
     "result"
   ],
-  "scope": "Do not reconstruct previous surfaces, potentials, low modes or entropy values. Start from the official 18 shoulder + 20 exterior jet blocks and the changed full-step H. Screen all indexed curvatures, and use full KD separation to add missed physical addresses. Only genuine candidate geometries passing those tests receive a new harmonic solution and actual new rim loads. The finite measurements do not certify continuum reach or isometry."
+  "scope": "Do not reconstruct previous surfaces, potentials, low modes or entropy values. Start from the official 18 shoulder + 20 exterior jet blocks and the changed full-step H. Screen all indexed curvatures, and use full KD separation to add missed physical addresses. Only genuine candidate geometries passing those tests receive a new harmonic solution and actual new rim loads. The finite measurements do not certify continuum reach or isometry. Violating new principal directions are pulled back to fixed material Rayleigh rows with a signed absolute fallback at zero; only separate full nonlinear eigenvalue tests constitute finite acceptance."
 }
