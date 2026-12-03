@@ -307,12 +307,15 @@ class Objective:
         frame,dframe=self.marches[0].run(x,der)
         back,dback=self.marches[1].run(x,der)
         gap=frame[-1,:,:3,:]-back[-1,:,:3,:]
-        pts=np.concatenate((self.fixed,frame[:,self.ids,:3,3],back[:,self.ids,:3,3]))
+        pts=np.concatenate((self.fixed,np.take(frame[:,:,:3,3],self.ids,axis=1),
+                            np.take(back[:,:,:3,3],self.ids,axis=1)))
         plane=np.array([1.,1.,-1.])
         pts=np.concatenate((pts,pts*plane))
         dpts=None
         if der:
-            dpts=np.concatenate((np.zeros((*self.fixed.shape,len(x))),dframe[:,self.ids,:3,3],dback[:,self.ids,:3,3]))
+            dpts=np.concatenate((np.zeros((*self.fixed.shape,len(x))),
+                                 np.take(dframe[:,:,:3,3,:],self.ids,axis=1),
+                                 np.take(dback[:,:,:3,3,:],self.ids,axis=1)))
             dpts=np.concatenate((dpts,dpts*plane[None,None,:,None]))
         D,dD,mat,dmat,mark=original.cloud_observables(pts,dpts)
         over=max(0.,D-2.85);under=max(0.,.3*max(2.85,D)-mat)
