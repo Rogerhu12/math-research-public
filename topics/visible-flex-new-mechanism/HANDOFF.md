@@ -45,7 +45,7 @@ R927/R925/R731/R1222/R1235已登记；加有限负K层并不解除完整旋转Ca
 [Cartesian强弯盘](results/R938-a-strongly-bending-whole-material-disk-crosses-a-unit-slope-circle-for-one-fixed-analytic-metric.md)87b3278f已证固定盒解析延拓、真实单位坡圈；旧圆卷k2.5/3被闭reach短弦严排，新狭椭圆hairpin材差>.695。
 [全周期共享g带与两帽材料](results/R938-a-periodic-shared-metric-hairpin-belt-and-two-closed-polar-receivers-preserve-all-intrinsic-distances-of-the-belt.md)e11c1708：x周长5.12、带半宽.13，实际GC与平凡空间单值性完整，含原椭圆；D带<2.30、法管.24、支持>.24。闭两帽metric≥相应半球，所有带点间无新短路。三种固有曲率flat-decay指数认出全等距群仅恒等/上下反射，若物理帽完成则δE>0。
 同稿已严格排其a=1/12窄负K帽：全半帽投影Steiner恒等要求终态π−A1/Rb²>1.30，但在reach预算|κ|<5.22下该负K脉冲、薄缝、标记总贡献<.148。不可再拟合这个帽。真带、无捷径与标记结论仍成立。
-[Gauss注册和真实扭率](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)61b62310给全S²平联络及一标量闭合充要式，flat段真直母线可显式积分；总面积≤107πD²/75，D≤2.31时<24。尚无新帽空间解，exact继续真实torsion/全管。
+[Gauss注册/真关负出口/完整flat袖](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)：全S²一标量闭合；χ′/χ耗散系统真实关到K=0后按直母线接两侧|v|≤.49，D带<2.49、双法球/全纤维.25。同腰另一对tip给材差>.828，故全闭预算可用D≤2.50/reach≥.25；面积≤107πD²/75<28.02。仍欠新全帽。
 
 ## 已付全闭恢复工具
 
