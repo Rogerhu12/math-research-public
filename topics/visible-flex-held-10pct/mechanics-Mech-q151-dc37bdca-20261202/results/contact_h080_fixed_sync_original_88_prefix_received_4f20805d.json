@@ -1,0 +1,90 @@
+{
+  "schema": "q151-original-held-prefix-reception-v1",
+  "source": {
+    "case": "contact-h080-fixed-sync-L2",
+    "run": "46926975423",
+    "job": 143624532151,
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "artifact_id": 15745522640,
+    "zip_bytes": 599012,
+    "zip_sha256": "d7f56d5321d8ed2cf16acec6ab0ed6ca783db3d7ba8634b156c99208b6f4bef4",
+    "created_at": "2026-12-03T15:47:46Z",
+    "official_path": "results/runs/46926975423/extension-1-contact-h080-fixed-sync-L2/run.json",
+    "official_sha256": "018f7c6c263289f768e3f89f3edffdd7622dac848c2a1f972bde32951e1b4e4a",
+    "stage_path": "results/runs/46926975423/extension-1-contact-h080-fixed-sync-L2/output/contact_run.json",
+    "stage_sha256": "4724fb82b5d0d2078a43950ac05274c945a914d316c9573b4e9eb60d5b230fca"
+  },
+  "native_fixture": {
+    "h_mm": 0.8,
+    "gap": "fixed",
+    "end": "sync",
+    "original_radial_angular_K_M": [
+      16,
+      128,
+      12,
+      8
+    ],
+    "full_material_coefficients": 627,
+    "contact_radial_panels": 48,
+    "contact_angular_nodes": 1536,
+    "contact_penalty_N_per_mm3": 128,
+    "control_step_deg": 5
+  },
+  "observed": {
+    "stage": "cycle",
+    "stop": "time budget exhausted",
+    "native_saved_states": 88,
+    "releases_saved": 0,
+    "trace_bytes": 94532,
+    "trace_sha256": "03f0ab0560f183ecfa9fc2ecb5f2341ff2fb54c3c52411cfaea0cf01ed8944b8",
+    "parsed_rows": 88,
+    "first_index": 0,
+    "final_index": 87,
+    "final_theta_deg": 285,
+    "final_direction": "decreasing",
+    "final_native_stationary": true,
+    "final_gradient_inf": 0.000004020021961227032,
+    "final_pose_proper": true,
+    "final_spectrum_label": "inconclusive"
+  },
+  "continuation": {
+    "signed_parent_plan_sha256": "733f0382258242a52a67c45fc121432ff74345a553c937108836abec80eb6766",
+    "next_index": 88,
+    "next_theta_deg": 280,
+    "remaining_loaded": 57,
+    "releases": "Original solver selects actual release states upon load completion",
+    "reduce_actual_independent_fields": true
+  },
+  "registered_artifact_members": {
+    "contact_run.json": {
+      "bytes": 1953,
+      "sha256": "4724fb82b5d0d2078a43950ac05274c945a914d316c9573b4e9eb60d5b230fca"
+    },
+    "cycle.json": {
+      "bytes": 331846,
+      "sha256": "4ecd56c725b8c3f01bb65ebdb67137a5ea57d6dc8f66f778fcec71bfc2fcde9f"
+    },
+    "states.npz": {
+      "bytes": 511557,
+      "npy_raw_payload_sha256": {
+        "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+        "d.npy": "bffeeb2d12ba6108806a508082dee2f5ce23d1edeaf81acd4feb8c0d08038978",
+        "metadata.npy": "a9eb3fc7e0cebc214aab6d9db5295d6679d766d7ff112c02a32db70b369f46d9",
+        "release_d.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_from_index.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_hand.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_rotvec_rad.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_shift_mm.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_x.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "theta_deg.npy": "3ba16e521384f2a38c6199700f366032a08f30677a2ea43204769f3f6327fc9b",
+        "x.npy": "0441e0e6ecd9d49c8041e0bb440f41768c42f0028640cd9c42cb1ffb482e1fc8"
+      },
+      "sha256": "c9f555659389baadf6303c0598739e26fbae5b456090f90f3edd7a29ba668d96"
+    },
+    "trace.csv": {
+      "bytes": 94532,
+      "sha256": "03f0ab0560f183ecfa9fc2ecb5f2341ff2fb54c3c52411cfaea0cf01ed8944b8"
+    }
+  },
+  "scope": "Only the 88 saved original controlled fields are counted. The source cycle time limit occurred before releases and independent readback. The two large source members are verified by the continuation runner."
+}
