@@ -2,10 +2,14 @@
   "run_id": "47025802772",
   "source_commit": "9f1466f6c91b7c25de0c1a2939a53f178488061b",
   "label": "zero-H150-h010-a45-common-G4-schur-readback",
-  "stage": "start",
-  "at_utc": "2026-12-03T03:40:02.633752+00:00",
+  "stage": "progress",
+  "at_utc": "2026-12-03T03:43:06.329179+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
-  "hashes": {},
-  "copied_small_files": []
+  "hashes": {
+    "progress.json": "8f9948ebc123fc7ac059033ed8d5ef9173cd969dca6d54e3e127efe55d644025"
+  },
+  "copied_small_files": [
+    "progress.json"
+  ]
 }

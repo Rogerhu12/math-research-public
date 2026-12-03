@@ -1,0 +1,17 @@
+{
+  "run_id": "47025802772",
+  "source_commit": "9f1466f6c91b7c25de0c1a2939a53f178488061b",
+  "case": "H150",
+  "level": "h010-saved-fields",
+  "mode": "fixed",
+  "label": "zero-H150-h010-a45-common-G4-schur-readback",
+  "at_utc": "2026-12-03T03:43:06.285735+00:00",
+  "elapsed_s": 180.87679016500002,
+  "process_returncode": null,
+  "output_lines": 2,
+  "last_output": [
+    "native_grid_verified f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477 87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3 verified_original_cap_witness",
+    "Original state, zeros, gauges and nine axes verified a91688b3a5cae1daf36a28c62c599cc78411bb1c67e7b8cb895b05ca026025b9"
+  ],
+  "status": "progress only; not acceptance"
+}
