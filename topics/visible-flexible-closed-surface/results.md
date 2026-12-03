@@ -86,4 +86,6 @@
 
 - [R9035：当前bf5e六极宏场的真升阶与闭球安装](results/R9035-the-actual-bf5e-polar-core-and-two-higher-closed-sphere-orders.md)：M6逐单项重合，M7/8固定度量全宏上界各严格低于前代真点；紧支撑安装保C²及整闭族所有几何界，真实空间次数可继续升。
 
-- [R9036：全活动深域自由加密的完整固定度量数值族](results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)：原1152微层/59窗/H全域实际XYZ改形；整深≤8.166582e−15，整个闭族≤6.00171258471e−12，全时reach/D≥.1022155140、材料/D≥.100603554、δE>0；五时full网格约3.15MB，公开复算交付继续。
+- [R9036：全活动深域自由加密的完整固定度量数值族](results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)：原1152微层/59窗/H全域实际XYZ改形；整深≤8.166582e−15，整个闭族≤6.00171258471e−12，全时reach/D≥.1022155140、材料/D≥.100603554、δE>0；五时full网格约3.15MB，run47168737766及工件15758605251已success，四NPZ/五mesh逐字复现，按README数值标准完成。
+
+- [R9037：厚闭球上的镜射真倾盘与材料弦放大](results/R9037-reflected-tilted-disks-in-a-thick-exact-common-metric-sphere.md)：每个c<4/5有单一精确g闭族、全时reach>.1D、δE>0及δmat/D>c|sinΘ|；Θ非零但无定量下界，未冒称5%或20%。

@@ -1,6 +1,6 @@
 # 全局缺口与可转用的闭族
 
-2026-12-03 18:00 UTC。按[本题 README](../README.md)使用同一初始整面直径 $D$ 和包含反射的欧氏运动群。已知结果分布在不同的度量、曲面和参数族上，以下各比例均注明对象。
+2026-12-03 18:05 UTC。按[本题 README](../README.md)使用同一初始整面直径 $D$ 和包含反射的欧氏运动群。已知结果分布在不同的度量、曲面和参数族上，以下各比例均注明对象。
 
 ## 一、同一固定度量的数值完成与交付
 
@@ -20,7 +20,7 @@
 
 原[R229](../../visible-flex-held-10pct/results/R229-four-cartesian-levels-on-the-original-fixed-polar-disk-through-018.md) 宏高度4、6、8、10次及水平5、7、9、11次有三次严格进步；$.018$ 处两阶迹是输出。在实际最终六极输入上，[R9035](../results/R9035-the-actual-bf5e-polar-core-and-two-higher-closed-sphere-orders.md) 从高度12次、水平13次恢复准确终层词，以同一递推实际升至14/15及16/17次，原宏盘整域上界依次 $6.29620\times10^{-21},9.52671\times10^{-23},1.26774\times10^{-24}$。两个较高阶还安装在各自的 R9033 闭面内部环带；此处报告的主解是 R9036 本身的全深细场与其原宏阶。
 
-**数值条件已齐。** R9036 已给实际生成的五份完整网格及逐份哈希，当前剩余交付为公开 Actions 在指定版本重生成并提供下载。严格精确存在及两个强比例的状态分见下两节。[五时网格与复算说明](../results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md) · [完整复算脚本](delivery/reproduce_fixed_deep.py)
+**README 七项数值完成标准全部达到。** 公开 Actions 在提交 `ada3ae3181ad6d49a66c7fdd1e6c43969816d715` 重新生成四份实际系数、六点证及五份完整网格，逐字复现。工件 15758605251 共 3,107,051 字节，SHA-256 为 `2f070f9429dd7402a9df9493bf0bad22142be636961e52e0332c29227cf357a5`。本次数值交付无待办。严格精确存在及两个强比例仍各有下述数学缺口。[实际运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47168737766/job/144475972326) · [下载五时刻网格及证明](https://github.com/Rogerhu12/math-research-public/actions/runs/47168737766/artifacts/15758605251) · [完整复算脚本](delivery/reproduce_fixed_deep.py)
 
 ## 二、精确固定度量的剩余命题
 
