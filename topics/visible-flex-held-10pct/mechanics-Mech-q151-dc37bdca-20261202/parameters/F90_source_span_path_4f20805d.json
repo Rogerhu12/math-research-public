@@ -128,5 +128,21 @@
     ]
   ],
   "gate": 0.02,
-  "default_scope": "No relaxation; four finite quadratures of one prescribed feasible path. Record original uniform near-zero component failure, finite-rule temporal bound and separate signed first-link derivative."
+  "default_scope": "No relaxation; four finite quadratures of one prescribed feasible path. Record original uniform near-zero component failure, finite-rule temporal bound and separate signed first-link derivative.",
+  "checkpoint_layout": {
+    "numeric": "delta-NNNNNN.npz in the open group; cumulative-NNNNNN.npz for each sealed boundary; six native float64 arrays, no coefficient checkpoint output",
+    "receipts": "identity.json plus block/prefix/complete JSON with external/inner hashes and parent links; terminal metrics only",
+    "restoration": "--resume-archive PATH or --resume-artifact-id ID, together with --resume-archive-sha256 SHA. The physical --archive remains the independently signed 15645460880.",
+    "combined_read_only_arguments": [
+      "--levels",
+      "G3-n128,G5-n128",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--work",
+      "{out}"
+    ],
+    "combined_behavior": "On one runner, replay the original input fields once, seal G3 then G5, compare only after both complete. No dispatch."
+  }
 }
