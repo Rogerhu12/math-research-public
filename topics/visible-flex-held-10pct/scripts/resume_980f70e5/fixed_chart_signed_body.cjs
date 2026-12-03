@@ -48,6 +48,9 @@ function fixedChartBody(eq,options={}) {
     }
     const reader=function fixedBody({K,g,y,pr,fy,sub=3,meanShift=0,dense=null}) {
         if(4*K>=n)throw Error('Reference angle count must resolve the input.');
+        const physicalEnd=options.physicalEnd??g.at(-1);
+        if(!(physicalEnd>g.at(-2)) || Math.abs(physicalEnd-g.at(-1))>Number.EPSILON*Math.max(1,Math.abs(physicalEnd)))
+            throw Error('A fixed-domain endpoint extension may cover at most one binary64 ulp.');
         if(y[0].slice(0,K).some(v=>v!==0))
             throw Error('This zero-initial-error reader requires the actual free equator M=0.');
         const sin=Array.from({length:K},(_,k)=>Float64Array.from(theta,t=>Math.sin((2*k+2)*t)));
@@ -122,10 +125,11 @@ function fixedChartBody(eq,options={}) {
         }
         let left=new Float64Array(5*n),mid=left.slice(),right=left.slice();
         for(let i=0;i<g.length-1;i++){
-            const h=g[i+1]-g[i],count=Math.max(sub,Math.ceil(h/(options.maxStep||.0005)),Math.ceil(h*n/2)),dt=h/count;
+            const rightEnd=i===g.length-2?physicalEnd:g[i+1],h=rightEnd-g[i],fraction=h/(g[i+1]-g[i]);
+            const count=Math.max(sub,Math.ceil(h/(options.maxStep||.0005)),Math.ceil(h*n/2)),dt=h/count;
             original(i,0,left);
             for(let s=0;s<count;s++){
-                original(i,(s+.5)/count,mid);original(i,(s+1)/count,right);
+                original(i,fraction*(s+.5)/count,mid);original(i,fraction*(s+1)/count,right);
                 rhs(state,left,stage[0]);
                 for(let j=0;j<state.length;j++)temp[j]=state[j]+dt*stage[0][j]/2;
                 rhs(temp,mid,stage[1]);
@@ -136,11 +140,12 @@ function fixedChartBody(eq,options={}) {
                 for(let j=0;j<state.length;j++)state[j]+=dt*(stage[0][j]+2*stage[1][j]+2*stage[2][j]+stage[3][j])/6;
                 steps++;read(g[i]+(s+1)*dt);[left,right]=[right,left];
             }
-            if(options.onCell) options.onCell({index:i,l:g[i+1],state,stats:{maxGram,maxForcing}});
+            if(options.onCell) options.onCell({index:i,l:rightEnd,state,stats:{maxGram,maxForcing}});
         }
         if(options.onFinish) options.onFinish({state,n,theta});
         return {kind:'finite fixed-reference-angle trial, not a continuous certificate',rays:n,nodes:g.length,steps,
-            fullGram:maxGram,distance:maxDistance,tangentD:maxTangent,frameError:maxFrame,measuredC:maxForcing,minJ,minAbsN,meanShift};
+            fullGram:maxGram,distance:maxDistance,tangentD:maxTangent,frameError:maxFrame,measuredC:maxForcing,minJ,minAbsN,meanShift,
+            ...(options.physicalEnd===undefined?{}:{physicalEnd,storedGridEnd:g.at(-1),endpointExtension:physicalEnd-g.at(-1)})};
     };
     reader.supportsDense=true;
     return reader;

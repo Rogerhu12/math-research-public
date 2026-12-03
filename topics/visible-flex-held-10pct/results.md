@@ -2,9 +2,13 @@
 
 ## 新增结论
 
+- [R272](results/R272-original-raw-cone-and-cauchy-analytic-directions.md)：原raw Frenet、μ/材料角/J、完整锥空间二jet及原Cauchy初值的解析方向导；原F/J与默认求解不变。三旧FD列误差及独立Richardson核对明确列出，有限方向导不冒闭族。
+
+- [R271](results/R271-constructive-c2-refinement-of-the-same-zero-period-annulus.md)：同988d固定g/真实两高度迹、内常数由零周期方程确定的可终止有理搜索；真上下解及第三导约束证空间C²收敛与全Gram<50·2^(−n−60)。未执行任意精度搜索，实体外坡缝保留。
+
 - [R269](results/R269-signed-shoulder-cone-jets-and-two-rigid-gap-witnesses.md)：0d6f同1024原空间端的六jet法切分解；整数半弦证明任意E(3)材料失配>1.26988697335e−9，两经向不变量证任意统一竖移切向差>1.83235784842e−9。有限端下界，不冒任意变形的度量障碍。
 
-- [R268](results/R268-support-and-covariant-curvature-of-the-marked-positive-annulus.md)：988d自己626径发展全环法向>.99674346、支撑>1.18667470、半径<1.27795923；原六极宏核K<.493499、深g<5.220e−12。原环完整Hess到曲率的公式已证，数值环K仍待。
+- [R268](results/R268-support-and-covariant-curvature-of-the-marked-positive-annulus.md)：988d自己626径发展全环法向>.99674346、支撑>1.18667470、半径<1.27795923；原六极宏核K<.493499、深g<5.220e−12。同626完整整格Hess计算已补齐：H<.579088915、实际K<.58109485、nz>.99675631、support>1.18677008、radius<1.27792200。
 
 - [R267](results/R267-actual-equator-enters-the-positive-curvature-shoulder.md)：同988d准确全角解保解析带、非零复N并以原多项式Cauchy方程越过抛物纬，正K侧真宽2^-167；同空间二jet/嵌入，宽度不冒整个正K肩。
 
