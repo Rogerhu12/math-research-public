@@ -1,0 +1,31 @@
+{
+  "attempt": "1",
+  "case": "yaw-formula-python-check",
+  "job": {
+    "args": [
+      "--out",
+      "{out}/verify.json"
+    ],
+    "name": "yaw-formula-python-check",
+    "script": "contact_yaw_formula_check_4f20805d.py"
+  },
+  "outputs": {
+    "verify.json": {
+      "bytes": 2741,
+      "sha256": "ea999304cd9587ad20e39903194db8848d9bc6fd7eb9e0eea7e1414f677e23fd"
+    }
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "4fac1ee2fc1936e439a95b5ea2cfa4f12f73026dadf2b6bae0159221edbdaeb6",
+  "run_id": "46957360340",
+  "script_sha256": "831cef1c4bbfda052a588ce1d67e5ec58428d3bcc0d9754260a626cddb4a8812",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "9128d0484613d67251596bd28d8040bcc888f9ef"
+}
