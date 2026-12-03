@@ -89,3 +89,5 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 [R1099](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md) 排除了“原有限图函数可能恒零”的未付前提，并精确指出剩余问题是源处实际 Cartan 的全角相关。有限标记顶点不记全 quasi-CM orientation；同终点的两条实际路径提供可核反例，不能把多射线算子当有限状态上的可交换普通 Hecke 作用。
 
 [R1100](results/R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md) 证明原全标点函数的普通关系 T_q b=q(1+χ−4(q))b。惰 q 的无权和严格为零；固定原 ℓ 全角与异素 Hecke 交换，原 CM 定向处的全角非零仍须另付。
+
+[R1101](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md) 已把实际非恒性加强为每个大惰 p 上某固定允许进度中每个大 ℓ 的原 packet 都含两个具名不同值，次数各为 (ℓ+1)/h+O(√ℓ)。这排除原一射线全体邻点值相同，但完整 j(C) 加权和仍可能为零；须控制原角相关。
