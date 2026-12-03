@@ -67,3 +67,5 @@
 - 2026-12-04（台北）：R24推6a00b4be7c699ccbdcfe62569e5edec0961b9b60。R25根核四个真正角块的Schur反馈p⁴起点、原径向V的二位整性、Lagrange高端和三端点单位。整数证书根与global独立实跑，四严格区间重现；逐核原Hecke权17/15的dyadic/arch符号与toric测试。完整像的坐标比较排除有限square从bad条目获得第三层。
 
 - 2026-12-04（台北）：R24/R25已在#52 comment7392455977登记。R25 Hankel补根核真实径向P非恒多项式、0与∞同纤维排除有理性、leading Hankel正常指数的Gram反三角证明及全部π缩放。21:12 UTC私库实际pull至808df540405ae33ad5287a91c497cf99e5086c7d，根差异空；私库index由115MB变为1.2KB sparse index，避免每小时pull临时空间峰值。
+
+- 2026-12-04（台北）：R25 Hankel补推156c5bfbbbcba895a62599bcf11e8775a4619096，已在#52登记。R26根审完整紧fiber u=β的原Gaussian残数与两个不交support、边界极点清除、fractional ideal有限支撑、固定分离张量及每一截断DVR深度的因子秩方向。实际R4转换用同一已缩放无限数组的删除/添列，O(√N)无p/T损失。
