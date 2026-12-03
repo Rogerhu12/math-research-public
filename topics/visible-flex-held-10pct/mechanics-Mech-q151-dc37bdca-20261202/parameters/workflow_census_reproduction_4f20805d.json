@@ -1,0 +1,22 @@
+{
+  "schema": "q151-workflow-census-reproduction-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "script": "scripts/workflow_census_4f20805d.py",
+  "script_sha256": "767a9d2e11f7c0e21c68d2877ade0e8d14f045e41acc6cb65a227dbdb68574be",
+  "online_command": "python scripts/workflow_census_4f20805d.py --out results/extension_workflow_census_current_4f20805d.json",
+  "credential": "Q151_GH_TOKEN or GH_TOKEN from the command environment only; never write the token to a file. Online mode only performs GitHub GET.",
+  "offline_command": "python scripts/workflow_census_4f20805d.py --offline results/extension_workflow_census_input_0133_4f20805d.json --out results/extension_workflow_census_0133_4f20805d.json",
+  "offline_input_sha256": "f03a8b467ce1edab078eecc23211384c8769b0c20745e7ef644e7cdfeb4b32de",
+  "offline_input_bytes": 76850,
+  "actual_offline_output_sha256": "c33d6dcd344b772a26a9bc12653f57887055c72a949009c46e126afc9d2a1691",
+  "actual_offline_counts": {
+    "runs": 16,
+    "jobs": 107
+  },
+  "publication_only_failure_job_ids": [
+    143871957979,
+    143871958059
+  ],
+  "online_mode_executed": false,
+  "scope": "The Python replay was actually executed on the complete projected GitHub GET snapshot. The live network mode has not been executed; the same endpoint family was read through the connector. No numerical solve or cancellation occurred."
+}

@@ -1,0 +1,77 @@
+{
+  "identity": {
+    "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "source_hashes": {
+      "amplitude_folds_4f20805d.py": "1f6af1f39673f49261adcd54fc67363782c1263adecea8f964bae42993fe30a2",
+      "amplitude_paths_4f20805d.py": "3ab419cf85328fa552002e8fb0aeb0ccbb15071d04de297b036dbd0548875eef",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    },
+    "material_hashes": {
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "anchor_sha256": "bd879c2065653efb6354256f66219f329491f9653cd1dfbb490ac94fe4b9d9c3",
+    "reader_sha256": "d2dbd6f19f95336ee4afc3de9be64644c26f2fbc1cadc57b0060fe2bcd48d36f",
+    "archive_verification": {
+      "verified_sections": 1261,
+      "first_order": 1,
+      "last_order": 1261,
+      "member_listing_sha256": "e40a03c747bf34ffbc9fedfdcb59a057cdfb17cade56538dad63e4cc8d7281b1"
+    },
+    "cache_signature": "e16c6686387666b29c45",
+    "native_grid": [
+      64,
+      128,
+      25,
+      5
+    ],
+    "target_fraction": [
+      0.8499409231786687,
+      0.782806505581716,
+      0.7156720879847633,
+      0.6485376703878107,
+      0.581403252790858,
+      0.5142688351939053,
+      0.44713441759695266,
+      0.38,
+      0.9311909231786687,
+      0.945306505581716,
+      0.9594220879847634,
+      0.9735376703878107,
+      0.987653252790858,
+      1.0017688351939054,
+      1.0158844175969528,
+      1.03
+    ],
+    "upper_h_mm": 0.018942333982,
+    "native_C0_mm": 8.977425345094582,
+    "upper_h_precision_mm": 1e-12,
+    "previous_lower_pair_sha256": "ad04049b5e3bbbde5954bbcfe5658a18e5af4bab73734a6bad3c6528c2fc7b61",
+    "prefix_verification_sha256": "4fe1202112f5af0f9169b4d99d35ee548602dcd9ecff7892a39acc9a91a8a0dd"
+  },
+  "authenticated_original_vectors": 1261,
+  "remaining_probe_count": 15,
+  "validation_scope": "Actual v2 inputs() and numerical(...,verify_only=True), using API-authenticated original six sources and all 15 original workflow dependencies. No new physical equilibria and no model assembly in this preflight.",
+  "source_dependency_blobs": {
+    "topics/visible-flex-held-10pct/scripts/smallcut_c2_representative.py": "9aa0fbc7e74a2cc2b28317f2a5c0e65c8c401f46",
+    "topics/visible-flex-held-10pct/scripts/smallcut_center_lift.py": "90da429ae37d835056d42ac469dd128c307902a4",
+    "topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/full_branch.py": "9e14047bd1eb2c6fad9e9b961fdbe3542c1d66e5",
+    "topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/physical_worker.py": "ef082fd073e539621dc66fb551da48eec9543a54",
+    "topics/visible-flex-held-10pct/scripts/resume_a1252693/recover_artifacts.py": "13995cc8f8eaf6ffb7a25e91ecbceeb0e4e20932",
+    "topics/visible-flex-held-10pct/scripts/resume_a1252693/geometry/phase_mesh.py": "880476832e13a0629a903863f3d3ceb8f67e90ca",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/metric_384.py": "65b20069969916dec9f29c5786661bc146ecd02d",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_cut.py": "7aa02e4b7992d74709ac38b5da7e2fd80ca5905c",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_dn.py": "e9e5f1f6acbfe53a4bbd3a755dc71c191b11d2e3",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_certify.py": "5a1c042cda2939c32eef8f23a2306cc4fb7f842a",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_darboux.py": "8b18559072ec4bb46722003e19f6c6a5ea96bf07",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_closed_mesh.py": "d184dbd365bba8b72b59b05f9693bd215a70e5de",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_cap.py": "94cd1bcee9c373fcc69692f67b55ce09e25db170",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_certificate.py": "06f4f6cbb626f1ed34c637f5a2bc5fecaa275b0f",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/resume.py": "942bff9d9f31c53bf8acb2e0c6b0d8f362f7a342"
+  },
+  "environment": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+}

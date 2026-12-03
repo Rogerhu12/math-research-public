@@ -8,6 +8,8 @@ on:
         type: string
         required: true
   push:
+    branches:
+      - main
     paths:
       - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json
 permissions:
@@ -220,15 +222,28 @@ jobs:
           test -f "$receipts/run.json"
           git config user.name 'q151 mechanics Actions'
           git config user.email 'q151-mechanics@users.noreply.github.com'
+          git config merge.renames false
+          git config diff.renames false
+          git config push.negotiate true
+          git config pack.useSparse true
+          git config pack.window 0
           git add -- "$receipts"
           if git diff --cached --quiet; then exit 0; fi
+          source_parent=$(git rev-parse HEAD)
           git commit -m "q151 extension $CASE numerical receipts for $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
-          for attempt in $(seq 1 40); do
-            prior=$(git rev-parse HEAD^)
-            if git pull --rebase --no-stat origin main; then
+          payload=$(git rev-parse HEAD)
+          # Transfer only this worker's receipt commit, not its older source ancestry.
+          git fetch --filter=blob:none --depth=64 --no-tags origin main
+          git diff "$source_parent" origin/main -- README.md topics/visible-flex-held-10pct/README.md
+          git switch --detach origin/main
+          git cherry-pick "$payload"
+          while :; do
+            prior=$(git rev-parse HEAD)
+            if git pull --rebase --depth=128 --no-stat origin main; then
               git diff "$prior" origin/main -- README.md topics/visible-flex-held-10pct/README.md
-              if git push origin HEAD:main; then exit 0; fi
+              if git push --no-thin origin HEAD:main; then exit 0; fi
+            else
+              git rebase --abort || true
             fi
             sleep 3
           done
-          exit 1

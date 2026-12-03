@@ -766,3 +766,24 @@ python scripts/contact_material_phase_summary_4f20805d.py \
 从公开工件开始按 `parameters/free_shell_fold_K25_resume_4f20805d.json` 调用 `scripts/amplitude_fold_resume_4f20805d.py`。若持有实际新增11份NPZ及其原启动文件，按 `parameters/free_shell_fold_K25_delta_resume_4f20805d.json` 调用 `scripts/amplitude_fold_delta_resume_4f20805d.py`；包装字节与已执行的replay_local_delta.py完全一致。没有这些本地数组时使用第一条公开原源路线，不能用空白占位或重命名数组绕过哈希。数组不入Git，其成员、原载荷和元数据SHA均在追加清单；原始退出与实际命令小回执保留。
 
 执行器恢复、部分克隆瘦身、磁盘满后的逐文件校验迁移，以及普通main推送成功的实际记录见 `results/executor_publish_recovery_4f20805d.json`。主分支已在2026-12-03 00:13:27 UTC接收三项恢复提交；临时PR随后关闭而未合并，没有改写公共历史。上述恢复不改变数值验收门。
+
+
+### 11.18 已返回结果的实际复现、K25余项和工作流修复（4f20805d）
+
+0.2 mm K17的324态来自 run46931697963、源码fa0a95e4、artifact15671016193，完整工件及972个raw-NPY负载哈希已核对；不重新求平衡。`parameters/free_shell_H150_h020_K17_summary_4f20805d.json`固定所有入口和输出SHA。恢复后的Node实际执行与先前V8输出逐字相同。以下读取签名原小表，绘制0.1/0.2/0.6 mm三张总/膜/弯图和方位往返图：
+
+```bash
+python scripts/amplitude_returned_plots_4f20805d.py --out /tmp/q151-returned-plots
+```
+
+已实际执行，得到972个原生记录和4张PNG；没有新平衡或再积分。`results/amplitude_returned_plots_4f20805d.json`保存源码、加载器、原生/读场小表、Node重放与PNG哈希。合并972行作图CSV只保留生成脚本和哈希，不另提交重复整表。各厚度已有逐态小CSV仍保留，图片标题明确空间门未通过。
+
+固定指距/freebottom的子运行46979218720已完成原缺失129…144及8次释放。`contact_fixed_free_resume_archive_audit_v2_4f20805d.json`区分实际原二进制核验与中断后小回执重建；`contact_fixed_free_resume_curve_4f20805d.{json,csv}`包括完整曲线、逐点门及峰位置。原129个状态、数组及父链逐字不变。`scripts/contact_cycle_work_audit_4f20805d.py`用冻结CSV并执行原生产`work_balance`交叉核对；命令和来源在`notes/CONTACT_COMPLETION_REPRESENTATION_AUDIT_4f20805d.md`。5°表功差不能替代真实2.5°/1.25°加载细化。
+
+相位表示检查已在本地真实执行：`contact_phase_nested_audit_4f20805d.py`和`contact_phase_halfstep_plan_4f20805d.json`的原V2字节保持；实际命令、包版本和来源见`results/contact_phase_nested_execution_4f20805d.json`，完整小结果见`contact_phase_nested_common_n8_t64_4f20805d.json`。原排序F2.5仍不通过；追加主元方案虽保持旧201列且sampler过门，直接几何源门仍失败。没有把它标为可接受的完整F2.5空间，不再派相同云诊断。
+
+K25原64×128下真实新增61个截面清单为`free_shell_fold_K25_local_delta_1273_1333_4f20805d.json`，SHA256 b87c10d1cf1057756684a83b6bf017837b03c144d584b6f0f63fcd3f69e2a653；已保留数组不入Git。`amplitude_fold_delta_inventory_4f20805d.py`从真实缓存重建这份清单，不嵌入数组。两个下侧根及膜/弯抵消见`free_shell_fold_K25_lower_pair_4f20805d.json`。
+
+第十二批只发两项物理余项，原参数归档为`extension_jobs_4f20805d_twelfth.json`。`free_shell_fold_K25_upper_tail_4f20805d.json`的v2入口实际来源预检已通过，回执`free_shell_fold_K25_upper_tail_v2_preflight_4f20805d.json`，但该预检未新增平衡。其15个上侧目标从官方1261场及真实标量锚续做，未声称把本地72数组移到云上；`free_shell_fold_K25_same48_cloud_4f20805d.json`则由真实K21中心在相同48×128积分上进入K25，不冒充恢复旧本地5个中断步骤。两项仍须独立积分和相邻空间2%核对。
+
+工作流改为只由main的active request变化触发push，防止检查点分支重复排队。回写时只把本worker的新receipt提交cherry-pick到当前main，再逐次pull/rebase检查规则差异并非强制push；使用`--no-thin`避免部分克隆为打薄包下载大量旧delta基础。新回写分支尚待第十二批实际运行验证，旧#16两个job是求解/上传/哈希成功而回写失败，不归类为物理求解失败。新的census脚本支持离线完整字段投影回放，当前16run/107job结果已两次实际重现；在线模式尚未执行，仍需实时检查新增job。

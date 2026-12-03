@@ -1,0 +1,19 @@
+{
+  "schema": "q151-case-summary-args-v2",
+  "runtime": "node>=18; only built-in modules are used",
+  "script": "scripts/amplitude_case_summary_4f20805d.mjs",
+  "script_sha256": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+  "argv": [
+    "results/runs/46931697963/extension-1-free-all-H150-h020-K17/run.json",
+    "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+    "results/free_shell_H150_h020_K17_summary_4f20805d.json",
+    "results/free_shell_H150_h020_K17_states_4f20805d.csv",
+    "15671016193",
+    "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+  ],
+  "output_sha256": {
+    "summary": "422861ff483a559f852441137939afb20d8be2ddc27d2a1fbeef8ba196ce4dca",
+    "states_csv": "5b5fb637defcad4bd200e8ee950ce8acf74e96cd006225d3ef4147d32c85a3ef"
+  },
+  "physical_solves": 0
+}

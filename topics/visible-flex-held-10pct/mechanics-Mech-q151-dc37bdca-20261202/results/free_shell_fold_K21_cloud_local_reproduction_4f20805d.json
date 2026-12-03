@@ -1,0 +1,102 @@
+{
+  "schema": "q151-K21-cloud-local-reader-comparison-api-v2",
+  "scope": "Comparison of the original cloud reader outputs and the already completed local frozen readers. The upper-case Schur artifact ZIP was downloaded and its only JSON verified before the execution environment disconnected. Native and spatial convergence gates are preserved.",
+  "original": {
+    "archive_sha256": "fe0ea407e509a206a5af0f3fb96567e20ca4f65d2f74f631e84c33990e4e4312",
+    "artifact_id": 15653395019,
+    "run_id": "46931697963",
+    "case": "fold-a90-K21",
+    "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "receipt_sha256": "828165ec1a87c07e7a5fdce17203723fd6c254d7bcabedae3eb0c1c56ca58558",
+    "fold_sha256": "668f51f88ff7c061280ef79e34daba53fbbdaecf8ff79a36f58cbe9ac78afa32",
+    "npz_member": "states/84a3fa9443b49c7cb64c/5d2bbedf514c98ddd692e01c.npz",
+    "npz_sha256": "b3d21aecfd51eda58f9830636b05393ba3bb9c0118219aa9947aec8319a5321e",
+    "x_sha256": "185d41a850ba51d5b82e2cd83047e56eb8444d87c9ff4076f7330c4205d89477"
+  },
+  "field_reintegration": {
+    "source": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+    "run": 46979218720,
+    "case": "audit-frozen-fold-a90-K21",
+    "document_sha256": "a6d3c8e6a73e7cadc93ce9ededb3b4c46e99e47aaf8baca0f5ea8cfc636fd17c",
+    "run_sha256": "b3179e413ade416a27bf7e28b3dadd105d5f44c920cd52943efca0765a801b2b",
+    "local_document_sha256": "b2229d9ea82287165af2e4cc9e364ecbc0516b18623f0da14df7e7880ef58c62",
+    "rows": [
+      {
+        "grid": [
+          96,
+          256
+        ],
+        "radial_reaction_N": 0.0000028864190685591118,
+        "projected_gradient_inf": 0.000003794580546028121,
+        "relative_to_native_margin": 0.18859476778103598,
+        "force_at_tenth_margin": false
+      },
+      {
+        "grid": [
+          192,
+          512
+        ],
+        "radial_reaction_N": 0.0000013053692976497983,
+        "projected_gradient_inf": 0.0000024796809956503124,
+        "relative_to_native_margin": 0.08529108688353167,
+        "force_at_tenth_margin": true
+      }
+    ],
+    "artifact": 15667524209
+  },
+  "schur": {
+    "run": 46987557311,
+    "job": 143871957979,
+    "source": "95d06d11185b4ee47606d0374b18ce6e6ad624c6",
+    "local_source": "bbace8f92bd9bd7523cf9f1bff3203117b667051",
+    "artifact": 15670114876,
+    "zip_bytes": 4352,
+    "zip_sha256": "6899bca0c6018261d4b421951a2f2c1b432fc64556bbe12548ac2707841bf82d",
+    "member": "fold_schur_sensitivity.json",
+    "member_bytes": 11518,
+    "member_sha256": "b5410ec456274281b1060145a900e9876b41b9f1228696f358ce0b15a9ffb75a",
+    "local_doc_sha256": "e08128d27a847e458307db7bab6ea1b26aaa55fbe327c34c4df68ba03f3698b4",
+    "original_source_and_script_hashes_equal": true,
+    "physical_solves": 0,
+    "steps": {
+      "solver": "success",
+      "artifact": "success",
+      "hashes": "success",
+      "commit": "failure"
+    },
+    "measures_local_cloud": {
+      "r_N": [
+        1.1491388577945676e-8,
+        1.149138857803707e-8
+      ],
+      "k_N_per_mm": [
+        1.0358357793329989e-7,
+        1.0358357791090023e-7
+      ],
+      "r_h_N_per_mm": [
+        0.07367179920042159,
+        0.07367179920038845
+      ],
+      "transverse_min": [
+        0.04109258586060247,
+        0.04109258586049069
+      ],
+      "predicted_delta_h_mm": [
+        -1.5587890763843766e-7,
+        -1.558789076399006e-7
+      ],
+      "predicted_delta_C_over_C0": [
+        -0.000008074938930340374,
+        -0.000008074938920025946
+      ],
+      "primary_derivative_2pct": [
+        true,
+        true
+      ]
+    },
+    "cloud_richardson": {
+      "k_C_N_per_mm2": 0.001413991607914368,
+      "k_h_N_per_mm2": 0.006930418121387941
+    }
+  }
+}

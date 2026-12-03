@@ -1,0 +1,80 @@
+{
+  "schema": "q151-verified-upper-tail-scalar-anchor-v2",
+  "derivation": "Quoted native solver observations and SHA-verified records from the interrupted original and two local continuation attempts. Lower-pair/continuation-receipt bytes are independently pinned. The full local 61-file append manifest belongs to the preserved checkpoint stash under its listed SHA.",
+  "original_run": "46931697963",
+  "original_case": "fold-a90-K25",
+  "original_physical_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "artifact_id": 15667028418,
+  "archive_sha256": "7e0837b0c2b6a863ace8156a6c4ea8e82e61409a8b14496635e0019fa9bb4f49",
+  "run_receipt_sha256": "d8cb3f91b1f4eb47e669d4325003ec27eb0ba1e1fd79b382f8490d15db673635",
+  "original_archive_sections": 1261,
+  "cache_signature": "e16c6686387666b29c45",
+  "grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "angle_deg": 90,
+  "seed_h_mm": 0.024,
+  "family_deg": [
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165
+  ],
+  "stationarity": 0.00002,
+  "maxiter": 550,
+  "center": {
+    "order": 1260,
+    "key": [
+      0.018754786121,
+      0.917337216912,
+      true
+    ],
+    "target_mm": 8.235326381105557,
+    "observed_fraction": 0.9173372169121382
+  },
+  "lower_minimum": {
+    "order": 1276,
+    "h_mm": 0.01856723826,
+    "radial_N": -0.000010835282698739186
+  },
+  "upper_minimum": {
+    "order": 1328,
+    "h_mm": 0.018942333982,
+    "stored_fraction": 0.917075340776,
+    "target_mm": 8.232975407640314,
+    "radial_N": 0.000011233394529421688
+  },
+  "first_upper_probe": {
+    "order": 1333,
+    "h_mm": 0.018942333982,
+    "stored_fraction": 0.849940923179,
+    "target_mm": 7.6302811855772665,
+    "radial_N": 0.0001495645382133227
+  },
+  "scalar_C0_mm": 8.977425345094582,
+  "upper_outward_fraction": 0.9170753407756214,
+  "lower_pair": {
+    "path": "results/free_shell_fold_K25_lower_pair_4f20805d.json",
+    "sha256": "ad04049b5e3bbbde5954bbcfe5658a18e5af4bab73734a6bad3c6528c2fc7b61"
+  },
+  "verified_prefix": {
+    "path": "results/free_shell_fold_K25_attempt3_verify_4f20805d.json",
+    "sha256": "4fe1202112f5af0f9169b4d99d35ee548602dcd9ecff7892a39acc9a91a8a0dd"
+  },
+  "local_manifest_sha256": [
+    "ef19bb5e8bf69019c91a47e2e380fa265e199cda462313f32bc33935abf3119a",
+    "b87c10d1cf1057756684a83b6bf017837b03c144d584b6f0f63fcd3f69e2a653"
+  ],
+  "full_preinterruption_anchor_sha256": "3d9d60023586680db490970a425c0f39a3bbbc45aae3952aaa5af7474979e021",
+  "archived_inputs": "Use the original workflow request and original fa0a95e4 geometry sources for the native operator. The comparison restarts only 15 previously uncomputed outward probes. Source tags designate scalar records separately from the original seed vectors."
+}

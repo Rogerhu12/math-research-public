@@ -1,0 +1,169 @@
+{
+  "version": 2,
+  "kind": "Reconstructed archival verification record",
+  "scope": "The binary re-audit ran before this text reconstruction. The original v1 receipt had SHA-256 52ade24ed427bb9c3916d82c37371089b9fabebccf83cbee740034f9c331fa3d. This version records its observed checks and a new independent text-manifest cross-check. Binary ZIP content was not re-read to regenerate version 2.",
+  "parent": {
+    "run": "46926975423",
+    "source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "id": 15657932637,
+    "zip_bytes": 869603,
+    "zip_sha256": "d49b93fc55e39790692b8b640450b828daab0b7a892616af3b3cf384d23add27",
+    "receipt_sha256": "f4f8fdaa0074d8532e61c23ed660de7b2f7a52161394ca3e0f12186975fb1071",
+    "members": {
+      "contact_run.json": {
+        "bytes": 1953,
+        "sha256": "2912eb18520d5ce8bacfd168891053f5eff6a7abc6d6bb0ff87b62afcfa78612"
+      },
+      "cycle.json": {
+        "bytes": 483111,
+        "sha256": "5eecc8a5da5ffab3b180123c59850e2a0ec767ae4d831774a4f5ad6c33c5ebe5"
+      },
+      "states.npz": {
+        "bytes": 747926,
+        "npy_raw_payload_sha256": {
+          "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+          "d.npy": "1d830c8af4ff60b1ec36350ea25d99c4247d5d040d8d2c9acbe28011ebb9039e",
+          "metadata.npy": "387a5c7fb605ce963366fd10af5428420e8185585bbbd8736759d7c8109f305b",
+          "release_d.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "release_from_index.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "release_hand.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "release_rotvec_rad.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "release_shift_mm.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "release_x.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "theta_deg.npy": "bb1da8586fa945b99ef0f8fbb3c1980f87b0032786cf5e1be7a0c49efca93771",
+          "x.npy": "91c40c2bd00e5157c37a465f6ef051f97fbc0901a418d387a50286047af01200"
+        },
+        "sha256": "84f9cc6a516eaefc6d3a1d742764dad1056d2aeeab65fbcd11d9156af9256cab"
+      },
+      "trace.csv": {
+        "bytes": 136267,
+        "sha256": "7470f1f947b98e4a8674fb17e6bad37a2607d5276bb0e675003bda5aa3aee4f2"
+      }
+    }
+  },
+  "child": {
+    "run": "46979218720",
+    "attempt": "1",
+    "source": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+    "id": 15670344876,
+    "zip_bytes": 1337051,
+    "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+    "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+    "members": {
+      "contact_resume.json": {
+        "bytes": 19892,
+        "sha256": "bbd34f2451f28758039e409915825dddd63809be7a13a205037c2d26a187bfd4"
+      },
+      "contact_resume_parent_replay.json": {
+        "bytes": 1190,
+        "sha256": "566273dbabbc63f28d81212af5be041f180509d8596040ecadc8e45c58335c80"
+      },
+      "contact_run.json": {
+        "bytes": 1927,
+        "sha256": "1d399a981700a714c0a4d711ef478aee01c98bbd672c48a11636e3ebfec7f1e9"
+      },
+      "cycle.json": {
+        "bytes": 564003,
+        "sha256": "b78a263517d875fa2898917b5b5d097248374e7bdf3e3222c313501f5e894888"
+      },
+      "readback.csv": {
+        "bytes": 99958,
+        "sha256": "f99057af15c8a31f36b392899657a0977c41af657d6b5ffcce32ddd21b9184ab"
+      },
+      "readback.json.gz": {
+        "bytes": 285513,
+        "sha256": "5d20ea508186e0554b38ffdd759580e69fd61f22f81085650715f4d2e17014f4"
+      },
+      "states.npz": {
+        "bytes": 876385,
+        "npy_raw_payload_sha256": {
+          "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+          "d.npy": "270d7c32555268f578b5c79e665937b2bbe3eee44f88a39c5961c9ce3982a1eb",
+          "metadata.npy": "d675d28807428d2dc94b5fb0555d2b5ffd0a1bd3222c03b89c4e9ddc8fe84e17",
+          "release_d.npy": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+          "release_from_index.npy": "6341760b27797c4380bfae831c40606ac824743ca0fc9d1669a26201a22cbbfb",
+          "release_hand.npy": "f009323cd6e3dadaea063de6086addb9e741ca228f9812ba12581a2c03dcc195",
+          "release_rotvec_rad.npy": "a715dfd43fec6ff18ecdd95cbd837d29fcb8fe627fb444e65feaa09e7b369f0f",
+          "release_shift_mm.npy": "4a8afbb4aec2d7ad3a25996057d13dc01c41caf0b9db77c07a9b5bb88a778942",
+          "release_x.npy": "a8b8433c1599cdd9a6b4407dcd241a4be18401efdca2ea9983ad2920091f12c1",
+          "theta_deg.npy": "8f4e65af064d59b5375279fd4edffa2547dddbac2ec66aa8f5fdd93c23eb13a7",
+          "x.npy": "620fe7ecaa13e23a3a75782c079073044f9fa6d42c4090eb89ef88bce7f4edae"
+        },
+        "sha256": "73470849b8b281d766ebed704789279f45092c7420f781d7b26c7d6df3efb52d"
+      },
+      "trace.csv": {
+        "bytes": 159107,
+        "sha256": "c267bfe626538f75f3ebc56197d9197acff923348d53376583f60ebcadcd0b7d"
+      }
+    }
+  },
+  "binary_checks_observed_in_v1": {
+    "parent_and_child_zip_digests_match": true,
+    "all_expected_archived_member_bytes_match_receipts": true,
+    "verified_child_committed_output_files": 7,
+    "parent_raw_npy_payloads_match": 11,
+    "child_raw_npy_payloads_match": 11,
+    "parent_matches_child_prefix_x_d_theta_and_completed_state_json": 129,
+    "independent_readback_coefficient_matches": 153
+  },
+  "version2_text_cross_checks": {
+    "source_member_sha256": {
+      "contact_resume.json": "bbd34f2451f28758039e409915825dddd63809be7a13a205037c2d26a187bfd4",
+      "contact_run.json": "1d399a981700a714c0a4d711ef478aee01c98bbd672c48a11636e3ebfec7f1e9",
+      "cycle.json": "b78a263517d875fa2898917b5b5d097248374e7bdf3e3222c313501f5e894888",
+      "readback.csv": "f99057af15c8a31f36b392899657a0977c41af657d6b5ffcce32ddd21b9184ab"
+    },
+    "source_fields_sha256": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "individually_verified_appended_parent_links": 16,
+    "individually_verified_release_parent_links": 8,
+    "unique_readback_rows": 153,
+    "source_count_parent": 129,
+    "source_count_child_loaded": 145,
+    "source_count_child_release": 8,
+    "source_count_child_readback": 153,
+    "parent_last_index": 128,
+    "parent_last_loaded_theta_deg": 80,
+    "parent_last_raw_x": "e79bd084784a2bca83066f802cb760c0e855a3f0f9a337b49d2daf8c5b4205fb",
+    "first_appended_index": 129,
+    "first_appended_theta_deg": 75,
+    "first_appended_raw_x": "d15dc7e412ceecabf9fa3b6609cffe19df0b91650d8cb12a81ad7b7f44b06baf",
+    "last_appended_index": 144,
+    "last_appended_raw_x": "e6a216c7ca39047b7f5896b5e44bab9605f7f5ee8dd35dd25344c0786b1d632b"
+  },
+  "coverage": {
+    "native": {
+      "count": 145,
+      "stationary": 145,
+      "independent_combined_2pct_pass": 41,
+      "native_spectra": {
+        "no_resolved_negative": 137,
+        "inconclusive": 8
+      }
+    },
+    "release": {
+      "count": 8,
+      "stationary": 8,
+      "independent_combined_2pct_pass": 8,
+      "native_spectra": {
+        "no_resolved_negative": 8
+      }
+    },
+    "inconclusive": [
+      15,
+      21,
+      51,
+      57,
+      87,
+      93,
+      123,
+      129
+    ],
+    "whole_curve_passed_2pct": false
+  },
+  "derived_curve_csv_sha256": "3552223357a6ad2f054e783ecf65ed9a79472cbc6a576e9c172fe73261070a69"
+}

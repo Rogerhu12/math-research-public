@@ -1,0 +1,35 @@
+{
+  "schema": "q151-cloud-remaining-upper-probe-v2",
+  "source_job": "46931697963/fold-a90-K25",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "driver_sha256": "d2dbd6f19f95336ee4afc3de9be64644c26f2fbc1cadc57b0060fe2bcd48d36f",
+  "anchor_sha256": "bd879c2065653efb6354256f66219f329491f9653cd1dfbb490ac94fe4b9d9c3",
+  "original_archive_id": 15667028418,
+  "original_archive_sha256": "7e0837b0c2b6a863ace8156a6c4ea8e82e61409a8b14496635e0019fa9bb4f49",
+  "source_registry": [
+    "results/free_shell_fold_K25_lower_pair_4f20805d.json",
+    "results/free_shell_fold_K25_attempt3_verify_4f20805d.json",
+    "results/free_shell_fold_K25_upper_tail_anchor_4f20805d.json"
+  ],
+  "reproducible_job": {
+    "name": "complete-upper-tail-fold-a90-K25",
+    "script": "amplitude_fold_upper_tail_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--anchor",
+      "results/free_shell_fold_K25_upper_tail_anchor_4f20805d.json",
+      "--anchor-sha256",
+      "bd879c2065653efb6354256f66219f329491f9653cd1dfbb490ac94fe4b9d9c3",
+      "--out",
+      "{out}"
+    ]
+  },
+  "status": "Reconstructed from the verified tail design and real scalar observations after the execution environment disconnected. The previous larger anchor was preflighted locally. This v2 input contract can be verified by adding --verify-only with the actual archived source. The first physical target also replays original center controls, energy and residual before the new solves.",
+  "prior_section_solves": 0,
+  "new_targets": 15,
+  "maximum_new_section_solves": 30,
+  "scope": "Native finite-space upper-side validation. Independent fixed-field and adjacent-space checks are required for h_c convergence."
+}

@@ -1,0 +1,365 @@
+{
+  "schema": "q151-contact-saved-work-audit-v1",
+  "numerical_solve": false,
+  "shell_reintegration": false,
+  "inputs_sha256": {
+    "curve_csv": "3552223357a6ad2f054e783ecf65ed9a79472cbc6a576e9c172fe73261070a69",
+    "curve_json": "60d10ff2816069a428385754826740f21626e2e07a8a69b24c415dd80eecd617",
+    "producer": "066ad2493370edae801cdb2233e1483107f9e6d6802229425628f94c2f1c9a7e"
+  },
+  "code_sha256": "13fed7675383b57b082f3868b96bfbfddde3abd92c1c8d060ddde6784b5cd8a2",
+  "source_run": "46979218720",
+  "source_commit": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+  "artifact_id": 15670344876,
+  "artifact_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+  "loaded_states": 145,
+  "component_sum_max_abs_defect_J": 2.7755575615628914e-17,
+  "torque_unit": "Nm",
+  "angle_increment_unit": "radian",
+  "potential_unit": "J",
+  "work_J": 0.02803258628770317,
+  "delta_potential_J": 7.303378034839249e-16,
+  "work_minus_delta_J": 0.028032586287702436,
+  "producer_work": {
+    "sweeps": {
+      "increasing": {
+        "steps": 72,
+        "work_J": 0.01401643719880373,
+        "delta_potential_J": 7.303448414076007e-16,
+        "max_abs_step_defect_J": 0.004600566022849473,
+        "work_minus_delta_J": 0.014016437198803
+      },
+      "decreasing": {
+        "steps": 72,
+        "work_J": 0.014016149088899489,
+        "delta_potential_J": 8.58383188747508e-18,
+        "max_abs_step_defect_J": 0.004600573807495661,
+        "work_minus_delta_J": 0.01401614908889948
+      }
+    },
+    "work_J": 0.02803258628770322,
+    "delta_potential_J": 7.3892867329507575e-16,
+    "work_minus_delta_J": 0.028032586287702478
+  },
+  "four_distinct_branch_samples": [
+    {
+      "theta_deg": 29.999999999999996,
+      "forward_index": 6,
+      "return_index": 138,
+      "delta_torque_Nm": 0.08030685158039871,
+      "delta_potential_J": 0.0008634580331015069,
+      "delta_amplitude_ratio": 0.12178222706565456,
+      "delta_family_rms_mm": 0.5570590323685223,
+      "loop_work_contribution_J": 0.007008094859941846,
+      "forward_independent_2pct": false,
+      "return_independent_2pct": false
+    },
+    {
+      "theta_deg": 150.0,
+      "forward_index": 30,
+      "return_index": 114,
+      "delta_torque_Nm": 0.08030691775704195,
+      "delta_potential_J": -0.0008634580330831518,
+      "delta_amplitude_ratio": -0.12178208927045397,
+      "delta_family_rms_mm": -0.5570583973232135,
+      "loop_work_contribution_J": 0.007008100634943408,
+      "forward_independent_2pct": false,
+      "return_independent_2pct": false
+    },
+    {
+      "theta_deg": 210.00000000000003,
+      "forward_index": 42,
+      "return_index": 102,
+      "delta_torque_Nm": 0.08030671783721008,
+      "delta_potential_J": 0.0008634580329442473,
+      "delta_amplitude_ratio": 0.12178227229949146,
+      "delta_family_rms_mm": 0.557059261972913,
+      "loop_work_contribution_J": 0.007008083188646877,
+      "forward_independent_2pct": false,
+      "return_independent_2pct": false
+    },
+    {
+      "theta_deg": 330.0,
+      "forward_index": 66,
+      "return_index": 78,
+      "delta_torque_Nm": 0.08030685071326261,
+      "delta_potential_J": -0.000863458033104043,
+      "delta_amplitude_ratio": -0.12178218285081188,
+      "delta_family_rms_mm": -0.5570588881313,
+      "loop_work_contribution_J": 0.007008094784269946,
+      "forward_independent_2pct": false,
+      "return_independent_2pct": false
+    }
+  ],
+  "large_branch_samples_count": 4,
+  "large_branch_samples_total_work_J": 0.028032373467802078,
+  "remaining_samples_max_abs_torque_difference_Nm": 1.528933612660044e-06,
+  "remaining_samples_total_work_J": 2.1281990109454532e-07,
+  "largest_step_defects": [
+    {
+      "before_index": 114,
+      "after_index": 115,
+      "theta_before_deg": 150.0,
+      "theta_after_deg": 145.0,
+      "trapezoid_work_J": 0.009184235789259839,
+      "delta_potential_J": 0.004583661981764178,
+      "defect_J": 0.004600573807495661,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 6,
+      "after_index": 7,
+      "theta_before_deg": 29.999999999999996,
+      "theta_after_deg": 35.0,
+      "trapezoid_work_J": 0.009184228004655154,
+      "delta_potential_J": 0.004583661981805681,
+      "defect_J": 0.004600566022849473,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 78,
+      "after_index": 79,
+      "theta_before_deg": 330.0,
+      "theta_after_deg": 325.0,
+      "trapezoid_work_J": 0.00918422474773953,
+      "delta_potential_J": 0.0045836619817543,
+      "defect_J": 0.004600562765985229,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 42,
+      "after_index": 43,
+      "theta_before_deg": 210.00000000000003,
+      "theta_after_deg": 215.0,
+      "trapezoid_work_J": 0.009184220718410067,
+      "delta_potential_J": 0.004583661981761309,
+      "defect_J": 0.004600558736648759,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 117,
+      "after_index": 118,
+      "theta_before_deg": 135.0,
+      "theta_after_deg": 130.0,
+      "trapezoid_work_J": 0.01527296045722602,
+      "delta_potential_J": 0.019605480403744997,
+      "defect_J": -0.004332519946518978,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 134,
+      "after_index": 135,
+      "theta_before_deg": 50.0,
+      "theta_after_deg": 45.0,
+      "trapezoid_work_J": -0.015272983058503007,
+      "delta_potential_J": -0.01960548040368479,
+      "defect_J": 0.004332497345181782,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 45,
+      "after_index": 46,
+      "theta_before_deg": 225.0,
+      "theta_after_deg": 230.0,
+      "trapezoid_work_J": 0.015272989076867709,
+      "delta_potential_J": 0.01960548040349544,
+      "defect_J": -0.004332491326627731,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 9,
+      "after_index": 10,
+      "theta_before_deg": 45.0,
+      "theta_after_deg": 50.0,
+      "trapezoid_work_J": 0.015272990020426288,
+      "delta_potential_J": 0.01960548040362442,
+      "defect_J": -0.0043324903831981326,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 62,
+      "after_index": 63,
+      "theta_before_deg": 310.0,
+      "theta_after_deg": 315.0,
+      "trapezoid_work_J": -0.015273000395114594,
+      "delta_potential_J": -0.019605480403632906,
+      "defect_J": 0.0043324800085183125,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 26,
+      "after_index": 27,
+      "theta_before_deg": 130.0,
+      "theta_after_deg": 135.0,
+      "trapezoid_work_J": -0.015273008023183064,
+      "delta_potential_J": -0.019605480403622734,
+      "defect_J": 0.00433247238043967,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 81,
+      "after_index": 82,
+      "theta_before_deg": 315.0,
+      "theta_after_deg": 310.0,
+      "trapezoid_work_J": 0.015273009041420154,
+      "delta_potential_J": 0.019605480403642184,
+      "defect_J": -0.004332471362222029,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 98,
+      "after_index": 99,
+      "theta_before_deg": 230.0,
+      "theta_after_deg": 225.0,
+      "trapezoid_work_J": -0.015273030395977417,
+      "delta_potential_J": -0.01960548040369753,
+      "defect_J": 0.004332450007720111,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 21,
+      "after_index": 22,
+      "theta_before_deg": 105.00000000000001,
+      "theta_after_deg": 110.0,
+      "trapezoid_work_J": -0.01460538773380746,
+      "delta_potential_J": -0.0171594448758082,
+      "defect_J": 0.0025540571420007395,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 57,
+      "after_index": 58,
+      "theta_before_deg": 285.0,
+      "theta_after_deg": 290.0,
+      "trapezoid_work_J": -0.014605398954974178,
+      "delta_potential_J": -0.017159444876363894,
+      "defect_J": 0.002554045921389716,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 86,
+      "after_index": 87,
+      "theta_before_deg": 290.0,
+      "theta_after_deg": 285.0,
+      "trapezoid_work_J": 0.014605405689763526,
+      "delta_potential_J": 0.017159444875895352,
+      "defect_J": -0.0025540391861318262,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 129,
+      "after_index": 130,
+      "theta_before_deg": 75.0,
+      "theta_after_deg": 70.0,
+      "trapezoid_work_J": -0.014605408221555975,
+      "delta_potential_J": -0.0171594448765654,
+      "defect_J": 0.0025540366550094243,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 50,
+      "after_index": 51,
+      "theta_before_deg": 250.00000000000003,
+      "theta_after_deg": 255.00000000000003,
+      "trapezoid_work_J": 0.01460540832162843,
+      "delta_potential_J": 0.017159444876063412,
+      "defect_J": -0.0025540365544349814,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 122,
+      "after_index": 123,
+      "theta_before_deg": 110.0,
+      "theta_after_deg": 105.00000000000001,
+      "trapezoid_work_J": 0.01460541932545777,
+      "delta_potential_J": 0.017159444875976815,
+      "defect_J": -0.002554025550519045,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 14,
+      "after_index": 15,
+      "theta_before_deg": 70.0,
+      "theta_after_deg": 75.0,
+      "trapezoid_work_J": 0.014605430619122419,
+      "delta_potential_J": 0.01715944487597118,
+      "defect_J": -0.0025540142568487613,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 93,
+      "after_index": 94,
+      "theta_before_deg": 255.00000000000003,
+      "theta_after_deg": 250.00000000000003,
+      "trapezoid_work_J": -0.014605455286933211,
+      "delta_potential_J": -0.017159444876182872,
+      "defect_J": 0.0025539895892496608,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 138,
+      "after_index": 139,
+      "theta_before_deg": 29.999999999999996,
+      "theta_after_deg": 25.0,
+      "trapezoid_work_J": -0.005270225146990646,
+      "delta_potential_J": -0.007655860110092164,
+      "defect_J": 0.002385634963101518,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 30,
+      "after_index": 31,
+      "theta_before_deg": 150.0,
+      "theta_after_deg": 155.0,
+      "trapezoid_work_J": -0.005270228458312781,
+      "delta_potential_J": -0.007655860110108216,
+      "defect_J": 0.0023856316517954354,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 66,
+      "after_index": 67,
+      "theta_before_deg": 330.0,
+      "theta_after_deg": 335.0,
+      "trapezoid_work_J": -0.005270228622118654,
+      "delta_potential_J": -0.007655860110077538,
+      "defect_J": 0.0023856314879588834,
+      "both_independent_2pct": false
+    },
+    {
+      "before_index": 102,
+      "after_index": 103,
+      "theta_before_deg": 210.00000000000003,
+      "theta_after_deg": 205.0,
+      "trapezoid_work_J": -0.005270231816022363,
+      "delta_potential_J": -0.007655860110238645,
+      "defect_J": 0.0023856282942162823,
+      "both_independent_2pct": false
+    }
+  ],
+  "subsampling_diagnostic": [
+    {
+      "retained_angle_step_deg": 5,
+      "retained_states": 145,
+      "loop_trapezoid_work_J": 0.02803258628770317
+    },
+    {
+      "retained_angle_step_deg": 10,
+      "retained_states": 73,
+      "loop_trapezoid_work_J": 0.0560653630465176
+    },
+    {
+      "retained_angle_step_deg": 15,
+      "retained_states": 49,
+      "loop_trapezoid_work_J": 0.08409767549595391
+    },
+    {
+      "retained_angle_step_deg": 30,
+      "retained_states": 25,
+      "loop_trapezoid_work_J": 0.16819542831910195
+    }
+  ],
+  "physical_hysteresis_converged": false,
+  "interpretation": "The closed-loop trapezoidal work is concentrated at four saved controls whose independently read fields fail the 2% gate. Coarser subsampling changes its weight approximately in proportion to retained spacing. This is an aliasing diagnostic, not a load-step refinement or a measured dissipated energy. Units and return-angle sign agree with the frozen producer. Both quadrature error along a continuous branch and unresolved branch changes remain possible.",
+  "next_check": "After a valid richer representation is available, preserve the existing 25, 30, 35 degree fields and continue forward/backward through 25--35 degrees at 2.5 then 1.25 degrees; apply the symmetry-related intervals only as checked comparisons, not assumed equality. At fixed theta continue each competing minimum separately, check stationarity and the least second variation, and separate any resolved energy drop from smooth torque work. Recheck the selected states with independent contact and shell quadrature."
+}

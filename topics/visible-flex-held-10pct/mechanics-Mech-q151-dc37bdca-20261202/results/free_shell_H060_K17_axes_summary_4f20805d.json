@@ -1,0 +1,258 @@
+{
+  "schema": "q151-fixed-W-axis-readback-summary-api-v2",
+  "status": "Derived without new integration from the original cloud calculation. This compact rendering supersedes the temporary summary in the interrupted execution environment.",
+  "case": "audit-free-H060-K17-quadrature-axes",
+  "run": "46964176139",
+  "source_revision": "09e6893bacc299c5c81cf4b5252a1a06ebbf2c68",
+  "official_receipt_sha256": "b6b5c266b4f5b3fa56deefccb6cd96bd90f93790e5f30282c60e0b7f0d929d11",
+  "official_document_sha256": "84c057f7bed070e2c9fdcdb82e75e13eb84bf3d7db74e3aa7c563b32fa9263da",
+  "advertised_artifact_id": 15666911341,
+  "advertised_zip_sha256": "18602f65f2152a0b92838a6a936eaa8245bfaa47687b334943c4ffb9c483971a",
+  "source_archive": [
+    "46931697963",
+    "free-all-H150-h060-K17",
+    15645460880,
+    "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  ],
+  "original_model": [
+    48,
+    128,
+    17,
+    5
+  ],
+  "original_material_rings_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "whitener_shape": [
+    576,
+    570
+  ],
+  "native_fft_count": 256,
+  "stationarity_threshold": 0.00002,
+  "states": [
+    {
+      "source": {
+        "kind": "amplitude",
+        "ordinal": 200,
+        "branch": "from-full",
+        "degree": 90,
+        "C_over_C0": 1.0000000000000004,
+        "x_sha256": "57df18c098ee30b2013e31bc0860f21a3babd7bcecd58ae25cec353a4da1ef8c",
+        "npz_sha256": "e2d165d5756cc8e93a7f71de6936ab61b05d0e803bb084234d6f755237a183f0",
+        "document_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+        "receipt_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+        "stored_readback_sha256": "f97e2a1d5c7896ecf0355f973fef72d519e473e4c86e473d1fc73eae2fef204d",
+        "signature": "11b297d79fc1adcfc3b55ea5debd28842d7f4dd1c596ec028b69059adb0b4384",
+        "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f"
+      },
+      "material_control": [
+        8.977422205948901,
+        5.937814504153829e-17
+      ],
+      "grids": [
+        {
+          "grid": [
+            48,
+            128
+          ],
+          "projected": {
+            "inf": 1.8380530167347757e-7,
+            "l2": 5.546511441238024e-7
+          },
+          "stationary": true,
+          "membrane_J": 0.001667075352858883,
+          "bending_J": 0.16505936361768783,
+          "total_J": 0.1667264389705467
+        },
+        {
+          "grid": [
+            96,
+            128
+          ],
+          "projected": {
+            "inf": 0.008045087834310738,
+            "l2": 0.008968910985949274
+          },
+          "stationary": false,
+          "membrane_J": 0.0016670169229638912,
+          "bending_J": 0.16529024343159376,
+          "total_J": 0.16695726035455766
+        },
+        {
+          "grid": [
+            48,
+            256
+          ],
+          "projected": {
+            "inf": 1.8380530089188345e-7,
+            "l2": 5.546512131665589e-7
+          },
+          "stationary": true,
+          "membrane_J": 0.0016670753528590105,
+          "bending_J": 0.165059363617648,
+          "total_J": 0.166726438970507
+        },
+        {
+          "grid": [
+            96,
+            256
+          ],
+          "projected": {
+            "inf": 0.008045087834034098,
+            "l2": 0.008968910985063505
+          },
+          "stationary": false,
+          "membrane_J": 0.0016670169229639094,
+          "bending_J": 0.1652902434315597,
+          "total_J": 0.16695726035452363
+        }
+      ],
+      "vector_differences": {
+        "radial_at_nt128": {
+          "inf": 0.00804509091473496,
+          "l2": 0.008968949746812824
+        },
+        "radial_at_nt256": {
+          "inf": 0.008045090914725106,
+          "l2": 0.008968949746982518
+        },
+        "angular_at_nr48": {
+          "inf": 6.874084634844735e-12,
+          "l2": 1.0055721087796776e-11
+        },
+        "angular_at_nr96": {
+          "inf": 5.3769350083499035e-12,
+          "l2": 7.814893415363821e-12
+        },
+        "interaction": {
+          "inf": 1.4971496264948314e-12,
+          "l2": 2.2771561779999964e-12
+        },
+        "diagonal": {
+          "inf": 0.00804509091445832,
+          "l2": 0.008968949745927051
+        }
+      },
+      "radial_over_larger_angular_inf": 1170350867.364149,
+      "relative_diagonal_total_energy_change": 0.0013825177981885335,
+      "diagonal_replay": {
+        "energy_max_relative": 0,
+        "inf_absolute": 3.4382219293860317e-15,
+        "l2_absolute": 1.8769708010069053e-15
+      }
+    },
+    {
+      "source": {
+        "kind": "cycle",
+        "ordinal": 6,
+        "branch": "forward",
+        "degree": 30,
+        "C_over_C0": 0.4877688356915078,
+        "x_sha256": "ef701c1f5a5648ce74c660afa4d5a875518341cd24029dd44514567c4bb71012",
+        "npz_sha256": "81c240c078a316f01edc4f466638204fd03743b1ca961f9c7752f3898e6ea4ad",
+        "document_sha256": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7",
+        "receipt_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+        "stored_readback_sha256": "f679cc123c977158105810c9dd0bb48a9d7bd873cadd92c55fc6b0499a06ab6b",
+        "signature": "095b4a068902d109b78347dfbea1325bc7038fd342a8fc4b721edcba62b1118e",
+        "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f"
+      },
+      "material_control": [
+        4.378906776906781,
+        8.881784197001252e-16
+      ],
+      "grids": [
+        {
+          "grid": [
+            48,
+            128
+          ],
+          "projected": {
+            "inf": 4.968073674511638e-8,
+            "l2": 1.2596122148115837e-7
+          },
+          "stationary": true,
+          "membrane_J": 0.0004290811480778367,
+          "bending_J": 0.03591197863588677,
+          "total_J": 0.03634105978396461
+        },
+        {
+          "grid": [
+            96,
+            128
+          ],
+          "projected": {
+            "inf": 0.0037403579955465893,
+            "l2": 0.004781085989992749
+          },
+          "stationary": false,
+          "membrane_J": 0.00042906963609592324,
+          "bending_J": 0.03595974660405326,
+          "total_J": 0.03638881624014918
+        },
+        {
+          "grid": [
+            48,
+            256
+          ],
+          "projected": {
+            "inf": 4.968072525410479e-8,
+            "l2": 1.2596021001071488e-7
+          },
+          "stationary": true,
+          "membrane_J": 0.00042908114807780923,
+          "bending_J": 0.03591197863586598,
+          "total_J": 0.036341059783943794
+        },
+        {
+          "grid": [
+            96,
+            256
+          ],
+          "projected": {
+            "inf": 0.0037403579945501086,
+            "l2": 0.004781085987407289
+          },
+          "stationary": false,
+          "membrane_J": 0.0004290696360959074,
+          "bending_J": 0.035959746604035996,
+          "total_J": 0.036388816240131905
+        }
+      ],
+      "vector_differences": {
+        "radial_at_nt128": {
+          "inf": 0.0037403394108241894,
+          "l2": 0.004781063894881985
+        },
+        "radial_at_nt256": {
+          "inf": 0.003740339410848531,
+          "l2": 0.00478106389535398
+        },
+        "angular_at_nr48": {
+          "inf": 8.037390197834782e-12,
+          "l2": 1.0145285812656638e-11
+        },
+        "angular_at_nr96": {
+          "inf": 6.288303211476887e-12,
+          "l2": 8.060259058973897e-12
+        },
+        "interaction": {
+          "inf": 1.749086986357895e-12,
+          "l2": 2.1400278776454033e-12
+        },
+        "diagonal": {
+          "inf": 0.0037403394098277087,
+          "l2": 0.004781063892296533
+        }
+      },
+      "radial_over_larger_angular_inf": 465367403.9406238,
+      "relative_diagonal_total_energy_change": 0.0013123937819836398,
+      "diagonal_replay": {
+        "energy_max_relative": 0,
+        "inf_absolute": 1.184382453223165e-15,
+        "l2_absolute": 1.91253263226443e-15
+      }
+    }
+  ],
+  "interpretation": "With the original W, ring, angular carrier and two signed fields held fixed, meridional quadrature explains the projected-force discrepancy at both sampled states. Angular trial-space order, phase enrichment and other sampled states are separate tests."
+}

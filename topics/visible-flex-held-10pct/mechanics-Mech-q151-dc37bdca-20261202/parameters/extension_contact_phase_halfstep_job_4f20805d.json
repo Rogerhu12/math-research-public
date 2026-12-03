@@ -1,0 +1,20 @@
+{
+  "name": "contact-F5-midpoint-n8-t64-representation",
+  "script": "contact_phase_nested_audit_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--nr",
+    "8",
+    "--nt",
+    "64",
+    "--expect-code-sha256",
+    "34a05484e4fce4dd3fa4fca9799f11ccf38760ec1068ab480609140d1e2f257f",
+    "--expect-parameter-sha256",
+    "fab03392eb06c215f6f008ec77cdcf079ec139c5befd5571acdd9eca8e39ab95",
+    "--out",
+    "{out}/common-n8-t64.json"
+  ]
+}

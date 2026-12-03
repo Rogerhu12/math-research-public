@@ -1,39 +1,50 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Read existing H150 h0.6 alpha90 fixed-C states as a continuous feasible Cartesian path, and diagnose Schur derivatives at the actual K21 fold center. No new equilibrium solve; no solved old reference is recomputed.",
+  "purpose": "Complete the 15 remaining K25 upper-side probes and continue the authentic K21 center into K25 at unchanged 48x128 quadrature. Existing accepted solutions are reused. Neither task is an accepted converged critical thickness until independent and adjacent-space gates pass.",
   "source_parameters": [
-    "parameters/free_shell_H060_F90_feasible_path_4f20805d.json",
-    "parameters/free_shell_K21_fold_sensitivity_4f20805d.json"
+    "parameters/free_shell_fold_K25_upper_tail_4f20805d.json",
+    "parameters/free_shell_fold_K25_same48_cloud_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "read-F90-feasible-H060-K17",
-      "script": "amplitude_feasible_path_4f20805d.py",
+      "name": "complete-upper-tail-fold-a90-K25",
+      "script": "amplitude_fold_upper_tail_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
-        "--levels",
-        "48,128,0;96,256,0",
-        "--t-intervals",
-        "16",
+        "--anchor",
+        "results/free_shell_fold_K25_upper_tail_anchor_4f20805d.json",
+        "--anchor-sha256",
+        "bd879c2065653efb6354256f66219f329491f9653cd1dfbb490ac94fe4b9d9c3",
         "--out",
         "{out}"
       ]
     },
     {
-      "name": "audit-K21-fold-Schur-sensitivity",
-      "script": "amplitude_fold_sensitivity_4f20805d.py",
+      "name": "fold-schur-a90-K25-q48",
+      "script": "amplitude_fold_newton_4f20805d.py",
       "args": [
+        "--source",
+        "46931697963",
+        "fold-a90-K21",
+        "15653395019",
+        "fe0ea407e509a206a5af0f3fb96567e20ca4f65d2f74f631e84c33990e4e4312",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
+        "--grid",
+        "48,128,25,5",
         "--fd-fraction",
         ".001",
+        "--max-centers",
+        "8",
+        "--maxiter",
+        "650",
         "--out",
-        "{out}/fold_schur_sensitivity.json"
+        "{out}"
       ]
     }
   ]
