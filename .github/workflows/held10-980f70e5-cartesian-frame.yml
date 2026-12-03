@@ -30,9 +30,9 @@ jobs:
     - uses: actions/download-artifact@v4
       with:
         github-token: ${{ github.token }}
-        run-id: 47030732315
-        artifact-ids: 15685041453
-        path: ${{ runner.temp }}/paid-shoulder
+        run-id: 47045274565
+        artifact-ids: 15690930044
+        path: ${{ runner.temp }}/paid-frame-trial
         merge-multiple: true
     - name: Actual pull and current rules comparison
       run: |
@@ -48,12 +48,14 @@ jobs:
         git -C "$RUNNER_TEMP/frame-rules" rev-parse HEAD > "$P/rules-start.txt"
         git rev-parse HEAD > "$P/source-head.txt"
         node --version > "$P/runtime.txt"
-    - name: Pay the same original frame and position independently
+    - name: Recover the paid original trial and pay only its frame residuals
       run: |
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/cartesian-frame"
-        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/frame-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/certify_paid_cartesian_frame.py" --scripts "$S" --field "$RUNNER_TEMP/paid-shoulder/lobatto64-r290-field.json" --field-sha256 99f9dea8d2a7f9bd421b9ff4f01d541474358366adb5921474df913ae2da5f58 --out "$P" --heap 1024 --batch 32
+        python3 -c 'import ast,hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); expected={"certify_cartesian_frame.cjs":"32c6e91cbf901ec602d8758cf0a31336117c77c7e0c2201acfd6cc6bfa4ee552","certify_paid_cartesian_frame.py":"2cee9da4048f60fa7227beaf3109456effe889e9c255a1ebcca3242297733dc5"}; assert all(hashlib.sha256((p/n).read_bytes()).hexdigest()==v for n,v in expected.items()); ast.parse((p/"certify_paid_cartesian_frame.py").read_text())' "$S"
+        node --check "$S/certify_cartesian_frame.cjs"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/frame-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/certify_paid_cartesian_frame.py" --scripts "$S" --field "$RUNNER_TEMP/paid-frame-trial/original-field.json" --field-sha256 99f9dea8d2a7f9bd421b9ff4f01d541474358366adb5921474df913ae2da5f58 --paid-trial "$RUNNER_TEMP/paid-frame-trial" --paid-manifest-sha256 6c433b564a937b20e8ecc82cb35e28fb64acfee2af25f3f6d1e1caafcd4706e8 --out "$P" --heap 1024 --batch 32
     - uses: actions/upload-artifact@v4
       if: always()
       with:
