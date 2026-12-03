@@ -1,0 +1,26 @@
+name: Visible exact R381 finite isospectral metric
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/results/R381-isospectral-length.py'
+      - '.github/workflows/visible-exact-r381-isospectral-20261204.yml'
+permissions:
+  contents: read
+jobs:
+  exact-intervals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-exact-nearby/results/R381-isospectral-length.py
+          sparse-checkout-cone-mode: false
+      - name: Certify length and forced circular-sector curvature
+        shell: bash
+        run: |
+          python3 topics/visible-flex-exact-nearby/results/R381-isospectral-length.py > /tmp/r381-isospectral.txt
+          cat /tmp/r381-isospectral.txt
+          sha256sum /tmp/r381-isospectral.txt

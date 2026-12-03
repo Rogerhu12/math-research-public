@@ -96,3 +96,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R379](results/R379-a-genuine-nonlinear-full-circle-mixed-shoulder-with-exact-period.md)以真正非线性全circle混合边值绕过任意光滑椭圆Cauchy的不适定：根C给定、外flux自由，根M返回；全period和反向负体均已证。它给旧完整根对的有限阶稠密可近似性，仍不精确保原waist/grip，不构造终端polar cap。
 
 [R380](results/R380-a-complete-nonlinear-parabolic-root-chart-with-a-genuine-regular-pole.md)给一张完整含极点/负纬的非线性混合盘，故该局部路线不再缺终端pole；根projected C可自由而mean/M返回。特定短帽参考不等于有限握带的过半帽对象，未保原开grip，不消宏幅闭合缺口。
+
+[R381](results/R381-a-finite-exact-isospectral-family-of-closed-physical-oscillator-metrics.md)把径向谱控制从局部IFT扩大为显式有限全谱族；一压缩参数虽给任意同metric实现的D界，却因真grip圆块曲率失败。新旋转metric不等于非轴对称闭面，仍须同时满足几何。

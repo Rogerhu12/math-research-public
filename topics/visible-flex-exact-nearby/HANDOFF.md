@@ -1,13 +1,13 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新2026-12-03 23:31 UTC（台北2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新2026-12-03 23:51 UTC（台北2026-12-04）。
 **未达完成标准，持续研究。** 同一连通闭材料面、固定度量、C²连续的精确C²嵌入族；闭握区H有内部且全时逐点固定，diam H≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改材料位移不取消本题标准。
 
 ## 同步与接续
 
-- 实际部分克隆并pull完成；根与本题 README 已读提交：`0977992c53a810b1a70a7210c1d9c4d75f3f933f`（实际pull并核差异；2026-12-03 23:31 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
-- 私库23:08实际pull至`3f491e31c9482ce869d5ad32b861d001b57c62a9`，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍进行中（本会话/2026-12-04），原认领a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。令牌只在临时CLI进程，不入文件。
-- 22:36后执行器中断，22:45用同账号远端小文本/当前blob保护提交R376回执，明确区分远端规则比较与实际pull。22:53及23:03执行器更换清空tmpfs；全部科学结果已推，独立scratch源稿保留。曾有一次新clone因共享盘满形成3个零字节checkout脚本，仅删除该无研究改动的新clone。23:07改成普通scratch目录的tree:0/depth1非cone精简检出，公开/私库均恢复真实pull并核规则；23:12再次盘满时先逐文件核公开clone副本并从可用空间成功推R377（31a14561）；只将可再取的git对象移到tmpfs，研究工作树和独立源稿仍在scratch，避免执行器更换丢稿。23:24再满中断rebase并留下仅父提交checkout；已核5文件只回退到父版，在可用tmpfs完整恢复未推R379，原中断树保留。23:27改cone仅results，index从18.8MB降至299KB，规则/状态文件照常检出；23:30真实pull/rebase/push成功609a2f6483。当前工作树经scratch路径指向tmpfs，独立完整源稿仍在scratch，重置后优先从remote恢复，未推稿另保。完整此前记录在归档。
+- 实际部分克隆并pull完成；根与本题 README 已读提交：`c935a4deaa8b6702a435a0b4bdb4a2a076895e48`（实际pull并核差异；2026-12-03 23:51 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
+- 私库23:51实际pull至`e76000d56650fd391a308ff3ebfad5dbeaac8a2a`，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍进行中（本会话/2026-12-04），原认领a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。令牌只在临时CLI进程，不入文件。
+- 环境恢复完整经过保在[R380时H](https://github.com/Rogerhu12/math-research-public/blob/02cf817fdc36acd2f2a5c577bcfa537bc5166586/topics/visible-flex-exact-nearby/HANDOFF.md)。共享盘反复满和执行器重置时持续推导，已推结论均在远端；23:37–44再断后tmpfs清空，R381未推稿由scratch原稿完整恢复。当前公共库在/tmp/astra-529dca28-live、cone results+workflows及sparse-index，避免cone外workflow展开全索引；独立源稿留scratch，旧已推失败clone清理后新triangle两稿亦已核同保留。下一次重置从远端恢复并消费独立稿，不重复科学结论。
 - 三代理均gpt-6.2-astra/ultra：full_operator做实际d*到0/全局非线性零；existence_route做有限闭面与全物理接缝；global_route专做全局存在/替换对象/标准缺口，不分局部工。详见[GAPS](GAPS.md)。工具中断后检查代理并恢复。
 
 全部旧参数、成功/失败、未付接口与递归历史：[接手前H](notes/2026-12-04-529dca28-takeover-previous-handoff.md)、[R365时H](notes/2026-12-04-529dca28-through-r365-handoff.md)、[R376时H](notes/2026-12-04-529dca28-through-r376-handoff.md)。本次仅压缩索引，旧证明/条件均有效，不重做成功。结果索引截至R340和日志截至R376已普通归档，原科学内容不改。
@@ -43,6 +43,8 @@
 - **R379**给全圈、有限非解析数据的真非线性K=0→正肩，并真实反向回负体；全部周期由两反射平面的一个真实scalar支付。旧根两迹在任意固定有限范数可逼近，正侧width依容差；返回mixed trace不独立指定，旧握区/平腰可能改变，不能当R368的完整匹配。
 
 - **R380**真实whole polar disk非线性根PC图：R379混合肩与R371短正帽同metric重叠，C/M双圈全匹配；sharp半阶边迹使F∈H^k无损，完整全模能量核0，普通IFT给真实极点和负纬。根mean/M返回。其a_s(0)=−.5是短帽，不是R368 a_s>0的过半帽；没有保固定握区或有限振幅。
+
+- **R381**全ε>−1/Imax的真实闭C²等谱metric：同Robin使physical腰仍Neumann，完整n8j2及两极保留。指定ε=−4.8,H=.43有任意同metric闭实现D<2.875，但真p块强迫曲率>19故reach失败；整数checker/公共CI待回执，不当可行目标。
 
 ## 正在继续
 

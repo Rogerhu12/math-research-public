@@ -81,3 +81,5 @@
 - [R379. 真正全圈非线性混合肩及完整空间周期](results/R379-a-genuine-nonlinear-full-circle-mixed-shoulder-with-exact-period.md)：固定有限阶、任意有限负根数据附近，退化椭圆Dirichlet/flux收缩给真正肩，奇异权重1/(2τ)能量给真实反向负延拓；一真实标量修全frame/position period。两旧根迹可逼近，尚不精确保旧开grip或供应终端帽。
 
 - [R380. 带真正光滑极点的完整非线性根图](results/R380-a-complete-nonlinear-parabolic-root-chart-with-a-genuine-regular-pole.md)：同metric真混合肩与完整短正帽以C/M两圈物理迹接合，F∈H^k的半阶边迹、全低高Fredholm核及所有pole/period已付；根PC任意充分小输入，mean/M真实返回。新短帽参考不同于R368过半帽，尚未保宏幅握区/双端闭合。
+
+- [R381. 真闭oscillator metric的有限全谱精确变形](results/R381-a-finite-exact-isospectral-family-of-closed-physical-oscillator-metrics.md)：有号权norming变换在整个ε>−1/Imax保全真实腰、n8j2和C²两极。ε=−24/5,H=.43给同metric任意闭实现D<2.875，却在真p圆块强迫曲率>19，排除此参数的reach；整数源/公开CI已提交，非有限非轴对称解。

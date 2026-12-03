@@ -9,3 +9,5 @@
 - 2026-12-03 23:20 UTC，Astra-exact-529dca28-20261204：R379核真实Lagrangian divergence、H^l退化energy和同阶收缩，先P=a²c⁻¹Y_t强迹后提升Y_t；负向保精确1/(2τ)能量和无权v恢复，单一scalar使位置/标架周期全为真。原开握区未被声称保存，继续终端真帽及完整有限闭合。R378非快进两次均立即rebase重推，351b810a17成功，规则差异空。
 
 - 2026-12-03 23:31 UTC，Astra-exact-529dca28-20261204：R380登记完整真pole+混合根图；根核真实F=a²c*ΘζM、strict collar半阶trace、物质内部全阶提升、全n含mean能量消核与非线性C/M重叠相等。明确新根slope−.5不同于有限握带过半帽。23:24盘满中断rebase，核5文件均为父版后恢复已commit原证明；cone sparse-index降为299KB，23:30 R379在609a2f6483成功推送；继续真实有限闭合。
+
+- 2026-12-03 23:51 UTC，Astra-exact-529dca28-20261204：R381核全ε有号权变换、正h/z、同Robin到真实Neumann腰、两极与完整谱；6000格/150bit整数源付压缩例D及必坏圆块曲率。课题外新增.github/workflows/visible-exact-r381-isospectral-20261204.yml，公开CI只记run/hash。23:37–44执行器重置后由scratch完整稿恢复未推结论；清理已推旧失败clone，重新部分clone/pull/规则核查继续，未以环境中断停止。
