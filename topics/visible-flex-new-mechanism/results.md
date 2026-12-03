@@ -521,3 +521,6 @@
 [全非负混号腰窗归约](results/R938-all-positive-mixed-waist-tests-reduce-to-one-physical-angle-on-the-terminal-oval.md)在真实旧oval上严格求出所有非负周期测试的最优值：常数或唯一真角根Q(ω)=4BΞ的三角，F=θ(ω)/ω；不再局限于显式上包络。固定斜率帐篷同时最小化曲率加权均值与二阶总变差，连续全类等价仅限这组Codazzi必要不等式，不等价于嵌入。可消费新实场后验，0旧pole拟合。
 
 [周期倾斜Cauchy时间](results/R938-a-periodic-tilted-Cauchy-time-continues-a-regular-first-vanishing-of-the-circular-second-form.md)若同g的真全圈二形C⁴到首个ℓ零、p″>0、m均值零，则ψ′=εp₀m₀给统一正时间系数；固定整个周期时间slab上局部残差小化、对称双曲能量及旧边非负出流给精确续解并保全部旧迹/Euclidean回转。该定理不从粗场的分母变小推得真光滑前提，也不给所需全厚度与完成宽度。
+
+
+- [熵三阶解析导与最优整肩的完整二阶材料微分](results/the-analytic-third-entropy-derivative-and-all-angular-jets-of-the-optimal-ruling-profile.md)：全site三次中心矩经真实对偶Jacobian给D³S；从旧真端六jet恢复q_ss，并隐式求λ_s/λ_ss与全z二导。不把192站差分当原曲面的真纵导；连续厚度仍须另验。
