@@ -143,6 +143,6 @@
       "--work",
       "{out}"
     ],
-    "combined_behavior": "On one runner, replay the original input fields once, seal G3 then G5, compare only after both complete. No dispatch."
+    "combined_behavior": "Replay the original input fields once, verify and carry any other recognized rules from the earlier signed ZIP without integrating them, integrate only the requested G3/G5 rules, then compare every fully verified radial or angular pair. No dispatch."
   }
 }
