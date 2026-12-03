@@ -74,3 +74,5 @@
 - [R33：原完整法向的唯一虚二次p-unit估值](results/R33-the-original-normal-as-the-valuation-of-a-canonical-imaginary-quadratic-p-unit.md)：η(p)=−1惰支上二维全局primitive中心差无歧义，反圆分Bockstein杀其水平单位项；原Q等于固定J上唯一反p除子的valuation乘必非零对数。前六系数的无穷非零尚未证明。
 
 - [R34：原整二维余子式与单素点二次乘积](results/R34-the-original-two-variable-cofactor-and-one-prime-quadratic-product.md)：AH整主猜想把实际原类识别为global differential的maximal minors，不忽略高余维；任何Sha[p]非零迫真实全残二次项消失。原π Euler可逆后，单barπ²群上的原二次乘积若非p幂即证整个通常主部零。仍缺无穷非幂。
+
+- [R35：原三次项的两条真Hilbert测度](results/R35-the-original-cubic-as-two-ramified-hilbert-measures.md)：正密度固定射线的原C³有完整双moving环带积分，深层经真实半线性对称模p全消；非有理斜率有level2首Witt精确权。固定U交数的竖直抵消保留，尚无跨p非消失。
