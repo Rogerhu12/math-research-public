@@ -755,6 +755,103 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "hand_actual_K20_both_30_degree_branches_received": {
+      "increasing": {
+        "receipt": "results/contact_F15_30deg_increasing_K16_K20_received_4f20805d.json",
+        "receipt_sha256": "4ab6863976f36d1006382a5c885a5dd9eb876f4d50757b563abc1924cbacd882",
+        "producer": {
+          "run": "47094511658",
+          "case": "contact-F15-30deg-increasing-K16-to-K20",
+          "source_sha": "319f0453993b4b1b15a5e3800e167d5c93f48230",
+          "job": 144211868259,
+          "worker_sha256": "fa24963769d7cc3a526e77bde46534c80ed8627d35ebc96659f6a75e9ea353df",
+          "official_sha256": "8c7d6816fac0282a7bbbbb7b57e686f4edb01aa0eca2bd3a6bf9814a4fddef48",
+          "summary_sha256": "7308d14180a9a6e09cbc90764af318897f5dcd7d572d6a14573ab74643e95712",
+          "detailed_sha256": "5fb972036be56ddb6dcf1afff024b44cde711f0fe53f87c5d4923ac40df1fe84",
+          "plan_sha256": "84a06da6facce64ed5c8a96814c660aaf3b9c37fd23bc7536e78d0c0b13783be",
+          "artifact_id": 15716032035,
+          "zip_bytes": 14201064,
+          "zip_sha256": "bc7c9440a7d043614e41d2b34840e65ba3fc24d3eb8191eb685432fd9fb4ccf2"
+        },
+        "final_x_sha256": "240f30c3e188168b3b09e97056962fd553e0124ca90264bd62a6f329acd0311a",
+        "final_npz_sha256": "3f8fe285d5f4bddc63373c8af9c5154f0147d08aa2915d338c5cbce1f18b0662",
+        "allowed": 1029,
+        "projected_inf": 6.523695661198492e-06,
+        "all_source_axes_pass": true,
+        "actual_complete_current_spectrum": {
+          "classification": "resolved_positive",
+          "dimension": 1029,
+          "active_side_lowest": 0.03621679701799353,
+          "tolerance": 0.0002,
+          "projected_inf": 6.523695661897477e-06
+        },
+        "force_torque_energy_shape_space_pass": false,
+        "physical_strain_space_pass": false,
+        "indentation_adjacent": null,
+        "contact_coverage_pass": false
+      },
+      "decreasing": {
+        "receipt": "results/contact_F15_30deg_decreasing_K16_K20_received_4f20805d.json",
+        "receipt_sha256": "25e02838d3ad5e7faba8f2e0bcbd6daeb1916a0ca90203e7ddd98dfc96f36989",
+        "producer": {
+          "run": "47094511658",
+          "case": "contact-F15-30deg-decreasing-K16-to-K20",
+          "source_sha": "319f0453993b4b1b15a5e3800e167d5c93f48230",
+          "job": 144211868234,
+          "worker_sha256": "fa24963769d7cc3a526e77bde46534c80ed8627d35ebc96659f6a75e9ea353df",
+          "official_sha256": "be9583d69fe8b81f0246ae3941190d84486ea0faa05c46cf62713f704bdb938a",
+          "summary_sha256": "b6f38da9df25d6425b9602647c5bdd91eafb01fc7d4faad36005bc6e550c2fe4",
+          "detailed_sha256": "06cd895e19b8865e03a41da2301213ebaaa35f4237b89c45866be8483cea912a",
+          "plan_sha256": "f1409485b13d8defcced84bba02d12819a7e93f28af249c74b8fd8907f1a898d",
+          "artifact_id": 15715429723,
+          "zip_bytes": 14199440,
+          "zip_sha256": "73dc485f1774318375fc9c3351758751517c4a436300a686242bee97fcd05bcc"
+        },
+        "final_x_sha256": "395be3c6f580e2215923feb12e17f36ff6e032d642196a2a0d41636cd426173b",
+        "final_npz_sha256": "5ece218f00c1f76898d9b206fe4e27f5c0ca89c5e375fdef49eebee5445b585f",
+        "allowed": 1029,
+        "projected_inf": 3.6315524483960772e-06,
+        "all_source_axes_pass": true,
+        "actual_complete_current_spectrum": {
+          "classification": "resolved_positive",
+          "dimension": 1029,
+          "active_side_lowest": 0.016007538026449775,
+          "tolerance": 0.0002,
+          "projected_inf": 3.6315524494234808e-06
+        },
+        "force_torque_energy_shape_space_pass": false,
+        "physical_strain_space_pass": false,
+        "indentation_adjacent": null,
+        "contact_coverage_pass": false
+      }
+    },
+    "batch35_real_K24_and_L2_source_path_segments": {
+      "request": "parameters/extension_jobs_4f20805d_batch35.json",
+      "request_sha256": "b0f10cfa7701e2d45a8c28175ad0c3a590b98a55b398ef8ff087de1cab2fdbc9",
+      "jobs": [
+        "contact-F15-30deg-increasing-K20-to-K24",
+        "contact-F15-30deg-decreasing-K20-to-K24",
+        "H060-L2-actual-five-fixed-high-amplitude-segments",
+        "H060-L2-actual-amplitude-interiors-and-two-phase-segments"
+      ],
+      "K24_two_own_actual_parents": true,
+      "K20_accepted_operators_recomputed": false,
+      "new_hand_allowed": 1233,
+      "L2_new_high_amplitude_points": 8,
+      "L2_requested_interior_and_phase_points": 11,
+      "original_H060_K17_path_states": 324,
+      "L2_full_path_or_cycle_claimed": false,
+      "amplitude_true_spectra_not_yet_assembled": true
+    },
+    "batch34_actual_workflow_identity": {
+      "source_commit": "7167d91192484a2ec8dafd3889e4912dfa00da8f",
+      "merge_commit": "0069ce7823bd321014a9d6c940888e9a485f4cce",
+      "run_id": 47102319913,
+      "run_number": 39,
+      "request_sha256": "f778b7ce03b247b5c8741d48320662ff6ac53356dcdbabb33543882b50f10ca1",
+      "status_checked": "started",
+      "numerical_success_not_inferred_from_job_status": true
+    },
     "hand_H040_compliant_sync_complete_original_archive": {
       "receipt": "results/contact_h040_compliant_sync_full_cycle_received_4f20805d.json",
       "receipt_sha256": "fbb21ca2a689f46ee8254617db7842ee55c095c20bd44276060dfb8d175d9596",
