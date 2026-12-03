@@ -328,9 +328,9 @@ $1.961817850054744\times10^{-44}$。
 
 实际提取器
 [extract_paid_shoulder_terminal_packet.cjs](../scripts/resume_980f70e5/extract_paid_shoulder_terminal_packet.cjs)
-已在 **c9208a43aa1ced7aa06ddf478764e03c05322fce** 保存，
+已在 **bc23eb16283ddf41081bb93126787922d610bb1f** 保存，
 SHA256
-**b8415fdf94b401886306970a83862622c5872e752b2b4d5139ddc6b05ee06463**。
+**3642f33be04ad24983a3eaf47e344f2e6f17b27bdc9a18d079feb33fa30530fd**。
 它逐项绑定 R296 自身整肩与同 bf5e Cartesian 工件；
 body 的第 $k$ Laurent 系数对应物理频率 $2k$，Cartesian 对应 $k$。
 原 $M,N$ 在准确 cut
@@ -340,15 +340,15 @@ $7182982917234425/4503599627370496$
 
 消费者
 [certify_paid_shoulder_terminal.cjs](../scripts/resume_980f70e5/certify_paid_shoulder_terminal.cjs)
-已在 **86a0566e65d065aef7cb9bed93153b338f30a5a3** 保存，
+已在 **33d6bb5ee805992d42d704b1a66f093d87b653b4** 保存，
 SHA256
-**2d2eae456244f747c6d41324f9b5db3d4e25217984f4cbee68020fd351ff759e**。
+**c474ca627e215f6a50e4db2696f8d6797b3351185f83f586a6be4928619e76a2**。
 30次原有限组合各自保存完整系列/误差；
 缓存同时绑定完整 packet、源码、实际运行时及整个 phase Ball，
-不是只比一个显示小数或原半径中心。完成回执可以逐字复用；
+不是只比一个显示小数或原半径中心。所有原packet依赖源与已付metric/frame源必须存在并逐字匹配，缺项拒绝。完成回执可以逐字复用；
 未登记的残留文件保留并拒绝静默覆盖。
 
-工作流 **f2cde9f00d7f723f9067dc13ec2031fd1b993118**
+工作流 **852ae505058bf1624293f30a4bc4ee9f1ccd29b6**
 只在自身 frame run47052684562 成功后消费，
 另严格指定已完成 metric run47048069684/art15695486759。
 实际真端口回执、六个桥宽及全闭图尚未返还；
