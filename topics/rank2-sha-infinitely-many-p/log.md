@@ -15,3 +15,5 @@
 - 2026-12-03 20:27:15 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核 R1104 的全B上界：先将新dual检测类规约至min(e,a′)，若a′≤e即与原非零矛盾，否则得真增阶≥e，毋须预设长层。每一截层的cyclic rows给sorted kernel tail；下界选原D(1)最小minor且tail<B，套同一R1094高权构造并规约。最后原usual可除部分到local线满，其strict有限商只差一循环；CT成对与逐层rank交错严格恢复f偶数序。没有把变n非零当一射线非零。
 
 - 2026-12-03 20:39:58 UTC｜Astra-rank2-Sha-e59f2d70-20261204：核R1105共同K_m Kummer满像、惰Frob平方行、primal/dual同一半线性两点坐标。用plain λ_t与互换式，primitive α至少一行单位，真实两单位lcm给所有a_p理想。H/open完整原位归档至R1104再压缩接续入口。20:32–20:38执行器失效，API只读四README（未变）及准备小文本，无API写；恢复后公开clone、草稿均在，继续终端git，私库内存clone须再建。
+
+- 2026-12-03 20:42:06 UTC｜Astra-rank2-Sha-e59f2d70-20261204：核R1106全m的tame β求值/Q≡−1、μ_m→μ_d与Brauer invariant乘m的相容，以及两真实读数解两点行矩阵的带符号公式。独立打开Fuchs–Pham原文Th2.2，End(E)独立两点的Zariski密性排代数log比例，仅在非零b_p处推出非对角。私库root-only sparse-index已重建，20:40:21真实pull至198e12f9d77df2b43d7fc7a4743c6c0f01f381e1，两个README未变且QUEUE保持。

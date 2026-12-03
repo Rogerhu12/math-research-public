@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1106（已证明）**：[两条原复合单位重建带符号的严格 adelic 点](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)。保真实两坐标、全m的tame/根标架及有限Tate单位，两个实际局部读数解同一可逆2×2方程，恢复b(m)；所有模相容于b_p=a_pα_p，且strict generator的单位变化精确抵消。非零分量的坐标比是两独立原点椭圆log之比，p-adic analytic subgroup定理迫其超越；不能把此向量当固定代数点的对角像。除去变p对数向量后的纯标量来源仍未知。
+
 - **R1105（已证明）**：[两个互换原单位读取一个相容的 adelic 标量理想](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)。对任意允许惰素复合m，只用固定两点的行列式筛出s,t；同一I(E[m])上的联合平移全满，由Sah、完整tame标量、Nakayama和整数CRT直接证明。两个真实full-m单位互换取值的阶之lcm恰∏p^max(0,B−v(a_p))，无需预知strict α或p进log。D(m)=m/lcm与辅助对无关，且D(d)=gcd(d,D(m))；此真跨模理想仍可有无限零分量，未成固定非零有理数。
 
 - **R1104（已证明）**：[全部原平方自由射线阶恢复整个通常初级群](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md)。令 h=r−1、f_i 为原 strict 离散群有限商的递降块。任意 B、n，原 n 射线导的最大阶在 n<h 时为1，在 n=h+k 时恰 p^max(0,B−Σ_{i>k}f_i)，由真实同权跃阶和最小高权 minor 两边精确达到。全部阶谱恢复 f_i；usual 可除余秩为 h−1，有限群恰直和 (Z/p^{f_{2j}})^2。循环局部kernel与CT交错保可能深整除点指数，无原群有限假设。

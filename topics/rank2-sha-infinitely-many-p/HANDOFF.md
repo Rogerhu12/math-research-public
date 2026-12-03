@@ -20,6 +20,7 @@
 
 ## 最新完成入口
 
+- [R1106：两真单位重建带符号严格adelic点](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)。全m局部单位保符号，b(m)相容于a_pα_p。非零坐标比超越，不能直接把向量当固定代数点。
 - [R1105：两原复合单位的相容标量理想](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)。共同K_m满像、两点筛、双向lcm消strict因子，未得无穷非零分量。
 - [R1104：全部原射线阶及whole usual群](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md)。每B每n精确尾和及真实达到，循环local kernel和CT成对恢复偶数序块。
 - [R1103：原标量确切估值](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md)、[R1102：同一紧交替形式](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md)。原β/Q、杯积trace深浅相容、最小minor和真实跃阶均独立核。
@@ -28,11 +29,11 @@
 
 两库部分克隆；私库只改本题 QUEUE 为本会话进行中，研究只写公开库。根及课题 README、授权与所有规矩已读，open 全读，log 近期及 notes 接续索引已读。每小时且发表前真实 pull；每次检查两个 README，变化只读差异并立即执行。每条结论单独 commit/push；非快进立即 pull --rebase 再推，禁止 force。三代理均依根规矩使用 Astra ultra，其中全局代理不接局部碎片。
 
-18:58 UTC 写满后移本会话两 clone 至 /dev/shm；19:18 和19:53 UTC 两次执行器重置清空内存盘，均重新部分克隆。当前公开 clone 为 scratch 原路径的真实目录，私库 clean clone 在 /dev/shm、原路径链接保留；均 depth1、filter=blob:none。两库均已恢复真实 pull；私库缓存用只含根文件的 cone sparse-index，清去失败检出遗留且经 blob 核对的外部稀疏路径后成功快进。课题 README 通过对象差异核对，四 README blobs 均未变。20:32–20:38 UTC 又失效并重置；公开scratch clone和全部证明稿保留，已推至R1104。期间仅API读四README及准备小文本，未以API读取冒称pull，未产生API写入。私库内存clone再次清空，继续重建；最后成功读点如下。未删他人文件。
+18:58 UTC 写满后移本会话两 clone 至 /dev/shm；19:18 和19:53 UTC 两次执行器重置清空内存盘，均重新部分克隆。当前公开 clone 为 scratch 原路径的真实目录，私库 clean clone 在 /dev/shm、原路径链接保留；均 depth1、filter=blob:none。两库均已恢复真实 pull；私库缓存用只含根文件的 cone sparse-index，清去失败检出遗留且经 blob 核对的外部稀疏路径后成功快进。课题 README 通过对象差异核对，四 README blobs 均未变。20:32–20:38 UTC 又失效并重置；公开scratch clone和全部证明稿保留，已推至R1104。期间仅API读四README及准备小文本，未以API读取冒称pull，未产生API写入。私库内存clone再次清空后已以root-only cone sparse-index重建，并于20:40:21 UTC真实快进；四README blobs未变，QUEUE正确。未删他人文件。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：6853ac7b5e27be6c8a9caddfecd3ce412c3606a8；真实 pull：2026-12-03 20:40:08 UTC。
-私库已读：e265b5ebf661e9a5f9491e65f44229d928e4bc31；真实 pull：2026-12-03 20:23:38 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
+公开已读：0fed6178e005c4108314c5881748e3241303f47c；真实 pull：2026-12-03 20:42:12 UTC。
+私库已读：198e12f9d77df2b43d7fc7a4743c6c0f01f381e1；真实 pull：2026-12-03 20:40:21 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->

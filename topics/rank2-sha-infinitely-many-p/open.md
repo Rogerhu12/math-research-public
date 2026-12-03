@@ -16,6 +16,8 @@
 
 [R1105](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)用两条互换的真实full-m单位，按固定两点的Kummer行列式选s,t，精确给各p标量理想的一次共同读取。无需原未知Sha、strict α或p进log选辅助；D(m)满足强gcd兼容。它尚未是固定非零有理数，兼容性不迫无穷非零分量。
 
+[R1106](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)用两条实际full-m单位带标的值，连同真finite–singular/Tate单位，重建整个带符号b(m)并跨模相容，非仅理想。它的非零p分量严格在两点log核，坐标比超越，故不能直接认作固定代数点；纯标量的横向来源仍须另证。
+
 **当前要付：** 证明同一实际a_p在无穷研究p非零，或等价地原一射线非零阶的素支撑无界。继续实际单位、原角相关或固定全局解析方程的新算术输入；不把更高射线度、固定p辅助密度或形式adelic兼容当所需横向结论。
 
 ## 原超奇异低阶候选已排除
