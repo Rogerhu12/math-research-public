@@ -305,3 +305,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R58：完整tame torus type与原读数的增广定标
 
 [R58完整证明](results/R58-complete-tame-torus-type-and-calibrated-original-readings.md)。nonsplit取整个compact-mod-center角色，split取原unit角色；经此Π的每个真实tame向量都写成有限Σc_j gθ(γ_j X)。局部Casselman旧型维数与支撑三角覆盖整个type，不除Satake；全局以一个Gaussian分式理想主化并保p球面。Greenberg+Vandermonde使a(V)=Σc_j无歧义，a(F)=1。真正marked CRT枝逼近给I*_V=a(V)I*，普通ST给K′_V=a(V)Kθ′。某个正确投影向量的同一原functional非零可回传原向量；仍未把固定尖点HT读数等同该functional。
+
+
+## R57：真实dyadic型、level-eight unit及带系数的原相对除子
+
+[R57完整证明](results/R57-minimal-dyadic-type-level-eight-unit-and-original-relative-divisor.md)。两原E的2处twist-minimal conductor均5，K(4)无不变向量；K(8)恰三非零rank-one nilpotent角色各重2。显式Vélu unit u_T平方下降level4，局部flat角色使原signed两步积分仍为pM I*；同一signed divisor在两原E的固定模参数化下精确为−pM P_d，P_d非挠。保全部determinant组件及[-p]真返回，未把ordinary pullback当非平凡type。原137的固定level4·137平凡中心weight2空间无CM，Tp除零密度外可逆；这是该固定空间事实，仍未提供原ω到非零椭圆log的比较。

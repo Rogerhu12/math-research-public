@@ -351,3 +351,8 @@ R56整刚化补充证明固定共同正密度上两原theta测度所有非零残
 ## R58：原向量定标已付，但仍须同一functional的非零见证
 
 [R58](results/R58-complete-tame-torus-type-and-calibrated-original-readings.md)对完整tame torus type给a(V)及两原读数的精确比例，R55差分向量的增广恰零。可以寻找随p变化的正确Πtype向量作为见证；必须读Gaussian CM primitive或原ordinary Mellin，固定cusp的HT functional仍含不同相对标点。quaternion分支稠密本身不支付这个nonzero input。
+
+
+## R57：dyadic型已精确，但两类微分读数尚未认同
+
+[R57](results/R57-minimal-dyadic-type-level-eight-unit-and-original-relative-divisor.md)补正原theta K(4)与目标E K(8)之间的实际type障碍。原flat系数积分和两非零椭圆log现在作用于同一带标记signed divisor；u_T的代数gauge满足(d−½dlogU)(u_T I)=u_T dI。普通d(u_T I)还含I du_T，不能删去。原even壳无限极点乘unit仍保留，仍需真实全局/相对边界比较。原137固定经典weight2空间的Tp可逆不能用于未证明属于该空间的原primitive。

@@ -136,3 +136,6 @@ R56真实整刚化与全深单位柱已付。终端20:49恢复，已重新部分
 
 
 R58已完成Π完整type与原F的真实定标。当前可把任何该type的原Gaussian读数非零回传F；正寻找从全局geometry确实产生此读数的V，不把不同relative divisor/cusp lift算成同一个functional。
+
+
+R57已付真正dyadic最小型与显式level8局部系统；同一signed相对除子原读数pM I*及两非零椭圆读数均精确。继续固定Rankin投影和带基点Cauchy余项，不能把这些不同微分的读数直接等同。
