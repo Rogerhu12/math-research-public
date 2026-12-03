@@ -27,7 +27,7 @@ function run(assets,primitive,out){
  const unique=[...new Map(labels.map(r=>[String(Q.num(r)),r])).values()].sort(Q.cmp),rows=[],angles=64;
  for(const r of unique){const exact=Q.word(r),points=Array.from({length:angles},(_,j)=>cap.point(exact,j*2*Math.PI/angles));check(points.every(v=>v.length===3&&v.every(Number.isFinite)),"Finite whole-component points");rows.push({radius_exact:exact,points});}
  for(const u of[0,Math.PI/4,Math.PI/2])for(const [r,side]of[["9/500","inner"],["1283/5000","outer"]])check(JSON.stringify(cap.point(r,u))===JSON.stringify(cap.cartan(u).sample[side].base[0]),"Same saved cap endpoint");
- for(const r of["0","1/4000000000000000000000000000000000000","1/50000000000000000000000000000000000"]){const v=cap.point(r,.23);check(v[2]===cap.poleHeight,"True cuff preview common height");}
+ for(const r of["0",Q.word([1n,4n*10n**36n]),Q.word([1n,5n*10n**34n])]){const v=cap.point(r,.23);check(v[2]===cap.poleHeight,"True cuff preview common height");}
  const offset=-0.000004567419627697633,result={schema:"HELD10-REGISTERED-CAP-COMPONENT-PREVIEW-v1",identity:cap.identity,assertions,angle_count:angles,radial_ring_count:rows.length,
   unshifted_pole_height:cap.poleHeight,registered_exterior_shift_exact:"-658234538667/144115188075855872",placed_pole_height:cap.poleHeight+offset,
   actual_adopted_inner_widths:cap.innerWidths,actual_adopted_outer_widths:cap.outerWidths,rows,
