@@ -39,3 +39,5 @@
 ## 当前文件
 
 本目录 open.md、log.md、results.md，后续 GAPS.md 和 notes/；原输入均在三个前会话目录，母题 HANDOFF 与私库路线审计的两节已读；来源母题 R1082/R1084 和私库 19 个 HANDOFF 正按准确路径读取。每项被采用的结论在新证明中用完整文件名定位。
+
+public_read_commit: 602329e47252740d3ed886373d4b52ff7419a299
