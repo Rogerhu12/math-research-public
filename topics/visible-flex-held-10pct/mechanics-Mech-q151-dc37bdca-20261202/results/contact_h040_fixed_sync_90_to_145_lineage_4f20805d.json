@@ -1,0 +1,112 @@
+{
+  "schema": "q151-original-H040-fixed-sync-signed-90-to-145-lineage-v1",
+  "origin": {
+    "manifest_sha256": "3384630e8ab6ac7646a07df11ef33fcf9fbcf7414261d2320dd84e9c8c53ed90",
+    "source_run": "46926975423",
+    "case": "contact-h040-fixed-sync-L2",
+    "frozen_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "parent_receipt_sha256": "00c4d48bb4bd049d2ddccdf7f0d25eb2b44bbde2581a5051488958e72eda72ae",
+    "artifact_id": 15710481074,
+    "zip_sha256": "371b163b783177e712d2473ec5bea3984cf33b5dad78e2c52484b4ecdd300e6e",
+    "parent_npz_sha256": "fb62c6c493d4674ccf11f4344fc26ee3b7a2867d199ca483b6d58135f27c0616",
+    "adapter_sha256": "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+  },
+  "completed": {
+    "run": "47094511658",
+    "case": "contact-h040-fixed-sync-L2-actual90-resume",
+    "source_sha": "319f0453993b4b1b15a5e3800e167d5c93f48230",
+    "job": 144211868372,
+    "artifact_id": 15726823904,
+    "zip_sha256": "6cd1e97ca8205f1bc652634491757389c9ff83d725efc241eee709f74e794c34",
+    "zip_bytes": 1416413,
+    "official_sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f",
+    "small_output_members": {
+      "contact_held_complete_small.json": {
+        "bytes": 41376,
+        "sha256": "17abc3a9617914e12dc6dc5e7e056d4b66690241c835e367105abf1517f6f965"
+      },
+      "contact_held_complete_curve_small.csv": {
+        "bytes": 64174,
+        "sha256": "47017adfa4407f84dcc86c3046ebe69678b83747d4814069a2ad2a5079da1ca2"
+      },
+      "held_physical_readback.json": {
+        "bytes": 12114,
+        "sha256": "e81100bf3bf16f1ab9f16fbb9e72df6329391ca86e636856e7c8cec0b597fc7c"
+      },
+      "held_physical_loaded.csv": {
+        "bytes": 72480,
+        "sha256": "b8de9ab8878b77d5f1225a188f3d75689548a7a746c29afb7264738dd3bd2fa2"
+      },
+      "held_physical_release.csv": {
+        "bytes": 4493,
+        "sha256": "cdfca6aae949753ffe0423f32a924214b2d83bde47ac2d95f26f58d0ea3735b1"
+      }
+    }
+  },
+  "source_resume_sha256": "eb8a2c5d6231598b2001b59b262a92b5ca0a16c3c696c75e08365c0e6e19addc",
+  "fresh_angle_replay_member_sha256": "63b72f96d9d1ef1662152350b2984c0d009bef54742ed75062ebcb4b07078681",
+  "source_last_index": 89,
+  "source_last_x": "ede2bbce726a1c75b5c491c52e61a48b9b48572bfae6f0d8d2141eb97fbe5dde",
+  "source_last_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "source_last_replay_stationarity": 0.000004069752063561219,
+  "new_solve_in_parent_replay": false,
+  "original_rows_unchanged": 90,
+  "verified_new_edges": 55,
+  "first_new_index": 90,
+  "first_new_angle_deg": 270,
+  "final_x_sha256": "839452f905352b28d0ee60ae4c9f66a9dfe4b868dc2677f97a413f59ed5d5e50",
+  "first_control_zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+  "final_native_observables": {
+    "theta_deg": 0,
+    "C_over_C0": 1.000000284104803,
+    "amplitude_ratio": 1.0000002841048037,
+    "drive_torque_Nm": 0,
+    "total_potential_J": 2.42008743574707e-15,
+    "plus_force_N": 0,
+    "minus_force_N": 0
+  },
+  "release_selection": {
+    "first45": 9,
+    "first90": 18,
+    "first360": 72,
+    "max_potential": 125,
+    "minimum_full_amplitude": 18
+  },
+  "verified_release_pairs": [
+    [
+      9,
+      "waist"
+    ],
+    [
+      9,
+      "polar"
+    ],
+    [
+      18,
+      "waist"
+    ],
+    [
+      18,
+      "polar"
+    ],
+    [
+      72,
+      "waist"
+    ],
+    [
+      72,
+      "polar"
+    ],
+    [
+      125,
+      "waist"
+    ],
+    [
+      125,
+      "polar"
+    ]
+  ],
+  "saved_releases": 8,
+  "complete": true,
+  "source_note": "The original workflow verified and copied the signed 90-row prefix. The receipt independently links every appended loading and release x to its matching signed compact curve and full native archive producer."
+}
