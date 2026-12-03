@@ -27,6 +27,22 @@ def elevate(a,n):
     return bern_product(a,[Q(1)]*(n+2-len(a)))
 
 
+def split_half(c):
+    q=c.copy();left=[q[0]];right=[q[-1]]
+    while len(q)>1:
+        q=[(a+b)/2 for a,b in zip(q[:-1],q[1:],strict=True)];left.append(q[0]);right.append(q[-1])
+    return left,right[::-1]
+
+
+def positive_circle(f,z,depth=10):
+    # f=eps*f0*f1. The forbidden cell has f<0 and eps*z>0.
+    if min(f)>=0 or max(z)<=0:return 'pass'
+    if max(f)<0 and min(z)>0:return 'violated'
+    if depth==0:return 'unresolved'
+    codes=[positive_circle(a,b,depth-1) for a,b in zip(split_half(f),split_half(z),strict=True)]
+    return 'violated' if 'violated' in codes else ('unresolved' if 'unresolved' in codes else 'pass')
+
+
 def deBoor(x,k,c,n):
     from bisect import bisect_right
     j=min(len(c)-1,bisect_right(k,x)-1);d=c[j-n:j+1].copy()
@@ -104,6 +120,10 @@ class Axes:
         self.ends=np.array([[r['f'] for r in rows] for rows in (self.A,self.C)]).T
         if min(abs(self.ends.prod(axis=0)))<1.e-7:raise ArithmeticError('A vanishing terminal turn needs an independent curvature trace')
         self.zend=self.E[[2,5]]/self.ends.prod(axis=0)
+        self.eps=-self.A[0]['angular_sign']*self.A[1]['angular_sign']
+        end_eps=-self.C[0]['angular_sign']*self.C[1]['angular_sign']
+        if any(a['angular_sign']!=c['angular_sign'] for a,c in zip(self.A,self.C,strict=True)) or self.eps!=end_eps:
+            raise ValueError('The two hard traces impose inconsistent signed angular tangents')
 
     def decode(self,w):
         L,H=w[-2:];m=self.d
@@ -128,7 +148,8 @@ class Axes:
         L,H,f,z=self.decode(w)
         # The degree-3 convex hull for each f is included explicitly by the optimizer bounds.
         # The next inequalities are samples until a rational Bernstein audit of the final state.
-        s=np.maximum(0,-np.r_[p-self.op['p_floor'],(self.b*p[:,None]-np.abs(Z[:,None]*F)).ravel()])
+        bad_sign=np.minimum(-self.eps*F[:,0]*F[:,1],self.eps*Z)
+        s=np.maximum(0,np.r_[self.op['p_floor']-p,(np.abs(Z[:,None]*F)-self.b*p[:,None]).ravel(),bad_sign])
         shape=np.r_[np.diff(f,2,axis=1).ravel(),.055*np.diff(z,2)]
         return np.r_[e,1.5*s/np.sqrt(len(p)),mu*shape,mu*.2*(L-self.op['preferred_length']),
                      mu*.15*H]
@@ -166,18 +187,19 @@ class Axes:
         bp=[[cubic_on(a,b,K,row) for a,b in zip(xx[:-1],xx[1:],strict=True)] for row in fr]
         BB=qnum(self.b)
         def walk(coeff,check):
-            p,v=E[:2];minimum=p;curv=Q(0);margins=[];pex=[]
+            p,v=E[:2];minimum=p;curv=Q(0);margins=[];pex=[];circle=[]
             for j,(l,r) in enumerate(zip(xx[:-1],xx[1:],strict=True)):
                 dt=(r-l)*L;zc=cubic_on(l,r,K,coeff);f0,f1=bp[0][j],bp[1][j]
                 acc=bern_product(bern_product(f0,f1),zc);vs=primitive(acc,v,dt);ps=primitive(vs,p,dt)
                 if check:
                     minimum=min(minimum,*ps);pex.append([str(k) for k in ps])
+                    sign=int(self.eps);circle.append(positive_circle([sign*k for k in bern_product(f0,f1)],[sign*k for k in zc]))
                     if min(ps)>0:curv=max(curv,max(map(abs,acc))/min(ps))
                     for ff in (f0,f1):
                         zz=elevate(bern_product(zc,ff),len(ps)-1)
                         margins.append(min(BB*pp-abs(q) for q,pp in zip(zz,ps,strict=True)))
                 p,v=ps[-1],vs[-1]
-            return p,v,minimum,curv,margins,pex
+            return p,v,minimum,curv,margins,pex,circle
         p,v,*_=walk(zr,False)
         if correct:
             cols=[]
@@ -188,9 +210,9 @@ class Axes:
             if not det:return dict(passed=False,reason='Radius moment directions have deficient rank')
             zr[j+1]+=((E[3]-p)*d-(E[4]-v)*c)/det
             zr[k+1]+=(a*(E[4]-v)-b*(E[3]-p))/det
-        p,v,m,Kb,margin,pex=walk(zr,True)
-        ok=p==E[3] and v==E[4] and m>0 and min(margin)>0 and max(map(abs,fr[0]+fr[1]))<=BB
-        return dict(passed=bool(ok),minimum_p=float(m),minimum_ell_margin=float(min(margin)),abs_K_upper=float(Kb),
+        p,v,m,Kb,margin,pex,circle=walk(zr,True)
+        ok=p==E[3] and v==E[4] and m>0 and min(margin)>0 and max(map(abs,fr[0]+fr[1]))<=BB and all(k=='pass' for k in circle)
+        return dict(passed=bool(ok),positive_full_circle_sign_spans=circle,orientation_product=float(self.eps),minimum_p=float(m),minimum_ell_margin=float(min(margin)),abs_K_upper=float(Kb),
                     p_and_v_equal_exactly=bool(p==E[3] and v==E[4]),degree_eleven_p_controls=pex,
                     rational_z=list(map(str,zr)),rational_f=[list(map(str,row)) for row in fr],
                     exact_length=str(L),height_shift=float(H),numerical_endpoint_curvatures=self.ends.tolist())
