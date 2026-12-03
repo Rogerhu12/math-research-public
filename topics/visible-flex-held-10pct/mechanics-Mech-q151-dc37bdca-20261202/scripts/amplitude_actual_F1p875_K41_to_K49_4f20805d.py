@@ -199,9 +199,29 @@ def run(a,plan,tmp):
             hist=[]
             coarse=doc['embedded_G3']
         else:
-            z,hist,_,_=branches.feasible_solve(a,target,solver,row,q,y,49,contract)
+            progress=a.out/'K49_progress.json'
+            start=json.loads(progress.read_bytes())['iteration'] if progress.is_file() else 0
+            z,hist,measured,_=branches.feasible_solve(a,target,solver,row,q,y,49,contract)
             obs,g,_=q.evaluate(z)
             coarse=qualify(target,solver,oldsolver,idx,z,row,g,obs)
+            if not usable(coarse):
+                last=hist[-1]
+                stop=last.get('stop')
+                evidence=dict(iteration=int(last['i']),starting_iteration=int(start),steps_per_budget=a.max_steps,
+                    full_source_projected_inf=coarse['projected_inf'],
+                    retained_K41_projected_inf=coarse['retained_K41_projected_inf'],gate=radial.GATE,
+                    x_sha256=radial.digest(z),candidate_member=str(measured.relative_to(a.out)),
+                    candidate_npz_sha256=radial.sha(measured),actual_line_search_stop=stop)
+                if stop is None and last['i']==start+a.max_steps:
+                    saved=json.loads(progress.read_bytes())
+                    require(saved['contract']==contract and saved['x_sha256']==evidence['x_sha256'] and
+                        saved['iteration']==last['i'],'Budget has no matching resumable true field')
+                    doc.update(complete=False,status='G3_iteration_budget',latest_unqualified_G3=coarse,
+                        partial_evidence=evidence,radial_space_qualified=False)
+                    radial.save(fp,doc)
+                    raise TimeoutError('K49 source correction needs more iterations at the saved K49_progress state')
+                doc['correction_stop']=dict(evidence,kind='line_search_stalled' if stop else
+                    'retained_residual_or_physical_checks_unresolved_at_full_residual_stop')
         field=a.out/'states/K49_corrected.npz'
         nested.write_x(field,z,contract,len(hist))
         doc.update(correction=dict(member='states/K49_corrected.npz',npz_sha256=radial.sha(field),
@@ -230,7 +250,7 @@ def run(a,plan,tmp):
     integration=theta.compare(doc['G3'],doc['G5'])
     azimuth=theta.compare(doc['G5'],doc['G5_half'])
     all_g=all(usable(doc[k]) for k in ('G3','G5','G5_half'))
-    doc.update(status='evaluated',complete=True,K41_to_K49=space,G3_to_G5=integration,G5_to_half_step=azimuth,
+    doc.update(status=doc.get('correction_stop',{}).get('kind','evaluated'),complete=True,K41_to_K49=space,G3_to_G5=integration,G5_to_half_step=azimuth,
         source_stationarity_all_three=all_g,radial_space_qualified=bool(all_g and all(k['all_primary_2pct'] for k in (space,integration,azimuth))),
         other_angles_and_thicknesses_verified=False)
     radial.save(fp,doc)
