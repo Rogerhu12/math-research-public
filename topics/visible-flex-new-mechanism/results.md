@@ -20,3 +20,6 @@
 
 - [原始解析熵皮的严格非零内在雅可比](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)：同一852站点解析环面真点有−15916<Ω<−15915，解析延拓排除保任意原开片的自由圆流载体；两精度全站点有向证书47051433264。
 - [固定解析开片与近等距torus圆作用间的C⁰正缺口](results/a-local-isometry-invariant-separates-an-analytic-patch-from-nearly-isometric-torus-circle-actions.md)：只需局部C⁰逼近与全相位误差趋零，双向长度紧致化给局部等距矛盾；缺口常数未量化。
+
+
+- [真实空间纬圈确定精确平锥与左侧解析负曲率小环](results/R938-an-actual-space-curve-determines-an-exact-flat-collar-and-an-inner-negative-analytic-annulus.md)：全材料坐标的精确直纹、第一焦距、整条嵌入充分判据和完整六jets；左CK给非定量真负宽度，不等于已接回旧腰。
