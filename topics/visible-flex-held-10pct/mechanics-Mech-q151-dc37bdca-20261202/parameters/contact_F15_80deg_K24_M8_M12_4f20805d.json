@@ -1,0 +1,46 @@
+{
+  "schema": "q151-held-K24-fine-pad-80deg-M8-M12-and-material-peak-locations-v1",
+  "fixed_K": 24,
+  "target_M": 12,
+  "peak_read_grid": [
+    96,
+    512
+  ],
+  "use_saved_material_peak_positions": true,
+  "anchor": {
+    "kind": "K24-terminal-80",
+    "direction": "increasing",
+    "index": 16,
+    "registered_parent_x_sha256": "fe371c625d334235c5aaafc7bc9e40d14eaa17045059b024b6ba4d8dc1232dd1",
+    "run": "47116264978",
+    "case": "contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive",
+    "source_sha": "1fc5994a394ed8c034e7b0e5356e372ce58abc03",
+    "producer_sha256": "7c5528f1163f4363a29c936bd8f81163bb8975c4b54a571be6ebbce2df59f62a",
+    "receipt_path": "results/runs/47116264978/extension-1-contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive/run.json",
+    "receipt_sha256": "1e428086b9097aa63df7ee266e7b5e83c538a1f0b4394985bab3daaf53e90057",
+    "artifact_id": 15731729986,
+    "zip_bytes": 19724551,
+    "zip_sha256": "5f5e482fa682abc0beefc6b10d02f2311c6d770f6557041c505eb8e9b251bebe",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "fa10d0d3f6696f88291567e9c73a1d5801d6b8fd2d323cfa419dc167057ffde1",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "2ec47442c85c46387a67b77eea710a44bf6d448ba8250ef5f41d495363d861c8",
+    "endpoint": "completed/b4ef0284e663c22a385b26bd19c11befbe56f3cdd4f62391dd57a636cbdea049.npz",
+    "endpoint_sha256": "b4ef0284e663c22a385b26bd19c11befbe56f3cdd4f62391dd57a636cbdea049",
+    "x_sha256": "1083b69b8c18a5a2dcd6606be0be747c666df76e82e0577b64018b865f729fec",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.0005636235658384622,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 8,
+      "theta_deg": 80,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 256,
+      "A_sha256": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4",
+      "W_sha256": "8b531bc8504040d9ca259113737a612fdd67f0dfaccaf76393730a330ac12213"
+    }
+  },
+  "scope": "At the measured outgoing 80-degree G5x512 fine-pad K24 field, retain all 1233 original allowed columns and append only real azimuthal harmonics 9 through 12. Compare the measured force, torque, deformation and radial/azimuthal sampled peaks. Report material coordinates of original and updated peak strains and pressure maxima."
+}
