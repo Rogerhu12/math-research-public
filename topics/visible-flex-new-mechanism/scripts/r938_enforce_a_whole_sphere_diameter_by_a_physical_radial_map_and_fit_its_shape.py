@@ -228,7 +228,7 @@ def prime_indices(d):
     # Wide fixed coverage and native worst stations before any new fitting.
     j=d['j'];P=prev.jmetric(d,j);w=np.arange(len(d['t']))
     return np.unique(np.r_[0,w[-1],w[::5],w[np.argsort(P['op'].max(axis=1))[-22:]],
-                    w[np.argsort(P['k'].max(axis=1))[-22:]],w[np.argsort(DOT(j[0],j[0]).max(axis=1))[-14:]]).astype(int)
+                    w[np.argsort(P['k'].max(axis=1))[-22:]],w[np.argsort(DOT(j[0],j[0]).max(axis=1))[-14:]]]).astype(int)
 def record_state(file,C,r,tag,q):
     return old.save_npz(file,coefficients=C,radius=r,m=M,inner_radius=R0,spatial_tags=np.array([str(v) for v in tag]),parent=np.array(q))
 
