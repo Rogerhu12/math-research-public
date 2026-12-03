@@ -1,0 +1,56 @@
+name: Read preserved cut margins of the completed wide-waist mass comparison
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-read-preserved-wide-mass-cut-margins-20261203.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    steps:
+      - name: Download and read only the existing scalar summary
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o parent.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15699488199/zip"
+          python - <<'PY'
+          import hashlib,json,os,time,zipfile
+          from pathlib import Path
+          tick=time.perf_counter_ns()
+          raw=Path('parent.zip').read_bytes()
+          assert len(raw)==527307
+          assert hashlib.sha256(raw).hexdigest()=='2c05afe0ff054d58a81b896a8b9ab95723088e872f6cb7fb4bebc0977b4d5405'
+          with zipfile.ZipFile('parent.zip') as z:
+              names=[n for n in z.namelist() if Path(n).name=='summary.json']
+              assert len(names)==1
+              data=z.read(names[0])
+          assert len(data)==75636
+          assert hashlib.sha256(data).hexdigest()=='0d79a29d411024689b1704dade9af56474b95db277e115b2059ba39c50fb3038'
+          s=json.loads(data)
+          assert s['status']=='complete two new residual and mass-coordinate comparison readings'
+          assert len(s['readings'])==2
+          receipt=dict(parent_run=47065501016,parent_job=144111334832,source_sha256=s['source_sha256'],
+              summary_sha256=hashlib.sha256(data).hexdigest(),new_scientific_evaluations=0,repeated_scientific_evaluations=0,
+              run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],cuts=[])
+          for row in s['readings']:
+              assert len(row['rings'])==74
+              receipt['cuts'].append(dict(settings=row['settings'],result=row['result'],
+                  rings=[r for r in row['rings'] if r['index'] in (1,40,60,64,68,69,70,71,72,73,74)]))
+          receipt['summary_read_ns']=time.perf_counter_ns()-tick
+          Path('receipt').mkdir()
+          Path('receipt/cut-margins.json').write_text(json.dumps(receipt,allow_nan=False)+'\n')
+          print('PRESERVED_WIDE_MASS_CUT_MARGINS '+json.dumps(receipt,allow_nan=False),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: preserved-wide-mass-cut-margins-${{ github.run_id }}-${{ github.run_attempt }}
+          path: receipt/
+          if-no-files-found: warn
+          retention-days: 7
