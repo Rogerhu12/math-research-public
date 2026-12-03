@@ -73,20 +73,21 @@ function composeTrace(input,phase,order=0){
 }
 function posteriorSixJetBundles(input,target,options={}){
  if(input.chart_inactive!==true||input.rpp_exact_zero!==true)throw Error("The true constant-slope and inactive material chart must be paid");
+ const compose=options.composeTrace||composeTrace;
  const state=input.posterior;
  for(const key of ["frame","position","A","B","Au","Bu"])if(parse(state[key]).n<0n)throw Error("Negative posterior bound");
  const r=dev.intervalScalar(input.radius_center,input.radius_error),ri=dev.inverse(r),rp=dev.intervalScalar(input.radial_slope_center,input.radial_slope_error);
- const M=composeTrace(input.M,target.phase),Mu=composeTrace(input.M,target.phase,1),Muu=composeTrace(input.M,target.phase,2);
- const N=composeTrace(input.N,target.phase),Nu=composeTrace(input.N,target.phase,1),Nuu=composeTrace(input.N,target.phase,2),Ni=dev.inverse(N.neg()).neg();
+ const M=compose(input.M,target.phase),Mu=compose(input.M,target.phase,1),Muu=compose(input.M,target.phase,2);
+ const N=compose(input.N,target.phase),Nu=compose(input.N,target.phase,1),Nuu=compose(input.N,target.phase,2),Ni=dev.inverse(N.neg()).neg();
  const L=M.mul(M).mul(Ni),Lu=M.mul(Mu).mul(Ni).scale(q(2)).sub(M.mul(M).mul(Nu).mul(Ni).mul(Ni));
  const Luu=Mu.mul(Mu).add(M.mul(Muu)).mul(Ni).scale(q(2))
   .sub(M.mul(Mu).mul(Nu).mul(Ni).mul(Ni).scale(q(4)))
   .sub(M.mul(M).mul(Nuu).mul(Ni).mul(Ni))
   .add(M.mul(M).mul(Nu).mul(Nu).mul(Ni).mul(Ni).mul(Ni).scale(q(2)));
- const finite=input.cartesian.map(x=>composeTrace(x,target.phase));
+ const finite=input.cartesian.map(x=>compose(x,target.phase));
  const X=finite.slice(0,3).map(x=>fromWeighted(x).addSup(state.position));
  const A=finite.slice(3,6).map(x=>fromWeighted(x).addSup(state.frame)),T=finite.slice(6,9).map(x=>fromWeighted(x).addSup(state.frame)),normal=finite.slice(9,12).map(x=>fromWeighted(x).addSup(state.frame));
- const body=input.body.map(x=>fromWeighted(composeTrace(x,target.phase))),bodyU=input.body.map(x=>fromWeighted(composeTrace(x,target.phase,1)));
+ const body=input.body.map(x=>fromWeighted(compose(x,target.phase))),bodyU=input.body.map(x=>fromWeighted(compose(x,target.phase,1)));
  const e=body.slice(0,3).map(x=>x.addSup(state.A)),v=body.slice(3).map(x=>x.addSup(state.B));
  const eu=bodyU.slice(0,3).map(x=>x.addSup(state.Au)),vu=bodyU.slice(3).map(x=>x.addSup(state.Bu));
  const [a,b,c]=e,[P,Qb,Sb]=v,[au,bu,cu]=eu,[Pu,Qu,Su]=vu;
