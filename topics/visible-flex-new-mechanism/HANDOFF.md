@@ -23,7 +23,7 @@ root官回读/独审/main/小时pull；cap真宽桥/正盘，global单片球全g
 [第17官返](notes/a-new-material-foliation-lowers-the-phase-obstruction-and-exposes-the-unprotected-waist-clock.md)：47170878645/job144483573940，triggera0bed6c0/src e858400c/cfg2866447a/wfb579e5ae。3个纯换叶轮及2个联合轮，全部65实际幅留存；原函数三列六导复现差2.6073e−12，0Green/ODE/旧fit。新102×112两图逐真实等s反解并重求#15六jet。纯换叶common下界.440087406，联合.431582582；每阶段对自己冻结g的误差都.771194369，峰s=.009/u=.023169在整腰硬标签，非必要真扫片。
 纯换叶独立κ3.455019778，充分曲率预算+.010881389暴露旧采样漏峰；联合κ3.418146006/support .312364983/R1.462727317，预算−.0000368926只有极小有限窗。联合位置动.00620343、纬标动.0607780，Lie1.868、全g仍远大于1e−6。
 冻结纯/联合2354/62858359、2596/a4af510c；实际新两图2745982/76cd45e0、2748227/8aa3e0fd；summary18562/b8d2c3f9，art15758236583/5388346/68951394；外25687640243含25158002934ns。阶段换g不冒精化。
-[轴长全局门](results/the-two-mirror-meridian-lengths-give-a-foliation-independent-metric-test-and-a-physical-shape-direction.md)：任何此类换叶仍需ε≥|La²−Lb²|/(La²+Lb²)，只能实形改轴长；δL=−∫f(X·N)κ ds。[真腰速校准](results/the-true-waist-meridian-speed-can-be-corrected-without-moving-its-four-markers-or-its-transported-patch.md)以s=s0[1+χ(log|s0|)(k−1)]改保护片外横速，保全腰点与真扫片，正Jac/跨腰C²已证。第18正基于a4af/8aa3联合实形加此真实新自由度与两轴长读，新增旧漏峰guard及独立新圈；0旧科学。
+[轴长全局门](results/the-two-mirror-meridian-lengths-give-a-foliation-independent-metric-test-and-a-physical-shape-direction.md)：任何此类换叶仍需ε≥|La²−Lb²|/(La²+Lb²)，只能实形改轴长；δL=−∫f(X·N)κ ds。[真腰速校准](results/the-true-waist-meridian-speed-can-be-corrected-without-moving-its-four-markers-or-its-transported-patch.md)以s=s0[1+χ(log|s0|)(k−1)]改保护片外横速，保全腰点与真扫片，正Jac/跨腰C²已证。第18首发srcf4124337/cfg6ba63352/wfb8fdf1cb，基于a4af/8aa3联合实形；真腰速及两轴长/长度实体导、旧漏峰guard和独立新圈，0旧科学。
 
 ## 宽桥：旧7c8保留，整新流桥交叠峰必须真正改形
 
