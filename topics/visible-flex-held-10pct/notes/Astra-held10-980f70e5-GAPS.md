@@ -320,6 +320,8 @@ $$
 - 配套[有限内在对称群定理](../../visible-flex-new-mechanism/results/finite-intrinsic-symmetry-makes-nonzero-material-motion-an-unmarked-shape-change.md)（blob `8775ebdf7df76de73c1d93ac1d65acea498d270f`）对闭 $C^2$ 嵌入、含一个光滑且 $dK\wedge d|\nabla K|^2\ne0$ 的开片证明等距群有限；沿**同一准确度量**连续的族于是由 $\delta_{\rm mat}>0$ 推出 $\delta_{\rm E}>0$。它不量化后者，且不直接用于近似同度量族。其球面补充把旧固定开盘的定性 $C^0$ 正缺口扩至可变极点的圆作用，仍无与题面误差阈值的显式比较。keep保留R212已付四峰论证，不据此增删当前接缝条件。
 - [三镜唯一共形圆作用](../../visible-flex-new-mechanism/results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)（blob `dd5d3a681098591d0d0dde9801cd988bc025de56`）对完整**光滑**球面、三真镜和整圈平腰，用固定南北极/正轴点的等温图把四个真实轴点置于 $1,i,-1,-i$。若 $g=\lambda g_{\rm round}$，唯一候选的全四分之一相位误差准确为 $e^\Omega-1$，其中 $\Omega$ 为圆纬上 $\log\lambda$ 的最大振荡；相对任意固定比较度量的最优误差下确界为 $\tanh(\Omega/2)$。它给另一条完整输入的路线判据，不替本题已知物理角作用或其真桥。邻题188参数场的离散 $\Omega$ 读数及另一带边环带的连续证均不移借keep。我们也没有能任取邻题宽广义柱腰全二jet而闭到极点的已付正半帽定理；R293是bf5e自身Frenet边界的特定帽。此次交换见[issue18评论7372379743](https://github.com/Rogerhu12/math-research-public/issues/18#issuecomment-7372379743)。
 
+- larger的[R1236完整厚小族](../../visible-flex-larger-amplitude/results/R1236-a-thick-closed-oscillator-sphere-with-a-prescribed-finite-waist-and-a-true-positive-radius-shape-changing-branch.md)已全文核（blob `a0997a0af7206a7c4c326eb694832d933169ca38`）：它确有每相位reach $>.80$、初态 $D<5.36$ 的精确闭小幅同度量族。其真实材料下界是 $4f|\sigma|$，但容许的 $\sigma$ 区间未给有效端点；本题10%至少要把这个充分见证推至 $|\sigma|\ge D/(40f)$。不能仅因邻题未付20%而自行认定它已付10%。同文宏幅belt目标的实际帽/全管仍须匹配。另[R1252](../../visible-flex-larger-amplitude/results/R1252-a-true-small-isometric-branch-on-a-thick-closed-sphere-containing-the-macro-spindle-disk.md)（blob `d23044eca6ccc333da579dee20f2d000ad7b6e4b`）付另一张包含宏spindle核的厚闭精确小族，但该核在本族逐点静止，$\delta_{\rm mat}<2\epsilon$；旧比较电影的 $>.525$ 材料下界不能迁入。两篇是可复用的真小幅存在工具，均未直接消本题宏幅及固定问题义务。
+
 未发现可直接删除 G 的新外部结论；这只是本次已核来源的范围，不宣称穷尽所有文献。持续通过 issue #19 接收其他 global 的准确命题和来源。
 
 ## 7. 同步与下次更新点
@@ -353,3 +355,5 @@ $$
 08:32 UTC 再探独立clone时执行器仍在启动前失败，未发生实际pull。已只读R297文字修正的新blob `99661899d65d5ae038ec35d6320e4095b1857306`：均值修正记号改为 $\delta N$，自由赤道明确按 $\phi_\xi=-N_0J_0$、$\gamma_\xi=J_0T_0$，三个区间标点修复；原数组和数字界未改。全文读R294新增§8–11（blob `a81184d23857f7f1a6ba086827ea39d57ca344c2`），只计实际原场生成接入。相邻三篇新全局定理全文与假设范围已核，issue18已同步；G仍1，不由精确族前提的定理跳过当前有限层的桥。
 
 08:33 UTC 已全文读R295新增§6–8（blob `2d12cf4d29bf39fe344e16a004e062bc6bb9af63`），核清真实粗端口与尚缺尖锐桥界的区别，见§5.1。只读双README仍为b9484a59/97184886；exact-nearby和larger-amplitude的HANDOFF也仍为已读ca30b795/04a8224f，无新结论。没有新局部任务或新物理层。
+
+08:36 UTC 已全文核larger R1236/R1252及其open的实际幅度范围；母题两个HANDOFF（a5fc93e3/dee39758）也已读，分别保不同固定度量/场和未付范围。仅作全局路线审查，不重新登记或重算这些已证结果。主代理已收到R1236的10%量词与R1252静止宏核提醒。
