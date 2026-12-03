@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-true-L2-decreasing-phase-actual180-to135",
+      "script": "amplitude_H060_true_return_from_180_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_from_real180_decreasing_through135_4f20805d.json",
+        "--plan-sha",
+        "d6f1dd11319e367ab30702603a698814eaf9d145b59b9fbdd808abd785a61cc5",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue the actual compliant H080 K16 field only along its failed radial axis, follow the real H060 180-degree return, bracket the actual 60-degree K65 fold, compare actual 90-degree saddle-to-well barriers at the common absolute 0.010 mm thickness, and refine only the still-failed 30-degree critical-thickness K65 axis.",
+  "source_parameters": [
+    "parameters/contact_H080_compliant_K16_K20_at_270_4f20805d.json",
+    "parameters/amplitude_H060_from_real180_decreasing_through135_4f20805d.json",
+    "parameters/fold_a60_K65_original48_actual_lower_side_4f20805d.json",
+    "parameters/fold_a60_K65_original48_actual_upper_side_4f20805d.json",
+    "parameters/fold_a90_K65_original64_actual_roots_h0010_4f20805d.json",
+    "parameters/fold_a90_K49_original64_actual_roots_h0010_4f20805d.json",
+    "parameters/fold_source_a30_actual_original48_K65_to_K81_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H080-compliant-free-270-K16-to-K20",
+      "script": "contact_H080_compliant_source_K16_K20_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H080_compliant_K16_K20_at_270_4f20805d.json",
+        "--plan-sha256",
+        "05a2646c2ed154555112fa315de95984a7b4427318509ba25ad6971f0fd18bf4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H060-true-L2-decreasing-phase-actual180-to135",
+      "script": "amplitude_H060_true_return_from_180_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_from_real180_decreasing_through135_4f20805d.json",
+        "--plan-sha",
+        "d6f1dd11319e367ab30702603a698814eaf9d145b59b9fbdd808abd785a61cc5",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "fold-a60-original48-actual-K65-lower-one-percent",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a60_K65_original48_actual_lower_side_4f20805d.json",
+        "--request-sha",
+        "bacd7deb7e5b10dccbbe978fe3f96cee0c82a8df7125dce0ab1cabcb80449d44",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "fold-a60-original48-actual-K65-upper-one-percent",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a60_K65_original48_actual_upper_side_4f20805d.json",
+        "--request-sha",
+        "4135c3e36c69c5658f109397437de86babb7507a552cd362db1b5ae49ff0c8ed",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-K65-true-saddle-well-h0p010",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_K65_original64_actual_roots_h0010_4f20805d.json",
+        "--request-sha",
+        "d192d21a0e87772d0882007dc059186bb211e9e8ac0422caa93bcddcbe841a8a",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-K49-true-saddle-well-h0p010",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_K49_original64_actual_roots_h0010_4f20805d.json",
+        "--request-sha",
+        "abbe668d89d60d030c76b18a0bc895f6d9a959e9d126e71d07353370e5d6e4c1",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "fold-source-a30-original-48ring-K65-to-K81-G3-G5",
+      "script": "fold_actual_48ring_K65_to_K81_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a30_actual_original48_K65_to_K81_4f20805d.json",
+        "--request-sha",
+        "f9b07b8c8447be683b7b95566e681e6f2ebb8a902c42672f244c4f6b71cfcb74",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}

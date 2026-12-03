@@ -1,0 +1,96 @@
+{
+  "schema": "q151-authenticated-H060-original48-ring-source-path-segments-v1",
+  "run": "47151843517",
+  "job": 144415217895,
+  "case": "H060-L2-real-A15-forward-to-20-25-30",
+  "producer": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+  "artifact_id": 15752221563,
+  "zip_bytes": 228934,
+  "archive_sha256": "7612e8b8896f3777c63440fd259ad749a4354855a94c53d7a48afc5a981cb6d0",
+  "manifest_path": "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/run.json",
+  "manifest_sha256": "97df20d625d1fb18f8fb189d3bbc7e50369fbdfb5f570958656554a24af469b9",
+  "request_sha256": "1b31246e9a1e6a58ffa2a19e239489cd4b83d7a5c0928223ebf82ea1a1a9dc9a",
+  "script_sha256": "2d2d4020f157fd693806053a36bd6be63f3007dea48c8078d4c75bb5110a9482",
+  "summary_sha256": "9692bd3a3f13c6108be6b895e24f5607cd688757da7ba7f83cddd68ecfec207f",
+  "checked_original_run_member_hashes": true,
+  "independent_NPZ_binary_open_by_this_reducer": false,
+  "scope": "Authenticated per-point source and Actions manifest entries. A separate recomputation or reopening of the binary archive is not part of the small table reception.",
+  "csv_sha256": "c0d13e7fd75d949fbe1a267366aaf5515ab18fbb7eb12066b00f75589f64d856",
+  "ordered_routes": {
+    "phase-forward-from-real-A15-to30": {
+      "original_history": "forward",
+      "initial": "actual_forward_from_natural_at_15",
+      "ordered": [
+        "phase_forward_from_A_a20",
+        "phase_forward_from_A_a25",
+        "phase_forward_from_A_a30"
+      ],
+      "completed": true
+    }
+  },
+  "points": {
+    "phase_forward_from_A_a20": {
+      "document": "points/phase_forward_from_A_a20/source_result.json",
+      "sha256": "ffb3a3ccdd4a1bac93b18c82f1b08804bcc7584493bc91baeb168bab409f3c9b",
+      "original_K17_ordinal": 4,
+      "original_K17_x_sha256": "d25a23b9dab80bb65e0835be04e15c0025afc5cac43b6ffe91a512c70f474e20",
+      "actual_previous_x_sha256": "82d75ac5d01a85bb1d3c4473fb34fdf3c3e51313b324f0eef40480b75a38658d",
+      "x_sha256": "8931b046bf6ea60d4f3f357c88f073ea885029dce7e9e0117f1e3f70e449fc35",
+      "checkpoint_sha256": "85c411de47afa0bb682d3b065594f36e02a9bbef916f254e203c48c3bca0088d",
+      "field_member": "points/phase_forward_from_A_a20/states/8931b046bf6ea60d4f3f357c88f073ea885029dce7e9e0117f1e3f70e449fc35.npz",
+      "accepted_steps": 29,
+      "source_dual_residual_and_constraints": true,
+      "G3_G5_energy_force_amplitude_2pct": true,
+      "G3_G5_mid_and_across_faces_2pct": true,
+      "separate_physical_faces_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "max_relative_G3_G5_among_defined_quantities": 0.00003380219908509044
+    },
+    "phase_forward_from_A_a25": {
+      "document": "points/phase_forward_from_A_a25/source_result.json",
+      "sha256": "c5083fc86bd688dca3b3b131d9510460de5dd8f5e4460fc4ece479bb8f9faa58",
+      "original_K17_ordinal": 5,
+      "original_K17_x_sha256": "1e7a6165b5fa64c3a288fde7c2f1314bf78d315a99ba35d9881b4a22fc15d16c",
+      "actual_previous_x_sha256": "8931b046bf6ea60d4f3f357c88f073ea885029dce7e9e0117f1e3f70e449fc35",
+      "x_sha256": "2301e611fdb01f69c92d149faeee5cc3d8f58dcd3e01a2ff83a55bf99d7f50be",
+      "checkpoint_sha256": "0735c372849475ac59205554521a68ad363e1a4c79501761f33b38e03276b720",
+      "field_member": "points/phase_forward_from_A_a25/states/2301e611fdb01f69c92d149faeee5cc3d8f58dcd3e01a2ff83a55bf99d7f50be.npz",
+      "accepted_steps": 38,
+      "source_dual_residual_and_constraints": true,
+      "G3_G5_energy_force_amplitude_2pct": true,
+      "G3_G5_mid_and_across_faces_2pct": true,
+      "separate_physical_faces_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "max_relative_G3_G5_among_defined_quantities": 0.000054139872339265105
+    },
+    "phase_forward_from_A_a30": {
+      "document": "points/phase_forward_from_A_a30/source_result.json",
+      "sha256": "6bc6bec0d5c33680405a7fa944b9e0dc499b7730445921959a24cf3fc18db0ff",
+      "original_K17_ordinal": 6,
+      "original_K17_x_sha256": "ef701c1f5a5648ce74c660afa4d5a875518341cd24029dd44514567c4bb71012",
+      "actual_previous_x_sha256": "2301e611fdb01f69c92d149faeee5cc3d8f58dcd3e01a2ff83a55bf99d7f50be",
+      "x_sha256": "4d75b61ac284a216fa56c73da37d36c172d0fba9578b070431e1bdd3f1ffcdd7",
+      "checkpoint_sha256": "0f2a47686774525393f2318a960bd3d6bb9e629eff7f3d12ce2375e0efc3cc35",
+      "field_member": "points/phase_forward_from_A_a30/states/4d75b61ac284a216fa56c73da37d36c172d0fba9578b070431e1bdd3f1ffcdd7.npz",
+      "accepted_steps": 41,
+      "source_dual_residual_and_constraints": true,
+      "G3_G5_energy_force_amplitude_2pct": true,
+      "G3_G5_mid_and_across_faces_2pct": true,
+      "separate_physical_faces_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "max_relative_G3_G5_among_defined_quantities": 0.0001956672623354692
+    }
+  },
+  "sampled_force_intervals": [],
+  "full_five_curves_complete": false,
+  "full_phase_cycle_complete": false,
+  "adjacent_displacement_space_verified": false,
+  "complete_fixed_sections_verified": false,
+  "continuous_interval_sign_certified": false
+}
