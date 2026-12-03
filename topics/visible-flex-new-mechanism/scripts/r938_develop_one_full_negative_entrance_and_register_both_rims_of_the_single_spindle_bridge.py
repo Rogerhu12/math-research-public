@@ -50,7 +50,7 @@ def level(root,opt,design,times,labels,doc,save):
         x_tip=float(wa.R*wa.A),y_tip=float(wa.R*wa.B),quarter_witness=wa.R*(wa.A-wa.B),
         material_halfwidth=.09*wa.rhostar),rings=[])
     doc['levels'].append(log);save()
-    coeffs=[];states=[];jets=[];values=[];origin=None
+    coeffs=[];states=[];jets=[];values=[];origin=None;pieces=[]
     def checkpoint():
         log['restorable']=record(root/f'shoulder-{n}-restorable-field.npz',s=times[:len(coeffs)],
              t=times[:len(coeffs)],theta=E.theta,material_u=E.u,rho=E.rho,rho_theta=E.rhot,
@@ -73,7 +73,18 @@ def level(root,opt,design,times,labels,doc,save):
         log['rings'].append(dict(t=float(t),raw_full_grid=metrics,registered=met,
             parity_coefficient_l1_max=float(np.max(np.sum(abs(cf-original),axis=-2))),
             integration=dict(accepted=E.steps,rejected_stages=E.rejections,max_observed_angular_speed=E.max_speed,max_accepted_CFL=E.max_cfl)))
-        if i in (0,len(times)-1) or i%opt['checkpoint_every']==0:checkpoint()
+        piece=root/f'shoulder-{n}-station-{i:03}.npz'
+        log['rings'][-1]['partial_field']=record(piece,physical_s=t,theta=E.theta,material_u=E.u,
+            physical_clock=v,residual_C_and_signed_Y=E.state,radial_body=E.body,
+            primary_coefficients=cf,material_labels=labels,six_at_labels=at_labels)
+        pieces.append(piece);save()
+    checkpoint()
+    # The consolidated file now retains all completed states. Until this point each completed circle
+    # already has its own independently readable checkpoint if a later step raises.
+    for piece,row in zip(pieces,log['rings'],strict=True):
+        row['before_consolidation_sha256']=row.pop('partial_field')['sha256']
+        piece.unlink()
+    save()
     log['final_angular_development']=angular_closure(times[-1],E);save()
     return dict(wa=wa,mer=mer,coeff=coeffs[-1],jets=np.array(jets),shape=lmn,
                 theta=E.theta,body=E.body.copy(),origin=origin)
@@ -107,6 +118,8 @@ def completed_trial(root,design,data,cap,labels):
         left,right=carrier.boundary(u);W=carrier.bridge(x,u)
         def pack(v):return np.stack([v[i,j] for i,j in geom.orders])
         left_six,right_six=pack(left),pack(right)
+        cap_native=cap.endpoint(u)
+        native=np.stack([cap_native[k] for k in ('X','T','U','TT','TU','UU')]);native[0,:,2]+=H
         cf=left_six[0]-right_six[0];chords=np.linalg.norm(cf,axis=1)
         g=np.sum(W[2]**2,axis=-1);bestp=np.sqrt((g.min(axis=1)+g.max(axis=1))/2)
         r=np.linspace(cap.r/(2*rad),cap.r,rad);disk=cap.evaluate(r[:,None],u[None,:])
@@ -124,10 +137,13 @@ def completed_trial(root,design,data,cap,labels):
             mandatory_bridge_length_from_same_label_chord=float(chords.max()),
             active_label=float(u[np.argmax(chords)]),axial_chords=chords[[0,nu//4]].tolist(),
             length_only_trial=L,trial_seam_errors=seams,
+            independent_disk_endpoint_vs_polar_derivatives=np.linalg.norm(native-right_six,axis=-1).max(axis=1).tolist(),
             trial=geom.measures(W,.25,bestp),meridian_radii_for_sampled_angular_gram_only=bestp.tolist(),
             cap=eps,full_sampled_normal_balls=full_pairs(points,.25)))
     # Uniform circle traces make a direct independent handoff in original u.
     left,right=carrier.boundary(labels)
+    final_diff=np.linalg.norm(np.stack([left[i,j] for i,j in geom.orders])-data['jets'][-1],axis=-1).max(axis=1)
+    for row in result:row['registered_shoulder_outlet_vs_last_spatial_station']=final_diff.tolist()
     blob=record(root/'both-full-registered-outlets.npz',u=labels,left=left,right=right,
                 left_turning_theta=geom.register(wa,labels),
                 trace_order='[physical radial derivative 0,1,2; original u derivative 0,1,2; u; Cartesian]',
