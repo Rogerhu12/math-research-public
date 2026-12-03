@@ -421,9 +421,17 @@ def main():
         if not np.array_equal(state['controls'],np.array(parent['held_candidate']['controls'])):
             raise ValueError('Radius parameters differ from the frozen candidate')
         D=base.Donors(o,prior);mat=g.Complete(D,state['controls'],prior);ww=OriginalWaist(96);w2=OriginalWaist(128)
+        pole_green=float(np.mean(state['green_regular_nodes'][0]))
+        pole_radius=float(state['controls'][-1]);pole_scale=2*pole_radius*np.exp(pole_green)/mat.total
+        wp,_,_=sym_material(mat,np.array([0.]),np.array([0.,np.pi/4,np.pi/2]))
+        curve=(4*pole_radius*np.exp(2*pole_green)/mat.total**2-wp[3,0]/pole_radius)/pole_scale**2
+        mix=curve[1]-(curve[0]+curve[2])/2
+        rep['new_mirror_projected_pole']=dict(origin_support=pole_radius,radius=pole_radius,
+                input_G_angular_range=float(np.ptp(state['green_regular_nodes'][0])),
+                metric_factor=pole_scale**2,cartesian_principal=np.linalg.eigvalsh([[curve[0],mix],[mix,curve[2]]]))
         rep['source_geometry']=dict(A=ww.A,B=ww.B,axis_material_floor=ww.A-ww.B,
                second_quadrature=[w2.A,w2.B],sweep_margin=.18*(.36+.64*np.pi/.21)-np.pi/2,
-               unmodified_cartesian_pole=parent['held_candidate']['physical']['pole_cartesian_principal_curvatures'])
+               parent_reference_cartesian_pole=parent['held_candidate']['physical']['pole_cartesian_principal_curvatures'])
         opts=cfg['candidates'];rep['status']='parents restored';save()
         shortlist=[]
         for index,(nr,nu,radial_shift,angular_shift) in enumerate(cfg['layouts']):
