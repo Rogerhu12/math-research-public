@@ -1,0 +1,12 @@
+{
+  "phase-forward-from-actual-natural-A": {
+    "original_history": "forward",
+    "initial": "natural0",
+    "points": [
+      "phase_forward_from_A_a5",
+      "phase_forward_from_A_a10",
+      "phase_forward_from_A_a15"
+    ],
+    "complete": true
+  }
+}
