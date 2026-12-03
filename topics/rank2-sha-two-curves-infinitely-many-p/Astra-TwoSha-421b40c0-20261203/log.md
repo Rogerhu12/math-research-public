@@ -381,3 +381,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:34 台北：R67：同一相邻临界因子的两实际椭圆周期恢复原中央比
 
 全文核 Cai–Shu–Tian (2-5)/Tunnell–Saito及Hsieh Prop2.1、3.3、Lemma3.4/Prop3.5原文。核四次Kummer在Q₂(i)的Eisenstein判别式、全部finite local phases与class-number-one之前的完整unit投影。独立用Python精确分数复算AFE尾界，E5误差0.13871<1/5，E15误差0.57138<3/5，未将数值表当rank证明。 前条R66-surface native 8ea88e1f55bcf6a3809039238f81a83a8fb387e0，实际pull 34c6ed9cd3ed85bc86b07743f7f560536c0ee8da；每次pull核两public规则未变。
+
+
+## 2026-12-03 22:43 台北：R67补充：原惰性斜率与挠 Heegner 投影处第二原函数
+
+完整核验反系数投影的有限角色、原始 p+1 分支、Manin–Drinfeld 常数和两次留数的 O_p(j)、O_p(j²) 误差；使用 R67 固定 toric 公式，未引入新的非消失假设。 前条R67 native 208c62251d6a3cd0f38da25b5365d21ac55a9a62，实际pull 5fdec9b471aefb03a02284fa07629af60d9a7cb8；每次pull核两public规则未变。

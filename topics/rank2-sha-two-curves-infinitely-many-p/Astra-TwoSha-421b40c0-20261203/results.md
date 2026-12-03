@@ -369,3 +369,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R67：同一相邻临界因子的两实际椭圆周期恢复原中央比](results/R67-original-central-ratios-from-two-adjacent-elliptic-periods.md)。已证明。在 actual quartic-twist A_s 上选 fixed finite vectors，逐处核 CM characters、dyadic conductor、Tunnell–Saito signs、full-Euler phase，恢复原中央平方比；原 numerator 的 Heegner 投影为挠，reference 非挠，E5/E15导数有严格有理证书。
+
+
+- [R67补充：原惰性斜率与挠 Heegner 投影处第二原函数](results/R67-supplement-original-inert-slope-as-a-second-primitive-at-the-torsion-heegner-projection.md)。已证明。实际反系数 toric 投影在全部正中央角消失，结合同一 marked Tp 迹，参考首节点均值非零、分子均值为零；两次径向留数展开精确得到原 I* 与 K*/J* 的平方比较。

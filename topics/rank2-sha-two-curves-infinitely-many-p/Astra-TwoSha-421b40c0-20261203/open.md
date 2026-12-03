@@ -190,3 +190,6 @@ R66-surface 已给全 cohomology 推前和原两读数的共同负号。接续 R
 
 
 R67 的新源是两 fixed weight-two elliptic periods 的共同相邻因子；接着支付原 inert I* 的确切二阶 primitive 比较，随后只追该指定端点非零。
+
+
+R67-companion：继续证明同一原 marked 第二原函数 K* 的无穷素数非消失；已付 J* 的零/非零与全部中央归一化，不再另引辅助曲线 Sha 的有限性。

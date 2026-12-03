@@ -442,3 +442,8 @@ R62将原Kθ首导数是否为单位等价于原CRT两坐标Robert二次乘积�
 ### R67：同一相邻临界因子的两实际椭圆周期恢复原中央比
 
 R67 给实际对应原中央 numerator 的 torsion Heegner projection 和非挠参考，不再用任意椭圆投影。但外部 CM 系数 tensor 的非挠还须在同一标记中分离两个 p-adic coefficient embeddings；原中央读数将在伴稿由指定二阶 primitive 精确读回。
+
+
+### R67补充：原惰性斜率与挠 Heegner 投影处第二原函数
+
+原来的 usual 有限性判据已精确等价于这个 K* 非零的充分输入；尚未证明 K* 在无穷多个惰素数非零。不能用参考 Heegner 点非挠替代分子的第二原函数值非零。
