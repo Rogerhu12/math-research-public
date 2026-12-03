@@ -1,0 +1,84 @@
+{
+  "schema": "q151-thin-fixed-free-K24-M8-fine-pad-v1",
+  "anchor": {
+    "run": "47213375578",
+    "case": "contact-H040-fixed-free-75-K20-to-K24",
+    "source_sha": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+    "receipt_path": "results/runs/47213375578/extension-1-contact-H040-fixed-free-75-K20-to-K24/run.json",
+    "receipt_sha256": "7b29590edbbdcc38a8ddf690100801c368274b719a95269ef74234b83219460a",
+    "artifact_id": 15780822120,
+    "zip_bytes": 19709296,
+    "zip_sha256": "eee9b1021ed6b2b8d734a790ea4cecda9f4cf0fe9a1f306f2901d800e2cce8f4",
+    "kind": "registered-radial-peak",
+    "h_mm": 0.4,
+    "index": 15,
+    "theta_deg": 75,
+    "direction": "increasing",
+    "producer_sha256": "dcecf761e38235debd1bbe6d772f37fcc19c2abe005d5e3396fe84192e793ec4",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "0d0edb3249791a1a0d152ce607bb3942426b5f85e62ab38a418a87c347f77820",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "50c4aa045198446e6e1f70f18ee707c2337b43a72ddaf52324ee55298faa03a1",
+    "endpoint": "completed/ee1efdf646fbe9c46a28a0ce94a1c7074f6adda5bb1602eb10dd5c30327111f0.npz",
+    "endpoint_sha256": "ee1efdf646fbe9c46a28a0ce94a1c7074f6adda5bb1602eb10dd5c30327111f0",
+    "x_sha256": "ce7e4588a82b060e47bd308f1b35767d6e63674e79996b47ac7f4cb268bc4dc1",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "registered_parent_x_sha256": "041e0de4c83116962598dab91d5155fcd73bb00d9610eae50306125bbc831008",
+    "registered_control": {
+      "K": 24,
+      "M": 8,
+      "theta_deg": 75,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "W_sha256": "7cb80f3b2bf57c72860116b75aadafcda239a09a7ffe62e4cb4163c57d12a4a3",
+      "A_sha256": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4"
+    },
+    "declared_spectrum": {
+      "dimension": 1233,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.001087282434300557,
+      "tolerance": 0.0002,
+      "projected_inf": 3.2603310309298195e-06
+    },
+    "effective_classification": "resolved_positive",
+    "matrix_block_rows": 256,
+    "original_source": {
+      "run": "47078461543",
+      "case": "resume-contact-h040-fixed-free-L2-from-130",
+      "source_sha": "72a1df5a8fea168acf1d06ada3df0836a41d0a26",
+      "receipt_path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/run.json",
+      "receipt_sha256": "640824145ebf703f6944ac4e763b7e322934a70229de9ef88b1be78f795ee4ea",
+      "artifact_id": 15706988709,
+      "zip_sha256": "4c642bd59568b6caf59309a39ab7e7a425372c8afab471fcf4c1f7bc22d1c591",
+      "zip_bytes": 1417701
+    }
+  },
+  "original": {
+    "run": "47078461543",
+    "case": "resume-contact-h040-fixed-free-L2-from-130",
+    "source_sha": "72a1df5a8fea168acf1d06ada3df0836a41d0a26",
+    "receipt_path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/run.json",
+    "receipt_sha256": "640824145ebf703f6944ac4e763b7e322934a70229de9ef88b1be78f795ee4ea",
+    "artifact_id": 15706988709,
+    "zip_sha256": "4c642bd59568b6caf59309a39ab7e7a425372c8afab471fcf4c1f7bc22d1c591",
+    "zip_bytes": 1417701
+  },
+  "source_rule": "g5t512",
+  "loader_sha256": "4c58a387150b5fd47d6a0306e20feffc833364fa9bb5b7dbf952713f398d020f",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "contact_readback_sha256": "63a37e2eaca93f3afbae041cdefc038cabf96330ef80a6f542f2b18cc958143c",
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "matched_face_grid": [
+    48,
+    512
+  ],
+  "scope": "At the actual H.4 fixed-gap peak candidate index 15 and two zero pad travels, isolate 48×1536→96×3072 finger integration on the unchanged K24/M8 material space, unchanged source integration and stiffness. Measure the full fine-pad residual, correct when necessary, and retain separate face, force, material and spectral outcomes."
+}
