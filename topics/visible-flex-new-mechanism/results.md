@@ -12,3 +12,7 @@
 - [两冻结宽腰真实连续位置](notes/R938-the-actual-continuous-positions-and-budgets-of-both-frozen-wide-potentials.md)：完整可用段Gram约2.19e−5/1.65e−5，只有首短前缀获1e−6连续证书。
 - [2048真入口和首次完整XYZ帽](notes/R938-the-refined-genuine-inlet-and-first-complete-cartesian-cap-return.md)：入口原门过，首次闭帽Gram峰.714724，完整两图不能代同g路径。
 - [两新关断和真flat入口](notes/R938-the-actual-two-fixed-curvature-shutdowns-and-their-first-flat-rings.md)：12圈到flat后原直纹二jet未匹配，后续失稳；两父全部前缀和22/23新圈均保存。
+
+
+- [三新物理时间矩实际比较](notes/R938-the-actual-three-physical-time-moment-reconstructions.md)：细单Z在全部已保存时间圈上最大Gram2.93417e−7；完整连续全域证仍开，不能把时间圈读数当全时证。
+- [完整帽实误差与严格参考厚度反证](notes/R938-the-actual-cap-error-directions-latitude-obstruction-and-reference-reach-failure.md)：内点径误差可局部改，同纬圈仅改标签/共同径钟仍有.34必要缺陷；真有理点κ²Dlower²/100>1.4136994严格排这一冻结参考的初厚度。
