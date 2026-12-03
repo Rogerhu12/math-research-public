@@ -227,10 +227,8 @@
     }
   },
   "verification": [
-    "GitHub workflow run 46926975423 job 143624525686: original solver subprocess exited 124 after its internal 300 minute limit; four retained member names and hashes are in the official source receipt.",
-    "The three native text members were independently hashed. From the complete 88-state JSON mirror, ten raw NPY hashes matched after reconstructing UTF-32LE metadata, the saved angular sequence, fixed-hand zero offsets, checkpoint version and six empty release arrays. The actual full ZIP and all eleven NPY raw hashes are required by the adapter before any continuation.",
-    "Hessian classifications are from the original source. All 88 native rows were stationary; indices 15, 51 and 87 were inconclusive. No release or independent field integration has been saved yet.",
-    "The h0.2 compliant/free original job 143624525731 reached its 300-minute internal limit. The signed 94-state wrapper, official member manifest, original native parameter header and final text row 93 were read. The ZIP and all eleven raw NPY hashes must be independently verified by the adapter before continuation."
+    "The original run receipt and its small contact_run.json wrapper were read. The wrapper byte count and SHA-256 match the official member entry. Its saved count, release count, original solver parameters, and timeout stage agree with this case.",
+    "The original trace.csv, cycle.json, and states.npz were identified by their signed member sizes and hashes. Their contents were not read for this registration. Before continuation the runner verifies the ZIP, all original member hashes and raw NPY payload hashes, and checks every retained coefficient and field against the declared trajectory."
   ],
   "prefix_preservation": "For each signed parent, verify every stored row and field/finger payload byte, then continue only from its declared next index. The original solver chooses releases after the complete loaded path."
 }
