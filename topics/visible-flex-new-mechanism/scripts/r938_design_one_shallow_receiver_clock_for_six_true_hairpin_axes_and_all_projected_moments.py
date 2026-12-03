@@ -10,7 +10,8 @@ import traceback
 import numpy as np
 from scipy.integrate import cumulative_simpson
 from scipy.interpolate import BSpline
-from scipy.optimize import least_squares
+from scipy.optimize import brentq, least_squares
+from scipy.special import roots_legendre
 
 
 def load_module(path):
@@ -36,6 +37,11 @@ def step(z):
 def dstep(z):
     z = np.clip(z, 0, 1)
     return 30*z*z*(1-z)**2
+
+
+def ddstep(z):
+    q=np.clip(z,0.,1.)
+    return 60*q*(1-q)*(1-2*q)
 
 
 def basis(x, count, derivative=0):
@@ -115,17 +121,105 @@ class Clock:
         self.stem=opt["cylinder_half_length"]
         self.bound=opt["curvature_budget"]
         self.logg0=-np.log(inlet.R*inlet.k)
-        # A small nonzero early beta is retained in the starting proposal.
-        # The free splines already have the two required zero endpoint jets.
-        x=self.x
-        switch=step((x-.10)/.74)
-        self.beta0=self.beta_end*switch
-        self.beta0x=self.beta_end*dstep((x-.10)/.74)/.74
-        right=(x-.86)/.12
-        self.endjet=(x-1)*step(right)/self.cap_radius
-        self.endjetx=(step(right)+(x-1)*dstep(right)/.12)/self.cap_radius
-        self.gblend=(1-step(x/.42))[:,None]
         self.labels=1+self.nb+self.na*self.ng+self.phase_count*self.ny
+        # One and the same integration rule defines all numerical values of
+        # the implicit scalar coefficients on the work and held grids.
+        self.ql=opt["moment_order"]
+        gl,gw=roots_legendre(self.ql)
+        edges=np.unique(np.r_[0.,1.,.10,.84,.86,.98,.42,
+                     *[np.linspace(0.,1.,c+2) for c in (self.nb,self.ng,self.ny)]])
+        self.edges=edges
+        lengths=np.diff(edges)
+        self.qx=(edges[:-1,None]+lengths[:,None]*(1+gl[None,:])/2).ravel()
+        self.qw=(lengths[:,None]*gw[None,:]/2).ravel()
+        pol=np.polynomial.legendre
+        integ=np.stack([pol.Legendre.basis(i).integ()(gl)-pol.Legendre.basis(i).integ()(-1)
+                        for i in range(self.ql)],axis=1)
+        self.partial=integ@np.linalg.inv(pol.legvander(gl,self.ql-1))
+        self.qtables=self.tables(self.qx)
+        self.xtables=self.tables(self.x)
+        self.last_real=None
+
+    def tables(self,x):
+        endpoint=(x-.86)/.12;s=(x-.10)/.74
+        rb=(x-1)*step(endpoint)/self.rim
+        rbx=(step(endpoint)+(x-1)*dstep(endpoint)/.12)/self.rim
+        rbxx=(2*dstep(endpoint)/.12+(x-1)*ddstep(endpoint)/.12**2)/self.rim
+        S=np.arctanh(self.vend)*np.stack((step(s),dstep(s)/.74,ddstep(s)/.74**2))
+        E=np.stack((rb,rbx,rbxx))
+        win=64*x**3*(1-x)**3
+        wx=192*x**2*(1-x)**2*(1-2*x)
+        wxx=384*x*(1-x)*(1-2*x)**2-384*x**2*(1-x)**2
+        return dict(x=x,S=S,E=E,B=np.stack([basis(x,self.nb,i) for i in range(3)]),
+                    win=np.stack((win,wx,wxx)),G=basis(x,self.ng),g0=(1-step(x/.42))[:,None],
+                    Y=basis(x,self.ny),Yx=basis(x,self.ny,1))
+
+    def qprim(self,values):
+        vals=values.reshape(-1,self.ql)
+        increments=np.sum(self.qw.reshape(-1,self.ql)*vals,axis=1)
+        before=np.r_[0,np.cumsum(increments)[:-1]]
+        return (before[:,None]+.5*np.diff(self.edges)[:,None]*(vals@self.partial.T)).ravel()
+
+    def meridian(self,tab,L,bc,zeta):
+        b,bx,bxx=tab["S"]+L*tab["E"]+tab["B"]@bc+zeta*tab["win"]
+        v=np.tanh(b)
+        cb=1/np.cosh(b)
+        beta=np.arcsin(v)
+        bx1=cb*bx
+        vx=cb**2*bx
+        vxx=cb**2*(bxx-2*v*bx**2)
+        return v,cb,beta,bx1,vx,vxx
+
+    @staticmethod
+    def root(function):
+        lo,hi=-1.,1.
+        for _ in range(24):
+            if function(lo)<=0:break
+            lo*=2
+        for _ in range(24):
+            if function(hi)>=0:break
+            hi*=2
+        return brentq(function,lo,hi,xtol=4e-14,rtol=4e-15)
+
+    def lifts(self,z,L,bc,gc,yc):
+        tab=self.qtables;w=self.qw;win=tab["win"][0]
+        raw=tab["S"][0]+L*tab["E"][0]+tab["B"][0]@bc
+        lg=tab["g0"]*self.logg0[None,:]+tab["G"]@gc
+        if self.last_real is None or not np.array_equal(self.last_real,z.real):
+            target=(self.R-self.rim)/L.real
+            root=self.root(lambda q:w@np.tanh(raw.real+q*win)-target)
+            _,_,_,bx,_,_=self.meridian(tab,L.real,bc.real,root)
+            rates=[]
+            for j in range(self.na):
+                def eq(v):
+                    return w@(bx*np.exp(np.clip(lg[:,j].real+v*bx*win,-700,650)))-self.beta_end
+                rates.append(self.root(eq))
+            self.last_real=z.real.copy();self.root_height=root;self.root_rates=np.array(rates)
+        zeta=self.root_height
+        if np.iscomplexobj(z):
+            v=np.tanh(raw.real+zeta*win)
+            zeta+=1j*(-(self.R-self.rim)*L.imag/L.real**2
+                       -w@((1-v*v)*raw.imag))/(w@((1-v*v)*win))
+        v,cb,beta,bx,vx,vxx=self.meridian(tab,L,bc,zeta)
+        tilt=self.root_rates
+        if np.iscomplexobj(z):
+            gg=np.exp(lg.real+win[:,None]*bx[:,None].real*tilt)
+            dden=w@((win*bx.real**2)[:,None]*gg)
+            dnum=w@(gg*(bx.imag[:,None]+bx.real[:,None]*(lg.imag+
+                            (win*bx.imag)[:,None]*tilt)))
+            tilt=tilt-1j*dnum/dden
+        p=self.R-L*self.qprim(v)
+        vp=vx/L
+        K=vp/p
+        # The two smooth corrections have independent moments: their
+        # determinant is a positive weighted variance of K.
+        t1=w@(p*win);t2=w@(vp*win);t3=w@(vp*K*win)
+        mat=np.array([[t1,t2],[t2,t3]])*L
+        given=tab["Y"]@yc
+        desired=(self.inlet.area-np.pi*self.R**2)/(2*np.pi)
+        rhs=np.stack((desired-L*(w@(p[:,None]*given)),-L*(w@(vp[:,None]*given))))
+        coeff=np.linalg.solve(mat,rhs)
+        return zeta,tilt,coeff,mat
 
     def seed(self):
         z=np.zeros(self.labels)
@@ -143,14 +237,15 @@ class Clock:
     def fields(self,z):
         L,bc,gc,yc=self.controls(z)
         x=self.x;I=lambda a:primitive(a,x)
-        beta=self.beta0+L*self.endjet+self.B@bc
-        beta_x=self.beta0x+L*self.endjetx+self.Bx@bc
-        v,cb=np.sin(beta),np.cos(beta)
-        vp=cb*beta_x/L
+        zeta,tilt,coeff,moment_matrix=self.lifts(z,L,bc,gc,yc)
+        tab=self.xtables;win,wx,_=tab["win"]
+        v,cb,beta,beta_x,vx,vxx=self.meridian(tab,L,bc,zeta)
+        vp=vx/L
         p=self.R-L*I(v)
         safe_p=high(p,.08)
         K=vp/safe_p
-        gain=np.exp(self.gblend*self.logg0[None,:]+self.G@gc)
+        gain=np.exp(tab["g0"]*self.logg0[None,:]+tab["G"]@gc+
+                    (win*beta_x)[:,None]*tilt)
         theta=I(beta_x[:,None]*gain)
         radial=self.inlet.radii[None,:]-L*I(np.sin(theta))
         height=self.stem+L*I(np.cos(theta))
@@ -162,7 +257,9 @@ class Clock:
         # Angle-dependent mean vertical normal and mean (trace S)*N_z.
         # Both equal their true end values. Three projected moments are tested
         # below. Only these scalar averages are represented, not a Gauss map.
-        mean_y=v[:,None]+self.Y@yc
+        mean_y=v[:,None]+self.Y@yc+win[:,None]*(coeff[0]+K[:,None]*coeff[1])
+        Kx=vxx/(L*safe_p)+vp*L*v/safe_p**2
+        mean_y_x=vx[:,None]+self.Yx@yc+wx[:,None]*(coeff[0]+K[:,None]*coeff[1])+(win*Kx)[:,None]*coeff[1]
         mean_z=(cb/safe_p+beta_x/L)*v
         variance=2*I((cb*beta_x)[:,None]*(mean_y-v[:,None]))
         area_pay=2*np.pi*L*I(p[:,None]*mean_y)[-1]+np.pi*self.rim**2
@@ -239,7 +336,7 @@ class Clock:
         ymax=(B+K/B)[:,None]
         ymin=np.where(K.real>0,2*np.sqrt(high(K,1e-30)),-ymax[:,0])[:,None]
         add("trace_normal_convex_hull",hinge(ab(mu-.5*(ymax+ymin)*y)-.5*(ymax-ymin)),1)
-        dy=(f["cb"]*f["beta_x"])[:,None]+self.Yx@f["yc"]
+        dy=f["mean_y_x"]
         add("normal_vertical_speed",hinge((dy/L)**2+B**2*y*y-B**2),.2)
         if details:return f,sections
         return np.concatenate(rows)
@@ -312,13 +409,14 @@ def summary(clock,z,destination,pair):
     np.savez_compressed(path,x=clock.x,controls=z,
         **{k:f[k] for k in ("p","v","vp","K","beta","beta_x","gain","theta","ell","normal",
              "radial","height","radius","support","mean_y","mean_z","variance","forward_weak",
-             "Jleft","Jright","lt","rt","tv","hpair","area_pay","kn_pay","h_pay")})
+             "zeta","tilt","coeff","moment_matrix","Jleft","Jright","lt","rt","tv","hpair","area_pay","kn_pay","h_pay")})
     result=dict(file=identity(path),maxima=maxima,sites=len(clock.x),max_height=float(f["height"].max()),
         min_support=float(f["support"].min()),peak_abs_principal_axis=float(max(np.max(abs(f["normal"])),np.max(abs(f["ell"])))),
         max_axis_radius=float(f["radius"].max()),hpair=f["hpair"].tolist(),projected_trace=float(f["h_pay"]),
         true_pole_heights=(f["hpair"]+clock.rise).tolist(),half_area=float(f["area_half"]),
         inlet_true_radii=clock.inlet.radii.tolist(),inlet_true_k=clock.inlet.k.tolist(),
-        beta_terminal=float(f["beta"][-1]),meridian_length=float(f["L"]))
+        beta_terminal=float(f["beta"][-1]),meridian_length=float(f["L"]),moment_condition_number=float(np.linalg.cond(f["moment_matrix"])),
+        meridian_root=float(f["zeta"]),axis_roots=f["tilt"].tolist())
     if pair:
         result["physical_axis_pairs"]=[pair_report(clock,f,j,clock.opt["normal_radius"])
                                        for j in range(clock.phase_count)]
