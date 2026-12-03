@@ -168,3 +168,10 @@ R40形式平方补充已推7509505947429edd858bd9d305483ab8d354c3b5，#17评论7
 R41 push非快进，立即pull --rebase到217a16a2f5dcda0381d2593cc0c3a77a47ae9422，根与题面blob未变。
 
 R41 push非快进，立即pull --rebase到5599c7c25c35b6a4e55c33c9f2ed182437b56fd2，根与题面blob未变。
+
+
+## 2026-12-03 19:36 台北：R42真实几何权与arrow余项
+
+R41已推5cbd53185eb786d907a15ab7307b8aec15ca9f25。独立审0b666c402ea650caf2e9939f75099648fb82c370全文：geometric Cartan矩阵、裸det修正、源Tate子格与polarized HT、cyclic weight1的1+1/p规范、even缩放、odd[i]标记及Serre导数交换子逐式通过。完整保留局部log与绝对Čech有限点CRT界限。19:35重新搜所有题名前缀issue，仍仅#14/#16/#17；读取两issue最新评论，同行已推进原normal Taylor模板与原Robert cubic整除，继续交叉协调。
+
+R42 push非快进，立即pull --rebase到e1d5c52255ed63a4d85edfea08668f1107431f3b，根与题面blob未变。

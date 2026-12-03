@@ -200,3 +200,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R41 — 真正 p-new crossed theta 微分及中央环留数
 
 [完整证明](results/R41-p-new-crossed-theta-differential-and-middle-residue.md)：在同一 X₀(p) 全标记对应上，两个零 Hecke 迹权1截面的 crossed KS 微分是全局代数 p-new 尖点微分。源、靶双迹保留 λ²/p 和 dual 的 scalar diamond。唯一实际中环分支 X_t=ρ/X_s 给原 Hadamard 留数 k_b L_pρΣκ_F,mκ_G,mρ^m；匹配原theta时估值恰5。一次原函数的中环项估值4，但其余真分支恰补成 Ma₀I*，因此中环非零不排除 I*=0；p-new类不能直接投向原 good-p E_d。
+
+
+## R42 — 真奇异权相对同源提升及判别式Hecke余项
+
+[完整证明](results/R42-singular-weight-isogeny-lift-and-discriminant-hecke-defect.md)：先直接算出裸determinant规范的geometric Cartan缺项，再用完整源塔与σ_q=(q*)⁻¹ω源构造真权提升。球面迹扣源值的smooth余项精确等于原ΣP_q log U_q，even处是L₂h非零倍，odd处由完整[i]及tame标记精确相消。其无log导数部分恰为固定weight3 Serre-Hecke交换子。局部u⁺像为零；有限点CRT说明无相对刚化时不能用这些点值读绝对Čech类。

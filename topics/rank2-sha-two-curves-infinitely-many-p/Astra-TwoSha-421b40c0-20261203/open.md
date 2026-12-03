@@ -73,3 +73,6 @@ R22已取得原全部角扇区的真实首位及惰素p×p导数矩三角递推�
 
 
 2026-12-03 19:32：R41 crossed theta 的全局p-new微分和真中环留数已付，其全分支次级配对仍含同一I*。继续实际Hida test：须同时使用root+的even物理树和root−的odd target树，二者共用参数但不可混标记；已要求完整标记表。
+
+
+2026-12-03 19:36：R42真geometric Cartan相对lift已付。新的Hida测试在同一+ marked盘解析，even权值来自root+树，而odd I读数来自root−树的+ targets；全标记表正核原文。不能以相同t参数混同两棵树的odd点。

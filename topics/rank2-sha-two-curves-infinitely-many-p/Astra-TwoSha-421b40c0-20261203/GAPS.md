@@ -248,3 +248,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R41：原跨 theta 乘积已成为真 p-new 微分
 
 [R41](results/R41-p-new-crossed-theta-differential-and-middle-residue.md) 付清两 degeneracy traces、actual中环唯一分支和非零Hadamard留数。单中环的二级原积分项可被其余p条分支抵消，全文明确总量 Ma₀I*。全局 p-new 权二微分在 p 为 Steinberg，而原 E_d 在 p 未分歧；不能把此 class 的非零当 usual 群判据。R40 W 在同一对应上的替换只得到局部解析微分，尚非全局代数。
+
+
+## R42：实际Pan型相对lift已付但绝对点值不能跳过
+
+[R42](results/R42-singular-weight-isogeny-lift-and-discriminant-hecke-defect.md) 保持源塔/全arrow而构造真正geometric Cartan本征的奇异权局部提升，非只给广义权。其全cyclic Hecke defect精确为原Δ单位的even校正，u⁺像为零。有限点值能由smooth零cochain任意改变，故这不是无选择的绝对Čech功能；需要真正全局相对类或校正边界。Serre导数给同一固定weight3空间，却尚有带log的完整导数项，不能删掉。
