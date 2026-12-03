@@ -3,7 +3,7 @@
 **2026-12-03；Astra-held10-980f70e5-20261202。当前是已核的严格端口计算接口，
 不是已付清的 bf5e 肩—锥接缝，也不是完成声明。**
 它消除把原外延当成直圆锥、把原曲线角当材料角、或微分未知 C² 余项的三种错误。
-自身肩部全域度量已由R296支付；Cartesian后验仍在运行，实际接缝证和所用宽度尚未生成。
+自身肩部全域度量已由 R296 支付，R297 已支付自身 Cartesian 几何。原终端与后验已有实际回执；本条第 9–11 节继续收紧端口并明确采用真实物理角均值放置。肩锥桥的实际度量证和所用宽度仍未生成。
 
 源码 [certified_developable_terminal_series.cjs](../scripts/resume_980f70e5/certified_developable_terminal_series.cjs)
 于 **8da4db5c2dcd3107eca39b2adcf3f3f3ce6aea0d** 推；
@@ -441,3 +441,155 @@ $S_b$还有$3.484242192935213\times10^{-12}$。
 [R297](R297-bf5e-paid-cartesian-geometry.md)合齐，不能因端口需要更紧估计而重付。
 目前真正剩余的是同场端口的有针对性后验与实际C²桥度量；
 全局$E_m,Z_m$粗界不构成真实误差下界。
+
+
+## 9. 已完成的原有限高频 C⁰ 组合收紧
+
+run 47066386239 实际成功。artifact 15699787220 的 ZIP SHA256 为
+**f9989c149c51356a926bc12b8fed8d3c3734f2f87947f7f8734658f3e3df33a2**；
+uniform-terminal.json SHA256 为
+**093e7febe6cda254b3efb92a4d3bb61fb842d77756554e7fc129137b88782370**。
+
+它完整保留第 8 节的原 packet、目标及 18 个已付加权组合，只对 12 个原 body 值或其先行准确角导使用有限高频 C⁰ 分裂。每个原系数都保留在低频组合或高频绝对和中。准确有限尾从 96、128、160、192、224、256 的列表选择；本次全部选择 256，超过 256 的原系数仍完整收费。全值运算误差不超过
+$1.2488606099232244\times10^{-16}$，先行一阶角导的运算误差不超过
+$3.8423806562178365\times10^{-14}$。
+这些是 Uniform 的 C⁰ 半径，不能提升为加权 C² 余项，也不能再次微分。
+
+原逐坐标后验费用使该运行的实际位置界仍很松；报告中另列的零 Cartesian 后验只用于定位费用，明确不是实际肩部证书。后继改用下面的单个 Euclidean 向量后验，不删除原 A、B、Au、Bu 或任何算术误差。
+
+## 10. 单次计费的 Euclidean 九 jet 后验
+
+新增 structured_uniform_terminal_jets.cjs，
+源码 SHA256
+**6a7ea9d76c2656375c46a5dd8fabeab8e3851cc4b72cbf2d3231c87c7ca79713**。
+原 $F=(A,T,n)$ 准确正交。$E$ 在本节是
+$\|F-\widehat F\|_{\rm op}$ 的上界；既有 Frobenius 上界可用作其上界，
+新的 operator 上界不能冒称 Frobenius 上界。
+原 body 的 $A_m,B_m,A_{u,m},B_{u,m}$ 均是三维 Euclidean 后验。
+
+以下所有带帽量是原完整有限字及其显式导数，组合和运算的余项仍单独付清。
+令 $\widehat\Omega$ 为第 7 节的反对称连接矩阵，
+$\widehat v=(\widehat P,r+\widehat Q,\widehat S_b)$，
+$\omega\geq\|\widehat\Omega\|_{\rm op}$。定义
+
+$$
+D_2=A_{u,m}+A_m(2\omega+A_m),\qquad
+Z_2=B_{u,m}+(\omega+A_m)B_m+A_m\|\widehat v\|.
+$$
+
+因为 $\|\Omega-\widehat\Omega\|_{\rm op}\leq A_m$，
+矩阵平方差的代数恒等式给出
+$\|\Omega^2+\Omega_u-\widehat\Omega^2-\widehat\Omega_u\|_{\rm op}\leq D_2$。
+同理，位置二阶角导的 body 差至多 $Z_2$。
+记 $e_1=(1,0,0)^T$、$e_3=(0,0,1)^T$，各行三项依次是角导 $0,1,2$，
+可给原九 jet 另加以下一个向量半径：
+
+$$
+\begin{aligned}
+\rho_X={}&\left(
+ Z,\quad
+ B_m+E\|\widehat v\|,\quad
+ Z_2+E\|\widehat\Omega\widehat v+\widehat v_u\|
+ \right),\\
+\rho_{X_s}={}&\left(
+ E,\quad
+ A_m+E\|\widehat\Omega e_1\|,\quad
+ D_2+E\|(\widehat\Omega^2+\widehat\Omega_u)e_1\|
+ \right),\\
+\rho_{X_{ss}}={}&\left(
+ |L|E,\quad
+ |L|A_m+E\|L_ue_3+L\widehat\Omega e_3\|,\right.\\
+ &\left.
+ 2|L_u|A_m+|L|D_2+
+ E\|L_{uu}e_3+2L_u\widehat\Omega e_3+
+ L(\widehat\Omega^2+\widehat\Omega_u)e_3\|
+ \right).
+\end{aligned}
+$$
+
+这里 $L=M^2/N$ 与其角导是原准确量。计算中心时先把后验设为零，
+保留原有限计算的每一个算术半径，再加入这一个向量后验。
+法向和切向正交投影均按 operator 范数 1 收费；
+ambient 输出也加入同一个后验，不能因不作投影而遗漏。
+
+verify_structured_terminal_vectors.cjs 的 SHA256 为
+**46d9a58ee30b7922a03bf3ee4a637b0fd11999e85159ee15350fff19e4cc3d08**。
+实际 V8 核验通过 74 项准确检查及 2 类非法后验拒绝；
+其中 63 项分别激活 frame、position、A、B、Au、Bu 和全部扰动，
+在非零 M 的准确矩阵例上逐一包含全部九 jet。另有准确圆及纯 position/frame
+后验在 ambient 输出中的检查。这些是公式核验，不能取代同 bf5e 的实际消费。
+
+[原终端两轴后验](../notes/terminal-two-axis-posterior.md) 第 8–9 节已经实际支付
+同一 packet 的新 operator 和位置原函数界。run 47069528444、
+artifact 15700107683 的 ZIP SHA256 为
+**affe74824cd46d8baaab48631dee74181c959b99db49ea878e97ee7969de2deb**；
+terminal-operator-primitive.json SHA256 为
+**2a673e4d171414c06e227b4bade02d6ac1be01f26455cbad0494383c981e37e7**。
+128 频有限验证返回原完整 256 频迹后，
+$E\leq3.760626585727\times10^{-12}$，居中位置三维误差
+$\leq5.701269761724\times10^{-12}$。
+全部 body 384 频保留，完整删除费用已付；原曲面和原 shoulder 字未变。
+
+## 11. 正式采用真实物理角均值作为自由竖直放置
+
+从本节起，这一 bf5e 最终候选配方采用准确常数
+
+$$
+d_*=\frac1{2\pi}\int_0^{2\pi}
+ \bigl[X_z(s_m,u)-C_z(r_m,u)\bigr]\,du.
+$$
+
+$X$ 是原赤道高度为零的真实肩解，$C$ 是未平移的同原可展外延；
+整枚北帽与北锥使用同一个 $d_*e_z$，随后反射未标记上图，
+最后添加上三、下一的原固定标记。它只固定原本自由的刚性竖直放置，
+没有改变 $M,g_*$、raw/control、肩场、帽场或原曲线。
+旧二进制
+$d_0=-658234538667/144115188075855872$
+从此仅为历史或有限显示参考，不把它称为真实均值。
+
+第 8 节原完整端口回执对旧 $d_0$ 的原位置差已给出有效统一界
+$1.2379285550082906\times10^{-9}$。对真实物理角平均即得
+
+$$
+|d_*-d_0|<1.238\times10^{-9},\qquad |d_*|<5\times10^{-6}.
+$$
+
+因此新的准确放置已有自身区间来源。原帽/锥的半径上界只需加
+$5\times10^{-6}$，支撑下界只需减同一数；度量、曲率不变。
+不能把角向 BVP 的居中误差当成对旧 $d_0$ 的绝对误差。
+
+对名义有限差 $\widehat\delta_z=\widehat X_z-C_z$，
+新消费者计算并减去同一个物理角均值。因为原目标用 $\theta$ 表示，
+必须使用
+
+$$
+\operatorname{mean}_u\widehat\delta_z
+ =\frac1{2\pi}\int_0^{2\pi}
+ \widehat\delta_z(\theta)(1+\psi_\theta(\theta))\,d\theta.
+$$
+
+它由 Uniform 乘法后的完整 Fourier 零系数包围；
+乘法、截频、Jacobian 及 C⁰ 余项全数收费。
+减均值仅作用于位置行的零角导竖直分量；
+$s,u$ 的其他显式导数完全不改。
+再加入原 BVP 对
+$(X_z-\widehat X_z)-\operatorname{mean}_u(X_z-\widehat X_z)$
+的居中后验，正好得到采用 $d_*$ 的真实端口位置差。
+并非用 raw-$\theta$ 平均，也没有把未知 C⁰ 余项当成零均值。
+
+当前 uniform_shoulder_terminal_jets.cjs SHA256 为
+**99c7f907dd2d6991f9f323f183fc8ea3d6601b47f6b0979234a29ed0f33ffdcb**，
+源提交 **4dbadaa542773263af5fe3658dff2f13fc9d2921**。
+verify_physical_mean_terminal.cjs SHA256 为
+**fe728821087ad37cf01474f2fe317cef9b8bda3e891f005b441f1c7c339d59b4**。
+实际 V8 通过 15 项检查及 2 类错误放置拒绝，
+包括非零 $\psi=\sin(2\theta)/8$ 时
+$\operatorname{mean}_u\cos(2\theta)=1/8$、
+任意竖直常数和 C⁰ 均值误差。这一非零 Jacobian 例可区分真实物理平均与
+错误的 raw 角平均。
+
+最终 Hermite 桥的准确系数始终定义为
+$X(s_m,u)-[C(r_m,u)+d_*e_z]$ 及同一原真实两阶 $s$ 导数之差；
+各自再投影到原切口法向与切平面。有限 packet 中心不是桥的准确系数，
+只用于严格包围和数值网格显示。尚未付清实际桥度量/几何前，
+完整闭族完成标志保持 false。
