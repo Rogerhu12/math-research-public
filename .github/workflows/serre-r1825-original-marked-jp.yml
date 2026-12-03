@@ -1,11 +1,6 @@
 name: Serre R1825 original marked Jp
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/serre-r1825-original-marked-jp.yml"
-      - "topics/serre-uniformity/scripts/R1825_original_Jp_real_fibre.py"
 permissions:
   contents: read
 jobs:

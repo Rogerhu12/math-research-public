@@ -12,7 +12,9 @@
 本轮 R1811–R1834 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
-[R1834](results/R1834-original-CM-divided-periods-and-explicit-binomial-supercongruence.md) 已消掉 R1826 的原 α、γ：两个值在原坐标分别为 $-\beta/3,\beta/2$，$\beta$ 是显式非零二项式的 $-3$ 倍倒数；全部除 $p$ 槽共用固定 $\Theta$。特征零微分迹与完整降极估值保证没有把特征 $p$ 的高极正合误当项目零类。固定准周期现有同一椭圆 zeta 表达，继续代入实际换标/深留数；四个指定点全充分大 $p$ 的不相容仍待。
+[983四原标记一次探针](notes/2026-12-04-original-Jp-983-probe.md)：**DONE，不重跑或扩样**。两套原式一致，四个J值全非零，实际平方支自动恒等的猜测被否定；全充分大素数目标仍待。
+
+[R1834](results/R1834-original-CM-divided-periods-and-explicit-binomial-supercongruence.md) 已消掉 R1826 的原 α、γ：两个值在原坐标分别为 $-\beta/3,\beta/2$，$\beta$ 是显式非零二项式的 $-3$ 倍倒数；全部除 $p$ 槽共用固定 $\Theta$。特征零微分迹与完整降极估值保证没有把特征 $p$ 的高极正合误当射影零类。固定准周期现有同一椭圆 zeta 表达，继续代入实际换标/深留数；四个指定点全充分大 $p$ 的不相容仍待。
 
 [R1833](results/R1833-original-seven-isogeny-horizontal-Abel-and-complete-second-row.md) 在实际七同源的八条几何分支中精确得到同标记水平移盘与下降合计。固定窗构造一个真 whole，令四条原行同时为零而水平 Abel 为一、下降为负一；两份同号上尾及共同 $\delta D$ 同时消失。完整坏 $p$ 返回、GH、临界、正 $p$ 补和点周期修正仍须合计，现有水平/下降抵消不证明完整 $N_y$ 非零。后续比较同剩余水平标尺的不同度真同源，以消去共同修正。
 
