@@ -1,0 +1,45 @@
+{
+  "schema": "q151.python.collector_independent_scalar_crosscheck.v1",
+  "physical_run_id": "46932471762",
+  "readback_date_utc": "2026-12-03",
+  "source_checkout": "6782dc3d7344b6f73d8a006e1709e62a86a52e7d",
+  "original_packet_ref": "81bd9fda47d01b65253794db2319502a564cd000",
+  "original_packet_relative_to_engineering_root": "results/amplitude_c813950b/official_h010_alpha45_60_fixed",
+  "collector_sha256": "29264587f3320d43e6b9bf23a0b49248c2c2acaf5bf8a9f662dbde972d7b165d",
+  "engineering_summary_sha256": "bd5123389889c722ca37694724ac67b42d1f0e711e832304791ebdaadc06b71f",
+  "engine": "Python 3; actual local CLI run during the terminal availability window; no numerical shell solve or NPY read",
+  "command_from_engineering_root": "python scripts/amplitude_collect.py --frame polar_caps --runs results/amplitude_c813950b/runs/46932471762/H150-h010-*-a45/*_from_?.json results/amplitude_c813950b/runs/46932471762/H150-h010-*-a60/*_from_?.json --out /home/agent/q151-audit-readonly/snapshot_4560_python",
+  "collector_exit_code": 0,
+  "outputs_sha256": {
+    "amplitude_records.csv": "a9690a435491f52905b84452ede483b6d7a7eb710bf65e5bec3a4c2ff811c4f7",
+    "amplitude_adjacent.csv": "550f9313dddb808570d41b1e25bf54e9f2f33b1f5682ca9c9fccd4491bc08b11",
+    "amplitude_curves.csv": "0ccc8dc73eb37ed9b3582164792186ac3516e2a36971912ef348325bbb07f4d0",
+    "amplitude_gate_summary.csv": "b336de953f639df51f7753a51c50515b05accc730b6f2db399e91cd2d4a9ed06"
+  },
+  "match_key": "level, alpha_deg, direction, fraction for points; alpha_deg, direction, fraction for adjacent pairs",
+  "comparison_metrics": [
+    "U_J",
+    "Um_J",
+    "Ub_J",
+    "mid_peak_pct",
+    "face_peak_pct",
+    "outer_peak_pct",
+    "inner_peak_pct",
+    "outer_vm_MPa",
+    "inner_vm_MPa",
+    "face_vm_MPa",
+    "torque_Nmm",
+    "radial_force_N"
+  ],
+  "field_mapping": "Point comparison uses collector native_radial_force_N for packet radial_force_N. Its projection dU_dC_N differs by at most 1.3877787807814457e-17 N and is the collector force used in adjacent gates. The packet alternate label different_native_axes maps to collector no_common_native_readback. Convert packet percentage to dimensionless collector difference by dividing by 100.",
+  "observed": {
+    "point_states_and_native_polish_SHA_matches": 104,
+    "complete_exact_scalar_matches": 1248,
+    "matched_pairs": 52,
+    "matched_gate_labels": 624,
+    "defined_relative_difference_pairs_times_metrics": 310,
+    "maximum_absolute_discrepancy_dimensionless_relative_difference": 1.7763568394002505e-15,
+    "maximum_point_force_projection_discrepancy_N": 1.3877787807814457e-17
+  },
+  "scope": "Independent implementation crosscheck of previously published V8 packet. It does not add mesh acceptance, angular convergence, coefficient loads or equilibrium states. The first preliminary point comparison treated the two force routes as bit-identical; the comparison was corrected to test equivalent native fields separately and record the projection roundoff."
+}
