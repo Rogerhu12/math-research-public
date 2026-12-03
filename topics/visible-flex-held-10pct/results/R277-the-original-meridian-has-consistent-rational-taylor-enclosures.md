@@ -229,3 +229,12 @@ python topics/visible-flex-held-10pct/scripts/resume_980f70e5/certified_meridian
 material 最后一次实际 JSON 的 SHA-256 为 `cec4a7ba2d65fe7b59833a95a43cd8b479e9d36b550679ac69219b08853ce0b3`。`.github/workflows/held10-fixed-meridian-taylor.yml` 按上述原命令运行，留存源码身份、审计和压缩完整系数包；生成数组不进入 git 或 Release。下游也可直接导入 `Meridian`，传入任意有理子格；`--batch` 接受 `intervals` 列表。
 
 本结果为原固定 $g$ 供应真实径向系数。整肩六分量残差、传播、完整空间位置端口、帽桥及全闭族仍须在各自的同一原始场上分别付清；本文没有把这些任务替换成半径包围。
+
+
+## 公开 Actions 的同源重放回执
+
+2026-12-03 03:32–03:33 UTC，公开工作流 [47021233103](https://github.com/Rogerhu12/math-research-public/actions/runs/47021233103) 的 job 143963157250 已全部成功。触发提交为 `9c8c158024dac4d209b68eaa432dba5e8c5f6434`；工作流实际获取并检查的主分支源码头为 `b2934d5fa58fffd2752aeb6d63a84f0b1502f208`，根及本题 README blob 仍分别为 `7995ed481ede27c17bd5bc67b80604612403a328`、`97184886944bc839ebc52d95162523125f9608c8`。
+
+审计、整个原弧长区间的系数包，以及穿越最后真实分段点的 material 调用均成功。两次系数调用在日志中报告同一源码 SHA `79caf94fe8eba2a67d6298e702904b3a5fc9241f39d6ce3722d238a50dbd56b0`。material 输出 SHA 再次为 `cec4a7ba2d65fe7b59833a95a43cd8b479e9d36b550679ac69219b08853ce0b3`；整个弧长区间作为一个完整 JSON 文件输出的 SHA 为 `f061a5c1f096bcdbadc9e1d804670ff840f776df510f5d112746ab0daf73fc0f`。后一项的封装与上面逐格 JSON 换行流不同，故二者使用各自明确的身份。
+
+完整工件为 [15681354154](https://github.com/Rogerhu12/math-research-public/actions/runs/47021233103/artifacts/15681354154)，名称 `held10-fixed-meridian-47021233103-1`，ZIP 大小 27558590 字节，SHA-256 为 `a7fb37f0735cc6577a69140f6748e6d1bc6dea962d566d28d77312dea15029ba`。它保存审计、实际源码身份、完整弧长系数和 material 末段系数；上述成功与文件身份来自实际 job 日志及 artifact 元数据，不把尚未逐字下载的内部审计 JSON 另声称为一次新的 hash 比对。此回执只是本条既有定理的同源恢复，不另算一个数学精化层。
