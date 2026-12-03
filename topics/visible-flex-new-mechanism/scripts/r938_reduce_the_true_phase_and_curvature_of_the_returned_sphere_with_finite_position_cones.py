@@ -17,6 +17,7 @@ from scipy.optimize import linprog
 import r938_fit_a_signed_affine_ellipsoid_position_with_full_ordered_matrix_separation as aff
 
 donor,old,hard,cap,prev,native=aff.donor,aff.old,aff.hard,aff.cap,aff.prev,aff.native
+mother=aff.mother
 DOT,NORM,A,T=aff.DOT,aff.NORM,aff.A,aff.T
 AXIS=np.array([1.,1.,.23])
 
