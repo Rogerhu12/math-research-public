@@ -755,6 +755,394 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "hand_actual_fine80_K20_received": {
+      "receipt": "results/contact_F15_80deg_K16_K20_received_4f20805d.json",
+      "receipt_sha256": "f7e1a763e005999e41ba70ba00d79e3aa790755e223da4587db9f5ad36d1d12b",
+      "run": 47106720222,
+      "job": 144254473304,
+      "artifact": 15723806187,
+      "zip_sha256": "40f41d3171d0680c26864d5199063c42e798be6799bf984c9bf71c14c1fad7dc",
+      "actual_x_sha256": "fe371c625d334235c5aaafc7bc9e40d14eaa17045059b024b6ba4d8dc1232dd1",
+      "K": 20,
+      "M": 8,
+      "contact_grid": [
+        96,
+        3072
+      ],
+      "penalty_N_per_mm3": 256,
+      "allowed_dimension": 1029,
+      "projected_inf": 5.606840745064673e-06,
+      "lowest_active": 0.0010782223,
+      "finite_same_model_spectrum_positive": true,
+      "independent_source_axes_pass": true,
+      "same_field_angular_peak_pass": true,
+      "same_field_radial_interior_peak_pass": false,
+      "full_space_physics_converged": false
+    },
+    "H080_fixed_free_original_header_received": {
+      "header": "results/contact_h080_fixed_free_official_header_4f20805d.json",
+      "header_sha256": "9460992673eba119785e589913305346a98c9e2db291f1c8bc035d84c9a3c6ff",
+      "run": 46926975423,
+      "job": 143624525752,
+      "artifact": 15722124435,
+      "zip_sha256": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd",
+      "loaded": 145,
+      "releases": 8,
+      "original_archive_independent_read_pending": true,
+      "missing_releases_not_inferred_from_count": true,
+      "physical_convergence_not_claimed": true
+    },
+    "batch39_actual80_K24_and_signed_original_H080_read": {
+      "request": "parameters/extension_jobs_4f20805d_batch39.json",
+      "request_sha256": "de221c543ef154d5107a9437f9404b71d016febcc42785bd6898bb81f6712ea5",
+      "job": "contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive",
+      "script_sha256": "7c5528f1163f4363a29c936bd8f81163bb8975c4b54a571be6ebbce2df59f62a",
+      "plan_sha256": "ce239547a759af2add02a5eb88b867bf3be1cb4ca9690100ca320ce9c503405c",
+      "retained_allowed_directions": 1029,
+      "new_directions": 204,
+      "target_allowed_dimension": 1233,
+      "old_field_reequilibrated": false,
+      "old_failed_peak_axis_only": [
+        96,
+        512
+      ],
+      "new_peak_reads": [
+        [
+          48,
+          512
+        ],
+        [
+          96,
+          256
+        ],
+        [
+          96,
+          512
+        ]
+      ],
+      "same_physical_grid_comparison": [
+        96,
+        512
+      ],
+      "archive_after_primary_solve": true,
+      "archive_subprocess_timeout_seconds": 600,
+      "archive_failure_does_not_replace_physical_result": true,
+      "no_new_outcome_claimed": true
+    },
+    "batch38_actual_five_jobs_started": {
+      "source": "733bacb48dd29aa30f86e9306f07f28118e7c3a2",
+      "producer": "901854f041e1de98959391078257000ba3806681",
+      "PR": 42,
+      "run": 47114020726,
+      "run_number": 44,
+      "observed_UTC": "2026-12-03 13:18:46 UTC",
+      "jobs": {
+        "hand_M12": 144280111562,
+        "L4_full90": 144280111548,
+        "fold45_K33": 144280111546,
+        "L2_paths_0_30_60": 144280111527,
+        "L2_paths_45_90": 144280111528
+      },
+      "first_four_running_fifth_queued": true
+    },
+    "executor_retry_1318_unavailable": {
+      "UTC": "2026-12-03 13:18:46 UTC",
+      "status": "No usable execution environment is available. Wait for an environment to become available before using this tool.",
+      "actual_git_pull": false,
+      "next_retry_UTC": "2026-12-03 13:49 UTC",
+      "source_work_continues_via_Actions": true
+    },
+    "free_H060_full90_L4_actual_received": {
+      "receipt": {
+        "path": "results/free_shell_H060_full90_L3_L4_actual_received_4f20805d.json",
+        "sha256": "c8f635707844b39dd1394bbae304233ed295c4e014609ae1965312c15307f255",
+        "bytes": 17084
+      },
+      "receiver": {
+        "path": "scripts/receive_H060_full90_L3_L4_actual_4f20805d.mjs",
+        "sha256": "b6daaaecb9a892f8fe76f2e10738c7fa10500962223e2e9ae8981d6048d2ad96",
+        "bytes": 9681
+      },
+      "run": 47114020726,
+      "job": 144280111548,
+      "artifact": 15726962150,
+      "zip_sha256": "d7531d019e9eb7fc0069f0e4e2a5d8c5b8c0cac3bc40ab1ca9b6c87a2465a509",
+      "actual_field": {
+        "member": "states/44b602787a1e05b7f4710c0562e8517e0c6aab5cd55897cfb3b6c3f5455707fd.npz",
+        "x_sha256": "44b602787a1e05b7f4710c0562e8517e0c6aab5cd55897cfb3b6c3f5455707fd",
+        "npz_sha256": "77b76cff9864bb97fa57eaee786713fe293e34586f0f533cf304e90bd3999e8c",
+        "iteration": 51
+      },
+      "source_and_meridian_quantities_pass": true,
+      "peak_reading_axes_pass": true,
+      "independent_Fourier_displacement_pass": false,
+      "deformed_spectrum_computed": false,
+      "stop_passed_axes": true
+    },
+    "free_H010_actual_F1p875_phase_axis_received": {
+      "receipt": {
+        "path": "results/free_shell_H010_actual_F1p875_extended_phase_density_received_4f20805d.json",
+        "sha256": "52087a7cec216aaba1771c38fce6b17340645e5a9b5bf24d994386ef00be939f",
+        "bytes": 9085
+      },
+      "run": 47110704060,
+      "job": 144268462203,
+      "artifact": 15726956570,
+      "zip_sha256": "6bfb7678365259dd3cde7acfa92da87894b13f6ba248d5eeea3100e89a7117f2",
+      "actual_field": {
+        "accepted_steps": 0,
+        "x_sha256": "0e4ab434994cf0dcfcb757203ec82964eaf38ae1119e611571cc34485d038dba",
+        "npz_sha256": "9450c8562d0d8b7d3404d8c4b85af97daefd68ba4f59cb82708559186c0e97c4",
+        "member": "states/K41_corrected.npz",
+        "history": [],
+        "native_preconditioner_eigen_range": null
+      },
+      "phase_density_qualified": true,
+      "new_equilibrium_steps": 0,
+      "next_axis": "same F1.875 actual K41 to K49 only"
+    },
+    "free_fold_a60_48ring_K33_received": {
+      "receipt": {
+        "path": "results/free_shell_fold_a60_actual_48ring_K25_to_K33_source_received_4f20805d.json",
+        "sha256": "3da168f6a211e89da1ccc37ea54527ee3d2da06d6f99d9ff24f5489e6c74ce42",
+        "bytes": 7222
+      },
+      "run": 47110704060,
+      "job": 144268462162,
+      "h_mm": 0.017604007723447383,
+      "relative_h_to_fine": 0.18533,
+      "adjacent_h_2pct": false,
+      "source_sides_verified": false
+    },
+    "free_fold_a90_64ring_K65_received": {
+      "receipt": {
+        "path": "results/free_shell_fold_a90_source64_actual_K65_center_received_4f20805d.json",
+        "sha256": "829688343bcf5d1d73826e86ffc5b14c16c7c184d9243d6cf09b0d2fe8a71fdc",
+        "bytes": 12323
+      },
+      "run": "47110704060",
+      "job": 144268462434,
+      "artifact": 15730061081,
+      "zip_sha256": "b7e53c5890eac8edf2a29ef2f5e1a4a2e789c334c82835bd96cc2569e0133b3c",
+      "h_mm": 0.014742302733978568,
+      "adjacent_h_relative_to_fine": 0.0135244223,
+      "adjacent_K_h_2pct": true,
+      "source_sides_verified": false,
+      "complete_physical_hc_acceptance": false,
+      "stop_this_K_axis": true
+    },
+    "free_H060_actual_L2_middle_phase_received": {
+      "receipt": {
+        "path": "results/free_shell_H060_original48_L2_interiors_phase_received_4f20805d.json",
+        "sha256": "516ca58196ba9db71ce91f0c7e45cfadeda7665fee3fbb83c4f80369a791f254",
+        "bytes": 16015
+      },
+      "csv": {
+        "path": "results/free_shell_H060_original48_L2_interiors_phase_received_4f20805d.csv",
+        "sha256": "c2a26427e9f2c7d06cf10ca92d1326a5918af353bcdc567eadd2bd3a3135b793",
+        "bytes": 13500
+      },
+      "run": 47106720222,
+      "job": 144254473305,
+      "actual_points": 11,
+      "two_source_stationary": 10,
+      "unresolved_point": "phase_from30_increasing_a45",
+      "full_curves_complete": false,
+      "adjacent_space_qualified": false
+    },
+    "free_H060_L2_zero_arc_reuse": {
+      "receipt": {
+        "path": "results/free_shell_H060_L2_common_zero_arc_4f20805d.json",
+        "sha256": "39674e6d13b984b0ce2b2691256e158f05f1677a33105054950c16b42300a8c4",
+        "bytes": 7932
+      },
+      "receiver": {
+        "path": "scripts/receive_H060_L2_common_zero_arc_4f20805d.mjs",
+        "sha256": "018726e92726a7a74f6ee8e2c49c8b39551d64c1b8e266b73dcac8a83185f00f",
+        "bytes": 5712
+      },
+      "new_equilibria": 0,
+      "new_integrations": 0,
+      "candidate_degrees": [
+        50,
+        130,
+        5
+      ],
+      "requires_actual_history_bridge": true,
+      "requires_section_stability": true
+    },
+    "H080_compliant_free_original_header_received": {
+      "header": {
+        "path": "results/contact_h080_compliant_free_official_header_4f20805d.json",
+        "sha256": "526d80c47df8c2c34cd646c2df321d59f65978ca9e450b2fc665f8581bc5d96f",
+        "bytes": 4920
+      },
+      "plan": {
+        "path": "parameters/contact_h080_compliant_free_returned_archive_4f20805d.json",
+        "sha256": "0fe12df389f0e7092d59737fc753ef88b3328cb0d898db5cfb5a0826d4809b27",
+        "bytes": 547
+      },
+      "run": 46926975423,
+      "job": 143624525872,
+      "artifact": 15723762624,
+      "loaded": 145,
+      "releases": 8,
+      "independent_archive_stage_planned": true,
+      "physical_convergence_not_claimed": true
+    },
+    "H040_fixed_sync_original_return_observed": {
+      "run": 47094511658,
+      "job": 144211868372,
+      "source": "319f0453993b4b1b15a5e3800e167d5c93f48230",
+      "artifact": 15726823904,
+      "zip_sha256": "6cd1e97ca8205f1bc652634491757389c9ff83d725efc241eee709f74e794c34",
+      "loaded": 145,
+      "releases": 8,
+      "original_parent_prefix": 90,
+      "new_loaded": 55,
+      "formal_receipt_pending": false,
+      "complete_native_loops": 14,
+      "total_native_loaded": 2030,
+      "total_native_releases": 128,
+      "receipt": {
+        "path": "results/contact_h040_fixed_sync_full_cycle_received_4f20805d.json",
+        "sha256": "6f8aafcc768e29290171cc65e157cafdc30866160fb2088cf9ea568d81f9056a"
+      },
+      "lineage": {
+        "path": "results/contact_h040_fixed_sync_90_to_145_lineage_4f20805d.json",
+        "sha256": "f88f0dba7ba57332ea6147b0afd2f5e6a800bbfc4c9e2540d0ff5c7593a4c6d9"
+      },
+      "sampled_whole_cycle_nine_same_field_peaks_pass": true,
+      "source_space_whole_cycle_qualified": false
+    },
+    "batch40_actual_parent_followups": {
+      "request": "parameters/extension_jobs_4f20805d_batch40.json",
+      "request_sha256": "266235a2b744b5f55ffe3a6c1076fb1be210bb678504b9735f6b80ecb6bbc841",
+      "jobs": [
+        {
+          "name": "H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive",
+          "script": "amplitude_actual_L2_zero_well_to_L3_4f20805d.py",
+          "args": [
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}",
+            "--plan",
+            "parameters/amplitude_H060_actual_L2_zero_well_to_L3_4f20805d.json",
+            "--plan-sha",
+            "5ec6868ead8e90e3fb45429e9641e38c876cf43e731a7ed63214dd7ed062f851",
+            "--max-steps",
+            "65",
+            "--minutes",
+            "280"
+          ]
+        },
+        {
+          "name": "H150-four-thicknesses-actual-zero-well-L2-source",
+          "script": "amplitude_multithickness_L2_anchors_4f20805d.py",
+          "args": [
+            "--plan",
+            "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
+            "--plan-sha",
+            "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}",
+            "--minutes",
+            "275",
+            "--max-steps",
+            "70"
+          ]
+        },
+        {
+          "name": "fold-source-a60-actual-48ring-K33-to-K49-G3-G5",
+          "script": "fold_native_angle_actual_successor_4f20805d.py",
+          "args": [
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}",
+            "--request",
+            "parameters/fold_source_a60_actual_K33_to_K49_4f20805d.json",
+            "--request-sha",
+            "3f3f8c9b29da41fd84a16bbd1fdda89ef74314fc7302cd9097ce35f3a7556183",
+            "--minutes",
+            "270"
+          ]
+        },
+        {
+          "name": "H010-phase5-actual-F1p875-K41-to-K49",
+          "script": "amplitude_actual_F1p875_K41_to_K49_4f20805d.py",
+          "args": [
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}",
+            "--plan",
+            "parameters/amplitude_H010_phase5_actual_F1p875_K41_to_K49_4f20805d.json",
+            "--plan-sha",
+            "1b81f74c14d084425b8adbb094536442ec420728f2659be5cf59c7c8025ed27a",
+            "--minutes",
+            "275",
+            "--max-steps",
+            "65"
+          ]
+        },
+        {
+          "name": "D150-h060-actual-zero-well-L2-source",
+          "script": "amplitude_multithickness_L2_anchors_4f20805d.py",
+          "args": [
+            "--plan",
+            "parameters/amplitude_D150_original48_L2_thickness_anchors_4f20805d.json",
+            "--plan-sha",
+            "216c415c0cb7a53bc66c9fe11eee403066a596f7eea8ae924a42de4aa4b8f9a5",
+            "--cache",
+            "{cache}",
+            "--grid-dir",
+            "{grid}",
+            "--out",
+            "{out}",
+            "--minutes",
+            "275",
+            "--max-steps",
+            "70"
+          ]
+        }
+      ],
+      "new_outcomes_not_yet_claimed": true,
+      "global_reviews": [
+        "9d8e7cf26da1b3516ce9e7d9ae7ad32e80603050",
+        "4b200b6552d214f09d40403671f9725e9af93232",
+        "bd6e3c4e455a0486146d6107773e909c327db62d"
+      ]
+    },
+    "rules_1335_executor_1350": {
+      "readme": {
+        "checked_utc": "2026-12-03 13:35:24 UTC",
+        "public_main": "2857df6ee7b50c6a2da8ce3b38b40b058a605e4f",
+        "public_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+        "public_readme_bytes": 12553,
+        "private_main": "fdb0f595d6fc7e83d1b44b75d3b07ac77742d472",
+        "private_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+        "private_readme_bytes": 12096,
+        "source": "global reviewer read-only API check; not git pull"
+      },
+      "executor": {
+        "utc": "2026-12-03 13:50 UTC",
+        "error": "No usable execution environment is available. Wait for an environment to become available before using this tool."
+      },
+      "next_executor_retry_UTC": "2026-12-03 14:21 UTC",
+      "actual_git_pull": false
+    },
     "a45_own48_actual_K25_source_received": {
       "receipt": "results/free_shell_fold_a45_actual_48ring_K21_to_K25_source_received_4f20805d.json",
       "receipt_sha256": "73d5ba666573ef9d65bd3a9d3806b505206080f8dda1241ba3cb8b8ff7002bc9",
