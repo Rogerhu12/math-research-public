@@ -1,0 +1,31 @@
+{
+  "source_run": 47200813531,
+  "source_sha": "6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855",
+  "case": "contact-H080-compliant-sync-actual45-source-and-two-releases",
+  "artifact_id": 15781570547,
+  "zip_sha256": "3b31c31e89dd5e0e8441f19f0cbebb86a31901b140a96aff20ff850f400bbd49",
+  "zip_bytes": 9333496,
+  "native_directory": "results/runs/47200813531/extension-1-contact-H080-compliant-sync-actual45-source-and-two-releases/output/native_endpoints",
+  "files": {
+    "run": {
+      "path": "results/runs/47200813531/extension-1-contact-H080-compliant-sync-actual45-source-and-two-releases/run.json",
+      "sha256": "956cc67f9c3427c24b34d238fc18b81443187517bc7003bd2480ef550982b147"
+    },
+    "primary": {
+      "path": "results/runs/47200813531/extension-1-contact-H080-compliant-sync-actual45-source-and-two-releases/output/compliant_sync_release_summary.json",
+      "sha256": "47c7347bd8fb10b2beab51a655e98b2f10a6188d3c80141a0b97cde5396d46ff"
+    },
+    "held": {
+      "path": "results/runs/47200813531/extension-1-contact-H080-compliant-sync-actual45-source-and-two-releases/output/branches/release45/branch_summary.json",
+      "sha256": "9c040cdbbc5e7419674b16d8ec7784bcf90c20bc5f5fd44190a248b5c66dcfa8"
+    },
+    "closure_status": {
+      "path": "results/runs/47200813531/extension-1-contact-H080-compliant-sync-actual45-source-and-two-releases/output/native_endpoint_reader_status.json",
+      "sha256": "3bb4fc7ab47185b88f4d8a9e9fa459078a85d29eaa230bd34b7519e91b5d929f"
+    },
+    "closure": {
+      "path": "results/runs/47200813531/extension-1-contact-H080-compliant-sync-actual45-source-and-two-releases/output/native_endpoints/native_endpoint_closure_summary.json",
+      "sha256": "42641413396a4be1d14b4df806105e84d4be3945e08bc8496a8d6ace216ce4c3"
+    }
+  }
+}

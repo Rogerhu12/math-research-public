@@ -1,0 +1,40 @@
+{
+  "source": {
+    "run": "47213375578",
+    "case": "contact-H080-fixed-sync-surface-return80-from-signed-source",
+    "job": 144636412180,
+    "source_sha": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+    "worker_sha256": "964092d983d0ce7d5cff332ecaad7be14bafcb433443ea90107252f802f06635",
+    "receipt_path": "results/runs/47213375578/extension-1-contact-H080-fixed-sync-surface-return80-from-signed-source/run.json",
+    "receipt_sha256": "ccab1f5a32fdaa48c784a8505a7ae402d64bb995ce1d5ef2b04d6230de183097"
+  },
+  "artifact": {
+    "id": 15778168814,
+    "name": "q151-extension-47213375578-1-contact-H080-fixed-sync-surface-return80-from-signed-source",
+    "size_in_bytes": 6077149,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15778168814",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15778168814/zip",
+    "expired": false,
+    "created_at": "2026-12-03T22:21:10Z",
+    "expires_at": "2026-12-08T22:21:08Z",
+    "updated_at": "2026-12-03T22:21:10Z",
+    "digest": "sha256:12d422d3634fd9907367f07e0d090eea1d793755d88fc8eab7b4fb7e4e105a88",
+    "workflow_run": {
+      "id": 47213375578,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "7c4c1360fe5800b57f072cd615f4410c2ccdc658"
+    }
+  },
+  "summary": "fixed_sync_history_summary.json",
+  "held_dimension": 620,
+  "branches": {
+    "surface_candidate": [
+      128,
+      "decreasing",
+      80
+    ]
+  },
+  "releases": {}
+}

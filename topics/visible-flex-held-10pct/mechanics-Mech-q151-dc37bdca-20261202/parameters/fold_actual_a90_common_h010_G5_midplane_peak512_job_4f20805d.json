@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "escape-a90-h010-K65-actual-saddle-well-midplane-peak-256-to512",
+      "script": "fold_actual_wall_midplane_angular_peaks_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_actual_a90_common_h010_G5_midplane_peak512_4f20805d.json",
+        "--plan-sha",
+        "1bf4158cc0e7637bd7fc9edb7c18dcb335f4ed0c670be71618bd0a75d29e74f8",
+        "--minutes",
+        "248"
+      ]
+    }
+  ]
+}

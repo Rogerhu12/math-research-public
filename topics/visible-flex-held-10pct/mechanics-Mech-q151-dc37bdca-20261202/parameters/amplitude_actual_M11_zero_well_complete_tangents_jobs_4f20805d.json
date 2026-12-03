@@ -1,0 +1,44 @@
+{
+  "jobs": [
+    {
+      "name": "H060-actual-M11-zero90-complete-G5-256-and-G3-section",
+      "script": "amplitude_actual_M11_qualified_deformed_sections_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
+        "--plan-sha",
+        "2c359e6001a1c69e772842f4e67877d63237cd0322fd0fda95651ca97bbc0d9e",
+        "--case",
+        "zero90",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H060-actual-M11-well30-complete-G5-256-and-G3-section",
+      "script": "amplitude_actual_M11_qualified_deformed_sections_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
+        "--plan-sha",
+        "2c359e6001a1c69e772842f4e67877d63237cd0322fd0fda95651ca97bbc0d9e",
+        "--case",
+        "well30",
+        "--minutes",
+        "268"
+      ]
+    }
+  ]
+}

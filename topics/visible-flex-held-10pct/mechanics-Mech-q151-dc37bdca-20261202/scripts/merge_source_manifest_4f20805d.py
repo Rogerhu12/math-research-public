@@ -104,6 +104,8 @@ RECEIPTS = (
      ('batch57_held_H040_actual_fine_pad', 'batch57_five_held_successors', 'batch57_free_H060_actual_full_M13', 'batch57_K65_common_h010_angular_barrier', 'batch57_sixty_D_eight_H_source_angular', 'batch57_H010_two_true_segments', 'batch57_execution_and_scope')),
     ('extension_progress64_actual_hand_and_D150_histories_and_M7_well_4f20805d.json', '15229aa117f33545c4361bc6576cf56358e5c48b34eb762fda83cdb2da20c83b',
      ('batch58_H020_two_true_held_neighbors', 'batch58_two_held_source_recoveries', 'batch58_D150_remaining_forty_and_five_zero_meetings', 'batch58_thin_native_and_five_peak_recoveries', 'batch58_common_h005_source_angular', 'batch58_M7_saved_complete_spectra_and_canonical_reference', 'batch58_execution_and_scope')),
+    ('extension_progress65_native_endpoints_two_releases_and_source_folds_4f20805d.json', '7a2e60d2ba3409e3de970d71d3af0d5ae0fde2e16242cb4470d08a05e9c76528',
+     ('batch59_native_sixteen_cycle_endpoints', 'batch59_H020_actual_return_zero_and_two_releases', 'batch59_H080_two_boundary_source_states', 'batch59_H020_fine_pad_neighbors_and_recoveries', 'batch59_actual_M11_low_angular_and_sections', 'batch59_actual_60deg_M7_fold_and_M9', 'batch59_90deg_common_h005_barrier', 'batch59_execution_and_scope')),
 )
 
 
