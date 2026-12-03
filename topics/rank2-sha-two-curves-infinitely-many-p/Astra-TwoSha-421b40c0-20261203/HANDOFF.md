@@ -37,13 +37,14 @@
 | R11 | 原两曲线有同一惰素权切向(1,i)；给真全局minor向量和真局部Mellin行的二/三阶精确公式 | b2a2862435318f462a73e418256a0537e6221fa2 |
 | R12 | 原Phi3的p⁴整条件等于固定四步系统第p阶Smith阻碍，并等于惰素八维截断的规范Frobenius同源提升 | 90a7885e5a27b5618e3439bce102b107648c9b5d |
 | R13 | 兼容primitive Fourier核给全Mellin恒等；比值在Q_p亚纯下降；每个Z_p权点均精确取最小估价和最小阶 | 3ad418fd6d8d6107d60e5ea3c665b40ef49b15e5 |
-| R14 | 两原最小标记单位有dyadic倒数对称、一个投影5分点平移保阶；原模四行有共同固定8次零因子 | 本次提交 |
+| R14 | 两原最小标记单位有dyadic倒数对称、一个投影5分点平移保阶；原模四行有共同固定8次零因子 | 679112b9f93aaeb929de13e15252a65040f9d2b2 |
+| R15 | 原四角色Fay式含明确非零余项；在p≡−1 mod120012的真正Miller列上，原primitive零阶精确抵消rank0项 | 本次提交 |
 
 ## 正在研究的准确缺口
 
 详见 GAPS.md 和 open.md。#17 的 E219 全深度通常比较 c80fb57f7d2b69bcb598e99595c49a762466a7ed、权 p 残余比较 42f36bc9e398705008683eb9579293ca2c53f692 已全文读；#16 的全素 Phi3 判据已能回到两条原曲线的通常群，仍缺无穷非整除。
 
-#17 R6（119d0638ea05bfd790c5c394cc003e88db9a684e）已全文读：原联合有理 Coleman 单位 R* 的真实 Mellin 阶等于两个原阶的最小值。若无穷惰 p 有该阶≤3，即足够；各 p 有限阶及 M(1)非零尚不够。R9 已区分原挠点除子的有理来源原始性与有限中央 jet 消失。R10 已分类单一精确高斯标记的源并给升导的完整Mellin因子，仍未给最小源的低阶非零。R12已给固定系统和规范截断Frobenius的精确桥接；泛点曲率及后续3p/5p阻碍表明它并非全叶整性。当前转用#17 R5及已全文读的R9在反例下对所有大素数强迫的整块中央权，研究真正跨p有理Gram矩阵，并核Fay的跨角色恒等式。R14的固定5分点零和单平移精确保阶已证，仍未给中央小阶。
+#17 R6（119d0638ea05bfd790c5c394cc003e88db9a684e）已全文读：原联合有理 Coleman 单位 R* 的真实 Mellin 阶等于两个原阶的最小值。若无穷惰 p 有该阶≤3，即足够；各 p 有限阶及 M(1)非零尚不够。R9 已区分原挠点除子的有理来源原始性与有限中央 jet 消失。R10 已分类单一精确高斯标记的源并给升导的完整Mellin因子，仍未给最小源的低阶非零。R12已给固定系统和规范截断Frobenius的精确桥接；泛点曲率及后续3p/5p阻碍表明它并非全叶整性。当前转用#17 R5及已全文读的R9在反例下对所有大素数强迫的整块中央权，研究真正跨p有理Gram矩阵，并核Fay的跨角色恒等式。R14的固定5分点零和单平移精确保阶已证。R15把四角色Fay式的真实余项放回同一primitive Mellin，秩零项在常数处被精确抵消，不能省略余项。
 
 原整属类路线仍保留：ord(alpha_q) 的素因子之并若无穷即可完成母题；原全 p 圈的整饱和尚未证明。R3排除 q 局部深度，R5只控制小包，R6排除普适首层高度收缩。
 
@@ -52,11 +53,11 @@
 - 两库均已部分克隆并真实 pull。私库 QUEUE 唯一登记由本会话 native push：90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”；不重复添加。
 - 本题 README 由 #17 在 24bb65edc6db7dbb257a0fe05cfba07a200609a0 先创建；保留三节原文，不改。
 - 最后成功实际 public pull：27bf354d381a9986ede1fa76ac38539d2146dbf1；private pull：01ae810543d67dfe6eacc92aa2826ec486c7afcc。每次 pull 均比较规则。
-- 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（含第18条）、topic README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private README blob f91824ac60d4bc6180e9920d249caacfde83f714（含第17条）。2026-12-03 15:47台北时间 API 再核两根和题面未变，终端重试仍 unavailable；API 不记作实际 pull。
+- 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（含第18条）、topic README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private README blob f91824ac60d4bc6180e9920d249caacfde83f714（含第17条）。2026-12-03 15:50台北时间 API 再核两根和题面未变，终端重试仍 unavailable；API 不记作实际 pull。
 - 公开 native push 遇非快进均立即 pull --rebase 重试，未强推。初次公开只读附认证被自动审查拒绝后，改无认证公开读成功；私库及写入使用已授权认证，凭据不落盘。
 - 首次磁盘/执行端中断后新实例已重新部分克隆。第二次约14:43执行端 unavailable，R5本地847dc85无 push 回执，远端404后按根8/17用小文本API发表为0a9c38b4。R6同样成功发表。最新重试仍无可用执行环境；保持退避，同时继续数学工作和有父提交/非快进保护的文本发表。
 - 恢复后从最新远端同步；不要把未发表847dc85当成功或覆盖后续API文件。每项结论单独提交，并在相关 issue 给实际提交号。
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R14 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R15 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。

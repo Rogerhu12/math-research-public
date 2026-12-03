@@ -31,3 +31,5 @@
 - [R13：兼容Fourier核与整个有理权盘的最小估价](results/R13-compatible-fourier-kernels-on-the-whole-weight-disk.md)。已证明。全函数比较保留原周期、导子和平滑；归一化商下降到Frac(Q_p〈U〉)，每个Z_p权点皆无二项相消。允许中央点共同四阶，故不是目标完成。
 
 - [R14：原最小单位的dyadic对称与单一5分点平移](results/R14-dyadic-involution-and-one-five-division-translate.md)。已证明。F_d(4/Y)=F_d(Y)；一个双投影5分点平移的整个Mellin函数乘原解析单位，精确保阶；两原模四行分子均有固定因子Y⁸−32Y⁴+1280。未给无限中央非零。
+
+- [R15：原四角色Fay式及真实primitive余项](results/R15-original-four-character-fay-identity-and-primitive-remainder.md)。已证明。两原傅里叶微分的点乘与两秩零微分点乘差为明确Fay余项；在正密度惰素进程，三者均由真正固定Miller单位列表示，原primitive常数严格抵消且余项非零。未推出两原中央小阶。

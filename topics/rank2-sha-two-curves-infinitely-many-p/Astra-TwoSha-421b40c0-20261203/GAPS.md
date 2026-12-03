@@ -112,3 +112,6 @@ Matsusaka 2026 年 11 月 26 日预印本的定理 1.1 处理与本题量词相�
 
 
 [R14](results/R14-dyadic-involution-and-one-five-division-translate.md)在两原最小标记单位上给固定dyadic对称、完整5分点范数及单一双投影平移的精确Mellin因子。该因子在原权盘上是单位；相同关系给原模四输入行的固定零因子Y⁸−32Y⁴+1280。它们约束同一有理函数，仍未给中央二、三阶的非零。普通分裂方向的新[#17 R9](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)已全文读，提供整Katz比值及有理中央平方；若两原Sha同时无限，则所有充分大的有理p，t_p=p−χ_{−4}(p)，两d的1≤j≤p−1均有p²|R_{d,jt_p}，分裂处更有v_p R_{d,j(p−1)}≥2(1+v_pj)。它恢复全体素数的输入，尚未给径向数据到固定有理Gram矩阵的传递。
+
+
+[R15](results/R15-original-four-character-fay-identity-and-primitive-remainder.md)完整证明两原最小标记微分与两个秩零标记微分的平衡Fay式。对p≡−1 mod120012，两个实际乘积和余项都是固定有限Miller列的原不变微分，满足同一Tr_[−p]h=−ph；其primitive常数恰为(1+p⁻¹)h(O)。余项常数非零，并精确抵消秩零乘积的常数。普通函数点乘在ST下给加法卷积，且混合不同tame角；真实局部Coleman列已给该角混合的非零例。此处得到原对象上的精确关系，未把未消去的余项当低阶非零输入。
