@@ -43,7 +43,7 @@ def compare(lo,hi):
                     relative_to_abs_fine=rel,passes_fine_2pct=bool(rel<=.02) if rel is not None else None)
     main=('membrane_J','bending_J','total_J','quadrature_mid_abs','maximum_surface_abs',
           'C_mm','torque_Nm','S_constraint_reaction_N')
-    return dict(observables=obs,all_primary_2pct=all(obs[k]['passes_fine_2pct'] is True for k in main))
+    return dict(observables=obs,all_primary_2pct=all(bool(obs[k]['passes_fine_2pct']) for k in main))
 
 
 def usable(r):
