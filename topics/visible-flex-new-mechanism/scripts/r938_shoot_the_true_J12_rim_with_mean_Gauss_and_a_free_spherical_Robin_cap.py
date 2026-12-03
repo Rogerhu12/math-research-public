@@ -196,7 +196,7 @@ def band_read(field,count):
     accum=np.zeros_like(power);accum[1:]=np.cumsum(.5*(power[1:]+power[:-1])*np.diff(t)[:,None],axis=0)
     accum[1:]/=(t[1:]-t[0])[:,None];accum[0]=power[0]
     return dict(power_prefix=accum,rms_prefix=np.sqrt(accum.sum(axis=1)),
-                gauss_peak_prefix=np.maximum.accumulate(peaks),kappa_prefix=np.maximum.accumulate(focal),
+                gauss_peak_prefix=np.maximum.accumulate(peaks),kappa_prefix=np.maximum.accumulate(focal),area_ratio=area_ratio(field),
                 max_abs_angular_mean=np.max(abs(means)),circle_peak=peaks)
 
 
@@ -298,6 +298,24 @@ def positive_clock(p,v):
     return p/np.sqrt(1-v*v),np.arccos(-v)
 
 
+def area_ratio(field):
+    # Write Z=P(i*l+V*m)exp(iu). On the full circle the odd modes 1+2j and
+    # 1-2j are different, and <cross(primitive(Z),Z)>=sum |Z_k|²/k.
+    L,M=field['l'],field['m'];P,V=field['p'],field['v']
+    j=np.arange(1,L.shape[1]);vp=V[:,None]
+    plus=np.abs(1j*L[:,1:]+vp*M[:,1:])**2/(1+2*j)
+    minus=np.abs(1j*np.conj(L[:,1:])+vp*np.conj(M[:,1:]))**2/(1-2*j)
+    return V**2+P**2*(np.abs(1j*L[:,0]+V*M[:,0])**2+.25*np.sum(plus+minus,axis=1))
+
+
+def area_summary(t,ratio):
+    ids=np.flatnonzero((ratio[:-1]-1)*(ratio[1:]-1)<=0)
+    j=np.argmin(abs(ratio-1))
+    return dict(minimum=ratio.min(),maximum=ratio.max(),nearest=[t[j],ratio[j]],
+        adjacent_sample_crossings=[[t[k],t[k+1],ratio[k],ratio[k+1]] for k in ids],
+        scope='Finite returned meridian samples; numerical opposite signs do not certify a continuum crossing.')
+
+
 def candidate(bank,field,read,i,count):
     p=field['p'][i];v=field['v'][i];clock=positive_clock(p,v)
     if not clock:return None
@@ -310,7 +328,7 @@ def candidate(bank,field,read,i,count):
     l2=lambda f:np.sqrt(f[0].real**2+.5*(abs(f[1:])**2).sum())
     e=np.array([l2(DL),l2(DN)])
     score=read['rms_prefix'][i]+.75*np.linalg.norm(e)+.06*max(0.,read['kappa_prefix'][i]-3.2)
-    return dict(i=int(i),cut=field['t'][i],p=p,v=v,R=R,alpha=a,rank_score=score,linear_rim_rms=e,
+    return dict(i=int(i),cut=field['t'][i],p=p,v=v,R=R,alpha=a,acute=bool(v<0),area_ratio=read['area_ratio'][i],rank_score=score,linear_rim_rms=e,
         true_mean_meridian_K=-field['acc'][i]/p,required_positive_K=1/R**2,
         max_abs_shear=abs(sample(m,count,.3)).max(),rms_prefix=read['rms_prefix'][i],
         prefix_peak=read['gauss_peak_prefix'][i],prefix_kappa=read['kappa_prefix'][i])
@@ -407,6 +425,7 @@ def rank_caps(bank,field,read,cfg,number):
         if row is not None and not any(abs(z['cut']-row['cut'])<cfg['distinct_cut'] for z in pick):
             pick.append(row)
     add(rows[-1])
+    add(min(rows,key=lambda z:abs(z['area_ratio']-1)))
     for sg in (-1,1):
         q=[v for v in rows if sg*v['v']>0]
         if q:add(min(q,key=lambda z:z['rank_score']))
@@ -430,7 +449,7 @@ def physical_disk(field,row,cfg,cap_full=False):
     spin=row['true_mean_meridian_K']-row['required_positive_K']
     merit=(row['rms_prefix']+.75*R*np.linalg.norm(rms)+.06*max(0,row['prefix_kappa']-3.2)+
            .5*held['rms']+3*max(0.,cfg['cap_floor']-held['minimum']))
-    record=dict(cut=row['cut'],i=i,R=R,alpha=a,v=row['v'],actual_disk=held,first_MA=cap.log[0],
+    record=dict(cut=row['cut'],i=i,R=R,alpha=a,v=row['v'],acute=row['acute'],area_ratio=row['area_ratio'],actual_disk=held,first_MA=cap.log[0],
         corrected_MA=cap.log[-1],corrector_updates=len(cap.log)-1,full_rim_shape_max=peak,
         full_rim_shape_rms=rms,meridian_K_mismatch=spin,physical_score=merit,
         gauss_rms=row['rms_prefix'],gauss_peak=row['prefix_peak'],kappa=row['prefix_kappa'])
@@ -462,7 +481,7 @@ def run(o,cfg,rep,push):
     rd=band_read(f0,cfg['output_angles']);rows,allrows=rank_caps(bank,f0,rd,cfg,cfg['initial_caps'])
     rep['baseline_shoot']=dict(t_end=f0['t'][-1],p_end=f0['p'][-1],v_end=f0['v'][-1],
         min_p=f0['p'].min(),v_range=[f0['v'].min(),f0['v'].max()],full_length_rms=rd['rms_prefix'][-1],
-        full_length_peak=rd['gauss_peak_prefix'][-1],full_angular_mean=rd['max_abs_angular_mean'],
+        full_length_peak=rd['gauss_peak_prefix'][-1],full_angular_mean=rd['max_abs_angular_mean'],area_screen=area_summary(f0['t'],rd['area_ratio']),
         full_energy=rd['power_prefix'][-1],eligible_cuts=len(allrows),selected_map=rows)
     rep['baseline_file']=save_shape(o,bank,f0,ctrl,'true-rim-mean-Gauss-physical-shoot')
     push('restored-and-shot',rep['baseline_shoot'])
@@ -543,6 +562,7 @@ def run(o,cfg,rep,push):
     if cc and not any(a['i']==old_i for a in candidates):candidates.append(cc)
     rep['fine_shoot_state']=save_shape(o,bank,ff,ctrl,'new-low-mode-volterra-and-all-frequency-shapes')
     rep['fine_all_mean']=rr['max_abs_angular_mean']
+    rep['fine_area_screen']=area_summary(ff['t'],rr['area_ratio'])
     records=[];pick=None;score=np.inf
     for row in candidates:
         out,cap=physical_disk(ff,row,cfg,True)
