@@ -54,4 +54,24 @@ $$
 $$
 no positive continuous circumferential profile can satisfy these paths for the chosen $\lambda$. The same calculation allows closed interior loops with their prescribed winding. Integrating the signed sum before separating its positive and negative parts retains cancellation between paths at common physical radii. A finite discretization requires rigorous upper bounds for the entire selected path to prove exclusion. Feasibility of a finite set of paths alone does not give (1).
 
+## A path test that allows every meridional profile as well
+
+At a time $t$ the full physical circle restricts $\lambda$ to $[a\max S,b\min S]$. If this interval is empty there is immediate exclusion. At each point divide its endpoints by the local $S$ to obtain $[l_-,l_+]\subset[a,b]$. The union of all local lenses over this interval is itself convex. Explicitly, $a\le c\le b$ and
+$$
+ \begin{split}
+ \sigma^2+c^2+a^2b^2/c^2&\le a^2+b^2,\\
+ a^2\sigma^2&\le(l_+^2-a^2)(c^2-a^2),\\
+ b^2\sigma^2&\le(b^2-l_-^2)(b^2-c^2).
+ \end{split}                                                        \tag{2}
+$$
+To verify the union for $a<c<b$, the two original spectral inequalities give an interval of possible squared meridional scales,
+$$
+ a^2+\frac{a^2\sigma^2}{c^2-a^2}
+ \ \le L^2\le\
+ b^2-\frac{b^2\sigma^2}{b^2-c^2}.
+$$
+Its ordering is the first inequality in (2). Intersection with $[l_-^2,l_+^2]$ gives the other two. At $c=a,b$ the required condition is $\sigma=0$, consistent with each admissible $L$. This also covers $a=b$ whenever the meridional interval is nonempty. The first inequality in (2) is convex since $c^{-2}$ is convex on the positive half-line. The other two have the cone forms above, including the zero-width limits.
+
+For each $c\in[a,b]$ let $g(c)$ be the smallest of the three nonnegative upper bounds on $|\sigma|$ in (2). The enlarged directional cost is $\widehat H_x(v)=\max_{a\le c\le b}\{kc+|d|g(c)\}$, a one-dimensional concave maximization. Taking $\widehat H$ in the signed-measure exclusion test gives a necessary condition for **every** pair of positive radial profiles and every degree-one angular correction. If its rigorous upper bound falls below the required phase difference, changing either profile cannot repair the chosen curves and boundary registration. The enlargement permits the local $L$ to be chosen separately at different angles, so a pass supplies no common meridional profile. The earlier equivalence uses one specified $\lambda$ throughout.
+
 [The two spectral cones and a globally integrable material angle](R938-two-second-order-cones-select-one-integrable-angular-clock-on-fixed-physical-latitudes.md)
