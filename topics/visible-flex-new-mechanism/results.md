@@ -232,3 +232,8 @@
 ### 可接收任意扩张边界及小正负二阶曲率的完整偶谐波盘
 
 [完整 k=2 极点盘](results/a-complete-even-polar-disk-can-receive-any-expanding-rim-and-both-small-curvature-signs.md)在给定 `P>0, −1<V<1` 时提供全解析浸入，边界 `p=P,p_t(in)=V,K=0`，整盘 `|κ|<2.405/P`。径向 sinh-Gordon 首零的 Bessel 比较与 Liouville 极限给全部所需 V；二维中间值定理在固定 P,V 下再指定足够小的正或负 K。正 K 末口避免镜面对称负 K 桥接到 rank-one 抛物圈的符号障碍。该扩展盘未继承旧短盘的嵌入／双切球证明，下一步必须核真实整盘、rim 和桥的全局关系。
+
+
+### 扩张 Smyth 整盘及 ±.30P 平行面的同一径向中心
+
+[整盘统一支撑](results/R938-a-common-radial-center-through-three-tenths-of-the-rim-radius-on-the-whole-expanding-Smyth-cap.md)对抛物末口、`0≤V<1` 的完整 k=2 盘证明 `κ_max<2.294/P`，并以同一实体中心 `O=X(0)−N(0)/c` 得全盘 `N·(X−O)>.305P`。因此全部 `|d|≤.30P` 平行面都为局部径向图。若每条投影 rim 是一次 Jordan 圈，整盘嵌入；再以固定经度下 rim 纬度随 d 单调，可排跨 d 的法纤交。边界条件尚未实过，正末曲率盘亦须独立传递余量。
