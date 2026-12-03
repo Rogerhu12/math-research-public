@@ -16,3 +16,7 @@
 
 - [三新物理时间矩实际比较](notes/R938-the-actual-three-physical-time-moment-reconstructions.md)：细单Z在全部已保存时间圈上最大Gram2.93417e−7；完整连续全域证仍开，不能把时间圈读数当全时证。
 - [完整帽实误差与严格参考厚度反证](notes/R938-the-actual-cap-error-directions-latitude-obstruction-and-reference-reach-failure.md)：内点径误差可局部改，同纬圈仅改标签/共同径钟仍有.34必要缺陷；真有理点κ²Dlower²/100>1.4136994严格排这一冻结参考的初厚度。
+
+
+- [原始解析熵皮的严格非零内在雅可比](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)：同一852站点解析环面真点有−15916<Ω<−15915，解析延拓排除保任意原开片的自由圆流载体；两精度全站点有向证书47051433264。
+- [固定解析开片与近等距torus圆作用间的C⁰正缺口](results/a-local-isometry-invariant-separates-an-analytic-patch-from-nearly-isometric-torus-circle-actions.md)：只需局部C⁰逼近与全相位误差趋零，双向长度紧致化给局部等距矛盾；缺口常数未量化。
