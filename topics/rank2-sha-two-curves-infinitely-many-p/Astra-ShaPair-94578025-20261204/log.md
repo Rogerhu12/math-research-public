@@ -95,3 +95,5 @@
 - 2026-12-04（台北）：R36推77b72cea10faa4527b93b3b4017c0512a43c9dc0。R37根全文审global来源稿，并独读Kataoka Th1.4/Def2.6/2.14/6.5与deShalit II§4.2–4.3/4.11–4.12原文；核移位Fitt在真实非trivial残余χ上的消失，实际通常π-Kummer到放宽S的包含、Q→K→KM限制、所有角色的原Gauss和p Euler单位、固定Néron period pair。明确primary s与residual t，给有限torsion因子及原mod p^j二次类的大小界；不误用non-CM、μ=0或外加非消失。
 
 - 2026-12-04（台北）：R37推60454e3a451f70a49f35fa6e8a300770edc0231e。22:约26 UTC #52评论7394204955已补齐R28–R37全部SHA，#55评论7394211543协调原governing matrix与CM Fitt接口。R36补由root全文读BF §2.1/Th4.1/§4.3/Prop3.1并证minimal perfect complex反向，elliptic独立核finite χ、实际smoothed class与generic/cohomology对齐通过；#55 R35全文及有理范数补已读并直接引用，不重做period证明。GAPS更新为原mod p^j绝对类的充分素因子命题，未宣称necessity。
+
+- 2026-12-04（台北）：R38 root与elliptic独立全文核真新source digit、跨q界正成本、U^mQ实际列顺序、fiber [Y,X^p]=1与二重commutator、有限局部系数环Nakayama。原r-minor列保首r Smith、saturation商选真列基及三角逆成本逐核；结论仅N×3N和少列交换的真邻阵，不推原fixed Δ。后续转原九primitive条件和真低I-adic类的无穷非零，避免重复优化无条件矩形。

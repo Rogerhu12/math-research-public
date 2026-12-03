@@ -95,3 +95,5 @@
 - **R37（已证明，中间结果）**：[原finite Mazur–Tate元素属于通常Selmer的完整Fitting理想](results/R37-original-finite-mazur-tate-and-the-usual-selmer-fitting-ideal.md)。已刊Kataoka CM有限层定理的实际eχ shifted因子消去、usual Kummer嵌入和原period/Gauss单位逐核，得Θ∈I^{s_d}∏(I,p^{a_i})于Zp[C_{p^j}]。原二次类只须在mod p^j非零，就推出通常Sha[p∞]有限且其p阶≤v_p(b)<j；无需modp为unit。没有无穷p的非零供应。
 
   [R36补充：真中央非零与原实范数的同时最小值](results/R36-supplement-central-nonvanishing-and-the-minimum-real-norm.md)。actual usual finiteness使BF rational complex为k[−1]，完美复形最小模型证明Th4.1的真elliptic-unit determinant基特化不为零，再由原互反得全部order-p中央复值非零。直接引用#55 R35已登记integral period/relative Sha式，两个原实范数在同一正密度q族恰取最小p估值t_d/2；没有把未知t_d改成2。
+
+- **R38（已证明，中间结果）**：[单条原曲线的三段连续列与全部Smith长度](results/R38-three-original-column-blocks-and-every-single-curve-smith-length.md)。原N×3N矩形paired归约的三段确为Q、UQ、U²Q，真fiber二重commutator给单位满射；所有指数≤h+λ+2/(p+1)+2/(p²−1)。同一原R4方阵只换O(Np^(−3/2)+√N)列即可得所有指数≤2H的真实邻阵，附精确index成本。未将邻阵等同固定Δ，尚无原九条件的无限违反。
