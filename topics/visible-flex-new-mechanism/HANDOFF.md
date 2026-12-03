@@ -15,7 +15,7 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 
 同闭连通M，全时间C²连续嵌入；D=diamF0，扣全O3/平移δmat≥.3D、δE>0；全时reach≥.1D；同固定g全空间×时间Gram≤1e−6且固定g/参数/时间真实精化到machine/solver容差；若干闭网格<5MB，明确严格存在差距。现无完整对象全部通过，三个总缺口未取消。
 主候选真腰R=.31、宽.15、半弦差>.9323；同完整体若D≤3.1、reach≥.1D则有宏余量。已有[一盘搬运标记](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)能把真实全同g宏/厚严格余量转δE>0，不能产生缺失的全同g体。
-[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；[首次全Green47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)已返：Ω3.27184/3.22175/3.21598，非小缺陷；严格新外球界容许core高.9且D<3.075，下一改完整高帽及ring，全同g未得。
+[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；[首次全Green47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)已返：Ω3.27184/3.22175/3.21598，非小缺陷；严格新外球界容许core高.9且D<3.075，t0=.3/.6/.9新完整高帽已触发，选定者再持出，原ring仍必须改。
 
 ## 当前真实整帽：cut68后释放六区间
 
