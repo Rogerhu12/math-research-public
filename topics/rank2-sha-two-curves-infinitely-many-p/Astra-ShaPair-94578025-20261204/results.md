@@ -91,3 +91,5 @@
 - **R35（已证明，中间结果）**：[两个原连续方块没有共同的深Smith方向](results/R35-no-deep-common-direction-in-the-two-original-consecutive-squares.md)。真paired fiber的两个二次节点连同其one-carry联合满射，所以全部偶h原拼接矩阵最大Smith深度≤h+λ+2/(p+1)，总长O_p(N log N)。删除完整matching分支后也成立，不要求usual bad。R4两套独立列拼接只损O(√N)方向；不控制任一单曲行列式的深方向。
 
 - **R36（已证明，中间结果）**：[单个prime循环辅助同时达到两曲的最小通常Selmer长度](results/R36-prime-cyclic-auxiliary-and-the-actual-second-usual-selmer-layer.md)。每个充分大p（不限ordinary）有正密度q≡3 mod4、q≡1 modp，使真实degree-p trace kernel B_d 的通常Sel_{π∞}恰Fp^{t_d}，t_d=dim Sel_p(E_d/Q)。原Weil cups的全局primitive与真实commutator自由给非退化Morgan–Smith提升障碍；全部local Kummer逐位核清。故B_d秩0、通常Sha主部大小p^{t_d}。没有证明原t_d=2或跨p的有限性。
+
+- **R37（已证明，中间结果）**：[原finite Mazur–Tate元素属于通常Selmer的完整Fitting理想](results/R37-original-finite-mazur-tate-and-the-usual-selmer-fitting-ideal.md)。已刊Kataoka CM有限层定理的实际eχ shifted因子消去、usual Kummer嵌入和原period/Gauss单位逐核，得Θ∈I^{s_d}∏(I,p^{a_i})于Zp[C_{p^j}]。原二次类只须在mod p^j非零，就推出通常Sha[p∞]有限且其p阶≤v_p(b)<j；无需modp为unit。没有无穷p的非零供应。

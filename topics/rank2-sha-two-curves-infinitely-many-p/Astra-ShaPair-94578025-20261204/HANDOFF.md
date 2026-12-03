@@ -79,3 +79,7 @@ R35：真正连续两square拼接全部Smith深度≤h+λ+2/(p+1)，全matching�
 R36：每个充分大p都有正密度单prime循环辅助q，使两真实trace kernel的通常Sel_{π∞}恰Fp^{t_d}；原t_d=dim Sel_p仍未知，未完成跨p目标。证明含完整usual Kummer和实际CTP提升。
 
 规则差异核验后的实际 pull 主线提交：`abc7196016b99d67973c65b4c7ac8a4c6245ca7d`（根与题面无变化）。
+
+R37：已刊CM整群环比较得原Θ∈Fitt_R(X_Q)=I^s∏(I,p^{a_i})。完整p^j二次类非零即可usual有限，并界有限Sha大小；跨p缺口已弱化为真二次类的非零p主分量，仍无∞供应。
+
+规则差异核验后的实际 pull 主线提交：`56557ead40a3c89956b12dfe1a4c2fb4fe4e3664`（根与题面无变化）。
