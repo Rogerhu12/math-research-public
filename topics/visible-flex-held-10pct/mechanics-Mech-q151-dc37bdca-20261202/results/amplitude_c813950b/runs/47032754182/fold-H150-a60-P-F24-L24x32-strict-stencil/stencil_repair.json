@@ -6,6 +6,109 @@
   "verified_archived_section_fields": 56,
   "expected_strict_dual": 1e-09,
   "old_h_reference": 0.02500275056861249,
-  "derived_qualification": [],
-  "stage": "terminal_archive_verified"
+  "derived_qualification": [
+    {
+      "name": "C_minus",
+      "state": {
+        "file": "section_048.npy",
+        "sha256": "f37ffee3c13be747c9f6fbe336c08e72276e67d248ef3647e1aeb14031580bd5",
+        "coefficients": 2254
+      },
+      "compact_dual": 2.6085181181416754e-10,
+      "native_dual": 2.5991708043284246e-10,
+      "source_stopping_tolerance": 1.3949063054619663e-06,
+      "operation": "retained"
+    },
+    {
+      "name": "C_plus",
+      "state": {
+        "file": "section_049.npy",
+        "sha256": "60520f3ed0f786a51a803531cee8102e1b13860295a70b15b830936bb6c54ce5",
+        "coefficients": 2254
+      },
+      "compact_dual": 2.762626079043822e-10,
+      "native_dual": 2.7523542547698684e-10,
+      "source_stopping_tolerance": 1.3949063054619663e-06,
+      "operation": "retained"
+    },
+    {
+      "name": "h_minus",
+      "state": {
+        "file": "section_050.npy",
+        "sha256": "8a44184f62cde921258f4ff1133a129b51715e60afb0dfe4d109572991446e23",
+        "coefficients": 2254
+      },
+      "compact_dual": 7.822682484645233e-10,
+      "native_dual": 7.824196713193162e-10,
+      "source_stopping_tolerance": 1.3895893192234203e-06,
+      "operation": "retained"
+    },
+    {
+      "name": "h_plus",
+      "state": {
+        "file": "section_051.npy",
+        "sha256": "23d28c516c88f292450395f88cc2addfd45aaf274d159ed2776fa17292ba2618",
+        "coefficients": 2254
+      },
+      "compact_dual": 5.236769876881739e-10,
+      "native_dual": 5.236454587066083e-10,
+      "source_stopping_tolerance": 1.400230055917322e-06,
+      "operation": "retained"
+    },
+    {
+      "name": "C_minus_half",
+      "state": {
+        "file": "section_052.npy",
+        "sha256": "6bf68f12c2810c623f752bd378618b4e1d72fffb00e15b9e5a40e491ccbcf25d",
+        "coefficients": 2254
+      },
+      "compact_dual": 6.610694715767248e-11,
+      "native_dual": 6.578133690934355e-11,
+      "source_stopping_tolerance": 1.3949063054619663e-06,
+      "operation": "retained"
+    },
+    {
+      "name": "C_plus_half",
+      "state": {
+        "file": "section_053.npy",
+        "sha256": "3feb9d2b20983b69b40176b7f1a28e4e15a7a5164b97a77db8cebe949785737e",
+        "coefficients": 2254
+      },
+      "compact_dual": 6.617256520264106e-11,
+      "native_dual": 6.584665139128746e-11,
+      "source_stopping_tolerance": 1.3949063054619663e-06,
+      "operation": "retained"
+    },
+    {
+      "name": "h_minus_half",
+      "state": {
+        "file": "section_054.npy",
+        "sha256": "d601fe51e2f41bbd9563af1905028fa5c61d837b9b4060d207ecbdd938a8ac61",
+        "coefficients": 2254
+      },
+      "compact_dual": 4.469513470907026e-10,
+      "native_dual": 4.4706556091591244e-10,
+      "source_stopping_tolerance": 1.3922469662778417e-06,
+      "operation": "retained"
+    },
+    {
+      "name": "center",
+      "old_state": {
+        "file": "section_047.npy",
+        "sha256": "e8473660d31205384105b567e1b60161f50d8cb028d954a39761734c0f7f51e9",
+        "coefficients": 2254
+      },
+      "new_state": {
+        "file": "repair_section_056.npy",
+        "sha256": "58e6e12deeda22d2f0b810ac346343cadb6a2b02a79c2ca6756f948d689fe650",
+        "coefficients": 2254
+      },
+      "source_stopping_tolerance": 1.3949063054619663e-06,
+      "new_stopping_tolerance": 9.9e-10,
+      "compact_dual": 1.2423609438007076e-10,
+      "native_dual": 1.2431230726391143e-10,
+      "operation": "repolished"
+    }
+  ],
+  "stage": "required_field_repolished"
 }
