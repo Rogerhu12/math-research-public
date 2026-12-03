@@ -1,0 +1,30 @@
+{
+  "contract": "9e84c791e62838419e82fd1b425c6194bc31fb84ba6a56be653b859c66005db6",
+  "source_plan_sha256": "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352",
+  "original_plan_unchanged": true,
+  "request_sha256": "0beef7fecaf6c0c531ce852b4affa951d1844355ac0451e79cb5972ce49bca73",
+  "actual_parent": {
+    "producer": "47122671430/1/fold-source-a60-actual-48ring-K33-to-K49-G3-G5/15738690313/e1ec2c428716cf399ad5cb2dde8c42ed7e6a21b6ace5778c95293e360c16271e",
+    "receipt_sha256": "a6d1bc1b0561bb358ac91123308646032dd1c302dbcbfa1361bc36fca7ad8923",
+    "document": "G5/progress.json",
+    "document_sha256": "e16f6df2541b9e326fad6f9e755db433a6c24d67f0515b273ec38ab3284bdcd1",
+    "checkpoint_file": "G5/states/f37e2c6112f0bd0a29a5fd8eab2dce76a812b21acce0880b2e181412df7047f5.npz",
+    "checkpoint_sha256": "f37e2c6112f0bd0a29a5fd8eab2dce76a812b21acce0880b2e181412df7047f5",
+    "x_sha256": "abdfc95dc38b06ec0cafe677d151866d9222ed198dd2f2a2b50b383b3512293f",
+    "K": 49,
+    "order": 5,
+    "h_mm": 0.01656162089493717,
+    "C_mm": 8.349892655674134
+  },
+  "original_control_grid": [
+    48,
+    128,
+    21,
+    5
+  ],
+  "extended_angularly_fixed_meridian_K_edge": [
+    49,
+    65
+  ],
+  "new_snapshot_or_control": false
+}
