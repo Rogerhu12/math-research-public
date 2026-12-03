@@ -1,0 +1,24 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Verify the compact backend at the restored F5 30-degree state and one changed-angle trial field. This check performs zero equilibrium solves.",
+  "jobs": [
+    {
+      "name": "contact-compact-F5-analytic-cap-equivalence-no-solve",
+      "script": "contact_compact_backend_check_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}/compact-equivalence.json",
+        "--fit-cache",
+        "{grid}/compact-source-fit.npz",
+        "--reference-cache",
+        "{grid}/compact-reference.npz",
+        "--operator-cache",
+        "{grid}/compact-operator-cache"
+      ]
+    }
+  ]
+}

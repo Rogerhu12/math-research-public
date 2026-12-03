@@ -1,13 +1,12 @@
 """Compact Fourier trial fields and dynamically screened unilateral contact for the common F5 grid."""
 import copy
-import time
-from types import SimpleNamespace
+import json
 
 import contact_dense_space_correction_4f20805d as model
 import numpy as np
 from contact_dense_seed_residual_4f20805d import matrix,reference_stiffness,view_at
 from contact_waist_4f20805d import Band,SIGNS,rotate_z,skin
-from free_shell_4f20805d import Field
+from contact_compact_mapped_4f20805d import build_shell,cache_rows,discard_pages,identity
 from q151_ritz import D
 
 
@@ -92,12 +91,25 @@ def collect_native(old,base,sp,en):
     return FourierFields(sp,en,data,g.u)
 
 
-def reference_blocks(old,sp,en,nt):
+def reference_blocks(old,sp,en,nt,checkpoint=None):
     size=old.size+en.r;g=old.grid;u=np.arange(nt)*2*np.pi/nt
     H=np.zeros((size,size));trans=np.zeros((3,size));rot=np.zeros_like(trans)
     pos=np.zeros(3);area=0.
+    ident=dict(enrichment=model.rawsha(en.modes[:,:en.r]),weights=model.rawsha(g.w),natural=model.rawsha(g.y0),
+        angular=nt,polar_source=model.sha(model.HERE/'contact_phase_analytic_source_4f20805d.py'),
+        reference_implementation=model.sha(model.HERE/'contact_dense_seed_residual_4f20805d.py'))
+    finished=0
+    if checkpoint is not None and checkpoint.exists():
+        with np.load(checkpoint,allow_pickle=False) as saved:
+            model.check(json.loads(str(saved['identity']))==ident,'Cached reference block identity differs')
+            H=saved['H'];trans=saved['trans'];rot=saved['rot'];pos=saved['pos']
+            area=float(saved['area']);finished=int(saved['finished'])
+    visited=0
     for chart,side,rows in model.groups(old):
         for idx in rows:
+            visited+=1
+            if visited<=finished:
+                continue
             view=view_at(old,sp,en,chart,g.q[[idx]],u,side,idx)
             y=view.grid.y0
             w=np.linalg.norm(np.cross(y[1],y[2]),axis=-1)*g.w[idx]*(2*np.pi/nt)
@@ -109,14 +121,20 @@ def reference_blocks(old,sp,en,nt):
                 trans+=np.einsum('u,uck->ck',weights,modes[0,0])
                 for i,a in enumerate(np.eye(3)):
                     rot[i]+=np.einsum('u,uc,uck->k',weights,np.cross(a,r),modes[0,0])
+            if checkpoint is not None and (visited%4==0 or visited==len(g.q)):
+                temp=checkpoint.with_name(checkpoint.name+'.tmp')
+                with temp.open('wb') as file:
+                    np.savez(file,identity=json.dumps(ident,sort_keys=True),H=H,trans=trans,rot=rot,pos=pos,area=area,finished=visited)
+                temp.replace(checkpoint)
     for i,a in enumerate(np.eye(3)):
         rot[i]-=np.cross(a,pos/area)@trans
     return (H+H.T)/2,np.vstack((trans,rot))/area
 
 
 def make_shells(a,old,sp,en):
-    H,A=reference_blocks(old,sp,en,a.nt)
-    base=model.dense_shell(a,old,sp,None,False)
+    H,A=reference_blocks(old,sp,en,a.nt,getattr(a,'reference_cache',None))
+    base=build_shell(a,old,sp) if getattr(a,'operator_cache',None) else model.dense_shell(a,old,sp,None,False)
+    base.operator_cache=getattr(a,'operator_cache',None)
     base.reference_stiffness=lambda:H[:old.size,:old.size]
     rich=copy.copy(base);rich.s=copy.copy(base.s)
     extra=collect_native(old,base,sp,en)
@@ -143,33 +161,50 @@ class Scan:
         self.sign=-side if chart=='shoulder' else side
         nr,nt=len(q),len(u);ne=len(old.basis.extra)
         self.ref=np.empty((nr,nt,3))
-        self.cols=np.empty((nr,nt,3,ne))
+        self.cols=None
         self.weights=np.empty((nr,nt))
         self.B=np.empty((nr,*old.basis.B[0].shape[1:]))
         self.add=FourierFields.rings(sp,en,chart,self.q,side,self.u)
         self.cache={}
-        self.rebuilds=0;self.active_candidates=0;self.selections=0
+        self.rebuilds=0;self.active_candidates=0;self.selections=0;self.cached_nodes=0
         if self.native is not None:
             g=base.grid
             self.ref[:]=g.y0[0,self.native]
-            for j,field in enumerate(base.basis.extra):
-                self.cols[...,j]=field[0,self.native]
+            if hasattr(base.basis,'table') and np.all(np.diff(self.native)==1):
+                self.cols=base.basis.table[self.native[0]:self.native[-1]+1,0]
+            else:
+                self.cols=np.empty((nr,nt,3,ne))
+                for j,field in enumerate(base.basis.extra):
+                    self.cols[...,j]=field[0,self.native]
             self.weights[:]=base.weights[self.native]
             self.B[:]=base.basis.B[0][self.native];self.H=base.basis.H[0]
         else:
+            if base.operator_cache:
+                key=identity(old)|dict(radial=model.rawsha(self.q),angular=model.rawsha(self.u),side=side,chart=chart)
+                def row(i):
+                    view=old.sample(chart,self.q[i:i+1],self.u,side)
+                    return np.stack([field[0,0] for field in view.basis.extra],axis=-1)
+                self.cols=cache_rows(base.operator_cache,'scan-'+chart+'-'+str(side)+'-'+str(nt),(nr,nt,3,ne),key,row)
+            else:
+                self.cols=np.empty((nr,nt,3,ne))
             for i in range(0,nr,2):
                 sl=slice(i,i+2)
                 view=old.sample(chart,self.q[sl],self.u,side)
                 self.ref[sl]=view.grid.y0[0]
                 self.weights[sl]=np.linalg.norm(np.cross(view.grid.y0[1],view.grid.y0[2]),axis=-1)*radial_weights[sl,None]*(2*np.pi/nt)
                 self.B[sl]=view.basis.B[0];self.H=view.basis.H[0]
-                for j,field in enumerate(view.basis.extra):
-                    self.cols[sl,...,j]=field[0]
+                if not base.operator_cache:
+                    for j,field in enumerate(view.basis.extra):
+                        self.cols[sl,...,j]=field[0]
 
     def positions(self,x):
         n=self.old.basis.size
         m=np.einsum('rmk,mkc->rmc',self.B,x[:n].reshape(self.old.basis.shape))
-        y=self.ref+np.einsum('rmc,um->ruc',m,self.H,optimize=True)+self.cols@x[n:self.old.size]
+        y=self.ref+np.einsum('rmc,um->ruc',m,self.H,optimize=True)
+        for i in range(0,len(self.q),8):
+            sl=slice(i,i+8)
+            y[sl]+=self.cols[sl]@x[n:self.old.size]
+            discard_pages(self.cols)
         if len(x)>self.old.size:
             y+=self.add.apply(x[self.old.size:],slice(0,1))[0]
         return y
@@ -207,13 +242,26 @@ class Scan:
             if cached is None or np.any(near[r]&~cached[0]):
                 allowed=guard[r].copy()
                 ids=np.flatnonzero(allowed)
+                if len(ids)>192:
+                    chosen=np.flatnonzero(near[r])
+                    for i in range(0,len(chosen),128):
+                        self.rebuilds+=1
+                        yield self.build(r,chosen[i:i+128],rich)
+                    continue
+                previous=self.cache.pop(key,None)
+                if previous is not None:
+                    self.cached_nodes-=int(previous[0].sum())
+                while self.cache and self.cached_nodes+len(ids)>1024:
+                    oldest=next(iter(self.cache))
+                    self.cached_nodes-=int(self.cache.pop(oldest)[0].sum())
                 cached=(allowed,self.build(r,ids,rich))
-                self.cache[key]=cached;self.rebuilds+=1
+                self.cache[key]=cached;self.cached_nodes+=len(ids);self.rebuilds+=1
             yield cached[1]
 
 
 class DynamicContact:
     def __init__(self,old,base,sp,en,p):
+        self.shell=base
         self.h,self.radius=base.h,p.radius
         self.scans=[]
         g=base.grid

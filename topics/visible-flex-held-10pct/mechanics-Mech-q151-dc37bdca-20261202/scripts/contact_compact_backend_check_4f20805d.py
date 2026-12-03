@@ -11,6 +11,7 @@ from contact_dense_seed_residual_4f20805d import elastic,matrix,view_at
 from contact_phase_analytic_source_4f20805d import AnalyticCapSpectrum
 from contact_waist_4f20805d import Band,SIGNS,rotate_z
 import numpy as np
+from q151_ritz import D
 
 model=back.model
 
@@ -82,23 +83,45 @@ def full_reference(old,base,sp,en,contact,cases,p):
 
 def main():
     parse=argparse.ArgumentParser(description=__doc__)
-    for key in ('cache','grid-dir','archive','out','reference-result'):
+    for key in ('cache','grid-dir','out'):
         parse.add_argument('--'+key,type=Path,required=True)
+    parse.add_argument('--archive',type=Path)
+    parse.add_argument('--reference-result',type=Path,default=model.BASE/'results/contact_dense_seed_residual_4f20805d.json')
+    parse.add_argument('--fit-cache',type=Path)
+    parse.add_argument('--reference-cache',type=Path)
+    parse.add_argument('--operator-cache',type=Path)
     a=parse.parse_args();a.nt=256
+    a.out.parent.mkdir(parents=True,exist_ok=True)
+    a.grid_dir.mkdir(parents=True,exist_ok=True)
     ref=json.loads(a.reference_result.read_text())
     planfile=model.BASE/'parameters/contact_phase_halfstep_plan_4f20805d.json'
     plan=json.loads(planfile.read_text())
     with tempfile.TemporaryDirectory() as temp:
         p,row,x,d,parent=model.unpack_parent(a,plan,Path(temp))
         out=dict(stage='source',source=parent,index=3,x_sha256=model.rawsha(x),d_sha256=model.rawsha(d),
-            scripts_sha256={k:model.sha(model.HERE/k) for k in (Path(__file__).name,'contact_compact_backend_4f20805d.py','contact_dense_seed_residual_4f20805d.py','contact_dense_space_correction_4f20805d.py','contact_phase_analytic_source_4f20805d.py')},
+            scripts_sha256={k:model.sha(model.HERE/k) for k in (Path(__file__).name,'contact_compact_backend_4f20805d.py','contact_compact_mapped_4f20805d.py','contact_dense_seed_residual_4f20805d.py','contact_dense_space_correction_4f20805d.py','contact_phase_analytic_source_4f20805d.py')},
             reference_result_sha256=model.sha(a.reference_result),physical_states_optimized=0)
         model.save(a.out,out)
         old=model.FreeShell(a.cache,8,64,6,4,.6,angles=model.phase_angles(5.),grid_dir=a.grid_dir)
         sp=AnalyticCapSpectrum(model.Q151Geometry.from_cache(a.cache),model.components)
+        old._geom=sp.geometry
         out.update(stage='old_loaded',rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
         model.save(a.out,out)
-        compact,_=model.fit_factor(old,sp);n=len(old.basis.extra)
+        identity=dict(geometry=plan['input_sha256'],source_sha256=model.sha(model.HERE/'contact_phase_source_subspace_stream_4f20805d.py'),
+            polar_sha256=model.sha(model.HERE/'contact_phase_analytic_source_4f20805d.py'),
+            polar_formula_sha256=model.sha(model.HERE/'contact_phase_cap_spectrum_4f20805d.py'),frozen_f5=parent['inputs_sha256'],plan_sha256=model.sha(planfile))
+        if a.fit_cache and a.fit_cache.exists():
+            with np.load(a.fit_cache,allow_pickle=False) as data:
+                compact=data['compact'];saved=json.loads(str(data['meta']))
+                model.check(saved['identity']==identity and saved['array_sha256']==model.rawsha(compact),'Wrong cached source QR')
+        else:
+            compact,_=model.fit_factor(old,sp)
+            if a.fit_cache:
+                temp=a.fit_cache.with_name(a.fit_cache.name+'.tmp')
+                with temp.open('wb') as handle:
+                    np.savez(handle,compact=compact,meta=json.dumps(dict(identity=identity,array_sha256=model.rawsha(compact)),sort_keys=True))
+                temp.replace(a.fit_cache)
+        n=len(old.basis.extra)
         en=model.Completion(compact[:,:n],compact[:,n:],sp,24,plan['relative_tolerance'])
         out.update(stage='source_fit',rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
         model.save(a.out,out)
@@ -137,6 +160,15 @@ def main():
             rich_upper_constraint=norm((A/np.linalg.norm(A,axis=1)[:,None])@xr),
             old_rich_common_energy_difference_J=float((initial_assembly['u']-seed['u'])/1000),
             old_rich_common_gradient_relative=relative(initial_assembly['g'],seed['g'][:old.size]))
+        model.check(ref['source_x_sha256']==model.rawsha(x),'Saved dense-gradient receipt has a different source')
+        seedcheck=out['seed']
+        seedcheck['matches_saved_physical_readback']=bool(
+            np.isclose(seedcheck['potential_J'],stored['potential_J'],rtol=2.e-8,atol=2.e-10) and
+            np.isclose(seedcheck['torque_Nm'],stored['drive_torque_Nm'],rtol=2.e-8,atol=2.e-10) and
+            np.allclose(seedcheck['force_N'],stored['force_N'],rtol=2.e-8,atol=2.e-8) and
+            np.isclose(seedcheck['old_g_l2'],stored['scaled_in_old_space']['g_scaled_l2'],rtol=1.e-6,atol=1.e-8) and
+            np.isclose(seedcheck['rich_g_l2'],stored['scaled_in_actual_space']['g_scaled_l2'],rtol=1.e-6,atol=1.e-8) and
+            max(seedcheck['old_upper_constraint'],seedcheck['rich_upper_constraint'])<1.e-7)
         out['dynamic_screen_at_seed_and_changed_angle']=diags
         out['stage']='seed';model.save(a.out,out)
         # Warm timings include the exact all-node position scan and its actual derivative rows.
@@ -165,13 +197,12 @@ def main():
         out['full_reference_checks']=checks
         out['peak_rss_kib_linux']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
         fieldpass=all(max(s[k] for k in ('max_individual','random_field_relative','transpose_relative','work_relative'))<1.e-7 for s in out['field']['independent_chart_checks'])
-        out['passes_equivalence_checks']=bool(fieldpass and out['field']['native_all_jet_virtual_work_relative']<1.e-7 and
+        out['passes_equivalence_checks']=bool(fieldpass and out['seed']['matches_saved_physical_readback'] and out['field']['native_all_jet_virtual_work_relative']<1.e-7 and
             out['mean_pose_rows_relative']<1.e-7 and all(max(z[k] for k in ('shell_gradient_relative','contact_gradient_relative','projected_gradient_relative'))<1.e-7 and z['active_nodes']==z['full_active_nodes']
             and abs(z['potential_difference_J'])<1.e-9 and abs(z['torque_difference_Nm'])<1.e-8 and max(z['force_abs_difference_N'])<1.e-7 for z in checks))
         out['stage']='complete';model.save(a.out,out)
 
 
 if __name__=='__main__':
-    from q151_ritz import D
     main()
 
