@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1093（已证明）**：[原相对椭圆单位的精确指数与类群长度](results/R1093-the-original-relative-elliptic-unit-index-is-the-exact-relative-class-group-length.md)。对每个充分大惰性 p，一族相对密度至少1−3/p 的原辅助 ℓ 上，norm-one 增广商就是精确 χ 的一维 capitulation 群。原标记单位生成全部相对 smoothed 单位；其 π 指数 s 精确等于 len_B((σ−1)Cl(KH_p)_χ)，该模最小生成元数 h−1，h=dim Cl(K)_χ/p。证明用最大整环 SSC 的半单限制及真实 arch 整格因子抵消，无 split μ 假设。原二阶矩非零恰 s≤1；尚无跨 p 长度上界。
+
 - **R1092（已证明）**：[全部允许奇约数上的一个原单位与一个射线理想](results/R1092-one-physical-unit-and-ray-ideal-work-compatibly-at-every-divisor-of-the-inert-degree.md)。完整纤维与整数群环分拆给 K_(ℓ,m) mod d=K_(ℓ,d)，不要求 d 与 m/d 互素；单位开根用未分歧与全分歧比较，故可截去部分 p 次幂。两坐标 A、U、Y、R、𝔟 及射线类逐项字面共轭，所有证书只需一个。可以固定 K_m 改变 ℓ；指定类的横向非零仍待证明。
 
 - **R1091（已证明）**：[同一射线的二阶二项式矩与指定射线理想类](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md)。原 raw J_λ c_λ 在精度 p^B 有阶 p^b>1 即给 p^(B−⌈b/2⌉)Ш[p∞]=0；先用 parity/CT 的四个方向杀一、二素 squarefree 类，再在真实单位上作 repeated-weight finite–singular 比较。全 m 的两个矩为幂恰是 A∈(σ−1)²V；明确的 x_ℓ=[𝔟/(m)]∈Cl_ℓ(Q(i)(E[m]))[m] 的 p 部分阶 p^a 给同一指数界。其非零素支撑无界仍待证明。
