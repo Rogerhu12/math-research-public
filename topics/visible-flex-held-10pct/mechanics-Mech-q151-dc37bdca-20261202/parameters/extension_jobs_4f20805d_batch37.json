@@ -1,0 +1,86 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue three true source fold centers in their own original material-ring spaces and apply extended-precision material evaluation only to the new F1.875 trial directions before the unchanged sampler/rank/physical gates. Receive the completed original h020 fixed/synchronous loop without recomputing it.",
+  "source_parameters": [
+    "parameters/phase_density_F1p875_extended_material_4f20805d.json",
+    "parameters/fold_actual_K49_to_K65_source_4f20805d.json",
+    "parameters/fold_source_a30_actual_K25_to_K33_4f20805d.json",
+    "parameters/fold_source_a60_actual_K25_to_K33_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "H010-alpha5-K41-F1p875-extended-material-actual-parent",
+      "script": "amplitude_phase_F1p875_extended_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/phase_density_F1p875_extended_material_4f20805d.json",
+        "--plan-sha",
+        "57cf252f923f8b8b946add0bb6c3bb074238748c3d4aa4ff3d5eabdcf223dc29",
+        "--max-steps",
+        "55",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "fold-source-a90-actual-K49-to-K65-G3-G5",
+      "script": "fold_actual_K49_to_K65_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_K49_to_K65_source_4f20805d.json",
+        "--request-sha",
+        "6bf561c641dadddb3853dcb0025312eb40e01923ce9f54a94e99398d4cceb3be",
+        "--minutes",
+        "280"
+      ]
+    },
+    {
+      "name": "fold-source-a30-actual-48ring-K25-to-K33-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a30_actual_K25_to_K33_4f20805d.json",
+        "--request-sha",
+        "57163bd20d16545168623657fa3b3461b3f1a1b47412630f48d9fa4dec40d12d",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-source-a60-actual-48ring-K25-to-K33-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_actual_K25_to_K33_4f20805d.json",
+        "--request-sha",
+        "2b3dc3ee0793a87cb7a088479a38f86513741e368160799ac9b601f59bc9a6d4",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "q151-alpha30-original-48-ring-K25-source-to-K33-request-v1",
+  "source_plan": "parameters/fold_source_a30_K21_actual_native_4f20805d.json",
+  "source_plan_sha256": "3a0929bf37b1bb1f1286219a0d57f1abe763fe93d16a2031a26211d92edb850f",
+  "target_K": 33,
+  "fast_inner_steps": 24,
+  "parent": {
+    "producer": "47084885064/1/fold-source-a30-actual-48ring-K21-to-K25-G3-G5/15712507373/6c90864fc2641cc2496082c71e45e08adfaf883733d03099a110a659a165cc76",
+    "receipt_sha256": "6eafb32218584d3d6e559a89aeaecf4033424a4ef383717502595174889a2150",
+    "document": "G5/progress.json",
+    "document_sha256": "100d6d8aa32082c3d8b63720fe3cfb0d2825a7e828c7bca36bf5177625e92b12",
+    "checkpoint_file": "G5/states/2222ee7f8c185529319e50b5d00be47957f3f911f90bab87ceb8d3da9681ff89.npz",
+    "checkpoint_sha256": "2222ee7f8c185529319e50b5d00be47957f3f911f90bab87ceb8d3da9681ff89",
+    "x_sha256": "8a881bc9f904b44af7eb735fac4f1b25d312a483d0c169ccf71783e8935e92f8",
+    "K": 25,
+    "order": 5,
+    "h_mm": 0.0335847036069455,
+    "C_mm": 8.112756166315835
+  },
+  "critical_thickness_comparison": "abs(h33-h25)/abs(h33), separate from other center measurements and physical sides",
+  "unchanged_physical_material_ring": true,
+  "original_64_ring_native_K25_used_as_spatial_parent": false
+}

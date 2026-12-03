@@ -63,6 +63,8 @@ RECEIPTS = (
      ("hand80_actual_K16_received", "H010_F1_actual_registered_Gauss_sampler_rejected", "H060_L2_L3_same_field_global_angular_peak_received", "batch35_real_zero_equilibrium_failures_repaired", "batch36_actual_hand_successors_source_recovery_and_original_archive",)),
     ("extension_progress42_plan_name_recovery_4f20805d.json", "066b4c577f3c515294045027c01cbfe32ef373adf6a3e99fd3ecfab13efb08e5",
      ("batch36_plan_label_recovery",)),
+    ("extension_progress43_source_folds_and_extended_phase_4f20805d.json", "dfbc47e5d9fce15ea9ff6be2948e7522cff57040c1392cf9dfc6a6505f4bd5f4",
+     ("H020_fixed_sync_actual_original_cycle_complete", "a90_same64_actual_K49_source_received", "a60_same48_actual_K25_source_received", "critical_thickness_scope_clarified", "batch37_actual_source_and_extended_new_direction_requests", "hourly_rules_1235_unchanged",)),
 )
 
 

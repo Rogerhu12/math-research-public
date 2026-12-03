@@ -1,84 +1,16 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue three actual hand equilibria in their own control/contact spaces, restore the four batch35 jobs that failed before any new equilibrium (exact parent-angle bytes and omitted compatible source-bank interface), and independently receive the already completed original native64 60-degree K25 archive. Only the two orchestration case labels are shortened to obey the unchanged existing workflow name validator; no physical script or argument is changed.",
+  "purpose": "Continue three true source fold centers in their own original material-ring spaces and apply extended-precision material evaluation only to the new F1.875 trial directions before the unchanged sampler/rank/physical gates. Receive the completed original h020 fixed/synchronous loop without recomputing it.",
   "source_parameters": [
-    "parameters/contact_F15_30deg_increasing_actual_K20_to_K24_signed_angle_4f20805d.json",
-    "parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_signed_angle_4f20805d.json",
-    "parameters/contact_F15_80deg_actual_K16_to_K20_4f20805d.json",
-    "parameters/received_original_fold_a60_K25_only_4f20805d.json",
-    "parameters/amplitude_H060_L2_actual_high_amplitude_intervals_4f20805d.json",
-    "parameters/amplitude_H060_L2_actual_interior_and_phase_segments_4f20805d.json"
+    "parameters/phase_density_F1p875_extended_material_4f20805d.json",
+    "parameters/fold_actual_K49_to_K65_source_4f20805d.json",
+    "parameters/fold_source_a30_actual_K25_to_K33_4f20805d.json",
+    "parameters/fold_source_a60_actual_K25_to_K33_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-30deg-increasing-K20-to-K24-signed-angle",
-      "script": "contact_F15_nested_terminal_correct_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--parent-plan",
-        "{task}/parameters/contact_F15_30deg_increasing_actual_K20_to_K24_signed_angle_4f20805d.json",
-        "--parent-plan-sha256",
-        "5169be0cdae6de4ca1c693d01ab564fa5976b69e6c5731cb4365b177ecc8ad65",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "contact-F15-30deg-decreasing-K20-to-K24-signed-angle",
-      "script": "contact_F15_nested_terminal_correct_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--parent-plan",
-        "{task}/parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_signed_angle_4f20805d.json",
-        "--parent-plan-sha256",
-        "0c435b6f8134ab7939038bd40e0602f54f729a0d2b1481695be0af5b726f81d7",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "contact-F15-outgoing80-kp256-K16-to-K20",
-      "script": "contact_F15_nested_terminal_correct_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--parent-plan",
-        "{task}/parameters/contact_F15_80deg_actual_K16_to_K20_4f20805d.json",
-        "--parent-plan-sha256",
-        "cf670f8eb78f57003a66669c743c8a0f4c5af237f0f22555fcd959ddb888f5fb",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "H060-L2-high-amplitude-source-bank-restored",
-      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "name": "H010-alpha5-K41-F1p875-extended-material-actual-parent",
+      "script": "amplitude_phase_F1p875_extended_source_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -87,18 +19,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_L2_actual_high_amplitude_intervals_4f20805d.json",
+        "parameters/phase_density_F1p875_extended_material_4f20805d.json",
         "--plan-sha",
-        "f3ec7d7c4e1bc2625882290226019f9e1d684045343764249118acf46e347d18",
+        "57cf252f923f8b8b946add0bb6c3bb074238748c3d4aa4ff3d5eabdcf223dc29",
         "--max-steps",
-        "60",
+        "55",
         "--minutes",
-        "255"
+        "265"
       ]
     },
     {
-      "name": "H060-L2-interiors-phase-source-bank-restored",
-      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "name": "fold-source-a90-actual-K49-to-K65-G3-G5",
+      "script": "fold_actual_K49_to_K65_source_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -106,26 +38,48 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H060_L2_actual_interior_and_phase_segments_4f20805d.json",
-        "--plan-sha",
-        "2ef2fa222aaf9798ff872094a62150d306ea24e8ab19c44623536c851c9d3cf0",
-        "--max-steps",
-        "60",
+        "--request",
+        "parameters/fold_actual_K49_to_K65_source_4f20805d.json",
+        "--request-sha",
+        "6bf561c641dadddb3853dcb0025312eb40e01923ce9f54a94e99398d4cceb3be",
         "--minutes",
-        "255"
+        "280"
       ]
     },
     {
-      "name": "original-a60-K25-native64-signed-archive-only",
-      "script": "receive_D150_K25_and_new_native_folds_4f20805d.py",
+      "name": "fold-source-a30-actual-48ring-K25-to-K33-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
       "args": [
-        "--plan",
-        "parameters/received_original_fold_a60_K25_only_4f20805d.json",
-        "--plan-sha",
-        "b559d91b66fff239c0a0e3215d89b9ebcca2da3dee07b2932281a02ad7a542a5",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}/original60"
+        "{out}",
+        "--request",
+        "parameters/fold_source_a30_actual_K25_to_K33_4f20805d.json",
+        "--request-sha",
+        "57163bd20d16545168623657fa3b3461b3f1a1b47412630f48d9fa4dec40d12d",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-source-a60-actual-48ring-K25-to-K33-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_actual_K25_to_K33_4f20805d.json",
+        "--request-sha",
+        "2b3dc3ee0793a87cb7a088479a38f86513741e368160799ac9b601f59bc9a6d4",
+        "--minutes",
+        "270"
       ]
     }
   ]

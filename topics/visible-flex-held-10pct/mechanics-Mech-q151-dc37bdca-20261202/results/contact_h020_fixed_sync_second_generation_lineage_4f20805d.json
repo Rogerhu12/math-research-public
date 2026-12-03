@@ -1,0 +1,18 @@
+{
+  "original_run": "46926975423",
+  "original_job": 143624525865,
+  "original_zip": "f59fe03fe5543845ab0eb6cc3a42800d3444cd367ced7d21f76dc8d2e6cfb2c0",
+  "retained_first": 85,
+  "intervening_run": "47047599804",
+  "intervening_job": 144051255016,
+  "intervening_zip": "83547bd1972559e57b83e571434114fd418b50237aca7f4fd887aadc2cba51d1",
+  "retained_second": 130,
+  "verified_additional_parent_links": 45,
+  "saved_releases": 0,
+  "original_raw_NPY_members": 11,
+  "intervening_raw_NPY_members": 11,
+  "replayed_last_index": 129,
+  "last_x_sha256": "93624bf8c4e8578fce6fb02ba6848b04a2c49ec0ac5eca50f5c4ada305a9668e",
+  "last_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "next_index": 130
+}
