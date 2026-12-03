@@ -70,3 +70,5 @@
 - [R29：原纯圆分三次项与两组signed二次系数](results/R29-the-original-cyclotomic-cubic-and-the-two-signed-quadratic-coefficients.md)：共同局部signed框及同一全局单位给真实外积估值等式；精确Manin公式与PR整控制证明两原曲线在7、11的通常Sha主部均零。跨p原外积非零仍待证明。
 
 - [R32：原平滑杯积的整两点Bloch分布](results/R32-integral-two-point-bloch-distribution-for-the-original-smoothed-cup.md)：固定有理三函数的完整边界含两个移动项；两个独立纤维的分布在原分点域整成立，分母界不随p或层数变。原两正轴除参后的相对中心差仍需比较。
+
+- [R33：原完整法向的唯一虚二次p-unit估值](results/R33-the-original-normal-as-the-valuation-of-a-canonical-imaginary-quadratic-p-unit.md)：η(p)=−1惰支上二维全局primitive中心差无歧义，反圆分Bockstein杀其水平单位项；原Q等于固定J上唯一反p除子的valuation乘必非零对数。前六系数的无穷非零尚未证明。

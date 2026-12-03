@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R29、R31–R32已逐条整理发表，#16登记提交号。无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R29、R31–R33已逐条整理发表，#16登记提交号。无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -37,13 +37,15 @@
 
 - R32：固定三有理函数的Chow/Bloch类给两独立除点纤维的整分布，分母界与p及层数无关。完整边界是原杯积加两个移动项，均保留；尚不能从整体primitive减掉两项后直接认作R31的两除参primitive中心差。
 
+- R33：η(p)=−1的惰素上两个真实Gaussian Bockstein独立，完整二维H²只剩中心，H¹中心像零。两原未除source的二维primitive中心差Xi(T)唯一，且等于固定J=Q√−30003的反p-unit线；原Q(T)=非零Gross对数·ord_q Xi(T)。缺前六个valuation系数的跨p非零，水平U项无此valuation。
+
 #17 R16（7a32a4bbcad6dd0a7368dd87ae3f30767fde9192，平滑校正8c8a7824d115b1857550c18a98eb55c1c838d168）已把#14原中央Cauchy平均任意非零接到通常有限性，无须单位。已读#17 R17/R18原U障碍和BF固定交叉，以及#14 R33全中央指标整除；各原位剩余比较保持未付。
 
 专职全局代理维护GAPS.md，继续原配对的全局次级杯积与固定高度输入。原参数完整p²整性笔记（00e3d877c567974717fc9952be256978c395136b）只对原E1参数给代数化；原坏标量到此前提的桥未付。R27实际局部商和完整原标记已用整数算术完成，程序和run47097178114哈希均已公开；有限输出仅在Actions日志。有限素数不算目标。继续原signed二次外积、两普通塔原二维低阶矩、两整圆分轴primitive中心差的跨p几何来源。
 
 ## 规则与执行回执
 
-最近成功真实 pull：公开 c78ffd02f37989ad0b5a2bdd8782634534833016；私库 4ae6b2e9a878be1c698657b328b306303ebcb93d。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
+最近成功真实 pull：公开 51156004ab8fb08ccc76d3681a3fd16cdc791587；私库 4ae6b2e9a878be1c698657b328b306303ebcb93d。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
 
 当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库19:22已核实真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
 
