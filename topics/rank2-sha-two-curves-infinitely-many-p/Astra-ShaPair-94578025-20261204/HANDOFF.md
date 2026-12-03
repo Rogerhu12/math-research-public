@@ -62,6 +62,8 @@
 
 - R22：原全矩形与固定Smith层精确平移；各非零tame投影/固定外幂Lie半径恰p^(−p/(p²−1))。原R4内有约1/p密度模p²副本，但子矩阵的除性不是完整Δ的超额。
 
+- R23：j=p^h的原中央raw估值恰2v_p(j!)+r_(d,p)h+c；真参考主项全精度已证。usual bad的修正仍仅对数级，未控制完整Δ。
+
 ## 规则与实际同步
 
 初期核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。至少每小时实际pull，每次比较规则差异；下面各核点根/题面均未变。
@@ -72,7 +74,7 @@
 
 已读新会#53/#55的HANDOFF及增量issue评论，已全文核#53原Hankel R7及R8新惰素无条件基线；#55 R13–R19评论保留原一次Kummer种子与标记compact cup的区别。双方现行K₁互反与Hall导数工作不重复。本会继续原Kronecker、common800局部几何、原整mixed及相应全局预算。
 
-R20已推 `957cff9529a14548d549c122add8f7f3f48e7274`。GitHub评论secondary rate limit已退避，R19/R17/R14微分补/R20的SHA评论暂存，恢复后补发；研究和git推送继续。
+R20已推 `957cff9529a14548d549c122add8f7f3f48e7274`，R22已推 `7685d8dd1c9da13ed0f7feb1cd8a602fb98c0d5b`。20:36 UTC已以#52 comment 7391510435补发R19/R17/R14微分补/R20/R21/R22六项SHA。20:32–20:39终端502期间继续审证，恢复后补交。
 
 私库20:约18 UTC实际pull，20:24 UTC核读 `030de1de9f0e79dccda7a5f5913c495c7b656e0b`，根README差异空。
 
@@ -85,3 +87,7 @@ R20已推 `957cff9529a14548d549c122add8f7f3f48e7274`。GitHub评论secondary rat
 R21已推 `8c136ae8cbbd68e501aa720f491013150ab8c936`；R22仍为原矩阵局部结构结论。
 
 规则差异核验后的实际 pull 主线提交：`19bff4f54587f8ba29f3c6cb5ca1726542f3edf8`（根与题面无变化）。
+
+规则差异核验后的实际 pull 主线提交：`6853ac7b5e27be6c8a9caddfecd3ce412c3606a8`（根与题面无变化）。
+
+规则差异核验后的实际 pull 主线提交：`d84c166d130a98dbf34a0a7b1e43663996d0a78d`（根与题面无变化）。

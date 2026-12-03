@@ -57,3 +57,5 @@
 - **R21（已证明，中间结果）**：[同一原Kronecker子式的真实椭圆平移](results/R21-the-same-original-kronecker-pivot-under-elliptic-translation.md)。原完整列的竖直降低关系使外幂fiber次数仅O(N)；全部平移系数保ordinary双Vandermonde，惰素总分母O(m log(2+min(N,m)))，同一非零系数仍付二次预算。单moving row精确保原Δ为非零首斜率；原secondary为零只给局部functional的线性N高除性，未把它等同固定全局系数。
 
 - **R22（已证明，中间结果）**：[原mixed子式的准确平移和各投影的尖锐惰素半径](results/R22-original-mixed-minor-translates-and-sharp-projected-radii.md)。一个整限制族同时恢复整个真矩形及其全部有限Smith层；每条偶matching直线、每个非零tame投影和固定外幂的真实Lie半径均恰p^(−p/(p²−1))，无论usual bad与否。在同一R4大方阵内明确嵌入密度约1/p的模p²真block副本，保缺列损失；不把子矩阵整除推给完整行列式。
+
+- **R23（已证明，中间结果）**：[原signed中央对角的准确绝对斜率](results/R23-exact-absolute-slope-of-the-original-signed-central-diagonal.md)。j=p^h、m=(p+1)j时，真正rank-zero参考估值恰2v_p(j!)；两条原中央条目恰2v_p(j!)+r_(d,p)h+c_(d,p)。全精度双shift保真阶乘、原signed及全部Euler标记；usual无限也只改变此序列的对数修正。未推完整Δ估值上界。
