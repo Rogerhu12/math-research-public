@@ -6,8 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 03:55:34 UTC / b5dd85685c0d3547e278df4328561659d7a96cfb**。
 私库最近实际终端 pull 为 **2026-12-03 03:55:34 UTC / b99ed742469d59c2f5eb04ef7538c054e9412807**；QUEUE本会话2026-12-02进行中。
-native47005028442/job143936574758重试真成功：03:08:04/07/10/13四轮公pull，每NFF立rebase并核规，03:08:15 push d3e6fdd30f98b14ad1619d4c2ddcc5daff57ae82；art15681785947/1114/ZIPbc1604fd。首轮较03:04:32期限迟3m32，排队未冒pull。下次≤04:08:13 UTC。ARM143964012842私pull超时124/0公pull；main两重试排队，独立x64再试143991553056，排队不冒actual。
-根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
+native47005028442/job143991553056真成功：03:55:13、NFF立rebase03:55:15均核双规；03:55:17 push c6e80deaaa774100f745aeece8c24eb2926de7b1，art15684270054/1105/ZIP44eda702。本小时按期，下次≤04:55:15 UTC；旧03:08首轮迟3m32仍留archive。ARM143978046303私pull03:53:51超时124，失败后ed9根未变/0公pull；另ARM143996010287待返。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-the-whole-complement-and-five-more-material-steps.md)及其全部archive链保留旧哈希/失败/成本；open历史仍有效。active log-2026-12-03.md；旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含外时不相加。
 
 ## 完成标准
@@ -16,7 +15,7 @@ native47005028442/job143936574758重试真成功：03:08:04/07/10/13四轮公pul
 
 ## 新径向材料：两条真轴与完整XYZ
 
-**当前唯一新输入**：[共同正时钟](results/R938-one-common-positive-clock-for-two-physical-mirror-meridians-and-their-true-polar-traces.md)，腰R=.31/b=.21/平滑.04，严格A−B>.93=3R，厚闭面若实现则材比>.3。β/正g_j/单λ严格同满足两轴Gauss；六个位置/半径/时间矩线性、精确有限校正及满秩局部稠密已证，但不保证指定目标在正锥内。5c266/3070/3ff6 **run47030226461/job143992975211**，100+70eval后冻系数；只读fd53真端，负扇域/有向经线与纬线/真实曲率/共同H和新t均检查，真flat g_t/tt由实际m_u给出。尚queued，无全圈/厚度结论。
+**当前唯一新输入**：[共同正时钟](results/R938-one-common-positive-clock-for-two-physical-mirror-meridians-and-their-true-polar-traces.md)，腰R=.31/b=.21/平滑.04，严格A−B>.93=3R，厚闭面若实现则材比>.3。β/正g_j/单λ严格同满足两轴Gauss；六个位置/半径/时间矩线性、精确有限校正及满秩局部稠密已证，但不保证指定目标在正锥内。5c266/3070/3ff6 **run47030226461/job143992975211**，100+70eval后冻系数；只读fd53真端，负扇域/有向经线与纬线/真实曲率/共同H和新t均检查，真flat g_t/tt由实际m_u给出。[实际首返](notes/2026-12-03-the-first-common-clock-moves-the-old-obstruction-but-misses-the-true-entrance.md)：末5b23a29e，端误.0187956/κ限余−.208545/低扇覆盖−.195585；旧斜向已+.1066但未入选。summaryc211d592/art15683074971/ZIPf392661c。仅接同T/peak首次真全负片，不重同轴拟合。
 
 [完整纬线图](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)用一次固定端领、双真轴/两端二jet、唯一正长度根与真弧长标记使Guu=p²严格。debb16/e10dd给局部H=pCt⊥·k+p′、J=|Ct⊥|²−1，B_q=aH/p，整路径|B|≤πsup|H|/2及全Gram谱范数/rank；六真jet、λ′/λ″、反射C²和精确Jac/transpose均有。∫aH=0与每纬Δ缩放两依赖须消；显式曲率速度主符号幂零，不假设稳定径向初值。数值模块未冒连续区间证。exact接同新p的完整真负片与真fd53外环，不随意填两轴之间。
 
@@ -39,7 +38,7 @@ ce8真闭torus含2e45 Frenet带，D≤9651569049619/4398046511104、全O3材下.
 8862465：全补域J=0 iff完整规定相位可延Killing，含双rim通量/横period/C²。4bf全phase误差非同g精化。aefa/a87a真γ凸包改形保开放带/D不增，合选J/κ/法弦；重复特征值需全矩阵。90c475曲元/871ace全site误差保留。
 
 **[首次整个保护补域官返](notes/2026-12-03-actual-whole-protected-complement-harmonic-field-and-shape-adjoint.md)** 47019050952/job143955823958，9baa/597e/74a：复用def0外域，新真肩至±.015。24577顶/48770面全link与方向过，24,194全正则高度单叶；容量5.61888，两rim归一弱流.216–2.065。全叶Ω4.571018/指定窗必要log下1.523673，J3.622561；shape −.69327444与中心差合，+5e−5真降3.46684e−5仍远。summarye514d0c1/art15682293379/7623239/ZIP16236dc9；mesh f9dc6dde/H d3c81df8/force44a7c97d/全高1bf37fd9/改形f3b0914e。原外域H0重解，旧Ω6.336/J6.713是不同外域，不能混比。
-3a2265+a73c/fb057/61c12首joint只吃该真实H/force，真锚凸包/开放领/D不增，保完整U/C/master/对偶，可零重复接续。新几何才解其H；全曲率/法管仍须后证。8cee9 x64 guard47028226082/job143986355610已success，检测原完成后全部科学步骤skipped，0重复。外域旧mesh def0/H3e53/force9a3442dd的完整notes保留。
+3a2265+a73c/fb057/61c12首joint run47031033761/job143995657720只吃该真实H/force，真锚凸包/开放领/D不增，保完整U/C/master/对偶，可零重复接续。新几何才解其H；全曲率/法管仍须后证。8cee9 x64 guard47028226082/job143986355610已success，检测原完成后全部科学步骤skipped，0重复。外域旧mesh def0/H3e53/force9a3442dd的完整notes保留。
 
 ## 全物理材料与正G
 
