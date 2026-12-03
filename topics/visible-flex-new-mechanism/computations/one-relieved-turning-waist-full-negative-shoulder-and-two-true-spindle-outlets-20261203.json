@@ -15,11 +15,11 @@
     },
     {
       "path": "scripts/r938_read_a_registered_negative_shoulder_and_positive_spindle_as_one_closed_trial_position.py",
-      "blob": "d381eeea94c03c20b8db7100d6953251728d9ec5"
+      "blob": "c74323a628510edbacd2bf0ae88a30d7b3de54ce"
     },
     {
       "path": "scripts/r938_develop_one_full_negative_entrance_and_register_both_rims_of_the_single_spindle_bridge.py",
-      "blob": "77de729706245534bc3445738aab70bc6306ac07"
+      "blob": "31104833ca058d07f87ebd4623ba0161c70d3c0c"
     }
   ],
   "design": {
