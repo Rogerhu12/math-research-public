@@ -1,0 +1,120 @@
+name: Same-curve 0d6f physical shoulder and cap differential returns
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-980f70e5-joint-port-axes.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: topics/visible-flex-held-10pct/scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Bind the shared curve, geometry and current rules
+        run: |
+          set -euo pipefail
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/joint-rules" HEAD
+          git -C "$RUNNER_TEMP/joint-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/joint-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/joint-rules" pull --rebase origin main
+          test "$(git -C "$RUNNER_TEMP/joint-rules" rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git -C "$RUNNER_TEMP/joint-rules" rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          mkdir -p "$RUNNER_TEMP/port-0d6f"
+          S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+          P="$RUNNER_TEMP/port-0d6f"
+          Q="$S/parameters"
+          export S P Q
+          cat > "$RUNNER_TEMP/port-common.sh" <<'SH'
+          S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+          P="$RUNNER_TEMP/port-0d6f"
+          Q="$S/parameters"
+          J="$Q/keep-shared-shoulder/joint-988d-high-mode-guards.json"
+          R="$Q/keep-shared-cap/raw-100.json"
+          E="$Q/keep-shared-shoulder/equator-support.json"
+          F="$Q/keep-shoulder/fixed-target.json"
+          A="$Q/keep-shoulder/physical.json"
+          C="$Q/keep-shared-cap/joint-0d6f-high-mode-guards-cap.json"
+          G="$Q/null-original-returns/keep/annulus-final.json"
+          MODES=2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,64,66,68,70,72
+          watch_rules() {
+            python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/joint-rules" --baseline "$GITHUB_SHA" --topic "$TOPIC" --record "$P/rules-$1.json" -- "${@:2}"
+          }
+          raw=(node --max-old-space-size=10000 "$S/shared_raw_shoulder.cjs" --support "$E" --raw "$R" --fixed "$F" --physical "$A" --joint "$J" --linear-solver structured)
+          SH
+          source "$RUNNER_TEMP/port-common.sh"
+          sha256sum "$S/shared_raw_shoulder.cjs" "$S/measure_terminal_response.cjs" "$S/terminal_shoulder_axis_response.cjs" "$S/common_cap_spatial_guard_rows.cjs" "$J" "$R" "$E" "$F" "$A" "$C" "$G" > "$P/sources.sha256"
+      - name: Rebuild the accepted shape branch and its full K32 material edge
+        timeout-minutes: 75
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/port-common.sh"
+          watch_rules fixed12 "${raw[@]}" --equator fixed --order 12 --radial 145 --rays 256 --sub 3 --checkpoint "$P/fixed12-partial.json" --field "$P/fixed12-field.json" --out "$P/fixed12-check.json"
+          watch_rules free12 "${raw[@]}" --equator free --order 12 --radial 145 --rays 256 --sub 3 --warm-field "$P/fixed12-field.json" --checkpoint "$P/free12-partial.json" --field "$P/free12-field.json" --out "$P/free12-check.json"
+          watch_rules free32 "${raw[@]}" --equator free --order 32 --radial 440 --rays 1024 --sub 3 --seed "$P/free12-field.json" --checkpoint "$P/free32-partial.json" --field "$P/free32-field.json" --edge-jets "$P/free32-edge.json" --out "$P/free32-check.json"
+          node "$S/terminal_cone_signed_gap.cjs" "$P/free32-edge.json" "$P/signed-gap.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: genuine-0d6f-K32-${{ github.run_id }}
+          path: ${{ runner.temp }}/port-0d6f
+          retention-days: 90
+      - name: Differentiate all 58 original shape directions including both shoulder axes
+        timeout-minutes: 45
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/port-common.sh"
+          watch_rules shoulder58 node --max-old-space-size=10000 "$S/measure_terminal_response.cjs" "$J" "$P/free32-field.json" 440 "$P/response"
+          watch_rules cone58 node --max-old-space-size=10000 "$S/common_cone_tail_jacobian.cjs" "$P/free32-edge.json" "$R" "$J" "$E" "$P/response/shoulder-jac.json" "$P/response/cone-tail.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physical-0d6f-shoulder58-${{ github.run_id }}
+          path: ${{ runner.temp }}/port-0d6f/response
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Reproduce the cap and measure the common 58 shape and six polar directions
+        timeout-minutes: 130
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/port-common.sh"
+          mkdir -p "$P/cap"
+          watch_rules capdev deno run --allow-read --allow-write "$S/common_cap_cartesian_development.cjs" "$R" "$G" "$C" "$P/cap/development.json" 1152 256 4096
+          watch_rules cap58 deno run --allow-read --allow-write "$S/common_cap_spatial_guard_rows.cjs" "$R" "$G" "$C" "$P/cap/development.json" "$MODES" "$P/cap/response.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physical-0d6f-cap58-${{ github.run_id }}
+          path: ${{ runner.temp }}/port-0d6f/cap
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Increase the physical 0d6f shoulder order at unchanged material parameters
+        if: ${{ !cancelled() }}
+        timeout-minutes: 75
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/port-common.sh"
+          test -f "$P/free32-field.json"
+          mkdir -p "$P/order40"
+          watch_rules free40 "${raw[@]}" --equator free --order 40 --radial 550 --rays 2048 --sub 4 --seed "$P/free32-field.json" --checkpoint "$P/order40/checkpoint.json" --field "$P/order40/field.json" --edge-jets "$P/order40/edge.json" --out "$P/order40/check.json"
+          node "$S/terminal_cone_signed_gap.cjs" "$P/order40/edge.json" "$P/order40/signed-gap.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: genuine-0d6f-K40-${{ github.run_id }}
+          path: ${{ runner.temp }}/port-0d6f/order40
+          retention-days: 90
+          if-no-files-found: warn
