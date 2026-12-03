@@ -1,0 +1,32 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue only the actual fine-pad 80-degree K20 hand field to K24, refine the one failed same-field radial surface-peak axis, and independently receive the completed original H080 fixed/free archive after the primary solve.",
+  "source_parameters": [
+    "parameters/contact_F15_80deg_actual_K20_to_K24_4f20805d.json",
+    "parameters/contact_h080_fixed_free_returned_archive_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive",
+      "script": "contact_F15_80deg_K24_from_fine_contact_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_80deg_actual_K20_to_K24_4f20805d.json",
+        "--parent-plan-sha256",
+        "ce239547a759af2add02a5eb88b867bf3be1cb4ca9690100ca320ce9c503405c",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    }
+  ]
+}

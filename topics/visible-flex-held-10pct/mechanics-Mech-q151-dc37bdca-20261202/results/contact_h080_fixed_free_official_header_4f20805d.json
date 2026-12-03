@@ -1,0 +1,121 @@
+{
+  "schema": "q151-completed-native-held-archive-header-v1",
+  "source": {
+    "run": "46926975423",
+    "case": "contact-h080-fixed-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/run.json",
+    "receipt_sha256": "3c11715b4c6ebeb92d3a08228b7bb814cc463c1d6668b38e73fc15ea7572f57d",
+    "artifact_id": 15722124435,
+    "zip_sha256": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd"
+  },
+  "job": 143624525752,
+  "zip_bytes": 1334806,
+  "official_run_bytes": 3734,
+  "wrapper_bytes": 1927,
+  "wrapper_sha256": "c8179d6a6a698b4ad1b43b213de25f6c115cee6c230e4527534846abb81eb535",
+  "wrapper": {
+    "request": {
+      "cycle_args": [
+        "--h",
+        "0.8",
+        "--gap",
+        "fixed",
+        "--end",
+        "free",
+        "--nr",
+        "16",
+        "--nt",
+        "128",
+        "--K",
+        "12",
+        "--M",
+        "8",
+        "--contact-radial",
+        "48",
+        "--contact-angular",
+        "1536",
+        "--penalty",
+        "128",
+        "--step",
+        "5",
+        "--gtol",
+        "2e-5",
+        "--maxiter",
+        "2000",
+        "--restarts",
+        "3",
+        "--stability",
+        "all"
+      ],
+      "mode": "cycle",
+      "replay_from": null,
+      "driver_sha256": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+      "readback_nr": 24,
+      "readback_nt": 128,
+      "readback_order": 4,
+      "source_knots": false,
+      "hotspot_rounds": 2,
+      "replay_stability": "all",
+      "wrapper_sha256": "59c7c8500a48c4163c43ad2674773e3bb74fa02c3fe87f5875ed5b7fa06f2b5a"
+    },
+    "github_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "stage": "done",
+    "status": "completed",
+    "loaded_count": 145,
+    "releases_saved": 8,
+    "releases_without_saved_coefficients": 0,
+    "original_model_source_sha256": {
+      "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+      "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    },
+    "cycle_sha256": "4baf5993db0f65e6a44cb81e4a1404e64697baca194b2305ee4f1b6462815d0d",
+    "state_archive_sha256": "d956121528c93d35a44068bafd5f7713df2af3af9d85041e889625efc1f34538",
+    "planned_readbacks": 153,
+    "completed_readbacks": 153
+  },
+  "registered_members": {
+    "contact_run.json": {
+      "bytes": 1927,
+      "sha256": "c8179d6a6a698b4ad1b43b213de25f6c115cee6c230e4527534846abb81eb535"
+    },
+    "cycle.json": {
+      "bytes": 564251,
+      "sha256": "4baf5993db0f65e6a44cb81e4a1404e64697baca194b2305ee4f1b6462815d0d"
+    },
+    "readback.csv": {
+      "bytes": 100231,
+      "sha256": "b8444b46f3ac308b98042c76117c19e491df255e0a61f1f8edf0a83e992c2f2e"
+    },
+    "readback.json.gz": {
+      "bytes": 288211,
+      "sha256": "1590280281b3e69c91f54d31cd96dcc436c2dca04c3bb89dafb83a162a52d7a4"
+    },
+    "states.npz": {
+      "bytes": 876064,
+      "npy_raw_payload_sha256": {
+        "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+        "d.npy": "270d7c32555268f578b5c79e665937b2bbe3eee44f88a39c5961c9ce3982a1eb",
+        "metadata.npy": "772a8695b06948898b6d0ee186e554271e85afd73e9e2c6fcb51d7eb1eecd805",
+        "release_d.npy": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+        "release_from_index.npy": "0a14c4ee361a837839909d5931bae0cc8a4e2792f009c3736ac263e3f7b0c2e0",
+        "release_hand.npy": "f009323cd6e3dadaea063de6086addb9e741ca228f9812ba12581a2c03dcc195",
+        "release_rotvec_rad.npy": "4514be0edb24b71d396a8f4ec75e870792d662bf31a0055a42ad71693ddad32e",
+        "release_shift_mm.npy": "d3efc098cd7a6c6e24b5d2fc5fc08338afff24e098f4e0bab1eab03bffad1111",
+        "release_x.npy": "861ddcddfe7cb659f1d566d195dda24ef55995b328edfd02f3c57692ce0ded64",
+        "theta_deg.npy": "8f4e65af064d59b5375279fd4edffa2547dddbac2ec66aa8f5fdd93c23eb13a7",
+        "x.npy": "2a5b8e56308ca48c0795e73819a8552dd772c596a6814f3dd8c685596e2893b6"
+      },
+      "sha256": "d956121528c93d35a44068bafd5f7713df2af3af9d85041e889625efc1f34538"
+    },
+    "trace.csv": {
+      "bytes": 158822,
+      "sha256": "f84539bb7597bdbf376797db00f4f399d11243fcd16d36b40222de938ae45492"
+    }
+  },
+  "scope": "Official run and wrapper only. The native producer recorded 145 loaded, 8 saved releases, zero releases without coefficients, and 153 completed readbacks. The independent archive job will reproduce release selection, member hashes, row counts, work, forces and separate adjacent physical checks from the registered ZIP."
+}
