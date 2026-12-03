@@ -2,6 +2,8 @@
 
 Consider the marked cap \(0\le r\le R_b<\pi/2\) with intrinsic metric \(S^2(dr^2+\sin^2r\,du^2)\), \(S>0\). Put \(s_b=\sin R_b,\ c_b=\cos R_b,\ P=S s_b,\ a=\tan R_b\). The world shape convention is \(dN=\mathcal S\,dX\); convex caps use the normal for which the shape operator is positive. The transverse material unit vector \(f\) points *towards* the pole. At the rim an incoming isometric annulus on the same first-form two-jet supplies \(\ell=\langle\mathcal Se,e\rangle,\ m=\langle\mathcal Se,f\rangle\), where \(e\) is the increasing angular unit direction. An exact cap must have \(n=(S^{-2}+m^2)/\ell\). In particular \(\ell>0\) is required in the positive choice of normal. These data can vary with the pose even when the entire polar metric stays fixed.
 
+The [existing convex Dirichlet construction](R938-a-global-convex-disk-and-the-annular-area-needed-to-close-the-true-static-waist.md) proves existence and uniqueness for arbitrary smooth Dirichlet data on the gnomonic disk by the Caffarelli–Nirenberg–Spruck theorem and gives the scalar exact matching condition at unit scale. The [full-shear result](R938-the-full-shear-determines-the-positive-round-disk-and-its-largest-curvature-is-on-the-rim.md) gives a different boundary parametrization near each positive disk. The quantitative identities (4)–(6) below give the error of the two shape components themselves and an exact all-mode projection on which the Dirichlet disk is unchanged. The annular realization at the end preserves both Codazzi equations and identifies its separate Gauss error.
+
 ## Reconstruction on the material unit sphere
 
 The vector \(\zeta=(\sin r\cos u,\sin r\sin u,\cos r)\) in the following formulas belongs to an **auxiliary** copy of the unit sphere. It is neither the unknown world position \(X\) nor its Gauss map \(N\). Let \(g_1\) be its unit round metric. Identifying tangent vectors by the obvious constant rescaling between \(S^2g_1\) and \(g_1\), set \(B=S\mathcal S\). The desired Gauss–Codazzi equations for the cap are that \(B\) be symmetric and positive, \(\det B=1\), and \(B\) be Codazzi for \(g_1\).
@@ -48,6 +50,58 @@ Thus the single function (3) vanishes identically if and only if the entire posi
 If the annulus itself has determinant error, its own Gauss discrepancy divided by its \(\ell\) must be added. A nonintegrable proposed first or second form is not yet a source of a world pose.
 
 For an actual annular immersion align its rim position and orthonormal frame with the actual disk at one label by one Euclidean isometry. In an orthonormal moving frame, the angular connection depends on the same metric coefficient \(p'\) on both sides, and its other two entries depend on \(P\ell,Pm\), with their skew partners. It follows from uniqueness for this ordinary differential equation that exact (4) with \(d=0\) matches every world frame and position on the **entire original labelled rim**. The common metric two-jet, the determinant and the full second form give all spatial two-jets. This yields a local \(C^2\) closed seam, with no separate meridian-dependent registration. For quantitative comparison define \(E=(d^2+(d'/c_b)^2)^{1/2}\). The operator norm of the difference of the two skew angular connection matrices is \(E\). Orthogonal variation of constants bounds the frame difference by \(\int_0^u E(v)\,dv\) and the position difference by \(P\int_0^u (u-v)E(v)\,dv\). Each integral follows a chosen oriented arc from the alignment label; a reversed arc can be used as well. These bounds apply to real isometries with common first form. For trial Cartesian maps one must also measure their own Gram and connection errors.
+
+## Exact all-mode projection with one Dirichlet solve
+
+For any smooth periodic real \(\lambda(u)\) transform the incoming traces by
+\[
+  (\ell,m)\longmapsto(\ell+\lambda,m-\lambda'/c_b).                     \tag{6}
+\]
+In (2) the change of \(Z_b'\) is exactly the derivative of \(-P\lambda f/c_b\), including its third component. Choose the auxiliary translation so this is the change of \(Z_b\). It is perpendicular to \(\zeta\), so **the entire Dirichlet function \(b\) and its positive solution \(U\) stay fixed**. Its horizontal radial component increases by \(P\lambda\); consequently \(d_{\rm new}=d-P\lambda\) identically. Taking \(\lambda=d/P\) gives precisely the actual two boundary shape entries of that same disk, at every angle and Fourier frequency, in one operation. Applying the transformation to the new traces again gives zero correction. The other gauges in (2) give the same result. This is an exact nonlinear projection on the space of pairs, since the original computation of \(d\) is nonlinear, though (6) acts affinely along its fibers. It generalizes the constant-mean correction. If the data are smooth with the three periods zero, the existing arbitrary-boundary Dirichlet theorem supplies \(U\) even for distant inputs. Curvature and embedding margins for such distant inputs require actual estimates. The local Hölder construction and uniform thickness near the spindles are given below.
+
+### Two universal radial profiles implement this projection on the annular Codazzi equations
+
+Write \(L=p\ell,\ M=p^2m,\ N=pn\) on a bridge \([a_0,B_*]\), with \(p\in C^2,\ p>0,\ p(B_*)=P,\ p'(B_*)=-c_b\). Here the scalar \(N\) in this paragraph is a scaled normal curvature, not the world unit normal. Define \(\gamma=p'/p\). In these variables Codazzi is linear at fixed material:
+\[
+ M_\rho=N_u,\qquad L_\rho=M_u/p^2+\gamma N .
+\]
+Fix any open collar \((a_0,B_*)\) in which a correction is allowed. Choose smooth radial \(F,G\), vanishing on a neighborhood of \(a_0\), with
+\[
+ (F,F')(B_*)=(1,0),\quad (G,G')(B_*)=(0,1),\qquad
+ \int_{a_0}^{B_*} H/p^2=0,\quad \int_{a_0}^{B_*}\gamma'H=0
+ \quad(H=F,G).
+\]
+To construct them, start with cutoff extensions of \(1,\rho-B_*\) near \(B_*\). On the whole open correction collar the ratio of the moment weights is the continuous function \(p^2\gamma'=p p''-(p')^2\). If this ratio is constant the two moments are dependent; one compact interior bump of nonzero \(p^{-2}\)-moment corrects each extension. Otherwise two disjoint positive interior bumps supported where the ratio lies in disjoint intervals give an invertible moment matrix, since the ratio of the two integrals for each bump is its weighted average. Subtract the resulting linear combinations. This imposes no endpoint condition beyond those specified and remains valid across \(C^2\) joins of the material. A very ill-conditioned pair of regions can enlarge the profiles; their sizes must be measured.
+
+At the chosen far end define
+\[
+ b_1(u)=-P^2\lambda(u)/c_b,\qquad
+ b_2(u)=P[n_{\rm disk}(u)-n_{\rm old}(B_*,u)],\qquad
+ n_{\rm disk}=\frac{S^{-2}+(m-\lambda'/c_b)^2}{\ell+\lambda}.
+\]
+The positive Dirichlet solution guarantees \(\ell+\lambda>0\) for the projected traces; the formula for \(n_{\rm disk}\) here uses the selected \(\lambda=d/P\). For \(H=F,G\) put \(I_H(\rho)=\int_{a_0}^{\rho}H/p^2,\ J_H(\rho)=\int_{a_0}^{\rho}\gamma H'\).
+Set
+\[
+ \begin{split}
+ \delta N&=b_1 F'+b_2 G',\\
+ \delta M&=b_1' F+b_2' G,\\
+ \delta L&=b_1''I_F+b_2''I_G+b_1J_F+b_2J_G .
+ \end{split}
+\]
+These are identities for smooth angular data. Differentiation proves both homogeneous Codazzi equations with zero left data. At \(B_*\), the two \(I\)'s vanish, and integration by parts gives \(J_F=\gamma(B_*)=-c_b/P,\ J_G=0\). Hence the complete final change is
+\[
+ (\delta\ell,\delta m,\delta n)(B_*)=(\lambda,-\lambda'/c_b,n_{\rm disk}-n_{\rm old}).
+\]
+All three terminal shape entries exactly equal the actual positive polar disk; every original trace prior to the allowed collar is preserved. The two radial profiles work simultaneously on every angular mode. Their simple form uses second angular derivatives of \(b_1,b_2\) in the interior and does not assert a derivative-free norm bound.
+
+This projection need not pay Gauss inside the collar. With \(\Delta\ell=\delta L/p,\ \Delta m=\delta M/p^2,\ \Delta n=\delta N/p\), its new signed Gauss residual is exactly
+\[
+ {\cal R}_{\rm new}={\cal R}_{\rm old}
+       +n\Delta\ell+\ell\Delta n-2m\Delta m+
+         \Delta\ell\,\Delta n-(\Delta m)^2,\qquad
+ {\cal R}_{\rm old}=\ell n-m^2+p''/p.
+\]
+It vanishes at the matched rim when \(K(B_*)=S^{-2}\). Its values at every interior latitude, the monodromy of an attempted development and its physical geometry must be checked. For example, the \(L^\infty\) cost in \(\delta L\) is bounded by the sum of \(\|b_i''\|_\infty\|I_{H_i}\|_\infty+\|b_i\|_\infty\|J_{H_i}\|_\infty\); the other two costs are read directly from the first two displayed lines. Only a genuine Gauss–Codazzi solution supplies the annular isometry needed for the spatial gluing conclusion. Alternatively, a separately constructed trial position has its own Gram, seams and thickness to evaluate.
 
 ## Noncongruent neighborhood of complete positive receivers
 
