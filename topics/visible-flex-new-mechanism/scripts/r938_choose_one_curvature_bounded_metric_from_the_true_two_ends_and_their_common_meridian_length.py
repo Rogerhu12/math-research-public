@@ -118,17 +118,24 @@ def base_margins(L,n,K):
 
 class Reference:
     def __init__(self,hard,L,radial_paces,extra):
-        self.h=hard;self.L=L;self.pace=np.asarray(radial_paces);self.extra=np.asarray(extra)
+        self.h=hard;self.L=L;self.extra=np.asarray(extra)
         self.basic=np.asarray(controls(hard.ends,L))
-        self.accum=np.r_[0,np.cumsum(self.pace)/len(self.pace)]
-        self.length=hyp=(hard.B-hard.A)*self.accum[-1]
-        if abs(hyp-L)>1.e-11:raise ValueError('Material pace has wrong total meridian arclength')
+        # The exact antiderivative coefficients below, together with the actual analytic
+        # endpoint jets, define the reference. The arrays only evaluate it in binary64.
+        self.pace_exact=tuple(map(Q,radial_paces))
+        D=Q.from_float(float(hard.B))-Q.from_float(float(hard.A))
+        accum=[Q(0)]
+        for c in self.pace_exact:accum.append(accum[-1]+c/len(self.pace_exact))
+        if D*accum[-1]!=Q.from_float(float(L)):raise ArithmeticError('Incorrect exact meridian length')
+        self.accum_exact=tuple(c/accum[-1] for c in accum)
+        self.pace=np.array(self.pace_exact,float);self.accum=np.array(self.accum_exact,float)
+        self.length=L
         self.Kcap=8.
 
     def middle(self,t):
         x=(np.asarray(t)-self.h.A)/(self.h.B-self.h.A)
         lam=bern(x,len(self.pace)-1)@self.pace
-        s=bern(x,len(self.accum)-1)@self.accum/self.accum[-1]
+        s=bern(x,len(self.accum)-1)@self.accum
         p=bern(s,5)@self.basic+bern(s,len(self.extra)-1)@self.extra
         return lam,p,s
 
@@ -184,7 +191,7 @@ def choose(groups,original_labels,left,right,hard,op):
     Dr=Q.from_float(float(hard.B))-Q.from_float(float(hard.A));Lq=Q.from_float(L)
     mid=(9*Lq/Dr-6)/3
     if mid<=0:raise ValueError('Chosen material pace loses positivity')
-    pace=[1.]*3+[float(mid)]*3+[1.]*3
+    pace=[Q(1)]*3+[mid]*3+[Q(1)]*3
     ref=Reference(hard,L,pace,np.zeros(n+1));_,p,s=ref.middle(ts);B=bern(s,n)[:,3:-3]
     basis=np.eye(n+1)[:,3:-3];v=basis.shape[1]
     E=np.eye(n-1);elev=np.asarray([elevate([Q(int(z)) for z in row],n) for row in E],float).T
@@ -210,6 +217,8 @@ def choose(groups,original_labels,left,right,hard,op):
     ref=Reference(hard,L,pace,extra)
     report.update(selected_length=L,selected_mirror_windows=arms,exact_positive_middle_pace=str(mid),
         exact_K_budget=8,exact_control_margins=list(map(str,proof)),numeric_analytic_terminal_jets=hard.ends.tolist(),
-        radius_correction=extra.tolist(),pace_coefficients=pace,profile_LP_status=int(sol.status),
+        radius_correction=extra.tolist(),pace_coefficients_float=ref.pace.tolist(),profile_LP_status=int(sol.status),
+        exact_pace_coefficients=list(map(str,ref.pace_exact)),exact_normalized_arclength_coefficients=list(map(str,ref.accum_exact)),
+        exact_arclength=str(Lq),intrinsic_scope='The continuous metric uses these rational pace coefficients and the true analytic endpoint jets in the six previous certified intervals. Numerical values use archived series, a root and quadrature. The curvature certificate covers the entire endpoint interval box independently of these evaluations.',
         support_hypothesis='Finite registered ends at matching true labels, unit meridian headings and curvature-bounded spherical tangent travel; mirror paths use curvature-bounded planar arcs and positive dwell times. This does not construct the full bridge.')
     return ref,report
