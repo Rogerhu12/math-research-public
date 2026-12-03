@@ -48,6 +48,11 @@ jobs:
           git archive "$freeze" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" "$donor" topics/visible-flex-held-10pct/scripts | tar -x -C "$RUNNER_TEMP/frozen"
           echo "NUMERIC_SHA=$freeze" >> "$GITHUB_ENV"
           echo "FROZEN=$RUNNER_TEMP/frozen/$TASK_DIR" >> "$GITHUB_ENV"
+          original_rules="$(git rev-parse "$GITHUB_SHA:README.md")"
+          git fetch --depth=1 --filter=blob:none --no-tags origin main
+          pubmain="$(git rev-parse FETCH_HEAD)"
+          test "$original_rules" = "$(git rev-parse "$pubmain:README.md")"
+          git switch --detach "$pubmain"
       - name: Recover the L48 artifact and physical data
         env:
           GH_TOKEN: ${{ github.token }}
