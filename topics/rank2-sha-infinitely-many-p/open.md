@@ -12,6 +12,8 @@
 
 [R1094](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md) 已给原最小非零平方自由步数=usual余秩−1；若原Div余秩2，真实三素类阻止所需重复矩下降。不得免费迭代高矩、以目标商非零替代指定向量，或以固定 p 的辅助素密度代研究 p 无穷。
 
+[R1098](results/R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md) 已将每个固定 m 的全部原射线证书化为有限预选 F_(t²) 中真实单位的幂余阶。下一输入可用同一完整原函数在有限带标超奇异顶点的值，但必须保源处实际 CM Cartan 角 j(C)；单顶点非零或无权 Hecke 混合不等于原一射线非零。固定有限 t 无法探测 p∤∏(t+1)。
+
 ## 原超奇异低阶候选已排除
 
 已证明：原 E137 的完整混合函数 K 对所有充分大 p≡3 mod4 满足 [z^p]K≡[z^(2p−1)]K≡0 modp。先前单Fricke、全二步树角、P¹留数和绕行首p商中等价的低阶单位判据，均不能在充分大惰素数给出所需实例；旧文的条件比较公式保留，非零频率问题由此消去，主目标并未完成。证明来自每一极小global列的实际finite local row与完整Coleman Γ作用，见[全低系数消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。新的原整读数是 R_p=[z^(2p)]K2+2Bp[z^p]K；Bp估价−1，必须保Kp/p，bad维至少4迫R_p≡0，rank2下未自动消失。继续原全标记的更高读数及真实双Γ方向，不把辅助单位或抽象det当非零。

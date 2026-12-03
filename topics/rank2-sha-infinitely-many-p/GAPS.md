@@ -80,3 +80,8 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 [R1096](results/R1096-the-complete-prime-power-reverse-axis-and-all-intermediate-point-norms.md) 已完成任意 n=p^m 的原反向纯轴、全整点格和每个中间域的实际点范数，指定 z₀ 的 norm-kernel 类为零。该范数只说明相对 norm-zero 点全可提升，原基域点分量仍严格按扩张次数缩放。原 bad usual 假设未被排除；下一来源必须落在原基域可除 Ш 的非零范数或完整实际角和，不得把变维数辅助阿贝尔簇的类代为本题无穷素数结论。
 
 [R1097](results/R1097-the-entire-usual-splitting-kernel-of-the-two-difference-morphism.md) 的完整 Z/n² 通常分裂核与 period=index 属于随 n 变化的 A=ker(B²→D)。两个实际椭圆推前及其阶 n 共同核已算清；这些类的存在和旧 bad 假设相容，当前不将其列为主目标的成功素数。
+
+
+## 原整数阶的固定有限域读取
+
+[R1098](results/R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md) 对固定 m 用有限预选惰 t 的实际单位剩余读取全部原整数幂阶，省去随 ℓ 变化的辅助域或理想分解。所欠仍是这些指定读数在无界 m 素部上非零；每个固定 t 的原有限局部像被 t+1 杀死。测试目标有限、可显式求值和某个顶点非平凡均不证明原角权全和非零。
