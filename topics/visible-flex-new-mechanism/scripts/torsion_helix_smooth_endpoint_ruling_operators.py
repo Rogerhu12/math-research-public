@@ -1,6 +1,6 @@
 """Analytic material derivatives for the genuine endpoint-controlled ruling profile."""
 import numpy as np
-from scipy.special import expit, logsumexp
+from scipy.special import expit, gamma, gammainc, logsumexp
 from numpy.polynomial.legendre import leggauss
 
 
@@ -106,6 +106,70 @@ class Profile:
                     endpoint_residual=float(ints[-1,0]-Z), minimum_height_margin=float(min(Z-lo_height,hi_height-Z)),
                     actual_angular_height_derivative=float(ints[-1,2]),sampled_planar_peak=float(np.max(abs(qt))))
         return shape,info
+
+
+def positive_gate(value, first, second, width):
+    """C2 gate with a fixed open buffer where the candidate is identically absent."""
+    if value<=width:
+        return np.array([0.,0.,0.])
+    if value>=2*width:
+        return np.array([1.,0.,0.])
+    t=(value-width)/width
+    v=t*t*t*(10+t*(-15+6*t))
+    d=30*t*t*(1-t)**2/width
+    dd=60*t*(1-t)*(1-2*t)/(width*width)
+    return np.array([v,d*first,dd*first*first+d*second])
+
+
+def gate_product(gates):
+    v,d,dd=1.,0.,0.
+    for a,b,c in gates:
+        v,d,dd=v*a,d*a+v*b,dd*a+2*d*b+v*c
+    return np.array([v,d,dd])
+
+
+def endpoint_gate(profile, b, bs, bss, Z, Zs, Zss, time_width, height_width):
+    """All factors are true endpoint functions; their two s derivatives use no angular stencil."""
+    k,d=profile.k,profile.d
+    guards=[]
+    for sign in (-1,1):
+        guards.append(positive_gate((d+sign*b/k)/2-profile.eta,sign*bs/(2*k),sign*bss/(2*k),time_width))
+        # The tangent ceiling at a tent maximum is dimensionless; convert
+        # the fixed transverse guard width into the same units.
+        guards.append(positive_gate(1-(k*d+sign*b)/2,-sign*bs/2,-sign*bss/2,k*time_width))
+    if gate_product(guards)[0]==0:
+        return np.zeros(3)
+    _,_,weight,fields=profile.quadrature(b,np.array([d]))
+    for sign,lam in ((1,0.),(-1,1.)):
+        I,Ib,_,Ibb,_,_=np.sum(profile.integrands(fields,lam)*weight[...,None],axis=(0,1))
+        guards.append(positive_gate(sign*(Z-I),sign*(Zs-Ib*bs),
+                                    sign*(Zss-Ib*bss-Ibb*bs*bs),height_width))
+    return gate_product(guards)
+
+
+def bounded_height(shape):
+    """Fixed real scalar saturation with range inside the already proved open tube."""
+    edge,scale=.0421,.003
+    z=shape["z"]
+    t=np.maximum(0.,abs(z)-edge)/scale
+    tt=t**4
+    gp=np.exp(-tt)
+    gpp=-np.sign(z)*4*t**3*gp/scale
+    znew=np.where(t>0,np.sign(z)*(edge+scale*gamma(1/4)*gammainc(1/4,tt)/4),z)
+    out=dict(z=znew,zs=gp*shape["zs"],zt=gp*shape["zt"])
+    for a,b,c in (("zs","zs","zss"),("zs","zt","zst"),("zt","zt","ztt")):
+        out[c]=gp*shape[c]+gpp*shape[a]*shape[b]
+    return out
+
+
+def angular_blend(old,new,gate):
+    a,ad,add=gate
+    out={k:(1-a)*old[k]+a*new[k] for k in old}
+    dz=new["z"]-old["z"]
+    out["zs"]+=ad*dz
+    out["zss"]+=2*ad*(new["zs"]-old["zs"])+add*dz
+    out["zst"]+=ad*(new["zt"]-old["zt"])
+    return out
 
 
 def open_collar(old,new,t,length,d0,m):
