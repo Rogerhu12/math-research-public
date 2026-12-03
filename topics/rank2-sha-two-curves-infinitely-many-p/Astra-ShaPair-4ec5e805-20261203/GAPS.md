@@ -182,3 +182,9 @@ R13 对两条原曲线的充分大惰p，在每个h证明原完整Robert系统�
 因此通常主部有限 iff 存在h、某单辅助素数原导数非零；与R2032是见证存在性的等价，未断言同h两个Fitting理想相同。仍须证明至少一条曲线有无穷研究p见证。全KS模自由一维或高权原始性不保证指定第一层分量非零；三个主缺口不变。
 
 2026 Sano四篇来源增量与BSS II正式发表状态见 notes/literature-sano-20261203.md。其非CM满像主定理、保留的L值/调节子非零前提均未支付本题覆盖。
+
+## R14：辅助q选择已由原已知点支付
+
+实际权一Robert KS在每个有限深度真为基；对四个固定已知有理点规定的共同Kummer–Chebotarev类，每个辅助q的单个原导数已取得该曲线全部J_h。事前选q不使用未知Sha类。若原取值p估价为v<h，则原通常主部有限，且log_p|Sha[p∞]|=v−r，r为全MW格在原局部点格中的指数估价。
+
+这未提供无穷研究p的任何非零，不能把Chebotarev辅助q的正密度误当研究p的正密度。BB2509.13894v2的秩零TNC确可保原投影order与模p^h增广；准确对象接口与尚欠reader非零见 notes/literature-bullach-burns-original-order.md。

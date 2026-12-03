@@ -25,3 +25,5 @@
 - **R12（已证明）**：[完整 beta 插值与真实 Mellin 阶的有限证书](results/R12-complete-beta-interpolation-and-finite-certificate-for-the-original-mellin-order.md)。完整权盘收敛、全部正权尾、负权原signed积分、五位系数界与两层精度均明确；无限见证仍未证。
 
 - **R13（已证明）**：[原 Robert 单辅助素数导数与第一 fine Fitting 理想](results/R13-original-robert-one-prime-derivatives-and-the-first-fine-fitting-ideal.md)。高权实际系统的原始性降回原权一，所得取值理想逐h等于 Fitt₁(Y₁/p^h)；某层某单素导数非零与原通常主部有限等价，跨p非零仍未证。
+
+- **R14（已证明）**：[原 Robert 系统整生成与事前共同辅助素数](results/R14-primitive-robert-system-and-one-prescribed-joint-kummer-prime.md)。每个有限深度的原系统为基；同一四点 Chebotarev 类中的每个辅助q都分别取得两原第一Fitting理想。原导数一旦非零，其取值估价减MW局部格指数给通常主部精确阶；未证研究p的无限见证。
