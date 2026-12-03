@@ -39,3 +39,5 @@ signed angular transport已与真实世界逐点核，完整链Jac~1e-9；[世�
 所有Dsample是下界、pair半径是reach上界；支撑/κ样本不是全域证。唯一总缺口仍为真正完整闭族的全部20%/10%及同g整域精化；按实际输出更换输入继续，不以本H收尾。
 
 [R1305严格排除](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)已登记：真实Arb+完整局部证明，不复做同一原g/原平面腰的厚度搜索。下一固定g输入改用有曲率余量的新真实腰，实际全肩与真帽继续。API规则基准b43b6f1f22aa0cdbd2c2a4aec0b84f46bf901f59，两README无变化。
+
+[实际曲率矩阵约束](notes/2026-12-04-bbc97128-curvature-constrained.md)已接完整freecap/design26原图，以当前正交框的κg±II含法向变分，先实测Jac再解受限QP/密审真实试步；半径/材料/支撑同付。只3次新结构步，不重跑旧纯度量loss。API规则基准950f2ff324800f0d107f2d7799bfdfe8e8d3720d，无README变化。
