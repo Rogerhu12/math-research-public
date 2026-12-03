@@ -1,0 +1,771 @@
+{
+  "analysis_run": "local-c813950b-20261203T000203Z-curves2355",
+  "source_ref": "2cd2a4688909b7be04a9e60ba7fb806ff87b35d1",
+  "data_ref": "7adf174b51663279a26d59e76d51b4996bb598ba",
+  "helper_sha256": "cc52f77230084861ee6d64b1c2209d58f34ef8af1d3d524e2245065de98e0d09",
+  "request_sha256": "907dc1ded0eafcf5185f0807b9279a6e20368712fa73720de53bbb45eb864d3d",
+  "fixed_receipts": {
+    "46932471762/H150-h010_P-F24-L12x16_a30_from_A.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h010_P-F24-L12x16_a30_from_A.json",
+      "sha256": "d92432ebdaf8ef4c7bc5a27c1fd038b28249f41bf0b7df71965737371e994bc7",
+      "run_manifest_sha256": "b31fb6bca21e1ea99909759f95cd1cc5dbd0ed9e77d572acbd5b0ebcd1612ba3",
+      "mesh": {
+        "name": "P-F24-L12x16",
+        "order": 1,
+        "n_meridian": 12,
+        "n_angular": 16,
+        "quad": 4,
+        "source_stride": 8,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h010_P-F24-L12x16_a30_from_B.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h010_P-F24-L12x16_a30_from_B.json",
+      "sha256": "d1e86da8f7bdaacaac5243697d2d42399b8a4975db379a565d2b0eaef3df0331",
+      "run_manifest_sha256": "b31fb6bca21e1ea99909759f95cd1cc5dbd0ed9e77d572acbd5b0ebcd1612ba3",
+      "mesh": {
+        "name": "P-F24-L12x16",
+        "order": 1,
+        "n_meridian": 12,
+        "n_angular": 16,
+        "quad": 4,
+        "source_stride": 8,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h010_P-F24-L24x32_a0_from_A.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h010_P-F24-L24x32_a0_from_A.json",
+      "sha256": "5568f21065ca64dca5cb0907757c270e85592b557432f37b175b39773a9065a9",
+      "run_manifest_sha256": "086d951b62865f55e4b30aa819459a7be515d4f7a525601ffcca8e00a5643406",
+      "mesh": {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h010_P-F24-L24x32_a0_from_B.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h010_P-F24-L24x32_a0_from_B.json",
+      "sha256": "74b1e30328bdd4c0f8f2ddd2230218a3ec83d914747cdb8c5f7bfa5ae07cc6d1",
+      "run_manifest_sha256": "086d951b62865f55e4b30aa819459a7be515d4f7a525601ffcca8e00a5643406",
+      "mesh": {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h010_P-F24-L24x32_a30_from_A.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h010_P-F24-L24x32_a30_from_A.json",
+      "sha256": "b8caa122106c7da7e8bf02c353e2a00bab98179148b2a372eb9a9847537feadc",
+      "run_manifest_sha256": "806ff78074ef633d4d9a3f4fa85622b068307e4f29a204ec05edd7d336e21ae6",
+      "mesh": {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h010_P-F24-L24x32_a30_from_B.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h010_P-F24-L24x32_a30_from_B.json",
+      "sha256": "3dbc283db928e9aabe8e54f4c50ec54a9151b999a53260036c09b5a1ef608f63",
+      "run_manifest_sha256": "806ff78074ef633d4d9a3f4fa85622b068307e4f29a204ec05edd7d336e21ae6",
+      "mesh": {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h060_P-F24-L12x16_a90_from_A.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h060_P-F24-L12x16_a90_from_A.json",
+      "sha256": "021da9186e6f658f036f22486cde8e444167388315308d93874229732df66672",
+      "run_manifest_sha256": "7b2413aa9a131e76e0919412ef5de5ad405db878ca70b983d8a9f5e7d7cb06af",
+      "mesh": {
+        "name": "P-F24-L12x16",
+        "order": 1,
+        "n_meridian": 12,
+        "n_angular": 16,
+        "quad": 4,
+        "source_stride": 8,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h060_P-F24-L12x16_a90_from_B.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h060_P-F24-L12x16_a90_from_B.json",
+      "sha256": "fc0b9e18ce1f7b955980f72b11a656de5006f9444b12169d78211544f03c09b5",
+      "run_manifest_sha256": "7b2413aa9a131e76e0919412ef5de5ad405db878ca70b983d8a9f5e7d7cb06af",
+      "mesh": {
+        "name": "P-F24-L12x16",
+        "order": 1,
+        "n_meridian": 12,
+        "n_angular": 16,
+        "quad": 4,
+        "source_stride": 8,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h060_P-F24-L24x32_a30_from_A.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h060_P-F24-L24x32_a30_from_A.json",
+      "sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+      "run_manifest_sha256": "01db899917ee334cfe227ed762c5446ee034ed6e55c4dc9662cdc3dd5be5ba5e",
+      "mesh": {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h060_P-F24-L24x32_a30_from_B.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h060_P-F24-L24x32_a30_from_B.json",
+      "sha256": "cbb48b46d30d734d16d60cc38f7cce36595094aec6730c8d99d8e41508c6d334",
+      "run_manifest_sha256": "01db899917ee334cfe227ed762c5446ee034ed6e55c4dc9662cdc3dd5be5ba5e",
+      "mesh": {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h060_P-F24-L24x32_a90_from_A.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h060_P-F24-L24x32_a90_from_A.json",
+      "sha256": "9759a2e0afe0faa8e98d09115806330c37cffa8ba3f5262f227b9cec008062f2",
+      "run_manifest_sha256": "d89b3fbd29d81f81f1c3e08b1615690b5e5682cc8d74163c37a8305f88aeac75",
+      "mesh": {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46932471762/H150-h060_P-F24-L24x32_a90_from_B.json": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h060_P-F24-L24x32_a90_from_B.json",
+      "sha256": "0c84f86a7089fcdb7061bc39c7a4a32b73af8b9ec9a6d128cb050cb2c780b8d4",
+      "run_manifest_sha256": "d89b3fbd29d81f81f1c3e08b1615690b5e5682cc8d74163c37a8305f88aeac75",
+      "mesh": {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null
+    },
+    "46960908826/H150-h060_P-F24-L12x16_a30_from_A.json": {
+      "run_id": "46960908826",
+      "source_commit": "84454bd3208850ce73edf7686bcb82398c504cc6",
+      "script_sha256": {
+        "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+        "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+        "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+        "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+        "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+        "scripts/retry_amplitude_native_c813950b.py": "c6916f63e04da85e29c1914e9ae340a0483f4de3bcbd86352a54bbcca00a1b26",
+        "parameters/amplitude_native_retry_sources_c813950b.json": "32d96411210d55508f2f336c686dd0022b326733d39920efc943fe0fead80bd1"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h060_P-F24-L12x16_a30_from_A.json",
+      "sha256": "dd2dd8934ae7e955408df14980c50c923f3c7d7fa2c44a69a156eb8addd6e74e",
+      "run_manifest_sha256": "b83521dafc5ed999bf197bb14b99e007f362a5785ad5e85345483def56e7fde5",
+      "mesh": {
+        "name": "P-F24-L12x16",
+        "order": 1,
+        "n_meridian": 12,
+        "n_angular": 16,
+        "quad": 4,
+        "source_stride": 8,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null,
+      "per_row_native_sources": true,
+      "parent_original_run_id": "46932471762",
+      "parent_original_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "parent_original_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parent_receipt_sha256": "4b6f0a26536744c1abc47fda788bd11d0ba3ad7cfb0d74e7a5152df1c0f928cd",
+      "request_sha256": "7b83230fe55a9137aa7aa27635e07d083e50791ff58f85e848a111d23793378b",
+      "retry_manifest_sha256": "bfc0973e45ba955219ecb17cc46d77056e22728a239be6f6c1b93c68ed95b8e0",
+      "new_execution_scope": "six previously failed coefficients; seven retained accepted rows"
+    },
+    "46960908826/H150-h060_P-F24-L12x16_a30_from_B.json": {
+      "run_id": "46960908826",
+      "source_commit": "84454bd3208850ce73edf7686bcb82398c504cc6",
+      "script_sha256": {
+        "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+        "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+        "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+        "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+        "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+        "scripts/retry_amplitude_native_c813950b.py": "c6916f63e04da85e29c1914e9ae340a0483f4de3bcbd86352a54bbcca00a1b26",
+        "parameters/amplitude_native_retry_sources_c813950b.json": "32d96411210d55508f2f336c686dd0022b326733d39920efc943fe0fead80bd1"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "file": "H150-h060_P-F24-L12x16_a30_from_B.json",
+      "sha256": "d391311dce003550e51076d2c98f68b19d6564776e1d42b7d904917ce1dab931",
+      "run_manifest_sha256": "a1316aa77fc12dcf02013a2ed6b2299858ec30e1481705187e9dabb44ae6c6ae",
+      "mesh": {
+        "name": "P-F24-L12x16",
+        "order": 1,
+        "n_meridian": 12,
+        "n_angular": 16,
+        "quad": 4,
+        "source_stride": 8,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      "support": "six global rigid gauges; no pointwise displacement constraints",
+      "frame": "polar_caps",
+      "family_order": 24,
+      "status": "complete_original_span_correction_and_inertia",
+      "cycle_continuation": null,
+      "per_row_native_sources": true,
+      "parent_original_run_id": "46932471762",
+      "parent_original_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "parent_original_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parent_receipt_sha256": "9f7647120ab16db1e77a3cc0fc6edb128c2fc789becf3a7b508f377fdee4b847",
+      "request_sha256": "7b83230fe55a9137aa7aa27635e07d083e50791ff58f85e848a111d23793378b",
+      "retry_manifest_sha256": "e9f7438a17e2c9f06ddc9610272186edbd2b6d54b1fe7b2d0a3fd034f01dfa7b",
+      "new_execution_scope": "six previously failed coefficients; seven retained accepted rows"
+    }
+  },
+  "serial_receipts": [
+    {
+      "path": "results/amplitude_c813950b/runs/46948623547/serial-H150-h060-P-F24-L12x16-46948623547/post_seal/serial_native_accepted_small.json",
+      "sha256": "f2ff81dead54ad598db2ff3833a2f892db576d8e70beba6104a81afe1eb5434c",
+      "mesh_order": 1,
+      "accepted_steps": 8
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46949320372/serial-H150-h060-P-F24-L24x32-46949320372/serial_native_accepted_small.json",
+      "sha256": "9d91fb075c60549b57bee6104037086cc9160886d605424f402a620ad2566070",
+      "mesh_order": 2,
+      "accepted_steps": 6
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962832362/serial-H150-h010-P-F24-L12x16-46962832362/serial_native_accepted_small.json",
+      "sha256": "71c0b875f9a7ceed00fc00d3a3bbebd9ba3e43065d688cbe7e99878a04df6f0f",
+      "mesh_order": 1,
+      "accepted_steps": 3
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962837848/serial-H150-h010-P-F24-L24x32-46962837848/serial_native_accepted_small.json",
+      "sha256": "dced554e611a6d87967ce343b4d1a38edf33de9d126a68f2cf9abad3d5ceb8d2",
+      "mesh_order": 2,
+      "accepted_steps": 3
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962842766/serial-H150-h020-P-F24-L12x16-46962842766/serial_native_accepted_small.json",
+      "sha256": "87685a525f084f582c32898a23d2d2b4108ab1c2f46b918dbfd73ab1bf422d01",
+      "mesh_order": 1,
+      "accepted_steps": 3
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962845495/serial-H150-h020-P-F24-L24x32-46962845495/serial_native_accepted_small.json",
+      "sha256": "b73002c7621713ef6aedb71182eb36eb9e9c0da2a7fbc1fd6865ce15c36b967a",
+      "mesh_order": 2,
+      "accepted_steps": 3
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962850721/serial-H150-h040-P-F24-L12x16-46962850721/serial_native_accepted_small.json",
+      "sha256": "9eb5d700b670441cb9f128243ffc4cc1c0f8a241eb2fb6593d0b5d5aac682ee0",
+      "mesh_order": 1,
+      "accepted_steps": 4
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962852901/serial-H150-h040-P-F24-L24x32-46962852901/serial_native_accepted_small.json",
+      "sha256": "efd8a7f772a5b982482e1fe95cd871dec6de7819ee9d8456115e9751239caafc",
+      "mesh_order": 2,
+      "accepted_steps": 4
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962853848/serial-H150-h080-P-F24-L12x16-46962853848/serial_native_accepted_small.json",
+      "sha256": "10f5f80cce195248dea0a53c62e8d9ccd2573d51695dbb13312fb13bbde1ffc1",
+      "mesh_order": 1,
+      "accepted_steps": 4
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962860347/serial-H150-h080-P-F24-L24x32-46962860347/serial_native_accepted_small.json",
+      "sha256": "be27f9e2d820f9f9bab052b695cd905511e17da84a3ca0e3ab82679fa1b339f0",
+      "mesh_order": 2,
+      "accepted_steps": 4
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962871390/serial-D150-h060-P-F24-L12x16-46962871390/serial_native_accepted_small.json",
+      "sha256": "ecf0b404fde9f90d27770cf222ab1c7044df583d129d344b59502f10def6a03d",
+      "mesh_order": 1,
+      "accepted_steps": 2
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962873926/serial-D150-h060-P-F24-L24x32-46962873926/serial_native_accepted_small.json",
+      "sha256": "8675701bed54c71370bb736e1f7a28552ac85a47079d77a5a3d6fef50cf67bd1",
+      "mesh_order": 2,
+      "accepted_steps": 2
+    }
+  ],
+  "fixed_rows": 182,
+  "serial_rows": 46,
+  "physical_solves": 0,
+  "arrays_opened": 0,
+  "files": {
+    "fixed_amplitude_energy_profiles.png": {
+      "bytes": 268866,
+      "sha256": "18b36264d5c755f28157c6d56e55322c0c1a2362ecb62170641c4f9c79030860"
+    },
+    "fixed_profile_points.csv": {
+      "bytes": 97262,
+      "sha256": "7ef17c3ba6a3b3ef1e0ea4f968976136c54c01c66128593700c0bf456744eb49"
+    },
+    "fixed_spatial_comparisons.csv": {
+      "bytes": 64198,
+      "sha256": "2df9223c8fe6eb07c517f50c2dce623782f6d97134583b6537000f42fac83447"
+    },
+    "native_orientation_response.png": {
+      "bytes": 333868,
+      "sha256": "9994cd758e2a84c70c943b350f76e5cf54ad5f55c06f9cb3fc00510075ec9abf"
+    },
+    "serial_angle_points.csv": {
+      "bytes": 44395,
+      "sha256": "9825707f429bee1e60d853b85cdeb0526add6bfb8cc1f870c9c99ba250db251e"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schema": "q151.curve-snapshot.v1",
+  "source_ref": "2cd2a4688909b7be04a9e60ba7fb806ff87b35d1",
+  "data_ref": "7adf174b51663279a26d59e76d51b4996bb598ba",
+  "fixed_receipts": [
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a0/H150-h010_P-F24-L24x32_a0_from_A.json",
+      "sha256": "5568f21065ca64dca5cb0907757c270e85592b557432f37b175b39773a9065a9"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a0/H150-h010_P-F24-L24x32_a0_from_B.json",
+      "sha256": "74b1e30328bdd4c0f8f2ddd2230218a3ec83d914747cdb8c5f7bfa5ae07cc6d1"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L12x16-a30/H150-h010_P-F24-L12x16_a30_from_A.json",
+      "sha256": "d92432ebdaf8ef4c7bc5a27c1fd038b28249f41bf0b7df71965737371e994bc7"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L12x16-a30/H150-h010_P-F24-L12x16_a30_from_B.json",
+      "sha256": "d1e86da8f7bdaacaac5243697d2d42399b8a4975db379a565d2b0eaef3df0331"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_A.json",
+      "sha256": "b8caa122106c7da7e8bf02c353e2a00bab98179148b2a372eb9a9847537feadc"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_B.json",
+      "sha256": "3dbc283db928e9aabe8e54f4c50ec54a9151b999a53260036c09b5a1ef608f63"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46960908826/retry-H150h060-L12-a30-from_A/H150-h060_P-F24-L12x16_a30_from_A.json",
+      "sha256": "dd2dd8934ae7e955408df14980c50c923f3c7d7fa2c44a69a156eb8addd6e74e"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46960908826/retry-H150h060-L12-a30-from_B/H150-h060_P-F24-L12x16_a30_from_B.json",
+      "sha256": "d391311dce003550e51076d2c98f68b19d6564776e1d42b7d904917ce1dab931"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+      "sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_B.json",
+      "sha256": "cbb48b46d30d734d16d60cc38f7cce36595094aec6730c8d99d8e41508c6d334"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a90/H150-h060_P-F24-L12x16_a90_from_A.json",
+      "sha256": "021da9186e6f658f036f22486cde8e444167388315308d93874229732df66672"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a90/H150-h060_P-F24-L12x16_a90_from_B.json",
+      "sha256": "fc0b9e18ce1f7b955980f72b11a656de5006f9444b12169d78211544f03c09b5"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a90/H150-h060_P-F24-L24x32_a90_from_A.json",
+      "sha256": "9759a2e0afe0faa8e98d09115806330c37cffa8ba3f5262f227b9cec008062f2"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a90/H150-h060_P-F24-L24x32_a90_from_B.json",
+      "sha256": "0c84f86a7089fcdb7061bc39c7a4a32b73af8b9ec9a6d128cb050cb2c780b8d4"
+    }
+  ],
+  "serial_receipts": [
+    {
+      "path": "results/amplitude_c813950b/runs/46948623547/serial-H150-h060-P-F24-L12x16-46948623547/post_seal/serial_native_accepted_small.json",
+      "sha256": "f2ff81dead54ad598db2ff3833a2f892db576d8e70beba6104a81afe1eb5434c",
+      "mesh_order": 1,
+      "accepted_steps": 8
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46949320372/serial-H150-h060-P-F24-L24x32-46949320372/serial_native_accepted_small.json",
+      "sha256": "9d91fb075c60549b57bee6104037086cc9160886d605424f402a620ad2566070",
+      "mesh_order": 2,
+      "accepted_steps": 6
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962832362/serial-H150-h010-P-F24-L12x16-46962832362/serial_native_accepted_small.json",
+      "sha256": "71c0b875f9a7ceed00fc00d3a3bbebd9ba3e43065d688cbe7e99878a04df6f0f",
+      "mesh_order": 1,
+      "accepted_steps": 3
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962837848/serial-H150-h010-P-F24-L24x32-46962837848/serial_native_accepted_small.json",
+      "sha256": "dced554e611a6d87967ce343b4d1a38edf33de9d126a68f2cf9abad3d5ceb8d2",
+      "mesh_order": 2,
+      "accepted_steps": 3
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962842766/serial-H150-h020-P-F24-L12x16-46962842766/serial_native_accepted_small.json",
+      "sha256": "87685a525f084f582c32898a23d2d2b4108ab1c2f46b918dbfd73ab1bf422d01",
+      "mesh_order": 1,
+      "accepted_steps": 3
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962845495/serial-H150-h020-P-F24-L24x32-46962845495/serial_native_accepted_small.json",
+      "sha256": "b73002c7621713ef6aedb71182eb36eb9e9c0da2a7fbc1fd6865ce15c36b967a",
+      "mesh_order": 2,
+      "accepted_steps": 3
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962850721/serial-H150-h040-P-F24-L12x16-46962850721/serial_native_accepted_small.json",
+      "sha256": "9eb5d700b670441cb9f128243ffc4cc1c0f8a241eb2fb6593d0b5d5aac682ee0",
+      "mesh_order": 1,
+      "accepted_steps": 4
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962852901/serial-H150-h040-P-F24-L24x32-46962852901/serial_native_accepted_small.json",
+      "sha256": "efd8a7f772a5b982482e1fe95cd871dec6de7819ee9d8456115e9751239caafc",
+      "mesh_order": 2,
+      "accepted_steps": 4
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962853848/serial-H150-h080-P-F24-L12x16-46962853848/serial_native_accepted_small.json",
+      "sha256": "10f5f80cce195248dea0a53c62e8d9ccd2573d51695dbb13312fb13bbde1ffc1",
+      "mesh_order": 1,
+      "accepted_steps": 4
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962860347/serial-H150-h080-P-F24-L24x32-46962860347/serial_native_accepted_small.json",
+      "sha256": "be27f9e2d820f9f9bab052b695cd905511e17da84a3ca0e3ab82679fa1b339f0",
+      "mesh_order": 2,
+      "accepted_steps": 4
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962871390/serial-D150-h060-P-F24-L12x16-46962871390/serial_native_accepted_small.json",
+      "sha256": "ecf0b404fde9f90d27770cf222ab1c7044df583d129d344b59502f10def6a03d",
+      "mesh_order": 1,
+      "accepted_steps": 2
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46962873926/serial-D150-h060-P-F24-L24x32-46962873926/serial_native_accepted_small.json",
+      "sha256": "8675701bed54c71370bb736e1f7a28552ac85a47079d77a5a3d6fef50cf67bd1",
+      "mesh_order": 2,
+      "accepted_steps": 2
+    }
+  ]
+}
