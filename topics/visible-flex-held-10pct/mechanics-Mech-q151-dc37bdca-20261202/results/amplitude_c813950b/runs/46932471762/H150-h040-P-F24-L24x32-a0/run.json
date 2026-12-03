@@ -5,7 +5,9 @@
   "stage": "start",
   "at_utc": "2026-12-03T05:46:59.758054+00:00",
   "status": "running",
-  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
   "hashes": {},
-  "copied_small_files": []
+  "copied_small_files": [],
+  "root_rules_changed": true,
+  "previous_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328"
 }
