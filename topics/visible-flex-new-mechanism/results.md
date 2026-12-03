@@ -37,3 +37,7 @@
 
 - [一个被刚体运输的材料盘足以制造真正异像](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)：任意小C²改初图制造Ω≠0，全时同新g拼接，统一reach与宏幅严格余量保留；假设原完整同g族已存在。
 - [周向速度精确的单一完整宽腰位置](results/R938-a-single-closed-wide-waist-position-with-exact-circumferential-speed-and-free-mirror-axes.md)：真腰到双极一个位置，余两Gram，非脐极强制φ₂及K0=H²−a²；只是完整候选空间，未声称残差已有零点。
+
+
+- [真实宽腰精确平锥的严格1/65536全圈嵌入宽度](results/R938-an-embedded-exact-fine-wide-waist-conical-collar-of-width-one-over-65536.md)：从同一次fine8192有向界、母线仿射关系推出j>.0249与全条三门；固定a7c6定义，0新运算，未接原腰/未证整闭正常管。
+- [整段正尾的标记凸实现及真实rim匹配](results/R938-realizing-the-entire-positive-tail-of-a-marked-oval-by-a-closed-convex-metric.md)：闭凸多面metric趋向完整凸曲面，实际全rim的anchor距离函数与方向决定C²匹配；抽象存在不自动实现原空间口。
