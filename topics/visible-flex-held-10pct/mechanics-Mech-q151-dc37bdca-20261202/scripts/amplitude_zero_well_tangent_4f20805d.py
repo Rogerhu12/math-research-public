@@ -117,10 +117,11 @@ def zero_reaction(shell,solver,x,D,H,g,positive):
         u=np.array([(1.,0.),(.5,np.sqrt(3.)/2),(0.,1.),(-.5,np.sqrt(3.)/2),(-1.,0.)])[ANGLES.index(deg)]
         direction=L@u
         force=float(u@raw)
-        gamma=len(g)*np.finfo(float).eps/(1-len(g)*np.finfo(float).eps)
+        roundoff=(len(g)+3)*np.finfo(float).eps
+        gamma=roundoff/(1-roundoff)
         rd=dict(direction_C_S=u.tolist(),raw_one_sided_derivative_N=force,
                 fixed_lift_second_derivative_N_per_mm=float(direction@H@direction),
-                force_dot_roundoff_estimate_N=float(gamma*np.sum(abs(direction*g))))
+                force_dot_roundoff_estimate_N=float(gamma*((abs(L)@abs(u))@abs(g))))
         if corr is not None:
             # Bound the observed effect of the finite section residual without cancellation.
             sensitivity=corr@u
