@@ -1,0 +1,89 @@
+{
+  "schema": "q151-actual-positive-stepwise-source-curve-v1",
+  "original_anchor_plan": "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "documents": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    }
+  },
+  "case_labels": [
+    "H150_h010"
+  ],
+  "indices": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "degrees": [
+    0,
+    30
+  ],
+  "incoming": {
+    "H150_h010-a0-i12": {
+      "producer": "47191054342/1/H150-h010-actual-L2-positive-i3-to12/15776552358/8e1279bfe389303db153b4c50d6f032aa0a6782ec113a0631d71a8bdf0b20e13",
+      "manifest_sha256": "3c32351ea0279aa1a78d4bfcd6e9f43b94133687343ca9c3929b5579105c5131",
+      "document": "points/H150_h010-a0-i12/point_result.json",
+      "document_sha256": "1c1f5002bb14c410cde4fa0339521b5cdb05a0a94d0f8a5b33bbbd864930f4d3",
+      "field": {
+        "member": "points/H150_h010-a0-i12/states/451b3b357288179efc1434dc1ac9e12be054405ac65480626b391d0107897acc.npz",
+        "x_sha256": "451b3b357288179efc1434dc1ac9e12be054405ac65480626b391d0107897acc",
+        "npz_sha256": "821869be335ebc77eb19475ffa1bb18e06f82207730fb332a8ea5296d3f464ac",
+        "iteration": 32
+      }
+    },
+    "H150_h010-a30-i12": {
+      "producer": "47191054342/1/H150-h010-actual-L2-positive-i3-to12/15776552358/8e1279bfe389303db153b4c50d6f032aa0a6782ec113a0631d71a8bdf0b20e13",
+      "manifest_sha256": "3c32351ea0279aa1a78d4bfcd6e9f43b94133687343ca9c3929b5579105c5131",
+      "document": "points/H150_h010-a30-i12/point_result.json",
+      "document_sha256": "3a1cb722260590bf8f4f59cbb19a747f5d729cddb2ae5ee3f2e23369e2f4dbd8",
+      "field": {
+        "member": "points/H150_h010-a30-i12/states/ecc8078440fe1ef99a0b42e9a3708678884b46fb87a48915ef442606be15d517.npz",
+        "x_sha256": "ecc8078440fe1ef99a0b42e9a3708678884b46fb87a48915ef442606be15d517",
+        "npz_sha256": "72c0be9e74efad4d0cca4489e0f527a9bc961376d8eb00a60c1e363df47130cf",
+        "iteration": 33
+      }
+    }
+  },
+  "secant_earlier": {
+    "H150_h010-a0-i11": {
+      "producer": "47191054342/1/H150-h010-actual-L2-positive-i3-to12/15776552358/8e1279bfe389303db153b4c50d6f032aa0a6782ec113a0631d71a8bdf0b20e13",
+      "manifest_sha256": "3c32351ea0279aa1a78d4bfcd6e9f43b94133687343ca9c3929b5579105c5131",
+      "document": "points/H150_h010-a0-i11/point_result.json",
+      "document_sha256": "7fc2679c444b58b038a394d4f2fd197520c6c505360e559b8467b1d3159a83aa",
+      "field": {
+        "member": "points/H150_h010-a0-i11/states/93dcea87af121921bdd63ae509f2c67ac4cbe71f2756884a885f8e63bda8c500.npz",
+        "x_sha256": "93dcea87af121921bdd63ae509f2c67ac4cbe71f2756884a885f8e63bda8c500",
+        "npz_sha256": "6e232b5f7a8675cbd012d7475ae38f190225622f489b4b7725373a84e7ea9758",
+        "iteration": 24
+      }
+    },
+    "H150_h010-a30-i11": {
+      "producer": "47191054342/1/H150-h010-actual-L2-positive-i3-to12/15776552358/8e1279bfe389303db153b4c50d6f032aa0a6782ec113a0631d71a8bdf0b20e13",
+      "manifest_sha256": "3c32351ea0279aa1a78d4bfcd6e9f43b94133687343ca9c3929b5579105c5131",
+      "document": "points/H150_h010-a30-i11/point_result.json",
+      "document_sha256": "e8d5fdbeca79a9f9ccde6666631e1388b905b62bf0f9fe009571cb368ac815ff",
+      "field": {
+        "member": "points/H150_h010-a30-i11/states/4856c9b845acef05b570f38f7a718a580d91c36f9cec8b67573dcd2c5c132e33.npz",
+        "x_sha256": "4856c9b845acef05b570f38f7a718a580d91c36f9cec8b67573dcd2c5c132e33",
+        "npz_sha256": "5259b8c15da68055f96321523ee86ee1178f526b6d95b445c3b7879db90e3fb0",
+        "iteration": 34
+      }
+    }
+  },
+  "original_worker_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+  "scope": "Continue each original azimuth from its own two accepted i11/i12 fields at the same thickness, ring and source rules. Only the initial guess may use their secant."
+}
