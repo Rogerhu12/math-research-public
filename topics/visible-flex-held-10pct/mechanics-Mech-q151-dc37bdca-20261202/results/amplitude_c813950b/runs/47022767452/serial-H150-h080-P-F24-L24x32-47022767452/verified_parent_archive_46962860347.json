@@ -1,0 +1,18 @@
+{
+  "status": "verified_original_parent_zip_before_native_step",
+  "run_id": "46962860347",
+  "parent_artifact_id": 15677536022,
+  "parent_artifact_name": "q151-c813950b-native-cycle-46962860347",
+  "zip_bytes": 336027,
+  "official_zip_sha256": "0c1d99ad02c765151b99f1fb2d9618cab0faca706fac87b62b1507f230b519aa",
+  "segment_sha256": "5b0218be5758b879a0794890f4392e607cd1628fb091fe4fab60701236af5f75",
+  "verified_members": 28,
+  "archived_launch_request_sha256": "50ab5ba9138c0701f72f742cebba14d58b44134300a76df030eb69dee82058c9",
+  "accepted_entries": 10,
+  "fingerprint": "0fc773f9a16d85deebeae9b033a45307f89a5fa45b3d3d2519406e2fc42f734e",
+  "numerical_source": "f92840498a5bd4726cc983abe683612c1039e204",
+  "last_entry_sha256": "df470d3f81d6330e3d15823c1dfe570c779093b145ce8087ab073f9ef27df56f",
+  "last_state_sha256": "d864ea0ccec0355ef0f54c2a8f3ceea69afa57d7a24c5a9e58b76fde8a0c806d",
+  "verifier_sha256": "abff228a920bf792e087cbca53d904536cb421294f619c11ede4b13805b6ffce",
+  "resuming_worker_run_id": "47022767452"
+}
