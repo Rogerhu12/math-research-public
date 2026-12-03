@@ -7,7 +7,7 @@ import numpy as np
 from contact_dense_seed_residual_4f20805d import matrix,reference_stiffness,view_at
 from contact_waist_4f20805d import Band,SIGNS,rotate_z,skin
 from contact_compact_mapped_4f20805d import build_shell,cache_rows,discard_pages,identity
-from q151_ritz import D
+from q151_ritz import D,E,NU
 
 
 class FourierFields:
@@ -91,19 +91,84 @@ def collect_native(old,base,sp,en):
     return FourierFields(sp,en,data,g.u)
 
 
-def reference_blocks(old,sp,en,nt,checkpoint=None):
+def migrate_reference_check(old,sp,en,nt,H):
+    """Independently test old and added directions, using direct harmonic phases on every integration node."""
+    n=old.size+en.r
+    probes=np.zeros((n,3))
+    probes[:old.size,0]=np.cos(.719*np.arange(old.size))
+    probes[old.size:,1]=np.sin(.413*np.arange(1,en.r+1))
+    probes[:,2]=np.cos(.293*np.arange(1,n+1))
+    probes/=np.linalg.norm(probes,axis=0)
+    coeff=en.modes[:,:en.r]@probes[old.size:]
+    g=old.grid
+    u=np.arange(nt)*2*np.pi/nt
+    fresh=np.zeros((3,3))
+    for chart,side,rows in model.groups(old):
+        for i in rows:
+            q=g.q[i:i+1]
+            v=view_at(old,sp,None,chart,q,u,side,i)
+            old_fields=np.stack([v.basis.apply(z) for z in probes[:old.size].T],axis=-1)
+            direct=sp.columns(sp.spectra(chart,q,side),u)@coeff
+            fields=old_fields+direct.reshape(old_fields.shape)
+            y=v.grid.y0
+            w=np.linalg.norm(np.cross(y[1],y[2]),axis=-1)*g.w[i]*(2*np.pi/nt)
+            fresh+=reference_stiffness(y,fields,w,old.Cm,old.Cb)
+    saved=probes.T@H@probes
+    scale=np.sqrt(np.outer(np.diag(fresh),np.diag(fresh)))
+    model.check(np.all(scale>0),'Degenerate comparison directions in legacy H0 migration')
+    error=float(np.max(abs(saved-fresh)/scale))
+    model.check(np.isfinite(error) and error<1.e-7,'The archived H0 fails the independent current-model probe')
+    return dict(test_columns_sha256=model.rawsha(probes),direct=fresh.tolist(),cached=saved.tolist(),scaled_max_error=error)
+
+
+def reference_blocks(old,sp,en,nt,checkpoint=None,legacy_sha=None):
     size=old.size+en.r;g=old.grid;u=np.arange(nt)*2*np.pi/nt
     H=np.zeros((size,size));trans=np.zeros((3,size));rot=np.zeros_like(trans)
     pos=np.zeros(3);area=0.
-    ident=dict(enrichment=model.rawsha(en.modes[:,:en.r]),weights=model.rawsha(g.w),natural=model.rawsha(g.y0),
+    model.check(nt>=g.nt and nt%g.nt==0,'The common angular lattice does not contain the old material angles')
+    prior=dict(enrichment=model.rawsha(en.modes[:,:en.r]),weights=model.rawsha(g.w),natural=model.rawsha(g.y0),
         angular=nt,polar_source=model.sha(model.HERE/'contact_phase_analytic_source_4f20805d.py'),
         reference_implementation=model.sha(model.HERE/'contact_dense_seed_residual_4f20805d.py'))
+    ident=dict(schema='contact-reference-cache-v2',previous=prior,legacy_shell=identity(old),
+        h_mm=float(old.h),Cm=float(old.Cm),Cb=float(old.Cb),K=int(old.K),M=int(old.M),
+        old_angles_deg=list(old.angles),old_labels=list(old.enrichment),scale=float(old.scale),
+        old_grid={k:model.rawsha(getattr(g,k)) for k in ('q','w','u','d','dq','dqq','side')},
+        old_basis_arrays_sha256=[model.rawsha(v) for v in (*old.basis.B,*old.basis.H,*old.basis.extra)],
+        implementations={k:model.sha(model.HERE/k) for k in
+            ('contact_compact_backend_4f20805d.py','contact_compact_mapped_4f20805d.py',
+             'contact_phase_cap_spectrum_4f20805d.py','contact_phase_source_subspace_stream_4f20805d.py',
+             'contact_phase_source_koiter_norm_4f20805d.py','contact_dense_space_correction_4f20805d.py')})
+    recovery=None
     finished=0
     if checkpoint is not None and checkpoint.exists():
         with np.load(checkpoint,allow_pickle=False) as saved:
-            model.check(json.loads(str(saved['identity']))==ident,'Cached reference block identity differs')
+            actual=json.loads(str(saved['identity']))
+            recovery=json.loads(str(saved['migration'])) if 'migration' in saved else None
             H=saved['H'];trans=saved['trans'];rot=saved['rot'];pos=saved['pos']
             area=float(saved['area']);finished=int(saved['finished'])
+            model.check(H.shape==(size,size) and trans.shape==rot.shape==(3,size) and pos.shape==(3,) and
+                        0<=finished<=len(g.q) and np.isfinite(area) and area>=0 and
+                        all(np.isfinite(z).all() for z in (H,trans,rot,pos)),'Invalid reference checkpoint payload')
+        if actual!=ident:
+            model.check(actual==prior and legacy_sha and model.sha(checkpoint)==legacy_sha and
+                        (old.h,old.K,old.M,g.nr,g.nt,nt,old.size,en.r)==(.6,6,4,8,64,256,201,89) and
+                        (old.Cm,old.Cb)==(E*old.h/(2*(1-NU**2)),E*old.h**3/(24*(1-NU**2))) and
+                        np.array_equal(old.angles,model.phase_angles(5.)) and finished==len(g.q) and area>0,
+                        'Reference cache identity differs. Only the complete original F5 H150 h0.6 cache can migrate with an explicit expected SHA')
+            recovery=dict(previous_file_sha256=legacy_sha,scope='complete original F5 H150 h0.6 cache',
+                          independent_probe=migrate_reference_check(old,sp,en,nt,H))
+            # Preserve the provided legacy bytes and publish a separately reusable v2 payload.
+            dest=checkpoint.with_name(checkpoint.stem+'.v2-'+legacy_sha[:16]+'.npz')
+            temp=dest.with_suffix('.tmp')
+            with temp.open('wb') as handle:
+                np.savez(handle,identity=json.dumps(ident,sort_keys=True),migration=json.dumps(recovery,sort_keys=True),
+                         H=H,trans=trans,rot=rot,pos=pos,area=area,finished=finished)
+            temp.replace(dest)
+            recovery=dict(recovery,migrated_filename=dest.name,migrated_sha256=model.sha(dest))
+        elif legacy_sha:
+            raise ValueError('This cache already contains a complete model identity; omit the legacy digest')
+    elif legacy_sha:
+        raise ValueError('An explicit legacy reference digest requires an existing complete legacy cache')
     visited=0
     for chart,side,rows in model.groups(old):
         for idx in rows:
@@ -128,7 +193,8 @@ def reference_blocks(old,sp,en,nt,checkpoint=None):
                 temp.replace(checkpoint)
     for i,a in enumerate(np.eye(3)):
         rot[i]-=np.cross(a,pos/area)@trans
-    return (H+H.T)/2,np.vstack((trans,rot))/area
+    model.check(visited==len(g.q) and np.isfinite(area) and area>0,'Incomplete H0 or upper frame')
+    return (H+H.T)/2,np.vstack((trans,rot))/area,dict(identity=ident,legacy_migration=recovery)
 
 
 def cache_upper_controls(shell,rows):
@@ -160,9 +226,11 @@ def cache_upper_controls(shell,rows):
 
 
 def make_shells(a,old,sp,en):
-    H,A=reference_blocks(old,sp,en,a.nt,getattr(a,'reference_cache',None))
+    H,A,reference_identity=reference_blocks(old,sp,en,a.nt,getattr(a,'reference_cache',None),
+                                            getattr(a,'legacy_reference_sha256',None))
     base=build_shell(a,old,sp) if getattr(a,'operator_cache',None) else model.dense_shell(a,old,sp,None,False)
     base.operator_cache=getattr(a,'operator_cache',None)
+    base.compact_reference_identity=reference_identity
     base.reference_stiffness=lambda:H[:old.size,:old.size]
     rich=copy.copy(base);rich.s=copy.copy(base.s)
     extra=collect_native(old,base,sp,en)

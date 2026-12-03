@@ -113,6 +113,7 @@ def main():
     parse.add_argument('--reference-result',type=Path,default=model.BASE/'results/contact_dense_seed_residual_4f20805d.json')
     parse.add_argument('--fit-cache',type=Path)
     parse.add_argument('--reference-cache',type=Path)
+    parse.add_argument('--legacy-reference-sha256',help='Expected SHA-256 of a complete legacy H150 h0.6 F5 H0 cache; triggers an independent physical replay')
     parse.add_argument('--operator-cache',type=Path)
     a=parse.parse_args();a.nt=256
     a.out.parent.mkdir(parents=True,exist_ok=True)
@@ -152,6 +153,7 @@ def main():
         t=time.perf_counter()
         base,rich,h,A=back.make_shells(a,old,sp,en)
         out['reference_blocks_and_shell_seconds']=time.perf_counter()-t
+        out['reference_cache_identity']=base.compact_reference_identity
         W=rich.whitener(A);Wo=base.whitener(A[:,:old.size])
         out['actual_W_dims']=[list(Wo.shape),list(W.shape)]
         out['actual_W_ranks']=[int(np.linalg.matrix_rank(Wo)),int(np.linalg.matrix_rank(W))]

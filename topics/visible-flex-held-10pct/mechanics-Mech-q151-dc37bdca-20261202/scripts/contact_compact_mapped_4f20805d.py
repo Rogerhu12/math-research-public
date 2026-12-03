@@ -89,9 +89,12 @@ class MappedLegacy:
 
 
 def build_shell(a,old,sp):
+    model.check(old.scale==1. and a.nt>=old.grid.nt and a.nt%old.grid.nt==0,
+                'The common H150 angular lattice must contain every old angular node')
     sh=copy.copy(old)
     sh.grid=g=Grid(old.grid_dir,old.grid.nr,a.nt,ss=old.grid.ss)
-    model.check(old.scale==1. and np.array_equal(old.grid.q,g.q),'Expected common H150 meridians')
+    model.check(all(np.array_equal(getattr(old.grid,k),getattr(g,k)) for k in ('q','w','side','d','dq','dqq')),
+                'The common shell must have the original signed meridians')
     sh.s=Ritz(g,old.K,old.M,'free','q151')
     sh.s.Cm,sh.s.Cb=sh.Cm,sh.Cb
     sh.weights=sh.s.weights
