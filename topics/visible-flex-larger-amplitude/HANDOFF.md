@@ -44,3 +44,5 @@ R1304两个精确宏幅赤道仅是局部输入；固定cos16肩在|ℓ|≤.4的
 新增[完整P=|X|²/2路线](notes/2026-12-04-bbc97128-whole-potential.md)：同wide整图先真角重采样，再显式选g=L²dt²+r²du²；P两jet用真卷帽非解析lift付，三镜闭S2依R1234发展。固定/设计各45步并独立161×192实际空间积分，报world ABC/帽口/环闭合；MA小不冒充world小，采样κ/support不冒充连续界。法管判据复用R1182/R342。API核0c48f24f13b06e44cebe75f2c6c42c1878a202e2双README未变。
 
 [最新实返与续行](notes/2026-12-04-bbc97128-actual-clock-potential-returns.md)：47196206294 fixed谱.0526868（不收敛），design26谱.00909395但support.2370，saddle谱.05271/κD23.27；47196658352多纬最强仍腰，谱.013465/幅比.200475。47198806249 wholeP fixed/design实际world谱6.498/1.555、帽口.02775/.03978，皆失败。已启严格保原六jet嵌套、design26保像重标、orbit三真帽参数自由；P另用signed transport与这两份实际world逐点对照，核准后才把世界行放进LM。API核6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855根/topic规未变。
+
+P的[世界目标已实核后接入](notes/2026-12-04-bbc97128-world-potential-objective.md)：47200867999 signed transport与原真实world峰6.498/1.555吻合，链Jac≤1.26e-9。新LM主残差是实际B/C及末cap三向frame，撤额外C³腰锁、精确保.52弦，design精确period根；fixed和design共读同一原NPZ efa7caff…，不重新制g。独立develop另报真实曲率/support及六帽jet。API核8a547e8d0799650fad3f62568299603b53958a92规则未变。

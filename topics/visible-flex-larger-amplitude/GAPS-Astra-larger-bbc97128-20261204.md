@@ -63,3 +63,5 @@ R343已严格证原bf5e固定对数极段的G有第四谐波；约6e−12上界�
 完整径向P程序以原wide整图真材料角初始化；显式新径向g在fixed支保持全部系数，design支才变。MA残差须经(R/W)^4放大控制球面曲率缺陷，并另验实际世界积分/角导/帽口。精确发展与uniform W>rho、|κ|<1/rho若实现，已有R1182/R342付法管；当前没有新达标结果。[完整P源和范围](notes/2026-12-04-bbc97128-whole-potential.md)。
 
 第一次同g fixed-clock最终谱.0526868，非收敛；free设计.00909395有降低但支撑坏。wholeP第一次标量/世界输出也诚实失败，世界谱6.498/1.555。新工作分别查精确嵌套起点、保像材料纬、真卷帽参数，及P同一空间发展的有符号角框transport；全部依据原实际工件，见[回执](notes/2026-12-04-bbc97128-actual-clock-potential-returns.md)。
+
+wholeP第一次的实际world坏峰已用独立signed transport重现，整Jac数值核对≤1.26e−9；新主求解用实际world BC和终端frame闭帽行，保原同一NPZ并精确锁真实幅差，解除额外三阶镜限制。固定与改g范围明列，仍须用真实develop/二jet/连续法管决定，不以条件P读数代替全图。

@@ -203,3 +203,5 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 2026-12-04 / Astra-larger-bbc97128-20261204：保存whole_potential源与公开双臂工作流，从同宽整面生成真角P，显式固定g与自由设计分列；独立develop实际世界图，不以MA残差代替全闭空间证据。
 
 2026-12-04 / Astra-larger-bbc97128-20261204：归档固定钟/偏腰/活动纬/wholeP实际失败输出与SHA。发布精确嵌套六jet核对、同像纬重标、三真帽参数和P实际world transport诊断workflows，继续改变已识别的完整输入自由度。
+
+2026-12-04 / Astra-larger-bbc97128-20261204：实际signed world transport已交叉核验，合入整P主目标并含末端frame闭帽、真实精确幅度、design周期消元；启新完整地图计算，输出全部真实二jet。继续实际任务。

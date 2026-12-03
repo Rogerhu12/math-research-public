@@ -106,11 +106,13 @@ def _world_rows(v, co):
     return kxy * z, kyy * (2 * b * z - 2 * c * y + y * y + z * z)
 
 
-def transport(t, u, P, radial, L, dP=None, dr=None, dL=None):
+def transport(t, u, P, radial, L, dP=None, dr=None, dL=None, *, return_end=False):
     """Return B,C,dB,dC on endpoint stations. B,C are dimensionless.
 
     Integrates the actual angular frame defect with RK4. Exact continuum
     initial conditions use the period-normalized equatorial development.
+    With return_end=True, append v_end=(nu,3) and dv_end=(nu,3,m) or None.
+    A vanishing v_end matches the true cap frame up to one orthogonal map.
     Radial and angular quadratures remain numerical and must be refined.
     """
     t, u = np.asarray(t, dtype=float), np.asarray(u, dtype=float)
@@ -178,6 +180,10 @@ def transport(t, u, P, radial, L, dP=None, dr=None, dL=None):
         record(v, co)
     B, C = (np.stack(items) for items in rows)
     dB, dC = (np.stack(items) for items in derivatives) if jac else (None, None)
+    if return_end:
+        end_v = np.stack([item.v if jac else item for item in v], axis=1)
+        end_d = np.stack([item.d for item in v], axis=1) if jac else None
+        return B, C, dB, dC, end_v, end_d
     return B, C, dB, dC
 
 
@@ -211,18 +217,19 @@ def jacobian_check(state):
     dr = np.zeros((*r.shape, 2))
     dr[:, :, 1] = .013 * np.stack((np.cos(tf), -np.sin(tf), -np.cos(tf)))
     dl = np.array([0., .07 * state.L])
-    _, _, db, dc = transport(t, u, p, r, state.L, dp, dr, dl)
+    _, _, db, dc, _, de = transport(t, u, p, r, state.L, dp, dr, dl, return_end=True)
     result = []
     h = 2e-6
     for j in range(2):
         sides = []
         for sign in (-1, 1):
             step = sign * h
-            sides.append(transport(t, u, p + step * dp[:, :, j], r + step * dr[:, :, j],
-                                   state.L * np.exp(step * dl[j] / state.L))[:2])
+            B, C, _, _, end, _ = transport(t, u, p + step * dp[:, :, j], r + step * dr[:, :, j],
+                                          state.L * np.exp(step * dl[j] / state.L), return_end=True)
+            sides.append((B, C, end))
         diffs = [(new - old) / (2 * h) for new, old in zip(sides[1], sides[0])]
         errors = [np.max(abs(fd - deriv[..., j])) / max(1., np.max(abs(fd)))
-                  for fd, deriv in zip(diffs, (db, dc))]
+                  for fd, deriv in zip(diffs, (db, dc, de))]
         result.append(max(errors))
     if max(result) > 3e-6:
         raise ArithmeticError(f"transport chain derivative error {result}")
@@ -244,12 +251,15 @@ def diagnose(state, nt, nu, subdivisions, world_path, check_jac):
     def run(sub):
         t = midpoint_grid(np.linspace(0, 1, (nt - 1) * sub + 1))
         p, r = state_inputs(state, t, u)
-        B, C, _, _ = transport(t, u, p, r, state.L)
-        return B[::sub], C[::sub]
-    coarse = run(subdivisions)
-    B, C = run(2 * subdivisions)
+        B, C, _, _, end, _ = transport(t, u, p, r, state.L, return_end=True)
+        return B[::sub], C[::sub], end
+    coarse_B, coarse_C, coarse_end = run(subdivisions)
+    B, C, end = run(2 * subdivisions)
     out = dict(metric_id=state.metric_id, grid=[nt, nu], finer_RK_subintervals=2 * subdivisions,
-               **summary(B, C, t0, u), refinement_BC_max=[float(abs(v - w).max()) for v, w in zip((B, C), coarse)])
+               **summary(B, C, t0, u), refinement_BC_max=[float(abs(B - coarse_B).max()), float(abs(C - coarse_C).max())],
+               terminal_v_component_max=abs(end).max(axis=0).tolist(),
+               terminal_frame_variation_quadrant=float(simpson(np.linalg.norm(end, axis=1), x=u)),
+               terminal_v_refinement_max=float(abs(end - coarse_end).max()))
     if world_path is not None:
         with np.load(world_path, allow_pickle=False) as world:
             if (str(world["metric_id"]) != state.metric_id or not np.allclose(world["t"], t0, atol=1e-13, rtol=0) or
