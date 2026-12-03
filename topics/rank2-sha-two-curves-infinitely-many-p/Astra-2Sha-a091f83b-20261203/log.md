@@ -131,3 +131,5 @@ R26已单独推送c0f2400b4b1731b1e6718fdb99dc34799e13623a，规则读取def121c
 ## 2026-12-03 台北19:29 — R28真实正规化与原整单位
 
 workflow和Manin程序推送29c7cb5a4d27e36198d96457b9bdca4c7018c139，三次非快进即时rebase后成功，规则读ef8f180b0d6458eaf1dec778acfd74459729beca无变；#16回执7376718671，Actions run47095949170已启动。R28根逐式核BSV常数不为零、零/全局部条件、Poitou–Tate中q与j的转置、derived特化Tor项及τ循环因子计数；AH原文与#17 R9全文已读。配套原函数除子、Θ的12次规范、原ray塔的−1作用和3倍平滑等式均核，系数中心范数20或40，p>5为整单位。仅发表完整等式及实际原有限层约束，不宣称无穷非消失。
+
+R28实际推送dfc6df4dadffdcd676ce8373ffe9860db1e4d8ed，规则读2831ba206c189610cff7072d25b6abdf410a6295无变。run47095949170两job在开始计算前因Sage镜像缺gmpxx.h而编译失败；改为ubuntu运行器显式apt安装GMP开发头和NumPy/SymPy，保留所有数学源码，仅更新运行器的Python入口及workflow依赖设置。新run继续两原p=7,11参数，未增加测试范围；继续原单位的真实几何传输。

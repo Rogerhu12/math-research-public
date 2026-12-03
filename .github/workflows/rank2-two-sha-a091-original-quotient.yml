@@ -30,17 +30,21 @@ jobs:
           sparse-checkout: |
             topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts
           persist-credentials: false
-      - name: Pull the pinned Sage 10.6 image
+      - name: Prepare the exact arithmetic dependencies
         shell: bash
         run: |
           set -euo pipefail
-          docker pull sagemath/sagemath@sha256:19995db6194f4a4bab18ce9a88556fd15b9ed5e916b4504fefe618a7796ddbdb
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y g++ libgmp-dev python3-numpy python3-sympy
+          g++ --version
+          python3 -c 'import sys, numpy, sympy; print(sys.version); print("numpy", numpy.__version__, "sympy", sympy.__version__)'
       - name: Compute the original marked quotient using exact arithmetic
         shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          PYTHONDONTWRITEBYTECODE: 1
         run: |
           set -euo pipefail
           scripts=topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts
           sha256sum "$scripts/robert-q2-marks.cpp" "$scripts/robert-q2-ghost.py" "$scripts/robert-q2-manin.py" "$scripts/run-robert-q2.sh"
-          container=rank2-two-sha-a091-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-${{ matrix.prime }}
-          trap 'docker rm -f "$container" >/dev/null 2>&1 || true' EXIT
-          timeout --kill-after=15s 1800s docker run --rm --name "$container" --init --cpus=4 --memory=16g --memory-swap=16g --pids-limit=256 --network=none --read-only --cap-drop=ALL --security-opt=no-new-privileges --tmpfs /tmp:rw,nosuid,nodev,size=512m --mount "type=bind,source=$GITHUB_WORKSPACE/$scripts,target=/work,readonly" -e DOT_SAGE=/tmp/rank2-sage -e PYTHONDONTWRITEBYTECODE=1 -e OPENBLAS_NUM_THREADS=1 --entrypoint /bin/bash sagemath/sagemath@sha256:19995db6194f4a4bab18ce9a88556fd15b9ed5e916b4504fefe618a7796ddbdb /work/run-robert-q2.sh ${{ matrix.prime }}
+          timeout --kill-after=15s 1800s bash "$scripts/run-robert-q2.sh" ${{ matrix.prime }}
