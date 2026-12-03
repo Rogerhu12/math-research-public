@@ -23,45 +23,48 @@ All numerical comparisons below use one and the same common raw curve,
 
 Write the raw curve as
 
-\[
- X(u)=\left(\sum_{k\ {m odd}}a_k\cos ku,
- \sum_{k\ {m odd}}b_k\sin ku,
- z_0+\sum_{k\ {m even}}c_k\cos ku\right).
-\]
+$$
+ X(u)=\left(\sum_{k\ {
+m odd}}a_k\cos ku,
+ \sum_{k\ {
+m odd}}b_k\sin ku,
+ z_0+\sum_{k\ {
+m even}}c_k\cos ku\right).
+$$
 
-The `z,m` direction is \(\dot X=\cos(mu)e_z\). The `p,m` direction is
-\(\dot X=\cos(mu)(\cos u,\sin u,0)\). Thus its two x coefficients
-at \(m-1,m+1\) receive \(1/2,1/2\), and its two y coefficients receive
-\(-1/2,1/2\). This fixes the sign and the meaning of every raw column.
+The `z,m` direction is $\dot X=\cos(mu)e_z$. The `p,m` direction is
+$\dot X=\cos(mu)(\cos u,\sin u,0)$. Thus its two x coefficients
+at $m-1,m+1$ receive $1/2,1/2$, and its two y coefficients receive
+$-1/2,1/2$. This fixes the sign and the meaning of every raw column.
 Differentiating these finite trigonometric sums with respect to u supplies
-\(\dot X,\dot X',\ldots,\dot X''''\) without numerical differencing.
+$\dot X,\dot X',\ldots,\dot X''''$ without numerical differencing.
 
-Set \(p=X'\), \(q=X''\), \(j=X'''\), \(f=X''''\), and
+Set $p=X'$, $q=X''$, $j=X'''$, $f=X''''$, and
 
-\[
+$$
  P=p\cdot p,\quad h=\sqrt P,\quad D=p\times q,\quad H=D\cdot D,
  \quad D_u=p\times j,\quad D_{uu}=q\times j+p\times f.
-\]
+$$
 
 Then
 
-\[
+$$
 \begin{aligned}
 P_u&=2p\cdot q,&P_{uu}&=2(q\cdot q+p\cdot j),\\
 H_u&=2D\cdot D_u,&H_{uu}&=2(D_u\cdot D_u+D\cdot D_{uu}),\\
 T&=D\cdot j,&T_u&=D\cdot f.
 \end{aligned}
-\]
+$$
 
 Every dotted quantity follows by the bilinear product rules, for example
-\(\dot D=\dot p\times q+p\times\dot q\),
-\(\dot P=2p\cdot\dot p\), \(\dot h=\dot P/(2h)\).
+$\dot D=\dot p\times q+p\times\dot q$,
+$\dot P=2p\cdot\dot p$, $\dot h=\dot P/(2h)$.
 For n equispaced raw nodes the normalization is
 
-\[
+$$
  \mu={1\over n}\sum_i h_i,\qquad
  \dot\mu={1\over n}\sum_i{p_i\cdot\dot p_i\over h_i}.
-\]
+$$
 
 The continuous formula replaces this mean by the normalized integral; its
 derivative has the same expression with an integral. No claim equates the
@@ -69,27 +72,27 @@ finite mean with that continuous integral exactly.
 
 ## 2. Arclength primitive and angle
 
-Let \(\mathcal I\) be the exact linear operator implemented by the existing
-FFT, zero mode removal, division by \(ik\), inverse FFT and subtraction of
+Let $\mathcal I$ be the exact linear operator implemented by the existing
+FFT, zero mode removal, division by $ik$, inverse FFT and subtraction of
 the value at raw node zero. Its twiddles and node count are fixed. The old
-cone code forms \(a=\mathcal I h/\mu\). Therefore
+cone code forms $a=\mathcal I h/\mu$. Therefore
 
-\[
+$$
  \dot a={\mathcal I\dot h\over\mu}
           -{\dot\mu\over\mu}a.                 \tag{1}
-\]
+$$
 
 The implementation evaluates both FFTs and differentiates the division
-by \(k\mu\) before the inverse FFT. It also differentiates the final
+by $k\mu$ before the inverse FFT. It also differentiates the final
 subtraction at node zero. The Nyquist convention is the original cone
 convention. For the Cauchy initializer, its own original `lattice`
 operator is used, including its zeroed Nyquist coefficient.
 
 ## 3. Original cone formulas
 
-Fix \(R>0\), \(r\ge R\), \(W\), \(E=1+W^2\), \(S=\sqrt E\), and set
+Fix $R>0$, $r\ge R$, $W$, $E=1+W^2$, $S=\sqrt E$, and set
 
-\[
+$$
 \begin{aligned}
  A&=3P_uH-PH_u,&A_u&=3P_{uu}H+2P_uH_u-PH_{uu},\\
  Q&=E\mu^2H-P^3,&Q_u&=E\mu^2H_u-3P^2P_u,\\
@@ -100,13 +103,13 @@ Fix \(R>0\), \(r\ge R\), \(W\), \(E=1+W^2\), \(S=\sqrt E\), and set
  b_t&={\mu\over h}F\left(G_u+
        G\left({3P_u\over2P}-{H_u\over H}\right)\right).
 \end{aligned}
-\]
+$$
 
 Here `bt` has precisely the meaning in the original cone implementation;
 the subscript distinguishes this stored derivative from a raw parameter
 derivative. The endpoint formulas are
 
-\[
+$$
 \begin{aligned}
  t&={r^2-R^2\over R+\sqrt{r^2+b^2(r^2-R^2)}},&
  c&={R+t\over r},&s&={b\,t\over r},\\
@@ -117,11 +120,11 @@ derivative. The endpoint formulas are
  M_*&={C(bc-s)\over J},&
  N_*&={Cr(c+bs)\over J}.
 \end{aligned}                                                    \tag{2}
-\]
+$$
 
 All dotted quantities in (2) are computed by the rules
 
-\[
+$$
 \begin{aligned}
  (xy)^{\displaystyle\cdot}&=\dot x y+x\dot y,&
  (x/y)^{\displaystyle\cdot}&=(\dot x-(x/y)\dot y)/y,\\
@@ -133,26 +136,26 @@ All dotted quantities in (2) are computed by the rules
  (\operatorname{atan2}(y,x))^{\displaystyle\cdot}
    &={x\dot y-y\dot x\over x^2+y^2}.
 \end{aligned}                                                    \tag{3}
-\]
+$$
 
-In particular \(\dot\phi\), \(\dot J\), and \(\dot w\) are retained.
+In particular $\dot\phi$, $\dot J$, and $\dot w$ are retained.
 At the projected port,
 
-\[
+$$
 \begin{aligned}
  N_0&={1\over n}\sum_i N_{*,i}w_i,\\
  M_k&={2\over n}\sum_i M_{*,i}w_i\sin(2k\phi_i),\\
  N_k&={2\over n}\sum_i N_{*,i}w_i\cos(2k\phi_i).
 \end{aligned}
-\]
+$$
 
 For example the complete derivative of the sine row is
 
-\[
+$$
  \dot M_k={2\over n}\sum_i
  \left[(\dot M_{*,i}w_i+M_{*,i}\dot w_i)\sin(2k\phi_i)
  +2kM_{*,i}w_i\cos(2k\phi_i)\dot\phi_i\right].       \tag{4}
-\]
+$$
 
 The cosine row has the corresponding minus-sine phase term; the mean row
 has no phase term. Equations (1)–(4) show explicitly why differentiating
@@ -161,18 +164,18 @@ raw boundary derivative.
 
 ## 4. The spatial two-jet is differentiated as well
 
-Let \(T_p=p/h\), \(B_p=D/\sqrt H\), \(N_F=B_p\times T_p\),
+Let $T_p=p/h$, $B_p=D/\sqrt H$, $N_F=B_p\times T_p$,
 
-\[
+$$
  \alpha=-{Ph\over\mu\sqrt H},\quad
  \beta=-\sqrt{E-\alpha^2},\quad
  n={\beta N_F-\alpha B_p\over S},\quad
  A_0={\alpha N_F+\beta B_p\over S},\quad O=(0,0,z_0).
-\]
+$$
 
 The original developed spatial data are
 
-\[
+$$
 \begin{aligned}
 Y&=O+{R\over\mu}(X-O)+St(A_0+bT_p),\\
 A_l&=-(cA_0+sT_p),&X_u&=r(-sA_0+cT_p),\\
@@ -181,11 +184,11 @@ X_{ll}&={nCv_0^2\over rJu_0},&
 X_{lu}&=nM_*-{X_u\over rS},&
 X_{uu}&=nN_*+{rA_l\over S}.
 \end{aligned}
-\]
+$$
 
 The same rules (3) and bilinear cross product rule differentiate every
-component. They include the \(-R\dot\mu(X-O)/\mu^2\) normalization term
-in \(\dot Y\). There is no coordinate subtraction of two macroscopic
+component. They include the $-R\dot\mu(X-O)/\mu^2$ normalization term
+in $\dot Y$. There is no coordinate subtraction of two macroscopic
 spatial cones in this derivative.
 
 ## 5. Original Cauchy initial data
@@ -193,7 +196,7 @@ spatial cones in this derivative.
 Using its own original raw jet evaluation and `Math.hypot` speed, the
 initializer differentiates
 
-\[
+$$
 \begin{aligned}
 c_0&=\mu/h,&
 f_0&=\tfrac12\log\!\left({256Q\over EP^3}\right),\\
@@ -205,24 +208,24 @@ v_0&={E\mu P^{3/2}\over H}
 s_0&=(\alpha_0N_F+\beta_0B_p)/S,&
 t_0&=T_p,&n_0&=s_0\times t_0.
 \end{aligned}
-\]
+$$
 
 The six scalar Cauchy components are
-\((f_0,v_0,z_0+(R/\mu)(X_z-z_0),(s_0)_z,(t_0)_z,(n_0)_z)\).
+$(f_0,v_0,z_0+(R/\mu)(X_z-z_0),(s_0)_z,(t_0)_z,(n_0)_z)$.
 The same fixed Fourier projector is applied to both the initial f/v
 values and their derivatives. The material angle is
-\(\theta=u+\mathcal I_C(h/\mu-1)\), with the original Cauchy operator
-\(\mathcal I_C\); its derivative is
-\(\mathcal I_C(\dot h/\mu-h\dot\mu/\mu^2)\).
+$\theta=u+\mathcal I_C(h/\mu-1)$, with the original Cauchy operator
+$\mathcal I_C$; its derivative is
+$\mathcal I_C(\dot h/\mu-h\dot\mu/\mu^2)$.
 The exported `frame`/`dframe` include all three components of s, t, n,
 so the full spatial evolution can use the same initial variation.
 
 ## 6. Proof of differentiation and original interior elimination
 
-Assume \(P,H,Q>0\), \(J>0\) at all evaluation nodes and the prescribed
-positive cone branches. For \(r\ge R>0\), the cone radicand and
-\(u_0=(R+(1+b^2)t)/r\) are positive; also
-\(E-\alpha^2=Q/(\mu^2H)>0\). Consequently every denominator and
+Assume $P,H,Q>0$, $J>0$ at all evaluation nodes and the prescribed
+positive cone branches. For $r\ge R>0$, the cone radicand and
+$u_0=(R+(1+b^2)t)/r$ are positive; also
+$E-\alpha^2=Q/(\mu^2H)>0$. Consequently every denominator and
 square-root branch in the formulas is regular in a neighborhood of the
 base curve. The finite trigonometric evaluation, FFT and projection are
 linear. Every other operation is differentiable there with (3).
@@ -233,13 +236,13 @@ used only to check the implementation.
 
 The optional fourth `rightDerivative` argument of
 `free_raw_joint_schur.endpointResponse` now accepts these original
-\(\dot M,\dot N\) values. Its default remains the existing finite
+$\dot M,\dot N$ values. Its default remains the existing finite
 difference path. On the analytic path the original interior matrix,
 mixed mean row, original residual, equator gap convolution/quadrature,
 and complete nodal elimination are unchanged. Only the boundary
 right-hand sides are replaced. The same full band solve supplies
-\(\dot y\), and the reported endpoint derivative is
-\(H_y\dot y-H_{\rm cone,raw}\). Thus no reduced shoulder equation or
+$\dot y$, and the reported endpoint derivative is
+$H_y\dot y-H_{\rm cone,raw}$. Thus no reduced shoulder equation or
 surrogate endpoint has been substituted. The provider is optional so
 previous receipts keep their original arithmetic path.
 
@@ -262,7 +265,7 @@ The following errors are the infinity norm of the derivative difference
 multiplied by the stated physical column unit. The old nominal steps
 are exactly those in `free_raw_joint_schur.cjs`. Richardson uses the
 independently recomputed original values and
-\((4D_{h/2}-D_h)/3\); it does not call the analytic derivative to form
+$(4D_{h/2}-D_h)/3$; it does not call the analytic derivative to form
 the extrapolation.
 
 | Column | Unit | Old nominal h | Old central error | Error at 2h / error at h | Best checked Richardson error |
@@ -313,21 +316,21 @@ with the same original field and its original Hermite representation.
 The five base rows, in order (x half-chord, y half-chord, relative
 vertical axis position, x tangent angle, y tangent angle), are
 
-\[
+$$
 (-7.821808756247606\,10^{-10},\ -1.2706234953085982\,10^{-9},\
  5.674509018227525\,10^{-8},\ 1.223426023155838\,10^{-6},\
  6.448566103323117\,10^{-7}).
-\]
+$$
 
 For the independently integrated 3/6 subdivisions, the maximum
 difference in each of the five **physically scaled derivative rows**
 was, respectively,
 
-\[
+$$
 (1.6902041437094588\,10^{-15},\ 4.475630026931493\,10^{-14},\
  5.42003546785751\,10^{-13},\ 5.4134661705597387\,10^{-14},\
  7.024751331845269\,10^{-12}).
-\]
+$$
 
 The units are 1e−9/1e−11 for low z/p columns and 1e−13/1e−14
 for modes at least 64. These are finite comparisons, not certified
