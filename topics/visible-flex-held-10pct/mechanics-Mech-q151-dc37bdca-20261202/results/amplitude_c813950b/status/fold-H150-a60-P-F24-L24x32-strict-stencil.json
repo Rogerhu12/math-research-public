@@ -5,7 +5,7 @@
   "stage": "progress",
   "at_utc": "2026-12-03T05:45:48.890918+00:00",
   "status": "running",
-  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
   "hashes": {
     "parent_event.json": "c91c90f4da70b435d117b82060e26d275a49e7f7f0d875414b60bb1f50dcf5cb",
     "parent_sections.json": "a311f3d96a216865cab216915a34be7b07d4a05362321a25af53a7760597b0f5",
@@ -24,5 +24,7 @@
     "sections.json",
     "seed_from_A.json",
     "stencil_repair.json"
-  ]
+  ],
+  "root_rules_changed": true,
+  "previous_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328"
 }
