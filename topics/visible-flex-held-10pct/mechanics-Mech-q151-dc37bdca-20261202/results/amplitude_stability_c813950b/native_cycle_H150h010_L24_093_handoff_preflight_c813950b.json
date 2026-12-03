@@ -1,0 +1,184 @@
+{
+  "status": "frozen_predictor_order_and_published_parent_receipts_verified",
+  "request_sha256": "e62550bf337c6c04bbc84257a295287efd85d7fc6559b9e4dbc2fd6741d8f7ca",
+  "migration_sha256": "9010fbcaffbd3912b928aab670b67f0230150917df2d1cfab4d11c6e6bac7dd1",
+  "old_source": "f92840498a5bd4726cc983abe683612c1039e204",
+  "new_source": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+  "old_fingerprint": "3498ac3ce3d34fcaaf5ea702a5a5c6189802cc9a4698edd7ba8016f28e127e7c",
+  "new_fingerprint": "ca511e2716f322f79bf8d6a2834a462a1b1df7d38c524b0aaf429a9a1916f84e",
+  "archived_segment_sha256": "5831d158d64f88a37c993146bbb75eb608035d12ab524318412d599f4f355692",
+  "archived_journal_sha256": "76794d8362e9b3f9fe1a8e8744c143dcd82787cf6a3a1235d14a5e3f757609bf",
+  "last_accepted_entry_sha256": "4de8d42875f2e1b1be09ac4712bfa25a5742e56a4c1b894940467fa0f4bb323e",
+  "frozen_software_QA": [
+    {
+      "receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_c813950b.json",
+      "receipt_sha256": "f534bb993bdf61b5fc3a28c1c19e903784a55707ac75fbcc6f34e1c94ddf59f7",
+      "entrypoints": [
+        "check_amplitude_phase_predictor_c813950b.py",
+        "check_amplitude_native_cycle_c813950b.py"
+      ],
+      "frozen_scripts_verified": 23
+    },
+    {
+      "receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_strict_c813950b.json",
+      "receipt_sha256": "be1e16d9f249fd31e625d6e58dde495df0b711e88e787b7a0ee8a59383c81f03",
+      "entrypoints": [
+        "check_amplitude_zero_alias_driver_c813950b.py"
+      ],
+      "frozen_scripts_verified": 23
+    }
+  ],
+  "archived_parent_rows": [
+    {
+      "alpha_deg": 0.0,
+      "archive_state_sha256": "9b2b554a5aef570705188366be3e04c9b730216b7cf366e6d47d0d25f56fe74e",
+      "C_mm": 8.977427635821453,
+      "S_mm": 0.0,
+      "constraint_inf": 1.7347473833847928e-28,
+      "initial_dual": 4.9509887757487765e-14,
+      "final_dual": 4.9509887757487765e-14,
+      "correction_steps": 0,
+      "true_Newton_directions": 0
+    },
+    {
+      "alpha_deg": 7.5,
+      "archive_state_sha256": "f7c7b8af2fbd2e949dfee4af297ecb654ef6aaf071ff939f86406276479524f6",
+      "C_mm": 8.738059676800622,
+      "S_mm": 8.147532652906797e-17,
+      "constraint_inf": 7.771561172376096e-16,
+      "initial_dual": 11.684572685665811,
+      "final_dual": 8.189918224318274e-06,
+      "correction_steps": 6,
+      "true_Newton_directions": 3
+    },
+    {
+      "alpha_deg": 11.25,
+      "archive_state_sha256": "2b59e729ca2d81e574cb37424304a59e1d6b88719b719c609435ba2114d928e0",
+      "C_mm": 8.432619761145192,
+      "S_mm": 7.835553801825423e-16,
+      "constraint_inf": 1.3322676295501878e-15,
+      "initial_dual": 24.911507859559663,
+      "final_dual": 1.0528974128120435e-06,
+      "correction_steps": 8,
+      "true_Newton_directions": 5
+    },
+    {
+      "alpha_deg": 13.125,
+      "archive_state_sha256": "f0c116aaf833909338eb916aa3e29a6d43f5e278bdda483c6840630ac98fc22a",
+      "C_mm": 8.222934408839311,
+      "S_mm": 2.3037848431631366e-16,
+      "constraint_inf": 1.3322676295501878e-15,
+      "initial_dual": 12.700265987947596,
+      "final_dual": 7.026509848469303e-08,
+      "correction_steps": 7,
+      "true_Newton_directions": 4
+    },
+    {
+      "alpha_deg": 15.0,
+      "archive_state_sha256": "361da6c274b6041d2991ce0c10892a913f1a13a63462662fb508c66ed7afbae2",
+      "C_mm": 7.968679587718828,
+      "S_mm": 7.672861256680118e-16,
+      "constraint_inf": 4.440892098500626e-16,
+      "initial_dual": 16.483831390490874,
+      "final_dual": 4.309826422890709e-06,
+      "correction_steps": 7,
+      "true_Newton_directions": 4
+    },
+    {
+      "alpha_deg": 16.875,
+      "archive_state_sha256": "d11f99abc28ea9af0371006fc8fa6821f2061aa6d26e435d6dc183072960791d",
+      "C_mm": 7.663772059254393,
+      "S_mm": -1.9812855868922323e-15,
+      "constraint_inf": 1.7763568394002505e-15,
+      "initial_dual": 20.144064597866805,
+      "final_dual": 6.189142804726207e-07,
+      "correction_steps": 8,
+      "true_Newton_directions": 5
+    },
+    {
+      "alpha_deg": 18.28125,
+      "archive_state_sha256": "1c20b1bb843653e8bf92d3549aee68e51f609f17d0e0f707cf36aaa1a0a09f23",
+      "C_mm": 7.398112645213749,
+      "S_mm": 2.882158962115053e-15,
+      "constraint_inf": 1.7763568394002505e-15,
+      "initial_dual": 14.458597194733771,
+      "final_dual": 1.4732245833904261e-06,
+      "correction_steps": 7,
+      "true_Newton_directions": 4
+    }
+  ],
+  "failed_subdivisions": 6,
+  "local_archive_reopened": false,
+  "actual_new_shell_step_computed": false,
+  "manufactured_predictor_order": {
+    "kind": "manufactured_open_ray",
+    "angle_deg": 18.28125,
+    "bordered_relative_residual": 1.0356487376705103e-15,
+    "rows": [
+      {
+        "step_deg": 1.0,
+        "projection": {
+          "dual": 0.11952550454246345,
+          "max_constraint_error": 0.0
+        },
+        "phase_tangent": {
+          "dual": 0.006801839764639715,
+          "max_constraint_error": 0.0
+        }
+      },
+      {
+        "step_deg": 0.5,
+        "projection": {
+          "dual": 0.06001485283588193,
+          "max_constraint_error": 1.1102230246251565e-16,
+          "observed_order": 0.9939269987713786
+        },
+        "phase_tangent": {
+          "dual": 0.0016915486812781274,
+          "max_constraint_error": 0.0,
+          "observed_order": 2.007580322721943
+        }
+      },
+      {
+        "step_deg": 0.25,
+        "projection": {
+          "dual": 0.030065113571734654,
+          "max_constraint_error": 0.0,
+          "observed_order": 0.9972291833740434
+        },
+        "phase_tangent": {
+          "dual": 0.0004217542610954598,
+          "max_constraint_error": 1.1102230246251565e-16,
+          "observed_order": 2.003870147588574
+        }
+      },
+      {
+        "step_deg": 0.125,
+        "projection": {
+          "dual": 0.015046303245992428,
+          "max_constraint_error": 0.0,
+          "observed_order": 0.9986813362466551
+        },
+        "phase_tangent": {
+          "dual": 0.00010529582554208554,
+          "max_constraint_error": 0.0,
+          "observed_order": 2.0019544027329554
+        }
+      },
+      {
+        "step_deg": 0.0625,
+        "projection": {
+          "dual": 0.007526503356407441,
+          "max_constraint_error": 0.0,
+          "observed_order": 0.9993573900189306
+        },
+        "phase_tangent": {
+          "dual": 2.630604545335107e-05,
+          "max_constraint_error": 1.1102230246251565e-16,
+          "observed_order": 2.0009819499568513
+        }
+      }
+    ]
+  },
+  "scope": "The service ZIP is pinned for mandatory verification of every original sealed member on the continuation worker. The local check uses the independently published segment and journal. The residual order below uses a manufactured model; the next real shell trial records both original-grid candidate merits."
+}
