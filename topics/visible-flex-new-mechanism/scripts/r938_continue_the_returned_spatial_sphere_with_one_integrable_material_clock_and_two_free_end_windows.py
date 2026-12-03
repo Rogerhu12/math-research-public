@@ -164,8 +164,19 @@ def main():
         temp.replace(out/'summary.json')
     save()
     try:
-        # The prior routine only authenticates/recreates b225, its old disk and the original five layouts.
-        groups,disk,m,donor,_,_,_=paid.prepared(cfg,o.input,doc)
+        # Only the actual donor definitions are needed. Prior LPs, seed comparisons,
+        # and the former b225 five-layout metric calculation are not repeated.
+        groups,disk=paid.direct.previous(cfg['previous'],o.input,doc)
+        m=paid.net.ControlNet(opt)
+        parent_net=cfg['bounded'];bf=o.input/'bounded'
+        prev=json.loads(paid.digest(bf,parent_net['summary']).read_bytes())
+        if prev['state']!=parent_net['state'] or prev['status']!='complete':raise ValueError('Changed original spatial spline definition')
+        with np.load(paid.digest(bf,parent_net['state']),allow_pickle=False) as h:
+            if not np.array_equal(h['radial_knots'],m.knots) or h['angular_quarter']!=m.m or list(h['collars'])!=[m.lw,m.rw]:
+                raise ValueError('Changed donor knots or the two original end windows')
+            if h['left']!=m.a or h['right']!=m.b or h['reach']!=m.radius or h['ball']!=m.R:
+                raise ValueError('Changed donor physical interval or bounded controls')
+            donor=paid.core.Donor(m,h['controls'].copy())
         p=cfg['perspective'];f=o.input/'perspective';receipt=json.loads(paid.digest(f,p['summary']).read_bytes())
         if receipt['status']!='complete' or receipt['final_state']!=p['state'] or receipt['final']['files']!=p['maps']:
             raise ValueError('Different final perspective state')
@@ -176,6 +187,9 @@ def main():
         doc['physical_windows']=[w.tolist() for w in gates.widths]
         doc['whole_D_bound']=receipt['continuous_D']
         support_arc=float(opt['pole_time'])-m.b+gates.extents[1]
+        info=cfg['previous']['disk'];dr=json.loads(paid.digest(o.input/'disk',info['summary']).read_bytes())
+        if cfg['bounded_polar_certificate'] not in dr['refinements'][1]['hard_extent_rational_bounds']:
+            raise ValueError('Requested outer disk interval has no matching archived certificate')
         if support_arc>cfg['bounded_polar_certificate']['covered_through_arc']:
             raise ValueError('Proposed collar extends beyond the certified disk')
         rr=Fraction(cfg['bounded_polar_certificate']['upper_radius'])
