@@ -45,3 +45,5 @@
 - 2026-12-04（台北）：R16主篇推d55d228。补充根读原R67/R53的全部大中央权非零输入，核乘法测度每tame分量无零因子、独立角的两坏位极层不抵消及Vandermonde构造Q=2B−B²。全有限轨道ρ/contact下界与同商族上界相合；绝不把ρ界作André亚纯半径界。
 
 - 2026-12-04（台北）：R16补充推20c4baa。R18根审R70完整transpose相位、真实两carry、分支输入的低阶滤过及det指数多项式双零计数；精确有理脚本实际通过两middle区间，给r+s≠0；Dickson有理根论排固定edge bands。未从首层上界推higher长度或usual有限性。
+
+- 2026-12-04（台北）：R18推622667b。R19根核原乘法Iwasawa distinguished整除、每有限χ双零、带真实deck因子的微分Hecke shell递推、零球总质量0的整测度拼接及formal唯一性。其同一global微分向量整性强于解析；保留moving p>n与proper分支费用，未声称无穷usual有限性。

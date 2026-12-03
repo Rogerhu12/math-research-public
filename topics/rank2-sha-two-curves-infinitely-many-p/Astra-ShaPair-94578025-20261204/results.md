@@ -45,3 +45,5 @@
   [R16补充：完整有限Gaussian轨道的准确权衡](results/R16-supplement-full-finite-gaussian-orbit-and-sharp-tradeoff.md)。固定r个独立角的任意非零有限Laurent组合均有ρ≥½Σw_i log l_i−C及contact≪support大小；同一二次差分类有显式族contact≈T^r、ρ≈T、τ≈T^(−r)。固定r的指数最优，不证明τ=0或uniformization容量。
 
 - **R18（已证明，中间结果）**：[单曲线原惰素块的第一Bockstein](results/R18-first-bockstein-of-each-original-inert-block.md)。真实双carry给两个节点分支的2×2符号；异常degree至多1+√(8p)，故第二Smith层维数≤3+2√(8p)，至少2p−O(√p)正指数恰1。两端clogp带必可逆，原mixed/matching条目额外除性对首层无贡献。附原两权四middle值的严格有理区间脚本。
+
+- **R19（已证明，中间结果）**：[同一纯Gaussian方程的原ordinary整导数](results/R19-integral-ordinary-derivatives-of-the-same-fixed-gaussian-equation.md)。全部R15有限商字符j阶零恰等价于真j次逆的导数具有整有界Amice测度；实际两相位Hecke递推和零球兼容拼接保整到所有壳。R9同一固定微分向量因此全阶整，但p>n最优费用原样保留；三次tame和principal共同Wieferich缺口明确隔离，高contact几何换代表不改善此尾。
