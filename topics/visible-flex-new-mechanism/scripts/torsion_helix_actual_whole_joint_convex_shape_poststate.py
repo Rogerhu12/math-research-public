@@ -240,6 +240,16 @@ def main():
         for h in (Q(1,64),Q(1,32),Q(1,16)):
             B,grid,U,C,kind=make_rows(P,F,val["finite_energy"],cloud,data,curv,pairs,h)
             acts,mix,trace,gains,dual=optimize(U,C,cloud.display[indices],a.oracle_budget)
+            # Preserve the actual supporting functional before any zero-step decision.
+            # A wider true-anchor domain may then be tested without repeating the prior LP or physics.
+            multipliers=np.asarray(dual["row_multipliers"],float)
+            combined=np.tensordot(multipliers,U,axes=(0,0));offset=multipliers@C
+            dual_file=out/("joint_anchor_support_"+str(h.denominator)+".npz")
+            np.savez_compressed(dual_file,grid_indices=grid,anchor_linear=combined,anchor_constant=offset,
+                row_multipliers=multipliers,old_core_station_indices=indices,spacing=np.array(str(h)),
+                harmonic_parent=np.array(a.harmonic_sha),force_parent=np.array(a.force_sha))
+            dual.update(field_state=dual_file.name,field_state_sha256=hull.sha(dual_file),
+                stored_anchor_functional="Sum of positive parts of anchor_linear[j] dot Y_j plus anchor_constant[j]; binary64 coefficients of this particular finite dual.")
             chosen=mixed_design(P,B,grid,cloud,indices,acts,mix,h)
             line=dict(spacing=str(h),protected_lattice_cubes=len(grid),addressed_tests=kind,finite_oracle=trace,best_support_dual=dual,
                       final_displayed_improvements=gains,restricted_minimum=min(gains),genuine_geometry_selection=chosen is not None)
