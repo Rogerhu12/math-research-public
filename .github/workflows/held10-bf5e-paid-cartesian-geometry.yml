@@ -1,0 +1,134 @@
+name: Held10 bf5e attach paid Cartesian geometry and curvature
+'on':
+  push:
+    paths:
+    - .github/workflows/held10-bf5e-paid-cartesian-geometry.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-paid-cartesian-geometry-receipt
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: 0b8452252a54775a63efcdabcceffe8247984c38
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - name: Check the four actual completed parents and immutable artifacts
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const fs=require('fs'),path=require('path');
+          const parents=[
+            [47048069684,'6d1b33fe789a9a60cfa55a3626e50718f1865b12',15695486759,'held10-bf5e-signed-certificate-47048069684-1','263b216937dbda643da8b0e5a272a2ed178c060e623dc83ac276e5ff9cacb15f'],
+            [47052684562,'5606d903b6019353d2ac9dc2dde30b088c255911',15697753376,'held10-bf5e-cartesian-frame-47052684562-1','eb339de011025e2a7b3f3f53a62d60b33ec8f3b49c915cfe5e0dfd14cb0954ef'],
+            [47057456205,'7a5ceaf47e1537462aa21b22bd5c17fb68f979ae',15699375599,'held10-bf5e-angular-curvature-47057456205-1','f56275bf227783825b0cb4a55683a0227ad992532e3124ca336c79694ade66ed'],
+            [47063194112,'5d926d40e0e0f1d7c77b24300210236183fd20c4',15697594458,'held10-bf5e-cartesian-geometry-47063194112-1','e17e8f2a9c058fc32a77d98b9d01897d1b49f8d4238a20fc7e817adf348c9a9e']
+          ];
+          const receipts=[];
+          for(const [run_id,head,artifact_id,name,digest] of parents){
+            const {data:r}=await github.rest.actions.getWorkflowRun({...context.repo,run_id});
+            const {data:a}=await github.rest.actions.getArtifact({...context.repo,artifact_id});
+            if(r.status!=='completed'||r.conclusion!=='success'||r.head_sha!==head||r.run_attempt!==1)throw Error('Different completed parent '+run_id);
+            if(a.id!==artifact_id||a.name!==name||a.expired||a.digest!=='sha256:'+digest||a.workflow_run.id!==run_id||a.workflow_run.head_sha!==head)throw Error('Different paid artifact '+artifact_id);
+            receipts.push({run_id,head,artifact_id,name,digest,attempt:1});
+          }
+          const out=path.join(process.env.RUNNER_TEMP,'bf5e-paid-cartesian-geometry');
+          fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'parents.json'),JSON.stringify(receipts,null,2)+'\n');
+          core.info(JSON.stringify(receipts));
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        artifact-ids: 15695486759
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-certificate
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47052684562
+        artifact-ids: 15697753376
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-frame
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47057456205
+        artifact-ids: 15699375599
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-angles
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47063194112
+        artifact-ids: 15697594458
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-spatial
+    - name: Actual pull and current rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-paid-cartesian-geometry"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/bf5e-geometry-rules" HEAD
+        git -C "$RUNNER_TEMP/bf5e-geometry-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/bf5e-geometry-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/bf5e-geometry-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/bf5e-geometry-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/bf5e-geometry-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+    - name: Preserve the own spatial result and guard exact sources
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        import ast,hashlib,json,os,pathlib,shutil
+        S=pathlib.Path(os.environ["GITHUB_WORKSPACE"])/os.environ["TOPIC"]/"scripts/resume_980f70e5"
+        P=pathlib.Path(os.environ["RUNNER_TEMP"])/"bf5e-paid-cartesian-geometry"
+        C=pathlib.Path(os.environ["RUNNER_TEMP"])/"paid-spatial"
+        expected={"attach_paid_cartesian_curvature.py":"540899a2df9998c35565a0d328de157f5f7b9c479b2f58273a492325382473a2","inspect_paid_cartesian_frame_rows.py":"e14d118d5bbfbb0a5266b3db062e54f1807aa89bc2fa968a87e914fd2f899034","combine_cartesian_shoulder_geometry.cjs":"f6cd2ece3219641493c1657be0f510718751636dacb8ca83af911f5eafb796a2"}
+        for name,want in expected.items():
+            b=(S/name).read_bytes();assert hashlib.sha256(b).hexdigest()==want,name
+            if name.endswith(".py"):ast.parse(b)
+        outputs=json.loads((C/"outputs.json").read_text())
+        for name in ["geometry.json","geometry.json.rows.jsonl"]:
+            assert hashlib.sha256((C/name).read_bytes()).hexdigest()==outputs[name],name
+            shutil.copyfile(C/name,P/name)
+        shutil.copyfile(C/"outputs.json",P/"spatial-parent-outputs.json")
+        result=json.loads((P/"geometry.json").read_text())
+        assert result["identity"]["field_sha256"]=="6955b1f150b1e90958d6662dd9a899f49f3006dd580b0ca9fc73d1acde7d59ac"
+        assert result["identity"]["curve"]=="bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9"
+        assert result["identity"]["metric_manifest_sha256"]=="170d754670c131ba1b9456ee396d29ed3068dca22cce389355ebd5e1f444f4ea"
+        assert result["identity"]["frame_manifest_sha256"]=="8a9d30b2b2524e855a9e62d5bc4c89e4ae1c5265fa77edd5a80439842cbd7deb"
+        (P/"sources.json").write_text(json.dumps(expected,indent=2)+"\n")
+        PY
+    - name: Attach paid curvature without repeating any scientific field
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf5e-paid-cartesian-geometry"
+        python3 -u "$S/attach_paid_cartesian_curvature.py" --scripts "$S" --paid "$RUNNER_TEMP/paid-certificate" --frame "$RUNNER_TEMP/paid-frame" --angles "$RUNNER_TEMP/paid-angles" --spatial "$P/geometry.json"
+        python3 -u "$S/inspect_paid_cartesian_frame_rows.py" --frame "$RUNNER_TEMP/paid-frame" --out "$P/frame-propagation-ledger.json"
+        python3 - <<'PY'
+        import hashlib,json,os,pathlib
+        P=pathlib.Path(os.environ["RUNNER_TEMP"])/"bf5e-paid-cartesian-geometry"
+        outputs={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in P.iterdir() if f.is_file() and f.name!="outputs.json"}
+        (P/"outputs.json").write_text(json.dumps(outputs,indent=2)+"\n")
+        print(json.dumps(outputs))
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-paid-cartesian-geometry-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf5e-paid-cartesian-geometry
+        retention-days: 90
+        if-no-files-found: error
