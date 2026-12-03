@@ -716,3 +716,70 @@ $\tau,\beta,a$。当同目标有限组合提供这三项后，才能据准确单
 115a1c5549dc30343edd5c51b4fe57d111ee06a6，
 双 README 相对已读基线均未变化。此项仍只收紧同原真实图的终端后验，
 没有添加原场精化、重求或完整闭族完成声明。
+
+
+## 14. 外部同试场端点 $A/B$ 的纯标量重价接口
+
+reprice_terminal_paid_moments.cjs 的 SHA256 为
+66bc99584be90c3e776638630f3f5cf635e7c49c35f7743f4ce8c699e4185f5a。
+它为后继已证明的更紧 $A_m,B_m$ 提供接口，未在本节宣称已有新的
+全域端点 $A/B$ 证书。原 packet、原 30 次组合及其有限体字均保持。
+
+全部新计算仅消费第 7、9、11、13 节回执里的整数标量。
+已知 $\rho,K,G,J_X$、空间速度上界、角切向方向系数、返回原 256 的
+删除费都不重算。程序逐项反查冻结输出中的准确整数等式。
+例如第 10 节输出的 forcing 是三个非负向上整数项的准确相加，所以可从
+该总数减去两个已知、按原固定顺序重建的整数项，准确恢复
+$\varepsilon_k$。这里反解的是固定源码实际写出的整数求和式，
+并非从两个未知函数的上界相减来推导误差。
+
+若旧报告的 $C_A>0$ 且原有限速度收费为
+$G_X=\lceil C_A V_{\rm old}\rceil_{240}$，
+则有 $V_{\rm old}\leq G_X/C_A$；独立也有
+
+$$
+|\widehat v|
+\leq\frac{\sqrt{U_{xy,\max}^2+U_{z,\max}^2}}{1-E_{\rm prior}}.
+$$
+
+程序取这两个向上界较小值；$C_A=0$ 时仍有第二个界。
+因此不需要重新形成有限 $\widehat v$ 或任何矩阵多项式。
+有限 $\widehat T$ 的范数可用 $1+E_{\rm prior}$；此前已付的空间 frame 界
+可作为新的独立先验，二次项不依赖未证明的新结论。
+
+外部 $A',B'$ 必须针对同一原有限体试场、同一原均值和真物理端点。
+有效输入后取 $A=\min(A_m,A')$、$B=\min(B_m,B')$，
+重新代入第 10、12 节的同一证明；仍检查两真轴的零频相容条件。
+原 $A_u,B_u$ 不替换，显式保留于输出。不会把新的 $A/B$ 改写进原 packet。
+
+CLI 顺序为：
+
+    PACKET BVP REFINED SKEW TANGENT ENDPOINT BINDING OUT
+
+前五个文件的 SHA256 在源码中固定为已经付过的原回执。
+ENDPOINT 沿用原 R296 全域回执字段，必须满足：
+
+- complete_original_domain 为 true，completed_cells 为原 1182，
+  scale_bits 为 240；三格 probe 或前缀无法通过；
+- physical_end、covered_end 均逐字等于 packet 的准确真 cut；
+- initial.exact_mean_shift 与 packet 原均值逐字相同；
+- identity 中 field_sha256、trial_sha256、partition_sha256 分别等于
+  原 6955 字段、ba43 体试场、c8e7 真闭格分段；
+- frame_error_upper、body_error_upper 是非负的 $2^{-240}$ 整数。
+
+BINDING 的 kind 必须为 HELD10-SAME-TRIAL-ENDPOINT-BODY-BINDING-v1；
+它准确绑定 original_packet_sha256、endpoint_sha256 和完整
+endpoint_source_sha256。最后一项必须逐字段等于端点回执的
+identity.source_sha256。后继实际 workflow 还须核对该证书的原 Actions
+run、artifact 和源码身份，不能用未完成 probe 的标签替代全域证明。
+
+56 项准确核验验证了标量重价随更紧 $A/B$ 单调、原输入完全不改、
+较松外部界只采用旧有效界，并拒绝前缀、不同 cut／均值／原试场／分段／
+源码或错误尺度。核验源 verify_terminal_paid_moment_repricing.cjs 的
+SHA256 为
+1c7ac5c8ab85d15e8baa0a982876d580d81db817a4bc810b6350b78c3a1bccb1。
+另对实际已付标量以原 $A_m,B_m$ 做了整数核回，所有固定求和式均相符；
+这不是新端点证书，也没有重新形成原有限矩阵。
+
+在新完整 ENDPOINT 证明实际返回前，本接口不启动实际重价消费者，
+也不因此声称肩锥桥或完整闭族已完成。
