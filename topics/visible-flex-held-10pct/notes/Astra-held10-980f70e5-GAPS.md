@@ -356,7 +356,7 @@ $$
 
 当前有效上界仍大于 $10^{-11}$，未证明它是误差下界，也未宣布完成。
 root正在同一原图上收紧body/方向费用；这不重开已付帽或肩几何。
-账本生成源 write_bf5e_closed_family_ledger.cjs 将11份原文件和
+账本生成源 write_bf5e_closed_family_ledger.cjs 将12份原文件和
 完整R298证明逐SHA绑定，只输出到Actions工件。实际5PLY由runs接同核，
 所有有限显示/浮点费用独立列出，不能以ledger声明代替真实执行。
 
@@ -458,3 +458,11 @@ da1babfd7e4ec8634a0e9507f4149abfa8236b16c02512cf5b443d8f19674181。
 双README仍原blob。云只读真pull09:34:38为c7f47f96865c7b7cfa46e73ba5f1452f57c03aad。
 本机最后真pull仍29f7476f，未把API头冒作pull。G主要命题仍1，但当前对象
 G.a/G.b/G.d确已完成；剩余原终容差与最终实际交付，不停止研究。
+
+10:03 UTC 接实际总装时增加唯一已付父输入：ledger源ccaa2d0c明确纳入
+original_terminal_packet，SHA7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc，
+原run47063193927/artifact15698861674；由原center±error读取准确cut半径。
+源码SHA171c61c55060cd644b28665d23eae64b8a24388963e27bdc0473cd4d33ecfc35，
+其余11件、六宽、placement和R298正文da1bab均不变。
+这只是原父数据的显式绑定，不重求场或新增全局门。
+issue19的7374491597已同步R298完整层及原终容差仍未达。
