@@ -96,3 +96,5 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 - **新唯一完整极桥输入已首发：** [792f0真材与双轴建设性余量](results/R938-a-small-round-polar-metric-with-a-physical-two-axis-bridge-of-common-length.md)。A=.10/W=1.83/单位盘R=.10/h10/11/极高1.155，从900a18真实t100000两representation恢复；p按一组固定C⁴分段给出，完整π周期Codazzi势上求强Gauss和同一物理O/极高单盘。244103 solver、4d1d定向几何、24df配置、cd56 ARM工作流；末0迭代只加密，另存桥/盘两个rim，旧逐经线盘仅独立诊断。双轴曲线不是全g解，参考D/reach不借新形；若失败消费新态继续。
 
 - **指定极盘已真正封出整个正端：** [885426完整证明](results/R938-the-actual-small-spindle-closes-the-entire-positive-ramp-and-outer-flat-annulus.md)在新固定g、σ=.21上给真.16球盘+整.04正K过渡+全部长平环，全部Gauss–Codazzi、真实XYZ和二阶缝均成立；整紧片含边界reach>.36。现在可把尚待解的中桥从这个真实外rim起求，不再把正端当未知近似。244当前σ自由盒[.19,.23]须另证统一延拓；此结论不迁给未接中桥或全时族。
+
+- **实际全盘参数盒的真实端与固定宽闭合已补齐：** 1b06b在同一正端文件末给σ∈[.19,.23]、H∈[1.14,1.17]全盒真实延至整平环，统一reach>.26（指定.21仍>.36）。[eebd5固定宽真实位置修缝](results/R938-a-fixed-width-physical-two-jet-polar-join-and-an-integrated-Gauss-bound-for-the-whole-material-Gram.md)用同一盘的三阶以内真实径向迹在d=.45内闭C² map；完整Gauss–Codazzi缺陷的积分给角框/实际位置Gram界。消费244真实返回，若误差仍大则保该数据接新控制；C² map本身不充嵌入或共同精确g。
