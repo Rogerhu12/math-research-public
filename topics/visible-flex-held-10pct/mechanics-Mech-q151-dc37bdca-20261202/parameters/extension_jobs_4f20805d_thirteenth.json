@@ -1,0 +1,54 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Resolve the fixed-gap 25-to-35-degree branch discrepancy by 24 new continuation states at two loading steps, and correct two existing K17 controls on source-aligned radial quadrature. The local full90 source-aligned case is excluded from the cloud matrix. No accepted solution is recomputed.",
+  "source_parameters": [
+    "parameters/extension_contact_local_angle_job_4f20805d.json",
+    "parameters/free_shell_H060_K17_radial_source2_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "local-angles-h060-fixed-free-L2-25to35",
+      "script": "contact_local_angle_paths_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "radial-K17-H060-zero90",
+      "script": "amplitude_radial_refine_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--case",
+        "zero90",
+        "--max-steps",
+        "14"
+      ]
+    },
+    {
+      "name": "radial-K17-H060-well30",
+      "script": "amplitude_radial_refine_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--case",
+        "well30",
+        "--max-steps",
+        "14"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "q151-fine-denominator-radial-readback-v2",
+  "case": "full90",
+  "source_result_sha256": "1098575b30bb8715b6c601c83828a99488174878b28fcddb24a7442dd0296c66",
+  "source_result_schema": "q151-source-aligned-radial-equilibrium-4f20805d-v1",
+  "script_sha256": "a4e12b7f1db02282c60248d03c173e58d9e4b5fedd22fab4aa9bc559fa5928f4",
+  "source_x_sha256": "57df18c098ee30b2013e31bc0860f21a3babd7bcecd58ae25cec353a4da1ef8c",
+  "corrected_x_sha256": "e02cfdbc97752c3cdc62802c5a5ebc9ef2f46ab3fe174c2fa4fe53dbc4d3cf64",
+  "fine_relative_criteria": {
+    "membrane_J": {
+      "coarse": 0.0016809496967737307,
+      "fine": 0.001680963593955263,
+      "absolute_difference": 1.3897181532288028e-08,
+      "relative_to_abs_fine": 8.267389955536351e-06,
+      "passes_fine_2pct": true,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 8.267389955536351e-06
+    },
+    "bending_J": {
+      "coarse": 0.16527626523633238,
+      "fine": 0.16522486506805917,
+      "absolute_difference": 5.1400168273207925e-05,
+      "relative_to_abs_fine": 0.00031109220910566487,
+      "passes_fine_2pct": true,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 0.0003109954608407301
+    },
+    "total_J": {
+      "coarse": 0.16695721493310609,
+      "fine": 0.16690582866201442,
+      "absolute_difference": 5.1386271091663493e-05,
+      "relative_to_abs_fine": 0.0003078758333582291,
+      "passes_fine_2pct": true,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 0.0003077810750032706
+    },
+    "quadrature_mid_abs": {
+      "coarse": 0.0006211688393749781,
+      "fine": 0.0006211786849558334,
+      "absolute_difference": 9.845580855260237e-09,
+      "relative_to_abs_fine": 1.5849836920853573e-05,
+      "passes_fine_2pct": true,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 1.5849836920853573e-05
+    },
+    "quadrature_exterior_abs": {
+      "coarse": 0.00923600064235635,
+      "fine": 0.009236011996130418,
+      "absolute_difference": 1.1353774068481592e-08,
+      "relative_to_abs_fine": 1.2292939932557954e-06,
+      "passes_fine_2pct": true,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 1.2292939932557954e-06
+    },
+    "quadrature_interior_abs": {
+      "coarse": 0.009227752272882722,
+      "fine": 0.009239288379342956,
+      "absolute_difference": 1.1536106460234216e-05,
+      "relative_to_abs_fine": 0.0012485925307869432,
+      "passes_fine_2pct": true,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 0.0012485925307869432
+    }
+  },
+  "all_six_quadrature_metrics_2pct": true,
+  "two_radial_stationarity_pass": false,
+  "legacy_symmetric_all_six_2pct": true,
+  "accepted_radial_correction": false
+}
