@@ -125,7 +125,7 @@ def main():
         "--cap-space", out / "cap/spatial-response.json",
         "--shoulder", out / "shoulder/response/response.json",
         "--shoulder-space", out / "shoulder/response/cartesian-response.npz",
-        "--out", model_path]
+        "--out", model_path, "--radii", "16,64,256,1024,4096"]
     result = subprocess.run([str(x) for x in command], cwd=s)
     if result.returncode:
         raise subprocess.CalledProcessError(result.returncode, command)
