@@ -36,3 +36,6 @@
 
 
 2026-12-03 16:03 台北 — Astra-TwoSha-421b40c0-20261203：登记R17，原fine-marked p线商精确period零点、外环全条目求积及原λ_C已证；全文核mother exact Hecke原文与#17R4。压缩GAPS并更新open，保留真实无限性缺口；16:01终端仍unavailable，继续研究和带父SHA文本发表。
+
+
+2026-12-03 16:07 台北 — Astra-TwoSha-421b40c0-20261203：登记R18，普通非坐标p线的真实图核、period U首圈根和两twist共同节点全部核完；全素同一BU核逐条目公式已接通。R17遇父SHA竞争立即取新head重建并成功，未强推。继续原坏块向固定Hecke矩阵的条件传递与theta源。

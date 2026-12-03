@@ -37,3 +37,5 @@
 - [R16：原中央整块下一位的四次平方形](results/R16-quartic-square-profile-of-the-next-original-central-layer.md)。已证明。首位消失时全部1≤j≤p−1的真归一平方为j²(A_p+B_pj)²；因此或全部再被p整除，或至多一个非零j再升。保留真实积分投影，未证明无穷通常Sha有限。
 
 - [R17：原首层同源节点、周期零点与全条目求积](results/R17-actual-first-division-period-roots-and-entrywise-quadrature.md)。已证明。惰素全部p+1个实际节点是固定B的首圈简单零点；到明确约p²/2的次数有差在pO_K的逐条目求积，原λ_C和Fourier权也精确识别。无条件秩界本身不解决无限性。
+
+- [R18：全素、同一固定核与同一实际节点的求积](results/R18-one-fixed-quadrature-on-the-same-nodes-at-all-primes.md)。已证明。分裂的非坐标p线是U的首圈零点，与惰素B零点统一为核1/(BU)、权−χ(p)(1−z_C)、节点数p−χ(p)；两原twist经同一代数缩放逐点兼容。条件性的额外秩亏仍未证。
