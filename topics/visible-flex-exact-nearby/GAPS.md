@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–378。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–380。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -94,3 +94,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R378](results/R378-finite-material-curvature-waist-and-whole-image-center-displacement.md)消除了新有限材料腰的整像见证风险：只需闭完成保水平π半转，即有H>.58424、held>.15036；帽不可能消去支持函数odd部。它未构造有限闭体，也未支付同解D<2.92/reach；三项必须在同一最终对象落实。
 
 [R379](results/R379-a-genuine-nonlinear-full-circle-mixed-shoulder-with-exact-period.md)以真正非线性全circle混合边值绕过任意光滑椭圆Cauchy的不适定：根C给定、外flux自由，根M返回；全period和反向负体均已证。它给旧完整根对的有限阶稠密可近似性，仍不精确保原waist/grip，不构造终端polar cap。
+
+[R380](results/R380-a-complete-nonlinear-parabolic-root-chart-with-a-genuine-regular-pole.md)给一张完整含极点/负纬的非线性混合盘，故该局部路线不再缺终端pole；根projected C可自由而mean/M返回。特定短帽参考不等于有限握带的过半帽对象，未保原开grip，不消宏幅闭合缺口。
