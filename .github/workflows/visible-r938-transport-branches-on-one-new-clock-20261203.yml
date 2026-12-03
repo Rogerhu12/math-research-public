@@ -1,0 +1,108 @@
+name: Transport three retained Dirichlet caps on independent slope branches and fit one common clock
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-transport-branches-on-one-new-clock-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/transport-three-returned-free-caps-on-independent-normal-branches-and-one-clock-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  joint-branch-transport:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 75
+    env:
+      CFG: topics/visible-flex-new-mechanism/computations/transport-three-returned-free-caps-on-independent-normal-branches-and-one-clock-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/transport-three-returned-free-caps-on-independent-normal-branches-and-one-clock-20261203.json
+            /topics/visible-flex-new-mechanism/computations/hairpin-three-spindles-full-registered-torsion-20261203.json
+            /topics/visible-flex-new-mechanism/scripts/r938_the_fixed_broad_hairpin_receiver_and_its_exact_flat_ruling.py
+            /topics/visible-flex-new-mechanism/scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_a_free_complete_spindle_Dirichlet_disk_and_develop_one_regular_position.py
+            /topics/visible-flex-new-mechanism/scripts/r938_preserve_strict_gauss_longitude_and_height_through_every_slope_of_one_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r938_jointly_fit_the_positive_normal_coordinates_free_Dirichlet_caps_and_real_pole_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_transport_a_concentrated_periodic_density_without_truncating_its_angular_frequencies.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_distinct_positive_normal_branches_and_one_released_material_clock_for_three_free_caps.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the paid pole disks and original slope after verifying all source definitions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          cfg=Path(os.environ['CFG']);raw=cfg.read_bytes();doc=json.loads(raw);root=cfg.parent.parent
+          def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert blob(raw)=='e6802f4e27b88cd5e583c6d2da516200850f6838'
+          assert blob((root/doc['axis_config']).read_bytes())==doc['axis_config_blob']
+          for src in doc['sources']:
+              path=root/src['path'];data=path.read_bytes();assert blob(data)==src['blob'],path
+              compile(data,str(path),'exec')
+              print('JOINT_BRANCH_SOURCE',src['blob'],hashlib.sha256(data).hexdigest(),path)
+          for arc in doc['archives']:
+              dest=Path('parent-'+str(arc['artifact'])+'.zip')
+              url=os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(arc['artifact'])+'/zip'
+              subprocess.run(['curl','-fLsS','--retry','4','--retry-all-errors','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],'-o',str(dest),url],check=True)
+              assert dest.stat().st_size==arc['bytes'] and hashlib.sha256(dest.read_bytes()).hexdigest()==arc['sha256']
+              with zipfile.ZipFile(dest) as archive:
+                  for name in arc['members']:
+                      matches=[x for x in archive.namelist() if x==name or x.endswith('/'+name)]
+                      assert len(matches)==1,(name,matches)
+                      data=archive.read(matches[0]);assert hashlib.sha256(data).hexdigest()==doc['inputs'][name],name
+                      path=Path('paid',name);path.parent.mkdir(exist_ok=True,parents=True);path.write_bytes(data)
+                      print('TRANSPORT_PARENT',name,len(data),doc['inputs'][name])
+          PY
+      - name: Install the pinned numerical runtime
+        run: |
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+      - name: Fit the new common clock and develop all three retained cap positions
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          cp=Path(os.environ['CFG']);doc=json.loads(cp.read_bytes());root=cp.parent.parent
+          out=Path('result');out.mkdir()
+          before=time.perf_counter_ns()
+          proc=subprocess.run([sys.executable,str(root/doc['source']),'--config',str(cp),
+              '--axis-config',str(root/doc['axis_config']),'--inputs','paid','--out',str(out)])
+          record=dict(outer_ns=time.perf_counter_ns()-before,run=os.environ['GITHUB_RUN_ID'],head=os.environ['GITHUB_SHA'],
+              returncode=proc.returncode,config_sha256=hashlib.sha256(cp.read_bytes()).hexdigest(),objects=[])
+          for item in sorted(out.glob('*')):
+              if item.is_file():
+                  raw=item.read_bytes()
+                  record['objects'].append(dict(name=item.name,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()))
+          if (out/'summary.json').is_file():
+              d=json.loads((out/'summary.json').read_bytes())
+              record.update(status=d.get('status'),inner_ns=d.get('inner_ns'),exception=d.get('exception'),traceback=d.get('traceback'))
+              for name in ('initial','steps','metric_ends','final_clock_projection','held_radial_log_moment_error','held_meridian_length_difference','held_piecewise_clock_derivative_errors'):
+                  print('BRANCH_TRANSPORT_BLOCK',name,json.dumps(d.get(name),allow_nan=False),flush=True)
+              for phase in d.get('result',[]):
+                  print('BRANCH_TRANSPORT_POSITION',json.dumps(phase,allow_nan=False),flush=True)
+          (out/'receipt.json').write_text(json.dumps(record,allow_nan=False)+'\n')
+          print('JOINT_BRANCH_TRANSPORT_RECEIPT',json.dumps(record,allow_nan=False),flush=True)
+          sys.exit(proc.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: branchwise-three-cap-transport-and-the-shared-metric-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
