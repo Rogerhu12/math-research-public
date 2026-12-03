@@ -1,0 +1,63 @@
+name: Held10 independent original Cartesian frame
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-cartesian-frame.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-cartesian-frame-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: 2760e53ae322cb9de8b951d57b19f1ee5b76363e
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47030732315
+        artifact-ids: 15685041453
+        path: ${{ runner.temp }}/paid-shoulder
+        merge-multiple: true
+    - name: Actual pull and current rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/cartesian-frame"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/frame-rules" HEAD
+        git -C "$RUNNER_TEMP/frame-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/frame-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/frame-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/frame-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/frame-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+        node --version > "$P/runtime.txt"
+    - name: Pay the same original frame and position independently
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/cartesian-frame"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/frame-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/certify_paid_cartesian_frame.py" --scripts "$S" --field "$RUNNER_TEMP/paid-shoulder/lobatto64-r290-field.json" --field-sha256 99f9dea8d2a7f9bd421b9ff4f01d541474358366adb5921474df913ae2da5f58 --out "$P" --heap 1024 --batch 32
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-cartesian-frame-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/cartesian-frame
+        retention-days: 90
+        if-no-files-found: warn
