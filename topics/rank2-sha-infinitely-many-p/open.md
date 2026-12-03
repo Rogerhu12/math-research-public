@@ -15,6 +15,8 @@
 
 6. **同一完整角色的实际upper轨已有定量损失界。** [R1119](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)给n−r≤min(b,p−1)，n=max(0,p−1−s)，其中s=length TC_F、b最大块、r原Hall在全部p地方的模p轨长。首导零令所有r均在真实upper坐标。须在同一允许辅助族压小s、b；全upper零才迫Cl(F)的p-rank≥(p−1)/2，原坏p的terminal D/J零不足以触发该下界。固定p的Heisenberg governing-fields选择尚未核完，不记为已证。
 
+7. **同一Euler原函数的第二CM中心路线已排。** [R1120](results/R1120-the-original-euler-primitives-lose-arithmeticity-at-every-second-gaussian-center.md)证明原D^(−1)J、D^(−2)J在所有不同Gaussian中心gi（含同一点的不同lift）均有正次Taylor系数超越，允许任意积分常数及torsion图像。故不能以搬中心获取同一算术formal curve的第二容量项。balanced CRT修正或Gaussian差分方程改变了ODE，其真实算术性与净容量仍待付；多角free syzygy短不等于指定local principal parts可短。
+
 以下旧分支仍按原未解状态保留；完整旧说明与新证明链接均在上述归档，不重做已登记结论。
 
 ## 原超奇异低阶候选已排除

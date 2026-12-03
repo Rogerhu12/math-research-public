@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1120（已证明）**：[原Euler一次、二次原函数不能在第二Gaussian中心保算术Taylor系数](results/R1120-the-original-euler-primitives-lose-arithmeticity-at-every-second-gaussian-center.md)。同一conductor800 J、原X=C(τ−i)/(τ+i)、D=X∂X，e=1,2的D^(−e)J在任意gi≠i及任意积分常数下，至少一个正次代数参数系数超越。Nesterenko给C超越；搬至新中心的L=(AC+Bx+Ex²/C)∂x，微分后最高C^e系数迫若全系数代数则Y为多项式，继而非零cusp differential成为周期有理函数，矛盾。故同一Euler primitive的多中心容量不能直接使用；未排balanced CRT或Gaussian差分解。
+
 - **R1119（已证明）**：[相对类群的深度界定原完整角色上端的模p损失](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)。同一R1093真Hall单位，令s=length_B TC_F，b为最大π块长，n=max(0,p−1−s)，r为所有p地方的真实Kummer轨长；则n−r≤min(b,p−1)，故r≥max(0,p−1−s−b)。norm-one与ℓ处底单位p整除使全局strict Kummer kernel杀extended/ramified ideals，双对偶落在TC_F的共轭块。Hall首导零使该整个模p轨只在真实upper坐标；全upper零迫同一Cl(F)_χ的p-rank≥(p−1)/2。尚未给无穷p上小s，坏Sha仅迫末端零，不能套全轨零的下界。
 
 - **R1118（已证明）**：[原忠实Hall类的精确相对点格指数](results/R1118-the-original-faithful-hall-class-has-the-exact-relative-point-lattice-index.md)。在原解析秩一的degree-p环类域族，真实Oz_H=π^{d_eta}M₀，d_eta=e′_eta+length_O whole Sha′_eta；忠实变簇的全部通常群由Zhang有限，未假设原基域有限。JLK单角色系数主猜想适用此p，非归一化迹和ℓ局部H²的各一π精确抵消，实际对偶different格统一运输。真D模p非零 iff d=0，真J模p非零 iff d≤1；后者由R1091使原E137/Q whole Sha[p∞]=0（split/inert）。惰p另有min(d,p−1)=min(s_ℓ,p−1)。研究p无界已知，但指数小于等于1在无穷p上未付。

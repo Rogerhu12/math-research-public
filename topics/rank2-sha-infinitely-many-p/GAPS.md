@@ -151,3 +151,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 原完整角色上端的剩余损失
 
 [R1119](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)证明同一R1093 Hall单位全局轨长n=max(0,p−1−s)到所有p地方轨长r的损失≤min(b,p−1)，b为TC_F最大π块。该轨精确落在真实第二整log坐标，不是另选角色。全upper轨零将迫同一Cl(F)_χ的p-rank线性大，但原Sha无限仅迫低阶末端D/J零，不能推出全upper轨零。下一可检验输入是控制s和b的真实辅助prime选择；即使做到s=h−1，也须另付无穷p的h≤2或其他通向有限性的论证。
+
+## 多中心全局原函数的算术性
+
+[R1120](results/R1120-the-original-euler-primitives-lose-arithmeticity-at-every-second-gaussian-center.md)排除了原Euler primitive在第二Gaussian中心的全代数Taylor展开，且积分常数/图像torsion不救正次项。这关闭同一D^(−e)J直接套多中心容量的方案。保持未解的是balanced CRT或差分方程的共同全局代表，其局部principal parts、代数参数兼容及正净容量都必须另证；不得用分别重新center的函数冒充同一个全局曲线。
