@@ -5,6 +5,8 @@ stations the diagonal metric is refitted to all angles. Curvature, phase and
 support come from the same six derivatives of the one complete position.
 """
 import argparse
+import hashlib
+import io
 import json
 import math
 import time
@@ -20,18 +22,25 @@ mother=aff.mother
 NORM,DOT,A,T=base.NORM,base.DOT,base.A,base.T
 
 
-def validated_plans(folder,receipt,initial,final):
+def validated_plans(folder,receipt,initial,final,pins,physical_parent):
     c=initial.copy();line=[]
-    for st in receipt['steps']:
+    for st,lock in zip(receipt['steps'],pins,strict=True):
+        if (st['index']!=lock['stage'] or st['plan']!=lock['chosen_plan']
+            or st['fraction']!=lock['accepted_fraction'] or st['proposals']!=lock['proposals']):
+            raise ValueError('different signed packet of master directions')
+        # The parent field inside each locked NPZ is itself the SHA256 of
+        # the immediately preceding upstream state. Recreate those exact
+        # original bytes before applying any direction from this stage.
+        expected=physical_parent(c)
         if not st['accepted']:raise ValueError('unrecognized upstream accepted sequence')
         lastbase=c.copy();directions=[]
         for identity in st['proposals']:
             with np.load(old.checked(folder,identity),allow_pickle=False) as z:
                 directions.append(dict(file=identity,dc=z['dc'].copy(),hc=z['hc'].copy(),
                     parent=str(z['parent']),labels=z['radial_labels'].copy()))
-        if len({d['parent'] for d in directions})!=1:raise ValueError('mixed master parents')
+        if any(d['parent']!=expected for d in directions):raise ValueError('master references a different immediate state')
         k=st['plan'];c=c+st['fraction']*directions[k]['dc']
-        line.append(dict(stage=st['index'],plan=k,fraction=st['fraction'],file=directions[k]['file']))
+        line.append(dict(stage=st['index'],plan=k,fraction=st['fraction'],physical_parent_sha256=expected,file=directions[k]['file']))
     if not np.array_equal(c,final):raise ArithmeticError('four paid additions do not reproduce the frozen state')
     return lastbase,directions,line
 
@@ -200,7 +209,14 @@ def run(args,cfg,out,doc,save):
             float(z['L'])!=L or float(z['radius'])!=r or str(z['global_room_exact'])!=up['room']['D_upper_exact'] or
             not np.array_equal(z['radial_breaks'],opt['radial_breaks']) or not np.array_equal(z['angle_breaks'],opt['angle_breaks'])):
             raise ValueError('affine physical chart changed')
-    stagebase,dirs,path=validated_plans(args.finite,up,initial,c)
+    def physical_parent(coeff):
+        raw=io.BytesIO()
+        np.savez_compressed(raw,coefficients=coeff,parent=paid['state']['sha256'],chart_base=hold['state']['sha256'],
+            L=L,radius=r,radial_breaks=opt['radial_breaks'],angle_breaks=opt['angle_breaks'],
+            global_room_exact=aff.true_room(room,L,coeff)['D_upper_exact'])
+        return hashlib.sha256(raw.getvalue()).hexdigest()
+    if physical_parent(c)!=cone['state']['sha256']:raise ValueError('original state byte serialization differs')
+    stagebase,dirs,path=validated_plans(args.finite,up,initial,c,cfg['physical_line']['locked_stages'],physical_parent)
     st=up['steps'][-1];idx=st['index'];sample=cfg['physical_line']
     first=np.asarray(up['final_budgets']);prior=np.asarray(st['before'])
     imported=[inherited_components(stage,np.asarray(stage['before']),r) for stage in up['steps']]
