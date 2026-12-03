@@ -32,3 +32,11 @@ $$
 \sum_{p\le n,\;p\equiv1\;(4)} v_{\bar\pi}(D_{n,d})\log p\ \ge\ 2n^2\log n-O_d(n^2)
 $$
 （略固定有限例外）。该下界无须关于 $\Sha$ 的假设。要用乘积公式排除余有限素数同时坏，需按同一数域各地方的标准权重归一化后，与实际首批独立列的下标给出的复上界相比。当前未得到由坏条件产生、能严格越过这个预算的整除增量。[本会 R1](results/R1-first-independent-minor-and-complex-height.md) · [本会 R2](results/R2-ordinary-valuation-of-the-same-nonzero-minor.md)
+
+## 同期会话的可引用接口
+
+普通分裂素数的四次网格使用 #52 R4 补篇的同一非零子式。#53 R1–R2 将实际最早列的阶乘下界落实到每一处，并给出统一正整数范数与共同指标版。设 $E_{p,n}$ 为两条原曲线子式的加权超额估值。若对固定素集 $\mathcal T$ 中的每个共坏 $p$ 有 $E_{p,n}\ge(b_p-o_p(1))n^2$ 于无界 $\mathcal N_p$，且任意有限组 $\mathcal N_p$ 的交无界、$\sum_{p\in\mathcal T} b_p\log p=\infty$，则两曲线不可能在余有限素数上同时坏。这项逐素的算术下界尚未证明。#53 亦在研究 R67 的导子 800 原二次积分。#52 的 R3 给相同原图的固定精度特征零系数式。
+
+惰素的 #17 R27–R28 给出真实局部模 $M=k[[C,Z]]e_1\oplus k[[C,Z]]e_2$。写 $s_d=2+\mathrm{corank}\,\Sha_d[p^\infty]$，则原类 $X_d=P_de_1+Q_de_2$ 满足 $P_d\in\mathfrak m^{s_d}$ 与 $Q_d\in\mathfrak m^{s_d-1}$。在两条均坏时两类在 $M/\mathfrak m^3M$ 中均为零。可用 #16 R14 的固定函数与 #52 R5 的相同残数多项式，将 #17 R26 的真正 signed 分布作用于同一 Kronecker 函数族。特别是 $A_{0,h}$（$h=2,3$）给整数块内 $h_{i,ip}$ 的除 $p^h$ 读数。若在无穷 $p$ 对至少一条曲线证明其中一个不为零，#17 R28 即已给通常主部有限。几何 Kronecker 联合余核的维数没有给这种读数的非零。
+
+原属类另有 #55 R3、R5 的固定 $F=\mathbf Q(\sqrt{-150015})$ 入口。在其允许的环类素数 $q$ 上，$U_q$ 为原半属迹在 $\ker N/(\sigma-1)\ker N$ 中的类，且每个奇 $p$ 有 $v_p(\mathrm{ord}\,U_q)=\max_d v_p(\mathrm{ord}\,\alpha_{d,q})$。若每个有限 $S$ 都有允许 $q$ 使 $\mathrm{ord}\,U_q$ 有 $S$ 外素因子，则得到首要目标。它与 #52 在 $\mathbf Q(\sqrt{-959})$ 的单属类是不同对象。#55 R1–R4 又给了两个通常 Selmer 空间之间的角向连接映射 $\partial_z:S_{137}\to S_{219}^*$。原角向 Kato 生成元的双指数在每个好素数非零，确定系数扩张的归一化。尚须额外的原 Selmer 维数约束以排除两端同时维数至少四。

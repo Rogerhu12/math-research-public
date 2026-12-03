@@ -13,3 +13,5 @@
   [R4 补充：同一个四倍数子式](results/R4-supplement-fourth-power-pivots-and-excess-budget.md)。联动旋转保留三角平移律，证明 R1/R2 的原四倍数子式亦具有线性总列缺陷和二次超额预算；给出固定 p 的 liminf/Fatou 接口，未填入未证的 bad 下界。
 
 - **R5（已证明，中间结果）**：[原惰素完整块及其精确秩](results/R5-inert-kronecker-block-and-its-exact-rank.md)。在全体充分大惰素处，原增广p²×p²块化为截断多项式环上节点函数的乘法，秩恰(p−1)²；删去补入的第0行后真正positive-row数组秩不变。该结论无条件，不把有限Smith窗口误作完整估值上界。
+
+  [R5 补充：原 signed 对角及真实非中央关系](results/R5-supplement-signed-diagonals-and-noncentral-congruences.md)。逐值匹配 raw Kronecker 对角与原 integral Rubin scalar，允许参考为零；用同一整函数的可交换p次算子给任意深精度的四倍数非中央线性关系。尚未将这些关系转成完整子式的额外Smith因子。
