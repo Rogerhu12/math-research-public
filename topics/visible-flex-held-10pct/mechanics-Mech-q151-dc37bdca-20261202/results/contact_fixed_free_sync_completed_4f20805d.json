@@ -1,0 +1,566 @@
+{
+  "schema": "q151-contact-complete-sync-text-audit-v1",
+  "cases": {
+    "free": {
+      "work": {
+        "upper_work_J": 0.02803258628770329,
+        "lower_work_J": 0,
+        "total_work_J": 0.02803258628770329,
+        "end_minus_start_J": 7.303378034839249e-16,
+        "work_minus_endpoint_delta_J": 0.028032586287702558,
+        "max_end_sum_residual_Nm": 0,
+        "producer_work_J": 0.02803258628770322
+      },
+      "loaded": {
+        "states": 145,
+        "pass": 41,
+        "fail": 104,
+        "stationary": 145,
+        "inconclusive": [
+          15,
+          21,
+          51,
+          57,
+          87,
+          93,
+          123,
+          129
+        ]
+      },
+      "release": {
+        "states": 8,
+        "pass": 8,
+        "fail": 0,
+        "stationary": 8,
+        "inconclusive": []
+      }
+    },
+    "sync": {
+      "work": {
+        "upper_work_J": 0.00784070255474948,
+        "lower_work_J": 0.02017412314545867,
+        "total_work_J": 0.028014825700208162,
+        "end_minus_start_J": 7.302884082726156e-16,
+        "work_minus_endpoint_delta_J": 0.028014825700207434,
+        "max_end_sum_residual_Nm": 1.3877787807814457e-17,
+        "producer_work_J": 0.028014825700208152
+      },
+      "loaded": {
+        "states": 145,
+        "pass": 41,
+        "fail": 104,
+        "stationary": 145,
+        "inconclusive": [
+          15,
+          21,
+          51,
+          57,
+          87,
+          93,
+          123,
+          129
+        ]
+      },
+      "release": {
+        "states": 10,
+        "pass": 10,
+        "fail": 0,
+        "stationary": 10,
+        "inconclusive": []
+      }
+    }
+  },
+  "comparisons": {
+    "loaded": {
+      "common": 145,
+      "free_only": [],
+      "sync_only": [],
+      "unequal_independent_gates": 0,
+      "largest_absolute_differences": {
+        "total_potential_J": {
+          "source_or_control_index": 84,
+          "theta_deg": 300,
+          "control": "decreasing",
+          "free": 0.09297507841360807,
+          "sync": 0.09299397875798626,
+          "sync_minus_free": 0.000018900344378194878,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "total_J": {
+          "source_or_control_index": 84,
+          "theta_deg": 300,
+          "control": "decreasing",
+          "free": 0.0926043030109853,
+          "sync": 0.09262292425206958,
+          "sync_minus_free": 0.000018621241084287865,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "membrane_J": {
+          "source_or_control_index": 122,
+          "theta_deg": 110,
+          "control": "decreasing",
+          "free": 0.003022598703755699,
+          "sync": 0.0030145020090509814,
+          "sync_minus_free": -0.000008096694704717768,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "bending_J": {
+          "source_or_control_index": 84,
+          "theta_deg": 300,
+          "control": "decreasing",
+          "free": 0.08506519026756672,
+          "sync": 0.08509137284345474,
+          "sync_minus_free": 0.000026182575888017423,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "contact_J": {
+          "source_or_control_index": 25,
+          "theta_deg": 125.00000000000001,
+          "control": "increasing",
+          "free": 0.00023497619439612772,
+          "sync": 0.0002352633316769977,
+          "sync_minus_free": 2.871372808699866e-7,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "finger_J": {
+          "source_or_control_index": 0,
+          "theta_deg": 0,
+          "control": "increasing",
+          "free": 0,
+          "sync": 0,
+          "sync_minus_free": 0,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "drive_torque_Nm": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "increasing",
+          "free": 0.21566124491196936,
+          "sync": 0.21590557979348363,
+          "sync_minus_free": 0.0002443348815142632,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "upper_drive_torque_Nm": {
+          "source_or_control_index": 48,
+          "theta_deg": 239.99999999999997,
+          "control": "increasing",
+          "free": 0.28240319299086925,
+          "sync": 0.14638827279595779,
+          "sync_minus_free": -0.13601492019491146,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "lower_drive_torque_Nm": {
+          "source_or_control_index": 48,
+          "theta_deg": 239.99999999999997,
+          "control": "increasing",
+          "free": 0,
+          "sync": 0.1361603233353464,
+          "sync_minus_free": 0.1361603233353464,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "projected_C_mm": {
+          "source_or_control_index": 42,
+          "theta_deg": 210.00000000000003,
+          "control": "increasing",
+          "free": 11.31938511838606,
+          "sync": 11.317606292459221,
+          "sync_minus_free": -0.0017788259268396445,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "projected_amplitude_ratio": {
+          "source_or_control_index": 63,
+          "theta_deg": 315,
+          "control": "increasing",
+          "free": 1.3367618621159176,
+          "sync": 1.336912856455047,
+          "sync_minus_free": 0.00015099433912935112,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "mid_abs": {
+          "source_or_control_index": 117,
+          "theta_deg": 135,
+          "control": "decreasing",
+          "free": 0.0021737326490954578,
+          "sync": 0.0021766934044015296,
+          "sync_minus_free": 0.0000029607553060717953,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "surface_abs": {
+          "source_or_control_index": 45,
+          "theta_deg": 225,
+          "control": "increasing",
+          "free": 0.007932729804777076,
+          "sync": 0.00793701599098153,
+          "sync_minus_free": 0.000004286186204453812,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "exterior_min": {
+          "source_or_control_index": 120,
+          "theta_deg": 119.99999999999999,
+          "control": "decreasing",
+          "free": -0.006619931280903478,
+          "sync": -0.006608721043652274,
+          "sync_minus_free": 0.000011210237251204139,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "exterior_max": {
+          "source_or_control_index": 117,
+          "theta_deg": 135,
+          "control": "decreasing",
+          "free": 0.004792098908373572,
+          "sync": 0.004786640484556008,
+          "sync_minus_free": -0.0000054584238175642286,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "interior_min": {
+          "source_or_control_index": 45,
+          "theta_deg": 225,
+          "control": "increasing",
+          "free": -0.007932729804777076,
+          "sync": -0.00793701599098153,
+          "sync_minus_free": -0.000004286186204453812,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "interior_max": {
+          "source_or_control_index": 60,
+          "theta_deg": 300,
+          "control": "increasing",
+          "free": 0.007421690590624155,
+          "sync": 0.007426493086138521,
+          "sync_minus_free": 0.000004802495514365582,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "exterior_abs": {
+          "source_or_control_index": 27,
+          "theta_deg": 135,
+          "control": "increasing",
+          "free": 0.004862583980204999,
+          "sync": 0.004855870356308151,
+          "sync_minus_free": -0.000006713623896847584,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "interior_abs": {
+          "source_or_control_index": 45,
+          "theta_deg": 225,
+          "control": "increasing",
+          "free": 0.007932729804777076,
+          "sync": 0.00793701599098153,
+          "sync_minus_free": 0.000004286186204453812,
+          "free_gate": false,
+          "sync_gate": false
+        },
+        "plus_outward_center_force_N": {
+          "source_or_control_index": 132,
+          "theta_deg": 59.99999999999999,
+          "control": "decreasing",
+          "free": 10.61964799871446,
+          "sync": 10.62692464158014,
+          "sync_minus_free": 0.007276642865681637,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "plus_pressure_normal_force_N": {
+          "source_or_control_index": 132,
+          "theta_deg": 59.99999999999999,
+          "control": "decreasing",
+          "free": 10.880077375092597,
+          "sync": 10.887463339982366,
+          "sync_minus_free": 0.00738596488976917,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "minus_outward_center_force_N": {
+          "source_or_control_index": 24,
+          "theta_deg": 119.99999999999999,
+          "control": "increasing",
+          "free": 10.619665629533763,
+          "sync": 10.626933974149981,
+          "sync_minus_free": 0.007268344616218059,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "minus_pressure_normal_force_N": {
+          "source_or_control_index": 24,
+          "theta_deg": 119.99999999999999,
+          "control": "increasing",
+          "free": 10.880095564585192,
+          "sync": 10.88747322570159,
+          "sync_minus_free": 0.007377661116398926,
+          "free_gate": true,
+          "sync_gate": true
+        }
+      }
+    },
+    "release": {
+      "common": 8,
+      "free_only": [],
+      "sync_only": [
+        "54/waist",
+        "54/polar"
+      ],
+      "unequal_independent_gates": 0,
+      "largest_absolute_differences": {
+        "total_potential_J": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 7.057280880446699e-15,
+          "sync": 1.5180524109592405e-10,
+          "sync_minus_free": 1.517981838150436e-10,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "total_J": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 7.057280880446699e-15,
+          "sync": 1.3993121331075237e-10,
+          "sync_minus_free": 1.399241560298719e-10,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "membrane_J": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 6.517144981217535e-15,
+          "sync": 2.4342276795837378e-11,
+          "sync_minus_free": 2.433575965085616e-11,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "bending_J": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 5.401358992291634e-16,
+          "sync": 1.1558893651491497e-10,
+          "sync_minus_free": 1.1558839637901575e-10,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "contact_J": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 0,
+          "sync": 1.1874027785171675e-11,
+          "sync_minus_free": 1.1874027785171675e-11,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "finger_J": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "waist",
+          "free": 0,
+          "sync": 0,
+          "sync_minus_free": 0,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "projected_C_mm": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 8.977281384986222,
+          "sync": 8.977657340944829,
+          "sync_minus_free": 0.0003759559586065109,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "projected_amplitude_ratio": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 1.0000000395950106,
+          "sync": 1.0000419181947473,
+          "sync_minus_free": 0.00004187859973669994,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "mid_abs": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 1.8642765205419e-9,
+          "sync": 1.1457033366853565e-7,
+          "sync_minus_free": 1.1270605714799374e-7,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "surface_abs": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 2.1675432910042884e-9,
+          "sync": 4.024310429439313e-7,
+          "sync_minus_free": 4.0026349965292704e-7,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "exterior_min": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": -2.0609669182586124e-9,
+          "sync": -2.8972618468680773e-7,
+          "sync_minus_free": -2.8766521776854915e-7,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "exterior_max": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 2.1675432910042884e-9,
+          "sync": 2.8212063642207304e-7,
+          "sync_minus_free": 2.799530931310688e-7,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "interior_min": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": -1.1003859836035094e-9,
+          "sync": -4.024310429439313e-7,
+          "sync_minus_free": -4.013306569603278e-7,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "interior_max": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 1.7707805989326493e-9,
+          "sync": 3.265449844059903e-7,
+          "sync_minus_free": 3.247742038070576e-7,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "exterior_abs": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 2.1675432910042884e-9,
+          "sync": 2.8972618468680773e-7,
+          "sync_minus_free": 2.8755864139580347e-7,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "interior_abs": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 1.7707805989326493e-9,
+          "sync": 4.024310429439313e-7,
+          "sync_minus_free": 4.006602623449986e-7,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "plus_outward_center_force_N": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 0,
+          "sync": 0.000352200237681984,
+          "sync_minus_free": 0.000352200237681984,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "plus_pressure_normal_force_N": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 0,
+          "sync": 0.0003522275472480915,
+          "sync_minus_free": 0.0003522275472480915,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "minus_outward_center_force_N": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 0,
+          "sync": 0.00035450773991065586,
+          "sync_minus_free": 0.00035450773991065586,
+          "free_gate": true,
+          "sync_gate": true
+        },
+        "minus_pressure_normal_force_N": {
+          "source_or_control_index": 9,
+          "theta_deg": 45,
+          "control": "polar",
+          "free": 0,
+          "sync": 0.00035451606281094615,
+          "sync_minus_free": 0.00035451606281094615,
+          "free_gate": true,
+          "sync_gate": true
+        }
+      }
+    }
+  },
+  "artifacts": {
+    "parent": {
+      "run": 46926975423,
+      "case": "contact-h060-fixed-sync-L2",
+      "archive_id": 15656258014,
+      "zip_sha256": "e481d5dfb7c222b9caa7a1bd69f413625e028f50a726991cc24f9685c56a6635",
+      "receipt_sha256": "0c525261f4d6866b3c27c96a991ba6493bf840d76f316773580e30ddee9cdf23"
+    },
+    "free": {
+      "run": 46979218720,
+      "case": "resume-contact-h060-fixed-free-L2",
+      "archive_id": 15670344876,
+      "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+      "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea"
+    },
+    "sync": {
+      "run": 46979218720,
+      "case": "resume-contact-h060-fixed-sync-L2",
+      "job": 143816586032,
+      "archive_id": 15683447726,
+      "zip_bytes": 1354303,
+      "zip_sha256": "5dbf81292ba92424e11a4bf24ca1cdc850bd8d673da34c67d05a9e68dd8879fc",
+      "receipt_sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d"
+    }
+  },
+  "matched_source_hashes": {
+    "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "identical_all_model_parameters_except_lower_boundary": true,
+  "original_parent_records_unchanged": 87,
+  "continued_field_links_verified": 58,
+  "release_field_links_verified": 10,
+  "producer_final_states_npz_sha256": "5401357511b110867a601d9b5b682bbac5dd054ff40fb2837bc0f1a0331ea566",
+  "independent_new_npz_binary_reaudit": false,
+  "source_scope": "The new sync NPZ coefficient bytes are distributed only in the Actions archive; this cloud text analysis checks publisher hashes and the independent readback identities.",
+  "work_scope": "0 to 360 to 0 degrees on the stored 5-degree controls. This work defect is a discrete diagnostic; angular step and displacement-space convergence remain open.",
+  "source_script_sha256": "115369b1189eac3f65a92a5cc65bf01da9e166c55af2dddc00fc20e3657b22fc"
+}
