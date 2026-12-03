@@ -3,7 +3,7 @@ import argparse
 from fractions import Fraction
 import hashlib
 import json
-from math import comb, factorial, isqrt
+from math import comb, factorial
 from pathlib import Path
 import time
 import traceback
@@ -23,13 +23,8 @@ def up(x):
 
 def fourier(a):
     """Consecutive Laurent coefficients from -m to m of Re sum(c_k exp(iku))."""
-    m=len(a)-1
     x=[exact(v.real)/2 for v in a[1:]];y=[exact(v.imag)/2 for v in a[1:]]
     return Poly(x[::-1]+[exact(a[0].real)]+x),Poly([-v for v in y[::-1]]+[0]+y)
-
-
-def angular(a):
-    k=np.arange(len(a));return fourier(1j*k*a) if len(k)==1 else angular_exact(a)
 
 
 def angular_exact(a):
