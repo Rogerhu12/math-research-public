@@ -132,3 +132,6 @@
 
 
 [同一真实材料出口的全六项定标](results/R938-registering-an-entire-true-material-rim-from-one-mirror-meridian-and-the-two-periodic-mass-fields.md)：质量平均误差给逆标签误差，单镜锚＋全纬正交传输给位置和框，Gauss–Weingarten恒等式直接给真实二阶导数。参照的后三项只是指定二型读数，不声称由有限位置独立微分得到。
+
+
+[保持原保护肩的整球直径参数化](results/R938-an-exact-diameter-budget-for-the-whole-clamped-wide-sphere-by-a-radial-map.md)：真实径映射使D<10r，并保留已有X·N≥r的三维径向支撑；完整二阶链式法则明确，度量和曲率仍须新验。[同一已证残差的真实原材料一、二角导](results/R938-enclosing-the-first-material-derivative-of-the-true-Cauchy-exit-with-the-same-certified-mass-residuals.md)提供桥初m_u与n_uu，采用加权导消特征交叉项，不把C0误差求导。
