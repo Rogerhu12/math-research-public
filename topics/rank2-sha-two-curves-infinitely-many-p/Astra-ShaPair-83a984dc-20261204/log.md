@@ -23,3 +23,5 @@
 - 2026-12-04 02:08 台北：完成R10，亲核KLZ8.1.7、Hida p1337、Castella–Do3.4.1/(6.4)及前会R22。固定指定ordinary CM分支的原BF角投影全部形式阶消失，故继续对其角投影求导不会给R2类；无supersingular或critical-slope外推。
 
 - 2026-12-04 02:12 台北：完成R11逐cochain marked relative comparison，保留坏处所有local差；绝对零化不作compact零化。更新GAPS至R11及#52R6/R7、#53R5的真正量词，R9已推2fc5e6b、R10已推67d670a并在#17协调补全R22。
+
+- 2026-12-04 02:14 台北：完成R12，复核原conductor-one精确为零、所有一次类usual且本导子局部零、交替律的全深兼容、任意更高torsion精度联合Chebotarev与content=a+d；原种子假设保持显式。R11已推d993dda。

@@ -45,3 +45,7 @@
 ## R11 — the precise local marking supplied by a relative regulator
 
 [Full proof](results/R11-marked-relative-regulator-and-the-original-compact-cup.md). For the first original curve punctured only at its two marked points and the origin, its Gysin extension realizes the actual point Kummer classes. The strict linear combination has a unique local invariant lift; at good p this is exactly the Frobenius-fixed lift in Fil⁰. A cochain calculation identifies its compact cup with the local regulator lift minus these prescribed local terms. A supplied cross rational equivalence gives that regulator lift through the Chow localization and Hochschild–Serre edge. No such original cross rational equivalence or nonzero compact value is asserted.
+
+## R12 — the alternating law at a research prime with an original seed
+
+[Full proof](results/R12-alternating-law-for-the-original-derivatives-at-a-seeded-prime.md). Assume some genuine original α_q has positive p-order. Write a for the exponent valuation of the now finite usual Sha and d=min(j_q−b_q). After multiplying the usual one-prime classes by pᵃ, all depths are contractions of one integral bivector on the original rational point lattice, of content a+d. For every auxiliary q, max(0,b_q−a)=max(0,e_−(q)+e_+(q)−j_q−d−a); arbitrarily deep positive-density testing primes attain defect d. The actual two-prime reciprocity, full torsion-field independence and coefficient compatibility are proved. This propagates an existing seed and does not produce a new research prime.
