@@ -74,6 +74,8 @@ def main():
     for name in ["scripts", "paid", "out", "deno"]:
         p.add_argument("--" + name, type=Path, required=True)
     p.add_argument("--candidate", type=int, default=1)
+    p.add_argument("--model-sha", default=MODEL_SHA,
+                   help="Exact SHA of the explicitly selected completed same-point model")
     p.add_argument("--heap", type=int, default=2048)
     a = p.parse_args()
     s, paid, out, deno = a.scripts.resolve(), a.paid.resolve(), a.out.resolve(), a.deno.resolve()
@@ -96,7 +98,7 @@ def main():
                     dest.write_bytes(data)
     model_path = paid / "common-model.json"
     base_shoulder, base_cap = paid / "shoulder/field.json", paid / "cap/annulus/quintic.json"
-    if sha(model_path) != MODEL_SHA or sha(base_shoulder) != BASE_FIELD or sha(base_cap) != BASE_CAP:
+    if sha(model_path) != a.model_sha or sha(base_shoulder) != BASE_FIELD or sha(base_cap) != BASE_CAP:
         raise ValueError("Different recorded common model or original warm seeds")
     model = load(model_path)
     cap_space = paid / "cap/spatial-response.json"
@@ -121,7 +123,7 @@ def main():
         "raw": raw, "fixed": params / "keep-shoulder/fixed-target.json",
         "physical": params / "keep-shoulder/physical.json"}
     ledger = dict(
-        source=sha(Path(__file__)), model=MODEL_SHA, candidate=a.candidate,
+        source=sha(Path(__file__)), model=a.model_sha, candidate=a.candidate,
         base_raw=model["raw"], base_shoulder=BASE_FIELD, base_cap=BASE_CAP,
         cap_whole_chart_sources=cs["identity"]["sources"], trials={},
         scope="True full and half original common returns; finite spatial comparisons plus own continuous cap rows")
