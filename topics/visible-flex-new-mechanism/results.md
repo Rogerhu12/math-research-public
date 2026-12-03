@@ -117,3 +117,6 @@
 
 
 - [单外张厚球的全负Gauss面积>.031](results/a-thick-quarter-shift-sphere-with-one-outward-excursion-needs-more-than-point-zero-three-one-negative-Gauss-area.md)：在已明确三镜/精确quarter-circle/D≤3.10/reach≥D/10及单外张条件下，由同长平面测地线与有向高度鞍点面积得到必要条件。新quartic肩贡献<.0275，后段须补真实负量；不是无条件全课题不可能。
+
+
+- [厚度及宏观等距位移要求正的总负曲率预算](results/a-uniformly-thick-macroscopically-isometric-sphere-pair-has-a-positive-negative-curvature-budget.md)：任意同尺度reach下界r与材料距m给c(r,m)>0，允许两端同像、无需circle；reach紧性/稳健双超水平分支/凸极限标记刚性。常数不量化，不能据此判当前.0275不够；数值门须用另外假设明确的>.031定理。
