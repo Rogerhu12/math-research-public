@@ -1,0 +1,44 @@
+{
+  "worker_sha256": "2f1a7ed49f43b674a30ad4116e4c4ece4560b46f0a6149ba631306bfe19a5807",
+  "result_sha256": "a053dc070812a3b6c36bd11f8a6a117b00910bef927b6cb5cd1626561632d3de",
+  "records": [
+    {
+      "record": 0,
+      "original_probe_index": 18,
+      "theta_deg": 90.0,
+      "checks": [
+        {
+          "block": "shape",
+          "analytic": 0.06442032929517344,
+          "finite_difference": 0.06442032969289357,
+          "scaled_error": 3.977201346039294e-10
+        },
+        {
+          "block": "fingers",
+          "analytic": 0.6344445402379338,
+          "finite_difference": 0.6344445406369914,
+          "scaled_error": 3.990575647705441e-10
+        },
+        {
+          "block": "translation",
+          "analytic": -0.5731490686972264,
+          "finite_difference": -0.5731490684723894,
+          "scaled_error": 2.2483692685426604e-10
+        },
+        {
+          "block": "rotation",
+          "analytic": 0.4253894950618827,
+          "finite_difference": 0.42538949216464056,
+          "scaled_error": 2.897242168398151e-09
+        },
+        {
+          "block": "coupled",
+          "analytic": 0.16678893615345464,
+          "finite_difference": 0.1667889328871297,
+          "scaled_error": 3.266324932749143e-09
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

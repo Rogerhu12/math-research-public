@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "identity": {
+    "settings": {
+      "mode": "held-probes",
+      "angles": "90",
+      "probe_direction": "increasing",
+      "initial_translation_mm": "0,0,0",
+      "initial_tilt_deg": "0,0",
+      "release_angles": "45,90",
+      "release_hands": "none",
+      "contact_radial": null,
+      "contact_angular": null,
+      "penalty": null,
+      "maxiter": 300,
+      "restarts": 0,
+      "gtol": 2e-05,
+      "lever_mm": 30.0,
+      "stability": false,
+      "gradient_check": true,
+      "hessian_step": 2e-05,
+      "eigen_maxiter": 500,
+      "escape_length": 0.3,
+      "escape_rounds": 3
+    },
+    "cycle_sha256": "8e4f39f19510bbd98b079d1d86c7ef9ed6c92ee132a40b1f481bf065cf9ecce5",
+    "states_sha256": "c5c707a2ff2abff4fe8599e4a4db8bc7a698612b5a5fade4eb01fb1c58c42258",
+    "shell_sources_sha256": {
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+    },
+    "solver_sources_sha256": {
+      "contact_yaw_relax_4f20805d.py": "2f1a7ed49f43b674a30ad4116e4c4ece4560b46f0a6149ba631306bfe19a5807",
+      "contact_yaw_pose_audit_4f20805d.py": "f78f635f9e6d832fe90153fa5446c7d06553c7309b6bb9653079c2b8fcf39ad5",
+      "contact_cycle_4f20805d.py": "066ad2493370edae801cdb2233e1483107f9e6d6802229425628f94c2f1c9a7e",
+      "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+      "contact_readback_4f20805d.py": "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3",
+      "phase_enrichment_4f20805d.py": "0e2cd8530e81b9a6e2d97a71d04963cc303351b7ce1e589a962aa1b5b5bd6858"
+    },
+    "producer_sources_sha256": {
+      "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+      "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    }
+  },
+  "shell_size": 627,
+  "parameters": {
+    "cache": "/home/runner/work/_temp/q151-cache",
+    "out": "/home/runner/work/_temp/q151-output",
+    "grid_dir": "/home/runner/work/_temp/q151-grid",
+    "h": 0.6,
+    "gap": "compliant",
+    "end": "sync",
+    "finger_stiffness": 1.0,
+    "radius": 10.0,
+    "penalty": 128.0,
+    "nr": 16,
+    "nt": 128,
+    "K": 12,
+    "M": 8,
+    "contact_radial": 48,
+    "contact_angular": 1536,
+    "step": 5.0,
+    "angles": null,
+    "skip_release": false,
+    "gtol": 2e-05,
+    "stability": "all",
+    "hessian_step": 2e-05,
+    "maxiter": 2000,
+    "restarts": 3
+  },
+  "physical_scope": "strict projected material yaw; relative shell translations and tilts free",
+  "fit_scope": "material family and radial harmonics in the internally registered upper-frame coordinates",
+  "closure_scope": "stationarity and curvature are native trial-space results; independent shell/contact/step convergence is separate",
+  "records": [
+    {
+      "membrane_J": 0.0007926427115590542,
+      "bending_J": 0.001054869048351104,
+      "total_J": 0.0018475117599101583,
+      "registration_min_eigen_mm2": 1864.4236279651193,
+      "mid_min": -0.0004242316171377798,
+      "mid_max": 0.0004819673688436721,
+      "mid_abs": 0.0004819673688436721,
+      "surface_abs": 0.0011551744600752012,
+      "exterior_min": -0.0010889798125532423,
+      "exterior_max": 0.0011551744600752012,
+      "interior_min": -0.0009959003023757025,
+      "interior_max": 0.0009799096168489321,
+      "min_area_ratio": 0.9994729787748067,
+      "rms_distance_B_mm": 3.218617721749324,
+      "projected_C_mm": 7.818782074596669,
+      "projected_S_mm": 0.02400248467146865,
+      "projected_amplitude_ratio": 0.8709562383976129,
+      "material_harmonic_angle_deg": 0.08794443535620801,
+      "radius_R2_mm": 7.816047839356658,
+      "radius_R2_ratio": 0.8710924717477297,
+      "fitted_alpha_mod180_deg": 0.09157237510036173,
+      "fitted_alpha_plus_theta_wrapped_deg": -89.90842762489964,
+      "fitted_family_rms_mm": 0.7380648595587183,
+      "minus_theta_family_rms_mm": 6.7578418829773375,
+      "total_potential_J": 0.0018499351565028905,
+      "contact_J": 0.0,
+      "finger_J": 2.4233965927323064e-06,
+      "drive_torque_Nm": 0.0,
+      "lower_drive_torque_Nm": 0.0339292565188063,
+      "upper_drive_torque_Nm": -0.0339292565188063,
+      "lab_force_gradient_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lab_moment_upper_Nmm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "free_rotation_gradient_Nmm": [
+        0.0305725048777179,
+        -0.19574518794145634
+      ],
+      "upper_lab_centroid_mm": [
+        28.333985237434625,
+        -1.6444680426593832,
+        53.91555267933035
+      ],
+      "lab_rotation": [
+        [
+          -0.019279600540783186,
+          0.7233189990170328,
+          -0.6902448280602946
+        ],
+        [
+          0.9997848079293318,
+          0.019234888579366522,
+          -0.007768970012074014
+        ],
+        [
+          0.0076573387476970515,
+          -0.6902460754849225,
+          -0.7235341874721372
+        ]
+      ],
+      "lab_translation_mm": [
+        79.79015621534379,
+        -1.065309122502129,
+        107.85336915461252
+      ],
+      "fingers": [
+        {
+          "active_area_mm2": 0.0,
+          "active_nodes": 0,
+          "peak_overlap_mm": 0.0,
+          "pressure_normal_force_N": 0.0,
+          "outward_center_force_N": -0.0,
+          "center_travel_mm": 0.06735968024604347
+        },
+        {
+          "active_area_mm2": 0.0,
+          "active_nodes": 0,
+          "peak_overlap_mm": 0.0,
+          "pressure_normal_force_N": 0.0,
+          "outward_center_force_N": -0.0,
+          "center_travel_mm": 0.017591664577730953
+        }
+      ],
+      "tilt_parameters_rad": [
+        -2.379558452914971,
+        -0.02639795544091272
+      ],
+      "upper_mean_yaw_error_rad": -5.575019391030483e-17,
+      "lower_mean_yaw_error_rad": 6.601422251960053e-18,
+      "lower_shape_compensation": 5.53750995544562e-06,
+      "upper_pose_positive_margin": 0.9999640895573495,
+      "grad_inf_scaled": 1.85670287799621,
+      "theta_deg": 90.0,
+      "release": null,
+      "optimizer": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "iterations": 300,
+      "stationary": false,
+      "excluded_domain_trials": 0,
+      "coupled_stability": [],
+      "gradient_checks": [
+        {
+          "block": "shape",
+          "analytic": 0.06442032929517344,
+          "finite_difference": 0.06442032969289357,
+          "scaled_error": 3.977201346039294e-10
+        },
+        {
+          "block": "fingers",
+          "analytic": 0.6344445402379338,
+          "finite_difference": 0.6344445406369914,
+          "scaled_error": 3.990575647705441e-10
+        },
+        {
+          "block": "translation",
+          "analytic": -0.5731490686972264,
+          "finite_difference": -0.5731490684723894,
+          "scaled_error": 2.2483692685426604e-10
+        },
+        {
+          "block": "rotation",
+          "analytic": 0.4253894950618827,
+          "finite_difference": 0.42538949216464056,
+          "scaled_error": 2.897242168398151e-09
+        },
+        {
+          "block": "coupled",
+          "analytic": 0.16678893615345464,
+          "finite_difference": 0.1667889328871297,
+          "scaled_error": 3.266324932749143e-09
+        }
+      ],
+      "gradient_check_passed": true,
+      "task": {
+        "step": 0,
+        "angle_deg": 90.0,
+        "hand": null
+      },
+      "original_probe_index": 18
+    }
+  ],
+  "requested_trajectory_complete": true,
+  "all_stationary": false,
+  "all_gradient_checks_passed": true,
+  "all_checked_without_resolved_negative": null
+}

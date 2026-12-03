@@ -1,0 +1,93 @@
+{
+  "attempt": "1",
+  "case": "yaw-relax-h060-compliant-sync-L2-90-smoke",
+  "job": {
+    "args": [
+      "--mode",
+      "yaw-relax",
+      "--source-run",
+      "46926975423",
+      "--source-case",
+      "contact-h060-compliant-sync-L2",
+      "--source-commit",
+      "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "--source-receipt-sha",
+      "780ee237afa96dcb57c06ce375d2de45fe742f48f5e85491b0977ffb320182f0",
+      "--artifact-id",
+      "15642571593",
+      "--zip-sha",
+      "8e2d8c4207ee09dce5acf5aa985cfbaeee9622460232e3a2d86048ddc31c6124",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--budget-minutes",
+      "300",
+      "--worker-sha",
+      "2f1a7ed49f43b674a30ad4116e4c4ece4560b46f0a6149ba631306bfe19a5807",
+      "--relax-mode",
+      "held-probes",
+      "--probe-direction",
+      "increasing",
+      "--angles",
+      "90",
+      "--release-hands",
+      "none",
+      "--gradient-check",
+      "--no-stability",
+      "--gtol",
+      "2e-5",
+      "--maxiter",
+      "300",
+      "--restarts",
+      "0"
+    ],
+    "name": "yaw-relax-h060-compliant-sync-L2-90-smoke",
+    "script": "contact_archive_audit_4f20805d.py"
+  },
+  "outputs": {
+    "archive_audit.json": {
+      "bytes": 4297,
+      "sha256": "30691e096d681cb26414142200a538019961d8128e72b877a6c570b407cf97b3"
+    },
+    "yaw-cycle.json": {
+      "bytes": 8211,
+      "sha256": "a053dc070812a3b6c36bd11f8a6a117b00910bef927b6cb5cd1626561632d3de"
+    },
+    "yaw-gradient-checks.json": {
+      "bytes": 1304,
+      "sha256": "9c109fb12b2964c40458784ddf62ef17ef6bc2c738c144f2136df60de8019b82"
+    },
+    "yaw-states.npz": {
+      "bytes": 10173,
+      "npy_raw_payload_sha256": {
+        "Q.npy": "26684ecffcde140311a3b379f845639fcc9cc75476e11d950b77fa47b6b8d65e",
+        "d.npy": "bf0ab63e1f99742e60497b5fc8bb1c2be4ad464e1e898d6cbaa4b3f334c6c5fc",
+        "metadata.npy": "cf0c36977e58f7dc9bcb24481b6a53a316749a0764dba8120e3f4f9499a282b4",
+        "tilt.npy": "4d1671ae896cdc568b21264f2c740763ad52db3109bb0142e91ae838fc2d27fd",
+        "upper.npy": "e257a6db224998ed42f24e97ac43517807fd7da0a552d671f3bac8341126a5e0",
+        "x.npy": "8d55b55369e326c93e286b38c9f13ea8e69ed021a74858c61bf7ef7b91309f18"
+      },
+      "sha256": "4f906f3d578b6aa11d8e5f94edaa22c01df74467134bca884984a6f44711271b"
+    },
+    "yaw-trace.csv": {
+      "bytes": 723,
+      "sha256": "4484d116e39ea003646763320582d1a31d6210697961b48abd963f11c2b952a5"
+    }
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "4fac1ee2fc1936e439a95b5ea2cfa4f12f73026dadf2b6bae0159221edbdaeb6",
+  "run_id": "46957360340",
+  "script_sha256": "d397e21b8e3f4cb2a69f40a8fc0ee7a189c2c0500863b268b9c3f6b4820bca99",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "9128d0484613d67251596bd28d8040bcc888f9ef"
+}
