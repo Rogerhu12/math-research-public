@@ -13,7 +13,6 @@
 | 工作 | 官方run / job | 直接输入及下一检查 |
 | --- | --- | --- |
 | 实际全解析外域 | 47004183517 / 143904690793 | edef28源码；2e45真架、旧degree+native与58896e6真.11缝。读投影/cut/H/整叶状态；未决就接checkpoint，不能重旧22fit。 |
-| 三原宽肩mixed分数证 | 47004416413 / 143905527527 | 8c9b只读原摘要与937801定义；核精确有限区间，不重采样。 |
 | 真.5肩+mixed环+整spindle | 47002297778 / 143897931885 | d9975/8c94。512设计p/σ、1024冻g拟桥、1536全系数冻读；整rim单刚匹配、实际XYZ Gram与极位置分别检查。 |
 | 固定正G的真实二形 | 47004863786 / 143907123128 | 18472；00bc93d1 G及24630e5f LC。先Gauss校准，96幅度/51弱矩/四弦，末冻系数全时节点及实际XYZ。 |
 
@@ -34,7 +33,7 @@
 - 原.03固定缝所有保位置/切面的C²插值已严格失厚，原静态整移群另被真∂vK跳排除。不要再调其cutoff；不外推到新宽肩/真移动图。
 - .06原quintic/flat κ样8.489/9.215；自由v/ψ实返36d6811半步κ7.032/log.3718、全步κ7.909/log.2971，仍不够。实际三个NPZ保留。
 - .11实际58896e6/c7a1a4a6的κ样9.929、log.9644、法半径样.10167未过。χ″的小界不是真实κ。
-- [mixed短双法弦排除](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)已对原.06两形及原.11成立。只剩改区全曲率和改区双方短双法弦；自由v/ψ或外域新变形须重新核位移/法向/修改区，不自动继承。
+- [mixed短双法弦排除](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)已对原.06两形及原.11成立，[首精确Fraction核](notes/2026-12-03-exact-wider-mixed-bottleneck-transfer-return.md)47004416413实返三者全过，.11真实mixed余量740085919470043/2350206104371200000>0。只剩改区全曲率和改区双方短双法弦；自由v/ψ或外域新变形须重新核位移/法向/修改区，不自动继承。
 - 原normal-degree44456面已全部通过；旧float0接触不曾是严格嵌入证。完整940db atlas双Lip与Fermi/DtN接口保留。不重原22bump、已完成deck或旧百万frontier。
 
 ## 4. R938：从真实全角出口解同一完整帽
