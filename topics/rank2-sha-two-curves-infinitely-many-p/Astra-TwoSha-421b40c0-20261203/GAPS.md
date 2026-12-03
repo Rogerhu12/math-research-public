@@ -488,3 +488,8 @@ R67 给实际对应原中央 numerator 的 torsion Heegner projection 和非挠�
 ### R67补充：固定 Gaussian 差分提升及其真实算术代价
 
 改用真实椭圆 J 后去掉旧 theta forcing 的 factorial 障碍，但 δ 逆的大素分母仍可被原 numerator 消去。R43 的 tame 满阶 primes 不落入 degree≤n<p 的这些 resonances，故其解析延拓改进尚不能控制该大素尾。多个固定 Gaussian 差分也不共享一个非零原函数。
+
+
+### R70：真实 Kronecker 核、Gaussian 对称及有限非零矩阵
+
+实际指定矩形 Gram 非零与连续方子式的小复上界是两项不同结论。原中央网格高除性仍未传到整矩阵额外 Smith 因子；R69反构表明需真跨角关系。新实际sigma核提供该研究对象，但没有完成无穷非消失。

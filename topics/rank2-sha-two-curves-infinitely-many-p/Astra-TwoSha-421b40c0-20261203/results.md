@@ -393,3 +393,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R69：中央 tame 支全零仍可达到 Kummer 行列式基线](results/R69-a-vanishing-central-tame-component-can-attain-the-kummer-determinant-bound.md)。已证明。对每个 p,n 显式构造对称有界整测度，整条中央二维支恒零，而 moment determinant 精确取普通双 Kummer 基线。以有限tame Fourier与对称置换矩阵构造，Vandermonde/LTE逐项给等式，并证明该基线对全部bounded measures有效。
+
+
+- [R70：真实 Kronecker 核、Gaussian 对称及有限非零矩阵](results/R70-actual-kronecker-kernel-and-nonzero-original-finite-moment-matrices.md)。已证明。从原留数定义完整推出实际 sigma 核、绝对收敛 Fourier 锥和正确 dyadic 对称；可分离清极给连续方子式的复上界。普遍向量扩张的紧化曲面及切触界给明确 O_d(n) 列截断的满行秩，故每 n 的指定矩形 Gram 严格为正。两类矩阵结论不混用。

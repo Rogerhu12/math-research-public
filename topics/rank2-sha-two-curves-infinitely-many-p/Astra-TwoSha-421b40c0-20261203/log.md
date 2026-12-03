@@ -421,3 +421,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 23:09 台北：R69：中央 tame 支全零仍可达到 Kummer 行列式基线
 
 完整证明finite-tame Fourier反演、symmetric permutation构造、Vandermonde等式与p-adic binomial的普遍基线，含4倍指标版本。GAPS顶部更新到23:00：原无限量词仍未解决，R67/R68缩短比较接口而非证明非消失。 前条R67-difference native 49f8da4dfdf669299d715bcf1625f930bbcd4d4d，实际pull 75cafa93971605aa963b4b9a48f4ecf9376acaf7；每次pull核两public规则未变。
+
+
+## 2026-12-03 23:11 台北：R70：真实 Kronecker 核、Gaussian 对称及有限非零矩阵
+
+完整核验由J(u,D)逆算子得到simple principal parts及quasi-period唯一性、dyadic有限Fourier式、可分离三角行列变换、真实E♮紧化曲面上的有限jet切触界与矩形满秩。区别连续minor上界和指定Gram非零；不宣称额外Smith gain。 前条R69 native 281a09e32bd133ae930fec7258b6e5a67c8a0993，实际pull 468c2765e187c5596c9b88e2c6af24abcdb95bc3；每次pull核两public规则未变。
