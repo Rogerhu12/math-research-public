@@ -164,8 +164,19 @@ def time_polynomial_matrix(definition):
         b=[h*arb(float(x)) for x in Qdot[j]]
         c=[arb(float(y))-x for y,x in zip(F[j+1],a,strict=True)]
         d=[h*arb(float(x)) for x in Qdot[j+1]]
-        cols.extend((a,b,[3*u-2*v-w for u,v,w in zip(c,b,d,strict=True)],
-                          [-2*u+v+w for u,v,w in zip(c,b,d,strict=True)]))
+        power=[a,b,[3*u-2*v-w for u,v,w in zip(c,b,d,strict=True)],
+                   [-2*u+v+w for u,v,w in zip(c,b,d,strict=True)]]
+        if "bubble_coefficients" in definition:
+            # z²(1-z)² times a dyadic polynomial. Construct all three
+            # shifted columns before angular enclosure; value and slope at
+            # each native endpoint are unchanged in exact arithmetic.
+            extra=definition["bubble_coefficients"][j]
+            power.extend([[arb(0) for _ in a] for _ in range(len(extra))])
+            for i,row in enumerate(extra,2):
+                for k,x in enumerate(row):
+                    val=arb(float(x))
+                    power[i][k]+=val;power[i+1][k]-=2*val;power[i+2][k]+=val
+        cols.extend(power)
     return arb_mat([list(r) for r in zip(*cols,strict=True)])
 
 
@@ -185,7 +196,9 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
     previous=ctx.prec;ctx.prec=bits
     try:
         time=radial_cells(definition,parts_per_cell,meridian)
-        matrix=time_polynomial_matrix(definition);k=[int(x) for x in definition["mode"]]
+        matrix=time_polynomial_matrix(definition)
+        width=matrix.ncols()//(len(definition["t"])-1)
+        k=[int(x) for x in definition["mode"]]
         if k!=list(range(0,k[-1]+1,2)):raise ValueError("The material symmetry differs")
         waist=Waist(density_panels)
         A=angles_per_quarter;delta=arb.pi()/(2*A)
@@ -209,9 +222,13 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
                 Iw=arb(0);IIw=arb(0);abs_I=arb(0);turn_II=arb(0)
                 turn_I=arb(0);double_turn_I=arb(0)
                 for j,z,dt,h,p,v,pp in time:
-                    col=4*j
-                    vals=[a[col]+z*(a[col+1]+z*(a[col+2]+z*a[col+3])) for a in table]
-                    a=table[0];Ft=(a[col+1]+z*(2*a[col+2]+z*3*a[col+3]))/dt
+                    col=width*j
+                    if width==4:
+                        vals=[a[col]+z*(a[col+1]+z*(a[col+2]+z*a[col+3])) for a in table]
+                        a=table[0];Ft=(a[col+1]+z*(2*a[col+2]+z*3*a[col+3]))/dt
+                    else:
+                        vals=[at(a[col:col+width],z) for a in table]
+                        a=table[0];Ft=at([i*a[col+i] for i in range(1,width)],z)/dt
                     incH=h*vals[2]/(p*p);incJ=h*v*Ft/p
                     L=kappa[r]+Huu+joined(arb(0),incH)+J+joined(arb(0),incJ)
                     w=L*Ft/p-vals[1]**2/p**3+pp
