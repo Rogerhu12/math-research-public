@@ -79,4 +79,24 @@ function inner(step=[],proof=false){
  // A common, fixed vertical origin is chosen at the displayed R235 center. Its fit increment remains a separate variable.
  port[0][0]+=1.2312483391024878+dz.num();return port;
 }
-if(typeof module!=="undefined")module.exports={inner};
+// Exact Cartesian trace of all three physical jets from the same six polar words.
+// radius is the actual common rational material radius. The physical vertical shift
+// translates the entire polar patch once and is not part of the anisotropy polynomial.
+function exactCartesianTrace(step=[],radius=b,physicalShift=0){
+ const [dl,d2,d3,d4,d5,dz]=Array.from({length:6},(_,i)=>binary(step[i]||0));
+ const model=build(d4,d5,lambda.add(dl),p2.add(d2),p3.add(d3)),X=model.X;
+ const jet=X.map((poly,axis)=>[0,1,2].map(d=>Array.from({length:7},(_,i)=>{
+  const mode=2*i+(axis<2?1:0);let z=zero;
+  for(const [key,coef] of poly){const [px,py]=two(key),n=px+py;if(n<d)continue;
+   if((py%2)!==(axis===1?1:0))throw Error("Cartesian reflection parity");
+   let c=trigTerm(px,py,mode);for(let j=0;j<d;j++)c*=BigInt(n-j);
+   z=z.add(coef.mul(q(c,2n**BigInt(n))).mul(radius.pow(n-d)));}
+  if(axis===2&&d===0&&mode===0)z=z.add(binary(1.2312483391024878)).add(dz).add(binary(physicalShift));
+  return z.toString();})));
+ const pbound=p=>[...p.entries()].reduce((s,[k,x])=>s.add(x.abs().mul(radius.pow(two(k)[0]+two(k)[1]))),zero);
+ const dxy=delta(X.slice(0,2),[singleton(1,0,one),singleton(0,1,one)]),eta=dxy.reduce((s,p)=>s.add(pbound(diff(p,0))).add(pbound(diff(p,1))),zero);
+ const hs=X.reduce((s,p)=>s.add(larger(pbound(diff(diff(p,0),0)),pbound(diff(diff(p,1),1)))).add(pbound(diff(diff(p,0),1))),zero);
+ const gram=delta(model.g,product(X,X)).map(angularBound),spectral=larger(gram[0].add(gram[1]),gram[1].add(gram[2]));
+ const curvature=hs.div(one.sub(eta).pow(2)),xy=dxy.reduce((u,p)=>u.add(pbound(p)),zero),Zmin=binary(1.2312483391024878).add(dz).add(binary(physicalShift)).sub(pbound(X[2])),Zmax=Zmin.add(pbound(X[2]).mul(q(2))),slope=pbound(diff(X[2],0)).add(pbound(diff(X[2],1))).div(one.sub(eta));return {exact_radius:radius.toString(),physical_shift:binary(physicalShift).toString(),jet,macro:{macro_gram:spectral.toString(),horizontal_error:eta.toString(),hessian:hs.toString(),curvature:curvature.toString(),horizontal_position:xy.toString(),vertical_min:Zmin.toString(),vertical_max:Zmax.toString(),horizontal_graph_slope:slope.toString()}};
+}
+if(typeof module!=="undefined")module.exports={inner,exactCartesianTrace};

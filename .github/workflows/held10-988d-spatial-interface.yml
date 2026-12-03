@@ -30,6 +30,7 @@ jobs:
             /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
             /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
             /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/joint-988d-free-equator-axes-cap.json
       - name: Read current research rules
         shell: bash
         run: |
@@ -59,6 +60,11 @@ jobs:
         run: |
           d="$TOPIC/scripts/resume_980f70e5"
           node "$d/joint_radial_spatial_geometry.cjs" "$RUNNER_TEMP/988d/626.json" "$d/parameters/keep-shared-cap/raw-100.json" "$d/parameters/null-original-returns/keep/annulus-final.json" "$RUNNER_TEMP/inner-geometry.json"
+      - name: Match the same relative placement and both jets of the exact marked polar core
+        shell: bash
+        run: |
+          d="$TOPIC/scripts/resume_980f70e5"
+          node "$d/joint_spatial_polar_interface.cjs" "$RUNNER_TEMP/988d/626.json" "$d/parameters/keep-shared-cap/raw-100.json" "$d/parameters/null-original-returns/keep/annulus-final.json" "$d/parameters/keep-shared-cap/joint-988d-free-equator-axes-cap.json" "$RUNNER_TEMP/polar-interface.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -67,5 +73,6 @@ jobs:
             ${{ runner.temp }}/full-interface.json
             ${{ runner.temp }}/inner-geometry.json
             ${{ runner.temp }}/bridge.json
+            ${{ runner.temp }}/polar-interface.json
           if-no-files-found: warn
           retention-days: 60
