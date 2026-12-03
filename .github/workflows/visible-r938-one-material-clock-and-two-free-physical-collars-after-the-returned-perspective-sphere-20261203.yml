@@ -76,8 +76,10 @@ jobs:
               with zipfile.ZipFile(z) as ar:
                   manifest=[]
                   files=[pin['summary']]
-                  if name=='bounded':files.append(pin['state'])
-                  if name=='perspective':files.extend([pin['state'],*pin['maps']])
+                  if name=='bounded':
+                      files.append(pin['state'])
+                      if cfg['perspective']['selected_seed']<0:files.extend(pin['maps'])
+                  if name=='perspective':files.extend(pin['seed_manifest'])
                   if name=='spatial':files.extend([pin['state'],*pin['maps']])
                   if name=='disk':files.append(pin['field'])
                   for ref in files:
@@ -110,7 +112,7 @@ jobs:
           if sp.exists():
               raw=sp.read_bytes();d=json.loads(raw)
               keys=['status','previous_PDEs','previous_fits','previous_LPs','science_ns','physical_windows','whole_D_bound',
-                    'parent_separated_curvature','final_separated_curvature','old_fields_replay','starting_state','state',
+                    'parent_separated_curvature','final_separated_curvature','parent_identity','old_fields_replay','restored_state','starting_state','state',
                     'chosen_clock','chosen_collar','fixed_leaf_speed_from_every_layout','clock_certificate','collar_simplexes_proved',
                     'spatial_control_certificate','scope','error','traceback']
               doc.update({k:d[k] for k in keys if k in d},summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
