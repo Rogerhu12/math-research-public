@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_phase5_actual_F1p875_K49_to_K57_4f20805d.json",
+    "--plan-sha",
+    "9e2ec14c8d286f0f6a22adc01c222df79b5c51ef2cabee789c2ab8f34229cc56",
+    "--minutes",
+    "275",
+    "--max-steps",
+    "65"
+  ],
+  "name": "H010-phase5-true-K49-to-K57-fixed-F1p875",
+  "script": "amplitude_actual_F1p875_registered_K49_to_K57_4f20805d.py"
+}

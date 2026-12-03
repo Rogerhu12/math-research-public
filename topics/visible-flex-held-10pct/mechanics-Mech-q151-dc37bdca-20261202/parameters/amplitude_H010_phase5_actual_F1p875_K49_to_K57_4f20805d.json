@@ -1,0 +1,30 @@
+{
+  "schema": "q151-H010-real-K49-to57-fixed-F1p875-M5-v1",
+  "actual": {
+    "producer": "47133821200/1/H010-phase5-F1p875-K41-to-K49-registered-transfer-probes/15745189950/033497e4537e26cb6b927abb1a126edc97f56b0650996c10f5b3a02c27907307",
+    "receipt_sha256": "156eb7124450b271759c9ba847f94dbbca084e4f49adcebf290e659c321e3139",
+    "document": "K49_result.json",
+    "document_sha256": "d4cfc5f9dadeb1aa1107d300088fd6b3c6fb458b2a31a739cb3f084bfe33e26a",
+    "contract": "e1bce8f2e034ca1a7b758bed0c686dec5d06f09e598d912aa9e0fc5b605041be",
+    "member": "states/K49_corrected.npz",
+    "npz_sha256": "3d04a2edea36109e4895303b7508d5e2c5795bf2508136173c744f83f99f633b",
+    "x_sha256": "0759d0b40a5244662a3ece5be2f7cbec7a1a439933bf98a30211f6cc4e40e167"
+  },
+  "phase_carrier": {
+    "path": "results/runs/47110704060/extension-1-H010-alpha5-K41-F1p875-extended-material-actual-parent/output/phase_F1p875.json",
+    "sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051",
+    "contract": "787782964cb3d4acda3e9f7de32ca95262beb3ca1b8a1eae921ec38401e28b67"
+  },
+  "fixed_control": {
+    "h_mm": 0.1,
+    "angle_degree": 5,
+    "M": 5,
+    "native_material_grid": [
+      48,
+      128
+    ],
+    "phase_density_degree": 1.875,
+    "source_azimuth": 256
+  },
+  "reason": "Same physical M5 F1.875 phase branch. K41 to K49 failed only membrane energy and midsurface peak; compare the full K57 result against the signed K49 values."
+}
