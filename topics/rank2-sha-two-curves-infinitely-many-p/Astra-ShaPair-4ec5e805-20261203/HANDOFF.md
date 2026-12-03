@@ -54,9 +54,9 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 ## 最新同步与当前工作
 
-私库真实 pull 读点 9f87bb55d328a59de599e247a233e049dec1162b（2026-12-03 18:49台北），根差异为空，blob f91824ac60d4bc6180e9920d249caacfde83f714。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
+私库真实 pull 读点 01c02fe1632a3cc71440ba67f904de9f3856e068（2026-12-03 19:38台北），根差异为空，blob f91824ac60d4bc6180e9920d249caacfde83f714。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
 
-- 最新公库实际 pull / README 读点：508b60ee3aeab576c2e1e5e9c61b565cd835e049；根与题面差异为空。
+- 最新公库实际 pull / README 读点：6ffe778e79dd9c71d67ef648eea3fcc34724f4cf；根与题面差异为空。
 
 保留三入口：cofinite全深度失败的全球矛盾、真实whole Fitting数量上界、原低jet到固定非零量的准确互反。私库R2032实际aug Fitt2有限见证与母题R1067 §99/102/103的global一次类/PT读数已可复用；跨p非零未付。R16已付两Gaussian原平均到完整usual群；辅助平滑沿母题§100为q²+q。
 
@@ -67,3 +67,5 @@ R19/R21已将#16 R23原圆分法向Q的r≤5六值严格化为固定有理权有
 最新协作：#16R25原coherent四分支共同除法不能从逐支除法得到；R26原纯C³ Massey已规范且无indeterminacy，但在非零Artin–Tate基中的比例未算。#14R38原外边界保留未界项；R39对实际解析test给固定整Hecke模，但缺原log test的奇层极点，不能冒作原均值非零。#14R34共同Hida etale素集合须保持，详见notes增量。
 
 文献增量：已刊Ray–Sujatha细Selmer μ=0的残余Massey张成条件不指定本题cubic输入或长度。最新Hexagon2612.00109虽含CM仍始于rank0。Waldschmidt/Lean复周期、Mohajer B_dR和横向扭L值均未给原低阶非零；准确原文范围见notes。本轮没有使用未审外部论证作证明依赖。
+
+R23已把R21模板接上#16R14固定F_{d,i}，同一真实Cartier截面与水平ζ截面之差仅共同c_p w^p；W微分恒等式使它及非整b_p项精确消去。准确分母估值又将LT对数替成w−w^(p²)/p，最终只剩固定J_{d,i}(z)普通Taylor数和显式有理权。先求和整归约，非零尚待证。#16R28两篇全文已读：原整Robert全局U³及首p层二次矩是新真实接口，仍无无限见证。

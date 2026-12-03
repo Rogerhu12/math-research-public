@@ -43,3 +43,5 @@
 - **R21（已证明）**：[原法向系数的固定有理权 Taylor 模板](results/R21-fixed-rational-template-for-the-original-normal-coefficients.md)。原 strict LT 法 mod第二变量p² 精算为第一 Witt carry，完整消去R19 Hasse运算；得到项数统一有界、权独立于p的两原Taylor列双线性式，并保留χ_D(p)=±1的准确交换符号。尚待这些原模板在无穷p非零。
 
 - **R22（已证明）**：[原圆分导出 BF 类与混合 Hom 高度](results/R22-derived-original-beilinson-flach-class-and-mixed-hom-heights.md)。固定两原权二新形式，从 j=0 到 j=1 的真实不同 tame 支用完整函数方程连接；ξ 分量有恰一次平滑零，除后是非零 J 反圆分 Hom 类。在 Gaussian 普通、χ_D(p)=−1 的密度1/4支上，其四个已知 MW 混合高度 Qbar 线性独立。未推高度行列式非零或原 usual Selmer 上界。
+
+- **R23（已证明）**：[原法向值的固定水平 Taylor 函数公式](results/R23-original-normal-coefficients-from-fixed-horizontal-taylor-functions.md)。原两 weighted Cartier 列落在同一真实向量扩张截面；W 的逐项微分恒等式消去全部共同 p 阶积分常数，完整收缩先求和为整。进一步在准确分母预算内去掉 LT 参数，直接用固定 J_{d,i}(z) 的普通 Taylor 数和显式有理权给六原法向值。仍须这些指定收缩跨 p 非零。
