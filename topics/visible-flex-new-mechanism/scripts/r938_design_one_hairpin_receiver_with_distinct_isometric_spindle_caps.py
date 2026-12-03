@@ -11,7 +11,7 @@ import numpy as np
 from scipy.integrate import cumulative_simpson
 from scipy.interpolate import BSpline
 from scipy.optimize import brentq, least_squares
-from scipy.special import roots_legendre
+from scipy.special import roots_legendre, ellipeinc
 
 
 def load_module(path):
@@ -74,10 +74,12 @@ class Inlet:
     def __init__(self, original, phases, widths):
         self.R = original.R
         self.phases = phases
+        self.waists=[]
         self.radii, self.k, self.area, self.arc_means = [], [], [], []
         self.widths = np.asarray(widths)
         for phase in phases:
             w = original.Waist(phase)
+            self.waists.append(w)
             axes = np.array([0., np.pi/2])
             _, xy, curv = w.material(axes)
             self.radii.extend([xy[0,0],xy[1,1]])
@@ -104,8 +106,6 @@ class Spindle:
         self.S,self.P,self.h=scale,rim,h
         self.r=np.arcsin(rim/scale)
         self.v=np.cos(self.r)
-        gl,gw=roots_legendre(32)
-        self.nodes,self.weights=(gl+1)/2,gw/2
         tangent=self.evaluate(self.r,np.array([0.,np.pi/2]))
         self.radius=np.hypot(tangent['X'][:,0],tangent['X'][:,1])
         self.sag=-tangent['X'][:,2]
@@ -135,8 +135,7 @@ class Spindle:
         prr=2*cu*z*zr/dc**4
         pru=-su/dc**2+2*cu*z*zu/dc**4
         puu=-sr*cr*cu/dc**2-2*sr*cr*su*z*zu/dc**4
-        q=z[...,None]*self.nodes
-        Z=z*np.sum(self.weights*np.sqrt((1-(self.h*q)**2)/(1-q*q)),axis=-1)
+        Z=ellipeinc(np.arcsin(z),self.h**2)
         Zz=b/dc
         Zzz=z*(1-self.h**2)/(b*dc**3)
         phh=ph/self.h;c=np.cos(phh);s=np.sin(phh)
