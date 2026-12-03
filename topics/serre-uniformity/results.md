@@ -1,5 +1,7 @@
 # 结论索引
 
+- **全部真Cartan主极化族在任意固定真代数子集外比例趋一（已证明）**：[R1864](results/R1864-original-Hecke-escape-of-complete-Cartan-polarization-packets.md)：真实Gaussian同包Hecke步、CT固定曲线界及André/MVW全覆盖不可约性，使任意L份平移最终两两不交。对所有E,K统一，去掉R1861固定迹前提；仍未排整个三维。
+
 - **同一真有理曲面的全部几何主极化、NS及显式Q形式（已证明）**：[R1863](results/R1863-original-common-Q-surface-all-polarizations-and-NS-lattice.md)：全部图在K上忘极化同构并有Q模型；所有几何主极化恰(p−(−1/p))/4个，均有(K,−1)下降障碍。NS判别式2p²、原始椭圆整除度p；(p−1)/2个显式Q形式的Hom、恰p阶Ext与全部有理极化次数均给出。
 
 - **原中央自对偶 Hilbert 整窗及两个实际参考单位（已证明）**：[R1862](results/R1862-original-central-self-dual-Hilbert-window-and-two-reference-units.md)：同一原有向单位的 (p−1)/2 个二元角轨道给完整列二选一；原AH投影、根单位核、临界负槽及全部共轭已付。两个浅端参考为−1/B、1/(2B²)，迫原 c 的 q−p+1、q−2p+2 槽为零，未据此排全部允许 p。
