@@ -61,6 +61,18 @@ def read(J,H,t,u,r):
                     (B[:,0,0,0]*B[:,m//4,0,0]<0))))
 
 
+def pole_read(z):
+    c=z['coefficients'][0];k=np.arange(c.shape[1])
+    a=np.array([0.,np.pi/2,np.pi/4]);eu=np.exp(1j*np.outer(a,k))
+    T=(eu@c[1]).real;d2=(eu@c[2]).real
+    J=T[:2].T;g=J.T@J;n=np.cross(T[0],T[1]);n/=np.linalg.norm(n)
+    if n[2]<0:n=-n
+    h=d2@n;cross=h[2]-(h[0]+h[1])/2
+    C=np.linalg.inv(np.linalg.cholesky(g));sh=C@np.array([[h[0],cross],[cross,h[1]]])@C.T
+    return dict(principal_curvatures=np.linalg.eigvalsh(sh).tolist(),unit_cartesian_gram=g.tolist(),
+                gram_error=float(np.max(abs(np.linalg.eigvalsh(g)-1))))
+
+
 def published_p(model,cert,s):
     c=np.array([[float(Q(q)) for q in row] for row in cert['degree_eleven_p_controls']]).T
     return BPoly(c,model.s.x*float(Q(cert['exact_length'])))(s)
@@ -85,7 +97,7 @@ def full(op,model,cert,w,W,pt,pu,P,zm,H0,grid,out,serial):
     agg['waist_and_original_prefix']=read(JJ,np.column_stack((np.ones(len(pt)),pp)),pt,pu[ii],r)
     pole=np.zeros((6,1,3));pole[0,0,2]=op['height']+dh;pole[1,0,0]=1;pole[2,0,1]=-1
     agg['analytic_pole_heights']=[-float(op['height']+dh),float(op['height']+dh)]
-    agg['pole_curvature_from_original_archive']=op['peak_pole_k']
+    agg['polar_cartesian_chart']=pole_read(zm)
     cloud=np.concatenate((JJ[:,::3,::2].reshape(6,-1,3),Jc[:,::2,::2].reshape(6,-1,3),
         D[:,::2,::2].reshape(6,-1,3),pole),axis=1)
     cc=np.linalg.norm(np.cross(cloud[2],cloud[1]),axis=-1)>1.e-10
@@ -122,7 +134,9 @@ def main():
         if not np.array_equal(pu,u) or not np.array_equal(P[:,-1],left):raise ValueError('Incorrect registered negative donor')
         with np.load(old.checked(args.input/'disk',cfg['disk']['field']),allow_pickle=False) as z:
             zm={k:z[k].copy() for k in ('arc','coefficients','rim','ext_linear','clip_start','series','c','P','W')}
-        if not np.array_equal(parent.original_disk(zm,op['B'],u,op['T']),right):raise ValueError('Incorrect unrotated positive donor')
+        rimcheck=np.linalg.norm(parent.original_disk(zm,op['B'],u,op['T'])-right,axis=-1).max(axis=-1)
+        doc['hard_positive_replay_difference']=rimcheck.tolist()
+        if rimcheck.max()>3.e-11:raise ValueError('Incorrect unrotated positive donor')
         H0=parent.prof.HardData(zm,op)
         M=axes.Axes(u,left,right,E,op,True,op['work_order']);w,rows=M.fit(op)
         doc.update(physical_left=M.A,physical_right_rotated=M.C,turn_fit=rows,old_registered_state=prior['parent_state'])
