@@ -1,0 +1,50 @@
+{
+  "base_raw": "9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7",
+  "unmarked_metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "marked_metric": "8cbc474e6fba2c4b536974621eb27e6bc9c84af78ed846acba1cc7548ad78991",
+  "polar_order": [
+    "lambda",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "relative_vertical_offset"
+  ],
+  "planar_order": "signed-final-source-words",
+  "shared_definition": {
+    "file": "../keep-shared-shoulder/joint-988d-high-mode-guards.json",
+    "sha256": "c163ed17c084f4bf2b379a0ccfb19d009ca27e6d5393e2c66e4f30c55093fd1a"
+  },
+  "complete_cartesian_words_sha256": "0d6f634586fcc67777d2277371e5fffca0adbe9cb09ea60e72871e180087e8f4",
+  "polar_delta_hex": [
+    "-0x1.a89f24c826e9fp-15",
+    "-0x1.599399908e920p-16",
+    "-0x1.0dcb86a0c6181p-15",
+    "0x1.75765bbbbdf7dp-30",
+    "0x1.a80dfaeeabb8ap-38",
+    "0x1.d18f2d169d397p-23"
+  ],
+  "levels": [
+    [
+      576,
+      256,
+      224,
+      192,
+      0.000035
+    ],
+    [
+      1152,
+      256,
+      224,
+      192,
+      0.000035
+    ],
+    [
+      1152,
+      512,
+      224,
+      192,
+      0.000035
+    ]
+  ]
+}
