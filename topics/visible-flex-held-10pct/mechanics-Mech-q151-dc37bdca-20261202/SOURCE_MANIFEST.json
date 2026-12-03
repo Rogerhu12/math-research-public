@@ -755,6 +755,48 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H150_K25_two_full_archives_received": {
+      "receipt": "results/free_shell_H150_K25_two_cases_received_4f20805d.json",
+      "run": 47054153314,
+      "states_per_case": 396,
+      "raw_arrays_per_case": 1188,
+      "new_integrations": 0
+    },
+    "fold_K25_G3_G5_center_returned": {
+      "receipt": "results/free_shell_source_fold_a90_K25_G3_G5_receipt_4f20805d.json",
+      "source_rules_qualified": true,
+      "spatial_qualified": false,
+      "side_witnesses_qualified": false
+    },
+    "zero_well_complete_source_tangents_returned": {
+      "receipt": "results/free_shell_H060_K17_zero_well_tangent_receipt_4f20805d.json",
+      "new_equilibria": 0,
+      "complete_tangents": 4,
+      "space_qualified": false
+    },
+    "source_full90_K41_returned": {
+      "receipt": "results/free_shell_H060_full90_K41_source_receipt_4f20805d.json",
+      "radial_qualified": true,
+      "space_qualified": false
+    },
+    "hand_angular_zero_rule_failure": {
+      "receipt": "results/contact_F15_angular_initial_failure_4f20805d.json",
+      "new_rules": 0,
+      "new_equilibria": 0
+    },
+    "batch21_actual_parents_and_strict_recovery": {
+      "request": "parameters/extension_jobs_4f20805d_batch21.json",
+      "jobs": [
+        "contact-F15-angular-strict-recovery-two-parents",
+        "source-H060-full90-K41-to-K49",
+        "fold-source-a90-K25-G5-to-K33-G3-center",
+        "source-H060-well30-K17-to-K41-K49",
+        "source-H060-zero90-K17-to-K41-K49",
+        "source-H010-phase5-K17-to-K41-F15"
+      ],
+      "status": "prepared",
+      "global_gaps": "notes/global_4f20805d/GAPS.md"
+    },
     "contact_h060_source30_returned": {
       "receipt": "results/contact_F15_source_30deg_received_4f20805d.json",
       "run": 47049154422,
