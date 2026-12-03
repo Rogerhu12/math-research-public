@@ -94,3 +94,6 @@ R47已定位p>n完整原分母，并排除在X中直接有限秩q-difference化�
 
 
 R47二次分母和任固定k的同s gcd已付；继续原κ_s的按素数正/负高度及其usual非central接口。
+
+
+R47的复uniformization常数已精确核出；后续代数化须直接付全finite-place product及真实τ，而非重新估复半径。

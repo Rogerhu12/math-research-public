@@ -281,3 +281,6 @@ p>n的原Hα分母与原κ_m在每个有限place的精确差值相等，无坐�
 
 
 R47二次补充已将同一s、多固定Gaussian角的共同分母用真实lcm相加，gcd有power saving。它仍是对τ=0的必要条件，不是bad反设已经给τ=0，也没有把原κ_s的复大小误当全Weil高度。
+
+
+R47复补充已付统一的archimedean半径>1；它不补有限位product或zero-tail。b³的复增益不能脱离3位的反向缩放比较。

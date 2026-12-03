@@ -235,3 +235,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R47 补充 — 原大素分母的二次主项与同指标共同除子
 
 [完整证明](results/R47-supplement-quadratic-large-prime-mass-and-common-gaussian-divisors.md)：对(n+1)/2<s≤n且4|s，D_s=|Φ_s(α,barα)|的p>n部分两两互素，其log总量精确为3 log(Nα)n²/(16π²)+O(n²/log n)。所有小素损失仅来自s±1质的稀疏例外及rad(s)，全证明不依赖Stewart逐指标定理。对k个独立固定角，同一s的gcd总质量O(n^(1+1/k))，于是有限表同s lcm的二次主项严格相加。若所有原Hα满足τ=0，同一个原κ_s须在除o(n/log n)的指标外吸收整个lcm。没有证明实际分子无法抵消；原κ_s的factorial小素分母仍必须计入其高度。
+
+
+## R47 补充 — 原固定germ的统一复uniformization半径
+
+[完整证明](results/R47-supplement-uniform-complex-radius-of-the-original-fixed-germ.md)：在所有复嵌入，原Hα有André亚纯uniformization半径至少b³Γ(1/4)^4/(6√3π²)>1，与Gaussian输入α无关。用真实Weierstrass smooth base的三穿孔通用覆盖，再独立提升原椭圆族周期映射；不把这两个映射混同。Baker小除子保证整个Cayley盘收敛，覆盖导数常数按Tang原lambda的倒数规范逐项算出。有限place乘积、τ及ρ仍未付，b=3的坐标伸缩在3位按乘积公式补偿。

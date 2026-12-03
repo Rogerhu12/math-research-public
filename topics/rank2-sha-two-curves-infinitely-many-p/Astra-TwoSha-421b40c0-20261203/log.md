@@ -213,3 +213,8 @@ R47 push非快进/竞态后立即pull --rebase到ae240be29466d31949ae82aac73b19d
 ## 2026-12-03 20:01 台北：R47二次主项补充
 
 根全审ec4ffa0009df05789689b4dcc7ad37d64a20ca8f，重算Σφ(4m)主项、p|s的完整LTE和2位例外、s±1素数稀疏损失、全部place权重及exception计数。对多个角的同s prime-power gcd，复核Teich循环群、k维指数盒碰撞和各p唯一order，确得O(n^(1+1/k))；逐素lcm差由pair minima控制。保留原分子抵消缺口。
+
+
+## 2026-12-03 20:12 台北：R47统一复半径与环境中断
+
+根全审08c608ea2d336ed392eed791141f05bf4929ba7d，重算真实坏纤维、Tang倒数lambda的导数、覆盖缩放和原周期映射的独立lift；原文3.1.3–3.1.5、3.2.5、6.2.2均核。20:11 native启动失败，transport恢复45秒超时；按根8/17用仍可用API发表小文本，证明工作继续。两根及题面blob API回读未变，不记成实际pull；本次没有生成native新提交。

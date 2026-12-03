@@ -41,7 +41,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 
 R40完整形式平方为A_geom/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)²；ord A=2 ord Rθ且ord A≥2r等价Fθ⁰∈δʳH，仅已证小权盘收敛。R44在tame满阶且I*=0时消掉全部首奇极，扩大全纯半径至首偶壳；wild满生成另需非Wieferich条件。即使无bad假设也已有该处亚纯延拓，不能直接增加允许亚纯uniformization的André半径。R43不声称正密度或wild生成；R46也未从bad反设推出代数化。
 
-R45保持两棵不同marked树，真Pilloni torsor/HT cone与annular log t/(p−1)。原odd贡献不变；Q_H+(p−1)Q_(H−1)−pQ_(H−2)=M²p^(2H−1)I*。边界收敛兼容I*=0和非零，仍要真实relative读数。R47的p>n除子出现在非central小order指标，现有j(p±1)整除不能直接代入。R47补充给大素分母精确主项3 log(Nα)n²/(16π²)，固定k角同s的gcd总质量O(n^(1+1/k))，有限表lcm主项相加。统一复半径另稿已核；原κ_s具有factorial小素分母，不能从复C^s界假定Weil高度O(s)。
+R45保持两棵不同marked树，真Pilloni torsor/HT cone与annular log t/(p−1)。原odd贡献不变；Q_H+(p−1)Q_(H−1)−pQ_(H−2)=M²p^(2H−1)I*。边界收敛兼容I*=0和非零，仍要真实relative读数。R47的p>n除子出现在非central小order指标，现有j(p±1)整除不能直接代入。R47补充给大素分母精确主项3 log(Nα)n²/(16π²)，固定k角同s的gcd总质量O(n^(1+1/k))，有限表lcm主项相加。R47复补充又给所有复位统一亚纯uniformization半径≥b³Γ(1/4)^4/(6√3π²)>1；原κ_s具有factorial小素分母，不能从复C^s界假定Weil高度O(s)。
 
 正在完成普通split原theta的ST有界测度及其完整signed平方、固定Hα的full moving Hecke迹，以及真holomorphic CM Hida单支tangent。两曲线joint边界必须保留weight1商G/F_i及实际相对端点；不能把weight2 cusp投影当全部原读数。
 
@@ -56,5 +56,5 @@ R45保持两棵不同marked树，真Pilloni torsor/HT cone与annular log t/(p−
 - 18:31执行端恢复重新partial clone。最后成功实际 public pull：ae240be29466d31949ae82aac73b19de3e654f9c；private pull：52a25cff858ae84563cc828c29216a6ff1487121。每次pull后核根/题差异，至少每小时一次；私库19:32实际pull根blob未变，下一次不晚于20:32。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
-- 两次执行端中断按根8/17用小文本API发表；18:31已从远端取回。旧未发表847dc85不是成功提交，不覆盖其后结果。native副本/tmp/rank2-two-421b40c0-{public,private}。
+- 20:11执行端再次中断（transport恢复超时45秒），native本条未能启动，按根8/17继续API小文本发表；恢复后重取远端。20:12 API核public 558429a716f848fb3b6df9af5c58c38a03e80edb、private 37361dbcc02fd2bcba8eb48059d7f70e1f122789，两根及题blob均未变；此非实际pull。此前18:31已从远端取回两次中断的API进度。旧未发表847dc85不是成功提交，不覆盖其后结果。native副本/tmp/rank2-two-421b40c0-{public,private}。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
