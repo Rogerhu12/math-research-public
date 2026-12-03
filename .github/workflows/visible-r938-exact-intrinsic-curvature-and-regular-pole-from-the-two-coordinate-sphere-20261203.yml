@@ -1,0 +1,107 @@
+name: Check intrinsic curvature and the entire corrected polar germ of the two-coordinate sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-exact-intrinsic-curvature-and-regular-pole-from-the-two-coordinate-sphere-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/exact-intrinsic-curvature-and-regular-pole-of-the-returned-two-coordinate-sphere-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  intrinsic-curvature-and-pole:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/exact-intrinsic-curvature-and-regular-pole-of-the-returned-two-coordinate-sphere-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_entire_repaired_polar_germ_and_reread_the_accepted_two_coordinate_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_make_one_position_and_one_fixed_rotational_metric_for_two_moving_material_coordinates.py
+            /topics/visible-flex-new-mechanism/computations/exact-intrinsic-curvature-and-regular-pole-of-the-returned-two-coordinate-sphere-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the selected 1aec position, its five common-latitude maps, fixed metric and physical disk
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          for ref in cfg['sources']:
+              b=(base/ref['path']).read_bytes()
+              assert sha(b)==ref['sha256']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==ref['blob']
+              compile(b,ref['path'],'exec')
+          for name in ('parent','disk'):
+              pin=cfg[name]
+              folder=Path('returned')/name;folder.mkdir(parents=True)
+              z=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              with z.open('rb') as f:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==pin['zip_sha256']
+              files=[pin['summary'],pin['state'],pin['profile'],*pin['maps']] if name=='parent' else [pin['summary'],pin['field']]
+              with zipfile.ZipFile(z) as ar:
+                  for ref in files:
+                      matches=[x for x in ar.infolist() if not x.is_dir() and Path(x.filename).name==ref['name']]
+                      assert len(matches)==1
+                      b=ar.read(matches[0]);assert sha(b)==ref['sha256'] and len(b)==ref['bytes']
+                      (folder/ref['name']).write_bytes(b)
+              print('VERIFIED_INTRINSIC_AND_POLAR_PARENT',name,json.dumps(files),flush=True)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Read the intrinsic curvature and bound every altered physical polar circle
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,subprocess,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);p=root/os.environ['CFG'];cfg=json.loads(p.read_bytes())
+          out=Path('spatial-results');out.mkdir();start=time.perf_counter_ns()
+          try:code=subprocess.call([sys.executable,str(root/cfg['source']),'--config',str(p),'--input','returned','--out',str(out)],timeout=18*60)
+          except subprocess.TimeoutExpired:code=124
+          doc=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],outer_ns=time.perf_counter_ns()-start,
+                   rc=code,source=cfg['sources'][0],config_sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+          sp=out/'summary.json'
+          if sp.exists():
+              raw=sp.read_bytes();d=json.loads(raw)
+              doc.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+              doc.update({k:v for k,v in d.items() if k not in ['intrinsic','cells']})
+              if 'intrinsic' in d:
+                  g=d['intrinsic'];doc['intrinsic']={k:v for k,v in g.items() if k not in ['pure_cubic_extrema','strict_rational_witnesses']}
+                  doc['intrinsic']['pure_cubic_spans']=len(g['pure_cubic_extrema'])
+                  ws=g['strict_rational_witnesses'];doc['intrinsic']['witness_count']=len(ws)
+                  if ws:
+                      from fractions import Fraction
+                      doc['intrinsic']['strongest_exact_witness']=max(ws,key=lambda x:abs(Fraction(x['K'])))
+              if d.get('cells'):
+                  doc['polar_cells_completed']=len(d['cells']);doc['worst_polar_cell']=max(d['cells'],key=lambda x:x['upper_metric'])
+          (out/'receipt.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
+          print('RETURNED_INTRINSIC_CURVATURE_AND_REGULAR_POLE '+json.dumps(doc,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: exact-intrinsic-curvature-and-polar-chart-${{ github.run_id }}-${{ github.run_attempt }}
+          path: spatial-results/
+          if-no-files-found: warn
+          retention-days: 7
