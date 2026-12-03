@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_soft_return295_K16_guarded_fine_pad_4f20805d.json",
+    "--plan-sha256",
+    "5a4952d6afe7f937717297269ff538becc02034b7f061954962533bda170df8a",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ],
+  "name": "contact-H020-soft-return295-K16-fine-pads-guarded-native-band",
+  "script": "contact_thin_soft_measured_fine_pad_guarded_4f20805d.py"
+}
