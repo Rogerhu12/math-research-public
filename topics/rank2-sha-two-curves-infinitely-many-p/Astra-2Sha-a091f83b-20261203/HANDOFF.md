@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R26、R28已逐条整理发表，#16登记提交号；R27/R29有限计算的公开运行回执在补入。无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R26、R28、R31已逐条整理发表，#16登记提交号；R27/R29有限计算的公开运行回执在补入。无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -35,6 +35,7 @@
 - R24（d54cfe5aa970a72353cc1c22bb62c524e5f814ef）：AZ已刊高度下界、Minkowski与μ_(p+1)惯性轨道给原固定r个独立函数值在全部大惰p、任意p深度的全Kummer独立性；至少floor(log p/(4loglog p))个标量角色非零。未选中原ω/ω^p或射线导数。
 - R26（本次提交）：原P的纯C³与完整首齐次式是规范全局三重Massey积；通过真正一元专化除参，避免在二元非主理想中假除法。H²(K,L(1)χ30003)由唯一p处同构检测；所有原H¹变化的indeterminacy严格消去。原U的圆分Bockstein在χ30003(p)=+1的惰素为具体非零基，另一半有真p-unit基。目标系数在该基的比例尚未计算；同一维不是等式。
 - R28：在p≡1 mod4、χ137=χ30003=−1的正密度素类，原BSV类经独立横向参数正规化后的中心非零当且仅当对应通常Sha有限；精确式e=2t+τ，τ的循环因子数是Sha余秩，不把长度混成维数。配套证明以固定(2+i)平滑将真AH类在完整二变量塔识别为原Robert类的整单位倍，并将通常无限化为首个p次反圆分层原Kummer类的确切二次加权范数为p次幂。尚无两原加权范数在无穷p不同时消失的证明。
+- R31：两原单源圆分杯积在所有形式深度都有全局primitive，中心差Xi在H¹/kerβ中唯一；−[C³]P=inv β(Xi)。χ30003(p)=+1的惰素上，核线是同一圆分单位系统的Solomon导出p-unit，原U给商基。原Xi的跨p有理下降或非零尚未证明；已知一个local非零素数不能免检全局比较的例外。
 
 #17 R16（7a32a4bbcad6dd0a7368dd87ae3f30767fde9192，平滑校正8c8a7824d115b1857550c18a98eb55c1c838d168）已把#14原中央Cauchy平均任意非零接到通常有限性，无须单位。已读#17 R17/R18原U障碍和BF固定交叉，以及#14 R33全中央指标整除；各原位剩余比较保持未付。
 
@@ -42,7 +43,7 @@
 
 ## 规则与执行回执
 
-最近成功真实 pull：公开 5cbd53185eb786d907a15ab7307b8aec15ca9f25；私库 4ae6b2e9a878be1c698657b328b306303ebcb93d。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
+最近成功真实 pull：公开 06cdc25b7155b9976d1e5946a83a10bac0493e0a；私库 4ae6b2e9a878be1c698657b328b306303ebcb93d。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
 
 当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库19:22已核实真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
 

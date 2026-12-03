@@ -15,6 +15,14 @@ $$
 
 (G) 达到后，对同一条固定曲线，若要得到整个 $\Sha$ 有限，尚须几乎所有 $p$ 有 $\Sha[p]=0$，并分别处理余下有限个素数的整个主部。
 
+## 当前最短的剩余命题
+
+1. 在无穷多个普通分裂 $p$ 上，证明两个原 Katz 整级数中至少一个的中心阶为二。这在分裂素类上与通常主部有限等价。或者，在无穷多个惰 $p$ 上，证明至少一个原中央 Cauchy 平均 $I_{*,F_{\theta,d}}$ 非零。后者只要求特征零非零，容许任意有限的 $p$ 进估价。[#17 R9](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)、[#17 R16](../Astra-ShaPair-4ec5e805-20261203/results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)
+2. 对两源联合判据，若原配对 $\mathcal P_p(C,Z)$ 在无穷多个惰 $p$ 具有总次数至多六的非零系数，或 $Q_p=(\mathcal P_p/C)|_{C=0}$ 有次数至多五的非零系数，就得到 (G)。两条曲线同时有正的可除余秩会使这两段系数全部为零。原纯三次项单独非零是更强的充分条件，会使该素数上两条通常主部都有限。[R20](results/R20-joint-local-tate-pairing-of-the-two-original-robert-units.md)、[R23](results/R23-the-actual-cyclotomic-normal-derivative-of-the-mixed-tate-pairing.md)、[R26](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)
+3. 对固定 $U=\epsilon^{-15360}$ 的路线，须证明原两源次级类在无穷多个研究素数上非零。即使同一研究 $p$ 上已给原张量因子的非零 Beilinson–Flach 类，仍须比较**两个不同源的传输之差**与这个类。若一条固定有理单位给出该差的跨 $p$ 实现，且所有比较标度已证非零，则可用一个真正的非零特化判该单位非零。仅在同一维空间中为每个 $p$ 选择比例不能提供此结论。[R17](results/R17-exact-weil-evaluation-of-the-two-original-robert-divisors.md)、[R26](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)、[#17 R18](../Astra-ShaPair-4ec5e805-20261203/results/R18-original-beilinson-flach-intersection-and-cross-unit.md)
+
+截至上述比较，仍没有无限研究素数集合满足其中一项。固定 $p$ 后变化有限阶特征、权、射线辅助素数或除点深度的无穷性，各自保留原有量词。
+
 ## 能直接通向 (G) 的充分命题
 
 | 路线 | 仍待证明的命题 | 本轮实际缩小之处 |
@@ -200,3 +208,18 @@ $$
 ## 原配对首项的真正全局次级类
 
 [R26](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)将原P的纯C³及首个完整齐次式识别成唯一的全局三重Massey积。一元专化后的实际余子式可除参；两原full relaxed中心等于usual，全部indeterminacy由Kummer正交和单p处H²同构消去。泛有限反圆分角色的原Q有相同规范解释。原U提供半数惰素上的真实圆分Bockstein非零基（另一半可用真p-unit），但未算原Massey类在此基的比例。需要此真实比例在无穷p非零，不能以目标空间同为一维替换。
+
+## 固定几何与统一权的最新适用范围
+
+[#17 R20](../Astra-ShaPair-4ec5e805-20261203/results/R20-the-original-opposite-weight-beilinson-flach-lift.md)（798982bf1f8d0253613075ddae20acbea9432e06）在普通分裂且 $\chi_D(p)=-1$ 的相反 CM Hida 权线上，给两原最小新向量的实际 KLZ 投影、固定非零的母层单位与可全深提升的秩一 Artin–Tate 模。所需的标准 BF 新向量比较在这条权线上已经付清。它尚未将该非零投影置于两原通常 Selmer 的低阶共轭杯积中。
+
+[#17 R21](../Astra-ShaPair-4ec5e805-20261203/results/R21-fixed-rational-template-for-the-original-normal-coefficients.md)（f287390f11fc05cfaecf32f356a9450f3e1742fb）将惰素上原 $[Z^r]Q_p$ 的 Hasse 运算化为有限个有理权的显式和，权与求和范围不依 $p$。两个原严格 Lubin–Tate 级数的系数及其下标仍随 $p$ 变化。现有结果没有使某个原模板在无穷多个研究素数上非零。
+
+[#14 R39](../Astra-TwoSha-421b40c0-20261203/results/R39-exact-weight-two-hecke-boundaries-for-the-original-primitive.md)（5d8ae52d185ccbb4f0111e9b254637bdaacec087）证明真正权二测试的全部偶壳边界是固定有限生成 Hecke 模上的代数读数。该测试在奇壳无产生原 $I_*$ 的极点；仍需控制保留这些极点的对数测试。[#14 R38](../Astra-TwoSha-421b40c0-20261203/results/R38-gaussian-discriminant-units-and-independent-even-shell-corrections.md)
+
+
+## 原整Robert类与规范的两轴差
+
+[R28](results/R28-two-normalized-diagonal-classes-and-the-usual-shafarevich-tate-groups.md)及[原整系统比较](results/R28-original-integral-robert-system-and-quadratic-anticyclotomic-moment.md)在所列正则普通素类给真实BSV类的精确参数除法，正规化中心非零恰等价通常主部有限；完整二变量Robert系统与固定AH平滑类相差整单位。已不缺这两个实际类的识别，仍缺两个原二次加权反圆分Kummer范数在无穷研究素数处不同时消失。
+
+[R31](results/R31-two-one-sided-global-primitives-and-the-solomon-derivative-of-the-cross-unit.md)证明两真实单源圆分杯积在全部形式深度都有全球primitive，并将其中心差唯一地放在 $H^1(K,L(1)\chi_D)/\ker\beta_c$。在 $\chi_D(p)=1$ 的惰素，这个商以原 $U$ 为基，核线由同一圆分单位系统的Solomon导出p-unit给出。原纯三次项就是这个规范差的Bockstein。已经不缺primitive的存在、模范数线的唯一性或固定U的非零Bockstein；缺的是该规范差在无穷p非零，或其与一个固定非零有理单位的跨p实现比较。同一中心primitive加相同BF类不能改变此差。
