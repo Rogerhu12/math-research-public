@@ -65,3 +65,7 @@
 ## R16 — a canonical mixed commutator and its separation from the genus fields
 
 [Full proof](results/R16-canonical-mixed-commutator-and-the-original-genus-fields.md). Over the full CM torsion field the four actual rational points give a surjective finite Heisenberg extension with center of order n¹⁶. The central character on the absolute commutator group is independent of every primitive choice. All actual original genus-derivative division fields are already abelian over that base, so adjoining them preserves this entire center; their classes evaluate to zero on its commutators. Thus this nonabelian construction alone does not force a genus seed or the marked local compact value.
+
+## R17 — one original double-inert tame place realizes the marked compact value
+
+[Full proof](results/R17-one-original-tame-prime-realizes-the-marked-compact-cup.md). Joint Chebotarev tests prescribe the six original/companion point readings independently of the actual angular Kato reading. A unique relative primitive, preserving every original old-place marking, realizes the compact cup as a tame character on the same genuine ring-class circle at q. Its exact order equals the compact order, and two choices of auxiliary prime differ by a uniquely normalized angular class. The original one-prime elliptic class has zero q-localization; no identification with that class or Sha upper bound is inferred.
