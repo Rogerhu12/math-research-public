@@ -169,3 +169,8 @@
 ### R938：新领上两个冻结场和真正原标物理导数
 
 [完整定义与比较证明](results/R938-two-distinct-frozen-bridge-fields-and-their-comparison-with-the-marked-quartic-Cauchy-collar.md)区分实际B的精确Codazzi原函数L_B与99点Hermite比较场L，支付PPoly二进制微跳、同标真Riemann误差及正交标架Duhamel误差，保真正六导。首个实际47102913066虽完整结束，界尚宽（终ell/m/n误差上界约56.574/3.093/.339），不能充小接缝或完整帽。下一只读已有残差并紧化初始同标比值误差，不重原PDE与已付全格残差。
+
+
+### R938：邻题同一bf5e完整族的全相位上界归约
+
+[同对象完整上界归约](results/the-neighbor-bf5e-all-phase-material-upper-bound-reduces-to-eleven-saved-shoulder-rings.md)固定R298/R300真正bf5e、原材料和全部相位。固定材料标记在同一欧氏注册下相消；全帽和全部肩锥六段桥已由自身连续几何给材料位移<.790，剩原肩只需已付11圈的全角上包及真正径速插补。新入口仅消费114KB预览中的原始Laurent端词和已有真位置误差，不重PDE/框/网。是否严格低于本题.3D等实际有向返回；不移用另一q151输入。
