@@ -56,3 +56,5 @@ R24给原值在所有大惰p、所有深度的强统一Kummer独立性，以及�
 [R26](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)将原P的纯C³及首个完整齐次式识别成唯一的全局三重Massey积。一元专化后的实际余子式可除参；两原full relaxed中心等于usual，全部indeterminacy由Kummer正交和单p处H²同构消去。泛有限反圆分角色的原Q有相同规范解释。原U提供半数惰素上的真实圆分Bockstein非零基（另一半可用真p-unit），但未算原Massey类在此基的比例。需要此真实比例在无穷p非零，不能以目标空间同为一维替换。
 
 R29把原纯C³的非零准确接到两个原signed二次列的外积。7处外积为单位，11处其模p为零；两曲线的正号二次项在两处均为单位，四个通常主部已证零。要完成题目仍须在无穷研究p控制原外积或原其他低阶项；单独固定p的signed主猜想不提供横向上界。
+
+R28的整原Robert比较与通常无限迫U³，已扩至所有充分大分裂普通素数，不需两Legendre条件。BSV正规化中心的比较仍在原regular密度1/8素类。可用的普通素集扩大，但无穷p上两原二次矩不同时消失仍未证明。
