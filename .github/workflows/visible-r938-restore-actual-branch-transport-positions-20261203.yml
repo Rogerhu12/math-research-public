@@ -51,7 +51,7 @@ jobs:
           from pathlib import Path
           cfg=Path(os.environ['CFG']);raw=cfg.read_bytes();doc=json.loads(raw);root=cfg.parent.parent
           def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-          assert blob(raw)=='7d4449d881fb363c31da7b341c3df0cd238683e6'
+          assert blob(raw)=='3df12f66f77f9eaf47b37ad1ac4303d80ce90016'
           assert blob((root/doc['axis_config']).read_bytes())==doc['axis_config_blob']
           for src in doc['sources']:
               path=root/src['path'];data=path.read_bytes();assert blob(data)==src['blob'],path
@@ -92,7 +92,7 @@ jobs:
           if (out/'summary.json').is_file():
               d=json.loads((out/'summary.json').read_bytes())
               record.update(status=d.get('status'),inner_ns=d.get('inner_ns'),exception=d.get('exception'),traceback=d.get('traceback'))
-              for name in ('parent_cartesian_gate_inputs','frozen_P_d_s_replay','metric_ends','final_clock_projection','held_radial_log_moment_error','held_meridian_length_difference','held_piecewise_clock_derivative_errors'):
+              for name in ('parent_identity_checks','parent_cartesian_gate_inputs','frozen_P_d_s_replay','metric_ends','final_clock_projection','held_radial_log_moment_error','held_meridian_length_difference','held_piecewise_clock_derivative_errors'):
                   print('BRANCH_TRANSPORT_BLOCK',name,json.dumps(d.get(name),allow_nan=False),flush=True)
               for phase in d.get('result',[]):
                   print('BRANCH_TRANSPORT_POSITION',json.dumps(phase,allow_nan=False),flush=True)
