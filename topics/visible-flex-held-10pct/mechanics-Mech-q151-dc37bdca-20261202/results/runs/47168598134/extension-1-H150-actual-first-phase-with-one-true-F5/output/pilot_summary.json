@@ -1,0 +1,56 @@
+{
+  "contract": "00b6c6a0cb9d974a443187e67a8c7077694f2ca20bfc5911a776cc11a677f399",
+  "requested": 4,
+  "states": {
+    "H150_h020_first5_F5": {
+      "result": "points/H150_h020_first5_F5/point_result.json",
+      "result_sha256": "6f936dde6e77296ddd8305b340c70d41ee153f75a06bb5214f7905be8aad92e5",
+      "source_stationarity_both": true,
+      "field": {
+        "member": "points/H150_h020_first5_F5/states/3fcdbceb2e1b3d6dd1a3690b26014af2e724f37989ce1aa48b5b9b1f1bbd2171.npz",
+        "x_sha256": "3fcdbceb2e1b3d6dd1a3690b26014af2e724f37989ce1aa48b5b9b1f1bbd2171",
+        "npz_sha256": "bff883ec6032fb26070703889dea60218f3307afc9d529e98f1c19ada2525c6a",
+        "iteration": 11
+      }
+    },
+    "H150_h040_first5_F5": {
+      "result": "points/H150_h040_first5_F5/point_result.json",
+      "result_sha256": "509ce85985437db44b961ff1f892e249316b4929a2fbd83a46cb42295a34adfc",
+      "source_stationarity_both": true,
+      "field": {
+        "member": "points/H150_h040_first5_F5/states/c4afa46914764c6f4a5cbe9dea384ef4b66a8176d830d2e5c72a5b870ff53917.npz",
+        "x_sha256": "c4afa46914764c6f4a5cbe9dea384ef4b66a8176d830d2e5c72a5b870ff53917",
+        "npz_sha256": "fdce091a62b00d2954f7e0bb85a9b89da2be0da68c4d6354bcbc3edcb4ee5acc",
+        "iteration": 8
+      }
+    },
+    "H150_h060_first5_F5": {
+      "result": "points/H150_h060_first5_F5/point_result.json",
+      "result_sha256": "427cacf4d2ce7ea575cf633c40a733c106ec1deb1b7b61a6c9968e44edf71cea",
+      "source_stationarity_both": true,
+      "field": {
+        "member": "points/H150_h060_first5_F5/states/dc863b3b1f3f919df6b8ccb6b762b6e0db78a022d58880bb507140fbba776e53.npz",
+        "x_sha256": "dc863b3b1f3f919df6b8ccb6b762b6e0db78a022d58880bb507140fbba776e53",
+        "npz_sha256": "ad282ed504813aa70a6e1102c27bda7ffdd308489d1a322b6a5a3010df952914",
+        "iteration": 7
+      }
+    },
+    "H150_h080_first5_F5": {
+      "result": "points/H150_h080_first5_F5/point_result.json",
+      "result_sha256": "347bc90ab2977b04f4893122c8347658f73f37f4dd8e21346364b0adc6140b8f",
+      "source_stationarity_both": true,
+      "field": {
+        "member": "points/H150_h080_first5_F5/states/143a32dab860fc706c516de54e4e9af1f0da41c13e75c17a29f452f08f5f95b0.npz",
+        "x_sha256": "143a32dab860fc706c516de54e4e9af1f0da41c13e75c17a29f452f08f5f95b0",
+        "npz_sha256": "7d51738aea2283cd759aa9db1652cb2fe0e2f0bcf541855b095f585081cc83d8",
+        "iteration": 8
+      }
+    }
+  },
+  "errors": {},
+  "complete": true,
+  "complete_means_source_stationarity_only": true,
+  "per_point_physical_quadrature_gates_recorded_separately": true,
+  "full_phase_histories_complete": false,
+  "new_phase_density_axis_converged": false
+}

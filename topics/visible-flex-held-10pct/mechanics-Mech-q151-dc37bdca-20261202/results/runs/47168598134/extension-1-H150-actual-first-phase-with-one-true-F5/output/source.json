@@ -1,0 +1,652 @@
+{
+  "contract": "00b6c6a0cb9d974a443187e67a8c7077694f2ca20bfc5911a776cc11a677f399",
+  "parameter_sha256": "261a90b6c5adc8b1fc2e085ecc1c48aebf5ec29b8adcda9fda2d19806764348f",
+  "operators": {
+    "amplitude_L2_true_phase_carrier_4f20805d.py": "deb36f34cdd641413a590db43f54421a4a178e1d4c7e55ef177989a1bda06308",
+    "single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+    "amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_H060_L2_path_corrector_4f20805d.py": "f2966309755cc5fbf184e96fe60a24d6de6c66dd781ca2b36ba79164e7704152",
+    "amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "amplitude_source_B_registration_4f20805d.py": "3091a20818e18062af23d5b45cac0c5649c9f14b190b1948944ad732c8f7e95e",
+    "amplitude_H060_signed_L2_path_segments_4f20805d.py": "2d2d4020f157fd693806053a36bd6be63f3007dea48c8078d4c75bb5110a9482",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "amplitude_nested_equilibria_4f20805d.py": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3",
+    "amplitude_multithickness_fixed_paths_4f20805d.py": "90f5027ee98070d5e2f275d511aa50eb9ab38bb17d1e1209225496872147468d"
+  },
+  "old_material_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "old_dimension": 2985,
+  "new_dimension": 2986,
+  "old_trial_columns_unchanged": true,
+  "analytic_F5_chart_audit": {
+    "native_original_x_sha256": "f43ac1624430255be02cceac77d3d8c762ac1129016da88a68a7a7a9f44065a3",
+    "embedded_x_sha256": "c6167f4f4d67c396d76f4358213735820faac6589ef27e9c753df92004cdcadd",
+    "numeric_true_F5_seed_sha256": "c05f3f8c2c4acfc43759fcdf29b8506978ac798bda68342d38eef626d642b97d",
+    "new_coordinate_norm": 1.3572036837711512,
+    "true_C_mm": 8.977422205948894,
+    "true_S_mm": -1.1102230246251565e-15,
+    "true_gauge_inf": 1.6500071847557664e-13,
+    "native_material_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ],
+    "chart_checks": [
+      {
+        "chart": "shoulder",
+        "side": 1,
+        "sample": "aligned",
+        "true_F5_by_jet": [
+          1.8655806153030543e-16,
+          1.1671071565069007e-16,
+          1.9421256080773616e-16,
+          8.961248802639478e-17,
+          1.1695015241882166e-16,
+          1.2341231258173166e-16
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          0.006107044668256503,
+          0.013191038134201805,
+          0.01465325513199922,
+          0.019106168660923573,
+          0.04742344258531649,
+          0.09258057331566799
+        ]
+      },
+      {
+        "chart": "shoulder",
+        "side": 1,
+        "sample": "half_step",
+        "true_F5_by_jet": [
+          1.8654664771672647e-16,
+          2.917767891228628e-17,
+          9.710207804841838e-17,
+          8.961641553900715e-17,
+          1.1695853876894807e-16,
+          1.2345773441983866e-16
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          0.0061150671962236615,
+          0.013207243120857236,
+          0.014697378005605822,
+          0.019104740715569193,
+          0.04712286940470924,
+          0.09322655483604896
+        ]
+      },
+      {
+        "chart": "shoulder",
+        "side": 1,
+        "sample": "off_grid",
+        "true_F5_by_jet": [
+          0.0,
+          7.294419710333989e-18,
+          5.4958883037583686e-17,
+          4.322553469470782e-17,
+          5.847527384936662e-17,
+          8.098700606695889e-18
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          0.006126862185964675,
+          0.013756626483298583,
+          0.014520385909557582,
+          0.030673741119261237,
+          0.03905125827612632,
+          0.08070781839222078
+        ]
+      },
+      {
+        "chart": "shoulder",
+        "side": -1,
+        "sample": "aligned",
+        "true_F5_by_jet": [
+          9.327903076515271e-17,
+          1.1671071565069007e-16,
+          1.9421256080773616e-16,
+          8.961248802639478e-17,
+          1.1695015241882166e-16,
+          1.2341231258173166e-16
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          0.006107044668256503,
+          0.013191038134201805,
+          0.01465325513199922,
+          0.019106168660923573,
+          0.04742344258531649,
+          0.09258057331566799
+        ]
+      },
+      {
+        "chart": "shoulder",
+        "side": -1,
+        "sample": "half_step",
+        "true_F5_by_jet": [
+          1.8654664771672647e-16,
+          2.917767891228628e-17,
+          9.710207804841838e-17,
+          8.961641553900715e-17,
+          1.1695853876894807e-16,
+          1.2345773441983866e-16
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          0.0061150671962236615,
+          0.013207243120857236,
+          0.014697378005605822,
+          0.019104740715569193,
+          0.04712286940470924,
+          0.09322655483604896
+        ]
+      },
+      {
+        "chart": "shoulder",
+        "side": -1,
+        "sample": "off_grid",
+        "true_F5_by_jet": [
+          0.0,
+          7.294419710333989e-18,
+          5.4958883037583686e-17,
+          4.322553469470782e-17,
+          5.847527384936662e-17,
+          8.098700606695889e-18
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          0.006126862185964675,
+          0.013756626483298583,
+          0.014520385909557582,
+          0.030673741119261237,
+          0.03905125827612632,
+          0.08070781839222078
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": 1,
+        "sample": "aligned",
+        "true_F5_by_jet": [
+          0.0,
+          1.4579151777800272e-17,
+          1.5589651219383866e-18,
+          1.1939895157242552e-16,
+          3.647209842468752e-18,
+          6.228809966186444e-18
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          6.377427746735239e-05,
+          0.00040836671451717835,
+          0.0005250326031822749,
+          0.004672328458494503,
+          0.0008076877200716214,
+          0.001152128996138245
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": 1,
+        "sample": "half_step",
+        "true_F5_by_jet": [
+          0.0,
+          1.458021777177531e-17,
+          3.1181581128633895e-18,
+          2.9848658944103135e-17,
+          3.647484488065723e-18,
+          6.2292505355533886e-18
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          6.377521927349214e-05,
+          0.0004084062339701543,
+          0.000525073780964008,
+          0.004672219247849202,
+          0.000807838136470111,
+          0.0011522210286589061
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": 1,
+        "sample": "off_grid",
+        "true_F5_by_jet": [
+          0.0,
+          2.2780007674811757e-19,
+          5.305380122452816e-20,
+          1.1731603299534398e-19,
+          2.2795094805338194e-19,
+          0.0
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          5.446524026508359e-05,
+          0.0004002534239681054,
+          0.00044261127690019096,
+          0.00468115562965559,
+          0.0006818403427492941,
+          0.001066685683972341
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": 1,
+        "sample": "fixed_polar_markers",
+        "true_F5_by_jet": [
+          3.061183205266374e-43,
+          6.478746137470869e-33,
+          1.8367099231598242e-40,
+          5.421010862427522e-20,
+          2.073198763990678e-31,
+          1.1754943508222875e-38
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          4.411629933616148e-26,
+          1.1671071476216738e-16,
+          3.308722450212111e-24,
+          0.00026469377277048246,
+          7.680992558083982e-16,
+          4.569745711798527e-23
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": -1,
+        "sample": "aligned",
+        "true_F5_by_jet": [
+          0.0,
+          1.4579151777800272e-17,
+          1.5589651219383866e-18,
+          1.1939895157242552e-16,
+          3.647209842468752e-18,
+          6.228809966186444e-18
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          6.377427746735239e-05,
+          0.00040836671451717835,
+          0.0005250326031822749,
+          0.004672328458494503,
+          0.0008076877200716214,
+          0.001152128996138245
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": -1,
+        "sample": "half_step",
+        "true_F5_by_jet": [
+          3.700746743115306e-19,
+          1.458021777177531e-17,
+          3.1181581128633895e-18,
+          2.9848658944103135e-17,
+          3.647484488065723e-18,
+          6.2292505355533886e-18
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          6.377521927349214e-05,
+          0.0004084062339701543,
+          0.000525073780964008,
+          0.004672219247849202,
+          0.000807838136470111,
+          0.0011522210286589061
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": -1,
+        "sample": "off_grid",
+        "true_F5_by_jet": [
+          0.0,
+          2.2780007674811757e-19,
+          5.305380122452816e-20,
+          1.1731603299534398e-19,
+          2.2795094805338194e-19,
+          0.0
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          5.446524026508359e-05,
+          0.0004002534239681054,
+          0.00044261127690019096,
+          0.00468115562965559,
+          0.0006818403427492941,
+          0.001066685683972341
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": -1,
+        "sample": "fixed_polar_markers",
+        "true_F5_by_jet": [
+          3.061183205266374e-43,
+          2.8097082548911947e-51,
+          1.4349296274686127e-42,
+          1.6313261169996311e-55,
+          1.7982132831303646e-49,
+          1.4349296274686127e-42
+        ],
+        "old_parent_by_jet": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "old_interpolated_seed_by_jet": [
+          4.411629933616148e-26,
+          1.1671071476216738e-16,
+          3.308722450212111e-24,
+          4.0657581468206416e-19,
+          1.1671071476216738e-16,
+          3.308722450212111e-24
+        ]
+      }
+    ],
+    "parent_dictionary": "original48 L2/F15",
+    "new_material_carriers": 1,
+    "parent_indices_sha256": "9667d0980c82102abdd30408a01af0b3b5b0d5fb07e62a74b051532d22dc4e71",
+    "coordinate_meaning": "analytic F5 minus the exact previous L2 phase_seed(5), normalized on unchanged native material nodes"
+  },
+  "current_numeric_layout": {
+    "native_grid": {
+      "q": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b"
+      },
+      "w": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4"
+      },
+      "u": {
+        "shape": [
+          128
+        ],
+        "dtype": "<f8",
+        "sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+      },
+      "d": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c"
+      },
+      "dq": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489"
+      },
+      "dqq": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "065d9a4b3da8f9ba1a090d564ac2840afb1d1afaa8c290fee60fa341be817a5d"
+      },
+      "side": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1"
+      },
+      "polar": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101"
+      },
+      "polq": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d"
+      },
+      "polqq": {
+        "shape": [
+          464
+        ],
+        "dtype": "<f8",
+        "sha256": "fbc6f1ed53b77d2a7165caf83e402319b05c8b89a95d95265de1a7216bd853f5"
+      },
+      "y0": {
+        "shape": [
+          6,
+          464,
+          128,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "9764ec85bd352553b573d2b773112e871e3ba70d95632e2856fb2dd2e46f7bbb"
+      },
+      "yr": {
+        "shape": [
+          6,
+          464,
+          128,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "dd91e9e00339e19015dc65c8fbe2120020e07c14b13a203822a8c3239f42b1b0"
+      },
+      "samples": {
+        "shape": [
+          6,
+          464,
+          256,
+          3
+        ],
+        "dtype": "<f8",
+        "sha256": "a0f010196302413649052cb76ca2c216d9aff484bffe7588e308a9941e811f9d"
+      }
+    },
+    "K": 57,
+    "M": 5,
+    "scale": 1.0,
+    "ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ],
+    "ring_side": [
+      1.0,
+      -1.0
+    ],
+    "snapshots": [
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0,
+      120.0,
+      135.0,
+      150.0,
+      165.0
+    ],
+    "retained_basis": [
+      "rigid_rotation_0",
+      "rigid_rotation_1",
+      "rigid_rotation_2",
+      "revolution_minus_natural",
+      "phase_15",
+      "phase_30",
+      "phase_45",
+      "phase_60",
+      "phase_75",
+      "phase_90",
+      "phase_105",
+      "phase_120",
+      "phase_135",
+      "phase_150",
+      "phase_165",
+      "analytic_material_F5_after_L2"
+    ],
+    "coefficients": {
+      "rigid_rotation_0": "f4f2ca57146df8fe7cbd486eca58b8599f38e242463e1d6459a4a48a73b209d3",
+      "rigid_rotation_1": "f3044c4769ca5911c8b684b6e96da2438c9c85d9d1851537f5cf972f56116607",
+      "rigid_rotation_2": "20d80318f0e7f2c33e70b61badf0023f58483a578cfc7418f4bddeee35ec8c73",
+      "revolution_minus_natural": "afac1d82c87de53d8465c3b07cd10bfeda303be14121affa1e511db478b65ae3",
+      "phase_15": "7a28acfb8da707f93eedeb738eebb3f65924a3bf58b2c9278cb40953c6e5db9f",
+      "phase_30": "ef14d168afd548c7342b133c50e0a10b5a619f263484840313dd4ee756aa6b10",
+      "phase_45": "ac34ddfa7bf8e09c9705617fdc20a9d8ee2702ff8f7e8a8ad4e900ed0b63837b",
+      "phase_60": "0ece76f0f5e19e431db607989051fa79cd677a0c23b61fc3a8a114141ec61a2e",
+      "phase_75": "f24c693af7694d99d563d024ac0a6c5904096e9da176665609e2cba6494b77c6",
+      "phase_90": "b724ff0012f706835afbe7c0752dc9bb5c8b1d4a948deb9279616561c9848d2c",
+      "phase_105": "e13a50cc1326461d7f5387e7f35f64a8c7288c6f36f7a603a4aa4829ef123b70",
+      "phase_120": "86fcad541753990133c9a2169a6a3c172617b69392bcd6f6d647dc061ba8ddc1",
+      "phase_135": "34fc511b911be3c8179e1e7f13e493d5d7a92813a446d704b96fe8795ec12f62",
+      "phase_150": "95a96ef214281720b304b4166ec79057ebb276b289f6c5fbe6deae630dc16119",
+      "phase_165": "aab9889072fc6769c4c3076277abb771de908d535c7d545f7045523224a8c717"
+    },
+    "gauge": "4c6f4ca6468981a03c9b883232bc1c5e9376342c2fcc5c0cf0f023e1780942ec",
+    "two_control_rows": "d536701dd90a1e4c594a5a003e33320d92f2651529e3aa5148aff0b3a32a35dd",
+    "two_offsets": "6594e0da35b69756f357c95afdf595b53e68dcc35dc4fcb0218d89a74121766e"
+  },
+  "current_native_normalization": 1.3572036837711512,
+  "restored_original_normalization": null,
+  "cases": [
+    {
+      "label": "H150_h020_first5_F5",
+      "size": "H150",
+      "h_mm": 0.2,
+      "scale": 1,
+      "kind": "natural_A_forward_first_step"
+    },
+    {
+      "label": "H150_h040_first5_F5",
+      "size": "H150",
+      "h_mm": 0.4,
+      "scale": 1,
+      "kind": "natural_A_forward_first_step"
+    },
+    {
+      "label": "H150_h060_first5_F5",
+      "size": "H150",
+      "h_mm": 0.6,
+      "scale": 1,
+      "kind": "actual_L2_5_source_extension"
+    },
+    {
+      "label": "H150_h080_first5_F5",
+      "size": "H150",
+      "h_mm": 0.8,
+      "scale": 1,
+      "kind": "natural_A_forward_first_step"
+    }
+  ],
+  "accepted_H010_F1p875_axis_repeated": false,
+  "scope": "The existing H060 point is a displacement-space successor of its actual first step. Other bodies start at analytic A in the new space. A lower competitor alone is not a test of local stability."
+}
