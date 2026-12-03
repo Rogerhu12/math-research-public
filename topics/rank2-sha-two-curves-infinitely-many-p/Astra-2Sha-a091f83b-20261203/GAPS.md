@@ -290,3 +290,9 @@ R47证明两原rank2曲线的K1=g(p²+p−1)=a⁻¹φ([z^p]Jd,1)在每个大惰p
 R48把每个原一次Witt系统在任闭点z、任h的值精确写成φ(β1·Tr βz⁻¹)乘同一个z=1值，乘数置于外λ内。βz为X↦X^{p²}−pX的真周期lift，Gz=∏(βz^{q^l}−w)是实际norm-fixed Coleman单位；保留全部trace次数和N²。registered weight-one CW的finite核、单位−1/β1及真正共轭第二支给全h等式，无未知周期。原一次族全零⇔原finite局部一次类零；无穷p非零未付。
 
 完整证明见[R48](results/R48-a-linear-coleman-test-for-the-full-first-order-witt-character.md)。母题R1082完整临界值界的整比较段已全文读；Dee原文§4.1–4.2、尤其Prop4.2.4的同一个β−w单位亦亲读。两branch的系数共轭是Galois系数半线性同构，不是把外λ拉出φ。当前仍需原first/second局部派生类的跨p非零。
+
+## R49：原全精度log权在固定代数对象上的实现
+
+R49在固定代数Ga扩张E♮的唯一torsion lift上，用同一有理坐标U表达所有ordinary原log权。每个primitive étale π^m点都有v(U)=−m及U(rW)/U(W)≡r modp^m；真isogeny torsor与Weil配对还给p^mU(W∨)≡−Ωι⁻¹ modp^m。原I²消去两个常数后，R46的C_h成为全无标架、保完整Fourier的固定函数trace。首位可降到阶p étale点及≤2p−2 Igusa jet；外总和非零仍未证明。
+
+完整证明见[R49](results/R49-the-original-ordinary-weights-from-universal-extension-torsion.md)。U在底E上只有实解析截面，在E♮上才是有理坐标；所有torsion值由division函数给出，确为代数。Igusa期比较用有限平坦μ_{p^m}上的完整函数恒等后取切线，误差保p^m。Fourier的p^m分母在整coordinate algebra中消，不逐点强除。首位normal jet的Frob下降仅改变已知零的(ℓ,1)矩，保原值。

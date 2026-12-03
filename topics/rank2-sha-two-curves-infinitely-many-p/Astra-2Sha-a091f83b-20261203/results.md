@@ -102,3 +102,5 @@
 - [R47：finite Kummer线迫原一次高Swan系数恒零](results/R47-the-finite-kummer-line-forces-the-first-high-swan-coefficient-to-vanish.md)：R47证明两原rank2曲线的K1=g(p²+p−1)=a⁻¹φ([z^p]Jd,1)在每个大惰p恒为0。原一次折叠权精确下降为usual有限Kummer点，p-division扩张唯一break=1；其真实AS多项式至多线性，而x^p权的高项是非零单位乘K1^p，故强制零。相应固定特征零内临界L值由绝对收敛Euler积非零，只是其归一值被p整除，不是新的坏素判据。
 
 - [R48：一次原Witt系统的单个线性Coleman测试](results/R48-a-linear-coleman-test-for-the-full-first-order-witt-character.md)：R48把每个原一次Witt系统在任闭点z、任h的值精确写成φ(β1·Tr βz⁻¹)乘同一个z=1值，乘数置于外λ内。βz为X↦X^{p²}−pX的真周期lift，Gz=∏(βz^{q^l}−w)是实际norm-fixed Coleman单位；保留全部trace次数和N²。registered weight-one CW的finite核、单位−1/β1及真正共轭第二支给全h等式，无未知周期。原一次族全零⇔原finite局部一次类零；无穷p非零未付。
+
+- [R49：固定E♮扭点坐标给原ordinary全深权](results/R49-the-original-ordinary-weights-from-universal-extension-torsion.md)：R49在固定代数Ga扩张E♮的唯一torsion lift上，用同一有理坐标U表达所有ordinary原log权。每个primitive étale π^m点都有v(U)=−m及U(rW)/U(W)≡r modp^m；真isogeny torsor与Weil配对还给p^mU(W∨)≡−Ωι⁻¹ modp^m。原I²消去两个常数后，R46的C_h成为全无标架、保完整Fourier的固定函数trace。首位可降到阶p étale点及≤2p−2 Igusa jet；外总和非零仍未证明。

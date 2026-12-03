@@ -18,7 +18,7 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 ## 已发表的原对象比较
 
-逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R48已发表或随本次单篇提交。
+逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R49已发表或随本次单篇提交。
 
 - R1–R15：共同除点域、通常Sha全深度比较、固定联合级数、双互反及原标记算子已付；跨p非零未付，低阶jet不等于完整p曲率。
 - R16–R19、R22、R25：实际mixed高度的Qbar线性独立、U=ε^−15360和原R30003卷积、BSV及四中心零已付。R18素集是R16子集；共同晶格二维缺口未补。
@@ -43,7 +43,9 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 - R37/R38/R43：原低阶Lang测试全h连成同一A¹的兼容Witt惯性；原角权排除unram歧义，全零⇔原X_d∈I³。R41的真实x²最高存活位等于原h_{p²}/p²首位，低位或高精度仍可非零。
 - R40/R44：ordinary pure二次项来自单个base整类ν，全h原乘积及canonical-lift log G/p的迹保留完整单位；ν估价v有限时Swan恰p^{h−v}−1，étale trace排除proper歧义。
-- R48（本次）：原一次全Witt读数W(z)=φ(β1 Tr βz⁻¹)W(1)，系数在外λ内。周期βz与norm-fixed线性Coleman多项式逐h实现真测试；第二Tate支共轭及CW primitive消去周期。W(1)全h零⇔原finite一次类零；水平非零未付。
+- R48（a6551c33be）：原一次全Witt读数W(z)=φ(β1 Tr βz⁻¹)W(1)，系数在外λ内。周期βz与norm-fixed线性Coleman多项式逐h实现真测试；第二Tate支共轭及CW primitive消去周期。W(1)全h零⇔原finite一次类零；水平非零未付。
+
+- R49（本次）：固定代数E♮的U在原étale π^m点满足v(U)=−m、U(rW)/U(W)≡r modp^m；同一Weil frame给p^mU(W∨)≡−Ωι⁻¹。原C_h全权改写为固定函数与真实torsion Fourier trace，首位降至阶p及≤2p−2 jet；外和的跨p非零未付。
 
 ## 当前推进
 
@@ -53,7 +55,7 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 ## 规则与真实pull回执
 
-最近成功真实 pull：公开 1b622a5bc8b5c4ea95ab3f650706de552dbd32fc（台北21:54:38）；私库 a5d6a6838a0924944197bf77b62b19bc4012e9ed（台北21:42:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
+最近成功真实 pull：公开 adfb4dbaed605fcd162af3db5d2ccfda161941d0（台北22:13:36）；私库 a5d6a6838a0924944197bf77b62b19bc4012e9ed（台北21:42:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
 
 副本在/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。20:13–20:50环境停机期间用Contents API逐篇发表，记录见log。恢复后保留重复R34本地3bdc070b...在原分支，从已发表基点建整合分支并真实pull；私库确认无git进程后清掉旧index.lock，启用cone sparse index及仅根文件，两库第一次重试均成功。
 
