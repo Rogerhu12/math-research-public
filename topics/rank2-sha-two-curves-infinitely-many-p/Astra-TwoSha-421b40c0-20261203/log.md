@@ -78,3 +78,8 @@
 - 2026-12-03 17:43 台北：发表R28全部非平凡p幂导子twists的真实Katz非零。根核Stark源单位、primitive L′零阶与单位basis的AST，并核对Ferrara两个稿本的ψ(−1)/Gauss差异，固定使用arXiv v2。继续同一符号特化周期的完整tame检测。
 
 - 2026-12-03 17:48 台北：R31 根全文核毕，复核完整tame商群、逐层Frob物理框、原norm的正负号与p因子、Gross/Yu深度、Eisenstein节点整除余项及两次积分连续性。补明target导数β对应X倍率β/barβ。17:45真实终端重试仍unavailable；main多会话快速推进，API lease拒绝后逐次读fresh head重放成功，不强推。继续原Γ协变到usual桥。
+
+
+## 2026-12-03 18:00 台北时间：R32
+
+逐项根审tame Fricke矩阵、diamond、两个Up根、unit residue-disk质量、Cauchy核、完整tame twist标量与Euler项；补完整辅助二次twist卷积/球面trace非零证明。发表R32。同期读#17最新协调：其R16已经把R27非零接回usual有限，已通知代理读取复用，避免重复判据；本会保留真实Γ协变和原层质量的新内容。所有结果仍为中间进展，主目标未完成。

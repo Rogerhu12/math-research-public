@@ -186,3 +186,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 完整原μ的cyclic pⁿ annihilator质量由真实quotient norm给出；native μ₀为μ_(p²−1)不变的scalar平均，目标μ_(p+1)是商群，非偷换子群。Gross/Yu的qclift uniformizer结合原物理frame给v(t_n)=1/((p+1)p^(n−1))、vλ_n=p(1−p^-n)/(p²−1)。全部degree-p管的同一period矩阵平方−p：偶层U=0、λ_n=(−p)^(n/2)B，奇层B=0。因而R27同一central differential的偶层留数恰为原μ₀角质量的明确倍数。
 
 该角限制本身无bounded measure，vμ₀(V_n)=−n+O_p(1)至少在一个完整奇偶子序列，不能搬用R30 ordinary测度的谱论。不过完整原central截面是整幂级数：所有偶层radial节点的Eisenstein多项式在首盘外的固定稍大盘Gauss范数=p⁻¹，整Weierstrass余项给O(p^r)插值误差。两次正则积分连续，故原二次端点由原finite angular数据以误差≥r−O_p(1)重构。此为真正同源输入；将全局cofactor的augmentation阶送入这个功能还须保持Λ作用和真实局部基，不能只对任意局部列假设同样整截面。
+
+
+## R32：相反符号的完整Fricke接口已付
+
+在N=4ℓ²、p惰Q(i)的同一weight-one packet上，真实tame Fricke W₀把minus α变为plus −α；unit测度精确满足ν=−η(p)N⁻¹J_*(y⁻¹μ)。完整prime-to-Np twists的常数为−η(p)χ(−N)/(Nmη(m))，反演点−1/(Nm²y)。全文逐盘证明，保留被删p盘的质量Euler项及一般nebentype，不独立选择第二周期。辅助r惰Q(i)的二次twist经twice-twist卷积和真实r²球面trace得到非零，r≡1 modp时不假装其trace系数是p单位。这些可用于同一P(t)特化检测；仍不把rational cusp的Cauchy测试认作原GH首商primitive。

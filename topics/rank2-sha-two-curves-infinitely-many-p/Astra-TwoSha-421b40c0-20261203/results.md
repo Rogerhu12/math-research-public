@@ -95,6 +95,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R28 联合独立补充 | 422b5feb9875e937b71caf8d981a0b316affdff9 |
 | R30 | 8457a27e45eba89da7ed3ed174361eb5ef7a4263 |
 | R28 全圆分扭曲补充 | 398d0c2b03967f66db4fc7763413416a91c68f90 |
+| R31 | 3059237920d7a0832aea938f1595ce6466b6329f |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -131,3 +132,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R31 — 原 native 角质量、真 Cauchy 留数与首层端点重构
 
 [R31 完整证明](results/R31-native-robert-cylinders-and-original-cauchy-residues.md) 在每个真实 cyclic pⁿ 商给 pⁿμ(V_n)=λ_nF(t_n)+λ_(n−1)F(t_(n−1))，保留完整 μ_(p²−1) tame projector。整条 supersingular 族的真实period矩阵平方为−p，因此同一原中央Cauchy微分在偶层的留数为(−p)^(-n/2)pⁿμ₀(L_n)；奇层无极点。原角质量精确有阶1增长，不能当bounded measure。偶层radial节点的Eisenstein多项式给整Lagrange重构，误差估值≥r−O_p(1)，于是同一原J_d*（即原theta Iθ*²的已定标倍数）是原finite angular质量的有控极限。仍须证明该功能与通常Selmer相互作用及其无限非零。
+
+
+## R32 — 真正 tame Fricke、相反符号及完整扭曲测度
+
+[R32 完整证明](results/R32-tame-fricke-and-opposite-sign-cuspidal-measure.md) 从实际矩阵 W₀、所有 unit residue disks 得 ν=−η(p)N⁻¹ J_*(y⁻¹μ)，J(y)=−1/(Ny)，同时精确交换 α 与 −α、minus 与 plus。同一相对归一保留全部tame Dirichlet扭曲的χ、m、N常数、全质量与unit质量的Euler项。另完整证明辅助二次twist平方=κ(−1)rD_r和球面trace e_rD_r=1−r⁻²，故所需twist特化非零。它给同一符号线上真实功能比较，不把尖点测度与R27的CM端点等同。

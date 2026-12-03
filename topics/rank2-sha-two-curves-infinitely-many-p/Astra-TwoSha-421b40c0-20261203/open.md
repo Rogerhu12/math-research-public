@@ -42,3 +42,5 @@ R22已取得原全部角扇区的真实首位及惰素p×p导数矩三角递推�
 - R30 已付同一theta的固定Stark尖点功能、实际2πi归一、两refinement混合与真正minus符号的±i相等。继续同一原CM除点功能的比较；用全部非零Stark矩重构时，仍须证明所需单个Cauchy测试不发生抵消。
 
 - R31 已给原native质量→全层同Cauchy留数→首盘二次端点的有误差重构。当前将真实Γ作用在完整几何截面上逐系数积分，核辅助秩零/秩一的两条真实Robert局部基，争取让原usual cofactor的阶强迫Iθ*=0；不对任意local column无证假设几何整性。
+
+- R32 已完成两refinement/sign的真实Fricke测度式、完整tame twists及辅助twist非零引理。当前核Katz/同符号的共同period在权一为解析单位，继而用固定Stark单位范数界控制原未扭曲HT首层测试；保留HT与GH两种周期图的区别。
