@@ -3,8 +3,8 @@
   "sources": [
     [
       "scripts/r938_clamp_the_certified_wide_shoulder_to_a_free_Cartesian_cap_with_a_common_clock.py",
-      "5cc21c21e3c99fdb8f1b38b2d9d8e03ee140ad33",
-      "e444708882ea344283d33caa5954fbd40b2dfc92ed776e8718ab6e63254db736"
+      "5789910c77d6e3a1e821adc8c46434c7b91d0c90",
+      "51921dd99638947893284b9e238ed5fa5e1d8ab48f67d90a2edc73a8113ede31"
     ],
     [
       "scripts/r938_restore_the_fixed_whole_wide_position_and_read_every_quarter_phase.py",
@@ -124,5 +124,6 @@
       192
     ]
   ],
-  "scope": "The entire known single-moment physical map is kept to original t=.326517005228893. One new clamped Cartesian cap starts at its genuine physical two-jet, restored from the fixed 188 exterior. The old two fits and the original twelve shoulder re-reads are not repeated. A single prescribed common metric is original on the shoulder and uses a fixed 48-angle quadrature with smooth cutoff on the new cap. Focal, chord and diameter gates are finite readings."
+  "scope": "The entire known single-moment physical map is kept to original t=.326517005228893. One new clamped Cartesian cap starts at its genuine physical two-jet, restored from the fixed 188 exterior. The old two fits and the original twelve shoulder re-reads are not repeated. A single prescribed common metric is original on the shoulder and uses a fixed 48-angle quadrature with smooth cutoff on the new cap. Focal, chord and diameter gates are finite readings. Every new reported free-cap derivative is taken from one finite position with the same 3840-label prior. Its difference from the actual continuum input traces at the seam is reported separately from the analytically clamped definition.",
+  "fixed_angular_order": 3840
 }
