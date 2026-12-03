@@ -1,5 +1,17 @@
 # Serre 一致性：尚未完成的原问题
 
+## 全局剩余缺口（Astra-serre-c6b3cebf-20261204）
+
+令 $\mathcal J_p$ 为 $X_{\rm ns}^{+}(p)$ 上非尖、非 CM 有理点的 $j$ 值。主目标是 $\{p>37:\mathcal J_p\ne\varnothing\}$ 有限。以下与既有 O0–O6 同时保留；[完整量词、证明及来源](notes/2026-12-04-global-gap-audit.md)。
+
+- **变化数据的全局控制仍缺。** R1331 的阈值依赖固定的二挠域 $k$ 和立方类 $[c]$；四条 Mordell 列并未覆盖变化的 $(k,[c])$。O0–O6 不是已证穷尽全部异常点的有限划分。
+- **O1/O4 的指定完整总值仍缺。** 需排除同一 $\delta\in\mathbf F_p$ 使每条实际输入都有 $N_i+\delta D_i=0$。R1809 的整一次 $p$ 返回、R1807 的六列式均已登记，但完整 GH、临界、双上尾、正 $p$ 补和非主理想条件不能删。
+- **O2 的全素数命题仍缺。** 同指标 $B_p(G_d)=Z^p$ 的十一角条件尚未排除共同零；此外需处理独立的大素数 $r,p$ 的 $B_r(G_d)=Z^p$。即使此分支闭合，上一项变化数据问题仍在。
+- **O6 的检测素数仍缺。** 应用扭不变的 $T_q(j)=|a_q(E'_q)|$，其中 $E'_q$ 为真正有好约化的局部二次扭。需统一得到 $q\ne p$、$q<p^2/4$、$\varepsilon(q)=-1$、$T_q(j)>0$。原模型好素数可被二次扭移出任意有限窗；R6/R7 已给更强的有限局部模仿障碍。
+
+最近 R1809/R1810 改进的是限定分支内的计算，并未关闭上述全局量词。接续时先核新的论证真正减少哪项缺口。
+
+
 [R1810](results/R1810-original-global-tame-parameter-exact-Cartier-kernel-and-fixed-trace.md)以原八分歧点和真正a_λ≡[λ] modp²、≡1 mod8(p+1)构造全域P，保完整μ_{p²−1}到q²；P=X+uX^q+vX^{q(p+1)−p}的全部角变化逐槽相消，第一角边界由同Δ₁消。双Cartier无全纯余项，原D_b支撑固定且P值零；所有极纤维的逆像求和经真实同源迹改为八固定点核。泛点W(Z)^{1/p}先严格相消成有理函数再施Cartier，原标记/逆Frobenius/末槽均保。实际窗只删A_T的p与q+p−1两槽；没有据运输或留数断定四c共同零已排。
 
 [R1809](results/R1809-original-integral-divided-inert-Hecke-operator-and-the-common-second-layer-trace-kernel.md)完整W非普通格L使原C_p/p整定；真尖相位由全部good交换与q²本原性锁定，返回恰−q(1+pd₁)，保even单位修正。原全部whole均有整pure的q前像，故(9a)以一次pN真实槽读取同一Ny；整核/余核各一条CM、其余2n个Smith因子为单位。fixed-P可提升支只保实际L₂(aqY)及全正p补，非主/无该行仍用真整前驱。第二高度的CM正则部准确为−R/(3P₀²P)−logG−τ；与1755二层整迹合成R(1+θ)核，两个完整GH/critical/两同号upper全保，尚未证指定总值非零。
