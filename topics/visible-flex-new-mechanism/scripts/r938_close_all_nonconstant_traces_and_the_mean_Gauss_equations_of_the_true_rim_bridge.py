@@ -551,7 +551,7 @@ def run(o,cfg,report,push):
         root=project(fine.quad,z) if qr['positive_read_count'] else None
         admitted=root is not None
         if root is None:
-            record['status']='no admitted whole scalar root; attempt zero-control geometry separately'
+            record['status']='no admitted whole scalar root; read unprojected archived controls'
             root=z.copy()
             push('held',dict(index=idx,status=record['status'],scalar=delta))
         try:
@@ -575,7 +575,7 @@ def run(o,cfg,report,push):
                                            max(rec['kappa'],prior_cap/cp.R))
         record['scalar_root_admitted']=admitted
         record['status']=('whole new finite geometry and registered spatial tracks read' if admitted else
-                         'zero-control geometry read with unresolved endpoint scalar')
+                         'unprojected archived-control geometry read with unresolved endpoint scalar')
         push('geometry',dict(index=idx,status=record['status'],read=rec,
                              development=record['development'],support=record['support']))
     report['status']='finished every newly fixed hard-trace mean-Gauss bridge geometry'
