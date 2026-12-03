@@ -23,7 +23,7 @@ ce8/46969789619已证闭C²torus真P(|u|≤.015)接入.03肩，D≤9651569049619
 五标20fab/46982317842严格通过：四点真仿射det非零、第五点两真螺旋运动不同，全时swept有余量；summary828fe525/art15667047464。只给实际标记地址/运动，不替代整闭族共g和全时几何。
 全normal度数b6e92/46988275672已核7324组、44456面全过、整数ray度+1，旧native真实空间嵌入及到entropy parent的normal图由此完成。原float0接触更正永久保留；旧PLphase仅同像且Gram155–294，pinned45790面仅抽象deck。
 [全真实rim定量atlas](results/the-returned-normal-atlas-controls-the-entire-genuine-outer-rim.md)940db给whole intrinsic双Lip和真实连续rim误差球；没有借UV图失真。3b6f/46993242388首144个dyadic outer knots全定位，winding[1,0]两条、无接触、最大ray约.001202；summary5d86e4e4/state43a0769。尚需把真连续rim有向包围。
-Fermi41e04/b75d真实DtN仍有效。7d38/46993032180首固定缝候选得inner→outer同s nominal Federer/D=.076498，K'候选亦不同；这是浮点提名。f37d/d870/cf9已root+exact全核首发布，run46996972455实算5个distinct pairs及4Kjet真地址，若有向10U<D下才排所有保持这些.03缝的shape；不排新.06缝。完整fan/共同V/phase/法速/各叶K条件不能用近似Gram代C²跨缝。
+Fermi41e04/b75d真实DtN仍有效。f37d/46996972455官返ecf7cba6：14真点/44有向Gibbs，664→674及1279→1269严格排所有保原.03缝位置/切面的C²插值厚度；两侧真∂vK跳跃异号分离亦排当前profile的全静态纵移群。不排新.06/.11缝或真正移动图；旧7d38提名已转严证。
 
 ## 单静态全腰、精确负肩与真球盘
 
