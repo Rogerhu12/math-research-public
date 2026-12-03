@@ -1,6 +1,5 @@
 """The scaled turning-angle plateau and one fixed rotating patch on the selected meridian."""
 from functools import lru_cache
-from math import factorial
 from fractions import Fraction
 from types import SimpleNamespace
 import numpy as np
@@ -87,6 +86,27 @@ def exact_germ(original,beta_count):
     return 10*c/(k[0]*k[1]*k[2])+64*z
 
 
+def initial_polynomial(base):
+    # Exact Cox–de Boor polynomials on the first positive interval of this clamped knot vector.
+    u=[Fraction.from_float(float(q)) for q in base.bs.t]
+    co=[Fraction.from_float(float(q)) for q in base.bs.c]
+    table=[[Fraction(int(j==5))] for j in range(len(u)-1)]
+    for d in range(1,6):
+        nxt=[]
+        for j in range(len(table)-1):
+            row=[Fraction(0)]*(d+1)
+            l=u[j+d]-u[j]; r=u[j+d+1]-u[j+1]
+            for k in range(d):
+                if l:row[k]-=u[j]*table[j][k]/l;row[k+1]+=table[j][k]/l
+                if r:row[k]+=u[j+d+1]*table[j+1][k]/r;row[k+1]-=table[j+1][k]/r
+            nxt.append(row)
+        table=nxt
+    cf=[sum(c*row[k] for c,row in zip(co,table,strict=True)) for k in range(6)]+[Fraction(0)]
+    for j,m in enumerate((64,-192,192,-64)):
+        cf[3+j]+=m*Fraction.from_float(float(base.extra))
+    if any(cf[:3]):raise ArithmeticError('Waist data are not clamped')
+    return cf
+
 class ProtectedMeridian:
     """Retain the exact old meridional arclength and the whole receiver after 2a.
 
@@ -116,9 +136,7 @@ class RigidArc:
         self.clock,self.wa=clock,wa
         base=clock.base
         # Near x=0 all other cutoff terms vanish. Bound the exact finite initial b polynomial.
-        cf=np.zeros(7)
-        cf[:6]=[base.bs(0,nu=j)/factorial(j) for j in range(6)]
-        cf[3:]+=base.extra*np.array([64.,-192.,192.,-64.])
+        exact=initial_polynomial(base);cf=np.array([float(z) for z in exact])
         lo=np.exp(base.logd.min()-abs(base.z));hi=np.exp(base.logd.max()+abs(base.z))
         w=min(.0625,float(base.knots[1]))
         for _ in range(48):
@@ -126,7 +144,9 @@ class RigidArc:
             dbbound=np.sum(np.arange(1,7)*abs(cf[1:])*w**np.arange(6))
             pmin=clock.R*np.exp(-w*vbound*hi)
             radial_bound=star*dbbound/(pmin*lo)
-            if star*vbound<.35 and radial_bound<2.65:break
+            dw=Fraction.from_float(w)
+            derivative_upper=3*exact[3]+sum(j*abs(exact[j])*dw**(j-3) for j in range(4,7))
+            if (clock.a or derivative_upper<0) and star*vbound<.35 and radial_bound<2.65:break
             w/=2
         else:raise ValueError('Cannot resolve a positive rotating collar')
         if clock.a:
@@ -136,7 +156,7 @@ class RigidArc:
             vbound=length**3/(16*clock.R**3)
             radial_bound=star*3*length**2/(16*clock.R**3)
         self.stop=w;self.L=float(clock(np.array([w]))[-1][0])
-        self.info=dict(stop_x=w,stop_s=self.L,core_s=self.L/2,core_angular_halfwidth=.81,
+        self.info=dict(original_b_coefficients=[str(z) for z in exact],original_bprime_over_x_squared_upper=str(derivative_upper) if not clock.a else None,stop_x=w,stop_s=self.L,core_s=self.L/2,core_angular_halfwidth=.81,
             angular_fade=.05,star=star,angle_extent=.09*star,meridian_slope_bound=star*vbound,
             radial_acceleration_bound=radial_bound,waist_R=wa.R,waist_half_chords=[wa.R*wa.A,wa.R*wa.B],
             marked_quarter_shift_margin=1.62-np.pi/2,reference='exact integral clock and derivatives; printed bounds are binary64 evaluations')
