@@ -70,16 +70,11 @@ $$
 $$
 Indeed at this regular pole $v\to1$, $A\to-1$, $p\ell$ and $vp m$ are $O(p)$, so $\mathcal W\to1$. Furthermore $K=c^2q^4-a^2 r^{2k-4}e^{-4h}$ decreases outwards, and $A_r=-p^2K_r$. This also covers $d=a=0$ and the umbilic case $a=0$.
 
-For a uniform denominator bound use $p_{tt}=-c^2p q^4+Y^2/p^3$. The decreasing $q$ and the cancellation of the two terms proportional to $c^2p p_rq^4$ imply
-$$
- \frac{d}{dr}(v^2+c^2p^2q^4)
-       \le 2Y^2p_r/p^3\le 2a^2e^{3c^2/4}r^{2k-3}.
-$$
-Since the first expression inside parentheses starts at one, $A=-(v^2+c^2p^2q^4)+Y^2/p^2>-1.057$. For every $k\ge2$ it follows that
+Since $A_r=-p^2K_r\ge0$ and $A(0)=-1$, every denominator is at least $k^2-1$. For all $k\ge2$,
 $$
  0<\frac{v+k/q}{k^2+A}\le
-     \frac{1+k\sqrt{1.15}}{k^2-1.057}
-     \le\frac{1+2\sqrt{1.15}}{4-1.057}<1.071 .
+     \frac{1+k\sqrt{1.15}}{k^2-1}
+     \le\frac{1+2\sqrt{1.15}}3<1.049 .
 $$
 The middle rational function decreases for $k\ge2$ by differentiation.
 
@@ -89,7 +84,7 @@ $$
  \le \frac{4c^2d}{2k+2}
      +3.36a^2\left(\frac{2k-4}{4k-4}+\frac{2c^2}{4k-2}\right).
 $$
-This is $<0.152$ for $k=2$. For $k\ge4$ use $2k+2\ge10$, $(2k-4)/(4k-4)<1/2$ and $4k-2\ge14$, giving $<0.124$. Formula (1) is at most $(0.15)^2(1.071)^2(0.152)/2<0.002$. These estimates apply to a true disk with varying $K$ as well as a constant-curvature disk.
+This is $<0.152$ for $k=2$. For $k\ge4$ use $2k+2\ge10$, $(2k-4)/(4k-4)<1/2$ and $4k-2\ge14$, giving $<0.124$. Formula (1) is at most $(0.15)^2(1.049)^2(0.152)/2<0.002$. These estimates apply to a true disk with varying $K$ as well as a constant-curvature disk.
 
 ## A condition on a proposed bridge
 
