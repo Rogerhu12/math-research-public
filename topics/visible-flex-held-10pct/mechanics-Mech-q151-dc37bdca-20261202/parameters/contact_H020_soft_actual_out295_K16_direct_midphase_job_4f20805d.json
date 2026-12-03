@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-out295-K16-fixed-phase-family-halfstep",
+  "script": "contact_measured_soft_midphase_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_soft_actual_out295_K16_direct_midphase_4f20805d.json",
+    "--plan-sha256",
+    "b26a2f7d00fac6bad42954fdb8fb30ce9cf3681ba37dda74ff70dd70be41ebfc",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "6500"
+  ]
+}
