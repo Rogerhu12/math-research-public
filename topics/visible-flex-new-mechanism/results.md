@@ -257,3 +257,8 @@
 ### 任意非负极盘末层的唯一真实射击参数与显式括区间
 
 [完整射击定理](results/R938-a-unique-positive-shoot-and-explicit-brackets-for-every-expanding-harmonic-polar-rim.md)以 `x=−s w_s,J=s²sinhw` 的合作系统证明固定τ≥0时 `b(W,τ)` 严格递增；Pohozaev给0<b<4，并对每个目标B∈(0,4)给有限显式严格上下括。因此任意P>0、−1<V<1、τ≥0在指定k=2族有唯一W，不必任意截一条近似盘代替真末斜率。正τ给逆根条件数下界；V<0浅盘不自动继承V≥0的共同中心>.305P估计。
+
+
+### 真闭解析中间环实现所需负度脐点过渡
+
+[实体脐点过渡](results/a-closed-analytic-umbilic-transition-ring-of-negative-degree-between-the-true-shoulder-and-an-even-polar-disk.md)明确真J12半周迹差A绕数0与偶极盘−1的变化，并构造有完整世界坐标的平面闭环、精确Darboux框和解析GC开放领，含一对半转负度脐点。例P=1,V=1/20,e=1/2在中央环|II|<1.703，某个双侧开放领拥有整个半径.5正常坐标；两端绕数确为0→−1。它提供可用的厚中间实体，仍须将其实际位姿、全形迹和度量分别接到真肩及极盘，未宣称完成全闭对象。
