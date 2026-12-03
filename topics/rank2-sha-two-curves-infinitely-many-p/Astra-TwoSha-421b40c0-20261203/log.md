@@ -351,3 +351,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:00 台北：R64 补充：实际相对 Frobenius 周期 jet 与固定 Cartier 输出
 
 核 Lauder 原文相对 Frobenius/连接矩阵以及原点两 CM 特征列。分清 H、H∨⊗detH、除 p 的 Hodge 源列和 Frobenius-twisted Cartier 输出，低 jet 与原 B/T 一致；固定输出不冒充绝对 motive 非零。 前条R64 native 1b622a5bc8b5c4ea95ab3f650706de552dbd32fc，实际pull dbe1b2b12f777c4a58677d1fe829c6fd2cca086a；每次pull核两public规则未变。
+
+
+## 2026-12-03 22:06 台北：R64 补充：全局 divided Frobenius 伴列与原中央 Wronskian
+
+全文核 Lauder 相对矩阵、Kedlaya Lemma 2 的精确 log_p 分母损失及特殊纤维到基底的统一整性。独立复算 A N A^-1、det M、两 cusp Cartier 常数和节点 Hasse 值，得到 λ=−H_p′(0)²；明确不从非零全局伴列倒推原 O 读数。 前条R64-relative native 8e5aed41117411a05f0c9a489eb1efa03b9cf13a，实际pull aa3a8472cd7ed0a8da9dd622c07c809a09a427b9；每次pull核两public规则未变。

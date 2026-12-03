@@ -172,3 +172,6 @@ R64原O的Cartier首位已证。对应period jet已在原相对Frobenius矩阵�
 
 
 R64-relative 已把原周期 jet 接到真实相对 Frobenius，并在原 O 保留中央取值。继续核全局 divided Hodge 列的整性与极界，然后对同一原矩阵项寻找无穷非零。
+
+
+R64-global 已将低阶周期提升为全局实际 divided Frobenius 伴列，并求出 Wronskian 常数。继续把两原读数放入共同固定上同调，检查能否用真实全局输入强制无穷非零。

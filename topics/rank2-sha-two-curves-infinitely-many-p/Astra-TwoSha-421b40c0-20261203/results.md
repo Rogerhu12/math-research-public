@@ -351,3 +351,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R64 补充：实际相对 Frobenius 周期 jet 与固定 Cartier 输出](results/R64-supplement-relative-frobenius-period-jet-and-fixed-cartier-output.md)。已证明。把原 B 截断识别为实际相对椭圆 Frobenius 的规范列；双 Cartier 把原中央系数送入固定极点界的微分空间，仍在原 O 取值。
+
+
+- [R64 补充：全局 divided Frobenius 伴列与原中央 Wronskian](results/R64-supplement-global-divided-frobenius-companion-and-central-wronskian.md)。已证明。真实 Hodge 列除 p 后在平滑基底整；全局伴列 B_Fr 只有固定 cusp 与无穷远的 O(p) 极点，给原中央的精确 Wronskian/Cartier 公式，常数 λ=−H_p′(0)²。

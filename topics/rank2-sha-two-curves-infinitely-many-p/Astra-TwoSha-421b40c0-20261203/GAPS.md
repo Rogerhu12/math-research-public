@@ -412,3 +412,8 @@ R62将原Kθ首导数是否为单位等价于原CRT两坐标Robert二次乘积�
 ### R64 补充：实际相对 Frobenius 周期 jet 与固定 Cartier 输出
 
 实际相对 Frobenius 已识别，含对偶行列式、原点归一矩阵、Hodge 列的 p 除法和双 Cartier 的半线性。输出极点界固定，但该输出仍依赖 p；不能据此调用固定绝对 motive 的 Chebotarev 非零。
+
+
+### R64 补充：全局 divided Frobenius 伴列与原中央 Wronskian
+
+全局 B_Fr 的实际晶体来源、Hodge 源列除 p、Hasse 另一列、Kedlaya 分母损失的统一整性及 O(p) 固定极界已证明。所得中央公式仍是同一 p 依赖乘子的指定取值；须证明对无穷 p 至少一行非零。
