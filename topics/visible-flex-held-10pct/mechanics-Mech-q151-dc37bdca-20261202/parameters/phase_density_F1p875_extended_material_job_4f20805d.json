@@ -1,0 +1,20 @@
+{
+  "name": "H010-alpha5-K41-F1p875-extended-material-actual-parent",
+  "script": "amplitude_phase_F1p875_extended_source_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/phase_density_F1p875_extended_material_4f20805d.json",
+    "--plan-sha",
+    "57cf252f923f8b8b946add0bb6c3bb074238748c3d4aa4ff3d5eabdcf223dc29",
+    "--max-steps",
+    "55",
+    "--minutes",
+    "265"
+  ]
+}
