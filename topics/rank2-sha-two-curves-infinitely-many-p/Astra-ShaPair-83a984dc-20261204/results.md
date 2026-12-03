@@ -25,3 +25,7 @@
 ## R6 — exact joint division fields of the two actual derivatives
 
 [Full proof](results/R6-two-original-derivative-fields-over-the-full-cm-torsion-field.md). For m the full good-primary part of q+1 and r_d the corresponding part of ord α_d,q, adjoining m-divisions of the two actual W_d over H_q Q(i,X_tors) has translation group X[r₁₃₇]⊕X[r₂₁₉] and degree (r₁₃₇r₂₁₉)². Genus-lift carries are retained before reducing at the true orders. No independence between different Cartan torsion fields is assumed. Finite-base Chebotarev simultaneously detects each nonzero order. This does not prove r₁₃₇r₂₁₉>1 for a new research prime.
+
+## R7 — a companion point bounds the original exponent defect
+
+[Full proof](results/R7-companion-point-bounds-the-original-sha-exponent-defect.md). For a good double-inert q with pʲ∥q+1, let b be the p-order of the original genus class and e the p-order of a fixed primitive rank-one companion point on reduction. Then b≤e≤j, and b>0 implies p^(e−b)Sha(E_d/Q)[p∞]=0. A positive-density set of testing primes improves the earlier j−b bound to e−b. Each finite exceptional set can be avoided by the local prime support of both companion points, but no converse from e>0 to b>0 is proved.
