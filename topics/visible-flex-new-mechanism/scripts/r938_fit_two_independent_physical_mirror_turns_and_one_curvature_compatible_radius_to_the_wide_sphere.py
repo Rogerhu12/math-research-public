@@ -165,18 +165,23 @@ class Axes:
         m=self.d;lim=max(op['zlimit'],1.2*np.max(abs(self.zend)))
         lo=np.r_[np.full(2*m,-self.b),np.full(m,-lim),op['lengths'][0],op['heights'][0]]
         hi=np.r_[np.full(2*m,self.b),np.full(m,lim),op['lengths'][1],op['heights'][1]]
-        best=None;cost=np.inf;rows=[]
+        best=None;cost=np.inf;rows=[];certified=False
         for initial in op['initial_turns']:
             w=np.clip(self.start(initial),lo+1.e-10,hi-1.e-10)
             for mu in op['continuation']:
                 res=least_squares(lambda a:self.residual(a,mu),w,bounds=(lo,hi),jac='2-point',
                                   x_scale='jac',max_nfev=op['max_iter'],ftol=1.e-12,xtol=1.e-12,gtol=1.e-12)
                 w=res.x;err,p,F,Z,_=self.measures(w)
-                score=max(float(max(abs(err))),float(np.max(abs(Z[:,None]*F)-self.b*p[:,None])),op['p_floor']-min(p))
+                orientation=float(np.maximum(0,np.minimum(-self.eps*F[:,0]*F[:,1],self.eps*Z)).max())
+                score=max(float(max(abs(err))),float(np.max(abs(Z[:,None]*F)-self.b*p[:,None])),op['p_floor']-min(p),orientation)
                 rows.append(dict(start=initial,mu=mu,nfev=res.nfev,status=res.status,cost=float(res.cost),
-                                 max_error=float(max(abs(err))),score=float(score),L=float(w[-2]),dH=float(w[-1])))
-                if score<cost:cost=score;best=w.copy()
-            if cost<op['early_stop']:break
+                                 max_error=float(max(abs(err))),positive_circle_sign_violation=orientation,score=float(score),L=float(w[-2]),dH=float(w[-1])))
+                check=False
+                if score<op['certificate_window']:
+                    trial=self.certificate(w);check=bool(trial['passed']);rows[-1]['rational_radius_and_circle_pass']=check
+                if (check and not certified) or (check==certified and score<cost):
+                    certified=check;cost=score;best=w.copy()
+            if certified and cost<op['early_stop']:break
         return best,rows
 
     def certificate(self,w,correct=True):
