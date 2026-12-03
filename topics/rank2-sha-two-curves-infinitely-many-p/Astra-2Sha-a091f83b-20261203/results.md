@@ -39,3 +39,5 @@
 - [R14：全部固定阶原标记Cartier多项式的特征零提升](results/R14-fixed-characteristic-zero-functions-for-all-marked-cartier-polynomials.md)：构造唯一固定F_a，保留全部标记残数、全纯项及整个原点纤维，并给原归一微分的完整Cartier公式；后续指定算子值仍待无穷非消失。
 
 - [R15：原二、三阶Mellin矩首位的固定标记算子公式](results/R15-original-low-mellin-digits-as-fixed-marked-operator-values.md)：给M''/p与条件下M'''/p²的实际原点值，完整证明Hopf转移、原截断误差及竖直歧义消失；不含无穷非消失。
+
+- [R16：原两Mordell–Weil群的四个独立混合CM高度](results/R16-four-independent-mixed-cm-heights-on-the-original-mordell-weil-groups.md)：对完全分裂于固定双二次域的充分大p，四个真实高度在Qbar上线性独立；使用固定半阿贝尔群和局部高度互反，未给通常Selmer维数界。
