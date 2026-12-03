@@ -1,0 +1,23 @@
+{
+  "previous": {
+    "receipt": "results/runs/47197802046/extension-1-H150-L2-positive-actual-path-source-angular-128-to256/output/angular_path_summary.json",
+    "receipt_sha256": "5626f66ede5509e0218169d8e67ff8874aaa245efe3b3fe71afa59b19d6feb69",
+    "table": "results/runs/47197802046/extension-1-H150-L2-positive-actual-path-source-angular-128-to256/output/angular_path_fields.csv",
+    "csv_sha256": "44184702acec7262a5b9924586b11b97754b4850007766d9f2d8e3f8d378c5b4",
+    "request": "parameters/amplitude_H150_actual_positive_L2_G5_angular_4f20805d.json",
+    "request_sha256": "0aee94673731f4698b7c992c6b1f28bd8068f73230f7436d089e260f6d151401"
+  },
+  "original_fields": 40,
+  "reused_identical_source_orbits": 32,
+  "newly_integrated_source_orbits": 8,
+  "new_labels": [
+    "H150_h010-a45-i01",
+    "H150_h010-a45-i02",
+    "H150_h010-a60-i01",
+    "H150_h010-a60-i02",
+    "H150_h010-a90-i01",
+    "H150_h010-a90-i02",
+    "H150_h020-a60-i01",
+    "H150_h020-a60-i02"
+  ]
+}
