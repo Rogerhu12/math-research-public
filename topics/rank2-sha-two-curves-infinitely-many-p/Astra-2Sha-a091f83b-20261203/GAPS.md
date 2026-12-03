@@ -192,3 +192,7 @@ $$
 ## 原除点值的统一全局高度约束
 
 [R24](results/R24-uniform-kummer-independence-of-the-original-robert-values-at-division-points.md)证明：固定r个乘法独立mod常数的F(E1)函数，对全部大惰p、任意精确p^n点P和prime-to-p扭点S，其值在F^ab×/p^h对全部h独立。F=Q(i,√137,√219)固定，AZ Theorem1.2可取c_F=3^−86；Minkowski给系数O(p^(1−1/r))的真非零modp关系，高度迫其p次根为根单位，而μ_{p+1}在同一纤维给p+1点，超过乘积函数次数。原四函数R137、i*R137、R219、i*R219支撑不交，直接适用。取m_j=1+2·137·219j的原pullback还给增长的非零标量tame角色数。它不挑原完整Δ上的ω/ω^p；原坏条件到固定r关系、或控制随p增长的投影系数仍未证明。
+
+## 四枝的同一个真实几何类
+
+[R25](results/R25-the-coherent-four-branch-diagonal-and-its-vanishing-in-both-elliptic-factors.md)在未作最后h特征投影的普通模曲线塔上构造单一对角类。四枝重数模M在A⁴中的常数像恰为(x,y,x+y,x−y)。两个K枝的两目标椭圆分量由真正balanced条件、BSV局部对数及AH紧普通Selmer零定理在中心均零；线性关系再使k′两枝均零。该结论只杀Hecke特征纤维。mM=sA⁴与sM不同，后者商有二维缺口；分枝除s可做，未证明原coherent类共同除s，更未证明任何导后类的无穷非消失。

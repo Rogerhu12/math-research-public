@@ -57,3 +57,5 @@
 - [R23：原双源配对的真实首圆分法向](results/R23-the-actual-cyclotomic-normal-derivative-of-the-mixed-tate-pairing.md)：证明整条反圆分轴恒零；给真实两源signed坐标的首法向式及r≤5系数的单一严格LT/Hasse读数，完整核CRT误差与原T算子。尚无指定系数的无穷非消失。
 
 - [R24：原Robert除点值的统一Kummer独立性](results/R24-uniform-kummer-independence-of-the-original-robert-values-at-division-points.md)：任意固定个数独立函数的实际值对所有大惰p及所有深度在F^ab×/p^h独立，含两原R及i旋转；每个R的非零标量tame角色数至少floor(log p/(4loglog p))。高度/惯性轨道证明不选择原ω/ω^p，未推出通常Sha有限性。
+
+- [R25：四个CM分支上的同一对角类及其原椭圆分量的中心消失](results/R25-the-coherent-four-branch-diagonal-and-its-vanishing-in-both-elliptic-factors.md)：全普通塔的重数晶格给确切两条分支关系；实际BSV类的四个Hecke特征中心全部零。共同权因子的除法仍受非自由晶格约束，不含导后类非零或通常Sha上界。
