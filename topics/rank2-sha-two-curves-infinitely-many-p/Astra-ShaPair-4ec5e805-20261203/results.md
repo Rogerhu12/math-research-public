@@ -5,3 +5,5 @@
 - [R2：E219 全深度通常 Selmer 整比较](results/R2-e219-integral-usual-selmer-bound-at-every-depth.md)：逐处处理2、3、两个73素位，保留同一原周期，阈值仍为 v(A)<4B，无额外常数。
 
 - [R3：E219 权 p 的通常 Selmer 上界](results/R3-e219-weight-p-highest-critical-value-bounds-usual-selmer.md)：独立在 ψ^p 处评价原整方阵，不将权 p² 或仅模 p 的同行误作数值比较；补全固定 Φ3 的惰素数接口。
+
+- [R4：E219/E3 的匹配平方类与原第一分点行](results/R4-e219-e3-matched-central-squareclasses-and-original-row.md)：匹配 −219、−3，导出同一原二次式；以线域和 Hasse 导数给实际 Frobenius 商首位。
