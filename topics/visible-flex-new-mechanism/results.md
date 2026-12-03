@@ -4,6 +4,14 @@
 
 2026-12-03此前全部结果原文保存在[完整索引归档](notes/2026-12-03-results-through-the-fixed-oval-tail-obstruction.md)；未删除结论，不重算已登记事项。
 
+## 19:49 UTC：三个实返已登记，下一真实输入已改变
+
+[第二十次](notes/the-twentieth-physical-sphere-tests-the-complete-rigid-motion-of-every-latitude.md)两形完整七速度的有界角向对偶仍为 .106586/.201331，八种改周长或姿态的真位置均超采样曲率预算；.25空间方向保留但固定g误差1.078044。[自由正盘三相](notes/R938-actual-free-Dirichlet-caps-on-the-returned-meridian-and-the-negative-slope-recrossing.md)均j>0、|Y|<1，T/dN峰落内部负v回零层，真实闭图Gram仍达5023至6.06e8。[cut68整XYZ五步](notes/2026-12-03-47185418159-five-cartesian-steps-from-the-earlier-waist-to-the-hard-disk.md)全部25trial已付，最终κ59.632/common.869/phase13.287；末.27另有已付定义，不能重拟。
+
+当前实体工作改为：global同g平极的真圆柱全盘与宽接头，先读固定g内蕴K及精确旧极；cap非负球内控制网运行47188618052，trigger a36e6955，连续D<3.050382已证但全管未证；exact每个单调坡分支独立密度、复用最近三盘并释放共同径钟，避内部重置尖峰。三路全g/全时与严格整体厚度仍未核销；[HANDOFF](HANDOFF.md)为最新身份与小时同步。
+
+新已证条件工具：[有序材料角距离容量](results/R938-ordered-material-angles-bound-the-distance-between-and-along-complete-latitudes.md)、[全控制网连续球界](results/R938-the-entire-bounded-control-net-inherits-the-true-centered-ball-of-its-two-registered-collars.md)、[分支正运输与共径钟](results/transporting-the-full-normal-density-on-distinct-meridian-branches-and-releasing-one-common-clock.md)。不以这些局部/必要结论替代本题完成标准。
+
 ## 当前决定路线的结论
 
 - [9ce真实出口的未改非负尾无任意C²等距浸入](results/R938-the-fixed-true-oval-outlet-forces-global-convex-cap-symmetry-and-rules-out-the-unchanged-positive-tail.md)，无需预设镜像、嵌入或reach。[指定真镜子午必要负转>.17](results/R938-the-two-true-mirror-meridians-force-a-finite-negative-turn-after-the-reset.md)另有明确厚度前提。
