@@ -1,0 +1,44 @@
+{
+  "physical_180": {
+    "member": "points/forward_a180/states/b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a.npz",
+    "x_sha256": "b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a",
+    "npz_sha256": "7ae5e02f3e4b794bcfc4d21d0c9cb67ef5d8a4fb24f02837ab24de3428e93ee9",
+    "iteration": 12
+  },
+  "analytic_A_x_sha256": "f43ac1624430255be02cceac77d3d8c762ac1129016da88a68a7a7a9f44065a3",
+  "C_S_at_180_mm": [
+    8.977421862542686,
+    1.2324327132591904e-15
+  ],
+  "G5": {
+    "versus_outgoing": {
+      "registered_RMS_mm": 1.5416153178959815e-07,
+      "direct_RMS_mm": 1.5416153928970588e-07,
+      "area_A_mm2": 85842.52356074261,
+      "six_jet_max_abs": [
+        3.916414925697609e-07,
+        8.755645524161082e-07,
+        6.328306518810223e-07,
+        2.5397236084856445e-05,
+        1.2786793162078425e-06,
+        4.098477589309368e-06
+      ],
+      "max_direct_position_mm": 3.916415662979183e-07
+    },
+    "versus_incoming": {
+      "registered_RMS_mm": 0.6337575398018116,
+      "direct_RMS_mm": 0.6342656555690948,
+      "area_A_mm2": 85842.52356074261,
+      "six_jet_max_abs": [
+        1.3211534074909608,
+        1.9582255944613323,
+        4.241747849231213,
+        8.95380144316914,
+        7.8877186765609695,
+        11.764482137427407
+      ],
+      "max_direct_position_mm": 1.620743204043631
+    }
+  },
+  "analytic_start_replacement": false
+}

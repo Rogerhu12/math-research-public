@@ -755,6 +755,163 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "progress54_actual_receptions": {
+      "batch": 48,
+      "only_existing_actual_outputs_reduced": true,
+      "new_equilibria_in_reducers": 0,
+      "H060_actual_A15_to30": 3,
+      "H080_compliant_source_K16_received": true,
+      "a30_original48_K65_received": true,
+      "K57_new_equilibria": 0
+    },
+    "batch48_actual_successors": {
+      "request": "parameters/extension_jobs_4f20805d_batch48.json",
+      "request_sha256": "d169fd9d06c5b3866a67549f2b51b4fd0795218195995246681e19fc0eee3d78",
+      "jobs": [
+        "contact-H080-compliant-free-270-K16-to-K20",
+        "H060-true-L2-decreasing-phase-actual180-to135",
+        "fold-a60-original48-actual-K65-lower-one-percent",
+        "fold-a60-original48-actual-K65-upper-one-percent",
+        "escape-a90-original64-K65-true-saddle-well-h0p010",
+        "escape-a90-original64-K49-true-saddle-well-h0p010",
+        "fold-source-a30-original-48ring-K65-to-K81-G3-G5"
+      ],
+      "no_unreturned_job_claimed_as_qualified": true
+    },
+    "contact_H080_actual_K16": {
+      "receipt": "results/contact_H080_compliant_free_270_K12_K16_received_4f20805d.json",
+      "source": {
+        "run": "47151843517",
+        "case": "contact-H080-compliant-free-270-K12-to-K16",
+        "source_sha": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+        "job": 144415217968,
+        "official_sha256": "00097b66bb9faf183519d7ba7844ef5b8e539eaf76a378d391c654ff5a06a237",
+        "worker_sha256": "d8acf495e63f37cac5f808d16a6d9634f81f485caecc7067c67c5ef423e37ded",
+        "summary_sha256": "7047d7ab1dd96766576e66c2fce07b3b67ba2f7bcec1b8049bf4a5cdc2dfbbb0",
+        "detailed_sha256": "8fb9c7f1657db0282c7ad9fa6140bf6176e688db5e8fc59ab8da4cb4366cb2da",
+        "parent_plan_sha256": "e44bd9869282ce8108b312d9e0a60e4b8255a16f7558de301e5c3f443b42d99e",
+        "archive_id": 15752203417,
+        "archive_bytes": 9668383,
+        "archive_sha256": "a2a715ed740f84229e070ed161c227b2d4e5f3358bfb48bdf59e6c5fba9f0f70"
+      },
+      "x_sha256": "a4688352df539de2a0254ee69044014175b04a0c39ae03f677b6b39894840ed8",
+      "d_sha256": "8122910224573f61e1d5a71de7d56b337cea7210f8fead140b20df32286c5cc2",
+      "allowed_dimension": 827,
+      "source_stationarity": true,
+      "current_finite_spectrum_positive": true,
+      "force_N": [
+        9.946875585624943,
+        9.946875585626362
+      ],
+      "travel_mm": [
+        9.946875587756114,
+        9.946875587756095
+      ],
+      "total_potential_J": 0.19046393340111034,
+      "amplitude_ratio": 0.1064461277903535,
+      "passed_K_quantities": [
+        "finger force",
+        "finger travel",
+        "total potential",
+        "bending energy",
+        "shell energy",
+        "phase-family normal offset"
+      ],
+      "unresolved_K_quantities": [
+        "amplitude",
+        "membrane energy",
+        "maximum membrane strain",
+        "exterior and most tensile strain"
+      ],
+      "near_zero_torque": {
+        "coarse_Nm": -1.2358158940628528e-13,
+        "fine_Nm": 7.093770015842438e-16,
+        "absolute_change_Nm": 1.2429096640786952e-13,
+        "relative_to_fine": 175.21144064480788,
+        "scope": "The small nonzero fine torque yields a very large raw relative discrepancy. Both signed values and their absolute difference are retained."
+      },
+      "virtual_90_is_actual_history": false
+    },
+    "H060_actual_A15_to30_and_return": {
+      "receipt": "results/free_shell_H060_L2_true_A15_forward_20_25_30_received_4f20805d.json",
+      "source_points": 3,
+      "source_stationarity_and_observables_pass": true,
+      "actual30_x_sha256": "4d75b61ac284a216fa56c73da37d36c172d0fba9578b070431e1bdd3f1ffcdd7",
+      "actual30_G5_U_J": 0.03413015651318186,
+      "actual30_C_mm": 4.336287673627349,
+      "full_field_meeting_with_independent30_verified": false,
+      "return_from_actual180_requested": true,
+      "reset_to_analytic_A": false
+    },
+    "a30_actual_K65": {
+      "receipt": "results/free_shell_fold_a30_original48_actual_K65_received_4f20805d.json",
+      "source": {
+        "path": "results/runs/47149935428/extension-1-fold-source-a30-original-48ring-K49-to-K65-G3-G5",
+        "run": "47149935428",
+        "job": 144408447116,
+        "case": "fold-source-a30-original-48ring-K49-to-K65-G3-G5",
+        "artifact": 15752691515,
+        "archive_bytes": 140178925,
+        "archive_sha256": "cb9692b4346bb610e5bb35ddc290c0ce4e49dacdf38dc5a70ee02a58469828fa",
+        "manifest_sha256": "3140a557a0b47790dc31a15c6a75fbc0539dddda0ee5c8aaab55acbcc0f7c760",
+        "report": "rule_pair.json",
+        "report_sha256": "00aecdd6beb53c1d5b142fbc3d8ae49c2f4fbb3a00e83b1c3bb7ab9b74dab77b",
+        "producer": "a501e9c68dbce889a10ad1119beec817c00ce730",
+        "script_sha256": "e49f13a37fa83a60e40e5148086e26793a7e90918772f38e14c69713fbc99c45"
+      },
+      "material_ring": 48,
+      "M": 5,
+      "K": 65,
+      "h_mm": 0.025538323809169462,
+      "relative_h_difference": 0.02405901784709133,
+      "critical_h_meridian_2pct": false,
+      "complete_fixed_sections": true,
+      "next_only_failed_axis": "same48/M5 K81"
+    },
+    "actual_fold_sides_and_common_h_request": {
+      "a60": {
+        "material_ring": 48,
+        "M": 5,
+        "K": 65,
+        "actual_relative_sides": [
+          0.99,
+          1.01
+        ],
+        "source_center_h_mm": 0.016299967013871635,
+        "meridian_h_axis_already_passed": true
+      },
+      "a90": {
+        "material_ring": 64,
+        "M": 5,
+        "K": [
+          49,
+          65
+        ],
+        "same_absolute_h_mm": 0.01,
+        "accepted_prescribed_barrier_J": 7.81227413158301e-07,
+        "deltaU_convergence_compares_same_h": true,
+        "not_each_levels_own_relative_fold_thickness": true
+      }
+    },
+    "H010_K57_actual_representation_stop": {
+      "receipt": "results/free_shell_H010_K57_actual_carrier_precheck_failure_4f20805d.json",
+      "complete_new_equilibria": 0,
+      "K57_source_gradient_evaluations": 0,
+      "accepted_K41_K49_recomputed": false,
+      "nonzero_carrier_coefficients_reinterpreted": false
+    },
+    "rules_and_execution_at_batch48": {
+      "README_checked_UTC": "2026-12-03 16:28:27",
+      "public_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "next_README_check_UTC": "2026-12-03 17:28",
+      "executor_retry_UTC": "2026-12-03 17:05:08",
+      "executor_available": false,
+      "next_executor_retry_UTC": "2026-12-03 17:35",
+      "API_is_git_pull": false,
+      "global_registration_checked_UTC": "2026-12-03 17:15:10",
+      "global_registration_changed": false
+    },
     "progress53_actual_receptions": {
       "batch": 47,
       "new_equilibria_in_reception": 0,

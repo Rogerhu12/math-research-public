@@ -1,0 +1,24 @@
+{
+  "contract": "d5895f94459c9b8d6be3ec2bc9d56dff59746c30623f94468af8fa0a06d04830",
+  "plan_sha256": "d6f1dd11319e367ab30702603a698814eaf9d145b59b9fbdd808abd785a61cc5",
+  "actual_180": {
+    "member": "points/forward_a180/states/b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a.npz",
+    "x_sha256": "b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a",
+    "npz_sha256": "7ae5e02f3e4b794bcfc4d21d0c9cb67ef5d8a4fb24f02837ab24de3428e93ee9",
+    "iteration": 12
+  },
+  "analytical_A_not_used_as_start": true,
+  "former_outward_fields_checked": [
+    135,
+    140,
+    145,
+    150,
+    155,
+    160,
+    165,
+    170,
+    175,
+    180
+  ],
+  "natural_metric_reused": true
+}
