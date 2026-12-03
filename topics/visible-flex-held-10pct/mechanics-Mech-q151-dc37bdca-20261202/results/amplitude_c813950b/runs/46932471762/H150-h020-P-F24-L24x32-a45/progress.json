@@ -1,0 +1,16 @@
+{
+  "run_id": "46932471762",
+  "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "case": "H150-h020",
+  "level": "P-F24-L24x32",
+  "mode": "fixed",
+  "label": "H150-h020-P-F24-L24x32-a45",
+  "at_utc": "2026-12-03T04:35:27.384638+00:00",
+  "elapsed_s": 180.89464306300002,
+  "process_returncode": null,
+  "output_lines": 1,
+  "last_output": [
+    "{\"event\": \"model\", \"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"unknowns\": 2254, \"quadrature_points\": 233472, \"elapsed_s\": 49.452982664108276}"
+  ],
+  "status": "progress only; not acceptance"
+}
