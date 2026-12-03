@@ -40,6 +40,7 @@ class Frozen(old.Matched):
     """Only construct radial integrals of the archived field, for new evaluation points."""
     def __init__(self, arr, saved, row):
         self.basis=old.Basis(arr["u"],arr["t500000_state"],arr["t500000_shape"],row["settings"])
+        self.waist_points=arr["t000000_state"][:,12:15]
         self.design=saved["design"]
         self.profile=old.Bridge(self.design[:2])
         self.sigma=float(saved["spindle_sigma"])
@@ -232,9 +233,33 @@ class Seam:
         self.relative[:,:3,:3]=E[0].T@E
         self.relative[:,:3,3]=(X-X[0])@E[0]
         self.relative[:,3,3]=1.
+        self.pick=np.arange(0,na,max(1,na//8))
+        waist=resample(potential.parent.waist_points,na,axis=0)
+        self.fixed_positions=np.vstack((waist[self.pick],self.start[self.pick,:3,3]))
+        points=np.vstack([old.spindle(r,u[self.pick],potential.parent.sigma,True)[0]
+                          for r in (old.R,.52*old.R)]+[old.spindle(0.,u[:1],potential.parent.sigma,True)[0]])
+        self.cap_hom=np.column_stack(((points-X[0])@E[0],np.ones(len(points))))
         self.unit=[]
         for i in (0,1):
             d=np.zeros((4,4));d[2,i]=1.;d[i,2]=-1.;self.unit.append(d)
+
+    def diameter(self,end,der=None):
+        # The fixed actual waist/outlet, independently propagated upper rim
+        # and a single anchor-positioned physical disk must fit into one body.
+        # The planes below give the actual prescribed reflected lower half.
+        pts=np.vstack((self.fixed_positions,end[self.pick,:3,3],self.cap_hom@end[0,:3,:].T))
+        plane=np.array([1.,1.,-1.])
+        pts=np.vstack((pts,pts*plane))
+        i,j=np.triu_indices(len(pts),1)
+        delta=pts[i]-pts[j]
+        distance=np.linalg.norm(delta,axis=1)
+        if der is None:return distance,None
+        fixed=np.zeros((len(self.fixed_positions),3,der.shape[-1]))
+        cap=np.einsum("ia,jan->ijn",self.cap_hom,der[0,:3],optimize=True)
+        tangent=np.concatenate((fixed,der[self.pick,:3,3],cap))
+        tangent=np.concatenate((tangent,tangent*plane[None,:,None]))
+        unit=delta/np.maximum(distance,1e-14)[:,None]
+        return distance,np.einsum("ij,ijn->in",unit,tangent[i]-tangent[j],optimize=True)
 
     def evaluate(self,x,want_jac):
         field=self.base+self.design@x
@@ -250,7 +275,7 @@ class Seam:
         for i in range(len(E)):P[i+1]=P[i]@E[i]
         end=P[-1]
         val=(end-end[0]@self.relative)[1:,:3]
-        if not want_jac:return val,None
+        if not want_jac:return val,None,*self.diameter(end)
         # Differentiate the same discrete RK4 product on six independent
         # controls (m,n at its three abscissae). Prefix and suffix include
         # each meridian's own saved initial placement; the anchor also varies.
@@ -271,7 +296,7 @@ class Seam:
                 ddx=self.design[start:start+2*len(E):2,:,comp,:]
                 der+=np.einsum("tuij,tuk->uijk",physical,ddx,optimize=True)
         anchor=np.einsum("ijc,ujk->uikc",der[0],self.relative,optimize=True)
-        return val,(der-anchor)[1:,:3]
+        return val,(der-anchor)[1:,:3],*self.diameter(end,der)
 
 
 class Objective:
@@ -291,15 +316,19 @@ class Objective:
         v=self.base+self.design@x
         l,m,n=v.transpose(2,0,1)
         g=curvature_residual(v,self.K)
-        seam,dseam=self.seam.evaluate(x,with_jac)
+        seam,dseam,dist,dist_jac=self.seam.evaluate(x,with_jac)
         w=self.s["seam_weight"]/np.sqrt(len(seam))
         midpoint=(l+n)/2;diff=(l-n)/2;rad=np.sqrt(diff*diff+m*m+1e-30)
         peak=abs(midpoint)+rad
         excess=np.maximum(peak-self.s["curvature_goal"],0.)
         wc=self.s["curvature_weight"]/self.scale
-        r=np.r_[g.ravel()/self.scale,w*seam.ravel(),wc*excess.ravel()]
+        wd=self.s["diameter_weight"]/np.sqrt(len(dist))
+        de=np.maximum(dist-self.s["diameter_goal"],0.)
+        r=np.r_[g.ravel()/self.scale,w*seam.ravel(),wc*excess.ravel(),wd*de]
         ii=np.unravel_index(np.argmax(abs(g)),g.shape)
         obs=dict(Gauss_rms=float(np.sqrt(np.mean(g*g))),Gauss_max=float(np.max(abs(g))),
+                 reflected_lower_and_single_disk_sampled_D=float(np.max(dist)),
+                 diameter_goal=float(self.s["diameter_goal"]),
                  Gauss_max_location=[float(self.ts[ii[0]]),float(self.u[ii[1]])],
                  Gauss_by_radial_quarters=[float(np.max(abs(z))) for z in np.array_split(g,4,axis=0)],
                  rim_orientation_max=float(np.max(abs(seam[:,:,:3]))),
@@ -311,7 +340,8 @@ class Objective:
         cp=np.stack(((np.sign(midpoint)+diff/rad)/2,m/rad,(np.sign(midpoint)-diff/rad)/2),axis=-1)
         J=np.vstack((row_dot(co,self.design).reshape(-1,len(x))/self.scale,
                      w*dseam.reshape(-1,len(x)),
-                     wc*((excess>0)[:,:,None]*row_dot(cp,self.design)).reshape(-1,len(x))))
+                     wc*((excess>0)[:,:,None]*row_dot(cp,self.design)).reshape(-1,len(x)),
+                     wd*(de>0)[:,None]*dist_jac))
         return r,J,obs
 
 
@@ -339,7 +369,8 @@ def newton(obj,x,num):
             def check(a,b):
                 return [float(np.max(abs(a-b))),float(np.linalg.norm(a-b)/max(np.linalg.norm(a),np.linalg.norm(b),1e-13))]
             d["central_difference_jacobian"]={"Gauss":check(diff[:ns],exact[:ns]),
-                  "single_rigid_rim":check(diff[ns:ns+ne],exact[ns:ns+ne])}
+                  "single_rigid_rim":check(diff[ns:ns+ne],exact[ns:ns+ne]),
+                  "physical_diameter_rows":check(diff[2*ns+ne:],exact[2*ns+ne:])}
         trials=[];accepted=False
         for damping in obj.s["damping"]:
             if damping<=0:raise ValueError("Damping must be positive")
