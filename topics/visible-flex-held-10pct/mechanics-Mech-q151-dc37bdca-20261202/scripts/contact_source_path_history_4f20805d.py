@@ -91,7 +91,7 @@ class History:
         detail=self.obj(encoded(row),'.json')
         tiny={k:row[k] for k in ('index','theta_deg','endpoint','operator_identity','source_predecessor','native_origin',
               'dual_seed_reasons','work_check','selected_work','actual_same_control_comparison','selected_seed','continuity','actual',
-              'selected_spectrum_classification','stationary_on_fine_rule','stable_on_fine_rule',
+              'same_index_archive_anchor','selected_spectrum_classification','stationary_on_fine_rule','stable_on_fine_rule',
               'sampled_stationary_chain_from_declared_anchor','sampled_positive_chain_from_declared_anchor') if k in row}
         tiny['candidate_states']={name:{k:e.get(k) for k in ('seed_x','seed_d','status','resumed_iterate','identical_seed_and_operator')}
                                   for name,e in row['candidates'].items()}
@@ -129,4 +129,15 @@ def recover(out,grid,artifact,zipsha,pointer_sha):
         for n in p.get('physical_field_reads',{}).values():
             b=(out/'path_objects'/n).read_bytes();f=json.loads(b)
             put(out/('source_faces_'+str(f['index']).zfill(3)+'_'+f['candidate']+'.json'),b)
+        # Only replay release checkpoints from the just-verified complete ZIP. The live physics rechecks
+        # source, saved parent state, operator, NPZ fields, and each column before using them.
+        import re
+        for entry in z.infolist():
+            name=entry.filename
+            if not name.startswith('release_source/'):continue
+            valid=re.fullmatch(r'release_source/[0-9]{3}-(waist|polar)/(progress\.json|[0-9a-f]{64}\.npz|matrix_columns/[0-9a-f]{64}-(?:0x[0-9a-f]+\.[0-9a-f]+p[+-][0-9]+)-[0-9]+\.npz)',name)
+            if not valid or entry.is_dir():continue
+            data=z.read(name);stem=Path(name).stem
+            if len(stem)==64:check(sha256(data).hexdigest()==stem,'Restored release object digest differs')
+            put(out/name,data)
         put(out/'source_path_progress.json',ptr)

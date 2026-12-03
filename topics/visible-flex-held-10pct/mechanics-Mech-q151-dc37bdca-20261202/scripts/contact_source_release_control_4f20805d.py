@@ -1,0 +1,175 @@
+"""Source-rule release of one registered held state with the original world-pose and finger coordinates."""
+from copy import copy
+import hashlib
+import json
+import numpy as np
+from scipy.spatial.transform import Rotation
+
+from contact_F15_30deg_fine_4f20805d import check, raw
+
+
+class ReleaseControl:
+    """A waist release removes both fingers. A polar release frees all six world-pose coordinates."""
+
+    def __init__(self, shell, experiment, contact, parameters, theta, parent, kind, W, A):
+        check(kind in ('waist', 'polar'), 'Unknown released hand')
+        self.shell = shell
+        self.ex = experiment
+        self.cp = contact
+        self.p = parameters
+        self.theta = theta
+        self.kind = kind
+        self.W = W
+        self.A = A
+        self.rows = A / np.linalg.norm(A, axis=1)[:, None]
+        self.free_pose = kind == 'polar'
+        self.soft = self.free_pose and parameters.gap == 'compliant'
+        self.ntail = 6 * int(self.free_pose) + 2 * int(self.soft)
+        expected = 6 if self.free_pose or parameters.end == 'free' else 7
+        check(A.shape == (expected, shell.size) and W.shape == (shell.size, shell.size - expected),
+              'Wrong released shape space or pose rows')
+        check(np.max(abs(self.rows @ W)) < 1.e-7 and np.linalg.matrix_rank(W) == W.shape[1],
+              'The released tangent omits an admissible coordinate or changes a retained constraint')
+        identity = dict(parent=parent, hand=kind, theta=float(theta).hex(), A=raw(A), W=raw(W),
+                        gap=parameters.gap, end=parameters.end, kp=parameters.penalty,
+                        kf=parameters.finger_stiffness if self.soft else None,
+                        pose_order='rotvec_rad_times_30_then_translation_mm')
+        self.operator_identity = hashlib.sha256(json.dumps(identity,sort_keys=True).encode()).hexdigest()
+
+    def initial(self, fingers):
+        tail = np.zeros(self.ntail)
+        if self.soft:
+            tail[:2] = fingers
+        return tail
+
+    def split(self, tail):
+        check(tail.shape == (self.ntail,), 'Incorrect released spring/pose coordinates')
+        fingers = tail[:2] if self.soft else np.zeros(2)
+        if self.free_pose:
+            return fingers, tail[-6:-3] / 30., tail[-3:]
+        return fingers, np.zeros(3), np.zeros(3)
+
+    def trial(self, x, tail, displacement):
+        n = self.W.shape[1]
+        return x + self.W @ displacement[:n], tail + displacement[n:]
+
+    def contact(self, x, tail):
+        from contact_cycle_4f20805d import left_jacobian
+        fingers, rot, shift = self.split(tail)
+        if not self.free_pose:
+            return 0., np.zeros(self.W.shape[1]), dict(contact_J=0., finger_J=0., fingers=[],
+                      finger_N=[], finger_travel_mm=[], pose_rotation_rad=rot.tolist(), pose_translation_mm=shift.tolist())
+        cp, gc, gd, _, stats = self.cp.value(x, self.theta, fingers, self.p.penalty,
+                                             Rotation.from_rotvec(rot).as_matrix(), shift)
+        spring = .5 * self.p.finger_stiffness * (fingers @ fingers) if self.soft else 0.
+        parts = [self.W.T @ gc]
+        if self.soft:
+            parts.append(gd + self.p.finger_stiffness * fingers)
+        parts += [left_jacobian(rot).T @ stats['pose_moment_Nmm'] / 30., np.asarray(stats['pose_force_N'])]
+        values = dict(contact_J=cp/1000., finger_J=spring/1000., fingers=stats['fingers'],
+                      finger_N=(-gd).tolist(), finger_travel_mm=fingers.tolist(),
+                      pose_rotation_rad=rot.tolist(), pose_translation_mm=shift.tolist())
+        return cp + spring, np.concatenate(parts), values
+
+    def read(self, rule, x, tail):
+        u, gs, fields = rule(x)
+        hand, gradient, values = self.contact(x, tail)
+        gradient[:self.W.shape[1]] += self.W.T @ gs
+        C, S = self.shell.natural_observables + self.shell.observables @ x
+        pose = self.ex.pose_branch(x, self.kind == 'waist' and self.p.end == 'sync')
+        data = dict(fields, **values, **pose)
+        data.update(source_rule=rule.name, x_sha256=raw(x), extra_sha256=raw(tail),
+                    operator_identity=self.operator_identity, projected_inf=float(np.max(abs(gradient))),
+                    projected_l2=float(np.linalg.norm(gradient)), constraint_residual=float(np.max(abs(self.rows@x))),
+                    total_potential_J=float((u+hand)/1000.), drive_torque_Nm=None,
+                    projected_C_mm=float(C), projected_S_mm=float(S), C_over_C0=float(C/self.shell.natural_C),
+                    amplitude_ratio=float(np.hypot(C,S)/abs(self.shell.natural_C)))
+        return u + hand, gradient, data
+
+    def allowed(self, data):
+        return bool(data['proper_pose'] and data['constraint_residual'] < 1.e-7 and
+                    data['projected_inf'] <= self.p.gtol)
+
+    def local_matrix(self, predictor, x, tail, guard, validated):
+        if self.free_pose:
+            # The loaded-state Hessian excludes the free world pose. L-BFGS sees the full current gradient.
+            return None, dict(complete_polar_gradient=True, direction='L-BFGS-B')
+        tangent, errors = predictor.stream.tangent(x, self.W)
+        return (tangent+tangent.T)/2, dict(contact_removed=True, shell_HVP_error=errors)
+
+    def active(self, x, tail, boundary):
+        if not self.free_pose:
+            return set(), dict(nodes_within_contact_boundary_band=0, active_material_nodes=0)
+        from contact_loaded_tangent_4f20805d import visit
+        from contact_waist_4f20805d import SIGNS, rotate_z
+        fingers, rot, shift = self.split(tail)
+        rotation = Rotation.from_rotvec(rot).as_matrix() @ rotate_z(np.eye(3),self.theta).T
+        centers = self.cp.rest_centers.copy()
+        centers[:,1] += SIGNS * fingers
+        # Active material IDs are invariant under this common rotation/translation; the original hand law remains above.
+        probe = copy(self.cp)
+        probe.rest_centers = (centers-shift) @ rotation
+        return visit(probe, x, 0., np.zeros(2), self.p.penalty, boundary, None)
+
+    def spectrum(self, fine, x, tail, guard, columns=None):
+        """Differentiate only the released contact/pose for each column; assemble the material matrix once."""
+        guard()
+        actual = self.read(fine,x,tail)[2]
+        check(self.allowed(actual), 'A release spectrum requires its own stationary G5 field')
+        n = self.W.shape[1]
+        m = n + len(tail)
+        hs, shell_check = fine.stream.tangent(x, self.W)
+        step = self.p.hessian_step
+        eye = np.eye(m)
+        mats = []
+        base_active, base_meta = self.active(x,tail,1.e-8)
+        changes = []
+        for t in (step, step/2):
+            H = np.zeros((m,m))
+            if self.free_pose:
+                for j,v in enumerate(eye):
+                    if columns is not None:
+                        saved = columns(t, j, None)
+                        if saved is not None:
+                            H[:,j] = saved
+                            continue
+                    guard()
+                    xp, ep = self.trial(x,tail,t*v)
+                    xm, em = self.trial(x,tail,-t*v)
+                    gp = self.contact(xp,ep)[1]
+                    gm = self.contact(xm,em)[1]
+                    H[:,j] = (gp-gm)/(2*t)
+                    if columns is not None:
+                        columns(t, j, H[:,j])
+            H[:n,:n] += hs
+            mats.append(H)
+        a,b = mats
+        raw_skew = max(np.linalg.norm(v-v.T,2)/2 for v in mats)
+        change = np.linalg.norm((b+b.T-a-a.T)/2,2)
+        eig,V = np.linalg.eigh((b+b.T)/2)
+        mode = V[:,0]
+        checks = []
+        for t in (step,step/2):
+            xp,ep = self.trial(x,tail,t*mode)
+            xm,em = self.trial(x,tail,-t*mode)
+            gp = self.read(fine,xp,ep)[1]
+            gm = self.read(fine,xm,em)[1]
+            hv = (gp-gm)/(2*t)
+            pa,_ = self.active(xp,ep,0.)
+            ma,_ = self.active(xm,em,0.)
+            changes.append(len((base_active ^ pa) | (base_active ^ ma)))
+            checks.append(dict(step=t, rayleigh=float(mode@hv), eigen_residual=float(np.linalg.norm(hv-eig[0]*mode)),
+                               active_nodes_changed=changes[-1]))
+        tol = max(2.e-4, 5*raw_skew, 5*change, 5*max(z['eigen_residual'] for z in checks),
+                  5*abs(checks[0]['rayleigh']-checks[1]['rayleigh']))
+        kink = any(changes) or bool(base_meta['nodes_within_contact_boundary_band'])
+        status = ('inconclusive_contact_boundary' if kink else 'resolved_negative' if eig[0] < -tol
+                  else 'resolved_positive' if eig[0] > tol else 'neutral_or_unresolved')
+        result = dict(classification=status, dimension=m, shell_coordinates=n, finger_coordinates=2*int(self.soft),
+                    pose_coordinates=6*int(self.free_pose), complete_eigenvalues=eig.tolist(),
+                    smallest=float(eig[0]), tolerance=float(tol), raw_skew_norm=float(raw_skew),
+                    step_half_matrix_change_norm=float(change), current_boundary=base_meta, mode_checks=checks,
+                    stationary_projected_inf=actual['projected_inf'], Cartesian_shell_HVP_error=shell_check,
+                    pose_directional_curvatures=np.diag(b)[-6:].tolist() if self.free_pose else [],
+                    scope='Finite-dimensional stationary release. Material HVP plus two full contact-gradient difference matrices.')
+        return result, mode
