@@ -87,7 +87,12 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R23 | 60c47f64f85292a9122212888a009a92c5aecff4 |
 | R21 整 Smith 补充 | 4551904a74943e13938a39e5b2385cf6f06aa784 |
 | R24 | da5e07e50f9575df9d69b8e2c96a337e3cf5db65 |
+| R25 | 96093b4ad53b5e4ad0c2239ab82bdd42a30e2546 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
 [R25 完整证明](results/R25-order-four-theta-germs-and-full-hadamard-squares.md) 由同一 dyadic torus 向量证明仅4的倍数的CM系数存活，并用完整原导子的整数有理区间证书证明四个 m=4 中央值为正；两θ截面的零阶恰4。三个真实固定germ在共同周期变量中满足带固定相位的全Hadamard平方恒等。原signed roots在j(p+1)+4（0≤j≤p−5）为单位，仍未证明径向除p首位的无限非零。[精确校验器](checks/check-r25-weight-four.mjs) 及[独立复跑输出](checks/r25-weight-four-certified-output.txt) 同时保存。
+
+## R26 — 完整移动同源纤维上的真正 theta Hecke 恒等
+
+[R26 完整证明](results/R26-theta-hecke-equation-on-the-entire-moving-division-fiber.md) 保留同一实际 full-level 截面。KS自然性给 v(t_C(t))=−L_p²X_s(t)/p 和 λ_C(t)B_s(t)=L_p t_C(t)U(t_C(t))。真 T_p=0 因而给整个移动纤维的 Σ t_C U_C Fθ(t_C)=0，连同所有固定Cauchy导数的迹；延拓到 |p|^(1/M)|v|<1。四角对称仅强制部分阶为零，本恒等还杀其余允许阶。原1/s_C角和产品矩仍须另作比较。

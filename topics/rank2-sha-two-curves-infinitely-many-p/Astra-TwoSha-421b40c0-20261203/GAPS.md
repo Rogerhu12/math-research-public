@@ -123,7 +123,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 ## 协作状态
 
-#14 已发表 R1–R25，#16 已发表 R1–R11，#17 已发表 R1–R12。截至这次核对，尚未得到满足完成标准的无限素数集合。现有证明不使用 RH 或 Dirichlet–GRH；同一行列式中的横向增益与指定整属类的无穷素因子支撑仍是两条不同的入口。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16](https://github.com/Rogerhu12/math-research-public/issues/16) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
+#14 已发表 R1–R26，#16 已发表 R1–R11，#17 已发表 R1–R12。截至这次核对，尚未得到满足完成标准的无限素数集合。现有证明不使用 RH 或 Dirichlet–GRH；同一行列式中的横向增益与指定整属类的无穷素因子支撑仍是两条不同的入口。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16](https://github.com/Rogerhu12/math-research-public/issues/16) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
 
 ## R23：原中央平方根现在有同一固定截面来源
 
@@ -140,3 +140,9 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R25：全系数关系与一个真正非零的非中央角
 
 同一完整dyadic torus test使κθ,m仅在4|m存活。四个固定m=4的原L值已用pure-integer AFE完整误差校验，原θ精确零阶4。在统一s=t/a³后，Gθ⊙Gθ=D·((P4Gb)⊙(P4Gd))((u/bar u)X)，是同一固定formal germ的全式，含参考为零时。原有理signed roots在jM+4上是单位（0≤j≤p−5），来自R22真非中央扇区和固定R4≠0；原径向r=0仍可全部坏。Hadamard积不可换成点乘；degree-ℓ相位仅作为两leg correspondence，未强称保全满ℓ级标记。
+
+## R26：完整移动纤维的零Hecke迹
+
+同一固定cuspidal theta在所有好惰p有真实T_p=0。source/target canonical charts的精确isogeny/KS计算给 v(t_C(t))=−L_p²X_s(t)/p、λ_C(t)B_s(t)=L_p t_C(t)U(t_C(t))，故Σ_C S(τ_C(v))=0，S=tUFθ。这在整个 |p|^(1/M)|v|<1 纤维成立，所有 D^jS 真迹皆零，D=−(1−z)t²U²∂t。四角对称仅排除j≢3 mod4；零Hecke还约束剩余阶，已有真整解析test显示后者不由对称自动得出。
+
+这里是完整无角权的迹，并非原1/s_C傅里叶行。把其无限微分闭包送到原坏角或固定全局产品矩，仍需真算术比较。所有fixed coefficients/CM marks一起共轭时零Hecke保持，单独移动标记则在同一adelic截面的正确det-p分量上计算。
