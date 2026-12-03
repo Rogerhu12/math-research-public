@@ -107,12 +107,30 @@ function posteriorSixJetBundles(input,target,options={}){
  const Xssuu=vectorAdd(vectorAdd(vectorScale(LUU,normal),vectorScale(LU.scale(q(2)),n_u)),vectorScale(LL,n_uu));
  return {bundles:[[X,X_u,X_uu],[A,A_u,A_uu],[Xss,Xssu,Xssuu]],composed_finite_components:finite.length+12+6,scope:"C0 bounds for each explicit jet; no differentiation of a posterior radius"};
 }
-function projectDifferenceBundles(shoulder,target,translation=q(0)){
+
+function physicalMean(value,phase){
+ if(!(value instanceof Uniform))throw Error("A physical mean requires a C0 enclosure");
+ const jacobian=constant(q(1)).add(weightedDerivativeToUniform(phase,1));
+ const product=value.mul(jacobian).value;
+ const re=Array(LENGTH).fill(0n),im=Array(LENGTH).fill(0n);
+ re[LIMIT]=product.re[LIMIT];
+ // The integral is real. Charge any nonreal numerical zero coefficient too.
+ return new Uniform(new fr.Ball(re,im,product.err+abs(product.im[LIMIT])));
+}
+function projectDifferenceBundles(shoulder,target,translation=q(0),options={}){
+ const centered=options.center_physical_vertical_mean===true;
+ if(centered&&parse(translation).n!==0n)throw Error("Exact mean placement is separate from a binary display translation");
+ if(centered&&shoulder.position_posterior_is_physically_centered!==true)throw Error("A centered placement needs a paid centered position posterior");
+ let finiteVerticalMean=null;
  const targetBundles=[target.jets[0],target.jets[1],target.jets[3]].map(v=>physicalBundle(v,target.V)),normal=physicalBundle(target.normal,target.V);
  targetBundles[0][0][2]=targetBundles[0][0][2].add(constant(parse(translation)));
  const n1=vectorBound(normal[1]),n2=vectorBound(normal[2]),results=[];
  for(let j=0;j<3;j++){
   const differences=shoulder.bundles[j].map((row,d)=>vectorSub(row,targetBundles[j][d]));
+  if(centered&&j===0){
+   finiteVerticalMean=physicalMean(differences[0][2],target.phase);
+   differences[0][2]=differences[0][2].sub(finiteVerticalMean);
+  }
   // Enclose each complete vector error once, then use the operator norm 1 of
   // both orthogonal projections. This avoids counting the same C0 error twice.
   if(shoulder.posterior_vectors&&(!Array.isArray(shoulder.posterior_vectors[j])||shoulder.posterior_vectors[j].length!==3))throw Error("Incomplete vector posterior bundle");
@@ -139,7 +157,7 @@ function projectDifferenceBundles(shoulder,target,translation=q(0)){
   };
   results.push(Object.fromEntries(Object.entries(all).map(([k,v])=>[k,v.map(x=>x.toString())])));
  }
- return {jet_order:"meridian derivatives 0,1,2; each row has physical angular derivatives 0,1,2",normal_derivative_bounds:[n1.toString(),n2.toString()],bounds:results,display:results.map(row=>Object.fromEntries(Object.entries(row).map(([k,v])=>[k,v.map(x=>parse(x).num())]))),closed_surface_complete:false};
+ return {physical_vertical_mean_centered:centered,finite_vertical_mean:finiteVerticalMean?{center:q(finiteVerticalMean.value.re[LIMIT],SCALE).toString(),error:finiteVerticalMean.error().toString(),definition:"mean_u(original finite Xhat_z minus the unshifted original cone); du=(1+phase_theta)dtheta"}:null,jet_order:"meridian derivatives 0,1,2; each row has physical angular derivatives 0,1,2",normal_derivative_bounds:[n1.toString(),n2.toString()],bounds:results,display:results.map(row=>Object.fromEntries(Object.entries(row).map(([k,v])=>[k,v.map(x=>parse(x).num())]))),closed_surface_complete:false};
 }
 module.exports={Uniform,fromWeighted,constant,vectorAdd,vectorSub,vectorScale,dot,vectorBound,vectorError,
- weightedDerivativeToUniform,physicalBundle,finiteDerivative,composeTrace,posteriorSixJetBundles,projectDifferenceBundles,sqrtUp,parse};
+ physicalMean,weightedDerivativeToUniform,physicalBundle,finiteDerivative,composeTrace,posteriorSixJetBundles,projectDifferenceBundles,sqrtUp,parse};
