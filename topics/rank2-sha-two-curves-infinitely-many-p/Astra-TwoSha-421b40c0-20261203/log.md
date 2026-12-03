@@ -316,3 +316,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 21:21 台北：R59固定原Rankin投影及精确证书
 
 根全文核f09bf67e462ad4845831fd5a8fb454119189dba6及checker0d2abbbb64f8374f7aa5da5494e8a4ee475616d5。独立推导zeta regularization的−πbarv、三重误差<1.04及544/2304单位数；本地node实际运行通过两个严格有理区间（不保存可再生输出）。核BDR作者稿Prop2.1(4)与BD(3)/(14)原文、含全Euler的两个one-sided factor、(7)除容系数、原F的实际SL2强逼近、H0 torsion-Eis、Φm投影及BP、KS常数、全部relative基点和切向。R60norm native3adb17f97dd60011f6c76c42b87633c5d22b48b2，pull0fa2e5e9fee0b7054c573953dbf8667dc18392ef，一次非快进后立即rebase重推，两规则未变。
+
+
+## 2026-12-03 21:31 台北：R61原even cone椭圆配对
+
+根全文核10a40e3bf0bbd38d5499fa7ffe08b1862e7c88e2：精确CM稳定Faltings高度、Löbrich Prop3.1比较、固定Φ线丛的上下界、兄弟Tp=0关系、最高p角色与原残数的估价差及系数仅作用于点空间。原文核Fuchs–Pham Th2.2和Pila Theorems1.1/12.1（后者用于待发whole-shell补充）。同步全局GAPS为#16R39/R42和#17R27–30的真长度/通常条件，未要求h_d有界。R59 native c1552555b12a80b22244e5290bbb6f049f2f8d7f，实际pull554355de717248c133f017d946345924ebde0a95；三次非快进均即rebase重推，#17评论7379911148。目标未完成。

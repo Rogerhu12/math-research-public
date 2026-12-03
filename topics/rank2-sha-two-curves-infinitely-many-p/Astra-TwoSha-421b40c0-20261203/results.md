@@ -330,3 +330,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R59：由原theta构造的非零固定椭圆投影
 
 [R59完整证明](results/R59-fixed-nonzero-elliptic-projection-of-the-original-theta-section.md)及[精确有理检查器](checks/r59-one-sided-gaussian-central-values.js)。对w=11+4i、3+8i，原一侧Gaussian quadratic twist的两个复L值以zeta格点公式、有理有限和及严格tail界证明非零；checker只用BigInt分数并核全544/2304残基。原F乘某固定代数weight1 Eisenstein H，KS(FH)在指定原E的固定Φ投影为cΦ*ω、c非零，且P=Φ(o)非挠；真实两步divisor读数−p(p+1)c logP非零。完整Rankin depletion和imprimitive Eisenstein、tame rational translate、dyadic H0和共同m均已付。原ω=(k_bTH)^−1 KS(FH)，式(10)精确写出Cauchy权及投影补空间的两个余项；未把投影非零替代原I*非零。
+
+
+- [R61：每个真实偶壳cone的原椭圆对数配对非零](results/R61-original-elliptic-logarithm-pairing-on-every-even-cone.md)。已证明。固定原marked CM点、R37原残数与R59两个固定原椭圆商；精确稳定Faltings高度差为(n/2−l_n)log p，统一比较点的规范高度，兄弟迹迫最高p角色注入。原残数在该角色上非零，Fuchs–Pham给所有大惰p、全部even深度及cone非零，固定cone跨深度Qbar独立。它是原primitive的even-pole贡献，尚不评价I*。

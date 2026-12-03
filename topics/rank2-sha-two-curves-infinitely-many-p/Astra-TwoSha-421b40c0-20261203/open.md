@@ -151,3 +151,6 @@ R60范数补充已付全部复共轭和固定坏位预算，原角色选择仍�
 
 
 R59已给原F的真实固定Rankin椭圆投影及完整Cauchy缺陷。继续原W=(k_bTH)^−1与eΦ不交换的两relative项，或在原Π/ker(a)中构造非零归一boundary；不得以positive Rankin复L值直接替代原Gaussian central。
+
+
+R61已完成原even cone的完整非零证明。继续核整个even sphere的tame角色与原中心的不同，并推进保留原O的Cartier表达和ordinary原反圆分Robert乘积；不以单cone非零推出整sphere或I*。
