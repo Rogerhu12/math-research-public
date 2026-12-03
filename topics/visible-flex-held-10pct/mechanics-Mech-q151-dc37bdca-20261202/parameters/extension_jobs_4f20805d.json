@@ -1,14 +1,16 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Correct only the two actual cycle extrema whose source-gradient readback failed; reuse their signed accumulated source gradients. Continue the actual H010 F7.5 field to the adjacent F3.75 carrier space. Existing complete-cycle physical-quantity readback is a zero-integration supplementary operation.",
+  "purpose": "Locate the remaining adjacent-space strain error in six actual G5 fields; validate the signed K33/G3 fold center by G5; resume only the failed return120 source correction with exact loaded-source checks and a documented physical-frame replay; read the independently identified outgoing80 surface maximum without repeating the prior two peaks.",
   "source_parameters": [
     "parameters/contact_F15_nonstationary_extrema_G5_4f20805d.json",
-    "parameters/contact_held_returned_physical_readback_4f20805d.json",
-    "parameters/amplitude_H010_K41_F3p75_job_4f20805d.json"
+    "parameters/contact_h020_compliant_free_returned_archive_4f20805d.json",
+    "parameters/amplitude_K49_K57_G5_meridian_fields_4f20805d.json",
+    "parameters/fold_source_K33_G5_from_signed_G3_4f20805d.json",
+    "parameters/contact_F15_h060_surface_peak80_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-return120-source-correction",
+      "name": "contact-F15-return120-strict-frame-source-recovery",
       "script": "contact_F15_physical_peak_correct_4f20805d.py",
       "args": [
         "--cache",
@@ -29,39 +31,16 @@
         "270",
         "--state",
         "return_120",
+        "--frame-recovery",
         "--held-read-plan",
-        "{task}/parameters/contact_held_returned_physical_readback_4f20805d.json",
+        "{task}/parameters/contact_h020_compliant_free_returned_archive_4f20805d.json",
         "--held-read-plan-sha256",
-        "286ecd920728d8f445495e646d856e75c524b675dfadf8c12bd8598087d9a3df"
+        "16506a96c6f4d920bcadf35d160261135cea81a7d67ed83ba762be0b0bf8b32a"
       ]
     },
     {
-      "name": "contact-F15-outgoing90-source-correction",
-      "script": "contact_F15_physical_peak_correct_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--parent-plan",
-        "{task}/parameters/contact_F15_nonstationary_extrema_G5_4f20805d.json",
-        "--parent-plan-sha256",
-        "08edca1f86a8b96bcced8b5052a1886e306fd096f65dd3f774b8b10462bb2c0d",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--state",
-        "outgoing_90"
-      ]
-    },
-    {
-      "name": "source-H010-phase5-K41-F7p5-to-F3p75",
-      "script": "amplitude_phase_spacing_successor_4f20805d.py",
+      "name": "read-H060-K49-K57-G5-meridian-locations-three-anchors",
+      "script": "amplitude_G5_meridian_profiles_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -70,13 +49,49 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_branch_source_H010_phase5_4f20805d.json",
+        "parameters/amplitude_K49_K57_G5_meridian_fields_4f20805d.json",
         "--plan-sha",
-        "d4de1a302f09263de1d4b0891358d37ea15cad59d0b743a629fc8ed5c9ab4e31",
-        "--producer",
-        "47060890303/1/source-H010-phase5-K41-F15-to-F7p5/15697038470/da4d67228fbdaa91d626e01cd0132052cdec7d99274a09ee99944113fc9bacd5",
-        "--max-steps",
-        "60"
+        "6d781bfadb33ab56c2ef9b0b4cb1a22e860f550c324cb69265af6c3f9b969450"
+      ]
+    },
+    {
+      "name": "fold-source-a90-K33-G3-to-G5-actual-center",
+      "script": "fold_source_saved_center_step_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_K33_G5_from_signed_G3_4f20805d.json",
+        "--request-sha",
+        "3b72e5ab1b8591771cc0394f18d2cd56711d787732ebdc920d67c3d6e46efc52",
+        "--minutes",
+        "250"
+      ]
+    },
+    {
+      "name": "contact-F15-outgoing80-true-surface-peak-source-read",
+      "script": "contact_F15_physical_extrema_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--observed-cycle-peak-plan",
+        "{task}/parameters/contact_F15_h060_surface_peak80_4f20805d.json",
+        "--rule",
+        "g5t512",
+        "--tile-rings",
+        "4",
+        "--save-every",
+        "64",
+        "--minutes",
+        "270"
       ]
     }
   ]
