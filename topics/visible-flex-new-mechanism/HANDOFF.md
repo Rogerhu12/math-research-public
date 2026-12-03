@@ -12,34 +12,34 @@
 
 ## 完成门与完整记录
 
-同一闭连通M全时C²连续嵌入；D=diamF0，全O3+平移δmat≥.3D且δE>0；全时reach≥.1D；一个固定g全M×时间Gram≤1e−6，再同g/参数/时间精化至机器/solver容差；若干完整mesh各<5MB、明确严密差距。全过再接.5D/最大比例。尚未完成，不停止。
-root官回读/独审/main/小时pull；cap真实宽桥与正盘；global全g/单片球/永久GAPS/README18；exact周期hairpin全帽。GAPS v27（4ef3d7e2原稿）；18:06重查issue18/19未见新完成例。
-[本次前状态](notes/2026-12-03-state-before-two-point-neighborhood-tests-and-the-broad-cap-material-obstruction.md)完整保存#14响应、三README、早前所有来源并串接旧HANDOFF。active log-2026-12-03-2.md。已付科学只恢复，不重跑。
+同一闭连通M，全时C²连续嵌入；D=diamF0，全O3+平移δmat≥.3D且δE>0，全时reach≥.1D；一个固定g在全M×时间Gram≤1e−6，再同g/参数/时间加密到机器/solver容差；若干完整mesh各<5MB且明确严格差距。全过再接.5D/最大比例。所有当前候选仍未同时完成。
+root官回读/独审/main/小时pull；cap真宽桥/正盘，global单片球全g/README18/GAPS，exact周期hairpin真非圆帽。GAPS v28原稿ade26d4c，根已全文核跨题R9032/36/37；bf5e现全相<.171259，母题数值完成不能转作本题30%。
+[本轮前全文状态](notes/2026-12-03-state-before-the-new-latitude-and-flow-bridge-receipts.md)串接全部旧HANDOFF、49/43/7c8、#13–16和三README身份。active log-2026-12-03-2.md，全部已付科学只恢复不重跑。
 
-## 宽桥：同一完整正盘＋真实空间纬圈
+## 单真扫片球：第17实际新纬圈，接着释放整腰速度
 
-[精化盘接缝lift](notes/2026-12-03-47159232099-the-same-accepted-wide-bridge-with-the-refined-polar-trace.md)：47159232099/job144441734687，triggerbda408ce，src050542/cfg19ba7524/wfb8b8f05a，0ODE/0fit。仅6−8+3延长新旧盘差；真保护圈维持六jet，五图f7f60d24/3dfcf0c9/52ae423e/8059b256/4f781b8d、art15751384326/46121507/8dd19ad5。common .149631518/phase .347026075/κ5.539748666，Dlow3.043330702，824纬圈2jet未越必要10/D，最紧t1.475054821的下界3.283210077。浮点Frenet11.17/11.03不是严排。
-[第一S,b实空间步](notes/2026-12-03-47163542843-the-first-spatial-latitude-velocity-step-on-the-retained-polar-bridge.md)：47163542843/job144457287496，trigger7ddcb086，core9b0d1e8/srcb2efd640/cfgeb4a7bf9/wf9d3c2838。2个新38841×640系统、8真实幅，首半幅选入，二轮全拒；0旧PDE/fit。common .137727936/phase .319270610/κ5.203447922，Dlow3.043316366、flow .036206959；同一个有限角钟全θu≥.66419139。S速度幅.232067、b幅2.255159。
-已存state7859B/7c8de9c544ba05b4313c8c485f50d1a69183642d9753db6e04def5a259f26b9b；5图17b29776/00dce95e/0bc4ccd6/7ba3873e/b468463a，summary18215/3265e8ea，art15754574734/102552323/ccb8d4d7；外158047874371含157297293576ns。新t1.475圈必要二阶3.293025469已高于10/Dlow；各幅和坏方向保全，不能以某轮拒绝推全空间无解。
-[整环S,b充要式](results/R938-the-normal-velocity-and-curvature-of-all-latitudes-determine-a-common-rotational-metric.md)与[仅两jet的全reach门](results/R938-two-spatial-two-jets-of-a-material-latitude-test-the-global-rolling-radius.md)：S=|V|²、b=C·V各圈角常，才可改材角为共同旋转g；角primitive的FFT读数不自动是单一有限钟。全内外法球给r²|Ni−Nj|²+2r|d·(Ni+Nj)|≤|d|²；同圈常c/双法号可用整数全箱＋2SAT。
-[两代90组严格二阶盒](notes/2026-12-03-47166003050-opposed-balls-exclude-positive-width-material-latitude-jet-boxes-on-both-returned-bridges.md)：47166003050/job144466146468成功；reader1581b74b/core8f16495b/graph e93caadf/cfgef82695f。112位整数有向全箱。最大盒(1e−4,1e−3,1e−2)下，两代t1.3及7c8的t1.368214对P/.30/.28全24箱排除；t1.526619全未决。保双极±1.41即D≥2.82，故.28列无需额外径点盒。summary35929/26b55147，art15756286915/422923/87f23eae；外16569168317含15996015016ns。未证母图自动落盒。
-[真正盘a≤.5](results/R938-the-registered-positive-polar-disk-is-embedded-and-transverse-to-the-thickness-flow-through-a-half-unit-of-meridian.md)：同唯一W,c/P=.37/H=1.41，投影全盘凸/嵌入、κ<3.172、R<1.497、全±.306加权流支持>.0005。原rim<.377故真外延>.123；有限513f盘与新接缝仍须独付误差。[加权流图桥](results/R938-an-embedded-hard-ended-annular-bridge-in-the-coordinates-of-the-thickness-flow.md)已证全C²硬领/嵌入及一jet流、二jet曲率约束；新桥首发449280d3/corea71a419a/cfgf0ffd647/wf4428d024，释放t1.3/1.368至a≈.4866，等官返全形检验。
+[第15](notes/R938-one-transported-waist-patch-on-the-fourteenth-physical-radius-sphere.md)在3号完整实体保真扫片，四轴材差.950605632，真片636点六导差≤2.84e−15。原3号细κ3.415343635/support .311773995/R1.463267349只是有限采样。
+[第16](notes/R938-arclength-nearly-attains-the-fixed-leaf-obstruction-on-the-registered-sphere.md)47166561520，纯同纬角钟common .497745597距不变量下界.497745512约8.54e−8；真实径向8a26步细预算+.005052失败，勿替换基。
+[第17官返](notes/a-new-material-foliation-lowers-the-phase-obstruction-and-exposes-the-unprotected-waist-clock.md)：47170878645/job144483573940，triggera0bed6c0/src e858400c/cfg2866447a/wfb579e5ae。3个纯换叶轮及2个联合轮，全部65实际幅留存；原函数三列六导复现差2.6073e−12，0Green/ODE/旧fit。新102×112两图逐真实等s反解并重求#15六jet。纯换叶common下界.440087406，联合.431582582；每阶段对自己冻结g的误差都.771194369，峰s=.009/u=.023169在整腰硬标签，非必要真扫片。
+纯换叶独立κ3.455019778，充分曲率预算+.010881389暴露旧采样漏峰；联合κ3.418146006/support .312364983/R1.462727317，预算−.0000368926只有极小有限窗。联合位置动.00620343、纬标动.0607780，Lie1.868、全g仍远大于1e−6。
+冻结纯/联合2354/62858359、2596/a4af510c；实际新两图2745982/76cd45e0、2748227/8aa3e0fd；summary18562/b8d2c3f9，art15758236583/5388346/68951394；外25687640243含25158002934ns。阶段换g不冒精化。
+[轴长全局门](results/the-two-mirror-meridian-lengths-give-a-foliation-independent-metric-test-and-a-physical-shape-direction.md)：任何此类换叶仍需ε≥|La²−Lb²|/(La²+Lb²)，只能实形改轴长；δL=−∫f(X·N)κ ds。[真腰速校准](results/the-true-waist-meridian-speed-can-be-corrected-without-moving-its-four-markers-or-its-transported-patch.md)以s=s0[1+χ(log|s0|)(k−1)]改保护片外横速，保全腰点与真扫片，正Jac/跨腰C²已证。第18正基于a4af/8aa3联合实形加此真实新自由度与两轴长读，新增旧漏峰guard及独立新圈；0旧科学。
 
-## 单真扫片球：直接动真实半径和材料钟
+## 宽桥：旧7c8保留，整新流桥交叠峰必须真正改形
 
-平台自己的肩为47144130590/c4fed6be，原盘47141500731/3502963f；旧两整供体修补造成巨大误差，已释放。#14固定g真实48强迫响应J5534440/493a082e，finefield3495758/5c059f18、细Green371315/5f05d031；run47156786848原qmax .396917→.365667，raw Gram1.07779/κ3.26322；完整两领修补后14.25375/119.0693，不能用作达标。
-[第15单运输片真实全场](notes/R938-one-transported-waist-patch-on-the-fourteenth-physical-radius-sphere.md)：47163271624/job144456311762，triggera61fe8a9，src3b324e1c/cfg1bfcde3e/wf03a08b66；0Green/旧48/供体。6粗中0号角Jac负拒；5粗＋3细全存。3号细κ3.415343635/support .311773995/R1.463267349，相位2.165259904、任意共同g必要 .519837886，真片636点六导差≤2.84e−15；四轴材差.950605632，sweep余.029203673。1/κ与.2R只有采样.00014284窗口，r=.30不是用户必要门。
-map-0-3:2159049/e5746c40，map-1-3:7334744/dc71f41a519e5ab1c7ed3445354bb05b04d20e955c06218eca0c0a376b43baff；summary23797/00bdb066，art15755610180/32130174/c1de3606；外3005435739含2455123252ns。粗裸κ3.08487到细裸3.34011显示不可借粗格连续证。
-[第16同纬圈极限](notes/R938-arclength-nearly-attains-the-fixed-leaf-obstruction-on-the-registered-sphere.md)：47166561520/job144468143753，src4a6a15f6/cfg3af0a0e0/wf40573273。纯钟common .497745597只离同纬不变量下界.497745512约8.54e−8，κ/support/R同3号，保留此基。真径向步common .472724735，但细充分曲率预算+.005052失败，8a26仅作新方向。两开领六导0；art15757485383/22237022/a6b670ce，summary16808/b65670e5；外4956342559含4455616841ns。第17运行47170878645，e858400c/2866447a/b579e5ae：正换叶＋真径、独立新等s六导与冻结g；阶段换g不冒精化。
-[四轴与单扫片](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)及[局部q付C²修补](results/a-small-Green-conformal-factor-on-the-true-waist-patch-controls-its-registered-second-jet.md)：真平台一开片覆盖π/2扫轨，4类型非共面标给δE>0，四轴付材差>.942；原q相移未标同像。真片Δ_hq=1−e2q给dq/注册二阶O(q)，无外域dq前提；仍缺全域q趋零与全管。原#13/14的真p未被新Codazzi均值门排；有限p样条尚无同等连续证。
+[7c8实际纬速度步](notes/2026-12-03-47163542843-the-first-spatial-latitude-velocity-step-on-the-retained-polar-bridge.md)47163542843，state7859/7c8de9c5，common .137727936/phase .319270610/κ5.203447922/flow .036206959/Dlow3.043316366。原五图与全部源/两系统在该note，不能重拟旧8幅。
+[90组两jet整数盒](notes/2026-12-03-47166003050-opposed-balls-exclude-positive-width-material-latitude-jet-boxes-on-both-returned-bridges.md)47166003050：112位有向整数，最大盒(1e−4,1e−3,1e−2)中两代t1.3及7c8 t1.368214在P/.30/.28全24箱排；t1.526619全未决。保±1.41双极⇒D≥2.82⇒所需r≥.282，使.28列不需额外对径点盒。三个原成员SHA及首箱四正整数已经下一真实run零科学取出。
+[整新流桥官返](notes/2026-12-03-47171640683-the-first-full-transverse-flow-bridge-and-three-saved-integer-witnesses.md)：47171640683/job144486293099，triggeref0c80b2/source449280d3/corea71a419a/cfgf0ffd647/wf4428d024。真实L=.9782454403、R=1.4424834396，正盘离极a=.4866444714。3新起点、两19485×70满秩系统、8实幅均五图核；选2全步仅新类内部改善，κ158.194→133.364→112.949717，common .574707386/phase2.702644567/flow−.016617448，明显不胜7c8。峰t1.426976494/uπ2处于右端.0302实位置混合，也位于.0382实宽的logroom端迹退窗，不能未经拆解归咎一项。
+新cdcb7f86 state19285，五图ac93a984/587f7a48/68453162/f910f6fe/7c837ff1，summary33476/e9c28ed3、art15758527321/103230664/9ac5aadd；外113747947453含113068158764ns。本图新大盒.28仅t1.3被曲率spread排，其余四圈24/24未排，不是通过全g/厚度。
+[真盘a≤.5](results/R938-the-registered-positive-polar-disk-is-embedded-and-transverse-to-the-thickness-flow-through-a-half-unit-of-meridian.md)同W,c/.37P/1.41H：嵌入、κ<3.172、R<1.497、全±.306加权支持>.0005。有限513f盘另付误差。cap下一先在同cdcb峰分解真形曲率，再用真正(φ,η)域的ρ=logR设计，去掉原时间退窗，不重旧70列。
+[流图硬领](results/R938-an-embedded-hard-ended-annular-bridge-in-the-coordinates-of-the-thickness-flow.md)、[S,b全圈条件](results/R938-the-normal-velocity-and-curvature-of-all-latitudes-determine-a-common-rotational-metric.md)及[Hausdorff/三位置门](results/R938-a-failed-latitude-rolling-test-excludes-a-whole-Hausdorff-neighborhood-and-has-a-three-position-form.md)已根全审：真厚旋转内蕴球纬圈趋固定简单C²Γ，必有常c、真法及双侧法球；有限三点可带Peano余量。未证某母图落原盒，不得由90盒直接宣称其Hausdorff邻域已排。
 
-## 真周期hairpin：宽帽材料已被先验排除，必须换p
+## 周期hairpin：两套圆终帽均撤下，改同g不同非圆盘
 
-[整周期带](results/R938-a-periodic-shared-metric-hairpin-belt-and-two-closed-polar-receivers-preserve-all-intrinsic-distances-of-the-belt.md)与[真实关停/平袖](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)：全周期GC/空间单值性、ε>0真关负出口到K0已付；|v|≤.49带D<2.49/法管.25，新真对径材差>.828，可设计闭D≤2.50/reach≥.25。旧窄a=1/12帽投影矩>1.30对允许<.148，严格排除。
-[新宽帽的Gauss/三个向量矩](results/R938-a-broad-fixed-polar-receiver-pays-all-projected-moments-of-the-moving-closed-hairpin.md)77b5c608仍是有效normal场付款；原矩种子在平段s<.346焦化。更强[整p先验排除](results/R938-the-mean-latitude-shape-excludes-the-short-broad-pulse-before-any-spatial-fit.md)：J=mean(pℓ)，J′=p′mean n；正K圈|p″|≤B(|Ja|+B∫|p′|)。D>2.186使B<4.575，原首坡8.05却只许4.68；δ<.01任意对称S也排。整旧broad科研包7d093/498db5/66d03/b919从未首发、0计算，勿启动。固定reach紧致性＋正K图升级还给同一固定材料的严格正度量/真领误差隙，未定量到1e−6。
-exact新首设计改用Rcap=.35、rim=.21的浅球口；共同p先锁六条真实轴向/位置与三个投影矩，再过均值/正K能量、全高度、直径、面积、法球门。仅调用旧498db5的真Waist，绝不重原broad p；六轴通过仍须完整T与真实整帽。
+整周期真带/ε>0关停/平袖已付，|v|≤.49保Dband<2.49/法管.25，真材料对径下界>.828；闭设计D≤2.50/reach≥.25仍是目标。旧窄a=1/12帽投影矩严排；旧短宽p由[整圈Codazzi](results/R938-the-mean-latitude-shape-excludes-the-short-broad-pulse-before-any-spatial-fit.md)145/18>4.68严排并有固定reach正度量/真领误差隙，未定量到1e−6。宽normal场矩证明有效但T未解；旧7d093/498db5/66d03/b919科研包0运行。
+新浅圆球口S=.35/P=.21设计亦由[R927反向应用](results/R938-reversing-the-full-circular-Cauchy-data-excludes-the-shallow-round-ended-clock.md)排全部精确根：p>0、有限分段解析且|p′|=|tanh b|<1，从完整圆球边的同标X与横导反向强制初腰为圆，矛盾。已备最终4bba9bee/17215f85/efd3a8f0从未主发、0科学。六真轴/三矩付款不解除整圈约束。
+[浅口六轴必要式](results/R938-one-shallow-spherical-receiver-clock-tests-six-registered-hairpin-meridians-and-their-three-projected-moments.md)与[全角formal正常场及末轴六jet修正](results/R938-two-real-spatial-meridians-extend-to-a-registered-whole-angular-Gauss-field-with-controlled-rim-jets-and-area.md)仅保为局部代数、正规场初始化；圆口不解T。exact新取同一球面内蕴盘的不同非旋转空间实现，必须各phase自己的真实全rim X/横导，不以同一硬盘刚移冒不同Cauchy输入；全T/闭合/全族几何仍待付。
 
-## 已付恢复与先前边界
+## 保留的完整几何与恢复边界
 
-真J12 fe14ac44/平台 f328c05e分别已有D<2.98、reach≥.30、材差>.93/.942、δE>0完整族，唯自由帽共同g未付。旧73947af3 common .04430259/κ3.55760247、后7LP/10幅与4orbit全拒；邻bf5e全相位<.265125已排30%。
-Darboux46400c19、有效统一化14d3dbf0、单Green f9b9c699、加权全管b09d0697均已完整证明；无共同Hölder只有C¹,¹不能充C²限。所有当前全球实误差仍远大于1e−6，任何封口/厚度/机器精化未共同通过。
+真J12 fe14ac44/平台f328c05e已有D<2.98、reach≥.30、材差>.93/.942、δE>0完整族，唯自由帽共同g未付。Darboux46400c19、有效统一化14d3dbf0、单Green f9b9c699、加权全管b09d0697均有效；无共同Hölder仅C¹,¹不充C²限。旧7394 common .04430259/κ3.55760247及原10步/4orbit失败不得重做。邻题R9036新深域完成仅10%族，全相严格<.171259；R9037反射倾盘的c<.8倍sinΘ只是无定量Θ的真小幅，不能借其他对象倾角补30%。
