@@ -415,3 +415,80 @@ artifact `15695849882`，ZIP **86981 字节**，SHA256
 也不把未另支付的浮点评价误差算进 R293 的连续界。
 正式闭图总装继续等待同场真实接缝参数与肩证书，
 不以这一有限表替代最终闭图登记。
+
+
+## 11. 同场完整肩 trial 的有限读取与总装坐标
+
+几何支线已完成同 `6955` 原肩的 Cartesian frame 工件
+`15697753376`（run `47052684562`），ZIP SHA256
+`eb339de011025e2a7b3f3f53a62d60b33ec8f3b49c915cfe5e0dfd14cb0954ef`。
+本条仅消费它已经完成的文件，不重建 trial、不重新付 frame：
+
+| 原文件 | SHA256 |
+|---|---|
+| `cartesian.trial` | `79354b1f1695e20359c6386f6d3e3e82f09d0ccee8bd5b8912ad32cb49ddb92b` |
+| 解压 context | `d2536e6c7717ff906b25313613d853c5634a0b45663dace69ef27d314823f3a9` |
+| `frame.json` | `6fb33fdd8aba14bac44d5c4506e9e42852e76b32b379010a5ce078a8b4433340` |
+| 1182 个原证明闭格 | `d32b53b82744e91e8f61a36de78836bdc1707955458fbaf77d6d765e69ba6772` |
+
+新 `sample_registered_shoulder_trial.cjs` 逐字核对 field、context、
+原角图 support 和上述完整证书，再顺序读取原 **297** 个计算径格。
+保留 degree $8$、每格 $2$ 子格及全部 $256$ 个角频；
+正 Laurent 字的角频率是 $k$，不误读为 $2k$。
+在选定准确弧长处对原有理插值多项式作有限评价，
+再求原物理角方程 $u=\xi+\eta(s)q(\xi)$ 的单调反解。
+
+实际取 $12$ 个弧长环，包含原赤道、原 chart exit 与
+
+$$
+s_{\rm cut}=\frac{7182982917234425}{4503599627370496}.
+$$
+
+端格使用这个准确 cut，不用保存的近似末节点替换它。
+每个环附上覆盖它的原闭格 `certified_trial_to_true_position_bound`。
+最大值约 $7.142125683190183\times10^{-10}$，作为真实已有的
+trial→ODE 位置上界原样保留；它不是当前肩锥真实接缝位差，
+也不包含浮点插值、角反解或最终空间旋转的总误差。
+
+实际读取云 run `47064155611`、job `144106725854` success，
+共 **4200** 个身份、环标签、全频、五时有限评价与赤道检查通过。
+原赤道的 $z$ 在所有所查材料点逐字为零，入口没有把它再压平。
+物理角代回最大残差 $1.7763568394002505\times10^{-15}$。
+
+`data/shoulder-preview.json` 与 `data/shoulder-preview-check.json`
+的 SHA256 分别为
+
+`8da2914470e4c648dc09f570fb6d7648b0a61c8d038ccbe15e99d8951e153795`，
+
+`25e597d229c239d4d9033d5c826096d6979bbbf283a07bb696236d7ee328c843`。
+
+小工件 `held10-registered-shoulder-preview-47064155611-1`，
+artifact `15698861388`，ZIP **114252 字节**，SHA256
+
+`d019820779e497b4d5f1138dc20a6cd058da41fe30f19e9910fab741f6312ab1`。
+
+执行前 2026-12-03 08:10:51 UTC 真正 pull 到
+`7f4fc8fe8c57413800d4c499daa88d68fd141fe4`，两 README 差异为空。
+采样源 SHA256 为
+`e0c7b26954b70a53f0ba3f56317d20e2b564a6f5b2297b547454875d39878a5c`。
+
+总装源 `registered_original_family_provider.cjs`（提交 `969661d3`）
+已准备消费同场帽、此肩表以及尚待完整支付的真实肩锥 adapter。
+肩锥桥沿 $s$ 向前延伸，原锥上
+
+$$
+r(s)=r_m-\frac{s-s_m}{\sqrt{1+W^2}}.
+$$
+
+这里保留原子午线定义与准确 $s_{\rm cut}$；
+不以 $r(s_{\rm cut})$ 的包围中心建立新 cut。
+所有 $r>R$ 的锥点都交实际桥 adapter 处理，
+故若最终采用较宽的 $s$ 桥，程序也不会只在 cut 的一个窄环附近修正。
+帽及锥的共同 $d$ 由总装只加一次，原肩仍留在赤道 $z=0$。
+
+配方的准确宽度可为正有理串，也可为
+`{kind: "original_S_times_rational", factor_exact: "q", W_hex: "原字"}`，
+后者准确表示 $q\sqrt{1+W^2}$ 并绑定原 $W$ 字。
+实际 closure 必须逐字携带同一宽度表达式；
+本支持不指定最终宽度，也不登记一条尚未支付的桥。
+目前尚未产生 bf5e 完整闭图网格。
