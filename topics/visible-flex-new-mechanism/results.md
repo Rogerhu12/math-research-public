@@ -494,3 +494,5 @@
 ### 2026-12-03：完整周向精确后，另两强度量等价于两点态曲率速度行
 
 [完整证明及全Gram界](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)：令k为真实纬曲线曲率、V=Ct⊥，H=pV·k+p′、J=|V|²−1。精确消去Ctq后B_q=aH/p，注册镜轴B=0，故H=J=0等价全等距，均匀H/J界直接控制全相对Gram及rank。κ>|p′/p|时V=[−(p′/p)k±√(κ²−(p′/p)²)τ×k]/κ²；ℓ=0原两行仍定义，显式速度支退化。固定p′/p时主符号秩一幂零，不能借局部式宣称径向显式法稳定。所需仅原连续混合导数，未借竞争曲面C³。
+
+- 2026-12-03：[同形共同改善实返](notes/2026-12-03-the-whole-complement-and-six-relocated-shoulder-curvatures-improve-on-one-shape.md)，47031033761/143995657720：完整补域J3.622561→3.595945与六真肩κ同降，0法弦行。新11ff/e03d直接续全修改区，仍无全厚/同g解。
