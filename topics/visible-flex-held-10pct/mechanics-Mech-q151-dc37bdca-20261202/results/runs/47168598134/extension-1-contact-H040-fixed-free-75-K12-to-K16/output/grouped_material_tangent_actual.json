@@ -1,0 +1,108 @@
+{
+  "x_sha256": "fd1f817d3d90eef80d2d850d13d44faf906c353564332503b46a1c0175b62de2",
+  "W_sha256": "ceab81ff14652975c900401c48c2110a28c67e87b6723b03b3bfb365e04a6658",
+  "source_rule": "g5t512",
+  "operator_sha256": "5172811775928fb5e81e8afad8ae77defd81a506dfc06358870945a0a241e8f5",
+  "events": [
+    {
+      "status": "initial complete multi-block matrix checked",
+      "calibration": {
+        "blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "rings": 32,
+        "dimension": 831,
+        "allowed_dimension": 825,
+        "allowed_full_relative_Frobenius": 1.2256968033309845e-15,
+        "allowed_full_max_absolute": 5.36772435667519e-15,
+        "full_relative_Frobenius": 3.096573508591333e-16,
+        "full_max_absolute": 3.410605131648481e-13,
+        "original_full_s": 1.0169575209984032,
+        "grouped_cartesian_contraction_only_s": 0.2669770720003726,
+        "scope": "Identical complete current physical matrices before projection. The original timing includes local material derivatives. The grouped contraction timing excludes the local derivatives, enrichment contractions and action checks."
+      }
+    },
+    {
+      "status": "complete",
+      "source_rule": {
+        "kind": "source",
+        "order": 5,
+        "nt": 512,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 32,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 4275,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+            "q_first": 0.00014981595351801376,
+            "q_last": 1.9161915587412588
+          },
+          "cap": {
+            "panels": 32,
+            "nodes": 160,
+            "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+            "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+            "q_first": 0.00043245227262647077,
+            "q_last": 0.29456754772737354
+          }
+        },
+        "u_sha256": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+        "angular_weights_sha256": "1633b81b4f48eb6289e1ebc599d7915a70ce92af22b8621e271c6ab3747a7c82",
+        "radial_node_and_weight_hashes": {
+          "shoulder": [
+            "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+          ],
+          "cap": [
+            "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+          ]
+        }
+      },
+      "physical_blocks": 2218,
+      "radial_groups": 277,
+      "target_group_rings": 32,
+      "physical_dimension": 831,
+      "allowed_dimension": 825,
+      "maximum_original_block_HVP_relative": 3.3007617393594367e-16,
+      "maximum_group_matrix_action_relative": 7.690825255144004e-15,
+      "elapsed_s": 429.92953201599994,
+      "peak_process_rss_KiB": 1564812.0,
+      "first_actual_matrix_calibration": {
+        "blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "rings": 32,
+        "dimension": 831,
+        "allowed_dimension": 825,
+        "allowed_full_relative_Frobenius": 1.2256968033309845e-15,
+        "allowed_full_max_absolute": 5.36772435667519e-15,
+        "full_relative_Frobenius": 3.096573508591333e-16,
+        "full_max_absolute": 3.410605131648481e-13,
+        "original_full_s": 1.0169575209984032,
+        "grouped_cartesian_contraction_only_s": 0.2669770720003726,
+        "scope": "Identical complete current physical matrices before projection. The original timing includes local material derivatives. The grouped contraction timing excludes the local derivatives, enrichment contractions and action checks."
+      }
+    }
+  ]
+}
