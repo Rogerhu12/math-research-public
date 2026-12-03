@@ -42,7 +42,7 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 
 窄9ce腰初态D>2.858/曲率半径<.24147，初厚度失败；14ae已排固定真实口+原非负尾任何C²等距浸入。首窄XYZ的Gram.7147及参考κ²Dlower²/100>1.4136994均已归档。新的强窄肩θshort>.182、κ<4.143和旋转参考D0<2.32/reach≥.30只属对应对象，非圆闭帽仍缺。完整凸正尾仅证抽象凸实现，真rim全迹匹配不自动，见结果索引。
 
-[三镜唯一圆作用](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)已证（有真平腰时它是任何非平凡连通等距群的唯一可能），四轴点在真g的Green图恰为1,i,−1,−i；λ角波动Ω给e^Ω−1及最优共同g误差tanh(Ω/2)。旧188图的3个Green actual47061338130已完成，Ω读数.3781/.3828/.3832、共同g必要读数约.189，近腰波动未消；有限元未证连续。wrapper收据KeyError仅0solve读取补交，3场art15697492975已存。
+[三镜唯一圆作用](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)已证（有真平腰时它是任何非平凡连通等距群的唯一可能），四轴点在真g的Green图恰为1,i,−1,−i；λ角波动Ω给e^Ω−1及最优共同g误差tanh(Ω/2)。旧188图的3个Green actual47061338130已完成，Ω读数.3781/.3828/.3832、共同g必要读数约.189，近腰波动未消；有限元未证连续。wrapper收据KeyError已由47063058443纯0solve补交：summary16412/42bef7e9，原内2717191966ns；原外未回不补造。3场art15697492975与恢复art15698860289均已存。
 
 [全局正常管判据](results/R938-a-pointwise-Cartesian-two-jet-test-for-the-global-normal-tube-of-the-wide-carrier.md)：同一六jet的四个d≤二次多项式正＋角degree1＋两极分离，Gale–Nikaidô矩形P矩阵定理给全signed normal map单射/reach≥r；真腰r=.30四严格余量给某完整短领，尚未证完整新帽。
 
