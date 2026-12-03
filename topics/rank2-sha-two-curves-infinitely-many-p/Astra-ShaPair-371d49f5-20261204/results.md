@@ -72,3 +72,5 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 
 
 - [R25](results/R25-the-original-toric-whittaker-vectors-have-disjoint-support-at-three.md)及[dyadic修正补篇](results/R25-supplement-the-original-dyadic-mark-kills-the-relative-three-neighbor-correction.md)：两原共同800 toric测试在3处的Whittaker支持分别为det赋值偶/奇，故所有对角Rankin积分逐点为零，含χ3 Eisenstein。真相对度3修正虽可使局部积分非零，其完整原p-Hall轨又被2处相反号消去；改2处则换为E411/E2055，未保原usual入口。
+
+- [R26](results/R26-the-actual-split-diagonal-family-vanishes-at-the-dyadic-place.md)：对原 $(\psi\chi_a,\psi\chi_b,\psi^{-1}\chi_b)$ 的真实BSV split diagonal证明所有三变量CM分支及所有tame old向量的全局Galois类均零。Prasad的2处符号、全dyadic层的几何等变和规范余循环传播分别给完整证明；不依赖未刊Chow消失定理，也不把其他Castella三元组混同。

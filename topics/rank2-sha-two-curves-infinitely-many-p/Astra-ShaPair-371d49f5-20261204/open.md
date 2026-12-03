@@ -71,3 +71,6 @@ R24 已给两种准确而不同的读数：固定外测 r 上，以 central z0 �
 
 
 R25已排除把原两toric测试直接送入任意对角Rankin读数：3处Whittaker乘积逐点零，包括χ3 Eisenstein。四条真实度3邻修正若保所有原标记，其新角色的全ratio轨被2处相反号消去；换dyadic号则源为E411而非E137。继续的对象须避开这一具体对角模型并支付原usual约束，当前核Shimizu–seesaw四原角色。
+
+
+R26进一步排除三个原 $(u,v,v^{-1})$ 分支上的split BSV候选：其整个三变量类已证为零，而非只在一个中心零。后续须用保原四个toric角色的Shimizu构造，或Castella真正retwisted $(2,1,1)$ 指定类；两者都还须支付实际原usual非零。

@@ -1,10 +1,19 @@
 # 两条原曲线的通常群与剩余命题
 
 对 $d=137,219$，令 $s_d(p)=\dim_{\mathbf Q_p}H_f^1(\mathbf Q,V_pE_d)$，局部条件取各地 Mordell–Weil 群的 Kummer 像。由于有理点秩为二、各个 $p$-Selmer 群有限，$s_d(p)=2$ 恰等价于 $\Sha(E_d/\mathbf Q)[p^\infty]$ 有限。第一项要求
-\[
+$$
  \forall B>0\quad\exists p>B:\quad\min(s_{137}(p),s_{219}(p))=2 .
-\]
+$$
 若失败，由原曲线的奇偶性，除有限集外两个 $s_d(p)$ 同时至少为四。第一项若得证，抽屉原理给同一条曲线的无限素数集。要证明题面后两项，还须证明该条曲线几乎所有 $p$ 的 $\Sha[p]=0$，并控制余下有限个素数的整个主部。三个目标均未完成。[题面](../README.md)
+
+
+## 当前原通常接口（R23–R26后）
+
+R23已把真angular BF非零付到R16同一强辅助族。R24在固定外测惰素以central类与两原轨道配对、除reference，精确读出原 $J_{137}^{\#}\otimes J_{219}^{\#}$；另一个分歧angular首项可读全部原residual usual Selmer张量，但其扩张在辅助处不能满射原finite条件。这两个读数尚无同一全局保阶比较。R25证明直接对角Rankin在原3处测试恒零，相对3修正又被原2标记杀掉；R26证明另一 $(2,2,0)$ split三重对角候选的整个CM族恒零。正在核保留两原全部测试的Shimizu四角色构造及它的整归一化。
+
+真正已带原usual上界的独立入口仍是Castella定义6.1.2的指定 $(2,1,1)$ 类：原已知非挠点保证 $\mathrm{res}_p\ne0$，所以定理6.3.1把其非零与原usual维数二双向等价。已知两点的严格对数组合给非零向量，但没有认定指定类的比例常数非零。另一个入口是#52 R39：每个有限素集外已有足够的原惰辅助和全奇模数 $n_q$；仍需一个实际完整模符号循环 $C_q\ne0\bmod n_q$。R40/R41的已付一次Witt除法不等于这个非零。所有这些条件仍须证明在无穷研究素数发生。
+
+以下保留此前逐路线的准确对象及未闭预算，不重做已登记结论。
 
 ## 普通素数的整数范数与所缺算术下界
 
@@ -13,10 +22,10 @@
 对 $n$ 行、依次增加列秩的最早 $n$ 列，写其非零子式为 $D_{d,n}$，实际行指标为 $4i$、列指标为 $4j_s$。令 $m_{d,n}=\prod_i(4i)!\prod_s(4j_s)!$。在每个充分大的分裂 $p$、每个 $v\mid p$ 有 $v(D_{d,n})\ge v_p(m_{d,n})$。这里全阶乘的高 $p$ 幂已经由分裂处四次单位根上的下降阶乘平均无条件给出。#52 同一子式的双 Vandermonde 估计也不使用原通常群。不能把更深的普通整性再次计为 Sha 额外增益。[本会结果索引](results.md) · [#52 同一子式估价](../Astra-ShaPair-94578025-20261204/results/R2-ordinary-valuation-of-the-same-nonzero-minor.md)
 
 在一个包含两数组的固定数域 $K$ 中，取 $v(p)=1$、$w_v=[K_v:\mathbf Q_p]/[K:\mathbf Q]$，记
-\[
+$$
  E_{p,n}=\sum_d\sum_{v\mid p}w_v\bigl(v(D_{d,n})-v_p(m_{d,n})\bigr),
  \qquad e_p=\liminf_{n\to\infty} E_{p,n}/n^2 .
-\]
+$$
 去掉固定有限集后有一列正整数 $A_n\le\exp(Cn^2)$，使每个普通 $p$ 满足 $v_p(A_n)=[K:\mathbf Q]E_{p,n}$。由此 $\sum_{p\ {\rm ordinary}}e_p\log p<\infty$。甚至可只删去 $\sum\log p/p$ 有限的普通素数集合，使余下素数上 $pe_p\to0$。此处先加两原曲线再取下极限。#52 也已对此同一子式证明非负超额的 Fatou 可和界。其 Wronskian 给 $\sum_s(j_s-(s-1))=O_d(n)$，故在固定 $p$ 上，完整阶乘与其 $2V_p(n)$ 基线之差为 $O_{d,p}(n\log n)$，除以 $n^2$ 后两者给相同的 $e_p$。本会的整数 $A_n$ 保留每个有限 $n$ 的全阶乘及两个标记的精确赋值。[#52 同一子式的总预算与 Fatou 界](../Astra-ShaPair-94578025-20261204/results/R4-supplement-fourth-power-pivots-and-excess-budget.md)
 
 因而若在一个普通素数集 $\mathcal T$ 上，能从两原通常群同时坏推出 $e_p\ge b_p$，且 $\sum_{p\in\mathcal T}b_p\log p=\infty$，就排除了余有限同时坏。在固定正密度进程上，$b_p=c/(p\log p)$ 已足够。也可只在相应好指标族证明 $E_{p,n}\ge b_p n^2-o_p(n^2)$，惟须每有限组素数的指标族有无界公共指标。独立逐素选择的上极限不能相加。R68 的网格条件自身尚未推出上述任一算术下界。
@@ -62,9 +71,9 @@
 设 $Y_d$ 为原秩一带符号 Selmer 对偶在 $L[[Z]]$ 上的挠部。对每个充分大的惰素数，通常主部有限当且仅当 $Y_d=0$。这允许原全局长度 $h_d$ 任意有限，包括原 Rubin 函数中心阶超过二的情形。[原双向比较 R42](../Astra-2Sha-a091f83b-20261203/results/R42-the-original-usual-primary-corank-from-the-rank-one-signed-torsion.md)
 
 在同一条 $A:y^2=x^3-5x$ 上，两条固定模参数映射 $P_d$ 来自不同有限环面特征。取 $M=p+1$、实际首层角平均 $P_M$ 及径向端点 $x_*$。在无穷惰素数上只要一条原第二积分
-\[
+$$
  K_{d,p}(x_*)=\int_0^{x_*}(P_M\log_A P_d)\,d\log\Phi
-\]
+$$
 在特征零非零，就足以得到第一项。两参考端点已知非零。实际首壳中，两行均有非平凡惯性特征的非挠椭圆点；所需 $P_M$ 取平凡角的 germ，再作指定二次积分。非平凡特征上的 Mordell–Weil 秩不能代替该积分。首个除 $p$ 数字还依赖混合特征参数的指定提升。更弱且直接的惰支目标是在无穷多个 $p$ 上有 $Y_{137}=0$ 或 $Y_{219}=0$；两种原比较均未给出这一横向结论。[同一导子 800 上的原第二周期](../Astra-TwoSha-421b40c0-20261203/results/R67-supplement-both-original-secondary-periods-on-the-curve-of-conductor-800.md) · [提升变换公式](../Astra-TwoSha-421b40c0-20261203/results/R67-supplement-fixed-normal-function-and-divided-elliptic-norm.md) · [原第二阶的通常群推论](../Astra-ShaPair-4ec5e805-20261203/results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)
 
 R67 的基变换列有两个因子。在同一标记上，反外系数向量 $f_1-[i]f_2$ 的原 germ 恒零，原实用收缩是 $f_1+[i]f_2$。导子 $5$ 处的四次扭需与非挠参考点共同校准；具名点扭回 $E_d$ 后仍带 $\chi_5$，在导子与 $5$ 互素的高斯环类域作不分歧 Hall 迹时，该符号杀去所有奇素深度的一阶导数。实际消去该有限作用的有理扭是 $E_{5d}$。完整通常局部条件在研究位的下降保持成立；问题出在固定的 $5$ 处 Artin 特征。 [本会 R5 的角色校准](results/R5-the-actual-quartic-descent-retains-the-fixed-five-character.md)
