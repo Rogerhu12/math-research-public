@@ -1,0 +1,109 @@
+name: Visible larger bbc97128 frozen metric and released design
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-fixed-clock.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_fixed_clock.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_offwaist_saddle.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [fixed, design, saddle]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Retrieve the same actual strong whole-surface input
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          path=Path('input/wide.zip')
+          expected='386a00f3f1c2d5854b7a6b4832f360c2006893d8008ae9123628a0d7fef6e21d'
+          for attempt in range(6):
+              with path.open('wb') as f:
+                  q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15767778908/zip'],stdout=f)
+              if q.returncode==0 and hashlib.file_digest(path.open('rb'),'sha256').hexdigest()==expected:break
+              time.sleep(min(5*2**attempt,45))
+          else:raise RuntimeError('the exact strong wide input is unavailable')
+          zipfile.ZipFile(path).extractall('input/wide')
+          sha=hashlib.file_digest(Path('input/wide/wide.json').open('rb'),'sha256').hexdigest()
+          if sha!='7172666242cbf7cc4c3c5e029d1b0a74fb4d48bb66b0046eb042a5c005c75dcd':raise RuntimeError('wrong reference bytes')
+          print(json.dumps(dict(run=47194161338,artifact=15767778908,zip_sha256=expected,reference_sha256=sha)))
+          PY
+      - name: Continue the actual surface with declared metric scope
+        shell: bash
+        env:
+          ARM: ${{ matrix.arm }}
+        run: |
+          set -euo pipefail
+          D=topics/visible-flex-larger-amplitude/computations
+          REF=input/wide/wide.json
+          if [ "$ARM" = fixed ]; then
+            python "$D/bbc97128_fixed_clock.py" audit "$REF" "$REF" --per 8 --nu 208 | tee output/reference-audit.json
+            python "$D/bbc97128_fixed_clock.py" solve "$REF" "$REF" output/fixed24.json --k 24 --j 33 --steps 70 --peak .004 | tee output/fixed24.jsonl
+            python "$D/bbc97128_fixed_clock.py" solve "$REF" output/fixed24.json output/fixed28.json --k 28 --j 39 --steps 85 --peak .0025 | tee output/fixed28.jsonl
+            python "$D/bbc97128_fixed_clock.py" audit "$REF" output/fixed28.json --per 9 --nu 256 --pairs | tee output/final-audit.json
+            python "$D/bbc97128_material_orbits.py" "$REF" output/fixed28.json --nt 240 --nu 768 | tee output/actual-orbits.jsonl
+          elif [ "$ARM" = design ]; then
+            PYTHONPATH="$D" python - <<'PY' | tee output/design.jsonl
+          import json,numpy as np
+          from bbc97128_weak_cylindrical import CurvedRaw,CurvedModel,check
+          from bbc97128_sparse_free import optimize
+          raw=CurvedRaw('input/wide/wide.json')
+          opts=dict(peak=.003,collar_points=24,stream=True,gauge=0.,arc_fair=0.,cw=.65,kr=3.86,rw=1.,rb=1.29,ball_weight=8.,mirror_ball=.255,support=.254,support_weight=1.)
+          model=CurvedModel(26,35,raw.l,float(raw.tw),np.pi/2,.520,104,3,opts,raw.endcap)
+          optimize(model,model.initial(raw),75,'output/design26.json')
+          print(json.dumps(check('output/design26.json',9,256,True)),flush=True)
+          PY
+            python "$D/bbc97128_material_orbits.py" "$REF" output/design26.json --nt 240 --nu 768 | tee output/actual-orbits.jsonl
+          else
+            python "$D/bbc97128_offwaist_saddle.py" transfer "$REF" output/s0.json --k 18 --j 40 | tee output/transfer.jsonl
+            python "$D/bbc97128_offwaist_saddle.py" solve output/s0.json output/s1.json --amp .45 --height .07 --steps 45 | tee output/s1.jsonl
+            python "$D/bbc97128_offwaist_saddle.py" solve output/s1.json output/s2.json --amp .49 --height .13 --steps 55 | tee output/s2.jsonl
+            python "$D/bbc97128_offwaist_saddle.py" solve output/s2.json output/s3.json --amp .520 --height .18 --steps 65 | tee output/s3.jsonl
+            python "$D/bbc97128_offwaist_saddle.py" solve output/s3.json output/s4.json --k 22 --j 46 --amp .520 --height .18 --steps 80 | tee output/s4.jsonl
+            python "$D/bbc97128_offwaist_saddle.py" audit output/s4.json --per 8 --nu 192 --pairs | tee output/final-audit.json
+          fi
+      - name: Record actual outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          out=Path('output');out.mkdir(exist_ok=True)
+          rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Only the fixed arm retains one reference metric. Design and saddle arms change the metric. No finite sample is a global reach certificate.')
+          (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
+          print(json.dumps(data))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-clock-${{ matrix.arm }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30

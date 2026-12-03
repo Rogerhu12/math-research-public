@@ -33,3 +33,8 @@ R1304两个精确宏幅赤道仅是局部输入；固定cos16肩在|ℓ|≤.4的
 [负帽闭桥三支实际回执](notes/2026-12-04-bbc97128-joint-endpoint-continuation.md)：47192585365的free/bent/matched都已返回，末谱.33935/3.41241/1.33761，均失败。free的真实sigma.04 checkpoint artifact15766784632/state_0.04000.npz被直接续用。新源修matched平种的90度材料剪切及过早弦差；两新支只到sigma.10/.30，用两端98个真实材料点的fullE3权重下界，同时开放末端15变量、去gauge/pole正则。沿用J7（不冒称J7→J8为嵌套）、K4→5。小matched0/.02只验修复。源码及workflow已保存，待实际云输出；不再强追sigma1单负帽。
 
 两种算法的sample法弦半径都是reach上界，不能当下界；输出两端接缝近零不能代替全局同g。每获得一条真正结论即记录、普通推送。唯一当前主缺口仍是同一完整闭族的20%/10%与固定g全域精化；不断按实际输出改输入继续。
+
+
+## 宽图已返、固定g与不同输入续行
+
+[实际宽图与同g程序](notes/2026-12-04-bbc97128-wide-body-and-frozen-metric.md)：47194161338强artifact15767778908/wide.json已核SHA，真δ=.52、δ/Dsample=.20391981、κD9.92572、法弦上界/D≈.10078，但arc谱.01415744、support=.250149仍低于.1Dsample。旧曲率峰确在s=.0425的旧collar，改宽后已移至腰侧。新fixed-clock分支永用此同一文件定义g*（SHA71726662…），ABC三项与完整Jac，关闭gauge/fair、不随层更新g*；另独立自由设计/腰外鞍高支换输入。参平均g*可实现性未证。API核05b322f9a014d60751127b22b1237c3c4a64a0ae双README未变。
