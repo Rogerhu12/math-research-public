@@ -6,7 +6,6 @@ and Fractions. No FFT, sampled-frame estimate or floating comparison is
 used to pass the bound. Radial and angular refinements retain one definition.
 """
 from fractions import Fraction as Q
-from math import pi
 import numpy as np
 from flint import arb, arb_mat, ctx
 
@@ -190,6 +189,7 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
         waist=Waist(density_panels)
         A=angles_per_quarter;delta=arb.pi()/(2*A)
         max_density=arb(0);max_d=arb(0);completed=0
+        native_max=[arb(0) for _ in range(len(definition["t"])-1)]
         for first in range(0,A,24):
             nr=min(24,A-first)
             edges=[delta*i for i in range(first,first+nr+1)]
@@ -201,8 +201,9 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
             sn=[[-n*(u*n).sin() for n in k] for u in box]
             cc=[[-n*n*x for n,x in zip(k,row,strict=True)] for row in cs]
             mats=[arb_mat(rows)*matrix for rows in (cs,sn,cc)]
+            table_rows=[m.entries() for m in mats]
             for r in range(nr):
-                table=[m.entries()[r*matrix.ncols():(r+1)*matrix.ncols()] for m in mats]
+                table=[m[r*matrix.ncols():(r+1)*matrix.ncols()] for m in table_rows]
                 Huu=arb(0);J=arb(0);slope=arb(0);budget=arb(0)
                 for j,z,dt,h,p,v,pp in time:
                     col=4*j
@@ -215,15 +216,21 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
                     # Every intermediate time is bounded by the right endpoint
                     # of the increasing absolute convolution in this subcell.
                     budget+=h*slope+h*h*ww/2;slope+=h*ww
-                    max_d=max_d.max((budget/p.lower()).upper())
+                    cell_d=(budget/p.lower()).upper()
+                    max_d=max_d.max(cell_d);native_max[j]=native_max[j].max(cell_d)
                     max_density=max_density.max(ww)
                     Huu+=incH;J+=incJ
                 completed+=1
             if on_block is not None:on_block(completed,encoded_upper(max_d))
         gram=2*max_d+max_d**2
+        through=[];prior=arb(0)
+        for i,value in enumerate(native_max,1):
+            prior=prior.max(value);peak=2*prior+prior**2
+            through.append(dict(index=i,t=float(definition["t"][i]),operator_upper=encoded_upper(peak),
+                                prefix_pass=bool(peak<=arb(1)/10**6)))
         return dict(whole_periodic_time_angle=True,angles_per_quarter=A,temporal_boxes=len(time),
             density_monotone_panels=density_panels,arb_bits=bits,all_density_upper=encoded_upper(max_density),
-            d_upper=encoded_upper(max_d),whole_relative_Gram_operator_upper=encoded_upper(gram),
+            native_prefixes=through,d_upper=encoded_upper(max_d),whole_relative_Gram_operator_upper=encoded_upper(gram),
             whole_strip_Gram_at_most_1e_6=bool(gram<=arb(1)/10**6),
             immersion_by_this_budget=bool(max_d<1),embedding_certified=False,
             whole_surface_reach_certified=False)
