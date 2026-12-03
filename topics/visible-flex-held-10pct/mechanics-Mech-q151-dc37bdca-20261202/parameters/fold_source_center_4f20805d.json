@@ -1,0 +1,123 @@
+{
+  "schema": "q151-source-fold-primitives-v1",
+  "original_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "source_archive": {
+    "run": 46931697963,
+    "case": "fold-a90-K25",
+    "artifact_id": 15667028418,
+    "sha256": "7e0837b0c2b6a863ace8156a6c4ea8e82e61409a8b14496635e0019fa9bb4f49",
+    "receipt_sha256": "d8cb3f91b1f4eb47e669d4325003ec27eb0ba1e1fd79b382f8490d15db673635"
+  },
+  "frozen_geometry_and_shell": {
+    "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+    "topics/visible-flex-held-10pct/scripts/smallcut_c2_representative.py": "8b2a452ff74bb685bf0b264bce1f40d598e47d36f26a3bdc269ecac2b50aac5e",
+    "topics/visible-flex-held-10pct/scripts/smallcut_center_lift.py": "fa748d2b9459db8e66f708d4dabbf813519faa296354585d32f8aa411fcc93c3",
+    "topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/full_branch.py": "684abcf138448ace0f93830fa9d95aa525303ff964ea1877206584264c914c22",
+    "topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/physical_worker.py": "59668f4318fb3048db63095e5517bf1cdd7a02da362cef9891de9f92c89d8435",
+    "topics/visible-flex-held-10pct/scripts/resume_a1252693/geometry/phase_mesh.py": "de7b1da10738453b1d788d6cbfe2381fc60d339ff11b13b8a379a47f4d0242c1",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/metric_384.py": "3f26033f1e44126d06f23ba869e1160322a2e4ac119738feb825fac53532c666",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_cut.py": "74b026fdbfb0e7697c4aaf5f8b2b828ee00c7dbaecdf170599b86991d2af338b",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_dn.py": "76a7265e3d942f542b659504be66bada933b2c539d5c8118b1989f3331deac57",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_certify.py": "8e004b1d6c066446eb245e97ce514ad2b64804f3941f88e446f6fedc1e3abd7b",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_darboux.py": "8c27c52795663b56f2e6c737bb551dbf81c1b40d4ca63e3fb99f2a8c0493f0a6",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_closed_mesh.py": "bf7ad8ac40efeeb3b6c6f643c1e99034b7950b352dfb612f2bc692801de3157a",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_cap.py": "4116ef78872abbfc728497c11d2e67888a44ef05bec6c7257ef5d7e635699ac6",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_certificate.py": "8142ea166aabd611ae57c533e88b3ffe77ce4416c1c5b80a1c63b514a94a9fda",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/resume.py": "732b1cc170e1a0932c059984b3fdfd43c3613c1e1cfeeb0f47ebd78e0126d54a"
+  },
+  "original_PathSolver_class_sha256": "de57468c38ed227ee65b177529e53046560c577f1d01ab583d7ba65bc2a9f18a",
+  "material": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "original_grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "seed_h_mm": 0.024,
+  "C0_mm": 8.977425345094582,
+  "angle_deg": 90,
+  "initial_states": {
+    "center": {
+      "order": 1260,
+      "key": [
+        0.018754786121,
+        0.917337216912,
+        true
+      ],
+      "path": "states/e16c6686387666b29c45/3fd252d355977e81daef7131.npz",
+      "npz_sha256": "bc55e3c2bc66c7e3776feb10d0b80971633db39dd464597e73a3d4a68bd77b8b",
+      "raw_npy_sha256": {
+        "key.npy": "1f590eb82ab03ead84f2043cb361bea8879770751a378706715b4c6164be1692",
+        "order.npy": "5ff1541d25eef5980bd5fbf2df908b90ebe639899ae49ebbb33914804ee9e7ad",
+        "record.npy": "fca458d2e14b30381061648d9fe81a1828e9dd49493d51498fe1cd0d8e7d33b5",
+        "x.npy": "3bac162659ae804a79aabb4c4cb3fe3915bd927e29a25acc29ddb5e9dea7c74c"
+      }
+    },
+    "saddle": {
+      "order": 1302,
+      "key": [
+        0.01856723826,
+        0.901596377956,
+        true
+      ],
+      "path": "states/e16c6686387666b29c45/b276d05428cd67d86c40757a.npz",
+      "npz_sha256": "ae5042e081ffd1bfa76ac142bee12b9a3cb653ad24d148e3ef9494aa48575353",
+      "raw_npy_sha256": {
+        "x.npy": "47dca45fae137b74c941a3b7cd89783a8c37a0c3e954df7b7916d91cb439bc6d",
+        "key.npy": "dad115727eaad9b939215b21c27c9c7b597ba0377615e642b6f7d80fd4fa3c0c",
+        "order.npy": "bd4b1651baa4e88ef178c78f940c90775d80c3d67941badfedc5ed7a155e8a4a",
+        "record.npy": "f873d32d0871370b2b2728ee048acaedac2bb8e76d2a68c852576ef67c2b4dda"
+      }
+    },
+    "high_min": {
+      "order": 1314,
+      "key": [
+        0.01856723826,
+        0.931664602439,
+        true
+      ],
+      "path": "states/e16c6686387666b29c45/7def279bf7ed2e07e0d4b42e.npz",
+      "npz_sha256": "b3a3cbfb1bd7c62fea24cff897b8ab321aa4d58871df9c976ab7f0a14a19fb23",
+      "raw_npy_sha256": {
+        "x.npy": "7edea24b96d1017153318c76db4f2c785af4fb9f88011e92cae3182cf5e484b3",
+        "key.npy": "cc187fed7cd765271b7a1dbf29832c33bc8c7d0dcbb5727b0077b79f3298b190",
+        "order.npy": "1c7cc9757b2cccbc779ceb493854789605b00516e3807e130f87119c4fedc399",
+        "record.npy": "832fcb49dbe7441ea79373d33bdf61c2c291e4a6cb7d0ff577fa578e6acc02f0"
+      }
+    }
+  },
+  "rules": [
+    {
+      "order": 3,
+      "angular": 128,
+      "cap_panels": 16
+    },
+    {
+      "order": 5,
+      "angular": 128,
+      "cap_panels": 32
+    }
+  ],
+  "native_side_margin_N": 0.000010835282698739186,
+  "original_bounds": {
+    "h_mm": [
+      0.001,
+      1.3
+    ],
+    "C_over_C0": [
+      0.38,
+      1.03
+    ],
+    "relative_bracket": 0.01
+  },
+  "section_gate": 0.00002,
+  "fixed_section_eigen_gate": 1e-7,
+  "raw_qualification": "K25 native center is an original artifact member. The two later native lower states are separately signed in the 1273-1333 append. All source-aligned corrections are new numerical results."
+}
