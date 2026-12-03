@@ -211,3 +211,6 @@
 
 
 [真J12完整四次肩的收敛时间Taylor递推](results/R938-a-convergent-time-Taylor-recurrence-from-the-true-J12-waist-to-the-full-quartic-bridge-inlet.md)在s=t²的复盘|s|<1/5、质量角带.019给真实场范数<65；每阶是可精确递推的有限角谱。对全t≤T+.028，截尾≤65(5t²)^(d+1)/(1−5t²)，另需付有限算术和原u坐标传播。当前整桥误差远大于接口预算，尚不启动该替代算法的计算。
+
+
+[全腰至正则极的有号曲率梯度平衡](results/R938-a-signed-curvature-gradient-balance-for-a-complete-waist-to-pole-annulus.md)适用于含完整非零两端迹的同一Codazzi场。W′=2p′p〈E〉−p²K′Σ|Hk|²/[2(k²+A)²]；单位长度真腰及光滑圆度量极的W均为1。共振低频保持未除式，分段C²接缝无虚构跳项。它给真实均值缺陷的必要积分，也为指定桥的全径正根号提供可有向包围的表达；尚未对新桥声称全域正性。
