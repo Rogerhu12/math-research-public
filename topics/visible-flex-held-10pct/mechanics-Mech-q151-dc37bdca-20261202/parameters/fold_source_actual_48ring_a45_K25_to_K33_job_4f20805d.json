@@ -1,0 +1,18 @@
+{
+  "name": "fold-source-a45-actual-48ring-K25-to-K33-G3-G5",
+  "script": "fold_native_angle_actual_successor_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_source_a45_actual_K25_to_K33_4f20805d.json",
+    "--request-sha",
+    "9bc04fb9ea2f344571906b573574a2fe0afb2d232c27cf06412eb2847ac32ade",
+    "--minutes",
+    "270"
+  ]
+}
