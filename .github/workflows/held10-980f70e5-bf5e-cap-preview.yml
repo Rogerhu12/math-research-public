@@ -1,0 +1,92 @@
+name: Sample the paid bf5e cap for the registered full-family preview
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-bf5e-cap-preview.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-cap-preview-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: 8c69a3cb8810a01b5f32aebab80dcd911f7bc637
+  RULES_READ: 8c69a3cb8810a01b5f32aebab80dcd911f7bc637
+  PYTHONUNBUFFERED: '1'
+jobs:
+  paid_components_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Freeze only existing sources, without solving a field
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-cap-preview"
+        Q="$RUNNER_TEMP/bf5e-cap-preview-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+        S="$Q/$TOPIC/scripts/resume_980f70e5"
+        node --check "$S/sample_registered_cap_chart.cjs"
+        python -m py_compile "$S/prepare_registered_cap_preview.py"
+        git rev-parse HEAD > "$P/initial-checkout.txt"
+    - name: Read the completed common original fields
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/paid-bf5e-common
+        merge-multiple: true
+    - name: Read the completed own whole-cap proof and actual bridge choices
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47047430486'
+        artifact-ids: '15690814917'
+        path: ${{ runner.temp }}/paid-bf5e-whole-cap
+        merge-multiple: true
+    - name: Actually pull and check current instructions
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/bf5e-cap-preview/rules-read.txt"
+    - name: Verify paid identities, then sample the unchanged original Cartesian chart
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/bf5e-cap-preview-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf5e-cap-preview"
+        python -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- \
+          python -u "$S/prepare_registered_cap_preview.py" --scripts "$S" \
+          --current "$RUNNER_TEMP/paid-bf5e-common" \
+          --cap-proof "$RUNNER_TEMP/paid-bf5e-whole-cap" --out "$P/data"
+        mkdir -p "$P/source"
+        cp "$S/sample_registered_cap_chart.cjs" "$S/prepare_registered_cap_preview.py" "$P/source/"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-cap-preview-assets-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf5e-cap-preview
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
