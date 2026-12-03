@@ -90,4 +90,6 @@ R28已推 `e8fd78dfa270c68b10a3340138f45b57851714cb`。R29证明两原elliptic/t
 
 R29已推 `5b7ed8d5c1878b90d5fffdd226080ebad423e77f`。R30给同一径向正则单位的完整第二壳、log系数新全界和饱和类；不改变原K。R28以后issue评论待21:36 UTC secondary限流退避补发。
 
-规则差异核验后的实际 pull 主线提交：`26a2e290adbc9b1b4d03579fd1a06ee54e82bf70`（根与题面无变化）。
+R30已推 `1f3b7dade66e642c7767edde8d75f014005f6eb1`。R31完整原Hall↔MT及单一X₀(32)绝对类；该类非零推出一原usual主部为零，∞p非零仍缺。
+
+规则差异核验后的实际 pull 主线提交：`395d10a102bcaf7f7f957fffd7255e24969a8250`（根与题面无变化）。

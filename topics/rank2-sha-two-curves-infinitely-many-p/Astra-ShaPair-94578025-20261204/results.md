@@ -77,3 +77,5 @@
 - **R29（已证明，中间结果）**：[两原椭圆/theta读数的一个全局符号](results/R29-one-global-sign-for-the-original-elliptic-and-theta-roots.md)，含[原比值的局部analytic符号](results/R29-supplement-signed-original-ratios-on-local-weight-branches.md)。用真正非中央角的两套不同binomial与可比惰素CRT，把所有4倍权的平方恒等式提升成一个固定符号的Hadamard恒等式；原两secondary端点获得准确未平方比较。正则化迭代在carry-free权处选出真signed analytic germ，未给零阶统一上界或横向非消失。
 
 - **R30（已证明，中间结果）**：[原径向Miller正则单位的完整第二壳](results/R30-the-original-regular-miller-unit-at-the-second-shell.md)。归一H=(Z/X)/(1−Z^(p+1)/(p x_*))在第二壳还原为(1+λs^(p(p+1)))^−1，内喷射首非零项为−Z^(p²−1)；原log系数全k满足v_p(l_k)≥k+1−floor((k+1)/p)，k≡−1 mod p时准确饱和。保同一Φ及原secondary，未推出其非零。
+
+- **R31（已证明，中间结果）**：[原cyclotomic Robert投影的精确Mazur–Tate恒等式](results/R31-the-original-cyclotomic-robert-projection-and-mazur-tate.md)，含[同一X₀(32)绝对cycle](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md)。原惰辅助q、普通p|(q−1)的全Hall投影等于真MT元素乘显式单位、translation与inversion；原B₂是一个指定二次模符号和。137正、−219负character将两测试放入同一固定亏格一绝对同调类的两轴，非零等价至少一个原B₂非零并推出原usual Sha[p∞]=0。尚未证明无穷p有此非零。

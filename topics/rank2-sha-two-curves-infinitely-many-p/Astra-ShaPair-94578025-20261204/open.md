@@ -8,7 +8,7 @@
 
 1. **原两变量 Kronecker pivot。** R1–R4 已支付同一非零 $\Delta_N$ 的所有基线；R21 有同一 pivot 的真实平移及 moving-row预算。需从两条通常群同时无限得到此同一数的足够额外估值。R10的有限联合块及R18的首层已计作无条件。R26已给全深真张量传递，R27已给全尺度临界Frobenius指数模型与原标记weighted界；剩余深方向的总长度和usual条件在其中的投影继续。
 2. **两个原共同800 primitives。** R20补使原首位等价于同一固定germ的 $j_{d,2(p+1)}$ 单位；R24给全部权重和真正第二digit。要证明同一原 $K_d$ 在无穷p非零，或把其零条件与R28已证非零两行外积的消去上界冲突。R29已固定原elliptic/theta全局相对符号及局部analytic branch；仍须证原端点非零。R25数字square完整Smith与bad无关；其Hankel补给每固定p无穷阶尖锐值，不把这些矩阵换成R4。
-3. **原辅助素数/未平滑标记接口。** #53/#55所占Kummer、mixed Chow和辅助类工作直接协调引用；本会继续真正原tame Fourier/Weil和两曲线phase比较。非零相关平均、迭代primitive或改过标记不能代替原低投影。
+3. **原辅助素数/未平滑标记接口。** #53/#55所占Kummer、mixed Chow和辅助类工作直接协调引用；本会R31已将原p|(q−1)两二次矩精确放到X₀(32)单一绝对类，正继续该原类的无穷非消失及真正原tame Fourier/Weil/两曲线phase比较。非零相关平均、迭代primitive或改过标记不能代替原低投影。
 4. **全局解析与算术尾。** R14排除Euler全向量raw τ=0的误用，R19保留pure-angle ordinary proper-tame/wild费用。#53的标量full-tame CRT anchor是另一个对象，可复用其确证性质；strict亚纯容量仍须对同一代表证明，不能用Taylor半径或令cutoff趋∞代替。
 
 每个新公式均需保留真正标记、尺度、全部Euler因子、固定与变动量词；完整证明登记在results，未完论证留notes。当前主目标和后续“同一曲线几乎所有p的Sha[p]=0”均未完成。
