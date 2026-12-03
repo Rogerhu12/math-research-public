@@ -38,7 +38,7 @@ At radius 0.30505 the two signed sampled ball margins of the original atlas are 
 | 2 | 3 | 0.5 | 0.362520872 | 1.017770405 | 5.608508786 | 1.710875605 | 1.212894126 | yes |
 | 2 | 3 | 0.2 | 0.362854394 | 1.032963412 | 5.608508786 | 1.710875605 | 1.222756079 |  |
 
-The three exchanges in each stage used 300, 600 and 900 retained model rows from 2,478 physical sites. All six programs solved and wrote their full directions. All admission comparisons used the stated trial grids. The first accepted amplitude was 0.2 and the second was 0.5. The final three metrics and all five material charts were reread at full resolution.
+The three exchanges in each stage used 300, 600 and 900 retained model rows from 2,478 physical sites. All six programs solved and wrote their full directions. Their finite masters returned zero epigraph slack on the retained rows. The last master in each stage was not separated again at its returned direction, so zero slack gives no certificate for the complete finite inequalities. All admission comparisons used the stated trial grids. The first accepted amplitude was 0.2 and the second was 0.5. The final three metrics and all five material charts were reread at full resolution.
 
 The [workflow](https://github.com/Rogerhu12/math-research-public/actions/runs/47224526104) ran commit `a409d197ff22f51a395fb1711156dd0a0089958c`, with entry blob `e2672632a27a651e354c5f2cc3d3e7d1f726f2c0` and configuration `6ce72e71705d42fb5442662e06ecaee080023b86`. The 83,741,740,960 ns outer timer includes the 83,251,020,666 ns solver timer.
 
