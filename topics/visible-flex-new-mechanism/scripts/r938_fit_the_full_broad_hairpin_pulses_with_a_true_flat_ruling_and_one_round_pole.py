@@ -346,10 +346,10 @@ def inspect_closed(model,cfg):
     cloud=np.vstack((X[iS,iU].reshape(-1,3),polar[0][::2,iU].reshape(-1,3),cyl0[iU],cyl0[iU]+[0.,0.,.18]))
     normals=np.vstack((N[iS,iU].reshape(-1,3),NN[::2,iU].reshape(-1,3),cn[iU],cn[iU]))
     return dict(gram=extreme(gram,np.argmax),smallest_relative_metric_eigenvalue=extreme(rank,np.argmin),
-       actual_principal_peak=extreme(curv,np.argmax),two_mirror_diameter_lower=float(whole_D),
+       free_actual_principal_peak=extreme(curv,np.argmax),two_mirror_diameter_lower=float(whole_D),
        sampled_ordered_tangent_ball_ratio=sampled_ball(cloud,normals),true_cap_curvature_max=polar_k,clamped_physical_sixjet_errors=errors,
        tube_radius_upper_from_curvature=float(1/max(curv.max(),polar_k,max(w.curv(0.)[0],w.outer))),true_round_pole_z=model.height+pole_rise(),
-       physical_center_and_round_end_twist=float(np.max(np.linalg.norm(model.gap,axis=1))),
+       uncorrected_terminal_position_gap=float(np.max(np.linalg.norm(model.gap,axis=1))),
        complete_spatial_sphere='one C2 finite position, waist and polar two-jets clamped; rank/injectivity and reach need separate proof')
 
 
@@ -384,13 +384,25 @@ def main():
                 def checkpoint(y,hist):
                     np.savez_compressed(out/(tag+'-controls.npz'),controls=y,phase=phase)
                     z['accepted_iterations']=len(hist);save()
+                transferred=x.copy()
+                for factor in (1.,.75,.5,.25,0.):
+                    x=factor*transferred
+                    try:
+                        test=work.evaluate(x)
+                        if np.all(np.isfinite(test)):break
+                    except (ValueError,FloatingPointError):pass
+                z['inherited_control_factor']=factor
                 x,fit=optimise(work,x,cc['iterations'],checkpoint)
                 z['fit']=fit;checkpoint(x,fit['steps'])
                 z['radial_endpoint_moment_quadrature_residual']=float(np.max(abs(rad.ode.sol(END)[1:])))
                 z['regular_exact_flat_ruling_required']=True
                 ck=dict(cc,angles=cc['angles']*2,quad=cc['quad']+2,angle_quad=cc['angle_quad']+1,
                         rad_step=cc['rad_step']/1.6)
-                try:z['independent']=Work(sh,ck).evaluate(x,True)
+                try:
+                    held=Work(sh,ck);z['independent']=held.evaluate(x,True)
+                    dd=sh.fields(x,held.rr,held.tab)
+                    np.savez_compressed(out/(tag+'-free-field.npz'),s=held.s,alpha=held.a,U_minus_alpha=dd['A'],
+                         normal_height=dd['y'],U_alpha=dd['den'],torsion=dd['T'],controls=x,phase=phase)
                 except (ValueError,FloatingPointError) as err:
                     z.update(status='held chart failed',held_error=repr(err));previous=None;save();continue
                 save()
