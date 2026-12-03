@@ -1,0 +1,55 @@
+{
+  "schema": "q151-original-contact-release-timeout-v1",
+  "case": "contact-h020-compliant-sync-L2",
+  "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "run_id": "46926975423",
+  "job_id": 143624525628,
+  "returned_utc": "2026-12-03T06:14:57Z",
+  "artifact_id": 15692072087,
+  "advertised_zip_sha256": "381cd150e27ad945c051f11f5671f95c6ade744d69515693a7da60b12836aabc",
+  "zip_bytes": 1017058,
+  "read_small_text": {
+    "run_bytes": 3472,
+    "run_sha256": "8b5d81443383b4925c7877542897b64af21e75f989bcefccecc833eb175c944f",
+    "wrapper_bytes": 1965,
+    "wrapper_sha256": "bec7de39cd879f232d6f029168f52aa7d70766e66272e93d3fea1a07d5d1e278"
+  },
+  "official_payloads": {
+    "contact_run.json": {
+      "bytes": 1965,
+      "sha256": "bec7de39cd879f232d6f029168f52aa7d70766e66272e93d3fea1a07d5d1e278"
+    },
+    "cycle.json": {
+      "bytes": 561677,
+      "sha256": "25eb2e64b6b7c6752a710019993138fb4bda1aff24d8388407c4536d86cae90d"
+    },
+    "states.npz": {
+      "bytes": 859891,
+      "sha256": "f1ecc922f4bc67c209f3d10d05e165388c5bfa4b042129fb7987ec265e342904"
+    },
+    "trace.csv": {
+      "bytes": 166707,
+      "sha256": "2d1df4693988403c7affc5d505acca87b1f82cb07bdc2b14e086cc661dc988a3"
+    }
+  },
+  "loaded_count": 145,
+  "releases_saved": 1,
+  "independent_readbacks_returned": 0,
+  "large_sources_opened_by_this_receipt": [],
+  "new_equilibria": 0,
+  "source_status": "time budget exhausted",
+  "stage": "cycle",
+  "remaining_loading_solves": 0,
+  "release_plan": "Construct only from the signed energy maximum, amplitude minimum and first 45/90/360 degree rows; skip the archived release, then apply the original independent readback.",
+  "grid": [
+    16,
+    128,
+    12,
+    8
+  ],
+  "contact": [
+    48,
+    1536,
+    128
+  ]
+}

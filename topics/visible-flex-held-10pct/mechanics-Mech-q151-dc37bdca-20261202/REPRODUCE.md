@@ -717,3 +717,23 @@ python scripts/amplitude_returned_continuations_4f20805d.py --cache "$Q151_CACHE
 恢复入口只接受真实上一作业 `--resume RUN/ATTEMPT/CASE/ARTIFACT/SHA`；完整子阶段按签名跳过，不把同名未核输出算完成。G3折点当前截面余力3.32e−15、幅反力2.17e−10N、曲率3.50e−10N/mm仍只是一空间/一规则；满幅K21→25膜能差17.94%，空间门尚未过。所有本批新求解与谱在本次准备时未运行。
 
 此外，本批原字节接收已完成的D150三小表、参数、D150与h080两份数组审计，以及F90已完成G3/G5固定路径小回执。前者各核324 NPZ/972原数组，后者完整436/742块；两者均零次新平衡。四张新PNG继续引用实际run路径，不通过API下载或重新画图。SOURCE_MANIFEST已由真实publisher合入16–22回执，9旧键相同、4新键无冲突；本批新增来源另由发布时插入。[正式接收与输出SHA](results/D150_H080_archive_returned_4f20805d.json) · [F90读场与其余缺口](results/F90_source_span_returned_4f20805d.json)
+
+### 11.31 第十九计算批：真实释放断点与F90必要读场（4f20805d）
+
+活动请求与 `parameters/extension_jobs_4f20805d_nineteenth.json` 同字节，只有两项；第十八批正在执行的五项保持原身份。
+
+h020弹性指距同步端run46926975423/job143624525628在06:14:57 UTC返回145加载态和1释放态，工件15692072087、ZIP `381cd150e27ad945c051f11f5671f95c6ade744d69515693a7da60b12836aabc`。第四父适配先在runner内核完整ZIP、原145加载与已存1释放的全部六组数组、元数据和生产顺序。只从原能峰、幅谷及45/90/360°选择行构造原释放集合，已有释放跳过；不猜剩余条数，不访问不存在的第145加载角。已存释放只在原坐标重读能量和余力，不重求。前三个父参数逐字段未变。
+
+```bash
+python scripts/contact_resume_h020_4f20805d.py --case contact-h020-compliant-sync-L2 --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT/h020-compliant-sync-release"
+```
+
+原全部释放及独立场完成后，同一job调用 `contact_complete_small_4f20805d.py`，从本地大cycle/NPZ/读场形成小JSON/CSV，逐态x、双指位移、镜像记录与独立场哈希对应。它给整圈峰值、分能、六应变、手指力/面积/行程、上下力矩、去返功、同角差、逐释放结果及原/严格门；每输出实际检查小于100KB。独立再用时仅运行 `python scripts/contact_complete_small_4f20805d.py --out 已完成目录`，零次新积分和平衡。本次准备只读原3472/1965B小签收，未通过API读取或切片大cycle/trace/NPZ。
+
+F90唯一新读场先执行制造解、Gram和恢复自测，再核原位移ZIP和已成G5积分ZIP。128角仅新增首连接尾部31/32、63/64、127/128、255/256、511/512五点，并以两端和界核身份；256角读首连接22点及零幅端。其余24连接不重积分。协变Gram按相同源一阶导分别用float64/longdouble读实际误差；原等距恒等式的膜能0、原浮点膜/弯与新浮点结果分列，保留原2%和严格参考上界门。每8块JSON摘要及NPZ可跨runner恢复，两者均符合既有工件上传列表。
+
+```bash
+python scripts/F90_source_targeted_4f20805d.py --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT/F90-targeted" --minutes 90
+```
+
+只在两级实际齐备后生成 `F90_targeted_comparison_4f20805d.json`；中断保留真实前缀，不填结果。该脚本不求平衡，不把固定场路径当成全空间最小能曲线。[实际父、误差与恢复](notes/F90_SOURCE_TARGETED_4f20805d.md)
