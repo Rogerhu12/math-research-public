@@ -122,7 +122,9 @@ def run(a,tmp):
     for n,h in report['inputs']['source_files'].items():
         if v1.sha(Path(__file__).with_name(n))!=h:
             raise ValueError('Use the solver revision which defines these coefficients: '+n)
-    shell=nested.make_shell(a,doc,a.K)
+    shell=nested.make_shell(a,doc,17)
+    if a.K!=17:
+        shell=nested.nested_shell(shell,a.K)
     shell._geom=v1.Q151Geometry.from_cache(a.cache)
     solver=v1.PathSolver(shell,nested.SimpleNamespace(maxiter=0,stationarity=v1.GATE))
     D=solver.control(90.,True)[6]
@@ -250,6 +252,7 @@ def run(a,tmp):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--summary',nargs='+',type=Path)
+    p.add_argument('--available-levels',default='17,21,25',help='For a native-start collection use 21,25 when freezing independent spectrum checks')
     p.add_argument('--make-jobs',action='store_true',help='Generate six exact spectrum cases for a returned, SHA-identified producer')
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--base',type=Path,default=Path(__file__).resolve().parent.parent)
@@ -269,10 +272,13 @@ def main():
         fields=(a.producer or '').split('/')
         if len(fields)!=5 or any(not fields[i].isdigit() for i in (0,1,3)) or len(fields[4])!=64 or any(c not in '0123456789abcdef' for c in fields[4]):
             p.error('An actual run/attempt/case/artifact/zip-sha256 is required to freeze the spectrum batch')
+        available=tuple(map(int,a.available_levels.split(',')))
+        if available not in ((17,21,25),(21,25)):
+            p.error('Available complete equilibrium levels must be 17,21,25 or 21,25')
         jobs=[dict(name=f'full90-source-tangent-K{k}-G{order}',script=Path(__file__).name,
                    args=['--cache','{cache}','--grid-dir','{grid}','--out','{out}','--producer',
                          a.producer,'--K',str(k),'--order',str(order),'--minutes','270'])
-              for k in nested.LEVELS for order in (3,5)]
+              for k in available for order in (3,5)]
         a.out.parent.mkdir(parents=True,exist_ok=True)
         v1.save(a.out,dict(schema='q151-full90-source-tangent-job-list-v1',producer=a.producer,jobs=jobs))
         return

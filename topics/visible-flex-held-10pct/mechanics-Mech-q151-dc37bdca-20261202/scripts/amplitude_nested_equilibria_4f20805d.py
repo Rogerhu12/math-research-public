@@ -1,5 +1,6 @@
 """Continue the registered 90-degree full-amplitude K17 minimum in nested K21/K25 spaces."""
 import argparse
+from copy import copy
 import gc
 import hashlib
 import json
@@ -12,7 +13,7 @@ from scipy.linalg import eigh
 
 import amplitude_radial_equilibrium_4f20805d as v1
 import amplitude_radial_refine_4f20805d as v2
-from q151_ritz import L, R
+from q151_ritz import Basis, L, R
 
 
 K17_DIGEST = 'e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9'
@@ -29,6 +30,31 @@ def make_shell(a,doc,degree):
     return v1.FreeShell(a.cache,48,128,degree,5,.6,scale=doc['scale'],
                         angles=doc['raw_angles_deg'],grid_dir=a.grid_dir)
 
+
+
+def nested_shell(old,K):
+    """Only the Cartesian harmonic truncation changes. Share the immutable material arrays."""
+    shell=copy(old)
+    shell.K=K
+    shell.s=copy(old.s)
+    shell.s.K=K
+    shell.basis=Basis(old.grid,old.s.mask,K,old.M)
+    shell.basis.extra=list(old.basis.extra)
+    shell.s.basis=shell.basis
+    shell.size=shell.basis.size+len(shell.basis.extra)
+    shell.s.size=shell.size+2
+    shell.s.xrest=np.zeros(shell.s.size)
+    shell.s._last=shell._reference=None
+    shell.gauge=shell.pose_rows(shell.registration_weights,shell.grid.yr[0])
+    u=shell.grid.u
+    er=np.column_stack((np.cos(u),np.sin(u),np.zeros_like(u)))
+    rows=[]
+    for trig in (np.cos,np.sin):
+        force=np.zeros_like(shell.grid.y0[0])
+        force[shell.rings]=er*(2*trig(2*u)/(len(u)*len(shell.rings)))[:,None]
+        rows.append(shell.position_adjoint(force))
+    shell.observables=np.asarray(rows)
+    return shell
 
 def write_x(path,x,contract,iteration):
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -209,9 +235,17 @@ def run(a,tmp):
     rules=[v1.RadialRule(geom,*spec) for spec in v1.RULES]
     original=make_shell(a,doc,17)
     original._geom=geom
-    original_solver=v1.PathSolver(original,SimpleNamespace(maxiter=0,stationarity=v1.GATE))
-    x,origin=restore_k17(a,doc,archive_parent,source,ref,original,original_solver,rules)
-    del original_solver
+    if a.native_start:
+        if a.seed or a.recover_missing:
+            raise ValueError('Native-start mode excludes exact-field recovery options')
+        x=archive_parent
+        origin=dict(method='independent K21 solve from original signed native K17 seed',
+                    initial_x_sha256=v1.digest(x),accepted_K17_comparison_x_sha256=K17_DIGEST,
+                    physical_branch_identity='unresolved across the different K17 initial fields')
+    else:
+        original_solver=None if a.seed else v1.PathSolver(original,SimpleNamespace(maxiter=0,stationarity=v1.GATE))
+        x,origin=restore_k17(a,doc,archive_parent,source,ref,original,original_solver,rules)
+        del original_solver
     proof=dict(source=source,original_corrected_x_sha256=K17_DIGEST,source_root_SHA=v1.sha(a.base/'results'/K17_OBS),
                recovered_seed=origin,native_model=doc['provenance']['script_sha256'],inputs=provenance['input_sha256'],
                source_files={name:v1.sha(Path(__file__).with_name(name)) for name in (Path(__file__).name,
@@ -220,16 +254,18 @@ def run(a,tmp):
                natural_C_mm=doc['C0_mm'],ring_q=original.grid.q[original.rings].tolist(),stationarity_gate=v1.GATE)
     levels=[dict(K=17,x_sha256=K17_DIGEST,fine=ref['G5'],coarse=ref['G3'],radial_pass=True)]
     out=dict(schema=SCHEMA,inputs=proof,complete=False,levels=levels,space_comparisons=[])
-    write_x(a.out/'states'/'K17_exact.npz',x,signature(proof),0)
+    first_name='K17_original_native.npz' if a.native_start else 'K17_exact.npz'
+    write_x(a.out/'states'/first_name,x,signature(proof),0)
     result=a.out/'nested_full90.json'
     v1.save(result,out)
     for K in (v for v in LEVELS[1:] if v<=a.to_K):
-        shell=make_shell(a,doc,K)
-        shell._geom=geom
+        shell=nested_shell(original,K)
         embedded,tr=transfer(original,shell,x,row)
         del original
         gc.collect()
         solver=v1.PathSolver(shell,SimpleNamespace(maxiter=0,stationarity=v1.GATE))
+        shell._reference=None
+        shell.s._last=None
         contract=signature(dict(proof=proof,K=K,previous=tr['old_x_sha256'],embedded=tr['embed_x_sha256']))
         coarse=v1.SplitQuadrature(shell,rules[0],not a.stream)
         y,hist,state,rng=relax(a,shell,solver,coarse,row,embedded,K,contract)
@@ -245,6 +281,7 @@ def run(a,tmp):
                    coarse=lo,fine=hi,adjacent_2pct=metrics,all_six_quadrature_metrics_2pct=all_pass)
         level['radial_pass']=v2.material_gates(level) and all_pass is True
         cmp=reduced_comparison(levels[-1],level)
+        cmp['initialization']=('independent original-native seed; branch correspondence must be checked separately' if a.native_start and K==21 else 'continuation from the preceding corrected state')
         levels.append(level)
         out['space_comparisons'].append(cmp)
         v1.save(result,out)
@@ -270,6 +307,7 @@ def main():
     p.add_argument('--archive',type=Path)
     p.add_argument('--seed',type=Path)
     p.add_argument('--recover-missing',action='store_true')
+    p.add_argument('--native-start',action='store_true',help='Start K21 from the original signed native K17 state; reuse only the accepted K17 comparison receipt')
     p.add_argument('--to-K',type=int,choices=(21,25),default=25)
     p.add_argument('--max-steps',type=int,default=50)
     p.add_argument('--stream',action='store_true')

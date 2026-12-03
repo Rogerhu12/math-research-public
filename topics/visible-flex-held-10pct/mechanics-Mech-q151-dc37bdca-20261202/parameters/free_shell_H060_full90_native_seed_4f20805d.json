@@ -1,0 +1,39 @@
+{
+  "schema": "q151-H060-full90-independent-K21-continued-K25-v2",
+  "source": {
+    "corrected_K17_x_sha256": "e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9",
+    "reference_source_run": "46931697963",
+    "reference_artifact_id": 15645460880
+  },
+  "K": [
+    17,
+    21,
+    25
+  ],
+  "M": 5,
+  "native_grid": [
+    48,
+    128
+  ],
+  "coarse_and_fine": "same 855 source shoulder spans, G3 at 128 angular samples and 16 cap panels; independent G5 at 128 and 32 cap panels",
+  "policy": "Use the official native K17 90-degree full state to initialize an independent K21 solve, and use the accepted source-aligned K17 receipt as comparison data. Continue K21 to K25 from the saved K21 field. Leave K17/K21 branch correspondence open unless established separately.",
+  "jobs": [
+    {
+      "name": "source-H060-full90-native-seed-K21-K25",
+      "script": "amplitude_nested_equilibria_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--native-start",
+        "--to-K",
+        "25",
+        "--max-steps",
+        "50"
+      ]
+    }
+  ]
+}
