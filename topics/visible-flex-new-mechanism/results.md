@@ -498,3 +498,5 @@
 - 2026-12-03：[同形共同改善实返](notes/2026-12-03-the-whole-complement-and-six-relocated-shoulder-curvatures-improve-on-one-shape.md)，47031033761/143995657720：完整补域J3.622561→3.595945与六真肩κ同降，0法弦行。新11ff/e03d直接续全修改区，仍无全厚/同g解。
 
 - 2026-12-03：[两独立物理镜轴与共同径向材料](results/R938-clamped-mirror-arcs-and-an-exact-two-moment-test-for-their-common-radial-metric.md)：有界单向转弯的精确弧锥，严格内部正钟构造、共享p的线性Volterra与两个矩、早晚容量必要/充分分界，端率两jet匹真实pℓ。完整角延拓和全厚仍待真实输入。
+
+- 2026-12-03：[首joint全修改区后态](notes/2026-12-03-actual-joint-poststate-exposes-new-shoulder-curvature-short-chords-and-marked-second-modes.md)，38真二jet块和89,553,106有向对揭示六选点外的κ/弦恶化；同新H的J与双rim力已存，接全30145点共同优化，全部题标仍未过。
