@@ -1,0 +1,30 @@
+{
+  "schema": "q151-F15-K12-source-G5x512-two-real-ritz-parents-v1",
+  "run": "47057163366",
+  "job_id": 144083382005,
+  "source_sha": "117174afec5679f54206d11ace3be1eae2eb7f20",
+  "case": "contact-F15-angular-strict-recovery-two-parents",
+  "receipt_path": "results/runs/47057163366/extension-1-contact-F15-angular-strict-recovery-two-parents/run.json",
+  "receipt_sha256": "ac75587d88b256e07c975a4ced34012ff3207cc588c6e5c4ba9808720e686a3f",
+  "artifact_id": 15696870862,
+  "zip_bytes": 72720,
+  "zip_sha256": "11f65a37bde6927838df845a2617d05d4a878b66bf3d81c10cfb2de2285e966e",
+  "pair_sha256": "f55d957e69c4fc6035fa8f977d63a5bacb5df77844dd6d36b9dbfcad61674fce",
+  "angular_wrapper_sha256": "77661d44949d1ed5a9505c7ae775b67ad95e3a08712ac153824edf8804bd56bd",
+  "angular_driver_sha256": "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73",
+  "upstream_G5t256_plan_sha256": "cf04a64a87a91a3135a8c28b30716fe82713ee06bdeae2b402da4532243c2cef",
+  "parents": {
+    "increasing": {
+      "endpoint": "increasing/completed/3c7e9ecb17cc92e9767672fca0cd7ba1a9ea7e3855e0b1d49941a44ae1d0bba2.npz",
+      "endpoint_sha256": "3c7e9ecb17cc92e9767672fca0cd7ba1a9ea7e3855e0b1d49941a44ae1d0bba2",
+      "x_sha256": "3941922afcfab1c041aa0346a3c81f892797c684729472fe864a19da384d0a39",
+      "summary_sha256": "14d6f93e23a2cd9556f2bf26d847b6050d438d6509cd6d58323a3bacddc51617"
+    },
+    "decreasing": {
+      "endpoint": "decreasing/completed/af9b4d0906756f0001499bbae06f9a30c0698883cfafb19090c1ed31c80a2d23.npz",
+      "endpoint_sha256": "af9b4d0906756f0001499bbae06f9a30c0698883cfafb19090c1ed31c80a2d23",
+      "x_sha256": "6d408415699b3e19ba12614f218fdc021cf06f0184e06cb21dbfc71409265e4e",
+      "summary_sha256": "cfad5096f10e70399865a9e2c9bb9c8e2a70365f4c81d208c4872d6e62501bca"
+    }
+  }
+}

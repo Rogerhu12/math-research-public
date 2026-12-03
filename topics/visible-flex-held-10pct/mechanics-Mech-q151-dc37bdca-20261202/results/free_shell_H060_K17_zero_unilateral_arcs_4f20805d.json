@@ -1,0 +1,171 @@
+{
+  "schema": "q151-K17-zero-field-entire-angle-arc-4f20805d-v1",
+  "x_sha256": "1a290928d6451331132c3121158081f59a9df527784c87361b38f31baa9fa62f",
+  "parent_npz_sha256": "785ab93f07d304272248baa1738e62370af9d7db1917265cff2c48529d8f7f75",
+  "canonical_reactions_N": [
+    [
+      -9.167770649646615,
+      -7.029099524658022e-15
+    ],
+    [
+      -9.167770663115228,
+      6.175615574477433e-16
+    ]
+  ],
+  "relaxed_forces_N": [
+    [
+      -9.167770048205032,
+      -4.8433479449272454e-15
+    ],
+    [
+      -9.167770051067698,
+      -6.248473960468459e-15
+    ]
+  ],
+  "adjacent_rule_force_discrepancy_N": 1.3468612891645e-8,
+  "basis_error_bounds_N": [
+    0.0000054303559178983,
+    0.0000054198671854263
+  ],
+  "uniform_observed_allowance_N": 0.0000054438245633604,
+  "projected_double_fixed_L2_by_rule": [
+    2.3757585097940288e-7,
+    2.3711697308105004e-7
+  ],
+  "fixed_section_lambda_min": [
+    0.11426787329314217,
+    0.11426787329280987
+  ],
+  "tangent_dimension": 568,
+  "intervals": [
+    {
+      "alpha_deg": [
+        0,
+        42.5
+      ],
+      "rule_extrema_N": [
+        [
+          -9.1677706496466,
+          -0.79902386031014
+        ],
+        [
+          -9.1677706631152,
+          -0.799023861484
+        ]
+      ],
+      "observed_lower_N": -9.1677761069398,
+      "observed_upper_N": -0.79901841648557,
+      "status": "feasible_descent_entire_arc"
+    },
+    {
+      "alpha_deg": [
+        47.5,
+        132.5
+      ],
+      "rule_extrema_N": [
+        [
+          0.79902386031012,
+          9.1677706496466
+        ],
+        [
+          0.799023861484,
+          9.1677706631152
+        ]
+      ],
+      "observed_lower_N": 0.79901841648556,
+      "observed_upper_N": 9.1677761069398,
+      "status": "positive_unilateral_KKT_margin_entire_arc"
+    },
+    {
+      "alpha_deg": [
+        50,
+        130
+      ],
+      "rule_extrema_N": [
+        [
+          1.5919666665795,
+          9.1677706496466
+        ],
+        [
+          1.5919666689183,
+          9.1677706631152
+        ]
+      ],
+      "observed_lower_N": 1.5919612227549,
+      "observed_upper_N": 9.1677761069398,
+      "status": "positive_unilateral_KKT_margin_entire_arc"
+    },
+    {
+      "alpha_deg": [
+        137.5,
+        180
+      ],
+      "rule_extrema_N": [
+        [
+          -9.1677706496466,
+          -0.79902386031012
+        ],
+        [
+          -9.1677706631152,
+          -0.799023861484
+        ]
+      ],
+      "observed_lower_N": -9.1677761069398,
+      "observed_upper_N": -0.79901841648556,
+      "status": "feasible_descent_entire_arc"
+    },
+    {
+      "alpha_deg": [
+        45,
+        45
+      ],
+      "rule_extrema_N": [
+        [
+          -7.5904635737284e-15,
+          -7.5904635737284e-15
+        ],
+        [
+          5.619750755269e-17,
+          5.619750755269e-17
+        ]
+      ],
+      "observed_lower_N": -0.0000054438245709508,
+      "observed_upper_N": 0.0000054438245634166,
+      "status": "first_variation_unresolved"
+    },
+    {
+      "alpha_deg": [
+        135,
+        135
+      ],
+      "rule_extrema_N": [
+        [
+          8.713191671869e-15,
+          8.713191671869e-15
+        ],
+        [
+          1.0665305922374e-15,
+          1.0665305922374e-15
+        ]
+      ],
+      "observed_lower_N": -0.0000054438245622938,
+      "observed_upper_N": 0.0000054438245720736,
+      "status": "first_variation_unresolved"
+    }
+  ],
+  "equilibrium_solves": 0,
+  "new_source_integrals": 0,
+  "history_reaches_common_zero_field_certified": false,
+  "displacement_space_qualification": false,
+  "scope": "For this one stationary signed field, the two-harmonic zero section is independent of alpha. Its double-fixed tangent has positive complete Hessian and invariant projected L2 norm. The two canonical lifts give the unilateral slope, whose exact trigonometric extremes bound entire arcs at the two numerical source rules. Which loading histories reach this field still requires branch evidence.",
+  "inputs": [
+    {
+      "path": "results/runs/47054153314/extension-1-source-H060-K17-zero90-well30-complete-tangents/output/zero90-G3/spectrum.json",
+      "sha256": "1a8956a52f8d8aeab6ef08a0193a21437ca54ab502faf77f04fac0953de36bdc"
+    },
+    {
+      "path": "results/runs/47054153314/extension-1-source-H060-K17-zero90-well30-complete-tangents/output/zero90-G5/spectrum.json",
+      "sha256": "40803371df97f67e4c47720429a8dfc13e9b1e051e69acfaf5d810a379f37136"
+    }
+  ]
+}

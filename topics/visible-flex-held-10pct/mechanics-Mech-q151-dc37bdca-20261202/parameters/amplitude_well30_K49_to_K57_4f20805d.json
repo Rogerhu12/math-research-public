@@ -1,0 +1,28 @@
+{
+  "schema": "q151-source-well30-real-K49-to-K57-v1",
+  "script_sha256": "411972cf1982ed8d0f99c7de9aeb801e638cbb223b489d15ccd72c2e3b82430e",
+  "source_x_sha256": "15f91f539a14ce4f8ca78557cc9b358623666ede257ed717f84e63508d4f1a4e",
+  "source_npz_sha256": "726b0e8505e5cf78ba37470706ef3de5ee79b993285c29e4e0eca4e19d0866e5",
+  "jobs": [
+    {
+      "name": "source-H060-well30-K49-to-K57",
+      "script": "amplitude_branch_source_levels_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_well30_4f20805d.json",
+        "--plan-sha",
+        "76060a6f475fa99a3503b9f0c78a72f93a8b2e03a017d23f846db98df2d963f3",
+        "--from-source",
+        "47057163366/1/source-H060-well30-K17-to-K41-K49/15696630640/816dd04518db7a4674a4997b0e14a579edb358c6d6dc6f8e9863c52ca661e81c",
+        "--levels",
+        "57"
+      ]
+    }
+  ]
+}
