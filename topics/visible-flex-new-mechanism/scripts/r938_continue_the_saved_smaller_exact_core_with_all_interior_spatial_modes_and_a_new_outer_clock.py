@@ -102,7 +102,7 @@ def layouts(field,cfg,hot):
 
 def trust_layout(field,cfg):
     nr,nu=cfg['new_trust_layout']
-    r=np.unique(np.clip(np.r_[np.linspace(field.r0,1,nr),field.sp.x if hasattr(field,'sp') else [],
+    r=np.unique(np.clip(np.r_[np.linspace(field.r0,1,nr),field.position.sp.t,
         field.r0+field.width,.997,.9995],field.r0,1.))
     u=TAU*(np.arange(nu)+.337)/nu
     return Layout(field,r,u,cfg)
