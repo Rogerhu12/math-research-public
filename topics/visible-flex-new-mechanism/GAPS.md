@@ -14,7 +14,7 @@
 
 ## 2026-12-04 04:46 UTC：早截长钟已排；整肩有两个可比较的真实接圈输入
 
-[47268825084 的正式返回](https://github.com/Rogerhu12/math-research-public/actions/runs/47268825084)把早截 $s=.1005$ 的真实一维钟接到了已证的强迫圆扇。384 格、16 阶有向积分给 $p=.815436713650\pm5.31\,10^{-13}$。由真 $p,p',p''$ 生成的每个多项式系数都在原 $\pm2^{-32}$ 盒内，最小盒余量大于 $2.0856\,10^{-10}$。因此在先前限定的双极高度范围内，[57 格见证的 $D|\kappa|>10.035878$](notes/2026-12-04-47266342655-the-early-cut-long-clock-fails-before-its-true-circular-sector-is-exhausted.md)适用于这条与光滑肩精确相接的参考度量。停止拟合这一早截长钟。其独立正芯几何仍然成立。
+[47268825084 的正式返回](https://github.com/Rogerhu12/math-research-public/actions/runs/47268825084)把早截 $s=.1005$ 的真实一维钟接到了已证的强迫圆扇。[整条有向证明与过渡区二阶量的定义](results/R938-the-true-smooth-shoulder-generates-the-excluded-early-cut-long-polar-clock.md)。384 格、16 阶有向积分给 $p=.815436713650\pm5.31\,10^{-13}$。由真 $p,p',p''$ 生成的每个多项式系数都在原 $\pm2^{-32}$ 盒内，最小盒余量大于 $2.0856\,10^{-10}$。因此在先前限定的双极高度范围内，[57 格见证的 $D|\kappa|>10.035878$](notes/2026-12-04-47266342655-the-early-cut-long-clock-fails-before-its-true-circular-sector-is-exhausted.md)适用于这条与光滑肩精确相接的参考度量。停止拟合这一早截长钟。其独立正芯几何仍然成立。
 
 同一回执只读了旧 50 次镜线试验中属于 $s=.24$ 的 **13** 条记录，未重算肩或镜线。此处真 $p=.819060593878\pm4.69\,10^{-13}$、$p'=.038044266930\pm2.12\,10^{-13}$、$p''=.1733132216646\pm8.40\,10^{-14}$。已证[完整负肩](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md)保留全腰和刚转标记扫片，原平台强迫扇已耗尽。其真 $\pm.25$ 法管和 $B(1.209)$ 世界界可直接复用。该结论只关于已完成的整肩。
 
