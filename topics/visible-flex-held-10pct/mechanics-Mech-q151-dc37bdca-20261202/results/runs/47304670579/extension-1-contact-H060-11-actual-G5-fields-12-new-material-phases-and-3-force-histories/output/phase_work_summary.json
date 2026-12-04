@@ -1,0 +1,397 @@
+{
+  "plan": "08d8e9c9a5c00f09fe354a4ca54e86ea974cf0d782cfd06866cb802b1616c5f4",
+  "producer": "601640a1cdc619f13f440346c27b9087887d010d2127fa1cc9fd06694bf24477",
+  "fields": {
+    "h060-fixed-sync-54": {
+      "same_state_sha256": "21bed17d1a9f8da9ba6b47f8ec3d639e433f6bacbc36c7b9d6ef7c304688e3ff",
+      "old_ginf": 3.951932055188431e-12,
+      "new_ginf": 0.13372644207341863,
+      "added_ginf": 0.13372644207341863,
+      "prior_status": "complete measured source field"
+    },
+    "h060-fixed-sync-60": {
+      "same_state_sha256": "6c66e344d64b705ceca44eafedf0234e92547d382359712c232b02e587232dc1",
+      "old_ginf": 1.0008305794360906e-10,
+      "new_ginf": 1.1901458696022904,
+      "added_ginf": 1.1901458696022904,
+      "prior_status": "complete measured source field",
+      "final": {
+        "membrane_J": 0.0039307436026721826,
+        "bending_J": 0.08605073753051438,
+        "shell_J": 0.08998148113318656,
+        "min_area_ratio": 0.9989818889403007,
+        "quadrature_strain_extrema": {
+          "middle_min": -0.001112100217134932,
+          "middle_max": 0.0015245513963960487,
+          "exterior_min": -0.006693445966900649,
+          "exterior_max": 0.007371968081563271,
+          "interior_min": -0.008367929894050618,
+          "interior_max": 0.007857334494634695
+        },
+        "source_rule": "g5t512",
+        "x_sha256": "f4c28f27a6564c3df3d16d8413a17c72c9de98c1c5aec25ba6074fe493f33898",
+        "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "total_potential_J": 0.09025942108238755,
+        "contact_J": 0.0002779399492009861,
+        "finger_J": 0.0,
+        "drive_torque_Nm": -0.21554583691416712,
+        "upper_drive_torque_Nm": -0.1177979539957429,
+        "lower_drive_torque_Nm": -0.09774788291842422,
+        "finger_N": [
+          8.777047880324627,
+          8.777047880324442
+        ],
+        "finger_travel_mm": [
+          0.0,
+          0.0
+        ],
+        "finger_area_mm2": [
+          2.912933089535216,
+          2.9129330895352163
+        ],
+        "C_over_C0": 0.5303218840473789,
+        "projected_C_mm": 4.760848589203516,
+        "projected_S_mm": 10.5711362180044,
+        "amplitude_ratio": 1.291452393704717,
+        "projected_inf": 1.4059688926024161e-05,
+        "projected_l2": 2.5185089328361328e-05,
+        "constraint_residual": 5.798014851096807e-15,
+        "operator_identity": "366a9c5c6182c335cbc15a48e8ce3629fe1a87d5420e799fb37028b2272b13d6",
+        "upper_pose_min_correlation": 0.9996681357238294,
+        "lower_yaw_correlation": 0.9999695319844195,
+        "proper_pose": true
+      },
+      "terminal_sha256": "1c237c7e78df014fe06b0608f24831e29059caac2693194b9ba9a090a13486c6",
+      "stage": "complete",
+      "spectrum": {
+        "dimension": 632,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.004783610554491718,
+        "tolerance": 0.0002,
+        "projected_inf": 1.4059688931311598e-05
+      }
+    },
+    "h060-fixed-sync-90": {
+      "same_state_sha256": "352487558c56ae48d3c3755455294f3545396acb70f804db843a0ba50d01af3d",
+      "old_ginf": 2.060356404208491e-12,
+      "new_ginf": 0.13372644207352882,
+      "added_ginf": 0.13372644207352882,
+      "prior_status": "complete measured source field"
+    },
+    "h060-fixed-sync-124": {
+      "same_state_sha256": "c92a8ccdc7241cdf11ca63ff59f2fa1ed1df9e826b5dfb71bcc6f0aa80ee0357",
+      "old_ginf": 1.2511618748423797e-11,
+      "new_ginf": 0.28757021565424545,
+      "added_ginf": 0.28757021565424545,
+      "prior_status": "complete measured source field"
+    },
+    "h060-compliant-free-24": {
+      "same_state_sha256": "c6ffaecd6a893b13b43abdefe5321b3c4c61d5a83e85062b8f3a844612d8a82c",
+      "old_ginf": 4.2125144922712347e-07,
+      "new_ginf": 0.808104175106319,
+      "added_ginf": 0.808104175106319,
+      "prior_status": "complete measured source field"
+    },
+    "h060-compliant-free-54": {
+      "same_state_sha256": "3b828eed1ccc8f6e97f574971aa7be5e6d49b0948dcbde3415c0ea4ad0ee200f",
+      "old_ginf": 1.1814732000710608e-07,
+      "new_ginf": 0.08451683739873635,
+      "added_ginf": 0.08451683739873635,
+      "prior_status": "complete measured source field"
+    },
+    "h060-compliant-free-90": {
+      "same_state_sha256": "d381f204ee574eebdcb9f04992b1ec693ae72149c280c32ba0d73a763f238cc2",
+      "old_ginf": 1.1812454131049322e-07,
+      "new_ginf": 0.08451683739985848,
+      "added_ginf": 0.08451683739985848,
+      "prior_status": "complete measured source field"
+    },
+    "h060-compliant-free-126": {
+      "same_state_sha256": "e280147f6fbce02542195b281771b14e27e25941191a993f734409693e0681af",
+      "old_ginf": 1.1811817202336629e-07,
+      "new_ginf": 0.08451683740016161,
+      "added_ginf": 0.08451683740016161,
+      "prior_status": "complete measured source field"
+    },
+    "h060-compliant-sync-90": {
+      "same_state_sha256": "433ed30e043c0b2fa10d540dccf1c7b79d4ec67dd386347b35b2917ac9421d17",
+      "old_ginf": 1.18112008644992e-07,
+      "new_ginf": 0.08451683740066465,
+      "added_ginf": 0.08451683740066465,
+      "prior_status": "complete measured source field"
+    },
+    "h060-compliant-sync-126": {
+      "same_state_sha256": "c1e3433f720672fec28b5193d5c386506042efdd56233a908a4612135efe2dd8",
+      "old_ginf": 1.1817043478570447e-07,
+      "new_ginf": 0.08451683739762234,
+      "added_ginf": 0.08451683739762234,
+      "prior_status": "complete measured source field"
+    },
+    "h060-compliant-sync-132": {
+      "same_state_sha256": "b9a3b2a0f6402469034f300804bf86afadd98a0dbf49ec86c41adfb83e4acb41",
+      "old_ginf": 4.2877104888447946e-07,
+      "new_ginf": 0.808892072356365,
+      "added_ginf": 0.808892072356365,
+      "prior_status": "complete measured source field"
+    }
+  },
+  "stage": "all registered true phase derivatives measured",
+  "shared_source_work": {
+    "restored_tiles": 0,
+    "computed_tiles": 2218,
+    "fields": {
+      "h060-compliant-free-126": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 6.066952495942246e-13,
+        "shell_energy_abs_Nmm": 9.947598300641403e-14
+      },
+      "h060-compliant-free-24": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 1.8607337892717624e-13,
+        "shell_energy_abs_Nmm": 3.552713678800501e-15
+      },
+      "h060-compliant-free-54": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 5.707934125354086e-13,
+        "shell_energy_abs_Nmm": 1.7053025658242404e-13
+      },
+      "h060-compliant-free-90": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 5.618699949749839e-13,
+        "shell_energy_abs_Nmm": 2.1316282072803006e-13
+      },
+      "h060-compliant-sync-126": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 5.830613769575166e-13,
+        "shell_energy_abs_Nmm": 7.105427357601002e-14
+      },
+      "h060-compliant-sync-132": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 2.2726265314076954e-13,
+        "shell_energy_abs_Nmm": 3.197442310920451e-14
+      },
+      "h060-compliant-sync-90": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 5.415390358365357e-13,
+        "shell_energy_abs_Nmm": 4.263256414560601e-14
+      },
+      "h060-fixed-sync-124": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 1.8451906669270102e-13,
+        "shell_energy_abs_Nmm": 1.1368683772161603e-13
+      },
+      "h060-fixed-sync-54": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 3.2585045772748344e-14,
+        "shell_energy_abs_Nmm": 2.8421709430404007e-13
+      },
+      "h060-fixed-sync-60": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 6.403766406037903e-13,
+        "shell_energy_abs_Nmm": 1.8474111129762605e-13
+      },
+      "h060-fixed-sync-90": {
+        "reused_signed_old_gradient": true,
+        "physical_derivatives_computed": 12,
+        "old_directional_abs": 5.5594417958104714e-14,
+        "shell_energy_abs_Nmm": 2.8421709430404007e-13
+      }
+    },
+    "four_chart_checks": {
+      "534": {
+        "h060-compliant-free-126": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 8.131516293641283e-20
+        },
+        "h060-compliant-free-24": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 3.2526065174565133e-19
+        },
+        "h060-compliant-free-54": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.981555974335137e-19
+        },
+        "h060-compliant-free-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.439454888092385e-19
+        },
+        "h060-compliant-sync-126": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 5.149960319306146e-19
+        },
+        "h060-compliant-sync-132": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 4.336808689942018e-19
+        },
+        "h060-compliant-sync-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 3.2526065174565133e-19
+        },
+        "h060-fixed-sync-124": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.297080561059758e-21
+        },
+        "h060-fixed-sync-54": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 5.421010862427522e-20
+        },
+        "h060-fixed-sync-60": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.0842021724855044e-18
+        },
+        "h060-fixed-sync-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.168404344971009e-19
+        }
+      },
+      "1089": {
+        "h060-compliant-free-126": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.0842021724855044e-18
+        },
+        "h060-compliant-free-24": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.0842021724855044e-19
+        },
+        "h060-compliant-free-54": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.506357256035674e-22
+        },
+        "h060-compliant-free-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 5.421010862427522e-19
+        },
+        "h060-compliant-sync-126": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.168404344971009e-19
+        },
+        "h060-compliant-sync-132": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 8.673617379884035e-19
+        },
+        "h060-compliant-sync-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 7.047314121155779e-19
+        },
+        "h060-fixed-sync-124": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.734723475976807e-18
+        },
+        "h060-fixed-sync-54": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 6.2341624917916505e-19
+        },
+        "h060-fixed-sync-60": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.168340916442867e-21
+        },
+        "h060-fixed-sync-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.3552527156068805e-19
+        }
+      },
+      "1643": {
+        "h060-compliant-free-126": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.168404344971009e-18
+        },
+        "h060-compliant-free-24": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 8.673617379884035e-19
+        },
+        "h060-compliant-free-54": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 7.403266482349598e-23
+        },
+        "h060-compliant-free-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.9778502051908996e-23
+        },
+        "h060-compliant-sync-126": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 4.336808689942018e-19
+        },
+        "h060-compliant-sync-132": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 3.2526065174565133e-19
+        },
+        "h060-compliant-sync-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 4.336808689942018e-19
+        },
+        "h060-fixed-sync-124": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.6020852139652106e-18
+        },
+        "h060-fixed-sync-54": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 8.673617379884035e-19
+        },
+        "h060-fixed-sync-60": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.734723475976807e-18
+        },
+        "h060-fixed-sync-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.734723475976807e-18
+        }
+      },
+      "2198": {
+        "h060-compliant-free-126": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 8.673617379884035e-19
+        },
+        "h060-compliant-free-24": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.3010426069826053e-18
+        },
+        "h060-compliant-free-54": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 3.469446951953614e-18
+        },
+        "h060-compliant-free-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 8.673617379884035e-19
+        },
+        "h060-compliant-sync-126": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 4.336808689942018e-18
+        },
+        "h060-compliant-sync-132": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 2.168404344971009e-19
+        },
+        "h060-compliant-sync-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.734723475976807e-18
+        },
+        "h060-fixed-sync-124": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.3010426069826053e-18
+        },
+        "h060-fixed-sync-54": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 4.336808689942018e-19
+        },
+        "h060-fixed-sync-60": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 4.336808689942018e-19
+        },
+        "h060-fixed-sync-90": {
+          "energy_abs_Nmm": 0.0,
+          "gradient_abs": 1.4558378780933287e-22
+        }
+      }
+    }
+  }
+}
