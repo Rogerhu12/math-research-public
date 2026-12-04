@@ -4,8 +4,9 @@ from r938_extended_entropy_arithmetic_for_the_unfinished_actual_height_roots imp
 
 class FastPreciseSupport(PreciseSupport):
     def geometry(self,a,u,c=None,full=True):
+        extended=np.asarray(a).dtype==np.dtype(LD) or np.asarray(u).dtype==np.dtype(LD)
         _,_,W=super().geometry(np.asarray(a,dtype=LD),np.asarray(u,dtype=LD),c,full)
-        return None,None,np.asarray(W,dtype=float)
+        return None,None,W if extended else np.asarray(W,dtype=float)
     def normal_position(self,n,radius=False):
         rows=[];radii=[]
         for v in np.atleast_2d(n):
