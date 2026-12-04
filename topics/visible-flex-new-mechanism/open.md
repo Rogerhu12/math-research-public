@@ -1,6 +1,6 @@
 # Open：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 01:31 UTC。** [HANDOFF](HANDOFF.md)保留最新实际双库pull与读过的README提交；[GAPS](GAPS.md)列出整体验收缺口。[本次原样归档](notes/2026-12-04-open-before-the-joint-frame-exclusion-and-the-explicit-equatorial-band.md)串接全部旧open。归档不撤结论，不重复已付科学运算。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 01:41 UTC。** [HANDOFF](HANDOFF.md)保留最新实际双库pull与读过的README提交；[GAPS](GAPS.md)列出整体验收缺口。[本次原样归档](notes/2026-12-04-open-before-the-joint-frame-exclusion-and-the-explicit-equatorial-band.md)串接全部旧open。归档不撤结论，不重复已付科学运算。
 
 ## 1. 紧接的三个真正输入
 
@@ -8,7 +8,7 @@
 
 [完整正K赤道带](results/R938-a-complete-positive-curvature-equatorial-band-between-the-quarter-turned-rolled-polar-disks.md)已经给出整个圆的真空间位置、完整Gauss–Codazzi场、实际闭合周期及定量法管。中心Γ=(1.22cosφ,1.22sinφ,.08cos2φ)，真实弧长材料角u；p=pc cos t，K=1。解析Wiener估计给|t|≤.01、全二形<2.29；固定水平位置的三维全局逆给|t|≤1/2048上全部±.28法管，包含不同法距与跨中线对。与原R.46/H1.035两张真实卷盘相互分离、D<2.73几何容器和材料幅>.938相容。
 
-**接续任务是从这同一真实全圈场向两边扩展，给下一张真实完整纬圈。** 以很短的真K过渡接至K=0，然后用实际平母线及原材料逆构造更长同g带，必须检验整块与原中带、两真盘的全法管；从真正s=常数的完整外端再向外接。不能拿σ=常数母线截面冒充原物料纬圈，不能重新猜两个镜线后把余角当作已解。新扩展的显式常数和数值恢复尚待成文/实返。
+**接续任务是从这同一真实全圈场向两边扩展，给下一张真实完整纬圈。** 以很短的真K过渡接至K=0，然后用实际平母线及原材料逆构造更长同g带，必须检验整块与原中带、两真盘的全法管；从真正s=常数的完整外端再向外接。不能拿σ=常数母线截面冒充原物料纬圈，不能重新猜两个镜线后把余角当作已解。[新扩展的完整证明](results/R938-the-real-quarter-turned-equatorial-band-continues-along-two-whole-developable-annuli-to-explicit-registered-rims.md)已主7767cf78：真纬t=±(1/2048+2^-22+.119)，全管和三硬件分离成立；下一保存同一真实全场的数值出口并继续向外。
 
 旧[Q原材料全图47239068198](notes/2026-12-04-47239068198-the-native-material-clock-removes-the-end-explosion-but-the-whole-positive-band-still-fails.md)的3幅已经付清：持出g2.86768、正K中带κ6762.21、D下界2.845862、双法半径.00429/.00954；全6缝精确不代替全g。不得再盲添原三幅或重复旧root/PDE。原1.4早正K钟及保原短轴又要求z单调的布局有严格障碍。H1.48/竖直尾/Γh−.25只是另一候选；长波试p还可能违反有标四分转架，不作为已完成输入。
 
@@ -56,4 +56,4 @@
 
 ## 5. 持续执行
 
-每条新结论立即推送；失败给真实输入、输出、耗时与恢复点，继续换可行输入。科学计算只在公开Actions；先核摘要/工件身份再复用。内耗时包含于外耗时，不相加；实际新搜索次数与旧恢复次数分清。git pull至少每小时，NFF立即pull--rebase后重推；每次pull查根与题README，有变只读差异并立即照新规矩，提交号记H。当前下一真pull≤02:03:34 UTC，计划01:40请求；私库QUEUE维持本会话进行中。
+每条新结论立即推送；失败给真实输入、输出、耗时与恢复点，继续换可行输入。科学计算只在公开Actions；先核摘要/工件身份再复用。内耗时包含于外耗时，不相加；实际新搜索次数与旧恢复次数分清。git pull至少每小时，NFF立即pull--rebase后重推；每次pull查根与题README，有变只读差异并立即照新规矩，提交号记H。当前下一真pull≤02:03:34 UTC，01:36:51已请求native26，尚不冒作实际pull；私库QUEUE维持本会话进行中。
