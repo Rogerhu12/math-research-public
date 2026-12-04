@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 154: continue the actual 633-coordinate H080 fixed/free 50-degree fine-fingertip iterate using its stored G5 derivative, and measure at most three actual fixed-amplitude controls at h=0.00218 mm and 90 degrees. Existing accepted states are reused. The preserved but unpublished batch 153 has not been queued by this request.",
+  "purpose": "Extension 155: continue the actual 3011-coordinate compliant H080 pressure-patch field using 512-angle shell tangents only for search and true 4096-angle acceptance; continue the actual 634-coordinate H040 synchronous 115-degree force-peak iterate with its own G5 gradient; correct the actual H010 outgoing 45-degree boundary stop from its own 40-degree parent; and measure at most three fixed amplitudes at 45 degrees and h=0.00285 mm. No accepted history or older thickness is solved again.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-free-out50-fine-pads-actual633-current-Newton",
-      "script": "contact_H080_fixed_free50_actual633_pad_runtime_4f20805d.py",
+      "name": "contact-H080-soft-free270-phase3011-512-search-true4096-Newton",
+      "script": "contact_H080_soft_pressure_3011_4096_current_continuation_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free50_actual633_current_tangent_4f20805d.json",
-        "--registration-sha256",
-        "d22e04e23c3dfb3852f7aa0ed21696d870400872b0519ba705fce155cc70b260",
+        "--plan",
+        "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+        "--plan-sha256",
+        "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -19,14 +19,60 @@
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
+        "2",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_pressure_3011_4096_current_continuation_4f20805d.json",
+        "--resume-sha256",
+        "17a8e91dcac6c26e90eabde63afb76e466437174d445028b9e7949ce5cae3409"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-sync-out115-current-634-G5-from-measured-budget",
+      "script": "contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.json",
+        "--plan-sha256",
+        "f864f5807d8efb50831dbb197aea852920683d4cc3efd5a6fac5eb3c2c787df8",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
         "4",
+        "--kernel-cache-mib",
+        "7500",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "fold-a90-h00218-two-measured-sections-and-conditional-third",
-      "script": "fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
+      "name": "H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+      "script": "amplitude_H010_outgoing45_actual_zero_face_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_outgoing45_actual_zero_face_4f20805d.json",
+        "--plan-sha",
+        "6e2da677e4a4e37f0340ccd4261f412e6467c4d8a3b38247989a2782c8bf0103",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "fold-a45-h00285-two-measured-sections-and-conditional-third",
+      "script": "fold_a45_joint_h00285_adaptive_sections_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -35,9 +81,9 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_a90_joint_h00218_adaptive_sections_4f20805d.json",
+        "parameters/fold_a45_joint_h00285_adaptive_sections_4f20805d.json",
         "--request-sha",
-        "86f1c3edc8f71fc5f2383ec961694c209414242b24382404f092863c13e884f1",
+        "b6dc5c86147a4b96024538513fef968246bb4205b74f8382d1da0fe7b60a0df7",
         "--minutes",
         "270"
       ]

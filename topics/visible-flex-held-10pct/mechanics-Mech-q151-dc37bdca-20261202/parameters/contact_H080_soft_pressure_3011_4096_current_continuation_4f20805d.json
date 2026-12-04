@@ -1,0 +1,36 @@
+{
+  "run": "47401285247",
+  "case": "contact-H080-soft-free270-actual-4096-pressure2999-plus-12-material-works",
+  "source_sha": "559474b22bda4e8ac04a7dad2203d35a21c49d8d",
+  "job_id": 145280225555,
+  "receipt_path": "results/runs/47401285247/extension-1-contact-H080-soft-free270-actual-4096-pressure2999-plus-12-material-works/run.json",
+  "receipt_sha256": "f4014f703c2df958779371438536b610d018f0ddc361753f04a6a2bb0ba85691",
+  "artifact_id": 15898064567,
+  "zip_sha256": "42748c1fc343287bdb0014e5653b9b02a0e398d7ea90c08dd6b0941130f78a9e",
+  "zip_bytes": 1083325,
+  "producer_solver_step": "failure",
+  "producer_sha256": "e0f20b43485f067b3ee89a3e375c0f9c2d9b6a0938d30adcfbd2638876e263a1",
+  "original_plan_sha256": "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
+  "members": {
+    "field/progress.json": "5c6c78ca553d554807638e45d87495151b1d990ca52ad313fd46d5e3a0738a94",
+    "field/saved_g5_b84d7eebfb18a14d23ba8fb4cbe8cf3ff576983aa562965129c8cd3b68bab66c.npz": "07c338ce5e8763e0274f562a7b16d6c5f424585d419d912fda7cce2898db66b4",
+    "field/states/12ad83339cb14bc0b4924683c0660bf8da1aa8c67cb5d6503c02e08295698fff.npz": "12ad83339cb14bc0b4924683c0660bf8da1aa8c67cb5d6503c02e08295698fff",
+    "initial.json": "518ab7ff6322fe39c4a4c3c930ba8567e217e5afa782835b5d7e4ae145630862",
+    "phase_comparison.json": "043a3969d2d93d25830cc5b1ebd1aea52e08bb3038a192ab8c7cea08dfd8700c",
+    "reference/frame.json": "9eb8e9042f1371be9a39f6c9efcbc41000e6b261918aeb1f526f2e43fa31924d",
+    "reference/reference_arrays/cross.npz": "0410f22844f8b4ac702375ad2d84cb31f9fe71447b2ec797e968b02dc1ea745b",
+    "reference/reference_arrays/local_self.npz": "84c6433ab5ff35aaa9d8d9a0410f23ad10a812834a82732129932196aa90dc75",
+    "reference/reference_arrays/phase_modes.npz": "2a237980b96e7a4fde61128768eb884f2a0df31bc9b1b7dd13bc7637f101ccc8",
+    "screen/g5t4096.npz": "4cbc02f82e54329bcf5221ecfff3c1041316594048a6698f7b3a8a4fb1b47e5b"
+  },
+  "endpoint_sha256": "12ad83339cb14bc0b4924683c0660bf8da1aa8c67cb5d6503c02e08295698fff",
+  "x_sha256": "b84d7eebfb18a14d23ba8fb4cbe8cf3ff576983aa562965129c8cd3b68bab66c",
+  "d_sha256": "88ec512a6e25c2af304c896f0964dcdedc4f11f41eb084669906c31632dac341",
+  "operator": "123e35ec051e95ca97d273e17339747172f25f36a9e907fc39cd4c162ee377da",
+  "implementations": {
+    "contact_H080_soft_pressure_material_phase_4f20805d.py": "e0f20b43485f067b3ee89a3e375c0f9c2d9b6a0938d30adcfbd2638876e263a1",
+    "contact_held_timed_four_array_cache_4f20805d.py": "38c060fe29e8baf8da8c9b122458c0a50f8aed6e1039b8eeedfd7dbc821371f9",
+    "contact_H080_pressure_512_search_4096_state_4f20805d.py": "44b43adbea19f52a2ee43414881c3406edcc28cc75fe3446900994b6a8e9bc84",
+    "contact_pressure_phase_stationary_4f20805d.py": "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69"
+  }
+}
