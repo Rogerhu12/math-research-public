@@ -54,8 +54,8 @@ class Image:
         weights=self.bundle(V)
         sp=np.stack([(rr[i][...,None]*aa[j][...,None,:]).reshape(*a[0].shape,self.size) for i,j in cyl.JETS])
         sp=fit.angles(sp,a,b)
-        sels=(0,1,3) if only else range(6)
-        return np.stack([np.concatenate([cyl.multiply(w[...,None],sp)[j] for w in weights],axis=-1) for j in sels])
+        J=np.concatenate([cyl.multiply(w[...,None],sp) for w in weights],axis=-1)
+        return J[[0,1,3]] if only else J
 
     def components(self,x,u,c,world):
         _,V=self.parent.fields(x,u,self.parent_z,world);a,b=V['a'],V['phi'];rr,aa=self.factors(V);weights=self.bundle(V)
