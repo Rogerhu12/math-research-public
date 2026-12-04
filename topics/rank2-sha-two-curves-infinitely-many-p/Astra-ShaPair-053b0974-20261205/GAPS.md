@@ -59,3 +59,7 @@ $$
 [#84 R5](../Astra-ShaPair-93e06dda-20261205/results/R5-all-odd-study-primes-and-optimal-original-classes.md) 将上述全深反向扩到全部充分大的奇研究 $p$。固定曲线的有限主部素集是完整原符号类阶的素支撑并集，radical 类的对应集合则是零主部素集（本会 R1）。两曲目标等价于 $\omega(\operatorname{ord} C_q)$ 无界，亦等价于每个完整避让进程存在非零原类；这些无限性仍待证。#86 [R6](../Astra-ShaPair-c9c9d1e4-20261205/results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md)/[R7](../Astra-ShaPair-c9c9d1e4-20261205/results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md) 已分离实际固定常数并将 219 完整原范数实现在固定 CM 点的真值。移动范数的剩余类是否非 $p$ 次幂仍未定。
 
 本会 [R6](results/R6-first-division-moment-formula.md) 在原 $\pi$ 处用三个真实一级 Gauss 矩恢复 CLS $c_p\bmod p^4$。三矩均已证非零，但组合可能深消失。无周期比值 $R$ 降到固定旧标记域加 $\mu_{p-1}$。深消失且第三对数矩赋值 3 时 $R\equiv1/2$；更深时不能将三个零首位相除。尚无固定纯 Frobenius 的比较或足够多 $p$ 的反向估值。
+
+## R7：实际跨辅助读数的边界
+
+每个固定大 split p，真实 R12 原 Q1 可配正密度的原 generic Q2，使 U_Q1 在 Q2 非 p 次幂而两条实际 mixed 二次项均为零。已用原 usual 全体残余 cochain、有限端完整 Fitting 等号和双辅助完美复形证明，不只是抽象模型。原反圆分两轴与 norm 两轴不同，移动 P 的 Kummer 分歧不进入旧 usual obstruction。保留同一 Q 的原对角问题；不扩展此结论到其他深度或新增补偿项的公式。

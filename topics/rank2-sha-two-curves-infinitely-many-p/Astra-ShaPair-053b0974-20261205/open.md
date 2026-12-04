@@ -23,3 +23,7 @@ R5 已给高阶谱的真实非零及其整精度边界，并有真实旧形式�
 [R6](results/R6-first-division-moment-formula.md) 已给两原行在充分大分裂 $p$ 的三个一级分点算术和及完整模 $p^4$ 组合。任一矩赋值恰为 2 即成功。若三次对数矩赋值恰为 3，深消失迫真实代数比值 $R=A_1A_3/A_2^2\equiv1/2\bmod p$；若它更深，三矩都可能在 $p^4$ 中。尚未证明在无穷多个研究 $p$ 有一条原行避开深消失。
 
 [#84 R5](../Astra-ShaPair-93e06dda-20261205/results/R5-all-odd-study-primes-and-optimal-original-classes.md) 已把每条原符号线的全深阶支撑等同于有限主部素数集，覆盖全部充分大奇 $p$；本会 R1 的 radical 支撑对应零主部。因此每个避让进程的原 $C_q$ 非零已是主命题的等价命题。#86 的 [R6](../Astra-ShaPair-c9c9d1e4-20261205/results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md) 和 [R7](../Astra-ShaPair-c9c9d1e4-20261205/results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md) 已付 219 完整范数的固定常数及固定 CM 点取值；还需移动完整乘积实际非 $p$ 次幂。
+
+## 已排除的跨辅助直接转接
+
+R7 给实际反例：#86 R12 的同一有理方向提升在另一 Q2 的非 p 次幂，与两原曲线真实 mixed 系数同时为零可共存。缺失的移动分歧项在新 P 处可见；不得把该 off-diagonal 非零当作原 usual 非零。真正原对角完整乘积仍待处理。

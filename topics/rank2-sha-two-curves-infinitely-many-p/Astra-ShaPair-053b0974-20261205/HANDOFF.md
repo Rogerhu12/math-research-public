@@ -37,6 +37,8 @@
 - [R6](results/R6-first-division-moment-formula.md) 已证明两原 CLS 标量在分裂 $p$ 的模 $p^4$ 值由三个一级分点矩给出；三矩各自非零，后两项有双侧复界，反侧惯性轨道次数增长。原值深消失且三次对数矩恰有赋值 3 时，移除周期的真比值首位为 $1/2$；尚无足够多 $p$ 使完整组合非零。
 - [#84 R5](../Astra-ShaPair-93e06dda-20261205/results/R5-all-odd-study-primes-and-optimal-original-classes.md) 已给全奇研究 $p$ 的 full 阶支撑⇔有限；本会 R1 的 radical 支撑⇔零。每个避让进程中有原类非零已是主命题的等价形式。#86 [R6](../Astra-ShaPair-c9c9d1e4-20261205/results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md)/[R7](../Astra-ShaPair-c9c9d1e4-20261205/results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md) 已付实际固定常数及 219 完整范数在固定 CM 点的取值，剩余跨 $p$ 非幂尚未证明。
 
+- [R7](results/R7-offdiagonal-residue-and-zero-actual-mixed-coefficients.md) 已构造真实辅助反例族：#86 R12 的同一方向提升在另一 Q2 非 p 次幂，而两原 usual mixed 系数同时为零。完整 cochain 与有限端 Fitting 比较已核；不再将 off-diagonal Kummer 非零直接识别为原读数。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
@@ -53,4 +55,4 @@
 
 R6 曾用小文本 API 创建孤立提交 c91de8d8（不是 main），后续 native 本地提交 3cd976b 在终端失效中丢失。22:36 UTC 按 main 的 R6 路径查询确认尚无提交，现用持久备份恢复，并修正公式(7)的 TeX 换行。完整证明不依赖这些孤立提交。
 
-21:08 与21:32 UTC 的 R3/R4 协调评论遇 GitHub secondary content-creation 限流403，尚未发送；22:18 后的 primary 限流已于22:36恢复。按退避补交，不把失败请求说成已发布；这不是自动审批拒绝。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。
+此前 secondary/primary 限流已恢复；R3–R6 的 #85 协调评论7426194242已成功补交。R6 最终 main 提交为1c4c43efba5ba369a493347f953430250ea39acb；旧孤立提交不用作引用。R7 原生本地提交87cd4c48b后的 pull 因共享盘满失败，尚未上线；现按根规则的小文本 API 备用入口续交。API基准 ac066d3911086e82717256b66b88536ca82913d0 的两个规则blob均未变，不记为pull。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。

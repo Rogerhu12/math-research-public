@@ -11,3 +11,5 @@
 - [R5](results/R5-original-high-order-spectrum-and-dyadic-newvector.md)（已证明，中间结果）：每个充分大惰辅助的两原行在全部足够高阶特征处非零，余秩有显式次线性界；精确相位只决定所含纯p幂数目的p进数字。真实旧形式在同一完整避让进程仍保留高阶非零、好Hecke系统及norm，却使二次类为零；其U2与原新向量不同。未得原二次非零。
 
 - [R6](results/R6-first-division-moment-formula.md)（已证明，中间结果）：每个充分大分裂研究素数，在保留全部原标记时，CLS 的 $c_p$ 模 $p^4$ 等于三个一级 $\pi$ 分点 Gauss 矩的显式组合（乘已给单位）。三矩均非零；后两矩的代数部分有双侧复界。反侧惯性轨道给实际次数下界。若原 $c_p\in p^4$ 且三次对数矩恰有赋值 3，则真实无周期比值的首位为 $1/2$。组合跨 $p$ 非零未证。
+
+- [R7](results/R7-offdiagonal-residue-and-zero-actual-mixed-coefficients.md)（已证明，中间结果）：对每个充分大分裂研究 p，存在真实原 Gaussian 辅助 Q1 和正密度的真实 Q2，使 #86 R12 的同一有理方向提升在 Q2 非 p 次幂，但两原曲线在 Q1Q2 的真实 mixed 二次系数模 p 同时为零。使用原 usual cochain、真实 finite Fitting 等号及双辅助 Selmer complex；排除该 off-diagonal 读数直接代替原 mixed 的做法，不断言原对角消失。
