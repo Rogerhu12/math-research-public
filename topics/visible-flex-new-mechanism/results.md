@@ -2,6 +2,10 @@
 
 ## 最新完整实物与精度范围
 
+- [非中心对称的真实闭截面生出精确等距解析环带，中心对称类则回到刚圆管](results/R938-centered-transverse-symmetry-forces-the-round-tube-and-asymmetric-closed-fibers-give-exact-analytic-isometric-annuli.md)。已有完整横向周期；纵向完整返回仍开。
+- [474359 六次双周期世界位移变分及三十个真实有限幅位置](notes/2026-12-04-47435906179-periodic-displacements-of-the-actual-helix-torus-fibers-reach-a-large-chord-change-and-lose-the-metric-and-tube.md)。宏弦可达约1，固定参考度量与法管均失败。
+
+
 - [真实非圆环面的全相位 Gram，以及修复任意末场所必需的空间位移](notes/2026-12-04-47433683159-the-thick-helix-torus-comparison-requires-a-large-physical-correction-even-with-unrestricted-cross-sections.md)。47433683159，两个系数完全匹配，整谱最大误差 $(7.77991,7.83097)$；原比较末膜必须真实移动 $>.43553$，允许共同换 $g$ 的两帧也不能各仅动 $.066$。
 - [圆管环面的最短子午同伦类、任意厚等距像的首谐与全尾界](results/R938-the-shortest-meridian-class-of-a-tube-torus-recovers-its-center-and-controls-arbitrary-isometric-images.md)。
 - [完整负曲率极盘、实四标、全盘管与任意接收件的必要闭半径](results/R938-the-complete-negative-smyth-polar-dual-has-a-strict-disk-tube-and-a-smaller-reach-ceiling-for-every-completion.md)。47432140172，以原真正盘位/法向整数云独立付八组摆位，未重做极盘积分。
@@ -10,7 +14,7 @@
 
 ## 真像集变化、错心真极盘与全域路径
 
-- [双平盘的两个真偏心标给含反射配准后的正 Hausdorff 像距和完整全时管](results/R938-two-moving-marks-on-flat-polar-disks-give-a-computable-positive-unmarked-hausdorff-displacement.md)。
+- [双平盘的两个真偏心标在同一四分之一末相同时给材料宏幅与正 Hausdorff 像距](results/R938-two-moving-marks-on-flat-polar-disks-give-a-computable-positive-unmarked-hausdorff-displacement.md)。
 - [两图可独立变弯的错心椭圆球，完整厚度与异轴半转宏幅](results/R938-two-independently-bent-elliptic-decks-have-a-global-normal-tube-and-two-offset-marked-polar-disks.md)。
 - [闭球 47426006335 的实际两对距离及全部连续图类的严格排除](results/R938-the-elliptic-sidewall-excludes-all-registered-independent-deck-graphs-by-two-actual-half-turned-pairs.md)。
 
@@ -27,7 +31,7 @@
 - [真平极盘外的单侧解析高度必须先同轴](results/R938-a-one-sided-analytic-height-leaves-a-planar-polar-disk-only-as-a-surface-of-revolution.md)。
 
 - [四真标的宏幅、两同向平盘和有明确平滑半宽的完整厚闭球](results/R938-two-coaxial-evenly-oriented-planar-poles-on-a-rounded-u-shaped-sheet-have-a-strict-thickness-and-material-amplitude-budget.md)。
-- [同一完整已证厚球的两个真实内距严格排一切角标注册](results/R938-a-fold-angle-distance-on-the-rounded-u-sheet-excludes-all-registrations-of-the-fixed-image-at-one-part-per-million.md)。
+- [折板两个真实内距排全部注册，新宽盘要移动实际无标像超过 .051](results/R938-a-fold-angle-distance-on-the-rounded-u-sheet-excludes-all-registrations-of-the-fixed-image-at-one-part-per-million.md)。
 - [原两斜盘越面非凸平行体的全管和短前支排除](results/R938-three-nonconvex-parallel-bodies-cross-the-skew-cap-planes-and-have-a-certified-tube-but-a-short-front-contour-excludes-every-material-registration.md)。
 - [三条真实长前支仍有离轴短路](notes/2026-12-04-47410491588-three-long-skew-polar-fronts-lengthen-the-central-meridian-and-retain-an-oblique-shortcut.md)。
 - [加宽侧翼与全部采样共同相位的闭球实读](notes/2026-12-04-47411695339-broader-lateral-wings-lengthen-the-side-routes-but-a-common-material-phase-still-gives-a-longer-hard-chord.md)。
