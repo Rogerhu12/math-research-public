@@ -257,11 +257,13 @@
     "contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
     "contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
     "contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
-    "contact_footprint_source_tangent_4f20805d.py": "094971b6442a0c1988f577f3a77903a87e411d205bafe0583af1dcdf70a11ec4",
+    "contact_footprint_source_tangent_4f20805d.py": "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a",
     "contact_held_material_equator_4f20805d.py": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2",
     "contact_source_higher_angular_terminal_4f20805d.py": "ff1c7704c61595a9e029bf38a6fc38ef389d9d68277b60a0656e199c0695de94",
     "contact_material_shoulder_moments_4f20805d.py": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
-    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f"
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_footprint_reference_metric_4f20805d.py": "b29c244b2b0ef31f37db0d67551f2ef165617b61c69fa25b51680d3ad2cf64d3",
+    "contact_held_peak_material_locations_4f20805d.py": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7"
   },
-  "scope": "Preserve each original physical shell direction, the upper six averages, the two fixed centers and the measured fine pad rule. Add six smooth scalar shapes times three Cartesian directions per actual pressure footprint. Compare neighboring displacement spaces at this one actual loading state. Retain unresolved quantities and all independent source and strain-peak checks."
+  "scope": "Preserve each original physical shell direction, the upper six averages, the two fixed centers and the measured fine pad rule. Add six smooth scalar shapes times three Cartesian directions per actual pressure footprint. Compare neighboring displacement spaces at this one actual loading state. Retain unresolved quantities and all independent source and strain-peak checks. The common reference metric uses the signed native old H0 and the exact old/local and local/local blocks on the same native rule. The 36 new directions remain intact if that rule cannot normalize them; that case explicitly leaves common-native near-zero and stationary margins unresolved."
 }

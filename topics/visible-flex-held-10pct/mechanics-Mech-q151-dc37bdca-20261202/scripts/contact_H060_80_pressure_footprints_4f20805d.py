@@ -32,12 +32,12 @@ def saved_checkpoint(a,origin):
               and run['outputs'][reg['endpoint']]['sha256']==reg['endpoint_sha256'],
               'Different registered footprint checkpoint')
         matrices={}
-        for k in ('local_W','local_H0'):
+        for k,shape in [('local_W',(36,36)),('source_local_H0',(36,36)),('coupling',(4113,36))]:
             rec=reference['arrays'][k];value=raw_arrays(z,run,rec['path'])['values']
-            check(value.shape==(36,36) and raw(value)==rec['raw_sha256'] and
+            check(value.shape==shape and raw(value)==rec['raw_sha256'] and
                   run['outputs'][rec['path']]['sha256']==rec['npz_sha256'],'Changed local reference '+k)
             matrices[k]=value
-        return x,d,meta['model_contract'],matrices
+        return x,d,meta['model_contract'],matrices,reference['common_native_metric']
 
 
 def run(a):
@@ -78,6 +78,8 @@ def run(a):
         from amplitude_radial_equilibrium_4f20805d import RadialRule
         from contact_material_footprint_ritz_4f20805d import Footprints
         from contact_footprint_source_work_4f20805d import shell_terms,contact_terms
+        from contact_footprint_reference_metric_4f20805d import native_metric
+        from contact_held_peak_material_locations_4f20805d import read_locations
         from contact_footprint_shell_embedding_4f20805d import augmented_shell,augmented_contact
         from contact_footprint_source_tangent_4f20805d import FootprintStream
         from contact_source_predict_correct_4f20805d import ShellRule,LoadedControl,candidate,relax
@@ -121,19 +123,24 @@ def run(a):
         for label,order,nt,cap in [('g5t512',5,512,32),('g3t512',3,512,16),('g5t1024',5,1024,32)]:
             guard();r=RadialRule(geom,order,nt,cap)
             gradient[label],gram[label],maps[label],checks[label]=shell_terms(original,x0,foot,r,nt,direction)
-        primary='g5t512';added=maps[primary]
+        primary='g5t512'
+        added,coupling,metric=native_metric(original,foot,fr['H0'],W0,gram[primary],maps[primary])
         checkpoint=saved_checkpoint(a,q)
         if checkpoint is not None:
-            old_reference=checkpoint[3]
-            gram_error=np.linalg.norm(old_reference['local_H0']-gram[primary])/np.linalg.norm(gram[primary])
-            metric_error=np.max(abs(old_reference['local_W'].T@gram[primary]@old_reference['local_W']-np.eye(foot.size)))
-            check(gram_error<2.e-10 and metric_error<1.e-7,'Saved maps no longer represent the measured local energy')
-            added=old_reference['local_W']
-            out['resume_reference']=dict(natural_matrix_relative=gram_error,natural_metric_max_abs=metric_error)
-        local_refs=preserve_arrays(a.out,dict(local_W=added,local_H0=gram[primary]))
+            prior=checkpoint[3]
+            gram_error=np.linalg.norm(prior['source_local_H0']-gram[primary])/np.linalg.norm(gram[primary])
+            change=np.linalg.solve(added,prior['local_W'])
+            metric_error=float(np.max(abs(change.T@change-np.eye(foot.size))))
+            lift_error=float(np.linalg.norm(coupling@change-prior['coupling'])/max(1.,np.linalg.norm(prior['coupling'])))
+            check(gram_error<2.e-10 and max(metric_error,lift_error)<1.e-7 and
+                  checkpoint[4]==metric['joint_native_metric_resolved'],'Changed natural normalization or old-local projection')
+            added,coupling=prior['local_W'],prior['coupling']
+            out['resume_reference']=dict(natural_matrix_relative=gram_error,natural_metric_max_abs=metric_error,lift_error=lift_error)
+        out['natural_reference']=metric
+        local_refs=preserve_arrays(a.out,dict(local_W=added,source_local_H0=gram[primary],coupling=coupling))
         save(a.out/'local_reference.json',dict(source=q,producer_sha256=digest(__file__),arrays=local_refs,
-             scaling='The 4113 old coordinate columns are unchanged; the 36 new columns are scaled by their own natural Koiter Gram. Cross-blocks of the loaded tangent are retained.'))
-        out['additional_directions']={k:dict(report=checks[k],full_new_residual_inf=float(max(abs(added.T@(gradient[k]+cg)))),
+             common_native_metric=metric['joint_native_metric_resolved'],scope=metric['reference']))
+        out['additional_directions']={k:dict(report=checks[k],local_only_virtual_work_inf=float(max(abs(added.T@(gradient[k]+cg)))),
                      natural_gram_relative_to_primary=float(np.linalg.norm(gram[k]-gram[primary])/np.linalg.norm(gram[primary])),
                      projected_difference_inf=float(max(abs(added.T@(gradient[k]-gradient[primary]))))) for k in checks}
         # Compare directional differences against their halving change and summation noise.
@@ -142,7 +149,7 @@ def run(a):
             err=abs(num[-1]-reference)
             check(err<=5*abs(num[0]-num[1])+1.e-6*max(1.,abs(reference)),
                   'Independent material directional work differs from the added field gradient')
-        W=np.zeros((len(x),W0.shape[1]+foot.size));W[:len(x0),:W0.shape[1]]=W0;W[len(x0):,W0.shape[1]:]=added
+        W=np.zeros((len(x),W0.shape[1]+foot.size));W[:len(x0),:W0.shape[1]]=W0;W[len(x0):,W0.shape[1]:]=added;W[:len(x0),W0.shape[1]:]=-W0@coupling
         A=np.column_stack((A0,np.zeros((6,foot.size))))
         def reuse(rows):
             check(rows.shape==A.shape and np.max(np.linalg.norm(rows-A,axis=1)/np.linalg.norm(A,axis=1))<2.e-10 and
@@ -152,7 +159,7 @@ def run(a):
         try:ex=Experiment(shell,None,p)
         finally:del shell.whitener
         ctrlid=dict(parent_x=raw(x0),K=24,M=28,local_basis=foot.patches,h=.6,theta=80.,contact=[96,3072,256.],
-                    A_sha256=raw(A),old_W_sha256=raw(W0),local_W_sha256=raw(added),source='g5t512',
+                    A_sha256=raw(A),old_W_sha256=raw(W0),local_W_sha256=raw(added),local_coupling_sha256=raw(coupling),natural_metric=metric['reference'],source='g5t512',
                     implementation=plan['implementation'])
         ctrl=LoadedControl(shell,ex,cp,W,p,theta,sha256(json.dumps(ctrlid,sort_keys=True).encode()).hexdigest())
         ctrl.refine_contact_switch=True
@@ -160,7 +167,7 @@ def run(a):
         def record(e):
             log.append(e);save(a.out/'local_material_operator_log.json',dict(events=log))
         def rule(order,nt,cap,fraction):
-            stream=FootprintStream(original,foot,added,W0,record,SimpleNamespace(geometry=geom),None,'source',nt,None,cap,order,
+            stream=FootprintStream(original,foot,added,W0,coupling,record,SimpleNamespace(geometry=geom),None,'source',nt,None,cap,order,
                                    a.grid_dir,a.kernel_cache_mib*fraction,a.tile_rings,guard)
             return ShellRule(stream,'g%dt%d'%(order,nt))
         high=rule(5,512,32,.66);predict=rule(3,256,16,.34)
@@ -172,11 +179,11 @@ def run(a):
             high.bind_signed(x,1000*old['shell_J'],np.r_[fr['shell_gradient'],gradient[primary]],details)
             start=ctrl.read(high,x,d);out['initial']=start[2]
             check(high.traversals==0 and np.allclose(start[1][:4113],fr['projected_total'],rtol=2.e-7,atol=2.e-9)
-                  and np.allclose(start[1][4113:],added.T@(gradient[primary]+cg),rtol=2.e-8,atol=2.e-9),
+                  and np.allclose(start[1][4113:],added.T@(gradient[primary]+cg)-coupling.T@fr['projected_total'],rtol=2.e-8,atol=2.e-9),
                   'The old gradient or new virtual works changed on joining the fields')
             out['initial_equator']=ring_measure(original,x0,theta)
             out['bulk_inclusion']=dict(physical_old=len(x0),allowed_old=4113,added=foot.size,allowed_total=W.shape[1],
-                                         control_zeros=int(np.count_nonzero(A[:,len(x0):])),old_gradient_inf=float(max(abs(start[1][:4113]))))
+                                         new_upper_nonzero_entries=int(np.count_nonzero(A[:,len(x0):])),old_gradient_inf=float(max(abs(start[1][:4113]))),new_gradient_inf=float(max(abs(start[1][4113:]))))
             flush()
             if checkpoint is None:z,dd,actual=x,d,start
             else:
@@ -190,6 +197,10 @@ def run(a):
             save(a.out/'relaxation.json',trace);last=keep(z,dd,final);out['final']=final
             if not ctrl.allowed(final) or final['total_potential_J']>old['total_potential_J']+2.e-11:
                 out['stage']='unresolved augmented source equilibrium';flush();return 2
+            fine_gradient=ctrl.read(high,z,dd)[1]
+            out['terminal_gradients']=dict(old_4113_inf=float(max(abs(fine_gradient[:4113]))),
+                     additional_36_inf=float(max(abs(fine_gradient[4113:]))),complete_inf=float(max(abs(fine_gradient))),
+                     common_native_reference=metric['joint_native_metric_resolved'])
             out['old_to_augmented']=compare_values(old,final)
             ef,gcf,gdf,mf,sf=cp.value(z,theta,dd,p.penalty)
             ex.iso.evaluate(x,theta,stats);ex.iso.evaluate(z,theta,sf);out['fingers']=sf['fingers']
@@ -210,12 +221,15 @@ def run(a):
                 peaks=envelope(levels[96,512]);out['peak_coordinates']=levels[96,512]['extrema']
                 out['face_sampling']=dict(radial=compare_envelopes(levels[48,512],levels[96,512]),
                                          angular=compare_envelopes(levels[96,256],levels[96,512]))
+            out['current_peak_locations']=read_locations(shell,z,out['peak_coordinates'],sf['fingers'],raw(z))
             out['face_adjacent']=difference(signed['signed_read']['fine_envelope'],peaks)
             out['finer_equator']=ring_measure(shell,z,theta);out['stage']='stationary enlarged field';flush()
             spec,cal=ctrl.spectrum(high,z,dd,guard)
             check(spec['dimension']==len(spec['sorted_eigenvalues'])==4149,'Incomplete augmented loaded spectrum')
             save(a.out/'local_loaded_spectrum.json',dict(spectrum=spec,calibration=cal))
             out['spectrum_head']={k:spec[k] for k in ('dimension','classification','active_side_lowest','projected_inf','tolerance')}
+            out['common_native_reference_classification']=(spec['classification'] if metric['joint_native_metric_resolved']
+                      else 'unresolved in the original common native metric; the measured spectrum is reported in the stated block coordinate metric')
             out['spectrum_sha256']=digest(a.out/'local_loaded_spectrum.json')
             out['stage']='complete';flush();return 0
         finally:high.stream.close();predict.stream.close()

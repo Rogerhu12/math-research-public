@@ -7,9 +7,10 @@ from contact_grouped_material_tangent_4f20805d import checked_action
 
 
 class FootprintStream(StreamedShell):
-    def __init__(self,original,foot,local_map,old_map,record,*args):
+    def __init__(self,original,foot,local_map,old_map,coupling,record,*args):
         super().__init__(original,*args)
-        self.foot,self.local_map,self.old_map=foot,local_map,old_map
+        self.foot,self.local_map,self.old_map,self.coupling=foot,local_map,old_map,coupling
+        self.old_shift=old_map@coupling
         self.size=original.size+foot.size
         self.record=record
         self.calibrated=set()
@@ -32,7 +33,7 @@ class FootprintStream(StreamedShell):
         from koiter_block_tangent_kernel_4f20805d import local_material_tangent,cartesian_tangent
         n,k=self.old.size,self.old_map.shape[1]
         if (not np.array_equal(W[:n,:k],self.old_map) or not np.array_equal(W[n:,k:],self.local_map)
-                or np.any(W[n:,:k]) or np.any(W[:n,k:])):
+                or np.any(W[n:,:k]) or not np.allclose(W[:n,k:],-self.old_shift,rtol=2.e-12,atol=2.e-13)):
             raise ValueError('Changed archived or added coordinate map')
         probe=np.cos(.713*np.arange(W.shape[1]))/np.sqrt(W.shape[1])
         direction=W@probe
@@ -83,7 +84,11 @@ class FootprintStream(StreamedShell):
         if len(seen)!=len(self.schedule):raise ValueError('Missing original material tiles')
         left=self.old_map.T@cross@self.local_map
         right=self.local_map.T@reverse@self.old_map
-        H=np.block([[H0,left],[right,self.local_map.T@small@self.local_map]])
+        delta=H0@self.coupling
+        low=self.local_map.T@small@self.local_map
+        low-=self.coupling.T@left+right@self.coupling
+        low+=self.coupling.T@delta
+        H=np.block([[H0,left-delta],[right-self.coupling.T@H0,low]])
         new_err=checked_action(H@probe,W.T@expected,'current complete bulk and compact allowed tangent')
         self.record(dict(status='complete augmented tangent',source_tiles=len(seen),old_allowed=k,
                          added=self.foot.size,complete_allowed=len(H),whole_allowed_HVP_relative=new_err))

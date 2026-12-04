@@ -9,7 +9,7 @@
     "--plan",
     "{task}/parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
     "--plan-sha256",
-    "ae051a6d84c1485921ddaebf23cfd6c2247aeac5a3d72422ee12f8ecb83dce11",
+    "623c598b7829d5ec0cce5b20b4d5293c68e7a3a7f21ac185f4903689aca51b09",
     "--minutes",
     "270",
     "--kernel-cache-mib",
