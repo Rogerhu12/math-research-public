@@ -1,0 +1,14 @@
+{
+  "run": "47256585748",
+  "case": "contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024",
+  "directory": "results/runs/47256585748/extension-1-contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024",
+  "job_id": 144785315165,
+  "source_sha": "ca222279b815f65abe86d23bbe06302b993d87ba",
+  "producer_sha256": "d46d551702f60b61135abb6a9683ad7fbec583cefbfc9e027c301013032f0858",
+  "receipt_sha256": "0beaccf8b937b62c1d5ccc0c62312d87d0c54b34b18e885ffa198e71b5da641c",
+  "artifact_id": 15808654891,
+  "zip_bytes": 248326,
+  "zip_sha256": "f83775306fad5a2f594ac66980718325c12e6153c18a7ed6450d5bf5d8cfcb2f",
+  "summary_sha256": "15bb3b8700f50bef5015d0dc2c9e0e24e90eb14d592548e158b17cfda449a055",
+  "spectrum_sha256": "22900c287c6626fde96533c7b70bda8e2e0bcb6c800a97b92c136e8d6a2556ab"
+}

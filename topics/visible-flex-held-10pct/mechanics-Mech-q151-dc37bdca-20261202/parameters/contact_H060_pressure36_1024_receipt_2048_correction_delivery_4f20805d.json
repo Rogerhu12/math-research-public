@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "path": "scripts/contact_H060_pressure36_measured_angular_next_4f20805d.py",
+      "bytes": 20458,
+      "sha256": "80a405e3f18a6b0c75bd3c3b6c9f08e040c519548c7911fdc410b1a259695651"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
+      "bytes": 3160,
+      "sha256": "841545d980be6c9d58ad5d0d0d38168446b85c6b28d5427ab2d191c1bb193d89"
+    },
+    {
+      "path": "parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d_job.json",
+      "bytes": 535,
+      "sha256": "5f3ff9dc53fdbb904cf09b5f165c3efc12f740cd63849c9cc89af8a6d07468dc"
+    },
+    {
+      "path": "scripts/contact_H060_pressure36_angular1024_received_4f20805d.mjs",
+      "bytes": 4509,
+      "sha256": "1e7f38423747938c2bb95cfd0c80728ec7c4d120b5cd9fc879a9af0eb9491d97"
+    },
+    {
+      "path": "parameters/contact_H060_pressure36_angular1024_received_4f20805d.json",
+      "bytes": 798,
+      "sha256": "ef256a2f2a377597feae57ccee933cd7236cb2aacf5114c20f807a9a986d562a"
+    },
+    {
+      "path": "results/contact_H060_pressure36_angular1024_received_4f20805d.json",
+      "bytes": 14834,
+      "sha256": "429695ca3aa3995b240f27233ce28b339e28727aeda3d9df5eda5a52fb396c2f"
+    }
+  ],
+  "job": {
+    "name": "contact-H060-fixed-out80-pressure36-G5-1024-to-2048",
+    "script": "contact_H060_pressure36_measured_angular_next_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "{task}/parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
+      "--plan-sha256",
+      "841545d980be6c9d58ad5d0d0d38168446b85c6b28d5427ab2d191c1bb193d89",
+      "--minutes",
+      "270",
+      "--tile-rings",
+      "4",
+      "--kernel-cache-mib",
+      "12000"
+    ]
+  }
+}
