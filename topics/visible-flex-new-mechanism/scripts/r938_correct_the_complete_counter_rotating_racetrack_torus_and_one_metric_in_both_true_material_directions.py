@@ -92,7 +92,7 @@ def trigonometric(phase,sw):
 
 def marks(t):
     # Half-chords are aligned in the initial coordinates, including the initial azimuthal phase.
-    return np.array([L,L,0,0]),np.array([F/2,F/2+np.pi,-F/2,-F/2+np.pi])
+    return np.array([L-.02,L-.02,.02,.02]),np.array([F/2,F/2+np.pi,-F/2,-F/2+np.pi])
 
 class Frame:
     def __init__(self,s,q,t):
