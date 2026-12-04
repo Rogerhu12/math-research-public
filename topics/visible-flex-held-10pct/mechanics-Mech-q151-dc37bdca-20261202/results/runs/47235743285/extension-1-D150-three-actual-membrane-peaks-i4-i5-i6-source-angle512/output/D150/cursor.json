@@ -1,0 +1,30 @@
+{
+  "contract": "33ca02bcf952ea3b34846715b9b6479f9b4fdead85818897d22fbd8abcdd5db1",
+  "done": 1110,
+  "maxima": {
+    "D150_h060-a0-i04": {
+      "value": 0.0002946351627770618,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.003562179582541609,
+      "theta_deg": 169.453125,
+      "material_location": "new_odd256_on_512"
+    },
+    "D150_h060-a0-i05": {
+      "value": 0.00033961430405465517,
+      "side": -1,
+      "chart": "shoulder",
+      "q": 0.003043867856041067,
+      "theta_deg": 169.453125,
+      "material_location": "new_odd256_on_512"
+    },
+    "D150_h060-a0-i06": {
+      "value": 0.000380537867472204,
+      "side": -1,
+      "chart": "shoulder",
+      "q": 0.0007369915459650564,
+      "theta_deg": 189.140625,
+      "material_location": "new_odd256_on_512"
+    }
+  }
+}
