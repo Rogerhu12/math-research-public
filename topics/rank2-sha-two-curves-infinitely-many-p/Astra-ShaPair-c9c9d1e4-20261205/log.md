@@ -45,3 +45,5 @@
 2026-12-05（Asia/Taipei；核查2026-12-04 23:02:16 UTC）｜R17已native推b4287697。登记R18：真实轴轮换B=C³；单轴递推由全轴对称继承，不误称单字符Γ不变。单Hilbert Eisenstein核在每个Q幂的一阶与真theta核一致；global核固定ℓ=5不可约见证及积分边界局部化，root逐式复核。Fricke正号审计另存。R18 native写入时执行器transport断线、恢复后临时clone被擦，按根8/17先小文本顺推，不记API为pull；继续real-torus真展开与首留数非零。
 
 2026-12-05（Asia/Taipei；核查2026-12-04 23:10:08 UTC）｜环境重置后再次部分克隆并实际pull：公7de37afa于23:05:48 UTC、私f2237662于23:06:16 UTC；根/题规则blob均未变。根全文读053b会R7真实offdiagonal反例，并读已刊Hsieh–Yamana§4/Thm7.4，区分真实toric展开接口与不适用的weight derivative；范围笔记已存。恢复被环境中断的三个子代理，继续R19/R20实际非零工作。
+
+2026-12-05（Asia/Taipei；核查2026-12-04 23:26:58 UTC）｜登记R19：实际有理Hurwitz邻点给完整原联合周期任意阶递推，二/三阶包含全部泛函修正与carry；根逐式核。补R17全960嵌入与40约化类枚举，root运行得20正/20负genus类。native push会话49663因transport断开不可收尾，API查main未见R19，按根8/17顺推本会小文本，继续非零研究，不计API为pull。

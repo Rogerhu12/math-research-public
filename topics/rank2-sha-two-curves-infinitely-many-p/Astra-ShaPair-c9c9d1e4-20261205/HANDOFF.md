@@ -38,11 +38,11 @@ Banwait 2609.08431v1 A/B 是逐素二阶判据，regulator单位本身不推出S
 
 ## 正在推进与严守的缺口
 
-R14已证：同一Q的精确−2素分母可避任意ηp个Q依赖幂剩余类（η独立p），有大量真实非零加项；整个乘积仍可能抵消。辅助/根已逐项复核PV、Selberg与Frei–Tinková常数，固定p后才让X趋∞。
+R14 ad4ae787已证：同一Q的精确−2素分母可避任意ηp个Q依赖幂剩余类（η独立p），有大量真实非零加项；整个乘积仍可能抵消。辅助/根已逐项复核PV、Selberg与Frei–Tinková常数，固定p后才让X趋∞。
 
 R15 c3de60a0已完整证明单边tame Hilbert对角的积分实现及所有good/bad Fourier系数：2(1+U_Q)G_Q=ind_Q(B_Q)f_E1。DDP(45–47)组件与归一化、DI12.3.4已核原文；实际椭圆层只有固定2幂乘Q。全Q幂以非回溯Hurwitz链支付，没有把局部首系数当全形式。非零G_Q仍可能完全落在U_Q=−1新层，须证明原标量非零。
 
-专职GAPS已更新至112a6126；#84 R5/R6/R7和#85 R1–R5均不能补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
+专职GAPS持续更新；已核#84至R12、#85至R8及私MT/CLS新结果，均未补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
 
 R16 6985825a已证：原完整ind_Q(B_Q)为真CM测试Fθ=AI(λθ²) Petersson投影Cν的首留数，Cν/ϖ ≡ r·ind(B)/[2(1+r)(r−s)]。归一化dyadic trace是2幂单位；p-diamond étale cover上的饱和积分字符格下降至Γ0(32Q)，r≠s,±1给真正单根投影。仍缺vϖ(Cν)=1的水平非消失。
 
@@ -50,16 +50,18 @@ R17 b4287697已证：在相反χ137、χ219的真实Gaussian辅助族，用k=Q�
 
 R18 03ae4e5e已证：原完整B_Q是三个实际相同单轴乘积的积，故为C_j³；单轴只需χ8(m)Σχ−4(d)。真Hilbert Eisenstein对角eν与单轴theta对角全系数模ϖ²相等，非Eisenstein整局部化后其单CM Petersson首留数为r·ind(B)/[6(1+r)(r−s)]。剩余绝对不可约用固定ℓ=5，p≥7足够；边界不引入变化分母。仍缺首留数非零。Fricke实际为+，不排U_Q=−1新层，笔记已保存。
 
+R19已证：通过原有理Hurwitz邻点和24元平均，精确计算联合周期任意阶jet；只到深度3就包括二/三阶全部global泛函修正及carry。实际二阶、三阶标量仍待非零。补R17的960个定向嵌入、40个类及137处det genus符号，根独立运行枚举。
+
+R20实二次torus完整展开、R21二阶有限域log核、R22对称化简、R23单临界L值归一正在独立核验；未登记的稿件不作已证引用。
+
 ## 同步、规则与环境
 
 最近公库实际pull：f13c8a8f61445cd2ab65293015ce6afa6f8ab90d（2026-12-04 23:15:07 UTC）；根/题规则blob核对未变。
 最近私库实际pull：f2237662e27bcc5585c28b62af3233341103d1c8（2026-12-04 23:06:16 UTC）；根/题规则blob核对未变。
-根/题blob：公 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714，均无变化。每次实际pull即核差异，至少每小时一次；只读改动并立刻依新规。QUEUE原唯一条目正确。
+根/题blob：公 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull即核差异，至少每小时一次；只读改动并立刻依新规。QUEUE原唯一条目正确。
 
-临时环境重置/502时依根8/17仅用小文本API顺推，API刷新不算git pull；终端已恢复并重建两库部分克隆。R15 c3de60a0、R16 6985825a均native推送，非快进立即rebase重推；规则每次核查。私库先前超时后已在22:57:04 UTC成功pull，公库最近rebase22:57:36 UTC；详情见log。凭据仅命令行临时环境，H<10KB，其余Markdown<100KB。
+R15 c3de60a0、R16 6985825a、R17 b4287697均native顺推成功；R18在执行器重置后按根8/17 API顺推03ae4e5e。23:05/23:06 UTC已恢复两库部分克隆；workspace满盘，仅用现有临时挂载，未删除他人文件。凭据只在命令行临时环境，未存文件；H<10KB，其余Markdown<100KB。
 
-23:02 UTC执行器再次断开并擦除临时clone；R18本地写入调用未返回成功，未声称native提交。依根8/17先API顺推小文本，再恢复部分克隆；API检查不计实际pull。R15/R16/R17的native成功提交均已远端确认。
+23:26:58 UTC查询R19 native执行会话失败，终端offline/502；23:27 API所读main 0b90a2a218b155359f84c07df6576bb8f9bda7ed中R19仍404。依根8/17保留本会小文本并顺推，不把未返回的native push或API刷新记作实际pull。两规则blob此次API核查仍未变；继续重试环境，同时继续推导和审稿。
 
-23:05/23:06 UTC已重建两库部分克隆并成功native pull，规则未变。workspace无可用块，使用现有临时挂载继续；未删除他人文件。R18 API顺推03ae4e5e已确认，相关评论#86 7426659902、#53 7426660139；#55 R13补告7426660670。
-
-新增原文审计：已刊Hsieh–Yamana§4可提供R18 real-torus展开接口，原向量及变化局部因子仍须核；Thm7.4的weight derivative不是本题tame首留数。已全文读053b会R7实际offdiagonal反例，不能把R12 lift在另一个Q的非零移给原mixed系数。见notes/2026-12-05-hilbert-period-source-scope.md。
+新增原文审计：已刊Hsieh–Yamana§4提供real-torus展开接口，Thm7.4的weight derivative不覆盖本题tame首留数。053b会R7的实际offdiagonal反例禁止将R12 lift在另一Q的非零移给原mixed系数。见notes/2026-12-05-hilbert-period-source-scope.md。
