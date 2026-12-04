@@ -1,5 +1,5 @@
 {
-  "checkpoint": "89d188b69a2f5fcbac2bf6329164d75dfcc02544",
+  "checkpoint": "b90e4a9a16c6e24a54e723f6b6917394b9297c1e",
   "files": [
     {
       "path": "scripts/amplitude_shared_odd_angle_membrane_sweep_4f20805d.py",
@@ -33,18 +33,18 @@
     },
     {
       "path": "scripts/receive_actual_108_fixed_fields_and_K81_angular_4f20805d.mjs",
-      "bytes": 3694,
-      "sha256": "1bf1b56781cc2aee4bf2bfe1eba229041ad1d110b8a88cec4ea88a4b0b4e456b"
+      "bytes": 4334,
+      "sha256": "de8ce03dbce817ed4334f5724b72592086f60bb01030ccac03ef97b5a055d8a0"
     },
     {
       "path": "parameters/receive_actual_108_fixed_fields_and_K81_angular_4f20805d.json",
-      "bytes": 2988,
-      "sha256": "b1785d521c2381a530b72d8dd5d0c1a885b56117c37b31d7fd63d181f2137f3a"
+      "bytes": 2340,
+      "sha256": "4f6a15c6b355394316fe3d18208ed8dfbce9d19a41d52c77b49d7bc351517774"
     },
     {
       "path": "results/actual_108_fixed_fields_and_K81_angular_received_4f20805d.json",
-      "bytes": 22055,
-      "sha256": "303e130859b7f8da6180d27beaac38337edf4207dbce63bf595a198888409c98"
+      "bytes": 16395,
+      "sha256": "f2537d9445a3566b32e1d4c59483530e6f4ff00efd2037a79600418c5675bf29"
     }
   ],
   "jobs": [
