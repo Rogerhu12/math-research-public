@@ -1,4 +1,4 @@
-# R938 — The two retained spindle rims permit one common lift in all eight meridian sign tests
+# R938 — All eight meridian sign tests exclude one common lift between the two retained spindle rims
 
 Official [run 47256360936](https://github.com/Rogerhu12/math-research-public/actions/runs/47256360936), [job 144784522286](https://github.com/Rogerhu12/math-research-public/actions/runs/47256360936/job/144784522286), read the registered 32,768-angle shoulder and the widened disk at $p=.55$ from their previously saved common 512 labels. The computation used the fixed 103-coefficient radius, physical meridian length $.885$, pole separation $2H=2.41213772746915\ldots$ and curvature allowance $5/H$.
 
