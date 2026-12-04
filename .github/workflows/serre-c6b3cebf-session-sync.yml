@@ -114,3 +114,5 @@ jobs:
 
 # Read-only synchronization. No scientific evaluation and no repository push.
 # Request: 2026-12-04 09:14 Asia/Taipei; local executor unavailable.
+
+# Second push after workflow activation: 2026-12-04 09:18 Asia/Taipei.
