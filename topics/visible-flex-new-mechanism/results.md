@@ -1,5 +1,12 @@
 # 结果索引
 
+## 斜置双圆极盘与真负赤道
+
+- [两个真实整圆在全部刚体配准下的尖锐宏观材料位移](results/R938-two-equal-circular-latitudes-with-different-axes-force-a-sharp-material-displacement-under-every-orthogonal-registration.md)。
+- [同一闭球的两斜极盘、真负曲率赤道、全双向法管和直径](results/R938-two-skew-planar-polar-disks-and-a-true-negative-equatorial-collar-fit-one-closed-sphere-with-a-strict-tube-and-diameter-budget.md)。
+- [前一路线的最终五姿态与整场两标签](notes/2026-12-04-47393921742-the-flat-southern-hard-circle-and-a-new-northern-bend-improve-the-complete-sphere-on-one-frozen-metric.md)。
+- [单北盘的四个真实相位短弦与最终空间试算](notes/2026-12-04-47396014120-four-actual-material-shifts-locate-two-short-chords-inside-the-free-smyth-annulus.md)。
+
 ## 单北盘的释放位姿和两次实际整面更新
 
 - [同一真北盘给平行双盘的全高度排除](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)。
