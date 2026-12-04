@@ -91,6 +91,39 @@ This supplies a second-derivative estimate by integrating the norms of the last 
 
 If the second boundary misses the fixed pose, its six residuals must be measured on this position. For a smooth receiving donor \(Y\), a collar correction can be defined by three radial Hermite basis functions times \(\partial_s^i(Y-X)\) at the terminal rim for \(i=0,1,2\). Clamp the other side of the collar to second order. This gives one Cartesian position and six exact rim traces, with all angular derivatives taken from the same three trace functions. A literal receiving open collar uses the donor itself there, with the transition completed before that collar begins. The new position requires its own metric, immersion, curvature and tube checks. A scalar residual or a single low Fourier mode cannot certify a correction of all these traces.
 
+
+## A position with both open hard collars and the prescribed squared distance
+
+There is a second development for nonzero residual which incorporates both poses. Keep the same \(g,f,O\). Prescribe \(f\) on open collars from the two actual isometric donors with their physical poses and positive support. Develop \(Q^-\) forward from the first hard frame and \(Q^+\) backward from the second, using the same periodic bundle frame. Define
+\[
+ L(u)=Q^+(s,u)(Q^-(s,u))^T,\qquad I_{\rm all}(u)=\int_0^{s_1}\|\mathcal F_{su}\|\,ds .
+\]
+The two equal radial connections give \(L_s=0\). Differentiating in \(u\) cancels \(C_u\) and leaves \(L_u=B^+(Q^-)^T+Q^+(B^-)^T\). Forward and backward versions of (2) show that \(\|L_u\|\le I_{\rm all}\). Let \(\theta(u)\) be the rotation angle of \(L(u)\). Its value at one material angle plus the integral of \(I_{\rm all}\) along either arc to \(u\) bounds \(\theta(u)\), by the rotation-angle length on \(SO(3)\). In particular the phase-dependent increase is at most half the full angular integral. The value at the initial angle is determined by both hard poses and radial transport.
+
+Assume \(\sup\theta=\theta_*<\pi\). Let \(V(u)=\log L(u)\) use the principal skew logarithm. It is single valued, periodic and smooth for smooth data. Put \(c_*=\theta_*/[2\sin(\theta_*/2)]\), with \(c_*=1\) at zero. The left-trivialized differential of the exponential in rotation-vector coordinates has singular value one on the axis and \(2\sin(\theta/2)/\theta\) on its perpendicular plane, by integrating the rotations through angles \(t\theta\) for \(0\le t\le1\). Thus \(\|V_u\|\le c_* I_{\rm all}\).
+
+Choose one smooth radial cutoff \(\chi\in[0,1]\), identically zero on the first hard collar and one on the second. The **same physical position** has two equivalent expressions
+\[
+  X=O+\exp(\chi V)Q^-W
+    =O+\exp((\chi-1)V)Q^+W.                                      \tag{5}
+\]
+It agrees with each true donor on its full collar, with all six traces. At every point it preserves the scalar \(f=|X-O|^2/2\) exactly. The determinant of the proposed shape tensor remains a diagnostic of the scalar trial; the second form of (5) is measured on (5).
+
+Put \(d_-(s,u)=\min\{RI^-,\int_0^s\lambda I^-d\sigma\}\) and \(d_+(s,u)=\min\{RI^+,\int_s^{s_1}\lambda I^+d\sigma\}\), with \(I^\pm\) integrating (1) from the respective rim to the point using positive measure. The orthogonal reference columns agree in the two representations of (5), since \(\exp(\chi V)Q^-=\exp((\chi-1)V)Q^+\). Differentiating the exponential by its integral formula gives normalized column error bounds
+\[
+ d_s=R|\chi_s|\theta/\lambda,\qquad
+ d_u=\frac1P\min\{d_-+R\chi c_* I_{\rm all},\
+                        d_++R(1-\chi)c_* I_{\rm all}\}.
+\]
+Consequently (3) holds for this clamped physical position with \(\delta=\sqrt{d_s^2+d_u^2}\). A wide transition reduces the radial cost of a residual relative rotation. For exact data, a fixed opposite pose can still impose a nonzero constant relative rotation. Equation (5) measures explicitly the cost of that discrepancy.
+
+For the actual Cartesian second derivatives write \(C=\chi V\), \(G=\exp C\), and \(Y=Q^-W\). Then
+\[
+ X_{ij}=G Y_{ij}+G_iY_j+G_jY_i+G_{ij}Y,\qquad
+ \|G_{ij}\|\le\|C_{ij}\|+\|C_i\|\|C_j\|.
+\]
+The estimate follows from the two ordered integrals for the second derivative of the exponential of a skew matrix; their simplex measures sum to one. The \(Y_{ij}\) are the derivatives of (2), and \(V_{uu}\) can be differentiated directly from the periodic relative rotation. If a bound is desired, differentiating \(L=\exp V\) twice and using the same two estimates gives \(\|V_{uu}\|\le c_*(\|L_{uu}\|+\|V_u\|^2)\). This explicitly includes angular variation of the relative register. Bounding \(E\) alone does not control that second derivative.
+
 ## Searching in the scalar variable
 
 An exact convex cap with principal curvatures in \([0,B_0]\) obeys \(0\preceq A\preceq B_0 h I\). At fixed \(g\) the full pointwise bound together with \(h\ge h_*>0\) is an exact convex constraint on the scalar two-jet after introducing one auxiliary \(y\):
