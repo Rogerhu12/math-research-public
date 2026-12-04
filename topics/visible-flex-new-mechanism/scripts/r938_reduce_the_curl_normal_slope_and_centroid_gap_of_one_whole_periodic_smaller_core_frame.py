@@ -90,7 +90,7 @@ def main():
         save()
         for k,rec in cfg['input_objects'].items():
             if file_info(inp/rec['name'])!=rec:raise ValueError('Changed original '+k)
-        files={k:inp[v['name']] for k,v in cfg['input_objects'].items()}
+        files={k:inp/v['name'] for k,v in cfg['input_objects'].items()}
         with np.load(files['parent'],allow_pickle=False) as d:
             base=Carry(Frame.load(files['frame']),*d['widths'],d['phase_windows'],int(d['order']),float(d['inner'])).carry()
         with np.load(files['rims'],allow_pickle=False) as w:
