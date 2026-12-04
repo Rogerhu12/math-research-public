@@ -1,5 +1,13 @@
 # 离完成还缺什么
 
+## 2026-12-04 14:56 UTC，两真极盘的完整空间预算和第一组连接实物
+
+$W=.15,h=1.17,H=1.06$ 的四分之一交换双 Smyth 极盘给出一个可继续使用的硬输入。对全部硬点，四标材料位移下界 $>.88363328$、直径 $<2.549766$、半径 $.29$ 的内球中心直径加 $.58$ 小于 $2.605773$。两张真盘的双侧 $.30$ 管已证。全闭物形仍须在这些盘之间连成，并以同一物形落实旋转度量。[精确定理及两层出口](results/R938-two-moderately-curved-smyth-poles-leave-a-certified-diameter-budget-for-their-entire-inward-ball-centers.md)
+
+这组新硬件上的首条镜弧与其交换像在两端闭合到 $4.78\cdot10^{-15}$，但同一参考在正曲率纬圈上仍有异号冲突，四分之一相位短弦超额为 $1.92433$。三种全角延伸在柱坐标中穿轴，细网度量误差均大于 $20$。它们没有可用于精化的固定 $g$。先前 $W=.001$ 的三个独立终态也已登记，不能把旧钟或旧镜弧移到新极盘。[新硬件上的首批整桥](notes/2026-12-04-47359052359-the-moderate-smyth-meridians-close-but-their-first-three-cylindrical-annuli-fold.md)；[原硬件上的共同钟和三种延伸](notes/2026-12-04-47354462818-the-quarter-reversed-smyth-mirrors-fit-the-spatial-diameter-but-have-opposite-normal-signs-on-a-positive-latitude.md)
+
+宽环新世界 $S=1.14,H=1.45,\alpha=.52,h=.998$ 的两端真实支撑留正。两处镜截面和斜向支撑将五种登记角差的最大条件度量误差下界从 $.13732$ 降至 $.08013$，仍远高于 $10^{-6}$。原负肩自由极的三组 $H=1.245$ 连续经线则已由直径归一化的四点弦严格排除一次 $10^{-6}$。这两项排除均随各自的物理输入，未及所有可选腰或极盘。[宽环新截面实物](notes/2026-12-04-47356514965-two-physical-wide-mirror-sections-and-an-oblique-support-improve-five-registered-short-chains.md)；[三组连续经线的严格排除](notes/2026-12-04-47352610653-the-continuous-meridian-integrals-inherit-all-three-one-ppm-diameter-obstructions.md)
+
 ## 2026-12-04 14:17 UTC，四分之一双盘的整图和其他两组实物
 
 逆向 Smyth 极盘的候选现固定下盘为四分之一转后作水平反射。纯水平反射的下盘已经被成对内球直径排除。四分之一转的全部硬片内球中心满足严格的 $2.84$ 直径预算（已计入两倍 $.29$）；这个数字尚无中环贡献。[第一幅反向整图](notes/2026-12-04-47348066518-the-first-reverse-smyth-double-matches-the-registered-seam-after-a-large-spatial-correction.md)有直径下界 $4.04765$，细网曲率 $380.57$。[随后三幅物理星图](notes/2026-12-04-47351656591-the-quarter-swapped-smyth-star-joins-the-two-hard-rims-but-its-geodesic-latitudes-develop-caustics.md)分别以真实空间经纬取参。末图直径下界 $2.96253$，其 $.29$ 内球倘若均在实体内需 $D\ge3.03154$；细网曲率 $12.9026$。112 条真实上口法向测地线只有 6 条到达下口，46 条返上、60 条遇焦。四标幅度仍属两真硬片。共同旋转度量、全管和异像标记缺口仍在。
