@@ -1,0 +1,35 @@
+{
+  "source": "scripts/r938_enclose_the_true_smooth_shoulder_clock_and_the_exact_early_cut_receiver_coefficients.py",
+  "source_blob": "48bd32f6efbe7938aa6ccc995cc05c12a9972338",
+  "original_scalar_source": {
+    "path": "scripts/r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature.py",
+    "blob": "3d0a5dd50f4f5dd6e559f11839edba6a7bb88d63"
+  },
+  "proof": {
+    "precision": 192,
+    "order": 16,
+    "middle_cells": 384
+  },
+  "inputs": [
+    {
+      "folder": "sector",
+      "run": 47266342655,
+      "artifact": 15809106447,
+      "zip_bytes": 99130,
+      "zip_sha256": "05ab39c4b4acee1d73799f82bba4101533e0542a993d4e6ab437b3bc812656b9",
+      "name": "summary.json",
+      "bytes": 7401,
+      "sha256": "f8eebfda18aa52dae921590b658cd4fe38d23b0682d22f49663feeae2b2b0737"
+    },
+    {
+      "folder": "long_clock",
+      "run": 47257977559,
+      "artifact": 15804542329,
+      "zip_bytes": 20563257,
+      "zip_sha256": "28371a783d631d60c8be5b754b5a08aa9678138342682a3ea64e5a46575e79bc",
+      "name": "summary.json",
+      "bytes": 77284,
+      "sha256": "bf5e568e5c4349a8ad10e597af9dec0fdb34a2a59def55c29d585429c6fedf85"
+    }
+  ]
+}
