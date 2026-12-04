@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h010-three-actual-positive-i13-to23",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_three_actual_i13_to23_4f20805d.json",
+        "--plan-sha",
+        "785dbac042da21ef8f4df59203ec95dceded849c6857734434aaf71cc754c309",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    }
+  ]
+}

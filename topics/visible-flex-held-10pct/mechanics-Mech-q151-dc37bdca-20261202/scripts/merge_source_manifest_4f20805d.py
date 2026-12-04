@@ -112,6 +112,8 @@ RECEIPTS = (
      ('batch61_H080_measured_fine_pad_and_displacement_successor', 'batch61_H040_two_distinct_held_successors', 'batch61_K65_fixed_wall_h005_source_angular_comparison', 'batch61_H150_measured_interiors_and_registered_histories', 'batch61_five_angular_midplane_source_peaks', 'batch61_execution_and_scope')),
     ('extension_progress68_held_fine_pad_sources_and_four_radial_fold_brackets_4f20805d.json', '4ce77a178ace3830f7378c657592f56c25ae96f73036d744fcda23b13efcef05',
      ('batch62_actual_soft_return295_and_fixed_out30_fine_pad', 'batch62_actual_H040_force_and_surface_candidates', 'batch62_actual_H8_D40_angular_source_fields', 'batch62_actual_a30_K81_M5_radial_bracket', 'batch62_four_true_successors')),
+    ('extension_progress69_held_strain_peaks_and_two_independent_thin_wall_axes_4f20805d.json', 'c1eb249efc61a0651db9ef508a25515087fa91f488b29a14ca222f40d49546f0',
+     ('batch63_held_three_layer_strains_at_fourteen_selected_fields', 'batch63_actual_H020_K24_fine_fixed_90_and_two_penalties', 'batch63_actual_H060_pressure_local_successor', 'batch63_actual_three_H010_original_paths', 'batch63_actual_original64_M7_G3_outer_budget_and_common_wall', 'batch63_actual_H010_local_reference_not_yet_identified', 'batch63_prepared_five_source_requests')),
 )
 
 

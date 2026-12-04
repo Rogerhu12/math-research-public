@@ -1,0 +1,57 @@
+{
+  "source": {
+    "producer": "47168598134/1/fold-source-a90-actual-K65-M5-to-M7-G3-G5/15787279082/c3af7b89490e5ace03e89cb472cf16e7f3d926b4f586ff57cb8e623bddaf4a31",
+    "job": 144475538783,
+    "source_commit": "5079bb469903838e9ebf074cf86feff94d666b07",
+    "manifest_sha256": "ad8e28de5f13c1c482916e820bed2239c8c5aa1ab8966ed3e63596847af9e5af",
+    "entry": "fold_K65_source_M5_to_M7_center_4f20805d.py",
+    "script_sha256": "d3d74a2e2571cfe147ab89199ba163741ea2aa07bf315f0539217e718d4106bd",
+    "solver_step": "success",
+    "checked_small_documents_against_official_manifest": true,
+    "archived_NPZ_reopened": false
+  },
+  "grid": [
+    64,
+    128
+  ],
+  "angle_deg": 90,
+  "K": 65,
+  "M": 7,
+  "role": "near-full local branch fold candidate",
+  "G3_status": "outer_iteration_budget",
+  "physical_field": {
+    "checkpoint_file": "G3/states/3338ce50ba7bbb513a1f93015ecf211625ff8eb4bbead31786137330d8821c07.npz",
+    "checkpoint_sha256": "3338ce50ba7bbb513a1f93015ecf211625ff8eb4bbead31786137330d8821c07",
+    "x_sha256": "8da6db003a99e1793c9c80f5a1f64bd304ef611dc77fa83a9953038f1f7db9b4"
+  },
+  "G3_candidate": {
+    "outer": 12,
+    "h_mm": 0.01022883413545319,
+    "C_mm": 8.440960547094676,
+    "force_N": 3.029341490612881e-06,
+    "k_N_per_mm": -4.7305620078286105e-07,
+    "projected_inf": 1.2871721856767656e-12,
+    "fixed_section_lambda_min": 0.0011441056770682928,
+    "fixed_section_lambda_max": 159.35245191805686,
+    "negative": 0,
+    "near_zero": 0,
+    "all_fixed_coefficients": 2932
+  },
+  "tolerances": {
+    "curvature": 3e-06,
+    "force": 1e-07,
+    "inner": 1e-08
+  },
+  "G5_started": false,
+  "critical_thickness_accepted": false,
+  "source_sides_verified": false,
+  "natural_metric": {
+    "identity": "cabe00f234485b873c6da3583f36999ee53b368655f69da8a63fd1126ea02e98",
+    "sha256": "7f2733b7f6f12de58e53ec9d83dd1dd5316b3d0af776137d51fc2cc788929c60",
+    "dimension": 2940,
+    "upper_shards": 92,
+    "reference_h_mm": 0.024,
+    "native_HVP_relative": 1.5977664639001583e-15
+  },
+  "source_rule_pair_sha256": "c12caad0c7e85dca531e08bf7dc55c889150e6b80262a6108fb349d4105f9a68"
+}

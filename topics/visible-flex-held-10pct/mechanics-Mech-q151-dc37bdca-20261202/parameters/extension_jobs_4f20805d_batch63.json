@@ -1,0 +1,115 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Test two actual hand fields, continue the three missing H150 low-thickness amplitude routes, and distinguish the actual K65/M7 thickness-center and fixed 0.005 mm barrier comparisons on their registered 64 material rings.",
+  "source_parameters": [
+    "parameters/contact_H020_fixed_out90_K24_M8_penalty_256_4f20805d.json",
+    "parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
+    "parameters/amplitude_H150_h010_three_actual_i13_to23_4f20805d.json",
+    "parameters/fold_actual_K65_M5_to_M7_original64_signed_fetch_4f20805d.json",
+    "parameters/fold_actual_a90_h005_64ring_K65_M5_to_M7_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_fixed_out90_K24_M8_penalty_256_4f20805d.json",
+        "--plan-sha256",
+        "8fae901564adecc44f504226d838ec6b98c10b349d7e53f26e606bea26f72437",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ],
+      "name": "contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads",
+      "script": "contact_thin_fixed_K24_same_pad_penalty_4f20805d.py"
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
+        "--plan-sha256",
+        "623c598b7829d5ec0cce5b20b4d5293c68e7a3a7f21ac185f4903689aca51b09",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ],
+      "name": "contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks",
+      "script": "contact_H060_80_pressure_footprints_4f20805d.py"
+    },
+    {
+      "name": "H150-h010-three-actual-positive-i13-to23",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_three_actual_i13_to23_4f20805d.json",
+        "--plan-sha",
+        "785dbac042da21ef8f4df59203ec95dceded849c6857734434aaf71cc754c309",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_K65_M5_to_M7_original64_signed_fetch_4f20805d.json",
+        "--request-sha",
+        "3683e4ef111423b9164b5cefb64b65c2712c74f27e5e18f71ada94225b5a2422",
+        "--minutes",
+        "278",
+        "--resume",
+        "47168598134/1/fold-source-a90-actual-K65-M5-to-M7-G3-G5/15787279082/c3af7b89490e5ace03e89cb472cf16e7f3d926b4f586ff57cb8e623bddaf4a31"
+      ],
+      "name": "fold-a90-original64-K65-M7-continue-actual-G3-outer-budget",
+      "script": "fold_K65_source_M5_to_M7_center_4f20805d.py"
+    },
+    {
+      "name": "escape-a90-h005-original64-K65-actual-M5-to-M7",
+      "script": "fold_common_h005_actual_K65_M5_to_M7_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_a90_h005_64ring_K65_M5_to_M7_4f20805d.json",
+        "--request-sha",
+        "38b6497d77cc6c670bcdc29fb8be21f128b4e7ef619fa7d88b42701f34675542",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}

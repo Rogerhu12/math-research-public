@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "kind": "angular_center",
+      "producer": "47168598134/1/fold-source-a90-actual-K65-M5-to-M7-G3-G5/15787279082/c3af7b89490e5ace03e89cb472cf16e7f3d926b4f586ff57cb8e623bddaf4a31",
+      "job": 144475538783,
+      "source_commit": "5079bb469903838e9ebf074cf86feff94d666b07",
+      "manifest_sha256": "ad8e28de5f13c1c482916e820bed2239c8c5aa1ab8966ed3e63596847af9e5af",
+      "solver_step": "success",
+      "output": "fold_original64_a90_K65_actual_M7_G3_outer_budget_received_4f20805d.json"
+    },
+    {
+      "kind": "H010",
+      "producer": "47213375578/1/H150-h010-actual-restored-angles-i3-to12/15787766880/4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+      "job": 144636412271,
+      "source_commit": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+      "manifest_sha256": "bc42b055ba3bfab9ed74e8544c89588b1fc3396583e32373b28b7327eaec0671",
+      "solver_step": "success",
+      "output": "free_shell_H010_a45_a60_a90_actual_i3_to12_received_4f20805d.json"
+    },
+    {
+      "kind": "W1",
+      "producer": "47224326225/1/H010-phase5-actual-K57-W1-exact-native-material-recovery/15786549008/234667d3e27215824de0f27d989d9f8aa9e2b12bb2a9c2acfde743052d55530c",
+      "job": 144674549184,
+      "source_commit": "4be8f4dd90c12a04c89faaf1f576d6085eb71f27",
+      "manifest_sha256": "eaf9606ea23b36dfc0c5c6e9dc9f3e18cf9b90ef3b03d42b719f864437173597",
+      "solver_step": "failure",
+      "output": "amplitude_H010_W1_actual_metric_whitening_failure_received_4f20805d.json",
+      "job_log_bytes": 66682,
+      "job_log_sha256": "3a5314385787b84d1c3b403ed7f206f72de4ee19fdc3df6cee42b6622efebdbc"
+    }
+  ]
+}

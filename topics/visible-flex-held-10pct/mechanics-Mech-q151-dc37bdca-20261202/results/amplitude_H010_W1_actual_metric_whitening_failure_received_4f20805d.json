@@ -1,0 +1,60 @@
+{
+  "source": {
+    "producer": "47224326225/1/H010-phase5-actual-K57-W1-exact-native-material-recovery/15786549008/234667d3e27215824de0f27d989d9f8aa9e2b12bb2a9c2acfde743052d55530c",
+    "job": 144674549184,
+    "source_commit": "4be8f4dd90c12a04c89faaf1f576d6085eb71f27",
+    "manifest_sha256": "eaf9606ea23b36dfc0c5c6e9dc9f3e18cf9b90ef3b03d42b719f864437173597",
+    "entry": "amplitude_H010_W1_exact_native_environment_4f20805d.py",
+    "script_sha256": "94e2698fb60d7762f740673e2f60d5373163f410d74edaf48c3beafd10f0f665",
+    "solver_step": "failure",
+    "checked_small_documents_against_official_manifest": true,
+    "archived_NPZ_reopened": false
+  },
+  "registered_native_matches": true,
+  "selected_environment": [
+    "automatic",
+    ""
+  ],
+  "failure": {
+    "status": "failed",
+    "reason": "Full physical natural metric remains unresolved",
+    "exception": "ValueError",
+    "frames": [
+      {
+        "file": "amplitude_H010_W1_exact_native_environment_4f20805d.py",
+        "line": 82,
+        "function": "compute"
+      },
+      {
+        "file": "amplitude_H010_actual_K57_free_local_meridian_4f20805d.py",
+        "line": 185,
+        "function": "run"
+      },
+      {
+        "file": "amplitude_H010_registered_local_source_basis_4f20805d.py",
+        "line": 199,
+        "function": "install_metric"
+      },
+      {
+        "file": "single_F5_material_direction_4f20805d.py",
+        "line": 17,
+        "function": "require"
+      }
+    ]
+  },
+  "published_job_log_sha256": "3a5314385787b84d1c3b403ed7f206f72de4ee19fdc3df6cee42b6622efebdbc",
+  "published_job_log_bytes": 66682,
+  "reference": {
+    "identity": "68eb26fea7c2913544ad6a2384366af8040db5a74eae96f63652cd965c833d3e",
+    "dimension": 2937,
+    "sha256": "1e14b0d8414f0685fcce0f674e2e08fb2684303a1dea8e81ab15be454c6d88a6",
+    "G3_blocks": 654,
+    "maximum_block_HVP_relative": 5.073056543590874e-15,
+    "source_skew_upper_bound": 5.817691657235483e-16,
+    "shards": 92,
+    "index_sha256": "298fd549ea114a8c456acb6262e55b3021438a73dad9479fbf33ef0678bd161e"
+  },
+  "complete_whitening_verified": false,
+  "measured_new_equilibria": 0,
+  "physical_stability_measured": false
+}

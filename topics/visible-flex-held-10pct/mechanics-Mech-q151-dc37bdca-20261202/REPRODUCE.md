@@ -800,33 +800,9 @@ python scripts/amplitude_folds_4f20805d.py \
 
 [原命令、实际物理父与读取范围](notes/REPRODUCE_batches56_to58_history_4f20805d.md)。
 
-### 11.72 第五十九计算批的材料终点、两种松手及位移空间复核（4f20805d）
+### 11.72–11.73 第59至60批复现历史（4f20805d）
 
-在工程目录运行以下命令。第一个程序逐一核16组原生圈的实际起点、返零终点、独立姿态配准和活动节点，另核H150/.8软指双端同步45°的持住与两种释放。第二个程序用工程目录、已签参数、输出目录三个参数，重建M11两低态角积分、60°真实M7中心及90°同厚K49/K65势垒。后两个程序分别提取返零源驻点与两种释放、以及同步下端的极片反力矩。源件路径和逐件SHA256列于登记参数内，独立输出目录可用于与已签结果逐字比较。
-
-```bash
-mkdir -p /tmp/q151-b59-receipts
-node scripts/contact_H080_soft_sync_45_and_native_closure_4f20805d.mjs . parameters/contact_H080_soft_sync_45_and_native_closure_4f20805d.json /tmp/q151-b59-receipts
-node scripts/receive_actual_M11_fold_and_h005_4f20805d.mjs . parameters/receive_actual_M11_fold_and_h005_4f20805d.json /tmp/q151-b59-receipts
-python scripts/contact_fixed_history_and_release_received_4f20805d.py . parameters/contact_H020_fixed_free_return_zero_and_torque_release_source_reception_4f20805d.json /tmp/q151-b59-receipts/H020.json
-python scripts/contact_fixed_history_and_release_received_4f20805d.py . parameters/contact_H080_fixed_sync_return80_source_reception_4f20805d.json /tmp/q151-b59-receipts/H080.json
-```
-
-[七个作业、命令参数及各父签名](parameters/extension_jobs_4f20805d_batch59.json)（4967 B，SHA256 `a021b971f56bbd22d133c1d3c83ff35359d3eb452224b96f317299d55b44aab3`）。三个手持作业分别保持0.2 mm固定去90°K24、软指去295°的同一细指垫K16→20、软指返295°K16的真实两个指心；返支在25组中仅允许一组外围权重采用逐状态严格几何间隙验证。M11零端和30°低井各在自己的真实场组装完整变形截面，G5先合成主、半格两组源H和梯度，再作本级谱；G3独立。60°的M9折点固定原48环和K65，原M7的矩阵边框仅在同场、同厚时继承。90°、h=.010 mm两真谷鞍沿用已存256角，仅增加512角的256个奇点以复核中面峰。各作业的实际返回另记。
-
-### 11.73 第六十计算批的实际第二圈、释放材料滑动与固定厚度势垒（4f20805d）
-
-以下命令在工程目录运行。第一项读取.4 mm固定75°及软指270°、.6 mm固定80°、.8 mm同步返310°四个实场，逐件核对壳与手的真实终点、共同面网和原完整谱来源。第二项由原工件重建M13满端的256角读回、D150/.6三条60个场的角积分、90°共同h=.010 mm的K81谷鞍势垒。两项均输出到独立目录。
-
-```bash
-mkdir -p /tmp/q151-b60-receipts
-python scripts/contact_returned_measured_spaces_4f20805d.py --root . --plan parameters/contact_four_returned_space_checks_4f20805d.json --out /tmp/q151-b60-receipts
-python scripts/receive_M13_D60_orbits_K81_pair_4f20805d.py --base . --plan parameters/receive_M13_D60_orbits_K81_pair_4f20805d.json --out /tmp/q151-b60-receipts
-```
-
-0.2 mm四种握法中，原i144的材料形状和指节点均曾偏离i0。第一个手持作业从每种握法自己的真实i144继续第二圈，保留每5°实际前驱、系数、两个指心和材料六组位置/导数。仅完全相同的状态和相同控制允许引用第一圈确定性的其余段；近似会合记录后继续计算。另一个作业在同一真实返零固定／自由末态上将K12升至K16，再分别松腰和松极片。对两个实际松极片末态另作容许材料滑动试探，保持两个球心在世界坐标中固定，逐项检查膜能、弯能、接触功及两侧步差。近零斜率须同时超过原网差、步半差和正能量求和的浮点分辨，单一方向的结果仅属该条曲线。
-
-D150两条未读方位的40个正幅值场、H150八个补回场均复用自己的128角实梯度，只读奇半格并在合并后投影。H060/M13的9079维定幅谱取各自源规则，G5使用真实256角，G3独立；固定h=.005 mm的90°谷鞍由各自K65真的场继续K81。.010 mm原工件仅提供同一几何与参考厚度的K81天然度量。完整固定材料相位网的首点入口只登记代码。待几何作业实际签齐16组材料源节点、主半格及原计算状态后，才可登记相应物理父；本批未对该相位网开始平衡计算。 [六个作业及完整命令参数](parameters/extension_jobs_4f20805d_batch60.json)（4237 B，SHA256 `9e0084bb6c5a75573e6e884a13604cc1df798eeb4aed624b47e90c11eee985b8`）。
+[原命令、父场和签名参数](notes/REPRODUCE_batches59_60_history_4f20805d.md)。
 
 ### 11.74 第六十一计算批的软指真实细垫与固定厚度自由壳（4f20805d）
 
@@ -835,3 +811,17 @@ D150两条未读方位的40个正幅值场、H150八个补回场均复用自己�
 ### 11.75 第六十二计算批的实际手持分支与已测D150峰（4f20805d）
 
 0.2 mm软指返295°从自己的细垫K16真实末态增加204个壳方向到K20；0.8 mm两端同步、固定指距返310°保七个控制行，从824维增至1028维，分别回读上下驱动矩。0.6 mm固定去30°在96×3072及K24/M28同一物理网仅将罚参数128改为256，以原全量梯度回放后校正。D150仅0°的三个已实测场增加512角的奇半格读取中面峰并补原材料迹。 [逐作业参数与脚本](parameters/extension_jobs_4f20805d_batch62.json)，共4项，SHA256 `7026f45001e672a78d47b9ff24ef63abf4f3cf541caf0d321f98ba0acfaf3f6c`。
+
+### 11.76 第六十三计算批的手持三层应变、薄壁定幅路线与两个厚度问题（4f20805d）
+
+原0.2 mm去90°细指垫回件可由 `scripts/contact_thin_fixed_finer_pad_physical_received_4f20805d.py` 再读签名小件。0.6 mm去80°以原始两处压力极大值为局部支撑中心，原4113个可许坐标外加入36个紧支撑位移方向。保留原生天然能量度量的交叉项及新增方向自身能量；无法辨识时分别记录旧坐标、新坐标和合并余力。此处算子的解析小样自检独立于实际4119坐标壳体的数值结果。
+
+`scripts/receive_actual_original64_M7_H010_paths_W1_4f20805d.py` 读取签名文档，重建定幅30态、M7原G3断点和W1天然度量的三份小回执。三条0.1 mm后段各需11个新控制点；90°折点沿原中心断点续作，固定0.005 mm的谷和鞍则各用自己的实际父场。[五个作业的逐项原命令与参数](parameters/extension_jobs_4f20805d_batch63.json)，请求SHA256 `b0ce37abebfb7267668538297290dd9508eeced829432ed1b073a63d4c7e471a`。
+
+从本项目目录重建上述四份接收件，输出写入新的临时目录。
+
+```sh
+mkdir -p /tmp/q151-b63-verification
+python scripts/contact_thin_fixed_finer_pad_physical_received_4f20805d.py . parameters/contact_H020_fixed_out90_K24_M8_penalty_256_4f20805d.json /tmp/q151-b63-verification/contact_H020_fixed_out90_K24_finer_pad_received_4f20805d.json
+python scripts/receive_actual_original64_M7_H010_paths_W1_4f20805d.py --base . --plan parameters/receive_actual_original64_M7_H010_paths_W1_4f20805d.json --plan-sha a5332e80a8c6f35ac29093821f3295fbe8ccc9f407fb4c2a1a6e0dcb7c8b8797 --out /tmp/q151-b63-verification
+```
