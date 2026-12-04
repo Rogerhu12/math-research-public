@@ -1,0 +1,97 @@
+name: Visible larger bbc97128 bf5e nonzero mother and actual world continuation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-bf5e-continuation.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_bf5e_original.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_bf5e_relative.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_bf5e_solve.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue-whole-body:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-larger-amplitude/computations
+            topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-shoulder
+            topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shoulder
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Verify tracked topic byte budget
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          tree=subprocess.check_output(['git','rev-parse','HEAD:topics/visible-flex-larger-amplitude'],text=True).strip()
+          d=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1'],text=True))
+          if d.get('truncated'):raise RuntimeError('incomplete topic tree')
+          total=sum(x.get('size',0) for x in d['tree'] if x['type']=='blob')
+          print(json.dumps(dict(topic_tree=tree,tracked_topic_bytes=total,limit=200000000)))
+          if total>=200000000:raise RuntimeError('topic byte budget exceeded')
+          PY
+      - name: Restore hash-bound original field
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          python - <<'PY'
+          import subprocess,gzip,hashlib,time,zipfile
+          from pathlib import Path
+          archive=Path('input/weak.zip')
+          digest=lambda f:hashlib.file_digest(f,'sha256').hexdigest()
+          for retry in range(5):
+              with archive.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15690460574/zip'],stdout=f)
+              with archive.open('rb') as f:ok=digest(f)=='a267ccfaa733d5b8ec7433fdc47398e8b7054d97cf567335e6de7d9f566c457f'
+              if q.returncode==0 and ok:break
+              time.sleep(min(8*2**retry,45))
+          else:raise ValueError('original archive mismatch')
+          with zipfile.ZipFile(archive) as z:
+              def bound(suffix):
+                  names=[n for n in z.namelist() if n.endswith(suffix)]
+                  if len(names)!=1:raise ValueError('missing unique '+suffix)
+                  return z.read(names[0])
+              c=bound('full/shoulder/field.json.gz')
+              if hashlib.sha256(c).hexdigest()!='e6dabdc1bebe8415a85edcf3dee26474652543353da034d148291382a731be87':raise ValueError('original packed field mismatch')
+              Path('input/field.json').write_bytes(gzip.decompress(c))
+              Path('input/joint.json').write_bytes(bound('full/parameters/keep-shared-shoulder/joint-full72-axis-return.json'))
+          PY
+      - name: Develop and correct the same nonzero original field
+        run: |
+          set -euo pipefail
+          S=topics/visible-flex-larger-amplitude/computations/bbc97128_bf5e_solve.py
+          D=topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters
+          ARGS=(input/field.json input/joint.json "$D/keep-shared-shoulder/equator-support.json" "$D/keep-shoulder/fixed-target.json" output/correction.npz)
+          python -u "$S" solve "${ARGS[@]}" --nr 88 --nu 192 --step .0008 --evaluations 15 | tee output/solve.jsonl
+          python -u "$S" check "${ARGS[@]}" --nr 176 --nu 384 --step .0004 | tee output/fixed.jsonl
+      - name: Record actual parameter and audit checksums
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          p=Path('output');p.mkdir(exist_ok=True)
+          files=[dict(path=x.name,bytes=x.stat().st_size,sha256=hashlib.sha256(x.read_bytes()).hexdigest()) for x in sorted(p.glob('*')) if x.is_file()]
+          d=dict(run_id=os.environ['GITHUB_RUN_ID'],source_commit=os.environ['GITHUB_SHA'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,scope='Original nonzero 6955 shoulder. Change true turning-radius waist by one sixteenth. Keep the outside R298 cone and cap for a six-jet sewing measurement.',files=files)
+          (p/'manifest.json').write_text(json.dumps(d,indent=2)+'\n');print(json.dumps(d))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-bf5e-continuation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30
