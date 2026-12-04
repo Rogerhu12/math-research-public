@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-own-actual-i12-fixed-amplitude-joint-material-work",
+      "script": "amplitude_fixed_half_material_screen_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_actual_i12_joint_material_screen_4f20805d.json",
+        "--plan-sha",
+        "d5a84bdc1cef0264d0661b17497d9cd0d0b9fb08ff32a085b0fbaa408b2723ae",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}
