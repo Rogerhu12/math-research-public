@@ -60,7 +60,8 @@ class ArcChart:
         for j,v in enumerate(self.cap):
             if not (v>0 or v<0):self.crossings.append([max(0.,self.low[j]),min(1.,self.high[j+1])])
     def range(self,x,y):
-        a=max(0,bisect_left(self.high,float(x))-1);b=min(len(self.cap)-1,bisect_right(self.low,float(y))-1)
+        lo=float(np.nextafter(float(x),-np.inf));hi=float(np.nextafter(float(y),np.inf))
+        a=max(0,bisect_left(self.high,lo)-1);b=min(len(self.cap)-1,bisect_right(self.low,hi)-1)
         if a>b:raise ArithmeticError('The arc inverse cover is empty')
         v=self.cap[a]
         for w in self.cap[a+1:b+1]:v=combine(v,w)
