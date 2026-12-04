@@ -1,0 +1,5 @@
+{
+  "exception": "FileNotFoundError",
+  "reason": "[Errno 2] No such file or directory: '/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47274920796/extension-1-H150-actual-original48-three-anchors-source-L2-to-L3/output/points/H150_h010-a90-i00/progress.json'",
+  "status": "failure"
+}
