@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1889](results/R1889-all-ordinary-bitangent-contacts-nontorsion-and-orbit-rank.md)已证明所有原普通双切的指定接触差非挠，每个非有理完整共轭轨道的秩至少二；一般接触点不在三次域合成的困难已处理。剩下的是指定接触子群在原 p 图下的饱和/连接类，不能由无限阶、轨道秩或纯二挠等式推出。
+
 [R1888](results/R1888-original-rational-Kummer-pencil-and-matched-quadratic-twists.md)已将原图的两份非零匹配类实现在 Q 上的共同有理二扭，并可相继取独立二次角色，任意有限地方同时 p^a 可除。它清除了 R1886 见证的变化四次基域量词，原 E 的见证域可取双二次；仍没有跨 E,p 排除这种配对的算术定理。个别无分歧分点类对一般 E 亦可构造，不能单独当异常矛盾。全局缺口另见 [GAPS](GAPS.md)。
 
 [R1887](results/R1887-original-cubic-compositum-torsion-and-bitangent-hyperflex-exclusion.md)已排整个原四挠参数族，确定异常 E 及原 quartic Jacobian 在全部三次域合成上的挠群恰为二挠。27条非有理双切均普通；其接触点一般在所在线域的二次扩张，尚不能由本条直接断言全体接触差非挠或其 p 连接类非零。该真实点限制未关闭整或非整 j 的任一全局缺口。

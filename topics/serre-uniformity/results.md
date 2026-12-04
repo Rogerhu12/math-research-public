@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1889：全部原普通双切接触差非挠及完整轨道秩下界**：[R1889](results/R1889-all-ordinary-bitangent-contacts-nontorsion-and-orbit-rank.md)：在三次域合成的全部二次扩张合成中排奇挠；标量四层像下的八层反证把假想接触挠压到四阶，原正规 C3 与二挠 theta 关系排之。全部27条非有理双切的指定差非挠，每个完整共轭轨道秩至少二；尚无原 p 连接非零或 p 饱和界。
+
 - **R1888：原图 Kummer 的有理水平笔与共同有理二扭匹配点**：[R1888](results/R1888-original-rational-Kummer-pencil-and-matched-quadratic-twists.md)：范数零平方类经有理 nef 化给横截异常曲线的亏格一笔；反射惯性正规生成整图覆盖，Faltings 产生 Q 上两指定二扭的匹配非零 Kummer 类。角色可相继独立并同时满足任意有限地方的 p^a 可除性；原 E 两点在双二次域独立且联合分点域仅 p²。没有统一禁止该匹配的定理。
 
 - **R1887：全部三次域合成的确切挠群与原27条普通双切**：[R1887](results/R1887-original-cubic-compositum-torsion-and-bitangent-hyperflex-exclusion.md)：原异常 E 在 Q(3∞) 上恰有 E[2]；原三fold/Jacobian 恰有 J[2]。完整二进估值排 DLNS 四挠参数族，群论及唯一七挠参数排奇挠。全28双切至多一条超拐且只能为唯一有理线，未据此替代绝对 p 界。
