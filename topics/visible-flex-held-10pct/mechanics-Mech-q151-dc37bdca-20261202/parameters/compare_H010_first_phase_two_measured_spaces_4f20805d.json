@@ -1,0 +1,22 @@
+{
+  "W1_parent_sha256": "dfb5fbc79ba5abaacf5c7162ab30fc0bcf01ac938a8e996e0ed2e26bf2d92a04",
+  "sources": {
+    "canonical": {
+      "folder": "results/runs/47280244657/extension-1-H010-exact-runtime-canonical-F5-actual-history-step5",
+      "manifest_sha256": "fa43f6001a4ae87bb5295cc3299f2885894b6d22e4528fa9e52679223a84b990",
+      "producer": "cf3d90ec3e9965621020002fb0f316d52f2ca229",
+      "documents": {
+        "points/cycle_001/point_result.json": "2219e0591f21801f6a0a600ceff9f2267e2f9a18f28e4fd149d5c9a187f3e600",
+        "source.json": "483e9312e39b855769094655bf5c184b1d0a1fb053d6387f0681c76ea940166e"
+      }
+    },
+    "W2": {
+      "folder": "results/runs/47348018379/extension-1-H010-phase5-W1-to-W2-actual-equator-and-broad-shoulder",
+      "manifest_sha256": "d9dfee6adc7ace303256047536d623bacbd0d82351bf59fca9ae8d56d4460237",
+      "producer": "8ec6b8fd50af6ea88de4d6e6008c25620386b79e",
+      "documents": {
+        "W2_result.json": "6182876791722b5d6b805e5834d377a4ec321794e0af9faa6cd044ff78421589"
+      }
+    }
+  }
+}
