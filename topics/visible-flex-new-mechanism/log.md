@@ -171,3 +171,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ## 2026-12-04 15:51 UTC：独立物理图接固定熵支撑的原真领
 
 登记 `.github/workflows/visible-r938-fixed-support-physical-charts-20261204.yml`、`scripts/r938_read_both_true_physical_collar_charts_on_the_retained_fixed_supports.py` 及相应配置。473684两新support位置FD收敛，但材料钟Y越界/折叠；只恢复其固定C/ρ/τ，对未付的真物理(y,q)领图、两实际端口逆参数完整二jet、和支持中间新图继续，0重原局部FD/两钟/成功cut。新增 `r938_physical_plane_inverse_jets_with_the_actual_parameter_maps.py` 只将已得implicit系数保出，没有换足点方程。每块立即存，科学只在公开Actions。
+
+## 2026-12-04 15:57 UTC，第一组含非平物理腰的完整双盘连接
+
+登记题外工作流 `.github/workflows/visible-r938-full-smyth-bridge-on-a-smoothed-helical-waist-20261204.yml`。仅恢复已付2048角中等Smyth盘，保新极高1.15375/1.21625/1.27875；新建6个四分螺线光滑腰，逐站读真平筒和两端6迹。由一、二角原函数把两端真实困难数据送入同一全角位置，54组整环初值后仅对两张不同腰各作13空间+6共同度量系数的新有限拟合，持出读全物形、实际法球和材料误差。0重复634镜弧/旧极盘/旧范式。
