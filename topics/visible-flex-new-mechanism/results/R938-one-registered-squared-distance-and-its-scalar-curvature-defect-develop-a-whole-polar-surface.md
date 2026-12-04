@@ -71,6 +71,9 @@ The last equality uses \(\mathcal F_{su}W=0\), so a first-order defect in the fr
 \]
 In particular \(\delta<1\) gives rank two. Formula (1) in (3) only uses the scalar two-jet and intrinsic \(K\). It holds on a positive annulus with any number of curvature turns whenever \(h>0\); positivity of \(K\) is needed for specific convex relaxations below. On a disk reaching \(P=0\) the annular estimate requires a regular limiting bound or a separate Cartesian pole chart.
 
+
+For the exact equivalence the unknown is allowed to be only \(C^2\). In a compact coordinate rectangle approximate \(f\) in \(C^2\) by smooth scalar functions and keep \(h\) uniformly positive. Their \(C_i\) converge uniformly because they use only the scalar two-jet and the metric connection. Formula (1) gives uniform convergence of their curvatures to zero when \(E(f)=0\). Prescribe their starting frames by angular parallel transport on the initial edge. The frame equation in \(s\) and the estimate for \(B\) in (2) give uniform convergence of both first derivatives of \(Q\) to \(QC_i\). This constructs true flat \(C^1\) gauges on every rectangle. They differ by constant rotations on connected overlaps. Simple connectivity or the registered angular holonomy gives the global gauge as above. Since \(X_i=Q\vartheta_i\) is \(C^1\), the resulting position is \(C^2\). The forward direction for a \(C^2\) isometry follows directly from its two spatial derivatives. Bounds using \(\partial_u\mathcal F\) require the additional differentiability stated for those bounds.
+
 The following formulas give the six physical derivatives without differentiating an independently fitted angular field. Put \(H_{ij}=\partial_i\vartheta_j+C_i\vartheta_j=H_{ji}\). Then
 \[
  \begin{split}
@@ -107,5 +110,13 @@ There is also an inexpensive variational choice of initial scalar on a rotationa
  \end{split}                                                       \tag{4}
 \]
 The boundary expression only uses \(f,df\) on the rim and their tangential derivatives: in a unit tangent \(\tau\) its square bracket is \(f_\nu\nabla^2f(\tau,\tau)-f_\tau\nabla^2f(\tau,\nu)\). It is fixed by the registration. On \(K\ge0\) the last integral is convex. Its weighted linear Dirichlet problem \(\operatorname{div}(K\nabla f)=-2K/3\) gives the unconstrained interior minimizer with fixed values when \(K\) is uniformly positive. In using that Dirichlet minimum as a lower bound for fully registered trials, keep the **prescribed** boundary expression in (4). On an annulus reaching a flat seam one may use the variational infimum or work directly with admissible trial functions. For \(K,P,\lambda\) radial the interior problem separates into ordinary Fourier modes. A positive lower bound excludes that registered scalar problem; satisfying the integrated constraint does not force the pointwise equation. If an actual trial has \(E\ge0\) everywhere and the right side of (4) is nonpositive, continuity forces \(E=0\) throughout.
+
+
+For example, in physical arclength coordinates \(g=ds^2+P^2du^2\) the orthonormal Hessian entries in the order \((\partial_s,P^{-1}\partial_u)\) are
+\[
+ f_{ss},\qquad f_{su}/P-P_s f_u/P^2,\qquad
+ f_{uu}/P^2+(P_s/P)f_s .
+\]
+The scalar trial can thus be evaluated directly from the same frozen angular and radial coefficients. If a *new* rotational clock is sought in the material area coordinate \(x\), write \(g=dx^2/q+q\,du^2\) with \(q=P^2>0\). Its curvature is \(-q''/2\). Holding \(q,q'\) and the scalar two-jet fixed at one station, the pointwise residual is \(\det A+q''h^2/2\) at **all** angles. The only clock choice at that station is a shared scalar \(q''\). A changed \(q\) defines a new metric, whose two hard joins and spatial realization need their own checks.
 
 This construction keeps the scale, material labels, radial clock and both hard registrations explicit. A smooth scalar solution with the correct receiving rotation supplies a whole isometric immersion. Embeddedness, the global diameter, the full two-sided normal tube, and the marked common-metric family still have to be demonstrated on that same physical position.
