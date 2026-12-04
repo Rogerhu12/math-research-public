@@ -1,0 +1,18 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_D150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
+    "--plan-sha",
+    "b3741ad1f27819d4296570ce0740a63f67ca5a95c0df4c53e72739c100b87f9c",
+    "--minutes",
+    "260"
+  ],
+  "name": "D150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+  "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py"
+}
