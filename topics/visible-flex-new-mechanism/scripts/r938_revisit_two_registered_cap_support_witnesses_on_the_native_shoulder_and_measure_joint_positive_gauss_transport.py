@@ -82,6 +82,9 @@ def main():
                        native_state=row['state']['sha256'],P=C.pf,flat_distance=dist)
                 row['rim_file']=info(fn);row['native_left_interface']=physical(np.stack([fine[i,j] for i,j in ORD]),C.pf)
                 doc['transport']=[]
+                if row['hard_support'][0]['r0_excess']>0:
+                    doc['transport_deferral']='The existing .075 support pair still violates the positive-cap gate on this new native field. Reserve the first transport for a compatible receiving core.'
+                    save();continue
                 dirs=[(float(np.cos(t)),float(np.sin(t))) for t in np.arange(o['directions'])*TAU/o['directions']]
                 for bins,nrad,na in o['transport_levels']:
                     y=np.stack([fine[i,j] for i,j in ORD]);yr=core(.075,.95,1.14,raw['u'])
