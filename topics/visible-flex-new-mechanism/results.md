@@ -66,3 +66,5 @@
 - [将所有硬口端向预算与直径联立的凸平移窗](results/R938-one-convex-translation-window-couples-every-hard-meridian-budget-to-the-witnessed-diameter.md)。已证任一允许的帽平移与法管半径同属该凸必要集合。
 - [同一物理方位修复两张真肩的薄领](results/R938-a-common-physical-bearing-reduces-both-narrow-donor-peaks-on-the-translated-wide-shoulders.md)。474435 两个独立细领峰降至4.643和4.487，两真实整环的曲率、球与固定度量仍未达标。
 - [两个新帽姿通过硬圈比较，整环内部弯曲上升](results/R938-two-moved-nonround-polar-caps-clear-the-hard-rim-tests-and-increase-the-interior-bending-of-the-earlier-wide-annuli.md)。474455 新整域实测峰16.550与13.558；两原实体在旧固定度量上有向排除。
+
+- [两真实硬边的谐通量及对完整空间形的响应](results/R938-two-harmonic-boundary-fluxes-guide-new-spatial-variations-of-the-actual-earlier-wide-annuli.md)。474468 四次空间方向与16实幅，第一负法球穿由.02759降至.00702，独立细领峰4.643仍在。
