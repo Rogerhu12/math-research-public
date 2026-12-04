@@ -146,7 +146,7 @@ def main():
             hard_mirror_budget=dict(maximum_abs_meridional_or_parallel=endpoint_peak,initial_working_budget=nominal,
                 target_curvature_bound=physical_limit,endpoint_Gauss_product_mismatch=[
                 abs(v['f']*v['ell']+E[i*3+2]/E[i*3]) for i,g in enumerate(fixed_ports) for v in g]))
-        if endpoint_peak>physical_limit+1.e-10:
+        if endpoint_peak>physical_limit:
             doc.update(status='the reported finite endpoint curvatures exceed the requested mirror budget before any new fit',
                        scope='This compares the four registered finite hard jets, conditioned on their supplied position and tangent data.')
             save();return
@@ -157,6 +157,7 @@ def main():
         save()
         if w is None:raise ArithmeticError('The bounded turning fit returned no physical candidate')
         cert=M.certificate(w);doc['rational_curve_radius']={k:v for k,v in cert.items() if k not in ('degree_eleven_p_controls','rational_f','rational_z')}
+        doc['rational_curve_radius']['hard_mirror_budget']=doc['hard_mirror_budget']
         if 'rational_z' not in cert or cert['minimum_p']<=0:
             doc.update(status='completed first mirror/radius search, no positive complete reference');save();return
         MH=axes.Axes(u,left,right,E,op,True,op['held_order']);ee,p,F,Z,a=MH.measures(w)
