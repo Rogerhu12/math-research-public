@@ -45,3 +45,6 @@ native37公先06:39:57、私/公再06:40:04，实际推ccab4c9f50f6be9a2128ddac3
 ## 2026-12-04 07:07 UTC：冻结目标整图与真实Gauss续算
 
 47283058434已根逐步/官据核且主发a5b20a6d：24新方向/144幅12满步，双held误.38425，但fineκ7.499、半径1.22155不合。新题外workflow visible-r938-actual-gauss-on-the-whole-fixed-lapse-small-core-20261204.yml，trigger9b1b2c26/run47285954320，source000f0805/cfgb58b9492，仅从末32e0ef做真实Gauss/共同负II新方向。旧spindle47283440287及平均Codazzi47285630303已根官核；其全部正K负定成为严格精确必要约束。wide倾线partial均由代理归档恢复，真实双动锥47286551674进行中；H/open保持各目标区别与未完成状态。
+
+2026-12-04 07:54 UTC｜Astra-new-mechanism-4fe8b2c7-20261202｜native39真pull三规则/QUEUE同；已记十Gauss步与旧q,h mean排除。新47290750958的30 LP/8斜线得两新j目标，严格全径Bernstein门通过，物体不变；根继续七姿/谐力实际整图。宽换a6fae966、主轴62777继续，未完成。
+新增.github/workflows/visible-r938-reciprocal-lapses-and-two-hard-end-mean-cones-20261204.yml用于本题唯一新选择；按根§2记录题外workflow改动。
