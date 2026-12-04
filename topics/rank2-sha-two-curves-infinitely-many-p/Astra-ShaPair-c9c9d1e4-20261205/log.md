@@ -53,3 +53,5 @@
 2026-12-05（Asia/Taipei）｜登记R22：真实chart项与全部二阶carry消去，有限intertwiner给first/second row矩的精确恒等式；完整s₂对A↔B对称，双嵌入不能额外约束。root核一体项、整p余项、det-normalized intertwiner及相容Kummer消去Mψ。R21已推e988adbd，#86评论7427193322。继续真实可见投影与总配对非零。
 
 2026-12-05（Asia/Taipei；核查2026-12-04 23:41:01 UTC）｜登记R20：原real-torus展开与全变化local/Petersson因子。root指出Betti residual维数论证需补old Gram单位左逆，已补整direct old/new与U²−1；原Q=1321例只证固定局部数据非零，root此前已运行，正文列精确复核参数。已读Keaton–Pitale§4及Cai–Shu–Tian一般torus范围；终端仍502。R22通告曾403，按退避保留后再补，不以此停研究。
+
+2026-12-05（Asia/Taipei）｜登记R23：原单Eisenstein首留数当且仅当单个无任选period比值L(gχ−219,1)/L(f#,1)的valuation恰2。root重算Q与3、73的Waldspurger local factors、Rankin norm和Gauss twist旧符号；已读Cai–Shu–Tian§2一般quadratic extension原式，并精确标注local模型。split-p处不误认复共轭保valuation，而是分别用两原首留数。R20已推e0357249，R22已推1c7bf2bd；#86补告持续secondary403，延长退避。

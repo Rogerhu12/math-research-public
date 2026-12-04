@@ -43,3 +43,5 @@
 - [R22](results/R22-the-complete-second-joint-scalar-and-its-symmetry.md)（已证明，中间结果）：全chart/carry消去及实际局部intertwiner给联合周期第二阶的完整对称公式，明确两个study嵌入只给同一约束。相容子族可再消全部常数矩；指定完整配对的非零仍缺。
 
 - [R20](results/R20-the-original-eisenstein-period-on-a-fixed-real-quadratic-torus.md)（已证明，中间结果）：原单Eisenstein周期完整展开为固定实二次torus上的真周期，付清Q、3、73、dyadic/infinite及实际Petersson分母；整Betti和CM符号比较证明原首留数对应primitive周期valuation恰1。该最低valuation的无限出现仍未证明。
+
+- [R23](results/R23-a-single-horizontal-central-value-for-the-original-first-residue.md)（已证明，中间结果）：原219首留数非零恰等价于单个显式代数比值L(gχ−219,1)/L(f#,1)的valuation为2；付清真Waldspurger方程、所有变化局部因子、另一水平L因子单位与split-p共轭问题。最低valuation的无限出现仍缺。

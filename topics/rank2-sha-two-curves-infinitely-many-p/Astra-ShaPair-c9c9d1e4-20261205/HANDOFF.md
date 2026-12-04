@@ -38,17 +38,17 @@ Banwait 2609.08431v1 A/B 是逐素二阶判据，regulator单位本身不推出S
 
 ## 正在推进与严守的缺口
 
-R14 ad4ae787已证：同一Q的精确−2素分母可避任意ηp个Q依赖幂剩余类（η独立p），有大量真实非零加项；整个乘积仍可能抵消。辅助/根已逐项复核PV、Selberg与Frei–Tinková常数，固定p后才让X趋∞。
+R14 ad4ae787：同Q精确−2素分母可避任意ηp个Q依赖幂类，但完整乘积仍可能抵消。
 
-R15 c3de60a0已完整证明单边tame Hilbert对角的积分实现及所有good/bad Fourier系数：2(1+U_Q)G_Q=ind_Q(B_Q)f_E1。DDP(45–47)组件与归一化、DI12.3.4已核原文；实际椭圆层只有固定2幂乘Q。全Q幂以非回溯Hurwitz链支付，没有把局部首系数当全形式。非零G_Q仍可能完全落在U_Q=−1新层，须证明原标量非零。
+R15 c3de60a0：全Hecke积分恒等式2(1+U_Q)G=ind(B)f_E1；非零G可落U_Q=−1新层，必须证明原标量非零。
 
 专职GAPS持续更新；已核#84至R12、#85至R8及私MT/CLS新结果，均未补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
 
-R16 6985825a已证：原完整ind_Q(B_Q)为真CM测试Fθ=AI(λθ²) Petersson投影Cν的首留数，Cν/ϖ ≡ r·ind(B)/[2(1+r)(r−s)]。归一化dyadic trace是2幂单位；p-diamond étale cover上的饱和积分字符格下降至Γ0(32Q)，r≠s,±1给真正单根投影。仍缺vϖ(Cν)=1的水平非消失。
+R16 6985825a：原ind(B)是真CM Petersson投影Cν/ϖ的明确单位倍。étale p-diamond覆盖、饱和格和U_Q单根投影均付清，仍缺valuation1。
 
-R17 b4287697已证：在相反χ137、χ219的真实Gaussian辅助族，用k=Q√−30003的固定属字符η得到单个原属周期Pη，其valuation恰为两个原J137/J219之和。无条件v(Pη)≥2；若两条通常主部均无限则≥4，故v=2或3对无界研究p足够。真实首divided row向量多数行非零而其实际全配对恒零，完整证明normalizer及唯一极点；不可丢掉下一阶global泛函。
+R17 b4287697：固定k=Q√−30003属周期的valuation等于两个原point operator之和；无条件≥2，两条usual无限则≥4，故2或3足够。首divided向量非零而全首配对恒零。
 
-R18 03ae4e5e已证：原完整B_Q是三个实际相同单轴乘积的积，故为C_j³；单轴只需χ8(m)Σχ−4(d)。真Hilbert Eisenstein对角eν与单轴theta对角全系数模ϖ²相等，非Eisenstein整局部化后其单CM Petersson首留数为r·ind(B)/[6(1+r)(r−s)]。剩余绝对不可约用固定ℓ=5，p≥7足够；边界不引入变化分母。仍缺首留数非零。Fricke实际为+，不排U_Q=−1新层，笔记已保存。
+R18 03ae4e5e：全B是实际单轴立方；单Hilbert Eisenstein对角给同一首留数，全Q幂/边界/固定dyadic因子已付。Fricke符号+仍容许U_Q=−1新层。
 
 R19 bfa53258已证：通过原有理Hurwitz邻点和24元平均，精确计算联合周期任意阶jet；只到深度3就包括二/三阶全部global泛函修正及carry。实际二阶、三阶标量仍待非零。补R17的960个定向嵌入、40个类及137处det genus符号，根独立运行枚举。
 
@@ -56,9 +56,11 @@ R21 e988adbd已证：真实二阶全修正有显式有限域log核K与全部单�
 
 R22 1c7bf2bd已证：chart的一体项与真实carry完全抵消，局部intertwiner消去二次row矩，给原二阶的完整对称式；交换A、B不能提供独立方程。剩余是指定tψ与含逆边、log核及真实sphere坐标的全配对，尚未证明非零。
 
-R20已证：原Eisenstein周期在固定实二次torus的完整展开，Q、3、73及固定dyadic/infinite因子付清；old Gram单位给整Betti old/new分解，固定CM quarter-translation配对±periods，真正Petersson分母亦付清。原首留数等价一个primitive toric周期valuation=1，尚未证明跨p非零。
+R20 e0357249：原实二次torus完整展开，全部local因子及primitive Betti/Petersson分母已付；所需仍为实际周期valuation1。
 
-R23单临界值、R24无界study p的可见系数向量、R25原Robert数高度反界已审/待登记；R26正核旧Robert函数的辅助Q扭点公式。
+R23已证：原ind(B)≠0恰等价于无任选周期比值L(g⊗χ−219,1)/L(f#,1)的valuation=2。完整Waldspurger因子、另一水平L值单位与split-p共轭的两首留数均付清；未证明无界p的最小valuation。
+
+R24无界study p的可见系数向量、R25原Robert数高度反界已审待登记；R26正核旧Robert函数的辅助Q扭点公式。
 
 ## 同步、规则与环境
 
