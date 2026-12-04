@@ -36,6 +36,8 @@ def main():
             if b is None:emit('CLOSED_SPEED_FAILURE',rec);save();continue
             fn=out/('closed-physical-speed-%d.npz'%i);np.savez_compressed(fn,nodes=nodes,excess_speeds=b,
                 R=R,H=H,B=B,angles=angles,positions=pos,terminal_ell=ell,origin=F.O)
+            raw_ceiling=np.nextafter(5/H,np.inf)
+            rec['any_clock']=m.unconstrained_clock_moments(curves,b,R,F.pj,F.v,raw_ceiling,6)
             rec.update(speed=m.paid.info(fn),metric_programs=[]);emit('CLOSED_AXIS_MOMENTS',{k:v for k,v in rec.items() if k!='metric_programs'});save()
             for q in opt['radius_degrees']:
                 work=np.linspace(0.,1.,opt['metric_stations'])
