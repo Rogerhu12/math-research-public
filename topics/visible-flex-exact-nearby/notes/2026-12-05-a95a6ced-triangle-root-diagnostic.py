@@ -20,50 +20,62 @@ LAMBDA = .15
 SMOOTH = .022
 
 
-def initial_data(nodes):
-    ng = max(16384, 8*nodes)
-    freq = np.arange(2, ng//2, 6)
-    j = np.arange(len(freq))
-    coeff = np.ones(len(freq))
-    for k in range(1, len(freq)):
-        coeff[k] = coeff[k-1]*(k-1+2/3)/k
-    coeff *= (2/(beta(1/3, 1/3)/3))*(-1.)**j/(3*j+1)
-    gx, gw = np.polynomial.legendre.leggauss(512)
-    weights = gw*np.exp(-1/(1-gx*gx))
-    weights /= weights.sum()
-    coeff *= np.cos(np.outer(freq*SMOOTH, gx)) @ weights
-    base = np.zeros(ng, dtype=complex)
-    base[freq] = coeff*ng/2
-    base[-freq] = coeff*ng/2
-    wave = np.fft.ifft(base).real
-    k = np.fft.fftfreq(ng, 1/ng)
-    primitive = np.zeros(ng, dtype=complex)
+def state_from_normal_radius(rho, nodes):
+    """rho on an even uniform normal-angle grid, mean 1, first mode zero."""
+    ng = len(rho)
+    base = np.fft.fft(rho)
+    if abs(base[0]/ng-1) > 1e-8 or max(abs(base[1]),abs(base[-1]))/ng > 1e-8:
+        raise ValueError('radius does not have the required mean/first modes')
+    k = np.fft.fftfreq(ng,1/ng)
+    primitive = np.zeros(ng,dtype=complex)
     primitive[k != 0] = base[k != 0]/(1j*k[k != 0])
-    supp = base/(1-k*k+(np.abs(k) == 1))
-    supp[np.abs(k) == 1] = 0
+    supp = base/(1-k*k+(np.abs(k)==1))
+    supp[np.abs(k)==1] = 0
     zeta = np.arange(ng)*(2*np.pi/ng)
-    theta = zeta+LAMBDA*np.fft.ifft(primitive).real
-    rho = 1+LAMBDA*wave
-    height = 1+LAMBDA*np.fft.ifft(supp).real
-    height_d = LAMBDA*np.fft.ifft(1j*k*supp).real
+    theta = zeta+np.fft.ifft(primitive).real
+    height = np.fft.ifft(supp).real
+    height_d = np.fft.ifft(1j*k*supp).real
     target = np.arange(nodes)*(2*np.pi/nodes)
-
     def transfer(values):
-        return CubicSpline(np.r_[theta, 2*np.pi],
-                           np.r_[values, values[0]],
-                           bc_type='periodic')(target)
-
+        return CubicSpline(np.r_[theta,theta[0]+2*np.pi],
+                           np.r_[values,values[0]],bc_type='periodic')(target)
     zz = target+transfer(zeta-theta)
-    rr, hh, hd = transfer(rho), transfer(height), transfer(height_d)
-    normal = np.array([np.cos(zz), np.sin(zz), np.zeros(nodes)])
-    tangent = np.array([-np.sin(zz), np.cos(zz), np.zeros(nodes)])
-    y = np.zeros((14, nodes))
+    rr,hh,hd = transfer(rho),transfer(height),transfer(height_d)
+    normal = np.array([np.cos(zz),np.sin(zz),np.zeros(nodes)])
+    tangent = np.array([-np.sin(zz),np.cos(zz),np.zeros(nodes)])
+    y = np.zeros((14,nodes))
     y[1] = -rr
     y[2:5] = hh*normal+hd*tangent
     y[7] = 1
     y[8:11] = tangent
     y[11:14] = normal
     return y
+
+
+def initial_data(nodes, e=0.):
+    ng = max(16384,8*nodes)
+    freq = np.arange(2,ng//2,6)
+    j = np.arange(len(freq))
+    coeff = np.ones(len(freq))
+    for k in range(1,len(freq)):
+        coeff[k] = coeff[k-1]*(k-1+2/3)/k
+    coeff *= (2/(beta(1/3,1/3)/3))*(-1.)**j/(3*j+1)
+    gx,gw = np.polynomial.legendre.leggauss(512)
+    weights = gw*np.exp(-1/(1-gx*gx))
+    weights /= weights.sum()
+    coeff *= np.cos(np.outer(freq*SMOOTH,gx)) @ weights
+    base = np.zeros(ng,dtype=complex)
+    base[freq] = coeff*ng/2
+    base[-freq] = coeff*ng/2
+    wave = np.fft.ifft(base).real
+    r = np.arange(ng)*(2*np.pi/ng)
+    psi = r+e*np.sin(2*r)
+    rho_r = 1+LAMBDA*(wave-e*coeff[0])/(1-e*coeff[0])
+    # Exact R385 input: rho(psi(r))=rho_r.  Its normal-angle mean is 1.
+    # The interpolation below is floating only; no second normalization.
+    rho = CubicSpline(np.r_[psi,2*np.pi],np.r_[rho_r,rho_r[0]],
+                      bc_type='periodic')(r)
+    return state_from_normal_radius(rho,nodes)
 
 
 COEF = [1.]
@@ -140,6 +152,7 @@ def main():
     ap.add_argument('--nodes',type=int,default=256)
     ap.add_argument('--cuts',type=float,nargs='+',default=[.79])
     ap.add_argument('--width',type=float,default=.01)
+    ap.add_argument('--e',type=float,default=0.)
     ap.add_argument('--output')
     ap.add_argument('--state-prefix')
     args = ap.parse_args()
@@ -148,17 +161,19 @@ def main():
         raise ValueError('positive cuts and even nodes >=32 required')
     if max(args.cuts) >= (2/3)**(1/3) or args.width <= 0:
         raise ValueError('this diagnostic stops on the negative side')
-    y0 = initial_data(n)
+    if not 0 <= args.e <= .05:
+        raise ValueError('this diagnostic implements R385 e in [0,.05]')
+    y0 = initial_data(n,args.e)
     sol = solve_ivp(lambda x,y:evolve(y,*radial(x),n),
-                    (0,max(args.cuts)),y0.ravel(),dense_output=True,
+                    (0,max(args.cuts)),y0.ravel(),t_eval=sorted(set(args.cuts)),
                     method='DOP853',rtol=2e-10,atol=2e-12,max_step=.001)
     if not sol.success:
         raise RuntimeError(sol.message)
     report = {'classification':'floating diagnostic; not a certificate or a closed surface',
-              'nodes':n,'width':args.width,'body_nfev':sol.nfev,
+              'nodes':n,'e':args.e,'width':args.width,'body_nfev':sol.nfev,
               'initial':diagnostics(y0,1.,0.,0.),'cuts':[]}
     for xend in args.cuts:
-        body = sol.sol(xend).reshape(14,n)
+        body = sol.y[:,np.searchsorted(sol.t,xend)].reshape(14,n)
         a0,l0,k0,_ = radial(xend)
         def shoulder(s,y):
             a,l = y[:2]
