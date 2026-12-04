@@ -1,6 +1,8 @@
 """Shape at fixed world azimuth and orbit height, with two separate material labels."""
 from fractions import Fraction as F
+from collections import OrderedDict
 import numpy as np
+import r938_match_the_original_wide_rim_jets_exactly_in_an_ordered_cylindrical_annulus as rim
 from scipy.interpolate import BPoly
 import r938_register_the_two_wide_hard_rims_in_a_cylindrical_chart_with_controlled_azimuth_and_meridian_speed as cyl
 
@@ -72,6 +74,12 @@ class Family:
         rad=self.rad.at(x,self.L)
         tr=[cyl.harmonic(phi,self.af.shape[1],self.odd,j)@self.af.T for j in range(3)]
         return np.stack([(rad[i][...,None]*tr[j][...,None,:]).reshape(*x.shape,self.n) for i,j in cyl.JETS])
+    def field(self,x,phi,z):
+        radial=self.rad.at(x,self.L)
+        coefficients=z.reshape(self.shape)@self.af
+        angular=[cyl.harmonic(phi,self.af.shape[1],self.odd,j) for j in range(3)]
+        return np.stack([np.sum((radial[i]@coefficients)*angular[j],axis=-1) for i,j in cyl.JETS])
+
     def exact_bound(self,z,ds=0,du=0):
         if ds not in (0,1) or du not in (0,1):raise ValueError('Only the two positive coordinate derivatives are bounded here')
         a=self.rad.exact
@@ -87,7 +95,7 @@ class Family:
 class Surface:
     def __init__(self,parent,baseline,certificate,op):
         self.base=parent;self.C=np.asarray(baseline);self.L=parent.L;self.radius=parent.radius;self.lam=parent.lam
-        self.cert=certificate
+        self.cert=certificate;self.edge_cache=OrderedDict()
         self.F=[Family(op['shape_knots'],op['shape_reserves'],channels(op['shape_modes'],op['axis_bump']),False,self.L),
                 Family(op['label_knots'],op['label_reserves'],channels(op['latitude_modes']),False,self.L),
                 Family(op['label_knots'],op['label_reserves'],channels(op['azimuth_modes']),True,self.L)]
@@ -102,7 +110,23 @@ class Surface:
         xx=np.clip(xx,0.,1.)
         rd=[base.rad(xx,nu=i)/self.L**i@self.C[field] for i in range(3)]
         v=np.stack([np.sum(rd[i]*cyl.harmonic(u,self.C.shape[2],False,j),axis=-1) for i,j in cyl.JETS])
-        true=base.true_outer(xx,u[:,None],field)[:,:,0];return (v+true).reshape((6,)+a.shape)
+        for side in (0,1):
+            ix=np.flatnonzero(xx<self.br[3] if side==0 else xx>self.br[-4])
+            if not len(ix):continue
+            angles,inv=np.unique(u[ix],return_inverse=True);key=(side,angles.tobytes())
+            if key not in self.edge_cache:
+                self.edge_cache[key]=rim.data(base.ports[side],angles,self.radius,self.lam,True)
+                if len(self.edge_cache)>16:self.edge_cache.popitem(last=False)
+            rows=self.edge_cache[key][field];self.edge_cache.move_to_end(key)
+            k=(self.br if side==0 else 1-self.br[::-1])*self.L;sg=1-2*side
+            corrections=(rows[0],rows[0]+sg*k[1]*rows[1]/5,
+                rows[0]+sg*(k[1]+k[2])*rows[1]/5+k[1]*k[2]*rows[2]/20)
+            rad=[base.rad(xx[ix],nu=i)/self.L**i for i in range(3)]
+            for col,actual in zip((0,1,2) if side==0 else (-1,-2,-3),corrections,strict=True):
+                coeff=base.fixed[field,col]
+                dif=[(actual[j]-cyl.harmonic(angles,len(coeff),False,j)@coeff)[inv] for j in range(3)]
+                for index,(i,j) in enumerate(cyl.JETS):v[index,ix]+=rad[i][:,col]*dif[j]
+        return v.reshape((6,)+a.shape)
 
     def ordered(self,z):
         bound=[self.F[i].exact_bound(z[s],ds=int(i==1),du=int(i==2)) for i,s in enumerate(self.parts)]
@@ -119,23 +143,27 @@ class Surface:
             a,b=a0,b0
         else:
             raw=self.base.field(self.C[0],np.asarray(x),np.asarray(u),True)+self.base.true_outer(np.asarray(x),np.asarray(u),0)
-            b=b0+raw+self.F[2].basis(a0[0]/self.L,b0[0])@z[self.parts[2]]
-            d=self.F[1].basis(a0[0]/self.L,b[0])@z[self.parts[1]]
+            b=b0+raw+self.F[2].field(a0[0]/self.L,b0[0],z[self.parts[2]])
+            d=self.F[1].field(a0[0]/self.L,b[0],z[self.parts[1]])
             a=a0+self.L*compose(d,a0,b)
         eta=self.fixed(a[0],b[0],1);gap=self.fixed(a[0],b[0],2)
-        h=self.F[0].basis(a[0]/self.L,b[0])@z[self.parts[0]]
+        h=self.F[0].field(a[0]/self.L,b[0],z[self.parts[0]])
         M=cyl.chain(eta,*cyl.ceiling(eta[0],self.radius,self.lam))
         e=np.exp(gap[0]);dg=cyl.chain(gap,e,e,e);rho=M-dg
         r=np.exp(rho[0]);initial=cyl.chain(rho,r,r,r)
         room=-np.expm1(-dg[0]);exp=np.exp(-dg[0]);weight=cyl.chain(dg,room,exp,-exp)
         factor=cyl.multiply(h,weight);factor[0]+=1
         if factor[0].min()<=0:raise ValueError('A physical horizontal radius lost positivity')
-        R=cyl.multiply(initial,factor);R=compose(R,a,b)
-        E=compose(eta,a,b);zpow=R[0]**self.lam
-        Z=cyl.multiply(E,cyl.chain(R,zpow,self.lam*zpow/R[0],self.lam*(self.lam-1)*zpow/R[0]**2))
-        c=np.cos(b[0]);s=np.sin(b[0])
-        X=np.stack((cyl.multiply(R,cyl.chain(b,c,-s,-c)),cyl.multiply(R,cyl.chain(b,s,c,-s)),Z),axis=-1)
-        return X,dict(a=a,phi=b,eta=E,radius=R,original_height=eta,base_radius=initial,shape=h,weight=weight)
+        R=cyl.multiply(initial,factor);P=np.zeros_like(R);P[0]=b[0];P[2]=1
+        power=lambda y,t:cyl.chain(y,y[0]**t,t*y[0]**(t-1),t*(t-1)*y[0]**(t-2))
+        c=np.cos(P[0]);s=np.sin(P[0]);co=cyl.chain(P,c,-s,-c);si=cyl.chain(P,s,c,-s)
+        outer=np.stack((cyl.multiply(R,co),cyl.multiply(R,si),cyl.multiply(eta,power(R,self.lam))),axis=-1)
+        dr=cyl.multiply(initial,weight)
+        slope=np.stack((cyl.multiply(dr,co),cyl.multiply(dr,si),
+            self.lam*cyl.multiply(cyl.multiply(eta,power(R,self.lam-1)),dr)),axis=-1)
+        X=np.stack([compose(outer[...,j],a,b) for j in range(3)],axis=-1)
+        return X,dict(a=a,phi=b,eta=compose(eta,a,b),radius=compose(R,a,b),original_height=eta,
+            outer=outer,shape_multiplier=slope,log_multiplier=cyl.multiply(dr,power(R,-1)),shape=h,weight=weight)
 
     def jets(self,x,u,z):
         X,v=self.fields(x,u,z);a=v['a'];b=v['phi'];eta=v['eta'];ss=eta[1]-eta[2]*b[1]/b[2]
