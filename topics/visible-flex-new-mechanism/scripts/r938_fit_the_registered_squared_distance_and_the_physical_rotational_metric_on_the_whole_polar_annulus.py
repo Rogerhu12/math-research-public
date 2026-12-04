@@ -189,16 +189,14 @@ def direction(F,grids,c,opt):
 
 def metric_bernstein(F,c):
     edges=np.unique(np.r_[F.knots,np.linspace(0,F.L,65)])
-    center=np.column_stack([F.radius(edges,c,i) for i in range(3)])
-    deriv=np.stack([F.B(edges,nu=i) for i in range(3)],axis=1)
+    center=np.column_stack([F.radius(edges,c,i) for i in range(4)])
+    deriv=np.stack([F.B(edges,nu=i) for i in range(4)],axis=1)
     data=np.concatenate((center[:,:,None],deriv),axis=2);pieces=[]
     for i,h in enumerate(np.diff(edges)):
         a,b=data[i:i+2]
         co=np.stack((a[0],a[0]+h*a[1]/5,a[0]+2*h*a[1]/5+h*h*a[2]/20,
                      b[0]-2*h*b[1]/5+h*h*b[2]/20,b[0]-h*b[1]/5,b[0]))
-        # Avoid subtracting nearby endpoint values twice on an almost repeated rounded knot.
-        if h<F.L*1e-9:continue
-        acc=20*np.diff(co,n=2,axis=0)/h**2
+        acc=np.stack((a[2],a[2]+h*a[3]/3,b[2]-h*b[3]/3,b[2]))
         for degree in (3,4):
             acc=np.concatenate((acc[:1],np.stack([(j*acc[j-1]+(degree+1-j)*acc[j])/(degree+1) for j in range(1,degree+1)]),acc[-1:]))
         pieces.append((co,-acc,F.opt['B']**2*co+acc))
