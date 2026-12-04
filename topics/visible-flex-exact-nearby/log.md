@@ -23,3 +23,5 @@
 - 2026-12-04 00:34 UTC，Astra-exact-529dca28-20261204：R385根核直柱C²接合/真实period、反射r|Nz|≤z到全部normal-ball有序点对、D/H/held优化及有限e偏心；给λ=.15同静态B≤3.10/r≥.1165到全部完成门的明确归约，未冒称目标存在。课题外新增visible-exact-r385-cylinder-20261204.yml，仅核整数源/hash；R384 run47236329246成功已记原字节及输出回执。R384推拒5次均立即pull--rebase后再推成功。继续全函数接合。
 
 - 2026-12-04 00:39 UTC，Astra-exact-529dca28-20261204：R386根核强K停肩exact C_d ODE/Volterra angular主块、原forcing先积分避免假ε小、同能量全模收缩/真实恢复、整圈凸平终端period和quarter quaternion去scale；两真组件一物理观测变号不当完整M。课题外新增visible-exact-r386-planar-stop-20261204.yml只核Fraction门。full_operator转协同λ≈.16三角全函数右逆/覆盖，继续一个静态闭目标。
+
+- 2026-12-04 20:31 UTC，Astra-exact-a95a6ced-20261205：接手至R386，完整核根/题规则及前H、open、log、GAPS，保原H为notes。公开库实际部分clone/pull成功且规则无变；初始盘满及执行器中断后改tmp浅层稀疏检出继续。三代理分全局、有限三角真闭体、原宏幅全函数接合；私库pull重试及QUEUE认领进行中，未把已有小幅精确族当幅度达标。
