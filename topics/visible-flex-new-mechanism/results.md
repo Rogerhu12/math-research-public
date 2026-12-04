@@ -1,5 +1,9 @@
 # 结果索引
 
+## 双倾斜极盘的无标签全空间排除
+
+- [真实厚闭体必须避开一整个空间开透镜并越过至少一个极切平面](results/R938-a-thick-completion-of-the-two-skew-circular-caps-must-miss-a-whole-lens-and-cross-a-polar-support-plane.md)。
+
 ## 斜置双圆极盘与真负赤道
 
 - [两个真实整圆在全部刚体配准下的尖锐宏观材料位移](results/R938-two-equal-circular-latitudes-with-different-axes-force-a-sharp-material-displacement-under-every-orthogonal-registration.md)。
