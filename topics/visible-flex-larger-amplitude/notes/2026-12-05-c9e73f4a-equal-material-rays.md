@@ -39,3 +39,19 @@ The actual normal screen examined 111539560 ordered near chords and retained 818
 | maps/rays.npz | 353400 | 9afa9d0b2ce91c2f273d6d9b4c81bf1d0fc880f8475433d2bfe9820749ece78d |
 
 The complete parent is retained for a joint genuine world, angular-coordinate and radial-metric solve. No frozen-input solver refinement, full all-time metric bound or complete thickness claim has been obtained by this run.
+
+## Joint angular cone and actual world continuation
+
+The next solver starts from the six authenticated members above, using the actual field.npy, physical.npy and metric.npz from run47433280165. It alternates five angular/reference steps with up to four actual physical world steps. On each fixed world and latitude, the unknown periodic angle and positive inverse radius satisfy the exact second-order cone pair. The fixed-world latitude floor is retained; finite cutting-plane failures are not called impossibility proofs.
+
+The physical linearization now uses the actual two eigenprojectors of the normalized Gram tensor at each active station, frozen during the finite-difference derivative. Nearly repeated eigenvalues also keep four fixed Rayleigh directions. At the starting tensor, their maximum is checked against the genuine spectral norm. Each trial rebuilds the whole physical world, solves its equal-length response and recomputes the independent curvature wall and actual spectral objective; the angle coefficients alone cannot count as a world step. All world, lambda, angular and radial metric coefficients are finally frozen before the independent 401 by 131 evaluation.
+
+A small local true-parent test reconstructed the actual spectrum .01642082886403070 by 379 projectors to .016420828864030703. The worst-station central derivative agreed with the direct eigenvalue derivative at h=1e-7 and 5e-8 (.1940270624 and .1940270938). Three small cone steps reduced that coarse peak to .014388095; a nonzero world step then gave .014385943, coarse curvature-diameter9.994882. This checks a real physical direction and the projector calculation, not the formal full-resolution outcome or a continuous certificate.
+
+New driver computations/c9e73f4a_constructive_conefit.py:10757B, SHA256 c13ec49e41bb2e45eba64cfd0835bb1a61d1b80a9c45924ae70c566a15736371. Shared c9e73f4a_theta_cone.py remains4357B SHA25678e2d486979eda998074e8768fb78bd15b6ed5cd1ce6e454ef1422f06e2a2fd1. Workflow .github/workflows/visible-larger-c9e73f4a-theta-cone.yml:7506B, SHA256 a144cf0a2d2e5d59346e0d412843625c392f865f4467d8ba1bd20ac822c22dfe. The exact entry is
+
+```sh
+python computations/c9e73f4a_constructive_conefit.py warm/source.json warm/shape4.json warm/fitted output/maps --nt 109 --nq 65 --phase-radial 16 --phase-modes 14 --rounds 5 --bisections 8
+```
+
+The formal result is pending. Original2228 geometry certificates do not automatically transfer to the changed world.
