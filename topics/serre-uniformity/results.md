@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1901：原双深环类分裂与实际理想幂筛**：[R1901](results/R1901-original-double-depth-ring-class-splitting-and-ideal-power-test.md)：原整 j、p≡1 mod12 的射影矩阵 Cartan 坐标模 p^(2h) 是真角色，迫导子 p^(2h) 的整个环类正合列分裂。理想 p^r 次幂须满足准确反变单位同余；若反圆分本位指数 a>0，普通 p 类群须有阶 p^(a+2h−1) 循环商。每个 p 可显式造无限多个不合格二次域，仍未排该 p 的全部域。
+
 - **R1900：原非 CM 闭点迹的阶 p 轨道筛**：[R1900](results/R1900-original-nonCM-closed-point-trace-and-unipotent-orbits.md)：原非 CM 闭点在其 j 域的射影模 p 像若含阶 p 元，则完整最小有理迹在指定活跃非 CM 简单商无挠像中消失；等价于相对点次数被 p 整除。证明保原全配对分支、真实 cuspidal projector 与 B_im，再由一次重数回原 C；不排 degree-one 有理点。
 
 - **R1899：全部原 CM 迹整性与真实 CM 指数**：[R1899](results/R1899-all-original-CM-traces-integrality-and-actual-CM-index.md)：全部原 CM 最小无权有理迹在原非 CM 简单商均为 β 的各 p 位整倍数；异 CM 域迹精确为零，同域 p 正导子迹挠。完整 toric 重数一、原坏处 1/4 单位及好处轨道次数给真实有理 p 整对应，故实际 [H_im:H_CM] 也满足 R1897 的负系数行列式下界，浅三次 vπz=4 迫 p² 整除。仍无原非 CM 有理像的统一指数上界。
