@@ -2,9 +2,9 @@
 
 ## 单盘强制材料幅度与真实端口的整图
 
-- [从单一真北盘推出 $D<3.027$ 与 $\delta_{\rm mat}>.913$](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md）。
-- [两真端口重新转向后的12张完整空间桥与经线长度](notes/2026-12-04-47383610142-turning-both-original-polar-rims-into-vertical-rulings-reduces-the-spatial-curvature-but-the-meridian-lengths-still-differ.md）。
-- [双标签改变后，同一宽冠的实际直径排除厚度](notes/2026-12-04-47383325692-moving-both-wide-labels-cuts-the-metric-error-while-the-actual-diameter-exceeds-the-protected-shoulder-budget.md）。
+- [从单一真北盘推出 $D<3.027$ 与 $\delta_{\rm mat}>.913$](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)。
+- [两真端口重新转向后的12张完整空间桥与经线长度](notes/2026-12-04-47383610142-turning-both-original-polar-rims-into-vertical-rulings-reduces-the-spatial-curvature-but-the-meridian-lengths-still-differ.md)。
+- [双标签改变后，同一宽冠的实际直径排除厚度](notes/2026-12-04-47383325692-moving-both-wide-labels-cuts-the-metric-error-while-the-actual-diameter-exceeds-the-protected-shoulder-budget.md)。
 
 ## 单北盘的无镜 reach 上界、小南盘口整图和双口材料图
 
