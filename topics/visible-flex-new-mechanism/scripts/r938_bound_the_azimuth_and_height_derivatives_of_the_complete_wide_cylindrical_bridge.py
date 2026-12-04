@@ -82,7 +82,16 @@ def hard_boxes(port,A,R,lam):
         # bounding the derivative of the ball function between these two points.
         gaplow=(R**2-h-z*z)/(2*R**2*max(1.,above(lam)))
         phi=2*(x[1]/(h.sqrt()+x[0])).atan()
-        out.append((p_u,p_su,e[1],eta,es,ess,phi,gaplow))
+        rho=h.log()/2
+        gl=below(gaplow)
+        if gl<=0:raise ValueError('The hard log-radius gap lower bound is nonpositive')
+        dlow=lam*R**2
+        M1=abs(eta)*R**(2*lam)/dlow
+        M2=((2*R**2+2*lam**2*R**2)*M1*M1+4*lam*abs(eta)*R**(2*lam)*M1+R**(2*lam))/dlow
+        k0=(R.log()-rho).log()
+        k1=(M1*abs(es)+abs(ds))/q(gl)
+        k2=(M2*es**2+M1*abs(ess)+abs(dss))/q(gl)
+        out.append((p_u,p_su,e[1],eta,es,ess,phi,gaplow,k0,k1,k2))
     return out
 
 
@@ -99,11 +108,12 @@ def certificate(graph,C,n,keep,cache=None):
     if key not in cache:
         cache[key]=[hard_boxes(P,A,R,lam) for P in graph.ports]
     hard=cache[key];angle=[];speed=[];min_hard_gap=math.inf
-    t=[q(v) for v in graph.t];eta_rows={};der_rows={}
+    t=[q(v) for v in graph.t];eta_rows={};gap_top=-math.inf;height_abs=0.
     for row in range(3,m-3):
         vals=A.intervals(embedded(C[0,row],True),1)
         angle.append(min(below(1+y) for y in vals))
         eta_rows[row]=A.intervals(embedded(C[1,row],False),0)
+        gap_top=max(gap_top,max(above(z) for z in A.intervals(embedded(C[2,row],False),0)))
     for i in range(3,m-4):
         # Subtract the two stored dyadic coefficients before rounding. A nodal
         # floating-point subtraction outside Arb would certify a different field.
@@ -114,8 +124,9 @@ def certificate(graph,C,n,keep,cache=None):
     for side,rows in enumerate(hard):
         br=[q(v) for v in graph.br];b=br if side==0 else [1-v for v in br[::-1]]
         a,b=b[1]*L,b[2]*L;sg=1-2*side;extrow=3 if side==0 else m-4
-        edge=np.arange(3) if side==0 else np.arange(m-1,m-4,-1)
-        for phu,psu,pssu,eta,es,ess,phi,hg in rows:
+        for phu,psu,pssu,eta,es,ess,phi,hg,k0,k1,k2 in rows:
+            height_abs=max(height_abs,above(abs(eta)))
+            gap_top=max(gap_top,above(k0+(a+b)*k1/5+a*b*k2/20))
             min_hard_gap=min(min_hard_gap,below(hg))
             phi1=phu+sg*a*psu/5;phi2=phi1+sg*b*psu/5+a*b*pssu/20
             angle.extend([below(phu),below(phi1),below(phi2)])
@@ -130,5 +141,32 @@ def certificate(graph,C,n,keep,cache=None):
             speed.append(below(sg*(v-E2)*5/((t[i+6]-t[i+1])*L)))
     return dict(samples_per_quarter=n,retained_modes_for_point_enclosures=keep,
                 directed_azimuth_derivative_lower=min(angle),directed_height_speed_lower=min(speed),
-                hard_log_radius_gap_lower=min_hard_gap,
+                hard_log_radius_gap_lower=min_hard_gap,hard_abs_orbit_height_upper=height_abs,loggap_upper=gap_top,
                 passed=bool(min(angle)>0 and min(speed)>0 and min_hard_gap>0))
+
+
+def perturbation_certificate(graph,C,base,cert):
+    """Exact allowances for the change of an interior dyadic control net from one globally checked net."""
+    L=F.from_float(graph.L);t=list(map(F.from_float,map(float,graph.t)))
+    delta=[[[F.from_float(float(y))-F.from_float(float(x)) for x,y in zip(a,b,strict=True)]
+            for a,b in zip(aa,bb,strict=True)] for aa,bb in zip(base,C,strict=True)]
+    if any(x for v in delta for row in (v[:3]+v[-3:]) for x in row):
+        raise ValueError('Changed a hard control')
+    az=max(sum(2*k*abs(z) for k,z in enumerate(row)) for row in delta[0])
+    es=max(5*sum(abs(x-y) for x,y in zip(delta[1][i],delta[1][i+1],strict=True))/((t[i+6]-t[i+1])*L)
+           for i in range(len(t)-7))
+    dz=max(sum(map(abs,row)) for row in delta[2])
+    ph=q(cert['directed_azimuth_derivative_lower'])-q(az)
+    sp=q(cert['directed_height_speed_lower'])-q(es)
+    out=dict(azimuth=below(ph),height_speed=below(sp),passed=bool(ph>0 and sp>0))
+    if out['passed']:
+        R=q(graph.radius);lam=q(graph.lam);H=q(cert['hard_abs_orbit_height_upper'])
+        # r* satisfies r*²+H² r*^(2 lambda) <= R².
+        low=min(arb(1).lower(),(R/arb(2).sqrt()).lower(),((R**2/(2*(1+H**2)))**(1/(2*lam))).lower())
+        lr=arb(low).log()-(q(cert['loggap_upper'])+q(dz)).exp()
+        # Use logs throughout, including when a coarse ceiling makes r_min tiny.
+        # sqrt(1+lambda² z²/R_h²) <= (Rball/R_h)*sqrt(1+lambda²).
+        area=ph.log()+sp.log()+(2+lam)*lr-R.log()-(1+lam**2).log()/2
+        out.update(log_horizontal_radius_lower=str(lr.lower()),log_area_density_lower=str(area.lower()),
+                   physical_ball_radius_exact=str(F.from_float(graph.radius)))
+    return out
