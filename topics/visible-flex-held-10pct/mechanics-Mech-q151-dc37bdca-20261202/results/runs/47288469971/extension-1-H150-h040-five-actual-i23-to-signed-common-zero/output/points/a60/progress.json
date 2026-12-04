@@ -1,0 +1,90 @@
+{
+  "contract": "859d86df87f3324bbd1d9c3fefa28ce5b4b09b9b0e9c1e1171ed882fef53540e",
+  "original": {
+    "member": "points/H150_h040-a60-i23/states/f26478cccfbb5757ad3507257823d68ac6a73f020e0ceb2e418c318342eabd7c.npz",
+    "x_sha256": "f26478cccfbb5757ad3507257823d68ac6a73f020e0ceb2e418c318342eabd7c",
+    "npz_sha256": "39929e30d261831a00ca64c22a69490c1a33e9632b8fb1ff9d6f0f2263ff9f3a",
+    "iteration": 27
+  },
+  "actual_previous_parent": {
+    "member": "points/H150_h040-a60-i23/states/f26478cccfbb5757ad3507257823d68ac6a73f020e0ceb2e418c318342eabd7c.npz",
+    "x_sha256": "f26478cccfbb5757ad3507257823d68ac6a73f020e0ceb2e418c318342eabd7c",
+    "npz_sha256": "39929e30d261831a00ca64c22a69490c1a33e9632b8fb1ff9d6f0f2263ff9f3a",
+    "iteration": 27
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "U_J": 0.023235924419325846,
+      "full_inf": 2.060285861023779,
+      "retained_L1_inf": 2.053402329649313,
+      "accepted_step": 1.0
+    },
+    {
+      "iteration": 1,
+      "U_J": 0.013537485185590194,
+      "full_inf": 0.13269655446457657,
+      "retained_L1_inf": 0.1048931323191538,
+      "accepted_step": 0.0625
+    },
+    {
+      "iteration": 2,
+      "U_J": 0.01346702979156815,
+      "full_inf": 0.12546733610692767,
+      "retained_L1_inf": 0.10161962474786859,
+      "accepted_step": 0.5
+    },
+    {
+      "iteration": 3,
+      "U_J": 0.01345342403185745,
+      "full_inf": 0.1624282716823167,
+      "retained_L1_inf": 0.08442510388278414,
+      "accepted_step": 0.25
+    },
+    {
+      "iteration": 4,
+      "U_J": 0.013432391867329663,
+      "full_inf": 0.13227719001292396,
+      "retained_L1_inf": 0.09968380111476524,
+      "accepted_step": 0.25
+    },
+    {
+      "iteration": 5,
+      "U_J": 0.013371263755839288,
+      "full_inf": 0.09099117742564972,
+      "retained_L1_inf": 0.07036690268386248,
+      "accepted_step": 0.25
+    },
+    {
+      "iteration": 6,
+      "U_J": 0.013316082691704966,
+      "full_inf": 0.048272827379002355,
+      "retained_L1_inf": 0.03533728008743804,
+      "accepted_step": 0.5
+    },
+    {
+      "iteration": 7,
+      "U_J": 0.013305829705217606,
+      "full_inf": 0.02181344158750939,
+      "retained_L1_inf": 0.017279599593610497
+    }
+  ],
+  "predictor_sha256": "6d0ea62eb339e5247ea1c30d236f8c56eca09a04af2198cf868a40e9a3fe7eed",
+  "actual_history_angle_deg": 60,
+  "sample_witness": {
+    "file": "points/a60/states/fe8dce54876d0b12275e17aef87039881b9a61213b10b0c4679af28c5e921696-witness.npz",
+    "sha256": "90c423e7c13a07d17d213a6b625333c083abbf39d2dce7d6c09d66d3ac47f3f1",
+    "x_sha256": "fe8dce54876d0b12275e17aef87039881b9a61213b10b0c4679af28c5e921696"
+  },
+  "field": {
+    "member": "points/a60/states/fe8dce54876d0b12275e17aef87039881b9a61213b10b0c4679af28c5e921696.npz",
+    "x_sha256": "fe8dce54876d0b12275e17aef87039881b9a61213b10b0c4679af28c5e921696",
+    "npz_sha256": "d562833c8603fe618bf1efc5c32c5cde82801829f1b6620837523eb21aecbcdc",
+    "iteration": 7
+  },
+  "status": "correcting",
+  "preconditioner_only_native_eigenvalue_range": [
+    -0.49330822268219654,
+    20.008922644064352
+  ]
+}
