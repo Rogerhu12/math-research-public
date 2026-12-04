@@ -1,0 +1,14 @@
+{
+  "producer": "47260661804/1/H150-h020-five-actual-i23-to-signed-common-zero/15820448553/9611abd2991d1fec753bb34dcd499718e962493b51b7647b8216ea62df3f2a03",
+  "job_id": 144799064713,
+  "archive_bytes": 163875,
+  "revision": "79add72bc3f591c7c4cc551df2fb2110837a473b",
+  "manifest_sha256": "4e34eef189bda9fa5ab49490660ef1c657dbf2148294e65214d90beea4b62bf7",
+  "script_sha256": "250273ced2ce4081d34da6e0ac86565cb33573fe1a98d3db6e7f3d9d67d81641",
+  "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py",
+  "size": "H150",
+  "h_mm": 0.2,
+  "scientific_plan_sha256": "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
+  "completed_G3_states": 2,
+  "continuation_name": "H150-h020-five-terminal-connections-from-actual-a45-step13"
+}

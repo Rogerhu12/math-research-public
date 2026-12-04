@@ -926,3 +926,7 @@ python scripts/receive_canonical_first5_complete_tangent_4f20805d.py --plan para
 ~~~
 
 [W1材料网格与已有矩阵](parameters/amplitude_H010_W1_true_native_grid_metric_resume_4f20805d.json) · [四对实场经向比较](parameters/amplitude_H150_factual_L2_L3_meridian_four_4f20805d.json)。
+
+### 11.100 第87批，三种原握法的沿程极值与同厚末端续算
+
+力峰、跨面峰、最低二维幅均按每个握法自己的去返场列出。原始数组和载荷表内的x、d、角度及方向可逐态复核。[三种握法原始来源](parameters/contact_three_remaining_native_controls_4f20805d.json) · [32个实控制](results/contact_three_remaining_native_controls_4f20805d.csv)。0.2 mm零幅续算沿原参数60774e8f的G3迭代接续，复用已通过的两个G3末场。[原父及停止原因](results/H150_h020_actual_terminal_budget_received_4f20805d.json) · [恢复请求](parameters/extension_jobs_4f20805d_batch87.json)。

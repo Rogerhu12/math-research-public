@@ -160,6 +160,8 @@ RECEIPTS = (
      ('batch85_all_four_measured_second_turns', 'batch85_retained_real_phase_and_pressure_endpoints', 'batch85_actual_positive_orbits_and_terminal_resume')),
     ('extension_progress92_canonical_first5_tangent_and_original_W1_4f20805d.json', '0d6b6ae91bd2e9897b68c393258a66eb5ab82c23295f0c26097f19628507ba21',
      ('batch86_actual_canonical_first5_complete_tangent', 'batch86_captured_original_grid_and_meridian_read')),
+    ('extension_progress93_held_native_extrema_and_h020_terminal_4f20805d.json', 'db76c67685303aae6639335b042b520ec87337330d32427c88f2438de2ebe281',
+     ('batch87_native_extrema_three_held_fixtures', 'batch87_signed_zero_terminal_continuation_h020')),
 )
 
 

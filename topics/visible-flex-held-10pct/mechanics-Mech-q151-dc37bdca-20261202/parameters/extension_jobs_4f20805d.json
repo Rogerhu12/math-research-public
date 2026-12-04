@@ -1,10 +1,8 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Restore the measured W1 grid and stored natural matrix. Locate the meridional energy and strain changes in four pairs of accepted fields.",
+  "purpose": "Continue the measured H150 0.2 mm terminal branch from its recorded G3 state, preserving both completed G3 fields.",
   "jobs": [
     {
-      "name": "H010-W1-actual-captured-native-grid-signed-2937-metric-and-correction",
-      "script": "amplitude_H010_W1_from_actual_native_grid_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,36 +11,22 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_W1_true_native_grid_metric_resume_4f20805d.json",
+        "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json",
         "--plan-sha",
-        "04d805db5fc44c6becfc4f41b06a256b1446010744ae544cffc9d97d0631a62d",
+        "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
         "--minutes",
-        "272",
+        "268",
         "--max-steps",
-        "75"
-      ]
-    },
-    {
-      "name": "H150-h010-three-and-h040-full90-measured-L2-L3-meridian",
-      "script": "amplitude_measured_outer_anchors_meridian_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H150_factual_L2_L3_meridian_four_4f20805d.json",
-        "--plan-sha",
-        "9028def4adcd6539ce90ce89ef62ab8421f1a47dc31315b8fc7df6e87d0e1622",
-        "--minutes",
-        "265"
-      ]
+        "110",
+        "--stream",
+        "--resume",
+        "47260661804/1/H150-h020-five-actual-i23-to-signed-common-zero/15820448553/9611abd2991d1fec753bb34dcd499718e962493b51b7647b8216ea62df3f2a03"
+      ],
+      "name": "H150-h020-five-terminal-connections-from-actual-a45-step13",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py"
     }
   ],
   "source_parameters": [
-    "parameters/amplitude_H010_W1_true_native_grid_metric_resume_4f20805d.json",
-    "parameters/amplitude_H150_factual_L2_L3_meridian_four_4f20805d.json"
+    "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json"
   ]
 }

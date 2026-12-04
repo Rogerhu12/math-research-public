@@ -1,0 +1,94 @@
+{
+  "source_commit": "1cd1f10fa7ea509de9a85142a35969d44d1f4ea5",
+  "closure": {
+    "path": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+    "bytes": 73917,
+    "sha256": "48bdd26e1c92e649a2eca8b282bd73f3aea699e85763649da734f05d328eeaa8"
+  },
+  "cases": [
+    {
+      "fixture": "h040-compliant-sync",
+      "formal": {
+        "path": "results/contact_h040_compliant_sync_full_cycle_received_4f20805d.json",
+        "bytes": 36896,
+        "sha256": "fbb21ca2a689f46ee8254617db7842ee55c095c20bd44276060dfb8d175d9596"
+      },
+      "loaded": {
+        "path": "results/runs/47096280639/extension-1-contact-h020-fixed-sync-after130-and-h040-compliant-sync-archive/output/held_h040cs/contact-h040-compliant-sync-L2/held_physical_loaded.csv",
+        "bytes": 72377,
+        "sha256": "9067a7643599536d3191c0bc27bae80eb2816b73cc3942c70bf2760f25761421"
+      },
+      "native_source": {
+        "run": "46926975423",
+        "case": "contact-h040-compliant-sync-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/run.json",
+        "receipt_sha256": "9b7c120705f82e9dd5dbaa25956f1156541e8334022c684b9360e380511f991a",
+        "artifact_id": 15711799302,
+        "zip_sha256": "8fa946932074ede63ffce2d88ae661b90f9c91ddfc983294df756ecca98d93f1",
+        "zip_bytes": 1370124
+      },
+      "native_receipt": {
+        "path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/run.json",
+        "bytes": 3746,
+        "sha256": "9b7c120705f82e9dd5dbaa25956f1156541e8334022c684b9360e380511f991a"
+      }
+    },
+    {
+      "fixture": "h040-fixed-sync",
+      "formal": {
+        "path": "results/contact_h040_fixed_sync_full_cycle_received_4f20805d.json",
+        "bytes": 31443,
+        "sha256": "6f8aafcc768e29290171cc65e157cafdc30866160fb2088cf9ea568d81f9056a"
+      },
+      "loaded": {
+        "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/held_physical_loaded.csv",
+        "bytes": 72480,
+        "sha256": "b8de9ab8878b77d5f1225a188f3d75689548a7a746c29afb7264738dd3bd2fa2"
+      },
+      "native_source": {
+        "run": "47094511658",
+        "case": "contact-h040-fixed-sync-L2-actual90-resume",
+        "source_sha": "319f0453993b4b1b15a5e3800e167d5c93f48230",
+        "receipt_path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+        "receipt_sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f",
+        "artifact_id": 15726823904,
+        "zip_sha256": "6cd1e97ca8205f1bc652634491757389c9ff83d725efc241eee709f74e794c34",
+        "zip_bytes": 1416413
+      },
+      "native_receipt": {
+        "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+        "bytes": 4455,
+        "sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f"
+      }
+    },
+    {
+      "fixture": "h080-fixed-free",
+      "formal": {
+        "path": "results/contact_h080_fixed_free_full_cycle_received_4f20805d.json",
+        "bytes": 30904,
+        "sha256": "68330c2f4aa93bafe64fad0f8b718f9348070fd7c6b2484ac4d354391e5fb38b"
+      },
+      "loaded": {
+        "path": "results/runs/47116264978/extension-1-contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive/output/held_h080ff/contact-h080-fixed-free-L2/held_physical_loaded.csv",
+        "bytes": 70966,
+        "sha256": "4ffe5bdffeef804e5b1abdba3dcf54159161be03233f1b3ed38b4bd0fb039c89"
+      },
+      "native_source": {
+        "run": "46926975423",
+        "case": "contact-h080-fixed-free-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/run.json",
+        "receipt_sha256": "3c11715b4c6ebeb92d3a08228b7bb814cc463c1d6668b38e73fc15ea7572f57d",
+        "artifact_id": 15722124435,
+        "zip_sha256": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd",
+        "zip_bytes": 1334806
+      },
+      "native_receipt": {
+        "path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/run.json",
+        "bytes": 3734,
+        "sha256": "3c11715b4c6ebeb92d3a08228b7bb814cc463c1d6668b38e73fc15ea7572f57d"
+      }
+    }
+  ]
+}
