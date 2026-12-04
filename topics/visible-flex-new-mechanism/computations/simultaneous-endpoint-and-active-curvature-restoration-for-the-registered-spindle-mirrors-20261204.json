@@ -79,7 +79,9 @@
     {
       "artifact": 15804738625,
       "zip_bytes": 5110,
-      "zip_sha256": "83ceec9df6778ea8980df16914b18b2fd18825445a8c0083986a5b3246af58d0"
+      "zip_sha256": "83ceec9df6778ea8980df16914b18b2fd18825445a8c0083986a5b3246af58d0",
+      "run": 47258968638,
+      "job": 144793379186
     }
   ],
   "files": [
