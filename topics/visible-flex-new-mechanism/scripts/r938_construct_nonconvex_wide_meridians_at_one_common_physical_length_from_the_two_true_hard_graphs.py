@@ -28,7 +28,7 @@ def ellipt(y,h):
 
 class Port:
     def __init__(self,source,t,analytic=None):
-        self.source=source;self.t=t;self.cap=analytic
+        self.source=source;self.t=t;self.cap=analytic;self.cache={}
         if analytic is None:self.spec=np.stack([w[0] for w in source.coefficients(np.array([t]))])
     def raw(self,t,u):
         S,H,cut,h,axis,L=self.cap
@@ -40,7 +40,8 @@ class Port:
         X=times(rr,sn);Y=S*ellipt(y,h);Z=const(np.full_like(y[0,0],H-S*h))+times(rr,cs)
         return np.stack((-Y,X,Z) if axis else (X,Y,Z),axis=-1)
     def read(self,phi):
-        target=np.asarray(phi)
+        target=np.asarray(phi);key=target.tobytes()
+        if key in self.cache:return self.cache[key]
         # Exact scalar angular root before its rectangular Taylor inverse.
         src=target.copy()
         for _ in range(15):
@@ -68,7 +69,16 @@ class Port:
         R=A.expjet(log.real);Z=D[...,2]
         if np.min(Z[1,0])<=1.e-6:raise ArithmeticError('Hard meridian fails positive physical height at fixed azimuth')
         rz=us(R[1],ui(Z[1]));rzz=2*us(R[2]-us(rz,Z[2]),ui(us(Z[1],Z[1])))
-        return Z[0],R[0],rz,rzz,dict(minimum_azimuth_rate=float(der.min()),minimum_height_rate=float(Z[1,0].min()),angle_residual=float(max(abs(np.angle(C[0,0]*np.exp(-1j*target))))))
+        sq=us(R[1],R[1])+us(Z[1],Z[1]);v0=np.sqrt(sq[0]);v1=sq[1]/(2*v0)
+        speed=np.stack([v0,v1,(sq[2]-v1*v1)/(2*v0)])
+        self.cache[key]=Z[0],R[0],rz,rzz,dict(speed=speed,minimum_azimuth_rate=float(der.min()),minimum_height_rate=float(Z[1,0].min()),angle_residual=float(max(abs(np.angle(C[0,0]*np.exp(-1j*target))))))
+        return self.cache[key]
+
+    def material(self,u):
+        td=const(np.full_like(u,self.t));td[1,0]=1.;U=const(u);U[0,1]=1.
+        D=self.raw(td,U) if self.cap is not None else A.substituted(A.source_table(SimpleNamespace(spec=self.spec),u),U-const(u))
+        ph=A.logjet(D[...,0]+1j*D[...,1]).imag;ph[0,0]=u+np.angle((D[0,0,:,0]+1j*D[0,0,:,1])*np.exp(-1j*u))
+        return ph,D[...,2]
 
 def basis(x,p,d=0):
     x=np.asarray(x);n=p-d
@@ -99,8 +109,8 @@ class Bump:
         return b*v+(i*2*self.tilt*self.B(x,i-1)/self.norm if i else 0.)
 
 class World:
-    def __init__(self,P,Q,B,negative,length,quad):
-        self.P=P;self.Q=Q;self.B=B;self.sign=-1 if negative else 1;self.target=length;self.quad=quad;self.cache={}
+    def __init__(self,P,Q,B,negative,length,quad,edges=()):
+        self.P=P;self.Q=Q;self.B=B;self.edges=edges;self.sign=-1 if negative else 1;self.target=length;self.quad=quad;self.cache={}
         nodes,weight=np.polynomial.legendre.leggauss(quad)
         d=np.diff(B.knots)
         self.xq=(B.knots[:-1,None]+d[:,None]*(nodes+1)/2).ravel();self.wq=(d[:,None]*weight/2).ravel()
@@ -115,17 +125,19 @@ class World:
         f=np.einsum('qx,xjn->jqn',basis(self.xq,5,1),co)
         b=self.sign*self.B(self.xq,1)
         def lengths(a):return self.wq@np.hypot(D[0],f[0]+b[:,None]*a)
-        roots=np.zeros(len(phi));start=lengths(roots)
+        roots=np.zeros(len(phi));edge=np.zeros_like(Z)
+        for port,weight in self.edges:edge+=port.read(phi)[4]['speed']*weight
+        start=lengths(roots)+edge[0]
         if self.target is not None:
             if np.max(start)>=self.target:raise ArithmeticError('Common target does not exceed the base length')
             lo=np.zeros(len(phi));hi=np.full(len(phi),.12)
             for _ in range(9):
-                fail=lengths(hi)<self.target
+                fail=lengths(hi)+edge[0]<self.target
                 if not np.any(fail):break
                 hi[fail]*=2
             else:raise ArithmeticError('Common length root not bracketed')
             for _ in range(53):
-                mid=(lo+hi)/2;high=lengths(mid)>self.target;hi=np.where(high,mid,hi);lo=np.where(high,lo,mid)
+                mid=(lo+hi)/2;high=lengths(mid)+edge[0]>self.target;hi=np.where(high,mid,hi);lo=np.where(high,lo,mid)
             roots=(lo+hi)/2
         g=f[0]+b[:,None]*roots
         v=np.hypot(D[0],g);weight=self.wq[:,None]
@@ -134,11 +146,11 @@ class World:
             a1=np.zeros_like(roots);a2=a1
         else:
             if min(one)<=1e-6:raise ArithmeticError('Nonsimple length branch')
-            a1=-np.sum(weight*(D[0]*D[1]+g*f[1])/v,axis=0)/one
+            a1=-(edge[1]+np.sum(weight*(D[0]*D[1]+g*f[1])/v,axis=0))/one
             dg=f[1]+b[:,None]*a1
-            a2=-np.sum(weight*((D[0]*D[2]+g*f[2])/v+(g*D[1]-D[0]*dg)**2/(2*v**3)),axis=0)/one
+            a2=-(edge[2]+np.sum(weight*((D[0]*D[2]+g*f[2])/v+(g*D[1]-D[0]*dg)**2/(2*v**3)),axis=0))/one
         amp=self.sign*np.stack((roots,a1,a2))
-        out=dict(Z=Z,D=D,co=co,amp=amp,start=start,first=ca,second=cb,root_slope=one,work_lengths=lengths(roots))
+        out=dict(Z=Z,D=D,co=co,amp=amp,start=start,first=ca,second=cb,root_slope=one,work_lengths=lengths(roots)+edge[0],edge_lengths=edge[0])
         self.cache[key]=out;return out
     def evaluate(self,x,phi):
         phi=np.asarray(phi);x=np.asarray(x);v=self.data(phi);co=v['co'];a=v['amp']
