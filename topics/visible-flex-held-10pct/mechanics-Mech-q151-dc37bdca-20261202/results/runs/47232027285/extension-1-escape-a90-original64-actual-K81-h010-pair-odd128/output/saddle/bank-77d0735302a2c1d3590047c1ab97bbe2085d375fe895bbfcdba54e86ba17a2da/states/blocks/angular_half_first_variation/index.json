@@ -1,0 +1,91 @@
+{
+  "completed": 556,
+  "contract_sha256": "9fc470a3ebec9a7776ee519be7e0f19f456ae98a120d25bc5cb207378120737e",
+  "members": {
+    "energy_Nmm": [
+      {
+        "file": "4d600c7bb29dbf10d6be90c110ca451ee6918fce67cae9b0985f402ad3963014.npz",
+        "sha256": "4d600c7bb29dbf10d6be90c110ca451ee6918fce67cae9b0985f402ad3963014",
+        "start": 0,
+        "stop": 3
+      }
+    ],
+    "gradient": [
+      {
+        "file": "c709b0b426ab3f4377af35748a3364610b295b534fe6201a527883f133ead574.npz",
+        "sha256": "c709b0b426ab3f4377af35748a3364610b295b534fe6201a527883f133ead574",
+        "start": 0,
+        "stop": 2688
+      }
+    ],
+    "gradient_bend": [
+      {
+        "file": "06f884bfcac3c4cd23f3efb6e02cae6fdbfa6201c03fe0fc72b39b893a226c38.npz",
+        "sha256": "06f884bfcac3c4cd23f3efb6e02cae6fdbfa6201c03fe0fc72b39b893a226c38",
+        "start": 0,
+        "stop": 2688
+      }
+    ],
+    "min_area": [
+      {
+        "file": "19d75570b50ee7aa179adc7cd9acf6258a3ce48717ace635c3032938296dd5cf.npz",
+        "sha256": "19d75570b50ee7aa179adc7cd9acf6258a3ce48717ace635c3032938296dd5cf",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "peak_abs": [
+      {
+        "file": "fc51a8bb4fc5668a685ba983a694fc431d9d93704500038007f311981c409333.npz",
+        "sha256": "fc51a8bb4fc5668a685ba983a694fc431d9d93704500038007f311981c409333",
+        "start": 0,
+        "stop": 3
+      }
+    ]
+  },
+  "phase": "angular_half_first_variation",
+  "previous_members": {
+    "energy_Nmm": [
+      {
+        "file": "818e8981323f7ed581e218fbbe9bf92dd93eb5f6278ae2993ee9f518c01c3577.npz",
+        "sha256": "818e8981323f7ed581e218fbbe9bf92dd93eb5f6278ae2993ee9f518c01c3577",
+        "start": 0,
+        "stop": 3
+      }
+    ],
+    "gradient": [
+      {
+        "file": "1a9320be17f8de5748916c5bcd1aed9dc3c8952e683d203092040b6c5689520c.npz",
+        "sha256": "1a9320be17f8de5748916c5bcd1aed9dc3c8952e683d203092040b6c5689520c",
+        "start": 0,
+        "stop": 2688
+      }
+    ],
+    "gradient_bend": [
+      {
+        "file": "163ec0ea4264ebcac678d285c21b490d4c54fde9784257829b52e659de6d4e06.npz",
+        "sha256": "163ec0ea4264ebcac678d285c21b490d4c54fde9784257829b52e659de6d4e06",
+        "start": 0,
+        "stop": 2688
+      }
+    ],
+    "min_area": [
+      {
+        "file": "19d75570b50ee7aa179adc7cd9acf6258a3ce48717ace635c3032938296dd5cf.npz",
+        "sha256": "19d75570b50ee7aa179adc7cd9acf6258a3ce48717ace635c3032938296dd5cf",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "peak_abs": [
+      {
+        "file": "fc51a8bb4fc5668a685ba983a694fc431d9d93704500038007f311981c409333.npz",
+        "sha256": "fc51a8bb4fc5668a685ba983a694fc431d9d93704500038007f311981c409333",
+        "start": 0,
+        "stop": 3
+      }
+    ]
+  },
+  "schema": "q151-source-fold-blocks-v1",
+  "total": 556
+}
