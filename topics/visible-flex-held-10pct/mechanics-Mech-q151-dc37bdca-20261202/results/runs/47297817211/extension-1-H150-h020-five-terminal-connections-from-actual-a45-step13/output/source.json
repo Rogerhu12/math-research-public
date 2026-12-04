@@ -1,0 +1,125 @@
+{
+  "contract": "edf02db4469f44cde7a88bf0c1b5a169ebbcf18a5a2eb7032c96d72bde6e247a",
+  "h_mm": 0.2,
+  "scale": 1,
+  "size": "H150",
+  "incoming": {
+    "H150_h020-a0-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a0-i23/point_result.json",
+      "document_sha256": "edd47201f2968c4b746ef2fdff657fcb6fdca761da053bbd85ac391eb2def930",
+      "field": {
+        "member": "points/H150_h020-a0-i23/states/163e383b55c807aae3b4eb47a9e2377c820cf2351d26868a32569b6e530d7213.npz",
+        "x_sha256": "163e383b55c807aae3b4eb47a9e2377c820cf2351d26868a32569b6e530d7213",
+        "npz_sha256": "e6bc7422887195ebe23bab70e825e012b185446dc423444590d69181a469a4bf",
+        "iteration": 33
+      },
+      "manifest_sha256": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00"
+    },
+    "H150_h020-a30-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a30-i23/point_result.json",
+      "document_sha256": "a337b11908bb2d85124cc5bef23126fe26bd72a0254c847ff1ace30ef98a3adb",
+      "field": {
+        "member": "points/H150_h020-a30-i23/states/7226745f049ce14c552899ddfa0fb249eeacb0fe5298298a3f0043bd6aeac162.npz",
+        "x_sha256": "7226745f049ce14c552899ddfa0fb249eeacb0fe5298298a3f0043bd6aeac162",
+        "npz_sha256": "a01dd9b3ac5e3b82ebd2cfbe4aca6aa16cf0b66aaef1b67bf61f900a526a16cd",
+        "iteration": 37
+      },
+      "manifest_sha256": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00"
+    },
+    "H150_h020-a45-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a45-i23/point_result.json",
+      "document_sha256": "def005aa31c48f368fdee9440aaf8345321c0a51da9e5d829408b6c81e6a8829",
+      "field": {
+        "member": "points/H150_h020-a45-i23/states/41479dcca9807cd7c4defc88ee8b44680ed873f942226dd17c83a8b7f7328a44.npz",
+        "x_sha256": "41479dcca9807cd7c4defc88ee8b44680ed873f942226dd17c83a8b7f7328a44",
+        "npz_sha256": "95a08320638fce1b842398b40f5f604a7b80100754f01fd6c224501405947854",
+        "iteration": 39
+      },
+      "manifest_sha256": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00"
+    },
+    "H150_h020-a60-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a60-i23/point_result.json",
+      "document_sha256": "4ceef2d4e72fc80db8cd0330d0585969f76e6d926b2a656cee9e8ebc15880adb",
+      "field": {
+        "member": "points/H150_h020-a60-i23/states/ef03581bdcc1a2bb9ea4c0ecd2ee22546a5c1586a0829376e1060fab440c5f80.npz",
+        "x_sha256": "ef03581bdcc1a2bb9ea4c0ecd2ee22546a5c1586a0829376e1060fab440c5f80",
+        "npz_sha256": "49f0cb828d7f665de2ba3b97fb0d37a07776374550bdb9b3f027914aab815381",
+        "iteration": 37
+      },
+      "manifest_sha256": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00"
+    },
+    "H150_h020-a90-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a90-i23/point_result.json",
+      "document_sha256": "03eda2e4924dba34cb17f11d8781caff94c983b392b4ab0b7f08a412b2f43f0d",
+      "field": {
+        "member": "points/H150_h020-a90-i23/states/44702a985e2ddf16e823b5e4e3dfef94379d633962c50da20b044d748dcbb1d8.npz",
+        "x_sha256": "44702a985e2ddf16e823b5e4e3dfef94379d633962c50da20b044d748dcbb1d8",
+        "npz_sha256": "9df96d858e4bed52a4abd628886242a096a6f7681a51e73e07d0c5dabdd2eb76",
+        "iteration": 40
+      },
+      "manifest_sha256": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00"
+    }
+  },
+  "source_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "document_sha256": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    },
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "square_matrix_sha256": {
+      "membrane": "657322f80b397493ff246d742c299f3a09b2aa6ce0ce977ab944e3366a30f489",
+      "bending": "033f611cb8ea9cd59d45e3b8e44242d0145eb4aa161011cdcd2743ed3f701416"
+    },
+    "original_numerical_axes": [
+      "cf76c630c8c652b695f12abe1590ac34cee68a00afda440c1e9728da29515901",
+      "ec5bbb912676e3bfe76a84e7cf035376b5cf259f70e18aaf701d0713546426dc"
+    ],
+    "current_numerical_axes": [
+      "0e217e027c1caefa92518e2f4f874a9bbe7e7491d6c8a0a31a7db7fb749948ff",
+      "fee6c3391e7c68a2afc52d00296d9bbe6c03a151bb5e32abbf8ed75df9f247d6"
+    ],
+    "exact_original_G3_layout": false,
+    "portable_complete_natural_HVP_relative": {
+      "0.1": [
+        6.995521891799603e-16,
+        9.312229520108562e-16,
+        1.0388387164235158e-15
+      ],
+      "0.8": [
+        5.547518777230904e-16,
+        6.694407269186926e-16,
+        5.983172458925864e-16
+      ]
+    },
+    "recovered_source_blocks": 328,
+    "new_complete_natural_matrices_assembled": 0,
+    "only_used_as_coordinate_metric": true
+  },
+  "actual_common": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "point_sha256": "41ca7a71d09461a6228707ab4c0d4427ce02ab1cad54f8213a9da227e646dec9",
+    "common_source_contract": "bff95d61e746cfee64aef3557a7a3c459f9bba2e46e30c9fe91a6e23f2b50c48",
+    "common_field": {
+      "member": "points/H150_h020-zero90/states/44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26.npz",
+      "x_sha256": "44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26",
+      "npz_sha256": "e09974a68d53381a0b207c2630b46425efb2a135b6d1231aec1f48622850f124",
+      "iteration": 36
+    },
+    "original_G5_accumulator_sha256": "1cd82cd25ff39407a6bfe72190d697482445bb9e94ce370150688aae5274a502",
+    "complete_G5_source_blocks": 556,
+    "signed_gradient_row": 1,
+    "original_G5_gradient_sha256": "8abaede22f83ac5d41487d2249e286b98a551e44a209d97bb0ff9f4450e8effe",
+    "G3_full_l2": 7.129769612173264e-06,
+    "actual_six_jet_relative_max": 2.0713581481974968e-16
+  },
+  "G3_common_fixed_section_l2_bound_available": true,
+  "new_accepted_common_zero_equilibrium_solves": 0
+}

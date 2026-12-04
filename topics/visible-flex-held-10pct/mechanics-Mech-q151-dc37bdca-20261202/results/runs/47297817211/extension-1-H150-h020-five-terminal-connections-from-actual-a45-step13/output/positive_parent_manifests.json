@@ -1,0 +1,19 @@
+{
+  "registered_manifests": {
+    "H150_h020-a0-i23": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00",
+    "H150_h020-a30-i23": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00",
+    "H150_h020-a45-i23": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00",
+    "H150_h020-a60-i23": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00",
+    "H150_h020-a90-i23": "fe61a894077526f7cf561c326b4ceff03feb40ba419c8c8ea05c6b65d4c15e00"
+  },
+  "actual_producers": [
+    {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "manifest_bytes": 240051,
+      "manifest_git_blob_sha1": "3b462d31186ae600273f90cb02baa24c72c0058a",
+      "summary_sha256": "625bb0a7e945b3cdb78e513e5c7f5bafd686c4f27123b9cd96f0089297a062ec",
+      "source_sha": "1eea012cad2887c94491c3ef9238157d538f0ccb"
+    }
+  ],
+  "original_worker_sha256": "fa17f7a256527c5cb86231c9b89f5ba4fa2c498b6a24a7048325b4f49fa8ba75"
+}
