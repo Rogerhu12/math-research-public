@@ -1,0 +1,441 @@
+{
+  "actual_bending_J": 3.171202167418031e-07,
+  "actual_center": {
+    "C_mm": 8.444160952020571,
+    "K": 65,
+    "M": 9,
+    "degree": 60,
+    "h_mm": 0.008178520245601341,
+    "reference_h_mm": 0.028,
+    "x_sha256": "2faf9e141dda071e0f91e1d300adc85bfd1602f3459f1554d159356884b2e340"
+  },
+  "actual_membrane_J": 1.4446321414768816e-08,
+  "actual_source": {
+    "entry_sha256": "40941c095db9dba3118702dfa4dcf34aba8bd45b95328ba591ab5487bc110f3b",
+    "manifest_bytes": 299639,
+    "manifest_git_blob_sha1": "259a6960db33cef4132fc618c8c0d6ade0f47a73",
+    "producer": "47227661233/1/fold-a60-actual-original48-K65-M7-to-M9-shared-natural/15808243618/e44acfe0fd33e2d7aece09261fcf12593a8d5ea432de3476c8838ad61df52bff",
+    "source_sha": "8256d58f543dd5bdef4c200d7d70c58d652b43f9"
+  },
+  "actual_trial_C_S_mm": [
+    [
+      8.444160952020573,
+      -1.7763568394002505e-15
+    ],
+    [
+      8.444160952020571,
+      -1.7763568394002505e-15
+    ],
+    [
+      8.44416095202057,
+      -3.552713678800501e-15
+    ],
+    [
+      8.444160952020573,
+      0.0
+    ]
+  ],
+  "actual_trial_steps": [
+    0.0001,
+    -0.0001,
+    5e-05,
+    -5e-05
+  ],
+  "blocks_restored": 0,
+  "centered_feasible_energy_derivatives": [
+    -0.0028983462488030897,
+    -0.0028983462451002626
+  ],
+  "classification_scope": "One admissible extra coordinate; a small derivative does not test the complete material phase span.",
+  "contained_G5_read": false,
+  "direction_sha256": "90546c11dca5116fdef0e50a2f5c260c6fb7a52796b5df8ccc3633d5f6d2b7f4",
+  "engineering_stationarity_tolerance": 2e-05,
+  "material_jets": {
+    "checks": [
+      {
+        "chart": "shoulder",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "aligned",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": 1
+      },
+      {
+        "chart": "shoulder",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "half_step",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": 1
+      },
+      {
+        "chart": "shoulder",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "off_grid",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": 1
+      },
+      {
+        "chart": "shoulder",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "aligned",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": -1
+      },
+      {
+        "chart": "shoulder",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "half_step",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": -1
+      },
+      {
+        "chart": "shoulder",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "off_grid",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": -1
+      },
+      {
+        "chart": "cap",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "aligned",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": 1
+      },
+      {
+        "chart": "cap",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "half_step",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": 1
+      },
+      {
+        "chart": "cap",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "off_grid",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": 1
+      },
+      {
+        "chart": "cap",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "fixed_polar_markers",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": 1
+      },
+      {
+        "chart": "cap",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "aligned",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": -1
+      },
+      {
+        "chart": "cap",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "half_step",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": -1
+      },
+      {
+        "chart": "cap",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "off_grid",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": -1
+      },
+      {
+        "chart": "cap",
+        "chord": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nodes": "fixed_polar_markers",
+        "retained": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side": -1
+      }
+    ],
+    "raw_native_jet_norm": 0.703445970847181
+  },
+  "natural_normalized_virtual_work": -0.0028983462438747095,
+  "new_source_directions_measured": 1,
+  "normalized_raw_new_coordinate_work": -0.0001603815088157678,
+  "observed_derivative_disagreement": 3.702827229042904e-12,
+  "original_gradient_and_new_coordinate_work": -0.0028983462438747377,
+  "original_inner_tolerance": 1e-08,
+  "original_registered_field": {
+    "actual_control_error_mm": 8.881784197001252e-16,
+    "control_rows_relative": 0.0,
+    "different_native_arrays": [],
+    "gauge_rows_relative": 0.0,
+    "native_four_point_rule": {
+      "angular_max_abs": 0.0,
+      "q_max_abs": 2.220446049250313e-16,
+      "side_equal": true,
+      "w_max_abs": 7.632783294297951e-17
+    },
+    "native_grid_raw_equal": true,
+    "pose_inf": 2.2648549702353193e-14,
+    "reference_three_actions_relative": 0.0,
+    "ring_error_mm": 0.0,
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "original_stationarity": {
+    "inner_tolerance": 1e-08,
+    "observed_inf": 3.8490081174929455e-10,
+    "observed_l2": 1.3969453543532948e-09,
+    "saved_inf": 3.8490081174929455e-10
+  },
+  "orthogonalization": {
+    "border_native_curvature": 0.003062010514875091,
+    "direct_native_curvature": 0.003062010514780467,
+    "finite_orthogonality_old_work_bound": 1.2161048774850757e-19,
+    "metric_observed_error": 1.2304567089771634e-13,
+    "new_coordinate_identified": true,
+    "new_last_coordinate": 18.07160232516123,
+    "normalized_control_inf": 8.258845802016174e-15,
+    "normalized_curvature": 1.0000000000003613,
+    "normalized_gauge_inf": 1.3689599518942782e-12,
+    "orthogonality_inf": 7.440987280756901e-11,
+    "physical_C_S_variation": [
+      2.225444097548065e-15,
+      8.258845802016174e-15
+    ],
+    "retained_leakage_squared": 2.3205444166664122e-23,
+    "signed_original_gauge_inf": 2.2648549702353193e-14
+  },
+  "plan_sha256": "464523211966847619cadf779578bb45e724467e6dfe925d01f21b718cca938b",
+  "relaxed_new_center": false,
+  "same_control_trial_energy_changes_J": [
+    -2.8613921439611785e-10,
+    2.935300353645001e-10,
+    -1.4399345963410453e-10,
+    1.4584116487592175e-10
+  ],
+  "single_new_coordinate_exceeds_engineering_margin": true,
+  "single_new_coordinate_exceeds_inner_margin": true,
+  "source_axes": {
+    "original_nodes_and_weights": true,
+    "recovered_Gauss_scalars": false
+  },
+  "source_blocks": 328,
+  "source_coverage": "Original G3/128 at the signed M9 center only",
+  "source_receipt_sha256": "4ed5156cc3ad9ac2bed614bdd3cd6e6c36afcbb89588c5390f7dfe01c42599d1",
+  "trial_gauge_inf": [
+    2.4384166853002848e-14,
+    2.2245200181253727e-14,
+    1.7299109339777143e-14,
+    2.6665722435379056e-14
+  ],
+  "trial_min_area_ratio": [
+    0.9999644947378915,
+    0.9999635849005829,
+    0.9999642672779313,
+    0.9999638123592768
+  ],
+  "trial_registration_min_eigen_mm2": [
+    1858.0185008023175,
+    1858.0184812538873,
+    1858.0184959152348,
+    1858.018486141029
+  ]
+}
