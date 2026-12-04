@@ -1,5 +1,14 @@
 # 结果索引
 
+## 2026-12-04 02:58 UTC：真实镜线变化、完整极盘及全域必要条件
+
+- [旧原镜103p的空间联合严格排除47251929940](notes/2026-12-04-47251929940-the-registered-quarter-frame-and-chord-exclude-the-103-coefficient-spindle-radius-on-the-unchanged-mirrors.md)，mainc9b44d68，动态必要B下3×4真点缺陷>.130841215527；[固定厚度的同标一致度量正间隙](results/R938-a-directed-positive-latitude-frame-witness-forces-a-positive-uniform-metric-gap-at-fixed-thickness.md)，main2e95b57c，给C0-Gram趋零序列的定性排除，无单次1e−6阈值。
+- [真实两镜改变47254459395](notes/2026-12-04-47254459395-two-physically-changed-mirrors-still-fail-the-joint-frame-and-unsigned-quarter-rotation.md)，main29d34367：6LP/36试，峰减半但新镜仍被>.06378404联合点和>.002116248普通SO3点排；改镜和径钟共同继续。[两端保持、内站五物理量局部可调](results/R938-moving-the-two-spatial-mirrors-can-realize-all-five-registered-values-at-an-interior-latitude-while-keeping-both-ends.md)，maince1fd9fd，给实际方向，不给完整曲面。
+- [真实宽镜改变47253781280](notes/2026-12-04-47253781280-both-physical-wide-meridians-move-and-the-first-common-radius-still-fails.md)，main8bef58d2：4seed/6阶段/1557新查询，两轴非零变，共同L1.60798894，但正K号、3×4、轴形、真D下肩预算及双球仍失败；新正锥结构与真实直径约束接续，0重旧查询。
+- [首完整Hopf极盘47253973505](notes/2026-12-04-47253973505-the-first-complete-Hopf-disk-registers-the-shoulder-but-folds-in-the-rim-correction.md)，maineeb92ea9：12新GN，完整真实发展raw Gram.646064；六迹硬夹使Gram4.76096/κ344418，仍失败。k512真实入口尾误.0643。先核长度障碍再改共同q/真肩截面/端姿，0重父PDE。
+- [整个极盘逐频率有符号矩](results/R938-one-signed-moment-per-frequency-registers-a-whole-mixed-curvature-polar-disk-to-the-actual-shoulder.md)，mainf4c5808a，完整Codazzi正则参数化，允许光滑非解析外口及k2非脐极点；[正芯凸锥＋一条边平衡](results/R938-a-convex-Gauss-inequality-and-one-rim-value-determine-a-whole-spherical-core.md)，mainedc73f3e，至赤道全Gauss充分必要、唯一性及全域误差控制；过赤道需两平衡。
+- [全硬口每条经线的架和位移](results/R938-the-same-two-hard-rims-control-the-full-frame-and-displacement-of-every-registered-meridian.md)，mainf3e036ed，积分参考/加权方差四列，整圈只可选一个末SU2符号。所有门仍不构造全闭族。
+
 ## 2026-12-04 02:16 UTC：真球盘口、任意p排除与唯一新103系数
 
 - [六条真实全角续解47247548448](notes/2026-12-04-47247548448-three-spherical-receiving-rims-before-the-flat-cap-guard.md)，main09b2a61d：两层三clock均到低曲率的真实球盘口，随后在末平盘前guard。所有实际终态/投影差已存；候选口未接正规盘，原滚盘宏幅不能转给换帽方案。
