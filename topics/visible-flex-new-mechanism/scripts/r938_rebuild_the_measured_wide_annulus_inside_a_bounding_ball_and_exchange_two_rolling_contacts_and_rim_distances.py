@@ -90,14 +90,18 @@ def main():
             pt,P=grid[2].read(p,r,diff)
             return dict(geometry=geo,material=met,paths=pt),(sp,v,J,pt,P)
         def merit(d,r,w):return solve.score(d['geometry'],d['material'],d['paths'],r,w,o)
+        enclosed=shape.hard_bounds(left,(S,H,cut,h,axis,L),lo,hi,o['bounded_balls']);d['directed_end_domains']=enclosed;save()
         choice=None;weights=np.array(o['bounded_selection_weight'])
         for j,spec in enumerate(o['bounded_balls']):
+            if not enclosed['recipes'][j]['passed']:
+                d['recipes'].append(dict(index=j,spec=spec,skip='Open hard trace or global radial interval not enclosed by these sufficient bounds'));save();continue
             space=shape.Shape(world,controls,spec);r=space.cap/5
             small=sites(space,o['bounded_seed_grid'],o['bounded_seed_metric'],o['bounded_seed_paths'])
             data,_=read(small,zero,r);cost=merit(data,r,weights)
             d['recipes'].append(dict(index=j,spec=spec,design_radius=r,field=data,score=cost));save()
             if choice is None or cost<choice[0]:choice=(cost,j)
             del small
+        if choice is None:raise ValueError('None of the tested scalar bounds certifies both complete open ends')
         j=choice[1];spec=o['bounded_balls'][j];space=shape.Shape(world,controls,spec);r=space.cap/5;p=zero.copy()
         d['selected']=[j,spec];work=sites(space,o['bounded_work_grid'],o['bounded_work_metric'],o['bounded_work_paths'])
         held=sites(space,o['bounded_check_grid'],o['bounded_check_metric'],o['bounded_check_paths'])
