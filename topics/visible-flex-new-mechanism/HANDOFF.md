@@ -1,63 +1,60 @@
 # HANDOFF：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 10:25 UTC。** 每结论即主推，继续完整构造。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 10:55 UTC。** 每结论即主推，持续构造完整对象。
 
 ## 实际同步与规则
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 10:41:02 UTC / 8ee062c35d700a3454d0bfd21b922a435cf6728e**。
 私库最近实际终端 pull 为 **2026-12-04 10:41:02 UTC / c2450a3cefaf72f57a8a7253cdf26668afbea5cb**；QUEUE本会话/2026-12-02进行中。
 
-native45：47090535734/job144976121254；公10:14:11、私10:14:21，NFF后立即rebase公10:14:24，10:14:26主推e9ab74d0549e。根按真实公push/私head独读双README及私README/QUEUE，文本全同44。art15831240045/1001/282826a0ba31，0科学。
-**下一真pull绝限11:14:21 UTC，计划10:45 rerun144976121254。上两句保自动同步接口。** 每pull/NFF核双README；变则只读差异即遵新规，禁止force。
+native46：47090535734/job144990454289，公先10:40:54/ac083f43、私10:41:02/c2450a3c、公复10:41:02/8ee062c3，10:41:05主推7996740c。根按真实公push/私head独读双README及私README/QUEUE，全文同45；art15831811949/808/8dce013c6b5e，0科学。
+**下一真pull绝限11:41:02 UTC，计划11:05 rerun144990454289。上两句保自动同步接口。** 每pull/NFF核双README；变则只读差异即遵新规，禁止force。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3713a1a222c11d99138daac5b71a12fda13df53b。
-无附加电脑，根§8准小UTF8 API，科学仅公开Actions/数组仅工件；H<10KB/open<30KB/其余文本<100KB/topic<200MB。根外工作流先入log.md。三Astra ultra：global始终整盘/GAPS/文献；exact全Gauss/真实flat新输入；cap宽环实体；根完整X/新g/normal球。已付PDE/FFT/LP/方向/幅/目标不重。
+无附加电脑，根§8准小UTF8 API，科学仅公开Actions/数组仅工件；H<10KB/open<30KB/其余文本<100KB/topic<200MB。根外工作流先入log.md。三Astra ultra：global始终整盘/GAPS/文献；exact完整原θ真短肩；cap宽环实体；根新真芯和完整物理支持。已付PDE/FFT/LP/方向/幅/目标不重。
 
 ## 完成标准与档案
 
 同一闭连通M、全τ C²连续嵌入，D=diamF0，扣全O3+平移δmat≥.3D、δE>0、全τreach≥.1D；ONE固定g全M×τ相对Gram≤1e−6，再保持g/参数/τ真正精化至机器/solver，单mesh<5MB；达.3续.5/最大。
-[逐字前H](notes/2026-12-04-state-before-historical-peak-and-all-speed-angle-tests.md)保存native45自动行、此前全部支的源/hash及归档链。[更早完整档](notes/2026-12-04-state-before-joint-speed-metric-and-angular-field-construction.md)f8ab7301/6969ea32。global GAPS/results旧98KB已独存。有限ρ最小值仅reach上界；辅助N/e/T自身Gram不是位置Gram；面积匹配、条件标记、S1作用不补完整静态体。
+[逐字前H](notes/2026-12-04-state-before-resolved-angular-primitives-and-true-core-support-tests.md)e696723c/69041fcc保存全部旧源链。[此前H](notes/2026-12-04-state-before-historical-peak-and-all-speed-angle-tests.md)13d107d0/12f00c5d，以及更早f8ab7301/6969ea32均在链内。global GAPS/results旧档保留。有限ρ最小仅reach上界；辅助N/e/T自身Gram非位置Gram；面积匹配、条件标记、S1作用均不补缺失静态体。
 
-## A. 小芯：完整空间图与改变输入
+## A. 已定位的真实硬件冲突，立即换输入
 
-旧固定有限材料 **59903ff80f277e1b5fbdb4a91233ce6e44af311067cdf37cca16006f4a4416f3**/6783B，a=.46,b=.77,c=.075。真.24肩c1b66f166611、真标量97ae9ef7已核。472968的69格真q迁移是另一隐式真g，非有限59903实体的C²补证。
-旧472943 Green、472986八源、473025一致原函数均不合格；473025 g.69364/κ9.59288/ρ上.164427。已登记重复次数/旧试验不重。
+**[473187两真芯支撑门](notes/2026-12-04-47318712294-the-new-ruled-rim-does-not-support-either-receiving-core-at-the-admitted-height.md)** 45d7ca2e/fd80d21e，run47318712294/job144992341195，trigger54ed4683；入口51b15b4d/cfg8b5f5e05/wf711ba00c。
+直接用473159的实际.008平领完整X和Xu×Xs法向；旧c=.075,h=.95芯边与极，另新c=.15,h=.99整芯（同a=.46,b=.77,H1.14,姿态0）。
+普通r0支撑超额分别**.0501172695/.1963436787**，必要H≥**3.52885653/11.05303574**；|Nqz|>.02稳定对仍3.52886/10.78042。左口同有限κ3.389775给反射reach必要H≤**1.47502415**。同Θ短轴r=H/5必要式为小芯.2875288485−.2111285960H≤0、大芯.4757608661−.2612550577H≤0。任意不同Θ的r>0表格没有大圆包含证，不能当全法球排除。
+所有数值仍待原θ真输入转移；全圈自支撑/正尾局部凸前件须成立。exact已收到两固定材料见证，不重全pairs。只改λ或正带内拟合不动硬平面。
+art**15832201230/1098510/4a21fe18d9b8**；所有位置法标365712/**1dcfa55f67db0c34c68ece22739afb7a1ce9c42a0f667a27c9448cf408ee3241**；新大芯6jet738309/**a83aa0bcfa628359033c61b525126422f538cda088e6cdab3cc13d9cc0333768**；summary37208/a4240149dc0b。
 
-### 保留H2实体，下一读历史峰
+**当前选择：改真正的芯球半径S和切角α。** global给安全起点S=.29、α=.35、h足近1但<1、H1.20、管r=.25；根先解析优化圆芯所有支持，再验证实际非圆6jet，向有用大口推进。不能复用旧S≈.84两芯的中央带结论。两段N：原f至近常纬t≈.5且P≥.46；再近圆纬线至小芯，P(t)≥(.25+δ)√(1−t²)。仍需同一λ的高度/半径矩及实际全g/法球。
+[全正尾支撑及h表述](results/R938-the-relieved-rim-admits-a-convex-closure-and-forces-support-inequalities-on-a-positive-polar-tail.md)根已核a5d9e655：真肩全圈支撑+凸下填充+局部凸尾给全局凸；同Θ半径支持必要。支撑函数h仅在Gauss满秩区正规，global另有大M反演使左真flat变正的正规化；不可因可正规化就绕开原r0冲突。
 
-[473054完整Ritz](notes/2026-12-04-47305462651-complete-frame-ritz-positions-reduce-derivative-energy-but-fail-the-spatial-guards.md)511503de/80198587：原f566父图两摆H1.17/1.155，196新径系统、8纯幅+1LP4幅全拒、最终0；g.69972/κ9.1913，非改善。周期两层源b4749424与fdbc1b17直接复用。
-[473099完整Hessian位移](notes/2026-12-04-47309903575-four-hessian-controlled-cartesian-steps-still-fail-the-full-metric-and-tube.md)600e8046/f3482ad9：六新定义×两层=588径系统/1764XYZ；18纯幅拒，4LP16幅均过、各收1；工作g.697619→.693030。独立g.693615/.693315、κ9.13817/5.91376、R1.260593、ρ上.17620542、D下2.477765，仍失败。
-规范 **5c60fe460a08c568290145c2f4a52d1d6aa05737a7aabee079e68cb78776e0e2**/145557B，48控 **52eabe495a88cab4fd668cc4113bd6d476a2557c6916c8f141818acfed5a9038**/5443B；art15827234301/11285372/3135ab0b44de。加未施Green的f566父图与H1.17完整芯；RitzProfile.load/RitzField，全部8模式组控制1。六端误<6.73e−16；最终含full支，仅端二迹夹紧，不得称整个开领原样。
+## B. 原θ肩、单转折完整试图及旧Gauss排查
 
-**[473142历史峰与全速度有限测试](notes/2026-12-04-47314260346-historical-peaks-persist-and-free-speed-gram-tests-need-resolved-angular-primitives.md)** 主6d212265/ac713348，run47314260346/job144977115670，trigger3e01e80c；核3cad8266/入口6a2be0fa/cfg15d00d7c/wf b3409466。
-5c60fe在旧峰(.78604841249,3.65430783845)仍κ**13.97223023**，另新邻域11.2922/11.5881；旧两有向对给ρ上**.1712738798**。9.138旧held不是全局界。17中心含一不变硬边check，0旧LP/幅。
-付费90a51全场的新A/C-primitive模型40二分，314×277仅3径可1ppm；4最坏y新512/1024后误差下档.291→.089/.0555等不收敛，Nyquist/源mean非零明显，不能作真实场全λ下界。已付raw有Nu26.8817，新网26.56/25.28；仍只是数值法速门。
-完整art15830500669/24067593/48b3eba55ea5；summary27322/1d938815828c。根下一用J=Iu e、V=〈T〉−tJ、C=−J_x及世界Θ全源断点积分（du=j dΘ）解决此具体alias，不再拟旧N。同时可在真开领外对H2原高角补空间做一致热平滑，避免低模Ritz徒耗。
+**[473159真短肩和新p](notes/2026-12-04-47315999238-the-actual-ruled-shoulder-selects-a-short-flat-collar-and-a-single-turn-reference.md)** 最新b7a3c420/f7cac129。两新负taperδ1/4096、1536×12/3072×30，再实际ruling X+ρ(T−βe)与原u反解；.008最小Jac.626703，.02只.0673，.05变负。实际κ3.38978，Gram分量9.145e−6/8.513e−6；角连接残.05785，不是合格精确领。
+两层6jet差表位于rulingdistance0，不能迁作.008处误差。新p八长选.96，单转折|K|有向≤2.273035、接口1.12e−16；定义1933/**898100962c3508379ba76c659df400de3a5cc001826311ae97aeef087d9f4a03**；ports500242/**a48c95ea6222b63bade6fe17029f032c77ecb7d61457b57c79a436a08845be64**；art15830998718/1442409/d0f1d46d5279。
+exact已查失真首因可能是把原32k完整θ谱先采1536原u再FFT。现在从原200211732/c1b66f16终列16385系数直接发展，(1/ρ)∂θ在8192/16384，必要单次32768；不重复原.24PDE。同时转移根两个固定支撑见证。新供体不得回填旧科学。
 
-### 完整Gauss场：不再用新钟挽救高角峰
+**[473182完整单转折环](notes/2026-12-04-47318215471-the-registered-single-turn-annulus-has-a-curvature-peak-on-the-receiving-side.md)** 803d5de4/11ce25fc。五全Gauss源最佳dN31.6746、curl1.8729、Hpref1.294648；两个新支撑宽×19系统/57XYZ，10实幅选4.5*.38。
+实际完整**47f13dfdabc174862bb3b6a3150ac84514d818e400d583d3f16b136538935478**/11392B，独立g.623576/.623487、κ6.40837/6.40203、两球.024804/.0000332、D下2.28574。原1536角两口6迹<1.32e−10，但左独立Xss .170264/Xsu .0302884，不能称真实全C²接缝；右<1.43e−10。art15831453747/2046000/1bef5ed0d0be。不再在原不合硬芯上重拟。
+新[正Gauss分布耦合A,M](results/R938-the-gauss-area-distribution-couples-two-spatial-boundary-moments-of-every-positive-polar-annulus.md)fb49b05a/c268c847已根核：同一transport的w=1/K分布由2πKPds定，A=∫nw、M=∫n trR；r≤ρ_i给2√w≤trR≤w/r+r。耦合对偶可有向排除新正带，不自动产解，flat面积须另处理。
 
-[473048周期场](notes/2026-12-04-47304800268-carrying-the-short-first-turn-and-changing-the-full-angular-field.md)90a51da8/1873B，基1b13bcc41315/883479B；dN665.508、curl61.82656、H1.76747011。全原标314×277数组 **0eeeb82a9170c0da1caea288e928b2ac8dd61ac1119a72892714830ec1742771**/17622708B，art15826300811/35119613/a0a13f6a9bcc。
-473094已定位旧峰不是j趋0而是ZΘ与U_y|Θ的大乘积；25新可行LP未成初场。473116正控制网e35cca31/2899B有Bernstein j≥.3599967，独立dN162.10/162.67、Nu>12；5LP25幅充分矩阵拒绝却有实际改进，不能混说。
-[473132完整两端传播](notes/2026-12-04-47313292551-a-saved-cone-step-improves-physical-normal-cost-and-two-rim-transport-shifts-its-angular-peak.md)7cbd615f/50199dd3：原第四方向d382×.65236新全原标dN62.386/60.285；10新波40幅保持全谱，#7 e281d042/#6 f71273fb完整定义保留。
-[473139两原标场](notes/2026-12-04-47313942125-the-two-transported-gauss-frames-return-on-the-complete-original-material-grids.md)c6d63eaf/b966ee84已根全文核：修旧1ulp重复角节点的反解括号、保4089原knots，0旧10波/40幅；#7 dN35.514/35.395、Gram61.342/61.322、H1.757612、Nu18.05；#6 dN38.711/38.727、Gram76.748/76.475、H1.757141、Nu11.81。反解残≤4.78e−13，art15830471758/52106039/89d2071f5437。都不合格，exact转新p(s)/真flat。473031/056/075所有失败保档不重。
+### 源断点积分已解决，旧高角模板停止
 
-### 真正新输入与同一λ
+**[473161积分及473179缓存整周修正](notes/2026-12-04-47316195373-source-cell-primitives-and-the-cached-period-lift-correction.md)** 1106c1c8/a3630af6。4径×5112世界Θ源cells、Gauss6/10共327168新点；原helper丢U的TAU整数提升，缓存原积分修正8个中心，0重quad。
+正确V=〈T〉−tIu e、C=−(Iu e)_x，Xx/λ=V−(P/λ)C。两阶差≤1.494e−15、恒等式≤7.524e−15；40二分的所有q≥0有限Gram下档分别**.010178688/.009576184/.008536049/.009682521**，仍远超1ppm。数值不是原连续场有向下界。
+paid原N邻点球距/du为18.60/17.29/14.74/19.99，超过全闭S²管面积导出的6.65必要门；待真点误差，不误用于实际法不同的Ritz。
+修正47317958542/job144989741013、trigger2f5ee157，art**15831731970/10542932/f8ffe4c73922**。积分器可复用于新N，旧90a51不再拟。
+[473142历史峰](notes/2026-12-04-47314260346-historical-peaks-persist-and-free-speed-gram-tests-need-resolved-angular-primitives.md)6d212265/ac713348：H2全实体5c60fe在(.7860484,3.6543078)仍κ13.9722302，ρ上.1712738798。旧held9.138非全域界。H2源/controls及旧59903全部在前H，低模Ritz不重。
 
-[freeλ定理](results/R938-one-free-meridian-speed-selects-a-rotational-metric-and-the-complete-physical-position-from-registered-gauss-directions.md)最新1ffcf5ce已根全文核：P=P_L−∫tλ，H=Hoff+∫λ〈Tz〉，X=meanXL+∫λ〈T〉+P Iu e都对同一λ仿射；X_x/λ=T+A−(P/λ)C，法导三SOC和整有向对内锥同一变量。新g搜索与最终冻结g精化严格分开。
-已有R935全管面积界导出：S²/两半同面积、reach≥D/10、D>2、P_L<.823、|t|≤1时实际normal须|Nu|<6.65，1ppm仍成立。以上高角峰是数值模板排查，未做有向点排除；不排实际法不同的一般Ritz。
-global/exact正从真实肩短负K→flat的物理解、真实可展母线β=m/ell和单次新t转正构造输入。任意辅助j*平重标只合法于Gauss面积式，不自动是硬迹可展等距。新真实物料特征R±=β±logQ，Q=|Nu|，独立剪α可绕球经度尖峰；正K纯α=0/curl0强迫旋转，非圆芯必须保实际剪。这些是候选生产公式，完整双端X和normal球尚未解决。
+## C. 宽环与其他保留支
 
-## B. 主轴62777保留
-
-末472976完整g.22317/κ4.62483、球.01467/.002078、D下×κ>11.26；控7fa82d04/5696B/art15822528773，固定g62777038。详细源/重复修正在前H档，旧9f79排除不转新g；本轮不重。
-
-## C. 宽环真实面积与肩带
-
-固定g **a6fae966e9e45c866a9935dab5b1bc10fe383365ce5a3557b0f27f4f8d1898a9**。473039真极开领移除旧κ16.819峰；低球支473061 d3d5a71b，g.311495/κ4.568843；473085完整经线2d6d1c8c，g.309539，面积仍亏>.052933；473102纬闭口f2759ed4，g.307844但面积亏>.092625。各不同最好支保留，不能混列。
-[473127两真面积跨档](notes/2026-12-04-47312753530-two-wide-area-roots-and-the-insufficient-area-near-the-shoulder.md)35e86504/2c95a101已根全文核：上述两支分别与96ef9f60真仿射整图路径，所有率原球≤1.530515、方位/流/高度正、两端六迹同；两端有向总面积严格异号，故各存在恰好等目标面积的实际嵌入有限图。
-数值11阶根.17352182014353668/.2397945749868205，存档 **fef81fcb8ce30d443b46cafaecb8d7d54dde1798212f589099939c67b051b630**/1604896B 与f8e0fbc3/1604822B；两根528带比较，第一肩带容量亏>.09499539/.09147978，允许径窗逆序>.05265/.05071，严排存档图的任何1ppm全标。不得转称未知精确面积根也已同证。
-10新双坐标试最优仍率0，选第一图独立g.323612、六图κ4.566357、两球.019043/.006260；art15828649868/16805435/aafc0e5e502f，summary49958/90876710fb6f。两正累计标记降低平均det而增加峰Gram，非完成。
-[三正累计C²标记](results/R938-three-positive-cumulative-maps-match-the-area-of-a-two-rim-cartesian-annulus-without-a-third-radial-derivative.md)最新93bef384已根核：总面积与两开领真正一致即可精确det，避免Xttt；不消无迹误差。cap run47314790957/job144978945127从fef81真肩带/两自由端短弧变分，联管面积/两球，最多9新实际步，不重旧10图。另筹a6fae原肩相容负K Cauchy；Fermi修口是新非旋领/候选，必须说明最终全τ固定g如何实现。真帽H[1.442,1.471]全B1.528、硬跨片>.644不是自由环reach证明。
+固定wide g**a6fae966e9e45c866a9935dab5b1bc10fe383365ce5a3557b0f27f4f8d1898a9**。473127两仿射嵌入路径各有真等总面积根，但已存近根**fef81fcb8ce30d443b46cafaecb8d7d54dde1798212f589099939c67b051b630**与f8e0fbc3都有肩面积亏，不能纯改标；未知恰等根没有被同证排。
+[473147双自由短弧](notes/2026-12-04-47314790957-the-free-end-shortcut-on-the-wide-area-root-and-nine-physical-shoulder-steps.md)adcdaf95/305c1789：有向上U≤1.36322755536，原固定g径长≥1.48275731806，1ppm不可能；3新整方向9幅全拒，仍fef81，g.323612/κ4.56636/两球.019043/.006260。art15831537141/14382235/a0f2c75bbbc。
+[473175任意旋转g](notes/2026-12-04-47317523855-access-to-the-opposite-wide-rim-excludes-every-rotational-target-for-the-saved-world.md)a30716bb/d4f0b5ac：某硬点到另一整圈距离有向H≥1.48863431694，结合U得任意λ,p及全标均ε≥**.08777755618**，不再g-only。随后512不足旧Nyquist，0发展；恢复已付bounds后继续。
+[473179真宽负续与六整接](notes/2026-12-04-47317935409-the-short-compatible-negative-wide-shoulder-and-its-six-complete-spatial-joins.md)ce805e16/3e9e0400：两新1024/2048×32径，32/74RK，真相容负带止x=.008640909；端κ3.13481/3.13436，6jet差最大.003043。六新整图曲率18.75–932；选5186600a三网g.5831/.5824/.5849，κ18.74686、两球.063435/.006316。新H≥1.49334471424/U≤1.36089588256，任旋转gε≥**.09260903629**。art15832262074/18764771/86dcc04f0bad，summary66764/7f4e28059b4b，根待独读note。
+cap下一以低球d3d5为实体，双硬整圈全角路径费用差+合成二阶trust，联κ/两球；不是重旧3方向9幅，也不向5186仅改钟。
+主轴62777末472976完整g.22317/κ4.62483、两球.01467/.002078、D下×κ>11.26；控7fa82d04/5696B/art15822528773，旧9f79排除不转新g，本轮不重。
 
 ## 尚缺
 
-没有合格完整静态体，更无闭族。真肩/有限谱C²迁移、全接缝/极点、全有向对、全τ同g、全O3材料距离与δE、实际同g精化和网格均需同一对象完成。按open继续，不等用户回复。
+没有合格完整静态体，更无闭族。全接缝/极点、真输入到有限谱、同一全图的全有向对、全τ同g、全O3材料距离与δE、实际同g精化和网格必须一起完成。按open继续，不等用户回复。
