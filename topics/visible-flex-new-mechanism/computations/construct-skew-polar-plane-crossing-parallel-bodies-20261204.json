@@ -1,0 +1,22 @@
+{
+  "source_script": "scripts/r938_construct_nonconvex_parallel_bodies_crossing_the_skew_polar_planes_and_measure_the_entire_hard_circle_lenses.py",
+  "source_git_blob": "c0f173e61ab5f2383140b8948d93bbead28fe71c",
+  "curvatures": [
+    0.39,
+    0.415,
+    0.445
+  ],
+  "layouts": [
+    [
+      224,
+      111,
+      0
+    ],
+    [
+      347,
+      162,
+      0.361
+    ]
+  ],
+  "scope": "three new entire nonconvex geometric parents, two independent layouts, all-angle distance to both complete marked circles; no old elliptic-cylinder solve"
+}
