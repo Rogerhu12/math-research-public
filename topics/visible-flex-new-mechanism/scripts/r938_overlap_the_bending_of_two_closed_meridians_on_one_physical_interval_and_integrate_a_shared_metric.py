@@ -156,3 +156,65 @@ def moment_clock(axes,R,Pj,v,ell,H,A,C,k,order):
         final_radius=[P[-1],vout[-1]],minimum_open_P=min(P[1:]),minimum_K=min(K),maximum_K=max(K),
         shape_min=np.min(ellread,axis=0),shape_max=np.max(ellread,axis=0),true_n_max=np.max(n,axis=1),
         quarter_peaks=four.max(axis=1),quarter_peak_locations=s[1:][four.argmax(axis=1)])
+
+def det4(matrix):
+    from itertools import permutations
+    from fractions import Fraction as Q
+    val=(Q(0),Q(0))
+    for order in permutations(range(4)):
+        term=(Q(1),Q(1))
+        for j,k in enumerate(order):term=arc.mul(term,matrix[j][k])
+        if sum(order[i]>order[j] for i in range(4) for j in range(i+1,4))%2:term=arc.minus(term)
+        val=arc.add(val,term)
+    return val
+def boundary_ratio(numerator,denominator):
+    from math import isqrt
+    from fractions import Fraction as Q
+    rat=numerator/denominator;den=2**75
+    k=isqrt(rat.numerator*den*den//rat.denominator)
+    return Q(k,den),Q(k+1,den)
+def exact_axis(axis,terminal,sub):
+    from fractions import Fraction as Q
+    c=arc.exact;Z=(Q(0),Q(0));B,theta,R,A,C,n,alpha=map(c,[axis[z] for z in ('B','theta','R','A','C','rate','start')])
+    beta=alpha+n*(C-A);delta=theta-beta
+    if min(alpha,delta)<=0:return None
+    xy=[(c(v),c(v)) for v in axis['D']];target=[(A,A),(R-C,R-C),*xy]
+    a0=arc.trig(Q(0));a1=arc.trig(alpha);a2=arc.trig(beta);a3=arc.trig(theta)
+    def scaled(z,a):return arc.mul(z,(a,a))
+    def planar(lo,hi):
+        return [arc.add(hi[1],arc.minus(lo[1])),arc.add(lo[0],arc.minus(hi[0]))]
+    for j in range(2):
+        for cost,den in [(planar(a0,a1)[j],B),(planar(a1,a2)[j],n),(planar(a2,a3)[j],B)]:
+            target[j+2]=arc.add(target[j+2],arc.minus(scaled(cost,1/den)))
+    target[0]=arc.add(target[0],(-alpha/B,-alpha/B));target[1]=arc.add(target[1],(-delta/B,-delta/B))
+    vals=[[list(Z) for _ in range(5)] for j in range(4)]
+    for side in (0,1):
+        grid=list(map(c,axis['grid']));base=[(c(v),c(v)) for v in axis['base'][side]]
+        if side==0:base[-2:]=[(alpha*(1/n-1/B),)*2]*2
+        else:
+            base[:2]=[(3*delta*(1/n-1/B)/2,)*2]*2;base[-2:]=[terminal]*2
+        index=axis['basis'];heads=lambda y:alpha*y if side==0 else beta+delta*y*(3-y*y)/2
+        for k,(a,b) in enumerate(zip(grid,grid[1:])):
+            h=b-a
+            for i in range(sub):
+                l=Q(i,sub);r=Q(i+1,sub);al,be=heads(a+h*l),heads(a+h*r);eps=(be-al)/2
+                tr=arc.trig((be+al)/2);ff=[Z,Z,*[(arc.down(v-eps),arc.up(w+eps)) for v,w in tr]];ff[side]=(Q(1),Q(1))
+                t=r**3-r**4/2-(l**3-l**4/2);m0=h*(r-l-t);m1=h*t
+                for j in range(5):
+                    if j==0:mass=arc.add(scaled(base[k],m0),scaled(base[k+1],m1))
+                    else:
+                        sec,node=index[j-1]
+                        if side!=sec or node not in (k,k+1):continue
+                        d=m0 if node==k else m1;mass=(d,d)
+                    for d in (side,2,3):
+                        v,w=arc.mul(mass,ff[d]);vals[d][j][0]+=arc.down(v);vals[d][j][1]+=arc.up(w)
+    target=[arc.add(t,arc.minus(row[0])) for t,row in zip(target,vals)]
+    mat=[row[1:] for row in vals];den=det4(mat)
+    if den[0]*den[1]<=0:return None
+    boxes=[]
+    for j in range(4):
+        P=[[target[i] if k==j else mat[i][k] for k in range(4)] for i in range(4)]
+        num=det4(P);rat=[v/w for v in num for w in den];box=(arc.down(min(rat)),arc.up(max(rat)))
+        if box[0]<=0:return None
+        boxes.append(box)
+    return boxes
