@@ -1,0 +1,78 @@
+{
+  "schema": "q151-H040-fixed-free-out75-K24-M8-direct-phase-v1",
+  "coordinates": [
+    1239,
+    1233,
+    0
+  ],
+  "anchor": {
+    "run": "47249054908",
+    "case": "contact-H040-fixed-out75-K24-M8-kp128-to-256-same-fine-pads",
+    "source_sha": "2f45b77623717a012cc04a8915b900b34f934b1b",
+    "job_id": 144759784854,
+    "receipt_path": "results/runs/47249054908/extension-1-contact-H040-fixed-out75-K24-M8-kp128-to-256-same-fine-pads/run.json",
+    "receipt_sha256": "ce274c81f7e6730bdf0ca316c87f389e938222baa6089a677663474c6758fb0b",
+    "artifact_id": 15801452242,
+    "zip_bytes": 112847,
+    "zip_sha256": "5c94ea92331e74ddfa1c88a9628edc5118d74a8bbe134e3ab7becf34dce4f537",
+    "h_mm": 0.4,
+    "theta_deg": 75,
+    "index": 15,
+    "direction": "increasing",
+    "producer_sha256": "cc8df81e56e27fcd30e4e2063be10d6ecc9e527e8ec18dbc10833bac44470f05",
+    "producer_plan": "parameters/contact_H040_fixed_out75_K24_M8_penalty_256_4f20805d.json",
+    "producer_plan_sha256": "870f410acd015da8dcd3f5e4d4a0d0c36ebeeb8b778fb3369a9b61d42675737a",
+    "summary_sha256": "929bc6e4c8332f0e08c6136d74eac5f72361b78892f097b2b3981f84af618918",
+    "detailed_sha256": "32f911186b5ddce113aa4f3fc55891f431ca26db4f8c400dc8ec7431e8f4ca0c",
+    "declared_spectrum": {
+      "dimension": 1233,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0012363412983827033,
+      "projected_inf": 0.0000010017144393970057,
+      "tolerance": 0.0002
+    },
+    "effective_classification": "resolved_positive",
+    "spectrum_sha256": "8f0a9092445fb934391366f35cba903bccea98bcb2ed9ad044ff2871a34406b0",
+    "endpoint": "completed/f6f8e34cf99005a77b0c48ae8321ecbdca5d1bb4c9b93ba261ba397537559c0a.npz",
+    "endpoint_sha256": "f6f8e34cf99005a77b0c48ae8321ecbdca5d1bb4c9b93ba261ba397537559c0a",
+    "x_sha256": "cb560f2a34667a8250e4eaa001ab5b8cc844879b7733689ba4cd0c98b61cc001",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "implementations": {
+    "contact_fixed_penalty_terminal_4f20805d.py": "0eb1dffe9cfbca4b11f2b3abcb389575bca9a3c3fd70de927425454f6d30eda3",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_actual_family_virtual_work_4f20805d.py": "ff30f6c9c7c009c7d993a8d052563c2884dd4e4ca8f790ec9375f7e482e78ad4",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_source_path_inputs_4f20805d.py": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7",
+    "contact_thin_compliant_history_K12_signed_4f20805d.py": "f82cf417ae39dccaf3158b5480c3bb3c20b86eeef052ea4acbf086470531470e",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_fixed_free_K24_M8_peak_material_phase_4f20805d.py": "2f50ee0eefacfd65b3d0e7d3d8d871c1d87de694f8cc0c82ee4f501f34bb02e0",
+    "contact_fixed_free_K24_M8_peak_phase_stationary_4f20805d.py": "8c3ca4bedbb13673531cc8698a901c6e9c4731180414c02fa2f6b3368a70d011"
+  },
+  "parameters_source": "parameters/contact_H040_fixed_out75_K24_kp256_M8_M12_4f20805d.json",
+  "parameters_source_sha256": "e6765d7e22bf6d3f2bc1ea999ad7faafcf3f2106c489932a925af89601c56b1d",
+  "control": {
+    "h_mm": 0.4,
+    "index": 15,
+    "theta_deg": 75,
+    "direction": "increasing",
+    "gap": "fixed",
+    "end": "free",
+    "K": 24,
+    "M": 8,
+    "held_pose_rows": 6,
+    "real_spring_coordinates": 0,
+    "pad_grid": [
+      96,
+      3072
+    ],
+    "kp_N_mm3": 256
+  },
+  "scope": "Compare the twelve added real material-phase directions at the measured H040 fixed/free increasing-75 field. Keep K24/M8, the two fixed finger centers, upper mean-pose control, kp256, and 96 by 3072 contact quadrature. Only a failed expanded stationarity test triggers new physical relaxation. The F15-only K24/M12 budget iterate is not a converged independent space."
+}
