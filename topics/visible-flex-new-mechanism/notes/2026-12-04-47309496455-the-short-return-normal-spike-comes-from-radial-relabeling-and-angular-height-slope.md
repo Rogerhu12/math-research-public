@@ -9,7 +9,7 @@ $$
 
 Writing $b=\sqrt{1-Z^2}$, the lower-right entry is $t_y j/b-v Z_\Theta/(bj)$. The first term is 4.06160740. The large derivative occurs where the angular height slope and the rate of material relabeling are both large. The measured density at the peak is larger than one. At the earlier mirror $y=.01018118$, both $v$ and $Z_\Theta$ are zero within floating error, and the area term itself reaches 15.42263. The two effects call for separate radial controls.
 
-| Material radial interval | $y$ of measured peak | $j$ | $Z_\Theta$ | $u_y|_\Theta$ | $\|D_N/P\|_{\rm op}$ |
+| Material radial interval | $y$ of measured peak | $j$ | $Z_\Theta$ | $v$ | $\|D_N/P\|_{\rm op}$ |
 |---|---:|---:|---:|---:|---:|
 | [0.0000, 0.0110] | 0.0101812 | 5.880653 | -0.000000 | 0.000000 | 18.82312 |
 | [0.0110, 0.0218] | 0.0216763 | 1.259558 | -8.966282 | -60.984666 | 528.73099 |
