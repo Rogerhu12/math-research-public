@@ -1,0 +1,22 @@
+{
+  "contract": "01fd846fbcb4a15253e8071e1fda043d9337d8aa5f341518044eefbd2af3fd3a",
+  "done": 1110,
+  "maxima": {
+    "minimum": {
+      "chart": "shoulder",
+      "material_location": "new_odd256_on_512",
+      "q": 0.06313668464521656,
+      "side": 1,
+      "theta_deg": 259.453125,
+      "value": 2.4755036200521933e-05
+    },
+    "saddle": {
+      "chart": "shoulder",
+      "material_location": "new_odd256_on_512",
+      "q": 0.05994300083565747,
+      "side": 1,
+      "theta_deg": 259.453125,
+      "value": 0.000126989337170065
+    }
+  }
+}

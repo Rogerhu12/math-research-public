@@ -1,0 +1,239 @@
+{
+  "complete": true,
+  "contract": "01fd846fbcb4a15253e8071e1fda043d9337d8aa5f341518044eefbd2af3fd3a",
+  "new_Hessians": 0,
+  "new_azimuths": 256,
+  "new_energies": 0,
+  "new_equilibria": 0,
+  "old_full_domain_samples_reused": 256,
+  "physical_blocks": 1110,
+  "points": {
+    "minimum": {
+      "G5_plus_exact_traces": {
+        "absolute_difference": 1.0966224266529951e-07,
+        "coarse": 2.4645373957856633e-05,
+        "fine": 2.4755036200521933e-05,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.004429896275529882
+      },
+      "actual_128_256_relative": 0.021626192027840257,
+      "field": {
+        "jet_relative": [
+          3.788519761835699e-16,
+          3.5020406575046444e-16,
+          8.261747862086665e-16,
+          5.301749814957229e-16,
+          2.3530951266366316e-16,
+          8.652893317432017e-16
+        ],
+        "npz_sha256": "1f4c0182a64f2fa0fcc1452ac32f1df38ad6f470b93d0fcc4e37396927b3f63e",
+        "role": "minimum",
+        "x_sha256": "cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3"
+      },
+      "h_mm": 0.01,
+      "new_odd_G5_peak_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd256_on_512",
+        "q": 0.06313668464521656,
+        "side": 1,
+        "theta_deg": 259.453125,
+        "value": 2.4755036200521933e-05
+      },
+      "source_G5_sampled_peak": {
+        "absolute_difference": 1.0966224266529951e-07,
+        "coarse": 2.4645373957856633e-05,
+        "fine": 2.4755036200521933e-05,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.004429896275529882
+      },
+      "source_traces": [
+        {
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "exact_equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 270.0,
+            "value": 2.255786015414945e-05
+          },
+          "old": {
+            "chart": "shoulder",
+            "material_location": "exact_equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 270.0,
+            "value": 2.255786015414945e-05
+          }
+        },
+        {
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_control_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 270.0,
+            "value": 2.253902708571615e-05
+          },
+          "old": {
+            "chart": "shoulder",
+            "material_location": "original_control_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 270.0,
+            "value": 2.253902708571615e-05
+          }
+        },
+        {
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "exact_equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 270.0,
+            "value": 2.255786015414945e-05
+          },
+          "old": {
+            "chart": "shoulder",
+            "material_location": "exact_equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 270.0,
+            "value": 2.255786015414945e-05
+          }
+        },
+        {
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_control_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 270.0,
+            "value": 2.253902708571615e-05
+          },
+          "old": {
+            "chart": "shoulder",
+            "material_location": "original_control_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 270.0,
+            "value": 2.253902708571615e-05
+          }
+        }
+      ]
+    },
+    "saddle": {
+      "G5_plus_exact_traces": {
+        "absolute_difference": 0.0,
+        "coarse": 0.0001283104582747734,
+        "fine": 0.0001283104582747734,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "actual_128_256_relative": 0.05130962859984449,
+      "field": {
+        "jet_relative": [
+          2.8352062414315556e-16,
+          2.3346791162578134e-16,
+          6.19827224203301e-16,
+          3.326040114876641e-16,
+          1.764822343172739e-16,
+          4.885724566655565e-16
+        ],
+        "npz_sha256": "099e4753a96686b569462c072798dc972ba8b4bf03324be204a89e874ca3a1c6",
+        "role": "saddle",
+        "x_sha256": "3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66"
+      },
+      "h_mm": 0.01,
+      "new_odd_G5_peak_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd256_on_512",
+        "q": 0.05994300083565747,
+        "side": 1,
+        "theta_deg": 259.453125,
+        "value": 0.000126989337170065
+      },
+      "source_G5_sampled_peak": {
+        "absolute_difference": 0.0,
+        "coarse": 0.0001283104582747734,
+        "fine": 0.0001283104582747734,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "source_traces": [
+        {
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "exact_equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00010828309647557967
+          },
+          "old": {
+            "chart": "shoulder",
+            "material_location": "exact_equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00010828309647557967
+          }
+        },
+        {
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_control_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00010849771524819298
+          },
+          "old": {
+            "chart": "shoulder",
+            "material_location": "original_control_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00010849771524819298
+          }
+        },
+        {
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "exact_equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00010828309647557967
+          },
+          "old": {
+            "chart": "shoulder",
+            "material_location": "exact_equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00010828309647557967
+          }
+        },
+        {
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_control_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00010849771524819294
+          },
+          "old": {
+            "chart": "shoulder",
+            "material_location": "original_control_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00010849771524819294
+          }
+        }
+      ]
+    }
+  },
+  "scope": "Azimuth sampling of the measured midsurface peak on the original source meridians plus equatorial and control-ring traces."
+}
