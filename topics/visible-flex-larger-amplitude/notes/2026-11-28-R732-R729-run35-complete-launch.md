@@ -70,68 +70,7 @@ source2c8739ed、PID3435、model726006在原7e06返回完整初始几何，reach
 
 本run原完整实际observation（未将进度报告作最终科学report）：
 
-```json
-{
-  "scientific_source_commit": "2c8739ed67bac0b11332646db652f2a317e85ea5",
-  "pid": 3435,
-  "observed_utc": "2026-11-28T12:30:50Z",
-  "observations": {
-    "fixed-fejer-r732-R729-first/actual-normal-evaluation-progress.json": {
-      "phase": "normal_chain_enter",
-      "at": "2026-11-28 12:30:46 UTC",
-      "point": "5f0a7844ae793e2ab676df827283410ed300d1db6dcbbe850fd734946a7bfedb",
-      "cached_angle_roots": 873,
-      "closure_original_returns": 45709,
-      "closure_logical_failures": 0
-    },
-    "fixed-fejer-r732-R729-first/actual-mathematical-progress.json": {
-      "math_at": "2026-11-28T12:12:03.378981+00:00",
-      "math_event": "trial-statistics-returned",
-      "math_driver": "82fc9d2442094753a0fe32700cb748a3dd9be3e299d94017d03c6ad8cba92866",
-      "math_model": "726006e0e25a49c0dc2810d9e86250f669e3099905118fb237cdf9a51cd332ae",
-      "math_source": "4b63c9ab05875aea79cdd537fe4134dcd3be36345d75281cc154fabf10d49c94",
-      "math_target": "957cf0fc1ee59835f499b21a2300094ecb8c8a39fe14a1ebd987cef11305faa9",
-      "initial_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-      "initial_Phi": 25127.568861304877,
-      "initial_Gram": 0.8838253080334753,
-      "initial_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-      "initial_violation": 601.642125582291,
-      "initial_geometry_complete": true,
-      "current_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-      "current_Phi": 25127.568861304877,
-      "current_Gram": 0.8838253080334753,
-      "current_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-      "current_violation": 601.642125582291,
-      "current_geometry_complete": true,
-      "current_state": "initial statistics returned; no accepted direction",
-      "trial_point": "5f0a7844ae793e2ab676df827283410ed300d1db6dcbbe850fd734946a7bfedb",
-      "trial_Phi": 6298065.183785643,
-      "trial_Gram": 11.226395028133968,
-      "trial_accepted": null,
-      "accepted_directions": 0,
-      "complete_report": false,
-      "stop_reason": null,
-      "observer_failures": 0,
-      "current_g_reach": 601.642125582291,
-      "current_g_body_diameter": -0.061260403403895936,
-      "current_g_distance_plus": -0.09518118442527368,
-      "current_g_distance_minus": -2.4277891830203853,
-      "current_g_cap_diameter": -0.06715131487906445,
-      "current_g_height_floor": -1.0411715967426867,
-      "current_K": 4938.754785337882,
-      "current_D_point_lower": 4.067382378593245,
-      "current_K_cell": 0,
-      "current_K_u": 0.16939530676686776,
-      "current_K_phi": 1.4971652489763858,
-      "current_K_branch": 1,
-      "current_K_s": 0.00021174413345858472,
-      "trial_alpha": 1,
-      "trial_phase": "restoration",
-      "current_distance_plus_phi": 1.5707963267948966
-    }
-  }
-}
-```
+该段完整观测 JSON 见[固定提交原文，第 73–134 行](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-28-R732-R729-run35-complete-launch.md#L73-L134)。
 
 
 原索引/分卷已逐字核取；以下 whole-file 固定身份保全部原字段与失败/未知，不复制科学raw，不把统计进度当完整报告。
@@ -195,59 +134,7 @@ source2c8739ed、PID3435、model726006在原7e06返回完整初始几何，reach
 
 原current仍7e06e86e、accepted0；原全部科学预算继续，自然返回前pure未启。既往初值、每个试点、模型/源/预算、失败未知保上文；本次完整原math字段如下。
 
-```json
-{
-  "math_at": "2026-11-28T13:38:26.336452+00:00",
-  "math_event": "trial-statistics-returned",
-  "math_driver": "82fc9d2442094753a0fe32700cb748a3dd9be3e299d94017d03c6ad8cba92866",
-  "math_model": "726006e0e25a49c0dc2810d9e86250f669e3099905118fb237cdf9a51cd332ae",
-  "math_source": "4b63c9ab05875aea79cdd537fe4134dcd3be36345d75281cc154fabf10d49c94",
-  "math_target": "957cf0fc1ee59835f499b21a2300094ecb8c8a39fe14a1ebd987cef11305faa9",
-  "initial_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_Phi": 25127.568861304877,
-  "initial_Gram": 0.8838253080334753,
-  "initial_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_violation": 601.642125582291,
-  "initial_geometry_complete": true,
-  "current_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "current_Phi": 25127.568861304877,
-  "current_Gram": 0.8838253080334753,
-  "current_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "current_violation": 601.642125582291,
-  "current_geometry_complete": true,
-  "current_state": "initial statistics returned; no accepted direction",
-  "trial_point": "af5eac51acfc2345f75b2cd225cff2517cbc975b2b1a82a51899c508bc1084f8",
-  "trial_Phi": 26772.13565593149,
-  "trial_Gram": 1.4353037688805468,
-  "trial_accepted": null,
-  "accepted_directions": 0,
-  "complete_report": false,
-  "stop_reason": null,
-  "observer_failures": 0,
-  "current_g_reach": 601.642125582291,
-  "current_g_body_diameter": -0.061260403403895936,
-  "current_g_distance_plus": -0.09518118442527368,
-  "current_g_distance_minus": -2.4277891830203853,
-  "current_g_cap_diameter": -0.06715131487906445,
-  "current_g_height_floor": -1.0411715967426867,
-  "previous_completed_trial_point": "65983a0d92fc8eb2edf51313df39425bad92daf1517b241d11d907a2ee127543",
-  "previous_completed_trial_g": 903.6815803516885,
-  "previous_completed_trial_accepted": false,
-  "previous_completed_trial_maximum_families": "reach",
-  "previous_completed_trial_Phi": 172140.83283801825,
-  "previous_completed_trial_Gram": 4.592806585851207,
-  "current_K": 4938.754785337882,
-  "current_D_point_lower": 4.067382378593245,
-  "current_K_cell": 0,
-  "current_K_u": 0.16939530676686776,
-  "current_K_phi": 1.4971652489763858,
-  "current_K_branch": 1,
-  "current_K_s": 0.00021174413345858472,
-  "trial_alpha": 0.25,
-  "trial_phase": "restoration",
-  "current_distance_plus_phi": 1.5707963267948966
-}
-```
+该段完整观测 JSON 见[固定提交原文，第 198–250 行](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-28-R732-R729-run35-complete-launch.md#L198-L250)。
 
 ## 35原四分完整几何拒绝、八分试点继续
 
@@ -257,57 +144,7 @@ source2c8739ed、PID3435、model726006在原7e06返回完整初始几何，reach
 
 current仍原7e06e86e，accepted_directions=0、complete_report=false、child未自然返回。不得借另一模型或前trial几何给当前点；完整pure在原science真正自然返回之后，所有旧数值、缺字段与未知仍保上文及固定完整索引。
 
-```json
-{
-  "math_at": "2026-11-28T14:11:38.649343+00:00",
-  "math_event": "trial-start",
-  "math_driver": "82fc9d2442094753a0fe32700cb748a3dd9be3e299d94017d03c6ad8cba92866",
-  "math_model": "726006e0e25a49c0dc2810d9e86250f669e3099905118fb237cdf9a51cd332ae",
-  "math_source": "4b63c9ab05875aea79cdd537fe4134dcd3be36345d75281cc154fabf10d49c94",
-  "math_target": "957cf0fc1ee59835f499b21a2300094ecb8c8a39fe14a1ebd987cef11305faa9",
-  "initial_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_Phi": 25127.568861304877,
-  "initial_Gram": 0.8838253080334753,
-  "initial_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_violation": 601.642125582291,
-  "initial_geometry_complete": true,
-  "current_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "current_Phi": 25127.568861304877,
-  "current_Gram": 0.8838253080334753,
-  "current_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "current_violation": 601.642125582291,
-  "current_geometry_complete": true,
-  "current_state": "initial statistics returned; no accepted direction",
-  "trial_point": "498c3dca4d251a36d5f6100279308724f6c2ba9d10590345bb448ae236f2cabf",
-  "trial_accepted": null,
-  "accepted_directions": 0,
-  "complete_report": false,
-  "stop_reason": null,
-  "observer_failures": 0,
-  "current_g_reach": 601.642125582291,
-  "current_g_body_diameter": -0.061260403403895936,
-  "current_g_distance_plus": -0.09518118442527368,
-  "current_g_distance_minus": -2.4277891830203853,
-  "current_g_cap_diameter": -0.06715131487906445,
-  "current_g_height_floor": -1.0411715967426867,
-  "previous_completed_trial_point": "af5eac51acfc2345f75b2cd225cff2517cbc975b2b1a82a51899c508bc1084f8",
-  "previous_completed_trial_g": 603.7537475106277,
-  "previous_completed_trial_accepted": false,
-  "previous_completed_trial_maximum_families": "reach",
-  "previous_completed_trial_Phi": 26772.13565593149,
-  "previous_completed_trial_Gram": 1.4353037688805468,
-  "current_K": 4938.754785337882,
-  "current_D_point_lower": 4.067382378593245,
-  "current_K_cell": 0,
-  "current_K_u": 0.16939530676686776,
-  "current_K_phi": 1.4971652489763858,
-  "current_K_branch": 1,
-  "current_K_s": 0.00021174413345858472,
-  "trial_alpha": 0.125,
-  "trial_phase": "restoration",
-  "current_distance_plus_phi": 1.5707963267948966
-}
-```
+该段完整观测 JSON 见[固定提交原文，第 260–310 行](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-28-R732-R729-run35-complete-launch.md#L260-L310)。
 
 ## 35原八分统计返回、完整几何继续
 
@@ -317,59 +154,7 @@ current仍原7e06e86e，accepted_directions=0、complete_report=false、child未
 
 原current仍7e06e86e、接受0、complete_report=false。原全部预算/独立输入/变量不减，当前trial不冒完整终态或accepted；自然science返后才原whole pure，旧失败与未知保持上文。
 
-```json
-{
-  "math_at": "2026-11-28T14:19:21.560452+00:00",
-  "math_event": "trial-statistics-returned",
-  "math_driver": "82fc9d2442094753a0fe32700cb748a3dd9be3e299d94017d03c6ad8cba92866",
-  "math_model": "726006e0e25a49c0dc2810d9e86250f669e3099905118fb237cdf9a51cd332ae",
-  "math_source": "4b63c9ab05875aea79cdd537fe4134dcd3be36345d75281cc154fabf10d49c94",
-  "math_target": "957cf0fc1ee59835f499b21a2300094ecb8c8a39fe14a1ebd987cef11305faa9",
-  "initial_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_Phi": 25127.568861304877,
-  "initial_Gram": 0.8838253080334753,
-  "initial_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_violation": 601.642125582291,
-  "initial_geometry_complete": true,
-  "current_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "current_Phi": 25127.568861304877,
-  "current_Gram": 0.8838253080334753,
-  "current_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "current_violation": 601.642125582291,
-  "current_geometry_complete": true,
-  "current_state": "initial statistics returned; no accepted direction",
-  "trial_point": "498c3dca4d251a36d5f6100279308724f6c2ba9d10590345bb448ae236f2cabf",
-  "trial_Phi": 25454.409117283158,
-  "trial_Gram": 0.8883014413913999,
-  "trial_accepted": null,
-  "accepted_directions": 0,
-  "complete_report": false,
-  "stop_reason": null,
-  "observer_failures": 0,
-  "current_g_reach": 601.642125582291,
-  "current_g_body_diameter": -0.061260403403895936,
-  "current_g_distance_plus": -0.09518118442527368,
-  "current_g_distance_minus": -2.4277891830203853,
-  "current_g_cap_diameter": -0.06715131487906445,
-  "current_g_height_floor": -1.0411715967426867,
-  "previous_completed_trial_point": "af5eac51acfc2345f75b2cd225cff2517cbc975b2b1a82a51899c508bc1084f8",
-  "previous_completed_trial_g": 603.7537475106277,
-  "previous_completed_trial_accepted": false,
-  "previous_completed_trial_maximum_families": "reach",
-  "previous_completed_trial_Phi": 26772.13565593149,
-  "previous_completed_trial_Gram": 1.4353037688805468,
-  "current_K": 4938.754785337882,
-  "current_D_point_lower": 4.067382378593245,
-  "current_K_cell": 0,
-  "current_K_u": 0.16939530676686776,
-  "current_K_phi": 1.4971652489763858,
-  "current_K_branch": 1,
-  "current_K_s": 0.00021174413345858472,
-  "trial_alpha": 0.125,
-  "trial_phase": "restoration",
-  "current_distance_plus_phi": 1.5707963267948966
-}
-```
+该段完整观测 JSON 见[固定提交原文，第 320–372 行](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-28-R732-R729-run35-complete-launch.md#L320-L372)。
 
 ## 原八分步完整几何返回并成为第一个实际接受点
 
@@ -379,68 +164,7 @@ current仍原7e06e86e，accepted_directions=0、complete_report=false、child未
 
 这仅是原restoration的一次真实接受，complete_report=false；未把checkpoint冒为原science终态、后续完整pure/normal/accurate费用或全域证书。原139角色、1,333,370外变量、科学预算和全链后续未改，所有旧拒绝继续保留。
 
-```json
-{
-  "math_at": "2026-11-28T14:51:40.166377+00:00",
-  "math_event": "accepted-checkpoint-returned",
-  "math_driver": "82fc9d2442094753a0fe32700cb748a3dd9be3e299d94017d03c6ad8cba92866",
-  "math_model": "726006e0e25a49c0dc2810d9e86250f669e3099905118fb237cdf9a51cd332ae",
-  "math_source": "4b63c9ab05875aea79cdd537fe4134dcd3be36345d75281cc154fabf10d49c94",
-  "math_target": "957cf0fc1ee59835f499b21a2300094ecb8c8a39fe14a1ebd987cef11305faa9",
-  "initial_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_Phi": 25127.568861304877,
-  "initial_Gram": 0.8838253080334753,
-  "initial_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_violation": 601.642125582291,
-  "initial_geometry_complete": true,
-  "current_point": "498c3dca4d251a36d5f6100279308724f6c2ba9d10590345bb448ae236f2cabf",
-  "current_Phi": 25454.409117283158,
-  "current_Gram": 0.8883014413913999,
-  "current_geometry_point": "498c3dca4d251a36d5f6100279308724f6c2ba9d10590345bb448ae236f2cabf",
-  "current_violation": 562.3886083228798,
-  "current_geometry_complete": true,
-  "current_state": "accepted restoration checkpoint returned; final report not inferred",
-  "trial_point": "498c3dca4d251a36d5f6100279308724f6c2ba9d10590345bb448ae236f2cabf",
-  "trial_Phi": 25454.409117283158,
-  "trial_Gram": 0.8883014413913999,
-  "trial_geometry_point": "498c3dca4d251a36d5f6100279308724f6c2ba9d10590345bb448ae236f2cabf",
-  "trial_violation": 562.3886083228798,
-  "trial_geometry_complete": true,
-  "trial_accepted": true,
-  "accepted_directions": 1,
-  "complete_report": false,
-  "stop_reason": null,
-  "observer_failures": 0,
-  "current_g_reach": 562.3886083228798,
-  "current_g_body_diameter": -0.06384399835680643,
-  "current_g_distance_plus": -0.09518177443292353,
-  "current_g_distance_minus": -2.4287773900605854,
-  "current_g_cap_diameter": -0.06979463195399815,
-  "current_g_height_floor": -1.037846092854231,
-  "previous_completed_trial_point": "498c3dca4d251a36d5f6100279308724f6c2ba9d10590345bb448ae236f2cabf",
-  "previous_completed_trial_g": 562.3886083228798,
-  "previous_completed_trial_accepted": true,
-  "previous_completed_trial_maximum_families": "reach",
-  "previous_completed_trial_Phi": 25454.409117283158,
-  "previous_completed_trial_Gram": 0.8883014413913999,
-  "current_K": 4623.427932756556,
-  "current_D_point_lower": 4.061781406326826,
-  "current_K_cell": 0,
-  "current_K_u": 0.16939530676686776,
-  "current_K_phi": 1.5707963267948966,
-  "current_K_branch": 1,
-  "current_K_s": 0.00021174413345858472,
-  "trial_K": 4623.427932756556,
-  "trial_K_cell": 0,
-  "trial_K_u": 0.16939530676686776,
-  "trial_K_phi": 1.5707963267948966,
-  "trial_K_branch": 1,
-  "trial_K_s": 0.00021174413345858472,
-  "trial_alpha": 0.125,
-  "trial_phase": "restoration",
-  "current_distance_plus_phi": 1.5707963267948966
-}
-```
+该段完整观测 JSON 见[固定提交原文，第 382–443 行](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-28-R732-R729-run35-complete-launch.md#L382-L443)。
 
 ## 第二个真实接受点返回，随后官方取消；全阶段与pure未返回
 
@@ -460,65 +184,4 @@ ROOT独立读取官方run46137993293/1及job140957485768：均completed/cancelle
 
 ### 最后实际数学事件（全部有界字段）
 
-```json
-{
-  "math_at": "2026-11-28T16:55:14.129347+00:00",
-  "math_event": "current-geometry-returned",
-  "math_driver": "82fc9d2442094753a0fe32700cb748a3dd9be3e299d94017d03c6ad8cba92866",
-  "math_model": "726006e0e25a49c0dc2810d9e86250f669e3099905118fb237cdf9a51cd332ae",
-  "math_source": "4b63c9ab05875aea79cdd537fe4134dcd3be36345d75281cc154fabf10d49c94",
-  "math_target": "957cf0fc1ee59835f499b21a2300094ecb8c8a39fe14a1ebd987cef11305faa9",
-  "initial_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_Phi": 25127.568861304877,
-  "initial_Gram": 0.8838253080334753,
-  "initial_geometry_point": "7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47",
-  "initial_violation": 601.642125582291,
-  "initial_geometry_complete": true,
-  "current_point": "70bd679101ba879926b623dc580c15587c5cf6363886d18aea2cbe18709a6dbf",
-  "current_Phi": 27139.711900652957,
-  "current_Gram": 0.888431644329861,
-  "current_geometry_point": "70bd679101ba879926b623dc580c15587c5cf6363886d18aea2cbe18709a6dbf",
-  "current_violation": 550.5543046689991,
-  "current_geometry_complete": true,
-  "current_state": "accepted restoration checkpoint returned; final report not inferred",
-  "trial_point": "70bd679101ba879926b623dc580c15587c5cf6363886d18aea2cbe18709a6dbf",
-  "trial_Phi": 27139.711900652957,
-  "trial_Gram": 0.888431644329861,
-  "trial_geometry_point": "70bd679101ba879926b623dc580c15587c5cf6363886d18aea2cbe18709a6dbf",
-  "trial_violation": 550.5543046689991,
-  "trial_geometry_complete": true,
-  "trial_accepted": true,
-  "accepted_directions": 2,
-  "complete_report": false,
-  "stop_reason": null,
-  "observer_failures": 0,
-  "current_g_reach": 550.5543046689991,
-  "current_g_body_diameter": -0.0693715717693335,
-  "current_g_distance_plus": -0.0947731627248165,
-  "current_g_distance_minus": -2.435270755134778,
-  "current_g_cap_diameter": -0.07532667686678796,
-  "current_g_height_floor": -1.0308697155391477,
-  "previous_completed_trial_point": "70bd679101ba879926b623dc580c15587c5cf6363886d18aea2cbe18709a6dbf",
-  "previous_completed_trial_g": 550.5543046689991,
-  "previous_completed_trial_accepted": true,
-  "previous_completed_trial_maximum_families": "reach",
-  "previous_completed_trial_Phi": 27139.711900652957,
-  "previous_completed_trial_Gram": 0.888431644329861,
-  "current_K": 4539.731136700955,
-  "current_D_point_lower": 4.04977217123487,
-  "current_K_cell": 1,
-  "current_K_u": 0.38069040695840156,
-  "current_K_phi": 1.552388557340269,
-  "current_K_branch": 1,
-  "current_K_s": 0.001725863008698002,
-  "trial_K": 4539.731136700955,
-  "trial_K_cell": 1,
-  "trial_K_u": 0.38069040695840156,
-  "trial_K_phi": 1.552388557340269,
-  "trial_K_branch": 1,
-  "trial_K_s": 0.001725863008698002,
-  "trial_alpha": 0.5,
-  "trial_phase": "restoration",
-  "current_distance_plus_phi": 1.5707963267948966
-}
-```
+该段完整观测 JSON 见[固定提交原文，第 463–524 行](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-28-R732-R729-run35-complete-launch.md#L463-L524)。

@@ -4,6 +4,12 @@
 
 ## 同步和保存
 
+真pull/rebase已读 5284f73aea7d202be71cafa3d7ad77e81f89a258；两README无差异。
+
+真pull/rebase已读 d1e5fbc8c40edaacf2a1f53e51bbc4838eb89e11；两README无差异。
+
+本次两轮重建后真pull读入 e775545a3a5541761cb216f10709a87d9409618e、5b49abbce16c39712c0894efd35b06046b74f004，两README无差异；工作克隆现放scratch工作区以承受/tmp重置，CLI已恢复。
+
 此前NFF均已实际pull/rebase并核两README无差异，读入号：2764d86ed77b20fd0ab2061d8085252edaf61e98,38ec8da84ea411b5a0854384a469b7154f3635d6,0830f8ebaff9732519f913e3c5a182098577f382,6b5234e75815f170d0523b1c108d753750e95c9e,828530296f217d108802ec5f3d3af6f94b5abbf6,1341bfefc1def1cdc4270cc4d70c1b0b249b8516。
 
 06:21（台北）执行器恢复，重新partial clone并真pull --rebase读入 b5065646b63dc84e2bc3d41926a7573ac07d1481；根/topic README两blob无差异。22:18UTC REST曾限流403，已退避；不把API读作pull。
@@ -22,7 +28,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572，
 85b7e2079be5987d269de2f4f314a186d612325e。
 此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI推送60deabd后执行器曾断连，临时按根8/17 API expected-head普通快进保存；06:21已重建并真pull，06:21恢复CLI、06:27又断连，正文均已保，临时回API普通快进；每小时同步规则不变。
 
-根15保源/参数/run/SHA，数据只Actions工件；题<200000000B、H<10000B。run25/28/29仅压重复观察JSON，后两组直接净49174B、独立输入/失败/未知/全部叙述保持，交叉链固定原提交。run31/33/41重复观察JSON三链共直接净60131B（31已计10035，后四件50096），独立源参、未知/失败及全部非JSON叙述不变。GLOBAL代理持续在岗。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
+根15保源/参数/run/SHA，数据只Actions工件；题<200000000B、H<10000B。run25/28/29仅压重复观察JSON，后两组直接净49174B、独立输入/失败/未知/全部叙述保持，交叉链固定原提交。run31/33/41直接净60131B；新run40一段与35六段重复观察JSON再净29688B，源参/输入/未知失败/全部其余行均未改，固址全文仍可重读。GLOBAL代理持续在岗。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
 
 ## 当前可工作的完整曲面
 
