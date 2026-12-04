@@ -1,0 +1,50 @@
+{
+  "actual": {
+    "run": "47311366441",
+    "case": "contact-H060-fixed-out80-signed-G5-4096-two-pressure-radii",
+    "source_sha": "7eb9f562f699057df1e3284e1d57300f616fcd05",
+    "receipt_path": "results/runs/47311366441/extension-1-contact-H060-fixed-out80-signed-G5-4096-two-pressure-radii/run.json",
+    "receipt_sha256": "6d44261fecfb8e0c86aa9105dbf0bf5fa1f2bf563f07d7e0282cde85b89851bb",
+    "producer_solver_step": "failure",
+    "artifact_id": 15849904858,
+    "zip_bytes": 2422997,
+    "zip_sha256": "8a1157b4f72be7780cb263eff41d7476ed7e5bb5b6190be356d03312f1cee065",
+    "producer_sha256": "189d2c41786f3ff31d64e18fce5a22dcd3dcb4d2be007346e4799d83d4eb0065",
+    "original_plan": "parameters/contact_H060_pressure36_second_radius_measured_4096_4f20805d.json",
+    "original_plan_sha256": "aa34bef3a125a87c3e562182b827690f4e85ad6fe1ac1c4962a263a2cfdf67f4",
+    "reference_sha256": "1115a7d44991f25d3e3c94accb6e7f9f0b5e9109a3265a58a5ee7950e395d9f1",
+    "progress_sha256": "44cf2938db49ebc2100c6138b0eca58c9946fafeb315e80bcadb4573f4c29a5d",
+    "summary_sha256": "1646e96670c22a27761526e15edcfd355dc072ce9dc8e64855ac04d196d3e2f4",
+    "failure_sha256": "73ebec5c7769cb17ba1279d359caafaeddbd047d9e69e565f5bed86ed3f1125b",
+    "state_sha256": "5bc25ec86f908dc6a8b03d6d16ad3fb1c6d01b0e0ff5a017311dba52e6d5336c",
+    "endpoint": "states/5bc25ec86f908dc6a8b03d6d16ad3fb1c6d01b0e0ff5a017311dba52e6d5336c.npz",
+    "x_sha256": "85b045021cfc95d6b37217aabcd0a811d7a8500a415aafcf6885ad9b10b9dcdc",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "joined_arrays": {
+      "reference_arrays/B.npz": "61a1e58c502aca6b0130fe2252eb8b5ee38a30627f4b336defe9b928a5ab9dda",
+      "reference_arrays/C.npz": "580622c4e80a460ad895b76e7720280d8d10a8589f6621c7d89e1b9ba6443980",
+      "reference_arrays/shell_work.npz": "02a04cd0258acdd7621904d47dca586eb9df367abf24660777fae850e9f72c5a"
+    },
+    "previous_state_sha256": "22c7b787be342764fb3d9ab40964156ac2f002faa62a37f5e932245c4cc01029",
+    "accepted_projected_inf": 0.00003836429135090469
+  },
+  "first_order_trials": 18,
+  "operators": {
+    "contact_H060_pressure36_add_second_radius_4f20805d.py": "189d2c41786f3ff31d64e18fce5a22dcd3dcb4d2be007346e4799d83d4eb0065",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_H040_force_surface_signed_terminals_4f20805d.py": "cebd6ab87975a049ee6ef2289b69326243772bf468acbc7b965da42c702db46a",
+    "contact_H060_pressure_nested_radii_4f20805d.py": "0ed5cd3e1ba4a62aad1ed1186e48914878a3d04e9a048ca1be9b4c59ca659a88",
+    "contact_H060_two_radii_continue_actual_4096_4f20805d.py": "f814ee810b1823eea7e3781d745216d7fab931192efea790e28e1a7692dfb43c",
+    "contact_H060_receive_two_radii_actual_4096_4f20805d.py": "9fdf5f36d76405ccada545fff8bd14198ea5c3c6c425a7b6519d16da149fc683"
+  },
+  "source": "g5t4096",
+  "contact": [
+    96,
+    3072,
+    256
+  ],
+  "target": "same 4191 physical / 4185 allowed two-radius field",
+  "scope": "Only advance the saved positive-area state at the same 80-degree control; its 4185-dimensional stability and matched peak grid require measurements at the actual stationary endpoint."
+}
