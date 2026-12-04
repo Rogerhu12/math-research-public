@@ -46,7 +46,9 @@ def rational_length(frozen, panels):
     long_axis=F('.36')*pl+F('.8192')*(1-F('.0024')/(F('.21')*7/22))
     required=long_axis*(1+(F('3.14')/2-1)/5)
     length=F(total,unit)
+    epsilon=max(F(0),(required/length)**2-1)
     return dict(old_length_upper=str(length),old_length_upper_decimal=float(length),
+                reflected_relative_metric_error_lower=str(epsilon),reflected_relative_metric_error_lower_decimal=float(epsilon),
                 necessary_length_lower=str(required),necessary_length_lower_decimal=float(required),
                 true_long_support_lower=str(long_axis),q_lower=float(minq),
                 finite_coefficient_discrepancy=str(loss),subdivisions=panels,
@@ -82,7 +84,7 @@ class CutShoulder(Shoulder):
         h=np.fft.fft(ht)/size;q=np.fft.fft(qt)/size
         self.spect=np.array([[h[k].real,q[k].real,q[-k].real] for k in range(0,source_modes+1,2)])
         # A dense oversampled trigonometric grid, then cubic read at the true nonuniform original labels.
-        # The additional interpolation is independently checked on held shifted uniform nodes below.
+        # These native-label differences include this evaluation interpolation. They are sampled errors.
         def native_read(k):
             hcap=np.zeros(size,complex);qcap=np.zeros(size,complex)
             cols=np.arange(0,k+1,2);hcap[cols]=h[cols].real;qcap[cols]=q[cols].real
