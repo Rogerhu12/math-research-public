@@ -1,0 +1,18 @@
+{
+  "source_script": "scripts/r938_certify_the_global_spherical_star_extension_for_every_world_azimuth_of_the_full_true_polar_disk.py",
+  "source_git_blob": "f5a1ce0b96aeb31f8f3a949249ec703d0d7db7ee",
+  "hard_waist_proof": "b14baddb36a954b78b98fe26a08f8ec6ed456f9e",
+  "hard_cap_proof": "d0a557776954df9430903f090e5e40a9b7eb6cfb",
+  "star_filling_proof": "0a2137d536dc6fe79ef4ed0f39d8e3d3a81988bd",
+  "operator": {
+    "S": ".94",
+    "h": ".47",
+    "r": ".339",
+    "alpha": ".72",
+    "lipschitz": ".995",
+    "cosine_margin": ".0000001",
+    "precision": 144,
+    "max_depth": 27
+  },
+  "truly_enclosed_short_axis": "6414b059b39b2434175ecfab686853a6048d088e"
+}
