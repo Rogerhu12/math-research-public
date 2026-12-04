@@ -1,5 +1,13 @@
 # 离完成还缺什么
 
+## 已付无标像、仍欠同一厚实体的全域度量
+
+原题的 $\delta_{\rm E}$ 是全部刚体（含反射）取商后的**无物料 Hausdorff 像距**，纯 $X\circ\psi_\tau$ 恒给零。对当前同向双平极盘，已有显式两个真实偏心凸起，反速刚扫给体积二阶矩的独立二谐，四时刻消掉未知完整静态体的一切低次项。已得定量正 $\delta_{\rm E}$、一次固定 $g'=g+\sum dm_i^2$、真实全时有序法管的扰动界。仍须先有一张带严格宏幅/厚度余、两个真极盘和同一旋转 $g$ 的实际静态闭球；两个标不会修复静态误差。对曾达到严格空间预算的折返板，固定像均有短路；同向两盘水平错心后的真正中层必要长度少 $d$，内切球的直径下界同时上升。[双标和定量像距](results/R938-two-moving-marks-on-flat-polar-disks-give-a-computable-positive-unmarked-hausdorff-displacement.md) · [同向错心的中层和一张厚实球](results/R938-two-upward-polar-disks-force-a-third-sheet-and-a-lower-bound-for-every-common-pole-to-pole-clock.md)。
+
+异向错心圆另有 $D<5.593$、reach $\ge .562$、全部 $O(3)$ 下硬半转材料位移 $>1.685$ 的完整空间构造，两盖有可独立改变的真负曲率岛。但 47426006335 在两真实硬圈读出半转远对全路 $>5.555541770$；所有允许的空间图都保有近对实路 $<5.266$，故该整个独立函数类任何旋转材料误差都 $>.053$。凸椭圆的等光程和非凸改图都不能解决全相位条件。下一实体必须真正改变壁、足迹或硬几何；不再在同一已排物形上拟钟。[完整闭管和实图](results/R938-two-independently-bent-elliptic-decks-have-a-global-normal-tube-and-two-offset-marked-polar-disks.md) · [全函数类严排与官方运行](results/R938-the-elliptic-sidewall-excludes-all-registered-independent-deck-graphs-by-two-actual-half-turned-pairs.md)。
+
+宽冠的旧 ring50、$3/16$ 新钟虽通过全部两口角差门，其正纬 $PK$ 又以大于 $1.4474$ 的超额违反两端 Codazzi 均值门。此为固定该度量的**精确**排除；九点空间链则是另外的全重标单次误差排除。随后新短三姿 47425614539 各自的实际世界已由 47426799636 付任意旋转 $g$ 的有向误差至少 $.13939/.32228/.33911$；两张新反姿的真实曲率又超限。各项不能跨实体移用。[准确均值门](results/R938-the-phase-cleared-wide-radial-lapse-exceeds-the-two-ended-codazzi-mean-bound-on-a-positive-latitude.md)。
+
 ## 同一个旋转度量与实际厚闭球
 
 已知胡预印本给定性的闭嵌入圆作用例，现有实际数值族也已在一个固定度量上得到约 $6.0\times10^{-12}$ 的全时误差和 $.1022D$ 法管。该已交付族全角材料位移又有 $.171259D$ 上界，不能以增加时相达到本题的 $.3D$。目前有完整空间厚度和宏幅的同向双盘硬件，仍需在**同一实际闭体**上构造或逼近一个贯通两盘的旋转度量。该步完成后，已证的真开片标记才可给出变化的空间像，随后仍需同一 $g$ 的精化与全时账。三项未合并，关于固定物形的排除不会使这份存在性缺口自行变短。[R9036 固定度量数值族](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md) · [原全圈材料上界](../visible-flexible-closed-surface/results/R9032-bf5e-all-time-material-and-image-upper-bounds.md)。
