@@ -916,3 +916,16 @@ cmp /tmp/q151-a90-partial.json results/a90_actual_K65_M9_G3_partial_received_4f2
 ~~~
 
 [原参数、恢复工件与四条命令行](parameters/extension_jobs_4f20805d_batch82.json) · [H150/.4最后两角实收](results/H150_h040_a60_a90_actual_i09_i23_received_4f20805d.json)。
+
+### 11.96 第八十三批，原生第二圈、同厚同幅相位校正和首点变形谱
+
+下列接收命令逐项恢复固定指距／自由下端144步及60°实际新相位场。手持程序需两个已签ZIP，编号15702469732及15817700790。
+
+~~~sh
+python scripts/contact_native_second_turn_received_4f20805d.py --plan parameters/contact_H020_fixed_free_second_turn_received_4f20805d.json --archives /tmp/q151-signed-contact-archives --out /tmp/q151-H020-fixed-free-turn2.json
+cmp /tmp/q151-H020-fixed-free-turn2.json results/contact_H020_fixed_free_second_turn_received_4f20805d.json
+python scripts/receive_a60_M9_actual_material_chord_4f20805d.py --base . --plan parameters/receive_a60_M9_actual_material_chord_4f20805d.json --out /tmp/q151-fold-chord60.json
+cmp /tmp/q151-fold-chord60.json results/a60_M9_actual_material_chord_received_4f20805d.json
+~~~
+
+5°谱请求在已接受的3009物理系数字典中固定方位、放开正瓣幅，使用原G3/G5两套力及天然参照，计算两个3002维变形截面。两个L3角积分请求复用各自原556块偶格，读取真实十二个H150场和三个D150场的奇格，合成256角的能量、反力、各表面峰和驻定余力。[完整参数及命令行](parameters/extension_jobs_4f20805d_batch83.json) · [首点固定截面与缓存恢复](notes/amplitude_canonical_first5_complete_phase_tangent_4f20805d.md) · [60°双源实收](results/a60_M9_actual_material_chord_received_4f20805d.json)。

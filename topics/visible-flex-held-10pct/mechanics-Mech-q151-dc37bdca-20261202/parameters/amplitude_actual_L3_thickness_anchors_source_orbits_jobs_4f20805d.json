@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "name": "H150-12-actual-L3-anchors-source-G5-128-to-256",
+      "script": "amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_actual_L3_anchor_material_angular_check_4f20805d.json",
+        "--plan-sha256",
+        "f4e6ee0037cc5e711c069b2ed35e434b97e7e1e5f63f4da11cbf57ab61798de3",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "D150-3-actual-L3-anchors-source-G5-128-to-256",
+      "script": "amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_L3_anchor_material_angular_check_4f20805d.json",
+        "--plan-sha256",
+        "532381d2d1449c1b4b7178bb207d9a66c66558f799d3ea332fe4a23731a47532",
+        "--minutes",
+        "268"
+      ]
+    }
+  ]
+}

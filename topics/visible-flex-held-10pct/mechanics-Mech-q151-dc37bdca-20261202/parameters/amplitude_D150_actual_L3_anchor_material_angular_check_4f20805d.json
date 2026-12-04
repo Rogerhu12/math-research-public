@@ -1,0 +1,29 @@
+{
+  "size": "D150",
+  "count": 3,
+  "producer": "47280244657/1/D150-three-real-anchors-L2-to-L3-D-direct-operator-axes/15816430404/7c5499fd3de56ee8ac16da666c0cf7f2b1c911d3a7b09dcf0d8de25f04e0775b",
+  "manifest_sha256": "588e4f4cc5994624f717e9b966741d089a2f3eddcc4936041f7c372d4926a428",
+  "revision": "cf3d90ec3e9965621020002fb0f316d52f2ca229",
+  "physical_plan": [
+    "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_direct_axes_4f20805d.json",
+    "64f6b1bb987132ee2378457df18e654d9d08d7fc92333e6cae8fd2fb8e997c8f"
+  ],
+  "operators": {
+    "scripts/amplitude_fixed_path_angular_source_4f20805d.py": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "scripts/free_shell_source_angular_half_4f20805d.py": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+    "scripts/amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "scripts/amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py": "ace2bba1e8a5587571a61b79da3deba3b3547f0359a3b00744b36f2a1c742e7a",
+    "scripts/amplitude_outer_actual_L2_to_L3_source_inputs_4f20805d.py": "600cdc9e0ad2ec0a426a46e1986a4f5b4da5191255a83a398afeabdc08eaebd2",
+    "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_multithickness_fixed_paths_4f20805d.py": "90f5027ee98070d5e2f275d511aa50eb9ab38bb17d1e1209225496872147468d",
+    "scripts/amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "scripts/amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "scripts/amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "reader_sha256": "64ab31bfaf2f6616373f95374a0c22fe3041e371c67baa7124aa1538e0653706",
+  "sources": {
+    "fixed_free": {
+      "run": "47267791095",
+      "case": "contact-h020-fixed-free-actual-second-cycle-from-15-native-curvature",
+      "source_sha": "a66dcadf857ccb2b295569007b57c4f19b958b3f",
+      "receipt_path": "results/runs/47267791095/extension-1-contact-h020-fixed-free-actual-second-cycle-from-15-native-curvature/run.json",
+      "receipt_sha256": "9888e70b73a138ccdcb5fca96c3833c351b96f6f6b8d0890f2c5547957e51f29",
+      "artifact_id": 15817700790,
+      "zip_bytes": 1551419,
+      "zip_sha256": "c0882fb5e9b2ee4fb4957b85ccffe729e652166bd9b468b2781dc9a9483b3ea4",
+      "fixture": "h020-fixed-free",
+      "inherited_prefix": 15
+    }
+  }
+}

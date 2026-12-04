@@ -152,6 +152,8 @@ RECEIPTS = (
      ('batch81_signed_curves_and_material_peaks', 'batch81_l3_radial_anchors', 'batch81_actual_held_axes')),
     ('extension_progress88_measured_control_paths_and_real_checkpoints_4f20805d.json', 'a8f19f3d56212637c6c5a62df6bf1a67088c9a6b74849c5db0937402d303f1f2',
      ('batch82_H060_fixed_paths_and_actual_H040_controls', 'batch82_signed_held_chronological_and_spatial_fields', 'batch82_actual_M9_source_checkpoint')),
+    ('extension_progress89_first_phase_tangent_and_three_second_turns_4f20805d.json', 'fdbd52056fdceaa5f5649e043f9e975d80b1507d23f23503bb538fd93daeff7f',
+     ('batch83_fixed_free_second_turn', 'batch83_actual_chord_at_restricted_center', 'batch83_first_phase_stability_and_L3_material_sources')),
 )
 
 

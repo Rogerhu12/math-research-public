@@ -1,0 +1,65 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Classify the measured canonical 5-degree point on its full fixed-phase tangent, and compare the material-angle quadrature of the signed twelve H150 and three D150 L3 anchors.",
+  "source_parameters": [
+    "parameters/amplitude_H060_canonical_first5_complete_phase_tangent_4f20805d.json",
+    "parameters/amplitude_H150_actual_L3_anchor_material_angular_check_4f20805d.json",
+    "parameters/amplitude_D150_actual_L3_anchor_material_angular_check_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "H060-canonical-first5-full-fixed-phase-tangent-G3-G5",
+      "script": "amplitude_canonical_first5_complete_phase_tangent_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/amplitude_H060_canonical_first5_complete_phase_tangent_4f20805d.json",
+        "--plan-sha",
+        "6f183f1f56f54c80d93dffcac548b697c8d0322501c4bc1bda9189d04b27e882",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H150-12-actual-L3-anchors-source-G5-128-to-256",
+      "script": "amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_actual_L3_anchor_material_angular_check_4f20805d.json",
+        "--plan-sha256",
+        "f4e6ee0037cc5e711c069b2ed35e434b97e7e1e5f63f4da11cbf57ab61798de3",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "D150-3-actual-L3-anchors-source-G5-128-to-256",
+      "script": "amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_L3_anchor_material_angular_check_4f20805d.json",
+        "--plan-sha256",
+        "532381d2d1449c1b4b7178bb207d9a66c66558f799d3ea332fe4a23731a47532",
+        "--minutes",
+        "268"
+      ]
+    }
+  ]
+}
