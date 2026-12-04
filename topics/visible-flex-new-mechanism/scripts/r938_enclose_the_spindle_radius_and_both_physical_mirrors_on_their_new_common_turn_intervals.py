@@ -12,7 +12,7 @@ import r938_close_and_enclose_both_spindle_mirrors_after_the_radius_length_and_p
 import r938_fit_the_real_spindle_transition_times_on_the_eight_physical_endpoint_constraints as fit
 mesh=fit.mesh
 
-P=source.P;data=source.data;hard=source.hard;radial=source.radial;ar=source.ar
+P=source.P;data=source.data;hard=source.hard;radial=source.radial;ar=source.ar;fr=source.fr
 members=source.members
 directed_terminals=source.directed_terminals
 
