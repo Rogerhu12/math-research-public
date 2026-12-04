@@ -1,6 +1,6 @@
 # Open：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 06:33 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 06:48 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
 
 ## 1. 先求真正完整的厚静态载体
 
@@ -12,17 +12,17 @@
 
 [原q首倾线47278363736](notes/2026-12-04-47278363736-the-saved-smaller-core-keeps-a-narrow-diagonal-turning-window.md)没有排掉输入，但+80偏移在设计B=1/.242只余.0000513；这是原q的浮数读，不转用于后来四系数新q。±160未到本次无转点径支，不是所有路径不存在。
 
-[47280432575独立径长](notes/2026-12-04-47280432575-an-independent-positive-radial-length-opens-the-small-core-diagonal-window.md)已完成，选h=λ²六系数全.24，q保持末四系数。两网g误.704905/.704520、sample|K|15.11635、余长1.032707744，四新倾线均≤−.061487355；只是有限必要门。纯目标不改world、κ、法球或共同角场下界，当前图D>2.42仍不能用.242充10%管。选定state26920cefa94f已冻结，下一实际390控XYZ更新用协调切架/协变Hess及全6物理trust，显式覆盖r≈.72727的角误差峰，保持此同一g，不重目标搜索。
+[47280432575独立径长](notes/2026-12-04-47280432575-an-independent-positive-radial-length-opens-the-small-core-diagonal-window.md)已完成，选h=λ²六系数全.24，q保持末四系数。两网g误.704905/.704520、sample|K|15.11635、余长1.032707744，四新倾线均≤−.061487355；只是有限必要门。纯目标不改world、κ、法球或共同角场下界，当前图D>2.42仍不能用.242充10%管。选定state26920cefa94f已冻结，下一实际390控XYZ更新用协调切架/协变Hess及全6物理trust，显式覆盖r≈.72727的角误差峰，保持此同一g，不重目标搜索。唯一47283058434/job144873077929执行中新完整空间方向。
 
 原$.1005$真早截钟已有严格圆扇排除；#45整芯7LP/49幅以及原480姿在档，不重。原解析肩到有限谱的C²误差、最终完整硬端拼接仍另付。
 
 ### B. spindle：新真径钟已冻结，继续降低同g的实际残差
 
-[旧两真硬口在旧g上严格排](results/R938-the-exact-registered-relief-shoulder-and-spindle-cannot-be-joined-thickly-on-the-admitted-rational-metric.md)已付，+80与−112余>.010342/.008611；不再对旧g优化。无指定1e−6稳定界的主张。
+[旧两真硬口在旧g上严格排](results/R938-the-exact-registered-relief-shoulder-and-spindle-cannot-be-joined-thickly-on-the-admitted-rational-metric.md)已付，+80与−112余>.010342/.008611；不再对旧g优化。[指定ε=1e−6亦严格排](results/R938-the-original-registered-spindle-diagonal-excludes-ten-percent-reach-at-one-part-per-million-metric-error.md)：根全文核全域校准/真邻弧/角漂及>.0087余量。此排除不转新g。
 
 [新真g 47278568043](results/R938-a-new-hard-compatible-spindle-metric-clears-both-true-diagonal-obstructions-before-the-next-whole-shape-step.md)以真肩/真盘p、v、p''接两短领，g=λ²dt²+P²du²，两端λ=1、内节点1.04，长.92785225124，连续|K|<5.079。冻结定义62777038，原两真方向超额上界转为−.006023/−.003806；九倾线全512原角有共同plus支，仍只是必要条件。
 
-同一真实288控图在该新g起点g误.376913/.376835，κ6.54833。[四个真实空间步47279638151](https://github.com/Rogerhu12/math-research-public/commit/ed0c56cbb87ffb87e4ff720794853c5f3a1578c4)增加一个294控完整齐端场，双持出g误均降到.286214以内、κ<6.039、双球穿入下降；两口六迹差全0。现在保末4fc3056e及完整8553d929/1c36a5c0图，继续在同一g的t≈.031356整圈曲率峰和t≈.43471度量峰做实际协变方向更新，不重四方向/20幅。所有几何改进来自完整世界图的变化。
+同一新真g下已付四空间步、十minimax步与[47282674240真负前缀/八空间方向](results/R938-the-frozen-spindle-admits-a-short-negative-cauchy-continuation-and-a-lower-curvature-complete-world.md)。末两网g误.265912/.265250、κ5.43007/5.43252、双球穿.03844/.00845、硬端6迹0；正K区仍反号、Gauss残13.76。末540控644d2fbe和完整d8d7dcfa/d386e9f4保留。同g有向负前缀仅t≤.001450；两层Xuu差2.30e−5非真C²证。继47283440287实际det/共同正岛行12步已官返，agent报g误.23623、κ4.99789、Gauss余10.8901，正式note主49ee8bb3/blob5f8cb3eb待根独读。下一唯一47284372201按两整图真实峰每3步更新工作集，保同g，不重已付Cauchy/空间步。
 
 ### C. 宽环：两种真实全径图分别继续，源靶双方都须守球
 
@@ -30,7 +30,7 @@
 
 [全径路径47278062915](notes/2026-12-04-47278062915-whole-meridian-paths-around-the-fixed-rim-normal-balls.md)绕过真硬口法球，124条整径、两C²投影后得到不同完整实体。综合5144e135场：双球穿.016385/.047072、κ11.3729、g.840413。整幅4617d3场：双球穿.011799/.018273、固定右硬源穿.001320，但κ14.4825、g2.20446。分别保留，不能只挑不同场最好的列拼成一个结果。
 
-新47279897424锁定这两个完整世界像，单独恢复两材料坐标及其全域有向单值性，再读完整两网。纯重标必须在同world位置保κ、法球和D；原标持出须真正反演。较小正球已从自由近口→中带变为free(.765)→hard(1)，只查hard→free不足。固定源的全径可行区、弯曲控制和C²投影都不能代替所有移动源法球及共同g。
+[47279897424两世界各自重标](notes/2026-12-04-47279897424-refitting-both-material-labels-on-two-fixed-wide-worlds.md)已付6LS/36坐标门/27真幅；低球4617 g误.762196，综合5144 .633750，各world全6jet/κ/球不变。随后[47281688292两真实满步](notes/2026-12-04-47281688292-world-bending-with-finite-radius-windows-for-both-hard-rim-balls.md)固定9b3c材料标，12master/8幅后新实体e871b3a7，普通g误.751390、独立worldκ13.01633、球穿.007396/.014973、硬源穿.004834/.000891。局部峰搜索漏独立峰，不能作上界。下一两动球有限锥保源靶双方；同时唯一47284309297首先检查当前6c0c6be9共同g的13非零Clairaut双硬口门。旧spindle排除不转此目标。
 
 
 ## 2. 完整对象的最终验收
