@@ -1,0 +1,36 @@
+{
+  "type": "TimeoutError",
+  "message": "Actual target frame and accepted shell and finger states are resumable",
+  "frames": [
+    {
+      "file": "_optimize.py",
+      "line": 74,
+      "function": "_compute_if_needed"
+    },
+    {
+      "file": "contact_source_predict_correct_4f20805d.py",
+      "line": 200,
+      "function": "fg"
+    },
+    {
+      "file": "contact_source_predict_correct_4f20805d.py",
+      "line": 63,
+      "function": "read"
+    },
+    {
+      "file": "contact_source_predict_correct_4f20805d.py",
+      "line": 30,
+      "function": "__call__"
+    },
+    {
+      "file": "contact_parent_stream_rule_4f20805d.py",
+      "line": 114,
+      "function": "evaluate"
+    },
+    {
+      "file": "contact_thin_fixed_actual_penalty_M8_M12_4f20805d.py",
+      "line": 71,
+      "function": "guard"
+    }
+  ]
+}
