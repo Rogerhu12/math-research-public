@@ -10,15 +10,9 @@
 
 完整旧科学断点见[上一H全文](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[当前GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[接手实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。下列更新不取消旧任务或重算既有结论。
 
-本条发布NFF后真实pull/rebase及两README无差异核：d57bd1647e5634849c822c2269684003c181a083。
+本轮逐次真实pull/rebase读入号（两README均无差异）：d57bd1647e5634849c822c2269684003c181a083, 4e4683b133a1d72c1b778012704fc3148dd5fedc, 97bafee862b8d96bd77b17ee278ef4bfdb53e348, b9a0939d2f311f3147f9b5125a851acb6f289572, 85b7e2079be5987d269de2f4f314a186d612325e。
 
-本条发布NFF后真实pull/rebase及两README无差异核：4e4683b133a1d72c1b778012704fc3148dd5fedc。
-
-本条发布NFF后真实pull/rebase及两README无差异核：97bafee862b8d96bd77b17ee278ef4bfdb53e348。
-
-本条发布NFF后真实pull/rebase及两README无差异核：b9a0939d2f311f3147f9b5125a851acb6f289572。
-
-本条发布NFF后真实pull/rebase及两README无差异核：85b7e2079be5987d269de2f4f314a186d612325e。
+CLI普通推送60deabd后执行器再次断连；完整待交文本已保，后续小文本按根8/17使用API expected-head普通快进。恢复即真实pull并回CLI，API不冒称pull。
 
 ## 当前可工作的完整曲面
 
@@ -26,11 +20,11 @@
 
 最后旧run47234952075/job144711469662/artifact15788007113已读：五预算步零接受。原图独立M42/5角指标.00544197320122，坐标逆度量误差.000140287829525，材料下界/采样D .202005590728、κD9.99939232556。alpha=.125新曲率峰移到(.0857143,.89908)，κD10.0033032；更大试步更坏。原最小试步和只沿原峰的约束漏掉峰迁移。
 
-新曲率矩阵分离完整源已于ef16b06e发表，正式run47421550915/job145351103736/artifact15890175853实际4步后日志NumPy布尔序列化异常。前三步谱.00495060/.00477922/.00470971下降但κD10.0340/10.0418/10.0428均超限；第四shape SHA778b98ea2ef5d293f861bb2dcbed1421ae9239c4f3ea7cd91369c794f5e8bad4已保存，末独审未执行。修正常标量JSON后已于c551bd01发表，从该实际shape按原count4/总12预算正式run47423992518续行，不重置恢复阶段；源、精确命令、原ZIP和全部形状SHA见[完整求解记录](notes/2026-12-05-c9e73f4a-conformal-exchange.md)。原2228仍是已知采样可行基准。
+曲率矩阵分离源ef16b06e首run47421550915实际4步后日志异常；c551bd01修正后从原count4/SHA778b98ea…接run47423992518/job145359609239/artifact15890214322，四信赖域全部真实拒绝，零新接受。末独立M42/5峰.004749664495、逆度量.0001473184824、材料/采样D .20064208、κD10.04303758、有限法弦比上界.099801895，仍失败。原2228为先前采样可行基准；[完整源/工件SHA及结果](notes/2026-12-05-c9e73f4a-conformal-exchange.md)。
 
 直接Hamiltonian整图run47424219834/job145360407543/artifact15890586662已实际整读，8接受步后κD10.366779、冻结同流12×7实际相位Gram.4744081266；同图另拟合流也远未合格。末state8 SHA c165f9d983850fc00020539563fbbbe9281683079cf303d2c06c75df4091f541，完整源/参数/ZIP及读数见[实际H回执](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)。
 
-新 c9e73f4a_mobile_waist.py 已发布完整物理肩传输和4个真实腰模式：在(x,φ)反求旧真图，用q(x)传输半径，.068内真椭圆柱、.80外精确旧肩、t≥.55保旧帽；不是位置混合。18角/二倍径stream、8个整图联合步，末15×7实际流/独立M42/5；局测二导差2.16e−9、初κD约13.20仍失败，浮点图下包不称区间证。正式run实际返回后续接，源SHA/完整命令和未付项见[移动腰说明](notes/2026-12-05-c9e73f4a-mobile-waist.md)。
+新 c9e73f4a_mobile_waist.py 已发布完整物理肩传输和4个真实腰模式：在(x,φ)反求旧真图，用q(x)传输半径，.068内真椭圆柱、.80外精确旧肩、t≥.55保旧帽；不是位置混合。18角/二倍径stream、8个整图联合步，末15×7实际流/独立M42/5；局测二导差2.16e−9、初κD约13.20仍失败，浮点图下包不称区间证。正式run47430561435已in_progress，实际返回后续接；源SHA/完整命令和未付项见[移动腰说明](notes/2026-12-05-c9e73f4a-mobile-waist.md)。
 
 ## 新已证内容
 
