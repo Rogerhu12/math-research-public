@@ -3,6 +3,7 @@
 ## 整纬闭合与平均极高（2026-12-04 09:32 UTC）
 
 - [保每条纬线周期的球面变形、真实极高调节与一张有完整端二迹的空间位置](results/R938-registered-sphere-rotations-close-every-latitude-period-and-adjust-the-mean-polar-height.md)给出固定 Gauss 场的有限角度变形、导数代价及原角空间原函数。后者令 $G=P^2$，将其余度量与二型写为同一实际位置的显式量。调节高度的球面薄环仍需验证真实全曲率和法管。
+- [两条整角特征线与中域强迫的双真口构造](results/R938-two-transported-angular-functions-carry-a-registered-gauss-rim-through-every-curvature-turn.md)在曲率换号处直接给固定材料的球面导数。每个角模的两个边界矩、有限凸盒、真实旋度与角原函数曲率界均有显式公式。已有[完整位置的首次 Ritz 实读](notes/2026-12-04-47305462651-complete-frame-ritz-positions-reduce-derivative-energy-but-fail-the-spatial-guards.md)独立显示，在两组较早的场上投影残差下降仍有径二导和法球障碍。
 - [登记法向、平行架及从旋度恢复空间位置](results/R938-one-registered-Gauss-field-gives-a-clamped-Cartesian-annulus-and-a-frequency-resolved-bound-on-its-actual-metric.md)给出两端的完整接合、各 Fourier 模的 Hessian 误差估计及 Gauss 法向导数的全方向约束。
 - [小芯同一首转点的完整实算](notes/2026-12-04-47304800268-carrying-the-short-first-turn-and-changing-the-full-angular-field.md)把持出旋度峰降至 $61.82656$；保存场的首选极高仍为 $1.76747$。[已付二阶导的两矩空间原函数](https://github.com/Rogerhu12/math-research-public/actions/runs/47302564260)另保 78 个精确端条件，完整位置仍未达到目标 Gram 与厚度。
 - [宽环的真实极盘开领](notes/2026-12-04-47303954719-the-archived-polar-collar-removes-the-proved-wide-curvature-spike.md)给出先前峰所在位置的独立曲率对照、同图的全相位与两种方向的法球读数，以及仅换标签无法消除的面积差。
