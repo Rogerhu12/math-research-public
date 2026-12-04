@@ -38,6 +38,12 @@ $$
 $$
 其中 $e_p$ 是原点局部对数格指数。因此点深度只控制左端有限部分，右端余秩仍未知。原 R127/R131 的实际证书另要求完整的 p-unit Fermat 加权和非零；它不是该深度的奇偶。新结果缩小了局部点的横向缺口，尚未缩小唯一完成门。原固定点已接到真正 MST 高度的精确 quartic defect；[新笔记](notes/2026-12-05-fixed-point-depth-and-the-global-height-numerators.md) 明确留下三个 p-unit 分子的 Fermat 量及原解析首项，不能省掉。
 
+## 2B. 原 CLS 第四位的分母与校准
+
+对 \(E:y^2=x^3+17\)，令 \(B_J=\sum_{j=0}^J\beta_j[z^j](g\log U)\)，其中 \(g\) 是原 CLS 权五挠点迹的有理原函数。每个固定 \(n\equiv1\pmod6\)、\(n\ge7\) 的非中央值 \(L_{\mathfrak f}(\bar\psi^n,n)\) 由绝对收敛的 Euler 乘积非零。在 \(q\equiv1\pmod6\)、两端分别为 \(6J/(n+1)+O_n(1)\) 和 \(6J/n+O_n(1)\) 的完整首块区间，它给 \(v_q(B_J)=-n\)。对不交素数区间求和得到 \(\log\operatorname{den}(B_J)/J\to\infty\)，无须任何 Sha 假设。因此该原标量的线性分母预算已经排除。完整混合行列式的余子式之间是否有足够抵消仍然开放。[R1136](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md)
+
+[原四位矩阵笔记](notes/2026-12-05-original-four-digit-matrices-and-the-calibration-barrier.md) 完整证明高接触多项式及 \(\sum_{v=0}^3p^vA_v=(\xi_p-t_p)C\bmod p^4\)。原坏 Sha 可用 \(\xi_p\) 校准，但无条件改用 \(\xi_p-t_p\) 也给相同整除。对总次数至多 s 的非零校准行列式，顺序 CRT 的 s+1 个候选逐位保非零，迫使其固定系数满足 \(d\|F\|_1\ge P^{3s}/(s+1)^s\)。因此任何对所有小 CRT 校准都成立的粗高度/非零论证无法给所需矛盾；必须利用原校准独有的算术约束，或直接估计保留原 g 的完整行列式。这一限制没有改变完成标准的存在量词。
+
 ## 3. 平面路线：必须有独立约束，cap 不是矛盾
 
 R1131 在同一真实 $C_p^2$ 平面同时构造全部循环方向；R1132 证明整个 full trace Sha 有限并被 $p$ 杀。R1133 证明统一严格轮廓的整个原 WC 限制核被 $p$ 杀，因此旧 Div 的 $p$ 阶范数为零，关闭原路线。R1134 已真正构造严格长度 $(2,1,\ldots,1)$，各循环 trace 的 whole Sha 仍为零。它补上一个局部构造，但没有限制原可除余秩。

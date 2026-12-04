@@ -6,7 +6,7 @@ This is an obstruction to the particular sampling proposal specified below. It d
 
 ## Exact derivative sequence
 
-Work over an unramified ordinary CM split local ring \(\mathcal O\), with \(w=4\) or \(6\) and \(p=wh+1\). Use \(t=x^{-1/2}\) at the identity, with \(t([\zeta]Z)=\zeta t(Z)\), and \(D\) dual to the invariant differential. Normalize the logarithm as \(t+O(t^{w+1})\), up to a fixed unit. Let the actual weight-\(-1\) source have initial term
+Work over an unramified ordinary CM split local ring \(\mathcal O\), with \(w=4\) or \(6\) and \(p=wh+1\). Use a branch of \(t=x^{-1/2}\) at the identity, with \(t([\zeta]Z)=\zeta t(Z)\), and \(D\) dual to the invariant differential. Choose its sign so that \(\omega=(1+O(t^w))dt\), hence the formal logarithm is exactly \(t+O(t^{w+1})\). Let the actual weight-\(-1\) source have initial term
 \[
  S(t)=s_\rho t^\rho+\cdots,\qquad \rho=w-1+w j_0.
 \]

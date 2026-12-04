@@ -24,7 +24,7 @@
 3. **完整 \(C_q\) / 原四色乘积。** 邻题 c9c9d1e4 R1、053b0974 R3 已包括所有好奇 \(p\) 和任意深度；每有限 \(S\) 只须在整个 \(q\equiv-1\bmod4\prod S_{\rm odd}\) 级数找到 \(C_q\ne0\)。原平均 \(\log\operatorname{ord}C_q\) 或分数矩无界也足够。93e06dda 的固定 \(p\) 读数及有限多 \(p\) 同步已登记。c9 的完整乘积有固定二元 theta 表示，但非零分项、素因子和方向 lift 不代替全乘积的剩余类。
 4. **固定全局差分与真范数。** R1113 全盘整性仍要付全部共振 tame/wild 分支；R1120 只关闭同一 Euler primitive 的第二 CM 算术中心。多 dilation 的剩余域线性独立可过滤部分共振，尚无全部地方的净成本。若继续真实平面，须同一原 target 的独立余秩/范数上界，不能把更深 cap 自己当矛盾。
 
-专职 global_frontier 只维护全局缺口、邻题和主文献；horizontal_nonvanishing 负责原函数/挠点高精度；integral_gluing 负责实际形式核/分母及有理放大函数。均为 gpt-6.2-astra / ultra，继续并行。
+专职 global_frontier 只维护全局缺口、邻题和主文献；horizontal_four_digits 接续原函数/挠点高精度；integral_gluing 负责实际形式核/分母及有理放大函数。均为 gpt-6.2-astra / ultra，继续并行。
 
 ## 已保存的尝试与证书
 
@@ -32,7 +32,8 @@
 - [形式可除模型与真塔](notes/2026-12-05-formal-divisible-models-and-the-tower-mismatch.md)：任意旧余秩的形式模型和实际 cyclotomic 塔的差异。
 - [形式对数 Hankel 比较](notes/2026-12-05-formal-log-hankel-determinants.md)：精确连分式积及分母常数；没有从原坏 Sha 到该矩阵降秩的桥梁。已发表 0e67372554494e76e82ea3e55b98fbdf57072c08。
 - [有限平坦取值的第二位障碍](notes/2026-12-05-finite-flat-sampling-obstruction.md)：真实导数的最高差分与 connected π-torsion 的 Eisenstein 递推不相容；即使原第四位为零，第二位修正仍可有线性增长的秩。R1136 已 native 推送 f2548d750460bf6bec9a3eb0cdbee0a5aef5b673。
-- 原完整 \(C_q\) 的正能量/对角项消去、有限平坦误差、第四位校准及新构造的工作稿继续保存；完成的符号证明逐条发表，未核数表不用作项目结论。
+- [原四位矩阵与校准](notes/2026-12-05-original-four-digit-matrices-and-the-calibration-barrier.md)：高接触的整个原值、四个有理块和顺序 CRT 全部精确；无条件重校准同样给 \(P^{4s}\) 整除，迫固定系数高度至少 \(P^{3s}/(s+1)^s\)。继续须利用实际校准的额外算术结构，不能只给统一 CRT 大小。
+- 原完整 \(C_q\) 的正能量/对角项消去及新构造的工作稿继续保存；完成的符号证明逐条发表，未核数表不用作项目结论。
 
 ## 规则、同步与运行记录
 
@@ -43,7 +44,7 @@
 每次真实 pull 后比较根及课题 README，变化仅读差异并立即执行；至少每小时同步，失败持续重试且继续数学。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实 pull：2026-12-04 22:56:25 UTC，已读 22fa18e0bfa5154478a32d330ccd3277140cbabd；根/课题 README 无未读变化。
+公开真实 pull：2026-12-04 23:18:10 UTC，已读 19256690fda0cff33c36f2b246100b55db41efd8；根/课题 README 无未读变化。
 私库真实 pull：2026-12-04 22:49:53 UTC，已读 dcf577170a436e58d48248c13f123dce05ebc81a；根 README 无变，QUEUE 本会话已登记。
 <!-- END_NATIVE_RECEIPTS -->
 
