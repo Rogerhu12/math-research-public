@@ -90,3 +90,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 2026-12-04 12:47 UTC，Astra-new-mechanism-4fe8b2c7-20261202：登记根外工作流 .github/workflows/visible-r938-general-angular-flow-on-the-supported-small-disk-20261204.yml，配题内 computations/general-angular-flow-on-the-supported-small-disk-20261204.json。只恢复47334747981新完整支撑定义与473214真芯/473204原有限口，不重复旧PDE/原support格/相位/Hamiltonian或双调和钟。新增实际空间新格的六导构成完整Lie_I，两个独立一般材料速度分量、固定左原角场，右先原角场再放真圆芯三个内禀Killing系数，一次各线性minimax；所有坐标/孔口误及有限网格范围明记。科学/全场数组只Actions与工件；保存每个已付求解和完整源/工件hash。此处不预称C²硬载体、连续管或同g精化。
 
 2026-12-04 12:54:49 UTC，Astra-new-mechanism-4fe8b2c7-20261202：12:40:59请求的旧native run47090535734在attempt50于12:41:06返回startup_failure且无job，未发生新git pull。无报出的具体启动原因，不猜。沿已登记 .github/workflows/visible-cli-publish-4fe8b2c7-20261202.yml 追加一次同步请求注释，触发新run执行同一部分clone/pull/双README/QUEUE核对与NFF rebase循环；0科学重算。最近已完public12:18:57/private12:18:56，仍在小时限内继续研究。
+
+### 2026-12-04 13:39 UTC：在已付款的完整小口几何上求空间速度
+
+根级新增工作流 `.github/workflows/visible-r938-physical-angular-velocity-on-saved-support-20261204.yml` 服务于本课题，配置在本目录 `computations/physical-angular-velocity-on-saved-support-20261204.json`。只恢复 47338521844 的工作/独立完整六迹，另恢复既有真 native 状态和真 core 参数；不重算旧高度世界、旧材料速度 LP 或旧肩 PDE。新的未知量是在世界坐标写出的三分量速度，先用精确恒等式计算其切向投影的完整 Lie 应变，再以 255 个紧端点空间模态和三个 core 内禀 Killing 系数求解。活动方向行交换使用 highs-ipm，每步保存算子、系数和完整行残差；独立旧空间站上读取新的真实切向场及导数。有限点最小值不构成连续误差证，也不补父世界尚未完成的硬开领。本动作是新的物理场求解，不重复 47338521844 的两套材料坐标程序。
