@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H010-three-anchors-L3-wide-shoulder-material-redistribution",
+      "script": "amplitude_measured_meridian_pair_distributions_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_actual_L3_broad_shoulders_population_and_peaks_4f20805d.json",
+        "--plan-sha",
+        "61ddf190bf172e57d602353736eb9ffcda1347e86ea79e4a566dc4f1af0adf63",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}
