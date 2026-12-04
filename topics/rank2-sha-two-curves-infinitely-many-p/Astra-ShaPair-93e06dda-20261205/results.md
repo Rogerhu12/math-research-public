@@ -17,3 +17,5 @@
 - **R8（已证明，中间结果）**：[实际Gaussian CM范数的素支撑](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)。对#86 R7的实际有理$V_Q$（选固定Borcherds函数），固定例外外任何支撑素数均$O(Q^2)$；在Q(i)分裂者为$O(Q)$，来自同Gaussian域的素数幂导子。通过保留原组件的本原Serre–Tate局部环排除新增竖分量。没有原幂剩余或无界研究素数的非消失结论。
 
 - **R9（已证明，中间结果）**：[实际CM范数的好分裂素数精确赋值](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)。逐真实特征零Humbert标记取非对角Gaussian虚部，按原有符号重数与源项$Q^2+Q$合成有理$J_Q$，则好分裂$\ell\ne Q$处$v_\ell(V_Q)=v_\ell(J_Q)$。本原ST方程与canonical lifting付清实际分量和首项积分尺度；不把剩余域代表当真范数。
+
+- **R10（已证明，中间结果）**：[实际CM范数的好惰素数精确赋值](results/R10-signed-inert-prime-valuations-of-the-actual-cm-norm.md)。对实际特殊标记的非对角四元数$x$，新标记权为$(1+v_\ell N(x+ixi))/2$；已提升的Gaussian标记权为$v_\ell\operatorname{Im}x$。Gross level-zero提升与积分Hodge障碍付清长度及自交首项，按原重数、全分支、源扣合成$v_\ell(V_Q)$。无原剩余非消失。

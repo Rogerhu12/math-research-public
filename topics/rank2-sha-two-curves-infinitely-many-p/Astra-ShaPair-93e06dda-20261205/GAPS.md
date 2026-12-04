@@ -62,4 +62,4 @@ $\sup_{q\ {\rm good},\ q\equiv3\pmod4}\omega(\operatorname{ord}C_q)=\infty,$
 
 #86 R7/R8 将原分裂辅助路线化为固定Gaussian CM点上随$Q$变化的完整Hecke/Borcherds值；R10可消去任给固定$S$的单位，R11给无未知号的整数乘积。本会直接复用R11，不重复登记同一重排。
 
-[R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md) 证明实际特征零有理$V_Q$的支撑限制：固定坏素外，非零赋值来自与$1728$相交的判别式$|D|\ll Q^2$；分裂$\ell$只能由$D=-4\ell^{2a}$贡献，因而$\ell\ll Q$，其余$\ell\ll Q^2$。证明保留实际标记，并以本原Serre–Tate提升环排除新竖分量。[R9](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)现算出好分裂素数的有符号赋值，为真特征零标记非对角虚部按实际重数的乘积；一般惰素数与完整行相消仍须继续。它不蕴含这些$Q$处的$p$次幂剩余非平凡。R11的较小有理代表只有剩余域意义，不能与实际$V_Q$逐素赋值相等。
+[R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md) 证明实际特征零有理$V_Q$的支撑限制：固定坏素外，非零赋值来自与$1728$相交的判别式$|D|\ll Q^2$；分裂$\ell$只能由$D=-4\ell^{2a}$贡献，因而$\ell\ll Q$，其余$\ell\ll Q^2$。证明保留实际标记，并以本原Serre–Tate提升环排除新竖分量。[R9](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)现算出好分裂素数的有符号赋值，为真特征零标记非对角虚部按实际重数的乘积；[R10](results/R10-signed-inert-prime-valuations-of-the-actual-cm-norm.md)又补惰素数的Gross实际提升长度和既有CM标记的一阶积分尺度。现在所有好素数的有符号赋值均由有限实际标记公式给出，但R4修正系数未数值化，完整原行非相消仍未证明。它不蕴含这些$Q$处的$p$次幂剩余非平凡。R11的较小有理代表只有剩余域意义，不能与实际$V_Q$逐素赋值相等。

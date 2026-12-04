@@ -44,7 +44,8 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 - [R6](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)：真实$\alpha$分数矩无界会迫零主部素集limsup计数指数至少$1-\alpha$，至少一固定曲线亦同；没有下界，也不称必要条件。3c18b81e89ffd4940e30a357105487d826058b2c。
 - [R7](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)：全惰$q\equiv1\bmod p$的原单位精确相对密度为$1-p^{-k_p}$，可固定深度并对有限$p$独立；未知$k_p$仍不提供成功素数。50dcca87a9d25a55c9504adce77129b106d8fbcb。
 - [R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)：#86原特征零CM范数$V_Q$的真素支撑界。固定坏素外，分裂素$\ell\ll Q$、全部$\ell\ll Q^2$；原标记的本原Serre–Tate提升环排除新增竖分量，水平判别式界及Lauter–Viray给二次分裂型。它不证明原幂剩余非平凡。f56738bb3b7526625d2efe83a36475183c7999b5。
-- [R9](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)：实际CM范数在好分裂素数的有符号赋值等于各真实标记Gaussian非对角虚部的乘积赋值；保留源扣$Q^2+Q$与固定修正。
+- [R9](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)：实际CM范数在好分裂素数的有符号赋值等于各真实标记Gaussian非对角虚部的乘积赋值；保留源扣$Q^2+Q$与固定修正。7a9ef028f35eb46dc0308ae79e7aec2f0fece560。
+- [R10](results/R10-signed-inert-prime-valuations-of-the-actual-cm-norm.md)：惰好素数的全部真局部权为Gross提升长度$(1+v_\ell N(x+ixi))/2$，或既有CM标记的$v_\ell\operatorname{Im}x$；实际正负重数、源扣和固定修正全保留。
   
 #85 R3 ground Fitting、R4真MW高度，以及#86 R7/R8原CM/Hecke对象、R10固定S单位消去、R11精确整数乘积均复用。我们独立得到的同一R11重排不重复登记。仍缺移动原乘积的跨研究素数非消失；其固定数域不使所有移动值成为同一固定Kummer元素。
 
