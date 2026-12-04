@@ -234,3 +234,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 
 
 2026-12-04 18:09 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-actual-small-path-distance-20261204.yml，仅恢复473770所用固定真实支撑/原双领；计算未读过的两条原材料角实际路径及下硬圈到整个上圈距离门，冻结旧全场与失败角钟而不重算。新入口cc91c24d、cfgf30c2c32；脚本和全部参数主线，科学数组仅本公开Actions工件。
+
+## 2026-12-04 18:14 UTC，直接改变同一度量和同一材料点下的四种相移弦
+
+- 新增工作流 `.github/workflows/visible-r938-move-the-whole-single-donor-sphere-by-registered-short-chords-20261204.yml`。恢复473939唯一保留整面与两固定材料坐标，用真实标号反演在实际旧场逐点求值。对四种有向角移选择成对短弦，直接控制饱和必要量 $2r\sin(\min(\pi/2,d_{\rm shifted}/(2kr)))-d_{\rm short}$。空间变形为按真实高度的水平仿射同胚，整北盘、平南帽及两个开领完全保持，全部两阶导由同一位置求出。固定所有标签、共同参考与两极。最多8个新LP、每步5个幅值、两组独立角格与新直径下界；不重跑5旧姿、4旧LP等任何已付科学。
