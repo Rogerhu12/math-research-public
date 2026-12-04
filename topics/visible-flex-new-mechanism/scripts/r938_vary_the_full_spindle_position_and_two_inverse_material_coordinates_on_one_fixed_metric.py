@@ -57,7 +57,7 @@ class Labels:
         width=(knots[4:-1]-knots[1:-4])
         derivative=3*(c[1:]-c[:-1])/width[:,None,None]
         a=np.max(np.sum(np.abs(derivative),axis=1),axis=0)
-        b=np.max(np.sum(abs(c)*self.k,axis=1),axis=0)
+        b=np.max(np.sum(abs(c)*(self.k.astype(object) if exact else self.k),axis=1),axis=0)
         return max(a+b)
     def invert(self,s,u,z):
         t=s.copy();a=u.copy()
