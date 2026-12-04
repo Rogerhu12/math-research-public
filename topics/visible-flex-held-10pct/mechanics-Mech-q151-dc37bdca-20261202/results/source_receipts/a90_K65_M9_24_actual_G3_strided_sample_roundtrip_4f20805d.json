@@ -1,0 +1,74 @@
+{
+  "original_Q151_source_geometry": true,
+  "native_grid": [
+    64,
+    128
+  ],
+  "K": 65,
+  "M": 9,
+  "geometry_coordinates": 3744,
+  "angular_material_chart_sha256": "8a7110794d6d040b5bf42102a449df89ede33da6524a6b5e86d8421edd053ace",
+  "scope": "Four G3 sample tiles in the current runtime. No physical state, energy, gradient or Hessian integral was evaluated.",
+  "source_transport_sha256": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+  "slices": [
+    {
+      "chart": "shoulder",
+      "side": 1,
+      "radial_nodes": 16,
+      "angular_nodes": 128,
+      "geometry_arrays": 56,
+      "raw_bytes": 12331288,
+      "noncontiguous_original_arrays": 11,
+      "all_array_bytes_and_layouts_equal": true,
+      "applied_jets_equal": true,
+      "whole_jet_adjoint_equal": true,
+      "first_second_fundamental_forms_equal": true
+    },
+    {
+      "chart": "cap",
+      "side": 1,
+      "radial_nodes": 16,
+      "angular_nodes": 128,
+      "geometry_arrays": 56,
+      "raw_bytes": 12331288,
+      "noncontiguous_original_arrays": 11,
+      "all_array_bytes_and_layouts_equal": true,
+      "applied_jets_equal": true,
+      "whole_jet_adjoint_equal": true,
+      "first_second_fundamental_forms_equal": true
+    },
+    {
+      "chart": "shoulder",
+      "side": -1,
+      "radial_nodes": 16,
+      "angular_nodes": 128,
+      "geometry_arrays": 56,
+      "raw_bytes": 12331288,
+      "noncontiguous_original_arrays": 11,
+      "all_array_bytes_and_layouts_equal": true,
+      "applied_jets_equal": true,
+      "whole_jet_adjoint_equal": true,
+      "first_second_fundamental_forms_equal": true
+    },
+    {
+      "chart": "cap",
+      "side": -1,
+      "radial_nodes": 16,
+      "angular_nodes": 128,
+      "geometry_arrays": 56,
+      "raw_bytes": 12331288,
+      "noncontiguous_original_arrays": 11,
+      "all_array_bytes_and_layouts_equal": true,
+      "applied_jets_equal": true,
+      "whole_jet_adjoint_equal": true,
+      "first_second_fundamental_forms_equal": true
+    }
+  ],
+  "timing_seconds": {
+    "original_sample_seconds": 4.037375948999852,
+    "write_seconds": 2.014196924999851,
+    "read_seconds": 0.43402491300048496
+  },
+  "raw_bytes": 49325152,
+  "compressed_bytes": 30092656
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "original-wall-fixed-geometry-resume-v1",
+  "original_entry": "fold_actual_h005_common_material_roots_4f20805d.py",
+  "original_entry_sha256": "f95fd83c7e1b43061a6b937b8b5713c64baa87fea760b2f57ad40dc8d1aa31fe",
+  "original_request": "parameters/fold_actual_original64_h005_M9_common_material_roots_4f20805d.json",
+  "original_request_sha256": "f60b289249663cc67cd5d433a880f1717a802158f33117c60d4a471e3c223fde",
+  "first_producer": "47311366441/1/fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots/15852690730/c18e5b51230174cf3600bda65aca112f524419820c31fa9e43f8a9c7b5a48180",
+  "first_manifest_sha256": "f14d575992e3fc49e4d0da0335ba878ce5d1bd9949783ea5862b9667594cd044",
+  "operators": {
+    "scripts/fold_actual_h005_common_material_roots_4f20805d.py": "f95fd83c7e1b43061a6b937b8b5713c64baa87fea760b2f57ad40dc8d1aa31fe",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "scripts/amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49"
+  }
+}
