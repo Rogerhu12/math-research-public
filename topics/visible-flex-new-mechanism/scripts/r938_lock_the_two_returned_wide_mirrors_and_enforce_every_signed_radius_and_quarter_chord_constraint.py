@@ -89,7 +89,9 @@ class System:
         K=[nodes[0]]*3+nodes+[nodes[-1]]*3;self.knots=K;self.n=len(K)-4;self.d=self.n-2
         eye=np.array([[F(i==j) for j in range(self.d+1)] for i in range(self.d+1)],dtype=object)
         one=eye[0];self.one=one
-        oldk=list(map(dyadic,data['knots']));turns=[list(map(F,a)) for a in data['rational_f']]
+        oldk=list(map(dyadic,data['knots']))
+        if not set(oldk).issubset(nodes):raise ValueError('Every genuine cubic turning knot must belong to the new rational partition')
+        turns=[list(map(F,a)) for a in data['rational_f']]
         E=list(map(dyadic,data['radius_jets']));self.E=E;L=F(data['exact_length'])
         self.z0=E[2]/(turns[0][0]*turns[1][0]);self.z1=E[5]/(turns[0][-1]*turns[1][-1])
         basis=[self.z0*one,*eye[1:],self.z1*one]
