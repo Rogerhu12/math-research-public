@@ -2,7 +2,6 @@
 import json,sys,time,hashlib
 from pathlib import Path
 import numpy as np
-from r938_minimize_the_full_lie_derivative_of_a_general_angular_velocity_on_the_actual_small_support import features
 import r938_change_the_actual_spherical_radius_with_a_fixed_world_angular_velocity as R
 
 def info(p):
@@ -14,16 +13,14 @@ def plain(x):
     if isinstance(x,(list,tuple)):return [plain(v) for v in x]
     return x
 
-def prepare(path,co,L,oldbasis,cfg,out,name):
+def prepare(path,L,cfg,out,name):
     t=time.perf_counter_ns()
     with np.load(path,allow_pickle=False) as a:
-        x,u,W,up,upu=(a[k].copy() for k in ('x','u','six_physical_jets','upper_fields','upper_field_u'))
-    Q=features(x,u,L,up,upu,oldbasis[0],oldbasis[1])
-    v,vs,vu=(np.einsum('nki,k->ni',q,co) for q in Q);del Q
+        x,u,W,B,Bs,Bu=(a[k].copy() for k in ('x','u','six_physical_jets','B','Bs','Bu'))
     S=R.spherical_geometry(W)
     Z=R.scalar_basis(x,u,L,cfg['radial_basis'],cfg['angular_degree'],cfg['unchanged_collar'])
     F=np.concatenate((S['k'][:,:,None],Z),axis=2)
-    V=R.world_velocity(W,v,vs,vu,S);A=R.strain_forms(S,V,F)
+    V=R.world_velocity_fields(S,B,Bs,Bu);A=R.strain_forms(S,V,F)
     f=out/(name+'-complete-spherical-radius-operator.npz')
     np.savez_compressed(f,x=x,u=u,material_scalar_six_basis=F,
         radius_columns=A['k'],gradient_columns=A['grad'],hessian_columns=A['H'],
@@ -70,12 +67,12 @@ def main():
              trials=len(doc['trials']),elapsed_ns=doc['elapsed_ns'])),flush=True)
     save()
     try:
-        for folder,key in [('angular','paid_training'),('angular','paid_independent'),('angular','paid_velocity'),
+        for folder,key in [('angular','paid_training'),('angular','paid_independent'),
                            ('world','paid_world'),('core','paid_core')]:
             if info(tmp/folder/cfg[key]['name'])!=cfg[key]:raise ValueError('Changed paid input '+key)
-        with np.load(tmp/'angular'/cfg['paid_velocity']['name'],allow_pickle=False) as a:
-            oldco=a['coefficients'].copy();L=float(a['physical_length']);oldbasis=(int(a['radial_basis']),int(a['angular_degree']))
-        work=prepare(tmp/'angular'/cfg['paid_training']['name'],oldco,L,oldbasis,cfg,out,'working')
+        with np.load(tmp/'angular'/cfg['paid_training']['name'],allow_pickle=False) as a:
+            oldco=a['coefficients'].copy();L=float(a['physical_length'])
+        work=prepare(tmp/'angular'/cfg['paid_training']['name'],L,cfg,out,'working')
         doc['working_operator']=work['record'];doc['status']='working_operator_saved';save()
         co,rec,guard,scale=R.solve_radius(work['A'],work['V'],cfg)
         doc['new_radius_programs']=1;doc['radius_program']=rec
@@ -88,7 +85,7 @@ def main():
         doc['complete_step']=info(f);doc['status']='one_radius_program_saved';save()
         if rec['status'] not in ('optimal','optimal_inaccurate'):
             doc['status']='the_radius_program_returned_without_an_accepted_solution';return
-        held=prepare(tmp/'angular'/cfg['paid_independent']['name'],oldco,L,oldbasis,cfg,out,'independent')
+        held=prepare(tmp/'angular'/cfg['paid_independent']['name'],L,cfg,out,'independent')
         doc['independent_operator']=held['record']
         base=np.zeros_like(co);base[0]=1
         wr0,_=R.true_read(work['A'],base,work['V']);hr0,_=R.true_read(held['A'],base,held['V'])
