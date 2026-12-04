@@ -958,3 +958,8 @@ python scripts/plot_H150_measured_full_to_zero_paths_4f20805d.py --table results
 ```sh
 python scripts/plot_H060_two_material_spaces_actual_outgoing_to40_4f20805d.py --table results/source_receipts/H060_two_material_spaces_actual_outgoing_to40_4f20805d.csv --summary results/source_receipts/H060_two_material_spaces_actual_outgoing_to40_4f20805d.json --summary-sha 3faa09a09a38bafb1907a3ca052e07e90983cb81b65e6c0efeec593869ba5b73 --png figures/H060_two_material_spaces_actual_outgoing_to40_4f20805d.png
 ```
+
+
+### 原材料控制、实际续点与发布文件
+
+D150原两环的全部3009控制列、保留2985列及本身40°/45°原场的检查，见[完整控制回放](notes/D150_complete_control_replay_4f20805d.md)；可先加`--verify-controls-only`只核原场，再按已登记参数继续真实边界。#132已独立执行，本批不重复。#133各脚本、参数与原字节来源见[小输入清单](results/source_receipts/public_batch_133_inputs_4f20805d.json)，由SOURCE_MANIFEST记录完整哈希。实际作业仍在相应run.json中逐件绑定。旧重复前缀PNG在Git检出后从仓内相对链接读取同字节原图；真实后续图不合并。未来清单只改变JSON排版，全部原数据字段与数组摘要保持。

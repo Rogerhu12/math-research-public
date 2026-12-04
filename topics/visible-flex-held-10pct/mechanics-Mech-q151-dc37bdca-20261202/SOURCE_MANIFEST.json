@@ -21452,6 +21452,16 @@
       "provenance_file": "results/source_receipts/public_batch_133_inputs_4f20805d.json",
       "provenance_sha256": "d35b35be241f313e87153ae8f3e699a91979f3b74d631006da06b5e25c7d86a6",
       "provenance_bytes": 19519
+    },
+    "future_only_manifest_and_identical_prefix_plot_storage": {
+      "formatter_checkpoint": "088dccdbdc3668c86a7b710ba921d183bc981e81",
+      "plot_checkpoint": "04df98e473006a6a323581e4730802ea911c5528",
+      "workflow_sha256": "38e4aca632b8a2a919d225ac37c6a1c594b96039e2dfd07eeeba2eb15b0371fd",
+      "formatter_sha256": "ef4d1dee25fe846ee60040e14f4c79faa013fc9b54c3fcf66eb0f9d557b29cd1",
+      "plot_helper_sha256": "950ab7698705703a08285d746345d8c8a37660f581a9fad7569e8ca9679435aa",
+      "old_run_json_changed": false,
+      "identical_prior_png_bytes_preserved": true,
+      "current_task_directory_links_only": true
     }
   }
 }
