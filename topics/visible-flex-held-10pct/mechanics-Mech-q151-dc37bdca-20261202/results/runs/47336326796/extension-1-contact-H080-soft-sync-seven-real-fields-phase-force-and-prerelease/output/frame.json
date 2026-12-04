@@ -1,0 +1,161 @@
+{
+  "owner": {
+    "parent_matrices": {
+      "H0": "4c31afbf1d7b853ad86e2bfda3293cc616b767196c1a6d624d20fead709f7e07",
+      "A_sync": "fd01f19d2163c35d61d76691220195548afbc50170c79499c8551093d87b3699",
+      "W_sync": "4eb4cd32522887bd4a5684952e7cfb1e1e449e51f973994c28a4f2eb3deaafa0",
+      "A_free": "06292176e1179d78cb337977f3c3bc928a37000a1b27bd13ac270f38bc6150d9",
+      "W_free": "cf672762cfa2258d004b81901b704b928539ccdb0005627fa72857ad14150860"
+    },
+    "new_chart": {
+      "phase_7.5": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+      "phase_22.5": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+      "phase_37.5": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+      "phase_52.5": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+      "phase_67.5": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+      "phase_82.5": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+      "phase_97.5": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+      "phase_112.5": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+      "phase_127.5": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+      "phase_142.5": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+      "phase_157.5": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+      "phase_172.5": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec"
+    },
+    "old_grid": {
+      "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+      "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+      "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+      "y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+    },
+    "plan": "f8c4640602875cb06ae1c40e0045294a569747c703d935eddb82e8a48e51e0fc",
+    "geometry": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    }
+  },
+  "arrays": {
+    "H0": {
+      "path": "reference_arrays/H0.npz",
+      "npz_sha256": "c2536db4f91ccde96fc98c8789c6d2d879bbc3df1787f8da23ee89dd718d6fb6",
+      "raw_sha256": "8f0bcf70b082094f6c3421b860d8e7e238e34e4978fad7bf5f5454f4ed46e610",
+      "shape": [
+        639,
+        639
+      ]
+    },
+    "A_sync": {
+      "path": "reference_arrays/A_sync.npz",
+      "npz_sha256": "7713b5581f1b42b2ed229da082b225a7b3d2acc088e09140fe0f97d1802f6fc6",
+      "raw_sha256": "dfc81819ff392796f4e3ce9e9a28ff94c9298407deaddc0b939dcf309792018e",
+      "shape": [
+        7,
+        639
+      ]
+    },
+    "W_sync": {
+      "path": "reference_arrays/W_sync.npz",
+      "npz_sha256": "1e90a2ccbfe3411444bde0b14b9e035860eeb74bb25ffc85853e053049a4bc85",
+      "raw_sha256": "d819611c1ab6b061a7f09b67a88fba1c0e79fcb64ad64385374581db78716bca",
+      "shape": [
+        639,
+        632
+      ]
+    }
+  },
+  "natural_reference": {
+    "physical_coordinates": 639,
+    "reference_action_relative": [
+      6.693989186754058e-16,
+      5.590874067541265e-16
+    ],
+    "original_H0_sha256": "4c31afbf1d7b853ad86e2bfda3293cc616b767196c1a6d624d20fead709f7e07",
+    "extended_H0_sha256": "8f0bcf70b082094f6c3421b860d8e7e238e34e4978fad7bf5f5454f4ed46e610",
+    "original_frames": {
+      "sync": {
+        "A_sha": "fd01f19d2163c35d61d76691220195548afbc50170c79499c8551093d87b3699",
+        "W_sha": "4eb4cd32522887bd4a5684952e7cfb1e1e449e51f973994c28a4f2eb3deaafa0"
+      }
+    }
+  },
+  "normalized_phase_source": {
+    "columns": [
+      {
+        "label": "phase_7.5",
+        "absolute_L2": 9.395094020009246e-13,
+        "reference_L2": 45.29960004588864,
+        "relative_L2": 2.0739905011284838e-14
+      },
+      {
+        "label": "phase_22.5",
+        "absolute_L2": 2.3106578819538002e-12,
+        "reference_L2": 31.093285208297768,
+        "relative_L2": 7.431372614615718e-14
+      },
+      {
+        "label": "phase_37.5",
+        "absolute_L2": 3.435703304120372e-12,
+        "reference_L2": 53.82584270715365,
+        "relative_L2": 6.382999561776958e-14
+      },
+      {
+        "label": "phase_52.5",
+        "absolute_L2": 4.047686757524938e-12,
+        "reference_L2": 33.57458374673735,
+        "relative_L2": 1.2055806225500193e-13
+      },
+      {
+        "label": "phase_67.5",
+        "absolute_L2": 4.368408922524265e-12,
+        "reference_L2": 54.75567329806683,
+        "relative_L2": 7.978002386610216e-14
+      },
+      {
+        "label": "phase_82.5",
+        "absolute_L2": 4.587292724497245e-12,
+        "reference_L2": 35.33608049866428,
+        "relative_L2": 1.298189459544232e-13
+      },
+      {
+        "label": "phase_97.5",
+        "absolute_L2": 4.56212456190088e-12,
+        "reference_L2": 53.80895816684436,
+        "relative_L2": 8.478373708249827e-14
+      },
+      {
+        "label": "phase_112.5",
+        "absolute_L2": 4.8062969671176656e-12,
+        "reference_L2": 35.41016307479649,
+        "relative_L2": 1.357321330874805e-13
+      },
+      {
+        "label": "phase_127.5",
+        "absolute_L2": 4.415319514727656e-12,
+        "reference_L2": 53.91206909665794,
+        "relative_L2": 8.189853568431055e-14
+      },
+      {
+        "label": "phase_142.5",
+        "absolute_L2": 5.278552993141944e-12,
+        "reference_L2": 36.98451599119074,
+        "relative_L2": 1.4272332222488003e-13
+      },
+      {
+        "label": "phase_157.5",
+        "absolute_L2": 3.843917817356662e-12,
+        "reference_L2": 58.293635012150474,
+        "relative_L2": 6.594060940882228e-14
+      },
+      {
+        "label": "phase_172.5",
+        "absolute_L2": 8.842042200344773e-12,
+        "reference_L2": 56.289749990505044,
+        "relative_L2": 1.570808575599687e-13
+      }
+    ],
+    "passed": true,
+    "threshold": 1e-07
+  }
+}
