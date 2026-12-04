@@ -43,7 +43,7 @@ jobs:
           from pathlib import Path
           base=Path(os.environ['PROJECT']);cp=base/os.environ['CFG'];raw=cp.read_bytes();cfg=json.loads(raw)
           def blob(b):return hashlib.sha1(b'blob '+str(len(b)).encode()+bytes([0])+b).hexdigest()
-          assert blob(raw)=='1d3826a64e8a1171dafa3c8ab85420eadb2c69af'
+          assert blob(raw)=='a448cfeebf1240bbb7752e3b8dc1307940b031e8'
           for src in cfg['sources']:
               raw=(base/src['path']).read_bytes()
               assert blob(raw)==src['blob'],src['path']
