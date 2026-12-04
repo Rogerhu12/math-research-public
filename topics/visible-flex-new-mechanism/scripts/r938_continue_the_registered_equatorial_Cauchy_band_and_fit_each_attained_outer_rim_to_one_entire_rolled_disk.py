@@ -198,23 +198,53 @@ class SharedRadial:
 
 
 class Clock:
-    def __init__(self, start, length, margin):
+    def __init__(self, start, length, margin, negative):
         self.p,self.v=start[1:3]
-        self.L,self.m=length,margin
+        self.L,self.m,self.negative=length,margin,negative
         self.c=1-self.v
 
+    @staticmethod
+    def density(x,left,right):
+        # One nonnegative smooth-edged unit-mass trapezoid and its first two
+        # primitives. The translated differences are exact outside the shoulders.
+        w=.05*(right-left)
+        scale=right-left-w
+        def primitives(t):
+            z=np.clip(t,0,1)
+            h=np.maximum(t-1,0.)
+            first=2.5*z**4-3*z**5+z**6+h
+            second=.5*z**5-.5*z**6+z**7/7+.5*h+.5*h**2
+            return step5(z), first, second
+        a=primitives((x-left)/w);b=primitives((x-right+w)/w)
+        den=(a[0]-b[0])/scale
+        mass=w*(a[1]-b[1])/scale
+        M=w*w*(a[2]-b[2])/scale
+        mass=np.where(x>=right,1.,mass)
+        M=np.where(x>=right,x-(left+right)/2.,M)
+        return den,mass,M
+
     def at(self,x):
-        # v is positive in the original southward frame. x increases north.
-        L,m=self.L,self.m
-        q=(np.asarray(x)/L-m)/(1-2*m)
-        y=np.clip(q,0,1)
-        S=step5(y)
-        J=(1-2*m)*L*(2.5*y**4-3*y**5+y**6+np.maximum(q-1,0.))
-        p=self.p-self.v*np.asarray(x)-self.c*J
-        v=self.v+self.c*S
-        K=self.c*(30*y**2*(1-y)**2)/(L*(1-2*m)*p)
+        # x points north. Stored v is p_t in the original southward coordinate.
+        L=self.L
+        z=np.asarray(x)/L
+        first=self.density(z,self.m,.19)
+        last=self.density(z,.19,1-self.m)
+        n=self.negative
+        den,mass,M=(-n*a+(1+n)*b for a,b in zip(first,last,strict=True))
+        p=self.p-self.v*np.asarray(x)-self.c*L*M
+        v=self.v+self.c*mass
+        K=self.c*den/(L*p)
         return p,v,K
 
+    def spherical_crossing(self):
+        from scipy.optimize import brentq
+        def residual(x):
+            p,v,K=self.at(x)
+            return p*p*K+v*v-1
+        l=.19*self.L
+        h=(.19+.025*(1-self.m-.19))*self.L
+        if not residual(l)<0<residual(h):raise ArithmeticError('Unavailable receiving interval')
+        return brentq(residual,l,h,xtol=3e-15,rtol=1e-15)
 
 def state_jets(row):
     # X, outward-north X_s, X_ss as full sampled angular functions.
@@ -249,7 +279,7 @@ def continue_case(mesh, start, clock, cfg, out, prefix):
         a=w.reshape(mesh.n,14)[:,:2]
         return min(np.min(abs(a[:,0]))-.11, 12.-np.max(abs(a)))
     guard.terminal=True;guard.direction=-1
-    times=clock.L*np.unique(np.r_[np.linspace(0,1,cfg['radial_steps']+1),clock.m,1-clock.m])
+    times=np.unique(np.r_[clock.L*np.linspace(0,1,cfg['radial_steps']+1),clock.L*np.array([clock.m,.19,1-clock.m]),clock.spherical_crossing()])
     for left,right in zip(times[:-1],times[1:],strict=True):
         sol=solve_ivp(rhs,(left,right),y.ravel(),method='DOP853',rtol=2e-11,atol=3e-13,
                       events=guard,max_step=clock.L/80)
@@ -275,6 +305,8 @@ class Position:
         for d in range(3):
             jets[0,d]=(jets[0,d]+(-1)**d*swap(jets[0,d,mirror]))/2
         self.poly=BPoly.from_derivatives(self.s,list(jets))
+        self.center_projection_change=float(np.max(np.abs(jets[0]-state_jets(rows[0]))))
+        self.jets=jets
         self.rows=rows
 
     def evaluate(self,s,u):
@@ -414,7 +446,7 @@ def run_complete(mesh,rows,radial,clock,cfg,out,name,heights):
                 final_cap_six=seam_differences(edgej,donor),signed_equator_six=seam_differences(j0,reverse),
                 four_mark_lower_for_this_P=float(P*math.hypot(disk.curve(np.asarray([1.]))[1][0][0],
                                                            1-disk.curve(np.asarray([1.]))[0][0][0])),
-                definition=named(out,name+'-position',s=pos.s,jets=np.stack([state_jets(row) for row in rows]),
+                definition=named(out,name+'-position',s=pos.s,jets=pos.jets,center_projection_change=pos.center_projection_change,
                              bernstein=pos.poly.c,u=mesh.u,height=h,P=P,clock_length=L,blend=cfg['blend']),
                 held=named(out,name+'-held',s=stations,u=angles,p=p,XYZ=shell[0],first=geo['first'],
                            principal=geo['principal'],normal=geo['normal']))
@@ -456,12 +488,32 @@ def main():
                          true_rim=projected_shape(mesh,startrow),cases=[])
             doc['levels'].append(section);save()
             for j,L in enumerate(cfg['lengths']):
-                clock=Clock(startrow,L,cfg['flat_end_fraction']);name=f'level-{no}-case-{j}'
+                clock=Clock(startrow,L,cfg['flat_end_fraction'],cfg['negative_turns'][j]);name=f'level-{no}-case-{j}'
                 rows,stats,stop=continue_case(mesh,startrow,clock,cfg,out,name)
                 record=dict(length=L,raw_rows=len(rows),last=rows[-1][0],stopped=stop,
                             integrability_by_stage=stats,outer=full_archive(out,name+'-developed',mesh,rows))
                 section['cases'].append(record);save()
                 record['raw_same_position_audit']=raw_map_audit(mesh,startrow,rows,clock)
+                save()
+                target=clock.spherical_crossing()
+                hit=next((rr for rr in rows if abs(rr[0]-RULING_END-target)<2e-14),None)
+                p0,v0,K0=clock.at(target)
+                sample=clock.at(clock.L*np.linspace(0,1,4097))
+                record['signed_clock']=dict(negative_total_per_hemisphere=float(TAU*(1-startrow[2])*clock.negative),
+                        sampled_K_extrema=[float(np.min(sample[2])),float(np.max(sample[2]))],
+                        transition_to_any_positive_disk=dict(x=target,p=p0,K=K0,
+                             v_south=v0,p_derivative_toward_north_pole=-v0,
+                             cap_radius=1/math.sqrt(K0),angular_radius=math.acos(v0),
+                             acute=bool(v0>0),E_minus_one=p0*p0*K0+v0*v0-1,
+                             field_attained=bool(hit is not None)))
+                if hit is not None:
+                    record['registered_spherical_rim']=full_archive(out,name+'-positive-receiving-rim',mesh,[hit])
+                    T=hit[-1][:,5:8];e=hit[-1][:,8:11]
+                    Ar,Br=hit[-1][:,0],hit[-1][:,1]
+                    record['spherical_rim_independent_read']=dict(shape=projected_shape(mesh,hit),
+                        l_extrema=[float(np.min(1/Ar)),float(np.max(1/Ar))],
+                        m_extrema=[float(np.min(Br/Ar)),float(np.max(Br/Ar))],
+                        n_extrema=[float(np.min(K0*Ar+Br**2/Ar)),float(np.max(K0*Ar+Br**2/Ar))])
                 save()
                 key=str(j)
                 if key in firsts:
