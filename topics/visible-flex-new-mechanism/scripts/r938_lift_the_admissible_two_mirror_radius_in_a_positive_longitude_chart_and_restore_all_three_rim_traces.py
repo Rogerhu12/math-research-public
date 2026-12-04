@@ -154,6 +154,7 @@ class PhysicalGraph:
         charts=dict(minimum_longitude_derivative=float(np.min(angle_d)),minimum_graph_radius=float(np.min(R)),
                     minimum_fixed_azimuth_meridian_speed=float(np.min(np.linalg.norm(fixed_velocity,axis=-1))),
                     minimum_raw_chart_area_lower=float(np.min(R*angle_d*np.linalg.norm(fixed_velocity,axis=-1))))
+        if len(s)>1:self.last_chart=charts
         for i,sign in ((0,1),(1,-1)):
             end=0 if i==0 else self.L;d=sign*(s-end);inside=(d>=0)&(d<=self.cut)
             if not inside.any():continue
