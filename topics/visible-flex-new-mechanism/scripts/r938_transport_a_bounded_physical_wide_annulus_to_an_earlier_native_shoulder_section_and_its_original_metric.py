@@ -18,6 +18,7 @@ def trace_table(samples,L,index,strip):
     u=samples['u'];t=samples['t'];F=samples['jets'];n=len(u)
     if n%2 or not np.allclose(u,2*np.pi*np.arange(n)/n,rtol=0,atol=3e-14):
         raise ValueError('Not the registered uniform full material circle')
+    if not 2<=index<len(t)-1 or not 0<L*strip<t[index]-t[index-2]:raise ValueError('Native cut lacks its full lower material collar')
     ids=np.arange(index-2,index+2)
     def four(v):
         a=np.fft.rfft(v,axis=0)/n;a[1:(-1 if n%2==0 else None)]*=2
@@ -148,13 +149,13 @@ class Edges:
         if side:
             a=cut+(1-ar(tt))*L/S;p=S*a.sin();jets=[p,-L*a.cos(),-p*(L/S)**2]
         else:
-            p,v,n=self.original(Fraction(float(self.t0))+tt*Fraction(float(self.L)))
+            p,v,n=self.original(Fraction(self.t0)+tt*Fraction(float(self.L)))
             jets=[p,L*v,L**2*n]
         return [1/L**2,zero,zero],jets
     def read(self,t,side):
         return np.full_like(t,1/self.L**2),np.array([float(self.jets(v,side)[1][0].mid()) for v in t])
     def outside(self,lo,hi,kmax):
-        ar=native.aq;L=Fraction(float(self.L));base=Fraction(float(self.t0));limit=base+Fraction(float(lo))*L
+        ar=native.aq;L=Fraction(float(self.L));base=Fraction(self.t0);limit=base+Fraction(float(lo))*L
         cuts=sorted({base,limit,*[q for q in self.mer.joins if base<q<limit]})
         upper=max(abs(self.mer.vdd(a,b)[1]) for a,b in zip(cuts,cuts[1:]))
         # p >= 1 because the true original velocity is nonnegative on this entire native shoulder.
