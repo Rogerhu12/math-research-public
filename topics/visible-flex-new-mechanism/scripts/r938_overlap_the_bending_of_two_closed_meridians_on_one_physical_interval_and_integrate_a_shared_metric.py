@@ -18,18 +18,17 @@ def support(tensor,a,b):
     return np.where((tensor>=a)&(tensor<=b),1.,np.maximum(np.cos(tensor-a),np.cos(tensor-b)))
 def choose(theta,D,R,B,A,C,k,angles):
     w=C-A;minimum=k/B
-    flags={}
     def get(y):
         alpha,n=y;beta=alpha+n*w
         left=A-alpha/B;right=R-C-(theta-beta)/B
-        wrong=max(0.,-alpha,beta-theta,-left,-right,minimum*1.018-n,n-B*.998)
+        wrong=max(0.,.001-alpha,beta-theta+.001,-left,-right,minimum*1.018-n,n-B*.998)
         if wrong:return -2-wrong
         cost=I(0.,theta)/B+(1/n-1/B)*I(alpha,beta)
         margin=left*support(angles,0.,alpha)+right*support(angles,beta,theta)-T(angles)@(D-cost)
         return float(np.min(margin))
     best=(-1e10,None)
     for n in np.linspace(minimum*1.019,min(B*.996,theta/w*.996),12):
-        lo=max(0.,theta-n*w-B*(R-C));hi=min(theta-n*w,B*A)
+        lo=max(.00101,theta-n*w-B*(R-C));hi=min(theta-n*w-.00101,B*A)
         if lo>=hi:continue
         for a in np.linspace(lo,hi,23):
             gap=get([a,n])
@@ -107,7 +106,7 @@ def read_axis(axis,s):
 def moment_clock(axes,R,Pj,v,ell,H,A,C,k,order):
     # Work directly in physical rho. The linear two-moment correction is applied to -P''.
     s=np.unique(np.r_[np.linspace(0,R,order+1),A,C,*[a['A'] for a in axes],*[a['C'] for a in axes]])
-    a,A0,C0,c=axes[0]['A'],A,C,axes[0]['C']
+    a,c=axes[0]['A'],axes[0]['C']
     vec=lambda y:np.clip(y,0.,1.)**3*(10-15*np.clip(y,0.,1.)+6*np.clip(y,0.,1.)**2)
     w=C-A;kr=np.sqrt(k)
     def p0(t):
