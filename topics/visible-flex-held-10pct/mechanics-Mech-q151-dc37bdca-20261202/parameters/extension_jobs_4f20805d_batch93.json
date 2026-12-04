@@ -1,0 +1,50 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Measure the enlarged pressure field at the actual 80-degree held state and independently recover both fixed-thickness reaction roots in the common augmented material space.",
+  "jobs": [
+    {
+      "name": "contact-H060-fixed-out80-signed-G5-4096-two-pressure-radii",
+      "script": "contact_H060_pressure36_add_second_radius_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_pressure36_second_radius_measured_4096_4f20805d.json",
+        "--plan-sha256",
+        "aa34bef3a125a87c3e562182b827690f4e85ad6fe1ac1c4962a263a2cfdf67f4",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots",
+      "script": "fold_actual_h005_common_material_roots_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_original64_h005_M9_common_material_roots_4f20805d.json",
+        "--request-sha",
+        "f60b289249663cc67cd5d433a880f1717a802158f33117c60d4a471e3c223fde",
+        "--minutes",
+        "273"
+      ]
+    }
+  ],
+  "source_parameters": [
+    "parameters/contact_H060_pressure36_second_radius_measured_4096_4f20805d.json",
+    "parameters/fold_actual_original64_h005_M9_common_material_roots_4f20805d.json"
+  ]
+}

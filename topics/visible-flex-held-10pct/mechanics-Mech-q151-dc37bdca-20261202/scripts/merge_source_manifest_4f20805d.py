@@ -172,6 +172,8 @@ RECEIPTS = (
      ('batch91_four_H150_fixed_amplitude_curve_coverage', 'batch91_synchronous_same_control_and_source_geometry')),
     ('extension_progress98_measured_phase_loading_and_wider_spaces_4f20805d.json', '31f4ddb678fb715ec67769fcfe2e470e73db4a43cc5e6eeeb781c6eedce40532',
      ('batch92_measured_canonical_phase_histories', 'batch92_measured_source_stationarity_and_material_enrichments')),
+    ('extension_progress99_phase_space_comparison_and_common_roots_4f20805d.json', '2f666ade4b6d4351d0b3943d032d91d7aaf14ec060030b2f9d55980664f5c702',
+     ('batch93_actual_same_control_phase_comparison', 'batch93_wider_meridian_and_two_measured_parents')),
 )
 
 

@@ -1,0 +1,10 @@
+{
+  "case": "H150-measured-h010-three-h040-full90-broad-meridian-actual-relaxation",
+  "run_id": 47304670579,
+  "job_id": 144944597239,
+  "producer": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+  "manifest_sha256": "9fb13ccfebce790163bba6b1f74f1b2ad5490260852f99c4e6cb66224cacb215",
+  "summary_sha256": "8200a19aaf78efe31f341e0f61fd78d962bacbddffeea9d213bef9b95377c028",
+  "artifact_id": 15827896670,
+  "zip_sha256": "ea727c9f534ffeb4db51b37074b87c3819deb853ea65e224197b78e1b9355cef"
+}

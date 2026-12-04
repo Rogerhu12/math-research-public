@@ -1,0 +1,71 @@
+{
+  "h_mm": 0.005,
+  "K": 65,
+  "M": 9,
+  "angle_deg": 90,
+  "original_control_nq_nt": [
+    64,
+    128
+  ],
+  "source_stage_orders": [
+    3,
+    5
+  ],
+  "independent_phase_labels": [
+    5,
+    10,
+    20,
+    25,
+    35,
+    40,
+    50,
+    55,
+    65,
+    70,
+    80,
+    85,
+    95,
+    100,
+    110,
+    115,
+    125,
+    130,
+    140,
+    145,
+    155,
+    160,
+    170,
+    175
+  ],
+  "screen_request": [
+    "parameters/fold_actual_h005_a90_M7_M9_all_F5_material_work_4f20805d.json",
+    "89e4eab712a8785e7948010e8b8dbca39d9477f2edbe85e7402a57aca3e6e22d"
+  ],
+  "material_work": {
+    "producer": "47303600032/1/fold-a90-h005-K65-M7-embedded-M9-both-fields-all-F5-material-work/15826002714/a0f18930c4ddef1cc83feb884b9a994491af91000b01dc97d9121c99c51913e6",
+    "manifest_sha256": "8da8dae321cef64b1e2ac6789a34d09469092a2c3a07c82d68481d0743a8f1f5",
+    "members": {
+      "thin_wall_F5_material_screen.json": "f2b6d169787350794adc1a5b215160c887fd2e18c65b505703b285ffef1bd4c6",
+      "phase_chart.json": "8a7110794d6d040b5bf42102a449df89ede33da6524a6b5e86d8421edd053ace",
+      "phase_natural_coordinates.npz": "65c48b03ab85b5a0fb5ce32feac4b082faa718bf34e53cb2cac70d4eae3cc975",
+      "work_prefixes/1dd2778d700b8751a8ea8d9b5fb18a4b793183a79d8a9ff3b094e3cb04a9f6f2/G3_physical_work.npz": "cfd16a4eefeec1504dee7b4cac52fba51afe571ee534a6f4d6ffb9666fed6a63",
+      "work_prefixes/c32aab74c0c4b8c872fcbbf4c60e8a8808ebba5da558302a36787943fe4ae852/G5_physical_work.npz": "f2d57ef26bc3b483dab96ff9a2ce37879d28a4faa0c278c3a1851c1766fec633"
+    }
+  },
+  "operators": {
+    "scripts/fold_measured_24_material_space_4f20805d.py": "a20bf6b339c99a0a7be893a084d069d00400983869615482bce7dab433ffdfeb",
+    "scripts/fold_actual_h005_common_material_roots_4f20805d.py": "f95fd83c7e1b43061a6b937b8b5713c64baa87fea760b2f57ad40dc8d1aa31fe",
+    "scripts/fold_a90_h005_actual_F5_phase_screen_4f20805d.py": "f49ea168921f026f27d5cbe8fb75103bd170a8730df152dce209cde3bc5a311f",
+    "scripts/fold_actual_64ring_M7_wall_phase_inputs_4f20805d.py": "98d8634a3f70ff2a9a8c42ef3cd5a65f7adab3fca0b0eebac7fb308922d81f49",
+    "scripts/fold_true_material_phase_directions_4f20805d.py": "16e85148bbc79088562b46e8cd8774edd6232530279125d79c9387aa94150e48",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_inner_relax_4f20805d.py": "8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076",
+    "scripts/fold_source_center_4f20805d.py": "b01497553dac953e8d110e79e8a05e7f36099dc0ab5de1224d32d122743a9c4d",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/fold_source_derivatives_4f20805d.py": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a",
+    "scripts/fold_K65_actual_side_brackets_4f20805d.py": "e14de5e9559abc7ae8983f4ad132dc6e9d272a5556ac5f45c453a83dbf6f52b9",
+    "scripts/amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2"
+  }
+}

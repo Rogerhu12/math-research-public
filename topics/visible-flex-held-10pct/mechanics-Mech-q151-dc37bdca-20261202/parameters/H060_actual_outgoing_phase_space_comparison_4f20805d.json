@@ -1,0 +1,38 @@
+{
+  "schema": "measured-H060-two-material-phase-spaces",
+  "sources": [
+    {
+      "path": "results/runs/47133821200/extension-1-H060-L2-true-A-forward-phase-5-10-15/output/path_segment_summary.json",
+      "bytes": 2872,
+      "sha256": "2566a3c8da57d2d8608f6792cbc05c100fc50a68e1a7b9a6bbbcdc7b869c1e28"
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-H060-actual-L2-return-135-to-zero-and-three-meetings/output/actual_phase_cycle_5deg.csv",
+      "bytes": 21308,
+      "sha256": "bcb077626093264e4fdc4dcbce3c75cb5e66ba268c360b6aa9c3369b794b7b00"
+    },
+    {
+      "path": "results/H060_canonical_two_actual_prefixes_received_4f20805d.json",
+      "bytes": 24539,
+      "sha256": "86f09e5758f61a673be1d8c2a5c72fdb1f7eed010261947f4ac36613eb5a948e"
+    },
+    {
+      "path": "results/runs/47133821200/extension-1-H060-L2-true-A-forward-phase-5-10-15/output/points/phase_forward_from_A_a5/source_result.json",
+      "bytes": 7222,
+      "sha256": "4fa5bf3ed17c50b99b0ebde5ac0b79d795ee11fd014640c4527629b1099df1f1"
+    },
+    {
+      "path": "results/runs/47133821200/extension-1-H060-L2-true-A-forward-phase-5-10-15/output/points/phase_forward_from_A_a10/source_result.json",
+      "bytes": 7533,
+      "sha256": "e1f1cf91724cdcdc108ba79f2d7936a178aea60989a28b7a7b237adc3f66d4b3"
+    },
+    {
+      "path": "results/runs/47133821200/extension-1-H060-L2-true-A-forward-phase-5-10-15/output/points/phase_forward_from_A_a15/source_result.json",
+      "bytes": 7509,
+      "sha256": "9d662e5ddb93c7bfb6cf183d6c7803d4e43be1154d4ae930e2e825912de9a214"
+    }
+  ],
+  "legacy_case": "results/runs/47133821200/extension-1-H060-L2-true-A-forward-phase-5-10-15/output/",
+  "legacy_complete": "results/runs/47168598134/extension-1-H060-actual-L2-return-135-to-zero-and-three-meetings/output/actual_phase_cycle_5deg.csv",
+  "canonical_received": "results/H060_canonical_two_actual_prefixes_received_4f20805d.json"
+}

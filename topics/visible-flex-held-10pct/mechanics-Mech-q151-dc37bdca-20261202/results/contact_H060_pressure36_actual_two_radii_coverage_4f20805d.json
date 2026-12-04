@@ -1,0 +1,202 @@
+{
+  "source": {
+    "run": "47284809603",
+    "case": "contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096",
+    "source_sha": "00a730a1163952ec453afd8e64f145efa4cb32b7",
+    "job_id": 144878846245,
+    "receipt_path": "results/runs/47284809603/extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096/run.json",
+    "receipt_sha256": "c0c371b25efd49f906bb30610ef8035180ee6b5b9a04ee775581b33c15f66101",
+    "artifact_id": 15825109545,
+    "zip_bytes": 186001,
+    "zip_sha256": "87862e001a46d32267cd89eed26499aa67698d07fc838632e7b7113d36c4cc86",
+    "producer_sha256": "5fbdc204d960bb569bb779dd5cb2c426c663a29f85515f0ca95622c0246f42cc",
+    "plan_sha256": "7038a02dc340ec52d50581c6e59dc290602fbbbe15cf19ebe048aaf0eef0873a",
+    "summary_sha256": "eec666c7707c8f48f136465e10acb1a17f18e0fdb6e76d054588b34ddda9aef0"
+  },
+  "x_sha256": "9d3e35aa7af5eb7d41887ec33fe7b41dbdb6c9d71d6670edf3d34cac3cf11fa6",
+  "source_patch_count": 2,
+  "target_patch_count": 4,
+  "new_patches": [
+    {
+      "g_sigma_sigma": 3706.4568666080777,
+      "g_sigma_u": 3.194132666310215e-08,
+      "g_u_u": 3706.457360321634,
+      "label": "plus",
+      "radius_mm": 2.761675283160315,
+      "radius_to_equivalent_active_disk": 3.0,
+      "sigma0": -0.0018712991071635238,
+      "sigma_bound": 0.04536209855647678,
+      "source_peak": {
+        "chart": "shoulder",
+        "q": 0.0018712991071635238,
+        "side": -1,
+        "u": 0.2045307717180855
+      },
+      "u0": 0.2045307717180855
+    },
+    {
+      "g_sigma_sigma": 3706.4568666080777,
+      "g_sigma_u": 3.19427643464079e-08,
+      "g_u_u": 3706.457360321634,
+      "label": "minus",
+      "radius_mm": 2.761675283160315,
+      "radius_to_equivalent_active_disk": 3.0,
+      "sigma0": -0.0018712991071635238,
+      "sigma_bound": 0.04536209855647678,
+      "source_peak": {
+        "chart": "shoulder",
+        "q": 0.0018712991071635238,
+        "side": -1,
+        "u": 3.3461234253078787
+      },
+      "u0": 3.3461234253078787
+    }
+  ],
+  "extrema": {
+    "middle_min": {
+      "source": {
+        "strain": -0.0013439575899711516,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0,
+        "u_rad": 0.20555342557667594,
+        "sample": "hotspot zoom 1"
+      },
+      "nearest_current_midsurface_chord_mm": 0.130071990891158,
+      "old_window_value": [
+        0.9961413869243668,
+        0.0
+      ],
+      "new_window_value": [
+        0.9911892225508703,
+        0.0
+      ]
+    },
+    "middle_max": {
+      "source": {
+        "strain": 0.003392819946013785,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.03333388557228499,
+        "u_rad": 3.3463790887725264,
+        "sample": "hotspot zoom 2"
+      },
+      "nearest_current_midsurface_chord_mm": 1.9203828538001342,
+      "old_window_value": [
+        0.0,
+        0.3889110338681828
+      ],
+      "new_window_value": [
+        0.0,
+        0.07250199114876177
+      ]
+    },
+    "exterior_min": {
+      "source": {
+        "strain": -0.015469714744608017,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.001597031094767453,
+        "u_rad": 0.20325245439484746,
+        "sample": "hotspot zoom 2"
+      },
+      "nearest_current_midsurface_chord_mm": 0.07950299771724338,
+      "old_window_value": [
+        0.9985483347632658,
+        0.0
+      ],
+      "new_window_value": [
+        0.9966813960123573,
+        0.0
+      ]
+    },
+    "exterior_max": {
+      "source": {
+        "strain": 0.008934607829289426,
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.23293912366972755,
+        "u_rad": 1.9305148215540795,
+        "sample": "hotspot zoom 2"
+      },
+      "nearest_current_midsurface_chord_mm": 79.84311100887138,
+      "old_window_value": [
+        0.0,
+        0.0
+      ],
+      "new_window_value": [
+        0.0,
+        0.0
+      ]
+    },
+    "interior_min": {
+      "source": {
+        "strain": -0.008240794735968756,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.2860344953836231,
+        "u_rad": 1.7863206274928292,
+        "sample": "hotspot zoom 2"
+      },
+      "nearest_current_midsurface_chord_mm": 85.85521148846512,
+      "old_window_value": [
+        0.0,
+        0.0
+      ],
+      "new_window_value": [
+        0.0,
+        0.0
+      ]
+    },
+    "interior_max": {
+      "source": {
+        "strain": 0.01852272692275352,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.006587162047203517,
+        "u_rad": 0.20401944478879028,
+        "sample": "hotspot zoom 2"
+      },
+      "nearest_current_midsurface_chord_mm": 0.28958239043289835,
+      "old_window_value": [
+        0.9810170635053951,
+        0.0
+      ],
+      "new_window_value": [
+        0.9569728868456556,
+        0.0
+      ]
+    }
+  },
+  "normalized_five_jet_native_design_singular_values": [
+    1.8060789927370635,
+    1.8060789927370542,
+    1.547568213467834,
+    1.5475682134678306,
+    1.2052033144007546,
+    1.2052033144007526,
+    1.1029303376595327,
+    1.1029303376595296,
+    0.9914448400260198,
+    0.9914448400260188,
+    0.9683450810621639,
+    0.9683450810621549,
+    0.8278900899713189,
+    0.8278900899713104,
+    0.6867483127382078,
+    0.6867483127382068,
+    0.4785515489958298,
+    0.4785515489958285,
+    0.4287702918804713,
+    0.42877029188047033,
+    0.4073748198145012,
+    0.4073748198145012,
+    0.1328564370593008,
+    0.13285643705929975
+  ],
+  "source_physical_shell": 4155,
+  "target_physical_shell": 4191,
+  "source_allowed": 4149,
+  "target_allowed": 4185,
+  "scope": "The design uses the old native shoulder nodes and dimensionless material derivatives. The added source virtual work, coupled Koiter metric, updated equilibrium, and all-domain surface peaks are measured separately."
+}

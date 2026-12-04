@@ -572,3 +572,7 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 ### 2026-12-04 17:45（Asia/Taipei） 第92批，实际方位步进、薄壁井鞍和手持源收敛
 
 第91批主干 `19df9197f2969b4d5c49a10fda0987bb714a2db1` 于09:34:14.264379 UTC推入，三项请求见[第97次运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47307763421)。第81次运行的0.6 mm两条方位去程分别保留0–15°和0–7.5°的实平衡，各从自己的未完步继续。90°原64环受限M9折点已由两源返回；厚.005 mm的M7井、鞍放宽材料与周向位移后均出现可辨下降。手持去80°的4096角积分已由同场2048复核，返310°沿已保存2960维空间继续校正。[两条实际去程](results/H060_canonical_two_actual_prefixes_received_4f20805d.json) · [薄壳三项实收](results/original64_material_work_M9_and_W1_received_4f20805d.json) · [请求](parameters/extension_jobs_4f20805d_batch92.json)。
+
+### 2026-12-04 17:53（Asia/Taipei） 第93批，同角实去程与局部位移扩展
+
+第92批主干 `4f577c699336f5b9d6ffafd817cc7d93b0000c7e` 于09:46:28.016701 UTC推入，[第98次运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47309669649)。以五个实际数据文件和旧74点表核两种材料位移字典的共同0–15°去程，独立生成两次图和数字并逐字比对。宽肩四个实场均通过两种源驻点。新作业分别取0.6 mm固定去80°的实际4096源平衡和.005 mm的实际井鞍父场。[共同角的源记录](results/H060_measured_early_phase_spaces_4f20805d.json) · [宽肩实测](results/four_measured_outer_wide_received_4f20805d.json) · [本批请求](parameters/extension_jobs_4f20805d_batch93.json)。

@@ -905,3 +905,7 @@ D150壁厚0.6 mm的缩尺系数为0.8268001397202，H150几何对应壁厚0.7256
 两个0.6 mm历程从不同的第81次运行工件读取各自原控制序列、位移场和未完迭代，沿原角步续算。0.6 mm五个定幅半幅态的材料虚功则从五个原位移场出发，在同一组材料坐标上对振幅、正交幅及刚体规范作投影，用两套位移字典读余力，并核独立G5源的正负有限步能差。手持返310°载入已保存的七行约束与全部2960个容许方向，核旧解和新增576方向的实际余力，再求G5平衡。
 
 [两条方位路径](results/H060_canonical_two_actual_prefixes_received_4f20805d.json) · [4096角积分](results/contact_H060_pressure36_actual_4096_endpoint_4f20805d.json) · [返310°源矩阵和余力](results/contact_H080_sync_return310_M20_measured_frame_recovery_4f20805d.json) · [逐项入口及校验码](parameters/extension_jobs_4f20805d_batch92.json)。
+
+### 11.106 第93批，相同控制角的位移空间及同厚井鞍
+
+复现早期去程比较时，以相同0.6 mm厚度各自的A为起点，逐一核5°、10°、15°的真实前驱、源记录和G5分项。在报告图中另画2.5°步进实到的点。薄壳的.005 mm井、鞍沿各自受限M7场进入同一扩大空间。保留M9全部原位移及24个可辨材料方向，分别求径向反力根并检查固定截面和径向型别。固定去80°为第二压区半径增加36个容许方向，保留第一半径及原全局场。[图表程序](scripts/compare_H060_measured_phase_spaces_4f20805d.py) · [请求及参数](parameters/extension_jobs_4f20805d_batch93.json)。

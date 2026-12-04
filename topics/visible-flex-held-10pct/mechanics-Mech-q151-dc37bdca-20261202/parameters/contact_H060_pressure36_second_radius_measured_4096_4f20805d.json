@@ -1,0 +1,98 @@
+{
+  "schema": "q151-h060-two-radius-displacement-space-on-actual-G5-4096-v1",
+  "parent": "parameters/contact_H060_pressure36_actual_4096_endpoint_4f20805d.json",
+  "parent_sha256": "1f544905e1f9ae84ae4bbd97ca6cdb3fa5c62ac0afd15cf7f3bdaf879fd2a77a",
+  "angular_plan": "parameters/contact_H060_fixed_out80_pressure36_actual_4096_4f20805d.json",
+  "angular_plan_sha256": "7038a02dc340ec52d50581c6e59dc290602fbbbe15cf19ebe048aaf0eef0873a",
+  "coverage": "results/contact_H060_pressure36_actual_two_radii_coverage_4f20805d.json",
+  "coverage_sha256": "ef77c27ecf14a471262a8c3310c9028999aabe22d3f71da299bcbcfac3752cb3",
+  "radius_factor": 3.0,
+  "patches": [
+    {
+      "g_sigma_sigma": 3706.4568666080777,
+      "g_sigma_u": 3.194132666310215e-08,
+      "g_u_u": 3706.457360321634,
+      "label": "plus",
+      "radius_mm": 4.177047393684285,
+      "radius_to_equivalent_active_disk": 5.0,
+      "sigma0": -0.0018712991071635238,
+      "sigma_bound": 0.06861039627024888,
+      "source_peak": {
+        "chart": "shoulder",
+        "q": 0.0018712991071635238,
+        "side": -1,
+        "u": 0.2045307717180855
+      },
+      "u0": 0.2045307717180855
+    },
+    {
+      "g_sigma_sigma": 3706.4568666080777,
+      "g_sigma_u": 3.19427643464079e-08,
+      "g_u_u": 3706.457360321634,
+      "label": "minus",
+      "radius_mm": 4.177047393684285,
+      "radius_to_equivalent_active_disk": 5.0,
+      "sigma0": -0.0018712991071635238,
+      "sigma_bound": 0.06861039627024888,
+      "source_peak": {
+        "chart": "shoulder",
+        "q": 0.0018712991071635238,
+        "side": -1,
+        "u": 3.3461234253078787
+      },
+      "u0": 3.3461234253078787
+    },
+    {
+      "g_sigma_sigma": 3706.4568666080777,
+      "g_sigma_u": 3.194132666310215e-08,
+      "g_u_u": 3706.457360321634,
+      "label": "plus",
+      "radius_mm": 2.761675283160315,
+      "radius_to_equivalent_active_disk": 3.0,
+      "sigma0": -0.0018712991071635238,
+      "sigma_bound": 0.04536209855647678,
+      "source_peak": {
+        "chart": "shoulder",
+        "q": 0.0018712991071635238,
+        "side": -1,
+        "u": 0.2045307717180855
+      },
+      "u0": 0.2045307717180855
+    },
+    {
+      "g_sigma_sigma": 3706.4568666080777,
+      "g_sigma_u": 3.19427643464079e-08,
+      "g_u_u": 3706.457360321634,
+      "label": "minus",
+      "radius_mm": 2.761675283160315,
+      "radius_to_equivalent_active_disk": 3.0,
+      "sigma0": -0.0018712991071635238,
+      "sigma_bound": 0.04536209855647678,
+      "source_peak": {
+        "chart": "shoulder",
+        "q": 0.0018712991071635238,
+        "side": -1,
+        "u": 3.3461234253078787
+      },
+      "u0": 3.3461234253078787
+    }
+  ],
+  "implementation": {
+    "contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
+    "contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+    "contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "contact_footprint_source_tangent_4f20805d.py": "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a",
+    "contact_held_material_equator_4f20805d.py": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2",
+    "contact_source_higher_angular_terminal_4f20805d.py": "ff1c7704c61595a9e029bf38a6fc38ef389d9d68277b60a0656e199c0695de94",
+    "contact_material_shoulder_moments_4f20805d.py": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_footprint_reference_metric_4f20805d.py": "b29c244b2b0ef31f37db0d67551f2ef165617b61c69fa25b51680d3ad2cf64d3",
+    "contact_held_peak_material_locations_4f20805d.py": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+    "contact_H060_pressure_nested_radii_4f20805d.py": "0ed5cd3e1ba4a62aad1ed1186e48914878a3d04e9a048ca1be9b4c59ca659a88",
+    "contact_H060_pressure36_4096_terminal_4f20805d.py": "c387a9ce1a347e85bd36db2d3d751aa27cd9cdb195f8c6398d894c2d00173ad2",
+    "contact_H060_pressure36_two_rule_correction_4f20805d.py": "5fbdc204d960bb569bb779dd5cb2c426c663a29f85515f0ca95622c0246f42cc",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091"
+  },
+  "conditional_correction": "Same 4096-angle material rule. Retain all 4149 measured parent coordinates and both zero finger travels. Measure 36 added directions and correct if the larger chart is nonstationary."
+}
