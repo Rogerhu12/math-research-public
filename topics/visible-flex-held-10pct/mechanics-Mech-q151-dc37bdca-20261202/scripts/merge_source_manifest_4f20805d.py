@@ -120,6 +120,8 @@ RECEIPTS = (
      ('batch65_true_held_fine_penalty_and_returning_K20', 'batch65_true_highest_controlled_spectra_in_three_F15_fields', 'batch65_true_fixed_h005_K65_to_K81_and_other_source_axes', 'batch65_signed_sources_and_registered_requests')),
     ('extension_progress72_measured_contact_axes_fold_and_path_segments_4f20805d.json', '54b862fbdb16d455e7facbb33593765914528f598c2a466e886c5ee8bcf1acc7',
      ('batch66_measured_penalty_pad_radial_and_synchronous_responses', 'batch66_measured_90_original64_M7_fold_and_successor', 'batch66_measured_positive_amplitudes_and_three_membrane_peaks', 'batch66_first_phase_diagnostic_and_near_zero_resolution', 'batch66_nine_registered_requests')),
+    ('extension_progress73_canonical_frame_replay_and_selected_membrane_peaks_4f20805d.json', '30d6c4d2fa36cbabf18c4b28278d7b1fe36b21ec4bf0e681eff9964db58f1b9a',
+     ('batch67_canonical_material_frame_and_first_physical_point', 'batch67_measured_two_spring_angular_successor_and_synchronous_readback', 'batch67_measured_108_fixed_fields_and_two_wall_roots', 'batch67_registered_requests')),
 )
 
 

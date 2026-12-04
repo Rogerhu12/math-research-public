@@ -1,0 +1,23 @@
+{
+  "name": "contact-H040-soft-out270-K24-M8-to-M12-on-fine-pads",
+  "script": "contact_soft_K24_M8_M12_same_fine_grid_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H040_soft_out270_K24_M8_M12_on_fine_pads_4f20805d.json",
+    "--plan-sha256",
+    "001f0299807432f8c2544e48cb6d1be56cda1581fa5a03dc84cad988c90dee42",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4",
+    "--compare-signed-h8-histories"
+  ]
+}
