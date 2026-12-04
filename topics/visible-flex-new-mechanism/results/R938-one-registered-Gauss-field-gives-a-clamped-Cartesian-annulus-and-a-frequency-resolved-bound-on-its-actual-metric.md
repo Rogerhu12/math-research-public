@@ -62,3 +62,34 @@ Its absolute integral in $z$ is $1/k^2$. The corresponding first $y$ derivative 
 Let $\delta$ be the square root of the sum of squares of the two right sides of (2), divided by $p_-$. At every point the complete normalized Gram error of $\widehat X$ is at most $2\delta+\delta^2$, since $(a/P,b_1/P)$ is an orthonormal pair and the operator error of the two columns is at most $\delta$. With $\sum_{k\ge1}M_k<\infty$ the second-derivative terms of the corrections converge absolutely: $|h_{i,k}''|\le(2\|\chi'\|_\infty+\|\chi''\|_\infty)/w_k$, and the mixed and angular second terms have the same $O(M_k)$ scaling. The Neumann equation bounds $W''_k$ by $2M_k$. Smooth angular fields with uniformly bounded angular derivatives of the required orders satisfy these hypotheses. Radial piecewise smooth fields that match with the stated derivatives give the same formulas by integration across the joins.
 
 For the actual repaired material, the true metric, both end frames and both end curves enter before computing $F$ and $c_*$. This provides a complete physical trial even when its metric error is large. If $F=0$ and the preferred translation is allowed, the construction gives the exact induced metric. In that case $A$ is symmetric and $s_1$ is the maximum absolute principal curvature. Spatial embedding, diameter, and the full ordered normal-ball inequalities still require the actual position. Uniform bounds for the true curl, two jets, geometry and fixed mark are needed for a completed family; no such global numerical bounds are claimed for either of the previously returned Poisson bodies.
+
+## Changing the reconstructed position on the same material
+
+The inverse longitude supplies a direct control for the next Cartesian reconstruction. At fixed $(y,\Theta)$ choose a smooth $2\pi$-periodic displacement $w$. Require $w=0$ on the two end collars and put
+$$
+ M(y,\Theta)=\int_0^y t'(\xi)w(\xi,\Theta)\,d\xi,\qquad
+ M(T,\Theta)=0 .
+$$
+The following identities hold at any finite amplitude for which $j+w_\Theta>0$ and $|Z+M_\Theta|<1$:
+$$
+ \bar u=u+w,\qquad \bar j=j+w_\Theta,\qquad
+ \bar Z=Z+M_\Theta,\qquad \bar\phi=\phi+t w-M .                              \tag{3}
+$$
+Indeed $\bar Z_y=t_y\bar j$ and $d(tw-M)=t\,dw-M_\Theta\,d\Theta$. Thus $d\bar\phi=t\,d\bar u-\bar Z\,d\Theta$. All four quantities agree with their original values on both collars. This preserves the full registered Gauss data, tangent frames and metric used in (1). The physical Cartesian field obtained by (1) changes throughout the free ring. In a finite linear combination of controls the two displayed strict inequalities are convex in their coefficients. Product controls $f(y)g(\Theta)$ are available for any periodic angular function $g$ by choosing compact radial $f$ with $\int_0^T t' f=0$. This formulation remains regular at each zero of $t'$.
+
+Conversely consider a candidate with the same longitude chart, material and end registrations, in the same real lifts of $u$ and the parallel-frame angle on both collars. Its actual difference in inverse labels is $w$. The two area identities and the actual left collar give its unique height difference $M_\Theta$. The frame equation and initial frame give its unique angle difference $tw-M$. Right collar agreement in the chosen lifts then gives $M(T,\Theta)=0$. Thus searching these controls includes every direction field and frame in this registered component for which the common longitude chart stays valid. Other lifts may be treated separately.
+
+For a computation one can differentiate material Fourier moments on the old longitude grid as well. For any scalar or vector field $A$ define $A_k=\langle j A\exp(-iku)\rangle_\Theta$. Differentiation of (3) at zero amplitude yields
+$$
+ \delta A_k=\left\langle
+  [j\,\delta A+(w_\Theta-ikjw)A]\exp(-iku)
+ \right\rangle_\Theta,                                                       \tag{4}
+$$
+where $\delta A$ on the right is evaluated at fixed longitude. This formula applies to both frame columns, the world curl and the world divergence. Their variations can be passed through the same linear Poisson solve and end correction. Finite trials still use (3), the changed material labels and the actual reconstructed Cartesian surface.
+
+For the angularly constant subfamily $u=c+J$ with $J$ and $Z$ fixed, a smaller radial calculation is available. Write $b=(1-Z^2)^{1/2}$, $A=b\cos\phi+(Z_\Theta/b)\sin\phi$ and $B=-b\sin\phi+(Z_\Theta/b)\cos\phi$. Then
+$$
+ \frac{F\cdot N}{P}=\frac{B+(c'+J_y)A}{j}
+             -\frac{t_yj}{b}\sin\phi .
+$$
+At each radial station with $\phi=tJ-W_0+\phi_0$, the true angular mean of its square is a nonnegative quadratic in $c'$, with angular weight $j\,d\Theta/(2\pi)$. The coupling between radial stations is just $\phi_0'=tc'$ and the two integrated end registrations of $c$ and $\phi_0$. This provides a low-dimensional spatial proposal before changing $j$ itself. Neither this quadratic nor the convex admissibility conditions in (3) bound the curvature or reach of the reconstructed surface.
