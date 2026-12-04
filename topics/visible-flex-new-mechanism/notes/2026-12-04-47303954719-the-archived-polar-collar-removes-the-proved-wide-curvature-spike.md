@@ -51,7 +51,7 @@ All fifteen amplitudes have separate objective vectors in the official summary. 
 
 Grid 3 covers the complete angular circle and samples five interior fractions of every original cell near the two boundaries. The largest new principal-curvature magnitude on that grid occurs at index 188, 129 in material coordinates. All six reads are finite. The signed graph calculation covers the full canonical annulus and proves azimuth determinant at least 0.15238744580089922, flow determinant at least 0.11113051888989513, and enclosing radius at most 1.5299446922582869. A graph certificate establishes neither the required global reach nor the full metric tolerance.
 
-The direction-independent total-area deficit is at least 0.1409464 at tolerance $10^{-6}$. Among 528 target bands, the largest capacity deficit is 0.22255058, and the largest empty radial coordinate window has width 0.09434659. These conclusions apply to the accepted physical world with the two registered rims. Both the wider enclosing-ball branch and earlier small-penetration branch remain in the preceding archives.
+The direction-independent total-area deficit is at least 0.1409463 at tolerance $10^{-6}$. Among 528 target bands, the largest capacity deficit is 0.22255058, and the largest empty radial coordinate window has width 0.09434659. These conclusions apply to the accepted physical world with the two registered rims. Both the wider enclosing-ball branch and earlier small-penetration branch remain in the preceding archives.
 
 ## Reproducible state
 
