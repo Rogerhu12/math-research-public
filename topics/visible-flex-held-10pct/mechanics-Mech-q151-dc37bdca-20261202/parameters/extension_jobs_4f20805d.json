@@ -1,50 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the actual saved H150 0.4 mm phase history, the measured 45-degree center in its 24 resolved material directions, three observed shoulder-space discrepancies, and H150 0.2 mm terminal connections from the measured 60-degree step 30. Reuse accepted states, natural operators, existing source accumulations and the original controls and convergence gates.",
+  "purpose": "Continue only the measured 45-degree material-space fold check, validating its two original parent source states with the eleven-operator identity actually used by their producer. The failed run stopped before new physical source integrals or matrices. Preserve the original physical plan, 24 measured material directions, controls and convergence gates.",
   "jobs": [
     {
-      "name": "H040-actual-history-from-saved20-material-increment",
-      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H040_archived_increment_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "c865fef70cb0362fdca822634f58dd38949a9289d57992ae000cedb15344d871",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47280244657/1/H040-exact-runtime-canonical-F5-actual-history-step5/15838309906/78b60f1d30f014ecf8965cfab65643c9148116a99554d0ee2c166218c6e8712b"
-      ]
-    },
-    {
-      "name": "H010-H040-three-actual-wide-shoulder-fields-measured-interior-bands",
-      "script": "amplitude_measured_wide_parent_source_relaxation_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H150_h010_h040_measured_source_shoulder_insertions_4f20805d.json",
-        "--plan-sha",
-        "3afd79fc003a0c0970f5140b37ea088c5340dd614b3bc58ed6eb748488a48b66",
-        "--minutes",
-        "260"
-      ]
-    },
-    {
-      "name": "fold-a45-original48-actual-M9-center-in-measured-24-material-space",
-      "script": "fold_center_original48_measured_a45_material_4f20805d.py",
+      "name": "fold-a45-original48-measured-material-center-parent-source-replay",
+      "script": "fold_center_a45_original48_verified_producer_sources_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -53,35 +13,12 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_center_a45_actual_48ring_M9_in_24_materials_4f20805d.json",
+        "parameters/fold_a45_original48_material_center_measured_producer_sources_4f20805d.json",
         "--request-sha",
-        "1d8a734675bce21c8a8790bac24ad850896845e90c3f1a50c75aec44db50235f",
+        "7e290818a55d9ce96230213a41b108ba44677fabcd58650327bced39095c5c07",
         "--minutes",
         "273"
       ]
-    },
-    {
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json",
-        "--plan-sha",
-        "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "110",
-        "--stream",
-        "--resume",
-        "47297817211/1/H150-h020-five-terminal-connections-from-actual-a45-step13/15843825499/467ceeeb3cea08b29b47e69008075f7297569ae8798918839d3e618b5278505b"
-      ],
-      "name": "H150-h020-five-terminal-connections-from-actual-a60-step30",
-      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py"
     }
   ]
 }
