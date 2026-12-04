@@ -161,7 +161,8 @@ def apply_to_material(old,model,controls,collars,geom):
         raw=Z*d+U*a+.5*Z*Z*dd+Z*U*b+.5*U*U*aa+v
         def ramp(x):
             return geom.smooth(geom.clipjet(x,0.,1.))
-        w=ramp((geom.Jet.array(z.a[:,j])-model.lo.z)/collars[0])*ramp((model.hi.z-geom.Jet.array(z.a[:,j]))/collars[1])
+        lower,upper=(model.lo.z,model.hi.z) if len(collars)==2 else collars[2:4]
+        w=ramp((geom.Jet.array(z.a[:,j])-lower)/collars[0])*ramp((upper-geom.Jet.array(z.a[:,j]))/collars[1])
         base=geom.Jet.array(original.a[:,j])
         new[:,j]=(base+w*(raw-base)).a
     R=geom.Jet.array(new).exp()
