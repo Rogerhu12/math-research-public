@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1892：非零原 Brauer 求值的有理参数曲线必须付 p 可除类与二次亏格**：[R1892](results/R1892-rational-Kummer-curves-with-nonzero-evaluation-need-p-divisible-class.md)：原乘积 Kummer 的十九条零求值有理曲线在度≤12域张满 p-unimodular NS；交点 corestriction 迫非零常数类的像曲线为 p 倍类。零平方纤维不可约性排掉边界，故算术亏格至少 p²+1；不排高奇异有理曲线或一般有理点。
+
 - **R1891：原图商 Kummer 的准确 Brauer 降层与全局拉回消失**：[R1891](results/R1891-original-graph-Kummer-Brauer-depth-drop-and-global-pullback-cancellation.md)：实际整超越格给图商的几何不变量及算术 Br/Br0 的 p 主部分均恰循环 p^(h−1)，乘积为p^h；明确自杯积代表付算术下降，度≤12的 NS 劈裂排代数 p 挠。原阶p乘积类在全图商上拉回零，h=1时无替代类；图商超越格也排一切几何乘积 Kummer 同构。
 
 - **R1890：原扭曲 Kummer 的精确 Brauer 深度与实际 toric Selmer 差**：[R1890](results/R1890-original-twist-Kummer-Brauer-depth-and-actual-toric-Selmer-difference.md)：唯一二扭 ε 的算术超越 p 主部分循环，阶为原 Cartan 深度 p^n；归一类势好位求值零、每个分母位满射。R301 的整性运输延至原 p^n 层；非整时独立二扭上的实际点检出全部分母局部差，单一 q≡−1 时实际生成 Selmer 循环商 p^n。没有跨 E 的矛盾。
