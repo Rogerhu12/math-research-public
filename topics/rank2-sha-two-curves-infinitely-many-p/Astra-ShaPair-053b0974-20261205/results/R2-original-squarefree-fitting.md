@@ -76,3 +76,5 @@ Indeed use the exact old-conductor formula in [#52 R31, absolute-cycle supplemen
 
 Every nonzero degree-two class at any product gives a nonzero coordinate at some one- or two-prime subproduct. Indeed $T_q^2$ and $T_qT_r$ span degree two with the stated orders (for a square the order is $e_q$; $e_q$ is odd so $e_q\mid\binom{e_q}{2}$). Project to the coordinates concerned; the norm relation multiplies the lower quadratic class by $\prod_{\ell\,\mathrm{omitted}}(a_\ell-2)$, since the lower element lies in $I^2$. Nonzero after multiplying implies nonzero before multiplying. At inert auxiliaries $-X-X^{-1}$ is already invertible over $\mathbf Z[1/2]$ for $X$ of odd order $h$, as $(1+X^2)\sum_{j=0}^{h-1}(-X^2)^j=2$. One may normalize these norm relations compatibly over that ring independently of $p$. Unbounded prime support of the quadratic readings remains unproved.
 
+
+The supersingular ground Fitting inclusion, preserving the same finite elementary divisors, is proved in [R3](R3-supersingular-ground-fitting.md).

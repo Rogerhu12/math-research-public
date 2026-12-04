@@ -17,7 +17,7 @@ $$
   \in H_1(X_0(32),\mathbb Z/n_q).
 $$
 
-旧 #52 R31/R39 给绝对边界、两符号和原共同导子比较；同期 [#86 R1](../Astra-ShaPair-c9c9d1e4-20261205/results/R1-all-odd-primes-and-full-progression-original-cycle.md)（e1b840d4）调用已读私 MT R88 的通常 Selmer 总余秩弱消失，将全深检测扩为**全部充分大的奇研究素数**：任意 $p^j\Vert n_q$ 的非零分量都给某个 $A_{d,p}$ 有限。单位时由 #55 R35 给零主部；ordinary 分支 #52 R37 还给大小界 $v_p\#A_{d,p}\le j-e$（该分量阶 $p^e$）。
+旧 #52 R31/R39 给绝对边界、两符号和原共同导子比较；同期 [#86 R1](../Astra-ShaPair-c9c9d1e4-20261205/results/R1-all-odd-primes-and-full-progression-original-cycle.md)（e1b840d4）调用已读私 MT R88 的通常 Selmer 总余秩弱消失，将全深检测扩为**全部充分大的奇研究素数**：任意 $p^j\Vert n_q$ 的非零分量都给某个 $A_{d,p}$ 有限。单位时由 #55 R35 给零主部；本会 R2/R3 现对两种研究素数均给大小界 $v_p\#A_{d,p}\le j-e$（该分量阶 $p^e$）。
 
 对任意有限 $S\supset S_*$，直接取 $q\equiv-1\pmod{4\prod_{r\in S,\ r\text{ 奇}}r}$，全部 $n_q$ 素因子在 $S$ 外。这条完整进程有正相对素数密度；**仍未证明其中存在一个 $C_q\ne0$**。它是第1项的一个开放充分命题。旧 R39 的原始二元范数筛及本会核过的平方自由加强现在是更薄的可用子族，已经不必为了辅助供应继续筛分研究素数类型。
 
@@ -34,7 +34,7 @@ $$
 
 ## 多辅助的作用及仍缺什么
 
-原 ordinary 多辅助比较在写完整稿：Gauss-normalized 模符号与 Katz 原元之间的不本原差，利用 $(K_\ell-D_\ell)/|P_\ell|$ 整和 norm-expansion 归纳，保留完整 $I^s\prod(I,p^{a_i})$；不除可能非单位的 Euler 因子。真实 mixed $T_qT_r$ 读数也可给主部大小界。全复合模的 $I^s$ 弱消失本已有私 MT R88，本会不重复登记它。全局正在核私 MT R38/R49 的 signed 端是否把这个大小界也传给惰研究素数。
+本会 R2/R3 已给两种研究素数的多辅助完整比较：Gauss-normalized 模符号与 Katz 原元之间的不本原差，利用 $(K_\ell-D_\ell)/|P_\ell|$ 整和 norm-expansion 归纳，保留完整 $I^s\prod(I,p^{a_i})$；不除可能非单位的 Euler 因子。真实 mixed $T_qT_r$ 读数也可给主部大小界。全复合模的 $I^s$ 弱消失本已有私 MT R88，本会不重复登记它。R3 已核私 MT R38/R49 的 signed 端，完整 usual 商与原 n=0 转移将同样大小界传给惰研究素数。
 
 混合读数仍需真实无限非零；高于两辅的二次坐标可投到一或两辅，不能只增加辅助数量而不控制读数。固定若干辅助只能支撑其 $(q-1)$ 中有限多个研究素数。ordinary 全惰 Hecke norm 可以在 $\mathbb Z[1/2]$ 归一，但单一整分布与跨导子 norm 本身仍不迫二次阶非零。
 
