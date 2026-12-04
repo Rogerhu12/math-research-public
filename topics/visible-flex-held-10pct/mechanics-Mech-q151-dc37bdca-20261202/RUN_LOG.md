@@ -558,3 +558,7 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 第67批源 `1da09245c8efdef7165b16daafb820a9d288cbe7` 经PR74合并为 `cfa29ff7ca451e3af62d97c6607312dbb7a6b51a`，Actions #73 [run 47250893159](https://github.com/Rogerhu12/math-research-public/actions/runs/47250893159)。其中12个中面峰在同一场上全部通过256→512角的2%门。固定材料首点在同一原生网保存前后两次构造得到相同的六组几何量，两次均有15个原生列与原存散列各异；新增天然积分与平衡均为零。[真实重放记录](results/runs/47250893159/extension-1-H060-canonical-F5-exact-native-replay-and-first-physical-point/output/canonical_native_coordinate_replay.json)。
 
 本批登记0.2 mm软指去295°扩大相位空间后的真实G5校正，以及0.8 mm固定同步返310°的K24/M8→M12。三个接收程序的计算主体均已在实际签名UTF-8小件上运行，输出逐字核回。请求1680 B，SHA256 `6776db925960e897e3063486701d9b7e6033e8714363cb38cd55ac62c5bcbd64`。[冻结请求](parameters/extension_jobs_4f20805d_batch68.json)。02:39 UTC工作终端握手仍返回502；终端命令未执行。公、私仓上次实际拉取分别为01:50:32和01:56:54 UTC，本会话的同一规则刷新任务已再次提交。
+
+### 2026-12-04 10:46（Asia/Taipei） 第69批，固定75°的共同细指垫及30°位移空间折点
+
+第68批源 `23b3b9e79345bb49f0e9efb8ec49b8b19c1bd68c` 经PR75合并为 `386143312dba106fbab2dc996d6aae5b5d365840`，Actions #74 [run 47253833916](https://github.com/Rogerhu12/math-research-public/actions/runs/47253833916)。本批接收0.4 mm固定去75°的kp256驻点与原48环K81/M7的30°实测折点，从真实源小件逐字复现两份结果。去75°的周向位移空间加至M12，保持96×3072指垫、罚参数256及两指固定零行程。请求951 B，SHA256 `bb41a9e9fdb08316ef86781469d158dcda4bed6b5ab111579049215e6321c1cc`。[冻结请求](parameters/extension_jobs_4f20805d_batch69.json)。02:46 UTC终端握手返回502。本会话双仓规则刷新第3次尝试当时正在运行，上次实际拉取仍以第2次回执记载。

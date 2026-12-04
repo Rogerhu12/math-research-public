@@ -1,14 +1,11 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Correct the measured nonstationary H020 soft-finger phase field at 295 degrees on its fine material source, and enlarge the actual H080 fixed-finger synchronous return field at 310 degrees in azimuth.",
+  "purpose": "Measure the azimuthal displacement-space error at the actual outgoing 75-degree fixed-finger state, retaining the finer pads, penalty and six upper-patch controls.",
   "source_parameters": [
-    "parameters/contact_H020_out295_signed_phase_G5_newton_4f20805d.json",
-    "parameters/contact_H080_fixed_sync_return310_K24_M8_M12_4f20805d.json"
+    "parameters/contact_H040_fixed_out75_K24_kp256_M8_M12_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton",
-      "script": "contact_H020_direct_fine_phase_resume_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -17,29 +14,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H020_out295_signed_phase_G5_newton_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_out75_K24_kp256_M8_M12_4f20805d.json",
         "--plan-sha256",
-        "8990a7b3af5fde76b56e4f0b4fd8bd3d4abac85f79607f7410be9f329af3a808",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "20000"
-      ]
-    },
-    {
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_sync_return310_K24_M8_M12_4f20805d.json",
-        "--plan-sha256",
-        "4ecdde225131ef6c03ad379761cfd64dcfdb41a422a78e3e94f671fd3f383506",
+        "e6765d7e22bf6d3f2bc1ea999ad7faafcf3f2106c489932a925af89601c56b1d",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -47,8 +24,8 @@
         "--tile-rings",
         "4"
       ],
-      "name": "contact-H080-fixed-sync-return310-K24-M8-to-M12",
-      "script": "contact_fixed_sync_K24_M8_M12_4f20805d.py"
+      "name": "contact-H040-fixed-out75-K24-kp256-M8-to-M12",
+      "script": "contact_H040_fixed_actual_penalty_M8_M12_4f20805d.py"
     }
   ]
 }
