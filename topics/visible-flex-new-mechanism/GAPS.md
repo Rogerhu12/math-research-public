@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-## 完整对象，2026-12-04 22:07 UTC
+## 完整对象，2026-12-04 22:29 UTC
 
 本题要求在同一连通闭材料面和同一固定 $g$ 上取得整段 $C^2$ 运动。全部时间的 reach 至少 $.1D$，全刚体扣除后的材料位移至少 $.3D$，无标记 Hausdorff 像距须严格为正。尚无同一物件同时付清。每个日期、脚本和原严格常数均可从[此前全表](gaps-archive-2026-12-04-through-the-two-moving-flat-marks.md)与[运行交接](HANDOFF.md)恢复。
 
@@ -9,13 +9,13 @@
 | 同向双极盘折返板 | 平滑母体 $D<4.704$、reach $\ge .499$；硬圆给 $\delta_{\rm mat}\ge\sqrt2$；双偏心标给可计算正 $\delta_E$ | 固定产品像有内距短路。474319 的真实空间修正后，三独立网同 $g$ 误差 5.018、5.117、4.794，最大曲率 2.921、2.832、3.081，$D\ge4.727$。继续改实际桥、正材料图与候选 $g$；达到阈值后须冻结 $g$ 再加密。[实际全场](notes/2026-12-04-47431990981-whole-cell-material-jacobians-open-large-real-directions-on-the-complete-thicker-world.md) |
 | 错心对向椭圆双盖 | 完整真实非凸体 $D<5.593$、reach $\ge.562$、硬位移 $>1.685$ | 固定侧壁允许全部规定的非凸盖图仍真近路 $<5.266$、远路 $>5.55554$，一 ppm 不可行。须改侧壁或硬注册位置。[完整类排除](results/R938-the-elliptic-sidewall-excludes-all-registered-independent-deck-graphs-by-two-actual-half-turned-pairs.md) |
 | 全负 Smyth 极盘 | 从真正盘一次对偶得整盘 $K<0$、独立法管 $.29246$、双盘四点 $>.90968$；新 $H=.88$ 转位双盘的真硬径 $<2.399$ | 单盘已迫任意一 ppm 闭合的 reach $<.260$、$D<2.60$；围负盘的整圈必遇渐近线，逐圈齐次 Cauchy 除法不成立。八硬摆位未获得完整桥。[真场与全部有向预算](results/R938-the-complete-negative-smyth-polar-dual-has-a-strict-disk-tube-and-a-smaller-reach-ceiling-for-every-completion.md) |
-| R1273 双周期环面 | 比较运动 $\delta_{\rm mat}\ge1.1825$、reach $\ge.345$、$\delta_E\ge.0125$，$D=3.19$；两个度量系数精确 | 第三项的全域相对谱误差在 $(7.77991,7.83097)$。任同初 $g$ 的末场须移动 $>.43553$，任意共同 $g$ 的初末场若各改 $\le.066$ 也严排。可另选真实设计半径和非圆首谐做双周期弯曲；有限半径铅笔并未确认非刚模。[全相位与两帧有向证](notes/2026-12-04-47433683159-the-thick-helix-torus-comparison-requires-a-large-physical-correction-even-with-unrestricted-cross-sections.md) |
+| R1273 双周期环面 | 比较运动 $\delta_{\rm mat}\ge1.1825$、reach $\ge.345$、$\delta_E\ge.0125$，$D=3.19$；两个度量系数精确 | 第三项的全域相对谱误差在 $(7.77991,7.83097)$。任同初 $g$ 的末场须移动 $>.43553$，任意共同 $g$ 的初末场若各改 $\le.066$ 也严排。474359 六个真实非圆方向均过宏弦，末态两网 Gram 25.65–79.35、曲率最高172.76，未得全管。另以非中心对称三重纤给出了一个真正等距的整角解析族，沿第二周期只付局部正宽；待合整个环面、宏幅和全时管。[实体](notes/2026-12-04-47435906179-periodic-displacements-of-the-actual-helix-torus-fibers-reach-a-large-chord-change-and-lose-the-metric-and-tube.md) · [精确局部构造](results/R938-centered-transverse-symmetry-forces-the-round-tube-and-asymmetric-closed-fibers-give-exact-analytic-isometric-annuli.md)。[全相位与两帧有向证](notes/2026-12-04-47433683159-the-thick-helix-torus-comparison-requires-a-large-physical-correction-even-with-unrestricted-cross-sections.md) |
 | 较大真负肩和整正芯 | 两端各有真实完整旋转度量，适当低极全空间图可达 $D<3.60$ 并保水平支持 | 端到端的单一度量、低曲率及全局法管仍不在同一个完整场。单个真口或两条镜线不能确认整个自由环。 |
 | 原宽肩 | 474304 两张新参考全端倾路门有余，真实两口与全角材料图已可恢复 | 短链/横向曲率仍失。474321 的两张新体最坏可见斜路为1.337、1.206，主曲率 9.98、11.61。此后固定图/固定 $g$ 的排除分别记在正式结果与交接，勿将不同空间和度量合并。[实际双体](notes/2026-12-04-47432191994-twisting-the-two-wide-annuli-lengthens-their-inter-rim-paths-and-locates-the-transverse-bend.md) |
 
 ## 已付无标像、仍欠同一厚实体的全域度量
 
-原题的 $\delta_{\rm E}$ 是全部刚体（含反射）取商后的**无物料 Hausdorff 像距**，纯 $X\circ\psi_\tau$ 恒给零。对当前同向双平极盘，已有显式两个真实偏心凸起，反速刚扫给体积二阶矩的独立二谐，四时刻消掉未知完整静态体的一切低次项。已得定量正 $\delta_{\rm E}$、一次固定 $g'=g+\sum dm_i^2$、真实全时有序法管的扰动界。仍须先有一张带严格宏幅/厚度余、两个真极盘和同一旋转 $g$ 的实际静态闭球；两个标不会修复静态误差。对曾达到严格空间预算的折返板，固定像均有短路；同向两盘水平错心后的真正中层必要长度少 $d$，内切球的直径下界同时上升。[双标和定量像距](results/R938-two-moving-marks-on-flat-polar-disks-give-a-computable-positive-unmarked-hausdorff-displacement.md) · [同向错心的中层和一张厚实球](results/R938-two-upward-polar-disks-force-a-third-sheet-and-a-lower-bound-for-every-common-pole-to-pole-clock.md)。
+原题的 $\delta_{\rm E}$ 是全部刚体（含反射）取商后的**无物料 Hausdorff 像距**，纯 $X\circ\psi_\tau$ 恒给零。对当前同向双平极盘，已有显式两个真实偏心凸起，反速刚扫给体积二阶矩的独立二谐，两种相反初摆中选定一张，即使同一准确四分之一末相也同时有硬标宏幅和正的无标 Hausdorff 下界。已得定量正 $\delta_{\rm E}$、一次固定 $g'=g+\sum dm_i^2$、真实全时有序法管的扰动界。仍须先有一张带严格宏幅/厚度余、两个真极盘和同一旋转 $g$ 的实际静态闭球；两个标不会修复静态误差。对曾达到严格空间预算的折返板，固定像均有短路；新宽盘 $a=1.05$ 的折板虽留更多宏幅余量，远/近两路迫任何同标旋转 Gram 误差 $>.25495$；在同一硬坐标内，任一 ppm 的厚修复像须作 Hausdorff 位移 $>.051$。[双标和定量像距](results/R938-two-moving-marks-on-flat-polar-disks-give-a-computable-positive-unmarked-hausdorff-displacement.md) · [同向错心的中层和一张厚实球](results/R938-two-upward-polar-disks-force-a-third-sheet-and-a-lower-bound-for-every-common-pole-to-pole-clock.md)。
 
 异向错心圆另有 $D<5.593$、reach $\ge .562$、全部 $O(3)$ 下硬半转材料位移 $>1.685$ 的完整空间构造，两盖有可独立改变的真负曲率岛。但 47426006335 在两真实硬圈读出半转远对全路 $>5.555541770$；所有允许的空间图都保有近对实路 $<5.266$，故该整个独立函数类任何旋转材料误差都 $>.053$。凸椭圆的等光程和非凸改图都不能解决全相位条件。下一实体必须真正改变壁、足迹或硬几何；不再在同一已排物形上拟钟。[完整闭管和实图](results/R938-two-independently-bent-elliptic-decks-have-a-global-normal-tube-and-two-offset-marked-polar-disks.md) · [全函数类严排与官方运行](results/R938-the-elliptic-sidewall-excludes-all-registered-independent-deck-graphs-by-two-actual-half-turned-pairs.md)。
 
