@@ -1,0 +1,26 @@
+[
+  {
+    "stage": "preconditioned_step",
+    "measure": "g5t512",
+    "index": 0,
+    "contact_calibrated": true,
+    "active_set_sha256": "a6979426ace19bf57b3c007531a08d61d432c920a0a32ced733e21d1bf806d4c",
+    "direction_shell_tangent_rule": "g3t256",
+    "shell_HVP_error": 9.440186954576845e-15,
+    "accepted": true,
+    "alpha": 1.0,
+    "smallest_preconditioner_eigenvalue": 0.0025883557418404945
+  },
+  {
+    "stage": "preconditioned_step",
+    "measure": "g5t512",
+    "index": 1,
+    "contact_calibrated": true,
+    "active_set_sha256": "a6979426ace19bf57b3c007531a08d61d432c920a0a32ced733e21d1bf806d4c",
+    "direction_shell_tangent_rule": "g3t256",
+    "shell_HVP_error": 9.440255661590915e-15,
+    "accepted": true,
+    "alpha": 1.0,
+    "smallest_preconditioner_eigenvalue": 0.002612981755671179
+  }
+]

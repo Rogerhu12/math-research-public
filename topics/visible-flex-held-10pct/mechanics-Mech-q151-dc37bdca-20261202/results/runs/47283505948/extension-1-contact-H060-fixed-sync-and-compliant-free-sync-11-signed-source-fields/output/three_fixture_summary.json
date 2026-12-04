@@ -1,0 +1,192 @@
+{
+  "schema": "q151-H060-actual-independent-histories-source-v1",
+  "stage": "requested source fields processed",
+  "producer_sha256": "88b2e8059958977fb9b70959a284ffca20a1c86444256b12d2cd31aebb3152da",
+  "plan_sha256": "c10e6da95b8e2f27a3b23c152f3d55012c572a728092c31a85b02a2e8c54dbc3",
+  "fields": {
+    "h060-fixed-sync-54": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.11609993203451555,
+      "source_stationary": false,
+      "source_observations": "fields/h060-fixed-sync-54/source_at_original.json",
+      "source_observations_sha256": "5112ea2cc3fca728f16b21c25f46fb0bb6950d119b10871ef7291acfa1f43bbf",
+      "allowed_dimension": 620,
+      "final": "complete measured source field",
+      "final_summary_sha256": "7fa9b807d5f6845fd4a2e13f8bc696779a6423f30f683d0f4b4e15a8f65b4673",
+      "final_projected_inf": 4.447886875720866e-12,
+      "final_N": [
+        8.989146197674547,
+        8.989146197675687
+      ],
+      "final_torque_Nm": 3.4798830483850908e-15
+    },
+    "h060-fixed-sync-60": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.11143527813246272,
+      "source_stationary": false,
+      "source_observations": "fields/h060-fixed-sync-60/source_at_original.json",
+      "source_observations_sha256": "6d993ed542b47bcbdf88da105da89da8b50a910b66d526f0861044441dcec11e",
+      "allowed_dimension": 620,
+      "final": "complete measured source field",
+      "final_summary_sha256": "bd875d5a5d3c5c848fe0e3e61ca733b59ba04a69998000bba2dfcb33c0b73efe",
+      "final_projected_inf": 9.995599530368549e-11,
+      "final_N": [
+        10.590947250682587,
+        10.590947250682376
+      ],
+      "final_torque_Nm": -0.2814665513510691
+    },
+    "h060-fixed-sync-90": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.11609408830025321,
+      "source_stationary": false,
+      "source_observations": "fields/h060-fixed-sync-90/source_at_original.json",
+      "source_observations_sha256": "78b3197831f8e562b52b4b38f19a733da7a4202fb2ebb8e988ca81a1db62bfe8",
+      "allowed_dimension": 620,
+      "final": "complete measured source field",
+      "final_summary_sha256": "99cbdad452cc973de821e6da5c81581e8155a51416a871d05e5f66ee945cc2ef",
+      "final_projected_inf": 3.5353777687653585e-12,
+      "final_N": [
+        8.989146197675367,
+        8.989146197675614
+      ],
+      "final_torque_Nm": 8.539835505416704e-15
+    },
+    "h060-fixed-sync-124": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.08893405728944224,
+      "source_stationary": false,
+      "source_observations": "fields/h060-fixed-sync-124/source_at_original.json",
+      "source_observations_sha256": "4afa21a5b6019d012d8f1a120a721e432df5db059982f14d36dd0c2ed420a7ea",
+      "allowed_dimension": 620,
+      "final": "complete measured source field",
+      "final_summary_sha256": "3a9c917772a34ca224d9b2ed00f77dfeb4a8e5e045e594729102770e160d7816",
+      "final_projected_inf": 5.407445108004949e-12,
+      "final_N": [
+        9.489368665103116,
+        9.489368665102656
+      ],
+      "final_torque_Nm": -0.1508076926463444
+    },
+    "h060-compliant-free-24": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.02510566748618292,
+      "source_stationary": false,
+      "source_observations": "fields/h060-compliant-free-24/source_at_original.json",
+      "source_observations_sha256": "c80b58aeee0dc5865681b94a99f840a1bfb37a05e1cae63356eea314040b2f50",
+      "allowed_dimension": 623,
+      "final": "complete measured source field",
+      "final_summary_sha256": "ec8e1d12ce4cee488de914fecbaa26052d3b14084d4e7c77fdf9f96963a3ddf5",
+      "final_projected_inf": 4.2125453678586947e-07,
+      "final_N": [
+        5.012154454714421,
+        5.012154454724235
+      ],
+      "final_torque_Nm": -0.1680808381922481
+    },
+    "h060-compliant-free-54": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.09915303226063348,
+      "source_stationary": false,
+      "source_observations": "fields/h060-compliant-free-54/source_at_original.json",
+      "source_observations_sha256": "f9ae259170304c460aec011cd64029b2740b9e0d7101c8007109a6bc378dd443",
+      "allowed_dimension": 623,
+      "final": "complete measured source field",
+      "final_summary_sha256": "17ba5bc95c4b58c9250bc845876eaee4f3e38847e925974b103728204794a281",
+      "final_projected_inf": 1.1814706562415542e-07,
+      "final_N": [
+        5.963451577345863,
+        5.9634515773463095
+      ],
+      "final_torque_Nm": 3.152945127204987e-12
+    },
+    "h060-compliant-free-90": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.0991590904868547,
+      "source_stationary": false,
+      "source_observations": "fields/h060-compliant-free-90/source_at_original.json",
+      "source_observations_sha256": "dfdd497498f6823f140f3b4face90f10fc1cc3cc1889ab6201d38a0800b5ad86",
+      "allowed_dimension": 623,
+      "final": "complete measured source field",
+      "final_summary_sha256": "aadf5e762c717172dccbf4a3a44dd7045633a271c805b1f9f33755ac071f0370",
+      "final_projected_inf": 1.1812451077500969e-07,
+      "final_N": [
+        5.963451577351488,
+        5.963451577354424
+      ],
+      "final_torque_Nm": -1.5629224026092459e-12
+    },
+    "h060-compliant-free-126": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.09915709396267812,
+      "source_stationary": false,
+      "source_observations": "fields/h060-compliant-free-126/source_at_original.json",
+      "source_observations_sha256": "3eada884b62cc8b43654a3e3f960a5e237fd9ecb2171081be0425f3b11d0c4dc",
+      "allowed_dimension": 623,
+      "final": "complete measured source field",
+      "final_summary_sha256": "a76e04263877e745dfbb9db819894a8ffc1447400814ba172446b811220dcf99",
+      "final_projected_inf": 1.1811815593478183e-07,
+      "final_N": [
+        5.963451577354022,
+        5.963451577354781
+      ],
+      "final_torque_Nm": -2.047786301639931e-12
+    },
+    "h060-compliant-sync-90": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.09915962405524364,
+      "source_stationary": false,
+      "source_observations": "fields/h060-compliant-sync-90/source_at_original.json",
+      "source_observations_sha256": "720b44148188dcc22f5a5a85d994f7a299764d2f4e70e6d6d58f743086c5e269",
+      "allowed_dimension": 622,
+      "final": "complete measured source field",
+      "final_summary_sha256": "07e2f429149cae75964e0ef4906cf957c9b68d768f176e3f1898335db4ed85e3",
+      "final_projected_inf": 1.1811204990300463e-07,
+      "final_N": [
+        5.963451577366254,
+        5.963451577367188
+      ],
+      "final_torque_Nm": -1.579065517232081e-12
+    },
+    "h060-compliant-sync-126": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.09915292073944589,
+      "source_stationary": false,
+      "source_observations": "fields/h060-compliant-sync-126/source_at_original.json",
+      "source_observations_sha256": "acee63a762a340f78aba379b2a54799ba793d9ae04d41ad004bda00d4c231e8b",
+      "allowed_dimension": 622,
+      "final": "complete measured source field",
+      "final_summary_sha256": "46d60180735c5fae4b537514d4cefd848222c1fb7db1ece005e96e7851b5f3b8",
+      "final_projected_inf": 1.1817059263038228e-07,
+      "final_N": [
+        5.96345157734121,
+        5.963451577338529
+      ],
+      "final_torque_Nm": 2.6232107319668072e-12
+    },
+    "h060-compliant-sync-132": {
+      "native_status": "stationary",
+      "source_projected_inf": 0.02511253786791265,
+      "source_stationary": false,
+      "source_observations": "fields/h060-compliant-sync-132/source_at_original.json",
+      "source_observations_sha256": "1bc50ab16a1fcff5a6d0a5ba82ac028a91e2d1a9098c1fa72a225974291ff864",
+      "allowed_dimension": 622,
+      "final": "complete measured source field",
+      "final_summary_sha256": "4c68c3cfa0859bc66d87eac8ff95b4a690bae7bc481ec0115ae89fedec2c15d5",
+      "final_projected_inf": 4.2877131139400313e-07,
+      "final_N": [
+        5.012703699349029,
+        5.012703699414326
+      ],
+      "final_torque_Nm": 0.16804123921318148
+    }
+  },
+  "phase_scope": "Original F15 space only. Additional material phase directions have not been tested for these histories.",
+  "shared_source": {
+    "new_geometry_tiles": 2218,
+    "restored_tiles": 0,
+    "elapsed_seconds": 198.09964649199998,
+    "physical_fields": 11,
+    "rule": "g5t512"
+  }
+}
