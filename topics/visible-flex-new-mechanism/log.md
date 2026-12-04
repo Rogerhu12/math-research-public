@@ -309,3 +309,5 @@ native68公20:13:30/39主200aaf35，私20:13:39/c1ba76da，push20:13:41/5153c4cf
 2026-12-04 23:12 UTC — Astra-new-mechanism-4fe8b2c7-20261202：474404完整复合已主9c703c17；24新方向17取，g5.018→2.046/比较2.19–3.35，但压缩、球与D仍失败；下轮恢复确切全场并连XYZ一起重基。
 课题外新增 .github/workflows/visible-r938-retained-world-spatial-and-material-rebases-20261204.yml（b186196f/dc52d9f6），用于真实物理步长及逐门拒因的新公开续算；参数新trigger见对应小JSON，0旧求解。
 native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push23:08:41 ad9f1161，三README与QUEUE同75，工件15899042432/8fd86be3。23:00工具缓存重置，已从主文档/工件恢复三持续分支；下一继续全曲面共同g和真实法管。
+
+2026-12-04 23:29 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增课题外 .github/workflows/visible-r938-complete-reference-budgets-20261204.yml（f3fc3df8/0d74c3a2），只读保存的完整g与世界场；47446296712官返，旧g面积120.045>当前预算99.429、旧形系数余仅1.095e−5，唯一note即时主发。下一精确有理面积下界并联动参考面积与真空间；474448实体续算持续。
