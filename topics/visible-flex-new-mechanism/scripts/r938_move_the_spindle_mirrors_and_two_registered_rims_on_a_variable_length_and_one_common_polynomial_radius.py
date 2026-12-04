@@ -116,6 +116,53 @@ class Coordinates:
         return write
 
 
+def mirror_cloud(X,J,H,design_radius,skip,height_column):
+    from scipy.spatial import cKDTree
+    ids=np.unique(np.r_[np.arange(0,len(X),skip),len(X)-1]);x=X[ids];jac=None if J is None else J[ids]
+    pos=[];normals=[];pj=[];nj=[]
+    for i in (0,1):
+        t,r,z=x[:,3*i:3*i+3].T;st=np.sin(t);ct=np.cos(t)
+        for a in (1.,-1.):
+            for b in (1.,-1.):
+                q=np.zeros((len(t),3));q[:,i]=a*r;q[:,2]=b*z
+                v=np.zeros_like(q);v[:,i]=a*ct;v[:,2]=-b*st
+                pos.append(q);normals.append(v)
+                if jac is not None:
+                    j=jac[:,3*i:3*i+3]
+                    g=np.zeros((len(t),3,J.shape[-1]));g[:,i]=a*j[:,1];g[:,2]=b*j[:,2];pj.append(g)
+                    m=np.zeros_like(g);m[:,i]=-a*st[:,None]*j[:,0];m[:,2]=-b*ct[:,None]*j[:,0];nj.append(m)
+    pos.append(np.array([[0.,0.,H],[0.,0.,-H]]));normals.append(np.array([[0.,0.,1.],[0.,0.,-1.]]))
+    if jac is not None:
+        pole_jac=np.zeros((2,3,J.shape[-1]));pole_jac[:,2,height_column]=[1.,-1.]
+        pj=np.concatenate(pj+[pole_jac]);nj=np.concatenate(nj+[np.zeros_like(pole_jac)])
+    pts=np.concatenate(pos);normals=np.concatenate(normals);tree=cKDTree(pts);radius=max(H,design_radius)/5
+    # At the single corner H=design_radius choose the stationary subgradient;
+    # all finite proposals repeat the physical max with their candidate H.
+    reports=[];allval=[];allJ=[]
+    for sign in (-1,1):
+        mu=sign*radius
+        d,js=tree.query(pts+mu*normals,k=3)
+        ii=np.broadcast_to(np.arange(len(pts))[:,None],js.shape).ravel();jj=js.ravel()
+        keep=ii!=jj;ii=ii[keep];jj=jj[keep];D=pts[jj]-pts[ii];l2=np.einsum('nc,nc->n',D,D)
+        n=normals[ii];den=np.maximum(l2,.06**2);value=(2*mu*np.sum(n*D,axis=1)-l2)/den
+        ix=np.argmax(value);reports.append(dict(sign=sign,normalized_max=float(value[ix]),source=int(ii[ix]),target=int(jj[ix]),
+            ball_radius=radius,actual_pole_height=H,physical_clearance=float(np.linalg.norm(D[ix]-mu*n[ix])-radius),separation=float(np.sqrt(l2[ix]))))
+        # These are actual pairs. Only the most active are rows in a linearized proposal.
+        ids=np.argsort(value)[-36:]
+        allval.extend(value[ids])
+        if jac is not None:
+            ii,jj,D,n,den=ii[ids],jj[ids],D[ids],n[ids],den[ids]
+            g=(2*mu*np.einsum('nc,ncp->np',D,nj[ii])+2*np.einsum('nc,ncp->np',mu*n-D,pj[jj]-pj[ii]))/den[:,None]
+            if H>design_radius:g[:,height_column]+=2*(sign/5)*np.sum(n*D,axis=1)/den
+            numerator=2*mu*np.sum(n*D,axis=1)-np.sum(D*D,axis=1)
+            active=np.einsum('nc,nc->n',D,D)>.06**2
+            dden=2*np.einsum('nc,ncp->np',D,pj[jj]-pj[ii])
+            g-=np.where(active,numerator/den**2,0.)[:,None]*dden
+            allJ.extend(g)
+    return np.asarray(allval),np.asarray(allJ),reports
+
+
+
 class Grid:
     def __init__(self,model,n,order,stride):
         self.model=model;self.b=move.Grid(model.g,n,order);self.stride=stride
@@ -207,7 +254,7 @@ class Grid:
         for name,val in self.hard_rims(y,pp).items():vals[name]=np.array([val])
         hardrows=c.hard_rows(y)
         for key,arow in hardrows.items():vals['Bernstein_'+key]=arow
-        balls,balljac,ballinfo=move.mirror_cloud(X,J if with_jac else None,H,self.stride)
+        balls,balljac,ballinfo=mirror_cloud(X,J if with_jac else None,H,c.R_solve,self.stride,c.Hcol)
         vals['signed_ball_subset']=balls
         end=X[-1]-self.target-y[c.Hcol]*self.target_z
         pg=pp[-1,:2]-np.array([c.p1,c.v1])
@@ -272,9 +319,9 @@ def linears(grid,y):
         # Keep every structural sign and positivity row, including equalities at fixed zeros.
         rows['hard_'+key]=jm[key];rhs['hard_'+key]=val
     for key,val in rr.items():rows[key]=jr[key];rhs[key]=np.array([val])
-    bv,bj,_=move.mirror_cloud(X,J,c.H0+y[c.Hcol],grid.stride)
-    # The two old signed sets use their actual moved poles. Their derivative
-    # freezes the chosen point pairs and scale. The complete changed cloud is re-searched in every trial.
+    bv,bj,_=mirror_cloud(X,J,c.H0+y[c.Hcol],c.R_solve,grid.stride,c.Hcol)
+    # Freeze only the actual point-pair identities on the provisional row.
+    # Both true poles, the signed radius and its chord normalization have their physical variations.
     rows['hard_ball']=bj;rhs['hard_ball']=bv
     E=np.vstack((J[-1],mat[-1,:2]))
     E[:6,c.Hcol]-=grid.target_z
