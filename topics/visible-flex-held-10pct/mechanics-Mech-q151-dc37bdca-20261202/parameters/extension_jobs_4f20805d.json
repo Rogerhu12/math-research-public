@@ -1,10 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Resume the actual H150 0.6 mm 5-degree history from its saved 20-degree iterate after restoring the signed native grid. Publish only the already reviewed small UTF-8 recovery sources during the observed command-server outage under root README rules 8 and 17; retain all accepted points and original physical gates.",
+  "purpose": "Continue the two original 30-degree and 45-degree M9 critical-thickness center calculations from their actual saved G3 partial integrals and iterates. Keep each original physical script, request and 273-minute budget; restore the actual archived prefix and do not recompute accepted natural components. Publish the completed H060 half-amplitude virtual-work and D150 zero-connection receipts during the observed terminal outage under root README rules 8 and 17.",
   "jobs": [
     {
-      "name": "H060-restored-native-grid-cached-actual-step5-prefix-resume",
-      "script": "amplitude_restored_grid_cached_history_4f20805d.py",
+      "name": "fold-a30-original48-K81-M9-continue-actual-G3-budget",
+      "script": "fold_a30_actual_original48_K81_M7_to_M9_center_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -12,20 +12,40 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H060_restored_grid_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "34f517a01953890810392477ef8e1c4e572b2379612a7a17867041e50818d5da",
+        "--request",
+        "parameters/fold_source_a30_actual_original48_K81_M7_to_reused_M9_4f20805d.json",
+        "--request-sha",
+        "018503efd1865c659d33f2b1e26f15bf156d81dfab477a97f9dd16f6b084a799",
         "--minutes",
-        "270",
-        "--max-steps",
-        "65",
+        "273",
         "--resume",
-        "47270394616/1/H060-actual-canonical-F5-phase-history-step5/15827336039/477031bee24118f7f68bff5673473c20a5652167d51dd6dc26a2b9a8fb10fbe0"
+        "47270394616/1/fold-a30-original48-K81-M7-to-M9-reuse-actual-native-components/15831642191/478f172cdb4e822876a5b69b695679f9cbd7dbdd8a6558d8d2f914d4380f8b3d"
+      ]
+    },
+    {
+      "name": "fold-a45-original48-K65-M9-continue-actual-G3-budget",
+      "script": "fold_a45_actual_original48_K65_M7_to_shared_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a45_actual_original48_K65_M7_to_reused_M9_4f20805d.json",
+        "--request-sha",
+        "2fb154797ba33b8f541f5e46ea0e1dfe88a3faf006fbcc72b74e61dc58941b2f",
+        "--minutes",
+        "273",
+        "--resume",
+        "47270394616/1/fold-a45-original48-K65-M7-to-M9-reuse-actual-native-components/15831506510/75b7e589699ff78583c93a98d51a05d4c3290c4dc555729409316ceb9374f9a5"
       ]
     }
   ],
   "source_parameters": [
-    "parameters/amplitude_H060_restored_grid_cached_history_step5_4f20805d.json"
+    "parameters/fold_original48_a30_and_a45_M9_actual_G3_budget_resumes_4f20805d.json",
+    "parameters/fold_source_a30_actual_original48_K81_M7_to_reused_M9_4f20805d.json",
+    "parameters/fold_source_a45_actual_original48_K65_M7_to_reused_M9_4f20805d.json"
   ]
 }
