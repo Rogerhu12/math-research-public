@@ -1,0 +1,21 @@
+{
+  "x": "6584f9a6258d196a9cb7a1f19291fd809e2d10b16ba71f72eee5c8f846a3170b",
+  "gradient": "6624f4be7eaa0c890518ad374bb19d4306b372c9d12a899f2591802f3da8838f",
+  "source_traversals": 0,
+  "checks": {
+    "membrane_J": 0.010128133425471825,
+    "bending_J": 0.09286691199855308,
+    "shell_J": 0.1029950454240249,
+    "total_potential_J": 0.10333865121418667,
+    "projected_inf": 0.001551917764834328,
+    "projected_l2": 0.004588515615508883,
+    "drive_torque_Nm": -0.4064713546650162,
+    "upper_drive_torque_Nm": -0.19981411911792715,
+    "lower_drive_torque_Nm": -0.20665723554708906,
+    "finger_N": [
+      13.35704293834004,
+      13.355063975868818
+    ],
+    "amplitude_ratio": 1.397877048749256
+  }
+}
