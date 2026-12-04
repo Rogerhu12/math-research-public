@@ -11,7 +11,7 @@ class Lift:
     geometry=Surface.geometry
     def __init__(self,ax,z,rhist,join=.04,angular_power=1):
         self.ax=ax;self.z=z;self.base=ax.S;self.rim=ax.r;self.freq=ax.S.freq;self.join=join
-        self.old=ax.old;self.assign=1.
+        self.old=ax.old;self.assign=1.;self.guard=0.
         # Fixed analytic trigonometric multipliers of the two azimuthal
         # curvatures. They vanish to first order on each mirror and deliver
         # the prescribed second derivative there.
@@ -47,6 +47,10 @@ class Lift:
         c[:,0]+=(a+b)/2;c[:,2]+=(a-b)/4
         aa=self.arm(x,j);bb=(-1)**j*self.arm(1-x,j)
         c[:,:self.ac.shape[1]]+=self.assign*((aa+bb)[:,None]*self.ac[0]+(aa-bb)[:,None]*self.ac[1])
+        if self.guard:
+            pi=np.pi
+            f=((3. if j==0 else 0.)-4*(2*pi)**j*np.cos(2*pi*x+j*pi/2)+(4*pi)**j*np.cos(4*pi*x+j*pi/2))/8
+            c[:,0]+=3*self.guard*f/8;c[:,4]-=self.guard*f/4;c[:,8]+=self.guard*f/16
         return c
 
 
