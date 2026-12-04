@@ -1,36 +1,32 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Prioritize the actual H060 hand-held first loading and return from its newly measured five-degree equilibrium. Independently continue the original H060 phase-only history using its qualified zero-face event and each next actual one-sided source test; resume the two actual 0.005 mm material-space checkpoints with a bit-preserving strided sample cache; recover exactly two archived H010 shoulder progress documents before the unchanged next-space relaxation. Accepted physical states and original gates are retained. No already-running job is repeated.",
+  "purpose": "Read the actual returning H020 compliant/free 295-degree field in its own material-phase extension; correct only when its measured added work fails the original gate. Independently read reverse legacy material work at the three actual H060 canonical phase states, and locate the remaining H150/D150 L2-L3 energy or physical-face differences after restoring their ten signed original progress documents. Reuse every accepted state, natural reference and available full gradient. No whole cycle, tangent spectrum or accepted equilibrium is recomputed by the three read-only jobs.",
   "jobs": [
     {
-      "name": "contact-H060-actual-phase-from-five-through-first-loaded-return",
-      "script": "contact_H060_phase_event_history_4f20805d.py",
+      "name": "contact-H020-soft-free-return295-own-fine-pad-K16-plus12",
+      "script": "contact_H020_return295_phase_material_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "{task}/parameters/contact_H020_return295_phase_material_4f20805d.json",
         "--plan-sha256",
-        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
-        "--cache",
-        "{cache}",
+        "42e35e31d78ae40a64a048efac9d3e0c522f095285d40bed43dfda1eebd72bb3",
         "--grid-dir",
         "{grid}",
+        "--cache",
+        "{cache}",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
-        "--release-action",
-        "register",
+        "--minutes",
+        "270",
         "--kernel-cache-mib",
         "7500",
         "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "4"
       ]
     },
     {
-      "name": "H060-actual-zero-face-original-step5-history-continuation",
-      "script": "amplitude_actual_zero_face_history_4f20805d.py",
+      "name": "H060-outgoing-first-three-actual-phase-fields-legacy-virtual-work",
+      "script": "amplitude_H060_three_phase_fields_legacy_work_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -39,40 +35,16 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_actual_zero_face_history_step5_4f20805d.json",
+        "parameters/amplitude_H060_three_phase_fields_legacy_work_4f20805d.json",
         "--plan-sha",
-        "5fc514d4f08bd8f07980e1397f89785e83a52677c745746a8cb83c4a74bd701d",
+        "997fe9e7aa4c5e49e4811ee4f361d8b20be553c7e7c479d0c0f2f5feb7525915",
         "--minutes",
-        "270",
-        "--max-steps",
-        "80",
-        "--resume",
-        "47317152853/1/H060-restored-native-grid-cached-actual-step5-prefix-resume/15845726374/6bf010675dc1d72cdf6ba956ffd9a7913472706ceec2484c61f5ea928e73b402"
+        "266"
       ]
     },
     {
-      "name": "fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume",
-      "script": "fold_h005_joint_material_strided_resume_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_h005_joint_material_strided_checkpoint_continuation_4f20805d.json",
-        "--request-sha",
-        "5228007f59ae51352e6851d5a6d8bf3ed36bb61944c82527b73d89f929b3b3e1",
-        "--minutes",
-        "273",
-        "--resume",
-        "47311366441/1/fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots/15852690730/c18e5b51230174cf3600bda65aca112f524419820c31fa9e43f8a9c7b5a48180"
-      ]
-    },
-    {
-      "name": "H010-two-3975-to-4239-shoulders-from-archived-ancestor-progress",
-      "script": "amplitude_H010_distal_shoulder_archived_progress_4f20805d.py",
+      "name": "H150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -81,13 +53,29 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_distal_shoulder_archived_progress_4f20805d.json",
+        "parameters/amplitude_H150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
         "--plan-sha",
-        "df4b076eb302793697b0a734157760382f118aebe7ab826718479b000d3ff785",
+        "9bbdff130d309864c07fb32e168ccc53c66ffa73bb672ed687eb1983de5c2d30",
         "--minutes",
-        "266",
-        "--max-steps",
-        "75"
+        "260"
+      ]
+    },
+    {
+      "name": "D150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
+        "--plan-sha",
+        "2e01c822a1131278950f03446ffb6240fc3e18e0d4f4706fd8f444b72e447870",
+        "--minutes",
+        "260"
       ]
     }
   ]
