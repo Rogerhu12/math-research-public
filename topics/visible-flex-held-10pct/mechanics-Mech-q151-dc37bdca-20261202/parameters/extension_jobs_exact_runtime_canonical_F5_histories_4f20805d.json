@@ -1,0 +1,92 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Resume the four requested H150 thicknesses after exact native-coordinate restoration and a corrected material-interface check.",
+  "source_parameters": [
+    "parameters/amplitude_H010_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H020_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H040_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H080_exact_runtime_canonical_F5_history_step5_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "H010-exact-runtime-canonical-F5-actual-history-step5",
+      "script": "amplitude_canonical_F5_recovered_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "0de9a43da13e0c5ca2bf27b7f7c5736da51d5dee49f80adf60f804441e140f4c",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H020-exact-runtime-canonical-F5-actual-history-step5",
+      "script": "amplitude_canonical_F5_recovered_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "fe9fb962a57e5110fca5025f35a1888444d2622423ac1b7a6f8bd885b5bd46d1",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H040-exact-runtime-canonical-F5-actual-history-step5",
+      "script": "amplitude_canonical_F5_recovered_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H040_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "0e5a76f3f16091045e88f8d3a7fd36763edf79e2e3fa7604f88acdabcb82a3ff",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H080-exact-runtime-canonical-F5-actual-history-step5",
+      "script": "amplitude_canonical_F5_recovered_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H080_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "995e1a80fb8361849df4e5d8759bf11d3a09356b6ac4ea494771e5268dd5749b",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}
