@@ -1,21 +1,69 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Measure the 35 registered material-direction variations of the already computed 30-degree K81/M9 source center. Reuse its actual direct native reference and the compatible portions of the measured K65 unit natural borders; evaluate only the missing K81 rows and actual source variations. Do not repeat the accepted fold solve or report a converged critical thickness.",
+  "purpose": "Continue the three actual H150 held-shell force candidates from run 94: the 0.8 mm fixed-finger free-lower-end state at 50 degrees, the 0.4 mm fixed-finger synchronous return state at 105 degrees, and the 0.4 mm soft-finger synchronous outward state at 115 degrees. Reuse the measured fields, gradients, displacement maps and natural components. Apply the original fine-source stationarity and all subsequent physical gates. Include future held-history code without requesting a history from an unobserved parent.",
   "jobs": [
     {
-      "name": "fold-a30-original48-K81-M9-center-measured-35-material-directions",
-      "script": "fold_a30_K81_M9_measured_material_work_4f20805d.py",
+      "name": "contact-H080-fixed-free50-true-phase-G5-force-continuation",
+      "script": "contact_measured_force_phase_continue_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_free50_actual_phase_force_continue_4f20805d.json",
+        "--plan-sha256",
+        "aa507c1dfac7e1c7660e730e8ee2d6816a409e24a59ba65e3d48e3d025ca88b2",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-return105-true-phase-G5-force-continuation",
+      "script": "contact_measured_force_phase_continue_4f20805d.py",
+      "args": [
         "--plan",
-        "parameters/fold_a30_K81_M9_measured_35_material_directions_4f20805d.json",
-        "--plan-sha",
-        "9af601362296abb0e549e21f74ac1d7d564ea1e6701ab33174583d88583a16a3",
+        "{task}/parameters/contact_H040_fixed_sync_return105_actual_phase_force_continue_4f20805d.json",
+        "--plan-sha256",
+        "cc6f113fff2d43dc4c01eb818d5b7d90c228bf5e4a58f7c0d9b445158d628f0a",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-sync-out115-true-phase-G5-force-continuation",
+      "script": "contact_measured_force_phase_continue_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_soft_sync_out115_actual_phase_force_continue_4f20805d.json",
+        "--plan-sha256",
+        "73e74aa0d84f83e315435dc7052f341a263a765f20702df75ea47f342d1b8ce9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
         "--minutes",
         "270"
       ]

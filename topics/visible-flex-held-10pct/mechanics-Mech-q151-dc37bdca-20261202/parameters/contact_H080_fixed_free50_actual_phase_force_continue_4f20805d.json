@@ -1,0 +1,35 @@
+{
+  "original_plan": "parameters/contact_H080_fixed_free_measured_phase_force_face_rho_4f20805d.json",
+  "target": "h080-fixed-free-10",
+  "actual_source": {
+    "run": "47299891983",
+    "case": "contact-H080-fixed-free-three-real-fields-material-phase-source-and-force",
+    "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+    "job_id": 144928568208,
+    "receipt_path": "results/runs/47299891983/extension-1-contact-H080-fixed-free-three-real-fields-material-phase-source-and-force/run.json",
+    "receipt_sha256": "de9a952ba9c09211de18b0267031857d14cb4051aac7a7c20388aaf473e88a7b",
+    "artifact_id": 15846020306,
+    "zip_sha256": "21596282e06609b0a9f5259a26d00a65f167618ae79aed46bef881be3e5bb337",
+    "zip_bytes": 9291102,
+    "producer_solver_step": "failure",
+    "producer_sha256": "8fce3867001bf5d74593b4085f037a405bd3b15e0a110baef83df47ab2159476",
+    "original_plan_sha256": "a09f3e0cb7cd1aa6632e060643af2f6609e584f7370b74a87bb230e50fa57ead",
+    "summary_sha256": "1d683600e902965e1674eae6977e9e9ff596609cfc38989b902b303573f01ac7",
+    "frames_sha256": "265b67e5d250974676385f84bd961fc25c19777baede3e55a4e2c7f1be690c65",
+    "tiles_sha256": "544af5e0af9096253f5dca4c554e906da6874486d36807c9fac5350c0c9374c5",
+    "target_initial_sha256": "bd8d47bb8d761b658159e22353405b10617417ce6707fbd77c28312bd0e65810",
+    "pointer_sha256": "1c82315d07feea62305c176cb6a00439d57e81add496fd64f28cf3c1f3985019",
+    "endpoint_sha256": "d5b54567f9cece0898b83b1e317e0bdad4818e41213e2fb5b4a9b89fc2ed256c"
+  },
+  "implementations": {
+    "contact_selected_phase_gradient_polish_4f20805d.py": "f839c8f0f5b6862129a03ce8fc9dd9fecb33ff8f861861de8e0fadc3ddbac182",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7"
+  },
+  "start_kind": "real last accepted G5 iterate, one original derivative recovery if its saved full gradient was unavailable",
+  "start": {
+    "state_x": "93430260d4b62ede969bab13c4d77eb7a20875406b9e0902e22a4d6e404aa3d8",
+    "state_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "projected_inf": 0.00004445780486436312
+  },
+  "scope": "Only this branch is continued in its unchanged 639-component shell chart and actual imposed controls. Full source gradient and original angular/radial/face/spectrum checks remain independent."
+}

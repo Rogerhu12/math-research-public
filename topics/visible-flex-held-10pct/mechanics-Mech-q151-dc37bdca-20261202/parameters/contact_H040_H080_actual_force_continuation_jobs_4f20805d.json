@@ -1,0 +1,70 @@
+{
+  "jobs": [
+    {
+      "name": "contact-H080-fixed-free50-true-phase-G5-force-continuation",
+      "script": "contact_measured_force_phase_continue_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_free50_actual_phase_force_continue_4f20805d.json",
+        "--plan-sha256",
+        "aa507c1dfac7e1c7660e730e8ee2d6816a409e24a59ba65e3d48e3d025ca88b2",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-return105-true-phase-G5-force-continuation",
+      "script": "contact_measured_force_phase_continue_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_sync_return105_actual_phase_force_continue_4f20805d.json",
+        "--plan-sha256",
+        "cc6f113fff2d43dc4c01eb818d5b7d90c228bf5e4a58f7c0d9b445158d628f0a",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-sync-out115-true-phase-G5-force-continuation",
+      "script": "contact_measured_force_phase_continue_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_soft_sync_out115_actual_phase_force_continue_4f20805d.json",
+        "--plan-sha256",
+        "73e74aa0d84f83e315435dc7052f341a263a765f20702df75ea47f342d1b8ce9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}

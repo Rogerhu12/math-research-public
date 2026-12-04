@@ -1,0 +1,521 @@
+{
+  "schema": "q151-received-nine-actual-first-cycle-extended-material-source-fields-v1",
+  "source_rule": "G5 on the 855 original shoulder intervals and the registered cap panels with 512 angular nodes",
+  "held_model": "Original K12/M8/F15 plus twelve registered direct material phase directions; retain each true fixed or compliant, free or synchronous hand.",
+  "source_stationarity": 0.00002,
+  "cases": [
+    {
+      "run": "47299891983",
+      "case": "contact-H080-fixed-free-three-real-fields-material-phase-source-and-force",
+      "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+      "job_id": 144928568208,
+      "receipt": "results/runs/47299891983/extension-1-contact-H080-fixed-free-three-real-fields-material-phase-source-and-force/run.json",
+      "receipt_sha256": "de9a952ba9c09211de18b0267031857d14cb4051aac7a7c20388aaf473e88a7b",
+      "registered_artifact": {
+        "id": 15846020306,
+        "bytes": 9291102,
+        "sha256": "21596282e06609b0a9f5259a26d00a65f167618ae79aed46bef881be3e5bb337"
+      },
+      "signed_shared_material_sha256": "544af5e0af9096253f5dca4c554e906da6874486d36807c9fac5350c0c9374c5",
+      "signed_frames_sha256": "265b67e5d250974676385f84bd961fc25c19777baede3e55a4e2c7f1be690c65",
+      "shared_source": {
+        "new_geometry_tiles": 2218,
+        "restored": 0,
+        "fields": 3,
+        "rule": "g5t512"
+      },
+      "normalized_direct_source_check": true,
+      "elapsed_budget": "Measured source tile advances and last accepted physical states remain available",
+      "fields": [
+        {
+          "name": "h080-fixed-free-10",
+          "index": 10,
+          "theta_deg": 50,
+          "direction": "increasing",
+          "roles": [
+            "max_abs_control_torque_Nm",
+            "middle_abs_fine_readback_peak",
+            "minus_hand_force_N",
+            "plus_hand_force_N"
+          ],
+          "native_x_sha256": "b3840d8d2743a1dbf02538c48b596e45185a4d55a98ff13549f3a5f171bd3cf4",
+          "native_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "direct_chart_x_sha256": "48374e52b850e21eb6af4e6da71b86754eb9cd4f92a0618d97438c888de46772",
+          "control_signature": "1cb13d65b102b4c9d071f49d813aea79ff8627043e303243b83f213b98654094",
+          "old_allowed": 621,
+          "expanded_allowed": 633,
+          "original_G5_inf": 0.08755116372667386,
+          "added_twelve_inf": 2.6880833000552626,
+          "expanded_G5_inf": 2.6880833000552626,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              22.722756960682123,
+              22.722756712070105
+            ],
+            "independent_spring_travel_mm": [
+              0,
+              0
+            ],
+            "projected_cosine_ratio": 1.0775819011705365,
+            "harmonic_amplitude_ratio": 1.3818633840432417,
+            "upper_drive_torque_Nm": 0.6532568788205617,
+            "lower_drive_torque_Nm": 0,
+            "total_drive_torque_Nm": 0.6532568788205617,
+            "membrane_J": 0.028730279976528852,
+            "bending_J": 0.1049865701719888,
+            "shell_J": 0.13371685014851767,
+            "contact_J": 0.0011597329733070774,
+            "spring_J": 0,
+            "total_potential_J": 0.13487658312182474
+          },
+          "initial_source": "fields/h080-fixed-free-10/initial.json",
+          "initial_sha256": "bd8d47bb8d761b658159e22353405b10617417ce6707fbd77c28312bd0e65810",
+          "last_actual": {
+            "progress_sha256": "1c82315d07feea62305c176cb6a00439d57e81add496fd64f28cf3c1f3985019",
+            "member": "fields/h080-fixed-free-10/states/d5b54567f9cece0898b83b1e317e0bdad4818e41213e2fb5b4a9b89fc2ed256c.npz",
+            "state_sha256": "d5b54567f9cece0898b83b1e317e0bdad4818e41213e2fb5b4a9b89fc2ed256c",
+            "x_sha256": "93430260d4b62ede969bab13c4d77eb7a20875406b9e0902e22a4d6e404aa3d8",
+            "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+            "projected_inf": 0.00004445780486436312,
+            "projected_l2": 0.0000764142678619776,
+            "constrained_pose": true,
+            "normalized_control_error": 7.954679531177108e-15,
+            "stationary": false,
+            "opening_reactions_N": [
+              16.50841422470586,
+              16.50841422470088
+            ],
+            "independent_spring_travel_mm": [
+              0,
+              0
+            ],
+            "projected_cosine_ratio": 1.002701705765473,
+            "harmonic_amplitude_ratio": 1.3416454644316784,
+            "upper_drive_torque_Nm": 0.4472253323791752,
+            "lower_drive_torque_Nm": 0,
+            "total_drive_torque_Nm": 0.4472253323791752,
+            "membrane_J": 0.009570860258521345,
+            "bending_J": 0.11199622119404236,
+            "shell_J": 0.12156708145256372,
+            "contact_J": 0.0007198341039577795,
+            "spring_J": 0,
+            "total_potential_J": 0.12228691555652149
+          }
+        },
+        {
+          "name": "h080-fixed-free-16",
+          "index": 16,
+          "theta_deg": 80,
+          "direction": "increasing",
+          "roles": [
+            "interior_abs_fine_readback_peak",
+            "surface_abs_fine_readback_peak",
+            "surface_max_fine_readback_peak"
+          ],
+          "native_x_sha256": "09f7bb4467e0f9599d2328fca47b12128a86febab3ec6d8c1bfbd5e028836e6e",
+          "native_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "direct_chart_x_sha256": "3b005150732ff7e88049e758cd9c4d90a70905170b1c62ae3a886bc3e39ca874",
+          "control_signature": "979ea44c27b55ccb07d959dd90c75b83e1afeba1664e23f2f5ddf763d75348ce",
+          "old_allowed": 621,
+          "expanded_allowed": 633,
+          "original_G5_inf": 0.1425154440523637,
+          "added_twelve_inf": 0.41994402629525124,
+          "expanded_G5_inf": 0.41994402629525124,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              21.875494945153196,
+              21.875504958443123
+            ],
+            "independent_spring_travel_mm": [
+              0,
+              0
+            ],
+            "projected_cosine_ratio": -0.6083685807541299,
+            "harmonic_amplitude_ratio": 1.114894675218024,
+            "upper_drive_torque_Nm": 0.3394585663418347,
+            "lower_drive_torque_Nm": 0,
+            "total_drive_torque_Nm": 0.3394585663418347,
+            "membrane_J": 0.005139639776106343,
+            "bending_J": 0.3597790015479565,
+            "shell_J": 0.3649186413240628,
+            "contact_J": 0.0010889108523342876,
+            "spring_J": 0,
+            "total_potential_J": 0.3660075521763971
+          },
+          "initial_source": "fields/h080-fixed-free-16/initial.json",
+          "initial_sha256": "d59333a084a861caf914c808a3951b03916f64ce2ee570d2b8f42db929a4a8df"
+        },
+        {
+          "name": "h080-fixed-free-54",
+          "index": 54,
+          "theta_deg": 270,
+          "direction": "increasing",
+          "roles": [
+            "min_true_two_component_amplitude_ratio"
+          ],
+          "native_x_sha256": "a0d3502d3c60333599dae4ef89924bf07976f4d881e70e3b1051fd3c9bddf97f",
+          "native_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "direct_chart_x_sha256": "d4f0be27183dfc6ba8d6f2f00efa59722658ff80039d6fc4f88a69ab5ec096e9",
+          "control_signature": "77280e8af207744675a9a430de7fda9ac5f6c20e0779a03891fb607a575a6589",
+          "old_allowed": 621,
+          "expanded_allowed": 633,
+          "original_G5_inf": 0.1716482888813097,
+          "added_twelve_inf": 0.2752218171396331,
+          "expanded_G5_inf": 0.2752218171396331,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              21.29785633732389,
+              21.297850592688327
+            ],
+            "independent_spring_travel_mm": [
+              0,
+              0
+            ],
+            "projected_cosine_ratio": -0.9851191051113504,
+            "harmonic_amplitude_ratio": 0.9851191051114571,
+            "upper_drive_torque_Nm": 2.2336727922755985e-7,
+            "lower_drive_torque_Nm": 0,
+            "total_drive_torque_Nm": 2.2336727922755985e-7,
+            "membrane_J": 0.004008983533654683,
+            "bending_J": 0.3888206816993509,
+            "shell_J": 0.3928296652330056,
+            "contact_J": 0.0010373552993013571,
+            "spring_J": 0,
+            "total_potential_J": 0.39386702053230693
+          },
+          "initial_source": "fields/h080-fixed-free-54/initial.json",
+          "initial_sha256": "c6a3038e9bf0f29730f440c6f15f216de0555131874dc1ae918d20a113198a51"
+        }
+      ]
+    },
+    {
+      "run": "47299891983",
+      "case": "contact-H040-two-sync-six-real-fields-material-phase-source-and-force",
+      "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+      "job_id": 144928568414,
+      "receipt": "results/runs/47299891983/extension-1-contact-H040-two-sync-six-real-fields-material-phase-source-and-force/run.json",
+      "receipt_sha256": "138d52443c5b5a20eb6f4b3e945b03be6537cca16a45e5949297e96dc58f9f27",
+      "registered_artifact": {
+        "id": 15846945020,
+        "bytes": 9316640,
+        "sha256": "ca02442d6fb343343b2fb5e7e77d323b2c30bf93030bd47185308a64f5ebdf7f"
+      },
+      "signed_shared_material_sha256": "4a1c0c41265ddc984ed3accf9b3ca31f62bd15311f1b1bf20300bb2a1659e0d7",
+      "signed_frames_sha256": "5741bb349050fb2c886bb79960cd8a0179da38cf222f83ac13ee8510bdce44b0",
+      "shared_source": {
+        "new_geometry_tiles": 2218,
+        "restored": 0,
+        "fields": 6,
+        "rule": "g5t512"
+      },
+      "normalized_direct_source_check": true,
+      "elapsed_budget": "Measured source tile advances and last accepted physical states remain available",
+      "fields": [
+        {
+          "name": "h040-compliant-sync-126",
+          "index": 126,
+          "theta_deg": 90,
+          "direction": "decreasing",
+          "roles": [
+            "min_true_two_component_amplitude_ratio"
+          ],
+          "native_x_sha256": "f0b36396c411cecc4ee2d89318e7e6e4c2b142658f83be8c028a5d7213caea85",
+          "native_d_sha256": "19e9d4f29404b22ba2d6b109a0b26bd78c046f96f36ca34bfd26e6331bbdb68b",
+          "direct_chart_x_sha256": "0ea7fa1b8ed1b1e9f2d820ad750a1e10e6217c19ccf511f62adaac49a221874a",
+          "control_signature": "3c650ecec9c129c28fee9813b9aeb2218f2d0849d8d64c211c96b7b3fbe0d1ba",
+          "old_allowed": 622,
+          "expanded_allowed": 634,
+          "original_G5_inf": 0.06043644041854909,
+          "added_twelve_inf": 0.06740277428570828,
+          "expanded_G5_inf": 0.06740277428570828,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              2.2620525795557542,
+              2.2620541532127576
+            ],
+            "independent_spring_travel_mm": [
+              2.262054031944424,
+              2.262051998698025
+            ],
+            "projected_cosine_ratio": -0.7520926997461135,
+            "harmonic_amplitude_ratio": 0.752092699746164,
+            "upper_drive_torque_Nm": -6.940259042011399e-8,
+            "lower_drive_torque_Nm": 8.455800621872068e-8,
+            "total_drive_torque_Nm": 1.5155415798606686e-8,
+            "membrane_J": 0.00027758314711711566,
+            "bending_J": 0.03844165037382297,
+            "shell_J": 0.03871923352094009,
+            "contact_J": 0.00003544105794197866,
+            "spring_J": 0.005116883844124878,
+            "total_potential_J": 0.04387155842300695
+          },
+          "initial_source": "fields/h040-compliant-sync-126/initial.json",
+          "initial_sha256": "b4c7e61d0d64e099a7d33a962402bbdc3eb19bec25ad7c5ad14cd6539e33fa6d"
+        },
+        {
+          "name": "h040-compliant-sync-19",
+          "index": 19,
+          "theta_deg": 95,
+          "direction": "increasing",
+          "roles": [
+            "exterior_abs_fine_readback_peak",
+            "surface_abs_fine_readback_peak",
+            "surface_max_fine_readback_peak"
+          ],
+          "native_x_sha256": "5ad5e12c6550bda14b4d2f5b5027447eca81a6d5a84a43b95204c082575b939c",
+          "native_d_sha256": "1b7b78bbde31c098bc8b93424a560faf332540948051c113eec93468199e91a7",
+          "direct_chart_x_sha256": "191d4e374f84c8d6b17ffc03ad9e5504aa963aac3db783da9ac0e9063c44c5a2",
+          "control_signature": "abaec4e33cb98f0c19971dffaf33c60587666dd42966e05b3b1f2576ee5be1be",
+          "old_allowed": 622,
+          "expanded_allowed": 634,
+          "original_G5_inf": 0.054100169784744814,
+          "added_twelve_inf": 0.20418507615933199,
+          "expanded_G5_inf": 0.20418507615933199,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              2.2555113267838856,
+              2.255513361097169
+            ],
+            "independent_spring_travel_mm": [
+              2.255514649972268,
+              2.2555154274621545
+            ],
+            "projected_cosine_ratio": -0.6592332925718423,
+            "harmonic_amplitude_ratio": 0.8024066091075119,
+            "upper_drive_torque_Nm": -0.008623853592655516,
+            "lower_drive_torque_Nm": -0.010356667765356407,
+            "total_drive_torque_Nm": -0.018980521358011922,
+            "membrane_J": 0.0002562983320974975,
+            "bending_J": 0.03756856254028484,
+            "shell_J": 0.037824860872382335,
+            "contact_J": 0.00003596671842306795,
+            "spring_J": 0.005087348089879653,
+            "total_potential_J": 0.04294817568068506
+          },
+          "initial_source": "fields/h040-compliant-sync-19/initial.json",
+          "initial_sha256": "8ca8a6c929754c09c9069aace6e64f1b3caa20e926aad9f4c5d1568f13fdcb66"
+        },
+        {
+          "name": "h040-compliant-sync-23",
+          "index": 23,
+          "theta_deg": 115,
+          "direction": "increasing",
+          "roles": [
+            "max_abs_control_torque_Nm",
+            "minus_hand_force_N",
+            "plus_hand_force_N"
+          ],
+          "native_x_sha256": "2e96c8e88e8598799d043d107c523e0351fec2bb1163d4afe08001c5e7ca8c26",
+          "native_d_sha256": "d31bcb047808cfbdd061472e9157a045d1de69a85ac071480aa338d40469f82b",
+          "direct_chart_x_sha256": "2885486cee8cde03a47a74c5014d30a3a7992d1fb793a5130e97a610c7fda5a1",
+          "control_signature": "31c9be51289d4136a06b147496566613384589372b8cc19bc7e591a90fe9763e",
+          "old_allowed": 622,
+          "expanded_allowed": 634,
+          "original_G5_inf": 0.03792975471407914,
+          "added_twelve_inf": 0.7135797487253108,
+          "expanded_G5_inf": 0.7135797487253108,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              2.5338895742163565,
+              2.5338952108391224
+            ],
+            "independent_spring_travel_mm": [
+              2.5338881855161204,
+              2.5338916660781137
+            ],
+            "projected_cosine_ratio": 0.5466601001744525,
+            "harmonic_amplitude_ratio": 1.177862008408513,
+            "upper_drive_torque_Nm": -0.03848470221730633,
+            "lower_drive_torque_Nm": -0.03468224742380122,
+            "total_drive_torque_Nm": -0.07316694964110755,
+            "membrane_J": 0.0008607149880653464,
+            "bending_J": 0.02026554559181975,
+            "shell_J": 0.021126260579885096,
+            "contact_J": 0.000044551276084822024,
+            "spring_J": 0.006420598156059148,
+            "total_potential_J": 0.027591410012029065
+          },
+          "initial_source": "fields/h040-compliant-sync-23/initial.json",
+          "initial_sha256": "e4351d8429e83b1a1de847952dcfe58dceba13b67bd681145035b1b59d3229c5"
+        },
+        {
+          "name": "h040-fixed-sync-123",
+          "index": 123,
+          "theta_deg": 105.00000000000001,
+          "direction": "decreasing",
+          "roles": [
+            "max_abs_control_torque_Nm",
+            "membrane_J_fine_readback_peak",
+            "minus_hand_force_N"
+          ],
+          "native_x_sha256": "f9ef8b998c62b55d2eef45e1d953b473aae462079eb6f6c878466adc2b6a4505",
+          "native_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "direct_chart_x_sha256": "b9bd496f4faced70df2b677207a42905fdaf5bafb6f31db3626fc354f0d90874",
+          "control_signature": "ee3204ec2130186eb32c94935d6e2325d816760654bc088546ff993d4bef89f4",
+          "old_allowed": 620,
+          "expanded_allowed": 632,
+          "original_G5_inf": 0.111590640438018,
+          "added_twelve_inf": 1.5042923670106876,
+          "expanded_G5_inf": 1.5042923670106876,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              5.056591106988845,
+              5.0565959852146145
+            ],
+            "independent_spring_travel_mm": [
+              0,
+              0
+            ],
+            "projected_cosine_ratio": -0.10543516473531533,
+            "harmonic_amplitude_ratio": 1.3087740594734405,
+            "upper_drive_torque_Nm": -0.06127711816288778,
+            "lower_drive_torque_Nm": -0.06683792785948978,
+            "total_drive_torque_Nm": -0.12811504602237755,
+            "membrane_J": 0.004649306743755465,
+            "bending_J": 0.04225497140861376,
+            "shell_J": 0.04690427815236923,
+            "contact_J": 0.00012161865205463187,
+            "spring_J": 0,
+            "total_potential_J": 0.04702589680442386
+          },
+          "initial_source": "fields/h040-fixed-sync-123/initial.json",
+          "initial_sha256": "eff3c6b59441dbbfc292d521014b2f2a36073b0e5c028365a4a49bf888385e3d",
+          "last_actual": {
+            "progress_sha256": "db2a49440926c0fa106aadd87077431490ffa26e0ddb4da9968b5498dadb4d9f",
+            "member": "fields/h040-fixed-sync-123/states/4096915eedc7d51c2c356cb180491ed65ed6b42035416e04c88c0ecbd0081568.npz",
+            "state_sha256": "4096915eedc7d51c2c356cb180491ed65ed6b42035416e04c88c0ecbd0081568",
+            "x_sha256": "40ab9d8d371cc1bdf50ea9fdc6c7ca02473ba4cea376be0423d8327fcdc9dd39",
+            "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+            "projected_inf": 1.1569835705190976,
+            "projected_l2": 1.9043968235239392,
+            "constrained_pose": true,
+            "normalized_control_error": 3.160889578169581e-15,
+            "stationary": false,
+            "opening_reactions_N": [
+              3.036364245017926,
+              3.036363942386906
+            ],
+            "independent_spring_travel_mm": [
+              0,
+              0
+            ],
+            "projected_cosine_ratio": -0.25697900774294474,
+            "harmonic_amplitude_ratio": 1.222954207973347,
+            "upper_drive_torque_Nm": -0.033770968628315925,
+            "lower_drive_torque_Nm": -0.03016209887425018,
+            "total_drive_torque_Nm": -0.06393306750256611,
+            "membrane_J": 0.001019848519843552,
+            "bending_J": 0.04206261341205431,
+            "shell_J": 0.04308246193189786,
+            "contact_J": 0.00005726974419357381,
+            "spring_J": 0,
+            "total_potential_J": 0.04313973167609143
+          }
+        },
+        {
+          "name": "h040-fixed-sync-18",
+          "index": 18,
+          "theta_deg": 90,
+          "direction": "increasing",
+          "roles": [
+            "min_true_two_component_amplitude_ratio"
+          ],
+          "native_x_sha256": "aee4275bc0d230fc22b24858ea83791c3b9b86141a863613f4863ca82e7498dd",
+          "native_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "direct_chart_x_sha256": "4262ce66c3126c51efc8aa0cfa8da31c0523d393ca01749826e26ac3c1a1dca0",
+          "control_signature": "9aab0495dcc641f5a45b7fdcbb4a01f3acbe8c1d8368e7fe7824f5b7dd7f8226",
+          "old_allowed": 620,
+          "expanded_allowed": 632,
+          "original_G5_inf": 0.04961064374541835,
+          "added_twelve_inf": 0.05351779044283577,
+          "expanded_G5_inf": 0.05351779044283577,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              2.6991811317786256,
+              2.6991807043884526
+            ],
+            "independent_spring_travel_mm": [
+              0,
+              0
+            ],
+            "projected_cosine_ratio": -0.9953888142439954,
+            "harmonic_amplitude_ratio": 0.9953888142466065,
+            "upper_drive_torque_Nm": -8.013841767503527e-8,
+            "lower_drive_torque_Nm": -7.526591469956266e-8,
+            "total_drive_torque_Nm": -1.5540433237459793e-7,
+            "membrane_J": 0.00013384444285880756,
+            "bending_J": 0.04959298524327217,
+            "shell_J": 0.049726829686130986,
+            "contact_J": 0.00004741421514998332,
+            "spring_J": 0,
+            "total_potential_J": 0.04977424390128097
+          },
+          "initial_source": "fields/h040-fixed-sync-18/initial.json",
+          "initial_sha256": "dd4830a92b3ce7f0e6f7b331469ec2e289f5779fbb1fd4a99de90fab0b7ef57d"
+        },
+        {
+          "name": "h040-fixed-sync-87",
+          "index": 87,
+          "theta_deg": 285,
+          "direction": "decreasing",
+          "roles": [
+            "interior_abs_fine_readback_peak",
+            "surface_abs_fine_readback_peak",
+            "surface_min_fine_readback_peak"
+          ],
+          "native_x_sha256": "9d04167cd1f52d1e0f8d15ccfdf1c04b74793e6e06739fc76ed5371e637ec8a6",
+          "native_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "direct_chart_x_sha256": "fe1c087ca10302d57c4f0a077dfc3d7d84524f63999c0ec97a8319fc8553efc1",
+          "control_signature": "7181e085e938e4546e1cb1396c317a6c9f4bb1975ae78c89c7bdaeb632af0e86",
+          "old_allowed": 620,
+          "expanded_allowed": 632,
+          "original_G5_inf": 0.11159548354633057,
+          "added_twelve_inf": 1.504293621259449,
+          "expanded_G5_inf": 1.504293621259449,
+          "original_G5_stationary": false,
+          "expanded_G5_stationary": false,
+          "measured_at_original_x": {
+            "opening_reactions_N": [
+              5.056580199538859,
+              5.056578495369964
+            ],
+            "independent_spring_travel_mm": [
+              0,
+              0
+            ],
+            "projected_cosine_ratio": -0.1054344766758398,
+            "harmonic_amplitude_ratio": 1.30877446369699,
+            "upper_drive_torque_Nm": -0.061276595128823386,
+            "lower_drive_torque_Nm": -0.06683819258204113,
+            "total_drive_torque_Nm": -0.12811478771086451,
+            "membrane_J": 0.004649302017653054,
+            "bending_J": 0.042254976671321574,
+            "shell_J": 0.04690427868897463,
+            "contact_J": 0.00012161812020225307,
+            "spring_J": 0,
+            "total_potential_J": 0.047025896809176876
+          },
+          "initial_source": "fields/h040-fixed-sync-87/initial.json",
+          "initial_sha256": "98ad7018aad990a19fd10b6eaacefd71b1e5e02397b0f931f93f3db4c3b3199f"
+        }
+      ]
+    }
+  ],
+  "scope": "Official small text members and parent manifests are verified here. The source jobs retained nine direct-chart reads and two accepted G5 intermediate fields. A nonstationary intermediate field supplies a continuation seed. Independent mesh, peak, stability and entire-cycle conclusions require their own actual returned physical results."
+}
