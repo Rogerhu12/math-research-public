@@ -6,6 +6,15 @@ import {createHash} from 'node:crypto';
 function aggregate(sources, read) {
   const result = {};
   for (const source of sources) {
+    if (source.accepted) {
+      const old=JSON.parse(read(source.accepted)), obs=old.observation;
+      if (!old.source.producer.endsWith('/'+source.archive_id+'/'+source.archive_sha256) ||
+          old.source.source_commit!==source.source_sha || obs.fields!==obs.points.length) throw Error('Earlier signed determination');
+      result[source.label]={accepted_receipt:source.accepted.path, fields:obs.fields,
+        stationary:obs.passing_full_256_stationarity, signed_csv_sha256:obs.signed_field_csv_sha256,
+        displacement_space_or_stability_verified:obs.displacement_space_or_deformed_stability_verified};
+      continue;
+    }
     if (source.result) {
       const d = JSON.parse(read(source.result));
       if (d.K!==81 || d.M!==5 || d.h_mm!==.01 || d.angle_deg!==90 || !d.held_pair_difference) throw Error('Wrong fixed wall');
