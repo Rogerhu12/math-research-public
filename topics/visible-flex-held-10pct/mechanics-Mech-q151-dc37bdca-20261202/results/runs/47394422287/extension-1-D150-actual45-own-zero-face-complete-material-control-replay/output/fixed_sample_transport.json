@@ -1,0 +1,41 @@
+{
+  "schema": "q151-process-local-fixed-sample-cache-v1",
+  "context": {
+    "event": "ff18aa10694abb06bf8b5851fa2b825abdd71c190804b8c251d51e5d6ea86bad",
+    "h_mm": 0.6,
+    "natural_reference_sha256": "706ef61b1cbbf1ad24fffe2f5383228f73e1676bab13f7e9c89b3228ef3a66a7"
+  },
+  "context_sha256": "100132c99e344d9af3506a9f3bc334a11b947af4aed763f0995dc1e8dde525f2",
+  "implementation_sha256": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+  "cached_sample_count": 884,
+  "sample_manifest_sha256": "207b22ff179e3db3a85db0eb9891443f3229e5e1e379b8ae60a1a178cf8a7669",
+  "cache_closed": true,
+  "stats": {
+    "calls": 24501,
+    "original_sample_calls": 884,
+    "cache_hits": 23617,
+    "writes": 884,
+    "raw_bytes_written": 10759377120,
+    "stored_bytes": 6494546019,
+    "written_array_count": 49504,
+    "original_sample_seconds": 1150.9727231459956,
+    "write_seconds": 214.8524182430035,
+    "read_seconds": 1410.7288398530372,
+    "io_fallbacks": 0,
+    "layout_fallbacks": 0,
+    "space_fallbacks": 0,
+    "cache_corruption_fallbacks": 0,
+    "failures": []
+  },
+  "model_coefficients": 3009,
+  "material_h_mm": 0.6,
+  "scale": 0.8268001397202,
+  "old_sample_operator_changed": false,
+  "cached_equilibrium_or_force_arrays": 0,
+  "owner_sampler_replaced": false,
+  "copied_model_cannot_share_bound_sampler": true,
+  "full_raw_payload_digest_verified_on_every_load": true,
+  "restored_cross_process_cache_members": 0,
+  "numerical_acceptance_gates_changed": false,
+  "cache_disposable_not_an_official_array_artifact": true
+}
