@@ -1,0 +1,48 @@
+{
+  "source": "scripts/contact_cycle_4f20805d.py",
+  "source_sha256": "066ad2493370edae801cdb2233e1483107f9e6d6802229425628f94c2f1c9a7e",
+  "rows": [
+    {
+      "control": "0.6 fixed/free",
+      "run": "47332887695",
+      "path": "results/runs/47332887695/extension-1-contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase/output/field/terminal.json",
+      "sha256": "3b31d4d3a57c80a929aa2c0e386038023424994dcb6854b2e04a8f56c42213f7",
+      "x_sha256": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164",
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+    },
+    {
+      "control": "0.4 compliant/free",
+      "run": "47387579401",
+      "path": "results/runs/47387579401/extension-1-contact-H040-soft-free-two-actual-fine-pad-extrema-plus-12-material-directions/output/fields/force_candidate/terminal.json",
+      "sha256": "adc532853ff5930e07e7127328ca8bb32eade22211339556aa8cf1dc5260d900",
+      "x_sha256": "307e7352ab00ea448ce1479a4638e7af7b80f3dd9a64319a72f47845903f95d4",
+      "d_sha256": "f7b2b60783b657ba4f36288b1a4093dd59fe91e30fd2f8846a4734e26d52fa50"
+    },
+    {
+      "control": "0.8 compliant/sync",
+      "run": "47398254849",
+      "path": "results/runs/47398254849/extension-1-contact-H080-soft-sync-actual-held45-from-final-measured-G5-state/output/field/terminal.json",
+      "sha256": "c173fc6d3b0a820bd8d0e1e6938c5dbf88cd6d3309d0956a48747c1162f15f46",
+      "x_sha256": "806b370282900ca61cd4d617749e26d65bbdd95bdd45a6eeac4bb5cc98cdbcfa",
+      "d_sha256": "e912b8d8eba738b5d0774a532fa033e3cc917307901c4ee9c46e93647aa41cfe"
+    },
+    {
+      "control": "0.6 compliant/sync",
+      "run": "47408445327",
+      "path": "results/runs/47408445327/extension-1-contact-H060-soft-sync-return90-actual-634-current-G5-Newton/output/field/terminal.json",
+      "sha256": "e95a95eeabc271a32ce43be11c6a9284894c0940e11ee68e12e34f2b6e864cb4",
+      "x_sha256": "fe84afd6e14b17a373b5872eb24fd4be39baf2c837780cfa3bf6e489828a6ce5",
+      "d_sha256": "215d897e4ccfaefd0ea20ee59512f198d3b0ed5c971575562cc65cd7a27eab5f"
+    },
+    {
+      "control": "0.6 compliant/free",
+      "run": "47350839421",
+      "path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/output/fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/terminal.json",
+      "sha256": "f27a0c9f61a13cb33e6bab6cb715e06e4bbf9121976acfcd50c00969012b02db",
+      "x_sha256": "b7877253b93da653c8440e3a731aa4de75bcabec73a88895b421bc5bb4b59813",
+      "d_sha256": "caf3d4884b1a5e15b1a836dd2c6a8457a0579a1493586750a67c63603e61f5da"
+    }
+  ],
+  "definition": "At the same material quadrature nodes the held polar-hand body-frame shell positions are compared to the sampled isometry family. The mean squared Euclidean distance is weighted by the natural shell quadrature weights divided by area. The prescribed phase is minus the actual drive angle. The free-angle fit uses 36 phase seeds over 180 degrees and the bounded scalar refinement implemented by Isometry.evaluate. Material harmonic angle denotes half the argument of the projected second-harmonic pair.",
+  "scope": "Five individually registered stationary fields. Angles follow the original fixed-material discretization of the isometry family; these position errors do not establish a surface-strain error bound, convergence of a full cycle, or stability. Millimetres apply to physical positions. A separate canonical geometric comparison would evaluate the archived actual position and the signed canonical F(alpha) directly at the same material nodes for each of the prescribed and fitted phases, with the original fixed pole marker, body pose, dimensions and weights. Its RMS has not been computed here."
+}
