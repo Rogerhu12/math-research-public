@@ -49,7 +49,7 @@ def lift(fr):
     return q
 
 
-def pole_window(g,bd,B,S,n=384):
+def pole_window(g,bd,B,S,n=384,fixed_height=None):
     """All sampled meridians share one axis pole at (0,0,H). Singular cases stay unresolved."""
     r=(np.arange(n)+.5)/n
     p,v,K=g.geometry(r)
@@ -85,6 +85,13 @@ def pole_window(g,bd,B,S,n=384):
     hi=np.minimum(bd.X[:,2]+half,np.where(near,np.inf,(b+root)/a))
     # A singular station is read directly after a height is chosen. It does not discard height by pseudoinverse fiction.
     Hlow=max(S[0],float(lo.max()));Hhigh=min(S[1],float(hi.min()))
+    if fixed_height is not None:
+        c=c0-fixed_height*z
+        exact=np.concatenate((A,c[:,:,None]/np.sqrt(V)),axis=2)
+        joint=np.linalg.svd(exact,compute_uv=False)[:,0]-W
+        chord=vecnorm(bd.X-fixed_height*z)-L
+        rec.update(chosen_height=fixed_height,joint_excess=float(max(joint)),joint_angle=float(bd.u[np.argmax(joint)]),
+                   chord_excess=float(max(chord)),chord_angle=float(bd.u[np.argmax(chord)]))
     return dict(**rec,admitted=Hlow<=Hhigh+margin,window=[Hlow,Hhigh],
         lower_angle=bd.u[np.argmax(lo)],upper_angle=bd.u[np.argmin(hi)],unresolved_semidefinite_stations=int(near.sum()))
 
