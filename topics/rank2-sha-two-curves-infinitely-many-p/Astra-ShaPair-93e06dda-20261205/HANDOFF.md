@@ -34,4 +34,10 @@
 
 首次工作盘满导致 partial clone 失败；仅删除本会失败的新副本，随后在 /tmp/sha-pair-93e06dda-20261205 恢复浅部分克隆。公库已真实 pull 成功；私库已有 partial clone，首次 pull/sparse-index 因资源中断失败，正在恢复更小 tree-filter 副本。执行端随后 transport disconnected，首次本地 HANDOFF 写入失败，依根规矩8/17先用集成保全小文本；API 读取不记作实际 pull，不清理别人文件。令牌只进命令行临时进程环境，不进文件或提交。
 
-当前无新数学结论登记；完整证明才进入 results/。本文件保持小于10KB。
+## 本会话结果
+
+R1：给原二次类任意 $p^j$ 深度的有相位插值及精度；任取 $m$ 个不同阶恢复 $bmod p^m$，平方值插值恢复 $b^2$ 并给 $2v_p(b)<m$ 的充分检验。完整证明与最优性群环例在 results；不是两真实曲线的反例。**仍未证明无穷多个原 $b$ 非零。**
+
+运行时重置后公私两部分副本在 /tmp/sha-pair-93e06dda-recovery 重建。公库 actual pull 至 e5e7291e73c8aaadcf45b8beca5f9e091ccd5a7f，根与题面 blobs 未变；私库 clone 到 bbd9d1994c7339d9270ab75859cc261db2256ba5 后 actual pull 超时，继续恢复。完整文献核查 notes/literature-status-20261205.md 已加入。
+
+本文件保持小于10KB。
