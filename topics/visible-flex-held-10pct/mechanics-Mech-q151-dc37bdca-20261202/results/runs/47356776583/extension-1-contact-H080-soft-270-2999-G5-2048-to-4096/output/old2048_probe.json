@@ -1,0 +1,247 @@
+{
+  "owner": {
+    "original_q_endpoint": "ef0cff06c3a1de259c4281ef64800a7edd209d8e8f952a3c19a32711cf6ff7b1",
+    "operator": [
+      "f8ba90ce3330194a82f185c0ed5d49e764ceb45fc162959526b3848f67574382",
+      "469345686bd87aadd211e7941987b296446658734c62fd8b50ff4657812a77c9",
+      "fbf6ad92b1f94449b0e175f1c265d51eefffdcff2b196782bd63201298ed90de"
+    ],
+    "saved_spectrum_sha256": "dd85ec1220d8e8a13451721a1169801879fd67f398d9d1c429a9f468ff9c937b",
+    "probe_method": "36defd5a9721d56285f399dd615fb21f6c47a356d3646d52857bba1f1ab287d8"
+  },
+  "original_classification": "inconclusive_contact_tangent_calibration",
+  "result": {
+    "original_classification": "inconclusive_contact_tangent_calibration",
+    "original_full_dimension": 2999,
+    "original_complete_matrix_lambda": 0.002108238460777043,
+    "original_tolerance": 0.0002,
+    "final_classification": "resolved_positive_at_measured_two_spring_same_field_probes",
+    "probes": [
+      {
+        "step": 1e-05,
+        "half": 5e-06,
+        "directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1"
+        ],
+        "count": 4,
+        "all_actions_resolved": true,
+        "all_actual_HVPs_consistent": true,
+        "all_actual_active_sets_fixed": false,
+        "readings": [
+          {
+            "direction": "random_0",
+            "active_fixed": true,
+            "half_step_consistent": true,
+            "half_step_error": 9.14207388666537e-07,
+            "centered_actions_step_half_l2_difference": 1.2937807017179474e-06,
+            "predicted_action_l2": 51.0162945908107,
+            "floating_floor_by_step": [
+              7.034710714413443e-08,
+              1.406942142198672e-07
+            ],
+            "error_tolerance": 5.315817021091657e-06
+          },
+          {
+            "direction": "random_1",
+            "active_fixed": true,
+            "half_step_consistent": true,
+            "half_step_error": 3.478177173076858e-07,
+            "centered_actions_step_half_l2_difference": 1.382710097832732e-07,
+            "predicted_action_l2": 32.91288912763885,
+            "floating_floor_by_step": [
+              7.034710711946836e-08,
+              1.4069421420755426e-07
+            ],
+            "error_tolerance": 3.3012889127638844e-06
+          },
+          {
+            "direction": "finger_0",
+            "active_fixed": false,
+            "half_step_consistent": true,
+            "half_step_error": 0.6287344280821079,
+            "centered_actions_step_half_l2_difference": 0.4674871205161887,
+            "predicted_action_l2": 737.8871340427582,
+            "floating_floor_by_step": [
+              7.034713309774697e-08,
+              1.4069422841436276e-07
+            ],
+            "error_tolerance": 1.8699486227589832
+          },
+          {
+            "direction": "finger_1",
+            "active_fixed": false,
+            "half_step_consistent": true,
+            "half_step_error": 0.6287344341434047,
+            "centered_actions_step_half_l2_difference": 0.4674876359830023,
+            "predicted_action_l2": 737.8871340424165,
+            "floating_floor_by_step": [
+              7.034713309773948e-08,
+              1.4069422841436302e-07
+            ],
+            "error_tolerance": 1.8699506846262377
+          }
+        ]
+      },
+      {
+        "step": 5e-06,
+        "half": 2.5e-06,
+        "directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1"
+        ],
+        "count": 4,
+        "all_actions_resolved": true,
+        "all_actual_HVPs_consistent": true,
+        "all_actual_active_sets_fixed": false,
+        "readings": [
+          {
+            "direction": "random_0",
+            "active_fixed": true,
+            "half_step_consistent": true,
+            "half_step_error": 1.097590983054429e-06,
+            "centered_actions_step_half_l2_difference": 2.1676541952781432e-07,
+            "predicted_action_l2": 51.0162945908107,
+            "floating_floor_by_step": [
+              1.406942142198672e-07,
+              2.8138842840557136e-07
+            ],
+            "error_tolerance": 5.11162945908107e-06
+          },
+          {
+            "direction": "random_1",
+            "active_fixed": true,
+            "half_step_consistent": true,
+            "half_step_error": 1.1350669128595953e-06,
+            "centered_actions_step_half_l2_difference": 9.77763878901732e-07,
+            "predicted_action_l2": 32.91288912763885,
+            "floating_floor_by_step": [
+              1.4069421420755426e-07,
+              2.813884283993486e-07
+            ],
+            "error_tolerance": 4.1924439440062766e-06
+          },
+          {
+            "direction": "finger_0",
+            "active_fixed": false,
+            "half_step_consistent": true,
+            "half_step_error": 2.3789474997905435e-07,
+            "centered_actions_step_half_l2_difference": 0.6287341908358186,
+            "predicted_action_l2": 737.8871340427582,
+            "floating_floor_by_step": [
+              1.4069422841436276e-07,
+              2.8138843072795984e-07
+            ],
+            "error_tolerance": 2.514937044731705
+          },
+          {
+            "direction": "finger_1",
+            "active_fixed": false,
+            "half_step_consistent": true,
+            "half_step_error": 2.432535422356313e-07,
+            "centered_actions_step_half_l2_difference": 0.6287341915437459,
+            "predicted_action_l2": 737.8871340424165,
+            "floating_floor_by_step": [
+              1.4069422841436302e-07,
+              2.8138843072789933e-07
+            ],
+            "error_tolerance": 2.5149370475634143
+          }
+        ]
+      },
+      {
+        "step": 2.5e-06,
+        "half": 1.25e-06,
+        "directions": [
+          "random_0",
+          "random_1",
+          "finger_0",
+          "finger_1"
+        ],
+        "count": 4,
+        "all_actions_resolved": true,
+        "all_actual_HVPs_consistent": true,
+        "all_actual_active_sets_fixed": true,
+        "readings": [
+          {
+            "direction": "random_0",
+            "active_fixed": true,
+            "half_step_consistent": true,
+            "half_step_error": 2.581987227393654e-06,
+            "centered_actions_step_half_l2_difference": 1.7234683495617033e-06,
+            "predicted_action_l2": 51.0162945908107,
+            "floating_floor_by_step": [
+              2.8138842840557136e-07,
+              5.627768567939877e-07
+            ],
+            "error_tolerance": 7.4566502550408005e-06
+          },
+          {
+            "direction": "random_1",
+            "active_fixed": true,
+            "half_step_consistent": true,
+            "half_step_error": 2.223527098874981e-06,
+            "centered_actions_step_half_l2_difference": 2.1412955264519245e-06,
+            "predicted_action_l2": 32.91288912763885,
+            "floating_floor_by_step": [
+              2.813884283993486e-07,
+              5.627768567909628e-07
+            ],
+            "error_tolerance": 9.127958962598661e-06
+          },
+          {
+            "direction": "finger_0",
+            "active_fixed": true,
+            "half_step_consistent": true,
+            "half_step_error": 2.3473993882429274e-06,
+            "centered_actions_step_half_l2_difference": 2.1096143283089163e-06,
+            "predicted_action_l2": 737.8871340427582,
+            "floating_floor_by_step": [
+              2.8138843072795984e-07,
+              5.627768579552436e-07
+            ],
+            "error_tolerance": 7.379871340427581e-05
+          },
+          {
+            "direction": "finger_1",
+            "active_fixed": true,
+            "half_step_consistent": true,
+            "half_step_error": 1.853485119369416e-06,
+            "centered_actions_step_half_l2_difference": 2.0966865720196996e-06,
+            "predicted_action_l2": 737.8871340424165,
+            "floating_floor_by_step": [
+              2.8138843072789933e-07,
+              5.62776857955183e-07
+            ],
+            "error_tolerance": 7.379871340424165e-05
+          }
+        ]
+      }
+    ],
+    "scope": "Current double-precision finite set of material nodes, two free finger travels and no finite displacement neighborhood.",
+    "original_failed_calibration_directions": [
+      "finger_0",
+      "finger_1"
+    ],
+    "original_switch_directions": [
+      "finger_0",
+      "finger_1"
+    ],
+    "old_lowest_probe_unchanged": true,
+    "actual_center": {
+      "active_set_sha256": "fb01705c54efd9c2c2243ef817ac46d16010042334d170004b425544c7fee98b",
+      "active_material_nodes": 730,
+      "boundary_band_mm": 1e-08,
+      "nodes_within_contact_boundary_band": 0,
+      "min_abs_overlap_among_screened_candidates_mm": 2.9668519143655203e-06,
+      "potential_with_springs_Nmm": 93.40950072499315
+    },
+    "measured_active_side_lowest": 0.002108238460777043,
+    "active_side_lowest_minus_original_tolerance": 0.0019082384607770429,
+    "numerical_basis": "No centered node within the original 1e-8 mm band. The complete active-branch matrix and lowest-vector checks are those already measured at this x,d. The four recalibrated directions keep the same active nodes after step refinement."
+  }
+}
