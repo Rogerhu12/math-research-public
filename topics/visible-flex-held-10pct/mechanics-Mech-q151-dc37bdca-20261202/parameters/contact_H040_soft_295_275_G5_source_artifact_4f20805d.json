@@ -1,0 +1,9 @@
+{
+  "id": 15785255615,
+  "size_in_bytes": 6177544,
+  "digest": "sha256:531f4f6c8207c0e6f9155adfad4e0c000a0516909f04847e725c810417084c55",
+  "workflow_run": {
+    "id": 47180386168,
+    "head_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "groups": [
+    {
+      "label": "D150",
+      "angular_plan": "parameters/amplitude_D150_sixty_actual_i4_to23_source_angular_4f20805d.json",
+      "angular_plan_sha256": "2065485dc98680993aff61a82b34f96ced17a1cb821abb69d35fa8c4716c59ab",
+      "angular_path": "results/runs/47214967981/extension-1-D150-60-actual-positive-i4-to23-odd-source-orbits",
+      "angular_summary_sha256": "7a872ae704b858c6b4599d938c0fb4aeb3da6e9eedb8a6eef7d6d25d4a08a1fe",
+      "angular_source_sha256": "8ea4e8c998dc5ee9818076f3d04bf71b7fbcc18d21a549919ad7d258f98318b0",
+      "measured_failing_fields": {
+        "D150_h060-a0-i04": "57034daa10d995766e67591201c83f8faaa8a42cd344c313fda7f2ec8c530bd3",
+        "D150_h060-a0-i05": "b7becd47ed20d6f699f5bbb4ec291e57f83bbe23c2eeb2c900e286234f30182e",
+        "D150_h060-a0-i06": "836e3a3c53234062519bcd120021ff1e0509923fdf790c19edca864fb1ba892b"
+      }
+    }
+  ]
+}

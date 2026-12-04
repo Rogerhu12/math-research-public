@@ -1,0 +1,22 @@
+{
+  "mode": "soft-source",
+  "run": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/run.json",
+  "plan": "parameters/contact_H040_compliant_force_surface_saved_sources_4f20805d.json",
+  "head": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/soft_history_summary.json",
+  "artifact": "parameters/contact_H040_soft_295_275_G5_source_artifact_4f20805d.json",
+  "registration": {
+    "run": 47180386168,
+    "job": 144517788779,
+    "case": "contact-H040-compliant-free-actual-force59-surface89",
+    "source": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "worker_sha256": "06be68d42a9756d35bbb94db1d63ae5a436fb0b8abc38326649b02297a155cbd"
+  },
+  "branches": {
+    "force_candidate": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/branches/force_candidate/branch_summary.json",
+    "surface_candidate": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/branches/surface_candidate/branch_summary.json"
+  },
+  "spectra": {
+    "force_candidate": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/branches/force_candidate/spectrum.json",
+    "surface_candidate": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/output/branches/surface_candidate/spectrum.json"
+  }
+}
