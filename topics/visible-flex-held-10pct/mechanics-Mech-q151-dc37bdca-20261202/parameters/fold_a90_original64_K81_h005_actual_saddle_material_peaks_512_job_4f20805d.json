@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "escape-a90-original64-actual-K81-h005-saddle-material-peak512",
+      "script": "fold_actual_saddle_material_peak_half_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a90_original64_K81_h005_actual_saddle_material_peaks_512_4f20805d.json",
+        "--plan-sha",
+        "320b242761d4434b5a4d8f1037aef210d58721254258aba8ff087eb9f107a580",
+        "--minutes",
+        "250"
+      ]
+    }
+  ]
+}
