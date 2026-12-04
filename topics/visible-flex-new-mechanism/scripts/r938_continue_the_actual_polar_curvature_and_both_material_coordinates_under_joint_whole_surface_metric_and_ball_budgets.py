@@ -65,7 +65,11 @@ def main():
         return np.pad(J,((0,0),(0,lab.size)))
     def rows(st,y):
         W,Q,A,Z,j,D=field(st,y,True);q,a=st[1][0],st[2][0]
-        gm,der=maps.metric_derivative(Z,metric,Q,A,lab.design(q,a,0),lab.design(q,a,1),D)
+        # W and its shape columns are already differentiated in the old material (q,a) coordinates.
+        # The base-coordinate Jacobian in gram_rows is consequently the identity.
+        base_q=np.zeros_like(Q);base_a=np.zeros_like(A)
+        base_q[0]=q;base_q[1]=1.;base_a[0]=a;base_a[2]=1.
+        der=ring.physical.gram_rows(Z,metric,Q,A,base_q,base_a,D,lab.design(q,a,0),lab.design(q,a,1))
         k,N,dk,dn=ring.physical.curvature(W,D);res=[]
         for value,slopes in der:
             for sign in (-1,1):res.append((0,sign*value,sign*slopes))
