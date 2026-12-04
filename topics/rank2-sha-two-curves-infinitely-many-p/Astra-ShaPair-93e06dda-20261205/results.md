@@ -19,3 +19,5 @@
 - **R9（已证明，中间结果）**：[实际CM范数的好分裂素数精确赋值](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)。逐真实特征零Humbert标记取非对角Gaussian虚部，按原有符号重数与源项$Q^2+Q$合成有理$J_Q$，则好分裂$\ell\ne Q$处$v_\ell(V_Q)=v_\ell(J_Q)$。本原ST方程与canonical lifting付清实际分量和首项积分尺度；不把剩余域代表当真范数。
 
 - **R10（已证明，中间结果）**：[实际CM范数的好惰素数精确赋值](results/R10-signed-inert-prime-valuations-of-the-actual-cm-norm.md)。对实际特殊标记的非对角四元数$x$，新标记权为$(1+v_\ell N(x+ixi))/2$；已提升的Gaussian标记权为$v_\ell\operatorname{Im}x$。Gross level-zero提升与积分Hodge障碍付清长度及自交首项，按原重数、全分支、源扣合成$v_\ell(V_Q)$。无原剩余非消失。
+
+- **R11（已证明，中间结果）**：[固定新曲线上的CM范数与精确移动分母](results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md)。由两个实际固定标记构造$L=(5,5,13)$曲线，逐全Hecke相位证明原剩余不变；两实际范数之商等于明确的方向乘积之商。#86既有素数对给真实$v_P=-2m[F:\mathbf Q]$、分母高度下界和固定域Kummer独立，原旧曲线同处估值为0。没有原自身$Q$处完整乘积非零。
