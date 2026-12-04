@@ -26,12 +26,12 @@
 
 全部完整证明由 results.md 索引。主目标仍未完成。
 
-- R1–R3：原固定数组的完整阶乘基线、精确整数范数预算；usual 有限等价于某深度原单项低于4h。尚未证无限素数检测。
-- R4–R6：共同800首层保固定χ5，真实点落E685/E1095；原Hall点共同非挠、偶深度与半深度间隙、研究素数正下密度均证，尚未排两原深度同时≥2。
-- R7–R8：原Hankel惰素精确秩、双阶乘整除和扣除后的二阶预算；剩余复/坏位费用未付清。
-- R9：固定属三cross对应及7/11-adic影非零；全部finite局部条件和指定D影已核，混合非零不等于原usual上界。
-- R10–R11：同一有限Euler方程有full-tame代表；余有限原bad迫真正全素tau=0、rho有限，代表无条件超越。半径积下界仅趋1，优化代表逐系数趋零，未获严格>1。每p充分深原ΠJ非零的起始深度未统一。
-- R12：四真实路径的Γ_AJ/2规范和原strict compact cochain表达；v≠p项皆零。该二步通常Selmer投影覆盖全部阿贝尔usual空间，几何提升本身不约束Sha；尚缺p处差及独立上界。
+- R1–R3：原固定数组的阶乘基线、整数范数预算及逐p原单项检测等价；无限素数检测仍未付。
+- R4–R6：真实首层保χ5并落E685/E1095；原Hall点共同非挠、偶深度及研究素数正密度；未排原两深度同时≥2。
+- R7–R8：原Hankel惰素精确秩、两阶乘整除与扣基线后的二阶预算；剩余复/坏位费用未付。
+- R9：固定属三cross对应及7/11-adic指定影非零，全部finite局部条件已核；不能替代原usual上界。
+- R10–R11：同一有限Euler方程有full-tame全素代表，共坏迫tau=0、rho有限而该代表超越；半径积下界仅趋1，每p原高层最终非零的起点未统一。
+- R12：四真实路径的Γ_AJ/2和唯一全局finite提升，v≠p差全零；二步Selmer仍覆盖全部原usual，缺p处实际差与上界。
 - R13：两共轭支完整diagonal norm保原cofactor；第一正ordinary权p−1的m!单位窗已付。#55 R32核单inert Hall中心恒零，相关低阶整除是无条件，paired split主体有效。
 - R14：同一common800真Q邻居给整theta平方、全ordinary权盘及原reference单位。真一阶点通常下降到固定秩一伴随，且每p一个惰r可忠实读取所有Q；原辅助导数非零尚缺。
 - R15：整angular Kato类等于原Robert根式；两原R的真实平移乘积经dyadic 2D标记给同根域。残余双一权卷积的新旧角色不是原cofactor，不能传通常秩。
@@ -51,11 +51,13 @@
 
 - R27：两原Castella类可共享预先固定的权一g,h；Rohrlich/Jia有限例外与Chebotarev给密度任意逼近1/2的研究支。指定类唯一等于已知MW严格对数组合乘c_d,p，c非零恰为原usual有限；尚未证非同时零。增广支撑/紧专门化注入直接引a091旧校正；新补篇以Frob5整算子分开两个完整8维张量。
 
-当前工作：Shimizu–seesaw保两原toric测试的四角色构造；有真正原usual上界的固定Castella辅助三元组；(2,2,0)三重迹的全族dyadic零。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
+- R29：固定原p、Q后另选ordinary检验t，去掉两个study局部算子，得到原始Robert群环恒等式(J#)²C_b=固定标量·[h]C_d及精确primitive L比；Lapid–Rallis给J的固定共轭相位。混合高度商保两原J的(2,2)阶；尚无该首项非零。
+
+当前工作：Shimizu–seesaw保两原toric测试的四角色构造、共同level范数与真Katz群环归一；指定Kato类通过R12转置扩张的真实提升；原Robert四次首项非消失。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
 
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，现分别指向本会public6/private7浅部分克隆。共享盘与终端多次故障期间原文核对继续，已推结果及context草稿保全。07:34私库恢复成功：先filter/depth1获取main最新快照，切新只读分支，再对该准确SHA作真实pull/rebase；避免浅历史缺父对象。仅移动本会失败fetch临时包及旧只读clone，未清理他人数据。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，现分别指向本会public6/private7浅部分克隆。共享盘与终端多次故障期间原文核对继续，已推结果及context草稿保全。08:04后终端502、08:18前恢复时继续原文与推导，API核main快照f86bb40d1b5c97d814b5365507e49037d0c6d175及规则，未把读取记作pull；恢复后直接终端提交。07:34私库恢复成功：先filter/depth1获取main最新快照，切新只读分支，再对该准确SHA作真实pull/rebase；避免浅历史缺父对象。仅移动本会失败fetch临时包及旧只读clone，未清理他人数据。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
 - 私库最新main快照的实际 pull `0162e8906c874aa02151e9a431624d3bcdf215d9`（2026-12-04T07:34:13.083047+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个BSD会话HANDOFF与指定路线审计已读；本次216提交差异内两BSD交接增量已核，834/R92和957/R154均未提供本题新上界。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
@@ -65,5 +67,5 @@
 本目录 results.md 定位已登记各编号的完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`655e6dfe6de8f8771a29af431f814a975d5de6e3`；根与本题 README 差异均为空；检查时间 2026-12-04T07:56:29.798836+08:00。
+最近实际公库 pull/rebase：`fbf3ee259f35f3474894ab0850fa21e68de58a27`；根与本题 README 差异均为空；检查时间 2026-12-04T08:18:37.744866+08:00。
 <!-- LIVE_PULL_END -->

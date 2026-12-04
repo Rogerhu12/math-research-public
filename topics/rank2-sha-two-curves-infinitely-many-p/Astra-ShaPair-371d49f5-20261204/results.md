@@ -76,3 +76,5 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 - [R26](results/R26-the-actual-split-diagonal-family-vanishes-at-the-dyadic-place.md)：对原 $(\psi\chi_a,\psi\chi_b,\psi^{-1}\chi_b)$ 的真实BSV split diagonal证明所有三变量CM分支及所有tame old向量的全局Galois类均零。Prasad的2处符号、全dyadic层的几何等变和规范余循环传播分别给完整证明；不依赖未刊Chow消失定理，也不把其他Castella三元组混同。
 
 - [R27](results/R27-two-common-fixed-weight-one-forms-and-the-original-kato-scalars.md)及[完整张量Frobenius补篇](results/R27-supplement-one-integral-frobenius-test-separates-the-two-full-triples.md)：一次选择共同固定g,h，两个f相差χ30003；在密度可任意接近1/2的ordinary研究集合得到两原Castella指定类。每类唯一为原两独立点的strict对数组合乘c_d,p，c非零与原通常主部有限双向等价。紧专门化注入与增广支撑直接引用a091既有校正；新补篇用Frob5的单个整算子，在一个固定非零整数的素支撑外分离两完整8维张量。未证明非同时消失。
+
+- [R29](results/R29-the-undepleted-central-robert-grid-and-the-true-point-coordinate.md)及[原四点混合高度补篇](results/R29-supplement-canonical-mixed-heights-on-the-four-original-toric-points.md)：固定原$p,Q$后，另选分裂全部旧标记且在$\mu_{p^a}$本原的ordinary检验素数，去掉两个研究素数局部算子，得原始Robert数组与实际$J^2$的固定代数恒等式。primitive中央$L$比精确确定其共轭相位；同一四点的混合高度商保持两原$J$的$(2,2)$阶。区别于#55 R37的study-adic depleted式，未证明原四次首项非零。
