@@ -109,3 +109,18 @@ def make_seed(surface,work,z0,op,recipe):
     return co,dict(angles=len(u),stations=len(x),pass_count=len(recipe['search_widths']),azimuths=stats,
                   projected_radius_maximum_error=float(err.max()),projected_radius_rms=float(np.sqrt(np.mean(err**2))),fit=fit,
                   radial_nodes=x,azimuths_sampled=u,requested=target,actual=actual)
+
+
+def hard_contacts(layout,c):
+    Y=layout.s.fields(layout.x,layout.u,c,True)[0];P=Y[0].reshape(-1,3)
+    cloud=(P[None]*layout.flips[:,None,:]).reshape(-1,3);tree=cKDTree(cloud)
+    result=[];m=(len(layout.static)-2)//4
+    for sign in (-1,1):
+        centers=layout.static+sign*layout.norm/layout.B
+        distance,index=tree.query(centers,k=1);i=int(np.argmin(distance));j=int(index[i])
+        flip,ij=divmod(j,layout.n);a,b=divmod(ij,len(layout.u))
+        label=dict(kind='pole',index=i-4*m) if i>=4*m else dict(kind='left' if i<2*m else 'right',
+            z_reflection=1 if (i//m)%2==0 else -1,raw_angular_index=(i%m)*layout.op['hard_stride'])
+        result.append(dict(sign=sign,source=i,source_rim=label,center=centers[i].tolist(),source_point=layout.static[i].tolist(),
+            penetration=float(1/layout.B-distance[i]),target=[float(layout.x[a]),float(layout.u[b])],reflection=layout.flips[flip].tolist()))
+    return result
