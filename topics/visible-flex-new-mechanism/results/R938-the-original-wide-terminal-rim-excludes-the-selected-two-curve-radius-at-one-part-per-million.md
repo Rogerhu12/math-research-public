@@ -23,7 +23,7 @@ On each planar-parameter panel it encloses the speed integral by the even terms 
 
 There were 7,597 inverse queries on each curve. The integration accepted 3,789 smooth panels with a fourth-derivative Simpson bound and 10 threshold panels with a second-derivative midpoint bound. It subdivided 3,786 panels. One terminal panel reached the configured depth limit with its rigorous remainder retained. The final interval widths include that remainder. The previously saved 6,156 first-order cells and the thirteen tilted paths were not recomputed.
 
-For the analytic disk, the 120th-order expansion in $q^2/4.5$ bounds the regular function $w$ and the primitive of $\exp(w/2)$. The coefficient norm bounds $\sum|w_j|\le.6$ and $\sum|[e^{w/2}]_j|\le e^{.3}$ give directed tails. Inverting the positive radial primitive encloses $q\in[1.4185692424828746,1.4185692424828755]$. For the finite rim, integer convolution of all dyadic angular derivative coefficients gives the exact constant Fourier coefficient of $|X_u|^2$. The remaining coefficients give a uniform bound on oscillation over the entire period.
+For the analytic disk, the 120th-order expansion in $q^2/4.5$ bounds the regular function $w$ and the primitive of $\exp(w/2)$. The coefficient norm bounds $\sum|w_j|\le.6$ and $\sum|[e^{w/2}]_j|\le e^{.3}$ give directed tails. Inverting the positive radial primitive encloses $q\in[1.4185692424828746,1.4185692424828755]$. For the finite rim, integer convolution of all dyadic angular derivative coefficients gives the exact constant Fourier coefficient of $\lVert X_u\rVert^2$. The remaining coefficients give a uniform bound on oscillation over the entire period.
 
 | Quantity | Outward interval |
 |---|---|
@@ -33,9 +33,9 @@ For the analytic disk, the 120th-order expansion in $q^2/4.5$ bounds the regular
 | Disk slope in the bridge orientation | $[-0.9247327382854515,\ -0.9247327382854512]$ |
 | $p_R-p_D$ | $[4.878464341445869,\ 4.87949489835738]\,10^{-7}$ |
 | $v_R-v_D$ | $[4.964508339972881,\ 4.965790712178269]\,10^{-7}$ |
-| Analytic right disk, $|X_u|^2/p_R^2$ | $[0.9999979331228773,\ 0.9999979335594112]$ |
-| Finite right Fourier rim, $|X_u|^2/p_R^2$ | $[0.9999979331208417,\ 0.9999979335614821]$ |
-| Finite left Fourier rim, $|X_u|^2/p_0^2$ | $[0.9999999356491273,\ 1.0000000643078057]$ |
+| Analytic right disk, $\lVert X_u\rVert^2/p_R^2$ | $[0.9999979331228773,\ 0.9999979335594112]$ |
+| Finite right Fourier rim, $\lVert X_u\rVert^2/p_R^2$ | $[0.9999979331208417,\ 0.9999979335614821]$ |
+| Finite left Fourier rim, $\lVert X_u\rVert^2/p_0^2$ | $[0.9999999356491273,\ 1.0000000643078057]$ |
 | Finite right Fourier rim relative to the analytic disk | $[0.9999999999979635,\ 1.000000000002072]$ |
 
 The archived ordinary quadrature had reported terminal radius 0.4721607517464984. The directed integral determines the actual value of the frozen scalar law. The left angular bound lies inside the specified band. The right angular bound excludes the prescribed pair. A different complete reference with exact donor jets may use the already returned physical world as an initial surface. Using a new reference changes the fixed-metric problem. The earlier five tilted geodesics and eight composite routes supplied no obstruction at those tested offsets. [Tilted-path comparison](2026-12-04-47286038960-five-tilted-wide-geodesics-and-explicit-rim-paths-at-thirteen-nonzero-offsets.md)
