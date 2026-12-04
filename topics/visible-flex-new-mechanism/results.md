@@ -2,6 +2,8 @@
 
 ## 单个真闭球向全相位的转移（2026-12-04）
 
+- [两张真实正曲率芯盘的整圈均值](results/R938-the-pinching-of-a-registered-positive-core-bounds-its-true-latitude-mean-and-normal-image-at-every-rim.md)。根小芯的有号端均值在 $(-.6335,-.6295)$，同样的推导把 `62777038` 扩锥盘的真端窗收至 $[-.606,-.600]$，其整桥有号均值须小于 $-.1823$。主线 4a435bba。
+- [宽肩路线的原冻结末圈在 $10^{-6}$ 下被排除](results/R938-the-original-wide-terminal-rim-excludes-the-selected-two-curve-radius-at-one-part-per-million.md)。同一硬盘两种原始定义在有向复核中相差约 $4.88\times 10^{-7}$ 的半径，整角度量比 $<.999997934$；新的完整位置可重新配准真实端值。主线 f86e4dcd。
 - [小正芯末圈的纬向平均曲率排除冻结的径向尺度](results/R938-the-outer-positive-latitude-excludes-the-frozen-small-core-clock-and-admits-a-convex-lapse-repair.md)。同一完整正曲率纬圈须有 $P K<6.275$，末样条结实际给 $P K>7.7$。覆盖数学真肩、任意芯位姿及固定误差趋零的精化。一次 $10^{-6}$ 容差的定量下界待定。逆平方径向尺度可将修正中的 $K$ 门与全纬门同时化为仿射约束。主线 47c46425。
 - [完整 relieved 真肩上的一个固定内凹标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)。保整段 $.24$ 真肩、水平镜交换两材料半球、$2\le D\le2.5$ 的静态闭球只须原全 reach $\ge D/10$。同一标记给全部时刻与加密层同度量、同直径和统一正像距；达到等号亦可。整环可以离开中心球。主线 95cafe4a。
 - [真实宽圆柱腰上的固定平滑压痕](results/R938-the-true-wide-cylindrical-waist-carries-one-fixed-mark-with-the-same-diameter-through-the-entire-slide.md)。宽腰上的弦保住每一相位的真实直径，移动体积的中心矩区分其像。在带真 $\pm.01$ 圆柱领和上下镜的完整闭球上，原全局 reach $\ge D/10$ 自动使自由片和两硬端避开中央薄层，故同一标记也允许达到等号。主线 204b9f1e。
