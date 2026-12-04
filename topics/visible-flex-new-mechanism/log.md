@@ -79,3 +79,5 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 2026-12-04 11:30 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-new-supported-core-cartesian-annuli-20261204.yml。已通过硬支持的新S=.568芯与原θ平领生成两新凸支持种子/四完整实际X；所有开硬领使用同一原函数，1.05临时钟仅作比较，实读g、κ、反射有向球。0旧PDE、失败径钟及空间幅；源7db01d77，配置computations/new-supported-core-cartesian-annuli-20261204.json。
 
 2026-12-04 11:49 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-direct-homogeneous-support-20261204.yml，因473259后处理失效，改同一齐次F直接生成全部XYZ/二导。复用16384原θ肩及真新芯；4个新正两矩密度，读完整凸性/g/κ/法球，原开领恢复另记未做；0旧PDE/旧4场/旧钟重复，数组只Actions工件。
+
+2026-12-04 11:56 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-direct-analytic-convex-support-20261204.yml。473286四正径矩场角向凸性全失败，改全原左/真整芯中心的解析logsumexp支持，全部XYZ与6导直接求，不插值/不夹缝。复用已存Gauss坐标，仅两新温度实场，读g/κ/接缝差/自身及mixed法球；0旧肩/旧4场/旧钟重复，数组只工件。
