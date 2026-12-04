@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "name": "H150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
+        "--plan-sha",
+        "9bbdff130d309864c07fb32e168ccc53c66ffa73bb672ed687eb1983de5c2d30",
+        "--minutes",
+        "260"
+      ]
+    },
+    {
+      "name": "D150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
+        "--plan-sha",
+        "2e01c822a1131278950f03446ffb6240fc3e18e0d4f4706fd8f444b72e447870",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}
