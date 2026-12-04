@@ -7,8 +7,8 @@
     },
     {
       "path": "scripts/contact_H040_measured_compliant_extrema_fine_pads_4f20805d.py",
-      "bytes": 12793,
-      "sha256": "10fe75a27aa4353f979c0935245b1d4234ba34e326526b9e7495ecf3f0a52cfd"
+      "bytes": 13045,
+      "sha256": "3d51e4f098cd6f41c72c79cb8258e96329d50365cc3841e8c3bd0012644019e7"
     },
     {
       "path": "parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d.json",

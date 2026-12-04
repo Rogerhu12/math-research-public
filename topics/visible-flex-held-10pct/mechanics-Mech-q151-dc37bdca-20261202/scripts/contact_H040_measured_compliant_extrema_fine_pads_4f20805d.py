@@ -156,7 +156,10 @@ def run(a):
                     _,gc,gd,_,_=cp.value(z,ctrl.theta,travel,p.penalty)
                     doubled=np.r_[W.T@(gs+2*gc),2*gd+p.finger_stiffness*travel]
                     save(extra,dict(identity=identity,prior_x=raw(x),actual_x=raw(z),actual_d=raw(travel),grid=grid,
-                        prior=previous,actual=actual,adjacent=difference(previous,actual),same_field_kp256_projected_inf=float(max(abs(doubled))),
+                        prior=previous,actual=actual,adjacent=difference(previous,actual),
+                        previous_same_field_48_to_96=difference(src['surface'],previous) if grid[0]==96 else None,
+                        current_same_field_48_to_96=difference(res['surface'],actual) if grid[0]==96 else None,
+                        same_field_kp256_projected_inf=float(max(abs(doubled))),
                         base_penalty_N_mm3=p.penalty,same_field_extra_shell_traversals=0))
                 receipt['stage']='complete' if all(done) else 'one or more actual finer-pad fields unresolved';flush()
                 return 0 if all(done) else 2
