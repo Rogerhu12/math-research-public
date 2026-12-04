@@ -4,7 +4,7 @@ Retain the marked [negative-curvature relief shoulder](R938-a-complete-thick-neg
 \[
                  L > 1.205.                                                \tag{1}
 \]
-The conclusion concerns an exact isometry on this collar and hemisphere. A pointwise metric error alone does not bound the curvature of its coordinate meridians by the surface's focal curvature.
+The exact metric makes all meridians geodesics. For approximately isometric embeddings with the given reflection on material labels the argument below still applies to the fixed long mirror.
 
 Let \(A\) be the initial support in the direction of the long horizontal waist axis. For the turning density of the cited shoulder,
 \[
@@ -27,6 +27,14 @@ For an exact isometry each unit-speed meridian is a geodesic. Its ordinary space
 \]
 Substitution proves (1), independently of pole height and of the varying sign of \(K\). More sharply, for a known outward initial horizontal component \(d\in[0,1)\) use \(\sin(Bt-\arcsin d)\) until \(Bt=\pi/2+\arcsin d\); if this time exceeds \(L\), integrate only to \(L\).
 
+## A finite relative metric error on the same reflected material forces a gap
+
+Suppose the sphere is a \(C^2\) immersion preserving the long vertical material reflection as an ambient plane reflection, the half-turn, the registered shoulder position and its tangent at the cut. Let \(g_I\le(1+\varepsilon)g\) as quadratic forms on the remaining hemisphere. No derivative of the metric discrepancy is required. Along the fixed long material meridian, \(X_s\) lies in the reflecting plane, while \(X_u\) is perpendicular to it by differentiation of the reflection identity. The regular meridian's arclength acceleration lies in that plane and is orthogonal to its tangent, hence is surface-normal. Its curvature is therefore at most \(5/A\) under the same reach requirement. Its actual arclength is at most \(\sqrt{1+\varepsilon}L\). The same displacement and initial tangent now imply
+\[
+  \sqrt{1+\varepsilon}L\ \ge L_*:=A\left(1+\frac{\pi/2-1}{5}\right).
+\]
+Given a directed lower bound \(L_{*,-}\) and upper bound \(L_+\) with \(L_{*,-}>L_+\), the entire reflected class has \(\varepsilon\ge (L_{*,-}/L_+)^2-1\). A free change of latitude labels that does not preserve the reflected meridian or a relaxation of the true first jet needs its own argument.
+
 ## A directed length read for the frozen Hopf profile
 
 The [first whole Hopf fit](../notes/2026-12-04-47253973505-the-first-complete-Hopf-disk-registers-the-shoulder-but-folds-in-the-rim-correction.md) measured \(L=1.19508977\) for \(q(x)=a+bx\) inside \(x=c\) and an outer polynomial satisfying the three registered conditions, with \((a,b,c)=(.70,.46,.18)\) to the stored precision. The following rational upper enclosure checks both the unique exact interpolant for any terminal true \(R\le P<.823,\ 0\le v<.042,\ p_{ss}=.46^2P\), and the recorded floating-point polynomial as a function with fixed dyadic coefficients. This is a test on the specified profile. A new profile or a different registration requires its own evaluation.
@@ -46,4 +54,4 @@ On \(0\le y\le1\), \(h_0\) increases from 0 to 1, \(h_1\le0,\ h_2\ge0\). Use exa
  a+b r_-^2+E_-h_0(l)-(D_+)_+h^5(1-l)(6-5l)
        +\min(F_-,0)h^5(1-l)^2/2-\Delta .
 \]
-Here \(E_->0\), and \(\Delta\) is the sum of absolute differences between the three archived power coefficients and those of the rational interpolant for the exact stored \(P,v,p_{ss}\). This covers the stored array as well as the analytical formula. After checking each lower bound \(q_j>0\), sum upward-rounded \((r_+-r_-)/q_j\) to bound \(\int_0^1dr/q(r^2)\). The [rational length reader and shoulder restoration](../scripts/r938_enclose_the_original_short_polar_clock_and_restore_full_mirrored_cut_rows_of_the_same_shoulder.py) records both this upper bound and the independent necessary lower bound. A strict separation excludes the exact completion with this metric. It does not bound other choices of \(q\), or transfer the tube of the shoulder to an arbitrary cap.
+Here \(E_->0\), and \(\Delta\) is the sum of absolute differences between the three archived power coefficients and those of the rational interpolant for the exact stored \(P,v,p_{ss}\). This covers the stored array as well as the analytical formula. After checking each lower bound \(q_j>0\), sum upward-rounded \((r_+-r_-)/q_j\) to bound \(\int_0^1dr/q(r^2)\). The [rational length reader and shoulder restoration](../scripts/r938_enclose_the_original_short_polar_clock_and_restore_full_mirrored_cut_rows_of_the_same_shoulder.py) records both this upper bound and the independent necessary lower bound. A strict separation excludes the exact completion with this metric and gives the displayed finite gap in the reflected class. It does not bound other choices of \(q\), or transfer the tube of the shoulder to an arbitrary cap.
