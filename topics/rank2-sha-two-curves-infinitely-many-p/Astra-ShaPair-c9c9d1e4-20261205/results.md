@@ -33,3 +33,5 @@
 - [R16](results/R16-the-original-219-coefficient-as-a-cm-petersson-first-residue.md)（已证明，中间结果）：原完整219离散log是单个特征零CM Petersson投影的首留数，给精确单位系数及积分单根投影证明；包括p整除tame diamond群阶时的下降。仍缺首留数对无界研究p非零。
 
 - [R17](results/R17-single-genus-period-for-both-original-point-operators.md)（已证明，中间结果）：同一原表示在Q√−30003固定属字符上的真实周期valuation等于两个原point operator之和；v=2或3即推出至少一个usual成功。首divided row向量多数行非零而真实全配对恒零，给完整极点/normalizer证明。未证明无界研究p的第二或第三阶非零。
+
+- [R18](results/R18-three-cyclic-axes-and-a-single-hilbert-eisenstein-period.md)（已证明，中间结果）：原全积是单轴实际立方，并由单个真Hilbert Eisenstein对角的CM Petersson首留数表示；全Q幂、固定dyadic操作、非Eisenstein整边界局部化均付清。尚无首留数的水平非消失。

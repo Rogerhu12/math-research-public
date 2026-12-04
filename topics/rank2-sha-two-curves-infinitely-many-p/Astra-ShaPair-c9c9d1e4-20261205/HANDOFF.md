@@ -46,7 +46,9 @@ R15 c3de60a0已完整证明单边tame Hilbert对角的积分实现及所有good/
 
 R16 6985825a已证：原完整ind_Q(B_Q)为真CM测试Fθ=AI(λθ²) Petersson投影Cν的首留数，Cν/ϖ ≡ r·ind(B)/[2(1+r)(r−s)]。归一化dyadic trace是2幂单位；p-diamond étale cover上的饱和积分字符格下降至Γ0(32Q)，r≠s,±1给真正单根投影。仍缺vϖ(Cν)=1的水平非消失。
 
-R17已证：在相反χ137、χ219的真实Gaussian辅助族，用k=Q√−30003的固定属字符η得到单个原属周期Pη，其valuation恰为两个原J137/J219之和。无条件v(Pη)≥2；若两条通常主部均无限则≥4，故v=2或3对无界研究p足够。真实首divided row向量多数行非零而其实际全配对恒零，完整证明normalizer及唯一极点；不可丢掉下一阶global泛函。
+R17 b4287697已证：在相反χ137、χ219的真实Gaussian辅助族，用k=Q√−30003的固定属字符η得到单个原属周期Pη，其valuation恰为两个原J137/J219之和。无条件v(Pη)≥2；若两条通常主部均无限则≥4，故v=2或3对无界研究p足够。真实首divided row向量多数行非零而其实际全配对恒零，完整证明normalizer及唯一极点；不可丢掉下一阶global泛函。
+
+R18已证：原完整B_Q是三个实际相同单轴乘积的积，故为C_j³；单轴只需χ8(m)Σχ−4(d)。真Hilbert Eisenstein对角eν与单轴theta对角全系数模ϖ²相等，非Eisenstein整局部化后其单CM Petersson首留数为r·ind(B)/[6(1+r)(r−s)]。剩余绝对不可约用固定ℓ=5，p≥7足够；边界不引入变化分母。仍缺首留数非零。Fricke实际为+，不排U_Q=−1新层，笔记已保存。
 
 ## 同步、规则与环境
 
@@ -55,3 +57,5 @@ R17已证：在相反χ137、χ219的真实Gaussian辅助族，用k=Q√−30003
 根/题blob：公 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714，均无变化。每次实际pull即核差异，至少每小时一次；只读改动并立刻依新规。QUEUE原唯一条目正确。
 
 临时环境重置/502时依根8/17仅用小文本API顺推，API刷新不算git pull；终端已恢复并重建两库部分克隆。R15 c3de60a0、R16 6985825a均native推送，非快进立即rebase重推；规则每次核查。私库先前超时后已在22:57:04 UTC成功pull，公库最近rebase22:57:36 UTC；详情见log。凭据仅命令行临时环境，H<10KB，其余Markdown<100KB。
+
+23:02 UTC执行器再次断开并擦除临时clone；R18本地写入调用未返回成功，未声称native提交。依根8/17先API顺推小文本，再恢复部分克隆；API检查不计实际pull。R15/R16/R17的native成功提交均已远端确认。

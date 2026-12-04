@@ -41,3 +41,5 @@
 2026-12-05（Asia/Taipei；核查2026-12-04 22:55:56 UTC）｜R15已native推c3de60a0，#86评论7426493124。登记R16：真CM Petersson投影的首留数，核清有限étale p-diamond覆盖、饱和特征格、全base change与U_Q单根整数幂等投影；补Atkin–Lehner及DI原文出处。继续实际首阶非消失。私库新pull超时未计成功，仍退避重试。
 
 2026-12-05（Asia/Taipei；核查2026-12-04 22:58:13 UTC）｜R16已native推6985825a。登记R17：原两point operator的单一属周期，所有旧bad places及Q体积、共轭unit、reference原单位付清；真实首向量有非零固定极点但全配对恒零，二阶含global泛函一阶不可删。root核R3原两norm fibre/normalizer值集与principal class唯一性。私库重试pull0396e5a6于22:57:04成功，公rebase至bac70d9c于22:57:36成功，两根及本题规则无变化。继续真正第二/第三阶非消失。
+
+2026-12-05（Asia/Taipei；核查2026-12-04 23:02:16 UTC）｜R17已native推b4287697。登记R18：真实轴轮换B=C³；单轴递推由全轴对称继承，不误称单字符Γ不变。单Hilbert Eisenstein核在每个Q幂的一阶与真theta核一致；global核固定ℓ=5不可约见证及积分边界局部化，root逐式复核。Fricke正号审计另存。R18 native写入时执行器transport断线、恢复后临时clone被擦，按根8/17先小文本顺推，不记API为pull；继续real-torus真展开与首留数非零。
