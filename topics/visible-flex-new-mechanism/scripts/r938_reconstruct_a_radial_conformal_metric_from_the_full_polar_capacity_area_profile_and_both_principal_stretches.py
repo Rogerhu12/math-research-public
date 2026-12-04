@@ -193,3 +193,79 @@ class AreaScaleFit:
             if not lin.success:return None,dict(status=lin.message,exchange=it)
             y=lin.x[:n];ep=lin.x[n]
         return y,dict(exchange=it+1,rows=sum(len(s) for s in ids),epigraph=lin.x[n:].tolist())
+
+
+def select_and_save(metric,sites,operator,src,out):
+    import hashlib
+    from pathlib import Path
+    def load_archive(record):
+        path=Path(src)/record['name']
+        with path.open('rb') as f:
+            if path.stat().st_size!=record['bytes'] or hashlib.file_digest(f,'sha256').hexdigest()!=record['sha256']:
+                raise ValueError('Unverified capacity-area input '+record['name'])
+        with np.load(path) as a:
+            return {k:a[k] for k in ('reference_levels','reference_weights','capacity_trial','physical_weights')}
+    data=[load_archive(rec) for rec in operator['physical_capacity_profiles']]
+    knots=np.unique(np.r_[metric.xh+.0012,.131,.158,.198,.257,.331,.418,.516,.621,.721,.814,.895,.952,.99])
+    clock=ConformalClock(metric,knots);fit=AreaScaleFit(clock,sites,data)
+    zero=clock.coefficients.copy();old=fit.read(zero)
+    with np.load(Path(src)/operator['parent_world']['name']) as a:
+        cap_parameters=np.array(a['parameters'][:3])
+    def values(q):
+        return np.array([max(z['gram'] for z in q['layouts']),max(abs(z['area']) for z in q['profiles']),
+                 max(max(abs(np.array(z['moments']))) for z in q['profiles']),
+                 max(z['centered_distribution'] for z in q['profiles'])])
+    den=np.maximum([.08,.003,.001,.001],values(old));default_weights=np.array([1.,.25,.30,.20])
+    def score(q):
+        return float(np.sum(default_weights*values(q)/den))
+    accepted=zero.copy();current=old;tickets=[]
+    for j in range(6):
+        clock.coefficients[:]=accepted
+        weights=(default_weights/den)[:3]
+        step,rec=fit.step(weights,rad=.07/(1+.22*j))
+        items=[];best=None
+        if step is not None:
+            for amp in (1.,.65,.35,.18,.075,.025):
+                x=accepted+amp*(step-accepted)
+                rr=fit.read(x);crit=score(rr);v=values(rr)
+                guard=(abs(np.array(rr['gauss'])).max()<=fit.root+1e-9
+                     and v[0]<=max(den[0]*1.002,values(current)[0]) and v[3]<=den[3]*1.025)
+                items.append(dict(amplitude=amp,grade=crit,sampled_guard=bool(guard),read=rr))
+                if guard and crit<score(current)-1e-6 and (best is None or crit<best[0]):
+                    best=(crit,x.copy(),rr)
+        tickets.append(dict(pass_number=j,direction=rec,trials=items))
+        if best is None:break
+        _,accepted,current=best
+    # Any rigorously excluded candidate is removed before it can supply the next reference.
+    # A weaker scale is rechecked on the same physical data and the same hard end windows.
+    certificate=None;real=None
+    if abs(accepted).max()>1e-12:
+        for amp in (1.,.6,.3,.12):
+            coeff=amp*accepted;rr=fit.read(coeff)
+            if score(rr)>=score(old)-1e-6:continue
+            certificate=clock.certificate(operator.get('conformal_proof_depth',3),cap_parameters)
+            tickets.append(dict(certificate_scale=amp,certificate=certificate))
+            if certificate['below_radius_036'] and not certificate['latitude_shape']['excluded']:
+                real=coeff.copy();break
+    if real is None:real=zero
+    held=fit.read(real)
+    clock.coefficients[:]=real
+    q=np.unique(np.r_[np.linspace(0,1,4097),clock.rk]);P,L,dp,dl=clock.first(q)
+    oldP,oldL,_,_=metric.first(q)
+    K,Jac=clock.curvature(q,True);direction=np.sin(.48+2.13*np.arange(len(real)))
+    eps=2e-7;clock.coefficients[:]=real+eps*direction;plus=clock.curvature(q)
+    clock.coefficients[:]=real-eps*direction;minus=clock.curvature(q);clock.coefficients[:]=real
+    open_sites=(q<=knots[0])|(q>=knots[-1])
+    path=Path(out)/'complete-polar-capacity-area-conformal-clock.npz'
+    np.savez_compressed(path,knots=knots,coefficients=real,old_clock_sha256=operator['clock']['sha256'],
+       q=q,P=P,lapse=L,log_radius_slope=dp,log_lapse_slope=dl,gauss=K,
+       previous_surface_hashes=[z['sha256'] for z in operator['last_surfaces']],
+       capacity_profile_hashes=[z['sha256'] for z in operator['physical_capacity_profiles']])
+    with path.open('rb') as f:obj=dict(name=path.name,bytes=path.stat().st_size,sha256=hashlib.file_digest(f,'sha256').hexdigest())
+    report=dict(initial=old,selected=held,changes=tickets,changed=bool(abs(real).max()>1e-12),
+           hard_open_P_error=float(abs(P[open_sites]-oldP[open_sites]).max()),
+           hard_open_lapse_error=float(abs(L[open_sites]-oldL[open_sites]).max()),
+           conformal_rate_error=float(abs(L/P-oldL/oldP).max()),
+           gauss_direction_error=float(abs((plus-minus)/(2*eps)-Jac@direction).max()),
+           actual_gauss_direction=float(abs(Jac@direction).max()),selected_definition=obj)
+    return clock,report
