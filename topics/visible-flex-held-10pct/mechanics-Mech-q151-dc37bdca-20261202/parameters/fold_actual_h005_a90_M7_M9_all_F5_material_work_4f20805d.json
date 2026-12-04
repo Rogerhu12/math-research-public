@@ -1,0 +1,65 @@
+{
+  "h_mm": 0.005,
+  "signed_M7_readback": "parameters/fold_K65_M7_measured_a90_h005_material_angles_4f20805d.json",
+  "signed_M7_readback_sha256": "7f96ccc748371993a4c36458b6d8e666eff6d767aea79c0f7f925fa2655ff20f",
+  "parents": {
+    "saddle": {
+      "G3": {
+        "field": "points/saddle/G3/states/c6ef6d2c580ea4b09f2b6d4ce1654d567d615787360405f4b212469d8dae3dcc.npz",
+        "field_sha256": "c6ef6d2c580ea4b09f2b6d4ce1654d567d615787360405f4b212469d8dae3dcc",
+        "x_sha256": "3bdb14d54101b02821bb9e14510593f96abbb8e85bf388001d461e4b0aee3c30",
+        "progress": "points/saddle/G3/progress.json",
+        "progress_sha256": "1141df3e574925ff8b6570db916bcb43f29dd1516fb33d8346b7744f022ca863",
+        "index": "points/saddle/G3/states/blocks/full_section/index.json",
+        "index_sha256": "80452d17f27e9da10455e30c769d7d2eaf70e154c721219f727c9d5e8a6de01e"
+      },
+      "G5": {
+        "field": "points/saddle/G5/states/8019237e0ccced5f0cf251f4cad48201b0674e0cb3e222c9c28622faff6d14e3.npz",
+        "field_sha256": "8019237e0ccced5f0cf251f4cad48201b0674e0cb3e222c9c28622faff6d14e3",
+        "x_sha256": "3bdb14d54101b02821bb9e14510593f96abbb8e85bf388001d461e4b0aee3c30",
+        "progress": "points/saddle/G5/progress.json",
+        "progress_sha256": "92f0a2eef1406aa4793b5bd654ca0b04d70bd36c72d058ab46847af738bc21fa",
+        "index": "points/saddle/G5/states/blocks/full_section/index.json",
+        "index_sha256": "c911691f4edf8f7ab258934d608820be6c7d6640b7cdb50679bf345efeedf893"
+      }
+    },
+    "minimum": {
+      "G3": {
+        "field": "points/minimum/G3/states/8fe3a5b5597699f6942e9533c6e5dbec5c6343b781d563e014486b1ded431242.npz",
+        "field_sha256": "8fe3a5b5597699f6942e9533c6e5dbec5c6343b781d563e014486b1ded431242",
+        "x_sha256": "21a89ba6ae88aec51c60ae1771016b9660b47ff85b9e708d18f402d3a548c398",
+        "progress": "points/minimum/G3/progress.json",
+        "progress_sha256": "12a2897ba66e8eaf357958a020b6cd7a6f67bfb400951adb27e30a339dd4031e",
+        "index": "points/minimum/G3/states/blocks/full_section/index.json",
+        "index_sha256": "dff4a0f8a0c32d6bc2e1250a1714252762b8b81abaf19815ed0ced60886282b9"
+      },
+      "G5": {
+        "field": "points/minimum/G5/states/8e7cd9e78bfa6fb9296109cfdbe459e4810bcd3b005f984e688d7b1980d86461.npz",
+        "field_sha256": "8e7cd9e78bfa6fb9296109cfdbe459e4810bcd3b005f984e688d7b1980d86461",
+        "x_sha256": "21a89ba6ae88aec51c60ae1771016b9660b47ff85b9e708d18f402d3a548c398",
+        "progress": "points/minimum/G5/progress.json",
+        "progress_sha256": "78bc68ebec7ce10ab456d837ada09d0b90c6950244d7b1516e923968ca1a3fa8",
+        "index": "points/minimum/G5/states/blocks/full_section/index.json",
+        "index_sha256": "9d7a43649099724647d8390ff48d0ec4fa1f7c79561fae4c10b2d14294bd098a"
+      }
+    }
+  },
+  "actual_M9_reference": {
+    "producer": "47249054908/1/fold-a90-original64-K65-actual-near-full-M7-to-M9/15816571910/1be78703b2c8990db8b21478e5a7b6fdc228f6576269340f41dd4a12a9bcceb9",
+    "manifest_sha256": "27b023adc797ef83d4444c739668b714ba5de3f1819757a23de65e2960a947ff",
+    "source_sha": "2f45b77623717a012cc04a8915b900b34f934b1b",
+    "entry_sha256": "7400a206b44e214adace65a70cb319de9ef47ad1bc4559439be75ea396eea164",
+    "transfer_sha256": "cd556cbc814d721bc0157a2f8e98abcede5254df036bd2edce2b91cfe2472c49",
+    "identity": "b30a984110ad53a7017f1c2aae4df6bb0f5b5a0508e821ea2ea8900a91330e79",
+    "index_sha256": "cd9add4f2a8656b1f3633c11183c79ea0785ffcc2d7abf349072349373f6d51f",
+    "matrix_sha256": "0fdce8a0f9db27fb5a78e1742c69a6e5fbfabfd80e9b415e549c21bae56f8a46"
+  },
+  "operators": {
+    "scripts/fold_actual_64ring_M7_wall_phase_inputs_4f20805d.py": "98d8634a3f70ff2a9a8c42ef3cd5a65f7adab3fca0b0eebac7fb308922d81f49",
+    "scripts/fold_true_material_phase_directions_4f20805d.py": "16e85148bbc79088562b46e8cd8774edd6232530279125d79c9387aa94150e48",
+    "scripts/fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070",
+    "scripts/fold_a90_h005_actual_F5_phase_screen_4f20805d.py": "f49ea168921f026f27d5cbe8fb75103bd170a8730df152dce209cde3bc5a311f",
+    "scripts/fold_measured_M7_wall_material_angles_4f20805d.py": "46468a9145ff1061cdec8f1cbf20506d88fbd7567092ce5c286e7ae3c35e45bb",
+    "scripts/single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999"
+  }
+}

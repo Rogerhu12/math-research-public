@@ -1,54 +1,32 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Measure the nine original held controls in their augmented phase spaces. Continue W1 on the registered material grid and resolve the seven needed same-field membrane peaks.",
+  "purpose": "Continue the measured held return at the same controls. Evaluate material virtual work on the two measured thin-wall fields.",
   "jobs": [
     {
-      "name": "contact-H040-two-sync-six-real-fields-material-phase-source-and-force",
-      "script": "contact_selected_actual_phase_source_4f20805d.py",
+      "name": "contact-H080-fixed-sync-return310-kp256-M16-to-M20",
+      "script": "contact_H080_sync_penalty256_M16_to_M20_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_two_sync_measured_phase_force_face_rho_4f20805d.json",
+        "{task}/parameters/contact_H080_sync_return310_kp256_M16_M20_4f20805d.json",
         "--plan-sha256",
-        "49982f7486ed03071e6eb2061a868a6f5eaad667e169057e244120c2c47da081",
+        "3438003712e9177fc9effb9aab92e474d5972fdb817ed0d53fc52d518a752912",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--kernel-cache-mib",
+        "8500",
         "--tile-rings",
         "4",
-        "--kernel-cache-mib",
-        "7500",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "contact-H080-fixed-free-three-real-fields-material-phase-source-and-force",
-      "script": "contact_selected_actual_phase_source_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_free_measured_phase_force_face_rho_4f20805d.json",
-        "--plan-sha256",
-        "a09f3e0cb7cd1aa6632e060643af2f6609e584f7370b74a87bb230e50fa57ead",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "7500",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H010-W1-original-native-material-tables-production-long-spectra",
-      "script": "amplitude_H010_W1_archived_native_table_4f20805d.py",
+      "name": "fold-a90-h005-K65-M7-embedded-M9-both-fields-all-F5-material-work",
+      "script": "fold_a90_h005_actual_F5_phase_screen_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -56,39 +34,17 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H010_W1_measure_archived_native_source_4f20805d.json",
-        "--plan-sha",
-        "0fa49955284e68cea491fab8810414778be551c3c99f6230ade14cc39a6772bc",
+        "--request",
+        "parameters/fold_actual_h005_a90_M7_M9_all_F5_material_work_4f20805d.json",
+        "--request-sha",
+        "89e4eab712a8785e7948010e8b8dbca39d9477f2edbe85e7402a57aca3e6e22d",
         "--minutes",
-        "272",
-        "--max-steps",
-        "75"
-      ]
-    },
-    {
-      "name": "H150-h040-h080-seven-actual-a0-midplane-peaks-256-to512",
-      "script": "amplitude_actual_unresolved_membrane_peaks_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H040_H080_actual_seven_midplane_peaks_4f20805d.json",
-        "--plan-sha",
-        "21863a4e916fb65fe5d4be854e382392198fbdd343914e921c53ed105380af45",
-        "--minutes",
-        "265"
+        "268"
       ]
     }
   ],
   "source_parameters": [
-    "parameters/contact_H040_two_sync_measured_phase_force_face_rho_4f20805d.json",
-    "parameters/contact_H080_fixed_free_measured_phase_force_face_rho_4f20805d.json",
-    "parameters/amplitude_H010_W1_measure_archived_native_source_4f20805d.json",
-    "parameters/amplitude_H040_H080_actual_seven_midplane_peaks_4f20805d.json"
+    "parameters/contact_H080_sync_return310_kp256_M16_M20_4f20805d.json",
+    "parameters/fold_actual_h005_a90_M7_M9_all_F5_material_work_4f20805d.json"
   ]
 }

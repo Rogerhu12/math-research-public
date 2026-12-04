@@ -1,0 +1,19 @@
+{
+  "directory": "results/runs/47297257657/extension-1-H150-h010-three-and-h040-full90-measured-L2-L3-meridian",
+  "case": "H150-h010-three-and-h040-full90-measured-L2-L3-meridian",
+  "run_id": 47297257657,
+  "job_id": 144919864611,
+  "artifact": 15822978489,
+  "zip_bytes": 1984888,
+  "zip_sha256": "3b7b3f9f218774ad02bdc50963822921bf7d94d8426bea3ac2ec14f6fbbadccb",
+  "producer": "ce6225737a4edf60757e8b1cafc98fe82987f46c",
+  "manifest_sha256": "f74f1d5aa14d25a0e82be7986001f73d6e46c67e0ca2140675e0a61be5a7a74d",
+  "member": "outer_anchor_distributions.json",
+  "distribution_sha256": "82168fbdae669205b33d47e068358bc8739bd74aafb2e673f644716232b500fe",
+  "cases": [
+    "H150_h010-a90-i00",
+    "H150_h010-well30",
+    "H150_h010-zero90",
+    "H150_h040-a90-i00"
+  ]
+}

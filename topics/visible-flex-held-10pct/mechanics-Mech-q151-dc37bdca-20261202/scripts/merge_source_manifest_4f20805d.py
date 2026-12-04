@@ -164,6 +164,8 @@ RECEIPTS = (
      ('batch87_native_extrema_three_held_fixtures', 'batch87_signed_zero_terminal_continuation_h020')),
     ('extension_progress94_native_held_phases_and_135_material_fields_4f20805d.json', '3044cdc4eba22f78844b04ab7f4f699a50bc6b02ffdd45d8d072295b959510f2',
      ('batch88_three_held_fixtures_actual_phase_work', 'batch88_original_w1_source_and_135_measured_states')),
+    ('extension_progress95_fixed_return_and_material_phase_directions_4f20805d.json', 'fdf4817e2c32269c7636bc72e0ac484c5479b9398fdcc76adfa602df87040210',
+     ('batch89_held_return_310_M16_on_fine_pads', 'batch89_four_outer_meridional_comparisons_and_thin_wall_work')),
 )
 
 

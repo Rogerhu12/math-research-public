@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a90-h005-K65-M7-embedded-M9-both-fields-all-F5-material-work",
+      "script": "fold_a90_h005_actual_F5_phase_screen_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_h005_a90_M7_M9_all_F5_material_work_4f20805d.json",
+        "--request-sha",
+        "89e4eab712a8785e7948010e8b8dbca39d9477f2edbe85e7402a57aca3e6e22d",
+        "--minutes",
+        "268"
+      ]
+    }
+  ]
+}

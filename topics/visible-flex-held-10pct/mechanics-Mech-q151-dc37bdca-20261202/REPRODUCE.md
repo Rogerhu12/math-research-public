@@ -934,3 +934,7 @@ python scripts/receive_canonical_first5_complete_tangent_4f20805d.py --plan para
 ### 11.101 第88批，实际握持源的相位虚功与正幅实场的角采样
 
 两种同步握法共享0.4 mm的壳源几何，0.8 mm固定指距、自由下端单列；每个原场按其受控行数及实际弹簧数恢复。第91次运行的135个正幅场由原偶角和新增奇角组成。第92次运行另保留W1四张材料原表和当代公式重算的停因。[三种握法的原场](results/contact_three_remaining_native_controls_4f20805d.json) · [两次实际回执](results/W1_archived_table_stop_and_135_source_fields_received_4f20805d.json) · [四项请求](parameters/extension_jobs_4f20805d_batch88.json)。
+
+### 11.102 第89批，同一返程的M16实场与极薄井鞍的材料变分
+
+0.8 mm固定指距、同步下端的返310°沿原七行约束读取2391个壳坐标及2384个容许方向，两个指行程均为零。同一个96×512面网比较M12与M16的壳体应变。极薄井鞍各自沿用0.005 mm、90°、原64材料环的M7实场与梯度，复用M9天然矩阵作为方向度量，并在G3和G5分别测量35个新材料方向。H150的四对L2、L3实场另由原半格与奇半格的面积权重逐区累加。下列结果文件列出各原始工件和SHA。[受控返程参数](parameters/contact_H080_sync_return310_kp256_M16_M20_4f20805d.json) · [薄井鞍参数](parameters/fold_actual_h005_a90_M7_M9_all_F5_material_work_4f20805d.json) · [四对经向分布](results/four_outer_anchor_distributions_received_4f20805d.json)。

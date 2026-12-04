@@ -1,0 +1,50 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue the measured held return at the same controls. Evaluate material virtual work on the two measured thin-wall fields.",
+  "jobs": [
+    {
+      "name": "contact-H080-fixed-sync-return310-kp256-M16-to-M20",
+      "script": "contact_H080_sync_penalty256_M16_to_M20_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_sync_return310_kp256_M16_M20_4f20805d.json",
+        "--plan-sha256",
+        "3438003712e9177fc9effb9aab92e474d5972fdb817ed0d53fc52d518a752912",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "8500",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-a90-h005-K65-M7-embedded-M9-both-fields-all-F5-material-work",
+      "script": "fold_a90_h005_actual_F5_phase_screen_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_h005_a90_M7_M9_all_F5_material_work_4f20805d.json",
+        "--request-sha",
+        "89e4eab712a8785e7948010e8b8dbca39d9477f2edbe85e7402a57aca3e6e22d",
+        "--minutes",
+        "268"
+      ]
+    }
+  ],
+  "source_parameters": [
+    "parameters/contact_H080_sync_return310_kp256_M16_M20_4f20805d.json",
+    "parameters/fold_actual_h005_a90_M7_M9_all_F5_material_work_4f20805d.json"
+  ]
+}
