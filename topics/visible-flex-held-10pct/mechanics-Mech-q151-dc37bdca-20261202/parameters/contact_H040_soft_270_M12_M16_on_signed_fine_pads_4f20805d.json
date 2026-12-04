@@ -51,5 +51,6 @@
   "scope": "K24/M12 and M16 at the measured H0.4 outgoing 270-degree compliant-finger state. Both measured finger travels remain active. Use the signed source F15 model, fine 96x3072 pads, kp128 and six upper-pole control rows. Compute a fresh complete 2387-coordinate spectrum. Probe refinement on the M12 field retains the original inconclusive classification and its source. Compare peak strains only on the explicitly matched face rule.",
   "azimuthal_coordinate_map_sha256": "3b09f93054a9022f1bfe2e76de1ad5fcad5d12482119639440ef775bf9dc4581",
   "soft_probe_sha256": "011f8572da5b43dd4a2415af48ed49cbde2e98e143ae04e2b8827150183efd49",
-  "visible_ring_sha256": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2"
+  "visible_ring_sha256": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2",
+  "indentation_reader_sha256": "da9073462889db5a1e937afad53e360f2f3afe44d2dc63a92f4e194b73456cee"
 }

@@ -11,7 +11,7 @@
     "--plan",
     "{task}/parameters/contact_H040_soft_270_M12_M16_on_signed_fine_pads_4f20805d.json",
     "--plan-sha256",
-    "5f120f52ae36c492b119df04cc1a1cb297b398a8f6d6c50957e265647572f702",
+    "18b4dfc1f9327e6c9e3992e1f17cc1c427d631238c86ebefe25ea533e091e175",
     "--minutes",
     "270",
     "--kernel-cache-mib",

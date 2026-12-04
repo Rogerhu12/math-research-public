@@ -285,6 +285,15 @@ def run(a):
                 travels_sha256=raw(travel),actual_fine_projected_inf=float(max(abs(gp))),coarse_projected_inf=float(max(abs(old_residual))),
                 absolute_residual_difference_inf=float(max(abs(old_residual-gp))),coarse_to_fine_quantities=difference(both,current),
                 reused_source_gradient_sha256=raw(gs),new_material_traversals=0)
+            try:
+                from contact_held_exterior_local_indentation_4f20805d import read_indentation
+                check(digest(read_indentation.__code__.co_filename)==plan['indentation_reader_sha256'],
+                      'Different exterior chord and annular measurement')
+                local=read_indentation(cp,z,theta,travel,p.penalty,stats)
+                dest=a.out/'local_exterior_indentation.json';save(dest,local)
+                receipt['local_exterior_indentation']=dict(completed=True,path=dest.name,sha256=digest(dest))
+            except Exception as exc:
+                receipt['local_exterior_indentation']=dict(completed=False,error=type(exc).__name__,message=str(exc)[:350])
             flush()
             if not plan.get('read_virtual_half_turn',False):return 0
             try:
