@@ -1,0 +1,12 @@
+{
+  "done": 328,
+  "file": "border_328.npz",
+  "identity": "92d15bc73586803ea56d290364bd4f1db6aeee7753fdd56c76f38aa3e4a08c5d",
+  "maximum_action_error": {
+    "direct": 1.411433487043059e-15
+  },
+  "sha256": "1dae22882de8e7ba821c61ef572e9faa67df67ed1dd5d302dcb24f5b7ee378c4",
+  "skew_sum": {
+    "direct": 4.1452054134806623e-10
+  }
+}

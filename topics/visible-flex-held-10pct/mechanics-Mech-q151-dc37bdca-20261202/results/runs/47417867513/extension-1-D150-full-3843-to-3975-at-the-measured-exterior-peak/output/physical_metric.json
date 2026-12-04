@@ -1,0 +1,60 @@
+{
+  "extended": {
+    "complete_action_relative": {
+      "direct": 5.928589541417154e-16
+    },
+    "component_sha256": {
+      "direct": "ac10c63881be8ce24b6550e4164ac505ca8df2d1244375c4e673779d85b5fcb8"
+    },
+    "exact_old_matrix_sha256": {
+      "direct": "8003e5e738d36c0199d6c20c725a1fac487d9cb926d817ccd621f03076af7ef2"
+    },
+    "maximum_block_action_relative": {
+      "direct": 1.411433487043059e-15
+    },
+    "natural_reference_only": true,
+    "new_columns": 132,
+    "old_dimension": 3843,
+    "restored_blocks": 0,
+    "source_blocks": 328,
+    "source_rule": {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "nodes": 48,
+          "panels": 16,
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699,
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 2565,
+          "panels": 855,
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445,
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+        }
+      },
+      "cap_panels": 16,
+      "nt": 128,
+      "order": 3,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    }
+  },
+  "natural_reference_only": true,
+  "parent_metric_producer": {
+    "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+    "manifest_sha256": "fb9f1ff03dd1748e75f94e33c2583c2063753e9eed8b8544f3fcadad84c1e8ab",
+    "producer": "47398789644/1/D150-actual-3711-exterior-shoulders-3843/15873724493/9df594c3c7d7f501eb4b4e09d695b73f1d14497b26db23b516e1f6682297d991",
+    "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49"
+  },
+  "reference": "92d15bc73586803ea56d290364bd4f1db6aeee7753fdd56c76f38aa3e4a08c5d",
+  "refined_from_accepted_fields": true
+}
