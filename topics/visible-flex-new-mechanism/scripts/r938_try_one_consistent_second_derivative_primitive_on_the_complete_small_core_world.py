@@ -36,7 +36,7 @@ class AllSpanProbe:
             i,j=np.unravel_index(np.argmax(a),a.shape)
             return dict(value=float(a[i,j]),r=float(self.r[i]),u=float(self.u[j]))
         rec=dict(relative_Gram=record(e),curvature=record(k),Gauss_discrepancy=record(gauss),
-            enclosing_radius=record(radius),minimum_relative_area=float(np.min(G['area'])),
+            enclosing_radius=record(radius),minimum_relative_area=float(np.min(G['area']/self.P[:,None])),
             radial_points=len(self.r),angular_points=len(self.u),
             scope='Every retained radial polynomial span receives all seven specified fractions. These are finite checks of the whole incoming surface; only the new displacement has the separate exact Bernstein derivative bounds.')
         return rec,np.array([float(np.max(e)),float(np.max(k)),float(np.max(radius))])
