@@ -311,3 +311,5 @@ native68公20:13:30/39主200aaf35，私20:13:39/c1ba76da，push20:13:41/5153c4cf
 native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push23:08:41 ad9f1161，三README与QUEUE同75，工件15899042432/8fd86be3。23:00工具缓存重置，已从主文档/工件恢复三持续分支；下一继续全曲面共同g和真实法管。
 
 2026-12-04 23:29 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增课题外 .github/workflows/visible-r938-complete-reference-budgets-20261204.yml（f3fc3df8/0d74c3a2），只读保存的完整g与世界场；47446296712官返，旧g面积120.045>当前预算99.429、旧形系数余仅1.095e−5，唯一note即时主发。下一精确有理面积下界并联动参考面积与真空间；474448实体续算持续。
+
+2026-12-04 23:41 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增课题外 .github/workflows/visible-r938-complete-reference-rational-area-20261204.yml（dcc75c2f/64039256）；47448026858以248整格精确有理Bernstein+七阶Taylor严格证旧g面积>37π，现D≤4.71目标需误>.1446，1ppm时D>5.09。正式结果即时主发；下轮联立真面积/新g，不重旧世界求解。
