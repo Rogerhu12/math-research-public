@@ -1,19 +1,18 @@
 # Open：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 09:38 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 10:01 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
 
 ## 当前推进对象（以下早期阶段读数保留为历史）
 
-小芯固定有限59903的[473025一致二阶原函数](notes/2026-12-04-47302564260-an-exact-second-derivative-primitive-removes-new-spikes-but-not-the-carrier-obstruction.md)已经完成，移除了新增尖峰而全图仍g.69364/κ9.59288。后[473054完整N/U→真实X](notes/2026-12-04-47305462651-complete-frame-ritz-positions-reduce-derivative-energy-but-fail-the-spatial-guards.md)恢复原未加Green父体，用周期90a51及高度65e108各两积分层得196新系统；八纯幅/一LP四幅全拒，末控0，非新改善。全部源角系数与径K0/M已存，可直接用于新的二导/硬领空间变分，不能重算旧FFT/旧失败幅。
+根已完成[473099物理Hessian整图](notes/2026-12-04-47309903575-four-hessian-controlled-cartesian-steps-still-fail-the-full-metric-and-tube.md)：直接复用473054完整源模/径矩阵，588新系统、18纯幅拒；4新48列LP/16幅各收1，真实完整新位移5c60fe46。同59903目标的独立g仍.693615、κ9.13817、法ρ上.176205，不合。两工作角图变化且旧知高峰未全跟踪，根下一实读新图历史站，不把有限曲率最大当上界。
 
-完整Gauss路线已将两端方向、signed面积、每纬周期与高度的构造写清；473075的两椭圆场虽H1.15571/1.15286进入窗，实际curl47224/26261、原函数Gram488151/106331仍严重失败。exact现在沿真实y构造低导j/Z并用完整仿射4×4法导LMI和显式双特征传播，不再单独扭球图选高度。新N/U必须经过真实X的全部Gram/曲率/法球，框自身正交不等于空间等距。
+小芯旧90a51的大法导已定位为陡ZΘ与径向逆标乘积，j并不小。exact的473094共25新LP没有合法正密度，正在以直接正控制和末矩重构先得到完整合法点，再进4×4法导矩阵；[双特征角输运](results/R938-two-transported-angular-functions-carry-a-registered-gauss-rim-through-every-curvature-turn.md)提供全角轮廓可移动的新对象。旧球面仅选高度的两图虽H入窗，实际原函数Gram>10万，不重其旋转或投影。
 
-主轴固定62777保留472976完整控7fa82d04；12新LP/96幅的七步仍g.22317、κ4.62483、D下×κ>11.26，不合格。所有旧七姿/真flux工作已付，当前不重复。
+新[一条自由径速同时定义材料与真实X](results/R938-one-free-meridian-speed-selects-a-rotational-metric-and-the-complete-physical-position-from-registered-gauss-directions.md)把两口P、极高H、整个位置、curl和法导三锥放入同一λ。根先复用旧全场读逐站全角真实Gram线及两矩可行性；若旧角模板自身失败，就释放U/t而不是再给它叠投影。任何新g选择最终必须冻结，再做真正同g精化；不能把换g当收敛。
 
-宽固定a6fae的[473039完整真极盘开领](notes/2026-12-04-47303954719-the-archived-polar-collar-removes-the-proved-wide-curvature-spike.md)消除被Arb确认的16.819接合峰。后[473061联合实体及双材](notes/2026-12-04-47306190555-the-wide-shell-and-both-material-coordinates-after-a-joint-metric-fit.md)以5新Schur方向/13双网幅得到完整d3d5a71b：独立g.3114952、六网κ≤4.568843，R≤1.5299231，双球仍穿.0068376/.0060798。面积[7.587964,7.617613]对目标≥7.731161仍有>.11354缺口，排该固定像所有重标。cap接逐角严格凸闭口的真实弧长重建，保持相同目标与开放硬领，可统一移动完整接收盘；必须同时付完整Y的六导、真实曲率与全域管。
+宽a6fae的473085经线闭口把面积亏缩到>.052933，却增加负球；473102纬切闭口g微降.307844、面积反亏>.092625。cap将完整真实形调整到面积跨越，再做两硬领恒等的全域det配准，并测无迹Gram与两球。保d3d5低球、2d6d面积较优、f275新纬形各支；不能只拼不同曲面的最好读数。主轴62777完整7fa82d04继续保留，旧方向不重。
 
-全局证明/索引由global持续维护；GAPS/results旧近100KB已逐字归档并精简。HANDOFF记录实际native43及当前源/工件身份，下一真pull绝限10:24:43 UTC。尚无合格闭族，继续。
-
+HANDOFF给native44实际公09:50:30/私09:50:24、三规则/QUEUE无变，下一绝限10:50:24；global维护完整量词缺口。没有合格静态体或闭族，继续。
 ## 1. 历史阶段与保留的完整物体
 
 目标是一张同一固定旋转对称度量 $g$ 的完整闭 $C^2$ 嵌入，保留原真刚转扫片，并满足原全局reach≥D/10；水平镜与完整真肩/真柱可给标记相关点对的严格余量。达到这一步后，[一个固定光滑标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)可同时处理所有相位、所有真实精化层的同一 $g_*$、材料幅度与非合同空间像。标记定理没有提供缺失的中环。微标的存在不代实际异像幅度测量与后续放大。
