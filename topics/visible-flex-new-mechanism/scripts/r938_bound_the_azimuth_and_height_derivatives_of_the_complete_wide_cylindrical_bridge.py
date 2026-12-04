@@ -106,7 +106,9 @@ def certificate(graph,C,n,keep,cache=None):
     if cache is None:cache={}
     key=(n,keep)
     if key not in cache:
-        cache[key]=[hard_boxes(P,A,R,lam) for P in graph.ports]
+        try:cache[key]=[hard_boxes(P,A,R,lam) for P in graph.ports]
+        except (ValueError,OverflowError) as err:cache[key]=str(err)
+    if isinstance(cache[key],str):raise ValueError(cache[key])
     hard=cache[key];angle=[];speed=[];min_hard_gap=math.inf
     t=[q(v) for v in graph.t];eta_rows={};gap_top=-math.inf;height_abs=0.
     for row in range(3,m-3):
