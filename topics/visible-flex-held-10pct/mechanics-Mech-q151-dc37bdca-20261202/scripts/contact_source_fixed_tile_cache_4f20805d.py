@@ -1,5 +1,6 @@
 """Cache the four immutable arrays used by an existing StreamedShell block, in its own temporary directory."""
 from copy import copy
+from contextlib import suppress
 from pathlib import Path
 import shutil
 import tempfile
@@ -15,7 +16,9 @@ def attach(stream,folder,budget_mib,context,guard):
     check(stream.en is None and stream.temp is None and stream.dir is None and stream.limit==0,
           'Expected the original four-array source sampler without another disk cache')
     if budget_mib<=0:return dict(enabled=False)
-    temp=tempfile.TemporaryDirectory(dir=folder,prefix='held-source-fixed-samples-')
+    try:temp=tempfile.TemporaryDirectory(dir=folder,prefix='held-source-fixed-samples-',ignore_cleanup_errors=True)
+    except OSError as exc:
+        return dict(enabled=False,reason='temporary cache directory unavailable',os_error=type(exc).__name__)
     stream.temp=temp
     checksum_u=raw(stream.u)
     uncached=copy(stream);uncached.temp=None
@@ -36,13 +39,19 @@ def attach(stream,folder,budget_mib,context,guard):
                 data=read_numeric_archive(name,slots[key]);stats['hits']+=1;stats['bytes_read']+=name.stat().st_size
                 return data
             except (OSError,ValueError,EOFError,KeyError,zipfile.BadZipFile):
-                size=name.stat().st_size if name.exists() else 0;name.unlink(missing_ok=True);used-=size
+                size=0
+                with suppress(OSError):size=name.stat().st_size
+                with suppress(OSError):name.unlink(missing_ok=True)
+                used=max(0,used-size)
                 slots.pop(key);blocked.add(key);stats['fallbacks']+=1
         data=original(uncached,i,chart,side,q);stats['misses']+=1
         check(set(data)=={'y0','B','H','extra'},'Changed source block fields')
         if (key in blocked or not all(v.flags.c_contiguous for v in data.values())):return data
         nbytes=sum(v.nbytes for v in data.values())
-        remaining=min(stats['budget_bytes']-used,shutil.disk_usage(folder).free-stats['free_reserve_bytes'])
+        try:remaining=min(stats['budget_bytes']-used,shutil.disk_usage(folder).free-stats['free_reserve_bytes'])
+        except OSError:
+            stats['fallbacks']+=1
+            return data
         # Avoid writing a trial archive if even a typical compressed tile could not fit. Data are still sampled normally.
         if remaining<max(2**16,nbytes//3):return data
         stage=name.with_suffix('.part');guard()
@@ -59,7 +68,8 @@ def attach(stream,folder,budget_mib,context,guard):
             stats['stored']+=1;stats['source_bytes']+=nbytes;stats['compressed_bytes']=used
         except (OSError,ValueError,EOFError,KeyError,zipfile.BadZipFile):
             blocked.add(key);stats['fallbacks']+=1
-        finally:stage.unlink(missing_ok=True)
+        finally:
+            with suppress(OSError):stage.unlink(missing_ok=True)
         return data
     stream._data=MethodType(obtain,stream)
     return stats

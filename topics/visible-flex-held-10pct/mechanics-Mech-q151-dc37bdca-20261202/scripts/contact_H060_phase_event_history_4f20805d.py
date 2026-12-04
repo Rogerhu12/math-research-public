@@ -84,6 +84,7 @@ def run(a):
         from contact_source_material_tangent_reuse_4f20805d import MaterialTangentCache
         from contact_H060_phase_path_transitions_4f20805d import AcceptedHistory,frozen_node,follow
         from contact_H060_phase_path_gradient_4f20805d import correct
+        from contact_H060_phase_path_readback_4f20805d import sample,recover_reads
         from contact_stable_chronological_source_select_4f20805d import physical_label
         from contact_held_source_event_continuation_4f20805d import advance,UNASSESSED
         from contact_source_fixed_tile_cache_4f20805d import attach
@@ -137,6 +138,7 @@ def run(a):
             check(high.stream.rule==old_operator['source_rule'],'Different registered fine-source quadrature')
             high.stream=MaterialTangentCache(ShoulderMomentTangent(high.stream,emit),capacity=1)
             hs=AcceptedHistory(a.out,model_sha,a.plan_sha256);hs.attach((low,high))
+            recover_reads(hs,a.grid_dir,req if a.resume else None)
             controls={}
             def ctrl(deg):
                 rad=float(np.deg2rad(deg));key=rad.hex()
@@ -232,17 +234,28 @@ def run(a):
                 check(scr['same_physical_field']['x_sha256']==raw(np.r_[fx,np.zeros(12)]) and
                       scr['same_physical_field']['d_sha256']==raw(fd),'Different registered same-control source')
                 return np.r_[fx,np.zeros(12)],fd,scr['same_physical_field'],dict(original=key,signed_summary=source['summary_sha256'])
-            summary=follow(hs,ctrl,low,high,native,native_seed,other,start,guard,a.through_index,plan['events'])
-            if summary['stage']!='requested actual chronological states complete':return 2
-            from contact_source_path_measured_reads_4f20805d import audit
             twice=native['states']+native['states'][1:]
-            ids=list(range(2,a.through_index+1))
-            audit(hs,ids,sh,ex,cp,ctrl,twice,probe,guard,face_grid=(96,512))
-            if a.through_index>=144:
+            def measure(indices):return sample(hs,indices,sh,ex,cp,ctrl,twice,probe,guard)
+            def release_at(i):
+                from contact_source_cycle_closure_4f20805d import select_releases
                 from contact_source_releases_measured_4f20805d import process
-                release=process(hs,sh,ex,cp,p,model_sha,low,high,probe,guard)
-                if not all(row['complete'] for row in release['states']):return 2
-            return 0
+                reasons,complete,aliases=select_releases(hs,sh,cp)
+                put(a.out/'phase_release_candidates.json',encoded(dict(latest_available_index=max(map(int,hs.doc['nodes'])),
+                    physical_model=model_sha,first_loading_cycle_complete=complete,parents={
+                    k:dict(reasons=v,node=hs.doc['nodes'][str(k)],endpoint=hs.restore(k)[2]['endpoint'],
+                        requested_hands=['waist','polar']) for k,v in reasons.items()},aliases=aliases)))
+                if a.release_action=='register':return None
+                result=process(hs,sh,ex,cp,p,model_sha,low,high,probe,guard)
+                count=sum(s['complete'] for s in result['states'])
+                put(a.out/'phase_release_status.json',encoded(dict(last_temporal_milestone=i,complete=count,available=len(result['states']))))
+                return count==len(result['states'])
+            if a.release_action=='only':
+                check(a.resume and hs.doc['nodes'],'Expected an actual signed history for release-only execution')
+                return 0 if release_at(max(map(int,hs.doc['nodes']))) else 2
+            summary=follow(hs,ctrl,low,high,native,native_seed,other,start,guard,a.through_index,plan['events'],measure,release_at)
+            if summary['stage'] not in ('requested actual chronological states complete','first actual cycle closed at arithmetic resolution'):return 2
+            pending=summary.get('last_release_milestone',{}).get('all_due_processes_finished')
+            return 2 if pending is False else 0
         finally:
             put(a.out/'phase_sample_cache_stats.json',encoded(caches));low.stream.close();high.stream.close()
 
@@ -252,6 +265,7 @@ if __name__=='__main__':
     for name in ('out','grid-dir','cache','plan'):p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--plan-sha256',required=True);p.add_argument('--through-index',type=int,required=True)
     p.add_argument('--resume',type=Path);p.add_argument('--resume-sha256')
+    p.add_argument('--release-action',choices=('run','register','only'),default='run')
     p.add_argument('--minutes',type=float,default=270.);p.add_argument('--tile-rings',type=int,default=4)
     p.add_argument('--kernel-cache-mib',type=float,default=7500.);a=p.parse_args()
     if bool(a.resume)!=bool(a.resume_sha256):p.error('Incomplete partial archive registration')

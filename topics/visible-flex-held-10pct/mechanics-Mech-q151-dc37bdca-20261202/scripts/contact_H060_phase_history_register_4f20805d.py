@@ -31,7 +31,7 @@ def registration(receipt,artifact_doc):
            'contact_H060_fixed_chronological_phase_equilibrium_4f20805d.py','contact_H060_fixed_chronological_phase_parent_4f20805d.py',
            'contact_H060_phase_event_history_4f20805d.py','contact_H060_phase_path_first_node_4f20805d.py',
            'contact_H060_phase_path_gradient_4f20805d.py','contact_H060_phase_path_current_tangent_4f20805d.py',
-           'contact_H060_phase_path_transitions_4f20805d.py','contact_source_fixed_tile_cache_4f20805d.py',
+           'contact_H060_phase_path_transitions_4f20805d.py','contact_H060_phase_path_readback_4f20805d.py','contact_source_fixed_tile_cache_4f20805d.py',
            'amplitude_fixed_sample_disk_cache_4f20805d.py','contact_held_source_event_continuation_4f20805d.py',
            'contact_loaded_tangent_4f20805d.py','contact_source_predict_correct_4f20805d.py','contact_source_material_tangent_reuse_4f20805d.py',
            'contact_source_path_history_4f20805d.py','contact_source_path_material_fields_4f20805d.py',
@@ -55,6 +55,7 @@ def registration(receipt,artifact_doc):
                 implementations=methods,events=events,angular_step_degrees=5,source_stationarity=2.e-5,adjacent_relative_to_fine=.02,
                 stabilization='Real spectra at registered events, actual contact onset/loss and required alternate starts. Ordinary stationary states retain unassessed stability.',
                 parent_selection='The existing first five-degree multilevel state retains its own spectrum. A previously unresolved or negative first candidate invokes the separate actual native starting state.',
+                second_cycle='First cycle ends at source index 144. A second period is requested only to resolve a remaining field or branch for this fixture.',
                 release='Both waist removal and polar-hand removal from selected real states including a distinct end field.',
                 family='Original F15 directions and twelve direct material phases; radial, angular, material phase and control-step comparisons remain separate.')
 

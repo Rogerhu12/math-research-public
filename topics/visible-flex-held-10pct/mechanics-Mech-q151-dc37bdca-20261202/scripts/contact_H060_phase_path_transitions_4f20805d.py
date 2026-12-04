@@ -78,13 +78,30 @@ def phase_indices(i):
     return i if i<=144 else i-144
 
 
-def follow(history,control_at,low,high,native,native_seed,field_source,first_state,guard,requested_last,events):
+def follow(history,control_at,low,high,native,native_seed,field_source,first_state,guard,requested_last,events,measure_block,release_milestone):
     previous=first_state;known=historical_proofs(history);last=int(previous[2]['index'])
     saved=history.out/'phase_history_status.json'
     summary=dict(model=history.model,first_five_degree_candidate_from_archived_multilevel_continuation=True,
                  schedule='0 to 360 to 0 in five-degree increments; second cycle from the actual first end',
                  requested_last_index=requested_last,last_index=last,completed_explicitly=[],exact_transition_replays=[])
     def persist():put(saved,encoded(summary))
+    risk_path=history.out/'phase_path_measured_changes.json'
+    risks={}
+    def changes(i,prior,node):
+        a=prior['actual'];b=node['actual']
+        signed=dict(upper_torque_Nm=b['upper_drive_torque_Nm']-a['upper_drive_torque_Nm'],
+              lower_torque_Nm=b['lower_drive_torque_Nm']-a['lower_drive_torque_Nm'],
+              total_potential_J=b['total_potential_J']-a['total_potential_J'],
+              amplitude_ratio=b['amplitude_ratio']-a['amplitude_ratio'])
+        for j in range(2):signed['opening_reaction_'+str(j)+'_N']=b['finger_N'][j]-a['finger_N'][j]
+        for key,v in signed.items():
+            if key not in risks or abs(v)>abs(risks[key]['signed_change']):
+                risks[key]=dict(index=i,previous_endpoint=prior['endpoint'],endpoint=node['endpoint'],
+                    angles_deg=[prior['theta_deg'],node['theta_deg']],signed_change=v,
+                    previous_class=prior.get('selected_spectrum_classification'),current_class=node['selected_spectrum_classification'])
+        put(risk_path,encoded(dict(through=i,largest_observed_single_step_changes=risks,
+                 scope='Measured finite control increments for retrospective branch and step-size checks. No scalar jump determines stability or a branch by itself.')))
+    pending=[]
     def reasons(i,name,previous,x,d,obs,flags):
         reasons=list(events.get(str(phase_indices(i)),[]))
         old=np.asarray(previous[2]['actual']['finger_area_mm2'])
@@ -94,7 +111,7 @@ def follow(history,control_at,low,high,native,native_seed,field_source,first_sta
         return reasons
     persist()
     for i in range(last+1,requested_last+1):
-        guard();j=phase_indices(i)
+        guard();j=phase_indices(i);before=previous[2]
         row=native['states'][j];deg=row['theta_deg'];ctrl=control_at(deg)
         check(abs(deg-5*min(j,144-j))<=4*np.spacing(max(1.,abs(deg))), 'Unexpected native loading angle')
         if str(i) in history.doc['nodes']:
@@ -153,7 +170,22 @@ def follow(history,control_at,low,high,native,native_seed,field_source,first_sta
             base=history.restore(i-144)
             pair=configuration(base,previous,ctrl.shell,ctrl.cp)
             summary['first_cycle_end' if i==144 else 'second_cycle_end']=pair
-            # An approximate match remains a measured difference. Always examine the real next cycle.
+
+        changes(i,before,previous[2]);pending.append(i)
         persist()
+        if len(pending)>=4 or str(j) in events or i in (9,18,72,144,288) or i==requested_last:
+            measure_block(pending);pending=[]
+        if i in (9,18,72,144,288):
+            summary['last_release_milestone']=dict(index=i,all_due_processes_finished=release_milestone(i))
+            persist()
+        if i==144:
+            first=summary['first_cycle_end']
+            same=bool(first['complete_pose_shape_and_travel_closed'] and first['periodic_hand_pose_equal'])
+            summary['repetition_decision']=dict(first_complete=True,same_measured_shape_and_hand_at_arithmetic_resolution=same,
+                second_requested_for_this_case=requested_last>144,
+                reason='A fully closed first path needs no extra period to compare its endpoint. Residual fields or suspected distinct histories can be followed from this actual returned state.')
+            persist()
+            if requested_last>144 and same and all(history.restore(k)[2]['selected_seed']=='source_predecessor' for k in range(145)):
+                summary['stage']='first actual cycle closed at arithmetic resolution';persist();return summary
     summary['stage']='requested actual chronological states complete';persist()
     return summary
