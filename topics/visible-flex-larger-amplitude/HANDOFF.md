@@ -4,15 +4,21 @@
 
 ## 同步和保存
 
-本轮已读根/课题/定义README、上轮H/open/log及全部当前分支notes。执行器重置后于2026-12-05 04:46–04:50（Asia/Taipei）恢复公共部分浅克隆/稀疏索引并真实pull到 **2a0b9d734cb497b14f23ae074b830bf90840c052**，相对上次1a84cc4e的两README差异为空；根/topic blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。私库重新部分克隆根目录并真实pull到 **dd8c51b52303140083b35fc9aabf1ec94a94a351**，根blob f91824ac60d4bc6180e9920d249caacfde83f714不变，QUEUE仍本会话进行中。最新API规则核e36fd9b64d7a42940057fb559a2abb24b719952c，两README不变；API核不冒称pull。
+本轮已读根/课题/定义README、原HANDOFF/log/open及当前分支notes。根/topic规则blob为 b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE本会话进行中。
 
-04:56左右执行器再次重置，先将完整未推源码在内存重建、核SHA并普通快进发布。05:04恢复根目录稀疏partial clone并真实pull到 **1ca4b20a22dcfcc320a39b2e0f0306c2b78da6cf**，此次两README差异空且blob仍同上。当前公共工作树 `/tmp/larger-c9e73f4a-root-checkout` 仅检出根，按需读取题内文件；继续至少每小时真pull及差异核。原私库真实pull事实已付，其暂存树在重置中丢失可按根稀疏恢复。05:14执行器再报502，完整未推文本已留内存，按根8/17小文本普通快进继续。随后终端恢复，根目录partial clone真实pull到 **2bd54d52f7f5a8f520e078731e31c283c33922c4**，两README blob仍同上、差异空；本条证明回到CLI普通提交推送，不force。首次push遇NFF，已立即真实pull --rebase到 **6959ff4492077e0c6235d4f23bda8d0e6a5390d5**，再次核两README差异空。根15仅存源/参数/run/SHA，大数据只工件，topic<200000000B；全局子代理保持。run28与run29两旧笔记仅压重复观察JSON，三件直接净49174B，全部科学叙述/失败/未知/独立输入保留，run25交叉入口固定原提交；详情见log。
+公共恢复partial clone后各次真实pull/rebase读入号如下，两README每次均无差异：
+2a0b9d734cb497b14f23ae074b830bf90840c052，
+1ca4b20a22dcfcc320a39b2e0f0306c2b78da6cf，
+2bd54d52f7f5a8f520e078731e31c283c33922c4，
+6959ff4492077e0c6235d4f23bda8d0e6a5390d5，
+d57bd1647e5634849c822c2269684003c181a083，
+4e4683b133a1d72c1b778012704fc3148dd5fedc，
+97bafee862b8d96bd77b17ee278ef4bfdb53e348，
+b9a0939d2f311f3147f9b5125a851acb6f289572，
+85b7e2079be5987d269de2f4f314a186d612325e。
+此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI普通推送60deabd后执行器再次断连，05:46重试502；当前完整待交文本已保，按根8/17以API expected-head普通快进继续，恢复即真实pull并回CLI，至少每小时重试真pull。
 
-完整旧科学断点见[上一H全文](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[当前GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[接手实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。下列更新不取消旧任务或重算既有结论。
-
-本轮逐次真实pull/rebase读入号（两README均无差异）：d57bd1647e5634849c822c2269684003c181a083, 4e4683b133a1d72c1b778012704fc3148dd5fedc, 97bafee862b8d96bd77b17ee278ef4bfdb53e348, b9a0939d2f311f3147f9b5125a851acb6f289572, 85b7e2079be5987d269de2f4f314a186d612325e。
-
-CLI普通推送60deabd后执行器再次断连；完整待交文本已保，后续小文本按根8/17使用API expected-head普通快进。恢复即真实pull并回CLI，API不冒称pull。
+根15保源/参数/run/SHA，数据只Actions工件；题<200000000B、H<10000B。run25/28/29仅压重复观察JSON，后两组直接净49174B、独立输入/失败/未知/全部叙述保持，交叉链固定原提交。GLOBAL代理持续在岗。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
 
 ## 当前可工作的完整曲面
 
@@ -25,6 +31,8 @@ CLI普通推送60deabd后执行器再次断连；完整待交文本已保，后�
 直接Hamiltonian整图run47424219834/job145360407543/artifact15890586662已实际整读，8接受步后κD10.366779、冻结同流12×7实际相位Gram.4744081266；同图另拟合流也远未合格。末state8 SHA c165f9d983850fc00020539563fbbbe9281683079cf303d2c06c75df4091f541，完整源/参数/ZIP及读数见[实际H回执](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)。
 
 新 c9e73f4a_mobile_waist.py 已发布完整物理肩传输和4个真实腰模式：在(x,φ)反求旧真图，用q(x)传输半径，.068内真椭圆柱、.80外精确旧肩、t≥.55保旧帽；不是位置混合。18角/二倍径stream、8个整图联合步，末15×7实际流/独立M42/5；局测二导差2.16e−9、初κD约13.20仍失败，浮点图下包不称区间证。正式run47430561435已in_progress，实际返回后续接；源SHA/完整命令和未付项见[移动腰说明](notes/2026-12-05-c9e73f4a-mobile-waist.md)。
+
+新完整2228等经长源 c9e73f4a_constructive_rayfit.py 已发布：宽低次真实径向变量保两端六jet，逐ray解固定目标1.82693的λ；训练65角与98角真实κ墙、终129角/401纬线冻结世界/λ/两种g。局测密Gram .0095302、κD10.00572仍失败；正式另加真纬圈钟两独立解析式，不能把坐标正规化当同g解。[源/参数/实物与钟](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
 
 ## 新已证内容
 
