@@ -1,0 +1,166 @@
+{
+  "contract": "c42107cac291a4fcb74b47cff5494e24790c384cb1e54f3b0a5112d500eb1ee8",
+  "fixed_phase_dictionary": "original F15",
+  "material_rings": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "meridional_axis": "local cubic functions on the measured material-coordinate intervals",
+  "old_contract": "9d57130b679a618623b616990e4d0e497c3fd5fcd9ef71611a6b600a2bfb01c0",
+  "parents": {
+    "H150_h080-a90-i00": {
+      "original": {
+        "iteration": 52,
+        "member": "points/H150_h080-a90-i00/states/55db6a9ae3c6f2bb16eb5252d070f0642f787f5994117d1f7c9f81838359504e.npz",
+        "npz_sha256": "942f6b038f17f2c4c5e736b0ddce306e9e0646c83685839441ced1ec7a4f9dcf",
+        "x_sha256": "55db6a9ae3c6f2bb16eb5252d070f0642f787f5994117d1f7c9f81838359504e"
+      },
+      "point": "4bd279b0c539a9f0fd2d94133dc9db165c069246531d623435cadb1320fd5b4a",
+      "x": "9176fe9043feb87564f04b909ac1483fa4060d6b3f34b98aac68e93b2e3f07f2"
+    }
+  },
+  "radial_rules": [
+    {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "nodes": 48,
+          "panels": 16,
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699,
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 2565,
+          "panels": 855,
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445,
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+        }
+      },
+      "cap_panels": 16,
+      "nt": 128,
+      "order": 3,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    },
+    {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "nodes": 160,
+          "panels": 32,
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354,
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 4275,
+          "panels": 855,
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588,
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+        }
+      },
+      "cap_panels": 32,
+      "nt": 128,
+      "order": 5,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    }
+  ],
+  "size": "H150",
+  "space": {
+    "actual_retained_dimension": 4107,
+    "bands": [
+      {
+        "actual_q": [
+          0.14052208762059956,
+          0.15010313904927683,
+          0.15968419047795407,
+          0.16607155809707222,
+          0.17884629333530855
+        ]
+      },
+      {
+        "actual_q": [
+          -0.17884629333530855,
+          -0.16607155809707222,
+          -0.15968419047795407,
+          -0.15010313904927683,
+          -0.14052208762059956
+        ]
+      },
+      {
+        "actual_q": [
+          0.17245892571619037,
+          0.1852336609544267,
+          0.19162102857354488,
+          0.20120208000222212,
+          0.21078313143089938
+        ]
+      },
+      {
+        "actual_q": [
+          -0.21078313143089938,
+          -0.20120208000222212,
+          -0.19162102857354488,
+          -0.1852336609544267,
+          -0.17245892571619037
+        ]
+      }
+    ],
+    "independent_six_jet_audit": {
+      "all_cartesian_directions": 132,
+      "all_new_meridional_columns": 4,
+      "maximum_absolute_by_jet": [
+        1.6930901125533637e-14,
+        4.632738637155853e-12,
+        8.427278938304133e-14,
+        1.191438059322536e-09,
+        2.305924560901999e-11,
+        4.2136394691520665e-13
+      ],
+      "maximum_scaled_by_jet": [
+        1.6930901125533637e-14,
+        5.84513674248037e-14,
+        2.4187001607905184e-14,
+        4.28901565448631e-14,
+        5.845136742480369e-14,
+        2.4187001607905184e-14
+      ],
+      "method": "Independent divided-difference cubic and both derivatives on the original material chart; all retained Fourier factors.",
+      "passed": true,
+      "source_native_and_independent_charts": true,
+      "tolerance": 1e-07
+    },
+    "jump_scope": "scalar cubic space before the full physical metric",
+    "metric_parent_dimension": 4107,
+    "new_coordinates": 4239,
+    "new_knot_jump_singular_values": [
+      1467195.4848498625,
+      1467195.4848498625,
+      1179380.6773138149,
+      1179380.6773138149
+    ],
+    "original_principal_indices_sha256": "687fef48538f06e780df94ef4ffcf35191392484ad1659751b95d9e515d01068",
+    "original_unit_principal_sha256": {
+      "bending": "8c553b3d7c79ca8b4c47f2cd84c7be4767c568ddeb08abb77614ee2c1476628d",
+      "membrane": "71957d787abebea1087a0a0358a9a02ef241ec283f967db79eb7fb7e893e7023"
+    },
+    "physical_parent_index_sha256": "3a09c1070bb783ab49eb622abbc8cdd25fe541d418cd33f43effc8d00aa49246",
+    "retained_physical_coordinates": 4107
+  }
+}

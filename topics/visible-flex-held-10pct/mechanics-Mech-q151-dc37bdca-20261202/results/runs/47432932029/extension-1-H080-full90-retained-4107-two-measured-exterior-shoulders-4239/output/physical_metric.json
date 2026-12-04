@@ -1,0 +1,60 @@
+{
+  "extended": {
+    "complete_action_relative": {
+      "direct": 5.310795566468332e-16
+    },
+    "component_sha256": {
+      "direct": "832effd51df470829cd721b3f2dfe80b38eb0f2e896d36a10b00d887a70280f6"
+    },
+    "exact_old_matrix_sha256": {
+      "direct": "8efa810f0e5f91d6d76ad5bb1fff7b9bcec5a5aed78fe85d4a807a2bb03d03b0"
+    },
+    "maximum_block_action_relative": {
+      "direct": 1.4462779092572548e-15
+    },
+    "natural_reference_only": true,
+    "new_columns": 132,
+    "old_dimension": 4107,
+    "restored_blocks": 0,
+    "source_blocks": 328,
+    "source_rule": {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "nodes": 48,
+          "panels": 16,
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699,
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 2565,
+          "panels": 855,
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445,
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+        }
+      },
+      "cap_panels": 16,
+      "nt": 128,
+      "order": 3,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    }
+  },
+  "natural_reference_only": true,
+  "parent_metric_producer": {
+    "entry_sha256": "8d0128eca9775dca5d5e546b802b45f709c86b86f0cec5fdae2e5f779fa5e1b9",
+    "manifest_sha256": "1fbfe34a898407e78bce807cd48091e93542c58c0b02bcf053ba254106c6d1cf",
+    "producer": "47417867513/1/H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid/15886441729/7af678ebb483eec1db559e3ab466b622915f2bf6d8625eb02042b4ac1a023b61",
+    "source_sha": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8"
+  },
+  "reference": "a662b2a80f343bbc761973a9032c44f603fa68f7d03fdb6d35948339e77d8fa6",
+  "refined_from_accepted_fields": true
+}

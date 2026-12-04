@@ -1,0 +1,30 @@
+{
+  "G3_states": {
+    "H150_h080-a90-i00": {
+      "field": {
+        "iteration": 39,
+        "member": "points/H150_h080-a90-i00/states/c38cf6395bf2a0c08f108924548e290a61fcfbd09268dcc5121b6677d07a96c9.npz",
+        "npz_sha256": "a22b7f692840bc26fa4abfb988aff86118df9a86a86ba66f4a48a64d9c5dd9d9",
+        "x_sha256": "c38cf6395bf2a0c08f108924548e290a61fcfbd09268dcc5121b6677d07a96c9"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    }
+  },
+  "all_requested_returned": true,
+  "contract": "c42107cac291a4fcb74b47cff5494e24790c384cb1e54f3b0a5112d500eb1ee8",
+  "final": {
+    "H150_h080-a90-i00": {
+      "field": {
+        "iteration": 39,
+        "member": "points/H150_h080-a90-i00/states/c38cf6395bf2a0c08f108924548e290a61fcfbd09268dcc5121b6677d07a96c9.npz",
+        "npz_sha256": "a22b7f692840bc26fa4abfb988aff86118df9a86a86ba66f4a48a64d9c5dd9d9",
+        "x_sha256": "c38cf6395bf2a0c08f108924548e290a61fcfbd09268dcc5121b6677d07a96c9"
+      },
+      "result": "points/H150_h080-a90-i00/result.json",
+      "sha256": "1e68eec88f8b155bef41ae1c1c6e2336f0923609f5dc7005062d314ecfa1c357",
+      "source_stationarity": true
+    }
+  },
+  "original_source_count": 1
+}
