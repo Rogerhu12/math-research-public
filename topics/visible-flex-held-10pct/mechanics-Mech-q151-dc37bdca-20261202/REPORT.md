@@ -635,13 +635,13 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 | .4 | .01232842 | .01449106 | .01035397 | +.04968，−.07632 | .01330106 |
 | .8 | .09439988 | .11086187 | .07926401 | +.41323，−.55508 | .10190823 |
 
-0.1、0.8 mm各125点，五支均接至双源驻定的零端，最大配准RMS为1.70×10⁻⁷、1.21×10⁻⁸ mm。30°半幅采样低点至零端升能47.3168 µJ、.02264422 J；由独立自由低井起算为47.4148 µJ、.02267693 J。内部鞍垒待定。0.2、0.4 mm末段待双源接合，空心点为独立零幅场。
+0.1、0.4、0.8 mm各125点，五支均接至同厚度的双源驻定零端，最大配准RMS依次为1.70×10⁻⁷、7.60×10⁻⁸、1.21×10⁻⁸ mm。30°半幅采样低点至零端升能依次为47.3168 µJ、.00294709 J、.02264422 J，由各自独立自由低井起算为47.4148 µJ、.00295072 J、.02267693 J。内部鞍垒待定。0.2 mm图中的空心点为独立零幅场，五条末段尚待双源接合。
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 
 ![H150、厚0.2 mm在五个方位的实测总能、膜能及弯能随正幅的变化](results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h020_L2_120_positive_fixed_amplitudes.png)
 
-![原48环H150、厚0.4毫米五条正幅路径的膜能、弯能和总能以及独立零幅参考](figures/H150_h040_L2_120_positive_fixed_amplitudes.png)
+![H150、0.4 mm五个方位从满幅至实测零端的总能、膜能和弯能](figures/H150_h040_L2_125_actual_zero_connections_4f20805d.png)
 
 ![H150、0.8 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png)
 

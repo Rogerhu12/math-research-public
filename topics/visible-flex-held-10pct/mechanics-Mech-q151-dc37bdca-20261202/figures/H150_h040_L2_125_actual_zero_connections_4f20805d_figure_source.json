@@ -1,0 +1,26 @@
+{
+  "actual_zero_ends": {
+    "0": "3ec151d00fc186791825b3d5b14a9912690b9db6a9176314d4b2a619587651b9",
+    "30": "3e8212b496509dec1178e58b2b15da8023f2b9a48e32b76152c4af3d4d07d908",
+    "45": "c8bff0130315a21ee13d82a0ddf9af46c675bdafdec037cc5017d09984d26f26",
+    "60": "44b270fa43cfb95d1ebfb61d804262209ee872104902da717d65fa85bb54dac5",
+    "90": "5a502fd59e6805abb93d3c3168e6fa7daeff976320cfb5388670cd7f8ae2bc60"
+  },
+  "bytes": 211003,
+  "controls": 125,
+  "matplotlib_version": "3.10.8",
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "png": "H150_h040_L2_125_actual_zero_connections_4f20805d.png",
+  "png_sha256": "ab6a5569eef83bf2ff6d362b3b3ee505c88e2601b6a38ce5e3ef5b941839a79f",
+  "positive_amplitudes": 120,
+  "renderer_sha256": "b54165eb57377348a6817f6de05a6f64c92ff7d1162622de2523bd23607c5e47",
+  "summary_sha256": "8dc06a8212380458c43a2c67f034def0cac2bf9fbac998bc970fe54fd703e5c5",
+  "table_sha256": "2d2faf1ac49a2ccadb37a23c7a5e0484a5d52a06952b1c3c7bd540470b562ec9",
+  "terminal_producer": {
+    "case": "H150-h040-five-terminal-connections-from-actual-a60-step7",
+    "entry_sha256": "250273ced2ce4081d34da6e0ac86565cb33573fe1a98d3db6e7f3d9d67d81641",
+    "run": 47332887695,
+    "source_sha": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6"
+  }
+}

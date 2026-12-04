@@ -941,3 +941,13 @@ done
 ```
 
 两份正式绘图记录均给出CSV、分角摘要、五个末态、渲染程序及PNG的SHA-256。第110次运行使用Matplotlib 3.10.8。[0.1 mm绘图记录](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d_figure_source.json) · [0.8 mm绘图记录](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d_figure_source.json)。
+
+
+### H150、0.4 mm的五条实测满幅至零幅路径
+
+在工程目录运行以下两条命令。编表器按原48环120个正幅点的前驱依次连接本次五个实际校正零端，并核对独立源余力、双面量和完整运行索引。制图程序在五个方位分别绘出总能、膜能、弯能，纵轴为 mJ。
+
+```sh
+node scripts/compile_H150_measured_full_to_zero_paths_4f20805d.mjs . parameters/H150_h040_five_verified_zero_curve_inputs_4f20805d.json results
+python scripts/plot_H150_measured_full_to_zero_paths_4f20805d.py --table results/H150_h040_L2_125_actual_zero_connections_4f20805d.csv --summary results/H150_h040_L2_125_actual_zero_connections_4f20805d.json --summary-sha 8dc06a8212380458c43a2c67f034def0cac2bf9fbac998bc970fe54fd703e5c5 --out figures
+```
