@@ -168,6 +168,13 @@ def step(work,c,op,stage):
     report=dict(working_sites=work.n,full_geometric_rows=len(b),full_absolute_trust_rows=len(tl),keys=list(keys),initial=old.tolist(),
         contacts=loc,history=hist,orbit_and_covariant_limits=limit,spline_derivative_limits=op['spline_derivative_trust'][stage])
     if best is None:return None,report
-    d=best[1];report['achieved_trust_ratio']=float(np.max(abs(trs@d)/tl));report['initial_score']=float(weights@old)
-    report['exact_signed_spline_derivative_bounds']=directed_controls(s,d)
+    d=best[1];limits=list(map(Fraction.from_float,map(float,op['spline_derivative_trust'][stage])))
+    for attempt in range(3):
+        bounds=directed_controls(s,d)
+        excess=max(Fraction(v)/t for side in bounds for v,t in zip(side,limits,strict=True))
+        if excess<=1:break
+        d=d*float(1/excess)*(1-2e-14)
+    else:raise ArithmeticError('Could not enforce the six exact spline derivative bounds')
+    report['achieved_trust_ratio']=float(np.max(abs(trs@d)/tl));report['initial_score']=float(weights@old)
+    report['exact_signed_spline_derivative_bounds']=bounds
     return d,report
