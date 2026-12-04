@@ -30,9 +30,9 @@ def receiver(z):
 
 
 class Complete:
-    def __init__(self,field,cf,wa,c,R,donors,op):
+    def __init__(self,field,cf,wa,c,R,donors,op,cache):
         self.f=field;self.cf=cf;self.wa=wa;self.c=c;self.R=R;self.donors=donors;self.op=op
-        self.dh=field.height-c.H;self.memo={}
+        self.dh=field.height-c.H;self.memo=cache
     def ends(self,u):
         key=u.tobytes()
         if key not in self.memo:
@@ -91,7 +91,11 @@ class Complete:
             a=int(np.argmin(X[:,i]));b=int(np.argmax(X[:,i]));diameter=max(diameter,float(np.linalg.norm(X[a]-X[b])))
         # Every contributing chord has two actual cloud endpoints or the two known poles.
         pole_cap=1/(self.c.cap.S*self.c.cap.h)
-        donor_peaks=[parent.geom.measures(q,.25) for q in self.donors]
+        donor_peaks=[]
+        for q in self.donors:
+            area=np.linalg.norm(np.cross(q[2],q[1]),axis=-1)
+            rows=np.all(area>1.e-12,axis=1)
+            donor_peaks.append(parent.geom.measures(q[:,rows],.25))
         known_peak=max([g['curvature_peak'],pole_cap]+[row['curvature_peak'] for row in donor_peaks if row['regular']])
         g['sampled_donor_curvature']=donor_peaks;g['covered_whole_curvature']=float(known_peak)
         hard=self.ends(u);seams=[np.linalg.norm(W[:,i]-parent.six(tr),axis=-1).max(axis=-1).tolist() for i,tr in ((0,hard[0]),(-1,hard[1]))]
@@ -132,15 +136,15 @@ def main():
             idx=int(np.flatnonzero(z['selected_p']==.55)[0]);X=z['all_nine_at_selected_radii'][idx].copy()
         used=np.linspace(c.P,.75,19)<.55
         cap=np.concatenate((cap[:,:28],cap[:,28:][:,used],parent.six(X)[:,None,::2]),axis=1)
-        wa=parent.prev.relief.Waist(cfg['design'],160);best=None;score=np.inf
+        wa=parent.prev.relief.Waist(cfg['design'],160);best=None;score=np.inf;cache={}
         for width in opt['mirror_widths']:
-            f=physical.MirrorLift(data,angular_width=width);body=Complete(f,cf,wa,c,R,(lower[:,:,::4],cap[:,:,::2]),opt)
+            f=physical.MirrorLift(data,angular_width=width);body=Complete(f,cf,wa,c,R,(lower[:,:,::4],cap[:,:,::2]),opt,cache)
             w,_=body.read(opt['work']);doc['world_seeds'].append(dict(width=width,actual=w));save()
             if w['regular']:
                 g=w['fixed_metric'][0]+max(0.,w['axis_aware_curvature_times_diameter']/10-1)+sum(max(0.,-v['margin']/.25) for v in w['signed_balls'])
                 if g<score:best=width;score=g
         if best is None:best=opt['mirror_widths'][0]
-        f=physical.MirrorLift(data,angular_width=best);body=Complete(f,cf,wa,c,R,(lower,cap),opt)
+        f=physical.MirrorLift(data,angular_width=best);body=Complete(f,cf,wa,c,R,(lower,cap),opt,cache)
         doc['selected_width']=best;save()
         for k,spec in enumerate(opt['held']):
             w,field=body.read(spec,True);w['field']=archive(out/f'full-hard-rim-mirror-lift-{k}.npz',**field);doc['independent'].append(w);save()
