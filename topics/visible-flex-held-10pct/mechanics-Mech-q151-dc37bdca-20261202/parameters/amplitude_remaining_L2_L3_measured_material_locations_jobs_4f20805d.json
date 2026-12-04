@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "name": "H150-four-remaining-measured-L2-L3-shoulder-and-cap-distributions",
+      "script": "amplitude_remaining_physical_face_L2_L3_material_profiles_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_remaining_L2_L3_physical_face_material_locations_4f20805d.json",
+        "--plan-sha",
+        "1704f91e815abb44a819720e79288647d63291287a891e2831f28c68b5c968f8",
+        "--minutes",
+        "260"
+      ]
+    },
+    {
+      "name": "D150-full90-original-size-remaining-physical-face-location",
+      "script": "amplitude_remaining_physical_face_L2_L3_material_profiles_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_remaining_L2_L3_physical_face_material_locations_4f20805d.json",
+        "--plan-sha",
+        "1d218aec8f236c571c436c4e4f8eabe82af5f2303b1702b0535a95252a5500cf",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}
