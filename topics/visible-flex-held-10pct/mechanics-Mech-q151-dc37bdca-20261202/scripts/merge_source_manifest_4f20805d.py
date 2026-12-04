@@ -138,6 +138,8 @@ RECEIPTS = (
      ('batch74_H020_four_second_cycle_prefixes', 'batch74_H150_150_sources_seven_midplane_peaks', 'batch74_thin_M7_K65_pair_and_M5_K81_saddle', 'batch74_registered_requests')),
     ('extension_progress81_canonical_first_point_released_shape_and_M9_continuations_4f20805d.json', '94374973b18eae4b3358b88a1fdc493bd972d98cc702df29e4be01d15e94e452',
      ('batch75_actual_H060_fixed_material_F5_first5', 'batch75_soft_H080_M16_and_H020_G3_prefix', 'batch75_actual_60_M9_single_rule_center_and_G5_continuation', 'batch75_released_polar_K16_first_downhill_seed', 'batch75_registered_requests')),
+    ('extension_progress82_pressure_regions_positive_paths_and_fold_direction_4f20805d.json', '83e9541201a8e7beafd9f99759ca00d0a7ecfe4f979316434c6899b94ab6baa1',
+     ('batch76_fixed_H060_80_actual_pressure36_G5t1024', 'batch76_H040_measured_three_positive_tails', 'batch76_H060_five_half_amplitude_space_and_single_fold_direction', 'batch76_registered_requests')),
 )
 
 

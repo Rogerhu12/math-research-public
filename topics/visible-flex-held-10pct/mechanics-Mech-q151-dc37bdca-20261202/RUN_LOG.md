@@ -572,3 +572,9 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 第74批源 `1ad8cc7e0e284bd67ed9fb0610ca4738c33afbb6` 经PR81合为 `a66dcadf857ccb2b295569007b57c4f19b958b3f`，Actions #80 [run 47267791095](https://github.com/Rogerhu12/math-research-public/actions/runs/47267791095)。第76次运行的H150/.6固定材料首5°已双源驻定，G5的C=8.814426 mm、总能.00160334410 J、矩+.03604382 N·m。当前恢复同一天然膜弯张量接真实历史。本批同时接收.8 mm软指M16实场、.2 mm软指F15-K20的G3中间态、.2 mm真实松极材料滑动及原48环60°M9的G3实根和G5快阶段断点。上述五份回件已从原小源逐SHA重建，结果逐字匹配。专属工作流在物理结束与归档之间调用独立绘图步骤；未完成历史只绘实际前缀。冻结请求7563 B，SHA256 `77bda57c15944fcc83e42cea38c026f912495786f82fb69af55212f73570b7d4`。[本批请求](parameters/extension_jobs_4f20805d_batch75.json)。
 
 04:34 UTC核公共主树b2b95581下c813署名的十个notes和四个results，各Git对象均与前次d0f038be相同。公、私库最近实际拉取分别为04:06:55和04:13:17 UTC，根README仍为b9484a5及f91824a。本机从根目录握手仍返回HTTP 502。[本会话实际双库拉取](results/runs/46952928086/extension-5-rules-refresh/output/rules.json)。
+
+### 2026-12-04 13:05（Asia/Taipei） 第76批，去80°压力区实场、五个半幅内点和折点相位试步
+
+第75批源 `c4ac13812adf4c2cdfc87b3091b5923c9a5d39f9` 经PR82合为 `10299d12c452c9e5233a92c7642a3bd5ac608cd3`，Actions #81 [run 47270394616](https://github.com/Rogerhu12/math-research-public/actions/runs/47270394616)。0.6 mm去80°的1024角驻点和.4 mm三个方位的45个正幅态均从四份官方小件逐SHA重建。前者两步后每指8.338414 N，独立2048角余力3.1434×10⁻⁴；后者0°、30°、45°的末点均仍有正幅。冻结的三项计算分别接压力区2048角、五个半幅内点L3空间及60°的G3/M9折点单个材料相位方向。请求2272 B，SHA256 `191fd6b378046dd3b1ffc5149369223ba97ca37132f9f1b6a326fdb0d16b7512`。[冻结请求](parameters/extension_jobs_4f20805d_batch76.json)。
+
+规则刷新第6次，作业144827883130完成。公库实际拉取04:50:10 UTC，私库在前两次超时后于04:56:29 UTC完成；两根README为b9484a5及f91824a。04:34 UTC核c813签署的10个notes及4个results，Git对象均与此前检查相同。本机从根目录握手仍返回HTTP 502。[实际两仓回执](results/runs/46952928086/extension-6-rules-refresh/output/rules.json)。
