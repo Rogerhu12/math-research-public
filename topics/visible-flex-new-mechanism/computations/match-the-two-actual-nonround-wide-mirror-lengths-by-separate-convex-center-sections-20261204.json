@@ -3,8 +3,13 @@
   "sources": [
     {
       "path": "scripts/r938_select_two_independent_mirror_support_sections_and_measure_their_complete_nonround_wide_surfaces.py",
-      "blob": "f71c4fdf25d15be76ea649e086116bb0aa5c29d1",
-      "sha256": "6ddc9757d0d22ded739ae622de249e712a1e8d26fd890ed6be9cee94e61d0206"
+      "blob": "b43417408e37be2d6f8ba025dfbe3a61f9484c3d",
+      "sha256": "51149741327150291a9d0d2f57291bd4b345e6c29fe2546c11c4364dab51399f"
+    },
+    {
+      "path": "scripts/r938_add_oblique_wide_support_sections_and_choose_their_weight_against_five_registered_distance_offsets.py",
+      "blob": "f0f25c6f689af0524b66aabae19ed2b3d7e41e72",
+      "sha256": "fdc51e687227f51117a60eb23f09f12bc410a37070f662c323a95bea81dabf95"
     },
     {
       "path": "scripts/r938_match_both_wide_mirror_lengths_using_the_actual_open_donor_graphs_and_each_running_spatial_support.py",
@@ -1034,7 +1039,28 @@
     "arc_physical_core": 0.000008,
     "arc_interior_cells": 64,
     "arc_work_order": 5,
-    "arc_independent_order": 10
+    "arc_independent_order": 10,
+    "oblique_azimuths": [
+      0.5235987755982988,
+      0.7853981633974483,
+      1.0471975511965976
+    ],
+    "fan_registered_phases": 16,
+    "fan_cells": 15,
+    "fan_gauss_order": 4,
+    "fan_bends": [
+      -0.24,
+      0,
+      0.24
+    ],
+    "oblique_weights": [
+      0,
+      0.18,
+      0.4,
+      0.62,
+      0.82,
+      1
+    ]
   },
   "basis_config": {
     "path": "computations/redistribute-the-world-bending-and-the-latitude-register-of-the-wide-cylinder-20261204.json",
