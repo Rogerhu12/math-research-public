@@ -1,0 +1,85 @@
+{
+  "W1_locator_request": [
+    "parameters/amplitude_H010_W1_measured_meridian_grid_path_4f20805d.json",
+    "a7397a98c2bd814a57137db6d462d550aed84a022a795140f97539a0f3d45dd6"
+  ],
+  "original_W1_metric": [
+    "results/amplitude_H010_W1_actual_metric_whitening_failure_received_4f20805d.json",
+    "5596b83a0306c4a4d5395b972b5ed327e1f9f03d6edd16e1e81c88b708811099"
+  ],
+  "original_metric_identity_sha256": "8015c012e5e88fb77160b65abcf2a7e164fc9fd7e1ab80bda1f55d00a019d37e",
+  "measured_distribution": [
+    "results/runs/47338260804/extension-1-H010-phase5-K57-W1-material-redistribution-original-grid-path/output/measured_meridian_pairs.json",
+    "fe184f224eb4cdc64e1492f7d19d488405b80a0067ea6a8686580643fcc42ac6"
+  ],
+  "previous_K57_result": [
+    "results/runs/47168598134/extension-1-H010-phase5-real-K57-restore-phase-chart-or-true-K41-seed/output/K57_result.json",
+    "ee3adb6606fd7f4fc8967088f7504ab1b3996e2d7b6ed9b099e1cec55d854c82"
+  ],
+  "actual_x": "dfb5fbc79ba5abaacf5c7162ab30fc0bcf01ac938a8e996e0ed2e26bf2d92a04",
+  "max_knot_offset": 0.005,
+  "signed_cubic_supports": [
+    [
+      -0.01437,
+      -0.0047905,
+      0,
+      0.0047905,
+      0.01437
+    ],
+    [
+      -0.006387,
+      0,
+      0.006387,
+      0.02236,
+      0.05
+    ],
+    [
+      -0.05,
+      -0.02236,
+      -0.006387,
+      0,
+      0.006387
+    ],
+    [
+      0.08,
+      0.16,
+      0.242,
+      0.32,
+      0.416
+    ],
+    [
+      0.16,
+      0.242,
+      0.32,
+      0.416,
+      0.55
+    ],
+    [
+      -0.416,
+      -0.32,
+      -0.242,
+      -0.16,
+      -0.08
+    ],
+    [
+      -0.55,
+      -0.416,
+      -0.32,
+      -0.242,
+      -0.16
+    ]
+  ],
+  "scope": "One h=0.1 mm H150 at fixed phase 5 degrees with free positive C. Seven C2 meridian functions retain all actual W1 coordinates at fixed M5 and material spacing 1.875 degrees. Shared old source matrix, 231 new Cartesian columns. Radial equilibrium and neighboring source quantities only.",
+  "sources": {
+    "scripts/amplitude_H010_W1_W2_source_supports_4f20805d.py": "eb51e186ffb44cff33213a5b6b36930ff1c9d3826db2ae3581f02f2b836e3cc0",
+    "scripts/amplitude_H010_W2_complete_whitening_4f20805d.py": "9aa1f76d2dc9f9ad9d40ac02f7d3d27bd7924864aed264ebad48f89208c25f97",
+    "scripts/amplitude_H010_W2_signed_W1_inputs_4f20805d.py": "93565b44f6d4a34aff7a0f42c634e1bdd82bd0dd92f2aa479f01a5138eb79417",
+    "scripts/amplitude_H010_W2_actual_equator_and_shoulder_4f20805d.py": "b306a22b3a5cdbbfd300f226bdec82cf03681442fdd7d7106f5b0d390479e242",
+    "scripts/amplitude_H010_W1_measured_meridian_grid_path_4f20805d.py": "846d9c6994be5878ddff587c590323a39283c2998a0a5dccdb1ee07d80561381",
+    "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc",
+    "scripts/amplitude_H010_registered_local_source_basis_4f20805d.py": "881c2b3e6e8b50086ea2c285f5c5544d1ec3c148c0d1eb4af2d416fded64c255",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6"
+  }
+}
