@@ -38,6 +38,15 @@ def main():
         with np.load(paths['state'],allow_pickle=False) as z:ruling=NativeRuling.restore(z)
         if abs(P0-ruling.p0-ruling.v*o['flat_distance'])>1e-13:raise ValueError('Different registered physical cut')
         F=d.Disk(ruling,o);c=np.zeros(F.nc)
+        endpoints=[F.d,F.d+F.collar+o['physical_blend_width']]
+        # At fixed native angle, z/r=(1-a/r)/(1+beta²) is monotone in physical distance.
+        # The extrema at these two distances therefore cover the distance interval at each listed native label.
+        jac=[]
+        theta=2*np.pi*(np.arange(1024)+.379)/1024
+        for ds in endpoints:
+            _,jj=ruling.base_map(ds,theta);jac.append(float(jj.min()))
+        if min(jac)<=0:raise ValueError('The original material ruling folds on the chosen true collar')
+        doc['further_ruled_range']=dict(physical_endpoints=endpoints,native_angles=1024,sampled_endpoint_jacobian_min=jac)
         def layout(r):
             nr,nu,h=r;x=d.radial_grid(np.r_[np.sqrt(np.unique(F.knots)),(np.arange(nr)+h)/nr,1-np.geomspace(.0002,.08,13)])
             return d.Samples(F,x,d.TAU*(np.arange(nu)+h)/nu)
