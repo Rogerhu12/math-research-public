@@ -755,6 +755,47 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch93_actual_same_control_phase_comparison": {
+      "source": {
+        "path": "results/H060_measured_early_phase_spaces_4f20805d.json",
+        "bytes": 11659,
+        "sha256": "a5f1ec7b1b8c0ee606bdd606266b1f3e27024d6d112a526537a0c4229b8f73b4"
+      },
+      "figure": {
+        "path": "figures/H060_measured_early_phase_spaces_4f20805d.png",
+        "bytes": 200770,
+        "sha256": "7a92177828a0fe17583dede6bbca75b1d00ce1e4393b5eaca7c25562f209c9d4"
+      },
+      "common_degrees": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "fine_step_observed_end": 7.5,
+      "history_or_space_convergence_complete": false,
+      "previous_main": "4f577c699336f5b9d6ffafd817cc7d93b0000c7e",
+      "previous_actions_run": 47309669649
+    },
+    "batch93_wider_meridian_and_two_measured_parents": {
+      "accepted_roster": {
+        "path": "results/four_measured_outer_wide_received_4f20805d.json",
+        "bytes": 27425,
+        "sha256": "04fada4731d9781dc38622849f3969d4b503c5c67203461930298f177ac0dce6"
+      },
+      "genuine_4096_source_location": {
+        "path": "results/contact_H060_pressure36_actual_two_radii_coverage_4f20805d.json",
+        "bytes": 5747,
+        "sha256": "ef77c27ecf14a471262a8c3310c9028999aabe22d3f71da299bcbcfac3752cb3"
+      },
+      "held_target_allowed": 4185,
+      "free_target_fixed_dimension": 3736,
+      "requested_actual_material_roots": 2,
+      "requests": [
+        "parameters/contact_H060_pressure36_second_radius_measured_4096_4f20805d.json",
+        "parameters/fold_actual_original64_h005_M9_common_material_roots_4f20805d.json"
+      ]
+    },
     "batch92_measured_canonical_phase_histories": {
       "accepted_prefix": {
         "path": "results/H060_canonical_two_actual_prefixes_received_4f20805d.json",
