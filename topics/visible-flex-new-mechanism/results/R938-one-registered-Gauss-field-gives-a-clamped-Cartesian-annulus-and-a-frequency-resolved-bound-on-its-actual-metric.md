@@ -132,3 +132,32 @@ $$
            +\frac{\|t\|_\infty\delta}{p_-}.                                \tag{7}
 $$
 In (5), the independent component bounds are $\|W_{yu}\|,\|W_{uu}\|\le M$, $\|W_{yy}\|\le M_0+2M$. For the symmetric mixed component take the average of the middle two derivatives. Since the end supports are disjoint at each frequency, the estimates for $C_{yy},C_{yu},C_{uu}$ are $C_2D_T(|c_*|+M),C_\chi M,M$ respectively. Indeed $1/w_k\le D_T k$ for $k\ge1$ and $|(E_i)_k|\le M_k/k$ before the correction. The conformal Christoffel vector at a Euclidean-unit coordinate vector $v$ is $-t(2v_yv-e_y)$ and has norm $|t|$. This proves (7). The bound is conservative. Formula (5) retains signs, angular phases and radial cancellation if they can be enclosed directly. A bound on the local principal curvatures still leaves the two-point normal-ball inequalities and the quantitative diameter and material conditions to check on the actual complete closed surface.
+
+## Matching the preferred polar height in the aligned placement
+
+Suppose the two hard pieces and the direction field have the common vertical-axis half-turn, the radial frames transform by that same turn, and both end position means lie on its axis. This holds for appropriately aligned data; in a stored approximation the horizontal means can also be read directly. Write $H$ for the translated polar height and set
+$$
+ H_{\rm off}=\langle (X_L)_z\rangle-\langle(X_R)_z-H\rangle.
+$$
+This quantity depends only on the hard pieces. The preferred height that cancels the zero mode $c_*$ in (1) is $H_{\rm pref}(0)=H_{\rm off}+\int_0^T P\langle T_{1,z}\rangle\,dy$. A fixed target height can be reached by a change of registered directions as follows.
+
+Choose one transition interval near each end, inside the free annulus, and a smooth weight $d\ge0$ compactly supported in each interval. Use a support where $t$ varies. On each interval put
+$$
+ \bar t=\frac{\int d\,t}{\int d},\qquad V=\int d(t-\bar t)^2>0,\qquad
+ f=\pm d(t-\bar t)/V .
+$$
+Take the plus sign at the left and the minus sign at the right. Extend $f$ by zero and define $w(y)=\int_0^y f$, $\psi(y)=\int_0^y t f$. Each transition has $\int f=0$ and $\int t f=\pm1$. Thus $w=0$ and $\psi=1$ between them, and both vanish on the two outer collars. Formula (3) applied to $\alpha w$ adds $\alpha w$ to the inverse material angle, preserves $Z,j$ at fixed longitude, and rotates the tangent frame by $\alpha\psi$. The half-turn still acts on the full frame at every material circle. The angular vector means remain vertical. The new preferred height is exactly
+$$
+ H_{\rm pref}(\alpha)=H_{\rm off}+\int_0^T P\big[
+ \langle T_{1,z}\rangle\cos(\alpha\psi)
+       -\langle e_z\rangle\sin(\alpha\psi)\big]\,dy .                        \tag{8}
+$$
+Here $e_z$ denotes the vertical component of the unit tangent $e$. In a mirror-aligned original chart its angular mean vanishes as well. The change of inverse label has no effect on a full-circle mean because it is a common angular translation on each latitude.
+
+Let $L_{\rm out}$ be the total true meridian length of the complement of the interval between the two transitions, including the transitions themselves. The new radial unit direction is exactly $-T_1$ on the middle interval when $\alpha=\pi$, so
+$$
+ H_{\rm pref}(\pi)\le 2H_{\rm off}-H_{\rm pref}(0)+2L_{\rm out}.
+$$
+Every height strictly between this upper bound and $H_{\rm pref}(0)$ is attained by (8). Translation of the true receiving cap to this height gives $c_*=0$, with both full end frames and the fixed metric retained. The additional torsion and curvature can still be large. For a broad transition one can choose $d=\chi/[P^2\langle|N_u|^2\rangle]$ with a smooth end-flat $0\le\chi\le1$. Among functions with the two required integrals, $f$ minimizes $\int f^2/d$ with value $1/V$ by weighted Cauchy–Schwarz. This controls the worst squared cost of the added $P\alpha f(N_u\cdot e)$ term in the scalar curl. The rotation also changes the other terms, which require a new complete field evaluation.
+
+For the unchanged, untilted small core centered at $H=1.14$ the [registered small-core height estimate](R938-a-continuous-set-of-tilted-and-shifted-true-polar-donors-retains-all-hard-piece-normal-balls.md) gives $H-(X_R)_z<.226$, and the initial shoulder has $|(X_L)_z|\le.24$ by its actual meridian length. Hence $H_{\rm off}<.466$. The [first saved finite normal/frame](https://github.com/Rogerhu12/math-research-public/actions/runs/47301215597) returned preferred height $1.7687309681$. With this value, the vertical bracket reaches $1.14$ whenever $L_{\rm out}<.98836$, within the total meridian length $1.44542$. The literal finite chart has small horizontal quadrature defects, which must be read against the allowed horizontal pole disk. Applying the numerical bracket to a different or exact field requires its own preferred-height value or enclosure. This construction addresses the mean displacement; the angular curl, induced metric and normal balls remain properties of the new physical position.
