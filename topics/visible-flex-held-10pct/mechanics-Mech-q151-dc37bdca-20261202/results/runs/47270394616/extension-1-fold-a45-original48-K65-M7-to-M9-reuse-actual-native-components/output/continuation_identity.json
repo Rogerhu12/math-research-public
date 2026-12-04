@@ -1,0 +1,36 @@
+{
+  "contract": "0cfdc18fe180aca10c0cf1e7bbef2e8556ede74a6783b445f78b2693012f1a85",
+  "producer": {
+    "producer": "47247251839/1/fold-a45-original48-K65-M7-continue-saved-G3-outer12/15802989368/cc33aac3800d5a1bc8d8ea24a6f48fdefe23e864b541f1035837376e94154edb",
+    "manifest_git_blob_sha1": "1c02f38afe9fbb02e0f2daf98da62d705d8d0795",
+    "manifest_bytes": 188690,
+    "source_sha": "7865a5352ceaa9b4b1266967bcb67bed930e9d9e",
+    "entry_sha256": "e6c3bcc996fdd6097cb65ea89021976d7a8e52561db5e80d0b70c470536037aa",
+    "rule_pair_sha256": "fb96b61419cb0b8f1cb722d5653e98b4952df87da1910865dd93f74f670e7592",
+    "contract": "24790de66ceb06fe21ccc60cf37c4a7f87c4982dc183520cedf492e1e7272d2a",
+    "x_sha256": "ff6ad6fbbf95720519abea6449bdd2df23d5071155300915cc37172fe34dfc29",
+    "h_mm": 0.012921597669866345,
+    "C_mm": 8.426015155649342,
+    "receipt_sha256": "4de55c5c2abc4d9c9f40697c3172dc1709dd8f8cf582e42796cc33f7bb2d93b2"
+  },
+  "inputs": {
+    "G3": {
+      "field": "G3/states/8e1577e99982d87686fd094ce6087119af2eefbe53a55374a52de4b2916a4ac9.npz",
+      "npz_sha256": "8e1577e99982d87686fd094ce6087119af2eefbe53a55374a52de4b2916a4ac9",
+      "progress": "G3/progress.json",
+      "progress_sha256": "a610a81836fd3a8260b7e19337c144b86f5eeb1e1b23353071c1dc502ae40e6f",
+      "index": "G3/states/blocks/full_section/index.json",
+      "index_sha256": "0db178edd7a860e623a99952c9c65e1b8358ffededa98186c16b20f29a541a78"
+    },
+    "G5": {
+      "field": "G5/states/560fc4b57f602a5a674e90a6887d97c9a56cbb07ec53faad36a8436330b5ee6b.npz",
+      "npz_sha256": "560fc4b57f602a5a674e90a6887d97c9a56cbb07ec53faad36a8436330b5ee6b",
+      "progress": "G5/progress.json",
+      "progress_sha256": "2fa4987db6b84bce0123745dff1b4dcb2e1436ee56fc6aa9e3d7c29249b52de7",
+      "index": "G5/states/blocks/full_section/index.json",
+      "index_sha256": "9b2494b82f3c04ce73fd29f6cdef0269d3cb55738940709cd647f0ae21dec1b8"
+    }
+  },
+  "request_sha256": "2fb154797ba33b8f541f5e46ea0e1dfe88a3faf006fbcc72b74e61dc58941b2f",
+  "solver_source_sha256": "5c4ad850f43476533fd9e2759a2d194c32d376ac8807374bb4645d0a61bd43f3"
+}
