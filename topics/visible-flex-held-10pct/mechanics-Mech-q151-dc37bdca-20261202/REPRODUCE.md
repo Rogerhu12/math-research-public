@@ -838,3 +838,19 @@ node scripts/contact_fixed_actual_axes_received_4f20805d.mjs parameters/contact_
 ```
 
 返310°工况保留固定指距、同步七个控制和原96×512应变读网，由1028维空间升至1232维。另两项任务在原48材料环分别从45°/K65和30°/K81的实际G3断点接续，已存场与天然参照按原参数恢复。第四项任务从已签工件读回五个坐标数组，逐项对比15个原生列与15个三角变换行的身份，并记录原校验器的输出。四项任务的父场与命令见[独立作业清单](parameters/extension_jobs_4f20805d_batch65.json)，SHA256 `10f2435de395c41378e71a304363326db48650eee2dcae4be65ea092d39ef1b5`。
+
+### 11.79 第六十六批的手持相邻量、同环折点与定幅路径（4f20805d）
+
+下列命令从每条登记的原始小件恢复数值。四个手持场分别保留原坐标、指距、角度与工件，三个自由壳结果分别对应90°折点、0.1 mm后段和D150的三个中面峰。
+
+```sh
+mkdir -p /tmp/q151-b66-check
+node scripts/contact_fixed_actual_axes_received_4f20805d.mjs parameters/contact_H020_fixed_out90_penalty_received_4f20805d.json h020_out90_k24_kp256 /tmp/q151-b66-check/h020_penalty.json
+for case_key in h040_out75_k24_fine_pad h040_soft_out270_k24 h080_sync_out310_k16
+do
+  node scripts/contact_held_actual_axis_summary_4f20805d.mjs parameters/contact_held_three_actual_axes_4f20805d.json "$case_key" "/tmp/q151-b66-check/$case_key.json"
+done
+node scripts/receive_actual_90_M7_center_H010_paths_D_peaks_4f20805d.mjs . parameters/receive_actual_90_M7_center_H010_paths_D_peaks_4f20805d.json /tmp/q151-b66-check/free.json
+```
+
+0.6 mm手持的高阶加载从自然态开始，以5°实走至35°。30°留有独立高阶实场，可比系数、两指行程和可观量。H150两种厚度、各五角的固定幅续段均取该厚度与角度自己的i7、i8原场，按顺序到i23。薄壁0.005 mm的K81能量角读保留原G5/128，仅积奇半格；90°/K65的M9折点用不同母场。[九项实际运行命令](parameters/extension_jobs_4f20805d_batch66.json)，SHA256 `420e3adb51de0b69deaff9366e44ea821645895781cb61184a0325eaedfc0b82`。

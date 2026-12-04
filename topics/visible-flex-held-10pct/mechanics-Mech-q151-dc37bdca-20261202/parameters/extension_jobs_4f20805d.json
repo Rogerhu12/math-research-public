@@ -1,16 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Assess the returning hand-held 310-degree state, continue the two actual 48-ring M7 G3 fold centers, and identify the canonical F5 first-point replay mismatch before physics.",
+  "purpose": "Trace the measured natural-to-outgoing hand path, refine two registered hand states, assess the original 64-ring 90-degree M9 fold and K81 half-angle source, and continue four real H150 fixed-amplitude path segments.",
   "source_parameters": [
-    "parameters/contact_H080_fixed_sync_return310_K20_K24_4f20805d.json",
-    "parameters/fold_a45_original48_K65_M7_actual_shared_reference_4f20805d.json",
-    "parameters/fold_a30_original48_K81_M7_actual_shared_reference_4f20805d.json",
-    "parameters/amplitude_canonical_F5_replay_diagnostic_4f20805d.json"
+    "parameters/contact_H060_fixed_free_K24_M28_from_natural_kp256_4f20805d.json",
+    "parameters/contact_H020_fixed_out90_K24_kp256_M8_M12_4f20805d.json",
+    "parameters/contact_H040_fixed_out75_K24_M8_penalty_256_4f20805d.json",
+    "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_4f20805d.json",
+    "parameters/fold_actual_a90_common_h005_K81_angular128_256_4f20805d.json",
+    "parameters/amplitude_H150_h040_a0_a30_a45_actual_i09_to23_4f20805d.json",
+    "parameters/amplitude_H150_h040_a60_a90_actual_i09_to23_4f20805d.json",
+    "parameters/amplitude_H150_h080_a0_a30_a45_actual_i09_to23_4f20805d.json",
+    "parameters/amplitude_H150_h080_a60_a90_actual_i09_to23_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H080-fixed-sync-return310-K20-to-K24",
-      "script": "contact_fixed_sync_branch_K20_K24_4f20805d.py",
+      "name": "contact-H060-fixed-K24-M28-kp256-natural-through-out35",
+      "script": "contact_source_path_from_actual_penalty_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -18,10 +23,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_sync_return310_K20_K24_4f20805d.json",
-        "--plan-sha256",
-        "1da959b3167f4119264cd723764a3cabc6c561d1d3594a7b7f59cb4c7b4785e9",
+        "--path-plan",
+        "{task}/parameters/contact_H060_fixed_free_K24_M28_from_natural_kp256_4f20805d.json",
+        "--path-plan-sha256",
+        "fbb411e5597b4949f19f96c0aedfcd6425ab95ea1f9a7d91d3af0755da7b16f1",
+        "--through-index",
+        "7",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -31,48 +38,8 @@
       ]
     },
     {
-      "name": "fold-a45-original48-K65-M7-continue-saved-G3-outer12",
-      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a45_original48_K65_M7_actual_shared_reference_4f20805d.json",
-        "--request-sha",
-        "9dd48aa16507079ae0ed0cf99ea8dac7f8c20e968c31044faf9e675a448055f4",
-        "--minutes",
-        "278",
-        "--resume",
-        "47213375578/1/fold-a45-original48-K65-M5-to-M7-shared-natural/15791402539/a877ad85b4353a0c05e566e6e640be7ed0ba998f999500fa652ff1387645b59f"
-      ]
-    },
-    {
-      "name": "fold-a30-original48-K81-M7-continue-saved-G3-outer12",
-      "script": "fold_K81_original48_M5_to_M7_center_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a30_original48_K81_M7_actual_shared_reference_4f20805d.json",
-        "--request-sha",
-        "08d05ea5135616f3b7697a16bb7316582fac4a059ab688c34fa4349e88bc55d2",
-        "--minutes",
-        "278",
-        "--resume",
-        "47213375578/1/fold-a30-original48-K81-M5-to-M7-shared-natural/15790189306/55daba162cdad63baff30602b1574b17fc049631a4889f6a21be87bd6ac82c1f"
-      ]
-    },
-    {
-      "name": "H060-canonical-F5-exact-source-replay-diagnostic",
-      "script": "amplitude_canonical_F5_replay_diagnostic_4f20805d.py",
+      "name": "contact-H020-fixed-out90-K24-kp256-M8-to-M12",
+      "script": "contact_thin_fixed_actual_penalty_M8_M12_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -81,9 +48,153 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_canonical_F5_replay_diagnostic_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_out90_K24_kp256_M8_M12_4f20805d.json",
+        "--plan-sha256",
+        "354be18973aee922d9accb2f0a121356b5b4ac70bfd47a3630a02a6f8a7f0f1c",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-out75-K24-M8-kp128-to-256-same-fine-pads",
+      "script": "contact_thin_fixed_K24_same_pad_penalty_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_out75_K24_M8_penalty_256_4f20805d.json",
+        "--plan-sha256",
+        "870f410acd015da8dcd3f5e4d4a0d0c36ebeeb8b778fb3369a9b61d42675737a",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "fold-a90-original64-K65-actual-near-full-M7-to-M9",
+      "script": "fold_a90_original64_actual_M7_to_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_4f20805d.json",
+        "--request-sha",
+        "be0a63c6722700ce3cd691679a4d90e2cddec256938c27b532bf789f8753589f",
+        "--minutes",
+        "273"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-actual-K81-h005-pair-odd128",
+      "script": "fold_actual_wall_angular_first_variation_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_actual_a90_common_h005_K81_angular128_256_4f20805d.json",
+        "--request-sha",
+        "6d65fe2910cd532e626b1db405de4c11444c9e267faca9f1610bb0fa602c27e0",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "268"
+      ]
+    },
+    {
+      "name": "H150-h040-a0-a30-a45-actual-i09-to23",
+      "script": "amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_a0_a30_a45_actual_i09_to23_4f20805d.json",
         "--plan-sha",
-        "adc27e6d701708fd3e75fe87badcc85a4631fca4093782fa90dfede089870301"
+        "d999b5c362e3de712c7f77a7265bf64b31b03274651cb8f2b1691e0892d1cff6",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H150-h040-a60-a90-actual-i09-to23",
+      "script": "amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_a60_a90_actual_i09_to23_4f20805d.json",
+        "--plan-sha",
+        "f527c32d4e7baade7fb38a03219b88d4627d0d9f2f5c96bc439d3844575fb4f3",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H150-h080-a0-a30-a45-actual-i09-to23",
+      "script": "amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h080_a0_a30_a45_actual_i09_to23_4f20805d.json",
+        "--plan-sha",
+        "f2c2744a72e539e90cd58968867bd18b47e148fa90cc8f51ca3118948dc05779",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H150-h080-a60-a90-actual-i09-to23",
+      "script": "amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h080_a60_a90_actual_i09_to23_4f20805d.json",
+        "--plan-sha",
+        "de80f48319c7c0efdf7af799c70c4664e8d337bbce72776f0f25348527da2053",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
       ]
     }
   ]

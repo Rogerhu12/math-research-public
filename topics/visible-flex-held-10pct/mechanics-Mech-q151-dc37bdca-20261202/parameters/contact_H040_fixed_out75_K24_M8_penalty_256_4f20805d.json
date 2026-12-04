@@ -1,0 +1,51 @@
+{
+  "schema": "q151-H020-actual-outgoing-90-K24-M8-double-penalty-v1",
+  "anchor": {
+    "run": "47232027285",
+    "case": "contact-H040-fixed-free-75-K24-M8-measured-finer-pads",
+    "source_sha": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+    "receipt_path": "results/runs/47232027285/extension-1-contact-H040-fixed-free-75-K24-M8-measured-finer-pads/run.json",
+    "receipt_sha256": "a9bb83a775614fa4a6fc97cfc3a7369c6434664a913397db760a97ec3d98db8f",
+    "artifact_id": 15788942739,
+    "zip_bytes": 124973,
+    "zip_sha256": "3105b6d21c2225f5548e7175e9bebad3945956b72d5725a80e31bb23c3e44219",
+    "h_mm": 0.4,
+    "index": 15,
+    "theta_deg": 75,
+    "direction": "increasing",
+    "producer_sha256": "7b22ef1e574ccc4ae59478ed34db4656b200ad596b32306701358afcd2616b12",
+    "summary_sha256": "98117bcd1c848ee751c98b095461b5dd0360c08f5cc0ff0aa874845bc3211b37",
+    "detailed_sha256": "7dd99ed71a4b6757ce5f0bc3ff43ec0c5c697d4820cbbbbbfdf43195b038ea90",
+    "endpoint": "completed/da955f56c44a97e9d2442de5e3d50b11cc6e1b1b4b53dc433205041c9a395a69.npz",
+    "endpoint_sha256": "da955f56c44a97e9d2442de5e3d50b11cc6e1b1b4b53dc433205041c9a395a69",
+    "x_sha256": "60baf6c48ffff00b0fc2014f6fb3d3d21bf682af931b157918a32ec6e5e9128c",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "declared_spectrum": {
+      "dimension": 1233,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0012996827882154195,
+      "projected_inf": 1.7744561761796895e-9,
+      "tolerance": 0.0002
+    },
+    "effective_classification": "resolved_positive",
+    "job_id": 144701380476,
+    "producer_plan": "parameters/contact_H040_fixed_free_75_K24_M8_finer_pad_4f20805d.json",
+    "producer_plan_sha256": "3f307fbe73cec5e0898d8ecf1e95fdf1638801f27f2eba17621757e5f6c9fa5d",
+    "spectrum_sha256": "d6c165de6980737baaae4b2a5ea877d6dd41a602b7104da98a2edc4e11740cdf"
+  },
+  "loader_sha256": "d96a414c8e549a7f62a580b90e9ede838a32c69cc42862450dc33c6c74c7e10b",
+  "fixed_pad": [
+    96,
+    3072
+  ],
+  "penalties": [
+    128,
+    256
+  ],
+  "matched_face_grid": [
+    48,
+    512
+  ],
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "scope": "The actual outgoing H040 fixed/free 75 degree K24/M8 field is continued only along the penalty axis, from its signed 96 × 3072 stationary fixed-pad state. Force sign, two independent source residuals, matched surface peaks and the complete new spectrum are recorded on that state."
+}

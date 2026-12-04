@@ -1,0 +1,33 @@
+{
+  "schema": "q151-source-path-conditional-correction-v1",
+  "predictor": {
+    "order": 3,
+    "angular": 256,
+    "cap_panels": 16
+  },
+  "fine": {
+    "order": 5,
+    "angular": 512,
+    "cap_panels": 32
+  },
+  "radial_probe": {
+    "order": 3,
+    "angular": 512,
+    "cap_panels": 16
+  },
+  "angular_probe": {
+    "order": 5,
+    "angular": 256,
+    "cap_panels": 32
+  },
+  "stationarity": 0.00002,
+  "adjacent_relative_to_fine": 0.02,
+  "both_candidates_at_original_H060_fixed_free_angles": [
+    30,
+    150,
+    210,
+    330
+  ],
+  "source_states": "The previous physical G5 field and the original native field at the current control have separate provenance. Startup, segment endpoints, turnaround, branch-sensitive original angles, unresolved original spectra and measured incremental-work discrepancies trigger both seed solves.",
+  "stability": "Reuse a signed spectrum only at identical Cartesian and finger arrays, control, model, coordinate frame and operator. Every changed field has its own complete current fine tangent if it is declared stable."
+}

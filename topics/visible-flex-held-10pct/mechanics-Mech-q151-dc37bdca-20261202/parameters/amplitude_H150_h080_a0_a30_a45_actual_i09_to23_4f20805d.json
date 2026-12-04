@@ -1,0 +1,119 @@
+{
+  "schema": "q151-actual-positive-stepwise-source-curve-v1",
+  "original_anchor_plan": "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "documents": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    }
+  },
+  "case_labels": [
+    "H150_h080"
+  ],
+  "indices": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "degrees": [
+    0,
+    30,
+    45
+  ],
+  "incoming": {
+    "H150_h080-a0-i08": {
+      "producer": "47191054342/1/H150-h040_h080-actual-L2-positive-i3-to8/15788083950/28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+      "document": "points/H150_h080-a0-i08/point_result.json",
+      "document_sha256": "8f0c6c8800837cbc6e5f91fd0af2938d86b805a66cf60aba374c94a1f88c65bf",
+      "field": {
+        "member": "points/H150_h080-a0-i08/states/23c91a9f28e2bc5462de9a75b797e5c7be1d4e799265f7e50851b1c2d4c9a246.npz",
+        "x_sha256": "23c91a9f28e2bc5462de9a75b797e5c7be1d4e799265f7e50851b1c2d4c9a246",
+        "npz_sha256": "9ec83fc8b4f842f2cfae020871f4c088e1951f13d1a81a696850689bea43c583",
+        "iteration": 7
+      }
+    },
+    "H150_h080-a30-i08": {
+      "producer": "47191054342/1/H150-h040_h080-actual-L2-positive-i3-to8/15788083950/28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+      "document": "points/H150_h080-a30-i08/point_result.json",
+      "document_sha256": "bfb0ccfacdefc281dd29d3d90be9d1e2ce817bbf3b96100422c3e287c0e8ee6a",
+      "field": {
+        "member": "points/H150_h080-a30-i08/states/feb65cc302c41fed9c7f45c9f3254f85eb716f8702275b0cb698b73f072301aa.npz",
+        "x_sha256": "feb65cc302c41fed9c7f45c9f3254f85eb716f8702275b0cb698b73f072301aa",
+        "npz_sha256": "6b7bb477253f88074eaf529b65d05969ea744c2e71558d469279e6ea39c2aae8",
+        "iteration": 30
+      }
+    },
+    "H150_h080-a45-i08": {
+      "producer": "47191054342/1/H150-h040_h080-actual-L2-positive-i3-to8/15788083950/28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+      "document": "points/H150_h080-a45-i08/point_result.json",
+      "document_sha256": "5c781c9b08184d71c67da53688b2ae234154c98c54f278ab08def882efaddbf4",
+      "field": {
+        "member": "points/H150_h080-a45-i08/states/68226b54635a37722f16ed75c70d0742fcdfc0b9e6c0c6e61db686d1753a24b8.npz",
+        "x_sha256": "68226b54635a37722f16ed75c70d0742fcdfc0b9e6c0c6e61db686d1753a24b8",
+        "npz_sha256": "71bea653827f83fdb8afa163b655cf2b0d1ca85617fc3b656a9cb67bf9e6c48e",
+        "iteration": 34
+      }
+    }
+  },
+  "secant_earlier": {
+    "H150_h080-a0-i07": {
+      "producer": "47191054342/1/H150-h040_h080-actual-L2-positive-i3-to8/15788083950/28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+      "document": "points/H150_h080-a0-i07/point_result.json",
+      "document_sha256": "05b0c8bbc6dbc1837e590cb02ccc880d3c4d8ebb1c9d8ed420b76866b5c97b4c",
+      "field": {
+        "member": "points/H150_h080-a0-i07/states/65c5814191f29c9a0a7ce47ff3e809355c1cc839b0c69cacd879c606e34c8f2b.npz",
+        "x_sha256": "65c5814191f29c9a0a7ce47ff3e809355c1cc839b0c69cacd879c606e34c8f2b",
+        "npz_sha256": "69f8c94bc1e009f4a8215b89b831bde1d98703654445868508564b0230fe6642",
+        "iteration": 7
+      }
+    },
+    "H150_h080-a30-i07": {
+      "producer": "47191054342/1/H150-h040_h080-actual-L2-positive-i3-to8/15788083950/28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+      "document": "points/H150_h080-a30-i07/point_result.json",
+      "document_sha256": "bc59fb481010c5d4fbfe80653c66c060b0e69cdcbbffb3da490e00b9ca4ccf9a",
+      "field": {
+        "member": "points/H150_h080-a30-i07/states/9006d68dfa363bd8ada89a8c29d84bd5ba3d88150fa2ab97efd0a7c4394f5de1.npz",
+        "x_sha256": "9006d68dfa363bd8ada89a8c29d84bd5ba3d88150fa2ab97efd0a7c4394f5de1",
+        "npz_sha256": "dbb0d3e6d5c0922d8f4eb28393db43e47a46d76344a2c1890115a332389fd46d",
+        "iteration": 29
+      }
+    },
+    "H150_h080-a45-i07": {
+      "producer": "47191054342/1/H150-h040_h080-actual-L2-positive-i3-to8/15788083950/28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+      "document": "points/H150_h080-a45-i07/point_result.json",
+      "document_sha256": "fbe4ab0f1a99f5fbca5f649645019fbda8eec3884ea7cbe31d069006c8ea3ead",
+      "field": {
+        "member": "points/H150_h080-a45-i07/states/72ce8dfc4a37841d0d90d0cc2b02430575fd223ee046e4cd9389ec2f1c43beca.npz",
+        "x_sha256": "72ce8dfc4a37841d0d90d0cc2b02430575fd223ee046e4cd9389ec2f1c43beca",
+        "npz_sha256": "5512a1e8b7eb1c6b595b44b16d3e2dfcde54c63361298fcd5baecf8623f53feb",
+        "iteration": 35
+      }
+    }
+  },
+  "original_worker_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+  "scope": "Continue each decreasing-amplitude branch from its own signed i07 and i08 fields, retaining the original material ring and L2/F15 displacement space.",
+  "published_parent": {
+    "producer": "47191054342/1/H150-h040_h080-actual-L2-positive-i3-to8/15788083950/28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+    "manifest_git_blob": "625ea2a96dbe461a4cad1d3cf8a32001e0df9033",
+    "manifest_bytes": 261627,
+    "summary_sha256": "7d738ac623b502d6526a605125721e014f89cb975d652f3f50a000040bf78d73"
+  },
+  "two_parent_worker_sha256": "a29a43061d9ce6476e2e9e1e536ac51857aaef16b1a808f7f1cb0dd64b5c956c"
+}

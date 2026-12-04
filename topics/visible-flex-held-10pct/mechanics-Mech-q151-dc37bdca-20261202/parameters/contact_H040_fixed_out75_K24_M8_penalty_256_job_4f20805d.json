@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-fixed-out75-K24-M8-kp128-to-256-same-fine-pads",
+  "script": "contact_thin_fixed_K24_same_pad_penalty_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_out75_K24_M8_penalty_256_4f20805d.json",
+    "--plan-sha256",
+    "870f410acd015da8dcd3f5e4d4a0d0c36ebeeb8b778fb3369a9b61d42675737a",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}
