@@ -49,7 +49,7 @@ class Edges:
         x=ar(left)*ar(self.L)/ar(self.oldL);coef=[left_part(c,x) for c in self.raw]
         return old.core.gauss(*coef,ar(left)*ar(self.L),Q(float(kmax)),4),bool(1/ar(self.S)**2 < ar(kmax))
 
-def form(chart,t,angles,field):
+def form(field):
     F=field
     return np.stack((np.einsum('tuj,tuj->tu',F[1],F[1]),np.einsum('tuj,tuj->tu',F[1],F[2]),np.einsum('tuj,tuj->tu',F[2],F[2])))
 
@@ -72,7 +72,7 @@ def curvature(a,p,h):
 
 class Profiles:
     def __init__(self,edges,knots,kmax):
-        self.e=edges;self.x=np.asarray(knots);self.kmax=kmax;self.n=len(knots);self.size=3*self.n
+        self.e=edges;self.x=np.asarray(knots);self.kmax=kmax;self.working_k=kmax-.015;self.n=len(knots);self.size=3*self.n
         self.bounds=[edges.jets(self.x[0],0),edges.jets(self.x[-1],1)]
         self.terminal=np.array([[float(v.mid()) for v in self.bounds[j][k]] for k in range(2) for j in range(2)]).reshape(2,2,3)
         I=np.eye(self.size).reshape(self.n,3,self.size)
@@ -98,14 +98,31 @@ class Profiles:
         for i,b in enumerate(self.B):
             h=self.x[i+1]-self.x[i]
             if k==0:
-                p=b@v[1];cur=np.array(curvature(list(b),list(p),h));ref=np.array(elevated(list(p),8))*self.kmax
+                p=b@v[1];cur=np.array(curvature(list(b),list(p),h));ref=np.array(elevated(list(p),8))*self.working_k
                 M.extend((cur,-cur));rhs.extend((ref,ref))
             else:
-                a=b@v[0];cur=np.array(curvature(list(a),list(b),h));ref=np.array(elevated(list(b),8))*self.kmax
+                a=b@v[0];cur=np.array(curvature(list(a),list(b),h));ref=np.array(elevated(list(b),8))*self.working_k
                 M.extend((cur-ref,-cur-ref));rhs.extend((np.zeros(9),np.zeros(9)))
             M.extend((b,-b));rhs.extend((np.full(6,hi),np.full(6,-lo)))
         Aeq=np.concatenate([self.eye[0],self.eye[-1]]);beq=self.terminal[k].ravel()
         return np.vstack(M),np.concatenate(rhs),Aeq,beq
+    def starting_field(self,t,I):
+        v=self.initial();inside=(t>=self.x[0])&(t<=self.x[-1]);M=self.basis(t[inside])
+        data=[]
+        for j in range(2):
+            w=I[0 if j==0 else 2,inside];m=(w.max(axis=1)+w.min(axis=1))/2
+            data.append(1/m if j==0 else np.sqrt(m))
+        for k in (0,1,0):
+            A,b,eq,beq=self.polytope(k,v);n=self.size;nsite=len(M);z=np.zeros((len(A),nsite))
+            sc=np.tile([.0003,.00015,.00002],self.n);add=np.diag(sc)
+            T=np.block([[A,z,np.zeros((len(A),n))],
+                        [M,-np.eye(nsite),np.zeros((nsite,n))],[-M,-np.eye(nsite),np.zeros((nsite,n))],
+                        [add,np.zeros((n,nsite)),-np.eye(n)],[-add,np.zeros((n,nsite)),-np.eye(n)]])
+            rhs=np.r_[b,data[k],-data[k],sc*v[k],-sc*v[k]]
+            lp=linprog(np.r_[np.zeros(n),np.ones(nsite),np.ones(n)],A_ub=T,b_ub=rhs,A_eq=np.pad(eq,((0,0),(0,nsite+n))),b_eq=beq,
+                       bounds=[(None,None)]*n+[(0,None)]*(nsite+n),method='highs')
+            if lp.success:v[k]=lp.x[:n];v[k,:3],v[k,-3:]=self.terminal[k]
+        return v
     def update(self,k,v,t,I,steps):
         inside=(t>=self.x[0])&(t<=self.x[-1]);x=t[inside];M=self.basis(x);E,F,G=I[:,inside]
         alpha,p=self.read(x,v);A0,b0,eq,eqb=self.polytope(k,v);A=np.vstack((A0,M,-M))
@@ -139,7 +156,7 @@ class Profiles:
             mid=(a+b)/2;z=solve(mid);calls+=1
             if z is None:a=mid
             else:b=mid;win=z
-        new=v.copy();new[k]=win
+        new=v.copy();new[k]=win;new[k,:3],new[k,-3:]=self.terminal[k]
         return new,dict(fitted=True,epsilon_work=float(b),feasibility_calls=calls)
     def certify(self,v):
         proof=[];minimumP=1e6;minimumA=1e6;small=1e8;cert=True
