@@ -1,0 +1,20 @@
+{
+  "source": {
+    "scripts/fold_selected_wall_midplane_fields_4f20805d.py": "aefc914b1fa2e50de6888b05d73fa1e63cf17a993dc857b4f1a6605077b4086e",
+    "scripts/fold_actual_wall_angular_first_variation_4f20805d.py": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7",
+    "scripts/fold_actual_wall_midplane_angular_peaks_4f20805d.py": "a7858f04b50d043c176c071dc69f6a9e60b3b45825472e75ff6f2e993d028319",
+    "scripts/amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py": "3a9dc2c4978107ea499308c532b467820dfa57564b470a05c8750114a27bd56c"
+  },
+  "first_variation_plan": "parameters/fold_actual_a90_common_h005_K81_angular128_256_4f20805d.json",
+  "first_variation_plan_sha256": "6d65fe2910cd532e626b1db405de4c11444c9e267faca9f1610bb0fa602c27e0",
+  "angular_result": "results/runs/47249054908/extension-1-escape-a90-original64-actual-K81-h005-pair-odd128/output/common_wall_angular_readback.json",
+  "angular_result_sha256": "cb8ad9726965da69bfa2933ffd6a937cc051ab63d7b4704e08d649c8b95061c5",
+  "measured_failing_fields": {
+    "saddle": "7390122366402ca01d5b5c810bbda9b68f7b56120b3da03f27a4248cdf6f4b85"
+  },
+  "unresolved_metrics": [
+    "mid_abs",
+    "interior_abs",
+    "surface_abs"
+  ]
+}
