@@ -117,10 +117,6 @@ def main():
                 i=h[nm]%h['base'];ids.append(i[(i<len(st[3]))])
         ids.append(rng.choice(len(st[3]),min(random,len(st[3])),replace=False))
         return np.unique(np.concatenate(ids))
-    rng=np.random.default_rng(724931)
-    report["initial_net"]=net_read(c);emit("initial_net",report["initial_net"]);save()
-    base=[read(st,c,True) for st in sites];report['initial']=[v[0] for v in base];emit('initial',report['initial']);save()
-    probes=[ring.subset(st,active(st,v,205,1050)) for st,v in zip(sites,base)]
     def rows(st,c):
         values,cols=packet(st,c,True);Y,k,N,low,upper,horiz,lo,safe,t=values
         H,D,dk,dN=cols;q=st[1][0];groups=[]
@@ -135,8 +131,6 @@ def main():
         dh=np.einsum('ni,nij->nj',nh,D[0,:,:2])+np.einsum('ni,nij->nj',xh-2*r*nh,dN[:,:2])
         groups.append((3,-horiz/r,-dh/r))
         norm=np.linalg.norm(xx,axis=1);groups.append((3,(norm-5*r)/r,np.einsum('ni,nij->nj',xx,D[0])/norm[:,None]/r))
-        for j,vs in enumerate(ring.contacts(Y,N,hard,r,60)):
-            groups.append((4+j,vs['depth']/r,ring.hit_columns(vs,D,dN,r)/r))
         return groups
     def grade(infos,links):
         R=[v[0] for v in infos]
@@ -154,7 +148,7 @@ def main():
         return np.unique(np.r_[roots,ids])
     rng=np.random.default_rng(928127)
     baseline=[read(st,c,True) for st in sites];links=net_read(c)
-    report['initial']=[d[0] for d in baseline];emit('initial',report['initial']);emit('initial_net',links);save()
+    report['initial_net']=links;report['initial']=[d[0] for d in baseline];emit('initial',report['initial']);emit('initial_net',links);save()
     score=grade(baseline,links)
     # Scale each coefficient from actual covariant responses, including derivatives of the fixed height gate.
     maxima=np.zeros(pos.size);first=np.zeros(pos.size)
