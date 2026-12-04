@@ -35,7 +35,6 @@ class Coordinates(restore.FixedJunctions):
         self.time_basis[[0,-1]]=0.
         self.clock=slice(self.n-2,self.n-2+self.time_basis.shape[1])
         self.n+=self.time_basis.shape[1];self.Lcol=self.n-2;self.Hcol=self.n-1
-        self.ey=np.eye(self.n)
         # Preserve the parent's actual signs at the radius nodes. A projected zero is
         # exactly zero, including under rationalization; no small positive K is discarded.
         self.base_sign=np.sign(self.a)
@@ -43,8 +42,6 @@ class Coordinates(restore.FixedJunctions):
         # The acceleration is w*c0*c1*a on each normalized unit cell.
         self.raw_acc=np.stack([np.array(move.P.product(move.P.product(self.g.w[j:j+2],self.g.c[0][j:j+2]),
             self.g.c[1][j:j+2]),dtype=float) for j in range(len(self.g.sp)-1)])
-        self.db=np.zeros((2,len(self.g.sp),self.n))
-        for i in (0,1):self.db[i,:,i*self.g.m:(i+1)*self.g.m]=self.g.bcols[i,:,1:]
         self.cache_key=None;self.cache_state=None
 
     def physical_spans(self,y):
@@ -161,6 +158,51 @@ class Grid:
         g=np.vstack((J[-1],self.profiles(y,True)[-1,:2]));g[:6,m.Hcol]-=self.target_z
         return err,g
 
+    def coordinates_s(self,y):
+        st=self.model.state(y)
+        return st['L']*st['spans'][self.cell]+st['width'][self.cell]*self.u
+
+    def close(self,y):
+        model=self.model;z=y.copy()
+        # Preserve the proposed timing, length and pole. These eight physical residuals
+        # can be retracted with the two independent multiplier fields and radius nodes.
+        cols=np.r_[np.arange(model.g.n),np.arange(model.rad.start,model.rad.stop)]
+        scale=np.r_[np.full(model.g.n,.1),np.full(model.na,1.5)]
+        for _ in range(9):
+            err,full=self.ends(z,True)
+            if np.max(abs(err))<1.5e-13:return z
+            correction=np.linalg.lstsq(full[:,cols]*scale,-err,rcond=2e-13)[0]
+            if not np.all(np.isfinite(correction)) or np.max(abs(correction))>3:return None
+            z[cols]+=scale*correction
+        return None
+
+    def sample_sign(self,y):
+        # Four linear factors; no zero tolerance for the K>0 branch. At ambiguous
+        # values evaluate the sign at the exact rational subdivision parameter.
+        from fractions import Fraction
+        c=self.model;a=c.coordinates(y)[0];j=self.cell
+        signs=np.ones(len(j),dtype=np.int8)
+        for arr,exact in ((np.asarray(c.g.w,float),c.g.w),(c.car[0],c.g.c[0]),
+                         (c.car[1],c.g.c[1]),(a,None)):
+            left=arr[j];right=arr[j+1];val=(1-self.u)*left+self.u*right
+            s=np.sign(val).astype(np.int8)
+            uncertain=(abs(val)<=8*np.finfo(float).eps*(abs(left)+abs(right)))
+            for i in np.flatnonzero(uncertain):
+                k=j[i];v=Fraction(1) if i==len(j)-1 else Fraction(int(i%self.n),self.n)
+                l,r=(exact[k],exact[k+1]) if exact is not None else (Fraction.from_float(float(left[i])),Fraction.from_float(float(right[i])))
+                f=(1-v)*l+v*r;s[i]=(f>0)-(f<0)
+            signs*=s
+        return signs<0
+
+    def physical(self,y,with_jac=False):
+        c=self.model;X,J=self.world(y,with_jac);p=self.profiles(y);H=c.H0+y[c.Hcol]
+        vals=location(X,p,max(c.R_solve,H),self.mask_sign,self.sample_sign(y))
+        vals.update({k:np.array([v]) for k,v in self.hard_rims(y,p).items()})
+        vals.update({'Bernstein_'+k:v for k,v in c.hard_rows(y).items()})
+        balls,_,info=joint.mirror_cloud(X,J if with_jac else None,H,c.R_solve,self.stride,c.Hcol)
+        vals['signed_ball_subset']=balls
+        return X,J,p,vals,self.ends(y,False),info
+
     def hard_rims(self,y,p):
         c=self.model;s=c.state(y);L,H=s['L'],s['H'];B=5/max(c.R_solve,H)
         if min(p[:,0])<=0 or np.max(abs(p[:,2]/p[:,0]))>=B*B:
@@ -173,12 +215,12 @@ class Grid:
             raw=[]
             for name in ('p','acc'):
                 z=s[name];raw.append(np.sum(move.bern(z.shape[1]-1,v)*z[j],axis=-1))
-            return raw+[np.array([float(row[k]+row[k+1]) for k in j]) for row in c.g.c]
+            return raw+[row[j]+row[j+1] for row in c.car]
         # A sign change of the linear a inside a cell is an additional exact K=0
         # in real arithmetic. Split each quadrature there even at extremely small a.
         an=c.coordinates(y)[0];zeros=[]
         for j,(a,b) in enumerate(zip(an[:-1],an[1:])):
-            if a*b<0:
+            if (a<0<b) or (b<0<a):
                 f=abs(a)/(abs(a)+abs(b));zeros.append(breaks[j]+s['width'][j]*f)
         cuts=np.unique(np.r_[breaks,zeros])
         ref=joint.meridian.clock(evaluate,cuts,5,B,True)
@@ -193,3 +235,16 @@ class Grid:
             meridian_chord=a['same_label_chord_excess']['maximum'],
             unconditional_meridian_joint=b['full_frame_and_displacement_excess']['maximum'],
             unconditional_meridian_spin=min(r['maximum'] for r in b['signed_common_choice_excess']))
+
+def location(X,p,H,sg,active):
+    # Proposal and finite-state measurements use the same smooth positive-side
+    # value, switching it off only when the factored radius acceleration is nonnegative.
+    # General rows retain their own true K even when the positive row is inactive.
+    w=p.copy()
+    small=np.finfo(float).tiny
+    w[:,2]=np.where(active,np.minimum(w[:,2],-small),np.maximum(w[:,2],0.))
+    if np.any(active&(sg==0)):raise ValueError('A positive-curvature point has conflicting mirror signs')
+    result=joint.location_metrics(X,w,H,sg)
+    for k in result:
+        if k.startswith('positive_'):result[k]=np.where(active,result[k],-1.)
+    return result
