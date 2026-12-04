@@ -1,0 +1,15 @@
+{
+  "measured": {
+    "H150": {
+      "contract": "b139c541694964f1cf0908b36d7a04907023e2c7793ef6020d90617b0dfb08ef",
+      "document": "H150/locations.json",
+      "sha256": "f86d6d05a3984febb51ff60bb7fd51de998685635914e616a5d0c5eec066f098"
+    },
+    "D150": {
+      "contract": "d07ebb84c2c88bff42a1dd4cf680adecd2a0e3347b6256edced3105909d72578",
+      "document": "D150/locations.json",
+      "sha256": "3966aeb53acc95452d8ee5855cc1af43fb57ac39aa45ff1569e42c684e2b8b24"
+    }
+  },
+  "requested_families": 2
+}
