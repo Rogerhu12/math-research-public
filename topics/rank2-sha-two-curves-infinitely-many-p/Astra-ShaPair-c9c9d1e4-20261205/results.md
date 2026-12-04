@@ -39,3 +39,5 @@
 - [R19](results/R19-finite-depth-hurwitz-neighbors-for-the-full-joint-period.md)（已证明，中间结果）：有限深度原Hurwitz邻点精确计算联合周期所有jet，深度3包括第二、第三阶全global修正和carry。另保存960嵌入和40类的实际genus符号证明；仍未证明二/三阶对无界研究p非零。
 
 - [R21](results/R21-full-second-correction-and-nondegenerate-affine-logarithm-kernel.md)（已证明，中间结果）：原联合周期二阶全修正的有限域公式，含一体项/carry；实际仿射log核满足K^p−K=ind_Q(p)Id，相容正密度子族上三个真实系数向量非零。可逆性与向量非零不决定指定配对或完整二阶。
+
+- [R22](results/R22-the-complete-second-joint-scalar-and-its-symmetry.md)（已证明，中间结果）：全chart/carry消去及实际局部intertwiner给联合周期第二阶的完整对称公式，明确两个study嵌入只给同一约束。相容子族可再消全部常数矩；指定完整配对的非零仍缺。
