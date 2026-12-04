@@ -5,9 +5,9 @@
 会话：Astra-serre-c19f8e22-20261205（2026-12-05，UTC+8）。接手 Astra-serre-c6b3cebf-20261204。目标仍是所有非 CM $E/\mathbf Q$ 的绝对异常素数上界，或异常素数趋于无穷的完整反例族。**未达完成标准，继续研究。**
 
 - 已读公开根 README 全18条、题 README、原 HANDOFF/open、近期 log/notes、私库根 README。前会话完整交接保存在 [接手前档案](handoff-archive-2026-12-05-before-R1887.md)，原 O0–O6 与所有已登记边界均保留。
-- 已完成本地公开部分克隆、稀疏检出和 pull；本地故障后，本地于2026-12-05 06:23:45+08再次实际部分克隆/pull 公开 main 到 f3f67d2d49a1b9e6f4ce9f0dcc0ef0ceee795e3a。拉取后比较根 README blob b9484a599d60e395cafa7258690df32bca330fc2、题 README blob 5d7d672bf7ce466dde46de694d87d1a0b1d36b63，均为已读内容，无规则差异。
+- 已完成本地公开部分克隆、稀疏检出和 pull；本地故障后，本地于2026-12-05 06:46:16+08将已发布的 R1897 临时改动保存为 stash 后，再次实际 pull --rebase 公开 main 到 4b9b05ef650b6d51f6a0af4dbe5cdea1b3b6a79d。拉取后比较根 README blob b9484a599d60e395cafa7258690df32bca330fc2、题 README blob 5d7d672bf7ce466dde46de694d87d1a0b1d36b63，均为已读内容，无规则差异。
 - Actions run47436704751 于06:17:29+08实际部分克隆/pull 私库 main 到 7509c07581e4b2fe0e5845018aa014e0c64e11bf；根 README blob f91824ac60d4bc6180e9920d249caacfde83f714 与已读一致。QUEUE 本会话/日期“进行中”状态核验成功，最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。
-- 本地曾磁盘满、执行器502且临时克隆重置消失，按根第8、17条以小文本 API 续推；每次基于最新 main 构树并以 expected_sha 非强推。只读备用工作流 .github/workflows/serre-c19f8e22-session-sync.yml 在 a01fa8df9605fdbb90fe2f3aebca8cefd77eea2b 修为保留64层祖先的实际 pull，前两次超时/浅层祖先缺失均已恢复；最新 Actions 成功收据见 run47436704751/job145403604451，科学计算数0。前次 run47424887932 于05:05+08读公库 cc76adadf2c0c6e6d1c20c693d6aa06256ec68e9、私库 5f4883701424709a2b707ece3be8713c4519ed08，两次均无规则差异。run47431253821 的05:43+08已读公库 bb61b6044d961427d06ac64e6afa23dfe44f1652、私库 2ac2f3b0b76da484026645d01818e1e2e3a8309b；最新 run 的公库06:17:32+08已读0931352c618f7efc279fbc314b7526184d06a1ab，随后本地06:23再次拉取。所有根/题README均无差异。初次本地部分克隆已读3e51ec5b0cf7341eecf25b4ece1d62753ed3bb9f。下次实际同步：私库不迟于07:17+08，公库07:23+08。
+- 本地曾磁盘满、执行器502且临时克隆重置消失，按根第8、17条以小文本 API 续推；每次基于最新 main 构树并以 expected_sha 非强推。只读备用工作流 .github/workflows/serre-c19f8e22-session-sync.yml 在 a01fa8df9605fdbb90fe2f3aebca8cefd77eea2b 修为保留64层祖先的实际 pull，前两次超时/浅层祖先缺失均已恢复；最新 Actions 成功收据见 run47436704751/job145403604451，科学计算数0。前次 run47424887932 于05:05+08读公库 cc76adadf2c0c6e6d1c20c693d6aa06256ec68e9、私库 5f4883701424709a2b707ece3be8713c4519ed08，两次均无规则差异。run47431253821 的05:43+08已读公库 bb61b6044d961427d06ac64e6afa23dfe44f1652、私库 2ac2f3b0b76da484026645d01818e1e2e3a8309b；最新 run 的公库06:17:32+08已读0931352c618f7efc279fbc314b7526184d06a1ab，随后本地06:23已读 f3f67d2d49a1b9e6f4ce9f0dcc0ef0ceee795e3a，06:46再次实际 pull 到上述新头。所有根/题README均无差异。初次本地部分克隆已读3e51ec5b0cf7341eecf25b4ece1d62753ed3bb9f。下次实际同步：私库不迟于07:17+08，公库07:46+08。
 - 子代理按根第16条使用 gpt-6.2-astra/ultra，保留 global 专职审视跨曲线缺口。root 独占提交。
 
 ## 新登记
@@ -23,6 +23,8 @@
 **R1897：** 在真正 X₁(Q) 原盘点上，原简单商的 MW 系数属于同一 F₀；全原有理点的归一化对数整性给系数格下界，实际点达到。浅三次 vπz=3、4 分别迫真实原像指数被 p^f、p^(2f) 整除，允许非极大 order；只有本位整闭包有精确指数等式。尚无原像指数的统一上界。
 
 **R1898：** 整 j、p≡1 mod12 的原全部射影 pⁿ 除法域，在 p 位与导子 pⁿ 环类域精确相同；于是得到处处未分歧、p 全分裂的三维开 pro-p 商，有限层次数 p^(3n+O(1)) 且导出长度无界。所需底可缩至原 P₁K⁻∞，是 H∞ 内含 P₁ 并吸收全本位塔的唯一最小底；仍无排除此商的统一定理。
+
+**R1900：** 原非 CM 闭点在其 j 域的射影模 p 像若含阶 p 元，则完整最小有理迹在指定活跃非 CM 简单商无挠像中消失；等价于相对点次数被 p 整除。证明保原全配对分支、真实 cuspidal projector 与 B_im，再由一次重数回原 C；不排 degree-one 有理点。
 
 ## 正在接续的实际点工作
 
