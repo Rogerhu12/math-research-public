@@ -92,11 +92,11 @@ def main():
                 row.update(proposed=count,selection=leaders);save();admitted=[]
                 orig=transfer.gate.upper_rim(cap,1.,M)
                 for j,trial in enumerate(leaders):
-                    c=np.array(trial['c']);b=trial['phase_index'];dh=c[3];C=np.cos(c[0]);T=np.sin(c[0])
-                    pose=[c[0],c[1]+C*shift[0]-T*shift[1],c[2]+T*shift[0]+C*shift[1],dh]
+                    c=np.array(trial['c']);b=trial['phase_index'];dh=c[3]
+                    pose=c[:4].tolist()
                     top=cap.copy();top[1]+=dh;rep=dict(index=j,world_pose=c.tolist(),phase=[b,N],clocks=[]);row['hard_candidates'].append(rep)
-                    raw,den,env=transfer.registered_envelope(lower,orig,cap,pose,b*(M//N),1.,M)
-                    rep['envelope']=archive(f'earlier-wide-proper-pose-hard-envelope-{i}-{j}.npz',raw=raw,scale=den,pose=pose,phase=[b,N],cap=cap)
+                    raw,den,env=transfer.registered_envelope(lower,orig,cap,pose,shift,b*(M//N),1.,M)
+                    rep['envelope']=archive(f'earlier-wide-proper-pose-hard-envelope-{i}-{j}.npz',raw=raw,scale=den,pose=pose,original_shift=shift,phase=[b,N],cap=cap)
                     for k in range(trial['clock'],len(clocks)):
                         L=clocks[k][0];prof,st,tab=allstate[k]
                         mm=ref.mean.transport(prof,st,top,Q(1,5),Q(0),5,5)
