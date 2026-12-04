@@ -1,5 +1,11 @@
 # 结果索引
 
+## 真实极盘、三种整桥和两个独立物理分支（2026-12-04 14:56 UTC）
+
+- [较强曲率双 Smyth 极盘的全域直径、法管和材料幅度](results/R938-two-moderately-curved-smyth-poles-leave-a-certified-diameter-budget-for-their-entire-inward-ball-centers.md)，并见[第一次完整柱环和双镜共同钟](notes/2026-12-04-47359052359-the-moderate-smyth-meridians-close-but-their-first-three-cylindrical-annuli-fold.md)。真极盘可保留，三种具体连接均失败。
+- [旧弱曲率双盘的共同钟及三幅整图](notes/2026-12-04-47354462818-the-quarter-reversed-smyth-mirrors-fit-the-spatial-diameter-but-have-opposite-normal-signs-on-a-positive-latitude.md)和[原负肩自由极三组连续双镜的四点严排](notes/2026-12-04-47352610653-the-continuous-meridian-integrals-inherit-all-three-one-ppm-diameter-obstructions.md)各有独立对象和范围。
+- [宽环两旧真口的空间中心修正](notes/2026-12-04-47351060235-uncut-rolling-centers-retain-the-actual-wide-open-collars-and-lengthen-the-short-registered-chain.md)、[两种新非圆真极盘与完整空间图](notes/2026-12-04-47354195245-two-supported-wide-worlds-carry-explicit-nonround-polar-disks-and-still-have-short-registered-chains.md)、[新宽环镜截面及五种登记短路](notes/2026-12-04-47356514965-two-physical-wide-mirror-sections-and-an-oblique-support-improve-five-registered-short-chains.md)按物形分别归档。
+
 ## 四分之一硬盘的完整空间读数及另两路排除（2026-12-04 14:17 UTC）
 
 - [首次反向整环](notes/2026-12-04-47348066518-the-first-reverse-smyth-double-matches-the-registered-seam-after-a-large-spatial-correction.md)及[三幅实际经纬星图与测地焦点](notes/2026-12-04-47351656591-the-quarter-swapped-smyth-star-joins-the-two-hard-rims-but-its-geodesic-latitudes-develop-caustics.md)各有独立位置、固定参考和失败边界。
