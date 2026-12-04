@@ -1,0 +1,81 @@
+{
+  "points": 150,
+  "earlier_even_integrations": 0,
+  "original_measurement_rows_sha256": "699e62824366d272f4365a0ec30eb8eed82602fb580f4aa46d843a2310368e2a",
+  "unresolved_stationarity": [],
+  "observables": {
+    "total_J": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "membrane_J": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "bending_J": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "C_reaction_N": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "torque_Nm": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "C_mm": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "quadrature_mid_abs": {
+      "over_2pct": [
+        [
+          "H150_h010-a60-i03",
+          0.030259181972569993
+        ],
+        [
+          "H150_h010-a60-i04",
+          0.03025588475300181
+        ],
+        [
+          "H150_h010-a60-i05",
+          0.029779839035335334
+        ],
+        [
+          "H150_h010-a60-i06",
+          0.029468933965144002
+        ],
+        [
+          "H150_h010-a60-i07",
+          0.029260412130420223
+        ],
+        [
+          "H150_h010-a60-i08",
+          0.029097516054190496
+        ],
+        [
+          "H150_h010-a60-i09",
+          0.021991393808804154
+        ]
+      ],
+      "zero_denominator_absolute": []
+    },
+    "quadrature_exterior_abs": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "quadrature_interior_abs": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "maximum_surface_abs": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    },
+    "B_registered_rms_mm": {
+      "over_2pct": [],
+      "zero_denominator_absolute": []
+    }
+  }
+}
