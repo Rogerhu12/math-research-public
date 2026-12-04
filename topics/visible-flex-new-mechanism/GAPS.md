@@ -1,12 +1,16 @@
 # 离完成还缺什么
 
-**截至 2026-12-04 01:41 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-04 02:16 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
-## 最新变化：扩大真已解域，淘汰被排的共同p
+## 最新变化：任意p的严格反例与同一真场的球盘口
 
-[原.55有理p被联合两框严格排除](results/R938-the-joint-normal-and-tangent-frame-of-the-paid-spindle-mirrors-excludes-the-first-closed-radius.md)，尽管闭轴、全四分弦和816格单R/Gauss均过；下一改实际公共p。宽盘[保留轴迫更大D](notes/2026-12-04-47242844786-the-registered-wide-mirrors-force-a-larger-diameter-before-the-free-bridge.md)，旧容器和r预算不可迁用；所选球/转角未排不等于法管成立。[完整弧长图](notes/2026-12-04-47239611137-four-actual-quarter-length-registrations-of-the-frozen-spindle-mirrors.md)与[原材料Q全图](notes/2026-12-04-47239068198-the-native-material-clock-removes-the-end-explosion-but-the-whole-positive-band-still-fails.md)各有真实全g/曲率失败，不重旧试幅。
+[原宽镜的全部正C²中间半径已被排除](notes/2026-12-04-47248974859-the-two-fixed-wide-mirrors-exclude-every-positive-middle-radius.md)：保物理两镜及指定反射、同一L和四端p/v，512整格两轮后的仿射权端矩严格缺陷>.01847196168。这条路停止一切p-only，改真实曲线/长度/端数据。它只作用这个精确保标类，不自动否决一次近等距误差。
 
-已证的[同一真赤道带及两可展环](results/R938-the-real-quarter-turned-equatorial-band-continues-along-two-whole-developable-annuli-to-explicit-registered-rims.md)把整个同g区域扩到真纬t=±(1/2048+2^-22+.119)，全部±.28法管并与两真盘管分离，硬件D<2.73相容。现在确有三块同参考的完整真实硬件；两间隙由对称对应，只余一张待接的真实上环。它尚未给出整个闭面上的g，也未完成同一全时族验收。后继从已解全圈向外继续，具体源与实际费用见[当前open](open.md)和[日志](log-2026-12-04.md)。
+[.55新103系数](notes/2026-12-04-47248765609-all-middle-radii-and-the-registered-103-coefficient-spindle-profile.md)则在1224格全p外包未被排后产生；2448格动态B=5/H的正K联合余>.0182978、full odd>.0774248，quarter尚未定。B4真点排，任何成功体须D<2.5。原两个p先后有严格反例，新p还须实际D、全轴shape、同一误差的3×4 SE3和完整桥，不能把一个必要门通过当作曲面。
+
+已证的[同一真赤道带及两可展环](results/R938-the-real-quarter-turned-equatorial-band-continues-along-two-whole-developable-annuli-to-explicit-registered-rims.md)仍给真纬t=±(1/2048+2^-22+.119)、全部±.28法管和与两原真卷盘管的分离，硬件D<2.73。其[首次六条真实全角续解](notes/2026-12-04-47247548448-three-spherical-receiving-rims-before-the-flat-cap-guard.md)都到低曲率的E=1球盘口，然后在末平盘前guard；未闭盘，末段同一位置的Gram仍达不到要求。现在直接读取已存口的[正规极Z平衡](results/R938-the-regular-pole-balance-at-every-potential-spherical-receiving-latitude.md)及已有径向收支；拒绝后更换真实可行输入，不重复六条GC。换帽须重新支付材料宏幅/标记，不能继承原两卷盘的见证。
+
+[原52系数p失败](notes/2026-12-04-47245321427-changing-only-the-middle-radius-retains-the-closed-mirrors-and-shifts-the-certified-frame-obstruction.md)、[宽镜固定p四门](notes/2026-12-04-47245300808-four-frame-and-chord-tests-exclude-the-fixed-wide-mirror-radius.md)、此前实际全角图/区间失败和全部费用均保留。三个正确局部硬件或必要条件仍未接成一个合格的全时闭等距族。当前对象、来源与下一实际入口见[open](open.md)、[HANDOFF](HANDOFF.md)和[本日日志](log-2026-12-04.md)。
 
 ## 三个可核销的缺口
 
