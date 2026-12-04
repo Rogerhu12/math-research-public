@@ -99,3 +99,7 @@
 - [R388. 十五百分点真三角输入的全角负体与完整抛物边圈](results/R388-full-finite-triangular-negative-development.md)：同H=.30、λ=.15、e=0的真全非线性特征矩形和线性简并梯度恒等式，使原metric到x=.79全角存在、嵌入，4000格精确Fraction核曲率<3.2、长度<.405与圆弧足损>.504；随后改metric短肩真到simple根。保原零K腰及R385插柱条件，但全正帽/闭tube未付。
 
 - [R389. 真实混合曲率与过半正帽的完整比较](results/R389-physical-mixed-row-comparison-and-quarter-period-on-a-positive-overlap.md)：同一严格正重叠环的全M内行及外P≥4 C̃给整张量相等或严格同号C差；真实扇区变幅V<acos(1/3)、正帽极点和quarter period排除后一项，不再另付轴标量。仍须真正构造这两个函数的匹配并保原根M/空间周期，非闭帽存在。
+
+- [R390. 插柱中面给完整腰支撑与更宽held/握持窗](results/R390-mid-cylinder-whole-image-triangle-support-and-grip-windows.md)：真正整像held≥min{1.547λ,h/2}（实际单峰核；一般偶核1.50λ），包含全部帽点；自由腰控制逐项扣全支撑尾。保原初段时握区延入真实圆负扇区，可用λ=.15、D≤4.30、h=.750，或D≤4.16、h=.704。全管、完整闭合和同一对象的曲率仍须付；Fraction标量审计通过。
+
+- [R391. 原三角有限负体真到原完整simple根](results/R391-original-oscillator-full-finite-negative-turn.md)：λ=.15/e=0/.022 exp bump、H=.30在同一原R383 metric全角继续至x=(2/3)^(1/3)，全空间period与所有角阶存在。精确梯度盒混合、奇异项耗散和10000格Fraction得2||ρφ||<6.061、根|1/C|>.053、G<23。恢复同一6j+2 Jacobi谱的实际有限输入，未给正帽或新增末段嵌入/tube。
