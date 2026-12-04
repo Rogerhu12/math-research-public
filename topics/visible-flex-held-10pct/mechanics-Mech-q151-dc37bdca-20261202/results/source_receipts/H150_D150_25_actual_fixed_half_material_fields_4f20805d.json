@@ -1,0 +1,621 @@
+{
+  "source": {
+    "D150": {
+      "directory": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work",
+      "case": "D150-own-actual-i12-fixed-amplitude-joint-material-work",
+      "source_commit": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+      "artifact_id": 15883066895,
+      "zip_bytes": 215157935,
+      "zip_sha256": "3fcbe274cb7f1aa9ed354f643b80bb14fcb8b6c4da335faf9e5e8716289ac680",
+      "manifest": {
+        "bytes": 8560,
+        "sha256": "8e7b641b77838f76f5056f3443e131cfae1978ceb11deca3302a371be8383110"
+      },
+      "result_records": {
+        "screen_source.json": {
+          "bytes": 18886,
+          "sha256": "f978581d412070d6211198096f39a79b66aa580231dd0f097645ba3b43e669ff"
+        },
+        "screen_results.json": {
+          "bytes": 45942,
+          "sha256": "6490c040842a30e02b371cc26720b0462f176d98d46d068e02f3f9622e8256d9"
+        }
+      },
+      "G3_G5_blocks": [
+        328,
+        556
+      ],
+      "retained_fixed_directions": 2977,
+      "added_fixed_directions": 24,
+      "physical_reference_actions": [
+        {
+          "shared_bulk_relative": 5.332808341127543e-16,
+          "cross_skew": 2.880029415483034e-16,
+          "HVP_relative": [
+            6.143000141190526e-16,
+            9.501026191906513e-16,
+            3.5187513228202077e-15
+          ]
+        }
+      ]
+    },
+    "H150": {
+      "directory": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work",
+      "case": "H150-own-actual-i12-fixed-amplitude-joint-material-work",
+      "source_commit": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+      "artifact_id": 15883107870,
+      "zip_bytes": 215746460,
+      "zip_sha256": "002744cb826cdabbcda475ffc8d2c96fcc6ee264fbb69a658443662dbd3a6e9d",
+      "manifest": {
+        "bytes": 8562,
+        "sha256": "bdf29ae85714bac02db95b9ead117e7dcc5326299ea7bce9a5d2d63bb6974982"
+      },
+      "result_records": {
+        "screen_source.json": {
+          "bytes": 24987,
+          "sha256": "7899b8cc151720d70646a8bdaa93ad4a6ac1bf8280a82c0765e61669eac3a220"
+        },
+        "screen_results.json": {
+          "bytes": 172734,
+          "sha256": "ae9e8e359e66386e2fca82ad7cec8cb33e2f1cbb1cd401fa5f4601d6e36c619e"
+        }
+      },
+      "G3_G5_blocks": [
+        328,
+        556
+      ],
+      "retained_fixed_directions": 2977,
+      "added_fixed_directions": 24,
+      "physical_reference_actions": [
+        {
+          "shared_bulk_relative": 0.0,
+          "cross_skew": 2.3581609251997703e-16,
+          "HVP_relative": [
+            7.771926564967261e-16,
+            3.693703188268361e-15,
+            7.774134329617116e-12
+          ]
+        },
+        {
+          "shared_bulk_relative": 0.0,
+          "cross_skew": 3.673111190237972e-17,
+          "HVP_relative": [
+            4.3232826236797775e-16,
+            5.4155580058417915e-15,
+            5.0454026563115076e-14
+          ]
+        }
+      ]
+    }
+  },
+  "fields": [
+    {
+      "geometry": "D150",
+      "h_mm": 0.6,
+      "angle_deg": 0,
+      "target_C_mm": 3.711266967102887,
+      "original_point_sha256": "6054b26f137fe7d68a503c50feee9a5052ea33c027713bce605ab5725c8efd79",
+      "actual_field_sha256": "a4b78eae6935875fb46f9edd8c3a410c04fb4b63224d3041f127a6077383035e",
+      "original_point_producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+      "old_G3_G5_fixed_inf": [
+        5.864969972387115e-07,
+        5.863914854668251e-07
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.023832145416398477,
+        0.02383214690410232
+      ],
+      "inf_source_difference": 1.4877038420624267e-09,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "D150",
+      "h_mm": 0.6,
+      "angle_deg": 30,
+      "target_C_mm": 3.711266967102887,
+      "original_point_sha256": "149e81dd20855c0e72f826ca84c3124c43b46b5b18a4ac010a21920e8f2bbb54",
+      "actual_field_sha256": "572b94a8aa552baca2e0096a1d092c63a68577b31d0317d507e033bea76cb4b6",
+      "original_point_producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+      "old_G3_G5_fixed_inf": [
+        1.593343900978925e-06,
+        1.5933412679813575e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.015525397061276938,
+        0.015525398536674876
+      ],
+      "inf_source_difference": 1.4753979375031756e-09,
+      "same_sign_exceedance_count": 22,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "D150",
+      "h_mm": 0.6,
+      "angle_deg": 45,
+      "target_C_mm": 3.711266967102887,
+      "original_point_sha256": "d23aa94e58ebd65f2ce578e61ebdba52121a4109c68358a5379bb8df177a6769",
+      "actual_field_sha256": "080b22954309151537427f260eae797c4f000063355ea43259ba7f6c1f7ae215",
+      "original_point_producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+      "old_G3_G5_fixed_inf": [
+        1.3883217723330018e-06,
+        1.3883169180751217e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.012282803714454612,
+        0.012282805113764164
+      ],
+      "inf_source_difference": 1.4116531867058857e-09,
+      "same_sign_exceedance_count": 22,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "D150",
+      "h_mm": 0.6,
+      "angle_deg": 60,
+      "target_C_mm": 3.711266967102887,
+      "original_point_sha256": "e65ac39d8ea83a281f9ba4cc08111ec9cdfbfc8a22d7503354d6da98e213997d",
+      "actual_field_sha256": "5711eebb01441e6b8bb3082e050bbfb45f7304941a653f4b85dff08de83c15e9",
+      "original_point_producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a60-a90/15778940489/5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce",
+      "old_G3_G5_fixed_inf": [
+        1.3588630003258947e-06,
+        1.3588630004936968e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.01609338849910965,
+        0.01609338844996599
+      ],
+      "inf_source_difference": 1.485329612777031e-09,
+      "same_sign_exceedance_count": 20,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "D150",
+      "h_mm": 0.6,
+      "angle_deg": 90,
+      "target_C_mm": 3.711266967102887,
+      "original_point_sha256": "97667bbfcbe0e74f886e460071ae863bfdf2e9486015e6349f75443f267c61f9",
+      "actual_field_sha256": "48232ca7a12df2f2621e01812b6b9418f9cd47289f74aca025d02119115537cc",
+      "original_point_producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a60-a90/15778940489/5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce",
+      "old_G3_G5_fixed_inf": [
+        1.978448243253626e-06,
+        1.9784482440452515e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.014814388913960828,
+        0.014814389022292344
+      ],
+      "inf_source_difference": 1.55469359218105e-09,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.1,
+      "angle_deg": 0,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "1c1f5002bb14c410cde4fa0339521b5cdb05a0a94d0f8a5b33bbbd864930f4d3",
+      "actual_field_sha256": "451b3b357288179efc1434dc1ac9e12be054405ac65480626b391d0107897acc",
+      "original_point_producer": "47191054342/1/H150-h010-actual-L2-positive-i3-to12/15776552358/8e1279bfe389303db153b4c50d6f032aa0a6782ec113a0631d71a8bdf0b20e13",
+      "old_G3_G5_fixed_inf": [
+        9.910688206093878e-07,
+        9.910830930598174e-07
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.007702635733374958,
+        0.0077026357356226784
+      ],
+      "inf_source_difference": 2.8407094385118903e-11,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.1,
+      "angle_deg": 30,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "3a1cb722260590bf8f4f59cbb19a747f5d729cddb2ae5ee3f2e23369e2f4dbd8",
+      "actual_field_sha256": "ecc8078440fe1ef99a0b42e9a3708678884b46fb87a48915ef442606be15d517",
+      "original_point_producer": "47191054342/1/H150-h010-actual-L2-positive-i3-to12/15776552358/8e1279bfe389303db153b4c50d6f032aa0a6782ec113a0631d71a8bdf0b20e13",
+      "old_G3_G5_fixed_inf": [
+        1.8910837488557575e-06,
+        1.8910833413484596e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.0062728822315042026,
+        0.006272882231462355
+      ],
+      "inf_source_difference": 1.1812331104574247e-10,
+      "same_sign_exceedance_count": 19,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.1,
+      "angle_deg": 45,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "cc62a144404c3ed6d2e52611fdc586c846da2d32ee178608bcfae3b3a80d3158",
+      "actual_field_sha256": "435c3bb6b748ff2b83291de68fba424aa354ea29fda71817ee9d569749160c2a",
+      "original_point_producer": "47213375578/1/H150-h010-actual-restored-angles-i3-to12/15787766880/4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+      "old_G3_G5_fixed_inf": [
+        1.8291402888129733e-06,
+        1.8291353192623002e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.007378423239861493,
+        0.007378423243593223
+      ],
+      "inf_source_difference": 1.500520185535037e-10,
+      "same_sign_exceedance_count": 19,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.1,
+      "angle_deg": 60,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "a5ee307dfc7fef56d9a626adf3dc10ba824734fb6a9348388bb0cc06df3a7694",
+      "actual_field_sha256": "1c96729ead27230d38d18c39441aa975dea26ee4e7a82afa2bac275d10e5ba7b",
+      "original_point_producer": "47213375578/1/H150-h010-actual-restored-angles-i3-to12/15787766880/4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+      "old_G3_G5_fixed_inf": [
+        1.299186359443463e-06,
+        1.2992220777074797e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.006460445481540342,
+        0.006460445469423597
+      ],
+      "inf_source_difference": 1.2209645620930853e-10,
+      "same_sign_exceedance_count": 20,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.1,
+      "angle_deg": 90,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "f41b0dc12e387b8d6e1dfb032f022e9ef18ec5f47c23a08bc902689da42e06eb",
+      "actual_field_sha256": "6502937aeb0769f10da8f0d27cc5a03fb6a80d31b75c2cfa3699209a59aa5e73",
+      "original_point_producer": "47213375578/1/H150-h010-actual-restored-angles-i3-to12/15787766880/4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+      "old_G3_G5_fixed_inf": [
+        8.947565372749953e-07,
+        8.947565371394007e-07
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.006695319687111893,
+        0.006695319685875157
+      ],
+      "inf_source_difference": 3.202343555261389e-11,
+      "same_sign_exceedance_count": 11,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.2,
+      "angle_deg": 0,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "ee4190aeff5a5ce60d77431ede9e22467232395697380295eefc122999b81dc5",
+      "actual_field_sha256": "1f23c2e179ce883e023b60034fdac2ba3e5e3623f5cfba2a607c8efa50381125",
+      "original_point_producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "old_G3_G5_fixed_inf": [
+        1.6588081592255443e-06,
+        1.658805799159938e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.011385815557154311,
+        0.011385815621316965
+      ],
+      "inf_source_difference": 9.547076454050063e-11,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.2,
+      "angle_deg": 30,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "167a911974bdce11faaae9618929dda8ec49634e1219f3772424c39e1670b12a",
+      "actual_field_sha256": "782d7d9ecf536ffa2a6e354560dac40748fd1ad83a8ab02c1d6b148b259bc485",
+      "original_point_producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "old_G3_G5_fixed_inf": [
+        1.19164060488479e-06,
+        1.1916621654051732e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.008946967857683582,
+        0.008946967865316771
+      ],
+      "inf_source_difference": 9.210652639896066e-11,
+      "same_sign_exceedance_count": 21,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.2,
+      "angle_deg": 45,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "e5ad8f8e8585a1f33585254f6cd70c5433c070647901360618a595b6bc32d2f6",
+      "actual_field_sha256": "06a731fd3f2417ad1eadb496e7d9602084c6ea950520d491d77fc921986abe87",
+      "original_point_producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "old_G3_G5_fixed_inf": [
+        1.0414486238579251e-06,
+        1.0413907755817604e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.00996114842002853,
+        0.009961148435562997
+      ],
+      "inf_source_difference": 1.1492091067828725e-10,
+      "same_sign_exceedance_count": 24,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.2,
+      "angle_deg": 60,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "fc4b6b264092f6ccb68b323b128777220ffd92540af014b466101f8ec636605c",
+      "actual_field_sha256": "6c169e0fec92ef4831bd13190cb41a522f00627c982d6a79cd87e21639d899bc",
+      "original_point_producer": "47213375578/1/H150-h020-actual-restored-angles-i3-to12/15785427151/5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+      "old_G3_G5_fixed_inf": [
+        1.963805126734309e-06,
+        1.963806026915082e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.009261049218917055,
+        0.009261049193371703
+      ],
+      "inf_source_difference": 8.692766775494909e-11,
+      "same_sign_exceedance_count": 20,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.2,
+      "angle_deg": 90,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "eb5a4fcf180a704d322ff4ba7b0b755c2a5c8eb41aff972938b8df2080747f05",
+      "actual_field_sha256": "95c16de5f0aa214b280543948f740b65df717ce090cd4ed178eff82b3b927afc",
+      "original_point_producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "old_G3_G5_fixed_inf": [
+        1.7490995793604525e-06,
+        1.749015689894495e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.009506405898358477,
+        0.009506405905542891
+      ],
+      "inf_source_difference": 8.501358081045018e-11,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.4,
+      "angle_deg": 0,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "c94d82cfbae7fece950825b51bfd52af5bcc7745108f0b6e3abcdded8721a87d",
+      "actual_field_sha256": "c48b28966123ffad85e7ab991b99bd8dc9375c5d723e80d2c69892153c980f9f",
+      "original_point_producer": "47249054908/1/H150-h040-a0-a30-a45-actual-i09-to23/15810607008/c75658af182cd55c622420ae16b3339a25412b886978a074776df31ac4ac1ebf",
+      "old_G3_G5_fixed_inf": [
+        3.3351426787895264e-07,
+        3.335466231114921e-07
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.017155215757135567,
+        0.017155216068745954
+      ],
+      "inf_source_difference": 6.864924323446431e-10,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.4,
+      "angle_deg": 30,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "9f064c0689c191c8030a464744958f0169f9f4b33ca2b462d387a626419fe00c",
+      "actual_field_sha256": "15a75c249767607565c3511536a79ca5c459a12c9ec4b2acadd19264244e50da",
+      "original_point_producer": "47249054908/1/H150-h040-a0-a30-a45-actual-i09-to23/15810607008/c75658af182cd55c622420ae16b3339a25412b886978a074776df31ac4ac1ebf",
+      "old_G3_G5_fixed_inf": [
+        1.1836045809147967e-06,
+        1.1836065738032826e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.013075205790368812,
+        0.013075205829079886
+      ],
+      "inf_source_difference": 5.683618827315162e-10,
+      "same_sign_exceedance_count": 21,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.4,
+      "angle_deg": 45,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "f093cc2a434bf3516d9835636bd9e4b4ceac6c5835ed8b40efde5151b0f9e19a",
+      "actual_field_sha256": "c6469b8dd439c4b897515972680b5335cd2a6822c4c97646f2ed5c08a2293b5b",
+      "original_point_producer": "47249054908/1/H150-h040-a0-a30-a45-actual-i09-to23/15810607008/c75658af182cd55c622420ae16b3339a25412b886978a074776df31ac4ac1ebf",
+      "old_G3_G5_fixed_inf": [
+        1.8984342483995387e-06,
+        1.8984389404889338e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.011651353185937317,
+        0.011651353233251737
+      ],
+      "inf_source_difference": 5.354083244465957e-10,
+      "same_sign_exceedance_count": 22,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.4,
+      "angle_deg": 60,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "39f46fec5250a7f6c1174c92dd516853282be6b5ff45d930df1b7e60220db447",
+      "actual_field_sha256": "a2e2ee74eeb15749155627f11dc63ac994fe39e9f8fd3f1cf1755920f3492bf1",
+      "original_point_producer": "47249054908/1/H150-h040-a60-a90-actual-i09-to23/15815954287/7d1cb9d29a15737584a66eef7be0e96be93143dd750fdb342a4b5878df784d5c",
+      "old_G3_G5_fixed_inf": [
+        1.8922102825968729e-06,
+        1.8922058403458453e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.013909479316917632,
+        0.013909479263694085
+      ],
+      "inf_source_difference": 5.451161392937276e-10,
+      "same_sign_exceedance_count": 19,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.4,
+      "angle_deg": 90,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "3ee931ac312e4b2e49307aaad3fa79a891f37469e003bbd9858a3660b3c93e6c",
+      "actual_field_sha256": "c38dedd23d310f9aa8c414895f08dedb0fbccd979851efa100b519026788e402",
+      "original_point_producer": "47249054908/1/H150-h040-a60-a90-actual-i09-to23/15815954287/7d1cb9d29a15737584a66eef7be0e96be93143dd750fdb342a4b5878df784d5c",
+      "old_G3_G5_fixed_inf": [
+        1.9036786473104916e-06,
+        1.9036823692418213e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.013695891396844797,
+        0.013695891442455966
+      ],
+      "inf_source_difference": 6.139606947841436e-10,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.8,
+      "angle_deg": 0,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "e46a88773a8685ebf584518538c75fa4bad07f299286cdb5067baaa416302411",
+      "actual_field_sha256": "de91fbc5f829af61525f4a1dd5183830bfd579748128700552ed28a368df51b5",
+      "original_point_producer": "47249054908/1/H150-h080-a0-a30-a45-actual-i09-to23/15826611657/bc253455ed335be73d7f637fad4baf08e057b046b6020d3a1aeeaa1d47f4a286",
+      "old_G3_G5_fixed_inf": [
+        1.3097022766979616e-06,
+        1.30970139866399e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.03500989826607511,
+        0.03500990052628546
+      ],
+      "inf_source_difference": 2.2602103522118e-09,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.8,
+      "angle_deg": 30,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "ae0ee996ffefdb6e78559fd69af0f7863b9bb3bf79acfbe0d4efa146f3dbe0d2",
+      "actual_field_sha256": "807d7d5a17770364e397ef5feff1d8a10ddd536feeb560f5982d2ce1c58ba91a",
+      "original_point_producer": "47249054908/1/H150-h080-a0-a30-a45-actual-i09-to23/15826611657/bc253455ed335be73d7f637fad4baf08e057b046b6020d3a1aeeaa1d47f4a286",
+      "old_G3_G5_fixed_inf": [
+        1.7690807948488703e-06,
+        1.7691185800230128e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.023710896378791212,
+        0.023710898657247095
+      ],
+      "inf_source_difference": 2.27845588229858e-09,
+      "same_sign_exceedance_count": 22,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.8,
+      "angle_deg": 45,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "3f135ea1e43726adbc784719d10fea3c4a66899d9974d285929a1267252397e9",
+      "actual_field_sha256": "5bd663273c8f39d7ed12ceb5d591d4ced3976ffa651644cd73b65b1b425ce512",
+      "original_point_producer": "47249054908/1/H150-h080-a0-a30-a45-actual-i09-to23/15826611657/bc253455ed335be73d7f637fad4baf08e057b046b6020d3a1aeeaa1d47f4a286",
+      "old_G3_G5_fixed_inf": [
+        1.6363370784662463e-06,
+        1.636330087444459e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.019464586353258043,
+        0.019464588521030838
+      ],
+      "inf_source_difference": 2.2731418535676395e-09,
+      "same_sign_exceedance_count": 22,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.8,
+      "angle_deg": 60,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "16ed0811778d3269cef26837d5c19b84299820f979db77af1437a3dc30410829",
+      "actual_field_sha256": "ba8501ed8e91eed72850bb3468142db2a49c0f6875f702ff919e6cd96efd6584",
+      "original_point_producer": "47249054908/1/H150-h080-a60-a90-actual-i09-to23/15823978901/f4db2566d9904ef2c2560b7f662f0893c2e6fed55aa49f0e5c33c201af87e85e",
+      "old_G3_G5_fixed_inf": [
+        1.0918825333877722e-06,
+        1.0918768571747119e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.02326696413870649,
+        0.023266964077415943
+      ],
+      "inf_source_difference": 2.4072151372928063e-09,
+      "same_sign_exceedance_count": 22,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.8,
+      "angle_deg": 90,
+      "target_C_mm": 4.488711102974449,
+      "original_point_sha256": "5053273117e634d6ed095918f3ec003f13a233c3293eb1ad415a660805d17c36",
+      "actual_field_sha256": "2bda947ee2028bfed19521d33f5ca25e30b006b552ed2150ebbffc23d938009d",
+      "original_point_producer": "47249054908/1/H150-h080-a60-a90-actual-i09-to23/15823978901/f4db2566d9904ef2c2560b7f662f0893c2e6fed55aa49f0e5c33c201af87e85e",
+      "old_G3_G5_fixed_inf": [
+        1.7777836406040835e-06,
+        1.777810831461236e-06
+      ],
+      "added_G3_G5_fixed_inf": [
+        0.02290702483912438,
+        0.022907026646114114
+      ],
+      "inf_source_difference": 2.534013018948983e-09,
+      "same_sign_exceedance_count": 12,
+      "original_fixed_section_passed": true,
+      "excludes_stationarity_with_added_material_directions": true
+    }
+  ],
+  "total_fields": 25,
+  "two_source_rejections": 25,
+  "scope": "Same real field, fixed C and S, in the 24 measured additional material directions. Corrected energies, strains, positive-amplitude histories and stability require separate measurements."
+}

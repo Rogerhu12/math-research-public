@@ -1,0 +1,21 @@
+{
+  "endpoint_plan": [
+    "parameters/amplitude_H010_two_space_chord_signed_W1_4f20805d.json",
+    "acf99b775059ddca4cc33deae64334ad2e802042900a07829d42163bab73eccd"
+  ],
+  "prior_registration": [
+    "parameters/receive_H010_actual_common_chord_work_4f20805d.json",
+    "44d16708ef0d070f5d5a0cf6794289a48ea7e9f8f60b46fe9032a1fa93c5dc32"
+  ],
+  "signed_chord_result": "d5f8b96a0567f438468251b54939947a1750c1fbbd59550311f26346d45cc117",
+  "operators": {
+    "scripts/amplitude_H010_first_phase_actual_chord_relaxation_4f20805d.py": "a2f743aa3fb8de2d1322b9020d127737109b0557bfa3210430f989f7149ee46a",
+    "scripts/amplitude_H010_measured_chord_column_4f20805d.py": "de4bacd433b5f96cf0ee1a5b9fc090bbf6c69a52ce9fbe2d39bb5fe26fd00f72",
+    "scripts/amplitude_measured_natural_frame_extension_4f20805d.py": "56b841d5fd1a50d9bae2b3015885a854901295746c1675896db8f5ea78447351",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "scripts/amplitude_H010_two_space_chord_from_signed_W1_4f20805d.py": "a3968d0bbc879d6bd4d51fdd26433ac4270d362f0eda48ab6c4bc2a9ff013434"
+  }
+}

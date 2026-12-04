@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "D150-five-actual-half-amplitudes-24-material-directions-corrected",
+      "script": "amplitude_actual_i12_measured_material_corrections_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_five_half_material_corrections_4f20805d.json",
+        "--plan-sha",
+        "8edb0842af3f572be65a8bfbf7f19b552ab5d9c5d4f34e15bcccc2dc7bc32e85",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}

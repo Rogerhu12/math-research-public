@@ -1,32 +1,28 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 141: refine the four measured outstanding face peaks with 132 new meridian directions per body, recover the original native source grid for the two unsolved shoulder fields, and measure twelve actual material directions at the true H060 two-radius pressure state. Record all original source labels and avoid treating lower angular quadrature as a higher one.",
+  "purpose": "Extension 142: actually relax the five D150 half-amplitude fields in their twenty-four measured material directions and the H150 0.1 mm five-degree state in the measured feasible chord. Record the twenty-five actual H150/D150 nonstationarity measurements and the same-angle held secant adapter without altering the running first cycle.",
   "jobs": [
     {
-      "name": "contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases",
-      "script": "contact_H060_dual_pressure_material_phase_4f20805d.py",
+      "name": "D150-five-actual-half-amplitudes-24-material-directions-corrected",
+      "script": "amplitude_actual_i12_measured_material_corrections_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
-        "--plan-sha256",
-        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "7500",
+        "--plan",
+        "parameters/amplitude_D150_actual_five_half_material_corrections_4f20805d.json",
+        "--plan-sha",
+        "8edb0842af3f572be65a8bfbf7f19b552ab5d9c5d4f34e15bcccc2dc7bc32e85",
         "--minutes",
-        "270"
+        "267"
       ]
     },
     {
-      "name": "D150-full-3843-to-3975-at-the-measured-exterior-peak",
-      "script": "amplitude_measured_face_extrema_meridian_continuation_4f20805d.py",
+      "name": "H010-five-degree-actual-canonical-plus-measured-displacement-chord",
+      "script": "amplitude_H010_first_phase_actual_chord_relaxation_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -35,53 +31,11 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_D060_full_3843_outer_peak_3975_4f20805d.json",
+        "parameters/amplitude_H010_actual_single_chord_first_phase_relaxation_4f20805d.json",
         "--plan-sha",
-        "21d0c4a0099a62658ba75f3fe4f7c9d0f4c1819a5d59d007fd0c49607f998d53",
+        "c3ad301c81593ddcfc635b06642c9102df624d9702c5c38d543fff313df705b2",
         "--minutes",
-        "267",
-        "--max-steps",
-        "90"
-      ]
-    },
-    {
-      "name": "H010-full-and-zero-4371-to-4503-at-the-measured-face-extrema",
-      "script": "amplitude_measured_face_extrema_meridian_continuation_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_two_4371_face_peaks_4503_4f20805d.json",
-        "--plan-sha",
-        "6d13682ca60d63514d741e1232dedc432a91e59d4e28bcaf0893a3db7f1aa501",
-        "--minutes",
-        "267",
-        "--max-steps",
-        "90"
-      ]
-    },
-    {
-      "name": "H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid",
-      "script": "amplitude_two_shoulder_states_from_archived_native_grid_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H020_zero_H080_full_4107_archived_native_grid_4f20805d.json",
-        "--plan-sha",
-        "4642b50272c6fc51d70e4669eb10f39f40df096415458da6137b0d8d44b6f736",
-        "--minutes",
-        "267",
-        "--max-steps",
-        "75"
+        "269"
       ]
     }
   ]

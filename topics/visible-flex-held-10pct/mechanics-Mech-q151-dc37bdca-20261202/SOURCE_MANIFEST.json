@@ -21522,6 +21522,12 @@
       "provenance_file": "results/source_receipts/public_batch_141_inputs_4f20805d.json",
       "provenance_sha256": "4a4ed3246ecd8694d87145c1daf6a14350bbe39954ece9b16629f9b7569cccd3",
       "provenance_bytes": 11664
+    },
+    "measured_material_relaxations_and_common_thickness_fields_142": {
+      "request_sha256": "ab65977b57419c2a0d2120cf975a86c91502f27988c150f0e9f7bb38cc609ddc",
+      "provenance_file": "results/source_receipts/public_batch_142_inputs_4f20805d.json",
+      "provenance_sha256": "ac9773e5040643f9c766ec5ab9d5ffb15ae599420fd866f359031ad0f23a47bb",
+      "provenance_bytes": 5716
     }
   }
 }

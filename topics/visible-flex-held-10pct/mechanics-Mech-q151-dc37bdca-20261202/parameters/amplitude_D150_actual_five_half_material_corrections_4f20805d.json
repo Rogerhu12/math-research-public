@@ -1,0 +1,25 @@
+{
+  "producer": "47408445327/1/D150-own-actual-i12-fixed-amplitude-joint-material-work/15883066895/3fcbe274cb7f1aa9ed354f643b80bb14fcb8b6c4da335faf9e5e8716289ac680",
+  "manifest_sha256": "8e7b641b77838f76f5056f3443e131cfae1978ceb11deca3302a371be8383110",
+  "source_commit": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+  "screen_plan": [
+    "parameters/amplitude_D150_actual_i12_joint_material_screen_4f20805d.json",
+    "4dc7742dce69dee062df78706282260bc598c5ecac0c9bc61573c26f2301f16f"
+  ],
+  "members": {
+    "screen_source.json": "f978581d412070d6211198096f39a79b66aa580231dd0f097645ba3b43e669ff",
+    "screen_results.json": "6490c040842a30e02b371cc26720b0462f176d98d46d068e02f3f9622e8256d9",
+    "prefix/G3.npz": "18d233bf3f11b9536af57d4ff30a84e191bbd90298a65150ee0264e5237e3491",
+    "prefix/G5.npz": "6cf6062f8b1165c9dd8e67aaffe6f4d19250047d5c16b84488be54231028d873"
+  },
+  "operators": {
+    "scripts/amplitude_measured_natural_frame_extension_4f20805d.py": "56b841d5fd1a50d9bae2b3015885a854901295746c1675896db8f5ea78447351",
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "scripts/amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "scripts/amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "scripts/amplitude_joint_material_half_metric_4f20805d.py": "d772c41b0805ee4c5a0f3a52044f762576e6d2e42fee63b035768b75bf5ae827",
+    "scripts/amplitude_actual_i12_measured_material_corrections_4f20805d.py": "7857fbfc9cb0c295de48e9c9720b180bca31975b3ec3eb585c8c0f0514326f3b"
+  }
+}

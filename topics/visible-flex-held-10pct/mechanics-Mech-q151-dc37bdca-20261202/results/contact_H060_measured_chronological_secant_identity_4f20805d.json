@@ -1,0 +1,22 @@
+{
+  "run": 47363289643,
+  "zip_sha256": "fa27889e784da81feac8f8cf32d598001cf15fdac1e72325dfc22c61e759a2fa",
+  "old_x": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164",
+  "unfinished_x": "56405d8334c0cb39e9e3c4362e64764b57b356bac4d41b5e8a5c84b48e67b00e",
+  "shell_gradients": [
+    "30b90f3566280ec3bdb05bf377315efa2e5b2fb3318d617bbd1616cb401961b6",
+    "211af2b4e0be4581a50c7bb08273563daa9d33ce1c6e8176d11afed761eeff6a"
+  ],
+  "source_rule": "g5t512",
+  "source_work_before_Nmm": 0.028360870704333727,
+  "source_work_after_Nmm": 0.1197543125487666,
+  "shell_secant_work_Nmm": 0.09139344184443288,
+  "measured_slice_dimension": 2,
+  "physical_vs_reduced_inverse_relative_errors": [
+    4.2840418146155584e-16,
+    1.6709272923259206e-16,
+    5.637673163979103e-16
+  ],
+  "secant_identity_relative_error": 0.0,
+  "scope": "Checks the physical-coordinate update on two directions from the actual saved shell fields. The two current-angle fingertip contributions and the full 4125-direction correction are measured only by a real continuation."
+}

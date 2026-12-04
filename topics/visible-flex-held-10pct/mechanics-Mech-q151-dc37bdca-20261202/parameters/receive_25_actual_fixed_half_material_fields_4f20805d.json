@@ -1,0 +1,26 @@
+{
+  "D150": {
+    "directory": "results/runs/47408445327/extension-1-D150-own-actual-i12-fixed-amplitude-joint-material-work",
+    "case": "D150-own-actual-i12-fixed-amplitude-joint-material-work",
+    "source_commit": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+    "artifact_id": 15883066895,
+    "zip_bytes": 215157935,
+    "zip_sha256": "3fcbe274cb7f1aa9ed354f643b80bb14fcb8b6c4da335faf9e5e8716289ac680",
+    "manifest": {
+      "bytes": 8560,
+      "sha256": "8e7b641b77838f76f5056f3443e131cfae1978ceb11deca3302a371be8383110"
+    }
+  },
+  "H150": {
+    "directory": "results/runs/47408445327/extension-1-H150-own-actual-i12-fixed-amplitude-joint-material-work",
+    "case": "H150-own-actual-i12-fixed-amplitude-joint-material-work",
+    "source_commit": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+    "artifact_id": 15883107870,
+    "zip_bytes": 215746460,
+    "zip_sha256": "002744cb826cdabbcda475ffc8d2c96fcc6ee264fbb69a658443662dbd3a6e9d",
+    "manifest": {
+      "bytes": 8562,
+      "sha256": "bdf29ae85714bac02db95b9ead117e7dcc5326299ea7bce9a5d2d63bb6974982"
+    }
+  }
+}
