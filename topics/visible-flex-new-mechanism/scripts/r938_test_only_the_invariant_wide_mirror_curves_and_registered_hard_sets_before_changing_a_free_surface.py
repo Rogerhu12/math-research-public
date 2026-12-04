@@ -110,7 +110,15 @@ def main():
             actual_radius_from_frozen_mirror_and_poles=str(invariant),actual_radius_including_finite_registered_rims=str(finite),
             requested_stronger_radius=str(working),fixed_arc_intervals=1<<opt['level'])
         save()
-        d['signed_fixed_balls']=gate.balls(curves,definite,radii);save()
+        def archive_rows(name,rows):
+            import hashlib
+            path=out/name;path.write_text(json.dumps(rows,allow_nan=False)+'\n')
+            return dict(name=name,bytes=path.stat().st_size,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+        fixed=gate.balls(curves,definite,radii)
+        d['signed_fixed_balls']=archive_rows('fixed-both-sided-ball-witnesses.json',fixed)
+        d['strongest_fixed']=[max((v for v in fixed if v['r']==str(r) and pred(v['kind'])),key=lambda v:v['lower_float'])
+            for r in radii for pred in (lambda k:' to axis ' in k and k.startswith('axis'),lambda k:('rim' in k or 'poles' in k))]
+        save()
         d['turn_losses']=[]
         for r in radii:
             z=gate.support_probes(curves,pairs,1/r,opt['turn_stride'])
@@ -139,7 +147,8 @@ def main():
                         m,j,k= max((gate.upper_margin(X[j],W[k],r),j,k) for _,j,k in seeds)
                         conditional.append(dict(axis=i,direction=label,donor=name,radius=str(r),source_index=j,target_index=k,
                             conditional_penetration_lower=str(m),lower_float=float(m),positive=bool(m>0)))
-        d.update(status='complete',conditional_sample_comparisons=conditional,
+        d.update(status='complete',conditional_sample_comparisons=archive_rows('conditional-donor-witnesses.json',conditional),
+            strongest_conditional=[max((v for v in conditional if v['radius']==str(r)),key=lambda v:v['lower_float']) for r in radii],
             conditional_box_bounds=[str(pe),str(ne)],
             scope='The necessary evaluations concern frozen unit-speed mathematical mirror integrals and fixed polar positions. The finite Fourier rims give separate hard-donor hypotheses. The remaining old stored grids enter only through the explicit position and normal box hypotheses. A positive rational penetration or a positive rigorous loss rules out the stated combination of fixed data and radius. An unresolved or negative witness on this finite selection makes no global passing claim. No free-position trials have been repeated.')
         save()
