@@ -1,7 +1,5 @@
 """Two positive bending rates subject to one prescribed radius and two independent Cartesian endpoint integrals."""
 import numpy as np
-from scipy.integrate import cumulative_simpson
-from scipy.interpolate import PchipInterpolator
 from scipy.optimize import brentq
 from scipy.special import beta, betainc
 
@@ -109,7 +107,8 @@ class Heading:
         self.weights=(self.dx[:,None]*w/2).ravel()
         self.xgauss,self.wgauss=p,w
         lo,hi=self.bounds(self.nodes)
-        self.valid=(min(lo)>=-1e-11 and min(hi-lo)>=-2e-9)
+        kn=self.clock.evaluate(self.nodes)[2]
+        self.valid=(min(lo-kn/B)>=-2e-9 and min(hi-lo)>=-2e-9 and max(hi)<=B+2e-9)
         both=np.stack((lo,hi-lo),axis=-1).reshape(len(self.dx),len(w),2)
         integ=self.dx[:,None]*np.einsum('j,ijk->ik',w/2,both)
         self.primitive=np.vstack((np.zeros(2),np.cumsum(integ,axis=0)))
@@ -140,12 +139,15 @@ class Heading:
         return answer[:,0],answer[:,1]
 
     def correction(self,d,z,t,eps):
-        a=self.delta*(eps+(1-2*eps)*z)
-        be=self.spare*(eps+(1-2*eps)*(1-z))
-        a0,da0=soft_part(d,a,eps*self.delta)
-        a1,da1=soft_part(d-self.spare,a,eps*self.delta)
-        b0,db0=soft_part(d,be,eps*self.spare)
-        b1,db1=soft_part(d-self.delta,be,eps*self.spare)
+        # Shrink the smoothing radius at both parameters 0 and 1. Both endpoint
+        # families then give the same two order envelopes for every convex blend.
+        # Every smoothed switch location is monotone in z since 4*eps < 1.
+        if not 0 <= eps < .25:raise ValueError('Invalid heading smoothing fraction')
+        a=self.delta*z;be=self.spare*(1-z);width=4*eps*z*(1-z)
+        a0,da0=soft_part(d,a,width*self.delta)
+        a1,da1=soft_part(d-self.spare,a,width*self.delta)
+        b0,db0=soft_part(d,be,width*self.spare)
+        b1,db1=soft_part(d-self.delta,be,width*self.spare)
         return (1-t)*(d-a0+a1)+t*(b0-b1),(1-t)*(1-da0+da1)+t*(db0-db1)
 
     def moments(self,z,t,eps):
