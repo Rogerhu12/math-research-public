@@ -7,7 +7,7 @@ from scipy.integrate import cumulative_simpson
 from scipy.spatial import cKDTree
 from r938_construct_the_four_quadrant_smoothed_space_helix_and_its_true_flat_material_strip import Helix,dot,mag
 from r938_connect_the_actual_translated_smyth_rim_to_a_nonplanar_flat_helical_waist_and_measure_the_full_world import hard_cloud,diameter,maxcross,pen,clean,mass_shell
-from r938_join_the_true_smyth_and_helical_mouths_by_a_tilted_regular_graph_at_every_physical_longitude import Graph,PER,sc
+from r938_join_the_true_smyth_and_helical_mouths_by_a_tilted_regular_graph_at_every_physical_longitude import Graph,ProjectionGate,PER,sc
 
 def actual(shape,t,phi,L,charge=False):
     (x,xt),(xp,xtp),(xpp,_)=shape.transport(t,phi,L)
@@ -113,6 +113,8 @@ def main():
             score=max(reader['gram'],r*reader['max_curvature']-1,4*row['quarter_excess'],
                      12*max(*row['both_balls']['self_signed'],*row['both_balls']['free_to_hard'],*row['both_balls']['hard_to_free']))
             rank.append((score,j,obj));row['score']=score
+        except ProjectionGate as e:
+            row['unavailable']=str(e);receipt['common_hard_gate']=str(e);save();print('TILTED_HELIX_HARD_GATE',str(e),flush=True);break
         except (ValueError,ArithmeticError) as e:
             row['unavailable']=str(e)
         save();print('TILTED_HELIX_CANDIDATE',json.dumps(row,default=clean),flush=True)
