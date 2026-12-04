@@ -1,0 +1,190 @@
+{
+  "contract": "8a430879e4ae9a8e44c204cf8429adcd31fdccef93d876f35196616f56140a34",
+  "fixed_phase_dictionary": "original F15",
+  "material_rings": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "old_contract": "02235968c8c7a04ff05b016f2694ba55a132f4117a8f320ef70144df154dd748",
+  "original_peak_locations": [
+    "results/runs/47370170054/extension-1-D150-L2-L3-remaining-physical-face-profiles-from-archived-points/output/outer_anchor_distributions.json",
+    "6f5041c11545ebf5e5d6d6b749a085db88de4b489dd270ca3a0cdd1e2d80651c"
+  ],
+  "parents": {
+    "D150_h060-a90-i00": {
+      "embedded": "5bbad3e0cea54c2f1e796ea3cf9174110fd8613d74c927cc0715034170bbbd6b",
+      "parent": {
+        "iteration": 40,
+        "member": "points/D150_h060-a90-i00/states/499a6ab7b277734923c1fd1efd511fe0fdc18a07bb39d4b2bce2358abf4baf34.npz",
+        "npz_sha256": "781873f9a35edf266a9eb233fae38aa200973204db79afad0b7b05e2280815b4",
+        "x_sha256": "499a6ab7b277734923c1fd1efd511fe0fdc18a07bb39d4b2bce2358abf4baf34"
+      },
+      "point": "b2dc558b1769625aec73039c312912ff5dc76d53a14bd2a0a9404d220ed2a71a"
+    }
+  },
+  "radial_rules": [
+    {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "nodes": 48,
+          "panels": 16,
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699,
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 2565,
+          "panels": 855,
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445,
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+        }
+      },
+      "cap_panels": 16,
+      "nt": 128,
+      "order": 3,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    },
+    {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "nodes": 160,
+          "panels": 32,
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354,
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 4275,
+          "panels": 855,
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588,
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+        }
+      },
+      "cap_panels": 32,
+      "nt": 128,
+      "order": 5,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    }
+  ],
+  "size": "D150",
+  "space": {
+    "added_meridional_columns": 8,
+    "added_physical_coordinates": 264,
+    "bands": [
+      {
+        "actual_q": [
+          0.12135998476324505,
+          0.16287787428751313,
+          0.18842734476398582,
+          0.21397681524045845,
+          0.24910733714560832,
+          0.3106394362711508
+        ],
+        "scalar_singular_values": [
+          1.8544329503066828,
+          1.1552730635141917
+        ],
+        "source_knot_indices": [
+          53,
+          66,
+          74,
+          82,
+          93,
+          125
+        ],
+        "target_q": [
+          0.12,
+          0.162,
+          0.188,
+          0.216,
+          0.249,
+          0.311
+        ]
+      },
+      {
+        "actual_q": [
+          0.1532968228588359,
+          0.2203641828595766,
+          0.2856441784742544,
+          0.3864357409566488,
+          0.5173767771485712,
+          0.6706736000074072
+        ],
+        "scalar_singular_values": [
+          1.680127292762361,
+          0.9962377791983176
+        ],
+        "source_knot_indices": [
+          63,
+          84,
+          105,
+          153,
+          195,
+          228
+        ],
+        "target_q": [
+          0.154,
+          0.22,
+          0.285,
+          0.385,
+          0.516,
+          0.671
+        ]
+      }
+    ],
+    "distinct_new_source_knots": true,
+    "full_physical_natural_rank_still_required": true,
+    "independent_six_jet_audit": {
+      "all_cartesian_directions": 264,
+      "all_new_meridional_columns": 8,
+      "dynamic_direction_count_from_actual_parent": true,
+      "maximum_absolute_by_jet": [
+        7.900364390467374e-15,
+        4.121147867408581e-13,
+        3.950182195233687e-14,
+        3.296918293926865e-11,
+        2.0512825848514715e-12,
+        1.9750910976168434e-13
+      ],
+      "maximum_scaled_by_jet": [
+        7.900364390467374e-15,
+        1.7238365542816945e-14,
+        1.1670824114884894e-14,
+        1.4764669317307508e-14,
+        1.7238365542816945e-14,
+        1.1670824114884892e-14
+      ],
+      "method": "Independent divided-difference cubic and both derivatives on the original material chart; all retained Fourier factors.",
+      "passed": true,
+      "source_native_and_independent_charts": true,
+      "tolerance": 1e-07
+    },
+    "new_coordinates": 3711,
+    "no_extra_displacement_constraints": true,
+    "original_L3_coordinates": 3447,
+    "original_material_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ],
+    "physical_parent_index_sha256": "e80d9d4ad9d8018b355405e754a70202c9a9d3ead304f7bf7d662b8e1cb27581",
+    "retained_meridional_columns": 104
+  }
+}

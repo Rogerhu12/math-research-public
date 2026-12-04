@@ -1,0 +1,33 @@
+{
+  "G3_states": {
+    "D150_h060-a90-i00": {
+      "field": {
+        "iteration": 44,
+        "member": "points/D150_h060-a90-i00/states/37acb28cece435c24a7ca77fcccef97cc1a56b0ff76f9638c9c07183036214be.npz",
+        "npz_sha256": "15e72ce15a30d08df0244958877426a66d7cf86187901e1d8ea3a51ba60c3a53",
+        "x_sha256": "37acb28cece435c24a7ca77fcccef97cc1a56b0ff76f9638c9c07183036214be"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    }
+  },
+  "all_requested_returned": true,
+  "contract": "8a430879e4ae9a8e44c204cf8429adcd31fdccef93d876f35196616f56140a34",
+  "final": {
+    "D150_h060-a90-i00": {
+      "field": {
+        "iteration": 44,
+        "member": "points/D150_h060-a90-i00/states/37acb28cece435c24a7ca77fcccef97cc1a56b0ff76f9638c9c07183036214be.npz",
+        "npz_sha256": "15e72ce15a30d08df0244958877426a66d7cf86187901e1d8ea3a51ba60c3a53",
+        "x_sha256": "37acb28cece435c24a7ca77fcccef97cc1a56b0ff76f9638c9c07183036214be"
+      },
+      "result": "points/D150_h060-a90-i00/result.json",
+      "sha256": "c7208279694e59f1a53b2574444afd021c29290122d733c40c688d512bc145d6",
+      "source_stationarity": true
+    }
+  },
+  "new_deformed_stability_assessments": 0,
+  "source_count": 1,
+  "source_size": "D150",
+  "space_axis": "L3 (3447) to measured broad shoulders (3711)"
+}
