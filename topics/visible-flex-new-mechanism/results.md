@@ -1,5 +1,14 @@
 # 结果索引
 
+## 单北盘的释放位姿和两次实际整面更新
+
+- [同一真北盘给平行双盘的全高度排除](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)。
+- [下盘倾转、横移后的宏观材料位移和真异像标](results/R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md)。
+- [提早完成南盘转弯后各条真实经线达到同一长度](notes/2026-12-04-47386108569-equalizing-the-registered-meridian-lengths-on-early-rolled-receivers-leaves-a-large-angular-metric-and-curvature-error.md)。
+- [物理经度整圈与两端相位更新后的真实曲率、度量和球测试](notes/2026-12-04-47388984204-physical-longitude-rings-and-opposed-angular-flows-reduce-the-curvature-but-leave-a-transverse-metric-error.md)。
+- [保存整面上的九个新空间及双标签步骤](notes/2026-12-04-47391422209-moving-the-whole-smyth-annulus-and-two-material-labels-improves-the-signed-ball-tests-and-exposes-an-early-turn.md)。
+- [宽冠真两端新度量的全径曲率界和相应失败整面](notes/2026-12-04-47389762604-a-new-two-ended-wide-metric-passes-its-full-gauss-bound-but-the-complete-surface-still-bends-too-much-near-the-shoulder.md)。
+
 ## 新增结论：物理纬圈、真实周期流与一个共同度量
 
 - [两物理标量场的全角误差控制同一个固定度量](results/R938-two-physical-latitude-fields-and-their-true-periodic-transport-give-one-fixed-metric-with-an-explicit-whole-angle-error.md)：真正交流给零剪切，径向累积误差给显式相对Gram界；截断/双向拼合的真实剪切和末口相位另计。main38f8ea3e，global全文二审。
