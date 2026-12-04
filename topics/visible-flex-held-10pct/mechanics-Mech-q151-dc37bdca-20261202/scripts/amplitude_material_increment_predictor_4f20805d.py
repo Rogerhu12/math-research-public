@@ -30,7 +30,7 @@ def original_start(model, solver, row, index, step, degree, parent_x, seed):
 
 
 def choose_start(a, model, solver, row, index, step, degree, parent_x, parent,
-                 folder, node, contract, seed, execution):
+                 folder, node, contract, seed, rule, source_signature, source_geometry, execution):
     """A progress file always wins over a new numerical predictor."""
     owner = dict(physical_contract=contract, node_contract=node, index=index,
                  degree=degree, phase_step_degrees=step, actual_previous_parent=parent,
@@ -63,6 +63,31 @@ def choose_start(a, model, solver, row, index, step, degree, parent_x, parent,
         # Its original corrector restores the actual iterate and its own history.
         # Neither that record nor its initial-predictor identity is replaced.
         return original_start(model, solver, row, index, step, degree, parent_x, seed)
+
+    # The original work loop can have a signed G3 accumulation before it writes
+    # progress.json. Reconstruct its exact state/rule/layout key before treating
+    # the point as unstarted; the original source reader validates its payload.
+    legacy_predictor, legacy_start = original_start(
+        model, solver, row, index, step, degree, parent_x, seed)
+    layout = source_signature(dict(contract=contract, rule=rule.meta,
+                                   geometry=source_geometry(model)))
+    source_id = source_signature(dict(layout=layout, x=radial.digest(legacy_start), h=model.h))
+    cursor_file = a.out / 'source_fields' / 'G3' / source_id / 'cursor.json'
+    if cursor_file.exists():
+        cursor = json.loads(cursor_file.read_bytes())
+        expected_blocks = 328 if rule.meta['order'] == 3 else 556
+        payload = cursor_file.parent / cursor['file']
+        require(cursor['contract'] == source_id and
+                0 < cursor['blocks'] <= expected_blocks and
+                payload.name == 'source_block_' + str(cursor['blocks']) + '.npz' and
+                radial.sha(payload) == cursor['sha256'],
+                'Invalid source prefix for the already-started original predictor')
+        radial.save(folder / 'material_increment_preserved_source.json',
+            dict(owner=owner, original_projected_start_sha256=radial.digest(legacy_start),
+                 source_contract=source_id, source_cursor=str(cursor_file.relative_to(a.out)),
+                 source_cursor_sha256=radial.sha(cursor_file), completed_blocks=cursor['blocks'],
+                 new_predictor_used=False, existing_source_integrals_repeated=0))
+        return legacy_predictor, legacy_start
 
     previous_degree = parent['degree']
     offset, observable = model.projected_equator(np.deg2rad(previous_degree))
@@ -126,7 +151,7 @@ def adapted_work(history, driver, spec):
         'start = corrector.seed(model, solver, row, predictor)\n').body
     replacement = ast.parse(
         'predictor, start = _material_increment_start(a, model, solver, row, index, '
-        'step, degree, parent_x, parent, folder, node, contract, corrector.seed)\n').body[0]
+        'step, degree, parent_x, parent, folder, node, contract, corrector.seed, rules[0])\n').body[0]
     count = 0
     for item in ast.walk(tree):
         for key, value in ast.iter_fields(item):
@@ -162,7 +187,9 @@ def adapted_work(history, driver, spec):
         adapted_work_ast_sha256=ast_sha(tree),
         replaced_statements=2, controls_corrector_source_gates_unchanged=True)
     environment = dict(history.work.__globals__)
-    environment['_material_increment_start'] = lambda *args: choose_start(*args, execution=execution)
+    environment['_material_increment_start'] = lambda *args: choose_start(
+        *args, source_signature=history.nested.signature,
+        source_geometry=history.sweeps.bank.layout, execution=execution)
     code = compile(ast.fix_missing_locations(tree),
                    history.__file__ + '::material_increment_initial_guess', 'exec')
     exec(code, environment)
