@@ -1,0 +1,67 @@
+{
+  "source_script": "scripts/r938_close_every_spatial_torus_fiber_at_true_arclength_while_moving_the_initial_metric_and_the_entire_periodic_world.py",
+  "source_git_blob": "61bca21b84b8c56b175a9e9eb3afe3257c6334c2",
+  "dependency_blobs": {
+    "scripts/r938_move_the_actual_fibers_of_the_helix_torus_with_periodic_world_bending_fields_and_a_prescribed_macro_chord.py": "cac1a0218f3edd4e7148336e6438c30720a1ee59"
+  },
+  "rho": 0.348,
+  "initial_threefold": 0.012,
+  "work_grid": [
+    13,
+    40,
+    20,
+    0.173
+  ],
+  "training_times": [
+    0.375,
+    0.75,
+    1
+  ],
+  "held_grids": [
+    [
+      41,
+      96,
+      38,
+      0.317
+    ],
+    [
+      59,
+      160,
+      54,
+      0.693
+    ]
+  ],
+  "held_times": [
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "stages": [
+    [
+      0.275,
+      6
+    ],
+    [
+      0.6,
+      8
+    ],
+    [
+      0.995,
+      9
+    ]
+  ],
+  "coefficient_limits": [
+    0.025,
+    0.62,
+    0.25
+  ],
+  "working_radius": 0.324,
+  "curvature_weight": 2.2,
+  "ball_weight": 5,
+  "initial_penalty": 0.45
+}
