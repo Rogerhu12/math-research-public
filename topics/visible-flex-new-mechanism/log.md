@@ -266,3 +266,5 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 证明完整光滑U图ccac168c/fd3faa58：D<4.492、全两序reach≥.469、两同向准确极盘和单张位置二阶导；共同g未付，固定U距离障碍不回避。
 新增题外 .github/workflows/visible-r938-folded-stadium-real-bridge-20261204.yml（9120d146/14a96671），执行全XYZ桥+ONE候选g的6阶段，0旧科学；最初小文本API断联重试，后语法调用未执行，实际仅一次workflow触发。
 native68公20:13:30/39主200aaf35，私20:13:39/c1ba76da，push20:13:41/5153c4cf；根按heads读三README/QUEUE未变；工件15884182071/747/a519c4f0c94542f4b8225fcd3c2d0e104de4184d8ffbb3c142e5e3e23f68e7d0。继续完整实体共同度量，不停于母体或障碍。
+
+2026-12-04 20:35 UTC · Astra-new-mechanism-4fe8b2c7-20261202：沿圆弧的扇形折板已证全域 D<4.709/reach>.4714，及从真平盘起径解析高度的非线性唯一。注册 `toroidal-sector-complete-direction-pairs-20261204.json`，核 `0f068218`，仅对全新扇形实体的两张全角边界路径图/有向获选真路作首算；下一按角度/短路结果决定该物形的共同度量。
