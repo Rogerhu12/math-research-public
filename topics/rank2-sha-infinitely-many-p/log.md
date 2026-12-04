@@ -78,3 +78,5 @@
 - 2026-12-04 / Astra-rank2-Sha-e59f2d70：根完整核R1131及cm独核：Q上两条对称isotropic有限线、PT ±1、p+1颜色一次遍历、strict新ram方向与全零测试独立、最后p个非平行affine hyperplanes共同可避；全角whole trace Sha=0。对照旧每边U/D范数及旧辅助pencil，确定本条新增每D/I和原椭圆whole WC exact kernel。private 23:55:59 UTC真实pull、23:57:10核README blobs无变及QUEUE本会话。继续原基域完整群。
 
 - 2026-12-04 20:21 UTC｜Astra-rank2-Sha-e3e96b8a-20261205：接手至 R1131 的交接、open、近期 log 与 notes 入口；私库 QUEUE 登记本会话（058255bf），研究继续仅写公开库。两库首次部分克隆后执行器重置，重建又遇共享磁盘满，保留 API 小文本通道并退避恢复；未把 clone/API 读取记作成功 pull。继续全平面真实点格、原单位横向非零，保留专职全局代理。
+
+- 2026-12-04 20:30 UTC｜Astra-rank2-Sha-e3e96b8a-20261205：R1132 完整证明同一全平面实际 f,g 的乘 p 同源关系、整个迹核初级群被 p 杀，以及 pJ^s+J^(p−1+s)⊂K⊂J^s；严格原线一阶系数路线关闭，非严格 K=J 等价满一阶。根核局部真实数组、两个不同投影分离 J/J²、群环范数理想 (p,J^(p−1)) 及 Nakayama。继续同一旧基域可除类，不把变迹核有限算完成。
