@@ -83,6 +83,28 @@ def main():
             rad=W.axis.p(sg)
             outrow['primary_without_mirror_correction']=prior.read(W.last_base,np.column_stack((np.ones(len(sg)),rad)),sg,ug,op['r'])
             outrow['mirror_readout']=W.readout
+            axis_jets=W.jets(sg,np.array([0.,np.pi/2]))
+            target_K=-W.axis.p(sg,nu=2)/rad
+            band=(sg<W.cut)|(sg>W.L-W.cut)
+            axis_report={}
+            for label,T in [('raw',axis_jets),('compressed',prior.clip(axis_jets,op['clip_start'],float(Q(op['D_upper']))/2)[0])]:
+                N=np.cross(T[2],T[1]);area=np.linalg.norm(N,axis=-1);N/=np.maximum(area,1.e-100)[...,None]
+                first=np.stack([np.sum(T[i]*T[j],axis=-1) for i,j in ((1,1),(1,2),(2,1),(2,2))],axis=-1).reshape(len(sg),2,2,2)
+                h=np.stack([np.sum(T[i]*N,axis=-1) for i in (3,4,4,5)],axis=-1).reshape(len(sg),2,2,2)
+                Kact=np.linalg.det(h)/np.maximum(area**2,1.e-100)
+                mer=h[:,:,0,0]/np.maximum(first[:,:,0,0],1.e-100)
+                scale=np.column_stack([np.ones(len(sg)),rad])
+                norm=first/scale[:,None,:,None]/scale[:,None,None,:]
+                error=np.max(abs(np.linalg.eigvalsh(norm)-1),axis=-1)
+                axis_report[label]={}
+                for tag,ix in [('two_corner_bands',band),('central_mirrors',~band)]:
+                    axis_report[label][tag]=dict(stations=int(np.sum(ix)),
+                        maximum_relative_Gram_by_axis=error[ix].max(axis=0).tolist(),
+                        maximum_Gauss_minus_fixed_K_by_axis=np.abs(Kact[ix]-target_K[ix,None]).max(axis=0).tolist(),
+                        incompatible_axial_signs_when_target_K_positive=int(np.sum((target_K[ix]>1.e-6)&(mer[ix,0]*mer[ix,1]<0))),
+                        minimum_axis_area=float(np.min(area[ix])))
+            outrow['actual_axial_geometry_after_corner_compatibility']=axis_report
+
             peaks=[]
             for name,compressed in [('raw_middle',False),('bounded_middle',True)]:
                 item=outrow[name]['curvature']
