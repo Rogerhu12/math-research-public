@@ -131,21 +131,32 @@ def main():
             if key not in previous_sources:
                 first=next((v for k,v in previous_sources.items() if k[0]==r),None)
                 src=hull.ConvexSource(old,u,r,tau,o['entrance_turn'],o,first);previous_sources[key]=src
+                if first is None:
+                    src.center_file=parent.save_npz(out,'ordered-wide-support-centers-%d.npz'%radius_id,
+                        C=src.centers,original_u=u,N=np.stack([q.normal for q in src.rims]),radius=r,turn=o['entrance_turn'])
+                else:src.center_file=first.center_file
             else:src=previous_sources[key]
             Z=src.position(old,width,o['support_modes'],o)
             row=dict(kind='complete_support_source',index=num,auxiliary_radius=str(rq),temperature=tau,
-                extension_width=width,support=dict(src.sr))
+                extension_width=width,support=dict(src.sr),center_data=src.center_file)
             score=trial(Z,row)
             if score is not None:
                 pure.append((score,num,Z))
                 if row['complete_graph']['graph'] and row['complete_graph']['within_ball']:admitted.append((score,num,Z))
         if pure:
             pure.sort(key=lambda z:z[0]);_,j,best=pure[0]
-            doc['best_pure_for_comparison']=archive(best,'best-complete-direct-rolling-center-world');save()
+            doc['best_pure_for_comparison']=archive(best,'best-complete-direct-rolling-center-world')
+            doc['best_pure_index']=j
+            try:
+                _,_,dk=canonical_clock(best,o['clock_base_angles']);doc['best_pure_clock']=dk
+                zg,_,_=actual(best,2);doc['best_pure_independent']=zg
+            except (ArithmeticError,ValueError,np.linalg.LinAlgError,FloatingPointError) as exc:
+                doc['unresolved_pure_refinement']=repr(exc)
+            save()
             for baseidx,rank,rate in o['hull_mix']:
                 base=(low,old)[baseidx];_,number,raw=pure[min(rank,len(pure)-1)]
                 Z=bound.Position(base.x,L,base.nodes+rate*(raw.nodes-base.nodes))
-                Z.nodes[[0,-1]]=base.nodes[[0,-1]]  # already identical differences
+                if not np.array_equal(Z.nodes[[0,-1]],base.nodes[[0,-1]]):raise ValueError('Mixed hard traces changed')
                 row=dict(kind='physical_interpolation',base=baseidx,pure_index=number,fraction=rate)
                 score=trial(Z,row)
                 if score is not None and row['complete_graph']['graph'] and row['complete_graph']['within_ball']:
