@@ -1,0 +1,32 @@
+{
+  "operators": {
+    "amplitude_H060_three_phase_fields_legacy_work_4f20805d.py": "d48fa3bf6a736a80b8565d65bbf576b6c95c06600533b891657914937459510f",
+    "amplitude_canonical_reverse_phase_inputs_4f20805d.py": "311279b09916a917e156ef388f7de75b2e424f1ab1dbbe0e086314fb5bdf7422",
+    "amplitude_canonical_reverse_legacy_virtual_work_4f20805d.py": "993ad367540f4122adf1bb4358ad9db939f9d17ada6682acd05d528c13b9b1a7",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "amplitude_H060_five_half_amplitude_L3_inputs_4f20805d.py": "f5269519ac61d86b7a708021bf2dc4e1a0989dcef3f728e844d54c0347aaac02",
+    "amplitude_H060_half_fields_joint_material_work_4f20805d.py": "d0b23bf89779ed8702741389fd7d7876f828ce5221fa145c96a49b6dcffc1600",
+    "amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070"
+  },
+  "field_plan": [
+    "parameters/amplitude_H060_three_phase_original_legacy_work_inputs_4f20805d.json",
+    "f343f1183b1a5eae16d0411682c03a3634d9192f1d759028a327c641b8baa807"
+  ],
+  "history_plan": [
+    "parameters/amplitude_H060_actual_canonical_F5_history_step5_4f20805d.json",
+    "49510ef671aed6b9d28b7ea6bc2536d28fd287043aac6abae3bd87ccc848e2e7"
+  ],
+  "archived_frame": [
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+  ],
+  "prefix": {
+    "directory": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume",
+    "manifest_sha256": "a3de7b0c2c8925178da4f990561fe7ca7f45a65ac7a6a844de6ca4dcf51d2742",
+    "source_sha": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
+    "summary_sha256": "0f804f0e2dadca10c10acb9934fed5f66a425caa703620f1bbe897a2556ccf38"
+  },
+  "scope": "Three existing positive-amplitude equilibria, S fixed and C free at each outgoing azimuth; only the 15 legacy virtual-work components and reproducibility probes are integrated."
+}

@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H060-outgoing-first-three-actual-phase-fields-legacy-virtual-work",
+      "script": "amplitude_H060_three_phase_fields_legacy_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_three_phase_fields_legacy_work_4f20805d.json",
+        "--plan-sha",
+        "997fe9e7aa4c5e49e4811ee4f361d8b20be553c7e7c479d0c0f2f5feb7525915",
+        "--minutes",
+        "266"
+      ]
+    }
+  ]
+}
