@@ -12,7 +12,7 @@ concurrency:
 jobs:
   synchronize:
     runs-on: ubuntu-24.04-arm
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Actual sparse clones, pulls, and rules comparison
         env:
@@ -21,7 +21,7 @@ jobs:
           PYTHONUNBUFFERED: '1'
         run: |
           python - <<'PY'
-          import datetime,json,os,subprocess
+          import datetime,json,os,subprocess,time
           from pathlib import Path
           topic='topics/serre-uniformity'
           expected={
@@ -29,17 +29,19 @@ jobs:
             'math-research-public':{'README.md':'b9484a599d60e395cafa7258690df32bca330fc2',
               topic+'/README.md':'5d7d672bf7ce466dde46de694d87d1a0b1d36b63'}}
           env=dict(os.environ)
-          env.update(GIT_CONFIG_COUNT='4',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',
+          env.update(GIT_CONFIG_COUNT='6',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',
             GIT_CONFIG_KEY_1='credential.helper',
             GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',
             GIT_CONFIG_KEY_2='gc.auto',GIT_CONFIG_VALUE_2='0',
-            GIT_CONFIG_KEY_3='maintenance.auto',GIT_CONFIG_VALUE_3='false',GIT_TERMINAL_PROMPT='0')
+            GIT_CONFIG_KEY_3='maintenance.auto',GIT_CONFIG_VALUE_3='false',
+            GIT_CONFIG_KEY_4='http.version',GIT_CONFIG_VALUE_4='HTTP/1.1',
+            GIT_CONFIG_KEY_5='fetch.negotiationAlgorithm',GIT_CONFIG_VALUE_5='skipping',GIT_TERMINAL_PROMPT='0')
           base=Path(os.environ['RUNNER_TEMP'])/('serre-c19f8e22-'+os.environ['GITHUB_RUN_ID'])
           base.mkdir()
           receipt={'session':'Astra-serre-c19f8e22-20261205','run':os.environ['GITHUB_RUN_ID'],
             'scientific_evaluations':0,'repositories':[]}
           def git(cwd,*args):
-            p=subprocess.run(['git',*args],cwd=cwd,env=env,text=True,capture_output=True,timeout=120)
+            p=subprocess.run(['git',*args],cwd=cwd,env=env,text=True,capture_output=True,timeout=240)
             if p.returncode:
               err=p.stderr.replace(env.get('MR_TOKEN') or 'NO_TOKEN','<redacted>')
               raise RuntimeError('git '+args[0]+': '+err[-1200:])
@@ -54,7 +56,14 @@ jobs:
               git(path,'sparse-checkout','set','--no-cone',*paths)
               git(path,'checkout','main')
               before=git(path,'rev-parse','HEAD')
-              git(path,'pull','--rebase','--no-autostash','--no-tags','origin','main')
+              print('START_ACTUAL_PULL '+name,flush=True)
+              for attempt in range(3):
+                try:
+                  git(path,'pull','--depth=1','--rebase','--no-autostash','--no-tags','origin','main')
+                  break
+                except (RuntimeError,subprocess.TimeoutExpired):
+                  if attempt==2: raise
+                  time.sleep(5*(attempt+1))
               after=git(path,'rev-parse','HEAD')
               actual={f:git(path,'rev-parse','HEAD:'+f) for f in blobs}
               row={'repository':name,'before':before,'after_actual_pull':after,'readme_blobs':actual,
