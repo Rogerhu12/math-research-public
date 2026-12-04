@@ -78,7 +78,7 @@ def main():
             for op in o['schedules']:
                 base,record,path=test(z)
                 V=[step.add(w,g,z,L) for w,g in zip(W0,C)]
-                d,diag=step.direction(V,C,path,L,small,r,op,bw);win=base;chosen=0.
+                d,diag=step.direction(V,C,path,L,small,r,H/5,op,bw);win=base;chosen=0.
                 diag.update(initial_score=base,trials=[])
                 for amp in o['amplitudes']:
                     val,rep,_=test(z+amp*d);diag['trials'].append(dict(amplitude=amp,score=val,**rep))
