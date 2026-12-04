@@ -1,0 +1,75 @@
+{
+  "original_plan": "parameters/contact_H040_two_sync_measured_phase_force_face_rho_4f20805d.json",
+  "target": "h040-compliant-sync-23",
+  "actual_source": {
+    "run": "47299891983",
+    "case": "contact-H040-two-sync-six-real-fields-material-phase-source-and-force",
+    "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+    "job_id": 144928568414,
+    "receipt_path": "results/runs/47299891983/extension-1-contact-H040-two-sync-six-real-fields-material-phase-source-and-force/run.json",
+    "receipt_sha256": "138d52443c5b5a20eb6f4b3e945b03be6537cca16a45e5949297e96dc58f9f27",
+    "artifact_id": 15846945020,
+    "zip_sha256": "ca02442d6fb343343b2fb5e7e77d323b2c30bf93030bd47185308a64f5ebdf7f",
+    "zip_bytes": 9316640,
+    "producer_solver_step": "failure",
+    "producer_sha256": "8fce3867001bf5d74593b4085f037a405bd3b15e0a110baef83df47ab2159476",
+    "original_plan_sha256": "49982f7486ed03071e6eb2061a868a6f5eaad667e169057e244120c2c47da081",
+    "summary_sha256": "2cc7c8f3857e8f661db871f345973b66002c17fec9059ca9b065f54d29ac65ec",
+    "frames_sha256": "5741bb349050fb2c886bb79960cd8a0179da38cf222f83ac13ee8510bdce44b0",
+    "tiles_sha256": "4a1c0c41265ddc984ed3accf9b3ca31f62bd15311f1b1bf20300bb2a1659e0d7",
+    "target_initial_sha256": "e4351d8429e83b1a1de847952dcfe58dceba13b67bd681145035b1b59d3229c5",
+    "pointer_sha256": null,
+    "endpoint_sha256": null
+  },
+  "implementations": {
+    "contact_selected_phase_gradient_polish_4f20805d.py": "f839c8f0f5b6862129a03ce8fc9dd9fecb33ff8f861861de8e0fadc3ddbac182",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_H040_soft_sync115_actual_G5_state_4f20805d.py": "011e79f644fa26c2371c4c26ba7ee33cef9aec48914b8d5eca0e9c323ccec459",
+    "contact_measured_phase_frame_equivalence_4f20805d.py": "367f5ea733de64713fda0c430702905297d5ebf7b4c5d6d9eaf8aff4e42889c5",
+    "contact_H060_measured_phase_gradient_polish_4f20805d.py": "c8365c25bc6dfff0c9561913ed6f2a51511272c36d868acf77563681a1c94db1",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba"
+  },
+  "start_kind": "actual accepted source G5 displacement and two measured independent finger travels",
+  "start": {
+    "shell_gradient_sha256": "f2f102fb84ab73a7cf7360a250b4e2e14e4a2a86530b0fafd7c9249589b5e321",
+    "state_sha256": "626dd97127f8cee74b715a08bf5a21f3b1c2d381b132b417bca8bc7de224019f",
+    "projected_inf": 0.5221752115517072,
+    "projected_l2": 1.036213000744592
+  },
+  "scope": "H040 compliant synchronous outgoing 115 degrees, original seven pose constraints and two spring travel coordinates. Resume the signed G5 field after its time budget and independently retain the G5 material, peak, and stability checks at the resulting displacement.",
+  "measured_budget": {
+    "run": "47344338146",
+    "case": "contact-H040-soft-sync-out115-true-phase-G5-force-continuation",
+    "source_sha": "55ad21f3f689962510d3133f7fd8ab5918cf2b84",
+    "receipt_path": "results/runs/47344338146/extension-1-contact-H040-soft-sync-out115-true-phase-G5-force-continuation/run.json",
+    "producer_sha256": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "receipt_sha256": "1b1c911947fadcec0329ea60a8b3c7ef5a0804e57ec02425e0a4b5c6d16aa33b",
+    "producer_solver_step": "failure",
+    "plan_sha256": "73e74aa0d84f83e315435dc7052f341a263a765f20702df75ea47f342d1b8ce9",
+    "job_id": 145080095688,
+    "artifact_id": 15871341655,
+    "zip_bytes": 9312142,
+    "zip_sha256": "eef5f75ee4eebd04e471ce7dac66fe873a609d3848efaa51ea8265dc25abb069",
+    "pointer_sha256": "8ecc258f154e8f39ba1e01468288b66bf72d2be284593cd3d71de6b8f9f86322",
+    "state_sha256": "626dd97127f8cee74b715a08bf5a21f3b1c2d381b132b417bca8bc7de224019f",
+    "shell_gradient_sha256": "f2f102fb84ab73a7cf7360a250b4e2e14e4a2a86530b0fafd7c9249589b5e321",
+    "model": {
+      "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+      "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    },
+    "members": {
+      "frames.json": "5741bb349050fb2c886bb79960cd8a0179da38cf222f83ac13ee8510bdce44b0",
+      "single_force_progress.json": "e25a982d5f037c232019e92277e2d462ce538aa376881ccc0ec0db5796a12062",
+      "failure_small.json": "09f312778c44d7b9f7e3cd135a275dd01aa9ebe885b4e4e1209ed90344d30be0",
+      "fields/h040-compliant-sync-23/initial.json": "e4351d8429e83b1a1de847952dcfe58dceba13b67bd681145035b1b59d3229c5",
+      "fields/h040-compliant-sync-23/progress.json": "8ecc258f154e8f39ba1e01468288b66bf72d2be284593cd3d71de6b8f9f86322",
+      "fields/h040-compliant-sync-23/states/626dd97127f8cee74b715a08bf5a21f3b1c2d381b132b417bca8bc7de224019f.npz": "626dd97127f8cee74b715a08bf5a21f3b1c2d381b132b417bca8bc7de224019f",
+      "fields/h040-compliant-sync-23/saved_g5_4285ba40acd9b005c4ade3976a94c9716cd37eb3aef96f509ada05888d2571a5.npz": "704983a3a224117c5db66328efe8adf9af84c6f6dede9e3259f490821bda3963"
+    }
+  }
+}

@@ -1,63 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 133: continue actual H080 and H020 free-phase states; restore two signed W1 documents for the H010 physical chord; verify the actual 60-degree state in the complete material space; continue actual H020 hand data, refine only H080 fingertip integration, and correct the H040 M12 frozen-source import order. D150 already runs independently in extension 132. Accepted source states are reused.",
+  "purpose": "Extension 134: at fixed positive H150 wall, locate the actual 45-degree released-force minimum and both flanks in the complete material space; resume the original measured H080 soft synchronous 45-degree precursor and H040 soft synchronous outgoing 115-degree state. All accepted predecessor fields remain reused.",
   "jobs": [
     {
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_soft_sync115_true_G5_budget_continuation_4f20805d.json",
+        "--plan-sha256",
+        "ff4ff7f901b4a05d93d1af48762140c3987d7fcb3194ef74774e466c6719ca52",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "{task}/parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
-        "--plan-sha256",
-        "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "8500",
-        "--tile-rings",
-        "4",
-        "--source-checkpoint",
-        "{task}/parameters/contact_H020_soft_out295_saved_K20_gradient_4f20805d.json",
-        "--source-checkpoint-sha256",
-        "e863ee6b5733c1f2014fc38031fee6d42f2ce91a72b6c221ce3bfe5a9338ead7"
-      ],
-      "name": "contact-H020-soft-out295-K20-actual-signed-G5-gradient-and-secants",
-      "script": "contact_H020_soft_out295_signed_full_gradient_4f20805d.py"
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed75_M12_delayed_frozen_source_4f20805d.json",
-        "--plan-sha256",
-        "9d270c3e56f998c6da9a97cd1bc56858aaafdcf3551309c42ec74147a8f33047",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
         "--tile-rings",
         "4",
         "--kernel-cache-mib",
-        "7500"
+        "7500",
+        "--minutes",
+        "270"
       ],
-      "name": "contact-H040-fixed-free75-M12-signed-six-before-streamed-G5",
-      "script": "contact_H040_fixed75_M12_after_signed_source_binding_4f20805d.py"
+      "name": "contact-H040-soft-sync-out115-continue-signed-G5-and-two-fingers",
+      "script": "contact_H040_soft_sync115_actual_G5_state_4f20805d.py"
     },
     {
-      "name": "contact-H080-fixed-free-out50-true-material-633-finer-fingertips",
-      "script": "contact_H080_fixed_free50_phase_finer_fingers_4f20805d.py",
+      "name": "contact-H080-soft-sync-actual-held45-from-final-measured-G5-state",
+      "script": "contact_H080_soft_sync45_measured_phase_continue_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_sync45_actual_measured_phase_resume_4f20805d.json",
         "--plan-sha256",
-        "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f",
+        "6bd4f33fdbb77c3a0048647597d7252a87222ea16ac4321c54bd82e10592e5e9",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -73,26 +47,8 @@
       ]
     },
     {
-      "name": "H010-actual-two-space-chord-with-signed-W1-documents",
-      "script": "amplitude_H010_two_space_chord_from_signed_W1_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--plan",
-        "parameters/amplitude_H010_two_space_chord_signed_W1_4f20805d.json",
-        "--plan-sha",
-        "acf99b775059ddca4cc33deae64334ad2e802042900a07829d42163bab73eccd",
-        "--out",
-        "{out}",
-        "--minutes",
-        "264"
-      ]
-    },
-    {
-      "name": "H020-actual-40deg-iteration29-material-history-continue",
-      "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+      "name": "fold-a45-fixed-positive-wall-actual-force-minimum-and-flanks-at-M9-plus24",
+      "script": "fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -100,54 +56,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H020_actual_history_from_40deg_iteration29_4f20805d.json",
-        "--plan-sha",
-        "b3aa0734b0538c00aa920124a50ff472b00ee165ee9759ea1016933fa564dafb",
+        "--request",
+        "parameters/fold_a45_actual_positive_wall_force_minimum_4f20805d.json",
+        "--request-sha",
+        "cf309d4bf78d6f925be7742e2c3a904ad9be2ec4686ce49cf7a4f9545fc00af9",
         "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47339909482/1/H020-actual-phase-history-saved-prefix-material-increment/15867713618/af0c35825b0a5b1e6f411d10bf73346dd25b131742c67afa5690c93b420fe079"
-      ]
-    },
-    {
-      "name": "H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
-      "script": "amplitude_H080_outgoing45_actual_zero_face_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H080_outgoing45_actual_zero_face_4f20805d.json",
-        "--plan-sha",
-        "681fb33bc952b4c9b3379bddaf17191dd245f3230cb197751bfef51a74ed0e18",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "fold-a60-original48-actual-chord-field-in-24-material-directions",
-      "script": "fold_a60_joint_material_source_bridge_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/fold_a60_actual_signed_chord_in_24_materials_4f20805d.json",
-        "--plan-sha",
-        "67d7ef50ba1e0df0fe60079252155b6f4df2ca7cfa2a401dc3d6b2e04793e48f",
-        "--minutes",
-        "267"
+        "270"
       ]
     }
   ]

@@ -21462,6 +21462,12 @@
       "old_run_json_changed": false,
       "identical_prior_png_bytes_preserved": true,
       "current_task_directory_links_only": true
+    },
+    "fixed_positive_wall_and_actual_hand_budget_continuations_134": {
+      "request_sha256": "7526f0e73511c0789945fe3fa5a95be3848bfb2d98745e2a469fb47410994f7d",
+      "provenance_file": "results/source_receipts/public_batch_134_inputs_4f20805d.json",
+      "provenance_sha256": "6a20de9fcf72a51db882ef18c4530f75b3bf9c40c74251ad554a04e9f5c8220d",
+      "provenance_bytes": 3572
     }
   }
 }

@@ -1,0 +1,38 @@
+{
+  "physical_request": [
+    "parameters/fold_a45_original48_material_center_measured_producer_sources_4f20805d.json",
+    "7e290818a55d9ce96230213a41b108ba44677fabcd58650327bced39095c5c07"
+  ],
+  "actual": {
+    "producer": "47342392457/1/fold-a45-original48-measured-material-center-parent-source-replay/15870628141/ad5441f8ecb1bd4cf2e9491bf9bab1eee3cc7bc4478f22f200a085f498ef3513",
+    "entry_sha256": "c560b09d275051f7bef0d2f6972baf0a21c44a31de214d4b397f2d6ae1410352",
+    "source_sha": "63e2a30f1776e89230f56517629ea8070e0da73b",
+    "manifest_sha256": "ec0bde6ed1c8682d0a6b3521df64693e914c38968b488473aaf1e69edc7c2063",
+    "physical_contract": "81fe123cfc6ee6f5a7dbe7c32da091fb2538d73859b55dcfa09ed57fed15b2c3",
+    "checkpoint": "states/edc25ed7ef2462c0d4d96a3979c652908482fec761bb362a0fdde7c3b46f675a.npz",
+    "checkpoint_sha256": "edc25ed7ef2462c0d4d96a3979c652908482fec761bb362a0fdde7c3b46f675a",
+    "x_sha256": "82fa7086f8e9f0913525262b8a0becac3c2314040830f38cb46b0477cf1e5bde",
+    "h_mm": 0.008486144113888278,
+    "C_mm": 8.264806296365467,
+    "index_sha256": {
+      "full_section": "bb518cb3de41e7fc7ed5c376e2b1c06e9e300760522149b9de5c96677589f665",
+      "directional_derivatives": "6477981706f6d353a48a47c86f0bab9c556e57c2bf9e56823133fb8a757d5c93"
+    }
+  },
+  "operators": {
+    "scripts/fold_a45_fixed_wall_material_inputs_4f20805d.py": "9795958eccc93ec10c4b3164a238bfbc35986a52c72139a86dafe05f92f1e365",
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_derivatives_4f20805d.py": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_a60_original48_actual_M7_to_M9_center_4f20805d.py": "40941c095db9dba3118702dfa4dcf34aba8bd45b95328ba591ab5487bc110f3b",
+    "scripts/fold_center_a45_original48_verified_producer_sources_4f20805d.py": "c560b09d275051f7bef0d2f6972baf0a21c44a31de214d4b397f2d6ae1410352",
+    "scripts/fold_center_original48_measured_a45_material_4f20805d.py": "1eb5d730b68d059e3434f7ee1e842f3addbad345420ae6804bd4a164480899d0",
+    "scripts/fold_center_original48_active_material_parents_4f20805d.py": "3ccd2ce40178f2a488f88fe6ed7b0d74ce5432d148bb9676472254754bf80efe",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "scripts/amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "q151-measured-h080-soft-synchronous-held-pre-release-source",
+  "source": {
+    "run": "47336326796",
+    "case": "contact-H080-soft-sync-seven-real-fields-phase-force-and-prerelease",
+    "source_sha": "b7d451055ac8c184bf4db94b86eb1b6a49c23a48",
+    "receipt_path": "results/runs/47336326796/extension-1-contact-H080-soft-sync-seven-real-fields-phase-force-and-prerelease/run.json",
+    "receipt_sha256": "07a892839a12c34de198f40610821ce6179ef9bb0f9c4ce014e7c0e27469fec6",
+    "producer_sha256": "f49af0bc3e1923be66d8e5f5facb6b29553cb39c7c8fbff5c34ae6e716979b4d",
+    "plan_sha256": "f8c4640602875cb06ae1c40e0045294a569747c703d935eddb82e8a48e51e0fc",
+    "producer_solver_step": "failure",
+    "job_id": 145052596535,
+    "artifact_id": 15865099067,
+    "zip_sha256": "21e62af1837cc00e3ccac163172c04c0e542c4d1284134be0e71ff82e746fad4",
+    "zip_bytes": 6349169,
+    "state_sha256": "2d4da7a5ab6859b998caccc2a12e17fc0bc706ba2d645edc4850c3a6ea398a28",
+    "x_sha256": "a3ae030056df8995135182932b36625069acd30d4fb1f3cce16e087525c6eb1c",
+    "d_sha256": "b408a985bffead13cf65a9bfb7de8368c97ab17f2c41379aa57ef321b0e69f41",
+    "members": {
+      "phase_work_summary.json": "3d467dec8aa3c741040c05fac98f1a24b0fceef9e94686d29e07f538cbcfef40",
+      "failure_small.json": "3161f8757aa4c45ce11b58cad513bc55c44607212ccb33f7bbee824d48b2fa8a",
+      "frame.json": "a36223dbcb52b0cf69840bd4696c4218ad2a084ddd59f7b1c687c2c731bcdc3f",
+      "fields/source-45/source_at_same_state.json": "0dc0615ba01491c8e7f495fd69c6ebb95c5d7c072ee4766fbe4aaf07f8b05a56",
+      "fields/source-45/progress.json": "0ee57658ba4fb3510fd0d13f2df8c5bd1c24a01505f98031a97fdf94c5de8580",
+      "fields/source-45/states/2d4da7a5ab6859b998caccc2a12e17fc0bc706ba2d645edc4850c3a6ea398a28.npz": "2d4da7a5ab6859b998caccc2a12e17fc0bc706ba2d645edc4850c3a6ea398a28",
+      "fields/native-18/terminal.json": "8ebe1727a93f9ce93c9750bbc72431fd89afd3913ccabd402dfd93096d57be3a",
+      "fields/native-18/spectrum.json": "5b20afdfa56bb07e90a7dbba8c8223ec359f3ee874671c8071d3aa6ab5130659"
+    }
+  },
+  "geometry_capture": {
+    "run": "47350839421",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+    "producer_solver_step": "success",
+    "producer_sha256": "56c7f2a5ca97b805a13eeae7052c968a527e52227f44a64cb6fdd788ef529b7d",
+    "artifact_id": 15857421710,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "zip_bytes": 86712983,
+    "members": {
+      "captured_native/capture.json": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+    }
+  },
+  "native": {
+    "run": "46926975423",
+    "case": "contact-h080-compliant-sync-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+    "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+    "artifact_id": 15734418475,
+    "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+    "zip_bytes": 1349631
+  },
+  "native_cycle_sha256": "62d531a9c96b2d5463ea2d603a50e8846264e5c0fc8324bd9f46ed652cef037e",
+  "implementations": {
+    "contact_F15_30deg_fine_4f20805d.py": "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73",
+    "contact_H080_fixed_free50_phase_parent_4f20805d.py": "c32f47523c183f0a6ff387269d144b92b6b270e9bd4490bec4a4b2903161e87a",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_thin_compliant_history_K12_signed_4f20805d.py": "f82cf417ae39dccaf3158b5480c3bb3c20b86eeef052ea4acbf086470531470e",
+    "contact_source_path_inputs_4f20805d.py": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7",
+    "contact_H060_measured_phase_gradient_polish_4f20805d.py": "c8365c25bc6dfff0c9561913ed6f2a51511272c36d868acf77563681a1c94db1",
+    "contact_H080_soft_sync45_measured_phase_continue_4f20805d.py": "dfcb07e8e1dc67bd8e5f6d04c42cca330d0f00ac5e1896d3cc3b8d1e06d6139a"
+  },
+  "scope": "Continue only the actual 45-degree held precursor on the seven original physical controls and two moving fingertips. Preserve the signed 639/632 shell frame. Bind the stored G5 derivative on the originally corrected held shape and evaluate the distinct last accepted shape once. The completed outgoing 90-degree phase equilibrium, the other five native measurements and both earlier releases remain recorded by the prior producer."
+}
