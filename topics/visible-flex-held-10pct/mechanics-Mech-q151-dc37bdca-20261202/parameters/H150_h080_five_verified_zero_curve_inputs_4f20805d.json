@@ -1,0 +1,36 @@
+{
+  "h_mm": 0.8,
+  "case_label": "H150_h080",
+  "output_stem": "H150_h080_L2_125_actual_zero_connections_4f20805d",
+  "positive_csv": {
+    "path": "results/H150_h080_L2_120_positive_fixed_amplitudes.csv",
+    "bytes": 62202,
+    "sha256": "7bc11d3031147deb211951ac5c36d09659f2987046a23b49a9f3b993372d3a26"
+  },
+  "positive_summary": {
+    "path": "results/H150_h080_L2_120_positive_fixed_amplitudes.json",
+    "bytes": 4186,
+    "sha256": "fd326261d3e1f0552af772fb32c33f475a52cc41282ad8f5e05a0cacc135b381"
+  },
+  "terminal_manifest": {
+    "path": "results/runs/47307763421/extension-1-H150-h080-five-actual-i23-to-own-signed-zero/run.json",
+    "bytes": 20881,
+    "sha256": "a54928869356714c4b62cbbe14f15c3c84ebfd4ffc519d413c3da9d6bf06ae34"
+  },
+  "terminal_plan": {
+    "path": "parameters/amplitude_H150_h080_actual_five_terminal_i23_4f20805d.json",
+    "bytes": 6543,
+    "sha256": "b3700fec37f42da3ae16a08869a12c9e2ac7d2d09206fc878620582a9f8ec833"
+  },
+  "terminal_index": {
+    "path": "results/runs/47307763421/extension-1-H150-h080-five-actual-i23-to-own-signed-zero/output/terminal_connections.json",
+    "bytes": 3679,
+    "sha256": "60f387818445aef2d329a7d2463286d6a4899a84763be542de6e53b7200953fa"
+  },
+  "terminal_producer": {
+    "run": 47307763421,
+    "case": "H150-h080-five-actual-i23-to-own-signed-zero",
+    "source_sha": "19df9197f2969b4d5c49a10fda0987bb714a2db1",
+    "entry_sha256": "250273ced2ce4081d34da6e0ac86565cb33573fe1a98d3db6e7f3d9d67d81641"
+  }
+}

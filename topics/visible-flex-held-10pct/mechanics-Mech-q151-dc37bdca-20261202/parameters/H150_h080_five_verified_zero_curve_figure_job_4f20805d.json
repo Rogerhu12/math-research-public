@@ -1,0 +1,18 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h080-draw-five-joined-125-control-energy-paths",
+      "script": "plot_H150_measured_full_to_zero_paths_4f20805d.py",
+      "args": [
+        "--table",
+        "{task}/results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
+        "--summary",
+        "{task}/results/H150_h080_L2_125_actual_zero_connections_4f20805d.json",
+        "--summary-sha",
+        "b8d89ff0677b33e9101a75277d3df5ed15b303be979c7c9049045b20c92fbd56",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "h_mm": 0.1,
+  "case_label": "H150_h010",
+  "output_stem": "H150_h010_L2_125_actual_zero_connections_4f20805d",
+  "positive_csv": {
+    "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes.csv",
+    "bytes": 63748,
+    "sha256": "6737d1f371a7cf7db49a351a475d0ee33f3a9cc87aace5a7b1fdb87b5068d7bd"
+  },
+  "positive_summary": {
+    "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes.json",
+    "bytes": 4234,
+    "sha256": "733ed3bc0b83fa781c8bdd0f6217ff6afd77149c018a7334be9015a3075140c0"
+  },
+  "terminal_manifest": {
+    "path": "results/runs/47294168700/extension-1-H150-h010-five-terminal-connections-from-actual-a60-step8/run.json",
+    "bytes": 22510,
+    "sha256": "76474d6109489ec8f37af3e3c7163efc549c82cabad6ff0030498fc1bc63d8b1"
+  },
+  "terminal_plan": {
+    "path": "parameters/amplitude_H150_h010_five_actual_i23_terminal_connections_4f20805d.json",
+    "bytes": 6577,
+    "sha256": "471d28ce8cae2ee827f77872f41afff5b8158e3287ea93b0a09a957f68c786c0"
+  },
+  "terminal_index": {
+    "path": "results/runs/47294168700/extension-1-H150-h010-five-terminal-connections-from-actual-a60-step8/output/terminal_connections.json",
+    "bytes": 3683,
+    "sha256": "4c59f552528075fab3d98f2ae6d4bf8848f72802e6b6d4f014370ee4c1aac3b9"
+  },
+  "terminal_producer": {
+    "run": 47294168700,
+    "case": "H150-h010-five-terminal-connections-from-actual-a60-step8",
+    "source_sha": "1f5a574c23230a802c989980e12a6e7db205b2f1",
+    "entry_sha256": "250273ced2ce4081d34da6e0ac86565cb33573fe1a98d3db6e7f3d9d67d81641"
+  }
+}

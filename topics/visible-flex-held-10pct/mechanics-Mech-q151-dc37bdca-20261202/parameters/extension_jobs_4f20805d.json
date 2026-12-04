@@ -1,93 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Resume the four actual run-107 canonical material histories after correcting a read-only NumPy list conversion in the harmonic observer. Reuse the verified native frame, every existing accepted and unfinished field, and the two newly completed H080 target-thickness reference factorizations. Keep the original physical problem, controls, solver and acceptance gates unchanged. The independent five-half-state natural-complement failure is not restarted here.",
+  "purpose": "Publish the measured H150 h010 and h080 full-to-zero amplitude paths with their five actual terminal connections, and the measured original-ring 45-degree M9 fold receipt. Draw the two figures directly from the signed small tables without new source integration or equilibrium solving. Mark the remaining adjacent displacement-space convergence explicitly.",
   "jobs": [
     {
-      "name": "H020-archived-frame-control-replay-resume-step5",
-      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
+      "name": "H150-h010-draw-five-joined-125-control-energy-paths",
+      "script": "plot_H150_measured_full_to_zero_paths_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "--table",
+        "{task}/results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
+        "--summary",
+        "{task}/results/H150_h010_L2_125_actual_zero_connections_4f20805d.json",
+        "--summary-sha",
+        "750268a46f52acfae4194fa38b22921a71aedfb4b24c5df300f923e14d22421c",
         "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H020_archived_material_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "3fe3e2d8586cffdbe89a21b7af52e879b489ee95e4fb526f448530968f1f7bb5",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47329819390/1/H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/15837968042/6e6dfa9e26081d99d5a5743d068470b71f7a854a656a649d06505b4724cdf3dc"
+        "{out}"
       ]
     },
     {
-      "name": "D150-archived-frame-control-replay-resume-step5",
-      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
+      "name": "H150-h080-draw-five-joined-125-control-energy-paths",
+      "script": "plot_H150_measured_full_to_zero_paths_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "--table",
+        "{task}/results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
+        "--summary",
+        "{task}/results/H150_h080_L2_125_actual_zero_connections_4f20805d.json",
+        "--summary-sha",
+        "b8d89ff0677b33e9101a75277d3df5ed15b303be979c7c9049045b20c92fbd56",
         "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_D150_archived_material_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "da08bbcaa6338c22a1b13f45e325fdb73b2a5eb99f2933e44c1b4961c0e30f0e",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47329819390/1/D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/15839621912/bd52b8ce208427c99cbfce61fa52ecd6a289eb0a708cd17735871b272307232b"
-      ]
-    },
-    {
-      "name": "H080-archived-frame-control-replay-resume-step5",
-      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H080_archived_material_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "ec3d329d8214e7b2120f93a9c1a95f4f02dc20b246cb3ae18f6a287c9bfa0c96",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47329819390/1/H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path/15838932525/c03615c22d7034394219ffe64a28e7eb89bdbcc5a15829e05f1ae7e5c35a4674"
-      ]
-    },
-    {
-      "name": "H010-archived-frame-control-replay-resume-step5",
-      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_archived_material_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "d01182b7b56f4bbe5c79976938ab02b40ba1e084681b7cefa28a6448ce285ae4",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47329819390/1/H010-archived-material-frame-cached-actual-step5-prefix-resume/15838512850/1fd7ef2dc6388af56203a39b44831363b4dbda7c74697859aceb3e7e5cea7353"
+        "{out}"
       ]
     }
   ]
