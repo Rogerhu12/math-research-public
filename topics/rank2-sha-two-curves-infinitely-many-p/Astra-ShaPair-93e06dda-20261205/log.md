@@ -50,3 +50,10 @@
 - #86 R11先行登记了与本会独立推导相同且号更精确的整数乘积，立即停止重复登记并复用。R8另研究actual特征零V_Q而非其剩余域代表。
 - CM支撑初稿2e90adaa6f21ffa7243bffe82d67cbfcecd433fb的竖分量缺口，以root提出且literature独立核定的primitive ST marked germ闭合：选实际水平组件的带标记闭包，formal ring为W(k)[[u,v]]，canonical lift在同一组件且源j超越Q，故若special分支整落则char0分支整落，矛盾R7逐分支proper。Katz Th2.1(1)–(4)原文及Lauter–Viray Th1.1/Cor1.3均已核。
 - 实际V_Q支撑有二次上界、分裂素线性上界；没有得到原Q处非p次幂。继续有符号交数/移动乘积非消失。
+
+2026-12-05 台北 / R9
+- R8已原生推送f56738bb3b7526625d2efe83a36475183c7999b5，首次非快进即pull --rebase后成功；最近actual公拉取6bc5af787ab20a27d60af7d52e20bb926f3306cf，根/题面未变。#84评论7426161854、#86评论7426170330均成功。
+- R9算出实际CM范数在好分裂素数的精确有符号赋值；Katz Th2.1本原角色方程与真标记canonical lifting排除漏项，全部同参数首项与源扣Q²+Q已核。未将未知R4修正系数赋成数值。
+- 惰素数精确长度/首项稿及新固定切向的真实范数比较继续推进，主目标仍未证明。
+
+- R9原生提交后的执行会话返回 network approval was cancelled before a decision was returned；远端路径历史为空。保留完整文本并退避核实，未把候选提交称作已发布。

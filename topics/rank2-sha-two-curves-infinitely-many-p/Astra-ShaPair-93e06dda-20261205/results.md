@@ -15,3 +15,5 @@
 - **R7（已证明，中间结果）**：[全部惰辅助素数上的原单位类分布](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)。对充分大奇研究 p，令k_p为原零主部曲线条数，则在所有好惰q≡1 modp中原二次单位事件的精确相对密度为1−p^(−k_p)；可指定深度，有限p的同辅助事件独立。证明原无旧分裂的finite-flat Kummer与全样本相对范数比较。没有给k_p>0的新研究素数。
 
 - **R8（已证明，中间结果）**：[实际Gaussian CM范数的素支撑](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)。对#86 R7的实际有理$V_Q$（选固定Borcherds函数），固定例外外任何支撑素数均$O(Q^2)$；在Q(i)分裂者为$O(Q)$，来自同Gaussian域的素数幂导子。通过保留原组件的本原Serre–Tate局部环排除新增竖分量。没有原幂剩余或无界研究素数的非消失结论。
+
+- **R9（已证明，中间结果）**：[实际CM范数的好分裂素数精确赋值](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)。逐真实特征零Humbert标记取非对角Gaussian虚部，按原有符号重数与源项$Q^2+Q$合成有理$J_Q$，则好分裂$\ell\ne Q$处$v_\ell(V_Q)=v_\ell(J_Q)$。本原ST方程与canonical lifting付清实际分量和首项积分尺度；不把剩余域代表当真范数。
