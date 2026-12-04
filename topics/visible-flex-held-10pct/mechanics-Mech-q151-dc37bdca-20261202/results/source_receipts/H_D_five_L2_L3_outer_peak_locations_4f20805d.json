@@ -1,0 +1,734 @@
+{
+  "materials": {
+    "D": {
+      "D150_h060-a90-i00": {
+        "above_two_percent": [
+          "exterior"
+        ],
+        "actual_C_mm": [
+          7.422533934205772,
+          7.422533934205772
+        ],
+        "actual_fields": [
+          "a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df",
+          "499a6ab7b277734923c1fd1efd511fe0fdc18a07bb39d4b2bce2358abf4baf34"
+        ],
+        "control": {
+          "degree": 90.0,
+          "target_mm": 7.422533934205774
+        },
+        "h_mm": 0.6,
+        "largest_net_panel": {
+          "bending": {
+            "absolute_J": 7.475299048674586e-05,
+            "chart": "shoulder",
+            "q_span": [
+              0.27146312381252186,
+              0.27465680762208095
+            ],
+            "side": -1,
+            "signed_J": -7.429154281094873e-05
+          },
+          "membrane": {
+            "absolute_J": 2.8902323975494508e-06,
+            "chart": "shoulder",
+            "q_span": [
+              0.2778504914316401,
+              0.2810441752411991
+            ],
+            "side": -1,
+            "signed_J": 2.8902323975494546e-06
+          }
+        },
+        "maximum_source_replay_absolute": {
+          "L2_original_128": 2.220446049250313e-16,
+          "L3_combined_256": 8.673617379884035e-17,
+          "L3_original_128": 8.673617379884035e-17
+        },
+        "measured": {
+          "L2": {
+            "bending_J": 0.14978563816863946,
+            "membrane_J": 0.005139102278720243,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 0.0,
+                "location": "shoulder",
+                "q": 0.03174239760615175,
+                "side": -1,
+                "value": 0.0120579774352265
+              },
+              "exterior": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": 1,
+                "value": 0.011901022810336667
+              },
+              "interior": {
+                "azimuth_deg": 0.0,
+                "location": "shoulder",
+                "q": 0.03174239760615175,
+                "side": -1,
+                "value": 0.0120579774352265
+              },
+              "middle": {
+                "azimuth_deg": 180.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.0021299924557599153
+              }
+            },
+            "total_J": 0.1549247404473597
+          },
+          "L3": {
+            "bending_J": 0.14956907238635422,
+            "membrane_J": 0.005087467509267694,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 180.0,
+                "location": "shoulder",
+                "q": 0.031738495469947364,
+                "side": 1,
+                "value": 0.011949080497852694
+              },
+              "exterior": {
+                "azimuth_deg": 270.0,
+                "location": "shoulder",
+                "q": 0.18130298559890257,
+                "side": -1,
+                "value": 0.011312900917989244
+              },
+              "interior": {
+                "azimuth_deg": 180.0,
+                "location": "shoulder",
+                "q": 0.031738495469947364,
+                "side": 1,
+                "value": 0.011949080497852694
+              },
+              "middle": {
+                "azimuth_deg": 0.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.002121264144766906
+              }
+            },
+            "total_J": 0.15465653989562192
+          }
+        },
+        "original_producers": [
+          "47136847566/1/D150-L2-actual-fixed-full-a30-45-60-90/15747771504/0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf",
+          "47280244657/1/D150-three-real-anchors-L2-to-L3-D-direct-operator-axes/15816430404/7c5499fd3de56ee8ac16da666c0cf7f2b1c911d3a7b09dcf0d8de25f04e0775b"
+        ],
+        "relative_to_L3": {
+          "bending_J": 0.00144793157321872,
+          "both_faces": 0.009113415663521163,
+          "exterior": 0.05198683313951935,
+          "interior": 0.009113415663521163,
+          "membrane_J": 0.010149405250940085,
+          "middle": 0.004114674268427146,
+          "total_J": 0.0017341688357879969
+        },
+        "source_points": [
+          "bbd8fbd2f626cf93ffc95aedb23e6de754288f80c03e79745c4da57201bb6f3e",
+          "b2dc558b1769625aec73039c312912ff5dc76d53a14bd2a0a9404d220ed2a71a"
+        ]
+      }
+    },
+    "H": {
+      "H150_h020-a90-i00": {
+        "above_two_percent": [
+          "membrane_J",
+          "exterior",
+          "interior",
+          "both_faces"
+        ],
+        "actual_C_mm": [
+          8.97742220594889,
+          8.97742220594889
+        ],
+        "actual_fields": [
+          "0160a0abddf5050771e947c81f9968a2e35c6e60ce0f44f3f6d109b1760adb47",
+          "5c66b546e33ff9c414b82619d9dc1badcab7f8e5b473283e0aeaaf11726c5ea8"
+        ],
+        "control": {
+          "degree": 90.0,
+          "target_mm": 8.977422205948898
+        },
+        "h_mm": 0.2,
+        "largest_net_panel": {
+          "bending": {
+            "absolute_J": 4.960631537205325e-06,
+            "chart": "shoulder",
+            "q_span": [
+              0.27146312381252186,
+              0.27465680762208095
+            ],
+            "side": 1,
+            "signed_J": -4.952031538267152e-06
+          },
+          "membrane": {
+            "absolute_J": 1.774411847418174e-07,
+            "chart": "shoulder",
+            "q_span": [
+              0.2778504914316401,
+              0.2810441752411991
+            ],
+            "side": -1,
+            "signed_J": 1.774411847418174e-07
+          }
+        },
+        "maximum_source_replay_absolute": {
+          "L2_original_128": 4.336808689942018e-18,
+          "L3_combined_256": 2.6020852139652106e-18,
+          "L3_original_128": 8.673617379884035e-19
+        },
+        "measured": {
+          "L2": {
+            "bending_J": 0.00600822109916572,
+            "membrane_J": 7.911911514149969e-05,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": -1,
+                "value": 0.0033483312120927583
+              },
+              "exterior": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": -1,
+                "value": 0.0033483312120927583
+              },
+              "interior": {
+                "azimuth_deg": 82.96875,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": 1,
+                "value": 0.003130789330339699
+              },
+              "middle": {
+                "azimuth_deg": 0.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.0005818165120985283
+              }
+            },
+            "total_J": 0.00608734021430722
+          },
+          "L3": {
+            "bending_J": 0.005994546968764756,
+            "membrane_J": 7.753088361441236e-05,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.23240192655184788,
+                "side": 1,
+                "value": 0.003198636095852744
+              },
+              "exterior": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.23240192655184788,
+                "side": 1,
+                "value": 0.003198636095852744
+              },
+              "interior": {
+                "azimuth_deg": 180.0,
+                "location": "shoulder",
+                "q": 0.17550279357223145,
+                "side": -1,
+                "value": 0.003067535357647264
+              },
+              "middle": {
+                "azimuth_deg": 180.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.0005803691598114572
+              }
+            },
+            "total_J": 0.0060720778523791685
+          }
+        },
+        "original_producers": [
+          "47136847566/1/H150-L2-actual-fixed-full-a30-45-60-90/15747388747/3057101aa92ced1e1cea1bb976d0f8da7551867437c1ea4f711fdd00649b1e32",
+          "47274920796/1/H150-actual-original48-three-anchors-source-L2-to-L3/15816000151/abf5279a50bc38f30d05bee2b177489a72498abdff086d3463758b30ce92f3fa"
+        ],
+        "relative_to_L3": {
+          "bending_J": 0.002281094880432978,
+          "both_faces": 0.046799670782839094,
+          "exterior": 0.046799670782839094,
+          "interior": 0.020620454311877735,
+          "membrane_J": 0.02048514673179971,
+          "middle": 0.002493847687463708,
+          "total_J": 0.002513531990053626
+        },
+        "source_points": [
+          "12d7e8301278dd1d8c6edfd36212f1347f6c7b7a02fae119ef59669a0ac263c7",
+          "6c16e13e73107f929bab717123483ca9090bb4898df95e696f8f481175698a10"
+        ]
+      },
+      "H150_h020-zero90": {
+        "above_two_percent": [
+          "exterior",
+          "interior",
+          "both_faces"
+        ],
+        "actual_C_mm": [
+          -3.552713678800501e-15,
+          0.0
+        ],
+        "actual_fields": [
+          "44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26",
+          "9f5256e327f91ecaa0e6f9cd1d7131972ff628f21639eede404f31fc53f58bb0"
+        ],
+        "control": {
+          "degree": 90.0,
+          "target_mm": 0.0
+        },
+        "h_mm": 0.2,
+        "largest_net_panel": {
+          "bending": {
+            "absolute_J": 1.3712306118429893e-06,
+            "chart": "shoulder",
+            "q_span": [
+              0.27146312381252186,
+              0.27465680762208095
+            ],
+            "side": -1,
+            "signed_J": -1.3667111065997013e-06
+          },
+          "membrane": {
+            "absolute_J": 4.6534562315108544e-08,
+            "chart": "shoulder",
+            "q_span": [
+              0.051098940952945295,
+              0.054292624762504384
+            ],
+            "side": 1,
+            "signed_J": -4.600820192013851e-08
+          }
+        },
+        "maximum_source_replay_absolute": {
+          "L2_original_128": 1.3010426069826053e-18,
+          "L3_combined_256": 2.8189256484623115e-18,
+          "L3_original_128": 3.686287386450715e-18
+        },
+        "measured": {
+          "L2": {
+            "bending_J": 0.0016818156647027513,
+            "membrane_J": 2.1171567435633414e-05,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": -1,
+                "value": 0.0018181315846227371
+              },
+              "exterior": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": -1,
+                "value": 0.0018181315846227371
+              },
+              "interior": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": -1,
+                "value": 0.0016741830948557195
+              },
+              "middle": {
+                "azimuth_deg": 90.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.00026700279677654195
+              }
+            },
+            "total_J": 0.0017029872321383847
+          },
+          "L3": {
+            "bending_J": 0.0016777929877406614,
+            "membrane_J": 2.088034189536833e-05,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 180.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.001729366193680048
+              },
+              "exterior": {
+                "azimuth_deg": 180.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.001729366193680048
+              },
+              "interior": {
+                "azimuth_deg": 270.0,
+                "location": "shoulder",
+                "q": 0.19960523809744257,
+                "side": -1,
+                "value": 0.0016174143640789863
+              },
+              "middle": {
+                "azimuth_deg": 274.21875,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.0002668776518895298
+              }
+            },
+            "total_J": 0.0016986733296360298
+          }
+        },
+        "original_producers": [
+          "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+          "47274920796/1/H150-actual-original48-three-anchors-source-L2-to-L3/15816000151/abf5279a50bc38f30d05bee2b177489a72498abdff086d3463758b30ce92f3fa"
+        ],
+        "relative_to_L3": {
+          "bending_J": 0.00239760029484144,
+          "both_faces": 0.051328279266173504,
+          "exterior": 0.051328279266173504,
+          "interior": 0.03509844603677632,
+          "membrane_J": 0.013947354967864974,
+          "middle": 0.00046892231749674063,
+          "total_J": 0.0025395715745294154
+        },
+        "source_points": [
+          "41ca7a71d09461a6228707ab4c0d4427ce02ab1cad54f8213a9da227e646dec9",
+          "a470c4c213a4603c9a47b0b606359f5fade70f5ca2821bfb551f5774b2b40d2a"
+        ]
+      },
+      "H150_h040-zero90": {
+        "above_two_percent": [
+          "exterior",
+          "interior",
+          "both_faces"
+        ],
+        "actual_C_mm": [
+          1.7763568394002505e-15,
+          1.7763568394002505e-15
+        ],
+        "actual_fields": [
+          "a987c7ef1b256a40d9c37256f62e833ff72c034cc9bba569604d90ac5615222c",
+          "d4c77ad461c318a76762920296e04fde89392ac991e4cfe5b1b28995452f0ec6"
+        ],
+        "control": {
+          "degree": 90.0,
+          "target_mm": 0.0
+        },
+        "h_mm": 0.4,
+        "largest_net_panel": {
+          "bending": {
+            "absolute_J": 8.80117131820078e-06,
+            "chart": "shoulder",
+            "q_span": [
+              0.27146312381252186,
+              0.27465680762208095
+            ],
+            "side": 1,
+            "signed_J": -8.762038811992894e-06
+          },
+          "membrane": {
+            "absolute_J": 2.460791103870151e-07,
+            "chart": "shoulder",
+            "q_span": [
+              0.051098940952945295,
+              0.054292624762504384
+            ],
+            "side": -1,
+            "signed_J": -2.4153290907380853e-07
+          }
+        },
+        "maximum_source_replay_absolute": {
+          "L2_original_128": 1.3877787807814457e-17,
+          "L3_combined_256": 1.0408340855860843e-17,
+          "L3_original_128": 2.0816681711721685e-17
+        },
+        "measured": {
+          "L2": {
+            "bending_J": 0.012989195738229823,
+            "membrane_J": 0.0003118656296414174,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": 1,
+                "value": 0.0035760269467462052
+              },
+              "exterior": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": 1,
+                "value": 0.0035760269467462052
+              },
+              "interior": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": 1,
+                "value": 0.0031576510753818657
+              },
+              "middle": {
+                "azimuth_deg": 90.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.0006068871199810764
+              }
+            },
+            "total_J": 0.01330106136787124
+          },
+          "L3": {
+            "bending_J": 0.012963903290538831,
+            "membrane_J": 0.0003078006741878036,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 0.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.003475613128199607
+              },
+              "exterior": {
+                "azimuth_deg": 0.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.003475613128199607
+              },
+              "interior": {
+                "azimuth_deg": 8.4375,
+                "location": "shoulder",
+                "q": 0.19147121262002686,
+                "side": -1,
+                "value": 0.0030868782331413343
+              },
+              "middle": {
+                "azimuth_deg": 270.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.0006044503874705989
+              }
+            },
+            "total_J": 0.013271703964726635
+          }
+        },
+        "original_producers": [
+          "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+          "47274920796/1/H150-actual-original48-three-anchors-source-L2-to-L3/15816000151/abf5279a50bc38f30d05bee2b177489a72498abdff086d3463758b30ce92f3fa"
+        ],
+        "relative_to_L3": {
+          "bending_J": 0.0019509901550600305,
+          "both_faces": 0.02889096537583093,
+          "exterior": 0.02889096537583093,
+          "interior": 0.022926995137255563,
+          "membrane_J": 0.013206454028536476,
+          "middle": 0.0040313192959877345,
+          "total_J": 0.0022120296853087532
+        },
+        "source_points": [
+          "536a7a45c254bcadd9ed5d048dc326b3d04fdc55b66bd2ed9dd06d11127968ff",
+          "66632b9a5016aa5b496501d330b80904a0e0438419d5efd4eecfd974e768bf4f"
+        ]
+      },
+      "H150_h080-a90-i00": {
+        "above_two_percent": [
+          "exterior"
+        ],
+        "actual_C_mm": [
+          8.977422205948898,
+          8.97742220594889
+        ],
+        "actual_fields": [
+          "db43c9ccc6e7fa4471ff1fa689c688cb57b8292eed599b7fbf31c961fc0debdf",
+          "36ad952ab4cc164728fa88ab31f2bb54969d5c7fc7acb98e95918ca944501917"
+        ],
+        "control": {
+          "degree": 90.0,
+          "target_mm": 8.977422205948898
+        },
+        "h_mm": 0.8,
+        "largest_net_panel": {
+          "bending": {
+            "absolute_J": 0.0001642194073482583,
+            "chart": "shoulder",
+            "q_span": [
+              0.27146312381252186,
+              0.27465680762208095
+            ],
+            "side": -1,
+            "signed_J": -0.0001630805831748937
+          },
+          "membrane": {
+            "absolute_J": 6.685169229791524e-06,
+            "chart": "shoulder",
+            "q_span": [
+              0.2778504914316401,
+              0.2810441752411991
+            ],
+            "side": -1,
+            "signed_J": 6.685169229791518e-06
+          }
+        },
+        "maximum_source_replay_absolute": {
+          "L2_original_128": 1.1102230246251565e-16,
+          "L3_combined_256": 2.220446049250313e-16,
+          "L3_original_128": 3.3306690738754696e-16
+        },
+        "measured": {
+          "L2": {
+            "bending_J": 0.3523301321466585,
+            "membrane_J": 0.012492254989221845,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 180.0,
+                "location": "shoulder",
+                "q": 0.03174239760615175,
+                "side": -1,
+                "value": 0.013473038489825347
+              },
+              "exterior": {
+                "azimuth_deg": 90.0,
+                "location": "shoulder",
+                "q": 0.21702068309649952,
+                "side": -1,
+                "value": 0.012922028502834013
+              },
+              "interior": {
+                "azimuth_deg": 180.0,
+                "location": "shoulder",
+                "q": 0.03174239760615175,
+                "side": -1,
+                "value": 0.013473038489825347
+              },
+              "middle": {
+                "azimuth_deg": 270.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.0022742289029309467
+              }
+            },
+            "total_J": 0.36482238713588033
+          },
+          "L3": {
+            "bending_J": 0.3518455562526398,
+            "membrane_J": 0.01236536978779821,
+            "peaks": {
+              "both_faces": {
+                "azimuth_deg": 0.0,
+                "location": "shoulder",
+                "q": 0.031738495469947364,
+                "side": 1,
+                "value": 0.013364374135679749
+              },
+              "exterior": {
+                "azimuth_deg": 0.0,
+                "location": "shoulder",
+                "q": 0.03174239760615175,
+                "side": 1,
+                "value": 0.012453193939799354
+              },
+              "interior": {
+                "azimuth_deg": 0.0,
+                "location": "shoulder",
+                "q": 0.031738495469947364,
+                "side": 1,
+                "value": 0.013364374135679749
+              },
+              "middle": {
+                "azimuth_deg": 270.0,
+                "location": "equator",
+                "q": 0.0,
+                "side": 1,
+                "value": 0.0022630101056914736
+              }
+            },
+            "total_J": 0.36421092604043803
+          }
+        },
+        "original_producers": [
+          "47136847566/1/H150-L2-actual-fixed-full-a30-45-60-90/15747388747/3057101aa92ced1e1cea1bb976d0f8da7551867437c1ea4f711fdd00649b1e32",
+          "47274920796/1/H150-actual-original48-three-anchors-source-L2-to-L3/15816000151/abf5279a50bc38f30d05bee2b177489a72498abdff086d3463758b30ce92f3fa"
+        ],
+        "relative_to_L3": {
+          "bending_J": 0.0013772403414148387,
+          "both_faces": 0.008130897342621495,
+          "exterior": 0.03764773642015666,
+          "interior": 0.008130897342621495,
+          "membrane_J": 0.01026133497025229,
+          "middle": 0.004957466699445061,
+          "total_J": 0.001678865326995738
+        },
+        "source_points": [
+          "fb7e377e7ff3d43927e985fc58cd7711bac908cf42babe61e78451cd92d909e7",
+          "3ec5a2a6c918cafb5e84d6dc6bcd98abfee0b1edd472d270504bd137a63e2354"
+        ]
+      }
+    }
+  },
+  "registration": {
+    "sources": [
+      {
+        "actual_fields": {
+          "H150_h020-a90-i00": [
+            "0160a0abddf5050771e947c81f9968a2e35c6e60ce0f44f3f6d109b1760adb47",
+            "5c66b546e33ff9c414b82619d9dc1badcab7f8e5b473283e0aeaaf11726c5ea8"
+          ],
+          "H150_h020-zero90": [
+            "44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26",
+            "9f5256e327f91ecaa0e6f9cd1d7131972ff628f21639eede404f31fc53f58bb0"
+          ],
+          "H150_h040-zero90": [
+            "a987c7ef1b256a40d9c37256f62e833ff72c034cc9bba569604d90ac5615222c",
+            "d4c77ad461c318a76762920296e04fde89392ac991e4cfe5b1b28995452f0ec6"
+          ],
+          "H150_h080-a90-i00": [
+            "db43c9ccc6e7fa4471ff1fa689c688cb57b8292eed599b7fbf31c961fc0debdf",
+            "36ad952ab4cc164728fa88ab31f2bb54969d5c7fc7acb98e95918ca944501917"
+          ]
+        },
+        "artifact": 15859154360,
+        "base": "results/runs/47370170054/extension-1-H150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+        "family": "H",
+        "panels_sha256": "f9a005ff2dbf8748ce7f86b6b61b8cd576217322a9e85c02c9d809f86ed5edbd",
+        "producer": "10e3789763bf4059c9dc7b51f5ee5365613f8378",
+        "report_sha256": "49308ce546da9bd9c3a444623583fb58ce564e0accfbfe0a871aca7b3417c0a3",
+        "run_sha256": "c07b651fa945ee47b9db07c46fa91502d229981edcc19a6ba0561e94f54c6c64",
+        "zip_sha256": "7041a9a11c552290e1890810f5bd7531528a12bb40516178d25ff1b4f1573466"
+      },
+      {
+        "actual_fields": {
+          "D150_h060-a90-i00": [
+            "a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df",
+            "499a6ab7b277734923c1fd1efd511fe0fdc18a07bb39d4b2bce2358abf4baf34"
+          ]
+        },
+        "artifact": 15860150159,
+        "base": "results/runs/47370170054/extension-1-D150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+        "family": "D",
+        "panels_sha256": "5e7180c82f464b1528e051f8f53e198969a52c9ce6e63cf79c8183c9a3e83c6a",
+        "producer": "10e3789763bf4059c9dc7b51f5ee5365613f8378",
+        "report_sha256": "6f5041c11545ebf5e5d6d6b749a085db88de4b489dd270ca3a0cdd1e2d80651c",
+        "run_sha256": "a868bddac75dbf0e8c4cd15d2632bb7b4b1f645220c25403e3008ae74edf7b81",
+        "zip_sha256": "891e5db302d8eb9040c23879b497696cad44e1b3f897a1f09f2231392a3e96a7"
+      }
+    ]
+  },
+  "scope": "Response differences in each original F15 meridian pair at common material G5/256. Peak values include both equators and both control rings."
+}

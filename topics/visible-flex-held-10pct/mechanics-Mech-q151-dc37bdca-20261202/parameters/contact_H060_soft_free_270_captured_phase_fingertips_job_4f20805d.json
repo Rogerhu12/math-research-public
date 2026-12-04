@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-free-out270-actual-phase-635-finer-fingertips",
+  "script": "contact_H060_soft_free_270_phase_finer_fingers_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_soft_free_270_actual_phase_same_635_finer_fingertips_4f20805d.json",
+    "--plan-sha256",
+    "0ee695beb579f5ac0becc0a9bc2ffdd2543c790ad374c1409250606b72bc9161",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "7500",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

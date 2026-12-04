@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_center_64ring_M9_registered_material_4f20805d.json",
+        "--request-sha",
+        "97deaef81502e6efb9da1dba47fa3415cd0b77b6568f42278f4efa84cde22d4c",
+        "--minutes",
+        "273",
+        "--resume",
+        "47325759696/1/fold-a90-original64-actual-M9-center-in-registered-material-space/15859013046/10b85bf4ccfcdee63bfe789e058b9991c2e14559c3ace3ec8d13ab8db7b361c7"
+      ],
+      "name": "fold-a90-K65-M9-measured-material-center-G3-full-section-resume",
+      "script": "fold_center_64ring_material_4f20805d.py"
+    }
+  ]
+}

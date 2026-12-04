@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-two-measured-shoulders-full-gauge-metric-resume",
+      "script": "amplitude_H010_shoulder_metric_recovery_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_shoulder_metric_recovery_4f20805d.json",
+        "--plan-sha",
+        "f4b02f4d22a51d5f61ed2dfac1558714f9108d17ff3a7dbb9532f3c70791bf98",
+        "--minutes",
+        "266",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

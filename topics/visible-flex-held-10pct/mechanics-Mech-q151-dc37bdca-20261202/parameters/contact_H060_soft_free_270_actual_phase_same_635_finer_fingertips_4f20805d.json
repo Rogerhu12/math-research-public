@@ -1,0 +1,89 @@
+{
+  "schema": "q151-H060-measured-direct-material-soft-free-270-same-frame-fingertip-rule-v1",
+  "parent": {
+    "run": "47350839421",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+    "producer_solver_step": "success",
+    "producer_sha256": "56c7f2a5ca97b805a13eeae7052c968a527e52227f44a64cb6fdd788ef529b7d",
+    "artifact_id": 15857421710,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "zip_bytes": 86712983,
+    "members": {
+      "frame.json": "de5dd1f3099d6167d3aa7dba78d9db8d137dc5839f6a38d569573d7acfdb7790",
+      "frame_identity_audit.json": "90f62eaebadf06316f0f5448d53869e5c7811601e262b285ed22992976dbf083",
+      "captured_native/capture.json": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442",
+      "single_force_progress.json": "dfec1c4253548ea3d68d09135b925a2cddb8024515112eee1978a584c1a6275a",
+      "fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/progress.json": "3a9a2b0e90b69e66aafcd9d6e9c0b5a4204e7ce05f3badeda7c060b2982b202c",
+      "fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/terminal.json": "f27a0c9f61a13cb33e6bab6cb715e06e4bbf9121976acfcd50c00969012b02db",
+      "fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/spectrum.json": "c79dcca3e28f432c674d3e8c595ce3f263c1a132dd85256ebc7a05cb2092e48f",
+      "fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/states/05ac99fd31b0b01cc601e255616602aed495365de645fdfee74fb6882ed67d2f.npz": "05ac99fd31b0b01cc601e255616602aed495365de645fdfee74fb6882ed67d2f"
+    },
+    "x_sha256": "b7877253b93da653c8440e3a731aa4de75bcabec73a88895b421bc5bb4b59813",
+    "d_sha256": "caf3d4884b1a5e15b1a836dd2c6a8457a0579a1493586750a67c63603e61f5da"
+  },
+  "native_cycle": {
+    "run": "46926975423",
+    "case": "contact-h060-compliant-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/run.json",
+    "receipt_sha256": "d7d426229911f68315d7ee829b142cf5e5ee2db4d123f42ca3cc4f82b860f40b",
+    "artifact_id": 15651655783,
+    "zip_sha256": "2556a520cacb953b8046b02fb404ee32de8c2775700ea2e990dffcd72ca3ed82",
+    "zip_bytes": 1355394
+  },
+  "native_cycle_sha256": "720328cb3e7c47428985ddd1420c6104e253bfca92c68bc96dc6e208d92a9ee5",
+  "source_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "h_mm": 0.6,
+  "theta_deg": 270.0,
+  "index": 54,
+  "penalty_N_per_mm3": 128.0,
+  "finger_stiffness_N_per_mm": 1.0,
+  "allowed_shell": 633,
+  "moving_fingers": 2,
+  "source_rule": "g5t512",
+  "source_axes": [
+    "g3t512",
+    "g5t256"
+  ],
+  "surface_grid": [
+    48,
+    512
+  ],
+  "implementations": {
+    "contact_F15_30deg_fine_4f20805d.py": "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73",
+    "contact_source_path_inputs_4f20805d.py": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7",
+    "contact_thin_compliant_history_K12_signed_4f20805d.py": "f82cf417ae39dccaf3158b5480c3bb3c20b86eeef052ea4acbf086470531470e",
+    "contact_resume_4f20805d.py": "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_H060_measured_phase_gradient_polish_4f20805d.py": "c8365c25bc6dfff0c9561913ed6f2a51511272c36d868acf77563681a1c94db1",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_F15_ritz_source_correct_4f20805d.py": "9a90f58efca6a252d7a2dca1b9b44407252e817d352d6df274bad6f9d91b1cfa",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_H060_captured_phase_free_parent_4f20805d.py": "a227a77e66e622d549038b5c9ddfec27b7af266f4cb84a68f9fd9e19c36ec123",
+    "contact_H060_soft_free_270_phase_finer_fingers_4f20805d.py": "51d5ff635f89e2857cef9748550e94cb5ce342c30f40df774eed0925a6414ccd"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "family": "H",
+      "base": "results/runs/47370170054/extension-1-H150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+      "artifact": 15859154360,
+      "zip_sha256": "7041a9a11c552290e1890810f5bd7531528a12bb40516178d25ff1b4f1573466",
+      "producer": "10e3789763bf4059c9dc7b51f5ee5365613f8378",
+      "run_sha256": "c07b651fa945ee47b9db07c46fa91502d229981edcc19a6ba0561e94f54c6c64",
+      "report_sha256": "49308ce546da9bd9c3a444623583fb58ce564e0accfbfe0a871aca7b3417c0a3",
+      "panels_sha256": "f9a005ff2dbf8748ce7f86b6b61b8cd576217322a9e85c02c9d809f86ed5edbd",
+      "actual_fields": {
+        "H150_h020-a90-i00": [
+          "0160a0abddf5050771e947c81f9968a2e35c6e60ce0f44f3f6d109b1760adb47",
+          "5c66b546e33ff9c414b82619d9dc1badcab7f8e5b473283e0aeaaf11726c5ea8"
+        ],
+        "H150_h020-zero90": [
+          "44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26",
+          "9f5256e327f91ecaa0e6f9cd1d7131972ff628f21639eede404f31fc53f58bb0"
+        ],
+        "H150_h040-zero90": [
+          "a987c7ef1b256a40d9c37256f62e833ff72c034cc9bba569604d90ac5615222c",
+          "d4c77ad461c318a76762920296e04fde89392ac991e4cfe5b1b28995452f0ec6"
+        ],
+        "H150_h080-a90-i00": [
+          "db43c9ccc6e7fa4471ff1fa689c688cb57b8292eed599b7fbf31c961fc0debdf",
+          "36ad952ab4cc164728fa88ab31f2bb54969d5c7fc7acb98e95918ca944501917"
+        ]
+      }
+    },
+    {
+      "family": "D",
+      "base": "results/runs/47370170054/extension-1-D150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+      "artifact": 15860150159,
+      "zip_sha256": "891e5db302d8eb9040c23879b497696cad44e1b3f897a1f09f2231392a3e96a7",
+      "producer": "10e3789763bf4059c9dc7b51f5ee5365613f8378",
+      "run_sha256": "a868bddac75dbf0e8c4cd15d2632bb7b4b1f645220c25403e3008ae74edf7b81",
+      "report_sha256": "6f5041c11545ebf5e5d6d6b749a085db88de4b489dd270ca3a0cdd1e2d80651c",
+      "panels_sha256": "5e7180c82f464b1528e051f8f53e198969a52c9ce6e63cf79c8183c9a3e83c6a",
+      "actual_fields": {
+        "D150_h060-a90-i00": [
+          "a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df",
+          "499a6ab7b277734923c1fd1efd511fe0fdc18a07bb39d4b2bce2358abf4baf34"
+        ]
+      }
+    }
+  ]
+}

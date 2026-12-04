@@ -1,10 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 127: continue the actual D150 45-degree zero-face stop using its own accepted target reference; test and, only if needed, relax the measured H040 soft-free 270-degree M16 plus twelve-phase parent in two pressure windows. Existing accepted states remain the source parents.",
+  "purpose": "Extension 128: reuse the measured H010 natural matrix and two source fields with a full six-gauge coordinate representation, continue the actual a90 G3 center prefix at block 272, and refine only the fingertip quadrature at the measured H060 soft-free 270-degree phase field.",
   "jobs": [
     {
-      "name": "D150-outgoing45-own-zero-face-and-one-sided-KKT",
-      "script": "amplitude_D150_outgoing45_actual_zero_face_4f20805d.py",
+      "name": "H010-two-measured-shoulders-full-gauge-metric-resume",
+      "script": "amplitude_H010_shoulder_metric_recovery_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,35 +13,55 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_D150_outgoing45_actual_zero_face_4f20805d.json",
+        "parameters/amplitude_H010_shoulder_metric_recovery_4f20805d.json",
         "--plan-sha",
-        "2f0646144de156a3ed29a2b66c737e2e84e16f1250fdccc80a10a04f7b5c5f8d",
+        "f4b02f4d22a51d5f61ed2dfac1558714f9108d17ff3a7dbb9532f3c70791bf98",
         "--minutes",
-        "270",
+        "266",
         "--max-steps",
-        "80"
+        "75"
       ]
     },
     {
-      "name": "contact-H040-soft-free270-M16-real-phases-two-local-pressure-patches",
-      "script": "contact_H040_M16_pressure_footprint_correct_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_soft_free270_M16_twelve_phase_two_pressure_patches_4f20805d.json",
-        "--plan-sha256",
-        "743fda60a145b0da104f68ecaff6651a1cc978a5eb2238fdbec179f83605e92b",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--request",
+        "parameters/fold_center_64ring_M9_registered_material_4f20805d.json",
+        "--request-sha",
+        "97deaef81502e6efb9da1dba47fa3415cd0b77b6568f42278f4efa84cde22d4c",
         "--minutes",
-        "270",
+        "273",
+        "--resume",
+        "47325759696/1/fold-a90-original64-actual-M9-center-in-registered-material-space/15859013046/10b85bf4ccfcdee63bfe789e058b9991c2e14559c3ace3ec8d13ab8db7b361c7"
+      ],
+      "name": "fold-a90-K65-M9-measured-material-center-G3-full-section-resume",
+      "script": "fold_center_64ring_material_4f20805d.py"
+    },
+    {
+      "name": "contact-H060-soft-free-out270-actual-phase-635-finer-fingertips",
+      "script": "contact_H060_soft_free_270_phase_finer_fingers_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_soft_free_270_actual_phase_same_635_finer_fingertips_4f20805d.json",
+        "--plan-sha256",
+        "0ee695beb579f5ac0becc0a9bc2ffdd2543c790ad374c1409250606b72bc9161",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
         "--kernel-cache-mib",
         "7500",
         "--tile-rings",
-        "4"
+        "4",
+        "--minutes",
+        "270"
       ]
     }
   ]

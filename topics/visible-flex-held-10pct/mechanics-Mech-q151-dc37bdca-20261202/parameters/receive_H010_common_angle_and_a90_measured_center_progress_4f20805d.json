@@ -1,0 +1,27 @@
+{
+  "angular": {
+    "directory": "results/runs/47370755794/extension-1-H010-first-phase-canonical-odd128-on-W2-common-G5-grid",
+    "artifact": 15858444817,
+    "zip_sha256": "8f6ea86514b91c0fe603e7648b1dcbff555dff3fd5a6ad2378ca34ebae977539",
+    "source": "372deb884c8320489387b4080cab313aa9548504",
+    "run_sha256": "3bf34ed682c95d2718f77c9c0fc1d4f6a93e5d851929a3cabb09712d37f0ed4a",
+    "x": "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+    "inputs": {
+      "common_angular_read.json": "52049122763c20459b033507004d9a3776849482acb00099fcc4826aaa8e5d9d"
+    }
+  },
+  "center": {
+    "directory": "results/runs/47325759696/extension-1-fold-a90-original64-actual-M9-center-in-registered-material-space",
+    "artifact": 15859013046,
+    "zip_sha256": "10b85bf4ccfcdee63bfe789e058b9991c2e14559c3ace3ec8d13ab8db7b361c7",
+    "source": "79451f13e537cb4ac2a1597e7b93eec2a1a1c761",
+    "run_sha256": "f940444453c9687afa1bcc5ae15b463380edb77e223b597206c5054432e06b6f",
+    "x": "be81a0502055b7d7bb5c342039d7d58a9bb96e937e440e9dcf9396c179884a75",
+    "inputs": {
+      "incomplete.json": "c2bbd164b5101c69409d3550d05a3e05daeb0e4b3f6d17246f4684374b0aa982",
+      "G3/progress.json": "8fde7bb0eaabc26627a73c9cd18b4afef43f8fb8e2d41799833f8e1bcadb11de",
+      "G3/states/blocks/full_section/index.json": "8ddbe819734f6c9e9ccb1315f13e1816ceb420b6425473da093feb940d73a7e8",
+      "material_registration.json": "bb8642a3e0be5abc91220e6a364af5be968d28fb197a319964b94782e1c784ac"
+    }
+  }
+}
