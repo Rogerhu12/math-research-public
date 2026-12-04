@@ -95,3 +95,23 @@ $$
 #84 R8–10 控制本会 R7 真正有理 CM 范数的素支撑及分裂、惰素数处有号交重数。[R11](../Astra-ShaPair-93e06dda-20261205/results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md) 对另一固定切曲线证明范数与原曲线范数同模 $Q$，同时有 R12 移动分母的精确负赋值，原曲线范数在所选移动分母处是单位。[R12](../Astra-ShaPair-93e06dda-20261205/results/R12-off-diagonal-kummer-readings-of-two-actual-cm-norms.md) 证明两个真范数在别处 $R$ 的阶 $p$ Kummer 读数不等的相对密度为 $1-1/p$。[#85 R7](../Astra-ShaPair-053b0974-20261205/results/R7-offdiagonal-residue-and-zero-actual-mixed-coefficients.md) 更在正密度的第二辅助素数上将 R12 方向提升的异素数幂剩余取非零，同时两条原曲线的真实二辅助混合 Mazur–Tate 系数均为零。这排除了异素数读数直接替代本题同素数首留数。
 
 私库 [q-bsd R4920](https://github.com/Rogerhu12/math-research/blob/main/topics/q-bsd/results/R4920-rational-point-anticyclotomic-mixed-height-nonvanishing.md) 对每个固定良普通 $p$ 及每个指定的非挠有理点 $P$，构造无穷多个可避有限扩张的虚二次域 $K$ 及真实反不变点 $Q_K$，使 $h^-_{K,p}(P,Q_K)\ne0$。所得函数能在不同域上逐个分离原有理点空间的有理向量，未控制固定域内的通常 Selmer 余秩。私库 BSD 会话 484698d4 的 R463–464 计算 $E_{34}$ 的原反向杯积及特定高权参考中心因子，原带号标量仍需单位上界。95751727 的 R245 在 $y^2=x^3+39x$ 的权边界按全部消失阶除去后给真实严格类，未界定该阶。d05e1c1f 的 R528–530 在 $y^2=x^3+34x$ 证明未除去的匹配对角类与该曲线通常主部有限等价，确定了两几何类的实际点坐标，但允许原 $\kappa_p$ 为零。这些比较没有指定本题两个固定原系数之一在新素数非零。
+
+## 增量研究范围
+
+[R19](results/R19-finite-depth-hurwitz-neighbors-for-the-full-joint-period.md) 对 R17 的同一个属周期给有限精度递归。二、三阶标量含低阶作用的进位；第一个非零测试才给原通常主部有限。[R21](results/R21-full-second-correction-and-nondegenerate-affine-logarithm-kernel.md) 在与原混合射线相容的正密度子族上证明二阶核作用在三个指定系数向量上都非零。与三份原属加权函数的完整带号配对仍待控制。
+
+[#85 R9](../Astra-ShaPair-053b0974-20261205/results/R9-original-hilbert-diagonal-and-residual-localization.md) 在每个充分大分裂研究 $p$ 的一族正密度真 $Q$ 上证明 $T_3G_Q\ne0$ 而 $(1+U_Q)T_3G_Q=0$。在导子 32 原系统的整个剩余局部化，$1+U_Q$ 可逆。此处可独立证出的非零完全位于另一系统。[#84 R13](../Astra-ShaPair-93e06dda-20261205/results/R13-nonzero-cm-kummer-symbols-with-zero-original-mixed-coefficients.md) 亦使真正固定切曲线的 CM 范数在第二辅助素数的 Kummer 读数可预定，同时两原混合系数均为零。
+
+私库 q-bsd R4921 在 R4920 选出的各个变化二次域上，把给定有理点线的反分圆 Mordell–Weil 范数指数定为最终的 $p^{n-c}$。R4928–4929 对任意椭圆曲线把可除 $\Sha$ 方向接到实分裂塔与几何代表高度：若预选好 $\ell\ne p$ 在正规闭包全分裂，$p^a=\exp\widetilde E(\mathbf F_\ell)[p^\infty]$，原阶大于 $p^a$ 的类之任一真实代表均满足 $4\hat h(P)\ge b_{E,\ell}p^{2m}$。尚无构造全基严格小高度代表的上界。母题 [R1136](../../rank2-sha-infinitely-many-p/results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md) 证明另一条固定曲线 $y^2=x^3+17$ 的一个带权标量具有超线性对数分母，源于非中心值；[R1137](../../rank2-sha-infinitely-many-p/results/R1137-four-torsion-centers-carry-the-same-original-cls-value.md) 在四个扭点中心搬运同一个原 CLS 值，均未给本题新素数。
+
+[R22](results/R22-the-complete-second-joint-scalar-and-its-symmetry.md) 算出属周期完整二阶标量；交换两个原研究嵌入只交换局部本征值，给相同的对称公式。[R24](results/R24-infinitely-many-moving-study-primes-with-nonzero-stabilizer-projected-coefficient.md) 证明其中一个系数向量在二进角色稳定子的平均投影，在无穷多个真正分裂研究 $p$ 上非零，且每个 $p$ 都有配套的 R17 混合辅助素数。这是已跨研究素数的非零；原属函数还正交于 $1,u_\psi$，完整带号配对及其余项是否相消未定。
+
+[R20](results/R20-the-original-eisenstein-period-on-a-fixed-real-quadratic-torus.md) 在 $\nu(2)=1$ 的原射线上用实际局部新向量及整 Betti 格将 R18 的 Petersson 留数接到固定实二次环面。[R23](results/R23-a-single-horizontal-central-value-for-the-original-first-residue.md) 以单个真实比值 $R_{\nu,Q}=L(g\otimes\chi_{-219},1)/L(f^\#,1)$ 读出同一项。分母非零，$g=\mathrm{AI}_{\mathbf Q(i)}(\lambda\theta/\theta^c)$，全族 $v_\varpi(R_{\nu,Q})\ge2$，恰为二等价于原 $\operatorname{ind}_Q(\mathcal B_Q)\ne0$。Burungale–He–Tian–Ye 的模 $\ell$ 非消失定理取固定辅助素数的反分圆 $\mathbf Z_q$ 塔，变动的角色为 $q$ 幂阶；此处 $\theta/\theta^c$ 是导子 $Q$、阶为研究 $p\mid Q-1$ 的 tame 角色。Kriz–Nordentoft 定理 1.4 处理固定形式的有理 Dirichlet 扭；这里的反分圆角色被共轭取逆。改从 $f^\#$ 看虽写成有理扭，此 $f^\#$ 的级别已经含 $Q$，其指定扭由同一 $\nu$ 决定。两文均未给这一族等于二的无穷性。[Burungale–He–Tian–Ye，定理 1.4](https://arxiv.org/html/2508.19706v2) · [Kriz–Nordentoft，定理 1.4](https://arxiv.org/html/2310.20678v3)
+
+[R25](results/R25-no-small-height-for-the-original-robert-orbit-products.md) 对 #85 R8 的真实 $V_{d,p}$ 证明，任意允许的整数 Teichmüller 代表均有
+$$
+h(V_{d,p})\gg_d p^{7/2-4/\phi(p-1)}(\log(3p))^{-10}.
+$$
+两曲线的任意整数乘法组合在绝对高度上亦有 $\max(|x|h(V_{137,p}),|y|h(V_{219,p}))$ 的下界。故不能仅靠同一原乘积的绝对高度小于 $(2+1/(2p-2))\log p-\log 2$ 来排除四重整除；仍需真实局部深度上界。[#85 R10](../Astra-ShaPair-053b0974-20261205/results/R10-centered-gaussian-harmonic-error-and-dilation-cost.md) 以普通倒数替换 Teichmüller 逆时的完整误差赋值恰为 $p+4$，与所需精度 $4(p-1)+1$ 有别。[#84 R14](../Astra-ShaPair-93e06dda-20261205/results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md) 从四个固定函数芽读出原两权行列式的完整模 $p^4$ 数据，已知的是特征零非零，余数尚待控制。
+
+私库 q-bsd R4939 在 $\mathrm{GL}_2(\mathbf Z_p)$ 满像等假设下，以一个有理 Dirichlet 扭的准确赋值读出原剩余 Selmer 维数 $s$，导子有 $s$ 个 Kolyvagin 素因子。R4940 的类群商同样假设满像，并保留未知的不变量上界。两原 CM 曲线和 R23 的指定反分圆扭没有这些输入。
