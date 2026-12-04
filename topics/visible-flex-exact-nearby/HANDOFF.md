@@ -6,8 +6,8 @@
 
 同一连通闭材料面、固定度量及 C² 连续的精确 C² 嵌入族；闭握区 H 有内部且全时逐点固定，diam F₀(H)≥.2D、整像未配准 Hausdorff held≥.05D、含反射 δE>0、全时 reach≥.03D。母题材料位移定义的改动不取消本题的握持标准。
 
-- 本次公开库实际部分克隆、稀疏检出和 `git pull --rebase origin main` 完成；已读提交 `f544190ed831ae9e707ade1bbc9caaa48b238094`（本次执行器恢复后重新partial clone并实际pull，根/题blob均未变），根 blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 blob `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`。与本次克隆头逐文件比较无规则差异。
-- 私库已部分克隆并读根 README（blob `f91824ac60d4bc6180e9920d249caacfde83f714`）；QUEUE 已在 `5663d0a3c746339cf3c26e9ba4c5383b1bd65762` 认领为本会话/2026-12-05。多次 native pull 遭浅层父对象错误，改深度及 ff-only 后又遇 exec502/网络审批取消；仍重试，本记录不冒称私库 pull 已成功。认领使用允许的小文本接口，在409后重新读取并成功。
+- 本次公开库实际部分克隆、稀疏检出和 pull 完成；最新已读提交 `293371031e8f5dbc90334feb33ffe41cd62cadac`（2026-12-04 21:12 UTC，重新 partial clone 后实际 `git pull --ff-only origin main`）。根 blob `b9484a599d60e395cafa7258690df32bca330fc2`、本题 blob `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12` 与已读版相同；本次 pull 的 README 差异为空。
+- 私库已完成新的 `--filter=tree:0 --depth=1` 部分克隆、稀疏检出及实际 `git pull --ff-only origin main`，拉到 `f0f0527ecf9e99b1175c4973ba39078f0558ebfd`（2026-12-04 21:09 UTC）。根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714` 未变，已查该次 pull 差异为空。QUEUE 对应行经本地核读确为本会话/2026-12-05“进行中”，认领提交 `5663d0a3c746339cf3c26e9ba4c5383b1bd65762`。此前浅层父对象、网络和执行器故障的失败不冒充成功；本项现已由实际成功补齐。
 - 每次 pull 后核两 README 差异，至少每小时一次；新结论立即 pull/提交/推送，非快进立即 rebase 再推，不强推。
 - 已完整读取前 H、当前 open、log、GAPS 和 R351/R383/R385；相关 notes 按索引继续接续，不重做已登记成功。
 - 起步时共享盘仅余256MB，首次克隆写入失败并短暂 exec-server disconnected；终端恢复后改在 `/tmp/astra-exact-a95a6ced-public` 和 `...-private` 部分克隆，原始凭据未写任何文件。保留一个全局代理，另两代理分攻有限静态闭体和原宏幅全函数接合，均 gpt-6.2-astra/ultra。
@@ -31,4 +31,4 @@
 - **R387 已证**（`2c9d14cf82a26aa7e55c15ff736af888bfcc95f9`）：真实平停肩入口斜率 η、厚度 η/k；完整能量收缩和period已付，曲率极限可降至原归一周向峰。整 odd 接缝首项仍保 h₀，需用真实控制消去；不能当闭面。
 - **R388 已证**：R385的H=.30、λ=.15、e=0、平滑支撑.022的同一真全角有限输入，在原三角metric完整到x=.79；特征矩形和梯度恒等式付全非线性继续，4000格Fraction证书已真实运行成功，belt全嵌入且shape<3.2、长<.405、原圆弧足损>.504。接一条改metric的短负肩到真全simple根；完整正帽双迹/闭tube仍开。程序和全部参数在R388正文及同名py。
 
-- 再次exec502恢复时tmp旧clone已清空；R387源稿保scratch且已由允许小文本接口推远端，R388双稿在新tmp重建后随即提交。新的native工作树为 `/tmp/astra-exact-a95a6ced-public-v2`、`...-private-v2`，继续native push优先。
+- 再次exec502恢复时tmp旧clone已清空；R387源稿保scratch且已由允许小文本接口推远端，R388双稿在新tmp重建后随即提交。最近成功 native 工作树为 `/tmp/astra-exact-a95a6ced-public-v3`、`...-private-v4`；21:15 UTC 起 exec-server 又502，继续可用推导和允许的小文本远端保存，恢复后接续 native pull/push。
