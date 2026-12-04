@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_fix_the_original_core_rotation_and_optimize_physical_angular_corrections_on_the_new_spherical_shape.py",
-  "source_git_blob": "22eb400c1f53587b6894aebfeaaa8f4feeee5aa0",
+  "source_git_blob": "5ef98a324bb780a3a35dddbb916728fb030829a4",
   "dependency_blobs": {
     "scripts/r938_change_the_actual_spherical_radius_with_a_fixed_world_angular_velocity.py": "974540a810a0b5a91b467928aef8b0cc0f03ed73",
     "scripts/r938_minimize_the_actual_metric_strain_of_a_cartesian_world_velocity_on_saved_complete_support_layouts.py": "e3ddbfbb8dfeb261229c9a93fafe305dd4565199",
@@ -16,21 +16,8 @@
       "bytes": 154458728,
       "sha256": "f6d9fc521c972f73d0ad66556ad501a3910b105df928b70d78d2b58702c46495",
       "members": [
-        "first-physical-spherical-control-operator.npz",
-        "second-physical-spherical-control-operator.npz",
-        "third-physical-spherical-control-operator.npz",
         "new-independent-physical-spherical-control-operator.npz",
         "physical-spherical-band-radius-step.npz"
-      ]
-    },
-    {
-      "folder": "physical",
-      "artifact": 15846654146,
-      "run": 47346004343,
-      "bytes": 100574632,
-      "sha256": "b36fab86b992d56fdbd4a8d89ebc2a147aaa7f4215d862ceda4cf4b4a00a4785",
-      "members": [
-        "selected-physical-angular-field-working.npz"
       ]
     },
     {
@@ -41,6 +28,18 @@
       "sha256": "ab5c7b195c98a6c98d67a499c60dcdf723f5826d07b0ce65ef371c8b7330e975",
       "members": [
         "genuine-new-core-selected_maximum_port.npz"
+      ]
+    },
+    {
+      "folder": "normalized",
+      "artifact": 15852730384,
+      "run": 47354403750,
+      "bytes": 57409462,
+      "sha256": "25a942ca54111a86493ee77f933bae6a9e6caba47b671b3a1b765ff102f4305a",
+      "members": [
+        "working-0-normalized-boundary-physical-velocity-operator.npz",
+        "working-1-normalized-boundary-physical-velocity-operator.npz",
+        "working-2-normalized-boundary-physical-velocity-operator.npz"
       ]
     }
   ],
@@ -92,5 +91,28 @@
   "new_rows_per_exchange": 384,
   "maximum_exchanges": 24,
   "exchange_tolerance": 1e-7,
-  "scope": "One new physical velocity family on the retained actual spherical shape. The original core angular frequency is imposed exactly in its three intrinsic rotation coefficients, and 81 physical Cartesian corrections vanish in the spherical boundary bands. Three retained layouts constrain the new program; the fourth reads the new field. Equal endpoint rates do not assert a common period or closed intermediate orbits. No old geometry, shape program or velocity optimization is recomputed."
+  "scope": "One new physical velocity family on the retained actual spherical shape. The original core angular frequency is imposed exactly in its three intrinsic rotation coefficients, and 81 physical Cartesian corrections vanish in the spherical boundary bands. Three retained layouts constrain the new program; the fourth reads the new field. Equal endpoint rates do not assert a common period or closed intermediate orbits. No old geometry, shape program or velocity optimization is recomputed. Recovery retains the three completed normalized operators; no optimization was reached in the first run. Only the batched material-velocity solve vector shape is corrected. The previously uncomputed independent operator and new velocity program are still the original authorized computations.",
+  "paid_working_operators": [
+    {
+      "name": "working-0-normalized-boundary-physical-velocity-operator.npz",
+      "bytes": 8515663,
+      "sha256": "dcb8e1b9b816bac1acd6908563948860b5024eb1f534d025ad082aa503584164"
+    },
+    {
+      "name": "working-1-normalized-boundary-physical-velocity-operator.npz",
+      "bytes": 18302929,
+      "sha256": "0a3c61c866c08edc4c381ef9b9fa84528ab690857fb6666bca8569697711d3ee"
+    },
+    {
+      "name": "working-2-normalized-boundary-physical-velocity-operator.npz",
+      "bytes": 30613580,
+      "sha256": "ffc4a4ab206796760b1ed5bc5d412843a47ad2a3cf4a510fc3bb38e2dee2d18a"
+    }
+  ],
+  "retained_old_core_rotation": [
+    0.000015240888376745905,
+    0.0003592049580012884,
+    0.5510762795589657
+  ],
+  "recovery_from_run": 47354403750
 }
