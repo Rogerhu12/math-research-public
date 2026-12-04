@@ -8,18 +8,18 @@
     },
     {
       "path": "scripts/contact_H020_actual_downhill_secant_relax_4f20805d.py",
-      "bytes": 17828,
-      "sha256": "606ac7f19abeba7592491e13b705aea2a0b8a53f7c0e3ed5a55d951c271ea50b"
+      "bytes": 22747,
+      "sha256": "1cf2f54cb40be432206ef08b8becbbd5431fb8840ad14a7e72b6c0d65034873d"
     },
     {
       "path": "parameters/contact_H020_actual_downhill_secant_relax_4f20805d.json",
-      "bytes": 2096,
-      "sha256": "1e21b7c3190343d6dd105c219e588a5872b2756ab2e78c1bd0a9a26796675ce4"
+      "bytes": 2194,
+      "sha256": "553d2941667aefda079e640de838d09392e42a1403edc2a5b7a707e275745d1c"
     },
     {
       "path": "parameters/contact_H020_actual_downhill_secant_relax_4f20805d_job.json",
       "bytes": 503,
-      "sha256": "a2727d8b02d40436f8c5fe8e3bb35d39b7bcf0d8795a7bf677dc91bc7009c01a"
+      "sha256": "40f95a66b0e295152c21680478af22459a52a3d10a64d7cbbd3bcd9d88a04b3b"
     },
     {
       "path": "scripts/contact_H020_true_material_slide_received_4f20805d.mjs",
@@ -35,6 +35,11 @@
       "path": "results/contact_H020_true_material_slide_received_4f20805d.json",
       "bytes": 4719,
       "sha256": "d1c8e8038f1f60e32c4d1a72fe06219098978e3e24ec3467e94c3283aa55644a"
+    },
+    {
+      "path": "scripts/contact_released_natural_direction_4f20805d.py",
+      "bytes": 5114,
+      "sha256": "5a4e6d574450b6d719d957a366dfbe0b40d3d45ac8fec1bc0a979d5e6eb798c6"
     }
   ],
   "job": {
@@ -50,7 +55,7 @@
       "--plan",
       "{task}/parameters/contact_H020_actual_downhill_secant_relax_4f20805d.json",
       "--plan-sha256",
-      "1e21b7c3190343d6dd105c219e588a5872b2756ab2e78c1bd0a9a26796675ce4",
+      "553d2941667aefda079e640de838d09392e42a1403edc2a5b7a707e275745d1c",
       "--minutes",
       "270",
       "--kernel-cache-mib",

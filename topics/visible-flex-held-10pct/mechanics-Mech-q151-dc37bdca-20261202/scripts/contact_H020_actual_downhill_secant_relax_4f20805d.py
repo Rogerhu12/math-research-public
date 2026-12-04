@@ -108,6 +108,8 @@ def continuation(a,contract,out):
             body=member(z,rr,ptr['path'])
             check(sha256(body).hexdigest()==ptr['sha256'],'Earlier state hash mismatch')
             put(out/ptr['path'],body);put(out/'progress.json',encoded(ptr))
+            for key in ('post_slip_readouts.json','corrected_material_phase_work.json','natural_direction.json','current_released_spectrum.json','current_released_mode.npz'):
+                if key in rr['outputs']:put(out/key,member(z,rr,key))
     if not (out/'progress.json').exists():return None
     ptr=json.loads((out/'progress.json').read_bytes())
     check(ptr['contract']==contract and ptr['path']=='states/'+ptr['sha256']+'.npz' and
@@ -150,9 +152,10 @@ def run(a):
         from contact_source_predict_correct_4f20805d import ShellRule,relax,source_comparison
         from contact_source_release_measured_control_4f20805d import ReleaseControl
         from contact_released_material_phase_4f20805d import measure
+        from contact_released_natural_direction_4f20805d import path_read
         from contact_source_face_axes_4f20805d import peak_batch
         from contact_grouped_material_tangent_4f20805d import GroupedMaterialTangent
-        check(digest(secant_shell.__code__.co_filename)==q['basis_sha256'] and
+        check(digest(secant_shell.__code__.co_filename)==q['basis_sha256'] and digest(path_read.__code__.co_filename)==q['natural_predictor_sha256'] and
               loaded_sources(frozen,source['model_sha256'],(FreeShell,Contact,Experiment,Q151Geometry),previous)['actual_files_match_signed'],
               'Different actual basis implementation or imported frozen model')
         geom=Q151Geometry.from_cache(a.cache)
@@ -217,33 +220,88 @@ def run(a):
                     res['last']=dict(state=ptr['path'],x=raw(x),extra=raw(extra),potential_J=obs['total_potential_J'],
                                      projected_inf=obs['projected_inf'],source=obs['source_rule'])
                     flush()
-                keep(z,e,current[2]);events=[]
+                keep(z,e,current[2])
+                seed_trial_owner=dict(contract=contract,x=raw(z0),extra=raw(e0))
+                if raw(z)==raw(z0) and raw(e)==raw(e0) and not (out/'natural_direction.json').exists():
+                    moved,trace=path_read(ctrl,high,z,e,current,guard)
+                    trace['owner']=seed_trial_owner
+                    put(out/'natural_direction.json',encoded(trace))
+                    res['natural_direction']=dict(sha256=digest(out/'natural_direction.json'),admitted=trace['admitted'])
+                    if moved is not None:
+                        z,e,current=moved
+                        keep(z,e,current[2])
+                    flush()
+                elif (out/'natural_direction.json').is_file():
+                    trace=json.loads((out/'natural_direction.json').read_bytes())
+                    check(trace['owner']==seed_trial_owner,'Different initial released field owns the saved path')
+                    res['natural_direction']=dict(sha256=digest(out/'natural_direction.json'),admitted=trace['admitted'])
+                    if trace['admitted'] and raw(z)==raw(z0) and raw(e)==raw(e0):
+                        z=np.zeros_like(z0);e=np.zeros_like(e0);current=ctrl.read(high,z,e)
+                        check(raw(z)==trace['endpoint_x_sha256'] and raw(e)==trace['endpoint_pose_sha256'],'Different saved terminal of the measured path')
+                        keep(z,e,current[2])
+                events=[]
                 z,e,current=relax(ctrl,high,mixed,z,e,current,keep,guard,events)
                 ob=current[2];keep(z,e,ob)
                 res.update(stage='current G5 result',actual=ob,stationary=ctrl.allowed(ob),iterations=events,
                            seed_to_current_J=ob['total_potential_J']-ar['total_potential_J'])
                 flush()
                 if not ctrl.allowed(ob):return 2
-                res['shape']=ex.iso.evaluate(z,0.,{'fingers':[dict(f) for f in ob['fingers']]})
-                y=sh.jets(z)[0];delta=y-sh.grid.y0[0]
-                res['registered_native_RMS_from_natural_mm']=float(np.sqrt(np.sum(sh.weights*np.sum(delta**2,axis=-1))/sh.area))
-                for level,nt,cap,key in [(3,512,16,'radial'),(5,256,32,'angular')]:
-                    other=rule(level,nt,cap,0.)
-                    try:small=ctrl.read(other,z,e)[2]
-                    finally:other.stream.close()
-                    res.setdefault('independent_source',{})[key]=dict(rule=small['source_rule'],projected_inf=small['projected_inf'],
-                                         stationary=ctrl.allowed(small),values=source_comparison(small,ob))
+                side_file=out/'post_slip_readouts.json'
+                phase_file=out/'corrected_material_phase_work.json'
+                state_owner=dict(contract=contract,x=raw(z),extra=raw(e))
+                if side_file.is_file():
+                    side=json.loads(side_file.read_bytes())
+                    check(side['owner']==state_owner and phase_file.is_file() and digest(phase_file)==side['measured']['phase_work_sha256'],
+                          'Different post-slip state owns the saved independent readouts')
+                    res.update(side['measured'])
+                else:
+                    res['shape']=ex.iso.evaluate(z,0.,{'fingers':[dict(f) for f in ob['fingers']]})
+                    y=sh.jets(z)[0];delta=y-sh.grid.y0[0]
+                    res['registered_native_RMS_from_natural_mm']=float(np.sqrt(np.sum(sh.weights*np.sum(delta**2,axis=-1))/sh.area))
+                    for level,nt,cap,key in [(3,512,16,'radial'),(5,256,32,'angular')]:
+                        other=rule(level,nt,cap,0.)
+                        try:small=ctrl.read(other,z,e)[2]
+                        finally:other.stream.close()
+                        res.setdefault('independent_source',{})[key]=dict(rule=small['source_rule'],projected_inf=small['projected_inf'],
+                                             stationary=ctrl.allowed(small),values=source_comparison(small,ob))
+                        flush()
+                    face=peak_batch(sh,[('release',144,{'fingers':ob['fingers']},z,np.zeros(2))],48,512,guard)[0]
+                    res.update(face=face['fine_envelope'],face_grid=face['grid'],face_sampling=face['face_sampling'],peaks=face['peak_coordinates'])
                     flush()
-                face=peak_batch(sh,[('release',144,{'fingers':ob['fingers']},z,np.zeros(2))],48,512,guard)[0]
-                res.update(face=face['fine_envelope'],face_grid=face['grid'],face_sampling=face['face_sampling'],peaks=face['peak_coordinates'])
-                flush()
-                phase=measure(sh,cp,geom,a.grid_dir,z,e,{'source':reg['origin'],'observed':ob},guard,
-                              high_rule=high,label='K16 plus measured post-slip displacement')
-                put(out/'corrected_material_phase_work.json',encoded(phase))
-                res.update(stage='complete measured post-slip field',current_phase_work=phase['derivative_resolution'],
-                           phase_work_sha256=digest(out/'corrected_material_phase_work.json'),
-                           scope='Stationarity in the signed 826 shape and six free-world coordinates. The final material-slide work tests an additional physical curve at its own state.')
-                flush()
+                    res['peak_scope']='Principal strains and material chart coordinates. World pressure-peak distances are not reported by these face reads.'
+                    phase=measure(sh,cp,geom,a.grid_dir,z,e,{'source':reg['origin'],'observed':ob},guard,
+                                  high_rule=high,label='K16 plus measured post-slip displacement')
+                    put(out/'corrected_material_phase_work.json',encoded(phase))
+                    res.update(stage='complete measured post-slip field',current_phase_work=phase['derivative_resolution'],
+                               phase_work_sha256=digest(out/'corrected_material_phase_work.json'),
+                               scope='Stationarity in the signed 826 shape and six free-world coordinates. The final material-slide work tests an additional physical curve at its own state.')
+                    flush()
+                    keys=('shape','registered_native_RMS_from_natural_mm','independent_source','face','face_grid','face_sampling','peaks','peak_scope',
+                          'current_phase_work','phase_work_sha256','scope')
+                    put(side_file,encoded(dict(owner=state_owner,measured={k:res[k] for k in keys})))
+                res['stage']='completed source, physical peaks and material work'
+                res['material_and_faces_sha256']=digest(side_file);flush()
+                slope=res['current_phase_work']['potential_J']
+                if slope['candidate_sign_resolved_at_sampled_rule_and_subtraction_precision']:
+                    res['local_stability']=dict(scope='The admissible signed material shift at this actual field decreases energy.',decreasing_side=slope['decreasing_side'])
+                else:
+                    spectrum_file=out/'current_released_spectrum.json';mode_file=out/'current_released_mode.npz'
+                    if spectrum_file.is_file():
+                        spec=json.loads(spectrum_file.read_bytes())
+                        check(spec['owner']==state_owner and mode_file.is_file() and digest(mode_file)==spec['mode_npz_sha256'],
+                              'Different actual field owns the released spectrum')
+                    else:
+                        res['stage']='832 stationary field available; resolving its current released tangent';flush()
+                        spec,mode=ctrl.spectrum(high,z,e,guard)
+                        check(spec['dimension']==len(spec['complete_eigenvalues'])==len(mode)==832,
+                              'Incomplete current free-pose and shape spectrum')
+                        buf=BytesIO();np.savez_compressed(buf,mode=mode)
+                        put(mode_file,buf.getvalue())
+                        spec.update(owner=state_owner,mode_npz_sha256=digest(mode_file),mode_raw_sha256=raw(mode))
+                        put(spectrum_file,encoded(spec))
+                    res['local_stability']={k:spec[k] for k in ('dimension','classification','smallest','tolerance','two_sphere_axis_orbit')}
+                    res['current_spectrum_sha256']=digest(spectrum_file)
+                res['stage']='complete measured post-slip field';flush()
             finally:mixed.stream.close()
         finally:high.stream.close()
     return 0

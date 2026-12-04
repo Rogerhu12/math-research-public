@@ -40,5 +40,6 @@
     ],
     "kp_N_per_mm3": 128
   },
-  "scope": "Start on the signed 512-node descending material orbit at step -18. Vary every old shape coordinate and all six world-pose coordinates together with the measured additional displacement. Use independent phase work again at the corrected field."
+  "scope": "Start on the signed 512-node descending material orbit at step -18. Vary every old shape coordinate and all six world-pose coordinates together with the measured additional displacement. Use independent phase work again at the corrected field.",
+  "natural_predictor_sha256": "5a4e6d574450b6d719d957a366dfbe0b40d3d45ac8fec1bc0a979d5e6eb798c6"
 }
