@@ -28,6 +28,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_add_oblique_wide_support_sections_and_choose_their_weight_against_five_registered_distance_offsets.py
             /topics/visible-flex-new-mechanism/scripts/r938_select_two_independent_mirror_support_sections_and_measure_their_complete_nonround_wide_surfaces.py
             /topics/visible-flex-new-mechanism/scripts/r938_match_both_wide_mirror_lengths_using_the_actual_open_donor_graphs_and_each_running_spatial_support.py
             /topics/visible-flex-new-mechanism/scripts/r938_lengthen_each_registered_wide_mirror_by_support_centers_in_its_own_spatial_plane.py
