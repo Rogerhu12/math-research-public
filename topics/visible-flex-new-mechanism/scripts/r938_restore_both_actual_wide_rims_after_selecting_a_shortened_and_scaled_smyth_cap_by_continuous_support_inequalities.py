@@ -63,7 +63,7 @@ def fixed_measure(ends,r,n):
     for (X,T,U,A,M,D),N in zip(fields,normals,strict=True):
         E=np.sum(T*T,axis=1);F=np.sum(T*U,axis=1);G=np.sum(U*U,axis=1)
         h=np.sqrt(G);p=np.mean(h);l=-np.sum(N*D,axis=1)/G
-        denom=E*G-F*F;v=-np.sum(N*T,axis=1)
+        denom=E*G-F*F
         b0=-np.sum(N*A,axis=1);b1=-np.sum(N*M,axis=1);b2=-np.sum(N*D,axis=1)
         H=(b0*G-2*b1*F+b2*E)/(2*denom);K=(b0*b2-b1*b1)/denom
         true_phiu=(X[:,0]*U[:,1]-X[:,1]*U[:,0])/(X[:,0]**2+X[:,1]**2)
@@ -71,7 +71,7 @@ def fixed_measure(ends,r,n):
             max_cross=float(np.max(abs(F))),max_G_minus_p_squared=float(np.max(abs(G-p*p))),
             minimum_transverse_curvature=float(l.min()),maximum_absolute_principal=float(np.max(abs(H)+np.sqrt(np.maximum(0,H*H-K)))),
             min_physical_azimuth_derivative=float(true_phiu.min()),normal_z=[float(N[:,2].min()),float(N[:,2].max())],
-            minimum_z=float(X[:,2].min()),maximum_z=float(X[:,2].max()),maximum_height_tangent=float(abs(v).max()),
+            minimum_z=float(X[:,2].min()),maximum_z=float(X[:,2].max()),maximum_absolute_radial_height_derivative=float(abs(T[:,2]).max()),
             stored_frame_normal_residual=float(np.max(abs(np.sum(N*T,axis=1))))))
     return result,out
 
@@ -125,7 +125,7 @@ def main():
             if not final['support']['negative_midpoint']:
                 for t in cuts:
                     if t['all_cross_orders']:
-                        cov=bool(t['full_hull_origin_upper']<float(rq*5))
+                        cov=Fraction.from_float(float(t['full_hull_origin_upper']))<rq*5
                         # Any certified whole mouth ranks ahead of a finite-only shoulder; maximize actual physical cut within that tier.
                         eligible.append(((int(truth and cov),int(truth),int(cov),Fraction(t['physical_cut']),
                                min(t['left_to_entire_disk'],t['entire_disk_to_left']),-Fraction(t['physical_scale'])),
