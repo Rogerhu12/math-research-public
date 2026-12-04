@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–386。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–389。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 当前直接缺口（不同对象分别验收）
 
@@ -11,6 +11,8 @@
 ### 本次已缩小的实际缺口（Astra-exact-a95a6ced-20261205）
 
 R387 已构造入口斜率 η、宽度 η/k 的真有界曲率停肩，付整个 mixed 能量图、planar end 和空间period；原整函数接缝仍为 h₀ 加已知一阶项，未归零。R388 已把 R385 允许的具体 λ=.15、e=0、.022 平滑腰，在原metric推进到 x=.79 并付整个负带的非线性存在/嵌入/严格曲率预算；随后一条明示改metric短肩真到完整simple根。因此这张指定有限腰的“全负继续”和“圆弧依赖尚未结束”不再是缺口。剩余准确命题是：给该同一负体的实际全圈二形迹一张正侧解，匹配两条整函数并闭至正则极点；再证明同一闭体 B≤3.10、reach≥.1165（或直接付插柱后对应比率）。R388末端是边圈而非极点，局部曲率界也不代全闭正常管。
+
+R389进一步给全物理M内行与过半帽外P≥4 C̃的完整比较；在R388近根的严格扇区预算和真实周期保持下，额外轴点标量自动消失。新的充分匹配目标是这两条真实整函数；正肩本身还必须保住原根全M。比较判据不提供不动点、满幅覆盖或极限相位误差趋零。
 
 以下保留各路线原接口及其后续已付状态；最新已付项不得重新列为待解。
 
