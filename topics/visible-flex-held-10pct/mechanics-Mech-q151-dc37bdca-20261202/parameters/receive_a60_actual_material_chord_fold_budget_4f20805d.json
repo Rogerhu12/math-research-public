@@ -1,0 +1,44 @@
+{
+  "run_id": 47293587313,
+  "attempt": 1,
+  "case": "fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5",
+  "job_id": 144907666998,
+  "source_revision": "1cd1f10fa7ea509de9a85142a35969d44d1f4ea5",
+  "artifact_id": 15841373104,
+  "archive_bytes": 215287059,
+  "zip_sha256": "df7f677fbc0ef576a50822b76166273b2901131d890e81ac868fc9628a464cb1",
+  "published_manifest_bytes": 115389,
+  "published_manifest_git_blob": "9f5d2ceef767de331b792dd03f13f73a7abcf410",
+  "plan_path": "parameters/fold_a60_actual_chord_near_full_center_4f20805d.json",
+  "plan_sha256": "86a6d848ce121e8159dff38cf6ca968a752adb97a0a806c27901a3c21eba9ef0",
+  "entry": "fold_a60_actual_material_chord_center_4f20805d.py",
+  "entry_sha256": "5a238cf4fa8610caf98637cbf543572bc59cbb43cbd33eee46b4aed89cb27567",
+  "output_prefix": "results/runs/47293587313/extension-1-fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5/output/",
+  "signed_output": {
+    "continuation_identity.json": {
+      "sha256": "a1b64b1e62d375b12fa2e43436be427d740283c116d86e92ad61bb2e6deb681d",
+      "bytes": 3396
+    },
+    "registered_chord_field.json": {
+      "sha256": "ab7340fcbe6db082534c6a4b2fd3aa5882e21459bbeec71902bbc12ca8287098",
+      "bytes": 3694
+    },
+    "incomplete.json": {
+      "sha256": "345da7a3fb9dbb9405b672b93154e5350f92558fe532144b5923ee0ccc91f52c",
+      "bytes": 107
+    },
+    "G3/progress.json": {
+      "sha256": "4f60b46f04ccaf241a9e296e9ee4682705a7d813d24e24a8a54bf96bb1fa4975",
+      "bytes": 87193
+    },
+    "G3/initial_linearization.json": {
+      "sha256": "8387e1cf1f23b9597d502ff048e8989b310f8dc5433bf8a46900109f5a20b5da",
+      "bytes": 1966
+    }
+  },
+  "checkpoint_sha256": "0076e6dee7fd813aed2d42706385380d6fb36efc5d4d0f486491c5a7152cdc4b",
+  "checkpoint_x_sha256": "59acc5629163e7ff3137c680f8639542c46ca9ee3e58d6ffe51f2c435507dbde",
+  "contract": "e01073900fd5473596f252e1ac424c5adfee682c3fd078d23ef89e5cc85b151d",
+  "registered_field_sha256": "8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d",
+  "g5_published": false
+}

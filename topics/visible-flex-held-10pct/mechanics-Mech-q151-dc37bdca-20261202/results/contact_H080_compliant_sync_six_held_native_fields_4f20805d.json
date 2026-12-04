@@ -1,0 +1,290 @@
+{
+  "schema": "q151-original-h080-soft-sync-six-held-controls-v1",
+  "archive_readback_sha256": "0b9115fac3e1cd9591edd37c8e146793bb91c9ff1894953863bd11da8a3a66bf",
+  "source_directory": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/held_h080cs/contact-h080-compliant-sync-L2",
+  "member_digests": {
+    "compact": [
+      "contact_held_complete_curve_small.csv",
+      "5a9246ba74b492157d6b2ecfaf905f5e3c0bb69ba4e1575499f9d26b0c0cf18b"
+    ],
+    "summary": [
+      "contact_held_complete_small.json",
+      "6e7a6eef5103348a69f15e92114554c56b0d0dcaa3dee2a490287f46204c0dc5"
+    ],
+    "physical": [
+      "held_physical_loaded.csv",
+      "851c9a4dd0fc89652752a1d425301a3d572fd3f6fa93a006ef1055939559f01b"
+    ],
+    "measured": [
+      "held_physical_readback.json",
+      "0b9115fac3e1cd9591edd37c8e146793bb91c9ff1894953863bd11da8a3a66bf"
+    ]
+  },
+  "scope": "The original binary archive reader measured all 145 native fields. This selection joins its two signed public tables. The solver rechecks every selected x and both travels against the original archive. A native extremum locates a candidate only.",
+  "cases": {
+    "h080-compliant-sync": {
+      "native_source": {
+        "run": "46926975423",
+        "case": "contact-h080-compliant-sync-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+        "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+        "artifact_id": 15734418475,
+        "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+        "zip_bytes": 1349631
+      },
+      "actual_loaded_fields_read": 145,
+      "actual_npz_sha256": "088b5c14ec8dea23d9ddb710f5e3b057ad187b00f94bf4a15356bd051cc67cfe",
+      "actual_cycle_sha256": "62d531a9c96b2d5463ea2d603a50e8846264e5c0fc8324bd9f46ed652cef037e",
+      "first_targeted_read_indices": [
+        9,
+        18,
+        54,
+        86,
+        94,
+        126
+      ],
+      "selected": [
+        {
+          "index": 9,
+          "theta_deg": 45,
+          "direction": "increasing",
+          "x_sha256": "394cd2d08d380470561e09af6a873e711b2066da0056859a721e0bba91966c97",
+          "d_sha256": "acd2303a5c862d1b34151b62a4b9e3cd1043b915f991a62269ab86f9156f09a4",
+          "finger_travel_mm": [
+            4.554282704784314,
+            4.554283478552405
+          ],
+          "gap": "compliant",
+          "end": "sync",
+          "control_rows": "six upper mean pose components and lower mean yaw",
+          "first_targeted_read": true,
+          "native_observables": {
+            "opening_reaction_N": [
+              4.554285197279773,
+              4.5542838555280145
+            ],
+            "upper_torque_Nm": 0.07398119783766656,
+            "lower_torque_Nm": 0.06759893109338654,
+            "total_torque_Nm": 0.1415801289310531,
+            "membrane_J": 0.0029001038740059273,
+            "bending_J": 0.007089800198501497,
+            "total_potential_J": 0.03083985259295055,
+            "fixed_cosine_over_C0": 1.056836017380124,
+            "two_component_amplitude_ratio": 1.0805507084566743,
+            "fine_middle_abs": 0.001913938888596538,
+            "fine_exterior_abs": 0.0027077143183811036,
+            "fine_interior_abs": 0.003148269134250153,
+            "fine_surface_min": -0.003148269134250153,
+            "fine_surface_max": 0.0027077143183811036
+          },
+          "selection_reasons": [
+            "held parent of negative native polar release"
+          ],
+          "control_sha256": "a5f301916a06bc524cc8685d7d7d326ead0456460c0b2f62b588fab72d6541c1"
+        },
+        {
+          "index": 18,
+          "theta_deg": 90,
+          "direction": "increasing",
+          "x_sha256": "9a81ced23fb3a83311bf23b853ea59d7cc7c8efb5c125efa6730a94d6f1f8645",
+          "d_sha256": "983e51c0f31a4db115e180f3f0cff0c1a970cc5e33f6e108141d316ad050a8bb",
+          "finger_travel_mm": [
+            10.021543806291845,
+            10.021545310250865
+          ],
+          "gap": "compliant",
+          "end": "sync",
+          "control_rows": "six upper mean pose components and lower mean yaw",
+          "first_targeted_read": true,
+          "native_observables": {
+            "opening_reaction_N": [
+              10.021546548212745,
+              10.021546786557149
+            ],
+            "upper_torque_Nm": -1.3415498593108373e-7,
+            "lower_torque_Nm": 1.3863419659357286e-7,
+            "total_torque_Nm": 4.47921066248913e-9,
+            "membrane_J": 0.0010606852416426941,
+            "bending_J": 0.08972776960292163,
+            "total_potential_J": 0.1915573459398093,
+            "fixed_cosine_over_C0": 0.11408868757591736,
+            "two_component_amplitude_ratio": 0.1140886875759186,
+            "fine_middle_abs": 0.0005373647737190882,
+            "fine_exterior_abs": 0.006476681229435676,
+            "fine_interior_abs": 0.006418358869315628,
+            "fine_surface_min": -0.006418358869315628,
+            "fine_surface_max": 0.006476681229435676
+          },
+          "selection_reasons": [
+            "maximum positive-finger opening reaction",
+            "maximum negative-finger opening reaction",
+            "maximum total potential"
+          ],
+          "control_sha256": "4ee67d50cb58e9f23569d95b739b2a74ae7c6793706f61c03f912181a33b0eb8"
+        },
+        {
+          "index": 54,
+          "theta_deg": 270,
+          "direction": "increasing",
+          "x_sha256": "2f82c7d25f89b4b3c51fb3992d31fdbaad16916e043040da5d237ff1d0d0e11f",
+          "d_sha256": "9ed086b7b0efbb050f3c0f365dd86fb77561c517cf4cf14076c3f60846e5d965",
+          "finger_travel_mm": [
+            10.021542117403065,
+            10.021541108283365
+          ],
+          "gap": "compliant",
+          "end": "sync",
+          "control_rows": "six upper mean pose components and lower mean yaw",
+          "first_targeted_read": true,
+          "native_observables": {
+            "opening_reaction_N": [
+              10.021543117118153,
+              10.021543175426192
+            ],
+            "upper_torque_Nm": 5.369216270440135e-7,
+            "lower_torque_Nm": -5.610020475376353e-7,
+            "total_torque_Nm": -2.40804204936218e-8,
+            "membrane_J": 0.0010606860930516084,
+            "bending_J": 0.08972782797805272,
+            "total_potential_J": 0.19155734593905394,
+            "fixed_cosine_over_C0": 0.11408835732468676,
+            "two_component_amplitude_ratio": 0.11408835732470045,
+            "fine_middle_abs": 0.0005373623672965107,
+            "fine_exterior_abs": 0.006476677854041588,
+            "fine_interior_abs": 0.006418356779719358,
+            "fine_surface_min": -0.006418356779719358,
+            "fine_surface_max": 0.006476677854041588
+          },
+          "selection_reasons": [
+            "minimum equatorial two-component amplitude",
+            "maximum bending energy"
+          ],
+          "control_sha256": "5cb6d099e9abc27730dca11038d73f161b566c24b0700cc874eab9f460ba6191"
+        },
+        {
+          "index": 86,
+          "theta_deg": 290,
+          "direction": "decreasing",
+          "x_sha256": "b59581997930d6985f479af47dbb9021b64215add1c7a3d76beb58e3f719fcb6",
+          "d_sha256": "bfa24a9f1c791843857e6d276c4438c678f6a081a74c8cca373fd4e1b587dcc4",
+          "finger_travel_mm": [
+            8.530941428590719,
+            8.530941489712168
+          ],
+          "gap": "compliant",
+          "end": "sync",
+          "control_rows": "six upper mean pose components and lower mean yaw",
+          "first_targeted_read": true,
+          "native_observables": {
+            "opening_reaction_N": [
+              8.530945488537474,
+              8.530941203101687
+            ],
+            "upper_torque_Nm": -0.13959712498936552,
+            "lower_torque_Nm": -0.14444566884378082,
+            "total_torque_Nm": -0.28404279383314635,
+            "membrane_J": 0.001465931538864528,
+            "bending_J": 0.051854902842724725,
+            "total_potential_J": 0.12637591243171195,
+            "fixed_cosine_over_C0": 0.7122910549902883,
+            "two_component_amplitude_ratio": 0.9188077452784446,
+            "fine_middle_abs": 0.0009742458556824654,
+            "fine_exterior_abs": 0.004895728576213861,
+            "fine_interior_abs": 0.0045186452277693545,
+            "fine_surface_min": -0.004895728576213861,
+            "fine_surface_max": 0.004780596717609738
+          },
+          "selection_reasons": [
+            "maximum absolute drive_torque_Nm",
+            "maximum absolute upper_drive_torque_Nm"
+          ],
+          "control_sha256": "bc2bce744a467d828e052743a43312598834641fab7fb763bb6bc22a6c1f22c2"
+        },
+        {
+          "index": 94,
+          "theta_deg": 250.00000000000003,
+          "direction": "decreasing",
+          "x_sha256": "d8b3efa51993579509c59bb02994ce9bad209e3310348b0753857547fdaa418c",
+          "d_sha256": "63cda8c428eb3f0aa0ddd182450445c4bca22324dbfc46c5496d6e3a557e3401",
+          "finger_travel_mm": [
+            8.53093391025975,
+            8.530940518460902
+          ],
+          "gap": "compliant",
+          "end": "sync",
+          "control_rows": "six upper mean pose components and lower mean yaw",
+          "first_targeted_read": true,
+          "native_observables": {
+            "opening_reaction_N": [
+              8.53093768901742,
+              8.530942678021523
+            ],
+            "upper_torque_Nm": 0.13959592799316708,
+            "lower_torque_Nm": 0.14444665890122202,
+            "total_torque_Nm": 0.2840425868943891,
+            "membrane_J": 0.001465935456822602,
+            "bending_J": 0.051854971510685306,
+            "total_potential_J": 0.12637591243172183,
+            "fixed_cosine_over_C0": 0.7122905804926486,
+            "two_component_amplitude_ratio": 0.9188075649881925,
+            "fine_middle_abs": 0.0009742469013466028,
+            "fine_exterior_abs": 0.004895733218389261,
+            "fine_interior_abs": 0.004518647290273441,
+            "fine_surface_min": -0.004895733218389261,
+            "fine_surface_max": 0.004780600653890069
+          },
+          "selection_reasons": [
+            "maximum absolute lower_drive_torque_Nm"
+          ],
+          "control_sha256": "c7914ca82716ca8387f14a1c660fc8d17f2baec4795a94a151fdcd688182e8bd"
+        },
+        {
+          "index": 126,
+          "theta_deg": 90,
+          "direction": "decreasing",
+          "x_sha256": "8a199fbbffbec4d376f58f7a5abc8c4c90365ed99ccba34b62502f2bfb5dfe6f",
+          "d_sha256": "283b13f3c9d83987e743ef2e00beee00e85adfb429c4eb006514d9cce328bdb1",
+          "finger_travel_mm": [
+            10.021543164122656,
+            10.02154128076084
+          ],
+          "gap": "compliant",
+          "end": "sync",
+          "control_rows": "six upper mean pose components and lower mean yaw",
+          "first_targeted_read": true,
+          "native_observables": {
+            "opening_reaction_N": [
+              10.021545115766779,
+              10.021540911827156
+            ],
+            "upper_torque_Nm": 9.031794367020665e-9,
+            "lower_torque_Nm": 1.5791810094288845e-7,
+            "total_torque_Nm": 1.6694989530990912e-7,
+            "membrane_J": 0.0010606853946829046,
+            "bending_J": 0.08972781646551888,
+            "total_potential_J": 0.19155734593961818,
+            "fixed_cosine_over_C0": 0.11408842498151776,
+            "two_component_amplitude_ratio": 0.11408842498233053,
+            "fine_middle_abs": 0.0005373641464750601,
+            "fine_exterior_abs": 0.006476681601066977,
+            "fine_interior_abs": 0.006418359554849944,
+            "fine_surface_min": -0.006418359554849944,
+            "fine_surface_max": 0.006476681601066977
+          },
+          "selection_reasons": [
+            "maximum fine two-face absolute principal strain"
+          ],
+          "control_sha256": "1dd68aba5c18251ca788f814bd0efa62d61c20361a17408ec1c169e920d4da0b"
+        }
+      ],
+      "native_polar_release": {
+        "from_index": 9,
+        "release_index": 1,
+        "x_sha256": "0f9cb7e57c72043bd17dc2c5260bd247f0c82532707927aa54b45faa54e1009c",
+        "classification": "negative_at_reported_resolution",
+        "scope": "The six registered fields are held states. The released field and its measured negative direction are distinct."
+      }
+    }
+  }
+}

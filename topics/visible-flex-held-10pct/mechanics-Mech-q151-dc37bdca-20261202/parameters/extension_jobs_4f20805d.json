@@ -1,54 +1,30 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Prioritize the two remaining fine H040 hand-held peak candidates by continuing their actual saved G3 iterates on the material-enriched G5 chart, reusing the original reference maps. Measure the missing 35 material directions at the actual original-ring 45-degree M9 center without resolving it. Recover the five H060 half-amplitude corrections from the already measured natural cross and Hessian actions, with physical reconstruction checks before accepting a numerically independent complement; no eigenvalue clipping or threshold relaxation.",
+  "purpose": "Continue the primary hand-held analysis using seven actual H080 synchronous compliant-finger fields: reuse six signed 627-component gradients and evaluate only their twelve missing material directions, with a full gradient only for the uncovered lower-torque state. Correct only the force-peak and actual held pre-release states when needed. Resume the actual 60-degree material-enriched fold iteration after its completed source sections. Locate the remaining W1 and broad-shoulder energy/strain discrepancies from saved physical fields without new equilibria or spectra.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free-out75-M12-actual-G3-to-enriched-G5",
-      "script": "contact_H040_from_actual_G3_to_enriched_G5_4f20805d.py",
+      "name": "contact-H080-soft-sync-seven-real-fields-phase-force-and-prerelease",
+      "script": "contact_H080_sync_seven_held_fields_material_phases_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_free_out75_K24_M12_actual_G3_material_G5_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_sync_signed_seven_held_phase_states_4f20805d.json",
         "--plan-sha256",
-        "ae4f9258936fd59cba7ff266feab97c4cb2818a4c4bbb7aabf039e79d275394f",
+        "f8c4640602875cb06ae1c40e0045294a569747c703d935eddb82e8a48e51e0fc",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
         "--kernel-cache-mib",
-        "7500"
-      ]
-    },
-    {
-      "name": "contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5",
-      "script": "contact_H040_from_actual_G3_to_enriched_G5_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_soft_free_out270_K24_M16_actual_G3_material_G5_4f20805d.json",
-        "--plan-sha256",
-        "1c8c82cb4b017f7318a6489c202af6c5a4fcd250b003849dec64423d894ee9d9",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
+        "7500",
         "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "7500"
+        "270"
       ]
     },
     {
-      "name": "fold-a45-original48-K65-M9-center-true35-material-virtual-work",
-      "script": "fold_center_original48_material_work_4f20805d.py",
+      "name": "fold-a60-original48-K65-M9-actual-chord-center-G3-step9-resume",
+      "script": "fold_a60_actual_material_chord_center_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -57,14 +33,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_a45_K65_M9_true35_material_work_4f20805d.json",
+        "parameters/fold_a60_actual_chord_near_full_center_4f20805d.json",
         "--plan-sha",
-        "985b9e8481ba387d6526191b18f03a5b01d399df0ce3c6fa340d38130bd7529a",
+        "86a6d848ce121e8159dff38cf6ca968a752adb97a0a806c27901a3c21eba9ef0",
         "--minutes",
-        "255"
+        "267",
+        "--resume",
+        "47293587313/1/fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5/15841373104/df7f677fbc0ef576a50822b76166273b2901131d890e81ac868fc9628a464cb1"
       ]
     },
     {
+      "name": "H010-phase5-K57-W1-material-redistribution-G5-even-odd",
+      "script": "amplitude_measured_meridian_pair_distributions_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -73,16 +53,30 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.json",
+        "parameters/amplitude_H010_K57_W1_actual_phase5_population_and_peaks_4f20805d.json",
         "--plan-sha",
-        "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+        "109a23353770a0321bcc5d23caa381b67c758831e32639ce49a2a17d8e4cd78b",
         "--minutes",
-        "269",
-        "--max-steps",
-        "60"
-      ],
-      "name": "H060-five-half-fields-from-measured-natural-cross",
-      "script": "amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py"
+        "260"
+      ]
+    },
+    {
+      "name": "H010-full-zero-H040-full-L3-wide-shoulder-material-redistribution",
+      "script": "amplitude_measured_meridian_pair_distributions_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_H040_actual_L3_broad_shoulders_population_and_peaks_4f20805d.json",
+        "--plan-sha",
+        "591765dd6f2a386da1c9319f1ec3d2060f741ec0bac0f7ed626a26664420f6b5",
+        "--minutes",
+        "260"
+      ]
     }
   ]
 }

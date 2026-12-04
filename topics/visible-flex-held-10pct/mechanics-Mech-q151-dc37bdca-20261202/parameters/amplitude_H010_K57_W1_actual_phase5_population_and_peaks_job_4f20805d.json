@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H010-phase5-K57-W1-material-redistribution-G5-even-odd",
+      "script": "amplitude_measured_meridian_pair_distributions_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_K57_W1_actual_phase5_population_and_peaks_4f20805d.json",
+        "--plan-sha",
+        "109a23353770a0321bcc5d23caa381b67c758831e32639ce49a2a17d8e4cd78b",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}
