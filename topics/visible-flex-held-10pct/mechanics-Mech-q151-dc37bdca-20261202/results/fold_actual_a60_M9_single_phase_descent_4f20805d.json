@@ -1,0 +1,125 @@
+{
+  "schema": "q151-actual-fold-one-phase-feasible-descent-reception-v1",
+  "producer": {
+    "run_id": 47271945242,
+    "job_id": 144836432588,
+    "attempt": 1,
+    "case": "fold-a60-actual-K65-M9-G3-one-true-phase-direction",
+    "source": "6afb67a24e8f19fd202a72376b7f98de8402c2ca",
+    "artifact": 15811782806,
+    "artifact_bytes": 3021,
+    "artifact_zip_sha256": "2a2ee3ac20a0cb3802b64212b51a3418a5dd53d4eee070f572ca1bfb12e72f17",
+    "run_sha256": "534095e3868d4ecb614fdf5e896268661e06df1807d082e984cf14bf713f5314",
+    "result_sha256": "5ea97e6ee65de5c35cd4f25e10174bc8289e6176aaa10470529f8245345481a5"
+  },
+  "parent_source": {
+    "entry_sha256": "40941c095db9dba3118702dfa4dcf34aba8bd45b95328ba591ab5487bc110f3b",
+    "manifest_bytes": 299639,
+    "manifest_git_blob_sha1": "259a6960db33cef4132fc618c8c0d6ade0f47a73",
+    "producer": "47227661233/1/fold-a60-actual-original48-K65-M7-to-M9-shared-natural/15808243618/e44acfe0fd33e2d7aece09261fcf12593a8d5ea432de3476c8838ad61df52bff",
+    "source_sha": "8256d58f543dd5bdef4c200d7d70c58d652b43f9"
+  },
+  "parent_source_receipt_sha256": "4ed5156cc3ad9ac2bed614bdd3cd6e6c36afcbb89588c5390f7dfe01c42599d1",
+  "plan_sha256": "464523211966847619cadf779578bb45e724467e6dfe925d01f21b718cca938b",
+  "direction_sha256": "90546c11dca5116fdef0e50a2f5c260c6fb7a52796b5df8ccc3633d5f6d2b7f4",
+  "fixed_material_ring": "Original 48-node radial grid and its two physical material rings",
+  "nested_trial_space": "Original F15 with one added material chord (F55+F65)/2-F60",
+  "assessed_state": {
+    "C_mm": 8.444160952020571,
+    "K": 65,
+    "M": 9,
+    "degree": 60,
+    "h_mm": 0.008178520245601341,
+    "reference_h_mm": 0.028,
+    "x_sha256": "2faf9e141dda071e0f91e1d300adc85bfd1602f3459f1554d159356884b2e340"
+  },
+  "source": "Original G3/128 at the signed M9 center only",
+  "source_blocks": 328,
+  "old_allowed_section_directions": 3712,
+  "old_stationarity": {
+    "inner_tolerance": 1e-8,
+    "observed_inf": 3.8490081174929455e-10,
+    "observed_l2": 1.3969453543532948e-9,
+    "saved_inf": 3.8490081174929455e-10
+  },
+  "reference_metric": "Original native natural metric at h=0.028 mm",
+  "orthogonalization": {
+    "border_native_curvature": 0.003062010514875091,
+    "direct_native_curvature": 0.003062010514780467,
+    "finite_orthogonality_old_work_bound": 1.2161048774850757e-19,
+    "metric_observed_error": 1.2304567089771634e-13,
+    "new_coordinate_identified": true,
+    "new_last_coordinate": 18.07160232516123,
+    "normalized_control_inf": 8.258845802016174e-15,
+    "normalized_curvature": 1.0000000000003613,
+    "normalized_gauge_inf": 1.3689599518942782e-12,
+    "orthogonality_inf": 7.440987280756901e-11,
+    "physical_C_S_variation": [
+      2.225444097548065e-15,
+      8.258845802016174e-15
+    ],
+    "retained_leakage_squared": 2.3205444166664122e-23,
+    "signed_original_gauge_inf": 2.2648549702353193e-14
+  },
+  "membrane_J": 1.4446321414768816e-8,
+  "bending_J": 3.171202167418031e-7,
+  "virtual_work": -0.0028983462438747095,
+  "old_plus_new_coordinate_work": -0.0028983462438747377,
+  "engineering_stationarity_tolerance": 0.00002,
+  "conservative_derivative_to_engineering_tolerance": 144.9173120085941,
+  "observed_derivative_disagreement": 3.702827229042904e-12,
+  "centered_derivative": [
+    -0.0028983462488030897,
+    -0.0028983462451002626
+  ],
+  "trials": [
+    {
+      "step": 0.0001,
+      "energy_change_J": -2.8613921439611785e-10,
+      "actual_C_S_mm": [
+        8.444160952020573,
+        -1.7763568394002505e-15
+      ],
+      "gauge_inf": 2.4384166853002848e-14,
+      "min_area_ratio": 0.9999644947378915,
+      "registration_min_eigen_mm2": 1858.0185008023175
+    },
+    {
+      "step": -0.0001,
+      "energy_change_J": 2.935300353645001e-10,
+      "actual_C_S_mm": [
+        8.444160952020571,
+        -1.7763568394002505e-15
+      ],
+      "gauge_inf": 2.2245200181253727e-14,
+      "min_area_ratio": 0.9999635849005829,
+      "registration_min_eigen_mm2": 1858.0184812538873
+    },
+    {
+      "step": 0.00005,
+      "energy_change_J": -1.4399345963410453e-10,
+      "actual_C_S_mm": [
+        8.44416095202057,
+        -3.552713678800501e-15
+      ],
+      "gauge_inf": 1.7299109339777143e-14,
+      "min_area_ratio": 0.9999642672779313,
+      "registration_min_eigen_mm2": 1858.0184959152348
+    },
+    {
+      "step": -0.00005,
+      "energy_change_J": 1.4584116487592175e-10,
+      "actual_C_S_mm": [
+        8.444160952020573,
+        0
+      ],
+      "gauge_inf": 2.6665722435379056e-14,
+      "min_area_ratio": 0.9999638123592768,
+      "registration_min_eigen_mm2": 1858.018486141029
+    }
+  ],
+  "fixed_controls_feasible_descent_observed_G3": true,
+  "relaxed_new_center": false,
+  "G5_assessed": false,
+  "augmented_fold_thickness_determined": false
+}
