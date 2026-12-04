@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_close_the_recorded_common_clock_in_two_disjoint_interior_curvature_windows_and_read_the_entire_existing_ruled_rim.py",
-  "source_git_blob": "50678ea42e50cb80069c441a12a4816b8d4bfdc6",
+  "source_git_blob": "c332197e3cef0bc0cd1bcc4a11c5522d19048d9a",
   "dependency_blobs": {
     "scripts/r938_close_both_real_polar_axis_positions_before_solving_the_two_shared_metric_moments.py": "fa0683cf5203c62ae04eb075ccddb727b3ff525a",
     "scripts/r938_close_two_real_polar_meridians_under_their_compatible_gauss_curvatures_and_registered_quarter_frames.py": "cf43d4fa87650ba20776211bed0e5e223d9b4d20",
