@@ -44,6 +44,27 @@ $$
 $$
 in the minimum energy, by the Lipschitz bound before minimizing over rotations. Directed data and this loss can certify an exclusion for *every* pose using (1). A minimizer of a finite lower bound is a starting pose, and may still violate a hard-rim separation, the diameter, or higher frequency observations.
 
+## High angular modes and a fixed finite metric tolerance
+
+The high-frequency *pose dependence* has an exponential tail, even with only the true isometric speed bounds on the two hard rims. Put $p_-\le P\le p_+$ on the annulus and $K_0=p_+/p_-$ in the next estimate. Let $C_k(\omega)$ denote the contribution of positive frequency $k$ to the matrix $C(\omega)$. For $kT\ge2$ and $4K_0^2 kT e^{-kT}\le 1/2$,
+$$
+ \|C_k(\omega)\|_*\ \le\
+ 4\pi P_LP_R\,\frac{50k}{p_-^2}
+             (1+2K_0^2 kT)e^{-kT} .
+ \tag{4}
+$$
+Here the norm is the sum of singular values. For the proof, $\phi_L(y)=e^{-ky}(1-e^{-2k(T-y)})/(1-e^{-2kT})$ and $\phi_R(y)=\phi_L(T-y)$. Integration on $0\le y\le1/(2k)$ gives $Q_{LL}>.28p_-^2/k$, and the right diagonal has the same lower bound. The off-diagonal is below $1.04p_+^2T e^{-kT}$. Its ratio to the smaller diagonal is at most $1/2$. Consequently the diagonal inverse entries are below $5k/p_-^2$ and the absolute off-diagonal inverse entry is below $18p_+^2 T k^2e^{-kT}/p_-^4$. Integration by parts around each closed rim, and its given transverse speed, give $|kX_{i,k}|,|V_{i,k}|\le P_i$. Thus $|U_L|\le2.05P_L,\ |U_R|\le2.05 e^{-kT}P_L$ and $|W_R|\le2.05P_R,\ |W_L|\le2.05e^{-kT}P_R$. The nuclear norm of each outer product is bounded by the product of its vector norms, also after taking the real part. Substitution gives (4).
+
+A minimizing posed solution of the finite-mode problem has all-mode energy within $4\sum_{k>N}\sup_\omega\|C_k(\omega)\|_*$ of the minimum over the same allowed poses: the discarded self-energies are independent of pose, and the two cross traces differ by at most four times the sum. This comparison also holds when the position of a given true polar point is prescribed. It does not bound the discarded pose-independent energy or the second-jet error of a truncated position. In both selected small-core reciprocal lapses all fourteen free controls of $j-1$ are negative, hence $\lambda=j^{-1/2}\ge1$ and $T=\int_{\sqrt c}^1 \lambda\,dr/r\ge\log(1/\sqrt c)>1.29$. For example $p_->.45,p_+<.92$ follow on the actual outer annulus by bounding the stored polynomial addition by $[-.011,.417 y^5(1-y)]$ and the cubic B-spline correction between $-.058$ and $.058$: the resulting $q$ is between $.391+.77r^2$ and $.547+.77r^2$, with room for the declared dyadic rounding. Here (4) decreases exponentially already over the accessible low and middle modes. [Two selected targets](../notes/2026-12-04-47290750958-two-reciprocal-lapses-pass-the-full-latitude-and-two-end-mean-gates.md) · [Polynomial coefficients and terminal bounds](R938-the-outer-positive-latitude-excludes-the-frozen-small-core-clock-and-admits-a-convex-lapse-repair.md)
+
+For completeness the earlier near-isometry moment estimate also applies to a pose search at a fixed positive tolerance $\eta<1$, provided the two cuts still lie in exactly matched hard collars. Set $A=2\pi\int P^2dy$ and let $\Gamma$ be the fixed Gauss–Bonnet curvature integral from those two boundary traces. Let $\mu_N=\max_{0\le k\le N}\lambda_{\max}(D_k,Q_k)$, with $D_0=T^{-1}\left(\begin{smallmatrix}1&-1\\-1&1\end{smallmatrix}\right)$ and $D_k=\left(\begin{smallmatrix}d&-a\\-a&d\end{smallmatrix}\right)$ for $k>0$. These are the exact Dirichlet energy matrices of the two harmonic functions. The optimal vector test in the source moment proof has boundary pairing $\mathcal E_N$, squared mass norm $\mathcal E_N$ and Dirichlet energy at most $\mu_N\mathcal E_N$. Cauchy–Schwarz bounds its gradient $L^1$ norm by $\sqrt{A\mu_N\mathcal E_N}$. The [clamped finite-error inequality](R937-clamped-harmonic-moments-and-a-global-bending-budget.md) consequently implies
+$$
+ \sqrt{\mathcal E_N}\le
+ \sqrt{(1+\eta)[2(1+\eta)AB^2+2\Gamma]}+
+ \left(\sqrt{\frac{1+\eta}{1-\eta}}-1\right)\sqrt{2(1+\eta)A\mu_N}.
+$$
+This estimate bounds every pose that attains the stated radius and metric tolerance. It does not use the target's pointwise Gaussian curvature as the actual Gaussian curvature of an approximate surface.
+
 ## One position with all six true end jets
 
 Fix a pose and accept the moved end jets as data. The minimum forcing $f_k^0=\sum_i\phi_i(Q^{-1}b)_i$ gives a position with the required values and first derivatives. To obtain both second radial derivatives without changing those four traces, set the required end forces to $g_i=P_i^{-2}(X_{yy,i}-k^2 X_i)$. Choose a linear function $w_k(y)$ taking values $g_i-f_k^0(i)$ at the two ends, and $\rho=(y/T)(1-y/T)$. With $Q^\rho_{ij}=\int P^2\rho\phi_i\phi_j\,dy$, replace $f_k^0$ by
