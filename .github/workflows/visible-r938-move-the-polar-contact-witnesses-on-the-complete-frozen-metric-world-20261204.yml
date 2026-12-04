@@ -1,4 +1,4 @@
-name: Change the complete physical polar annulus and both labels on one frozen nonconstant metric
+name: Move the certified contact positions and both true polar tangent planes
 on:
   push:
     branches: [main]
@@ -230,7 +230,7 @@ jobs:
           import hashlib,json,os,runpy,sys,time,traceback
           from pathlib import Path
           root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
-          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='1aa94931d2090f8ea62a4e262fa52e2b477d1656'
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='3c075ebf2d77cfa93af7c6d98af7eca3d3b423a3'
           for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
               src=(root/k).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
