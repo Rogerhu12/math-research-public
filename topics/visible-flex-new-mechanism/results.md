@@ -1,5 +1,14 @@
 # 结果索引
 
+## 同向双极圆、完整折返板与实际可行范围
+
+- [四真标的宏幅、两同向平盘和有明确平滑半宽的完整厚闭球](results/R938-two-coaxial-evenly-oriented-planar-poles-on-a-rounded-u-shaped-sheet-have-a-strict-thickness-and-material-amplitude-budget.md)。
+- [同一完整已证厚球的两个真实内距严格排一切角标注册](results/R938-a-fold-angle-distance-on-the-rounded-u-sheet-excludes-all-registrations-of-the-fixed-image-at-one-part-per-million.md)。
+- [原两斜盘越面非凸平行体的全管和短前支排除](results/R938-three-nonconvex-parallel-bodies-cross-the-skew-cap-planes-and-have-a-certified-tube-but-a-short-front-contour-excludes-every-material-registration.md)。
+- [三条真实长前支仍有离轴短路](notes/2026-12-04-47410491588-three-long-skew-polar-fronts-lengthen-the-central-meridian-and-retain-an-oblique-shortcut.md)。
+- [加宽侧翼与全部采样共同相位的闭球实读](notes/2026-12-04-47411695339-broader-lateral-wings-lengthen-the-side-routes-but-a-common-material-phase-still-gives-a-longer-hard-chord.md)。
+- [闭内禀旋转、空间非旋球面的已知定性存在性及定量限制](notes/literature-compact-killing-20261114.md)。
+
 ## 双倾斜极盘的无标签全空间排除
 
 - [真实厚闭体必须避开一整个空间开透镜并越过至少一个极切平面](results/R938-a-thick-completion-of-the-two-skew-circular-caps-must-miss-a-whole-lens-and-cross-a-polar-support-plane.md)。
