@@ -568,3 +568,9 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 第69批源 `4167a8c4637f1a6d7525027825fd48e03047cafc` 由PR76合为 `d1d86f26c5bddb7d27b053aea7aa6cb56ceaf0ac`，Actions #75 [run 47254868719](https://github.com/Rogerhu12/math-research-public/actions/runs/47254868719) 已启动。本批三个独立请求共2407 B，SHA256 `8dcdbfbdc67f982288a34810cb03a08318ebe931a0a297745259567292e02169`。[冻结命令及顺序](parameters/extension_jobs_4f20805d_batch70.json)。0.6 mm手持实际4149维位形的1024角余力为.00329053，须重求平衡。固定材料首点以签名的120个系数和质心从自然A计算；完成几何测量及两次坐标重放并未产生新天然矩阵。0.1 mm五个实i23分别取自#63和#69，新的末段对接结果待回。45°原48环K65/M7真中心及新增33正幅控制已按原文重建。
 
 03:01 UTC终端握手返回HTTP 502；本次通过普通UTF-8后备方式登记。使用同一源代码主体逐字重建手持压区、45°折点及三角33态三个摘要。最近一次双库实际拉取为公库02:39:10 UTC、私库02:45:31 UTC，根README仍为b9484a5及f91824a。[真实拉取回执](results/runs/46952928086/extension-3-rules-refresh/output/rules.json)。
+
+### 2026-12-04 11:32（Asia/Taipei） 第71批，两厚正幅源角、0.2 mm五末段与同角去返
+
+第70批源 `ef2bbd4f2dcddecafa8b05da5480a60d0ed0b3a7` 经PR77合为 `ca222279b815f65abe86d23bbe06302b993d87ba`，Actions #76 [run 47256585748](https://github.com/Rogerhu12/math-research-public/actions/runs/47256585748)。本批收到0.2 mm五角后段55态、0.4 mm软指去270°以及0.8 mm同步310°的两真实K16场。前者从签名源摘要逐字重现；两个手持回件与原官方小件字节相同。冻结请求1593 B，SHA256 `16edf532351318e5cc288932654e8e23b09f9c586e8d80c9cd825a470b7c86a0`，两项实算分别核.2 mm五条末段和两厚150个尚未测的源角场。[冻结请求](parameters/extension_jobs_4f20805d_batch71.json)。
+
+03:08 UTC核工程目录内c813的10个notes和4个results条目，与上次检查逐路径、模式和Git对象相同。03:31 UTC本机终端握手仍返回HTTP 502，采用普通UTF-8后备提交。此前第3次本会话只读规则刷新公库02:39:10、私库02:45:31 UTC真实拉取完成。03:26启动第4次刷新。[第3次实际拉取收据](results/runs/46952928086/extension-3-rules-refresh/output/rules.json)。

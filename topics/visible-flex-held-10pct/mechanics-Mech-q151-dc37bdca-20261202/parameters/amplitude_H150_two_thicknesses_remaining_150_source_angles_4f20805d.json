@@ -1,0 +1,164 @@
+{
+  "physical_plan": "parameters/amplitude_H150_h010_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+  "physical_plan_sha256": "0a46f0ce9bdcc4b2e5fcc793557d9f732214fe34887fc1a37b28508edd6fff7a",
+  "G5_coordinates": "results/runs/47161130215/extension-1-fold-source-a30-original-48ring-K65-to-K81-G3-G5/output/G5/segment-000/progress.json",
+  "G5_coordinates_sha256": "938531044082312611c4f914a3266f88f07ee6d20c471f3b91a2ea40b0667625",
+  "operators": {
+    "scripts/amplitude_stepwise_positive_fixed_curves_4f20805d.py": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+    "scripts/amplitude_multithickness_fixed_paths_4f20805d.py": "90f5027ee98070d5e2f275d511aa50eb9ab38bb17d1e1209225496872147468d",
+    "scripts/amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_H060_L2_path_corrector_4f20805d.py": "f2966309755cc5fbf184e96fe60a24d6de6c66dd781ca2b36ba79164e7704152",
+    "scripts/amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "scripts/amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "scripts/amplitude_source_B_registration_4f20805d.py": "3091a20818e18062af23d5b45cac0c5649c9f14b190b1948944ad732c8f7e95e",
+    "scripts/amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_multithickness_fixed_path_inputs_4f20805d.py": "57cb2e69727e11ddaf151e58d3eb8b4da220b660eacdb87dbb827a007b205e8f",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/free_shell_source_angular_half_4f20805d.py": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+    "scripts/amplitude_fixed_path_angular_source_4f20805d.py": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "scripts/amplitude_actual_registered_path_groups_source_orbit_4f20805d.py": "c996d4d9468376c969dc513077d200c367a7bece06191bafabc57e90ed97a6e5"
+  },
+  "previous_sixty": {
+    "path": "results/runs/47232027285/extension-1-H150-h010-h020-sixty-actual-i3-to12-shared-odd-orbit/output/angular_path_fields.csv",
+    "bytes": 79611,
+    "sha256": "08d1ab40d8d99cb4e886507487905b391f65195b4ea6aebc22983b55dadf86c0"
+  },
+  "families": [
+    {
+      "physical_plan": "parameters/amplitude_H150_h010_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+      "physical_plan_sha256": "0a46f0ce9bdcc4b2e5fcc793557d9f732214fe34887fc1a37b28508edd6fff7a",
+      "case": "H150_h010",
+      "angles": [
+        45,
+        60,
+        90
+      ],
+      "indices": [
+        3,
+        12
+      ],
+      "expected_measured_fields": 30,
+      "git_manifest": [
+        132069,
+        "d5dde7274220d7283249ec70a2eb05e6addc534b"
+      ],
+      "parent": {
+        "producer": "47213375578/1/H150-h010-actual-restored-angles-i3-to12/15787766880/4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+        "revision": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+        "source_sha256": "5dfede1d84fb657dc92cefcbb236c0f3a1af9f7b5ff543d43169d02d6923cbd3",
+        "summary_sha256": "80d90da1f882b3b2df1d56556acc9546d6f9f2528793fb76ccdec0f53259b8ea"
+      }
+    },
+    {
+      "physical_plan": "parameters/amplitude_H150_h010_actual_a0_a30_i13_to23_4f20805d.json",
+      "physical_plan_sha256": "32d4532fee98c288848738ece6a007d3166ea4246a2d1a556538e6102c6410d5",
+      "case": "H150_h010",
+      "angles": [
+        0,
+        30
+      ],
+      "indices": [
+        13,
+        23
+      ],
+      "expected_measured_fields": 22,
+      "git_manifest": [
+        97423,
+        "beb319afadfb394ae0921835e879fedfa4042061"
+      ],
+      "parent": {
+        "producer": "47214967981/1/H150-h010-original-a0-a30-from-i12-to-i23/15786804510/556d450f2e7b4e16b3047aa5a91d28a68efb7110a74f47127522a76903a661f7",
+        "revision": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+        "source_sha256": "f693218d109c9f1768e205ae72fb019f2911f4cf4ac08bc88c243743ab2c9efb",
+        "summary_sha256": "64af6be7f45086dfac1e7ce2393f76cbbae02b8a54c510693f1bb7aade51187f"
+      }
+    },
+    {
+      "physical_plan": "parameters/amplitude_H150_h020_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+      "physical_plan_sha256": "ee1d267905bc9d8afda78db8232b7cc0f444a7f5bf4be847506c7ed26e857315",
+      "case": "H150_h020",
+      "angles": [
+        60
+      ],
+      "indices": [
+        3,
+        12
+      ],
+      "expected_measured_fields": 10,
+      "git_manifest": [
+        45628,
+        "9cf10029baa5f4bfbb6894189c62399c17a7c779"
+      ],
+      "parent": {
+        "producer": "47213375578/1/H150-h020-actual-restored-angles-i3-to12/15785427151/5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+        "revision": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+        "source_sha256": "e433293ac5fb827abafcd97e2545f60664178b2178af504280bcb191bbed9606",
+        "summary_sha256": "8192564518d172f53cfd91d6c339f66974bdd5e2d9b9faeaaf3f99a54623e428"
+      }
+    },
+    {
+      "physical_plan": "parameters/amplitude_H150_h010_three_actual_i13_to23_4f20805d.json",
+      "physical_plan_sha256": "785dbac042da21ef8f4df59203ec95dceded849c6857734434aaf71cc754c309",
+      "case": "H150_h010",
+      "angles": [
+        45,
+        60,
+        90
+      ],
+      "indices": [
+        13,
+        23
+      ],
+      "expected_measured_fields": 33,
+      "git_manifest": [
+        145017,
+        "c2a537d6e1efb178f8b911d9812e4da52c82a383"
+      ],
+      "parent": {
+        "producer": "47238973475/1/H150-h010-three-actual-positive-i13-to23/15803522160/ce7f0bb8ebc2bd2fd96d5f739d221d18336ce662c0d32492925afcec43bb743d",
+        "revision": "41dc56d341bd22ac10278a14e019f577acb7f7d0",
+        "source_sha256": "7fd7f6e7157f1d328df7e86b7800e5ed3468c16f385e0be61c56385481bb71d6",
+        "summary_sha256": "96c1f4aecb0958878bffd6e1fbfe7280c33540d7c338298e196c4d33b2e35ba3"
+      }
+    },
+    {
+      "physical_plan": "parameters/amplitude_H150_h020_five_actual_i13_to23_4f20805d.json",
+      "physical_plan_sha256": "6632421de7519abe351b8e22347d7e7441706a26a969826452d72535575463dd",
+      "case": "H150_h020",
+      "angles": [
+        0,
+        30,
+        45,
+        60,
+        90
+      ],
+      "indices": [
+        13,
+        23
+      ],
+      "expected_measured_fields": 55,
+      "git_manifest": [
+        240051,
+        "3b462d31186ae600273f90cb02baa24c72c0058a"
+      ],
+      "parent": {
+        "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+        "revision": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+        "source_sha256": "4f9747c3ccaecb4eaf2368aadb416854105089ebb491c6e5760170aa87c2c7af",
+        "summary_sha256": "625bb0a7e945b3cdb78e513e5c7f5bafd686c4f27123b9cd96f0089297a062ec"
+      }
+    }
+  ],
+  "parent": [
+    "47213375578/1/H150-h010-actual-restored-angles-i3-to12/15787766880/4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+    "47214967981/1/H150-h010-original-a0-a30-from-i12-to-i23/15786804510/556d450f2e7b4e16b3047aa5a91d28a68efb7110a74f47127522a76903a661f7",
+    "47213375578/1/H150-h020-actual-restored-angles-i3-to12/15785427151/5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+    "47238973475/1/H150-h010-three-actual-positive-i13-to23/15803522160/ce7f0bb8ebc2bd2fd96d5f739d221d18336ce662c0d32492925afcec43bb743d",
+    "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858"
+  ],
+  "expected_measured_fields": 150
+}

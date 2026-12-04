@@ -918,3 +918,16 @@ cmp /tmp/q151-70-fold45.json results/fold_45_original48_actual_K65_M7_center_rec
 node scripts/receive_positive_fixed_path_suffix_4f20805d.mjs . parameters/receive_H150_h010_45_60_90_actual_i13_i23_4f20805d.json /tmp/q151-70-h010.json
 cmp /tmp/q151-70-h010.json results/H150_h010_45_60_90_actual_i13_i23_received_4f20805d.json
 ```
+
+### 11.84 第七十一批的薄壳正幅覆盖、五条零端连接与同角手持对照（4f20805d）
+
+[两项冻结请求](parameters/extension_jobs_4f20805d_batch71.json)。第一项以0.2 mm的五个真实i23、各自前驱和同厚独立零场核五条材料连接。第二项在同一48环几何上分别恢复5个原生产档，场数30、22、10、33、55；以真实位形和先前60场逐项去重。恢复原G5/128能量与全梯度，加奇128后合成256点，重新投影至完整及保留控制空间。Actions按真实原整份清单的Git blob与字节数、NPZ、556块完整源累计及六组几何读数验身份。[五个i23与独立零](parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json) · [150个新读场的来源](parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_4f20805d.json)。
+
+#73的两个手持小件保持官方UTF-8原文。0.4 mm软指的接触积分为96×3072，两场应变峰比较为48×512；0.8 mm固定同步的去返310°独立测量使用原两场和同一世界姿态。由工程根执行：
+
+```sh
+cmp results/runs/47250893159/extension-1-contact-H040-soft-out270-K24-M8-to-M12-on-fine-pads/output/ritz_summary.json results/contact_H040_soft_out270_K24_M12_fine_pad_received_4f20805d.json
+cmp results/runs/47250893159/extension-1-contact-H040-soft-out270-K24-M8-to-M12-on-fine-pads/output/independent_h8_sync/sync_pair_small.json results/contact_H080_fixed_sync_K16_same_310_actual_pair_4f20805d.json
+node scripts/receive_positive_fixed_path_suffix_4f20805d.mjs . parameters/receive_H150_h020_five_actual_i13_i23_4f20805d.json /tmp/q151-71-h020.json
+cmp /tmp/q151-71-h020.json results/H150_h020_five_actual_i13_i23_received_4f20805d.json
+```
