@@ -26,9 +26,11 @@ def transform(W,model,c):
 
 def actual(W,fixed,hard_peak):
     F=W.reshape(6,-1,3);B=diam.Budget(F,None,fixed,0)
-    Z,A,_=repair.coordinates(F)
+    h=F[:,:,0]+1j*F[:,:,1];minimum=float(abs(h[0]).min());bearing=None
+    if minimum>1e-8:
+        a=(h[1:3]/h[0]).imag;bearing=float((F[1,:,2]*a[1]-F[2,:,2]*a[0]).min())
     return dict(**B.identity(),balls=B.balls(B.r)[0],maximum_absolute_curvature=float(abs(B.k).max()),
-                minimum_bearing_J=float((Z[1]*A[2]-Z[2]*A[1]).min()),tube_curvature_product=B.r*max(hard_peak,float(abs(B.k).max())))
+                minimum_radius_about_original_axis=minimum,minimum_bearing_J=bearing,tube_curvature_product=B.r*max(hard_peak,float(abs(B.k).max())))
 
 def main():
     ap=argparse.ArgumentParser()
@@ -65,7 +67,7 @@ def main():
                 sources=((native,t0,(native.arc[0],native.arc[-1])),(upper,1-L,(1-S*.73,1+S*.21)))
                 row.update(cap=cap,shift=shift.tolist(),L=L,conditional_fixed_parent=prev.previous_chain(cap,L,orig['material'][1]['fixed_chain']['points']))
                 z0=model.lo.z;z1=model.hi.z;wells=(z0-o['exterior'],z1+o['exterior'])
-                body=deform.Deformation(*wells,o['knots']);sel=np.array([.1,.5,.9])
+                body=deform.Deformation(*wells,o['knots'])
                 checks=[]
                 for wd in o['widths']:
                     pending=[]
