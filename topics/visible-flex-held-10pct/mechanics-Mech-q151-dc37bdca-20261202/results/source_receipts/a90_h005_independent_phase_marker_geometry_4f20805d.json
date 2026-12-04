@@ -1,0 +1,67 @@
+{
+  "registration_sha256": "401294e6b1348bacf64cb5e961c5198a408824e3275125ef3403c1b177a1abd8",
+  "geometry_sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+  "original_probe_source_sha256": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+  "h_mm": 0.005,
+  "original_angular_carrier": 256,
+  "source": "47311366441/1/fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots",
+  "jet": "second meridional derivative on the independent fixed-polar-marker probe",
+  "material_scale_mm": 60.88067725470119,
+  "marker_support_outer_q": 3.9583333333333336e-10,
+  "first_source_cap_q": {
+    "3": 0.0020779369554300747,
+    "5": 0.00043245227262647077
+  },
+  "measured_qq": [
+    0.0007940813183114475,
+    0.000791957870579398,
+    0.0007924882618271371,
+    0.0007926610321710567,
+    0.0007924083489826894,
+    0.0007924882618271371,
+    0.0007924058139054579,
+    0.0007926638187675159,
+    0.0007924882618271375,
+    0.0007919539300978424,
+    0.0007940702035474367
+  ],
+  "marker_only_qq": [
+    0.0007940813183114475,
+    0.000791957870579398,
+    0.0007924882618271371,
+    0.0007926610321710567,
+    0.0007924083489826893,
+    0.0007924882618271373,
+    0.000792405813905458,
+    0.000792663818767516,
+    0.0007924882618271374,
+    0.0007919539300978426,
+    0.0007940702035474366
+  ],
+  "label_degrees": [
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165
+  ],
+  "largest_replay_difference": 2.168404344971009e-19,
+  "native_old_qq_max": 2.700508796377945e-12,
+  "new_24_independent_max": 3.681091554683276e-16,
+  "all_35_geometry_gate": false,
+  "bounds": {
+    "physical_support_area_both_caps_mm2": 3.648913309231704e-15,
+    "curvature_difference_per_mm": 0.0004376978060823034,
+    "unit_label_mid_abs_strain": 6.802602001698688e-27,
+    "unit_label_surface_abs_strain": 1.0942445152057585e-06,
+    "unit_label_membrane_J": 1.7702529946995244e-69,
+    "unit_label_bending_J": 1.5268371375082613e-29
+  },
+  "scope": "The bounds apply to the inherited polar marking of one unit prescribed phase on its planar cap. The energy of either evolving combined-coefficient shell field is a separate observable."
+}
