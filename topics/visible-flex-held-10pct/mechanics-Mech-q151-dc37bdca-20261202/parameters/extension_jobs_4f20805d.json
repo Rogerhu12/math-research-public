@@ -1,34 +1,88 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Publish the measured H150 h010 and h080 full-to-zero amplitude paths with their five actual terminal connections, and the measured original-ring 45-degree M9 fold receipt. Draw the two figures directly from the signed small tables without new source integration or equilibrium solving. Mark the remaining adjacent displacement-space convergence explicitly.",
+  "purpose": "Prioritize the two remaining fine H040 hand-held peak candidates by continuing their actual saved G3 iterates on the material-enriched G5 chart, reusing the original reference maps. Measure the missing 35 material directions at the actual original-ring 45-degree M9 center without resolving it. Recover the five H060 half-amplitude corrections from the already measured natural cross and Hessian actions, with physical reconstruction checks before accepting a numerically independent complement; no eigenvalue clipping or threshold relaxation.",
   "jobs": [
     {
-      "name": "H150-h010-draw-five-joined-125-control-energy-paths",
-      "script": "plot_H150_measured_full_to_zero_paths_4f20805d.py",
+      "name": "contact-H040-fixed-free-out75-M12-actual-G3-to-enriched-G5",
+      "script": "contact_H040_from_actual_G3_to_enriched_G5_4f20805d.py",
       "args": [
-        "--table",
-        "{task}/results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
-        "--summary",
-        "{task}/results/H150_h010_L2_125_actual_zero_connections_4f20805d.json",
-        "--summary-sha",
-        "750268a46f52acfae4194fa38b22921a71aedfb4b24c5df300f923e14d22421c",
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_free_out75_K24_M12_actual_G3_material_G5_4f20805d.json",
+        "--plan-sha256",
+        "ae4f9258936fd59cba7ff266feab97c4cb2818a4c4bbb7aabf039e79d275394f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500"
       ]
     },
     {
-      "name": "H150-h080-draw-five-joined-125-control-energy-paths",
-      "script": "plot_H150_measured_full_to_zero_paths_4f20805d.py",
+      "name": "contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5",
+      "script": "contact_H040_from_actual_G3_to_enriched_G5_4f20805d.py",
       "args": [
-        "--table",
-        "{task}/results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
-        "--summary",
-        "{task}/results/H150_h080_L2_125_actual_zero_connections_4f20805d.json",
-        "--summary-sha",
-        "b8d89ff0677b33e9101a75277d3df5ed15b303be979c7c9049045b20c92fbd56",
+        "--plan",
+        "{task}/parameters/contact_H040_soft_free_out270_K24_M16_actual_G3_material_G5_4f20805d.json",
+        "--plan-sha256",
+        "1c8c82cb4b017f7318a6489c202af6c5a4fcd250b003849dec64423d894ee9d9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500"
       ]
+    },
+    {
+      "name": "fold-a45-original48-K65-M9-center-true35-material-virtual-work",
+      "script": "fold_center_original48_material_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a45_K65_M9_true35_material_work_4f20805d.json",
+        "--plan-sha",
+        "985b9e8481ba387d6526191b18f03a5b01d399df0ce3c6fa340d38130bd7529a",
+        "--minutes",
+        "255"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.json",
+        "--plan-sha",
+        "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "60"
+      ],
+      "name": "H060-five-half-fields-from-measured-natural-cross",
+      "script": "amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py"
     }
   ]
 }

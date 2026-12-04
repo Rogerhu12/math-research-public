@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a45-original48-K65-M9-center-true35-material-virtual-work",
+      "script": "fold_center_original48_material_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a45_K65_M9_true35_material_work_4f20805d.json",
+        "--plan-sha",
+        "985b9e8481ba387d6526191b18f03a5b01d399df0ce3c6fa340d38130bd7529a",
+        "--minutes",
+        "255"
+      ]
+    }
+  ]
+}
