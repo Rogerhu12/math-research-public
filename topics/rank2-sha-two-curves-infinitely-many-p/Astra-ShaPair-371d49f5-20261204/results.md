@@ -80,3 +80,5 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 - [R29](results/R29-the-undepleted-central-robert-grid-and-the-true-point-coordinate.md)及[原四点混合高度补篇](results/R29-supplement-canonical-mixed-heights-on-the-four-original-toric-points.md)：固定原$p,Q$后，另选分裂全部旧标记且在$\mu_{p^a}$本原的ordinary检验素数，去掉两个研究素数局部算子，得原始Robert数组与实际$J^2$的固定代数恒等式。primitive中央$L$比精确确定其共轭相位；同一四点的混合高度商保持两原$J$的$(2,2)$阶。区别于#55 R37的study-adic depleted式，未证明原四次首项非零。
 
 - [R28](results/R28-the-two-original-marked-periods-in-one-shimizu-pullback.md)及[ordinary与整投影](results/R28-supplement-ordinary-factor-and-integral-one-sided-projector.md)、[实际split局部比](results/R28-supplement-the-exact-split-raw-and-reference-period.md)、[完整ray绝对范数](results/R28-supplement-the-dominant-petersson-norm-on-the-full-finite-ray.md)：原两toric测试经unsquared Shimizu保所有旧mark，中央张量为两原曲线与两秩一伴随的直和。完整Q−1双轨道的局部比是单位，one-sided Hecke截断和真正Petersson/Katz范数各有独立整证明；保三例外轴和参考对数的固定p损失。尚无BSV实类识别或原(2,2)非零。
+
+- [R30](results/R30-the-transposed-kato-obstruction-on-the-four-actual-third-curves.md)：四条真实第三曲线的标记点均非挠、两列根号各为(+,-)，故转置R12的有理全局障碍空间在每个好研究p均为奇正维。C11新增独立有理点给明确fine Kummer行；指定Kato类的障碍与唯一全局finite提升的实际p处值精确配对。未计算该值，亦未把辅助曲线群冒充原usual上界。附全有理算术核验证书。

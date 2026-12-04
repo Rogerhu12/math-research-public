@@ -139,3 +139,9 @@ R20补足此前ordinary BF在原权二母点角向全零的问题：更换为原
 ### R22：真双源首项已非零，原输入接口仍空
 
 在η(Q)=−1支，高辅助精度吸收固定p比例损失，有限除子立方的primitive base读数给完整最低齐次项比较；原raw高阶norm中的pure-square项也恢复。真BF在实际单ratio二阶或双ratio(2,2)的非零已不再是假设。须证明该对象受到两条原通常坏行的共同更高增广约束。R16强支的η(Q)=+1及原common800旧标记不可在这一步更换。
+
+## R30：转置扩张保留同一个实际障碍
+
+The transposed R12 extension gives a test on the *same* unique crystalline lift already present in R12. The marked endpoint on each of the four third curves is nontorsion. In the two original columns their root numbers are respectively $(+,-)$ and $(+,-)$, so the rational absolute $H^2$ obstruction is of odd positive dimension at every good study prime. The $C_{11}$ block supplies an independent rational point and therefore an explicit strict Kummer row on which to test this obstruction. For the fixed singular angular Kato generator, its boundary pairs with any strict $u$ on $C_{ij}$ by the coefficient-prime localization of the uniquely prescribed global finite lift of $u$ through the actual ${\rm AJ}(\Gamma_{ij})/2$ extension. This localization has not been evaluated. Every away-$p$ lift is automatically finite. If the global Kato lift exists, its possible $p$-localizations comprise one affine translate of the elliptic finite space. No genuine Euler normalization identifies this affine class with a computed Robert value, and no bound on either original usual elliptic Selmer dimension follows from the construction.
+
+[完整证明与算术证书](results/R30-the-transposed-kato-obstruction-on-the-four-actual-third-curves.md)。
