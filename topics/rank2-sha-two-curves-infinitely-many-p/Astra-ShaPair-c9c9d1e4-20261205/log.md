@@ -39,3 +39,5 @@
 2026-12-05（Asia/Taipei；核查2026-12-04 22:52:23 UTC）｜登记R15：原219全乘积的真正单边Hilbert对角恒等式，全部Q幂用原Hurwitz非回溯链核清。根独立读DDP(45–47)、JL12.1、DI12.3.4，确认组件归一化与无额外奇层；仍不声称标量非消失。终端恢复，公库实际pull ae70f1b9，根/题规则未变。
 
 2026-12-05（Asia/Taipei；核查2026-12-04 22:55:56 UTC）｜R15已native推c3de60a0，#86评论7426493124。登记R16：真CM Petersson投影的首留数，核清有限étale p-diamond覆盖、饱和特征格、全base change与U_Q单根整数幂等投影；补Atkin–Lehner及DI原文出处。继续实际首阶非消失。私库新pull超时未计成功，仍退避重试。
+
+2026-12-05（Asia/Taipei；核查2026-12-04 22:58:13 UTC）｜R16已native推6985825a。登记R17：原两point operator的单一属周期，所有旧bad places及Q体积、共轭unit、reference原单位付清；真实首向量有非零固定极点但全配对恒零，二阶含global泛函一阶不可删。root核R3原两norm fibre/normalizer值集与principal class唯一性。私库重试pull0396e5a6于22:57:04成功，公rebase至bac70d9c于22:57:36成功，两根及本题规则无变化。继续真正第二/第三阶非消失。

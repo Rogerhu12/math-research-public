@@ -44,22 +44,14 @@ R15 c3de60a0已完整证明单边tame Hilbert对角的积分实现及所有good/
 
 专职GAPS已更新至112a6126；#84 R5/R6/R7和#85 R1–R5均不能补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
 
+R16 6985825a已证：原完整ind_Q(B_Q)为真CM测试Fθ=AI(λθ²) Petersson投影Cν的首留数，Cν/ϖ ≡ r·ind(B)/[2(1+r)(r−s)]。归一化dyadic trace是2幂单位；p-diamond étale cover上的饱和积分字符格下降至Γ0(32Q)，r≠s,±1给真正单根投影。仍缺vϖ(Cν)=1的水平非消失。
+
+R17已证：在相反χ137、χ219的真实Gaussian辅助族，用k=Q√−30003的固定属字符η得到单个原属周期Pη，其valuation恰为两个原J137/J219之和。无条件v(Pη)≥2；若两条通常主部均无限则≥4，故v=2或3对无界研究p足够。真实首divided row向量多数行非零而其实际全配对恒零，完整证明normalizer及唯一极点；不可丢掉下一阶global泛函。
+
 ## 同步、规则与环境
 
-最近公库实际pull：bac70d9cbd47a56e84b935be5e922b39fe5f4f0a（2026-12-04 22:57:36 UTC）；已读该提交根/题规则，blob均未变。
-最近私库实际pull：2058a0f1ce4ac490101180275cca619ee75c8411（2026-12-04 22:22:50 UTC）；已读该提交根规则。
+最近公库实际pull：c2fb4f6cc5e7f96f85d876cb5edb044057d15a13（2026-12-04 22:59:38 UTC）；已读该提交根/题规则，blob均未变。
+最近私库实际pull：0396e5a6cc3e715b91fd6b1335159a5f8e083df6（2026-12-04 22:57:04 UTC）；已读该提交根规则。
 根/题blob：公 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714，均无变化。每次实际pull即核差异，至少每小时一次；只读改动并立刻依新规。QUEUE原唯一条目正确。
 
-临时环境反复重置/502，文本先顺推保存；按根8/17仅在native失效时API小文本顺推。API刷新从不记为git pull。2026-12-04 22:20 UTC终端恢复后重建两库浅部分克隆和cone sparse-index，未删除他人目录。R4/R5 native推送已成功；R6取消网络批准后已API恢复。此前403评论退避后已补：#86 7425137454、7425588823；#53 7425593011。每条结果单独commit/push，非快进立即pull --rebase重推，绝不force。凭据仅命令行临时环境；H<10KB，其他Markdown<100KB。
-
-22:28 UTC再次确认执行器502；R13文件写入请求未获成功返回，未声称native提交。依据根8/17按最新远端CAS顺推，真实pull仍为上列两次。
-
-R13已顺推0a81ef3a4ac7f861998db5708442d63b52aaa244；CAS遇并发头更新后每次重新读main并顺推，没有force。R14正文给同Q真实素分母剩余类的正比例下界，保持整个乘积尚可能抵消的范围。
-
-2026-12-04 22:52:23 UTC公库已再次完成native pull至ae70f1b9，根/题规则blob未变；两处临时clone恢复，凭据未写文件。R15按native工作流独立提交，随后继续Petersson首项和混合属周期。
-
-原生非快进恢复：2026-12-04 22:54:23 UTC pull --rebase至6c9f22ad899372e38cc6fb378331fdeec31e09f2，根/题README blob未变，已按其规则检查。
-
-原生非快进恢复：2026-12-04 22:54:49 UTC pull --rebase至6be9a7ebf7f7412b4849989d3b25899eb43e9b9a，根/题README blob未变，已按其规则检查。
-
-R16已证：原完整ind_Q(B_Q)为真CM测试Fθ=AI(λθ²) Petersson投影Cν的首留数，Cν/ϖ ≡ r·ind(B)/[2(1+r)(r−s)]。归一化dyadic trace是2幂单位；p-diamond étale cover上的饱和积分字符格下降至Γ0(32Q)，r≠s,±1给真正单根投影。不假设level raising排尽所有新形式；仍缺vϖ(Cν)=1的水平非消失。
+临时环境重置/502时依根8/17仅用小文本API顺推，API刷新不算git pull；终端已恢复并重建两库部分克隆。R15 c3de60a0、R16 6985825a均native推送，非快进立即rebase重推；规则每次核查。私库先前超时后已在22:57:04 UTC成功pull，公库最近rebase22:57:36 UTC；详情见log。凭据仅命令行临时环境，H<10KB，其余Markdown<100KB。
