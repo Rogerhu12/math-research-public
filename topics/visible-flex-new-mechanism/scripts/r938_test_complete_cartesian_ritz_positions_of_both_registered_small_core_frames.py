@@ -6,6 +6,7 @@ from scipy.optimize import linprog
 from r938_project_full_registered_tangent_frames_into_complete_clamped_cartesian_positions import (
     project_frame,RitzField,exact_direction_bounds)
 from r938_join_positive_longitude_densities_separately_on_each_attained_intrinsic_curvature_branch import BranchTransport
+from r938_carry_the_first_short_turn_and_vary_the_complete_longitude_by_period_preserving_angular_functions import Shear
 from r938_construct_new_normal_moment_sources_and_a_positive_gauss_chart_on_the_whole_small_core_world import RetainedPosition
 from r938_build_complete_cartesian_poisson_fields_between_both_rims_of_a_fixed_reciprocal_metric import (
     FixedReciprocalClock,FrozenLapseField,PoseField,ForceLayout)
@@ -64,7 +65,8 @@ def main():
         for number,case in enumerate(cfg['ritz_frames']):
             row=dict(index=number,label=case['label'],source=case['object'],pole=case['pole'],levels=[],actual_amplitudes=[])
             doc['new_frames'].append(row);save()
-            frame=BranchTransport.load(framefolder/cfg['frame_definition']['name'],transportfolder/case['object']['name'])
+            loader={'branch':BranchTransport,'periodic':Shear}[case['kind']]
+            frame=loader.load(framefolder/cfg['frame_definition']['name'],transportfolder/case['object']['name'])
             if not (np.array_equal(frame.g.qcontrol,g.qcontrol) and np.array_equal(frame.g.jcontrol,g.jcontrol)
                     and np.array_equal(frame.g.co,g.co)):
                 raise ValueError('The frame and complete spatial parent have different targets')
