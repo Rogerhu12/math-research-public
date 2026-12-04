@@ -36,3 +36,33 @@ Take $O$ strictly inside the convex body. All supporting tangent planes of $X$ h
 The term differentiating $B$ vanishes by the preceding cross-product two-form identity. The formula is valid for $B\in C^2,\omega\in C^1$ by smooth approximation in local charts. There is no contribution at the regular material pole. On the *boundary alone*, the given angular frame is $C^2$, so $\omega/h\to\Omega$ in $C^1$. Divide by $h^2$ and take the limit. Finally approximate any boundary point or hull point of the convex body by interior points. This proves (1) without third derivatives of the missing surface at an interface where curvature can vanish.
 
 For numerical use, independent checks are the exact identity $\int d\Omega=0$, agreement of the curvature and frame formulas on the physical rim, and quadrature of the scalar and vector fluxes on the same labels. An ordinary finite estimate does not certify the unknown error in the original smooth shoulder. Neither a strict upper-curvature bound nor the size of the finishing cap enters (1).
+
+## Every finite phase has a boundary formula using only two registered jets
+
+There is a stronger version. Take **any** fixed angular shift (even one which makes the relative frame a half-turn), and let subscripts 1 and 2 stand for $u$ and $u+h$. For two independently chosen centers $O_1,O_2$ in the convex hull of the hard rim, set
+\[
+ d\ell=\ell_2-\ell_1,\quad dm=m_2-m_1,\qquad
+ V_i=P(d\ell\,T_i-dm\,e_i).
+\]
+Then the complete boundary data must satisfy
+\[
+ \int_0^{2\pi}\left[(X_2-O_2)\cdot V_2-(X_1-O_1)\cdot V_1\right]du\le0.       \tag{2}
+\]
+This uses the two-jet of the true hard immersion, without differentiating the curvature in angle. Once a phase is chosen, maximizing over the two centers is two independent support evaluations of their known hull. In a nonuniform auxiliary angular parameter the second physical label is located by the original arclength shift; both integrals use the common material $du$.
+
+To prove (2), let $\alpha$ and $\beta$ be the axial-vector one-forms of $R^{-1}dR$ and $(dR)R^{-1}$, respectively. They are defined on the whole disk and $\beta=R\alpha$. The left and right Maurer–Cartan equations are
+\[
+ d\alpha(\partial_u,\partial_s)=-\alpha_u\times\alpha_s,\qquad
+ d\beta(\partial_u,\partial_s)=\beta_u\times\beta_s .
+\]
+With $\Delta S=S_2-S_1$ we have $\alpha_a=N_1\times dX_1(\Delta S\,a)$ and $\beta_a=N_2\times dX_2(\Delta S\,a)$. In particular $\alpha_u=V_1$, $\beta_u=V_2$ on the lower rim. Since $dX_2=R\,dX_1$, the mixed terms $dX_2\mathbin{\cdot\wedge}\beta$ and $dX_1\mathbin{\cdot\wedge}\alpha$ agree pointwise. Apply Stokes to their difference of primitives:
+\[
+ \begin{split}
+ \oint_{\partial D}[(X_2-O_2)\cdot\beta-(X_1-O_1)\cdot\alpha]
+  =\int_D\left[(X_2-O_2)\cdot N_2+(X_1-O_1)\cdot N_1\right]
+                    \det(\Delta S)\,dA_g\le0 .
+ \end{split}
+\]
+Both support distances are nonnegative. The Maurer–Cartan equations in this application hold weakly for $C^1$ rotations; one can smooth the map into $SO(3)$ in regular disk charts, then pass in $C^1$. Thus $C^2$ regularity of the actual unknown embedding is enough, including at the polar point. For $O_1=O_2=O$, Taylor expansion of (2) divided by $h^2$ on the smooth hard ring also returns (1): $R=I+h[\Omega]_\times+O(h^2)$, $\alpha_u/h,\beta_u/h\to\Omega_u$ and $(\beta_u-\alpha_u)/h^2\to\Omega\times\Omega_u$. The remaining integral $\oint X_u\cdot\Omega_u\,du$ vanishes since $X_u=P e$ and $\Omega_u=P(-m_u e+\ell_u T)$ on that closed circle.
+
+Formula (2) permits a direct check on low-regularity transfer from a stored physical rim. Its operands are positions, first frames and pointwise circumferential and mixed curvatures at two shifted labels. A mathematical exclusion still needs outward control of those operands and of the angular integration. Failure of either inequality on a measured finite state rules out only that state with the specified hypotheses until such control is available.
