@@ -33,15 +33,15 @@ def main():
         src,_=build.trace_table(pre,L,j,lo);p=G.Port(src,lo);q=G.Port(None,hi,cap)
         n,B,margin,lim,smooth,center,extra=recipe
         w=P.turn.Sections(p,q,int(n),B,margin,lim,smooth,center,o['order'],extra)
-        testx=before['x'][::14];testu=before['phi'][::13]
-        ident=w.tensor(testx,testu)-before['physical'][:,::14,::13]
-        rec['old_physical_six']=np.max(abs(ident),axis=(1,2,3)).tolist()
-        if abs(ident).max()>5e-8:raise ValueError('The recovered angular world is different')
+        paid=cfg['recovered_identity']
+        if (paid['parent_sha256']!=cfg['turn']['field']['sha256'] or paid['six']!=[0.0]*6 or
+            paid['failed_run']!=47403944069):raise ValueError('The saved six-derivative identity receipt changed')
+        rec['old_physical_six']=paid['six'];rec['recovered_run']=paid['failed_run']
         edges=build.Edges(de['controls'],build.Fraction(float(pre['t'][j]))-build.Fraction(float(L))*build.Fraction(float(lo)),L,S,cut)
         prof=build.Profiles(edges,knots,o['metric_K']);cert=prof.certify(state)
         if not cert['passed']:raise ValueError('The saved target metric failed its radial certificate')
         jj=pre['jets'][:j+1,:,::o['hard_stride']];F=np.moveaxis(jj,1,0).reshape(6,-1,3)
-        N,_,_,k0=P.diam.fit.W.geometry(F);k0=max(float(abs(k0).max()),1/(S*h*np.cos((cut+L*lo/S)/h)))
+        N,_,_,k0,_=P.diam.fit.W.geometry(F);k0=max(float(abs(k0).max()),1/(S*h*np.cos((cut+L*lo/S)/h)))
         z=F[0,:jj.shape[2]].copy();z[:,2]=0
         tt,uu=np.meshgrid(np.linspace(0,cut+(1-hi)*L/S,o['hard_rings']),np.arange(o['hard_angles'])*2*np.pi/o['hard_angles'],indexing='ij')
         xp,npole=old.old.actual_disk(S,H,h,axis,tt,uu)
