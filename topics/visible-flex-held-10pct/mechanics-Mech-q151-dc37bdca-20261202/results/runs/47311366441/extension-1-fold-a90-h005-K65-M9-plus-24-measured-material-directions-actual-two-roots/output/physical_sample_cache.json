@@ -1,0 +1,143 @@
+{
+  "schema": "q151-process-local-fixed-sample-cache-v1",
+  "context": {
+    "h_mm": 0.005,
+    "phase_units": "453858bfb1551c84333a07c962e0fcf53fd583d9518e706e0625f39459a7ec74",
+    "physical_space": "94a25738530ea9c9eb53d6f4e334eb16bbdfac580a21dcc2b09db9b49e70a600",
+    "reference": "a5b0f0a7f56fb1e7502b040ef892ea7aef25856eca129791a082b9acf919bbeb"
+  },
+  "context_sha256": "d80fc2215511ea7f527995a853b6c9201c9245ead100a052d4a07d83381a7300",
+  "implementation_sha256": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+  "cached_sample_count": 6,
+  "sample_manifest_sha256": "585848899a3402c289919734e0d75eae17afe5a6d693b2936095c10cbd1416b7",
+  "cache_closed": true,
+  "stats": {
+    "calls": 6956,
+    "original_sample_calls": 6849,
+    "cache_hits": 107,
+    "writes": 6,
+    "raw_bytes_written": 8734880,
+    "stored_bytes": 5013755,
+    "written_array_count": 336,
+    "original_sample_seconds": 6605.004462995003,
+    "write_seconds": 0.1793179749999183,
+    "read_seconds": 1.2176686530037841,
+    "io_fallbacks": 0,
+    "layout_fallbacks": 326,
+    "space_fallbacks": 0,
+    "cache_corruption_fallbacks": 0,
+    "failures": [
+      {
+        "kind": "layout_fallbacks",
+        "sample": "05a8de65b756040dd2d2c77d30591a4b25cc4bffcc8ef146ffca1755d025a69b",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "d1d91bc7c5447dfacc123ce374ce1ac8229547d6f93aefdd619b3a8588cb2272",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "5f9c38cae3ed08cc8fd80000592936de2a09ae43770db31831358ff9d1f7a65d",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "1b1cf36d283b4114f8376515b5f2bbd8f7ee15bfbfa6ae1d2d8b573459c1b5dd",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "d43149f58127bc348c8cd59207c0797d7e75b930866db29ffd92102def194ede",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "471d0a2923c95edaf05a246df95ae2b1618d9ad4e97f57e42fa7d0ce13165006",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "16c3ca493a43a9ff0a76a399092ed1d68acff0801625d6df03df5d7b2442d075",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "8785d809be1f53dd777b2ca13a8f609ce088eba8b4672910ab8945b5eb621fd8",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "f7636f92287c9b5bd2f772f1a420e7ddf011d728c24e832f96464c93fcc86183",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "e7d7bbfe437792c82956fb570651d52c0c5cbb0405194ea480b425078ace2e5e",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "999f0a8954a2754697500e7cf4304fbe1054a007880d82adbeb59b3e4ce54e18",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "46807843fa0a50f107e7f7412bf94935889b3a44995e7b77e3c3e339554dcb62",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "4246dbe8eafe394784670d4535b4c480f85d5266963bd1ad8d71c56d7e4c8a97",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "45e0c4730be3110259e1630d7357c0c59d032dfa5576fdbff6b9f55effbec254",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "e1161b1a6e02d0141e0412e4070cc12c32c1ee03bec786a68757bb0f2a556a34",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "0f5c51d5c34f1b9d12dd08c9b8da39fa968d1d9cdae99ac24bab59384eca2628",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "cb52c196aaadf9e43a8f11b5bcb4df157bd32ed0770f1e07f540978785619dc7",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "b2b889700793ecc30801f0c0e7acfefb5a619b59d471000d3759cce2a8326754",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "cd87478f579c871f38ebd62b51d5b8da440e7f829c6fb0130a74234ef4ef5e68",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      },
+      {
+        "kind": "layout_fallbacks",
+        "sample": "102749a36556357abb3f4a08f83682a4d149e3ac54d53d429431a05b38e8ea7b",
+        "reason": "ValueError: A non-C-contiguous sample must keep its original sampler memory layout"
+      }
+    ]
+  },
+  "model_coefficients": 3744,
+  "material_h_mm": 0.005,
+  "scale": 1.0,
+  "old_sample_operator_changed": false,
+  "cached_equilibrium_or_force_arrays": 0,
+  "owner_sampler_replaced": false,
+  "copied_model_cannot_share_bound_sampler": true,
+  "full_raw_payload_digest_verified_on_every_load": true,
+  "restored_cross_process_cache_members": 0,
+  "numerical_acceptance_gates_changed": false,
+  "cache_disposable_not_an_official_array_artifact": true
+}
