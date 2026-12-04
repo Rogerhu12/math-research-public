@@ -1,0 +1,22 @@
+{
+  "name": "H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume",
+  "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_actual_iteration_cached_history_step2p5_4f20805d.json",
+    "--plan-sha",
+    "84c7410a8b99ebe028776d70e7c1eea563380f7d3f54c15430b32038256d7f3f",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "145",
+    "--resume",
+    "47309669649/1/H060-cached-canonical-F5-actual-prefix-resume-step2p5/15850652197/4870b1317a900b4dfc214b0ef22fc0c5b93d2f9667946222fe5eef1cd52a674c"
+  ]
+}
