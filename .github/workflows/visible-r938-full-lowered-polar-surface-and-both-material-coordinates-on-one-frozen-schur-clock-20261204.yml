@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/visible-r938-full-lowered-polar-surface-and-both-material-coordinates-on-one-frozen-schur-clock-20261204.yml'
-      - 'topics/visible-flex-new-mechanism/computations/20261204-full-registered-polar-world-and-local-principal-bends-on-the-lower-fixed-schur-clock.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261204-resume-the-frozen-nonconstant-polar-metric-from-its-saved-local-principal-directions.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 90
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/20261204-full-registered-polar-world-and-local-principal-bends-on-the-lower-fixed-schur-clock.json
+      CFG: computations/20261204-resume-the-frozen-nonconstant-polar-metric-from-its-saved-local-principal-directions.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
       PYTHONDONTWRITEBYTECODE: '1'
@@ -51,7 +51,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_gauss_budget_and_both_true_latitude_means_on_either_schur_fitted_polar_metric.py
             /topics/visible-flex-new-mechanism/scripts/r938_correct_the_actual_principal_normal_curvatures_on_the_new_polar_metric_at_selected_free_material_stations.py
             /topics/visible-flex-new-mechanism/scripts/r938_pull_the_two_spatial_material_derivatives_and_whole_chord_intervals_back_to_one_frozen_nonconstant_polar_lapse.py
-            /topics/visible-flex-new-mechanism/computations/20261204-full-registered-polar-world-and-local-principal-bends-on-the-lower-fixed-schur-clock.json
+            /topics/visible-flex-new-mechanism/computations/20261204-resume-the-frozen-nonconstant-polar-metric-from-its-saved-local-principal-directions.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -157,6 +157,25 @@ jobs:
               assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
               (root/'registered'/st['name']).write_bytes(raw)
           PY
+      - name: Restore all sixteen saved principal normal directions before solving any variation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15892591411/zip" > "$RUNNER_TEMP/frozen-principal-directions.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          meta=cfg['seed_archive'];a=root/'frozen-principal-directions.zip';st=cfg['operator']['direction_seed']
+          with a.open('rb') as f:assert a.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+          with zipfile.ZipFile(a) as data:
+              abi={Path(n).name:n for n in data.namelist()};raw=data.read(abi['summary.json'])
+              assert len(raw)==st['bytes'] and hashlib.sha256(raw).hexdigest()==st['sha256']
+              (root/'registered'/st['name']).write_bytes(raw)
+          PY
       - name: Recover the paid native openings and hard sampled cloud
         env:
           GH_TOKEN: ${{ github.token }}
@@ -190,7 +209,7 @@ jobs:
           import hashlib,json,os,runpy,sys,time,traceback
           from pathlib import Path
           root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
-          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='bea72bbc8ea7bc73336abd65a7b7c90648daf64f'
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='1aa94931d2090f8ea62a4e262fa52e2b477d1656'
           for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
               src=(root/k).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
