@@ -1,5 +1,10 @@
 # 研究日志
 
+## 2026-12-04 跑道截面实环的双对角精确运动与整周期空间校正
+
+预登记一次新官方运行。新初态取内外半径 $.55,1.65$、帽半径 $.55$、直段长 $2.45$ 的三维环，材料半周两侧真实扭动的有符号质量比 $1:3$。平滑闭母线与全时间场逐式给两个相同 Gram 对角、真实直径和法球余量；每个时间的余项只在同一材料剪切。四材标在初态横弦同向。首个和其余时间的真实位置同时释放，所在空间方位与材料周期为变量基的自变量，固定一个全时共用的候选度量。六个新的有界形步、每步六真实幅度，首次全部拒绝即停；独立 81×37 和119×57外加所有薄支节点、10个时间读取两度量谱、实际主曲率、两有向球、首径下界和扣刚动宏幅。不得重跑已有整卷环474392或两点已排的非tight整roll。连续预证覆盖解析母体；一般更新的持出网只算有限证据。冻结配置 [registered-thick-racetrack-torus-both-material-diagonals-and-free-periodic-world-20261204.json](computations/registered-thick-racetrack-torus-both-material-diagonals-and-free-periodic-world-20261204.json)，源 blob 203f2dc786306503b1381ef8f2c149297321c8b0。
+
+
 ## 2026-12-04 螺旋环面两周期真实非圆弯曲方向和有限幅度
 
 [首次物理场](computations/periodic-noncircular-helix-torus-macro-direction-and-actual-worlds-20261204.json)从原中心曲线的三个独立整体半径开始，不援用已排的 R1273 比较末相。每个输入固定初态 $g_\rho$，在完整 $q,v$ 周期空间解带实宏弦变化率的三行弯曲问题。前两谱阶使两个物理场分量、纤维中心及一阶角谐均能移动，全部末次谐波输进原未投影矩阵与独立角格。六实际方向各取五个非线性实幅，检查同 $g$ 三谱、全六导曲率、直径、每源两符号球和实际材料弦。零旧比较相位积分和旧椭圆/双曲返回，$\rho$ 只在另起参考世界时换。[源](scripts/r938_move_the_actual_fibers_of_the_helix_torus_with_periodic_world_bending_fields_and_a_prescribed_macro_chord.py)。
