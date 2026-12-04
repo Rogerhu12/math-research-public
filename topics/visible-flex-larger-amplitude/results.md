@@ -61,3 +61,7 @@
 ## R1308 — 实际强镜腰与两真交叉帽的全极 Codazzi 张量
 
 [完整证明](results/R1308-a-continuous-codazzi-tensor-with-the-strong-waist-and-both-actual-crossed-caps.md)：在同一负曲率镜腰的旋转g上，M12实际平腰与两交叉柱面真帽的全部II可由一个整球连续Codazzi张量同时取到。单实H的正负模两端矩有显式统一高模逆，覆盖全部尾及真极；承接R821/R926的已知线性支付。非线性Gauss、闭嵌入与宏幅/厚度仍缺，不以此半步标完成。
+
+## R1309 — 全部内禀圆周作用、精确全时度量代价及三镜面对称的极点定位
+
+[完整证明](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)：把真实整球任意未知材料轴的连续等距作用等价为圆球保角坐标上明确6×6非负矩阵有非零核，给Lorentz矩阵流、精确周期和整段时间最优固定SPD度量的谱误差；有限时空网有明确补差。三正交物理镜面对称且K非恒定时，所有可能轴仅三条物理轴，另外两轴标点的K必须相等；整个相应镜面腰K必须恒定。2228的非零K读数仍只标数值，未据此声称严格排除或ppm误差下界。可联合改真实形状与材料流，未构造新的达标族。

@@ -1,60 +1,43 @@
 # HANDOFF — visible-flex-larger-amplitude
 
-**未完成；Astra-larger-c9e73f4a-20261205，2026-12-05（Asia/Taipei）接手。** 私库QUEUE已在010f724a297f47337eb93f85e06f7af13b512e99登记。前会话全部研究断点如下；本轮真实返回与续算见[接手记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。
+**未完成。Astra-larger-c9e73f4a-20261205，2026-12-05（Asia/Taipei）接手。** 私库QUEUE登记提交010f724a297f47337eb93f85e06f7af13b512e99。目标不变：同一连通闭C²面上的固定g连续嵌入族，δmat≥.2D、δE>0、全时reach≥.1D；整域Gram≤1e−6且固定参数精化到原容差/机器精度，完整多相位材料网格。D为整个初像直径，E(3)含反射；材料滑移允许，握持区已删除。
 
-## 标准、规则与执行
+## 同步和保存
 
-同一连通闭面的强C²连续嵌入族；整个初像直径D，全部E(3)含反射的δmat≥.2D、δE>0，全时reach≥.1D。同一固定g/物理参数/时间区间，全域Gram≤1e−6并真加密趋机器或原求解容差；若干完整材料网格各<5MB。数值与精确存在缺口分列；允许材料滑移，无握持区要求。
+本轮已读根/课题/定义README、上轮H/open/log及全部当前分支notes。公共真实partial clone/pull/rebase后，接手结果已CLI推到1a84cc4e1e384e3d191e58c03cc768e9bfa25905；该链相对b658b6b7两README差异为空。最新API规则核107e21833b778188037938acde7e07219eab1326，根/topic blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。API核不冒称真实pull；每小时继续真实pull，恢复后立刻差异核。
 
-本轮已完整读根/课题/定义README、H/open/log及当前各分支notes。公共仓库真实partial clone/pull完成，最新读过提交 **b658b6b7c2d1bf971bef34e6f7afd406d9ce771d**；与b658b6b7的双README差异为空。私库partial clone已读根README/QUEUE，但pull先后遇到pack失败、浅历史缺父、reset进程−9；小文本API先登记，另继续恢复CLI。工作盘满后改在有空间的/tmp检出；未清理其他会话文件。每小时真实pull并查双README差异；全局子代理持续工作。
+工作盘及/tmp陆续满；私库pull遇pack/浅父错误，另用稀疏索引于/dev/shm完成新partial clone和checkout，但其pull超时。之后root执行器失联，公共目录/tmp→/dev/shm的移动结果尚未知。恢复时先识别两目录的真实完整状态，保留本地未推文本，比较main再提交；不覆盖已API发布内容。只删除本会话失败fetch的临时pack，未清理其他会话文件。小文本接口按根8/17继续普通期望head快进；不force。令牌未入文件。根15仅存源/参数/run/SHA，大数据只工件，topic<200000000B；全局子代理保持。
 
-依根8/17用小文本API和公开Actions继续。自动审核已拒绝的无限git脚本已停用；只做单次、有界普通期望head快进，拒绝后重读/合并，不force。原本地重复C∞提交恢复后先比对，勿覆盖已发布成果。根13正式计算只公开Actions；根15派生数据只工件，git保源/参数/run/SHA。topic<200000000B，H<10000B，md<100KB；最近quarter作业实核199966471B（后续小提交另增）。只缩并已结束行政重述保固定全文，不删科学输入；本次将已结束resume-raw留存行政说明54817B缩为1e662f60固定全文入口，未重复旧删除。始终留global顾问做全局审查。
+完整旧科学断点见[上一H全文](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[当前GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[接手实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。下列更新不取消旧任务或重算既有结论。
 
-[上一完整H及逐次来源](https://github.com/Rogerhu12/math-research-public/blob/1e662f60bdc97d6ebe531e8083e22b78e4a207b6/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-bbc97128-20261204.md)、[open](open.md)、[log](log.md)保已登记内容；不重算旧结论。
+## 当前可工作的完整曲面
 
-## 已关闭输入与新增严格半步
+最强完整静态图是原design26的形变2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b，run47233290736/job144705685635/artifact15788110867，底图2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d在artifact15776480436，不能错用其他step3。两件本轮真实恢复并核SHA。
 
-- [R1305](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)：原wide固定g加原平面测地腰，112bit/4096胞证κmaxD>24.466、reach/D<.040874。
-- **[R1306](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)**：原g加原真帽无任何C²外延，与腰无关。真帽平弧II=0、原g帽口K'>0与弱Codazzi/Gauss矛盾。所有原fixed-g支关闭；新分支明确改g。
-- [R1307](results/R1307-one-flat-weight-misses-the-required-potential-response.md)：真平弧外r−rc=A h有有限非零起阶时，P−Pc=A H的统一有界C²类遗漏法向响应。仅排这一表达，不排一般C²；同g已加入独立慢势。
-- [R1308](results/R1308-a-continuous-codazzi-tensor-with-the-strong-waist-and-both-actual-crossed-caps.md)：本负K镜腰与两真实交叉帽的全谱II可由整球连续Codazzi张量同时实现，两端矩逆有统一高模界。承接R821/R926，非一般线性化首次；**Gauss、实际嵌入及厚度仍未付**。
+最后旧run47234952075/job144711469662/artifact15788007113已读：五预算步零接受。原图独立M42/5角指标.00544197320122，坐标逆度量误差.000140287829525，材料下界/采样D .202005590728、κD9.99939232556。alpha=.125新曲率峰移到(.0857143,.89908)，κD10.0033032；更大试步更坏。原最小试步和只沿原峰的约束漏掉峰迁移。
 
-旧Run159/163、R9032、R343、R731、R351/R520/R1236、R1252、R1028及各失败图的精确适用边界留在上一H/GAPS；不得搬旧小幅或别的材料钟替完成。
+新19331B `c9e73f4a_conformal_exchange.py`及6572B workflow已完整编写，SHA分别c6ff1358beb2f07e7ccacb373de05be0d1710dc2242833247827e2572137b16a、f39dc14c037d53040f78e83b6faf621a53744b6d1991bdc40808304749a824ed；本地git add因满盘未成，不冒称已发布/运行。它用真实2×2曲率矩阵全部切向、试探新峰切平面、较小alpha、有限设计越界后恢复和12纬带极大目标。正式拟用12步M32/3及末M42/5。全240列探索满秩但无约束线性余峰.00164964，最大系数需.08258；故扩充表示也必要。代码现重建为小文本blob，待真实快进及run读回。
 
-## P：固定g的独立慢势与真实世界几何
+另实作真实诱导度量的Hamiltonian Killing方程 `(Hess_I h)^0=0`，联合未知世界形状和材料流，绕过当前近似保角逆的离散误差。真实极盘上h=c−r²/2定相位，镜腰保h=0。需完整全域源、实际C²流与固定g检验；局部方程不是解。
 
-P=|X|²/2，g=L²dt²+r²du²，MA与闭发展用R1234；实际reach充分判据用R1182/邻题R342。MA小不替实际world Gram，真柱P/r不自动全局帽闭合。
+## 新已证内容
 
-[真平领来源](notes/2026-12-04-bbc97128-true-flat-onset.md)保全部旧失败/SHA；只从7a69的(.04,.12)真C∞支续。47221910235实8cb83旧图Gram.03284583、帽缝.02389539；固定g身份5cbc8582c466448fbb06927327865dc3b354b1a9a4928e3e4009cc584ba2e575，不重筛旧初场。
+- R1305/R1306：原wide g配真腰或真卷帽已被严格排除；不能在该原g上只换初值继续。
+- R1307：共同无限平权遗漏法向势响应，仅排指定有界C²表达。
+- R1308：真强腰/两交叉帽的整球连续Codazzi张量及统一高模逆；Gauss未解。
+- **[R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)**：全未知材料圆作用的六维精确判据、实际矩阵流和全时最优固定g误差；三镜面下只有三条可能轴，另两轴处K及整镜腰K必须相等。当前2228极盘K=0、两轴腰K约+9.2864/−1.8917仅为数值读数，未声称严格或ppm排除。新构造可直接约束真实腰K一致并改形。
 
-[真实W/II与全部回执](notes/2026-12-04-bbc97128-actual-shape-and-slow-potential.md)：47221910363独立双网和参数链通过；旧p大步FD跨名义κ绝对值，连续两小步1.55e−9/5.36e−9通过原3e−5标准，不放宽门禁。
+## 已读真实.20内带，外肩仍坏
 
-固定g慢势47225481698/job144678537656/artifact15784123284，161系数零扩/全部链通过；90步solved4e11a54646b3c87e9e7cc6b4ca70fd659848c4d080f8d4b2526234a3e06ba320，真实Gram.03182464、帽缝.02178774，细径t=.9775实际κ6.8345仍失败。随后零步硬quarter47231181756/job144698379393/artifact15786407383保同g与.52弦，真周期闭至3.55e−15、全Jac通过，但局部修正ΔPtt5.63586使Gram升.08089765、帽缝.07276831，不能称成功。现仍从原4e11取三截断五次组合的宽修正（.35/.60/.85/1），保腰二jet、原空间/同g及完整隐导，先401×192实际整图选宽，再12步；不从已坏463c接零修正。所有SHA与实际六jet见真world说明。
+run47234232998/job144708959891/artifact15788006257，ZIP SHA1e1395aeacd81de16a64d70c0d401f8bb8d3f07ca7f8fb905cff816ad170fa0c。1024角真内带Gram2.81920133e−8、κ3.84689572，但512/1024的Xuu差.01072388，未付强C²精化。外肩18eval后细全尾Gram.9997910372、Gauss5.82259611、真实κ233080.65、帽六jet2.50945735，一侧Hy差40.21819。两端矩3.64e−16不消Gauss及世界闭合。源码/完整SHA见接手说明；不重跑.15或.20同图作“新结果”。
 
-## 原角闭图：真实形变与完整保角坐标
+## 其余活跃断点（完整身份均在旧H和对应notes）
 
-[曲率图](notes/2026-12-04-bbc97128-curvature-constrained.md)design26实际step3是2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d；run47206025779，Gram.00848972、κD9.99332、W/D .0924659、帽缝≤6e−12。W≥.1D只是充分非必要，不能据此排其真实reach。
+1. [固定g慢势与宽周期修正](notes/2026-12-04-bbc97128-actual-shape-and-slow-potential.md)：从原4e11a54646b3c87e9e7cc6b4ca70fd659848c4d080f8d4b2526234a3e06ba320，非坏463c。保固定g 5cbc8582…和.52弦；四个C4宽修正401×192完整世界比较后12步尚待实际返回读取。旧硬quarter闭至3.55e−15却Gram.0809，不能替闭面。
+2. [真非轴bf5e母场](notes/2026-12-04-bbc97128-bf5e-nonzero-mother-scope.md)：原6955全非零肩、R297真腰钟，λ1/16向R1304强腰延拓；旧run真实结果仍须读回。全强幅必须同步改首转g及旧R343帽地板。
+3. [全谱Gauss/交叉帽](notes/2026-12-04-bbc97128-world-gauss-belt-step.md)：实际f8e27340…固定新g，Gauss虽降，Gram.01689仍失败；.20续外肩失败已更新。
+4. 构造子代理探索真正强卷极盘和非径向平均曲率的完整肩；只得到局部帽/正负领还不登记主目标完成，须实际付外端平面测地腰及闭合。原所有R1292–R1303整体匹配问题保open。
 
-[真原角腰](notes/2026-12-04-bbc97128-original-angle-waist-seeds.md)：已修原角逆/69.375切向加速度，30初场不重筛。实际续run47221628112第五图6de372e3…谱.01148722、κD10.03484，单独校腰钟不消全域误差。
+## 接着实际解决
 
-[保角与形变全部SHA](notes/2026-12-04-bbc97128-conformal-radial.md)：47222733641两真图完整ξ/共轭角/真极盘DtN，最高层Ω²角差.01108554/.01215953。82方向47226602437各3步；design26实shape3=75927767a9189aa282907e2e2d5930791756e74beee9be3ae4aec64dd7bd384b，独审谱.00827098946、幅样比.20218096、κD10.0008；另一臂亦未达标，旧全部回执保说明。
-
-118方向47229147685实shape4 a144277…已将谱降.00588466，密κD仍10.04115。再238方向run47233290736/job144705685635/artifact15788110867实shape4=2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b，六jet嵌套≤3.47e−14；四真步将自适应κD10.05541→9.9993923，M38/4谱.00544182、共轭逆误.00023952、幅样比.20200559，28179647有限法弦半径上界.10026546D。仍未付连续reach/固定g精化。现从2228保原20内节点/11角，另放腰两轴端值与QP直径预算，真比δ≥.200001D*、κ与Φ同时对D*求导；5步后M42/5独审，所有几何重测，不能把有限预算当真D连续上界。
-
-## 新物理g、真实交叉帽与全H
-
-[交叉帽](notes/2026-12-04-bbc97128-crossed-cap-and-waist-curvature.md)：真闭盘两正交柱弓互斥，ηy=√(ρ²−ηz²)，外侧交叉项保留；真M12周长与13/25幅。旧末249ebb/best8b8eeb和原g延至.128的κ>12数值已登记，不再盲续，不误作一般C²排除。
-
-[Gauss整图续行](notes/2026-12-04-bbc97128-world-gauss-belt-step.md)：新g在物理弧长0≤t≤13/40用五次r保两端二jet，释放11真腰系数。47223099082的真实00413b0a…，末谱.01582781569、κD10.76852；改g将t=.127的CK峰从11.88392降到3.32478，但肩部K差RMS1.01201。随后47226708876/job144682801625/artifact15784097811固定同g接36步，paid SHAf8e27340c26a7b3bccb4cd8bdd229efcd7e405a25775f8b77118ea3ecdf8f8f9：K差RMS降.408151、峰2.32198（迁t=.0333），κD10.10352，但Gram升.01688587，仍失败；旧人工ρ门禁确有约−1.17e−14余量。真实重启六jet全0、K参数Jac2.02e−10。
-
-[双端H旧失败](notes/2026-12-04-bbc97128-two-ended-mean-curvature.md)47227066117的raw高模污染使32eval仍world153、细层约71，不盲续。已实读[paid真Cauchy内带](notes/2026-12-04-bbc97128-paid-core-and-cap-closure.md)47230002198/job144694270569/artifact15786825085：同f8e273腰/g真实.15内带，1024角Gram2.8192e−8、κ3.84690，但跨512/1024六jet差.0067966，未付强C²精化。外肩18eval后真实world1.218；240×512全尾world1.199153、Gauss3.76052，非嵌入解。现仅新试.20真内带512/1024；若实际Gram/κ/H_y稳定，保真实一侧Hy斜率再18eval及240×512全尾复核，否则明示该cut失败。原raw高模/原.15不重跑；r_s²仅样核不当连续证书。
-
-r'''(0+)实为7.54995；腰/内拼口仅保二jet，H只要求连续与正确一侧自由，不能额外硬锁H_y(0)=0。下一实际解须同时付整域Gauss、所有帽六jet与厚度，线性Codazzi证明不能替代。
-
-## 原已付非轴母曲面的真实增幅
-
-[bf5e母种与范围](notes/2026-12-04-bbc97128-bf5e-nonzero-mother-scope.md)：R296真6955场/R297真腰须按u_ξ=J0、φ_ξ=−N0J0、ρ=−1/N0读回，不能把原support当真实腰。先从原归档15690460574恢复完整非零肩，实际周长/轴差/整world校验后以λ=1/16插值真实ρ至R1304强腰。O(1)母场原样保留，只用双端矩解δII；实际相对F/X及全Jac求15eval，另176×384总连接独立发展和六jet帽口审核。原g固定的这个小步仅测可续响应；全强腰需同步改首转g，原R343固定log帽地板须以后替换，不能凭原小幅/原容差声称达标。
-
-## 完成前必须补齐
-
-一张真正整闭同g图须同时有20%材料刚体商、10%全时reach、δE>0、真实固定参数精化和完整网格。Dsample只是D下界，采样W/κ不是连续证书。真旋转g的静图可用中心平盘的自身固定g刚性转动标记给像变化，仍须单独证全E(3)区分与全部时间几何。继续open的下一实质子题，不以此H收尾。
+先发表并运行完整形状新源，读真实输出后扩充形状/局部Killing表示；同时用真正非轴强帽与自由g解全肩。必须在同一闭解同时补齐20%材料商、10%全时reach、像差、固定g精化和网格。Dsample仅下界，有限κ/法弦不是连续reach证。静态滑移像差为0，另加真形变须重付同g和完整接缝，不借小幅旧结论当已完成。
