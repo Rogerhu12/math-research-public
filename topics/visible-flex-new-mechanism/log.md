@@ -250,4 +250,6 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 
 注册 `.github/workflows/visible-r938-skew-polar-plane-crossing-parallel-bodies-20261204.yml`，配置 `computations/construct-skew-polar-plane-crossing-parallel-bodies-20261204.json`。用同一 $l=2.87$、两个原真开平盘和三种外侧凹截面，求三个完整非凸核的等距外平行面。原点球控制直径；每个实体两套独立角径格读真实二形、完整双极圆距离、无标签透镜及有向两侧球。0次旧凸核/赤道Cauchy/根612控。尚无全局共同材料度量。
 
-2026-12-04 19:18 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增仓库外路径 .github/workflows/visible-r938-tilted-carrier-lens-continuation-20261204.yml；从474019已存末控和完整场恢复，精确插结后只求新全空间透镜/全点源两序球/实际直径约束，不重旧两段；所有新空间数组和网格只存工件。
+2026-12-04 19:17 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增仓库外路径 .github/workflows/visible-r938-tilted-carrier-lens-continuation-20261204.yml；从474019已存末控和完整场恢复，精确插结后只求新全空间透镜/全点源两序球/实际直径约束，不重旧两段；所有新空间数组和网格只存工件。
+
+2026-12-04 19:20 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47406686842/job145299019471在下载旧工件的302后收到401，0科学评估、0旧场重算；修复同一workflow的跨主机重定向头，仅GitHub API请求带认证，签名下载不带认证，保留每次恢复回执并退避重试。修复后继续唯一未付新空间计算。
