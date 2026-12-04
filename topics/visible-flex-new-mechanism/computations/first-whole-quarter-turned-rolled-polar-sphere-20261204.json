@@ -11,7 +11,7 @@
   "spatial_quadrant_nodes": 257,
   "models": [
     {
-      "donor_transition": 0.00033,
+      "donor_transition": 0.0009,
       "axis_width": 0.28
     }
   ],
