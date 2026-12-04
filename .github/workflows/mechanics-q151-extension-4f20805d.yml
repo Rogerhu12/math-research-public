@@ -149,6 +149,7 @@ jobs:
           --plan parameters/capture_W1_original_native_material_grid_4f20805d.json
           --plan-sha 585cec7b519aac424b5a12f86526f0e9df4f28810b564a755437992ca2550bda
       - name: Preserve finite-element and Ritz coefficient arrays
+        id: output_archive
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -165,11 +166,12 @@ jobs:
       - name: Record source, output, and array hashes
         if: always()
         env:
+          OUTPUT_ARCHIVE_ID: ${{ steps.output_archive.outputs.artifact-id }}
           SOURCE_STATUS: ${{ steps.source.outcome }}
           SOLVE_STATUS: ${{ steps.solve.outcome }}
         run: |
           python - <<'PY'
-          import hashlib, json, os, shutil, subprocess, zipfile
+          import hashlib, json, os, shutil, subprocess, sys, zipfile
           from pathlib import Path
           def digest(source):
               with source.open('rb') as stream:
@@ -183,6 +185,8 @@ jobs:
                   raise ValueError('Incomplete NPY header')
               return hashlib.file_digest(stream, 'sha256').hexdigest()
           task = Path(os.environ['TASK'])
+          sys.path.insert(0, str(task/'scripts'))
+          from extension_output_mirror_4f20805d import mirror_in_git
           tmp = Path(os.environ['RUNNER_TEMP'])
           out = tmp / 'q151-output'
           case = os.environ['CASE']
@@ -216,7 +220,7 @@ jobs:
                           item['npy_raw_payload_sha256'] = members
                   except (ValueError, OSError, EOFError, zipfile.BadZipFile) as exc:
                       item['array_read_failure'] = type(exc).__name__
-              elif ((p.suffix in ('.json', '.csv') or p.name.endswith('.json.gz')) and item['bytes'] < 1_000_000) or (p.suffix == '.png' and item['bytes'] < 5_000_000):
+              elif mirror_in_git(p, item['bytes'], os.environ['OUTPUT_ARCHIVE_ID']):
                   target = dest / 'output' / rel
                   target.parent.mkdir(parents=True, exist_ok=True)
                   shutil.copyfile(p, target)
@@ -250,6 +254,8 @@ jobs:
           status="$receipts/source_manifest_merge_4f20805d.json"
           helper="$RUNNER_TEMP/q151-owned-manifest-merge.py"
           git show "$source_parent:$TASK/scripts/merge_source_manifest_4f20805d.py" > "$helper" || rm -f "$helper"
+          mirror="$RUNNER_TEMP/q151-extension-output-mirror.py"
+          git show "$source_parent:$TASK/scripts/extension_output_mirror_4f20805d.py" > "$mirror"
           previous_base="$source_parent"
           delay=3
           backoff() {
@@ -281,6 +287,7 @@ jobs:
               fi
               printf '%s\n' '{"schema":"q151-owned-manifest-publication-v1","publication":"deferred_error","reason":"merge helper failed and the numerical receipt was retained"}' > "$status"
             fi
+            python "$mirror" "$status"
             if git ls-files --error-unmatch -- "$manifest" >/dev/null 2>&1; then git add -- "$manifest"; fi
             git add -- "$receipts"
             if git diff --cached --quiet; then exit 0; fi
