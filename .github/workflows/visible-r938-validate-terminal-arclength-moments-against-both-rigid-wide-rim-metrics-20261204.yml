@@ -1,0 +1,103 @@
+name: Bound both true terminal wide radius moments and check the entire rigid rim
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-validate-terminal-arclength-moments-against-both-rigid-wide-rim-metrics-20261204.yml'
+      - 'topics/visible-flex-new-mechanism/computations/terminal-wide-radius-moments-and-both-registered-Smyth-boundary-metric-traces-20261204.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  right-meridian:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 80
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/terminal-wide-radius-moments-and-both-registered-Smyth-boundary-metric-traces-20261204.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_the_certified_terminal_wide_radius_with_the_full_fixed_Fourier_rim_and_analytic_Smyth_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_both_terminal_radius_moments_on_the_true_arclengths_of_the_frozen_wide_bezier_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resolve_every_possible_positive_curvature_interval_in_the_actual_arclengths_of_two_changed_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_reconstruct_the_physical_length_and_gauss_signs_of_a_returned_wide_mirror_pair_without_refitting.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_full_rotation_and_position_between_two_registered_rims_at_every_material_angle.py
+            /topics/visible-flex-new-mechanism/scripts/r938_replace_both_excluded_wide_mirror_meridians_by_cartesian_curves_with_one_true_common_arclength.py
+            /topics/visible-flex-new-mechanism/computations/terminal-wide-radius-moments-and-both-registered-Smyth-boundary-metric-traces-20261204.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the three hard-rim archives and the original positive radius law
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          for ref in cfg['sources']:
+              b=(base/ref['path']).read_bytes()
+              assert sha(b)==ref['sha256']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==ref['blob']
+              compile(b,ref['path'],'exec')
+          for name in ('reference','hard','chart','origin'):
+              pin=cfg[name]
+              folder=Path('returned')/name;folder.mkdir(parents=True)
+              z=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              with z.open('rb') as f:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==pin['zip_sha256']
+              slots={'chart':('definition',)}
+              files=[pin[k] for k in slots.get(name,('field',))]
+              with zipfile.ZipFile(z) as ar:
+                  for ref in files:
+                      matches=[x for x in ar.infolist() if not x.is_dir() and (x.filename.strip('/')==ref['archive_member'] if 'archive_member' in ref else Path(x.filename).name==ref['name'])]
+                      assert len(matches)==1
+                      b=ar.read(matches[0]);assert sha(b)==ref['sha256'] and len(b)==ref['bytes']
+                      (folder/ref['name']).write_bytes(b)
+              print('VERIFIED_SAFE_REFERENCE_INPUT',name,json.dumps(files),flush=True)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Integrate both terminal moments and read the original rigid angular metrics
+        run: |
+          python - <<'PY'
+          import os,sys,json,hashlib,subprocess,time
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);c=base/os.environ['CFG'];cfg=json.loads(c.read_bytes())
+          out=Path('directed-terminal-wide-moments');out.mkdir();start=time.perf_counter_ns()
+          try:code=subprocess.call([sys.executable,str(base/cfg['source']),'--config',str(c),'--input','returned','--out',str(out)],timeout=70*60)
+          except subprocess.TimeoutExpired:code=124
+          r=dict(rc=code,outer_ns=time.perf_counter_ns()-start,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                 configuration_sha256=hashlib.sha256(c.read_bytes()).hexdigest())
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();d=json.loads(raw)
+              r.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+              r.update(d)
+          (out/'receipt.json').write_text(json.dumps(r,allow_nan=False)+'\n')
+          print('WIDE_MOMENT_RECEIPT '+json.dumps(r,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: directed-terminal-wide-moments-${{ github.run_id }}-${{ github.run_attempt }}
+          path: directed-terminal-wide-moments/
+          if-no-files-found: warn
+          retention-days: 7
