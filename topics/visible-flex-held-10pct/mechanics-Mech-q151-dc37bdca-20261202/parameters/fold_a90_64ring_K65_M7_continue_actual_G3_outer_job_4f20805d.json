@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_K65_M5_to_M7_original64_signed_fetch_4f20805d.json",
+        "--request-sha",
+        "3683e4ef111423b9164b5cefb64b65c2712c74f27e5e18f71ada94225b5a2422",
+        "--minutes",
+        "278",
+        "--resume",
+        "47168598134/1/fold-source-a90-actual-K65-M5-to-M7-G3-G5/15787279082/c3af7b89490e5ace03e89cb472cf16e7f3d926b4f586ff57cb8e623bddaf4a31"
+      ],
+      "name": "fold-a90-original64-K65-M7-continue-actual-G3-outer-budget",
+      "script": "fold_K65_source_M5_to_M7_center_4f20805d.py"
+    }
+  ]
+}
