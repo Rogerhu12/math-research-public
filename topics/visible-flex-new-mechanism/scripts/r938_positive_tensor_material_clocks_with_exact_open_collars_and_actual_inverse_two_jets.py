@@ -136,7 +136,7 @@ class PositiveClock:
         target=u if self.kind=='angular' else q
         source=target.copy();lo=np.zeros_like(source);hi=np.full_like(source,TAU if self.kind=='angular' else 1.)
         which=1 if self.kind=='angular' else 0
-        for unused in range(28):
+        for unused in range(64):
             f=self.forward(q,source) if self.kind=='angular' else self.forward(source,u)
             error=f.v-target;der=f.g[:,which]
             if der.min()<=0:raise ArithmeticError('A positive clock has lost its actual derivative')
@@ -145,7 +145,9 @@ class PositiveClock:
             candidate=source-error/der;inside=(candidate>lo)&(candidate<hi)
             source=np.where(abs(error)<1e-14,source,np.where(inside,candidate,(hi+lo)/2))
         f=self.forward(q,source) if self.kind=='angular' else self.forward(source,u)
-        if abs(f.v-target).max()>2e-11:raise ArithmeticError('Positive clock inverse has not converged')
+        if abs(f.v-target).max()>2e-11:
+            k=int(np.argmax(abs(f.v-target)))
+            raise ArithmeticError('Positive clock inverse has not converged: '+repr(dict(kind=self.kind,error=float(f.v[k]-target[k]),source=float(source[k]),target=float(target[k]),derivative=float(f.g[k,which]),bracket=[float(lo[k]),float(hi[k])])) )
         M=np.zeros((6,len(q),2))
         if self.kind=='angular':
             fq,fu=f.g.T;fqq=f.h[:,0,0];fqu=f.h[:,0,1];fuu=f.h[:,1,1]
