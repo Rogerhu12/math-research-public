@@ -1,0 +1,82 @@
+name: Visible larger frozen M32 joint physical correction
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-c9e73f4a-knot-joint.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_knot_release.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_knot_joint.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  joint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      TOPIC: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy osqp
+      - name: Authenticate both exact real source archives
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          topic='topics/visible-flex-larger-amplitude'
+          repo='repos/Rogerhu12/math-research-public'
+          tree=subprocess.check_output(['git','rev-parse','HEAD:'+topic],text=True).strip()
+          rows=json.loads(subprocess.check_output(['gh','api',f'{repo}/git/trees/{tree}?recursive=1']))
+          count=sum(r.get('size',0) for r in rows['tree'] if r['type']=='blob')
+          if rows['truncated'] or count>=200000000:raise ValueError('invalid tracked topic size')
+          print('tracked_topic_bytes',count)
+          receipts=[]
+          Path('out').mkdir()
+          sources=[
+            (47206025779,144610298046,15776480436,'b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','step3.json','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
+            (47233290736,144705685635,15788110867,'02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659','shape4.json','2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b')]
+          parent=(47441876220,145421407058,15896947387,'ae768af35b1b3dde567f1dff5f242323b971d8bc1b39a41b8d6a3fee08b9d18d')
+          sources.extend([(*parent,'first0.json','4d9d84e76180b7d76ae41cf17c37ac7e5bcc7321b6740d8ad3c841eeb080c4fd'),(*parent,'guide.json','72206cc453efa3319af6d50e36f9c0928f3ea53037768d6f85e72cf5ac680d3d')])
+          cache={}
+          for run,job,artifact,zipsha,name,member in sources:
+              src=Path(f'{artifact}.zip')
+              for retry in range(6):
+                  if artifact in cache:break
+                  with src.open('wb') as f:r=subprocess.run(['gh','api',f'{repo}/actions/artifacts/{artifact}/zip'],stdout=f)
+                  if r.returncode==0 and hashlib.sha256(src.read_bytes()).hexdigest()==zipsha:break
+                  time.sleep(min(2**retry*3,40))
+              else:raise ValueError('unexpected original geometry artifact')
+              cache[artifact]=True
+              with zipfile.ZipFile(src) as z:
+                  options=[n for n in z.namelist() if Path(n).name==name]
+                  if len(options)!=1:raise ValueError('ambiguous geometry')
+                  payload=z.read(options[0])
+              if hashlib.sha256(payload).hexdigest()!=member:raise ValueError('unexpected geometry member')
+              Path(name).write_bytes(payload)
+              receipts.append(dict(run=run,job=job,artifact=artifact,zip_sha256=zipsha,name=options[0],bytes=len(payload),sha256=member))
+          Path('out/inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
+          PY
+      - name: Run five physical correction steps with moving whole-surface Gram witnesses
+        run: |
+          set -euo pipefail
+          python -u "$TOPIC/c9e73f4a_knot_joint.py" step3.json shape4.json guide.json first0.json out/joint --steps 5 | tee out/joint.jsonl
+      - name: Record all generated physical and metric hashes
+        if: always()
+        run: find out -type f -exec sha256sum {} + | sort
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-c9e73f4a-knot-joint-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          retention-days: 30

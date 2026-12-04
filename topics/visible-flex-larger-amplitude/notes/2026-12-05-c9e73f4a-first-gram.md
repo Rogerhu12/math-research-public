@@ -51,3 +51,23 @@ Two genuinely frozen evaluation grids,229 by42 and381 by56, returned peaks **.00
 The actual archived world remained at Dsample2.5662888974885223, marker.5184047047149818, sampled/adaptive curvature-diameter9.999392325558258 and finite normal radius ratio upper.10026546353317259. Full geometry is treated by the separate interval proof, not inferred from these finite probes.
 
 The complete prototype.jsonl SHA256 is268116b05eae1a9ad18281ceafa707ec18f8fe15cfb356a988fee646eca8797a; prototype/guide.json is72206cc453efa3319af6d50e36f9c0928f3ea53037768d6f85e72cf5ac680d3d; prototype/first0.json is4d9d84e76180b7d76ae41cf17c37ac7e5bcc7321b6740d8ad3c841eeb080c4fd. These exact files, including the saved reference metric and731-station guide, are the continuation input. Extra real shape directions and newly detected spatial maxima may be added without calling this a solved fixed-g family.
+
+
+
+## Actual saved M32 continuation with physical corner release
+
+The new entry consumes the actual `guide.json` and `first0.json` from run 47441876220/job145421407058/artifact15896947387, whose full ZIP and member SHA-256s are recorded above and independently checked by the workflow. It verifies the complete physical parent and every chart option. No new cold guide replaces that state.
+
+| Complete source | Bytes | SHA-256 |
+|---|---:|---|
+| computations/c9e73f4a_knot_release.py | 4676 | `8077d75e59601c66ce099a90192c16f6eb62311c1231e91677f0f9972e888660` |
+| computations/c9e73f4a_knot_joint.py | 9891 | `da85a47d8d0893c65b7e2501f46a56db95966bc2b2a6512a49919ee782984dc3` |
+| .github/workflows/visible-larger-c9e73f4a-knot-joint.yml | 4359 | `f930dd23e73added2f8605b309732891791622a6176cd78b1b90d8f6c576443a` |
+
+The three compact C² radial directions use centers (1/35,22/35,3/35), h=.0009 and outer-width ratios (4,16,6). Their angular coefficients come from the actual donor's third-derivative jump projected on its sectional normal. A fourth optional direction cancels the donor's normal meridional second derivative at the mirror waist using a t²/2 times (1−t²/.006²)³ compact factor. It preserves the waist position and first jet and does not divide by the circumferential principal curvature. The original 240 world columns remain available.
+
+Local actual checks of these exact sources restored the old training value .0061674338352624225 and found the frozen parent's larger .008874746214726649 peak at native (t,u)=(.4202380952380953,.32807771382425055), among 1965×253=497145 points. All 731 guide stations, both former off-grid rules, their interior points, the .0035 correction layers and every physical knot enter this survey; 2202 actual witness points are then carried into the world solve. The three unit corner coefficients leave that full sampled peak unchanged and reduce sampled/adaptively searched κD from9.99939232556 to9.99024130487; the finite normal-radius ratio is .10026546353, which remains an upper diagnostic, not a reach lower bound. The optional unit waist column gave |K|≤4.84e−15 with zero changes to the actual waist positions and first jets in the floating evaluator.
+
+The source resumes five real world/coordinate steps. Each candidate is checked on the full survey, and the final physical world, metric coefficients and guide are frozen before the second shifted survey and genuine phase checks. It records actual rejected and accepted steps and each complete state. Its merit may accept an intermediate world above the thickness wall; no final geometry or metric certificate is inferred from the good starting geometry. These local checks are implementation evidence; the new public numerical return is still pending. In particular, neither two frozen evaluation grids nor a change of physical target is the required solver refinement.
+
+For eventual rigorous certification, interpret the stored binary64 guide stations and values as exact rational input to the unique C² not-a-knot interpolant, and take every endpoint correction from that same real interpolant. The mirror bases are exactly B₀+B₁ and B₁+(1+h₂/h₁)B₂. Separate floating power pieces or endpoint residuals near machine zero do not themselves prove C² gluing. Certify the same resulting map's whole-annulus Jacobian and both relative Loewner bounds; the true polar disks use their exact native rotation. A truly frozen target includes the complete A(v), R(v), rW, L and rho: freezing only the correction vector while changing rW with the world still changes g.
