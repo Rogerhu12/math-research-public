@@ -181,6 +181,13 @@ class Grid:
     def read(self,y):
         z=self.state(y);ct=self.contact_scan(z,12)
         cap=float(np.sqrt(max(np.max(z['radius']),np.max(np.sum(self.hard[0]**2,axis=1)))))
+        delta=z['R']*(self.x[None,:]-self.x[:,None])
+        mask=delta>0.035
+        rr=float(np.sqrt(np.max(z['radius'])))/5
+        needed=2*rr*np.sin(np.minimum(np.sqrt(1-1e-6)*np.maximum(delta,0)/(2*rr),np.pi/2))
+        chord=np.linalg.norm(z['position'][None,:,:,:]-z['position'][:,None,:,:],axis=-1)
+        gaps=np.where(mask[:,:,None],needed[:,:,None]-chord,-np.inf)
+        ai,bi,mi=np.unravel_index(np.argmax(gaps),gaps.shape)
         n=len(self.x)
         pq=z['quarter'];idx=np.argmax(pq,axis=1)
         hh=z['radius'];i,j=np.unravel_index(np.argmax(hh),hh.shape)
@@ -188,11 +195,13 @@ class Grid:
                     actual_largest_n=np.max(z['n'],axis=0),actual_largest_ell=np.max(z['ell'],axis=0),
                     radius_witness=[self.x[i],int(j),float(np.sqrt(hh[i,j]))],diameter_enclosure=[2*float(np.sqrt(hh[i,j])),2*cap],
                     radius_over_5r=cap/(5*z['r'])-1,all_ordered_both_sign_ball_max=ct[0][0],worst_contacts=ct[:5],
+                    radial_chord_excess_using_observed_diameter=float(gaps[ai,bi,mi]),
+                    radial_chord_material_witness=[int(mi),float(self.x[ai]*z['R']),float(self.x[bi]*z['R'])],
                     signed_quarter_max=np.max(pq,axis=1),quarter_peak_fractions=self.x[idx+1],
                     end_errors=z['end'],max_end=float(np.max(abs(z['end']))),min_P_over_x=np.min(z['P'][1:]/self.x[1:]),
                     true_polar_curvature_product_error=z['K'][0]-z['n'][0].prod(),
                     terminal_shape_errors=z['ell'][-1]-self.problem.ell,
-                    worst_sampled_physical_gate=max(max(self.global_rows(z)),ct[0][0]))
+                    worst_sampled_physical_gate=max(max(self.global_rows(z)),ct[0][0],float(gaps[ai,bi,mi])) )
 
 
 def main():
