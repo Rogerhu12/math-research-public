@@ -15,7 +15,7 @@ def main():
     cfg,tmp,out=map(Path,sys.argv[1:4]);c=json.loads(cfg.read_bytes());out.mkdir(exist_ok=True)
     start=time.perf_counter_ns();doc=dict(status='entered',old_material_fields_recomputed=0,old_clocks_refitted=0,
         path_reads=[],errors=[])
-    outer=raw=None
+    outer=raw=None;u=None
     def save():
         doc['elapsed_ns']=time.perf_counter_ns()-start
         q=out/'summary.tmp';q.write_text(json.dumps(plain(doc),allow_nan=False)+'\n');q.replace(out/'summary.json')
@@ -58,16 +58,17 @@ def main():
         # Hence this box encloses the ENTIRE analytic cap boundary, not just its sampled axes.
         cap_box=np.array([[-S*h*np.sin(alpha/h),-S*ellipeinc(alpha,h*h),H-S*h*(1-np.cos(alpha/h))],
                           [ S*h*np.sin(alpha/h), S*ellipeinc(alpha,h*h),H]])
-        left=hard[0](np.zeros(len(u)),u);right=hard[1](np.ones(len(u)),u)
+        hardu=np.array(c['hard_angle_multiples_of_pi'])*np.pi
+        left=hard[0](np.zeros(len(hardu)),hardu);right=hard[1](np.ones(len(hardu)),hardu)
         distance_to_box=np.linalg.norm(np.maximum(np.maximum(cap_box[0]-left[0],left[0]-cap_box[1]),0),axis=1)
         # The target is the whole cap circle; this lower bound is independent of angular registration.
         hardX=np.vstack((left[0],right[0]));diameter_lower=float(np.linalg.norm(hardX[:,None]-hardX[None,:],axis=-1).max())
         r=c['conditional_reach_radius'];doc['hard_circle_box']=dict(bounds=cap_box,
-            lower_points=left[0],upper_points=right[0],whole_opposite_circle_distance_lower=distance_to_box,
+            original_angles=hardu,lower_points=left[0],upper_points=right[0],whole_opposite_circle_distance_lower=distance_to_box,
             finite_hard_diameter_lower=diameter_lower,conditional_reach_radius=r,
             reaches_goal_lower_radius=diameter_lower>=10*r,
             scope='The enclosing-box formula is analytic; its floating evaluations and native donor values still require directed enclosures for a strict numerical certificate.')
-        f=out/'actual-original-angle-hard-points.npz';np.savez_compressed(f,u=u,left_six=left,right_six=right,cap_box=cap_box)
+        f=out/'actual-original-angle-hard-points.npz';np.savez_compressed(f,u=hardu,left_six=left,right_six=right,cap_box=cap_box)
         doc['hard_points_definition']=info(f);save()
         chainx=np.array(c['chain_radial_points']);CW=world.physical(L*chainx,u)
         chord=np.linalg.norm(np.diff(CW[0],axis=0),axis=2)
@@ -103,7 +104,7 @@ def main():
         doc['errors'].append(dict(error=repr(ex)));traceback.print_exc();doc['status']='partial'
         raise
     finally:
-        if outer is not None:
+        if outer is not None and u is not None:
             doc['final_coordinate_report']=outer.report.copy()
             f=out/'new-selected-real-path-final-anchors.npz';outer.save_anchors(f,u)
             doc['final_boundary_definition']=info(f)
