@@ -123,7 +123,7 @@ def contacts(work,Y,J,N,dN,op):
     return records,ranges
 
 
-def step(work,c,op,stage):
+def step(work,c,op,stage,checkpoint=None):
     s=work.s;n=s.n;rows=[];rhs=[];groups=[];arr=[];positions=[]
     def put(tag,value,jac):
         vec=value.ravel();m=csr_matrix(jac.reshape(n,-1).T);k=keys.index(tag)
@@ -167,7 +167,9 @@ def step(work,c,op,stage):
         bs=np.r_[b[i],tl[p],tl[m]]
         res=linprog(objective,A_ub=M,b_ub=bs,bounds=bounds,method='highs',options={'time_limit':op['lp_seconds']})
         item=dict(status=int(res.status),message=res.message,rows=len(bs));hist.append(item)
-        if res.x is None or res.status!=0:break
+        if res.x is None or res.status!=0:
+            if checkpoint is not None:checkpoint(len(hist)-1,item,None)
+            break
         x=res.x;d=x[:n];val=base@x-b;eg=trs@d
         ratio=float(np.max(abs(eg)/tl));alpha=1/max(1.,ratio)
         actual=alpha*(base[:,:n]@d)-b
@@ -177,6 +179,7 @@ def step(work,c,op,stage):
         score=float(weights@peaks);item.update(full_epigraph_excess=float(val.max()),full_trust_ratio=ratio,postscale=alpha,
             postscaled_full_peaks=peaks.tolist(),postscaled_score=score)
         if best is None or score<best[0]:best=score,alpha*d
+        if checkpoint is not None:checkpoint(len(hist)-1,item,alpha*d)
         def add(store,viol):
             ids=np.flatnonzero(viol>op['exchange_tol'])
             if len(ids):store.update(ids[np.argsort(-viol[ids],kind='stable')[:op['exchange_add']]].tolist())
