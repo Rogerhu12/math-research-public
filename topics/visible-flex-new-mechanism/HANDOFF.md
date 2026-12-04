@@ -6,8 +6,8 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 16:44:51 UTC / 4f357e3538dde39328d7af02d753db5030d0dd77**。
 私库最近实际终端 pull 为 **2026-12-04 16:44:51 UTC / 00b7741431113e6f206fcdae6a8dfdd618f0182a**；QUEUE本会话/2026-12-02进行中。
-native59：47338694090/attempt9/job145185549487；公先16:18:22，push b4adc8918342540d400f60eae880bbd5892a1d85。根按两head核三README/QUEUE同58。art15861686598，全hash见log-2026-12-04.md。
-**下一计划16:45、绝限17:18:29 UTC，rerun145185549487。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁止force。原native50无job启动失败，51已恢复。
+native60：47338694090/attempt10/job145202963978；公先16:44:46，push e801a3bc1ace5e3bd7445448bac6b07dd87b960a。根按两head核三README/QUEUE同59。art15862577356，全hash见log-2026-12-04.md。
+**下一计划17:10、绝限17:44:51 UTC，rerun145202963978。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁止force。原native50无job启动失败，51已恢复。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3510c945b3a7dd7c4a4484354094bd8c6987d7e1。
 无电脑，根§8准小UTF8 API；科学仅本公开Actions，数组仅工件。H<10KB/open<30KB/其他<100KB；根外workflow先登记log.md。三Astra ultra：global整体/GAPS/新螺腰；exact双镜/共同g/宏幅；cap宽冠；根小完整空间/物理周期。已付程序不重。
 
