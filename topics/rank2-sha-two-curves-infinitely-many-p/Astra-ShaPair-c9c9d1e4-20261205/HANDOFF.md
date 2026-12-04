@@ -40,13 +40,13 @@ Banwait 2609.08431v1 A/B 是逐素二阶判据，regulator单位本身不推出S
 
 R14已证：同一Q的精确−2素分母可避任意ηp个Q依赖幂剩余类（η独立p），有大量真实非零加项；整个乘积仍可能抵消。辅助/根已逐项复核PV、Selberg与Frei–Tinková常数，固定p后才让X趋∞。
 
-R15已完整证明单边tame Hilbert对角的积分实现及所有good/bad Fourier系数：2(1+U_Q)G_Q=ind_Q(B_Q)f_E1。DDP(45–47)组件与归一化、DI12.3.4已核原文；实际椭圆层只有固定2幂乘Q。全Q幂以非回溯Hurwitz链支付，没有把局部首系数当全形式。非零G_Q仍可能完全落在U_Q=−1新层，须证明原标量非零。
+R15 c3de60a0已完整证明单边tame Hilbert对角的积分实现及所有good/bad Fourier系数：2(1+U_Q)G_Q=ind_Q(B_Q)f_E1。DDP(45–47)组件与归一化、DI12.3.4已核原文；实际椭圆层只有固定2幂乘Q。全Q幂以非回溯Hurwitz链支付，没有把局部首系数当全形式。非零G_Q仍可能完全落在U_Q=−1新层，须证明原标量非零。
 
 专职GAPS已更新至112a6126；#84 R5/R6/R7和#85 R1–R5均不能补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
 
 ## 同步、规则与环境
 
-最近公库实际pull：ae70f1b9d846590db7ef9e9f3a00fd71c423758a（2026-12-04 22:52:23 UTC）；已读该提交根/题规则。
+最近公库实际pull：bac70d9cbd47a56e84b935be5e922b39fe5f4f0a（2026-12-04 22:57:36 UTC）；已读该提交根/题规则，blob均未变。
 最近私库实际pull：2058a0f1ce4ac490101180275cca619ee75c8411（2026-12-04 22:22:50 UTC）；已读该提交根规则。
 根/题blob：公 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714，均无变化。每次实际pull即核差异，至少每小时一次；只读改动并立刻依新规。QUEUE原唯一条目正确。
 
@@ -61,3 +61,5 @@ R13已顺推0a81ef3a4ac7f861998db5708442d63b52aaa244；CAS遇并发头更新后�
 原生非快进恢复：2026-12-04 22:54:23 UTC pull --rebase至6c9f22ad899372e38cc6fb378331fdeec31e09f2，根/题README blob未变，已按其规则检查。
 
 原生非快进恢复：2026-12-04 22:54:49 UTC pull --rebase至6be9a7ebf7f7412b4849989d3b25899eb43e9b9a，根/题README blob未变，已按其规则检查。
+
+R16已证：原完整ind_Q(B_Q)为真CM测试Fθ=AI(λθ²) Petersson投影Cν的首留数，Cν/ϖ ≡ r·ind(B)/[2(1+r)(r−s)]。归一化dyadic trace是2幂单位；p-diamond étale cover上的饱和积分字符格下降至Γ0(32Q)，r≠s,±1给真正单根投影。不假设level raising排尽所有新形式；仍缺vϖ(Cν)=1的水平非消失。

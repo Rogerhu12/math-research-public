@@ -29,3 +29,5 @@
 - [R14](results/R14-diagonal-power-residues-of-exact-moving-denominators.md)（已证明，中间结果）：同一实际Q的R12精确-2素分母，可避任意ηp个Q依赖的pth幂剩余类，η独立研究p；有大量真正非零加项及正比例不同类。完整字符和、Selberg权、Frei–Tinková主常数比较给证明。没有排除全部因子的抵消。
 
 - [R15](results/R15-a-one-sided-hilbert-diagonal-on-the-conductor-32-hecke-line.md)（已证明，中间结果）：原219完整乘积恰为一个单边Hilbert对角导数在固定conductor-32 Hecke线上的标量；积分模型、固定dyadic层和全部Q幂系数均证明。非零导数形式不能代替非零该标量。
+
+- [R16](results/R16-the-original-219-coefficient-as-a-cm-petersson-first-residue.md)（已证明，中间结果）：原完整219离散log是单个特征零CM Petersson投影的首留数，给精确单位系数及积分单根投影证明；包括p整除tame diamond群阶时的下降。仍缺首留数对无界研究p非零。
