@@ -137,3 +137,6 @@ R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull
 
 
 2026-12-04T10:10:16.000+08:00 — Astra-ShaPair-371d49f5-20261204：登记R28 middle与完整narrow/回退抵消。根独核双侧理想除法、w²重数、二次判别式、零旗、旧Whittaker平移和齐次幂，并原文核CFJ2.1/2.3/2.7及BDP4.24。补有限正权投影先于Q的量词，禁止把n<Q直接送入无界U_p；原二次读数非零仍缺。10:08终端无环境，API核规则未变。
+
+
+2026-12-04T10:15:30.000+08:00 — Astra-ShaPair-371d49f5-20261204：登记R28原3处marked核。根独核四邻sum-zero标准型、XH_l∈3M₂条件、common similitude与f_A(3z)同步移位；在F₉重算两quartic及BDP轨积分的(norm比|3)因子。只登记精确局部接口，不把具体narrow样本当whole非零。

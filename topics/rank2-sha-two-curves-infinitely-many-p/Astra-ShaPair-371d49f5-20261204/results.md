@@ -96,3 +96,6 @@ R28的[wide有序双单步补篇](results/R28-supplement-two-ordered-norm-Q-vect
 
 
 R28的[中间因子与精确窄项抵消](results/R28-supplement-the-middle-factorization-and-exact-narrow-cancellation.md)：把旧norm-N因子置于两norm-Q因子之间，所有所需Fourier指标共用同一S_Q表。回退的四点Kummer和严格等于实际narrow核；旧a(Q⁻²)平移、Gaussian标记及Q^(k−2)齐次因子完整抵消，whole仅余真实有序二次读数。先固定p、精度、正权与有限旧投影坐标，后取Q大，避免越过无界U_p指标。未证明该二次读数非零。
+
+
+R28的[原3处带标记核](results/R28-supplement-the-original-three-adic-marked-shimizu-kernel.md)：由原219 toric线的四个signed邻点得到完整Schwartz格，保shared similitude后改到真实f_A(3z)方向。有限F9核精确分解为两项互逆quartic，binary轨积分为(1+(Nx/Ny|3))/2；在n=A+B、3|A且nB为单位的实际系数上两项相加。未推整个旧投影非零；narrow/宽回退的完整抵消仍适用。

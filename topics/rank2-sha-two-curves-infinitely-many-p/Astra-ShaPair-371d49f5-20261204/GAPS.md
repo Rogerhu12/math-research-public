@@ -178,3 +178,6 @@ open.md同步改明：R16强支只有无条件I²，I³及两低阶点全局p可
 ### R28：完整窄项已与宽回退抵消
 
 [中间因子补篇](results/R28-supplement-the-middle-factorization-and-exact-narrow-cancellation.md)证明原whole trace中的narrow正好是wide拆分后扣除的回退和。精确Kummer参数为ad/(bc)=-A/B，标记为ε(b/c)，没有遗漏旧a(Q⁻²)移位或Q^(2−k)。把norm-N因子移到中间后，所有有限投影坐标均只用同一个S_Q(g)，因此不能靠改变n取得许多独立narrow核来消去wide。先固定p/h、单个足够接近中心的正权、所需有限Fourier坐标及分母损失，然后才选Q大；未将n<Q恒等式直接移过无限U_p极限。当前缺口是原S_Q⊗S_Q在实际两旧标记和dominant投影后的四次非零，仍未给通常群上界。
+
+
+原3处的[完整marked Schwartz核](results/R28-supplement-the-original-three-adic-marked-shimizu-kernel.md)已付：219线须用四个signed邻点，其common similitude复位同时把cusp移成f_A(3z)。两互逆quartic轨积分在真实n=A+B、3|A且nB为单位时相加，不能替换成s(3z)或只留一项。此为旧位局部接口，完整trace仍须按中间因子补篇消去narrow/回退；局部非零不等于原指定投影非零。

@@ -44,7 +44,7 @@
 
 - R27：两原Castella类可共用固定g,h；其指定系数c_d,p非零恰为原usual有限，非同时零未付。compact注入直接引旧校正；新补篇以Frob5整算子分开两个完整8维张量。
 
-- R28：原common800两标记的unsquared Shimizu、全权ordinary/CM及primitive Katz损失已付。反对角完整迹回固定旧level，排全Q-new；正权JL仅余B₃。中间因子分解使所有所需系数共用同一有序S_Q⊗S_Q，完整narrow与wide回退精确抵消。0阶及j对称一次由固定Frob/Kummer读，真实反对称相关与原四次非零仍缺。
+- R28：原common800两标记的unsquared Shimizu、全权ordinary/CM及primitive Katz损失已付。反对角完整迹回固定旧level，排全Q-new；正权JL仅余B₃。中间因子分解使所有所需系数共用同一有序S_Q⊗S_Q，完整narrow与wide回退精确抵消。0阶及j对称一次由固定Frob/Kummer读；原3处四邻signed核已算，恰在真实f_A(3z)方向相加。真实反对称相关与原四次非零仍缺。
 
 - R29：另选ordinary检验t去掉两study局部算子，得原始Robert恒等式与精确primitive L比；Lapid–Rallis付J固定共轭相位。实际四点混合高度保两原J的(2,2)阶，未证其非零。
 
@@ -72,5 +72,5 @@
 <!-- LIVE_PULL_END -->
 
 <!-- API_SYNC_BEGIN -->
-故障期API核公库main `30523cac91b78db42569904952ecc834e340c065`（2026-12-04T10:10:16.000+08:00），根与题面README blob均未变。10:08重试仍无环境，未记实际pull；恢复后补pull。wide双单步评论#53/7398577013、#55/7398577353成功。
+故障期API核公库main `c0de7e6a432cc73c347ab163258b46ada30bfe8e`（2026-12-04T10:15:30.000+08:00），根与题面README blob均未变。10:08重试仍无环境，未记实际pull；恢复后补pull。精确抵消评论#53/7398666732、#55/7398666995成功。
 <!-- API_SYNC_END -->
