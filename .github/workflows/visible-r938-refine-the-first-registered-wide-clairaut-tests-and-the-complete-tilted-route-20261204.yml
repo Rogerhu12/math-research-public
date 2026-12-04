@@ -1,0 +1,108 @@
+name: Refine wide Clairaut roots and bound every registered angular route
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-refine-the-first-registered-wide-clairaut-tests-and-the-complete-tilted-route-20261204.yml'
+      - 'topics/visible-flex-new-mechanism/computations/refine-the-wide-diagonal-clocks-and-bound-every-through-plus-rim-path-20261204.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  right-meridian:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 80
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/refine-the-wide-diagonal-clocks-and-bound-every-through-plus-rim-path-20261204.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_refine_the_unresolved_wide_geodesic_enclosures_and_bound_a_registered_route_at_all_offsets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bracket_wide_through_rays_by_monotone_endpoints_and_keep_an_explicit_route_for_every_offset.py
+            /topics/visible-flex-new-mechanism/scripts/r938_charge_the_full_spatial_frames_and_the_two_endpoint_tangents_of_a_tilted_wide_geodesic.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_clairaut_speed_and_complete_length_of_a_diagonal_on_the_frozen_wide_material_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resolve_every_possible_positive_curvature_interval_in_the_actual_arclengths_of_two_changed_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_reconstruct_the_physical_length_and_gauss_signs_of_a_returned_wide_mirror_pair_without_refitting.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_full_rotation_and_position_between_two_registered_rims_at_every_material_angle.py
+            /topics/visible-flex-new-mechanism/scripts/r938_replace_both_excluded_wide_mirror_meridians_by_cartesian_curves_with_one_true_common_arclength.py
+            /topics/visible-flex-new-mechanism/computations/refine-the-wide-diagonal-clocks-and-bound-every-through-plus-rim-path-20261204.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the three hard-rim archives and the original positive radius law
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          for ref in cfg['sources']:
+              b=(base/ref['path']).read_bytes()
+              assert sha(b)==ref['sha256']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==ref['blob']
+              compile(b,ref['path'],'exec')
+          for name in ('previous','chart','hard','reference'):
+              pin=cfg[name]
+              folder=Path('returned')/name;folder.mkdir(parents=True)
+              z=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              with z.open('rb') as f:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==pin['zip_sha256']
+              slots={'previous':('summary',),'chart':('summary','definition')}
+              files=[pin[k] for k in slots.get(name,('field',))]
+              with zipfile.ZipFile(z) as ar:
+                  for ref in files:
+                      matches=[x for x in ar.infolist() if not x.is_dir() and (x.filename.strip('/')==ref['archive_member'] if 'archive_member' in ref else Path(x.filename).name==ref['name'])]
+                      assert len(matches)==1
+                      b=ar.read(matches[0]);assert sha(b)==ref['sha256'] and len(b)==ref['bytes']
+                      (folder/ref['name']).write_bytes(b)
+              print('VERIFIED_SAFE_REFERENCE_INPUT',name,json.dumps(files),flush=True)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Enclose the two material clocks and charge the complete hard endpoint pairs at nonzero shifts
+        run: |
+          python - <<'PY'
+          import os,sys,json,hashlib,subprocess,time
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);c=base/os.environ['CFG'];cfg=json.loads(c.read_bytes())
+          out=Path('refined-wide-diagonal-results');out.mkdir();start=time.perf_counter_ns()
+          try:code=subprocess.call([sys.executable,str(base/cfg['source']),'--config',str(c),'--input','returned','--out',str(out)],timeout=70*60)
+          except subprocess.TimeoutExpired:code=124
+          r=dict(rc=code,outer_ns=time.perf_counter_ns()-start,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                 configuration_sha256=hashlib.sha256(c.read_bytes()).hexdigest())
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();d=json.loads(raw)
+              r.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+              r.update({k:d[k] for k in ('status','error','traceback','old_coarse_level','inner_ns','source','actual_pole_height','conditional_pole_lower','necessary_B_upper','opposite_shifts_by_vertical_reflection','actual_boundary_count','offsets','maximum_finite_primary_X_Xs_Xu_difference_from_raw','reference_definition','old_meridian_rays','old_axis_fits','world_shape_solves','material_label_fits','scope') if k in d})
+              for i,level in enumerate(d.get('levels',[])):
+                  print('WIDE_DIAGONAL_LEVEL '+str(i)+' '+json.dumps({k:v for k,v in level.items() if k!='rows'},allow_nan=False),flush=True)
+                  for j,row in enumerate(level['rows']):print('WIDE_DIAGONAL_SHIFT '+str(i)+' '+str(j)+' '+json.dumps(row,allow_nan=False),flush=True)
+          (out/'receipt.json').write_text(json.dumps(r,allow_nan=False)+'\n')
+          print('WIDE_DIAGONAL_RECEIPT '+json.dumps(r,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: refined-wide-diagonals-${{ github.run_id }}-${{ github.run_attempt }}
+          path: refined-wide-diagonal-results/
+          if-no-files-found: warn
+          retention-days: 7
