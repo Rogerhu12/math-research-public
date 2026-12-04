@@ -1,0 +1,34 @@
+{
+  "h8syncM12": {
+    "directory": "results/runs/47253833916/extension-1-contact-H080-fixed-sync-return310-K24-M8-to-M12",
+    "run": "47253833916",
+    "case": "contact-H080-fixed-sync-return310-K24-M8-to-M12",
+    "source_sha": "386143312dba106fbab2dc996d6aae5b5d365840",
+    "producer_sha256": "b986524ea9416ae023c1144b3ce9202a0cc2db988dad40d52f77f797e9f3b4ea",
+    "receipt_sha256": "0c1d306867be3cbf036228edaf4a8d3a59752bb7bf0626be2df35169ece4e0d9",
+    "summary_sha256": "0769cc4c98ee7680ab34874ad57536df6ade02a6fdc905c8180269fd7942e847",
+    "progress_sha256": "b492708edfc0794f5c572aa7baf7e48d13528f35b09b836eb3d0e7d8cb65f7eb",
+    "additional": "current_fixed_spectrum.json",
+    "artifact_id": 15809339658,
+    "zip_sha256": "33046347715c8378b986a4614c0d09e6e73241d9a661f0a1108d36cd2d9ad426",
+    "zip_bytes": 41369458,
+    "index": 82,
+    "theta_deg": 310
+  },
+  "h2fineK20back": {
+    "directory": "results/runs/47235743285/extension-1-contact-H020-soft-return295-K16-to-K20-on-fine-pads",
+    "run": "47235743285",
+    "case": "contact-H020-soft-return295-K16-to-K20-on-fine-pads",
+    "source_sha": "e68c5d597f658b37ccad6ae7dffab6cf3c27511a",
+    "producer_sha256": "00465072fd027b9c790d885cc28c8110edcba415d8c331ed844febed512ab14d",
+    "receipt_sha256": "beb68427000d12376c66948cc600f5b129f0abcb418dcda7660d521181b88eeb",
+    "summary_sha256": "c3ea9296e711ee3be59a2807e23889a7878f9c14ffb0c909fa2d7a6d895c8a45",
+    "progress_sha256": "c090ce0703fe55b8d86357692c4df1a79cc437adfeb61e62074af7a276bba886",
+    "additional": "failure_small.json",
+    "artifact_id": 15810626693,
+    "zip_sha256": "b3f1ff34be34bbcdfe355b40b8d89723ab6c5a1c2b6bf9d3da14c63396a03d82",
+    "zip_bytes": 14210177,
+    "index": 85,
+    "theta_deg": 295
+  }
+}

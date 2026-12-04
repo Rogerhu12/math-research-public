@@ -1,0 +1,20 @@
+{
+  "name": "contact-H080-fixed-sync-return310-M12-genuine-fine-pads",
+  "script": "contact_actual_measured_space_fine_pad_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json",
+    "--plan-sha256",
+    "cabfc9449851d9678718c83cc87099793ac7303a5df15f1d8a0e4608416cc4a5",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "9500"
+  ]
+}

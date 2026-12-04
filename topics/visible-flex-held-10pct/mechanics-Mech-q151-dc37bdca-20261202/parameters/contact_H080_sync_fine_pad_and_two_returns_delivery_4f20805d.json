@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "path": "scripts/contact_measured_finer_pad_field_4f20805d.py",
+      "bytes": 7969,
+      "sha256": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817"
+    },
+    {
+      "path": "scripts/contact_actual_measured_space_fine_pad_4f20805d.py",
+      "bytes": 15775,
+      "sha256": "3734e4e4fcec6357bcce840d5df9f981dd194527514211105c74b5fac9058eeb"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json",
+      "bytes": 2810,
+      "sha256": "cabfc9449851d9678718c83cc87099793ac7303a5df15f1d8a0e4608416cc4a5"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d_job.json",
+      "bytes": 510,
+      "sha256": "3543f007b3438304bbaa7dcc703835f3937b3a61f3c3bc62d8aab54c7140e299"
+    },
+    {
+      "path": "scripts/contact_H080_return310_and_H020_return295_progress_4f20805d.mjs",
+      "bytes": 4572,
+      "sha256": "c19886e39ae1ff18b9980bfe8d192a58ae9ea1f5dec4b22c4c3408603d98f532"
+    },
+    {
+      "path": "parameters/contact_H080_return310_and_H020_return295_progress_4f20805d.json",
+      "bytes": 1750,
+      "sha256": "3a473e1e8ff492b1c2689f873c0dbb49c0be9b79a285e08a0c2dad17b9f3f163"
+    },
+    {
+      "path": "results/contact_H080_return310_and_H020_return295_progress_4f20805d.json",
+      "bytes": 21170,
+      "sha256": "ec3d403314bf0df47826449c281b7b8047e7fce9ddafd67c4739a3272ee080dc"
+    }
+  ],
+  "job": {
+    "name": "contact-H080-fixed-sync-return310-M12-genuine-fine-pads",
+    "script": "contact_actual_measured_space_fine_pad_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "{task}/parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json",
+      "--plan-sha256",
+      "cabfc9449851d9678718c83cc87099793ac7303a5df15f1d8a0e4608416cc4a5",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "9500"
+    ]
+  }
+}
