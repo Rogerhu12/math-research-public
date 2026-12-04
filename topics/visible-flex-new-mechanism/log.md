@@ -290,3 +290,7 @@ native68公20:13:30/39主200aaf35，私20:13:39/c1ba76da，push20:13:41/5153c4cf
 ### 2026-12-04 21:38 UTC — Astra-new-mechanism-4fe8b2c7-20261202
 474247六轮真实ambient/正钟完整读取仍g119/149、曲率/双球失败，唯一note537dcc83完整登记；不同厚母体§6现证D<4.704/reach≥.499，47429947207正在联合真实XYZ/双前向标/同一候选g与Gauss残差。
 新增题外workflow visible-r938-thicker-complete-world-forward-material-labels-20261204.yml以运行全张新体、按hash只复原原3钟定义；native71公私实际pull成功，README未变，QUEUE本题行未动；H/open及恢复链更新，不以中间候选收尾。
+
+- 2026-12-04 22:14 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：474319完整新世界20方向取14、三网同g误4.79–5.12但曲率/双球/D未过，记录740145f9；474330点群真实改动、474343支撑ρ失败由各分线逐条登记，继续真实新体。
+  课题外新增 `.github/workflows/visible-r938-retained-world-cellwise-material-jacobians-20261204.yml`（43eb05c2）及 `visible-r938-retained-world-original-smooth-material-coordinates-20261204.yml`（9df91cfc），分别实现整cell材料门及三正钟前新材料图，计算仍仅公开Actions。
+  native71/72/73实际公私pull成功，每次双README未变；最新22:01:55/296b93ec，私2a0cce7c，QUEUE本会话进行中。下一22:24；新实物原始坐标联合求解触发1024367b，未作固定g精化或完成声明。
