@@ -83,6 +83,30 @@ def axis_family(ends,B,n):
         pair=min(((p,q) for p in s for q in w),key=lambda v:abs(v[0]['L'][0]-v[1]['L'][1]))
         out.update(lengths=[float(pair[i]['L'][i]) for i in (0,1)],controls=[list(row['choice']) for row in pair],
               sampled_ranges=[[min(v['L'][i] for v in seq),max(v['L'][i] for v in seq)] for i,seq in enumerate((s,w))])
+        groups=[]
+        for i,seq in enumerate((s,w)):
+            by={}
+            for v in seq:by.setdefault(v['choice'][0],[]).append(v)
+            groups.append([sorted(v,key=lambda row:row['L'][i]) for v in by.values()])
+        common=[]
+        for A in groups[0]:
+            for C in groups[1]:
+                lo=max(A[0]['L'][0],C[0]['L'][1]);hi=min(A[-1]['L'][0],C[-1]['L'][1])
+                if hi>=lo:common.append((hi-lo,(lo+hi)/2,A,C))
+        if common:
+            width,target,A,C=max(common,key=lambda row:row[0])
+            actual=[];root=[]
+            for i,G in enumerate((A,C)):
+                v0,v1=[q['choice'] for q in (G[0],G[-1])]
+                vec=lambda v:v[1]*np.array([np.cos(np.pi*v[2]),np.sin(np.pi*v[2])])
+                t0,t1=vec(v0),vec(v1);ang=angles(ends,v0[0]);lo=0.;hi=1.
+                for _ in range(38):
+                    t=(lo+hi)/2;v=(1-t)*t0+t*t1;steer=(np.linalg.norm(v),np.arctan2(v[1],v[0])/np.pi)
+                    f=spans(ends,ang,B,n,steer,order=20)
+                    if f['length'][i]<target:lo=t
+                    else:hi=t
+                root.append([v0[0],float(steer[0]),float(steer[1])]);actual.append(float(f['length'][i]))
+            out.update(common_width=float(width),common_target=float(target),lengths=actual,controls=root)
     return out
 
 class PhysicalGraph(Graph):
@@ -94,6 +118,10 @@ class PhysicalGraph(Graph):
         # Smooth controls chosen on the physical x/y mirrors; both reflections preserved.
         c,s=np.cos(phi)**2,np.sin(phi)**2
         choices=[c*v+s*w for v,w in zip(*controls)]
+        first,last=controls
+        cc=c*first[1]*np.cos(np.pi*first[2])+s*last[1]*np.cos(np.pi*last[2])
+        ss=c*first[1]*np.sin(np.pi*first[2])+s*last[1]*np.sin(np.pi*last[2])
+        choices[1]=np.hypot(cc,ss);choices[2]=np.arctan2(ss,cc)/np.pi
         ang=np.unwrap(angles(ends,choices[0]));self.psi=per(phi,ang)
         budget=B+off_meridian*np.sin(2*phi)**2
         ans=spans(ends,ang,budget,degree,choices[1:],order=32)
