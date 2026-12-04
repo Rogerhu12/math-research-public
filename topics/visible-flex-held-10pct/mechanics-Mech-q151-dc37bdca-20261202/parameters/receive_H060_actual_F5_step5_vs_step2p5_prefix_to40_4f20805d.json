@@ -1,0 +1,42 @@
+{
+  "schema": "q151-actual-H060-F5-step5-step2p5-registration-v1",
+  "physical_entry_sha256": "04ca5ad247f10eca7f396ae2a8977693273c9df7226dc460c79dc9e4fb28803f",
+  "sources": {
+    "step5": {
+      "run": 47317152853,
+      "attempt": 1,
+      "case": "H060-restored-native-grid-cached-actual-step5-prefix-resume",
+      "source_sha": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
+      "receipt_path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/run.json",
+      "receipt_sha256": "a3de7b0c2c8925178da4f990561fe7ca7f45a65ac7a6a844de6ca4dcf51d2742",
+      "artifact_id": 15845726374,
+      "zip_bytes": 216286798,
+      "zip_sha256": "6bf010675dc1d72cdf6ba956ffd9a7913472706ceec2484c61f5ea928e73b402",
+      "execution_entry_sha256": "1ba5e020bc3f898393c36f7ace0b9d467f25fd60c604bd3be562cd8ba2342fa0",
+      "physical_plan": "parameters/amplitude_H060_actual_canonical_F5_history_step5_4f20805d.json",
+      "physical_plan_sha256": "49510ef671aed6b9d28b7ea6bc2536d28fd287043aac6abae3bd87ccc848e2e7",
+      "physical_contract": "8bd7c7bd0e60acc09bb911f5f635a503b0440d972f5bc0b7b64abdcf7eb3c88f",
+      "summary_sha256": "0f804f0e2dadca10c10acb9934fed5f66a425caa703620f1bbe897a2556ccf38",
+      "step_degrees": 5,
+      "completed_points": 9
+    },
+    "step2p5": {
+      "run": 47309669649,
+      "attempt": 1,
+      "case": "H060-cached-canonical-F5-actual-prefix-resume-step2p5",
+      "source_sha": "4f577c699336f5b9d6ffafd817cc7d93b0000c7e",
+      "receipt_path": "results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/run.json",
+      "receipt_sha256": "9bb55b4049bfa63b7da2d154c7df1f716c057ae88f1c84c1d7049ebcac91ba3a",
+      "artifact_id": 15850652197,
+      "zip_bytes": 217402028,
+      "zip_sha256": "4870b1317a900b4dfc214b0ef22fc0c5b93d2f9667946222fe5eef1cd52a674c",
+      "execution_entry_sha256": "4cab78f78373ab094a0dd21641d7870b1b6712caccf5f0b4aeba82134104d58a",
+      "physical_plan": "parameters/amplitude_H060_actual_canonical_F5_history_step2p5_4f20805d.json",
+      "physical_plan_sha256": "663f74412b3a30b0f7c5f3410ee19a081ffa8ee7b0113ff12387ddad28ad6a4a",
+      "physical_contract": "3ddc0cf3763678ec9ed1c69b0cd4640ebb9f9ecb49caae9f04b16aeaebeff4e7",
+      "summary_sha256": "3bea4d5a338f84202975e6b852fb1a4d1aaf7f0d998b29c53df7c75d3efd95e2",
+      "step_degrees": 2.5,
+      "completed_points": 17
+    }
+  }
+}
