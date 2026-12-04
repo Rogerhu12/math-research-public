@@ -163,3 +163,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ## 2026-12-04 15:39 UTC，新极高和有界转向曲线
 
 登记题外工作流 `.github/workflows/visible-r938-translated-moderate-smyth-poles-and-belt-meridians-20261204.yml`。只读原真极盘整数网和有限负领两端，不重算极盘、原高度方向多边形或三种旧桥。相反高度平移后以有向整数宽同时包全部硬件直径和整个内球中心直径加两倍试验半径，标记取材料扫幅1.55。硬门通过后构造允许高度回转的两条完整平面镜线，与真端、标腰及共同长度配准，复核全轴和硬片双向球与材料转角短弦。
+
+## 2026-12-04 15:43 UTC：固定全中心的小支撑与真物理领新主体
+
+登记 `.github/workflows/visible-r938-fixed-small-entropy-physical-world-20261204.yml`、`scripts/r938_fixed_small_entropy_support_and_convex_physical_plane_coordinates.py`、`scripts/r938_build_new_fixed_support_worlds_with_both_true_physical_donor_collars.py` 和同名computations配置。重用已付ad1cba8d/11fd20c7熵支撑六导恒等式，换当前两完整中心圈/r=.255/新窄温度；依实际切平面凸根构造原真领。0旧峰选择、旧473295两温度、旧473605图/钟/球和473624块。新每个实际完整图与局部六导立即存；先注册后建workflow，科学仅公开Actions。
