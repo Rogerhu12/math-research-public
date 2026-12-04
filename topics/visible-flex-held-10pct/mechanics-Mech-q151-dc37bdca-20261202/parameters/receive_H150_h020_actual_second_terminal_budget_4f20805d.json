@@ -1,0 +1,24 @@
+{
+  "producer": "47297817211/1/H150-h020-five-terminal-connections-from-actual-a45-step13/15843825499/467ceeeb3cea08b29b47e69008075f7297569ae8798918839d3e618b5278505b",
+  "job_id": 144921680339,
+  "source_sha": "0e35bda77828614ec54ac28b9c53a26d7ff9f359",
+  "archive_bytes": 228810,
+  "manifest_sha256": "b5f7b4fb171494e91e2f67d7e2707c8546921a0d1d1fecb6e145d73cf65c43bb",
+  "entry_sha256": "250273ced2ce4081d34da6e0ac86565cb33573fe1a98d3db6e7f3d9d67d81641",
+  "original_plan": "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json",
+  "plan_sha256": "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
+  "restored_previous": "47260661804/1/H150-h020-five-actual-i23-to-signed-common-zero/15820448553/9611abd2991d1fec753bb34dcd499718e962493b51b7647b8216ea62df3f2a03",
+  "new_name": "H150-h020-five-terminal-connections-from-actual-a60-step30",
+  "size": "H150",
+  "h_mm": 0.2,
+  "completed_G3_degrees": [
+    0,
+    30,
+    45
+  ],
+  "partial_degree": 60,
+  "partial_step": 30,
+  "unstarted_degrees": [
+    90
+  ]
+}
