@@ -1,5 +1,13 @@
 # 结果索引
 
+## 单北盘的无镜 reach 上界、小南盘口整图和双口材料图
+
+- [单盘强端点排除所有 reach≥.3027 的一百万分之一闭体](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)。
+- [60个新布局、原分块错误和两张实际恢复整图](notes/2026-12-04-47379387404-the-smaller-rolled-receivers-close-two-meridians-and-their-recovered-curvature-controlled-annuli-exceed-the-diameter.md)。
+- [从四对真实镜弧产生的16张全角曲面](notes/2026-12-04-47381090053-sixteen-registered-arclength-annuli-close-both-end-jets-but-miss-the-off-mirror-curvature-and-metric.md)。
+- [宽冠92条测试射线在聚焦前到口](notes/2026-12-04-47377466524-all-92-wide-normal-geodesics-reach-the-far-rim-before-focusing-on-the-new-physical-surface.md)。
+- [两侧真实法经线给宽冠不同的整角登记](notes/2026-12-04-47380115405-the-opposed-wide-geodesic-fans-cut-the-angular-metric-error-and-four-physical-steps-reduce-curvature-and-contact.md)。
+
 ## 单张 Smyth 北盘、真实平外环南帽及螺腰整图（2026-12-04 16:35 UTC）
 
 - [六个标记如何给大于 .90666 的材料位移及普通球帽的变像标](results/R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md)。
