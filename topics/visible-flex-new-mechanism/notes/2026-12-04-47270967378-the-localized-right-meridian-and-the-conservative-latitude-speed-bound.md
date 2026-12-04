@@ -6,7 +6,7 @@ The radius and remaining ball room were recentered on the actual parent world im
 
 Each of three new programs had 168 geometric columns, seven separate peak variables, and 168 absolute-value variables, for 343 unknowns and 75,404 rows. The working terms include the signed fixed-azimuth meridian normal curvature on the right, both principal curvatures over the whole sampled annulus, two signed ball-center distances using moving source and target points, and the material Gram, phase and radius window. All three returned an optimal LP. No previous program or trial was repeated.
 
-| Step | Largest admissible test amplitude | Work world curvature | Work 10% window excess | Guard material Gram |
+| Step | Largest tested amplitude | Work world curvature | Work 10% window excess | Guard material Gram |
 |---|---:|---:|---:|---:|
 | 1 | .0639624630 | 28.13417 | .10679818 | .60855339 |
 | 2 | .0063824342 | 28.01320 | .10569041 | .60831498 |
