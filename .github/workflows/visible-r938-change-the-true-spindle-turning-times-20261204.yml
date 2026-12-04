@@ -1,0 +1,123 @@
+name: Move both spindle turning times on one physical meridian
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-change-the-true-spindle-turning-times-20261204.yml'
+      - 'topics/visible-flex-new-mechanism/computations/actual-common-turning-times-of-the-spindle-mirrors-and-their-signed-material-radius-20261204.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  restore-shape-and-clock:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/actual-common-turning-times-of-the-spindle-mirrors-and-their-signed-material-radius-20261204.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_every_registered_quarter_chord_between_the_two_closed_spindle_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_test_the_covariant_turn_of_a_full_latitude_using_only_the_two_fixed_spindle_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_choose_a_new_rational_material_radius_from_the_two_actual_closed_spindle_meridians_and_their_frames.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_every_middle_radius_of_the_two_unchanged_spindle_mirrors_by_its_endpoint_moments_and_spin.py
+            /topics/visible-flex-new-mechanism/scripts/r938_shoot_the_possible_curvatures_and_match_the_two_hard_end_moments_of_the_spindle_meridians.py
+            /topics/visible-flex-new-mechanism/scripts/r938_check_the_signed_quarter_rotation_and_the_entire_joint_world_chord_of_the_new_spindle_profile.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_registered_mirror_frames_and_world_chords_on_the_same_103_coefficient_spindle_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_full_rotation_and_position_between_two_registered_rims_at_every_material_angle.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_the_two_registered_spindle_rims_on_every_meridian_of_the_103_coefficient_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_spindle_mirrors_and_two_registered_rims_on_a_variable_length_and_one_common_polynomial_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_close_and_enclose_both_spindle_mirrors_after_the_radius_length_and_pole_position_change_together.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_all_eight_spindle_end_conditions_inside_the_hard_bernstein_curvature_chamber.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_actual_curvature_transition_knots_of_both_spindle_mirrors_and_their_common_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_real_spindle_transition_times_on_the_eight_physical_endpoint_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_spindle_radius_and_both_physical_mirrors_on_their_new_common_turn_intervals.py
+            /topics/visible-flex-new-mechanism/computations/actual-common-turning-times-of-the-spindle-mirrors-and-their-signed-material-radius-20261204.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Check the unchanged mathematical source and the paid fine field
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cp=base/os.environ['CFG'];raw=cp.read_bytes();cfg=json.loads(raw)
+          def blob(b):return hashlib.sha1(b'blob '+str(len(b)).encode()+bytes([0])+b).hexdigest()
+          assert blob(raw)=='be4841b8b13e54b43fc2b3ff7173a7a82f03ae93'
+          for src in cfg['sources']:
+              raw=(base/src['path']).read_bytes()
+              assert blob(raw)==src['blob'],src['path']
+              compile(raw,src['path'],'exec')
+              print('JOINT_SPINDLE_SOURCE',src['blob'],hashlib.sha256(raw).hexdigest(),src['path'],flush=True)
+          root=Path('paid-shoulder');root.mkdir()
+          for pin in cfg['archives']:
+              z=root/(str(pin['artifact'])+'.zip')
+              command=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                       '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],
+                       os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dst:subprocess.run(command,stdout=dst,check=True)
+              with z.open('rb') as fd:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(fd,'sha256').hexdigest()==pin['zip_sha256']
+              with zipfile.ZipFile(z) as archive:
+                  for ref in (s for s in cfg['files'] if s['artifact']==pin['artifact']):
+                      matches=[v for v in archive.infolist() if not v.is_dir() and Path(v.filename).name==ref['name']]
+                      assert len(matches)==1
+                      raw=archive.read(matches[0]);assert len(raw)==ref['bytes'] and hashlib.sha256(raw).hexdigest()==ref['sha256']
+                      (root/ref.get('as_name',ref['name'])).write_bytes(raw)
+                      print('PAID_RADIUS_INPUT',json.dumps(ref),flush=True)
+          PY
+      - name: Install the fixed numerical runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Move actual geometry with all curvature and endpoint constraints
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cp=base/os.environ['CFG'];cfg=json.loads(cp.read_bytes())
+          out=Path('joint-spindle-shape-clock');out.mkdir();start=time.perf_counter_ns()
+          try:
+              rc=subprocess.call([sys.executable,str(base/cfg['source']),'--config',str(cp),'--parent','paid-shoulder','--out',str(out)],timeout=24*60)
+          except subprocess.TimeoutExpired:rc=124
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],head=os.environ['GITHUB_SHA'],returncode=rc,
+              outer_ns=time.perf_counter_ns()-start,config_sha256=hashlib.sha256(cp.read_bytes()).hexdigest(),objects=[])
+          for path in sorted(out.iterdir()):
+              if path.is_file():
+                  with path.open('rb') as fd:receipt['objects'].append(dict(name=path.name,bytes=path.stat().st_size,sha256=hashlib.file_digest(fd,'sha256').hexdigest()))
+          if (out/'summary.json').exists():
+              doc=json.loads((out/'summary.json').read_bytes())
+              receipt.update({k:doc.get(k) for k in ('status','inner_ns','error','traceback','fixed_input','exact_working_shape','strict_terminals','strict_latitude','strict_registered_meridians','selected_continuation','new_shoulder_or_disk_solves')})
+              for i,step in enumerate(doc.get('steps',[])):
+                  print('RETRACTED_DIRECTION',i,json.dumps({k:step.get(k) for k in ('status','rows','unknowns','objective','accepted','physical_before','shared_junctions')}),flush=True)
+                  for trial in step.get('trials',[]):
+                      reads=[{k:g['read'].get(k) for k in ('family','signed_hard_maximum','end_norm','shared_node_norm')} for g in trial['restoration']]
+                      print('RETRACTED_TRIAL',i,json.dumps(dict(factor=trial['factor'],feasible=trial['feasible'],merit=trial.get('merit'),shift=trial.get('max_normalized_knot_shift'),H=trial.get('new_H'),L=trial.get('new_L'),limiting=trial.get('limiting_families'),reads=reads)),flush=True)
+              receipt['steps']=[dict(solved=v.get('direction') is not None,trials=len(v.get('trials',[])),admitted=sum(z['feasible'] for z in v.get('trials',[])),accepted=v.get('accepted')) for v in doc.get('steps',[])]
+              receipt['permanent_zero_knots']=doc.get('permanent_zero_knots')
+              receipt['actual_moving_transitions']=doc.get('actual_moving_transitions')
+              receipt['all_pointwise_latitude_margins_certified']=doc.get('all_pointwise_latitude_margins_certified')
+              receipt['terminal_registration_within_requested_numerical_window']=doc.get('terminal_registration_within_requested_numerical_window')
+              receipt['held_peaks']=[dict(length=v['length'],height=v['height'],physical=v['physical_peak'],hard=v['hard_error'],ends=v['end_differences'],families=v['families']) for v in doc.get('held',[])]
+          (out/'receipt.json').write_text(json.dumps(receipt,allow_nan=False)+chr(10))
+          print('RETRACTED_SPINDLE_RECEIPT',json.dumps(receipt,allow_nan=False),flush=True)
+          sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: common-spindle-turn-times-${{ github.run_id }}-${{ github.run_attempt }}
+          path: joint-spindle-shape-clock/
+          if-no-files-found: warn
+          retention-days: 7
