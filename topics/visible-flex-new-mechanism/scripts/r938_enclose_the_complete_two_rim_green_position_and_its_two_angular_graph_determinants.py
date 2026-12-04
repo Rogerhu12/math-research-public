@@ -41,6 +41,7 @@ class Position:
 
 
 def reconstruct(st,L,edge):
+    L=F(L)
     x=st['x'];re=BPoly(st['real'],x);im=BPoly(st['imag'],x)
     nodes=np.stack([(re(x,nu=i)+1j*im(x,nu=i))/float(L)**i for i in range(3)],axis=1)
     for i,side in ((0,'original_left'),(-1,'original_right')):
