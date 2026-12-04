@@ -4,6 +4,10 @@
 
 ## 同步和保存
 
+本次非快进后实际pull --rebase读入 1341bfefc1def1cdc4270cc4d70c1b0b249b8516；两README无差异。
+
+06:21（台北）执行器恢复，重新partial clone并真pull --rebase读入 b5065646b63dc84e2bc3d41926a7573ac07d1481；根/topic README两blob无差异。22:18UTC REST曾限流403，已退避；不把API读作pull。
+
 本轮已读根/课题/定义README、原HANDOFF/log/open及当前分支notes。根/topic规则blob为 b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE本会话进行中。
 
 公共恢复partial clone后各次真实pull/rebase读入号如下，两README每次均无差异：
@@ -30,7 +34,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572，
 
 直接Hamiltonian整图run47424219834/job145360407543/artifact15890586662已实际整读，8接受步后κD10.366779、冻结同流12×7实际相位Gram.4744081266；同图另拟合流也远未合格。末state8 SHA c165f9d983850fc00020539563fbbbe9281683079cf303d2c06c75df4091f541，完整源/参数/ZIP及读数见[实际H回执](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)。
 
-新 c9e73f4a_mobile_waist.py 已发布完整物理肩传输和4个真实腰模式：在(x,φ)反求旧真图，用q(x)传输半径，.068内真椭圆柱、.80外精确旧肩、t≥.55保旧帽；不是位置混合。18角/二倍径stream、8个整图联合步，末15×7实际流/独立M42/5；局测二导差2.16e−9、初κD约13.20仍失败，浮点图下包不称区间证。正式run47430561435已in_progress，实际返回后续接；源SHA/完整命令和未付项见[移动腰说明](notes/2026-12-05-c9e73f4a-mobile-waist.md)。
+真实移动腰run47430561435/job145382420709/artifact15895300855已整读：8接受步末κD11.15719794、有限法弦/D .09120341047，厚度失败；时钟导数下包−.05798，ODE实际流被跳过，没有有限流Gram。M42/5峰.05124407。真实mobile8 SHA e3904827…保作不同起点，主候选仍原2228；[全部身份/实际结果](notes/2026-12-05-c9e73f4a-mobile-waist.md)。
 
 新完整2228等经长源 c9e73f4a_constructive_rayfit.py 已发布：宽低次真实径向变量保两端六jet，逐ray解固定目标1.82693的λ；训练65角与98角真实κ墙、终129角/401纬线冻结世界/λ/两种g。局测密Gram .0095302、κD10.00572仍失败；正式另加真纬圈钟两独立解析式，不能把坐标正规化当同g解。[源/参数/实物与钟](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
 
