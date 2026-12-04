@@ -15,7 +15,7 @@ for variable in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','BLI
     os.environ[variable]='1'
 import numpy as np
 from contact_F15_30deg_fine_4f20805d import BASE,DEFAULT,check,digest,raw,save
-from contact_fixed_penalty_terminal_4f20805d import measured
+from contact_H040_fixed_penalty_terminal_4f20805d import measured
 from contact_actual_family_virtual_work_4f20805d import missing_shell_work
 from contact_source_path_inputs_4f20805d import member
 from contact_thin_compliant_history_K12_signed_4f20805d import branch_archive
@@ -96,7 +96,7 @@ def run(a):
     q=plan['anchor'];parent=measured(q,a.grid_dir/'measured-sources')
     x,d,frame,s,root,prior=(parent[k] for k in ('x','d','frame','final','physics','contract'))
     key=(q['h_mm'],q['index'],q['direction'],q['theta_deg'])
-    check(key in ((.2,18,'increasing',90.),(.4,15,'increasing',75.)),'Unregistered fixed/free historical force peak')
+    check(key==(.4,15,'increasing',75.),'Unregistered fixed/free historical force peak')
     n=len(x);phys=root['parameters'];A0,W0,H0=(frame[k] for k in ('A','W','H0'));registered_face=parent['signed_read']
     check(plan['coordinates']==[1239,1233,0] and n==1239
           and (prior['h_mm'],prior['K'],prior['M'],prior['end'],prior['gap'],prior['contact_radial'],prior['contact_angular'],prior['penalty'])==
