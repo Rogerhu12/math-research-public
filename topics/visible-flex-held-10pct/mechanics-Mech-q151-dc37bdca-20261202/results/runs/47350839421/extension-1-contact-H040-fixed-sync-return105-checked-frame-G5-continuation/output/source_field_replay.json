@@ -1,0 +1,165 @@
+{
+  "observable_replay": {
+    "projected_inf": {
+      "error_inf": 0.0,
+      "signed_value": 1.5042923670106876,
+      "current_value": 1.5042923670106876,
+      "within_original_replay_tolerance": true
+    },
+    "projected_l2": {
+      "error_inf": 0.0,
+      "signed_value": 2.1890217777822616,
+      "current_value": 2.1890217777822616,
+      "within_original_replay_tolerance": true
+    },
+    "amplitude_ratio": {
+      "error_inf": 0.0,
+      "signed_value": 1.3087740594734405,
+      "current_value": 1.3087740594734405,
+      "within_original_replay_tolerance": true
+    },
+    "C_over_C0": {
+      "error_inf": 0.0,
+      "signed_value": -0.10543516473531533,
+      "current_value": -0.10543516473531533,
+      "within_original_replay_tolerance": true
+    },
+    "upper_drive_torque_Nm": {
+      "error_inf": 0.0,
+      "signed_value": -0.06127711816288778,
+      "current_value": -0.06127711816288778,
+      "within_original_replay_tolerance": true
+    },
+    "lower_drive_torque_Nm": {
+      "error_inf": 0.0,
+      "signed_value": -0.06683792785948978,
+      "current_value": -0.06683792785948978,
+      "within_original_replay_tolerance": true
+    },
+    "drive_torque_Nm": {
+      "error_inf": 0.0,
+      "signed_value": -0.12811504602237755,
+      "current_value": -0.12811504602237755,
+      "within_original_replay_tolerance": true
+    },
+    "contact_J": {
+      "error_inf": 0.0,
+      "signed_value": 0.00012161865205463187,
+      "current_value": 0.00012161865205463187,
+      "within_original_replay_tolerance": true
+    },
+    "finger_J": {
+      "error_inf": 0.0,
+      "signed_value": 0.0,
+      "current_value": 0.0,
+      "within_original_replay_tolerance": true
+    },
+    "total_potential_J": {
+      "error_inf": 0.0,
+      "signed_value": 0.04702589680442386,
+      "current_value": 0.04702589680442386,
+      "within_original_replay_tolerance": true
+    },
+    "membrane_J": {
+      "error_inf": 0.0,
+      "signed_value": 0.004649306743755465,
+      "current_value": 0.004649306743755465,
+      "within_original_replay_tolerance": true
+    },
+    "bending_J": {
+      "error_inf": 0.0,
+      "signed_value": 0.04225497140861376,
+      "current_value": 0.04225497140861376,
+      "within_original_replay_tolerance": true
+    },
+    "shell_J": {
+      "error_inf": 0.0,
+      "signed_value": 0.04690427815236923,
+      "current_value": 0.04690427815236923,
+      "within_original_replay_tolerance": true
+    },
+    "min_area_ratio": {
+      "error_inf": 0.0,
+      "signed_value": 0.9975528143190442,
+      "current_value": 0.9975528143190442,
+      "within_original_replay_tolerance": true
+    },
+    "finger_N": {
+      "error_inf": 0.0,
+      "signed_value": [
+        5.056591106988845,
+        5.0565959852146145
+      ],
+      "current_value": [
+        5.056591106988845,
+        5.0565959852146145
+      ],
+      "within_original_replay_tolerance": true
+    },
+    "finger_travel_mm": {
+      "error_inf": 0.0,
+      "signed_value": [
+        0.0,
+        0.0
+      ],
+      "current_value": [
+        0.0,
+        0.0
+      ],
+      "within_original_replay_tolerance": true
+    },
+    "finger_area_mm2": {
+      "error_inf": 0.0,
+      "signed_value": [
+        2.3013432064243506,
+        2.3013432064243506
+      ],
+      "current_value": [
+        2.3013432064243506,
+        2.3013432064243506
+      ],
+      "within_original_replay_tolerance": true
+    },
+    "middle_min": {
+      "error_inf": 0.0,
+      "signed_value": -0.002356072078578239,
+      "current_value": -0.002356072078578239,
+      "within_original_replay_tolerance": true
+    },
+    "middle_max": {
+      "error_inf": 0.0,
+      "signed_value": 0.002666069647703699,
+      "current_value": 0.002666069647703699,
+      "within_original_replay_tolerance": true
+    },
+    "exterior_min": {
+      "error_inf": 0.0,
+      "signed_value": -0.006116748023765479,
+      "current_value": -0.006116748023765479,
+      "within_original_replay_tolerance": true
+    },
+    "exterior_max": {
+      "error_inf": 0.0,
+      "signed_value": 0.006466453049503638,
+      "current_value": 0.006466453049503638,
+      "within_original_replay_tolerance": true
+    },
+    "interior_min": {
+      "error_inf": 0.0,
+      "signed_value": -0.0076189948490499055,
+      "current_value": -0.0076189948490499055,
+      "within_original_replay_tolerance": true
+    },
+    "interior_max": {
+      "error_inf": 0.0,
+      "signed_value": 0.006998109729258592,
+      "current_value": 0.006998109729258592,
+      "within_original_replay_tolerance": true
+    }
+  },
+  "passed": true,
+  "proper_pose": true,
+  "normalized_control_residual": 3.1225022567582528e-15,
+  "original_operator": "c4199f1b3670143aacc5f156c2ef1fc010755e5132c82e144fd62e9acfbe1f9b",
+  "current_operator": "c4199f1b3670143aacc5f156c2ef1fc010755e5132c82e144fd62e9acfbe1f9b"
+}
