@@ -1,32 +1,32 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Recover the actual H080 soft-finger 2048-source coordinate map from its signed factors, assess the actual 90-degree M9 center in its registered material space, and draw the five D150 amplitude paths from their 125 measured states. Reuse existing equilibria, natural matrices and sampled energy data. Preserve all physical constraints and acceptance thresholds; the new frame replay and center are first assessed by these actual jobs.",
+  "purpose": "Continue the original H020 and D150 actual phase-history prefixes and start the unchanged H080 history from A using the observed 53-array native material frame. Correct the five measured H060 half-amplitude fields in their registered joint material space, and assess twelve missing material directions at the actual H020 fixed/free 90-degree contact state. Retain original physical controls, accepted source fields, natural references and acceptance gates; record coordinate delivery and current analytic/control replay separately from the original producer identities.",
   "jobs": [
     {
-      "name": "contact-H080-soft-270-2048-from-signed-factor-replay",
-      "script": "contact_H080_pressure36_source2048_frame_replay_4f20805d.py",
+      "name": "contact-H020-fixed-free-out90-K24-M8-twelve-real-material-directions",
+      "script": "contact_H020_fixed_free_90_material_phase_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_270_2048_signed_factor_recovery_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_free_out90_K24_M8_direct_material_phases_4f20805d.json",
         "--plan-sha256",
-        "4061dc277406da6a59691bca3a9cd4afad8ff7b0dfda30524f11ff4742ef6822",
+        "7f50dcb0104481c3ff26985b34130124ee2a0bb53d7965e8e0ce1e5a12141676",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "7500",
+        "--minutes",
+        "270",
         "--tile-rings",
         "4",
-        "--minutes",
-        "270"
+        "--kernel-cache-mib",
+        "7500"
       ]
     },
     {
-      "name": "fold-a90-original64-actual-M9-center-in-registered-material-space",
-      "script": "fold_center_64ring_material_4f20805d.py",
+      "name": "H060-five-actual-half-amplitude-corrections-from-archived-material-frame",
+      "script": "amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -34,34 +34,89 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_center_64ring_M9_registered_material_4f20805d.json",
-        "--request-sha",
-        "97deaef81502e6efb9da1dba47fa3415cd0b77b6568f42278f4efa84cde22d4c",
+        "--plan",
+        "parameters/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.json",
+        "--plan-sha",
+        "73770f2374aa284afcd00e894c567dc57c53c7c5a5534a86fb31b43ba40df6d5",
         "--minutes",
-        "273"
+        "269",
+        "--max-steps",
+        "60"
       ]
     },
     {
-      "name": "D150-draw-five-measured-125-amplitude-control-energies",
-      "script": "plot_D150_measured_zero_connected_curves_4f20805d.py",
+      "name": "H020-archived-material-frame-cached-actual-step5-prefix-resume",
+      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
       "args": [
-        "--table",
-        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv",
-        "--summary",
-        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.json",
-        "--summary-sha",
-        "2b38d902d95b222a26e8372fe23aa36aeea4a1ca67963468dc7fff5cc5cedbcd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_archived_material_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "6822b37460a67cb0b6d090af3760f4a6b73a05f1c227839a68e919514a3a1810",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47280244657/1/H020-exact-runtime-canonical-F5-actual-history-step5/15833241134/c16fb1cb57d2bb86f1b8bd780c28bd974ae0a07716344f46b0068741974138e1"
+      ]
+    },
+    {
+      "name": "D150-archived-material-frame-cached-actual-step5-prefix-resume",
+      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_archived_material_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "7cada0bb02176cfd201da60ef8da217001d427ee555c71ec699372bfd97fe318",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47280244657/1/D150-actual-canonical-F5-phase-history-step5/15832474435/71e74dcf890dcad1b7e637c51286d6e9f475b40672bca17c6be12f4f835eef33"
+      ]
+    },
+    {
+      "name": "H080-archived-material-frame-cached-actual-step5-start-from-A",
+      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H080_archived_material_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "c34f1a40ac2c7002a7ba3dc016f805fdbcaa5e0d7ab5c684fafd436478147e80",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
       ]
     }
   ],
   "source_parameters": [
-    "parameters/contact_H080_soft_270_2048_signed_factor_recovery_4f20805d.json",
-    "parameters/fold_center_64ring_M9_registered_material_4f20805d.json",
-    "parameters/fold_center_64ring_M9_registered_material_job_4f20805d.json",
-    "parameters/D150_actual_125_fixed_amplitude_energy_4f20805d.json",
-    "parameters/D150_zero_connected_125_control_figure_job_4f20805d.json"
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "parameters/amplitude_H020_archived_material_cached_history_step5_4f20805d.json",
+    "parameters/amplitude_D150_archived_material_cached_history_step5_4f20805d.json",
+    "parameters/amplitude_H080_archived_material_cached_history_step5_4f20805d.json",
+    "parameters/H020_D150_H080_archived_material_history_jobs_4f20805d.json",
+    "parameters/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.json",
+    "parameters/amplitude_H060_five_half_fields_from_signed_material_frame_job_4f20805d.json",
+    "parameters/contact_H020_fixed_free_out90_K24_M8_direct_material_phases_4f20805d.json"
   ]
 }

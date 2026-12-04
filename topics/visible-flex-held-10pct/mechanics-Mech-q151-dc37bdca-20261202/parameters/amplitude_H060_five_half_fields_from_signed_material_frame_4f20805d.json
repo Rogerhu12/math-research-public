@@ -1,0 +1,130 @@
+{
+  "first_point": {
+    "producer": "47256585748/1/H060-explicit-native-canonical-F5-natural-and-first5/15809750471/61b6102ff394f4ac712216ef1f9e97012bd17e9a4e3274a29817967aaf01340c",
+    "manifest_sha256": "ed47a3755654d13392e31d6fa2e416609564aa86e31851e82eff1f14a6d99d26",
+    "source_commit": "ca222279b815f65abe86d23bbe06302b993d87ba",
+    "entry_sha256": "1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c",
+    "contract": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+    "document": "points/H150_h060_first5_canonical_F5/point_result.json",
+    "document_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+    "field": {
+      "member": "points/H150_h060_first5_canonical_F5/states/a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542.npz",
+      "x_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+      "npz_sha256": "fa2ac8828b0e6002efa64a45e16ee8efc596551df138cda2e9d282bfa5518034",
+      "iteration": 7
+    }
+  },
+  "first_point_plan": "parameters/amplitude_H060_canonical_F5_explicit_frame_first_point_4f20805d.json",
+  "first_point_plan_sha256": "7a89953b34200aeba584816ce0e37f32ba4d8555fa9cc5ea23a1481083fd4a5c",
+  "operators": {
+    "amplitude_L2_true_phase_carrier_4f20805d.py": "deb36f34cdd641413a590db43f54421a4a178e1d4c7e55ef177989a1bda06308",
+    "amplitude_actual_F5_first_phase_points_4f20805d.py": "589c337325aa92344e703f684a22ca23af8feec315f33651344c783ed449a3d6",
+    "single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+    "amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_canonical_material_F15_4f20805d.py": "d40f2a5ad17132cb3d3bbafc1633543121ae74e147b3da4b38e52e0bac33e85d",
+    "amplitude_L2_fixed_material_F5_grid_4f20805d.py": "f3e15f0fab32989b51341471cd6945cfa6ef1dba72ee1f75385be765f97c0b9d",
+    "contact_local_polar_field_comparison_4f20805d.py": "7aa3263f22ae99163baa48fe874986faa39cb9e596869847743181a50e6eadd9",
+    "contact_material_marker_disk_4f20805d.py": "01aadd491cb6da29455b5f5d0ab9af0d8b1c4d0785691647bbec8bd2371ae5d6",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "amplitude_actual_canonical_F5_geometry_4f20805d.py": "1850415bb84364c5b22cea342ca45e916e6d0f346b6dc1bfb2cc3db40d89c5ad",
+    "amplitude_canonical_natural_border_4f20805d.py": "bce79db867492334e814bdac87377de26077152de2f3b27c064a1ad773c0b9cb",
+    "amplitude_canonical_native_replay_4f20805d.py": "3b3be6076b33ef481d985da8aa338e0f2fb723e20941e0bb0eafba86ed42943e",
+    "amplitude_canonical_explicit_frame_4f20805d.py": "43e5dc968689f44caa49042a439f1659077017d4a58304958be9135dd1ee4550",
+    "amplitude_actual_canonical_F5_first_point_4f20805d.py": "1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c",
+    "amplitude_canonical_thickness_reference_4f20805d.py": "07365ecbed1aaf5dc5407279742c6d343bc8ec4cf501bec2940f7bf82fe8f7f5",
+    "amplitude_canonical_F5_thickness_history_4f20805d.py": "04ca5ad247f10eca7f396ae2a8977693273c9df7226dc460c79dc9e4fb28803f",
+    "amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "amplitude_exact_native_runtime_4f20805d.py": "2b91a26ddb7e027012aae5e79feed910550998810390c5fa924c1387058f3a7c",
+    "amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "amplitude_half_field_signed_grid_4f20805d.py": "9956187dc8c6b62ceed9d6a8149f51f62dd8cb86e8194d014e0f965fef5d8a75",
+    "amplitude_H060_half_fields_joint_material_work_4f20805d.py": "d0b23bf89779ed8702741389fd7d7876f828ce5221fa145c96a49b6dcffc1600",
+    "amplitude_same_field_two_dictionary_work_4f20805d.py": "59b5d46422bb5cc5808c32c91fba013d899ec4315c51eeedeac71738fc4c8114",
+    "fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070",
+    "fold_true_material_phase_directions_4f20805d.py": "16e85148bbc79088562b46e8cd8774edd6232530279125d79c9387aa94150e48",
+    "amplitude_H060_five_half_amplitude_L3_inputs_4f20805d.py": "f5269519ac61d86b7a708021bf2dc4e1a0989dcef3f728e844d54c0347aaac02",
+    "amplitude_actual_L2_zero_well_to_L3_4f20805d.py": "9614f9a3bca36c9e21f23cbf3ad2fd69313d546156644ea8a81573a33a2711ae",
+    "amplitude_nested_equilibria_4f20805d.py": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3",
+    "amplitude_L1_to_L2_meridian_basis_4f20805d.py": "d50967caf335c635d7a6ac8492729b010e5d168e31111f97ad69823b4d8ddf0d",
+    "amplitude_broad_L3_basis_4f20805d.py": "5d1185c777fa77e504e0331ddbcc1d70e459af7c5116d1bfe603f063a59d558b",
+    "amplitude_paths_4f20805d.py": "5c8b8b53885f0ce57c68548763da2bf616e9bb0bd29247aab78ffdfcf81b4472",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "amplitude_source_section_4f20805d.py": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542",
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "amplitude_H060_L2_path_corrector_4f20805d.py": "f2966309755cc5fbf184e96fe60a24d6de6c66dd781ca2b36ba79164e7704152",
+    "amplitude_local_angular_order_4f20805d.py": "c8ad9a40d45d515a113aae680249d8160bef4fec19c96cbdc8febc9768c97fe4",
+    "amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "amplitude_real_L1_to_L2_three_anchors_4f20805d.py": "575fe2451e61a39188f8428f05a74465f57d89ec76429464b8de1eea0aa4d0c4",
+    "koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "amplitude_branch_source_levels_4f20805d.py": "411972cf1982ed8d0f99c7de9aeb801e638cbb223b489d15ccd72c2e3b82430e",
+    "amplitude_grid_correct_4f20805d.py": "e3b1c9d03d631b62d14bb7f5161a319c677f366294d146441b8a7393e77951d9",
+    "amplitude_radial_refine_4f20805d.py": "a4e12b7f1db02282c60248d03c173e58d9e4b5fedd22fab4aa9bc559fa5928f4",
+    "amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "amplitude_joint_material_half_metric_4f20805d.py": "d772c41b0805ee4c5a0f3a52044f762576e6d2e42fee63b035768b75bf5ae827",
+    "amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
+    "amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py": "0019ebdda41a66c2f37e6a3d2bbc764d12e5cadecfe47b6706823551d42c4a7c",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "3a7f7cb6765b3c4dac137cd0ab8059c74d95ba8a46a0a9582ad2e308f0fcf25d"
+  },
+  "legacy_plan": "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
+  "legacy_plan_sha256": "36ff73ed36c4e6560fa0284f28c02e76c82b476bf8ffda342f2156af05deb571",
+  "captured_native_grid": {
+    "member": "W1_native_material_capture/ritzgrid6_48_128_0.05000_2.npz",
+    "bytes": 14557000,
+    "sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+    "raw_payload_sha256": {
+      "d.npy": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c",
+      "dq.npy": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489",
+      "dqq.npy": "01229014efef4979b4533f6319f436e107764f2b42a069b9ea0d89f2b44e3c76",
+      "polar.npy": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101",
+      "polq.npy": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d",
+      "polqq.npy": "3f80081f3ce384d1885715dee059e172368e58a7be8ddd3a11cc563532fd6c0e",
+      "q.npy": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b",
+      "samples.npy": "03ffa90370489d965775556e57e1cbf27560077f31cfedd550ade542a840e43a",
+      "side.npy": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1",
+      "w.npy": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4",
+      "y0.npy": "a88ac7cef218aad20b0b667200296952991e70e6f64a8a37714c0e0b87ee17b8",
+      "yr.npy": "9697611b41c2a5e28178acf40e52dcd9037bfc5fee40b96e9b575e7313c234f9"
+    },
+    "producers": [
+      {
+        "producer": "47289328048/1/H060-canonical-first5-full-fixed-phase-tangent-G3-G5/15820922454/7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b",
+        "manifest_sha256": "a5c1b433fe4592e2e3218f29c038ec56ade454a41bcda71e2e5dd8528f5c47f9"
+      },
+      {
+        "producer": "47297257657/1/H010-W1-actual-captured-native-grid-signed-2937-metric-and-correction/15822761298/75ecd6f64b9e7893885bb2908e232d8fda1b370e8f037cd4685a5209c21f6308",
+        "manifest_sha256": "e78e36915c181862fb3429ee8e2c8c768239b1cb4a1fc6e6ba1607a08e275a27"
+      }
+    ]
+  },
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "size": "H150",
+  "h_mm": 0.6,
+  "C_over_C0": 0.5,
+  "requested": "Five measured fixed C=C0/2, S=0 corrections on the original H150 h=.6 mm material and ring. Preserve the entire legacy space and test all 39 canonical columns at every registered node. Check the signed gradients on both material spaces and the registered joint tangent. Deformed stability and other C stations remain separate.",
+  "work": {
+    "producer": "47309669649/1/H060-five-half-amplitude-same-field-legacy-and-canonical-material-virtual-work/15828664832/89e476b5600ac9d9d0a0521a8605f23acee8881bb369feb638f024dc9de4a740",
+    "manifest_sha256": "febe5d1e6626ed15650abcca0daa484bf54929c87e7603d5448c4ad2cbb2aa9b",
+    "source_sha": "4f577c699336f5b9d6ffafd817cc7d93b0000c7e",
+    "parent_plan": "parameters/amplitude_H060_actual_five_half_fields_joint_material_work_4f20805d.json",
+    "parent_plan_sha256": "978363146e01df1beabb24827898d4252d79da1e3e95cc504396a6fb8ac10729"
+  },
+  "archived_native_frame": [
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+  ],
+  "frame_recovery_scope": "Direct use of the observed 13 native grid arrays, 39 material columns and gauge, with current six-jet verification. A changed harmonic-row signature triggers a genuine G3 force read on each original field."
+}

@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-five-actual-half-amplitude-corrections-from-archived-material-frame",
+      "script": "amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.json",
+        "--plan-sha",
+        "73770f2374aa284afcd00e894c567dc57c53c7c5a5534a86fb31b43ba40df6d5",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "60"
+      ]
+    }
+  ]
+}
