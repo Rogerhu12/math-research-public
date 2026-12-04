@@ -1,9 +1,10 @@
 {
   "source_script": "scripts/r938_certify_every_signed_normal_of_the_area_and_pole_distance_preserving_bent_sphere_family.py",
-  "source_git_blob": "47176568dcb93c27a0c5b05d317120e8913b5ec0",
+  "source_git_blob": "8f986d32e40eace9c46dd28595c1f7b37ef96906",
   "dependency_blobs": {},
   "cap_cells_per_piece": 8192,
   "turn_cells": 1536,
   "precision_bits": 112,
-  "scope": "Independent directed normal-cone and mass proof for the analytic input of run 47449710055 only. No Cartesian trial, frame solve, correction or old sampled curvature is repeated."
+  "scope": "Independent directed normal-cone and mass proof for the analytic input of run 47449710055 only. No Cartesian trial, frame solve, correction or old sampled curvature is repeated.",
+  "recovery": "47450361264 stopped on nonfinite outward arithmetic before the first turn slab was certified. Native Arb unions and direct cubic products replace ambiguous endpoint powers; report every integral family before proceeding."
 }
