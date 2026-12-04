@@ -42,25 +42,46 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python - <<'PY'
-          import hashlib,json,os,urllib.request,zipfile
+          import hashlib,json,os,time,urllib.request,zipfile
           from pathlib import Path
           c=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
-          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(c['source_artifact'])+'/zip'
-          req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
-          with urllib.request.urlopen(req,timeout=180) as response:
-              data=response.read()
-          assert hashlib.sha256(data).hexdigest()==c['source_archive_sha256'],'Source archive hash mismatch'
-          f=Path('saved-source.zip');f.write_bytes(data);saved=Path('saved');saved.mkdir()
-          with zipfile.ZipFile(f) as z:
-              for m in z.infolist():
-                  dest=(saved/m.filename).resolve()
-                  assert dest.is_relative_to(saved.resolve()),'Unsafe artifact path'
-              z.extractall(saved)
-          found=list(saved.rglob(c['saved_control']))
-          assert len(found)==1,'Source definition is not unique'
-          with open(os.environ['GITHUB_ENV'],'a') as env:
-              env.write('SAVED_SOURCE='+str(found[0].parent.resolve())+'\n')
-          print('SAVED_TILTED_SOURCE',json.dumps({'run':c['source_run'],'artifact':c['source_artifact'],'zip_bytes':len(data),'sha256':c['source_archive_sha256'],'old_solves_repeated':0}))
+          result=Path('result');result.mkdir(exist_ok=True);started=time.perf_counter_ns()
+          rec={'source_run':c['source_run'],'artifact':c['source_artifact'],'old_solves_repeated':0,'scientific_evaluations':0,'attempts':[]}
+          class SignedRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  moved=super().redirect_request(req,fp,code,msg,headers,newurl)
+                  if moved is not None:
+                      moved.remove_header('Authorization')
+                  return moved
+          opener=urllib.request.build_opener(SignedRedirect())
+          try:
+              url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/'+str(c['source_artifact'])+'/zip'
+              for attempt in range(5):
+                  try:
+                      req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+                      with opener.open(req,timeout=180) as response:
+                          data=response.read()
+                      rec['attempts'].append({'attempt':attempt,'status':'downloaded'});break
+                  except Exception as exc:
+                      rec['attempts'].append({'attempt':attempt,'error_type':type(exc).__name__,'error':str(exc)})
+                      if attempt==4:raise
+                      time.sleep(2**attempt)
+              assert hashlib.sha256(data).hexdigest()==c['source_archive_sha256'],'Source archive hash mismatch'
+              f=Path('saved-source.zip');f.write_bytes(data);saved=Path('saved');saved.mkdir()
+              with zipfile.ZipFile(f) as z:
+                  for m in z.infolist():
+                      dest=(saved/m.filename).resolve()
+                      assert dest.is_relative_to(saved.resolve()),'Unsafe artifact path'
+                  z.extractall(saved)
+              found=list(saved.rglob(c['saved_control']))
+              assert len(found)==1,'Source definition is not unique'
+              with open(os.environ['GITHUB_ENV'],'a') as env:
+                  env.write('SAVED_SOURCE='+str(found[0].parent.resolve())+'\n')
+              rec.update(status='restored',zip_bytes=len(data),sha256=c['source_archive_sha256'])
+          finally:
+              rec['elapsed_ns']=time.perf_counter_ns()-started
+              (result/'restore-receipt.json').write_text(json.dumps(rec)+'\n')
+              print('SAVED_TILTED_SOURCE',json.dumps(rec),flush=True)
           PY
       - name: Solve only new spatial lens and diameter stages and retain all complete fields
         run: |
@@ -72,7 +93,7 @@ jobs:
               src=(root/k).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
               compile(src,k,'exec')
-          script=root/c['source_script'];out=Path('result');out.mkdir()
+          script=root/c['source_script'];out=Path('result');out.mkdir(exist_ok=True)
           sys.argv=[str(script),str(cfg),str(out),os.environ['SAVED_SOURCE']];sys.path.insert(0,str(script.parent));t=time.perf_counter_ns()
           rec=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
               source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),source_sha256=hashlib.sha256(script.read_bytes()).hexdigest())
