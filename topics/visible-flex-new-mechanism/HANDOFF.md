@@ -1,13 +1,13 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 18:27 UTC。** 全部README标准达到前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 18:45 UTC。** 全部README标准达到前持续，每条结论即推。
 
 ## 实际同步与规则
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 18:31:41 UTC / 0fba97697260e5e45bf804f3f681ade952809fdf**。
 私库最近实际终端 pull 为 **2026-12-04 18:31:41 UTC / a8e67a4ea8375e35222631c16eb83f4ec3ef8b21**；QUEUE本会话/2026-12-02进行中。
-native63：47338694090/attempt13/job145253028963；公先18:03:21、公再18:03:32均a10e71ca742f6b326740238e0b2d2f6c644deaac，私18:03:32/f51014de32f5c5f9a06ce4d46f7c7d1fe210bbdb，push18:03:34/f3af1c4b416b0e02d8b0893a43332fa003ab5efa。根按两pull head核三README/QUEUE同62；art15872436308/747/32fabeec590abca38afc00df72444592cf8f652026a638dfb85784dd995d6ce2。
-**下一计划18:30，绝限19:03:32 UTC，rerun145253028963。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁force。native50无job启动失败，51已恢复。
+native64：47338694090/attempt14/job145270715612；公先18:31:33、公再18:31:41均0fba97697260e5e45bf804f3f681ade952809fdf，私18:31:41/a8e67a4ea8375e35222631c16eb83f4ec3ef8b21，push18:31:44/d3e6612a3b20899a7814d54269b4275875f614d7。根按两pull head核三README/QUEUE同63；art15874432638/749/0bce78d4661be08d63a7fc484f26dace24e0512ee57e49ec8d210a14823817e2。
+**下一计划18:57，绝限19:31:41 UTC，rerun145270715612。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁force。native50无job启动失败，51已恢复。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3510c945b3a7dd7c4a4484354094bd8c6987d7e1。
 无电脑，根§8准小UTF8 API；科学仅本公开Actions，数组仅工件。H<10KB/open<30KB/其他<100KB；根外workflow先登记log.md。三Astra ultra：global整体/GAPS/单极；exact大腰肩/共同g/宏幅；cap宽冠；根小完整空间/真周期。已付程序不重。
 
@@ -49,6 +49,8 @@ Tangent primitive定理fc61aa1a/e74a0dc1只在真实余项误付清后保正；�
 **根全角同g定理38f8ea3e/57c755c8**经global全文核：真正交周期流shear=0、∂qlogh=B；同a,b,p下log(A/a)/累积B误给全角谱界。混流真实σ/C_v、末phase、真二jet和hardg焊必须付。473771/793/810/820/836/861全部旧程序已付不重。
 
 **根新sharp双圆宏幅d066cf6e/3818ee31（已证明）**：不同轴两R圆材料半转，l为中心距、θ为无向轴角，δmat≥min(l,2R sin(θ/2))，全O3/平移均付；偶N见证乘cosπ/N。global新硬件R1/中心z±1.32/正交轴，√2（N32>1.4）可付D<4.64；其凸厚空间载体仅证明空间预算，实际共同g桥须真负K。根/global接此新对象，旧强非圆单极仍留恢复链。
+
+18:44临时functions缓存全失；主线/官方工件均在，根从H/open及native64回执恢复；0科学重跑。小体旧核按各唯一notes/config blob再取，勿把缓存失效作数据损失。
 
 ## 尚缺
 
