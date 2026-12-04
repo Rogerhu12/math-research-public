@@ -55,3 +55,5 @@
 2026-12-05（Asia/Taipei；核查2026-12-04 23:41:01 UTC）｜登记R20：原real-torus展开与全变化local/Petersson因子。root指出Betti residual维数论证需补old Gram单位左逆，已补整direct old/new与U²−1；原Q=1321例只证固定局部数据非零，root此前已运行，正文列精确复核参数。已读Keaton–Pitale§4及Cai–Shu–Tian一般torus范围；终端仍502。R22通告曾403，按退避保留后再补，不以此停研究。
 
 2026-12-05（Asia/Taipei）｜登记R23：原单Eisenstein首留数当且仅当单个无任选period比值L(gχ−219,1)/L(f#,1)的valuation恰2。root重算Q与3、73的Waldspurger local factors、Rankin norm和Gauss twist旧符号；已读Cai–Shu–Tian§2一般quadratic extension原式，并精确标注local模型。split-p处不误认复共轭保valuation，而是分别用两原首留数。R20已推e0357249，R22已推1c7bf2bd；#86补告持续secondary403，延长退避。
+
+2026-12-05（Asia/Taipei）｜登记R24：变量研究p上真实Γψ投影非零。root独立展开投影cocycle、Gaussian两轴及Iwaniec Thm1(ii)原文，核P=1+1752((137x+4)²+(137y)²)、D=Δ非零和四个坏集。order counting给p>log⁴X且p∥Q−1、generic、split，原混合符号保持。没有把可见系数向量非零换成完整配对非零，也未偷偷加固定p spin分布。R23已推98f04374。

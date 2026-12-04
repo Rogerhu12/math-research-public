@@ -45,3 +45,5 @@
 - [R20](results/R20-the-original-eisenstein-period-on-a-fixed-real-quadratic-torus.md)（已证明，中间结果）：原单Eisenstein周期完整展开为固定实二次torus上的真周期，付清Q、3、73、dyadic/infinite及实际Petersson分母；整Betti和CM符号比较证明原首留数对应primitive周期valuation恰1。该最低valuation的无限出现仍未证明。
 
 - [R23](results/R23-a-single-horizontal-central-value-for-the-original-first-residue.md)（已证明，中间结果）：原219首留数非零恰等价于单个显式代数比值L(gχ−219,1)/L(f#,1)的valuation为2；付清真Waldspurger方程、所有变化局部因子、另一水平L因子单位与split-p共轭问题。最低valuation的无限出现仍缺。
+
+- [R24](results/R24-infinitely-many-moving-study-primes-with-nonzero-stabilizer-projected-coefficient.md)（已证明，中间结果）：无穷合法split研究p具有真实混合辅助Q，使原完整二阶系数向量的Γψ投影非零；定量≫X/log^(3/2)X个Q可配p>log⁴X。固定二变量素数族、整数trace阶及坏集计数给无条件证明。仍未证模span{1,uψ}非零或原指定总配对非零。

@@ -58,9 +58,11 @@ R22 1c7bf2bd已证：chart的一体项与真实carry完全抵消，局部intertw
 
 R20 e0357249：原实二次torus完整展开，全部local因子及primitive Betti/Petersson分母已付；所需仍为实际周期valuation1。
 
-R23已证：原ind(B)≠0恰等价于无任选周期比值L(g⊗χ−219,1)/L(f#,1)的valuation=2。完整Waldspurger因子、另一水平L值单位与split-p共轭的两首留数均付清；未证明无界p的最小valuation。
+R23 98f04374已证：原ind(B)≠0恰等价于无任选周期比值L(g⊗χ−219,1)/L(f#,1)的valuation=2。完整Waldspurger因子、另一水平L值单位与split-p共轭的两首留数均付清；未证明无界p的最小valuation。
 
-R24无界study p的可见系数向量、R25原Robert数高度反界已审待登记；R26正核旧Robert函数的辅助Q扭点公式。
+R24已证：对无界合法split研究p，真实完整二阶系数向量的Γψ不变投影非零；Iwaniec二变量素数族和trace阶筛给≫X/log^(3/2)X个Q配p>log⁴X。尚不保证跨过span{1,uψ}或与指定tψ的全配对非零。
+
+R25原Robert数高度反界已审待登记；R26正核旧Robert函数的辅助Q扭点公式。
 
 ## 同步、规则与环境
 

@@ -37,3 +37,5 @@ R22把全二阶收成明确的对称配对，交换study嵌入不生独立约束
 R20已完成原单Eisenstein周期到固定实二次torus的全因子与primitive Betti归一，所有变化分母已计算；剩余须证该实际primitive周期valuation1对无界研究p出现。固定局部非零证书不作任何无限成功证据。
 
 R23把原219测试缩为单个无任选周期的水平临界L值比之valuation=2。现有固定残余ℓ/变pro-r导子定理不覆盖这里指定阶为研究p的tame角色；从f#看是Dirichlet twist，但f#也随同一个ν,Q变，不能套固定f的独立twist非零。
+
+R24已无条件得到无界合法study p的真实Γψ投影系数非零，但两Gaussian轴的值可能属于被tψ正交杀掉的span{1,uψ}。必须控制商中的实际分量及全指定配对；不能再将已有可见向量非零重复注册为usual成功。
