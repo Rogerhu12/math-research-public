@@ -1,0 +1,20 @@
+{
+  "name": "contact-H020-released-true-slip-seed-to-free-shape-and-pose",
+  "script": "contact_H020_actual_downhill_secant_relax_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_actual_downhill_secant_relax_4f20805d.json",
+    "--plan-sha256",
+    "553d2941667aefda079e640de838d09392e42a1403edc2a5b7a707e275745d1c",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500"
+  ]
+}

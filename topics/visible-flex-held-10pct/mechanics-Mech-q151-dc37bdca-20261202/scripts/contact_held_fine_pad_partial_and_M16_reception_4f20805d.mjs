@@ -1,0 +1,17 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {createHash} from 'node:crypto';
+function summarizeSoft(q,r,s,v){
+ if(r.run_id!==q.run||r.case!==q.case||r.source_sha!==q.producer||r.script_sha256!==q.driver_sha256)throw Error('Source run differs');
+ if(q.mode==='K20-partial'){
+  if(s.last_field.state_sha256!==v.state_sha256||s.last_field.x_sha256!==v.x_sha256||q.endpoint_sha256!==v.state_sha256||v.observed.projected_inf<=2e-5||v.rule!=='g3t256')throw Error('Wrong mixed-rule partial field');
+  return {source:q,status:'budget return, intermediate G3 field',target_coordinates:[1035,1029,2],actual_K16_parent:s.parent,source_inclusion:s.initial,measured_terminal:{file:v.file,x_sha256:v.x_sha256,d_sha256:v.d_sha256,rule:v.rule,projected_inf:v.observed.projected_inf,potential_J:v.observed.total_potential_J,finger_N:v.observed.finger_N,finger_travel_mm:v.observed.finger_travel_mm,amplitude_ratio:v.observed.amplitude_ratio},target_frame_identity:s.target_frame_identity,contact_grid:[96,3072],prior_phase_source_grid:[48,1536],interpretation:'This F15 K20 field is an additional numerical seed. A physical K16 to K20 comparison in the richer material phase space needs a measured K16 field on the same fine pad rule; the existing candidate F15 plus 12 phase run has the 48 by 1536 contact rule.'};
+ }
+ const head=s.spectrum_head,sp=v.spectrum,keys=['total_potential_J','membrane_J','bending_J','contact_J','finger_J','finger_N_0','finger_N_1','plus_travel_mm','minus_travel_mm','amplitude_ratio','drive_torque_Nm'];
+ if(s.stage!=='complete'||sp.dimension!==2387||sp.sorted_eigenvalues.length!==sp.dimension||sp.sorted_eigenvalues[0]!==head.active_side_lowest||r.outputs['current_soft_spectrum.json'].sha256!==s.spectrum_sha256)throw Error('Wrong measured M16 field');
+ return{source:q,status:s.stage,old:s.parent,measured_fixture:{h_mm:.8,index:54,theta_deg:270,direction:'increasing',gap:'compliant',end:'free',stiffness_each_N_per_mm:1,pads:[96,3072],kp_N_mm3:128,K:24,old_M:12,current_M:16},endpoint:s.last_field,old_parent_probe_refinement:s.parent_same_field_switch_checks,terminal_head:head,source_gradient_inf:s.final.projected_inf,final:{finger_N:s.final.finger_N,finger_travel_mm:s.final.finger_travel_mm,total_potential_J:s.final.total_potential_J,C_over_C0:s.final.C_over_C0,amplitude_ratio:s.final.amplitude_ratio,drive_torque_Nm:s.final.drive_torque_Nm},quantities_adjacent:Object.fromEntries(keys.map(k=>[k,s.quantities_adjacent[k]])),face_grid:s.face_comparison_grid,face_adjacent:s.face_adjacent,independent_source:Object.fromEntries(Object.entries(s.source_axes).map(([k,a])=>[k,{stationary:a.stationary,projected_inf:a.projected_inf}])),face_sampling_pass:Object.fromEntries(Object.entries(s.face_sampling).map(([k,a])=>[k,a.passes])),pressure_locations:s.current_material_locations,native_outer_band:s.native_outer_band_actual,scope:'M12 and M16 are separately equilibrated actual fields on the same fine pad and source rule. The change in the nonnegative material amplitude and controlling strains exceeds two percent; the hand force and total energy satisfy this adjacent M comparison.'};
+}
+
+const [folder,plan,out]=process.argv.slice(2);const source=JSON.parse(readFileSync(plan));
+const input=source.files.map(({path,bytes,sha256})=>{const b=readFileSync(join(folder,path));if(b.length!==bytes||createHash('sha256').update(b).digest('hex')!==sha256)throw Error(path);return JSON.parse(b);});
+writeFileSync(out,JSON.stringify(summarizeSoft(source,...input),null,2)+'\n');

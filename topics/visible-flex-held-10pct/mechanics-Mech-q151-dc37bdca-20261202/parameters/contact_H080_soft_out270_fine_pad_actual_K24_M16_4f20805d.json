@@ -1,0 +1,31 @@
+{
+  "mode": "M16-actual",
+  "run": "47232027285",
+  "case": "contact-H080-soft-270-M12-to-M16-on-actual-fine-pads",
+  "producer": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+  "driver_sha256": "c44aaa38c09349d58d6bef9a7738106898c42470bb83a71040aa38b3c9b8b782",
+  "solver": "success",
+  "official_folder": "results/runs/47232027285/extension-1-contact-H080-soft-270-M12-to-M16-on-actual-fine-pads",
+  "job_id": 144701380458,
+  "zip_id": 15807371669,
+  "zip_bytes": 70893553,
+  "zip_sha256": "1d888a975a863b31ca34a6048e28c8c02767db226fc8f6370ed31c9873640ab3",
+  "endpoint_sha256": "44f17ebb039f929b914e3a260d16302b9c6ab0097fed70d5f679385c24720896",
+  "files": [
+    {
+      "path": "run.json",
+      "bytes": 11275,
+      "sha256": "a005d50fdb7255b0192c2c4605b239f7a490490e85c6ce330a6943169ce13a6e"
+    },
+    {
+      "path": "output/ritz_summary.json",
+      "bytes": 73764,
+      "sha256": "74ba78709c58fe4cc3da0c3a75f1bd38c6849904a21c8f9795f6a93c50a8b321"
+    },
+    {
+      "path": "output/current_soft_spectrum.json",
+      "bytes": 79886,
+      "sha256": "da7321bae7333915d8ccfd564864b689fcaa78b7884bdb448e2b932b6bb5726f"
+    }
+  ]
+}

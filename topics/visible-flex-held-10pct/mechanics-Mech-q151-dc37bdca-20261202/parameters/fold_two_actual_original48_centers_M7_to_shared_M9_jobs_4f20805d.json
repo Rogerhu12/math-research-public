@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a45-original48-K65-M7-to-M9-reuse-actual-native-components",
+      "script": "fold_a45_actual_original48_K65_M7_to_shared_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a45_actual_original48_K65_M7_to_reused_M9_4f20805d.json",
+        "--request-sha",
+        "2fb154797ba33b8f541f5e46ea0e1dfe88a3faf006fbcc72b74e61dc58941b2f",
+        "--minutes",
+        "273"
+      ]
+    },
+    {
+      "name": "fold-a30-original48-K81-M7-to-M9-reuse-actual-native-components",
+      "script": "fold_a30_actual_original48_K81_M7_to_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a30_actual_original48_K81_M7_to_reused_M9_4f20805d.json",
+        "--request-sha",
+        "018503efd1865c659d33f2b1e26f15bf156d81dfab477a97f9dd16f6b084a799",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}

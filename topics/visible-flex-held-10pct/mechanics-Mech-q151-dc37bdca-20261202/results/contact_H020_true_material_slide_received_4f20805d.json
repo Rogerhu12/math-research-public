@@ -1,0 +1,127 @@
+{
+  "schema": "q151-received-H020-physical-material-slip-v1",
+  "source": {
+    "run": "47265338412",
+    "case": "contact-H020-released-pole-K16-actual-downhill-material-slide",
+    "source_sha": "2ae8af2ab9e9aff26276b1d076f6057434114349",
+    "producer_sha256": "1b03a9989cca58ac72c70a1309fb28ad27c9f2f70f7dc7dacbbba47845c7f1d8",
+    "receipt_sha256": "e761f3a974adef9dd017246be71d4286df3d42d45d304d56a2970b3adffd5090",
+    "directory": "results/runs/47265338412/extension-1-contact-H020-released-pole-K16-actual-downhill-material-slide",
+    "summary": "downhill_phase_seed.json",
+    "csv": "all_512_material_shifts.csv",
+    "original_run": "47228614340",
+    "original_x_sha256": "2f8e6d4fd5c95de32e20e6c6945f850517432c29c26f6d748d6acdf96bfedd89",
+    "original_pose_sha256": "0ff163172bca655eb3cec108294cf470293fc622214bb67ea0763b88c22c2ba9",
+    "artifact_id": 15808832354,
+    "zip_sha256": "eb963ebe226de38dcd1a043a82db82cbf4e47cc6d92eb1dab94dabc4265ed762",
+    "zip_bytes": 25795
+  },
+  "old_actual": {
+    "release": "polar",
+    "held_first_cycle_index": 144,
+    "actuated_yaw_deg": 0,
+    "energy_J": 0.00047193316387387753,
+    "membrane_J": 0.00008730212939311397,
+    "bending_J": 0.00038441277348018864,
+    "two_pad_J": 2.182610005749061e-7,
+    "amplitude_ratio": 0.9990413098759038,
+    "body_material_harmonic_angle_deg": -12.39433200477227
+  },
+  "downhill_trial": {
+    "step": -18,
+    "angle_deg": -12.65625,
+    "membrane_J": 0.00008730212928305284,
+    "bending_J": 4.100770034761558e-7,
+    "contact_J": 2.182610005716724e-7,
+    "total_J": 0.00008793046728710066,
+    "active_nodes": [
+      8,
+      8
+    ],
+    "c_mm": 8.968299764813061,
+    "s_mm": 0.08199627080856864,
+    "amplitude_mm": 8.96867459884528,
+    "amplitude_ratio": 0.9990413098735447,
+    "body_material_harmonic_angle_deg": 0.2619175025218165,
+    "delta_J": -0.00038400269658677685,
+    "percent_decrease": 81.36802538619646,
+    "previous_step_J": 0.0000885087369114,
+    "following_step_J": 0.0000899127560727,
+    "fingers": [
+      {
+        "active_nodes": 8,
+        "contact_J": 1.0921163044982475e-7,
+        "normal_load_N": 0.07328039823375687,
+        "center_reaction_N": 0.07326956119202224,
+        "area_mm2": 0.29002551968418167
+      },
+      {
+        "active_nodes": 8,
+        "contact_J": 1.0904937012144886e-7,
+        "normal_load_N": 0.07328070296979385,
+        "center_reaction_N": 0.07326985175317523,
+        "area_mm2": 0.29002551968418167
+      }
+    ],
+    "proper_registration": {
+      "row_right_alignment_matrix": [
+        [
+          0.9757021372661433,
+          0.21910120797083843,
+          -1.2770486646633846e-11
+        ],
+        [
+          -0.21910120797083843,
+          0.9757021372661432,
+          3.411365363852559e-11
+        ],
+        [
+          1.9934533835511167e-11,
+          -3.0486735709063885e-11,
+          1.0000000000000002
+        ]
+      ],
+      "alignment_translation_mm": [
+        -1.4860736572038003e-9,
+        2.2727159372711635e-9,
+        2.842170943040401e-14
+      ],
+      "free_world_pose_tail": [
+        -0.00022653062129626608,
+        -0.000028564685565397704,
+        -0.13038945322896042,
+        -0.00028660553513179564,
+        0.000024910786333262633,
+        -0.02920067837200381
+      ],
+      "gauge_correlation_singular_values_mm2": [
+        82.15386052330906,
+        82.06089871859238,
+        0.05991392507746882
+      ],
+      "world_positions_max_difference_mm": 7.656000092096671e-14,
+      "native_reference_area_position_RMS_to_natural_mm": 0.033506140922610304,
+      "native_reference_area_position_max_to_natural_mm": 0.0951934080951868
+    }
+  },
+  "direct_four_quadratures": {
+    "g5t512": -0.0003840026965867765,
+    "g5t256": -0.0003840026965867808,
+    "g3t512": -0.00038400269646056396,
+    "g3t256": -0.00038400269646056754
+  },
+  "signed_seven_offset_energy_replay_max_J": 3.872740513965068e-18,
+  "angular_steps": {
+    "one_node_minimum_step": -18,
+    "two_node_minimum_step": -18
+  },
+  "curve": {
+    "path": "all_512_material_shifts.csv",
+    "sha256": "96c45695d1589883b7a25b9446df233e6f7b9271c07f768d026a8d2e3e114def",
+    "bytes": 75182,
+    "rows": 512,
+    "harmonic_definition": "Original two near-equatorial material rings in the upper-registered body frame. c and s are signed Fourier components in mm, the nonnegative amplitude equals hypot(c,s)."
+  },
+  "equilibrium_corrections": 0,
+  "scope": "The field follows the actual body-registered material curve with both ends free and both world sphere centers fixed. The reported minimum is the first resolved basin on the sampled negative phase sequence. The remaining shell and world-pose gradients were not set to zero by this scan."
+}

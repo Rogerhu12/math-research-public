@@ -1,0 +1,68 @@
+{
+  "mode": "K20-partial",
+  "run": "47227661233",
+  "case": "contact-H020-soft-out295-K16-to-K20-on-fine-pads",
+  "producer": "8256d58f543dd5bdef4c200d7d70c58d652b43f9",
+  "driver_sha256": "00465072fd027b9c790d885cc28c8110edcba415d8c331ed844febed512ab14d",
+  "solver": "failure",
+  "official_folder": "results/runs/47227661233/extension-1-contact-H020-soft-out295-K16-to-K20-on-fine-pads",
+  "job_id": 144686202623,
+  "zip_id": 15808007070,
+  "zip_bytes": 14210232,
+  "zip_sha256": "ed68e3b52d0873e652a5e02691fc8d2d6fbe85ffa32d721650316a2fc399aec7",
+  "endpoint_sha256": "ca89941bb362ec3d9ee8b5ba70b4b3d095035defecd06bd645866d39c031ee23",
+  "files": [
+    {
+      "path": "run.json",
+      "bytes": 6271,
+      "sha256": "d743e796d167096f552640f2b534740b06d9579c14d2c0d3d7ba78f1e31899e1"
+    },
+    {
+      "path": "output/ritz_summary.json",
+      "bytes": 16482,
+      "sha256": "5bf2168db1e58edf47b51191ad91b166ed32247ca8df85f60559d755962504d4"
+    },
+    {
+      "path": "output/progress.json",
+      "bytes": 8377,
+      "sha256": "cef822796812266ba853f5054f9ec9202978522274d5e28aa7fc5e5eed7fbd91"
+    }
+  ],
+  "timeout_trace": {
+    "type": "TimeoutError",
+    "message": "Actual target frame and accepted shell and finger states are resumable",
+    "frames": [
+      {
+        "file": "_optimize.py",
+        "line": 74,
+        "function": "_compute_if_needed"
+      },
+      {
+        "file": "contact_source_predict_correct_4f20805d.py",
+        "line": 200,
+        "function": "fg"
+      },
+      {
+        "file": "contact_source_predict_correct_4f20805d.py",
+        "line": 63,
+        "function": "read"
+      },
+      {
+        "file": "contact_source_predict_correct_4f20805d.py",
+        "line": 30,
+        "function": "__call__"
+      },
+      {
+        "file": "contact_parent_stream_rule_4f20805d.py",
+        "line": 114,
+        "function": "evaluate"
+      },
+      {
+        "file": "contact_soft_history_fine_pad_ritz_successor_4f20805d.py",
+        "line": 73,
+        "function": "guard"
+      }
+    ]
+  },
+  "failure_small_sha256": "a6b091197b04e5e5e3d3395bf33e0fe862c3a12f5b8df5ff8f7e36c8ed86f85f"
+}

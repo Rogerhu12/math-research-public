@@ -1,0 +1,198 @@
+{
+  "source": {
+    "mode": "K20-partial",
+    "run": "47227661233",
+    "case": "contact-H020-soft-out295-K16-to-K20-on-fine-pads",
+    "producer": "8256d58f543dd5bdef4c200d7d70c58d652b43f9",
+    "driver_sha256": "00465072fd027b9c790d885cc28c8110edcba415d8c331ed844febed512ab14d",
+    "solver": "failure",
+    "official_folder": "results/runs/47227661233/extension-1-contact-H020-soft-out295-K16-to-K20-on-fine-pads",
+    "job_id": 144686202623,
+    "zip_id": 15808007070,
+    "zip_bytes": 14210232,
+    "zip_sha256": "ed68e3b52d0873e652a5e02691fc8d2d6fbe85ffa32d721650316a2fc399aec7",
+    "endpoint_sha256": "ca89941bb362ec3d9ee8b5ba70b4b3d095035defecd06bd645866d39c031ee23",
+    "files": [
+      {
+        "path": "run.json",
+        "bytes": 6271,
+        "sha256": "d743e796d167096f552640f2b534740b06d9579c14d2c0d3d7ba78f1e31899e1"
+      },
+      {
+        "path": "output/ritz_summary.json",
+        "bytes": 16482,
+        "sha256": "5bf2168db1e58edf47b51191ad91b166ed32247ca8df85f60559d755962504d4"
+      },
+      {
+        "path": "output/progress.json",
+        "bytes": 8377,
+        "sha256": "cef822796812266ba853f5054f9ec9202978522274d5e28aa7fc5e5eed7fbd91"
+      }
+    ],
+    "timeout_trace": {
+      "type": "TimeoutError",
+      "message": "Actual target frame and accepted shell and finger states are resumable",
+      "frames": [
+        {
+          "file": "_optimize.py",
+          "line": 74,
+          "function": "_compute_if_needed"
+        },
+        {
+          "file": "contact_source_predict_correct_4f20805d.py",
+          "line": 200,
+          "function": "fg"
+        },
+        {
+          "file": "contact_source_predict_correct_4f20805d.py",
+          "line": 63,
+          "function": "read"
+        },
+        {
+          "file": "contact_source_predict_correct_4f20805d.py",
+          "line": 30,
+          "function": "__call__"
+        },
+        {
+          "file": "contact_parent_stream_rule_4f20805d.py",
+          "line": 114,
+          "function": "evaluate"
+        },
+        {
+          "file": "contact_soft_history_fine_pad_ritz_successor_4f20805d.py",
+          "line": 73,
+          "function": "guard"
+        }
+      ]
+    },
+    "failure_small_sha256": "a6b091197b04e5e5e3d3395bf33e0fe862c3a12f5b8df5ff8f7e36c8ed86f85f"
+  },
+  "status": "budget return, intermediate G3 field",
+  "target_coordinates": [
+    1035,
+    1029,
+    2
+  ],
+  "actual_K16_parent": {
+    "run": "47214967981",
+    "case": "contact-H020-soft-out295-K16-from-signed-finer-pad",
+    "source_sha": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+    "job_id": 144642050362,
+    "receipt_path": "results/runs/47214967981/extension-1-contact-H020-soft-out295-K16-from-signed-finer-pad/run.json",
+    "receipt_sha256": "4ea3a57657344ec4aae5c65daab8990d37676c6512d0159c256b1166561d5b35",
+    "artifact_id": 15780540956,
+    "zip_bytes": 90754,
+    "zip_sha256": "33177dc4198bc9e2fd0fcc5f9e858af57d2a3a74cfeb356d4731dcdb1171235f",
+    "kind": "measured-fine-pad-soft-equilibrium",
+    "h_mm": 0.2,
+    "theta_deg": 295,
+    "index": 59,
+    "direction": "increasing",
+    "producer_sha256": "30cbf96f0315cf963ee6a2266ff938201b8231d7a4e4c2d0f695bdd9098ccc40",
+    "producer_plan": "parameters/contact_H020_soft_out295_K16_fine_pad_4f20805d.json",
+    "producer_plan_sha256": "80025e06b50382aed07d3da6af0a336ce7ceb197e18f10336c997e28072c949f",
+    "summary_sha256": "6f45048e5b4e5d12f3a56345d8d09eeb07cda2fb5e3866e56b2573437fc9006d",
+    "detailed_sha256": "b6c164fa87ecfb6fdfd5caadb2a67cc7343112b8194fc649ef43244d06e0b90f",
+    "spectrum_sha256": "9227902a1ac79bc54d7c23a77d4720fa3694873cb4ca9556218b9334195521ee",
+    "declared_spectrum": {
+      "dimension": 827,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0009486515955335788,
+      "projected_inf": 7.56864182438477e-10,
+      "tolerance": 0.0002
+    },
+    "effective_classification": "resolved_positive",
+    "endpoint": "completed/71323802ce9bcddbf66d71ae72ebf914d5a79a207093446b6a5f659b72facd51.npz",
+    "endpoint_sha256": "71323802ce9bcddbf66d71ae72ebf914d5a79a207093446b6a5f659b72facd51",
+    "x_sha256": "cda52ba81551490a5f009f5a903feddced45116efd1fd6461477c1658d7ce774",
+    "d_sha256": "da384b8fe35c009d4dd57bc2f94694d4a8fda9965812043a96496a828171c8a5"
+  },
+  "source_inclusion": {
+    "actual": {
+      "membrane_J": 0.00009448217064744711,
+      "bending_J": 0.004624407961314005,
+      "shell_J": 0.004718890131961452,
+      "min_area_ratio": 0.9994448313614784,
+      "quadrature_strain_extrema": {
+        "middle_min": -0.0007508011272548941,
+        "middle_max": 0.0005892803884651335,
+        "exterior_min": -0.0027977123683815795,
+        "exterior_max": 0.0028004677038269365,
+        "interior_min": -0.002875556711357628,
+        "interior_max": 0.0027792710395013864
+      },
+      "source_rule": "g5t512",
+      "x_sha256": "7baf520829b9de0312e492d75ad353b67c89fbd05aeb82e59587c148a0dcf0f4",
+      "d_sha256": "da384b8fe35c009d4dd57bc2f94694d4a8fda9965812043a96496a828171c8a5",
+      "total_potential_J": 0.004820050589370944,
+      "contact_J": 0.0000019097591740643684,
+      "finger_J": 0.00009925069823542635,
+      "drive_torque_Nm": -0.0019192316724426157,
+      "upper_drive_torque_Nm": -0.0019192316724426157,
+      "lower_drive_torque_Nm": 0,
+      "finger_N": [
+        0.3150407881819181,
+        0.3150407881819629
+      ],
+      "finger_travel_mm": [
+        0.3150407882091247,
+        0.315040788209124
+      ],
+      "finger_area_mm2": [
+        0.5611365641180281,
+        0.5611365641180281
+      ],
+      "C_over_C0": -0.40783253402394093,
+      "projected_C_mm": -3.6612272709185607,
+      "projected_S_mm": 8.06670273275583,
+      "amplitude_ratio": 0.9867891780627823,
+      "projected_inf": 0.09714195411872681,
+      "projected_l2": 0.18026518084781457,
+      "constraint_residual": 5.572799166575493e-17,
+      "operator_identity": "bc212a1fe6ebf93c0cafa661bf23474a0db2e5c35f0f98c4bb06aded8110fe38",
+      "upper_pose_min_correlation": 0.9995030339168807,
+      "lower_yaw_correlation": 1.0000107018435511,
+      "proper_pose": true
+    },
+    "retained_full_system_inf": 7.575547938215262e-10,
+    "added_shell_residual_inf": 0.09714195411872681,
+    "component_error_inf": {
+      "shell": 1.908861957389263e-12,
+      "contact": 2.626371342628886e-14,
+      "contact_travel": 4.757305660518796e-14,
+      "springs": 0,
+      "old_shell_and_both_springs": 6.906521117814798e-13
+    }
+  },
+  "measured_terminal": {
+    "file": "states/ca89941bb362ec3d9ee8b5ba70b4b3d095035defecd06bd645866d39c031ee23.npz",
+    "x_sha256": "2780ea58e8128e4ec8af893ca159f9e741b075fafeceed4a3e3f24af0b088dbe",
+    "d_sha256": "939c6df386a8b1ccbd7434b99af07f5df6b768809a94ab43c5cac46da4bd1d1f",
+    "rule": "g3t256",
+    "projected_inf": 0.0001598581845620452,
+    "potential_J": 0.004803319353279072,
+    "finger_N": [
+      0.31890323270087695,
+      0.3189834344440251
+    ],
+    "finger_travel_mm": [
+      0.318955490329738,
+      0.3189536767216021
+    ],
+    "amplitude_ratio": 0.9861125025978396
+  },
+  "target_frame_identity": {
+    "A_sha256": "9238c05d8c4a2342b0e63074d6130620255255c7a6f98ae71af52fcf65b31493",
+    "W_sha256": "a13b1e875fcd6adf386ccbdea57cd001ebb17cda37a8a21a7a7e31bcc0812738",
+    "H0_sha256": "4f717b322e38ac9aafcca9f8e1123f069e18566b4466c4f9b164c096d6bad351"
+  },
+  "contact_grid": [
+    96,
+    3072
+  ],
+  "prior_phase_source_grid": [
+    48,
+    1536
+  ],
+  "interpretation": "This F15 K20 field is an additional numerical seed. A physical K16 to K20 comparison in the richer material phase space needs a measured K16 field on the same fine pad rule; the existing candidate F15 plus 12 phase run has the 48 by 1536 contact rule."
+}
