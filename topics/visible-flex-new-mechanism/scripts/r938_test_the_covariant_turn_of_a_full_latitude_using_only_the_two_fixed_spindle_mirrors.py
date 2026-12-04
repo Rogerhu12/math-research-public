@@ -93,7 +93,7 @@ def raw_capacity(st,B):
 
 
 def upper_projection(a,st,B,parts):
-    P,K,R,N=st;length=arb.pi()*P/2
+    P,K,R,N=st[:4];length=arb.pi()*P/2
     e=[ar(F.from_float(float(x))) for x in a];d=norm(e);e=[x/d for x in e]
     dots=[abs(dot(e,n)).upper() for n in N]
     slope=(B*length).upper()
