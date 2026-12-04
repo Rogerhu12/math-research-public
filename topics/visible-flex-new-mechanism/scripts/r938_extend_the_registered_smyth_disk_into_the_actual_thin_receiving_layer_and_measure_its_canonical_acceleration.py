@@ -60,6 +60,7 @@ def replace_field(Y,disk,i0,i1,atten):
     add=dnodes[(dnodes>b+1e-8)&(dnodes<1-1e-8)]
     keep=add[np.min(abs(add[:,None]-x[None,:]),axis=1)>1e-8] if len(add) else add
     newx=np.unique(np.r_[x,keep]);N=np.stack([coeffs(Y,newx,j) for j in range(3)],axis=1)
+    N[np.searchsorted(newx,x)]=Y.nodes
     right=np.flatnonzero(newx>=b);N[right]=disk.at(newx[right]);N[-1]=Y.nodes[-1]
     end=disk.at([b])[0]
     for mode in Y.modes:
@@ -110,5 +111,5 @@ def exact_acceleration(Y,x,u):
     disc=H*H-K
     if not (den>0 and disc>0):raise ArithmeticError('Unresolved exact curvature directions')
     kk=[H-disc.sqrt(),H+disc.sqrt()]
-    return dict(x=float(x),u=float(u),span=int(i),span_bounds=[float(lo),float(hi)],true_principal=[[float(q.lower()),float(q.upper())] for q in kk],
+    return dict(x=float(x),u=float(u),span=int(i),span_bounds=[float(lo),float(hi)],true_principal=[[float(bound.down(float(q.lower()))),float(bound.up(float(q.upper())))] for q in kk],
         maximum_Fourier_evaluation_gaps=err.tolist(),exact_second_derivative=[str(v) for v in jet[3]])
