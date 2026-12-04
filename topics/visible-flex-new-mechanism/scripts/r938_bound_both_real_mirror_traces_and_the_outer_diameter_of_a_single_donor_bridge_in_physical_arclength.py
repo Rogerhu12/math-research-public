@@ -2,7 +2,7 @@
 from math import comb
 from functools import lru_cache
 import numpy as np
-from scipy.interpolate import CubicSpline,BSpline
+from scipy.interpolate import CubicSpline,BSpline,BPoly,PchipInterpolator
 from scipy.special import roots_legendre
 from scipy.ndimage import gaussian_filter1d
 from numpy.polynomial.legendre import leggauss
@@ -21,7 +21,7 @@ def construction(n):
 def bern(t,n):
     return construction(n)[0](t)
 
-def axis_values(f,i,n,r):
+def axis_values(f,i,n,r,arclength=False):
     c=f['c'][i];angle=f['axis'][i];d=f['d'][i];a=f['a'][i];b=f['b'][i]
     bs,g,knots=construction(n);t=np.unique(np.r_[np.linspace(0,1,57),knots])
     x=(t[1:,None]+t[:-1,None])/2+np.diff(t)[:,None]*roots_legendre(7)[0]/2
@@ -213,7 +213,8 @@ class PhysicalGraph(Graph):
             for lo,hi in zip(construction(degree)[2][:-1],construction(degree)[2][1:]):
                 h=np.clip(v-lo,0.,hi-lo)
                 if not np.any(h):continue
-                for t,weight in zip(*[(z+1)/2 if k==0 else z/2 for k,z in enumerate(roots_legendre(7))]):
+                for node,wt in zip(*roots_legendre(7)):
+                    t,weight=(1+node)/2,wt/2
                     vals=spec(lo+t*h)
                     for j in range(3):res[j]+=vals[j]*h*weight
             return res
@@ -234,3 +235,62 @@ class PhysicalGraph(Graph):
         if np.min(Y[...,0])<=0:raise ValueError('A physical section crossed the common polar axis')
         return (cart(Y[...,0],zero,Y[...,1]),cart(Yx[...,0],zero,Yx[...,1]),cart(Yp[...,0],Y[...,0],Yp[...,1]),
                 cart(Yxx[...,0],zero,Yxx[...,1]),cart(Yxp[...,0],Yx[...,0],Yxp[...,1]),cart(Ypp[...,0]-Y[...,0],2*Yp[...,0],Ypp[...,1]))
+
+class ArcPhysicalGraph(PhysicalGraph):
+    """Along a physical meridian choose its normalized true arclength, then restore both registered end clocks."""
+    def build_clock(self,L,nphi):
+        phi=PER*np.arange(nphi)/nphi;cs=self.coef(phi);n=self.degree;bs,_,kn=construction(n)
+        a=self.psi(phi);av=np.column_stack((np.cos(a),np.sin(a)));bv=np.column_stack((-av[:,1],av[:,0]))
+        D=self.q1(phi)-self.q0(phi);d=dot(D,av);e=dot(D,bv)
+        gx,gw=roots_legendre(8)
+        def integrand(t):
+            z=bs(t)@cs.T
+            if np.max(abs(z))>=1:raise ReceiverGate('Smoothed angular bank leaves the unit tangent disk in the physical clock')
+            return z/np.sqrt(1-z*z)
+        xg=((kn[1:]+kn[:-1])[:,None]+np.diff(kn)[:,None]*gx)/2
+        w=(np.diff(kn)[:,None]*gw)/2
+        cr=e-d*np.sum(w[:,:,None]*integrand(xg.ravel()).reshape(*xg.shape,nphi),axis=(0,1))
+        xx=np.unique(np.r_[np.linspace(0,1,513),kn])
+        xg=((xx[1:]+xx[:-1])[:,None]+np.diff(xx)[:,None]*gx)/2
+        wg=(np.diff(xx)[:,None]*gw)/2
+        f=integrand(xg.ravel());S=np.hypot(d,d*f+quintic(xg.ravel())[1][:,None]*cr)
+        arc=np.vstack((np.zeros(nphi),np.cumsum(np.sum(wg[:,:,None]*S.reshape(*xg.shape,nphi),axis=1),axis=0)))
+        total=arc[-1];yy=np.unique(np.r_[np.linspace(0,1,97),.001,.003,.009,.018,.982,.991,.997,.999])
+        v=np.column_stack([PchipInterpolator(arc[:,j]/total[j],xx)(yy) for j in range(nphi)])
+        lam=[];lamx=[];yn=[]
+        for j in range(nphi):
+            t=v[:,j];z=bs(t)@cs[j];zp=bs(t,nu=1)@cs[j];w,wp,wpp=quintic(t)
+            f=z/np.sqrt(1-z*z);fp=zp/(1-z*z)**1.5
+            component=d[j]*f+wp*cr[j];der=d[j]*fp+wpp*cr[j]
+            speed=np.hypot(d[j],component);ds=component*der/speed
+            lam.append(speed);lamx.append(ds)
+            yn.append(np.stack((t,total[j]/speed,-total[j]**2*ds/speed**3),axis=1))
+        lam=np.array(lam);lamx=np.array(lamx)
+        jets=np.array(yn).transpose(1,2,0)
+        B=BPoly.from_derivatives(yy,jets)
+        self.arc_table=per(phi,np.moveaxis(B.c,-1,0))
+        self.arc_breaks=yy
+        self.registered_end=self.endpoint
+        self.arc_end=[]
+        for id,(f0,f1) in enumerate(self.registered_end):
+            j=0 if id==0 else -1
+            A=f0(phi);V=f1(phi)
+            self.arc_end.append((per(phi,lam[:,j]*A/total),per(phi,(lamx[:,j]*A*A+lam[:,j]*V)/total)))
+        self.endpoint=self.arc_end;self.chart_width=None;super().choose_width(L);self.endpoint=self.registered_end
+        self.diagnostics['actual_plane_arc_range']=[float(min(total)),float(max(total))]
+        self.diagnostics['arc_inverse_spacing']=float(max(np.diff(yy)));self.diagnostics['arc_angle_nodes']=nphi
+        return self.chart_width
+    def transport(self,t,phi,L):
+        self.endpoint=self.arc_end
+        try:m=Graph.transport(self,t,phi,L)
+        finally:self.endpoint=self.registered_end
+        (y,yt),(yp,ytp),(ypp,_)=m
+        i=np.clip(np.searchsorted(self.arc_breaks,y,side='right')-1,0,len(self.arc_breaks)-2)
+        h=self.arc_breaks[i+1]-self.arc_breaks[i];v=np.clip((y-self.arc_breaks[i])/h,0.,1.)
+        def value(p,q):
+            A=self.arc_table(phi,p);g=np.take_along_axis(A[None,:,:,:],i[:,:,None,None],axis=3)[...,0]
+            for _ in range(q):g=(g.shape[2]-1)*np.diff(g,axis=2)/h[...,None]
+            degree=g.shape[2]-1;w=np.stack([comb(degree,k)*v**k*(1-v)**(degree-k) for k in range(degree+1)],axis=2)
+            return np.sum(g*w,axis=2)
+        x=value(0,0);xy=value(0,1);xyy=value(0,2);xp=value(1,0);xyp=value(1,1);xpp=value(2,0)
+        return ((x,xy*yt),(xp+xy*yp,xyy*yp*yt+xyp*yt+xy*ytp),(xpp+2*xyp*yp+xyy*yp*yp+xy*ypp,np.zeros_like(x)))
