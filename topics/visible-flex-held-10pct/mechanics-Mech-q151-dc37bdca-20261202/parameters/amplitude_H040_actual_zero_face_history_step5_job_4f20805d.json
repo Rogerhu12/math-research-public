@@ -1,0 +1,22 @@
+{
+  "name": "H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail",
+  "script": "amplitude_H040_actual_zero_face_history_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H040_actual_zero_face_history_step5_4f20805d.json",
+    "--plan-sha",
+    "2e5b5d3d2ff65e6b99699f720540f8f0c4dc438354b0c519f40534eb4f0de006",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47341293163/1/H040-actual-history-from-saved20-material-increment/15863211319/4ca1bf798d976b938db5545b420a1dac66bc8ab4336f3a0ae9ded67ab107c764"
+  ]
+}
