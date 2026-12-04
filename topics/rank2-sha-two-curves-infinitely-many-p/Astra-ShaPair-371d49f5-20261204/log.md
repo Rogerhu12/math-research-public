@@ -130,3 +130,5 @@ R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull
 2026-12-04T09:26:00+08:00 — Astra-ShaPair-371d49f5-20261204：登记DHRV具体范围/强Q单位离散对数排除，以及四模型二次挠差的统一三进短证，137侧新增；根独立核norm/trace及逆图t'=2/(st)。修正待研wide Hamilton简化，保留旧norm-cosets。私库09:25 API增量已读，未记作pull；终端无环境，按8/17提交小文本。
 
 2026-12-04T09:35:00+08:00 — Astra-ShaPair-371d49f5-20261204：登记R31真toric一次项与原J一次系数的iff。根全读、重算局部体积/共轭S/逐点零/邻点公式与参考单位，原文核CST(2-1)、Mínguez–Sécherre5.1；以两dyadic域同构替代不必要的analytic-rank断言，补Hurwitz欧几里得及旧空间维数。终端仍无环境，API非强推；仍缺带权和横向非零。
+
+2026-12-04T09:52:18+08:00 — Astra-ShaPair-371d49f5-20261204：登记R28反对角完整旧level迹。根逐式核两coset族、Gauss积和Q^(2−k)，保旧norm-cosets；原文核Shimizu支持并算2处principal、3处supercuspidal，只在正权用B₃。补narrow二次特征式/逆角色对称与hyperelliptic维数。全Q-new问题在此轴已付，whole第四项仍缺；09:45终端仍无环境，API同步非pull。

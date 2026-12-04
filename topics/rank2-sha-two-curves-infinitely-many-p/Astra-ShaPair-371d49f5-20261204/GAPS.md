@@ -150,7 +150,7 @@ The transposed R12 extension gives a test on the *same* unique crystalline lift 
 
 [新补篇](results/R28-supplement-uniform-ordinary-normalization-near-the-central-weight.md)已付实际两份完整矩的阶乘、CM周期、旧权一étale投影和primitive Katz损失。此前固定权的分母界现可在权趋中心时统一，真实ordinary测试读e_ord(f_A D⁻¹ θ_s^[p])。这缩短归一化缺口，不给该中心非零。
 
-指定residual packet的有限Hecke多项式不能无证投到整个移动level空间；排全Q-new可能引入U_Q和nQ指标。当前另取两原角色互逆，使dominant固定，计算完整旧level迹：narrow系数可接固定四点Kummer曲线，wide系数仍带Norm(nQ²)的实际两端标记；旧norm-cosets不可统一简化成Hamilton，判别式3的JL筛选正在全文审核。形式Dγ U_Q^j Dγ⁻¹只有在真实operator trace中才可循环取消；原q¹或toric matrix coefficient尚须实际比较，不能自动删除其两端。
+指定residual packet的有限Hecke多项式不能无证投到整个移动level空间；排全Q-new可能引入U_Q和nQ指标。新[反对角补篇](results/R28-supplement-the-antidiagonal-trace-to-the-full-old-level.md)已用两原互逆角色和dominant的真正Q球形向量完成整个旧level迹；该反对角的全Q-new投影问题已付。narrow系数精确为二次特征和，wide保Norm(nQ²)两端及旧norm-cosets；正权JL筛选严格只余B₃。形式Dγ U_Q^j Dγ⁻¹只有在真实operator trace中才可循环取消；原q¹或toric matrix coefficient尚须实际比较，不能自动删除其两端。
 
 
 ### 文献与二次点路线增量
@@ -163,3 +163,6 @@ The transposed R12 extension gives a test on the *same* unique crystalline lift 
 ## R31：原始一次项的实际有限带权和
 
 [R31](results/R31-the-original-first-coefficient-as-a-marked-definite-toric-jet.md)在generic R17族（$\lambda\not\equiv\pm1$）将原J一次系数与实际B₂ toric jet双向等价。固定旧CM类向量在每个项目行都为零，不含待求的移动JL泛函导数；primitive全局模型的参考周期由class-number-one的两个真实水平邻点证为单位。所剩是式(8a)的带权离散对数和：二次式和dyadic值域均固定，但norm-Q理想生成元把这些值分配到项目行的方式随Q变化。无权乘积已为常数且总和为零，不能删除Brandt权。这里不是R16的$\lambda=-1$强支；未证明任一原usual主部在无穷p有限。
+
+
+反对角上，原两J各从I²起，故原(2,2)仍是单变量第四项；参考log的固定p损失继续保留。完整迹指数Q(Q+1)为单位，primitive旧r及固定old-vector坐标用同一统一权补篇控制；没有把正权definite JL直接放到经典权一。新的精确核有ε↔ε⁻¹对称与秩二超椭圆实现，尚未证明其经过实际旧投影并加上wide后的四次非零。Q处同步共轭使真端点角色乘ε(u/v)²，不能另做全flag平均而保持原测试。

@@ -40,21 +40,21 @@
 - R24：central angular读两原J乘积，ramified读全部原usual张量；两者独立且后者扩张不满finite局部，不能替代通常Cassels–Tate上界。
 - R25：原两toric测试在3处Whittaker奇偶不交；度3修正被原dyadic号杀，改号则变E411/E2055。
 
-- R26：真 $(u,v,v^{-1})$ 三CM分支的BSV分裂模曲线大类全族为零。2处Prasad号−1，连unramified quadratic号亦−1；真实对角的level trace构成det赋值零子群不变泛函，零值经规范余循环及平衡权稠密传播。不同于旧a091 R25的四个权一中央分支。
+- R26：真$(u,v,v^{-1})$三CM的BSV分裂模曲线大类全族零：实际2处Prasad号及全dyadic层余循环已核。与旧a091四个权一中央分支区别，不能作新的原非零输入。
 
-- R27：两原Castella类可共享预先固定的权一g,h；Rohrlich/Jia有限例外与Chebotarev给密度任意逼近1/2的研究支。指定类唯一等于已知MW严格对数组合乘c_d,p，c非零恰为原usual有限；尚未证非同时零。增广支撑/紧专门化注入直接引a091旧校正；新补篇以Frob5整算子分开两个完整8维张量。
+- R27：两原Castella类可共用固定g,h；其指定系数c_d,p非零恰为原usual有限，非同时零未付。compact注入直接引旧校正；新补篇以Frob5整算子分开两个完整8维张量。
 
-- R28：保两原测试的unsquared Shimizu构造及四原Galois成分；强Q的完整双轨道局部比为Q(Q+1)(H^(-2)−1)单位。ordinary Euler、固定权截断Hecke投影及共同level范数的真Katz整族已付，保三异常轴；中心M_G对数可有固定p损失，未当unit或已证四次非零。新补篇付权趋中心的arch/CM阶乘、真Rankin–Cohen普通极限、旧étale投影与primitive Katz固定损失；仍保指定packet，不声称统一排全Q-new。
+- R28：原common800两标记的unsquared Shimizu、全权ordinary/CM及primitive Katz损失已付。反对角完整迹现回固定旧level，统一排全Q-new；narrow给固定二次特征和，wide保norm(nQ²)双端。正权JL仅余B₃，不能循环消标；仍缺整个原四次项非零及真正BSV类比较。
 
-- R29：固定原p、Q后另选ordinary检验t，去掉两个study局部算子，得到原始Robert群环恒等式(J#)²C_b=固定标量·[h]C_d及精确primitive L比；Lapid–Rallis给J的固定共轭相位。混合高度商保两原J的(2,2)阶；尚无该首项非零。
+- R29：另选ordinary检验t去掉两study局部算子，得原始Robert恒等式与精确primitive L比；Lapid–Rallis付J固定共轭相位。实际四点混合高度保两原J的(2,2)阶，未证其非零。
 
-- R30：四条真实第三曲线标记点非挠、两列根号(+,-)及C11独立第二点给明确fine行；转置Kato提升障碍在每p为奇正维。PT配对等于原唯一finite提升的p局部值，尚未计算，不重命名为已结清R12。
+- R30：四真实第三曲线的非挠标记、根号及C11独立点给fine行；转置Kato障碍空间每p奇正维。PT仍读R12同一唯一finite提升的p局部值，未计算或付usual上界。
 
 - R31：在generic R17族，把原J一次系数精确等价为B₂真实norm-Q Brandt邻点的带权离散对数和。整个旧toric向量逐点为零，故无需求移动JL泛函导数；full residual principal series与两class-number-one参考给同一整模型的参考单位。非无穷p非零证明。
 
 新短证排除#55 R24四模型中任一椭圆坐标差为挠的二次点给两自由迹；137侧为新增，219侧引用旧分析并给统一逆图，见notes/three-adic-exclusion-of-quadratic-torsion-differences.md。
 
-当前工作：反对角使dominant固定，核全旧level迹的narrow四点Kummer和及wide两端标记。旧norm-cosets必须保留，不能统写Hamilton；判别式3的JL筛选正在全文审核。继续原Brandt带权和的算术及真实real-torus/geodesic首导，核R30的finite提升/通常上界。R23 primitive有界性已付，仍无原J比较。
+当前工作：反对角全迹及B₃支持筛选已付，继续带两端的wide双单步分解、原narrow旧测试与投影。R31的B₂真实带权和及real-torus/geodesic首导并行；R30仍需具体finite局部值和usual上界。R23 primitive有界性已付，仍无原J比较。
 
 ## 同步、规则与环境
 
@@ -72,5 +72,5 @@
 <!-- LIVE_PULL_END -->
 
 <!-- API_SYNC_BEGIN -->
-故障期API核公库main `197d278dcca6cb881fa7dbeed88de81078e5f0dc`（2026-12-04T09:36:56+08:00），根与题面README blob均未变；未记实际pull，恢复后补pull。三进/文献增量评论#53/7397868159、#55/7397868538成功。
+故障期API核公库main `6720ffb690cd8853f3a41a01092270184771c502`（2026-12-04T09:52:18+08:00），根与题面README blob均未变。09:45重试仍无执行环境，未记实际pull；恢复后补pull。R31评论#53/7398038028、#55/7398038276成功。
 <!-- API_SYNC_END -->

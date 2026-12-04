@@ -87,3 +87,6 @@ R28的[权趋中心统一归一补篇](results/R28-supplement-uniform-ordinary-n
 
 
 - [R31](results/R31-the-original-first-coefficient-as-a-marked-definite-toric-jet.md)：generic R17族上，原$J$的一次增广系数非零恰等价于真实definite toric period的一次项非零，后者由固定dyadic型上的$Q+1$个实际norm-$Q$ Brandt邻点及给定二次式的离散对数精确读出。逐点旧向量为零消去移动泛函导数；同一primitive整模型内参考周期为单位，并保真实复共轭因子。尚未证明这个带权和在无穷研究素数上非零。
+
+
+R28的[反对角完整旧level迹](results/R28-supplement-the-antidiagonal-trace-to-the-full-old-level.md)：两原角色互逆后取dominant的真正Q球形向量，完整K/K₀(Q²)迹给精确narrow二次特征和与Q^(2−k)的wide norm(nQ²)和，保全部旧平移和参考损失。投影已在固定旧层级；正权JL只余判别式3的完整theta成分。给同一narrow核的秩二超椭圆角色描述及精确逆角色对称；尚无原整个第四项非零。
