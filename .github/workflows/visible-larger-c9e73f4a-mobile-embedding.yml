@@ -1,0 +1,75 @@
+name: Visible larger c9e73f4a outward interval mobile embedding
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-c9e73f4a-mobile-embedding.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_mobile_embedding.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations/c9e73f4a_mobile_embedding.py
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 mpmath==1.3.0
+      - name: Authenticate the exact sources and the actual mobile8 state
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          topic='topics/visible-flex-larger-amplitude'
+          repo='repos/Rogerhu12/math-research-public'
+          tree=subprocess.check_output(['git','rev-parse','HEAD:'+topic],text=True).strip()
+          rows=json.loads(subprocess.check_output(['gh','api',f'{repo}/git/trees/{tree}?recursive=1']))
+          count=sum(r.get('size',0) for r in rows['tree'] if r['type']=='blob')
+          if rows['truncated'] or count>=200000000:raise ValueError('invalid tracked topic size')
+          print('tracked_topic_bytes',count)
+          receipts=[]
+          Path('out').mkdir()
+          for run,job,artifact,zipsha,name,member in [
+            (47206025779,144610298046,15776480436,'b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','step3.json','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
+            (47233290736,144705685635,15788110867,'02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659','shape4.json','2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b'),
+            (47430561435,145382420709,15895300855,'2fdb99810365c10b757b289174c24b0f1a92623b95c31ca0b537c4a29254e7e4','mobile8.json','e3904827485bd429682c24fb4a08b058b1f08f94e60b128af140ac4bccd5d8bd')]:
+              src=Path('in.zip')
+              for retry in range(6):
+                  with src.open('wb') as f:r=subprocess.run(['gh','api',f'{repo}/actions/artifacts/{artifact}/zip'],stdout=f)
+                  if r.returncode==0 and hashlib.sha256(src.read_bytes()).hexdigest()==zipsha:break
+                  time.sleep(min(2**retry*3,40))
+              else:raise ValueError('unexpected original geometry artifact')
+              with zipfile.ZipFile(src) as z:
+                  options=[n for n in z.namelist() if Path(n).name==name]
+                  if len(options)!=1:raise ValueError('ambiguous geometry')
+                  payload=z.read(options[0])
+              if hashlib.sha256(payload).hexdigest()!=member:raise ValueError('unexpected geometry member')
+              Path(name).write_bytes(payload)
+              receipts.append(dict(run=run,job=job,artifact=artifact,zip_sha256=zipsha,name=options[0],bytes=len(payload),sha256=member))
+          state=json.loads(Path('mobile8.json').read_text())
+          expected=dict(core=.025,close=.18,outer=.55,mobile_modes=4,shape_modes=8)
+          if any(state.get(k)!=v for k,v in expected.items()):raise ValueError('different physical graft configuration')
+          Path('out/inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
+          PY
+      - name: Verify rational seams and direction-chart inequalities
+        run: |
+          set -euo pipefail
+          python topics/visible-flex-larger-amplitude/computations/c9e73f4a_mobile_embedding.py step3.json shape4.json --axes 1.1126091266453102 .5942044219303284 --state mobile8.json | tee out/embedding.json
+          sha256sum out/*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-c9e73f4a-mobile-embedding-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          retention-days: 30

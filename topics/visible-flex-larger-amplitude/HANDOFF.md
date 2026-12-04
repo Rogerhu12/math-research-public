@@ -4,6 +4,16 @@
 
 ## 同步和保存
 
+本次非快进后实际pull --rebase读入 2764d86ed77b20fd0ab2061d8085252edaf61e98；两README无差异。
+
+本次非快进后实际pull --rebase读入 38ec8da84ea411b5a0854384a469b7154f3635d6；两README无差异。
+
+本次非快进后实际pull --rebase读入 0830f8ebaff9732519f913e3c5a182098577f382；两README无差异。
+
+本次非快进后实际pull --rebase读入 6b5234e75815f170d0523b1c108d753750e95c9e；两README无差异。
+
+本次非快进后实际pull --rebase读入 828530296f217d108802ec5f3d3af6f94b5abbf6；两README无差异。
+
 本次非快进后实际pull --rebase读入 1341bfefc1def1cdc4270cc4d70c1b0b249b8516；两README无差异。
 
 06:21（台北）执行器恢复，重新partial clone并真pull --rebase读入 b5065646b63dc84e2bc3d41926a7573ac07d1481；根/topic README两blob无差异。22:18UTC REST曾限流403，已退避；不把API读作pull。
@@ -20,7 +30,7 @@ d57bd1647e5634849c822c2269684003c181a083，
 97bafee862b8d96bd77b17ee278ef4bfdb53e348，
 b9a0939d2f311f3147f9b5125a851acb6f289572，
 85b7e2079be5987d269de2f4f314a186d612325e。
-此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI普通推送60deabd后执行器再次断连，05:46重试502；当前完整待交文本已保，按根8/17以API expected-head普通快进继续，恢复即真实pull并回CLI，至少每小时重试真pull。
+此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI推送60deabd后执行器曾断连，临时按根8/17 API expected-head普通快进保存；06:21已重建并真pull，现恢复CLI，每小时同步规则不变。
 
 根15保源/参数/run/SHA，数据只Actions工件；题<200000000B、H<10000B。run25/28/29仅压重复观察JSON，后两组直接净49174B、独立输入/失败/未知/全部叙述保持，交叉链固定原提交。run31/33/41重复观察JSON三链共直接净60131B（31已计10035，后四件50096），独立源参、未知/失败及全部非JSON叙述不变。GLOBAL代理持续在岗。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
 
@@ -28,17 +38,18 @@ b9a0939d2f311f3147f9b5125a851acb6f289572，
 
 最强完整静态图是原design26的形变2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b，run47233290736/job144705685635/artifact15788110867，底图2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d在artifact15776480436，不能错用其他step3。两件本轮真实恢复并核SHA。
 
-最后旧run47234952075/job144711469662/artifact15788007113已读：五预算步零接受。原图独立M42/5角指标.00544197320122，坐标逆度量误差.000140287829525，材料下界/采样D .202005590728、κD9.99939232556。alpha=.125新曲率峰移到(.0857143,.89908)，κD10.0033032；更大试步更坏。原最小试步和只沿原峰的约束漏掉峰迁移。
+原2228独立M42/5峰.00544197320122、逆图误差.000140287829525、八标/Dsample .202005590728、κD9.99939232556；最后旧run47234952075五步零接受，峰迁移使旧点曲率约束失效。后exchange续run47423992518/job145359609239/artifact15890214322也零新接受，末M42/5 .004749664495、κD10.04303758、法弦/D .099801895，失败；[实际源/工件/断点](notes/2026-12-05-c9e73f4a-conformal-exchange.md)。
 
-曲率矩阵分离源ef16b06e首run47421550915实际4步后日志异常；c551bd01修正后从原count4/SHA778b98ea…接run47423992518/job145359609239/artifact15890214322，四信赖域全部真实拒绝，零新接受。末独立M42/5峰.004749664495、逆度量.0001473184824、材料/采样D .20064208、κD10.04303758、有限法弦比上界.099801895，仍失败。原2228为先前采样可行基准；[完整源/工件SHA及结果](notes/2026-12-05-c9e73f4a-conformal-exchange.md)。
-
-直接Hamiltonian整图run47424219834/job145360407543/artifact15890586662已实际整读，8接受步后κD10.366779、冻结同流12×7实际相位Gram.4744081266；同图另拟合流也远未合格。末state8 SHA c165f9d983850fc00020539563fbbbe9281683079cf303d2c06c75df4091f541，完整源/参数/ZIP及读数见[实际H回执](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)。
+直接Hamiltonian run47424219834/job145360407543/artifact15890586662实际8步后κD10.366779、冻结12×7物理相位Gram .4744081266，失败；[全回执与state8身份](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)。
 
 真实移动腰run47430561435/job145382420709/artifact15895300855已整读：8接受步末κD11.15719794、有限法弦/D .09120341047，厚度失败；时钟导数下包−.05798，ODE实际流被跳过，没有有限流Gram。M42/5峰.05124407。真实mobile8 SHA e3904827…保作不同起点，主候选仍原2228；[全部身份/实际结果](notes/2026-12-05-c9e73f4a-mobile-waist.md)。
 
 新完整2228等经长源 c9e73f4a_constructive_rayfit.py 已发布：宽低次真实径向变量保两端六jet，逐ray解固定目标1.82693的λ；训练65角与98角真实κ墙、终129角/401纬线冻结世界/λ/两种g。局测密Gram .0095302、κD10.00572仍失败；正式另加真纬圈钟两独立解析式，不能把坐标正规化当同g解。[源/参数/实物与钟](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
 
 直接首基本式 c9e73f4a_first_gram.py+共享theta_cone已发布：真实世界、两个独立C²材料坐标与自由径向g联合解三Gram；角钟以实际谱对应凸锥降峰。首公开两臂为原2228和刚回实际mobile8（非新冷初值），每臂实际双向Jac/6起点×4相位。冻结抽样不冒充向零精化，LP失败不冒称严格不可行。[完整对象/公式/源参](notes/2026-12-05-c9e73f4a-first-gram.md)。
+
+
+[全局方向图区间程序](notes/2026-12-05-c9e73f4a-mobile-embedding.md)已发：真2228肩、精确镜/帽二jet与物理输送接缝给径向投影正性，覆盖原图及任意正径向倍乘；真实mobile8配置/轴值另核。最终扩大轴盒的公开区间输出待回，不把嵌入条件当reach。
 
 ## 新已证内容
 
