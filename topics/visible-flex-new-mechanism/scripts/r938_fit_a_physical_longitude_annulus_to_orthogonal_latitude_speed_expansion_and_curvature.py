@@ -243,6 +243,7 @@ class FlowBridge(RegisteredPatch):
             raise ValueError('Nonpositive material meridian speed')
 
     def middle(self,q):
+        q=np.broadcast_to(q,q.shape[:-1]+(self.n,))
         theta,d,dd=[evaluate_columns(self.angle,q,j)[...,0] for j in range(3)]
         X,a,b,aa,ab,bb=self.surface.local(q,theta)
         T=a+d[...,None]*b
