@@ -58,6 +58,7 @@ def main():
         with np.load(args.parent/cfg['files'][0]['name'],allow_pickle=False) as z:
             donor=cut.ruled.ReceivingCuts(z)
         c=cut.Coordinates(src,ref,opt,rims,donor)
+        if abs(c.v1+donor.v)>1e-12 or c.g.w[-1]!=0:raise ValueError('Initial terminal slope or flat ruling acceleration differs from the saved exact material')
         doc['permanent_zero_knots']=c.shared
         y,hist,reads,init=fit.find(c,opt,checkpoint)
         if abs(c.cut_radius(y)-c.Pstart)<opt['minimum_new_cut']:
@@ -77,7 +78,8 @@ def main():
             left_X_T_U=np.asarray(left),right_X_T_U=right)
         (out/'new-exact-radius.json').write_text(json.dumps(ref,allow_nan=False)+'\n')
         doc.update(selected_controls=y.tolist(),actual_cut=dict(old=c.Pstart,new=float(p),displacement=float(p-c.Pstart),
-            old_height=Harch,new_height=H,angle_nine_to_fast_three=replay,ell=D['ell'].tolist(),imposed_shape=imposed,
+            old_height=Harch,new_height=H,terminal_meridian_slope=str(ref['v1']),ruling_incoming_slope=-donor.v,
+            terminal_acceleration='0',angle_nine_to_fast_three=replay,ell=D['ell'].tolist(),imposed_shape=imposed,
             angular_end_shape_errors=ellerror.tolist(),relative_first_form=D['relative_first_form'].tolist()),
             exact_working_shape=shape,fixed_input=dict(length=L,pole_height=H,initial_radius=float(Fraction(ref['p0'])),
                 final_radius=float(Fraction(ref['p1'])),working_ball=max(c.R_solve,H)));save()
