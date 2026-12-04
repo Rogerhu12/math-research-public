@@ -61,7 +61,7 @@ def contacts(W,fixed,r,count):
         return np.array([-unit@(gather(D[0],j)-gather(D[0],i)-sg*r*gather(dN,i))/r for sg,i,j,unit,_ in rows])
     return np.array([v[-1] for v in rows]),variation
 
-def direction(grids,cols,chain,L,fixed,r,o,b):
+def direction(grids,cols,chain,L,fixed,r,path_r,o,b):
     W=grids[0]
     model=trial.Pair(W,L,b,trial.UnitInterval())
     body=[shape.curvature(g) for g in grids]
@@ -75,7 +75,7 @@ def direction(grids,cols,chain,L,fixed,r,o,b):
     pp,vcontact=contacts(W,fixed,r,o['ball_sites'])
     ix=np.array(chain['indices']);xp=W[0,ix[:,0],ix[:,1]];edge=np.diff(xp,axis=0)
     length=np.linalg.norm(edge,axis=1)
-    denom=length*np.sqrt(np.maximum(1-(length/(2*r))**2,1e-12))
+    denom=length*np.sqrt(np.maximum(1-(length/(2*path_r))**2,1e-12))
     units=edge/np.maximum(denom[:,None],1e-13)
     report=model.report
     loggap=np.log(max(1e-12,report['product_ratio']))
