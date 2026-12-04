@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1881：全部真实坏p槽为零、四位Hecke商及非零谱长**：[R1881](results/R1881-true-cleared-weight-bad-p-vanishing-and-four-digit-spectral-length.md)：同一Tate尖原KS常数1/m与literal Hasse幂精确相消，full-p真实幺群在特征零杀pN槽，无损除p。清极 $K_r=2p^r+2$ 给 $T_r/(T_p)\twoheadrightarrow A_l/p^{r+1}$（r=2,3）；K₃所有a_p零点由实际剩余惯性角排除，得谱长≥4(2h+1)，浅三次≥28。权2p一次返回的精确误差及完整Ny仍保。
+
 - **R1880：真实清极权2p²+2的全纯三位Hecke实现**：[R1880](results/R1880-physical-cleared-weight-three-digit-global-Hecke-realization.md)：原bounded核给 $J_h=R_h^{p+1}\bmod p^3$；全部原SS节点、三CM及cusp整性已付，最大二阶p数字极由真实N=0 pure normal消去。得到真正 $R_K^{gl}\to T_{K,\chi}\twoheadrightarrow A_l/p^3$，并定原CM截面仅精确相合三位。权2p与K的实际第三位差保同cyclotomic类两素槽及literal Hasse卷积；不能把K型理想当作权2p型。
 
 - **R1879：原对称Miller核、两轴有限Fourier与共同插值**：[R1879](results/R1879-symmetric-Miller-function-and-true-single-high-Fourier-duality.md)：构造双有理 $\mathscr M(P,w)$，全域混合对数导数−B，给两原轴F/G所有p槽的Fourier互反。唯一 $Z_R\in L(p[-R])$ 同时插值原四行，精确满足 $DZ_R+x(R+r)=B(x(r)-x(R))/M_R$；保原Kronecker双盘两个p−1端点及所有乘子卷积。局部互反本身不排完整cross。
