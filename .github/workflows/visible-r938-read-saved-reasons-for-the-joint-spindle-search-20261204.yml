@@ -1,0 +1,32 @@
+name: Read the saved spindle search decisions
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-read-saved-reasons-for-the-joint-spindle-search-20261204.yml'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 3
+    steps:
+      - name: Read the original thirty decisions from the verified archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from io import BytesIO
+          obj=15804738625
+          path=f"{os.environ['GITHUB_API_URL']}/repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{obj}/zip"
+          raw=subprocess.check_output(['curl','--fail','--silent','--show-error','--location','--retry','3','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],path])
+          assert len(raw)==5110 and hashlib.sha256(raw).hexdigest()=='83ceec9df6778ea8980df16914b18b2fd18825445a8c0083986a5b3246af58d0'
+          with zipfile.ZipFile(BytesIO(raw)) as archive:
+              names=[s for s in archive.namelist() if s.split('/')[-1]=='summary.json'];assert len(names)==1
+              text=archive.read(names[0]);assert len(text)==23349 and hashlib.sha256(text).hexdigest()=='7b521e82d2ada1defc52a41e5da8fc93f6e66814c02fccac1c90788eb0189441'
+          record=json.loads(text);assert record['status']=='no_new_complete_meridian_proposal' and len(record['steps'])==5
+          for i,r in enumerate(record['current']):print('SAVED_SPINDLE_CENTER',i,json.dumps(r,allow_nan=False))
+          for i,r in enumerate(record['steps']):print('SAVED_SPINDLE_STEP',i,json.dumps(r,allow_nan=False))
+          PY
