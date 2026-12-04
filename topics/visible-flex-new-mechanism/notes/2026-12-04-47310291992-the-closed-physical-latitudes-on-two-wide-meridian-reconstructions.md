@@ -1,0 +1,28 @@
+# The closed physical latitudes on two wide meridian reconstructions
+
+[Run 47310291992, job 144963604792](https://github.com/Rogerhu12/math-research-public/actions/runs/47310291992/job/144963604792) changed the physical angular tangent in two previously closed meridian fields on the same frozen reference `a6fae966e9e45c866a9935dab5b1bc10fe383365ce5a3557b0f27f4f8d1898a9`. Of twelve new fields, ten met the continuous degree-one graph and origin-ball guards. The selected field reached **0.307844** registered Gram error and **0.706000** ordered phase excess on the independent full circle. Its maximum sampled principal curvature across six comparisons was **4.568804**. The largest inward and outward ball penetrations were **0.012398** and **0.005936**. The entire physical area upper bound moved downward by 0.03969 from the selected meridian parent.
+
+The two archived sources were `2d6d1c8c7899bde8e81458cc7a492e9b355e42f11d2d596e68750020361e2c9f` (selected meridian world) and `96ef9f600af06e94ab880c1bd4916036aae53c0e3e35e9bdbc27fd9ded3ddeb3` (lowest radial-speed error). They share both complete rims and the same material registration. The new calculation rebuilt the physical angular velocity on 224 periodic angles as a positive target-length interpolation times a unit spatial tangent. Its two mirror symmetries close each full period. A centered Fourier primitive gives the new position, and the same construction gives its two radial derivatives. The implementation kept 34 new positive frequencies and preserved the full original donor spectra. Every boundary coefficient difference in the six hard traces was zero across all twelve evaluations. The two source fits, their 896 meridian endpoint solves, and their physical amplitudes were not repeated.
+
+| ID | Source | Speed / shear fractions | Center height change | Registered Gram | Radial / angular speed RMS | Principal curvature | Inward / outward penetration | Continuous graph |
+|---:|---|---:|---:|---:|---:|---:|---:|---|
+| 0 | selected | 0.06 / 0 | 0 | 0.308119 | 0.071456 / 0.054532 | 4.565068 | 0.012398 / 0.005910 | certified |
+| 1 | selected | 0.22 / 0 | -0.004 | 0.365706 | 0.080226 / 0.045416 | 4.631837 | 0.025576 / 0.009896 | certified |
+| 2 | selected | 0.55 / 0 | -0.009 | 0.541324 | 0.102423 / 0.026753 | 6.353751 | 0.051827 / 0.018812 | certified |
+| 3 | selected | 0.95 / 0 | -0.019 | 0.806737 | 0.133145 / 0.006683 | 10.103855 | 0.093852 / 0.033334 | certified |
+| 4 | selected | 0.21 / 0.3 | -0.006 | 0.836725 | 0.103444 / 0.045985 | 5.197964 | 0.025310 / 0.021098 | certified |
+| 5 | selected | 0.45 / 0.65 | -0.01 | 1.722771 | 0.158675 / 0.032375 | 9.849391 | 0.038912 / 0.048886 | certified |
+| 6 | selected | 0.25 / 0.9 | -0.014 | 2.326791 | 0.184448 / 0.043709 | 35.432507 | 0.091565 / 0.067087 | unresolved |
+| 7 | radial | 0.16 / 0 | -0.004 | 0.473663 | 0.037811 / 0.085376 | 5.332575 | 0.055579 / 0.017577 | certified |
+| 8 | radial | 0.38 / 0.3 | -0.012 | 0.481180 | 0.089622 / 0.063175 | 6.936110 | 0.078691 / 0.033933 | certified |
+| 9 | radial | 0.76 / 0.55 | -0.024 | 0.986525 | 0.161845 / 0.025114 | 11.323231 | 0.128650 / 0.063869 | certified |
+| 10 | radial | 1 / 0 | -0.026 | 1.018224 | 0.147413 / 0.005748 | 14.131579 | 0.156096 / 0.049358 | certified |
+| 11 | radial | 0.72 / 1 | -0.022 | 1.434469 | 0.221625 / 0.029070 | 60.547084 | 0.117041 / 0.109757 | unresolved |
+
+The table gives the maximum on the two selection layouts in native and registered coordinates for curvature and the normal balls. The Gram column uses their registered coordinates. All origin-radius upper bounds passed, including the two fields whose graph determinant could not be certified. The best angular speed occurred at ID 10, whose radial speed RMS increased to 0.147413. Its separate position is `558c874555a759ab16652a8e6c355165d4408564d164199e8c3f7aea3746c2cd`. No old low-penetration field is superseded by that result.
+
+For ID 0 the largest full periodic mean defects in the tangent and its two radial derivatives were 1.14e-16, 2.19e-16 and 6.09e-15. Projection into the retained frequency band left nodal maximum differences of 3.52e-6, 4.74e-5 and 0.001412 in those three derivatives. The second radial derivative is checked on the actual finite Cartesian field. The final independent full-circle principal curvatures were 4.566378 (registered) and 4.568804 (native). Its full graph has origin radius at most 1.530010262 and flow determinant at least 0.089609595.
+
+The directed physical area interval is **[7.608443715002542, 7.638535668597209]**, against target **[7.731161002743807, 7.738809793166345]**. Even a new registration cannot reach one-part-per-million error on this fixed world. Across 528 bands the strongest forced excess was 0.11856010 and the largest capacity deficit was 0.15401807. These are conclusions about that particular world on this fixed metric. A completed surface still needs small absolute Gram error, compatible analytic attachment, full curvature and normal-ball control, and a convergent refinement.
+
+The selected position is `complete-wide-latitude-tangent-primitive.npz` (1604868 bytes, SHA-256 `f2759ed46460285276c8b657257501e2a063475521bd258c5a5d4d809a1b85b7`). The summary is 73933 bytes, SHA-256 `2ab6b1539a338d395c25499b6337025cce963dd0871baaa3de8606c31be95dc9`. Artifact 15827539220 is 30765455 bytes, SHA-256 `713280820dfbd19c5eba7a1065dceddcd15288805e3675ce9dcf650eb442b538`. The measured outer time was 359300730557 ns, including 358524978589 ns in the entry. The artifact keeps each admitted position, every row of this comparison, and the three final six-jet layouts.
