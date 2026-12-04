@@ -4,8 +4,8 @@
 
 ## 规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-04 02:49:58 UTC / 8bef58d2167d4ecafe7a1cd59725277481535b21**。
-私库最近实际终端 pull 为 **2026-12-04 02:49:58 UTC / 0198e5f5e6716f311fe12e144ed12c2355ed82d3**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-04 02:51:41 UTC / 44c50e7eb3b78bf15ffbd2632ff5ff213eb29f6f**。
+私库最近实际终端 pull 为 **2026-12-04 02:51:40 UTC / 6be500ceac4d5e9166e421c57c980678f3339057**；QUEUE本会话/2026-12-02进行中。
 native28：47090535734/job144778473006，02:49:32请求，公先02:49:46、私/公末02:49:58均成功；三README未变、QUEUE正确，根按两真实commit独核。之后仅H同步句式因本次改写未匹配而报Public pull sentence missing，未到push；非git/NFF/授权失败。修回既有两句接口后即重跑，不重科学。
 art15803850991/742/SHA256 52a2c4c525e8288e02e289abd850d655c6eda30a6be4e51ff6a3d073f11f78dc。前native27完整回执在前状态档。**下一真pull≤03:49:58 UTC；此刻先复跑修正同步，之后约03:20再续。** API不冒充pull；NFF立即pull--rebase再推直到成功、不force；每次pull查双README，有变只读差异并记commit。
 
