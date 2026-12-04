@@ -1,5 +1,10 @@
 # 结果索引
 
+## 四分之一硬盘的完整空间读数及另两路排除（2026-12-04 14:17 UTC）
+
+- [首次反向整环](notes/2026-12-04-47348066518-the-first-reverse-smyth-double-matches-the-registered-seam-after-a-large-spatial-correction.md)及[三幅实际经纬星图与测地焦点](notes/2026-12-04-47351656591-the-quarter-swapped-smyth-star-joins-the-two-hard-rims-but-its-geodesic-latitudes-develop-caustics.md)各有独立位置、固定参考和失败边界。
+- [原极经线的直径归一化四点排除](notes/2026-12-04-47350950328-the-original-three-closed-polar-meridian-pairs-violate-the-diameter-scaled-intrinsic-chord-bound.md)与[宽环实体的两点邻域排除](results/R938-short-spatial-chains-exclude-two-neighborhoods-of-the-supported-wide-spheres-at-one-part-per-million.md)都直接适用于一次 $10^{-6}$ 目标，各自保留其指定物料或世界配准。
+
 ## 逆向 Smyth 极盘与整球角谱（2026-12-04 13:53 UTC）
 
 - [整球有限平均曲率角谱的刚性](results/R938-finite-angular-mean-curvature-forces-ambient-rotation-on-a-complete-rotational-sphere.md)用两个正规极消去每个最高模。一个有限材料角谱的有效三维位置也必随环境圆转动。
