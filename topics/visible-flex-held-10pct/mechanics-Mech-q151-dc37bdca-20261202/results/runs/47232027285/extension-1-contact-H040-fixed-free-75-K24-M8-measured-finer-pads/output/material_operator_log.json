@@ -1,0 +1,252 @@
+{
+  "implementation_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "events": [
+    {
+      "rule": "g3t256",
+      "x_sha256": "ce7e4588a82b060e47bd308f1b35767d6e63674e79996b47ac7f4cb268bc4dc1",
+      "W_sha256": "7cb80f3b2bf57c72860116b75aadafcda239a09a7ffe62e4cb4163c57d12a4a3",
+      "event": {
+        "status": "initial complete shoulder matrices checked",
+        "source_tiles": [
+          0,
+          1
+        ],
+        "calibration": {
+          "physical_relative_Frobenius": 3.626200943221119e-15,
+          "physical_max_abs": 3.2862601528904634e-12,
+          "allowed_relative_Frobenius": 3.576356403485523e-14,
+          "allowed_max_abs": 1.919585059298099e-14
+        }
+      }
+    },
+    {
+      "rule": "g3t256",
+      "x_sha256": "ce7e4588a82b060e47bd308f1b35767d6e63674e79996b47ac7f4cb268bc4dc1",
+      "W_sha256": "7cb80f3b2bf57c72860116b75aadafcda239a09a7ffe62e4cb4163c57d12a4a3",
+      "event": {
+        "status": "complete",
+        "physical_dimension": 1239,
+        "allowed_dimension": 1233,
+        "source_rule": {
+          "kind": "source",
+          "order": 3,
+          "nt": 256,
+          "source_aligned": true,
+          "original_shoulder_knots": 856,
+          "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "cap_panels": 16,
+          "axes": {
+            "shoulder": {
+              "panels": 855,
+              "nodes": 2565,
+              "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+              "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+              "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+              "q_first": 0.0003599334840320824,
+              "q_last": 1.9161652940499445
+            },
+            "cap": {
+              "panels": 16,
+              "nodes": 48,
+              "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+              "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+              "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+              "q_first": 0.0020779369554300747,
+              "q_last": 0.2929220630445699
+            }
+          },
+          "u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+          "angular_weights_sha256": "fcdfa8b4b985b60c7f4c74b9c5459b14881cff6c290ded0287b1538562862fc6",
+          "radial_node_and_weight_hashes": {
+            "shoulder": [
+              "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+              "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+            ],
+            "cap": [
+              "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+              "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+            ]
+          }
+        },
+        "original_rings": {
+          "shoulder": 5130,
+          "cap": 96
+        },
+        "original_angular": 256,
+        "shoulder_moment_shape": [
+          125,
+          33
+        ],
+        "max_actual_basis_error": 2.8047632699640366e-14,
+        "max_original_tile_HVP_relative": 5.862115066448972e-15,
+        "whole_HVP_relative": 7.509902437886755e-15,
+        "first_actual_full_matrix": {
+          "physical_relative_Frobenius": 3.626200943221119e-15,
+          "physical_max_abs": 3.2862601528904634e-12,
+          "allowed_relative_Frobenius": 3.576356403485523e-14,
+          "allowed_max_abs": 1.919585059298099e-14
+        },
+        "elapsed_s": 80.592173392,
+        "peak_process_rss_KiB": 2678836.0,
+        "scope": "Signed finite nodal moment contraction on shoulders only. All 15 enrichment fields and both polar caps are integrated at their original material nodes."
+      }
+    },
+    {
+      "rule": "g3t256",
+      "x_sha256": "2140b769ae56027de1140295210119f7962d70bce35a917a1f63c8a98ff1be04",
+      "W_sha256": "7cb80f3b2bf57c72860116b75aadafcda239a09a7ffe62e4cb4163c57d12a4a3",
+      "event": {
+        "status": "complete",
+        "physical_dimension": 1239,
+        "allowed_dimension": 1233,
+        "source_rule": {
+          "kind": "source",
+          "order": 3,
+          "nt": 256,
+          "source_aligned": true,
+          "original_shoulder_knots": 856,
+          "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "cap_panels": 16,
+          "axes": {
+            "shoulder": {
+              "panels": 855,
+              "nodes": 2565,
+              "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+              "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+              "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+              "q_first": 0.0003599334840320824,
+              "q_last": 1.9161652940499445
+            },
+            "cap": {
+              "panels": 16,
+              "nodes": 48,
+              "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+              "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+              "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+              "q_first": 0.0020779369554300747,
+              "q_last": 0.2929220630445699
+            }
+          },
+          "u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+          "angular_weights_sha256": "fcdfa8b4b985b60c7f4c74b9c5459b14881cff6c290ded0287b1538562862fc6",
+          "radial_node_and_weight_hashes": {
+            "shoulder": [
+              "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+              "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+            ],
+            "cap": [
+              "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+              "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+            ]
+          }
+        },
+        "original_rings": {
+          "shoulder": 5130,
+          "cap": 96
+        },
+        "original_angular": 256,
+        "shoulder_moment_shape": [
+          125,
+          33
+        ],
+        "max_actual_basis_error": 2.8047632699640366e-14,
+        "max_original_tile_HVP_relative": 7.172707762031665e-15,
+        "whole_HVP_relative": 7.373626431885541e-15,
+        "first_actual_full_matrix": null,
+        "elapsed_s": 79.16266487900003,
+        "peak_process_rss_KiB": 2678968.0,
+        "scope": "Signed finite nodal moment contraction on shoulders only. All 15 enrichment fields and both polar caps are integrated at their original material nodes."
+      }
+    },
+    {
+      "rule": "g5t512",
+      "x_sha256": "60baf6c48ffff00b0fc2014f6fb3d3d21bf682af931b157918a32ec6e5e9128c",
+      "W_sha256": "7cb80f3b2bf57c72860116b75aadafcda239a09a7ffe62e4cb4163c57d12a4a3",
+      "event": {
+        "status": "initial complete shoulder matrices checked",
+        "source_tiles": [
+          0,
+          1
+        ],
+        "calibration": {
+          "physical_relative_Frobenius": 3.3401408157354283e-15,
+          "physical_max_abs": 2.1032064978498966e-12,
+          "allowed_relative_Frobenius": 4.184619027031372e-14,
+          "allowed_max_abs": 4.373899798103628e-14
+        }
+      }
+    },
+    {
+      "rule": "g5t512",
+      "x_sha256": "60baf6c48ffff00b0fc2014f6fb3d3d21bf682af931b157918a32ec6e5e9128c",
+      "W_sha256": "7cb80f3b2bf57c72860116b75aadafcda239a09a7ffe62e4cb4163c57d12a4a3",
+      "event": {
+        "status": "complete",
+        "physical_dimension": 1239,
+        "allowed_dimension": 1233,
+        "source_rule": {
+          "kind": "source",
+          "order": 5,
+          "nt": 512,
+          "source_aligned": true,
+          "original_shoulder_knots": 856,
+          "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "cap_panels": 32,
+          "axes": {
+            "shoulder": {
+              "panels": 855,
+              "nodes": 4275,
+              "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+              "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+              "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+              "q_first": 0.00014981595351801376,
+              "q_last": 1.9161915587412588
+            },
+            "cap": {
+              "panels": 32,
+              "nodes": 160,
+              "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+              "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+              "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+              "q_first": 0.00043245227262647077,
+              "q_last": 0.29456754772737354
+            }
+          },
+          "u_sha256": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+          "angular_weights_sha256": "1633b81b4f48eb6289e1ebc599d7915a70ce92af22b8621e271c6ab3747a7c82",
+          "radial_node_and_weight_hashes": {
+            "shoulder": [
+              "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+              "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+            ],
+            "cap": [
+              "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+              "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+            ]
+          }
+        },
+        "original_rings": {
+          "shoulder": 8550,
+          "cap": 320
+        },
+        "original_angular": 512,
+        "shoulder_moment_shape": [
+          125,
+          33
+        ],
+        "max_actual_basis_error": 2.991309756641972e-14,
+        "max_original_tile_HVP_relative": 1.028303106738327e-14,
+        "whole_HVP_relative": 8.067025821822145e-15,
+        "first_actual_full_matrix": {
+          "physical_relative_Frobenius": 3.3401408157354283e-15,
+          "physical_max_abs": 2.1032064978498966e-12,
+          "allowed_relative_Frobenius": 4.184619027031372e-14,
+          "allowed_max_abs": 4.373899798103628e-14
+        },
+        "elapsed_s": 290.12505289699993,
+        "peak_process_rss_KiB": 2679892.0,
+        "scope": "Signed finite nodal moment contraction on shoulders only. All 15 enrichment fields and both polar caps are integrated at their original material nodes."
+      }
+    }
+  ]
+}
