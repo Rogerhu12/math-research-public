@@ -1,4 +1,4 @@
-"""Continue only from the retained geometry and the thirty original hard-bound decisions."""
+"""Restore the four accepted mirror deformations and enclose a new common grid of physical turn times."""
 import argparse
 from fractions import Fraction as F
 import json
@@ -105,7 +105,7 @@ def main():
         paid=previous['steps']
         if (previous['status']!='selected_geometry_and_radius_directed' or len(paid)!=4
                 or [s['accepted'] for s in paid]!=[.4,.18,1.,.18]
-                or not previous['strict_latitude']['physical_exclusions'].get('positive_joint')
+                or not previous['strict_latitude']['physical_exclusions'].get('positive_coupled')
                 or not previous['strict_latitude']['physical_exclusions'].get('positive_unsigned')):
             raise ValueError('The admitted parent geometry or its registered SE3/SO3 counterexample changed')
         doc['paid_status']={'new_programs':4,'physical_trials':sum(len(s['trials']) for s in paid),
