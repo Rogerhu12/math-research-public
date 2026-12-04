@@ -21474,6 +21474,12 @@
       "provenance_file": "results/source_receipts/public_batch_135_inputs_4f20805d.json",
       "provenance_sha256": "83090e9bdfc3e997fb803c3cec16fc5467fee198dafa1c3583f592b6c901c666",
       "provenance_bytes": 3302
+    },
+    "original_document_archives_122_to130_and76_to79": {
+      "source_checkpoint": "6d30b8234906af4ffbba9fbe675e6707dd4186c4",
+      "provenance_file": "results/source_receipts/own_document_archives_122_to130_and76_to79_4f20805d.json",
+      "provenance_bytes": 1037,
+      "provenance_sha256": "ca3b2064346fe49f48731bfe0570db5ff05d7831009531c929a14a9a27f64568"
     }
   }
 }

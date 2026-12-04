@@ -1,0 +1,26 @@
+{
+  "source_checkpoint": "6d30b8234906af4ffbba9fbe675e6707dd4186c4",
+  "scope": "Original public engineering documents only; later extension 135 is retained",
+  "documents": [
+    {
+      "document": "RUN_LOG.md",
+      "original_bytes": 98458,
+      "original_sha256": "bcf3e98ea6bc16472cea144c46697f3a77a4fa12124c1e42bc9141370eced576",
+      "archive": "notes/held_and_free_runs_122_to130_4f20805d.md",
+      "archive_bytes": 9552,
+      "archive_sha256": "1481e6b1ea91e735e4ce4355ab4139262d84d9a43625862a22d048f3a56d136f",
+      "preserved_later_bytes": 764,
+      "restoration_exact": true
+    },
+    {
+      "document": "REPRODUCE.md",
+      "original_bytes": 97325,
+      "original_sha256": "bb106c8c960eada4debedad3ad0cafc146b7123bf799a32d487ed62a28cd86ab",
+      "archive": "notes/reproduce_original_batches76_to79_4f20805d.txt",
+      "archive_bytes": 8884,
+      "archive_sha256": "e4022024e5f7ce85863fb0bf69179031519ee5244a77bcd37d654e6b315dc767",
+      "preserved_later_bytes": 0,
+      "restoration_exact": true
+    }
+  ]
+}
