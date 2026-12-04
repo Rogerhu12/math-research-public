@@ -199,3 +199,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ## 2026-12-04，复用小南盘两真镜弧并向全角生成真实位置
 
 登记 `.github/workflows/visible-r938-full-positions-from-the-saved-southern-geometric-arcs-20261204.yml`。从47379387404的原回执读取已选两镜曲率控制，0重60布局、92门或镜长目标搜索。完整上盘和球面南盘不动。新位置以真实两轴弧长构造横向插值，以原硬圈整角三阶径迹中的位置、一径导、二径导为边值；检验两端六导和完整空间形算子、两向法球、弦、冻结的公共度量。四个已选不同布局分别测试四个新实体，保两个独立持出。该读数与两硬口、两轴的有限回执及严格排除分别登记。
+
+### 2026-12-04：真实切向原函数角时钟
+
+登记 `.github/workflows/visible-r938-tangent-primitive-clock-20261204.yml`。解析恒等式fc61aa1a/e74a0dc1，kernel907ccef9、快支持7e5fbfb4、entry699209fa，cfg `computations/tangent-primitive-clock-20261204.json`。只读已付完整61×167场提余项，构明确定义C²周期原函数和真实逆图二jet；两新全材料布局，首完成布局选一正rotg在其后固定，原两端材料开带恒等。保存全部16角块，0旧whole/anchor/物理领程序重算；全部科学仅此公开Actions。
