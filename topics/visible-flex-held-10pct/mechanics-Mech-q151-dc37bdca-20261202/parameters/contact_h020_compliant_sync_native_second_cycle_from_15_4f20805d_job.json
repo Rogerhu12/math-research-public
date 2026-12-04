@@ -1,0 +1,18 @@
+{
+  "name": "contact-h020-compliant-sync-actual-second-cycle-from-15-native-curvature",
+  "script": "contact_H020_single_second_cycle_native_curvature_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_h020_compliant_sync_native_second_cycle_from_15_4f20805d.json",
+    "--plan-sha256",
+    "9319dcfc5a19ec17ac1d47d65cd18e0206ec2853d1b993bd17437d089c0e8fe8",
+    "--minutes",
+    "265"
+  ]
+}

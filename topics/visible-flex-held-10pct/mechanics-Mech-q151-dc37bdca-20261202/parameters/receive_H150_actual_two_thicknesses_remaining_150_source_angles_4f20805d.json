@@ -1,0 +1,41 @@
+{
+  "run_id": 47260661804,
+  "job_id": 144799064980,
+  "producer": "79add72bc3f591c7c4cc551df2fb2110837a473b",
+  "artifact": {
+    "id": 15808065154,
+    "sha": "13a43115af8292512fe61fbd1e5d94d91eaa2a5173a0d86030eb87c4437630fc",
+    "size": 3725783
+  },
+  "directory": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit",
+  "original_manifest_git": [
+    138551,
+    "65cd61f7f9d76cefbe1efa72f3c1eac9d2a9ce32"
+  ],
+  "source_table_git": [
+    197764,
+    "2a588117050f502d3ab5240566a23b48a55dc031"
+  ],
+  "files": {
+    "request": {
+      "path": "parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_4f20805d.json",
+      "bytes": 8329,
+      "sha256": "98d94e40da1480c0ef66ce5cbe92973ff79795614c42371f8651e5ea08393b40"
+    },
+    "summary": {
+      "path": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit/output/angular_path_summary.json",
+      "bytes": 4295,
+      "sha256": "99be299812d383a0bd5150b2c1d4b9d00bd5d2473b8ebb8885f532db06da2a83"
+    },
+    "source": {
+      "path": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit/output/angular_source.json",
+      "bytes": 3711,
+      "sha256": "7868828a2ffc6e4fbadfd1bf048c7d569e878c7308c9f8e4c77602b433d2f949"
+    },
+    "exceptions": {
+      "path": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit/output/angular_observable_exceptions.json",
+      "bytes": 1813,
+      "sha256": "931502154c67dd5388952418b66d8f9abf9a989b7d4cbe61f4f7ebc2364dba99"
+    }
+  }
+}
