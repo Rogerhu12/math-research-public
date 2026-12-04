@@ -95,7 +95,8 @@ def main():
     def emit(k,d):print(k,json.dumps(sp.plain(d),allow_nan=False),flush=True)
     def read(key):
         item=cfg['input_objects'][key];p=tmp/item['name']
-        if sp.info(p)!=item:raise ValueError('Changed input '+key)
+        check=sp.info(p)
+        if check['sha256']!=item['sha256'] or ('bytes' in item and check['bytes']!=item['bytes']):raise ValueError('Changed input '+key)
         if p.suffix=='.json':return json.loads(p.read_bytes())
         with np.load(p,allow_pickle=False) as z:return {k:z[k].copy() for k in z.files}
     def arch(name,**args):
