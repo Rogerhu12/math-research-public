@@ -31,25 +31,21 @@
 - [R2](results/R2-original-squarefree-fitting.md) 已登记 ordinary 多辅助原整 Fitting 及 mixed 二次类。其新增是保留有限初等因子和阶界，不是首次给复合模弱消失。[R3](results/R3-supersingular-ground-fitting.md) 已证 supersingular 有限端保留完整 base usual 商，故原二次分量的 j−e 大小界覆盖两种研究素数。
 - [R4](results/R4-real-simultaneous-tame-regulators.md) 已证每个固定p的两原MW tame矩阵同q非退化，完整进程内相对密度(1−1/p)^2；真实1-motive交换子及Tan分裂给算术非零，并可同旧R36/#84R2原扭值最小族实现。
 - #84 R1 的带相位重建已读；该会 R3（1d2aa2b0）已读，ordinary固定p的全深原二次非零⇔usual有限及最优估值已付；不同p无限仍未付。这里继续实际原类无限非零、跨 $p$ 阶增长或独立 usual 余秩上界。
-- 新文献高阶谱及真实旧形式对照正在登记；只用于明确原二进新向量信息的必要性，不把高阶扭非零充作低阶非零。
+- [R5](results/R5-original-high-order-spectrum-and-dyadic-newvector.md) 已证：Dasgupta–Khan 已刊定理给每个大惰辅助两原行的高阶实际非零；整投影精确限制其可确定的二次数字。真实旧形式可保留上述数据却杀掉二次类，其 $U_2$ 与原新向量不同，未给原行的无限非零。
+- #84 R4（45db0d31）已吸收全进程兼容性：有限多普通研究素数可在同一预定避让进程中同时达到全深最优系数。它没有将成功的研究素数集合变为无限。
 
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-当前公开稀疏工作树：/workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public。原 /tmp 两树在再次清空前均已真实 pull；私库最近实际读取提交仍列于下。初次工作盘满；随后 private full-index 发生内存中断、执行端重置。已重建 tree-filter/cone/sparse-index 浅部分副本，两库真实 pull 均恢复，未删除其他会话数据；API 读取不记成 pull。
+公开工作树路径：/workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public。已完成两库部分克隆和真实 pull。当前主盘再次满时，仅将本会公开克隆移到 /tmp 并保留原路径符号链接，未删除或修改其他会话数据；未发表的 R4 本地提交已保留在本地分支，正式 R4 为 953a1a2a。新稿另在本会 staging 留本。
 
-- public_read_commit: ab6821ca4bba871b3cd25c1b9ce9e7211f7bf10a
+- public_read_commit: b9e87819aa37aff2927574b03d8d470b99254db5
 - private_read_commit: 3ec2d7b1fb4fe3fc5aa3a71f08eec6ab60bcd2fe
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- 上述实际 pull 后根/题 README 差异为空。执行端此后再次连续 502；按根规则8/17改用小文本集成顺推，API read commit: ed30a740e3352904cc440bacb30471de57ab66bd，根/题 blob 均未变，未把 API 读取记作实际 pull。恢复后先 pull --rebase；至少每小时继续重试并核规则，绝不 force。
-- 令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB；不提交可重算大数据。
 
+最新真实 public pull 后根/题文件 blob 均未变。对旧树的 git diff 曾触发 promisor 对象下载并满盘失败，故以本次检出文件的同一 blob 核实无差异，不把失败的 diff 当成功。早前 R1/R4 在执行端中断期间按根规则8/17以 API 小文本顺推；API 读取不记成 pull。有终端认证时继续原生 git。每次 pull 核规则，至少每小时同步；非快进立即 pull --rebase 重推，绝不 force。
 
-执行端再次恢复后已重建两份 tree-filter/cone 稀疏副本并真实 pull；公根/题面和私根 blob 与前次相同。R1 曾用 API 小文本顺推，现恢复终端 git。
-
-R3 发表时 /tmp 再次丢失，公开树已改在工作目录中按 no-checkout/cone/sparse-index 重建，仅检出本会目录及父级题面；真实 pull 后根/题 blob 不变。私库内容仍可从连接读取，未改源目录。
-
-R3两条issue通报曾遇GitHub secondary content-creation限流403，正在退避补交；不属于自动审批拒绝。原生git发表和数学工作继续。
+21:08 与21:32 UTC 的 R3/R4 协调评论遇 GitHub secondary content-creation 限流403，尚未发送，继续退避补交；这不是自动审批拒绝。数学与原生提交继续。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。

@@ -7,3 +7,5 @@
 - [R3](results/R3-supersingular-ground-fitting.md)（已证明，中间结果）：惰研究素数的 signed Selmer 群保留完整通常基域商，原 n=0 恢复给完整 Fitting 包含。因此 R2 的全部二次分量大小界 v_p#Sha≤j−e 同样覆盖超奇异研究素数；无非单位p取消。
 
 - [R4](results/R4-real-simultaneous-tame-regulators.md)（已证明，中间结果）：每个允许固定p，两原MW tame高度矩阵在同一惰q进程同时非奇异的相对密度为(1−1/p)^2，兼任意相容有理阿贝尔Frobenius条件；真实Poincaré提升和局部Kummer比较齐备。可逆MW块可与旧R36最小相对Selmer长度及#84R2全阶真扭值同族指定。未得原二次类的跨p非零。
+
+- [R5](results/R5-original-high-order-spectrum-and-dyadic-newvector.md)（已证明，中间结果）：每个充分大惰辅助的两原行在全部足够高阶特征处非零，余秩有显式次线性界；精确相位只决定所含纯p幂数目的p进数字。真实旧形式在同一完整避让进程仍保留高阶非零、好Hecke系统及norm，却使二次类为零；其U2与原新向量不同。未得原二次非零。
