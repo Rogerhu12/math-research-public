@@ -1,0 +1,484 @@
+{
+  "provenance": {
+    "source": "b7d451055ac8c184bf4db94b86eb1b6a49c23a48",
+    "producer": "47336326796/1/H010-full-zero-H040-full-L3-wide-shoulder-material-redistribution/15841944143/d8e423de66275c555c722a0ececf3b0664ab1a0a382f41230cef5f0e308683a7",
+    "job_id": 145052596617,
+    "archive_bytes": 15390085,
+    "base": "results/runs/47336326796/extension-1-H010-full-zero-H040-full-L3-wide-shoulder-material-redistribution",
+    "run_sha256": "aa59f139438ec2e031396bb1d51f79ba3491c022c3b0742f6431a39a4789cafe",
+    "run_bytes": 3852,
+    "report_sha256": "8ed739018f5f560c8ac3a99ec66962daea0bf9a3a48120e7afaafc5e77a33481",
+    "report_bytes": 65140,
+    "source_npz_sha256": "55662f4b51aa95d8887e801dd194dacf274341d79f91b8a8d20e5da8b50424fc",
+    "labels": [
+      "H150_h010-a90-i00",
+      "H150_h010-zero90",
+      "H150_h040-a90-i00"
+    ],
+    "physical_state_pairs": {
+      "H150_h010-a90-i00": [
+        "a07abb2a78c00abc35cc6ead34de798d371cb65f0646f00c83ca6d2c2996367c",
+        "d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8"
+      ],
+      "H150_h010-zero90": [
+        "7e0f155440a30ee688fcb1cafb6681f75687e1fdabb76695e30aff6e33517c6e",
+        "86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b"
+      ],
+      "H150_h040-a90-i00": [
+        "a5f9e1cecc14662b8fa2a7c020d2e241421cbc9ecb2a7a5ac224f5483e7a9177",
+        "7ad47a2f1053c9b48ae7c18bd48f74c399a42161173f6128c5b1d5d601eb912c"
+      ]
+    }
+  },
+  "source_blocks": 1112,
+  "physical_field_reuse": true,
+  "new_equilibria": 0,
+  "new_stability_tests": 0,
+  "scope": "Adjacent meridian response on the original F15 space. Absolute material redistribution is a field difference, not an error estimate.",
+  "cases": {
+    "H150_h010-a90-i00": {
+      "h_mm": 0.1,
+      "fields": [
+        "a07abb2a78c00abc35cc6ead34de798d371cb65f0646f00c83ca6d2c2996367c",
+        "d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8"
+      ],
+      "levels": {
+        "L3": {
+          "membrane_J": 0.000005662220290527823,
+          "bending_J": 0.0007636590358667721,
+          "peaks": {
+            "middle": {
+              "value": 0.000283361155100892,
+              "q": 0,
+              "side": 1,
+              "azimuth_deg": 0,
+              "where": "equator"
+            },
+            "exterior": {
+              "value": 0.0016146102987872803,
+              "q": 0.2132398236944934,
+              "side": -1,
+              "azimuth_deg": 185.625,
+              "where": "shoulder G5/256"
+            },
+            "interior": {
+              "value": 0.0015756158583741452,
+              "q": 0.22196102476435614,
+              "side": -1,
+              "azimuth_deg": 185.625,
+              "where": "shoulder G5/256"
+            },
+            "both_faces": {
+              "value": 0.0016146102987872803,
+              "q": 0.2132398236944934,
+              "side": -1,
+              "azimuth_deg": 185.625,
+              "where": "shoulder G5/256"
+            }
+          },
+          "largest_original_energy_replay_error_J": 3.2526065174565133e-19,
+          "largest_original_strain_replay_error": 0
+        },
+        "wide_shoulders": {
+          "membrane_J": 0.000005758667575296832,
+          "bending_J": 0.000762966138228089,
+          "peaks": {
+            "middle": {
+              "value": 0.00027366604971471747,
+              "q": 0,
+              "side": 1,
+              "azimuth_deg": 0,
+              "where": "equator"
+            },
+            "exterior": {
+              "value": 0.0016162865105472785,
+              "q": 0.23009505024177188,
+              "side": -1,
+              "azimuth_deg": 5.625,
+              "where": "shoulder G5/256"
+            },
+            "interior": {
+              "value": 0.0016112796073493908,
+              "q": 0.2205139988130946,
+              "side": -1,
+              "azimuth_deg": 5.625,
+              "where": "shoulder G5/256"
+            },
+            "both_faces": {
+              "value": 0.0016162865105472785,
+              "q": 0.23009505024177188,
+              "side": -1,
+              "azimuth_deg": 5.625,
+              "where": "shoulder G5/256"
+            }
+          },
+          "largest_original_energy_replay_error_J": 6.505213034913027e-19,
+          "largest_original_strain_replay_error": 0
+        }
+      },
+      "relative_gaps": {
+        "membrane": 0.016748194527279617,
+        "bending": 0.0009081630284303832,
+        "middle": 0.03542677433419744,
+        "exterior": 0.001037075882932769,
+        "interior": 0.02213380521454847,
+        "both_faces": 0.001037075882932769
+      },
+      "sampled_quantities_above_two_percent": [
+        "middle",
+        "interior"
+      ],
+      "redistribution": {
+        "membrane": {
+          "absolute_change_J": 7.261219298257518e-7,
+          "net_change_J": 9.644728476901067e-8,
+          "shoulder_fraction": 0.9928307539927284,
+          "shoulder_q10_q50_q90": [
+            0.02235578666691357,
+            0.28826286187968153,
+            0.6642862323882889
+          ],
+          "largest_panel": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.2778504914316401,
+              0.2810441752411991
+            ],
+            "positive_change_J": 5.414057183421628e-9,
+            "negative_change_J": -2.2869504901811593e-9,
+            "share": 0.010605667391770972
+          }
+        },
+        "bending": {
+          "absolute_change_J": 0.000015121749157161582,
+          "net_change_J": -6.92897638683935e-7,
+          "shoulder_fraction": 0.999074102169092,
+          "shoulder_q10_q50_q90": [
+            0.10858524952500877,
+            0.27146312381252186,
+            0.4279536304809169
+          ],
+          "largest_panel": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.2833441768577267,
+              0.2856441784742544
+            ],
+            "positive_change_J": 1.8902726945986642e-10,
+            "negative_change_J": -3.429801260883365e-7,
+            "share": 0.022693747250480824
+          }
+        }
+      },
+      "maximum_local_change_cross_face": {
+        "side": -1,
+        "chart": "shoulder",
+        "q_span": [
+          0.2856441784742544,
+          0.2856927982040933
+        ],
+        "value": 0.00020991160514812856,
+        "q": 0.28564645922952636,
+        "azimuth_deg": 0
+      }
+    },
+    "H150_h010-zero90": {
+      "h_mm": 0.1,
+      "fields": [
+        "7e0f155440a30ee688fcb1cafb6681f75687e1fdabb76695e30aff6e33517c6e",
+        "86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b"
+      ],
+      "levels": {
+        "L3": {
+          "membrane_J": 0.0000015639779946715533,
+          "bending_J": 0.00021358680879833466,
+          "peaks": {
+            "middle": {
+              "value": 0.00012972743203771073,
+              "q": 0,
+              "side": 1,
+              "azimuth_deg": 82.96875,
+              "where": "equator"
+            },
+            "exterior": {
+              "value": 0.0008753677870691006,
+              "q": 0.2396761016704491,
+              "side": 1,
+              "azimuth_deg": 90,
+              "where": "shoulder G5/256"
+            },
+            "interior": {
+              "value": 0.0008503838721187246,
+              "q": 0.22515470857391523,
+              "side": -1,
+              "azimuth_deg": 90,
+              "where": "shoulder G5/256"
+            },
+            "both_faces": {
+              "value": 0.0008753677870691006,
+              "q": 0.2396761016704491,
+              "side": 1,
+              "azimuth_deg": 90,
+              "where": "shoulder G5/256"
+            }
+          },
+          "largest_original_energy_replay_error_J": 1.0842021724855044e-19,
+          "largest_original_strain_replay_error": 0
+        },
+        "wide_shoulders": {
+          "membrane_J": 0.0000016018140743408961,
+          "bending_J": 0.00021339164723663669,
+          "peaks": {
+            "middle": {
+              "value": 0.00013046743614526487,
+              "q": 0,
+              "side": 1,
+              "azimuth_deg": 277.03125,
+              "where": "equator"
+            },
+            "exterior": {
+              "value": 0.0008827033571180381,
+              "q": 0.2347357600025925,
+              "side": -1,
+              "azimuth_deg": 270,
+              "where": "shoulder G5/256"
+            },
+            "interior": {
+              "value": 0.0008639872138949049,
+              "q": 0.22515470857391523,
+              "side": 1,
+              "azimuth_deg": 90,
+              "where": "shoulder G5/256"
+            },
+            "both_faces": {
+              "value": 0.0008827033571180381,
+              "q": 0.2347357600025925,
+              "side": -1,
+              "azimuth_deg": 270,
+              "where": "shoulder G5/256"
+            }
+          },
+          "largest_original_energy_replay_error_J": 8.131516293641283e-20,
+          "largest_original_strain_replay_error": 0
+        }
+      },
+      "relative_gaps": {
+        "membrane": 0.023620768649389806,
+        "bending": 0.0009145698260698699,
+        "middle": 0.005671944888456324,
+        "exterior": 0.00831034570083391,
+        "interior": 0.015744841540947886,
+        "both_faces": 0.00831034570083391
+      },
+      "sampled_quantities_above_two_percent": [
+        "membrane"
+      ],
+      "redistribution": {
+        "membrane": {
+          "absolute_change_J": 1.6758884943734745e-7,
+          "net_change_J": 3.783607966934327e-8,
+          "shoulder_fraction": 0.9906868694161163,
+          "shoulder_q10_q50_q90": [
+            0.07984209523897703,
+            0.2961189120959631,
+            0.6962230704838798
+          ],
+          "largest_panel": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.37685468952797163,
+              0.3800483733375307
+            ],
+            "positive_change_J": 1.5776467460297651e-9,
+            "negative_change_J": 0,
+            "share": 0.009413793049635818
+          }
+        },
+        "bending": {
+          "absolute_change_J": 0.000004392000885483103,
+          "net_change_J": -1.951615616980752e-7,
+          "shoulder_fraction": 0.9990238565201299,
+          "shoulder_q10_q50_q90": [
+            0.10858524952500877,
+            0.27465680762208095,
+            0.4279536304809169
+          ],
+          "largest_panel": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.2833441768577267,
+              0.2856441784742544
+            ],
+            "positive_change_J": 9.008292025202987e-11,
+            "negative_change_J": -9.60937781567822e-8,
+            "share": 0.0218997818044507
+          }
+        }
+      },
+      "maximum_local_change_cross_face": {
+        "side": -1,
+        "chart": "shoulder",
+        "q_span": [
+          0.2856441784742544,
+          0.2856927982040933
+        ],
+        "value": 0.0001212757688994374,
+        "q": 0.28564645922952636,
+        "azimuth_deg": 270
+      }
+    },
+    "H150_h040-a90-i00": {
+      "h_mm": 0.4,
+      "fields": [
+        "a5f9e1cecc14662b8fa2a7c020d2e241421cbc9ecb2a7a5ac224f5483e7a9177",
+        "7ad47a2f1053c9b48ae7c18bd48f74c399a42161173f6128c5b1d5d601eb912c"
+      ],
+      "levels": {
+        "L3": {
+          "membrane_J": 0.0011068048946883987,
+          "bending_J": 0.04629696475196618,
+          "peaks": {
+            "middle": {
+              "value": 0.0012657127048667448,
+              "q": 0,
+              "side": 1,
+              "azimuth_deg": 0,
+              "where": "equator"
+            },
+            "exterior": {
+              "value": 0.00635958138405983,
+              "q": 0.20513275535774625,
+              "side": 1,
+              "azimuth_deg": 270,
+              "where": "shoulder G5/256"
+            },
+            "interior": {
+              "value": 0.005839316908946554,
+              "q": 0.03174239760615175,
+              "side": 1,
+              "azimuth_deg": 180,
+              "where": "shoulder G5/256"
+            },
+            "both_faces": {
+              "value": 0.00635958138405983,
+              "q": 0.20513275535774625,
+              "side": 1,
+              "azimuth_deg": 270,
+              "where": "shoulder G5/256"
+            }
+          },
+          "largest_original_energy_replay_error_J": 6.938893903907228e-18,
+          "largest_original_strain_replay_error": 0
+        },
+        "wide_shoulders": {
+          "membrane_J": 0.0011022880999523536,
+          "bending_J": 0.04625838471046932,
+          "peaks": {
+            "middle": {
+              "value": 0.0012470445085210919,
+              "q": 0,
+              "side": 1,
+              "azimuth_deg": 180,
+              "where": "equator"
+            },
+            "exterior": {
+              "value": 0.006599594956246731,
+              "q": 0.1917708445270629,
+              "side": -1,
+              "azimuth_deg": 90,
+              "where": "shoulder G5/256"
+            },
+            "interior": {
+              "value": 0.00596393156627813,
+              "q": 0.1917708445270629,
+              "side": 1,
+              "azimuth_deg": 262.96875,
+              "where": "shoulder G5/256"
+            },
+            "both_faces": {
+              "value": 0.006599594956246731,
+              "q": 0.1917708445270629,
+              "side": -1,
+              "azimuth_deg": 90,
+              "where": "shoulder G5/256"
+            }
+          },
+          "largest_original_energy_replay_error_J": 2.7755575615628914e-17,
+          "largest_original_strain_replay_error": 0
+        }
+      },
+      "relative_gaps": {
+        "membrane": 0.004097653541066462,
+        "bending": 0.0008340118605163132,
+        "middle": 0.014969951928814586,
+        "exterior": 0.03636792466478876,
+        "interior": 0.02089471616947865,
+        "both_faces": 0.03636792466478876
+      },
+      "sampled_quantities_above_two_percent": [
+        "exterior",
+        "interior",
+        "both_faces"
+      ],
+      "redistribution": {
+        "membrane": {
+          "absolute_change_J": 0.00004481000250103158,
+          "net_change_J": -0.000004516794736044726,
+          "shoulder_fraction": 0.9949886733789245,
+          "shoulder_q10_q50_q90": [
+            0.04141859150282011,
+            0.3000469372041038,
+            0.6451241295309343
+          ],
+          "largest_panel": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.27465680762208095,
+              0.2778504914316401
+            ],
+            "positive_change_J": 6.755566130678378e-11,
+            "negative_change_J": -4.259402586499036e-7,
+            "share": 0.009506980373442362
+          }
+        },
+        "bending": {
+          "absolute_change_J": 0.000997971135785467,
+          "net_change_J": -0.00003858004149685653,
+          "shoulder_fraction": 0.9998349751876193,
+          "shoulder_q10_q50_q90": [
+            0.09581051428677244,
+            0.27465680762208095,
+            0.4758588876243031
+          ],
+          "largest_panel": {
+            "side": 1,
+            "chart": "shoulder",
+            "q_span": [
+              0.2833441768577267,
+              0.2856441784742544
+            ],
+            "positive_change_J": 1.5439849520086147e-8,
+            "negative_change_J": -0.000021849908104073065,
+            "share": 0.021909799962685023
+          }
+        }
+      },
+      "maximum_local_change_cross_face": {
+        "side": -1,
+        "chart": "shoulder",
+        "q_span": [
+          0.2856441784742544,
+          0.2856927982040933
+        ],
+        "value": 0.0009874597034897573,
+        "q": 0.28564645922952636,
+        "azimuth_deg": 90
+      }
+    }
+  }
+}

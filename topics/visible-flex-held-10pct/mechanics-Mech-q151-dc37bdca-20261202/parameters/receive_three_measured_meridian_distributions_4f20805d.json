@@ -1,0 +1,31 @@
+{
+  "source": "b7d451055ac8c184bf4db94b86eb1b6a49c23a48",
+  "producer": "47336326796/1/H010-full-zero-H040-full-L3-wide-shoulder-material-redistribution/15841944143/d8e423de66275c555c722a0ececf3b0664ab1a0a382f41230cef5f0e308683a7",
+  "job_id": 145052596617,
+  "archive_bytes": 15390085,
+  "base": "results/runs/47336326796/extension-1-H010-full-zero-H040-full-L3-wide-shoulder-material-redistribution",
+  "run_sha256": "aa59f139438ec2e031396bb1d51f79ba3491c022c3b0742f6431a39a4789cafe",
+  "run_bytes": 3852,
+  "report_sha256": "8ed739018f5f560c8ac3a99ec66962daea0bf9a3a48120e7afaafc5e77a33481",
+  "report_bytes": 65140,
+  "source_npz_sha256": "55662f4b51aa95d8887e801dd194dacf274341d79f91b8a8d20e5da8b50424fc",
+  "labels": [
+    "H150_h010-a90-i00",
+    "H150_h010-zero90",
+    "H150_h040-a90-i00"
+  ],
+  "physical_state_pairs": {
+    "H150_h010-a90-i00": [
+      "a07abb2a78c00abc35cc6ead34de798d371cb65f0646f00c83ca6d2c2996367c",
+      "d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8"
+    ],
+    "H150_h010-zero90": [
+      "7e0f155440a30ee688fcb1cafb6681f75687e1fdabb76695e30aff6e33517c6e",
+      "86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b"
+    ],
+    "H150_h040-a90-i00": [
+      "a5f9e1cecc14662b8fa2a7c020d2e241421cbc9ecb2a7a5ac224f5483e7a9177",
+      "7ad47a2f1053c9b48ae7c18bd48f74c399a42161173f6128c5b1d5d601eb912c"
+    ]
+  }
+}
