@@ -1,0 +1,39 @@
+{
+  "actual": {
+    "run": "47360470464",
+    "case": "contact-H080-fixed-sync-return310-K24-M20-to-M24-same-12-phases",
+    "source_sha": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd",
+    "receipt_path": "results/runs/47360470464/extension-1-contact-H080-fixed-sync-return310-K24-M20-to-M24-same-12-phases/run.json",
+    "receipt_sha256": "eaa75312f5a990b9c9b1f52233f25e596831e9ade47caf2b3417f8c7bfee5e9f",
+    "producer_solver_step": "failure",
+    "artifact_id": 15880402839,
+    "zip_bytes": 32101860,
+    "zip_sha256": "e8ae46eb1cb32897918ccc41531369c51b76ead0aa47b1e8bcac50b29bbe2892",
+    "producer_sha256": "a67c8500998c2a8dba65e9769010fca017cedecdfd9cab9301c16a38a69d683b",
+    "original_plan": "parameters/contact_H080_fixed_sync_return310_K24_M20_M24_same_direct_phases_4f20805d.json",
+    "original_plan_sha256": "60f02d21e90746bb8b2e7552a01bdc6e1ea5a55332d98b89b57acd35446182dd",
+    "state_sha256": "1f02849a14f329e8441802c9a20a6f10ab76850173973a763481672279c4aea0",
+    "x_sha256": "6584f9a6258d196a9cb7a1f19291fd809e2d10b16ba71f72eee5c8f846a3170b",
+    "saved_gradient_sha256": "fd60a37901fa343722b2ad1363c3756b3d4e2da1d94e28868e3c3ff1421d37ed",
+    "natural_frame_sha256": "dfa436170fe066c7ac0f1def8befce220f6a59c484c8d01c559183b0ebd2422e"
+  },
+  "implementations": {
+    "contact_measured_finer_pad_field_4f20805d.py": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_H080_sync_M20_phase_chart_4f20805d.py": "653be2995e98ff1951470a5356f2200a16ec690c30a9aff7f7130221ede27ab7",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_F15_nested_ritz_4f20805d.py": "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_H080_measured_M20_phase_parent_4f20805d.py": "bf2f00e6b5e0ff3202fa7d6f4b39246e03ae551cc0765873a6bc1a1a22fac41a",
+    "contact_H080_phase_fixed_M20_to_M24_frame_4f20805d.py": "0987f30570b7f516b69f9a789013108ad555ce1cd8c346e9ed6154c3551e3fac",
+    "contact_H080_phase_fixed_M24_equilibrium_4f20805d.py": "b7398de2d2c5b501e763c3948676768a3d719cee6b61d3b5493f238a126d4c10",
+    "contact_H080_sync_return310_measured_phase_M20_to_M24_4f20805d.py": "a67c8500998c2a8dba65e9769010fca017cedecdfd9cab9301c16a38a69d683b",
+    "contact_H080_sync_return310_M24_measured_budget_4f20805d.py": "b09966994b0bce6319bdd9e3fd821530e910e20f0a6a49f5a6023c9cb287df49"
+  },
+  "scope": "Return 310 degrees, h=0.8 mm, fixed opposed pads with synchronous polar control. Reuse signed M24 + 12 state, full G5 derivative and natural frame; preserve the measured M20 comparison and its 96 by 512 face reading."
+}

@@ -1,0 +1,82 @@
+{
+  "last_complete_index": 1,
+  "new_source_integrations": 0,
+  "original_pointer_sha256": "a03f941013c37685d719e2cf822d14fcfd49f603a6e27d207096fb7be5ab3d6c",
+  "physical_model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "received_completed": [
+    {
+      "Ub_J": 0.0,
+      "Um_J": 0.0,
+      "endpoint": "path_objects/1e687acf29606b0537e39482cf100d7e614fe2cb28144c5d51f24a2dfc129f41.npz",
+      "index": 0,
+      "lower_Nm": 0.0,
+      "open_N": [
+        -0.0,
+        -0.0
+      ],
+      "operator": "a011f66250988cdbe31fda12ec4506d9c6ab29fbb4c2faa3ead07cc6ac1e2d60",
+      "parent_endpoint": "natural:b14b55a662a31006d27664c239f1cf63f31968ef8ab9971666f7c98680b0810d:374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "residual": 0.0,
+      "rho": 1.0,
+      "selected": "source_predecessor",
+      "stability": "not_assessed_on_this_ordinary_stationary_field",
+      "theta_deg": 0.0,
+      "total_J": 0.0,
+      "upper_Nm": 0.0,
+      "x": "b14b55a662a31006d27664c239f1cf63f31968ef8ab9971666f7c98680b0810d"
+    },
+    {
+      "Ub_J": 4.308722643807077e-06,
+      "Um_J": 4.275366823126806e-07,
+      "endpoint": "path_objects/b18cab5be658a3655804955aed36ea570aae472e0878501e4e82503711fdc9e6.npz",
+      "index": 1,
+      "lower_Nm": 0.0,
+      "open_N": [
+        0.05761933782976908,
+        0.05761933782547735
+      ],
+      "operator": "562510700c623c41c53e816e9174c9a6af0127868d2865cde5cbc722e2faf2f2",
+      "parent_endpoint": "path_objects/1e687acf29606b0537e39482cf100d7e614fe2cb28144c5d51f24a2dfc129f41.npz",
+      "residual": 1.440612274258241e-07,
+      "rho": 1.008409621485147,
+      "selected": "source_predecessor",
+      "stability": "resolved_positive",
+      "theta_deg": 5.0,
+      "total_J": 4.841346638960614e-06,
+      "upper_Nm": 0.00022695112604958088,
+      "x": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164"
+    }
+  ],
+  "retained_later_candidates": {
+    "2/source_predecessor": {
+      "complete": false,
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "operator": "0f1a511cdf98d0df480de397940a5f7c852eecb771cfff064f59437b79a6858b",
+      "rule": "g5t512",
+      "shell_material": {
+        "g5t512": {
+          "g": "211af2b4e0be4581a50c7bb08273563daa9d33ce1c6e8176d11afed761eeff6a",
+          "object": "04bb5b24102e7512f683829eb6caa8b041fdc32e02b4968bc5e09f0a712d1691.npz",
+          "shell_J": 7.8557669626274e-05
+        }
+      },
+      "state": "a52713974fc5443404a23fe2285140dad9fa9bd9509ff52168d3b5397253d234.npz",
+      "x": "56405d8334c0cb39e9e3c4362e64764b57b356bac4d41b5e8a5c84b48e67b00e"
+    }
+  },
+  "source": {
+    "artifact_id": 15882527509,
+    "case": "contact-H060-actual-phase-from-five-through-first-loaded-return",
+    "previous_driver": "contact_H060_phase_event_history_4f20805d.py",
+    "receipt_path": "results/runs/47363289643/extension-1-contact-H060-actual-phase-from-five-through-first-loaded-return/run.json",
+    "receipt_sha256": "61982cfaf5f2c9df9ae80a7910e3a48d291daa1051a6e5bf28419d07fc6113d5",
+    "run": "47363289643",
+    "source_sha": "aa60bb41f4f6badece6933dd76434990928f1afa",
+    "zip_bytes": 160018,
+    "zip_sha256": "fa27889e784da81feac8f8cf32d598001cf15fdac1e72325dfc22c61e759a2fa"
+  },
+  "source_read_count": {
+    "g3t256": 1,
+    "g5t512": 3
+  }
+}

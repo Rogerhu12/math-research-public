@@ -21510,6 +21510,12 @@
       "provenance_file": "results/source_receipts/public_batch_139_inputs_4f20805d.json",
       "provenance_sha256": "26d510a32d9800043b8f1e2a9ba1e832e75e3f4304c424316106974c2a9ee128",
       "provenance_bytes": 6521
+    },
+    "actual_H060_held10_and_two_phase_tails_and_H080_M24_budget_140": {
+      "request_sha256": "7afadac9dc3718f930173c616e2e7a6356f5ac19eadabc65f04d9f58ac15658b",
+      "provenance_file": "results/source_receipts/public_batch_140_inputs_4f20805d.json",
+      "provenance_sha256": "e616dd19ca1f51fa2699826627b323852ee06420eeb5616a98862fbabf05a697",
+      "provenance_bytes": 8045
     }
   }
 }

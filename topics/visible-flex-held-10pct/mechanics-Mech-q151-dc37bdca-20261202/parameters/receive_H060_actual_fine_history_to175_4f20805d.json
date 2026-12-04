@@ -1,0 +1,10 @@
+{
+  "producer": "47360470464/1/H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/15880582071/31eb660a47a473ce8b10ff027da938de4e6f7247aa5bce5bc72ba43a45a46f08",
+  "manifest_sha256": "df96348369b85c52a78d9ffd270ca7516d18c6c7a0ac6c87b97170680ff3db8a",
+  "archive_bytes": 294760492,
+  "source_commit": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd",
+  "step_deg": 2.5,
+  "last_accepted_index": 70,
+  "unfinished_x_sha256": "3e9bd395e970891ca5e3137882751b449b3e299f20b29c620be0110f15ac04d6",
+  "result_stem": "H060_actual_fine_history_to175_and177p5_budget_4f20805d"
+}

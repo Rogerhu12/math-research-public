@@ -1,0 +1,23 @@
+{
+  "coarse": {
+    "manifest": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/run.json",
+    "sha256": "251c8fbeb74f05e46b77702f5657f36c5bf72c6414fd419dbc73d8fe035bccd9",
+    "source_commit": "aa60bb41f4f6badece6933dd76434990928f1afa",
+    "artifact": 15881133290,
+    "zip_bytes": 291082295,
+    "zip_sha256": "3ab40167badc14ed4b31fc4e59ec2e0da1e969237b99a7ec162711c14abf541d"
+  },
+  "fine": {
+    "manifest": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/run.json",
+    "sha256": "df96348369b85c52a78d9ffd270ca7516d18c6c7a0ac6c87b97170680ff3db8a",
+    "source_commit": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd",
+    "artifact": 15880582071,
+    "zip_bytes": 294760492,
+    "zip_sha256": "31eb660a47a473ce8b10ff027da938de4e6f7247aa5bce5bc72ba43a45a46f08"
+  },
+  "first": {
+    "manifest": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/run.json",
+    "sha256": "ed47a3755654d13392e31d6fa2e416609564aa86e31851e82eff1f14a6d99d26",
+    "source_commit": "ca222279b815f65abe86d23bbe06302b993d87ba"
+  }
+}

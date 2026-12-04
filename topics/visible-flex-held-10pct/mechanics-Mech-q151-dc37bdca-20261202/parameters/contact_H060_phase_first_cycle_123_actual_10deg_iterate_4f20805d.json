@@ -1,0 +1,22 @@
+{
+  "artifact_id": 15882527509,
+  "candidate_objects_sha256": "1ad54973dda4ed05e135ad55f135c2a16eedd17c78383ff50720941e92102fe5",
+  "case": "contact-H060-actual-phase-from-five-through-first-loaded-return",
+  "completed_node_objects_sha256": "8de322fc109eca1cdab0856bcf94e3b309b7a86435e5762d83cf8be91947fea5",
+  "last_completed_index": 1,
+  "physical_model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "physical_plan_sha256": "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+  "pointer_sha256": "a03f941013c37685d719e2cf822d14fcfd49f603a6e27d207096fb7be5ab3d6c",
+  "previous_driver": "contact_H060_phase_event_history_4f20805d.py",
+  "previous_driver_sha256": "9f61936feb7c55839d124db9020c195c348f35a62a44fd8da0a19b3fe7a704ce",
+  "receipt_path": "results/runs/47363289643/extension-1-contact-H060-actual-phase-from-five-through-first-loaded-return/run.json",
+  "receipt_sha256": "61982cfaf5f2c9df9ae80a7910e3a48d291daa1051a6e5bf28419d07fc6113d5",
+  "run": "47363289643",
+  "source_sha": "aa60bb41f4f6badece6933dd76434990928f1afa",
+  "successor_implementations": {
+    "contact_H060_first_cycle_from_measured_candidate_4f20805d.py": "5a1ef38dbd0bd772dc538297e157915545c72f5cfacf1128a4946127ec7812af",
+    "contact_H060_measured_chronological_chord_4f20805d.py": "a4e3f197f402a10e1dc5d0282658c397854f2d00f43358cd23fef0392ddc9b19"
+  },
+  "zip_bytes": 160018,
+  "zip_sha256": "fa27889e784da81feac8f8cf32d598001cf15fdac1e72325dfc22c61e759a2fa"
+}

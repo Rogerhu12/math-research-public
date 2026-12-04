@@ -1,0 +1,674 @@
+{
+  "source": "receive_H060_coarse_return150_fine_out175_4f20805d.json",
+  "producers": {
+    "coarse": {
+      "manifest": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/run.json",
+      "sha256": "251c8fbeb74f05e46b77702f5657f36c5bf72c6414fd419dbc73d8fe035bccd9",
+      "source_commit": "aa60bb41f4f6badece6933dd76434990928f1afa",
+      "artifact": 15881133290,
+      "zip_bytes": 291082295,
+      "zip_sha256": "3ab40167badc14ed4b31fc4e59ec2e0da1e969237b99a7ec162711c14abf541d"
+    },
+    "fine": {
+      "manifest": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/run.json",
+      "sha256": "df96348369b85c52a78d9ffd270ca7516d18c6c7a0ac6c87b97170680ff3db8a",
+      "source_commit": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd",
+      "artifact": 15880582071,
+      "zip_bytes": 294760492,
+      "zip_sha256": "31eb660a47a473ce8b10ff027da938de4e6f7247aa5bce5bc72ba43a45a46f08"
+    },
+    "first": {
+      "manifest": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/run.json",
+      "sha256": "ed47a3755654d13392e31d6fa2e416609564aa86e31851e82eff1f14a6d99d26",
+      "source_commit": "ca222279b815f65abe86d23bbe06302b993d87ba"
+    }
+  },
+  "accepted_coarse": 43,
+  "accepted_fine": 71,
+  "coarse_loaded_fields": [
+    {
+      "index": 1,
+      "degree": 5.0,
+      "leg": "out",
+      "x": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+      "G3_ginf": 1.1221285524634097e-06,
+      "G5_ginf": 1.1218346519768126e-06,
+      "B_registered_rms_mm": 3.6066754294636554
+    },
+    {
+      "index": 2,
+      "degree": 10.0,
+      "leg": "out",
+      "x": "1202110e357b45a54fc052d258d28cc103ac95123ee175671a48b80db8ccab7a",
+      "G3_ginf": 4.932838117115634e-07,
+      "G5_ginf": 4.933943471632464e-07,
+      "B_registered_rms_mm": 3.402734758771248
+    },
+    {
+      "index": 3,
+      "degree": 15.0,
+      "leg": "out",
+      "x": "427f3e373a4d39872b879429be254157e321f83a178ce02ea1276dc825f48eba",
+      "G3_ginf": 1.120570676837558e-06,
+      "G5_ginf": 1.1207056917234165e-06,
+      "B_registered_rms_mm": 3.091108956124201
+    },
+    {
+      "index": 4,
+      "degree": 20.0,
+      "leg": "out",
+      "x": "9b355c826f86a964bf5f73f27e8a5769b041cd21e3b230fbd096e90555e52c29",
+      "G3_ginf": 1.9852596428455293e-06,
+      "G5_ginf": 1.9852596544034886e-06,
+      "B_registered_rms_mm": 2.696918514801811
+    },
+    {
+      "index": 5,
+      "degree": 25.0,
+      "leg": "out",
+      "x": "e64f4e2e8dd5c23c44f38761e1bac6f189f75f868f05d7e6ff799140755af7d8",
+      "G3_ginf": 1.47659491119739e-06,
+      "G5_ginf": 1.4765541644263707e-06,
+      "B_registered_rms_mm": 2.238858930759008
+    },
+    {
+      "index": 6,
+      "degree": 30.0,
+      "leg": "out",
+      "x": "1df62ce2ee02c9e7576c358a0e08dad29b302fb629e780b930dbf5ede2f85d96",
+      "G3_ginf": 1.912848556557912e-06,
+      "G5_ginf": 1.912737142093546e-06,
+      "B_registered_rms_mm": 1.729150446235896
+    },
+    {
+      "index": 7,
+      "degree": 35.0,
+      "leg": "out",
+      "x": "bb88e85f57d03a1bd441b1e01abfe3f9af4b0aa4ac0b768df64aed97155c547f",
+      "G3_ginf": 1.389711235663486e-06,
+      "G5_ginf": 1.38970748615333e-06,
+      "B_registered_rms_mm": 1.1781288693951957
+    },
+    {
+      "index": 8,
+      "degree": 40.0,
+      "leg": "out",
+      "x": "c6e3f471453be549bf44136458a96815cc1aea6516e3fe60270dfcb87797b480",
+      "G3_ginf": 7.478008863538177e-07,
+      "G5_ginf": 7.477053493289125e-07,
+      "B_registered_rms_mm": 0.5976945683607305
+    },
+    {
+      "index": 9,
+      "degree": 45.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.842512225702232e-06,
+      "G5_ginf": 1.8426357778742852e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 10,
+      "degree": 50.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425108785230143e-06,
+      "G5_ginf": 1.8426344444722553e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 11,
+      "degree": 55.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425108841578715e-06,
+      "G5_ginf": 1.842634463171005e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 12,
+      "degree": 60.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425109119247633e-06,
+      "G5_ginf": 1.8426345028060056e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 13,
+      "degree": 65.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425109593660404e-06,
+      "G5_ginf": 1.8426345605604313e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 14,
+      "degree": 70.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425110234712531e-06,
+      "G5_ginf": 1.8426346332063776e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 15,
+      "degree": 75.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.842511101172557e-06,
+      "G5_ginf": 1.8426347175640483e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 16,
+      "degree": 80.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.842511189662164e-06,
+      "G5_ginf": 1.8426348107979368e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 17,
+      "degree": 85.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425112865080438e-06,
+      "G5_ginf": 1.842634910478796e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 18,
+      "degree": 90.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425113896412216e-06,
+      "G5_ginf": 1.8426350145551883e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 19,
+      "degree": 95.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425114972184661e-06,
+      "G5_ginf": 1.8426351211899236e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 20,
+      "degree": 100.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425116074279407e-06,
+      "G5_ginf": 1.8426352285631476e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 21,
+      "degree": 105.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425117182714506e-06,
+      "G5_ginf": 1.8426353346623675e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 22,
+      "degree": 110.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425118273549637e-06,
+      "G5_ginf": 1.8426354370875043e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 23,
+      "degree": 115.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425119317067176e-06,
+      "G5_ginf": 1.8426355328999419e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 24,
+      "degree": 120.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425120277545484e-06,
+      "G5_ginf": 1.8426356186335273e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 25,
+      "degree": 125.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425121114553257e-06,
+      "G5_ginf": 1.8426356904670066e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 26,
+      "degree": 130.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425121786604943e-06,
+      "G5_ginf": 1.8426357446062516e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 27,
+      "degree": 135.0,
+      "leg": "out",
+      "x": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "G3_ginf": 1.8425122257023095e-06,
+      "G5_ginf": 1.842635777874444e-06,
+      "B_registered_rms_mm": 0.034731792595361785
+    },
+    {
+      "index": 28,
+      "degree": 140.0,
+      "leg": "out",
+      "x": "5dbb13cb8907d15becd9a9bfa1c0bff3df0603007695b4ef31b1c34c03df1905",
+      "G3_ginf": 1.949693292845453e-06,
+      "G5_ginf": 1.9497101814428607e-06,
+      "B_registered_rms_mm": 0.5976947376627977
+    },
+    {
+      "index": 29,
+      "degree": 145.0,
+      "leg": "out",
+      "x": "433cd8afc3b4293f19648f683de15a610dc93f409373239dc896042de13588e0",
+      "G3_ginf": 1.5014828981947275e-06,
+      "G5_ginf": 1.5014828965960566e-06,
+      "B_registered_rms_mm": 1.1781288411021293
+    },
+    {
+      "index": 30,
+      "degree": 150.0,
+      "leg": "out",
+      "x": "41ea1d448ad187a812cbfd5ce05b9654a424746d5b4d7d68d3a582e43c6726e1",
+      "G3_ginf": 1.4576901887020006e-06,
+      "G5_ginf": 1.4576901865940096e-06,
+      "B_registered_rms_mm": 1.72915023467297
+    },
+    {
+      "index": 31,
+      "degree": 155.0,
+      "leg": "out",
+      "x": "f173f188473272e42c3be966f415a7877822ebefa51d9768748c95be0f932def",
+      "G3_ginf": 9.941364243231091e-07,
+      "G5_ginf": 9.941364180399547e-07,
+      "B_registered_rms_mm": 2.2388589415688083
+    },
+    {
+      "index": 32,
+      "degree": 160.0,
+      "leg": "out",
+      "x": "faafd5fd63fd5a83a534adc70f0e8ac3dc8629688969aba21e7421ee51c428b7",
+      "G3_ginf": 1.3628363839014235e-06,
+      "G5_ginf": 1.3602134078352634e-06,
+      "B_registered_rms_mm": 2.6969188839020237
+    },
+    {
+      "index": 33,
+      "degree": 165.0,
+      "leg": "out",
+      "x": "1c86fc9b241d0771f343f9fc05d14f2ce67d8b56b8215d310e8bec9abab8ed0b",
+      "G3_ginf": 1.4651825409894386e-06,
+      "G5_ginf": 1.4632703115257991e-06,
+      "B_registered_rms_mm": 3.0911084689101367
+    },
+    {
+      "index": 34,
+      "degree": 170.0,
+      "leg": "out",
+      "x": "77e8201ef0e50de3af1da9503bf8c4f4afad3ee18b71634784d7d5cfb02247bb",
+      "G3_ginf": 1.1692856744641208e-06,
+      "G5_ginf": 1.1703191017668217e-06,
+      "B_registered_rms_mm": 3.40273446761262
+    },
+    {
+      "index": 35,
+      "degree": 175.0,
+      "leg": "out",
+      "x": "6885195aa361a890f466802d7e9debc34f5afb32fc5179e2c0a11d5b8b0b8f5d",
+      "G3_ginf": 1.0142215923775935e-06,
+      "G5_ginf": 1.0142182796616076e-06,
+      "B_registered_rms_mm": 3.6066749657951567
+    },
+    {
+      "index": 36,
+      "degree": 180.0,
+      "leg": "out",
+      "x": "acd530eac3eeef6469f7e5dc6d2fb2304b283abe59106796368b0ba2d93e4f42",
+      "G3_ginf": 2.80778265299775e-08,
+      "G5_ginf": 2.8077828839663827e-08,
+      "B_registered_rms_mm": 3.678292933135855
+    },
+    {
+      "index": 37,
+      "degree": 175.0,
+      "leg": "return",
+      "x": "a45ed24338c5b9fa9eafb3725def1bfb379ce215559b5f710a51414014ee1a50",
+      "G3_ginf": 1.1221275337507525e-06,
+      "G5_ginf": 1.1218336320787523e-06,
+      "B_registered_rms_mm": 3.60667542946338
+    },
+    {
+      "index": 38,
+      "degree": 170.0,
+      "leg": "return",
+      "x": "ef06847db17549c12dc7608e5b3313db15e34b05bb9f9845da4f8cf3a4170745",
+      "G3_ginf": 8.112110393150796e-07,
+      "G5_ginf": 8.11321640762251e-07,
+      "B_registered_rms_mm": 3.402734640779851
+    },
+    {
+      "index": 39,
+      "degree": 165.0,
+      "leg": "return",
+      "x": "d61a46194ed9b04dc5ff018a9a98a155f5e5e5c22dc8c81061d4b544b144f2f4",
+      "G3_ginf": 1.1576041937481986e-06,
+      "G5_ginf": 1.1577391302704066e-06,
+      "B_registered_rms_mm": 3.091109094891149
+    },
+    {
+      "index": 40,
+      "degree": 160.0,
+      "leg": "return",
+      "x": "046c9154273b8196eecbc29a849d4e1d5994e108729f33f60102e7718eead596",
+      "G3_ginf": 5.874455787949453e-07,
+      "G5_ginf": 5.874455830762446e-07,
+      "B_registered_rms_mm": 2.6969187660666125
+    },
+    {
+      "index": 41,
+      "degree": 155.0,
+      "leg": "return",
+      "x": "2d8205622920d1ab4fb0af82f8c450ad0afba6bee43dce7d64f98f0a27f92fc3",
+      "G3_ginf": 1.5214142308776817e-06,
+      "G5_ginf": 1.5214142533863085e-06,
+      "B_registered_rms_mm": 2.238858489203403
+    },
+    {
+      "index": 42,
+      "degree": 150.0,
+      "leg": "return",
+      "x": "8009d4d7aee765749a3a9ba21db1712948534378f04dc3ce64aa8fb722d442bf",
+      "G3_ginf": 4.292902289036268e-07,
+      "G5_ginf": 4.292311377496986e-07,
+      "B_registered_rms_mm": 1.7291505304200518
+    }
+  ],
+  "coarse_source_exceptions": [
+    {
+      "index": 36,
+      "degree": 180.0,
+      "quantity": "quadrature_exterior_abs",
+      "coarse": 3.5254865016962194e-10,
+      "fine": 3.69196210725724e-10,
+      "absolute_difference": 1.6647560556102077e-11,
+      "relative_to_abs_fine": 0.045091363541836446,
+      "passes_fine_2pct": false,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 0.045091363541836446
+    },
+    {
+      "index": 36,
+      "degree": 180.0,
+      "quantity": "quadrature_interior_abs",
+      "coarse": 3.6135113128975683e-10,
+      "fine": 3.789974413338488e-10,
+      "absolute_difference": 1.7646310044091972e-11,
+      "relative_to_abs_fine": 0.04656049914740138,
+      "passes_fine_2pct": false,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 0.04656049914740138
+    },
+    {
+      "index": 36,
+      "degree": 180.0,
+      "quantity": "maximum_surface_abs",
+      "coarse": 3.6135113128975683e-10,
+      "fine": 3.789974413338488e-10,
+      "absolute_difference": 1.7646310044091972e-11,
+      "relative_to_abs_fine": 0.04656049914740138,
+      "passes_fine_2pct": false
+    },
+    {
+      "index": 36,
+      "degree": 180.0,
+      "quantity": "torque_Nm",
+      "coarse": 8.485149170954851e-17,
+      "fine": 8.743647832678552e-17,
+      "absolute_difference": 2.584986617237011e-18,
+      "relative_to_abs_fine": 0.029564166657946464,
+      "passes_fine_2pct": false
+    },
+    {
+      "index": 36,
+      "degree": 180.0,
+      "quantity": "S_constraint_reaction_N",
+      "coarse": 4.725827762589827e-15,
+      "fine": 4.86979909083517e-15,
+      "absolute_difference": 1.4397132824534261e-16,
+      "relative_to_abs_fine": 0.029564120728572306,
+      "passes_fine_2pct": false
+    }
+  ],
+  "coarse_source_comparisons": 420,
+  "common_counts": {
+    "total": 315,
+    "passed": 282,
+    "relative_failed": 31,
+    "undefined": 2,
+    "other_count": 277,
+    "largest_other": {
+      "axis": "out_5_vs_2p5",
+      "degree": 155.0,
+      "quantity": "torque_Nm",
+      "first": -0.08245463803660907,
+      "second": -0.08245427802665224,
+      "absolute_difference": 3.6000995683183046e-07,
+      "relative_to_second": 4.366176812747812e-06,
+      "passes_2pct": true,
+      "first_x": "f173f188473272e42c3be966f415a7877822ebefa51d9768748c95be0f932def",
+      "second_x": "4f2bbc76a16920bd279ea9f0a1d1320f221207a28d6f0df29640fb9d4f3355b5"
+    },
+    "amplitude_maximum_absolute_exception_mm": 4.440892098500626e-15,
+    "torque_maximum_absolute_exception_Nm": 3.999732837214401e-17
+  },
+  "confirmed_boundary": {
+    "count": 19,
+    "first": {
+      "degree": 45.0,
+      "document": "points/cycle_009/point_result.json",
+      "index": 9,
+      "sha256": "bdece86196db6ae95a89bcaf624a50e0c79e1482cc20e0b378ef3de281404a34",
+      "x_sha256": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf"
+    },
+    "last": {
+      "degree": 135.0,
+      "document": "points/cycle_027/point_result.json",
+      "index": 27,
+      "sha256": "e691214e74bf095f14b333d0075bfb7a2afb6236eac2a30011566fa108c56adf",
+      "x_sha256": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf"
+    },
+    "source": {
+      "accepted_source_gradients_recomputed": 0,
+      "accepted_tangents_recomputed": 0,
+      "producer": {
+        "actual_corrected_field": {
+          "iteration": 14,
+          "member": "event/states/67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf.npz",
+          "npz_sha256": "a0ae55d0beac0e94b46914b887035b93eeeb8d8fa48b96feb636558c3fe9af10",
+          "x_sha256": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf"
+        },
+        "actual_previous_parent": {
+          "degree": 40.0,
+          "document_sha256": "57c9b5c9e7b1e9fffd5a82536e35b2a8b6e8c99944420a44f2b6bf0f4631e691",
+          "field": {
+            "iteration": 44,
+            "member": "points/cycle_008/states/c6e3f471453be549bf44136458a96815cc1aea6516e3fe60270dfcb87797b480.npz",
+            "npz_sha256": "56d8f146dede7dac924eb70288d10fc208028354f9cb27f37c84b3b67711a02f",
+            "x_sha256": "c6e3f471453be549bf44136458a96815cc1aea6516e3fe60270dfcb87797b480"
+          },
+          "index": 8,
+          "node_contract": "1a61edf401d65c618cd76f2c32d0fd1898699298d3dbe9824719e9309d4ce9e7"
+        },
+        "document_sha256": "f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f",
+        "entry_sha256": "a9df640e9397e30fb973710733275257d61fa5c44d91003e5a234c5445a471eb",
+        "event_contract": "29186859dfaa703359a5426e8ab7c9e211103fb2ca26e052400dd44cf970309c",
+        "manifest_sha256": "41bedc89f99a21c71bbd170c00d06b49e1804cdff0f758a8b153ba6ce65e25b5",
+        "parameter_sha256": "663a3a44a788a72548fcb20513a1df9a19c1c3096f2c9176e841692ccb5bc951",
+        "producer": "47350839421/1/H060-outgoing45-actual-zero-face-and-one-sided-KKT/15853506774/80d7a9a31649607f37bf6160649ed9a81c078eb827e9e01b2860a9c056ce1817",
+        "source_commit": "eee8f81fe52866a9e148b4eec0503c0db5d3f720"
+      },
+      "six_jet_replay": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_members": {
+        "boundary_event.json": "f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f",
+        "boundary_identity.json": "f4073dc957f78656f60c35878705bd50d15a9b1ccf84356b8130b570c59d08f4",
+        "event/forces/G3/67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf/G3_force.npz": "55e5c345a7b32fe7ca30d7578b9b66c6609102c69645be83af09fb1c38ec5b4b",
+        "event/forces/G5/67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf/G5_force.npz": "f8a7d38b0292b040e225e2dddb34fea0677cdac52175210af892819d2ef25f66",
+        "event/progress.json": "c1f9f9b145622180d49e0471867f24bc8822a3ab0837f5071051321a01829f90",
+        "event/states/67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf-witness.npz": "a92ea4f6e3d37e469b6da69983ae8225261431c94150a2314cdd0b6bd5f61af6",
+        "event/states/67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf.npz": "a0ae55d0beac0e94b46914b887035b93eeeb8d8fa48b96feb636558c3fe9af10",
+        "tangents/G3/tangent.json": "0294e4564276f9f4f55c2184d87b587e6f4661aa034c7332f5eb5d44d1faa645",
+        "tangents/G5/tangent.json": "d6baf2c8a6dc7ae9bad1777b4357ca4b69ed1cb9138a16dec5de85e209e97c5b"
+      }
+    },
+    "next_evaluated_control": {
+      "accepted": false,
+      "degree": 140.0,
+      "equality_rows": {
+        "CS_offset_error_mm": 1.7763568394002505e-15,
+        "CS_row_relation": [
+          [
+            -0.9848077530122078,
+            -0.17364817766692997
+          ],
+          [
+            0.17364817766692991,
+            -0.9848077530122079
+          ]
+        ],
+        "CS_row_relative_error": 2.937296429773239e-16,
+        "fixed_S_row_relative_error": 0.17365463576652207,
+        "same_fixed_S_linear_span": false
+      },
+      "index": 28,
+      "sources": {
+        "G3": {
+          "basis_for_local_classification": "same_fixed_S_linear_span_and_positive_measured_quadratic_form",
+          "classification_resolution": "the original finite stationarity and tangent-sign thresholds",
+          "radial": {
+            "fixed_CS_component_l2": 8.153894669109155e-06,
+            "mm_per_natural_unit": 0.864646527649553,
+            "normalized_radial_derivative": -1.3148680123031675,
+            "phase_projected_KKT_inf": 1.3148680123031675,
+            "positive_radial_is_feasible": true,
+            "radial_force_N": -1.520700043609141
+          },
+          "retained_normalized_radial_derivative": -1.140503284243095,
+          "source_stationarity": false,
+          "strictly_positive_normalized_inward_slope": false,
+          "tangent_reuse_valid_on_measured_current_rows": false,
+          "unchanged_field_tangent_document": {
+            "classification": "positive",
+            "dimension": 3002,
+            "document": "tangents/G3/tangent.json",
+            "lambda_min": 0.009647952630387896,
+            "released_C": {
+              "estimated_minimum_positive_C_mm": 1.5922072394690486e-14,
+              "face_projection_l2": 8.153894669062106e-06,
+              "fixed_face_residual_force_allowance_N": 8.211902190251548e-05,
+              "linearized_force_and_quadratic_estimates": true,
+              "local_quadratic_energy_change_J": -1.2782717775030043e-31,
+              "relaxed_force_N": -1.6056600495413752e-14,
+              "relaxed_stiffness_N_per_mm": 1.0084491577094026,
+              "section_solve_residual": 3.6967019754460684e-11,
+              "unrelaxed_force_N": -1.390854040501932e-06
+            },
+            "sha256": "0294e4564276f9f4f55c2184d87b587e6f4661aa034c7332f5eb5d44d1faa645"
+          }
+        },
+        "G5": {
+          "basis_for_local_classification": "same_fixed_S_linear_span_and_positive_measured_quadratic_form",
+          "classification_resolution": "the original finite stationarity and tangent-sign thresholds",
+          "radial": {
+            "fixed_CS_component_l2": 8.15409339810503e-06,
+            "mm_per_natural_unit": 0.864646527649553,
+            "normalized_radial_derivative": -1.314868013698241,
+            "phase_projected_KKT_inf": 1.314868013698241,
+            "positive_radial_is_feasible": true,
+            "radial_force_N": -1.5207000452226018
+          },
+          "retained_normalized_radial_derivative": -1.1405032854662833,
+          "source_stationarity": false,
+          "strictly_positive_normalized_inward_slope": false,
+          "tangent_reuse_valid_on_measured_current_rows": false,
+          "unchanged_field_tangent_document": {
+            "classification": "positive",
+            "dimension": 3002,
+            "document": "tangents/G5/tangent.json",
+            "lambda_min": 0.009647952631601888,
+            "released_C": {
+              "estimated_minimum_positive_C_mm": 2.2555122428904187e-14,
+              "face_projection_l2": 8.15409339769405e-06,
+              "fixed_face_residual_force_allowance_N": 8.212102332645659e-05,
+              "linearized_force_and_quadratic_estimates": true,
+              "local_quadratic_energy_change_J": -2.565159589120865e-31,
+              "relaxed_force_N": -2.2745694218299926e-14,
+              "relaxed_stiffness_N_per_mm": 1.008449157835274,
+              "section_solve_residual": 5.095121698175532e-11,
+              "unrelaxed_force_N": -1.3908540367410516e-06
+            },
+            "sha256": "d6baf2c8a6dc7ae9bad1777b4357ca4b69ed1cb9138a16dec5de85e209e97c5b"
+          }
+        }
+      }
+    }
+  },
+  "trapezoidal_drive_work_J": {
+    "coarse_out_to175": 0.0015727282546178693,
+    "fine_out_to175": 0.001595755111102539,
+    "coarse_out_to180": 1.8875233876240374e-08,
+    "coarse_return180_to150": 0.03373550576490943,
+    "full_cycle_work": null
+  },
+  "coarse_return_pending": {
+    "index": 43,
+    "degree": 145,
+    "leg": "return",
+    "x": {
+      "member": "points/cycle_043/states/194fa8e24dd69a002e38103707b986e029f4e23070a9d4163e308951062e26bf.npz",
+      "x_sha256": "194fa8e24dd69a002e38103707b986e029f4e23070a9d4163e308951062e26bf",
+      "npz_sha256": "b952ef3e25c17ea887899061ac1866030e8735e422791b8d3674864cae97d61b",
+      "iteration": 1
+    },
+    "last_iteration": {
+      "iteration": 1,
+      "U_J": 0.04068684371582355,
+      "full_inf": 0.41650666398501063,
+      "retained_L1_inf": 0.38460819455534045
+    },
+    "cache_sha256": "cf675a3a680536b4fadbf2f6485d8fb1a85db66411f439c9639278b80e322ed5",
+    "cache_contents": {
+      "energy_N_mm": "ce799491b895c1531a017f4dab8e3ef2bcfe9565ea7f0606d863704372c02f6d",
+      "gradient": "e4158477c031addff39b43a2db487204b85f1c3c8d89e6f2d732c299d3b4b4f8",
+      "inverse": "0dbc726a8917375104e41ee048fa7446793934c71806610f0f749d3d6fde3ed8"
+    }
+  }
+}

@@ -722,13 +722,13 @@ F5保留2970个原位移和39个材料相位方向。首5°的定方位自由幅
 | 35° | 5°、2.5° | 2.966713 | 0.03938354 | 0.0500356 | 0.49942 |
 | 40° | 5°、2.5° | 1.507376 | 0.04273290 | 0.0261603 | 0.51774 |
 
-两步长从A到40°的八个非零共同角，九项读数共72个相邻差均<2%，最大为35°驱动矩的0.000328%。粗／细步的0–40°驱动功为.04227445／.04261853 J，差.807%；细步功比同段能量增量.04273290 J低.268%。细步42.5°第5次迭代余力.236。H150/.4早期去程15°幅比.849714；其后已续至40°，见本节逐厚度表。
+0–40°八个共同角的72项均过2%，35°矩差最大，为.000328%。粗／细步的0–40°驱动功为.04227445／.04261853 J，差.807%；细步功比同段能量增量.04273290 J低.268%。细步已逐点从A算至175°。70个加载点的双源驻点余力最大5.21×10⁻⁶；700项源比较中697项相对差≤2%，另3项瓣幅均为零且绝对差为零。42.5°和137.5°的瓣幅均约.75678 mm。45°–135°的37个场均在数值零幅内，最大绝对矩2.49×10⁻¹⁷ N·m；与B的配准RMS均为.0347318 mm。175°恢复至初始瓣幅的98.18%，177.5°第1步余力9.57，返程尚待完成。[逐点数值、前驱和余力](results/source_receipts/H060_actual_fine_history_to175_and177p5_budget_4f20805d.csv)。
 
-**45°零幅事件。** 5°步长的去程从40°实场进入45°，首次线搜索在幅值下界停住，余力4.85×10⁻⁵。从该场固定 $C=S=0$ 校正14步，G5测得总能.04388277 J、中面／外面／内面绝对应变峰.09809%／.52384%／.45351%。同参考形B作刚体配准后的面积加权RMS为.0347318 mm，舍入尺度为1.38×10⁻⁷ mm。随后保持 $S=0$、允许 $C\geq0$，G3和G5的单边驻点余力均为1.843×10⁻⁶，3002个允许方向的最低切线值均为+.00964795。径向松弛刚度为1.00845 N/mm；当场径向反力−1.39×10⁻⁶ N，小于余力给出的8.21×10⁻⁵ N分辨尺度。极小点恰在零幅还是位于很小的正幅，目前不可分。G5的 $S$ 约束反力为+8.75737 N，若同时解除方位约束，存在一阶降能方向。两条角步各自进入、离开零幅区的角度和返程仍待实算。[45°场、两套单边余力及切线](results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json)。
+**45°零幅事件。** 5°步长的去程从40°实场进入45°，首次线搜索在幅值下界停住，余力4.85×10⁻⁵。从该场固定 $C=S=0$ 校正14步，G5测得总能.04388277 J、中面／外面／内面绝对应变峰.09809%／.52384%／.45351%。同参考形B作刚体配准后的面积加权RMS为.0347318 mm，舍入尺度为1.38×10⁻⁷ mm。随后保持 $S=0$、允许 $C\geq0$，G3和G5的单边驻点余力均为1.843×10⁻⁶，3002个允许方向的最低切线值均为+.00964795。径向松弛刚度为1.00845 N/mm；当场径向反力−1.39×10⁻⁶ N，小于余力给出的8.21×10⁻⁵ N分辨尺度。极小点恰在零幅还是位于很小的正幅，目前不可分。G5的 $S$ 约束反力为+8.75737 N，若同时解除方位约束，存在一阶降能方向。5°步在45°–135°有19个同场单边驻点。140°沿正幅方向的反力为−1.52070 N，求解得瓣幅1.50738 mm。去程已至180°（能量6.89×10⁻¹⁸ J，五项近零源读数相对差越线），回程已至150°；返145°尚在迭代。去程至175°的35个共同角、九量315项中282项≤2%；31项越线、2项分母为零，均为零幅区的瓣幅或矩，绝对差≤4.45×10⁻¹⁵ mm和4.00×10⁻¹⁷ N·m。除这两种平台读数，其余277项最大差.000437%。[共同角与回程数表](results/source_receipts/H060_actual_coarse_return150_and_fine_out175_4f20805d.csv)。[45°场、两套单边余力及切线](results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json)。
 
-![H150、0.6 mm在固定F5位移空间中按2.5°步长去程0至40°的瓣幅](results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/output/phase_history_figures/amplitude_vs_orientation.png)
+![H150、0.6 mm在固定F5位移空间中按2.5°步长去程0至175°的瓣幅](results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/amplitude_vs_orientation.png)
 
-同一细步历程的[膜能、弯能和总能](results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/output/phase_history_figures/energies_vs_orientation.png)及[驱动矩和应变](results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/output/phase_history_figures/torque_and_strains_vs_orientation.png)仅绘已接受场。
+同一细步历程的[膜能、弯能和总能](results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/energies_vs_orientation.png)及[驱动矩和应变](results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/torque_and_strains_vs_orientation.png)仅绘已接受场。
 
 ### 11.7 极片整体规范下的幅值路径与方位响应（c813950b）
 

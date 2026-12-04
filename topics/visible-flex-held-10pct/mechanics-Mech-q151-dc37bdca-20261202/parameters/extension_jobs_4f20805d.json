@@ -1,54 +1,62 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 139: continue H040 phase loading and unloading from its actual qualified zero-face event and exact accepted H040 parent. Resolve two actual H020 held iterations with their own measured current tangent. At 30 degrees examine the force minimum and flanks at the same fixed positive thickness instead of interpreting thickness-scaled positive forces as a fold.",
+  "purpose": "Extension 140: prioritize the actual H060 held first cycle at its saved 10-degree iterate. Complete the actual H060 free-orientation fine and coarse return histories from their current states, preserving every accepted predecessor. Continue the measured H080 M24 held return state without repeating its natural blocks.",
   "jobs": [
     {
-      "name": "contact-H020-fixed-sync-out270-current-632-G5-Newton",
-      "script": "contact_H020_sync_captured_force_Newton_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_fixed_sync_out270_actual_639_G5_Newton_4f20805d.json",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
         "--plan-sha256",
-        "ff007e9e12b68609fa82b16ef400002ddacb7f05893228c42a09331045090e5f",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--through-index",
+        "144",
+        "--release-action",
+        "register",
         "--kernel-cache-mib",
-        "7000",
+        "14000",
         "--tile-rings",
         "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_phase_first_cycle_123_actual_10deg_iterate_4f20805d.json",
+        "--resume-sha256",
+        "e17c9f35867e4cca1b97ac1c2113a49774b4b5cd36ff2f4f79e1fe62385c22f9"
+      ],
+      "name": "contact-H060-fixed-free-from-measured-10deg-iterate-through-return",
+      "script": "contact_H060_first_cycle_from_measured_candidate_4f20805d.py"
+    },
+    {
+      "name": "contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget",
+      "script": "contact_H080_sync_return310_M24_measured_budget_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_return310_M24_actual_G5_budget_4f20805d.json",
+        "--plan-sha256",
+        "476c3af0374da1890970465c908c6df6238592ec872973341bd48c9deacb63df",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "contact-H020-soft-sync-out65-current-634-G5-Newton",
-      "script": "contact_H020_sync_captured_force_Newton_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_soft_sync_out65_actual_639_G5_Newton_4f20805d.json",
-        "--plan-sha256",
-        "82cd8f8c66a393814d4cc517feefbeae57cbc7a3c446d6e70c6829e01205cfd4",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "7000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail",
-      "script": "amplitude_H040_actual_zero_face_history_4f20805d.py",
+      "name": "H060-actual-step2p5-out177p5-from-saved-iteration1",
+      "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -57,20 +65,20 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H040_actual_zero_face_history_step5_4f20805d.json",
+        "parameters/amplitude_H060_actual_iteration_cached_history_step2p5_4f20805d.json",
         "--plan-sha",
-        "2e5b5d3d2ff65e6b99699f720540f8f0c4dc438354b0c519f40534eb4f0de006",
+        "84c7410a8b99ebe028776d70e7c1eea563380f7d3f54c15430b32038256d7f3f",
         "--minutes",
         "270",
         "--max-steps",
-        "65",
+        "145",
         "--resume",
-        "47341293163/1/H040-actual-history-from-saved20-material-increment/15863211319/4ca1bf798d976b938db5545b420a1dac66bc8ab4336f3a0ae9ded67ab107c764"
+        "47360470464/1/H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/15880582071/31eb660a47a473ce8b10ff027da938de4e6f7247aa5bce5bc72ba43a45a46f08"
       ]
     },
     {
-      "name": "fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks",
-      "script": "fold_a30_actual_wall_local_force_minimum_and_flanks_4f20805d.py",
+      "name": "H060-step5-return145-from-actual-iteration1",
+      "script": "amplitude_actual_zero_face_history_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -78,12 +86,16 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a30_actual_positive_wall_force_minimum_4f20805d.json",
-        "--request-sha",
-        "398ce948c6cabd2639116172772f65b55bb0d2f5fe14c1fdc949983e0654eed3",
+        "--plan",
+        "parameters/amplitude_H060_actual_zero_face_history_step5_4f20805d.json",
+        "--plan-sha",
+        "5fc514d4f08bd8f07980e1397f89785e83a52677c745746a8cb83c4a74bd701d",
         "--minutes",
-        "270"
+        "270",
+        "--max-steps",
+        "80",
+        "--resume",
+        "47363289643/1/H060-actual-zero-face-original-step5-history-continuation/15881133290/3ab40167badc14ed4b31fc4e59ec2e0da1e969237b99a7ec162711c14abf541d"
       ]
     }
   ]

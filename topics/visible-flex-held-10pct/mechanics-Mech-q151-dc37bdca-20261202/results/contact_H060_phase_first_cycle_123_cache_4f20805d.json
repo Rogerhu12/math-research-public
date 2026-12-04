@@ -1,0 +1,32 @@
+{
+  "source": "47363289643",
+  "owner_sha256": "6ccc59862a07fd4dd6029cc37322afb894077293df5816ab6951e1f1b90e6973",
+  "measured": {
+    "g3t256": {
+      "budget_bytes": 1179648000,
+      "compressed_bytes": 1179020388,
+      "source_bytes": 2068246656,
+      "hits": 0,
+      "misses": 1308,
+      "stored": 450,
+      "fallbacks": 0,
+      "free_reserve_bytes": 2147483648,
+      "bytes_read": 0
+    },
+    "g5t512": {
+      "budget_bytes": 6684672000,
+      "compressed_bytes": 6684625790,
+      "source_bytes": 11902762368,
+      "hits": 26199,
+      "misses": 19502,
+      "stored": 1310,
+      "fallbacks": 0,
+      "free_reserve_bytes": 2147483648,
+      "bytes_read": 133688679000
+    }
+  },
+  "successor_disk_mib": 14000,
+  "physical_quantity_or_stopping_gate_changed": false,
+  "reserve_bytes": 2147483648,
+  "scope": "The existing codec and per-write free-disk reserve remain in force. This concerns packed disk files only. The field cache in RAM is unchanged."
+}
