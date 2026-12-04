@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "name": "H010-actual-30deg-iteration65-signed-G3-force-continue",
+      "script": "amplitude_actual_history_from_archived_force_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_actual_30deg_saved_force_history_4f20805d.json",
+        "--plan-sha",
+        "7c31157c73b9ff0eef853aadd9a77b4e618bedd3e2fb3069bca2b8afbdd7fbb7",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47339909482/1/H010-actual-phase-history-saved-prefix-material-increment/15861747021/dbdf4eff952d63fb7dff4a5150d328a829e079f8adf4d81f333d644c13f0fada"
+      ]
+    }
+  ]
+}

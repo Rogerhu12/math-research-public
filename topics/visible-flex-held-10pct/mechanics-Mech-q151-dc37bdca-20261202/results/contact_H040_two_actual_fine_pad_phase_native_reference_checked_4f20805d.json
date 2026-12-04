@@ -1,0 +1,108 @@
+{
+  "source": "e59adf87c859c816989639d5042ddc4c85f8c8510735e0bcea91b0c1e30dca02",
+  "geometry_owner": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+  "independent_reference": "ca02442d6fb343343b2fb5e7e77d323b2c30bf93030bd47185308a64f5ebdf7f",
+  "other_native_y0": "ff714c32663aa5316040a72c3895ad474207862c56c9dee69f79d29407317baa",
+  "local_native_y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368",
+  "original_six_rows_sha256": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+  "current_old_six_rows_sha256": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+  "current_six_rows_sha256": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+  "current_W_sha256": "efe429bcc9bff85b37a21bba7d75f6e7cfc55f5e890823544db00a7147dbca00",
+  "retained_W": true,
+  "expected_old_H0_sha256": "8990f6ba67b36e15e83bbaa2dec25b8af8827dba351c5af75d2608bb3a4702eb",
+  "other_H0_sha256": "68763836544a4b93832c8e8397d3168e0b4aa170121770aabfc9c132fe47753c",
+  "actual_H0_sha256": "6274fb20c9f13915d03468de2e33dd2a7efb6161c0e2dd94e0bc149b97cfed1d",
+  "other_border_column_relative_l2": [
+    7.420186522444406e-13,
+    3.8876860705389925e-12,
+    9.943459452164166e-12,
+    1.2332296647313505e-11,
+    1.383241417018452e-11,
+    1.4217083103815492e-11,
+    1.320213026548954e-11,
+    1.1552566533096947e-11,
+    8.939979499993668e-12,
+    9.859664227291133e-12,
+    8.317778736126274e-12,
+    4.01184989264371e-11
+  ],
+  "whole_matrix_relative_l2": 2.191299502588833e-15,
+  "source_dimensions": [
+    627,
+    639
+  ],
+  "allowed_including_two_springs": [
+    623,
+    635
+  ],
+  "fields": {
+    "force_candidate": {
+      "original_control": {
+        "index": 59,
+        "theta_deg": 295,
+        "direction": "increasing",
+        "x_sha256": "bcd7139d702a68550994c417cf537c2dcaa949815d28306b0df7271e9973e792",
+        "finger_travel_mm": [
+          2.533480745149766,
+          2.5335065249071094
+        ],
+        "finger_force_N": [
+          2.5334795536089127,
+          2.5335090535112306
+        ],
+        "amplitude_ratio": 1.177824747555822,
+        "total_potential_J": 0.0277191938454575,
+        "torque_Nm": -0.07312564202589511
+      },
+      "x_sha256": "5530ed2eb8df9879daf6f2b74cf1f557f5c1d219d377fc5e18c0516d1f28ab3e",
+      "d_sha256": "24750aa0a25005b8f8b8acd64e2be7ca4ee75307e483102039faac232c2b7901",
+      "travel_mm": [
+        2.5283538093328235,
+        2.528353807626538
+      ],
+      "prior_G5_projected_inf": 5.272674844283116e-06,
+      "prior_spectrum": {
+        "dimension": 623,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.008439107580005649,
+        "tolerance": 0.0002,
+        "projected_inf": 5.272674845180347e-06
+      }
+    },
+    "surface_candidate": {
+      "original_control": {
+        "index": 89,
+        "theta_deg": 275,
+        "direction": "decreasing",
+        "x_sha256": "e3bea8eb111117271f95f41542c1212a73b077ff49c94d6be0ef3a29a89c993c",
+        "finger_travel_mm": [
+          2.2555183559103877,
+          2.255523150983311
+        ],
+        "finger_force_N": [
+          2.2555165260980785,
+          2.2555265107993714
+        ],
+        "amplitude_ratio": 0.8024149293629984,
+        "total_potential_J": 0.043208696906935296,
+        "torque_Nm": -0.018983513349827896
+      },
+      "x_sha256": "39e43076f505521fcc21102e1309d9d279eebf3924ab1d18385314dc0a3d902f",
+      "d_sha256": "572f8e6eac857b3821b19f5f33a5d81ddc4feb3335834c82359dfb95566bf2f4",
+      "travel_mm": [
+        2.2413254808419456,
+        2.241325480841951
+      ],
+      "prior_G5_projected_inf": 1.1730675904186947e-05,
+      "prior_spectrum": {
+        "dimension": 623,
+        "classification": "inconclusive_active_set_switch_at_probe",
+        "active_side_lowest": 0.0009483608928962009,
+        "tolerance": 0.0002,
+        "projected_inf": 1.1730675905319288e-05
+      }
+    }
+  },
+  "physical_equilibrium_solves": 0,
+  "source_tiles_integrated": 0
+}

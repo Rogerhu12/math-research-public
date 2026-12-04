@@ -1,0 +1,18 @@
+{
+  "name": "H010-five-degree-two-measured-spaces-physical-chord-work",
+  "script": "amplitude_H010_common_field_chord_work_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--plan",
+    "parameters/amplitude_H010_two_spaces_actual_chord_work_4f20805d.json",
+    "--plan-sha",
+    "6a2cacc843f8fdb844cf687929de52607d8fdac7e18d62259d153bdd0bbc4b77",
+    "--out",
+    "{out}",
+    "--minutes",
+    "264"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "run": 47377566574,
+  "job": 145196713568,
+  "case": "H010-two-measured-shoulders-full-gauge-metric-resume",
+  "source_sha": "ddf2bcc5393eb1f055bf5acc6006cc83836a09b3",
+  "directory": "results/runs/47377566574/extension-1-H010-two-measured-shoulders-full-gauge-metric-resume",
+  "artifact": 15864980244,
+  "zip_bytes": 161331001,
+  "zip_sha256": "fd20a6b14a60ff7acf2f9f38ccfca668428b0d91520ff40de760cc867d18da50",
+  "run_sha256": "939c48b2908dbccbdcecd9054f93e63d956638f8efbf01978a121bc8e733b51c",
+  "driver_sha256": "47d5a35175028ab664304969f638b2d9409f15f7e26a130dd5f70c79fa9371f0",
+  "original_reference": "47370170054/1/H010-two-3975-to-4239-shoulders-joint-source-knot-assignment/15860015505/c913bdf92a11d0235d9cf92b266ccd7519108d8dcad113d6f69f62fc769b2e17",
+  "original_reference_matrix_sha256": "66a4f4c47d81e38d20ec1f43efc985e6f7bfb8ab272649be7f074941cb5a39f2"
+}

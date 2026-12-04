@@ -1,10 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 129: continue only the five remaining measured outer-thickness anchors in their adjacent wide shoulder spaces and the actual H020 fixed-finger free-end outgoing 90-degree G5 budget field; reuse all accepted source states and natural matrix blocks.",
+  "purpose": "Extension 130: continue the actual H010 30-degree field from its archived signed gradient, read the feasible physical chord between the two qualified first-phase fields, and measure the two original H040 fine-finger extrema in the added phase directions. D150 control reconstruction is handled separately after executor recovery.",
   "jobs": [
     {
-      "name": "H150-four-measured-L3-to-wide-shoulder-actual-corrections",
-      "script": "amplitude_remaining_five_wide_anchors_4f20805d.py",
+      "name": "H010-actual-30deg-iteration65-signed-G3-force-continue",
+      "script": "amplitude_actual_history_from_archived_force_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,55 +13,53 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H150_remaining_wide_actual_anchors_4f20805d.json",
+        "parameters/amplitude_H010_actual_30deg_saved_force_history_4f20805d.json",
         "--plan-sha",
-        "05fa36bfa5d4820492888eac5cc510ed160504688dcfd36e45a710bc25f8d620",
-        "--minutes",
-        "266",
-        "--max-steps",
-        "75"
-      ]
-    },
-    {
-      "name": "D150-one-measured-L3-to-wide-shoulder-actual-corrections",
-      "script": "amplitude_remaining_five_wide_anchors_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_D150_remaining_wide_actual_anchors_4f20805d.json",
-        "--plan-sha",
-        "9fd182ce6595da9a072b7c7d7bd382ac35ed4a613ef65a9d1c4d782063ef85e9",
-        "--minutes",
-        "266",
-        "--max-steps",
-        "75"
-      ]
-    },
-    {
-      "name": "contact-H020-fixed-out90-K24-12phase-from-actual-G5-budget",
-      "script": "contact_H020_fixed90_last_G5_secants_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_fixed90_actual_1245_budget_G5_secants_4f20805d.json",
-        "--plan-sha256",
-        "007527ad00552e389ccccc34b1c350efcaef365d62cb83085a617648fcb83089",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
+        "7c31157c73b9ff0eef853aadd9a77b4e618bedd3e2fb3069bca2b8afbdd7fbb7",
         "--minutes",
         "270",
-        "--tile-rings",
-        "4",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47339909482/1/H010-actual-phase-history-saved-prefix-material-increment/15861747021/dbdf4eff952d63fb7dff4a5150d328a829e079f8adf4d81f333d644c13f0fada"
+      ]
+    },
+    {
+      "name": "H010-five-degree-two-measured-spaces-physical-chord-work",
+      "script": "amplitude_H010_common_field_chord_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--plan",
+        "parameters/amplitude_H010_two_spaces_actual_chord_work_4f20805d.json",
+        "--plan-sha",
+        "6a2cacc843f8fdb844cf687929de52607d8fdac7e18d62259d153bdd0bbc4b77",
+        "--out",
+        "{out}",
+        "--minutes",
+        "264"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-free-two-actual-fine-pad-extrema-plus-12-material-directions",
+      "script": "contact_H040_two_real_phase_source_work_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_two_actual_fine_pad_extrema_plus_12_material_directions_4f20805d.json",
+        "--plan-sha256",
+        "9ca4c4b5c51459b587fcd733d4a4c67686dcc5baa33f7f5f61da9341f07520ec",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
         "--kernel-cache-mib",
-        "7500"
+        "7500",
+        "--minutes",
+        "270"
       ]
     }
   ]

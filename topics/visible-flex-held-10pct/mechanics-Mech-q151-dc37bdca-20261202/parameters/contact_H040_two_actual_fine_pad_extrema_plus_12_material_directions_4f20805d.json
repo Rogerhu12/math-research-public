@@ -1,0 +1,139 @@
+{
+  "source": {
+    "run": "47275381911",
+    "case": "contact-H040-actual-G5-force59-and-surface89-fine-moving-pads",
+    "source_sha": "fd6db9e13e5a8261d89cdc5007eb99b3b49f2dfc",
+    "receipt_path": "results/runs/47275381911/extension-1-contact-H040-actual-G5-force59-and-surface89-fine-moving-pads/run.json",
+    "receipt_sha256": "18091de4b64ab68b0f8eded81541f3c6dd0cd219636409d04337a2a20e2b4a2f",
+    "artifact_id": 15815520142,
+    "zip_bytes": 6186227,
+    "zip_sha256": "e59adf87c859c816989639d5042ddc4c85f8c8510735e0bcea91b0c1e30dca02",
+    "producer_sha256": "3d51e4f098cd6f41c72c79cb8258e96329d50365cc3841e8c3bd0012644019e7",
+    "producer_plan_sha256": "7031fbf969a9574d560ccb840a946facb6068bb9defa3af325be115382da622e",
+    "summary_sha256": "299421baef815601cb13565a6614ff0c747399c4f694bfcf7b07633cd6911293",
+    "branches": {
+      "force_candidate": {
+        "historical_control": [
+          59,
+          295,
+          "increasing"
+        ],
+        "x_sha256": "5530ed2eb8df9879daf6f2b74cf1f557f5c1d219d377fc5e18c0516d1f28ab3e",
+        "d_sha256": "24750aa0a25005b8f8b8acd64e2be7ca4ee75307e483102039faac232c2b7901",
+        "endpoint": "branches/force_candidate/states/6b0b2466f4615a5c7a07fd540a3eaa38098999da5f355d85d109ed31cd0039fe.npz",
+        "endpoint_sha256": "6b0b2466f4615a5c7a07fd540a3eaa38098999da5f355d85d109ed31cd0039fe",
+        "spectrum_classification": "resolved_positive",
+        "face_grid": [
+          96,
+          512
+        ],
+        "members": {
+          "branch_summary.json": "1027d0cae2d0cd6d5d10c9953dbaa1229b44b7391c564610eaf878985173c642",
+          "branch_details.json": "659de086ee9303efd4469de53ddeab8fb7aecc2924c3fc7d4ae1bf1364f297c3",
+          "spectrum.json": "ac23eaccc18b2320003e3ad2fccc86bc9c89217058590e012c3825bd11f888a4",
+          "same_grid_physics.json": "0cbc116370c24845aba84fb4e37d050458c8eb317e0fb10523eb48d1bf4975f2"
+        }
+      },
+      "surface_candidate": {
+        "historical_control": [
+          89,
+          275,
+          "decreasing"
+        ],
+        "x_sha256": "39e43076f505521fcc21102e1309d9d279eebf3924ab1d18385314dc0a3d902f",
+        "d_sha256": "572f8e6eac857b3821b19f5f33a5d81ddc4feb3335834c82359dfb95566bf2f4",
+        "endpoint": "branches/surface_candidate/states/cc04454edc5589c713efbd3dd4b6b89a2a7af6a0ae0de7f6c40c9b1e616ed983.npz",
+        "endpoint_sha256": "cc04454edc5589c713efbd3dd4b6b89a2a7af6a0ae0de7f6c40c9b1e616ed983",
+        "spectrum_classification": "inconclusive_active_set_switch_at_probe",
+        "face_grid": [
+          48,
+          512
+        ],
+        "members": {
+          "branch_summary.json": "9e2d690415d2c4f48757f921b3bfcac5cfd13e4a500f8d53ab739c6558b4ada2",
+          "branch_details.json": "7ea79af0d7140e2e078920b26568f4bf119833ba6495351a09f79668d22bc32e",
+          "spectrum.json": "879ab5d0484ecb2a4c0f769151af1eca1dffec89903f530c9ddb6f36449e9fc1",
+          "same_grid_physics.json": "33abd416c3a3f95b354b975665898833c00bf93879918b0bd0c64eb515a94c1a"
+        }
+      }
+    }
+  },
+  "geometry_capture": {
+    "run": "47350839421",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+    "artifact_id": 15857421710,
+    "zip_bytes": 86712983,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  },
+  "native_physical_parameters": {
+    "h": 0.4,
+    "gap": "compliant",
+    "end": "free",
+    "finger_stiffness": 1.0,
+    "radius": 10.0,
+    "penalty": 128.0,
+    "nr": 16,
+    "nt": 128,
+    "K": 12,
+    "M": 8,
+    "contact_radial": 48,
+    "contact_angular": 1536,
+    "step": 5.0,
+    "angles": null,
+    "skip_release": false,
+    "gtol": 2e-05,
+    "stability": "all",
+    "hessian_step": 2e-05,
+    "maxiter": 2000,
+    "restarts": 3
+  },
+  "native_parameter_source": {
+    "original_cycle_member_sha256": "99b9714852e29b2d95d5c3b394276d40eaef8272b1b22a77fe42a54c0277b489",
+    "run": "46926975423",
+    "case": "contact-h040-compliant-free-L2",
+    "archive_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7"
+  },
+  "source_helpers": {
+    "contact_H040_two_actual_623_phase_parents_4f20805d.py": "ebbacae1de465dcef71bbbe724f0e3f79e072581d89bb668ba99fa12e9e06e2d",
+    "contact_actual_family_virtual_work_4f20805d.py": "ff30f6c9c7c009c7d993a8d052563c2884dd4e4ca8f790ec9375f7e482e78ad4",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b"
+  },
+  "targets": [
+    "force_candidate",
+    "surface_candidate"
+  ],
+  "scope": "Two different measured K12/M8 fine-pad branches, each carrying its own actual spring travels. Only the new 12 unconstrained material derivatives and their physical contraction are integrated in the common pass. Re-equilibrate each if its G5 source test requires it, then measure independent source rules, both signed global face extrema, and its own 635-dimensional spectrum.",
+  "independent_reference_comparison": {
+    "run": "47299891983",
+    "case": "contact-H040-two-sync-six-real-fields-material-phase-source-and-force",
+    "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+    "receipt_path": "results/runs/47299891983/extension-1-contact-H040-two-sync-six-real-fields-material-phase-source-and-force/run.json",
+    "receipt_sha256": "138d52443c5b5a20eb6f4b3e945b03be6537cca16a45e5949297e96dc58f9f27",
+    "artifact_id": 15846945020,
+    "zip_bytes": 9316640,
+    "zip_sha256": "ca02442d6fb343343b2fb5e7e77d323b2c30bf93030bd47185308a64f5ebdf7f",
+    "producer_solver_step": "failure",
+    "frames_sha256": "5741bb349050fb2c886bb79960cd8a0179da38cf222f83ac13ee8510bdce44b0",
+    "H0": {
+      "path": "reference_arrays/H0.npz",
+      "npz_sha256": "886cad6f79f83a3706534acfcee101562a0803e2711fbc9293c9c3ac41aea6ed",
+      "raw_sha256": "68763836544a4b93832c8e8397d3168e0b4aa170121770aabfc9c132fe47753c",
+      "shape": [
+        639,
+        639
+      ]
+    },
+    "source_grid": {
+      "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+      "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+      "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+      "y0": "ff714c32663aa5316040a72c3895ad474207862c56c9dee69f79d29407317baa"
+    }
+  }
+}
