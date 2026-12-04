@@ -1,0 +1,17 @@
+{
+  "source_script": "scripts/r938_certify_the_global_star_filling_gap_on_the_full_nonround_cap_and_the_larger_negative_shoulder_rim.py",
+  "source_git_blob": "88b7605f24516cf1fe673469cf8da8fde43a125d",
+  "hard_waist_proof": "b14baddb36a954b78b98fe26a08f8ec6ed456f9e",
+  "hard_cap_proof": "d0a557776954df9430903f090e5e40a9b7eb6cfb",
+  "star_filling_proof": "0a2137d536dc6fe79ef4ed0f39d8e3d3a81988bd",
+  "operator": {
+    "S": ".94",
+    "h": ".47",
+    "r": ".339",
+    "alpha": ".72",
+    "lipschitz": ".995",
+    "cosine_margin": ".0000001",
+    "precision": 144,
+    "max_depth": 27
+  }
+}
