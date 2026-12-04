@@ -1,0 +1,11 @@
+{
+  "contract": "cb4c9991e310dc49df9ac88348f78bfa1f1b839d4367e432429ffd06bca8c428",
+  "status": "fixed_material_geometry_qualified",
+  "all_material_geometry_pass": true,
+  "source_column_receipt_sha256": "b4c85125ee3ebe3f9dd88c046cee393caf5a0f72eb74d68d0c6aeb968a93c9c0",
+  "canonical_material_dimension": 3009,
+  "polar_diagnostic": "polar_comparison.json",
+  "physical_natural_reference_ready": false,
+  "equilibrium_assessed": false,
+  "next_required": "Evaluate the canonical physical natural border, then assess and if necessary correct the actual candidate in this same fixed dictionary."
+}

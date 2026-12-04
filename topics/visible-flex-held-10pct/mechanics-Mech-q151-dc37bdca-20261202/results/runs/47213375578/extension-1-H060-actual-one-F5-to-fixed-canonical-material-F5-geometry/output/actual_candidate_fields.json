@@ -1,0 +1,29 @@
+{
+  "contract": "cb4c9991e310dc49df9ac88348f78bfa1f1b839d4367e432429ffd06bca8c428",
+  "npz_sha256": "b67132d5a14479fe412b8d13c75c9068d63c4543f3fbc152f71577025b21d968",
+  "legacy_one_F5_sha256": "dc863b3b1f3f919df6b8ccb6b762b6e0db78a022d58880bb507140fbba776e53",
+  "canonical_retained_sha256": "3c7b90390a2b3b2acc489dac9d7196a7046435ff774e6036f10342ff393d0fa9",
+  "candidate_full_F5_sha256": "a61df8c6034e47d8f066e3028ceea595703619c40f7d1072dca46e3043f5cb3d",
+  "original_source_field": {
+    "member": "points/H150_h060_first5_F5/states/dc863b3b1f3f919df6b8ccb6b762b6e0db78a022d58880bb507140fbba776e53.npz",
+    "x_sha256": "dc863b3b1f3f919df6b8ccb6b762b6e0db78a022d58880bb507140fbba776e53",
+    "npz_sha256": "ad282ed504813aa70a6e1102c27bda7ffdd308489d1a322b6a5a3010df952914",
+    "iteration": 7
+  },
+  "candidate_is_new_equilibrium": false,
+  "candidate_is_exact_embedding": false,
+  "raw_controls": {
+    "C_S_mm": [
+      8.814678583117505,
+      -4.440892098500626e-16
+    ],
+    "gauge_rows": [
+      9.883963397444259e-17,
+      2.1075687571348014e-16,
+      -1.8968283309863554e-17,
+      -1.4381903362865085e-16,
+      -5.867228004608442e-16,
+      3.11786716322237e-13
+    ]
+  }
+}
