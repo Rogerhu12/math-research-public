@@ -33,6 +33,22 @@ def trig(theta):
         else:lo[j]-=v+1;hi[j]-=v
     err=Q(1,2**40)+Q(3**35,factorial(35))
     return [(Q(a,DEN)-err,Q(b,DEN)+err) for a,b in zip(lo,hi)]
+class ArcCurve(m.Curve):
+    def invert(self,x,b,R):
+        nodes=self.nodes;s=self.integrals(nodes,b,6)[:,0]
+        def one(want):
+            i=np.clip(np.searchsorted(s,want)-1,0,len(nodes)-2)
+            lo,hi=nodes[i],nodes[i+1];width=hi-lo
+            if want<=s[i]+8e-14:return lo
+            if want>=s[i+1]-8e-14:return hi
+            def residual(z):
+                u=(z-lo)/width
+                main=self.angle*(z-lo)*(3-z*z-z*lo-lo*lo)/(2*self.B)
+                extra=(z-lo)*b[i]+width*(b[i+1]-b[i])*(u**3-u**4/2)
+                return s[i]+main+extra-want
+            return brentq(residual,lo,hi,xtol=4e-15)
+        return np.array([one(float(v)*R) for v in x])
+
 def baseline_nodes(y,g,terminal,polar,floor):
     out=np.full(len(y),floor);out[y<=g/4]=polar;out[y>=1-g/4]=terminal
     return out
@@ -47,7 +63,7 @@ def make(trial,theta,position,R,B,terminal,polar):
     y=np.unique(np.r_[0.,g/4,g/2,np.ravel(sites),1-g/2,1-g/4,1.])
     b=baseline_nodes(y,g,terminal,polar,.00006);waves=np.zeros((3,len(y)))
     for i,ss in enumerate(sites):waves[i,np.searchsorted(y,ss[1])]=1.
-    C=m.Curve(y,theta,B);matrix,v=C.moments(18);A=matrix@waves.T
+    C=ArcCurve(y,theta,B);matrix,v=C.moments(18);A=matrix@waves.T
     weights=np.linalg.solve(A,np.r_[R,position]-v-matrix@b)
     if np.min(weights)<=0:return None
     return C,b,waves,weights
