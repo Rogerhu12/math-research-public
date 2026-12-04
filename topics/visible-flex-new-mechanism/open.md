@@ -1,10 +1,18 @@
 # Open：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 07:07 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 07:54 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
 
-## 1. 先求真正完整的厚静态载体
+## 当前推进对象（以下早期阶段读数保留为历史）
 
-目标是一张同一固定旋转对称度量 $g$ 的完整闭 $C^2$ 嵌入，保留原真刚转扫片，并在全体有向法球对上有严格余量。达到这一步后，[一个固定光滑标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)可同时处理所有相位、所有真实精化层的同一 $g_*$、材料幅度与非合同空间像。标记定理没有提供缺失的中环。微标的存在不代实际异像幅度测量与后续放大。
+小芯旧四q+六h=.24已由[整纬mean](results/R938-the-outer-positive-latitude-excludes-the-frozen-small-core-clock-and-admits-a-convex-lapse-repair.md)排精确及误差→0同g序列，旧g不再优化。[47290750958](notes/2026-12-04-47290750958-two-reciprocal-lapses-pass-the-full-latitude-and-two-end-mean-gates.md)30新LP/8斜线得到全径曲率/mean通过的新59903ff8，保f566完整X仍g误.700087。当前根固定新g，做[七姿和全六迹的调和/Poisson整面重建](results/R938-one-proper-rotation-and-one-material-phase-select-the-two-rim-harmonic-bending-seed-on-the-complete-annulus.md)，原矩/PDE/步不重。
+
+主轴62777独立真目标未排；最新47289736340 agent报g误.22113/κ4.64876但负球穿.02349，继续真实纬缩放/竖中心/正角标全图。真口七模47291976858揭旧有限硬数据偏差，须用解析通量。
+
+宽6c0c被[完整右圈周长](results/R938-the-original-wide-terminal-rim-excludes-the-selected-two-curve-radius-at-one-part-per-million.md)严格排在ε=1e−6。新[47290542357](notes/2026-12-04-47290542357-a-new-complete-wide-rotational-metric-with-the-two-analytic-end-jets.md)目标a6fae966全两端修复；在同cf656世界上新g误.63812，随后47292247656真Möbius三步再降至.632764/κ11.5235，仍远未成。最新官核与来源以[HANDOFF](HANDOFF.md)为准。
+
+## 1. 历史阶段与保留的完整物体
+
+目标是一张同一固定旋转对称度量 $g$ 的完整闭 $C^2$ 嵌入，保留原真刚转扫片，并满足原全局reach≥D/10；水平镜与完整真肩/真柱可给标记相关点对的严格余量。达到这一步后，[一个固定光滑标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)可同时处理所有相位、所有真实精化层的同一 $g_*$、材料幅度与非合同空间像。标记定理没有提供缺失的中环。微标的存在不代实际异像幅度测量与后续放大。
 
 ### A. 完整小芯：在同一真实世界图上选独立径长，再改整面
 
@@ -12,7 +20,7 @@
 
 [原q首倾线47278363736](notes/2026-12-04-47278363736-the-saved-smaller-core-keeps-a-narrow-diagonal-turning-window.md)没有排掉输入，但+80偏移在设计B=1/.242只余.0000513；这是原q的浮数读，不转用于后来四系数新q。±160未到本次无转点径支，不是所有路径不存在。
 
-[47280432575独立径长](notes/2026-12-04-47280432575-an-independent-positive-radial-length-opens-the-small-core-diagonal-window.md)已完成，选h=λ²六系数全.24，q保持末四系数。两网g误.704905/.704520、sample|K|15.11635、余长1.032707744，四新倾线均≤−.061487355；只是有限必要门。纯目标不改world、κ、法球或共同角场下界，当前图D>2.42仍不能用.242充10%管。选定state26920cefa94f已冻结，下一实际390控XYZ更新用协调切架/协变Hess及全6物理trust，显式覆盖r≈.72727的角误差峰，保持此同一g，不重目标搜索。[47283058434十二实际步](notes/2026-12-04-47283058434-twelve-whole-image-steps-on-one-fixed-independent-lapse.md)已完，双held误.383963/.384248，但κ6.616/7.499，测点法半径.17126只给reach上界；D下2.42365、Rmax1.22155仍不合。新末32e0efdeb4cb，下一唯一47285954320用真实Gauss/共同负支和更密径角覆盖继续同g。
+[47280432575独立径长](notes/2026-12-04-47280432575-an-independent-positive-radial-length-opens-the-small-core-diagonal-window.md)已完成，选h=λ²六系数全.24，q保持末四系数。两网g误.704905/.704520、sample|K|15.11635、余长1.032707744，四新倾线均≤−.061487355；只是有限必要门。纯目标不改world、κ、法球或共同角场下界，当前图D>2.42仍不能用.242充10%管。选定state26920cefa94f已冻结，当时下一实际390控XYZ更新用协调切架/协变Hess及全6物理trust，显式覆盖r≈.72727的角误差峰，保持此同一g，不重目标搜索。[47283058434十二实际步](notes/2026-12-04-47283058434-twelve-whole-image-steps-on-one-fixed-independent-lapse.md)已完，双held误.383963/.384248，但κ6.616/7.499，测点法半径.17126只给reach上界；D下2.42365、Rmax1.22155仍不合。新末32e0efdeb4cb，当时下一唯一47285954320用真实Gauss/共同负支和更密径角覆盖继续同g。
 
 原$.1005$真早截钟已有严格圆扇排除；#45整芯7LP/49幅以及原480姿在档，不重。原解析肩到有限谱的C²误差、最终完整硬端拼接仍另付。
 
@@ -22,7 +30,7 @@
 
 [新真g 47278568043](results/R938-a-new-hard-compatible-spindle-metric-clears-both-true-diagonal-obstructions-before-the-next-whole-shape-step.md)以真肩/真盘p、v、p''接两短领，g=λ²dt²+P²du²，两端λ=1、内节点1.04，长.92785225124，连续|K|<5.079。冻结定义62777038，原两真方向超额上界转为−.006023/−.003806；九倾线全512原角有共同plus支，仍只是必要条件。
 
-同一新真g下已付四空间步、十minimax步与[47282674240真负前缀/八空间方向](results/R938-the-frozen-spindle-admits-a-short-negative-cauchy-continuation-and-a-lower-curvature-complete-world.md)。末两网g误.265912/.265250、κ5.43007/5.43252、双球穿.03844/.00845、硬端6迹0；正K区仍反号、Gauss残13.76。末540控644d2fbe和完整d8d7dcfa/d386e9f4保留。同g有向负前缀仅t≤.001450；两层Xuu差2.30e−5非真C²证。继47283440287实际det/共同正岛行12步已官返，agent报g误.23623、κ4.99789、Gauss余10.8901，正式note主49ee8bb3/blob5f8cb3eb已根官核。新严格平均Codazzi证明所有正K真II必负，main571de612/blob5f768075；整角4/6次残差将继续实际形更新。下一唯一47284372201按两整图真实峰每3步更新工作集，保同g，不重已付Cauchy/空间步。
+同一新真g下已付四空间步、十minimax步与[47282674240真负前缀/八空间方向](results/R938-the-frozen-spindle-admits-a-short-negative-cauchy-continuation-and-a-lower-curvature-complete-world.md)。末两网g误.265912/.265250、κ5.43007/5.43252、双球穿.03844/.00845、硬端6迹0；正K区仍反号、Gauss残13.76。末540控644d2fbe和完整d8d7dcfa/d386e9f4保留。同g有向负前缀仅t≤.001450；两层Xuu差2.30e−5非真C²证。继47283440287实际det/共同正岛行12步已官返，agent报g误.23623、κ4.99789、Gauss余10.8901，正式note主49ee8bb3/blob5f8cb3eb已根官核。新严格平均Codazzi证明所有正K真II必负，main571de612/blob5f768075；整角4/6次残差将继续实际形更新。当时下一唯一47284372201按两整图真实峰每3步更新工作集，保同g，不重已付Cauchy/空间步。
 
 ### C. 宽环：两种真实全径图分别继续，源靶双方都须守球
 
