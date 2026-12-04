@@ -2,6 +2,7 @@
 
 ## 单个真闭球向全相位的转移（2026-12-04）
 
+- [小正芯末圈的纬向平均曲率排除冻结的径向尺度](results/R938-the-outer-positive-latitude-excludes-the-frozen-small-core-clock-and-admits-a-convex-lapse-repair.md)。同一完整正曲率纬圈须有 $P K<6.275$，末样条结实际给 $P K>7.7$。覆盖数学真肩、任意芯位姿及固定误差趋零的精化。一次 $10^{-6}$ 容差的定量下界待定。逆平方径向尺度可将修正中的 $K$ 门与全纬门同时化为仿射约束。主线 47c46425。
 - [完整 relieved 真肩上的一个固定内凹标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)。保整段 $.24$ 真肩、水平镜交换两材料半球、$2\le D\le2.5$ 的静态闭球只须原全 reach $\ge D/10$。同一标记给全部时刻与加密层同度量、同直径和统一正像距；达到等号亦可。整环可以离开中心球。主线 95cafe4a。
 - [真实宽圆柱腰上的固定平滑压痕](results/R938-the-true-wide-cylindrical-waist-carries-one-fixed-mark-with-the-same-diameter-through-the-entire-slide.md)。宽腰上的弦保住每一相位的真实直径，移动体积的中心矩区分其像。在带真 $\pm.01$ 圆柱领和上下镜的完整闭球上，原全局 reach $\ge D/10$ 自动使自由片和两硬端避开中央薄层，故同一标记也允许达到等号。主线 204b9f1e。
 - [保持两端材料标签时增长中环的径长](results/R938-lengthening-the-interior-radial-metric-increases-every-registered-through-geodesic-length.md)。穿越型 Clairaut 测地线有严格正的长度导数，两端切向角的变化可在选钟前控制。原固定 [spindle 径钟](results/R938-the-exact-registered-relief-shoulder-and-spindle-cannot-be-joined-thickly-on-the-admitted-rational-metric.md)被真硬口的两条斜线排除；[改径长的实际返回](https://github.com/Rogerhu12/math-research-public/actions/runs/47278568043)已使同两项超额翻负。主线 4e62beab。
