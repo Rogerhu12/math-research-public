@@ -64,9 +64,8 @@ class Outer:
         self.angles=[frozen(v) for v in c['angles']]
         self.world=[tuple(map(frozen,v)) for v in c['world']]
         self.var_upper=np.array([10,5]+[20]*(2*stations),dtype=np.int64)
-        if min(float(z[0]-self.poserr) for z in self.world)<=1:
-            # Only the long axis must exceed one. Its radius and the radius-5 ball give 1/r < 5.
-            if self.world[0][0]-self.poserr<=1:raise ValueError('Missing fixed antipodal size bound')
+        # Only the long axis must exceed one. Its radius and the radius-5 ball give 1/r < 5.
+        if self.world[0][0]-self.poserr<=1:raise ValueError('Missing fixed antipodal size bound')
         for a in self.angles:
             if a-self.phierr<=0 or a+self.phierr>=2:
                 raise ValueError('An angle is outside (0,2)')
@@ -103,7 +102,11 @@ class Outer:
         pad=a/(2*M)+self.phierr
         def lc(j):
             c,s=self.mids[i][j]
-            return floor((select_low(wx,c)+select_low(-wz,s))/SCALE-pad)
+            f=(select_low(wx,c)+select_low(-wz,s))/SCALE
+            dl=(select_low(-wx,s)+select_low(-wz,c))/SCALE
+            du=-(select_low(wx,s)+select_low(wz,c))/SCALE
+            slope=max(abs(dl),abs(du))
+            return floor(max(f-pad,f-slope*pad-pad*pad/2))
         entry=np.array([lc(j) for j in range(M)],dtype=np.int64)
         begin=2+i*M
         for j in ([endpoint] if hard else range(0,M+1)):
