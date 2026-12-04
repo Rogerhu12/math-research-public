@@ -13,7 +13,7 @@ def main():
     ap=argparse.ArgumentParser()
     for k in ('config','input','out'):ap.add_argument('--'+k,type=Path,required=True)
     a=ap.parse_args();cfg=json.loads(a.config.read_bytes());o=cfg['operator'];out=a.out;out.mkdir(exist_ok=True)
-    start=time.perf_counter_ns();doc=dict(status='enter',old_green_integrations=0,old_spatial_directions=0,old_world_amplitudes=0,stages=[],initial_seeds=[])
+    start=time.perf_counter_ns();doc=dict(status='enter',old_green_integrations=0,old_spatial_directions=0,old_world_amplitudes=0,stages=[],height_trials=[],label_trials=[])
     def save():
         doc['inner_ns']=time.perf_counter_ns()-start;f=out/'partial.tmp';f.write_text(json.dumps(doc,allow_nan=False)+'\n');f.replace(out/'summary.json')
     def read(group,key):
