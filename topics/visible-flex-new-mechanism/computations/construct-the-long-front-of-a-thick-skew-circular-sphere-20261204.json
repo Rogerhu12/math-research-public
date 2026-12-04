@@ -1,0 +1,64 @@
+{
+  "source_script": "scripts/r938_test_the_complete_long_front_and_all_marked_shortcuts_on_three_skew_cap_widths.py",
+  "source_git_blob": "4ddc0c06f3f70d79b23d05aa3854a252e2fbbf98",
+  "dependency_blobs": {
+    "scripts/r938_extend_a_plane_crossing_skew_polar_sphere_by_a_long_horizontal_front_between_two_rounded_wedge_cuts.py": "7a681407ad78123d2bb7ef2121cd3ec475086295"
+  },
+  "cases": [
+    {
+      "case": 0,
+      "tip": 2.06,
+      "wings": []
+    },
+    {
+      "case": 1,
+      "tip": 2.04,
+      "wings": [
+        [
+          2.04,
+          0.32,
+          0.06
+        ],
+        [
+          1.39,
+          1.35,
+          0.055
+        ]
+      ]
+    },
+    {
+      "case": 2,
+      "tip": 1.98,
+      "wings": [
+        [
+          1.98,
+          0.67,
+          0.055
+        ],
+        [
+          1.32,
+          1.42,
+          0.055
+        ]
+      ]
+    }
+  ],
+  "grids": [
+    [
+      68,
+      32,
+      40,
+      0
+    ],
+    [
+      104,
+      48,
+      64,
+      0.371
+    ]
+  ],
+  "front_segs": [
+    700,
+    1880
+  ]
+}
