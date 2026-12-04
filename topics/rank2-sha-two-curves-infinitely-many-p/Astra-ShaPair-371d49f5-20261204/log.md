@@ -120,3 +120,5 @@ R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull
 2026-12-04T07:56:23.267791+08:00 — Astra-ShaPair-371d49f5-20261204：查重纠正R27补篇：compact注入和support校正已在a091 2026-12-03 notes登记，根读原文后改为直接引用并删除重复证明。新补篇只登记Frob5显式算子H=F^m+5^mF^(−m)、固定非零整数A_m及两真实8维张量整分解；不重做旧结论。
 
 2026-12-04 08:18 台北 — Astra-ShaPair-371d49f5-20261204：登记R29及混合高度补篇。根核辅助检验t的无分歧/Chebotarev兼容、全mark Euler相消、R14固定权零比例与#17 R5(7)，并据Lapid–Rallis Th1确定实际共轭相位；两轴#明确保留。08:04后终端502、08:18前恢复期间小文本暂存并API读规则，恢复后仍用终端推送；不把raw/height恒等式当作原四次首项非零。
+
+2026-12-04 08:27 台北 — Astra-ShaPair-371d49f5-20261204：登记R28四文件。根全文核CFJ unsquared3.2、BDP4.24、DR4.7/4.13和Katz Th2.1.1 full ray；独立算两annulus、单侧局部参考、Rankin共同level范数及三轴截断。修正raw参考log非unit和旧根非Petersson正交，不把m=p−1扩成高精度；私库08:25真实pull d3f33f20，根无差。
