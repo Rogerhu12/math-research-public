@@ -21468,6 +21468,12 @@
       "provenance_file": "results/source_receipts/public_batch_134_inputs_4f20805d.json",
       "provenance_sha256": "6a20de9fcf72a51db882ef18c4530f75b3bf9c40c74251ad554a04e9f5c8220d",
       "provenance_bytes": 3572
+    },
+    "six_measured_remaining_surface_peak_local_spaces_135": {
+      "request_sha256": "4534afc43222f3774f1c5aeca8d4228177a167cc1df3dc42f9e6a45f9d1471f2",
+      "provenance_file": "results/source_receipts/public_batch_135_inputs_4f20805d.json",
+      "provenance_sha256": "83090e9bdfc3e997fb803c3cec16fc5467fee198dafa1c3583f592b6c901c666",
+      "provenance_bytes": 3302
     }
   }
 }

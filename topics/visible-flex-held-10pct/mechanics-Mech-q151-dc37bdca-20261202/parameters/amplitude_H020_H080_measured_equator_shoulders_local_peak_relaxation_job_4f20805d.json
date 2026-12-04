@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H020-H080-three-actual-3711-equator-and-shoulders-4173",
+      "script": "amplitude_measured_local_peak_relaxation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_H080_measured_equator_shoulders_local_peak_relaxation_4f20805d.json",
+        "--plan-sha",
+        "9a84afd1192840e2a7f891cc754d6789f092fd6eae6b3fc11541ee6d50b8b440",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

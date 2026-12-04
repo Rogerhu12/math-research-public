@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-two-actual-4239-inner-shoulder-fields-4371",
+      "script": "amplitude_measured_local_peak_relaxation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_measured_inner_faces_local_peak_relaxation_4f20805d.json",
+        "--plan-sha",
+        "8cdb33fdf0c45671122ed3656423413fd90016c84a1fe271d28b18c98815ea48",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

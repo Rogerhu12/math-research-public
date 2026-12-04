@@ -1,54 +1,30 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 134: at fixed positive H150 wall, locate the actual 45-degree released-force minimum and both flanks in the complete material space; resume the original measured H080 soft synchronous 45-degree precursor and H040 soft synchronous outgoing 115-degree state. All accepted predecessor fields remain reused.",
+  "purpose": "Extension 135: refine only the six measured unclosed surface-peak fields, using their own accepted source fields and signed natural matrices. H010 retains both 4239-dimensional fields; H020 and H080 reuse original identical unit-matrix blocks; D150 retains its own size and wall. The accepted H040 zero-amplitude state is unchanged.",
   "jobs": [
     {
+      "name": "D150-actual-3711-exterior-shoulders-3843",
+      "script": "amplitude_measured_local_peak_relaxation_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_soft_sync115_true_G5_budget_continuation_4f20805d.json",
-        "--plan-sha256",
-        "ff4ff7f901b4a05d93d1af48762140c3987d7fcb3194ef74774e466c6719ca52",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "7500",
-        "--minutes",
-        "270"
-      ],
-      "name": "contact-H040-soft-sync-out115-continue-signed-G5-and-two-fingers",
-      "script": "contact_H040_soft_sync115_actual_G5_state_4f20805d.py"
-    },
-    {
-      "name": "contact-H080-soft-sync-actual-held45-from-final-measured-G5-state",
-      "script": "contact_H080_soft_sync45_measured_phase_continue_4f20805d.py",
-      "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_sync45_actual_measured_phase_resume_4f20805d.json",
-        "--plan-sha256",
-        "6bd4f33fdbb77c3a0048647597d7252a87222ea16ac4321c54bd82e10592e5e9",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "7500",
-        "--tile-rings",
-        "4",
+        "parameters/amplitude_D150_measured_exterior_shoulder_local_peak_relaxation_4f20805d.json",
+        "--plan-sha",
+        "46e69dcc067453f5561dbf67cf883e796654018750edbb40ab3701d1c6004f92",
         "--minutes",
-        "270"
+        "267",
+        "--max-steps",
+        "75"
       ]
     },
     {
-      "name": "fold-a45-fixed-positive-wall-actual-force-minimum-and-flanks-at-M9-plus24",
-      "script": "fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
+      "name": "H010-two-actual-4239-inner-shoulder-fields-4371",
+      "script": "amplitude_measured_local_peak_relaxation_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -56,12 +32,34 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a45_actual_positive_wall_force_minimum_4f20805d.json",
-        "--request-sha",
-        "cf309d4bf78d6f925be7742e2c3a904ad9be2ec4686ce49cf7a4f9545fc00af9",
+        "--plan",
+        "parameters/amplitude_H010_measured_inner_faces_local_peak_relaxation_4f20805d.json",
+        "--plan-sha",
+        "8cdb33fdf0c45671122ed3656423413fd90016c84a1fe271d28b18c98815ea48",
         "--minutes",
-        "270"
+        "267",
+        "--max-steps",
+        "75"
+      ]
+    },
+    {
+      "name": "H020-H080-three-actual-3711-equator-and-shoulders-4173",
+      "script": "amplitude_measured_local_peak_relaxation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_H080_measured_equator_shoulders_local_peak_relaxation_4f20805d.json",
+        "--plan-sha",
+        "9a84afd1192840e2a7f891cc754d6789f092fd6eae6b3fc11541ee6d50b8b440",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "75"
       ]
     }
   ]

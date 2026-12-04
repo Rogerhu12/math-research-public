@@ -1,0 +1,125 @@
+{
+  "size": "H150",
+  "field_owner": {
+    "producer": "47379568345/1/H150-four-measured-L3-to-wide-shoulder-actual-corrections/15865229346/d23511afe50aff5497898cb60f62467ac45e8c02a04acc59d9e85ed83efe931e",
+    "manifest_sha256": "34e074a4b78fb9929a738eebb6e5e51f99cb4885887890eaacf27f5201784858",
+    "source_sha": "693d4dcb2fe9b03949053795b2c128255c7e0a2f",
+    "entry_sha256": "6179ccca0616ae751ea5be203366808187cfb2c0a3054af73a543c10dedc319c"
+  },
+  "metric_owner": {
+    "producer": "47341293163/1/H010-H040-three-actual-wide-shoulder-fields-measured-interior-bands/15846394019/948e348e317e7ec0304017c69e2ccba1c3d304b3062af553a43fe5f7762ccd60",
+    "source_sha": "c4fb4a19cfc98ee4a77fdade6e3f5ed69c724b00",
+    "entry_sha256": "0ecaf92c4b5b092353e6996b710239940b21a60c55bd07f93eb672070d236096",
+    "manifest_git_blob_sha1": "c97887ade8a403fc929ff1ce10e1546276d8b25f",
+    "manifest_bytes": 106940
+  },
+  "metric_reference": "49f62a7141aa04a74bbda1c556f4493e6f31fe60e5fb1fde31e0258fac066337",
+  "components_sha256": {
+    "bending": "0771191ece34365f8f0823e4ee37b0d9ae0a0588807126b68c43719e50050fad",
+    "membrane": "982f125f9459584ec64caf15b3e519f4efc745f024a3de51331897d7b29cf7a6"
+  },
+  "fields": {
+    "H150_h020-a90-i00": {
+      "h_mm": 0.2,
+      "point_sha256": "326bebb3284485be4f25121306c1536d590aec6ec473d8da0da85d660460476c"
+    },
+    "H150_h020-zero90": {
+      "h_mm": 0.2,
+      "point_sha256": "346a8b698b62022acd648ca89ba9af33b8a803567706057180932a13b55da7c1"
+    },
+    "H150_h080-a90-i00": {
+      "h_mm": 0.8,
+      "point_sha256": "2e21533bc17902565c736d433b60d933047573f9e9c80737f0e4682bd97dfea1"
+    }
+  },
+  "wide_science_plan": [
+    "parameters/amplitude_H150_remaining_wide_actual_anchors_4f20805d.json",
+    "05fa36bfa5d4820492888eac5cc510ed160504688dcfd36e45a710bc25f8d620"
+  ],
+  "equator_required": [
+    "H150_h020-a90-i00"
+  ],
+  "inserted_science_plan": [
+    "parameters/amplitude_H150_h010_h040_measured_source_shoulder_insertions_4f20805d.json",
+    "3afd79fc003a0c0970f5140b37ea088c5340dd614b3bc58ed6eb748488a48b66"
+  ],
+  "measured_locations": [
+    "results/source_receipts/six_measured_meridian_peak_locations_4f20805d.json",
+    "d73fb6834507c7c559087a246702aa43980fdea98e5b096e0dbc977f01d7a73d"
+  ],
+  "target_dimension": 4173,
+  "positive_source_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+  "supports": [
+    {
+      "target_q": [
+        -0.04,
+        -0.016,
+        0.0,
+        0.008,
+        0.027
+      ],
+      "source_q": [
+        -0.04,
+        -0.015968419047795404,
+        0.0,
+        0.007984209523897702,
+        0.027096663370528216
+      ]
+    },
+    {
+      "target_q": [
+        0.195,
+        0.208,
+        0.221,
+        0.235,
+        0.251
+      ],
+      "source_q": [
+        0.19481471238310394,
+        0.2075894476213403,
+        0.2203641828595766,
+        0.23633260190737204,
+        0.2523010209551674
+      ]
+    },
+    {
+      "target_q": [
+        0.259,
+        0.275,
+        0.286,
+        0.3,
+        0.32
+      ],
+      "source_q": [
+        0.2586883885742856,
+        0.27465680762208095,
+        0.2856927982040933,
+        0.3000469372041038,
+        0.31922750748534867
+      ]
+    }
+  ],
+  "sources": {
+    "scripts/amplitude_measured_local_peak_basis_4f20805d.py": "4e64239bf2fc0ee8743ce113e0045fed9cbdd07f3f939f5e0bcefecd1062d73f",
+    "scripts/amplitude_measured_local_peak_sources_4f20805d.py": "a3375aac500942c128bc41733197066f2cf6f4fc6ccadd5e2d56c58eb1d36653",
+    "scripts/amplitude_measured_local_peak_relaxation_4f20805d.py": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+    "scripts/amplitude_H010_two_inner_face_material_locations_4f20805d.py": "feac33caf7339540832ab3eda20af904638bb966dcb9f3a2223fab7f0e883ebb",
+    "scripts/amplitude_measured_meridian_pair_inputs_4f20805d.py": "a55a57eaab4877b65e1b46863675292b06b9e7372cdf225d57223b6132b1ef38",
+    "scripts/amplitude_measured_wide_parent_fields_4f20805d.py": "691d136fc174c1e415a0b8a50ab416a7ce4d8c2294dde05c27e1bf9bb5109372",
+    "scripts/amplitude_measured_outer_L3_wide_inputs_4f20805d.py": "2d525c484ded893ae7baf61f4b85ddf745555a1f4c27db3c5fc534281f6677da",
+    "scripts/amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.py": "436bd8d809821cc2dd346bb83fe7d901f36c00c345cd31b93bd111d849ecbf99",
+    "scripts/amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "scripts/amplitude_broad_L3_basis_4f20805d.py": "5d1185c777fa77e504e0331ddbcc1d70e459af7c5116d1bfe603f063a59d558b",
+    "scripts/amplitude_H010_six_rigid_coordinate_gauge_4f20805d.py": "407bc349ebc02946471419320495af2babd8842b6bde76fcacbfe5d62e72485b",
+    "scripts/amplitude_H010_W2_complete_whitening_4f20805d.py": "9aa1f76d2dc9f9ad9d40ac02f7d3d27bd7924864aed264ebad48f89208c25f97",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc",
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+    "scripts/amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "scripts/amplitude_actual_canonical_F5_first_point_4f20805d.py": "1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5"
+  }
+}

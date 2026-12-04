@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "D150-actual-3711-exterior-shoulders-3843",
+      "script": "amplitude_measured_local_peak_relaxation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_measured_exterior_shoulder_local_peak_relaxation_4f20805d.json",
+        "--plan-sha",
+        "46e69dcc067453f5561dbf67cf883e796654018750edbb40ab3701d1c6004f92",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}
