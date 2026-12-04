@@ -1,0 +1,18 @@
+{
+  "name": "contact-h020-fixed-free-actual-second-cycle-from-15-native-curvature",
+  "script": "contact_H020_single_second_cycle_native_curvature_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_h020_fixed_free_native_second_cycle_from_15_4f20805d.json",
+    "--plan-sha256",
+    "d557fc4f48a51e579b8e5042c338fcc78be7dab85ecc59af4ea47e04b4b09b5e",
+    "--minutes",
+    "265"
+  ]
+}

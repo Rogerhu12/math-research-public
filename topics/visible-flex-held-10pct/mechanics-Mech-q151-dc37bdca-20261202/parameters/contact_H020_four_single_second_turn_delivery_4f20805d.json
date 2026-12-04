@@ -1,0 +1,75 @@
+{
+  "files": [
+    {
+      "path": "scripts/contact_native_continuation_spectrum_4f20805d.py",
+      "bytes": 3511,
+      "sha256": "eea7cee99acccbbbf0d5e199bef10a3d4d63d2fe005bf806d64bbb8cac18d6f5"
+    },
+    {
+      "path": "scripts/contact_H020_single_second_cycle_native_curvature_4f20805d.py",
+      "bytes": 15237,
+      "sha256": "5ebd4662b20b8a13549c35867c5d7a2908d78989265802bb2cfef1d2386a7f0f"
+    },
+    {
+      "path": "parameters/contact_h020_compliant_free_native_second_cycle_from_15_4f20805d.json",
+      "bytes": 1328,
+      "sha256": "12f0414953d4b8e0ad20ad8fbcab75c7505fff25719b162e0181de68026ed230"
+    },
+    {
+      "path": "parameters/contact_h020_compliant_free_native_second_cycle_from_15_4f20805d_job.json",
+      "bytes": 500,
+      "sha256": "4b29e78e8e76a55b2c0b19ecc94c38808c7ae9870cf4bbc61d2c40d0e42d5094"
+    },
+    {
+      "path": "parameters/contact_h020_compliant_sync_native_second_cycle_from_15_4f20805d.json",
+      "bytes": 1328,
+      "sha256": "9319dcfc5a19ec17ac1d47d65cd18e0206ec2853d1b993bd17437d089c0e8fe8"
+    },
+    {
+      "path": "parameters/contact_h020_compliant_sync_native_second_cycle_from_15_4f20805d_job.json",
+      "bytes": 500,
+      "sha256": "a007b8a59b5fdb129f0242aec40531e6848edf8b60d11e621da92a4ad7e774c1"
+    },
+    {
+      "path": "parameters/contact_h020_fixed_free_native_second_cycle_from_15_4f20805d.json",
+      "bytes": 1324,
+      "sha256": "d557fc4f48a51e579b8e5042c338fcc78be7dab85ecc59af4ea47e04b4b09b5e"
+    },
+    {
+      "path": "parameters/contact_h020_fixed_free_native_second_cycle_from_15_4f20805d_job.json",
+      "bytes": 492,
+      "sha256": "869b6d7d0d1f458e258371e2901807ad1d24e275f0c8e269fe400c0ad411d40a"
+    },
+    {
+      "path": "parameters/contact_h020_fixed_sync_native_second_cycle_from_14_4f20805d.json",
+      "bytes": 1324,
+      "sha256": "a724c0abf1609717b47eeacb5cbfab07bba2632ac6e90ed81965341efc2d047a"
+    },
+    {
+      "path": "parameters/contact_h020_fixed_sync_native_second_cycle_from_14_4f20805d_job.json",
+      "bytes": 492,
+      "sha256": "5b9a3a199c8d3b6ff19f7a3153b37bdd7a4694f18fde32f01373aaedd0963223"
+    },
+    {
+      "path": "parameters/contact_H020_measured_second_turn_first_59_4f20805d.json",
+      "bytes": 818,
+      "sha256": "da87689779c9c0b6180f1e0638a8efc3fa55676f65e3e62519cc4261bd349379"
+    },
+    {
+      "path": "results/contact_H020_measured_second_turn_first_59_4f20805d.json",
+      "bytes": 8405,
+      "sha256": "a32e835a63a5ef9ee64dd047956234afeb3f4cf1e2ba38e5d8bc158494c5b4aa"
+    },
+    {
+      "path": "scripts/contact_H020_measured_second_turn_prefix_reception_4f20805d.mjs",
+      "bytes": 3022,
+      "sha256": "1248e01109ce809dee3421c595d326226f90bb968e7a6fda8bec12b8ba4763df"
+    }
+  ],
+  "jobs": [
+    "parameters/contact_h020_compliant_free_native_second_cycle_from_15_4f20805d_job.json",
+    "parameters/contact_h020_compliant_sync_native_second_cycle_from_15_4f20805d_job.json",
+    "parameters/contact_h020_fixed_free_native_second_cycle_from_15_4f20805d_job.json",
+    "parameters/contact_h020_fixed_sync_native_second_cycle_from_14_4f20805d_job.json"
+  ]
+}
