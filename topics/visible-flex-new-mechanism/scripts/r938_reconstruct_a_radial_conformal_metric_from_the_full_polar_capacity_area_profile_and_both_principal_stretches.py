@@ -1,0 +1,151 @@
+"""Select a radial conformal scale from the same spatial annulus's stretches and capacitary area distribution."""
+from fractions import Fraction
+import numpy as np
+from scipy.interpolate import BSpline
+from scipy.optimize import linprog
+from scipy.sparse import csr_matrix,eye,hstack,vstack
+
+import r938_select_a_complete_rotational_lapse_and_squared_radius_from_the_schur_intervals_of_a_lower_polar_annulus as schur
+import r938_enclose_the_gauss_budget_and_both_true_latitude_means_on_either_schur_fitted_polar_metric as rigorous
+import r938_recover_the_multimode_dirichlet_form_and_its_spatial_derivative_on_both_complete_registered_polar_rims as forms
+
+
+class ConformalClock:
+    """Multiply both original metric coefficients by one positive function, keeping the capacity modulus."""
+    def __init__(self,outer,knots,coefficients=None):
+        self.old=outer
+        self.L=outer.L
+        self.xh=outer.xh
+        if knots[0]<=self.xh or knots[-1]>=1:raise ValueError('Both hard open collars must be retained')
+        self.carrier=schur.Metric(outer.old,knots)
+        self.rk=np.unique(np.r_[self.carrier.rk,outer.rk])
+        self.knots=self.carrier.knots
+        self.coefficients=self.carrier.co[0]
+        if coefficients is not None:self.coefficients[:]=coefficients
+
+    def first(self,q):
+        P,lap,dp,dl=self.old.first(q)
+        c=1+self.carrier.basis(q)@self.coefficients
+        if c.min()<=0:raise ValueError('Positive conformal scale required')
+        j=.5*(self.carrier.basis(q,1)@self.coefficients)/c
+        return P*np.sqrt(c),lap*np.sqrt(c),dp+j,dl+j
+
+    def curvature(self,q,derivative=False):
+        B,B1,B2=(self.carrier.basis(q,i) for i in (0,1,2))
+        P,lam,dp,dl=self.old.first(q)
+        K=self.old.fields(q)[-1]
+        c=1+B@self.coefficients;z=B1@self.coefficients
+        D=B2+(dp-dl)[:,None]*B1;d=D@self.coefficients
+        v=K/c-(d/c**2-z**2/c**3)/(2*lam**2)
+        if not derivative:return v
+        J=(-K/c**2)[:,None]*B-(D/c[:,None]**2-(2*d/c**3)[:,None]*B
+            -(2*z/c**3)[:,None]*B1+(3*z**2/c**4)[:,None]*B)/(2*lam[:,None]**2)
+        return v,J
+
+    def certificate(self,depth):
+        old=rigorous.Piece(self.old);scale=rigorous.Piece(self.carrier);a=rigorous.a
+        edges=sorted(set(old.knots)|set(scale.knots)|{Fraction(0),Fraction(1)})
+        lower=None;upper=None;cmin=None;lmin=None;pmin=None
+        for l,r in zip(edges,edges[1:]):
+            for j in range(2**depth):
+                x=l+(r-l)*j/2**depth;y=l+(r-l)*(j+1)/2**depth
+                P,Px,K=old.evaluate(x,y)
+                v,dv,_=old.jet(0,x,y);b,db,_=old.jet(1,x,y)
+                c,d,dd=scale.jet(0,x,y)
+                if not(c>0 and b>0 and v>0):raise ValueError('An interval lost positivity')
+                lam=old.L/(v*b).sqrt();dl=-(dv/v+db/b)/2
+                k=K/c-((dd+(Px/P-dl)*d)/c**2-d**2/c**3)/(2*lam**2)
+                lower=k.lower() if lower is None else min(lower,k.lower())
+                upper=k.upper() if upper is None else max(upper,k.upper())
+                for name,value in (('scale',c),('lapse',lam*c.sqrt()),('radius',P*c.sqrt())):
+                    if name=='scale':cmin=value.lower() if cmin is None else min(cmin,value.lower())
+                    elif name=='lapse':lmin=value.lower() if lmin is None else min(lmin,value.lower())
+                    else:pmin=value.lower() if pmin is None else min(pmin,value.lower())
+        return dict(cells=(len(edges)-1)*2**depth,gauss=[str(lower),str(upper)],
+                    scale_lower=str(cmin),lapse_lower=str(lmin),radius_lower=str(pmin),
+                    below_radius_036=bool(lower>-a(Fraction(625,81)) and upper<a(Fraction(625,81))))
+
+
+class AreaScaleFit:
+    def __init__(self,clock,sites,archives):
+        self.clock=clock
+        self.layout=[]
+        for st,z in zip(sites,archives):
+            w=st[0];q=st[1][0];P,L,_,_=clock.old.first(q)
+            T=w[1]/L[:,None];U=w[2]/P[:,None]
+            E=np.einsum('ni,ni->n',T,T);G=np.einsum('ni,ni->n',U,U);F=np.einsum('ni,ni->n',T,U)
+            mid=(E+G)/2;gap=np.hypot((E-G)/2,F)
+            self.layout.append(dict(q=q,B=clock.carrier.basis(q),low=mid-gap,high=mid+gap))
+        t,gw=np.polynomial.legendre.leggauss(10)
+        ends=np.unique(np.r_[np.linspace(0,1,1025),clock.xh])
+        nodes=((ends[1:,None]+ends[:-1,None])/2+np.diff(ends)[:,None]*t/2).ravel()
+        self.q=nodes;self.B=clock.carrier.basis(nodes);self.profile=[]
+        for box in archives:
+            f,ma=box['reference_levels'],box['reference_weights']
+            w,m=box['capacity_trial'],box['physical_weights']
+            if len(f)!=len(nodes) or len(w)!=len(m):raise ValueError('Inconsistent capacitary grids')
+            area=ma.sum()
+            target=ma@self.B/area
+            self.profile.append((target,float(m.sum()/area-1),'area'))
+            ph,dph=forms.capacity_tests(f);wh,_=forms.capacity_tests(w)
+            for i in range(ph.shape[1]):
+                self.profile.append(((ma*ph[:,i])@self.B/area,
+                    float((m@wh[:,i]-ma@ph[:,i])/area),'moment'))
+            self.profile_data=getattr(self,'profile_data',[])
+            self.profile_data.append((f,ma,w,m))
+        self.Kgrid=np.unique(np.r_[np.linspace(0,1,1401),clock.rk,clock.knots])
+        self.root=1/.36**2
+
+    def read(self,coefficients):
+        c=self.clock;c.coefficients[:]=coefficients
+        errors=[]
+        for lay in self.layout:
+            b=1+lay['B']@coefficients;lo=lay['low']/b;hi=lay['high']/b
+            errors.append(dict(lo=float(lo.min()),hi=float(hi.max()),gram=float(max((hi-1).max(),(1-lo).max()))))
+        kv=c.curvature(self.Kgrid);prof=[]
+        for f,ma,w,m in self.profile_data:
+            mass=ma*(1+self.B@coefficients);n=mass.sum()
+            dist=forms.balanced_distribution_error(w,m,f,mass)
+            p,_=forms.capacity_tests(f);z,_=forms.capacity_tests(w)
+            prof.append(dict(area=float(m.sum()/n-1),centered_distribution=float(dist/n),
+                   moments=((m@z-mass@p)/n).tolist()))
+        return dict(layouts=errors,gauss=[float(kv.min()),float(kv.max())],profiles=prof,
+                    maximum_coefficient=float(abs(coefficients).max()))
+
+    def step(self,weights,rad=.085):
+        c=self.clock;n=len(c.coefficients);old=c.coefficients.copy()
+        V,J=c.curvature(self.Kgrid,True);groups=[];bounds=[];slack=[]
+        def add(mat,target,group):
+            groups.append(csr_matrix(mat));bounds.extend(np.atleast_1d(target))
+            sc=np.zeros((len(np.atleast_1d(target)),3))
+            if group is not None:sc[:,group]=-1.
+            slack.append(csr_matrix(sc))
+        cap=self.root*.997
+        add(J,cap-V+J@old,None);add(-J,cap+V-J@old,None)
+        for a,tar,kind in self.profile:
+            k=1 if kind=='area' else 2
+            add(a[None],tar,k);add(-a[None],-tar,k)
+        # Separate both ends of the true eigenvalue interval on every saved point after each solve.
+        # These rows minimize max |mu-c|, the actual relative eigenvalue error mu/c is re-read.
+        ids=[set() for l in self.layout];y=old.copy()
+        for it in range(45):
+            count=0
+            for si,l in enumerate(self.layout):
+                b=l['B'];v=1+b@y
+                for sign,vi in ((-1,l['high']-v),(1,v-l['low'])):
+                    bins=np.minimum((128*l['q']).astype(int),127)
+                    order=np.argsort(-vi);loc=order[np.unique(bins[order],return_index=True)[1]]
+                    for i in loc:
+                        if it and vi[i]<ep+2e-9:continue
+                        key=(sign,int(i))
+                        if key in ids[si]:continue
+                        ids[si].add(key);count+=1
+                        a=sign*b[i];h=(1-l['high'][i]) if sign<0 else (l['low'][i]-1)
+                        add(a[None],h,0)
+            if not count and it:break
+            A=hstack((vstack(groups),vstack(slack)),format='csr')
+            lin=linprog(np.r_[np.zeros(n),weights],A_ub=A,b_ub=bounds,
+                bounds=[(max(-.18,z-rad),min(.18,z+rad)) for z in old]+[(0,None)]*3,method='highs')
+            if not lin.success:return None,dict(status=lin.message,exchange=it)
+            y=lin.x[:n];ep=lin.x[n]
+        return y,dict(exchange=it+1,rows=sum(len(s) for s in ids),epigraph=lin.x[n:].tolist())
