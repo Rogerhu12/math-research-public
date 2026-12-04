@@ -1,0 +1,25 @@
+# Uncut rolling centers retain the two wide open collars and lengthen the short registered chain
+
+Three whole surfaces were measured with the scale-two Smyth cut at $.375$ and pole height $1.43$. The inserted rolling-center supports extend directly to the two pre-existing transverse charts. In each chart the innermost open strip uses its archived donor and the outer strip uses the new support. Removing the earlier material cutoff allowed the center insertion to change the world shape while keeping the measured curvature near the low-curvature compact-return seed. [Previous cutoff trial](2026-12-04-47349812990-rolling-centers-clear-the-old-chain-neighborhoods-and-the-material-cutoff-breaks-the-curvature-budget.md)
+
+All three candidates reached a largest measured absolute principal curvature of $3.286652683$ and an origin radius of $1.477092194$, including the separate thin-layer read. At test radius $.30049$ the largest penetrations for the two signs were $8.88\times10^{-16}$ and $1.05\times10^{-15}$. At the larger auxiliary radius $.3058$ the negative side penetrated by $.00001097333$. The positive directional flow margins at the design radius were $.15842173$ and $.41517742$. On both independently read open collars the six tabulated differences were zero. The two material-chart cuts reached true transverse distances $.02353477$ and $.01275445$, both past the physical return distance $.0104$. The raw support prior to the two final open grafts had an additional curvature peak of $3.28782282$.
+
+| Center orbits | Compact maximum width | New short-chain lengths at signed offsets $0,8,19,30,43$ out of 128 | Same-offset relative metric discrepancy |
+|---:|---:|---|---:|
+| 1 | .005 | 1.353827, 1.406713, 1.549687, 1.731883, 1.970064 | .133262 |
+| 3 | .005 | 1.332927, 1.378801, 1.503321, 1.702830, 1.941031 | .148511 |
+| 3 | .00725 | 1.330578, 1.371537, 1.496765, 1.696519, 1.934720 | .150235 |
+
+On the first surface the short same-label chain increased from the previous compact-return value $1.165935$ to $1.353827$, against the hard chord-and-turn lower bound $1.548048$ at another label. The table reports numerical chains through the new physical cloud. Their conversion into upper bounds uses the desired global reach, and an interval comparison to the complete implemented surface would have to bound point-placement errors. The earlier rigorous exclusion already applies to two different archived spatial neighborhoods. The first surface's two material grids gave relative ring-Gram discrepancies $82.4653$ and $104.6366$ and phase discrepancies $2.8071\times10^7$ and $2.5995\times10^6$. The first candidate was selected by the physical and chain objective. [Earlier directed short-chain theorem](../results/R938-short-spatial-chains-exclude-two-neighborhoods-of-the-supported-wide-spheres-at-one-part-per-million.md)
+
+The all-angle Fourier interval check enclosed the support margins against all three center orbits at $>.00952902$ on the lower rim and $>.00937110$ on the upper. It used 12288 cells and 6144 cells respectively after coarser meshes. The two intermediate compact maxima in each orbit and the final inclusion threshold cost at most $(1+70/256)w$. At the larger width $.00725$, the certified raw margins still leave more than $.00029660$ and $.00013868$. The hard support result refers to the complete finite Fourier primary rims. The whole-surface tube and metric results are measurements on the recorded spatial sites. The checks did not establish the target common metric or continuous whole reach.
+
+[Official run 47351060235](https://github.com/Rogerhu12/math-research-public/actions/runs/47351060235) · [job 145103304109](https://github.com/Rogerhu12/math-research-public/actions/runs/47351060235/job/145103304109) · [artifact 15852250219](https://github.com/Rogerhu12/math-research-public/actions/runs/47351060235/artifacts/15852250219). The run measured three new complete supports with two material grids, both true transverse charts, a displaced independent grid and three fresh path networks. Earlier center selections and material-cutoff trials were reused. Scientific time 917024567381 ns, outer time 917871048626 ns. The 2469572-byte artifact has SHA-256 `ed95d5afe83fd07eb9ad029a14e97d0c63674d6429094b9f9d2654cb215474ae`. The 16721-byte summary has SHA-256 `1936f88e532c07ab97d869b18cc1af3c0ffd6c6f8812ae4a1efb8bd8b38f3bd3`. Trigger `4b095a15009bbf172224c1cb5ddab349f6dff6eb`, configuration SHA-256 `0f0e9a58487b5cf1cb133169498797563a04fca6cc504b929ade5695e5370b86`.
+
+| Preserved selected member | Bytes | SHA-256 |
+|---|---:|---|
+| wide-uncut-rolling-support.npz | 802 | `6d59811137d71d9e44c0b75172782e3d7538afcee851dcaf3fcc315a17a17bf8` |
+| wide-uncut-rolling-material-0.npz | 433508 | `e5de41fd4cdf387998ed4c9c9d4130dcf130152b0754af5e720c2af56a93662c` |
+| wide-uncut-rolling-material-1.npz | 829425 | `efa6c04f084f6513d44c1ea7c0bfdacb7c644f712861cad2d14868b9e4044cb8` |
+| wide-uncut-rolling-ring-0.npz | 604053 | `4e7acb95849bd2f33ae5bf998c1f498d9579246b1e9c075bdbec0eae33212295` |
+| wide-uncut-rolling-ring-1.npz | 605341 | `531694ac8ce6a56945b7d627a4ad44f05b50c730730f4b20a3bc42a6d6b8d173` |
