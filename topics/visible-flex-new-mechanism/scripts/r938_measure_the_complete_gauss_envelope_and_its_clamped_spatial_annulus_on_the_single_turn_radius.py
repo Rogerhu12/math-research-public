@@ -96,8 +96,13 @@ def main():
         for support in opt['mode_widths']:
             X=SpatialAnnulus(C,raw,height,old_pole,opt['maximum'],support,opt['radial_basis'],opt['modes'])
             rec=dict(support=support,measurements=[]);doc['worlds'].append(rec);save()
-            if choice is not None:rec['spatial_fit']=X.fit(choice,opt['fit_rows'],opt['fit_angles'],opt['ridge'])
-            amp=opt['amplitudes'] if choice is not None else [0.]
+            fitted=False
+            if choice is not None:
+                try:
+                    rec['spatial_fit']=X.fit(choice,opt['fit_rows'],opt['fit_angles'],opt['ridge']);fitted=True
+                except (ValueError,ArithmeticError,FloatingPointError) as e:
+                    rec['fit_error']=str(e);X.coef.fill(0.)
+            amp=opt['amplitudes'] if fitted else [0.]
             S=X.stations(opt['work_rows']);u=TAU*(np.arange(opt['work_angles'])+.173)/opt['work_angles']
             Z=X.components(S,u);V=X.correction(S,u);ball=.25
             rows=[]
