@@ -98,3 +98,40 @@ $$
                       \qquad 0\le t\le\pi/2.                         \tag{7}
 $$
 Differentiate $I(d\Phi_t v_0,d\Phi_t v_0)$ and integrate the two scalar inequalities. This estimate compares the entire movie with the single initial metric $I$. When $\eta=0$, the flow preserves that metric exactly; its $2\pi$ time map is identity since it is an isometry fixing the open hard waist. For a small positive $\eta$ the prescribed finite quarter sweep does not require a periodic extension. The unmarked space image at every time is the same thick closed surface. Inserting the real moving waist mark as in the [complete thick family](R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md) keeps a fixed material metric on the moving patch, the macroscopic material witness, and a genuine change of image. A single finite trial reaches the one-part-per-million metric tolerance if $\eta\le\log(1+10^{-6})/\pi$ and the other checked geometry is present. A family of changing spatial candidates with new initial metrics does not by itself provide a fixed-target refinement. An exact field, or actual uniform residuals tending to zero on a common reference, is still required for that stronger conclusion.
+
+## A physical shape change for the entire measured flow
+
+Suppose the two-component material flow $\Phi_t$ has already been computed on a smooth physical carrier $X$. It need only exist on $0\le t\le\pi/2$ and agree with the registered unit angular flow on the retained open waist. Write $I,II,III$ for its three forms with $dN=dX\,S$. A new scalar normal displacement $f$ makes one globally defined spatial carrier $X_f=X+fN$. Require $f=0$ on the retained open physical pieces, including the marking corridor. The metric at its initial time is exactly
+$$
+I_f= I+2f\,II+f^2 III+df\otimes df.                                      \tag{8}
+$$
+Consequently the linear change of the discrepancy $\Phi_t^*I_f-I_f$ at $f=0$ is $2[\Phi_t^*(fII)-fII]$. Both physical points in the comparison can move. There is no derivative of $f$ in this linear term. The exact quadratic remainder is the difference of the pullback and the initial value of $f^2 III+df\otimes df$. Thus normal position controls can directly reduce the measured metric discrepancy of the whole time interval even when further changes of the material field on the same image cease to improve it.
+
+A convex sufficient step retains the quadratic terms. At each material point put $D_f=dX+d(fN)$ and $G_f=D_f^TD_f$. Given a base displacement $\bar f$, form its affine tangent lower bound
+$$
+A_{\bar f}(f)=G_{\bar f}
+        +D_{\bar f}^{T}(D_f-D_{\bar f})+(D_f-D_{\bar f})^TD_{\bar f}.
+$$
+Then $G_f-A_{\bar f}(f)=(D_f-D_{\bar f})^T(D_f-D_{\bar f})\succeq0$. For any $0<\epsilon<1$, impose **both** inequalities at the same time and material point,
+$$
+\begin{split}
+(D_f\circ\Phi_t\,d\Phi_t)^T(D_f\circ\Phi_t\,d\Phi_t)
+     &\preceq (1+\epsilon)A_{\bar f}(f),\\
+(1-\epsilon) D_f^TD_f
+     &\preceq \Phi_t^* A_{\bar f}(f).
+\end{split}                                                               \tag{9}
+$$
+Each is convex in the coefficients of $f$ for the fixed flow and tolerance. For example $D^TD\preceq H$ is the positive-semidefinite block constraint with diagonal $H,I_3$ and off-diagonal $D^T,D$. They prove $(1-\epsilon)I_f\preceq\Phi_t^*I_f\preceq(1+\epsilon)I_f$. Both conditions are tight at the base to first order, with losses exactly given by the discarded positive squares. The full-time statement requires all times and points, or verified bounds between samples. Finite working sets supply actual spatial search steps. If a previously selected reference $g$ must stay fixed, use $\Phi_t^*G_f\preceq(1+\epsilon)g$ and $\Phi_t^*A_{\bar f}(f)\succeq(1-\epsilon)g$ instead. This latter version permits genuine refinement of one target. Replacing the reference by each new $I_f$ belongs to the earlier shape search.
+
+Here are the corresponding geometric quantities on a smooth base, for the same $f$. Assume $L=1+fS$ is positive, write $W=L^{-1}\nabla_I f$ and $c=(1+|W|_I^2)^{1/2}$. Unit lengths and derivatives on the right use $I$. In a material tangent pair $v,w$ the actual normal, support about any fixed $O$, and second form are
+$$
+\begin{split}
+N_f &= (N-dX(W))/c,\\
+N_f\cdot(X_f-O)&=[N\cdot(X-O)+f-dX(W)\cdot(X-O)]/c,\\
+c\,II_f(v,w)&= II(v,Lw)-\nabla^2 f(v,w)\\
+   &\quad+\langle W,\,df(v)Sw+df(w)Sv+f(\nabla_vS)w\rangle_I .
+\end{split}                                                               \tag{10}
+$$
+Indeed $dX_f(v)=dX(Lv)+df(v)N$, which proves the first two formulas. Differentiate it covariantly and take the negative scalar product with $N_f$ to obtain the last one. Codazzi makes its right side symmetric. These expressions, with $I_f$ in the shape-operator denominator, test the new spatial curvature without replacing it by a label-space proxy. On a fixed closed spherical carrier a shared $O$, $N_f\cdot(X_f-O)>r$ and $\|S_f\|<1/r$ give the two-sided tube of radius $r$: each offset projects diffeomorphically to the unit sphere and its radial distance is strictly increasing with the offset at fixed world direction. Alternatively the [ordered two-point constraints](R938-one-centered-primitive-of-the-latitude-tangent-builds-the-whole-two-ended-spindle-bridge.md) can be applied to the same affine family $X_f$ when a suitable spherical origin is unavailable. The unchanged hard waist supplies the large material displacement. A fixed marked patch and the strict geometric margins still have to be verified on the chosen complete carrier.
+
+If the upper disk contains a true round-intrinsic core, all three of its local angular Killing fields can be used as trace parameters in the initial search. A field with transverse angular axis may cross its original rim and move its original material pole. An exactly Killing field on the completed, connected surface with the specified hard waist has time-$2\pi$ map equal to the identity. This does not prescribe the local angular speed on a core that contains neither a full orbit nor a fixed point. There is a different exact restriction if a genuine open arc of the core rim bounds the connected open region of locally constant Gaussian curvature. An intrinsic isometry preserves this region under the identity component, hence the generator must be tangent along that arc. In polar coordinates centered on the given core pole its transverse radial component is proportional to $c_x\sin u-c_y\cos u$. Vanishing on an open arc forces $c_x=c_y=0$. A finite strain tolerance by itself supplies no such curvature-level restriction.
