@@ -150,8 +150,9 @@ def transverse_frame(A,pdata,B):
         ratio=v/p;R=[a-ratio*b for a,b in zip(T,D,strict=True)]
         er=[a+abs(ratio)*b for a,b in zip(te,de,strict=True)]
         K=-acc/p;M=(B-K/B)/2
-        if M<0:
-            rows.append(dict(station=j,excess=float(-M),kind='intrinsic curvature exceeds B squared',lower=str(-M)));continue
+        if abs(K)>B*B:
+            gap=abs(K)-B*B
+            rows.append(dict(station=j,excess=float(gap),kind='absolute intrinsic curvature exceeds B squared',lower=str(gap)));continue
         ell=pi_upper*p/2
         plain=lower_norm(R,er)-M*ell
         nrm=h.outward_sqrt(sum(z*z for z in R))
