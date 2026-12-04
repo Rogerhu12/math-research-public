@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-04 螺旋环面两周期真实非圆弯曲方向和有限幅度
+
+[首次物理场](computations/periodic-noncircular-helix-torus-macro-direction-and-actual-worlds-20261204.json)从原中心曲线的三个独立整体半径开始，不援用已排的 R1273 比较末相。每个输入固定初态 $g_\rho$，在完整 $q,v$ 周期空间解带实宏弦变化率的三行弯曲问题。前两谱阶使两个物理场分量、纤维中心及一阶角谐均能移动，全部末次谐波输进原未投影矩阵与独立角格。六实际方向各取五个非线性实幅，检查同 $g$ 三谱、全六导曲率、直径、每源两符号球和实际材料弦。零旧比较相位积分和旧椭圆/双曲返回，$\rho$ 只在另起参考世界时换。[源](scripts/r938_move_the_actual_fibers_of_the_helix_torus_with_periodic_world_bending_fields_and_a_prescribed_macro_chord.py)。
+
 ## 2026-12-04 R1273 全物料、全相位度量缺陷与空间修正下界
 
 原式 (5) 的真实完整光滑圆管族已单列为新比较输入。[参数](computations/all-phases-of-the-registered-thick-helix-torus-and-its-required-spatial-correction-20261204.json)固定 $b=1/4,\rho=.345$ 与原 §4 全相位；[脚本](scripts/r938_enclose_every_material_phase_of_the_thick_helix_torus_and_the_world_displacement_needed_to_correct_its_metric.py)用 32768 格有向扭率积分、解析消去每条圆上的物料角，再分支覆盖经度和时间，给唯一欠账的整域相对谱误上、下界。终相另以原度量的真实平行法向短路、相应世界弦和全一阶角谐尾包检验改变实体的最低空间成本。零旧极盘或 U 求解、零重复 R1273 Cauchy 演化。
