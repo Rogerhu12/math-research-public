@@ -1,0 +1,59 @@
+{
+  "completed": 328,
+  "contract_sha256": "7bc37f4a240ab91661969ae8f1545c3bab8a3de9fca21e2e7091939267801c68",
+  "members": {
+    "explicit": [
+      {
+        "file": "b2d21d0be6fb768a8a1c82ec34af8a64dbeb489437b4935a18a4788fb8baedd1.npz",
+        "sha256": "b2d21d0be6fb768a8a1c82ec34af8a64dbeb489437b4935a18a4788fb8baedd1",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "summed": [
+      {
+        "file": "2e35ff328b0399475dc118e55b01f6f47f00fe48e43cd612877d64a818ce12ab.npz",
+        "sha256": "2e35ff328b0399475dc118e55b01f6f47f00fe48e43cd612877d64a818ce12ab",
+        "start": 0,
+        "stop": 4
+      }
+    ],
+    "transverse": [
+      {
+        "file": "c8cee3ad43b3fd8eef3f2570efcee7525e5210e97224d1fb55380262b624f729.npz",
+        "sha256": "c8cee3ad43b3fd8eef3f2570efcee7525e5210e97224d1fb55380262b624f729",
+        "start": 0,
+        "stop": 2
+      }
+    ]
+  },
+  "phase": "directional_derivatives",
+  "previous_members": {
+    "explicit": [
+      {
+        "file": "edd89d3355dd4d3cbb36c7e014bc1218b49caa46583da9d00ad9a7e0835b5330.npz",
+        "sha256": "edd89d3355dd4d3cbb36c7e014bc1218b49caa46583da9d00ad9a7e0835b5330",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "summed": [
+      {
+        "file": "d6993f98af78c82703d06297f3c889efa4c2059c6e957268c5cdc40d48569c6d.npz",
+        "sha256": "d6993f98af78c82703d06297f3c889efa4c2059c6e957268c5cdc40d48569c6d",
+        "start": 0,
+        "stop": 4
+      }
+    ],
+    "transverse": [
+      {
+        "file": "39168f1edd8ef8a0ef3dfdbf040f6ae9f9d1fe714f1180bc975473590941d905.npz",
+        "sha256": "39168f1edd8ef8a0ef3dfdbf040f6ae9f9d1fe714f1180bc975473590941d905",
+        "start": 0,
+        "stop": 2
+      }
+    ]
+  },
+  "schema": "q151-source-fold-blocks-v1",
+  "total": 328
+}
