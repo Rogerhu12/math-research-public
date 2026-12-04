@@ -16,3 +16,5 @@
 47269520437真实P口必要门全过；47270735022保镜全图失败，47272890844释放镜后κ约7.27；宽环03ea/3d23与已付.70强实体双支继续。各唯一官方notes保完整计数/来源/哈希。
 本题以外新增公开workflows：true-scalar-shoulder、full-smooth-shoulder-and-entire-noncircular-core，以及exact/cap所记真实移口恢复、整图/释放双镜、world-bending、right-meridian、有号总场和双材料标签入口；用于本题新科学，均不改根规则。
 native34实际公05:12:56/f615cda2、私05:12:55/29963f16，05:12:58推9283a337；根独核两README/私README/QUEUE无变，0科学。下次真pull计划05:45，绝限06:12:55。继续实际完整图与全域厚度/同g精化。
+
+2026-12-04 05:43 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增题外workflow visible-r938-small-core-all-angle-shape-and-new-outer-clock-20261204.yml，唯一47275456356/3ac36bb1；取已存#3及transport-1，0旧480窗/7LP/FFT；新全角XYZ和外q每次明确另档，未冒同g精化。H科学长哈希以短前缀摘要，唯一notes/configs保全部标识。
