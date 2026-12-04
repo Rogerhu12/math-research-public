@@ -16,8 +16,6 @@ def combine(six):
     a,m,b=(-dot(V,j) for j in (A,M,D));h=(a*G-2*m*F+b*E)/(2*det);k=(a*b-m*m)/det
     root=np.sqrt(np.maximum(0,h*h-k))
     return V,h-root,h+root
-def scalar_table(spline,x,j):
-    return [q[i] for q in []] if False else spline(x,nu=j)
 class RimNormal:
     def __init__(self,curve,co,r,n,width,rr):
         self.curve=curve;self.r=r;self.w=width
@@ -77,7 +75,7 @@ class Crown(C.Model):
             self.sections.append([float(z),float(ratio*rad),float(rad),float(b)])
         self.info['inserted_horizontal_sections']=self.sections
     def block(self,x,a):
-        Q,C0,six=super().block(x,a);N,th=self.normal(x,a);n=C.vals(N)
+        _,_,six=super().block(x,a);N,_=self.normal(x,a)
         Xj=J.vector_jet(six);Cj=[j-self.r*b for j,b in zip(Xj,N)];xt=S.Jet({(0,0):x,(1,0):np.ones_like(x)})
         for z,rx,ry,b in self.sections:
             den=(rx*rx*N[0]*N[0]+ry*ry*N[1]*N[1])**.5
