@@ -1,32 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Read the actual returning H020 compliant/free 295-degree field in its own material-phase extension; correct only when its measured added work fails the original gate. Independently read reverse legacy material work at the three actual H060 canonical phase states, and locate the remaining H150/D150 L2-L3 energy or physical-face differences after restoring their ten signed original progress documents. Reuse every accepted state, natural reference and available full gradient. No whole cycle, tangent spectrum or accepted equilibrium is recomputed by the three read-only jobs.",
+  "purpose": "Extension 125: continue the two actual H010 shoulder fields with joint original-knot assignment, and read the remaining H150 and D150 L2/L3 physical-face profiles from their own signed source documents. Preparatory repairs only; no accepted equilibrium is rerun.",
   "jobs": [
     {
-      "name": "contact-H020-soft-free-return295-own-fine-pad-K16-plus12",
-      "script": "contact_H020_return295_phase_material_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_return295_phase_material_4f20805d.json",
-        "--plan-sha256",
-        "42e35e31d78ae40a64a048efac9d3e0c522f095285d40bed43dfda1eebd72bb3",
-        "--grid-dir",
-        "{grid}",
-        "--cache",
-        "{cache}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "7500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "H060-outgoing-first-three-actual-phase-fields-legacy-virtual-work",
-      "script": "amplitude_H060_three_phase_fields_legacy_work_4f20805d.py",
+      "name": "H010-two-3975-to-4239-shoulders-joint-source-knot-assignment",
+      "script": "amplitude_H010_joint_support_knot_assignment_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -35,16 +13,16 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_three_phase_fields_legacy_work_4f20805d.json",
+        "parameters/amplitude_H010_joint_support_knot_assignment_4f20805d.json",
         "--plan-sha",
-        "997fe9e7aa4c5e49e4811ee4f361d8b20be553c7e7c479d0c0f2f5feb7525915",
+        "5552903ef576b34e9cdd507d7c923fbeb5b4dd880ac6cb478d0b4200329e1957",
         "--minutes",
-        "266"
+        "266",
+        "--max-steps",
+        "75"
       ]
     },
     {
-      "name": "H150-L2-L3-remaining-physical-face-profiles-from-archived-points",
-      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -55,14 +33,14 @@
         "--plan",
         "parameters/amplitude_H150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
         "--plan-sha",
-        "9bbdff130d309864c07fb32e168ccc53c66ffa73bb672ed687eb1983de5c2d30",
+        "31f263a296868b95d792dcab30aa49b1116665fbeb3a82641b49b6ad4e771549",
         "--minutes",
         "260"
-      ]
+      ],
+      "name": "H150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py"
     },
     {
-      "name": "D150-L2-L3-remaining-physical-face-profiles-from-archived-points",
-      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -73,10 +51,12 @@
         "--plan",
         "parameters/amplitude_D150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
         "--plan-sha",
-        "2e01c822a1131278950f03446ffb6240fc3e18e0d4f4706fd8f444b72e447870",
+        "b3741ad1f27819d4296570ce0740a63f67ca5a95c0df4c53e72739c100b87f9c",
         "--minutes",
         "260"
-      ]
+      ],
+      "name": "D150-L2-L3-remaining-physical-face-profiles-from-archived-points",
+      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py"
     }
   ]
 }
