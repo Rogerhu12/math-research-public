@@ -25,3 +25,5 @@
 - [R12](results/R12-exact-moving-prime-denominators-on-original-auxiliary-rays.md)（已证明，中间结果）：每个充分大固定split研究p的原辅助射线上，方向性有理lift确有≫_p X²/log⁴X对精确-2素分母，平均分母对数≫_p X/log²X，并模pth幂及固定S-unit无限独立。通过正式刊本的无条件Artin线性素数星座及完整ray转移证明；此特征零下界仍不计算同Q的整体幂剩余类。
 
 - [R13](results/R13-fixed-sifted-family-and-bounded-original-order-moments.md)（已证明，中间结果）：预先固定的原辅助筛族上，若主目标失败，完整219乘积的所有0<α<1分数阶矩和平均log阶有界，分布紧。未知有限成功p只贡献固定预算；二维Selberg权与异常因子矩估计给完整证明。仍缺实际阶下界。
+
+- [R14](results/R14-diagonal-power-residues-of-exact-moving-denominators.md)（已证明，中间结果）：同一实际Q的R12精确-2素分母，可避任意ηp个Q依赖的pth幂剩余类，η独立研究p；有大量真正非零加项及正比例不同类。完整字符和、Selberg权、Frei–Tinková主常数比较给证明。没有排除全部因子的抵消。
