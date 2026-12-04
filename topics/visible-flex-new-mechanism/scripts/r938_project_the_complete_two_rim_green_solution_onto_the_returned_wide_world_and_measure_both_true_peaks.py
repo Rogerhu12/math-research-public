@@ -79,7 +79,7 @@ def main():
         for num,order in o['green_resolutions']:
             G=harmonic.ClampedGreen(ref,edge['original_left'],edge['original_right'],num,order)
             report=dict(G.info);levels.append(G)
-            # Both design and necessary curvatures. The lower budget with
+            # Both design and necessary curvatures. The more permissive budget with
             # the actual pole distance applies to any closed carrier with these poles.
             v,w=np.polynomial.legendre.leggauss(order);kn=(G.x[:-1,None]+np.diff(G.x)[:,None]*(1+v)/2).ravel()
             weights=(np.diff(G.x)[:,None]*w/2).ravel();A,Q,K=refs(kn)
@@ -95,7 +95,9 @@ def main():
                 Y=G.field(d['x'],d['u'])
                 rawarea=sphere.norm(np.cross(Y[1],Y[2]))
                 r=dict(area_min=float(rawarea.min()),maximum_origin=float(sphere.norm(Y[0]).max()))
-                if r['area_min']>1e-10:r['geometry']=fit.summary(fit.geometry(Y,*p,hard,b))
+                if r['area_min']>1e-10:
+                    try:r['geometry']=fit.summary(fit.geometry(Y,*p,hard,b))
+                    except (np.linalg.LinAlgError,ValueError) as err:r['unresolved_tangent_spectrum']=str(err)
                 r['parent_vs_green_rms']=shoot.compare(d['material'],Y,ref,d['x'],d['u'])
                 report['raw_data'].append(r)
             diagfield=dump('entire-wide-harmonic-forcing-%d.json'%num,report.pop('per_mode'))
