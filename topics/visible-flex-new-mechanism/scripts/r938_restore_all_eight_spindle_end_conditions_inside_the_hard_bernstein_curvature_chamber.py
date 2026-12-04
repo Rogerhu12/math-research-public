@@ -73,6 +73,21 @@ def restore(grid,q,initial,lo,hi,trust,opt):
         if read['end_norm']<opt['end_tolerance'] and read['signed_hard_maximum']<=opt['hard_tolerance']:
             return z,history
         if it==opt['restoration_iterations']:break
+        # HiGHS has a finite equality tolerance. A small last residual is resolved
+        # with the physical Newton endpoint map; a full coefficient read follows,
+        # so this operation cannot silently release any active hard inequality.
+        if it==0 or (read['end_norm']<1.e-5 and read['signed_hard_maximum']<1.e-6):
+            closed=grid.close(z)
+            if closed is not None and np.all(closed>=lo-2e-12) and np.all(closed<=hi+2e-12):
+                closed_read=report(grid,closed)
+                history.append(dict(point=closed.tolist(),endpoint_projection=True,read=closed_read))
+                if closed_read['shared_node_norm']!=0.:raise ArithmeticError('Endpoint closure moved a structural zero')
+                if closed_read['end_norm']<opt['end_tolerance'] and closed_read['signed_hard_maximum']<=opt['hard_tolerance']:
+                    return closed,history
+                if it==0 or max(closed_read['end_norm'],closed_read['signed_hard_maximum'])<max(read['end_norm'],read['signed_hard_maximum']):
+                    z=closed;read=closed_read
+                else:
+                    history.append(dict(point=z.tolist(),retained_local_point=True,read=read))
         err,E=ends(grid,z,True);groups=c.hard_rows(z)
         vals,G,take=hard_matrix(c,z,groups)
         # Constant rows, including the permanent mixed-sign zero, must satisfy the
