@@ -24,16 +24,18 @@ def restore(cfg,shoulder,old,new,doc):
     with np.load(old/cfg['axis_file'],allow_pickle=False) as f:w=recover_world(cfg,shoulder,old,dict(f),doc)
     parent=Field(w,cfg,None)
     with np.load(new/'released-mirrors-final-controls.npz',allow_pickle=False) as f:z=f['control']
-    with np.load(new/'released-mirrors-final-layout-1.npz',allow_pickle=False) as a:
+    cur=[];gr=[]
+    for layer in (0,1):
+      with np.load(new/('released-mirrors-final-layout-%d.npz'%layer),allow_pickle=False) as a:
         ri=np.arange(0,len(a['r']),17);ui=np.arange(0,len(a['u']),23);r=a['r'][ri];u=a['u'][ui]
         X=parent.jets(r,u,z);_,G,_,k=measures(X,w.g.geometry(r)[0],a['s'][ri],u)
         err=[np.max(abs(X[0]-a['xyz'][ri][:,ui])),np.max(abs(G-a['gram'][ri][:,ui])),np.max(abs(k-a['principal'][ri][:,ui]))]
-        doc['restored_released_xyz_gram_kappa_error']=err
+        doc.setdefault('restored_released_xyz_gram_kappa_errors',[]).append(err)
+        if max(err)>2e-8:raise ValueError('The accepted physical parent was not restored')
         i,j=np.unravel_index(np.argmax(np.max(abs(a['principal']),axis=-1)),a['principal'].shape[:2])
-        cur=(float(a['r'][i]),float(a['u'][j]))
+        cur.append((float(a['r'][i]),float(a['u'][j])))
         v=np.max(abs(np.linalg.eigvalsh(a['gram'])-1.),axis=-1)
-        i,j=np.unravel_index(np.argmax(v),v.shape);gr=(float(a['r'][i]),float(a['u'][j]))
-    if max(err)>2e-8:raise ValueError('The accepted physical parent was not restored')
+        i,j=np.unravel_index(np.argmax(v),v.shape);gr.append((float(a['r'][i]),float(a['u'][j])))
     return w,parent,z,cur,gr
 
 
@@ -86,10 +88,9 @@ def design(field,params,work,cur,gr):
     # Baseline and trial both include the last independent parent's actual curvature and metric peak neighborhoods.
     nr,nu=work;r0=field.r0
     r=np.unique(np.clip(np.r_[np.linspace(.001,1,nr),r0,r0+.06*field.width,r0+.5*field.width,
-                            r0+field.width,cur[0]+np.array([-.003,0.,.003]),
-                            gr[0]+np.array([-.003,0.,.003]),np.sqrt(field.g.cut),.9997],.0001,1))
+                            r0+field.width,np.ravel([[v[0]+s for s in (-.003,0.,.003)] for v in cur+gr]),np.sqrt(field.g.cut),.9997],.0001,1))
     u=TAU*(np.arange(nu)+.29)/nu
-    for a in (cur[1],gr[1]):
+    for _,a in cur+gr:
         u=np.r_[u,np.mod(a+np.arange(-2,3)*.0027,TAU),np.mod(-a+np.arange(-2,3)*.0027,TAU)]
     u=np.unique(u);Z=field.jets(r,u,params);p=field.g.geometry(r)[0]
     try:g=positive_spectra(Z,p)
@@ -132,9 +133,9 @@ def solve(f,cfg,out,doc,save,cur,gr):
     r0=f.r0;layouts=[]
     for j,(nr,nu) in enumerate(cfg['annulus_solve_layouts']):
         r=np.unique(np.r_[np.linspace(.003,r0,9),np.linspace(r0,1,nr),r0+.5*f.width,r0+f.width,
-                          np.sqrt(f.g.cut),cur[0],gr[0],.997,.9994,.9999])
+                          np.sqrt(f.g.cut),[v[0] for v in cur+gr],.997,.9994,.9999])
         u=TAU*(np.arange(nu)+(.17,.57)[j])/nu
-        for a in (cur[1],gr[1]):
+        for _,a in cur+gr:
             off=np.array([-.0081,-.0027,0.,.0027,.0081])
             u=np.r_[u,np.mod(a+off,TAU),np.mod(-a+off,TAU),np.mod(a+np.pi+off,TAU)]
         layouts.append(Layout(f,r,np.unique(u),cfg))
