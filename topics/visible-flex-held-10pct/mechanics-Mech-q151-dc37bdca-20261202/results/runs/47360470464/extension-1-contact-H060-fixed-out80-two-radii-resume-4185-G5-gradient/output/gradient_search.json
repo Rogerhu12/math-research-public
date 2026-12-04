@@ -1,0 +1,14 @@
+[
+  {
+    "stage": "true 4096 source gradient line search",
+    "max_trial_reads": 18,
+    "initial_gradient_inf": 3.836429135090469e-05,
+    "trial_source_evaluations": 3,
+    "accepted_steps": 1,
+    "rejected_invalid_trial": false,
+    "final_gradient_inf": 1.151131504122143e-05,
+    "initial_potential_J": 0.14563642285659242,
+    "final_potential_J": 0.14563642285659226,
+    "stationary": true
+  }
+]
