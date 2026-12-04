@@ -618,7 +618,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-**H150四种厚度的定幅曲线。** 每种厚度有五个方位，每支有24个从满幅到 $C/C_0=1/24$ 的实态，115条正幅相邻连接均已核实。0°从自然A缩幅升能；30°在半幅采得最低能，下一段径向反力变号。45°、60°、90°随减幅逐点降能。四种厚度各自的零幅平衡独立测得，图中以空心点表示。
+**H150四种厚度的定幅曲线。** 每种厚度有五个方位，每支有24个从满幅到 $C/C_0=1/24$ 的实态，115条正幅相邻连接均已核实。0°从自然A缩幅升能；30°在半幅采得最低能，下一段径向反力变号。45°、60°、90°随减幅逐点降能。各厚度的零幅平衡独立测得，原120点图以空心点标出。
 
 | 厚度/mm | 0°末个正幅能量/J | 30°满幅能量/J | 30°半幅能量/J | 30°从半幅到11/24的两端幅反力/N | 独立零幅能量/J |
 |---:|---:|---:|---:|---:|---:|
@@ -627,7 +627,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 | .4 | .01232842 | .01449106 | .01035397 | +.04968，−.07632 | .01330106 |
 | .8 | .09439988 | .11086187 | .07926401 | +.41323，−.55508 | .10190823 |
 
-0.1 mm的0°、30°、45°和0.2 mm的0°、30°末段已在G3单独驻定。0.1、0.2及0.4 mm仍在续算。0.8 mm五支已双源接合，最大配准RMS为1.21×10⁻⁸ mm。0.8 mm的30°自由低幅井到独立零幅态的能差为.02267693 J；正幅采样线上的内部鞍垒仍待识别。[.1与.2 mm逐场表](results/H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json) · [.4 mm逐场表](results/H150_h040_L2_120_positive_fixed_amplitudes.csv) · [.8 mm逐场表](results/H150_h080_L2_120_positive_fixed_amplitudes.csv)。
+0.1与0.8 mm的五支均已通过双源零端接合，最大配准RMS分别为1.70×10⁻⁷和1.21×10⁻⁸ mm。0.1 mm、30°由半幅采样最低点到零幅升能47.3168 µJ；独立自由低幅井到零幅的能差为47.4148 µJ，0.8 mm对应能差为.02267693 J。内部鞍垒尚未确定。0.2和0.4 mm仍待双源接合。[.1 mm完整125点](results/H150_h010_L2_125_actual_zero_connections_4f20805d.json) · [.2 mm](results/H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json) · [.4 mm](results/H150_h040_L2_120_positive_fixed_amplitudes.csv) · [.8 mm](results/H150_h080_L2_120_positive_fixed_amplitudes.csv)。
 
 ![H150、厚0.1 mm在五个方位的实测总能、膜能及弯能随正幅的变化](results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes.png)
 
