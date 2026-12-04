@@ -1,0 +1,37 @@
+{
+  "families": [
+    {
+      "size": "H150",
+      "physical_plan": [
+        "parameters/amplitude_H020_H080_measured_equator_shoulders_local_peak_relaxation_4f20805d.json",
+        "9a84afd1192840e2a7f891cc754d6789f092fd6eae6b3fc11541ee6d50b8b440"
+      ],
+      "grid_envelope": [
+        "parameters/amplitude_H020_zero_H080_full_4107_archived_native_grid_4f20805d.json",
+        "4642b50272c6fc51d70e4669eb10f39f40df096415458da6137b0d8d44b6f736"
+      ],
+      "producer": {
+        "producer": "47417867513/1/H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid/15886441729/7af678ebb483eec1db559e3ab466b622915f2bf6d8625eb02042b4ac1a023b61",
+        "manifest_sha256": "1fbfe34a898407e78bce807cd48091e93542c58c0b02bcf053ba254106c6d1cf",
+        "source_sha": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8",
+        "entry_sha256": "8d0128eca9775dca5d5e546b802b45f709c86b86f0cec5fdae2e5f779fa5e1b9"
+      },
+      "selected": {
+        "H150_h080-a90-i00": [
+          "exterior"
+        ]
+      },
+      "point_sha256": {
+        "H150_h080-a90-i00": "4bd279b0c539a9f0fd2d94133dc9db165c069246531d623435cadb1320fd5b4a"
+      }
+    }
+  ],
+  "operators": {
+    "scripts/amplitude_H080_actual_full_exterior_peak_pair_4f20805d.py": "3838edaac2747c0902316177b0fd1e8eec8c08e110cf6ee49e53fa859c8bb491",
+    "scripts/amplitude_four_outstanding_face_peak_locations_4f20805d.py": "8c9257c2642537a8c97e0a4e1edc2a7b092143a1716f86b439dc62cd0a9e828a",
+    "scripts/amplitude_two_shoulder_states_from_archived_native_grid_4f20805d.py": "8d0128eca9775dca5d5e546b802b45f709c86b86f0cec5fdae2e5f779fa5e1b9",
+    "scripts/amplitude_measured_local_peak_sources_4f20805d.py": "a3375aac500942c128bc41733197066f2cf6f4fc6ccadd5e2d56c58eb1d36653",
+    "scripts/amplitude_measured_local_peak_relaxation_4f20805d.py": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820"
+  }
+}

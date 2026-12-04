@@ -21552,6 +21552,12 @@
       "provenance_file": "results/source_receipts/public_batch_146_inputs_4f20805d.json",
       "provenance_sha256": "7dc0184f276f0e3c7153c53aedfedfc5973749b930670dc022384394c6eb8b00",
       "provenance_bytes": 3494
+    },
+    "five_measured_meridian_states_and_verified_source_layout_continuations_147": {
+      "request_sha256": "fdd47554931fb56ae8670fb294dfd5717599bd14f0e7c785cb44658d82158440",
+      "provenance_file": "results/source_receipts/public_batch_147_inputs_4f20805d.json",
+      "provenance_sha256": "298f51a0f3390e0e90bbd07c12ef86f81295549323881cd7a594822687ca8947",
+      "provenance_bytes": 5922
     }
   }
 }

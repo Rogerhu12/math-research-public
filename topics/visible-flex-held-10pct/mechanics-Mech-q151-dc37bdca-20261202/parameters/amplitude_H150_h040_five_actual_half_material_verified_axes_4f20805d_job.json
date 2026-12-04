@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h040-five-actual-half-fields-physical-source-metric-replay",
+      "script": "amplitude_H150_actual_half_material_source_axes_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_five_actual_half_material_verified_axes_4f20805d.json",
+        "--plan-sha",
+        "328fed4c5d01ddfc46104c266d6ab684fd7bfb8ea2bd7b569965ed7fc3cdfbff",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}

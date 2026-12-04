@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "directory": "results/runs/47417867513/extension-1-H010-full-and-zero-4371-to-4503-at-the-measured-face-extrema",
+      "case": "H010-full-and-zero-4371-to-4503-at-the-measured-face-extrema",
+      "job_id": 145338361152,
+      "source_sha": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8",
+      "run_id": 47417867513,
+      "entry_sha256": "75c080c46017802e3a2b2a26b9115334d219317f8af8ad70807ed514b2ea0fa0",
+      "plan_sha256": "6d13682ca60d63514d741e1232dedc432a91e59d4e28bcaf0893a3db7f1aa501",
+      "manifest_sha256": "2bc5998716c1613fe1a93554aa1078f5db69c24ab4b3257c16babf10f1b44c52",
+      "artifact_id": 15887751832,
+      "zip_bytes": 172692960,
+      "zip_sha256": "33111ccbefea703ffd3102aa9bf8fc5e65e5613ad1e80bda93369564fdd7a6d3",
+      "fields": [
+        "H150_h010-a90-i00",
+        "H150_h010-zero90"
+      ]
+    },
+    {
+      "directory": "results/runs/47417867513/extension-1-H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid",
+      "case": "H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid",
+      "job_id": 145338361059,
+      "source_sha": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8",
+      "run_id": 47417867513,
+      "entry_sha256": "8d0128eca9775dca5d5e546b802b45f709c86b86f0cec5fdae2e5f779fa5e1b9",
+      "plan_sha256": "4642b50272c6fc51d70e4669eb10f39f40df096415458da6137b0d8d44b6f736",
+      "manifest_sha256": "1fbfe34a898407e78bce807cd48091e93542c58c0b02bcf053ba254106c6d1cf",
+      "artifact_id": 15886441729,
+      "zip_bytes": 286258205,
+      "zip_sha256": "7af678ebb483eec1db559e3ab466b622915f2bf6d8625eb02042b4ac1a023b61",
+      "fields": [
+        "H150_h020-zero90",
+        "H150_h080-a90-i00"
+      ]
+    },
+    {
+      "directory": "results/runs/47417867513/extension-1-D150-full-3843-to-3975-at-the-measured-exterior-peak",
+      "case": "D150-full-3843-to-3975-at-the-measured-exterior-peak",
+      "job_id": 145338361156,
+      "source_sha": "5aab33fac36c5203cb16fdfffceaaebf0d878cc8",
+      "run_id": 47417867513,
+      "entry_sha256": "75c080c46017802e3a2b2a26b9115334d219317f8af8ad70807ed514b2ea0fa0",
+      "plan_sha256": "21d0c4a0099a62658ba75f3fe4f7c9d0f4c1819a5d59d007fd0c49607f998d53",
+      "manifest_sha256": "18ecef6163ccd3157611b830317d6d6126636f8a415b6f121f252fe3ed9923f9",
+      "artifact_id": 15885063404,
+      "zip_bytes": 140868688,
+      "zip_sha256": "d53139ad36b91d8d8627614d7b4ebb93884241ac99e76f9f1a67a7a33016bccf",
+      "fields": [
+        "D150_h060-a90-i00"
+      ]
+    }
+  ]
+}

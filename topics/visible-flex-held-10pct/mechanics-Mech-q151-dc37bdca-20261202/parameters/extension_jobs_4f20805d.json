@@ -1,54 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 146: continue the measured H150 0.2 mm compliant return-295 field and H150 0.4 mm compliant outgoing-270 pressure field from their original states and exact saved shell gradients. Independently compare two actual D150 increments, 40 to 42.5 to 45 degrees, against the original 5-degree event at the same control.",
+  "purpose": "Extension 147: record the five actually solved meridian refinements, localize only the remaining H150 0.8 mm exterior-peak discrepancy, and continue the three H150 half-amplitude groups after explicit replay of their already verified physical source tensors and material coordinates. Numerical layout hashes are distinguished from physical identities. The exact shoulder cache remains an unused, measured source helper.",
   "jobs": [
     {
-      "name": "contact-H020-soft-return295-actual-839-G5-budget-and-two-fingers",
-      "script": "contact_H020_return295_actual_G5_checkpoint_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_return295_actual_839_G5_budget_4f20805d.json",
-        "--registration-sha256",
-        "fdd68ce305898b144daff5431b6739340cc486d1249db134eee1f74af9e93a01",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H040-soft-free270-2435-joined-actual-pressure-G5-newton",
-      "script": "contact_H040_M16_pressure_budget_newton_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_M16_pressure_actual2435_budget_4f20805d.json",
-        "--registration-sha256",
-        "d3678f8909d1dc2e717197332766b3dd7390fca1e7babbc660d1641667d7284d",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "D150-two-local-phase-increments-from-actual40-to42p5-and45",
-      "script": "amplitude_D150_local_two_step_phase_history_4f20805d.py",
+      "name": "H080-full90-exterior-peak-location-on-two-solved-fields",
+      "script": "amplitude_H080_actual_full_exterior_peak_pair_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -57,13 +13,65 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_D150_local_outgoing40_42p5_45_4f20805d.json",
+        "parameters/amplitude_H080_actual_full_exterior_peak_pair_4f20805d.json",
         "--plan-sha",
-        "ef13e0dc3b0c3380307ed5bf3be8d290adf57a19ec01019effb3c7d9eb1106d1",
+        "5053468637d215105f7efa7047f13a7c1f60f5d718c985c30dc46e55ea30f841",
         "--minutes",
-        "270",
-        "--max-steps",
-        "65"
+        "255"
+      ]
+    },
+    {
+      "name": "H150-h010-five-actual-half-fields-physical-source-metric-replay",
+      "script": "amplitude_H150_actual_half_material_source_axes_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_five_actual_half_material_verified_axes_4f20805d.json",
+        "--plan-sha",
+        "34e597e8ee423cdaba978494bb39c14493fc8453ec981e605d25d89ff5e31e67",
+        "--minutes",
+        "267"
+      ]
+    },
+    {
+      "name": "H150-h020-five-actual-half-fields-physical-source-metric-replay",
+      "script": "amplitude_H150_actual_half_material_source_axes_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h020_five_actual_half_material_verified_axes_4f20805d.json",
+        "--plan-sha",
+        "d1fe8183c6a16a735e8c7be62cf5236e161eefe411b639053c633dada29ba12e",
+        "--minutes",
+        "267"
+      ]
+    },
+    {
+      "name": "H150-h040-five-actual-half-fields-physical-source-metric-replay",
+      "script": "amplitude_H150_actual_half_material_source_axes_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_five_actual_half_material_verified_axes_4f20805d.json",
+        "--plan-sha",
+        "328fed4c5d01ddfc46104c266d6ab684fd7bfb8ea2bd7b569965ed7fc3cdfbff",
+        "--minutes",
+        "267"
       ]
     }
   ]

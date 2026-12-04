@@ -1,0 +1,18 @@
+{
+  "name": "H080-full90-exterior-peak-location-on-two-solved-fields",
+  "script": "amplitude_H080_actual_full_exterior_peak_pair_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H080_actual_full_exterior_peak_pair_4f20805d.json",
+    "--plan-sha",
+    "5053468637d215105f7efa7047f13a7c1f60f5d718c985c30dc46e55ea30f841",
+    "--minutes",
+    "255"
+  ]
+}
