@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.json",
+        "--plan-sha",
+        "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "60"
+      ],
+      "name": "H060-five-half-fields-from-measured-natural-cross",
+      "script": "amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py"
+    }
+  ]
+}
