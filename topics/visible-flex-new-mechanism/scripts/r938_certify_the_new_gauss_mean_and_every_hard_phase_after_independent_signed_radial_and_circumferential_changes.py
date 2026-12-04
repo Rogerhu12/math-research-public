@@ -54,11 +54,11 @@ def alpha_derivatives(profile,state,depth):
     return out
 def certificate(profile,state,cap,knots,coef,nu,depth,raw,den,M,slopes,lower_by_phase):
     scale=RationalScale(knots,coef,False);lapse=RationalScale(knots,nu,False)
-    raw=mean.phase.cells(profile,state,depth,Q(1,5));ad=alpha_derivatives(profile,state,depth)
+    cells=mean.phase.cells(profile,state,depth,Q(1,5));ad=alpha_derivatives(profile,state,depth)
     xx=list(map(lambda x:Q(float(x)),profile.x))
     widths=[(h-l)/2**depth for l,h in zip(xx,xx[1:]) for _ in range(2**depth)]
     t=xx[0];rows=[];table=[];length=arb(0);Kmax=arb(0)
-    for dt,(_,al,p,pt,cur,_,_),at in zip(widths,raw,ad):
+    for dt,(_,al,p,pt,cur,_,_),at in zip(widths,cells,ad):
         w,wt,wtt=scale.interval(t,t+dt);v,vt,_=lapse.interval(t,t+dt);t+=dt;e=w.exp();eta=(w+v).exp()
         pn=e*p;ptn=e*(pt+p*wt);mu=(-cur-al*p*wtt-(al*pt+at*p/2)*wt+al*vt*(pt+p*wt))*(-w-2*v).exp()
         K=mu/pn;Kmax=max(Kmax,abs(K).upper());length+=a(dt)*eta/al.sqrt()
