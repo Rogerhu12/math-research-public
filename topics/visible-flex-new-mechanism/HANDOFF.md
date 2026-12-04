@@ -4,8 +4,8 @@
 
 ## 实际同步与规则
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-04 16:44:51 UTC / 4f357e3538dde39328d7af02d753db5030d0dd77**。
-私库最近实际终端 pull 为 **2026-12-04 16:44:51 UTC / 00b7741431113e6f206fcdae6a8dfdd618f0182a**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-04 17:12:46 UTC / a446f56cfe90671895ccd53029a31c563eeb9c27**。
+私库最近实际终端 pull 为 **2026-12-04 17:12:46 UTC / a72a460b9ac3f40c16ba14b2ffb9dbb80b7716e3**；QUEUE本会话/2026-12-02进行中。
 native60：47338694090/attempt10/job145202963978；公先16:44:46，push e801a3bc1ace5e3bd7445448bac6b07dd87b960a。根按两head核三README/QUEUE同59。art15862577356，全hash见log-2026-12-04.md。
 **下一计划17:10、绝限17:44:51 UTC，rerun145202963978。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁止force。原native50无job启动失败，51已恢复。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3510c945b3a7dd7c4a4484354094bd8c6987d7e1。
