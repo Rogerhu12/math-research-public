@@ -5,7 +5,7 @@
     "--plan",
     "{task}/parameters/contact_H020_return295_phase_material_4f20805d.json",
     "--plan-sha256",
-    "13009f46c572924734bd432c58b2669befff15523219b83b7cd01a4012204337",
+    "42e35e31d78ae40a64a048efac9d3e0c522f095285d40bed43dfda1eebd72bb3",
     "--grid-dir",
     "{grid}",
     "--cache",

@@ -35,13 +35,19 @@ def restore(a):
         rec=json.loads(member(z,rr,'phase_work_summary.json'))
         check((rec['plan'],rec['producer'])==(a.plan_sha256,digest(__file__)) and rr['script_sha256']==rec['producer'],
               'Different checkpoint producer or numerical chart')
+        names=set(z.namelist());skipped=[]
         for key in rr['outputs']:
             rel=Path(key)
             if rel.is_absolute() or '..' in rel.parts:continue
             take=(key in ('phase_work_summary.json','phase_frame.json','material_work.npz','same_field.json') or
                   (rel.parts[0] in ('reference_arrays','field') and rel.suffix in ('.npz','.json','.jsonl')))
             if take:
+                if key not in names and key=='field/fine_trials.jsonl':
+                    skipped.append(key)
+                    continue
                 dst=a.out/rel;dst.parent.mkdir(parents=True,exist_ok=True);dst.write_bytes(member(z,rr,key))
+        if skipped:
+            save(a.out/'absent_diagnostic_logs.json',dict(partial_archive=registration,mirror_only=skipped))
 
 
 def run(a):
