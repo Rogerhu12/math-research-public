@@ -1,0 +1,234 @@
+{
+  "scope": "Test two compact patches at the actual parent pressure points. All full-shell peaks are read after any real correction; the two spring travels remain independent.",
+  "anchor": {
+    "run": "47270394616",
+    "case": "contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads",
+    "source_sha": "10299d12c452c9e5233a92c7642a3bd5ac608cd3",
+    "job_id": 144831387994,
+    "receipt_path": "results/runs/47270394616/extension-1-contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads/run.json",
+    "receipt_sha256": "650423fc4097e067a7dbed9777377e38711caf3b88c4eb1fcd9b10b9dc4de7d8",
+    "artifact_id": 15813299535,
+    "zip_bytes": 108165126,
+    "zip_sha256": "94237cd195a00d9a64cca42abf48cd62659b837991e14599df6d154075937415",
+    "producer_sha256": "081545dc0e7d8c0f68cbbf395451860b273e3dddefe2eb5f68d89c12ec91706c",
+    "producer_plan": "parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d.json",
+    "producer_plan_sha256": "7cecbe13c7d6eeb55d5e9778caff0d239dd3075e053113947e646b4e44cf0de2",
+    "summary_sha256": "b8977c9266d3b26d3dd5ff612e0e4eaf275a3549ac5808019602097b8d3a9665",
+    "detail_name": "ritz_result.json",
+    "detailed_sha256": "f87e63723bb2328374904205e80a2be8b96cb361be8d1eb624a9ec590d61a12e",
+    "spectrum_name": "current_soft_spectrum.json",
+    "spectrum_sha256": "c978e61594059995cdeb09d45691dbe783fa1c17c4b55152acc6a757da635008",
+    "spectrum_head": {
+      "dimension": 2963,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.001634252570599095,
+      "tolerance": 0.0002,
+      "projected_inf": 6.204269437759535e-06
+    },
+    "endpoint": "completed/ace05acebe62719530729c03ea7aabc1fb3171028b0ccfed58a0d8a654291463.npz",
+    "endpoint_sha256": "ace05acebe62719530729c03ea7aabc1fb3171028b0ccfed58a0d8a654291463",
+    "x_sha256": "2cca7035141323fc1a56d660c8576a5ed15b65aeec60fba9c95617d2acb66c0d",
+    "d_sha256": "1526e90a1269c3d2641e2132031c9c4792ac8b0478aeb86b34aee01e77ec8cba",
+    "progress_sha256": "55455311f974b2df1396a5555f0f03819d1bd2ed4439ef1820cc8b6dcc7972cb",
+    "h_mm": 0.8,
+    "index": 54,
+    "theta_deg": 270.0,
+    "direction": "increasing"
+  },
+  "coordinates": [
+    2967,
+    2961,
+    2
+  ],
+  "row_block": 256,
+  "coverage_path": "results/contact_H080_M20_pressure_support_coverage_4f20805d.json",
+  "coverage_sha256": "f93959056901972d023b697b94bf0171a7f4363fe6949e55461c1c6aeb0dcd37",
+  "radius_factors": [
+    5.0
+  ],
+  "pressure_peaks": [
+    {
+      "label": "plus",
+      "pressure_peak_material": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.01164959169458124,
+        "u": 3.141592653589793
+      },
+      "area_mm2": 3.195157278656608
+    },
+    {
+      "label": "minus",
+      "pressure_peak_material": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.01164959169458124,
+        "u": 0.0
+      },
+      "area_mm2": 3.195157278656608
+    }
+  ],
+  "measured_peak_locations": {
+    "middle_min": {
+      "strain": -0.0016058933463601352,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.0004588059799648589,
+      "u_rad": 3.141592653589793,
+      "sample": "hotspot zoom 1",
+      "reference_midsurface_body_mm": [
+        -70.16083420134693,
+        3.929189812084682e-15,
+        0.027932418790286205
+      ],
+      "current_midsurface_body_mm": [
+        -61.50922200056637,
+        -1.567474032104169e-10,
+        -0.5787288806352332
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 0.6821162775491275,
+        "minus": 123.02144600462981
+      }
+    },
+    "middle_max": {
+      "strain": 0.0012149855690485904,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.0027717919587358208,
+      "u_rad": 3.141592653589793,
+      "sample": "quadrature",
+      "reference_midsurface_body_mm": [
+        -70.16084116483019,
+        3.929635506773144e-15,
+        0.16874857146041625
+      ],
+      "current_midsurface_body_mm": [
+        -61.50875839959281,
+        -1.5645911253969658e-10,
+        -0.43774274170706096
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 0.5411315246745162,
+        "minus": 123.02028146927654
+      }
+    },
+    "exterior_min": {
+      "strain": -0.008941481767017137,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.002274591694581246,
+      "u_rad": 3.141592653589793,
+      "sample": "plus contact neighborhood",
+      "reference_midsurface_body_mm": [
+        -70.16083803533094,
+        3.929439984782672e-15,
+        0.13847868280288408
+      ],
+      "current_midsurface_body_mm": [
+        -61.508831069163115,
+        -1.5652841320336037e-10,
+        -0.4680492956953165
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 0.5714377615613084,
+        "minus": 123.02049118047864
+      }
+    },
+    "exterior_max": {
+      "strain": 0.005916126585786933,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.03353368000037035,
+      "u_rad": 4.71238898038469,
+      "sample": "equator",
+      "reference_midsurface_body_mm": [
+        -1.6295277445768573e-14,
+        -51.82706862528902,
+        2.041059639942046
+      ],
+      "current_midsurface_body_mm": [
+        -1.0124134322371838e-11,
+        -60.09491602221888,
+        1.4286421646482574
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 86.00393183827612,
+        "minus": 86.00393183828399
+      }
+    },
+    "interior_min": {
+      "strain": -0.005605767912219283,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.03353368000037035,
+      "u_rad": 4.71238898038469,
+      "sample": "equator",
+      "reference_midsurface_body_mm": [
+        -1.6295277445768573e-14,
+        -51.82706862528902,
+        2.041059639942046
+      ],
+      "current_midsurface_body_mm": [
+        -1.0124134322371838e-11,
+        -60.09491602221888,
+        1.4286421646482574
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 86.00393183827612,
+        "minus": 86.00393183828399
+      }
+    },
+    "interior_max": {
+      "strain": 0.008439631992049728,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.03221537740919763,
+      "u_rad": 3.141592653589793,
+      "sample": "hotspot zoom 1",
+      "reference_midsurface_body_mm": [
+        -70.17181904984707,
+        4.071973314711754e-15,
+        1.9612386155595647
+      ],
+      "current_midsurface_body_mm": [
+        -61.54222182917396,
+        -1.528159884522922e-10,
+        1.3562952425484949
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 1.2533145009776545,
+        "minus": 123.05893309089635
+      }
+    }
+  },
+  "outer_band_documentation": {
+    "plan": {
+      "path": "parameters/contact_H080_actual_K24_M12_at_270_fine_pad_outer_band_recovery_4f20805d.json",
+      "sha256": "a35ce76f50e809ec8ce2bc7d25e4c175943294ef8f19b53097b829d279b23d91"
+    },
+    "summary": {
+      "path": "results/runs/47224326225/extension-1-contact-H080-soft-270-M12-finer-pads-checked-outer-band/output/fine_pad_summary.json",
+      "sha256": "be1ba2f3a0b4a81cb95a75ea8b282f48b2361cae648d6d6f0553e389e0828f6f"
+    },
+    "replay": {
+      "path": "results/runs/47224326225/extension-1-contact-H080-soft-270-M12-finer-pads-checked-outer-band/output/pad_replay_components.json",
+      "sha256": "c2353b1608e598f8d744e08d8916779ce5723af173f561c1f0d9de0ceb39a16b"
+    }
+  },
+  "implementation": {
+    "contact_measured_finer_pad_field_4f20805d.py": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+    "contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
+    "contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+    "contact_footprint_reference_metric_4f20805d.py": "b29c244b2b0ef31f37db0d67551f2ef165617b61c69fa25b51680d3ad2cf64d3",
+    "contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "contact_footprint_source_tangent_4f20805d.py": "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a",
+    "contact_material_shoulder_moments_4f20805d.py": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+    "contact_held_actual_fine_direction_4f20805d.py": "e91f3447e2e43d5ebc675efb3196e6690af8761353bc823e4b67e6961228ba8e",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_held_exterior_local_indentation_4f20805d.py": "da9073462889db5a1e937afad53e360f2f3afe44d2dc63a92f4e194b73456cee",
+    "contact_inactive_native_band_4f20805d.py": "6e267c4b506075cb161b5de446df5e58c572855b3cae196a147f3121c960fc8a",
+    "contact_measured_outer_band_evidence_4f20805d.py": "1d18d5b694f3705d540ec47e16edd6ed22ed1a388479e586227611b403c3ce2d",
+    "contact_held_material_equator_4f20805d.py": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2"
+  }
+}

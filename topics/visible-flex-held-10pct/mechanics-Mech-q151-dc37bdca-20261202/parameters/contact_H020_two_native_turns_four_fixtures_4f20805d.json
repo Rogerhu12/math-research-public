@@ -1,0 +1,26 @@
+{
+  "first_cycle_comparisons": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+  "first_cycle_comparisons_sha256": "48bdd26e1c92e649a2eca8b282bd73f3aea699e85763649da734f05d328eeaa8",
+  "fixtures": {
+    "h020-fixed-free": {
+      "receipt": "results/contact_H020_fixed_free_second_turn_received_4f20805d.json",
+      "receipt_sha256": "9555f05a0b69257ce1d6b3f92123340793d7ac666d913122ee41236f33df9596",
+      "key": "fixed_free"
+    },
+    "h020-fixed-sync": {
+      "receipt": "results/contact_H020_measured_phase_and_second_turn_received_4f20805d.json",
+      "receipt_sha256": "0562fd1dc364a4a14a0d1ddc07d1b43c07b6af39c823ba58e5da7fe82f14769f",
+      "key": "fixed_sync_second_turn"
+    },
+    "h020-compliant-free": {
+      "receipt": "results/contact_H060_source2048_H080_sync_pad_H020_second_turn_4f20805d.json",
+      "receipt_sha256": "782e57ab5c47c355d993b4f5b39ed4ee7d77a9884e786a061abb6d80315ac941",
+      "key": "soft_free_second_turn"
+    },
+    "h020-compliant-sync": {
+      "receipt": "results/contact_H020_compliant_sync_second_turn_received_4f20805d.json",
+      "receipt_sha256": "302a14b79d264eb894f53036193892005ab764246fe2038c8682b566f601f56a",
+      "key": "compliant_sync"
+    }
+  }
+}

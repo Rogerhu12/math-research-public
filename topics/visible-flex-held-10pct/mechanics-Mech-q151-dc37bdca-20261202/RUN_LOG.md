@@ -555,10 +555,10 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 
 [三批实收与发布记录](notes/RUN_LOG_batches80_to82_before_batch83_4f20805d.md)。
 
-### 2026-12-04 15:26（Asia/Taipei） 第83批，第三个整圈返零、60°新增相位实场及首点稳定性
+### 第83至84批，折点、手持场与固定幅值曲线
 
-第82批于07:20:51.743551 UTC经普通Git推至main，提交 b202f59832a9ed342999f79504f57e466426099b，[运行#88](https://github.com/Rogerhu12/math-research-public/actions/runs/47288469971)已启动。0.2 mm固定指距／下端自由从本支首圈终态继续144步；60°原M9受限折点在一个新增材料相位方向上完成同厚同幅双源校正。本批请求在既有实场上读取H150/.6固定5°的两阶完整变形切线，以及H150和D150共十五个L3实场的材料角积分。最近公库实际拉取07:21:32 UTC，根README仍b9484a5；私库06:41:01.557118 UTC实际拉取后根README仍f91824a。[三项请求](parameters/extension_jobs_4f20805d_batch83.json)。
+[实收和发布记录](notes/RUN_LOG_batches83_and84_before_batch85_4f20805d.md)。
 
-### 2026-12-04 15:46（Asia/Taipei） 第84批，0.4毫米五条定幅路径、压力区与增广折点
+### 2026-12-04 16:02（Asia/Taipei） 第85批，四种握法的第二圈与实际末端延续
 
-第83批于07:27:15.683395 UTC经普通Git推至main，提交 38d7711485f948b7836353b7e193af361e4132a4，启动[运行#89](https://github.com/Rogerhu12/math-research-public/actions/runs/47289328048)。十二个H150和三个D150的L3端态已实测128→256材料角；0.4 mm的五条定幅曲线由原120个正幅实态重建。0.8 mm软指的三个最大绝对应变位置位于实测压力区内；独立的固定同步返310°已收双倍罚系数实场。公库07:57:00 UTC实际拉取，根README仍b9484a5；私库07:28:26.802120 UTC实际拉取至07257daf，根README仍f91824a。07:41:18 UTC按原Git对象复核c813950b的10份笔记与4个结果树，均与前次相同。[本批请求](parameters/extension_jobs_4f20805d_batch84.json)。
+第84批于07:58:47.916417 UTC一次普通推送至main，提交 1cd1f10fa7ea509de9a85142a35969d44d1f4ea5，启动[运行#90](https://github.com/Rogerhu12/math-research-public/actions/runs/47293587313)。0.2 mm四种握法都从自己的首圈返零场走完144个第二圈驻点，图按同一实际往返角次序画力、驱动矩、幅和材料RMS差。自由壳0.1 mm的五条末端连接从已保存状态继续；0.4 mm的105个和0.8 mm的30个实际中段场共用一次新增奇角积分。最近公开实际pull于07:58:36.571853 UTC，私库07:28:26.802120 UTC，两库根README仍为b9484a5及f91824a。[本批请求](parameters/extension_jobs_4f20805d_batch85.json)。

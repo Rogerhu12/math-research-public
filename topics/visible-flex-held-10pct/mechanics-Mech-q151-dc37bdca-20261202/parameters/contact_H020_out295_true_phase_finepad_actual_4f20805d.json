@@ -1,0 +1,31 @@
+{
+  "run": "47280244657",
+  "case": "contact-H020-soft-out295-actual-F7p5-K16-to-finer-pads",
+  "source_sha": "cf3d90ec3e9965621020002fb0f316d52f2ca229",
+  "receipt_path": "results/runs/47280244657/extension-1-contact-H020-soft-out295-actual-F7p5-K16-to-finer-pads/run.json",
+  "receipt_sha256": "225d98790bc773e562395053f2601e86a3cdbfa7e7243a6f361529c3458ce617",
+  "artifact_id": 15820226000,
+  "zip_bytes": 57076,
+  "zip_sha256": "a3db31bbf016db621f1bf5756e2cd01108aceccf34f79c99212aa2a333408de4",
+  "producer_sha256": "bd30a551c2a31e9e0aba3e70efb37fed17eb8098012b97003c8c151a5375eabc",
+  "producer_plan": "parameters/contact_H020_true_phase_out295_K16_same_space_fine_pads_4f20805d.json",
+  "producer_plan_sha256": "3c5f5bc2708cb39f0fea0aaccd9f07e94fbd5f68eaa82a2045ebb0a539783ed4",
+  "h_mm": 0.2,
+  "index": 59,
+  "direction": "increasing",
+  "theta_deg": 295.0,
+  "summary_sha256": "0dd125b6e225afa7ee682042f82da351132ddc500b5c39fda8ec1999286439eb",
+  "progress_sha256": "e3f02bcb3043d7dd733aa2c9be7ea521cebfebad77279f310547582709bb3a98",
+  "spectrum_sha256": "fb7552182f6c006844c0a68150af5fb456957a0c75fa934801433677a4e39595",
+  "spectrum_head": {
+    "dimension": 839,
+    "classification": "resolved_positive",
+    "active_side_lowest": 0.00045603893759504243,
+    "projected_inf": 2.617496286383414e-06,
+    "tolerance": 0.0002
+  },
+  "endpoint": "states/5e1f5333eaf2cfee85532f9915bd8a42af2fc3f919e025ce733b858adfc54d66.npz",
+  "endpoint_sha256": "5e1f5333eaf2cfee85532f9915bd8a42af2fc3f919e025ce733b858adfc54d66",
+  "x_sha256": "36ce441fa225eadb53255a495961837cac6ba1c3f5fae0e1e9f9d1b1dbe3b8ba",
+  "d_sha256": "00d52e36d9b261641800fa16c19d82456ed65bbdb5ca2681314b41fa775221a6"
+}

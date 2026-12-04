@@ -1,0 +1,24 @@
+{
+  "missing_target_cross_terms": 2448,
+  "plan_sha256": "edd85e7b17415be6cff46a0efd38d94f89859d45dc527ba67fca4b6fec5dd1d4",
+  "signed_native_overlap": {
+    "common_A_exact": true,
+    "common_A_max_abs": 0.0,
+    "common_A_row_relative": 0.0,
+    "common_H0_exact": true,
+    "common_H0_max_abs": 0.0,
+    "common_H0_relative": 0.0,
+    "common_physical": 831,
+    "new_shell_directions": 204,
+    "original_allowed": 837,
+    "original_travel": 2,
+    "signed_bulk_H0": "4f717b322e38ac9aafcca9f8e1123f069e18566b4466c4f9b164c096d6bad351",
+    "signed_phase_H0": "fe4d078bf3be6512deb571f9e8ad0382a812ecca04042f85e0ebc31bba88addd",
+    "target_allowed": 1043
+  },
+  "source_roles": {
+    "bulk_K20": "Reference Koiter stiffness and six original upper constraints only",
+    "phase_K16": "Native frame definition shared by the actual fine-pad K16 continuation"
+  },
+  "status": "Native overlap measured. No loaded K20 phase equilibrium, source-gradient test or completed bordered tangent is asserted."
+}

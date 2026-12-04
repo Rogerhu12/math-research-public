@@ -1,14 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the measured return at 310 degrees on the same fine pads and solve the enlarged near-full fold equations on the measured 60-degree branch.",
-  "source_parameters": [
-    "parameters/contact_H080_sync_return310_kp256_M12_M16_4f20805d.json",
-    "parameters/fold_a60_actual_chord_near_full_center_4f20805d.json"
-  ],
+  "purpose": "Continue the measured phase-enriched held states and the registered zero-amplitude terminal branches. Read the remaining signed positive-path material-angle samples.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-sync-return310-kp256-M12-to-M16",
-      "script": "contact_H080_sync_penalty256_M12_to_M16_4f20805d.py",
+      "name": "contact-H020-true-phase-out295-on-finer-pads-K16-to-K20",
+      "script": "contact_H020_actual_direct_phase_radial_K16_K20_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -17,20 +13,20 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H080_sync_return310_kp256_M12_M16_4f20805d.json",
+        "{task}/parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
         "--plan-sha256",
-        "fd1be4079cc93e6c40a6b8689a73f63adad6ef2b9e48030f147c3a8ce856b846",
+        "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
         "--minutes",
         "270",
-        "--tile-rings",
-        "4",
         "--kernel-cache-mib",
-        "6500"
+        "8500",
+        "--tile-rings",
+        "4"
       ]
     },
     {
-      "name": "fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5",
-      "script": "fold_a60_actual_material_chord_center_4f20805d.py",
+      "name": "contact-H080-soft-out270-K24-M20-add36-actual-pressure-fields",
+      "script": "contact_H080_out270_soft_M20_local_pressure_fields_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -39,12 +35,63 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_a60_actual_chord_near_full_center_4f20805d.json",
-        "--plan-sha",
-        "86a6d848ce121e8159dff38cf6ca968a752adb97a0a806c27901a3c21eba9ef0",
+        "{task}/parameters/contact_H080_soft_270_M20_actual_pressure36_4f20805d.json",
+        "--plan-sha256",
+        "3ca774e6a67f3c3669ce7649e691b6c5606034e37aec3515998f7a255a45427f",
         "--minutes",
-        "267"
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_five_actual_i23_terminal_connections_4f20805d.json",
+        "--plan-sha",
+        "471d28ce8cae2ee827f77872f41afff5b8158e3287ea93b0a09a957f68c786c0",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "110",
+        "--stream",
+        "--resume",
+        "47256585748/1/H150-h010-five-actual-i23-to-signed-common-zero/15819364650/e9cd110cb84de587796d8a4a424775e0d1f5099990c347e025966b1f7e20ec1a"
+      ],
+      "name": "H150-h010-five-terminal-connections-from-actual-a60-step8",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py"
+    },
+    {
+      "name": "H150-h040-105-and-h080-30-actual-positive-material-G5-odd-orbit",
+      "script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_actual_h040_105_h080_30_source_angles_4f20805d.json",
+        "--plan-sha",
+        "331d9d214ea924f3a23fc2c81845c9cf9f94863335fc23835556e698225dee9f",
+        "--minutes",
+        "270"
       ]
     }
+  ],
+  "source_parameters": [
+    "parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
+    "parameters/contact_H080_soft_270_M20_actual_pressure36_4f20805d.json",
+    "parameters/amplitude_H150_h010_five_actual_i23_terminal_connections_4f20805d.json",
+    "parameters/amplitude_H150_actual_h040_105_h080_30_source_angles_4f20805d.json"
   ]
 }

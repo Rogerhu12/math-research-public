@@ -1,0 +1,17 @@
+{
+  "reader_sha256": "64ab31bfaf2f6616373f95374a0c22fe3041e371c67baa7124aa1538e0653706",
+  "sources": {
+    "compliant_sync": {
+      "run": "47267791095",
+      "case": "contact-h020-compliant-sync-actual-second-cycle-from-15-native-curvature",
+      "source_sha": "a66dcadf857ccb2b295569007b57c4f19b958b3f",
+      "receipt_path": "results/runs/47267791095/extension-1-contact-h020-compliant-sync-actual-second-cycle-from-15-native-curvature/run.json",
+      "receipt_sha256": "71d8a45d04bdacdf67d0d41a065039bf889cf9a253c1c09dec473ca04d63f6c5",
+      "artifact_id": 15819959709,
+      "zip_bytes": 1582564,
+      "zip_sha256": "84cc7cc9be184cc59c86c1ace9c606d8bbc9d470d3c50c2d797ca5dfeaf24988",
+      "fixture": "h020-compliant-sync",
+      "inherited_prefix": 15
+    }
+  }
+}

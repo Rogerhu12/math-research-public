@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h040-105-and-h080-30-actual-positive-material-G5-odd-orbit",
+      "script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_actual_h040_105_h080_30_source_angles_4f20805d.json",
+        "--plan-sha",
+        "331d9d214ea924f3a23fc2c81845c9cf9f94863335fc23835556e698225dee9f",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}

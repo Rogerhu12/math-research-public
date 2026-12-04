@@ -1,0 +1,42 @@
+{
+  "phase_K16": {
+    "receipt_path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/run.json",
+    "receipt_sha256": "ca6bf34c6f98be2fda7c18471a69c57de7fd2ef6af284179a95b89156d08a12a",
+    "run": "47253833916",
+    "case": "contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton",
+    "source_sha": "386143312dba106fbab2dc996d6aae5b5d365840",
+    "artifact_id": 15814346332,
+    "zip_bytes": 10068723,
+    "zip_sha256": "bd9414840f9fa9b09901386d0d75792a6204aa1b69139b3d7ac99e31379e1b1d",
+    "producer_sha256": "433719ca88c5eafab4f0bed85e44dab27206a91b0d700a8749b4da3366a31b6d",
+    "solver_step": "success",
+    "size": 843,
+    "plan_sha256": "8990a7b3af5fde76b56e4f0b4fd8bd3d4abac85f79607f7410be9f329af3a808",
+    "stage": "complete",
+    "target_frame_identity": {
+      "A_sha256": "b7f67a9bd9cdddbba42cb0d2224652b3762314dabe35e0b089eb9b40f3dcc11f",
+      "W_sha256": "9b0a991a27f5510c7f199cbe55374ec05e6da7442d815074279162539d70788f",
+      "H0_sha256": "fe4d078bf3be6512deb571f9e8ad0382a812ecca04042f85e0ebc31bba88addd"
+    }
+  },
+  "bulk_K20": {
+    "receipt_path": "results/runs/47227661233/extension-1-contact-H020-soft-out295-K16-to-K20-on-fine-pads/run.json",
+    "receipt_sha256": "d743e796d167096f552640f2b534740b06d9579c14d2c0d3d7ba78f1e31899e1",
+    "run": "47227661233",
+    "case": "contact-H020-soft-out295-K16-to-K20-on-fine-pads",
+    "source_sha": "8256d58f543dd5bdef4c200d7d70c58d652b43f9",
+    "artifact_id": 15808007070,
+    "zip_bytes": 14210232,
+    "zip_sha256": "ed68e3b52d0873e652a5e02691fc8d2d6fbe85ffa32d721650316a2fc399aec7",
+    "producer_sha256": "00465072fd027b9c790d885cc28c8110edcba415d8c331ed844febed512ab14d",
+    "solver_step": "failure",
+    "size": 1035,
+    "plan_sha256": "cbd98e5a33971cd57abe1a948517e601db73224fde8f6ba73d1df61650c061e4",
+    "stage": "actual target residual measured",
+    "target_frame_identity": {
+      "A_sha256": "9238c05d8c4a2342b0e63074d6130620255255c7a6f98ae71af52fcf65b31493",
+      "W_sha256": "a13b1e875fcd6adf386ccbdea57cd001ebb17cda37a8a21a7a7e31bcc0812738",
+      "H0_sha256": "4f717b322e38ac9aafcca9f8e1123f069e18566b4466c4f9b164c096d6bad351"
+    }
+  }
+}

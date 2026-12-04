@@ -905,3 +905,14 @@ cmp /tmp/q151-L3-orbits84.json results/actual_L3_anchor_source_angles_received_4
 ~~~
 
 [压区读场参数和命令](notes/contact_H080_M20_pressure_support_coverage_4f20805d.md) · [全部求解参数](parameters/extension_jobs_4f20805d_batch84.json)。
+
+### 11.98 第85批，四种握法完整第二圈与两厚度沿程角积分
+
+从各握法独立签名的两份实际ZIP及原登记还原首圈145个控制、次圈144个真实转移。文件名采用原工件号加.zip。脚本核四种首圈端场、次圈真实前驱、终态材料RMS和两圈沿程总驱动矩积分。
+
+~~~sh
+python scripts/plot_H020_held_two_turns_across_fixtures_4f20805d.py --base . --archives /tmp/q151-signed-contact-archives --plan parameters/contact_H020_two_native_turns_four_fixtures_4f20805d.json --output /tmp/q151-H020-four-turns.png
+cmp /tmp/q151-H020-four-turns.png figures/contact_H020_two_native_turns_four_fixtures_4f20805d.png
+~~~
+
+[四种握法的签名输入](parameters/contact_H020_two_native_turns_four_fixtures_4f20805d.json) · [0.1毫米末端断点](results/H150_h010_actual_terminal_budget_4f20805d.json) · [实际程序与参数](parameters/extension_jobs_4f20805d_batch85.json)。
