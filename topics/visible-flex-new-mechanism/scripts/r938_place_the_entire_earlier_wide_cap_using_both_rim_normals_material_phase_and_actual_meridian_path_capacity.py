@@ -85,9 +85,10 @@ def propose(W,X,N,Y,M,clocks,bounds,cap,levels,z0,z1,opts):
             if len(chosen)==opts['winners']:break
     return chosen,len(pool)
 
-def registered_envelope(A,original,cap,pose,beta_index,hi,M):
+def registered_envelope(A,original,cap,pose,old_shift,beta_index,hi,M):
     angle=a(float(pose[0]));dy=list(map(lambda y:a(float(y)),pose[1:4]));cs=angle.cos();sn=angle.sin()
     def rotate(v):return [cs*v[0]-sn*v[1],sn*v[0]+cs*v[1],v[2]]
+    shift=rotate([a(float(v)) for v in old_shift]);dy=[x+y for x,y in zip(dy,shift)]
     # Translate after rotating the centered raw disk. beta_index registers complete original material turns.
     tops=[]
     for i in range(M):
