@@ -1,62 +1,50 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 125: continue the two actual H010 shoulder fields with joint original-knot assignment, and read the remaining H150 and D150 L2/L3 physical-face profiles from their own signed source documents. Preparatory repairs only; no accepted equilibrium is rerun.",
+  "purpose": "Extension 126: read only the missing odd angular samples at the actual H010 5-degree field on the shared physical quadrature, and restore the original H020 returning-295-degree contact weights before its twelve-direction phase correction. Recover the exact previously saved local source and numeric receipts.",
   "jobs": [
     {
-      "name": "H010-two-3975-to-4239-shoulders-joint-source-knot-assignment",
-      "script": "amplitude_H010_joint_support_knot_assignment_4f20805d.py",
+      "name": "H010-first-phase-canonical-odd128-on-W2-common-G5-grid",
+      "script": "amplitude_H010_first_phase_common_angular_grid_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
+        "--plan",
+        "parameters/amplitude_H010_first_phase_common_angular_grid_4f20805d.json",
+        "--plan-sha",
+        "cd23e590cc6554b1411a86f21b61332aaf90004846274608dca8eb54301fd455",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H010_joint_support_knot_assignment_4f20805d.json",
-        "--plan-sha",
-        "5552903ef576b34e9cdd507d7c923fbeb5b4dd880ac6cb478d0b4200329e1957",
         "--minutes",
-        "266",
-        "--max-steps",
-        "75"
+        "264"
       ]
     },
     {
+      "name": "contact-H020-soft-return295-original-fine-weights-twelve-real-phases",
+      "script": "contact_H020_return295_phase_exact_pad_recovery_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
+        "--plan",
+        "{task}/parameters/contact_H020_return295_phase_material_4f20805d.json",
+        "--plan-sha256",
+        "42e35e31d78ae40a64a048efac9d3e0c522f095285d40bed43dfda1eebd72bb3",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
-        "--plan-sha",
-        "31f263a296868b95d792dcab30aa49b1116665fbeb3a82641b49b6ad4e771549",
-        "--minutes",
-        "260"
-      ],
-      "name": "H150-L2-L3-remaining-physical-face-profiles-from-archived-points",
-      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py"
-    },
-    {
-      "args": [
         "--cache",
         "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_D150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
-        "--plan-sha",
-        "b3741ad1f27819d4296570ce0740a63f67ca5a95c0df4c53e72739c100b87f9c",
         "--minutes",
-        "260"
-      ],
-      "name": "D150-L2-L3-remaining-physical-face-profiles-from-archived-points",
-      "script": "amplitude_remaining_meridian_archived_point_documents_4f20805d.py"
+        "270",
+        "--kernel-cache-mib",
+        "7500",
+        "--tile-rings",
+        "4",
+        "--pad-recovery",
+        "{task}/parameters/contact_H020_return295_exact_original_pad_stage_4f20805d.json",
+        "--pad-recovery-sha256",
+        "6376f5e1da2b1764729e436c33b4986580ad3a84075cae91c3d6a80824c65322"
+      ]
     }
   ]
 }

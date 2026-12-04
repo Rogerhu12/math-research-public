@@ -1,0 +1,28 @@
+{
+  "folder": "results/runs/47364800858/extension-1-H060-outgoing-first-three-actual-phase-fields-legacy-virtual-work",
+  "run_id": "47364800858",
+  "job_id": 145151655943,
+  "attempt": 1,
+  "artifact_id": 15858885673,
+  "artifact_bytes": 14010739,
+  "artifact_zip_sha256": "a77721447dcb5555efff3504c16486cde3353d03312c8632ff5d7f89c4969f38",
+  "source_commit": "a883e176c948c8cb2aa81f0f0700c5a312d14e4f",
+  "entry_sha256": "d48fa3bf6a736a80b8565d65bbf576b6c95c06600533b891657914937459510f",
+  "manifest_sha256": "b1426f46d813e546497aa0d89136a8689cd60cbca430b1f89575c082143c79c1",
+  "documents": {
+    "reverse_phase_work_summary.json": "dcc2d04b060dbe18b25caa00fab2d8ba97661ca6db973586cf763ed9918b54b3",
+    "canonical_prefix_reverse_legacy_work/5641ffa9a157033efac1cf8bb548d54d613689926f488a19cdc00e8bd4f3810c/G3_measured.json": "db690ebe84ae88037c215104f400873bfb19ed953cffcf1e3ffeec0defeda3cd",
+    "canonical_prefix_reverse_legacy_work/5641ffa9a157033efac1cf8bb548d54d613689926f488a19cdc00e8bd4f3810c/G5_measured.json": "948ed29ddb7595e44cf22dbd25d29f9ba0f235e47ac0b7b3eaa33732ea359130"
+  },
+  "contract": "5641ffa9a157033efac1cf8bb548d54d613689926f488a19cdc00e8bd4f3810c",
+  "degrees": [
+    5,
+    10,
+    15
+  ],
+  "fields": [
+    "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+    "1202110e357b45a54fc052d258d28cc103ac95123ee175671a48b80db8ccab7a",
+    "427f3e373a4d39872b879429be254157e321f83a178ce02ea1276dc825f48eba"
+  ]
+}

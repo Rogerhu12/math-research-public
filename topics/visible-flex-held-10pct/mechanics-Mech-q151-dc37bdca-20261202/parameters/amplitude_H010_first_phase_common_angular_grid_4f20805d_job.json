@@ -1,0 +1,18 @@
+{
+  "name": "H010-first-phase-canonical-odd128-on-W2-common-G5-grid",
+  "script": "amplitude_H010_first_phase_common_angular_grid_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--plan",
+    "parameters/amplitude_H010_first_phase_common_angular_grid_4f20805d.json",
+    "--plan-sha",
+    "cd23e590cc6554b1411a86f21b61332aaf90004846274608dca8eb54301fd455",
+    "--out",
+    "{out}",
+    "--minutes",
+    "264"
+  ]
+}

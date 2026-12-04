@@ -1,0 +1,19 @@
+{
+  "run": 47364800858,
+  "case": "contact-H020-soft-free-return295-own-fine-pad-K16-plus12",
+  "source_sha": "a883e176c948c8cb2aa81f0f0700c5a312d14e4f",
+  "receipt_path": "results/runs/47364800858/extension-1-contact-H020-soft-free-return295-own-fine-pad-K16-plus12/run.json",
+  "receipt_sha256": "0a751ecbcdedff84b3c86dac9001a896b51345fa2289837b676c388a2bdb386e",
+  "artifact_id": 15855149504,
+  "zip_bytes": 5715,
+  "zip_sha256": "e6cea58e44c3c360cebf46cf0496e25a6813d47357d7c1752e62d84ebca0cc61",
+  "solver_step": "failure",
+  "original_producer_sha256": "d9613bb9dab40f6573de36184218f999a1cc75327aca0e1a498cce99d3d4c7c5",
+  "original_plan_sha256": "42e35e31d78ae40a64a048efac9d3e0c522f095285d40bed43dfda1eebd72bb3",
+  "failure_sha256": "260e7a30bbd3b3570fa792ce78387a58b23b65c4d8a2bff81c55dad64cf9e388",
+  "frame_sha256": "d5f6cbb0660551fae5cbcddf70270fcc150ba584dc200213bc45d88f15b5346b",
+  "phase_summary_sha256": "f1dff11c3e68443a52a930c60cebd9945b218e08f9d3fa384fbc24ebb997ed80",
+  "return_index": 85,
+  "existing_frame_passed_natural_checks": 14,
+  "implemented_exact_mass_replay_sha256": "ca9cad4089da5a804e49aaa6566640f4f9d8be7fcc3ce4372537bb28c6355b75"
+}

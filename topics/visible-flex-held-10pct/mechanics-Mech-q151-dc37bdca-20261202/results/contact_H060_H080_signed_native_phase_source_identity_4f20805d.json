@@ -1,0 +1,67 @@
+{
+  "schema": "q151-actual-native-phase-source-cross-registration-v1",
+  "sources": [
+    {
+      "case": "contact-H080-fixed-sync-return310-M20-twelve-real-material-directions",
+      "run": "47320763566",
+      "source_sha": "fd7863319bf491defe59ea05dc396ce506d311a6",
+      "solver_script_sha256": "d9fee47fcbb7a20965ca108cd09482a016415a0213acdbd9b2d90c80f3c642cc",
+      "artifact_id": 15850530439,
+      "zip_bytes": 707117,
+      "zip_sha256": "9c001870062ffac807cc519b91c83aacdd2053c8a93f856b4cd9e7fdd6e701d1",
+      "run_manifest_git_blob": "141203478fce29be3495a559875c27419d186405",
+      "member": "phase_frame.json",
+      "member_sha256": "12638336634a0bce0089f9212d60d8e1292fd5951240dae4aeca9c06a8c80a5d",
+      "member_bytes": 6675,
+      "original_endpoint": "1b1646b35564fdd25cc1b0d70b6953e055f3d9ac5a94b0bc75c06ace66f1c11a",
+      "physical_A_sha256": "a355886c6f10f16f61266d00f1fa32afdb1c0de7f14acbd8829e1ce44835e974",
+      "allowed_W_sha256": "ea783159adc3b264dead0a40aff7993416b57f2d98ec50bc8f3264018777655c",
+      "natural_H0_sha256": "a10769df6caec4822870dabcd3d7493b71ba694cdb3211ec118c2377f2005989",
+      "material_plan_sha256": "2d25e4959c42f9977a787978bc3a467dfbbcaab9189fc463891eb34367de4226"
+    },
+    {
+      "case": "contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase",
+      "run": "47332887695",
+      "source_sha": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6",
+      "solver_script_sha256": "3213eaf1992b0bfdfbe468331d52e0f272ff4cfe014961f4141e0ab6e305ad8a",
+      "artifact_id": 15852694374,
+      "zip_bytes": 965658,
+      "zip_sha256": "998ba43823ef1858a1263f800405597b831cc86988a723d7a4a740fbf5c330d6",
+      "run_manifest_git_blob": "a800c8fcf0bf7e81ca9b7b53e7f45a95c2694826",
+      "member": "phase_frame.json",
+      "member_sha256": "cfea9327e2be1e17469113c0afb59e6561769d59c91ed80a48c5643f519349c0",
+      "member_bytes": 6710,
+      "original_endpoint": "d9367bb327e65b4b1183534ee8259965bfc5964c6ef92a50f6b0fa8d6144e6dc",
+      "physical_A_sha256": "b32a4acd6b219d3a647d20a9765ae493c425ffc8cf010a9284ed00422216d57a",
+      "allowed_W_sha256": "9ab7786f8475cf408968dbadf3432e6e7adf24bb92350b8be99ab75aeaa45741",
+      "natural_H0_sha256": "0489d1ba1daf33554d6c55974991c047085e69fd3b73607323a38777e3094995",
+      "material_plan_sha256": "72dc8bfe3a7d383fc879288eff67b88d31cabcf0e66c4b9168256f3e4f1614c3"
+    }
+  ],
+  "same_geometry_arrays": true,
+  "same_material_normalizations": true,
+  "geometry_sha256": {
+    "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+    "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+    "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+    "y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+  },
+  "normalized_material_columns_sha256": {
+    "phase_7.5": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+    "phase_22.5": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+    "phase_37.5": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+    "phase_52.5": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+    "phase_67.5": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+    "phase_82.5": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+    "phase_97.5": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+    "phase_112.5": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+    "phase_127.5": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+    "phase_142.5": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+    "phase_157.5": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+    "phase_172.5": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec"
+  },
+  "registered_physical_matrices_all_distinct": true,
+  "scope": "The equal identities cover the 16x128 geometry and the twelve directly normalized material directions. Each thickness and fixture retains its own natural stiffness, polar control rows, allowed basis, accepted state, forces and spectra.",
+  "new_shell_equilibria": 0
+}

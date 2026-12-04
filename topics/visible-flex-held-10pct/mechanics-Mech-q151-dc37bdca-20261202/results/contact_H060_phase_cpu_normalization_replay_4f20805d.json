@@ -1,0 +1,252 @@
+{
+  "owner_source_sha256": "cfea9327e2be1e17469113c0afb59e6561769d59c91ed80a48c5643f519349c0",
+  "model_manifest_sha256": "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae",
+  "script_sha256": "89976f2128d4d2e87c32d84e87b1659fe07a7ab30049cd98b30ecb8d3ad0a2ea",
+  "native_grid": {
+    "q": {
+      "expected": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+      "actual": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0"
+    },
+    "u": {
+      "expected": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "actual": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    },
+    "side": {
+      "expected": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+      "actual": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088"
+    },
+    "w": {
+      "expected": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+      "actual": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825"
+    },
+    "y0": {
+      "expected": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368",
+      "actual": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+    }
+  },
+  "old_chart_labels": [
+    "rigid_rotation_0",
+    "rigid_rotation_1",
+    "rigid_rotation_2",
+    "revolution_minus_natural",
+    "phase_15",
+    "phase_30",
+    "phase_45",
+    "phase_60",
+    "phase_75",
+    "phase_90",
+    "phase_105",
+    "phase_120",
+    "phase_135",
+    "phase_150",
+    "phase_165"
+  ],
+  "normalized_fields_sha256": [
+    "0d6ff73bc94daff111bb7dd8f42f91b6e5e5b358b63f04689092f45128e344f0",
+    "b5e18a76b35f7e0eca93197e544b9e2807830824189f724d4c4372b4331f1721",
+    "fa4649dc1116ddfbc29ded125e997fe0a26dab95954d8dd180e024849c086727",
+    "26b1e955b5f2fd05abb9a9a6d0f3e418f04b2ce39d894e2e82301f55398f6dba",
+    "ab409f9674a4ac670082e57ce725392788b87caa4c77117e72ee58f6f091831f",
+    "cbb5bc9fbceccbdb4f1b9e97a5dc9d09dc066421693cd46291d2e3a16f9f200d",
+    "bd1ade58cf8f4cee648ab9501fecf816ee46e39e6f1cf25b366bdf30f717131b",
+    "baa66012e23c807a1860f56d7ec0a61fac8730c2a78bb593472395204ac68ea8",
+    "14b4247eebff4cd1ea08e59483a4ae9cf805a23c7a8adee3589e0ebff304c1d2",
+    "87e3545ebf384ac4406b4f8e5b9bcadcecdeb6d756efe08fa3ae5088ff6f8d20",
+    "b0bec643f85353ad31d456218ec55cdedb4d2dc39012bcf2874b0da05316c197",
+    "073bf2c32e3b01bc64580e4c78ec84f9be35871f6afb7803589fb220950855d6",
+    "9c593a1d23b0a44c03717240f7615fbd2b76e867cd2e69a125e813b0156a211c",
+    "fa9a9cf95a60e6b42f138b1a8c7175c8723dc33f6d5b0229c72983e30f7da61e",
+    "821bdfe793154669bd1900240523126fd18165c43f2503a3af1230958fed1de3",
+    "bb278127d5caf252457037e86364a5c3bb0e99f26a9a9b463093e1a848f14c3f",
+    "81602d334fa5f748a6a59afdc630ac39e544e76ed3f47db0cca344978505ca34",
+    "7d4e4c53842349ae8537ab10b14294d4a8ff75bd77ca5e4a0f8dee809f76d4e0",
+    "225ab5d42204d37c8c6a6cf45f7d95e638fdb8a118eb23c2308833a0052eee19",
+    "951ba96fb240ded12fa47cba5ead349eb0e445b3a380230939646e6b96dba1bb",
+    "1a2c6eced05cbf994b206a956324b7ed37707285cfdcc2e492ad58043bdf971f",
+    "e9e2ab2c115cdd109c11698b1a1cc94f3fe3e8f6890f0e120d70a62db1a469c1",
+    "1e9343286a381373a00405fd6a630a514edf9697a5533e7d9d1033e68b737d97",
+    "bc294155651a1cc31b49cb18fbc18df34d28cef5a7ab7335fc54b5e14a14bd2c",
+    "0efa7f23f27d391bdfecf98a47907d4bd19f78333be3c7ff39201a00e0317d68",
+    "0e578ef4e27a7cb3dfd27a5ede20e54e451641be3413f65881a6c3f31e1a6c56",
+    "64722141878d2b5d60782a1cae6bb9ce8cad70d67106f344184549f0d4f1196a"
+  ],
+  "unit_weights_sha256": "42467b9c25a5691e792ca04fb9f5b489dee21efcbe7c4102370ab202a587518f",
+  "environment": {
+    "OPENBLAS_CORETYPE": "Zen",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "NPY_DISABLE_CPU_FEATURES": "AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL,AVX512_SPR"
+  },
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "threadpool_runtime": [
+    {
+      "architecture": "Haswell",
+      "version": "0.3.30",
+      "num_threads": 1
+    },
+    {
+      "architecture": "Haswell",
+      "version": "0.3.30",
+      "num_threads": 1
+    }
+  ],
+  "columns": {
+    "phase_7.5": {
+      "expected": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+      "actual": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+      "equal": true,
+      "direct_norm": 7.679901162468106,
+      "orthogonal_norm": 0.48288975492746944
+    },
+    "phase_22.5": {
+      "expected": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+      "actual": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+      "equal": true,
+      "direct_norm": 21.903437666280848,
+      "orthogonal_norm": 0.30148007857471154
+    },
+    "phase_37.5": {
+      "expected": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+      "actual": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+      "equal": true,
+      "direct_norm": 33.690522661124795,
+      "orthogonal_norm": 0.2745051587143358
+    },
+    "phase_52.5": {
+      "expected": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+      "actual": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+      "equal": true,
+      "direct_norm": 42.69036722797547,
+      "orthogonal_norm": 0.26917379015451043
+    },
+    "phase_67.5": {
+      "expected": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+      "actual": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+      "equal": true,
+      "direct_norm": 48.764662570591014,
+      "orthogonal_norm": 0.26831542569501443
+    },
+    "phase_82.5": {
+      "expected": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+      "actual": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+      "equal": true,
+      "direct_norm": 51.824604443249726,
+      "orthogonal_norm": 0.2679395140373688
+    },
+    "phase_97.5": {
+      "expected": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+      "actual": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+      "equal": true,
+      "direct_norm": 51.82460444324973,
+      "orthogonal_norm": 0.267924834210591
+    },
+    "phase_112.5": {
+      "expected": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+      "actual": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+      "equal": true,
+      "direct_norm": 48.76466257059101,
+      "orthogonal_norm": 0.26739039766455674
+    },
+    "phase_127.5": {
+      "expected": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+      "actual": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+      "equal": true,
+      "direct_norm": 42.69036722797545,
+      "orthogonal_norm": 0.265871231873254
+    },
+    "phase_142.5": {
+      "expected": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+      "actual": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+      "equal": true,
+      "direct_norm": 33.69052266112479,
+      "orthogonal_norm": 0.2594174264909784
+    },
+    "phase_157.5": {
+      "expected": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+      "actual": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+      "equal": true,
+      "direct_norm": 21.903437666280855,
+      "orthogonal_norm": 0.23508799235764447
+    },
+    "phase_172.5": {
+      "expected": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec",
+      "actual": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec",
+      "equal": true,
+      "direct_norm": 7.679901162468109,
+      "orthogonal_norm": 0.15280391618964767
+    }
+  },
+  "stages": [
+    {
+      "stage": -1,
+      "seconds": 3.660929091000071,
+      "peak_rss_kib": 200484
+    },
+    {
+      "stage": 0,
+      "seconds": 5.089688768000087,
+      "peak_rss_kib": 153932
+    },
+    {
+      "stage": 1,
+      "seconds": 5.5325244810001095,
+      "peak_rss_kib": 150028
+    },
+    {
+      "stage": 2,
+      "seconds": 8.195251803999781,
+      "peak_rss_kib": 135776
+    },
+    {
+      "stage": 3,
+      "seconds": 5.58334330300022,
+      "peak_rss_kib": 162704
+    },
+    {
+      "stage": 4,
+      "seconds": 4.704513706999933,
+      "peak_rss_kib": 178204
+    },
+    {
+      "stage": 5,
+      "seconds": 4.575358095000411,
+      "peak_rss_kib": 181296
+    },
+    {
+      "stage": 6,
+      "seconds": 4.847558489999756,
+      "peak_rss_kib": 184312
+    },
+    {
+      "stage": 7,
+      "seconds": 5.439155054999901,
+      "peak_rss_kib": 187184
+    },
+    {
+      "stage": 8,
+      "seconds": 8.16001142999994,
+      "peak_rss_kib": 178124
+    },
+    {
+      "stage": 9,
+      "seconds": 8.257089931000337,
+      "peak_rss_kib": 163660
+    },
+    {
+      "stage": 10,
+      "seconds": 10.099204412999825,
+      "peak_rss_kib": 172984
+    },
+    {
+      "stage": 11,
+      "seconds": 7.917779499000062,
+      "peak_rss_kib": 130044
+    }
+  ],
+  "physical_solves": 0,
+  "scope": "Only five native grid arrays and twelve direct-phase triangular coefficient arrays are compared with the original phase owner.",
+  "all_twelve_equal": true
+}

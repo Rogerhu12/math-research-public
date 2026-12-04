@@ -1,0 +1,49 @@
+{
+  "fields": [
+    {
+      "run": 47332887695,
+      "case": "contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions",
+      "source": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6",
+      "registered_run": "results/runs/47332887695/extension-1-contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions/run.json",
+      "run_sha256": "8727b3ced4d7d16347e17d8ec8112d08ecdca66a9a27a163cc98f145cedd9291",
+      "endpoint": "field/terminal.json",
+      "terminal_sha256": "742949c15ecb8daa5a0e719d61f662b629a8be3bfc2d861e1f2ca1cd1e8a209c",
+      "artifact": 15852207113,
+      "artifact_zip_sha256": "fce22b67dfd4aef81f957fca3472575379ddde190cfcfa1830c84d8ce2ab09c1",
+      "zip_bytes": 446102,
+      "label": "H040_M12",
+      "dimension": 1823,
+      "h_mm": 0.4
+    },
+    {
+      "run": 47335814193,
+      "case": "contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5",
+      "source": "7cf409a101a2643e60d0940e21ebd28cd17fdd9d",
+      "registered_run": "results/runs/47335814193/extension-1-contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5/run.json",
+      "run_sha256": "81017d265c366bc2af7b2dbf0f014093890e4eb725faffa41d7af53bf598a0e0",
+      "endpoint": "field/terminal.json",
+      "terminal_sha256": "f2efcef43dca6148e63436c8317166559f458e0c972a0a70131105a15a95f026",
+      "artifact": 15858871922,
+      "artifact_zip_sha256": "76d0727695f3ef0db7b7dbe514f2c92a1809ae9593c84e4a8f6d7325d37f1b7b",
+      "zip_bytes": 599521,
+      "label": "H040_M16",
+      "dimension": 2399,
+      "h_mm": 0.4
+    },
+    {
+      "run": 47350839421,
+      "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+      "source": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+      "registered_run": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+      "run_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+      "endpoint": "fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/terminal.json",
+      "terminal_sha256": "f27a0c9f61a13cb33e6bab6cb715e06e4bbf9121976acfcd50c00969012b02db",
+      "artifact": 15857421710,
+      "artifact_zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+      "zip_bytes": 86712983,
+      "label": "H060_K12_M8",
+      "dimension": 635,
+      "h_mm": 0.6
+    }
+  ]
+}
