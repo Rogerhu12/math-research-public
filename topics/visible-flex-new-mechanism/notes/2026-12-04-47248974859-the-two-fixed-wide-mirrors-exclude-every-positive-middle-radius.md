@@ -2,13 +2,13 @@
 
 **Proved exclusion for the two registered physical curves.** Keep both spatial mirror meridians from run 47233858372, their common physical arclength and the radius and slope prescribed at both hard ends. There is no positive $C^2$ function $p(s)$ for which these meridians bound the quarter of a thick rotational-metric sphere required by R938. The calculation used the necessary normal radius $r=0.305335557$ forced by their own diameter. The contradiction already occurs with the unsigned relative frame rotation and the ordinary regular-pole condition on the full latitude. It does not require the two Cartesian mirrors to continue to the pole to fix a *quarter*-lift sign.
 
-Write $L=7209647612822397/4503599627370496$ and $s_*=69L/512$. The final certificate localizes every putative $p''$ to one outward rational interval on each of 512 arclength cells. For $w(s)=s_*-s$, even the **least** possible value of $\int_0^L w p''\,ds$ on these acceleration intervals exceeds the value forced by the two ends by at least
+Write $L=7209647612822397/4503599627370496$ and $s_*=69L/512$. The final certificate localizes every putative $p''$ to one outward rational interval on each of 512 arclength cells. For $w(s)=s_*-s$, the value of $\int_0^L w p''\,ds$ forced by the two ends exceeds its **greatest** possible value on these acceleration intervals by at least
 $$
  \frac{13822362749330474441633912854247442817585556050903}
  {748288838313422294120286634350736906063837462003712}
  >0.01847196168.
 $$
-The fixed end derivatives give $\int_0^L p''=v_1-v_0$ and $\int_0^L s p''=Lv_1-p_1+p_0$. The reported lower excess therefore rules out every such profile, independently of a spline basis, optimization result or choice of off-axis bridge. The difference between the required value and the interval can equivalently be read using the opposite weight and its upper support.
+The fixed end derivatives give $\int_0^L p''=v_1-v_0$ and $\int_0^L s p''=Lv_1-p_1+p_0$. The reported lower excess therefore rules out every such profile, independently of a spline basis, optimization result or choice of off-axis bridge. The difference between the required value and the interval can equivalently be read using the opposite weight and its lower support.
 
 | Boundary datum | Exact value in the registered hypothesis |
 | --- | --- |
