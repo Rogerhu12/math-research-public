@@ -1,0 +1,22 @@
+{
+  "name": "H060-actual-zero-face-original-step5-history-continuation",
+  "script": "amplitude_actual_zero_face_history_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_actual_zero_face_history_step5_4f20805d.json",
+    "--plan-sha",
+    "5fc514d4f08bd8f07980e1397f89785e83a52677c745746a8cb83c4a74bd701d",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "80",
+    "--resume",
+    "47317152853/1/H060-restored-native-grid-cached-actual-step5-prefix-resume/15845726374/6bf010675dc1d72cdf6ba956ffd9a7913472706ceec2484c61f5ea928e73b402"
+  ]
+}

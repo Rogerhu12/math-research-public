@@ -174,8 +174,17 @@ def main():
                 history.prepared_model = observed_prepare
             finish = cached.install_transport(history, a, p, driver)
             history.restore = compatible_restore(history, history.restore, driver)
+            cached.require(spec['entry'] == 'amplitude_canonical_F5_thickness_history_4f20805d.py' and
+                original['h_mm'] == .6 and original['phase_step_degrees'] == 5.,
+                'The imported event must retain its actual original 5-degree H060 history')
+            # adapted_work copies the function's global namespace. Install the
+            # event reader first so the copied prepare call contains this wrapper.
+            history.prepared_model = zero_face.prepared_wrapper(
+                history, history.prepared_model, p['zero_face_event'])
             work, predictor_execution = increment.adapted_work(
                 history, driver, p['material_increment_predictor'])
+            cached.require(work.__globals__['prepared_model'] is history.prepared_model,
+                           'The actual work loop did not retain the boundary-event reader')
             driver['material_increment_predictor'] = predictor_execution
             numerical_corrector, numerical_execution = numerical.adapted_corrector(
                 driver, p['corrector_numeric_resume'])
@@ -183,11 +192,6 @@ def main():
                            'Different physical corrector in the actual history')
             work.__globals__['corrector'] = numerical_corrector
             driver['corrector_numeric_resume'] = numerical_execution
-            cached.require(spec['entry'] == 'amplitude_canonical_F5_thickness_history_4f20805d.py' and
-                original['h_mm'] == .6 and original['phase_step_degrees'] == 5.,
-                'The imported event must retain its actual original 5-degree H060 history')
-            history.prepared_model = zero_face.prepared_wrapper(
-                history, history.prepared_model, p['zero_face_event'])
             driver['runtime_wrappers'].append(
                 'prepared_model: import a measured boundary event and evaluate each next original KKT control')
             history.radial.save(a.out / 'cache_driver.json', driver)
