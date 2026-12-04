@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_continue_the_registered_equatorial_Cauchy_band_and_fit_each_attained_outer_rim_to_one_entire_rolled_disk.py",
-  "source_git_blob": "7e24bc08206cd5a2d3852a5c069b744537c9280f",
+  "source_git_blob": "6a3425ee5e958e7099bbed6792b2ebe4d0fe200a",
   "dependency_blobs": {
     "scripts/r938_read_one_quarter_turned_rolled_sphere_in_one_registered_material_chart.py": "511017882eaaca70077abdbc0cd4d6c8f327f930"
   },
@@ -24,5 +24,11 @@
   "blend": 0.55,
   "radial_steps": 48,
   "held_angles": 100,
-  "pair_angles": 52
+  "pair_angles": 52,
+  "negative_turns": [
+    0.12,
+    0.2,
+    0.28
+  ],
+  "sign_scope": "All three fixed candidate metrics now contain an entire strictly negative-curvature annulus. The everywhere nonnegative precursor was excluded by closed convexity before any numerical run."
 }
