@@ -1,0 +1,16 @@
+{
+  "sizes": {
+    "H150": {
+      "folder": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume",
+      "run_sha256": "a3de7b0c2c8925178da4f990561fe7ca7f45a65ac7a6a844de6ca4dcf51d2742",
+      "summary_sha256": "0f804f0e2dadca10c10acb9934fed5f66a425caa703620f1bbe897a2556ccf38",
+      "identity_sha256": "258a211fe8b84166045cc099cfa5e8d0518139f807cb4fbede33aaf7566caa06"
+    },
+    "D150": {
+      "folder": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment",
+      "run_sha256": "6d61d42f66936e68968f837df68de95485d18f12b085f61b38a60e327a3abf31",
+      "summary_sha256": "4b9bfdc4148c864b077729f819bfa297f99f782796dd8f970688c9e5edbb5ff2",
+      "identity_sha256": "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b"
+    }
+  }
+}

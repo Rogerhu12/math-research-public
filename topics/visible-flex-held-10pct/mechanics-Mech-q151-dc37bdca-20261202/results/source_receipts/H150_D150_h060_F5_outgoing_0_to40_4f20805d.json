@@ -1,0 +1,192 @@
+{
+  "registration_sha256": "5984ab0bb93022c32a66243e6c54db1e45eedad91b8dcd7e614a1d702ba6f47a",
+  "H150": {
+    "case": "H060-restored-native-grid-cached-actual-step5-prefix-resume",
+    "producer_commit": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
+    "run": "47317152853",
+    "length_scale": 1.0,
+    "h_mm": 0.6,
+    "C0_mm": 8.977422205948898,
+    "actual_nodes": [
+      {
+        "deg": 5.0,
+        "node": "initial/point_result.json",
+        "document_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+        "x_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+        "previous_x_sha256": "301749369f61cbd006543aa7e440403b1b3c78a9a61c66153109a1c51342b61c",
+        "G3_g_inf": 1.1221285524634097e-06,
+        "G5_g_inf": 1.1218346519768126e-06
+      },
+      {
+        "deg": 10.0,
+        "node": "points/cycle_002/point_result.json",
+        "document_sha256": "b2cc9e728cf50c73c0412aedf9d4925456c11b5974f0b39afc894d7b6f301594",
+        "x_sha256": "1202110e357b45a54fc052d258d28cc103ac95123ee175671a48b80db8ccab7a",
+        "previous_x_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+        "G3_g_inf": 4.932838117115634e-07,
+        "G5_g_inf": 4.933943471632464e-07
+      },
+      {
+        "deg": 15.0,
+        "node": "points/cycle_003/point_result.json",
+        "document_sha256": "eae133ddf2bbb28a2a327bbe48de477914fa38baddf297ec7a311aa5f9145571",
+        "x_sha256": "427f3e373a4d39872b879429be254157e321f83a178ce02ea1276dc825f48eba",
+        "previous_x_sha256": "1202110e357b45a54fc052d258d28cc103ac95123ee175671a48b80db8ccab7a",
+        "G3_g_inf": 1.120570676837558e-06,
+        "G5_g_inf": 1.1207056917234165e-06
+      },
+      {
+        "deg": 20.0,
+        "node": "points/cycle_004/point_result.json",
+        "document_sha256": "145599da990c6b3d950188679be4e668c3410c0cc85af6f7b9d2899e6e140159",
+        "x_sha256": "9b355c826f86a964bf5f73f27e8a5769b041cd21e3b230fbd096e90555e52c29",
+        "previous_x_sha256": "427f3e373a4d39872b879429be254157e321f83a178ce02ea1276dc825f48eba",
+        "G3_g_inf": 1.9852596428455293e-06,
+        "G5_g_inf": 1.9852596544034886e-06
+      },
+      {
+        "deg": 25.0,
+        "node": "points/cycle_005/point_result.json",
+        "document_sha256": "799bbe11db568f1770e421a49277e672b31d76ffb058401d28abc213f8232bbe",
+        "x_sha256": "e64f4e2e8dd5c23c44f38761e1bac6f189f75f868f05d7e6ff799140755af7d8",
+        "previous_x_sha256": "9b355c826f86a964bf5f73f27e8a5769b041cd21e3b230fbd096e90555e52c29",
+        "G3_g_inf": 1.47659491119739e-06,
+        "G5_g_inf": 1.4765541644263707e-06
+      },
+      {
+        "deg": 30.0,
+        "node": "points/cycle_006/point_result.json",
+        "document_sha256": "6c257a7109fccff4efebe057e58a6baee0f8411e7ee6aaef4463f29a9d293fd4",
+        "x_sha256": "1df62ce2ee02c9e7576c358a0e08dad29b302fb629e780b930dbf5ede2f85d96",
+        "previous_x_sha256": "e64f4e2e8dd5c23c44f38761e1bac6f189f75f868f05d7e6ff799140755af7d8",
+        "G3_g_inf": 1.912848556557912e-06,
+        "G5_g_inf": 1.912737142093546e-06
+      },
+      {
+        "deg": 35.0,
+        "node": "points/cycle_007/point_result.json",
+        "document_sha256": "2bde208d568836790ecb3fb7db948097aa88cc1b00cba1c19c6ab92250e8f67c",
+        "x_sha256": "bb88e85f57d03a1bd441b1e01abfe3f9af4b0aa4ac0b768df64aed97155c547f",
+        "previous_x_sha256": "1df62ce2ee02c9e7576c358a0e08dad29b302fb629e780b930dbf5ede2f85d96",
+        "G3_g_inf": 1.389711235663486e-06,
+        "G5_g_inf": 1.38970748615333e-06
+      },
+      {
+        "deg": 40.0,
+        "node": "points/cycle_008/point_result.json",
+        "document_sha256": "57c9b5c9e7b1e9fffd5a82536e35b2a8b6e8c99944420a44f2b6bf0f4631e691",
+        "x_sha256": "c6e3f471453be549bf44136458a96815cc1aea6516e3fe60270dfcb87797b480",
+        "previous_x_sha256": "bb88e85f57d03a1bd441b1e01abfe3f9af4b0aa4ac0b768df64aed97155c547f",
+        "G3_g_inf": 7.478008863538177e-07,
+        "G5_g_inf": 7.477053493289125e-07
+      }
+    ],
+    "original_45_degree_stop": {
+      "status": "G3_line_search_stalled",
+      "x_sha256": "83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96",
+      "G3_g_inf": 4.847324872633504e-05,
+      "G5_g_inf": 4.847324864458654e-05
+    }
+  },
+  "D150": {
+    "case": "D150-actual-phase-history-saved-prefix-material-increment",
+    "producer_commit": "b27f7b81b0448a74c07ece02aaa01c2b3c7e4842",
+    "run": "47339909482",
+    "length_scale": 0.8268001397202,
+    "h_mm": 0.6,
+    "C0_mm": 7.422533934205775,
+    "actual_nodes": [
+      {
+        "deg": 5.0,
+        "node": "points/cycle_001/point_result.json",
+        "document_sha256": "3005f98d3e36d5cf1b1c7948f58c6104fcd22d6ce8e1d1fa0bce9dd0ce05af44",
+        "x_sha256": "d4f61db345f2ad58b81f1c2a3d49e69dc44702c991c22757c9413480c2886cf8",
+        "previous_x_sha256": "301749369f61cbd006543aa7e440403b1b3c78a9a61c66153109a1c51342b61c",
+        "G3_g_inf": 1.4787912121005452e-06,
+        "G5_g_inf": 1.4785317672855838e-06
+      },
+      {
+        "deg": 10.0,
+        "node": "points/cycle_002/point_result.json",
+        "document_sha256": "18699a4f577060fbbf0f3a7ffe70b25f118a7c8fe58c36216da7ca78542da604",
+        "x_sha256": "f0ff863f9e6d57c35183e69575c50525053cbdd6df7a27bce8c09fb1a8f8c48c",
+        "previous_x_sha256": "d4f61db345f2ad58b81f1c2a3d49e69dc44702c991c22757c9413480c2886cf8",
+        "G3_g_inf": 9.254343421877936e-07,
+        "G5_g_inf": 9.255260250719678e-07
+      },
+      {
+        "deg": 15.0,
+        "node": "points/cycle_003/point_result.json",
+        "document_sha256": "e097fbf16fa63cbc164322c327c53389bddde42831a39d056ccc6f49c9639788",
+        "x_sha256": "c39a716007281fa03a95d981401ef37768655a32c97e1bb9c8f30c18d70b6bbf",
+        "previous_x_sha256": "f0ff863f9e6d57c35183e69575c50525053cbdd6df7a27bce8c09fb1a8f8c48c",
+        "G3_g_inf": 1.1912024939065495e-06,
+        "G5_g_inf": 1.1912013935411497e-06
+      },
+      {
+        "deg": 20.0,
+        "node": "points/cycle_004/point_result.json",
+        "document_sha256": "c6a377c4b3708350076cc6a7a849f414bf1bf032e3d62edc9fad6fdec85a6d4c",
+        "x_sha256": "8d77b619fe4847597e436e3555857370b3c8133794fa609c40834bc1e26dbe02",
+        "previous_x_sha256": "c39a716007281fa03a95d981401ef37768655a32c97e1bb9c8f30c18d70b6bbf",
+        "G3_g_inf": 1.886007695406473e-06,
+        "G5_g_inf": 1.8860076957735934e-06
+      },
+      {
+        "deg": 25.0,
+        "node": "points/cycle_005/point_result.json",
+        "document_sha256": "f54cfb8e463e9658eeacf4c102e5f8210171b068cc09a587c12a5c1c0c883d47",
+        "x_sha256": "609261ffed7550492f9f7079014d2ad704ffe5f5ce8a8da37351c43933b2771f",
+        "previous_x_sha256": "8d77b619fe4847597e436e3555857370b3c8133794fa609c40834bc1e26dbe02",
+        "G3_g_inf": 1.909619119852097e-06,
+        "G5_g_inf": 1.9069892922284347e-06
+      },
+      {
+        "deg": 30.0,
+        "node": "points/cycle_006/point_result.json",
+        "document_sha256": "e8e261a44398a8e39b7997e175c0958a9ed8a5f9617ab97d1066107fb2d0c060",
+        "x_sha256": "781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2",
+        "previous_x_sha256": "609261ffed7550492f9f7079014d2ad704ffe5f5ce8a8da37351c43933b2771f",
+        "G3_g_inf": 1.9476372160184807e-06,
+        "G5_g_inf": 1.9476241164613378e-06
+      },
+      {
+        "deg": 35.0,
+        "node": "points/cycle_007/point_result.json",
+        "document_sha256": "b85b01005e56e2f7aa6deb568c279ca22d4b55d536e9a7f2dcfa56fed905a708",
+        "x_sha256": "25efaf5a9fdec1227eb46b019742f52d5117b4128bfc9905cd7aa7d2d10319e6",
+        "previous_x_sha256": "781257d04c55c7f3999c0b2eb8768dc95e8ae9de425fa775ecf4dc5ecc5529b2",
+        "G3_g_inf": 1.9871454929011574e-06,
+        "G5_g_inf": 1.9869025305949378e-06
+      },
+      {
+        "deg": 40.0,
+        "node": "points/cycle_008/point_result.json",
+        "document_sha256": "5ae22fb2a7403b9cb4aafe705100212eacf86a5a3be0a56f3a272716a0ab2691",
+        "x_sha256": "eb21b61c8873429ed31039f0b4671b5c0989b839c896456db0f2a03d9f2ff537",
+        "previous_x_sha256": "25efaf5a9fdec1227eb46b019742f52d5117b4128bfc9905cd7aa7d2d10319e6",
+        "G3_g_inf": 1.992426271360478e-06,
+        "G5_g_inf": 1.9923985448061894e-06
+      }
+    ],
+    "original_45_degree_stop": {
+      "status": "G3_line_search_stalled",
+      "x_sha256": "d60958ab2eba6af291f5364eb542eff3f0fa1c208f28e15a1221e6adf6927090",
+      "G3_g_inf": 0.0019733866966848684,
+      "G5_g_inf": 0.0019733866967027317
+    }
+  },
+  "table_sha256": "f6c53e832982aaf83c68cbe41045fe73c5ec6689c722c877b76027b9b9d7a336",
+  "angle_deg": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "scope": "Separate natural-A histories at equal 0.6 mm thickness. Relative differences use H150 as reference and describe the change of physical size. Peaks are G5 quadrature-node extrema. The 45-degree stop is reported for the two source runs and is excluded from the comparison."
+}
