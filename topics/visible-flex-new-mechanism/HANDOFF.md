@@ -1,13 +1,13 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 18:00 UTC。** 全部README标准达到前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 18:08 UTC。** 全部README标准达到前持续，每条结论即推。
 
 ## 实际同步与规则
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 18:03:32 UTC / a10e71ca742f6b326740238e0b2d2f6c644deaac**。
 私库最近实际终端 pull 为 **2026-12-04 18:03:32 UTC / f51014de32f5c5f9a06ce4d46f7c7d1fe210bbdb**；QUEUE本会话/2026-12-02进行中。
-native62：47338694090/attempt12/job145236824713；公先17:37:27/d97ecb75，NFF即rebase后公17:37:39/abc69d0b（本地中间head），push17:37:41/6ab053b4ec13f4905570d612590363bf3202bf79。根按公先与最终push、私head核三README/QUEUE同61；art15870120122/1004/a0899ac914a421ae51e82dab3ecd9ed481ac568eaffab14754cf266b98d7207b。
-**下一计划18:03，绝限18:37:36 UTC，rerun145236824713。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁force。native50无job启动失败，51已恢复。
+native63：47338694090/attempt13/job145253028963；公先18:03:21、公再18:03:32均a10e71ca742f6b326740238e0b2d2f6c644deaac，私18:03:32/f51014de32f5c5f9a06ce4d46f7c7d1fe210bbdb，push18:03:34/f3af1c4b416b0e02d8b0893a43332fa003ab5efa。根按两pull head核三README/QUEUE同62；art15872436308/747/32fabeec590abca38afc00df72444592cf8f652026a638dfb85784dd995d6ce2。
+**下一计划18:30，绝限19:03:32 UTC，rerun145253028963。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁force。native50无job启动失败，51已恢复。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3510c945b3a7dd7c4a4484354094bd8c6987d7e1。
 无电脑，根§8准小UTF8 API；科学仅本公开Actions，数组仅工件。H<10KB/open<30KB/其他<100KB；根外workflow先登记log.md。三Astra ultra：global整体/GAPS/单极；exact大腰肩/共同g/宏幅；cap宽冠；根小完整空间/真周期。已付程序不重。
 
@@ -22,7 +22,7 @@ native62：47338694090/attempt12/job145236824713；公先17:37:27/d97ecb75，NFF
 旧473347 active-peak支撑链已由473658检出5.4e−4位置跳，停作C²输入，不重。473684固定有限中心entropy支撑r.255/τ2e−7；473699真两物理领/plane足已保。473770仅补旧未完75行，保45×109、61×167完整true-height世界：κ3.94650/3.99018、R<1.147074、混合两序球有限负、角均g误15.9647/18.2961；原实体仍真，不能说有共同g。
 **[473850恢复与真实fold](notes/2026-12-04-47385083320-bracketed-inversion-recovers-the-saved-chunks-but-the-actual-periodic-material-clock-folds.md)**1b6f79d0/8d11961d：恢复473818同49节点83模钟/70块，0refit/0旧块重算。2545新反解全到res≤1.987e−11；共266完整块/182anchor增量/177inverse状态，134238新anchor行保存。首37×73数组冻结同g误**68.717409**，第二布局x=.097685714/u1.500298475检出**V_u=−.00772223187**；停止这个固定钟。首网不能因此称全局有效chart。初/中report共享failed_clocks列表为浅复制，不改实际时间顺序。
 art15868043464/29858228/4f9cf8c31abf6d3dc014b08897bd22aef8e6da7723a23224ddf83ff2ebea7dd9；summary129572/7dbf1dee33bf6341c9f051fb190a8db85b69e0f9f4ca8d328ca73e260f3868de钉全部分块清单。full0 429632/387400bb8885ba97587f1348731275b2a712f7af1891ee11a04599afea14d30b；ONEg2067/f28a64c585715865c44c7b51ad5406271a37e28756aebdff8771e362520855cd。旧3430未导出anchor仍明确损失。
-**下一实际工作**：保原true-height实体，用真实固定原角路径弧长上界与下硬圈远点至整个上硬圈的欧氏下界，判任意保双圈的材料重标可否共旋转g；只算新镜点/径积分，不重全场或钟。若原像排掉则换实际物理几何/硬输入。
+**新47394337281在跑**（trigger8dce84be575b144c992734a745306b025cb67bfc；entrycc91c24d/cfgf30c2c32/wfd13a0bde）：保原true-height实体，用真实固定原角路径弧长上界与下硬圈远点至整个上硬圈的欧氏下界，判任意保双圈的材料重标可否共旋转g；只算新镜点/径积分，不重全场或钟。若原像排掉则换实际物理几何/硬输入。
 Tangent primitive定理fc61aa1a/e74a0dc1只在真实余项误付清后保正；此具体钟失败不否定恒等式。R930/R933 Killing/双面积旧账不重。
 
 ## B. exact：大腰肩和真极盘；新空间姿态/尺度，星形存在不付κ或g
