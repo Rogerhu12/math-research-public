@@ -120,6 +120,10 @@ def main():
     save()
     try:
         raw,ref,rims,Hport=members(args.parent,cfg);opt=cfg['operator'];ctx.prec=opt['precision']
+        previous=json.loads((args.parent/cfg['files'][3]['name']).read_bytes())
+        prior_meridians=json.loads((args.parent/cfg['files'][4]['name']).read_bytes())
+        if len(previous['steps'])!=6 or not previous['directed']['physical_exclusions'].get('positive_unsigned') or prior_meridians['stages'][-1]['excluded_even_with_unrestricted_interior_mirror_turns']:
+            raise ValueError('The actual starting curves or the complete-hard-rim decision changed')
         model0=model.Coordinates(raw,ref,opt,rims)
         if len(model0.a)!=103 or not (model0.L0==float(F('.885')) and 1.205<model0.H0<1.207):raise ValueError('Unexpected inherited meridian geometry')
         def checkpoint(y,history,selected):
