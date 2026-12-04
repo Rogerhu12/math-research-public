@@ -39,8 +39,11 @@ class Profile(old.Profile):
         a,b=estimate(self.lo),estimate(self.hi)
         lower=ar(0);upper=None
         for eps in (1e-9,2e-7,1e-5,3e-4,.003,.02):
-            ca=ar(rational(max(0.,a-eps)));cb=ar(rational(min(cap,b+eps)))
-            if self.angle(ca)<target:lower=ca
+            ca=ar(rational(max(0.,a-eps)))
+            if self.angle(ca)<target:
+                lower=ca;break
+        for eps in (1e-9,2e-7,1e-5,3e-4,.003,.02):
+            cb=ar(rational(min(cap,b+eps)))
             if self.angle(cb)>target:
                 upper=cb;break
         if upper is None:
