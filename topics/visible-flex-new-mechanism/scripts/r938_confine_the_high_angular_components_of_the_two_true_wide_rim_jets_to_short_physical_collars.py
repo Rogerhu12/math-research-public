@@ -16,10 +16,15 @@ class Spectrum:
         osc=np.exp(1j*k[:,None]*phi)
         return np.stack([(c@((1j*k[:,None])**j*osc)).real/(2 if j==2 else 1) for j in range(3)],axis=-2)
 
+class SameBump:
+    def __init__(self,base,width):
+        self.base=base;self.knots=np.unique(np.r_[base.knots,width,1-width])
+    def __call__(self,x,i):return self.base(x,i)
+
 class Localized:
     def __init__(self,spectrum,degree,width,amplitude_release):
         self.spectrum=spectrum;self.seed=seed=spectrum.seed;self.P=seed.P;self.Q=seed.Q
-        self.target=seed.target;self.B=seed.B;self.edges=seed.edges;self.end_width=seed.end_width
+        self.target=seed.target;self.B=SameBump(seed.B,width);self.edges=seed.edges;self.end_width=seed.end_width
         self.degree=degree;self.width=width;self.release=amplitude_release;self.cache={}
         self.jet_at=np.stack([seed.base(np.array([end]),j)[0]*((-1 if end else 1)**j) for end in (0,1) for j in range(3)])
         self.missing=spectrum.native-spectrum.low(spectrum.a,spectrum.axes,degree)[0]
