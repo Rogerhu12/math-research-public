@@ -207,8 +207,15 @@ def main():
     for name,r in [('requested',ar('.339')),('diameter_lower',ar(cfg['diameter_radius']))]:
         if name=='diameter_lower' and not (scale>r):raise ValueError('Diameter lower bound on the true shoulder does not cover this radius')
         for flip in [False,True]:
-            for lo,hi in cfg['cuts']:
-                a=hull(ar(lo),ar(hi));H=hull(ar('1.43'),ar('1.50'));ends=cap(S,h,a,H)
+            for lo,hi,hlo,hhi in cfg['hard_boxes']:
+                a=hull(ar(lo),ar(hi));H=hull(ar(hlo),ar(hhi));ends=cap(S,h,a,H)
+                # Every true cap point has Z=H-Sh+Sh*cos(eta)*cos(psi), |eta|<=alpha, |psi|<=alpha/h.
+                # Its first coordinate is at most S*alpha, or S*h after swapping the physical horizontal axes.
+                cap_zmin=H-S*h+S*h*a.cos()*(a/h).cos()
+                delta_x=left[0][0]-(S*h if flip else S*a)
+                delta_z=cap_zmin-left[0][1]
+                if not (delta_x>0 and delta_z>0):raise ValueError('Hard rim distance projection not separated')
+                far=(delta_x**2+delta_z**2).sqrt()
                 if flip:ends=ends[::-1]
                 arcs=[cells.envelope(left[i],ends[i],r) for i in range(2)]
                 contradictions=[]
@@ -217,7 +224,13 @@ def main():
                     if z['lower'] is not None and y['upper'] is not None:
                         q=arb(fmpq(*float(z['lower']).as_integer_ratio()))/arb(fmpq(*float(y['upper']).as_integer_ratio()))
                         if q>((1+eps)/(1-eps)).sqrt():contradictions.append(dict(long=i,short=j,squared_metric_error_lower=bounds((q*q-1)/(q*q+1))[0]))
-                case=dict(radius=name,flip=flip,cut_interval=[lo,hi],lengths=arcs,all_upward_pairs_excluded=bool(contradictions or any(v['cells']==0 for v in arcs)),witnesses=contradictions)
+                free=[]
+                for ix,arc in enumerate(arcs):
+                    if arc['upper'] is not None:
+                        q=far/arb(fmpq(*arc['upper'].as_integer_ratio()))
+                        if q>((1+eps)/(1-eps)).sqrt():free.append(dict(crossing_axis=ix,squared_metric_error_lower=bounds((q*q-1)/(q*q+1))[0]))
+                case=dict(radius=name,flip=flip,cut_interval=[lo,hi],height_interval=[hlo,hhi],lengths=arcs,all_upward_pairs_excluded=bool(contradictions or any(v['cells']==0 for v in arcs)),witnesses=contradictions,
+                    furthest_rim_to_other_rim_lower=bounds(far)[0],any_registration_witnesses=free)
                 doc['families'].append(case);emit('box',case)
     for a,H in cfg['designs']:
         for flip in [False,True]:
