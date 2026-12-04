@@ -2,7 +2,7 @@
   "session": "Mech-q151-4f20805d-20261202",
   "jobs": [
     {
-      "name": "H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path",
+      "name": "H020-archived-frame-control-replay-resume-step5",
       "script": "amplitude_archived_frame_cached_history_4f20805d.py",
       "args": [
         "--cache",
@@ -14,17 +14,17 @@
         "--plan",
         "parameters/amplitude_H020_archived_material_cached_history_step5_4f20805d.json",
         "--plan-sha",
-        "fa77ba3accd7869a819b0bf40befb539a4043d92f651d124b1b60634bfa65ee8",
+        "3fe3e2d8586cffdbe89a21b7af52e879b489ee95e4fb526f448530968f1f7bb5",
         "--minutes",
         "270",
         "--max-steps",
         "65",
         "--resume",
-        "47280244657/1/H020-exact-runtime-canonical-F5-actual-history-step5/15833241134/c16fb1cb57d2bb86f1b8bd780c28bd974ae0a07716344f46b0068741974138e1"
+        "47329819390/1/H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/15837968042/6e6dfa9e26081d99d5a5743d068470b71f7a854a656a649d06505b4724cdf3dc"
       ]
     },
     {
-      "name": "D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path",
+      "name": "D150-archived-frame-control-replay-resume-step5",
       "script": "amplitude_archived_frame_cached_history_4f20805d.py",
       "args": [
         "--cache",
@@ -36,17 +36,17 @@
         "--plan",
         "parameters/amplitude_D150_archived_material_cached_history_step5_4f20805d.json",
         "--plan-sha",
-        "ef497e160c8988dd3c69b4b99dcca9d2d9215ed4771ebe4aad199332beb71e71",
+        "da08bbcaa6338c22a1b13f45e325fdb73b2a5eb99f2933e44c1b4961c0e30f0e",
         "--minutes",
         "270",
         "--max-steps",
         "65",
         "--resume",
-        "47280244657/1/D150-actual-canonical-F5-phase-history-step5/15832474435/71e74dcf890dcad1b7e637c51286d6e9f475b40672bca17c6be12f4f835eef33"
+        "47329819390/1/D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/15839621912/bd52b8ce208427c99cbfce61fa52ecd6a289eb0a708cd17735871b272307232b"
       ]
     },
     {
-      "name": "H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path",
+      "name": "H080-archived-frame-control-replay-resume-step5",
       "script": "amplitude_archived_frame_cached_history_4f20805d.py",
       "args": [
         "--cache",
@@ -58,11 +58,13 @@
         "--plan",
         "parameters/amplitude_H080_archived_material_cached_history_step5_4f20805d.json",
         "--plan-sha",
-        "8c6b7a77760418c4a406896a026f577fd77fdc317d379662c031e993522bf621",
+        "ec3d329d8214e7b2120f93a9c1a95f4f02dc20b246cb3ae18f6a287c9bfa0c96",
         "--minutes",
         "270",
         "--max-steps",
-        "65"
+        "65",
+        "--resume",
+        "47329819390/1/H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path/15838932525/c03615c22d7034394219ffe64a28e7eb89bdbcc5a15829e05f1ae7e5c35a4674"
       ]
     }
   ]

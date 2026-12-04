@@ -31,7 +31,7 @@ def observe(a,docs,model):
         received=point[label]
         orig=[received['C_mm'],received['S_mm']]
         compared[label]=dict(original_C_S_mm=orig,current_C_S_mm=ca.tolist(),difference_mm=(ca-orig).tolist(),
-            original_pose_inf=received['pose_error'],current_pose_inf=float(np.max(abs(row['gauge_rows']))))
+            original_pose_inf=received['pose_error'],current_pose_inf=float(np.max(np.abs(np.asarray(row['gauge_rows'])))))
     data=dict(script_sha256=entry,coordinate_capture=transport['capture_sha256'],control_source=parent,
               two_physical_rows_recomputed_from_observed_material_arrays=True,
               full_original_two_row_payload_available=False,current_two_row_sha256=native.radial.digest(model.observables),

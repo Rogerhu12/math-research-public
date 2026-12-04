@@ -111,7 +111,7 @@
     "amplitude_cached_canonical_history_resume_4f20805d.py": "4cab78f78373ab094a0dd21641d7870b1b6712caccf5f0b4aeba82134104d58a",
     "amplitude_restored_grid_cached_history_4f20805d.py": "1ba5e020bc3f898393c36f7ace0b9d467f25fd60c604bd3be562cd8ba2342fa0",
     "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
-    "amplitude_archived_native_harmonic_replay_4f20805d.py": "6c5835c4e9598de1e697916e617113306b82b3f6f064f60e96c9404c3a45cc97",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
     "amplitude_archived_frame_cached_history_4f20805d.py": "96b82e6ac1335cae666444b00cae7e4a0f9a841ea57b76542b872a659812698f"
   },
   "first_point": {
@@ -166,7 +166,9 @@
     "repeat_accepted_natural_integrals": false,
     "independent_analytic_replay": true,
     "current_harmonic_rows_are_new_observations": true,
-    "scope": "Start the original H080 history at analytic A after its earlier runtime-selection failure, which produced zero new equilibria and zero natural integrations.",
-    "actual_resume_producer": null
+    "scope": "Restore this actual run-107 history identity, accepted prefix, unfinished next field and all qualified target reference maps. The prior run stopped only in a read-only control observation after native material and natural-reference checks. Continue the original physical history without repeating an accepted equilibrium, natural integral or factorization.",
+    "actual_resume_producer": "47329819390/1/H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path/15838932525/c03615c22d7034394219ffe64a28e7eb89bdbcc5a15829e05f1ae7e5c35a4674",
+    "actual_resume_manifest_sha256": "f18f3a834c7cbb3a255d2b0fc884f7dbc53dbf46b6e5d6be3608bbf464ea02ff",
+    "actual_resume_history_identity_sha256": "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807"
   }
 }
