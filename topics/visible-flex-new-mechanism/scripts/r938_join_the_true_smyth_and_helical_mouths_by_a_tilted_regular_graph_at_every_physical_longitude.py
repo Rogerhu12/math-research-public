@@ -57,6 +57,9 @@ def bfun(x,width):
     ders=[-wp,wp,dh,dg,de,de*s-e*np.pi*np.sin(np.pi*x)]
     return vals,ders
 
+class ProjectionGate(ValueError):
+    pass
+
 class Graph:
     def __init__(self,one,two,n,lambda_shape,basewidth,rough):
         self.one=tables(one);self.two=tables(two);self.width=basewidth;self.nodes,self.weights=leggauss(14)
@@ -70,7 +73,11 @@ class Graph:
         self.psi=per(phi,psi);a=np.column_stack((np.cos(psi),np.sin(psi)));b=np.column_stack((-a[:,1],a[:,0]))
         self.q0=self.one['q'];self.q1=self.two['q']
         d=dot(D,a);e=dot(D,b)
-        if min(d.min(),dot(w0,a).min(),dot(w1,a).min())<=.00001:raise ValueError('No positive common projected velocity for all hard longitudes')
+        projections=np.stack((d,dot(w0,a),dot(w1,a)))
+        if projections.min()<=.00001:
+            k,j=np.unravel_index(np.argmin(projections),projections.shape)
+            raise ProjectionGate('No common projected velocity on the registered hard rings: column=%d phi=%.15g projections=%s D=%s w0=%s w1=%s' %
+                (k,phi[j],projections[:,j].tolist(),D[j].tolist(),w0[j].tolist(),w1[j].tolist()))
         self.endpoint=[]
         fs=[];cs=[];kappa=[]
         for tab,w in [(self.one,w0),(self.two,w1)]:
