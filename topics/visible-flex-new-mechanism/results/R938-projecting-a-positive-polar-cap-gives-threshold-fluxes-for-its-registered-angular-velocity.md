@@ -186,3 +186,59 @@ Use it where $M_0$ is positive definite. For any vector $a$,
 $(z\cdot a)^2\ge(z_0\cdot a)^2-2|z_0|\delta |a|^2$. Thus $k^2 I_k\succeq M_0$ and $|p|/k\ge c_0$. In (13) one may replace the two bounds on $C_k$ by $\pm\eta_T M_0$, the scalar bound by $\eta_N c_0 k$, and the Hessian bounds by $\pm b_* c_0 M_0$. They still prove (14). At $z_0=\nabla k_{\rm old}/k_{\rm old}$ the matrix bounds tend to the exact old metric and curvature allowances as $\delta\downarrow0$. This supplies feasible neighborhoods for strictly admissible base constraints without presuming that any chosen world velocity has small strain.
 
 This step searches for a complete physical radius. Holding $k$ fixed instead makes $C_k,d_k$ linear in $B,dB$, giving the reciprocal velocity step. The alternating problems have no established convergence theorem here. A trial needs actual whole-sphere control of (13), the true hard material field, and whatever open-patch and strict-margin conditions the physical mark uses. With those conditions, (7) bounds the entire marked movie at the single reference of the selected surface. Repeated changes of $k$ remain different physical candidates until one target is frozen for refinement.
+
+## The same convex shape step in the original material charts
+
+A radial projection of the base may be poorly conditioned, and an anisotropic flow may be the available certificate for its whole tube. Neither problem requires fitting a new chart. Let $Y=X_0-O$ be any smooth oriented immersion on the original material surface, with metric $I_0$, derivative $dY$, second form $II_0$ and normal $N_0$. Decompose $Y=dY(y)+hN_0$. Use the new position
+$$
+                        X_k=O+Y/k,\qquad k>0
+$$
+in exactly the original material coordinates. In this section all unmarked gradients, Hessians and tangent norms use $I_0$. Define
+$$
+\begin{split}
+ p&=(k-dk(y))N_0+h\,dY(\nabla k),\qquad z=\nabla\log k,\\
+ M(z)(a,b)&=[dY(a)-Y\langle z,a\rangle]\cdot[dY(b)-Y\langle z,b\rangle],\\
+ H_k&=(k-dk(y))II_0+h\,\nabla^2 k .
+\end{split}
+$$
+With the orientation of the base, $p/k^3$ is the new oriented area vector per unit base area. Where $p\ne0$ the exact relations are
+$$
+ N_k=p/|p|,\quad I_k=M(z)/k^2,\quad
+ II_k=H_k/(k|p|),\quad p\cdot Y=kh,\quad p\cdot dY(a)=h\,dk(a).        \tag{15}
+$$
+To verify the second form, differentiate $dX_k=dY/k-Y\,dk/k^2$. In its scalar product with $-p$ the two terms containing $dk\otimes dk$ from differentiating $1/k$ cancel the term from differentiating $Y\,dk$. This leaves exactly $H_k/k$. The formulas continue across an original zero of $h$. In particular a non-star-shaped base can enter this calculation. For the previous chart $Y=n$, (15) reduces to (11). At the unmodified position $k=1$, (15) gives precisely $I_0,II_0$ including any negative-curvature pieces.
+
+For the fixed actual world velocity $B$ define
+$$
+ C_k=\operatorname{sym}\{k\,dY\cdot dB-dk\otimes(Y\cdot dB)\},
+                       \qquad d_k=p\cdot B.                            \tag{16}
+$$
+Again $C_k=k^2\operatorname{sym}(dX_k\cdot dB)$, and $d_k=|p|\,B\cdot N_k$. The second form numerator and both velocity constraints are linear in $k$ and its derivatives. The original six world derivatives supply the base quantities $I_0,II_0$ and the connection in $\nabla^2k$.
+
+Here is one entirely convex way to certify the resulting spatial sphere. Fix $z_0$ and a pointwise nonnegative $\delta$. Require $|\nabla k-kz_0|\le\delta k$. Put
+$$
+ P_0=(1-\langle z_0,y\rangle)N_0+h\,dY(z_0),\quad
+ c_0=|P_0|-|Y|\delta,\quad
+ M_* = M(z_0)-2(1+|Y||z_0|)|Y|\delta I_0 .
+$$
+Use this bound where $c_0>0$ and $M_*$ is positive definite. In fact $|p/k-P_0|\le |Y|\delta$ by the orthogonality of $N_0$ to $dY$. Expanding the square in $M(z)$ about $z_0$ and keeping the nonnegative last term shows $M(z)\succeq M_*$. Thus
+$$
+ -\eta_T M_*\preceq C_k\preceq\eta_T M_* ,\qquad
+ |d_k|\le\eta_N c_0 k,\qquad
+ -b_* c_0 M_*\preceq H_k\preceq b_*c_0 M_*                           \tag{17}
+$$
+give exactly both conclusions in (14) for $X_k$. If $\eta_N$ itself is optimized, use any prescribed positive lower bound $k_{\min}\le k$ in its product on the right, or fix $\eta_N$ during this step. All bounds are pointwise and can be applied in regular charts at the polar points.
+
+For the nonlocal part take a fixed, symmetric positive definite world matrix $A$. The orbit of a nonzero point under the flow $\exp(tA)$ meets every centered sphere once. Let
+$$
+ c_1=\frac{P_0\cdot A P_0}{|P_0|}+3\|A\|\,|Y|\delta.
+$$
+The function $P\longmapsto P\cdot AP/|P|$, continuously extended by zero, is $3\|A\|$-Lipschitz by its derivative on rays and the straight segment bound. Consequently the convex quadratic condition
+$$
+                  p\cdot AY\ \ge\ r c_1 k^2                            \tag{18}
+$$
+implies $N_k\cdot A(X_k-O)\ge r N_k\cdot A N_k$. At $z_0=\nabla\log k_{\rm old}$ and zero trust radius this is the exact transversality test including the inward offset. If $b_*\le1/r$ throughout a closed connected material sphere, for every $|d|<r$ all tangent factors $1+d\kappa_i$ remain positive and $N_k\cdot A(X_k+dN_k-O)>0$. In particular every offset avoids $O$. Its projection to the unit sphere along the chosen flow lines is a local diffeomorphism and a covering, hence a diffeomorphism. To compare different offsets fix a single flow line $\exp(tA)\omega$ and allow the material preimage to vary with $d$. Its parameter satisfies
+$$
+             \frac{dt}{dd}=\frac{1}{N_k\cdot A(X_k+dN_k-O)}>0 .
+$$
+This gives a single embedded closed carrier with $\operatorname{reach}\ge r$, including all cross-piece pairs, provided all listed conditions have been checked on the glued sphere. The linear constraint $k\ge |Y|/R$ bounds the full diameter by $2R$. A fixed physical shoulder can instead use its original direct verification of the curvature, angular motion and the same $A$-flow transversality. Taking $k=1$ on a positive-width collar preserves that collar's existing two jets; it can only preserve an actual join that is already correct. The velocity $B$ must likewise agree with the hard world field there. This covers the case in which one common $A=\operatorname{diag}(1,1,0.23)$ works while the Euclidean radial condition at the desired tube has not been established.
