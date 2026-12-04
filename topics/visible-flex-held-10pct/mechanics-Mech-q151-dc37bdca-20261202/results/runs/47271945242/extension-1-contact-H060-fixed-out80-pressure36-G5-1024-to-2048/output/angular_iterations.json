@@ -1,0 +1,14 @@
+[
+  {
+    "stage": "preconditioned_step",
+    "measure": "g5t2048",
+    "index": 0,
+    "contact_calibrated": true,
+    "active_set_sha256": "9d4125e18fe7040623ffe4cc436c980f2cb15507acd6acf93d3c11894677ba06",
+    "direction_shell_tangent_rule": "g5t1024",
+    "shell_HVP_error": 5.509627338850893e-14,
+    "accepted": true,
+    "alpha": 1.0,
+    "smallest_preconditioner_eigenvalue": 0.0011397895295808059
+  }
+]

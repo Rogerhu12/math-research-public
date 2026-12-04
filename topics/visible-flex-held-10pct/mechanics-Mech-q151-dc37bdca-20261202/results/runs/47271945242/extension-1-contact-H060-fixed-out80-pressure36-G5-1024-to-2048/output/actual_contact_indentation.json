@@ -1,0 +1,367 @@
+{
+  "schema": "q151-held-exterior-local-chord-and-annulus-v1",
+  "x_sha256": "36b9b5a170f6c64796e3bab1f6544c83b330e0c0434044ea95464920fb1e05a8",
+  "finger_travel_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "finger_travel_mm": [
+    0.0,
+    0.0
+  ],
+  "theta_rad": 1.3962634015954636,
+  "sphere_centers_world_mm": [
+    [
+      5.326432419931566e-15,
+      62.09361115056326,
+      0.0
+    ],
+    [
+      -1.5991534686222224e-14,
+      -62.09361115056326,
+      0.0
+    ]
+  ],
+  "field": "exterior at half thickness, evaluated at the same material coordinates in both configurations",
+  "definition": "Positive sag means the contact center is recessed relative to the opposite vertices on a specified circle. Heights use the local outward normal in each configuration. The tangent plane and material ring labels are fixed by the natural midsurface at the measured pressure peak. The radius scale is the farthest positive-weight active node in that reference tangent metric.",
+  "quadratic_depth": "Intercept of a quadratic fitted to two rings relative to the actual center on its own normal. Two ring pairs show the dependence on radius. Sampled clearances are measured against both current spheres.",
+  "active_search": {
+    "active_material_nodes": 564,
+    "active_set_sha256": "9d4125e18fe7040623ffe4cc436c980f2cb15507acd6acf93d3c11894677ba06",
+    "nodes_within_contact_boundary_band": 0,
+    "boundary_band_mm": 0.0,
+    "min_abs_overlap_among_screened_candidates_mm": 3.566761837880961e-05
+  },
+  "fingers": [
+    {
+      "available": true,
+      "pressure_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0018712991071635238,
+        "u": 0.2045307717180855
+      },
+      "peak_penalty_overlap_mm": 0.024761865344455458,
+      "contact_area_mm2": 2.6622730101358236,
+      "positive_weight_active_samples": 282,
+      "max_active_distance_in_reference_tangent_mm": 1.080115166792598,
+      "reference_metric": [
+        [
+          3706.4568666080777,
+          3.194089635624824e-08
+        ],
+        [
+          3.194089635624824e-08,
+          3706.4573603216368
+        ]
+      ],
+      "independent_center_skin_difference_mm": 2.1655713829896835e-13,
+      "measurements": {
+        "32": {
+          "two_orthogonal_chord_sags": [
+            {
+              "radius_mm": 1.3501439584907473,
+              "axis_sags": {
+                "meridional": {
+                  "natural_sag_mm": 0.004523246042730674,
+                  "current_sag_mm": 0.049087720554162384,
+                  "increase_mm": 0.04456447451143171,
+                  "two_endpoints_clear_of_both_fingers": true
+                },
+                "orthogonal": {
+                  "natural_sag_mm": -0.023063104656517966,
+                  "current_sag_mm": 0.017455578029763077,
+                  "increase_mm": 0.040518682686281046,
+                  "two_endpoints_clear_of_both_fingers": true
+                }
+              }
+            },
+            {
+              "radius_mm": 1.8902015418870464,
+              "axis_sags": {
+                "meridional": {
+                  "natural_sag_mm": 0.012272146315395586,
+                  "current_sag_mm": 0.09582496178827722,
+                  "increase_mm": 0.08355281547288164,
+                  "two_endpoints_clear_of_both_fingers": true
+                },
+                "orthogonal": {
+                  "natural_sag_mm": -0.04520350089646799,
+                  "current_sag_mm": 0.02976572047677381,
+                  "increase_mm": 0.0749692213732418,
+                  "two_endpoints_clear_of_both_fingers": true
+                }
+              }
+            }
+          ],
+          "annular_quadratic_fits": [
+            {
+              "radii_mm": [
+                1.3501439584907473,
+                1.620172750188897
+              ],
+              "fit_rank": 6,
+              "minimum_clearance_to_each_finger_mm": [
+                0.011127358586422886,
+                104.11092171451378
+              ],
+              "all_sampled_ring_points_clear_of_both_fingers": true,
+              "natural_intercept_mm": -0.001196862756371178,
+              "current_intercept_mm": 0.0021528023252260545,
+              "increase_mm": 0.0033496650815972324
+            },
+            {
+              "radii_mm": [
+                1.8902015418870464,
+                2.160230333585196
+              ],
+              "fit_rank": 6,
+              "minimum_clearance_to_each_finger_mm": [
+                0.04691217655032709,
+                104.05814050792816
+              ],
+              "all_sampled_ring_points_clear_of_both_fingers": true,
+              "natural_intercept_mm": -0.0030674482789884642,
+              "current_intercept_mm": 0.008030193324411664,
+              "increase_mm": 0.011097641603400129
+            }
+          ]
+        },
+        "64": {
+          "two_orthogonal_chord_sags": [
+            {
+              "radius_mm": 1.3501439584907473,
+              "axis_sags": {
+                "meridional": {
+                  "natural_sag_mm": 0.004523246042730674,
+                  "current_sag_mm": 0.049087720554162384,
+                  "increase_mm": 0.04456447451143171,
+                  "two_endpoints_clear_of_both_fingers": true
+                },
+                "orthogonal": {
+                  "natural_sag_mm": -0.023063104656517966,
+                  "current_sag_mm": 0.017455578029763077,
+                  "increase_mm": 0.040518682686281046,
+                  "two_endpoints_clear_of_both_fingers": true
+                }
+              }
+            },
+            {
+              "radius_mm": 1.8902015418870464,
+              "axis_sags": {
+                "meridional": {
+                  "natural_sag_mm": 0.012272146315395586,
+                  "current_sag_mm": 0.09582496178827722,
+                  "increase_mm": 0.08355281547288164,
+                  "two_endpoints_clear_of_both_fingers": true
+                },
+                "orthogonal": {
+                  "natural_sag_mm": -0.04520350089646799,
+                  "current_sag_mm": 0.02976572047677381,
+                  "increase_mm": 0.0749692213732418,
+                  "two_endpoints_clear_of_both_fingers": true
+                }
+              }
+            }
+          ],
+          "annular_quadratic_fits": [
+            {
+              "radii_mm": [
+                1.3501439584907473,
+                1.620172750188897
+              ],
+              "fit_rank": 6,
+              "minimum_clearance_to_each_finger_mm": [
+                0.011127358586422886,
+                104.11092171451378
+              ],
+              "all_sampled_ring_points_clear_of_both_fingers": true,
+              "natural_intercept_mm": -0.001196844999712319,
+              "current_intercept_mm": 0.002152829880328998,
+              "increase_mm": 0.003349674880041317
+            },
+            {
+              "radii_mm": [
+                1.8902015418870464,
+                2.160230333585196
+              ],
+              "fit_rank": 6,
+              "minimum_clearance_to_each_finger_mm": [
+                0.04691217655032709,
+                104.05814050792816
+              ],
+              "all_sampled_ring_points_clear_of_both_fingers": true,
+              "natural_intercept_mm": -0.003067398467850352,
+              "current_intercept_mm": 0.008030312616334117,
+              "increase_mm": 0.011097711084184468
+            }
+          ]
+        }
+      }
+    },
+    {
+      "available": true,
+      "pressure_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0018712991071635238,
+        "u": 3.3461234253078787
+      },
+      "peak_penalty_overlap_mm": 0.02476186534440039,
+      "contact_area_mm2": 2.6622730101358236,
+      "positive_weight_active_samples": 282,
+      "max_active_distance_in_reference_tangent_mm": 1.080115166792598,
+      "reference_metric": [
+        [
+          3706.4568666080777,
+          3.194032114149351e-08
+        ],
+        [
+          3.194032114149351e-08,
+          3706.457360321637
+        ]
+      ],
+      "independent_center_skin_difference_mm": 3.7000448644820376e-13,
+      "measurements": {
+        "32": {
+          "two_orthogonal_chord_sags": [
+            {
+              "radius_mm": 1.3501439584907473,
+              "axis_sags": {
+                "meridional": {
+                  "natural_sag_mm": 0.004523246042766326,
+                  "current_sag_mm": 0.049087720554007355,
+                  "increase_mm": 0.04456447451124103,
+                  "two_endpoints_clear_of_both_fingers": true
+                },
+                "orthogonal": {
+                  "natural_sag_mm": -0.023063104656477096,
+                  "current_sag_mm": 0.017455578029620857,
+                  "increase_mm": 0.04051868268609796,
+                  "two_endpoints_clear_of_both_fingers": true
+                }
+              }
+            },
+            {
+              "radius_mm": 1.8902015418870464,
+              "axis_sags": {
+                "meridional": {
+                  "natural_sag_mm": 0.012272146315407226,
+                  "current_sag_mm": 0.09582496178816331,
+                  "increase_mm": 0.08355281547275609,
+                  "two_endpoints_clear_of_both_fingers": true
+                },
+                "orthogonal": {
+                  "natural_sag_mm": -0.04520350089644637,
+                  "current_sag_mm": 0.02976572047664197,
+                  "increase_mm": 0.07496922137308834,
+                  "two_endpoints_clear_of_both_fingers": true
+                }
+              }
+            }
+          ],
+          "annular_quadratic_fits": [
+            {
+              "radii_mm": [
+                1.3501439584907473,
+                1.620172750188897
+              ],
+              "fit_rank": 6,
+              "minimum_clearance_to_each_finger_mm": [
+                104.11092171451382,
+                0.011127358586497493
+              ],
+              "all_sampled_ring_points_clear_of_both_fingers": true,
+              "natural_intercept_mm": -0.0011968627563380227,
+              "current_intercept_mm": 0.0021528023250565985,
+              "increase_mm": 0.003349665081394621
+            },
+            {
+              "radii_mm": [
+                1.8902015418870464,
+                2.160230333585196
+              ],
+              "fit_rank": 6,
+              "minimum_clearance_to_each_finger_mm": [
+                104.05814050792821,
+                0.046912176550250706
+              ],
+              "all_sampled_ring_points_clear_of_both_fingers": true,
+              "natural_intercept_mm": -0.003067448278974729,
+              "current_intercept_mm": 0.008030193324344445,
+              "increase_mm": 0.011097641603319174
+            }
+          ]
+        },
+        "64": {
+          "two_orthogonal_chord_sags": [
+            {
+              "radius_mm": 1.3501439584907473,
+              "axis_sags": {
+                "meridional": {
+                  "natural_sag_mm": 0.004523246042766326,
+                  "current_sag_mm": 0.049087720554007355,
+                  "increase_mm": 0.04456447451124103,
+                  "two_endpoints_clear_of_both_fingers": true
+                },
+                "orthogonal": {
+                  "natural_sag_mm": -0.023063104656477096,
+                  "current_sag_mm": 0.017455578029620857,
+                  "increase_mm": 0.04051868268609796,
+                  "two_endpoints_clear_of_both_fingers": true
+                }
+              }
+            },
+            {
+              "radius_mm": 1.8902015418870464,
+              "axis_sags": {
+                "meridional": {
+                  "natural_sag_mm": 0.012272146315407226,
+                  "current_sag_mm": 0.09582496178816331,
+                  "increase_mm": 0.08355281547275609,
+                  "two_endpoints_clear_of_both_fingers": true
+                },
+                "orthogonal": {
+                  "natural_sag_mm": -0.04520350089644637,
+                  "current_sag_mm": 0.02976572047664197,
+                  "increase_mm": 0.07496922137308834,
+                  "two_endpoints_clear_of_both_fingers": true
+                }
+              }
+            }
+          ],
+          "annular_quadratic_fits": [
+            {
+              "radii_mm": [
+                1.3501439584907473,
+                1.620172750188897
+              ],
+              "fit_rank": 6,
+              "minimum_clearance_to_each_finger_mm": [
+                104.11092171451382,
+                0.011127358586497493
+              ],
+              "all_sampled_ring_points_clear_of_both_fingers": true,
+              "natural_intercept_mm": -0.0011968449996877673,
+              "current_intercept_mm": 0.0021528298801847027,
+              "increase_mm": 0.00334967487987247
+            },
+            {
+              "radii_mm": [
+                1.8902015418870464,
+                2.160230333585196
+              ],
+              "fit_rank": 6,
+              "minimum_clearance_to_each_finger_mm": [
+                104.05814050792821,
+                0.046912176550250706
+              ],
+              "all_sampled_ring_points_clear_of_both_fingers": true,
+              "natural_intercept_mm": -0.0030673984678385897,
+              "current_intercept_mm": 0.00803031261627738,
+              "increase_mm": 0.011097711084115969
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "new_equilibria": 0
+}
