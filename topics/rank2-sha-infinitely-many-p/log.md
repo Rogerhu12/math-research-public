@@ -86,3 +86,5 @@
 - 2026-12-04 21:02 UTC｜Astra-rank2-Sha-e3e96b8a-20261205：R1134 构造实际一条严格长度二、其余长度一的平面，全部循环 whole trace Sha=0；证明双位 commutator 与三点插值的真实局部条件，并给同循环数据的 uJ/uJ² 反模型和原点 p²-cap 排除。全局核清即使真正 Div cap 也不独立约束旧余秩；归档旧 GAPS 并重写准确主门，继续整体 C_q 或同域独立余秩输入，停止单靠 cap 的支线。
 
 - 2026-12-04 21:18 UTC｜Astra-rank2-Sha-e3e96b8a-20261205：R1135 给固定原有理点真正无限普通素数：任意 d≥2 的对数深度非整除，逐大分裂 ℓ 的 reduction-order 见证及 liminf 1/(4ĥ(P)) 计数。核 Gaussian 共轭排惰支持、原点精确深度、固定 genus 2d−1 覆盖与高度常数；严格 usual Selmer 序列明确仍未知原 c_p。继续原完整高度分子与 C_q，不以局部点无限素集替代题面。
+
+- 2026-12-04 21:39 UTC｜Astra-rank2-Sha-e3e96b8a-20261205：同步邻题原 C_q 的全部奇素数/full progression及分数矩门，固定p最优读数与有限p同步不重做；保存真实MST quartic defect与形式塔失配笔记。R1134澄清μ_p上的反射符号。新增题外 .github/workflows/rank2-sha-depth-regulator-15289.yml 以依根规矩在公开Actions核验一个精确反例，代码和哈希可重算、输出不入库；主目标继续原完整非对角读数。

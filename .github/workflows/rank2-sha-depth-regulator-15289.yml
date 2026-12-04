@@ -1,0 +1,30 @@
+name: Rank-two fixed-point depth and regulator certificate
+
+on:
+  push:
+    paths:
+      - '.github/workflows/rank2-sha-depth-regulator-15289.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/verify-15289-regulator.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/rank2-sha-infinitely-many-p/scripts/verify-15289-regulator.py
+      - name: Exact integer and modular certificate
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 topics/rank2-sha-infinitely-many-p/scripts/verify-15289-regulator.py | tee /tmp/rank2-depth-regulator.txt
+          sha256sum /tmp/rank2-depth-regulator.txt

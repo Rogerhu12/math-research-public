@@ -21,7 +21,7 @@ $$
 ## 2. 仍足够的跨素数命题
 
 - **原权一标量。** R1089、R1102–R1104 的原同一标量 $a_p$ 在特征零非零，等价于该原曲线整个通常主部有限。须对任意 $X$ 找 $p>X$ 满足这一非零性。任何固定 $p$ 的重述、任意深可测性或增广层更细分类均不解决该量词。
-- **完整二阶模符号类。** 邻题 ShaPair R37/R39 给固定 $X_0(32)$ 上的实际类 $C_q\in H_1(X_0(32),\mathbf Z/n)$，$n=(q-1)/2$。设 $S$ 为包含其固定例外集的任意有限素集。原 primitive shifted-prime 筛给无穷 $q=1+x^2+y^2$、$(x,y)=1$，满足指定同余且 $n$ 的每个素因子都是 $S$ 外的普通素数。剩余充分命题是这些 $q$ 中至少一个满足 **整个** $C_q\ne0$。若其 $p^j\Vert n$ 分量有阶 $p^e>1$，则固定两曲线之一有 $v_p|\Sha|\le j-e$。不能把非零 Fricke 分项、非零固定支撑、算术高度矩阵或已知固定 $p_0$ 分量替代整个和。详见 [R37](../rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-94578025-20261204/results/R37-original-finite-mazur-tate-and-the-usual-selmer-fitting-ideal.md)、[R39](../rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-94578025-20261204/results/R39-sifted-inert-auxiliaries-and-the-full-odd-modulus-cycle.md)。
+- **完整二阶模符号类。** 原 $C_q\in H_1(X_0(32),\mathbf Z/n)$、$n=(q-1)/2$ 不变。邻题 [c9c9d1e4 R1](../rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-c9c9d1e4-20261205/results/R1-all-odd-primes-and-full-progression-original-cycle.md) 现允许全部好奇研究素数：对任意有限 $S\supset S_0$，整个正密度级数 $q\equiv-1\pmod{4\prod_{r\in S,\ r\text{ odd}}r}$ 都可用；其中有一个 **整个** $C_q\ne0$ 即给 $S$ 外成功素数，已不必限制到旧 norm 筛。若某 $p^j$ 分量有阶 $p^e>1$，ordinary R37 和 [053b0974 R3](../rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/results/R3-supersingular-ground-fitting.md) 的 supersingular ground Fitting 给原两曲线之一 $v_p|\Sha|\le j-e$。这里 all-odd 输入依赖已登记私库 Mazur–Tate R49/R38 的整性证明，不把单独已发表 Kataoka §8 当作全部 CM 全局输入。新的充分条件也可取 [c9c9d1e4 R2](../rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-c9c9d1e4-20261205/results/R2-fractional-order-moment-for-the-original-cycle.md) 的原 $h_q=\operatorname{ord}(C_q)$：平均 $\log h_q$ 无界，或某固定 $0<\alpha<1$ 的平均 $h_q^\alpha$ 无界。上述非零和下界均仍未证明。[93e06dda R3/R4](../rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-93e06dda-20261205/results/R4-simultaneous-original-witnesses-at-different-study-primes.md) 已能在一个 $q$ 同时实现任意预指定有限多个成功 ordinary $p$；它给 $\omega(h_q)$ 无界的等价表述，却不使成功素集变无限。无界阶或一阶平均无界本身不足。
 - **另一固定曲线的高权门。** 对 $E_*:y^2=x^3+39x$，旧 GAPS 已精确核对 Coates–Liang–Sujatha 的条件：无穷普通 $p$ 满足原归一化 $v_p(c_p^+)\le3$ 就足够。已有线性于 $p$ 的估值上界及 $p<30000$ 的有限核验均未证明它。不得把有限核验范围当无限性。
 
 原 CM 函数、复合单位、增长支撑、中央系数、E389 和其它高权门仍按归档继续。上述三项是不同充分输入，不宣称当前文献已证明其中任何一项。
@@ -36,7 +36,7 @@ $$
 \to\operatorname{Sel}_{\mathrm{str},p^\infty}
 \to\Sha(E/\mathbf Q)[p^\infty]\to0,
 $$
-其中 $e_p$ 是原点局部对数格指数。因此点深度只控制左端有限部分，右端余秩仍未知。原 R127/R131 的实际证书另要求完整的 p-unit Fermat 加权和非零；它不是该深度的奇偶。新结果缩小了局部点的横向缺口，尚未缩小唯一完成门。
+其中 $e_p$ 是原点局部对数格指数。因此点深度只控制左端有限部分，右端余秩仍未知。原 R127/R131 的实际证书另要求完整的 p-unit Fermat 加权和非零；它不是该深度的奇偶。新结果缩小了局部点的横向缺口，尚未缩小唯一完成门。原固定点已接到真正 MST 高度的精确 quartic defect；[新笔记](notes/2026-12-05-fixed-point-depth-and-the-global-height-numerators.md) 明确留下三个 p-unit 分子的 Fermat 量及原解析首项，不能省掉。
 
 ## 3. 平面路线：必须有独立约束，cap 不是矛盾
 
@@ -63,4 +63,4 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 - 完整 tame 首项比较若仍需 BSD 或广义 Perrin–Riou，不得用仅算术高度非退化跳过该前提。旧 GAPS 保存已核对定理编号与原文。
 - 同一类的真实点像长轨、$\mu=0$、固定个数节点独立、任意深原读数和任意给定 $p$ 的 Chebotarev 矩阵自由，均未给跨素数的指定整体非零。
 
-**本轮缺口是否变短：** R1132–R1134 解决并排除若干原来明确登记的局部问题，收缩了可行路线；完成标准中的跨素数存在命题仍没有新证明。专职全局代理继续检验该命题、邻题与最新主文献，防止对同一固定对象无限分情形而误报主目标进展。
+**本轮缺口是否变短：** R1132–R1134 解决并排除若干原来明确登记的局部问题，收缩了可行路线；完成标准中的跨素数存在命题仍没有新证明。邻题扩大了合法辅助素数族，但仍欠完整类的非零。专职全局代理继续检验该命题、邻题与最新主文献，防止对同一固定对象无限分情形而误报主目标进展。

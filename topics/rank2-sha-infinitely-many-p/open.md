@@ -30,9 +30,9 @@ R1122已把原upper轨精确为r=p−h−1+ε，原先剩余的一格是1−ε�
 
 ## 三、真正横向小高度、原角与固定塔
 
-**完整 C_q 的新存在门。** 邻题 ShaPair R37/R39 已把普通素数问题接到固定 X₀(32) 的实际二阶模符号类 C_q∈H₁(X₀(32),Z/n)，n=(q−1)/2。对每个有限排除集 S，原 primitive shifted-prime 筛给无穷 q，使 n 的全部素因子是 S 外普通素数；其中某一个整个 C_q 非零就给原固定两曲线之一的一个新成功 p。须证明这个整体存在命题。分项、Fricke 对、固定 p₀ 分量和非退化算术高度矩阵均不能排除整个加权和相消；这些信息已经由原 governing 构造取得，不另算跨 p 进展。
+**完整 C_q 的新存在门。** 邻题 c9c9d1e4 R1 与 053b0974 R3 已将原绝对类 C_q 的充分判据扩大到所有好奇 p 及任意深度；每个有限 S 现在只须在整个 q≡−1 mod 4∏Sodd 的素数级数中找到一个 C_q≠0。旧 norm 筛仍可用，但不再是强制条件。或者证明原 h_q=ord(C_q) 的平均 log h_q 无界、或某 0<α<1 的分数矩平均无界；精确出处和 CM 全局输入范围见 [GAPS §2](GAPS.md)。93e06dda R3/R4 已给固定 p 最优读数和任意有限 p 的同步，不重做。分项、Fricke 对、固定 p₀ 分量和非退化算术高度均不排除完整加权和相消；无界阶和一阶平均也不够。当前继续原整体非对角矩，而非以一般中央 L 值非零替代。
 
-**已取得的原点横向输入。** [R1135](results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md) 对任一固定 Gaussian 曲线的非挠有理点 P 及 d≥2，给每个大分裂 ℓ 的普通 p 见证 ord(P mod p)∈{ℓ,2ℓ}、d∤v_p(log P)，并有 ≫log X/loglog X 个 p≤X。已证但非主门：rank-two strict usual Selmer 的余秩仍是 1+c_p，与点局部格指数无关；变到 strict 点基的 height determinant 因子是 log(P)²。旧 R127/R131 的分母归一化还消掉这个深度，留下整个原 p-unit 的 Fermat 和。须证明控制该全局分子的新输入。
+**已取得的原点横向输入。** [R1135](results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md) 对任一固定 Gaussian 曲线的非挠有理点 P 及 d≥2，给每个大分裂 ℓ 的普通 p 见证 ord(P mod p)∈{ℓ,2ℓ}、d∤v_p(log P)，并有 ≫log X/loglog X 个 p≤X。已证但非主门：rank-two strict usual Selmer 的余秩仍是 1+c_p，与点局部格指数无关；变到 strict 点基的 height determinant 因子是 log(P)²。旧 R127/R131 的分母归一化还消掉这个深度，留下整个原 p-unit 的 Fermat 和。须证明控制该全局分子及原解析首项的新输入。[实际高度笔记](notes/2026-12-05-fixed-point-depth-and-the-global-height-numerators.md) 已把局部深度接到精确 quartic 高度缺陷，仍保留未知 p-unit 分子；[形式塔笔记](notes/2026-12-05-formal-divisible-models-and-the-tower-mismatch.md) 保留错误 cap/塔推断的边界。
 
 R1110每个大惰p有Linnik辅助ℓ的原scalar-line单位非p幂。R1111指定增长H_m角色有长轨，多个m不能合并为同一个fullΔ角色。R1112半维筛给无穷双惰p,ℓ、p∥ℓ+1、真Hall height o(p)和多个全阶Δ长轨，尚未指定完整ω末端。R1117两物理log坐标的2(p−1)个转移在Qbar独立，D/J特征0非零；需在可用射线精度内的估值界。R1116未Hall首导的非零密度不能搬进odd Hall迹，后者特征0首导全零。
 
@@ -52,7 +52,7 @@ R1120同一Euler primitive在第二Gaussian中心失算术性，不能以多中�
 
 - **E137 proper及中央位。** R1086全部无进位中央平方根同一首位；原v_p(R_{p+1})=1须无穷p，两共振不抵消不等于某首位非零。R1087高权两生成元条件与原Sha[p∞]=0等价，较高Smith因子非原usual因子。
 - **E389。** R1096–R1097已付任意p^m原反向轴、整数点格及范数；变阿贝尔簇的WC核未给固定base Div来源。沿同一实际source/target继续，不能抽换格。
-- **D4/两圈/纯轴同域norm与cap。** R1085已计算旧可除类逐层base norm。仍需在同一指定p²平面有真正可除p阶usual类的非零base norm；不同中间target不能混用。原strict基点在每条edge为actual divided point norm；full-edge dual cor必须annihilate。312 pure field已达inverse-z而cap特定各向同性方向，313 entire-top-cap停q=b−1；欠同一全cap场被annihilator禁止的b-head。nonuniform mixed inverse已付但仍正交，见逐字归档所有具名式。
+- **D4/两圈/纯轴同域norm与cap。** R1085已计算旧可除类逐层base norm。若继续范数矛盾，必须在同一指定p²平面同时有独立证明的base norm消失与真正可除p阶usual类的非零base norm；R1134已说明后者单独不充分，不同中间target不能混用。原strict基点在每条edge为actual divided point norm；full-edge dual cor必须annihilate。312 pure field已达inverse-z而cap特定各向同性方向，313 entire-top-cap停q=b−1；欠同一全cap场被annihilator禁止的b-head。nonuniform mixed inverse已付但仍正交，见逐字归档所有具名式。
 - **K=−7及旧计算入口。** 原标记双惰射线、全有限层列谱、D4 proper、真纯方向和此前open全部保留在至R1121逐字归档及其链接；不将旧计算成功范围扩充为未做结果。新数学计算只公开GitHub Actions。
 
 每个子问题完成后继续上述仍未闭的输入，主目标达标前不以阶段报告结束。
