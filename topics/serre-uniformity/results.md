@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1905：原浅三次整个 Hecke 局部商的精确 CM 指数**：[R1905](results/R1905-original-shallow-cubic-Hecke-localization-and-exact-CM-index.md)：原浅三次剩余 Hecke 极大理想的全部系数共轭均被 Savitt 真惯性类型锁回 V_m；全部泛特征回到原较小 deck，得 W⊗Â_m=Bχ。该极大理想上仅一个全歧三次 p 本位，原无权 CM 商的整个 m 部恰为 R1904 表；s=2 时指定点类的阶准确 p²。其余极大理想及全局指数仍未控制。
+
 - **R1904：原无权 CM 迹的 Hecke 序与未整闭包真商**：[R1904](results/R1904-original-unweighted-CM-Hecke-order-and-unsaturated-Mordell-Weil-quotients.md)：全部原最小无权 CM 迹在指定本位恰生成原 Hecke 序 Bψ；证明用真实算术 Lie 格及较小 deck 的自由秩一性。浅三次未整闭包商有精确两种窗口：s=1 迫原无权商 p 秩至少二，s=2 迫指定点类阶被 p² 整除；极大黏合指定坐标也有精确格。仍无全局指数上界。
 
 - **R1903：原双深余循环、不投降与 Stark 根的真单位范数**：[R1903](results/R1903-original-double-depth-cocycle-capitulation-and-Stark-root-unit-norm.md)：原双深环类指定因子 N 上有全局真实 O/p^(2h) 余循环及普通类群满商；理想延拓准确读出 p^(2h−1)κ，故 κ 检出的原类在该层不投降。忠实单位范数指数等于该投降核，迫原 Stark 单位的 p 根属于上层真单位范数格。条件仅针对指定 N；没有全素数失败定理。
