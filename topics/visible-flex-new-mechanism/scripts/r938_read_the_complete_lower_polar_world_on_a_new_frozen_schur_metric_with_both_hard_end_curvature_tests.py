@@ -46,7 +46,11 @@ def main(cfg,src,out):
         err.append(float(np.max(abs((p-m)/(2*eps)-C@direction))))
     metric.co[:]=0;doc['curvature_columns']=err
     if max(err)>3e-6:raise ValueError('The actual reference curvature derivative did not reproduce its affine row')
+    tried=set()
     for axis in op['stages']:
+        key=(axis,metric.co.tobytes())
+        if key in tried:continue
+        tried.add(key)
         row=fit.stage(metric,sources[:1],axis,op)
         row['held']=sources[1].report(metric);doc['steps'].append(row);save();emit('step',row)
     doc['final_certificate']=cert.read(metric,(b,q,h),op['depth'])
@@ -63,6 +67,8 @@ def main(cfg,src,out):
     doc['total_free_arclength']=metric.travel(0,32)[0]
     emit('final',dict(measures=doc['final'],arc=doc['total_free_arclength'],clock=doc['clock']))
     # Both true curvature signs, each endpoint's actual position and frame, and the new nonconstant lapse are paid together.
+    if np.max(abs(metric.co))<1e-13:
+        doc['status']='original reference retained';save();return
     old_travel=through.travel
     try:
         through.travel=lambda obj,c,order:metric.travel(c,order)
