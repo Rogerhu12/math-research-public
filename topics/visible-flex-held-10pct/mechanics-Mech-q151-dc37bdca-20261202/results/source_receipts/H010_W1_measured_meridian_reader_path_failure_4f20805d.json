@@ -1,0 +1,37 @@
+{
+  "schema": "h010-w1-material-reader-path-reception-v1",
+  "run_id": "47336326796",
+  "job_id": "145052596611",
+  "producer": "b7d451055ac8c184bf4db94b86eb1b6a49c23a48",
+  "artifact_id": 15841003893,
+  "zip_bytes": 1279,
+  "zip_sha256": "d4449be945cced3cca70432e2e75a61ab858d94e818962ce194b05dfbc9104dc",
+  "source_folder": "runs/47336326796/extension-1-H010-phase5-K57-W1-material-redistribution-G5-even-odd",
+  "run_sha256": "6016e3e4419dbabbe49b045a5e8341a8bf5342d0f7cc928a6e065d849dd63203",
+  "incomplete_sha256": "51957e3bc3ca4a35d57f326aa06ff91f358fc0ae4f8ba4b55d790a00d27d20ef",
+  "actual": {
+    "kind": "TypeError",
+    "reason": "unsupported operand type(s) for +: 'PosixPath' and 'str'"
+  },
+  "producer_manifest_outputs": [
+    "W1_native_material_capture/capture.json",
+    "incomplete.json"
+  ],
+  "signed_previous_fields": {
+    "producer": "47299891983/1/H010-W1-original-native-material-tables-production-long-spectra/15825344856/daa1da0fc4cac9115b0cf0bbbe6925204ce134b9dfde5719d2b9875ea131f6e5",
+    "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+    "entry_sha256": "984ab6bd80434fc5b3bb6b1f62684c45b1c29c4365b8902005c52bbb7aa59000",
+    "manifest_sha256": "9618ccf80d40a36abb4f124e58be6403bbd0a8b9fa8279044fa0ee992f5aded6"
+  },
+  "python_expression": "a.grid_dir=a.grid_dir/'measured_W1_'+p['grid_sha256'][:16]",
+  "corrected_expression": "a.grid_dir=a.grid_dir/('measured_W1_'+p['grid_sha256'][:16])",
+  "common_W1_constructor_changes": 1,
+  "new_source_blocks": 0,
+  "new_equilibria": 0,
+  "successor": {
+    "entry": "amplitude_H010_W1_measured_meridian_grid_path_4f20805d.py",
+    "entry_sha256": "846d9c6994be5878ddff587c590323a39283c2998a0a5dccdb1ee07d80561381",
+    "plan": "parameters/amplitude_H010_W1_measured_meridian_grid_path_4f20805d.json",
+    "plan_sha256": "a7397a98c2bd814a57137db6d462d550aed84a022a795140f97539a0f3d45dd6"
+  }
+}
