@@ -1,0 +1,267 @@
+{
+  "scope": "First-cycle native K12/M8/F15 displacement space, 16 by 128 material rule, original 5 degree step. Two successive fields that meet the local native resolution estimate flag a candidate join; distinct coefficient or travel bytes continue along the actual second cycle. An identical state with the same control can reference the original deterministic continuation. The second terminal shape and pose are assessed numerically, independent of byte equality.",
+  "producer_sha256": "5ebd4662b20b8a13549c35867c5d7a2908d78989265802bb2cfef1d2386a7f0f",
+  "plan_sha256": "9319dcfc5a19ec17ac1d47d65cd18e0206ec2853d1b993bd17437d089c0e8fe8",
+  "original_physical_plan_sha256": "eec61512e5f6525d4a094a58b4d8a9e136a89def9378ad267451227677a0418a",
+  "original_source_prefix": {
+    "run": "47228614340",
+    "case": "contact-H020-four-actual-return-zero-second-cycle-branches",
+    "source_sha": "62c74df5680e84d51814adb2c8e6bcad26ece337",
+    "receipt_path": "results/runs/47228614340/extension-1-contact-H020-four-actual-return-zero-second-cycle-branches/run.json",
+    "receipt_sha256": "12a455c9d55bdbd5fc50dec71a6ea87809a93eb37560f3c57bde8280a3e1e6dc",
+    "producer_solver_step": "failure",
+    "artifact_id": 15808315499,
+    "zip_bytes": 615034,
+    "zip_sha256": "42c03ccf92d662603b0298891ac809ef86d16dd9ed32679cd5aa3853b9d43ab3",
+    "summary_sha256": "3ed61569619cb5405fab72b65874e1f56e1fe7b37dc5bd675b4eb855831b5eae"
+  },
+  "original_prefix_end": 15,
+  "continuing_fixture": "h020-compliant-sync",
+  "subsequent_checkpoint": null,
+  "model_sha256": {
+    "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "stage": "completed native continuation observations",
+  "cases": {
+    "h020-compliant-sync": {
+      "first_terminal_x_sha256": "bf0eb7eacdbe7cfab8ce28a4a4d85a7cadaa27a3f50bb346559011e9669bb193",
+      "first_terminal_travel_sha256": "ac944d9bd91eb575486d2396c10c669529dfb85839cbb665b7478ba0fe811a77",
+      "stationary_clip": 2e-05,
+      "first_source": {
+        "run": "47050351115",
+        "case": "resume-contact-h020-compliant-sync-L2-releases",
+        "source_sha": "0f7a63930d1f08cea9ebc593bd5810fbbbbaa916",
+        "receipt_path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/run.json",
+        "receipt_sha256": "2d502ba30fa0d6f62d42b86551dc1beeddf3eead06b3f9d89bd3a6fd4d2221a3",
+        "artifact_id": 15693880404,
+        "zip_sha256": "92b9efcc2e4acb88cd59d534a33a9c53788cb0333d03ddb1d8748f97c7d8ed8d",
+        "zip_bytes": 1429460
+      },
+      "stage": "completed actual second cycle",
+      "first_two_consecutive_nearby_indices": [
+        8,
+        9
+      ],
+      "second_terminal_comparison_to_actual_initial_i144": {
+        "indices": [
+          0,
+          1
+        ],
+        "same_x_raw": false,
+        "same_travel_raw": false,
+        "coefficient_l2_difference": 3.384663276194084e-05,
+        "finger_travel_difference_mm": [
+          4.168485042102543e-06,
+          1.1870756320697673e-06
+        ],
+        "finger_force_difference_N": [
+          7.56000604099083e-06,
+          1.5680480627833226e-07
+        ],
+        "six_jet_max_euclidean_norm": [
+          1.5399534072015897e-05,
+          1.395085576141601e-05,
+          1.2349151024304024e-05,
+          3.674375375729901e-05,
+          2.4334145672786098e-05,
+          3.7030089626061546e-05
+        ],
+        "six_jet_material_weighted_rms": [
+          1.010508244504874e-05,
+          6.259186643459739e-06,
+          5.134317037220582e-06,
+          1.380336852043316e-05,
+          5.772234414185161e-06,
+          8.28059512777106e-06
+        ],
+        "max_position_change_material_point": {
+          "q": 1.356917543726342,
+          "u": 3.2397674240144743,
+          "side": -1,
+          "chart": "shoulder"
+        },
+        "same_control_body_shape": {
+          "centroid_difference_mm": [
+            7.287370762756732e-06,
+            1.2627577797961274e-06,
+            -2.849677519026206e-07
+          ],
+          "rotation_vector_deg": [
+            9.853254618741243e-07,
+            -5.563170854144116e-06,
+            -9.305405201690259e-10
+          ],
+          "proper_rotation_determinant": 0.9999999999999994,
+          "cross_moment_singular_values_mm2": [
+            2512.507994878289,
+            2088.298671309198,
+            1767.88093609545
+          ],
+          "aligned_rms_residual_mm": 1.74940767694413e-06
+        },
+        "patch_poses": {
+          "upper_control_patch": {
+            "centroid_difference_mm": [
+              -3.7990444123892075e-16,
+              8.380882793312949e-16,
+              4.263256414560601e-14
+            ],
+            "rotation_vector_deg": [
+              -1.3684867295127219e-10,
+              -2.1174459187082904e-11,
+              1.5736046669509528e-12
+            ],
+            "proper_rotation_determinant": 0.9999999999999997,
+            "cross_moment_singular_values_mm2": [
+              82.15292111167294,
+              82.06046660703021,
+              0.06035623125472033
+            ],
+            "aligned_rms_residual_mm": 1.0183800341897962e-07
+          },
+          "lower_patch": {
+            "centroid_difference_mm": [
+              1.4546335492761006e-05,
+              2.5760331275044394e-06,
+              -5.315228150948315e-07
+            ],
+            "rotation_vector_deg": [
+              1.1204055987175666e-06,
+              -6.175506997772086e-06,
+              1.558793749805842e-12
+            ],
+            "proper_rotation_determinant": 1.0,
+            "cross_moment_singular_values_mm2": [
+              82.15291981448382,
+              82.06046847518748,
+              0.060357465379191164
+            ],
+            "aligned_rms_residual_mm": 4.4674849807133536e-08
+          }
+        },
+        "contact": {
+          "exact_symmetric_difference": 0,
+          "intersection": 22,
+          "basis": "Original contact inequality on both actual endpoint fields and their actual finger travels."
+        },
+        "energy_difference_J": 2.0817440653242425e-14,
+        "amplitude_ratio_difference": -1.8264689027880365e-07,
+        "comparison_indices": {
+          "first_cycle": 144,
+          "second_cycle": 144,
+          "source_first_terminal_index": 144
+        },
+        "allowed_distance_l2": 3.295266075143934e-05,
+        "admissible_position_reconstruction_max_mm": 1.060661361334846e-15,
+        "observed_local_coordinate_radii": [
+          0.0020901805377130057,
+          0.0026411011053278696
+        ],
+        "on_first_cycle_excursion_scale": {
+          "observed": [
+            1.5399534072015897e-05,
+            1.395085576141601e-05,
+            1.2349151024304024e-05,
+            3.674375375729901e-05,
+            2.4334145672786098e-05,
+            3.7030089626061546e-05,
+            4.168485042102543e-06,
+            1.1870756320697673e-06,
+            7.56000604099083e-06,
+            1.5680480627833226e-07,
+            3.833237407330735e-08,
+            3.384663276194084e-05
+          ],
+          "scale": [
+            19.156170376089594,
+            32.283050227905214,
+            30.649783474761264,
+            135.26416768083936,
+            60.42483414783153,
+            93.77455398271532,
+            1.3459068697028842,
+            1.345908987875415,
+            1.3459087699847931,
+            1.3459059012493266,
+            0.03960260745027753,
+            55.03967674451583
+          ],
+          "within_two_percent": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "positive_native_lowest_ritz_at_both": true,
+        "both_stationary": true,
+        "both_measured_projected_inf": [
+          2.7239254412516744e-06,
+          2.5536094411215812e-06
+        ],
+        "both_admissible": true,
+        "original_global_pose_sha256": "fd01f19d2163c35d61d76691220195548afbc50170c79499c8551093d87b3699",
+        "conditional_same_history": true,
+        "exact_state": false,
+        "exact_replay_eligible": false,
+        "midpoint": {
+          "projected_inf": 2.0887973554213443e-06,
+          "same_active_nodes": true,
+          "proper_pose": true
+        }
+      },
+      "table": "h020-compliant-sync_second_cycle.csv",
+      "table_sha256": "6c8e62ff49d71903c4ad082a102fb6d85d64fb1dd4a9f4887287794c647a6080",
+      "computed_or_restored": 144,
+      "last_two": [
+        {
+          "index": 143,
+          "theta_deg": 5.0,
+          "field": "143-44bd9b57697135f02bf7bf95e10b2751401bf903dd4e87ce25b7c7ad059d5e83.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": true,
+          "stationary": true,
+          "native_spectrum": "no_resolved_negative",
+          "analytic_positive_used": true,
+          "amplitude_ratio": 1.0077055859193262,
+          "plus_force_N": 0.09044234862547318,
+          "minus_force_N": 0.09044045210412985,
+          "torque_Nm": -0.0005016449075444852,
+          "potential_J": 0.0004981397653584299,
+          "full_native_material_position_RMS_mm": 8.34839972719822e-06,
+          "exact_active_symmetric_difference": 0
+        },
+        {
+          "index": 144,
+          "theta_deg": 0.0,
+          "field": "144-ca370f150b8550a8831b9bd23950838a5d1fbacabed1374367d4fcae64de77de.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": true,
+          "stationary": true,
+          "native_spectrum": "no_resolved_negative",
+          "analytic_positive_used": true,
+          "amplitude_ratio": 1.0446774898015956,
+          "plus_force_N": 0.12445828081343993,
+          "minus_force_N": 0.12445249530053246,
+          "torque_Nm": -0.0012845770141892774,
+          "potential_J": 0.0005709437205478647,
+          "full_native_material_position_RMS_mm": 1.010508244504874e-05,
+          "exact_active_symmetric_difference": 0
+        }
+      ]
+    }
+  }
+}
