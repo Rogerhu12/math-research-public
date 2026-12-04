@@ -257,3 +257,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ## 长前支斜盘的全部空间短路
 
 注册 `.github/workflows/visible-r938-skew-caps-long-horizontal-front-20261204.yml`、配置 `computations/construct-the-long-front-of-a-thick-skew-circular-sphere-20261204.json`。首次做三张新的长前支真实完整闭面：斜硬盘原位、两弯楔刀后为真实水平段/凸圆头；前端及双侧翼宽可变。每张独立两网、前轮廓700/1880段和跨硬件40²/64²对，按必要reach积分短弦路径的全半转检验；持出曲率/球/全体方向宽和末位真实六导接口另存。不重复474063三短前支。
+
+## 斜盘实际侧面短路的宽翼对照
+
+注册 `.github/workflows/visible-r938-skew-polar-broad-lateral-detours-20261204.yml` 和 `computations/extend-skew-polar-wings-across-the-off-axis-shortcut-20261204.json`。从474104的离轴新最短链选择三套新横翼，固定两硬盘、同一平行半径与楔刀。每实体两新网、全共享角度移相的端弦、物理短弦路径、完整前轮廓及切刀总权重的真实梯度诊断另算；0个旧几何与旧端对数值重跑。连续两序法球另须有向全域证明。
