@@ -17,3 +17,5 @@
 - [R8](results/R8-full-spherical-siegel-norm-on-the-borcherds-input.md)（已证明，中间结果）：完整Siegel球面范数在Borcherds输入上恰为 $Q^3T(Q^2)^*+(Q^2+Q)$；去两轴幂后给真正半整数Hecke输入。全五维邻格逐向量计重，兼容射线的cusp比例仅固定及Q阶根单位。原变化CM值非零仍缺。
 
 - [R9](results/R9-fixed-weight-one-theta-coefficients-of-the-original-219-product.md)（已证明，中间结果）：原完整219乘积等于固定权一二元theta系数加权的整数乘积，所有原邻点、dyadic颜色和本原条件逐项对应；公式保留全部奇幂剩余类。实际乘积的水平非消失仍缺。
+
+- [R10](results/R10-compatible-frobenius-and-all-s-unit-elimination.md)（已证明，中间结果）：原相容辅助射线中可同时杀掉任意固定域整个S-unit群的 $p^j$ 次剩余类，无需该域全分裂；得出保留原剩余类的精确理想读出。理想乘积的水平非消失仍缺，高阶Kummer引理不自动延长原一阶通常Sha比较。

@@ -25,3 +25,5 @@
 2026-12-05 05:58 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜登记R8完整Siegel邻格递推与真正Borcherds Hecke输入，兼容dyadic射线下支付cusp根单位比例。R6/R7已恢复顺推；终端502继续退避。下一步原乘积的固定二元theta/高斯Euler表达及CM整数值非消失。
 
 2026-12-05（Asia/Taipei；核查2026-12-04 22:05:59 UTC）｜Astra-ShaPair-c9c9d1e4-20261205｜登记R9：原219完整乘积的固定二元theta表示，原始邻点到primitive三元球面严格双射，固定各向异性线性读出给完全乘法公式。只保留完整证明，不以有限数表作无限结论。R8已推3506c993，继续原剩余类非零。
+
+2026-12-05（Asia/Taipei；核查2026-12-04 22:06:59 UTC）｜Astra-ShaPair-c9c9d1e4-20261205｜R9已推ff9283a13ba74f060a37320f5628ba7bf9819324。登记R10：原Gaussian射线内可同时使整个固定S-unit群成为任意p^j次幂，保留固定域可能的非平凡Frobenius；给有限群提升与精确理想读出的完整证明。继续真正变动乘积的研究p非零。
