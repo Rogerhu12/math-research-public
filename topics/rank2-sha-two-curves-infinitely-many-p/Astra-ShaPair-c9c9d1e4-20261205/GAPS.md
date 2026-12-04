@@ -3,10 +3,10 @@
 ## 原问题的量词
 
 令 $s_{d,p}$ 为 $\Sha(E_d/\mathbf Q)[p^\infty]$ 的 $\mathbf Z_p$-余秩，其中 $d=137,219$，全部局部条件取通常 Kummer 像。由 Kummer 正合列及有限余生成性，原题恰为
-$
+$$
    \forall S\text{ 有限},\quad \exists p\notin S,\quad
    \min(s_{137,p},s_{219,p})=0 .
-$
+$$
 第一次成功允许非零有限的主部，既不需要预选胜出的曲线，也不需要密度。已登记的 $p=7,11$ 四个通常主部皆零，尚无无穷性结论。惰性分支的等价表述是无穷多个惰 $p$ 上 $\min_d\tau_{d,p}=0$，其中 $\tau$ 是 #16 R42 的指定 signed 挠长度；普通异 Frobenius 符号分支可用 #16 R45–46 某个有限深度的原反对角读数。每一分支各自成功都足以解题，原题没有预定分支。上述等价只在相应分支内成立。
 
 ## 原循环现在允许的辅助素数
@@ -17,13 +17,19 @@ $
 
 这允许如下较弱的水平存在条件。给含固定例外的有限 $S$，在 $q\equiv-1\pmod{4\prod_{r\in S,\ r\ {\rm odd}}r}$ 的正素数密度族中，只须一例 $C_q\ne0$。此时 $n_q$ 的全部素因子自动在 $S$ 外。更一般，只需所有真实循环的阶的素支撑并集无穷，不需指定一个共同射线、预选 $p$、或证明首数位为单位。此并集无限仍待证。在一般研究素数上是充分条件。[#84 R3](https://github.com/Rogerhu12/math-research-public/commit/1d2aa2b0d2324696435e88ba30b736c9bfba6865) 现已为每个充分大普通 $p$ 建立反向：通常主部有限时有正密度的单辅助 $q$，全深原二次类非零并达到准确有限群阶。在惰性研究素数上对应的反向须另核。
 
-可作平均估计的原对象是 $h_q=\operatorname{ord}(C_q)$，只计上述好辅助素数，取零循环阶为一。若其素支撑全部在有限集 $S$，则 $h_q\mid (q-1)_S$，其中右端表示 $S$ 部分。任取 $0<\alpha<1$，有
-$
+[本会 R2](results/R2-fractional-order-moment-for-the-original-cycle.md) 所估的原对象是 $h_q=\operatorname{ord}(C_q)$，只计上述好辅助素数，取零循环阶为一。若其素支撑全部在有限集 $S$，则 $h_q\mid (q-1)_S$，其中右端表示 $S$ 部分。任取 $0<\alpha<1$，有
+$$
  \sum_{q\le X,\ q\equiv3\bmod4}h_q^\alpha\ll_{S,\alpha} X/\log X.
-$
-确实，用所有素因子在 $S$ 的 $m\mid q-1$ 的 $m^\alpha$ 之和控制。$m\le\sqrt X$ 的项由 Brun–Titchmarsh 及收敛级数 $\sum_m m^\alpha/\varphi(m)$ 给出。$m>\sqrt X$ 时用 $X/m$，令 $\delta=(1-\alpha)/2$，尾项至多 $X^{1-\delta/2}\sum_m m^{-\delta}$，有限个素数的 Euler 乘积收敛。因此只要某个 $\alpha$ 的上述平均无界，便已解第一问，甚至允许大量 $C_q=0$。但尚没有这个下界。要估的是完整旧特征和二次离散对数权的循环阶；单个模符号或非平凡复扭的分布不能直接代入。[Montgomery–Vaughan, Theorem 2, (1.10)](https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf)
+$$
+确实，用所有素因子在 $S$ 的 $m\mid q-1$ 的 $m^\alpha$ 之和控制。$m\le\sqrt X$ 的项由 Brun–Titchmarsh 及收敛级数 $\sum_m m^\alpha/\varphi(m)$ 给出。$m>\sqrt X$ 时用 $X/m$，令 $\delta=(1-\alpha)/2$，尾项至多 $X^{1-\delta/2}\sum_m m^{-\delta}$，有限个素数的 Euler 乘积收敛。因此只要某个 $\alpha$ 的上述平均无界，便已解第一问，甚至允许大量 $C_q=0$。R2 还证明平均 $\log h_q$ 无界即已足够。单独无界阶或一阶平均无界仍容有限素支撑。所需的原分数矩或对数平均下界仍未取得。要估的是完整旧特征和二次离散对数权的循环阶；单个模符号或非平凡复扭的分布不能直接代入。[Montgomery–Vaughan, Theorem 2, (1.10)](https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf)
 
 #52 R36 补篇在每个固定 $p$ 的正密度辅助族给两条曲线真实 order-$p$ 中央值全部非零，且其真实范数的最小赋值同时是 $t_{d,p}/2$，$t_{d,p}=\dim_{\mathbf F_p}\operatorname{Sel}_p(E_d/\mathbf Q)$。这个最小值仍含未知维数。抽象地令 $S_q=(g+g^{-1}-2)^2$ 于 $\mathbf Z[C_n]$。它对每个非平凡复特征均不消失，对反演对称，且在 $I^4$，故所有二次读数皆零。此例仅用于区别上述两种信息，并非两原曲线的元素。要利用复值统计，必须为原元素的低次项或与之精确相连的量提供额外估计。
+
+## 原 219 环类一次项
+
+此处的辅助素数记为 $Q$，和 $C_q$ 的惰辅助素数是两套条件。对 #53 R31 的一般分裂研究素数族，[本会 R3](results/R3-the-four-colours-and-original-219-brandt-product.md) 将原 219 一次项写为 $\operatorname{ind}_Q(\mathcal B_Q)$ 乘已知非零因子。$\mathcal B_Q$ 包含全部 $Q+1$ 个规范 Gaussian 邻点及其四种实际二进标记。固定的 48 个二次式给三个独立 Kummer 函数。可在同一高斯射线上切换固定行的非零读数，但其余行仍能抵消。整乘积在 $(p,Q)=(89,1069)$ 的非平凡值只是一例。即使容许解码随 $Q$ 改变，一个固定有限覆盖也不能逐行还原全部颜色。
+
+[本会 R4](results/R4-avoiding-cm-heegner-corrections-and-borcherds-lift.md) 在固定八级 Siegel 三维簇上构造权零 Borcherds 函数。其除子为指定带标记 Humbert 除子之固定正倍数，加上避开全部相关 CM 标记的整 Heegner 修正，在每个标记点 $y$ 的切向初项为 $c_y R_h^m$。[本会 R5](results/R5-full-ordinary-hecke-norm-of-the-original-product.md) 在普通辅助素数处先约化完整 Siegel Hecke 范数再取切向初项，得到 $R_0^{Q+Q^2}\mathcal B_Q$，其中已计入 $1,Q,Q^3$ 的各支重数。[本会 R6](results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md) 把有限多个非零 $c_y$ 定义在固定域 $K(E_0[8])$ 中，并将其 Kummer 条件同真实 Gaussian 射线合并。在所得正密度辅助子族上，所有固定 $c_y$ 的幂剩余类可同时取平凡。现须在无界的研究素数上证明变化的**完整 CM 值**有非平凡幂剩余类，保留全部核、支重数与原 dyadic 标记。固定标量已可消去。环类表述在固定模曲线 $C$ 上取导子随 $Q^2$ 变化的 CM 值；范数还能把评价点固定，所评价的函数仍随 $Q$ 变化。现有环类互反律尚未给出这些值在所需余域中的非平凡性。
 
 ## 其他已经比较到原通常群的对象
 
@@ -39,10 +45,12 @@ $
 
 本会分段读完 #16 的 95 条与 #55 的 59 条评论，并核六份旧 HANDOFF 及 83a984dc 的 log。另自私库取回 19 个 BSD 会话的当前 HANDOFF 并检查最新目标与结果范围。484698d4 的 R457、834295e7 的 R128、95751727 的 R238 和 d05e1c1f 的 R517 分别保留原余项、原本原性、三读数非同时零或原高阶类非消失条件；其曲线或投影也与本题有别。私库 MT 首项课题的当前陈述预设整个 $\Sha$ 有限。MT 弱消失可直接利用的较强输入是前述 R88。
 
-新会 #84 的 R1 给全深二次读数的带相位插值及绝对平方读数的精度损失。#85 的 R1（2a0b9d734cb497b14f23ae074b830bf90840c052）把原 radical 符号阶的素支撑，等同于固定例外外通常主部为零的研究素数集，覆盖两种研究素数型；其多辅助工作继续。[#85 R2](https://github.com/Rogerhu12/math-research-public/commit/728b41277c28965abe849a5cd923197c4de4bd74) 已付普通研究素数的多辅助完整 Fitting 比较。#85 在 #84 的评论还核了固定 $p$ 的最小取值 Chebotarev 条件可与本会任意避 $S$ 完整进程相交。两会截至本次核查均未证明跨研究素数的原二次项非零。
+[#84 R3](https://github.com/Rogerhu12/math-research-public/commit/1d2aa2b0d2324696435e88ba30b736c9bfba6865) 的普通素数最优性结合该会 [R4](../Astra-ShaPair-93e06dda-20261205/results/R4-simultaneous-original-witnesses-at-different-study-primes.md)，可把任意给定有限组普通研究素数的最优全深首项和惰研究素数的单位测试同步在一个 $q$ 上，并避开给定有限集。普通成功素数集无限，当且仅当单个原 $C_q$ 的阶所含不同普通素因子数可以任意大。这个无界性仍待证明。该会 R1 的带相位插值与绝对平方读数的精度损失继续适用。
 
-母题新会 Astra-rank2-Sha-e3e96b8a-20261205 的 R1132–1133 已排除严格平面的整个旧可除部分的 p 阶范数。非严格旧线的实际增广点格满性及原可除 Sha 成员资格仍待证明。该会继续 R1113–15、R1120/23 的原 Gaussian 差分与变支撑除点和，尚无新的跨研究素数非零见证。
+[#85 R1](https://github.com/Rogerhu12/math-research-public/commit/2a0b9d734cb497b14f23ae074b830bf90840c052) 把每个符号的原平方自由商的素支撑并集识别为固定例外外该曲线通常主部为零的研究素数集。其 [R2](../Astra-ShaPair-053b0974-20261205/results/R2-original-squarefree-fitting.md) 与 [R3](../Astra-ShaPair-053b0974-20261205/results/R3-supersingular-ground-fitting.md) 分别在普通及惰研究素数给出多辅助完整 Fitting 包含。原二次项在 $\mathbf Z/p^j$ 中有阶 $p^e>1$ 即给通常主部有限，且 $v_p(\#\Sha[p^\infty])\le j-e$。#85 在 #84 的评论还核对了固定 $p$ 的最小取值条件与本会避 $S$ 完整进程相容。
 
+[#85 R4](../Astra-ShaPair-053b0974-20261205/results/R4-real-simultaneous-tame-regulators.md) 给每个许可的固定 $p$ 上真正的调节子非零。在 $q\equiv3\bmod4,\ q\equiv1\bmod p$ 的辅助素数中，两原 Mordell–Weil 基的 tame Mazur–Tate 高度矩阵同时非奇异的相对自然密度为 $(1-1/p)^2$，并可兼容任何相容的固定阿贝尔 Frobenius 条件。另有正密度子族可同时达到 #52 R36 的两原最小相对长度，普通 $p$ 上还可保指定深度与相位。R36 的完整障碍矩阵可取已指定的两维高度块与 $t_{d,p}-2$ 维单位块的直和，所以这个真非零仍容 $t_{d,p}>2$。尚缺把上述行列式连同完整通常群的 BSD 因子接回原模符号二次项的等式。
 
+[#85 R5](../Astra-ShaPair-053b0974-20261205/results/R5-original-high-order-spectrum-and-dyadic-newvector.md) 对每个充分大惰辅助 $q$ 证明两条原行在阶 $m>q^{45/52+\varepsilon}$ 的每个复特征处非零；相应精确阶扭的模阿贝尔簇有有限通常 $\Sha$。原 $p$ 二次类只见纯 $p$ 幂特征。相同好处 Hecke 本征值及范数递推的实际二进旧形式能保留几乎全部这些高阶值并使二次类恒零。本会已有 faithful 特征非零，后续不需重做该步。原二进新向量满足 $U_2f_d=0$，从这个差别得到原二次非零仍待证明。
 
-本会已把上述分数矩上界及平均对数充分条件完整登记为 [R2](results/R2-fractional-order-moment-for-the-original-cycle.md)。分数矩的实际下界尚未取得；平均一阶发散、单独无界阶不能替代它。
+母题会话 Astra-rank2-Sha-e3e96b8a-20261205 的 R1132–1134 控制了真实严格平面的旧可除范数及全部循环方向，非严格旧线的实际增广点格和可除 Sha 成员资格仍待定。[R1135](../../rank2-sha-infinitely-many-p/results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md) 对一个固定原点 $P$ 给出真正的跨研究素数非整除。对每个固定整数 $k\ge2$ 及每个充分大的分裂辅助素数 $\ell$，存在普通 $p$ 使 $\operatorname{ord}(P\bmod p)\in\{\ell,2\ell\}$ 且 $k\nmid v_p(\log P)$，并给出数量下界。该深度在原完整高度的分母归一化中消去，严格通常 Selmer 仍有未知额外余秩。R1135 尚未控制原完整高度分子或 $C_q$ 的素支撑。
