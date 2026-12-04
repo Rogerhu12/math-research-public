@@ -36,7 +36,7 @@ def circle_test(X,T,u,H,B,phase):
     for v in (ray,T,ray+T,ez):
         tang=v-dot(v,w0)[:,None]*w0
         for factor in (-.8,-.36,.36,.8):vectors.append(unit(w0+factor*tang))
-    W=np.stack(vectors);a=np.arccos(np.clip(np.einsum('kij,ij->ki',W,ray),-1,1))
+    W=np.stack(vectors);W=np.where((np.linalg.norm(W,axis=2)<.99)[:,:,None],w0[None,:,:],W);a=np.arccos(np.clip(np.einsum('kij,ij->ki',W,ray),-1,1))
     b=np.arccos(np.clip(np.einsum('kij,ij->ki',W,T),-1,1))
     proj=np.einsum('kij,ij->ki',W,delta)
     L=chord.copy()
@@ -137,8 +137,12 @@ def main():
         lengths=sorted(set([float(oldL)]+list(np.linspace(*opt['length_grid']))))
         heights=sorted(set([float(H0)]+list(np.linspace(*opt['height_grid']))))
         tests=[];candidates=[];oldreads=[];bestwide=None
+        mirrorX=X*np.array([1,1,-1]);opp=np.roll(X,len(X)//2,axis=0)
+        fixedD=float(max(max(length(opp-X)),max(length(opp-mirrorX))))
+        def ceiling(H):return 10/max(fixedD,2*H,float(max(length(mirrorX-[0,0,H]))))
+        doc['fixed_rims_diameter_lower']=fixedD
         for H in heights:
-            B=5/H
+            B=ceiling(H)
             for phase in (0.,np.pi):
                 read=circle_test(X,T,u,H,B,phase);rows=[]
                 for L in lengths:
@@ -148,22 +152,28 @@ def main():
                     if margin>=opt['minimum_margin']:candidates.append((H,L,phase,turns,margin))
                     if L==float(oldL):oldreads.append([H,phase,margin])
                     rows.append([L,margin])
-                tests.append(dict(H=H,phase=phase,turn=read,windows=rows))
+                tests.append(dict(H=H,phase=phase,necessary_B=B,turn=read,windows=rows))
+                if H==float(H0) and phase==0:
+                    doc['old_registered']=dict(B=B,turn=read,mirror=mirror_margin(mir,H,float(oldL),B,phase))
         doc.update(sampled_height_lengths=len(heights)*len(lengths)*2,registered_grid_candidates=len(candidates),best_raw=bestwide,
             old_length_best=max(oldreads,key=lambda v:v[2]),sampled=tests)
-        emit('FREE_POLE_WINDOWS',{k:doc[k] for k in ('mirrors','sampled_height_lengths','registered_grid_candidates','best_raw','old_length_best')});save()
+        emit('FREE_POLE_WINDOWS',{k:doc[k] for k in ('mirrors','fixed_rims_diameter_lower','old_registered','sampled_height_lengths','registered_grid_candidates','best_raw','old_length_best')});save()
         ranked=sorted(candidates,key=lambda v:(0 if abs(v[1]-float(oldL))<1e-12 else 1,
             0 if v[2]==0 else 1,abs(v[0]-opt['target_height'])+abs(v[1]-float(oldL))-.8*v[-1]))
         recs=[]
-        for H,L,phase,turns,margin in ranked[:opt['maximum_clock_trials']]:
+        # Test the original length first, then distribute the remaining candidates over actual new lengths.
+        same=[v for v in ranked if abs(v[1]-float(oldL))<1e-12]
+        changed=[v for v in ranked if abs(v[1]-float(oldL))>=1e-12]
+        plan=same[:24]+changed[:opt['maximum_clock_trials']]
+        for H,L,phase,turns,margin in plan:
             if abs(L-float(oldL))<1e-12:
                 z=c.copy();z[-1]=H-F.opt['initial_pole_height'];cert=clock
             else:
-                result=reshape(F,c,H,L,5/H);doc['new_length_shape_programs']+=1
+                result=reshape(F,c,H,L,ceiling(H));doc['new_length_shape_programs']+=1
                 if result is None:continue
                 z,cert=result
-            prof=mirror_profile(F,z,mir,H,5/H,phase,turns)
-            rec=dict(H=H,L=L,phase=phase,margin=margin,curvature_profile=prof,whole_K_upper=cert['K_upper_out']);recs.append(rec)
+            prof=mirror_profile(F,z,mir,H,ceiling(H),phase,turns)
+            rec=dict(H=H,L=L,phase=phase,necessary_B=ceiling(H),margin=margin,curvature_profile=prof,whole_K_upper=cert['K_upper_out']);recs.append(rec)
             if prof['excess']<-opt['profile_margin']:
                 path=out/'selected-meridian-length-and-pole-height-with-registered-terminal-room.npz';F.save(path,z)
                 doc['selected']=dict(**rec,clock=cert,state=paid.info(path));break
