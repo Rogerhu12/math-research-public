@@ -1,4 +1,4 @@
-"""Freeze a two-ended geodesic register and measure the full wide annulus under new physical deformations."""
+"""Vary both material coordinates and the complete wide annulus at a radius set by its measured hard and moving diameter."""
 import argparse,hashlib,json,time,traceback
 from pathlib import Path
 import numpy as np
@@ -60,7 +60,7 @@ def main():
         mat_error=np.max(abs(oldmm-m0['six'][:,ii][:,:,jj]),axis=(1,2,3))
         assert max(mat_error)<1e-6;d['parent_material_replay']=mat_error.tolist();save()
         ox=np.linspace(0,cut,43);oldring=np.stack((cc['rim'][0],old.parent.pose.sphere_co(H,S,np.array([cut]),modes=cc['rim'].shape[2])[0]))
-        Xn,Nn=old.geom.cloud(dict(rim=oldring,arc=S*ox,disk_nodes=old.parent.pose.sphere_co(H,S,ox,False),height=H),o['hard_angles']);mask=Xn[:,2]<.325
+        Xn,Nn=old.geom.cloud(dict(rim=oldring,arc=S*ox,disk_nodes=old.parent.pose.sphere_co(H,S,ox,False),height=H),o['hard_angles']);mask=np.abs(Xn[:,2])<.325
         work=joint.Experiment(factory,left,Xn[mask],Nn[mask],o['linear_spatial_work'],o)
         check=joint.Experiment(factory,left,Xn[mask],Nn[mask],o['linear_spatial_check'],o)
         def grid(e):
@@ -153,7 +153,7 @@ def main():
             newpaths=joint.Paths(world,o['moving_final_paths'][i]);pr,br,pcoef=newpaths.fit(table,None,o['path_iterations'])
             shot.update(table_six_error=table.compare_direct(117),first_event=full,boundary_paths=pr,archive=file('wide-measured-diameter-rays-and-paths-%d.npz'%i,**hist,first_event=states['flag'],first_arclength=states['hit'],path_controls=pcoef))
             d['ray_reads'].append(shot);save()
-        d.update(status='complete',scope='The saved radial metric on this annulus stays fixed. The two material coordinates and physical surface vary jointly; diameter refers to the greatest distance among the measured physical and hard points and their actual horizontal reflections. The radial metric is the natural cubic spline of the logarithms of the two positive sampled coefficients. Exact matching of the entire rotational reference to the analytic outer hard metrics has not been certified. The physical receiving disk is frozen at the returned h. All new physical surfaces are single Cartesian fields. The shape step differentiates the two tangents at the varying material labels, the ordered contacts and one active physical diameter pair. Equal diameter maximizers are re-evaluated on every measured trial. Complete curvature, chord chains and both moving contact directions are re-evaluated on each measured layout. Independent monotone-height normal rays continue through any detected focus to measure their signed widths. Independent arclength integration stops at first events. Each fixed-end path is a feasible graph curve from a stationary-search calculation; shortestness or a unique global branch has not been certified.');save()
+        d.update(status='complete',scope='The saved radial metric on this annulus stays fixed. The two material coordinates and physical surface vary jointly. Duplicate sampled sites can yield zero contact margin. An actual strictly positive penetration remains detectable. The chart perturbation derivative bound uses floating-point spline coefficients; diameter refers to the greatest distance among the measured physical and hard points and their actual horizontal reflections. The radial metric is the natural cubic spline of the logarithms of the two positive sampled coefficients. Exact matching of the entire rotational reference to the analytic outer hard metrics has not been certified. The physical receiving disk is frozen at the returned h. All new physical surfaces are single Cartesian fields. The shape step differentiates the two tangents at the varying material labels, the ordered contacts and one active physical diameter pair. Equal diameter maximizers are re-evaluated on every measured trial. Complete curvature, chord chains and both moving contact directions are re-evaluated on each measured layout. Independent monotone-height normal rays continue through any detected focus to measure their signed widths. Independent arclength integration stops at first events. Each fixed-end path is a feasible graph curve from a stationary-search calculation; shortestness or a unique global branch has not been certified.');save()
     except BaseException as ex:d.update(status='partial',error=repr(ex),trace=traceback.format_exc());save();raise
 
 if __name__=='__main__':main()
