@@ -1,0 +1,22 @@
+{
+  "47136847566/1/D150-L2-actual-fixed-full-a30-45-60-90/15747771504/0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf": {
+    "manifest_sha256": "035782fa177c5c61b51de581a79b2d1240ac8328ef3af93274aa8e215b48af73",
+    "obtained_from_original_archive": [
+      "points/D150_h060-a90-i00/progress.json"
+    ],
+    "verified_documents": {
+      "points/D150_h060-a90-i00/point_result.json": "bbd8fbd2f626cf93ffc95aedb23e6de754288f80c03e79745c4da57201bb6f3e",
+      "points/D150_h060-a90-i00/progress.json": "0ad798b97364f2c38d272ee2671c346327f0bb5824d22e65fd8bb451e7fcfb20"
+    }
+  },
+  "47280244657/1/D150-three-real-anchors-L2-to-L3-D-direct-operator-axes/15816430404/7c5499fd3de56ee8ac16da666c0cf7f2b1c911d3a7b09dcf0d8de25f04e0775b": {
+    "manifest_sha256": "588e4f4cc5994624f717e9b966741d089a2f3eddcc4936041f7c372d4926a428",
+    "obtained_from_original_archive": [
+      "points/D150_h060-a90-i00/progress.json"
+    ],
+    "verified_documents": {
+      "points/D150_h060-a90-i00/progress.json": "a540cda60f4171eae29c620f693fdcd145655bd64bc856a95e1e59a1c87b5fc0",
+      "results/D150_h060-a90-i00.json": "b2dc558b1769625aec73039c312912ff5dc76d53a14bd2a0a9404d220ed2a71a"
+    }
+  }
+}
