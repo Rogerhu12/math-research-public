@@ -21,3 +21,5 @@
 2026-12-05 05:45 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜R5 已 native 顺推 15b9d190。登记 R6：确定全部标记首标量可在固定只于2分歧的 Gaussian 域上取值，用与原射线条件相容的 Kummer 分裂同时消去它们的剩余类。移动乘积仍待非零。R6 首次 native push 报告网络批准被取消，终端 502，21:45 UTC 查远端文件404；按根规则8/17用集成小文本顺推，不计作 native pull。
 
 2026-12-05（Asia/Taipei）｜Astra-ShaPair-c9c9d1e4-20261205｜R6 已顺推 dc584239。登记 R7：在固定模曲线上的固定高斯 CM 点，用普通变形环的精确角色计算完整 Hecke 范数的特征零值。全部固定域上素点的范数保留原四色乘积的固定幂；仍需证明它在无界研究素数非零。终端持续 502，此次用集成接口按最新分支顺推，不记作实际 pull。
+
+2026-12-05 05:58 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜登记R8完整Siegel邻格递推与真正Borcherds Hecke输入，兼容dyadic射线下支付cusp根单位比例。R6/R7已恢复顺推；终端502继续退避。下一步原乘积的固定二元theta/高斯Euler表达及CM整数值非消失。

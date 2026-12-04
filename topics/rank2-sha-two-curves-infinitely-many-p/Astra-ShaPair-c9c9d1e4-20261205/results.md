@@ -13,3 +13,5 @@
 - [R6](results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md)（已证明，中间结果）：原完整 Hecke 范数各标记首标量属于固定域 $\mathbf Q(i,E_0[8])$；对充分大 split $p$，正密度原 R3/R31 辅助 $Q$ 同时使它们成为 $p$ 次幂。保留 dyadic、旧二次特征及 $z\ne\pm1$ 的实际要求。移动乘积的水平非零未证。
 
 - [R7](results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md)（已证明，中间结果）：用固定模曲线的各向异性切向，在同一高斯 CM 点计算完整 Siegel Hecke 变换的特征零值。含真实首标量的正有理范数在 $Q$ 处为原 $\mathcal B_Q^{m[F:\mathbf Q]}$，其中 $m,F$ 固定。原完整剩余类的无限非零未证。
+
+- [R8](results/R8-full-spherical-siegel-norm-on-the-borcherds-input.md)（已证明，中间结果）：完整Siegel球面范数在Borcherds输入上恰为 $Q^3T(Q^2)^*+(Q^2+Q)$；去两轴幂后给真正半整数Hecke输入。全五维邻格逐向量计重，兼容射线的cusp比例仅固定及Q阶根单位。原变化CM值非零仍缺。
