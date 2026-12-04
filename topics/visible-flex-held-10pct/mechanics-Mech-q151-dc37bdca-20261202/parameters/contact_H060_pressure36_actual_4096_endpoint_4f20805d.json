@@ -1,0 +1,14 @@
+{
+  "run": "47284809603",
+  "case": "contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096",
+  "source_sha": "00a730a1163952ec453afd8e64f145efa4cb32b7",
+  "job_id": 144878846245,
+  "receipt_path": "results/runs/47284809603/extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096/run.json",
+  "receipt_sha256": "c0c371b25efd49f906bb30610ef8035180ee6b5b9a04ee775581b33c15f66101",
+  "artifact_id": 15825109545,
+  "zip_bytes": 186001,
+  "zip_sha256": "87862e001a46d32267cd89eed26499aa67698d07fc838632e7b7113d36c4cc86",
+  "producer_sha256": "5fbdc204d960bb569bb779dd5cb2c426c663a29f85515f0ca95622c0246f42cc",
+  "plan_sha256": "7038a02dc340ec52d50581c6e59dc290602fbbbe15cf19ebe048aaf0eef0873a",
+  "summary_sha256": "eec666c7707c8f48f136465e10acb1a17f18e0fdb6e76d054588b34ddda9aef0"
+}

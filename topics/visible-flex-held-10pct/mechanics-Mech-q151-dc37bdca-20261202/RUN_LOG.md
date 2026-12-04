@@ -568,3 +568,7 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 ### 2026-12-04 17:29（Asia/Taipei） 第91批，H150四厚的五方位定幅曲线及薄壳同步握持的两圈比较
 
 第90批在09:14:23.569772 UTC经普通Git推入主干 `f7e607c618f19c34403d8f1b367dff16febfb40e`；[运行#96](https://github.com/Rogerhu12/math-research-public/actions/runs/47304670579) 已启动。厚0.8 mm的最后45个正幅态、先返的30态与各自早段按系数签名接合，五支各24点。由原小表两次独立重建CSV、JSON和PNG。H2同步两握法的首、次圈在去30°仍有不同材料场，当次请求沿各自原场核查材料相位方向。后续方位历程可复用同一壳、同一材料节点的几何采样；该缓存保存与读取均逐数组校验。[五角逐场表](results/H150_h080_L2_120_positive_fixed_amplitudes.csv) · [缓存核验](notes/fixed_source_sample_transport_4f20805d.md) · [本批请求](parameters/extension_jobs_4f20805d_batch91.json)。
+
+### 2026-12-04 17:45（Asia/Taipei） 第92批，实际方位步进、薄壁井鞍和手持源收敛
+
+第91批主干 `19df9197f2969b4d5c49a10fda0987bb714a2db1` 于09:34:14.264379 UTC推入，三项请求见[第97次运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47307763421)。第81次运行的0.6 mm两条方位去程分别保留0–15°和0–7.5°的实平衡，各从自己的未完步继续。90°原64环受限M9折点已由两源返回；厚.005 mm的M7井、鞍放宽材料与周向位移后均出现可辨下降。手持去80°的4096角积分已由同场2048复核，返310°沿已保存2960维空间继续校正。[两条实际去程](results/H060_canonical_two_actual_prefixes_received_4f20805d.json) · [薄壳三项实收](results/original64_material_work_M9_and_W1_received_4f20805d.json) · [请求](parameters/extension_jobs_4f20805d_batch92.json)。

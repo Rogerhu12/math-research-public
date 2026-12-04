@@ -899,3 +899,9 @@ D150壁厚0.6 mm的缩尺系数为0.8268001397202，H150几何对应壁厚0.7256
 ### 11.104 第91批，0.8 mm五方位定幅图与薄壳同步握持的同控场
 
 `compile_H150_measured_positive_fixed_paths_4f20805d.py` 读取原45和30个末段正幅态及累积前段。每个场按真实父签名、控制、驻点和材料源回执核验，仅在连续的正幅父子间连线。参数及原文件的SHA随图表保存。五支末段另从各自i23接向该厚度的零幅端，75个末段场的独立角积分只读取尚缺的半格。同步握持的首、次圈场按各自真实签名处理。[0.8 mm作图参数](parameters/H150_h080_original48_five_measured_positive_paths_4f20805d.json) · [两圈同控场](results/contact_H020_two_sync_first_and_second_phase_candidates_4f20805d.json) · [请求及源参数](parameters/extension_jobs_4f20805d_batch91.json)。
+
+### 11.105 第92批，方位步长、定幅场的相位虚功与手持角积分
+
+两个0.6 mm历程从不同的第81次运行工件读取各自原控制序列、位移场和未完迭代，沿原角步续算。0.6 mm五个定幅半幅态的材料虚功则从五个原位移场出发，在同一组材料坐标上对振幅、正交幅及刚体规范作投影，用两套位移字典读余力，并核独立G5源的正负有限步能差。手持返310°载入已保存的七行约束与全部2960个容许方向，核旧解和新增576方向的实际余力，再求G5平衡。
+
+[两条方位路径](results/H060_canonical_two_actual_prefixes_received_4f20805d.json) · [4096角积分](results/contact_H060_pressure36_actual_4096_endpoint_4f20805d.json) · [返310°源矩阵和余力](results/contact_H080_sync_return310_M20_measured_frame_recovery_4f20805d.json) · [逐项入口及校验码](parameters/extension_jobs_4f20805d_batch92.json)。

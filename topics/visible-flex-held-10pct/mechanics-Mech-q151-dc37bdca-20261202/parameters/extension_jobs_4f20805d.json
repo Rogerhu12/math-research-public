@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the measured 0.8 mm positive paths, read their independent angular source, and compare two synchronous grip histories at the same prescribed controls.",
+  "purpose": "Resume two measured azimuth loading paths, restore the saved synchronous grip tangent space, and measure material virtual work at five fixed amplitudes.",
   "jobs": [
     {
-      "name": "contact-H020-two-sync-nine-first-second-fields-and-two-force-equilibria",
-      "script": "contact_H020_sync_two_turn_material_phase_4f20805d.py",
+      "name": "contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame",
+      "script": "contact_H080_sync_M20_resume_after_frame_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_two_sync_first_second_G5_phase_4f20805d.json",
+        "{task}/parameters/contact_H080_sync_M20_signed_frame_recovery_4f20805d.json",
         "--plan-sha256",
-        "4bf9fdcfa0a80337fe7e27101e68771014e0583f83d7367f4c0278c8dd427195",
+        "26ec3eec48ac25361991b24a7b8fd5dff414ae5f4fcd50a13507f021ce9b62db",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,8 +25,8 @@
       ]
     },
     {
-      "name": "H150-h080-five-actual-i23-to-own-signed-zero",
-      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py",
+      "name": "H060-cached-canonical-F5-actual-prefix-resume-step5",
+      "script": "amplitude_cached_canonical_history_resume_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -35,18 +35,20 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H150_h080_actual_five_terminal_i23_4f20805d.json",
+        "parameters/amplitude_H060_cached_canonical_F5_history_step5_4f20805d.json",
         "--plan-sha",
-        "b3700fec37f42da3ae16a08869a12c9e2ac7d2d09206fc878620582a9f8ec833",
+        "94f069a42419b0b8cd703906e21265be87fd1f9190a4632db9fe0dc0662a7a6f",
         "--minutes",
-        "268",
+        "270",
         "--max-steps",
-        "110"
+        "65",
+        "--resume",
+        "47270394616/1/H060-actual-canonical-F5-phase-history-step5/15827336039/477031bee24118f7f68bff5673473c20a5652167d51dd6dc26a2b9a8fb10fbe0"
       ]
     },
     {
-      "name": "H150-h080-75-actual-i09-to23-positive-material-G5-odd-orbit",
-      "script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py",
+      "name": "H060-cached-canonical-F5-actual-prefix-resume-step2p5",
+      "script": "amplitude_cached_canonical_history_resume_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -55,17 +57,40 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H150_h080_actual_75_positive_odd_orbit_4f20805d.json",
+        "parameters/amplitude_H060_cached_canonical_F5_history_step2p5_4f20805d.json",
         "--plan-sha",
-        "030d771dbab31aa7f0e4bede1d21d9cf1c033c7f40e82fabddb2a8b8fa4bf702",
+        "702a11c0c5a4c867299a5912a0d0963210d8105a76837a4e6cf6a03bb5196a03",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47270394616/1/H060-actual-canonical-F5-phase-history-step2p5/15827130933/0ccc38d5384738c859b275ba0782c307fb4bee332fac06f77f63e76ea8676fac"
+      ]
+    },
+    {
+      "name": "H060-five-half-amplitude-same-field-legacy-and-canonical-material-virtual-work",
+      "script": "amplitude_H060_half_fields_joint_material_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_five_half_fields_joint_material_work_4f20805d.json",
+        "--plan-sha",
+        "978363146e01df1beabb24827898d4252d79da1e3e95cc504396a6fb8ac10729",
         "--minutes",
         "270"
       ]
     }
   ],
   "source_parameters": [
-    "parameters/contact_H020_two_sync_first_second_G5_phase_4f20805d.json",
-    "parameters/amplitude_H150_h080_actual_five_terminal_i23_4f20805d.json",
-    "parameters/amplitude_H150_h080_actual_75_positive_odd_orbit_4f20805d.json"
+    "parameters/contact_H080_sync_M20_signed_frame_recovery_4f20805d.json",
+    "parameters/amplitude_H060_cached_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H060_cached_canonical_F5_history_step2p5_4f20805d.json",
+    "parameters/amplitude_H060_actual_five_half_fields_joint_material_work_4f20805d.json"
   ]
 }

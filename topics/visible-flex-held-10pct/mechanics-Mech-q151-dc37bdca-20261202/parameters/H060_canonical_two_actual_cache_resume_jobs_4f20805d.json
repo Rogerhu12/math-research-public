@@ -1,0 +1,50 @@
+{
+  "schema": "q151-actual-history-cache-resume-requests-v1",
+  "jobs": [
+    {
+      "name": "H060-cached-canonical-F5-actual-prefix-resume-step5",
+      "script": "amplitude_cached_canonical_history_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_cached_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "94f069a42419b0b8cd703906e21265be87fd1f9190a4632db9fe0dc0662a7a6f",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47270394616/1/H060-actual-canonical-F5-phase-history-step5/15827336039/477031bee24118f7f68bff5673473c20a5652167d51dd6dc26a2b9a8fb10fbe0"
+      ]
+    },
+    {
+      "name": "H060-cached-canonical-F5-actual-prefix-resume-step2p5",
+      "script": "amplitude_cached_canonical_history_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_cached_canonical_F5_history_step2p5_4f20805d.json",
+        "--plan-sha",
+        "702a11c0c5a4c867299a5912a0d0963210d8105a76837a4e6cf6a03bb5196a03",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47270394616/1/H060-actual-canonical-F5-phase-history-step2p5/15827130933/0ccc38d5384738c859b275ba0782c307fb4bee332fac06f77f63e76ea8676fac"
+      ]
+    }
+  ],
+  "scope": "Each continuation retains its own actual ancestry and unfinished iterate. Only disposable, bitwise audited geometry transport is added."
+}

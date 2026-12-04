@@ -1,0 +1,40 @@
+{
+  "schema": "q151-two-actual-H060-canonical-history-prefix-receipts-v1",
+  "inputs": [
+    {
+      "label": "5",
+      "phase_step_degrees": 5.0,
+      "run_id": 47270394616,
+      "artifact_id": 15827336039,
+      "artifact_bytes": 201568568,
+      "artifact_sha256": "477031bee24118f7f68bff5673473c20a5652167d51dd6dc26a2b9a8fb10fbe0",
+      "producer": "47270394616/1/H060-actual-canonical-F5-phase-history-step5/15827336039/477031bee24118f7f68bff5673473c20a5652167d51dd6dc26a2b9a8fb10fbe0",
+      "manifest": "results/runs/47270394616/extension-1-H060-actual-canonical-F5-phase-history-step5/run.json",
+      "manifest_sha256": "2104f4ff43d5e7e0d20440803f7673530ed53a4d4eeea2613ee833da243e35ad",
+      "script_sha256": "04ca5ad247f10eca7f396ae2a8977693273c9df7226dc460c79dc9e4fb28803f",
+      "source_commit": "10299d12c452c9e5233a92c7642a3bd5ac608cd3",
+      "underlying_parameter": "parameters/amplitude_H060_actual_canonical_F5_history_step5_4f20805d.json",
+      "underlying_parameter_sha256": "49510ef671aed6b9d28b7ea6bc2536d28fd287043aac6abae3bd87ccc848e2e7"
+    },
+    {
+      "label": "2p5",
+      "phase_step_degrees": 2.5,
+      "run_id": 47270394616,
+      "artifact_id": 15827130933,
+      "artifact_bytes": 201675545,
+      "artifact_sha256": "0ccc38d5384738c859b275ba0782c307fb4bee332fac06f77f63e76ea8676fac",
+      "producer": "47270394616/1/H060-actual-canonical-F5-phase-history-step2p5/15827130933/0ccc38d5384738c859b275ba0782c307fb4bee332fac06f77f63e76ea8676fac",
+      "manifest": "results/runs/47270394616/extension-1-H060-actual-canonical-F5-phase-history-step2p5/run.json",
+      "manifest_sha256": "da344c2ed8c541b3c9c41e892ee2bc7baf09ca843889f375e8ad1e66a6d035a2",
+      "script_sha256": "04ca5ad247f10eca7f396ae2a8977693273c9df7226dc460c79dc9e4fb28803f",
+      "source_commit": "10299d12c452c9e5233a92c7642a3bd5ac608cd3",
+      "underlying_parameter": "parameters/amplitude_H060_actual_canonical_F5_history_step2p5_4f20805d.json",
+      "underlying_parameter_sha256": "663f74412b3a30b0f7c5f3410ee19a081ffa8ee7b0113ff12387ddad28ad6a4a"
+    }
+  ],
+  "stationarity_gate": 2e-05,
+  "relative_difference_gate": 0.02,
+  "expected_prefix_points": 4,
+  "n_coeff": 3009,
+  "scope": "Read only the actual two #81 archives. Do not recompute equilibria, natural operators, geometry, tangent spectra, or any missing tail."
+}

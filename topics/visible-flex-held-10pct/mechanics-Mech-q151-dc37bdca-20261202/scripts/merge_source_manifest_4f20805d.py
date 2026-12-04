@@ -170,6 +170,8 @@ RECEIPTS = (
      ('batch90_three_held_histories_and_two_local_pressure_regions', 'batch90_D150_true_end_progress_and_material_bands')),
     ('extension_progress97_four_thickness_curves_and_synchronous_fields_4f20805d.json', 'bb95d88d38f6c4db8e834dc3a72ba121293053203d001519f23509afeab06d00',
      ('batch91_four_H150_fixed_amplitude_curve_coverage', 'batch91_synchronous_same_control_and_source_geometry')),
+    ('extension_progress98_measured_phase_loading_and_wider_spaces_4f20805d.json', '31f4ddb678fb715ec67769fcfe2e470e73db4a43cc5e6eeeb781c6eedce40532',
+     ('batch92_measured_canonical_phase_histories', 'batch92_measured_source_stationarity_and_material_enrichments')),
 )
 
 

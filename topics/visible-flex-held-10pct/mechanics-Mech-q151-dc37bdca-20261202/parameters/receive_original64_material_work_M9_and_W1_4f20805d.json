@@ -1,0 +1,38 @@
+{
+  "sources": {
+    "M9center": {
+      "run_id": 47288469971,
+      "case": "fold-a90-original64-K65-actual-near-full-M7-to-M9-resume-G3",
+      "artifact_id": 15826910073,
+      "zip_sha256": "9cca274aa4f54812fa526161d454686f5d2ecd5d9fc408032a92f1cfee9d7f67",
+      "source_commit": "b202f59832a9ed342999f79504f57e466426099b",
+      "manifest_sha256": "bf21d483def7ade6a911160cb49adf9b7e71f5c39d7fd5c8a133de1d7625f90e",
+      "members": {
+        "rule_pair.json": "fbf423686311d6f76014ab59b063f64cd828e030bb22b3acf05b869ac2cbe460"
+      }
+    },
+    "common_thickness_material_work": {
+      "run_id": 47303600032,
+      "case": "fold-a90-h005-K65-M7-embedded-M9-both-fields-all-F5-material-work",
+      "artifact_id": 15826002714,
+      "zip_sha256": "a0f18930c4ddef1cc83feb884b9a994491af91000b01dc97d9121c99c51913e6",
+      "source_commit": "ca4a6f3813828663e9d7f92f3e84183d75e25095",
+      "manifest_sha256": "8da8dae321cef64b1e2ac6789a34d09469092a2c3a07c82d68481d0743a8f1f5",
+      "members": {
+        "thin_wall_F5_material_screen.json": "f2b6d169787350794adc1a5b215160c887fd2e18c65b505703b285ffef1bd4c6",
+        "phase_chart.json": "8a7110794d6d040b5bf42102a449df89ede33da6524a6b5e86d8421edd053ace"
+      }
+    },
+    "W1": {
+      "run_id": 47299891983,
+      "case": "H010-W1-original-native-material-tables-production-long-spectra",
+      "artifact_id": 15825344856,
+      "zip_sha256": "daa1da0fc4cac9115b0cf0bbbe6925204ce134b9dfde5719d2b9875ea131f6e5",
+      "source_commit": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+      "manifest_sha256": "9618ccf80d40a36abb4f124e58be6403bbd0a8b9fa8279044fa0ee992f5aded6",
+      "members": {
+        "local_result.json": "49e363d2e926db1747c87b9bf9b3b9a64d3907caf882098b126c152c17295084"
+      }
+    }
+  }
+}

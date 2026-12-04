@@ -1,0 +1,96 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Resume two measured azimuth loading paths, restore the saved synchronous grip tangent space, and measure material virtual work at five fixed amplitudes.",
+  "jobs": [
+    {
+      "name": "contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame",
+      "script": "contact_H080_sync_M20_resume_after_frame_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_sync_M20_signed_frame_recovery_4f20805d.json",
+        "--plan-sha256",
+        "26ec3eec48ac25361991b24a7b8fd5dff414ae5f4fcd50a13507f021ce9b62db",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-cached-canonical-F5-actual-prefix-resume-step5",
+      "script": "amplitude_cached_canonical_history_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_cached_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "94f069a42419b0b8cd703906e21265be87fd1f9190a4632db9fe0dc0662a7a6f",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47270394616/1/H060-actual-canonical-F5-phase-history-step5/15827336039/477031bee24118f7f68bff5673473c20a5652167d51dd6dc26a2b9a8fb10fbe0"
+      ]
+    },
+    {
+      "name": "H060-cached-canonical-F5-actual-prefix-resume-step2p5",
+      "script": "amplitude_cached_canonical_history_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_cached_canonical_F5_history_step2p5_4f20805d.json",
+        "--plan-sha",
+        "702a11c0c5a4c867299a5912a0d0963210d8105a76837a4e6cf6a03bb5196a03",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47270394616/1/H060-actual-canonical-F5-phase-history-step2p5/15827130933/0ccc38d5384738c859b275ba0782c307fb4bee332fac06f77f63e76ea8676fac"
+      ]
+    },
+    {
+      "name": "H060-five-half-amplitude-same-field-legacy-and-canonical-material-virtual-work",
+      "script": "amplitude_H060_half_fields_joint_material_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_five_half_fields_joint_material_work_4f20805d.json",
+        "--plan-sha",
+        "978363146e01df1beabb24827898d4252d79da1e3e95cc504396a6fb8ac10729",
+        "--minutes",
+        "270"
+      ]
+    }
+  ],
+  "source_parameters": [
+    "parameters/contact_H080_sync_M20_signed_frame_recovery_4f20805d.json",
+    "parameters/amplitude_H060_cached_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H060_cached_canonical_F5_history_step2p5_4f20805d.json",
+    "parameters/amplitude_H060_actual_five_half_fields_joint_material_work_4f20805d.json"
+  ]
+}
