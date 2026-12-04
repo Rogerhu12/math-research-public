@@ -1,0 +1,31 @@
+{
+  "source": {
+    "run": "47289328048",
+    "case": "H060-canonical-first5-full-fixed-phase-tangent-G3-G5",
+    "source_sha": "38d7711485f948b7836353b7e193af361e4132a4",
+    "entry_sha256": "153d4d97cb52db24172ef53d0044c55976a7ec79d876d692dd9ca6d5e3a4be66",
+    "parameter_sha256": "6f183f1f56f54c80d93dffcac548b697c8d0322501c4bc1bda9189d04b27e882",
+    "receipt_path": "results/runs/47289328048/extension-1-H060-canonical-first5-full-fixed-phase-tangent-G3-G5/run.json",
+    "receipt_sha256": "a5c1b433fe4592e2e3218f29c038ec56ade454a41bcda71e2e5dd8528f5c47f9",
+    "artifact_id": 15820922454,
+    "zip_bytes": 704669874,
+    "zip_sha256": "7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b"
+  },
+  "accepted_point": {
+    "producer": "47256585748/1/H060-explicit-native-canonical-F5-natural-and-first5/15809750471/61b6102ff394f4ac712216ef1f9e97012bd17e9a4e3274a29817967aaf01340c",
+    "manifest_sha256": "ed47a3755654d13392e31d6fa2e416609564aa86e31851e82eff1f14a6d99d26",
+    "source_commit": "ca222279b815f65abe86d23bbe06302b993d87ba",
+    "entry_sha256": "1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c",
+    "contract": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+    "document": "points/H150_h060_first5_canonical_F5/point_result.json",
+    "document_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+    "field": {
+      "member": "points/H150_h060_first5_canonical_F5/states/a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542.npz",
+      "x_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+      "npz_sha256": "fa2ac8828b0e6002efa64a45e16ee8efc596551df138cda2e9d282bfa5518034",
+      "iteration": 7
+    }
+  },
+  "historical_material_carrier": "results/runs/47110704060/extension-1-H010-alpha5-K41-F1p875-extended-material-actual-parent/output/phase_F1p875.json",
+  "historical_material_carrier_sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051"
+}

@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h010-three-and-h040-full90-measured-L2-L3-meridian",
+      "script": "amplitude_measured_outer_anchors_meridian_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_factual_L2_L3_meridian_four_4f20805d.json",
+        "--plan-sha",
+        "9028def4adcd6539ce90ce89ef62ab8421f1a47dc31315b8fc7df6e87d0e1622",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}

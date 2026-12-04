@@ -1,0 +1,16 @@
+{
+  "producer": "47289328048/1/H060-canonical-first5-full-fixed-phase-tangent-G3-G5/15820922454/7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b",
+  "producer_source": "38d7711485f948b7836353b7e193af361e4132a4",
+  "manifest_sha256": "a5c1b433fe4592e2e3218f29c038ec56ade454a41bcda71e2e5dd8528f5c47f9",
+  "capture_sha256": "27062ab84771b8a024ee26806551170700a9f2b9cbadeb859a3f921e20099c09",
+  "grid_sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+  "grid_bytes": 14557000,
+  "restoration_request": "parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_4f20805d.json",
+  "restoration_request_sha256": "0e14369f864971e8e11e0d6613a7a4c907b586bf375d7529d451627fd3b3a926",
+  "sources": {
+    "scripts/amplitude_H010_W1_restore_metric_and_correct_4f20805d.py": "6f9ef503fddb98bf90205416e1d009ae2f63b01a33fa467c453d00b0464986d6",
+    "scripts/amplitude_H010_W1_exact_native_environment_4f20805d.py": "94e2698fb60d7762f740673e2f60d5373163f410d74edaf48c3beafd10f0f665",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/capture_W1_original_native_material_grid_4f20805d.py": "e9b13484a23bc44cd681304879795a986cd7b7bf940c40f9ee2a23d5e2ebe1d4"
+  }
+}

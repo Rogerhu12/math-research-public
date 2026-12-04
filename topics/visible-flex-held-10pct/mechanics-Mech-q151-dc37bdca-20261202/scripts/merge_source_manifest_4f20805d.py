@@ -158,6 +158,8 @@ RECEIPTS = (
      ('batch84_H040_actual_positive_amplitude_paths', 'batch84_L3_stationary_material_angles', 'batch84_measured_hand_pressure_sites_and_penalty', 'batch84_fixed_pad_continuation_and_chord_fold')),
     ('extension_progress91_four_actual_second_turns_and_phase_space_4f20805d.json', '8c8bd849d51d9b5895c189d6c98febb7380d86cd71200ca64a674d1bf3a9550a',
      ('batch85_all_four_measured_second_turns', 'batch85_retained_real_phase_and_pressure_endpoints', 'batch85_actual_positive_orbits_and_terminal_resume')),
+    ('extension_progress92_canonical_first5_tangent_and_original_W1_4f20805d.json', '0d6b6ae91bd2e9897b68c393258a66eb5ab82c23295f0c26097f19628507ba21',
+     ('batch86_actual_canonical_first5_complete_tangent', 'batch86_captured_original_grid_and_meridian_read')),
 )
 
 

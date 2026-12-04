@@ -916,3 +916,13 @@ cmp /tmp/q151-H020-four-turns.png figures/contact_H020_two_native_turns_four_fix
 ~~~
 
 [四种握法的签名输入](parameters/contact_H020_two_native_turns_four_fixtures_4f20805d.json) · [0.1毫米末端断点](results/H150_h010_actual_terminal_budget_4f20805d.json) · [实际程序与参数](parameters/extension_jobs_4f20805d_batch85.json)。
+
+### 11.99 第86批，首个5°实场的完整切线谱与薄壳原材料网格
+
+工件15820922454来自运行47289328048。读取器核两源各3002个特征值、最低模残差、接受场与材料坐标身份。四张原材料表及其经向节点由历史载体交叉核对。保留原归档即可比对所测谱及材料网格。
+
+~~~sh
+python scripts/receive_canonical_first5_complete_tangent_4f20805d.py --plan parameters/receive_H060_canonical_first5_complete_tangent_4f20805d.json --plan-sha256 427bba19409c23104616196e77ba9367989286f3f3785e7b4df22dc9056c002a --base . --archive /tmp/q151-signed-archives/15820922454.zip --out /tmp/q151-canonical-first5
+~~~
+
+[W1材料网格与已有矩阵](parameters/amplitude_H010_W1_true_native_grid_metric_resume_4f20805d.json) · [四对实场经向比较](parameters/amplitude_H150_factual_L2_L3_meridian_four_4f20805d.json)。

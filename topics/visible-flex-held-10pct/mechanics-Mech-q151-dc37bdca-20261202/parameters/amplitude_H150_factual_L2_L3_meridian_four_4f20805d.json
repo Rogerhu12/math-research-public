@@ -1,0 +1,30 @@
+{
+  "angular_request": [
+    "parameters/amplitude_H150_actual_L3_anchor_material_angular_check_4f20805d.json",
+    "f4e6ee0037cc5e711c069b2ed35e434b97e7e1e5f63f4da11cbf57ab61798de3"
+  ],
+  "angular_result": [
+    "results/runs/47289328048/extension-1-H150-12-actual-L3-anchors-source-G5-128-to-256/output/angular_anchors.json",
+    "5a1c6788dac62eaac921d1743e9936a5d0397a39ad6d9ce6a8fdf7eac12d6a37"
+  ],
+  "comparison_bands": [
+    "parameters/amplitude_H060_full90_actual_L3_to_L4_peak_bands_4f20805d.json",
+    "e0c26ade4582c7c09a6a7553a7a60a2d200959081daeec31eec5e551c8af84b0"
+  ],
+  "labels": [
+    "H150_h010-a90-i00",
+    "H150_h010-well30",
+    "H150_h010-zero90",
+    "H150_h040-a90-i00"
+  ],
+  "sources": {
+    "scripts/amplitude_real_L1_L2_distribution_4f20805d.py": "64b32ed0633211ee8d2aa17a8e2c14579453e17c239645ec3ddd6bbcb590f443",
+    "scripts/amplitude_full90_L2_L3_global_surface_peaks_4f20805d.py": "01238f9c3820a6e38a610ce13b56a38ed75ccfbf3d75b8f5c73e527f27f2590b",
+    "scripts/amplitude_G5_meridian_profiles_4f20805d.py": "b7a2f118b59829bc71383bd44aae3e601e9af58300aa53602016e44ee4bd7cc3",
+    "scripts/amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "scripts/amplitude_radial_profile_4f20805d.py": "2780806580d8a7bc93cce3fdd4dd03ea5f92e64c5c846db03dece744b658b953",
+    "scripts/amplitude_source_section_4f20805d.py": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6"
+  }
+}

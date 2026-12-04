@@ -1,0 +1,3 @@
+[第85批缺口记录](https://github.com/Rogerhu12/math-research-public/blob/1f5a574c23230a802c989980e12a6e7db205b2f1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md)
+
+固定材料相位字典通过原16组几何。冻结120个三角系数和质心后，天然膜、弯边框的328个积分块已收，完整和保留天然度量均正。H150/.6真实首5°双源最大投影余力1.13×10⁻⁶以内；G5的C=8.814426 mm、U=.00160334410 J、矩+.03604382 N·m。原F15的74态、单真5°与全字典首点分别保存；新整圈、步长及当前变形稳定性另核。[实测首点](../../results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json)。薄壳W1的2937维天然矩阵和654块已存，原白化未过；沿原矩阵全秩校正。60°旧G3/M9折点在单个新增相位方向实测虚功−.00289835和双步长降能，该场不在更大空间驻定。

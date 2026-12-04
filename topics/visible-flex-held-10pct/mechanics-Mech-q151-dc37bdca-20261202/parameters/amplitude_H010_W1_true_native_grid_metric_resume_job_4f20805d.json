@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-W1-actual-captured-native-grid-signed-2937-metric-and-correction",
+      "script": "amplitude_H010_W1_from_actual_native_grid_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_W1_true_native_grid_metric_resume_4f20805d.json",
+        "--plan-sha",
+        "04d805db5fc44c6becfc4f41b06a256b1446010744ae544cffc9d97d0631a62d",
+        "--minutes",
+        "272",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}
