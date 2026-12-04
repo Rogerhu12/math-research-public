@@ -1,0 +1,56 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H010_two_actual_distal_shoulder_equilibria_4f20805d.json",
+    "6b9532dd62fe3c7b98d5f5f63c3e854111cca9427e60634d761e70139df4f9d6"
+  ],
+  "physical_entry_sha256": "476158b40a209f4cbd9167bccca37e0103273a7cf62998591211276c0f6c092e",
+  "archived_progress": {
+    "producer": "47274920796/1/H150-actual-original48-three-anchors-source-L2-to-L3/15816000151/abf5279a50bc38f30d05bee2b177489a72498abdff086d3463758b30ce92f3fa",
+    "manifest_sha256": "66be6d9e8b9bb9bb5ff5dafa73f3221f5ec0a46e52586e7ad6b6b39271378cea",
+    "source_commit": "5c4bf7bb5fa6b6139f602871a857d3fde86922b0",
+    "members": {
+      "points/H150_h010-a90-i00/progress.json": "4d3cdf023cf6a866dc7b8299cbb95b29cf62e690562832f4f1fa07119d33c2d1",
+      "points/H150_h010-zero90/progress.json": "11e68b072869abcd26eab9ec55e3f0425908576fb4a7498023b17d548897404f"
+    }
+  },
+  "joint_supports": {
+    "original_targets": [
+      [
+        0.14,
+        0.184,
+        0.208,
+        0.229,
+        0.255,
+        0.289
+      ],
+      [
+        0.214,
+        0.282,
+        0.335,
+        0.391,
+        0.474,
+        0.65
+      ]
+    ],
+    "maximum_offset": 0.007,
+    "assigned_source_knots": [
+      [
+        0.14052208762059956,
+        0.1852336609544267,
+        0.20439576381178118,
+        0.22994523428825386,
+        0.25549470476472647,
+        0.2895722035823951
+      ],
+      [
+        0.2075894476213403,
+        0.2810441752411991,
+        0.33533680000370353,
+        0.3896294247662079,
+        0.4726652038147441,
+        0.6515114971500525
+      ]
+    ],
+    "retained_physical_plan_sha256": "6b9532dd62fe3c7b98d5f5f63c3e854111cca9427e60634d761e70139df4f9d6"
+  }
+}

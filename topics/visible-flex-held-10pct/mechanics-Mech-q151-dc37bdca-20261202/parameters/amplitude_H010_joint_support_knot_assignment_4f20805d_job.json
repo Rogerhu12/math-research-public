@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-two-3975-to-4239-shoulders-joint-source-knot-assignment",
+      "script": "amplitude_H010_joint_support_knot_assignment_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_joint_support_knot_assignment_4f20805d.json",
+        "--plan-sha",
+        "5552903ef576b34e9cdd507d7c923fbeb5b4dd880ac6cb478d0b4200329e1957",
+        "--minutes",
+        "266",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}
