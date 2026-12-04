@@ -103,8 +103,17 @@ def support_read(rims,radius,near_angle):
 
 
 class ConvexSource:
-    def __init__(self,Y,u,radius,temperature,turn,opts):
+    def __init__(self,Y,u,radius,temperature,turn,opts,previous=None):
         self.L=float(Y.L);self.r=radius;self.tau=temperature;self.u=u
+        self.stored={}
+        self.width=opts['normal_window']
+        if previous is not None:
+            if previous.r!=radius or previous.u is not u or previous.turn!=turn:raise ValueError('Different rolling centers')
+            self.turn=turn;self.rims=previous.rims;self.centers=previous.centers
+            self.sr={k:v for k,v in previous.sr.items() if k!='unclamped_rim_six_discrepancies'}
+            self.sr['temperature']=temperature
+            return
+        self.turn=turn
         n=len(u);self.rims=[Rim(Y,side,u,radius,turn) for side in range(2)]
         if n%opts['center_angles']:raise ValueError('Center angular table must nest the full hard grid')
         stride=n//opts['center_angles']
@@ -147,10 +156,13 @@ class ConvexSource:
         if 2*keep>=len(self.u) or keep>=nm:raise ValueError('Unresolved support frequency')
         # Smooth body is defined by its true centers. The retained output is
         # one finite Cartesian map whose own metric and curvature are measured.
-        nodes=np.zeros_like(Y.nodes)
-        for ix,t in enumerate(Y.x*L):
-            p=self.world(t)
-            nodes[ix,:,:keep+1]=np.array([spectrum(row,keep+1) for row in p])
+        if keep not in self.stored:
+            raw=np.zeros_like(Y.nodes)
+            for ix,t in enumerate(Y.x*L):
+                p=self.world(t)
+                raw[ix,:,:keep+1]=np.array([spectrum(row,keep+1) for row in p])
+            self.stored[keep]=raw
+        nodes=self.stored[keep].copy()
         base=[Y.nodes[0].copy(),Y.nodes[-1].copy()]
         delta=[base[0]-nodes[0],base[1]-nodes[-1]]
         raw_discrepancy=np.stack([[np.max(np.linalg.norm(np.sum(abs(v[i])*Y.modes[:,None]**j,axis=0)))
