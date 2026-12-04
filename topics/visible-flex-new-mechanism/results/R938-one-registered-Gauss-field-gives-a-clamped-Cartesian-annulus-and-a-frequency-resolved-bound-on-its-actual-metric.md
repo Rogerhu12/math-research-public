@@ -93,3 +93,42 @@ $$
              -\frac{t_yj}{b}\sin\phi .
 $$
 At each radial station with $\phi=tJ-W_0+\phi_0$, the true angular mean of its square is a nonnegative quadratic in $c'$, with angular weight $j\,d\Theta/(2\pi)$. The coupling between radial stations is just $\phi_0'=tc'$ and the two integrated end registrations of $c$ and $\phi_0$. This provides a low-dimensional spatial proposal before changing $j$ itself. Neither this quadratic nor the convex admissibility conditions in (3) bound the curvature or reach of the reconstructed surface.
+
+## The actual second derivatives and principal curvatures
+
+Write $C=X-\widehat X$ for the explicit Fourier end correction and $E_y=\widehat X_y-a$, $E_u=\widehat X_u-b_1$. Here the subscripts on $E_y,E_u$ select columns. Their four actual coordinate derivatives are
+$$
+ \partial_y E_y=W_{yu}-C_{yy},\quad
+ \partial_u E_y=W_{uu}-C_{yu},\quad
+ \partial_y E_u=-W_{yy}-C_{yu},\quad
+ \partial_u E_u=-W_{yu}-C_{uu}.                                          \tag{5}
+$$
+For each frequency $W_{yy,k}=F_k+k^2W_k$, $W_{yu,k}=ik\,\partial_y W_k$ and $W_{uu,k}=-k^2 W_k$. Adding the corresponding derivatives of $a,b_1$ gives all true second derivatives of the Cartesian position. The two computations of $\widehat X_{yu}$ agree because $F=\partial_y b_1-\partial_u a$. Formula (5) allows this agreement and the harder end traces to be read directly in a numerical realization.
+
+Let $\delta$ bound $\|E/P\|_{\rm op}$ as in (2) and assume $\delta<1$. Then the orientation of $d\widehat X$ agrees with that of $U$ under the linear tangent homotopy and its unit normal $\widehat N$ satisfies
+$$
+ \widehat N\cdot N\ge\sqrt{1-\delta^2}.
+$$
+Indeed the tangential projection of $\widehat N$ onto the plane identified by $U$ has norm at most $\|E/P\|_{\rm op}$ by $\widehat N\cdot(U+E)=0$. The same bound applies along the homotopy, giving the positive sign. Define $B_U=P^{-2} N\cdot\operatorname{sym}\nabla U$, where $\nabla$ subtracts the material Levi-Civita connection from the ordinary derivative of a vector-valued one-form. The parallel identification used above gives $\operatorname{sym}\nabla U=P^2B_U N$ exactly. Thus the physical second fundamental form in the coordinate basis obeys
+$$
+ P^{-2} {\rm II}_{\widehat X}
+   =(\widehat N\cdot N)B_U+
+       P^{-2}\widehat N\cdot\operatorname{sym}\nabla E .                    \tag{6}
+$$
+In particular the angle error of the nominal normal only multiplies its own shape by a factor between $\sqrt{1-\delta^2}$ and one. If $\zeta$ bounds $\sup_{|v|=1}|\operatorname{sym}\nabla E(v,v)|/P^2$, both actual absolute principal curvatures satisfy
+$$
+ |\kappa_{\widehat X}|\le \frac{\|B_U\|_{\rm op}+\zeta}{(1-\delta)^2}.
+$$
+This uses the actual first fundamental form in the denominator. For a desired signed shape branch, (6) also gives a two-sided Rayleigh bound before whitening by that first form.
+
+One uniform value of $\zeta$ follows from the same curl alone. Set $M=2\sum_{k\ge1}M_k$, $D_T=\max(1,3/T)$ and $C_2=2\|\chi'\|_\infty+\|\chi''\|_\infty$. Then put
+$$
+ L=
+ \begin{pmatrix}
+ M+C_2 D_T(|c_*|+M) & M_0/2+(3/2+C_\chi)M\\
+ M_0/2+(3/2+C_\chi)M & 2M
+ \end{pmatrix},\qquad
+ \zeta=\frac{\lambda_{\max}(L)}{p_-^2}
+           +\frac{\|t\|_\infty\delta}{p_-}.                                \tag{7}
+$$
+In (5), the independent component bounds are $\|W_{yu}\|,\|W_{uu}\|\le M$, $\|W_{yy}\|\le M_0+2M$. For the symmetric mixed component take the average of the middle two derivatives. Since the end supports are disjoint at each frequency, the estimates for $C_{yy},C_{yu},C_{uu}$ are $C_2D_T(|c_*|+M),C_\chi M,M$ respectively. Indeed $1/w_k\le D_T k$ for $k\ge1$ and $|(E_i)_k|\le M_k/k$ before the correction. The conformal Christoffel vector at a Euclidean-unit coordinate vector $v$ is $-t(2v_yv-e_y)$ and has norm $|t|$. This proves (7). The bound is conservative. Formula (5) retains signs, angular phases and radial cancellation if they can be enclosed directly. A bound on the local principal curvatures still leaves the two-point normal-ball inequalities and the quantitative diameter and material conditions to check on the actual complete closed surface.
