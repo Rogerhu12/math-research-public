@@ -1,0 +1,46 @@
+# 交接：Astra-ShaPair-053b0974-20261205
+
+## 目标与当前状态
+
+对固定 $E_{137},E_{219}$，证明无穷多个研究素数 $p$ 上至少一条的通常 $\Sha[p^\infty]$ 有限。**主目标尚未证明，正在研究。** 达标后还需对同一条曲线证明几乎所有 $p$ 的 $\Sha[p]=0$，并处理有限例外主部，才推出整个 $\Sha$ 有限。通常 Kummer 局部条件始终保留。
+
+本题 README 及私库 QUEUE 的多会话登记均已存在，未修改。来源目录只读；全部新研究文件只在本目录。协调 [issue #85](https://github.com/Rogerhu12/math-research-public/issues/85)，已接读同期 [#84](https://github.com/Rogerhu12/math-research-public/issues/84)。
+
+## 首件工作：文献现状（2026-12-05 台北）
+
+已先读旧会明确版本的核查，再做增量。完整原文、定理与限制写在 [文献记录](notes/literature-status-20261205.md)。
+
+- 复用并增量定位 CLS I/II、Stein–Wuthrich、Banwait 2609.08431v1、Chang–Xiao 2611.38422v1、Kim 2609.15328v2、Castella 2026-02-13 作者稿。逐素判据、有限表及有非零前件的逆定理不补无限研究素数；Kim 的 non-CM/大像条件不覆盖原曲线。Banwait Lean 的 ClassicalInputs 未提供本题实际无限素数实例。
+- 当日 arXiv 原文 2612.04472v1 的 rank-zero 前件和 2612.05177v1 的另一 CM 曲线/反圆分 2 塔不覆盖原题；未把新预印本作为未经证明的输入。
+- 核 Kriz–Nordentoft 的水平 L 函数与矩、Lee–Sun 的已刊模符号分布。R39 的惰辅助素数满足 $a_q=0$，不是要求 $a_q\equiv2\pmod p$ 的 Kato 素数；不同辅助的一次矩与同一个辅助的二次矩须区分。
+- 增量核 Hexagon、Zenodo、相关作者公开 GitHub、openai/math 目录及 Lean 清单。指定 RH 档案的五项陈述只按其复零点范围理解，本会尚未调用。所查范围未取得覆盖本题的完整证明，不据此断言不存在。
+- 已独立核 Fuchs–Hsu–Rickards–Schindler–Stange 的原文 §3.1、Proposition 3.8。它可加强 #52 R39 的同一辅助类型，使 $n_q=(q-1)/2$ 无平方因子；正在完整登记该接续。
+
+## 接续资料与分工
+
+旧六份 HANDOFF 已全文读；用户指定的后三会话 open/log 已读。旧 #14/#16/#17/#52/#53/#55 共462条评论按线程逐条接读：global 负责 #14/#16/#52，原式分支负责 #17 并核 #52，主代理负责 #53/#55。新会 93e06dda 的 HANDOFF 和 #84 正文、当前评论已读。
+
+六旧交接 blob 短标记：a091→77a99cf3，4ec5→3c212937，421b→1c4f096a，371d→3405f3e5，83a9→0454c0a4，9457→e8700a14。后三 log 为 ba61003c/e89f8cc1/82804e79。已接母题当前 HANDOFF/open；私库19份 BSD HANDOFF、路线审计 REPORT（blob 57da5ce4）相关两节均由 global 核读。R1122–R1131 等变簇结论仍保留基域未知维数，未直接给原两行上界。
+
+专职 global 持续维护 [GAPS](GAPS.md)，不分配局部推导；另两分支负责原模符号/群环公式及原文核查。三代理均显式 gpt-6.2-astra / ultra。
+
+## 本会当前工作
+
+1. #52 R37/R39 的原全奇模绝对类 $C_q$。在同一固定筛族上增加平方自由条件后，阶无界将给无限新素因子；这是一条充分分支，原 $p^j$ 非单位非零的较弱入口继续保留。
+2. 真正两辅助混合二次项的原通常 Fitting 比较。已定位需补的不本原角色 Euler 比，正在核全部整数单位与同一原符号；不把混合非零擅自变成某个单辅助 $C_q$ 非零。
+3. 对原聚合量寻找实际阶增长或非零；旧有限例子、一般模符号等分布或全部复角色非零均不自动付此项。
+
+目前无已登记的新数学结论；完整证明后逐篇写 results 并推送。未完命题见 [open](open.md)。
+
+## 实际同步与规则
+
+当前稀疏工作树：/tmp/sha-pair-053b0974/math-research-public 与 /tmp/sha-pair-053b0974/math-research。初次工作盘满；随后 private full-index 发生内存中断、执行端重置。已重建 tree-filter/cone/sparse-index 浅部分副本，两库真实 pull 均恢复，未删除其他会话数据；API 读取不记成 pull。
+
+- public_read_commit: 854e28426a58abe23a49b4f887a23b6159d0d3fa
+- private_read_commit: 09548480b8efb6a49442485ced60122be6701ebb
+- 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
+- 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
+- 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
+- 上述实际 pull 后根/题 README 差异为空；至少每小时及每次发表前实际 pull 并核规则差异。非快进立即 pull --rebase 重推，绝不 force。
+- 令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB；不提交可重算大数据。
+
