@@ -1,127 +1,25 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 131: continue two actual H040 fixed-finger 75-degree budget fields; resolve the actual H040 free-phase 45-degree boundary; read remaining thin and wide surface-peak locations; continue five real H060 half-amplitude fields with the verified stride-preserving sample cache. Reuse the newly closed H020 terminal connections.",
+  "purpose": "Extension 132: verify every original material-control column and the actual D150 40/45-degree fields, then continue the original D150 45-degree boundary with its own natural reference. Existing accepted source energies and equilibria are reused.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free-out75-K24-12phase-from-real-budget",
-      "script": "contact_H040_fixed75_last_G5_by_saved_chart_4f20805d.py",
+      "name": "D150-actual45-own-zero-face-complete-material-control-replay",
+      "script": "amplitude_D150_actual45_control_replayed_event_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed75_actual_1245_material_budget_4f20805d.json",
-        "--plan-sha256",
-        "3128634fda08a4d6c6ddb30ce27ab82d6b5fd61e9c62fc1f9d1ef7f5635d63ef",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual45_control_replayed_event_4f20805d.json",
+        "--plan-sha",
+        "de658a12be0f41bfe264c797c91b68d3f766c24eec7c087b92dda9e4aedead2b",
         "--minutes",
         "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "7500"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-free-out75-M12-actual1821-G5-budget",
-      "script": "contact_H040_fixed75_M12_saved_G5_material_descent_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed75_M12_1821_budget_4f20805d.json",
-        "--plan-sha256",
-        "8f83787feb24e612fc51a5070aa2aacf2dfd566ea660882d1d454292b7bbe509",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "7500"
-      ]
-    },
-    {
-      "name": "H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
-      "script": "amplitude_H040_outgoing45_actual_zero_face_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H040_outgoing45_actual_zero_face_4f20805d.json",
-        "--plan-sha",
-        "07d092f485e6079cacefa4178b1deba2b9a989712cea09fe730feb6c91a3d4a1",
-        "--minutes",
-        "268",
         "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles",
-      "script": "amplitude_remaining_wide_selected_surface_locations_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H_D_four_wide_fields_five_unclosed_peak_locations_4f20805d.json",
-        "--plan-sha",
-        "cef8eb021b86d4f4e8f04902802ca9dc217d78b7f52b566e76d852ca421f081b",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "H010-two-measured-full-zero-inner-face-location-only",
-      "script": "amplitude_H010_two_inner_face_material_locations_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--plan",
-        "parameters/amplitude_H010_full_zero_remaining_inner_face_locations_4f20805d.json",
-        "--plan-sha",
-        "81c41861a359bcf7221f8ceb86ffe29d0d00ffc5d12977f73c0a49d2cb4250fe",
-        "--out",
-        "{out}",
-        "--minutes",
-        "264"
-      ]
-    },
-    {
-      "name": "H060-five-actual-half-fields-measured-joint-material-strided-resume",
-      "script": "amplitude_H060_joint_half_fields_strided_continuation_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_joint_half_fields_strided_continuation_4f20805d.json",
-        "--plan-sha",
-        "7bf41dc39ff622fe3056978fb0819b30276456fb97c44d97a5ab9dfbdecd85db",
-        "--minutes",
-        "269",
-        "--max-steps",
-        "60",
-        "--resume",
-        "47335814193/1/H060-five-half-fields-from-measured-natural-cross/15864387206/d4512cc6680ecb67591b8c64f61032c8d17bb2d539870c3dbd4919314170bf09"
+        "80"
       ]
     }
   ]
