@@ -1,0 +1,13 @@
+{
+  "case": "H060-five-half-amplitude-same-field-legacy-and-canonical-material-virtual-work",
+  "run_id": 47309669649,
+  "attempt": 1,
+  "job_id": 144961564861,
+  "artifact_id": 15828664832,
+  "zip_bytes": 215375138,
+  "zip_sha256": "89e476b5600ac9d9d0a0521a8605f23acee8881bb369feb638f024dc9de4a740",
+  "source_sha": "4f577c699336f5b9d6ffafd817cc7d93b0000c7e",
+  "manifest_sha256": "febe5d1e6626ed15650abcca0daa484bf54929c87e7603d5448c4ad2cbb2aa9b",
+  "entry_sha256": "d0b23bf89779ed8702741389fd7d7876f828ce5221fa145c96a49b6dcffc1600",
+  "original_request_sha256": "978363146e01df1beabb24827898d4252d79da1e3e95cc504396a6fb8ac10729"
+}
