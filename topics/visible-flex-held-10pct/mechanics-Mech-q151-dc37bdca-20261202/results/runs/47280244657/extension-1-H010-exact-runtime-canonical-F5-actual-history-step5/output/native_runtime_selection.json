@@ -1,0 +1,19 @@
+{
+  "accepted_equilibria_repeated": 0,
+  "accepted_source_integrals_repeated": 0,
+  "entry_sha256": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+  "environment": {
+    "NPY_DISABLE_CPU_FEATURES": null,
+    "OPENBLAS_CORETYPE": null
+  },
+  "exact_frame_restored": true,
+  "grid_directory": "/home/runner/work/_temp/q151-grid/exact_runtime_00_fresh",
+  "helper_sha256": "2b91a26ddb7e027012aae5e79feed910550998810390c5fa924c1387058f3a7c",
+  "layout": "fresh",
+  "mode": 0,
+  "parameter_sha256": "1870bec8b8aa23a40dfbe3cda20b05f1d660ff781307a302e1fd038c1ff672a4",
+  "probe_file": "native_runtime/mode_00_fresh/native_runtime_probe.json",
+  "probe_sha256": "4197585bce7e057567ac32cdfc07db9f12f4b80076c618f0cefb3917d27a5fb9",
+  "returncode": 0,
+  "stderr_tail": ""
+}
