@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "path": "scripts/contact_H040_force_surface_signed_terminals_4f20805d.py",
+      "bytes": 7176,
+      "sha256": "cebd6ab87975a049ee6ef2289b69326243772bf468acbc7b965da42c702db46a"
+    },
+    {
+      "path": "scripts/contact_H040_measured_compliant_extrema_fine_pads_4f20805d.py",
+      "bytes": 12793,
+      "sha256": "10fe75a27aa4353f979c0935245b1d4234ba34e326526b9e7495ecf3f0a52cfd"
+    },
+    {
+      "path": "parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d.json",
+      "bytes": 9447,
+      "sha256": "7031fbf969a9574d560ccb840a946facb6068bb9defa3af325be115382da622e"
+    },
+    {
+      "path": "parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d_job.json",
+      "bytes": 519,
+      "sha256": "e26b499ad6b0f62606e564ca25cbb5a749e18cd6c33587e351a39fdf26e66ac2"
+    }
+  ],
+  "job": {
+    "name": "contact-H040-actual-G5-force59-and-surface89-fine-moving-pads",
+    "script": "contact_H040_measured_compliant_extrema_fine_pads_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "{task}/parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d.json",
+      "--plan-sha256",
+      "7031fbf969a9574d560ccb840a946facb6068bb9defa3af325be115382da622e",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "6500"
+    ]
+  },
+  "reconstruction": "This independent implementation consumes the two actual published G5 terminals at 47180386168; dispatch once across equivalent proposals."
+}

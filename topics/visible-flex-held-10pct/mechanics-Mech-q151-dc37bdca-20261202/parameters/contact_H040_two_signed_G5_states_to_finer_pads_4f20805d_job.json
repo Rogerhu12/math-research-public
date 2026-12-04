@@ -1,0 +1,20 @@
+{
+  "name": "contact-H040-actual-G5-force59-and-surface89-fine-moving-pads",
+  "script": "contact_H040_measured_compliant_extrema_fine_pads_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d.json",
+    "--plan-sha256",
+    "7031fbf969a9574d560ccb840a946facb6068bb9defa3af325be115382da622e",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500"
+  ]
+}
