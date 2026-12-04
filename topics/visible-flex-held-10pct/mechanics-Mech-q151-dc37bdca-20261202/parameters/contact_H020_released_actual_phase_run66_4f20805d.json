@@ -1,0 +1,36 @@
+{
+  "run": "47228614340",
+  "producer": "62c74df5680e84d51814adb2c8e6bcad26ece337",
+  "job_id": 144689474308,
+  "case": "contact-H020-actual-return-zero-K16-two-releases-and-material-slide",
+  "official_folder": "results/runs/47228614340/extension-1-contact-H020-actual-return-zero-K16-two-releases-and-material-slide",
+  "zip_sha256": "ca78e9ae8b6da15019bedc2a8275cba740311f90f47dacc6c504ad5f0eae6bb2",
+  "artifact_id": 15807640234,
+  "zip_bytes": 9804333,
+  "producer_script": "contact_H020_actual_return_zero_K16_and_release_4f20805d.py",
+  "producer_script_sha256": "39af45759cb2e841a02c1b03d2f1e0dd0b0e732711b8e88cc86a103d80df7f7e",
+  "producer_plan": "parameters/contact_H020_return_zero_K16_two_releases_and_material_slide_4f20805d.json",
+  "producer_plan_sha256": "71e60cbd076d8126a8a4e5acdb633f6f86bf3dc47fcb86aa0c09f31ab4a9fafc",
+  "files": {
+    "run.json": {
+      "bytes": 10354,
+      "sha256": "3eea909af7eb296ff212fe98dc842f9d380a046e42b380eafb48f471800f7310"
+    },
+    "output/nested_release_summary.json": {
+      "bytes": 56681,
+      "sha256": "95c176014bfee03dda824fc681b08d8ba5bc13f6bd90b862eca8bccd6f454208"
+    },
+    "output/released_K12_actual_slide.json": {
+      "bytes": 56167,
+      "sha256": "fa21c327ad264632e270d2be0bf647aaf4469df352e0fa3f32f7f13586bd4ae0"
+    },
+    "output/released_K16_actual_slide.json": {
+      "bytes": 58151,
+      "sha256": "32d30602b91babd4d60b170f8685ac2dc9eba2df87aaa7a7e1f81d7480bfd98f"
+    },
+    "output/ritz_summary.json": {
+      "bytes": 55684,
+      "sha256": "a009d75f64bf9bcad140081f26aa3845555553adbcce56d5fbc4a3c7617b17ed"
+    }
+  }
+}

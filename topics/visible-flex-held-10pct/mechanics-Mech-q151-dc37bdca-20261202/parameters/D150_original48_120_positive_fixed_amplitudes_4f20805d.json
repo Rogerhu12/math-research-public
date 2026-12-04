@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "full": {
+      "path": "results/amplitude_D150_h060_four_actual_L2_full_anchors_received_4f20805d.json",
+      "bytes": 14654,
+      "sha256": "c06ca4bde6e8f6ab1601623dd688d01c93d8473b3d2b7301282104c5997f07ca"
+    },
+    "positive": [
+      {
+        "path": "results/free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d.csv",
+        "bytes": 9620,
+        "sha256": "8d0f2deec8f719832296b15273e465346ed252be6406814afe9f1177a6675fbd"
+      },
+      {
+        "path": "results/free_shell_D150_actual_three_i4_to23_received_4f20805d.csv",
+        "bytes": 37748,
+        "sha256": "3519290ff759fe98824ce3117a7472940e3fa477d1364fab034b4c52a51e5576"
+      },
+      {
+        "path": "results/free_shell_D150_actual_a60_a90_i4_to23_received_4f20805d.csv",
+        "bytes": 25312,
+        "sha256": "11204b7b714df91b7e8590fac454e70fd0c003529613ab12cd0342e445d36cbf"
+      }
+    ],
+    "anchors": {
+      "path": "results/free_shell_actual_L2_other_thickness_anchors_4f20805d.csv",
+      "bytes": 6015,
+      "sha256": "5c6966f95aeccda3437e837457c4a665cbb69be8671d3a745828c5b8ffc5e166"
+    },
+    "comparable_H150_L2": {
+      "path": "results/H060_L2_fixed_125_4f20805d.csv",
+      "bytes": 60340,
+      "sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+    }
+  },
+  "terminal_progress": {
+    "run_id": 47224326225,
+    "job_id": 144674549375,
+    "artifact_id": 15805334863,
+    "receipt": "results/D150_five_terminal_connections_first_budget_received_4f20805d.json",
+    "receipt_sha256": "65b07a1efb0a9f14c7aefbccdeab8c2086061f1829a71e36771178c2b98a9aa9",
+    "new_qualified_G5_terminal_states": 0
+  }
+}

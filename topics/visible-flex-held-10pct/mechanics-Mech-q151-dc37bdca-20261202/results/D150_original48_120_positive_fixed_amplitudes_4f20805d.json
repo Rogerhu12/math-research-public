@@ -1,0 +1,164 @@
+{
+  "sources": {
+    "sources": {
+      "full": {
+        "path": "results/amplitude_D150_h060_four_actual_L2_full_anchors_received_4f20805d.json",
+        "bytes": 14654,
+        "sha256": "c06ca4bde6e8f6ab1601623dd688d01c93d8473b3d2b7301282104c5997f07ca"
+      },
+      "positive": [
+        {
+          "path": "results/free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d.csv",
+          "bytes": 9620,
+          "sha256": "8d0f2deec8f719832296b15273e465346ed252be6406814afe9f1177a6675fbd"
+        },
+        {
+          "path": "results/free_shell_D150_actual_three_i4_to23_received_4f20805d.csv",
+          "bytes": 37748,
+          "sha256": "3519290ff759fe98824ce3117a7472940e3fa477d1364fab034b4c52a51e5576"
+        },
+        {
+          "path": "results/free_shell_D150_actual_a60_a90_i4_to23_received_4f20805d.csv",
+          "bytes": 25312,
+          "sha256": "11204b7b714df91b7e8590fac454e70fd0c003529613ab12cd0342e445d36cbf"
+        }
+      ],
+      "anchors": {
+        "path": "results/free_shell_actual_L2_other_thickness_anchors_4f20805d.csv",
+        "bytes": 6015,
+        "sha256": "5c6966f95aeccda3437e837457c4a665cbb69be8671d3a745828c5b8ffc5e166"
+      },
+      "comparable_H150_L2": {
+        "path": "results/H060_L2_fixed_125_4f20805d.csv",
+        "bytes": 60340,
+        "sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+      }
+    },
+    "terminal_progress": {
+      "run_id": 47224326225,
+      "job_id": 144674549375,
+      "artifact_id": 15805334863,
+      "receipt": "results/D150_five_terminal_connections_first_budget_received_4f20805d.json",
+      "receipt_sha256": "65b07a1efb0a9f14c7aefbccdeab8c2086061f1829a71e36771178c2b98a9aa9",
+      "new_qualified_G5_terminal_states": 0
+    }
+  },
+  "body": "D150",
+  "h_mm": 0.6,
+  "C0_mm": 7.422533934205774,
+  "full_counts": 120,
+  "positive_amplitude_controls": 120,
+  "terminal_controls_measured": 0,
+  "separate_reference_zero_J": 0.043307983444184364,
+  "separate_reference_zero_Um_J": 0.0015851589564673278,
+  "separate_reference_zero_Ub_J": 0.04172282448771704,
+  "by_angle": {
+    "0": {
+      "represented_controls": 24,
+      "source_stationary_controls": 24,
+      "terminal_connected_to_reference_zero": null,
+      "terminal_RMS_fraction_of_last_step": null,
+      "maximum_sampled_increase_above_full_J": 0.040120937973036876,
+      "highest_sample_index": 23,
+      "lowest_sample_index": 0,
+      "lowest_sampled_energy_J": 0,
+      "internal_sampled_turns": [],
+      "internal_reaction_sign_brackets": [],
+      "fully_classified_interior_saddle_barrier_J": null,
+      "adjacent_displacement_spaces_verified": false
+    },
+    "30": {
+      "represented_controls": 24,
+      "source_stationary_controls": 24,
+      "terminal_connected_to_reference_zero": null,
+      "terminal_RMS_fraction_of_last_step": null,
+      "maximum_sampled_increase_above_full_J": 0,
+      "highest_sample_index": 0,
+      "lowest_sample_index": 12,
+      "lowest_sampled_energy_J": 0.03368850343845748,
+      "internal_sampled_turns": [
+        {
+          "index": 12,
+          "C_over_C0": 0.5,
+          "U_J": 0.03368850343845748,
+          "sampled_kind": "minimum"
+        }
+      ],
+      "internal_reaction_sign_brackets": [
+        {
+          "before": 12,
+          "after": 13,
+          "radial_forces_N": [
+            0.2093480772187192,
+            -0.28802795932865866
+          ]
+        }
+      ],
+      "fully_classified_interior_saddle_barrier_J": null,
+      "adjacent_displacement_spaces_verified": false
+    },
+    "45": {
+      "represented_controls": 24,
+      "source_stationary_controls": 24,
+      "terminal_connected_to_reference_zero": null,
+      "terminal_RMS_fraction_of_last_step": null,
+      "maximum_sampled_increase_above_full_J": 0,
+      "highest_sample_index": 0,
+      "lowest_sample_index": 23,
+      "lowest_sampled_energy_J": 0.04337786635837576,
+      "internal_sampled_turns": [],
+      "internal_reaction_sign_brackets": [],
+      "fully_classified_interior_saddle_barrier_J": null,
+      "adjacent_displacement_spaces_verified": false
+    },
+    "60": {
+      "represented_controls": 24,
+      "source_stationary_controls": 24,
+      "terminal_connected_to_reference_zero": null,
+      "terminal_RMS_fraction_of_last_step": null,
+      "maximum_sampled_increase_above_full_J": 0,
+      "highest_sample_index": 0,
+      "lowest_sample_index": 23,
+      "lowest_sampled_energy_J": 0.04499370057363937,
+      "internal_sampled_turns": [],
+      "internal_reaction_sign_brackets": [],
+      "fully_classified_interior_saddle_barrier_J": null,
+      "adjacent_displacement_spaces_verified": false
+    },
+    "90": {
+      "represented_controls": 24,
+      "source_stationary_controls": 24,
+      "terminal_connected_to_reference_zero": null,
+      "terminal_RMS_fraction_of_last_step": null,
+      "maximum_sampled_increase_above_full_J": 0,
+      "highest_sample_index": 0,
+      "lowest_sample_index": 23,
+      "lowest_sampled_energy_J": 0.046601330804574334,
+      "internal_sampled_turns": [],
+      "internal_reaction_sign_brackets": [],
+      "fully_classified_interior_saddle_barrier_J": null,
+      "adjacent_displacement_spaces_verified": false
+    }
+  },
+  "free_30_low_well_to_separate_signed_zero_rise_J": 0.009632992389986543,
+  "low_well_C_mm": 3.5819647692416723,
+  "low_well_reference_x_sha256": "3c4eca09312ce5c21d59058221170ccac88515d95c25110379af1cf87f6344a9",
+  "zero_reference_x_sha256": "d12cf15c89a1792a0e94a43cb3ed48817cbafc5f2b123fa34ea6bf589110f895",
+  "same_control_shape_scaling": {
+    "scale": 0.8268001397202,
+    "same_h_mm": 0.6,
+    "nonzero_controls": 119,
+    "relative_energy_excess_H_to_D": [
+      0.0024084386467739805,
+      0.004130742228433126
+    ],
+    "relative_energy_excess_D_to_H": [
+      0.0030831447206369766,
+      0.005244441285578771
+    ]
+  },
+  "material_grid": "48-ring original controls, L2 meridian, M5, F15; fixed-field G5/128 result",
+  "new_equilibria": 0,
+  "new_source_integrals": 0,
+  "csv_sha256": "e0c13aca19674a87d66bb5e06664ae4450c1f51969e282c9fa24e4e67b9de235"
+}

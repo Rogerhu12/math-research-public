@@ -1,0 +1,53 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Measure the first downhill material-phase seed of an actual polar-released held shell and continue the five existing D150 zero-amplitude terminal connections.",
+  "source_parameters": [
+    "parameters/contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.json",
+    "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H020-released-pole-K16-actual-downhill-material-slide",
+      "script": "contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.json",
+        "--plan-sha256",
+        "c58c21bf9016d0b0d48837e6a76777dd1afeb0f8910ab823a46b06fde6a9ade1",
+        "--minutes",
+        "265",
+        "--kernel-cache-mib",
+        "3500"
+      ]
+    },
+    {
+      "name": "D150-original48-five-terminal-connections-from-actual-a45-step13",
+      "script": "amplitude_D150_zero_connections_with_positive_curve_figure_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json",
+        "--plan-sha",
+        "76aa14d7af050d1f2000ae79a67a051fe418011ee75762ab396eeda609fea148",
+        "--minutes",
+        "266",
+        "--max-steps",
+        "110",
+        "--stream",
+        "--resume",
+        "47224326225/1/D150-original48-five-actual-i23-meet-common-zero/15805334863/76de30723c4163208890827a3e58bd2655e8ab1b418970ef56c005b33ecb4984"
+      ]
+    }
+  ]
+}

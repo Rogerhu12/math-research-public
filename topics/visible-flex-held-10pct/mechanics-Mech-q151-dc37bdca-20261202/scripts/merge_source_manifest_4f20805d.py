@@ -132,6 +132,8 @@ RECEIPTS = (
      ('batch71_H040_soft_K24_M12_measured', 'batch71_H080_fixed_sync_K16_same310', 'batch71_H020_five_measured_positive_suffixes', 'batch71_H010_H020_unread_G5_angles', 'batch71_registered_requests')),
     ('extension_progress78_shared_wall_angular_space_and_soft_hand_4f20805d.json', '8f95fcd9f1fd4215c9d46ac08a15db3568f128b5b1f02c8a5b56e4dd229f4724',
      ('batch72_H040_M16_same_fine_pad', 'batch72_K81_M5_h005_source_orbit', 'batch72_K65_M7_h005_angular_space', 'batch72_K65_M7_h005_source_orbit', 'batch72_registered_requests')),
+    ('extension_progress79_released_material_phase_and_D150_positive_curves_4f20805d.json', 'aa4eab70d3faaed69ec8be3d7be657fbed733ec036fa732dde435f702771b755',
+     ('batch73_H020_release_and_admissible_material_phase', 'batch73_D150_measured_positive_amplitude_curves', 'batch73_D150_actual_zero_end_resume', 'batch73_other_thickness_material_coordinates', 'batch73_registered_requests')),
 )
 
 

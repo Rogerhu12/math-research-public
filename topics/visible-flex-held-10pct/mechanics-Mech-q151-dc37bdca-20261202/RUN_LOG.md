@@ -566,3 +566,9 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 第71批源 `31a1f9035bc12b1b378ad34511b774dc632c1eb8` 经PR78合为 `79add72bc3f591c7c4cc551df2fb2110837a473b`，Actions #77 [run 47260661804](https://github.com/Rogerhu12/math-research-public/actions/runs/47260661804)。本批三项依次为H150/.4 mm软指K24/M12→16、.005 mm K81/M5单鞍的三个未过峰、.005 mm K65/M7实井鞍的一阶角积分。两件薄壁实收从签名小件逐字重建。冻结请求2243 B，SHA256 `f81ad3d27e3bd1b769e751cc27218e9da71e510d9042f382db7d18dd637a4905`。[三项请求](parameters/extension_jobs_4f20805d_batch72.json)。
 
 03:40 UTC本机终端握手仍返回HTTP 502。规则刷新第4次在本会话作业144794080836完成，公库03:26:48 UTC、私库03:33:10 UTC实际拉取；两根README仍为公b9484a5与私f91824a。[双库真实回执](results/runs/46952928086/extension-4-rules-refresh/output/rules.json)。
+
+### 2026-12-04 11:58（Asia/Taipei） 第73批，返零松手的可行滑动与D150定幅末段
+
+第72批源 `3ca43d2268df4e804303b9773ad54ce205cd5cd2` 经PR79合为 `424e85e6bb714c12861dae4b117ec92898f8f8f2`，Actions #78 [run 47261821872](https://github.com/Rogerhu12/math-research-public/actions/runs/47261821872)。从五份原文件重建.2 mm固定指距返零后的两种释放及K12/K16材料滑动。D150/.6的120个实正幅态、五条曲线与独立零幅参考已复现；零端没有新增合格G5输出。本批两项请求先从0.2 mm返零松极实场沿已见降能方向寻找一维种子，再从D150原0°、30°两处第38步及45°第13步接续五条零端。末段上传可独立附实测正幅曲线PNG。H150各厚度的相位入口先保存源码，尚无独立请求。请求1833 B，SHA256 `40c7b8f1920758464337aacd02a8dd7d7490c8896afd18208c484f8606328a96`。[本批冻结请求](parameters/extension_jobs_4f20805d_batch73.json)。
+
+03:55 UTC核公共主树d0f038be的c813950b十个notes和四个results，与前次ca222279的同名Git对象一致。本机工作目录取根仍返回HTTP 502。规则刷新最近一次实际公库03:26:48 UTC、私库03:33:10 UTC拉取成功，根README仍为b9484a5及f91824a。[双库实际记录](results/runs/46952928086/extension-4-rules-refresh/output/rules.json)。
