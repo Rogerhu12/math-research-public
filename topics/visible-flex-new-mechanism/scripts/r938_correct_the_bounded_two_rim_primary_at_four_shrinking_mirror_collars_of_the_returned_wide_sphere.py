@@ -26,6 +26,14 @@ def main():
         return prior.old.checked(args.input/group,cfg[group][key])
     save()
     try:
+        stopped=json.loads(file('failed','summary').read_bytes())
+        if (stopped['status']!='partial' or stopped.get('new_complete_maps')!=[] or
+            stopped['exception']!="ArithmeticError('Nonfinite interval for a physical control radius')" or
+            stopped['parent']!=cfg['hard']['field'] or stopped['registered_original_turn_state']!=cfg['winner']['field']):
+            raise ValueError('Different previously stopped control-circle evaluation')
+        d['restored_zero_map_run']=cfg['failed']['run']
+        d['first_control_bounds_complete']=False
+        save()
         paid=json.loads(file('winner','summary').read_bytes());base=json.loads(file('parent','summary').read_bytes())
         if (paid['status']!='complete' or paid['field']!=cfg['winner']['field'] or
             paid['old_registered_state']!=base['parent_state'] or paid['rational_curve_radius']['passed'] or
@@ -127,7 +135,11 @@ def main():
         choices=[];rows=[]
         for j,(width,ramp) in enumerate(cfg['whitney']['charts']):
             opt=dict(op,**cfg['whitney']['base'],angular_width=width,corner_radius=ramp)
-            W=whit.Primary(Z,left,anchor,opt);rows.append(W)
+            W=whit.Primary(Z,left,anchor,opt,rows[0] if rows else None);rows.append(W)
+            if j==0:
+                d['first_control_bounds_complete']=True
+                d['shared_control_circle_certificate']=W.chart_certificate
+                save()
             row=assess(W,j,cfg['whitney']['layouts'][0]);row.update(angular_width=width,corner_radius=ramp)
             d['new_complete_maps'].append(row);save()
             mid=row['bounded_middle'];k=mid['curvature'];err=mid['fixed_g'];ph=mid['ordered_phase']
@@ -137,7 +149,7 @@ def main():
         final=assess(rows[j],len(choices),cfg['whitney']['layouts'][1]);final.update(source_chart=j)
         d['new_complete_maps'].append(final)
         d.update(status='complete',selected_working_chart=j,coarse_selection_score=score,
-            scope='One canonical rational knot-and-weight two-rim primary and its six dyadic Fourier boundary traces. The 3/2/1 vanishing orders for the mirror differences give a C2 map on both closed collars. Frozen mathematical turning integrals are sampled by one radial Hermite representation, the finite primary fits its own three traces, and analytic donor differences remain distinct. Individual base control norms have rigorous Arb enclosures. The fully corrected field is read before and after its global radius compression. Complete spatial Gram, phase, curvature, normal and seam values are finite checks. The positive shared metric is the same fd36893 definition throughout.')
+            scope='One canonical rational knot-and-weight two-rim primary and its six dyadic Fourier boundary traces. The 3/2/1 vanishing orders for the mirror differences give a C2 map on both closed collars. Frozen mathematical turning integrals are sampled by one radial Hermite representation, the finite primary fits its own three traces, and analytic donor differences remain distinct. The canonical and binary64-weight control norms both have rigorous direct Fourier enclosures, evaluated once for the common base. The fully corrected field is read before and after its global radius compression. Complete spatial Gram, phase, curvature, normal and seam values are finite checks. The positive shared metric is the same fd36893 definition throughout.')
         save()
     except Exception as exc:
         d.update(status='partial',exception=repr(exc),traceback=traceback.format_exc());save();raise
