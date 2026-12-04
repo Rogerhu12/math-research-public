@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-04 R1273 全物料、全相位度量缺陷与空间修正下界
+
+原式 (5) 的真实完整光滑圆管族已单列为新比较输入。[参数](computations/all-phases-of-the-registered-thick-helix-torus-and-its-required-spatial-correction-20261204.json)固定 $b=1/4,\rho=.345$ 与原 §4 全相位；[脚本](scripts/r938_enclose_every_material_phase_of_the_thick_helix_torus_and_the_world_displacement_needed_to_correct_its_metric.py)用 32768 格有向扭率积分、解析消去每条圆上的物料角，再分支覆盖经度和时间，给唯一欠账的整域相对谱误上、下界。终相另以原度量的真实平行法向短路、相应世界弦和全一阶角谐尾包检验改变实体的最低空间成本。零旧极盘或 U 求解、零重复 R1273 Cauchy 演化。
+
 ## 2026-12-04 负曲率 Smyth 对偶极盘的首次整域复算
 
 已登记[新脚本](scripts/r938_transfer_the_certified_positive_smyth_disk_to_its_complete_negative_polar_dual.py)与[参数](computations/complete-negative-smyth-polar-dual-from-the-certified-native-disk-20261204.json)。从官方 47357240311 的同一真整数位置和法向中心云作精确有理线性变换，生成另一张穿至正则极的严格负曲率盘。四种高度、两种受盘轴位、四种内心半径的有向全盘直径/覆盖区间，以及一次无镜早延伸门同时读取。此前的极盘积分、负领解、连接整面评估均为零次。其余自由环与全域同一度量独立待解。
