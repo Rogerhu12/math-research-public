@@ -1,15 +1,13 @@
-"""Restore the original optimizer progress files for older finished fields."""
+"""Restore original optimizer progress and first-level contact cycle records."""
 import csv
 import hashlib
-import io
 from pathlib import Path
 import tarfile
 import tempfile
 
 
-def restore(base):
+def restore(base, prefix="completed_original_optimizer_diagnostics_4f20805d", member_name="progress.json"):
     folder = base / "results/source_receipts"
-    prefix = "completed_original_optimizer_diagnostics_4f20805d"
     with (folder / (prefix + ".csv")).open() as source:
         records = {r["path"]:r for r in csv.DictReader(source)}
     with tarfile.open(folder / (prefix + ".tar.gz"), "r:gz") as archive:
@@ -18,7 +16,7 @@ def restore(base):
             key = member.name
             path = Path(key)
             if (key not in records or key in seen or not member.isfile() or path.is_absolute() or ".." in path.parts
-                    or path.parts[:2] != ("results", "runs") or path.name != "progress.json"):
+                    or path.parts[:2] != ("results", "runs") or path.name != member_name):
                 raise ValueError("Unexpected optimizer diagnostic member")
             target = base / path
             if target.parent.resolve() != base.resolve() / path.parent or target.is_symlink():
@@ -43,4 +41,7 @@ def restore(base):
 
 
 if __name__ == "__main__":
-    print("Original completed optimizer diagnostics:", restore(Path(__file__).resolve().parents[1]))
+    base = Path(__file__).resolve().parents[1]
+    print("Original completed optimizer diagnostics:", restore(base))
+    print("Original first-level contact cycles:",
+          restore(base, "contact_first_level_original_cycles_4f20805d", "cycle.json"))
