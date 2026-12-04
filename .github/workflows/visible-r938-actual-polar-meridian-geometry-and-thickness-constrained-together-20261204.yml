@@ -67,7 +67,7 @@ jobs:
                       data=z.read(member);assert len(data)==rec['bytes'] and hashlib.sha256(data).hexdigest()==rec['sha256']
                       (dest/name).write_bytes(data)
           PY
-      - name: Measure the complete polar surfaces and both oriented normal ball families
+      - name: Solve the eight end equations with the meridian shape, diameter and ordered-ball bounds
         run: |
           python - <<'PY'
           import hashlib,json,os,runpy,sys,time,traceback
