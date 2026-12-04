@@ -1,0 +1,10 @@
+{
+  "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+  "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+  "execution_entry_sha256": "75c080c46017802e3a2b2a26b9115334d219317f8af8ad70807ed514b2ea0fa0",
+  "execution_parameter_sha256": "6d13682ca60d63514d741e1232dedc432a91e59d4e28bcaf0893a3db7f1aa501",
+  "full_deformed_stability_not_inferred_from_numeric_inverse": true,
+  "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+  "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+  "original_line_search_BFGS_constraints_and_gates_unchanged": true
+}

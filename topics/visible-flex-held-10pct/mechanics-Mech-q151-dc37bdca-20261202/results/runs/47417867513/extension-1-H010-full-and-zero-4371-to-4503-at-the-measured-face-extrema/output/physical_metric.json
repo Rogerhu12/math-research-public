@@ -1,0 +1,60 @@
+{
+  "extended": {
+    "complete_action_relative": {
+      "direct": 7.801625847485379e-16
+    },
+    "component_sha256": {
+      "direct": "3fa93208da8a6f3771ec746a0f56049a4d12db53be82f49754c2588fcea4e245"
+    },
+    "exact_old_matrix_sha256": {
+      "direct": "7262874487883786c9cae157ca8874cdbc7fba1aafa95e5f4eb88d856ef1e00a"
+    },
+    "maximum_block_action_relative": {
+      "direct": 1.0743509809464166e-15
+    },
+    "natural_reference_only": true,
+    "new_columns": 132,
+    "old_dimension": 4371,
+    "restored_blocks": 0,
+    "source_blocks": 328,
+    "source_rule": {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "nodes": 48,
+          "panels": 16,
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699,
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 2565,
+          "panels": 855,
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445,
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+        }
+      },
+      "cap_panels": 16,
+      "nt": 128,
+      "order": 3,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    }
+  },
+  "natural_reference_only": true,
+  "parent_metric_producer": {
+    "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+    "manifest_sha256": "93c9bf1fddd88a0ec3b900918e48c9bf193074a3a4d6adf16d6efa7230b84ef0",
+    "producer": "47398789644/1/H010-two-actual-4239-inner-shoulder-fields-4371/15878565961/1d8dbbd35b3d656e2685c6c79d85b8b556d1033bd2a753ddca3e1e7e2412c51e",
+    "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49"
+  },
+  "reference": "c98db93fad1eeda9df29846597a86fb3212763ecbbca9648d84b7f254ec00d9c",
+  "refined_from_accepted_fields": true
+}
