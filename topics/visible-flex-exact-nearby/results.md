@@ -97,3 +97,5 @@
 - [R387. 小斜率下真实有界曲率平停肩与完整物理接缝首项](results/R387-bounded-curvature-planar-stop-and-its-complete-small-slope-seam.md)：入口斜率η、厚度η/k的完整退化能量收缩给真平终肩和全空间周期；同物理角的接缝为h₀+η∂θ[(h₀²/d+λ₀−1)/c₀]+O(η²)，极限曲率可降至原归一周向峰。完整函数归零和全闭几何仍待。
 
 - [R388. 十五百分点真三角输入的全角负体与完整抛物边圈](results/R388-full-finite-triangular-negative-development.md)：同H=.30、λ=.15、e=0的真全非线性特征矩形和线性简并梯度恒等式，使原metric到x=.79全角存在、嵌入，4000格精确Fraction核曲率<3.2、长度<.405与圆弧足损>.504；随后改metric短肩真到simple根。保原零K腰及R385插柱条件，但全正帽/闭tube未付。
+
+- [R389. 真实混合曲率与过半正帽的完整比较](results/R389-physical-mixed-row-comparison-and-quarter-period-on-a-positive-overlap.md)：同一严格正重叠环的全M内行及外P≥4 C̃给整张量相等或严格同号C差；真实扇区变幅V<acos(1/3)、正帽极点和quarter period排除后一项，不再另付轴标量。仍须真正构造这两个函数的匹配并保原根M/空间周期，非闭帽存在。
