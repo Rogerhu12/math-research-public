@@ -1,0 +1,21 @@
+{
+  "directory": "results/runs/47377566574/extension-1-fold-a90-K65-M9-measured-material-center-G3-full-section-resume",
+  "job_id": 145196713707,
+  "producer": "47377566574/1/fold-a90-K65-M9-measured-material-center-G3-full-section-resume/15890595379/350153195cae8a1833c58e65617d194045422667200604a48ba1c51ac39f6567",
+  "source_sha": "ddf2bcc5393eb1f055bf5acc6006cc83836a09b3",
+  "entry_sha256": "504b61c463cdb8d949e86e3458893c979f54dd89f79d3b3951922d403e1d1138",
+  "manifest_git_blob_sha1": "49f46f169f398beff17c27d09d3c18f2ab54913e",
+  "physical_plan_sha256": "97deaef81502e6efb9da1dba47fa3415cd0b77b6568f42278f4efa84cde22d4c",
+  "previous_producer": "47325759696/1/fold-a90-original64-actual-M9-center-in-registered-material-space/15859013046/10b85bf4ccfcdee63bfe789e058b9991c2e14559c3ace3ec8d13ab8db7b361c7",
+  "previous_checkpoint_x_sha256": "be81a0502055b7d7bb5c342039d7d58a9bb96e937e440e9dcf9396c179884a75",
+  "members": {
+    "G3/progress.json": "3b57a875f23e5f1cdeae0d56a54f72927c270c7774c90f130b470cbf150aeccb",
+    "G3/states/blocks/full_section/index.json": "b68193c67b29be27cfc52e66bae14ea549e881d3f1e9efd40c52143e4ce1975f",
+    "G3/states/blocks/directional_derivatives/index.json": "7f73902e3e4b8b3cc7abc93d0c28d4ba547cfd17733cc32a7719b4dc54cae5be",
+    "G3/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json": "9e6ebfbfd6b4d80a6bb28cf68a0439ac62a86830e09dd073d66881c793c38757",
+    "continuation_identity.json": "d2c72873e2fddd6eff28252f103cb1806ea7bf18b6113a127f04529859231e90",
+    "incomplete.json": "c2bbd164b5101c69409d3550d05a3e05daeb0e4b3f6d17246f4684374b0aa982"
+  },
+  "manifest_sha256": "cbd468d7c9c144e37196e828beb098b4d76b9e130480c3d5025de69bc68af9e9",
+  "manifest_bytes": 105224
+}

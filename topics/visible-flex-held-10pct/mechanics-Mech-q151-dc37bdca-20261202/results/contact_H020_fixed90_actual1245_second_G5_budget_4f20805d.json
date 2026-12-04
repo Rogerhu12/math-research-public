@@ -1,0 +1,192 @@
+{
+  "scope": "Time-limited secant continuation in the original augmented physical chart. Both recorded states are iteration values. The complete allowed residual still exceeds the existing stationarity tolerance.",
+  "source": {
+    "run": "47379568345",
+    "case": "contact-H020-fixed-out90-K24-12phase-from-actual-G5-budget",
+    "source_sha": "693d4dcb2fe9b03949053795b2c128255c7e0a2f",
+    "job_id": 145203781541,
+    "receipt_path": "results/runs/47379568345/extension-1-contact-H020-fixed-out90-K24-12phase-from-actual-G5-budget/run.json",
+    "receipt_sha256": "2d79a54f575cfacb97f34140782f51416a3779453affd249869aa3c2f0c89b08",
+    "artifact_id": 15891202074,
+    "zip_sha256": "be00da709f82daa67b809bde770686efc5a8dc08524f566a8ad9a6f57e11ac41",
+    "zip_bytes": 376816,
+    "producer_solver_step": "failure",
+    "producer_sha256": "83573a262f4f7e0ac45306a7802c85efa84d45cf131216424f48314bf8bb4f66"
+  },
+  "force_definition": "finger_N records each fixed fingertip opening reaction. The upper and lower end torques are reported in N m; the lower end is yaw-free. The pressure scalar integral and the resultant vector magnitude are distinct contact observables.",
+  "history": {
+    "h_mm": 0.2,
+    "gap": "fixed",
+    "end": "free",
+    "theta_deg": 90,
+    "history": "increasing",
+    "index": 18,
+    "K": 24,
+    "M": 8,
+    "phase": "original F15 + twelve direct material functions",
+    "physical_shell": 1251,
+    "allowed_shell": 1245,
+    "real_finger_springs": 0,
+    "penalty": 256,
+    "finger_rule": [
+      96,
+      3072
+    ],
+    "source": "g5t512",
+    "common_faces": [
+      48,
+      512
+    ]
+  },
+  "previous": {
+    "projected_inf": 4.529218287178667,
+    "projected_l2": 8.748653734597129,
+    "membrane_J": 0.00018675500282709168,
+    "bending_J": 0.006936873278950176,
+    "shell_J": 0.007123628281777268,
+    "contact_J": 0.0000015116526270272387,
+    "finger_J": 0,
+    "total_potential_J": 0.007125139934404295,
+    "finger_N": [
+      0.3419442818187544,
+      0.3419442818194342
+    ],
+    "finger_travel_mm": [
+      0,
+      0
+    ],
+    "drive_torque_Nm": 0.008269379207192049,
+    "upper_drive_torque_Nm": 0.008269379207192049,
+    "lower_drive_torque_Nm": 0,
+    "amplitude_ratio": 1.2872799897151794,
+    "C_over_C0": -0.7662677723846313,
+    "projected_C_mm": -6.879001136569302,
+    "projected_S_mm": -9.285839621357825,
+    "proper_pose": true,
+    "constraint_residual": 6.4675776670006235e-15,
+    "x_sha256": "00696100a2c25827f3bf81c4840f63e77e20fb9c27415b1754f4e047f63fdad8",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator_identity": "cc5cb848fd6fb3c740028038ef674d2f6c7f1b2b68d35bc6eb2e949b352e525f"
+  },
+  "last": {
+    "projected_inf": 2.725213721654681,
+    "projected_l2": 4.736743853061111,
+    "membrane_J": 0.00018001933645663438,
+    "bending_J": 0.006933511874121,
+    "shell_J": 0.007113531210577635,
+    "contact_J": 0.0000028215446996805516,
+    "finger_J": 0,
+    "total_potential_J": 0.007116352755277317,
+    "finger_N": [
+      0.5156274107857212,
+      0.5156273543010998
+    ],
+    "finger_travel_mm": [
+      0,
+      0
+    ],
+    "drive_torque_Nm": 0.012475252634301288,
+    "upper_drive_torque_Nm": 0.012475252634301288,
+    "lower_drive_torque_Nm": 0,
+    "amplitude_ratio": 1.2866935912727673,
+    "C_over_C0": -0.7658804590474474,
+    "projected_C_mm": -6.875524115894917,
+    "projected_S_mm": -9.281864004974844,
+    "proper_pose": true,
+    "constraint_residual": 6.372281378236831e-15,
+    "x_sha256": "b05d6cad99927820ba2c988753c89f2c22e0061bf7bfada04521a989fb4422d2",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator_identity": "cc5cb848fd6fb3c740028038ef674d2f6c7f1b2b68d35bc6eb2e949b352e525f"
+  },
+  "stationarity_tolerance": 0.00002,
+  "stationary": false,
+  "phase_work": {
+    "new_direction_inf_at_original_parent": 0.8154263845601755,
+    "restored_tiles": 2218,
+    "recomputed_tiles": 0
+  },
+  "failure_type": "TimeoutError",
+  "failure_message": "The accepted physical field and completed material work are retained",
+  "endpoint_path": "field/states/b807bdb3d34e3c70e736bbf44a56f54741095cfd1119d2aa337ef599b430615c.npz",
+  "accepted_source_gradient_raw_sha256": "17c08ed91afcb0696653c2550be1a29c44f7838e4f99f568e6f3974d9813af1c",
+  "member_receipts": {
+    "failure_small.json": {
+      "bytes": 3101,
+      "sha256": "51759fab17f51a8e3036d1c83da5fe394f11da5bc370acc61f52cd37524f7b56"
+    },
+    "accepted_source_continuation.json": {
+      "bytes": 6448,
+      "sha256": "a656ce8032970695863276c24d7951bd9df8d36997b90332b493c24fb38654c0"
+    },
+    "field/progress.json": {
+      "bytes": 11659,
+      "sha256": "8ef8030fa6062841b11bd7c488d365e549572d2ca0e538a729ed2afabc989d53"
+    },
+    "field/states/b807bdb3d34e3c70e736bbf44a56f54741095cfd1119d2aa337ef599b430615c.npz": {
+      "bytes": 15568,
+      "npy_raw_payload_sha256": {
+        "d.npy": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "metadata.npy": "14645a86c99b403eca16bfad22d0678995d2d8c74ad218557903265dfd34ab67",
+        "x.npy": "b05d6cad99927820ba2c988753c89f2c22e0061bf7bfada04521a989fb4422d2"
+      },
+      "sha256": "b807bdb3d34e3c70e736bbf44a56f54741095cfd1119d2aa337ef599b430615c"
+    },
+    "field/optimizer_b05d6cad99927820ba2c988753c89f2c22e0061bf7bfada04521a989fb4422d2_374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb.npz": {
+      "bytes": 89499,
+      "npy_raw_payload_sha256": {
+        "gradient_changes.npy": "ad85e2734a2c81ab9617126ae5b7d404e8b7c5cde47e3eb209db2b7cc8336c13",
+        "metadata.npy": "a1095cc71a7cc5894b845569697864f9ff62fd04e08b3dafe642945ef5d9ca04",
+        "shell_gradient.npy": "17c08ed91afcb0696653c2550be1a29c44f7838e4f99f568e6f3974d9813af1c",
+        "steps.npy": "37261883bff6870c1752d1ba68a3c8ed93e61bd4a0fd2f0284f9a5a04ee67dfe"
+      },
+      "sha256": "b815d47187b3e63d5b82b73a843fc3dc94bf361727efe235f50b7bd3431047b9"
+    },
+    "material_work.npz": {
+      "bytes": 3721,
+      "npy_raw_payload_sha256": {
+        "metadata.npy": "1d7fd355421af7117aa6165b10edefd841e57531c12e91076c98b5ada05c8194",
+        "totals.npy": "6186820a194148bb0af9003526cc2fcbf73165bd71368294c4ad9e426c46046f"
+      },
+      "sha256": "01c7ee5cb5e5fddd7ae89d4252242a768b96d8823c1ec1506d5b5263905aaa6f"
+    },
+    "phase_frame.json": {
+      "bytes": 6340,
+      "sha256": "5584fca71920cd214e5fde3a2997581e65f19bb581ca1c38be6dd1ab790edd77"
+    },
+    "same_field.json": {
+      "bytes": 21037,
+      "sha256": "8480d5b1edb7bc7859c2a323d620aa6a4dc1338ab2d0eb048a378bc60d8224bf"
+    },
+    "field/optimizer_events.jsonl": {
+      "bytes": 3679,
+      "sha256": "fe54531134c45d31b521658cfc78d618a9b818bc534223266ec4774f1715f580"
+    }
+  },
+  "actual_terminal_faces": null,
+  "actual_terminal_spectrum": null,
+  "binary_replay": {
+    "verified_zip_sha256": "be00da709f82daa67b809bde770686efc5a8dc08524f566a8ad9a6f57e11ac41",
+    "physical_shell_shape": [
+      1251
+    ],
+    "finger_travel_vector_mm": [
+      0,
+      0
+    ],
+    "saved_shell_gradient_shape": [
+      1251
+    ],
+    "saved_secant_steps_shape": [
+      4,
+      1245
+    ],
+    "saved_secant_differences_shape": [
+      4,
+      1245
+    ],
+    "saved_search_radius": 1,
+    "saved_shell_energy_Nmm": 7.113531210577635,
+    "method": "The two saved NPZ members were opened with allow_pickle=False. Each shell state, displacement, material gradient, secant steps and gradient changes matched its raw SHA256 and the captured operator owner.",
+    "optimizer_events": "The official run manifest lists the old JSONL diagnostics; its ZIP omits field/optimizer_events.jsonl. Continuation uses the signed physical endpoint and material derivative."
+  }
+}

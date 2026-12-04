@@ -21564,6 +21564,12 @@
       "provenance_file": "results/source_receipts/public_batch_147_archived_cycles_and_production_gauss_4f20805d.json",
       "provenance_sha256": "1db8716073d2905f70b3903606ddde1dffe343581a18e2b0f1fc6c43b8bc7052",
       "provenance_bytes": 10968
+    },
+    "measured_H060_finer_fingertip_635_Newton_and_actual_rules_18_148": {
+      "request_sha256": "b43402d4fc35a755f2d4922daf56a31c50a9e51cd791719643660e5cf28ec2d8",
+      "provenance_file": "results/source_receipts/public_batch_148_inputs_4f20805d.json",
+      "provenance_sha256": "c67748c41dae1c0d771734435ef7021e7e78f0d660216c58dba466562afc8ac3",
+      "provenance_bytes": 3576
     }
   }
 }
