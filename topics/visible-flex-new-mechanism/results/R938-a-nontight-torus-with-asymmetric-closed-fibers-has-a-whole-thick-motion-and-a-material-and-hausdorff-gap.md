@@ -62,4 +62,15 @@ At $q=0,v=\pi$ its longitudinal squared length changes by the factor
 $$
 \left({1.04+\rho(1+e)/\ell\over1+\rho(-1+e)/\ell}\right)^2>8.8.
 $$
-Even allowing a fresh common reference at that one tangent, an error $\varepsilon$ requires $(1+\varepsilon)/(1-\varepsilon)>8.8$. This particular material motion thus has $\varepsilon> .795$. The geometry and two endpoint separations leave room for independently changing the initial surface and the full material correspondence away from the marked points. A common metric through the intervening frames and a fixed-metric refinement remain open.
+Even allowing a fresh common reference at that one tangent, an error $\varepsilon$ requires $(1+\varepsilon)/(1-\varepsilon)>8.8$. This particular material motion thus has $\varepsilon> .795$. Changing the first surface or the two marked correspondences is possible in a successor. The following test quantifies which data must change. A common metric through the intervening frames and a fixed-metric refinement remain open.
+
+
+## Two marked points also exclude an arbitrary interior relabeling of this roll
+
+Keep only the two initial and final marked points used for the material lower bound. Their initial intrinsic distance is at least their spatial chord $A=2[1+\rho(1+e)/\ell]>2.981$. At the last frame the embedded inner parallel $v=0$, $0\le q\le\pi$, connects their stipulated images. Its length satisfies
+$$
+U=\int_0^\pi\sqrt{[1.04+\rho(-1+e)/\ell]^2+4d^2\sin^2(2q)}\,dq<1.736 .
+$$
+For the upper bound use $1\le\ell\le\sqrt{1+4e^2}$ and the negative sign in $-1+e$. Any material registration preserving these two pairs and any single reference metric with relative error $\varepsilon<1$ must satisfy $A/\sqrt{1+\varepsilon}\le U/\sqrt{1-\varepsilon}$. Hence $\varepsilon>(2.981^2-1.736^2)/(2.981^2+1.736^2)>.49$. This test uses only intrinsic distances. It applies to every choice of the remaining correspondence and reference metric on these images.
+
+The argument also separates neighborhoods of the prospective physical images when the reach bound is imposed. Suppose both end embeddings have reach at least $.30$, both initial marked points are within $\eta\le .025$ of their given positions, and the last surface has the two stipulated endpoints and one point near each of the three quarter divisions of the above inner half-parallel, each within $\eta$ of its stipulated position. All four last chords are then shorter than $1.736/4+2\eta<.485$, since the same pointwise speed estimate bounds each subarc. For a surface of reach at least $.30$, the Boissonnat–Lieutier–Wintraecken bound gives paths of lengths at most $.60\arcsin(.485/.60)$ on each of these four chords. Their sum is less than $2.27$, whereas the initial chord exceeds $2.931$. These two inequalities already exclude relative errors below $.24$, including one part per million. Thus retaining this registration requires a physical movement of at least one indicated point beyond the stated neighborhoods.
