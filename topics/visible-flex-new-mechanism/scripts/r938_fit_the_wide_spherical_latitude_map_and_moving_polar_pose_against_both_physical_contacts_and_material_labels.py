@@ -118,7 +118,7 @@ def geometry(site,p,hard,diff,opt):
     wp=opt['dynamic_ball_weight']
     return data,(F,C,cr,[(1+wp*q,wp*g) for q,g in br])
 
-def proposal(p,labels,marking,shell,radius,sp,v,J,paths,dp,weights,steps,opt):
+def proposal(p,labels,marking,shell,radius,sp,v,J,paths,dp,weights,steps,opt,checkpoint=None):
     F,C,cr,br=sp;ns=len(p);nl=len(labels);n=ns+nl;rows=[];rhs=[]
     def block(Y,G,i):
         Z=np.zeros((len(Y),n+4));Z[:,:G.shape[1]]=G;Z[:,n+i]=-1;rows.append(Z);rhs.append(-np.asarray(Y))
@@ -134,6 +134,7 @@ def proposal(p,labels,marking,shell,radius,sp,v,J,paths,dp,weights,steps,opt):
                bounds=list(zip(-limits,limits))+[(0,None),(1,None),(0,None),(0,None)],method='highs')
     if not lp.success:raise ArithmeticError(lp.message)
     ds,dl=lp.x[:ns],lp.x[ns:n]
+    if checkpoint is not None:checkpoint(ds,dl,lp.x[n:])
     jet,scale=old.fit.trust(F,np.tensordot(ds,C,axes=1),opt['bounded_trust'])
     def safe(t):
         q=shell.chart_bound(p+t*ds,radius)
