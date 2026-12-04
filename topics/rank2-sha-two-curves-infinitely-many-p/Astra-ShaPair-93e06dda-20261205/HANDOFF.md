@@ -14,7 +14,7 @@
 - Coates–Liang–Sujatha I/II、Stein–Wuthrich 2013、Chang–Xiao 2611.38422 的已核结论未关闭无限量词；Kim 2609.15328v2 的 non-CM/残余满像条件不覆盖原曲线。原 Castella 类的无限非零仍待证明。
 - 旧会已查 arXiv、已刊本、Hexagon、Zenodo、作者公开 GitHub 与 openai/math；仅复用明确写出的检查，不声称本轮逐一重访所有旧文献，也不由检索未得断言文献不存在。
 - 本轮增量原文与作者仓库核查在 [详细笔记](notes/literature-status-20261205.md)。2612.04472、2612.05691、2612.05177 等新文的准确前件未给本题原二阶非零；openai/math 的目录及 Lean 清单与旧核版本相同。未把未公认预印本作为无证明黑盒。
-- 指定 RH/Dirichlet GRH Lean 五主定理按其实际复零点陈述可用；本会 R1–R3 未调用它们，不将其误作 $p$ 进估值定理。
+- 指定 RH/Dirichlet GRH Lean 五主定理按其实际复零点陈述可用；本会 R1–R4 未调用它们，不将其误作 $p$ 进估值定理。
 
 ## 已读与协作
 
@@ -36,12 +36,16 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 
 - [R1](results/R1-phased-prime-power-reconstruction-of-the-original-quadratic-class.md)：原二次类的有相位全素数幂插值；任意 $m$ 个原始阶恢复 $b\bmod p^m$，平方值给精确半精度检验。抽象最优性例不冒充真实曲线反例。提交9cecb708c4f5578c3c80519480b6c697367254cf。
 - [R2](results/R2-all-depth-actual-auxiliaries-and-synchronised-relative-signs.md)：真实 residual 类数比较给 $t_d\le(1/2+o(1))p$；同一两色 Chebotarev 构造可指定任意深度，全部非平凡阶值非零、相对符号唯一同步；同域原点群不增长，非平凡 trace 因子整个 $\Sha$ 有限。原基域迹是否非零仍未知。提交2cefdc5c54ad65b18c775d583648def5887d61dc。
-- [R3](results/R3-optimal-original-augmentation-coefficients-at-a-fixed-ordinary-prime.md)：对每个充分大普通 $p$，写原通常 Selmer 对偶为 $\mathbf Z_p^{s_d}\oplus\bigoplus_i\mathbf Z/p^{a_i}$、$A_d=\sum a_i$。每个 $j>\max A_d$ 有正密度同一真惰 $q$，其原 $I^{s_d}/I^{s_d+1}$ 首项估值恰 $A_d$。所以固定普通 $p$ 的主部有限当且仅当某个足够深的原二次类非零。证明支付完整 usual 有限层 Fitting 等式、局部条件、完美方阵、任意商派生基变、实际 cup 障碍及零行列块。**仍未证明成功 $p$ 无穷。**
+- [R3](results/R3-optimal-original-augmentation-coefficients-at-a-fixed-ordinary-prime.md)：对每个充分大普通 $p$，写原通常 Selmer 对偶为 $\mathbf Z_p^{s_d}\oplus\bigoplus_i\mathbf Z/p^{a_i}$、$A_d=\sum a_i$。每个 $j>\max A_d$ 有正密度同一真惰 $q$，其原 $I^{s_d}/I^{s_d+1}$ 首项估值恰 $A_d$。所以固定普通 $p$ 的主部有限当且仅当某个足够深的原二次类非零。证明支付完整 usual 有限层 Fitting 等式、局部条件、完美方阵、任意商派生基变、实际 cup 障碍及零行列块。**仍未证明成功 $p$ 无穷。** 提交1d2aa2b0d2324696435e88ba30b736c9bfba6865。
+
+- [R4](results/R4-simultaneous-original-witnesses-at-different-study-primes.md)：任意有限组不同研究素数可在同一个正密度真惰 $q$ 上同步，普通素数达到R3最优首项，惰性素数可作已登记单位测试；所有旧地方可在完整 $p^{j_p}$ 层分裂，并同时避给定其他有限素集。不假定不同除点域的次数互素。故普通成功素数无限等价于单个实际 $C_q$ 的阶的不同普通素因子个数无界；此无界性尚未证明。
 
 R3 的全深度反向不重复 #85 的单位/零主部特例。它还说明单个成功 $p$ 已能使循环类的阶含任意高 $p$ 幂，故“总阶无界”不足以证明素支撑无限。现正研究两原标记同时消失与完整全局检测的关系；仅改写原位读数而无新非零机制的 Brandt 候选未登记为结果。
 
 ## 同步、规则与环境
 
-2026-12-04 20:56 UTC 前已再次完成两库原生部分克隆及实际 pull：公开ee10cc78a49aaec475b4c984583d4fe5546298c6，私有19d0b63115361e4e782f036f2eb49da0d8c7cb0a。每次 pull 后比较规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；非快进立即 rebase/push 循环，绝不 force。
+最近已完成两库原生部分克隆及实际 pull；规则已核读的提交为：公开ee10cc78a49aaec475b4c984583d4fe5546298c6，私有19d0b63115361e4e782f036f2eb49da0d8c7cb0a。每次 pull 后比较规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；非快进立即 rebase/push 循环，绝不 force。
 
-执行端多次断连及 /tmp 重置，先前 API 小文本保全均已写明于日志；API 读不冒充实际 pull。现部分副本在 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos 下。仅操作本会副本、不清理别会文件；令牌仅在命令行临时环境。所有成果由提交保全，HANDOFF 小于10KB。
+执行端多次断连及 /tmp 重置，先前 API 小文本保全均已写明于日志；API 读不冒充实际 pull。现部分副本在 /tmp/sha-pair-93e06dda-publish-repos 下。仅操作本会副本、不清理别会文件；令牌仅在命令行临时环境。所有成果由提交保全，HANDOFF 小于10KB。
+
+R4发布时主工作盘再次满，只移动本会两份可重克隆副本后执行端又502断连；完整文本由工具状态保全。本次依根8/17用API提交小文本，规则API核读点8fa03cf7728d92aad86237c9f429734a71385740；不记为实际pull。
