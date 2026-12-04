@@ -1,0 +1,61 @@
+{
+  "source_script": "scripts/r938_correct_the_complete_counter_rotating_racetrack_torus_and_one_metric_in_both_true_material_directions.py",
+  "source_git_blob": "203f2dc786306503b1381ef8f2c149297321c8b0",
+  "dependency_blobs": {},
+  "work": [
+    40,
+    12,
+    0.21
+  ],
+  "held": [
+    [
+      81,
+      37,
+      0.314
+    ],
+    [
+      119,
+      57,
+      0.719
+    ]
+  ],
+  "times": [
+    -1,
+    -0.8,
+    -0.5,
+    -0.15,
+    0,
+    0.28,
+    0.5,
+    0.73,
+    0.9,
+    1
+  ],
+  "stages": [
+    [
+      0.14,
+      0.18
+    ],
+    [
+      0.12,
+      0.22
+    ],
+    [
+      0.135,
+      0.16
+    ],
+    [
+      0.09,
+      0.29
+    ],
+    [
+      0.1,
+      0.19
+    ],
+    [
+      0.068,
+      0.26
+    ]
+  ],
+  "radius": 0.441
+}
