@@ -69,3 +69,5 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 - 2026-12-04 角积分具体误差修复：根工作流 `.github/workflows/visible-r938-resolved-source-cell-material-primitives-20261204.yml`；核 `3b89f293`、配置 `2a5b6e9c`。直接用473142的4×1024原e/T/longitude，按完整世界Θ源段新6/10阶Gauss规则算J/C与T均值，验证恒等式V=〈T〉−tJ并再交所有正P/λ。不是重旧均匀FFT/实体峰/拟合/幅，不据两阶一致就称有向证明。
 
 - 2026-12-04 `.github/workflows/visible-r938-correct-lift-from-paid-cell-integrals-20261204.yml`：473161发现station将Θ=2π折回0，period读误2π、原函数中心仅受闭圈积分≤6.28e−14的差。核lift修正6f250b10，缓存修读37009adf，cfg1ffca24a；仅恢复全turn和已存积分的中心，0重6/10阶积分/旧FFT/曲面峰，4个修正后Gram线。每项错误与数值影响记唯一正式note。
+
+- 2026-12-04 真新输入根workflow `.github/workflows/visible-r938-new-ruled-rim-and-two-core-support-20261204.yml`：核51b15b4d/配置8b5f5e05，仅读473159真flat有限口a48c95ea，保原小芯口并生成c=.15,h=.99新芯；所有有向支撑面、精确镜轴同经线对、依H和要求r≥H/5的条件均存实际X/N。0旧肩发展/径LP/框拟合/实体步；一般内缩支撑失败不冒充普遍normal球门。
