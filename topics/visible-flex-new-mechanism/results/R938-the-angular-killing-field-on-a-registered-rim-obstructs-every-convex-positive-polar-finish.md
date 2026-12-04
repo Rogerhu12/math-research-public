@@ -66,3 +66,21 @@ With $\Delta S=S_2-S_1$ we have $\alpha_a=N_1\times dX_1(\Delta S\,a)$ and $\bet
 Both support distances are nonnegative. The Maurer–Cartan equations in this application hold weakly for $C^1$ rotations; one can smooth the map into $SO(3)$ in regular disk charts, then pass in $C^1$. Thus $C^2$ regularity of the actual unknown embedding is enough, including at the polar point. For $O_1=O_2=O$, Taylor expansion of (2) divided by $h^2$ on the smooth hard ring also returns (1): $R=I+h[\Omega]_\times+O(h^2)$, $\alpha_u/h,\beta_u/h\to\Omega_u$ and $(\beta_u-\alpha_u)/h^2\to\Omega\times\Omega_u$. The remaining integral $\oint X_u\cdot\Omega_u\,du$ vanishes since $X_u=P e$ and $\Omega_u=P(-m_u e+\ell_u T)$ on that closed circle.
 
 Formula (2) permits a direct check on low-regularity transfer from a stored physical rim. Its operands are positions, first frames and pointwise circumferential and mixed curvatures at two shifted labels. A mathematical exclusion still needs outward control of those operands and of the angular integration. Failure of either inequality on a measured finite state rules out only that state with the specified hypotheses until such control is available.
+
+
+## Compare the hard rim with the canonical rotational solution of the same unknown metric
+
+Suppose $K=-P_{ss}/P\ge0$ through the polar disk, with the regular pole $P=0,\ P_s=-1$ at its far end and $|P_s|<1$ in its interior. These conditions hold for the single-positive-tail construction, whose initial slope is positive and below one and which is strictly positive before its regular spherical polar core. Where needed the comparison is taken first off the pole and then by limit at the regular pole. Set $v=P_s$, $b=\sqrt{1-v^2}$. The **same** polar metric has the canonical rotational isometry
+\[
+ X_2=P e_r(u)+z(s)e_z,\qquad z(s_L)=0,\quad z_s=b.
+\]
+Its outward normal and meridional tangent are $N_2=b e_r-v e_z$, $T_2=v e_r+b e_z$, and its circumferential and mixed curvatures are $b/P$ and zero. Its meridian is convex since $v_s\le0$, so every point in its lower circular rim disk belongs to the inward halfspace of every supporting tangent plane. For example $dP/dz=v/b$ is nonincreasing; the tangent-line test at $z(s)$ supports the entire profile, including its lower rim and its convex hull. The actual registered cap and the canonical one are compared as **two different isometric maps** of the material disk. The proof by the two Maurer–Cartan forms applies unchanged since only equality of their metric and positivity of their second forms were used.
+
+Take the canonical rim center as $O_2$, let $O$ be any point in the original rim hull, and use $O_1=O$. Substituting the canonical data in (2) gives the single intrinsic-to-spatial necessary inequality
+\[
+ \int_0^{2\pi}\left[(b-P\ell)\{Pv-(X-O)\cdot T\}
+                -Pm(X-O)\cdot e\right]du\le0 .                              \tag{3}
+\]
+All quantities in (3) are taken on the registered true lower rim. No layout for the missing positive interval, trial receiving cone, or angular derivative of the shape is used. For a preselected full clock the canonical pole or any other point of the canonical convex hull can also be used as $O_2$ in (2). This canonical comparison has no role as an imposed receiving world pose.
+
+For context, doubling this cap abstractly across its lower rim produces curvature mass $-4\pi v$ on the seam. Indeed each cap has curvature integral $2\pi(1+v)$, and the doubled sphere must have total curvature $4\pi$. At the present positive rim slope the doubled metric does not meet the hypothesis of closed convex rigidity. Formula (3) retains the complete first-order frame at the lid edge and requires neither a planar seam nor a convex reflected double.
