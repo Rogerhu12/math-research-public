@@ -1,0 +1,51 @@
+{
+  "G3_states": {
+    "H150_h010-a90-i00": {
+      "field": {
+        "iteration": 75,
+        "member": "points/H150_h010-a90-i00/states/4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e.npz",
+        "npz_sha256": "41183a461c7bb2702d2749038b8e24cc2fdbdf7537452977cf5681ec5d862a77",
+        "x_sha256": "4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h010-zero90": {
+      "field": {
+        "iteration": 58,
+        "member": "points/H150_h010-zero90/states/9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374.npz",
+        "npz_sha256": "d02dd1e407435869cf5757e1186484fa58cc8726b3ffdc429dda4e6bc7a97819",
+        "x_sha256": "9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    }
+  },
+  "all_requested_returned": true,
+  "contract": "27c7da60e082549ffb2d5c0798c5e64594fdcb7742402a4881ad7096c7c66778",
+  "final": {
+    "H150_h010-a90-i00": {
+      "field": {
+        "iteration": 75,
+        "member": "points/H150_h010-a90-i00/states/4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e.npz",
+        "npz_sha256": "41183a461c7bb2702d2749038b8e24cc2fdbdf7537452977cf5681ec5d862a77",
+        "x_sha256": "4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e"
+      },
+      "result": "points/H150_h010-a90-i00/result.json",
+      "sha256": "b4e6adffca5a95eb3759d6c20c0fb8f76e85a4d58c917f53e9759d7289785dc2",
+      "source_stationarity": true
+    },
+    "H150_h010-zero90": {
+      "field": {
+        "iteration": 58,
+        "member": "points/H150_h010-zero90/states/9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374.npz",
+        "npz_sha256": "d02dd1e407435869cf5757e1186484fa58cc8726b3ffdc429dda4e6bc7a97819",
+        "x_sha256": "9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374"
+      },
+      "result": "points/H150_h010-zero90/result.json",
+      "sha256": "e18948f87daa7707d371a3fe017eaea4ef9be31491bfd88843c14a1b6fd807cf",
+      "source_stationarity": true
+    }
+  },
+  "original_source_count": 2
+}

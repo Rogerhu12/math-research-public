@@ -1,0 +1,12 @@
+{
+  "actual_resume": "47370170054/1/H010-two-3975-to-4239-shoulders-joint-source-knot-assignment/15860015505/c913bdf92a11d0235d9cf92b266ccd7519108d8dcad113d6f69f62fc769b2e17",
+  "numerical_entry": "47d5a35175028ab664304969f638b2d9409f15f7e26a130dd5f70c79fa9371f0",
+  "numerical_request": "f4b02f4d22a51d5f61ed2dfac1558714f9108d17ff3a7dbb9532f3c70791bf98",
+  "original_producer": "47370170054/1/H010-two-3975-to-4239-shoulders-joint-source-knot-assignment/15860015505/c913bdf92a11d0235d9cf92b266ccd7519108d8dcad113d6f69f62fc769b2e17",
+  "original_source_entry": "181b5f04a843eb684859e7ae2b7c16044fde1a654295b902a50d3173ac9443a4",
+  "original_source_request": [
+    "parameters/amplitude_H010_joint_support_knot_assignment_4f20805d.json",
+    "5552903ef576b34e9cdd507d7c923fbeb5b4dd880ac6cb478d0b4200329e1957"
+  ],
+  "physical_contract": "27c7da60e082549ffb2d5c0798c5e64594fdcb7742402a4881ad7096c7c66778"
+}
