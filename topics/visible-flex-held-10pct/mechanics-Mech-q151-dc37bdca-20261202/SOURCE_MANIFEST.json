@@ -755,6 +755,68 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch89_held_return_310_M16_on_fine_pads": {
+      "actual_receipt": {
+        "path": "results/contact_H080_sync_return310_M16_measured_4f20805d.json",
+        "bytes": 16502,
+        "sha256": "f551a3ee3db6ca32c6a1de3adfcc763837c99544820c29b265faebfd1dbb7ee9"
+      },
+      "actual_spectrum": {
+        "dimension": 2384,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.004668109674305004,
+        "tolerance": 0.0002,
+        "projected_inf": 1.4528498811117174e-05
+      },
+      "mean_finger_N": 13.414019728339419,
+      "upper_lower_drive_Nm": [
+        -0.2009481399390608,
+        -0.20730802312561342
+      ],
+      "common_face_strain_percent": [
+        0.18508503303795695,
+        0.7577153378438864,
+        0.8893099747350144
+      ],
+      "relative_face_changes_percent": [
+        6.835600967919746,
+        2.6403100075653145,
+        0.7478807570459938
+      ],
+      "new_request": "contact-H080-fixed-sync-return310-kp256-M16-to-M20"
+    },
+    "batch89_four_outer_meridional_comparisons_and_thin_wall_work": {
+      "actual_receipt": {
+        "path": "results/four_outer_anchor_distributions_received_4f20805d.json",
+        "bytes": 29151,
+        "sha256": "67b3d7c7f58e7c125083dca4e22b2a9c23a092a17f8e6636e374e6ff94c0fd45"
+      },
+      "material_membrane_redistribution": {
+        "H150_h010-a90-i00": {
+          "band_outside_shoulder": 0.683181899531183,
+          "q90": 0.44480384235476583
+        },
+        "H150_h010-well30": {
+          "band_outside_shoulder": 0.6627856867175983,
+          "q90": 0.43434099810003507
+        },
+        "H150_h010-zero90": {
+          "band_outside_shoulder": 0.6916984722405157,
+          "q90": 0.4183725790522397
+        },
+        "H150_h040-a90-i00": {
+          "band_outside_shoulder": 0.6290040331944249,
+          "q90": 0.6067999238162254
+        }
+      },
+      "scanned_source_pairs": 4,
+      "read_only": true,
+      "previous_main": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+      "previous_run": 47299891983,
+      "thin_wall_material_request": "fold-a90-h005-K65-M7-embedded-M9-both-fields-all-F5-material-work",
+      "new_thin_wall_equilibria": 0,
+      "new_thin_wall_work_assessed": false
+    },
     "batch87_native_extrema_three_held_fixtures": {
       "receipt": {
         "path": "results/contact_three_remaining_native_controls_4f20805d.json",

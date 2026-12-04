@@ -1,0 +1,26 @@
+{
+  "type": "ValueError",
+  "message": "Different enriched shell chart or spring coordinates",
+  "frames": [
+    {
+      "file": "contact_H080_sync_penalty256_M16_to_M20_4f20805d.py",
+      "line": 287,
+      "function": "main"
+    },
+    {
+      "file": "contact_H080_sync_penalty256_M16_to_M20_4f20805d.py",
+      "line": 207,
+      "function": "run"
+    },
+    {
+      "file": "contact_held_actual_fine_direction_4f20805d.py",
+      "line": 12,
+      "function": "correct"
+    },
+    {
+      "file": "contact_F15_30deg_fine_4f20805d.py",
+      "line": 28,
+      "function": "check"
+    }
+  ]
+}
