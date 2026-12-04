@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1887：全部三次域合成的确切挠群与原27条普通双切**：[R1887](results/R1887-original-cubic-compositum-torsion-and-bitangent-hyperflex-exclusion.md)：原异常 E 在 Q(3∞) 上恰有 E[2]；原三fold/Jacobian 恰有 J[2]。完整二进估值排 DLNS 四挠参数族，群论及唯一七挠参数排奇挠。全28双切至多一条超拐且只能为唯一有理线，未据此替代绝对 p 界。
+
 - **R1886：实际MW联合分点域与全p>37四次域判据**：[R1886](results/R1886-actual-Mordell-Weil-Kummer-fields-quartic-test-and-Cartan-field-recovery.md)：真实图同源拉回由Abel同调证几何连通，HIT产生两独立原E点，联合p分点域仅p²。已刊全GL₂/N/指数三分类给满像当且仅当所有quartic两点联合满p⁴，缺额quartic域交恰原K；同一Q quartic也给三/四次域上的真两扭点。原双切非重合接触无限阶，指定连接类仍未非零。
 
 - **R1885：共同Q三fold的类数多重极化与唯一Q双切**：[R1885](results/R1885-common-rational-threefold-class-number-quartics-and-unique-bitangent.md)：从原Θ图及必要时2图构造同一X/Q；负属/偶型给h(−4p)/4、h(−p)/2、h(−8p)/4−O(1)个几何不同主极化。真实椭圆度与短方向平面证明不可分解及区分类；真模2正规C₃排超椭圆并固定唯一奇theta，给Q平面quartic、唯一Q双切与次数≤12共同双切域。二次Torelli扭可变，无绝对p界。
