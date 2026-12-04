@@ -30,6 +30,9 @@ def axis_values(f,i,n,r,arclength=False):
     q=t[:,None]*a*d+d*np.r_[0.,np.cumsum(inc)][:,None]*b
     vv=bs(t)@c;T=np.sqrt(1-vv*vv)[:,None]*a+vv[:,None]*b
     N=np.stack((-T[:,1],T[:,0]),axis=-1)
+    if arclength:
+        length=d*np.r_[0.,np.cumsum(np.sum(w/np.sqrt(1-v*v),axis=1))]
+        return q,N,length
     return q,N
 
 def physical(tab,phi):
@@ -143,6 +146,30 @@ def axis_family(ends,B,n,constraints=None):
                     else:hi=t
                 root.append([v0[0],float(steer[0]),float(steer[1])]);actual.append(float(f['length'][i]))
             out.update(common_width=float(width),common_target=float(target),lengths=actual,controls=root)
+    if 'controls' in out:
+        from scipy.spatial.distance import cdist
+        curves=[];norms=[];true_length=[]
+        for i,v in enumerate(out['controls']):
+            f=spans(ends,angles(ends,v[0]),B,n,v[1:],order=40)
+            q,N,arc=axis_values(f,i,n,constraints['r'],arclength=True)
+            q+=ends[0]['q'][i];grid=np.linspace(0,arc[-1],89)
+            curves.append(np.stack([np.interp(grid,arc,q[:,j]) for j in range(2)],axis=1))
+            normals=np.stack([np.interp(grid,arc,N[:,j]) for j in range(2)],axis=1)
+            norms.append(normals/np.linalg.norm(normals,axis=1)[:,None]);true_length.append(arc[-1])
+        world=[];normal=[]
+        for i,sgn in [(0,1.),(1,1.),(0,-1.),(1,-1.)]:
+            x=np.zeros((89,3));v=x.copy();x[:,i]=curves[i][:,0]*sgn;x[:,2]=curves[i][:,1]
+            v[:,i]=norms[i][:,0]*sgn;v[:,2]=norms[i][:,1]
+            world.append(x);normal.append(v)
+        X=np.vstack(world);N=np.vstack(normal);Y=np.vstack(world[1:]+world[:1]);h,norm=constraints['wholehard']
+        points=np.vstack((X,h));inward=np.vstack((X-r*N,h-r*norm))
+        pairD=max(cdist(X,points).max(),constraints['hard_D']);pairC=max(cdist(X-r*N,inward).max()+2*r,constraints['hard_CD'])
+        chord=cdist(X,X);to=cdist(Y,Y);ok=chord<2*r
+        short=np.max(to[ok]-1.000002*2*r*np.arcsin(np.minimum(1,chord[ok]/(2*r))))
+        gaps=[float(r-np.min(cdist(X+sg*r*N,points))) for sg in (-1.,1.)]
+        back=[float(r-np.min(cdist(h+sg*r*norm,X))) for sg in (-1.,1.)]
+        out['paired_actual']=dict(lengths=true_length,minimum_axis_radius=float(min(q[:,0].min() for q in curves)),
+                   D_lower=float(pairD),center_required_D_lower=float(pairC),quarter_shortcut=float(short),two_sides=gaps,hard_sides=back)
     return out
 
 class PhysicalGraph(Graph):
