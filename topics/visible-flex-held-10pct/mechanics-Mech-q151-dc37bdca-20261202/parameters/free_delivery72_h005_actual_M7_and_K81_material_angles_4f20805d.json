@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "path": "scripts/fold_actual_saddle_material_peak_half_4f20805d.py",
+      "bytes": 6125,
+      "sha256": "d941f35ba73fa6df480026efb93e99a401bceb747121d563fd2bf773d6596bf3"
+    },
+    {
+      "path": "parameters/fold_a90_original64_K81_h005_actual_saddle_material_peaks_512_4f20805d.json",
+      "bytes": 1215,
+      "sha256": "320b242761d4434b5a4d8f1037aef210d58721254258aba8ff087eb9f107a580"
+    },
+    {
+      "path": "parameters/fold_a90_original64_K81_h005_actual_saddle_material_peaks_512_job_4f20805d.json",
+      "bytes": 565,
+      "sha256": "78c81bbc2b9f6fce3590eb30d777e09d23068d37fac665844688083707cfaf78"
+    },
+    {
+      "path": "scripts/receive_fixed_wall_pair_material_angle_4f20805d.mjs",
+      "bytes": 3131,
+      "sha256": "5e047a8f8d3ef5dff9dc52640eae630c5bbeb20d1e2da0ccb886b04c31613cfa"
+    },
+    {
+      "path": "parameters/receive_a90_original64_K81_h005_source_angles_4f20805d.json",
+      "bytes": 1149,
+      "sha256": "ad0ede62862a28c4f9f6a1a4fb82a375d11ee06c113135a7c9a5145f11775d81"
+    },
+    {
+      "path": "results/fold_a90_actual_K81_M5_common_h005_angular_received_4f20805d.json",
+      "bytes": 7469,
+      "sha256": "f6adfd495df4e20124cf316aaf0e8a26120beeedfdf4b5800a8cc961d3830ea4"
+    },
+    {
+      "path": "scripts/fold_measured_M7_wall_material_angles_4f20805d.py",
+      "bytes": 9242,
+      "sha256": "46468a9145ff1061cdec8f1cbf20506d88fbd7567092ce5c286e7ae3c35e45bb"
+    },
+    {
+      "path": "parameters/fold_K65_M7_measured_a90_h005_material_angles_4f20805d.json",
+      "bytes": 6494,
+      "sha256": "7f96ccc748371993a4c36458b6d8e666eff6d767aea79c0f7f925fa2655ff20f"
+    },
+    {
+      "path": "parameters/fold_K65_M7_measured_a90_h005_material_angles_job_4f20805d.json",
+      "bytes": 546,
+      "sha256": "983f0aeb48acdc576fe68401de26de543f58002637027a08b1fe060306622ab8"
+    },
+    {
+      "path": "scripts/receive_M7_common_wall_escape_4f20805d.mjs",
+      "bytes": 3943,
+      "sha256": "de3875523c4f85df6023551e1277bf2a508fc1f237e5876edfc34d711491d740"
+    },
+    {
+      "path": "parameters/receive_M7_h005_K65_common_wall_4f20805d.json",
+      "bytes": 1158,
+      "sha256": "fa6b75ea308bdee59b0ac887c077d2dd6c9b853d15acb98e207cc1b75f8fb113"
+    },
+    {
+      "path": "results/fold_a90_actual_K65_M7_common_h005_received_4f20805d.json",
+      "bytes": 10655,
+      "sha256": "9edf1fa1ad9cc272ad818f80b182cf7f5fa2bf912da63333ff5becd42abee117"
+    }
+  ],
+  "job_parameters": [
+    "parameters/fold_a90_original64_K81_h005_actual_saddle_material_peaks_512_job_4f20805d.json",
+    "parameters/fold_K65_M7_measured_a90_h005_material_angles_job_4f20805d.json"
+  ],
+  "new_equilibria": 0
+}
