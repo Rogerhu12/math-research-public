@@ -1,0 +1,54 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_sha": "962901340a7da212ebacab5407f33eb48e245873",
+  "scope": "Read-only sparse clones and real main pulls; no private file contents exported.",
+  "repositories": [
+    {
+      "repository": "Rogerhu12/math-research-public",
+      "read_only": true,
+      "expected_root_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "success"
+        }
+      ],
+      "status": "actual_pull_completed",
+      "before": "e594fbefb1ab7a7ab04f75a4906f0c3c26aefb1c",
+      "after": "e594fbefb1ab7a7ab04f75a4906f0c3c26aefb1c",
+      "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "root_matches_last_read": false,
+      "completed_utc": "2026-12-04T04:06:55.359171+00:00",
+      "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+      "public_rule_diff_since_clone": ""
+    },
+    {
+      "repository": "Rogerhu12/math-research",
+      "read_only": true,
+      "expected_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "failed",
+          "error": "TimeoutExpired"
+        },
+        {
+          "attempt": 2,
+          "status": "failed",
+          "error": "TimeoutExpired"
+        },
+        {
+          "attempt": 3,
+          "status": "success"
+        }
+      ],
+      "status": "actual_pull_completed",
+      "before": "2b34c73345f836df2858857d4ec5968872cbd4b6",
+      "after": "d8ed36586c8cc20b5d24d516af70d0c76deac8a6",
+      "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "root_matches_last_read": false,
+      "completed_utc": "2026-12-04T04:13:17.580295+00:00"
+    }
+  ],
+  "all_pulls_completed": true
+}
