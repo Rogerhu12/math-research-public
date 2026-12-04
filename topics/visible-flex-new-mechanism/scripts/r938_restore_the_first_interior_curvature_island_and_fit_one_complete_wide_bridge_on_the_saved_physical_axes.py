@@ -49,6 +49,70 @@ def hard_ports(rims,shape,B):
     return out
 
 
+def actual_mirrors(surface,params,model,y,z,grid,hard,rims,B,x):
+    # Query the mathematical mirror inputs at exactly the same normalized physical
+    # labels as the actual tensor map. A second quadrature measures the radius
+    # integral independently of the map's own quintic reference.
+    model.extra_points=x;g=model.prepare(y,grid);s=model.state(g,z)
+    a=g['normalized_stations'];idx=np.array([np.argmin(abs(a-f)) for f in x])
+    if max(abs(a[idx]-x))>2e-11:raise ValueError('Unmatched independent axis labels')
+    p,v,acc=s['physical'][idx].T
+    prop=np.stack([surface.ref(x,nu=i)/surface.L**i for i in range(3)],axis=1)
+    data,_=surface.jets(x,np.array([0.,np.pi/2]),params)
+    A,T,U,H,SU,UU=data
+    graph={'D':A[:,1]-A[:,0]};ft=[];ns=[];es=[];cur=[];fcur=[];angs=[];lengths=[]
+    gaps=[];dirsign=[];arc=[];orth=[]
+    for i in (0,1):
+        def lift(q):
+            res=np.zeros((len(q),3));res[:,i]=q[:,0];res[:,2]=q[:,1];return res
+        source=s['meridians'][i];m=s['meridians'][1-i]
+        P=lift(source['position'][idx]);ts=lift(source['tangent'][idx]);no=lift(source['normal'][idx])
+        ea=np.zeros_like(ts);ea[:,1-i]=1 if i==0 else -1
+        fi=source['curvature'][idx];fm=m['curvature'][idx];zz=s['z_on_nodes'][idx]
+        ref=np.stack((P,ts,p[:,None]*ea,fi[:,None]*no,v[:,None]*ea,
+                     -p[:,None]*(v[:,None]*ts+(zz*fm)[:,None]*no)))
+        errors=np.linalg.norm(data[:,:,i]-ref,axis=-1)
+        gaps.append([dict(maximum=float(row.max()),fraction=float(x[row.argmax()])) for row in errors])
+        speed=np.linalg.norm(T[:,i],axis=1);us=np.linalg.norm(U[:,i],axis=1)
+        if min(speed.min(),us.min())<=1e-11:raise ValueError('An actual mirror column collapsed')
+        tt=T[:,i]/speed[:,None];ee=U[:,i]/us[:,None]
+        nn=np.cross(ee,tt);size=np.linalg.norm(nn,axis=1)
+        if size.min()<=1e-11:raise ValueError('An actual mirror tangent plane collapsed')
+        nn/=size[:,None];ft.append(tt);ns.append(nn);es.append(ee)
+        cur.append(np.sum(nn*H[:,i],axis=1)/speed**2);fcur.append(np.sum(nn*UU[:,i],axis=1)/us**2)
+        an=np.unwrap(np.arctan2(tt[:,i],tt[:,2]))+np.pi/2
+        an-=2*np.pi*np.rint(an[-1]/(2*np.pi));angs.append(an)
+        l=np.r_[0.,np.cumsum(np.diff(x)*surface.L*(speed[:-1]+speed[1:])/2.)]
+        lengths.append(float(l[-1]));arc.append(float(np.max(abs(l-x*surface.L))))
+        dirsign.append(float(np.min(np.sum(ee*ea,axis=1))))
+        orth.append(float(np.max(abs(np.sum(ee*tt,axis=1)))))
+    a0,b0=angs;ad=(a0-b0)/2;am=(a0+b0)/2
+    graph.update(tangents=ft,normals=ns,quaternion=np.column_stack((np.cos(ad),-np.sin(am),np.sin(ad),-np.cos(am)))/np.sqrt(2),
+                frames=[np.stack((e,t,n),axis=2) for e,t,n in zip(es,ft,ns,strict=True)])
+    P,V,dd=prop.T;positive=dd<0.;same=cur[0]*cur[1]>0
+    az=np.sign(cur[0])*(B*P-dd/B)/2;rad=(B*P+dd/B)/2
+    common=P[:,None]*(ft[1]-ft[0])-V[:,None]*graph['D']
+    DN=ns[1]-ns[0]
+    rr=dict(quarter_chord=np.linalg.norm(graph['D'],axis=1)/(.5*np.pi*P)-1,
+            actual_K_sign_mismatch=np.where(positive&~same,-dd/(P*B**2),-1.),
+            actual_transverse_curvature=np.maximum(abs(fcur[0]),abs(fcur[1]))/B-1.)
+    rr['general_two_column']=(prior.space.two_columns(((P+dd/B**2)/2)[:,None]*DN,common)-.5*np.pi*P*rad)/(.5*np.pi*P)
+    rr['positive_two_column']=np.where(positive&same,(prior.space.two_columns(P[:,None]*DN+az[:,None]*graph['D'],common)-.5*np.pi*P*rad)/(.5*np.pi*P),-1.)
+    valid_lift=min(dirsign)>.99 and max(orth)<.01
+    for name,h,beta in [('general',np.zeros_like(P),B*P),('positive',az,rad)]:
+        vals=prior.space.both_signed(graph,prop,h,beta)
+        for tag,val in vals.items():
+            if tag=='signed_spin' and not valid_lift:continue
+            rr[name+'_'+tag]=np.where(positive&same,val,-1.) if name=='positive' else val
+    summaries={k:dict(maximum=float(vals.max()),fraction=float(x[vals.argmax()])) for k,vals in rr.items()}
+    return dict(original_bezier_and_integral_vs_actual_six_jets=gaps,order=['X','Xs','Xu','Xss','Xsu','Xuu'],
+       actual_quarter_reference_test=summaries,each_actual_arclength_quadrature=lengths,integral_meridian_reference_length=float(surface.L),
+       maximum_actual_arc_station_difference=arc,minimum_signed_angular_alignments=dirsign,
+       tangent_frame_projection=orth,shared_Spin_branch_is_numerical=valid_lift,
+       quintic_p_v_acc_vs_original_integral=np.max(abs(prop-s['physical'][idx]),axis=0).tolist(),
+       scope='The four-column and direction tests use both actual tensor-map endpoints and normalized material directions, tested against its own fixed unit-meridian reference. The new actual curves can differ in physical speed or total length; the six observed errors and integral comparisons are recorded separately. The unwrapped angular lift here is sampled on those curves.')
+
+
 def main():
     ap=argparse.ArgumentParser()
     for k in ('config','input','out'):ap.add_argument('--'+k,type=Path,required=True)
@@ -187,6 +251,7 @@ def main():
             val,der=shape.jets(x,np.array([0.,np.pi/2]),q)
             inc=np.linalg.norm(val[1],axis=-1)**2;gg=np.linalg.norm(val[2],axis=-1)**2/shape.ref(x)[:,None]**2
             mix=np.sum(val[1]*val[2],axis=-1)/shape.ref(x)[:,None]
+            rep['actual_two_mirrors']=actual_mirrors(shape,q,model,frozen_y,frozen_z,opt['comparison_grid'],hard,rims,surface_stage.B0,x)
             rep.update(finite_hard_six_difference=mismatch,axis_Gram_max=np.max(np.stack((abs(inc-1),abs(gg-1),abs(mix))),axis=(1,2)),
                 file=npz('independent-whole-material-map-%d.npz'%k,x=x,u=u,X=X,p=shape.ref(x),
                          preserved_polar_height=hard['nominal_pole']+g['height']))
