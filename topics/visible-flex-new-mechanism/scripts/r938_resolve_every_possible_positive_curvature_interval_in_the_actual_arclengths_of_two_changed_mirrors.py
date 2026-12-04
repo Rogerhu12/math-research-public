@@ -104,7 +104,8 @@ def audit(curves,W,Qf,knots,sign_scale,ends,depth,subdepth,negative_blend=0.):
     knots=[Q(float(t)) for t in knots];W=[Q(float(t)) for t in W];Qf=[Q(float(t)) for t in Qf]
     ends=list(map(lambda x:Q(float(x)),ends));c=interval(Q(float(sign_scale)))
     if min(W+Qf)<0:raise ArithmeticError('A negative field control contradicts the sign definition')
-    top=sorted(set(knots+ends));S=[]
+    if min(knots)!=0 or max(knots)!=1:raise ValueError('Expected the normalized curve on its whole unit interval')
+    top=sorted(set(knots+[g for g in ends if 0<g<1]));S=[]
     def visit(a,b,w,q,d):
         f0,f1=[m.range(a,b) for m in A]
         prod=f0*f1
