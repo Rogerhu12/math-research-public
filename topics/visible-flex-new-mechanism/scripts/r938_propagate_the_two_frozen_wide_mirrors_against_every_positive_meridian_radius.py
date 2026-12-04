@@ -157,6 +157,16 @@ def curvature_excess(g,P,V,k,B,signed):
             ip=frame.dot(q,g['heading'])
             if signed and d*l<2*arb.pi() and (d*l/2).cos()>ip:continue
             if d*l<arb.pi() and (d*l/2).cos()>abs(ip):continue
+            if P*d<1 and abs((arb.pi()*rate/2).cos())>(arb.pi()*P*d/2).sin():continue
+            # The true endpoint frames have e0=ey, e1=-ex. At any test
+            # curvature k <= the actual positive K their angular generators
+            # still lie in the larger disk centered at sig*(B+k/B)/2.
+            omega=rate/P
+            U=a.sin()/omega
+            V2=2*(a/2).sin()**2/(omega**2)
+            eplus=(-1,1,0)
+            delta=[dx-U*e-V2*(V/P*t-h*n) for dx,e,t,n in zip(g['D'],eplus,g['T'],g['N'],strict=True)]
+            if frame.norm(delta)>frame.half_chord_error((B-k/B)/2,l):continue
         return False
     return True
 
