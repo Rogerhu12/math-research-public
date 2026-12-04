@@ -1,0 +1,25 @@
+{
+  "run": 47319565190,
+  "case": "fold-a30-original48-K81-M9-continue-actual-G3-budget",
+  "job_id": 144995294628,
+  "artifact_id": 15842695121,
+  "zip_bytes": 1000549783,
+  "zip_sha256": "6baf346c1bc7852b9dfca1c2701037fab4fd4e709ff5e6c6736780315e86a856",
+  "manifest_bytes": 360595,
+  "manifest_git_blob_sha1": "3210c983e2160b0f41d2875ab594b24d210e43f5",
+  "source_commit": "8b83880cf095eddeb0af281bbf2391f5bb432b07",
+  "entry_sha256": "31cc6bb886b031105e195b8ce939869ae24950503e00989ce59f6c96e30b022f",
+  "K": 81,
+  "angle_deg": 30,
+  "resumed_from": "47270394616/1/fold-a30-original48-K81-M7-to-M9-reuse-actual-native-components/15831642191/478f172cdb4e822876a5b69b695679f9cbd7dbdd8a6558d8d2f914d4380f8b3d",
+  "documents": {
+    "rule_pair.json": "3ea0f5faa973bafa428f72f1952524506d2edcf539bdc356064c44a1d6cd0861",
+    "actual_M7_to_M9_transfer.json": "10940f3c53c7ae2de59c68d1a54a445799ea741859c65eaa39f6f585f9f86343",
+    "continuation_identity.json": "1ddb124c2596eed61678d61bd30d41fa76a0bc690b8fe4ac8abdc1b7b3fc96fc",
+    "restoration.json": "d876b5c7146744fba0e67377127c7e512112eb4e7d60da95b5a86359dfc59400",
+    "G3/progress.json": "cb0f853b808a21297e31f9e283505e34fbc627f952fab23681ac6fbbeb63def4",
+    "G5/progress.json": "ae5e0240bd156b425f75333f648e7a4caebdc4b224f86b3a66f452f52a1b7a16",
+    "G3/states/blocks/full_section/index.json": "fca90956df292942ee86a532b3091ef97a943147dac2891b17fd001c08920ff1",
+    "G5/states/blocks/full_section/index.json": "ff29c18d1458afb04b5059f0c350757a014d754b997ea14d60e4b0c460b019ae"
+  }
+}
