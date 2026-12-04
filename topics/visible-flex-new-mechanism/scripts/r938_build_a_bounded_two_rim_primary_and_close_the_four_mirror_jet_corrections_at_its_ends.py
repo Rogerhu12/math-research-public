@@ -27,28 +27,43 @@ def split_spline(L,h):
 
 
 def control_enclosure(coeff,rows,N=128):
-    # All subsequent controls lie in the convex hull of these six rows.
-    from flint import acb,acb_poly,arb,ctx
-    ctx.prec=100
+    from flint import acb,arb,ctx
+    ctx.prec=112
     def ar(q):return arb(q.numerator)/q.denominator
+    def norm_upper(vector):
+        return sum(abs(x).upper()**2 for x in vector).sqrt().upper()
+    def millionths(x):
+        if not x.is_finite():raise ArithmeticError('Nonfinite norm in explicit finite Fourier sum')
+        out=int(float(x.upper())*10**6)+2
+        if not x<arb(out)/10**6:raise ArithmeticError('Failed upward rounding of physical radius')
+        return out
+    if type(N)!=int or N<4:raise ValueError('At least four circle nodes required')
     J=[[[acb(float(z.real),float(z.imag)) for z in p[:,d]] for d in range(3)] for p in coeff]
-    omega=[acb(0,2*arb.pi()*j/N).exp() for j in range(N)]
+    # Work entirely on the unit circle. Each (j,k) uses its original node
+    # modulo N. No interval rectangle is iterated through a complex polynomial.
+    circle=[acb(0,2*arb.pi()*i/N).exp() for i in range(N)]
+    step=2*arb.pi()/N
     bounds=[]
     for a in rows[:3]+rows[-3:]:
         cols=[[sum((ar(q)*J[i][d][k] for i,q in enumerate(a) if q),acb(0))
                for k in range(len(J[0][d]))] for d in range(3)]
-        polys=[acb_poly(c) for c in cols]
-        # Norm of the second derivative by summing separate coordinate envelopes.
-        sec=sum(sum(k*k*abs(z) for k,z in enumerate(c))**2 for c in cols).sqrt()
-        step=2*arb.pi()/N
-        values=[(sum(p(w).real**2 for p in polys)).sqrt()+sec*step**2/8 for w in omega]
-        if not all(v.is_finite() for v in values):raise ArithmeticError('Nonfinite interval for a physical control radius')
-        maximum=max(values,key=lambda y:float(y.upper()))
-        # Use an integer upper radius in millionths, verifying every bin comparison in Arb.
-        scaled=int(float(maximum.upper())*10**6)+2
-        if not all(v<arb(scaled)/10**6 for v in values):raise ArithmeticError('Rounding failed for a control envelope')
-        bounds.append(scaled)
-    return bounds
+        sec=norm_upper([sum(k*k*abs(z).upper() for k,z in enumerate(c)) for c in cols])
+        scores=[]
+        for j in range(N):
+            xyz=[]
+            for c in cols:
+                # Exact real part of the product, including both signs of the Fourier data.
+                xyz.append(sum((z.real*circle[(k*j)%N].real-z.imag*circle[(k*j)%N].imag
+                                for k,z in enumerate(c)),arb(0)))
+            scores.append(millionths(norm_upper(xyz)+sec*step**2/8))
+        bounds.append(max(scores))
+    # Every rational interior row is a convex combination of the two inner
+    # endpoint controls. Cover also its binary64 representation, used by BSpline.
+    sup=[norm_upper([sum(abs(z).upper() for z in c) for c in trace]) for trace in J]
+    roundoff=max(sum(ar(abs(Q.from_float(float(w))-w))*v for w,v in zip(row,sup,strict=True)).upper()
+                 for row in rows)
+    work=millionths(arb(max(bounds))/10**6+roundoff)
+    return bounds,work,str(roundoff)
 
 
 def cutoff(t):
@@ -58,22 +73,33 @@ def cutoff(t):
 
 
 class Primary:
-    def __init__(self,Z,left,right,op):
+    def __init__(self,Z,left,right,op,precertified=None):
         self.axis=Z;self.L=L=Z.L;self.cut=op['corner_radius'];self.width=op['angular_width']
         self.modes=Z.modes;self.fft_errors=Z.fft_errors
         if not 0<self.width<np.pi/4 or 2*self.cut>=L:raise ValueError('Collar widths must leave an open middle and disjoint mirrors')
         C=np.concatenate((old.unique_rims(left,Z.labels,False),old.unique_rims(right,Z.labels,False)))
         self.C=C;self.region={}
-        for h in op['edge_knot_lengths']:
-            k,weights=split_spline(L,h);bounds=control_enclosure(C,weights,op['control_circle_nodes'])
-            self.region[str(h)]=bounds
-            if Q(max(bounds),10**6)<Q(op['D_upper'])/2:break
-        else:raise ArithmeticError('None of the hard-rim bases fits the required origin-radius ball')
-        self.base_radius=max(bounds)/10**6;self.k=np.array(list(map(float,k)))
-        self.W=BSpline(self.k,np.array(weights,dtype=float),5,extrapolate=False)
+        if precertified is None:
+            for h in op['edge_knot_lengths']:
+                k,weights=split_spline(L,h)
+                bounds,work,roundoff=control_enclosure(C,weights,op['control_circle_nodes'])
+                self.region[str(h)]=dict(canonical_control_bounds=bounds,
+                                         working_weight_radius_millionths=work,working_weight_error=roundoff)
+                if Q(work,10**6)<Q(op['D_upper'])/2:break
+            else:raise ArithmeticError('None of the hard-rim bases fits the required origin-radius ball')
+            self.base_radius=work/10**6
+            self.k=np.array(list(map(float,k)))
+            self.W=BSpline(self.k,np.array(weights,dtype=float),5,extrapolate=False)
+            self.chart_certificate=dict(canonical_radius_upper_millionths=max(bounds),
+                working_primary_upper_millionths=work,working_weight_error=roundoff,radial_support=float(h),
+                tested_hard_control_bounds=self.region,positive_ball_radius_rational=op['D_upper']+' / 2')
+        else:
+            if (Z is not precertified.axis or not np.array_equal(C,precertified.C) or
+                precertified.chart_certificate['positive_ball_radius_rational']!=op['D_upper']+' / 2'):
+                raise ValueError('A different hard-rim primary cannot share this bound')
+            self.base_radius=precertified.base_radius;self.W=precertified.W
+            self.k=precertified.k;self.chart_certificate=precertified.chart_certificate
         self.knots=np.unique(np.r_[self.k,Z.knots,0.,self.cut,L-self.cut,L])
-        self.chart_certificate=dict(canonical_radius_upper_millionths=max(bounds),radial_support=float(h),
-                     tested_hard_control_bounds=self.region,positive_ball_radius_rational=op['D_upper']+' / 2')
         self.rimdiff=[]
         for end in (0.,L):
             self.rimdiff.append([self.axis_delta(np.array([end]),i)[:, :,0,:] for i in range(4)])
