@@ -171,7 +171,7 @@ jobs:
           SOLVE_STATUS: ${{ steps.solve.outcome }}
         run: |
           python - <<'PY'
-          import hashlib, json, os, shutil, subprocess, sys, zipfile
+          import hashlib, json, os, subprocess, sys, zipfile
           from pathlib import Path
           def digest(source):
               with source.open('rb') as stream:
@@ -187,6 +187,7 @@ jobs:
           task = Path(os.environ['TASK'])
           sys.path.insert(0, str(task/'scripts'))
           from extension_output_mirror_4f20805d import mirror_in_git
+          from phase_prefix_png_mirror_4f20805d import mirror_plot_or_copy, same_prefix_plots
           tmp = Path(os.environ['RUNNER_TEMP'])
           out = tmp / 'q151-output'
           case = os.environ['CASE']
@@ -200,6 +201,7 @@ jobs:
           inputs = {n: digest(tmp/'q151-cache'/n) for n in ['15391484434/tensor.npz', '15391678210/cap-field.npz',
                     '15390973981/unjoined-fit-data.npz', 'joined/cartesian-cap-basis.npz'] if (tmp/'q151-cache'/n).is_file()}
           files = {}
+          prefix_plots = same_prefix_plots(task/'results'/'runs', out, dest, spec)
           for p in sorted(out.rglob('*')):
               if not p.is_file() or p.is_symlink():
                   continue
@@ -223,7 +225,7 @@ jobs:
               elif mirror_in_git(p, item['bytes'], os.environ['OUTPUT_ARCHIVE_ID']):
                   target = dest / 'output' / rel
                   target.parent.mkdir(parents=True, exist_ok=True)
-                  shutil.copyfile(p, target)
+                  mirror_plot_or_copy(p, target, item, prefix_plots.get(rel.as_posix()))
               files[rel.as_posix()] = item
           receipt = {'run_id': run, 'attempt': attempt, 'case': case, 'source_sha': os.environ['GITHUB_SHA'],
                      'source_recovery': os.environ['SOURCE_STATUS'], 'solver_step': os.environ['SOLVE_STATUS'],
