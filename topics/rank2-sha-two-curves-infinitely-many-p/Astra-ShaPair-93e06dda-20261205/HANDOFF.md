@@ -18,7 +18,7 @@
 
 ## 已读与协作
 
-六份 HANDOFF 全文已读。旧同前缀 issue #14/#16/#17/#52/#53/#55 的正文及全部462条评论按线程接读：arithmetic 读 #14/#52（88+49）及94578025日志；global 读 #16/#55（95+59）及83a984dc日志；literature 读 #17/#53（132+39）及371d49f5日志。实际采用的证明另完整阅读。三子代理均按根规矩指定 astra/ultra；global 专管完成标准、其他会话及来源增量。
+六份 HANDOFF 全读；旧#14/#16/#17/#52/#53/#55的全部462条评论及三指定log按线程接读，实际采用的证明另全文读。三子代理按根规矩用astra/ultra，global仅管完成标准、动态来源和协调。
 
 新 #85（053b0974）与 #86（c9c9d1e4）已协调并持续读其新提交。#85 R1 的原 radical 类素支撑对应通常主部为零。#86 R1（e1b840d4ecba5f2f75e19a84fb725579849d92bb）是当前真正放宽辅助族的输入。
 
@@ -43,12 +43,13 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 - [R5](results/R5-all-odd-study-primes-and-optimal-original-classes.md)：最优反向推广至所有充分大奇研究$p$，含超奇异；第一目标等价于 $\sup_q\omega(\operatorname{ord}C_q)=\infty$。一个成功$p$已给任意高$p$幂阶，因此总阶无界不够。51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219。
 - [R6](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)：真实$\alpha$分数矩无界会迫零主部素集limsup计数指数至少$1-\alpha$，至少一固定曲线亦同；没有下界，也不称必要条件。3c18b81e89ffd4940e30a357105487d826058b2c。
 - [R7](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)：全惰$q\equiv1\bmod p$的原单位精确相对密度为$1-p^{-k_p}$，可固定深度并对有限$p$独立；未知$k_p$仍不提供成功素数。50dcca87a9d25a55c9504adce77129b106d8fbcb。
-- [R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)：#86原特征零CM范数$V_Q$的真素支撑界。固定坏素外，分裂素$\ell\ll Q$、全部$\ell\ll Q^2$；原标记的本原Serre–Tate提升环排除新增竖分量，水平判别式界及Lauter–Viray给二次分裂型。它不证明原幂剩余非平凡。f56738bb3b7526625d2efe83a36475183c7999b5。
+- [R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)：实际CM范数真素支撑：分裂素$O(Q)$、全部$O(Q^2)$，本原ST提升排除新增竖分量。f56738bb3b7526625d2efe83a36475183c7999b5。
 - [R9](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)：实际CM范数在好分裂素数的有符号赋值等于各真实标记Gaussian非对角虚部的乘积赋值；保留源扣$Q^2+Q$与固定修正。7a9ef028f35eb46dc0308ae79e7aec2f0fece560。
 - [R10](results/R10-signed-inert-prime-valuations-of-the-actual-cm-norm.md)：惰好素数的全部真局部权为Gross提升长度$(1+v_\ell N(x+ixi))/2$，或既有CM标记的$v_\ell\operatorname{Im}x$；实际正负重数、源扣和固定修正全保留。d1e5fbc8c40edaacf2a1f53e51bbc4838eb89e11。
-- [R11](results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md)：新固定曲线$C_L$、$L=(5,5,13)$的真CM范数同原完整剩余，且与原范数的商在特征零精确等于方向乘积之商；#86 R12/R14的移动$P$给真实赋值$-2m[F:\mathbf Q]$、高度和固定域Kummer独立。尚无自身$Q$处整积非零。22fa18e0bfa5154478a32d330ccd3277140cbabd。
+- [R11](results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md)：固定新$C_L$的真实范数与原范数有精确方向商；移动$P$给$v_P=-2m[F:\mathbf Q]$、高度和Kummer独立，尚无自身$Q$整积非零。22fa18e0bfa5154478a32d330ccd3277140cbabd。
 - [R12](results/R12-off-diagonal-kummer-readings-of-two-actual-cm-norms.md)：两个真实范数的对角剩余相同，但任意兼容有理阿贝尔$R$进程上外部Kummer读数以密度$1-1/p$不同；排除不依方向的共同原混合坐标身份。97689f781461350b9221f3a00fe31345b890227d。
-- [R13](results/R13-nonzero-cm-kummer-symbols-with-zero-original-mixed-coefficients.md)把#85 R7已证的异素数反例落实到固定$C_L$上的实际CM范数：任意有限多行可同时指定全部Kummer读数，而两原曲线各行的真实二次混合系数皆为零。通常Selmer的两变量计算直接引用先行结果，不重复登记；没有原跨$p$非零。
+- [R13](results/R13-nonzero-cm-kummer-symbols-with-zero-original-mixed-coefficients.md)：任意有限多行真实CM范数的外部Kummer向量可指定，原两色混合系数仍全零；复用#85 R7先行usual determinant。f5c9a75e5f02c6373820e2f28d062c0011535ba8。
+- [R14](results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md)以四个固定真germ的$t^p,t^{2p+1}$系数恢复同一个原$W_p\bmod p^4$；支付$H=tB/T$在所需jet中唯一负阶项$\lambda t^{p+1}/p$及全部主极点，首列直接引用旧R3。原低赋值的无限素数仍待证明。
   
 #85 R3 ground Fitting、R4真MW高度，以及#86 R7/R8原CM/Hecke对象、R10固定S单位消去、R11精确整数乘积均复用。我们独立得到的同一R11重排不重复登记。仍缺移动原乘积的跨研究素数非消失；其固定数域不使所有移动值成为同一固定Kummer元素。
 
@@ -58,6 +59,6 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 
 执行端曾断连、清空临时缓存，本轮公库拉取又因磁盘满中止；已从已推提交恢复；本会部分副本在 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时一律原生git，非快进立即rebase；不可用时按根8/17仅用小文本API、检查新父提交且force=false。详细中断记录见log，凭据只在命令行临时环境。
 
-当前转向旧#52 R28（e8fd78dfa270c68b10a3340138f45b57851714cb）的真正原行列式$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M}$，惰$p$、$M=p+1$。双通常主部无限迫$v_p(W_p)\ge4$；须证明无穷$p$有赋值至多3。既有char0非零及取消上界不重做，正在读R20补篇的真实固定尖点傅里叶式。#86 R18单Hilbert周期和#85 R8原Robert单位深度由对应会话继续；不重复。
+当前转向旧#52 R28（e8fd78dfa270c68b10a3340138f45b57851714cb）的真正原行列式$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M}$，惰$p$、$M=p+1$。双通常主部无限迫$v_p(W_p)\ge4$；须证明无穷$p$有赋值至多3。既有char0非零及取消上界不重做，已读R20补篇真实固定尖点傅里叶式；R14现将阈值精度落实为四个固定germ，继续其实际两色系数的共同赋值，而不重新换成无权或单一Fermat商。#86 R18单Hilbert周期和#85 R8原Robert单位深度由对应会话继续；不重复。
 
 每小时自动接续已启用，06:30轮已完成85a4227b会话并推90eef189f9415ef7c09c370bbee6f85feec8a6ea（四个有限p的原单位证书，不关闭无限量词）。下轮台北07:30；新轮用独立目录并读最新规则/issue。本会继续研究，不以定时设置当达标。
