@@ -43,3 +43,10 @@
 - R6 已发布3c18b81e89ffd4940e30a357105487d826058b2c，#84评论7425190154。每小时自动接续任务已成功启用，下一次台北06:52，保持完整目标与独立会话目录；未宣称数学完成。
 - R7 原稿孤立blob fd84095a434b3fa26152511f303884fa804018d8，经root全文核、literature独立核实际地方Kummer、对称符号、零纤维均匀、全样本BF范数。已打开Morgan–Smith v3原文及R35一般q范数补全文；消去最后段不必要的Fitting范围引用，用统一unit⇒t=2且障碍非退证明。
 - 精确密度覆盖全部惰辅助进程，仍依原未知k_p，未得跨p非零。执行端仍502，完整文本与顺推由允许的小文本API保全。
+
+2026-12-05 台北 / R8
+- R7已推50dcca87a9d25a55c9504adce77129b106d8fbcb，#84评论7425479189；每小时自动接续首次已提前至06:30，以继续核读和推导，不宣称数学完成。
+- 执行端恢复后先actual pull至公dccda9e/私34efffdd，提交前再次断连并清空临时副本；远端R8路径历史为空。重建本会resume5部分副本并actual pull至公89abf73d8bf00bcd0c10ead164b8862c520182d1、私cddf3454f44e9cc204de089cf014558b6481a18e，三README blobs不变。
+- #86 R11先行登记了与本会独立推导相同且号更精确的整数乘积，立即停止重复登记并复用。R8另研究actual特征零V_Q而非其剩余域代表。
+- CM支撑初稿2e90adaa6f21ffa7243bffe82d67cbfcecd433fb的竖分量缺口，以root提出且literature独立核定的primitive ST marked germ闭合：选实际水平组件的带标记闭包，formal ring为W(k)[[u,v]]，canonical lift在同一组件且源j超越Q，故若special分支整落则char0分支整落，矛盾R7逐分支proper。Katz Th2.1(1)–(4)原文及Lauter–Viray Th1.1/Cor1.3均已核。
+- 实际V_Q支撑有二次上界、分裂素线性上界；没有得到原Q处非p次幂。继续有符号交数/移动乘积非消失。

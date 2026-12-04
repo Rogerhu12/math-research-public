@@ -13,3 +13,5 @@
 - **R6（已证明，中间推论）**：[分数矩与零原主部素数的计数指数](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)。原循环阶的任一 $0<\alpha<1$ 次归一矩若无界，则原通常主部为零的研究素数集具有至少 $1-\alpha$ 的 limsup 计数指数；至少一固定原曲线亦然。证明支付无限稀疏素集的 Euler 乘积、Brun–Titchmarsh 分段和 Rankin 尾。没有证明原循环矩的所需下界。
 
 - **R7（已证明，中间结果）**：[全部惰辅助素数上的原单位类分布](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)。对充分大奇研究 p，令k_p为原零主部曲线条数，则在所有好惰q≡1 modp中原二次单位事件的精确相对密度为1−p^(−k_p)；可指定深度，有限p的同辅助事件独立。证明原无旧分裂的finite-flat Kummer与全样本相对范数比较。没有给k_p>0的新研究素数。
+
+- **R8（已证明，中间结果）**：[实际Gaussian CM范数的素支撑](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)。对#86 R7的实际有理$V_Q$（选固定Borcherds函数），固定例外外任何支撑素数均$O(Q^2)$；在Q(i)分裂者为$O(Q)$，来自同Gaussian域的素数幂导子。通过保留原组件的本原Serre–Tate局部环排除新增竖分量。没有原幂剩余或无界研究素数的非消失结论。

@@ -57,3 +57,9 @@ $\sup_{q\ {\rm good},\ q\equiv3\pmod4}\omega(\operatorname{ord}C_q)=\infty,$
 [#85 R4](../Astra-ShaPair-053b0974-20261205/results/R4-real-simultaneous-tame-regulators.md) 已提供实际 MW tame 高度的非退化正密度族，并可与完整残余障碍矩阵同 q。若 usual Selmer 自由秩为 $2+u$，完美矩阵在原 MW 块抽出 $(g-1)^2$ 与一个单位后，补块增广仍有 $u$ 个自由方向；$u>0$ 时二阶余因子的增广为零。故该真实高度输入仍须排除 $T_p\Sha$，不能只把两行 MW 块的秩当整个 Selmer 余秩。
 
 [R7](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md) 在全惰辅助进程上算出原单位事件的精确概率。若 $k_p$ 是两条原曲线中零通常主部的条数，则相对密度为 $1-p^{-k_p}$；固定深度和有限多个研究素数的同 q 事件也独立。这支付了原先最小范数族上的额外旧地方分裂限制，全部使用 actual finite-flat Kummer 条件。但 $k_p$ 仍为原未知算术量：若 $k_p=0$，单位事件对每个 $q$ 都不发生。不能用这一概率式本身推 $k_p>0$ 无穷，也不把单位测验代替 R5 的非单位有限性见证。
+
+## 真 CM 范数及其移动素支撑
+
+#86 R7/R8 将原分裂辅助路线化为固定Gaussian CM点上随$Q$变化的完整Hecke/Borcherds值；R10可消去任给固定$S$的单位，R11给无未知号的整数乘积。本会直接复用R11，不重复登记同一重排。
+
+[R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md) 证明实际特征零有理$V_Q$的支撑限制：固定坏素外，非零赋值来自与$1728$相交的判别式$|D|\ll Q^2$；分裂$\ell$只能由$D=-4\ell^{2a}$贡献，因而$\ell\ll Q$，其余$\ell\ll Q^2$。证明保留实际标记，并以本原Serre–Tate提升环排除新竖分量。它尚未给有符号局部交数，更不蕴含这些$Q$处的$p$次幂剩余非平凡。R11的较小有理代表只有剩余域意义，不能与实际$V_Q$逐素赋值相等。

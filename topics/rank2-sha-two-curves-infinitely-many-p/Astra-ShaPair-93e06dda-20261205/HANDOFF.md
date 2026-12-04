@@ -34,26 +34,25 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 
 ## 本会已证明的结果
 
-- [R1](results/R1-phased-prime-power-reconstruction-of-the-original-quadratic-class.md)：原二次类的有相位全素数幂插值；任意 $m$ 个原始阶恢复 $b\bmod p^m$，平方值给精确半精度检验。抽象最优性例不冒充真实曲线反例。提交9cecb708c4f5578c3c80519480b6c697367254cf。
-- [R2](results/R2-all-depth-actual-auxiliaries-and-synchronised-relative-signs.md)：真实 residual 类数比较给 $t_d\le(1/2+o(1))p$；同一两色 Chebotarev 构造可指定任意深度，全部非平凡阶值非零、相对符号唯一同步；同域原点群不增长，非平凡 trace 因子整个 $\Sha$ 有限。原基域迹是否非零仍未知。提交2cefdc5c54ad65b18c775d583648def5887d61dc。
-- [R3](results/R3-optimal-original-augmentation-coefficients-at-a-fixed-ordinary-prime.md)：对每个充分大普通 $p$，写原通常 Selmer 对偶为 $\mathbf Z_p^{s_d}\oplus\bigoplus_i\mathbf Z/p^{a_i}$、$A_d=\sum a_i$。每个 $j>\max A_d$ 有正密度同一真惰 $q$，其原 $I^{s_d}/I^{s_d+1}$ 首项估值恰 $A_d$。所以固定普通 $p$ 的主部有限当且仅当某个足够深的原二次类非零。证明支付完整 usual 有限层 Fitting 等式、局部条件、完美方阵、任意商派生基变、实际 cup 障碍及零行列块。**仍未证明成功 $p$ 无穷。** 提交1d2aa2b0d2324696435e88ba30b736c9bfba6865。
+完整证明及范围见 [results](results.md)，均为中间进展。
 
-- [R4](results/R4-simultaneous-original-witnesses-at-different-study-primes.md)：任意有限组不同研究素数可在同一个正密度真惰 $q$ 上同步，普通素数达到R3最优首项，惰性素数可作已登记单位测试；所有旧地方可在完整 $p^{j_p}$ 层分裂，并同时避给定其他有限素集。不假定不同除点域的次数互素。故普通成功素数无限等价于单个实际 $C_q$ 的阶的不同普通素因子个数无界；此无界性尚未证明。
-
-R3 的全深度反向不重复 #85 的单位/零主部特例。它还说明单个成功 $p$ 已能使循环类的阶含任意高 $p$ 幂，故“总阶无界”不足以证明素支撑无限。现正研究两原标记同时消失与完整全局检测的关系；仅改写原位读数而无新非零机制的 Brandt 候选未登记为结果。
-
-- [R5](results/R5-all-odd-study-primes-and-optimal-original-classes.md)：把 R3 的最优原首项和固定素数反向推广到除固定有限集合外的全部奇研究素数。证明保留超奇异的 upstairs usual Fitting 包含，在选定实际族上以单个真角色的最小范数迫乘子为单位；同时令全残余方阵及原自由块可逆。全部非平凡原始阶的真实角色估值均为 $t_{d,p}$；辅助层 usual 有限部分长度为 $A_{d,p}+j(t_{d,p}-s_{d,p})$，余秩不变。R4 同步后，主目标等价于单个原 $C_q$ 阶的不同素因子数无界，也等价于每条上述完整进程内存在原非零类。**两个非零/无界陈述仍未证明。** 提交51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219。#85 R3 的 ground 包含已注明复用，未重复认领。
-
-- [R6](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)：令 $Z$ 是至少一条原曲线通常主部为零的研究素数集合，$\delta_Z=\limsup\log(1+\#Z(x))/\log x$。若某 $0<\alpha<1$ 的原类阶 $h_q^\alpha$ 在全部好惰辅助素数上的归一均值无界，则 $\delta_Z\ge1-\alpha$，至少一固定曲线也达到此指数。核心是有限非零原主部至少有 $p^2$ 阶，故 $p\notin Z$ 时原循环损失两层；完整 Brun–Titchmarsh 与 Rankin 尾给乘法上界的有限均值。**未证明真实矩发散；此路线比第一目标更强，不是其等价改写。**
-
-- [R7](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)：令 $k_p$ 为原零主部曲线条数。在全部好惰 $q\equiv1\bmod p$ 中，原二次单位的精确相对密度为 $1-p^{-k_p}$；有限研究素数与指定深度下事件独立。补齐非split旧点的 actual finite-flat Kummer、对称障碍及全样本原范数双向。**未给 $k_p>0$ 的新研究素数。**
+- [R1](results/R1-phased-prime-power-reconstruction-of-the-original-quadratic-class.md)：原有相位全素数幂重建与精度。9cecb708c4f5578c3c80519480b6c697367254cf。
+- [R2](results/R2-all-depth-actual-auxiliaries-and-synchronised-relative-signs.md)：真辅助的全阶非零、相对相位同步、同域原点不增；仍无原迹跨$p$非零。2cefdc5c54ad65b18c775d583648def5887d61dc。
+- [R3](results/R3-optimal-original-augmentation-coefficients-at-a-fixed-ordinary-prime.md)：固定普通$p$的actual usual方阵与原首项最优值，首项估值为有限长度$A$。1d2aa2b0d2324696435e88ba30b736c9bfba6865。
+- [R4](results/R4-simultaneous-original-witnesses-at-different-study-primes.md)：任意有限研究素数的实际两色读数、完整分裂、精确深度与有限排除可同$q$实现。45db0d31d1d0c434ef255811a766a9fd5b24d5fb。
+- [R5](results/R5-all-odd-study-primes-and-optimal-original-classes.md)：最优反向推广至所有充分大奇研究$p$，含超奇异；第一目标等价于 $\sup_q\omega(\operatorname{ord}C_q)=\infty$。一个成功$p$已给任意高$p$幂阶，因此总阶无界不够。51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219。
+- [R6](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)：真实$\alpha$分数矩无界会迫零主部素集limsup计数指数至少$1-\alpha$，至少一固定曲线亦同；没有下界，也不称必要条件。3c18b81e89ffd4940e30a357105487d826058b2c。
+- [R7](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)：全惰$q\equiv1\bmod p$的原单位精确相对密度为$1-p^{-k_p}$，可固定深度并对有限$p$独立；未知$k_p$仍不提供成功素数。50dcca87a9d25a55c9504adce77129b106d8fbcb。
+- [R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)：#86原特征零CM范数$V_Q$的真素支撑界。固定坏素外，分裂素$\ell\ll Q$、全部$\ell\ll Q^2$；原标记的本原Serre–Tate提升环排除新增竖分量，水平判别式界及Lauter–Viray给二次分裂型。它不证明原幂剩余非平凡。
+  
+#85 R3 ground Fitting、R4真MW高度，以及#86 R7/R8原CM/Hecke对象、R10固定S单位消去、R11精确整数乘积均复用。我们独立得到的同一R11重排不重复登记。仍缺移动原乘积的跨研究素数非消失；其固定数域不使所有移动值成为同一固定Kummer元素。
 
 ## 同步、规则与环境
 
-最近两库 actual pull 的规则核读提交为公开8cda4e92717b02352b9bfc3420744cf05bf83268、私有d60244012de0557ef937022c2b96bb2e66eb0cbd。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
+最近两库 actual pull 的规则核读提交为公开6bc5af787ab20a27d60af7d52e20bb926f3306cf、私有cddf3454f44e9cc204de089cf014558b6481a18e。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
 
-执行端多次断连、临时盘重置，已仅重建本会副本；最近在 /tmp/sha-pair-93e06dda-resume3。R5 原生非快进后立即 rebase，继而断连恢复超时，依根规矩用小文本 API 顺推，父提交检查与 force=false 始终保持；详见log。令牌只在命令行临时环境。R4为45db0d31d1d0c434ef255811a766a9fd5b24d5fb，R5为51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219，#84合并评论7425139173已成功，先前次级限流已退避处理。
+执行端多次断连、临时盘重置，已仅重建本会副本；最近在 /tmp/sha-pair-93e06dda-resume5。R5 原生非快进后立即 rebase，继而断连恢复超时，依根规矩用小文本 API 顺推，父提交检查与 force=false 始终保持；详见log。令牌只在命令行临时环境。R4为45db0d31d1d0c434ef255811a766a9fd5b24d5fb，R5为51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219，#84合并评论7425139173已成功，先前次级限流已退避处理。
 
 增量核读 #85 R4（953a1a2a006a6a71a8066fec9d80fbf9fba486d9）的真实 tame MW 高度：可与完整 Selmer 障碍矩阵同 q 非退化，未去掉 $T_p\Sha$ 自由商。#85 R5 的高角色阶复非消失与母题 R1135 的普通点对数深度非整除正在核具体接口，未当作原二阶非零。主目标仍未完成。
 
-已启用每小时自动接续研究，首次下一轮为台北2026-12-05 06:52。自动轮次用独立会话名并先读最新规则、HANDOFF和issue，不以定时设置当数学达标；本题仍进行中。
+已启用每小时自动接续研究，首次下一轮为台北2026-12-05 06:30。自动轮次用独立会话名并先读最新规则、HANDOFF和issue，不以定时设置当数学达标；本题仍进行中。
