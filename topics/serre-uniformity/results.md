@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1877：原指定非挠点的两臂比超越与满活跃奇商有限**：[R1877](results/R1877-true-period-ratio-transcendence-and-finite-Hecke-whole-quotient.md)：逐箭头核原Serre tensor/image、固定系数槽和实际good Hecke，得到同一Q简单因子的代数Lie满射。指定点版p-adic analytic subgroup theorem给投影不落任一代数线；以实际odd算子将 $q/\sqrt M$ 代数化，消除原生成元共同标度，得 $x_\psi z_\psi\ne0$、$x_\psi/(z_\psi\sqrt{M_\psi})\notin\overline{\mathbf Q}$。故真实满活跃商 $I/((Mz^2-x^2)I^{-1})$ 有限，浅三次d有限但无统一上界。
+
 - **R1876：实际whole的最大完整Hecke商及素域四槽**：[R1876](results/R1876-maximal-full-Hecke-whole-quotient-and-third-digit-capacity.md)：在原负纯格 $\Lambda$ 上，$\Lambda/(\mathcal M+q\mathcal M)\simeq\mathcal O/(M-A^2)\pi^2\mathcal O$。若 $d=v_\pi(M-A^2)$，保 $p^2\ne0$ 恰 $d\ge5$，而whole模 $p^s$ 保q恰 $d\ge3s-2$。三位容量的四槽全在 $\mathbf F_p$，尤其要求 $(-c/p)=+1$；真实两位完整Abel行通过此商恰要求 $d\ge4$。CM自由增广另保，未添加未证的第三位迹协变。
 
 - **R1875：真whole输入的中权四次返回与完整补偿**：[R1875](results/R1875-actual-middle-fourfold-return-and-whole-compensation.md)：由真实Rankin–Cohen整同构运输 $A=(T_p^{mid})^2$ 和 $P=(T_p^h/p)^2$，在同一三维负链读 $C=(A-P)/p$ 的行列式首差。指定整whole $\Omega_w$ 给 $f(A^2\Omega_w/p)=-F_3\overline{G_m(0)/p}$，并独立于同剩余运输的选择。若中权深度一则返回确不属whole；补回原 $P^2$ 后该单位精确抵消。
