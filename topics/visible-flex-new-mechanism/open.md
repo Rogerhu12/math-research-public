@@ -1,18 +1,18 @@
 # Open：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 08:54 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 09:38 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
 
 ## 当前推进对象（以下早期阶段读数保留为历史）
 
-小芯固定有限59903，原30目标LP/8斜线/472943两口Poisson均付。新[47298684624](notes/2026-12-04-47298684624-bounded-normal-moments-miss-the-traces-and-the-complete-position-develops-curvature-spikes.md)八个法向对偶的150矩均未合；40纯幅+3新LP/15幅仅收一次，独立κ154.59/139.32，工作网漏内部峰。根从已付stage0的nodal A_rr消两矩、精确积分两次为唯一C²位移，做全span导数界和新实体检查；不重旧8dual/3LP/55幅。[真q69格迁移](results/R938-the-true-shoulder-jet-preserves-the-complete-reciprocal-lapse-curvature-and-latitude-gates.md)是另一隐式目标，不混同59903精化。
+小芯固定有限59903的[473025一致二阶原函数](notes/2026-12-04-47302564260-an-exact-second-derivative-primitive-removes-new-spikes-but-not-the-carrier-obstruction.md)已经完成，移除了新增尖峰而全图仍g.69364/κ9.59288。后[473054完整N/U→真实X](notes/2026-12-04-47305462651-complete-frame-ritz-positions-reduce-derivative-energy-but-fail-the-spatial-guards.md)恢复原未加Green父体，用周期90a51及高度65e108各两积分层得196新系统；八纯幅/一LP四幅全拒，末控0，非新改善。全部源角系数与径K0/M已存，可直接用于新的二导/硬领空间变分，不能重算旧FFT/旧失败幅。
 
-全局已给[完整Gauss方向](results/R938-a-complete-family-of-Gauss-directions-joins-both-true-rims-on-the-repaired-smaller-core-metric.md)和[两端平行架到实际钳位空间场](results/R938-one-registered-Gauss-field-gives-a-clamped-Cartesian-annulus-and-a-frequency-resolved-bound-on-its-actual-metric.md)。exact正在唯一首返完整N/U归档，两端全架、全环Gauss面积及有限w变化均在同g上；根接curl/Poisson真实空间投影。首个N/U不等于已存在嵌入或小Gram。
+完整Gauss路线已将两端方向、signed面积、每纬周期与高度的构造写清；473075的两椭圆场虽H1.15571/1.15286进入窗，实际curl47224/26261、原函数Gram488151/106331仍严重失败。exact现在沿真实y构造低导j/Z并用完整仿射4×4法导LMI和显式双特征传播，不再单独扭球图选高度。新N/U必须经过真实X的全部Gram/曲率/法球，框自身正交不等于空间等距。
 
-主轴固定62777的新472976守门以12新LP/96幅得7个真实步，g.22275/.22317、κ4.62483/4.61808、球.01467/.00208；Gauss误反升8.68，仍不合。完整输入与所有旧真flux/必要门保留，不重复主轴七姿试步；exact已转完整N/U主构造。
+主轴固定62777保留472976完整控7fa82d04；12新LP/96幅的七步仍g.22317、κ4.62483、D下×κ>11.26，不合格。所有旧七姿/真flux工作已付，当前不重复。
 
-宽固定a6fae，新[47299742245](notes/2026-12-04-47299742245-a-bounded-wide-annulus-with-a-broad-physical-height-and-two-harmonic-material-coordinates.md)高度LP＋双谐和材标＋4实际空间方向后六网κ最大6.04148，独立全网g.502769、球.023452/.011892。自由有限环已全域证嵌入和含球，真闭体/管未成。cap沿完整e1e3e759形继续降低实际曲率/Gram/双球，另保低球e2b3世界；纯重标不改变实体曲率。
+宽固定a6fae的[473039完整真极盘开领](notes/2026-12-04-47303954719-the-archived-polar-collar-removes-the-proved-wide-curvature-spike.md)消除被Arb确认的16.819接合峰。后[473061联合实体及双材](notes/2026-12-04-47306190555-the-wide-shell-and-both-material-coordinates-after-a-joint-metric-fit.md)以5新Schur方向/13双网幅得到完整d3d5a71b：独立g.3114952、六网κ≤4.568843，R≤1.5299231，双球仍穿.0068376/.0060798。面积[7.587964,7.617613]对目标≥7.731161仍有>.11354缺口，排该固定像所有重标。cap接逐角严格凸闭口的真实弧长重建，保持相同目标与开放硬领，可统一移动完整接收盘；必须同时付完整Y的六导、真实曲率与全域管。
 
-最新官据、全部恢复哈希及真pull以[HANDOFF](HANDOFF.md)为准。
+全局证明/索引由global持续维护；GAPS/results旧近100KB已逐字归档并精简。HANDOFF记录实际native43及当前源/工件身份，下一真pull绝限10:24:43 UTC。尚无合格闭族，继续。
 
 ## 1. 历史阶段与保留的完整物体
 
