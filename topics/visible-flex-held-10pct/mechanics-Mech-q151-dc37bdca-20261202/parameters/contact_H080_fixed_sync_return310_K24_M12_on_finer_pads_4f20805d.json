@@ -1,0 +1,60 @@
+{
+  "schema": "q151-H080-fixed-sync-actual-return310-M12-same-space-finer-pad",
+  "anchor": {
+    "run": "47253833916",
+    "case": "contact-H080-fixed-sync-return310-K24-M8-to-M12",
+    "source_sha": "386143312dba106fbab2dc996d6aae5b5d365840",
+    "producer_sha256": "b986524ea9416ae023c1144b3ce9202a0cc2db988dad40d52f77f797e9f3b4ea",
+    "receipt_path": "results/runs/47253833916/extension-1-contact-H080-fixed-sync-return310-K24-M8-to-M12/run.json",
+    "receipt_sha256": "0c1d306867be3cbf036228edaf4a8d3a59752bb7bf0626be2df35169ece4e0d9",
+    "artifact_id": 15809339658,
+    "zip_sha256": "33046347715c8378b986a4614c0d09e6e73241d9a661f0a1108d36cd2d9ad426",
+    "zip_bytes": 41369458,
+    "producer_plan": "parameters/contact_H080_fixed_sync_return310_K24_M8_M12_4f20805d.json",
+    "producer_plan_sha256": "4ecdde225131ef6c03ad379761cfd64dcfdb41a422a78e3e94f671fd3f383506",
+    "summary_sha256": "0769cc4c98ee7680ab34874ad57536df6ade02a6fdc905c8180269fd7942e847",
+    "detail_name": "ritz_result.json",
+    "detailed_sha256": "8d69ee1d5944f6a2da72d555c6e9dcbeb19bc2465814bf575f710d280ac2d746",
+    "spectrum_name": "current_fixed_spectrum.json",
+    "spectrum_sha256": "7bc38457e19bd4b4d9da09ba91da32ecc301dd451170a37e747a21afd9f91097",
+    "spectrum_head": {
+      "dimension": 1808,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0063577215048024665,
+      "tolerance": 0.0002,
+      "projected_inf": 0.000004796557028896586
+    },
+    "endpoint": "completed/57346300a4057e981a1da1cf48dce03c28167bb3d733c472f84cceb9384ed568.npz",
+    "endpoint_sha256": "57346300a4057e981a1da1cf48dce03c28167bb3d733c472f84cceb9384ed568",
+    "x_sha256": "1d4cd03f6c01bddcb005070410805a51ee970b76c0e3783050339b89e098104f",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "progress_sha256": "b492708edfc0794f5c572aa7baf7e48d13528f35b09b836eb3d0e7d8cb65f7eb",
+    "h_mm": 0.8,
+    "index": 82,
+    "theta_deg": 310,
+    "direction": "decreasing",
+    "finer_pad_projected_inf": 0.015509066890791134
+  },
+  "native_archive": {
+    "artifact_id": 15761737653,
+    "case": "contact-h080-fixed-sync-L2-actual88-resume",
+    "receipt_path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+    "receipt_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+    "run": "47149935428",
+    "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+    "zip_bytes": 1424079,
+    "zip_sha256": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4"
+  },
+  "space": "K24_M12_F15_sync",
+  "coordinates": [
+    1815,
+    1808,
+    0
+  ],
+  "row_block": 256,
+  "common_face_grid": [
+    96,
+    512
+  ],
+  "loader_sha256": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817"
+}

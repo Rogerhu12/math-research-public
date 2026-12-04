@@ -892,3 +892,14 @@ cmp /tmp/q151-76-H6.json results/contact_H060_pressure36_angular1024_received_4f
 node scripts/receive_H040_three_positive_tails_4f20805d.mjs . parameters/receive_H040_three_positive_tails_4f20805d.json /tmp/q151-76-H4.json
 cmp /tmp/q151-76-H4.json results/free_shell_H040_actual_a0_30_45_i9_to23_received_4f20805d.json
 ```
+
+### 11.90 第七十七批，同步返310°细指垫与十五个自由壳代表态（4f20805d）
+
+[三项冻结请求](parameters/extension_jobs_4f20805d_batch77.json)。H150/.8固定指距、上下极片同步的返程i82在K24/M12保留1815个壳坐标、七个平均控制及原1808维允许空间。以同一G5/512壳梯度分别在48×1536和96×3072指垫上复核两端矩、总余力和两零行程。细垫校正后以共同96×512面网比原场，并分别核面峰的经向、周向采样以及完整谱。H150/.2软指返295°K20的G3预算断点余力0.00065160，尚无本级G5驻点。[细指垫与端矩登记](parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json)。
+
+H150/.1、.2、.4、.8 mm及独立D150/.6 mm，每个厚度取原48材料环、K57、M5、F15的满幅90°、零幅90°及30°井。旧2985列保留，新增462个肩部经向位移列。H组使用原G3单位膜与弯曲分量组成各自厚度的天然度量；D组用独立缩尺模型原.6 mm矩阵。每个父场先验完整空间及旧子空间的一阶余力，实际需要松弛时走本场校正，在G5复核能量、幅、反力及面峰。G3/G5源积分与L2/L3位移空间分别记录。[H150十二场](parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json) · [D150三场](parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json)。
+
+```sh
+node scripts/contact_H080_return310_and_H020_return295_progress_4f20805d.mjs parameters/contact_H080_return310_and_H020_return295_progress_4f20805d.json /tmp/q151-77-returns.json
+cmp /tmp/q151-77-returns.json results/contact_H080_return310_and_H020_return295_progress_4f20805d.json
+```
