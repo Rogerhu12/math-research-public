@@ -1,0 +1,154 @@
+"""Build, fit and independently read one complete fixed-material surface from the admitted geometry."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import time
+import traceback
+import numpy as np
+import r938_fit_the_complete_registered_spindle_bridge_after_equalizing_each_physical_quarter_latitude as root
+import r938_transport_the_two_physical_rims_without_a_short_position_collar_and_restore_the_transverse_mirror_jet as carrier
+import r938_move_one_registered_spindle_surface_in_original_material_coordinates_with_fixed_hard_rims_and_mirrors as real
+
+
+
+class SelectedRim(root.prior.Complete):
+    def __init__(self,cut_radius,*args):
+        super().__init__(*args);self.cut_radius=cut_radius
+    def ends(self,u):
+        key=u.tobytes()
+        if key not in self.memo:
+            first=[];last=[]
+            for start in range(0,len(u),64):
+                v=u[start:start+64]
+                first.append(root.prior.parent.geom.AngleRead(self.wa,v,32768).all(self.cf))
+                end=self.R.jet((self.cut_radius-self.c.P)/self.c.v,v,arrival=True)[0]
+                end[0,0,:,2]+=self.dh;last.append(end)
+            self.memo[key]=[np.concatenate(a,axis=2) for a in (first,last)]
+        return self.memo[key]
+
+
+class WholeCut(root.Full):
+    def __init__(self,portbody,*args):
+        self.portbody=portbody;super().__init__(portbody,*args)
+    def ends(self,u):return self.portbody.ends(u)
+
+
+def layout(full,control,op,spec,donor,knots=False):
+    nr,na,dr,du=spec;L=full.model.L
+    u=np.unique(np.r_[np.arange(4)*np.pi/2,2*np.pi*(np.arange(na)+du)/na])
+    s=np.unique(np.r_[0.,L,L*(np.arange(1,nr-1)+dr)/(nr-1),
+        full.model.axis.knot if knots else full.model.axis.knot[::4]])
+    W=full.position(s,u);p=np.array([full.model.axial(float(z))[0][0] for z in s])
+    hard=full.ends(u)
+    seams=[np.max(np.linalg.norm(W[:,j]-root.prior.parent.six(d),axis=-1),axis=1).tolist()
+        for j,d in zip((0,-1),hard,strict=True)]
+    if np.max(seams)>5e-7:raise ValueError('Complete physical six-trace seam changed')
+    g=real.FixedMaterial(s,u,p,W,control,donor,full.f.height)
+    rep=dict(seams=seams,station_count=len(s),angle_count=len(u),
+        minimum_center_margin=float(min(x['center_margin'] for x in full.reports)),
+        root_amplitudes=[float(min(x['root'] for x in full.reports)),float(max(x['root'] for x in full.reports))],
+        minimum_length_derivative=float(min(x['root_derivative'] for x in full.reports)),
+        minimum_positive_parameter_speed=float(min(x['material_positive_lower'] for x in full.invs)),
+        true_to_spline_speed_relative=float(max(x['physical_to_interpolated_speed_error'] for x in full.invs)),
+        full_projection_nine_error=full.parity.tolist())
+    return g,rep
+
+
+def main():
+    cli=argparse.ArgumentParser()
+    for k in ('config','parent','out'):cli.add_argument('--'+k,type=Path,required=True)
+    args=cli.parse_args();cfg=json.loads(args.config.read_bytes());op=cfg['operator']
+    out=args.out;out.mkdir(parents=True,exist_ok=True)
+    now=time.perf_counter_ns();doc=dict(status='entered',new_axis_programs=0,new_shoulder_or_cap_solves=0,
+        seeds=[],steps=[],held=[])
+    def save():
+        doc['elapsed_ns']=time.perf_counter_ns()-now
+        q=out/'summary.tmp';q.write_text(json.dumps(doc,allow_nan=False)+'\n');q.replace(out/'summary.json')
+    def write_npz(name,**obj):return root.prior.archive(out/name,**obj)
+    save()
+    try:
+        for pin in cfg['files']:
+            path=args.parent/pin.get('as_name',pin['name'])
+            with path.open('rb') as f:
+                if path.stat().st_size!=pin['bytes'] or hashlib.file_digest(f,'sha256').hexdigest()!=pin['sha256']:
+                    raise ValueError('The selected finite geometry or shoulder field changed')
+        loc=lambda i:args.parent/cfg['files'][i].get('as_name',cfg['files'][i]['name'])
+        result=json.loads(loc(3).read_bytes())
+        if not result['selected_continuation'] or result['strict_latitude']['physical_exclusions'] or result['strict_registered_meridians']['excluded_for_registered_data']:
+            raise ValueError('The parent records a strict obstruction or an unresolved terminal registration outside its window')
+        with np.load(loc(2),allow_pickle=False) as z:axes={k:z[k].copy() for k in z.files}
+        L,H=float(axes['L']),float(axes['height']);record=result['fixed_input']
+        if L!=record['length'] or H!=record['pole_height']:raise ValueError('The frozen metric, length or cap placement changed')
+        with np.load(loc(0),allow_pickle=False) as z:
+            cf=z['shoulder_primary_coefficients'][-1].copy();lower=z['six_at_labels'].transpose(1,0,2,3).copy()
+        with np.load(loc(1),allow_pickle=False) as z:
+            cap,ruled=root.prior.receiver(z);upper=z['physical_covered_cap_six'].copy()
+            actual_cut=record['final_radius']
+            if not .43<=actual_cut<=.70 or abs(actual_cut-.55)<1e-8:raise ValueError('The receiving circle was not changed')
+            stored_labels=z['material_u'].copy()
+            end=ruled.jet((actual_cut-cap.P)/cap.v,stored_labels,arrival=True)[0]
+        with np.load(loc(4),allow_pickle=False) as port:
+            check=end.copy();check[0,0,:,2]+=H-cap.H
+            if (float(port['p'])!=actual_cut or float(port['height'])!=H or not np.array_equal(port['u'],stored_labels)
+                    or np.max(np.abs(check-port['nine']))>1e-10):
+                raise ValueError('The complete meridian search and the convex-length surface use different receiving rims')
+        used=np.linspace(cap.P,.75,19)<actual_cut
+        upper=np.concatenate((upper[:,:28],upper[:,28:][:,used],root.prior.parent.six(end)[:,None,::2]),axis=1)
+        waist=root.prior.parent.prev.relief.Waist(cfg['design'],160)
+        parents=SelectedRim(actual_cut,carrier.geom.lift.MirrorLift(axes),cf,waist,cap,ruled,(lower,upper),op,{})
+        curves=carrier.Curves(axes,root.Ports(parents),op)
+        control=real.PositionControls(L,op['control_breaks'],op['angular_modes'])
+        rad=record['working_ball'];dh=H-cap.H;donors=[(lower,0.),(upper,dh)]
+        short=[(w[:,::2,::3],s) for w,s in donors]
+        zero=np.zeros(control.size)
+        doc.update(fixed_input=record,hard_turn_junctions=result['permanent_zero_knots'],control_size=control.size,
+            finite_axis_trace=curves.trace_read,raw_hard_corner_identity_error=curves.port_identity_error,
+            two_axes_to_raw_rim_transverse_reconciliation=curves.angle_endpoint_error)
+        save();best=None
+        def whole(pair):
+            return WholeCut(parents,curves,pair,op['register_order'],op,(lower,upper))
+        for pair in op['raw_length_rays']:
+            try:
+                work,read=layout(whole(pair),control,op,op['work'],short)
+                check,read2=layout(whole(pair),control,op,op['selection'],short)
+                a=work.inspect(zero,rad,False,op)[0];b=check.inspect(zero,rad,False,op)[0]
+                score=max(real.score(a),real.score(b));rec=dict(ray=pair,layouts=[read,read2],physical=[a,b])
+                if np.isfinite(score) and (best is None or score<best[0]):best=(score,pair,work,check)
+            except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:rec=dict(ray=pair,failed=repr(e))
+            doc['seeds'].append(rec);save()
+        if best is None:
+            doc['status']='no_regular_two_grid_length_seed';save();return
+        old,pair,work,check=best;doc['fixed_length_ray']=pair;z=zero.copy()
+        for tr in op['physical_trusts']:
+            d,entry=real.direction(work,z,op,rad,tr);entry.update(center=z.tolist(),direction=None if d is None else d.tolist(),trial=[],accepted=0)
+            doc['steps'].append(entry);save()
+            if d is None:continue
+            selected=(old,z.copy(),0.)
+            for frac in op['fractions']:
+                trial=z+frac*d
+                try:
+                    reads=[v.inspect(trial,rad,False,op)[0] for v in (work,check)]
+                    score=max(map(real.score,reads));entry['trial'].append(dict(fraction=frac,physical=reads))
+                    if score<selected[0]-1e-8:selected=(score,trial,frac)
+                except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:entry['trial'].append(dict(fraction=frac,failed=repr(e)))
+                save()
+            old,z,entry['accepted']=selected
+            entry['selected']=z.tolist();entry['merit']=float(old)
+            write_npz('last-complete-world-controls.npz',control=z,ray=pair,length=L,height=H);save()
+        for i,spec in enumerate(op['held']):
+            held,read=layout(whole(pair),control,op,spec,donors,True)
+            rec,_,W=held.inspect(z,rad,False,op)
+            axes_u=np.searchsorted(held.u,np.arange(4)*np.pi/2)
+            rec['free_field_six_vs_fixed_mirrors']=np.max(np.linalg.norm((W-held.base)[:,:,axes_u],axis=-1),axis=(1,2)).tolist()
+            rec['free_field_six_vs_fixed_ports']=np.max(np.linalg.norm((W-held.base)[:,[0,-1]],axis=-1),axis=(1,2)).tolist()
+            name='new-whole-registered-spindle-%d.npz'%i
+            dat=write_npz(name,s=held.s,u=held.u,p=held.p,six=W,control=z,ray=pair,length=L,height=H)
+            doc['held'].append(dict(registered=read,physical=rec,archive=dat));save()
+        doc.update(status='complete_two_independent_world_reads',
+            scope='The fixed finite arclength map supplies a C2 donor. The added functions are positions in the original fixed material labels. Every reported first and second derivative is from that same resulting map. The chosen signed normal balls and all spectral readings are finite tests; no continuous reach bound is inferred.');save()
+    except Exception as e:
+        doc.update(status='failed',error=repr(e),traceback=traceback.format_exc());save();raise
+
+
+if __name__=='__main__':main()
