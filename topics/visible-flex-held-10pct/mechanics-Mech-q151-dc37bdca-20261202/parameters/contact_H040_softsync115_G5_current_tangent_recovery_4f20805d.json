@@ -1,0 +1,57 @@
+{
+  "target": "h040-compliant-sync-23",
+  "anchor": {
+    "run": "47398254849",
+    "case": "contact-H040-soft-sync-out115-continue-signed-G5-and-two-fingers",
+    "source_sha": "19b701eb5ab1c88767dd146d88fa59e864e96847",
+    "receipt_path": "results/runs/47398254849/extension-1-contact-H040-soft-sync-out115-continue-signed-G5-and-two-fingers/run.json",
+    "receipt_sha256": "1e6466776c8a53991ce587fded8f271f7859ccd3d32992d8a293b5d0cf95cf19",
+    "producer_solver_step": "failure",
+    "producer_sha256": "011e79f644fa26c2371c4c26ba7ee33cef9aec48914b8d5eca0e9c323ccec459",
+    "producer_plan_sha256": "ff4ff7f901b4a05d93d1af48762140c3987d7fcb3194ef74774e466c6719ca52",
+    "artifact_id": 15897957702,
+    "zip_bytes": 86674147,
+    "zip_sha256": "11139b11478ee225280c5ef5c1097392c9bde6ce03bd1733b99338314f2f4374",
+    "pointer": "fields/h040-compliant-sync-23/current_0c6172a6666ed7c609aa989e5fd4b15e0e06a49b7459dc4955c64b035fd18fe2/progress.json",
+    "members": {
+      "failure_small.json": "af595b4a7eb62a4049bb4722182b0d45bad7728f53159e929fbd956c21937b7a",
+      "single_force_progress.json": "5fcacf1f32bbbd6b1f3fe895dfd52abb32aceda0ef397a459fbdb251ec0d02d0",
+      "captured_native/capture.json": "4bbe9f62ad586d54019d4ac240495746164cddcc0c1d0bcebc7a30b26e59b58c",
+      "frame_identity_audit.json": "8eb7a64d186a27bb32b7cd06f161f29a839367ba45eded711743af85d87f5751",
+      "frames.json": "5741bb349050fb2c886bb79960cd8a0179da38cf222f83ac13ee8510bdce44b0",
+      "fields/h040-compliant-sync-23/current_0c6172a6666ed7c609aa989e5fd4b15e0e06a49b7459dc4955c64b035fd18fe2/progress.json": "ced318211e09bbc35a3e83bbe165516e771d49b25c16e040402e622d415748ae",
+      "fields/h040-compliant-sync-23/current_0c6172a6666ed7c609aa989e5fd4b15e0e06a49b7459dc4955c64b035fd18fe2/states/a60e166699020eb6488e2b3d607c0cd17829f23ddcd2ccdad9b3af86a751f47c.npz": "a60e166699020eb6488e2b3d607c0cd17829f23ddcd2ccdad9b3af86a751f47c",
+      "fields/h040-compliant-sync-23/current_0c6172a6666ed7c609aa989e5fd4b15e0e06a49b7459dc4955c64b035fd18fe2/saved_g5_3e8d51eaed3e1b77b507945e3ab51abe262ea019eb21c8cfdb43f818fd7d5785.npz": "a4e2b59ebbfd7dde61f8d603e522027399ce552940a38bab0809c79b9a473b2f"
+    },
+    "shell_gradient_sha256": "03f74f901942e3dd35e7582cc68cc223cafd2e7564a4ea87d0c7dfc9e5a0990d"
+  },
+  "original_cycle": {
+    "run": "46926975423",
+    "case": "contact-h040-compliant-sync-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/run.json",
+    "receipt_sha256": "9b7c120705f82e9dd5dbaa25956f1156541e8334022c684b9360e380511f991a",
+    "artifact_id": 15711799302,
+    "zip_sha256": "8fa946932074ede63ffce2d88ae661b90f9c91ddfc983294df756ecca98d93f1",
+    "zip_bytes": 1370124
+  },
+  "implementations": {
+    "contact_sync_budget_captured_state_4f20805d.py": "fc320e529ae7715dbbab1071d8250dd8f4d1365a90eab964b360cbab76251e0b",
+    "contact_two_sync_budget_measured_Newton_4f20805d.py": "6638d69352f4754997d454262906d53317c5a6ef455312647a89ef284e47306a",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_soft_same_field_finger_probes_4f20805d.py": "36defd5a9721d56285f399dd615fb21f6c47a356d3646d52857bba1f1ab287d8",
+    "contact_H040_soft_sync115_actual_G5_state_4f20805d.py": "011e79f644fa26c2371c4c26ba7ee33cef9aec48914b8d5eca0e9c323ccec459"
+  },
+  "scope": "Continue the actual outgoing 115-degree state after its G5 budget, with its own current coefficient field, two spring travels and all seven controls. The saved 639 shell derivatives start the full 634-direction solve without another shell traversal. The original potential and gradient certify each accepted search step. Evaluate both source checks, the strain peaks and the spectrum at the actual terminal field."
+}
