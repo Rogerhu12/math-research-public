@@ -1,0 +1,107 @@
+{
+  "schema": "q151-h060-K24-M28-two-pressure-radii-v1",
+  "stage": "complete enlarged virtual work",
+  "owner": {
+    "parent": {
+      "run": "47284809603",
+      "case": "contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096",
+      "source_sha": "00a730a1163952ec453afd8e64f145efa4cb32b7",
+      "job_id": 144878846245,
+      "receipt_path": "results/runs/47284809603/extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096/run.json",
+      "receipt_sha256": "c0c371b25efd49f906bb30610ef8035180ee6b5b9a04ee775581b33c15f66101",
+      "artifact_id": 15825109545,
+      "zip_bytes": 186001,
+      "zip_sha256": "87862e001a46d32267cd89eed26499aa67698d07fc838632e7b7113d36c4cc86",
+      "producer_sha256": "5fbdc204d960bb569bb779dd5cb2c426c663a29f85515f0ca95622c0246f42cc",
+      "plan_sha256": "7038a02dc340ec52d50581c6e59dc290602fbbbe15cf19ebe048aaf0eef0873a",
+      "summary_sha256": "eec666c7707c8f48f136465e10acb1a17f18e0fdb6e76d054588b34ddda9aef0"
+    },
+    "x": "9d3e35aa7af5eb7d41887ec33fe7b41dbdb6c9d71d6670edf3d34cac3cf11fa6",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "plan_sha256": "aa34bef3a125a87c3e562182b827690f4e85ad6fe1ac1c4962a263a2cfdf67f4",
+    "producer_sha256": "189d2c41786f3ff31d64e18fce5a22dcd3dcb4d2be007346e4799d83d4eb0065"
+  },
+  "old_spectrum": {
+    "dimension": 4149,
+    "classification": "resolved_positive",
+    "active_side_lowest": 0.0011398216808428594,
+    "projected_inf": 1.735647359879522e-05,
+    "tolerance": 0.0002
+  },
+  "old_dimensions": [
+    4155,
+    4149
+  ],
+  "new_dimensions": [
+    4191,
+    4185
+  ],
+  "source": "g5t4096",
+  "contact": [
+    96,
+    3072,
+    256.0
+  ],
+  "old_force": [
+    8.338416277067836,
+    8.338416277066447
+  ],
+  "initial": {
+    "membrane_J": 0.005997941195145265,
+    "bending_J": 0.13954297421285877,
+    "shell_J": 0.14554091540800404,
+    "min_area_ratio": 0.998553835404275,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.001343973735749941,
+      "middle_max": 0.0033923049456453416,
+      "exterior_min": -0.015463750206893813,
+      "exterior_max": 0.008934606071449986,
+      "interior_min": -0.008278299216060723,
+      "interior_max": 0.01852287501168709
+    },
+    "source_rule": "g5t4096",
+    "x_sha256": "03058376119c3aa339bea5ba23b07f4a0e9ca61ef54e028fcf610c0da52b5219",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "total_potential_J": 0.14567989865971992,
+    "contact_J": 0.00013898325171588234,
+    "finger_J": 0.0,
+    "drive_torque_Nm": 0.12966044365143106,
+    "upper_drive_torque_Nm": 0.12966044365143106,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      8.338416277067836,
+      8.338416277066404
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "finger_area_mm2": [
+      2.6622730101358236,
+      2.6622730101358236
+    ],
+    "C_over_C0": -0.5952362521162375,
+    "projected_C_mm": -5.343603114212055,
+    "projected_S_mm": -8.200700672506661,
+    "amplitude_ratio": 1.0903115042141243,
+    "projected_inf": 1.30126911848077,
+    "projected_l2": 3.478159770345445,
+    "constraint_residual": 2.5673907444456745e-16,
+    "operator_identity": "9bf378653a580f7d84c1d1cba086eb98737f4f58d3fd58e7f850eaa71f960308",
+    "upper_pose_min_correlation": 0.9997455188383783,
+    "lower_yaw_correlation": 1.0000566286728783,
+    "proper_pose": true
+  },
+  "first_4149_inf": 1.735647360057134e-05,
+  "added_36_inf": 1.30126911848077,
+  "initial_full_shell_traversals": 0,
+  "reference_stage_sha256": "1115a7d44991f25d3e3c94accb6e7f9f0b5e9109a3265a58a5ee7950e395d9f1",
+  "common_native_metric": true,
+  "last_field": {
+    "state_sha256": "5bc25ec86f908dc6a8b03d6d16ad3fb1c6d01b0e0ff5a017311dba52e6d5336c",
+    "x_sha256": "85b045021cfc95d6b37217aabcd0a811d7a8500a415aafcf6885ad9b10b9dcdc",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "file": "states/5bc25ec86f908dc6a8b03d6d16ad3fb1c6d01b0e0ff5a017311dba52e6d5336c.npz",
+    "rule": "g5t4096"
+  }
+}
