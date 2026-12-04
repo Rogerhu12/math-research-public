@@ -804,13 +804,9 @@ python scripts/amplitude_folds_4f20805d.py \
 
 [原命令、父场和签名参数](notes/REPRODUCE_batches59_60_history_4f20805d.md)。
 
-### 11.74 第六十一计算批的软指真实细垫与固定厚度自由壳（4f20805d）
+### 11.74–11.75 第61至62批复现历史（4f20805d）
 
-[逐作业原命令和签名参数](parameters/extension_jobs_4f20805d_batch61.json)，6项，请求SHA256 `529273de33df2b7213a7a59c88a4d9c17ddc2303e9f2160e83bc32b0930b1bc1`。在0.4 mm固定75°保K24加密指垫；同厚软指270°在实际96×3072指垫上从K20升K24，完整可许空间从1031增至1235。0.8 mm软指270°从本级实驻的K24/M12与两根实指簧升至M16，维持同一细垫；外带全候选节点的无接触检验、整谱与条件性同场探针分别记录。H150/.2五角的各自已签i11/i12后段按各方位实际父延拓。H150/.1和.2的60个已驻场共同遍历同一材料奇半格，按各自厚度、原完整梯度和自身控制行独立核验；90°/h=.010 mm的K81谷与鞍在各自原场独立补角积分，复用原天然度量。
-
-### 11.75 第六十二计算批的实际手持分支与已测D150峰（4f20805d）
-
-0.2 mm软指返295°从自己的细垫K16真实末态增加204个壳方向到K20；0.8 mm两端同步、固定指距返310°保七个控制行，从824维增至1028维，分别回读上下驱动矩。0.6 mm固定去30°在96×3072及K24/M28同一物理网仅将罚参数128改为256，以原全量梯度回放后校正。D150仅0°的三个已实测场增加512角的奇半格读取中面峰并补原材料迹。 [逐作业参数与脚本](parameters/extension_jobs_4f20805d_batch62.json)，共4项，SHA256 `7026f45001e672a78d47b9ff24ef63abf4f3cf541caf0d321f98ba0acfaf3f6c`。
+[原命令、源工件与实际参数](notes/REPRODUCE_batches61_62_history_4f20805d.md)。
 
 ### 11.76 第六十三计算批的手持三层应变、薄壁定幅路线与两个厚度问题（4f20805d）
 
@@ -825,3 +821,7 @@ mkdir -p /tmp/q151-b63-verification
 python scripts/contact_thin_fixed_finer_pad_physical_received_4f20805d.py . parameters/contact_H020_fixed_out90_K24_M8_penalty_256_4f20805d.json /tmp/q151-b63-verification/contact_H020_fixed_out90_K24_finer_pad_received_4f20805d.json
 python scripts/receive_actual_original64_M7_H010_paths_W1_4f20805d.py --base . --plan parameters/receive_actual_original64_M7_H010_paths_W1_4f20805d.json --plan-sha a5332e80a8c6f35ac29093821f3295fbe8ccc9f407fb4c2a1a6e0dcb7c8b8797 --out /tmp/q151-b63-verification
 ```
+
+### 11.77 第六十四计算批的固定材料相位字典与首个受控状态（4f20805d）
+
+#62几何运行给出了固定3009维材料字典的坐标变换和首点初值。按[十个签名成员和原工件](notes/canonical_F5_geometry_received_4f20805d.md)恢复；入口沿用 `scripts/amplitude_actual_canonical_F5_first_point_4f20805d.py`，其SHA256为 `7de7d819e718bec1fbbc406f5b068e8009ed8ec9dc97c4ee1c3fbe39eb0f5163`。本次只排H150/0.6 mm、5°，天然参照通过后才检验首点驻定。后续两条历史的5°和2.5°角步各有自身的入段父场，待首点实收后注册。[本批唯一作业的原命令](parameters/extension_jobs_4f20805d_batch64.json)，请求SHA256 `660b2b36e48789b581e6adf6cf325850bc892eef64165e7fd620f587e773138a`。
