@@ -1,0 +1,30 @@
+# Closed spatial meridians at their registered target speeds on the wide annulus
+
+[Run 47308528085, job 144957613518](https://github.com/Rogerhu12/math-research-public/actions/runs/47308528085/job/144957613518) completed on the same full reference `a6fae966e9e45c866a9935dab5b1bc10fe383365ce5a3557b0f27f4f8d1898a9`. The selected world has full-circle registered Gram error **0.309539**, largest sampled principal curvature **4.567532** across six views, and a directed physical area interval **[7.647874686930059, 7.678227542139587]**. The fixed target area begins at **7.731161002743807**. This field still fails the one-part-per-million metric requirement under every change of material labels. The inward normal-ball penetration also increased.
+
+The initial state was the complete previous coupled field `d3d5a71b7389384626c51d022f3794b64f938ca95430270c12e64916b8d3b3e7`. Each of eight new worlds used a distinct physical speed, tangent preference or receiving-cap height. At 112 material angles the computation solved a three-component world-displacement equation, independently integrated each endpoint displacement at higher order, and recovered the complete periodic Cartesian position, velocities and accelerations. The speed change tapers to zero inside both open collars. The angular projection and radial interpolation define the returned finite position; speeds and geometry below were evaluated on that position. The earlier spatial and label solves were reused without repeating their directions or trials.
+
+| Shot | Speed fraction | Tangent alignment | Cap shift | Sufficient test out of 112 | Max independent closure | Radial speed RMS | Angular speed RMS | Max registered Gram on selection grids | Max curvature on selection grids | Directed radius bound |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 0.11 | 0 | 0 | 112 | 8.39e-13 | 0.068176 | 0.057956 | 0.309748 | 4.563575 | 1.529982 |
+| 1 | 0.35 | 0 | 0 | 112 | 7.67e-13 | 0.054622 | 0.068869 | 0.348877 | 4.561624 | 1.530118 |
+| 2 | 0.7 | 0 | 0 | 112 | 7.51e-13 | 0.037589 | 0.086127 | 0.455265 | 4.696377 | 1.530325 |
+| 3 | 1 | 0 | 0 | 76 | 3.63e-13 | 0.029591 | 0.101541 | 0.551796 | 4.895941 | 1.530514 |
+| 4 | 0.44 | 0.8 | 0 | 112 | 1.25e-14 | 0.049826 | 0.081546 | 0.432919 | 4.554032 | 1.530168 |
+| 5 | 0.77 | 0.65 | 0.003 | 44 | 7.85e-13 | 0.034940 | 0.102486 | 0.562843 | 4.776637 | 1.532975 |
+| 6 | 0.4 | 0.65 | -0.024 | 112 | 9.00e-13 | 0.051933 | 0.084897 | 0.444622 | 4.677949 | 1.508756 |
+| 7 | 0.85 | 0.4 | -0.024 | 40 | 5.02e-13 | 0.032418 | 0.109820 | 0.596972 | 4.991891 | 1.509185 |
+
+Seven full shots passed the continuous degree-one and radius guards. Shot 5 retained degree one but its origin bound exceeded the design ball. Two physical fractions of this world were new evaluations. At 0.48 its bound was 1.531337464 and it did not pass the guard. At 0.17 the bound was 1.530449570, the selection-grid Gram was 0.309327, radial speed RMS was 0.067205 and the world was retained separately. These bounds can overestimate the true maximum. The curvature, speed and ball columns are finite measurements. All eight original sets of angular solves found numerical roots, including at angles where the sufficient test was inconclusive. Across them the minimum denominators and Hessian eigenvalues were 0.7488197 and 0.0934482 respectively. On unshifted shots both complete Fourier rim six-jets matched the stored rims exactly. Shifted shots agreed with the translated rim within 1.09e-16 in these bounds. The analytic disk at these poses has its [separate whole-cap and cross-piece estimates](../results/R938-the-translated-true-wide-smyth-cap-stays-inside-the-origin-ball-at-the-new-meridian-poses.md).
+
+The weighted selection rule chose shot 0. The head-to-head initial radial speed RMS was 0.074636, angular speed RMS was 0.053402 and angular shear cosine RMS was 0.104890. The selected values were 0.068176, 0.057956 and 0.104743. Its measured meridian total turns ranged from 2.647091 to 3.411254 radians. Maximum meridian space curvature was 8.963336 and maximum absolute meridian normal curvature was 4.435381. Shot 3 had the lowest radial speed RMS, 0.029591. Its maximum registered Gram error on the comparison grids was 0.551796. Its separately archived position is `96ef9f600af06e94ab880c1bd4916036aae53c0e3e35e9bdbc27fd9ded3ddeb3`.
+
+| Final layout | Registered Gram | Registered ordered phase excess | Principal curvature, registered / native | Max inward / outward penetration across the two views |
+|---|---:|---:|---:|---:|
+| First | 0.309748 | 0.709484 | 4.563489 / 4.563575 | 0.011748 / 0.005336 |
+| Second | 0.309478 | 0.709245 | 4.559494 / 4.563283 | 0.011800 / 0.005312 |
+| Independent full circle | 0.309539 | 0.710334 | 4.565233 / 4.567532 | 0.011806 / 0.005328 |
+
+The selected canonical area upper bound increased from 7.617612149052936 to 7.678227542139587. The remaining total area gap exceeds 0.05293346. Among 528 latitude bands, the strongest forced-area excess was 0.12402467 and the largest capacity deficit was 0.13506939. The directed whole-field estimates give origin radius at most 1.529982170, positive azimuth determinant at least 0.152387445, positive flow area at least 0.089842371, and upper height at least 0.273403357. These bounds apply to the finite canonical world. The analytic attachment, entire induced metric, full two-sided reach and the uniform refinement problem remain open.
+
+The selected file is `complete-wide-world-after-meridian-speed-shooting.npz`, 1604615 bytes, SHA-256 `2d6d1c8c7899bde8e81458cc7a492e9b355e42f11d2d596e68750020361e2c9f`. The summary is 58341 bytes, SHA-256 `cf70f87475f6eb1db2ff97259e33aacf10ffc8c040628547b43095aabd1be3dd`. Artifact 15828500787 is 27580683 bytes, SHA-256 `e399591038b1917873727bc2d02275d58aeaa3d2d07160e7dbbe0bcfa5cdba3a`. The measured outer time was 316103810945 ns, including 315340910520 ns in the entry. The receipt includes all eight root solves over 112 angles per shot, the two partial positions, the six final views and the complete held spectra.
