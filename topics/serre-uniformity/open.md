@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1888](results/R1888-original-rational-Kummer-pencil-and-matched-quadratic-twists.md)已将原图的两份非零匹配类实现在 Q 上的共同有理二扭，并可相继取独立二次角色，任意有限地方同时 p^a 可除。它清除了 R1886 见证的变化四次基域量词，原 E 的见证域可取双二次；仍没有跨 E,p 排除这种配对的算术定理。个别无分歧分点类对一般 E 亦可构造，不能单独当异常矛盾。全局缺口另见 [GAPS](GAPS.md)。
+
 [R1887](results/R1887-original-cubic-compositum-torsion-and-bitangent-hyperflex-exclusion.md)已排整个原四挠参数族，确定异常 E 及原 quartic Jacobian 在全部三次域合成上的挠群恰为二挠。27条非有理双切均普通；其接触点一般在所在线域的二次扩张，尚不能由本条直接断言全体接触差非挠或其 p 连接类非零。该真实点限制未关闭整或非整 j 的任一全局缺口。
 
 [983四原标记一次探针](notes/2026-12-04-original-Jp-983-probe.md)：**DONE，不重跑或扩样**。两套原式一致，四个J值全非零，实际平方支自动恒等的猜测被否定；全充分大素数目标仍待。

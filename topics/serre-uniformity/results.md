@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1888：原图 Kummer 的有理水平笔与共同有理二扭匹配点**：[R1888](results/R1888-original-rational-Kummer-pencil-and-matched-quadratic-twists.md)：范数零平方类经有理 nef 化给横截异常曲线的亏格一笔；反射惯性正规生成整图覆盖，Faltings 产生 Q 上两指定二扭的匹配非零 Kummer 类。角色可相继独立并同时满足任意有限地方的 p^a 可除性；原 E 两点在双二次域独立且联合分点域仅 p²。没有统一禁止该匹配的定理。
+
 - **R1887：全部三次域合成的确切挠群与原27条普通双切**：[R1887](results/R1887-original-cubic-compositum-torsion-and-bitangent-hyperflex-exclusion.md)：原异常 E 在 Q(3∞) 上恰有 E[2]；原三fold/Jacobian 恰有 J[2]。完整二进估值排 DLNS 四挠参数族，群论及唯一七挠参数排奇挠。全28双切至多一条超拐且只能为唯一有理线，未据此替代绝对 p 界。
 
 - **R1886：实际MW联合分点域与全p>37四次域判据**：[R1886](results/R1886-actual-Mordell-Weil-Kummer-fields-quartic-test-and-Cartan-field-recovery.md)：真实图同源拉回由Abel同调证几何连通，HIT产生两独立原E点，联合p分点域仅p²。已刊全GL₂/N/指数三分类给满像当且仅当所有quartic两点联合满p⁴，缺额quartic域交恰原K；同一Q quartic也给三/四次域上的真两扭点。原双切非重合接触无限阶，指定连接类仍未非零。
