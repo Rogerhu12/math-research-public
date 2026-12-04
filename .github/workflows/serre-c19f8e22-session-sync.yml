@@ -50,7 +50,7 @@ jobs:
             if not env.get('MR_TOKEN'): raise RuntimeError('Credential unavailable')
             for name,blobs in expected.items():
               path=base/name
-              git(base,'clone','--filter=blob:none','--depth=1','--no-checkout','--single-branch',
+              git(base,'clone','--filter=blob:none','--depth=64','--no-checkout','--single-branch',
                   '--branch','main','https://github.com/Rogerhu12/'+name+'.git',str(path))
               paths=['/README.md','/QUEUE.md'] if name=='math-research' else ['/README.md','/'+topic+'/README.md']
               git(path,'sparse-checkout','set','--no-cone',*paths)
@@ -59,7 +59,7 @@ jobs:
               print('START_ACTUAL_PULL '+name,flush=True)
               for attempt in range(3):
                 try:
-                  git(path,'pull','--depth=1','--rebase','--no-autostash','--no-tags','origin','main')
+                  git(path,'pull','--deepen=64','--rebase','--no-autostash','--no-tags','origin','main')
                   break
                 except (RuntimeError,subprocess.TimeoutExpired):
                   if attempt==2: raise
