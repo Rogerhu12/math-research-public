@@ -1,0 +1,27 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "jobs": [
+    {
+      "name": "H010-archived-material-frame-cached-actual-step5-prefix-resume",
+      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_archived_material_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "cfa1fe33a89f2d1244e5469764d1cfd98ba9953e7950e00c987cd380e55cc91b",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47280244657/1/H010-exact-runtime-canonical-F5-actual-history-step5/15833809872/1cae6d4a4a3ae76d50637ed6be95932d9b81c04f9fea2596888a38cd47736a09"
+      ]
+    }
+  ]
+}

@@ -576,3 +576,10 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 ### 2026-12-04 17:53（Asia/Taipei） 第93批，同角实去程与局部位移扩展
 
 第92批主干 `4f577c699336f5b9d6ffafd817cc7d93b0000c7e` 于09:46:28.016701 UTC推入，[第98次运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47309669649)。以五个实际数据文件和旧74点表核两种材料位移字典的共同0–15°去程，独立生成两次图和数字并逐字比对。宽肩四个实场均通过两种源驻点。新作业分别取0.6 mm固定去80°的实际4096源平衡和.005 mm的实际井鞍父场。[共同角的源记录](results/H060_measured_early_phase_spaces_4f20805d.json) · [宽肩实测](results/four_measured_outer_wide_received_4f20805d.json) · [本批请求](parameters/extension_jobs_4f20805d_batch93.json)。
+
+## 2026-12-04　已归档的定幅接合、材料方向与夹持细源
+
+- D150/.6的五条实际零端接合由[第96次运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47304670579)取得。125行曲线沿用原120个正幅态，五个零端分别记录实际场。第104次运行的绘图作业145016473311直接从该表生成213657字节PNG，SHA-256为 `88e4f90802357524bf67a02d55a310740fa9f98083820873b7e3727dc612c94a`。[数据与分角摘要](results/D150_h060_L2_125_own_zero_endpoints_4f20805d.json)。
+- H150/.6五个半幅旧场均出现可行的定控降能步。H150/.8的软指去270°有新的1024角源实平衡，固定指距／同步返310°有2960维实平衡。三项均保留原场和独立积分的逐量比较。[半幅虚功](results/H060_five_half_fields_joint_material_virtual_work_received_4f20805d.json) · [软指1024](results/contact_H080_soft_free_270_pressure36_source1024_4f20805d.json) · [固定指距M20](results/contact_H080_fixed_sync_return310_M20_actual_4f20805d.json)。
+- 单独复跑规则读取作业145019275059。公库、私库均在第一次尝试完成实际pull，UTC时间分别为11:36:04、11:36:10。两仓根README分别仍为 `b9484a59`、`f91824ac`。[双仓回执](results/runs/46952928086/extension-9-rules-refresh/output/rules.json)。
+- 第105次运行的H150/.2、D150/.6、H150/.8方位历史与H150/.6五个半幅作业均在读取参考框架归档时停止。四份实际失败记录给出的原因为Python将字符串与`PosixPath`相加，均未进入新的积分或平衡校正。H150/.2固定指距去90°的材料相位作业独立运行。[失败记录与该批五项](https://github.com/Rogerhu12/math-research-public/actions/runs/47328052763)。

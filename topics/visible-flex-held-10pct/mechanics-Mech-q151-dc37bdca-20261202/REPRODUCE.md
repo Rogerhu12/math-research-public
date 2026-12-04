@@ -909,3 +909,14 @@ D150壁厚0.6 mm的缩尺系数为0.8268001397202，H150几何对应壁厚0.7256
 ### 11.106 第93批，相同控制角的位移空间及同厚井鞍
 
 复现早期去程比较时，以相同0.6 mm厚度各自的A为起点，逐一核5°、10°、15°的真实前驱、源记录和G5分项。在报告图中另画2.5°步进实到的点。薄壳的.005 mm井、鞍沿各自受限M7场进入同一扩大空间。保留M9全部原位移及24个可辨材料方向，分别求径向反力根并检查固定截面和径向型别。固定去80°为第二压区半径增加36个容许方向，保留第一半径及原全局场。[图表程序](scripts/compare_H060_measured_phase_spaces_4f20805d.py) · [请求及参数](parameters/extension_jobs_4f20805d_batch93.json)。
+
+### D150 五个实测零幅终点与能量图
+
+在工程目录中运行以下两条命令。第一条从原120个正幅实态和五份零端接合记录重建125行数据及分角摘要。第二条读取这两个文件，生成五个方位面板中的总能、膜能和弯能曲线。
+
+```bash
+node scripts/compile_D150_five_actual_zero_endpoint_curves_4f20805d.mjs . parameters/D150_actual_125_fixed_amplitude_energy_4f20805d.json /tmp/q151-D150-control-curves
+python scripts/plot_D150_measured_zero_connected_curves_4f20805d.py --table /tmp/q151-D150-control-curves/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv --summary /tmp/q151-D150-control-curves/D150_h060_L2_125_own_zero_endpoints_4f20805d.json --summary-sha 2b38d902d95b222a26e8372fe23aa36aeea4a1ca67963468dc7fff5cc5cedbcd --out /tmp/q151-D150-control-curves
+```
+
+表的SHA-256为 `58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d`。渲染参数、五条终点所属的实际场、绘图库版本及生成图的校验码见[正式绘图记录](results/runs/47325759696/extension-1-D150-draw-five-measured-125-amplitude-control-energies/output/D150_h060_L2_125_own_zero_endpoints_4f20805d_png.json)。

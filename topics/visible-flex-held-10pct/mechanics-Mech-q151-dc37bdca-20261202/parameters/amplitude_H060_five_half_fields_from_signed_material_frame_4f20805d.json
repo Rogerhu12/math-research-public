@@ -71,7 +71,7 @@
     "amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
     "amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
     "amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py": "0019ebdda41a66c2f37e6a3d2bbc764d12e5cadecfe47b6706823551d42c4a7c",
-    "amplitude_archived_canonical_material_frame_4f20805d.py": "3a7f7cb6765b3c4dac137cd0ab8059c74d95ba8a46a0a9582ad2e308f0fcf25d"
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820"
   },
   "legacy_plan": "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
   "legacy_plan_sha256": "36ff73ed36c4e6560fa0284f28c02e76c82b476bf8ffda342f2156af05deb571",
