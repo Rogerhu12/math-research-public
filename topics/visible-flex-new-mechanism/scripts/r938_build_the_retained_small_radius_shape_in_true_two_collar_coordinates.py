@@ -99,7 +99,7 @@ class World:
             W[1]/=self.L;W[3]/=self.L**2;W[4]/=self.L;out.append(W)
         return np.concatenate(out,axis=1).reshape(6,len(x),len(u),3)
 
-def restore(tmp,cfg):
+def restore(tmp,cfg,clock=None):
     with np.load(tmp/'world'/cfg['paid_world']['name'],allow_pickle=False) as a:
         z={key:a[key].copy() for key in a.files}
     r=float(z['radius'])
@@ -115,5 +115,5 @@ def restore(tmp,cfg):
         par={k:float(a[k]) for k in ('S','h','H','alpha','a','b','cut','P','t')}
         core_W=a['six_physical_jets'].copy()
     hard=[Hard(native,par,cfg['physical_length'],j,cfg['native_flat_distance']) for j in range(2)]
-    outer=EndMatchedCoordinates(raw,hard,cfg)
+    outer=EndMatchedCoordinates(raw,hard,cfg,saved=clock)
     return World(raw,hard,outer,cfg),dict(native=native,par=par,core_W=core_W,definition=z,shape_coefficients=co)
