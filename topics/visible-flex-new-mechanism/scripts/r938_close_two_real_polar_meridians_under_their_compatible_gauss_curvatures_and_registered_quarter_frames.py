@@ -46,12 +46,12 @@ class Mirrors:
         nodek=np.maximum(np.r_[maxk[0],maxk],np.r_[maxk,maxk[-1]])
         self.lower=np.full(1+2*(n-3),np.nextafter(1/B,np.inf));up=np.nextafter(B/np.maximum(nodek,1e-14),-np.inf)
         self.upper=np.r_[min(up[:2]),np.tile(up[2:-1],2)]
-        self.lower[0]=max(self.lower[0],1/(self.K0*min(up[:2])))
-        self.upper[0]=min(self.upper[0],B/self.K0)
+        self.lower[0]=max(self.lower[0],1/(self.K0*min(up[:2])))*(1+2e-12)
+        self.upper[0]=min(self.upper[0],B/self.K0)*(1-2e-12)
         if min(self.endc)<1/B or max(self.endc)>up[-1] or np.any(self.lower>=self.upper):
             raise ValueError('Physical curvature boxes are empty at this particular bound')
         absc=np.linspace(0,1,subdivisions+1);x=np.unique(np.concatenate([l+(r-l)*absc for l,r in zip(self.nodes,self.nodes[1:])]))
-        self.x=x;self.P=F.clock(source,x)[1];self.v=F.clock(source,x)[2];self.K=F.clock(source,x)[4];self.Cnode=curve_basis(x,self.nodes)
+        self.x=x;self.P=F.clock(source,x)[1];self.v=F.clock(source,x)[2];self.K=F.clock(source,x)[4];self.K[0]=self.K0;self.K[-1]=0.;self.Cnode=curve_basis(x,self.nodes)
         t,w=np.polynomial.legendre.leggauss(order);t=(1+t)/2;w=w/2;dt=np.diff(x);xx=x[:-1,None]+dt[:,None]*t
         self.w=self.R*dt[:,None]*w;sb=curve_basis(xx,self.nodes).reshape(*xx.shape,n)
         K=F.clock(source,xx.ravel())[4].reshape(xx.shape)
