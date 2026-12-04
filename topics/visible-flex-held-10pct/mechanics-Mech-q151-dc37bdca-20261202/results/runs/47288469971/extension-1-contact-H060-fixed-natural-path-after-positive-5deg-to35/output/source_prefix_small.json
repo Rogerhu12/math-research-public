@@ -1,0 +1,74 @@
+{
+  "driver_sha256": "93c2497572e12d4361d4a95f4c6c924efdad47b3b4b6bdb88ec8f2280762e73b",
+  "physical_model_sha256": "38699292dc071a33c2cb59c183bd606a8b194e709602da6e97624e1b4df603b0",
+  "requested_last_index": 7,
+  "rows": [
+    {
+      "amplitude_ratio": 1.0,
+      "bending_J": 0.0,
+      "c_over_c0": 1.0,
+      "endpoint": "path_objects/f9d55606f052137b1e63d0b9587ca9a5cca3fb997af098aabfd808bd145eb814.npz",
+      "fine_stable": true,
+      "fine_stationary": true,
+      "finger_N": [
+        -0.0,
+        -0.0
+      ],
+      "index": 0,
+      "membrane_J": 0.0,
+      "positive_predecessor_chain": true,
+      "projected_inf": 0.0,
+      "selected": "source_predecessor",
+      "source_predecessor_chain": true,
+      "theta_deg": 0.0,
+      "torque_Nm": 0.0,
+      "total_potential_J": 0.0
+    },
+    {
+      "amplitude_ratio": 1.0084219035639868,
+      "bending_J": 4.316044635409345e-06,
+      "c_over_c0": 1.008421360531137,
+      "endpoint": "path_objects/c91d0182d005939c5829c1d2509040167e46e0e2e4dc5073f4f7b14e5f18615b.npz",
+      "fine_stable": true,
+      "fine_stationary": true,
+      "finger_N": [
+        0.05770304730582414,
+        0.05770474477810192
+      ],
+      "index": 1,
+      "membrane_J": 4.2703673490935763e-07,
+      "positive_predecessor_chain": true,
+      "projected_inf": 1.9803753507612703e-06,
+      "selected": "source_predecessor",
+      "source_predecessor_chain": true,
+      "theta_deg": 5.0,
+      "torque_Nm": 0.0002273138495094888,
+      "total_potential_J": 4.848438221424367e-06
+    },
+    {
+      "amplitude_ratio": 1.0334285228422846,
+      "bending_J": 7.143469850650121e-05,
+      "c_over_c0": 1.0333937222470955,
+      "endpoint": "path_objects/7725e6706cb1c8677df978f61b4342485cc1badb45faa2597d4b40cc622ab6fb.npz",
+      "fine_stable": true,
+      "fine_stationary": true,
+      "finger_N": [
+        0.23649980238070317,
+        0.23649980640904006
+      ],
+      "index": 2,
+      "membrane_J": 7.191094260100639e-06,
+      "positive_predecessor_chain": true,
+      "projected_inf": 1.0396086728468706e-06,
+      "selected": "source_predecessor",
+      "source_predecessor_chain": true,
+      "theta_deg": 10.0,
+      "torque_Nm": 0.0018275859471701228,
+      "total_potential_J": 7.949036429916161e-05
+    }
+  ],
+  "run_plan_sha256": "fbb411e5597b4949f19f96c0aedfcd6425ab95ea1f9a7d91d3af0755da7b16f1",
+  "signed_30_degree_sha256": "d9367bb327e65b4b1183534ee8259965bfc5964c6ef92a50f6b0fa8d6144e6dc",
+  "stage": "path-progress",
+  "unresolved_index": null
+}

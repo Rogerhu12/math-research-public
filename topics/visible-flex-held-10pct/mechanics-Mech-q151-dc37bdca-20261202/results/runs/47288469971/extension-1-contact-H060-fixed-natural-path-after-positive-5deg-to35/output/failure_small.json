@@ -1,0 +1,36 @@
+{
+  "message": "Saved accepted candidates and path nodes are resumable",
+  "stack": [
+    {
+      "file": "contact_H060_actual_5deg_source_path_4f20805d.py",
+      "function": "direct",
+      "line": 399
+    },
+    {
+      "file": "contact_K24_fine_held_descent_4f20805d.py",
+      "function": "correct",
+      "line": 19
+    },
+    {
+      "file": "contact_source_material_tangent_reuse_4f20805d.py",
+      "function": "tangent",
+      "line": 36
+    },
+    {
+      "file": "contact_material_shoulder_moments_4f20805d.py",
+      "function": "tangent",
+      "line": 87
+    },
+    {
+      "file": "contact_material_shoulder_moments_4f20805d.py",
+      "function": "_tangent",
+      "line": 114
+    },
+    {
+      "file": "contact_H060_actual_5deg_source_path_4f20805d.py",
+      "function": "guard",
+      "line": 109
+    }
+  ],
+  "type": "TimeoutError"
+}
