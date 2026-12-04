@@ -85,3 +85,5 @@
 - [R381. 真闭oscillator metric的有限全谱精确变形](results/R381-a-finite-exact-isospectral-family-of-closed-physical-oscillator-metrics.md)：有号权norming变换在整个ε>−1/Imax保全真实腰、n8j2和C²两极。ε=−24/5,H=.43给同metric任意闭实现D<2.875，却在真p圆块强迫曲率>19，排除此参数的reach；整数源/公开CI run47231144823成功（完整hash见正文），非有限非轴对称解。
 
 - [R382. 幸存圆弧在simple正根强迫全圈旋转](results/R382-surviving-circular-sectors-and-uniqueness-through-a-simple-positive-root.md)：旧q=.5−t²族的真c脚损≤cπ/8<.232，c恒弧存活；Le–Savin C²,.6与ρ=|τ|^(1/3)可积畸变UCP使整个正圈旋转，1/c=17/10违周期。仅打破c恒弧不授闭合；统一曲率类也不能让修改量任意趋0。
+
+- [R383. 真闭三角oscillator与两种有限单圆握腰](results/R383-a-closed-triangular-reference-and-genuine-finite-circular-waists.md)：径向d=4/3给完整物理n6j2、C²腰/两平极与全模级数；唯一恒弧的真实脚在正根前结束。实际材料k=.72至1.56和正常角ρ=1+λf两有限局部带分别给H/held严格界，λ=.22可条件D≤3.09。整数cube/Taylor源已核，不给完整有限闭面或reach。

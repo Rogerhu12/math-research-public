@@ -1,6 +1,14 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–380。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–383。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+
+## 当前直接缺口（不同对象分别验收）
+
+1. R351的同一已标闭族已付精确性、闭嵌入、全时reach、固定有内点H及含反射非同余；尚须证明该族有满足held≥.05D的实际参数，不能把其他有限腰的位移界移给它。
+2. 原宏幅R347已给同一真半解到周期负腰；R370在实际非零残差d*附近给完整非线性局部section。须证明零属于此实际像，或构造度量/嵌入有合适C²紧性且保几何余量的趋零真解列。单个或有限多个腰矩归零仍不消整接缝。
+3. R383三角参考的全谱、单恒弧和有限真实短腰已付。须使同一有限腰通过整个负带并满足完整正帽C/M稳定关系，取得闭嵌入，再核该物体的全局正常管与D。三脚数值仅约束节点。零K腰插直柱能保半面数据、由柱高增大H；即使转移原反射闭体reach，也须以新D验证.03D。该柱论证不供应未构造的闭帽。
+
+以下保留各路线原接口及其后续已付状态；最新已付项不得重新列为待解。
 
 ## 原候选的四个命题
 

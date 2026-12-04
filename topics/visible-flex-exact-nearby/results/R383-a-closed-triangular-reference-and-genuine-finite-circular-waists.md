@@ -60,7 +60,7 @@ $$
  rV_{YY}+(n^2-1)r_{YY}V=0,\qquad
  W=-\frac{rV_Y+(n^2-1)r_YV}{in}.
 $$
-These follow by substituting into the three physical linearized metric identities, as in [R374](R374-a-closed-oscillator-reference-and-all-physical-resonant-waist-modes.md). Equivalently they can be verified directly in $(Y,\theta)$.
+These follow by substituting into the three physical linearized metric identities, as in [R374](R374-a-closed-physical-oscillator-reference-and-its-complete-resonant-jets.md). Equivalently they can be verified directly in $(Y,\theta)$.
 
 Writing $y_0=Y/H$ gives $r_{y_0}=-bZ_1'$ and $r_{y_0y_0}=qb^2Z_1^3$. Substituting $V=Z_n/Z_1$ gives exactly the equation in section 1 and
 $$

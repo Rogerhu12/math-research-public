@@ -1,0 +1,26 @@
+name: Visible exact R383 triangular reference geometry
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/results/R383-triangle-geometry.py'
+      - '.github/workflows/visible-exact-r383-triangle-20261204.yml'
+permissions:
+  contents: read
+jobs:
+  exact-rational-bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-exact-nearby/results/R383-triangle-geometry.py
+          sparse-checkout-cone-mode: false
+      - name: Verify both true finite waist prescriptions
+        shell: bash
+        run: |
+          python3 topics/visible-flex-exact-nearby/results/R383-triangle-geometry.py > /tmp/r383-triangle.txt
+          cat /tmp/r383-triangle.txt
+          sha256sum /tmp/r383-triangle.txt

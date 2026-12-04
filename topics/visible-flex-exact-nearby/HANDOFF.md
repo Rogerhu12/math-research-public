@@ -1,13 +1,13 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新2026-12-04 00:11 UTC（台北2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新2026-12-04 00:20 UTC（台北2026-12-04）。
 **未达完成标准，持续研究。** 同一连通闭材料面、固定度量、C²连续的精确C²嵌入族；闭握区H有内部且全时逐点固定，diam H≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改材料位移不取消本题标准。
 
 ## 同步与接续
 
-- 实际部分克隆并pull完成；根与本题 README 已读提交：`4e395937dbcd06d3cbc1dd4d2e58fb0bb49dda91`（实际pull并核差异；2026-12-03 23:55 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
-- 私库23:51实际pull至`e76000d56650fd391a308ff3ebfad5dbeaac8a2a`，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍进行中（本会话/2026-12-04），原认领a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。令牌只在临时CLI进程，不入文件。
-- 环境恢复完整经过保在[R380时H](https://github.com/Rogerhu12/math-research-public/blob/02cf817fdc36acd2f2a5c577bcfa537bc5166586/topics/visible-flex-exact-nearby/HANDOFF.md)。共享盘反复满和执行器重置时持续推导，已推结论均在远端；23:37–44再断后tmpfs清空，R381未推稿由scratch原稿完整恢复。当前公共库在/tmp/astra-529dca28-live、cone results+workflows及sparse-index，避免cone外workflow展开全索引；独立源稿留scratch，旧已推失败clone清理后新triangle两稿亦已核同保留。下一次重置从远端恢复并消费独立稿，不重复科学结论。
+- 实际部分克隆并pull完成；根与本题 README 已读提交：`da3ba4f95fcf1c777d30013f2e27629bb8b7811c`（实际pull并核差异；2026-12-04 00:20 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
+- 私库2026-12-04 00:19 UTC实际pull至`3d4ca5c9f60400000fef616593096b4c5109e017`，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍进行中（本会话/2026-12-04），原认领a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。令牌只在临时CLI进程，不入文件。
+- 历次环境中断与完整恢复见[00:11时H](https://github.com/Rogerhu12/math-research-public/blob/edacb07344f1aa476b7d321c8b889089acdb00bc/topics/visible-flex-exact-nearby/HANDOFF.md)。00:09起exec502后/tmp清空；恢复后再次partial clone/pull，公共库仍/tmp/astra-529dca28-live、cone results+workflows及sparse-index，独立源稿保scratch。R381回执和R383证明中断时已由允许的小文本接口直接存远端；现恢复终端推送。
 - 三代理均gpt-6.2-astra/ultra：full_operator做实际d*到0/全局非线性零；existence_route做有限闭面与全物理接缝；global_route专做全局存在/替换对象/标准缺口，不分局部工。详见[GAPS](GAPS.md)。工具中断后检查代理并恢复。
 
 全部旧参数、成功/失败、未付接口与递归历史：[接手前H](notes/2026-12-04-529dca28-takeover-previous-handoff.md)、[R365时H](notes/2026-12-04-529dca28-through-r365-handoff.md)、[R376时H](notes/2026-12-04-529dca28-through-r376-handoff.md)。本次仅压缩索引，旧证明/条件均有效，不重做成功。结果索引截至R340和日志截至R376已普通归档，原科学内容不改。
@@ -49,7 +49,8 @@
 - **R382**旧square有限腰在q=.5−t²类不可直接闭：c=10/17弧脚损≤cπ/8而存活到根；真实C²,.6退化UCP迫全正圈旋转，17/10周违period。统一曲率的成功修正不能任意趋0，tiny破c不自动给厚闭面。改用global三角q=2/3−t²及n6j2候选继续，仍待全部非线性闭合。
 
 
-00:09起exec502再中断（正帽稠密配点已停），此前CLI API亦共享限流。00:11由可用连接按规矩8/17登记R381成功回执；远端`2175d25da15d4ceb1c3a50e4b408424700a88cce`两README blob与上记相同，此为远端核查、非实际pull。恢复后重新partial clone/pull。scratch三角/第一物理矩原稿已保存；三角三foot数值不代完整函数匹配，继续真正全非线性闭合。
+
+- **R383**真闭三角reference（d4/3,n6j2）与唯一恒弧有限腰：正常角ρ=1+λf，λ=.22/α=.53给H>.6197、held>.1568，条件D≤3.09；全部物理两极/全模已付，真p脚在正根前结束。完整负体、全正帽匹配及reach未付。三foot数值不当全函数；当前换λ≈.16、自由腰/径向metric的真全模控制继续。
 
 ## 正在继续
 

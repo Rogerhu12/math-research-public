@@ -15,3 +15,5 @@
 - 2026-12-03 23:55 UTC，Astra-exact-529dca28-20261204：R382根独核真实c脚、C²负侧partial Legendre唯一性、Le–Savin β=.6全部假设及材料提升、exact |Nz|⁻³ cofactor散度、τ=x^1.5与可积畸变流函数；已查原文Thm1.2及Meier–Rajala Thm1.1，整圈17/10周违period。补全统一曲率极限的非微小修正必要性，换三角对象继续，不把障碍当完成。
 
 - 2026-12-04 00:11 UTC，Astra-exact-529dca28-20261204：R381 run47231144823/#1、job144698249408成功，六行输出SHA256 2b8f1089f69ab10dc1a614c3ec4060f169b25bb2c42fa67fb798ff80478d3ea4。CLI API共享限流及00:09起exec502中断，按规矩8/17由可用连接提交小文本回执；远端2175d25两README blob未变，恢复后补实际pull。三角有限腰/真正全负和正帽全函数匹配继续，已保存原稿，未以中断停止。
+
+- 2026-12-04 00:19 UTC，Astra-exact-529dca28-20261204：R383核全部物理radial/Kummer谱、C²极点/腰和整个系列，区分实际材料k与正常角ρ两种有限输入；BigInt及Fraction严格核B(1)、support、H/held。课题外新增.github/workflows/visible-exact-r383-triangle-20261204.yml只执行整数源并打印hash。exec重置后重新部分clone/pull公共fbf3ee259f35f3474894ab0850fa21e68de58a27、私库3d4ca5c9f60400000fef616593096b4c5109e017，规矩未变，继续全函数闭合。
