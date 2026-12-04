@@ -1,5 +1,7 @@
 # A reciprocal-radius tensor and one intersection of balls give a closed normal tube with registered hard patches
 
+**Proved.** The tensor bound controls both ordered tangent-ball inequalities for the whole positive radial graph. The jet interpolation equivalence holds within the stated tensor-bounded class. The final section rules out that particular global certificate on the retained wide waist at every choice of origin.
+
 Fix a world origin $O$. Write a complete positive radial hypersurface in $\mathbb R^{d+1}$ as $X(s)=O+s/q(s)$, with $s\in S^d$. Use $d=2$ for a closed surface and $d=1$ for a horizontal plane curve. Write $g$ for the unit sphere metric, $C(s)=q(s)s+\nabla q(s)$ and $J(q)=\nabla^2 q+qg$. All derivatives in this section are spherical derivatives. The outward Euclidean unit normal is $N=C/|C|$.
 
 ## A single linear tensor bound controls every ordered point pair
@@ -58,7 +60,7 @@ Write $p(n)$ for the unique support point. Applying the last inequality at both 
 $$
  |p(n)-p(n')|^2\le 2B(n-n')\cdot[p(n)-p(n')].
 $$
-Thus $p$ is $2B$-Lipschitz. The support $h_K$ is $C^{1,1}$ and its radius tensor has eigenvalues in $[0,2B]$ almost everywhere because $p=h_K n+\nabla h_K$ and convexity gives the lower bound. Taking $q=h_K-B$ gives (1) and all original jets. Condition (3) ensures that every defining ball contains the centered $(B+m)$-ball. This construction is an application of the classical relation between intersections of equal Euclidean balls and Minkowski summands of a ball. [Literature on intersections of congruent balls](https://doi.org/10.1016/j.disopt.2019.03.002)
+Thus $p$ is $2B$-Lipschitz. The support $h_K$ is $C^{1,1}$ and its radius tensor has eigenvalues in $[0,2B]$ almost everywhere because $p=h_K n+\nabla h_K$ and convexity gives the lower bound. Taking $q=h_K-B$ gives (1) and all original jets. Condition (3) ensures that every defining ball contains the centered $(B+m)$-ball. The preceding argument proves the interpolation claim directly. For background on intersections of congruent Euclidean balls, see Károly Bezdek, *On the intrinsic volumes of intersections of congruent balls*, Discrete Optimization 44, Part 1 (2022), article 100539. [Published article](https://doi.org/10.1016/j.disopt.2019.03.002)
 
 In particular the pair budget has an explicit value. For $s_i\ne s_j$ let $d=|s_i-s_j|$, $a=|(s_i+s_j)\cdot(C_j-C_i)|$, $v=|C_j-C_i|$. Both orders of (2) hold precisely when
 $$
