@@ -1,0 +1,62 @@
+{
+  "target_h_mm": 0.00285,
+  "old_wall_problem": [
+    "parameters/fold_a45_actual_positive_wall_force_minimum_4f20805d.json",
+    "cf309d4bf78d6f925be7742e2c3a904ad9be2ec4686ce49cf7a4f9545fc00af9"
+  ],
+  "measured_sections": [
+    "results/source_receipts/a45_joint_fixed_wall_thirteen_measured_G3_sections_4f20805d.json",
+    "33db848284ccd365e1f1846bf05969564bab2beb766fd34699a4ef2066586ee7"
+  ],
+  "receipt_registration": [
+    "parameters/receive_a45_fixed_wall_G3_sections_run134_4f20805d.json",
+    "662172c0f60137dd2a1f4918dc4871185a396f177d5126fc9b0cf5a0c02e4849"
+  ],
+  "initial_fields": {
+    "middle": {
+      "C_mm": 7.456838297830067,
+      "x_sha256": "a9ca1e7b6321f483690cc4ddcb64cb1271aba69287ce80202509b4178470a36b",
+      "archived_state": {
+        "path": "points/minimum_force/G3/states/fa3580fc7a49d2aaccae362e933e45c53c38b0d00f924d4bfe269cd8f8085b1a.npz",
+        "sha256": "fa3580fc7a49d2aaccae362e933e45c53c38b0d00f924d4bfe269cd8f8085b1a"
+      }
+    },
+    "upper": {
+      "C_mm": 8.264806296365467,
+      "x_sha256": "82fa7086f8e9f0913525262b8a0becac3c2314040830f38cb46b0477cf1e5bde",
+      "archived_state": {
+        "path": "points/minimum_force/G3/states/dbd2b4307e4fb5a11a88d103fa09ab7dd12bf3af91e21e4cb108940b8c52daee.npz",
+        "sha256": "dbd2b4307e4fb5a11a88d103fa09ab7dd12bf3af91e21e4cb108940b8c52daee"
+      }
+    },
+    "lower": {
+      "C_mm": 5.032934302223865,
+      "x_sha256": "f297c8710e7bd7c6c22830d7edcb44eb22edde6c0ee88f0bd5214519e8e88e6f",
+      "archived_state": {
+        "path": "points/minimum_force/G3/states/e98a67cbe52483fb2304e1ce078633f25b3e3bec81ffed6d8fd578e976612ff1.npz",
+        "sha256": "e98a67cbe52483fb2304e1ce078633f25b3e3bec81ffed6d8fd578e976612ff1"
+      }
+    }
+  },
+  "operators": {
+    "scripts/fold_a45_fixed_wall_material_inputs_4f20805d.py": "9795958eccc93ec10c4b3164a238bfbc35986a52c72139a86dafe05f92f1e365",
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_derivatives_4f20805d.py": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_a60_original48_actual_M7_to_M9_center_4f20805d.py": "40941c095db9dba3118702dfa4dcf34aba8bd45b95328ba591ab5487bc110f3b",
+    "scripts/fold_center_a45_original48_verified_producer_sources_4f20805d.py": "c560b09d275051f7bef0d2f6972baf0a21c44a31de214d4b397f2d6ae1410352",
+    "scripts/fold_center_original48_measured_a45_material_4f20805d.py": "1eb5d730b68d059e3434f7ee1e842f3addbad345420ae6804bd4a164480899d0",
+    "scripts/fold_center_original48_active_material_parents_4f20805d.py": "3ccd2ce40178f2a488f88fe6ed7b0d74ce5432d148bb9676472254754bf80efe",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "scripts/amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca",
+    "scripts/fold_a90_joint_h00218_previous_fields_4f20805d.py": "e945550c47a71c7f0232aca99ad64c9056416d717b34bb82892f1cbc8841ed24",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/fold_a45_joint_h00285_previous_fields_4f20805d.py": "1cc4b08a361269d67008fc606b1e36d9c36417e558112df106fbe1556f615258",
+    "scripts/fold_a45_joint_h00285_adaptive_sections_4f20805d.py": "045f4a39e9f1530e9eeaa3964090e536e0e16b2975653a7439f51e7791f60dfb"
+  }
+}
