@@ -1,0 +1,19 @@
+{
+  "contract": "e0fe20533252fada1581c16f4fd782f67ef5041acc7f58a02b5a01854b0bb9cc",
+  "producer": "47335232192/1/H080-archived-frame-control-replay-resume-step5/15841936953/cc440c23722d5ebee81e469d4298a06ec6b877e389f05a1b53e4be72e2428161",
+  "manifest_sha256": "ae3cbcb54c89653ea6ad9bab98f86910d8479bc1c945be363a63e49bad22f796",
+  "restored_members": {
+    "cache_driver.json": "e3fcc75e0cde9c9e3b0d87b8b28fcd4416216b102fe850bd3957176680b1ec38",
+    "history_identity.json": "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807",
+    "reference_cache/native_preconditioner/natural_native.npz": "65f0913d6cb2de6177db10c35636be844159229f09a5c9f71c443c24d920cfec",
+    "reference_cache/native_preconditioner/reference.json": "5f3f93cd8a2a4fe287a470985215ce43b400b7482aebad9def01cbb299f80e24",
+    "thickness_reference_cache/full_F5/reference.json": "72fc7f3948d57869b3511ac170bd5cd8b02c1eb2639fb20b5d8e1b829b8a6ea3",
+    "thickness_reference_cache/full_F5/whitening.npz": "907889dff68826dfe66eac4f41456f239f0ad3bd8a5b31aa0619c5544e2d6f17",
+    "thickness_reference_cache/retained_canonical_F15/reference.json": "4e24296041f30ba1a8c67ddf5c00d474552aac3bcd3ef8db16551a560fd65c58",
+    "thickness_reference_cache/retained_canonical_F15/whitening.npz": "2f2a5e51ab0fb6197e6085eb2172541bf7ddf050461a4d5694652970ce94c82f"
+  },
+  "actual_producer_entry_sha256": "96b82e6ac1335cae666444b00cae7e4a0f9a841ea57b76542b872a659812698f",
+  "original_physical_entry_sha256": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+  "accepted_previous_cache_driver_sha256": "e3fcc75e0cde9c9e3b0d87b8b28fcd4416216b102fe850bd3957176680b1ec38",
+  "producer_manifest_rewritten": false
+}
