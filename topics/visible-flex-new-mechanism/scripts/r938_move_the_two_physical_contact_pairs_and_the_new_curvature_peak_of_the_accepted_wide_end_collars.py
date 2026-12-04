@@ -151,10 +151,14 @@ def main():
                 fixed=physical_z,labels=reg['coordinates']),chosen=choice,current_work_guard=best_read,selected_domain=s.certificate(best));save()
         retain(choice,best,best_read);snapshot()
         for k in range(len(settings['group_weights'])):
-            work=workers[0];center=best.copy();delta,report=trust.step(work,center,settings,k)
-            row=dict(stage=k,model=report,trials=[],accepted=0.)
+            work=workers[0];center=best.copy();row=dict(stage=k,exchanges=[],trials=[],accepted=0.);doc['steps'].append(row);save()
+            def checkpoint(index,record,d):
+                rec=dict(record)
+                if d is not None:rec['file']=write('physical-exchange-%d-%d.npz'%(k,index),parent=center,delta=d)
+                row['exchanges'].append(rec);doc['new_linear_programs']+=1;save()
+            delta,report=trust.step(work,center,settings,k,checkpoint);row['model']=report
             if delta is not None:row['direction']=write('full-spatial-trust-and-contact-direction-%d.npz'%k,parent=center,delta=delta)
-            doc['steps'].append(row);save()
+            save()
             if delta is None:continue
             if k==0:
                 x=np.array([.00433,.260,.621,.735,.94,.9954]);v=np.array([0.,.1596,.63,.701])
