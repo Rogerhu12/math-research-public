@@ -10,7 +10,9 @@
       "folder": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment",
       "run_sha256": "6d61d42f66936e68968f837df68de95485d18f12b085f61b38a60e327a3abf31",
       "summary_sha256": "4b9bfdc4148c864b077729f819bfa297f99f782796dd8f970688c9e5edbb5ff2",
-      "identity_sha256": "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b"
+      "identity_sha256": "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b",
+      "homothety_member": "D150_homothety.json",
+      "homothety_sha256": "647be0c7e4e9173bad93f9d37d3439e5740d0630d6b0df2e040dcc20b1183e38"
     }
   }
 }

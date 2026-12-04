@@ -1,5 +1,5 @@
 {
-  "registration_sha256": "5984ab0bb93022c32a66243e6c54db1e45eedad91b8dcd7e614a1d702ba6f47a",
+  "registration_sha256": "e7c02bd767fa1317c071a0964cbd0813b1e698398f53627e222bf287b355915f",
   "H150": {
     "case": "H060-restored-native-grid-cached-actual-step5-prefix-resume",
     "producer_commit": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
@@ -175,6 +175,96 @@
       "G3_g_inf": 0.0019733866966848684,
       "G5_g_inf": 0.0019733866967027317
     }
+  },
+  "equal_thickness_mapped_trials": {
+    "D150_homothety_sha256": "647be0c7e4e9173bad93f9d37d3439e5740d0630d6b0df2e040dcc20b1183e38",
+    "scale": 0.8268001397202,
+    "D150_h060_equivalent_H150_thickness_mm": 0.7256892823010986,
+    "fixed_thickness_map": "U_D(s*x,h)=s^2*Um_H(x,h)+Ub_H(x,h)",
+    "scope": "Trial energies use the measured G5 components and the Koiter size law. The two fields obey the same fixed phase orientation. This compares one mapped trial against each independent local equilibrium.",
+    "rows": [
+      {
+        "degree": 0,
+        "D150_own_J": 0.0,
+        "D150_mapped_H150_J": 0.0,
+        "D150_trial_minus_own_J": 0.0,
+        "H150_own_J": 0.0,
+        "H150_mapped_D150_J": 0.0,
+        "H150_trial_minus_own_J": 0.0
+      },
+      {
+        "degree": 5,
+        "D150_own_J": 0.00157890148958214,
+        "D150_mapped_H150_J": 0.0015842332649337577,
+        "D150_trial_minus_own_J": 5.331775351617675e-06,
+        "H150_own_J": 0.0016033441001156784,
+        "H150_mapped_D150_J": 0.0016103877326569256,
+        "H150_trial_minus_own_J": 7.043632541247225e-06
+      },
+      {
+        "degree": 10,
+        "D150_own_J": 0.0059786857188103395,
+        "D150_mapped_H150_J": 0.005997824944405212,
+        "D150_trial_minus_own_J": 1.913922559487226e-05,
+        "H150_own_J": 0.006067775562548584,
+        "H150_mapped_D150_J": 0.0060929749360515845,
+        "H150_trial_minus_own_J": 2.5199373503000284e-05
+      },
+      {
+        "degree": 15,
+        "D150_own_J": 0.012357328933808705,
+        "D150_mapped_H150_J": 0.012395092830987935,
+        "D150_trial_minus_own_J": 3.77638971792299e-05,
+        "H150_own_J": 0.012535409951553738,
+        "H150_mapped_D150_J": 0.012584938213570951,
+        "H150_trial_minus_own_J": 4.9528262017213553e-05
+      },
+      {
+        "degree": 20,
+        "D150_own_J": 0.019703908091733734,
+        "D150_mapped_H150_J": 0.01976214507486195,
+        "D150_trial_minus_own_J": 5.823698312821396e-05,
+        "H150_own_J": 0.019980347316967545,
+        "H150_mapped_D150_J": 0.020056487652353273,
+        "H150_trial_minus_own_J": 7.614033538572845e-05
+      },
+      {
+        "degree": 25,
+        "D150_own_J": 0.0270752562297406,
+        "D150_mapped_H150_J": 0.027153450641664,
+        "D150_trial_minus_own_J": 7.819441192339835e-05,
+        "H150_own_J": 0.02744683253811775,
+        "H150_mapped_D150_J": 0.027548847528109967,
+        "H150_trial_minus_own_J": 0.00010201498999221764
+      },
+      {
+        "degree": 30,
+        "D150_own_J": 0.033674445543910705,
+        "D150_mapped_H150_J": 0.03377029933319137,
+        "D150_trial_minus_own_J": 9.585378928066157e-05,
+        "H150_own_J": 0.034129463264671256,
+        "H150_mapped_D150_J": 0.03425437394929343,
+        "H150_trial_minus_own_J": 0.0001249106846221773
+      },
+      {
+        "degree": 35,
+        "D150_own_J": 0.03886354000753032,
+        "D150_mapped_H150_J": 0.03897329062265449,
+        "D150_trial_minus_own_J": 0.00010975061512417256,
+        "H150_own_J": 0.03938354209256622,
+        "H150_mapped_D150_J": 0.03952652912888696,
+        "H150_trial_minus_own_J": 0.00014298703632074222
+      },
+      {
+        "degree": 40,
+        "D150_own_J": 0.04217189299970467,
+        "D150_mapped_H150_J": 0.04229057853096234,
+        "D150_trial_minus_own_J": 0.00011868553125767012,
+        "H150_own_J": 0.042732903863388697,
+        "H150_mapped_D150_J": 0.042887574959119594,
+        "H150_trial_minus_own_J": 0.0001546710957308975
+      }
+    ]
   },
   "table_sha256": "f6c53e832982aaf83c68cbe41045fe73c5ec6689c722c877b76027b9b9d7a336",
   "angle_deg": [

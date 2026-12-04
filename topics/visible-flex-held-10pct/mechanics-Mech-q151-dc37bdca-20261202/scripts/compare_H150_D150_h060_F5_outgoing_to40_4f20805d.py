@@ -100,6 +100,35 @@ def read_size(base, name, spec):
                         "G3_g_inf": rejected["G3"]["projected_inf"], "G5_g_inf": rejected["G5"]["projected_inf"]}}
 
 
+
+def mapped_trial_energies(base, dspec, h_rows, d_rows, scale):
+    directory = base / dspec["folder"]
+    name, checksum = dspec["homothety_member"], dspec["homothety_sha256"]
+    manifest = signed(directory / "run.json", dspec["run_sha256"])
+    checked(manifest["outputs"][name]["sha256"] == checksum, "Changed D150 homothety register")
+    observation = signed(directory / "output" / name, checksum)["physical_observations"]
+    checked(observation["scale"] == scale and observation["h_mm"] == 0.6
+            and observation["equivalent_H150_h_mm"] == 0.6/scale
+            and observation["displacement_coordinate_map"] == "x_D=s*x_H; B_D=B_H"
+            and observation["energy_map"] == "U_D(x_D,h_D)=s^3*U_H(x_D/s,h_D/s)",
+            "Changed Koiter energy or displacement scale")
+    rows = []
+    for i, (h, d) in enumerate(zip(h_rows, d_rows, strict=True)):
+        # At fixed physical thickness the membrane term scales with area.
+        # Curvature squared and area cancel in the bending term.
+        d_trial = scale**2*h["membrane_J"] + h["bending_J"]
+        h_trial = d["membrane_J"]/scale**2 + d["bending_J"]
+        rows.append({"degree": 5*i, "D150_own_J": d["total_J"], "D150_mapped_H150_J": d_trial,
+                     "D150_trial_minus_own_J": d_trial - d["total_J"],
+                     "H150_own_J": h["total_J"], "H150_mapped_D150_J": h_trial,
+                     "H150_trial_minus_own_J": h_trial - h["total_J"]})
+    return {"D150_homothety_sha256": checksum, "scale": scale,
+            "D150_h060_equivalent_H150_thickness_mm": observation["equivalent_H150_h_mm"],
+            "fixed_thickness_map": "U_D(s*x,h)=s^2*Um_H(x,h)+Ub_H(x,h)",
+            "scope": "Trial energies use the measured G5 components and the Koiter size law. The two fields obey the same fixed phase orientation. This compares one mapped trial against each independent local equilibrium.",
+            "rows": rows}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("base", type=Path)
@@ -120,7 +149,9 @@ def main():
                 delta = dv[key] - hv[key]
                 out.writerow((5 * index, key, unit, hv[key], dv[key], delta, delta/hv[key] if hv[key] else ""))
     report = {"registration_sha256": hashlib.sha256(a.registration.read_bytes()).hexdigest(),
-              "H150": hs, "D150": ds, "table_sha256": hashlib.sha256(csv_path.read_bytes()).hexdigest(),
+              "H150": hs, "D150": ds,
+              "equal_thickness_mapped_trials": mapped_trial_energies(a.base, specs["D150"], h, d, ds["length_scale"]),
+              "table_sha256": hashlib.sha256(csv_path.read_bytes()).hexdigest(),
               "angle_deg": [5*i for i in range(len(h))], "scope": "Separate natural-A histories at equal 0.6 mm thickness. Relative differences use H150 as reference and describe the change of physical size. Peaks are G5 quadrature-node extrema. The 45-degree stop is reported for the two source runs and is excluded from the comparison."}
     (a.output / (stem + ".json")).write_text(json.dumps(report, indent=2, allow_nan=False)+"\n", encoding="utf-8")
 
