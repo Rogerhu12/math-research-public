@@ -94,6 +94,19 @@ $$
 $$
 Indeed $\langle b\rangle=\langle F\rangle=0$ on every latitude. Both end positions are determined by their true mean and angular derivative. $F=F_y=0$ at the ends gives the remaining full physical jets: $a_y$ and $b_y$ are the true derivatives there from the common metric connection and first Gauss data. Thus $|X_u|^2=P^2$ at every material point. The other two Gram entries involve only $\mathcal I_u F$. For example $\delta=\sup|\mathcal I_u F|/P$ gives normalized operator error at most $2\delta+\delta^2$. This trial has a different regularity cost from the Poisson construction: the radial second derivative involves $\mathcal I_u F_y$. Neither this derivative nor the curvature can be bounded just by the height fit.
 
+The exact metric and shape can be checked using two scalar distortions and one angle. Expand
+$$
+ P^{-1}\mathcal I_u F=\alpha e+\beta T_1+\gamma N,\quad
+ w=|1+\beta+i\gamma|,\quad \theta=\arg(1+\beta+i\gamma).
+$$
+On the immersed part $w>0$ the actual normalized metric in $(u,y)$ is $\bigl(\begin{smallmatrix}1&\alpha\\\alpha&\alpha^2+w^2\end{smallmatrix}\bigr)$. Exact equality requires just $\alpha=0$ and $w=1$. The actual outward normal is $\widehat N=\cos\theta\,N-\sin\theta\,T_1$. Put $c_\theta=\cos\theta$, $s_\theta=\sin\theta$. The normalized second form entries in those original coordinates are
+$$
+ L=-[c_\theta(N_u\cdot e)+t s_\theta]/P,\quad
+ M=-c_\theta(N_y\cdot e)/P,\quad
+ Q=[-\alpha c_\theta(N_y\cdot e)+w(\theta_y-N_y\cdot T_1)]/P.
+$$
+Indeed $X_y=P[\alpha e+w(c_\theta T_1+s_\theta N)]$. Upon differentiation the $\alpha_y,w_y$ terms are tangent, and differentiating the rotated radial direction gives normal component $\theta_y-N_y\cdot T_1$. The other two entries follow from $X_{uu}=(Pe)_u$ and $X_{uy}=(Pe)_y$. In the true world orthonormal frame the entries are $L,(M-\alpha L)/w,(Q-2\alpha M+\alpha^2 L)/w^2$. This retains the correct normal component of $\mathcal I_u F_y$ without charging all its tangential derivatives as physical bending. The formulas do not assert the existence of a nonzero-error exact solution. If the actual map is everywhere exactly isometric, projecting $e_u,e_y$ onto the actual radial unit direction imposes the further identities $t(c_\theta-1)=(N_u\cdot e)s_\theta$ and $(N_y\cdot e)s_\theta=0$ automatically.
+
 At internal spline knots a piecewise smooth $F$ can have different one-sided $F_y$. When this happens the preceding formula initially describes one $C^1$, piecewise $C^2$ position. It can be made globally $C^2$ while preserving both end collars and $|X_u|^2=P^2$ exactly. Assume the piecewise construction is smooth in the angle to the indicated orders, $P\in C^2$, $b,b_y$ are continuous and $b_{yy}$ is bounded in the smooth pieces. In disjoint radial neighborhoods of the interior knots, mollify $X$ only in the radial variable, with cutoffs equal to one near each knot and zero before the ends. Denote the result by $\widetilde X$. There is no delta term in the second radial derivative of $b$ since $b_y$ is continuous. Hence $\widetilde b=\widetilde X_u$ has uniformly bounded $\widetilde b_{yy}$. Moreover $|\widetilde b|\to P$ through two radial derivatives. For the second derivative, write $n_b=b/|b|$. In each piece
 $$
  P''=n_b\cdot b_{yy}+\frac{|(I-n_b n_b^t)b_y|^2}{|b|}.
