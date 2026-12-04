@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1890：原扭曲 Kummer 的精确 Brauer 深度与实际 toric Selmer 差**：[R1890](results/R1890-original-twist-Kummer-Brauer-depth-and-actual-toric-Selmer-difference.md)：唯一二扭 ε 的算术超越 p 主部分循环，阶为原 Cartan 深度 p^n；归一类势好位求值零、每个分母位满射。R301 的整性运输延至原 p^n 层；非整时独立二扭上的实际点检出全部分母局部差，单一 q≡−1 时实际生成 Selmer 循环商 p^n。没有跨 E 的矛盾。
+
 - **R1889：全部原普通双切接触差非挠及完整轨道秩下界**：[R1889](results/R1889-all-ordinary-bitangent-contacts-nontorsion-and-orbit-rank.md)：在三次域合成的全部二次扩张合成中排奇挠；标量四层像下的八层反证把假想接触挠压到四阶，原正规 C3 与二挠 theta 关系排之。全部27条非有理双切的指定差非挠，每个完整共轭轨道秩至少二；尚无原 p 连接非零或 p 饱和界。
 
 - **R1888：原图 Kummer 的有理水平笔与共同有理二扭匹配点**：[R1888](results/R1888-original-rational-Kummer-pencil-and-matched-quadratic-twists.md)：范数零平方类经有理 nef 化给横截异常曲线的亏格一笔；反射惯性正规生成整图覆盖，Faltings 产生 Q 上两指定二扭的匹配非零 Kummer 类。角色可相继独立并同时满足任意有限地方的 p^a 可除性；原 E 两点在双二次域独立且联合分点域仅 p²。没有统一禁止该匹配的定理。

@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1890](results/R1890-original-twist-Kummer-Brauer-depth-and-actual-toric-Selmer-difference.md)已识别原 ε 扭 Kummer 的 p 主 Brauer 阶与全部地方求值：整性下沿真实深度保持 Selmer 条件，非整时有实际点生成 toric 差。模 p 整性运输已属 R301，不重复计入。现在仍缺同一有理扭曲上两侧点在唯一分母位同时给非零 cup 的全局定理；互反恰禁止其发生。整支 n=1 及全部变化 E 均仍在。
+
 [R1889](results/R1889-all-ordinary-bitangent-contacts-nontorsion-and-orbit-rank.md)已证明所有原普通双切的指定接触差非挠，每个非有理完整共轭轨道的秩至少二；一般接触点不在三次域合成的困难已处理。剩下的是指定接触子群在原 p 图下的饱和/连接类，不能由无限阶、轨道秩或纯二挠等式推出。
 
 [R1888](results/R1888-original-rational-Kummer-pencil-and-matched-quadratic-twists.md)已将原图的两份非零匹配类实现在 Q 上的共同有理二扭，并可相继取独立二次角色，任意有限地方同时 p^a 可除。它清除了 R1886 见证的变化四次基域量词，原 E 的见证域可取双二次；仍没有跨 E,p 排除这种配对的算术定理。个别无分歧分点类对一般 E 亦可构造，不能单独当异常矛盾。全局缺口另见 [GAPS](GAPS.md)。
