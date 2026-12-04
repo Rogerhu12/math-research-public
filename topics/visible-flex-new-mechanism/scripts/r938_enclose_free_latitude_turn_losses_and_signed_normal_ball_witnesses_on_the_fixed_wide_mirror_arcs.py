@@ -26,7 +26,8 @@ def fixed_arcs(data,cert,level):
         x=Q(j,N)
         span=min(len(P)-1,j*len(P)//N);y=len(P)*x-span;p=at(P[span],y)
         dp=at([(b-a)*11*len(P)/L for a,b in zip(P[span][:-1],P[span][1:],strict=True)],y)
-        cells.append((p,dp))
+        acc=at([(c-2*b+a)*110*len(P)**2/L**2 for a,b,c in zip(P[span][:-2],P[span][1:-1],P[span][2:],strict=True)],y)
+        cells.append((p,dp,acc))
         for i in range(2):
             a,b=h.trig_mid(theta[i])
             cx=[Q(),Q(),pos[i][1]];cx[i]=pos[i][0]
@@ -107,7 +108,7 @@ def support_probes(A,pdata,B,stride):
     best=[];allrows=[]
     for j in range(0,len(pdata),stride):
         a,b=A[0][j],A[1][j];d=[y-x for x,y in zip(a[0],b[0],strict=True)];de=[x+y for x,y in zip(a[2],b[2],strict=True)]
-        D=np.array(list(map(float,d)));p,v=pdata[j];ell=.5*np.pi*float(p);rate=np.hypot(float(B),float(v/p))
+        D=np.array(list(map(float,d)));p,v,_=pdata[j];ell=.5*np.pi*float(p);rate=np.hypot(float(B),float(v/p))
         def direction(uv):return np.array([np.cos(uv[0])*np.cos(uv[1]),np.sin(uv[0])*np.cos(uv[1]),np.sin(uv[1])])
         def eval_float(e):
             angle=np.arccos(np.clip(T@e,-1,1));frac=np.clip(.5+(angle[0]-angle[1])/(2*rate*ell),0.,1.)
@@ -135,3 +136,37 @@ def support_probes(A,pdata,B,stride):
     if not allrows:return dict(enclosed=0,proved=False)
     return dict(enclosed=len(allrows),proved=any(z['certified_positive'] for z in allrows),
         best=max(allrows,key=lambda q:q['lower']),rows=allrows)
+
+
+def transverse_frame(A,pdata,B):
+    """The endpoint difference of X_s after subtracting the known circular connection term."""
+    pi_upper=Q(104348,33215);rows=[]
+    for j,(p,v,acc) in enumerate(pdata):
+        x,y=A[0][j],A[1][j]
+        D=[b-a for a,b in zip(x[0],y[0],strict=True)]
+        de=[b+a for a,b in zip(x[2],y[2],strict=True)]
+        T=[x[1][2],-y[1][2],y[1][1]-x[1][0]]
+        te=[x[3][2],y[3][2],y[3][1]+x[3][0]]
+        ratio=v/p;R=[a-ratio*b for a,b in zip(T,D,strict=True)]
+        er=[a+abs(ratio)*b for a,b in zip(te,de,strict=True)]
+        K=-acc/p;M=(B-K/B)/2
+        if M<0:
+            rows.append(dict(station=j,excess=float(-M),kind='intrinsic curvature exceeds B squared',lower=str(-M)));continue
+        ell=pi_upper*p/2
+        plain=lower_norm(R,er)-M*ell
+        nrm=h.outward_sqrt(sum(z*z for z in R))
+        if nrm==0:continue
+        e=[z/nrm for z in R]  # rational vector of norm at most one
+        lo=sum(a*b-abs(a)*c for a,b,c in zip(e,R,er,strict=True))
+        Ndot=lambda row:abs(sum(a*b for a,b in zip(e,row[1],strict=True)))+sum(abs(a)*c for a,c in zip(e,row[3],strict=True))
+        n0,n1=Ndot(x),Ndot(y);nbin=12
+        # The minimum of the three affine upper estimates for |e.N| is concave.
+        # Its value at a cell midpoint bounds the whole cell AVERAGE from above.
+        av=Q()
+        for l in range(nbin):
+            t=Q(2*l+1,2*nbin)
+            av+=min(Q(1),n0+B*ell*t,n1+B*ell*(1-t))/nbin
+        bound=max(plain,lo-M*ell*av)
+        rows.append(dict(station=j,fraction=j/(len(pdata)-1),excess=float(bound),lower=str(bound),
+            kind='integrated transverse shape',unprojected_gap_lower=float(plain),normal_projection_average_upper=float(av)))
+    return max(rows,key=lambda r:r['excess']) if rows else None
