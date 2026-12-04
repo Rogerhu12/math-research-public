@@ -3,8 +3,8 @@
   "sources": [
     {
       "path": "scripts/r938_compare_the_certified_terminal_wide_radius_with_the_full_fixed_Fourier_rim_and_analytic_Smyth_disk.py",
-      "blob": "25ed0080a6336834016ae874ed80faf2637ad305",
-      "sha256": "14871a6f582dd9084af65cbfeb14a362327625a1c12bfa5773ad9b1afc18a244"
+      "blob": "f65c2fa497544efe31424b948e4b7c4c7885eb5c",
+      "sha256": "913c810db92d6ca195b7d2d19743ff52ca56b435d025f582cecc509482873c17"
     },
     {
       "path": "scripts/r938_enclose_both_terminal_radius_moments_on_the_true_arclengths_of_the_frozen_wide_bezier_pair.py",
@@ -39,7 +39,7 @@
     "max_depth": 18,
     "pole_station": "1.929127911022494",
     "right_station": "1.4435",
-    "degree": 96
+    "degree": 120
   },
   "chart": {
     "run": 47264826429,
@@ -96,5 +96,6 @@
     }
   },
   "negative_curvature_blend": 0.045,
-  "sign_scale": 0.045
+  "sign_scale": 0.045,
+  "prior_zero_moment_run": 47288268811
 }
