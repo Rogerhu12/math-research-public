@@ -1,23 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the actually measured fixed material phase histories and post-release field, compare the fine-pad M20 shell, and independently resolve the three original 48-ring M9 fold centers.",
+  "purpose": "Correct the measured pressure-region state with 2048 shell angles, test the five measured half-amplitude fields in broad L3, and evaluate one feasible material-phase work at the measured M9/G3 fold center.",
   "source_parameters": [
-    "parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d.json",
-    "parameters/amplitude_H060_actual_canonical_F5_history_step5_4f20805d.json",
-    "parameters/amplitude_H060_actual_canonical_F5_history_step2p5_4f20805d.json",
-    "parameters/contact_H020_actual_downhill_secant_relax_4f20805d.json",
-    "parameters/amplitude_H010_actual_canonical_F5_history_step5_4f20805d.json",
-    "parameters/amplitude_H020_actual_canonical_F5_history_step5_4f20805d.json",
-    "parameters/amplitude_H040_actual_canonical_F5_history_step5_4f20805d.json",
-    "parameters/amplitude_H080_actual_canonical_F5_history_step5_4f20805d.json",
-    "parameters/fold_source_a60_original48_actual_K65_M7_to_M9_4f20805d.json",
-    "parameters/fold_source_a45_actual_original48_K65_M7_to_reused_M9_4f20805d.json",
-    "parameters/fold_source_a30_actual_original48_K81_M7_to_reused_M9_4f20805d.json"
+    "parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
+    "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
+    "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads",
-      "script": "contact_H080_on_finer_pads_M16_to_M20_4f20805d.py",
+      "name": "contact-H060-fixed-out80-pressure36-G5-1024-to-2048",
+      "script": "contact_H060_pressure36_measured_angular_next_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -26,80 +18,20 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
         "--plan-sha256",
-        "7cecbe13c7d6eeb55d5e9778caff0d239dd3075e053113947e646b4e44cf0de2",
+        "841545d980be6c9d58ad5d0d0d38168446b85c6b28d5427ab2d191c1bb193d89",
         "--minutes",
         "270",
-        "--kernel-cache-mib",
-        "6500",
         "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "H060-actual-canonical-F5-phase-history-step5",
-      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_actual_canonical_F5_history_step5_4f20805d.json",
-        "--plan-sha",
-        "49510ef671aed6b9d28b7ea6bc2536d28fd287043aac6abae3bd87ccc848e2e7",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "H060-actual-canonical-F5-phase-history-step2p5",
-      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_actual_canonical_F5_history_step2p5_4f20805d.json",
-        "--plan-sha",
-        "663f74412b3a30b0f7c5f3410ee19a081ffa8ee7b0113ff12387ddad28ad6a4a",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "contact-H020-released-true-slip-seed-to-free-shape-and-pose",
-      "script": "contact_H020_actual_downhill_secant_relax_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "{task}/parameters/contact_H020_actual_downhill_secant_relax_4f20805d.json",
-        "--plan-sha256",
-        "553d2941667aefda079e640de838d09392e42a1403edc2a5b7a707e275745d1c",
-        "--minutes",
-        "270",
+        "4",
         "--kernel-cache-mib",
-        "6500"
+        "12000"
       ]
     },
     {
-      "name": "H010-actual-canonical-F5-phase-history-step5",
-      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
+      "name": "H060-five-original-half-amplitude-fields-L2-to-L3-actual-source",
+      "script": "amplitude_H060_five_half_amplitude_L3_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -108,98 +40,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_actual_canonical_F5_history_step5_4f20805d.json",
+        "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
         "--plan-sha",
-        "35cb7499a74d85d3f88e87ba047f6d1c72b1cccbc180f18c84a19da228a9ff75",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "H020-actual-canonical-F5-phase-history-step5",
-      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H020_actual_canonical_F5_history_step5_4f20805d.json",
-        "--plan-sha",
-        "fb3c72bdb0be55714a2887782292b962c0cb9f4329348bf00de838f1fc605ffe",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "H040-actual-canonical-F5-phase-history-step5",
-      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H040_actual_canonical_F5_history_step5_4f20805d.json",
-        "--plan-sha",
-        "891eb9c37b10dd17fbdecb36397e1f41a09853fbd806732c339152f8c99110a8",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "H080-actual-canonical-F5-phase-history-step5",
-      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H080_actual_canonical_F5_history_step5_4f20805d.json",
-        "--plan-sha",
-        "9150e4c256d1009571e6c0a1390703edb869018ca7e980820562e33d6c5c1286",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "fold-a60-original48-M9-actual-G3-complete-G5-433-block-continuation",
-      "script": "fold_a60_original48_actual_M7_to_M9_center_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_source_a60_original48_actual_K65_M7_to_M9_4f20805d.json",
-        "--request-sha",
-        "7ba83af3ed3f70daba4ae7f6857784d7aa8c3f7b57f05612125e8c6892e3040a",
+        "36ff73ed36c4e6560fa0284f28c02e76c82b476bf8ffda342f2156af05deb571",
         "--minutes",
         "273",
-        "--resume",
-        "47227661233/1/fold-a60-actual-original48-K65-M7-to-M9-shared-natural/15808243618/e44acfe0fd33e2d7aece09261fcf12593a8d5ea432de3476c8838ad61df52bff"
+        "--max-steps",
+        "75"
       ]
     },
     {
-      "name": "fold-a45-original48-K65-M7-to-M9-reuse-actual-native-components",
-      "script": "fold_a45_actual_original48_K65_M7_to_shared_M9_center_4f20805d.py",
+      "name": "fold-a60-actual-K65-M9-G3-one-true-phase-direction",
+      "script": "fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -207,30 +59,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_source_a45_actual_original48_K65_M7_to_reused_M9_4f20805d.json",
-        "--request-sha",
-        "2fb154797ba33b8f541f5e46ea0e1dfe88a3faf006fbcc72b74e61dc58941b2f",
+        "--plan",
+        "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json",
+        "--plan-sha",
+        "464523211966847619cadf779578bb45e724467e6dfe925d01f21b718cca938b",
         "--minutes",
-        "273"
-      ]
-    },
-    {
-      "name": "fold-a30-original48-K81-M7-to-M9-reuse-actual-native-components",
-      "script": "fold_a30_actual_original48_K81_M7_to_M9_center_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_source_a30_actual_original48_K81_M7_to_reused_M9_4f20805d.json",
-        "--request-sha",
-        "018503efd1865c659d33f2b1e26f15bf156d81dfab477a97f9dd16f6b084a799",
-        "--minutes",
-        "273"
+        "265"
       ]
     }
   ]

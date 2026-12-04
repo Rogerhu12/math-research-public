@@ -1,0 +1,71 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Correct the measured pressure-region state with 2048 shell angles, test the five measured half-amplitude fields in broad L3, and evaluate one feasible material-phase work at the measured M9/G3 fold center.",
+  "source_parameters": [
+    "parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
+    "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
+    "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H060-fixed-out80-pressure36-G5-1024-to-2048",
+      "script": "contact_H060_pressure36_measured_angular_next_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
+        "--plan-sha256",
+        "841545d980be6c9d58ad5d0d0d38168446b85c6b28d5427ab2d191c1bb193d89",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "12000"
+      ]
+    },
+    {
+      "name": "H060-five-original-half-amplitude-fields-L2-to-L3-actual-source",
+      "script": "amplitude_H060_five_half_amplitude_L3_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
+        "--plan-sha",
+        "36ff73ed36c4e6560fa0284f28c02e76c82b476bf8ffda342f2156af05deb571",
+        "--minutes",
+        "273",
+        "--max-steps",
+        "75"
+      ]
+    },
+    {
+      "name": "fold-a60-actual-K65-M9-G3-one-true-phase-direction",
+      "script": "fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json",
+        "--plan-sha",
+        "464523211966847619cadf779578bb45e724467e6dfe925d01f21b718cca938b",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}

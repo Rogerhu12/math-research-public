@@ -1,0 +1,55 @@
+{
+  "schema": "q151-h060-out80-36-pressure-directions-angular-1024-to-2048-v1",
+  "anchor": {
+    "run": "47256585748",
+    "case": "contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024",
+    "source_sha": "ca222279b815f65abe86d23bbe06302b993d87ba",
+    "job_id": 144785315165,
+    "receipt_path": "results/runs/47256585748/extension-1-contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024/run.json",
+    "receipt_sha256": "0beaccf8b937b62c1d5ccc0c62312d87d0c54b34b18e885ffa198e71b5da641c",
+    "artifact_id": 15808654891,
+    "zip_sha256": "f83775306fad5a2f594ac66980718325c12e6153c18a7ed6450d5bf5d8cfcb2f",
+    "zip_bytes": 248326,
+    "producer_sha256": "d46d551702f60b61135abb6a9683ad7fbec583cefbfc9e027c301013032f0858",
+    "producer_plan_sha256": "dfa48ca1b0314927b2fe724d22fe7e3b326e6953374c74e1654d1a24a172dd43",
+    "summary_sha256": "15bb3b8700f50bef5015d0dc2c9e0e24e90eb14d592548e158b17cfda449a055",
+    "spectrum_sha256": "22900c287c6626fde96533c7b70bda8e2e0bcb6c800a97b92c136e8d6a2556ab",
+    "spectrum": {
+      "dimension": 4149,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0011397895295777044,
+      "projected_inf": 5.111813250469055e-8,
+      "tolerance": 0.0002
+    },
+    "progress_sha256": "3c1594e0997fa80686936ef3e2405f507e2a3e27ebd6b8e364dec658bbe08f00",
+    "state_file": "states/00d1b10cb9b9b88d84b649cb48f81c65d624270e72e9998b8ce4b89d58f0524e.npz",
+    "state_sha256": "00d1b10cb9b9b88d84b649cb48f81c65d624270e72e9998b8ce4b89d58f0524e",
+    "x_sha256": "5e182d1b630a813bab3d612e583c18391d8c4e4473268a84dcaf7d927f86c446",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "measured_2048_inf": 0.00031434235551776514,
+    "registered_fine_arrays": {
+      "g5t2048_shell_gradient": {
+        "path": "reference_arrays/g5t2048_shell_gradient.npz",
+        "npz_sha256": "35fb8dea431401db5744c31edc774828c66f37c3096cb05f635532c653260a28",
+        "raw_sha256": "4ea3994910cdfb84ddc45cb4c4cbab2d9fe1d605aaa52bc6166f9d1244eaeb10",
+        "shape": [
+          4155
+        ]
+      },
+      "g5t2048_projected_total": {
+        "path": "reference_arrays/g5t2048_projected_total.npz",
+        "npz_sha256": "707941de4cb86ff3b8b0a2345ec909032db1656c6ebea222d211965bf2b11a28",
+        "raw_sha256": "a0a7309b2cbb20f68d8f53724d314253df24cb38c53a0b336ba3ade24b08b58f",
+        "shape": [
+          4149
+        ]
+      }
+    }
+  },
+  "pressure_plan": "parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
+  "pressure_plan_sha256": "623c598b7829d5ec0cce5b20b4d5293c68e7a3a7f21ac185f4903689aca51b09",
+  "previous_angular_worker": "scripts/contact_H060_80_footprint_fine_source_4f20805d.py",
+  "previous_angular_sha256": "d46d551702f60b61135abb6a9683ad7fbec583cefbfc9e027c301013032f0858",
+  "indentation_worker_sha256": "da9073462889db5a1e937afad53e360f2f3afe44d2dc63a92f4e194b73456cee",
+  "continuation": "Actual G5×1024 parent; reuse both complete measured G5×1024 and G5×2048 gradients at its signed state. No new displacement columns or finger quadrature. The 96×512 matched peak read is needed only when the shape has moved."
+}
