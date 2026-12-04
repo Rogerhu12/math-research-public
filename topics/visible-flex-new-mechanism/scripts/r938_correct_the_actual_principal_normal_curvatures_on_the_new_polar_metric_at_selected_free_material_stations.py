@@ -38,17 +38,30 @@ class World(fixed.World):
         super().__init__(*args,**kw)
         self.base_count=self.ns
         self.patches=[]
+        self.cache=[]
 
     def add(self,descriptions):
+        self.cache=[]
         self.patches=np.asarray(descriptions,float)
         self.ns=self.base_count+len(self.patches);self.size=self.ns+self.nx+self.nu
 
     def values(self,x,u,coeff=None,columns=False,first_only=False):
         V=super().values(x,u,coeff,columns,first_only)
-        for i,d in enumerate(self.patches,self.base_count):
-            A=modes(x,u,d)[:len(V)]
-            if columns:V[:,:,:,i]=A
-            elif coeff[i]!=0.:V+=coeff[i]*A
+        key=next((entries for xs,us,entries in self.cache if x is xs and u is us),None)
+        if key is None:
+            key=[]
+            for d in self.patches:
+                sx,au,wx,wu=d[:4]
+                fold=abs((u-au+np.pi/2)%np.pi-np.pi/2)
+                rev=abs((u+au+np.pi/2)%np.pi-np.pi/2)
+                idx=np.flatnonzero((abs(x-sx)<wx)&(np.minimum(fold,rev)<wu))
+                key.append((idx,modes(x[idx],u[idx],d)))
+            if len(x)>1500:
+                self.cache.append((x,u,key))
+                self.cache=self.cache[-6:]
+        for i,(idx,A) in enumerate(key,self.base_count):
+            if columns:V[:,idx,:,i]=A[:len(V)]
+            elif coeff[i]!=0.:V[:,idx]+=coeff[i]*A[:len(V)]
         return V
 
 
