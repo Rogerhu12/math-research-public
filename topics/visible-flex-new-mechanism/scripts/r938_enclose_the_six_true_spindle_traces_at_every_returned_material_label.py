@@ -60,11 +60,12 @@ class RuledSpindle:
     def __init__(self, radius, height):
         self.P = number(radius)
         self.H = number(height)
-        if not (self.P > number('.429999999999') and self.P < number('.700000000001')):
-            raise ValueError('Receiving radius outside the proved spindle interval')
-        # Exact inclusive endpoint checks accommodate decimal endpoints and their
-        # declared binary64 versions only when they actually lie inside the interval.
-        if not (self.P >= number('.43') and self.P <= number('.70')):
+        if isinstance(radius, arb):
+            valid = self.P >= number('.43') and self.P <= number('.70')
+        else:
+            fixed = Fraction.from_float(float(radius)) if isinstance(radius, (float,np.floating)) else Fraction(radius)
+            valid = Fraction(43,100) <= fixed <= Fraction(7,10)
+        if not valid:
             raise ValueError('True transfer constants require .43 <= P <= .70')
         self.S,self.h = number('.35'),number('.94')
         self.a,self.v = number('.6'),number('.8')
@@ -187,8 +188,31 @@ class RuledSpindle:
         transfer=tuple(map(number,('1.5e-11','2.7e-11','1.89e-11','1.6e-9','1.6e-9','1.6e-9')))
         upper=[number(0) for _ in indices]
         where=[None for _ in indices]
+        frame_max=number(0)
+        frame_index=None
+        latitude_max=number(0)
+        latitude_index=None
+        def unit(vec):
+            norm2=sum(v*v for v in vec)
+            if not norm2>0:
+                raise ArithmeticError('A saved finite rim frame is singular')
+            length=norm2.sqrt()
+            return [v/length for v in vec]
         for i,angle in enumerate(u):
-            six,_,_=self.proxy(number(float(angle)))
+            six,frame,shape=self.proxy(number(float(angle)))
+            t,e=([number(float(v)) for v in nine[a,b,i]] for a,b in ((1,0),(0,1)))
+            ei=unit(e)
+            skew=sum(w*v for w,v in zip(t,ei,strict=True))
+            ti=unit([w-skew*v for w,v in zip(t,ei,strict=True)])
+            normal=[ei[(j+1)%3]*ti[(j+2)%3]-ei[(j+2)%3]*ti[(j+1)%3] for j in range(3)]
+            f=magnitude([x-y for col,other in zip(frame,(ei,ti,normal),strict=True)
+                         for x,y in zip(col,other,strict=True)])+number('4.3e-11')
+            if frame_index is None or f.upper()>frame_max:
+                frame_max,frame_index=f.upper(),i
+            ell=-sum(number(float(v))*n for v,n in zip(nine[0,2,i],normal,strict=True))/sum(v*v for v in e)
+            de=abs(ell-shape[2]).upper()+number('1.4e-9')
+            if latitude_index is None or de.upper()>latitude_max:
+                latitude_max,latitude_index=de.upper(),i
             for k,(row,(a,b)) in enumerate(zip(six,indices,strict=True)):
                 e=magnitude([v-number(float(z)) for v,z in zip(row,nine[a,b,i],strict=True)])+transfer[k]
                 if where[k] is None or e.upper()>upper[k]:
@@ -197,4 +221,7 @@ class RuledSpindle:
         return dict(order=['X','Xs','Xu','Xss','Xsu','Xuu'],
             exact_donor_minus_saved_euclidean_uppers=[str(x) for x in upper],
             at_label_index=where, labels=len(u), radius=str(self.P), height=str(self.H),
+            normalized_frame_operator_upper=str(frame_max),normalized_frame_at_label_index=frame_index,
+            positive_dN_angular_curvature_upper_error=str(latitude_max),curvature_at_label_index=latitude_index,
+            true_incoming_radius_slope=str(-self.vstar+pad(number('3.6')*self.delta**2)),
             definition='Exact rational analytic spindle and symmetric 2^-38 taper versus the six stored dyadic Cartesian traces at each original stored material angle.')
