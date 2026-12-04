@@ -1,0 +1,29 @@
+{
+  "run": 47289328048,
+  "artifact_id": 15820922454,
+  "archive_bytes": 704669874,
+  "archive_sha256": "7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b",
+  "capture_document": "native_coordinate_capture/accepted_arrays.json",
+  "capture_document_sha256": "2aa70ae5694d87468b0335c6d301f8b8017430d21253ab46d7ccc3276eb8c39b",
+  "capture_arrays": "native_coordinate_capture/accepted_arrays.npz",
+  "capture_arrays_sha256": "f2dfe348f5d2eee2ff7db0e88f335c94f85e588e2eee0430319e9412ee04fc57",
+  "state_member": "points/H150_h060_first5_canonical_F5/states/a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542.npz",
+  "state_npz_sha256": "fa2ac8828b0e6002efa64a45e16ee8efc596551df138cda2e9d282bfa5518034",
+  "state_x_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+  "rows_per_slice": 16,
+  "sample_grid_arrays": [
+    "grid_q",
+    "grid_u",
+    "grid_d",
+    "grid_dq",
+    "grid_dqq",
+    "grid_side",
+    "grid_polar",
+    "grid_polq",
+    "grid_polqq",
+    "grid_y0"
+  ],
+  "cache_operator_sha256": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+  "scope": "Software storage and operator transport only; no new equilibrium, source integration, strain or convergence result",
+  "original_source_blocks_ast_sha256": "5bd44799ca58766eb6074ece333eb46ad64f997276ec93588b293782210d8c8c"
+}
