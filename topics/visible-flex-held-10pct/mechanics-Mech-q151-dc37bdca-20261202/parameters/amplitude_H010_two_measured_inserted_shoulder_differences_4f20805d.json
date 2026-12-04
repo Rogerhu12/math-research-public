@@ -1,0 +1,35 @@
+{
+  "type": "measured_broad_H010",
+  "actual_solver_plan": [
+    "parameters/amplitude_H150_h010_h040_measured_source_shoulder_insertions_4f20805d.json",
+    "3afd79fc003a0c0970f5140b37ea088c5340dd614b3bc58ed6eb748488a48b66"
+  ],
+  "source": {
+    "producer": "47341293163/1/H010-H040-three-actual-wide-shoulder-fields-measured-interior-bands/15846394019/948e348e317e7ec0304017c69e2ccba1c3d304b3062af553a43fe5f7762ccd60",
+    "source_sha": "c4fb4a19cfc98ee4a77fdade6e3f5ed69c724b00",
+    "entry_sha256": "0ecaf92c4b5b092353e6996b710239940b21a60c55bd07f93eb672070d236096",
+    "manifest_git_blob_sha1": "c97887ade8a403fc929ff1ce10e1546276d8b25f",
+    "manifest_bytes": 106940
+  },
+  "summary_sha256": "9e07c99aa7a918d37f8fb2fd50676ad781e036bde5650d176d21a57354766c52",
+  "labels": [
+    "H150_h010-a90-i00",
+    "H150_h010-zero90"
+  ],
+  "actual_fields": {
+    "H150_h010-a90-i00": {
+      "result_sha256": "ab6f2451def6450182fc896122b7910997d17d7c2e47c14fdc13976542417d4c",
+      "x_sha256": "9e7c8f939bae54831df07b08e5e2c5d61d308501ad881fb99678965789f58432"
+    },
+    "H150_h010-zero90": {
+      "result_sha256": "e4ab93c127e3a9623dcd08c3c800b5d4ab8be3e64a490ddf103b28e139ef5c4e",
+      "x_sha256": "4a6245adf756d353436745b62823f72188a33e48e3949cd4d9579acd60393b29"
+    }
+  },
+  "sources": {
+    "scripts/amplitude_measured_meridian_pair_distributions_4f20805d.py": "1f9de21c0b961c56f32fc842cb59d9e6f8a8b2cea5f9b11f6153224e3240282b",
+    "scripts/amplitude_measured_meridian_pair_inputs_4f20805d.py": "a55a57eaab4877b65e1b46863675292b06b9e7372cdf225d57223b6132b1ef38",
+    "scripts/amplitude_measured_shoulder_second_space_4f20805d.py": "c2b7dae1ad7466b42171cb36191c44143407083c74d6e2ca5f00effdc915350d",
+    "scripts/amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.py": "436bd8d809821cc2dd346bb83fe7d901f36c00c345cd31b93bd111d849ecbf99"
+  }
+}

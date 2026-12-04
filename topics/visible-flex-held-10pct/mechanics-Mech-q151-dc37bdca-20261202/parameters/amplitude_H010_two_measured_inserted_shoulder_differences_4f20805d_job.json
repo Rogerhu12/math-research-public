@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H010-two-actual-3711-3975-equator-and-shoulder-redistributions",
+      "script": "amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.json",
+        "--plan-sha",
+        "efa129c5a1acb5803b034a6942fff40a9ab414665a80542a949581fb4816806c",
+        "--minutes",
+        "257"
+      ]
+    }
+  ]
+}
