@@ -1,0 +1,17 @@
+{
+  "contract": "75ea72e401f5c138d7fa12bb55dc8fab583f9c25f7be3345eb7290225ed90c7b",
+  "h_mm": 0.005,
+  "K": 65,
+  "M": 7,
+  "angle_deg": 90,
+  "targets": [
+    "saddle",
+    "minimum"
+  ],
+  "registered_original_grid": [
+    64,
+    128,
+    25,
+    5
+  ]
+}
