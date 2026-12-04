@@ -44,17 +44,17 @@
 
 - R27：两原Castella类可共享预先固定的权一g,h；Rohrlich/Jia有限例外与Chebotarev给密度任意逼近1/2的研究支。指定类唯一等于已知MW严格对数组合乘c_d,p，c非零恰为原usual有限；尚未证非同时零。增广支撑/紧专门化注入直接引a091旧校正；新补篇以Frob5整算子分开两个完整8维张量。
 
-- R28：保两原测试的unsquared Shimizu构造及四原Galois成分；强Q的完整双轨道局部比为Q(Q+1)(H^(-2)−1)单位。ordinary Euler、固定权截断Hecke投影及共同level范数的真Katz整族已付，保三异常轴；中心M_G对数可有固定p损失，未当unit或已证四次非零。
+- R28：保两原测试的unsquared Shimizu构造及四原Galois成分；强Q的完整双轨道局部比为Q(Q+1)(H^(-2)−1)单位。ordinary Euler、固定权截断Hecke投影及共同level范数的真Katz整族已付，保三异常轴；中心M_G对数可有固定p损失，未当unit或已证四次非零。新补篇付权趋中心的arch/CM阶乘、真Rankin–Cohen普通极限、旧étale投影与primitive Katz固定损失；仍保指定packet，不声称统一排全Q-new。
 
 - R29：固定原p、Q后另选ordinary检验t，去掉两个study局部算子，得到原始Robert群环恒等式(J#)²C_b=固定标量·[h]C_d及精确primitive L比；Lapid–Rallis给J的固定共轭相位。混合高度商保两原J的(2,2)阶；尚无该首项非零。
 
 - R30：四条真实第三曲线标记点非挠、两列根号(+,-)及C11独立第二点给明确fine行；转置Kato提升障碍在每p为奇正维。PT配对等于原唯一finite提升的p局部值，尚未计算，不重命名为已结清R12。
 
-当前工作：Shimizu–seesaw保两原toric测试的四角色构造、共同level范数与真Katz群环归一；指定Kato类通过R12转置扩张的真实提升；原Robert四次首项非消失。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
+当前工作：反对角两原角色使dominant固定，核全level迹的narrow四点Kummer和与wide Hamilton首末标记；原Waldspurger首导的真Brandt权；R30实际finite提升及原usual上界。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
 
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，现分别指向本会public6/private7浅部分克隆；08:40共享盘满后把已核验只读private7移至/home/agent并保留稳定符号入口。共享盘与终端多次故障期间原文核对继续，已推结果及context草稿保全。08:04后终端502，08:18前恢复；期间继续原文与推导，API核main快照f86bb40d1b5c97d814b5365507e49037d0c6d175及规则，未把读取记作pull；恢复后直接终端提交。07:34私库恢复成功：先filter/depth1获取main最新快照，切新只读分支，再对该准确SHA作真实pull/rebase；避免浅历史缺父对象。仅移动本会失败fetch临时包及旧只读clone，未清理他人数据。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，现分别指向本会public6/private7浅部分克隆；08:40共享盘满后把已核验只读private7移至/home/agent并保留稳定符号入口。共享盘与终端多次故障期间原文核对继续，已推结果及context草稿保全。此前多轮502后已恢复并终端推送R28–R30。现本轮终端再次502，继续原文推导并按规矩8/17以API提交小文本。私库使用filter/depth1获取main快照、切新只读分支再对该SHA真实pull/rebase，避免补全浅历史。仅移动本会失败fetch临时包及旧只读clone，未清理他人数据。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
 - 私库最新main快照的实际 pull `d3f33f20de91b6d833963b65cf56f6b2f600fe02`（2026-12-04T08:25:01.041570+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个BSD会话HANDOFF与指定路线审计已读；本次4个BSD交接变化（484/834/957/d05）已全文核增量：R382–383、R93、R157–158、R470–472均保留原非消失/比较缺口，未给本题新上界。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
@@ -66,3 +66,7 @@
 <!-- LIVE_PULL_BEGIN -->
 最近实际公库 pull/rebase：`88f3ca631f86e4a666746d46433746ae47142dac`；根与本题 README 差异均为空；检查时间 2026-12-04T08:43:11.080929+08:00。
 <!-- LIVE_PULL_END -->
+
+<!-- API_SYNC_BEGIN -->
+故障期API核main `d51293e64f5ffb995bf100b2039436517848fe90`（2026-12-04T09:02:26+08:00），根与题面README blob均未变；此为远端读取，未记实际pull，恢复后补pull。R30评论#53/7397119645、#55/7397213535成功。
+<!-- API_SYNC_END -->

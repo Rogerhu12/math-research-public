@@ -82,3 +82,5 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 - [R28](results/R28-the-two-original-marked-periods-in-one-shimizu-pullback.md)及[ordinary与整投影](results/R28-supplement-ordinary-factor-and-integral-one-sided-projector.md)、[实际split局部比](results/R28-supplement-the-exact-split-raw-and-reference-period.md)、[完整ray绝对范数](results/R28-supplement-the-dominant-petersson-norm-on-the-full-finite-ray.md)：原两toric测试经unsquared Shimizu保所有旧mark，中央张量为两原曲线与两秩一伴随的直和。完整Q−1双轨道的局部比是单位，one-sided Hecke截断和真正Petersson/Katz范数各有独立整证明；保三例外轴和参考对数的固定p损失。尚无BSV实类识别或原(2,2)非零。
 
 - [R30](results/R30-the-transposed-kato-obstruction-on-the-four-actual-third-curves.md)：四条真实第三曲线的标记点均非挠、两列根号各为(+,-)，故转置R12的有理全局障碍空间在每个好研究p均为奇正维。C11新增独立有理点给明确fine Kummer行；指定Kato类的障碍与唯一全局finite提升的实际p处值精确配对。未计算该值，亦未把辅助曲线群冒充原usual上界。附全有理算术核验证书。
+
+R28的[权趋中心统一归一补篇](results/R28-supplement-uniform-ordinary-normalization-near-the-central-weight.md)：实际两份完整m阶矩的arch/CM因子逐项取消；真holomorphic test是Rankin–Cohen bracket除binomial，ordinary投影恰读原D⁻¹的p-depleted级数。旧权一点étale和primitive Katz非零给独立于h、Q的截断损失；不将指定残余packet上的投影宣称成全Q-new统一分离，也未证原四次首项非零。

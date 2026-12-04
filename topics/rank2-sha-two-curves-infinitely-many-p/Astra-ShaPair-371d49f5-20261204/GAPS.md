@@ -145,3 +145,9 @@ R20补足此前ordinary BF在原权二母点角向全零的问题：更换为原
 The transposed R12 extension gives a test on the *same* unique crystalline lift already present in R12. The marked endpoint on each of the four third curves is nontorsion. In the two original columns their root numbers are respectively $(+,-)$ and $(+,-)$, so the rational absolute $H^2$ obstruction is of odd positive dimension at every good study prime. The $C_{11}$ block supplies an independent rational point and therefore an explicit strict Kummer row on which to test this obstruction. For the fixed singular angular Kato generator, its boundary pairs with any strict $u$ on $C_{ij}$ by the coefficient-prime localization of the uniquely prescribed global finite lift of $u$ through the actual ${\rm AJ}(\Gamma_{ij})/2$ extension. This localization has not been evaluated. Every away-$p$ lift is automatically finite. If the global Kato lift exists, its possible $p$-localizations comprise one affine translate of the elliptic finite space. No genuine Euler normalization identifies this affine class with a computed Robert value, and no bound on either original usual elliptic Selmer dimension follows from the construction.
 
 [完整证明与算术证书](results/R30-the-transposed-kato-obstruction-on-the-four-actual-third-curves.md)。
+
+## R28 的统一权极限与全谱问题
+
+[新补篇](results/R28-supplement-uniform-ordinary-normalization-near-the-central-weight.md)已付实际两份完整矩的阶乘、CM周期、旧权一étale投影和primitive Katz损失。此前固定权的分母界现可在权趋中心时统一，真实ordinary测试读e_ord(f_A D⁻¹ θ_s^[p])。这缩短归一化缺口，不给该中心非零。
+
+指定residual packet的有限Hecke多项式不能无证投到整个移动level空间；排全Q-new可能引入U_Q和nQ指标。当前另取两原角色互逆，使dominant固定，计算完整旧level迹：narrow系数可接固定四点Kummer曲线，wide系数仍带Norm(nQ²) Hamilton首末标记。形式Dγ U_Q^j Dγ⁻¹只有在真实operator trace中才可循环取消；原q¹或toric matrix coefficient尚须实际比较，不能自动删除其两端。
