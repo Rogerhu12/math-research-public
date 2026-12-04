@@ -203,3 +203,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ### 2026-12-04：真实切向原函数角时钟
 
 登记 `.github/workflows/visible-r938-tangent-primitive-clock-20261204.yml`。解析恒等式fc61aa1a/e74a0dc1，kernel907ccef9、快支持7e5fbfb4、entry699209fa，cfg `computations/tangent-primitive-clock-20261204.json`。只读已付完整61×167场提余项，构明确定义C²周期原函数和真实逆图二jet；两新全材料布局，首完成布局选一正rotg在其后固定，原两端材料开带恒等。保存全部16角块，0旧whole/anchor/物理领程序重算；全部科学仅此公开Actions。
+
+## 2026-12-04，补全先前被分块错误中断的两组已付场
+
+登记 `.github/workflows/visible-r938-finish-two-saved-curvature-fields-after-angular-chunk-repair-20261204.yml`。473810官返的原summary证明473793里有12个曲率窗拒绝、24个在整位形读数前因坐标批长不一停止。按最小已过整角窗的 allowance，仅恢复已付rank中的39、51两个场，原布局、镜率、姿及三种窗均不搜索。用同宽批次第一次读其两套固定g、末6迹、全图法球和曲率；各字段与16个新直接弧长实体分账。
