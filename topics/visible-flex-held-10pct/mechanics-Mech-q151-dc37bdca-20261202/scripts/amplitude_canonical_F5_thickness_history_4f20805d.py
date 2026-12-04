@@ -191,6 +191,14 @@ def prepared_model(a, plan, docs, tmp, target_h):
         base_W, base_lower_W = W, lower_W
         model = geom.material(model, target_h)
         retained = model.parent
+        # CanonicalF15Shell samples its legacy_parent; it has no parent member.
+        # Carry the target material through that link as well as the F5 parent.
+        retained.legacy_parent = geom.material(retained.legacy_parent, target_h)
+        probe_chart = 'shoulder' if model.grid.dq[0] < 0 else 'cap'
+        probe = model.sample(probe_chart, model.grid.q[:1], model.grid.u[:1], int(model.grid.side[0]))
+        require(probe.h == model.h == target_h and probe.Cm == model.Cm and probe.Cb == model.Cb and
+                probe.s.Cm == model.s.Cm and probe.s.Cb == model.s.Cb,
+                'A sampled physical field still has the source thickness')
         reference_contract = nested.signature(dict(source=source['contract'], h_mm=target_h,
             entry=radial.sha(Path(__file__)), reference_operator=radial.sha(Path(thickness.__file__)),
             physical_component_contract=record['contract']))
@@ -209,18 +217,19 @@ def prepared_model(a, plan, docs, tmp, target_h):
     return model, solver, lower_solver, rules, signed_chart, geometry_proof, chart_proof
 
 
-def restore(a, contract, tmp):
+def restore(a, contract, tmp, identity):
     if not a.resume:
         return
     _, mf = manifest_for(a, a.resume)
     require(mf['script_sha256'] == radial.sha(Path(__file__)), 'Different phase-history entry on resume')
-    names = [n for n in mf['outputs'] if n in ('source.json', 'path_summary.json', 'phase_history.csv') or
+    require('history_identity.json' in mf['outputs'], 'No signed target work exists in this resume producer')
+    names = [n for n in mf['outputs'] if n in ('history_identity.json', 'source.json', 'path_summary.json', 'phase_history.csv') or
              (n.startswith(('points/cycle_', 'source_fields/', 'reference_cache/native_preconditioner/',
                             'thickness_reference_cache/', 'target_thickness_native/'))
               and n.endswith(('.json', '.npz')))]
     root, proof = pilot.previous.spectrum.fetch_members(a, a.resume, names, tmp)
-    require(json.loads((root / 'source.json').read_bytes())['contract'] == contract,
-            'Different actual material phase history on resume')
+    require(json.loads((root / 'history_identity.json').read_bytes()) == identity and
+            identity['contract'] == contract, 'Different actual material phase history on resume')
     for name in names:
         copy_member(root, a, name, proof['members'][name])
     radial.save(a.out / 'restoration.json', dict(contract=contract, producer=a.resume,
@@ -290,7 +299,14 @@ def work(a, p, tmp):
         natural_reference_producer=p['first_point'],
         fixed_chart=docs['source.json']['fixed_dictionary_chart'], degrees=degrees,
         physical_rules=docs['source.json']['physical_rules']))
-    restore(a, contract, tmp)
+    identity = dict(contract=contract, parameter_sha256=a.plan_sha,
+        entry_sha256=radial.sha(Path(__file__)), natural_reference_producer=p['first_point'],
+        h_mm=target_h, expected_degrees=degrees)
+    restore(a, contract, tmp, identity)
+    # Save the minimal signed identity before either target factorization. It
+    # remains sufficient to resume a completed full map while the retained map
+    # is unfinished; a complete source.json is not needed for that recovery.
+    radial.save(a.out / 'history_identity.json', identity)
     model, solver, lower_solver, rules, chart, geometry_proof, replay = prepared_model(
         a, plan, docs, tmp, target_h)
     require(initial_point['material_ring_q'] == model.grid.q[model.rings].tolist() and

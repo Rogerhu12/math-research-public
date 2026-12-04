@@ -23,9 +23,16 @@ reused only for 0.6 mm with a five-degree step. Every later point keeps its actu
 previous field and the original source-stationarity threshold. A 2.5-degree
 schedule follows its own A -> 2.5 -> 5 path.
 
+Material changes propagate through both the fixed F5 parent and the canonical
+F15 legacy_parent links. One sampled physical block checks the target h, Cm and
+Cb before any source reading.
+
 The target natural-reference archives and native correction preconditioner use
 separate folders from the accepted 0.6 mm source. They are restored before target
 reference preparation, so accepted target factorizations are not repeated.
+A minimal signed history_identity.json is saved before either new target
+factorization; a completed full map survives an interruption during the retained
+map even when the complete source.json has not yet been written.
 The native correction matrix is only a search preconditioner; its shifted
 directions do not classify stability. Partial histories keep their exact fields
 and physical-stop status. No uncomputed tail or other-thickness equilibrium is
