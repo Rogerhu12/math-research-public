@@ -93,3 +93,7 @@
 - [R385. 零曲率腰插直柱精确保reach并降低幅度门](results/R385-straight-cylinder-insertion-preserves-reach-and-reduces-the-finite-amplitude-target.md)：反射点先付r|Nz|≤|z|，全部有序帽/柱点对转移原正常管；D≤B+h，H可用全柱高。有限正常角λ=.15/e≤.05若同一静态闭体B≤3.10、reach≥.1165及明示germ条件，插h=.780、α=.995与四微标即过全部题标准；该静态目标仍未构造。
 
 - [R386. 有限幅真正平面终肩及唯一完整函数接缝](results/R386-a-finite-amplitude-planar-stop-and-its-single-complete-physical-seam.md)：全真实混合能量图在强K=O(1/ε)肩的Volterra主块仍coercive>.254，给精确平腰和所有frame/position period；两真组件保持同一归一球面角，整mixed行相等即以quarter单调迫scale=1并C²全接。原物理一观测已有真零，完整odd函数/最终厚度仍待。
+
+- [R387. 小斜率下真实有界曲率平停肩与完整物理接缝首项](results/R387-bounded-curvature-planar-stop-and-its-complete-small-slope-seam.md)：入口斜率η、厚度η/k的完整退化能量收缩给真平终肩和全空间周期；同物理角的接缝为h₀+η∂θ[(h₀²/d+λ₀−1)/c₀]+O(η²)，极限曲率可降至原归一周向峰。完整函数归零和全闭几何仍待。
+
+- [R388. 十五百分点真三角输入的全角负体与完整抛物边圈](results/R388-full-finite-triangular-negative-development.md)：同H=.30、λ=.15、e=0的真全非线性特征矩形和线性简并梯度恒等式，使原metric到x=.79全角存在、嵌入，4000格精确Fraction核曲率<3.2、长度<.405与圆弧足损>.504；随后改metric短肩真到simple根。保原零K腰及R385插柱条件，但全正帽/闭tube未付。
