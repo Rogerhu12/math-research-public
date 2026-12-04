@@ -29,12 +29,12 @@ class BracketedTangentClock(TangentClock):
         turns=np.floor((V[0]-target+np.pi)/TAU)
         u-=TAU*turns;V[0]-=TAU*turns
         # Exact degree one supplies a signed enclosing interval of length 4 pi.
-        lower=u-TAU;upper=u+TAU
+        lower=u-TAU;upper=u+TAU;evaluated_u=u.copy()
         best=np.abs(V[0]-target);best_u=u.copy();bestV=V.copy();bestW=W.copy()
         counts=np.zeros(len(u),dtype=np.int64);stopped=np.zeros(len(u),dtype=bool)
         fallback=np.zeros(len(u),dtype=np.int64)
         def snapshot():
-            self.last_state=dict(x=xx.copy(),target=target.copy(),u=u.copy(),
+            self.last_state=dict(x=xx.copy(),target=target.copy(),u=evaluated_u.copy(),next_trial_u=u.copy(),
                 lower=lower.copy(),upper=upper.copy(),forward_six=V.copy(),
                 source_spatial_six=W.copy(),best_u=best_u.copy(),best_residual=best.copy(),
                 best_forward_six=bestV.copy(),best_source_spatial_six=bestW.copy(),
@@ -57,7 +57,7 @@ class BracketedTangentClock(TangentClock):
             if not pending.any():break
             ids=np.flatnonzero(pending);fallback[ids]+=(~safe[ids]).astype(np.int64)
             u[ids]=trial[ids];counts[ids]+=1;snapshot()
-            V[:,ids],W[:,ids]=self.forward(xx[ids],u[ids])
+            V[:,ids],W[:,ids]=self.forward(xx[ids],u[ids]);evaluated_u[ids]=u[ids]
             new=np.abs(V[0]-target);better=new<best
             best[better]=new[better];best_u[better]=u[better]
             bestV[:,better]=V[:,better];bestW[:,better]=W[:,better];snapshot()
