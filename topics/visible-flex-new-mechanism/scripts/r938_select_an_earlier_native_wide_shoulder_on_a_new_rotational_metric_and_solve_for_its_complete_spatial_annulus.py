@@ -86,8 +86,16 @@ def main():
         if not np.array_equal(pre['t'],defn['t']) or not np.array_equal(defn['waist_parameters'],[.31,.21,.15,.01]):
             raise ValueError('Original native sphere geometry changed')
         cap=load('shape','rim');S,H,cut=[float(cap[k]) for k in ('S','H','cut')]
-        h=float(donor['h']);L=o['material_length'];lo=o['strip'];hi=1-lo;axis=o['axis']
-        Q=G.Port(None,hi,(S,H,cut,h,axis,L))
+        h=float(donor['h']);L=o['material_length'];lo=o['strip'];hi=1-lo
+        phi=parent['phi'][::7];target=parent['six'][0,-1,::7]
+        if parent['x'][-1]!=1.:raise ValueError('Parent does not reach the polar seam')
+        qs=[G.Port(None,hi,(S,H,cut,h,i,L)) for i in (0,1)];errors=[]
+        for q in qs:
+            z,r,*_=q.read(phi);xyz=np.column_stack((r[0]*np.cos(phi),r[0]*np.sin(phi),z[0]))
+            errors.append(float(abs(xyz-target).max()))
+        axis=int(np.argmin(errors));Q=qs[axis]
+        rec['polar_orientation']=dict(axis=axis,position_errors=errors,h=h,height=H,scale=S,cut=cut);save()
+        if errors[axis]>2e-8:raise ValueError('Neither true disk orientation reproduces the saved polar seam')
         tt,uu=np.meshgrid(np.linspace(0,cut+(1-hi)*L/S,31),np.arange(96)*2*np.pi/96,indexing='ij')
         xp,npole=old.actual_disk(S,H,h,axis,tt,uu);states=[]
         def make(j,initial=True):
