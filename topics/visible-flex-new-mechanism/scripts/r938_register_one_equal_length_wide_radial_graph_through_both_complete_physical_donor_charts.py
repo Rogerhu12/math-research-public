@@ -31,7 +31,7 @@ def evaluate(base,t,u):
     if x.min() < -1e-9 or x.max()>1+1e-9:raise ValueError('Material clock escaped the physical annulus')
     x=np.clip(x,0.,1.);co=d['co'];a=d['amp'];T=[]
     for i in range(3):
-        T.append(np.einsum('ni,ijn->jn',M.basis(x,5,i),co)+base.B(x,i)*a)
+        T.append(np.einsum('ni,ijn->jn',base.base(x,i),co)+base.B(x,i)*a)
     R,V,K=T
     radial=np.stack((R[0],V[0]*xt+R[1]*p[1],V[0]*xu+R[1]*p[2],
         K[0]*xt**2+2*V[1]*xt*p[1]+2*R[2]*p[1]**2+V[0]*xj[3]+R[1]*p[3],
@@ -45,9 +45,9 @@ def evaluate(base,t,u):
     return np.stack(f),dict(minimum_material_jacobian=float(J.min()),minimum_phi_u=float(p[2].min()),minimum_radius=float(radial[0].min()))
 
 def lengths(base,phi,order):
-    d=base.data(phi);nodes,w=np.polynomial.legendre.leggauss(order);br=np.unique(np.r_[base.B.knots,.125,.365,.636,.875])
+    d=base.data(phi);nodes,w=np.polynomial.legendre.leggauss(order);br=np.unique(np.r_[base.B.knots,base.end_width,1-base.end_width,.125,.365,.636,.875])
     dx=np.diff(br);x=(br[:-1,None]+dx[:,None]*(1+nodes)/2).ravel();w=(dx[:,None]*w/2).ravel()
-    g=np.einsum('xi,in->xn',M.basis(x,5,1),d['co'][:,0])+base.B(x,1)[:,None]*d['amp'][0]
+    g=np.einsum('xi,in->xn',base.base(x,1),d['co'][:,0])+base.B(x,1)[:,None]*d['amp'][0]
     return d['edge_lengths']+w@np.hypot(d['D'][0],g)
 
 def measures(f,x,u,r,n):
