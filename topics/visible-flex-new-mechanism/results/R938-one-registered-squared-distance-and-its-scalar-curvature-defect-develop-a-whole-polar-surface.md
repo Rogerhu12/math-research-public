@@ -174,3 +174,85 @@ $$
  \end{split}
 $$
 At the pole the second bound is $O(M_0s^2)$ since $P(s)/s\to1$ and $\chi=0$. On every remaining compact annulus $P$ has a positive minimum. Formula (3) consequently controls the **whole disk**, with a literal open hard rim, by the uniform scalar residual and explicit constants of the chosen metric and scalar bounds. This supplies positions for a fixed-metric refinement if those residuals and bounds have actually been obtained. Outer-mirror registration, pole placement when constrained, curvature, diameter and the ordered normal balls of the resulting complete carrier remain independent checks. Allowing $P$ to vary to discover a disk does not make those trials a refinement of one fixed $g$.
+
+## A Cartesian residual bound for the curvature and the full signed tube
+
+The preceding free-pole construction also gives a sufficient test for global thickness using only local data on the developed disk and the retained pieces. This is useful when a different pair of material points can acquire the minimum normal-ball radius after each spatial step. The test below concerns the subclass whose normals have positive support about one fixed world point $O$.
+
+Work on the closed smooth material disk $|x|\le L$ with $x=s(\cos u,\sin u)$ and the Euclidean norm for coordinate vectors. Use any smooth oriented orthonormal frame of $TM\oplus\mathbb R$. With the outer rim as above, suppose the exact hard scalar and metric have been retained on a whole collar. For this estimate the trial has enough smoothness that the residual below is $C^1$. Write $J_0=\sqrt{\det(g_{ij})}$ in the Cartesian coordinates, $R_0=\sup R$, and let $m,M$ bound the smallest and largest singular values of $\vartheta$ from the Euclidean coordinate frame to the bundle. For $ds^2+P^2du^2$ one may use the extrema of $1$ and $P(s)/s$, with the value at zero taken by continuity. Put
+$$
+ k=J_0 E/h^3,\qquad
+ F_0=\sup |k|R,\qquad F_1=\sup\{R|dk|+M|k|\}.
+$$
+The norm of $dk$ here is Euclidean. In dimension two $F_{12}$ is, up to the fixed orientation sign, $k[W]_\times$. Indeed it annihilates $W$, and its tangent block has signed scalar $J_0(K-\det S)$ for the chosen orientation. Since $D_iW=\vartheta_i$, the two numbers bound respectively $\|F_{12}\|$ and $\|\partial_vF_{12}+[C_v,F_{12}]\|$ for $|v|=1$. In particular computing $F_1$ does not require differentiating the full moving world frame.
+
+Let $Q$ first be the free polar development before the outer correction and define the spatial skew matrix
+$$
+ A_v=(\partial_vQ-QC_v)Q^t,\qquad
+ \widetilde F_{vw}=QF_{vw}Q^t .
+$$
+In the smooth Cartesian gauge the radial equation is $A_x(x)=0$. Differentiating this identity and the frame equation along the ray $t x$ gives, for a constant vector $v$,
+$$
+ A_v(x)=-\int_0^1 t\,\widetilde F_{xv}(t x)\,dt .
+ \tag{6}
+$$
+Here $x,v$ in the two curvature slots are the unscaled coordinate vectors throughout the integral. For example $t(\partial_v Q-Q C_v)(tx)$ satisfies the frame ODE on the right with inhomogeneous term $-t Q(tx)F_{xv}(tx)$ and vanishes at $t=0$. Moreover
+$\partial_w\widetilde F_{12}=Q(\partial_w F_{12}+[C_w,F_{12}])Q^t+[A_w,\widetilde F_{12}]$.
+The bounds $|v|,|w|\le1$ therefore give
+$$
+ \|A_v\|\le a=LF_0/2,\qquad
+ \|\partial_w A_v\|\le a_1=F_0/2+LF_1/3+L^2F_0^2/4.
+ \tag{7}
+$$
+The first term on the right of the derivative estimate differentiates the curvature slot $x$; the remaining two integrate $t^2$ and $t^3$. These are finite Cartesian estimates at the pole itself.
+
+For explicit constants after the outer correction, write $V(u)=Q^+(L,u)Q(L,u)^t$, after the one initial pole rotation making $V(u_0)=I$. At the rim $\partial_u V=-V A_{\partial_u x}$, where $|\partial_u x|=|\partial_u^2x|=L$. Thus, putting $v_1=La$ and $v_2=v_1^2+L^2a_1+La$, one has $\|V_u\|\le v_1$, $\|V_{uu}\|\le v_2$, and $\|V-I\|\le\ell=\pi v_1$. A useful sufficient smallness condition is $\ell<1$. For $T=\log V$ the power series at $I$ yields the uniform bounds
+$$
+ t_0=-\log(1-\ell),\qquad t_1=v_1/(1-\ell),\qquad
+ t_2=v_2/(1-\ell)+v_1^2/(1-\ell)^2
+$$
+for $T,T_u,T_{uu}$. Let $0\le\chi\le1$ be zero on $s\le s_0$ and one on a smaller true outer collar. Write $c_i=\sup|\chi^{(i)}|$ and
+$$
+ d_1=c_1 t_0+t_1/s_0,\qquad
+ d_2=(c_2+c_1/s_0)t_0+2c_1t_1/s_0+(t_2+2t_1)/s_0^2 .
+$$
+These bound the first and second Euclidean derivatives of $\chi(s)T(u)$. For $U=\exp(\chi T)$, the integral of orthogonal conjugates for $(\partial U)U^t$ bounds this connection term by $d_1$, and its derivative by $d_2+d_1^2$. Indeed the commutator from differentiating a conjugate at exponential time $t$ costs at most $2t d_1^2$. The corrected frame $\bar Q=UQ$ agrees with the registered world frame on the literal hard collar, because $Q^+Q^t$ is radially constant. Its spatial connection errors are bounded by
+$$
+ \bar a=a+d_1,\qquad
+ \bar a_1=a_1+2d_1a+d_2+d_1^2 .
+ \tag{8}
+$$
+Actual coefficients can be used in place of the displayed sup bounds.
+
+Now set $X=O+\bar QW$, let $\bar A$ denote the corrected skew matrices, let $n_0=(0,1)$ in the bundle, and use $\Gamma$ for the Christoffel symbols of $g$ in the Cartesian coordinates. Differentiation without a polar division gives
+$$
+ \begin{aligned}
+ X_i&=\bar Q\vartheta_i+\bar A_i(X-O),\\
+ X_{ij}-\Gamma_{ij}^kX_k
+ &=-b_{ij}\bar Qn_0+\bar A_i\bar Q\vartheta_j+
+        \bar A_j\bar Q\vartheta_i+
+  (\partial_i\bar A_j-\Gamma_{ij}^k\bar A_k+\bar A_j\bar A_i)(X-O).
+ \end{aligned} \tag{9}
+$$
+Denote by $\Gamma_0$ the supremum of the Euclidean length of $\Gamma(v,v)$ for Euclidean unit $v$. Introduce the dimensionless derivative error and the normalized second-derivative error
+$$
+ d=R_0\bar a/m,\qquad
+ b_{\rm err}=\{2M\bar a+R_0(\bar a_1+\Gamma_0\bar a+\bar a^2)\}/m^2 .
+$$
+For $d<1$, the singular values of the real first derivative relative to $g$ are in $[1-d,1+d]$. In particular the operator relative Gram error is at most $2d+d^2$. The true unit normal $\widehat N$ satisfies $|\operatorname{proj}_{\bar Q TM}\widehat N|\le d$: dot $\widehat N$ with the first identity in (9) at a $g$-unit vector. Its component along $\bar Q n_0$ is positive by continuous orientation, since the straight-line perturbation of the two tangent columns keeps rank. It follows pointwise that
+$$
+ \begin{split}
+ \widehat N\cdot(X-O)&\ \ge h\sqrt{1-d^2}-d|\nabla f|_g,\\
+ |\kappa_i(X)|&\ \le
+       {\,\|S\|_{\rm op}+b_{\rm err}\over(1-d)^2},\qquad
+ |X-O|=\sqrt{2f}.
+ \end{split} \tag{10}
+$$
+The second inequality follows by projecting (9) onto the true normal and dividing by the *real* first form on each direction. Direct evaluation of (9) can preserve cancellations lost in (7)–(10).
+
+Reflect the registered disk and join it to the true retained shoulder and waist, with $O$ in the reflection plane. It suffices that the whole resulting compact immersed material sphere, including the hard pieces in their actual pose, obey
+$$
+ \widehat N\cdot(X-O)>r,\qquad |\kappa_i(X)|<1/r,\qquad
+ |X-O|\le R_* .
+$$
+For each $|d'|\le r$, the radial projection of $X+d'\widehat N-O$ has positive Jacobian because $I+d'\,d\widehat N$ is nonsingular and the signed support remains positive. A local diffeomorphism of a compact sphere onto the sphere is a one-sheeted covering. For fixed unit ray $\omega$ the radius along this ray has derivative $1/(\widehat N\cdot\omega)>0$ with respect to $d'$. Thus the **joint** signed normal map is injective for every pair of different material points and offsets; the reach is at least $r$ and the diameter is at most $2R_*$. The argument for a genuine moving waist mark, with its own fixed material metric, is in the [closed wide sphere construction](R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md). For example $r=.29$ and $R_*<1.44$ provide a uniform margin for that mark if the actual matching wide waist and shoulders are retained. The test also permits a sign change of $K$ in the free disk. A smooth compatible scalar, positive support and the quantitative bounds on the same fixed $g$ still have to be found. This radial certificate places no restriction on realizations that fail its sufficient support condition.
