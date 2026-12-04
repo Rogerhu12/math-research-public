@@ -1,0 +1,33 @@
+{
+  "schema": "q151-H020-K16-actual-polar-release-downhill-phase-v1",
+  "anchor": {
+    "run": "47228614340",
+    "case": "contact-H020-actual-return-zero-K16-two-releases-and-material-slide",
+    "source_sha": "62c74df5680e84d51814adb2c8e6bcad26ece337",
+    "receipt_path": "results/runs/47228614340/extension-1-contact-H020-actual-return-zero-K16-two-releases-and-material-slide/run.json",
+    "receipt_sha256": "3eea909af7eb296ff212fe98dc842f9d380a046e42b380eafb48f471800f7310",
+    "artifact_id": 15807640234,
+    "zip_sha256": "ca78e9ae8b6da15019bedc2a8275cba740311f90f47dacc6c504ad5f0eae6bb2",
+    "zip_bytes": 9804333,
+    "producer_sha256": "39af45759cb2e841a02c1b03d2f1e0dd0b0e732711b8e88cc86a103d80df7f7e"
+  },
+  "progress_member": "release_source/144-polar/progress.json",
+  "state_member": "release_source/144-polar/e6482ce7fd99bec4da6f4822da1f0c367901e1e03425230a2f70e20712d2c952.npz",
+  "signed_outputs": {
+    "nested_release_summary.json": "95c176014bfee03dda824fc681b08d8ba5bc13f6bd90b862eca8bccd6f454208",
+    "released_K16_actual_slide.json": "32d30602b91babd4d60b170f8685ac2dc9eba2df87aaa7a7e1f81d7480bfd98f",
+    "release_source/144-polar/progress.json": "16ea4d06a53e154d8d5c6aa7908b62aa2a6f4315b35377356eeb71c65cf1eb2e",
+    "release_source/144-polar/e6482ce7fd99bec4da6f4822da1f0c367901e1e03425230a2f70e20712d2c952.npz": "e6482ce7fd99bec4da6f4822da1f0c367901e1e03425230a2f70e20712d2c952"
+  },
+  "model_sha256": {
+    "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "cyclic_reader_sha256": "77d8fd9721cf053a4b059a8510e88f2ac5d7a5c8e31b3c366898d4b0ed3f065b",
+  "seed_grid_offset_rad": 0.01227184630308513,
+  "scope": "Fixed finger centers; both poles physically free. Collect every discrete material shift and follow the decreasing negative sequence to the first bracket, then validate the seed with direct Koiter and contact sums on independent radial and angular rules."
+}

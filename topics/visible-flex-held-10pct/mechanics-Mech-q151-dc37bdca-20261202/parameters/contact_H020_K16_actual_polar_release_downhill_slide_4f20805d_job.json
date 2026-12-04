@@ -1,0 +1,20 @@
+{
+  "name": "contact-H020-released-pole-K16-actual-downhill-material-slide",
+  "script": "contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.json",
+    "--plan-sha256",
+    "9a18a2c51ca745b25f7cae9ddae16b03b272c04b65173464b91f1f008b6fab88",
+    "--minutes",
+    "265",
+    "--kernel-cache-mib",
+    "3500"
+  ]
+}
