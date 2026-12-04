@@ -22,11 +22,11 @@ native70：47338694090/attempt20/job145358687160；公先20:57:15/b42cf100、再
 两真同向极盘物理外法都+z，材料角反向；四反点给全O3/平移δmat≥√2a。固定产品U已由前后内距严格排，禁止只重标其固定像。
 [完整C4 U/全法管/全6迹](results/R938-a-smooth-folded-stadium-has-explicit-material-two-jets-and-a-whole-two-sided-normal-tube.md)最新f1ca33b2/847f1610，物理核200aaf35/fa4248da。
 **47417579394已失败候选、停止同材料多项式调权重**：6×22新评估，旧初拟g误29.44；最终同g两独网g7.978/7.456、κ38.239/6.106、μmin约1e−4、双球穿+.0183/.0827；hard6=0。源码/全场/各stage/全部hash见[note](notes/2026-12-04-47417579394-the-exact-thick-u-seed-has-poor-material-conditioning-and-its-first-free-bridge-develops-off-grid-curvature-peaks.md)1ef2fd8e/245986c1。工件15883823639/13817865/f2747a3ece6ed4da6da48910b11da5a7e4babc9035e7503d12c6e7416b32f2de。
-新真母体b1.035/R1.10/rho.472/ε1.006/ε2.012/ω.008，严格D<4.684、全tube.471；保a1.003真开盘与宏幅，较宽真实曲率过渡和更高三层间隙。此预算只属未变种子，后续真变形另检查。
+新真母体b1.035/R1.10/rho.472/ε1=.006/ε2=.012/ω.008，严格D<4.684、全tube.471；保a1.003真开盘与宏幅，较宽真实曲率过渡和更高三层间隙。此预算只属未变种子，后续真变形另检查。
 新正张量角/径钟以正三次BSpline密度与C3硬领窗定义，实际积分与逆2jets；ambient径基及空间mask在世界坐标求全∇/Hess再拉回6迹，避免薄材料过渡漏掉相干导数。优化logGram防压塌，但正式报告原相对Gram。192真实空间基×3＋24×3共同g；每源两号球、全云D始终活跃。
 47423734066/job145358690668首算生成两完整正钟源，第三源在28步径逆未收敛处停，**0空间步**。两正导数全域下界.05872576/.15348304；原场hash d743f039…/17892f86…，全定义在art15889457989/4043820/2064c36a5124164abff11e51e7ce1f95ea3ca8ce1243e33a531cca8b915adb58。
-逆修至64步并报误差/区间，核652928d6/a044b717；入口e36fd9b6/927e1e8f；从原工件读回两场，0重做。
-**续算47424138313** trigger e4b78f5ad7ea0e99fe38d524abe6ebd0a05fbf19，wf79880404/3ec831ac。[唯一配置](computations/positive-clocks-and-real-ambient-folded-sphere-resume-20261204.json)5360061f钉全部8脚本、物理参数、复原hash、6阶段22评估及两独立布局。入口scripts/r938_change_a_wider_complete_folded_sphere_in_real_space_after_positive_material_clocks.py。收回AMBIENT_STADIUM_RESULT/RECEIPT与工件；不把候选优化说成固定g精化。
+474241复原0重算，64步仍端点循环；现强制收缩后二分，核55cd7e9c/92353cb4，入口e36fd9b6/927e1e8f。完整失败账bd4c2f9f/e97b6a01。
+**续算47424768450** trigger d8ce6e1f2bf6ea77b6bc8e13ce1de27dba634eee，wf79880404/3ec831ac。[唯一配置](computations/positive-clocks-and-real-ambient-folded-sphere-resume-20261204.json)508030bc钉全部8脚本、物理参数、复原hash、6阶段22评估及两独立布局。入口scripts/r938_change_a_wider_complete_folded_sphere_in_real_space_after_positive_material_clocks.py。收回AMBIENT_STADIUM_RESULT/RECEIPT与工件；不把候选优化说成固定g精化。
 
 ## B. global：整类缺口、第三层与非产品新体
 
