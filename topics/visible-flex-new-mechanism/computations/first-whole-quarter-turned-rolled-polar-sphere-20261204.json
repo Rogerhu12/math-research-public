@@ -1,0 +1,30 @@
+{
+  "source_script": "scripts/r938_read_one_quarter_turned_rolled_sphere_in_one_registered_material_chart.py",
+  "source_git_blob": "623f2a20edc98ec7d76605f6731d7e223603a28c",
+  "proof_blobs": {
+    "results/R938-a-quarter-turned-rolled-sphere-has-one-closed-bridge-position-and-an-explicit-common-clock-on-both-whole-mirrors.md": "da2c1e999bc1e2ac5ac95fbbb8c3aef5a58dcd0c",
+    "results/R938-two-rolled-flat-polar-disks-carry-the-registered-macro-motion-on-an-explicit-complete-thick-sphere.md": "81e127f06f01faa2a3e0978963edcc07f9a5d02e"
+  },
+  "true_axis_germ": 0.002,
+  "axis_ramp": 0.0005,
+  "seed_fourier_nodes": 384,
+  "spatial_quadrant_nodes": 257,
+  "models": [
+    {
+      "donor_transition": 0.00033,
+      "axis_width": 0.28
+    }
+  ],
+  "coarse_angles": 96,
+  "held_angles": 144,
+  "coarse_radial": 76,
+  "held_radial": 113,
+  "pair_angles": 48,
+  "pair_radial": 57,
+  "disk_radial": 18,
+  "normal_radii": [
+    0.273,
+    0.311
+  ],
+  "work_scope": "No parent fit, Green solve or PDE. A single new position; fresh angular and radial layout. All distance and curvature reads finite."
+}
