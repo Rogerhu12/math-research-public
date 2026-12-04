@@ -75,3 +75,24 @@ For actual shape search retain the two integral equalities while using the [full
  X_x/\lambda=\langle T\rangle_u-tJ+(P/\lambda)J_x .
 \]
 Here $J_x$ is taken at fixed original $u$ and includes the derivative of its material-mean centering. Evaluate the two physical forms and the full ordered pairs on that same position. The existence weights above do not give a bound on the radial normal derivative or a lower bound for the area of the actual immersion. Those unpaid quantities determine whether this new reference and trial can be refined to a thick static carrier.
+
+## Receiving a larger genuine core
+
+The estimate also supports a different hard geometric input. Keep $a=.46,b=.77$ and the complete marked shoulder. Use the true upright spindle with $c=.15$, $h=.99$, $H=1.14$. Then $.598<t_R<.600$ and $.673<P_R<.674$. Its $\alpha_*<.93$ and the same two exact extremal formulas give $.589<g<.611$. After sufficiently short true extensions,
+\[
+ \min g-\max f>.587,\qquad t_R-t_L<.640,\qquad
+ b_0>.790,\qquad \max({\rm TV}(f),{\rm TV}(g))/(2\pi)<.567 .
+\]
+Choosing $\nu=3/4$ in (2) gives a bound strictly below $1.82$ on the entire central branch. In general the unrounded bound is smallest at $\nu=(\min g-\max f)/\inf b_0$, where it takes the value $(t_R-t_L)/(\min g-\max f)+\max {\rm TV}/(2\pi\inf b_0)$. The larger core has $4P_R>2.692$. Even allowing a short extension, the angular fraction $1.82/(4P_R)$ leaves a factor greater than $.73$ for a radial derivative parallel to the angular one. The core remains nonrotational. Its sag is less than $.85\cdot.99[.402+.93(1/.99-1)]<.35$. Its position is in the ball of radius $H$ by the same polar core bound $Hh(1-\alpha_*^2/12)>S$. Its principal curvatures are at most $S^{-1}\sqrt{1+(.99^{-2}-1)/(.598)^2}<1.24$, and the diameter of its spherical material disk is at most $2S\alpha_*$. The product is below $\pi$, giving the previous ordered two-sided local tube on the whole core. All its two-sided $.25$ offsets have height above $.54$ on the upper side; the shoulder offsets have height at most $.49+o(1)$. The cost ratio in the two end moments of (5) is below $.275$. Both positive weights still exist. The waist amplitude and protected marking patch are the very same ones. Application to the full material family still needs a closed carrier satisfying the global metric, diameter and reach specifications.
+
+For an explicit physical cost test in either construction, on an interval with a positive known lower material radius $P_*$ and $|N_u|<BP_*$ put
+\[
+ \Lambda_*(x)=B^{-1}\max_u
+ \sqrt{|N_x|^2+\frac{(N_x\cdot N_u)^2}{B^2P_*^2-|N_u|^2}} .
+ \tag{6}
+\]
+Use $P_* = P_R$ on the central positive branch, and the left hard radius or a directed lower bound there on its negative-clock part. Formula (6) follows by the $2\times2$ Schur complement and is sufficient for $\|dN\|_g\le B$ when $\lambda\ge\Lambda_*$. On a flat registration at one fixed spherical rim an especially simple implementation is to use its lifted spherical arclength $\sigma(u)$ as coordinate. Interpolate the two arclength registrations at fixed $u$ by $\sigma=(1-w)\sigma_0+w\sigma_1$. The source angle speeds interpolate convexly; the traveled spherical arclength for each point is its exact $|\sigma_1-\sigma_0|$. Since the two derivatives are parallel, the normal-speed criterion there is precisely
+\[
+  \sigma_u^2/P^2+w_x^2(\sigma_1-\sigma_0)^2/\lambda^2\le B^2 .
+\]
+A smooth upper bound for (6) can therefore be used as baseline speed in the two-moment system. When its two residual moment coefficients are positive, both end registrations **and** the full normal-derivative bound hold on the same constructed field. If that specific baseline spends too much height or radius, no conclusion about other longitude fields or actual surface normals follows. The numerical $.075$ and $.15$ inputs have different hard receiving curves. Neither should inherit a geometry measurement from the other.
