@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1882：完整水平驯符号、真整数变差与三个有向零条件**：[R1882](results/R1882-original-horizontal-tame-symbols-and-oriented-Fermat-quotients.md)：以Lichtenbaum真实Brauer评价及Vostokov完整临界窗给 $\operatorname{Im}\sum_S K_p(S)\delta(u_S)$；挠提升到原整数的全部移动零/固定极变差精确补回。原三次Cartan差及真正负参考分别强迫 $\Delta K\operatorname{Im}\delta(a+\omega^2)=0$、$\operatorname{Im}(D_Q\delta U_1)=\operatorname{Im}(D_Q\delta U_c)=0$，保四半点有向和、同一p和原c；没有以非根性排Wieferich。
+
 - **R1881：全部真实坏p槽为零、四位Hecke商及非零谱长**：[R1881](results/R1881-true-cleared-weight-bad-p-vanishing-and-four-digit-spectral-length.md)：同一Tate尖原KS常数1/m与literal Hasse幂精确相消，full-p真实幺群在特征零杀pN槽，无损除p。清极 $K_r=2p^r+2$ 给 $T_r/(T_p)\twoheadrightarrow A_l/p^{r+1}$（r=2,3）；K₃所有a_p零点由实际剩余惯性角排除，得谱长≥4(2h+1)，浅三次≥28。权2p一次返回的精确误差及完整Ny仍保。
 
 - **R1880：真实清极权2p²+2的全纯三位Hecke实现**：[R1880](results/R1880-physical-cleared-weight-three-digit-global-Hecke-realization.md)：原bounded核给 $J_h=R_h^{p+1}\bmod p^3$；全部原SS节点、三CM及cusp整性已付，最大二阶p数字极由真实N=0 pure normal消去。得到真正 $R_K^{gl}\to T_{K,\chi}\twoheadrightarrow A_l/p^3$，并定原CM截面仅精确相合三位。权2p与K的实际第三位差保同cyclotomic类两素槽及literal Hasse卷积；不能把K型理想当作权2p型。
