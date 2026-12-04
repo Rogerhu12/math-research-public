@@ -14,4 +14,6 @@
 
 - 2026-12-05，保存8份研究稿与notes索引，补R3原来源及split研究素数范围。新固定Siegel切除子接口正在核全局主性和ordinary Hecke退化；没有把局部首项或部分行的非零当完整B_Q非零。GAPS记录同行新结果和R1769第一层/第二层区别。
 
-2026-12-05 05:42 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜登记 R4：积分五维 Weil 模上的 Fourier 支撑论证给出避 CM 的 Heegner 修正和权零 Borcherds lifting；未修正除子负次数另记笔记。重建部分克隆并 pull 至305a6376，根/题规则未变；评论403按退避处理。继续原完整 Hecke 范数及 CM 值非消失。
+2026-12-05 05:31 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜登记 R4：积分五维 Weil 模上的 Fourier 支撑论证给出避 CM 的 Heegner 修正和权零 Borcherds lifting；未修正除子负次数另记笔记。重建部分克隆并 pull 至305a6376，根/题规则未变；评论403按退避处理。继续原完整 Hecke 范数及 CM 值非消失。
+
+2026-12-05 05:32 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜R4已native顺推6959ff44；非快进后立即rebase重推成功。登记R5完整普通Hecke范数及真实支重数，不交换特征零初项与约化。私库重建并实际pull89445404，根规则未变；继续固定模曲线CM值。

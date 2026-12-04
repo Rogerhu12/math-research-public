@@ -7,3 +7,5 @@
 - [R3](results/R3-the-four-colours-and-original-219-brandt-product.md)（已证明，中间结果）：把#53 R31的原219 Brandt一次项显式写成48个固定二次式、四个dyadic颜色及全部规范norm-Q邻点的乘积；固定函数Kummer秩为3并给真实各颜色集合中的非零加项下界。完整乘积的无限非零仍缺。
 
 - [R4](results/R4-avoiding-cm-heegner-corrections-and-borcherds-lift.md)（已证明，中间结果）：对原标记 Humbert 切向除子，显式有限 Fourier 变换证明可用避开全部所需 CM 标记点的整 Heegner 除子消去全部模形式阻碍，得到固定权零 Borcherds 函数，局部初项为固定幂 $c_yR_h^m$；整体 Hecke 范数仍须保留 $c_y$，无限非零未证。
+
+- [R5](results/R5-full-ordinary-hecke-norm-of-the-original-product.md)（已证明，中间结果）：在普通辅助素数 Q 处先约化完整 Siegel Hecke 范数再取切向初项，得到 $R_0^{Q+Q^2}\mathcal B_Q$；完整的1、Q、Q³支重数均计入，另明确固定全局 Borcherds 函数的首标量乘积。尚无水平非零。

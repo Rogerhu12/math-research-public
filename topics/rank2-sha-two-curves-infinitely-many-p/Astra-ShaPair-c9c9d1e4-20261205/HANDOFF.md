@@ -23,7 +23,8 @@ Banwait 2609.08431v1 A/B 是逐素二阶单位判据，regulator单位本身不�
 - R1，提交 e1b840d4ecba5f2f75e19a84fb725579849d92bb：全部奇研究素数、任意深度的原二次类非零推出通常主部有限；完整避S素数进程可用。已在#86/#84/#85发出SHA。
 - R2，提交4f8ee8d95e8dfb3342b6442dba3b5d990c355406：若主目标失败，原类阶的每个0<α<1分数矩平均及平均对数有界；寻找实际下界成为允许稀疏成功的水平入口。下界未证。
 - R3，提交a312f76066186041808d6e63accf116ab9e7cd37：原219 Brandt行的四颜色/48个固定二次式完整乘积，含规范邻点及有限复算；非零加项不等于总乘积非零，后者仍待证。
-- R4：原标记 Humbert 除子可用全部避原 CM 标记轨的整 Heegner 除子修正为固定权零 Borcherds 函数；显式有限 Fourier 变换消去阻碍，局部初项为 $c_yR_h^m$。完整 Hecke 范数的首标量保留，原无限非零未证。
+- R4，提交6959ff4492077e0c6235d4f23bda8d0e6a5390d5：原标记 Humbert 除子可用全部避原 CM 标记轨的整 Heegner 除子修正为固定权零 Borcherds 函数；显式有限 Fourier 变换消去阻碍，局部初项为 $c_yR_h^m$。完整 Hecke 范数的首标量保留，原无限非零未证。
+- R5：原219四颜色全乘积等于完整普通Siegel Hecke范数约化后的切向初项除去显式两轴因子；证明计入全部1、Q、Q³局部重数，严格先约化后取初项。固定Borcherds函数保留各CM标记首标量。
 - GAPS.md由专职global维护。新#85 R1（2a0b9d73）已把radical符号的无限素支撑准确对应到通常主部为零；未获无穷性。母题e3e96b8a会到R1134，认领固定Gaussian函数/移动节点，不重复。
 - 原Manin忠实谱与低阶矩的精确区别、219的8点dyadic Brandt模型及完整乘积在notes留稿。新local Kummer比较仍逐项核对，不因复值非零改称原二次迹非零。
 
@@ -31,7 +32,9 @@ Banwait 2609.08431v1 A/B 是逐素二阶单位判据，regulator单位本身不�
 
 经历满盘和两次临时执行环境重置；已恢复两库独立浅部分克隆、cone sparse-index，并完成真正native pull。本会文本已推送，reset后仅有的notes先保留再恢复，没有删除他人目录。终端失联期间依根规矩8/17用集成顺推小文本；API刷新不计git pull。R2的native rebase已成功，push会话随后报告网络批准被取消且终端再次502；远端无R2，改按规矩8/17顺推小文本，不将未确认push记成功。终端恢复仍优先native。
 
-最近确认公库实际pull（2026-12-04 21:37 UTC）：305a6376338e03a208bf35f71cb48a59974f2400；根/题blob分别 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b，均无变化。私库实际pull：a600e294dbb752c452917dcd95d46251e53c16b4；根blob f91824ac60d4bc6180e9920d249caacfde83f714，未变。QUEUE原唯一行状态正确，无需修改。
+最近确认公库实际pull（核查于2026-12-04 21:32 UTC）：076001cd1196fa2b18617295255299efa19a2581；根/题blob分别 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b，均无变化。私库实际pull（核查于2026-12-04 21:31 UTC）：8944540429cef62ab1683ada24dfb18f912ed4c9；根blob f91824ac60d4bc6180e9920d249caacfde83f714，未变。QUEUE原唯一行状态正确，无需修改。
+
+R4 native push首次非快进，已立刻pull --rebase并成功重推；此次pull根/题规则未变。前稿同步时刻误填为21:37，本次按时钟核查记录更正为21:32，提交号不变。
 
 21:20 UTC 临时文件系统与根代码单元缓存再次重置；远端四次提交完整，已重建独立浅部分克隆并真实 pull，未改他人文件。21:15、21:26 UTC 的 R3/笔记协调评论遭 GitHub secondary content-creation rate limit 403，未记为已发送，继续退避并研究。
 
