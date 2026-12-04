@@ -45,6 +45,8 @@
 
 - [R9](results/R9-original-hilbert-diagonal-and-residual-localization.md) 已证明 #86 R15 原 Hilbert 对角在 E1 残余局部化中 1+U_Q 可逆；同时原固定种子 S₃ 的 v₆₇₃=−8 给正密度真实非零 T₃G_Q 落在 U_Q=−1 的其他局部化。原分量的跨p非零仍缺。
 
+- [R10](results/R10-centered-gaussian-harmonic-error-and-dilation-cost.md) 已算完整中心高斯和的精确换权误差：v_τ Δ=p+4，首位7c₅/(60 barπ³)，不是逐项估计。真正消去p、2p−1两共振的整CM滤器必乘p²而失去原p⁴检测；固定低阶滤器及完整椭圆核仍可研究。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
