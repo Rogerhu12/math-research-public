@@ -1,0 +1,18 @@
+{
+  "name": "fold-a90-h00218-two-measured-sections-and-conditional-third",
+  "script": "fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_joint_h00218_adaptive_sections_4f20805d.json",
+    "--request-sha",
+    "86f1c3edc8f71fc5f2383ec961694c209414242b24382404f092863c13e884f1",
+    "--minutes",
+    "270"
+  ]
+}
