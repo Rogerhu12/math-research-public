@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H080-full90-retained-4107-two-measured-exterior-shoulders-4239",
+      "script": "amplitude_H080_measured_exterior_4239_relaxation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H080_full_4107_to4239_measured_exterior_4f20805d.json",
+        "--plan-sha",
+        "ed69f4bc68bbff7f4035c9b977efd59f145be5577d210695fb18e9a477ba427b",
+        "--minutes",
+        "265",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

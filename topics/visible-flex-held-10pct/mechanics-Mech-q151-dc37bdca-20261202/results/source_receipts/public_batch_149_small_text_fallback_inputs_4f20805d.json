@@ -1,0 +1,44 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 149,
+  "request_sha256": "c9642dad5ca71859e7a900a9b96c999a29a90d243dacdc9b53ce22c895597dbe",
+  "source_repository": "https://github.com/Rogerhu12/math-research-public",
+  "source_checkpoint": "4ea02a3b28086c0162bba592750093d9c7f2cfe9",
+  "publication_mode": "Small UTF-8 text only during actual terminal outage, under unchanged root README rules 8 and 17.",
+  "verified_root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "large_source_manifest_update_pending": true,
+  "report_and_reproduction_edits_pending_ordinary_git": true,
+  "numerical_jobs": 1,
+  "files": [
+    {
+      "path": "scripts/amplitude_H080_measured_full_exterior_source_4f20805d.py",
+      "bytes": 8453,
+      "sha256": "5520d952e4c69c18105173081b09414eda55be40d705e93a2c9b1bc4742c8850",
+      "blob": "9b8f388281efcffcdb0cea0cc0f05ae328291acf"
+    },
+    {
+      "path": "scripts/amplitude_H080_measured_exterior_4239_relaxation_4f20805d.py",
+      "bytes": 382,
+      "sha256": "0b6815ed7a1b59c21efd3efcc0ca7a2c7703209c9b11d7e84062f5163a9a5d88",
+      "blob": "930ad6ad265075696269086875d02f55c7540f88"
+    },
+    {
+      "path": "results/source_receipts/H080_measured_full_3711_4107_exterior_location_4f20805d.json",
+      "bytes": 1885,
+      "sha256": "6ba086e341559f4cfb961a0ce24a373aa220ae35b9355d73a9326d456d4f2d74",
+      "blob": "af44d5ab97dbd6156de0b8db98a9291574762401"
+    },
+    {
+      "path": "parameters/amplitude_H080_full_4107_to4239_measured_exterior_4f20805d.json",
+      "bytes": 6510,
+      "sha256": "ed69f4bc68bbff7f4035c9b977efd59f145be5577d210695fb18e9a477ba427b",
+      "blob": "7161f7bc0937be77c509137dcefb75dccc19ceb9"
+    },
+    {
+      "path": "parameters/amplitude_H080_full_4107_to4239_measured_exterior_4f20805d_job.json",
+      "bytes": 602,
+      "sha256": "eecc331028fd21965b8ef32a5dcfe3386e310e2657b07796166b5a7723085db4",
+      "blob": "ec04e18d824e6799d7e254d3edfb03c620b4535e"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "field": "H150_h080-a90-i00",
+  "h_mm": 0.8,
+  "source": {
+    "producer": "47428008708/1/H080-full90-exterior-peak-location-on-two-solved-fields/15891443705/c5b3b00055fbfee7b71a8146e61855733906ee75c7aec2ebc5a1ceda51a4ba29",
+    "source_sha": "25dc14bca4d1c67659e4e39c920ecad143fff0c4",
+    "entry_sha256": "3838edaac2747c0902316177b0fd1e8eec8c08e110cf6ee49e53fa859c8bb491",
+    "manifest_sha256": "e4e179ea73bdd514143a58fb2c11d2620d6e6b84effe815c9f5bc883c652f675"
+  },
+  "old_new_dimensions": [
+    3711,
+    4107
+  ],
+  "control": {
+    "degree": 90.0,
+    "target_mm": 8.977422205948898
+  },
+  "field_sha256": [
+    "8ba65a96ef36ad07b9f5fddf43b6ae74d99137cd3ff04acb7d318ff5358bc399",
+    "55db6a9ae3c6f2bb16eb5252d070f0642f787f5994117d1f7c9f81838359504e"
+  ],
+  "point_sha256": [
+    "2e21533bc17902565c736d433b60d933047573f9e9c80737f0e4682bd97dfea1",
+    "4bd279b0c539a9f0fd2d94133dc9db165c069246531d623435cadb1320fd5b4a"
+  ],
+  "coarse_peak": {
+    "value": 0.01277453119988026,
+    "q": 0.1917708445270629,
+    "azimuth_deg": 270.0,
+    "side": -1,
+    "chart": "shoulder",
+    "left_q": 0.19162102857354488,
+    "right_q": 0.19481471238310394
+  },
+  "fine_peak": {
+    "value": 0.0124350144944481,
+    "q": 0.15953437452443606,
+    "azimuth_deg": 90.0,
+    "side": 1,
+    "chart": "shoulder",
+    "left_q": 0.15649050666839495,
+    "right_q": 0.15968419047795407
+  },
+  "fine_relative_peak_difference": 0.02730328184046311,
+  "largest_pointwise_change": {
+    "value": 0.00043199530882673254,
+    "q": 0.1917708445270629,
+    "azimuth_deg": 90.0,
+    "side": 1,
+    "chart": "shoulder",
+    "left_q": 0.19162102857354488,
+    "right_q": 0.19481471238310394
+  },
+  "source_blocks": 1110,
+  "profile_sha256": "3f4de7986268fab69b545f4905f4d0dc3d64bde7c205da49ce61f992637db0f1",
+  "coordinate_replay_sha256": "7aaf55b0c3092eb43325e8e505420899723967f16a42a2ae9080a2fb429a8ff6"
+}
