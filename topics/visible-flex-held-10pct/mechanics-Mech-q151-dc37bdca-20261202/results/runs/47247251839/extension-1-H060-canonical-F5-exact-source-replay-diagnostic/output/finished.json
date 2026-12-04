@@ -1,0 +1,8 @@
+{
+  "status": "exact_replay_identity_assessed",
+  "direct_verifier_passed": false,
+  "diagnostic": "source_identity_replay.json",
+  "diagnostic_sha256": "ed2101729ef31d6b12d9bb00a59e04cd0483aa73c2a7792648bb2aae8ffa2f34",
+  "new_equilibria": 0,
+  "natural_components_assembled": 0
+}

@@ -755,6 +755,335 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch65_true_held_fine_penalty_and_returning_K20": {
+      "measurements": [
+        {
+          "receipt": {
+            "path": "results/contact_h060_out30_m28_kp256_received_4f20805d.json",
+            "sha256": "be1e51d7c4c89cd6b0ca992cc0369946a6b470c7d7f73701a7549c7939872b36",
+            "bytes": 18765
+          },
+          "grid": [
+            96,
+            512
+          ],
+          "spectrum_head": {
+            "dimension": 4113,
+            "classification": "resolved_positive",
+            "active_side_lowest": 0.03387270223690705,
+            "projected_inf": 2.8089541359577197e-08,
+            "tolerance": 0.0002
+          },
+          "source": {
+            "script": "contact_H060_30_M28_fixed_penalty_256_4f20805d.py",
+            "script_sha256": "992aebb12a7402cd42b4c4ba0e4624c1aa2e56df291423ee41f1600698b10a99",
+            "model_fields": {
+              "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+              "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+              "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+              "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+            }
+          },
+          "finger_opening_N": [
+            2.28953346492639,
+            2.2895334649261705
+          ],
+          "torque_Nm": 0.05040711093792334,
+          "total_potential_J": 0.00661422754767637,
+          "amplitude_ratio": 1.237996859160617,
+          "matched_surface_strains": {
+            "middle": {
+              "coarse": 0.000689140506019601,
+              "fine": 0.0006912685446897115,
+              "absolute_difference": 2.1280386701105205e-06,
+              "relative_to_fine": 0.0030784543669142785,
+              "within_two_percent": true
+            },
+            "exterior": {
+              "coarse": 0.0024142324902843536,
+              "fine": 0.0024202600952509816,
+              "absolute_difference": 6.027604966628037e-06,
+              "relative_to_fine": 0.0024904781839172425,
+              "within_two_percent": true
+            },
+            "interior": {
+              "coarse": 0.0026774205542416806,
+              "fine": 0.002684472471901348,
+              "absolute_difference": 7.051917659667544e-06,
+              "relative_to_fine": 0.0026269286548775217,
+              "within_two_percent": true
+            }
+          },
+          "active_area_comparison": {
+            "coarse": 1.5147698726264176,
+            "fine": 1.0371654195166733,
+            "absolute_difference": 0.4776044531097443,
+            "relative_to_fine": 0.4604901437345563,
+            "within_two_percent": false
+          }
+        },
+        {
+          "receipt": {
+            "path": "results/contact_h080_return310_k20_received_4f20805d.json",
+            "sha256": "9f1f9a4d4d7961f519eebee35d28fb9e908bf56f1d6a5cbd5f5e090496beafdc",
+            "bytes": 19023
+          },
+          "grid": [
+            96,
+            512
+          ],
+          "spectrum_head": {
+            "dimension": 1028,
+            "classification": "resolved_positive",
+            "active_side_lowest": 0.01022843483376211,
+            "tolerance": 0.0002,
+            "projected_inf": 1.5338624947958124e-07
+          },
+          "source": {
+            "script": "contact_fixed_sync_branch_K16_K20_4f20805d.py",
+            "script_sha256": "66444fea9e0525e787f83a80c18b0e7507d4c160d2554ba3b4cd578acad64a5b",
+            "model_fields": {
+              "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+              "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+              "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+              "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+            }
+          },
+          "finger_opening_N": [
+            19.416521321785115,
+            19.416521321747748
+          ],
+          "torque_Nm": -0.6073041852529966,
+          "total_potential_J": 0.12091587958729651,
+          "amplitude_ratio": 1.4269450965765915,
+          "matched_surface_strains": {
+            "middle": {
+              "coarse": 0.0044336672008647975,
+              "fine": 0.0038332751884586277,
+              "absolute_difference": 0.0006003920124061698,
+              "relative_to_fine": 0.15662637898104814,
+              "within_two_percent": false
+            },
+            "exterior": {
+              "coarse": 0.007457173223802956,
+              "fine": 0.007233483959551042,
+              "absolute_difference": 0.00022368926425191463,
+              "relative_to_fine": 0.030924139115088088,
+              "within_two_percent": false
+            },
+            "interior": {
+              "coarse": 0.012741114397631823,
+              "fine": 0.012284430627407708,
+              "absolute_difference": 0.0004566837702241148,
+              "relative_to_fine": 0.03717581905710882,
+              "within_two_percent": false
+            }
+          },
+          "active_area_comparison": {
+            "coarse": 4.848807453215667,
+            "fine": 4.672276659338137,
+            "absolute_difference": 0.17653079387752957,
+            "relative_to_fine": 0.037782607227401746,
+            "within_two_percent": false
+          }
+        }
+      ],
+      "next_held_parameter": {
+        "path": "parameters/contact_H080_fixed_sync_return310_K20_K24_4f20805d.json",
+        "sha256": "1da959b3167f4119264cd723764a3cabc6c561d1d3594a7b7f59cb4c7b4785e9",
+        "bytes": 3069
+      },
+      "scope": "Selected equilibria and their own penalty or radial comparisons; the whole held-cycle history is a separate result."
+    },
+    "batch65_true_highest_controlled_spectra_in_three_F15_fields": {
+      "receipt": {
+        "path": "results/free_shell_measured_spectra_wall_and_path_4f20805d.json",
+        "sha256": "a0d3c1ed9d7a52e7bc4c2d01f1994d3faa8ea9151572e6682e82f38bf70fffd2",
+        "bytes": 35159
+      },
+      "states": {
+        "well30_M11": {
+          "scope": "Measured fixed section in its original F15 trial space.",
+          "physical_spectra": {
+            "G3_128": {
+              "tangent_sha256": "ce6a2bc0a25992340f654d6542babd664aa0b56df8bb3cf11d61b301db684154",
+              "n": 7184,
+              "lambda_min": 0.012625565248796636,
+              "negative": 0,
+              "near_zero": 0,
+              "classification": "positive_on_full_tangent"
+            },
+            "G5_256": {
+              "tangent_sha256": "dd7efaa967ce43fdc78e143326d5fb007c2cf50c46f125c454c553715acce0c0",
+              "n": 7184,
+              "lambda_min": 0.012625565253285186,
+              "negative": 0,
+              "near_zero": 0,
+              "classification": "positive_on_full_tangent"
+            }
+          }
+        },
+        "zero90_M11": {
+          "scope": "Measured fixed section in its original F15 trial space.",
+          "physical_spectra": {
+            "G3_128": {
+              "tangent_sha256": "ab91f749e93d0f303b15f6014b235faa8ae53210b29b54457a14afda4eb050c1",
+              "n": 7183,
+              "lambda_min": 0.0287691457748364,
+              "negative": 0,
+              "near_zero": 0,
+              "classification": "positive_on_full_tangent"
+            },
+            "G5_256": {
+              "tangent_sha256": "4465cbe9ccd1d3f3d25fa0d81f233a2e74aef50bcd512ec99c5259fe8cba6a6c",
+              "n": 7183,
+              "lambda_min": 0.028769145775126605,
+              "negative": 0,
+              "near_zero": 0,
+              "classification": "positive_on_full_tangent"
+            }
+          }
+        },
+        "full90_M13": {
+          "scope": "Measured fixed section in its original F15 trial space.",
+          "physical_spectra": {
+            "G3_128": {
+              "tangent_sha256": "80f3924f4ca39c078f7217922f63d995736c5f2d22634a25fef2a97bbc774b01",
+              "n": 9079,
+              "lambda_min": 0.008629162997485562,
+              "negative": 0,
+              "near_zero": 0,
+              "classification": "positive_on_full_tangent"
+            },
+            "G5_256": {
+              "tangent_sha256": "63eca305129e53695fdded3c7506789d8cc2df55618a0878fe428d7da6fb3df2",
+              "n": 9079,
+              "lambda_min": 0.008629162997619667,
+              "negative": 0,
+              "near_zero": 0,
+              "classification": "positive_on_full_tangent"
+            }
+          }
+        }
+      },
+      "source_scope": "H150/0.6 mm in the F15 material enrichment. Free-amplitude reaction and finite-space boundary ray classification retain their respective controls."
+    },
+    "batch65_true_fixed_h005_K65_to_K81_and_other_source_axes": {
+      "h_mm": 0.005,
+      "angle_degrees": 90,
+      "material_rings": 64,
+      "M": 5,
+      "measured_G5": {
+        "saddle_minus_well_J": 8.154665289417491e-08,
+        "membrane_difference_J": 9.863702701931153e-08,
+        "bending_difference_J": -1.7090374125136634e-08,
+        "ratio_to_prescribed": 0.8350618682414415,
+        "saddle_C_mm": 7.286183401850517,
+        "well_C_mm": 8.946835382390308,
+        "same_registered_wall_and_radial_types": true
+      },
+      "same_h_barrier": {
+        "K65": 8.300912368740315e-08,
+        "K81": 8.154665289417491e-08,
+        "absolute_difference": 1.4624707932282376e-09,
+        "relative_to_abs_K81": 0.01793416089224559,
+        "adjacent_2pct": true
+      },
+      "thin_limit_verified": false,
+      "fixed_path_points": 60,
+      "fixed_path_h_mm": [
+        0.4,
+        0.8
+      ],
+      "separate_0010_K65_midplane_peak_256_to512": {
+        "minimum": {
+          "absolute_difference": 1.0966224266529951e-07,
+          "coarse": 2.4645373957856633e-05,
+          "fine": 2.4755036200521933e-05,
+          "passes_2pct": true,
+          "relative_to_abs_fine": 0.004429896275529882
+        },
+        "saddle": {
+          "absolute_difference": 0,
+          "coarse": 0.0001283104582747734,
+          "fine": 0.0001283104582747734,
+          "passes_2pct": true,
+          "relative_to_abs_fine": 0
+        }
+      },
+      "resume_G3_folds": {
+        "fold30_M7": {
+          "center_qualified": false,
+          "G5_evaluated": false,
+          "G3_status": "outer_iteration_budget",
+          "G3_state_sha256": "70da037ad1afea6957d78b6df4d3c6e3cd2108705695ba7ec2622c331460f443",
+          "checkpoint_npz_sha256": "902809d5372ed5eea5c786ce59370c6149134516adbf5590c3f5b3ddd440b041"
+        },
+        "fold45_M7": {
+          "center_qualified": false,
+          "G5_evaluated": false,
+          "G3_status": "outer_iteration_budget",
+          "G3_state_sha256": "b055df452fd082dc10b02bfaa9a6be7cccc343021d9be350faf5400ed356167b",
+          "checkpoint_npz_sha256": "8b2b071962c611f54283c18847b8f6741c465b92cb466a3e849b46e59ce9f88e"
+        }
+      }
+    },
+    "batch65_signed_sources_and_registered_requests": {
+      "previous": {
+        "source": "75686cc730f001ac23a671a5f14904c22b1c4734",
+        "pr": 71,
+        "merge": "197d278dcca6cb881fa7dbeed88de81078e5f0dc",
+        "run_number": 70,
+        "run": 47244827216
+      },
+      "request": {
+        "path": "parameters/extension_jobs_4f20805d_batch65.json",
+        "sha256": "10f2435de395c41378e71a304363326db48650eee2dcae4be65ea092d39ef1b5",
+        "bytes": 3073
+      },
+      "hand_checkpoint": "4ecfea033a85076d179826a17d51ef1a4e9ae8ff",
+      "free_checkpoint": "ce860822d5dd532450c6c492cca50833329b9185",
+      "actual_small_document_replay": {
+        "free_inputs": 8,
+        "free_result": {
+          "sha256": "a0d3c1ed9d7a52e7bc4c2d01f1994d3faa8ea9151572e6682e82f38bf70fffd2",
+          "bytes": 35159
+        },
+        "hands": [
+          [
+            "h060_out30_m28_kp256",
+            46411,
+            "be1e51d7c4c89cd6b0ca992cc0369946a6b470c7d7f73701a7549c7939872b36"
+          ],
+          [
+            "h080_return310_k20",
+            59284,
+            "9f1f9a4d4d7961f519eebee35d28fb9e908bf56f1d6a5cbd5f5e090496beafdc"
+          ]
+        ]
+      },
+      "canonical_first_point_result": {
+        "path": "results/runs/47244827216/extension-1-H060-qualified-canonical-F5-first5-natural-and-equilibrium/output/incomplete.json",
+        "sha256": "ab8718eda26548f3bd5aac52ed492acb91b3093dedc51104a93782321124c06d",
+        "bytes": 136,
+        "status": "geometry-restoration check failed before natural assembly",
+        "new_equilibrium_count": 0
+      },
+      "prepared_only": true,
+      "canonical_diagnostic": {
+        "checkpoint": "498a0416cdbe3b972b602de198bdeacd2302cd63",
+        "prior_manifest": {
+          "run_id": 47244827216,
+          "job_id": 144745384322,
+          "manifest": "results/runs/47244827216/extension-1-H060-qualified-canonical-F5-first5-natural-and-equilibrium/run.json",
+          "manifest_sha256": "beabea204b8f8446fb7cd57437a1cc2d0c4a26573f4c62de0a013586934e9970",
+          "incomplete": "results/runs/47244827216/extension-1-H060-qualified-canonical-F5-first5-natural-and-equilibrium/output/incomplete.json",
+          "incomplete_sha256": "ab8718eda26548f3bd5aac52ed492acb91b3093dedc51104a93782321124c06d"
+        },
+        "scope": "Separate hashes for the five phase-coordinate arrays, fifteen canonical native columns and fifteen triangular rows. Retains the original verifier and previous 16-group qualification. No physical source integration, natural reference or equilibrium in this diagnostic."
+      },
+      "job_count": 4
+    },
     "batch64_fixed_material_geometry_and_state_transfer": {
       "source": {
         "producer": "47213375578/1/H060-actual-one-F5-to-fixed-canonical-material-F5-geometry/15788089671/034e3d08e62878ca884bb89e8f8ddb9135c38bdfbba02c04654136831b9550c4",
