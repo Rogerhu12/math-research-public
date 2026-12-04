@@ -3,18 +3,18 @@
   "sources": [
     {
       "path": "scripts/r938_restore_the_first_interior_curvature_island_and_fit_one_complete_wide_bridge_on_the_saved_physical_axes.py",
-      "blob": "398e20502a5f5b011e56551a1353ebd15714120c",
-      "sha256": "e1f5e5230db57b9c698ce87afb8ddf516c935126b8ebcf4797e5b6b3d799fefd"
+      "blob": "803f62e42000a55fcc125f396318741a5f651925",
+      "sha256": "dbe5d362e5d9fba015e4752f753f5a780787c9e2bc857243ee48d748941a273a"
     },
     {
       "path": "scripts/r938_continue_the_two_moving_mirrors_with_a_nonpositive_entrance_and_a_resolved_elliptic_budget.py",
-      "blob": "f74d5394a30415347ce1a0c8264c4fac24013dcb",
-      "sha256": "8f8fb8a43498f832be8ff2d495d69ca85c377f0952e4ca767903ab097400c2c3"
+      "blob": "b2a7e8511c7a5a10bd162312b3000a5ce79b4eb3",
+      "sha256": "f82b585206c79e87e2b1064aa17ff1fde38e60293146f1de53a870121dc5c851"
     },
     {
       "path": "scripts/r938_resolve_every_possible_positive_curvature_interval_in_the_actual_arclengths_of_two_changed_mirrors.py",
-      "blob": "c1d010559bd9c27a6a8f9c9fcdec3948486fafbc",
-      "sha256": "d7e9eb08ebbc7233f6d0abaf4ae283c3eed7061458beffb2dd1c5b333f5e107d"
+      "blob": "6b358a68eb359a67694fd38e40da19d3bae03e8e",
+      "sha256": "5183a52c7bf5f08b84022272bbd3f7a364e254b9e6d3ba126c2b6587a6c58377"
     },
     {
       "path": "scripts/r938_make_one_whole_wide_bridge_from_the_two_released_mirrors_and_frequency_resolved_hard_rim_jets.py",
@@ -533,7 +533,8 @@
       160,
       12
     ],
-    "certificate_depth": 5
+    "certificate_depth": 5,
+    "negative_curvature_blend": 0.045
   },
   "surface": {
     "spectral_decay": 1.15,
