@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Correct the measured pressure-region state with 2048 shell angles, test the five measured half-amplitude fields in broad L3, and evaluate one feasible material-phase work at the measured M9/G3 fold center.",
+  "purpose": "Correct the measured synchronous return at 310 degrees on the finer finger quadrature and compare fifteen separately registered H150 and D150 anchor fields in the nested L3 displacement space.",
   "source_parameters": [
-    "parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
-    "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
-    "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json"
+    "parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json",
+    "parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+    "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H060-fixed-out80-pressure36-G5-1024-to-2048",
-      "script": "contact_H060_pressure36_measured_angular_next_4f20805d.py",
+      "name": "contact-H080-fixed-sync-return310-M12-genuine-fine-pads",
+      "script": "contact_actual_measured_space_fine_pad_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -18,20 +18,18 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json",
         "--plan-sha256",
-        "841545d980be6c9d58ad5d0d0d38168446b85c6b28d5427ab2d191c1bb193d89",
+        "cabfc9449851d9678718c83cc87099793ac7303a5df15f1d8a0e4608416cc4a5",
         "--minutes",
         "270",
-        "--tile-rings",
-        "4",
         "--kernel-cache-mib",
-        "12000"
+        "9500"
       ]
     },
     {
-      "name": "H060-five-original-half-amplitude-fields-L2-to-L3-actual-source",
-      "script": "amplitude_H060_five_half_amplitude_L3_4f20805d.py",
+      "name": "H150-actual-original48-three-anchors-source-L2-to-L3",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -40,18 +38,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
+        "parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
         "--plan-sha",
-        "36ff73ed36c4e6560fa0284f28c02e76c82b476bf8ffda342f2156af05deb571",
-        "--minutes",
-        "273",
+        "70f848205d514e02e1d7daf2c5fa2d1e8458b35a898942eb9b9cff97945ca626",
         "--max-steps",
-        "75"
+        "75",
+        "--minutes",
+        "273"
       ]
     },
     {
-      "name": "fold-a60-actual-K65-M9-G3-one-true-phase-direction",
-      "script": "fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.py",
+      "name": "D150-actual-original48-three-anchors-source-L2-to-L3",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -60,11 +58,13 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json",
+        "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
         "--plan-sha",
-        "464523211966847619cadf779578bb45e724467e6dfe925d01f21b718cca938b",
+        "149159d332f0a75e756a333e32212bdb12bb7c14cf56b59c57f2a78302398756",
+        "--max-steps",
+        "75",
         "--minutes",
-        "265"
+        "273"
       ]
     }
   ]

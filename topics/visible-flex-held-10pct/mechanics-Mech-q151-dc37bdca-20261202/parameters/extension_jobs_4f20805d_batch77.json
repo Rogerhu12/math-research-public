@@ -1,0 +1,71 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Correct the measured synchronous return at 310 degrees on the finer finger quadrature and compare fifteen separately registered H150 and D150 anchor fields in the nested L3 displacement space.",
+  "source_parameters": [
+    "parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json",
+    "parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+    "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H080-fixed-sync-return310-M12-genuine-fine-pads",
+      "script": "contact_actual_measured_space_fine_pad_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json",
+        "--plan-sha256",
+        "cabfc9449851d9678718c83cc87099793ac7303a5df15f1d8a0e4608416cc4a5",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "9500"
+      ]
+    },
+    {
+      "name": "H150-actual-original48-three-anchors-source-L2-to-L3",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+        "--plan-sha",
+        "70f848205d514e02e1d7daf2c5fa2d1e8458b35a898942eb9b9cff97945ca626",
+        "--max-steps",
+        "75",
+        "--minutes",
+        "273"
+      ]
+    },
+    {
+      "name": "D150-actual-original48-three-anchors-source-L2-to-L3",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+        "--plan-sha",
+        "149159d332f0a75e756a333e32212bdb12bb7c14cf56b59c57f2a78302398756",
+        "--max-steps",
+        "75",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}

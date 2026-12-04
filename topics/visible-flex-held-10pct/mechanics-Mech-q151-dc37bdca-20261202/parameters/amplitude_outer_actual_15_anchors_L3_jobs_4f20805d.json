@@ -1,0 +1,44 @@
+{
+  "jobs": [
+    {
+      "name": "H150-actual-original48-three-anchors-source-L2-to-L3",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+        "--plan-sha",
+        "70f848205d514e02e1d7daf2c5fa2d1e8458b35a898942eb9b9cff97945ca626",
+        "--max-steps",
+        "75",
+        "--minutes",
+        "273"
+      ]
+    },
+    {
+      "name": "D150-actual-original48-three-anchors-source-L2-to-L3",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+        "--plan-sha",
+        "149159d332f0a75e756a333e32212bdb12bb7c14cf56b59c57f2a78302398756",
+        "--max-steps",
+        "75",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}
