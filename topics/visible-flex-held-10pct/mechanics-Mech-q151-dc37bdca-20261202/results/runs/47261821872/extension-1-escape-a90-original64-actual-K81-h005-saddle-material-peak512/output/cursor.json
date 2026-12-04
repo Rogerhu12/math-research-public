@@ -1,0 +1,38 @@
+{
+  "contract": "78ccc1536a75f0c1cf1a888e9524bd88e4f8120c10631e1c0b77fc5942ef40b1",
+  "done": 1110,
+  "maxima": {
+    "exterior_abs": {
+      "chart": "shoulder",
+      "material_location": "new_odd_256",
+      "q": 0.00014981595351801376,
+      "side": 1,
+      "theta_deg": 269.296875,
+      "value": 0.00013562006052652255
+    },
+    "interior_abs": {
+      "chart": "shoulder",
+      "material_location": "new_odd_256",
+      "q": 0.0567493170260984,
+      "side": -1,
+      "theta_deg": 260.859375,
+      "value": 0.00015917425677231247
+    },
+    "mid_abs": {
+      "chart": "shoulder",
+      "material_location": "new_odd_256",
+      "q": 0.054442440716022396,
+      "side": -1,
+      "theta_deg": 259.453125,
+      "value": 0.00012807647577464564
+    },
+    "surface_abs": {
+      "chart": "shoulder",
+      "material_location": "new_odd_256",
+      "q": 0.0567493170260984,
+      "side": -1,
+      "theta_deg": 260.859375,
+      "value": 0.00015917425677231247
+    }
+  }
+}

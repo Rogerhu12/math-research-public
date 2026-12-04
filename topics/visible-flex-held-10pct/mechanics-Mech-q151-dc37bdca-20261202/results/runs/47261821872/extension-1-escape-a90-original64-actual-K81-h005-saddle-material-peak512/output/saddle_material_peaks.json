@@ -1,0 +1,423 @@
+{
+  "contract": "78ccc1536a75f0c1cf1a888e9524bd88e4f8120c10631e1c0b77fc5942ef40b1",
+  "displacement_space_convergence_measured": false,
+  "field": {
+    "jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "npz_sha256": "e45e60da30d8ca404bfd390e77dd9739f9e090a079d20a66ea1d65863f8102e2",
+    "role": "saddle",
+    "x_sha256": "7390122366402ca01d5b5c810bbda9b68f7b56120b3da03f27a4248cdf6f4b85"
+  },
+  "h_mm": 0.005,
+  "material_blocks": 1110,
+  "measurements": {
+    "exterior_abs": {
+      "new_odd_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd_256",
+        "q": 0.00014981595351801376,
+        "side": 1,
+        "theta_deg": 269.296875,
+        "value": 0.00013562006052652255
+      },
+      "source_nodes": {
+        "absolute_difference": 0.0,
+        "coarse": 0.00013834313060123385,
+        "fine": 0.00013834313060123385,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "source_nodes_and_traces": {
+        "absolute_difference": 0.0,
+        "coarse": 0.0001383438021786433,
+        "fine": 0.0001383438021786433,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "traces": [
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 270.0,
+            "value": 0.0001383438021786433
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 270.0,
+            "value": 0.0001383438021786433
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 270.0,
+            "value": 0.0001382176030180914
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 270.0,
+            "value": 0.0001382176030180914
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 270.0,
+            "value": 0.0001383438021786433
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 270.0,
+            "value": 0.0001383438021786433
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 270.0,
+            "value": 0.0001382176030180914
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 270.0,
+            "value": 0.0001382176030180914
+          }
+        }
+      ]
+    },
+    "interior_abs": {
+      "new_odd_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd_256",
+        "q": 0.0567493170260984,
+        "side": -1,
+        "theta_deg": 260.859375,
+        "value": 0.00015917425677231247
+      },
+      "source_nodes": {
+        "absolute_difference": 0.0,
+        "coarse": 0.00016078352825673312,
+        "fine": 0.00016078352825673312,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "source_nodes_and_traces": {
+        "absolute_difference": 0.0,
+        "coarse": 0.00016078352825673312,
+        "fine": 0.00016078352825673312,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "traces": [
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.000140329745977317
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.000140329745977317
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00014057256373606493
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00014057256373606493
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.000140329745977317
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.000140329745977317
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00014057256373606488
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00014057256373606488
+          }
+        }
+      ]
+    },
+    "mid_abs": {
+      "new_odd_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd_256",
+        "q": 0.054442440716022396,
+        "side": -1,
+        "theta_deg": 259.453125,
+        "value": 0.00012807647577464564
+      },
+      "source_nodes": {
+        "absolute_difference": 0.0,
+        "coarse": 0.00012982258950356335,
+        "fine": 0.00012982258950356335,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "source_nodes_and_traces": {
+        "absolute_difference": 0.0,
+        "coarse": 0.00012982258950356335,
+        "fine": 0.00012982258950356335,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "traces": [
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00010919061165296217
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00010919061165296217
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00010946693029018755
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00010946693029018755
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00010919061165296217
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00010919061165296217
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00010946693029018752
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00010946693029018752
+          }
+        }
+      ]
+    },
+    "surface_abs": {
+      "new_odd_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd_256",
+        "q": 0.0567493170260984,
+        "side": -1,
+        "theta_deg": 260.859375,
+        "value": 0.00015917425677231247
+      },
+      "source_nodes": {
+        "absolute_difference": 0.0,
+        "coarse": 0.00016078352825673312,
+        "fine": 0.00016078352825673312,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "source_nodes_and_traces": {
+        "absolute_difference": 0.0,
+        "coarse": 0.00016078352825673312,
+        "fine": 0.00016078352825673312,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0.0
+      },
+      "traces": [
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.000140329745977317
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.000140329745977317
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00014057256373606493
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": 1,
+            "theta_deg": 80.15625,
+            "value": 0.00014057256373606493
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.000140329745977317
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "equator",
+            "q": 0.0,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.000140329745977317
+          }
+        },
+        {
+          "coarse": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00014057256373606488
+          },
+          "fine": {
+            "chart": "shoulder",
+            "material_location": "original_ring",
+            "q": 0.002078843969051865,
+            "side": -1,
+            "theta_deg": 80.15625,
+            "value": 0.00014057256373606488
+          }
+        }
+      ]
+    }
+  },
+  "new_Hessians": 0,
+  "new_equilibria": 0,
+  "new_full_domain_azimuths": 256,
+  "new_source_forces": 0,
+  "original_full_domain_azimuths_reused": 256,
+  "original_unresolved_metrics": [
+    "interior_abs",
+    "mid_abs",
+    "surface_abs"
+  ]
+}
