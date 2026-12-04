@@ -111,7 +111,7 @@ def gridcase(left,right,L,drift,p,v,K,P,nt,nu,shift=0):
     t=np.unique(np.r_[0.,(np.arange(nt)+.24)/nt,1.]);u=PER*(np.arange(nu)+shift)/nu
     if nu>=120:
         near=np.r_[0.,-.022,-.010,-.0058,-.0035,-.0011,.0011,.0035,.0058,.010,.022]
-        u=np.unique(np.r_[u,np.mod((np.arange(4)*np.pi/2)[:,None]+near[None,:],PER)])
+        u=np.unique(np.r_[u,np.mod((np.arange(4)*np.pi/2)[:,None]+near[None,:],PER).ravel()])
     xx,uu=np.broadcast_arrays(t[:,None],u[None,:])
     # Include extra points in both smoothing transitions at the two exact mirrors.
     t0=np.sin(np.pi*xx)**3
@@ -164,7 +164,10 @@ def main():
     raw=Path('restored-fine.npz').read_bytes()
     assert len(raw)==cfg['fine_bytes'] and hashlib.sha256(raw).hexdigest()==cfg['fine_sha256']
     src=np.load('restored-fine.npz');us=src['u'];P0=float(src['P']);v0=float(src['v']);K0=float(src['K'])
-    A0=-src['n'][:,None]*src['F'][:,:,2];V0=src['F'][:,:,0];c0=np.zeros(19);models=[];hardreceipts=[]
+    A0=-src['n'][:,None]*src['F'][:,:,2];V0=src['F'][:,:,0];c0=np.zeros(19);models=[];hardreceipts=[];reports=[]
+    def save(stage):
+        report=dict(stage=stage,hard=hardreceipts,all_base=[dict(score=z[0],H=z[1],r=z[2],A=z[3],c=z[4],L=z[5],work=z[9]) for z in models],results=reports,elapsed_ns=time.perf_counter_ns()-tick)
+        f=out/'summary.tmp';f.write_text(json.dumps(report,indent=2,default=clean)+'\n');f.replace(out/'summary.json')
     for aa,cc in cfg['waists']:
         waist=Helix(aa,cc,cfg['seam_fraction']);wd=waist.mark()
         assert wd['room_after_sweep']>.001
@@ -183,19 +186,18 @@ def main():
             left_at=[left.x(us),left.v(us),left.x(us,1),left.a(us),left.v(us,1),left.x(us,2)]
             hrec=dict(H=H,r=r,waist=wd,left_six_physical_trace_discrepancies=[float(np.max(mag(x-y))) for x,y in zip(left_at,exact_left)],waist_to_poles=pen(we,wn,xx,r),poles_to_waist=pen(xx,nn,we,r),
                 hard_cross_width=maxcross(we,xx),hard_center_required=maxcross(we-r*wn,xx-r*nn)+2*r)
-            hardreceipts.append(hrec)
+            hardreceipts.append(hrec);save('new-hard-wallet')
             for L in cfg['lengths']:
                 drift=cfg['angular_drift'];st=gridcase(left,right,L,drift,P0,v0,K0,waist.P,14,40,.13)
                 sm=summary(c0,st,(np.r_[xx,we],np.r_[nn,wn]),r,False)
                 score=sm['gram']+.45*np.log1p(sm['kappa'])+2*max(0,*hrec['waist_to_poles'],*hrec['poles_to_waist'])
-                models.append((score,H,r,aa,cc,L,left,right,waist,sm,hrec))
+                models.append((score,H,r,aa,cc,L,left,right,waist,sm,hrec));save('new-full-initial-position')
     models.sort(key=lambda row:row[0]);selected=[];used=set()
     for row in models:
         key=(row[3],row[4])
         if key in used:continue
         selected.append(row);used.add(key)
         if len(selected)==cfg['fit_count']:break
-    reports=[]
     for number,sel in enumerate(selected):
         _,H,r,A,c,L,left,right,waist,base,hrec=sel
         xx,nn=hard_cloud(src,H-1.06)
@@ -206,6 +208,9 @@ def main():
         st=gridcase(left,right,L,cfg['angular_drift'],P0,v0,K0,waist.P,22,62,.12)
         cnew,rec=fit(c0,st,hard,r,cfg['nfev'])
         held=[]
+        item=dict(H=H,r=r,A=A,c=c,L=L,initial=base,hard=hrec,fit=rec,controls=cnew.tolist(),held=held)
+        reports.append(item);save('new-physical-fit')
+        np.savez_compressed(out/('coefficients-'+str(number)+'.npz'),controls=cnew,H=H,A=A,c=c,L=L,sleeve=waist.sleeve)
         for nt,nu,sh in cfg['held']:
             z=gridcase(left,right,L,cfg['angular_drift'],P0,v0,K0,waist.P,nt,nu,sh)
             g=summary(cnew,z,hard,r)
@@ -213,9 +218,8 @@ def main():
             np.savez_compressed(out/('world-'+str(number)+'-'+str(nt)+'.npz'),t=z[-2],u=z[-1],
                     X=J[0],N=g0['N'],P=P[:,0],lapse=lam[:,0],gram=g0['err'],kappa=g0['kap'],
                     controls=cnew,H=H,A=A,c=c,L=L,sleeve=waist.sleeve)
-            held.append(g)
-        item=dict(H=H,r=r,A=A,c=c,L=L,initial=base,hard=hrec,fit=rec,controls=cnew.tolist(),held=held)
-        reports.append(item);print('HELICAL_WAIST_COMPLETE_WORLD',json.dumps(item,default=clean),flush=True)
+            held.append(g);save('new-held-world')
+        print('HELICAL_WAIST_COMPLETE_WORLD',json.dumps(item,default=clean),flush=True)
     report=dict(hard=hardreceipts,all_base=[dict(score=z[0],H=z[1],r=z[2],A=z[3],c=z[4],L=z[5],work=z[9]) for z in models],
                 results=reports,previous_polar_or_bridge_integrations=0,elapsed_ns=time.perf_counter_ns()-tick)
     (out/'summary.json').write_text(json.dumps(report,indent=2,default=clean)+'\n')
