@@ -4,6 +4,7 @@ from fractions import Fraction as F
 import numpy as np
 from scipy.interpolate import BSpline
 from scipy.linalg import cho_factor,cho_solve
+from scipy.optimize import brentq
 from r938_build_complete_cartesian_poisson_fields_between_both_rims_of_a_fixed_reciprocal_metric import GlobalForcingField
 from r938_integrate_paid_nodal_second_derivatives_into_one_exact_clamped_cartesian_primitive import (
     metric_speed_bounds,physical_bounds,upward)
@@ -62,7 +63,18 @@ def project_frame(current,frame,cfg,out,label,quadrature,angles):
     start=time.perf_counter_ns();g=current.g;knots,basis,radial_breaks=radial_space(g,cfg)
     # Integration breaks resolve the actual N/U definition, including short scalar turns.
     # They need not become tiny B-spline intervals of the physical position.
-    all_y=np.unique(np.r_[frame.breaks,frame.C.coordinate(radial_breaks),0.,frame.T])
+    if not hasattr(frame,'_ritz_extra_breaks'):
+        extra=[]
+        if hasattr(frame,'ranges'):
+            for section,a,b in frame.ranges:
+                s=frame.base.segments[int(section)]
+                rr=frame.F.r_of_y(frame.base.turn[int(section):int(section)+2])
+                for q in (a,b):
+                    target=s.ta+s.d*q
+                    root=brentq(lambda radius:float(g.geometry(np.array([radius]))[1][0])-target,rr[1],rr[0],xtol=5e-15)
+                    extra.append(root)
+        frame._ritz_extra_breaks=frame.C.coordinate(np.asarray(extra)) if extra else np.array([])
+    all_y=np.unique(np.r_[frame.breaks,frame._ritz_extra_breaks,frame.C.coordinate(radial_breaks),0.,frame.T])
     if min(all_y)<-1e-12 or max(all_y)>frame.T+1e-12:raise ValueError('Frame quadrature leaves its material')
     all_y=np.clip(all_y,0,frame.T);all_y=np.unique(all_y)
     z,w=np.polynomial.legendre.leggauss(quadrature)
@@ -107,7 +119,7 @@ def project_frame(current,frame,cfg,out,label,quadrature,angles):
     if np.max(abs(end))!=0:raise ValueError('Nonzero homogeneous complete end jet')
     obj=archive(out,label,knots=knots,coefficients=coeff,radial_degree=np.array(5),
         quadrature_y=y,quadrature_r=r,quadrature_weight=weight,source_y_modes=ay,source_u_modes=bu,
-        radial_stiffness=K0,radial_mass=M,
+        radial_stiffness=K0,radial_mass=M,integration_breaks=all_y,
         metric_sha256=np.array(cfg['selected_state']['sha256']))
     return profile,dict(object=obj,elapsed_ns=time.perf_counter_ns()-start,radial_basis_functions=B.shape[1],
         quadrature_order=quadrature,angular_count=angles,radial_quadrature_points=len(y),integration_cells=len(all_y)-1,
