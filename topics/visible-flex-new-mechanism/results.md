@@ -1,5 +1,11 @@
 # 结果索引
 
+## 逆向 Smyth 极盘与整球角谱（2026-12-04 13:53 UTC）
+
+- [整球有限平均曲率角谱的刚性](results/R938-finite-angular-mean-curvature-forces-ambient-rotation-on-a-complete-rotational-sphere.md)用两个正规极消去每个最高模。一个有限材料角谱的有效三维位置也必随环境圆转动。
+- [两张非圆正盘、真实负曲率延伸与整圈滑接条件](results/R938-two-exact-positive-smyth-disks-with-negative-outer-collars-supply-the-quarter-turn-amplitude-before-the-waist-is-chosen.md)给固定 $W=.001$ 的整圆硬供体、$.30$ 有向管与四标 $>.877$；尚需中间的等距嵌入与产生异像的运动。[完整反向边值试验](computations/first-reverse-smyth-whole-annulus-20261204.json)恢复单一空间闭图。
+- [两条已给极经线和一个公共半径的充要判定](results/R938-two-single-switch-curvature-profiles-give-every-common-polar-radius-between-two-registered-meridians.md)与[可变弯曲预算下完整的经线终点可达域](results/R938-two-monotone-heading-families-give-the-entire-plane-of-reachable-polar-meridian-endpoints-at-a-variable-curvature-budget.md)分别约束曲线与径钟。
+
 ## 自由极盘、投影阈值与真实材料运动（2026-12-04 12:55 UTC）
 
 - [真肩两条对径弦的严格排除](results/R938-two-opposite-points-of-the-genuine-relieved-shoulder-exclude-the-short-free-polar-clock-throughout-its-height-window.md)与[长子午线的新实读](notes/2026-12-04-47335482004-the-old-pole-fails-a-single-rim-chord-and-a-longer-positive-clock-clears-both-registered-mirrors.md)区分了已排的 $L\approx1.268$ 和新选的 $L=1.48$。共同度量、曲率、支撑与法管的整盘误差统一见[平方距离标量的笛卡尔发展](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)。
