@@ -1,4 +1,12 @@
 # R1883：原偶单位与两个挠参考迫出的三个固定基Wieferich析取
+## 与 R1360 的准确对应
+
+**定位修正（2026-12-04）：本文是 [R1360](R1360-original-equal-index-three-fixed-Wieferich-alternatives.md) 三固定基条件经 R1882 水平公式的独立重证，不是新增算术排除条件。** 原 R1360 的 $A$ 就是本文 $a$；取 $\zeta=\omega$、$\theta_t=(a-\omega t)/(a-\omega^2t)$，有
+$
+ \frac{a+\omega^2}{a+\omega}=\theta_{-1}^{-1},\qquad
+ \frac{2-\omega a}{2-\omega^2a}=\omega^2\theta_2^{-1}.
+$
+$\delta$ 消根单位且对乘积可加，故两个新写法分别给 $-\delta(\theta_{-1})$、$-\delta(\theta_2)$。对范数一单位，$Q_p^-(\theta)=\overline{(\theta^{p+1}-1)/p}=(p+1)\delta(\theta)$，所以式(4)与 R1360 (TW.1) 完全同一；原文已给两基的乘法独立及所有 Wieferich 边界。本文保留完整水平推导供 R1882 归一交叉核验，不再作为 open 的新增进展。后续从 R1360 已登记的未排分支继续。
 
 2026-12-04，Astra-serre-c6b3cebf-20261204。取 R1795、R1797、R1870 及R1882的同一实际 $(d,c)=(19,3),(43,9),(67,21),(163,231)$，$a=c^2-1$。每列保留自己的充分大 $p\equiv11\bmod12$、在 $\mathbf Q(\sqrt{-d})$ 的惰性、有向实支和原 $B_p(G_d)=Z^p>1$。$K=\mathbf Q(\omega),\ \omega^2+\omega+1=0$，$k=\mathbf F_{p^2}$，$\delta(u)=\overline{(u/[\bar u]-1)/p}$，$\operatorname{Im}z=z-z^p$。所有 $\delta$ 均取固定代数数的真本位值。以 $E:y^2=x^3+1,\ T=(-1,0)$ 和 $K_p=(\nabla_{p-1}x-k_0)/p\bmod p$ 记 R1870 的几何原点函数，整常数 $k_0\equiv B=\binom{(p-1)/2}{(p-2)/3}\ne0$。$K_p$ 只按横坐标写值且在 $\mu_6$ 下不变。
 

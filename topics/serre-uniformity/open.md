@@ -16,7 +16,7 @@
 
 [R1884](results/R1884-rational-forms-of-common-graph-surface-and-dihedral-polarizations.md)完整分类同一非极化图曲面的Q形式类型，实际构造所有允许二面体型并定其原始Q极化。End_Q^0仅Q×Q或Q，故换有理模型也不能把R1868小几何RM变为点态Q定义的实二次域；该路线仍需新的算术约束。
 
-[R1883](results/R1883-original-even-units-and-fixed-three-base-Wieferich-alternative.md)用原偶单位与真实同域二/六挠参考，将水平条件中的K_p全部消去：每一原c必须在三个固定数3及两个范数一比值中至少有一个Wieferich基。所有p分母先在特征零三同源恒等式支付；尚无与原完幂结合后排尽该析取的论证。
+[R1883](results/R1883-original-even-units-and-fixed-three-base-Wieferich-alternative.md)已核为[R1360](results/R1360-original-equal-index-three-fixed-Wieferich-alternatives.md)(TW.1)的独立水平重证，非新的算术条件；两基只是旧θ₋₁、θ₂取逆并乘根单位。保留全文供R1882归一互核，真正未排分支仍按R1360继续。
 
 [R1882](results/R1882-original-horizontal-tame-symbols-and-oriented-Fermat-quotients.md)完整原三次CM虚单位配对化为真水平tame反迹，Lichtenbaum线性余类与全部p端点已付；原整数变差经原点留数精确补偿。正负参考是同域真共轭，分离三个必要零，留下指定固定代数输入费马商与真实半点和的联合非零；四c各自处理。
 
