@@ -174,9 +174,33 @@ def direction(F,grids,c,opt):
         ix=np.arange(len(grid.s));iu=np.zeros_like(ix);dk=grid.rows(D,ix,iu)[-1]
         extra=np.zeros((len(ix),5));extra[:,-1]=-1;A.extend(np.column_stack((-dk,extra)));b.extend(D['K'][:,0])
         A.extend(np.column_stack((dk,extra)));b.extend(B**2-D['K'][:,0])
+    rp,rj=metric_bernstein(F,c)
+    for vals,cols in zip(rp,rj):
+        # All five-degree Bernstein coefficients on each local span are affine in the shared clock.
+        block=np.zeros((len(vals),F.nc+5));block[:,F.nf:F.nc]=-cols
+        A.extend(block);b.extend(vals+2e-12)
     trust=np.r_[np.tile(opt['scalar_trust']/(1+(F.modes/4)**2),F.nr),np.full(F.nr,opt['radius_trust'])]
     A=np.array(A);A[:,:F.nc]*=trust
     res=linprog(np.r_[np.zeros(F.nc),1.,15.,2.5,2.2,2.],A_ub=A,b_ub=b,
         bounds=[(-1,1)]*F.nc+[(0,None)]*5,method='highs',options={'time_limit':opt['lp_seconds']})
     return (res.x[:F.nc]*trust if res.success else None),dict(success=bool(res.success),message=res.message,
         rows=len(b),columns=F.nc+5,epigraphs=res.x[-5:].tolist() if res.success else None,base=reports)
+
+
+def metric_bernstein(F,c):
+    edges=np.unique(np.r_[F.knots,np.linspace(0,F.L,65)])
+    center=np.column_stack([F.radius(edges,c,i) for i in range(3)])
+    deriv=np.stack([F.B(edges,nu=i) for i in range(3)],axis=1)
+    data=np.concatenate((center[:,:,None],deriv),axis=2);pieces=[]
+    for i,h in enumerate(np.diff(edges)):
+        a,b=data[i:i+2]
+        co=np.stack((a[0],a[0]+h*a[1]/5,a[0]+2*h*a[1]/5+h*h*a[2]/20,
+                     b[0]-2*h*b[1]/5+h*h*b[2]/20,b[0]-h*b[1]/5,b[0]))
+        # Avoid subtracting nearby endpoint values twice on an almost repeated rounded knot.
+        if h<F.L*1e-9:continue
+        acc=20*np.diff(co,n=2,axis=0)/h**2
+        for degree in (3,4):
+            acc=np.concatenate((acc[:1],np.stack([(j*acc[j-1]+(degree+1-j)*acc[j])/(degree+1) for j in range(1,degree+1)]),acc[-1:]))
+        pieces.append((co,-acc,F.opt['B']**2*co+acc))
+    groups=[np.vstack([v[j] for v in pieces]) for j in range(3)]
+    return [g[:,0] for g in groups],[g[:,1:] for g in groups]
