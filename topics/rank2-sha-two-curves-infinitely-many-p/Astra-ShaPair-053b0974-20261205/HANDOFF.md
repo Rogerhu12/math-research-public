@@ -28,7 +28,7 @@
 
 - [R1](results/R1-all-study-prime-support-of-original-radical-cycle.md) 已证明：在所有良惰辅助 $q$ 上，将同一个 $C_q$ 约化到去固定例外后的 $\operatorname{rad}((q-1)/2)$，每条符号线的阶素支撑**恰等于**原曲线零主部研究素数集，研究 $p$ 不限普通。其阶无界等价于固定 $J_0(32)$ 上一组明确挠点无限；此无界性未证，比题面有限性更强。
 - #86 R1（e1b840d4）及所用私 MT R88 已全文核读：全 $p^j$ 非零→原主部有限现在覆盖所有奇 $p$，有限集外辅助可用完整算术级数。停止重复更薄的筛族供应；普通分支原大小界继续保留。
-- 多辅助原整 Fitting 及 mixed 二次类完整稿已收到，准备独立登记。其新增是保留有限初等因子和阶界，不是首次给复合模弱消失。另核 supersingular 有限端是否也保留完整 base usual 商。
+- [R2](results/R2-original-squarefree-fitting.md) 已登记 ordinary 多辅助原整 Fitting 及 mixed 二次类。其新增是保留有限初等因子和阶界，不是首次给复合模弱消失。另核 supersingular 有限端是否也保留完整 base usual 商。
 - #84 R1 的带相位重建已读；该会 R2 及深层反向工作由该会负责。这里继续实际原类无限非零、跨 $p$ 阶增长或独立 usual 余秩上界。
 - 新文献高阶谱及真实旧形式对照正在登记；只用于明确原二进新向量信息的必要性，不把高阶扭非零充作低阶非零。
 
@@ -38,11 +38,13 @@
 
 当前稀疏工作树：/tmp/sha-pair-053b0974/math-research-public 与 /tmp/sha-pair-053b0974/math-research。初次工作盘满；随后 private full-index 发生内存中断、执行端重置。已重建 tree-filter/cone/sparse-index 浅部分副本，两库真实 pull 均恢复，未删除其他会话数据；API 读取不记成 pull。
 
-- public_read_commit: 854e28426a58abe23a49b4f887a23b6159d0d3fa
-- private_read_commit: 09548480b8efb6a49442485ced60122be6701ebb
+- public_read_commit: 2fb6d308460aedb6805b6ebc00d35e8205692bf6
+- private_read_commit: 3ec2d7b1fb4fe3fc5aa3a71f08eec6ab60bcd2fe
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - 上述实际 pull 后根/题 README 差异为空。执行端此后再次连续 502；按根规则8/17改用小文本集成顺推，API read commit: ed30a740e3352904cc440bacb30471de57ab66bd，根/题 blob 均未变，未把 API 读取记作实际 pull。恢复后先 pull --rebase；至少每小时继续重试并核规则，绝不 force。
 - 令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB；不提交可重算大数据。
 
+
+执行端再次恢复后已重建两份 tree-filter/cone 稀疏副本并真实 pull；公根/题面和私根 blob 与前次相同。R1 曾用 API 小文本顺推，现恢复终端 git。
