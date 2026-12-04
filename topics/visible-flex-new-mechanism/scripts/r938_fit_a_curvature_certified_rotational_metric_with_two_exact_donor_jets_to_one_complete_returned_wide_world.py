@@ -26,7 +26,7 @@ def read_metric(form,A,Q):
     a=(e+g)/2;d=np.hypot((e-g)/2,f);lo=a-d;hi=a+d
     err=np.maximum(hi-1,1-lo)
     k=np.unravel_index(int(np.argmax(err)),err.shape)
-    return dict(worst=float(err[k]),angular_and_radial_index=[int(s) for s in k],
+    return dict(worst=float(err[k]),radial_and_angular_index=[int(s) for s in k],
         lower_eigen=float(lo.min()),upper_eigen=float(hi.max()),rms=float(np.sqrt(np.mean((e-1)**2+2*f**2+(g-1)**2))))
 
 
@@ -115,26 +115,28 @@ def scalar_window(A,Qc,L,left,right,B,hard,pieces):
             h=[core.moments.old.split(v) for v in k]
             vals.extend(([q[t] for q in h] for t in range(2)))
         cells=vals
-    width=L/len(cells);TV=[];rows=[];length=ar(0)
+    width=L/len(cells);TV=[];TVlo=[];rows=[];length=ar(0)
     for k in cells:
         a,q,d,dd,da=map(core.moments.span,k)
         if not (a>0 and q>0):raise ValueError('Unresolved positive invariant')
         p=q.sqrt();pt=d/(2*p);K=-(2*a*q*dd-a*d*d-q*d*da)/(4*a*a*q*q)
         length+=width*a.sqrt();TV.append(width*abs(pt).upper())
-        rows.append((K,p,pt))
+        TVlo.append(abs(k[1][-1].sqrt()-k[1][0].sqrt()).lower());rows.append((K,p,pt))
     # The shoulder starts on a convex planar waist, P grows from one. The exact
     # positive Smyth disk has |mean(P ell)|=p*c/Pscale at the marked terminal ring.
     left_abs=ar(1)+B*(left[0]-1);right_abs=right
-    left_sum=ar(0);right_sum=sum(TV);excess=[]
+    left_sum=ar(0);right_sum=sum(TV);excess=[];upper=[]
     # Enclose the upper envelope at both ends of a cell. Subtracting an upper estimate
     # from a genuine lower bound yields a sound positive-excess obstruction only.
     for j,(K,p,_) in enumerate(rows):
         left_sum+=TV[j]
         cap=min((left_abs+B*left_sum).upper(),(right_abs+B*right_sum).upper())
+        caplo=min((left_abs+B*sum(TVlo[:j])).lower(),(right_abs+B*sum(TVlo[j+1:])).lower())
+        upper.append(core.moments.old.upper(p.upper()*max(ar(0),K.upper())-B*caplo))
         if K>0:excess.append(core.moments.old.lower(p*K-B*cap))
         right_sum=sum(TV[j+1:])
     return dict(whole_length=rim_bounds(length),total_variation_upper=core.moments.old.upper(sum(TV)),
-        greatest_lower_positive_mean_violation=max(excess,default=None),hard_registered_max_chord_upper=hard,
+        greatest_lower_positive_mean_violation=max(excess,default=None),whole_positive_mean_envelope_excess_upper=max(upper),hard_registered_max_chord_upper=hard,
         registered_length_room_lower=core.moments.old.lower(length-ar(F(hard))))
 
 
@@ -142,11 +144,7 @@ def rim_bounds(v):return core.rim.bounds(v)
 
 
 def boundary_distance(z):
-    C=z['original_right'][0]-z['original_left'][0]
-    # Subtraction must be exact for both original arrays. The value above is only
-    # used to select the angular grid size. Roots of unity and all sums below use Arb.
-    n=len(C);grid=128
-    diff=[]
+    grid=128;diff=[]
     for row1,row0 in zip(z['original_right'][0],z['original_left'][0],strict=True):
         diff.append([(ar(F(float(x.real)))-ar(F(float(y.real))),ar(F(float(x.imag)))-ar(F(float(y.imag)))) for x,y in zip(row1,row0,strict=True)])
     dd=sum(m*m*sum(abs(a)+abs(b) for a,b in row) for m,row in enumerate(diff))
