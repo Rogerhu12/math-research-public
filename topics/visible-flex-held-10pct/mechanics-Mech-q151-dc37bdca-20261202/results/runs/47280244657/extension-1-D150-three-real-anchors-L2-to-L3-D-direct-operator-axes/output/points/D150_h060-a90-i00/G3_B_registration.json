@@ -1,0 +1,10 @@
+{
+  "observables": {
+    "B_alignment_rotation_det": 0.9999999999999997,
+    "B_registered_rms_mm": 2.9792178038780732,
+    "B_registration_area_A_mm2": 58681.81785645395,
+    "B_rms_roundoff_scale_mm": 9.09628950529249e-06,
+    "B_unregistered_rms_mm": 2.979217803878068
+  },
+  "x_sha256": "499a6ab7b277734923c1fd1efd511fe0fdc18a07bb39d4b2bce2358abf4baf34"
+}
