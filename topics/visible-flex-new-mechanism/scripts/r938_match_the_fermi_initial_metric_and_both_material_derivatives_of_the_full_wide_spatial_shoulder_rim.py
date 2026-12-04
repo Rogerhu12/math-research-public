@@ -12,7 +12,7 @@ def cutoff(width,t):
     a=Polynomial([0.,1.]);primitive=(a**6*(1-a)**6).integ();primitive/=primitive(1.)
     x=np.asarray(t);w=2/width;v=np.maximum(0.,np.minimum(1.,w*x-1))
     active=(x>width/2)&(x<width)
-    return [1-primitive(v),np.where(active,-w*primitive.deriv()(v),0.),
+    return [np.where(x<=width/2,1.,np.where(x>=width,0.,1-primitive(v))),np.where(active,-w*primitive.deriv()(v),0.),
             np.where(active,-w*w*primitive.deriv(2)(v),0.)]
 
 
