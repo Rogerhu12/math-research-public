@@ -15,3 +15,5 @@
 - [R7](results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md)（已证明，中间结果）：用固定模曲线的各向异性切向，在同一高斯 CM 点计算完整 Siegel Hecke 变换的特征零值。含真实首标量的正有理范数在 $Q$ 处为原 $\mathcal B_Q^{m[F:\mathbf Q]}$，其中 $m,F$ 固定。原完整剩余类的无限非零未证。
 
 - [R8](results/R8-full-spherical-siegel-norm-on-the-borcherds-input.md)（已证明，中间结果）：完整Siegel球面范数在Borcherds输入上恰为 $Q^3T(Q^2)^*+(Q^2+Q)$；去两轴幂后给真正半整数Hecke输入。全五维邻格逐向量计重，兼容射线的cusp比例仅固定及Q阶根单位。原变化CM值非零仍缺。
+
+- [R9](results/R9-fixed-weight-one-theta-coefficients-of-the-original-219-product.md)（已证明，中间结果）：原完整219乘积等于固定权一二元theta系数加权的整数乘积，所有原邻点、dyadic颜色和本原条件逐项对应；公式保留全部奇幂剩余类。实际乘积的水平非消失仍缺。
