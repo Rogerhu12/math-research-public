@@ -114,6 +114,7 @@ class Profiles:
         for j in range(2):
             w=I[0 if j==0 else 2,inside];m=(w.max(axis=1)+w.min(axis=1))/2
             data.append(1/m if j==0 else np.sqrt(m))
+        self.initial_lp=[]
         for k in (0,1,0):
             A,b,eq,beq=self.polytope(k,v);n=self.size;nsite=len(M);z=np.zeros((len(A),nsite))
             sc=np.tile([.0003,.00015,.00002],self.n);add=np.diag(sc)
@@ -123,6 +124,7 @@ class Profiles:
             rhs=np.r_[b,data[k],-data[k],sc*v[k],-sc*v[k]]
             lp=linprog(np.r_[np.zeros(n),np.ones(nsite),np.ones(n)],A_ub=T,b_ub=rhs,A_eq=np.pad(eq,((0,0),(0,nsite+n))),b_eq=beq,
                        bounds=[(None,None)]*n+[(0,None)]*(nsite+n),method='highs')
+            self.initial_lp.append(dict(coefficient=k,status=int(lp.status)))
             if lp.success:v[k]=lp.x[:n];v[k,:3],v[k,-3:]=self.terminal[k]
         return v
     def update(self,k,v,t,I,steps):
@@ -142,24 +144,27 @@ class Profiles:
             low=np.max((E+F**2/right)/top,axis=1);high=np.min((E-F**2/left)/bot,axis=1)
             if min(high)<=0 or min(low)<=0 or max(low-high)>0:return None
             return 1/high,1/low
+        lp_calls=0
         def solve(eps):
+            nonlocal lp_calls
             bd=box(eps)
             if bd is None:return None
             # Penalize actual change of all three nodal data and thereby choose a definite feasible point.
             low,high=bd;n=self.size;sc=np.tile([1.,.11,.008],self.n)
             R=np.block([[A,np.zeros((len(A),n))],[np.diag(sc),-np.eye(n)],[-np.diag(sc),-np.eye(n)]])
             b=np.r_[b0,high,-low,sc*v[k],-sc*v[k]]
+            lp_calls+=1
             lp=linprog(np.r_[np.zeros(n),np.ones(n)],A_ub=R,b_ub=b,A_eq=np.pad(eq,((0,0),(0,n))),b_eq=eqb,
                        bounds=[(None,None)]*n+[(0,None)]*n,method='highs')
             return lp.x[:n] if lp.success else None
         a,b=0.,.985;win=solve(b);calls=1
-        if win is None:return v,dict(fitted=False,feasibility_calls=calls)
+        if win is None:return v,dict(fitted=False,feasibility_calls=calls,linear_programs=lp_calls)
         for _ in range(steps):
             mid=(a+b)/2;z=solve(mid);calls+=1
             if z is None:a=mid
             else:b=mid;win=z
         new=v.copy();new[k]=win;new[k,:3],new[k,-3:]=self.terminal[k]
-        return new,dict(fitted=True,epsilon_work=float(b),feasibility_calls=calls)
+        return new,dict(fitted=True,epsilon_work=float(b),feasibility_calls=calls,linear_programs=lp_calls)
     def certify(self,v):
         proof=[];minimumP=1e6;minimumA=1e6;small=1e8;cert=True
         for i in range(self.n-1):
