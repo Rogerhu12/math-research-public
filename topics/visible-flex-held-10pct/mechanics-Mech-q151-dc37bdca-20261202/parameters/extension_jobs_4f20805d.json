@@ -1,10 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the primary H020 compliant-finger 295-degree fine-space calculation from its actual last G5 iterate and saved reference matrices. Use source-gradient L-BFGS descent with the original physical line search and gates, retaining a current-tangent fallback only when needed. Repair only the failed W1 read-only locator path expression; the completed three wide-shoulder field comparisons are received without repeating them. No ordinary history point is promoted to a stable state without its required evidence.",
+  "purpose": "Continue the four actual run-109 canonical phase histories after registering the unchanged source-section dependency needed by the fixed-geometry cache. Reuse all saved target references, accepted points, unfinished states and source accumulations. Change only the starting guess for an unstarted control to the measured-amplitude material increment; retain the original physical parameters, controls, corrector and acceptance thresholds. Preserve the older guess whenever its source accumulation already started, even before a point progress file exists.",
   "jobs": [
     {
-      "name": "contact-H020-soft-out295-true-phase-K20-last-G5-gradient-continuation",
-      "script": "contact_H020_true_radial_K20_G5_gradient_continue_4f20805d.py",
+      "name": "H020-actual-phase-history-saved-prefix-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,24 +13,20 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
-        "--plan-sha256",
-        "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+        "parameters/amplitude_H020_archived_increment_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "7afdbb58187b2cdb2684819a420fc6eca7c23c120d9e0cfbdd0ef5affeac88f1",
         "--minutes",
         "270",
-        "--kernel-cache-mib",
-        "8500",
-        "--tile-rings",
-        "4",
-        "--source-checkpoint",
-        "{task}/parameters/contact_H020_true_K20_accepted_G5_295_resume_4f20805d.json",
-        "--source-checkpoint-sha256",
-        "f61283bc163d8882e8d791f8f55965a36ae3f006359079855c241b45dd25361c"
+        "--max-steps",
+        "65",
+        "--resume",
+        "47335232192/1/H020-archived-frame-control-replay-resume-step5/15842325582/fdf5b8ed110e03adcc10b890778712468855fd4a93b19239afe5402a4ebdc9d7"
       ]
     },
     {
-      "name": "H010-phase5-K57-W1-material-redistribution-original-grid-path",
-      "script": "amplitude_H010_W1_measured_meridian_grid_path_4f20805d.py",
+      "name": "D150-actual-phase-history-saved-prefix-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -39,11 +35,59 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_W1_measured_meridian_grid_path_4f20805d.json",
+        "parameters/amplitude_D150_archived_increment_cached_history_step5_4f20805d.json",
         "--plan-sha",
-        "a7397a98c2bd814a57137db6d462d550aed84a022a795140f97539a0f3d45dd6",
+        "74caeec7f74cb37ee834fbf9251bdfe1aadab12aeca8ac3830564c1ad872da12",
         "--minutes",
-        "260"
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47335232192/1/D150-archived-frame-control-replay-resume-step5/15840047938/16116e058dd712d3c0efb9b0d418858b359f7704757118e7100c9e3829cdfb95"
+      ]
+    },
+    {
+      "name": "H080-actual-phase-history-saved-prefix-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H080_archived_increment_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "6587d2adbcf23c728a0687e83308a7edd10b5b36e1da9f8d638f82721f23dcfa",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47335232192/1/H080-archived-frame-control-replay-resume-step5/15841936953/cc440c23722d5ebee81e469d4298a06ec6b877e389f05a1b53e4be72e2428161"
+      ]
+    },
+    {
+      "name": "H010-actual-phase-history-saved-prefix-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_archived_increment_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "1cd25dcb3b29c7f4bdb3db5042a5e6a5713664c198d04bbd6e00df995f5e254f",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47335232192/1/H010-archived-frame-control-replay-resume-step5/15841852324/f087c7b14b8eef6f863fa50b16196c0637089451575ec69cc5ef06afa9f93a72"
       ]
     }
   ]

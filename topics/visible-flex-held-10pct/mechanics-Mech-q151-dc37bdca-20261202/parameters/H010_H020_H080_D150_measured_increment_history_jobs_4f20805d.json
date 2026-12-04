@@ -1,0 +1,92 @@
+{
+  "jobs": [
+    {
+      "name": "H020-actual-phase-history-saved-prefix-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_archived_increment_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "7afdbb58187b2cdb2684819a420fc6eca7c23c120d9e0cfbdd0ef5affeac88f1",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47335232192/1/H020-archived-frame-control-replay-resume-step5/15842325582/fdf5b8ed110e03adcc10b890778712468855fd4a93b19239afe5402a4ebdc9d7"
+      ]
+    },
+    {
+      "name": "D150-actual-phase-history-saved-prefix-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_archived_increment_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "74caeec7f74cb37ee834fbf9251bdfe1aadab12aeca8ac3830564c1ad872da12",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47335232192/1/D150-archived-frame-control-replay-resume-step5/15840047938/16116e058dd712d3c0efb9b0d418858b359f7704757118e7100c9e3829cdfb95"
+      ]
+    },
+    {
+      "name": "H080-actual-phase-history-saved-prefix-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H080_archived_increment_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "6587d2adbcf23c728a0687e83308a7edd10b5b36e1da9f8d638f82721f23dcfa",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47335232192/1/H080-archived-frame-control-replay-resume-step5/15841936953/cc440c23722d5ebee81e469d4298a06ec6b877e389f05a1b53e4be72e2428161"
+      ]
+    },
+    {
+      "name": "H010-actual-phase-history-saved-prefix-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_archived_increment_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "1cd25dcb3b29c7f4bdb3db5042a5e6a5713664c198d04bbd6e00df995f5e254f",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47335232192/1/H010-archived-frame-control-replay-resume-step5/15841852324/f087c7b14b8eef6f863fa50b16196c0637089451575ec69cc5ef06afa9f93a72"
+      ]
+    }
+  ]
+}

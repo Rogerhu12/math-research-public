@@ -1,0 +1,41 @@
+{
+  "schema": "q151-four-actual-restored-history-starts-v1",
+  "run": "47335232192",
+  "attempt": 1,
+  "source_commit": "1c3f3878ab82ae2acce3fdc97b88a2cac0544d73",
+  "entry_sha256": "96b82e6ac1335cae666444b00cae7e4a0f9a841ea57b76542b872a659812698f",
+  "cases": [
+    {
+      "case": "D150-archived-frame-control-replay-resume-step5",
+      "run_manifest_bytes": 22263,
+      "run_manifest_sha256": "6457ff1f0799a9195d746ecd7d62d58b9523dcf7e3aaf7f2737aa3758b6adfe8",
+      "artifact_id": 15840047938,
+      "artifact_bytes": 412430543,
+      "artifact_sha256": "16116e058dd712d3c0efb9b0d418858b359f7704757118e7100c9e3829cdfb95"
+    },
+    {
+      "case": "H010-archived-frame-control-replay-resume-step5",
+      "run_manifest_bytes": 17741,
+      "run_manifest_sha256": "3dc1a8841bbf1d34367c7a2f868e7ed2c55c4ccc8e52f545d753a976b74a8d33",
+      "artifact_id": 15841852324,
+      "artifact_bytes": 413181771,
+      "artifact_sha256": "f087c7b14b8eef6f863fa50b16196c0637089451575ec69cc5ef06afa9f93a72"
+    },
+    {
+      "case": "H020-archived-frame-control-replay-resume-step5",
+      "run_manifest_bytes": 19259,
+      "run_manifest_sha256": "50c4d55573b40560161f46cd9c8af1d5f0a2dab9547121f7e76aee47e5fb1d3d",
+      "artifact_id": 15842325582,
+      "artifact_bytes": 412939856,
+      "artifact_sha256": "fdf5b8ed110e03adcc10b890778712468855fd4a93b19239afe5402a4ebdc9d7"
+    },
+    {
+      "case": "H080-archived-frame-control-replay-resume-step5",
+      "run_manifest_bytes": 9156,
+      "run_manifest_sha256": "ae3cbcb54c89653ea6ad9bab98f86910d8479bc1c945be363a63e49bad22f796",
+      "artifact_id": 15841936953,
+      "artifact_bytes": 354559107,
+      "artifact_sha256": "cc440c23722d5ebee81e469d4298a06ec6b877e389f05a1b53e4be72e2428161"
+    }
+  ]
+}
