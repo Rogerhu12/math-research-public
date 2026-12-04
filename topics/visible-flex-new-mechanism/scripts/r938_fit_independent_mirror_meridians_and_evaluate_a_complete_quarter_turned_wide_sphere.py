@@ -138,6 +138,20 @@ def main():
         doc['hard_positive_replay_difference']=rimcheck.tolist()
         if rimcheck.max()>3.e-11:raise ValueError('Incorrect unrotated positive donor')
         H0=parent.prof.HardData(zm,op)
+        op=op.copy()
+        fixed_ports=[axes.physical_port(u,left),axes.physical_port(u,axes.reoriented(right,True))]
+        endpoint_peak=max(abs(v[key]) for group in fixed_ports for v in group for key in ('f','ell'))
+        physical_limit=1/op['r'];nominal=op['b']
+        doc.update(physical_left=fixed_ports[0],physical_right_rotated=fixed_ports[1],
+            hard_mirror_budget=dict(maximum_abs_meridional_or_parallel=endpoint_peak,initial_working_budget=nominal,
+                target_curvature_bound=physical_limit,endpoint_Gauss_product_mismatch=[
+                abs(v['f']*v['ell']+E[i*3+2]/E[i*3]) for i,g in enumerate(fixed_ports) for v in g]))
+        if endpoint_peak>physical_limit+1.e-10:
+            doc.update(status='the reported finite endpoint curvatures exceed the requested mirror budget before any new fit',
+                       scope='This compares the four registered finite hard jets, conditioned on their supplied position and tangent data.')
+            save();return
+        op['b']=nominal if endpoint_peak<=nominal else min(physical_limit,max(3.27,endpoint_peak+1.e-5))
+        doc['hard_mirror_budget']['selected_working_budget']=op['b'];save()
         M=axes.Axes(u,left,right,E,op,True,op['work_order']);w,rows=M.fit(op)
         doc.update(physical_left=M.A,physical_right_rotated=M.C,turn_fit=rows,old_registered_state=prior['parent_state'])
         save()
@@ -155,7 +169,7 @@ def main():
         doc['complete']=[];save()
         for j,grid in enumerate(op['layouts']):
             doc['complete'].append(full(op,M,cert,w,W,pt,pu,P,zm,H0,grid,out,j));save()
-        doc['scope']='One fixed finite Cartesian map on the bridge, two complete rigidly transformed polar disks, and the previously registered negative shoulders. The two independent full angular reads include curvature, signed witnesses, a fixed radius and all observed ordered phases. The rational radius test concerns frozen dyadic endpoint jets. Exact analytic donor matching, the whole circle metric, inter-grid curvature, and global reach still require proof. The axis graph is passed through a two-ended physical Hermite collar and radial bound before assessment.'
+        doc['scope']='One fixed finite Cartesian map on the bridge, two complete rigidly transformed polar disks, and the previously registered negative shoulders. The finite middle clamps one Fourier representation of X,X_s,X_ss at each rim; other independently stored angular derivatives are compared separately and any measured mismatch remains. The two independent full angular reads include curvature, signed witnesses, a fixed radius and all observed ordered phases. The rational radius test concerns frozen dyadic endpoint jets. Exact analytic donor matching, the whole circle metric, inter-grid curvature, and global reach still require proof. The axis graph is passed through a two-ended physical Hermite collar and radial bound before assessment.'
         doc['status']='complete';save()
     except Exception as e:
         doc.update(status='partial',exception=repr(e),traceback=traceback.format_exc());save();raise
