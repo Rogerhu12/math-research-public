@@ -1,0 +1,34 @@
+{
+  "degree": 0,
+  "parent": {
+    "member": "points/H150_h080-a0-i23/states/91b1e5ffb1ef78fe8c4b87cb417c4078cb37aaaca2bc5f6e9af716ae488fa813.npz",
+    "x_sha256": "91b1e5ffb1ef78fe8c4b87cb417c4078cb37aaaca2bc5f6e9af716ae488fa813",
+    "npz_sha256": "b2eea80caa0b666ce9523e6ce64cfd30b775c3ac73644612c333c622bf70a6f3",
+    "iteration": 31
+  },
+  "projected_seed_sha256": "951c9121d0d97e193a05c7109a91d78742091de1bf76d0b80f33d632940d975d",
+  "corrected": {
+    "member": "points/a0/states/cc6fa88372efd822bce284a451373ba6b4b24342606683b6764fce23a22a8b34.npz",
+    "x_sha256": "cc6fa88372efd822bce284a451373ba6b4b24342606683b6764fce23a22a8b34",
+    "npz_sha256": "75d551b9b4a53f860d985bf75cdad45d677fe22403e83be6eef568d12e2638e5",
+    "iteration": 39
+  },
+  "actual_state_storage_contract": "baaebab15693a18e4ff8070208867671de4f0690de13000474e6100ba89aa5ae",
+  "actual_state_producer": "current signed run artifact",
+  "source_G3_status": "G3_assessed",
+  "source_G3_steps": 39,
+  "canonical_corrector": "continued from actual i23",
+  "G3_valid": true,
+  "native_predictor_to_common": {
+    "RMS_mm": 0.06012638634938941,
+    "direct_RMS_mm": 0.06012638634938887,
+    "area_A_mm2": 85842.52359730861,
+    "max_direct_mm": 0.12678237212128324
+  },
+  "actual_i23_native_to_common": {
+    "RMS_mm": 0.14664407989073422,
+    "direct_RMS_mm": 0.14664407989073897,
+    "area_A_mm2": 85842.52359730861,
+    "max_direct_mm": 0.37776190413832267
+  }
+}

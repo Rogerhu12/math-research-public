@@ -1,0 +1,26 @@
+{
+  "registered_manifests": {
+    "H150_h080-a0-i23": "f46d7f34b98999b157756fd65e56533f63b2753cd4d567dcb1bcdb3c4bb4544f",
+    "H150_h080-a30-i23": "f46d7f34b98999b157756fd65e56533f63b2753cd4d567dcb1bcdb3c4bb4544f",
+    "H150_h080-a45-i23": "f46d7f34b98999b157756fd65e56533f63b2753cd4d567dcb1bcdb3c4bb4544f",
+    "H150_h080-a60-i23": "69b89499f6ddfb3021fd1f4143a7eac0900551ad85ca81cda1473056adf9f352",
+    "H150_h080-a90-i23": "69b89499f6ddfb3021fd1f4143a7eac0900551ad85ca81cda1473056adf9f352"
+  },
+  "actual_producers": [
+    {
+      "producer": "47249054908/1/H150-h080-a0-a30-a45-actual-i09-to23/15826611657/bc253455ed335be73d7f637fad4baf08e057b046b6020d3a1aeeaa1d47f4a286",
+      "manifest_bytes": 196944,
+      "manifest_git_blob_sha1": "8b909207daeb0136c63c209abbe6991d15bdb30c",
+      "summary_sha256": "d91c8e425f526611548d8ede180f4da862744b97d23edd499087c1626d4f43cb",
+      "source_sha": "2f45b77623717a012cc04a8915b900b34f934b1b"
+    },
+    {
+      "producer": "47249054908/1/H150-h080-a60-a90-actual-i09-to23/15823978901/f4db2566d9904ef2c2560b7f662f0893c2e6fed55aa49f0e5c33c201af87e85e",
+      "manifest_bytes": 132194,
+      "manifest_git_blob_sha1": "857da1854d8db88c3b61f947411035408e2f554c",
+      "summary_sha256": "fd368ef5273896cb7ab9d7aa0f7de438a35d3d851cec0fa341e6cd2c460c1fc7",
+      "source_sha": "2f45b77623717a012cc04a8915b900b34f934b1b"
+    }
+  ],
+  "original_worker_sha256": "fa17f7a256527c5cb86231c9b89f5ba4fa2c498b6a24a7048325b4f49fa8ba75"
+}
