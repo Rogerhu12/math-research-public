@@ -1,0 +1,18 @@
+{
+  "source": "47249054908/1/H150-h040-a0-a30-a45-actual-i09-to23/15810607008/c75658af182cd55c622420ae16b3339a25412b886978a074776df31ac4ac1ebf",
+  "job": 144759784851,
+  "archive_bytes": 5111618,
+  "manifest_bytes": 196922,
+  "manifest_git_blob_sha1": "b1cdca62f913428c48c774d0e7eea94fad19d275",
+  "folder": "results/runs/47249054908/extension-1-H150-h040-a0-a30-a45-actual-i09-to23/output",
+  "summary_sha256": "423b3f73d90e5be76de68bfb33eba6733c5d57649009182294730667951bf1b1",
+  "angles": [
+    0,
+    30,
+    45
+  ],
+  "indices": [
+    9,
+    23
+  ]
+}
