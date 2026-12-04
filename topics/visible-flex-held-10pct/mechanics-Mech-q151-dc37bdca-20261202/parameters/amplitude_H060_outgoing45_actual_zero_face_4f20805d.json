@@ -1,0 +1,47 @@
+{
+  "schema": "q151-H060-outgoing45-one-sided-event",
+  "degree": 45,
+  "h_mm": 0.6,
+  "stationarity_gate": 0.00002,
+  "spectral_sign_gate": 1e-7,
+  "original_history_plan": [
+    "parameters/amplitude_H060_actual_canonical_F5_history_step5_4f20805d.json",
+    "49510ef671aed6b9d28b7ea6bc2536d28fd287043aac6abae3bd87ccc848e2e7"
+  ],
+  "archived_frame": [
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+  ],
+  "operators": {
+    "amplitude_H060_zero_face_event_tangent_4f20805d.py": "210144cabf1707b131b04fb058dca9e88008895007f8d3791c66843eaa929045",
+    "amplitude_canonical_first5_complete_phase_tangent_4f20805d.py": "153d4d97cb52db24172ef53d0044c55976a7ec79d876d692dd9ca6d5e3a4be66",
+    "amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "amplitude_saved_section_coordinates_4f20805d.py": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "amplitude_source_section_4f20805d.py": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542"
+  },
+  "stopped": {
+    "producer": "47317152853/1/H060-restored-native-grid-cached-actual-step5-prefix-resume/15845726374/6bf010675dc1d72cdf6ba956ffd9a7913472706ceec2484c61f5ea928e73b402",
+    "manifest_sha256": "a3de7b0c2c8925178da4f990561fe7ca7f45a65ac7a6a844de6ca4dcf51d2742",
+    "producer_revision": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
+    "underlying_entry_sha256": "1ba5e020bc3f898393c36f7ace0b9d467f25fd60c604bd3be562cd8ba2342fa0",
+    "document": "points/cycle_009/point_result.json",
+    "progress": "points/cycle_009/progress.json",
+    "prior": "points/cycle_008/point_result.json",
+    "x_sha256": "83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96",
+    "signed_inputs": {
+      "points/cycle_009/point_result.json": "3bb272d4c61a639329aeefb2e0d70e8de84ba8292809b884320457af2ed56d69",
+      "points/cycle_009/progress.json": "fd623d6d3ff01110def11c49b282759b1f22511545dcaa14c2edc07ec01c4493",
+      "points/cycle_008/point_result.json": "57c9b5c9e7b1e9fffd5a82536e35b2a8b6e8c99944420a44f2b6bf0f4631e691",
+      "points/cycle_009/states/83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96.npz": "1b79dd070ca32579f0bb04e9d14622a043fcebf7d9fdcf493504dc524dd58cb4",
+      "points/cycle_009/states/83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96-witness.npz": "26f87d466ea216629c46318c246b7132dc9314e35b3ac44135f51048dd6234b6"
+    }
+  }
+}
