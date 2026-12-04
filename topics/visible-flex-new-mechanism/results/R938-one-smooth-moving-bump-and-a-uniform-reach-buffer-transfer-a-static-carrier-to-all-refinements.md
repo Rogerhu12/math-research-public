@@ -51,3 +51,44 @@ All far pairs therefore pass the radius $r$ for one sufficiently small nonzero m
 This proves uniform marking stability without requiring compactness of the second derivatives on the unknown outer annuli. It still needs the uniform unmarked reach reserve $r_1-r>0$ or a separately proved clearance on all affected pairs. In particular for diameter at most $2.42$ the protected pieces have only local $.25$ certificates; an entire carrier with a uniform reach reserve above $.242$ would suffice. A closure using one approximate spatial shoulder array pays its difference from the exact target on that shoulder as well. Reusing the array forever does not make a nonzero error converge to zero.
 
 For a numerical delivery, select a single unmarked $g$, a single material parametrization, the fixed patch and the final $g_*$. At each refinement save an evaluable whole static position, certify or estimate the static relative metric error, the entire unmarked tube and the mark's uniform budget. Use the same formula $Y_{j,t}$ to produce several different material meshes and report the spatial derivative and interpolation errors, including at both poles and all joins. A mesh file is a sampling of this $C^2$ map; its flat faces do not themselves carry the smooth normal-tube certificate. A finite error plateau or a weak limit with only $C^{1,1}$ regularity still leaves a gap to an exact $C^2$ realization.
+
+## A reproducible positive height and a geometric lower bound for the image displacement
+
+The unmarked carrier is still required. The following choice makes the amount of marking depend explicitly on its **actual** reach reserve. For the registered shoulder above use $r_1>r\ge .2$ and the displaced waist point $x_0$ already chosen. Write $e_0$ for its outward unit normal and $a_0=2^{-12}$ for a world support radius. At every phase the fixed-chart rectangle $|s|<.001,\ |u-u_0|<.002$ around that point lies in the rigidly swept patch. Indeed its turning-angle cost, including the two sweep endpoints, is bounded by
+$$
+ .001+\pi/36+.002/9+.001(.46)/\sqrt{1-(9.94\cdot .042)^2}<.09 .
+$$
+This uses the proved characteristic speed on the true shoulder, in both reflected halves. Leaving this rectangle from its center costs at least $\min(.001,.002R)=.001$ in intrinsic length because $p\ge R$. The reach–distance bound therefore excludes every other part of the surface from the world ball $B(x_0,a_0)$, uniformly at all phases and levels. Within the ball the outward normal has dot product greater than $.99$ with $e_0$: its angle changes by at most the short intrinsic distance divided by $r_1$.
+
+Use the following fixed smooth ambient displacement as the marking of the material disk. Transport both its center and its vector rigidly:
+$$
+ F(y)=y+\mu e_0\psi\!\left(|y-x_0|^2/a_0^2\right),\qquad
+ \psi(z)=\begin{cases}\exp(1-1/(1-z)),&z<1,\\0,&z\ge1.\end{cases}
+$$
+For $0\le z<1$, maximizing powers of $1/(1-z)$ times the exponential gives $|\psi'|<1.48$, $|\psi''|<21$. Consequently $F$ has Lipschitz constant at most $1+\ell$, lower Lipschitz constant at least $1-\ell$, and second derivative bounded by $100\mu/a_0^2$, where $\ell=3\mu/a_0$. At $x$ the new normal is perpendicular to $DF_x(T_xS)$. Taylor expansion of $F(y)-F(x)$ and the original ordered normal-ball inequality bound the **full** new inverse reach by
+$$
+ \frac{(1+\ell)/r_1+100\mu/a_0^2}{(1-\ell)^2}.
+$$
+In particular the single positive world height
+$$
+ \mu=\min\!\left\{\frac{a_0}{12},
+ \frac{1/r-1/r_1}{2[100/a_0^2+(3/a_0)(1/r_1+2/r)]}\right\}
+$$
+preserves reach at least $r$ for every level and phase. The estimate uses $2|\operatorname{proj}_{N_x} D_0|\le |D_0|^2/r_1$ for the original chord $D_0$ and a global second-order Taylor remainder for $F$. It puts no derivative bound on the second form of the exterior annulus. On the common material disk this is a fixed smooth patch replacement, so its induced metric is used in $g_*$ just as in the first section.
+
+This deformation adds a body of positive volume $v$. During the interpolation from zero to $\mu$ its velocity is outward wherever the cutoff is positive. Its flux at the moving surface, pulled back to the original area, equals $\psi\, e_0\cdot N$: the cofactor of the rank-one derivative change preserves this dot product. In physical waist coordinates $(s,R(u-u_0))$ a disk of radius $a_0/4$ has surface area at least $\pi a_0^2/16$ and lies within world distance $a_0/2$ of $x_0$, since $1\le p/R<2$. It follows that
+$$
+ v\ \ge\ .99\,e^{-1/3}\,\mu\,\pi a_0^2/16 .
+$$
+The lump lies in $B(x_0,a_0+\mu)$. The gradient of the affine function $|A_Ty|^2-|y|^2$ has norm $4|b|\sin(\Delta/2)<4$, using $|b|\le a+1.114<9.22$ for the original circular radius $a=R\varrho$. Thus the absolute difference at its centroid is greater than $.007$. The endpoint volume-moment difference obeys
+$$
+ |\Delta J|>.007\,vV/(v+V),
+$$
+where $V$ is the unmarked enclosed volume. An inward rolling ball also gives the simple bound $V\ge (4\pi/3)(3r_1/4)^3$.
+
+Finally let $A$ bound the surface area at the initial marked phase, and let $D$ be the diameter shared by the two marked endpoints. If a rigid registration of their boundaries has Hausdorff error $h<r/4$, the second boundary lies in the closed $h$-tube of the first. The portions of the original interior and exterior further than $h$ from the boundary are each connected. To join points in either deep component, start with a path on that side and push its shallow part along the unique normal to a level between $h$ and the lesser of the two endpoint depths and $r$. The exterior deep component is outside the second body. If its interior deep component were also outside, the whole second bounded body would be in the closed tube. It contains a ball of radius $3r/4$. From that ball's center in the tube, move along the same nearest normal on the same side to depth $r/2$. This costs at most $r/2$ and leaves the tube, a contradiction. The symmetric difference of the bodies therefore lies in the tube and has volume at most $2h(1+h/r)^2 A$ by the normal-coordinate Jacobian. The joint convex hull has diameter at most $D+h$, since each boundary is within $h$ of the other. Each volume centroid lies in that hull. Testing each body's minimizing center in the other body's central moment gives
+$$
+ \boxed{\ \delta_{\rm E}\ \ge\
+ \min\!\left\{\frac r4,\ \frac{8|\Delta J|}{25 A(D+r/4)^2}\right\}. \ }
+$$
+The endpoint supplies a lower bound for the maximum over time. For an exact marked solution its area is the area of $g_*$. Both displaced surfaces also lie within $\mu$ of the unmarked surface, so $2\mu$ is an upper bound on their unregistered Hausdorff distance. The explicit height is deliberately small. Reporting the certified lower bound and increasing the support and height under the actual complete tube check remain different tasks; a tiny nonzero lower bound does not establish a visibly large change of the unlabelled image.
