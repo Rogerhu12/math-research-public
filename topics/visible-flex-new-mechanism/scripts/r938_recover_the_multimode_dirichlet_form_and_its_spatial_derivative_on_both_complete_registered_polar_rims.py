@@ -56,6 +56,8 @@ class BoundaryForms:
                 np.einsum('ni,nj->nij',b,dt).reshape(len(x),-1)]
         n=self.G[0].shape[1]
         self.ii=np.arange(n)[nang:-nang]
+        self.capacity_basis=np.einsum("ni,nj->nij",b,t).reshape(len(x),-1)[:,self.ii]
+        self.capacity_lift=x.copy()
         self.full=np.arange(1,n)
         self.order=trace_order;self.count=1+4*trace_order
         traces=[x];dx=[np.ones_like(x)];du=[np.zeros_like(x)]
@@ -86,14 +88,16 @@ class BoundaryForms:
         H=X.T@((self.mass*A[:,0,0])[:,None]*X+(self.mass*A[:,0,1])[:,None]*Y)
         H+=Y.T@((self.mass*A[:,1,0])[:,None]*X+(self.mass*A[:,1,1])[:,None]*Y)
         H=.5*(H+H.T);n=self.G[0].shape[1];li=np.arange(n,H.shape[0])
-        h=cho_solve(cho_factor(H[np.ix_(self.ii,self.ii)],lower=True),-H[np.ix_(self.ii,li)])
+        factor=cho_factor(H[np.ix_(self.ii,self.ii)],lower=True)
+        h=cho_solve(factor,-H[np.ix_(self.ii,li)])
         s=cho_solve(cho_factor(H[np.ix_(self.full,self.full)],lower=True),self.B[self.full])
         hi=H[np.ix_(li,li)]+H[np.ix_(li,self.ii)]@h
         lo=self.B[self.full].T@s
         gradH=np.stack([v[:,self.ii]@h+w for v,w in zip(self.G,self.lift)],axis=1)
         gradL=np.stack([v[:,self.full]@s for v in self.G],axis=1)
         return dict(high=(hi+hi.T)/2,low=(lo+lo.T)/2,gradient_high=gradH,gradient_low=gradL,
-                    tangent=T,inverse=inv,measure=self.mass*area)
+                    tangent=T,inverse=inv,measure=self.mass*area,capacity_trial=self.capacity_lift+self.capacity_basis@h[:,0],
+                    stiffness_factor=factor)
 
     def reference(self,T,delta):
         if T<=0:raise ValueError('Nonpositive conformal cylinder modulus')
@@ -189,3 +193,79 @@ class BoundaryForms:
         vals.append(np.sqrt(ratio)-1)
         stresses.append((-stress(vl)-ratio*stress(vh))/(2*np.sqrt(ratio)))
         return np.asarray(vals),np.stack(stresses)
+
+
+def capacity_tests(value):
+    value=np.asarray(value)
+    a=np.pi*np.arange(1,5)
+    clipped=np.clip(value,0.,1.)
+    theta=clipped[:,None]*a
+    tests=(np.cos(theta)-np.cos(a/2))/a
+    slopes=-np.sin(theta)*((value>0)&(value<1))[:,None]
+    return tests,slopes
+
+
+def balanced_distribution_error(x,wm,f,wg):
+    points=np.r_[np.clip(x,0.,1.),f,.5]
+    mass=np.r_[wm,-wg,wg.sum()-wm.sum()]
+    order=np.argsort(points,kind='stable')
+    return float(np.dot(abs(np.cumsum(mass[order])[:-1]),np.diff(points[order])))
+
+
+class CapacityArea:
+    def __init__(self,metric,edges,gauss,w):
+        mid=(edges[1:]+edges[:-1])/2
+        half=(edges[1:]-edges[:-1])/2
+        q=(mid[:,None]+half[:,None]*gauss).ravel()
+        P,L,*_=metric.first(q)
+        P=P.reshape(-1,len(gauss));L=L.reshape(P.shape)
+        # The cumulative conformal coordinate on each interval uses the exact primitive of
+        # its degree-(n-1) Legendre interpolant, including at nonuniform quadrature nodes.
+        from numpy.polynomial.legendre import legvander,legint,legval
+        v=legvander(gauss,len(gauss)-1)
+        a=legint(np.linalg.solve(v,np.eye(len(gauss))),lbnd=-1,axis=0)
+        primitives=legval(gauss,a).T
+        speed=L/P
+        full=half*(speed@w)
+        self.T=float(full.sum())
+        self.f=((np.r_[0.,np.cumsum(full)[:-1]][:,None]+half[:,None]*(speed@primitives.T))/self.T).ravel()
+        self.mass=(TAU*half[:,None]*L*P*w).ravel()
+        self.area=float(self.mass.sum())
+        self.target=self.mass@capacity_tests(self.f)[0]/self.area
+        self.c=float(TAU*np.sqrt(self.T*np.sum(half[:,None]*w*L*P**3)))
+        self.pmax=float(P.max())
+
+    def read(self,sol,eps=1e-6):
+        w=sol['capacity_trial'];m=sol['measure']
+        vals=m@capacity_tests(w)[0]/self.area
+        arc=balanced_distribution_error(w,m,self.f,self.mass)
+        hi=float(sol['high'][0,0]);lo=float(sol['low'][0,0]);k=np.sqrt((1+eps)/(1-eps))
+        # The exact proof allows the reference capacity as an additional conditional bound.
+        # Use the physical lower estimate alone in this diagnostic and report inversion separately.
+        gap=max(0.,hi-lo)
+        b=(k-1+np.sqrt(k*self.T*gap/TAU))/np.pi
+        limit=eps*self.area/2+self.c*b
+        stations=np.arange(1,20)/20
+        return dict(moment_residual=(vals-self.target).tolist(),moment_max=float(max(abs(vals-self.target))),
+             relative_distribution=arc/self.area,relative_limit=limit/self.area,relative_excess=(arc-limit)/self.area,
+             energy_pair=[lo,hi],energy_inversion=max(0.,lo-hi),trial_range=[float(w.min()),float(w.max())],
+             reference_area_fractions=[float(self.mass[self.f<=z].sum()/self.area) for z in stations],
+             physical_area_fractions=[float(m[np.clip(w,0,1)<=z].sum()/self.area) for z in stations])
+
+    def rows(self,form,sol):
+        m=sol['measure'];phi,dphi=capacity_tests(sol['capacity_trial'])
+        moments=m@phi/self.area-self.target
+        adj=cho_solve(sol['stiffness_factor'],form.capacity_basis.T@(m[:,None]*dphi))
+        z=np.stack([v[:,form.ii]@adj for v in form.G],axis=1)
+        inv=sol['inverse'];T=sol['tangent'];frame=inv@T
+        grad=sol['gradient_high'][:,:,0]
+        raised=np.einsum('nij,nj->ni',inv,grad)
+        tangent=np.einsum('ni,nic->nc',raised,T)
+        result=[]
+        for j in range(phi.shape[1]):
+            rz=np.einsum('nij,nj->ni',inv,z[:,:,j]);tz=np.einsum('ni,nic->nc',rz,T)
+            pair=np.sum(raised*z[:,:,j],axis=1)
+            # Polarized conductivity variation subtracted by the harmonic interior adjoint.
+            S=(phi[:,j]-pair)[:,None,None]*frame+raised[:,:,None]*tz[:,None,:]+rz[:,:,None]*tangent[:,None,:]
+            result.append(S*m[:,None,None]/self.area)
+        return moments,np.stack(result)
