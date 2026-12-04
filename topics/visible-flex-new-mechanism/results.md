@@ -3,6 +3,7 @@
 ## 单个真闭球向全相位的转移（2026-12-04）
 
 - [一个光滑标记在所有时刻及所有精化层保持同一度量、严格法管和非合同像](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)。真闭球的完整扫片、全域法管余量和非圆腰的两轴材料弦是前件。新增体积的中心惯性矩区分端态；对未知外环不要求二阶导数的一致紧性。主线 dce4406d。
+- [光滑负肩的一维真钟与早截长盘的有向排除](results/R938-the-true-smooth-shoulder-generates-the-excluded-early-cut-long-polar-clock.md)。384 个区间的误差传到全部三项接圈系数，原幸存圆扇见证现适用于相同的真肩。转窗内存盘的二阶比较值与真正的 $p_{ss}$ 分列。主线 b8e13f31。
 
 ## 2026-12-04 04:31 UTC：真圆扇、转向时刻与严格柱环
 
