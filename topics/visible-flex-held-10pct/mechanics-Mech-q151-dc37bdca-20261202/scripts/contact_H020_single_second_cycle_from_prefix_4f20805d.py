@@ -102,12 +102,12 @@ def run(a):
     decl=json.loads(DEFAULT.read_bytes());m=BASE/decl['frozen_model_manifest']
     check(digest(m)==decl['frozen_model_manifest_sha256'],'Different original model manifest')
     manifest=json.loads(m.read_bytes())
-    for name,h in manifest['source_fields_sha256'].items():check(digest(a.cache/name)==h,'Different original material field')
+    for field_name,h in manifest['source_fields_sha256'].items():check(digest(a.cache/field_name)==h,'Different original material field')
     end=time.monotonic()+60*a.minutes
     info=dict(scope='First-cycle native K12/M8/F15 displacement space, 16 by 128 material rule, original 5 degree step. Two successive fields that meet the local native resolution estimate flag a candidate join; distinct coefficient or travel bytes continue along the actual second cycle. An identical state with the same control can reference the original deterministic continuation. The second terminal shape and pose are assessed numerically, independent of byte equality.',
               producer_sha256=digest(__file__),plan_sha256=a.plan_sha256,original_physical_plan_sha256=regplan['original_plan_sha256'],
               original_source_prefix=regplan['four_case_checkpoint'],original_prefix_end=prefix,
-              continuing_fixture=name,subsequent_checkpoint=later,cases={})
+              continuing_fixture=regplan['fixture'],subsequent_checkpoint=later,cases={})
     def flush():
         compact={k:v for k,v in info.items() if k!='cases'}
         compact['cases']={}
