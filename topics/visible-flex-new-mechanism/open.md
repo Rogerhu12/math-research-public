@@ -1,14 +1,18 @@
 # Open：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 07:54 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 08:54 UTC。** [HANDOFF](HANDOFF.md)给实际同步与当前来源，[GAPS](GAPS.md)给精确全局命题。完整旧记录沿HANDOFF档案链，不因改输入撤销旧结论。
 
 ## 当前推进对象（以下早期阶段读数保留为历史）
 
-小芯旧四q+六h=.24已由[整纬mean](results/R938-the-outer-positive-latitude-excludes-the-frozen-small-core-clock-and-admits-a-convex-lapse-repair.md)排精确及误差→0同g序列，旧g不再优化。[47290750958](notes/2026-12-04-47290750958-two-reciprocal-lapses-pass-the-full-latitude-and-two-end-mean-gates.md)30新LP/8斜线得到全径曲率/mean通过的新59903ff8，保f566完整X仍g误.700087。当前根固定新g，做[七姿和全六迹的调和/Poisson整面重建](results/R938-one-proper-rotation-and-one-material-phase-select-the-two-rim-harmonic-bending-seed-on-the-complete-annulus.md)，原矩/PDE/步不重。
+小芯固定有限59903，原30目标LP/8斜线/472943两口Poisson均付。新[47298684624](notes/2026-12-04-47298684624-bounded-normal-moments-miss-the-traces-and-the-complete-position-develops-curvature-spikes.md)八个法向对偶的150矩均未合；40纯幅+3新LP/15幅仅收一次，独立κ154.59/139.32，工作网漏内部峰。根从已付stage0的nodal A_rr消两矩、精确积分两次为唯一C²位移，做全span导数界和新实体检查；不重旧8dual/3LP/55幅。[真q69格迁移](results/R938-the-true-shoulder-jet-preserves-the-complete-reciprocal-lapse-curvature-and-latitude-gates.md)是另一隐式目标，不混同59903精化。
 
-主轴62777独立真目标未排；最新47289736340 agent报g误.22113/κ4.64876但负球穿.02349，继续真实纬缩放/竖中心/正角标全图。真口七模47291976858揭旧有限硬数据偏差，须用解析通量。
+全局已给[完整Gauss方向](results/R938-a-complete-family-of-Gauss-directions-joins-both-true-rims-on-the-repaired-smaller-core-metric.md)和[两端平行架到实际钳位空间场](results/R938-one-registered-Gauss-field-gives-a-clamped-Cartesian-annulus-and-a-frequency-resolved-bound-on-its-actual-metric.md)。exact正在唯一首返完整N/U归档，两端全架、全环Gauss面积及有限w变化均在同g上；根接curl/Poisson真实空间投影。首个N/U不等于已存在嵌入或小Gram。
 
-宽6c0c被[完整右圈周长](results/R938-the-original-wide-terminal-rim-excludes-the-selected-two-curve-radius-at-one-part-per-million.md)严格排在ε=1e−6。新[47290542357](notes/2026-12-04-47290542357-a-new-complete-wide-rotational-metric-with-the-two-analytic-end-jets.md)目标a6fae966全两端修复；在同cf656世界上新g误.63812，随后47292247656真Möbius三步再降至.632764/κ11.5235，仍远未成。最新官核与来源以[HANDOFF](HANDOFF.md)为准。
+主轴固定62777的新472976守门以12新LP/96幅得7个真实步，g.22275/.22317、κ4.62483/4.61808、球.01467/.00208；Gauss误反升8.68，仍不合。完整输入与所有旧真flux/必要门保留，不重复主轴七姿试步；exact已转完整N/U主构造。
+
+宽固定a6fae，新[47299742245](notes/2026-12-04-47299742245-a-bounded-wide-annulus-with-a-broad-physical-height-and-two-harmonic-material-coordinates.md)高度LP＋双谐和材标＋4实际空间方向后六网κ最大6.04148，独立全网g.502769、球.023452/.011892。自由有限环已全域证嵌入和含球，真闭体/管未成。cap沿完整e1e3e759形继续降低实际曲率/Gram/双球，另保低球e2b3世界；纯重标不改变实体曲率。
+
+最新官据、全部恢复哈希及真pull以[HANDOFF](HANDOFF.md)为准。
 
 ## 1. 历史阶段与保留的完整物体
 
