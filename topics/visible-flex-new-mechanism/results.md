@@ -1,5 +1,12 @@
 # 结果索引
 
+## 真像集变化、错心真极盘与全域路径
+
+- [双平盘的两个真偏心标给含反射配准后的正 Hausdorff 像距和完整全时管](results/R938-two-moving-marks-on-flat-polar-disks-give-a-computable-positive-unmarked-hausdorff-displacement.md)。
+- [两图可独立变弯的错心椭圆球，完整厚度与异轴半转宏幅](results/R938-two-independently-bent-elliptic-decks-have-a-global-normal-tube-and-two-offset-marked-polar-disks.md)。
+- [闭球 47426006335 的实际两对距离及全部连续图类的严格排除](results/R938-the-elliptic-sidewall-excludes-all-registered-independent-deck-graphs-by-two-actual-half-turned-pairs.md)。
+
+
 ## 同向极盘的空间与内蕴几何
 
 - [非产品宽扇的全域法管、两硬盘与真实直径](results/R938-a-sector-of-a-toroidal-fold-keeps-two-complete-upward-polar-disks-a-wide-front-and-a-certified-whole-normal-tube.md)。
