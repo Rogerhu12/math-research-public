@@ -51,3 +51,5 @@
 - [R25](results/R25-no-small-height-for-the-original-robert-orbit-products.md)（已证明，中间结果）：两条原曲线的first-division Robert整数乘积，对任何允许lifts均有h≫p^(7/2−4/φ(p−1))/log^10p；两曲线乘法组合的高度至少是两项高度最大值。完整统一Hecke值下界与实际twist双范数证明排除原raw产品的小高度路线，不提供局部深度上界。
 
 - [R26](results/R26-the-original-tame-second-residue-on-both-auxiliary-torsion-directions-of-the-fixed-robert-unit.md)（已证明，中间结果）：原219首留数恰等价于旧固定Robert正规导数在辅助Q两方向torsion上的完整二次角log加权和；精确CRT、Euler、Ω单位及−δ/8常数均证明。其无限非零仍缺。
+
+- [R27](results/R27-one-common-unramified-orbit-lattice-for-the-original-auxiliary-test.md)（已证明，中间结果）：原临界值的精确valuation等于同一个非分歧p次局部域中真实共轭trace-zero格的index指数加1；原成功恰index=p，或Fp^p内最高允许Jordan系数非零。固定tame的所有Q^n层给同一格。其最小index对无界研究p出现仍未证。

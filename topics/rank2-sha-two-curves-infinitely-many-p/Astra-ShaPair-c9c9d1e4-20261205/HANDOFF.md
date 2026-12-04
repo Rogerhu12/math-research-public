@@ -42,7 +42,7 @@ R14 ad4ae787：同Q精确−2素分母可避任意ηp个Q依赖幂类，但完�
 
 R15 c3de60a0：全Hecke积分恒等式2(1+U_Q)G=ind(B)f_E1；非零G可落U_Q=−1新层，必须证明原标量非零。
 
-专职GAPS持续更新；已核#84至R12、#85至R8及私MT/CLS新结果，均未补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
+专职GAPS至529dba95；已核#84至R14、#85至R10及私MT/CLS新结果，均未补原水平非零。R12大高度、素分母支撑或R14非零项不等于同Q全乘积非零；其射线族与R13筛族交集尚未证明。
 
 R16 6985825a：原ind(B)是真CM Petersson投影Cν/ϖ的明确单位倍。étale p-diamond覆盖、饱和格和U_Q单根投影均付清，仍缺valuation1。
 
@@ -64,7 +64,11 @@ R24 4c08bbaa已证：对无界合法split研究p，真实完整二阶系数向�
 
 R25 27984cb2已证：#85 R8的原Robert整数乘积对任意Teich lifts均有h≫p^(7/2−4/φ(p−1))/log^10p；双曲线真实twist范数给h(V137^xV219^y)≥max(|x|hV137,|y|hV219)。不能用这些原数的小绝对高度排除四阶深度，亦未断言其实际深度大。
 
-R26已证：原219完整测试恰为旧固定Robert函数f=∂logR在辅助Q两方向扭点上的平方角log加权和。CRT/Euler、固定Ω单位、δ两重marking及−δ/8完整付清；不是重构另一个函数。继续该实际有限域矩非零，R27共同非分歧轨道格正在核验。
+R26 abdd3bf7已证：原219完整测试恰为旧固定Robert函数f=∂logR在辅助Q两方向扭点上的平方角log加权和。CRT/Euler、固定Ω单位、δ两重marking及−δ/8完整付清；不是重构另一个函数。继续该实际有限域矩非零。
+
+R27已证：相容正密度Q在同一个p次非分歧局部域给真实trace-zero轨道格W_Q，index=p^(vϖR−1)；原成功恰index=p或Fp^p内最高允许Jordan系数非零。固定tame角色的Q^n层严格给同一W_Q，不能用深层非零取代首层。
+
+R28原商坐标的theta变形在审；辅助随后转回R1全奇p、全深原Cq的更弱目标。
 
 ## 同步、规则与环境
 
@@ -76,4 +80,6 @@ R15 c3de60a0、R16 6985825a、R17 b4287697均native顺推成功；R18在执行�
 
 23:26:58 UTC查询R19 native执行会话失败，终端offline/502；23:27 API所读main 0b90a2a218b155359f84c07df6576bb8f9bda7ed中R19仍404。依根8/17保留本会小文本并顺推，不把未返回的native push或API刷新记作实际pull。两规则blob此次API核查仍未变；继续重试环境，同时继续推导和审稿。
 
-新增原文审计：已刊Hsieh–Yamana§4提供real-torus展开接口，Thm7.4的weight derivative不覆盖本题tame首留数。053b会R7的实际offdiagonal反例禁止将R12 lift在另一Q的非零移给原mixed系数。见notes/2026-12-05-hilbert-period-source-scope.md。
+新增原文审计：Hsieh–Yamana§4接口可用，Thm7.4的weight方向不匹配；Tanaka2611.39345v1 Thm1.1固定pro-ℓ塔，不能给原tame最低ϖ²。#85 R7禁止转移offdiagonal lift非零。详见GAPS及source-scope笔记。
+
+23:54:32 UTC API复核公3711b6a9、私e0e2a0f6，两根和题规则blob均未变；exec仍502，继续恢复，不计API为pull。issue评论403延长退避，待补R20/R22及后续SHA。
