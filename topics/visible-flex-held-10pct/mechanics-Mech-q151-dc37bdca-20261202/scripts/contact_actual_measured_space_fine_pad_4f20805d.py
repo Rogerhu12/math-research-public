@@ -59,11 +59,24 @@ def run(a):
         check(loaded_sources(frozen,root['model'],(FreeShell,Contact,Experiment,Q151Geometry),before)['actual_files_match_signed'],
               'Imported physical implementation differs from the signed actual cycle')
         shell,geom=reconstruct_shell(plan,s,root,phys,frame,a.cache,a.grid_dir,guard)
-        ex=Experiment(shell,None,p)
-        check(np.max(np.linalg.norm(ex.constraint_rows-A,axis=1)/np.linalg.norm(A,axis=1))<2.e-10 and
-              np.max(abs(A@W/np.linalg.norm(A,axis=1)[:,None]))<1.e-7,'Different native six or seven control rows')
-        ex.W=W;ex.constraint_rows=A
-        if p.end=='free':ex.Wrel=W
+        def held_whitener(rows):
+            # The frozen constructor requests the held chart and, for synchronous poles,
+            # a second chart used only by polar release. This worker only evaluates held states.
+            if rows.shape==A.shape:
+                check(np.max(np.linalg.norm(rows-A,axis=1)/np.linalg.norm(A,axis=1))<2.e-10,
+                      'Different original six or seven control rows')
+                return W
+            check(p.end=='sync' and A.shape[0]==7 and rows.shape==A[:6].shape and
+                  np.max(np.linalg.norm(rows-A[:6],axis=1)/np.linalg.norm(A[:6],axis=1))<2.e-10,
+                  'Unexpected additional pose rows in the held experiment')
+            return None
+        check(np.max(abs(A@W/np.linalg.norm(A,axis=1)[:,None]))<1.e-7,'Held chart violates signed control rows')
+        shell.whitener=held_whitener
+        try:ex=Experiment(shell,None,p)
+        finally:del shell.whitener
+        check(ex.W is W and (ex.Wrel is W if p.end=='free' else ex.Wrel is None),
+              'Frozen held operator did not use its signed admissible chart')
+        ex.constraint_rows=A
         cp0=Contact(shell,48,1536,p.radius)
         p.contact_radial,p.contact_angular=96,3072
         cp=Contact(shell,96,3072,p.radius)
