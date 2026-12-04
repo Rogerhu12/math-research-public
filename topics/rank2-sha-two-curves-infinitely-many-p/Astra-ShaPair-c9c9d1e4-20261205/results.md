@@ -5,3 +5,5 @@
 - [R2](results/R2-fractional-order-moment-for-the-original-cycle.md)（已证明，中间结果）：若主目标失败，实际原类阶的每个0<α<1分数矩平均及平均对数均有界；给出允许稀疏非零的精确水平充分条件，并证明一阶平均/单独无界阶不足。相应下界仍缺。
 
 - [R3](results/R3-the-four-colours-and-original-219-brandt-product.md)（已证明，中间结果）：把#53 R31的原219 Brandt一次项显式写成48个固定二次式、四个dyadic颜色及全部规范norm-Q邻点的乘积；固定函数Kummer秩为3并给真实各颜色集合中的非零加项下界。完整乘积的无限非零仍缺。
+
+- [R4](results/R4-avoiding-cm-heegner-corrections-and-borcherds-lift.md)（已证明，中间结果）：对原标记 Humbert 切向除子，显式有限 Fourier 变换证明可用避开全部所需 CM 标记点的整 Heegner 除子消去全部模形式阻碍，得到固定权零 Borcherds 函数，局部初项为固定幂 $c_yR_h^m$；整体 Hecke 范数仍须保留 $c_y$，无限非零未证。

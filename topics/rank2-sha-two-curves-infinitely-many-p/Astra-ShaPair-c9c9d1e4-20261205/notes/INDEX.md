@@ -14,3 +14,5 @@
 | [固定Siegel特殊除子](toric-fixed-siegel-humbert-tangent-norm.md) | 原48二次式作为固定(1,2)三维模空间特殊除子的切初项；只选局部分支，尚无全局主性或非零。 |
 
 已正式登记的完整结果见上一级 [results.md](../results.md)。[R3](../results/R3-the-four-colours-and-original-219-brandt-product.md) 是219四色模型的规范正文，有限复算程序嵌在其中。
+
+- [auxiliary-humbert-marked-divisor-obstruction.md](auxiliary-humbert-marked-divisor-obstruction.md)：积分正交格、dyadic 剩余类和未修正标记除子的负次数；正的避 CM 修正与 lifting 见 R4。
