@@ -74,3 +74,5 @@
 - [474462 当前完整参考的面积预算与真实压缩](notes/2026-12-04-47446296712-the-selected-complete-reference-exceeds-the-area-budget-and-the-old-spatial-coefficient-limit-is-active.md)：旧g面积约120.045，高于当前D≤4.71允许的99.429；旧XYZ系数距.5仅1.095e−5。下一改变g与真世界，严格面积界另付。
 - [474473 逐角搬运两条真肩导线的整环](notes/2026-12-04-47447334617-transferring-the-complete-polar-annulus-between-two-true-shoulder-guides.md)。全部六迹与两端材料圆保留，最佳新接环两网度量误差 .3936/.3939、曲率 5.067/5.061。
 - [两口各傅里叶阶独立转相，给任意旋转度量的实形约束](results/R938-independent-fourier-rotations-at-both-marked-rims-test-the-whole-family-of-rotational-annular-metrics.md)。不同角阶的 Dirichlet 能量相关系数绝对值至多为度量误差，完整多模见证无需预设径钟或两端相位。
+
+- [两端真实法向改形和两项标号能量](results/R938-moving-both-physical-wide-collars-lowers-their-curvature-and-leaves-a-marked-two-energy-discrepancy.md)。474481 两张实体细领峰降至4.422与4.452；两套能量余项未取得真实积分有向上界。
