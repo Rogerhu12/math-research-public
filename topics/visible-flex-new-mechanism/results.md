@@ -1,5 +1,14 @@
 # 结果索引
 
+## 2026-12-04 02:16 UTC：真球盘口、任意p排除与唯一新103系数
+
+- [六条真实全角续解47247548448](notes/2026-12-04-47247548448-three-spherical-receiving-rims-before-the-flat-cap-guard.md)，main09b2a61d：两层三clock均到低曲率的真实球盘口，随后在末平盘前guard。所有实际终态/投影差已存；候选口未接正规盘，原滚盘宏幅不能转给换帽方案。
+- [原宽镜对所有正C² p的严格排除47248974859](notes/2026-12-04-47248974859-the-two-fixed-wide-mirrors-exclude-every-positive-middle-radius.md)，main385e62dc：固定真实两镜及指定反射、L和四端p/v，512整格两轮后权69L/512−s的所需端矩超上界>.01847196168。普通SO3/正规极odd已排，无须quarter升号。停止该类所有p-only，改真实曲线/长度/端数据。
+- [.55任意p包络与新103系数47248765609](notes/2026-12-04-47248765609-all-middle-radii-and-the-registered-103-coefficient-spindle-profile.md)，main7459aa4c：1224格14轮未排整个类；5新LP/30试生成703f158d。2448格动态B=5/H正K联合余>.0182978、full odd>.0774248，quarter尚未定；B4真点排，成功体须D<2.5。3.995工作轴shape负余不称严格。先新SE3/实际D/轴shape后完整桥，不重5LP。
+- [更早52系数改p47245321427](notes/2026-12-04-47245321427-changing-only-the-middle-radius-retains-the-closed-mirrors-and-shifts-the-certified-frame-obstruction.md)，main1eebd040，动态联合点仍+.04349604；[宽镜固定fd36893的四门47245300808](notes/2026-12-04-47245300808-four-frame-and-chord-tests-exclude-the-fixed-wide-mirror-radius.md)，main54727797，双列/unsigned SO3/两端弦各严格排，signed另需极镜假设。旧p均不再构造自由图。
+- [每一潜在球盘口的正规极Z平衡](results/R938-the-regular-pole-balance-at-every-potential-spherical-receiving-latitude.md)，main7f81923c：固定分母k²−1无径向共振，完整导数、短新K段连续选根和Laurent全频误界。真球盘须E=1、Z=1；六已存口的有限场新读已触发44bae26e，0旧GC/0盘解，不移有限场证给未知连续解。
+- [同一角误差支付完整末架与空间弦的3×4门](results/R938-one-spatial-rotation-error-pays-the-entire-quarter-frame-and-the-world-displacement-of-the-same-latitude.md)，mainc3ce1368；[有标quarter与真两端弦的有限凸步](results/finite-convex-steps-for-the-signed-quarter-frame-and-the-two-ended-chord-of-a-registered-latitude.md)，main023dc220；[全p符号段与两端矩](results/R938-all-radii-sharing-the-two-registered-spindle-mirrors-obey-a-signed-frame-curvature-bound-and-two-end-moments.md)，maina1f0a09b。都是有明确量词的必要条件或条件工具，尚无合格完整闭族。
+
 ## 2026-12-04 01:41 UTC：同一真中带扩大，原共同p被联合框架排除
 
 - [真实完整正K赤道带](results/R938-a-complete-positive-curvature-equatorial-band-between-the-quarter-turned-rolled-polar-disks.md)，main2ec5161c：非平Γ、实际闭周期、Wiener宽.01/二形<2.29，|t|≤1/2048上全异法距±.28管。
