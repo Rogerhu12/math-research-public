@@ -19,13 +19,15 @@
 
 ## 本会话新结论
 
+- **R1134**：[真实例外严格方向](results/R1134-one-exceptional-strict-direction-in-a-genuine-ring-class-plane.md)。同一真实平面一个方向严格长度恰二、其余恰一，每个循环迹核 whole Sha=0。二阶双向 cochain 与三点插值排除第三层；同循环数据的 uJ/uJ² 模型证明该轮廓不决定全平面 cap。即使实际可除 p²-cap 成功，cor Div(U)[p]=pH 仍与旧正余秩相容，不能单独完成目标。
+
 - **R1133**：[同一原平面的整 WC 核与严格半线性障碍](results/R1133-maximal-order-capitulation-and-the-strict-semilinear-obstruction.md)。全阶 H¹ 类等价于实际迹零格是增广格；严格原线的复共轭作用排除它，整个原 WC 核被 p 杀且原 Div 的 p 阶全范数为零。非严格旧 Sha 线有 p² 核 iff K=J，成立时核恰 W/p²、p 倍恰旧线；仍须原 Sha 的可除成员资格。由此关闭整个 R1131 严格平面范数路线。
 
 - **R1132**：[同一全平面迹核与真实增广格](results/R1132-the-full-plane-trace-kernel-and-its-actual-augmentation-lattice.md)。全部实际循环子域的限制/范数满足 fg=gf=[p]；整个 Sha(B_U/I)[p∞] 被 p 杀且有限，pJ^s+J^(p−1+s)⊂K⊂J^s。严格原线的旧一阶系数路线已关闭；非严格时一阶系数生成等价 K=J。没有由此断言原基域有限。
 
 ## 本会话正在做的事
 
-1. 从 R1131 的**实际**局部点格和子域范数推导全平面迹零点格，严格分支已由 R1132 证明一阶系数为零；R1133 进一步关闭其整个 p²-cap/旧 Div 范数；继续真正非严格点格、放松一个方向局部指数的实际构造，并检验邻题先选辅助素数再选研究素数的原 C_q 模符号类。
+1. R1132–R1134 已完成统一/例外严格轮廓的真实局部与整格比较。停止把更深 cap 当独立矛盾；若继续此支，必须给同一 U/I 上约束原 c 的独立上界。优先检验邻题 R37/R39 先选辅助 q 再选研究 p 的完整 C_q：每个有限排除集 S 都须有筛出 q 使整个类非零，不能以个别非零项替代。
 2. 对原复合除点纤维单位和类的横向非零继续推导，保留同一原完整角色及有限精度问题。
 3. 专职全局代理维护准确缺口，核对邻题与外部主文献，评估是否应改变固定对象或存在性表述。另两代理负责局部推导；均为 gpt-6.2-astra / ultra。
 
@@ -33,15 +35,15 @@
 
 - 私库 QUEUE 已由本会话更新为进行中，提交 058255bfb14eab444a9486fd2eafb2accffb747a；研究仍只在公开库。该跨目录改动亦记入本题 log。
 - 两库首次 native partial clone 后执行器重置；第二次重建因共享磁盘满失败。第三次已恢复：公开于 2026-12-04 20:25:19 UTC、私库于 20:25:25 UTC 完成真实 git pull --rebase，两次 README 差异为空。公开接手的 API ref 更新遇并发 GraphQL 错误，未当作发表成功；转由恢复的终端提交。
-- 已完整读两库根 README、本题 README/HANDOFF/open，读近期 log 和 notes 入口；规则 blob 与前会话相同。每次 native pull 后均继续比较根及本题 README；至少每小时重试同步。下面 API 核对点只表示读取，不表示 pull 成功。
+- 已完整读两库根 README、本题 README/HANDOFF/open，读近期 log 和 notes 入口；规则 blob 与前会话相同。每次 native pull 后均继续比较根及本题 README；至少每小时重试同步。下面 API 核对点只表示读取，不表示 pull 成功。2026-12-04 20:51:40 UTC 公开 native pull 已恢复至 2e70b4e51f2581a0435bdb9fd39a4a35ab000335，两 README 无变；R1133 的 API 发表已进入本地。私库后续 fetch 多次 signal 9；改为 tree:0 的浅部分克隆后，于 2026-12-04 21:04:02 UTC 真实 pull 至 f0f0527ecf9e99b1175c4973ba39078f0558ebfd，根 README blob 仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE 状态未变。
 - 公开已读 main：f161f7046f8f9fded96ed06de6fd9471cf287c98；根 README blob b9484a599d60e395cafa7258690df32bca330fc2，本题 README blob 01d1b899d1a0e0984c746019a952064400614199。
 - 私库已读 main：e9bc06ef43573225a466c16660763eb18fcbaa11；根 README blob f91824ac60d4bc6180e9920d249caacfde83f714。
 - 时间：2026-12-04 20:20:58 UTC（用户日期 2026-12-05，Asia/Taipei）。
 - 每条完整新结论单独提交推送，不 force；终端恢复即优先 native git。API fallback 同样用最新 main 为父提交并只作 fast-forward。凭据仅临时命令行，不入文件。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实 pull：2026-12-04 20:31:24 UTC，已读 1a84cc4e1e384e3d191e58c03cc768e9bfa25905；根/课题 README 无未读变化。
-私库真实 pull：2026-12-04 20:25:25 UTC，已读 4050d2fc8cf5115e11fc4e1586a553d73dc24e38；根 README 无变，QUEUE 本会话已登记。
+公开真实 pull：2026-12-04 21:05:24 UTC，已读 b0264b397c58c611473b188b13621ae641747c1c；根/课题 README 无未读变化。
+私库真实 pull：2026-12-04 21:04:02 UTC，已读 f0f0527ecf9e99b1175c4973ba39078f0558ebfd；根 README 无变，QUEUE 本会话已登记。
 <!-- END_NATIVE_RECEIPTS -->
 
 - 2026-12-04 20:38 UTC：exec-server 连续 502；R1132 已确认 native 推送 31474d52220a4d39b5af826a73a6d7b308530eba。依根规矩用小文本 API 发表 R1133；规则 API 核对 main 23e4e8f50721f10fbe0a05c49f78d445b0e65b49，两 README blob 均无变化。这是 API 读取点，不冒充 native pull。
