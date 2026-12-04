@@ -755,6 +755,46 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "section11_engineering_result_index_at_run122": {
+      "release_commit": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd",
+      "project_git_tree": "4b39f0c83702e196a4bff64d50a646e4982ec45a",
+      "path_base": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+      "scope": "Selected engineering results used in section 11. Each path is pinned by the project tree. The linked result carries its producer, physical controls and evaluation scope. The H150 0.2 mm terminal budget and the separate 45 degree zero-amplitude event remain distinct from a completed path.",
+      "results": {
+        "held_cycles_and_material_directions": [
+          "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+          "results/contact_H020_released_natural_received_4f20805d.json",
+          "results/source_receipts/H020_nine_actual_sync_source_fields_4f20805d.json",
+          "results/contact_H040_sync_H080_free_nine_actual_phase_budget_4f20805d.json",
+          "results/contact_H060_eleven_actual_parents_direct_phase_work_4f20805d.json",
+          "results/contact_H080_returned_phase_source_axes_4f20805d.json"
+        ],
+        "fixed_orientation_amplitude_paths": [
+          "results/H150_h010_L2_125_actual_zero_connections_4f20805d.json",
+          "results/H150_h040_L2_125_actual_zero_connections_4f20805d.json",
+          "results/H060_L2_fixed_125_summary_4f20805d.json",
+          "results/H150_h080_L2_125_actual_zero_connections_4f20805d.json",
+          "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.json",
+          "results/source_receipts/H150_h020_actual_second_terminal_budget_4f20805d.json",
+          "results/source_receipts/H010_K57_W1_actual_membrane_and_surface_redistribution_4f20805d.json",
+          "results/source_receipts/H150_three_measured_shoulder_fields_3711_to_3975_4f20805d.json"
+        ],
+        "near_full_amplitude_folds_and_material_directions": [
+          "results/a30_K81_M9_original48_measured_source_center_4f20805d.json",
+          "results/a45_K65_M9_original48_measured_source_center_4f20805d.json",
+          "results/source_receipts/a30_K81_M9_measured_material_virtual_work_4f20805d.json",
+          "results/source_receipts/a45_K65_M9_measured_material_virtual_work_4f20805d.json",
+          "results/a60_M9_actual_material_chord_received_4f20805d.json",
+          "results/original64_material_work_M9_and_W1_received_4f20805d.json"
+        ],
+        "free_amplitude_orientation_history": [
+          "results/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.json",
+          "results/source_receipts/H060_two_material_spaces_actual_outgoing_to40_4f20805d.csv",
+          "results/source_receipts/H060_actual_F5_step5_vs_step2p5_prefix_to40_4f20805d.json",
+          "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json"
+        ]
+      }
+    },
     "batch93_actual_same_control_phase_comparison": {
       "source": {
         "path": "results/H060_measured_early_phase_spaces_4f20805d.json",
