@@ -18,6 +18,8 @@
 
 ## 新增结论：物理纬圈、真实周期流与一个共同度量
 
+- [R938 显式椭圆柱凸核保双倾圆硬盘、整段精确旋转腰带及更大厚度余量](results/R938-an-explicit-elliptic-cylinder-core-keeps-two-tilted-round-disks-a-whole-exact-rotational-waist-and-a-larger-tube-budget.md)：已证明；l2.87/rho.55，D<4.615，reach≥.55，精确柱腰宽>.668；两侧共同g仍未完成。
+
 - **两等圆新宏幅（已证明）**：[不同空间轴的两真圆纬圈在材料半转下强迫全O(3)配准误差](results/R938-two-equal-circular-latitudes-with-different-axes-force-a-sharp-material-displacement-under-every-orthogonal-registration.md)（链接见 results/；main d066cf6e/blob3818ee31）。中心距l、共同R、无向轴角θ给δmat≥min(l,2R sin(θ/2))；偶N真点再乘cosπ/N。正交轴/R=1/l=2.64给√2，N32仍>1.4，可支付任何D<4.64载体的.3D；不假定桥空间镜，也未给缺失的共同g桥。
 
 
