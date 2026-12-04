@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.optimize import linprog
-import r938_integrate_positive_turning_angle_densities_into_two_real_closed_polar_meridians as mer
+import r938_integrate_positive_turning_angle_densities_into_two_real_closed_polar_meridians_and_one_shared_radius as mer
 
 
 def archive(path,**arrays):
