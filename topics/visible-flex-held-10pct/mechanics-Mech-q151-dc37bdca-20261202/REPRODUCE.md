@@ -884,3 +884,18 @@ cmp /tmp/q151-12-midpeaks.json results/H150_11_and_K81_saddle_actual_midsurface_
 ```
 
 H150的11个固定幅场与一个0.010 mm鞍的中面峰读取均复用已算256角，再加256个奇角节点，同时检查两半壳的赤道与原材料环。复现文件保留每个位形的签名、粗细峰及相对细值的差。
+
+### 11.82 第六十九批的固定去75°罚参数与位移空间、30°实测折点（4f20805d）
+
+0.4 mm、固定指距／自由下端、去75°从K24/M8、96×3072指垫、kp256的驻点继续。在相同六个上极片控制和两个零行程下把1233个允许方向增加至1809；旧场在新空间有超过原驻点门的余力时才校正。终态测完整截面，比较同网的膜峰和两面峰。[冻结请求](parameters/extension_jobs_4f20805d_batch69.json)。
+
+原#72罚参数比较与#71原48环30°实际M7折点可分别重建：
+
+```sh
+node scripts/contact_received_fixed_penalty_field_4f20805d.mjs . parameters/contact_H040_fixed_out75_K24_kp256_M8_M12_4f20805d.json /tmp/q151-h040-penalty256.json
+cmp /tmp/q151-h040-penalty256.json results/contact_H040_fixed_out75_K24_fine_pad_kp256_actual_4f20805d.json
+node scripts/receive_original_ring_measured_angular_fold_4f20805d.mjs . parameters/receive_30_original48_K81_M7_center_4f20805d.json /tmp/q151-fold30-48-K81-M7.json
+cmp /tmp/q151-fold30-48-K81-M7.json results/fold_30_original48_actual_K81_M7_center_received_4f20805d.json
+```
+
+30°的两套源折点方程、定幅截面、M5→M7厚度及幅值差、同级经向比较和双侧括区分别列在该折点回件中。

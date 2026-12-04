@@ -1,0 +1,22 @@
+{
+  "run_id": 47247251839,
+  "job_id": 144753617771,
+  "source_sha": "7865a5352ceaa9b4b1266967bcb67bed930e9d9e",
+  "archive_id": 15802215925,
+  "archive_zip_sha256": "80cb89a98dd0c8c8fee4a09d360ef97a329c202ba0060647d5a63cac3824bfbb",
+  "manifest_git_blob_sha1": "dfe80dfc1396c55db239d953e377e0f9178b1d8a",
+  "degree": 30,
+  "K": 81,
+  "M": 7,
+  "native_grid": [
+    48,
+    128,
+    21,
+    5
+  ],
+  "rule_pair": {
+    "path": "results/runs/47247251839/extension-1-fold-a30-original48-K81-M7-continue-saved-G3-outer12/output/rule_pair.json",
+    "bytes": 16831,
+    "sha256": "8c14760deba37936e878f85d3f22c895bf81f5c4964a4df2f9e3e49271976600"
+  }
+}
