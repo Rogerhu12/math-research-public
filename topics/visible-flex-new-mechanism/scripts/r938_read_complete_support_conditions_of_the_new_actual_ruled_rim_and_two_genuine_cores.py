@@ -87,11 +87,14 @@ def main():
             scope='The pole-height upper diagnostic uses reflection, D>=2H, and the actual finite rim curvature. It is not a directed true-input bound.')
         doc['left_self_support']=ordered(L,L,cfg['support_radii'],cfg['height'],cfg['support_batch'],True);save()
         small=cloud(small_right,np.column_stack((np.full(len(u),np.sqrt(.075)),u)),True)
+        small['X']=np.vstack((small['X'],[0.,0.,cfg['height']]))
+        small['N']=np.vstack((small['N'],[0.,0.,1.]))
+        small['labels']=np.vstack((small['labels'],[0.,0.]))
         cases=[('paid-small-core-rim',small,None)]
         for cut,h in cfg['new_core_inputs']:
             g=SimpleNamespace(a=.46,b=.77,cut=cut,jet=lambda x:(.46+.77*x,np.zeros_like(x)+.77,np.zeros_like(x)))
             core=Core(g,cfg['height'],h,0.,0.);r=np.sqrt(cut)*np.asarray(cfg['new_core_radius_fractions'])
-            new_u=2*np.pi*(np.arange(cfg['new_core_angles'])+cfg['new_core_angle_shift'])/cfg['new_core_angles']
+            new_u=np.unique(np.r_[2*np.pi*(np.arange(cfg['new_core_angles'])+cfg['new_core_angle_shift'])/cfg['new_core_angles'],0.,np.pi/2,np.pi,3*np.pi/2])
             whole=core.physical(r,new_u);flat=whole.reshape(6,-1,3)
             labels=np.column_stack((np.repeat(r,len(new_u)),np.tile(new_u,len(r))))
             c=cloud(flat,labels,True)
@@ -107,6 +110,27 @@ def main():
                 normal_height_range=[float(np.min(c['N'][:,2])),float(np.max(c['N'][:,2]))],
                 cap_points_in_left_support=ordered(c,L,cfg['support_radii'],cfg['height'],cfg['support_batch']),
                 left_points_in_cap_support=ordered(L,c,cfg['support_radii'],cfg['height'],cfg['support_batch']))
+            row['same_longitude_outer_rim']=[]
+            outer=np.flatnonzero(c['labels'][:,0]==np.max(c['labels'][:,0]))
+            for axis in (0.,np.pi/2,np.pi,3*np.pi/2):
+                li=int(np.argmin(abs(np.angle(np.exp(1j*(u-axis))))))
+                theta=np.arctan2(L['N'][li,1],L['N'][li,0])
+                angles=np.arctan2(c['N'][outer,1],c['N'][outer,0])
+                ci=int(outer[np.argmin(abs(np.angle(np.exp(1j*(angles-theta)))))] )
+                mismatch=float(abs(np.angle(np.exp(1j*(np.arctan2(c['N'][ci,1],c['N'][ci,0])-theta)))))
+                if mismatch>2e-11:continue
+                pair=dict(left_label=L['labels'][li],right_label=c['labels'][ci],longitude_error=mismatch,
+                    left_position=L['X'][li],right_position=c['X'][ci],left_normal=L['N'][li],right_normal=c['N'][ci],
+                    normal_height_increase=float(c['N'][ci,2]-L['N'][li,2]),orders=[])
+                for p,n,q,m,difference in [(c['X'][ci],c['N'][ci],L['X'][li],L['N'][li],1),
+                                          (L['X'][li],L['N'][li],c['X'][ci],c['N'][ci],-1)]:
+                    base=float(m@(p-q));bend=float(1-m@n);slope=float(difference*m[2])
+                    pair['orders'].append(dict(at_current_height=base,
+                        contracted_at_radius=[base+r*bend for r in cfg['support_radii']],
+                        height_slope=slope,curvature_radius_slope=bend,
+                        reflected_tube_height_constant=base-slope*cfg['height'],
+                        reflected_tube_height_coefficient=slope+bend/5))
+                row['same_longitude_outer_rim'].append(pair)
             doc['caps'].append(row);save()
         # An independently shifted paid left rim changes only the finite sampling of the same source.
         H=cloud(held_left,np.column_stack((np.full(len(held_u),seam),held_u)))
