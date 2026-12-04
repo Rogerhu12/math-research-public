@@ -1,0 +1,9 @@
+{
+  "contract": "be19245fedaa4b1e621d4b22b53e1c614ec53a115bae36f3edb213a74cf5fb3d",
+  "model_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "angle_deg": 90,
+  "M": 5,
+  "role": "same absolute .005 wall K65 to K81",
+  "actual_parent": "47180386168/1/escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation/15772454005/445d67c252db3f14466b8bede235e9698a0f264714ac69d95109a4b0b993a91f",
+  "previously_recovered_K81_natural_metric": "47180386168/1/escape-a90-original64-actual-h010-K65-to-K81/15782467046/c6e15b98f79e6ff17956c104665b14e9324b31e25e6d1d1be206ec55e0b71c92"
+}

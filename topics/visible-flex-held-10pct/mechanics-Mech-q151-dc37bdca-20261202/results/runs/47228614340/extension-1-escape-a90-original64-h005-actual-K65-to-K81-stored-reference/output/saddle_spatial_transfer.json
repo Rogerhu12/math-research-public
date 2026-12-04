@@ -1,0 +1,44 @@
+{
+  "actual": {
+    "producer": "47180386168/1/escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation/15772454005/445d67c252db3f14466b8bede235e9698a0f264714ac69d95109a4b0b993a91f",
+    "role": "saddle",
+    "field": "points/saddle-h0.005000000000-from-3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66/G5/states/5c8b85b9baf8c8e6ace9c06c9235934733860e61ec080eb1c49b3a8ff1dc0146.npz",
+    "x_sha256": "39d5c67b85b05cb54ac35d1cd24669d06cf6fe7140a83051b67e75b3be6c9175",
+    "npz_sha256": "5c8b85b9baf8c8e6ace9c06c9235934733860e61ec080eb1c49b3a8ff1dc0146",
+    "full_H_index": "48d240ec9df9aad06bb1e860edc138754a87f18bb63b6b1ff6bc4b51487ad779",
+    "manifest_sha256": "2a6d3c3c9cfbae4659763c80c749487036571fff42df304ded9da63d7b7500c0"
+  },
+  "registration": {
+    "nodes": 176,
+    "old_K": 65,
+    "new_K": 81,
+    "old_x_sha256": "39d5c67b85b05cb54ac35d1cd24669d06cf6fe7140a83051b67e75b3be6c9175",
+    "embed_x_sha256": "42ea549c544b625c65df11b0ce205efbecef7b3fbb05cdac4ea58be471af314f",
+    "six_jet_absolute": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "material_C_S_mm": [
+      7.278466197848157,
+      4.7122814693647e-17
+    ],
+    "ring_delta_mm": 1.918776432638204e-17,
+    "frame_delta": 1.52752701616437e-17,
+    "ring_q": [
+      0.002078843969051865,
+      0.002078843969051865
+    ]
+  }
+}
