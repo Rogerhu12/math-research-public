@@ -1,0 +1,99 @@
+{
+  "source": {
+    "run_id": 47247251839,
+    "job_id": 144753617783,
+    "source_sha": "7865a5352ceaa9b4b1266967bcb67bed930e9d9e",
+    "archive_id": 15802989368,
+    "archive_zip_sha256": "cc33aac3800d5a1bc8d8ea24a6f48fdefe23e864b541f1035837376e94154edb",
+    "manifest_git_blob_sha1": "1c02f38afe9fbb02e0f2daf98da62d705d8d0795",
+    "degree": 45,
+    "K": 65,
+    "M": 7,
+    "native_grid": [
+      48,
+      128,
+      21,
+      5
+    ],
+    "rule_pair": {
+      "path": "results/runs/47247251839/extension-1-fold-a45-original48-K65-M7-continue-saved-G3-outer12/output/rule_pair.json",
+      "bytes": 16875,
+      "sha256": "fb96b61419cb0b8f1cb722d5653e98b4952df87da1910865dd93f74f670e7592"
+    }
+  },
+  "old_physical_center": {
+    "producer": "47149935428/1/fold-source-a45-original-48ring-K49-to-K65-G3-G5/15756336217/b85afade70625abb4bdd14da6220defa0b83b07531229dcdcf98574b9ba284e7",
+    "receipt_sha256": "131ed6826b08453bf6a147f0e5b17310dac25fd045cc8cf5164475d25015f4ac",
+    "rule_pair_sha256": "a4e33d8f888362c0033f204bc4c0bfb2ec882256c29f62a589daed0ce08f0014",
+    "x_sha256": "6ca7e918a57c2605e37ea80b919bd16308da6c4ea6f133ef60fcd282f1585057",
+    "h_mm": 0.019170469367399252,
+    "C_mm": 8.340756008749784
+  },
+  "contract": "24790de66ceb06fe21ccc60cf37c4a7f87c4982dc183520cedf492e1e7272d2a",
+  "stages": {
+    "G3": {
+      "h_mm": 0.012921597669866345,
+      "C_mm": 8.426015155649342,
+      "x_sha256": "ff6ad6fbbf95720519abea6449bdd2df23d5071155300915cc37172fe34dfc29",
+      "npz_sha256": "8e1577e99982d87686fd094ce6087119af2eefbe53a55374a52de4b2916a4ac9",
+      "fixed_section_dimension": 2932,
+      "lowest_normalized_eigenvalue": 0.0022668666300261348,
+      "radial_force_N": 3.8751442958234175e-9,
+      "relaxed_force_N": 4.686156969112424e-10,
+      "radial_stiffness_N_per_mm": 5.756317577419792e-10,
+      "direct_schur_N_per_mm": 5.756533028034028e-10,
+      "fixed_section_projected_inf": 1.0401061943865196e-9
+    },
+    "G5": {
+      "h_mm": 0.012921597669866345,
+      "C_mm": 8.426015155649342,
+      "x_sha256": "ff6ad6fbbf95720519abea6449bdd2df23d5071155300915cc37172fe34dfc29",
+      "npz_sha256": "560fc4b57f602a5a674e90a6887d97c9a56cbb07ec53faad36a8436330b5ee6b",
+      "fixed_section_dimension": 2932,
+      "lowest_normalized_eigenvalue": 0.002266866626257459,
+      "radial_force_N": 3.874580764125983e-9,
+      "relaxed_force_N": 4.686356914148295e-10,
+      "radial_stiffness_N_per_mm": 5.755636425331025e-10,
+      "direct_schur_N_per_mm": 5.763745036801993e-10,
+      "fixed_section_projected_inf": 1.049054315663698e-9
+    }
+  },
+  "near_full_local_branch": "Coalescence of a relaxed high-amplitude equilibrium and a radial saddle.",
+  "same_field_on_both_radial_rules": true,
+  "source_h_and_C": {
+    "h_mm": {
+      "coarse": 0.012921597669866345,
+      "fine": 0.012921597669866345,
+      "absolute_difference": 0,
+      "relative_to_abs_fine": 0,
+      "passes_2pct": true
+    },
+    "C_mm": {
+      "coarse": 8.426015155649342,
+      "fine": 8.426015155649342,
+      "absolute_difference": 0,
+      "relative_to_abs_fine": 0,
+      "passes_2pct": true
+    }
+  },
+  "physical_M_comparison": {
+    "h_mm": {
+      "coarse": 0.019170469367399252,
+      "fine": 0.012921597669866345,
+      "absolute_difference": 0.006248871697532908,
+      "relative_to_abs_fine": 0.48359899891524355,
+      "passes_2pct": false
+    },
+    "C_mm": {
+      "coarse": 8.340756008749784,
+      "fine": 8.426015155649342,
+      "absolute_difference": 0.08525914689955805,
+      "relative_to_abs_fine": 0.010118560829123935,
+      "passes_2pct": true
+    }
+  },
+  "h_converged_in_M": false,
+  "meridian_adjacency_in_this_M": false,
+  "side_brackets_in_this_M": false,
+  "additional_equilibria_by_receiver": 0
+}

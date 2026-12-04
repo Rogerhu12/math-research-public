@@ -1,0 +1,54 @@
+{
+  "schema": "q151-explicit-canonical-F5-first-point-v1",
+  "size": "H150",
+  "h_mm": 0.6,
+  "degree": 5,
+  "phase_history_step": 1,
+  "stationarity_gate": 0.00002,
+  "geometry_plan": "parameters/amplitude_H060_actual_canonical_F5_geometry_4f20805d.json",
+  "geometry_plan_sha256": "9db435907cce33a347bf19b5e14408dc3d848d4ec4a536f6ce0d4b726d9737f0",
+  "operators": {
+    "amplitude_L2_true_phase_carrier_4f20805d.py": "deb36f34cdd641413a590db43f54421a4a178e1d4c7e55ef177989a1bda06308",
+    "amplitude_actual_F5_first_phase_points_4f20805d.py": "589c337325aa92344e703f684a22ca23af8feec315f33651344c783ed449a3d6",
+    "single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+    "amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_canonical_material_F15_4f20805d.py": "d40f2a5ad17132cb3d3bbafc1633543121ae74e147b3da4b38e52e0bac33e85d",
+    "amplitude_L2_fixed_material_F5_grid_4f20805d.py": "f3e15f0fab32989b51341471cd6945cfa6ef1dba72ee1f75385be765f97c0b9d",
+    "contact_local_polar_field_comparison_4f20805d.py": "7aa3263f22ae99163baa48fe874986faa39cb9e596869847743181a50e6eadd9",
+    "contact_material_marker_disk_4f20805d.py": "01aadd491cb6da29455b5f5d0ab9af0d8b1c4d0785691647bbec8bd2371ae5d6",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "amplitude_actual_canonical_F5_geometry_4f20805d.py": "1850415bb84364c5b22cea342ca45e916e6d0f346b6dc1bfb2cc3db40d89c5ad",
+    "amplitude_canonical_natural_border_4f20805d.py": "bce79db867492334e814bdac87377de26077152de2f3b27c064a1ad773c0b9cb",
+    "amplitude_canonical_native_replay_4f20805d.py": "3b3be6076b33ef481d985da8aa338e0f2fb723e20941e0bb0eafba86ed42943e",
+    "amplitude_canonical_explicit_frame_4f20805d.py": "43e5dc968689f44caa49042a439f1659077017d4a58304958be9135dd1ee4550"
+  },
+  "qualified_geometry": {
+    "producer": "47213375578/1/H060-actual-one-F5-to-fixed-canonical-material-F5-geometry/15788089671/034e3d08e62878ca884bb89e8f8ddb9135c38bdfbba02c04654136831b9550c4",
+    "manifest_sha256": "3263d58d231d6a765f674cb63dbff911ce9d4ca13ce9c816568c9dc8e8767888",
+    "source_commit": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+    "entry_sha256": "1850415bb84364c5b22cea342ca45e916e6d0f346b6dc1bfb2cc3db40d89c5ad",
+    "contract": "cb4c9991e310dc49df9ac88348f78bfa1f1b839d4367e432429ffd06bca8c428",
+    "members": {
+      "source.json": "1f3e731babb802b84036cfb32af3dc26ed17aacdaebf7dd8620a7f4a614cc675",
+      "finished.json": "92f4250617a45db43b9c2145d57195eb5cddf3b02e4a82258ec3127cfb85cbca",
+      "fixed_phase_chart.json": "d09e1f799025557fbf5a61c057910b5f036a0a72fae44a644bed06f9daffcdd9",
+      "fixed_phase_chart.npz": "a2c04cadcc89bbcbaeb73e16a6a2d3c5129bea8207ab919e6b7747c52354c96e",
+      "canonical_F15_geometry.json": "b9c9d2c931a05bf7a4b12731fe50ba25f185eb1507949ee28f561b4025b27b77",
+      "fixed_F5_geometry.json": "00bf8388b0a79541dddd80fab214ee15e0d4dccd77827b97b73d36a738564563",
+      "source_column_audit_progress.json": "b4c85125ee3ebe3f9dd88c046cee393caf5a0f72eb74d68d0c6aeb968a93c9c0",
+      "actual_candidate_fields.json": "5ec1af7000cd168900e9003298d9067b5a7d1152cb3bedb57dedd4cf12b16333",
+      "actual_candidate_fields.npz": "b67132d5a14479fe412b8d13c75c9068d63c4543f3fbc152f71577025b21d968",
+      "polar_comparison.json": "21b46c482f6d8a5afa0ef56a1a49becbb9e5cea830bf556128cc87180f73cd57"
+    }
+  },
+  "scope": "Reuse the accepted analytic raw material F5 span and the literal 2970-column Cartesian natural block. Restore a distinct explicit measured triangular frame, rather than claiming identity with the unarchived original triangular coefficients. Start at the direct analytic F5 seed reached from natural A. Compare all 39 current normalized source columns against independent raw fields during the required 328-block physical natural-border integration, then assess and correct the first equilibrium on G3 and G5. No accepted old equilibrium or natural tensor is recalculated; no complete cycle is inferred.",
+  "explicit_native_frame": {
+    "path": "parameters/amplitude_canonical_F5_explicit_native_frame_4f20805d.json",
+    "sha256": "2cb958ff4ef7148896a80f39fdddcc03809e15b2ca0de85a21efb9809ea7ea8e"
+  },
+  "initial_state": "natural_A_to_direct_material_F5"
+}

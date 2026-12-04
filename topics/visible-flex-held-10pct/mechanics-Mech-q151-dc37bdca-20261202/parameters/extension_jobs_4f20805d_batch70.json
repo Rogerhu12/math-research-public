@@ -1,0 +1,74 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Correct the measured 80-degree local pressure field at 1024 source angles, compute the qualified analytic F5 first point in an explicit coordinate frame, and test the five 0.1 mm positive paths against their own zero endpoint.",
+  "source_parameters": [
+    "parameters/contact_H060_fixed_out80_M28_pressure_regions_G5_1024_4f20805d.json",
+    "parameters/amplitude_H060_canonical_F5_explicit_frame_first_point_4f20805d.json",
+    "parameters/amplitude_H150_h010_five_actual_i23_terminal_connections_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H060-fixed-out80-36-pressure-directions-G5-512-to-1024",
+      "script": "contact_H060_80_footprint_fine_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H060_fixed_out80_M28_pressure_regions_G5_1024_4f20805d.json",
+        "--plan-sha256",
+        "dfa48ca1b0314927b2fe724d22fe7e3b326e6953374c74e1654d1a24a172dd43",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "12000"
+      ]
+    },
+    {
+      "name": "H060-explicit-native-canonical-F5-natural-and-first5",
+      "script": "amplitude_actual_canonical_F5_first_point_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_canonical_F5_explicit_frame_first_point_4f20805d.json",
+        "--plan-sha",
+        "7a89953b34200aeba584816ce0e37f32ba4d8555fa9cc5ea23a1481083fd4a5c",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H150-h010-five-actual-i23-to-signed-common-zero",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_five_actual_i23_terminal_connections_4f20805d.json",
+        "--plan-sha",
+        "471d28ce8cae2ee827f77872f41afff5b8158e3287ea93b0a09a957f68c786c0",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "110",
+        "--stream"
+      ]
+    }
+  ]
+}

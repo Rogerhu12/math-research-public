@@ -1,8 +1,9 @@
 """Correct the actual first five-degree state in one qualified canonical F5 space.
 
-The signed geometry producer must have identified every source column before
-this entry can assemble the 39 new physical natural columns. Only the literal
-2970-column Cartesian bulk block is reused. Large arrays remain in artifacts.
+The signed geometry producer identifies the analytic material span. Its literal
+frame is restored, or a distinct frozen frame is checked on the required source
+traversal. The 39 physical extra columns are new; only the literal 2970-column
+Cartesian bulk block is reused. Large arrays remain in artifacts.
 """
 import argparse
 import json
@@ -17,6 +18,7 @@ import numpy as np
 import amplitude_actual_canonical_F5_geometry_4f20805d as geometry
 import amplitude_canonical_natural_border_4f20805d as border
 import amplitude_canonical_native_replay_4f20805d as native_replay
+import amplitude_canonical_explicit_frame_4f20805d as explicit_frame
 
 pilot, canonical, full = geometry.pilot, geometry.canonical, geometry.full
 radial, geom, nested, sweeps = geometry.radial, geometry.geom, geometry.nested, geometry.sweeps
@@ -160,7 +162,7 @@ def qualified_geometry(a, p, tmp):
     return geometry_plan, docs, chart, candidate, proof
 
 
-def verify_source_identity(model, rules, docs, chart):
+def verify_source_identity(model, rules, docs, chart, current_frame=None):
     audit = docs['source_column_audit_progress.json']
     identity = audit['identity']
     require(audit['all_source_nodes_complete'] and audit['all_normalized_columns_pass'] and
@@ -188,9 +190,19 @@ def verify_source_identity(model, rules, docs, chart):
     mapping = dict(transform=model.phase_transform, inverse=model.phase_inverse,
                    marker_projection=model.phase_marker_projection, old_projection=model.phase_old_projection,
                    marker_indices=model.phase_marker_indices)
-    require(identity['phase_coordinate_sha256'] == {k: radial.digest(v) for k, v in mapping.items()} and
-            identity['canonical_extra_sha256'] == [radial.digest(v) for v in model.parent.basis.extra],
-            'The restored physical columns differ from the qualified dictionary')
+    require(identity['phase_coordinate_sha256'] == {k: radial.digest(v) for k, v in mapping.items()},
+            'The fixed 24-coordinate phase chart differs from its signed array payload')
+    actual = [radial.digest(v) for v in model.parent.basis.extra]
+    if current_frame is None:
+        require(identity['canonical_extra_sha256'] == actual,
+                'The restored physical columns differ from the qualified dictionary')
+    else:
+        require(current_frame['same_analytic_raw_material_span'] and
+                not current_frame['original_byte_coordinate_identity'] and
+                current_frame['geometry_contract'] == docs['source.json']['contract'] and
+                current_frame['native_canonical_extra_sha256'] == actual and
+                current_frame['original_geometry_native_columns'] == identity['canonical_extra_sha256'],
+                'The explicit frame was incorrectly identified with the initial geometry coordinates')
     require(all(np.array_equal(chart[k], v) for k, v in
                 dict(transform=model.phase_transform, inverse=model.phase_inverse,
                      marker_projection=model.phase_marker_projection, marker_indices=model.phase_marker_indices).items()),
@@ -271,17 +283,27 @@ def work(a, p, tmp):
     gp, docs, chart, candidate, proof = qualified_geometry(a, p, tmp)
     original = geom.load_signed(a.base, gp['original_pilot_plan'], gp['original_pilot_plan_sha256'])
     anchor = geom.load_signed(a.base, original['original_anchor_plan'], original['original_anchor_plan_sha256'])
-    old0, basis, old, retained, native_identity = native_replay.restore_hierarchy(a, anchor, docs)
+    explicit = p.get('explicit_native_frame')
+    if explicit is None:
+        old0, basis, old, retained, native_identity = native_replay.restore_hierarchy(a, anchor, docs)
+    else:
+        require(p['initial_state'] == 'natural_A_to_direct_material_F5',
+                'An old coefficient candidate cannot be imported into distinct explicit coordinates')
+        old0, basis, old, retained, native_identity = explicit_frame.restore_hierarchy(a, anchor, docs, explicit)
     model, chart_proof, restored_chart = full.build(retained, saved=chart)
     require(model is not None and model.size == 3009 and model.h == .6 and model.scale == 1 and
             chart_proof['identified'] and np.array_equal(model.parent_indices, np.arange(2985)),
             'Different canonical fixed material model')
     rules = [radial.RadialRule(old._geom, *rule) for rule in radial.RULES]
-    verify_source_identity(model, rules, docs, chart)
+    if explicit is not None:
+        explicit_frame.attach_chart(a, model, chart_proof, native_identity)
+        candidate = model.phase_seed(5.)
+    verify_source_identity(model, rules, docs, chart, native_identity if explicit is not None else None)
     contract = nested.signature(dict(plan=a.plan_sha, entry=radial.sha(Path(__file__)),
         operators=p['operators'], geometry_producer=p['qualified_geometry'],
         physical_rules=[r.meta for r in rules], actual_candidate=radial.digest(candidate),
-        original_metric=original['actual_natural_metric'], chart=chart_proof['chart_sha256']))
+        original_metric=original['actual_natural_metric'], chart=chart_proof['chart_sha256'],
+        explicit_native_frame=explicit))
     restore(a, contract, tmp)
     finished = a.out / 'finished.json'
     if finished.exists():
@@ -300,16 +322,23 @@ def work(a, p, tmp):
         physical_rules=[r.meta for r in rules],
         n_coeff=model.size, retained_canonical_dimension=retained.size, original_bulk_dimension=old.basis.size,
         actual_candidate_sha256=radial.digest(candidate), candidate_is_exact_legacy_embedding=False,
+        candidate_origin=('analytic_F5_from_natural_A' if explicit is not None else 'saved_geometry_candidate'),
+        explicit_native_frame=explicit,
         old_legacy_natural_extra_blocks_reused=False, fixed_dictionary_for_all_phases=True,
         geometry_energy_integrals_repeated=0, complete_deformed_stability_classification=False))
     numeric, outline = pilot.previous.axes(old0, basis, rules)
     hs = sorted(case['h_mm'] for case in anchor['cases'])
-    cm, cb, metric = pilot.inputs.saved_metric(a, original, original['original_anchor_plan_sha256'], old0,
-        radial.SplitQuadrature(old0, rules[0], False), numeric, outline, hs, tmp)
+    if explicit is None:
+        cm, cb, metric = pilot.inputs.saved_metric(a, original, original['original_anchor_plan_sha256'], old0,
+            radial.SplitQuadrature(old0, rules[0], False), numeric, outline, hs, tmp)
+    else:
+        cm, cb, metric = explicit_frame.accepted_bulk_components(a, original,
+            original['original_anchor_plan_sha256'], old0, numeric, outline, tmp)
     origin = dict(original_pilot_plan_sha256=gp['original_pilot_plan_sha256'],
                   original_anchor_plan_sha256=original['original_anchor_plan_sha256'], metric=metric,
                   qualified_geometry=p['qualified_geometry'], full_physical_source_rule=rules[0].meta)
-    cm_new, cb_new, natural = border.source_components(a, model, cm, cb, rules[0], origin, docs['finished.json'])
+    cm_new, cb_new, natural = border.source_components(a, model, cm, cb, rules[0], origin, docs['finished.json'],
+        coordinate_frame=native_identity if explicit is not None else None)
     del cm, cb
     W, new_reference = reference(a, model, cm_new, cb_new, 'full_F5', contract)
     retained_W, retained_reference = reference(a, retained, cm_new[:2985, :2985], cb_new[:2985, :2985],
@@ -329,6 +358,11 @@ def work(a, p, tmp):
     parent = dict(kind='qualified_canonical_transfer_of_actual_one_F5', geometry=p['qualified_geometry'],
                   actual_original_field=gp['actual_one_F5']['field'], candidate_sha256=radial.digest(candidate),
                   actual_natural_A_ancestry_preserved=True, exact_displacement_embedding=False)
+    if explicit is not None:
+        parent = dict(kind='natural_A_to_direct_material_F5', natural_A_degree=0., target_degree=5.,
+            natural_A_x_sha256=radial.digest(np.zeros(model.size)),
+            analytic_F5_seed_sha256=radial.digest(candidate), explicit_native_frame=explicit,
+            actual_natural_A_ancestry_preserved=True, old_coefficient_candidate_imported=False)
     node = nested.signature(dict(task=contract, degree=5., actual_parent=parent))
     folder = a.out / 'points' / 'H150_h060_first5_canonical_F5'
     folder.mkdir(parents=True, exist_ok=True)
