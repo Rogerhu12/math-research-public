@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "plan": "71e60cbd076d8126a8a4e5acdb633f6f86bf3dc47fcb86aa0c09f31ab4a9fafc",
+    "helper": "2e2c7227ab738b97b1e3caa374accbbe187178f4359ddf460ae152055715f844",
+    "x": "af395875f6bc80e6ccff18ea66e4da1dfb3fc5d01d554c25b577a0d43e29f5a3",
+    "extra": "d41da4613944bef779b5909a1f1e7438b774357a8ea8659ea885cc46a24969d7",
+    "source": "81dfafe54492dfef7dfb5d51dc645523787ee995d104ae31f4c00015d20f9b83",
+    "geometry": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "model": {
+      "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+      "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    },
+    "K": 12,
+    "M": 8,
+    "offsets": [
+      -4,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      4
+    ],
+    "material_rules": [
+      "g3t256",
+      "g3t512",
+      "g5t256",
+      "g5t512"
+    ]
+  },
+  "sha256": "fa21c327ad264632e270d2be0bf647aaf4469df352e0fa3f32f7f13586bd4ae0"
+}
