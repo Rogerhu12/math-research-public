@@ -1,0 +1,4 @@
+{
+  "kind": "TypeError",
+  "reason": "unsupported operand type(s) for +: 'PosixPath' and 'str'"
+}
