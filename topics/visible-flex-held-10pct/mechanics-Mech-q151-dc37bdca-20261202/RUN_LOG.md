@@ -585,3 +585,5 @@ D150/.6从#114自己的真40°出发，实走42.5°再以该新驻点到45°；#
 151的API候选曾因GitHub限流未能更新main，恢复后已确认与main分叉，未产生重复运行；本次用普通Git发布两项原状态续算。0.6 mm软指/自由端270°只去掉可选诊断依赖，完整权重、中心、原状态与原梯度的核对不变。0.4 mm软指/自由端回程275°从其实际635坐标末态继续，原余力0.387041083仍未驻定；先在自身末态评价完整G5梯度，再进入真实Newton。去程295°已达到8.31e-7的驻定结果直接沿用，其接触活跃集跨越导致的谱校准不确定性仍保留。
 
 请求SHA-256：`7d0be91663e3d4319448559130e3eff154f5feff4cc249c25c1a01b71b1eb489`；输入逐件来源、字节和SHA见`results/source_receipts/public_batch_151_actual_held_restart_inputs_4f20805d.json`。
+
+151同批将本会话268份既有原始输出作无损归档，Git树净省6,889,603字节。新档逐原路径、字节、SHA-256与Git对象核对；既有统一还原器和REPRODUCE已登记恢复步骤。原数值、原Git历史和当前任务输入身份保留，详见`results/source_receipts/completed_original_archive_publication_4f20805d.json`。

@@ -21597,6 +21597,13 @@
       "publication_commit": null,
       "run_id": null,
       "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery"
+    },
+    "original_268_completed_records_lossless_archive": {
+      "provenance_file": "results/source_receipts/completed_original_archive_publication_4f20805d.json",
+      "provenance_sha256": "28aeb1380c97774db779133fee812f2cd6035de1b711c44d8ea8f9cbfd3fd9ff",
+      "provenance_bytes": 2021,
+      "archive_source_checkpoint": "13bec9dbedd694c00cc2317efba77f8e8628d7dd",
+      "exact_restoration_script": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py"
     }
   }
 }

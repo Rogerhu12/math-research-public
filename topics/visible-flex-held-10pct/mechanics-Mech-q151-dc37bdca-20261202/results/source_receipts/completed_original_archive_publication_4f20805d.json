@@ -1,0 +1,47 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_repository": "https://github.com/Rogerhu12/math-research-public",
+  "archive_source_checkpoint": "13bec9dbedd694c00cc2317efba77f8e8628d7dd",
+  "source_snapshot": "dccda9e432509448bfc940cb288fccd271faa55c",
+  "original_files": 268,
+  "original_bytes": 8765204,
+  "archive_commit_net_saved_bytes": 6889603,
+  "root_verification": "All 268 archive paths, original bytes, SHA-256 and Git blob identities verified against the source CSV indexes; source author independently restored 104+16+33+235 entries twice. Current physical requests and accepted numerical values are unchanged.",
+  "files": [
+    {
+      "path": "results/source_receipts/original_free_native_path_records_4f20805d.tar.gz",
+      "bytes": 1205891,
+      "sha256": "bc010e05cfc144debd9deb0b792477f62a6283f821da67b986f6c29f4d44aa5b"
+    },
+    {
+      "path": "results/source_receipts/original_free_native_path_records_4f20805d.csv",
+      "bytes": 11631,
+      "sha256": "9c430e25635cec034c18e318bcc1705b4ec72c0a67dac2bbd62e74f944489a6f"
+    },
+    {
+      "path": "results/source_receipts/completed_intermediate_solver_records_4f20805d.tar.gz",
+      "bytes": 576847,
+      "sha256": "47c8af5fe33e898e94be8b161650eeca0b850d7e5b3ad1c8f7b3f995fdf97662"
+    },
+    {
+      "path": "results/source_receipts/completed_intermediate_solver_records_4f20805d.csv",
+      "bytes": 79159,
+      "sha256": "95aa327799a6fda9e01848cdb2649bb62092d622af5b2e9bc9d53a7d4c6ffec1"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 3115,
+      "sha256": "eab11e5ebd3f4369dc7ac621235df644c9468848f57dd2c16aeae50a5c366f01"
+    },
+    {
+      "path": "notes/completed_optimizer_diagnostics_4f20805d.md",
+      "bytes": 2853,
+      "sha256": "e636710e37e29bb80040cd04e1f3ccde017b9e5ad4daa6f431636c6795665550"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 89726,
+      "sha256": "3bc245fa515ab2ff0318808009d3449b9ef674566bd21bfede0260f19681ca8f"
+    }
+  ]
+}
