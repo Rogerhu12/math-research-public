@@ -7,3 +7,5 @@
 - **R3（已证明，中间结果）**：[固定普通素数的原增广首项最优值](results/R3-optimal-original-augmentation-coefficients-at-a-fixed-ordinary-prime.md)。对每个充分大普通 p、任意深度 j 超过两原通常 Selmer 对偶的有限长度 A，有正密度同 q 的原次数 s 首项恰具估值 A。固定 p 的通常主部有限当且仅当某个全深原二次类非零；一般 s 也被最优检测。未证明成功研究素数无穷。
 
 - **R4（已证明，中间结果）**：[不同研究素数的原见证在同一辅助素数同步](results/R4-simultaneous-original-witnesses-at-different-study-primes.md)。任意有限组普通研究素数的最优全深首项、完整旧地方分裂与其他素数排除可同时实现；另保惰研究素数的单位测试。允许研究素数整除其他除点域次数。普通成功素数无限等价于单个 C_q 阶的不同普通素因子数无界，尚未证明该无界性。
+
+- **R5（已证明，中间结果）**：[所有充分大奇研究素数的最优原类](results/R5-all-odd-study-primes-and-optimal-original-classes.md)。在超奇异分支证明 upstairs usual Fitting 包含，并在所选真实族上以原 order-p 范数最小值证明乘子为单位。普通与超奇异的最优首项、全角色估值及同 q 有限素数同步一并成立；辅助层原 usual 有限部分长度可精算。主目标等价于 $\omega(\operatorname{ord}C_q)$ 无界，或每条完整排除进程内有原非零类；这两项尚未证明。复用 #85 R3 的 ground 包含并注明其先行提交。

@@ -6,7 +6,7 @@
 
 ## 当前直接入口：完整算术进程上的原绝对类
 
-固定 $A_0=137\cdot219$，$\eta_1=(137/\cdot)$，$\eta_2=(-219/\cdot)$。给含固定例外的有限 $S$，令 $m_S=4\prod_{r\in S,\ r\ {\rm odd}}r$。对任何充分大素数 $q\equiv-1\pmod{m_S}$，$n=(q-1)/2$ 是奇数且无 $S$ 中素因子。在 $\mathbf F_q^\times/\{\pm1\}$ 选生成元，写 $\operatorname{ind}_q$ 为指标。还未证明的充分命题是每个 $S$ 至少有一个这样的 $q$ 满足
+固定 $A_0=137\cdot219$，$\eta_1=(137/\cdot)$，$\eta_2=(-219/\cdot)$。给含固定例外的有限 $S$，令 $m_S=4\prod_{r\in S,\ r\ {\rm odd}}r$。对任何充分大素数 $q\equiv-1\pmod{m_S}$，$n=(q-1)/2$ 是奇数且无 $S$ 中素因子。在 $\mathbf F_q^\times/\{\pm1\}$ 选生成元，写 $\operatorname{ind}_q$ 为指标。由本会 R5 补足反向后，与主目标等价而仍未证明的命题是每个 $S$ 至少有一个这样的 $q$ 满足
 $$
 C_q=\sum_{a\in(\mathbf Z/A_0q)^\times}
 (\eta_1(a)+\eta_2(a))\binom{\operatorname{ind}_q(a)}2
@@ -16,7 +16,7 @@ $$
 
 [#86 R1](../Astra-ShaPair-c9c9d1e4-20261205/results/R1-all-odd-primes-and-full-progression-original-cycle.md)，提交e1b840d4ecba5f2f75e19a84fb725579849d92bb，使用私库 R88 (1.1) 的通常总余秩版弱消失。因此原类任意奇 $p^j$ 非零分量都推出至少一条原曲线的通常主部有限，研究 $p$ 可以普通或惰性，深度任意。进程本身有正的相对素数密度；**未证的是进程内原类非零**。
 
-若该分量阶为 $p^e$，$e>0$ 即可作有限性证书。$e=j$ 的单位首位还给至少一条原主部为零。在普通分支，旧 [R37](../Astra-ShaPair-94578025-20261204/results/R37-original-finite-mazur-tate-and-the-usual-selmer-fitting-ideal.md) 另给 $v_p\#\Sha\le j-e$；不把这个大小界无证明推广到惰性分支。旧 [R39](../Astra-ShaPair-94578025-20261204/results/R39-sifted-inert-auxiliaries-and-the-full-odd-modulus-cycle.md) 的普通素因子筛族仍可用，但已不必把非零限制在该更细的族。
+若该分量阶为 $p^e$，$e>0$ 即可作有限性证书。$e=j$ 的单位首位还给至少一条原主部为零。普通分支的旧 [R37](../Astra-ShaPair-94578025-20261204/results/R37-original-finite-mazur-tate-and-the-usual-selmer-fitting-ideal.md) 与超奇异分支的 [#85 R3](../Astra-ShaPair-053b0974-20261205/results/R3-supersingular-ground-fitting.md)（36170b48bf1928e4fe7c303feedc6eccf49babcb）给 $v_p\#\Sha\le j-e$，均为原 usual 群、固定例外外。旧 [R39](../Astra-ShaPair-94578025-20261204/results/R39-sifted-inert-auxiliaries-and-the-full-odd-modulus-cycle.md) 的普通素因子筛族仍可用，但已不必把非零限制在该更细的族。
 
 ## 全模数的等价失败信息与可用混合项
 
@@ -26,7 +26,7 @@ $$
 $$
 故任意原奇 $p$ 群商中任何非零二次方向，包括多辅助的混合方向，已足以证明原主部有限。若对某 $p$ 两原主部均无限，则所有模数的两原二次层均为零。这强于仅单辅助轴消失，却尚没有推出复 $L''$ 消失的已证比较。理性化有限群环会使正增广分次消失，不能用有理导数的直觉填补这一步。
 
-## 本会 R1–R4 缩小了什么
+## 本会 R1–R5 缩小了什么
 
 R1 支付全深恢复，R2 在每个固定 $(p,a)$ 的实际最小范数族上支付所有相对相位；仍须实际校准迹
 $$
@@ -39,6 +39,10 @@ $$
 #85 R1 已给全部奇研究素数的原 radical/unit 类与主部为零的双向识别。本会不重做该结论。各固定 $(p,a)$ Chebotarev 族是否满足其他辅助筛条件，仍须逐项支付，不能因两族各自正密度就取交。
 
 [R4](results/R4-simultaneous-original-witnesses-at-different-study-primes.md) 还把任意有限组已成功的普通研究素数同步到**同一个**真 $C_q$，每个素数的指数可独立指定任意大，并保留其他有限素数排除及完整旧地方分裂。因此“普通成功素数无限”恰等价于这些单个原类的阶的**不同普通素因子个数无界**，不再仅是所有类的素支撑之并无限。无界性尚未证。
+
+[R5](results/R5-all-odd-study-primes-and-optimal-original-classes.md) 现将此反向及同步推广到除固定有限集合外的所有奇研究素数，含超奇异。因此本题第一目标**等价于**
+$\sup_{q\ {\rm good},\ q\equiv3\pmod4}\omega(\operatorname{ord}C_q)=\infty,$
+其中 $\omega$ 只计不同素因子，零类阶约定为1。反向不是假设多个正密度族自动相交，而由 R4 的同一实际 Frobenius 构造支付。每条完整排除进程内存在非零原类也成为等价条件；尚无其中任何一个无条件非零下界。
 
 [#86 R2](../Astra-ShaPair-c9c9d1e4-20261205/results/R2-fractional-order-moment-for-the-original-cycle.md) 另给平均入口：若成功研究素数只有有限个，则对任何固定 $0<\alpha<1$，$\sum_{q\le X}(\operatorname{ord}C_q)^\alpha=O(X/\log X)$，并有同样的平均对数上界。因此任一对应无界归一均值下界足够。真实原类的下界仍未取得；一阶矩或仅总阶无界均不能替代。该证明已阅读全文，有限素支撑的 Brun–Titchmarsh 分段估计正确。
 
