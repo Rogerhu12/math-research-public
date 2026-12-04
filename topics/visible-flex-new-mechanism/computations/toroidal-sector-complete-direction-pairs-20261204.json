@@ -1,0 +1,18 @@
+{
+  "source_script": "scripts/r938_compare_complete_direction_pairs_on_the_offset_of_a_wide_toroidal_sector.py",
+  "source_git_blob": "0f068218c4b5e339868f8dde881dc8ee41191170",
+  "body_commit": "854e28426a58abe23a49b4f887a23b6159d0d3fa",
+  "grids": [
+    [
+      56,
+      32,
+      96
+    ],
+    [
+      88,
+      48,
+      144
+    ]
+  ],
+  "scope": "Complete two different finite graphs of genuine surface paths, all endpoint phases and interval validation of each selected witness on this sole new toroidal body."
+}
