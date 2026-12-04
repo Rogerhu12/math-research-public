@@ -85,12 +85,12 @@ class Physical:
         a[2:2+self.n]=sh.mass(1.);a[2+self.n:2+2*self.n]=-sh.mass(1.);self.eq(a)
         a=rr();a[2+self.n-1]=-np.sqrt(self.theta[1]*self.ell[1]/(self.theta[0]*self.ell[0]));a[2+2*self.n-1]=1.;self.eq(a)
         # Work in an inscribed polygon. Its boundary is inside the true radius-five disk.
-        directions=op['radial_polygon_sides'];radius=5*np.cos(np.pi/directions)-op['polygon_reserve']
+        directions=op['radial_polygon_sides'];radius=op['normalized_radius']*np.cos(np.pi/directions)-op['polygon_reserve']
         for i in range(2):
             for angle in np.arange(directions)*(2*np.pi/directions):
                 a=np.cos(angle)*self.X[i][:,i]+np.sin(angle)*self.X[i][:,2]
                 a[:,-1]-=radius;self.rows(a)
-        a=rr();a[1]=np.max(np.linalg.norm(hard[0],axis=1));a[-1]=-5.;self.le(a)
+        a=rr();a[1]=np.max(np.linalg.norm(hard[0],axis=1));a[-1]=-op['normalized_radius'];self.le(a)
         # An upper bound on excess density relative to angular speed permits a distinct, smoother physical solution.
         for i in range(2):
             for j,y in enumerate(self.y):
@@ -163,7 +163,8 @@ class Physical:
     def clock(self,t,x):
         R=t['R'];r=t['r'];n=t['n'];K0=np.prod(n[0])
         # Linear physical mu, with the pole product and the two curvature limits of these actual densities.
-        knots=np.unique(np.r_[[0,.0001,.0007,.004],np.linspace(.012,.988,self.op['clock_knots']),[.996,.9993,.9999,1.]])
+        tail=min(.0001,.015*r*min(t['coeff'][:,-1]**2)/(max(self.theta)*R))
+        knots=np.unique(np.r_[[0,.0001,.0007,.004],np.linspace(.012,.988,self.op['clock_knots']),[.996,.9993,1-tail,1.]])
         H,I,II=joint.tables(knots,x);eH,eI,eII=joint.tables(knots,[1.])
         A=[];b=[]
         for i in range(2):
@@ -244,7 +245,15 @@ def main():
                 X.append(w[0,0]);N.append(a)
             return np.vstack(X),np.vstack(N)
         sh=Integrals(partition(primal,n,op),defs['angles'])
-        work=Physical(sh,defs,hard(op['work_angles']),op,np.linspace(0.,1.,op['working_stations']))
+        cloud=hard(op['work_angles']);work=None
+        for radius_cap in op['radius_trials']:
+            oo=dict(op,normalized_radius=radius_cap)
+            attempt=Physical(sh,defs,cloud,oo,np.linspace(0.,1.,op['working_stations']))
+            objective=np.zeros(attempt.dim);objective[1]=-1.
+            first=attempt.solve(objective)
+            doc['solves'].append(dict(stage='physical_radius',normalized_radius=radius_cap,success=bool(first.success),message=str(first.message)))
+            if first.success:work=attempt;break
+        if work is None:raise RuntimeError('No closed member of the chosen physical density space at the tested radii')
         zeta=np.zeros(work.dim);zeta[1]=-1.
         smooth=np.zeros(work.dim);smooth[-1]=1.
         worlds=[];reserved=[];seen=set();cuts=set()
@@ -252,10 +261,13 @@ def main():
             if any(max(abs(y[:2+2*sh.n]-v[:2+2*sh.n]))<1e-8 for _,v in worlds):return
             worlds.append((name,y.copy()));doc['solves'].append(dict(stage=name,physical=True,inverse_radius=y[1],peak_density=y[-1],**what));save()
         for step in range(op['support_steps']+1):
-            sol=work.solve(zeta)
+            sol=first if step==0 else work.solve(zeta)
             if not sol.success:
                 doc['solves'].append(dict(stage='contracted_support',iteration=step,physical=False,message=str(sol.message)));save();break
-            if step==0:keep('minimum_diameter_without_cap_support_cuts',sol.x,dict(added=0))
+            if step==0:
+                keep('minimum_diameter_without_cap_support_cuts',sol.x,dict(added=0))
+                ss=work.solve(smooth,[(zeta.copy(),-(sol.x[1]-op['initial_inverse_radius_loss']))])
+                if ss.success:keep('balanced_moving_axes_before_support_exchange',ss.x,dict(added=0))
             contacts=work.contact_support(sol.x,op['supports_per_step'])
             added=0
             for gap,i,j in contacts:
@@ -279,7 +291,7 @@ def main():
         for i,(name,y) in enumerate(worlds):
             x=np.unique(np.r_[0.,.0001,.0007,np.linspace(.002,.998,op['clock_tests']),.9993,.9999,1.])
             tg=work.sample(y,x,18);clock,cr=work.clock(tg,x)
-            rec=dict(name=name,clock=cr,selected=y,hard_joint=work.contact_support(y,3),held=[])
+            rec=dict(name=name,clock=cr,selected=y,normalized_radius_used=work.op['normalized_radius'],hard_joint=work.contact_support(y,3),held=[])
             df=dict(breaks=sh.breaks,density=tg['coeff'],parameters=y,delta=work.delta,theta=work.theta,
                     Pj=work.P,vj=work.v,ell=work.ell,H=tg['H'],R=tg['R'],r=tg['r'],positions=work.end)
             if clock is not None:df.update(mu_knots=clock[0],mu=clock[1])
