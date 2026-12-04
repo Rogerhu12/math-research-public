@@ -62,8 +62,8 @@ def main():
         for i,(nx,nu,dx,du) in enumerate(o['grids']):
             x=np.unique(np.r_[0,1,(np.arange(nx)+dx)/nx])
             if i in (0,1,2):x=arc.radial_watch(neutral.x,x,o['watch_levels'][i])
-            if i==2:u=2*np.pi*(np.arange(nu)+du)/nu
-            else:u=np.unique(np.r_[0,np.pi/2,(np.arange(nu)+du)*np.pi/(2*nu)])
+            if i==2:u=np.unique(np.r_[o['witness_u'],2*np.pi*(np.arange(nu)+du)/nu])
+            else:u=np.unique(np.r_[0,np.pi/2,abs(np.pi-o['witness_u']),(np.arange(nu)+du)*np.pi/(2*nu)])
             lay.append((x,u,parent.model(metric,pr,x)))
         def measure(Y,i,register=None):
             x,u,p=lay[i];W=register.field(Y) if register else Y.field(x,u)
@@ -98,7 +98,10 @@ def main():
         native0=Y;stop=len(native0.x)-1
         shape=arc.Shape(Y,o['shape_knots'],o['frequency'],stop)
         val,gm,gn,registered=systems(Y,shape);sc=np.maximum(o['score_floors'],val);best=objective(val,sc)
-        doc['initial']=dict(registered=[compact(g) for g in gm],physical=[compact(g) for g in gn]);save()
+        doc['initial']=dict(registered=[compact(g) for g in gm],physical=[compact(g) for g in gn],score=best);save()
+        # Preserve the prior accepted object separately. Explore the new
+        # continuous-disk family as its own branch whenever its graph is certified.
+        best=np.inf
         if disk.registered:
             for a,q,modes in o['disk_joins']:
                 i0=int(abs(native0.x-a).argmin());i1=int(abs(native0.x-q).argmin())
