@@ -1,0 +1,29 @@
+{
+  "directory": "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks",
+  "producer": "47422392463/1/fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/15899582065/a9de01177450b7b0710fd0dc94d5bfcd278f7ef120e6f8c501e7f7c88925b0e2",
+  "job_id": 145354105034,
+  "artifact_bytes": 1074682456,
+  "producer_commit": "073961683ba97c808d92db6cda5b43938107bc3a",
+  "publication_commit": "4bcbeaef258364f64c35dde62a461cf8823d6baa",
+  "run_manifest_git_blob": "3979baf794c94eca07fd4d244fdd01a8a7980823",
+  "script_sha256": "fc7f3a1f353fe4e510020b71b26aafd8ea3458d90290d1230a5c0b8965aee280",
+  "request_sha256": "0248df63f73751315b8d83cc1303f8b3fb7576ad0ee25ca06481b0ed3a498d43",
+  "files": {
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/fixed_wall_force_profile.json": "b0140a533055149507e5253233a97a1dc906ce3c580d5a557b41ccd08111e82e",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/actual_sections.json": "6fc8fbf10bc201424f18d94e67d4f7d03bd2fdd2bc38820e5fefbe4a17f52d73",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/identity.json": "115fd4853dc15ac4b1e7457a06592a4ff6013d1aabb0777142a8569340e94483",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/left/G3/progress.json": "a2643c0033b7a2ca3d369aeff2b8d9af08a0276bb8e2eb3e8d8cedf1ec279fb8",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/left/G3/states/blocks/full_section/index.json": "32d6f3b7ececc43946fc2d97d2f9ca8344ca3a65bfd83aa4650c307ce4766631",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/left/G5/progress.json": "36ff93c406eeac5ef2ca7561db47deb6729025481459178a89684c0dad81eee1",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/left/G5/states/blocks/full_section/index.json": "82767427845be231f8333941424b0930e2b426c36684251c3955e640d4bdbc21",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/force_minimum/G3/progress.json": "8266b96b0ba7ee90d8b1464137e14a65a5896da9a7ca8b27672a715bfd7f5bff",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/force_minimum/G3/states/blocks/full_section/index.json": "31b8ec4e1db706e9facf5a1e6f64301369bbf445c49bfbc11c609d9e1ea2ba49",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/force_minimum/G3/states/blocks/directional_derivatives/index.json": "5aef8b18971e5bd6a97154c0f8344a8c2e047228e311f469014e4a9b71ee9fbf",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/force_minimum/G5/progress.json": "147b4f4b0083f915d6b7f5a05984ea29be14e918317b7e966a7153dd10212d24",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/force_minimum/G5/states/blocks/full_section/index.json": "372c8fa97f921a753ff03b41a6781540667e47efdad6d445589039261d6bc57b",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/force_minimum/G5/states/blocks/directional_derivatives/index.json": "9bb3981635b5ab24baf3b8acc362b5853450c4588a47847f68a75feb3b8ea020",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/right/G5/progress.json": "50130b9ece0bb51eab08c7812b35c7bca38fd084571454062e2b4549557b301e",
+    "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/points/right/G5/states/blocks/full_section/index.json": "a63af79630f1f5c50659e1eab27bae679ce9989bab6e46f42816a20af21f17d4",
+    "results/source_receipts/a90_h005_M9_joint_fixed_reaction_sections_4f20805d.json": "9ed45bb9fb74da3bdfab669b49702752030f1c6c78087e21ae0b5eb2d04ad9cd"
+  }
+}
