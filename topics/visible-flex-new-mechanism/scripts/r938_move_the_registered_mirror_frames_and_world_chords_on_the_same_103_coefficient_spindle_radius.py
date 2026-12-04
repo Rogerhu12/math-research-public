@@ -262,7 +262,7 @@ def new_program(c,opt,out,doc,save):
         step=result.x[:-1];info['linear_objective']=float(result.fun)
         for fraction in opt['amplitudes']:
             q=work.close(y+fraction*step)
-            if q is None or np.max(abs(q))>2.2:
+            if q is None or np.min(q)<-.80 or np.max(q)>1.8:
                 info['new_trials'].append(dict(amplitude=fraction,endpoint_root_failed=True));save();continue
             rr=report2(q);score=merit(rr);ok=all(qualify(rec) for rec in rr)
             info['new_trials'].append(dict(amplitude=fraction,merit=score,qualifies=ok,
