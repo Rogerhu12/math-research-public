@@ -6,7 +6,7 @@ Let an embedded wide upper half and its two protected donors lie in the closed E
 
 Write $d=|X|$, $u=z/d$, $w=\operatorname{arctanh}u$ away from the vertical axis and the origin. Retain the world azimuth and $d$. Choose real radial spline functions $b_k(z)$ with compact support strictly between the two hard pieces. Use nonnegative integer frequencies $k$, and put
 $$
-H_k(X)=\Re\bigl((X_1+iX_2)/d\bigr)^k,\qquad
+H_k(X)=\Re\left[\left((X_1+iX_2)/d\right)^k\right],\qquad
 \eta=\sum_k b_k(z)H_k(X),\qquad w_1=w+\eta .
 $$
 Here $H_0=1$ and the real part applies to the full complex power. With $D=\cosh\eta+u\sinh\eta$ the new point has
