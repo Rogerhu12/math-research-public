@@ -114,7 +114,10 @@ class PhysicalGraph:
             self.mean=float(Q(comb(2*self.m,self.m),4**self.m))
             if self.mean*self.qsum<.95:break
         else:raise ArithmeticError('The proposed longitude density cannot be certified positive from its radial controls')
-        self.axis_width=op['axis_localization_order'];self.fft_errors=[];self.rims=[]
+        self.axis_width=op['axis_localization_order']
+        if type(self.axis_width) is not int or self.axis_width<2:raise ValueError('The far mirror window must vanish through second order')
+        if [a['angular_sign'] for a in prototype.A]!=[1,-1]:raise ValueError('The chart requires the registered positive physical azimuth orientation')
+        self.fft_errors=[];self.rims=[]
         for J in (left,right):
             c,err=old.unique_rims(J,labels,True);self.rims.append(c);self.fft_errors.append(err)
         self.hs=BPoly.from_derivatives([0.,self.cut],[np.eye(3),np.zeros((3,3))],extrapolate=False)
