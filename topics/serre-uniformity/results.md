@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1883：消去几何系数后的三个固定基Wieferich析取**：[R1883](results/R1883-original-even-units-and-fixed-three-base-Wieferich-alternative.md)：用原 $F_a=(x-a)/(x+1)$ 与同域二/六挠参考，付完整水平和。真三同源给 $K_p(2)-K_p(-1)=3Bq_p(3)/4$，逐列消元得 $q_p(3)\delta((a+\omega^2)/(a+\omega))\delta((2-\omega a)/(2-\omega^2a))=0$。不含K_p、半点和或可调剩余标记；仍是必要析取，非全素排除。
+
 - **R1882：完整水平驯符号、真整数变差与三个有向零条件**：[R1882](results/R1882-original-horizontal-tame-symbols-and-oriented-Fermat-quotients.md)：以Lichtenbaum真实Brauer评价及Vostokov完整临界窗给 $\operatorname{Im}\sum_S K_p(S)\delta(u_S)$；挠提升到原整数的全部移动零/固定极变差精确补回。原三次Cartan差及真正负参考分别强迫 $\Delta K\operatorname{Im}\delta(a+\omega^2)=0$、$\operatorname{Im}(D_Q\delta U_1)=\operatorname{Im}(D_Q\delta U_c)=0$，保四半点有向和、同一p和原c；没有以非根性排Wieferich。
 
 - **R1881：全部真实坏p槽为零、四位Hecke商及非零谱长**：[R1881](results/R1881-true-cleared-weight-bad-p-vanishing-and-four-digit-spectral-length.md)：同一Tate尖原KS常数1/m与literal Hasse幂精确相消，full-p真实幺群在特征零杀pN槽，无损除p。清极 $K_r=2p^r+2$ 给 $T_r/(T_p)\twoheadrightarrow A_l/p^{r+1}$（r=2,3）；K₃所有a_p零点由实际剩余惯性角排除，得谱长≥4(2h+1)，浅三次≥28。权2p一次返回的精确误差及完整Ny仍保。
