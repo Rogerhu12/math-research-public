@@ -147,15 +147,32 @@ def ensure_runtime(entry):
     base_env = os.environ.copy()
     # Dispatch candidates alter floating-point implementation only. They do not
     # change geometry, material, trial space, controls or acceptance thresholds.
-    disable512 = "AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL"
-    candidates = [(None, None), ("Haswell", None), ("Nehalem", None),
-                  (None, disable512), ("Haswell", disable512), ("Nehalem", disable512),
-                  (None, disable512 + ",AVX2,FMA3"),
-                  ("Nehalem", disable512 + ",AVX2,FMA3")]
+    flags = set()
+    cpuinfo = Path('/proc/cpuinfo')
+    if cpuinfo.is_file():
+        entries = [line.split(':', 1)[1].split() for line in cpuinfo.read_text().splitlines()
+                   if line.startswith('flags') and ':' in line]
+        if entries:
+            flags = set.intersection(*map(set, entries))
+    cores = [None]
+    if {'avx512f', 'avx512cd', 'avx512bw', 'avx512dq', 'avx512vl'} <= flags:
+        cores.append('SKYLAKEX')
+        if 'avx512_bf16' in flags:
+            cores.append('COOPERLAKE')
+    if {'avx2', 'fma'} <= flags:
+        cores.append('HASWELL')
+    if 'avx' in flags:
+        cores.append('SANDYBRIDGE')
+    if 'sse4_2' in flags:
+        cores.append('NEHALEM')
+    disable512 = ('AVX512_SPR,AVX512_ICL,AVX512_CLX,AVX512_CNL,AVX512_SKX,'
+                  'AVX512_KNL,AVX512_KNM,AVX512F')
+    candidates = [(core, disabled) for disabled in (None, disable512, disable512+',AVX2,FMA3')
+                  for core in cores]
     attempts = []
     features = None
     for mode, (core, disable) in enumerate(candidates):
-        if core == "Haswell" and features is not None and not features.get("AVX2", False):
+        if core == "HASWELL" and features is not None and not features.get("AVX2", False):
             continue
         env = base_env.copy()
         for key, value in (("OPENBLAS_CORETYPE", core), ("NPY_DISABLE_CPU_FEATURES", disable)):
