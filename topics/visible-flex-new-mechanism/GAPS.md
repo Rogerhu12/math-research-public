@@ -1,5 +1,39 @@
 # 离完成还缺什么
 
+## 2026-12-04 04:46 UTC：早截长钟已排；整肩有两个可比较的真实接圈输入
+
+[47268825084 的正式返回](https://github.com/Rogerhu12/math-research-public/actions/runs/47268825084)把早截 $s=.1005$ 的真实一维钟接到了已证的强迫圆扇。384 格、16 阶有向积分给 $p=.815436713650\pm5.31\,10^{-13}$。由真 $p,p',p''$ 生成的每个多项式系数都在原 $\pm2^{-32}$ 盒内，最小盒余量大于 $2.0856\,10^{-10}$。因此在先前限定的双极高度范围内，[57 格见证的 $D|\kappa|>10.035878$](notes/2026-12-04-47266342655-the-early-cut-long-clock-fails-before-its-true-circular-sector-is-exhausted.md)适用于这条与光滑肩精确相接的参考度量。停止拟合这一早截长钟。其独立正芯几何仍然成立。
+
+同一回执只读了旧 50 次镜线试验中属于 $s=.24$ 的 **13** 条记录，未重算肩或镜线。此处真 $p=.819060593878\pm4.69\,10^{-13}$、$p'=.038044266930\pm2.12\,10^{-13}$、$p''=.1733132216646\pm8.40\,10^{-14}$。已证[完整负肩](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md)保留全腰和刚转标记扫片，原平台强迫扇已耗尽。其真 $\pm.25$ 法管和 $B(1.209)$ 世界界可直接复用。该结论只关于已完成的整肩。
+
+| 旧原序号与 $(a,b,c)$ | 原 $H$ | 完整正芯后剩余实长 | 原双镜读数：最大端差 / 最大半径 / 最大二型绝对值 |
+|---|---:|---:|---:|
+| 45，$(.46,.77,.15)$ | 1.159342 | .752037 | .028279 / 1.188398 / 4.121906 |
+| 3，$(.46,.77,.075)$ | 1.154937 | .959945 | .026876 / 1.185596 / 4.119583 |
+
+两条钟的正芯同取 $S=(4ab)^{-1/2}<.841$。用[正芯的解析位置与两侧切球证明](results/R938-an-exact-noncircular-spherical-core-and-its-normal-tube-inside-the-long-registered-polar-metric.md)逐式代入，较大芯有 $\cos\alpha_*=(a-bc)/(a+bc)>.598,\ \alpha_*<.94$。对 $.94\le h<1$，$\kappa_{\max}^2<1.95$，且 $2S\alpha_*\kappa_{\max}<2.22<\pi$。在 $1.14\le H\le1.17$，$S<Hh(1-.94^2/12)$ 保证整芯在 $\overline B(H)$。上芯最低高度大于 $.751$；其 $\pm.25$ 偏移与原肩的 $|z|\le.24+.25(.5832)<.386$ 严格分离。较小芯是同一球面轴公式的限制。可先对 45 的真实芯圈和整肩口试一圈完整登记经线，若共通改变姿态、$h$ 或有实质区别的圈仍不合，则再选 3 的较长外环。设计整面若可置于 $B(1.21)$，$D\le2.42$、原腰位移 $>.7518>.3D$，曲率预算为 $1/.242$，同时仍须验证全点对 $.242$ 法管。
+
+旧序号 48 的镜端差仅 $1.282\,10^{-5}$，但原最大半径 $1.328808$ 与已登记镜二型 $3.964426$ 在中心反演下给有限乘积 $2R\kappa=10.5359$。序号 11 的原总分最小，却也有 $2R\kappa=10.0365$ 且原高度越过其窗口。表内所有双镜读数均属旧有限试验；取完整解析芯会改变内圈边界，必须实际检验新内外两圈的位移、标架和公共径向度量。原 50 项摘要没有为每项另存镜曲线系数。仍缺满足同一固定度量、真两口全二阶迹、全曲面法管和全时标记的完整外环。
+
+## 2026-12-04 04:31 UTC：真圆扇、转向时刻与严格柱环
+
+- [47266342655：早截长钟的幸存真圆扇障碍](notes/2026-12-04-47266342655-the-early-cut-long-clock-fails-before-its-true-circular-sector-is-exhausted.md)，main18b2eacf。57有理格在J/ρ<.054462<.09时给D|κ|>10.035878；q逐系数±2^-32盒，条件同真肩精确C²接。真一维插口仍另验；0新芯姿/外环拟合。旧47265451153有理输出故障与实际耗时保留，改有向公共分母恢复。
+- [47266333121：真实转向时刻的4新步](notes/2026-12-04-47266333121-moving-the-physical-turning-times-reduces-the-spindle-quarter-defect-to-0p0024047.md)，maindbc3c05e。4/16全闭端/硬界，2450真格；新3×4仍>.00240469692，SO3无点排但全格未定。接raw1dd66d03/wholec57bd6da，下一改同供体真实P，0重4/16及0已排整面。
+- [47264826429：全域认证的柱环及实际右口曲率](notes/2026-12-04-47264826429-the-certified-cylindrical-annulus-and-its-right-rim-curvature.md)，main2b41114f。三步后严格单射/正面积/B(1.531)整环，细Gram1.19532、κ99.08403、法球实穿.04710/.17473；仍不合格。接bc9aafba，47266864757仅新R*值斜率和释放两接合领，0旧1536硬口认证或4/16重复。
+- [两端真实三控制与正面积定理](results/R938-two-exact-boundary-control-triples-give-a-single-wide-cylindrical-bridge-with-a-positive-area-margin.md)，main0db1b270；[两材料柱坐标唯一确定等距水平半径](results/R938-the-horizontal-radius-of-an-isometric-wide-bridge-is-fixed-by-its-two-cylindrical-material-coordinates.md)，mainc6216289。简单根的R*真梯度及rank-one相容是可用检验，不代完整Gauss/全法管。
+- native32真实pull/rebase并发循环于04:12:26成功推0ee78e91，双README及私README/QUEUE已独立读回不变，详HANDOFF。整题仍进行中，尚无合格完整闭族。
+
+## 一张静态长盘还需证明什么
+
+选定同一个极芯参数、登记高度与接圈后，待构造的是一张定义在整个材料环上的 $C^2$ 位置。它须在原材料角上接住真肩与真芯的整圈二阶迹，诱导已冻结的同一度量。上下反射接成的整球还须有足够的直径和厚度余量；所有跨肩、环、芯和镜像的点对都计入。若取完整 $r^2\le .15$ 极芯，已经精确支付约 $.96$ 的经向长度，剩余约 $.79$。换小接圈会增大剩余长度。32k肩的有限数组与光滑原肩之间的接口误差要单独结算。非显式存在证明可以替代拟合；在下文“静态极限”的路线中，尚须给出同标、保真开片、二阶紧且全点对厚度有余量的竞争列，并证明其固定度量误差趋零。[精确极芯](results/R938-an-exact-noncircular-spherical-core-and-its-normal-tube-inside-the-long-registered-polar-metric.md)
+
+单张球若保留原来的偏轴刚转扫片，才有现成的全时构造。在一小块材料盘上留四个各自可辨、仿射独立的标记，随扫片作空间刚体运动，其余部分按材料角转过 $[0,\pi/2]$。一次固定标记处的真实度量，所有相位和每级加密共用它。四条腰部标签保留 $\delta_{\rm mat}>.7518$ 的见证。若 $D\le2.50$ 且全点对 reach 的余量可承受这一固定小标，终态四标迫使唯一的偏轴配准，原中心对称整像不被该配准保持，故 $\delta_{\rm E}>0$。没有标记的纯重标始终是同一空间像。数值交付还需从同对象复现固定度量的细化和各时刻网格。[全时刚转开片与整像判别](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)
+
+早截也改变一个全局必要条件。原负肩到 $.24$ 才有强迫圆扇耗尽的保证。新口在 $.1005$；原文给 $9<\varrho<9.94$、$q_-=\sqrt{p''/p}\le.46$、$|p'|<.042$，至此每侧耗角除以 $\varrho$ 小于 $.051$，尚存半宽大于 $.039\varrho>.351$ 的真转扇。沿新材料的首个连续 $K<0$ 区间，应从该真口续记 $J=\int q_-/\sqrt{\varrho^{-2}-p'^2}\,ds$。在 $J$ 尚小于所留半宽且 $|p'|<1/\varrho$ 的站，$p''/\sqrt{\varrho^{-2}-p'^2}$ 确为实际主曲率的绝对值，可与保留双极所给 $D\ge2H$ 比较。旧钟已有有向排除。47266342655已对当前冻结q逐系数±2^-32的精确插口类证明D|n|>10.035878375；原真肩的严格一维系数接合仍另付。[原肩的耗角量词](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md) · [真扇比较定理](results/R938-a-mass-coordinate-carries-an-exact-circular-sector-of-any-C2-immersion-through-negative-curvature.md)
+
+邻题 R1308 已在一个有强腰和两张交叉圆柱帽的完整球上同时满足全角 Codazzi 及三条硬二型迹；其全频矩逆可以借鉴，Gauss、空间位置和厚度仍待证明。R1306 排除的是原平帽边上 $K'>0$ 与平弧二型的组合。Cao 的半全局存在定理处理一条闭合变号曲线两侧的某个短周期带；其 (3.5) 要求 $\int k_g\,d\ell=2\pi$，对旋转材料纬线即需 $|p'|=1$，另有 (3.4)、(3.6) 及正则性条件。该结果未规定本题两条已登记的空间边界。[R1308](../visible-flex-larger-amplitude/results/R1308-a-continuous-codazzi-tensor-with-the-strong-waist-and-both-actual-crossed-caps.md) · [R1306](../visible-flex-larger-amplitude/results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md) · [Cao, Theorems 3.1、3.3](https://doi.org/10.1090/proc/14597)
+
+
 ## 2026-12-04 03:53 UTC：新真实对象仍须跨过的具体缺口
 
 **同一长盘q/H可继续，完整精确正芯已可直接使用。** [47261679455](notes/2026-12-04-47261679455-two-registered-meridians-and-eight-physical-steps-on-the-long-polar-sphere.md)释放两镜后fine Gram .296274、κ7.296962、有限法半径.191318均未达全度量/厚度。硬镜分支自身轴误很小而离轴肩端严重失控，不能再以真轴替整面。[完整精确芯证明](results/R938-an-exact-noncircular-spherical-core-and-its-normal-tube-inside-the-long-registered-polar-metric.md)只支付r²≤.15的精确g、球界、自身管及三保留硬片分离，外混合环、完整六迹和跨环管仍缺；微小极点替换须完整二jet吻合。当前接979243e7与084dab47真实位置，不重已付16LP。
@@ -9,16 +43,6 @@
 **宽桥要先有整张不退化的真实图。** [47260691546](notes/2026-12-04-47260691546-the-resolved-wide-entrance-and-the-actual-whole-bridge.md)入口非正K已严格延长，却有离轴Gram359.232、κ164207、实际镜Xuu偏离9.109/7.516；预选轴也仍不满足必要门。新的φ/η柱图允许失败镜变化，须同时支付全φ_u、η_s|φ、严格球界、实际面积下界、原两口全部六迹与解析接缝误差。
 
 这些进展不核销同一闭族的全τ、全O3宏幅、reach≥.1D、固定g≤1e−6后真实精化以及完整mesh；继续构造。
-
-## 一张静态长盘还需证明什么
-
-选定同一个极芯参数、登记高度与接圈后，待构造的是一张定义在整个材料环上的 $C^2$ 位置。它须在原材料角上接住真肩与真芯的整圈二阶迹，诱导已冻结的同一度量。上下反射接成的整球还须有足够的直径和厚度余量；所有跨肩、环、芯和镜像的点对都计入。若取完整 $r^2\le .15$ 极芯，已经精确支付约 $.96$ 的经向长度，剩余约 $.79$。换小接圈会增大剩余长度。32k肩的有限数组与光滑原肩之间的接口误差要单独结算。非显式存在证明可以替代拟合；在下文“静态极限”的路线中，尚须给出同标、保真开片、二阶紧且全点对厚度有余量的竞争列，并证明其固定度量误差趋零。[精确极芯](results/R938-an-exact-noncircular-spherical-core-and-its-normal-tube-inside-the-long-registered-polar-metric.md)
-
-单张球若保留原来的偏轴刚转扫片，才有现成的全时构造。在一小块材料盘上留四个各自可辨、仿射独立的标记，随扫片作空间刚体运动，其余部分按材料角转过 $[0,\pi/2]$。一次固定标记处的真实度量，所有相位和每级加密共用它。四条腰部标签保留 $\delta_{\rm mat}>.7518$ 的见证。若 $D\le2.50$ 且全点对 reach 的余量可承受这一固定小标，终态四标迫使唯一的偏轴配准，原中心对称整像不被该配准保持，故 $\delta_{\rm E}>0$。没有标记的纯重标始终是同一空间像。数值交付还需从同对象复现固定度量的细化和各时刻网格。[全时刚转开片与整像判别](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)
-
-早截也改变一个全局必要条件。原负肩到 $.24$ 才有强迫圆扇耗尽的保证。新口在 $.1005$；原文给 $9<\varrho<9.94$、$q_-=\sqrt{p''/p}\le.46$、$|p'|<.042$，至此每侧耗角除以 $\varrho$ 小于 $.051$，尚存半宽大于 $.039\varrho>.351$ 的真转扇。沿新材料的首个连续 $K<0$ 区间，应从该真口续记 $J=\int q_-/\sqrt{\varrho^{-2}-p'^2}\,ds$。在 $J$ 尚小于所留半宽且 $|p'|<1/\varrho$ 的站，$p''/\sqrt{\varrho^{-2}-p'^2}$ 确为实际主曲率的绝对值，可与保留双极所给 $D\ge2H$ 比较。旧钟已有有向排除，当前长盘的判定须用自己的 $q$ 与口数据。[原肩的耗角量词](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md) · [真扇比较定理](results/R938-a-mass-coordinate-carries-an-exact-circular-sector-of-any-C2-immersion-through-negative-curvature.md)
-
-邻题 R1308 已在一个有强腰和两张交叉圆柱帽的完整球上同时满足全角 Codazzi 及三条硬二型迹；其全频矩逆可以借鉴，Gauss、空间位置和厚度仍待证明。R1306 排除的是原平帽边上 $K'>0$ 与平弧二型的组合。Cao 的半全局存在定理处理一条闭合变号曲线两侧的某个短周期带；其 (3.5) 要求 $\int k_g\,d\ell=2\pi$，对旋转材料纬线即需 $|p'|=1$，另有 (3.4)、(3.6) 及正则性条件。该结果未规定本题两条已登记的空间边界。[R1308](../visible-flex-larger-amplitude/results/R1308-a-continuous-codazzi-tensor-with-the-strong-waist-and-both-actual-crossed-caps.md) · [R1306](../visible-flex-larger-amplitude/results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md) · [Cao, Theorems 3.1、3.3](https://doi.org/10.1090/proc/14597)
 
 **截至 2026-12-04 02:58 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
