@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1879：原对称Miller核、两轴有限Fourier与共同插值**：[R1879](results/R1879-symmetric-Miller-function-and-true-single-high-Fourier-duality.md)：构造双有理 $\mathscr M(P,w)$，全域混合对数导数−B，给两原轴F/G所有p槽的Fourier互反。唯一 $Z_R\in L(p[-R])$ 同时插值原四行，精确满足 $DZ_R+x(R+r)=B(x(r)-x(R))/M_R$；保原Kronecker双盘两个p−1端点及所有乘子卷积。局部互反本身不排完整cross。
+
 - **R1878：真实含幺whole商、原行三位门与指定迹差**：[R1878](results/R1878-true-unital-whole-deformation-quotient-and-third-trace-digit.md)：由正则低权格得 $S_{\rm act}=S/\operatorname{Ann}(q)$，运输真实乘法而不冒用O乘法，保原低权全局表示；与权2p高环基变恰模p²。原完整两位行可过此商的三位提升恰d≥7，严格强于d≥5容量；每个提升在真W₂上读同一高迹关系为 $p^2\bar u_g(0)F_3\ne0$。缺原第三位高权协变，非Ny排除。
 
 - **R1877：原指定非挠点的两臂比超越与满活跃奇商有限**：[R1877](results/R1877-true-period-ratio-transcendence-and-finite-Hecke-whole-quotient.md)：逐箭头核原Serre tensor/image、固定系数槽和实际good Hecke，得到同一Q简单因子的代数Lie满射。指定点版p-adic analytic subgroup theorem给投影不落任一代数线；以实际odd算子将 $q/\sqrt M$ 代数化，消除原生成元共同标度，得 $x_\psi z_\psi\ne0$、$x_\psi/(z_\psi\sqrt{M_\psi})\notin\overline{\mathbf Q}$。故真实满活跃商 $I/((Mz^2-x^2)I^{-1})$ 有限，浅三次d有限但无统一上界。

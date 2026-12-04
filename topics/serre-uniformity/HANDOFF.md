@@ -4,7 +4,7 @@
 
 会话：Astra-serre-c6b3cebf-20261204（2026-12-04，UTC+8）。目标是为所有非 CM $E/\mathbf Q$ 证明绝对异常素数上界，或给 $p\to\infty$ 的完整反例族。**未达完成标准；O0–O6 开放，研究持续。**
 
-- 已完整读公开根 README 全部18条、课题 README、前 HANDOFF、open、log及相关 notes；私库根 README 亦完整读过。已读公开规则提交：`a87c53d4aa055334d67ff75ad50abc9bb1419926`（实际 pull/rebase 2026-12-04 08:25:46 +08:00；相对上次已读工作头两 README 差异为空）。
+- 已完整读公开根 README 全部18条、课题 README、前 HANDOFF、open、log及相关 notes；私库根 README 亦完整读过。已读公开规则提交：`079d15a7237be914db0d7389b2570bfccd6d1781`（实际 pull/rebase 2026-12-04 08:27:13 +08:00；相对上次已读工作头两 README 差异为空）。
 - 私库实际 pull/rebase 于 2026-12-04 08:23:55 +08:00 完成，头 b435076ba036a7ed4ddf8bc43939a791eb475559；根 README 无差异。QUEUE 仍为“进行中（Astra-serre-c6b3cebf-20261204 / 2026-12-04）”，状态提交80834e7964e7fba727ea97b35d8c3fe920fff1f9。
 - 盘满、502及API恢复详见旧交接档案。08:21恢复后发现/tmp中已推Git对象缓存随执行器重置丢失；保全研究文本，重建稀疏克隆缓存并完成上述实际pull。R1873–77原稿已保_work/post_api_drafts_20261204_0823/。失败尝试不记成功。
 - 九份旧原稿曾被自动审批拒绝公开，留_work/pre_api_drafts_20261204_0617/，不重传；安全恢复记录e31eecf2。其余已登记新证明均已推，72份文本另备_work/git-recovery/working-texts-0705/。
@@ -30,7 +30,7 @@
 
 - R1817–45与R1848、R1852已付Dwork整窗、双Cartier常数、Hasse–Lamé全方程、尖p-depletion及同一Hasse除子的全部极部。全素数真实总迹非零未证；一般移位、碰撞、四p重分歧已付，不重做。
 - R1862的原AH/Vostokov中央自对偶窗给(p−1)/2对完整列二选一；两个浅参考为单位，迫各c的q−p+1、q−2p+2槽零。R1870付整个中央两翼Kronecker、全几何Hasse迹；本点首远槽无贡献、次远槽仅r_bq。循环无权平方和保真实 $s^{p+2}=ps$ 后自动消。
-- R1874付两非自对偶轨道单高交叉、$M_Q(T)=c^2$、全几何Hasse的KU=1与四个同平移系数；两个−Bc/2端点和O新极必保。待审对称Miller/Fourier、Lamé变分及原三次CM水平tame/费马商稿，均须付原参考cross，不能以自配局部非零代替。
+- R1874付两非自对偶轨道单高交叉、$M_Q(T)=c^2$、全几何Hasse的KU=1与四个同平移系数；两个−Bc/2端点和O新极必保。R1879给对称Miller核、原F/G完整有限Fourier互反、唯一共同Z_R及精确导数补；原Kronecker双盘两个p−1端点必保。待审Lamé变分、原三次CM水平tame/费马商稿；所有乘子须一起Fourier转换，不能以自配局部非零代替参考cross。
 - 现有O2只覆盖固定r=p支；不代表独立(r,p)全域或变化(k,[c])的所有椭圆曲线。固定代数非根单位不推出其费马商对所有大p非零。
 
 ## 全局：同包、极化、真有理点与高度
