@@ -107,3 +107,52 @@ def mirror_charges(lower,S,H,theta,h,angles=129):
         beta=np.arccos(np.clip(t@w,-1,1));leg=np.minimum(np.linalg.norm(D,axis=1)[:,None]/2,beta/B)
         return leg-(np.sin(beta)-np.sin(beta-B*leg))/B
     return np.max(D@w+charge(left)+charge(right),axis=1)
+
+def physical_arclength_grid(world,p,y,u,order=22):
+    """Read the same position over its own physical meridian arclength, with both implicit angular derivatives."""
+    mid=world.middle(p);frac=p[0]
+    length=world.L*np.array([frac,1-frac])
+    banks=np.stack([old.controls(world.left,mid,length[0]),old.controls(mid,world.right,length[1])])
+    gx,gw=leggauss(order);gx=(gx+1)/2;gw/=2
+    idx=np.arange(len(u))
+    def partial(side,b):
+        # banks are (side,6,angular-jet,n,xyz). Each ray chooses its own side and upper integration limit.
+        W=banks[side,:,:,idx,:]
+        B=old.basis(b[:,None]*gx,5,1)
+        V=np.einsum('nqh,nhji->jnqi',B,W)/length[side][None,:,None,None]
+        sp=np.maximum(np.linalg.norm(V[0],axis=-1),1e-14);eng=inner(V[0],V[1])/sp
+        d2=(inner(V[1],V[1])+inner(V[0],V[2])-eng**2)/sp
+        return (np.stack((sp,eng,d2))@gw)*(b*length[side])
+    def evaluate(side,s):
+        C=banks[side,:,:,idx,:]
+        F=[np.einsum('nh,nhji->jni',old.basis(s,5,i),C)/length[side][None,:,None]**i for i in range(3)]
+        return np.stack((F[0][0],F[1][0],F[0][1],F[2][0],F[1][1],F[0][2]))
+    cut=partial(np.zeros(len(u),dtype=int),np.ones(len(u)))
+    total=cut+partial(np.ones(len(u),dtype=int),np.ones(len(u)))
+    fields=[];residual=0.;minimum=1e100
+    for t in y:
+        target=t*world.L;side=(target>cut[0]).astype(int)
+        pref=cut*side;span=length[side]
+        a=np.zeros(len(u));b=np.ones(len(u));x=np.clip((target-pref[0])/span,0.,1.)
+        for _ in range(14):
+            F=evaluate(side,x);speed=np.maximum(np.linalg.norm(F[1],axis=-1),1e-14)
+            defect=partial(side,x)[0]+pref[0]-target
+            if max(abs(defect))<2e-12:break
+            a=np.where(defect<0,x,a);b=np.where(defect>=0,x,b)
+            trial=x-defect/(speed*span)
+            x=np.where((trial>=a)&(trial<=b),trial,(a+b)/2)
+        if t==0:x.fill(0.)
+        if t==1:x.fill(1.)
+        F=evaluate(side,x);P=partial(side,x)+pref;T,U,tt,tu,uu=F[1:]
+        speed=np.linalg.norm(T,axis=-1);minimum=min(minimum,float(min(speed)))
+        if min(speed)<=1e-10:raise ArithmeticError('Arclength map is singular')
+        residual=max(residual,float(max(abs(P[0]-target))))
+        vt=inner(T,tt)/speed;vu=inner(T,tu)/speed
+        s1=1/speed;u1=-P[1]/speed
+        a2=-vt*s1**2/speed;m2=-(vt*u1+vu)*s1/speed
+        u2=-(vt*u1**2+2*vu*u1+P[2])/speed
+        s1,u1,a2,m2,u2=[z[:,None] for z in (s1,u1,a2,m2,u2)]
+        fields.append(np.stack((F[0],T*s1,U+T*u1,tt*s1*s1+T*a2,
+                                (tt*u1+tu)*s1+T*m2,uu+2*tu*u1+tt*u1*u1+T*u2)))
+    return np.stack(fields,axis=1),dict(minimum_speed=minimum,maximum_inverse_distance_residual=residual,
+                               terminal_length_jet_error=[float(np.max(abs(v))) for v in (total[0]-world.L,total[1],total[2])])
