@@ -1,0 +1,33 @@
+{
+  "actual_parent": {
+    "earlier": "9b0dc0aab165ac3fa403328d8b4e93f0325b124862170a1d89a5f188bbcf6400",
+    "last": "94fee90d805d54b12f5ccabae201d4262879df8c5cd307cedc471ff884d0ea50",
+    "earlier_source": "current_output",
+    "last_source": "current_output",
+    "earlier_document_sha256": "7147161e22ac5e524bd62433b7cf24d7017e98f43f8261080c18ced281c60f06",
+    "last_document_sha256": "b14b79c8b14724a5e193cea858908c53eb4a5cd92a16ad560cd6e5cb447a0b93",
+    "step_ratio": 0.999999999999997,
+    "feasible": true
+  },
+  "candidates": {
+    "H150_h080-a60-i22": {
+      "x_sha256": "f12a405893ddddd3a898ee72c306084f11882e2a766c89d7c0ab9f6db2e61097",
+      "U_J": 0.13275445226870985,
+      "projected_inf": 2.943401337277088,
+      "retained_inf": 2.9334450198413737,
+      "actual_G3_equilibrium": false,
+      "physical_G3": true
+    },
+    "H150_h080-a60-i22-secant": {
+      "x_sha256": "3b9d6ca451d610a7cc9a577b2d5f754fa77f2748ec138eb9119f1030d71da2ad",
+      "U_J": 0.1102244988668469,
+      "projected_inf": 0.15683656082021194,
+      "retained_inf": 0.15683656082021194,
+      "actual_G3_equilibrium": false,
+      "physical_G3": true
+    }
+  },
+  "selected": "H150_h080-a60-i22-secant",
+  "only_an_initial_condition": true,
+  "corrected_field_separately_published": true
+}
