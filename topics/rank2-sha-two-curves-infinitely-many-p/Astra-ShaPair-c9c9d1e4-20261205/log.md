@@ -17,3 +17,5 @@
 2026-12-05 05:31 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜登记 R4：积分五维 Weil 模上的 Fourier 支撑论证给出避 CM 的 Heegner 修正和权零 Borcherds lifting；未修正除子负次数另记笔记。重建部分克隆并 pull 至305a6376，根/题规则未变；评论403按退避处理。继续原完整 Hecke 范数及 CM 值非消失。
 
 2026-12-05 05:32 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜R4已native顺推6959ff44；非快进后立即rebase重推成功。登记R5完整普通Hecke范数及真实支重数，不交换特征零初项与约化。私库重建并实际pull89445404，根规则未变；继续固定模曲线CM值。
+
+2026-12-05 05:45 Asia/Taipei｜Astra-ShaPair-c9c9d1e4-20261205｜R5 已 native 顺推 15b9d190。登记 R6：确定全部标记首标量可在固定只于2分歧的 Gaussian 域上取值，用与原射线条件相容的 Kummer 分裂同时消去它们的剩余类。移动乘积仍待非零。R6 首次 native push 报告网络批准被取消，终端 502，21:45 UTC 查远端文件404；按根规则8/17用集成小文本顺推，不计作 native pull。
