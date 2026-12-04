@@ -37,10 +37,13 @@ def fixed_arcs(data,cert,level):
             phi[i].append((cx,cn,ex,en))
             if j==N:continue
             f=ax.cubic_on(x,x+Q(1,N),old,turns[i]);angles=ax.primitive(f,theta[i],dt)
-            theta[i]=angles[-1];T,te=h.trig_mid(h.midpoint(angles))
+            theta[i]=angles[-1]
             deriv=3*max(abs(b-a) for a,b in zip(f[:-1],f[1:],strict=True))/dt
-            err[i]+=dt*te+dt**3*(deriv+max(map(abs,f))**2)/24
-            for k in range(2):pos[i][k]+=dt*T[k]
+            step=dt/2
+            for q in (Q(1,4),Q(3,4)):
+                T,te=h.trig_mid(at(angles,q))
+                err[i]+=step*te+step**3*(deriv+max(map(abs,f))**2)/24
+                for k in range(2):pos[i][k]+=step*T[k]
     return phi,cells
 
 
@@ -79,7 +82,7 @@ def transformed(pts,i,rad,z):
     return [([a*b for a,b in zip(x,sign,strict=True)],[a*b for a,b in zip(N,sign,strict=True)],px,pn) for x,N,px,pn in pts]
 
 
-def balls(A,hard,radii):
+def balls(A,hard,radii,include_mirrors=True):
     out=[]
     def compare(tag,X,Y,same=False):
         for r in radii:
@@ -88,11 +91,12 @@ def balls(A,hard,radii):
             out.append(dict(kind=tag,r=str(r),source_index=i,target_index=j,finite_ranking_score=s,
                 penetration_lower_squared_units=str(lo),lower_float=float(lo),proved_for_stated_boxes=lo>0))
     for i in range(2):
-        for j in range(2):
-            for xy in (1,-1):
-                for zz in (1,-1):
-                    compare(f'axis {i} to axis {j} with radial sign {xy} height sign {zz}',A[i],
-                            transformed(A[j],j,xy,zz),i==j and xy==1 and zz==1)
+        if include_mirrors:
+            for j in range(2):
+                for xy in (1,-1):
+                    for zz in (1,-1):
+                        compare(f'axis {i} to axis {j} with radial sign {xy} height sign {zz}',A[i],
+                                transformed(A[j],j,xy,zz),i==j and xy==1 and zz==1)
         for name,cloud in hard:
             compare(f'axis {i} to {name}',A[i],cloud)
             compare(f'{name} to axis {i}',cloud,A[i])
