@@ -1,0 +1,23 @@
+{
+  "purpose": "A new complete analytic thick seed with wider exact polar disks. It is not a common-metric solution; the unchanged product image is excluded by the two actual paths in the linked result.",
+  "source_script": "scripts/r938_exact_material_two_jets_on_a_smooth_folded_stadium_with_codirected_polar_disks.py",
+  "source_git_blob": "fa4248da32322000385f180ac2f771de5f4a1fb9",
+  "sheet_half_width": 1.07,
+  "bend_radius": 1.02,
+  "parallel_radius": 0.5,
+  "axis_smoothing": 0.006,
+  "edge_smoothing": 0.012,
+  "bend_smoothing": 0.008,
+  "hard_radius": 1.05,
+  "hard_coordinate_width": 0.0001,
+  "end_radial_rate": 6,
+  "chart_radius_station": 0.1,
+  "chart_middle_radius": 1.37,
+  "bend_gauss_nodes": 32,
+  "ray_bisections": 44,
+  "ray_batch": 256,
+  "proved_diameter_strict_upper": 4.699,
+  "proved_reach_lower": 0.499,
+  "proved_hard_quarter_phase_material_displacement_strict_lower": 1.4849,
+  "physical_field_has_been_numerically_generated": false
+}
