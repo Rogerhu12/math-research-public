@@ -1,0 +1,32 @@
+# A single registered Smyth disk forces reach below .3027 on every one-ppm completion
+
+Let the complete $W=.15$, $h=1.17$, $0\le a\le1$ Smyth disk sit in a closed embedded $C^2$ sphere. Assume the intrinsic material quarter shift sends its two opposite strong rim labels to the two opposite weak rim labels and distorts all induced lengths by a factor at most $k=1.000002$. Then the reach of the completed surface is strictly less than $.3027$. In particular every thick completion satisfying $\operatorname{reach}\ge D/10$ has $D<3.027$. This applies when the induced metric is within relative error $10^{-6}$ of any rotational reference in the prescribed angular registration, since the true length distortion is at most $\sqrt{(1+10^{-6})/(1-10^{-6})}<k$. Every part of the other pole and free annulus may be chosen independently, including asymmetric continuations of the two initial tangent rays.
+
+## Two unrestricted spatial geodesics
+
+Write the two strong positions as $p_\pm=(\pm R,0,z_0)$. Their outward meridian unit tangents are $v_\pm=(\mp m,0,-c)$, where $m=-\cos\theta$, $c=\sin\theta$. The [true hard-rim enclosures](R938-the-fixed-moderate-smyth-poles-exclude-every-quarter-swapped-mirror-bridge-at-one-part-per-million.md) give $.3644<R<.365549$, $2.229<\theta<2.24$, $0<m<.62$, and weak horizontal radius $R_w>.996690$. Each pair belongs to the one original upper disk. Only its true boundary position and tangent enter below.
+
+Assume reach at least $r=.3027$. Launch any unit-speed induced geodesics $p_\pm(t)$ with those initial data. The complete surface supports such continuations through $s=r(2.229-\pi/2)<.201$. For $C^2$ embeddings the Christoffel coefficients are continuous, so local existence suffices. Compactness and unit speed continue a branch to this finite time. The extrinsic acceleration is normal and has norm at most $1/r$. No uniqueness or prescribed material path is needed.
+
+For a unit vector $d=(x,y,z)$, a unit tangent initially making dot product $a$ with $d$ can have dot product at most
+$$
+ f_\delta(a)=\cos((\arccos a-\delta)_+),\qquad \delta=t/r .
+$$
+This is concave in $a\in[-1,1]$. Its lower branch is $a\cos\delta+\sqrt{1-a^2}\sin\delta$ up to $a=\cos\delta$, meeting the constant one with zero slope. Apply it to the positive velocity of one ray and the reversed velocity of the other, whose initial dot products are $-mx-cz$ and $-mx+cz$. Concavity yields
+$$
+ d\cdot(p_+(s)-p_-(s))\le
+   2Rx+2\int_0^s f_{t/r}(-mx)\,dt.
+$$
+The right side increases for $-1\le x\le1$. Indeed where $|a|\le m$ the slope of $f_\delta$ is at most $1/\sqrt{1-m^2}$, by its angle formula (and is zero on saturation). Thus the derivative after dividing by two is at least $R-ms/\sqrt{1-m^2}>.20$. The entire three-dimensional chord is consequently bounded by the support at $x=1$. Since $\theta\ge2.229$ throughout the initial enclosure,
+$$
+ \frac{|p_+(s)-p_-(s)|}{2}
+ \le R+\int_0^s\cos(2.229-t/r)\,dt
+ < .365549+r(\sin 2.229-1)< r .
+$$
+For example $\sin 2.229<.792$ follows by using the alternating series through degree five for $\sin(\pi-2.229)$ and $\pi<3.141593$.
+
+## Moving the two endpoints
+
+The positive-reach chord bound gives induced distance at most $\pi r$ between the two geodesic endpoints. The material quarter shift then puts their images at Euclidean distance at most $k\pi r<.952$. Each image is also at induced distance at most $ks$ from its own weak hard starting label, by transporting the entire geodesic. The two images therefore have Euclidean separation at least $2R_w-2ks>1.59$. This proves the assertion using only induced lengths and data on the retained disk.
+
+The [six-label displacement and spherical mark](R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md) still use their stated pole placement and diameter budget. This reach estimate applies also when the free surface has neither of the vertical reflections and its true geodesics leave their initial meridian planes. It leaves the design radius $.29$ open.
