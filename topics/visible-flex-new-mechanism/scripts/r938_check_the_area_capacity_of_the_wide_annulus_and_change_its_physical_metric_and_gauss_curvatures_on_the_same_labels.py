@@ -48,7 +48,7 @@ def main():
         shape=body.Basis(Y,o['knots'],o['frequency']);cshape=np.zeros(len(shape.terms));certificate=prev['whole_graph']
         if not (certificate[-1]['within_ball'] and certificate[-1]['graph']):raise ValueError('Uncertified starting graph')
         doc.update(metric=cfg['new_metric']['selected'],physical_seed=cfg['harmonic']['selected'],label_guard=guard);save()
-        tab=[bound.TrigTable(n,len(raw.modes)) for n in o['certificate_angles']]
+        tab=[bound.TrigTable(n,len(neutral.modes)) for n in o['certificate_angles']]
         def certify(Y):
             ch=[]
             for t in tab:
