@@ -90,18 +90,10 @@ def main():
                 row=dict(index_shift=shift,**{k:v for k,v in shot.items() if k not in ('c','length_ball')});cert['rows'].append(row);save()
                 raw=np.roll(ports[1].X,-shift,axis=0)-ports[0].X;j=int(np.argmax(np.linalg.norm(raw,axis=1)))
                 x=ports[0].frame(j)[0];y=ports[1].frame((j+shift)%n)[0];chord=radial.old.norm(compare.sub(y,x))
-                if not hasattr(profile,'through_paths'):
-                    profile.through_paths=[]
-                    for ratio in (0.,.16,.34,.5,.65,.77,.85,.91,.95,.975):
-                        fixed=radial.ar(radial.rational(profile.cap()*ratio))
-                        delta=profile.angle(fixed);time_bound=profile.traverse(fixed,fixed)
-                        profile.through_paths.append((fixed,delta,time_bound))
-                    cert['fixed_route_integrals']=[dict(c=radial.bounds(v),advance=radial.bounds(t),length=radial.bounds(tl)) for v,t,tl in profile.through_paths];save()
-                angle=2*arb.pi()*shift/n
-                costs=[q+profile.p1*abs(angle-r) for v,r,q in profile.through_paths]
-                pick=int(np.argmin([radial.bounds(q)[1] for q in costs]))
-                route=dict(length=radial.bounds(costs[pick]),constant=cert['fixed_route_integrals'][pick]['c'],
-                           advance=cert['fixed_route_integrals'][pick]['advance'])
+                route=profile.route(2*arb.pi()*shift/n)
+                if 'fixed_route_integrals' not in cert:
+                    cert['fixed_route_integrals']=[dict(c=radial.bounds(v),advance=radial.bounds(t),length=radial.bounds(tl))
+                        for v,t,tl in profile.fixed_routes];save()
                 upper=radial.ar(radial.rational(route['length'][1]))
                 row['admissible_path']=dict(index=j,route=route,chord=radial.bounds(chord),
                     chord_minus_stretched_path_lower_bound=radial.bounds(chord-radial.ar(Q(1000001,1000000)).sqrt()*upper)[0])
