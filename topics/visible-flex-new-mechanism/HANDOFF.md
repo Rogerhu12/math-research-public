@@ -16,14 +16,15 @@ native23：47090535734/job144698641860成功；公开先23:52:26，私/公末23:
 
 [前一完整H](notes/2026-12-04-state-before-the-frozen-radius-and-hard-sign-mirror-continuations.md)main263c7699，串接655e6dfe、5757928b、3e3b13c4、1865024d、4cc89b25/4948cbe/bcf7472a/e13e94b3全部旧科学、源/工件/hash与成本。归档不撤结论，已付运算不重做。active log-2026-12-04.md；GAPS38主aa8101c2。
 
-## 当前实际输入与紧接（2026-12-04 00:18 UTC）
+## 当前实际输入与紧接（2026-12-04 00:20 UTC）
 
 ### 1. .55共同半径与两镜：12新分支已付，只恢复index4
 
 [47232364888实返](notes/2026-12-04-47232364888-the-common-radius-and-both-mirrors-after-the-true-local-curvature-capacity.md)main69bffb2b，job144702512604/triggerfba82f27：同站半径修正后12新LP起点及36×135 SLSQP全部已付；12个半径/曲率/正K整圈符号门通过，端位移均未闭。最佳index4，长载体[.008,.59,.79]、短[.31]，误差.008772→.004726→.00207462974，H1.20723046。精确p∈[.55,.835719]、|p'|≤.834651、|K|≤10.178354，两轴预算3.975、真系数余量.0008703。源870573f4、cfga5ae872b、wff2294bda。
 winner7743/e03dd23206832bd86cc53c569724ddacc648921907feb6dd69fec86a594d05bb；summary39702/377c3c8642546f3afff0da4aec4589df093d954df48185610ffac65838a571a2；art15787223140/15055/ebffb1f3518cd07cd895dc3e7ce18108eaeb820db7c718b7b1635089f093ae9f；外51851475261含51167934641ns。
 
-**后继已实际启动47234428119/job144709637803**，triggerf6784df6。只冻结这个精确有理p，用真实逐span |w c_i b_i|及 B p b_i±a c_other（work3.995/final4）解四位移LP Newton，0旧12/36/肩/盘重算。无论端差是否全过，都把两轴用真实C²径结点提升为单一四镜位置，夹完整两硬口九迹，3宽度和2独立布局读取全Gram/曲率/两侧球。src06d18606/7ef478e6/9bebe53c、cfgbc458560、wfaffce10f，根已全文审；必须读实返再继续。
+**47234428119/job144709637803已真返回**，[完整note](notes/2026-12-04-47234428119-the-four-mirror-displacements-close-before-the-full-collar-lift-fails.md)。3新LP/21试幅全接受1，四端差.0020746→4.7336e−5→2.5583e−8→6.66134e−15；1632精确span全部正、H1.206068864，同p/整正K圈符号保持。保留new-mirrors7646/24607d2200f6386c25d674f78b8e094855a61c868b891e9fee205f6d5a3eb45c，0重3LP。
+但3个角宽完整C²图实际B2799/8972/18000、g9e9至3e11，持出g约1.03e10/κ4.59e6；真实seam约1e−9不救全图。所有g峰同s=.0131087616近长镜，下一分解Taylor外推/高混迹夹紧项、用有界二阶迹及真等弧全图继续。src06d18606/7ef478e6/9bebe53c、cfgbc458560、wfaffce10f，triggerf6784df6。art15788850598/5307454/a9c4436f43d027fb90d33b20075caca598153704ec28f7c687c80c1e78ad5534；外108083364446含107288902537ns。
 
 原[.55五次早转折排除](results/R938-a-single-early-curvature-switch-in-the-fixed-quintic-clock-excludes-the-returned-short-mirror-arc.md)mainfba7506e及[首12过强LP](notes/2026-12-03-47231393643-the-paid-endpoint-exclusion-and-the-overrestrictive-first-dual-axis-programs.md)main7f365f73保持：旧p投影<.066而需>.071；首12人为floor.48挡端，不是几何排除。它们已付，旧五次整桥未运行。
 
