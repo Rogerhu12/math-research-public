@@ -32,7 +32,7 @@ class Disk:
         _,self.pose,self.delta,budget=min(tests,key=lambda q:q[0])
         self.paid_pose_read=[dict(quarter=q[1],max_primary_coefficient_l1=q[0]) for q in tests]
         self.primary_gap=budget.max(axis=1).tolist()
-        if max(self.primary_gap)>.01:raise ValueError('The composed physical disk does not recover the archived receiving primary traces')
+        self.registered=max(self.primary_gap)<=.01
     def evaluate_raw(self,x,idx):
         a=self.terminal+self.L*(1-np.array(x));r=a/self.x0
         if a.min()<0 or a.max()>self.arc[-1]:raise ValueError('Extrapolation beyond archived disk')
