@@ -1,5 +1,12 @@
 # 结果索引
 
+## 新极帽、整环支撑及硬圈的整体约束（2026-12-04 11:17 UTC）
+
+- [下方凸补与收缩支撑面](results/R938-the-relieved-rim-admits-a-convex-closure-and-forces-support-inequalities-on-a-positive-polar-tail.md)同时说明如何用已知空间变换消去入端平段的法向图退化。[两件旧帽的实际越界](notes/2026-12-04-47318712294-the-new-ruled-rim-does-not-support-either-receiving-core-at-the-admitted-height.md)和[另选半径与张角后的新帽](notes/2026-12-04-47321413886-a-new-sphere-radius-and-cut-clear-both-physical-support-directions.md)各有单独回执。
+- [允许整段非恒正曲率的真实非圆极帽](results/R938-a-small-regular-polar-cap-clears-all-contracted-shoulder-supports-and-extends-on-an-explicit-positive-clock.md)给出灵活径钟、角解析可用宽度与收缩面比较的同一世界构造。原固定标记仍要求完整闭体。
+- [角向转场的硬圈边界积分](results/R938-the-angular-killing-field-on-a-registered-rim-obstructs-every-convex-positive-polar-finish.md)适用于任何凸的同度量极盘。任意有限相移的判据只需原圈两阶几何数据。
+- [全正环上的面积及平均曲率两个空间矩](results/R938-the-gauss-area-distribution-couples-two-spatial-boundary-moments-of-every-positive-polar-annulus.md)将两个固定口的世界曲线与环内由共同径钟决定的曲率分布相连。
+
 ## 两个真口之间的完整位置（2026-12-04 10:31 UTC）
 
 - [移动经度包络及两个正权重](results/R938-expanding-and-contracting-longitude-envelopes-join-the-two-hard-gauss-circles-with-bounded-angular-speed.md)构造完整角方向、同一固定度量和同一空间位置，并按原标签匹配硬开领。对两种不同的真实极帽，整个中央带的角导界分别是 $2.08$ 和 $1.82$。真实全场的径导、度量和法管仍需验证。
