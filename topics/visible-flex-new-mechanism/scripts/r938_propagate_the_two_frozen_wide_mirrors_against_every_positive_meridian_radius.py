@@ -214,10 +214,56 @@ def moments(A,h,v0,v1,p0,p1):
     return dict(lower=str(best[0]),value=float(best[0]),weight=best[1],station=best[2])
 
 
+
+def endpoint_moment_boxes(P,V,A,h,ends,neach):
+    # For every node and each of the two functionals k=1_{s<t}, (t-s)_+,
+    # subtract an affine function through two proposed knots. Its integral
+    # against p'' is fixed by the two boundary moments. The remaining positive
+    # and negative parts are integrated exactly on four contiguous subranges.
+    n=len(A);p0,v0,p1,v1=ends;L=n*h;m0=v1-v0;m1=L*v1-p1+p0
+    sums=[]
+    for z in (0,1):
+        a=[Q()];b=[Q()]
+        for j,k in enumerate(A):
+            a.append(a[-1]+h*k[z]);b.append(b[-1]+(j+Q(1,2))*h*h*k[z])
+        sums.append((a,b))
+    def integral(i,j,index,x):
+        aa,bb=sums[index]
+        return bb[j]-bb[i]-x*(aa[j]-aa[i])
+    def both(l,r,slope,root):
+        if not slope:return (0,0)
+        # root lies in [l,r]; the two intervals have opposite integrand signs.
+        x=root*h
+        low=integral(l,root,1,x)+integral(root,r,0,x)
+        high=integral(l,root,0,x)+integral(root,r,1,x)
+        return (slope*low,slope*high) if slope>0 else (slope*high,slope*low)
+    for j in range(1,n):
+        t=j*h
+        left=sorted({j*k//neach for k in range(neach+1)})
+        right=sorted({j+(n-j)*k//neach for k in range(neach+1)})
+        for position,field in ((True,P),(False,V)):
+            l,u=field[j];initial=p0+t*v0 if position else v0
+            for a in left:
+                phi=(j-a)*h if position else Q(1)
+                for b in right:
+                    if b==a:continue
+                    k=-phi/((b-a)*h);offset=-k*b*h
+                    v=initial+offset*m0+k*m1
+                    z1,z2=both(0,j,(-1 if position else 0)-k,a)
+                    z3,z4=both(j,n,-k,b)
+                    l=max(l,v+z1+z3);u=min(u,v+z2+z4)
+            field[j]=pair(l,u)
+            if l>u:
+                return dict(test='two endpoint moments at one interior station',
+                            field='radius' if position else 'slope',station=j,bounds=[str(l),str(u)])
+    return None
+
 def contract(rows,L,ends,B,op,signed,checkpoint):
     n=len(rows);h=L/n
     H,U,P,V,A=initialize(rows,h,ends,B);positive_cap=H.copy()
     for it in range(op['passes']):
+        found=endpoint_moment_boxes(P,V,A,h,ends,op['dual_directions_per_side'])
+        if found:return found
         found=propagate(P,V,A,h)
         if found:return found
         stats=[];material=[]
