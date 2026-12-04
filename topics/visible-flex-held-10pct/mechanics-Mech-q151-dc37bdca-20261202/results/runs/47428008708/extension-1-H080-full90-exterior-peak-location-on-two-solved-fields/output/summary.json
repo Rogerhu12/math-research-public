@@ -1,0 +1,10 @@
+{
+  "measured": {
+    "H150": {
+      "contract": "d2aaac9c65a2c43d053fde3d7dc997ec7b7402685b417ace34cd3e27b7b7bf75",
+      "document": "H150/locations.json",
+      "sha256": "296e8667bd8c92a3fcdec16287d7173b052c1c27047f2040143b04e6052dc522"
+    }
+  },
+  "requested_families": 1
+}
