@@ -1,0 +1,133 @@
+{
+  "ancestry": {
+    "accepted_previous": {
+      "degree": 40.0,
+      "document_sha256": "57c9b5c9e7b1e9fffd5a82536e35b2a8b6e8c99944420a44f2b6bf0f4631e691",
+      "field": {
+        "iteration": 44,
+        "member": "points/cycle_008/states/c6e3f471453be549bf44136458a96815cc1aea6516e3fe60270dfcb87797b480.npz",
+        "npz_sha256": "56d8f146dede7dac924eb70288d10fc208028354f9cb27f37c84b3b67711a02f",
+        "x_sha256": "c6e3f471453be549bf44136458a96815cc1aea6516e3fe60270dfcb87797b480"
+      },
+      "index": 8,
+      "node_contract": "1a61edf401d65c618cd76f2c32d0fd1898699298d3dbe9824719e9309d4ce9e7"
+    },
+    "original_witness": {
+      "file": "points/cycle_009/states/83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96-witness.npz",
+      "sha256": "26f87d466ea216629c46318c246b7132dc9314e35b3ac44135f51048dd6234b6",
+      "x_sha256": "83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96"
+    },
+    "source_forces": {
+      "points/cycle_009/forces/G3/83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96/G3_force.npz": "9ffac8f1b3806cfe6268845d204f7d23718849ec3801a79b31a62fbd05fbfff3",
+      "points/cycle_009/forces/G5/83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96/G5_force.npz": "90df75edf1f4b146b840b0bbc8cf527f041f77875be6336eaca9ab84f24771a7"
+    },
+    "stopped_point": {
+      "document": "points/cycle_009/point_result.json",
+      "manifest_sha256": "a3de7b0c2c8925178da4f990561fe7ca7f45a65ac7a6a844de6ca4dcf51d2742",
+      "prior": "points/cycle_008/point_result.json",
+      "producer": "47317152853/1/H060-restored-native-grid-cached-actual-step5-prefix-resume/15845726374/6bf010675dc1d72cdf6ba956ffd9a7913472706ceec2484c61f5ea928e73b402",
+      "producer_revision": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
+      "progress": "points/cycle_009/progress.json",
+      "signed_inputs": {
+        "points/cycle_008/point_result.json": "57c9b5c9e7b1e9fffd5a82536e35b2a8b6e8c99944420a44f2b6bf0f4631e691",
+        "points/cycle_009/point_result.json": "3bb272d4c61a639329aeefb2e0d70e8de84ba8292809b884320457af2ed56d69",
+        "points/cycle_009/progress.json": "fd623d6d3ff01110def11c49b282759b1f22511545dcaa14c2edc07ec01c4493",
+        "points/cycle_009/states/83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96-witness.npz": "26f87d466ea216629c46318c246b7132dc9314e35b3ac44135f51048dd6234b6",
+        "points/cycle_009/states/83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96.npz": "1b79dd070ca32579f0bb04e9d14622a043fcebf7d9fdcf493504dc524dd58cb4"
+      },
+      "underlying_entry_sha256": "1ba5e020bc3f898393c36f7ace0b9d467f25fd60c604bd3be562cd8ba2342fa0",
+      "x_sha256": "83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96"
+    },
+    "verified_sixjet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "identity": {
+    "entry_sha256": "a9df640e9397e30fb973710733275257d61fa5c44d91003e5a234c5445a471eb",
+    "face": {
+      "degree": 45.0,
+      "target_mm": 0.0
+    },
+    "input_field": {
+      "iteration": 30,
+      "member": "points/cycle_009/states/83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96.npz",
+      "npz_sha256": "1b79dd070ca32579f0bb04e9d14622a043fcebf7d9fdcf493504dc524dd58cb4",
+      "x_sha256": "83486d6eee8df0906c1aaee0a27e8654dcab564bf23642ab8cd0550c6a496e96"
+    },
+    "natural_reference_sha256": "b452bf55a6ff612efc8713be585f94a39b747febf63b2547fcf37e01fe119474",
+    "parameter_sha256": "663a3a44a788a72548fcb20513a1df9a19c1c3096f2c9176e841692ccb5bc951",
+    "parent_node": "bc0d3d595c8dcb62c46f25e6aa3b59b2057d3921b1f911f2116f3311fae48f51",
+    "rules": [
+      {
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+        "axes": {
+          "cap": {
+            "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+            "nodes": 48,
+            "panels": 16,
+            "q_first": 0.0020779369554300747,
+            "q_last": 0.2929220630445699,
+            "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+            "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+          },
+          "shoulder": {
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "nodes": 2565,
+            "panels": 855,
+            "q_first": 0.0003599334840320824,
+            "q_last": 1.9161652940499445,
+            "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+            "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+          }
+        },
+        "cap_panels": 16,
+        "nt": 128,
+        "order": 3,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "source_aligned": true,
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+      },
+      {
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+        "axes": {
+          "cap": {
+            "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+            "nodes": 160,
+            "panels": 32,
+            "q_first": 0.00043245227262647077,
+            "q_last": 0.29456754772737354,
+            "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+          },
+          "shoulder": {
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "nodes": 4275,
+            "panels": 855,
+            "q_first": 0.00014981595351801376,
+            "q_last": 1.9161915587412588,
+            "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+          }
+        },
+        "cap_panels": 32,
+        "nt": 128,
+        "order": 5,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "source_aligned": true,
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+      }
+    ]
+  },
+  "original_historical_parent_preserved": true,
+  "reintegrated_parent_fields": 0,
+  "restored": null,
+  "reused_natural_eigendecomposition": true,
+  "reused_natural_reference": true
+}
