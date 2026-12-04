@@ -86,11 +86,18 @@ class Complete:
         for sign in (-1,1):
             distance,j=tree.query(X+sign*r*N,k=1);i=int(distance.argmin());idx=int(j[i])
             balls.append(dict(sign=sign,margin=float(distance[i]-r),pair=[i,idx],chord=float(np.linalg.norm(X[idx]-X[i]))))
-        diameter=max(2*self.f.height,2*np.max(np.linalg.norm(W[0],axis=-1)),2*np.max(np.linalg.norm(self.donors[0][0],axis=-1)))
+        diameter=2*self.f.height
+        for i in (0,1,2):
+            a=int(np.argmin(X[:,i]));b=int(np.argmax(X[:,i]));diameter=max(diameter,float(np.linalg.norm(X[a]-X[b])))
+        # Every contributing chord has two actual cloud endpoints or the two known poles.
+        pole_cap=1/(self.c.cap.S*self.c.cap.h)
+        donor_peaks=[parent.geom.measures(q,.25) for q in self.donors]
+        known_peak=max([g['curvature_peak'],pole_cap]+[row['curvature_peak'] for row in donor_peaks if row['regular']])
+        g['sampled_donor_curvature']=donor_peaks;g['covered_whole_curvature']=float(known_peak)
         hard=self.ends(u);seams=[np.linalg.norm(W[:,i]-parent.six(tr),axis=-1).max(axis=-1).tolist() for i,tr in ((0,hard[0]),(-1,hard[1]))]
         if np.max(seams)>5e-7:raise ValueError('The same Cartesian hard rim lost its radial or angular second trace')
         g.update(fixed_metric=loc(Gmax),radial=loc(abs(G[...,0,0]-1)),mixed=loc(abs(G[...,0,1])),angular=loc(abs(G[...,1,1]-1)),
-                 height=f.height,observed_D_lower=float(diameter),axis_aware_curvature_times_diameter=float(g['curvature_peak']*diameter),
+                 height=f.height,observed_D_lower=float(diameter),axis_aware_curvature_times_diameter=float(known_peak*diameter),
                  donor_and_bridge_radius=float(np.linalg.norm(X,axis=1).max()),signed_balls=balls,original_label_seams=seams,
                  all_label_count=len(X),stations=len(s),angles=len(u))
         return g,dict(s=s,u=u,six=W,p=pp,fixed_gram=G)
