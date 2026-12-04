@@ -98,7 +98,7 @@ def compress(states):
     return [[float(a),float(b),k,str(a),str(b)] for a,b,k in out]
 
 
-def audit(curves,W,Qf,knots,sign_scale,ends,depth,subdepth):
+def audit(curves,W,Qf,knots,sign_scale,ends,depth,subdepth,negative_blend=0.):
     ctx.prec=160
     A=[ArcChart(c,depth) for c in curves]
     knots=[Q(float(t)) for t in knots];W=[Q(float(t)) for t in W];Qf=[Q(float(t)) for t in Qf]
@@ -110,12 +110,19 @@ def audit(curves,W,Qf,knots,sign_scale,ends,depth,subdepth):
         prod=f0*f1
         def normalized(v):
             return v/(v*v+c*c).sqrt()
-        if b<=ends[0] or prod<=0:
+        if b<=ends[0] or prod<=0 or negative_blend>0 and (f0>=0 or f1>=0):
             S.append((a,b,'nonpositive K'));return
         sf=combine(normalized(prod.lower()),normalized(prod.upper()))
         ww=combine(interval(min(w)),interval(max(w)))
         qq=combine(interval(min(q)),interval(max(q)))
         gg=combine(interval(gate(a,ends)),interval(gate(b,ends)))
+        if negative_blend>0.:
+            limits=[Q(0),Q(float(negative_blend))]
+            for fv in (f0,f1):
+                # The activation is monotone in the negative curvature. Binary
+                # endpoints are widened before exact smoothstep evaluation.
+                lo=Q(float(np.nextafter(-upper(fv),-np.inf)));hi=Q(float(np.nextafter(-lower(fv),np.inf)))
+                gg*=combine(interval(gate(lo,limits)),interval(gate(hi,limits)))
         z=ww*sf-qq*gg
         if z>=0:S.append((a,b,'nonpositive K'));return
         if prod>0 and z<0:
