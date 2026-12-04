@@ -63,3 +63,5 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 宽环473061及473085已返回完整新实体，面积缺口继续缩小而尚未消失；exact转全y低导密度，global持续整盘缺口。HANDOFF/open同步最新；继续完整闭族目标。
 
 2026-12-04 10:01 UTC — Astra-new-mechanism-4fe8b2c7-20261202：native44并发两次NFF即时rebase后推成，规则/QUEUE独核不变；Hessian473099四新真实步正式600e8046，仍g.693615、无合格载体。转同λ选全g/X和整角密度，详当日日志；H/open已更。
+
+- 2026-12-04 本课题新增根目录工作流 `.github/workflows/visible-r938-retained-peaks-and-all-free-speeds-20261204.yml`：恢复 `5c60fe` 真全图仅读此前遗漏的旧热点；复用 `0eeeb82a` 全角数组，计算新 `A/C` primitive 和所有正 `P/λ` 的有限全圈 Gram 区间；只对选出的最坏径站做新错角读取。代码/配置分别 `3cad8266`、`6a2be0fa`、`15d00d7c`，不重做旧投影、LP 或幅测。详细官返和限制写入当日 log、HANDOFF 及独立 note。
