@@ -65,7 +65,7 @@ def run(co,pose,h,o):
         lo=l.lower()
         for normal in (N,M):
             vcos=abs(P.dot(v,normal)/l).lower();theta=min(ar(1),max(ar(0),vcos)).asin()
-            x=min(l.lower()/2,theta/B)
+            x=min((l.lower()/2).lower(),(theta/B).lower())
             lo+=x-(theta.sin()-(theta-B*x).sin())/B
             # The two paid windows must lie disjointly on the unknown shortest
             # geodesic. Each is bounded by the original chord divided by two.
