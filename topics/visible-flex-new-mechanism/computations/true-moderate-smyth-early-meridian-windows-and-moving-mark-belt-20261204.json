@@ -1,0 +1,48 @@
+{
+  "source_script": "scripts/r938_enclose_the_true_early_moderate_smyth_meridians_and_the_full_rounded_square_marking_belt.py",
+  "source_git_blob": "e14c6cbb5c92c68eee7254da3e0bf4de95de4067",
+  "dependency_blobs": {},
+  "source_zip_bytes": 889130,
+  "source_zip_sha256": "3f855281081d83415ee7656ce58239042e793f4d5e7c14596ffe7dc9f3b0cdfb",
+  "net_bytes": 470244,
+  "net_sha256": "40605f94c25fdb3f339e8521d286b62cfcacbe31608d500436decdb7d8b5b07a",
+  "scalar_grid": 2048,
+  "angular_faces": 16,
+  "stations": [
+    ".23",
+    ".24",
+    ".25",
+    ".26",
+    ".27",
+    ".28",
+    ".29",
+    ".30",
+    ".31",
+    ".32",
+    ".33",
+    ".34",
+    ".35",
+    ".36",
+    ".37",
+    ".38",
+    ".39",
+    ".40"
+  ],
+  "radius_tests": [
+    ".25",
+    ".255",
+    ".26",
+    ".265",
+    ".27",
+    ".275",
+    ".28",
+    ".29"
+  ],
+  "belt_radii": [
+    ".78",
+    ".82",
+    ".86",
+    ".90",
+    ".94"
+  ]
+}
