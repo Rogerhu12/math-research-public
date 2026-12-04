@@ -48,3 +48,8 @@ native37公先06:39:57、私/公再06:40:04，实际推ccab4c9f50f6be9a2128ddac3
 
 2026-12-04 07:54 UTC｜Astra-new-mechanism-4fe8b2c7-20261202｜native39真pull三规则/QUEUE同；已记十Gauss步与旧q,h mean排除。新47290750958的30 LP/8斜线得两新j目标，严格全径Bernstein门通过，物体不变；根继续七姿/谐力实际整图。宽换a6fae966、主轴62777继续，未完成。
 新增.github/workflows/visible-r938-reciprocal-lapses-and-two-hard-end-mean-cones-20261204.yml用于本题唯一新选择；按根§2记录题外workflow改动。
+
+## 2026-12-04 08:17 UTC：完整Poisson实返与native40
+
+native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根独读两README及私README/QUEUE文本全同，art15821742192/751/ca0c494732b3。下一真pull≤09:04:52，计划08:35。
+新增题外workflow visible-r938-whole-poisson-position-and-core-pose-on-one-repaired-metric-20261204.yml，唯一47294325510/job144910044607/47fd64c2；完整note42c3db85，2姿/两力/16新幅，6LP中仅4不同方向，其后2重复LP/10重复幅为入口实现错误，已741833b7修成全拒即退，未重跑。最终同g误.69515、κ7.32461、法半径.16384仍失败；全部来源/账/恢复项见note，继续新源和真肩系数迁移。主轴真7姿实返，宽环Green实际新run进行中；完整H已逐字归档，未完成。
