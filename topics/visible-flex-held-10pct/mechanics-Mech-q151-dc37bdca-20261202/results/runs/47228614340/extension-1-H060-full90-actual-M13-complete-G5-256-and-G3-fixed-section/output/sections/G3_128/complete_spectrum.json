@@ -1,0 +1,19 @@
+{
+  "all_modes": true,
+  "coordinate_chart_sha256": "787ac927f2a298ffb15ee78f30fa634acd4f5ed5060c53306658de153db9462a",
+  "eigenvalues_sha256": "8ad13c226bbbe054ed05c66e2f0dfc61f051b1a33a95ef8cb59889acccb4915e",
+  "npz_sha256": "832af6c05c213e4eaf83323128f95f75b7459cd7ef6d5e2581502ef89d0d7d4c",
+  "physical_binding": {
+    "H": "b8d81f7f36a2b414b1edc30fe23ba3a6c906c094af6a228b66770a67b69cf1f0",
+    "H0": "a444cc0bfa8367ed326c6f7339a92f392748916d19c8069b6d2b6bc539b38a90",
+    "dimensions": [
+      9087,
+      9079
+    ],
+    "identity": "720c41a8e472603735980ebabf7c39569c454534b7304e23ba90c3aa5073d7f6",
+    "rows": "a5621512ffdc22cbf6db26673a2b067d827c5591ac86506aa76769ba82495435",
+    "x": "a8badb592d4a572b37933f433af28d97f98eae4d33855b86cde7da9f345fe288"
+  },
+  "physical_mode_sha256": "85dd66f44b02709a95f8e7367d7bba2871c8c89b74c9d966af37c4cc78800b57",
+  "saved_before_optional_mode_test": true
+}

@@ -1,0 +1,139 @@
+{
+  "actual_field": {
+    "actual_source": {
+      "points/full90/fine_bank.json": "44f2e3c75574c4aa0984e677e2ba6b78d867e10ba7974fdb21d368bdc46d9f6e",
+      "points/full90/progress.json": "b38b8b9d6594b401bea5060c6b2f4d3165f7cea9ee5944b47e79e2241ab40332",
+      "points/full90/result.json": "cb657019cd36251f51fc2ca2679bd63acaea89f68cb5021d5e14d1595f3ddeda",
+      "points/full90/states/a8badb592d4a572b37933f433af28d97f98eae4d33855b86cde7da9f345fe288-witness.npz": "3aec1c444cafaea80d652553d530dc7d16e3bab2f12c27f187636e7cf483ea6c",
+      "points/full90/states/a8badb592d4a572b37933f433af28d97f98eae4d33855b86cde7da9f345fe288.npz": "c5d909dec756348b4e322dc5034afed7343e00fe99211210cd4f38e1e248d00b",
+      "points/full90/states/fine_response.npz": "bc5654300e2fa8e474789dbc63bab7c6dea712dc16cfe9f23deee1f737a25c6f",
+      "source.json": "5d9300fc74b3a7b1c3c2381b9b83c1113fdd7459af27212d254c4507be9b6dc5",
+      "summary.json": "bb5d48366a46c00bd5f6fb9da79444c8937b22df9b172edad1fa76798b26d689"
+    },
+    "binary_gradient_sha256": "9b32e470ebb84da3889828891b0f183c8404019742ac7a9e8180c62f63761a7c",
+    "current_structure": {
+      "K": 57,
+      "levels": [
+        {
+          "meridian_columns": 57,
+          "new_size": 4632,
+          "old_size": 3948,
+          "retained_coordinate_sha256": "27a6519a9929e1e82ce805967ade4636a11c91541625c44604e9fa162724b84f"
+        },
+        {
+          "meridian_columns": 68,
+          "new_size": 5523,
+          "old_size": 4707,
+          "retained_coordinate_sha256": "3864d4272a50de5ba21ac5bcf374edfaae2baa24c64c6bf8eeaf6ea43b60eacc"
+        },
+        {
+          "meridian_columns": 90,
+          "new_size": 7305,
+          "old_size": 6225,
+          "retained_coordinate_sha256": "dce28077a99e624f149e545f16bdc2926e0bb1771f2c288f684c07d172ac6370"
+        },
+        {
+          "meridian_columns": 104,
+          "new_size": 8439,
+          "old_size": 7191,
+          "retained_coordinate_sha256": "422d5822993beca6e4969ca4ce6728910dce861c8e16f52ebf9d26dc75149fd3"
+        },
+        {
+          "meridian_columns": 112,
+          "new_size": 9087,
+          "old_size": 7743,
+          "retained_coordinate_sha256": "0264fbc3ba4dadb830b9802270ef51a624abf41f96920ae74f2ca58b2a67cbad"
+        }
+      ],
+      "material_rings": [
+        0.0027717919587358225,
+        0.0027717919587358225
+      ],
+      "new_M": 13,
+      "new_cartesian_coordinates": 1344,
+      "new_natural_metric_rank_checked": false,
+      "new_size": 9087,
+      "old_M": 11,
+      "old_size": 7743,
+      "unchanged_extra_fields": 15
+    },
+    "manifest": "89f42395fff6d5c2cac08dd961d524bc8b451b64f0b0db3e1ea23c8b4ee7c429",
+    "old_state": {
+      "iteration": 72,
+      "member": "points/full90/states/a8badb592d4a572b37933f433af28d97f98eae4d33855b86cde7da9f345fe288.npz",
+      "npz_sha256": "c5d909dec756348b4e322dc5034afed7343e00fe99211210cd4f38e1e248d00b",
+      "x_sha256": "a8badb592d4a572b37933f433af28d97f98eae4d33855b86cde7da9f345fe288"
+    },
+    "producer": "47200813531/1/H060-full90-actual-M11-to-M13-membrane-peak/15775098600/0c5898b01dd00ea952b7c7426273fc1d43412ac6d4bd23e086507ae1f08ac193",
+    "registered_rule": {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "nodes": 160,
+          "panels": 32,
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354,
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 4275,
+          "panels": 855,
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588,
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+        }
+      },
+      "cap_panels": 32,
+      "nt": 128,
+      "order": 5,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    },
+    "retained_original_six_jet_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "contract": "0c34091e6774d07994e9c21dec1afe4ee9bd6505c109def740affe5bec766f8c",
+  "deformed_H_blocks_reused_from_other_fields": 0,
+  "fixed_section_size": 9079,
+  "new_equilibria": 0,
+  "new_natural_blocks": 0,
+  "qualified_angle": {
+    "ZIP_SHA256": "814d722cce4ad148f433bc0891a27304e2600373c4141769eca508435e65ff79",
+    "artifact": "15780389484",
+    "attempt": "1",
+    "case": "H060-full90-actual-M13-G5-angular-128-to256",
+    "members": {
+      "angular_result.json": "6fa96d2435f4b8a550a70f449667a0df1e035aebb76617a86be0faca548ea54c",
+      "same_field.npz": "75334a3ce0cd4d1a288a2ed9ece23304f8012e36a77ae20a876e631e50ffaaea"
+    },
+    "receipt_sha256": "d806577006dfbd46e859c7acc60bf8d16646d0884586b581aa4adb97dbce73fc",
+    "run": "47214967981"
+  },
+  "raw_size": 9087,
+  "reference": {
+    "added_columns": 1344,
+    "border_skew_norm_over_full_matrix_norm": 1.1828324659243375e-16,
+    "complete_HVP_relative": 7.663810923977319e-16,
+    "maximum_native_HVP_relative": 6.549688612048413e-15,
+    "old_block_reused": true,
+    "old_dimension": 7743,
+    "physical_matrix_sha256": "a444cc0bfa8367ed326c6f7339a92f392748916d19c8069b6d2b6bc539b38a90",
+    "restored_blocks": 0,
+    "retained_matrix_sha256": "47d93f2d965ff0a021b5e1c1189a53fb552b0a9ba4b1de8f820695c3a17847c0",
+    "source_blocks": 328,
+    "used_as_metric_only": true,
+    "wall_seconds": 510.5569168779999
+  }
+}
