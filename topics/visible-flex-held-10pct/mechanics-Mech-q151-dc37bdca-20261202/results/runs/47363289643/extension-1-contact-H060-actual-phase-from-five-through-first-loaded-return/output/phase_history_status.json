@@ -1,0 +1,9 @@
+{
+  "completed_explicitly": [],
+  "exact_transition_replays": [],
+  "first_five_degree_candidate_from_archived_multilevel_continuation": true,
+  "last_index": 1,
+  "model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "requested_last_index": 144,
+  "schedule": "0 to 360 to 0 in five-degree increments; second cycle from the actual first end"
+}
