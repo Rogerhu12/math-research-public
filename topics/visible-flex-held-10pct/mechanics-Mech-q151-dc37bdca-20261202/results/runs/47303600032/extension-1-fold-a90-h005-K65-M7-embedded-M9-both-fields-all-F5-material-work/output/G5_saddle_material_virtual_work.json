@@ -1,0 +1,545 @@
+{
+  "original_M7_x_sha256": "3bdb14d54101b02821bb9e14510593f96abbb8e85bf388001d461e4b0aee3c30",
+  "x_in_test_coordinates_sha256": "48a69b1f90ddab3cc3bc99609a86fa4d9c41c8824e396b5bf6d9fc459aa50ba8",
+  "energy_replay_J": [
+    4.035463272625337e-08,
+    8.335229089275175e-08
+  ],
+  "G_source_full_gradient_sha256": "0af04de0bbc82428d6162696ddf7aaf39756ecacf03b1f927a61d6b7014e35ff",
+  "C_mm": 7.610144301940094,
+  "retained_M7_max_physical_force_replay": 8.670212437103097e-26,
+  "extended_M9_fixed_section_inf": 0.0023520427591521634,
+  "extended_M9_fixed_section_l2": 0.0026785767594051397,
+  "columns": [
+    {
+      "direction": "5",
+      "natural_reference_identified": true,
+      "virtual_work": 0.00043701157772228067,
+      "normalized": true,
+      "adjoint_work": 0.00043701157772228696,
+      "old_section_leakage_bound": 4.2577662372427915e-14,
+      "summation_roundoff_estimate": 4.9713547916199876e-14,
+      "observed_uncertainty": 9.229749866122821e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "10",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0008299015090750054,
+      "normalized": true,
+      "adjoint_work": 0.000829901509075006,
+      "old_section_leakage_bound": 5.305873433464097e-14,
+      "summation_roundoff_estimate": 5.502374295688357e-14,
+      "observed_uncertainty": 1.0808301939261078e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "15",
+      "natural_reference_identified": false,
+      "virtual_work": -4.499002699799977e-11,
+      "normalized": false,
+      "adjoint_work": -4.499002699801261e-11,
+      "old_section_leakage_bound": 1.2333108441916934e-18,
+      "summation_roundoff_estimate": 1.7918421977333274e-19,
+      "observed_uncertainty": 1.4125079046515664e-18,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "20",
+      "natural_reference_identified": true,
+      "virtual_work": -0.0014359030825841232,
+      "normalized": true,
+      "adjoint_work": -0.001435903082584123,
+      "old_section_leakage_bound": 1.559526335897804e-13,
+      "summation_roundoff_estimate": 5.860281997075196e-14,
+      "observed_uncertainty": 2.1455567040096685e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "25",
+      "natural_reference_identified": true,
+      "virtual_work": -0.0016549985949130186,
+      "normalized": true,
+      "adjoint_work": -0.0016549985949130188,
+      "old_section_leakage_bound": 1.172988224844476e-13,
+      "summation_roundoff_estimate": 5.719074732932577e-14,
+      "observed_uncertainty": 1.7448978665420785e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "30",
+      "natural_reference_identified": false,
+      "virtual_work": 1.5564009529378723e-10,
+      "normalized": false,
+      "adjoint_work": 1.5564009529378578e-10,
+      "old_section_leakage_bound": 1.781845774607077e-18,
+      "summation_roundoff_estimate": 2.4643553714947724e-19,
+      "observed_uncertainty": 2.0282827593226262e-18,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "35",
+      "natural_reference_identified": true,
+      "virtual_work": 0.001897629372524494,
+      "normalized": true,
+      "adjoint_work": 0.0018976293725244937,
+      "old_section_leakage_bound": 6.442688124015353e-14,
+      "summation_roundoff_estimate": 4.832176100964105e-14,
+      "observed_uncertainty": 1.1274885909022907e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "40",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0018998462280170219,
+      "normalized": true,
+      "adjoint_work": 0.0018998462280170275,
+      "old_section_leakage_bound": 5.1829381033342086e-14,
+      "summation_roundoff_estimate": 4.242978492068642e-14,
+      "observed_uncertainty": 9.426480380532542e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "45",
+      "natural_reference_identified": false,
+      "virtual_work": -2.2044784834851453e-10,
+      "normalized": false,
+      "adjoint_work": -2.204478483485213e-10,
+      "old_section_leakage_bound": 3.4232804141218403e-19,
+      "summation_roundoff_estimate": 1.2250804572737091e-19,
+      "observed_uncertainty": 4.648428596808202e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "50",
+      "natural_reference_identified": true,
+      "virtual_work": -0.001679226054727895,
+      "normalized": true,
+      "adjoint_work": -0.0016792260547278883,
+      "old_section_leakage_bound": 4.883811142335087e-14,
+      "summation_roundoff_estimate": 4.043747665935424e-14,
+      "observed_uncertainty": 8.928231013617452e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "55",
+      "natural_reference_identified": true,
+      "virtual_work": -0.001501072534817455,
+      "normalized": true,
+      "adjoint_work": -0.0015010725348174549,
+      "old_section_leakage_bound": 2.2352634696096037e-14,
+      "summation_roundoff_estimate": 4.4166083336534033e-14,
+      "observed_uncertainty": 6.651893487306457e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "60",
+      "natural_reference_identified": false,
+      "virtual_work": 1.4270245843419751e-10,
+      "normalized": false,
+      "adjoint_work": 1.427024584341124e-10,
+      "old_section_leakage_bound": 5.706865436927164e-19,
+      "summation_roundoff_estimate": 1.6709932264716105e-19,
+      "observed_uncertainty": 7.37870988394788e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "65",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0011661700286263652,
+      "normalized": true,
+      "adjoint_work": 0.001166170028626363,
+      "old_section_leakage_bound": 4.114106218498698e-14,
+      "summation_roundoff_estimate": 4.725372336590223e-14,
+      "observed_uncertainty": 8.839695395523419e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "70",
+      "natural_reference_identified": true,
+      "virtual_work": 0.001034922679253245,
+      "normalized": true,
+      "adjoint_work": 0.0010349226792532367,
+      "old_section_leakage_bound": 5.127471729121021e-14,
+      "summation_roundoff_estimate": 4.627890891027209e-14,
+      "observed_uncertainty": 9.756186613799319e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "75",
+      "natural_reference_identified": false,
+      "virtual_work": -1.861552451777341e-10,
+      "normalized": false,
+      "adjoint_work": -1.861552451778256e-10,
+      "old_section_leakage_bound": 4.342955473420881e-19,
+      "summation_roundoff_estimate": 1.8013058380140674e-19,
+      "observed_uncertainty": 6.145176379987585e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "80",
+      "natural_reference_identified": true,
+      "virtual_work": -0.0006817610265781993,
+      "normalized": true,
+      "adjoint_work": -0.0006817610265782009,
+      "old_section_leakage_bound": 3.995090309566198e-14,
+      "summation_roundoff_estimate": 3.8683115820886626e-14,
+      "observed_uncertainty": 7.863564521980733e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "85",
+      "natural_reference_identified": true,
+      "virtual_work": -0.00037649276560865723,
+      "normalized": true,
+      "adjoint_work": -0.0003764927656086576,
+      "old_section_leakage_bound": 4.8587366531318594e-14,
+      "summation_roundoff_estimate": 3.2286955825163324e-14,
+      "finite_steps": [
+        0.0001,
+        -0.0001,
+        5e-05,
+        -5e-05
+      ],
+      "energy_changes_J": [
+        -3.6508923575682555e-11,
+        3.878962928404948e-11,
+        -1.853955005079631e-11,
+        1.9109726476695604e-11
+      ],
+      "independent_centered_derivatives": [
+        -0.0003764927642986602,
+        -0.00037649276527491914
+      ],
+      "actual_C_S_mm": [
+        [
+          7.6101443019400925,
+          9.953898076818291e-17
+        ],
+        [
+          7.6101443019400925,
+          6.371118116522052e-17
+        ],
+        [
+          7.6101443019400925,
+          4.634531168061285e-17
+        ],
+        [
+          7.6101443019400925,
+          7.526174595045378e-17
+        ]
+      ],
+      "minimum_area_ratio": [
+        0.9999169759327275,
+        0.9999168580011122,
+        0.9999170949577102,
+        0.9999170359918361
+      ],
+      "pose_eigen_mm2": [
+        1866.5311533079728,
+        1866.531151968044,
+        1866.5311529729686,
+        1866.5311523030352
+      ],
+      "maximum_gauge_residual": 7.910610100997362e-15,
+      "finite_trials_preserved_section": true,
+      "observed_uncertainty": 1.0571336518099813e-12,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "90",
+      "natural_reference_identified": false,
+      "virtual_work": -1.2683498890938998e-10,
+      "normalized": false,
+      "adjoint_work": -1.2683498890941043e-10,
+      "old_section_leakage_bound": 3.6108745002520394e-19,
+      "summation_roundoff_estimate": 1.0648446423714176e-19,
+      "observed_uncertainty": 4.675923611331123e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "95",
+      "natural_reference_identified": true,
+      "virtual_work": -0.00037649276561493357,
+      "normalized": true,
+      "adjoint_work": -0.00037649276561493167,
+      "old_section_leakage_bound": 4.108049933827332e-14,
+      "summation_roundoff_estimate": 3.228696834571135e-14,
+      "finite_steps": [
+        0.0001,
+        -0.0001,
+        5e-05,
+        -5e-05
+      ],
+      "energy_changes_J": [
+        -3.6508923575985626e-11,
+        3.878962928492596e-11,
+        -1.8539550051090756e-11,
+        1.910972647743112e-11
+      ],
+      "independent_centered_derivatives": [
+        -0.00037649276430455793,
+        -0.00037649276528521874
+      ],
+      "actual_C_S_mm": [
+        [
+          7.6101443019400925,
+          2.9227622849550694e-17
+        ],
+        [
+          7.6101443019400925,
+          1.3747165724507224e-16
+        ],
+        [
+          7.610144301940089,
+          7.190537789695862e-17
+        ],
+        [
+          7.6101443019400925,
+          4.9698291602319e-17
+        ]
+      ],
+      "minimum_area_ratio": [
+        0.9999169759327269,
+        0.9999168580011127,
+        0.9999170949577095,
+        0.9999170359918369
+      ],
+      "pose_eigen_mm2": [
+        1866.5311533079732,
+        1866.5311519680438,
+        1866.5311529729686,
+        1866.5311523030348
+      ],
+      "maximum_gauge_residual": 7.911260622300853e-15,
+      "finite_trials_preserved_section": true,
+      "observed_uncertainty": 1.0540301758408166e-12,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "100",
+      "natural_reference_identified": true,
+      "virtual_work": -0.0006817610265832798,
+      "normalized": true,
+      "adjoint_work": -0.0006817610265832785,
+      "old_section_leakage_bound": 6.554830706337178e-14,
+      "summation_roundoff_estimate": 3.868303016060901e-14,
+      "observed_uncertainty": 1.0423263826658777e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "105",
+      "natural_reference_identified": false,
+      "virtual_work": 6.121133872143998e-10,
+      "normalized": false,
+      "adjoint_work": 6.121133872144187e-10,
+      "old_section_leakage_bound": 7.166668542312047e-19,
+      "summation_roundoff_estimate": 1.8580317651779767e-19,
+      "observed_uncertainty": 9.024889525055145e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "110",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0010349226792526454,
+      "normalized": true,
+      "adjoint_work": 0.0010349226792526454,
+      "old_section_leakage_bound": 5.90943303335013e-14,
+      "summation_roundoff_estimate": 4.627881976774933e-14,
+      "observed_uncertainty": 1.0537315010125064e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "115",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0011661700286248685,
+      "normalized": true,
+      "adjoint_work": 0.0011661700286248623,
+      "old_section_leakage_bound": 2.8735977510546194e-14,
+      "summation_roundoff_estimate": 4.725358553696422e-14,
+      "observed_uncertainty": 7.599585142011083e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "120",
+      "natural_reference_identified": false,
+      "virtual_work": 5.536899188320759e-10,
+      "normalized": false,
+      "adjoint_work": 5.536899188320677e-10,
+      "old_section_leakage_bound": 4.543142632424516e-19,
+      "summation_roundoff_estimate": 2.415606101675869e-19,
+      "observed_uncertainty": 6.958830418185874e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "125",
+      "natural_reference_identified": true,
+      "virtual_work": -0.0015010725348186065,
+      "normalized": true,
+      "adjoint_work": -0.0015010725348186022,
+      "old_section_leakage_bound": 4.909825326682602e-14,
+      "summation_roundoff_estimate": 4.416591189479496e-14,
+      "observed_uncertainty": 9.326850197031093e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "130",
+      "natural_reference_identified": true,
+      "virtual_work": -0.0016792260547258745,
+      "normalized": true,
+      "adjoint_work": -0.0016792260547258662,
+      "old_section_leakage_bound": 5.634076474057445e-14,
+      "summation_roundoff_estimate": 4.043723242807198e-14,
+      "observed_uncertainty": 9.678623710515732e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "135",
+      "natural_reference_identified": false,
+      "virtual_work": -4.2619520409788776e-10,
+      "normalized": false,
+      "adjoint_work": -4.2619520409792085e-10,
+      "old_section_leakage_bound": 1.8226552034642541e-19,
+      "summation_roundoff_estimate": 1.2458642632733618e-19,
+      "observed_uncertainty": 3.068850338982637e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "140",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0018998462280153646,
+      "normalized": true,
+      "adjoint_work": 0.0018998462280153672,
+      "old_section_leakage_bound": 4.408846525264954e-14,
+      "summation_roundoff_estimate": 4.242955588687267e-14,
+      "observed_uncertainty": 8.652062322473617e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "145",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0018976293725225517,
+      "normalized": true,
+      "adjoint_work": 0.0018976293725225537,
+      "old_section_leakage_bound": 6.060793713886096e-14,
+      "summation_roundoff_estimate": 4.8321655508003156e-14,
+      "observed_uncertainty": 1.0893154421077459e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "150",
+      "natural_reference_identified": false,
+      "virtual_work": -3.084356825074433e-10,
+      "normalized": false,
+      "adjoint_work": -3.084356825075009e-10,
+      "old_section_leakage_bound": 4.790572085167776e-19,
+      "summation_roundoff_estimate": 1.4938220661870098e-19,
+      "observed_uncertainty": 6.284970075856275e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "155",
+      "natural_reference_identified": true,
+      "virtual_work": -0.0016549985949121794,
+      "normalized": true,
+      "adjoint_work": -0.001654998594912186,
+      "old_section_leakage_bound": 1.2692286666244155e-13,
+      "summation_roundoff_estimate": 5.719060491355891e-14,
+      "observed_uncertainty": 1.8411997678903537e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "160",
+      "natural_reference_identified": true,
+      "virtual_work": -0.0014359030825764835,
+      "normalized": true,
+      "adjoint_work": -0.001435903082576493,
+      "old_section_leakage_bound": 1.7904428885014606e-13,
+      "summation_roundoff_estimate": 5.860263831057075e-14,
+      "observed_uncertainty": 2.376564681398347e-13,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "165",
+      "natural_reference_identified": false,
+      "virtual_work": 2.9953867965339705e-11,
+      "normalized": false,
+      "adjoint_work": 2.995386796526407e-11,
+      "old_section_leakage_bound": 6.554847612968356e-19,
+      "summation_roundoff_estimate": 1.6973040003795674e-19,
+      "observed_uncertainty": 8.252907966620527e-19,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    },
+    {
+      "direction": "170",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0008299015090661138,
+      "normalized": true,
+      "adjoint_work": 0.0008299015090661112,
+      "old_section_leakage_bound": 4.397178505853248e-14,
+      "summation_roundoff_estimate": 5.502375919789595e-14,
+      "observed_uncertainty": 9.899814634164239e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "175",
+      "natural_reference_identified": true,
+      "virtual_work": 0.0004370115777131519,
+      "normalized": true,
+      "adjoint_work": 0.00043701157771314995,
+      "old_section_leakage_bound": 4.2823007312521525e-14,
+      "summation_roundoff_estimate": 4.971356939686207e-14,
+      "observed_uncertainty": 9.253852827329407e-14,
+      "rejects_stationarity_at_original_inner_gate": true,
+      "rejects_engineering_stationarity": true
+    },
+    {
+      "direction": "85/95 central chord",
+      "natural_reference_identified": false,
+      "virtual_work": -0.00010578069698899886,
+      "normalized": false,
+      "adjoint_work": -0.00010578069698899882,
+      "old_section_leakage_bound": 1.1762226575740459e-14,
+      "summation_roundoff_estimate": 3.2245018423927132e-15,
+      "observed_uncertainty": 1.498676907571464e-14,
+      "rejects_stationarity_at_original_inner_gate": false,
+      "rejects_engineering_stationarity": false
+    }
+  ],
+  "any_individual_resolved_engineering_descent": true,
+  "grade": "A failure excludes the retained field. Small individual work does not certify joint stationarity."
+}
