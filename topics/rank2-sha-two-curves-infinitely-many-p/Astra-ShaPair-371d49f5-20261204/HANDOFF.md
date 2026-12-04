@@ -50,9 +50,11 @@
 
 - R30：四条真实第三曲线标记点非挠、两列根号(+,-)及C11独立第二点给明确fine行；转置Kato提升障碍在每p为奇正维。PT配对等于原唯一finite提升的p局部值，尚未计算，不重命名为已结清R12。
 
+- R31：在generic R17族，把原J一次系数精确等价为B₂真实norm-Q Brandt邻点的带权离散对数和。整个旧toric向量逐点为零，故无需求移动JL泛函导数；full residual principal series与两class-number-one参考给同一整模型的参考单位。非无穷p非零证明。
+
 新短证排除#55 R24四模型中任一椭圆坐标差为挠的二次点给两自由迹；137侧为新增，219侧引用旧分析并给统一逆图，见notes/three-adic-exclusion-of-quadratic-torsion-differences.md。
 
-当前工作：反对角使dominant固定，核全旧level迹的narrow四点Kummer和及wide两端标记。旧norm-cosets必须保留，不能统写Hamilton；判别式3的JL筛选正在全文审核。另核原Waldspurger首导的实际Brandt权和R30的finite提升/通常上界。R23 primitive有界性已付，仍无原J比较。
+当前工作：反对角使dominant固定，核全旧level迹的narrow四点Kummer和及wide两端标记。旧norm-cosets必须保留，不能统写Hamilton；判别式3的JL筛选正在全文审核。继续原Brandt带权和的算术及真实real-torus/geodesic首导，核R30的finite提升/通常上界。R23 primitive有界性已付，仍无原J比较。
 
 ## 同步、规则与环境
 
@@ -70,5 +72,5 @@
 <!-- LIVE_PULL_END -->
 
 <!-- API_SYNC_BEGIN -->
-故障期API核公库main `12fe6932b00f9254d9dad968ae1ac075bb62ca0a`（2026-12-04T09:26:00+08:00），根与题面README blob均未变；此为远端读取，未记实际pull，恢复后补pull。R28统一权补篇评论#53/7397443339、#55/7397443688成功。
+故障期API核公库main `197d278dcca6cb881fa7dbeed88de81078e5f0dc`（2026-12-04T09:36:56+08:00），根与题面README blob均未变；未记实际pull，恢复后补pull。三进/文献增量评论#53/7397868159、#55/7397868538成功。
 <!-- API_SYNC_END -->

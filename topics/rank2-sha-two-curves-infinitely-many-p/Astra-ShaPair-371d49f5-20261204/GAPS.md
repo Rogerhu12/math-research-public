@@ -158,3 +158,8 @@ The transposed R12 extension gives a test on the *same* unique crystalline lift 
 [derived-Hecke核对](notes/literature-increment-derived-hecke-20261204.md)保留DHRV的实际输入和分歧范围；强Q族实二次Stark单位的p次离散对数为零，不能用作原四次项的非零输入。
 
 [三进排除](notes/three-adic-exclusion-of-quadratic-torsion-differences.md)证明#55 R24四模型的二次点若任一因子与共轭之差为挠，至少一条自由迹为零。新增覆盖137坐标；保留两差均非挠的真实转移，不计算R12的局部值。
+
+
+## R31：原始一次项的实际有限带权和
+
+[R31](results/R31-the-original-first-coefficient-as-a-marked-definite-toric-jet.md)在generic R17族（$\lambda\not\equiv\pm1$）将原J一次系数与实际B₂ toric jet双向等价。固定旧CM类向量在每个项目行都为零，不含待求的移动JL泛函导数；primitive全局模型的参考周期由class-number-one的两个真实水平邻点证为单位。所剩是式(8a)的带权离散对数和：二次式和dyadic值域均固定，但norm-Q理想生成元把这些值分配到项目行的方式随Q变化。无权乘积已为常数且总和为零，不能删除Brandt权。这里不是R16的$\lambda=-1$强支；未证明任一原usual主部在无穷p有限。

@@ -84,3 +84,6 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 - [R30](results/R30-the-transposed-kato-obstruction-on-the-four-actual-third-curves.md)：四条真实第三曲线的标记点均非挠、两列根号各为(+,-)，故转置R12的有理全局障碍空间在每个好研究p均为奇正维。C11新增独立有理点给明确fine Kummer行；指定Kato类的障碍与唯一全局finite提升的实际p处值精确配对。未计算该值，亦未把辅助曲线群冒充原usual上界。附全有理算术核验证书。
 
 R28的[权趋中心统一归一补篇](results/R28-supplement-uniform-ordinary-normalization-near-the-central-weight.md)：实际两份完整m阶矩的arch/CM因子逐项取消；真holomorphic test是Rankin–Cohen bracket除binomial，ordinary投影恰读原D⁻¹的p-depleted级数。旧权一点étale和primitive Katz非零给独立于h、Q的截断损失；不将指定残余packet上的投影宣称成全Q-new统一分离，也未证原四次首项非零。
+
+
+- [R31](results/R31-the-original-first-coefficient-as-a-marked-definite-toric-jet.md)：generic R17族上，原$J$的一次增广系数非零恰等价于真实definite toric period的一次项非零，后者由固定dyadic型上的$Q+1$个实际norm-$Q$ Brandt邻点及给定二次式的离散对数精确读出。逐点旧向量为零消去移动泛函导数；同一primitive整模型内参考周期为单位，并保真实复共轭因子。尚未证明这个带权和在无穷研究素数上非零。
