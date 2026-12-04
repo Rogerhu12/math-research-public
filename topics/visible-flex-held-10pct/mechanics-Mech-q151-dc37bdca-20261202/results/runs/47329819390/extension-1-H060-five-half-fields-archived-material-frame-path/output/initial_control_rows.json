@@ -1,0 +1,12 @@
+{
+  "source": {
+    "original_native_physical_rows_sha256": "554e604a38529e2cf48d6023ed8892dd1eb9461b8326718c6387eaaa91e2a754",
+    "canonical_native_physical_rows_sha256": "4c629ccfebcf9bfe6327ddaf7a4f1409f5106a11c3e3e9207f2b06c86d70863d"
+  },
+  "current": {
+    "original_native_physical_rows_sha256": "554e604a38529e2cf48d6023ed8892dd1eb9461b8326718c6387eaaa91e2a754",
+    "canonical_native_physical_rows_sha256": "4c629ccfebcf9bfe6327ddaf7a4f1409f5106a11c3e3e9207f2b06c86d70863d"
+  },
+  "all_row_hashes_equal": true,
+  "initial_force_source": "original same-frame force"
+}

@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "c9c14c003b384a7f3617c79594c7631498bbbe59d4daced10865d6d78b71b46e",
+  "kind": "ValueError",
+  "reason": "Natural complement is unresolved in the registered physical directions"
+}
