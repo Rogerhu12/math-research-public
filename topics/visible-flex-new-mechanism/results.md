@@ -1,5 +1,12 @@
 # 结果索引
 
+## 两对真实接收口与单标量空间恢复（2026-12-04 11:52 UTC）
+
+- [在一个平方距离上发展完整位置](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)给出固定度量的 Gauss–Codazzi 余量、两端位置和相对旋架、实际 Gram 的误差界以及六个位置导数。凸上环可以选硬件四面体的内点，得到统一的正支撑下界。
+- [全相位硬口转动](notes/2026-12-04-47324466374-the-entire-circle-of-finite-killing-phases-and-the-rotational-comparison-on-the-ruled-rim.md)、[两个径矩与全纬法速](notes/2026-12-04-47325028063-the-new-supported-cap-fits-both-rim-moments-only-after-releasing-the-angular-normal-speed-in-fifteen-foliations.md)和[球面双前沿](notes/2026-12-04-47327555089-the-two-spherical-distance-fronts-miss-the-height-area-and-normal-speed-of-the-new-supported-cap.md)均使用登记的肩端或同一新小芯。前者的全相位符号成立于两个冻结模型，后两项的实际场均未达到法速与闭合目标。
+- [四个有真实开领的完整位置](notes/2026-12-04-47325936930-four-complete-cartesian-annuli-on-the-new-supported-core-fail-after-finite-interpolation-and-hard-collar-restoration.md)保留每个真实物料接缝，但空间半径、度量、曲率和有向法球均有独立失败读数。
+- [宽肩原上盘的支撑越界](notes/2026-12-04-47323866522-the-upper-hard-wide-support-plane-cuts-through-the-registered-lower-rim.md)与[新缩切真盘的完整有向支撑](notes/2026-12-04-47327290306-the-complete-wide-lower-rim-supports-a-new-entire-analytic-smyth-disk.md)使用不同硬件。后者给出真实上环的空间存在结论及两侧管，其余保护肩与同一旋转度量仍须接合。
+
 ## 新极帽、整环支撑及硬圈的整体约束（2026-12-04 11:17 UTC）
 
 - [下方凸补与收缩支撑面](results/R938-the-relieved-rim-admits-a-convex-closure-and-forces-support-inequalities-on-a-positive-polar-tail.md)同时说明如何用已知空间变换消去入端平段的法向图退化。[两件旧帽的实际越界](notes/2026-12-04-47318712294-the-new-ruled-rim-does-not-support-either-receiving-core-at-the-admitted-height.md)和[另选半径与张角后的新帽](notes/2026-12-04-47321413886-a-new-sphere-radius-and-cut-clear-both-physical-support-directions.md)各有单独回执。
