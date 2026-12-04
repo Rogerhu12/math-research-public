@@ -15,3 +15,9 @@
 - [R7](results/R7-offdiagonal-residue-and-zero-actual-mixed-coefficients.md)（已证明，中间结果）：对每个充分大分裂研究 p，存在真实原 Gaussian 辅助 Q1 和正密度的真实 Q2，使 #86 R12 的同一有理方向提升在 Q2 非 p 次幂，但两原曲线在 Q1Q2 的真实 mixed 二次系数模 p 同时为零。使用原 usual cochain、真实 finite Fitting 等号及双辅助 Selmer complex；排除该 off-diagonal 读数直接代替原 mixed 的做法，不断言原对角消失。
 
 - [R8](results/R8-original-single-first-division-unit.md)（已证明，中间结果）：原 CLS 的 p⁴ 消失等价于完整一级 Robert 乘积 V 在原扭曲 J=Q(i,E_d[π]) 的选定局部域为 p⁴ 次幂。其局部 Kummer 类的阶在 v_p(c_p)=2、3、≥4 时分别为 p²、p、1；V及未截断的负一次矩均非零、非挠。积分常数、Gauss赋值、周期单位、最小域不含μ_p及log滤过均明确。无穷 p 的局部非零未证。
+
+- [R9](results/R9-original-hilbert-diagonal-and-residual-localization.md)（已证明，中间结果）：原 Hilbert 对角的 E₁ 残余局部化中 1+U_Q 可逆；同一原形式有正密度真实非零分量落在 U_Q=−1 的其他系统。原局部化的无穷研究p非零未证。正式提交 f32be9adac2c0302838d33467b4ee0cd0f69bde7。
+
+- [R10](results/R10-centered-gaussian-harmonic-error-and-dilation-cost.md)（已证明，中间结果）：完整中心高斯换权误差恰从 v_τ=p+4 开始；真实消除p、2p−1共振的整CM滤器必付p²乘子成本，失去原p⁴读数。未排除固定低阶滤器或完整椭圆核。正式提交 28ff9394c725ea8ea5e9445356de9f219f3faaef。
+
+- [R11](results/R11-period-free-etale-formula-for-original-cls-digits.md)（已证明，中间结果）：两原 CLS c_p 的模π⁴数字由相反 étale 一级除法代数上的四个固定有理核、除法多项式与有限二项式校正的迹给出。两个 Mellin 零点允许整体换周期；最终式(9)在原代数中且无周期/框架选择。未证明完整迹对无穷研究p非零。
