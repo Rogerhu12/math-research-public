@@ -28,7 +28,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install numerical libraries
-        run: python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
       - name: Measure both full angular grids on three new smooth bodies
         run: |
           python - <<'PY'
