@@ -46,16 +46,17 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 - [R8](results/R8-prime-support-of-the-actual-gaussian-cm-norm.md)：#86原特征零CM范数$V_Q$的真素支撑界。固定坏素外，分裂素$\ell\ll Q$、全部$\ell\ll Q^2$；原标记的本原Serre–Tate提升环排除新增竖分量，水平判别式界及Lauter–Viray给二次分裂型。它不证明原幂剩余非平凡。f56738bb3b7526625d2efe83a36475183c7999b5。
 - [R9](results/R9-signed-split-prime-valuations-of-the-actual-cm-norm.md)：实际CM范数在好分裂素数的有符号赋值等于各真实标记Gaussian非对角虚部的乘积赋值；保留源扣$Q^2+Q$与固定修正。7a9ef028f35eb46dc0308ae79e7aec2f0fece560。
 - [R10](results/R10-signed-inert-prime-valuations-of-the-actual-cm-norm.md)：惰好素数的全部真局部权为Gross提升长度$(1+v_\ell N(x+ixi))/2$，或既有CM标记的$v_\ell\operatorname{Im}x$；实际正负重数、源扣和固定修正全保留。d1e5fbc8c40edaacf2a1f53e51bbc4838eb89e11。
-- [R11](results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md)：新固定曲线$C_L$、$L=(5,5,13)$的真CM范数同原完整剩余，且与原范数的商在特征零精确等于方向乘积之商；#86 R12/R14的移动$P$给真实赋值$-2m[F:\mathbf Q]$、高度和固定域Kummer独立。尚无自身$Q$处整积非零。
+- [R11](results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md)：新固定曲线$C_L$、$L=(5,5,13)$的真CM范数同原完整剩余，且与原范数的商在特征零精确等于方向乘积之商；#86 R12/R14的移动$P$给真实赋值$-2m[F:\mathbf Q]$、高度和固定域Kummer独立。尚无自身$Q$处整积非零。22fa18e0bfa5154478a32d330ccd3277140cbabd。
+- [R12](results/R12-off-diagonal-kummer-readings-of-two-actual-cm-norms.md)：两个真实范数的对角剩余相同，但任意兼容有理阿贝尔$R$进程上外部Kummer读数以密度$1-1/p$不同；排除不依方向的共同原混合坐标身份。
   
 #85 R3 ground Fitting、R4真MW高度，以及#86 R7/R8原CM/Hecke对象、R10固定S单位消去、R11精确整数乘积均复用。我们独立得到的同一R11重排不重复登记。仍缺移动原乘积的跨研究素数非消失；其固定数域不使所有移动值成为同一固定Kummer元素。
 
 ## 同步、规则与环境
 
-最近两库 actual pull 的规则核读提交为公开0a273a90b7496b3ad35bc7f95676542af035bb1f、私有40dcc7ff112c1fdb7ac1a7657cab3d50beb959fb。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
+最近两库 actual pull 的规则核读提交为公开6985825a73420c3cd87b00a033d1936f5cde2ad1、私有40dcc7ff112c1fdb7ac1a7657cab3d50beb959fb。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
 
 执行端多次断连、临时盘重置，已仅重建本会副本；最近在 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。R5 原生非快进后立即 rebase，继而断连恢复超时，依根规矩用小文本 API 顺推，父提交检查与 force=false 始终保持；R9原生会话又因network approval cancelled/502中断，远端路径核实未发布后按根8/17改小文本顺推。详见log。令牌只在命令行临时环境。R4为45db0d31d1d0c434ef255811a766a9fd5b24d5fb，R5为51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219，#84合并评论7425139173已成功，先前次级限流已退避处理。
 
 增量核读 #85 R4（953a1a2a006a6a71a8066fec9d80fbf9fba486d9）的真实 tame MW 高度：可与完整 Selmer 障碍矩阵同 q 非退化，未去掉 $T_p\Sha$ 自由商。#85 R5 的高角色阶复非消失与母题 R1135 的普通点对数深度非整除正在核具体接口，未当作原二阶非零。主目标仍未完成。
 
-已启用每小时自动接续研究，首次下一轮为台北2026-12-05 06:30。自动轮次用独立会话名并先读最新规则、HANDOFF和issue，不以定时设置当数学达标；本题仍进行中。
+每小时自动接续已启用，06:30轮已完成85a4227b会话并推90eef189f9415ef7c09c370bbee6f85feec8a6ea（四个有限p的原单位证书，不关闭无限量词）。下轮台北07:30；新轮用独立目录并读最新规则/issue。本会继续研究，不以定时设置当达标。
