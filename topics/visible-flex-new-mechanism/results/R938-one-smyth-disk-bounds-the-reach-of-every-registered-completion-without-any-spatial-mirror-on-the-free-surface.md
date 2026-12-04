@@ -30,3 +30,27 @@ For example $\sin 2.229<.792$ follows by using the alternating series through de
 The positive-reach chord bound gives induced distance at most $\pi r$ between the two geodesic endpoints. The material quarter shift then puts their images at Euclidean distance at most $k\pi r<.952$. Each image is also at induced distance at most $ks$ from its own weak hard starting label, by transporting the entire geodesic. The two images therefore have Euclidean separation at least $2R_w-2ks>1.59$. This proves the assertion using only induced lengths and data on the retained disk.
 
 The [six-label displacement and spherical mark](R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md) still use their stated pole placement and diameter budget. This reach estimate applies also when the free surface has neither of the vertical reflections and its true geodesics leave their initial meridian planes. It leaves the design radius $.29$ open.
+
+## The same single disk pays the material displacement of every thick completion
+
+Suppose also that $\operatorname{reach}\ge D/10$, the reference error is at most $10^{-6}$, and the two material poles lie on the same vertical axis at separation at least $1.30$. The final material quarter displacement after any Euclidean registration is then greater than $.913$, hence greater than $.3D$. In fact the reach bound above gives $.3D<.9081$. The pointwise length comparison holds with the same $k<1.000002$ for **each** material rotation, including all four powers of the quarter shift.
+
+Here is a finite-error estimate for continuing a set of hard markers a short distance past any hard circle. Use a unit-speed induced geodesic $\gamma$ consisting of a known inward segment $[-s,0]$ and an arbitrary continued branch $[0,s]$. For a reference isometry $\sigma$ with induced length distortion at most $k$, put $B=\sigma\gamma(-s)$, $A=\sigma\gamma(0)$, $Y=\sigma\gamma(s)$, writing positions in the actual world. Assume the known image segment from $B$ to $A$ is also a true unit-speed geodesic and let $T$ be its directed terminal tangent. Suppose $s/r_0<1/2$ and actual reach at least $r_0$. Each original tangent on $[-s,s]$ has dot product at least $\cos(|t|/r_0)$ with the midpoint tangent. Thus the source chord is at least $2r_0\sin(s/r_0)$. The induced distance of its image endpoints is at least $2r_0 k^{-1}\sin(s/r_0)$. Inverting the short-chord bound (or using $|Y-B|\ge 2r_0$ directly) gives
+$$
+ |Y-B|\ge 2r_0\sin\big(k^{-1}\sin(s/r_0)\big)\ge 2s(1-\eta),
+ \qquad \eta=k-1+s^2/(3r_0^2).
+$$
+The second inequality follows twice from $\sin t\ge t-t^3/6$. Since $|Y-A|\le ks$, $|A-B|\le s$ and $|(A-B)-sT|\le s^2/(2r_0)$, the parallelogram identity implies
+$$
+ |Y-(A+sT)|\le s\sqrt{2(k^2-1)+8\eta}+s^2/(2r_0).
+$$
+This argument asks for a hard geodesic on the known side of the rim. Its continued images on the free side may be arbitrary material paths.
+
+The opposite weak hard points give $D>1.99338$, so $r_0=.199$ is available. Set $s=.005$ and rotate one continued strong geodesic by the four phases $0,\pi/2,\pi,3\pi/2$. The four backward traces are unit-speed radial geodesics of the genuine Smyth disk. With $\eta<.000214$ all four new true endpoints differ by less than $.000272$ from their four linear extrapolations. Those extrapolated points still have the two axial pairs in the six-label calculation. On the strong and weak axes their outgoing velocities have radial and vertical components $(\cos\theta_s,-\sin\theta_s)$ and $(\cos\theta_w,-\sin\theta_w)$. The same directed hard data give $\cos\theta_s<-.60$, $\sin\theta_s>.78$, $\cos\theta_w>.99$ and $\sin\theta_w<.111$. The extrapolated radius and height gaps therefore exceed
+$$
+ .996690-.365549+.005( .99+.60),\qquad
+ .9924547-.341536+.005( .78-.111).
+$$
+Their squared sum exceeds $.914^2$. Both extrapolated radii exceed $.359$ and $.996$, and the height gap remains below $.73$. Hence their radius product exceeds half the squared height gap, exactly as required for the orthogonal trace argument in the [six-label theorem](R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md). That calculation bounds the extrapolated six-label discrepancy below by $.914$, also on the improper branch since $1.30/\sqrt2>.914$. Replacing source and target by their actual endpoints costs at most $2(.000272)$ for every rigid motion. The claimed $.913$ follows.
+
+Only the original north disk and the aligned pole positions are required here. For the marked-family application take the swept dent in a round open patch near the southern pole, separated from the north-rim points and their $.005k$ neighborhoods. This leaves all six labels used above unchanged. The positive displacement margin also permits a sufficiently small uniform change of diameter. The construction of one complete thick sphere with the required metric and the actual image-separating dent remain independent requirements.
