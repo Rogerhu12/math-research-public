@@ -1,0 +1,95 @@
+{
+  "commit": "af077a51bd522f4092c589e9c972463428fe3fca",
+  "files": [
+    {
+      "path": "scripts/plot_actual_original48_positive_curve_summary_4f20805d.py",
+      "bytes": 4547,
+      "sha256": "ed50e78837b5bb29ec553cf36ee2dce7383b86e1fbc10cbfd4198f1db4ccf70f"
+    },
+    {
+      "path": "scripts/compile_original48_H150_h010_h020_actual_positive_curves_4f20805d.py",
+      "bytes": 10079,
+      "sha256": "0166145713866940c5e7595177d615e92c6ba43ca46ca49254401bc7ed42d002"
+    },
+    {
+      "path": "parameters/H150_h010_h020_original48_120_positive_each_4f20805d.json",
+      "bytes": 5708,
+      "sha256": "7f77d0d13273526f31824389fb10542376be0a0b6ae56d0b90f8bd4bd0d9f0ba"
+    },
+    {
+      "path": "scripts/amplitude_actual_h010_a60_seven_membrane_peaks_and_curves_4f20805d.py",
+      "bytes": 7987,
+      "sha256": "f9a62adf52c62c8ccb06226df09ec4b2fc01981f33dac07e4e01bb6dcb03ba93"
+    },
+    {
+      "path": "parameters/amplitude_actual_h010_a60_seven_membrane_peaks_and_curves_4f20805d.json",
+      "bytes": 3047,
+      "sha256": "aadb865cfe97fbfe585a6f8a3d929b7aefe7273ca52721d99aa47e079f3bc7e3"
+    },
+    {
+      "path": "parameters/amplitude_actual_h010_a60_seven_membrane_peaks_and_curves_job_4f20805d.json",
+      "bytes": 590,
+      "sha256": "d3e415654e383f0634254431d868eb94ed68b50cee8c04149a635a2e3c23dd7b"
+    },
+    {
+      "path": "scripts/receive_registered_material_source_angular_comparisons_4f20805d.mjs",
+      "bytes": 3299,
+      "sha256": "e7eed847d1b15ba485407017847660baf3b3d98e07799f3bbb755e322b0eaed8"
+    },
+    {
+      "path": "parameters/receive_H150_actual_two_thicknesses_remaining_150_source_angles_4f20805d.json",
+      "bytes": 1635,
+      "sha256": "2057a421f084e243d5a299598212ca424333e28888fe8677c7e6ae0a14ed33ad"
+    },
+    {
+      "path": "results/H150_actual_150_h010_h020_G5_source_angles_received_4f20805d.json",
+      "bytes": 5174,
+      "sha256": "c8bdd22f36bca10e222f5cf9e0e01b63adf2c667d5e5d720d7812e70257a27df"
+    },
+    {
+      "path": "parameters/receive_a90_original64_K65_M7_h005_source_angles_4f20805d.json",
+      "bytes": 1143,
+      "sha256": "93f0c486bc68f8346360b06425ef39053a1056a9159b4a60792315887830d0d7"
+    },
+    {
+      "path": "results/fold_a90_actual_K65_M7_common_h005_angular_received_4f20805d.json",
+      "bytes": 7426,
+      "sha256": "9e98fa48f643e1c39d80496ca89d1c8fc66d3ac8a6712432ac79cb60feedca84"
+    },
+    {
+      "path": "scripts/receive_fixed_saddle_material_peak_512_4f20805d.mjs",
+      "bytes": 2903,
+      "sha256": "7953088c541bf4ed55a68e2819003f5498e47b7a8b4e8de8c8c70b06906b8c3d"
+    },
+    {
+      "path": "parameters/receive_K81_M5_h005_actual_saddle_peaks_512_4f20805d.json",
+      "bytes": 1034,
+      "sha256": "552b33d238575c76e3a916d23f849df070ebc0c17640d4a8611b15100ec5cbf5"
+    },
+    {
+      "path": "results/fold_a90_actual_K81_M5_h005_saddle_material_peaks_512_received_4f20805d.json",
+      "bytes": 4886,
+      "sha256": "327bc1818b9a16fb23eebbeee873e140df73891906bc64cbb0226729d3cbd7c0"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables",
+      "script": "amplitude_actual_h010_a60_seven_membrane_peaks_and_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_actual_h010_a60_seven_membrane_peaks_and_curves_4f20805d.json",
+        "--plan-sha",
+        "aadb865cfe97fbfe585a6f8a3d929b7aefe7273ca52721d99aa47e079f3bc7e3",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}
