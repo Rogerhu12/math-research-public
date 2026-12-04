@@ -1,0 +1,93 @@
+{
+  "source": {
+    "run_directory": "results/runs/47363289643/extension-1-fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume",
+    "producer": "47363289643/1/fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume/15882875664/224b7e3c891b5ba6ff164058f09552bf580bdb70042eeb0dafa2cee03b0907b8",
+    "archive_bytes": 434474387,
+    "producer_commit": "aa60bb41f4f6badece6933dd76434990928f1afa",
+    "job_id": 145146359564,
+    "script_sha256": "046ba25d96f474481c8bf4eb1d4264f90c9d3c96f4f6861ec7fead4ac2bb2c2e",
+    "request_sha256": "f60b289249663cc67cd5d433a880f1717a802158f33117c60d4a471e3c223fde",
+    "manifest": {
+      "bytes": 185881,
+      "sha256": "835229053f04c13c219fc4f7e1573888405c2b2b40e4e4bbf8e10591933d942d"
+    },
+    "execution_plan_sha256": "5228007f59ae51352e6851d5a6d8bf3ed36bb61944c82527b73d89f929b3b3e1"
+  },
+  "reference_wall_mm": 0.024,
+  "actual_wall_mm": 0.005,
+  "original_source_block_contract": "ed7af978637be77f19cd783446a370da034474f180fc3d615a230934d8df05b4",
+  "reference_frame_identical": true,
+  "predictor": {
+    "replay": {
+      "k_N_per_mm": 3.0503384142498777e-08,
+      "force_N": 7.530116214434517e-06,
+      "relaxed_radial_force_N": 7.531046388960215e-06,
+      "dr_dh_N_per_mm": 0.0051755734810140855,
+      "projected_inf": 2.9208335245172975e-10,
+      "energy_J": 7.927429922361389e-08
+    },
+    "H_sha256": "f2eab8793bbe7d26e15631d31d6ac83a07dc6b2dfb509ef4df670bb50bf59339",
+    "radial_tangent_sha256": "efe76f06bca9a58ea1425281e989b2997a21330a91ec9826318989fdc19c98fe",
+    "wall_tangent_sha256": "c511bcb282d402fcc20dfc431bf2fd39cce3124abfbc2758bbaa35ea67e0ba94",
+    "original_full_tangent_reassembled": false
+  },
+  "accepted_right": {
+    "x_sha256": "50cb653e2812008329513261ca43921a0360715f35997ac14498c8e6da96d3dc",
+    "reference_actions_relative": 0.0,
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "original_grid_raw_equal": true,
+    "changed_native_keys": [],
+    "control_error_mm": 1.0518778760060959e-15,
+    "pose_inf": 1.1065929038233492e-14
+  },
+  "accepted_nearest": {
+    "x_sha256": "4b3c8ef36dc7a89ecbcf62441b9917747280524357218514ecba5b20c95791da",
+    "reference_actions_relative": 0.0,
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "original_grid_raw_equal": true,
+    "changed_native_keys": [],
+    "control_error_mm": 7.105427357601002e-15,
+    "pose_inf": 1.0226598849937941e-14
+  },
+  "unfinished_left": {
+    "x_sha256": "794a6d0c01adcb356e9bb1460c825f03991dc126dd061337b25069e9d9cbca5b",
+    "reference_actions_relative": 0.0,
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "original_grid_raw_equal": true,
+    "changed_native_keys": [],
+    "control_error_mm": 1.7763568394002505e-15,
+    "pose_inf": 9.980671418305837e-15
+  },
+  "left_gradient_blocks_offered": 0,
+  "prediction": {
+    "based_on_two_actual_sections_C_mm": [
+      6.802176020881582,
+      7.071498781234419
+    ],
+    "measured_secant_dk_dC_N_per_mm2": 7.123947506065292e-07,
+    "predicted_C_mm": 6.759357930908283,
+    "local_force_estimate_N": 7.5303933406714285e-06,
+    "scope": "Numerical predictor only. A reaction minimum and both physical flanks at fixed positive thickness remain to be measured."
+  }
+}
