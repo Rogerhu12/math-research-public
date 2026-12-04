@@ -69,20 +69,21 @@ def geometry(world,grid,o,diff):
     cr.append((r*o['fixed_shoulder_peak'],o['fixed_shoulder_peak']*budget.dr))
     return info,(f,cols,cr,[(1+wp*val,wp*grad) for val,grad in rows])
 
-def proposal(world,p,lab,physical,v,G,weight,trust,o):
+def proposal(world,p,lab,physical,v,G,fan,fanJ,weight,trust,o):
     f,cols,cr,br=physical;ns=len(cols);nl=len(p);n=ns+nl;M=[];rhs=[]
     def block(vals,grad,j):
-        A=np.zeros((len(vals),n+3));A[:,:grad.shape[1]]=grad;A[:,n+j]=-1;M.append(A);rhs.append(-np.asarray(vals))
+        A=np.zeros((len(vals),n+4));A[:,:grad.shape[1]]=grad;A[:,n+j]=-1;M.append(A);rhs.append(-np.asarray(vals))
     v=v.ravel();G=G.reshape(len(v),n);block(v,G,0);block(-v,-G,0)
     for j,rows in [(1,cr),(2,br)]:
         if rows:
             y,g=zip(*rows);block(y,np.array(g),j)
-    T=trust_rows(f,cols,o['combined_jet_trust'],o['trust_sites']);T=np.pad(T,((0,0),(0,nl+3)))
+    block(fan,fanJ,3);block(-fan,-fanJ,3)
+    T=trust_rows(f,cols,o['combined_jet_trust'],o['trust_sites']);T=np.pad(T,((0,0),(0,nl+4)))
     M.extend((T,-T));rhs.extend((np.ones(len(T)),np.ones(len(T))))
     bound=np.r_[np.full(ns,trust[0]),np.full(nl,trust[1])]
     nb=world.family.reference.size;bound[nb-2]*=2;bound[nb-1]*=7
     lb=-bound;ub=bound.copy();lb[nb-2]=max(lb[nb-2],-.045-world.v[nb-2]);ub[nb-2]=min(ub[nb-2],.14-world.v[nb-2]);lb[nb-1]=max(lb[nb-1],-world.v[nb-1]);ub[nb-1]=min(ub[nb-1],1-world.v[nb-1])
-    sol=linprog(np.r_[np.zeros(n),weight],A_ub=np.vstack(M),b_ub=np.concatenate(rhs),bounds=list(zip(lb,ub))+[(0,None),(0,None),(1,None)],method='highs')
+    sol=linprog(np.r_[np.zeros(n),weight],A_ub=np.vstack(M),b_ub=np.concatenate(rhs),bounds=list(zip(lb,ub))+[(0,None),(0,None),(1,None),(0,None)],method='highs')
     if not sol.success:raise ArithmeticError(sol.message)
     ds,dl=sol.x[:ns],sol.x[ns:n];jet,s0=fit.trust(f,np.tensordot(ds,cols,axes=1),o['combined_jet_trust'])
     # This full-rectangle norm controls displacement in the normalized material cylinder.
@@ -93,4 +94,4 @@ def proposal(world,p,lab,physical,v,G,weight,trust,o):
             if lab.bound(p+mid*dl)[0]<=o['label_operator_bound']:lo=mid
             else:hi=mid
         s0=lo
-    return s0*ds,s0*dl,dict(epigraph=sol.x[n:].tolist(),six_jet=jet,scale=float(s0),rows=[2*len(v),len(cr),len(br),2*len(T)],shape_columns=ns,label_columns=nl)
+    return s0*ds,s0*dl,dict(epigraph=sol.x[n:].tolist(),six_jet=jet,scale=float(s0),rows=[2*len(v),len(cr),len(br),2*len(fan),2*len(T)],shape_columns=ns,label_columns=nl)
