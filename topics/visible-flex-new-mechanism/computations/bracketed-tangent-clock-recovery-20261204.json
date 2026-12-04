@@ -196,7 +196,7 @@
   "support_batch": 32,
   "test_radius": 0.249,
   "source_script": "scripts/r938_recover_unfinished_tangent_clock_material_chunks_and_every_new_boundary_anchor.py",
-  "source_git_blob": "7b44825aa5048e1b137a501d7ff7454c31dae24b",
+  "source_git_blob": "3347ba88fa9b321e59ebb3d30d42d80dff06a395",
   "paid_fixed_definition": {
     "name": "fixed-small-support-definition-0.npz",
     "bytes": 465468,
