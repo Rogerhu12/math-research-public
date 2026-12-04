@@ -18,6 +18,8 @@
 
 [R1902](results/R1902-original-four-CM-collision-Hecke-carrier-and-weighted-Cartier-boundary.md)：原四 CM 列的两个碰撞坐标是指定 Γ₁(36) 尖形式的真 T_p 首槽；清极后准确需 Hasse³，商落在四个固定权二十形式中。三级 eta 字典锁住源半点，完整 T_d 在下降 CM 邻点引入新极；双碰撞的有权 Cartier 迹为 −dlog v，但该权尚未由原允许输入支付。未证两坐标全素数同时零不可能。各 d 使用自身 p；原三个必要零、独立 (r,p) 与全 E 覆盖仍须另付。
 
+[真实3p联合像的Runge核验](notes/2026-12-05-actual-three-p-entanglement-has-one-arithmetic-cusp-orbit.md)：原整 j、p≡1 mod12 的真实模3p联合像也只有一个算术尖点轨道：Goursat共同商至多一条二次纠缠，其p端只能是ε_p；目标向量的反射稳定子修正纠缠。添三水平仍不支付通常Runge严格不等式。此为已核路线边界，不作为新的异常素数排除。
+
 [首层 Heisenberg 独立性核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)：已核首个原未分歧、p全裂的二维 W 商本身就能经 Poitou–Tate 和反变 idèle 中心校正提升为非交换二步 p 商；类数素于p时直接为阶p³的Heisenberg群。该候选门不独立，不再作为新增排除。更深的单位/解析约束仍未支付。
 
 [R1901](results/R1901-original-double-depth-ring-class-splitting-and-ideal-power-test.md)原整 j、p≡1 mod12 的射影矩阵 Cartan 坐标模 p^(2h) 是真角色，迫导子 p^(2h) 的整个环类正合列分裂。理想 p^r 次幂须满足准确反变单位同余；若反圆分本位指数 a>0，普通 p 类群须有阶 p^(a+2h−1) 循环商。每个 p 可显式造无限多个不合格二次域，仍未排该 p 的全部域。此项新增野层条件，a=0及类数素于p的分支仍在，不能将无限域排除误写为素数投影有限。

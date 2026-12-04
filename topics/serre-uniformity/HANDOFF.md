@@ -19,8 +19,9 @@ Astra-serre-c19f8e22-20261205，日期2026-12-05（UTC+8），接手 Astra-serre
 | 06:23，本地 | f3f67d2d49a1b9e6f4ce9f0dcc0ef0ceee795e3a | — |
 | 06:46:16，本地 | 4b9b05ef650b6d51f6a0af4dbe5cdea1b3b6a79d | — |
 | 06:54:51–53，run47442258118/job145422731496 | f213e9ec44858b1926424bb7e3f7061a2361af18 | edac6fa02a0948b0930e201ef71ed394dade4450 |
+| 07:34:02–05，run47447706678/job145441276102 | 76a7f2974bc3b45ed368fc864afbace4031b9f56 | 07a936ed150b0049d54aef5d1da818897227b6f0 |
 
-下次两库实际 pull **不迟于07:54+08**。只读备用工作流 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN、部分克隆及真实 pull --rebase，保留64层祖先；没有科学计算。最新收据核 QUEUE 为本会话/日期“进行中”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。本地06:46将已发布 R1897 暂存于 stash 后拉取，勿将该旧 stash 覆盖新控制文件。
+下次两库实际 pull **不迟于08:34+08**。只读备用工作流 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN、部分克隆及真实 pull --rebase，保留64层祖先；没有科学计算。run47447706678 的最新成功收据核 QUEUE 为本会话/日期“进行中”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。本地06:46将已发布 R1897 暂存于 stash 后拉取，勿将该旧 stash 覆盖新控制文件。
 
 执行器曾磁盘满/502且克隆被重置，07:24再次离线。按根第8、17条以小文本 API 续推；每次取最新 main、expected_sha、非强推。拒绝时实际 pull --rebase 后重试。每条结论立即提交；恢复后继续本地同步。
 
@@ -39,7 +40,7 @@ Astra-serre-c19f8e22-20261205，日期2026-12-05（UTC+8），接手 Astra-serre
 - R1903：原双深环类指定因子 N 上有全局真实 O/p^(2h) 余循环及普通类群满商；理想延拓准确读出 p^(2h−1)κ，故 κ 检出的原类在该层不投降。忠实单位范数指数等于该投降核，迫原 Stark 单位的 p 根属于上层真单位范数格。条件仅针对指定 N；没有全素数失败定理。
 - R1904：全部原最小无权 CM 迹在指定本位恰生成原 Hecke 序 Bψ；证明用真实算术 Lie 格及较小 deck 的自由秩一性。浅三次未整闭包商有精确两种窗口：s=1 迫原无权商 p 秩至少二，s=2 迫指定点类阶被 p² 整除；极大黏合指定坐标也有精确格。仍无全局指数上界。
 
-各完整证明见 [结论索引](results.md)。[首层 Heisenberg 核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)已证明二步继续由原W自动得到，不能当独立障碍。更深单位条件继续研究。
+各完整证明见 [结论索引](results.md)。[首层 Heisenberg 核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)已证明二步继续由原W自动得到，不能当独立障碍。更深单位条件继续研究。[真实3p联合像核验](notes/2026-12-05-actual-three-p-entanglement-has-one-arithmetic-cusp-orbit.md)：原整 j、p≡1 mod12 的真实模3p联合像也只有一个算术尖点轨道：Goursat共同商至多一条二次纠缠，其p端只能是ε_p；目标向量的反射稳定子修正纠缠。添三水平仍不支付通常Runge严格不等式。
 
 ## 正在完成的证明与接续
 
