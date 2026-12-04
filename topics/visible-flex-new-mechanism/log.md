@@ -321,3 +321,10 @@ native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push
 2026-12-04 23:29 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增课题外 .github/workflows/visible-r938-complete-reference-budgets-20261204.yml（f3fc3df8/0d74c3a2），只读保存的完整g与世界场；47446296712官返，旧g面积120.045>当前预算99.429、旧形系数余仅1.095e−5，唯一note即时主发。下一精确有理面积下界并联动参考面积与真空间；474448实体续算持续。
 
 2026-12-04 23:41 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增课题外 .github/workflows/visible-r938-complete-reference-rational-area-20261204.yml（dcc75c2f/64039256）；47448026858以248整格精确有理Bernstein+七阶Taylor严格证旧g面积>37π，现D≤4.71目标需误>.1446，1ppm时D>5.09。正式结果即时主发；下轮联立真面积/新g，不重旧世界求解。
+
+
+## 2026-12-04 23:56 UTC — 474448完整空间/材料重基实返，native78成功
+
+[474448唯一完整记录](notes/2026-12-04-47444833502-exact-spatial-and-material-rebases-do-not-prevent-the-new-complete-world-from-getting-worse.md)主3935f7dd/blob9db2a99f。32新向26取/128幅，三次世界和材料6迹差0；原人工C墙解除，但五独立完整网g4.564–5.873、κ4.786–5.893、D下4.85、球+，均比父体退步。102幅拒于工作网曲率，近帽峰未被该网捕获。保全失败定义和更平父体，不继续同基同目标。下一完整面积/参考选择与两网最大谱、曲率控制联立。旧g面积严格排除已是正式结果，不能再冻结。
+
+[Native77–78实际同步](notes/2026-12-04-native77-and-native78-the-actual-non-fast-forward-rebase-and-successful-push.md)：最新public23:48:30/private23:48:28，NFF立即真pull--rebase，23:48:32 push ca83cd0d成功；最终头两公开README与private实际头根/QUEUE重读同前。下一00:10、绝限00:48:28 UTC。
