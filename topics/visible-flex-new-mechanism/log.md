@@ -71,3 +71,5 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 - 2026-12-04 `.github/workflows/visible-r938-correct-lift-from-paid-cell-integrals-20261204.yml`：473161发现station将Θ=2π折回0，period读误2π、原函数中心仅受闭圈积分≤6.28e−14的差。核lift修正6f250b10，缓存修读37009adf，cfg1ffca24a；仅恢复全turn和已存积分的中心，0重6/10阶积分/旧FFT/曲面峰，4个修正后Gram线。每项错误与数值影响记唯一正式note。
 
 - 2026-12-04 真新输入根workflow `.github/workflows/visible-r938-new-ruled-rim-and-two-core-support-20261204.yml`：核51b15b4d/配置8b5f5e05，仅读473159真flat有限口a48c95ea，保原小芯口并生成c=.15,h=.99新芯；所有有向支撑面、精确镜轴同经线对、依H和要求r≥H/5的条件均存实际X/N。0旧肩发展/径LP/框拟合/实体步；一般内缩支撑失败不冒充普遍normal球门。
+
+2026-12-04 11:02 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增根外工作流 .github/workflows/visible-r938-new-scaled-core-support-selection-20261204.yml。仅恢复473204原θ完整短肩，以圆芯连续支持公式选真正新S/α，再验证两实际非圆完整芯；不重任何旧PDE、硬点对扫、Gauss拟合或空间步。源944cf25f，配置见computations/new-true-core-radius-and-cut-from-native-rim-supports-20261204.json。
