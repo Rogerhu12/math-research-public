@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "73770f2374aa284afcd00e894c567dc57c53c7c5a5534a86fb31b43ba40df6d5",
+  "kind": "TypeError",
+  "reason": "can only concatenate str (not \"PosixPath\") to str"
+}
