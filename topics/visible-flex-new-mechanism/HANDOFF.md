@@ -1,14 +1,14 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 13:43 UTC。** 全部README标准达到前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 13:50 UTC。** 全部README标准达到前持续，每条结论即推。
 
 ## 实际同步与规则
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 13:42:38 UTC / e362057746e44edae8e91b7873ec103b3b649027**。
 私库最近实际终端 pull 为 **2026-12-04 13:42:37 UTC / 72431961824dbfb2550e09a01c019ee6815812e7**；QUEUE本会话/2026-12-02进行中。
 
-native52：47338694090/job145074286357，公先13:19:55/63e2a30f、私13:20:05/ca0d5e8a、公复13:20:06/a65d59da，push13:20:08/c425a50ac64858d97dbd11d416e472063cfe0ede。根按实际公push/私head独核四规则同51；art15844752531/782/55a0b7e2264d62c5aee9718d7ad868aeeacd9f5e7d1116397087fe8cf6ad132f。
-**下一计划13:45、绝限14:20:05 UTC，rerun145074286357。上两句保自动同步接口。** 每pull/NFF核双README，变只读差异即遵新规；禁止force。旧run47090535734 attempt50 startup_failure无job，51已新run恢复。
+native53：47338694090/job145087040825，公先13:42:28/e3620577、私13:42:37/72431961824dbfb2550e09a01c019ee6815812e7、公复13:42:38/e3620577，push13:42:40/88396fb842e1d9c8d9db356389246f4240073996。根核四规则同52；art15846559278/751/db123e3769d745d68b2899b0a30c3042e35d0874146c534b75b9a43f18728882。
+**下一计划14:10、绝限14:42:37 UTC，rerun145087040825。上两句保自动同步接口。** 每pull/NFF核双README，变只读差异即遵新规；禁止force。旧run47090535734 attempt50 startup_failure无job，51已新run恢复。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3713a1a222c11d99138daac5b71a12fda13df53b。
 无电脑，根§8准小UTF8 API；科学只公开Actions，数组只工件。H<10KB/open<30KB/其他<100KB；根外workflow先登记log.md。三Astra ultra：global专整体/GAPS/文献；exact完整自由极/真实双镜；cap宽环真C²空间；根实际空间一般角场/形变。已付PDE/方向/幅/旧门不重。
 
@@ -30,16 +30,16 @@ loader6d2d42c8b64e3a0f5d1b3e8f4eee6313b99aefc4依7d709bd9377466177f2bd040ea11ed3
 [47334747981连续完整X](notes/2026-12-04-47334747981-the-bracketed-continuous-small-support-completes-in-actual-height-with-controlled-curvature-and-an-unresolved-material-metric.md)47f2731d/09c8c0cb：dense峰导括根，auxρ.255，实际高度反解；两新图κ3.92156862745、R1.14708、g20.61/22.69。test r实际.25，own/mixed真芯原圈反射有限球均负；无全肩/连续管证。左X6.95e−8而Xuu20.73，左T1.4056/右T.1759，未硬开领。定义1196323/e7ebbcec；art15840722517/1197106/9021aece273b11947ebdc7fd669530fe3cb524563af866eecdb761286cf98d49。两图及两云不重。
 [473385一般材料v](notes/2026-12-04-47338521844-two-general-material-velocity-programs-have-large-independent-lie-residuals-on-the-supported-small-disk.md)fed5f8e0/dd5fdda9：204全角双分量，完整½LieI的两新LP已完。固定/自由3芯旋转的工作η346.044/344.217，独立η38497.792/38371.834，不能用。所有极值只是此有限模型，不排所有场。66304行、高系数激活、有限约束违.0001927；不再跑旧LP。
 已付working 26402133/6201ef9c、independent54412583/e26980be含同一实际W6、I导和旧算子；art15847210289/81655241/45edef601e268df2c3951bc360a37db0c5b7fbc2b5b990403c3094e85755d95a。science1550956853589ns含新X评107s及两LP；外1551694069135ns。
-**下一实际B已触发c57aa817656ce4a5303224e7a2d92a7553fabe2b**：新源e3ddbfbb8dfeb261229c9a93fafe305dd4565199，cfg80cfd42f、wf91e56e14。直接三Cartesian分量，255端点零模态+3真芯Killing，sym(dX·dB)−(B·N)II精确读切投影应变；活动行highs-ipm最多24步，保全行余量、B/Bs/Bu。恢复上述两图，0旧height/材料LP。根外workflow见log.md。
-随后真正改X=n/k的凸步已备核0f3db40a/入口fe4edd10；**须把入口改用新的物理B，不接旧η~38400场**。球面σ下II=(Hessσk+kσ)/(k√(k²+|dk|²))，保开带的k模态；固定B的两矩阵残量线性于k/dk。实际新X六导、曲率与混合球另读。交替收敛未证明。
+[473460物理B](notes/2026-12-04-47346004343-a-cartesian-world-velocity-has-bounded-independent-strain-on-the-retained-complete-support.md)f8518e15/2377c4e7：同旧W6，258Cartesian控/11活动行highs-ipm，工作全8方向余4.77e−13；真η工作.470610/独立.584897，投影恒等误5e−15。0旧height/LP。core系数末(.000015,.000359,.551076)，没有共同周期证。art15846654146/100574632/b36fab86b992d56fdbd4a8d89ebc2a147aaa7f4215d862ceda4cf4b4a00a4785；B/Bs/Bu两档1219487/25ee39b0和2509248/555850a5。
+[47347066193实际径形步](notes/2026-12-04-47347066193-one-actual-radius-step-reduces-strain-slightly-and-needs-an-independent-curvature-backtrack.md)：52个保旧边带k模态，X=n/k同六导。1凸锥optimal_inaccurate，全幅工作κ3.9607却独立6.4683；半幅独立κ3.94179、η.584869仅降2.82e−5，r.249混合3904点两球负。真公式互差≤7.5e−13。art15848805303/74823524/fc71e37e46a0b38c7a24ceb33892ce5b790403f8b8feb19d9a8cd92710fd89a5；选半图1682360/002c3faf。下一须用真实应变导与独立几何行，不能靠此保守切/法分离目标无限小步。父硬领未修。
 
 ## C. exact：自由极、真实双镜和全四分门
 
 [单f发展](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)0d8ac328：f=|X−O|²/2,E=det(I−Hessf)−K(2f−|df|²)，同E及dE到完整实际位置/六导/管。没有小E可用解。旧2硬口f、旧L自由极/三迹已失败不重。
 [真原.24肩弦排](results/R938-two-opposite-points-of-the-genuine-relieved-shoulder-exclude-the-short-free-polar-clock-throughout-its-height-window.md)96737cd1/6c981112：真A>1.045,z≤.24，任横移极至少一弦≥sqrt(1.045²+(H−.24)²)；旧Ltrue<1.278，全H≥1.02强制ε>.04。不依赖PDE/正K。
 473354曾仅必要门选L1.48,H1.1575；473375的6拟合+2端优化未到真肩。473395四正速度LP无解。下一[473411三对真闭空间镜线](notes/2026-12-04-47341113493-three-pairs-of-closed-polar-curves-exclude-every-common-radius-under-the-physical-curvature-budget.md)dde1db9f/01ba39e3虽闭位置/长至9e−16、有限球过，却以有理256cell障碍严格排除**任何共同P，包括变号K**，三gap>.381/.236/.193。禁止再调这三对P。
-473431同步弯曲的两新输入都闭空间，但首P导致短向ℓ~1e4、四分门失败；473447只恢复该两对真实轴改共同钟，ℓ降约4.04而完整SE3仍超1.838/1.831，未接受。note由exact补正式回执，旧120方向/4端LP不重。
-新[两单交叉heading族给完整二维可达端](results/R938-two-monotone-heading-families-give-the-entire-plane-of-reachable-polar-meridian-endpoints-at-a-variable-curvature-budget.md)bb19221a/56ca3ef6由exact/global核；**根待全文读**。下一同时重选P和确实可达的真双镜，不拿凸包代真曲线；通过完整四分SE3再整f。
+473431同步弯曲的两新输入都闭空间，但首P导致短向ℓ~1e4、四分门失败；473447只恢复该两对真实轴改共同钟，ℓ降约4.04而完整SE3仍超1.838/1.831，未接受。note主a3761f06/139b2736，旧120方向/4端LP不重。
+新[两单交叉heading族给完整二维可达端](results/R938-two-monotone-heading-families-give-the-entire-plane-of-reachable-polar-meridian-endpoints-at-a-variable-curvature-budget.md)bb19221a/56ca3ef6由exact/global核；**根已全文读**。下一同时重选P和确实可达的真双镜，不拿凸包代真曲线；通过完整四分SE3再整f。
 
 ## D. cap：实际宽空间已完整保双硬开领
 
