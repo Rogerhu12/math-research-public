@@ -1,0 +1,27 @@
+{
+  "schema": "q151-existing-physical-prefix-native-grid-recovery-request-v1",
+  "jobs": [
+    {
+      "name": "H060-restored-native-grid-cached-actual-step5-prefix-resume",
+      "script": "amplitude_restored_grid_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_restored_grid_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "34f517a01953890810392477ef8e1c4e572b2379612a7a17867041e50818d5da",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47270394616/1/H060-actual-canonical-F5-phase-history-step5/15827336039/477031bee24118f7f68bff5673473c20a5652167d51dd6dc26a2b9a8fb10fbe0"
+      ]
+    }
+  ]
+}
