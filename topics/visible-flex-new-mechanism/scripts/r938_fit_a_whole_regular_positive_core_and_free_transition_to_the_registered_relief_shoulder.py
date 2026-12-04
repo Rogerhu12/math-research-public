@@ -392,6 +392,20 @@ def main():
                                       np.max(abs(B[0]-qq.imag/sh.p**2))]
         p,v,K=g.geometry(np.array([1.]));rep['complete_metric_seam_p_v_acc']=[p[0]-sh.p,-v[0]-sh.v,-K[0]*p[0]-sh.acc]
         save()
+        # The high-angle read resolves every retained quadratic product in the fitted shape.
+        # Use the identical moment factors and coefficients while raising only quadrature and sampling.
+        nr,na=cfg['full_shape_held']
+        rd=np.unique(np.r_[(1-np.cos(np.linspace(0,np.pi,nr)))/2,np.sqrt(g.cut)])
+        ua=np.pi*(np.arange(na)+.217)/na
+        Hl,Al,Bl=disk.fields(rd,ua,control,cfg['extra_check_buffer'])
+        K=g.geometry(rd)[2];eg=Hl*Hl-Al*Al-Bl*Bl-K[:,None]
+        kap=abs(Hl)+np.hypot(Al,Bl);ii=np.unravel_index(np.argmax(abs(eg)),eg.shape)
+        rep['high_angle_held_shape']=dict(radial=len(rd),half_angles=na,retained_mode=cfg['input_highest_original_mode'],
+                   Gauss_max=np.max(abs(eg)),Gauss_RMS=np.sqrt(np.mean(eg*eg)),radial_angle_of_max=[rd[ii[0]],ua[ii[1]]],
+                   kappa=np.max(kap),sphere_core_Gauss_max=np.max(abs(eg[rd**2<=g.cut])),
+                   finite_shape=archive(out,'independent-high-angle-signed-shape',r=rd,u=ua,H=Hl,ReQ_over_W=Al,ImQ_over_W=Bl,
+                                        K=K,gauss=eg))
+        save()
         height=None
         for idx,layout in enumerate(cfg['physical_development_grids']):
             world=World(disk,sh,control,cfg,layout,height)
