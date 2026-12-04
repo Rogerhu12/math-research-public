@@ -1,0 +1,171 @@
+{
+  "contract": "8765955de29621fa361c6f33b015593b4289fa25ff2323bf658e5b73ffcaff6e",
+  "fixed_phase_dictionary": "original F15",
+  "material_rings": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "meridional_axis": "local cubic functions on the measured material-coordinate intervals",
+  "old_contract": "27c7da60e082549ffb2d5c0798c5e64594fdcb7742402a4881ad7096c7c66778",
+  "parents": {
+    "H150_h010-a90-i00": {
+      "original": {
+        "iteration": 75,
+        "member": "points/H150_h010-a90-i00/states/4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e.npz",
+        "npz_sha256": "41183a461c7bb2702d2749038b8e24cc2fdbdf7537452977cf5681ec5d862a77",
+        "x_sha256": "4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e"
+      },
+      "point": "b4e6adffca5a95eb3759d6c20c0fb8f76e85a4d58c917f53e9759d7289785dc2",
+      "x": "6d6e3f6b7307d64e03b17363cf0c3d77365a88717550116367e401061b889cbb"
+    },
+    "H150_h010-zero90": {
+      "original": {
+        "iteration": 58,
+        "member": "points/H150_h010-zero90/states/9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374.npz",
+        "npz_sha256": "d02dd1e407435869cf5757e1186484fa58cc8726b3ffdc429dda4e6bc7a97819",
+        "x_sha256": "9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374"
+      },
+      "point": "e18948f87daa7707d371a3fe017eaea4ef9be31491bfd88843c14a1b6fd807cf",
+      "x": "77926bc108a3c9970f1f0cef633b11f2bd6e43d767d1d657424b66c2039aa102"
+    }
+  },
+  "radial_rules": [
+    {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "nodes": 48,
+          "panels": 16,
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699,
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 2565,
+          "panels": 855,
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445,
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+        }
+      },
+      "cap_panels": 16,
+      "nt": 128,
+      "order": 3,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    },
+    {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "nodes": 160,
+          "panels": 32,
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354,
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 4275,
+          "panels": 855,
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588,
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+        }
+      },
+      "cap_panels": 32,
+      "nt": 128,
+      "order": 5,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    }
+  ],
+  "size": "H150",
+  "space": {
+    "actual_retained_dimension": 4239,
+    "bands": [
+      {
+        "actual_q": [
+          0.19481471238310394,
+          0.2075894476213403,
+          0.2203641828595766,
+          0.23313891809781292,
+          0.2523010209551674
+        ]
+      },
+      {
+        "actual_q": [
+          -0.2523010209551674,
+          -0.23313891809781292,
+          -0.2203641828595766,
+          -0.2075894476213403,
+          -0.19481471238310394
+        ]
+      },
+      {
+        "actual_q": [
+          0.23952628571693108,
+          0.25549470476472647,
+          0.27146312381252186,
+          0.2856927982040933,
+          0.3013562789068174
+        ]
+      },
+      {
+        "actual_q": [
+          -0.3013562789068174,
+          -0.2856927982040933,
+          -0.27146312381252186,
+          -0.25549470476472647,
+          -0.23952628571693108
+        ]
+      }
+    ],
+    "independent_six_jet_audit": {
+      "all_cartesian_directions": 132,
+      "all_new_meridional_columns": 4,
+      "maximum_absolute_by_jet": [
+        8.659739592076221e-15,
+        1.2718714970105793e-12,
+        4.3103459487719505e-14,
+        2.423803380224854e-10,
+        6.330682460145059e-12,
+        2.155172974385975e-13
+      ],
+      "maximum_scaled_by_jet": [
+        8.659739592076221e-15,
+        2.4102728777660577e-14,
+        1.254169182300694e-14,
+        2.1298837026197145e-14,
+        2.4102728777660577e-14,
+        1.2541691823006938e-14
+      ],
+      "method": "Independent divided-difference cubic and both derivatives on the original material chart; all retained Fourier factors.",
+      "passed": true,
+      "source_native_and_independent_charts": true,
+      "tolerance": 1e-07
+    },
+    "jump_scope": "scalar cubic space before the full physical metric",
+    "metric_parent_dimension": 4239,
+    "new_coordinates": 4371,
+    "new_knot_jump_singular_values": [
+      208723.85878813174,
+      208723.8587881317,
+      36546.430359204416,
+      36546.43035920441
+    ],
+    "physical_parent_index_sha256": "d3017e9e8b1dfc124fa8b578e7eba9340f781f0870ba57f0b8933e80f7b51b2a",
+    "retained_physical_coordinates": 4239
+  }
+}

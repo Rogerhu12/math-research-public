@@ -1,0 +1,25 @@
+{
+  "coordinates": 4365,
+  "discarded_displacement_directions": 0,
+  "eigenvalue_floor_used": false,
+  "gauge_sha256": "e42115343e718b3fffe0bafef0dddf6c233ba386b15c633aec3a7d39a4b4f4c5",
+  "iterations": [
+    {
+      "double_gram_inf": 7.262053815848546e-06,
+      "physical_gauge_max": 1.5605849945643513e-12
+    }
+  ],
+  "measured_whitening_identity_infinity_norm": 7.262053815848546e-06,
+  "minimum_scaled_cholesky_diagonal": 0.00029202700420859857,
+  "new_physical_coordinates": 132,
+  "physical_reference_sha256": "7262874487883786c9cae157ca8874cdbc7fba1aafa95e5f4eb88d856ef1e00a",
+  "rigid_coordinates": [
+    0,
+    1,
+    2,
+    4356,
+    4357,
+    4358
+  ],
+  "whitened_gauge_maximum": 1.5605849945643513e-12
+}
