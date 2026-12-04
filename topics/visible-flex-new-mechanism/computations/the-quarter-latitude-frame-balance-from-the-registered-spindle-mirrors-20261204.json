@@ -7,7 +7,7 @@
     },
     {
       "path": "scripts/r938_test_the_covariant_turn_of_a_full_latitude_using_only_the_two_fixed_spindle_mirrors.py",
-      "blob": "d90812db0abeab4b620351310425d0745fdefa0f"
+      "blob": "5c5a5a079edee7e8d3eb88c4c739ffdfc3c1a2e5"
     }
   ],
   "archives": [
@@ -32,5 +32,5 @@
     "depth": 4,
     "panels": 24
   },
-  "scope": "Only the new Levi-Civita frame integral and its projection on the physical normal of a free latitude are tested. The stored fixed radius, meridian coefficients and original mirror positions define the mathematical object."
+  "scope": "Only the new Levi-Civita frame integral and its projection on the physical normal of a free latitude are tested. The stored fixed radius, meridian coefficients and original mirror positions define the mathematical object. The positive-curvature shape sign uses the first actual meridian normal curvature when definite. If its sign is uncertain both signs are tested before exclusion."
 }
