@@ -1,0 +1,7 @@
+{
+  "producer": "47191054342/1/H150-h040_h080-actual-L2-positive-i3-to8/15788083950/28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+  "manifest_git_blob": "625ea2a96dbe461a4cad1d3cf8a32001e0df9033",
+  "manifest_sha256": "54feac3906b83bcefdc9439de9c65febddfdcada14ceb25eff14aad8edef6397",
+  "summary_sha256": "7d738ac623b502d6526a605125721e014f89cb975d652f3f50a000040bf78d73",
+  "two_parent_worker_sha256": "a29a43061d9ce6476e2e9e1e536ac51857aaef16b1a808f7f1cb0dd64b5c956c"
+}
