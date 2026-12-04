@@ -202,7 +202,8 @@ def reports(field,z,cfg,out,name):
     # Here Xss (at 0) is the Cartesian radial second derivative in physical length.
     h=rr0[3,0,:,2];xy=h[1]-(h[0]+h[2])/2
     pole=dict(height=w.height,principal=np.linalg.eigvalsh([[h[0],xy],[xy,h[2]]]),
-              duplicate_point_spread=np.max(norm(rr0[0,0]-[0,0,w.height])))
+              duplicate_point_spread=np.max(norm(rr0[0,0]-[0,0,w.height])),
+              actual_polar_Gauss=h[0]*h[2]-xy**2,reference_K=float(w.g.geometry(np.array([0.]))[2][0]))
     return dict(independent=ans,all_piece_ordered_balls=balls,all_piece_phase=phase(GG,ap,ss),pole=pole)
 
 
@@ -213,6 +214,11 @@ def solve_family(field,cfg,out,name,doc,save):
         u=TAU*(np.arange(nu)+(0.,.39)[i])/nu;grids.append(Layout(field,r,u,cfg))
     z=np.zeros(field.n);rec=dict(steps=[],space_dimension=field.n)
     doc['families'][name]=rec
+    if field.polar is not None:
+        p=field.polar
+        rec['compatible_pole_change']=dict(parent_Cartesian_height_Hessian=p.old,corrected=p.new,
+             before_determinant=np.linalg.det(p.old),after_determinant=np.linalg.det(p.new),target_K=p.K,
+             support_end=.36,exact_quadratic_to=.09,angular_coefficients=p.c)
     rec['initial_held']=reports(field,z,cfg,out,name+'-initial');save()
     accepted=0
     for i,trust in enumerate(cfg['trust_sequence']):
