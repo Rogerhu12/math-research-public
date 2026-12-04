@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-actual-W1-stored-2937-source-metric-full-rank-correction",
+      "script": "amplitude_H010_W1_restore_metric_and_correct_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_4f20805d.json",
+        "--plan-sha",
+        "0e14369f864971e8e11e0d6613a7a4c907b586bf375d7529d451627fd3b3a926",
+        "--minutes",
+        "272",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}
