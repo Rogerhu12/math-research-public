@@ -159,3 +159,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 
 ## 2026-12-04 15:30 UTC：根继续实际小支撑的局部位置/导数诊断
 根登记 `.github/workflows/visible-r938-small-support-local-derivative-audit-20261204.yml`、`scripts/r938_audit_the_actual_small_support_near_the_failed_physical_plane_foot.py` 与其同名 computations 配置。只还原 473347/473517 的实际空间定义，读取 473605 两套已付 W 的新坐标单调性统计；在 473624 失败足点附近的新小邻域检查位置差商对保存解析六导、两真中心曲线前若干支撑峰。它不重旧完整图、薄层16块、LP、钟或球。所有局部取样与峰记录立刻保存，回执含源/config/artifact哈希。求根失败本身尚未被解释为几何不连续。根当前不能接电脑，按§8小UTF8 API公开入库，科学仅本公开Actions。
+
+## 2026-12-04 15:39 UTC，新极高和有界转向曲线
+
+登记题外工作流 `.github/workflows/visible-r938-translated-moderate-smyth-poles-and-belt-meridians-20261204.yml`。只读原真极盘整数网和有限负领两端，不重算极盘、原高度方向多边形或三种旧桥。相反高度平移后以有向整数宽同时包全部硬件直径和整个内球中心直径加两倍试验半径，标记取材料扫幅1.55。硬门通过后构造允许高度回转的两条完整平面镜线，与真端、标腰及共同长度配准，复核全轴和硬片双向球与材料转角短弦。
