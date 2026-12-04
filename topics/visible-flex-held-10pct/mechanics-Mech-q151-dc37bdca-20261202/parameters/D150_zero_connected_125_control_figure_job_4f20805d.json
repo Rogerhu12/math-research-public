@@ -1,0 +1,18 @@
+{
+  "jobs": [
+    {
+      "name": "D150-draw-five-measured-125-amplitude-control-energies",
+      "script": "plot_D150_measured_zero_connected_curves_4f20805d.py",
+      "args": [
+        "--table",
+        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv",
+        "--summary",
+        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.json",
+        "--summary-sha",
+        "2b38d902d95b222a26e8372fe23aa36aeea4a1ca67963468dc7fff5cc5cedbcd",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
