@@ -11,12 +11,13 @@
     "--plan",
     "{task}/parameters/contact_H040_soft_out270_K24_M8_M12_on_fine_pads_4f20805d.json",
     "--plan-sha256",
-    "0498f53aa020449b5e8c99d6f1842163b8c7f70a9d6cc11b308789a234e12292",
+    "001f0299807432f8c2544e48cb6d1be56cda1581fa5a03dc84cad988c90dee42",
     "--minutes",
     "270",
     "--kernel-cache-mib",
     "6500",
     "--tile-rings",
-    "4"
+    "4",
+    "--compare-signed-h8-histories"
   ]
 }

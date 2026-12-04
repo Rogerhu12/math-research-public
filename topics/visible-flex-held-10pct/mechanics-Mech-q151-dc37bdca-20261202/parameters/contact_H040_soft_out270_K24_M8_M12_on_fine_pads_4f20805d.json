@@ -49,5 +49,11 @@
   "group_action_sha256": "5172811775928fb5e81e8afad8ae77defd81a506dfc06358870945a0a241e8f5",
   "read_virtual_half_turn": false,
   "scope": "Hold the actual K24 compliant/free 270 degree control, two moving fingers and full fine-pad rule. Map the 1233 shell directions and both signed spring coordinates into the 1809-shell plus two-spring target. The added 576 directions test the azimuthal displacement axis. Read both true equatorial contours and the locations of any controlling surface extrema.",
-  "visible_ring_sha256": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2"
+  "visible_ring_sha256": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2",
+  "independent_k16_histories": {
+    "script": "scripts/contact_H080_fixed_sync_K16_same_angle_pair_4f20805d.py",
+    "script_sha256": "6c9800269354b52904f6c5fbd810e30f8f4be22a8d1309617dd882fbebcd93a8",
+    "plan": "parameters/contact_H080_fixed_sync_K16_same_angle_pair_4f20805d.json",
+    "plan_sha256": "2abbce555a0b9c417758d4066f2d45173146fcaa0f78d7d1ff31625da8b19565"
+  }
 }

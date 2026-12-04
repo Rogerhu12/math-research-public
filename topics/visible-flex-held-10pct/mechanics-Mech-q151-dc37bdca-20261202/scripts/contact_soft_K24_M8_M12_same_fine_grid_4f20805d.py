@@ -298,6 +298,7 @@ def main():
     for k in ('cache','out','grid-dir','plan'):p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--plan-sha256',required=True);p.add_argument('--kernel-cache-mib',type=float,default=6500.)
     p.add_argument('--tile-rings',type=int,default=4);p.add_argument('--minutes',type=float,default=270.)
+    p.add_argument('--compare-signed-h8-histories',action='store_true')
     p.add_argument('--resume-artifact-id',type=int);p.add_argument('--resume-zip-sha256');p.add_argument('--resume-sha256')
     a=p.parse_args()
     if not (bool(a.resume_artifact_id)==bool(a.resume_sha256)==bool(a.resume_zip_sha256)) or min(a.minutes,a.tile_rings)<=0:
@@ -307,4 +308,26 @@ def main():
         a.out.mkdir(exist_ok=True,parents=True);save(a.out/'failure_small.json',dict(type=type(exc).__name__,message=str(exc)[:450],
               frames=[dict(file=Path(f.filename).name,line=f.lineno,function=f.name) for f in traceback.extract_tb(exc.__traceback__)[-6:]]))
         raise
+    finally:
+        if a.compare_signed_h8_histories:
+            import subprocess
+            note=a.out/'independent_h8_sync_readback.json'
+            try:
+                cfg=json.loads(a.plan.read_bytes())['independent_k16_histories']
+                reader=BASE/cfg['script'];pair_plan=BASE/cfg['plan']
+                check(digest(a.plan)==a.plan_sha256 and digest(reader)==cfg['script_sha256'] and
+                      digest(pair_plan)==cfg['plan_sha256'],'Wrong two-history readback source')
+                side=a.out/'independent_h8_sync'
+                args=[sys.executable,str(reader),'--cache',str(a.cache),'--grid-dir',str(a.grid_dir/'K16-history-pair'),
+                      '--out',str(side),'--plan',str(pair_plan),'--plan-sha256',cfg['plan_sha256'],'--minutes','12']
+                proc=subprocess.run(args,timeout=900,check=False)
+                product=side/'sync_pair_small.json'
+                record=dict(exit_code=proc.returncode,plan_sha256=cfg['plan_sha256'],
+                            summary_sha256=digest(product) if product.exists() else None)
+            except Exception as secondary:
+                record=dict(error=type(secondary).__name__,message=str(secondary)[:400])
+            try:
+                a.out.mkdir(exist_ok=True,parents=True);save(note,record)
+            except OSError as write_error:
+                print('Independent 310-degree receipt write failed:',type(write_error).__name__,file=sys.stderr)
 if __name__=='__main__':sys.exit(main())
