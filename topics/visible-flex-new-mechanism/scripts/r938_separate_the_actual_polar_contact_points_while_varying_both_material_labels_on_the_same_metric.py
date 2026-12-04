@@ -131,7 +131,6 @@ def main():
     report['hard_two_jets']=[np.linalg.norm(w.actual_material(np.zeros_like(ui),ui,y)[0]-scale*held_left,axis=-1).max(axis=1).tolist(),
         np.linalg.norm(w.actual_material(np.ones_like(io),io,y)[0]-scale*restore.joint.geom.cap_six(b/h,h,op['height'],h*qa,io),axis=-1).max(axis=1).tolist()]
     ys=history[0]
-    read_deltas=[]
     for i,spec in enumerate(op['held']):
         g=grid(spec);rep,c=g.read(y);W=c[0];Z,jac,q,a=w.actual_material(g.s,g.ph,y)
         change=w.values(g.s,g.ph,y-ys)
