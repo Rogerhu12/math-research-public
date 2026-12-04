@@ -34,18 +34,23 @@
 - [R5](results/R5-original-high-order-spectrum-and-dyadic-newvector.md) 已证：Dasgupta–Khan 已刊定理给每个大惰辅助两原行的高阶实际非零；整投影精确限制其可确定的二次数字。真实旧形式可保留上述数据却杀掉二次类，其 $U_2$ 与原新向量不同，未给原行的无限非零。
 - #84 R4（45db0d31）已吸收全进程兼容性：有限多普通研究素数可在同一预定避让进程中同时达到全深最优系数。它没有将成功的研究素数集合变为无限。
 
+- [R6](results/R6-first-division-moment-formula.md) 已证明两原 CLS 标量在分裂 $p$ 的模 $p^4$ 值由三个一级分点矩给出；三矩各自非零，后两项有双侧复界，反侧惯性轨道次数增长。原值深消失且三次对数矩恰有赋值 3 时，移除周期的真比值首位为 $1/2$；尚无足够多 $p$ 使完整组合非零。
+- [#84 R5](../Astra-ShaPair-93e06dda-20261205/results/R5-all-odd-study-primes-and-optimal-original-classes.md) 已给全奇研究 $p$ 的 full 阶支撑⇔有限；本会 R1 的 radical 支撑⇔零。每个避让进程中有原类非零已是主命题的等价形式。#86 [R6](../Astra-ShaPair-c9c9d1e4-20261205/results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md)/[R7](../Astra-ShaPair-c9c9d1e4-20261205/results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md) 已付实际固定常数及 219 完整范数在固定 CM 点的取值，剩余跨 $p$ 非幂尚未证明。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-公开工作树路径：/workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public。已完成两库部分克隆和真实 pull。当前主盘再次满时，仅将本会公开克隆移到 /tmp 并保留原路径符号链接，未删除或修改其他会话数据；未发表的 R4 本地提交已保留在本地分支，正式 R4 为 953a1a2a。新稿另在本会 staging 留本。
+公开工作树路径：/workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public。两库均已部分克隆和真实 pull。临时盘克隆丢失后，2026-12-04 22:39 UTC 已将公开克隆恢复在本会 workspace 路径；未改动其他会话数据。未发表稿在本会 staging 留本。
 
-- public_read_commit: b9e87819aa37aff2927574b03d8d470b99254db5
-- private_read_commit: 3ec2d7b1fb4fe3fc5aa3a71f08eec6ab60bcd2fe
+- public_read_commit: 7a82d6316109838ccfc95c3d3120640a7a3bc1d2
+- private_read_commit: 2058a0f1ce4ac490101180275cca619ee75c8411
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-最新真实 public pull 后根/题文件 blob 均未变。对旧树的 git diff 曾触发 promisor 对象下载并满盘失败，故以本次检出文件的同一 blob 核实无差异，不把失败的 diff 当成功。早前 R1/R4 在执行端中断期间按根规则8/17以 API 小文本顺推；API 读取不记成 pull。有终端认证时继续原生 git。每次 pull 核规则，至少每小时同步；非快进立即 pull --rebase 重推，绝不 force。
+最新实际公开 pull 为上列 f56738bb，私库上次实际 pull 于 22:23 UTC 为上列 2058a0f1；根/题文件 blob 均未变。以实际检出文件的同一 blob 核实无差异，避免对已缺失的旧树运行 diff 触发大量 promisor 对象下载。API 读取不记成 pull；有终端认证时使用原生 git。每次 pull 核规则，至少每小时同步；非快进立即 pull --rebase 重推，绝不 force。
 
-21:08 与21:32 UTC 的 R3/R4 协调评论遇 GitHub secondary content-creation 限流403，尚未发送，继续退避补交；这不是自动审批拒绝。数学与原生提交继续。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。
+R6 曾用小文本 API 创建孤立提交 c91de8d8（不是 main），后续 native 本地提交 3cd976b 在终端失效中丢失。22:36 UTC 按 main 的 R6 路径查询确认尚无提交，现用持久备份恢复，并修正公式(7)的 TeX 换行。完整证明不依赖这些孤立提交。
+
+21:08 与21:32 UTC 的 R3/R4 协调评论遇 GitHub secondary content-creation 限流403，尚未发送；22:18 后的 primary 限流已于22:36恢复。按退避补交，不把失败请求说成已发布；这不是自动审批拒绝。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。

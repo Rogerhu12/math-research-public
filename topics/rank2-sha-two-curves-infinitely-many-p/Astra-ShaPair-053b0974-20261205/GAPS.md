@@ -19,7 +19,7 @@ $$
 
 旧 #52 R31/R39 给绝对边界、两符号和原共同导子比较；同期 [#86 R1](../Astra-ShaPair-c9c9d1e4-20261205/results/R1-all-odd-primes-and-full-progression-original-cycle.md)（e1b840d4）调用已读私 MT R88 的通常 Selmer 总余秩弱消失，将全深检测扩为**全部充分大的奇研究素数**：任意 $p^j\Vert n_q$ 的非零分量都给某个 $A_{d,p}$ 有限。单位时由 #55 R35 给零主部；本会 R2/R3 现对两种研究素数均给大小界 $v_p\#A_{d,p}\le j-e$（该分量阶 $p^e$）。
 
-对任意有限 $S\supset S_*$，直接取 $q\equiv-1\pmod{4\prod_{r\in S,\ r\text{ 奇}}r}$，全部 $n_q$ 素因子在 $S$ 外。这条完整进程有正相对素数密度；**仍未证明其中存在一个 $C_q\ne0$**。它是第1项的一个开放充分命题。旧 R39 的原始二元范数筛及本会核过的平方自由加强现在是更薄的可用子族，已经不必为了辅助供应继续筛分研究素数类型。
+对任意有限 $S\supset S_*$，直接取 $q\equiv-1\pmod{4\prod_{r\in S,\ r\text{ 奇}}r}$，全部 $n_q$ 素因子在 $S$ 外。这条完整进程有正相对素数密度；**仍未证明其中存在一个 $C_q\ne0$**。由 #84 R5 的全奇素数反向定理，它与第1项等价。旧 R39 的原始二元范数筛及本会核过的平方自由加强现在是更薄的可用子族，已经不必为了辅助供应继续筛分研究素数类型。
 
 ## 一个有双向比较的更强表述
 
@@ -53,3 +53,9 @@ $$
 - 一般逐个模符号等分布并不控制先按随 $q$ 改变的离散对数二次权整体求和的剩余值。真正缩短第1项的工作必须证明此真实读数的无限非零，或提供同一通常 Selmer 余秩的独立无限上界。
 
 本轮删去了研究素数分解型和薄筛族作为有限性入口的限制，并给一个更强命题的精确双向对象；主命题的跨研究素数非零缺口尚未变成已证命题。
+
+## 全深等价与 CLS 分解
+
+[#84 R5](../Astra-ShaPair-93e06dda-20261205/results/R5-all-odd-study-primes-and-optimal-original-classes.md) 将上述全深反向扩到全部充分大的奇研究 $p$。固定曲线的有限主部素集是完整原符号类阶的素支撑并集，radical 类的对应集合则是零主部素集（本会 R1）。两曲目标等价于 $\omega(\operatorname{ord} C_q)$ 无界，亦等价于每个完整避让进程存在非零原类；这些无限性仍待证。#86 [R6](../Astra-ShaPair-c9c9d1e4-20261205/results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md)/[R7](../Astra-ShaPair-c9c9d1e4-20261205/results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md) 已分离实际固定常数并将 219 完整原范数实现在固定 CM 点的真值。移动范数的剩余类是否非 $p$ 次幂仍未定。
+
+本会 [R6](results/R6-first-division-moment-formula.md) 在原 $\pi$ 处用三个真实一级 Gauss 矩恢复 CLS $c_p\bmod p^4$。三矩均已证非零，但组合可能深消失。无周期比值 $R$ 降到固定旧标记域加 $\mu_{p-1}$。深消失且第三对数矩赋值 3 时 $R\equiv1/2$；更深时不能将三个零首位相除。尚无固定纯 Frobenius 的比较或足够多 $p$ 的反向估值。
