@@ -28,6 +28,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r938_transport_the_complete_lowered_polar_annulus_by_differences_of_true_material_shoulder_positions_and_their_radial_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_true_constant_negative_shoulder_and_splice_its_whole_material_position_and_metric_to_the_lowered_polar_world.py
             /topics/visible-flex-new-mechanism/scripts/r938_translate_the_entire_hard_polar_disk_and_fit_the_gauss_curvature_of_the_lower_registered_annulus.py
             /topics/visible-flex-new-mechanism/scripts/r938_check_the_two_material_spline_rows_on_every_angular_cell_and_keep_nonlocal_spatial_chord_witnesses_in_the_fit.py
             /topics/visible-flex-new-mechanism/scripts/r938_apply_registered_chord_length_constraints_to_both_physical_endpoints_and_both_inverse_material_coordinates.py
