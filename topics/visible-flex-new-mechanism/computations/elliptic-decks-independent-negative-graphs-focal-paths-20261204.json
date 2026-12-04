@@ -1,0 +1,28 @@
+{
+  "source_git_blob": "4caa00fe118b1b70d9b24a5743bd49b261b43abe",
+  "topic": "R938",
+  "theorem": "82f55367cfb98826f445e6e6cc3d49d4465c833a",
+  "levels": [
+    [
+      192,
+      72,
+      512
+    ],
+    [
+      320,
+      96,
+      1024
+    ]
+  ],
+  "heights": [
+    [
+      0,
+      0
+    ],
+    [
+      0.14,
+      0.1
+    ]
+  ],
+  "scope": "First complete two-level registered path tables on opposite-facing shifted focal decks. Directed continuous minimization; actual graph paths. No old U, toroidal or wide graph evaluation."
+}
