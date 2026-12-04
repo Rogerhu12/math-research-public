@@ -71,3 +71,21 @@ Coincident labels must have equal jets. Condition (3) with $m=B/5$ becomes the q
 When the complete prescribed jets come from smooth hard graphs on neighborhoods of the desired retained sets, use a smaller compact retained set inside each neighborhood. The constructed $q$ agrees with the smooth hard functions on the prescribed open neighborhoods. If (2) has been obtained at a budget $B_0<B$, smooth $q$ globally by nonnegative rotation convolution. On compact subcollars where the original $q$ is smooth, this tends to it in $C^2$. There a fixed smooth cutoff restores the hard function exactly; on the rest of the sphere it leaves the smooth convolution or the original smooth hard pieces. The transition error in $J$ tends uniformly to zero, so (1) survives at $B$. If the original construction had $q\ge m$, both functions and their pointwise convex blend satisfy that bound. To use $B$ in the final diameter estimate one must have paid $m\ge B/5$ in the original construction. Symmetric data and a symmetry-invariant index set permit invariant cutoffs and rotation averaging.
 
 This produces a global spatial carrier with a two-sided tube whenever the complete true hard jets satisfy the hypotheses. Matching one rotational intrinsic metric over every free patch, retaining the material symmetry for the motion and providing the requested refinements are further obligations.
+
+## The retained wide waist rules out this global budget at every center
+
+For the original wide cylindrical waist the preceding global sufficient construction cannot by itself pay the target reach, for any choice of $O$. The high circular arc has radius $R=.31$ and length greater than $.52$. The long half-axis $A$ exceeds $1.37$. At signed arclength $.25$ from the long-axis point on that high arc, choose the equatorial height and its centrally opposite point. If $\theta=.25/.31$, their positions and normals are $\pm X,\pm N$, where
+$$
+ X=(A-R(1-\cos\theta),R\sin\theta,0),\qquad N=(\cos\theta,\sin\theta,0).
+$$
+Since $.806<\theta<.807$, the elementary cosine bounds give $.69<\cos\theta<.694$. With $a=R(1-\cos\theta)/A<.071$ this yields $N\cdot X/|X|\le(\cos\theta+a)/(1-a)<.824$. [Original wide arc and axis bound](R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md)
+
+At a point with spherical radial direction $s$ from any proposed center, use the true unit circumferential tangent $T$ of the cylinder. The material tensor identity gives
+$$
+ {1\over R}\le B (N\cdot s)\,[1-(T\cdot s)^2]\le B(N\cdot s).
+$$
+If $1/B\ge D/10$, then $D\ge2A$ requires $N\cdot s\ge A/(5R)>.883$. Applying this at both opposite registered points implies
+$$
+ 2N\cdot X\ge .883\,(|X-O|+|X+O|)\ge 1.766\,|X|.
+$$
+This contradicts the explicit upper value above. The obstruction holds without (3), without a specified polar cap and without symmetry of the free completion. It excludes the global bound (1) at a budget sufficient to prove the desired reach by that bound alone. The actual hard waist has its separate curvature and ordered-ball proofs. Local reciprocal-radius controls on the free part and direct full-surface rolling-ball tests remain applicable.
