@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1876：实际whole的最大完整Hecke商及素域四槽**：[R1876](results/R1876-maximal-full-Hecke-whole-quotient-and-third-digit-capacity.md)：在原负纯格 $\Lambda$ 上，$\Lambda/(\mathcal M+q\mathcal M)\simeq\mathcal O/(M-A^2)\pi^2\mathcal O$。若 $d=v_\pi(M-A^2)$，保 $p^2\ne0$ 恰 $d\ge5$，而whole模 $p^s$ 保q恰 $d\ge3s-2$。三位容量的四槽全在 $\mathbf F_p$，尤其要求 $(-c/p)=+1$；真实两位完整Abel行通过此商恰要求 $d\ge4$。CM自由增广另保，未添加未证的第三位迹协变。
+
 - **R1875：真whole输入的中权四次返回与完整补偿**：[R1875](results/R1875-actual-middle-fourfold-return-and-whole-compensation.md)：由真实Rankin–Cohen整同构运输 $A=(T_p^{mid})^2$ 和 $P=(T_p^h/p)^2$，在同一三维负链读 $C=(A-P)/p$ 的行列式首差。指定整whole $\Omega_w$ 给 $f(A^2\Omega_w/p)=-F_3\overline{G_m(0)/p}$，并独立于同剩余运输的选择。若中权深度一则返回确不属whole；补回原 $P^2$ 后该单位精确抵消。
 
 - **R1874：非自对偶两轨道、真实单高交叉与全几何Hasse单位**：[R1874](results/R1874-original-single-high-cross-and-geometric-Hasse-residues.md)：所有实际原标记/参考对满足 $Hf_If_{I^*}=Af_Jf_{J^*}$；整个 $p\times p$ Kronecker矩形给其单高形式。规范化真实Miller函数满足 $M_Q(T)=c^2$，并给两阶全局Cartier恒等。$J=-BK/H$ 满足 $DJ+x=B/H^2$，所有几何Hasse点均有 $KU=1,U^2\in\mathbf F_p^\times$。四个单高系数保同一 $Q+T$ 与各自 $-Bc/2$ 端点，外点校正仍须保O处新主部。
