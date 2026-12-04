@@ -1,0 +1,87 @@
+{
+  "anchor": {
+    "run": "47320763566",
+    "case": "contact-H080-fixed-sync-return310-M20-twelve-real-material-directions",
+    "source_sha": "fd7863319bf491defe59ea05dc396ce506d311a6",
+    "receipt_path": "results/runs/47320763566/extension-1-contact-H080-fixed-sync-return310-M20-twelve-real-material-directions/run.json",
+    "receipt_sha256": "3522ca0c3152e3b6ffc17a760cceaa8805a623bad438fff8305f900776df59ec",
+    "producer_solver_step": "success",
+    "artifact_id": 15850530439,
+    "zip_bytes": 707117,
+    "zip_sha256": "9c001870062ffac807cc519b91c83aacdd2053c8a93f856b4cd9e7fdd6e701d1",
+    "producer_plan": "parameters/contact_H080_sync_M20_return310_direct_material_phases_4f20805d.json",
+    "producer_plan_sha256": "2d25e4959c42f9977a787978bc3a467dfbbcaab9189fc463891eb34367de4226",
+    "producer_sha256": "d9fee47fcbb7a20965ca108cd09482a016415a0213acdbd9b2d90c80f3c642cc",
+    "index": 82,
+    "theta_deg": 310,
+    "direction": "decreasing",
+    "endpoint": "field/states/7ef62aa8d542573fe3943ba5cf2083b9901ab1a4275d1609334282cb020ca746.npz",
+    "endpoint_sha256": "7ef62aa8d542573fe3943ba5cf2083b9901ab1a4275d1609334282cb020ca746",
+    "x_sha256": "751a413bb7c5fcdf7f4e7b48d70db35ea3c7163398029005c068760c696a38ea",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "spec_dimension": 2972,
+    "members": {
+      "field/progress.json": "637429d3d80e14c58e0da6e2143460ea50150da9fc8a9bf5a4666bcd4f9c945e",
+      "field/reference_arrays/contact_gradient.npz": "289a95e8947ced35ed1c80d2da383521992d2fa2e202fa2cd90462cad1284670",
+      "field/reference_arrays/contact_travel_gradient.npz": "e827cab43fcaffb717f92c1e3a1afde1979150f623a19e37c7c217edc5cce3a3",
+      "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+      "field/reference_arrays/projected_total.npz": "d4f338f9102f07a943f3512876142eee30e104bb8c2373ca6c2066c43e3eb2d6",
+      "field/reference_arrays/shell_gradient.npz": "632882f0a9b1fd6f1ac1c95ff601f96ac1d002d4bec5ea07697fde65a084877d",
+      "field/spectrum.json": "fce65ebdcdf00b4c29f1608633f0cca8ecbebc6d30182886f299268f9b763fc1",
+      "field/states/7ef62aa8d542573fe3943ba5cf2083b9901ab1a4275d1609334282cb020ca746.npz": "7ef62aa8d542573fe3943ba5cf2083b9901ab1a4275d1609334282cb020ca746",
+      "field/terminal.json": "e305b7d8cabe51de85e16e355881b6c2c6996a8696c8537295ed1f5301416e97",
+      "material_work.npz": "29415d0f05ac0af47483098fafd0e9f0a350a9f3dc4e8ac6ed01a9d24d364bf6",
+      "phase_frame.json": "12638336634a0bce0089f9212d60d8e1292fd5951240dae4aeca9c06a8c80a5d",
+      "phase_work_summary.json": "c65a59e44cb5fd6aa75385da095098b04fe947c443fefe6609093ca237c4ceb0",
+      "reference_arrays/phase_allowed_columns.npz": "aa8e1e4e4a913cf5e41af2794391cba0fa0a57b73dd4ef11822a9f5db0bcd4eb",
+      "reference_arrays/phase_reference_border.npz": "e443c4bfea6400abf854445d01f07a2705edac71afb257cbdcb73db5d2167824",
+      "same_field.json": "6e0e8c0badcdfedc76bab3902fbb97ef541d0774bcfeb7fd7722db97bbc068d9"
+    }
+  },
+  "implementations": {
+    "contact_measured_finer_pad_field_4f20805d.py": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_H080_sync_M20_phase_chart_4f20805d.py": "653be2995e98ff1951470a5356f2200a16ec690c30a9aff7f7130221ede27ab7",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_F15_nested_ritz_4f20805d.py": "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_H080_measured_M20_phase_parent_4f20805d.py": "bf2f00e6b5e0ff3202fa7d6f4b39246e03ae551cc0765873a6bc1a1a22fac41a",
+    "contact_H080_phase_fixed_M20_to_M24_frame_4f20805d.py": "0987f30570b7f516b69f9a789013108ad555ce1cd8c346e9ed6154c3551e3fac",
+    "contact_H080_phase_fixed_M24_equilibrium_4f20805d.py": "b7398de2d2c5b501e763c3948676768a3d719cee6b61d3b5493f238a126d4c10",
+    "contact_H080_sync_return310_measured_phase_M20_to_M24_4f20805d.py": "a67c8500998c2a8dba65e9769010fca017cedecdfd9cab9301c16a38a69d683b"
+  },
+  "source": "g5t512",
+  "independent_sources": [
+    "g3t512",
+    "g5t256"
+  ],
+  "face_grid": [
+    96,
+    512
+  ],
+  "space": {
+    "K": 24,
+    "old_M": 20,
+    "new_M": 24,
+    "retained_direct_phase_directions": 12,
+    "retained_enrichment": 27,
+    "old_allowed": 2972,
+    "target_allowed": 3548,
+    "physical_controls": 7,
+    "fixed_travels_mm": [
+      0,
+      0
+    ],
+    "penalty_N_mm3": 256,
+    "contact_nodes": [
+      96,
+      3072
+    ]
+  },
+  "scope": "Only four Cartesian angular harmonics change; both material-phase charts use the same 27 non-Cartesian columns. The free/soft 270-degree field belongs to a different calculation."
+}
