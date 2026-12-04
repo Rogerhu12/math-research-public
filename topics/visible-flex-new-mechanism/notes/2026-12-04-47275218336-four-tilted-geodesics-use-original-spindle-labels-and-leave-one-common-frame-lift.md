@@ -1,0 +1,16 @@
+# Four nonzero angular offsets preserve one candidate relative lift of the frozen spindle rims
+
+Run [47275218336](https://github.com/Rogerhu12/math-research-public/actions/runs/47275218336), job 144847212742, completed on main `4721a6723425db340c471da1250b35cbf21f8995`. With $H=5494313615541555/4503599627370496$ the necessary bound was $B=5/H=4.09841878577\ldots$. For each angular offset there were 512 starting material labels. The slope was enclosed by inverting the arrival angle integral before transporting any endpoint frame. Thus both hard frames and positions came from existing matching labels of the registered numerical rims.
+
+The two radial subdivisions gave 832 and 2,496 cells. Each used four common sign assignments on the two longest positive-curvature components, with the third positive component relaxed, and a further test with all three components relaxed. Both endpoint frames had winding $-1$ on the double cover. The negative relative Spin choice was excluded for every sign assignment. The positive relative choice was left open in all four assignments. For the entirely relaxed shape bound the finer point witnesses were as follows. Entries are the lower endpoints for the reported strongest pointwise excesses, rounded here.
+
+| Offset in units of $2\pi/512$ | Enclosed slope | Joint frame and chord | Chord minus length | Positive Spin excess | Negative Spin excess |
+| ---: | --- | ---: | ---: | ---: | ---: |
+| 24 | [0.1749 ± 6.05e-5] | -1.860582 | -0.032242 | -2.396951 | 1.571460 |
+| -48 | [-0.322 ± 3.72e-4] | -2.195217 | -0.017952 | -2.537741 | 1.238657 |
+| 80 | [0.456 ± 2.67e-4] | -2.895339 | -0.005416 | -2.943294 | 0.522011 |
+| -112 | [-0.527 ± 2.24e-4] | -3.461178 | -0.018721 | -3.511046 | -0.422888 |
+
+The closest chord-length witness was the positive 80-step offset from index 10. Its enclosure for $|Q_1-Q_0|-L_c$ was contained in $[-0.005417,-0.004697]$. For the assignment with both positive signs the joint-frame test reached the interval $[-0.215924,-0.187587]$ at offset $+24$ and starting index 115. Under the two negative curvature signs the other relative lift gave an excess greater than 3.37870 at starting index 256 and offset $+24$. These tests use complete accumulated travel, curvature and covariance. Tangent turning losses at the ends of the nearly straight chord were not evaluated by this run. The results concern the finite hard frames and positions with an exact interval-enclosed metric. Their transfer to the analytic donor frames retains the separate endpoint error requirement.
+
+The exact radius definition SHA-256 was `9f79e60c27050cf138780bf637ee4030d308d5d69f56183250cf30c714e8e930`. The source, config and workflow blobs were `a52b7fd10ef4dfb62834a14e9ad87b2c1d6113c2`, `b3d0808098ecaf5208c4dc395cad6ee368343b1f` and `536890d6e2a4c51082b4050044d69ba68155a10f`. The receipt recorded 5,998,639,924 ns internal and 6,728,225,630 ns external inclusive. No previous zero-slope meridian, physical shape or LP was recomputed. Artifact 15812908625 has 11,779 bytes and SHA-256 `c06df747e898622718442a5006e4278204ed4468018c0529346af134871325f0`. Its complete `summary.json` has 63,935 bytes and SHA-256 `4057f162694596f11e7a87fde38e3df00a3835bed32e3d396924e5d4cca9cf3a`.
