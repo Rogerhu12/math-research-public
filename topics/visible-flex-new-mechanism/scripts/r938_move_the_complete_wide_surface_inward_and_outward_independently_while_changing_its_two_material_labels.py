@@ -14,7 +14,7 @@ class Surface(radial.Shape):
     def apply(self,data,parameters,columns=False):
         (src,room,z,er,et),basis=data
         pin,pout=np.split(parameters,2)
-        if np.min(parameters)<-1e-12 or np.max(parameters)>.9+1e-12:
+        if np.min(parameters)<0 or np.max(parameters)>.9:
             raise ValueError('The nonnegative radius controls are outside the convex box')
         down=np.tensordot(pin,basis,axes=1)
         up=np.tensordot(pout,basis,axes=1)
