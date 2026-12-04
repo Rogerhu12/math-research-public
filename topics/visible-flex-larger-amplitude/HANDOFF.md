@@ -44,7 +44,7 @@ run47234232998/job144708959891/artifact15788006257，ZIP SHA1e1395aeacd81de16a64
 1. [固定g慢势与宽周期修正](notes/2026-12-04-bbc97128-actual-shape-and-slow-potential.md)：从原4e11a54646b3c87e9e7cc6b4ca70fd659848c4d080f8d4b2526234a3e06ba320，非坏463c。保固定g 5cbc8582…和.52弦；四个C4宽修正401×192完整世界比较后12步尚待实际返回读取。旧硬quarter闭至3.55e−15却Gram.0809，不能替闭面。
 2. [真非轴bf5e母场](notes/2026-12-04-bbc97128-bf5e-nonzero-mother-scope.md)：原6955全非零肩、R297真腰钟，λ1/16向R1304强腰延拓；旧run真实结果仍须读回。全强幅必须同步改首转g及旧R343帽地板。
 3. [全谱Gauss/交叉帽](notes/2026-12-04-bbc97128-world-gauss-belt-step.md)：实际f8e27340…固定新g，Gauss虽降，Gram.01689仍失败；.20续外肩失败已更新。
-4. 新Bonnet真帽+Cartesian完整肩源已实现每个设计图的真帽二jet和镜面C²闭合；R1243八标界应用于(.705,.97,−.3)为.627697，原局测dense Gram.207354、κ4.71622、有限法弦比.074689仍失败。公开逐级C=0至.705全图求解，记录真实native/面积钟、整个镜面双体。完整方程/源在[Bonnet说明](notes/2026-12-05-c9e73f4a-bonnet-cap-and-physical-waist.md)。原R1292–R1303整体匹配问题保open。
+4. 新Bonnet真帽+Cartesian整肩run47424872407/job145362628390/artifact15888494148已读：C=.705末原生/面积钟Gram .207353586/.545403443、κ4.71622、有限法弦比上界.07468864，失败；八标量.627697除采样D的.215586不是真比下界。真帽/镜面二jet闭合结构保留，后继强母等经长+可变完整肩正在做；[全部身份和真实回执](notes/2026-12-05-c9e73f4a-bonnet-cap-and-physical-waist.md)。原R1292–R1303问题仍open。
 
 ## 接着实际解决
 
