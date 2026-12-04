@@ -1,5 +1,9 @@
 # 研究日志
 
+## 两斜切平面的全类排除
+
+已证 $l=2.87$ 上下盘强迫无材料标签的空间禁区与至少 $.007$ 的垂直于其中一极切平面的越界。未触发在被排母体上插入两条负曲率领的计算。[证明](results/R938-a-thick-completion-of-the-two-skew-circular-caps-must-miss-a-whole-lens-and-cross-a-polar-support-plane.md)。
+
 **进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。**
 
 [2026-12-04归档的完整原日志](notes/2026-12-04-complete-log-before-the-true-receiving-cut-and-scalar-shoulder-certificate.md)逐字保存此前98,768字节及更早归档链；所有已付结果与实际回执继续有效。[当日详细续日志](log-2026-12-04.md)、[HANDOFF](HANDOFF.md)、[open](open.md)、[结果索引](results.md)和[GAPS](GAPS.md)保持活跃输入与同一完整闭族缺口。
