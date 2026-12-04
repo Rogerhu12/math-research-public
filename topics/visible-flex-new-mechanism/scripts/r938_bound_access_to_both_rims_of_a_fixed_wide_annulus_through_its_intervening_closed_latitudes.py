@@ -18,15 +18,19 @@ def circles(Y,cut,n):
     data=Y.nodes[cut,0][None]
     # Every circle lies at an actual defining knot. Its complex Fourier
     # coefficients are the stored dyadic primary values, with zero control error.
-    if any(np.max(abs(data[:,:,k,j]))>0 for j in range(3) for k in range(data.shape[2]) if k%2!=(j<2)):
-        raise ValueError('The finite surface lost its half-turn symmetry')
-    if np.max(abs(data[:,:,:,[0,2]].imag))>0 or np.max(abs(data[:,:,:,1].real))>0:
-        raise ValueError('Both Cartesian reflection symmetries are required')
+    sym=np.zeros_like(data);k=np.arange(data.shape[2])
+    sym[:,:,k%2==1,0]=data[:,:,k%2==1,0].real
+    sym[:,:,k%2==1,1]=1j*data[:,:,k%2==1,1].imag
+    sym[:,:,k%2==0,2]=data[:,:,k%2==0,2].real
+    diff=data-sym
+    tail=spatial.up(np.sum(abs(diff.real)+abs(diff.imag),axis=2)*(1+1e-12)+1e-260)
+    data=sym
     table=spatial.TrigTable(8*n,data.shape[2]);ix=np.arange(1,2*n,2)
-    mid=cap.point_values(data,0,0.,table,ix);d=cap.point_values(data,1,0.,table,ix)
+    mid=np.moveaxis(np.asarray(cap.point_values(data,0,0.,table,ix)),0,-1)
+    d=np.moveaxis(np.asarray(cap.point_values(data,1,0.,table,ix)),0,-1)
     k=np.arange(data.shape[2]);der2=spatial.up(np.sum((abs(data.real)+abs(data.imag))*k[None,None,:,None]**2,axis=2)*(1+1e-12)+1e-260)
     dist=spatial.up(float((arb.pi()/(4*n)).upper()));der=np.maximum(abs(d[0]),abs(d[1]))
-    err=spatial.up((dist*der+.5*dist**2*der2[:,:,None,:])*(1+2e-12)+1e-240)
+    err=spatial.up((dist*der+.5*dist**2*der2[:,:,None,:]+tail[:,:,None,:])*(1+2e-12)+1e-240)
     return quadrant(np.array([spatial.down(mid[0]-err),spatial.up(mid[1]+err)])[:,0])
 
 
