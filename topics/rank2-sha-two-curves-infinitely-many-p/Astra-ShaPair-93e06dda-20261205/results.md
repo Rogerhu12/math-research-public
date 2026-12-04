@@ -11,3 +11,5 @@
 - **R5（已证明，中间结果）**：[所有充分大奇研究素数的最优原类](results/R5-all-odd-study-primes-and-optimal-original-classes.md)。在超奇异分支证明 upstairs usual Fitting 包含，并在所选真实族上以原 order-p 范数最小值证明乘子为单位。普通与超奇异的最优首项、全角色估值及同 q 有限素数同步一并成立；辅助层原 usual 有限部分长度可精算。主目标等价于 $\omega(\operatorname{ord}C_q)$ 无界，或每条完整排除进程内有原非零类；这两项尚未证明。复用 #85 R3 的 ground 包含并注明其先行提交。
 
 - **R6（已证明，中间推论）**：[分数矩与零原主部素数的计数指数](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)。原循环阶的任一 $0<\alpha<1$ 次归一矩若无界，则原通常主部为零的研究素数集具有至少 $1-\alpha$ 的 limsup 计数指数；至少一固定原曲线亦然。证明支付无限稀疏素集的 Euler 乘积、Brun–Titchmarsh 分段和 Rankin 尾。没有证明原循环矩的所需下界。
+
+- **R7（已证明，中间结果）**：[全部惰辅助素数上的原单位类分布](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)。对充分大奇研究 p，令k_p为原零主部曲线条数，则在所有好惰q≡1 modp中原二次单位事件的精确相对密度为1−p^(−k_p)；可指定深度，有限p的同辅助事件独立。证明原无旧分裂的finite-flat Kummer与全样本相对范数比较。没有给k_p>0的新研究素数。

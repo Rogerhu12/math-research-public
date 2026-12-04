@@ -46,6 +46,8 @@ R3 的全深度反向不重复 #85 的单位/零主部特例。它还说明单�
 
 - [R6](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)：令 $Z$ 是至少一条原曲线通常主部为零的研究素数集合，$\delta_Z=\limsup\log(1+\#Z(x))/\log x$。若某 $0<\alpha<1$ 的原类阶 $h_q^\alpha$ 在全部好惰辅助素数上的归一均值无界，则 $\delta_Z\ge1-\alpha$，至少一固定曲线也达到此指数。核心是有限非零原主部至少有 $p^2$ 阶，故 $p\notin Z$ 时原循环损失两层；完整 Brun–Titchmarsh 与 Rankin 尾给乘法上界的有限均值。**未证明真实矩发散；此路线比第一目标更强，不是其等价改写。**
 
+- [R7](results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md)：令 $k_p$ 为原零主部曲线条数。在全部好惰 $q\equiv1\bmod p$ 中，原二次单位的精确相对密度为 $1-p^{-k_p}$；有限研究素数与指定深度下事件独立。补齐非split旧点的 actual finite-flat Kummer、对称障碍及全样本原范数双向。**未给 $k_p>0$ 的新研究素数。**
+
 ## 同步、规则与环境
 
 最近两库 actual pull 的规则核读提交为公开8cda4e92717b02352b9bfc3420744cf05bf83268、私有d60244012de0557ef937022c2b96bb2e66eb0cbd。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
@@ -53,3 +55,5 @@ R3 的全深度反向不重复 #85 的单位/零主部特例。它还说明单�
 执行端多次断连、临时盘重置，已仅重建本会副本；最近在 /tmp/sha-pair-93e06dda-resume3。R5 原生非快进后立即 rebase，继而断连恢复超时，依根规矩用小文本 API 顺推，父提交检查与 force=false 始终保持；详见log。令牌只在命令行临时环境。R4为45db0d31d1d0c434ef255811a766a9fd5b24d5fb，R5为51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219，#84合并评论7425139173已成功，先前次级限流已退避处理。
 
 增量核读 #85 R4（953a1a2a006a6a71a8066fec9d80fbf9fba486d9）的真实 tame MW 高度：可与完整 Selmer 障碍矩阵同 q 非退化，未去掉 $T_p\Sha$ 自由商。#85 R5 的高角色阶复非消失与母题 R1135 的普通点对数深度非整除正在核具体接口，未当作原二阶非零。主目标仍未完成。
+
+已启用每小时自动接续研究，首次下一轮为台北2026-12-05 06:52。自动轮次用独立会话名并先读最新规则、HANDOFF和issue，不以定时设置当数学达标；本题仍进行中。
