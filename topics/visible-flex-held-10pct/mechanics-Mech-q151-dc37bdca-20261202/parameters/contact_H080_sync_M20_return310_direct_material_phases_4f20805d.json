@@ -1,0 +1,93 @@
+{
+  "schema": "q151-H080-return310-M20-direct-phase-v1",
+  "coordinates": [
+    2967,
+    2960,
+    0
+  ],
+  "row_block": 128,
+  "anchor": {
+    "run": "47309669649",
+    "case": "contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame",
+    "source_sha": "4f577c699336f5b9d6ffafd817cc7d93b0000c7e",
+    "receipt_path": "results/runs/47309669649/extension-1-contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame/run.json",
+    "receipt_blob": "d23748d25434e85dda51e69d9f8a9c48c58dbb47",
+    "artifact_id": 15831115267,
+    "zip_bytes": 108203851,
+    "zip_sha256": "b18be2b4a91ec74ee0bc8a7843198dd7b6972e9920beffce8b5abbe7ab27950a",
+    "h_mm": 0.8,
+    "index": 82,
+    "direction": "decreasing",
+    "theta_deg": 310,
+    "producer_solver_step": "success",
+    "producer_sha256": "ce2c920a624690698dfeb9c01cfbd04c6892cece9bbc7c0ba3903278d5ad8f8d",
+    "producer_plan": "parameters/contact_H080_sync_M20_signed_frame_recovery_4f20805d.json",
+    "producer_plan_sha256": "26ec3eec48ac25361991b24a7b8fd5dff414ae5f4fcd50a13507f021ce9b62db",
+    "source_role": "verified F15 G5 equilibrium in its measured seven-row frame",
+    "detail_name": "ritz_result.json",
+    "spectrum_name": "current_fixed_spectrum.json",
+    "spectrum_sha256": "a4472724dc59842fede443a149903006591d0455c0b9bacad10edf56b841a8c0",
+    "spectrum_head": {
+      "dimension": 2960,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.00460110269880404,
+      "tolerance": 0.0002,
+      "projected_inf": 0.00001984030216561905
+    },
+    "summary_sha256": "31fccbf6c0eadeb8137494022673c78ee3ec183451f5a528835ec2ebfeceb67a",
+    "detailed_sha256": "e3c8c5534b25d686e16b81a3fb80a881dbf642f4f6039726c6befc857d2cf90c",
+    "progress_sha256": "185fd9dd2332fe1e0e47f9973d214c5d56ae54e4c46de561385cab8a1a239edb",
+    "endpoint": "completed/1b1646b35564fdd25cc1b0d70b6953e055f3d9ac5a94b0bc75c06ace66f1c11a.npz",
+    "endpoint_sha256": "1b1646b35564fdd25cc1b0d70b6953e055f3d9ac5a94b0bc75c06ace66f1c11a",
+    "x_sha256": "0700257abad1b138a1009386523125e15ab7c8e3c9bc09e7c062dae7f37ad281",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "receipt_sha256": "819bbaff3a9e47e73eab7b8ce0dbd110e7a17ecfed67022a79260ef9b8db852c"
+  },
+  "native_archive": {
+    "artifact_id": 15761737653,
+    "case": "contact-h080-fixed-sync-L2-actual88-resume",
+    "receipt_path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+    "receipt_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+    "run": "47149935428",
+    "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+    "zip_bytes": 1424079,
+    "zip_sha256": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4"
+  },
+  "implementations": {
+    "contact_measured_finer_pad_field_4f20805d.py": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_actual_family_virtual_work_4f20805d.py": "ff30f6c9c7c009c7d993a8d052563c2884dd4e4ca8f790ec9375f7e482e78ad4",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_source_path_inputs_4f20805d.py": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7",
+    "contact_thin_compliant_history_K12_signed_4f20805d.py": "f82cf417ae39dccaf3158b5480c3bb3c20b86eeef052ea4acbf086470531470e",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_H080_sync_M20_phase_chart_4f20805d.py": "653be2995e98ff1951470a5356f2200a16ec690c30a9aff7f7130221ede27ab7",
+    "contact_H080_sync_M20_phase_field_4f20805d.py": "678ab0cfc5813db6ddb2626b8f524587b00e0b3476a428c7eecd0dfa6e287471",
+    "contact_H080_sync_return310_M20_direct_material_4f20805d.py": "d9fee47fcbb7a20965ca108cd09482a016415a0213acdbd9b2d90c80f3c642cc",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba"
+  },
+  "source_commit": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
+  "control": {
+    "index": 82,
+    "angle_degree": 310,
+    "direction": "decreasing",
+    "h_mm": 0.8,
+    "K": 24,
+    "M": 20,
+    "upper_mean_pose": true,
+    "lower_yaw": true,
+    "finger_type": "fixed",
+    "pad_grid": [
+      96,
+      3072
+    ],
+    "penalty_N_mm3": 256
+  },
+  "scope": "One actual 0.8-mm fixed/synchronous H150 equilibrium. Preserve the signed F15 frame and append twelve direct material phases. Read all new virtual works, correct only above the existing true-source stationarity limit, and classify the full new field separately."
+}
