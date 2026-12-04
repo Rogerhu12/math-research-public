@@ -1,0 +1,45 @@
+# Both registered wide circles have increasing Gauss longitude and their upper supporting plane cuts through the lower rim
+
+Public run [47323866522](https://github.com/Rogerhu12/math-research-public/actions/runs/47323866522), job [145009909170](https://github.com/Rogerhu12/math-research-public/actions/runs/47323866522/job/145009909170), used the complete two registered finite Fourier rims of the [returned distance world](2026-12-04-47320422608-the-two-complete-families-of-wide-rim-distances-contract-while-the-whole-area-grows.md). On both rims the horizontal Gauss direction winds once and increases. A supporting plane of the right rim nevertheless passes strictly through the wrong side of the retained left rim. This excludes every convex completion with these boundary positions and outward normals in this pose, even with zero rolling radius. Six complete physical support constructions and five interpolations were measured. Every join missed the full graph and origin-ball certification. The low-contact and distance worlds retain their own separate measurements.
+
+## Directed two-circle obstruction in the original finite material register
+
+Write $C_i=X_i-rN_i$ for the contracted center at a hard point with outward unit normal $N_i$. The required support margin is $S_r=N_i\cdot(C_i-C_j)$. The physical angular coordinate at the strictly negative witness is $u_i=u_j=2\pi/1536$, with the upper circle as source. Exact stored Fourier coefficients were enclosed on 768 cells per circle, including midpoint enclosures of both derivatives used in the two-parameter comparison. Each of the three radii stopped after that first resolution because it produced a negative upper bound.
+
+| Rolling radius | Lower-source, upper-target full circle lower bound | Upper-source, lower-target midpoint upper bound |
+| --- | ---: | ---: |
+| 6895011029504229/22517998136852480 | 0.13432224528728703 | -0.9172719519960294 |
+| 14665345030849481/50000000000000000 | 0.14668413567950303 | -0.9170231103730544 |
+| 1/4 | 0.18703805818541364 | -0.9161872710519259 |
+
+For the two self comparisons there was no negative midpoint enclosure, and the near-diagonal second-derivative intervals included negative values. Both self comparisons remain unresolved at this resolution. The two complete rings have positive azimuthal-derivative lower bounds 0.2690463763986495 and 0.07217223252935231. Their horizontal mark projections have positive lower bounds 0.6551203284283663 and 0.11460216520869455. The upper ring has a vertical-normal advantage of at least 0.1963544964795031 over every angle of the lower one.
+
+For the same witness $S_0=S_{1/4}+(1-N_i\cdot N_j)/4<-0.41618$, since the two normals are unit vectors. Increasing the auxiliary rolling radius decreases this support margin. Translating the polar piece vertically by $dH$ changes it by $dH\,N_{i,z}$, where $0.14668<N_{i,z}<0.99444$. On the symmetric wide carrier retaining the original waist arc of radius $0.31$, reach at least $D/10$ implies $D\le3.10$. The two retained poles at heights $\pm H$ imply $H\le1.55$. Starting from the registered height $1.4665345030849481$, even the largest permitted upward shift leaves $S_0<-0.33271$. This conclusion concerns the frozen relative horizontal pose and the specified finite hard-ring representations. A nonconvex middle annulus is subject to its own normal-ball conditions. Transfer of the Fourier-rim exclusion to different analytic donors requires bounds on their position and unit normal errors.
+
+## Six supported positions and five physical interpolations
+
+The auxiliary radial jets were adjusted at the lower rim. Each convex support used 1,792 offset centers in the two registered families. Its untruncated support function is $r+\tau\log\sum_j\exp(n\cdot C_j/\tau)$. Its radius tensor is bounded below by $rI$. Each reported physical position was produced by Fourier projection, a frequency-dependent clamping of all three spatial radial jets, and interpolation on the same radial cells. Each of the eleven positions reproduced all six finite endpoint fields exactly. Curvature and signed ball penetrations below take maxima over both working layouts in both native and registered coordinates. Relative metric error uses both working material layouts against the previously selected rotating metric. Polygonal width spread is a sampled path diagnostic. The last column is the continuous upper enclosure of the origin radius, which is an upper bound rather than a lower witness.
+
+| Index | Construction | Metric error | Maximum absolute principal curvature | Negative ball penetration | Positive ball penetration | Polygonal width spread | Origin radius upper |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | support 0, 6895011029504229/22517998136852480, 0.0026, 0.3 | 38477.75 | 5748548 | 0.3038705 | 0.3048019 | 0.4653382 | 4.313684 |
+| 1 | support 1, 6895011029504229/22517998136852480, 0.0026, 0.49 | 380733.9 | 2.576474e+7 | 0.3051263 | 0.3046090 | 0.4159502 | 10.00843 |
+| 2 | support 2, 6895011029504229/22517998136852480, 0.0075, 0.36 | 7482.219 | 2.127089e+8 | 0.3046291 | 0.3037210 | 0.3250864 | 2.470145 |
+| 3 | support 3, 14665345030849481/50000000000000000, 0.0048, 0.31 | 7785.228 | 4.314761e+7 | 0.3046470 | 0.3053214 | 0.3162775 | 2.354904 |
+| 4 | support 4, 1/4, 0.006, 0.36 | 23872.92 | 2820439 | 0.3049408 | 0.3037980 | 0.3357007 | 2.581372 |
+| 5 | support 5, 1/4, 0.013, 0.45 | 29018.69 | 2.164375e+8 | 0.3045296 | 0.3040666 | 0.3442900 | 3.024894 |
+| 6 | mix from low-contact with support 4, fraction 0.21 | 1101.721 | 9.039869e+7 | 0.3033101 | 0.3028639 | 0.1831510 | 1.639343 |
+| 7 | mix from low-contact with support 4, fraction 0.5 | 6041.885 | 5658002 | 0.3037319 | 0.3025239 | 0.2079493 | 1.953993 |
+| 8 | mix from distance with support 4, fraction 0.22 | 1206.032 | 1720012 | 0.3007661 | 0.3032205 | 0.09898652 | 1.649110 |
+| 9 | mix from distance with support 4, fraction 0.55 | 7294.446 | 2836134 | 0.3042037 | 0.3013455 | 0.1941495 | 2.013048 |
+| 10 | mix from distance with support 0, fraction 0.38 | 5628.836 | 2381019 | 0.3044488 | 0.3051818 | 0.1734783 | 2.382590 |
+
+The best pure score came from index 4. On the independent third grid its registered and native curvatures were 7816560 and 2332365 and its corresponding metric errors were 23491.26 and 21139.05. The pure position is retained for comparison as `a32221849d39f4e9d89416fc04807b88f7ccd7674f62b9ce74eaf9ef5443b60f`. Its curvature and ball measurements belong to the single clamped world. The theoretical tube radius for the smooth auxiliary support does not transfer to this mismatched clamping. The actual sampled support violation was already visible before the clamp.
+
+## Clock fitted to each world's physical area and circumference
+
+The new comparison on each annulus used radius $p=\langle|X_u|\rangle$ and radial speed $\lambda=\langle|X_u\times X_t|\rangle/p$, with angular arclength measured from the fixed zero mirror. These quantities match the circumference and the area of every radial band for their exact definitions. The recorded read used 160 physical angles and independent radial nodes. The low-contact world gave a maximum relative Gram error 0.7172008456533492, curvature range -0.9343377947324834 to 3.9160247132188757, meridian width 1.395907826810645 and area 7.595874598869124. For the returned distance world these values were 0.4441679281185581, -1.828358777160171 to 4.209389652519755, 1.4717828902968626 and 8.349136218920751. For the best pure supported world the Gram error was 5789.162, with minimum relative transverse speed 0.0006920845. These clock reads measure the open annuli and supply no common-metric closed carrier.
+
+## Computation and provenance
+
+The unchanged inputs were distance world `cbe6f67cebf77c14133bc1c099ee51f56e392e3c83282cc16b955655a722442c`, low-contact world `d3d5a71b7389384626c51d022f3794b64f938ca95430270c12e64916b8d3b3e7`, and rotating reference `a6fae966e9e45c866a9935dab5b1bc10fe383365ce5a3557b0f27f4f8d1898a9`. Four scientific source blobs were `afe1c03721f294d11157b3041d14baf76b97e36f`, `8ca68a7dd9d495cbd84774da66d9b4a90f8444d5`, `141ddb7f9ef9b8bf4df1606efa77a9a781d21a39`, and `5851a5a0e91081a2a1546d53dfec27ae76733912`. The configuration blob was `e2edbd66a2328114f2a815ce93b1ebfa65a2e6cf` and the workflow blob was `c8f670cd0e30ebeb7947bc38ebc0ada8d9016d53`. The unique trigger was `08aee50d2442bc9f48709595b973dc0ada6aa85c`. The scientific program used 350838139459 ns within the 351617510737 ns outer command. It ran zero LPs, prior path steps, Cauchy evolutions or prior shape and material fits. It completed three new directed support comparisons, the six new supported positions, five new full-position interpolations, and the additional physical clock reads. The summary has 67484 bytes and SHA-256 `22fb2f6fbec76d46788cbc076f941705420d1b21c2850b009c66d46bc163d4d4`. Artifact 15836751693 has 2647976 bytes and SHA-256 `3f81d675a50309b67f060ce22f54a5eea7c636c9e095362dec8df455c674d9c5`. The archive includes the three center files, the best pure position, the full summary and the receipt. No new complete graph was admitted.
