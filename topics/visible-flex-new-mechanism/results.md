@@ -1,5 +1,12 @@
 # 结果索引
 
+## 2026-12-04 00:18 UTC：同径双镜实返、完整旋盘失败与另一完整几何
+
+- [局部半径容量的12新分支实返](notes/2026-12-04-47232364888-the-common-radius-and-both-mirrors-after-the-true-local-curvature-capacity.md)：连续p/两轴曲率/整圈符号全部通过，最佳四端差.00207463；36×135迭代已付，后继47234428119只恢复winner。
+- [真实整盘旋转后的完整二维曲面](notes/2026-12-04-47233858372-the-nearly-closed-swapped-mirrors-and-their-failed-whole-angular-sphere.md)：12新拟合八端差1.73e−10，但正K圈真违例、全角g22.7/κ6e4；全曲面不合格，后继改硬z与角图。
+- [Q交换卷盘的完整嵌入与两整镜共同参考](results/R938-a-quarter-turned-rolled-sphere-has-one-closed-bridge-position-and-an-explicit-common-clock-on-both-whole-mirrors.md)：同位置保两盘和两镜全2jet，明确中央变速、B1.555、当前swap四标幅>.938；余角等距与定量reach仍开。
+- [新共同长度2.175的六空间方向](notes/2026-12-03-47229388240-the-real-endpoint-length-and-six-rejected-full-spatial-directions.md)全部拒绝；[首十二过强镜LP](notes/2026-12-03-47231393643-the-paid-endpoint-exclusion-and-the-overrestrictive-first-dual-axis-programs.md)是人为floor失败，不能冒真实输入排除。所有原始成本保留。
+
 ## 2026-12-03 23:42 UTC：严格参考排除、完整小极证与两个新输入
 
 - [原2f338参考的有理曲率障碍及全小极证](notes/2026-12-03-47226567500-a-rational-curvature-obstruction-to-the-frozen-metric-and-a-complete-small-pole-certificate.md)：0LP，119.17<K<119.18与厚度要求|K|<13矛盾；修正后整小极Gram≤1.14308e−7，均不代替全桥。
