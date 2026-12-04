@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "reason": "No tested runtime restored the exact accepted native frame",
+  "parameter_sha256": "94f069a42419b0b8cd703906e21265be87fd1f9190a4632db9fe0dc0662a7a6f",
+  "entry_sha256": "4cab78f78373ab094a0dd21641d7870b1b6712caccf5f0b4aeba82134104d58a",
+  "helper_sha256": "2b91a26ddb7e027012aae5e79feed910550998810390c5fa924c1387058f3a7c",
+  "equilibrium_solves": 0,
+  "natural_tensor_integrations": 0
+}

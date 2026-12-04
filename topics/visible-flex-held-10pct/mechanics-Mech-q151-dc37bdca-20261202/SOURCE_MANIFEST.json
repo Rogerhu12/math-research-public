@@ -755,6 +755,61 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch92_measured_canonical_phase_histories": {
+      "accepted_prefix": {
+        "path": "results/H060_canonical_two_actual_prefixes_received_4f20805d.json",
+        "bytes": 24539,
+        "sha256": "86f09e5758f61a673be1d8c2a5c72fdb1f7eed010261947f4ac36613eb5a948e"
+      },
+      "independent_accepted_degrees": {
+        "5": [
+          0.0,
+          5.0,
+          10.0,
+          15.0
+        ],
+        "2p5": [
+          0.0,
+          2.5,
+          5.0,
+          7.5
+        ]
+      },
+      "next_incomplete_degrees": {
+        "5": 20,
+        "2p5": 10
+      },
+      "previous_public_source": "19df9197f2969b4d5c49a10fda0987bb714a2db1",
+      "previous_actions_run": 47307763421
+    },
+    "batch92_measured_source_stationarity_and_material_enrichments": {
+      "physical_receipts": [
+        {
+          "path": "results/contact_H060_pressure36_actual_4096_endpoint_4f20805d.json",
+          "bytes": 24206,
+          "sha256": "4268b8c354a1a8a513c39163b4e1077922338934ba8495d7808bff083fd68b29"
+        },
+        {
+          "path": "results/contact_H080_sync_return310_M20_measured_frame_recovery_4f20805d.json",
+          "bytes": 7525,
+          "sha256": "6a9d025455f85bd59944ff696c9ff674cb3e8fb16d2adb41e51e2d1ed127de7d"
+        },
+        {
+          "path": "results/original64_material_work_M9_and_W1_received_4f20805d.json",
+          "bytes": 15992,
+          "sha256": "f3e88ad2b22fc6491d7c8474af0d881f797a1835de5077c527ed91690e4e47e7"
+        }
+      ],
+      "old_M7_wall_stationary_in_wider_space": false,
+      "full_material_barrier_assessed": false,
+      "actual_H060_4096_source_passed": true,
+      "requests": [
+        "parameters/contact_H080_sync_M20_signed_frame_recovery_4f20805d.json",
+        "parameters/amplitude_H060_cached_canonical_F5_history_step5_4f20805d.json",
+        "parameters/amplitude_H060_cached_canonical_F5_history_step2p5_4f20805d.json",
+        "parameters/amplitude_H060_actual_five_half_fields_joint_material_work_4f20805d.json"
+      ]
+    },
     "batch91_four_H150_fixed_amplitude_curve_coverage": {
       "receipt": {
         "path": "results/H150_h080_L2_120_positive_fixed_amplitudes.json",
