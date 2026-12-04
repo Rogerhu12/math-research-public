@@ -1,6 +1,6 @@
 """Build one material Cartesian annulus from both hard rims and project the selected whole tangent field onto it."""
 import numpy as np
-from scipy.interpolate import BPoly,BSpline,CubicHermiteSpline
+from scipy.interpolate import BPoly,BSpline
 from scipy.linalg import solve
 from scipy.spatial import cKDTree
 from r938_fit_positive_inverse_longitude_densities_to_both_registered_small_core_gauss_rims import TAU,periodic,norm,dot
@@ -24,7 +24,9 @@ class Boundary:
         for j in range(n+1):
             i=j%n;c.append([W[q,i] for q in (0,2,5)])
         X=BPoly.from_derivatives(xx,c,extrapolate='periodic')
-        T=CubicHermiteSpline(xx,np.vstack((W[1],W[1,0])),np.vstack((W[4],W[4,0])),extrapolate='periodic')
+        tuu=periodic(u,W[4])(u,1)
+        radial=[[W[1,j%n],W[4,j%n],tuu[j%n]] for j in range(n+1)]
+        T=BPoly.from_derivatives(xx,radial,extrapolate='periodic')
         self.primary=[X,T,periodic(u,W[3])]
         self.co=np.array([spectrum(W[i],maximum) for i in (0,1,3)])
         self.k=maximum
