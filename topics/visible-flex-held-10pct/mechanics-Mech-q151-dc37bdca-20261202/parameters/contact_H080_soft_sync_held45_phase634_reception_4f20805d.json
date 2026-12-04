@@ -1,0 +1,18 @@
+{
+  "run": "47398254849",
+  "case": "contact-H080-soft-sync-actual-held45-from-final-measured-G5-state",
+  "submission": "19b701eb5ab1c88767dd146d88fa59e864e96847",
+  "producer": "dfcb07e8e1dc67bd8e5f6d04c42cca330d0f00ac5e1896d3cc3b8d1e06d6139a",
+  "run_sha256": "849b0109160dd349871e98e0b298f672a2f42bb10b67819d7240dac70fcf31d6",
+  "archive": {
+    "id": 15892811315,
+    "bytes": 56185,
+    "sha256": "b5ff498ff7da77565ed6b6a92af12a4e5a0ef1dab71edcb1adf12ba595957e9f"
+  },
+  "members": {
+    "field/terminal.json": "c173fc6d3b0a820bd8d0e1e6938c5dbf88cd6d3309d0956a48747c1162f15f46",
+    "field/progress.json": "128250809c1f21b72a90157d150dbc8058bf80ebe9adc9bed2b6eb61d78559ba",
+    "field/spectrum.json": "7e712f7273971ef94e52658a1cb29a82104dcd9707585c98b0341f78825c07d7",
+    "pre_release_progress.json": "978fd336f2a588d9c8ba545d45ed6bf58d8b1f2d3d419765cf90303a5e2a6f6e"
+  }
+}
