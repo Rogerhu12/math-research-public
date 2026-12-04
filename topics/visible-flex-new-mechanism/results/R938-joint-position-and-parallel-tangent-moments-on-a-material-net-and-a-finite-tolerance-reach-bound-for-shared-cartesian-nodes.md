@@ -48,3 +48,27 @@ $
 In particular this bound uses no derivative comparison between the induced and target metrics. On a rotational two-pole surface the absolute difference of meridian arclength from a pole is a global distance lower bound. An arbitrary oblique material path supplies an upper length bound. Directed enclosures of these input lengths and of the physical positions suffice for a rigorous finite-point rejection. The first-derivative tangent-frame test above requires exact isometry or separately controlled tangential connection error.
 
 The official numerical operator with blob 37734df122e77672ec197881c3143aae0909cfb4 joins oblique, meridian and angular paths, and samples triples with independently evaluated path moments. Its numerical quadratures and finite layouts are separate from the inequalities proved here.
+
+## Eliminating the unknown common position and both tangent vectors
+
+Take finitely many paths from prescribed points $X_i$ and orthonormal frames $G_i$ to the same material label. Use the same terminal coordinate frame on all paths. The $i$th parallel terminal frame is $F O_i$, where $F^TF=I_2$ and $O_i$ is the prescribed two-dimensional rotation from parallel transport. With the notation of the first inequality, let
+$$
+ C_i=X_i+G_i(W_i-m_i),\qquad d_i=O_i m_i,\qquad
+ J_i(x,F)={r^2\over l_i^2}\left(\|F O_i-G_i\|_F^2+
+                 {|x-C_i-Fd_i|^2\over \sigma_i^2}\right).
+$$
+A radius-$r$ tube and an exact isometry require one $x,F$ for which every $J_i\le1$. Each path must have positive length. For any nonnegative weights $p_i$ of sum one set $h_i=p_i r^2/l_i^2$ and $e_i=h_i/\sigma_i^2$. Take the bars below with weights $e_i/\sum_j e_j$. Define
+$$
+ M=\sum_i h_iG_iO_i^T-\sum_i e_i(C_i-\bar C)(d_i-\bar d)^T ,
+$$
+$$
+ c=\sum_i h_i(2+\|G_i\|_F^2)+
+   \sum_i e_i\big(|C_i-\bar C|^2+|d_i-\bar d|^2\big).
+$$
+The exact minimum over one shared position and one orthonormal frame is
+$$
+ \min_{x,F^TF=I_2}\sum_i p_i J_i(x,F)=c-2\|M\|_*.
+$$
+Indeed the unique position for a fixed frame is $\bar C+F\bar d$. After eliminating it, the cross term of the centered position residuals is $+2\sum e_i\langle F,(C_i-\bar C)(d_i-\bar d)^T\rangle_F$. The frame residuals supply $-2\sum h_i\langle F,G_iO_i^T\rangle_F$. All other terms are $c$. The singular value decomposition $M=U\Sigma V^T$ gives a maximizing $F=UV^T$ for $\langle F,M\rangle_F$, including the rank-deficient cases after completing the two columns. Their cross product provides the oriented third column if needed.
+
+A single probability vector with $c-2\|M\|_*>1$ excludes the shared endpoint. Conversely, an explicit $(x,F)$ for which $\max_iJ_i\le1$ supplies a feasible endpoint for this finite family. Different terminal labels must still be realized by one compatible immersion. The numerical computation that shares 140 and 146 unknown terminal frames on the two layouts is recorded in [the whole-position run](../notes/2026-12-04-47442249791-thirty-one-accepted-complete-polar-updates-and-the-two-independent-shoulder-frame-fans.md).
