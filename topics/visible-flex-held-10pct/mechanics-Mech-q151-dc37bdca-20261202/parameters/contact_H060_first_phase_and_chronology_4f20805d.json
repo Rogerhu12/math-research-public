@@ -1,0 +1,65 @@
+{
+  "first_phase_plan": {
+    "path": "parameters/contact_H060_fixed_free_actual_prefix_to10_and_independent30_direct_phases_4f20805d.json",
+    "sha256": "72dc8bfe3a7d383fc879288eff67b88d31cabcf0e66c4b9168256f3e4f1614c3"
+  },
+  "first_node": {
+    "run": "47332887695",
+    "case": "contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase",
+    "source_sha": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6",
+    "receipt_path": "results/runs/47332887695/extension-1-contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase/run.json",
+    "receipt_sha256": "e38dd3f87da2ffc38353b4279bd1e53449b5a711deddd9904347e87354e0cf2f",
+    "artifact_id": 15852694374,
+    "zip_sha256": "998ba43823ef1858a1263f800405597b831cc86988a723d7a4a740fbf5c330d6",
+    "zip_bytes": 965658,
+    "producer_solver_step": "success",
+    "summary_sha256": "e4464e9b3e9ef70855b2a73d7653bca1313387b659a460c9b55e0d48916372ee",
+    "phase_frame_sha256": "cfea9327e2be1e17469113c0afb59e6561769d59c91ed80a48c5643f519349c0",
+    "terminal_sha256": "3b31d4d3a57c80a929aa2c0e386038023424994dcb6854b2e04a8f56c42213f7",
+    "endpoint": "states/26e0c59c11aae5e14af87ce6bbc9d586305ccdad4d4590d540100d1ea9d50819.npz",
+    "endpoint_sha256": "26e0c59c11aae5e14af87ce6bbc9d586305ccdad4d4590d540100d1ea9d50819",
+    "spectrum_sha256": "3674c14b5e108fc5da6d35aa1c2d8f25e7ec3c33dd4d77304cd6c7067874c8db",
+    "x_sha256": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "implementations": {
+    "contact_H060_fixed_from_A_phase_prefix_4f20805d.py": "3213eaf1992b0bfdfbe468331d52e0f272ff4cfe014961f4141e0ab6e305ad8a",
+    "contact_H060_phase_event_history_4f20805d.py": "9f61936feb7c55839d124db9020c195c348f35a62a44fd8da0a19b3fe7a704ce",
+    "contact_H060_phase_path_first_node_4f20805d.py": "6236676611a797e4a8cfc5871d5d1b6a747b7bd7e02c6ebe7517c55a7caafd68",
+    "contact_H060_phase_path_transitions_4f20805d.py": "695bbf6db16bd7359b1bc926e84b61bae5d344ec7bf66a92fab71a60df62d513",
+    "contact_H060_phase_path_gradient_4f20805d.py": "85444a57807eafd5eafcba8f2008a98942fd2ad92d2edcfefee472c35c101b3a",
+    "contact_H060_phase_path_readback_4f20805d.py": "538d8ae5a42a3eae8cdb7617ccc4f11947825602d1027a1f19f6c9c672eee852",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_H060_fixed_chronological_phase_chart_4f20805d.py": "6cf9de3549976894e17b5e3634929f773f403bc268f445a636b2a7ccd91226db",
+    "contact_H060_fixed_chronological_phase_parent_4f20805d.py": "f197bdf86490d3b80068b0ea0b2e96376c9edc62f552cc5763a7c4c274c1a31e",
+    "contact_source_cycle_closure_4f20805d.py": "889fa57b141ab6c740f59d6a6f9dba933c5abd26c698ef3d9fcd3606f41c5229",
+    "contact_source_releases_measured_4f20805d.py": "3562847915e29f1de764cf894dd5791da460af4c01eb37de585c4aff5f1bd1ae",
+    "contact_source_path_material_fields_4f20805d.py": "f5c693c7c0648cae44a120b685f5cb0e6662b36b221807fde97bef415a0bcc44",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+  },
+  "events": {
+    "6": [
+      "Independently measured fields at outgoing 30 degrees have distinct source energies and measured phase work."
+    ],
+    "16": [
+      "Original fixed/free positive surface-strain peak at outgoing 80 degrees."
+    ],
+    "72": [
+      "First maximum-angle endpoint and load reversal."
+    ],
+    "120": [
+      "Original fixed/free opening reaction peak on the return at 120 degrees."
+    ],
+    "138": [
+      "Return 30 degrees has two separately registered original finite-step histories."
+    ],
+    "144": [
+      "Actual first returned zero before release."
+    ]
+  },
+  "through_index": 144,
+  "release_action": "register",
+  "scope": "First physical 0–360–0 cycle, H150 h=.6 fixed/free, K24/M28 + twelve material directions. Start from the signed five-degree equilibrium. Individual release parents are registered incrementally and will use their own retained states. Unassessed ordinary stationary points retain their classification."
+}
