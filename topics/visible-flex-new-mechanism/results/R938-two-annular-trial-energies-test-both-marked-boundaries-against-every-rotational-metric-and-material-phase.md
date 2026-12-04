@@ -40,3 +40,19 @@ $$
 Summing such upper bounds for each of the two trials permits a directed application of (1). Two sampled energies alone provide a numerical test. Equation (1) uses the marked boundary circles of a rotational target; it imposes no such condition on a general metric without that symmetry.
 
 [Three-mark conformal transport on a closed sphere](R938-conformal-transport-of-the-common-labelled-signed-curvature-measure.md).
+
+## An integral of a small squared residual
+
+For any scalar $\lambda>0$, put $J(p_x,p_v)=(-p_v,p_x)$. The identity $AJA=J$ gives
+$$
+ \lambda^2 E_I(h)+\lambda^{-2}E_I(a)
+ =2\int_{\partial M}h\, da+\int_M\|\lambda^{-1}da-\lambda JA\,dh\|_A^2\,dx\,dv.
+$$
+The boundary form uses the upper rim with positive angular orientation and the lower with negative angular orientation. A trial with boundary coefficients $h=H_0+\sum(H_c\cos kv+H_s\sin kv)$, $a=v+A_0+\sum(A_c\cos kv+A_s\sin kv)$ gives each circular integral divided by $2\pi$ as $H_0+\tfrac12\sum k(H_c A_s-H_s A_c)$. For rational finite coefficients this boundary term is exact in units of $2\pi$.
+
+On an integration cell use $D_0,A_*,d$ from the preceding section; write $c=(1+d)/(1-d)$. Let $p,q$ be constant approximations to $dh,da$, with cellwide errors bounded by $e_h,e_a$ in the $A_*$ norm. Then the residual integral on this cell is at most
+$$
+ |\mathrm{cell}|\,c\left(\|\lambda^{-1}q-\lambda JA_*p\|_{A_*}
+       +e_a/\lambda+\lambda e_h+\lambda(c-1)(\|p\|_{A_*}+e_h)\right)^2 .
+$$
+Indeed $A_*^{1/2}J A_*^{1/2}=J$, and $A_*^{-1/2}AA_*^{-1/2}$ has spectrum in $[1/c,c]$. The first identity makes $JA_*$ an isometry in the $A_*$ norm. The second bounds the norm of $J(A-A_*)$ by $c-1$. Thus relatively large real energies need only be integrated separately when that is advantageous. If the exact boundary contribution and all squared residual upper bounds give a sum $S<4\pi$, inequality (1) implies $\varepsilon\ge\sqrt{1-(S/(4\pi))^2}$ by arithmetic-geometric mean.
