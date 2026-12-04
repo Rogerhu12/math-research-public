@@ -127,7 +127,8 @@ def main():
             path=out/name;path.write_text(json.dumps(rows,allow_nan=False)+'\n')
             import hashlib
             z['witness_file']=dict(name=name,bytes=path.stat().st_size,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
-            z['radius']=str(r);d['turn_losses'].append(z);save()
+            z['radius']=str(r);z['integrated_transverse_shape']=gate.transverse_frame(curves,pairs,1/r)
+            d['turn_losses'].append(z);save()
         with np.load(file('prefix','field'),allow_pickle=False) as z:
             J=z['jets'][:69:opt['prefix_station_stride'],:,: :opt['prefix_angle_stride']].transpose(1,0,2,3)
         with np.load(file('disk','field'),allow_pickle=False) as z:
