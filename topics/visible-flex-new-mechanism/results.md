@@ -1,5 +1,11 @@
 # 结果索引
 
+## 真厚闭球、固定标记和单硬边极盘（2026-12-04 12:13 UTC）
+
+- [短真肩及正规极帽给出完整厚闭族](results/R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md)。同一族已同时达到 $D<2.88$、全相位 $\operatorname{reach}>D/10$、材料位移 $>.3237D$ 及像集位移 $>0$。自由环上的共同度量误差及固定度量精化仍未实现，文末给出真实负曲率的必要预算。
+- [平方距离标量及自由极点](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)只保留外肩开领的登记，直接从一个正规极架发展完整位置。全域度量误差按同一标量缺陷控制。
+- [径向支撑矩的四个完整试验](notes/2026-12-04-47328660494-positive-radial-support-moments-do-not-give-a-convex-complete-annulus.md)、[小芯直接解析支撑的两张空间图](notes/2026-12-04-47329575513-the-direct-analytic-convex-world-controls-curvature-but-misses-the-hard-joins-and-material-metric.md)及[长切宽肩的直接凸支撑](notes/2026-12-04-47329655179-the-direct-convex-wide-support-has-controlled-spatial-curvature-and-two-unrestored-hard-collars.md)分别记录实际曲率、硬圈接缝和材料度量。
+
 ## 两对真实接收口与单标量空间恢复（2026-12-04 11:52 UTC）
 
 - [在一个平方距离上发展完整位置](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)给出固定度量的 Gauss–Codazzi 余量、两端位置和相对旋架、实际 Gram 的误差界以及六个位置导数。凸上环可以选硬件四面体的内点，得到统一的正支撑下界。
