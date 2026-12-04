@@ -63,7 +63,7 @@ def main():
                     if paid:rec=paid
                     else:
                         ev=read('pose_return',pre+'envelope'+str(j));M=cfg['pose']['full_phase_cells']
-                        passed,gap,where=parent.previous.ref.lower_by_phase(oldtab,prof.bounds[1][1][0],M,ev['raw'],int(ev['scale']),cfg['pose']['calibration_slopes'])
+                        passed,gap,where=parent.previous.ref.lower_by_phase(oldtab,prof.bounds[1][1][0],M,[int(value) for value in ev['raw']],int(ev['scale']),cfg['pose']['calibration_slopes'])
                         top=cap.copy();top[1]+=rep['world_pose'][3]
                         signed=parent.previous.ref.mean.transport(prof,state,top,Q(1,5),Q(0),5,5)
                         rec=dict(L=L,full_phase=passed,gap=gap,offset=where,signed_mean_excludes=signed['strict'])
