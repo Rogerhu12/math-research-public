@@ -21437,6 +21437,15 @@
           "sha256": "cc5c1ebacb89503be29ef7bf248f92c19b952c2cf41c08c6aed72606e36423b2"
         }
       ]
+    },
+    "historical_publication_proofs_shared_20261204": {
+      "public_source_checkpoint": "39b74b1adaed2d4bed891a939167f75e68abc9d7",
+      "original_public_files_compared_byte_for_byte": 72,
+      "original_unchanged_results_and_natural_frames": true,
+      "net_bytes_saved": 1190422,
+      "restorer_sha256": "640bcf0d311e86546477054f6a3e6483df35728a2ba21340d8138bd020e3809f",
+      "roster": "results/historical_manifest_receipt_inventory_4f20805d.json",
+      "artifact_required": false
     }
   }
 }
