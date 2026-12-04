@@ -81,3 +81,4 @@
 - [Physical area at every capacitary sublevel](results/R938-the-capacitary-coordinate-compares-the-entire-physical-area-distribution-with-a-fixed-rotational-reference-at-finite-tolerance.md) gives a finite-tolerance fixed-metric test on an annulus from one trial and a lower energy bound. It compares all levels and permits arbitrary interior registration and terminal phase.
 
 - [十六张明确三角环严格排除所有保双边标号的旋转度量](results/R938-the-exact-marked-triangle-metrics-of-two-earlier-wide-shoulders-exclude-every-rotational-annular-metric.md)。474490 两张精网所需QC分别大于1.02535与1.07273，原光滑实体的真边传递仍待付。
+- [Forty coupled spatial and material directions](notes/2026-12-04-47446205050-forty-joint-steps-on-the-true-polar-surface-and-both-registered-material-coordinates.md) reduced the fixed-metric error to .15218, the maximum curvature to 3.3891 and both radius-.36 ball penetrations to .02070/.00288 on the two complete layouts. The horizontal support and radius bounds became active.
