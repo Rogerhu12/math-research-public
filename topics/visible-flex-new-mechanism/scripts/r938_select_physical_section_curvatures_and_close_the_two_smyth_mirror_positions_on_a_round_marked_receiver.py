@@ -1,5 +1,6 @@
 """Bound the turning of physical meridian-plane sections and solve their transverse displacement."""
 from math import comb
+from functools import lru_cache
 import numpy as np
 from scipy.interpolate import CubicSpline
 from scipy.ndimage import gaussian_filter1d
@@ -20,8 +21,13 @@ def physical(tab,phi):
 
 class ReceiverGate(ValueError):pass
 
+@lru_cache(None)
+def quadrule(order,n):
+    nodes,ww=leggauss(order)
+    return ww/2,bern((1+nodes)/2,n)
+
 def spans(ends,angle,B,n,steer,order=26,cap=.99997):
-    nodes,ww=leggauss(order);x=(1+nodes)/2;ww=ww/2;basis=bern(x,n)
+    ww,basis=quadrule(order,n)
     a=np.column_stack((np.cos(angle),np.sin(angle)));b=np.column_stack((-a[:,1],a[:,0]))
     D=ends[1]['q']-ends[0]['q'];d=dot(D,a);e=dot(D,b)
     ds=[];vs=[];ks=[]
@@ -37,9 +43,9 @@ def spans(ends,angle,B,n,steer,order=26,cap=.99997):
     for ar in [low,top]:
         ar[:,0]=v0;ar[:,-1]=v1;ar[:,1]=u0;ar[:,-2]=u1
     # A bounded turning profile with separated low/high excursions changes arclength.
-    phase=steer[1]
-    raw=np.cos(np.pi*(np.arange(n)/n-phase))
-    preferred=steer[0]*step[:,None]*np.concatenate(([0.],np.cumsum(raw)))[None,:]
+    amp,phase=[np.broadcast_to(z,d.shape) for z in steer]
+    raw=np.cos(np.pi*(np.arange(n)[None,:]/n-phase[:,None]))
+    preferred=(amp*step)[:,None]*np.concatenate((np.zeros((len(d),1)),np.cumsum(raw,axis=1)),axis=1)
     def ev(c):
         v=c@basis.T;w=np.sqrt(np.maximum(1-v*v,1.e-12))
         return d*((v/w)@ww),d*((1/w)@ww)
@@ -80,7 +86,7 @@ def axis_family(ends,B,n):
     return out
 
 class PhysicalGraph(Graph):
-    def __init__(self,one,two,nangle,B,degree,controls):
+    def __init__(self,one,two,nangle,B,degree,controls,off_meridian=0.):
         self.one=tables(one);self.two=tables(two);self.degree=degree;self.B=B
         self.nodes,self.weights=leggauss(22);self.chart_width=None
         phi=PER*np.arange(nangle)/nangle
@@ -89,22 +95,18 @@ class PhysicalGraph(Graph):
         c,s=np.cos(phi)**2,np.sin(phi)**2
         choices=[c*v+s*w for v,w in zip(*controls)]
         ang=np.unwrap(angles(ends,choices[0]));self.psi=per(phi,ang)
-        pick=spans(ends,ang,B,degree,(choices[1][:,None] if False else 0.,0.))
-        # The steering is angularly variable, so solve each angle with its actual steering.
-        ans=[]
-        for i in range(nangle):
-            e=[{k:v[i:i+1] for k,v in z.items()} for z in ends]
-            ans.append(spans(e,ang[i:i+1],B,degree,(choices[1][i],choices[2][i])))
-        good=np.array([z['valid'][0] for z in ans]);slack=np.array([z['slack'][0] for z in ans])
-        self.diagnostics=dict(all_section_count=nangle,bounded_physical_curvature=B,degree=degree,
+        budget=B+off_meridian*np.sin(2*phi)**2
+        ans=spans(ends,ang,budget,degree,choices[1:],order=32)
+        good,slack=ans['valid'],ans['slack']
+        self.diagnostics=dict(all_section_count=nangle,mirror_curvature=B,off_meridian_allowance=off_meridian,degree=degree,
               passing_sections=int(sum(good)),minimum_transverse_slack=float(min(slack)),worst_phi=float(phi[np.argmin(slack)]))
         if not np.all(good):raise ReceiverGate(str(self.diagnostics))
-        c=np.vstack([q['c'] for q in ans])
+        c=ans['c']
         self.coef=per(phi,c);self.q0=EndFunction(phi,ends[0]['q'],ends[0]['qp'],ends[0]['qpp'])
         self.q1=EndFunction(phi,ends[1]['q'],ends[1]['qp'],ends[1]['qpp'])
         a=np.column_stack((np.cos(ang),np.sin(ang)));d=dot(ends[1]['q']-ends[0]['q'],a)
         self.endpoint=[(per(phi,dot(v['w'],a)/d),per(phi,dot(v['acc'],a)/d)) for v in ends]
-        L=np.array([q['length'][0] for q in ans])
+        L=ans['length']
         self.diagnostics.update(plane_length_range=[float(L.min()),float(L.max())],
                                min_axis_projection=float(d.min()),control_max_abs=float(np.max(abs(c))))
     def xyz(self,x,phi):
