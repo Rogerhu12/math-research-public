@@ -142,7 +142,7 @@ def bounds(Y,state,receipt,eps,options):
             possible=(hi>=g[i,0,0])&(lo<=g[j,0,1])
             wlo=total(da[0] if np.isscalar(forced) and forced else da[0]*forced,0);whi=total(da[1]*possible,1)
             gl=max(0.,down(g[j,1,0]-g[i,1,1]));gh=up(g[j,1,1]-g[i,1,0])
-            excess=down(wlo-up((1+epshi)*gh));deficit=down(down((1-epshi)*gl)-whi)
+            excess=down(wlo-up(up(1+epshi)*gh));deficit=down(down(down(1-epshi)*gl)-whi)
             bands.append(dict(left=i,right=j,forced_lower=wlo,possible_upper=whi,target=[gl,gh],excess=float(excess),deficit=float(deficit)))
     worstlo=max(bands,key=lambda z:z['excess']);worsthi=max(bands,key=lambda z:z['deficit'])
     return dict(whole_physical_area=A,whole_target_area=T,physical_meridian_lengths=L.tolist(),epsilon=str(eps),
