@@ -98,7 +98,7 @@ def screen(g,D,dense=False):
     _,out=select_pairs(samples(g,dense),.1*D,D);out['finite_ratio_upper']=out['finite_radius_upper']/D
     return out
 
-def constrained(g,r,J,trust,geo,geometry):
+def constrained(g,r,J,trust,geo,geometry,restore=False):
     vals,cap,gap=geometry(g);(rad,dr),(support,dw),*curve=vals
     D=min(geo['D_sample']*1.0003,gap/.200001);rho=.1*D
     data=samples(g);idx,worst=select_pairs(data,rho,D)
@@ -109,11 +109,14 @@ def constrained(g,r,J,trust,geo,geometry):
     H=sparse.triu(sparse.block_diag((M.T@M+.002**2*np.eye(g.dim),np.array([[1.e-6]])),format='csc'),format='csc')
     gradient=np.r_[M.T@v,.00065]
     limit=max(9.985,max(abs(q[0]).max() for q in curve)*D-.002)/D
+    if restore:limit=max(9.965,geo['kD']-.10)/D
     I=np.eye(g.dim);col=lambda b:np.column_stack((b,np.zeros(len(b))))
     blocks=[col(I),col(-I),np.r_[np.zeros(g.dim),-1.][None,:]]
     rhs=[np.full(g.dim,trust),np.full(g.dim,trust),np.zeros(1)]
     tests=[(dr,np.maximum(D/2-rad,0.)),(-jph,ph-lower)]
-    for k,dk in curve:tests.extend([(dk,np.maximum(limit-k,0.)),(-dk,np.maximum(limit+k,0.))])
+    for k,dk in curve:
+        pos,neg=limit-k,limit+k
+        tests.extend([(dk,pos if restore else np.maximum(pos,0.)),(-dk,neg if restore else np.maximum(neg,0.))])
     cut=set();x=np.zeros(g.dim+1);x[-1]=np.ptp(r,axis=1).max();bad={};status=''
     def metric_cuts(x):
         pred=r+np.einsum('ijd,d->ij',J,x[:-1]);imax=pred.argmax(1);imin=pred.argmin(1)

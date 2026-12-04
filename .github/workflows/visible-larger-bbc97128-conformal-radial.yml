@@ -6,6 +6,7 @@ on:
       - '.github/workflows/visible-larger-bbc97128-conformal-radial.yml'
       - 'topics/visible-flex-larger-amplitude/computations/bbc97128_conformal_radial.py'
       - 'topics/visible-flex-larger-amplitude/computations/bbc97128_federer_radial.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_radial_extrema.py'
 permissions:
   contents: read
   actions: read
@@ -75,30 +76,30 @@ jobs:
           Path('output/input.json').write_text(json.dumps(receipt,indent=2)+'\n')
           print(json.dumps(receipt))
           PY
-      - name: Restore the actual third radial deformation
+      - name: Restore the actual fourth signed-chord deformation
         run: |
           set -euo pipefail
           python - <<'PY'
           import hashlib,subprocess,time,zipfile
           from pathlib import Path
-          target=Path('warm/shape.zip');file=Path('warm/shape3.json')
+          target=Path('warm/shape.zip');file=Path('warm/shape4.json')
           for i in range(6):
               with target.open('wb') as out:
-                  cmd=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15784282254/zip'],stdout=out)
-              if cmd.returncode==0 and hashlib.sha256(target.read_bytes()).hexdigest()=='b183c0c6318503d2ff92fc76ef1363979ef0dc77fb4b688bf9dd0e95305d9f41':break
+                  cmd=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15785793386/zip'],stdout=out)
+              if cmd.returncode==0 and hashlib.sha256(target.read_bytes()).hexdigest()=='37bba4a50643210b00c92de039797a6d189ea4359147e23841a42dd78b1e2c49':break
               time.sleep(min(3*2**i,40))
           else:raise RuntimeError('radial warm archive checksum mismatch')
           with zipfile.ZipFile(target) as z:
-              matches=[q for q in z.namelist() if Path(q).name=='shape3.json']
+              matches=[q for q in z.namelist() if Path(q).name=='shape4.json']
               if len(matches)!=1:raise RuntimeError('wrong radial warm archive member')
               file.write_bytes(z.read(matches[0]))
-          if hashlib.sha256(file.read_bytes()).hexdigest()!='75927767a9189aa282907e2e2d5930791756e74beee9be3ae4aec64dd7bd384b':raise RuntimeError('wrong radial warm geometry')
-          print('47226602437/144682433433/15784282254',matches[0],file.stat().st_size)
+          if hashlib.sha256(file.read_bytes()).hexdigest()!='a14427710f06ca7c2d7a35415ee7f967b16c18ffee8961ce168db91552f27c5b':raise RuntimeError('wrong radial warm geometry')
+          print('47229147685/144691288805/15785793386',matches[0],file.stat().st_size)
           PY
       - name: Continue the complete radial graph with finite Federer chord constraints
         run: |
           set -euo pipefail
-          python "$TOPIC_CODE/bbc97128_conformal_radial.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" --resume warm/shape3.json --federer --modes 9 --harmonics 28 --factor 3 --steps 4 --trust .002 | tee output/whole-radial.jsonl
+          python "$TOPIC_CODE/bbc97128_conformal_radial.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" --resume warm/shape4.json --federer --refine-shape-knots --modes 11 --harmonics 32 --factor 3 --steps 4 --trust .0017 | tee output/whole-radial.jsonl
       - name: Hash the whole-chart numerical audit
         if: always()
         run: |
