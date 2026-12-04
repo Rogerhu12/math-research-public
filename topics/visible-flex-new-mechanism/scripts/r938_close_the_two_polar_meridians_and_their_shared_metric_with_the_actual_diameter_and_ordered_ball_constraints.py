@@ -108,7 +108,6 @@ class Grid:
         le[1:-1]=K[1:-1,None]/np.maximum(nr[1:-1],1e-11)
         # For an unclosed trial P(1) may differ from the registered Pj.
         le[-1]=pr.ell*pr.Pj/max(P[-1],.002)
-        eps=1e-9
         pp=np.maximum(P,.002*self.x)
         quarter=frames.quarter(self.x,pp,v,K,th,pos,1/r)
         target=np.column_stack((pr.position[:,0],H-pr.position[:,1]))
@@ -132,9 +131,19 @@ class Grid:
 
     def global_rows(self,z):
         r=z['r'];pr=self.problem
-        # Normalize the length-scale factors before the common epigraph.
-        return np.r_[(r*z['n']-1).ravel(),(r*z['ell']-1).ravel(),
-            z['radius'].ravel()/(25*r*r)-1,
+        # Product of cubic Bernstein P and linear n against r*mu on every full subinterval.
+        # Nonnegative coefficients suffice for the transverse shape bound, including both endpoint limits.
+        ds=z['R']*np.diff(self.x);P=z['P'];v=z['v'];mu=z['mu'];n=z['n']
+        cubic=np.stack((P[:-1],P[:-1]+ds*v[:-1]/3,P[1:]-ds*v[1:]/3,P[1:]),axis=1)
+        cubic=np.pad(cubic,((0,0),(1,1)))
+        t=np.arange(5)[None,:,None]/4
+        pn=(1-t)*cubic[:,1:,None]*n[:-1,None,:]+t*cubic[:,:-1,None]*n[1:,None,:]
+        rmu=r*((1-t)*mu[:-1,None,None]+t*mu[1:,None,None])
+        shape=(rmu-pn)/np.maximum(.03,np.maximum(rmu,pn))
+        # A whole unit-speed subarc lies within n_max ds^2/8 of its chord.
+        upper=np.maximum(np.sqrt(z['radius'][1:]),np.sqrt(z['radius'][:-1]))+np.maximum(n[1:],n[:-1])*ds[:,None]**2/8
+        return np.r_[(r*z['n']-1).ravel(),(r*z['ell']-1).ravel(),shape.ravel(),
+            upper.ravel()/(5*r)-1,
             np.max(np.sum(self.hard[0]**2,axis=1))/(25*r*r)-1,
             .002-z['P'][1:]/self.x[1:],z['quarter'].ravel()]
 
@@ -221,7 +230,7 @@ def main():
         x0,lims=problem.seed()
         degrees=op['grids'];q=degrees[0];work=Grid(problem,np.arange(1,q[0])/q[0],q[1],hard(q[2]))
         base=x0.copy();cutset=set()
-        retained=None;best=np.inf;no_new=0;seen=set()
+        retained=None;best=np.inf;seen=set()
         for stage,cap in enumerate(op['step_limits']):
             zz=work.state(x0);current_rows=work.contact_scan(zz,op['working_pairs'])
             cutset.update((i,j,sg) for _,i,j,sg in current_rows)
@@ -236,8 +245,22 @@ def main():
             def obj(v):
                 dv=v[:-1]-base
                 return v[-1]+op['regularization']*np.mean(dv*dv)
-            sls=minimize(obj,a0,method='SLSQP',bounds=lims+[(-.03,50.)],
-                constraints=[dict(type='eq',fun=eq),dict(type='ineq',fun=ineq)],
+            def objjac(v):
+                return np.r_[2*op['regularization']*(v[:-1]-base)/len(base),1.]
+            last_j=[None,None]
+            def mat(v):
+                if last_j[0] is not None and np.array_equal(v,last_j[0]):return last_j[1]
+                y=v[:-1];ee=eq(v);gg=rows(y);de=[];dg=[]
+                for j,(l,h) in enumerate(lims):
+                    dy=2e-7*max(1,abs(y[j]))*(1 if y[j]<(l+h)/2 else -1)
+                    e=y.copy();e[j]+=dy
+                    de.append((work.state(e)['end']-ee)/dy)
+                    dg.append((gg-rows(e))/dy)
+                de.append(np.zeros_like(ee));dg.append(np.ones_like(gg))
+                last_j[:]=[v.copy(),(np.array(de).T,np.array(dg).T)]
+                return last_j[1]
+            sls=minimize(obj,a0,jac=objjac,method='SLSQP',bounds=lims+[(-.03,50.)],
+                constraints=[dict(type='eq',fun=eq,jac=lambda v:mat(v)[0]),dict(type='ineq',fun=ineq,jac=lambda v:mat(v)[1])],
                 options=dict(maxiter=cap,ftol=op['optimizer_tolerance'],disp=False))
             y=sls.x[:-1];rep=work.read(y)
             rank=rep['worst_sampled_physical_gate']+12*rep['max_end']
