@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-fixed-free-out75-M12-actual1821-G5-budget",
+  "script": "contact_H040_fixed75_M12_saved_G5_material_descent_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed75_M12_1821_budget_4f20805d.json",
+    "--plan-sha256",
+    "8f83787feb24e612fc51a5070aa2aacf2dfd566ea660882d1d454292b7bbe509",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "7500"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+      "script": "amplitude_H040_outgoing45_actual_zero_face_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H040_outgoing45_actual_zero_face_4f20805d.json",
+        "--plan-sha",
+        "07d092f485e6079cacefa4178b1deba2b9a989712cea09fe730feb6c91a3d4a1",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-fixed-free-out75-K24-12phase-from-real-budget",
+  "script": "contact_H040_fixed75_last_G5_by_saved_chart_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed75_actual_1245_material_budget_4f20805d.json",
+    "--plan-sha256",
+    "3128634fda08a4d6c6ddb30ce27ab82d6b5fd61e9c62fc1f9d1ef7f5635d63ef",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "7500"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "size": "D150",
+      "producer": "47379568345/1/D150-one-measured-L3-to-wide-shoulder-actual-corrections/15863894982/af4f259b815f65076d309bc40c9f3d49bc030ebb907a4d6ec0941f6e7dab40ac",
+      "zip_bytes": 130796198,
+      "source_commit": "693d4dcb2fe9b03949053795b2c128255c7e0a2f",
+      "entry_sha256": "6179ccca0616ae751ea5be203366808187cfb2c0a3054af73a543c10dedc319c",
+      "manifest_bytes": 51674,
+      "manifest_sha256": "95aafe761e963c9e0119495bf483ac42d137a2eb830a422a1efc184c4ed76620",
+      "fields": [
+        "D150_h060-a90-i00"
+      ]
+    },
+    {
+      "size": "H150",
+      "producer": "47379568345/1/H150-four-measured-L3-to-wide-shoulder-actual-corrections/15865229346/d23511afe50aff5497898cb60f62467ac45e8c02a04acc59d9e85ed83efe931e",
+      "zip_bytes": 318590199,
+      "source_commit": "693d4dcb2fe9b03949053795b2c128255c7e0a2f",
+      "entry_sha256": "6179ccca0616ae751ea5be203366808187cfb2c0a3054af73a543c10dedc319c",
+      "manifest_bytes": 107349,
+      "manifest_sha256": "34e074a4b78fb9929a738eebb6e5e51f99cb4885887890eaacf27f5201784858",
+      "fields": [
+        "H150_h020-a90-i00",
+        "H150_h020-zero90",
+        "H150_h040-zero90",
+        "H150_h080-a90-i00"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "five-joint-half-stride-resume-v1",
+  "physical_entry": "amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py",
+  "physical_plan": "parameters/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.json",
+  "physical_plan_sha256": "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+  "first_producer": "47335814193/1/H060-five-half-fields-from-measured-natural-cross/15864387206/d4512cc6680ecb67591b8c64f61032c8d17bb2d539870c3dbd4919314170bf09",
+  "first_manifest_sha256": "75be64359895b930414a88b283f3ce54c8951e8ce4e5451acd891dc73047c867",
+  "first_members": {
+    "joint_identity.json": "6113a7584a834aba0329c8eff5545a57b81f7a2769b15bc1ec07eb70694ceea8",
+    "joint_natural.json": "295402a26f63df8063d82edabf0aad3280c0d7f9e879f88291c51deb63eef076",
+    "material_coordinates.npz": "0150678c8e3ffecce15a9f6fa9aa57b60fbcbc2d4bd442018392ccee41292fd9",
+    "natural_cross/reconstruction_replay/G3.npz": "1c6390e3aa14194a3392a0e21643f1b27cf416ec213a46851755b55bbbd4b72d",
+    "natural_cross/reconstruction_replay/G5.npz": "5faa70a74ce3540955b405a17032f12a91ea642a85a5893c53793171f9a50d1a",
+    "joint_results.json": "236f1a7680882197198f37eb0528146e736e14a9090111f765eb015c5696f57b",
+    "fields/a0/progress.json": "8b98341570d037b082ac3b985c8bf0509dedb3d3c42d0b6b0f83e77fd21b57bb",
+    "fields/a0/states/a8483c84b62588da8fcf0d05b8aebf191f9e11d6c1c934e879e1de8b4fda48b6.npz": "5b840ab51a309cc83355bc1cefb87cb83b8e64e60e79d2f3361d70dd25b39da6",
+    "fields/a0/states/a8483c84b62588da8fcf0d05b8aebf191f9e11d6c1c934e879e1de8b4fda48b6-witness.npz": "238270baa07517ecaccd3f5df10eaf10f6f2843179a7d04d25db02d2a686e13a",
+    "fields/a30/progress.json": "7a921441f5337cc9f0e8f1683479fd049a9b3129342c1b6f8a15ab4c1d112f5c",
+    "fields/a30/states/cffab56a71076e3e862cc21c329f6ba4b82674f196763f433a518c01aea09633.npz": "e34d1c01d26e0396bb3605a62fcbcc6025b277d1286b75eef13a664e6e2c4d9c",
+    "fields/a30/states/cffab56a71076e3e862cc21c329f6ba4b82674f196763f433a518c01aea09633-witness.npz": "2feb7bf2c9a9d086d6620ac07f7f71c7ee507dfcd2ae46e14b594c9736812529",
+    "fields/a45/progress.json": "7fd6161f4c0e04aad8330f5c0f48e57e43f261ae17480553fc2de3020a471679",
+    "fields/a45/states/c0da0be6b17c4a9b2313bc7ffc9e79ace06c851ef78d4e8ada65835abba86395.npz": "975d97fb04724aac0285ec9d88241638edb68eb75a74092cba78a617f7d3afcb",
+    "fields/a45/states/c0da0be6b17c4a9b2313bc7ffc9e79ace06c851ef78d4e8ada65835abba86395-witness.npz": "e597cb7ec093ce0ecaad690357516808c42aec26ed69d01ac16023129b737b9e",
+    "fields/a60/progress.json": "2ae9cb81308d6fda2bed0eac9108ad521d046f0be02c685de993f78d9348a4ca",
+    "fields/a60/states/de00a14a181aec96e5c0ac455f61743711c26a47aad38ded8ea8d357047dfe02.npz": "a8be916f5ea6443637f374757b24ac75e03422d34007c70a86edfd6f47cd0094",
+    "fields/a60/states/de00a14a181aec96e5c0ac455f61743711c26a47aad38ded8ea8d357047dfe02-witness.npz": "d0d58c552b3dba307af1908aed301a9452cb2f94ab6bf6bc36d5706881be19e2",
+    "fields/a90/progress.json": "e17757f51366b4d61aed693222b2d9a5effe02f4b58c8dfc1d397014e698a945",
+    "fields/a90/states/236cc41a7bbb522421af9abac327d266ba86a7ac55c64898e5edafb029f892e2.npz": "4817c2e40edfc7df1a75a374fd834bb897d2390903d52aed28dfe205ee4b6491",
+    "fields/a90/states/236cc41a7bbb522421af9abac327d266ba86a7ac55c64898e5edafb029f892e2-witness.npz": "1533f8d131c8db4ad2084627caa4e3629afd79deca22aefc0551285842aa8f2d"
+  },
+  "operators": {
+    "scripts/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py": "6864edcf4b273b3e10bcc71fe25d0383d08edb5bca98204f1efd99dc2a94e078",
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "scripts/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py": "0019ebdda41a66c2f37e6a3d2bbc764d12e5cadecfe47b6706823551d42c4a7c",
+    "scripts/amplitude_half_material_reconstructed_cross_4f20805d.py": "2c85036b735f73dcb93627388ed8e15409d06c804f8e34777941298c7ab3f9bd",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "scripts/amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2"
+  }
+}

@@ -1,10 +1,54 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 130: continue the actual H010 30-degree field from its archived signed gradient, read the feasible physical chord between the two qualified first-phase fields, and measure the two original H040 fine-finger extrema in the added phase directions. D150 control reconstruction is handled separately after executor recovery.",
+  "purpose": "Extension 131: continue two actual H040 fixed-finger 75-degree budget fields; resolve the actual H040 free-phase 45-degree boundary; read remaining thin and wide surface-peak locations; continue five real H060 half-amplitude fields with the verified stride-preserving sample cache. Reuse the newly closed H020 terminal connections.",
   "jobs": [
     {
-      "name": "H010-actual-30deg-iteration65-signed-G3-force-continue",
-      "script": "amplitude_actual_history_from_archived_force_4f20805d.py",
+      "name": "contact-H040-fixed-free-out75-K24-12phase-from-real-budget",
+      "script": "contact_H040_fixed75_last_G5_by_saved_chart_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed75_actual_1245_material_budget_4f20805d.json",
+        "--plan-sha256",
+        "3128634fda08a4d6c6ddb30ce27ab82d6b5fd61e9c62fc1f9d1ef7f5635d63ef",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-free-out75-M12-actual1821-G5-budget",
+      "script": "contact_H040_fixed75_M12_saved_G5_material_descent_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed75_M12_1821_budget_4f20805d.json",
+        "--plan-sha256",
+        "8f83787feb24e612fc51a5070aa2aacf2dfd566ea660882d1d454292b7bbe509",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500"
+      ]
+    },
+    {
+      "name": "H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+      "script": "amplitude_H040_outgoing45_actual_zero_face_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,29 +57,45 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_actual_30deg_saved_force_history_4f20805d.json",
+        "parameters/amplitude_H040_outgoing45_actual_zero_face_4f20805d.json",
         "--plan-sha",
-        "7c31157c73b9ff0eef853aadd9a77b4e618bedd3e2fb3069bca2b8afbdd7fbb7",
+        "07d092f485e6079cacefa4178b1deba2b9a989712cea09fe730feb6c91a3d4a1",
         "--minutes",
-        "270",
+        "268",
         "--max-steps",
-        "65",
-        "--resume",
-        "47339909482/1/H010-actual-phase-history-saved-prefix-material-increment/15861747021/dbdf4eff952d63fb7dff4a5150d328a829e079f8adf4d81f333d644c13f0fada"
+        "65"
       ]
     },
     {
-      "name": "H010-five-degree-two-measured-spaces-physical-chord-work",
-      "script": "amplitude_H010_common_field_chord_work_4f20805d.py",
+      "name": "H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles",
+      "script": "amplitude_remaining_wide_selected_surface_locations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H_D_four_wide_fields_five_unclosed_peak_locations_4f20805d.json",
+        "--plan-sha",
+        "cef8eb021b86d4f4e8f04902802ca9dc217d78b7f52b566e76d852ca421f081b",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "H010-two-measured-full-zero-inner-face-location-only",
+      "script": "amplitude_H010_two_inner_face_material_locations_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--plan",
-        "parameters/amplitude_H010_two_spaces_actual_chord_work_4f20805d.json",
+        "parameters/amplitude_H010_full_zero_remaining_inner_face_locations_4f20805d.json",
         "--plan-sha",
-        "6a2cacc843f8fdb844cf687929de52607d8fdac7e18d62259d153bdd0bbc4b77",
+        "81c41861a359bcf7221f8ceb86ffe29d0d00ffc5d12977f73c0a49d2cb4250fe",
         "--out",
         "{out}",
         "--minutes",
@@ -43,23 +103,25 @@
       ]
     },
     {
-      "name": "contact-H040-soft-free-two-actual-fine-pad-extrema-plus-12-material-directions",
-      "script": "contact_H040_two_real_phase_source_work_4f20805d.py",
+      "name": "H060-five-actual-half-fields-measured-joint-material-strided-resume",
+      "script": "amplitude_H060_joint_half_fields_strided_continuation_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_two_actual_fine_pad_extrema_plus_12_material_directions_4f20805d.json",
-        "--plan-sha256",
-        "9ca4c4b5c51459b587fcd733d4a4c67686dcc5baa33f7f5f61da9341f07520ec",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "7500",
+        "--plan",
+        "parameters/amplitude_H060_joint_half_fields_strided_continuation_4f20805d.json",
+        "--plan-sha",
+        "7bf41dc39ff622fe3056978fb0819b30276456fb97c44d97a5ab9dfbdecd85db",
         "--minutes",
-        "270"
+        "269",
+        "--max-steps",
+        "60",
+        "--resume",
+        "47335814193/1/H060-five-half-fields-from-measured-natural-cross/15864387206/d4512cc6680ecb67591b8c64f61032c8d17bb2d539870c3dbd4919314170bf09"
       ]
     }
   ]

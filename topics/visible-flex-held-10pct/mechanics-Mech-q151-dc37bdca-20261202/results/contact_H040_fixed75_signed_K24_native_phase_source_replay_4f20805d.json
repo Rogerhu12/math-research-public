@@ -1,0 +1,75 @@
+{
+  "source": {
+    "run": "47332887695",
+    "case": "contact-H040-fixed-free-out75-K24-M8-twelve-real-material-directions",
+    "source_sha": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6",
+    "job_id": 145040909527,
+    "receipt_path": "results/runs/47332887695/extension-1-contact-H040-fixed-free-out75-K24-M8-twelve-real-material-directions/run.json",
+    "receipt_sha256": "3f6023aeb81349ceaaa64493986dbc155f06f45b58a2c4323367c3de592798e0",
+    "artifact_id": 15861129941,
+    "zip_sha256": "bfd65c568555c4b26defa26fda4bd748526e1347d01c9c5ef10ba458d378b4bf",
+    "zip_bytes": 283476,
+    "producer_solver_step": "failure",
+    "producer_sha256": "efed688fbbc33b6bfc14a798622f7dfbaac43d73bc5a349732ab6a7aec982996",
+    "original_plan_sha256": "15fa1692022843c754171fa6c3e0820bfb025dae060e90fb67656ee54dedb1f4",
+    "source_frame_sha256": "8d84e03f6fa0144f417eaf9b07ef8518ef180e2db11e2b704d1be1a5e97515a8",
+    "initial_sha256": "b66ced835ad3d76d13c5018936b8fb0567275562f167dcb07c45427c25414443",
+    "pointer_sha256": "067b439e2fe2a58461d24e2f4b5b7301c818c2c75cf9e5c677538cc4ef0b231e",
+    "accepted_x_sha256": "0fbe2ef17bb505af5ad941ddb61ea1d5996f0994e1d2c513c96606d4474ade71",
+    "accepted_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "endpoint": "field/states/4df7cdc7d0491df220e933a0bcab07e6e343e87c1161b9008db419330283a254.npz",
+    "endpoint_sha256": "4df7cdc7d0491df220e933a0bcab07e6e343e87c1161b9008db419330283a254",
+    "added_work_inf": 1.0506215753650376
+  },
+  "geometry_source": {
+    "run": "47350839421",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+    "artifact_id": 15857421710,
+    "zip_bytes": 86712983,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  },
+  "received": {
+    "indexed_only_diagnostics": [
+      "field/fine_trials.jsonl",
+      "material_tangent_events.jsonl"
+    ],
+    "previous_state_sha256": "4df7cdc7d0491df220e933a0bcab07e6e343e87c1161b9008db419330283a254",
+    "source": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6"
+  },
+  "checked_source_tiles_in_original_bank": 4,
+  "work_tiles": 2218,
+  "direction_sha256": "51c150ad95a58c3994034b779738a1a26bee76a88a97e1e439039f21ae6e7444",
+  "controls_shape": [
+    6,
+    1251
+  ],
+  "A_sha256": "35ff37e0ce43cf1283c1c8dd5d70bc7e8d1c46f967963f2b8d46909493d4fcef",
+  "old_A_sha256": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4",
+  "native_chart": {
+    "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+    "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+    "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+    "y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+  },
+  "direct_12_triangles": {
+    "phase_7.5": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+    "phase_22.5": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+    "phase_37.5": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+    "phase_52.5": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+    "phase_67.5": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+    "phase_82.5": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+    "phase_97.5": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+    "phase_112.5": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+    "phase_127.5": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+    "phase_142.5": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+    "phase_157.5": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+    "phase_172.5": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec"
+  },
+  "new_equilibrium_solves": 0,
+  "material_work_recomputed": 0
+}

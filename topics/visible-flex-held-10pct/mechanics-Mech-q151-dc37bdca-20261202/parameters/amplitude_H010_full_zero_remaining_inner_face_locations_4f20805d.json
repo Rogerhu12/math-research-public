@@ -1,0 +1,25 @@
+{
+  "source_registration": [
+    "parameters/receive_H010_two_full_gauge_shoulder_fields_4f20805d.json",
+    "8477118091f8e834fe1009eacb20fccf4296227d9d35b2e5a122f7f094fda78e"
+  ],
+  "joint_support_plan": [
+    "parameters/amplitude_H010_joint_support_knot_assignment_4f20805d.json",
+    "5552903ef576b34e9cdd507d7c923fbeb5b4dd880ac6cb478d0b4200329e1957"
+  ],
+  "labels": {
+    "H150_h010-a90-i00": "4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e",
+    "H150_h010-zero90": "9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374"
+  },
+  "sources": {
+    "scripts/amplitude_H010_two_inner_face_material_locations_4f20805d.py": "feac33caf7339540832ab3eda20af904638bb966dcb9f3a2223fab7f0e883ebb",
+    "scripts/amplitude_H010_joint_support_knot_assignment_4f20805d.py": "181b5f04a843eb684859e7ae2b7c16044fde1a654295b902a50d3173ac9443a4",
+    "scripts/amplitude_H010_distal_shoulder_subspace_4f20805d.py": "156ce42d2b6841b0f0f901fcb2f8310b626f3496637baed02d1bf1ebbf5d0460",
+    "scripts/amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.py": "436bd8d809821cc2dd346bb83fe7d901f36c00c345cd31b93bd111d849ecbf99",
+    "scripts/amplitude_measured_meridian_pair_inputs_4f20805d.py": "a55a57eaab4877b65e1b46863675292b06b9e7372cdf225d57223b6132b1ef38",
+    "scripts/amplitude_measured_shoulder_second_space_4f20805d.py": "c2b7dae1ad7466b42171cb36191c44143407083c74d6e2ca5f00effdc915350d",
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+    "scripts/amplitude_real_L1_L2_distribution_4f20805d.py": "64b32ed0633211ee8d2aa17a8e2c14579453e17c239645ec3ddd6bbcb590f443",
+    "scripts/amplitude_G5_meridian_profiles_4f20805d.py": "b7a2f118b59829bc71383bd44aae3e601e9af58300aa53602016e44ee4bd7cc3"
+  }
+}

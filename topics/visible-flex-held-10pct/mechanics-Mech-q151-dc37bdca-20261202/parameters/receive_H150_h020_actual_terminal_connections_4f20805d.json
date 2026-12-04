@@ -1,0 +1,17 @@
+{
+  "case": "H150-h020-five-terminal-connections-from-actual-a60-step30",
+  "size": "H150",
+  "h_mm": 0.2,
+  "run_id": 47341293163,
+  "attempt": 1,
+  "job_id": 145069581294,
+  "artifact_id": 15868911016,
+  "zip_bytes": 14383628,
+  "zip_sha256": "bb0a46246dd05377138cc0feca741e197508d92b93bc2cdddccf30a6199a2306",
+  "source_sha": "c4fb4a19cfc98ee4a77fdade6e3f5ed69c724b00",
+  "manifest_sha256": "7ae8046fa96080b7e08653209140ff70781c2db9a0a18de6ed5ee55902b61d7b",
+  "entry_sha256": "250273ced2ce4081d34da6e0ac86565cb33573fe1a98d3db6e7f3d9d67d81641",
+  "original_request_sha256": "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
+  "actual_previous_budget": "47297817211/1/H150-h020-five-terminal-connections-from-actual-a45-step13/15843825499/467ceeeb3cea08b29b47e69008075f7297569ae8798918839d3e618b5278505b",
+  "restored_original_manifest_sha256": "b5f7b4fb171494e91e2f67d7e2707c8546921a0d1d1fecb6e145d73cf65c43bb"
+}

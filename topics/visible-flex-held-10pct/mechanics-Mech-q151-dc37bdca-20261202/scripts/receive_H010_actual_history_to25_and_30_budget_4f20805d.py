@@ -1,4 +1,4 @@
-"""Read the 0.1 mm H150 history, its consecutive physical parents and the unresolved next field."""
+"""Read a signed H150 loading prefix, its consecutive physical parents and the unresolved next field."""
 import argparse
 import csv
 import hashlib
@@ -21,7 +21,20 @@ def digest(data):
 
 def receive(base, plan_path, manifest_path, archive_path, out):
     plan = json.loads(plan_path.read_bytes())
-    reg = plan['corrector_numeric_resume']['archived_budget_force']
+    if 'source_history_receipt' in plan:
+        reg = plan['source_history_receipt']
+        h = reg['h_mm']
+        last = reg['last_accepted_index']
+        status = reg['stop_status']
+        stem = reg['result_stem']
+    else:
+        reg = plan['corrector_numeric_resume']['archived_budget_force']
+        h, last, status = .1, 5, 'G3_iteration_budget'
+        stem = 'H010_actual_history_to25_and_30_budget_4f20805d'
+    require((h, last, status, stem) in (
+        (.1, 5, 'G3_iteration_budget', 'H010_actual_history_to25_and_30_budget_4f20805d'),
+        (.4, 8, 'G3_line_search_stalled', 'H040_actual_history_to40_and_45_boundary_stop_4f20805d')),
+        'Unexpected material or scope of the loading prefix')
     manifest_bytes = (manifest_path or (base / reg['run_relative'])).read_bytes()
     require(digest(manifest_bytes) == reg['manifest_sha256'], 'Different run manifest')
     manifest = json.loads(manifest_bytes)
@@ -56,18 +69,18 @@ def receive(base, plan_path, manifest_path, archive_path, out):
         summary = document('path_summary.json', reg['summary_sha256'])
         identity = document('history_identity.json', reg['history_identity_sha256'])
         rows = summary['actual_rows']
-        require([v['degree'] for v in rows] == [0, 5, 10, 15, 20, 25] and
+        require([v['degree'] for v in rows] == list(range(0, 5*last+1, 5)) and
                 rows[0]['field']['analytic_undeformed_A'] and summary['contract'] == identity['contract']
-                and summary['stop']['index'] == 6 and not summary['full_control_history_complete'],
+                and summary['stop']['index'] == last+1 and not summary['full_control_history_complete'],
                 'Unexpected phase history')
-        for index in range(1, 7):
+        for index in range(1, last+2):
             anchor = rows[index] if index < len(rows) else summary['stop']
             point = document(anchor['document'], anchor['document_sha256'])
             folder = str(Path(anchor['document']).parent)
             progress = document(folder + '/progress.json')
             previous = {k: rows[index-1][k] for k in ['index','degree','field','node_contract','document_sha256']}
             field = point['field']
-            require(point['size'] == 'H150' and point['h_mm'] == .1 and point['index'] == index and
+            require(point['size'] == 'H150' and point['h_mm'] == h and point['index'] == index and
                     point['control'] == dict(degree=5*index, target_mm=None) and point['contract'] == summary['contract']
                     and point['actual_previous_parent'] == previous == progress['actual_previous_parent']
                     and point['node_contract'] == progress['contract'] and field == progress['field'],
@@ -109,18 +122,17 @@ def receive(base, plan_path, manifest_path, archive_path, out):
                                     coarse=coarse,fine=fine,absolute_difference=c['absolute_difference'],
                                     relative_to_abs_fine=relative,passes_fine_2pct=c['passes_fine_2pct']))
     accepted = [v for v in comparisons if v['accepted']]
-    require(len(accepted) == 50 and all(v['passes_fine_2pct'] for v in accepted)
+    require(len(accepted) == 10*last and all(v['passes_fine_2pct'] for v in accepted)
             and fields[-1]['field']['x_sha256'] == reg['x_sha256'] and
-            fields[-1]['field']['iteration'] == reg['iteration'] and fields[-1]['status'] == 'G3_iteration_budget',
+            fields[-1]['field']['iteration'] == reg['iteration'] and fields[-1]['status'] == status,
             'Different accepted sequence or unresolved next state')
     report = dict(source=reg['producer'],manifest_sha256=reg['manifest_sha256'],archive_bytes=reg['archive_bytes'],
-        geometry='H150',wall_mm=.1,displacement_space='fixed canonical F5, 3009 physical coefficients',
+        geometry='H150',wall_mm=h,displacement_space='fixed canonical F5, 3009 physical coefficients',
         path='outgoing positive-C, 5-degree controls, own natural A',analytic_start=rows[0],fields=fields,
         accepted_source_axis=dict(passing=len(accepted),applicable=len(accepted),maximum=max(accepted,key=lambda q:q['relative_to_abs_fine'])),
         unfinished=summary['stop'],full_control_history_complete=False,
         phase_step_convergence_assessed=False,adjacent_displacement_space_convergence_assessed=False)
     out.mkdir(parents=True,exist_ok=True)
-    stem='H010_actual_history_to25_and_30_budget_4f20805d'
     (out/(stem+'.json')).write_text(json.dumps(report,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
     with (out/(stem+'.csv')).open('w',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=list(comparisons[0]),lineterminator='\n')

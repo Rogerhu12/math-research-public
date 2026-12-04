@@ -1,0 +1,22 @@
+{
+  "name": "H060-five-actual-half-fields-measured-joint-material-strided-resume",
+  "script": "amplitude_H060_joint_half_fields_strided_continuation_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_joint_half_fields_strided_continuation_4f20805d.json",
+    "--plan-sha",
+    "7bf41dc39ff622fe3056978fb0819b30276456fb97c44d97a5ab9dfbdecd85db",
+    "--minutes",
+    "269",
+    "--max-steps",
+    "60",
+    "--resume",
+    "47335814193/1/H060-five-half-fields-from-measured-natural-cross/15864387206/d4512cc6680ecb67591b8c64f61032c8d17bb2d539870c3dbd4919314170bf09"
+  ]
+}
