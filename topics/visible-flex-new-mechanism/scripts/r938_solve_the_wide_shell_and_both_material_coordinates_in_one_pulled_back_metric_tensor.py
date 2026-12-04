@@ -29,9 +29,17 @@ class PulledMetric:
         RR=space.R(xx);Rt=space.R(xx,nu=1)/reg.L
         self.nx=len(space.terms);n=reg.n;self.n=n
         D=np.zeros((nr,3,self.nx+2*n))
+        cross=np.cross(W[:,1],W[:,0]);area=np.linalg.norm(cross,axis=1);normal=cross/area[:,None]
+        Aweight=np.repeat(np.diff(np.r_[0,(np.asarray(x)[1:]+np.asarray(x)[:-1])/2,1]),len(u))/len(u)
+        notes,gw=np.polynomial.legendre.leggauss(36);ax=(notes+1)/2
+        target=float(gw@np.sqrt(metric.A(ax)*metric.Q(ax))/2)
+        self.area_mean=float(Aweight@area/target-1);self.area_slope=np.zeros(self.nx)
         for l,(d,k,j) in enumerate(space.terms):
             fun=np.sin if d==1 else np.cos
             v=np.stack((Rt[:,j]*fun(k*uu),RR[:,j]*k*fun(k*uu+np.pi/2)),axis=1)
+            # d |Xu x Xt| for a unit variation in one fixed Cartesian component.
+            ed=np.eye(3)[d]
+            self.area_slope[l]=Aweight@(v[:,1]*np.sum(normal*np.cross(ed,W[:,0]),axis=1)+v[:,0]*np.sum(normal*np.cross(W[:,1],ed),axis=1))/target
             vel=(C@v[:,:,None])[:,:,0]
             D[:,:,l]=2*tensor(T[:,:,d],vel)
         def whiten(raw):return np.einsum('nij,njk->nik',C,raw,optimize=True)
@@ -64,6 +72,8 @@ def direction(Y,space,reg,labels,metric,spatial_systems,x,u,options):
     wt=area*(1+options['tail_weight']*(sv/max(.01,float(max(sv))))**4);wt/=wt.sum()
     use=G.D.reshape(-1,n+m);w=np.repeat(wt,3)*options['joint_metric_weight']
     H+=use.T@(w[:,None]*use);f-=use.T@(w*gr.ravel())
+    Aw=options['total_area_weight']/max(abs(G.area_mean),.035)**2
+    H[:n,:n]+=Aw*np.outer(G.area_slope,G.area_slope);f[:n]-=Aw*G.area_mean*G.area_slope
     trust=[];counts=[]
     for J,r,k,T in spatial_systems:
         if J.shape[1]!=n:raise ValueError('Different Cartesian dictionary')
@@ -96,4 +106,4 @@ def direction(Y,space,reg,labels,metric,spatial_systems,x,u,options):
     return d[:n],d[n:],dict(shape_variables=n,label_variables=m,native_sites=len(wt),
         max_relative_eigen_error=float(np.max(sv)),base_weighted_rms=float(np.sqrt(wt@(gr*gr).sum(axis=1))),
         joint_weighted_rms_prediction=float(np.sqrt(wt@((gr+pred)**2).sum(axis=1))),
-        shape_trust=physical,label_trust=ltrust,common_fraction=alpha,central_difference_gap=gap,geometry_rows=counts)
+        sampled_total_area_ratio_error=G.area_mean,projected_total_area_error=G.area_mean+G.area_slope@d[:n],shape_trust=physical,label_trust=ltrust,common_fraction=alpha,central_difference_gap=gap,geometry_rows=counts)
