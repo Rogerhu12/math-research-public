@@ -1,0 +1,43 @@
+{
+  "plan": "7f50dcb0104481c3ff26985b34130124ee2a0bb53d7965e8e0ce1e5a12141676",
+  "producer": "c2d3e4cb70b37a716fcf59677d23ef770977c17e2a06ea8cdbf02dc87be38592",
+  "parent": {
+    "run": "47238973475",
+    "case": "contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads",
+    "source_sha": "41dc56d341bd22ac10278a14e019f577acb7f7d0",
+    "job_id": 144726323995,
+    "receipt_path": "results/runs/47238973475/extension-1-contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads/run.json",
+    "receipt_sha256": "ce7b1ab0cb0bb962f195233bd877fb1026f0e0ea77896daf1c2f3520ab8e39cf",
+    "artifact_id": 15791947343,
+    "zip_bytes": 113060,
+    "zip_sha256": "5216e833e53eec5a796cdf09ff8214b3bdc8fe2c698a6cbe4b85ed7bbd0fbbf1",
+    "h_mm": 0.2,
+    "theta_deg": 90,
+    "index": 18,
+    "direction": "increasing",
+    "producer_sha256": "cc8df81e56e27fcd30e4e2063be10d6ecc9e527e8ec18dbc10833bac44470f05",
+    "producer_plan": "parameters/contact_H020_fixed_out90_K24_M8_penalty_256_4f20805d.json",
+    "producer_plan_sha256": "8fae901564adecc44f504226d838ec6b98c10b349d7e53f26e606bea26f72437",
+    "summary_sha256": "017718aa024603eae58039ac87dac15cd4692038bba5833bdd2cc0823dfefdb7",
+    "detailed_sha256": "9050c7b4ea197e72e82f57288a82ed7076387eb84c3795f9edd91b74911186bd",
+    "declared_spectrum": {
+      "dimension": 1233,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0009674189936460988,
+      "projected_inf": 7.777723540769443e-07,
+      "tolerance": 0.0002
+    },
+    "effective_classification": "resolved_positive",
+    "spectrum_sha256": "ed5f12ddcf78da37421b5d036de19f2c42f14d9a7e094354af3f454035955bab",
+    "endpoint": "completed/217582b522fa056be326d22d68dd4f31659ed03e11225e9b994e58b693eb5412.npz",
+    "endpoint_sha256": "217582b522fa056be326d22d68dd4f31659ed03e11225e9b994e58b693eb5412",
+    "x_sha256": "0faf240e994997121b16e275fd16bba9f47bd269a60ced6e27953ff61657ce1d",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "stage": "measured new phase directions",
+  "frame_sha256": "5584fca71920cd214e5fde3a2997581e65f19bb581ca1c38be6dd1ab790edd77",
+  "initial_sha256": "8480d5b1edb7bc7859c2a323d620aa6a4dc1338ab2d0eb048a378bc60d8224bf",
+  "parent_source_inf": 7.777723553381425e-07,
+  "added_work_inf": 0.8154263845601755,
+  "full_source_inf": 0.8154263845601755
+}
