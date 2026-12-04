@@ -25,7 +25,7 @@ Actual73 的三轮完整当前 QR 都返回了方向。每轮保存的全部 cut
 | 读回 artifact | `14142311462`，4,389,973 B，ZIP SHA `e75cb8837efc6779d0f3a24df892bcc42928a25dca950f2bf594ba3b7abecf55` |
 | 原 native result | `result.json`，7,583 B，SHA `ade4fdac3adce104cb4e216e9d2f40b219bfca47d2c027ac548e6c65f65ab394` |
 | 本文完整原字段读数 | [2026-11-15-actual73-complete-QR-R276-original-readout.json.gz](2026-11-15-actual73-complete-QR-R276-original-readout.json.gz)，96289 B，SHA `9a4df921100a7635a9e91c140557fadc7c6335ed809d6522e57979025e4e3f93` |
-| 本地返回报告字节回执 | [2026-11-15-actual73-returned-reports-byte-receipt.json](2026-11-15-actual73-returned-reports-byte-receipt.json) |
+| 本地返回报告字节回执 | [2026-11-15-actual73-returned-reports-byte-receipt.json](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual73-returned-reports-byte-receipt.json#L1) |
 
 原科学 step 失败；原完整 artifact 上传成功；原 publisher 又单独因 HANDOFF 规则行重基冲突失败。后续读回 job 的成功表示传输、字节审计与独立诊断完成，不能改写前一科学结论。后续仅恢复已有小原件的出版，没有重跑 native。
 
@@ -230,7 +230,7 @@ $$
 ## 9. 可复核资料与未支付范围
 
 - [完整原字段读数](2026-11-15-actual73-complete-QR-R276-original-readout.json.gz)：三份完整 R276 report、30 个预测的全部整数比/各族最坏/方向与输入描述、完整原 model/exact/byte-summary、全部19条原trial及UTF8原行、原native结果与source scope。
-- [本地小包字节回执](2026-11-15-actual73-returned-reports-byte-receipt.json)：87实际文件的完整SHA/解压SHA、分组交叉核、三轮Actions大阵与ledger范围、零差异；明确未在本地计算科学值。
+- [本地小包字节回执](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual73-returned-reports-byte-receipt.json#L1)：87实际文件的完整SHA/解压SHA、分组交叉核、三轮Actions大阵与ledger范围、零差异；明确未在本地计算科学值。
 - [原 native 终态与试步结论](2026-11-15-actual73-noJ-primal-native-line-search-failure.md)：geometry负责原trace/trials/完整末响应和状态字节；与本文分工互补。
 - 原 reader 大阵审计、R276 integer算术、原 native 结果三个对象各保其作用域。大阵/常数/逐行账留在完整公开artifact，不因小包整理而删原件。
 

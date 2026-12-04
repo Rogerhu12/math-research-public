@@ -1,0 +1,203 @@
+name: Visible larger c9e73f4a mixed physical latitudes and joint metric cone
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-c9e73f4a-mixed-cone.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_constructive_mixed_cone.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_theta_cone.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_ray_mark_bound.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [design26]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+      ARM: ${{ matrix.arm }}
+      TOPIC_CODE: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy osqp clarabel==0.11.1
+      - name: Verify tracked topic byte budget
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          tree=subprocess.check_output(['git','rev-parse','HEAD:topics/visible-flex-larger-amplitude'],text=True).strip()
+          d=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1'],text=True))
+          if d.get('truncated'):raise RuntimeError('incomplete topic tree')
+          total=sum(x.get('size',0) for x in d['tree'] if x['type']=='blob')
+          print(json.dumps(dict(topic_tree=tree,tracked_topic_bytes=total,limit=200000000)))
+          if total>=200000000:raise RuntimeError('topic byte budget exceeded')
+          PY
+      - name: Recover the complete world input
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p warm output
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          data={
+              'design26':(47206025779,144610298046,15776480436,'step3.json','b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
+              'support-waist':(47221628112,144665080064,15782917282,'step5.json','bb9603d73ed23abb2e91017b564c22c4d503c0c06e4204e04ccf9c34ac970094','6de372e387b270af37cdd227cdc147c7f94ae786ce0ac78d9414c4d8488ac339')}
+          run,job,artifact,name,za,fa=data[os.environ['ARM']]
+          archive=Path('warm/zip');source=Path('warm/source.json')
+          for it in range(6):
+              with archive.open('wb') as f:res=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{artifact}/zip'],stdout=f)
+              with archive.open('rb') as f:h=hashlib.file_digest(f,'sha256').hexdigest()
+              if res.returncode==0 and h==za:break
+              time.sleep(min(4*2**it,40))
+          else:raise RuntimeError('wrong or missing input archive')
+          with zipfile.ZipFile(archive) as z:
+              names=[n for n in z.namelist() if Path(n).name==name]
+              if len(names)!=1:raise RuntimeError('wrong input member')
+              source.write_bytes(z.read(names[0]))
+          if hashlib.sha256(source.read_bytes()).hexdigest()!=fa:raise RuntimeError('wrong input geometry')
+          Path('warm/sha').write_text(fa)
+          receipt=dict(run=run,job=job,artifact=artifact,zip_sha256=za,member=names[0],sha256=fa,bytes=source.stat().st_size)
+          Path('output/input.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print(json.dumps(receipt))
+          PY
+      - name: Restore the actual curvature-corrected fourth deformation
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,subprocess,time,zipfile
+          from pathlib import Path
+          target=Path('warm/shape.zip');file=Path('warm/shape4.json')
+          for i in range(6):
+              with target.open('wb') as out:
+                  cmd=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15788110867/zip'],stdout=out)
+              if cmd.returncode==0 and hashlib.sha256(target.read_bytes()).hexdigest()=='02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659':break
+              time.sleep(min(3*2**i,40))
+          else:raise RuntimeError('radial warm archive checksum mismatch')
+          with zipfile.ZipFile(target) as z:
+              matches=[q for q in z.namelist() if Path(q).name=='shape4.json']
+              if len(matches)!=1:raise RuntimeError('wrong radial warm archive member')
+              file.write_bytes(z.read(matches[0]))
+          if hashlib.sha256(file.read_bytes()).hexdigest()!='2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b':raise RuntimeError('wrong radial warm geometry')
+          print('47233290736/144705685635/15788110867',matches[0],file.stat().st_size)
+          PY
+      - name: Recover the complete fitted parent
+        run: |
+          set -euo pipefail
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15894905948/zip > warm/fitted.zip
+          python - <<'PY'
+          import hashlib,zipfile
+          from pathlib import Path
+          p=Path('warm/fitted.zip')
+          if hashlib.sha256(p.read_bytes()).hexdigest()!='50b029660b463df5fb36ac2d7e4533e4d1ac806fc2c0104f7ce54814da8fe780':raise ValueError('wrong fitted archive')
+          d=Path('warm/fitted');d.mkdir()
+          with zipfile.ZipFile(p) as z:
+              for name in ('field.npy','physical.npy','metric.npz','rays.npz'):
+                  names=[x for x in z.namelist() if Path(x).name==name]
+                  if len(names)!=1:raise ValueError('ambiguous archive member')
+                  (d/name).write_bytes(z.read(names[0]))
+          PY
+      - name: Read and verify the previous actual cone design when complete
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess,zipfile
+          from pathlib import Path
+          repo='repos/Rogerhu12/math-research-public/actions'
+          run=47442378323
+          def gh(path):return subprocess.check_output(['gh','api',path])
+          meta=json.loads(gh(f'{repo}/runs/{run}'))
+          if meta['head_sha']!='0a273a90b7496b3ad35bc7f95676542af035bb1f':raise ValueError('wrong preceding run')
+          receipt=dict(run=run,previous_status=meta['status'],previous_conclusion=meta['conclusion'],starting_parent=47433280165)
+          if meta['conclusion']=='success':
+              row=json.loads(gh(f'{repo}/runs/{run}/artifacts'))['artifacts']
+              row=[x for x in row if x['name'].startswith('larger-c9e73f4a-theta-cone-')]
+              if len(row)!=1:raise ValueError('wrong preceding artifact count')
+              row=row[0];body=gh(f'{repo}/artifacts/{row["id"]}/zip');sha=hashlib.sha256(body).hexdigest()
+              if row['digest']!='sha256:'+sha:raise ValueError('archive digest mismatch')
+              arc=Path('warm/prior.zip');arc.write_bytes(body)
+              with zipfile.ZipFile(arc) as z:
+                  data=z.read('maps/design.npz');manifest=json.loads(z.read('manifest.json'))
+              digest=hashlib.sha256(data).hexdigest()
+              if manifest['commit']!=meta['head_sha'] or str(manifest['run'])!=str(run):raise ValueError('wrong design manifest')
+              record=[v for v in manifest['files'] if v['path']=='maps/design.npz']
+              if len(record)!=1 or record[0]['sha256']!=digest or record[0]['bytes']!=len(data):raise ValueError('wrong design bytes')
+              Path('warm/prior.npz').write_bytes(data)
+              receipt.update(starting_parent=run,artifact=row['id'],archive_sha256=sha,member_sha256=digest)
+          Path('output/physical-lineage.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print(json.dumps(receipt))
+          PY
+      - name: Fit the mixed latitude, full relative metric and true world together
+        run: |
+          set -euo pipefail
+          opt=()
+          if test -f warm/prior.npz; then opt+=(--official warm/prior.npz); fi
+          python "$TOPIC_CODE/c9e73f4a_constructive_mixed_cone.py" warm/source.json warm/shape4.json warm/fitted output/maps "${opt[@]}" --rounds 5 --bisect 5 --levels 131 --leaf-radial 3 --fine-nt 219 --fine-nq 131 | tee output/mixed.jsonl
+      - name: Bound the actual saved physical multiplier and cap marks
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,re,subprocess,sys
+          from pathlib import Path
+          root=Path('output');root.mkdir(exist_ok=True);out=root/'exact-mark.json'
+          rows=[]
+          for p in (root/'maps').glob('step*.npz'):
+              m=re.fullmatch(r'step(\d+)\.npz',p.name)
+              if m:rows.append((int(m.group(1)),p))
+          if not rows:
+              record=dict(status='no_saved_state')
+          else:
+              turn,p=max(rows,key=lambda row:row[0])
+              record=dict(turn=turn,path=str(p.relative_to(root)),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+              cmd=[sys.executable,str(Path(os.environ['TOPIC_CODE'])/'c9e73f4a_ray_mark_bound.py'),str(p)]
+              proc=subprocess.run(cmd,text=True,capture_output=True)
+              if proc.returncode:
+                  record.update(status='certificate_error',returncode=proc.returncode,stdout=proc.stdout,stderr=proc.stderr)
+                  out.write_text(json.dumps(record,indent=2)+'\n');print(json.dumps(record));raise SystemExit(proc.returncode)
+              try:
+                  result=json.loads(proc.stdout)
+              except ValueError:
+                  record.update(status='invalid_certificate_output',stdout=proc.stdout,stderr=proc.stderr)
+                  out.write_text(json.dumps(record,indent=2)+'\n');print(json.dumps(record));raise
+              passed=(result['positive'] and result['strict_point_two'])
+              record.update(status='passed' if passed else 'bound_insufficient',result=result)
+          out.write_text(json.dumps(record,indent=2)+'\n');print(json.dumps(record))
+          if record['status']=='bound_insufficient':raise SystemExit(1)
+          PY
+      - name: Hash the whole-chart numerical audit
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy,osqp,clarabel
+          root=Path('output');root.mkdir(exist_ok=True)
+          files=[]
+          for p in sorted(root.rglob('*')):
+              if p.is_file():
+                  with p.open('rb') as f:h=hashlib.file_digest(f,'sha256').hexdigest()
+                  files.append(dict(path=str(p.relative_to(root)),bytes=p.stat().st_size,sha256=h))
+          info=dict(commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+                    arm=os.environ['ARM'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,osqp=osqp.__version__,clarabel=clarabel.__version__,files=files)
+          (root/'manifest.json').write_text(json.dumps(info,indent=2)+'\n');print(json.dumps(info))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-c9e73f4a-mixed-cone-${{ matrix.arm }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30

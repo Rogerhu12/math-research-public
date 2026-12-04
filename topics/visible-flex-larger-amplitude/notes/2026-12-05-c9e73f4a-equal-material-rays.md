@@ -55,3 +55,19 @@ python computations/c9e73f4a_constructive_conefit.py warm/source.json warm/shape
 ```
 
 The formal result is pending. Original2228 geometry certificates do not automatically transfer to the changed world.
+
+## 完整混合纬线、真实世界与矩阵锥联合续解
+
+2026-12-05。新增完整源`computations/c9e73f4a_constructive_mixed_cone.py`，15378B，SHA256 `b15144a87235ae41ca9d19f863ae000bda470155a56bd88ad7a02d7d803e4b86`。在原65条真射线、Polar32/4和36个物理系数上，联合22个纬线系数及76个角钟/参考系数，直接约束完整2×2张量的两侧谱锥。五个真实联合世界步预算，每轮重解等长响应并保存完整step*.npz；最终同一world/lambda/leaf/phase/reference冻结后另219×131射线、401纬线独核，并作真实有限法弦检查。
+
+工作流`.github/workflows/visible-larger-c9e73f4a-mixed-cone.yml`，11698B，SHA256 `5637e73cef0e0a16088b8f615f9f933c58b3980dfed356364fef7084e6320d8f`；唯一design26臂、clarabel0.11.1，完整入口为
+
+```sh
+python computations/c9e73f4a_constructive_mixed_cone.py warm/source.json warm/shape4.json warm/fitted output/maps --rounds 5 --bisect 5 --levels 131 --leaf-radial 3 --fine-nt 219 --fine-nq 131
+```
+
+若此前47442378323实际success，额外以`--official warm/prior.npz`接其真实design.npz，核官方ZIP digest、run/commit及完整成员SHA；否则明确接已认证47433280165。physical-lineage.json记录实际选择，不把未返回父写成已返回。新叶重新初始化角钟，不冒称继承旧角解。离线期间合并的新18叶方向尚无完整运行结果；此前局部.006251只是前身诊断，不能替代本次正式回执。
+
+严格倍率消费者`computations/c9e73f4a_ray_mark_bound.py`2467B，SHA256 `543459890cdec0d90761cd9b792cc36ec0f5657991351193e59e4070dee56353`。它把真实保存的z/lambda二进浮点作为精确有理数，经Chebyshev→Bernstein和四层dyadic细分，严格包住整域径向倍乘；奇经向权取11901/50000，平方严格大于6⁶/7⁷，偶权27/256。由原R1311的整中心球径和不变腰/帽标给新D上界与材料商下界。always步骤只取实际最高编号checkpoint并记其SHA，无保存明确报告；不足即保留失败，不猜通过。
+
+该界以真实射线q在整个肩部良好定义并有C²闭合为前提。需要独立严格验证原式分母Gξ_t−Fξ_u>0及镜缝/真帽接口；正倍乘和采样正Jac本身不支付这些条件。新世界reach亦未从R1311继承。正式返回后继续未付整域Gram、固定g真精化及完整共同材料网格。
