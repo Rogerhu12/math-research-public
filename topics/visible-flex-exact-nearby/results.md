@@ -103,3 +103,9 @@
 - [R390. 插柱中面给完整腰支撑与更宽held/握持窗](results/R390-mid-cylinder-whole-image-triangle-support-and-grip-windows.md)：真正整像held≥min{1.547λ,h/2}（实际单峰核；一般偶核1.50λ），包含全部帽点；自由腰控制逐项扣全支撑尾。保原初段时握区延入真实圆负扇区，可用λ=.15、D≤4.30、h=.750，或D≤4.16、h=.704。全管、完整闭合和同一对象的曲率仍须付；Fraction标量审计通过。
 
 - [R391. 原三角有限负体真到原完整simple根](results/R391-original-oscillator-full-finite-negative-turn.md)：λ=.15/e=0/.022 exp bump、H=.30在同一原R383 metric全角继续至x=(2/3)^(1/3)，全空间period与所有角阶存在。精确梯度盒混合、奇异项耗散和10000格Fraction得2||ρφ||<6.061、根|1/C|>.053、G<23。恢复同一6j+2 Jacobi谱的实际有限输入，未给正帽或新增末段嵌入/tube。
+
+- [R392. 同一拉伸振子的完整有限负体几何](results/R392-original-stretched-oscillator-full-negative-geometry.md)：固定H=.32/λ=.15/e=.02/原exp核，真实全负至原simple根、嵌入、shape<6.866及水平商<2.576；同metric正帽长<1.63950。若全帽接合且自有shape<8，插h=.650得D≤4.046、held>.211、H>.841及全法层reach≥.122；正帽存在不由此代付。冻结七ψ另有独立[同输入证书](notes/2026-12-05-a95a6ced-frozen-seven-angle-full-geometry.md)。
+
+- [R393. 单圈真实正帽图与一条完整混合行闭合](results/R393-one-circle-positive-cap-chart-and-physical-mixed-row-closure.md)：明确γ使真根|Btanγ/C|<10/11；R371真过半帽图全曲率统一有界，若其全B一致趋真负根，则轴退化及两个低行由实际quarter period自动消除，R373给完整C²接合。V已由R394付，B趋零的真实帽序列仍待构造。
+
+- [R394. 全负非线性相对熵付实际根的完整quarter预算](results/R394-negative-relative-entropy-controls-the-original-quarter-turn.md)：两固定真实输入的E与均值守恒/不等式在同格整数传播，整角V分别<1.171240/1.171064<acos(1/3)，允许(l,h)点态.035插值扰动；同时核真腰方差及根u、uθ。非有限角采样，未提供正帽全B归零。
