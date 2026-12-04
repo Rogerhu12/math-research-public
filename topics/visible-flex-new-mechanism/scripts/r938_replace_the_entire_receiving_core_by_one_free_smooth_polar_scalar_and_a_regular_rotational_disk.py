@@ -41,7 +41,7 @@ class Disk:
         self.nharm=np.arange(self.spec.shape[-1]);self.expo=np.maximum(4,self.nharm+4)
     def coeff(self,c):
         d=c[self.na:-2];k=self.kbase.astype(c.dtype)
-        k[1:-1]+=d;k[0]-=d.sum()
+        k[1:-1]+=d;k[0]=2*(self.degree+1)*(1+self.v)-k[1:].sum()
         return k
     def clock(self,c,x):
         kap=self.coeff(c);a=self.Bern@kap;j=np.arange(len(a));r=2*j+1
@@ -171,3 +171,18 @@ def direction(F,gs,c):
         bounds=list(zip(lo,hi))+[(0,None)]*5,method='highs',options={'time_limit':opt['lp_seconds']})
     return (res.x[:F.nc]*tr if res.success else None),dict(success=bool(res.success),message=res.message,rows=len(A),columns=F.nc+5,
         base=reps,epigraph=res.x[-5:].tolist() if res.success else None)
+
+
+def poisson(grid,c):
+    F=grid.F;D=grid.raw(c);p=D['p'][:,0];r=D['R'];xx=grid.x
+    wx=np.r_[np.diff(xx)[0],np.diff(xx)[:-1]+np.diff(xx)[1:],np.diff(xx)[-1]]/2
+    w=p*r*D['K'][:,0]*wx;ang=len(grid.u)
+    def basis(i,j):
+        return (grid.basis[i][:,None,:,:]*grid.freeang[j].T[None,:,None,:]).reshape(len(xx),ang,F.na)*(-1/r)**i
+    a=basis(1,0);b=basis(0,1)/np.where(p==0.,1.,p)[:,None,None];v=basis(0,0)
+    weight=np.repeat(w,ang)/ang;aa=a.reshape(-1,F.na);bb=b.reshape(-1,F.na);vv=v.reshape(-1,F.na)
+    normal=aa.T@(weight[:,None]*aa)+bb.T@(weight[:,None]*bb)
+    rhs=(2/3)*vv.T@weight-aa.T@(weight*D['g'][1,0].ravel())-bb.T@(weight*D['gradient_angular'].ravel())
+    h=np.sqrt(np.maximum(np.diag(normal),1e-12));result=np.zeros(F.nc)
+    result[:F.na]=np.linalg.solve(normal/h[:,None]/h[None,:]+2e-6*np.eye(F.na),rhs/h)/h
+    return result
