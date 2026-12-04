@@ -20,9 +20,8 @@ native53：47338694090/job145087040825，公先13:42:28/e3620577、私13:42:37/7
 
 ## A. 既有实际供体
 
-[473204原θ短肩](notes/2026-12-04-47320465846-the-two-positive-cap-support-violations-persist-after-native-shoulder-refinement.md)f4a3f467/57a8bcb7：taper1/4096，flat .008，native-taper-state-16384.npz/1694816/7203919ed9a517cd47e048475f67c87d735e568c5672c0e6c942afb833f4fb15。
-loader6d2d42c8b64e3a0f5d1b3e8f4eee6313b99aefc4依7d709bd9377466177f2bd040ea11ed368b35b911；rectangle(.008,u)同原标九迹。g6.44e−8/独立1.567e−8、κ3.38978，两层Xss差.01039，未真C²转移。art15834020473/2832901/8861383db62b0ae874a3d9bca45ccc382345126ddd8384a636f7cb95a2fc3c71。
-[473214真小芯](notes/2026-12-04-47321413886-a-new-sphere-radius-and-cut-clear-both-physical-support-directions.md)ecf372ad/821c1d52：S=.568036293251147,α=.7289686567971111,H1.20,h=.99，P=.3783694009168971,t=.7458617773788708；κ1.79229，有限两序r.25负。core文件515614/81f26ef1，原圈849264/5560b618；art15833067791/1892833/ab5c7b195c98a6c98d67a499c60dcdf723f5826d07b0ce65ef371c8b7330e975。core_nine源7db01d77213ba460b0eee46d8811b33ffb00a6e6独立六导差2.53e−15。全hash见configs，芯仅种子。
+[473204原θ短肩](notes/2026-12-04-47320465846-the-two-positive-cap-support-violations-persist-after-native-shoulder-refinement.md)f4a3f467/57a8bcb7：taper1/4096+flat .008。原16k态1694816/7203919e；art15834020473/2832901/8861383db62b0ae874a3d9bca45ccc382345126ddd8384a636f7cb95a2fc3c71。真C²转移未付。
+[473214真小芯](notes/2026-12-04-47321413886-a-new-sphere-radius-and-cut-clear-both-physical-support-directions.md)ecf372ad/821c1d52：S=.568036293251147,α=.7289686567971111,H1.20,h=.99；P=.3783694009168971,t=.7458617773788708。core515614/81f26ef1，原圈849264/5560b618；art15833067791/1892833/ab5c7b195c98a6c98d67a499c60dcdf723f5826d07b0ce65ef371c8b7330e975。loader6d2d42c8、core_nine7db01d77与全部fullhash见当前configs/归档H，芯仅种子。
 
 ## B. 根：已付完整支撑世界与新物理角场
 
