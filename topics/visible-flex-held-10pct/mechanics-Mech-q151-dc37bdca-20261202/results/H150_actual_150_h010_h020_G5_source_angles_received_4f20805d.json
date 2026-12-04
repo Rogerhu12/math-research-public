@@ -1,0 +1,152 @@
+{
+  "run_id": 47260661804,
+  "job_id": 144799064980,
+  "producer": "79add72bc3f591c7c4cc551df2fb2110837a473b",
+  "artifact": {
+    "id": 15808065154,
+    "sha": "13a43115af8292512fe61fbd1e5d94d91eaa2a5173a0d86030eb87c4437630fc",
+    "size": 3725783
+  },
+  "inputs": {
+    "request": {
+      "path": "parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_4f20805d.json",
+      "bytes": 8329,
+      "sha256": "98d94e40da1480c0ef66ce5cbe92973ff79795614c42371f8651e5ea08393b40"
+    },
+    "summary": {
+      "path": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit/output/angular_path_summary.json",
+      "bytes": 4295,
+      "sha256": "99be299812d383a0bd5150b2c1d4b9d00bd5d2473b8ebb8885f532db06da2a83"
+    },
+    "source": {
+      "path": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit/output/angular_source.json",
+      "bytes": 3711,
+      "sha256": "7868828a2ffc6e4fbadfd1bf048c7d569e878c7308c9f8e4c77602b433d2f949"
+    },
+    "exceptions": {
+      "path": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit/output/angular_observable_exceptions.json",
+      "bytes": 1813,
+      "sha256": "931502154c67dd5388952418b66d8f9abf9a989b7d4cbe61f4f7ebc2364dba99"
+    }
+  },
+  "original_manifest_bytes_and_git_blob": [
+    138551,
+    "65cd61f7f9d76cefbe1efa72f3c1eac9d2a9ce32"
+  ],
+  "fields_table_bytes_and_git_blob": [
+    197764,
+    "2a588117050f502d3ab5240566a23b48a55dc031"
+  ],
+  "fields_table_sha256": "699e62824366d272f4365a0ec30eb8eed82602fb580f4aa46d843a2310368e2a",
+  "true_fixed_amplitude_fields": 150,
+  "combined_source_stationary": 150,
+  "original_even_reintegrations": 0,
+  "seed_histories": [
+    "47213375578/1/H150-h010-actual-restored-angles-i3-to12/15787766880/4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+    "47214967981/1/H150-h010-original-a0-a30-from-i12-to-i23/15786804510/556d450f2e7b4e16b3047aa5a91d28a68efb7110a74f47127522a76903a661f7",
+    "47213375578/1/H150-h020-actual-restored-angles-i3-to12/15785427151/5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+    "47238973475/1/H150-h010-three-actual-positive-i13-to23/15803522160/ce7f0bb8ebc2bd2fd96d5f739d221d18336ce662c0d32492925afcec43bb743d",
+    "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858"
+  ],
+  "unresolved_stationarity": [],
+  "measurements": {
+    "total_J": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 1.075573913517229e-12,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "membrane_J": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 1.4443741267592759e-11,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "bending_J": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 9.537620387326941e-13,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "C_reaction_N": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 7.488964144473808e-11,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "torque_Nm": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 0.0004996033795299429,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "C_mm": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 0,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "quadrature_mid_abs": {
+      "passing_2pct": 143,
+      "max_relative_to_256": 0.030259181972569993,
+      "unresolved": [
+        [
+          "H150_h010-a60-i03",
+          0.030259181972569993
+        ],
+        [
+          "H150_h010-a60-i04",
+          0.03025588475300181
+        ],
+        [
+          "H150_h010-a60-i05",
+          0.029779839035335334
+        ],
+        [
+          "H150_h010-a60-i06",
+          0.029468933965144002
+        ],
+        [
+          "H150_h010-a60-i07",
+          0.029260412130420223
+        ],
+        [
+          "H150_h010-a60-i08",
+          0.029097516054190496
+        ],
+        [
+          "H150_h010-a60-i09",
+          0.021991393808804154
+        ]
+      ],
+      "zero_denominator_absolute": []
+    },
+    "quadrature_exterior_abs": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 0.004968831775097198,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "quadrature_interior_abs": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 0.0036156619736099275,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "maximum_surface_abs": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 0.004968831775097198,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    },
+    "B_registered_rms_mm": {
+      "passing_2pct": 150,
+      "max_relative_to_256": 3.7914151735256226e-14,
+      "unresolved": [],
+      "zero_denominator_absolute": []
+    }
+  },
+  "new_equilibria": 0,
+  "new_deformed_hessians": 0,
+  "scope": "Same physical x in the original 48-ring H150 L2/M5/F15 space, G5 source meridians, 128 to 256 material azimuths."
+}
