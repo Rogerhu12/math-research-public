@@ -60,7 +60,8 @@ jobs:
               print('TRUE_SCALAR_PAID_INPUT',json.dumps(r),flush=True)
           PY
       - name: Install the pinned directed arithmetic
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: python-flint==0.8.0
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint==0.8.0
       - name: Prove the short scalar transition and compare the exact receiving coefficients
         run: |
           python - <<'PY'
