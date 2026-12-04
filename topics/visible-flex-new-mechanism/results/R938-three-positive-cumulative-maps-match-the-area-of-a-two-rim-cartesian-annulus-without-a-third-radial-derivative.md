@@ -20,7 +20,7 @@ For $i=0,1$ define $T_i(t,u)=(v_i,u)$ by
 $$
        \int_0^{v_i}s_i(r,u)\,dr=\int_0^t f_i(r,u)\,dr .
 $$
-The derivative $v_{i,t}=f_i/s_i(v_i,u)$ is positive. Each radial map fixes its entire left and right smaller collar, including the right collar by subtracting its cumulative integral from the common column total. Differentiating its implicit relation twice uses only $f_{i,t},f_{i,u},\int_0^t f_{i,uu}\$, and derivatives of the smoother intermediate density. It therefore defines a global $C^2$ map even at a radial interface where $f_{i,tt}$ is undefined. Next at fixed $t$, define $S(t,u)=(t,w)$ by
+The derivative $v_{i,t}=f_i/s_i(v_i,u)$ is positive. Each radial map fixes its entire left and right smaller collar, including the right collar by subtracting its cumulative integral from the common column total. Differentiating its implicit relation twice uses only $f_{i,t},f_{i,u},\int_0^t f_{i,uu}$, and derivatives of the smoother intermediate density. It therefore defines a global $C^2$ map even at a radial interface where $f_{i,tt}$ is undefined. Next at fixed $t$, define $S(t,u)=(t,w)$ by
 $$
        \int_0^w s_1(t,a)\,da=\int_0^u s_0(t,a)\,da .
 $$
