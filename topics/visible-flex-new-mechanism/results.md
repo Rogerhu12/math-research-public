@@ -1,5 +1,9 @@
 # 结果索引
 
+## 单个真闭球向全相位的转移（2026-12-04）
+
+- [一个光滑标记在所有时刻及所有精化层保持同一度量、严格法管和非合同像](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)。真闭球的完整扫片、全域法管余量和非圆腰的两轴材料弦是前件。新增体积的中心惯性矩区分端态；对未知外环不要求二阶导数的一致紧性。主线 dce4406d。
+
 ## 2026-12-04 04:31 UTC：真圆扇、转向时刻与严格柱环
 
 - [47266342655：早截长钟的幸存真圆扇障碍](notes/2026-12-04-47266342655-the-early-cut-long-clock-fails-before-its-true-circular-sector-is-exhausted.md)，main18b2eacf。57有理格在J/ρ<.054462<.09时给D|κ|>10.035878；q逐系数±2^-32盒，条件同真肩精确C²接。真一维插口仍另验；0新芯姿/外环拟合。旧47265451153有理输出故障与实际耗时保留，改有向公共分母恢复。
