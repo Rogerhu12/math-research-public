@@ -1,0 +1,50 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Compare the signed 0.4-mm compliant force and surface extrema on finer moving finger pads, and resume the 0.1-mm W1 shoulder comparison from the archived natural operator with all 2931 admissible directions.",
+  "source_parameters": [
+    "parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d.json",
+    "parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H040-actual-G5-force59-and-surface89-fine-moving-pads",
+      "script": "contact_H040_measured_compliant_extrema_fine_pads_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d.json",
+        "--plan-sha256",
+        "7031fbf969a9574d560ccb840a946facb6068bb9defa3af325be115382da622e",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500"
+      ]
+    },
+    {
+      "name": "H010-actual-W1-stored-2937-source-metric-full-rank-correction",
+      "script": "amplitude_H010_W1_restore_metric_and_correct_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_4f20805d.json",
+        "--plan-sha",
+        "0e14369f864971e8e11e0d6613a7a4c907b586bf375d7529d451627fd3b3a926",
+        "--minutes",
+        "272",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

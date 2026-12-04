@@ -142,6 +142,8 @@ RECEIPTS = (
      ('batch76_fixed_H060_80_actual_pressure36_G5t1024', 'batch76_H040_measured_three_positive_tails', 'batch76_H060_five_half_amplitude_space_and_single_fold_direction', 'batch76_registered_requests')),
     ('extension_progress83_synchronous_return_and_five_material_anchor_sets_4f20805d.json', 'bc82bcb5f275ee42bfbac0ff6b0f61a53cc5ab74cf1e8e2610954f2e5aaf6713',
      ('batch77_actual_H080_M12_and_H020_G3_return', 'batch77_H150_D150_actual_fifteen_L3_anchor_registrations', 'batch77_registered_requests')),
+    ('extension_progress84_released_natural_field_and_two_displacement_checks_4f20805d.json', '0e350d43fff9e55c9c3bdd33d9a46587ffb2866201d00c6d78c801fcb7112584',
+     ('batch78_H020_actual_release_to_unloaded_reference', 'batch78_measured_half_fields_and_fold_phase_direction', 'batch78_two_registered_comparisons', 'batch78_registered_requests')),
 )
 
 

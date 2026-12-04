@@ -1,0 +1,235 @@
+{
+  "schema": "q151-received-H020-fixed-waist-polar-release-i144-to-natural-shape-v1",
+  "run": "47270394616",
+  "case": "contact-H020-released-true-slip-seed-to-free-shape-and-pose",
+  "source": "10299d12c452c9e5233a92c7642a3bd5ac608cd3",
+  "artifact": {
+    "id": 15812475874,
+    "size_bytes": 30637,
+    "sha256": "4df8493c8c5b344d27fce01318f895c0ad7da2fd4ac492b431507c78e3ef6ce0"
+  },
+  "signed_source_files": {
+    "run.json": {
+      "bytes": 3710,
+      "sha256": "def58ea09d2a81a20612bc4f5b7f9265d006a7ad1a65d1a6e4442add96c70994"
+    },
+    "output/failure_small.json": {
+      "bytes": 1426,
+      "sha256": "1b9f5e232e91f44ed3d3aaba093593f42f6782977281f93a898e678a8b0273db"
+    },
+    "output/natural_direction.json": {
+      "bytes": 18360,
+      "sha256": "f3f748117c64d0b48f610b4b9ce620e503f24741296d5aaf77778874a942454d"
+    },
+    "output/post_slip_summary.json": {
+      "bytes": 23780,
+      "sha256": "007d178416758bbf8de736a57a30a62a1c0fc64ebe5a3becef1aca7f495fdc03"
+    },
+    "output/progress.json": {
+      "bytes": 2878,
+      "sha256": "173ca651f75027467c661cd57ba5799653226114d0da3803e07c8a42183067bc"
+    }
+  },
+  "fixture": {
+    "h_mm": 0.2,
+    "original_index": 144,
+    "theta_deg": 0,
+    "waist": "Two fixed spherical pad centers with tangential slip and unilateral normal contact.",
+    "polar": "Upper mean frame is a body gauge. Six free exterior pose coordinates remain; both poles carry no imposed angle or traction."
+  },
+  "primary_source": "g5t512",
+  "restrained_F15_K16_at_release": {
+    "total_potential_J": 0.0004719331638738789,
+    "membrane_J": 0.0000873021293931153,
+    "bending_J": 0.00038441277348018864,
+    "contact_J": 2.1826100057490617e-7,
+    "amplitude_ratio": 0.9990413098759059,
+    "projected_C_mm": 8.142304952830758,
+    "projected_S_mm": -3.7603183529404087,
+    "finger_N": [
+      0.0732695611930853,
+      0.07326985175414209
+    ],
+    "active_nodes": [
+      8,
+      8
+    ],
+    "projected_inf": 0.000002383710582103182
+  },
+  "registered_material_slide_seed": {
+    "total_potential_J": 0.0000879304672871012,
+    "membrane_J": 0.00008730212928305298,
+    "bending_J": 4.100770034766194e-7,
+    "contact_J": 2.182610005715995e-7,
+    "amplitude_ratio": 0.9990413098735431,
+    "projected_C_mm": 8.968299764813047,
+    "projected_S_mm": 0.08199627080856908,
+    "finger_N": [
+      0.07326956119186744,
+      0.073269851753588
+    ],
+    "active_nodes": [
+      8,
+      8
+    ],
+    "projected_inf": 0.3387205143559795
+  },
+  "first_slide_drop_J": -0.00038400269658677685,
+  "seed_to_natural_drop_J": -0.0000879304672871012,
+  "sampled_shape_and_pose_descent": {
+    "points": 17,
+    "accepted_steps": 16,
+    "largest_potential_increment_J": -3.439833058410992e-7,
+    "maximum_body_gauge_residual": 1.9470536294363683e-14,
+    "minimum_area_ratio": 0.9994639305129901,
+    "first_directional_work_J": -0.00017576237088692324,
+    "three_full_derivatives": [
+      {
+        "direction_from_full_shell_and_pose_gradient_J": -0.00017576237088691923,
+        "energy_J": 0.0000879304672871012,
+        "fraction": 0,
+        "matched": true,
+        "projected_inf": 0.3387205143559795,
+        "proper_pose": true
+      },
+      {
+        "direction_from_full_shell_and_pose_gradient_J": -0.00008798075110385482,
+        "energy_J": 0.00002199530390452748,
+        "fraction": 0.5,
+        "matched": true,
+        "projected_inf": 0.13400555675750944,
+        "proper_pose": true
+      },
+      {
+        "direction_from_full_shell_and_pose_gradient_J": 0,
+        "energy_J": 0,
+        "fraction": 1,
+        "matched": true,
+        "projected_inf": 0,
+        "proper_pose": true
+      }
+    ],
+    "scope": "Sixteen successive downhill numerical trial steps in the released shape and world-pose coordinates. Directional work and energy use the actual source and the original two fixed spherical pads. This is a sampled descent path; laboratory relaxation time and unsampled intermediate points are not determined."
+  },
+  "endpoint": {
+    "coordinates": 832,
+    "shape_directions": 826,
+    "world_pose_directions": 6,
+    "actual": {
+      "total_potential_J": 0,
+      "membrane_J": 0,
+      "bending_J": 0,
+      "contact_J": 0,
+      "amplitude_ratio": 1,
+      "projected_C_mm": 8.977281029530705,
+      "projected_S_mm": 0,
+      "finger_N": [
+        0,
+        0
+      ],
+      "active_nodes": [
+        0,
+        0
+      ],
+      "projected_inf": 0
+    },
+    "shape": {
+      "fitted_alpha_mod180_deg": 180,
+      "fitted_alpha_plus_theta_wrapped_deg": 0,
+      "fitted_family_rms_mm": 1.83508900349162e-14,
+      "material_harmonic_angle_deg": 0,
+      "minus_theta_family_rms_mm": 1.8232444564199627e-14,
+      "projected_C_mm": 8.977281029530705,
+      "projected_S_mm": 0,
+      "projected_amplitude_ratio": 1,
+      "radius_R2_mm": 8.972695888043678,
+      "radius_R2_ratio": 1
+    },
+    "world_rotation_rad": [
+      0,
+      0,
+      0
+    ],
+    "world_translation_mm": [
+      0,
+      0,
+      0
+    ],
+    "native_shape_RMS_from_natural_mm": 0,
+    "independent_sources": {
+      "angular": {
+        "rule": "g5t256",
+        "projected_inf": 0,
+        "stationary": true,
+        "all_absolute_differences_zero": true,
+        "zero_relative_denominators": [
+          "membrane_J",
+          "bending_J",
+          "shell_J",
+          "total_potential_J",
+          "middle_max_abs_strain",
+          "exterior_max_abs_strain",
+          "interior_max_abs_strain",
+          "surface_most_compressive_strain",
+          "surface_most_tensile_strain"
+        ]
+      },
+      "radial": {
+        "rule": "g3t512",
+        "projected_inf": 0,
+        "stationary": true,
+        "all_absolute_differences_zero": true,
+        "zero_relative_denominators": [
+          "membrane_J",
+          "bending_J",
+          "shell_J",
+          "total_potential_J",
+          "middle_max_abs_strain",
+          "exterior_max_abs_strain",
+          "interior_max_abs_strain",
+          "surface_most_compressive_strain",
+          "surface_most_tensile_strain"
+        ]
+      }
+    },
+    "face_grid": [
+      48,
+      512
+    ],
+    "face_values": {
+      "bending_J": 0,
+      "exterior_max_abs_strain": 0,
+      "exterior_von_mises_MPa": 0,
+      "interior_max_abs_strain": 0,
+      "interior_von_mises_MPa": 0,
+      "membrane_J": 0,
+      "middle_max_abs_strain": 0,
+      "shell_J": 0,
+      "surface_most_compressive_strain": 0,
+      "surface_most_tensile_strain": 0,
+      "surface_von_mises_MPa": 0
+    },
+    "field_file": "states/2265881ba9d0dbd2910004eb0cec0fd9c2dfb1aa4f10cc9d850e1e472a3ca87c.npz",
+    "field_file_sha256": "2265881ba9d0dbd2910004eb0cec0fd9c2dfb1aa4f10cc9d850e1e472a3ca87c",
+    "move_of_world_point_set_in_material_slide_mm": 7.656000092096671e-14
+  },
+  "postprocessing": {
+    "stage": "current G5 result",
+    "error": "Different released material field or pose",
+    "full_current_spectrum_evaluated": false,
+    "final_material_work_sample_evaluated": false,
+    "measured_endpoint_sha256": [
+      "d1e7d0a10690afb2b3ebba3c14d88894e1f058b53390e89111f73d9518501494",
+      "16f0881d0f008349959c64c442634cbf3b33af2e616abb51cc0a63d850f7da4c"
+    ],
+    "saved_all_positive_zero_sha256": [
+      "16cc39e093d21650607a4fe4ccbbb56b1219575378edea7fbe80a96e9096033f",
+      "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1"
+    ],
+    "path_helper_sha256": "5a4e6d574450b6d719d957a366dfbe0b40d3d45ac8fec1bc0a979d5e6eb798c6",
+    "relaxation_sha256": "1cf2f54cb40be432206ef08b8becbbd5431fb8840ad14a7e72b6c0d65034873d",
+    "reason": "At t=1 the gradient read uses (1-t) times the signed seed vectors. The path helper returns zeros_like vectors with positive zeros and the earlier read. Their numeric coordinates agree while the raw pair of SHA256 values differ. The material-work read rejected this identity pair.",
+    "binary_scope": "Original public small receipts and both frozen source implementations were checked. A separate optional ZIP read directly compares signed-zero array fingerprints."
+  },
+  "scope": "For the recorded H.2 fixed-waist return-to-zero history, one sampled admissible descent after polar release reaches the unloaded natural shape with zero potential. Coercivity and uniqueness of world pose, real-time dynamics, and other fixtures are separate."
+}
