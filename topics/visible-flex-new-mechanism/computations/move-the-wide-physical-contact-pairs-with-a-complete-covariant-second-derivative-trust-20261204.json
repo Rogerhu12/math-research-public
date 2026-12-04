@@ -3,13 +3,13 @@
   "sources": [
     {
       "path": "scripts/r938_move_the_two_physical_contact_pairs_and_the_new_curvature_peak_of_the_accepted_wide_end_collars.py",
-      "blob": "234195fd2970a56547b064dfcc45c8b01f0bc089",
-      "sha256": "2505b2b95888295a9b59a714f381d9fecc7c37b8e80d76c5baa0877e089ddacf"
+      "blob": "d78ff6dc3b800d5b037e353c44db718a41e34ca2",
+      "sha256": "d93e739efc2a41a731c0de43401b9c21f06e26f47d3243e7a117ff32fe325941"
     },
     {
       "path": "scripts/r938_control_the_covariant_acceleration_of_the_wide_annulus_while_moving_both_ends_of_its_normal_ball_pairs.py",
-      "blob": "c8b6d342be4e73544442ce9003bccc404cd62b7f",
-      "sha256": "59321c4a1df65dbde52121bfd33372021c3062b666fcf62781c1549ebe07be5c"
+      "blob": "17aff367585ef8b4d062e15235ffb2f5bcc2ab18",
+      "sha256": "1b613cde90970820abba49ac18852b1d474bfe1b42cb11d324d3bf0eb3593f2a"
     },
     {
       "path": "scripts/r938_project_both_fixed_azimuth_end_collars_and_correct_the_ordered_normal_balls_of_the_bent_wide_image.py",
