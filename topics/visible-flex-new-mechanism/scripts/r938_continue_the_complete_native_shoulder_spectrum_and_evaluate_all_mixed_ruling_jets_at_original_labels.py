@@ -54,7 +54,9 @@ class Traces:
         out=np.empty((order+1,len(u),c.shape[1]))
         for i in range(0,len(u),96):
             t=u[i:i+96];E=np.exp(1j*np.outer(t,self.k))
-            for j in range(order+1):out[j,i:i+len(t)]=(E@((1j*self.k)**j)[:,None].__mul__(c)).real
+            for j in range(order+1):
+                coeff=((1j*self.k)**j)[:,None]*c
+                out[j,i:i+len(t)]=(E@coeff).real
         idx=-1 if cols is None else (cols.index(self.c.shape[1]-1) if self.c.shape[1]-1 in cols else None)
         if idx is not None:
             out[0,:,idx]+=u
