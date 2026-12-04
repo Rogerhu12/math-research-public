@@ -1,0 +1,41 @@
+{
+  "source_script": "scripts/r938_move_the_actual_fibers_of_the_helix_torus_with_periodic_world_bending_fields_and_a_prescribed_macro_chord.py",
+  "source_git_blob": "cac1a0218f3edd4e7148336e6438c30720a1ee59",
+  "dependency_blobs": {},
+  "target_source": "https://github.com/Rogerhu12/math-research-public/blob/main/topics/visible-flex-larger-amplitude/results/R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md",
+  "fold_source": "https://github.com/Rogerhu12/math-research-public/blob/main/topics/visible-flex-larger-amplitude/results/R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md",
+  "orders": [
+    [
+      8,
+      3
+    ],
+    [
+      14,
+      5
+    ]
+  ],
+  "radii": [
+    0.34,
+    0.345,
+    0.35
+  ],
+  "amplitudes": [
+    0.025,
+    0.1,
+    0.24,
+    0.5,
+    1
+  ],
+  "held_grids": [
+    [
+      77,
+      42,
+      0.37
+    ],
+    [
+      97,
+      58,
+      0.71
+    ]
+  ]
+}
