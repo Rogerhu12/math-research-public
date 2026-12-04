@@ -17,11 +17,11 @@ function compile(plan, read) {
   const anchors=table(read(plan.sources.anchors)), point=name=>anchors.find(r=>r.case===name);
   const zero=point('D150_h060-zero90'), well=point('D150_h060-well30');
   const ref=table(read(plan.sources.comparable_H150_L2)).filter(r=>Number(r.i_from_full)<24);
-  const terminal=JSON.parse(read(plan.sources.terminal));
+  const terminal=plan.sources.terminal ? JSON.parse(read(plan.sources.terminal)) : null;
   const degrees=[0,30,45,60,90], rows=[], summaries={};
   if(!f.all_four_source_qualified || Object.keys(f.actual_points).length!==4 || all.length!==115 ||
-      ref.length!==120 || !zero || !well || terminal.size!=='D150' || terminal.h_mm!==.6 ||
-      terminal.common_zero_resolved_again!==false || Object.keys(terminal.cases).length!==5)throw Error('Source family or terminal coverage');
+      ref.length!==120 || !zero || !well || (terminal && (terminal.size!=='D150' || terminal.h_mm!==.6 ||
+       terminal.common_zero_resolved_again!==false || Object.keys(terminal.cases).length!==5)))throw Error('Source family or terminal coverage');
   const C0=Number(zero.C0_mm), s=.8268001397202;
   const cols=['degree','i','C_over_C0','C_mm','S_mm','U_J','Um_J','Ub_J','radial_force_N','torque_Nm',
       'mid_abs','exterior_abs','interior_abs','surface_max_abs','B_registered_rms_mm','G3_full_inf','G5_full_inf',
@@ -61,17 +61,20 @@ function compile(plan, read) {
         energy_force_2pct:yes(r.energy_force_amplitude_2pct),mid_and_faces_2pct:yes(r.mid_and_cross_face_2pct)&&yes(r.exterior_2pct)&&yes(r.interior_2pct),
         previous_field_link:true,source_document_sha256:r.source_sha256,x_sha256:r.x_sha256});
     }
-    const tx=terminal.cases[String(degree)], file=plan.connections[String(degree)], result=JSON.parse(read(file));
-    if(tx.sha256!==file.sha256 || result.original_i23.x_sha256!==part.at(-1).x_sha256 ||
-        result.accepted_common.x_sha256!==zero.x_sha256 || result.degree!==degree ||
-        result.sampled_meeting_at_reported_engineering_resolution!==tx.sampled_meeting ||
-        Math.abs(result.accepted_common_G5.total_J-Number(zero.U_J))>1e-11)throw Error('Terminal physical identity');
-    const local=result.source_G3_G5;
-    part.push({...takeObs(result.source_G5,result.source_G3),degree,i:24,
-      x_sha256:result.actual_corrected_state.x_sha256,source_document_sha256:file.sha256,
-      dual_source_stationary:result.dual_source_stationarity,energy_force_2pct:local.energy_force_amplitude_2pct,
-      mid_and_faces_2pct:local.membrane_and_cross_surface_peak_2pct&&Object.values(local.each_physical_face_2pct).every(yes),
-      previous_field_link:result.dual_source_stationarity,matches_common_zero:result.sampled_meeting_at_reported_engineering_resolution});
+    const tx=terminal?.cases[String(degree)];
+    if(tx){
+      const file=plan.connections[String(degree)], result=JSON.parse(read(file));
+      if(tx.sha256!==file.sha256 || result.original_i23.x_sha256!==part.at(-1).x_sha256 ||
+          result.accepted_common.x_sha256!==zero.x_sha256 || result.degree!==degree ||
+          result.sampled_meeting_at_reported_engineering_resolution!==tx.sampled_meeting ||
+          Math.abs(result.accepted_common_G5.total_J-Number(zero.U_J))>1e-11)throw Error('Terminal physical identity');
+      const local=result.source_G3_G5;
+      part.push({...takeObs(result.source_G5,result.source_G3),degree,i:24,
+        x_sha256:result.actual_corrected_state.x_sha256,source_document_sha256:file.sha256,
+        dual_source_stationary:result.dual_source_stationarity,energy_force_2pct:local.energy_force_amplitude_2pct,
+        mid_and_faces_2pct:local.membrane_and_cross_surface_peak_2pct&&Object.values(local.each_physical_face_2pct).every(yes),
+        previous_field_link:result.dual_source_stationarity,matches_common_zero:result.sampled_meeting_at_reported_engineering_resolution});
+    }
     for(const row of part) {
       for(const key of ['C_mm','S_mm','U_J','Um_J','Ub_J','radial_force_N','torque_Nm','mid_abs','exterior_abs','interior_abs','surface_max_abs'])row[key]=Number(row[key]);
       row.C_over_C0=1-row.i/24;
@@ -98,7 +101,7 @@ function compile(plan, read) {
         [{before:before.i,after:v.i,radial_forces_N:[before.radial_force_N,v.radial_force_N]}]:[];
     });
     summaries[degree]={represented_controls:part.length,source_stationary_controls:valid.length,
-      terminal_connected_to_reference_zero:tx.sampled_meeting,terminal_RMS_fraction_of_last_step:tx.ratio_to_incoming,
+      terminal_connected_to_reference_zero:tx?.sampled_meeting??null,terminal_RMS_fraction_of_last_step:tx?.ratio_to_incoming??null,
       maximum_sampled_increase_above_full_J:top.U_J-valid[0].U_J,highest_sample_index:top.i,
       lowest_sample_index:low.i,lowest_sampled_energy_J:low.U_J,
       internal_sampled_turns:sampledTurn,internal_reaction_sign_brackets:forceBrackets,
@@ -109,6 +112,8 @@ function compile(plan, read) {
   const crossRange=k=>[Math.min(...cross.map(v=>v[k])),Math.max(...cross.map(v=>v[k]))];
   if(cross.length!==119)throw Error('Expected 119 nonzero controls');
   return {body, summary:{sources:plan,body:'D150',h_mm:.6,C0_mm:C0,full_counts:rows.length,
+    positive_amplitude_controls:120,terminal_controls_measured:terminal?5:0,
+    separate_reference_zero_J:Number(zero.U_J),separate_reference_zero_Um_J:Number(zero.Um_J),separate_reference_zero_Ub_J:Number(zero.Ub_J),
     by_angle:summaries,free_30_low_well_to_separate_signed_zero_rise_J:Number(zero.U_J)-Number(well.U_J),
     low_well_C_mm:Number(well.C_mm),low_well_reference_x_sha256:well.x_sha256,zero_reference_x_sha256:zero.x_sha256,
     same_control_shape_scaling:{scale:s,same_h_mm:.6,nonzero_controls:119,
