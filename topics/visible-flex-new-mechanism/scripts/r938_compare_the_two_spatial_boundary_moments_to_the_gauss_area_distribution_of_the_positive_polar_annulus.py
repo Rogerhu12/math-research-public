@@ -45,7 +45,6 @@ def projected_transport(C,Y0,Y1,nz,nr,na,targets,radius):
     dd=np.unique(np.r_[np.linspace(a,b,nr*6+1),C.stop]);t0,t1=dd[:-1],dd[1:]
     mid=(t0+t1)/2;hh=(t1-t0)/2;p,v,acc=C.field(mid);kv=-acc/p
     md=max(abs(C.coeff));Vmax=max(abs(C.vf),abs(C.ends[1,1]),abs(C.vc));Pmin=min(C.pf,C.pc,C.ends[1,0])
-    Pmax=max(C.pf,C.pc)+C.L*Vmax if hasattr(C,'L') else max(C.pf,C.pc)+C.length*Vmax
     grad=(len(C.coeff)-1)*max(abs(np.diff(C.coeff)))/(C.stop-C.start)/Pmin+md*Vmax/Pmin**2
     kmin=np.maximum(0.,kv-grad*hh);kmax=kv+grad*hh;sph=mid>=C.stop
     kmin[sph]=C.ends[1,2];kmax[sph]=C.ends[1,2]
