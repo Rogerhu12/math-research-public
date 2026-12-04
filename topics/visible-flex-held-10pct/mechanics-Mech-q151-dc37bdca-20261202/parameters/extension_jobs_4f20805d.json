@@ -1,10 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue only the measured 45-degree material-space fold check, validating its two original parent source states with the eleven-operator identity actually used by their producer. The failed run stopped before new physical source integrals or matrices. Preserve the original physical plan, 24 measured material directions, controls and convergence gates.",
+  "purpose": "Measure the 35 registered material-direction variations of the already computed 30-degree K81/M9 source center. Reuse its actual direct native reference and the compatible portions of the measured K65 unit natural borders; evaluate only the missing K81 rows and actual source variations. Do not repeat the accepted fold solve or report a converged critical thickness.",
   "jobs": [
     {
-      "name": "fold-a45-original48-measured-material-center-parent-source-replay",
-      "script": "fold_center_a45_original48_verified_producer_sources_4f20805d.py",
+      "name": "fold-a30-original48-K81-M9-center-measured-35-material-directions",
+      "script": "fold_a30_K81_M9_measured_material_work_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -12,12 +12,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a45_original48_material_center_measured_producer_sources_4f20805d.json",
-        "--request-sha",
-        "7e290818a55d9ce96230213a41b108ba44677fabcd58650327bced39095c5c07",
+        "--plan",
+        "parameters/fold_a30_K81_M9_measured_35_material_directions_4f20805d.json",
+        "--plan-sha",
+        "9af601362296abb0e549e21f74ac1d7d564ea1e6701ab33174583d88583a16a3",
         "--minutes",
-        "273"
+        "270"
       ]
     }
   ]

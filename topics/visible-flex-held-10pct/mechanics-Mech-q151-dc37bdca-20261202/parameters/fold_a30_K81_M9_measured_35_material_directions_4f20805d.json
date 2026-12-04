@@ -1,0 +1,66 @@
+{
+  "degree": 30,
+  "K": 81,
+  "M": 9,
+  "x_sha256": "6a4f88ae3643e5be51f40097899a264c9c0bfe2bc649c03124cbb4eff483cfc3",
+  "h_mm": 0.01249681750776497,
+  "C_mm": 8.404256698715768,
+  "actual": {
+    "producer": "47319565190/1/fold-a30-original48-K81-M9-continue-actual-G3-budget/15842695121/6baf346c1bc7852b9dfca1c2701037fab4fd4e709ff5e6c6736780315e86a856",
+    "manifest_git_blob_sha1": "3210c983e2160b0f41d2875ab594b24d210e43f5",
+    "manifest_bytes": 360595,
+    "source_sha": "8b83880cf095eddeb0af281bbf2391f5bb432b07",
+    "entry_sha256": "31cc6bb886b031105e195b8ce939869ae24950503e00989ce59f6c96e30b022f"
+  },
+  "members": {
+    "rule_pair.json": "3ea0f5faa973bafa428f72f1952524506d2edcf539bdc356064c44a1d6cd0861",
+    "G3/progress.json": "cb0f853b808a21297e31f9e283505e34fbc627f952fab23681ac6fbbeb63def4",
+    "G3/states/blocks/full_section/index.json": "fca90956df292942ee86a532b3091ef97a943147dac2891b17fd001c08920ff1",
+    "G3/states/b4cb3ec751eb6961665a49ba86e3abfbaf9298505681ead5e6b9272f340fe68b.npz": "b4cb3ec751eb6961665a49ba86e3abfbaf9298505681ead5e6b9272f340fe68b",
+    "G3/states/blocks/full_section/e5faed0a2f71f047bb6e26b6e63be517dec258a50729b4e133ca4f44ae4647ae.npz": "e5faed0a2f71f047bb6e26b6e63be517dec258a50729b4e133ca4f44ae4647ae",
+    "G5/progress.json": "ae5e0240bd156b425f75333f648e7a4caebdc4b224f86b3a66f452f52a1b7a16",
+    "G5/states/blocks/full_section/index.json": "ff29c18d1458afb04b5059f0c350757a014d754b997ea14d60e4b0c460b019ae",
+    "G5/states/1c19302dabe681e01075711e79f9d999de3ee49cbef4109a77810edd8b80b3bb.npz": "1c19302dabe681e01075711e79f9d999de3ee49cbef4109a77810edd8b80b3bb",
+    "G5/states/blocks/full_section/fe7e7ea1969246e90673dd8d1e13170fb00d6796553a42f81f5f60bf46b0e80f.npz": "fe7e7ea1969246e90673dd8d1e13170fb00d6796553a42f81f5f60bf46b0e80f"
+  },
+  "fold_plan": "parameters/fold_source_a30_K21_actual_native_4f20805d.json",
+  "fold_plan_sha256": "3a0929bf37b1bb1f1286219a0d57f1abe763fe93d16a2031a26211d92edb850f",
+  "material_source": "16e85148bbc79088562b46e8cd8774edd6232530279125d79c9387aa94150e48",
+  "sources": {
+    "scripts/fold_a60_original48_actual_M7_to_M9_center_4f20805d.py": "40941c095db9dba3118702dfa4dcf34aba8bd45b95328ba591ab5487bc110f3b",
+    "scripts/fold_original48_K81_M9_double_subspace_reference_4f20805d.py": "7545a12800fd3311f07cc4b70cee381b916470ef509de2e0cbe9fed4f4f8c44a",
+    "scripts/fold_actual_wall_angular_first_variation_4f20805d.py": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7",
+    "scripts/fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070",
+    "scripts/fold_true_material_phase_directions_4f20805d.py": "16e85148bbc79088562b46e8cd8774edd6232530279125d79c9387aa94150e48",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/amplitude_local_angular_order_4f20805d.py": "c8ad9a40d45d515a113aae680249d8160bef4fec19c96cbdc8febc9768c97fe4",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "scripts/fold_center_original48_material_inputs_4f20805d.py": "d5ae49f46e86e1bd0e64644bb649fb074839bc22ea73a4795b8bb5d9f39ce1c6",
+    "scripts/fold_center_original48_material_work_4f20805d.py": "770404d1d3bc14ee38526a4a2120e93602b113809ed52f65b4689195bca7417a",
+    "scripts/fold_original48_K81_M9_material_work_inputs_4f20805d.py": "4c0e9a20332b2edeb8aecd12775dda02db33c2ad6c7a6ae26924a8a0933ed26a",
+    "scripts/fold_a30_K81_M9_measured_material_work_4f20805d.py": "01b77fb68cde503f03562845b8d26f354e0da80b8597beb107e6cdcac4f7e1b7",
+    "scripts/fold_original48_M7_to_M9_deformed_border_4f20805d.py": "86c44e557ae1cd08ca20b46f7a0605d73bb5a6f75ac14fdc3d11091cc31b413a",
+    "scripts/fold_a30_actual_original48_K81_M7_to_M9_center_4f20805d.py": "31cc6bb886b031105e195b8ce939869ae24950503e00989ce59f6c96e30b022f"
+  },
+  "native_reference": {
+    "identity": "e4c0c34d87f4f6ebd6154128d273dcbff16571a1189f2624333e79b3b8b4aa40",
+    "index_sha256": "88e48408f5560972907b679a2beeb7ee5d791bd92642608389b78566c043c6cc",
+    "transfer": "actual_M7_to_M9_transfer.json",
+    "transfer_sha256": "10940f3c53c7ae2de59c68d1a54a445799ea741859c65eaa39f6f585f9f86343",
+    "matrix_sha256": "de9acf2d708faa608568190bd0b632524cc99fdb007d5eeaf0e151db443edf33"
+  },
+  "prior_material_borders": {
+    "producer": "47335814193/1/fold-a45-original48-K65-M9-center-true35-material-virtual-work/15842384294/79598e1abbe520a423eaa710909f0a3aaf857e1a71ef72554d468ffabc3b2f86",
+    "manifest_sha256": "c0bfed3021a89620a14dab22404f955c12ec28cffb1db68a175d2ac5a4a27abb",
+    "members": {
+      "material_coordinate_replay.json": "6cb41ef66aea7c7118b7546d0c1baa4401d9abc24a29dac0d91022d9e6d24309",
+      "native_material_borders/55b6986926c7a40d84b85c73198baf2ea8bfa95585284369098892fbf6ef1d33/columns.npz": "0cf7b4b3b8f75a56acf8d459f758f574bf99d12d2604ec119a98664210f77f42",
+      "native_material_borders/d3d82b601df25cf470e74d0977f72c553698bca54fd333af353375204f0c02e3/columns.npz": "54e8d48eb44bde766bbed0ce09d807d697fd68565dfb6b9ad7ffa9c80241352a"
+    }
+  }
+}
