@@ -1,0 +1,5 @@
+{
+  "error": "ValueError",
+  "message": "Different phase source frame",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_measured_force_phase_continue_4f20805d.py\", line 259, in <module>\n    try:sys.exit(run(a))\n                 ^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_measured_force_phase_continue_4f20805d.py\", line 143, in run\n    saved=json.loads(frame_file.read_bytes());check(saved['owner']==same_grid,'Different phase source frame')\n                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_F15_30deg_fine_4f20805d.py\", line 28, in check\n    raise ValueError(message)\nValueError: Different phase source frame\n"
+}
