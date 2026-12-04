@@ -1,0 +1,10 @@
+{
+  "source_script": "scripts/r938_enclose_every_material_phase_of_the_thick_helix_torus_and_the_world_displacement_needed_to_correct_its_metric.py",
+  "source_git_blob": "3429809bd52586956dc55b8d30f31edbf963b9d0",
+  "dependency_blobs": {},
+  "target_source": "https://github.com/Rogerhu12/math-research-public/blob/main/topics/visible-flex-larger-amplitude/results/R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md",
+  "target_blob": "b97115aad28c204ac49e7653dba28f74e16dcb0e",
+  "pi_panels": 32768,
+  "initial_q_cells": 64,
+  "levels": 8
+}
