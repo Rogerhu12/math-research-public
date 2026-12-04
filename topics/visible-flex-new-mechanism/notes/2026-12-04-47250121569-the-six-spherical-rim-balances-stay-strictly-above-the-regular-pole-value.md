@@ -1,0 +1,15 @@
+# All six registered finite spherical traces exceed the regular-pole balance
+
+The [six saved Cauchy interfaces](2026-12-04-47247548448-three-spherical-receiving-rims-before-the-flat-cap-guard.md) supplied the complete angular data. A regular constant-positive-curvature disk requires \(Z=1\) there. The [whole-angular balance](../results/R938-the-regular-pole-balance-at-every-potential-spherical-receiving-latitude.md) rejects all six of the specified finite interfaces at their fixed physical radii and slopes.
+
+| Continued length | Enclosure of \(Z-1\), 112 angular nodes | Enclosure of \(Z-1\), 160 angular nodes | Additional allowed uniform error in each of \(\ell,m\) |
+|---:|---:|---:|---:|
+| .39 | .01936234157750 ± 5.01e−15 | .01936234157823 ± 4.74e−15 | \(2^{-8}\) |
+| .60 | .01505064921952 ± 7.23e−15 | .01505064921952 ± 4.34e−15 | \(2^{-8}\) |
+| .80 | .01032539165302 ± 5.19e−15 | .01032539165176 ± 6.73e−15 | \(2^{-9}\) |
+
+The enclosures use the original dyadic \(P,v\). The even and odd half-turn projections of the stored nodal \(A,B\) define trigonometric polynomials on exact uniform material angles. The calculation encloses the complete functions \(\ell=1/A\) and \(m=B/A\) through signed Laurent-polynomial products and their full coefficient sums. The last column gives sufficient uniform radii even for additional unknown frequencies in the same symmetry class at the same \(P,v\). The parent Cauchy evolution has no rigorous error bound placing a true solution within those radii. Thus the exclusion is rigorous for these six precise finite traces and the stated neighborhoods. Agreement between the two resolutions remains a separate numerical observation.
+
+The northward radial balance was also read on every already saved regular prefix station. On the fine grid all three start with \(Z-1\) near .02442910953 and end with .05758362, .07310543 and .07435218. For each of the three runs the smallest sampled value occurs at the spherical receiving station. There is no sign bracket among those stations. The dominant angular contribution to the integrated change from start to last regular input comes from \(k=2\), followed by \(k=4\). The signed differences between the actual inlet-to-receiver change and its coarse radial trapezoid estimate are about −.000277, −.000528 and −.000792. These prefix readings are finite quadrature diagnostics. They supply neither a between-station sign certificate nor a derivative with respect to a proposed new metric.
+
+Run 47250121569, job 144763411497, completed with working precision 160 bits, zero old Cauchy steps and zero disk solves. Its trigger was `44bae26eb9449d6ce558d6c8d211178b703e5fe9` and its source blob was `4c888065ea5374442fbc1d7c375e4944348bfb21`. Artifact 15797622214 contains 284,395 bytes, SHA-256 `87d0fef2e343ec32a103bb44ba3cd0b72fb7dd9c3706a0e98c4816e84cf5826a`. The 15,046-byte summary has SHA-256 `85f1185a25bbf2a0ad4beacf23557acc47acc82d5305675cf1bdec41b74e06da`. The elapsed time of 776,365,627 ns includes 640,548,376 ns for the calculation.
