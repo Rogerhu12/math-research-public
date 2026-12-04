@@ -3,7 +3,7 @@
   "source_git_blob": "bbc8bb8801369be8262900e57f33aea863372c77",
   "dependency_blobs": {
     "scripts/r938_scalar_support_jets_and_periodic_curve_tools.py": "7627aac6a909ce9dfacc79514ba891974580b4e4",
-    "scripts/r938_continuous_rim_support_and_actual_height_coordinates_for_a_complete_small_core_world.py": "97ad9a697ace86d7d4f6b0169738b43e07d11867",
+    "scripts/r938_continuous_rim_support_and_actual_height_coordinates_for_a_complete_small_core_world.py": "65ddb20f3e79a45736006bab6cf3c76697fb113b",
     "scripts/r938_build_complete_cartesian_annuli_on_the_new_supported_core_with_exact_saved_open_collars.py": "7db01d77213ba460b0eee46d8811b33ffb00a6e6",
     "scripts/r938_continue_the_complete_native_shoulder_spectrum_and_evaluate_all_mixed_ruling_jets_at_original_labels.py": "6d2d42c8b64e3a0f5d1b3e8f4eee6313b99aefc4",
     "scripts/r938_develop_the_physical_short_negative_taper_and_continue_its_actual_normal_rulings_across_a_flat_metric.py": "7d709bd9377466177f2bd040ea11ed368b35b911"
@@ -51,7 +51,7 @@
   "physical_length": 1.05,
   "flat_distance": 0.008,
   "right_curve_angles": 8192,
-  "coarse_circle_angles": 1024,
+  "coarse_circle_angles": 16384,
   "new_supports": [
     {
       "cross_width": 0.004,
@@ -60,21 +60,21 @@
   ],
   "new_layouts": [
     [
-      43,
-      127,
-      0.381
+      59,
+      173,
+      0.437
     ],
     [
-      67,
-      193,
-      0.659
+      83,
+      257,
+      0.683
     ]
   ],
   "independent_boundary_angles": 97,
-  "ball_radial": 23,
-  "ball_angles": 67,
+  "ball_radial": 29,
+  "ball_angles": 71,
   "core_ball_stride": 5,
   "left_ball_stride": 97,
   "ball_batch": 96,
-  "new_scope": "A new continuous contracted-curve support on the actual restored small-core rims, using a compact smooth maximum and the true physical height coordinate. The circle functions are periodic quintic interpolants of full saved physical points; independent native hard jets explicitly measure finite transfer errors. Global branch uniqueness and original radial jets remain unresolved. No previous softmax worlds, radial-moment worlds, clocks, or shoulder developments repeat."
+  "new_scope": "After the failed first height read and the new branch diagnostic, use dense-seeded derivative brackets for strict local maxima. Evaluate entirely new complete world layouts. The 268419072-pair self-support table and all 4626 diagnostic sites are already paid and are not repeated. Original radial jets and continuous global branch proof remain open."
 }
