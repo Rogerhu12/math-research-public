@@ -161,3 +161,42 @@ $$
 Every height strictly between this upper bound and $H_{\rm pref}(0)$ is attained by (8). Translation of the true receiving cap to this height gives $c_*=0$, with both full end frames and the fixed metric retained. The additional torsion and curvature can still be large. For a broad transition one can choose $d=\chi/[P^2\langle|N_u|^2\rangle]$ with a smooth end-flat $0\le\chi\le1$. Among functions with the two required integrals, $f$ minimizes $\int f^2/d$ with value $1/V$ by weighted Cauchy–Schwarz. This controls the worst squared cost of the added $P\alpha f(N_u\cdot e)$ term in the scalar curl. The rotation also changes the other terms, which require a new complete field evaluation.
 
 For the unchanged, untilted small core centered at $H=1.14$ the [registered small-core height estimate](R938-a-continuous-set-of-tilted-and-shifted-true-polar-donors-retains-all-hard-piece-normal-balls.md) gives $H-(X_R)_z<.226$, and the initial shoulder has $|(X_L)_z|\le.24$ by its actual meridian length. Hence $H_{\rm off}<.466$. The [first saved finite normal/frame](https://github.com/Rogerhu12/math-research-public/actions/runs/47301215597) returned preferred height $1.7687309681$. With this value, the vertical bracket reaches $1.14$ whenever $L_{\rm out}<.98836$, within the total meridian length $1.44542$. The literal finite chart has small horizontal quadrature defects, which must be read against the allowed horizontal pole disk. Applying the numerical bracket to a different or exact field requires its own preferred-height value or enclosure. This construction addresses the mean displacement; the angular curl, induced metric and normal balls remain properties of the new physical position.
+
+## A convex update of the complete angular density with a normal-derivative budget
+
+Fix a physical bound $B>0$, the prescribed $P,t$, and the longitude chart in (3). Write in ordered coordinates $(\Theta,y)$
+$$
+ D=\begin{pmatrix}j&u_y|_\Theta\\0&1\end{pmatrix},\qquad
+ h=\begin{pmatrix}Z_\Theta\\ t_y j\end{pmatrix},\qquad e_1=(1,0)^t.
+$$
+Here $D$ pulls back the flat material differentials and $h=dZ$ in the same two coordinates. For $j>0$, $|Z|<1$ the exact inequality $\|dN\|_{g\to{\rm round}}\le B$ is
+$$
+ (BP)^2 D^t D\succeq(1-Z^2)e_1e_1^t+\frac{h h^t}{1-Z^2}.                \tag{9}
+$$
+This uses the elementary round-sphere metric $(1-Z^2)d\Theta^2+dZ^2/(1-Z^2)$. All quantities $D,Z,h$ are affine in the actual controls (3). Choose a fixed reference $D_0,Z_0$, evaluated at the same longitude and radial label, and put
+$$
+ L=(BP)^2(D_0^tD+D^t D_0-D_0^tD_0)
+          -(1+Z_0^2-2Z_0Z)e_1e_1^t .
+$$
+A sufficient condition for (9) is the single affine matrix constraint
+$$
+ \begin{pmatrix}
+ L & h & 0\\
+ h^t & 1 & Z\\
+ 0 & Z & 1
+ \end{pmatrix}\succeq0 .                                                   \tag{10}
+$$
+The block sizes are $2,1,1$. The last two rows have a positive definite diagonal block since $|Z|<1$. After its Schur complement, the left side minus the right side of (9) equals the remaining left side of (10) plus
+$$
+ (BP)^2(D-D_0)^t(D-D_0)+(Z-Z_0)^2e_1e_1^t .
+$$
+Thus (10) has exactly the same margin and first variation at the reference. It controls every material direction at each positive, negative or zero curvature point without dividing by $t_y$. On any finite grid an eigenvector of a failed (10) supplies an affine violated row in the original controls. Recomputing the actual whole field after each accepted step also permits refreshing the reference. A finite sampling or a failed inner constraint does not exclude other fields. A verified all-point (10) does give $\|B_U\|_{\rm op}\le B$ in (6). Reaching the same bound for the actual position still uses the curl error and its two derived columns in (5)–(7).
+
+There is a scalar version for choosing the local inverse angular velocity after selecting $Z,j$. Let $\nu=N_u$, $g_1=|\nu|>0$, and $\eta=(t_yj/\sqrt{1-Z^2})e_Z$, so $N_y=\eta-v\nu$ with $v=u_y|_\Theta$. Then (9) is equivalent to
+$$
+ g_1\le BP,\quad |t_y|\le BP\,g_1,\quad
+ g_1^2\left(v-\frac{\eta\cdot\nu}{g_1^2}\right)^2
+ \le\big[(BP)^2-g_1^2\big]
+      \left[1-\frac{t_y^2}{(BP)^2g_1^2}\right] .                          \tag{11}
+$$
+Indeed $|\nu\times\eta|=|t_y|$; expand the determinant and the diagonal requirements in the basis along $\nu$ and perpendicular to it. At the same station $F\cdot N/P=\nu\cdot T_1-\eta\cdot e+v\,\nu\cdot e$. The common scalar $v$ therefore has an explicit interval from (11) and an affine cost for the curl. The global control (3) enforces integrability of the selected radial and angular derivatives and the complete hard ends. Independent choices of $v$ at stations do not supply such a control by themselves.
