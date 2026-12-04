@@ -1,0 +1,94 @@
+{
+  "parent": {
+    "run": "47304670579",
+    "case": "contact-H080-soft-270-pressure36-actual-G5-512-to-1024",
+    "source_sha": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+    "receipt_path": "results/runs/47304670579/extension-1-contact-H080-soft-270-pressure36-actual-G5-512-to-1024/run.json",
+    "receipt_sha256": "111d0758e0403850d76ffa6b76231cce4eb50952b4178db2def9320026bf5394",
+    "artifact_id": 15831412907,
+    "zip_bytes": 212370,
+    "zip_sha256": "b87f23c4db5c75a9b0fe7049fae9b637044fc6a3686ba70c5d643e283f9bc568",
+    "producer_plan": "parameters/contact_H080_soft_pressure36_same_field_512_1024_4f20805d.json",
+    "producer_plan_sha256": "2775d2222e7cffb6be481c86a93b1da53b363c18f5b7f0826d9137e525341c95",
+    "producer_sha256": "941abba6cd45a7cde275ca28f0a7fd61fd3e64c902e99839258dadc6c9a6c64a",
+    "producer_solver_step": "success",
+    "endpoint": "states/847f559da82843f6fcedaa8299d457174533e7ee74bd644a68156e3c4b594be9.npz",
+    "endpoint_sha256": "847f559da82843f6fcedaa8299d457174533e7ee74bd644a68156e3c4b594be9",
+    "x_sha256": "c272b36fe839290131dcb442c868210f7fed58cfe2c28a014b99a653a91c0216",
+    "d_sha256": "47f47168092d8c9f1afe4f2e38b22ebfea474cd93f9258d8bbe2c550aca0a015",
+    "source_inf": 6.547255724242973e-06,
+    "readback_inf": 0.00027649888676337743,
+    "readback_raw_sha256": "5053e29107a2c974318bf54a4419061d13cc4e254b6352a5ab0ed900068f5212",
+    "control_reg": {
+      "h_mm": 0.8,
+      "index": 54,
+      "theta_deg": 270,
+      "direction": "increasing"
+    },
+    "effective_classification": "resolved_positive_at_measured_two_spring_same_field_probes",
+    "members": {
+      "angular_summary.json": "2575c1950e2bcd07aef9ed0e3057b9fd2f7e03b9fafeee650e0a8244808bc20b",
+      "progress.json": "d758662f70135cd1ad4df8169421beff849a3744411cc94546d49e4d226dfe00",
+      "initial1024.json": "8ee13f0598825542dddf932a959da8c83b5e4017c538833380482187bb6f1133",
+      "indentation1024.json": "2112ed0bd9b8af5eea63b7c7b8310dbe88894afd27003fdb324aea968aeadff4",
+      "spectrum1024.json": "9e2530b242d367dddd0264722db8998f00bc5daa19e73cd0d17b1c76c2c9c26d"
+    }
+  },
+  "producer_sha256": "c06f583a295f0dadbad955481b6ae49c1f58f3ecb0f40f1a1d4a65a5118f3fc2",
+  "plan_sha256": "df8b7d6808e2eddd39236d168013154261a34b68d7f6b09e6623dcf4b89f4391",
+  "stage": "measured 1024 field and unchanged true reference",
+  "previous_spectrum": {
+    "dimension": 2999,
+    "classification": "inconclusive_active_set_switch_at_probe",
+    "active_side_lowest": 0.0021082354843791587,
+    "projected_inf": 6.547255724242973e-06,
+    "tolerance": 0.0002
+  },
+  "old": {
+    "membrane_J": 0.004062505229503763,
+    "bending_J": 0.08702911172582391,
+    "shell_J": 0.09109161695532768,
+    "min_area_ratio": 0.9988505953024799,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0017829844178656054,
+      "middle_max": 0.001597100374116878,
+      "exterior_min": -0.014146664848707885,
+      "exterior_max": 0.005896831308661805,
+      "interior_min": -0.005604004371369759,
+      "interior_max": 0.013119226525399093
+    },
+    "source_rule": "g5t1024",
+    "x_sha256": "c272b36fe839290131dcb442c868210f7fed58cfe2c28a014b99a653a91c0216",
+    "d_sha256": "47f47168092d8c9f1afe4f2e38b22ebfea474cd93f9258d8bbe2c550aca0a015",
+    "total_potential_J": 0.18450118377045874,
+    "contact_J": 0.0002830185873903827,
+    "finger_J": 0.09312654822774068,
+    "drive_torque_Nm": -6.27298213373706e-15,
+    "upper_drive_torque_Nm": -6.27298213373706e-15,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      9.650216297708832,
+      9.650216297706535
+    ],
+    "finger_travel_mm": [
+      9.650209750453108,
+      9.650209750453152
+    ],
+    "finger_area_mm2": [
+      3.453681524726202,
+      3.453681524726202
+    ],
+    "C_over_C0": 0.08895654277462375,
+    "projected_C_mm": 0.7985878839032665,
+    "projected_S_mm": 1.78986642018216e-14,
+    "amplitude_ratio": 0.08895654277462375,
+    "projected_inf": 6.547255724242973e-06,
+    "projected_l2": 1.1790911454716996e-05,
+    "constraint_residual": 1.1102230246251565e-16,
+    "operator_identity": "1bd9c86d9b8f95e79802cbc332bab4cc2441d75102cc7bc9d42a1f72b467d1b9",
+    "upper_pose_min_correlation": 0.9998603807284949,
+    "lower_yaw_correlation": 1.0000439879227316,
+    "proper_pose": true
+  },
+  "old_full_gradient_replay_inf": 7.37257477290143e-18
+}

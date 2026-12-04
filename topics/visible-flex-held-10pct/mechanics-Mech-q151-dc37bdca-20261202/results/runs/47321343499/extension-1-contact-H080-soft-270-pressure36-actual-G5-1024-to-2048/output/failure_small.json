@@ -1,0 +1,5 @@
+{
+  "error": "ValueError",
+  "message": "Different retained physical 2997 shell columns",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_pressure36_actual_source_2048_4f20805d.py\", line 228, in <module>\n    try:sys.exit(run(a))\n                 ^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_pressure36_actual_source_2048_4f20805d.py\", line 114, in run\n    check(raw(W)==m['source_contract']['physical_W'],'Different retained physical 2997 shell columns')\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_F15_30deg_fine_4f20805d.py\", line 28, in check\n    raise ValueError(message)\nValueError: Different retained physical 2997 shell columns\n"
+}
