@@ -25,7 +25,7 @@ native40：47090535734/job144910248772，公先08:04:44、私08:04:52、公再08
 2姿基准+16新力幅；**6次LP/30幅只有4不同方向/20不同幅**，收.6/.3/.04，后同输入重复两LP/10幅为实现错，已主741833b7/blob521a21f8修成拒后即退，不重跑本轮。全六迹信赖缩放，首导FD<4.23e−10。
 双heldg误.695147/.695104、κ7.32461/6.60297、R1.25279；r≈.921实际K−10.724/目标+3.317。芯6迹0、肩<7.11e−16。9454点/89368662有序对D下2.463701、法半径.16383593，故实际不合。art15820703337/15304008/af462d5d9062，summary164391/a873b3f2dd3a；外56434755326含56022520128ns。
 直接恢复force0 **1070783/5c6a5e5cf73948f9908f182e9f48ab53590856eab0820be3b154e18cc997f3f7** +末control **303/8db1d4ad61eb414920410ba03e1eb9e16da7eab2bc3ed621d372282e041a9c92**；helde792231d/b5b264ef。这些是计算场，不冒最终5MBmesh。
-下一根付真肩P/v/p_ss区间到59903全径q/j的有向迁移；原30LP/8斜线不重。新[有界法向源+全高模](results/R938-a-bounded-normal-source-matches-the-two-hard-rim-moments-and-restores-the-full-angular-tail.md)4934924e/9d1d051f给150矩凸对偶，根待读后接实际源；避免clip后校矩再越界。
+[真q迁移47296884484](results/R938-the-true-shoulder-jet-preserves-the-complete-reciprocal-lapse-curvature-and-latitude-gates.md)69/69全径有理格通过：δK<7.043e−8、上式余>9.671e−7；只换真C5..7而保原q/j控，属新真g定义，未转Cartesian肩。art15822556878/232466/dbd330ed56c6，外799082762含685536933ns；初47296495500 jobs0/0科学已修。原30LP/8斜线不重。新[有界法向源+全高模](results/R938-a-bounded-normal-source-matches-the-two-hard-rim-moments-and-restores-the-full-angular-tail.md)4934924e/9d1d051f给150矩凸对偶，根待读后接实际源；避免clip后校矩再越界。
 
 ## B. 主轴：62777完整姿态与新真口必要门
 
