@@ -72,6 +72,30 @@ class WholeCut(root.Full):
     def ends(self,u):return self.portbody.ends(u)
 
 
+class PreliminaryCut(WholeCut):
+    """The same two registered rims in their original quarter coordinate."""
+    def position(self,s,u):
+        uv=u%(2*np.pi);Q=np.pi/2;g=np.minimum((uv/Q).astype(int),3)
+        r=np.where(g%2==0,uv-g*Q,(g+1)*Q-uv);t=np.clip(r/Q,0.,1.)
+        flip=np.stack((np.where((g==0)|(g==3),1,-1),np.where(g<2,1,-1),np.ones_like(g)),axis=-1)
+        sign=np.where(g%2==0,1,-1)
+        native=self.ends(uv);projected=self.model.ends(r)
+        dif=[a-b*flip[None,None]*np.array([sign**j for j in range(3)])[None,:,:,None]
+             for a,b in zip(native,projected,strict=True)]
+        self.parity=np.max([np.max(np.linalg.norm(row,axis=-1),axis=-1) for row in dif],axis=0)
+        ans=[];ports=self.model.rims(t)
+        for x in s:
+            C,D,_,_=self.model.fields(float(x),t,self.width,self.bulge,ports)
+            native=C+D
+            W=np.stack([native[i,j]*flip*((sign/Q)**j)[:,None] for i,j in root.prior.parent.orders])
+            for side,delta in enumerate(dif):
+                if abs(x-side*self.f.L)>=self.op['port_width']:continue
+                for k,(i,j) in enumerate(root.prior.parent.orders):
+                    for b in range(3):W[k]+=root.proto.radial_card(x,self.f.L,side,self.op['port_width'],b)[i]*delta[b,j]
+            ans.append(W)
+        return np.stack(ans,axis=1)
+
+
 def layout(full,control,op,spec,donor,knots=False):
     nr,na,dr,du=spec;L=full.model.L
     u=np.unique(np.r_[np.arange(4)*np.pi/2,2*np.pi*(np.arange(na)+du)/na])
@@ -87,12 +111,12 @@ def layout(full,control,op,spec,donor,knots=False):
     if np.max(seams)>5e-7:raise ValueError('Complete physical six-trace seam changed')
     g=real.FixedMaterial(s,u,p,W,control,donor,full.f.height)
     rep=dict(seams=seams,station_count=len(s),angle_count=len(u),mirror_radius_evaluation_error=p_error,
-        minimum_center_margin=float(min(x['center_margin'] for x in full.reports)),
+        full_projection_nine_error=full.parity.tolist(),arclength_registered=bool(full.reports))
+    if full.reports:rep.update(minimum_center_margin=float(min(x['center_margin'] for x in full.reports)),
         root_amplitudes=[float(min(x['root'] for x in full.reports)),float(max(x['root'] for x in full.reports))],
         minimum_length_derivative=float(min(x['root_derivative'] for x in full.reports)),
         minimum_positive_parameter_speed=float(min(x['material_positive_lower'] for x in full.invs)),
-        true_to_spline_speed_relative=float(max(x['physical_to_interpolated_speed_error'] for x in full.invs)),
-        full_projection_nine_error=full.parity.tolist())
+        true_to_spline_speed_relative=float(max(x['physical_to_interpolated_speed_error'] for x in full.invs)))
     return g,rep
 
 
@@ -158,9 +182,11 @@ def main():
             finite_axis_trace=curves.trace_read,raw_hard_corner_identity_error=curves.port_identity_error,
             two_axes_to_raw_rim_transverse_reconciliation=curves.angle_endpoint_error)
         save();best=None
-        def whole(pair):
-            return WholeCut(parents,curves,pair,op['register_order'],op,(lower,upper))
-        for pair in op['raw_length_rays']:
+        def whole(spec):
+            kind,width,bulge=spec
+            cls=WholeCut if kind=='registered' else PreliminaryCut
+            return cls(parents,curves,(width,bulge),op['register_order'],op,(lower,upper))
+        for pair in op['seed_charts']:
             try:
                 work,read=layout(whole(pair),control,op,op['work'],short)
                 check,read2=layout(whole(pair),control,op,op['selection'],short)
@@ -170,7 +196,7 @@ def main():
             except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:rec=dict(ray=pair,failed=repr(e))
             doc['seeds'].append(rec);save()
         if best is None:
-            doc['status']='no_regular_two_grid_length_seed';save();return
+            doc['status']='no_regular_seed_on_both_layouts';save();return
         old,pair,work,check=best;doc['fixed_length_ray']=pair;z=zero.copy()
         for tr in op['physical_trusts']:
             d,entry=real.direction(work,z,op,rad,tr);entry.update(center=z.tolist(),direction=None if d is None else d.tolist(),trial=[],accepted=0)
@@ -187,7 +213,7 @@ def main():
                 save()
             old,z,entry['accepted']=selected
             entry['selected']=z.tolist();entry['merit']=float(old)
-            write_npz('last-complete-world-controls.npz',control=z,ray=pair,length=L,height=H);save()
+            write_npz('last-complete-world-controls.npz',control=z,chart=pair[0],ray=pair[1:],length=L,height=H);save()
         for i,spec in enumerate(op['held']):
             held,read=layout(whole(pair),control,op,spec,donors,True)
             rec,_,W=held.inspect(z,rad,False,op)
@@ -198,7 +224,7 @@ def main():
             dat=write_npz(name,s=held.s,u=held.u,p=held.p,six=W,control=z,ray=pair,length=L,height=H)
             doc['held'].append(dict(registered=read,physical=rec,archive=dat));save()
         doc.update(status='complete_two_independent_world_reads',
-            scope='The fixed finite arclength map supplies a C2 donor. The added functions are positions in the original fixed material labels. Every reported first and second derivative is from that same resulting map. The chosen signed normal balls and all spectral readings are finite tests; no continuous reach bound is inferred.');save()
+            scope='The selected complete marked map is evaluated with one fixed chart and both actual hard rims. The added functions are positions in the original fixed material labels. Every reported first and second derivative is from that same resulting map. The chosen signed normal balls and all spectral readings are finite tests; no continuous reach bound is inferred.');save()
     except Exception as e:
         doc.update(status='failed',error=repr(e),traceback=traceback.format_exc());save();raise
 
