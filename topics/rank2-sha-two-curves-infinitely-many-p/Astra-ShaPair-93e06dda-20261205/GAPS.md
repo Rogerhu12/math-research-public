@@ -67,3 +67,5 @@ $\sup_{q\ {\rm good},\ q\equiv3\pmod4}\omega(\operatorname{ord}C_q)=\infty,$
 [R11](results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md)构造同一Gaussian点上的固定真实曲线$C_L$，证明两个实际范数的精确方向商，并将#86 R12/R14的移动分母转成真$V_{Q,L}$的$v_P=-2m[F:\mathbf Q]$；原$V_{Q,0}$在同批$P$处反而为单位。因此现已得到真实特征零值的高度与固定域Kummer独立。它仍容许每个值在自己的$Q$处原乘积完全相消。选择另一个素数$R$检测这些Kummer类，还必须证明与原$QR$模数的二次混合坐标的实际比较；原有单素Hecke投影会丢掉该混合坐标，不能直接倒用。
 
 [R12](results/R12-off-diagonal-kummer-readings-of-two-actual-cm-norms.md)给出实际排除：两个固定曲线范数在自己的$Q$处有相同剩余，但其商在新$P$处分歧，故每个兼容有理阿贝尔$R$进程中外部Kummer读数以相对密度$1-1/p$不同。任何给两方向同一非零标量及只依共同对角数据的平移之原混合坐标身份均不成立。R31的反圆分两轴$(\nu,\nu^{-1})$与有理Dirichlet的$(\nu,\nu)$是不同局部型；这并不排除另有实际导数比较或方向敏感修正。
+
+R13将#85 R7的已登记反例扩展到固定真实CM范数及任意有限多行：外部读数可以任意指定，原两色混合坐标仍全零。因此无修正外部Kummer证书不足。继续真正原对象：#52 R28的$W_p$在双失败时$v_p(W_p)\ge4$；所缺为无限多个惰$p$的$v_p(W_p)\le3$，既有非零与取消上界不构成此估值下界的反面。

@@ -23,3 +23,5 @@
 - **R11（已证明，中间结果）**：[固定新曲线上的CM范数与精确移动分母](results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md)。由两个实际固定标记构造$L=(5,5,13)$曲线，逐全Hecke相位证明原剩余不变；两实际范数之商等于明确的方向乘积之商。#86既有素数对给真实$v_P=-2m[F:\mathbf Q]$、分母高度下界和固定域Kummer独立，原旧曲线同处估值为0。没有原自身$Q$处完整乘积非零。
 
 - **R12（已证明，排除错误比较）**：[两实际CM范数的异素数Kummer差异](results/R12-off-diagonal-kummer-readings-of-two-actual-cm-norms.md)。对角原剩余相同的两固定曲线值，其外部读数在任意兼容有理阿贝尔进程上以精确密度$1-1/p$不同。排除给两方向同一标量、同一共同数据平移的混合系数身份；另核局部角色类型、原Hecke投影和球双范数的准确范围。
+
+- **R13（已证明，中间结果）**：[R13](results/R13-nonzero-cm-kummer-symbols-with-zero-original-mixed-coefficients.md)把#85 R7已证的异素数反例落实到固定$C_L$上的实际CM范数：任意有限多行可同时指定全部Kummer读数，而两原曲线各行的真实二次混合系数皆为零。通常Selmer的两变量计算直接引用先行结果，不重复登记；没有原跨$p$非零。
