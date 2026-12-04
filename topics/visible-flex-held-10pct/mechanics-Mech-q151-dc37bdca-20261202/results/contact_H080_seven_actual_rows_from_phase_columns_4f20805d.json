@@ -1,0 +1,30 @@
+{
+  "parent_bulk_run": "47309669649",
+  "parent_bulk_zip_sha256": "b18be2b4a91ec74ee0bc8a7843198dd7b6972e9920beffce8b5abbe7ab27950a",
+  "parent_phase_run": "47320763566",
+  "parent_phase_zip_sha256": "9c001870062ffac807cc519b91c83aacdd2053c8a93f856b4cd9e7fdd6e701d1",
+  "original_A_sha256": "a355886c6f10f16f61266d00f1fa32afdb1c0de7f14acbd8829e1ce44835e974",
+  "reconstructed_A_sha256": "c9166751be99797803452fff112aa7e695e7f2e6fadbc409c04d7bb93ce0e819",
+  "original_grid": {
+    "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+    "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+    "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+    "y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+  },
+  "current_grid": {
+    "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+    "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+    "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+    "y0": "ff714c32663aa5316040a72c3895ad474207862c56c9dee69f79d29407317baa"
+  },
+  "grid_keys_with_difference": [
+    "y0"
+  ],
+  "changed_phase_native_columns": 12,
+  "independent_phase_rank": 12,
+  "retained_row_error": 1.3311123986728654e-15,
+  "phase_row_error": 5.677425399685112e-16,
+  "projected_phase_row_inf": 1.822024975234391e-15
+}
