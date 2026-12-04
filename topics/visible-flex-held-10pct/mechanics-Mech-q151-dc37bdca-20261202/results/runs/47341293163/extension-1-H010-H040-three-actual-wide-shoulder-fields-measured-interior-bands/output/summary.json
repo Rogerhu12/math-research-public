@@ -1,0 +1,72 @@
+{
+  "G3_states": {
+    "H150_h010-a90-i00": {
+      "field": {
+        "iteration": 58,
+        "member": "points/H150_h010-a90-i00/states/9e7c8f939bae54831df07b08e5e2c5d61d308501ad881fb99678965789f58432.npz",
+        "npz_sha256": "afd34eb63963493229437d3f229346d76137c939b9ded16ce0c299033b96cf66",
+        "x_sha256": "9e7c8f939bae54831df07b08e5e2c5d61d308501ad881fb99678965789f58432"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h010-zero90": {
+      "field": {
+        "iteration": 38,
+        "member": "points/H150_h010-zero90/states/4a6245adf756d353436745b62823f72188a33e48e3949cd4d9579acd60393b29.npz",
+        "npz_sha256": "4642824467b27461a95fff8e3bce9a53c1511a5d6c8dc5b9b8c09ae6d051771f",
+        "x_sha256": "4a6245adf756d353436745b62823f72188a33e48e3949cd4d9579acd60393b29"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h040-a90-i00": {
+      "field": {
+        "iteration": 42,
+        "member": "points/H150_h040-a90-i00/states/0a9ba894bfa5b68611c3452cd79fcaf559af79ef905447a4e26021e06c261d44.npz",
+        "npz_sha256": "706cf7fa52fd832a9d18ebac997071d7d91ea6876f3afc6693730b0bd0357006",
+        "x_sha256": "0a9ba894bfa5b68611c3452cd79fcaf559af79ef905447a4e26021e06c261d44"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    }
+  },
+  "all_requested_returned": true,
+  "contract": "3048233a5e83166f793b559eeedebaf4c2755545bc15f4c1b64d0aa3020a692b",
+  "final": {
+    "H150_h010-a90-i00": {
+      "field": {
+        "iteration": 58,
+        "member": "points/H150_h010-a90-i00/states/9e7c8f939bae54831df07b08e5e2c5d61d308501ad881fb99678965789f58432.npz",
+        "npz_sha256": "afd34eb63963493229437d3f229346d76137c939b9ded16ce0c299033b96cf66",
+        "x_sha256": "9e7c8f939bae54831df07b08e5e2c5d61d308501ad881fb99678965789f58432"
+      },
+      "result": "points/H150_h010-a90-i00/result.json",
+      "sha256": "ab6f2451def6450182fc896122b7910997d17d7c2e47c14fdc13976542417d4c",
+      "source_stationarity": true
+    },
+    "H150_h010-zero90": {
+      "field": {
+        "iteration": 38,
+        "member": "points/H150_h010-zero90/states/4a6245adf756d353436745b62823f72188a33e48e3949cd4d9579acd60393b29.npz",
+        "npz_sha256": "4642824467b27461a95fff8e3bce9a53c1511a5d6c8dc5b9b8c09ae6d051771f",
+        "x_sha256": "4a6245adf756d353436745b62823f72188a33e48e3949cd4d9579acd60393b29"
+      },
+      "result": "points/H150_h010-zero90/result.json",
+      "sha256": "e4ab93c127e3a9623dcd08c3c800b5d4ab8be3e64a490ddf103b28e139ef5c4e",
+      "source_stationarity": true
+    },
+    "H150_h040-a90-i00": {
+      "field": {
+        "iteration": 42,
+        "member": "points/H150_h040-a90-i00/states/0a9ba894bfa5b68611c3452cd79fcaf559af79ef905447a4e26021e06c261d44.npz",
+        "npz_sha256": "706cf7fa52fd832a9d18ebac997071d7d91ea6876f3afc6693730b0bd0357006",
+        "x_sha256": "0a9ba894bfa5b68611c3452cd79fcaf559af79ef905447a4e26021e06c261d44"
+      },
+      "result": "points/H150_h040-a90-i00/result.json",
+      "sha256": "6527e99ae996e7113e7bbf8c09f74233830dcb4671fa155a47a1f0ffa31147d9",
+      "source_stationarity": true
+    }
+  },
+  "original_source_count": 3
+}
