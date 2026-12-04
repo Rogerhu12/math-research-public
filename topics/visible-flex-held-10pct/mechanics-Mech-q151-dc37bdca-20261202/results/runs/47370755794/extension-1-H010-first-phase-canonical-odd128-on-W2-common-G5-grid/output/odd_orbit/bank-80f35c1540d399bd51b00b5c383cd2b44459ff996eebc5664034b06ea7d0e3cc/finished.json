@@ -1,0 +1,44 @@
+{
+  "observables": {
+    "energy_J": 7.940530214283203e-06,
+    "membrane_J": 6.980335683596248e-08,
+    "bending_J": 7.870726857447241e-06,
+    "min_area_ratio": 0.9999847034661292,
+    "mid_abs": 3.270488096219121e-05,
+    "exterior_abs": 0.00019129371525640146,
+    "interior_abs": 0.00017825386466156646,
+    "surface_abs": 0.00019129371525640146
+  },
+  "block_receipt": {
+    "contract_sha256": "ac9abe1c595a5d824e0c9f275a2a98d9e0d3ef2332f6f00419adaa8943dfe02c",
+    "resumed_blocks": 0,
+    "completed_blocks": 556,
+    "index_sha256": "bb1b55031a227459237c3f6b223ae0eb267fe2a8274906f4a094c74c72e8883b",
+    "physical_field_sha256": "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+    "source_identity": {
+      "parameter_sha256": "cd23e590cc6554b1411a86f21b61332aaf90004846274608dca8eb54301fd455",
+      "point": "72f2bf2e970419fa34c396fdaeee0d63a15d00dd82ca73321ebc5542bc6dfab3",
+      "x": "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+      "original_force": "9e1f61585b02a8a57e33df2106bf98d0ac3920026a8bfb450d472e54b3202178",
+      "producer": "47280244657/1/H010-exact-runtime-canonical-F5-actual-history-step5/15833809872/1cae6d4a4a3ae76d50637ed6be95932d9b81c04f9fea2596888a38cd47736a09",
+      "h_mm": 0.1,
+      "control": {
+        "degree": 5.0,
+        "target_mm": null
+      },
+      "registration": [
+        0.0027717919587358225,
+        0.0027717919587358225
+      ]
+    },
+    "dimension": 3009,
+    "operator_energy_minus_positive_components_J": -1.6940658945086007e-21,
+    "index": "odd_orbit/bank-80f35c1540d399bd51b00b5c383cd2b44459ff996eebc5664034b06ea7d0e3cc/states/blocks/angular_half_first_variation/index.json",
+    "original_u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "odd_u_sha256": "55ee30ef3a857422d1a9e911c0a0ca4266c88837692e40943f5a06a1b5db88c3",
+    "paired_256_u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+    "angular_weight_per_half": 0.04908738521234052,
+    "numerical_force_sha256": "9f3f0b540c6252152c0b52bdfac691afb38e61b9307e54662f5a25bfc0551570",
+    "numerical_bending_force_sha256": null
+  }
+}
