@@ -2,7 +2,7 @@
 
 ## 两固定球极的新整体输入
 
-[474497 完整回执](notes/2026-12-04-47449710055-two-fixed-polar-metrics-survive-the-full-sphere-motion-while-the-common-metric-error-remains-large.md)保存了全部时间的同一材料球面，角度参数 $1\leq\Theta\leq4.4$。两真圆极帽小邻域各自保持同一固有度量，原始实物另付同两极内距与面积、相同的总正高斯曲率和不消失的十六个反弯。三个全形方向的两个小幅在两独立真图上仍有 $.69591/.69631$ 度量误差；原外圈物料经线长 $S+2A\Theta$ 随时间真实改变。原母体连续法管与修改后有限网双球分属不同证据，尚无共同 $g$ 的收敛证明。
+[474497 完整回执](notes/2026-12-04-47449710055-two-fixed-polar-metrics-survive-the-full-sphere-motion-while-the-common-metric-error-remains-large.md)保存了全部时间的同一材料球面，角度参数 $1\leq\Theta\leq4.4$。两真圆极帽小邻域各自保持同一固有度量，原始实物另付同两极内距与面积、相同的总正高斯曲率和不消失的十六个反弯。三个全形方向的两个小幅在两独立真图上仍有 $.69591/.69631$ 度量误差；原外圈物料经线长 $S+2A\Theta$ 随时间真实改变。[474506 有向全转角证明](results/R938-a-closed-bent-sphere-preserves-two-polar-metrics-area-and-the-complete-minimizing-pole-distance-through-a-thick-large-motion.md)对原始未修改母体给出严格 reach $\geq.68$、$D<6.64843$、同一末相 $\delta_{\rm mat}>2.17958$ 及 $\delta_E>.56946$。修改后的有限网双球仅涉及所选候选；全物料度量仍是整体缺口。
 
 ## 完整对象，2026-12-04 23:56 UTC
 
