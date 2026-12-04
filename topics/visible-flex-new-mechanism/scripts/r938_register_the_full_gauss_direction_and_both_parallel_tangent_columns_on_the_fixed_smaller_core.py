@@ -2,6 +2,7 @@
 import hashlib
 import json
 from pathlib import Path
+from scipy.optimize import brentq
 import sys
 import time
 import traceback
@@ -35,12 +36,28 @@ def inspect_ends(F,X,u):
     return ans
 
 
+def radial_samples(F,n):
+    # Resolve sign-changing crossings, including revisits to a narrow density layer.
+    nodes=F.C.knots
+    sampled=np.unique(np.concatenate([np.linspace(a,b,33) for a,b in zip(nodes[:-1],nodes[1:])]))
+    t=F.g.geometry(sampled)[1];cuts=np.r_[-1,F.height.stop]
+    levels=np.unique(np.r_[cuts,np.concatenate([a+(b-a)*np.array([.1,.5,.9]) for a,b in zip(cuts[:-1],cuts[1:])])])
+    roots=[]
+    for q in levels:
+        for i in np.flatnonzero((t[:-1]-q)*(t[1:]-q)<0):
+            roots.append(brentq(lambda r:F.g.geometry(np.array([r]))[1][0]-q,sampled[i],sampled[i+1],xtol=5e-15))
+    radial=np.unique(np.r_[nodes,roots,.922])
+    tail=2.**-np.arange(2,24)
+    yy=np.sort(np.r_[np.linspace(0,F.T,n),F.C.coordinate(radial),F.T*tail,F.T*(1-tail)])
+    return yy[np.r_[True,np.diff(yy)>1e-13]]
+
+
 def report(F,y,u):
     V=F.evaluate(y[:,None],u[None,:]);p=F.radial(y)[1]
     dN=np.stack((V['N_u'],V['N_y']),axis=-1)/p[:,None,None,None]
     ds=np.linalg.svd(dN,compute_uv=False)[...,0];C=norm(V['curl'])
     frame=np.stack((V['e'],V['T'],V['N']),axis=-1);i,j=np.unravel_index(np.argmax(C),C.shape)
-    deltay=np.gradient(y);weights=p*p*deltay;area=TAU*sum(weights)
+    deltay=np.gradient(y);deltay[[0,-1]]*=.5;weights=p*p*deltay;area=TAU*sum(weights)
     return V,dict(shape=list(C.shape),maximum_curl=float(C[i,j]),curl_rms=float(np.sqrt(np.average(np.mean(C**2,axis=1),weights=weights))),
         intrinsic_torsion_peak=float(max(np.max(C/p[:,None]**2,axis=1))),largest_curl_site=[float(y[i]),float(u[j])],
         angular_density_range=[float(V['j'].min()),float(V['j'].max())],height_range=[float(V['height'].min()),float(V['height'].max())],
@@ -94,6 +111,11 @@ def main():
         max_angles=op['levels'][-1][0];angles=TAU*np.arange(max_angles)/max_angles
         boundary=direct_ends(posed,angles,op['rim_chunk']);probes=TAU*(np.arange(op['off_angles'])+.3921)/op['off_angles']
         other=direct_ends(posed,probes,op['rim_chunk'])
+        data=out/'original-small-core-and-shoulder-rim-six-jets.npz'
+        np.savez_compressed(data,u=angles,independent_u=probes,left=boundary[0],right=boundary[1],independent_left=other[0],independent_right=other[1])
+        with data.open('rb') as fd:
+            doc['sampled_donors']=dict(name=data.name,bytes=data.stat().st_size,sha256=hashlib.file_digest(fd,'sha256').hexdigest())
+        save()
         for level,(n,count,order) in enumerate(op['levels']):
             if max_angles%n:raise ValueError('Nested rim resolutions required')
             ids=np.arange(0,max_angles,max_angles//n)
@@ -109,7 +131,7 @@ def main():
                 radial_density_breaks=F.height.stop.tolist(),positive_density_control_estimate=F.height.minimum_bound,
                 hard_frame_differences=inspect_ends(F,other,probes),new_rim_samples=n)
             doc['levels'].append(item);save()
-            y=np.unique(np.r_[np.linspace(0,F.T,op['radial_read']),F.C.coordinate(g.knots),F.C.coordinate(np.array([.922]))])
+            y=radial_samples(F,op['radial_read'])
             V,rinfo=report(F,y,probes);item['whole']=rinfo
             J=Frame.load(path);q=J.evaluate(y[::12,None],probes[None,::8])
             item['archive_replay']=max(float(np.max(abs(v-V[k][::12,::8]))) for k,v in q.items())
