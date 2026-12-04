@@ -44,7 +44,7 @@ def main():
                 if k is None:emit('CLOSED_METRIC_FAILURE',rr);save();continue
                 arrays,measured=m.read_pair(curves,b,R,k,H,F,B,ell,work,opt['order'],cloud)
                 peak=max(np.max(measured['shape_maximum'])-B,np.max(measured['measured_quarter_max']))
-                ball=max(measured['sampled_balls'][z]['signed_penetration'] for z in ('plus','minus')) if isinstance(measured['sampled_balls'],dict) and all(z in measured['sampled_balls'] and 'signed_penetration' in measured['sampled_balls'][z] for z in ('plus','minus')) else 0.
+                ball=max(measured['sampled_balls']['maximum_signed_ball_defect'])
                 score=(max(0.,peak,ball),peak,rr['scaled_shape_slack'])
                 fn=out/('joint-physical-axes-and-metric-%d-%d.npz'%(i,q))
                 np.savez_compressed(fn,nodes=nodes,excess_speeds=b,k_controls=k,R=R,H=H,B=B,positions=pos,angles=angles,terminal_ell=ell,
@@ -63,7 +63,7 @@ def main():
                 fn=out/('held-actual-meridians-common-radius-and-four-scalar-rim-jets-%d.npz'%j);np.savez_compressed(fn,
                     nodes=nodes,excess_speeds=b,k_controls=k,R=R,H=H,B=B,angles=angles,positions=pos,terminal_ell=ell,origin=F.O,**arr)
                 rec.update(stations=len(x),gauss_order=order,object=m.paid.info(fn));doc['held'].append(rec);emit('CLOSED_AXIS_HELD',rec);save()
-        doc['status']='complete';doc['scope']='Two independent smooth meridians are parameterized by their monotone headings and positive physical speeds. Both arc lengths, horizontal positions and vertical positions are closed by six linear moment equations, evaluated at two higher orders. The three ordered disjoint interior speed functions on each meridian define a unique exact real moment correction; the displayed coefficients, donor traces and trigonometric moments are numerical. Axis curvature bounds, the coupled quarter frames and ordered ball pairs are measured on physical samples. The third registered sector and complete disk are not constructed by these tests.'
+        doc['status']='complete';doc['scope']='Two independent smooth meridians are parameterized by their monotone headings and positive physical speeds. Both arc lengths, horizontal positions and vertical positions are closed by six linear moment equations, evaluated at two higher orders. The three ordered disjoint interior speed functions on each meridian define a unique exact real moment correction; the displayed coefficients, donor traces and trigonometric moments are numerical. Axis curvature bounds, the coupled quarter frames and ordered ball pairs are measured on physical samples. The complete disk are not constructed by these tests.'
         save()
     except BaseException as e:
         doc.update(status='partial',error=repr(e),traceback=traceback.format_exc());save();raise
