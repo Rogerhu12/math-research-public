@@ -1,6 +1,6 @@
 """An ordered logarithmic-radius/height graph with two complete registered physical rim jets."""
 import numpy as np
-from scipy.interpolate import CubicSpline
+from scipy.interpolate import CubicSpline, BPoly
 from scipy.ndimage import gaussian_filter1d
 from numpy.polynomial.legendre import leggauss
 from r938_construct_the_four_quadrant_smoothed_space_helix_and_its_true_flat_material_strip import dot,mag
@@ -14,6 +14,15 @@ def per(u,x):
     # Use periodic evaluation with a possibly nonzero floating seam azimuth.
     return CubicSpline(np.r_[a,a[0]+PER],np.concatenate([x,x[:1]]),axis=0,bc_type='periodic')
 
+class EndFunction:
+    def __init__(self,u,q,v,a):
+        self.first=float(u[0])
+        knots=np.r_[u,self.first+PER]
+        full=np.stack([np.concatenate((w,w[:1])) for w in (q,v,a)],axis=1)
+        self.poly=BPoly.from_derivatives(knots,full)
+    def __call__(self,u,nu=0):
+        return self.poly((u-self.first)%PER+self.first,nu=nu)
+
 def tables(jets):
     X,T,U,A,TU,UU=jets
     R=mag(X[:,:2]);er=X[:,:2]/R[:,None]
@@ -26,8 +35,14 @@ def tables(jets):
     qu=np.stack((ru,U[:,2]),axis=-1);qphi=qu/vu[:,None]
     u=np.unwrap(np.arctan2(X[:,1],X[:,0]))
     w=qs-sc(vs,qphi)
-    sf=per(u,w);qf=per(u,q);qpf=per(u,qphi)
-    acc=qss-2*sc(vs,sf(u,1))-sc(vs*vs,qpf(u,1))-sc(phiss,qphi)
+    phiuu=dot(UU[:,:2],et)/R-2*ru*vu
+    phisu=dot(TU[:,:2],et)/R-rs*vu-ru*vs
+    quu=np.stack((dot(UU[:,:2],er)/R+vu*vu-ru*ru,UU[:,2]),axis=-1)
+    qsu=np.stack((dot(TU[:,:2],er)/R+vu*vs-ru*rs,TU[:,2]),axis=-1)
+    qpp=(quu-sc(phiuu,qphi))/vu[:,None]**2
+    wp=(qsu-sc(phisu,qphi))/vu[:,None]-sc(vs,qpp)
+    sf=EndFunction(u,w,wp,per(u,w)(u,2));qf=EndFunction(u,q,qphi,qpp)
+    acc=qss-2*sc(vs,wp)-sc(vs*vs,qpp)-sc(phiss,qphi)
     return dict(q=qf,w=sf,acc=per(u,acc),material_u=u,minimum_physical_angle_speed=float(vu.min()))
 
 def ramp(x,width):
@@ -64,7 +79,7 @@ class Graph:
             f=np.arcsinh(wq/wp);df=d*kap*(vel/wp)**2
             fs.append(f);cs.append(df);kappa.append(kap)
             self.endpoint.append((per(phi,wp/d),per(phi,dot(acc,a)/d)))
-        skew=lambda_shape*np.cos(2*phi)
+        skew=sum(c*np.cos(2*i*phi) for i,c in enumerate(lambda_shape))
         coeff=np.stack([*fs,*cs,np.zeros(n),skew],axis=0)
         work=[]
         for lo,hi in [(0.,basewidth),(basewidth,1-basewidth),(1-basewidth,1.)]:
