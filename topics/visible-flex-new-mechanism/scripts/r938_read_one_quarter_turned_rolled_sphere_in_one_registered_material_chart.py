@@ -211,6 +211,14 @@ def jwindow(s,a,b,w):
     return jmul(jstep((s-a)/w,1/w),jstep((b-s)/w,-1/w))
 
 
+# P'_1, P'_2 are zero-integral turn-rate corrections.  Primitives expressed
+# about the endpoint avoid catastrophic cancellation near the genuine join.
+# At y=1 the first has (P,P',P'',P''')=(0,0,1,0), the second (0,0,0,1).
+_POLYS=(np.polynomial.Polynomial([0,0,.5])*np.polynomial.Polynomial([1,1])**4*np.polynomial.Polynomial([1,-4]),
+        np.polynomial.Polynomial([0,0,0,1/6])*np.polynomial.Polynomial([1,1])**4)
+_DERIVS=[[q.deriv(k) for k in range(4)] for q in _POLYS]
+
+
 class Meridian:
     def __init__(self, disk, cfg):
         self.disk = disk
@@ -306,6 +314,20 @@ class Meridian:
             a += -D*(tb-ta) if k1 is None else width*(k0+k1)/2
         return np.array(cuts),pars
 
+    def central_ramp(self,j,x,cuts,pars,orders):
+        incoming=j==5
+        direction=1 if incoming else -1
+        width=pars[j][3]
+        c=.4/(TURN*self.delta)
+        vt=(1+.2*pars[6][1])**2+(0. if incoming else c*(cuts[7]-cuts[6]))
+        d1=.5*c/(TURN*vt**1.5)
+        d2=-.75*c*c/(TURN*vt**2.5)
+        coeff=(direction*width*d1,width**2*d2)
+        arg=(x/width-1) if incoming else (-x/width)
+        # order 0: heading; orders 1..3: turn rate, and its first two derivatives.
+        return [sum(coeff[m]*_DERIVS[m][k](arg) for m in range(2))
+                *(direction*width)**(1-k) for k in orders]
+
     def heading(self,s,cuts,pars):
         ix = np.clip(np.searchsorted(cuts,s,side='right')-1,0,len(pars)-1)
         a,n = np.empty_like(s,dtype=float),np.empty_like(s,dtype=float)
@@ -321,6 +343,10 @@ class Meridian:
             else:
                 a[take]=a0+k0*x+(k1-k0)*h*int_step(x/h)
                 n[take]=k0+(k1-k0)*step(x/h)
+                if j in (5,7) and len(x):
+                    da,dn=self.central_ramp(j,x,cuts,pars,(0,1))
+                    a[take]+=da
+                    n[take]+=dn
         return a,n
 
     def angle(self,s):
@@ -338,6 +364,8 @@ class Meridian:
             else:
                 out[:,m]=(k1-k0)*jstep(x/h,1/h)
                 out[0,m]+=k0
+                if k in (5,7) and len(x):
+                    out[:,m]+=np.array(self.central_ramp(k,x,self.cuts,self.pars,(1,2,3)))
         return out
 
     def metric(self,s):
