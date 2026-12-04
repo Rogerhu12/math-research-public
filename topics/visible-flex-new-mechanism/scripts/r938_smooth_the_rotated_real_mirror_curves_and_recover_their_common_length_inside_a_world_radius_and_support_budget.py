@@ -72,7 +72,7 @@ class Family:
             for f in turns:
                 # Inspect enough turning points to enter both geometric constraints and to preserve the whole true curve.
                 node=np.linspace(0,f.L,2+int(np.ceil(f.L/.048)))
-                const.extend(offset+f.relative(node,12));direction.extend(np.broadcast_to(D,(len(node),2,n)));Q.extend(f.heading(node))
+                const.extend(offset+f.relative(node,12));direction.extend(np.broadcast_to(D.copy(),(len(node),2,n)));Q.extend(f.heading(node))
                 offset=offset+f.relative(f.L,12);self.cost+=f.L
             if j<n:D[:,j]=tangent(b)
         X=np.asarray(const);V=np.asarray(direction);Q=np.asarray(Q);N=normal(Q)
