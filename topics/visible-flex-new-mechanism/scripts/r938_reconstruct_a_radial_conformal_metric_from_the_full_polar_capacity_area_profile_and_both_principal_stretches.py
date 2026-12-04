@@ -42,10 +42,11 @@ class ConformalClock:
             -(2*z/c**3)[:,None]*B1+(3*z**2/c**4)[:,None]*B)/(2*lam[:,None]**2)
         return v,J
 
-    def certificate(self,depth):
+    def certificate(self,depth,cap_parameters=None):
         old=rigorous.Piece(self.old);scale=rigorous.Piece(self.carrier);a=rigorous.a
         edges=sorted(set(old.knots)|set(scale.knots)|{Fraction(0),Fraction(1)})
         lower=None;upper=None;cmin=None;lmin=None;pmin=None
+        latitude_cells=[]
         for l,r in zip(edges,edges[1:]):
             for j in range(2**depth):
                 x=l+(r-l)*j/2**depth;y=l+(r-l)*(j+1)/2**depth
@@ -55,15 +56,58 @@ class ConformalClock:
                 if not(c>0 and b>0 and v>0):raise ValueError('An interval lost positivity')
                 lam=old.L/(v*b).sqrt();dl=-(dv/v+db/b)/2
                 k=K/c-((dd+(Px/P-dl)*d)/c**2-d**2/c**3)/(2*lam**2)
+                if x>=old.xh and cap_parameters is not None:
+                    latitude_cells.append((x,y,P*c.sqrt(),c.sqrt()*(Px+P*d/(2*c)),k))
                 lower=k.lower() if lower is None else min(lower,k.lower())
                 upper=k.upper() if upper is None else max(upper,k.upper())
                 for name,value in (('scale',c),('lapse',lam*c.sqrt()),('radius',P*c.sqrt())):
                     if name=='scale':cmin=value.lower() if cmin is None else min(cmin,value.lower())
                     elif name=='lapse':lmin=value.lower() if lmin is None else min(lmin,value.lower())
                     else:pmin=value.lower() if pmin is None else min(pmin,value.lower())
-        return dict(cells=(len(edges)-1)*2**depth,gauss=[str(lower),str(upper)],
+        out=dict(cells=(len(edges)-1)*2**depth,gauss=[str(lower),str(upper)],
                     scale_lower=str(cmin),lapse_lower=str(lmin),radius_lower=str(pmin),
                     below_radius_036=bool(lower>-a(Fraction(625,81)) and upper<a(Fraction(625,81))))
+        if latitude_cells:
+            out['latitude_shape']=latitude_window(latitude_cells,cap_parameters)
+        return out
+
+def latitude_window(cells,cap_parameters):
+    from flint import arb
+    a=rigorous.a;B=a(Fraction(25,9)).upper()
+    right=rigorous.cap_angular_mean(*(a(float(z)) for z in cap_parameters[:3]))
+    spread=a(Fraction(8,1000))*B
+    left=(1-spread).lower().union((1+spread).upper())
+    far=max(v[2].upper() for v in cells)*B
+    values=[(-far).lower().union(far.upper()) for i in range(len(cells)+1)]
+    values[0]=left;values[-1]=right
+    out=dict(curvature_bound=str(B),left=str(left),right=str(right),excluded=False)
+    for repeat in range(8):
+        for reverse in (False,True):
+            order=range(len(cells)-1,-1,-1) if reverse else range(len(cells))
+            for i in order:
+                l,r,P,Px,K=cells[i];dt=a(r-l);reach=(dt*abs(Px)*B).upper()
+                both=rigorous.intersect(values[i]+(-reach).union(reach),values[i+1]+(-reach).union(reach))
+                nv=None
+                if both is not None:
+                    ell=both/P
+                    h=(B+K.upper()/B).upper();d=(B-K.lower()/B).upper()
+                    if h>=0 and d>=0:
+                        nv=rigorous.intersect((-B).union(B),(-h).union(h)-ell)
+                    if nv is not None:nv=rigorous.intersect(nv,ell+(-d).union(d))
+                    if nv is not None and K>0:
+                        if ell>0:nv=rigorous.intersect(nv,(K.lower()/ell.upper()).lower().union(B))
+                        if ell<0:nv=rigorous.intersect(nv,(-B).union((K.lower()/ell.lower()).upper()))
+                if nv is not None:
+                    delta=dt*Px*nv
+                    v=rigorous.intersect(values[i] if reverse else values[i+1],
+                            values[i+1]-delta if reverse else values[i]+delta)
+                    if v is not None:
+                        values[i if reverse else i+1]=v
+                        continue
+                out.update(excluded=True,cell=i,radial=[str(l),str(r)],pass_number=repeat,reverse=reverse)
+                return out
+    return out
+
 
 
 class AreaScaleFit:
