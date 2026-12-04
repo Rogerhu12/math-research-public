@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-fixed-out90-K24-kp256-M8-to-M12",
+  "script": "contact_thin_fixed_actual_penalty_M8_M12_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_fixed_out90_K24_kp256_M8_M12_4f20805d.json",
+    "--plan-sha256",
+    "354be18973aee922d9accb2f0a121356b5b4ac70bfd47a3630a02a6f8a7f0f1c",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

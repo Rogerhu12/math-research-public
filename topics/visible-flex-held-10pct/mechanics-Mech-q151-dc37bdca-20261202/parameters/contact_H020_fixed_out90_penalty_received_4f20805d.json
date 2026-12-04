@@ -1,0 +1,22 @@
+{
+  "schema": "q151-receive-signed-loaded-fixed-hand-axis-v1",
+  "cases": {
+    "h020_out90_k24_kp256": {
+      "run": "47238973475",
+      "case": "contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads",
+      "job_id": 144726323995,
+      "source_sha": "41dc56d341bd22ac10278a14e019f577acb7f7d0",
+      "receipt_path": "results/runs/47238973475/extension-1-contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads/run.json",
+      "receipt_sha256": "ce7b1ab0cb0bb962f195233bd877fb1026f0e0ea77896daf1c2f3520ab8e39cf",
+      "member": "penalty_summary.json",
+      "summary_sha256": "017718aa024603eae58039ac87dac15cd4692038bba5833bdd2cc0823dfefdb7",
+      "detail_member": "penalty_result.json",
+      "producer_plan_sha256": "8fae901564adecc44f504226d838ec6b98c10b349d7e53f26e606bea26f72437",
+      "artifact_id": 15791947343,
+      "zip_bytes": 113060,
+      "zip_sha256": "5216e833e53eec5a796cdf09ff8214b3bdc8fe2c698a6cbe4b85ed7bbd0fbbf1",
+      "allowed": 1233,
+      "axis": "fixed/free, increasing 90°, h=0.2 mm, K24 M8, 96 x 3072 fingers, penalty 128 to 256 N/mm^3"
+    }
+  }
+}
