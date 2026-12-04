@@ -755,6 +755,71 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch90_three_held_histories_and_two_local_pressure_regions": {
+      "three_held_receipt": {
+        "path": "results/contact_H060_three_fixture_source_received_4f20805d.json",
+        "bytes": 18551,
+        "sha256": "a9e7c4f7037385355a48b55db80a41ecf136766d9eacb487728d851784cc6631"
+      },
+      "held_phase_targets": [
+        "h060-fixed-sync-60",
+        "h060-compliant-free-54",
+        "h060-compliant-sync-126"
+      ],
+      "actual_fields": 11,
+      "native_f15_loaded_spectra_positive": 11,
+      "independent_source_stationarity_count": 11,
+      "H080_pressure36_receipt": {
+        "path": "results/contact_H080_soft_pressure36_measured_source_4f20805d.json",
+        "bytes": 31684,
+        "sha256": "9881de23aa519bb8a2e66b9e7b40f2f842a23c80251b58dc37e6ee27e2d77b88"
+      },
+      "allowed": 2999,
+      "source_G5_512_inf": 1.466139897509422e-05,
+      "source_G5_1024_inf": 0.006551347719409773,
+      "classification": {
+        "dimension": 2999,
+        "classification": "inconclusive_active_set_switch_at_probe",
+        "active_side_lowest": 0.002145343945615327,
+        "projected_inf": 1.4661398969773032e-05,
+        "tolerance": 0.0002
+      }
+    },
+    "batch90_D150_true_end_progress_and_material_bands": {
+      "measured": {
+        "path": "results/D150_actual_terminal_progress_and_seven_peaks_4f20805d.json",
+        "bytes": 10798,
+        "sha256": "d5e4288f5b0f9b4829491f0327bc384fbbc886fb0b092c443af760cfa8b1a905"
+      },
+      "same_field_seven_peaks_resolved": [
+        "H150_h040-a0-i03",
+        "H150_h040-a0-i04",
+        "H150_h040-a0-i05",
+        "H150_h040-a0-i06",
+        "H150_h080-a0-i04",
+        "H150_h080-a0-i05",
+        "H150_h080-a0-i06"
+      ],
+      "both_source_terminal_connections": 0,
+      "actual_terminal_figure": {
+        "csv_sha256": "e0c13aca19674a87d66bb5e06664ae4450c1f51969e282c9fa24e4e67b9de235",
+        "figure": "D150_120_positive_figure/D150_h060_L2_five_fixed_amplitude_energies.png",
+        "figure_receipt_sha256": "f9d31eefec6904d20e513370bcfab25c7e82ee3aaa8b2ef75ee517dd1739431b",
+        "joined_zero_endpoints_in_figure": 0,
+        "physical_solves": 0,
+        "plot_sha256": "eb9fa8ed3fab006487d704416fee3954533c273bfe66e0eb92262334dfd37d9b",
+        "png_bytes": 211091,
+        "png_sha256": "e02bee26d9f013cdab4d172e7ff533f338bd566541423d959fd44a1088f0a1fc",
+        "positive_controls": 120,
+        "returncode": 0,
+        "source_integrals": 0,
+        "status": "complete",
+        "summary_sha256": "27ce31a98e9c06acf3a3a1256c814977a89ad8e7a2ce7229127489b973a2e497"
+      },
+      "wide_shoulder_target_plan": "parameters/amplitude_H150_four_measured_shoulder_L3_to_wide_4f20805d.json",
+      "previous_main": "ca4a6f3813828663e9d7f92f3e84183d75e25095",
+      "previous_run": 47303600032
+    },
     "batch89_held_return_310_M16_on_fine_pads": {
       "actual_receipt": {
         "path": "results/contact_H080_sync_return310_M16_measured_4f20805d.json",

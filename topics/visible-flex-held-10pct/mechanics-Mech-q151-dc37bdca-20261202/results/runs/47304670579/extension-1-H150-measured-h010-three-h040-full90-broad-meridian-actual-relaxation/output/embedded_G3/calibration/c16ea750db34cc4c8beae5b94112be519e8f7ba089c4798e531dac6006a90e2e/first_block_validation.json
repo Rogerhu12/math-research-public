@@ -1,0 +1,22 @@
+{
+  "contract": "c16ea750db34cc4c8beae5b94112be519e8f7ba089c4798e531dac6006a90e2e",
+  "passed": true,
+  "first_signed_rule_block": [
+    {
+      "x_sha256": "7d8646dd5be98ca353ac540fa526ff3ab510628239bc550bdeeb98980cf120dd",
+      "h_mm": 0.1,
+      "energy_abs_J": 4.235164736271502e-22,
+      "strain_abs": 0.0,
+      "gradient_inf_abs": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "x_sha256": "1b8025e54b3bad76cb0abdf9dbf77393a9e7a10599d93f7b09d7e3ac8ddb6a58",
+      "h_mm": 0.4,
+      "energy_abs_J": 6.776263578034403e-21,
+      "strain_abs": 0.0,
+      "gradient_inf_abs": 2.842170943040401e-14,
+      "passed": true
+    }
+  ]
+}

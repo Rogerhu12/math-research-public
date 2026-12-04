@@ -1,0 +1,57 @@
+{
+  "extended": {
+    "complete_action_relative": {
+      "bending": 4.77066129024381e-16,
+      "membrane": 7.153334226114114e-16
+    },
+    "component_sha256": {
+      "bending": "dfad311e707eb2cd96c219236048b675c643d7de6a9652ec8b7151bb279609f1",
+      "membrane": "ecb51a1ad55dc7da816eb313eaf30c919acbd9da47a471865ab2c3fb30c416e6"
+    },
+    "exact_old_matrix_sha256": {
+      "bending": "23ff7b76f8190affa06c97731af21280985a199fed32c51d88b5d6c765d20002",
+      "membrane": "c3ee3c6708b718cb5bb8491dde31a23557ae820735b9e232baa37a45d936c18c"
+    },
+    "maximum_block_action_relative": {
+      "bending": 2.5746594967723334e-15,
+      "membrane": 1.850830679768064e-15
+    },
+    "natural_reference_only": true,
+    "new_columns": 264,
+    "old_dimension": 3447,
+    "restored_blocks": 0,
+    "source_blocks": 328,
+    "source_rule": {
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+      "axes": {
+        "cap": {
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "nodes": 48,
+          "panels": 16,
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699,
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+        },
+        "shoulder": {
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "nodes": 2565,
+          "panels": 855,
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445,
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023"
+        }
+      },
+      "cap_panels": 16,
+      "nt": 128,
+      "order": 3,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "source_aligned": true,
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    }
+  },
+  "natural_reference_only": true,
+  "reference": "8684c2be0bda2c71a24bbd9a7b42c0c5dd0a10152fc6f96e849b9948a87771e1"
+}

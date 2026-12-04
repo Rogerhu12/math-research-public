@@ -1,0 +1,93 @@
+{
+  "G3_states": {
+    "H150_h010-a90-i00": {
+      "field": {
+        "iteration": 53,
+        "member": "points/H150_h010-a90-i00/states/d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8.npz",
+        "npz_sha256": "7a3c71cfefaea8d520e8184c627d3a1def7915ddd2223c085b04c0a97c692079",
+        "x_sha256": "d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h010-well30": {
+      "field": {
+        "iteration": 24,
+        "member": "points/H150_h010-well30/states/7b74011389cffa85a94418ff355e8a9d988fbccb63596411cae3848009696038.npz",
+        "npz_sha256": "50bc2985562a29a707b0666671bab0ea9a542be0ff17b9308ac1b95b77956a22",
+        "x_sha256": "7b74011389cffa85a94418ff355e8a9d988fbccb63596411cae3848009696038"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h010-zero90": {
+      "field": {
+        "iteration": 35,
+        "member": "points/H150_h010-zero90/states/86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b.npz",
+        "npz_sha256": "6411eae0781ab1669d905532fdd771b039c265ea08ff2e22089424887b44c8b2",
+        "x_sha256": "86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h040-a90-i00": {
+      "field": {
+        "iteration": 38,
+        "member": "points/H150_h040-a90-i00/states/7ad47a2f1053c9b48ae7c18bd48f74c399a42161173f6128c5b1d5d601eb912c.npz",
+        "npz_sha256": "03184759e7af90bcdb8484994e73bfdcf42eba5fb6c304a2cda869cee177d479",
+        "x_sha256": "7ad47a2f1053c9b48ae7c18bd48f74c399a42161173f6128c5b1d5d601eb912c"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    }
+  },
+  "all_requested_returned": true,
+  "contract": "52dd0c8c155e13a445076d13b7003bddd2db29070c9e48ffdb212df07397100c",
+  "final": {
+    "H150_h010-a90-i00": {
+      "field": {
+        "iteration": 53,
+        "member": "points/H150_h010-a90-i00/states/d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8.npz",
+        "npz_sha256": "7a3c71cfefaea8d520e8184c627d3a1def7915ddd2223c085b04c0a97c692079",
+        "x_sha256": "d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8"
+      },
+      "result": "points/H150_h010-a90-i00/result.json",
+      "sha256": "cd58a67b7b641189dce95c389eed7a752e3a4871b13e05ed81c8d90833639978",
+      "source_stationarity": true
+    },
+    "H150_h010-well30": {
+      "field": {
+        "iteration": 24,
+        "member": "points/H150_h010-well30/states/7b74011389cffa85a94418ff355e8a9d988fbccb63596411cae3848009696038.npz",
+        "npz_sha256": "50bc2985562a29a707b0666671bab0ea9a542be0ff17b9308ac1b95b77956a22",
+        "x_sha256": "7b74011389cffa85a94418ff355e8a9d988fbccb63596411cae3848009696038"
+      },
+      "result": "points/H150_h010-well30/result.json",
+      "sha256": "e28c8a97812f043b5e0c58068ad48cc96dca879df629bb40942415cb58e1b8d7",
+      "source_stationarity": true
+    },
+    "H150_h010-zero90": {
+      "field": {
+        "iteration": 35,
+        "member": "points/H150_h010-zero90/states/86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b.npz",
+        "npz_sha256": "6411eae0781ab1669d905532fdd771b039c265ea08ff2e22089424887b44c8b2",
+        "x_sha256": "86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b"
+      },
+      "result": "points/H150_h010-zero90/result.json",
+      "sha256": "3c992e9da08110372dabb49f93ca3176a437d2441c48d3f7edebce05d1a012bc",
+      "source_stationarity": true
+    },
+    "H150_h040-a90-i00": {
+      "field": {
+        "iteration": 38,
+        "member": "points/H150_h040-a90-i00/states/7ad47a2f1053c9b48ae7c18bd48f74c399a42161173f6128c5b1d5d601eb912c.npz",
+        "npz_sha256": "03184759e7af90bcdb8484994e73bfdcf42eba5fb6c304a2cda869cee177d479",
+        "x_sha256": "7ad47a2f1053c9b48ae7c18bd48f74c399a42161173f6128c5b1d5d601eb912c"
+      },
+      "result": "points/H150_h040-a90-i00/result.json",
+      "sha256": "baf7bce806207a531aa745aac2f9c08cf9c75a212a6ad0de9f2147c197ed83ad",
+      "source_stationarity": true
+    }
+  },
+  "original_source_count": 4
+}
