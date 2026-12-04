@@ -21,7 +21,7 @@ def multiply(a, b):
 
 def ceiling(eta, pole_radius, lam):
     """Log horizontal radius of the centered ball at orbit height eta."""
-    x=np.broadcast_to(np.log(pole_radius),eta.shape).copy()
+    x=np.full(eta.shape,np.log(pole_radius),dtype=np.result_type(eta,float))
     # For lambda in (0,1], the scalar defining function is increasing and convex.
     # Newton starting at log(pole_radius) stays above the unique root.
     for _ in range(32):
