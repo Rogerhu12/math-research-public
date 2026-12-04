@@ -67,3 +67,5 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 - 2026-12-04 本课题新增根目录工作流 `.github/workflows/visible-r938-retained-peaks-and-all-free-speeds-20261204.yml`：恢复 `5c60fe` 真全图仅读此前遗漏的旧热点；复用 `0eeeb82a` 全角数组，计算新 `A/C` primitive 和所有正 `P/λ` 的有限全圈 Gram 区间；只对选出的最坏径站做新错角读取。代码/配置分别 `3cad8266`、`6a2be0fa`、`15d00d7c`，不重做旧投影、LP 或幅测。详细官返和限制写入当日 log、HANDOFF 及独立 note。
 
 - 2026-12-04 角积分具体误差修复：根工作流 `.github/workflows/visible-r938-resolved-source-cell-material-primitives-20261204.yml`；核 `3b89f293`、配置 `2a5b6e9c`。直接用473142的4×1024原e/T/longitude，按完整世界Θ源段新6/10阶Gauss规则算J/C与T均值，验证恒等式V=〈T〉−tJ并再交所有正P/λ。不是重旧均匀FFT/实体峰/拟合/幅，不据两阶一致就称有向证明。
+
+- 2026-12-04 `.github/workflows/visible-r938-correct-lift-from-paid-cell-integrals-20261204.yml`：473161发现station将Θ=2π折回0，period读误2π、原函数中心仅受闭圈积分≤6.28e−14的差。核lift修正6f250b10，缓存修读37009adf，cfg1ffca24a；仅恢复全turn和已存积分的中心，0重6/10阶积分/旧FFT/曲面峰，4个修正后Gram线。每项错误与数值影响记唯一正式note。
