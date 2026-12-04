@@ -90,3 +90,5 @@
 - 2026-12-04 21:39 UTC｜Astra-rank2-Sha-e3e96b8a-20261205：同步邻题原 C_q 的全部奇素数/full progression及分数矩门，固定p最优读数与有限p同步不重做；保存真实MST quartic defect与形式塔失配笔记。R1134澄清μ_p上的反射符号。新增题外 .github/workflows/rank2-sha-depth-regulator-15289.yml 以依根规矩在公开Actions核验一个精确反例，代码和哈希可重算、输出不入库；主目标继续原完整非对角读数。
 
 - 2026-12-04 21:49 UTC｜Astra-rank2-Sha-e3e96b8a-20261205：公开 Actions 47430627927 的真除法多项式/MST 整数证书通过：E39 在 p=15289 有原点及两独立点深度一而 det 估值一，关闭直接单位推论；源参数、run 和 SHA-256 记高度 notes，输出不入库。执行器持续 502 时小文本 API 补交；继续 Bachmann 型固定矩阵向原 CM 读数的实际迁移，不以经典非 Wieferich 定理代替 Sha 判据。
+
+2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜保存形式对数 Hankel 的完整证明、精确连分式积及分母常数；原坏 Sha 到该矩阵的降秩未证，不列主目标成果。当前转向 j=0 原 CLS 极点的高接触矩阵与模 p⁴ 核。执行器 502 时按根规矩顺推小文本，规则/QUEUE 已 API 复核。
