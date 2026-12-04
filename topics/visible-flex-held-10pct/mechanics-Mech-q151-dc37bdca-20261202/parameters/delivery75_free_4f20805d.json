@@ -1,0 +1,113 @@
+{
+  "commit": "930f58d4f69b4eba5cf1c2744bc419edaa15bc8f",
+  "files": [
+    {
+      "path": "scripts/receive_fold_a60_M9_solved_G3_and_G5_prefix_4f20805d.mjs",
+      "bytes": 3454,
+      "sha256": "ff805ba6daa9ed9d6d2b48366fa4b7b7f8cc112a2e4728042cf0531d88e638b8"
+    },
+    {
+      "path": "parameters/receive_fold_a60_K65_M9_G3_and_G5_prefix_4f20805d.json",
+      "bytes": 2095,
+      "sha256": "aefffedb76f2f1d17936b746cc7e5ae0a1529bc3dfb06b27a9d73b54116884cb"
+    },
+    {
+      "path": "results/fold_a60_original48_K65_M9_G3_and_G5_prefix_received_4f20805d.json",
+      "bytes": 4139,
+      "sha256": "9a1381794a702c42d4f70edaf6bcefc4c16161a9d5dc70c41340423c9a873da5"
+    },
+    {
+      "path": "parameters/fold_source_a60_actual_K65_M9_complete_G3_resume_G5_job_4f20805d.json",
+      "bytes": 744,
+      "sha256": "8d76e7ebfd7c94093d950bc01d6afc432fc0096676a6124e3304c977cac14e2b"
+    },
+    {
+      "path": "scripts/fold_a30_actual_original48_K81_M7_to_M9_center_4f20805d.py",
+      "bytes": 14473,
+      "sha256": "31cc6bb886b031105e195b8ce939869ae24950503e00989ce59f6c96e30b022f"
+    },
+    {
+      "path": "scripts/fold_original48_K81_M9_double_subspace_reference_4f20805d.py",
+      "bytes": 11867,
+      "sha256": "7545a12800fd3311f07cc4b70cee381b916470ef509de2e0cbe9fed4f4f8c44a"
+    },
+    {
+      "path": "scripts/fold_a45_actual_original48_K65_M7_to_shared_M9_center_4f20805d.py",
+      "bytes": 2842,
+      "sha256": "5c4ad850f43476533fd9e2759a2d194c32d376ac8807374bb4645d0a61bd43f3"
+    },
+    {
+      "path": "parameters/fold_source_a45_actual_original48_K65_M7_to_reused_M9_4f20805d.json",
+      "bytes": 5872,
+      "sha256": "2fb154797ba33b8f541f5e46ea0e1dfe88a3faf006fbcc72b74e61dc58941b2f"
+    },
+    {
+      "path": "parameters/fold_source_a30_actual_original48_K81_M7_to_reused_M9_4f20805d.json",
+      "bytes": 8553,
+      "sha256": "018503efd1865c659d33f2b1e26f15bf156d81dfab477a97f9dd16f6b084a799"
+    },
+    {
+      "path": "parameters/fold_two_actual_original48_centers_M7_to_shared_M9_jobs_4f20805d.json",
+      "bytes": 1136,
+      "sha256": "cc123fcb8b13b1208cb0bf72b2b9ddfd64b178eeaa4d193f8e90b494645fa650"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "fold-a60-original48-M9-actual-G3-complete-G5-433-block-continuation",
+      "script": "fold_a60_original48_actual_M7_to_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_original48_actual_K65_M7_to_M9_4f20805d.json",
+        "--request-sha",
+        "7ba83af3ed3f70daba4ae7f6857784d7aa8c3f7b57f05612125e8c6892e3040a",
+        "--minutes",
+        "273",
+        "--resume",
+        "47227661233/1/fold-a60-actual-original48-K65-M7-to-M9-shared-natural/15808243618/e44acfe0fd33e2d7aece09261fcf12593a8d5ea432de3476c8838ad61df52bff"
+      ]
+    },
+    {
+      "name": "fold-a45-original48-K65-M7-to-M9-reuse-actual-native-components",
+      "script": "fold_a45_actual_original48_K65_M7_to_shared_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a45_actual_original48_K65_M7_to_reused_M9_4f20805d.json",
+        "--request-sha",
+        "2fb154797ba33b8f541f5e46ea0e1dfe88a3faf006fbcc72b74e61dc58941b2f",
+        "--minutes",
+        "273"
+      ]
+    },
+    {
+      "name": "fold-a30-original48-K81-M7-to-M9-reuse-actual-native-components",
+      "script": "fold_a30_actual_original48_K81_M7_to_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a30_actual_original48_K81_M7_to_reused_M9_4f20805d.json",
+        "--request-sha",
+        "018503efd1865c659d33f2b1e26f15bf156d81dfab477a97f9dd16f6b084a799",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}
