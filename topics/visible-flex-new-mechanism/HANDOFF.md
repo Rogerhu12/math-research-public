@@ -45,7 +45,7 @@ R930/R933全局Killing/双正面积材料图根已读，不重证明。固定sha
 
 原双Smyth固定H全桥类排f85367d8、平腰634镜段、真螺腰a41fb9f6及473705/708/734所有完整失败均在归档；真螺腰定理仍有效，停止已付54/16/五整图重算。
 **[单上盘宏幅/球标](results/R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md)**90a6568f/4b8cf3c根全文独核：真W.15/h1.17上盘四点+两轴极距≥1.30，扣全O3的quarter位移>.90666，D≤3.02足.3D。另一非圆盘/螺腰可释放。上极Hessian异率使Ω非quarter对称；首非零P_j=∫|x−y|^{2j}d(1Ω−1R⁻¹Ω)是非零调和多项式，在任意球面开片可选符号定的浅凹W，二体积矩严格变，固定标片给δE>0；全时同g/同refinement条件写全。
-**[真接收盘](results/R938-a-round-marking-cap-can-leave-its-circle-through-a-flat-annulus-and-meet-a-single-smyth-donors-hard-geometry-budget.md)**0427174d/6ac798d根全文独核（若路径变按blob读）：zs−.52，南球半径2到径.12，坡.12..36五次降0、真平到a.40，b.75外卷β=.25 signx W((|x|−a)/(b−a))。X=(∫cosβ,y,zs+F+∫sinβ)，外环g精确Euclidean，真ℓ=0平圈解除整圈round Cauchy锁。两硬盘全D<2.75/内心+.6<2.90/±.30正常管/极距1.58；非完整闭体。
+**[真接收盘](results/R938-a-round-marking-cap-exits-through-a-nonround-flat-rim-and-clears-the-single-smyth-pole-in-both-normal-directions.md)**0427174d/6ac798d根全文独核：zs−.52，南球半径2到径.12，坡.12..36五次降0、真平到a.40，b.75外卷β=.25 signx W((|x|−a)/(b−a))。X=(∫cosβ,y,zs+F+∫sinβ)，外环g精确Euclidean，真ℓ=0平圈解除整圈round Cauchy锁。两硬盘全D<2.75/内心+.6<2.90/±.30正常管/极距1.58；非完整闭体。
 47377126646/J145195087508首新接线agent报48布局/112镜关/44可造双镜/2完整场：两镜可闭长但最好g.943/.968、κ11.5/11.1、D下3.202、球穿.0484/.0358；有限两端2jet仍.113/.039，未真接。现改b/β/zs和物理转率非均匀节点。保两竖镜时r=.3027强初镜转率/BLW真短弦给新的近阈值障碍，agent证待读；目标实际D<3.027，不重112关。GAPS持续更。
 
 ## 尚缺
