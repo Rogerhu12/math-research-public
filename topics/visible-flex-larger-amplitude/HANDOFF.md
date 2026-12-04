@@ -6,7 +6,7 @@
 
 本轮已读根/课题/定义README、上轮H/open/log及全部当前分支notes。执行器重置后于2026-12-05 04:46–04:50（Asia/Taipei）恢复公共部分浅克隆/稀疏索引并真实pull到 **2a0b9d734cb497b14f23ae074b830bf90840c052**，相对上次1a84cc4e的两README差异为空；根/topic blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。私库重新部分克隆根目录并真实pull到 **dd8c51b52303140083b35fc9aabf1ec94a94a351**，根blob f91824ac60d4bc6180e9920d249caacfde83f714不变，QUEUE仍本会话进行中。最新API规则核e36fd9b64d7a42940057fb559a2abb24b719952c，两README不变；API核不冒称pull。
 
-04:56左右执行器再次重置，刚恢复的两本地工作树已失。未推源码逐字在内存重建并核原SHA后，小文本普通期望head快进发布；不force。先前真实pull事实和已推科学均保留；恢复后继续至少每小时真pull及差异核，只清理本会话临时件，不动他人数据。根15仅存源/参数/run/SHA，大数据只工件，topic<200000000B；全局子代理保持。
+04:56左右执行器再次重置，先将完整未推源码在内存重建、核SHA并普通快进发布。05:04恢复根目录稀疏partial clone并真实pull到 **1ca4b20a22dcfcc320a39b2e0f0306c2b78da6cf**，此次两README差异空且blob仍同上。当前公共工作树 `/tmp/larger-c9e73f4a-root-checkout` 仅检出根，按需读取题内文件；继续至少每小时真pull及差异核。原私库真实pull事实已付，其暂存树在重置中丢失可按根稀疏恢复。05:14执行器再报502，完整未推文本已留内存，按根8/17小文本普通快进继续。终端恢复即回CLI提交推送，不force。根15仅存源/参数/run/SHA，大数据只工件，topic<200000000B；全局子代理保持。
 
 完整旧科学断点见[上一H全文](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[当前GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[接手实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。下列更新不取消旧任务或重算既有结论。
 
