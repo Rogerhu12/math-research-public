@@ -1,0 +1,37 @@
+{
+  "run": "47332887695",
+  "case": "contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions",
+  "source_sha": "41efc92933b47cf12bf45d03b5dd6f4d1c659aa6",
+  "job_id": 145040909610,
+  "receipt_path": "results/runs/47332887695/extension-1-contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions/run.json",
+  "receipt_sha256": "8727b3ced4d7d16347e17d8ec8112d08ecdca66a9a27a163cc98f145cedd9291",
+  "artifact_id": 15852207113,
+  "zip_bytes": 446102,
+  "zip_sha256": "fce22b67dfd4aef81f957fca3472575379ddde190cfcfa1830c84d8ce2ab09c1",
+  "producer": "contact_H040_soft_free_270_M12_direct_material_4f20805d.py",
+  "producer_sha256": "041b4954955bdcc37e5ad153eb5d9d4f83e1d1d031c30244d1cc8213e18ac90b",
+  "producer_plan": "parameters/contact_H040_soft_free_out270_K24_M12_direct_material_phases_4f20805d.json",
+  "producer_plan_sha256": "64b523ca5205eb3d83b683c19b08c52ed7e3cb7a59c1c09a03710304f7d90385",
+  "index": 54,
+  "theta_deg": 270,
+  "direction": "increasing",
+  "controls": 6,
+  "springs": 2,
+  "old_shell": 1815,
+  "new_shell": 1827,
+  "old_allowed": 1811,
+  "new_allowed": 1823,
+  "source_rule": "g5t512",
+  "face_grid": [
+    48,
+    512
+  ],
+  "actual_pressure_nodes": [
+    96,
+    3072
+  ],
+  "penalty": 128,
+  "old_run": "47250893159",
+  "old_summary_path": "results/runs/47250893159/extension-1-contact-H040-soft-out270-K24-M8-to-M12-on-fine-pads/output/ritz_summary.json",
+  "old_summary_sha256": "8fe6725bce429e9d077dab4365e00c4c6615e285e5fc5a902fc1a772fbec5a17"
+}
