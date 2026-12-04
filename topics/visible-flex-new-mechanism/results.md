@@ -2,6 +2,7 @@
 
 ## 最新完整实物与精度范围
 
+- [474506 整个转角区间的厚闭球、两真极度量及三个整体不变量](results/R938-a-closed-bent-sphere-preserves-two-polar-metrics-area-and-the-complete-minimizing-pole-distance-through-a-thick-large-motion.md)。1536/1536 有向格给全部时刻 reach $\geq .68$、初径小于 $6.64843$；同一末态 $\delta_{\rm mat}>2.17958,\ \delta_E>.56946$。原材料外经线长仍变，故需要新的全形/标修正。
 - [474497 的闭球全时间实物与共同度量搜寻](notes/2026-12-04-47449710055-two-fixed-polar-metrics-survive-the-full-sphere-motion-while-the-common-metric-error-remains-large.md)：固定两个单位球极片、同一对极的完整最短路、总面积及 $\int K_+$；初末极弦 $6.39831\to2.00937$。三个新方向18幅、接受两步，两个独立全场的同度量误差为 $.69591/.69631$。
 
 - [跑道截面整环的两项全时共度量、同末宏幅及严格全管](results/R938-two-balanced-twists-on-a-rounded-racetrack-torus-preserve-both-material-diagonals-through-a-thick-large-motion.md)。$D<4.394$、reach $\ge.535$，$\delta_{\rm mat}>1.405$、$\delta_E>.031$；原硬近径又迫同标误差 $>.36$。
