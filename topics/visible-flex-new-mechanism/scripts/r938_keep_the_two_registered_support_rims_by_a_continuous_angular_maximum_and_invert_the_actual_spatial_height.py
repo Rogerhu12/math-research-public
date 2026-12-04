@@ -12,7 +12,7 @@ def select(flag,a,b):
     return S.Jet({ij:np.where(flag,a.c.get(ij,0),b.c.get(ij,0)) for ij in a.c.keys()|b.c.keys()})
 def jfun(v,f,d1,d2,d3):
     q=v.val();w=v-q
-    return f(q)+w*d1(q)+(w*w)*(d2(q)/2)+(w*w*w)*(d3(q)/6)
+    return S.Jet.scalar(f(q))+w*d1(q)+(w*w)*(d2(q)/2)+(w*w*w)*(d3(q)/6)
 def atan(v):
     return jfun(v,np.arctan,lambda x:1/(1+x*x),lambda x:-2*x/(1+x*x)**2,lambda x:(6*x*x-2)/(1+x*x)**3)
 def trig(v,sine=False):
