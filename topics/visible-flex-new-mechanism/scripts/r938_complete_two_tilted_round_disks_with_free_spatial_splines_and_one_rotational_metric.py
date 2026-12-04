@@ -144,7 +144,7 @@ def ball_pairs(X,N,r,limit=700,minimum_distance=.035):
         d=X[None]-X[first:first+128,None];d2=np.sum(d*d,axis=2);diam=max(diam,float(np.sqrt(d2.max())))
         nd=np.einsum('ik,ijk->ij',N[first:first+128],d)
         for j,sg in enumerate((1.,-1.)):
-            defect=2*r*sg*nd-d2;ix=np.unravel_index(np.argmax(defect),defect.shape)
+            defect=np.where(d2>1e-12,2*r*sg*nd-d2,-1e30);ix=np.unravel_index(np.argmax(defect),defect.shape)
             if defect[ix]>maximum[j]:maximum[j]=float(defect[ix]);pairs[j]=[first+int(ix[0]),int(ix[1])]
             score=np.where(d2>minimum_distance**2,defect/np.maximum(d2,1e-15),-1e30)
             take=min(limit,score.size);ids=np.argpartition(score.ravel(),-take)[-take:]
@@ -220,6 +220,7 @@ class Objective:
     def jac(self,x):
         z=self.prepare(x);grid=self.grid;n=grid.n;W=z['state']['W'];N=z['state']['N'];area=z['state']['area'];local=z['local_count'];nb=z['ball_count']
         def mv(dx):
+            dx=np.asarray(dx).reshape(-1)
             C,G=self.model.split(dx);A=grid.geometry(C);H=grid.metric(G)
             part=np.einsum('tknc,knc->tn',z['w'],A)+np.einsum('tknc,knc->tn',z['g'],H)
             cross=np.cross(A[1],W[2])+np.cross(W[1],A[2]);dnormal=(cross-N*dot(N,cross)[:,None])/np.maximum(area[:,None],1e-14)
@@ -228,6 +229,7 @@ class Objective:
             ball=dot(z['dD'],XX[j]-XX[i])+dot(z['dN'],NN[i])
             return np.r_[part.ravel(),ball,self.reg*dx]
         def rmv(y):
+            y=np.asarray(y).reshape(-1)
             yl=y[:local].reshape(-1,n);A=np.einsum('tn,tknc->knc',yl,z['w']);H=np.einsum('tn,tknc->knc',yl,z['g'])
             yb=y[local:local+nb];i,j=z['ids'].T;point=np.zeros((n+len(self.hard[0]),3));normal=np.zeros_like(point)
             np.add.at(point,j,yb[:,None]*z['dD']);np.add.at(point,i,-yb[:,None]*z['dD']);np.add.at(normal,i,yb[:,None]*z['dN'])
