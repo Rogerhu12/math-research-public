@@ -190,6 +190,9 @@ def main():
     dlow=(ps['low']-ms['low'])/(2*eps);dhigh=(ps['high']-ms['high'])/(2*eps)
     direct=np.r_[[a@dlow@a for a in vl[:,-4:].T],[-a@dhigh@a/e**2 for a,e in zip(vh[:,:4].T,high[:4])]]
     # The linear() routine stores the four greatest dual then the four least primal rays.
+    ratio,angles,S,f=fitting[0].strongest_rotation(baseD)
+    g=S@f
+    direct=np.r_[direct,(f@dlow@f-ratio*(g@dhigh@g))/(2*np.sqrt(ratio))]
     audit=dict(response_error=float(abs(direct-base_rows[0][2]@y).max()),
           response_change=float(abs(direct).max()),area_derivative_error=float(abs((plus['finite_area']-minus['finite_area'])/(2*eps*target_area)-base_rows[1][2][0]@y)))
     emit('response_derivative',audit);report['response_derivative']=audit;save()
