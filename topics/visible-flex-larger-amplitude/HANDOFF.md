@@ -4,6 +4,8 @@
 
 ## 同步和保存
 
+真pull/rebase已读 9856a5fca434575c9017a0d76332b951c0e22e26；两README无差异。
+
 真pull/rebase已读 5284f73aea7d202be71cafa3d7ad77e81f89a258；两README无差异。
 
 真pull/rebase已读 d1e5fbc8c40edaacf2a1f53e51bbc4838eb89e11；两README无差异。
@@ -28,7 +30,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572，
 85b7e2079be5987d269de2f4f314a186d612325e。
 此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI推送60deabd后执行器曾断连，临时按根8/17 API expected-head普通快进保存；06:21已重建并真pull，06:21恢复CLI、06:27又断连，正文均已保，临时回API普通快进；每小时同步规则不变。
 
-根15保源/参数/run/SHA，数据只Actions工件；题<200000000B、H<10000B。run25/28/29仅压重复观察JSON，后两组直接净49174B、独立输入/失败/未知/全部叙述保持，交叉链固定原提交。run31/33/41直接净60131B；新run40一段与35六段重复观察JSON再净29688B，源参/输入/未知失败/全部其余行均未改，固址全文仍可重读。GLOBAL代理持续在岗。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
+根15仅保源/参数/run/SHA、数据只工件；题<200000000B、H<10000B。历史JSON容量明细见log，独立源参、输入、失败、全部非JSON行及固址原文均保。GLOBAL持续复核。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
 
 ## 当前可工作的完整曲面
 
@@ -42,7 +44,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572，
 
 真等经长run47433280165/job145391840973/artifact15894905948已整读：4真世界步后，独立129角/401纬线长度差4.17597e−7；原钟Gram .00870656437、κD10.00043337，失败。另真纬圈钟Gram .01707356，两个y公式差1.92132e−6；有限法弦/D .10005251不是reach下界。实际整父保存作后续联合world/角钟/径g，未将冻网评价当向零精化。[全部身份/实物与钟](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
 
-直接首基本式 c9e73f4a_first_gram.py+共享theta_cone已发布：真实世界、两个独立C²材料坐标与自由径向g联合解三Gram；角钟以实际谱对应凸锥降峰。首公开两臂为原2228和刚回实际mobile8（非新冷初值），每臂实际双向Jac/6起点×4相位。冻结抽样不冒充向零精化，LP失败不冒称严格不可行。[完整对象/公式/源参](notes/2026-12-05-c9e73f4a-first-gram.md)。
+直接首Gram首run47435695846两臂已实读：原2228/mobile固定纬下限.25720/.37458，真24相位Gram .21452/.34422。新版真harmonic guide+双共轭导、自由A及1/R改原2228初始化，M16局测.00668408、纬floor.00549311；正式M32/3新原型已发，实际回执待，后续从保存guide/state同世界续联合形变。两冻网评价不冒充向零精化。[源/公式/实跑身份](notes/2026-12-05-c9e73f4a-first-gram.md)。
 
 
 [全局方向图区间程序](notes/2026-12-05-c9e73f4a-mobile-embedding.md)已发：真2228肩、精确镜/帽二jet与物理输送接缝给径向投影正性，覆盖原图及任意正径向倍乘；真实mobile8配置/轴值另核。最终扩大轴盒的公开区间输出待回，不把嵌入条件当reach。
@@ -52,7 +54,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572，
 - R1305/R1306：原wide g配真腰或真卷帽已被严格排除；不能在该原g上只换初值继续。
 - R1307：共同无限平权遗漏法向势响应，仅排指定有界C²表达。
 - R1308：真强腰/两交叉帽的整球连续Codazzi张量及统一高模逆；Gauss未解。
-- **[R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)**：全未知材料圆作用的六维精确判据、实际矩阵流和全时最优固定g误差；三镜面下只有三条可能轴，另两轴处K及整镜腰K必须相等。当前2228极盘K=0、两轴腰K约+9.2864/−1.8917仅为数值读数，未声称严格或ppm排除。新构造可直接约束真实腰K一致并改形。
+- **[R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)**：任意球面材料旋转的六维精确判据与最优固定g全时误差；三镜图的可能轴及曲率必要条件已证。旧2228各轴K读数不是严格ppm排除；可变真实世界仍须求解。
 
 - **[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)**：真实单位经速且焊缝正交时，面积密度跨C²缝为C²，给全极强C²材料圆作用；圆平均固定g的全时谱误差等于单时整面误差。尚需实际肩的两余Gram、厚度和真像差。
 

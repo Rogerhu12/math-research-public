@@ -1,4 +1,4 @@
-name: Visible larger c9e73f4a independent two-coordinate first Gram
+name: Visible larger c9e73f4a harmonic material guide and free meridian profile
 on:
   workflow_dispatch:
     inputs:
@@ -6,10 +6,27 @@ on:
         description: 'Run five joint shape and direct metric steps after the prototype'
         type: boolean
         default: false
+      resume_artifact:
+        type: string
+        default: ''
+      archive_sha:
+        type: string
+        default: ''
+      guide_sha:
+        type: string
+        default: ''
+      chart_sha:
+        type: string
+        default: ''
+      state_member:
+        type: string
+        default: 'first0.json'
   push:
     paths:
       - '.github/workflows/visible-larger-c9e73f4a-first-gram.yml'
       - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_first_gram.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_harmonic_guide.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_theta_cone.py'
 permissions:
   contents: read
   actions: read
@@ -18,7 +35,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        kind: [archived, mobile]
+        kind: [archived]
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -28,6 +45,11 @@ jobs:
       MALLOC_ARENA_MAX: '1'
       KIND: ${{ matrix.kind }}
       TOPIC: topics/visible-flex-larger-amplitude/computations
+      RESUME_ID: ${{ inputs.resume_artifact }}
+      ARCHIVE_SHA: ${{ inputs.archive_sha }}
+      GUIDE_SHA: ${{ inputs.guide_sha }}
+      CHART_SHA: ${{ inputs.chart_sha }}
+      STATE_MEMBER: ${{ inputs.state_member }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,9 +77,6 @@ jobs:
           sources=[
             (47206025779,144610298046,15776480436,'b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','step3.json','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
             (47233290736,144705685635,15788110867,'02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659','shape4.json','2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b')]
-          import os
-          if os.environ['KIND']=='mobile':
-              sources.append((47430561435,145382420709,15895300855,'2fdb99810365c10b757b289174c24b0f1a92623b95c31ca0b537c4a29254e7e4','mobile8.json','e3904827485bd429682c24fb4a08b058b1f08f94e60b128af140ac4bccd5d8bd'))
           for run,job,artifact,zipsha,name,member in sources:
               src=Path('in.zip')
               for retry in range(6):
@@ -74,23 +93,40 @@ jobs:
               receipts.append(dict(run=run,job=job,artifact=artifact,zip_sha256=zipsha,name=options[0],bytes=len(payload),sha256=member))
           Path('out/inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
           PY
-      - name: Fit both actual material coordinates and check their four physical phases
+      - name: Fit the genuine pole-normalized chart and free radial metric
+        if: github.event_name != 'workflow_dispatch' || !inputs.full
         run: |
           set -euo pipefail
-          state=()
-          if [[ "$KIND" == mobile ]]; then
-            state=(--mobile-state mobile8.json --mobile-sha e3904827485bd429682c24fb4a08b058b1f08f94e60b128af140ac4bccd5d8bd)
-          fi
-          python "$TOPIC/c9e73f4a_first_gram.py" step3.json shape4.json out/prototype --kind "$KIND" "${state[@]}" --prototype --modes 4 --radial 12 --angles 15 --chart-steps 18 | tee out/prototype.jsonl
-      - name: Jointly deform the world with a free fixed rotational metric
+          python "$TOPIC/c9e73f4a_first_gram.py" step3.json shape4.json out/prototype --kind archived --prototype --modes 6 --radial 20 --angles 35 --chart-steps 12 --guide 32 --guide-factor 3 --guide-oversample 4 --reciprocal-profile | tee out/prototype.jsonl
+      - name: Restore a measured strong guide and its actual fixed metric
+        if: github.event_name == 'workflow_dispatch' && inputs.full && inputs.resume_artifact != ''
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,os,subprocess,time,zipfile
+          artifact=int(os.environ['RESUME_ID']);zip_path=Path('resume.zip')
+          for retry in range(6):
+              with zip_path.open('wb') as f:p=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{artifact}/zip'],stdout=f)
+              if p.returncode==0 and hashlib.sha256(zip_path.read_bytes()).hexdigest()==os.environ['ARCHIVE_SHA']:break
+              time.sleep(min(3*2**retry,40))
+          else:raise ValueError('wrong saved guide artifact')
+          with zipfile.ZipFile(zip_path) as z:
+              for name,key,out in [('guide.json','GUIDE_SHA','resume-guide.json'),(os.environ['STATE_MEMBER'],'CHART_SHA','resume-state.json')]:
+                  options=[n for n in z.namelist() if Path(n).name==name]
+                  if len(options)!=1:raise ValueError('ambiguous starting state')
+                  b=z.read(options[0])
+                  if hashlib.sha256(b).hexdigest()!=os.environ[key]:raise ValueError('wrong actual saved state')
+                  Path(out).write_bytes(b)
+          PY
+      - name: Jointly deform the real world with both independent coordinates
         if: github.event_name == 'workflow_dispatch' && inputs.full
         run: |
           set -euo pipefail
-          state=()
-          if [[ "$KIND" == mobile ]]; then
-            state=(--mobile-state mobile8.json --mobile-sha e3904827485bd429682c24fb4a08b058b1f08f94e60b128af140ac4bccd5d8bd)
+          extra=()
+          if [[ -n "$RESUME_ID" ]]; then
+            extra=(--guide-in resume-guide.json --guide-sha "$GUIDE_SHA" --chart-in resume-state.json --chart-sha "$CHART_SHA")
           fi
-          python "$TOPIC/c9e73f4a_first_gram.py" step3.json shape4.json out/joint --kind "$KIND" "${state[@]}" --modes 10 --radial 28 --angles 33 --steps 5 --chart-steps 18 | tee out/joint.jsonl
+          python "$TOPIC/c9e73f4a_first_gram.py" step3.json shape4.json out/joint --kind archived --modes 6 --radial 20 --angles 35 --chart-steps 12 --steps 5 --trust .004 --guide 32 --guide-factor 3 --guide-oversample 4 --reciprocal-profile "${extra[@]}" | tee out/joint.jsonl
       - name: Record all physical and gauge hashes
         if: always()
         run: find out -type f -exec sha256sum {} + | sort

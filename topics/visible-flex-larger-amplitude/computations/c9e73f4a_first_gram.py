@@ -86,7 +86,8 @@ def arc_data(g,q,with_shape):
 
 
 class Chart:
-    def __init__(self,g,modes,nrad):
+    def __init__(self,g,modes,nrad,reciprocal=False,rich=False):
+        self.reciprocal,self.rich,self.guide=reciprocal,rich,None
         self.mobile=isinstance(g,mobile.Mobile)
         self.L,self.rho=g.l,g.rho
         self.edge=.014 if self.mobile else 0.
@@ -94,11 +95,27 @@ class Chart:
         breaks=np.unique(np.r_[np.linspace(0,1,nrad+1),.025,.05,.09,.15,.33,.66,.90,.96])
         self.V=field_basis(self.edge,breaks,3)
         self.Q=field_basis(self.edge,breaks,3 if self.mobile else 2)
-        self.R=field_basis(self.flat,breaks,3 if self.mobile else 2)
+        if rich and not self.mobile:
+            # Across the mirrored waist latitude is odd and angle is even.
+            # Their first radial speed and angular value are genuinely free.
+            def add_waist(basis,derivative,indices):
+                knots=basis.t;eye=np.eye(len(knots)-4);allB=BSpline(knots,eye,3)
+                row=allB(0.,derivative)
+                i,j=indices
+                entry=eye[:,i]-(row[i]/row[j])*eye[:,j]
+                return BSpline(knots,np.column_stack((entry,basis.c)),3)
+            self.V=add_waist(self.V,2,(1,2))
+            self.Q=add_waist(self.Q,1,(0,1))
+        metric_cuts=np.unique(np.r_[breaks,np.linspace(0.,1.,3*g.j+1)]) if rich else breaks
+        self.R=field_basis(self.flat,metric_cuts,3 if self.mobile else 2)
         self.k=2*np.arange(modes+1)
         self.nv=self.V.c.shape[1]*len(self.k)
         self.nq=self.Q.c.shape[1]*(len(self.k)-1)
-        self.nr=self.R.c.shape[1];self.n=self.nv+self.nq+self.nr+1
+        self.nr=self.R.c.shape[1];self.n=self.nv+self.nq+self.nr+(self.nr if rich else 1)
+        self.area_integral=self.R.integrate(self.flat,1.)
+
+    def length(self,c):
+        return self.L+(self.area_integral@c[-self.nr:] if self.rich else c[-1])
 
     def basis(self,t,u):
         k=self.k
@@ -112,17 +129,25 @@ class Chart:
         return design(self.V,k,False),design(self.Q,k[1:],True)
 
     def reference(self,v,rW,c,jac):
-        B=meridian(self.R,v);B1=meridian(self.R,v,1)
+        B=meridian(self.R,v);B1=meridian(self.R,v,1);baseB=B
         a,at,_=cut(v,self.flat,.91)
         lin=self.rho+self.L*(1-v)
         off=self.nv+self.nq
-        r=a*rW+(1-a)*lin+B@c[off:-1]
-        rv=at*(rW-lin)-(1-a)*self.L+B1@c[off:-1]
+        if self.reciprocal:
+            h=a/rW+(1-a)/lin+B@c[off:off+self.nr]
+            hv=at*(1/rW-1/lin)+(1-a)*self.L/lin**2+B1@c[off:off+self.nr]
+            r=1/h;rv=-r*r*hv;drW=r*r*a/rW**2
+            if jac:B=-r[:,None]**2*B
+        else:
+            r=a*rW+(1-a)*lin+B@c[off:off+self.nr]
+            rv=at*(rW-lin)-(1-a)*self.L+B1@c[off:off+self.nr];drW=a
         b,b1,b2=cut(v,.08,.92)
         # Axial physical arclength is L*v + sigma*(1-b), allowing its actual total.
-        A=self.L-c[-1]*b1
-        Av=-c[-1]*b2
-        return r,rv,A,Av,a,-b1,(sparse.csr_matrix(B) if jac else None)
+        if self.rich:
+            A=self.L+baseB@c[-self.nr:];Av=B1@c[-self.nr:];sig=sparse.csr_matrix(baseB) if jac else None
+        else:
+            A=self.L-c[-1]*b1;Av=-c[-1]*b2;sig=-b1
+        return r,rv,A,Av,drW,sig,(sparse.csr_matrix(B) if jac else None)
 
 
 class Bank:
@@ -163,6 +188,7 @@ class Bank:
         base.extend([U+c*(phase[:,0]-U),ct*(phase[:,0]-U)+c*rate[:,0]*phit,
                      1+c*(rate[:,0]*phiu-1)])
         self.base=np.asarray(base)
+        if chart.guide is not None:self.base+=chart.guide.fields(self.t,self.u)
         if jac:
             dx=rowtimes(X0[0]/L,B)
             ds=rowtimes(S0[0]/L,B)+rowtimes(X0[0]/L,D)
@@ -195,7 +221,8 @@ class Bank:
                 vpart=rowtimes(a,self.vB[0])+rowtimes(vi,self.vB[1+i])+rowtimes(vj,self.vB[1+j])
                 qpart=rowtimes(qi,self.qB[1+i])+rowtimes(qj,self.qB[1+j])
                 rpart=rowtimes(2*R*qq,B)
-                J.append(sparse.hstack([vpart,qpart,rpart,(2*A*sig*vv)[:,None]],format='csr'))
+                apart=rowtimes(2*A*vv,sig) if self.ch.rich else (2*A*sig*vv)[:,None]
+                J.append(sparse.hstack([vpart,qpart,rpart,apart],format='csr'))
                 if shape:
                     d=self.dbase
                     JS.append(rowtimes(a,d[0])+rowtimes(vi,d[1+i])+rowtimes(vj,d[1+j])
@@ -214,17 +241,46 @@ class Bank:
         info=dict(peak=float(actual.max()),rms=float(np.sqrt(np.mean(actual**2))),
                   inverse_peak=float(np.max(abs(eigen))),v_t_min=float(min(vt)),angle_u_min=float(min(qu)),
                   det_min=float(min(det)),R_min=float(min(R)),A_min=float(min(A)),
-                  latitude_range=[float(min(v)),float(max(v))],meridian_length=float(self.ch.L+c[-1]))
+                  latitude_range=[float(min(v)),float(max(v))],waist_to_rim_length=float(self.ch.length(c)),waist_to_pole_length=float(self.ch.length(c)+self.ch.rho))
         return res,info,(white(J) if der else None),(white(JS) if shape else None)
 
     def initialize(self):
         ch=self.ch;c=np.zeros(ch.n)
         v,vt,vu,q,qt,qu=self.fields(c)
         R,Rv,A,Av,lift,sig,B=ch.reference(v,self.rW,c,True)
-        if qu.min()<=0:raise ArithmeticError('initial arc did not give a positive azimuth')
-        target=np.sqrt(np.maximum(self.I[2]-(A*vu)**2,.01*self.I[2]))/qu
-        N=(B.T@B).toarray();N.flat[::len(N)+1]+=1e-6
-        c[ch.nv+ch.nq:-1]=np.linalg.solve(N,B.T@(target-R))
+        det=vt*qu-vu*qt
+        if min(qu.min(),det.min())<=0:raise ArithmeticError('the starting chart changed its orientation')
+        E,F,G=self.I
+        center=np.sqrt(E*qu**2-2*F*qt*qu+G*qt**2)/det
+        target=np.sqrt(E*vu**2-2*F*vt*vu+G*vt**2)/det
+        B=sparse.csr_matrix(meridian(ch.R,v));off=ch.nv+ch.nq
+        def solve(y,y0):
+            W=rowtimes(1/np.maximum(.01,y),B)
+            normal=(W.T@W).toarray()
+            # Penalize second differences only in unobserved or weakly observed reference rows.
+            D=np.diff(np.eye(ch.nr),2,axis=0)
+            normal+=1e-5*(D.T@D)+1e-9*np.eye(ch.nr)
+            least=np.linalg.solve(normal,W.T@((y-y0)/np.maximum(.01,y)))
+            if not ch.rich:return least
+            from scipy.optimize import linprog
+            f=(y0-y)/np.maximum(.01,y)
+            N,n=W.shape
+            block=sparse.vstack((W,-W),format='csr')
+            J=sparse.hstack((block,-np.ones((2*N,1))),format='csr')
+            rhs=np.r_[-f,f]
+            first=linprog(np.r_[np.zeros(n),1.],A_ub=J,b_ub=rhs,
+                          bounds=[(-15.,15.)]*n+[(0.,None)],method='highs')
+            if not first.success:raise ArithmeticError('fixed-coordinate radial Chebyshev fit failed')
+            eps=first.x[-1]*1.002+5e-7
+            near=sparse.vstack((sparse.eye(n),-sparse.eye(n)),format='csr')
+            JJ=sparse.vstack((sparse.hstack((block,sparse.csr_matrix((2*N,1)))),
+                              sparse.hstack((near,-np.ones((2*n,1))))),format='csr')
+            nextfit=linprog(np.r_[np.zeros(n),1.],A_ub=JJ,b_ub=np.r_[rhs+eps,least,-least],
+                            bounds=[(-15.,15.)]*n+[(0.,None)],method='highs')
+            return nextfit.x[:-1] if nextfit.success else first.x[:-1]
+        if ch.reciprocal:c[off:off+ch.nr]=solve(1/target,1/R)
+        else:c[off:off+ch.nr]=solve(target,R)
+        if ch.rich:c[-ch.nr:]=solve(center,np.full_like(center,ch.L))
         return c
 
 
@@ -316,8 +372,18 @@ def optimize_angle(bank,c):
     Dz=rowtimes(s*vt,bank.qB[2])-rowtimes(s*vu,bank.qB[1])
     basis=bank.ch
     weight=np.tile(1.+(basis.k[1:]/basis.k[-1])**2,basis.Q.c.shape[1])
-    cone=AngularCone(A*w,b,z,Db.toarray(),Dz.toarray(),(len(bank.t),len(bank.u)),weight)
-    before=bank.evaluate(c)[1];start=cone.maximum(np.zeros(basis.nq))
+    inputs={}
+    if basis.reciprocal:
+        # For current R the relative inverse radius after a coefficient
+        # variation is 1 + R * (new_h-old_h).  The hard reciprocal
+        # lift at the two ends is fixed in this subproblem.
+        zeros=sparse.csr_matrix((len(v),basis.nr))
+        Db=sparse.hstack((Db,zeros),format='csr');Dz=sparse.hstack((Dz,zeros),format='csr')
+        H=sparse.hstack((sparse.csr_matrix((len(v),basis.nq)),
+                         sparse.csr_matrix(R[:,None]*meridian(basis.R,v))),format='csr')
+        weight=np.r_[weight,np.full(basis.nr,.5)];inputs['H']=H.toarray()
+    cone=AngularCone(A*w,b,z,Db.toarray(),Dz.toarray(),(len(bank.t),len(bank.u)),weight,**inputs)
+    before=bank.evaluate(c)[1];start=cone.maximum(np.zeros(len(weight)))
     if abs(before['peak']-start)>2e-8*max(1.,start):
         raise ArithmeticError('fixed-phase and world Gram eigenvalues disagree')
     if not np.isfinite(start) or start>=.99:
@@ -325,7 +391,7 @@ def optimize_angle(bank,c):
              reason='the current clock is outside the epsilon<1 branch')
         return c,before
     dx,history=cone.solve(6)
-    cc=c.copy();cc[basis.nv:basis.nv+basis.nq]+=dx
+    cc=c.copy();cc[basis.nv:basis.nv+len(dx)]+=dx
     result=bank.evaluate(cc)[1]
     keep=admissible(result) and result['peak']<=before['peak']+1e-10
     emit('fixed_latitude_angular_cone',radial_floor=cone.fixed_floor,initial=start,actual=result['peak'],
@@ -439,25 +505,56 @@ def main():
     p.add_argument('--angles',type=int,default=33);p.add_argument('--steps',type=int,default=5)
     p.add_argument('--chart-steps',type=int,default=16);p.add_argument('--trust',type=float,default=.0016)
     p.add_argument('--prototype',action='store_true')
+    p.add_argument('--reciprocal-profile',action='store_true')
+    p.add_argument('--guide',type=int,default=0);p.add_argument('--guide-factor',type=int,default=2)
+    p.add_argument('--guide-oversample',type=int,default=3)
+    p.add_argument('--guide-in',type=Path);p.add_argument('--guide-sha')
+    p.add_argument('--chart-in',type=Path);p.add_argument('--chart-sha')
     a=p.parse_args();make,g=family(a)
-    ch=Chart(g,a.modes,a.radial);t,u=grid(g,ch,a.angles)
-    if a.prototype:
+    ch=Chart(g,a.modes,a.radial,a.reciprocal_profile,bool(a.guide));t,u=grid(g,ch,a.angles)
+    if a.prototype and not a.guide:
         t=np.unique(np.r_[np.linspace(0,1,23),ch.edge,.025,.06,.11,.16,.27,.7,.89]);u=np.linspace(0,PI/2,a.angles)
     a.out.mkdir(parents=True,exist_ok=True)
-    initial_bank=Bank(g,ch,t,u)
-    c,m=fit(initial_bank,None,a.chart_steps,True)
-    c,m=optimize_angle(initial_bank,c)
-    del initial_bank
+    guide_hash=None
+    if a.guide:
+        from c9e73f4a_harmonic_guide import Guide
+        if a.guide_in:
+            ch.guide=Guide.read(a.guide_in,a.guide_sha);report=dict(restored=a.guide_sha)
+        else:
+            ch.guide,report=Guide.build(g,ch,a.guide,a.guide_factor,a.guide_oversample)
+        guide_hash=ch.guide.save(a.out/'guide.json')
+        emit('genuine_harmonic_material_guide',sha256=guide_hash,**report)
+    if bool(a.chart_in)!=bool(a.guide_in):raise ValueError('resume the actual saved guide and coordinate state together')
+    if a.chart_in:
+        buf=a.chart_in.read_bytes()
+        if not a.chart_sha or hashlib.sha256(buf).hexdigest()!=a.chart_sha:raise ValueError('wrong coordinate state')
+        d=json.loads(buf)
+        if (d['world']!=a.kind or d['fixed_guide_sha256']!=guide_hash or d['angular_modes']!=a.modes or
+            d['radial_intervals']!=a.radial or d['reciprocal_profile']!=a.reciprocal_profile or
+            d['base_sha256']!=hashlib.sha256(a.source.read_bytes()).hexdigest() or
+            d['warm_sha256']!=hashlib.sha256(a.warm.read_bytes()).hexdigest() or
+            d.get('source_shape_sha256')!=a.mobile_sha):
+            raise ValueError('saved physical world, basis and guide do not match')
+        g=make(np.array(d['world_shape']))
+        c=np.array(d['coordinates_and_fixed_metric'])
+        if c.shape!=(ch.n,):raise ValueError('saved material chart has the wrong size')
+        m=Bank(g,ch,t,u).evaluate(c)[1];emit('resumed_actual_first_Gram',sha256=a.chart_sha,fit=m)
+    else:
+        initial_bank=Bank(g,ch,t,u)
+        c,m=fit(initial_bank,None,a.chart_steps,True)
+        c,m=optimize_angle(initial_bank,c)
+        del initial_bank
     check(Bank(g,ch,np.array([0.,1.]),np.array([0.,PI/2])),make,c)
     def write(it):
         d=dict(world=a.kind,world_shape=g.z.tolist(),coordinates_and_fixed_metric=c.tolist(),
-               angular_modes=a.modes,radial_intervals=a.radial,cap_native=True,
-               base_sha256=hashlib.sha256(a.source.read_bytes()).hexdigest(),
+               angular_modes=a.modes,radial_intervals=a.radial,reciprocal_profile=a.reciprocal_profile,cap_native=True,
+               base_sha256=hashlib.sha256(a.source.read_bytes()).hexdigest(),fixed_guide_sha256=guide_hash,full_meridian_profile=bool(a.guide),
                warm_sha256=hashlib.sha256(a.warm.read_bytes()).hexdigest(),source_shape_sha256=a.mobile_sha)
         f=a.out/f'first{it}.json';f.write_text(json.dumps(d,sort_keys=True)+'\n')
         return hashlib.sha256(f.read_bytes()).hexdigest()
     emit('initial_explicit_clock',fit=m,core=cap_and_waist(g,ch,c),state_sha256=write(0))
     if a.prototype:
+        if a.guide:emit('frozen_genuine_guide_grid',rules=audit(g,ch,c,a.angles))
         emit('prototype_actual_material_phases',probes=clock_probes(g,ch,c),geometry=mobile.ham.state_geometry(g));return
     geo=mobile.ham.state_geometry(g)
     for it in range(a.steps):
