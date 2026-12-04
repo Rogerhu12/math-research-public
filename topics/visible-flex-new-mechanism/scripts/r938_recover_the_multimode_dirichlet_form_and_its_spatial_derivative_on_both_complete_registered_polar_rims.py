@@ -116,16 +116,39 @@ class BoundaryForms:
         if min(high)<=0:raise ArithmeticError('Invalid positive primal form')
         return low,vl,high,vh
 
+    def rotation(self,angles):
+        S=np.eye(self.count)
+        for i,angle in enumerate(angles):
+            c=np.cos(angle);v=np.sin(angle);Q=np.array([[c,-v],[v,c]])
+            for start in (1,1+2*self.order):
+                off=start+2*i;S[off:off+2,off:off+2]=Q
+        return S
+
+    def strongest_rotation(self,sol):
+        # A different simultaneous rotation at the two rims is allowed for each Fourier order.
+        # Every rotational reference commutes with all of them at every terminal phase.
+        trial=[np.pi*np.asarray([(i>>k)&1 for k in range(self.order)]) for i in range(1,2**self.order)]
+        shifts=(np.sqrt(np.arange(2,self.order+2))[None,:]*np.arange(1,38)[:,None])%1
+        trial.extend(TAU*shifts)
+        best=(-np.inf,None,None,None)
+        for angles in trial:
+            S=self.rotation(angles)
+            top,vec=eigh(sol['low'],S.T@sol['high']@S,subset_by_index=[self.count-1,self.count-1],check_finite=False)
+            if top[0]>best[0]:best=(float(top[0]),angles,S,vec[:,0])
+        return best
+
     def report(self,sol,T,delta):
         low,vl,high,vh=self.extremes(sol,T,delta)
         ref=self.reference(T,delta)
         gap=eigh(sol['high']-sol['low'],ref,eigvals_only=True)
+        ratio,ph,_,_=self.strongest_rotation(sol)
         split=[]
         for at in range(1,self.count,2):
             v=eigh(sol['low'][at:at+2,at:at+2],eigvals_only=True).max()
             w=eigh(sol['high'][at:at+2,at:at+2],eigvals_only=True).min()
             split.append(float((v-w)/(v+w)))
-        return dict(modulus=float(T),relative_phase=float(delta),excess=float(max(low[-1]-1,1/high[0]-1)),
+        return dict(modulus=float(T),relative_phase=float(delta),excess=float(max(low[-1]-1,1/high[0]-1,np.sqrt(max(0.,ratio))-1)),
+                    all_clocks_rotation_ratio=ratio,all_clocks_epsilon_lower=float((ratio-1)/(ratio+1)),independent_rotations=ph.tolist(),
                     maximal_lower=float(low[-1]),minimal_upper=float(high[0]),
                     primal_dual_gap=[float(gap[0]),float(gap[-1])],single_rim_phase_lower_epsilon=float(max(split)),
                     primal_capacity=float(sol['high'][0,0]),dual_capacity=float(sol['low'][0,0]))
@@ -157,4 +180,12 @@ class BoundaryForms:
                 if target=='dual':v=ev[j]-1
                 else:v=1/ev[j]-1;stress*=-1/ev[j]**2
                 vals.append(float(v));stresses.append(stress)
+        ratio,_,S,f=self.strongest_rotation(sol)
+        def stress(grad):
+            a=np.einsum('nij,nj->ni',sol['inverse'],grad)
+            s=(a*grad).sum(axis=1);frame=sol['tangent'];ray=np.einsum('ni,nic->nc',a,frame)
+            return (s[:,None,None]*(sol['inverse']@frame)-2*a[:,:,None]*ray[:,None,:])*sol['measure'][:,None,None]
+        vl=sol['gradient_low']@f;vh=sol['gradient_high']@(S@f)
+        vals.append(np.sqrt(ratio)-1)
+        stresses.append((-stress(vl)-ratio*stress(vh))/(2*np.sqrt(ratio)))
         return np.asarray(vals),np.stack(stresses)
