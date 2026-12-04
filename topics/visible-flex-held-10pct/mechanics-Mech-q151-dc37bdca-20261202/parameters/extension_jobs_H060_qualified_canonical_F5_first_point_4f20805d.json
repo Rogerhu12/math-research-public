@@ -1,0 +1,29 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "First actual source equilibrium in the already qualified fixed canonical F5 space.",
+  "source_parameters": [
+    "parameters/amplitude_H060_qualified_canonical_F5_first_point_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "H060-qualified-canonical-F5-first5-natural-and-equilibrium",
+      "script": "amplitude_actual_canonical_F5_first_point_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_qualified_canonical_F5_first_point_4f20805d.json",
+        "--plan-sha",
+        "4c6fb61a1b050824c6e75adff3dc017995b8891562938a2469493565ac550651",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

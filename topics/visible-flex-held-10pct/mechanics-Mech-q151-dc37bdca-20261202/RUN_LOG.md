@@ -528,3 +528,9 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 第62批源 `c2121ceae9e4854ea7b96ecb2fd377bdf532326c` 已由普通PR69合至 `e68c5d597f658b37ccad6ae7dffab6cf3c27511a`，实际触发#68 [run 47235743285](https://github.com/Rogerhu12/math-research-public/actions/runs/47235743285)。UTC 00:33:58 公库已实际拉取，根README为 `b9484a599d60e395cafa7258690df32bca330fc2`；私库00:35:51 UTC实际拉取时为 `f91824ac60d4bc6180e9920d249caacfde83f714`。
 
 新收0.2 mm固定90°细垫、H150/0.1三角30态，以及90°M7和W1各自的真实计算终点。报告列出14个选定实态的三层最大绝对主应变。第63批登记两个手持作业和三个自由壳作业，[冻结请求](parameters/extension_jobs_4f20805d_batch63.json) 共3719 B，SHA256 `b0ce37abebfb7267668538297290dd9508eeced829432ed1b073a63d4c7e471a`。手持局部空间的共同天然度量采用原生旧块、新旧交叉块与新增块。固定厚度的谷鞍能差与临界厚度中心分开验收，真实G5和后续空间实测另记。
+
+### 2026-12-04 09:25（Asia/Taipei） 第64批，固定材料相位字典几何实收及首点计算
+
+第63批源 `6e165cdd5720471b398997ffb0ade701a94f8b60` 已由PR70合至 `41dc56d341bd22ac10278a14e019f577acb7f7d0`，Actions #69 [run 47238973475](https://github.com/Rogerhu12/math-research-public/actions/runs/47238973475) 已启动。本轮执行服务返回502。UTC 01:23经API核对两仓main的README，公、私两份仍分别为 `b9484a599d60e395cafa7258690df32bca330fc2`、`f91824ac60d4bc6180e9920d249caacfde83f714`，只计远端文件身份核对。
+
+#62 [真实几何回件](notes/canonical_F5_geometry_received_4f20805d.md) 在16组实际材料节点通过，天然矩阵与驻定两个结果待算。唯一新作业直接恢复原几何工件，计算0.6 mm真实首点。后续历史入口已备，待首点实收。原手持与定幅作业继续沿各自真实来源运行。[冻结请求](parameters/extension_jobs_4f20805d_batch64.json)，845 B，SHA256 `660b2b36e48789b581e6adf6cf325850bc892eef64165e7fd620f587e773138a`。

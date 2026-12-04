@@ -114,6 +114,8 @@ RECEIPTS = (
      ('batch62_actual_soft_return295_and_fixed_out30_fine_pad', 'batch62_actual_H040_force_and_surface_candidates', 'batch62_actual_H8_D40_angular_source_fields', 'batch62_actual_a30_K81_M5_radial_bracket', 'batch62_four_true_successors')),
     ('extension_progress69_held_strain_peaks_and_two_independent_thin_wall_axes_4f20805d.json', 'c1eb249efc61a0651db9ef508a25515087fa91f488b29a14ca222f40d49546f0',
      ('batch63_held_three_layer_strains_at_fourteen_selected_fields', 'batch63_actual_H020_K24_fine_fixed_90_and_two_penalties', 'batch63_actual_H060_pressure_local_successor', 'batch63_actual_three_H010_original_paths', 'batch63_actual_original64_M7_G3_outer_budget_and_common_wall', 'batch63_actual_H010_local_reference_not_yet_identified', 'batch63_prepared_five_source_requests')),
+    ('extension_progress70_actual_fixed_material_F5_geometry_and_first_point_4f20805d.json', '12d1d996f21766a9678641d65d8d18f119b23f75898da3664e18fbc975b4ce34',
+     ('batch64_fixed_material_geometry_and_state_transfer', 'batch64_actual_one_F5_qualified_first_point_next', 'batch64_actual_full_cycle_successor_preparation', 'batch64_registered_single_request')),
 )
 
 
