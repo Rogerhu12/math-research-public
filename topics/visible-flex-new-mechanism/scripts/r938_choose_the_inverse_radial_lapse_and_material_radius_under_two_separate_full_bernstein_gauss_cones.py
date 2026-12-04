@@ -45,9 +45,11 @@ class Edges:
         if side:return np.full_like(t,1/self.L**2),self.S*np.sin(self.cut+(1-t)*self.L/self.S)
         x=t*self.L/float(self.oldL)
         return 1/(self.L**2*self.polys[0](x)),np.sqrt(self.polys[1](x))
-    def outside(self,left,kmax):
+    def outside(self,left,right,kmax):
         x=ar(left)*ar(self.L)/ar(self.oldL);coef=[left_part(c,x) for c in self.raw]
-        return old.core.gauss(*coef,ar(left)*ar(self.L),Q(float(kmax)),4),bool(1/ar(self.S)**2 < ar(kmax))
+        top=ar(self.cut)+(1-ar(right))*ar(self.L)/ar(self.S)
+        positive=ar(self.cut)>0 and top<arb.pi() and top>=ar(self.cut)
+        return old.core.gauss(*coef,ar(left)*ar(self.L),Q(float(kmax)),4),bool(positive and 1/ar(self.S)**2 < ar(kmax))
 
 def form(field):
     F=field
@@ -172,6 +174,6 @@ class Profiles:
             ok=all(x>0 for x in p+alpha) and all(ar(self.kmax)*y>=abs(x) for x,y in zip(K,P))
             cert=cert and ok;minimumP=min(minimumP,pos);minimumA=min(minimumA,ap);small=min(small,margin)
             proof.append(dict(span=i,positive=bool(ok),margin=margin))
-        other,cap=self.e.outside(self.x[0],self.kmax)
+        other,cap=self.e.outside(self.x[0],self.x[-1],self.kmax)
         return dict(passed=bool(cert and other[-1] and cap),open_left_gauss=other,open_right_gauss=cap,
                     minimum_center_radius=minimumP,minimum_inverse_lapse=minimumA,minimum_bernstein_gauss_margin=small,spans=proof)
