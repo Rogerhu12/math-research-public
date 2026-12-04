@@ -1,0 +1,155 @@
+{
+  "source": {
+    "run_id": 47261821872,
+    "job_id": 144802902431,
+    "artifact_id": 15807712612,
+    "archive_sha256": "45f86b9a9beb0f629d6d6065f927c47f64945b8c5c3730e9fe2869ee6e3c9d2a",
+    "revision": "424e85e6bb714c12861dae4b117ec92898f8f8f2",
+    "case": "escape-a90-original64-actual-K81-h005-saddle-material-peak512",
+    "manifest": {
+      "path": "results/runs/47261821872/extension-1-escape-a90-original64-actual-K81-h005-saddle-material-peak512/run.json",
+      "bytes": 1804,
+      "sha256": "4e8839f9891638d513cf430f3dc1d126c342e10328ed65ddb611632fd5aea4f7"
+    },
+    "result": {
+      "path": "results/runs/47261821872/extension-1-escape-a90-original64-actual-K81-h005-saddle-material-peak512/output/saddle_material_peaks.json",
+      "bytes": 11858,
+      "sha256": "60c1fb7a8270b41b2cce6aff2169d205a4cb0cc2777ff5d415b6c251117b3b79"
+    },
+    "physical_parent": {
+      "path": "results/fold_a90_actual_K81_M5_common_h005_angular_received_4f20805d.json",
+      "sha256": "f6adfd495df4e20124cf316aaf0e8a26120beeedfdf4b5800a8cc961d3830ea4",
+      "bytes": 7469
+    }
+  },
+  "degree": 90,
+  "K": 81,
+  "M": 5,
+  "h_mm": 0.005,
+  "field": {
+    "jet_relative": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "npz_sha256": "e45e60da30d8ca404bfd390e77dd9739f9e090a079d20a66ea1d65863f8102e2",
+    "role": "saddle",
+    "x_sha256": "7390122366402ca01d5b5c810bbda9b68f7b56120b3da03f27a4248cdf6f4b85"
+  },
+  "source_blocks": 1110,
+  "original_unresolved_metrics": [
+    "interior_abs",
+    "mid_abs",
+    "surface_abs"
+  ],
+  "measured": {
+    "mid_abs": {
+      "original_128_256_relative": 0.05780801157617539,
+      "source_nodes": {
+        "absolute_difference": 0,
+        "coarse": 0.00012982258950356335,
+        "fine": 0.00012982258950356335,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0
+      },
+      "source_nodes_and_two_equators_and_two_original_rings": {
+        "absolute_difference": 0,
+        "coarse": 0.00012982258950356335,
+        "fine": 0.00012982258950356335,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0
+      },
+      "new_odd_G5_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd_256",
+        "q": 0.054442440716022396,
+        "side": -1,
+        "theta_deg": 259.453125,
+        "value": 0.00012807647577464564
+      }
+    },
+    "exterior_abs": {
+      "original_128_256_relative": 0,
+      "source_nodes": {
+        "absolute_difference": 0,
+        "coarse": 0.00013834313060123385,
+        "fine": 0.00013834313060123385,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0
+      },
+      "source_nodes_and_two_equators_and_two_original_rings": {
+        "absolute_difference": 0,
+        "coarse": 0.0001383438021786433,
+        "fine": 0.0001383438021786433,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0
+      },
+      "new_odd_G5_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd_256",
+        "q": 0.00014981595351801376,
+        "side": 1,
+        "theta_deg": 269.296875,
+        "value": 0.00013562006052652255
+      }
+    },
+    "interior_abs": {
+      "original_128_256_relative": 0.044736582064629465,
+      "source_nodes": {
+        "absolute_difference": 0,
+        "coarse": 0.00016078352825673312,
+        "fine": 0.00016078352825673312,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0
+      },
+      "source_nodes_and_two_equators_and_two_original_rings": {
+        "absolute_difference": 0,
+        "coarse": 0.00016078352825673312,
+        "fine": 0.00016078352825673312,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0
+      },
+      "new_odd_G5_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd_256",
+        "q": 0.0567493170260984,
+        "side": -1,
+        "theta_deg": 260.859375,
+        "value": 0.00015917425677231247
+      }
+    },
+    "surface_abs": {
+      "original_128_256_relative": 0.044736582064629465,
+      "source_nodes": {
+        "absolute_difference": 0,
+        "coarse": 0.00016078352825673312,
+        "fine": 0.00016078352825673312,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0
+      },
+      "source_nodes_and_two_equators_and_two_original_rings": {
+        "absolute_difference": 0,
+        "coarse": 0.00016078352825673312,
+        "fine": 0.00016078352825673312,
+        "passes_2pct": true,
+        "relative_to_abs_fine": 0
+      },
+      "new_odd_G5_location": {
+        "chart": "shoulder",
+        "material_location": "new_odd_256",
+        "q": 0.0567493170260984,
+        "side": -1,
+        "theta_deg": 260.859375,
+        "value": 0.00015917425677231247
+      }
+    }
+  },
+  "passed_azimuth_sampling_for_all_reported_peaks": true,
+  "new_equilibria": 0,
+  "new_deformed_hessians": 0,
+  "new_energy_integrals": 0,
+  "displacement_space_verified": false
+}
