@@ -19,7 +19,9 @@
 
 ## 最新证明与复核
 
-- [R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md)。任意p^b原点精确norm、whole trace Sha=0、实际permutation点格及old Sha exact WC cap全核。对strict原点使用第一批射线之后的新partial relaxed β；正式BT Th2.6 specialization与BKO B.3直接给解析秩一，不增添Robert整归一。两轴无mixed点的联合cap上界及同线exact kernel都已在真实点格证明。继续所有projective directions及真实p局部整gluing。
+- [R1131：同一真实平面的全部循环方向具有同一个指定原线](results/R1131-every-projective-direction-in-one-true-plane-has-the-same-prescribed-original-line.md)。root/cm全核；一平面全部p+1子域each D/I全trace Sha=0、analytic rank1、同一old残余kz，精确point norm或整个old WC核；actual p-local指数π^ε。已与旧U/D每边范数区分。全plane局部增广格的一阶两系数仍待真实global点。
+
+- [R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md)。已推1277aa9ecf1a771c5f36199562e5c76c6c1772f1。任意p^b原点精确norm、whole trace Sha=0、实际permutation点格及old Sha exact WC cap全核。对strict原点使用第一批射线之后的新partial relaxed β；正式BT Th2.6 specialization与BKO B.3直接给解析秩一，不增添Robert整归一。两轴无mixed点的联合cap上界及同线exact kernel都已在真实点格证明。继续所有projective directions及真实p局部整gluing。
 
 - [R1129](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)已推9b48c6cbd19093a8a3ff583676a7fe3b60de1d0e：同一B_*/L的whole F=(O/π^p)^{d+2}，pF=F[π]；各unit mixed真实p阶norm源可满，但可除性仍欠。
 - [R1128](results/R1128-full-double-trace-kernels-and-all-depth-norms-of-the-original-usual-sha.md)已推50e70bf5abdb3453827685ea1d7b2250504cbc58：任意深完整双augmentation Sel=0，same unit mixed norm=N1+N2−p^b，whole mixed为同一旧WC群；两q轴whole trace Sha=(W/p^b)^d、[t]≈base Sha[p^b]。
@@ -29,13 +31,13 @@
 
 两库partial clone；私库仅本题QUEUE为本会话进行中，研究只写公开库。每小时且发表前真实pull，每次比较根/课题README；改变只读差异立刻执行。每条结论单独commit/push，nonFF立即pull --rebase再推，不force。三代理Astra ultra，专职全局代理不改派局部；数学计算只公开Actions；token只临时CLI不入文件/日志。
 
-23:38推送pack-objects signal9及执行器重置，23:46恢复后R1129及所有可读草稿保全，23:48重建tree:0 clone，23:49补推成功。当前真实公开工作树 `/dev/shm/rank2-e59f2d70/recovery-2349/public-checkout`、gitdir为同目录public-git；scratch旧工作树保留，不作为当前提交源。私库23:10真实pull后.git随重置丢失，须在下一小时限前重建再pull；QUEUE远端已正确。所有事故/各次读点在至R1129逐字交接。发表脚本拒绝未完rebase、游离HEAD；memory/pack参数已限单线程和16MB窗口。
+23:38推送pack-objects signal9及执行器重置，23:46恢复后R1129及所有可读草稿保全，23:48重建tree:0 clone，23:49补推成功。当前真实公开工作树 `/dev/shm/rank2-e59f2d70/recovery-2349/public-checkout`、gitdir为同目录public-git；scratch旧工作树保留，不作为当前提交源。私库亦已在recovery-2349/private-checkout重建，23:55:59真实pull后两README blob无变，23:57:10核毕；QUEUE仍本会话进行中。所有事故/各次读点在至R1129逐字交接。发表脚本拒绝未完rebase、游离HEAD；memory/pack参数已限单线程和16MB窗口。
 
 计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复有限验证。待核全局原Hall点、actual twist下降与完整ordinary Π_n整点塔；所有草稿已另做文本保全。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：b7ab0ee3db0ebd7418e29e7e4509192ad1dd4f49；真实 pull：2026-12-03 23:56:46 UTC。
-私库已读：6138f8609aca74726dd0b65bddeeea44b858b2a0；真实 pull：2026-12-03 23:10:57 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
+公开已读：fba82f270068b2b5ad4e64eecd06e94ce6369cbf；真实 pull：2026-12-04 00:01:45 UTC。
+私库已读：9701a187fd982c6b2e35f128b649d55d50cd641d；真实 pull：2026-12-03 23:55:59 UTC（FETCH_HEAD时间；23:57:10核毕）。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 
@@ -47,4 +49,8 @@
 - 2026-12-03 23:56:34 UTC：公开真实pull并核两README无变，已读655e6dfe6de8f8771a29af431f814a975d5de6e3。
 
 - 2026-12-03 23:56:46 UTC：公开真实pull并核两README无变，已读b7ab0ee3db0ebd7418e29e7e4509192ad1dd4f49。
+
+- 2026-12-03 23:55:59 UTC：私库重建后真实pull至9701a187fd982c6b2e35f128b649d55d50cd641d；23:57:10核两个README blob无变及QUEUE本会话进行中。
+
+- 2026-12-04 00:01:45 UTC：公开真实pull并核两README无变，已读fba82f270068b2b5ad4e64eecd06e94ce6369cbf。
 <!-- RULE_RECEIPTS_END -->

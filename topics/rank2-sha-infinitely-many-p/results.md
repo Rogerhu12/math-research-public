@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1131（已证明）**：[R1131：同一真实平面的全部循环方向具有同一个指定原线](results/R1131-every-projective-direction-in-one-true-plane-has-the-same-prescribed-original-line.md)。一真C_p²平面全部p+1个度p子域的whole trace Sha=0、所有faithful解析秩1、真实残余均同一预指kz；原点P从每L精确Norm，原Sha线在每L恰为整个WC核。strict z以实际partial relaxed β的两对颜色及p个非平行仿射排除处理；local点指数恰π^ε。与旧U/D范数不同，箭头是每D/I；全plane整gluing仍需新输入。
+
 - **R1130（已证明）**：[R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md)。任意深n=p^b、指定原本原点P的真d+1素射线使整个trace Sha=0、点格W[C_n]Y⊕WQ，且NY=P、Norm=WP+nMW；旧点strict时用第一批射线后新建的partial relaxed β完整处理π² obstruction。替成实际Sel_n旧a_b提升，整个WC restriction kernel恰Wa_b、点范数=nMW。纯两轴无mixed点时联合cap exponent≤n，同线时恰Wa_b；未把任意深变扩张当原Div源。
 
 - **R1129（已证明）**：[R1129：同一无分歧迹核的whole Sha每块恰π^p](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)。在R1128同p²平面任意unit mixed L，真U/L trace B_*同时下降两轴；F[π]=X1⊕X2=S，true split kernel=M=k²。T1T2F⊂M、两Ti杀M、Σj²=0给p=N1+N2；actual dual res互补⇒两个cor联合满，故pF=F[π]、F≈(O/π^p)^{d+2}。构造同一C_U[p]对所有unit mixed C_L[p]的满norm；preimageDiv恰M⊕D，不能把finite p-source当divisible。

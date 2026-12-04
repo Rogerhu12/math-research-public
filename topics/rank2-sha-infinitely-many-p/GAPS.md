@@ -198,3 +198,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 原点与原类供体已完整，联合域仍需新输入
 
 [R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md) 的whole trace Sha=0和exact cap均已证明，strict旧点情形也补齐；目前所缺为同一联合域的混合点整gluing及对原base Div的非零范数。pure两轴指数≤n是严格限制，不据单轴任意深cap宣称基域Div为零。
+
+## 全部循环方向的原供体已同时实现
+
+[R1131：同一真实平面的全部循环方向具有同一个指定原线](results/R1131-every-projective-direction-in-one-true-plane-has-the-same-prescribed-original-line.md) 将每个D/I的whole trace Sha归零并算清其完整old WC核；这些量词不等于旧U/D点范数。每个方向有本原点和精确local π^ε不自动令全U的增广点格饱和，亦不自动多cap一层原类。需实际积分关系，不能单独拼有理角色。

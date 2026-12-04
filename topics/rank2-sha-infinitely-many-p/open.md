@@ -26,6 +26,8 @@ R1122已把原upper轨精确为r=p−h−1+ε，原先剩余的一格是1−ε�
 
 [R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md) 已付任意深原点精确norm及完整WC cap线；原点供体全permutation点格、原类供体MW⊕augmentation，纯两轴仍无法多cap一层。继续同一平面全部projective angles的真rank-one点与p局部整数格，不停在变供体有限性。
 
+[R1131：同一真实平面的全部循环方向具有同一个指定原线](results/R1131-every-projective-direction-in-one-true-plane-has-the-same-prescribed-original-line.md) 已同时做完全部p+1方向到原I的whole trace、同一原线及local点指数π^ε。若各方向最小残余都来自old S，全部线必相同；故不能用不同cap线交为零来跳过联合域整点格。下一步在同一个U上找两个真正全局一阶p-local增广系数或原Div的非零base norm。
+
 ## 三、真正横向小高度、原角与固定塔
 
 R1110每个大惰p有Linnik辅助ℓ的原scalar-line单位非p幂。R1111指定增长H_m角色有长轨，多个m不能合并为同一个fullΔ角色。R1112半维筛给无穷双惰p,ℓ、p∥ℓ+1、真Hall height o(p)和多个全阶Δ长轨，尚未指定完整ω末端。R1117两物理log坐标的2(p−1)个转移在Qbar独立，D/J特征0非零；需在可用射线精度内的估值界。R1116未Hall首导的非零密度不能搬进odd Hall迹，后者特征0首导全零。
