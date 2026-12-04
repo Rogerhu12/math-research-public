@@ -32,3 +32,7 @@
 - **R388 已证**：R385的H=.30、λ=.15、e=0、平滑支撑.022的同一真全角有限输入，在原三角metric完整到x=.79；特征矩形和梯度恒等式付全非线性继续，4000格Fraction证书已真实运行成功，belt全嵌入且shape<3.2、长<.405、原圆弧足损>.504。接一条改metric的短负肩到真全simple根；完整正帽双迹/闭tube仍开。程序和全部参数在R388正文及同名py。
 
 - 再次exec502恢复时tmp旧clone已清空；R387源稿保scratch且已由允许小文本接口推远端，R388双稿在新tmp重建后随即提交。最近成功 native 工作树为 `/tmp/astra-exact-a95a6ced-public-v3`、`...-private-v4`；21:15 UTC 起 exec-server 又502，继续可用推导和允许的小文本远端保存，恢复后接续 native pull/push。
+
+- **R389 已证并推 `613d1c1f4f9eb28a1e8681fe1221b6c2634668d4`**：同一正重叠区的全M内行与外P≥4 C̃，结合V<acos(1/3)及真实quarter period给整张量相等；正帽绕数由高度Poincaré–Hopf付，未假设嵌入。保原根全M及两函数实际反馈存在仍开。
+- [真实定钟极帽与圆metric检验](notes/2026-12-05-a95a6ced-prescribed-clock-polar-cap-and-round-metric-test.md)已推 `a640e82972bb495129caaaed6518c3558dada2bd`：完整polar cap、物理钟与圆metric面积限制分别记明，不重算已有R372平均式。
+- [有限三角全角诊断源码](notes/2026-12-05-a95a6ced-triangle-root-diagnostic.py)在 `137fb749240d062a25f289200e581790babbd2af` 保全。1024点原x=.79及宽.001新根的角位置残差约8.92e−5，wind−2仅浮点观察；多cut/正帽全非线性诊断继续，未当严格接合或正常管。tmp每次重置会丢可再生数组，源码与证明已及时远端保全。
