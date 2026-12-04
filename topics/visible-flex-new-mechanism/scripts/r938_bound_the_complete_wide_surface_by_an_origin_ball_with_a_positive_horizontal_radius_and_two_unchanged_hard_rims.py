@@ -102,12 +102,16 @@ def hard_bounds(left,cap,lo,hi,recipes):
     ctx.prec=112
     def ar(x):
         v=Fraction.from_float(float(x));return arb(v.numerator)/arb(v.denominator)
+    def largest(a,b):
+        if a>b:return a
+        if b>a:return b
+        return (a+b+abs(a-b))/2
     S,H,cut,h,axis,L=cap;S,H,cut,h,L=map(ar,(S,H,cut,h,L))
-    upper=cut+L*(1-ar(hi))/S
+    upper=cut+L*(1-ar(hi))/S+arb('1e-12')
     if not (upper<arb('.60') and h>arb('.92') and h<=1 and H>=S):raise ValueError('Upper rim left the circular comparison range')
     y=upper.sin();eps=S*((1-h)*(1+(1+(upper/h)**2).sqrt())+(1-h*h)*y**3/(6*(1-y*y)))
     # The round cap lies in B(H), and at its rim the horizontal length is S*sin(upper).
-    top_norm=H+eps;top_horizontal=S*y-eps
+    top_norm=H+eps;top_horizontal=S*cut.sin()-eps
     C=np.asarray(left.coefficients(np.array([lo]))[0][0]);n=min(45,len(C));N=256
     data=[[acb(ar(v.real),ar(v.imag)) for v in row] for row in C]
     tail=sum((sum(abs(q) for q in row) for row in data[n:]),arb(0))
@@ -119,13 +123,13 @@ def hard_bounds(left,cap,lo,hi,recipes):
         for row in data[:n]:
             a=[v+(power*q).real for v,q in zip(a,row)];power*=w
         val=sum(v*v for v in a).sqrt();xy=(a[0]**2+a[1]**2).sqrt()
-        upper_norm=upper_norm.max(val);upper_z=upper_z.max(abs(a[2]));lower_xy=lower_xy.min(xy)
+        upper_norm=largest(upper_norm,val);upper_z=largest(upper_z,abs(a[2]));lower_xy=-largest(-lower_xy,-xy)
     err=sec*delta**2/8+tail;upper_norm+=err;upper_z+=err;lower_xy-=first*delta/2+tail
     fixed=[]
     for B,Bs,w0,w1 in recipes:
         capmin=(ar(Bs)**2-H**2).sqrt()
-        low=ar(.24).min(capmin)-arb(3)/16*(ar(w0)+ar(w1))
-        gap=ar(Bs)-top_norm.max(upper_norm)-ar(w0)
+        low=(-largest(-ar(.24),-capmin))-arb(3)/16*(ar(w0)+ar(w1))
+        gap=ar(Bs)-largest(top_norm,upper_norm)-ar(w0)
         fixed.append(dict(positive_lower=str(low),hard_upper_identity_margin=str(gap),
                 passed=bool(low>0 and gap>0 and lower_xy>ar(.24)+ar(.047) and top_horizontal>ar(.24)+ar(.047) and upper_z<H)))
     return dict(lower_rim_norm=str(upper_norm),lower_rim_abs_z=str(upper_z),lower_rim_horizontal_floor=str(lower_xy),
