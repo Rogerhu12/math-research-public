@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
+    "--plan-sha256",
+    "ae051a6d84c1485921ddaebf23cfd6c2247aeac5a3d72422ee12f8ecb83dce11",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ],
+  "name": "contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks",
+  "script": "contact_H060_80_pressure_footprints_4f20805d.py"
+}
