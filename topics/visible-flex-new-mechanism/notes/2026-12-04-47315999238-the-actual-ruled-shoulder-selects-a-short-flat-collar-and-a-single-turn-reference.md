@@ -15,13 +15,13 @@ The continuation used the spatial line through each attained point with tangent 
 | Largest absolute principal curvature | 3.3897751 | 3.3897842 |
 | Largest Euclidean radius | 1.138209 | 1.138199 |
 
-The largest residual in the four angular connection equations at the end of the fine taper was 0.057853. Comparing the six spatial jets across the two resolutions at the selected rim gave 2.5407e-10, 2.7855e-6, 1.9492e-7, 7.4730e-3, 2.0487e-3, 1.5084e-4 in the order $X,X_s,X_u,X_{ss},X_{su},X_{uu}$. These measurements delimit the numerical accuracy of the left donor. Its metric residual already exceeds one part per million on both angle sets.
+The largest residual in the four angular connection equations at the end of the fine taper was 0.057853. Comparing the six spatial jets across the two resolutions at the start of the flat segment (zero ruling distance) gave 2.5407e-10, 2.7855e-6, 1.9492e-7, 7.4730e-3, 2.0487e-3, 1.5084e-4 in the order $X,X_s,X_u,X_{ss},X_{su},X_{uu}$. These measurements delimit the numerical accuracy of the left donor. Its metric residual already exceeds one part per million on both angle sets.
 
 ## The chosen radial reference
 
 The input endpoints $(P,P_s,K)$ were $(0.819060593878,0.038044266930,-0.2116)$ and $(0.528945009662,-0.776919362627,1.4168)$. Each reference used the new negative taper, its actual flat length, a polynomial concave middle, and a final spherical collar of length 0.025. Two linear moments give the required terminal value and slope of $P$. The final two middle coefficients impose the spherical acceleration and its derivative. The unchanged upright receiving cap was placed at pole height 1.14.
 
-| Total meridian length | Registered meridian chord and tangent excess | Upper estimate for $|K|$ from the Bernstein coefficients |
+| Total meridian length | Registered meridian chord and tangent excess | Upper estimate for absolute Gaussian curvature from the Bernstein coefficients |
 | ---: | ---: | ---: |
 | 0.84 | 0.0914648 | 2.902071 |
 | 0.90 | 0.0314648 | 2.363229 |
