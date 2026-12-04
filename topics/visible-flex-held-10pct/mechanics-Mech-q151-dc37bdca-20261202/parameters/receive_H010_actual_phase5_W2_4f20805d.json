@@ -1,0 +1,17 @@
+{
+  "run": 47348018379,
+  "job": 145092788332,
+  "case": "H010-phase5-W1-to-W2-actual-equator-and-broad-shoulder",
+  "producer": "8ec6b8fd50af6ea88de4d6e6008c25620386b79e",
+  "artifact": 15854190716,
+  "zip_bytes": 183446870,
+  "zip_sha256": "ea834bc0b164e01e55a85dacac906fb8f1a324d54cec9113d38a9ee3292e2a8a",
+  "manifest_sha256": "d9dfee6adc7ace303256047536d623bacbd0d82351bf59fca9ae8d56d4460237",
+  "script_sha256": "b306a22b3a5cdbbfd300f226bdec82cf03681442fdd7d7106f5b0d390479e242",
+  "folder": "results/runs/47348018379/extension-1-H010-phase5-W1-to-W2-actual-equator-and-broad-shoulder",
+  "documents": {
+    "W2_identity.json": "7f986392a8bfd08a1a6637c85ce157ad6c4d6588b1efda5562fef5feeb732663",
+    "W2_result.json": "6182876791722b5d6b805e5834d377a4ec321794e0af9faa6cd044ff78421589"
+  },
+  "original_field_sha256": "dfb5fbc79ba5abaacf5c7162ab30fc0bcf01ac938a8e996e0ed2e26bf2d92a04"
+}
