@@ -15,7 +15,7 @@ def smooth(x):
 class SphericalMap:
     def __init__(self,sigma,bands,step):
         self.sigma=float(sigma);self.lo,self.a,self.b,self.hi=map(float,bands);self.step=float(step)
-        if not (0<self.sigma<=1 and self.lo<self.a<=self.b<self.hi):raise ValueError('Invalid Hamiltonian plateau')
+        if not (0<self.sigma<=1 and -1<self.lo<self.a<=self.b<self.hi<1):raise ValueError('Invalid Hamiltonian plateau')
         # sup s'=2772/1024; g has the additional factor 2 from sin(2 theta).
         self.derivative_bound=(2*2772/1024/self.sigma)*(2772/1024)/min(self.a-self.lo,self.hi-self.b)
         self.monotonicity=1-abs(self.step)*self.derivative_bound
@@ -38,6 +38,7 @@ class SphericalMap:
             res=zz+h*gp*chi-z
             if np.max(abs(res),initial=0)<4e-15:break
             zz-=res/den
+        chi,c1,c2=self.chi(zz);den=1+h*gp*c1;res=zz+h*gp*chi-z
         if np.max(abs(res),initial=0)>4e-13:raise ArithmeticError('Unresolved generating function equation')
         th=theta+h*g*c1;phi=phi-h*g*(zz*c1-chi)
         if derivative is None:return th,zz,phi,None
