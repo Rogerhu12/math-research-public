@@ -57,8 +57,12 @@ class Paths:
         self.x=(br[:-1,None]+dx[:,None]*(1+b)/2).ravel();self.w=(dx[:,None]*w/2).ravel()
         self.B,self.Bp=self.bas(self.x),self.bas(self.x,1);self.d=nctrl-2
     def measure(self,table,c,optimization=False):
-        left=table.world.P.material(self.u)[0][0,0];right=table.world.Q.material(self.v)[0][0,0]
-        delta=np.angle(np.exp(1j*(right-left)));c=c.reshape(len(left),self.d)
+        if not hasattr(table,'path_angles'):table.path_angles={}
+        cachekey=(self.u.tobytes(),self.v.tobytes())
+        if cachekey not in table.path_angles:
+            left=table.world.P.material(self.u)[0][0,0];right=table.world.Q.material(self.v)[0][0,0]
+            table.path_angles[cachekey]=left,np.angle(np.exp(1j*(right-left)))
+        left,delta=table.path_angles[cachekey];c=c.reshape(len(left),self.d)
         ph=left[:,None]+delta[:,None]*self.x+c@self.B.T;du=delta[:,None]+c@self.Bp.T
         x=np.broadcast_to(self.x,ph.shape)
         f=table.field(x.ravel(),ph.ravel()).reshape(6,*ph.shape,3)
