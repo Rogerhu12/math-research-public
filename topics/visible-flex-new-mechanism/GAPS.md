@@ -1,5 +1,9 @@
 # 离完成还缺什么
 
+## 倾斜圆盘强迫自由连接区跨出真极切平面
+
+对 $l=2.87,a=1.003$ 两真平盘，固定远点的两个内球强迫 $D/10>.455$。近点的两个短弦开球交完全不许有任何曲面点，且实体必须越过至少一个原极切平面，垂距 $>.007$。这是单次 $10^{-6}$ 的全材料重标排除，连纯空间精确椭圆柱完整母体也已排；增加保留双面支撑的负曲率层无效。尚可行的输入必须真实改形并越过这些禁区。根的首个612位置控全场 47401962707 的两格度量误差 $.20/.193$，曲率 $3.486$、直径下界 $4.863$、双向球仍穿。[全类证明](results/R938-a-thick-completion-of-the-two-skew-circular-caps-must-miss-a-whole-lens-and-cross-a-polar-support-plane.md)。
+
 ## 两条等半径斜极圈与一个真负曲率赤道
 
 取单位整圆、互相垂直的真实法轴、圆心距 $2.64$。半周材料位移对所有 $O(3)$ 配准至少 $\sqrt2$，每圈32个真实等角点已经给 $>1.4$。[双圈尖锐下界](results/R938-two-equal-circular-latitudes-with-different-axes-force-a-sharp-material-displacement-under-every-orthogonal-registration.md)。这两个开平盘、南极的开球面标片与拥有自身精确旋转度量的负曲率赤道开领，可以同处一张 $D<4.64$、全双向法管 $>.464$ 的闭球。真共同度量尚需两侧自由环带把三个开件连成一个带正确端口相位的 $g$；达成后才可把固定球面标片、全时变像及固定 $g$ 精化用于同一族。[完整闭体和真赤道证明](results/R938-two-skew-planar-polar-disks-and-a-true-negative-equatorial-collar-fit-one-closed-sphere-with-a-strict-tube-and-diameter-budget.md)。
