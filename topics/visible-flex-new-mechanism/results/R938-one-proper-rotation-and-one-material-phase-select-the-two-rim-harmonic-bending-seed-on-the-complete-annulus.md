@@ -32,6 +32,8 @@ $$
 $$
 If an allowed translation region is imposed *for a given $O,\omega$*, the zero-mode cost is an isotropic quadratic in $t$. A closest allowed point to (2) minimizes it on that region. Restricting translations can change the optimal orientation.
 
+One can instead require a designated point $p_c$ of the true core, such as its pole, to land at a prescribed physical point $C$. Put $t=C-O p_c$. Then $S=(C-X_{L,0})/T+O(X_{R,0}-p_c)/T$. Both entries of $b=(S-A,D-S)$ again split into a fixed left vector plus $O$ times a fixed right vector. The same proper-rotation minimization below applies with this additional zero-mode cross term and the corresponding constant. A prescribed physical polar height and axis can thus be imposed before selecting the orientation; varying the landing point over an allowed set is a separate finite-dimensional search.
+
 After the unrestricted translation is eliminated, define the real matrix $C(\omega)$ by gathering the preceding cross-terms so that $\mathcal E_N=E_*+2\operatorname{tr}(O C(\omega))$. For example $C$ includes $-2\pi V_{R,0}A^t/\int P^2dy$ and, for each $k>0$, $4\pi\operatorname{Re}\sum_{ij}(Q^{-1})_{ij}e^{ik\omega}W_j\overline U_i^t$. If $s_1\ge s_2\ge s_3$ are its singular values, the minimum cross trace over $SO(3)$ is
 $$
  -s_1-s_2+\operatorname{sgn}(\det C)s_3 .
