@@ -30,7 +30,7 @@ def install(a,spec_pair,tmp,accepted_point):
     """Install the observed 48-ring grid in this task's own lane and verify all stored coordinate members."""
     spec=history.geom.load_signed(a.base,*spec_pair)
     run,attempt,case,_,_=spec['producer'].split('/')
-    mf=history.geom.load_signed(a.base,Path('results/runs')/run/f'extension-{attempt}-{case}'/'run.json',spec['manifest_sha256'])
+    mf=history.geom.load_signed(a.base,f'results/runs/{run}/extension-{attempt}-{case}/run.json',spec['manifest_sha256'])
     require(str(mf['run_id'])==run and mf['case']==case and mf['source_sha']==spec['source_commit']
             and mf['script_sha256']==spec['entry_sha256'] and mf['solver_step']=='success'
             and accepted_point==spec['accepted_point'],'Different observed native-coordinate producer')
