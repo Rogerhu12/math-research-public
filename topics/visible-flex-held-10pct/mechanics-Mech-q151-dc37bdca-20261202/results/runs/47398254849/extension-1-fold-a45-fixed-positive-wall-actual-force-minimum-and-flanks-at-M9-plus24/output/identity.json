@@ -1,0 +1,20 @@
+{
+  "contract": "361119e0ce11048dcdfc96b3bc0e84e472c626fc1090c3fedd6fda4cebe0d2d0",
+  "request_sha256": "cf309d4bf78d6f925be7742e2c3a904ad9be2ec4686ce49cf7a4f9545fc00af9",
+  "actual": {
+    "producer": "47342392457/1/fold-a45-original48-measured-material-center-parent-source-replay/15870628141/ad5441f8ecb1bd4cf2e9491bf9bab1eee3cc7bc4478f22f200a085f498ef3513",
+    "entry_sha256": "c560b09d275051f7bef0d2f6972baf0a21c44a31de214d4b397f2d6ae1410352",
+    "source_sha": "63e2a30f1776e89230f56517629ea8070e0da73b",
+    "manifest_sha256": "ec0bde6ed1c8682d0a6b3521df64693e914c38968b488473aaf1e69edc7c2063",
+    "physical_contract": "81fe123cfc6ee6f5a7dbe7c32da091fb2538d73859b55dcfa09ed57fed15b2c3",
+    "checkpoint": "states/edc25ed7ef2462c0d4d96a3979c652908482fec761bb362a0fdde7c3b46f675a.npz",
+    "checkpoint_sha256": "edc25ed7ef2462c0d4d96a3979c652908482fec761bb362a0fdde7c3b46f675a",
+    "x_sha256": "82fa7086f8e9f0913525262b8a0becac3c2314040830f38cb46b0477cf1e5bde",
+    "h_mm": 0.008486144113888278,
+    "C_mm": 8.264806296365467,
+    "index_sha256": {
+      "full_section": "bb518cb3de41e7fc7ed5c376e2b1c06e9e300760522149b9de5c96677589f665",
+      "directional_derivatives": "6477981706f6d353a48a47c86f0bab9c556e57c2bf9e56823133fb8a757d5c93"
+    }
+  }
+}

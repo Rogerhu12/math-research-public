@@ -1,0 +1,7 @@
+{
+  "original_source_index": "bb518cb3de41e7fc7ed5c376e2b1c06e9e300760522149b9de5c96677589f665",
+  "old_block_contract": "71b3e231fb8a5711f561c8c27751a3c63757ceede1d3e2ab5d33e81d900f034c",
+  "current_block_contract": "21f5aac96ff9251efe678ed575ddafb0723ccf74d7a284983c0306590cf2fd87",
+  "direct_signed_block_reuse": false,
+  "replay_new_probes_on_original_matrix": true
+}
