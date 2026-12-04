@@ -1,0 +1,26 @@
+name: Visible exact R386 finite planar mixed stop
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/results/R386-finite-planar-stop.py'
+      - '.github/workflows/visible-exact-r386-planar-stop-20261204.yml'
+permissions:
+  contents: read
+jobs:
+  exact-mixed-stop-gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-exact-nearby/results/R386-finite-planar-stop.py
+          sparse-checkout-cone-mode: false
+      - name: Verify finite mixed-energy and true physical period inequalities
+        shell: bash
+        run: |
+          python3 topics/visible-flex-exact-nearby/results/R386-finite-planar-stop.py > /tmp/r386-planar-stop.txt
+          cat /tmp/r386-planar-stop.txt
+          sha256sum /tmp/r386-planar-stop.txt

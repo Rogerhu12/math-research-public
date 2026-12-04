@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新2026-12-04 00:34 UTC（台北2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新2026-12-04 00:39 UTC（台北2026-12-04）。
 **未达完成标准，持续研究。** 同一连通闭材料面、固定度量、C²连续的精确C²嵌入族；闭握区H有内部且全时逐点固定，diam H≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改材料位移不取消本题标准。
 
 ## 同步与接续
 
-- 实际部分克隆并pull完成；根与本题 README 已读提交：`0e8f83ebf0956e56dd875b01ea382634bfbb3ef4`（实际pull并核差异；2026-12-04 00:34 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
+- 实际部分克隆并pull完成；根与本题 README 已读提交：`88f286ea686e11e08837e0eae85ff3aa34e52391`（实际pull并核差异；2026-12-04 00:39 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
 - 私库2026-12-04 00:19 UTC实际pull至`3d4ca5c9f60400000fef616593096b4c5109e017`，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍进行中（本会话/2026-12-04），原认领a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。令牌只在临时CLI进程，不入文件。
 - 历次环境中断与完整恢复见[00:11时H](https://github.com/Rogerhu12/math-research-public/blob/edacb07344f1aa476b7d321c8b889089acdb00bc/topics/visible-flex-exact-nearby/HANDOFF.md)。00:09起exec502后/tmp清空；恢复后再次partial clone/pull，公共库仍/tmp/astra-529dca28-live、cone results+workflows及sparse-index，独立源稿保scratch。R381回执和R383证明中断时已由允许的小文本接口直接存远端；现恢复终端推送。
 - 三代理均gpt-6.2-astra/ultra：full_operator做实际d*到0/全局非线性零；existence_route做有限闭面与全物理接缝；global_route专做全局存在/替换对象/标准缺口，不分局部工。详见[GAPS](GAPS.md)。工具中断后检查代理并恢复。
@@ -32,9 +32,7 @@
 
 ## 新oscillator路线
 
-- R374真正闭C²旋转reference r=1/w,y′=w⁻²，完整物理Jacobi W″+n²(.5−t²)W；n=8j+2全共振，n2真C²平极与恒弧无限和。另去n2变体有全频二阶jet，均不是有限immersion。
-- R375真实L²径向metric控制slope/mean/全部ℓ²谱的解析整图，全低head已付；zero-slope输出真闭C²metric。
-- **R377**以H¹阻抗、τ′=h⁻²直接构造真闭C²metric，不求h″也不另付pole slope。完整物理散度谱Wronskian/n在ℓ²中解析且全低高行onto；Dyson核+有限正窗控制付有界右逆。它控制真metric上的Jacobi相位，尚须证明有限非轴对称immersion的实际非线性残差属于这些坐标并求零；不能忽略自身特征漂移的高频主项。
+- R374–377给真闭C² oscillator（n8j2、两极/完整jet）及真实径向L²/阻抗H¹的全ℓ²谱解析图；所有低高Jacobi行onto和有界右逆已付。详R384时H及原证明。它们仍不提供有限非轴对称immersion的非线性零；实际own-characteristic漂移不能丢。
 
 - **R378**给真正有限材料曲率腰k∈[.3,1.7]、β=.195的局部精确固定开握区diam>.58424；任意保水平π半转的完整像均held>.15036，支持函数odd部证明不怕帽侵入。D<2.92即过两比例；同一有限闭体与reach仍缺。仅水平对称不授D=2max|X|，不可混用正常角四脚profile。
 
@@ -52,7 +50,9 @@
 
 - **R384**每个原R347真帽保整帽附真实有限负领圈及C²停肩，在原物理moving角使u_sin4精确0，全部周期保；两端分子margin>.022，原压缩系数及全部Fraction界已在run47236329246/#1成功（完整hash见正文）。有限解析cube保essential图。其余整odd函数和同解几何未付，非新闭解。
 
-- **R385**零K平腰插直柱保持全部真实接缝和原reach，diam≤B+h且H≥h。对同λ=.15/e≤.05三角静态闭体，若B≤3.10、r≥.1165及明示全局germ条件，h=.780/α=.995加四微标即可过本题全部要求；当前真正缺这一个静态目标，而非族的生成。也可优化λ/H/h。
+- **R385**零K平腰插直柱保持全部真实接缝和原reach，diam≤B+h且H≥h。对同λ=.15/e≤.05三角静态闭体，若B≤3.10、r≥.1165及明示全局germ条件，h=.780/α=.995加四微标即可过本题全部要求；当前真正缺这一个静态目标，而非族的生成。整数CI run47237475884/#1成功（hash见正文）；也可优化λ/H/h。
+
+- **R386**原R347有限切口的真正全正停肩：完整energy-space收缩，Volterra主块coercivity>.254；终端真平腰/全部period和同一归一球面角。两真组件的整odd h相等则quarter单调自动消唯一scale，C²全接；仅一个加权物理观测已有零，完整函数及geometry仍开。全operator代理已转助有限triangle全模覆盖。
 
 ## 正在继续
 

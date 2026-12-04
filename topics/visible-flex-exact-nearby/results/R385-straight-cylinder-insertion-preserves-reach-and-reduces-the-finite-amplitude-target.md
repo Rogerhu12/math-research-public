@@ -84,3 +84,5 @@ Therefore this one precisely specified static target would meet every completion
 ## Exact finite comparisons
 
 [R385-cylinder-geometry.py](R385-cylinder-geometry.py) verifies the 2048-step beta-integral sums with scale $10^6$, the two Fourier coefficient bounds, the finite relabelling offset, the aperture, and every displayed marked geometry ratio in integer and Fraction arithmetic. It has no external inputs. Run it with Python 3 and no arguments. Public workflow `visible-exact-r385-cylinder-20261204.yml` runs it and prints the output SHA-256; only the run identity and hash are retained.
+
+Public [run 47237475884, attempt 1](https://github.com/Rogerhu12/math-research-public/actions/runs/47237475884), on commit `037c9f6bdbc7ab93901dcbd6f31d4af1120e056e`, completed successfully on 2026-12-04 at 00:36 UTC. The complete five-line output SHA-256 is `25058f17594e8cb2e65f40ab734e9a8a9c3128ddd23423a56658dc3b68d5b8f2`. This verifies the finite conditional geometry comparisons and does not certify existence of the static target.
