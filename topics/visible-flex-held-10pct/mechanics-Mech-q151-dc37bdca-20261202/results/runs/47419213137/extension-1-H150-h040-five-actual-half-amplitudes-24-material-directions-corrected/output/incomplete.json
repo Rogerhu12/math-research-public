@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "870e526e674c4bebeb35e66f336ab144199351c40d7fd3a3f26377a8071b0a57",
+  "kind": "ValueError",
+  "reason": "Different thickness-independent material coordinates"
+}
