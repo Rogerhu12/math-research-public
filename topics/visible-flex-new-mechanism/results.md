@@ -46,3 +46,9 @@
 
 - [474361 原坐标重拟合丢掉较好 g，完整候选失败](notes/2026-12-04-47436147669-the-complete-original-material-chart-is-valid-but-loses-the-better-reference-metric.md)：四独立最大相对误差23.86–29.06，不再使用这个重拟初值。
 - [474404 保留较好 g 与材料图，三次精确重基后真空间继续](notes/2026-12-04-47440422676-composing-the-good-material-chart-preserves-the-reference-and-lowers-the-complete-world-error.md)：24新方向17取、工作误5.018→2.046；四比较仍2.19–3.35，压缩、法管和直径都未达标，完整源接47444833502真空间重基。
+
+- [全部材料方向的协变加速度由一个六维线性矩阵不等式控制](results/R938-a-six-dimensional-linear-matrix-inequality-controls-all-material-covariant-accelerations-of-a-single-cartesian-surface.md)。固定度量的充分曲率条件可直接作用在实际位置的协变 Hessian 上。
+- [多条材料路径共享端点与切架，及单容差下的三点法管界](results/R938-joint-position-and-parallel-tangent-moments-on-a-material-net-and-a-finite-tolerance-reach-bound-for-shared-cartesian-nodes.md)。位置、两列平行切架与路径二阶矩共同受真曲率预算约束。
+- [真负肩和降低的非圆极帽给完整星形球，肩宽增至 .638](results/R938-a-longer-exact-negative-shoulder-and-two-lowered-nonround-caps-fit-a-complete-sphere-with-the-quarter-amplitude-and-diameter-budgets.md)。已证硬部法管、完整球的直径与材料宏幅，自由接环的曲率与共同度量仍待付。
+- [474422 的31次完整空间更新与共同端架实测](notes/2026-12-04-47442249791-thirty-one-accepted-complete-polar-updates-and-the-two-independent-shoulder-frame-fans.md)。两网峰曲率降至 3.518/3.519，固定度量误差 .184/.185。
+- [474448 两个完整负肩延拓与四张新接图](notes/2026-12-04-47444837603-a-longer-true-negative-shoulder-and-four-complete-polar-transitions.md)。两层 Cauchy 真数据已归档。保留至 .60 的完整图在自由接环出现 8.999/10.981 的曲率峰。
