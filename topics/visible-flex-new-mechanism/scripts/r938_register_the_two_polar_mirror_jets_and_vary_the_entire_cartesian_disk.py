@@ -170,9 +170,37 @@ def physical_parts(a,g,r):
     return np.array([a[0,0],-q*a[1,0],a[0,1],q*q*a[2,0]+q*b*a[1,0],-q*a[1,1],a[0,2]])
 
 
+class CompatiblePole:
+    """One hard Cartesian quadratic Taylor jet on the same round central metric."""
+    def __init__(self,w):
+        U=np.array([0.,np.pi/4,np.pi/2])
+        P=w.jets(np.array([0.]),U)
+        h=P[3,0,:,2]
+        self.q0=float(w.g.jet(0.)[0]);self.K=float(w.g.geometry(np.array([0.]))[2][0])
+        # The inherited Cartesian first jet is the unit horizontal tangent frame.
+        self.old=np.array([[h[0],h[1]-.5*(h[0]+h[2])],[h[1]-.5*(h[0]+h[2]),h[2]]])
+        if np.linalg.eigvalsh(self.old)[-1]>=0 or self.K<=0:
+            raise ValueError('The old oriented polar shape is outside the recorded definite branch')
+        new=self.old.diagonal()*np.sqrt(self.K/(self.old[0,0]*self.old[1,1]))
+        self.new=np.diag(new)
+        d=self.new-self.old
+        self.c=np.array([.5*(d[0,0]+d[1,1]),.5*(d[0,0]-d[1,1]),d[0,1]])/(2*self.q0**2)
+        self.cut=BPoly.from_derivatives([0.,.09,.36,1.],
+                     [[1.,0.,0.],[1.,0.,0.],[0.,0.,0.],[0.,0.,0.]])
+
+    def add(self,f,r,u):
+        w=self.cut(r);dw=self.cut(r,nu=1);dd=self.cut(r,nu=2)
+        rr=(r*r*w,2*r*w+r*r*dw,2*w+4*r*dw+r*r*dd)
+        z,ac,bs=self.c;c=np.cos(2*u);s=np.sin(2*u)
+        angle=(z+ac*c+bs*s,-2*ac*s+2*bs*c,-4*ac*c-4*bs*s)
+        for i in range(3):
+            for j in range(3):f[i,j,:,:,2]+=rr[i][:,None]*angle[j]
+
+
 class Field:
     def __init__(self,w,cfg,traces):
         self.w=w;self.g=w.g;self.traces=traces;self.sh=w.sh;self.height=w.height
+        self.polar=CompatiblePole(w) if traces is None else None
         knots=np.r_[[0.]*4,cfg['free_radial_breaks'],[1.]*4]
         self.sp=BSpline(knots,np.eye(len(knots)-4),3)
         self.nr=self.sp.c.shape[1]-6;self.nm=cfg['free_angular_count']
@@ -181,6 +209,7 @@ class Field:
     def base(self,r,u):
         f=self.w.raw_or_clamped(r,u)
         if self.traces is not None:f+=self.traces.delta(r,u)
+        else:self.polar.add(f,r,u)
         return physical_parts(f,self.g,r)
 
     def factors(self,r,u):
