@@ -1,13 +1,13 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 20:04 UTC。** 全部标准达到前持续；每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 20:21 UTC。** 全部标准达到前持续；每条结论即推。
 
 ## 实际同步与规则
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 20:13:39 UTC / 200aaf351bc7726f854ff504c7dc0cfabfc3ff37**。
 私库最近实际终端 pull 为 **2026-12-04 20:13:39 UTC / c1ba76da38882cabf12b0bed9403e02bc9b21bb3**；QUEUE为本会话/2026-12-02进行中。
-native67：47338694090/attempt17/job145319078266，公先19:50:18、公再19:50:28；私19:50:28；push19:50:30/3bac5f4ce2f2ea38c18611619a842b4a10f4e763。根按实际两heads读三README/QUEUE与66同；工件15883410911/745/d6a2ce9a13ae31f62d9b8b5823e9315c77547a9c33efd97aec5d01735ad740da。
-**下次20:17，绝限20:50:28 UTC，rerun145319078266。保上两句自动接口。** 每pull/NFF核双README，变则只读差异即执行；禁force。
+native68：47338694090/attempt18/job145333004546，公先20:13:30/再20:13:39主200aaf35；私20:13:39/c1ba76da；push20:13:41/5153c4cf。根按实际heads读三README/QUEUE同67；工件15884182071/747/a519c4f0c94542f4b8225fcd3c2d0e104de4184d8ffbb3c142e5e3e23f68e7d0。
+**下次20:39，绝限21:13:39 UTC，rerun145333004546。保上两句自动接口。** 每pull/NFF核双README，变则只读差异即执行；禁force。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3510c945b3a7dd7c4a4484354094bd8c6987d7e1。
 无电脑，根§8准小UTF8 API；科学只公开Actions，数组仅工件。H<10KB/open<30KB/其他<100KB；外目录改动入log.md。三Astra ultra：global全局/GAPS/完整输入，exact大腰肩/新极盘，cap原宽冠；根新的同向双盘全空间/共同g。缓存18:44/19:20清空均从主库恢复；旧3430未导出anchor损失仍记。代理中断则followup恢复。
 
@@ -22,9 +22,9 @@ native67：47338694090/attempt17/job145319078266，公先19:50:18、公再19:50:
 倾圆宏幅定理d066cf6e/3818ee31：δmat≥min(l,2R sin(θ/2))，全O3/平移。
 474019首全图8eaed084/ba9aae26：612 XYZ+30g；末两网g.200096/.193493、κ3.482/3.486、D下4.8635、球+.215，完整档和hash见前H。
 474073续算[note](notes/2026-12-04-47407348602-the-saved-tilted-carrier-leaves-large-global-ball-and-metric-defects-after-real-lens-and-diameter-updates.md)40d589dc/01860f80：精确插结到1338控、整透镜/每源最坏两号球/真实全云直径；6×18新评估仍g1.07352/1.07890、κ3.407/3.498、D下5.135、球+.215、lens+.302/.296；hard六迹0。**停此种子调权重**。工件15880970240/13124190/bc92ba0d2f0e3ee854e960dd56b698774864150c90fc2c52c70a9817a130c6a7；全部hash见唯一note。474066下载302→401、0科学；签名转跳去认证头后恢复。
-已推准确倾盘材料图核 e3f1ab259cbc61ad098eecee44bb4c9552b14a66/602a0501216cab89f5ab13e2756c2123276515cf，脚本 r938_exact_two_jet_material_charts_on_star_shaped_skew_polar_parallel_bodies.py；隐式F三导→实际平行面位置/一二阶六迹，硬环准确。**未做该核科学run，拟写完整证明未落库；不能记已完成结果。** 已知倾盘固定像均有全标短路，不跑只重标。
+倾盘图核e3f1ab25/602a0501已推但从未单独科学run，拟写旧证明未落库；仅其Jet2供新U核复用。已知倾盘固定像均短路排，不跑只重标。
 
-**当前新接口**：global同向双盘U母体有真厚预算，但固定产品U又被内距排；根只作可真正形变的空间种子。将U展开为平面stadium轴段[0,L]，L=2b+πR，两真盘在(s=0,w=+ρ)/(s=L,w=−ρ)，用Ψ(s,y,w)=γ(s)+y e_y+w n(s)折弯。其下盘世界角向自动反号。以平滑凸薄stadium的法向平行加平滑弯率得到C²真单张母体及全部2jets，随后全XYZ+ONEg联合变化，允许改变整个短路桥；**不是给已排固定U重新标点**。全厚和宏幅仍逐个实体支付。
+**当前完整U母体与真变桥入口**：[全图/全法管证明](results/R938-a-smooth-folded-stadium-has-explicit-material-two-jets-and-a-whole-two-sided-normal-tube.md)ccac168c/fd3faa58，D<4.492/reach≥.469，两真同向开盘，隐根及Ψ链式全6迹。新核200aaf35/fa4248da；入口cbfbcecc/703f7f99；配置2f5cfc45/b052742c；唯一trigger9120d146f602f11648b3207da6b312315258b55f，wf14a96671。固定U已内距排，故实际变整桥XYZ（24径×21角×3）与候选g（16×3），保准确2jet硬领；6×22最多评估。每源两号近接触保留、实际球穿与比例/全云D同读，0旧science；最终同一选定g两独立布局。**此为完整真空间变化，不是重标已排固定U；也不把有限径基永冻成精确解。**
 
 ## B. global：换完整空间输入，维护GAPS
 
