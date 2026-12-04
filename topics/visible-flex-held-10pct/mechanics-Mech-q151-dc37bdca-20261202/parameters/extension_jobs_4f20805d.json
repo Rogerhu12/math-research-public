@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 138: continue two real unresolved held equilibria with their current tangents; measure omitted material directions at 25 actual half-amplitude fields; isolate four remaining face-peak discrepancies and two uncomputed shoulder fields. Receive completed actual H010 and H020 field and history results without recomputation.",
+  "purpose": "Extension 139: continue H040 phase loading and unloading from its actual qualified zero-face event and exact accepted H040 parent. Resolve two actual H020 held iterations with their own measured current tangent. At 30 degrees examine the force minimum and flanks at the same fixed positive thickness instead of interpreting thickness-scaled positive forces as a fold.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-sync-return105-actual-632-current-G5-Newton",
-      "script": "contact_two_sync_budget_measured_Newton_4f20805d.py",
+      "name": "contact-H020-fixed-sync-out270-current-632-G5-Newton",
+      "script": "contact_H020_sync_captured_force_Newton_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_actual_639_G5_Newton_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_sync_out270_actual_639_G5_Newton_4f20805d.json",
         "--plan-sha256",
-        "51d95cccc401ccceb48096fc56d4872450692f91deafd8c1f89b20647350f832",
+        "ff007e9e12b68609fa82b16ef400002ddacb7f05893228c42a09331045090e5f",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,13 +25,13 @@
       ]
     },
     {
-      "name": "contact-H060-soft-sync-return90-actual-634-current-G5-Newton",
-      "script": "contact_two_sync_budget_measured_Newton_4f20805d.py",
+      "name": "contact-H020-soft-sync-out65-current-634-G5-Newton",
+      "script": "contact_H020_sync_captured_force_Newton_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_soft_sync_return90_actual_639_G5_Newton_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_sync_out65_actual_639_G5_Newton_4f20805d.json",
         "--plan-sha256",
-        "89d3cad85c27d04c5dcb7b63817f5999065bfbd1ff5a27fa8902b5ebe648c955",
+        "82cd8f8c66a393814d4cc517feefbeae57cbc7a3c446d6e70c6829e01205cfd4",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -47,8 +47,8 @@
       ]
     },
     {
-      "name": "D150-own-actual-i12-fixed-amplitude-joint-material-work",
-      "script": "amplitude_fixed_half_material_screen_4f20805d.py",
+      "name": "H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail",
+      "script": "amplitude_H040_actual_zero_face_history_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -57,54 +57,20 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_D150_actual_i12_joint_material_screen_4f20805d.json",
+        "parameters/amplitude_H040_actual_zero_face_history_step5_4f20805d.json",
         "--plan-sha",
-        "4dc7742dce69dee062df78706282260bc598c5ecac0c9bc61573c26f2301f16f",
+        "2e5b5d3d2ff65e6b99699f720540f8f0c4dc438354b0c519f40534eb4f0de006",
         "--minutes",
-        "267"
-      ]
-    },
-    {
-      "name": "H010-full-both-zero-inner-D060-full-outer-measured-pointwise-locations",
-      "script": "amplitude_four_outstanding_face_peak_locations_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_four_unresolved_adjacent_face_location_reads_4f20805d.json",
-        "--plan-sha",
-        "38bbebc86d0aa608ee9aa3dad08aab89dd3abf74b06504a31f8aa44de60d4d20",
-        "--minutes",
-        "260"
-      ]
-    },
-    {
-      "name": "H020-zero-H080-full-4107-actual-shoulders-separate-native-caches",
-      "script": "amplitude_two_shoulder_fields_scoped_preconditioners_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H020_zero_H080_full_scoped_shoulder_recovery_4f20805d.json",
-        "--plan-sha",
-        "5ceb8c9e00ea856fbd4606d60263c2de7c986f9571f43a33fdeef705f7e4d717",
-        "--minutes",
-        "267",
+        "270",
         "--max-steps",
-        "75"
+        "65",
+        "--resume",
+        "47341293163/1/H040-actual-history-from-saved20-material-increment/15863211319/4ca1bf798d976b938db5545b420a1dac66bc8ab4336f3a0ae9ded67ab107c764"
       ]
     },
     {
-      "name": "H150-own-actual-i12-fixed-amplitude-joint-material-work",
-      "script": "amplitude_fixed_half_material_screen_4f20805d.py",
+      "name": "fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks",
+      "script": "fold_a30_actual_wall_local_force_minimum_and_flanks_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -112,12 +78,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H150_actual_i12_joint_material_screen_4f20805d.json",
-        "--plan-sha",
-        "d5a84bdc1cef0264d0661b17497d9cd0d0b9fb08ff32a085b0fbaa408b2723ae",
+        "--request",
+        "parameters/fold_a30_actual_positive_wall_force_minimum_4f20805d.json",
+        "--request-sha",
+        "398ce948c6cabd2639116172772f65b55bb0d2f5fe14c1fdc949983e0654eed3",
         "--minutes",
-        "267"
+        "270"
       ]
     }
   ]

@@ -21504,6 +21504,12 @@
       "provenance_file": "results/source_receipts/public_batch_138_inputs_4f20805d.json",
       "provenance_sha256": "edbcafc9e8f859d63604014973f33fd734eb3924f18c8a9449048425aa69ff84",
       "provenance_bytes": 10813
+    },
+    "actual_H040_zero_event_tail_a30_positive_wall_and_two_H020_hands_139": {
+      "request_sha256": "e0729d854959ffec68a1eaa1ef7ad19b1a2db6db3ca70b30514f0221343b0c9c",
+      "provenance_file": "results/source_receipts/public_batch_139_inputs_4f20805d.json",
+      "provenance_sha256": "26d510a32d9800043b8f1e2a9ba1e832e75e3f4304c424316106974c2a9ee128",
+      "provenance_bytes": 6521
     }
   }
 }

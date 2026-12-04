@@ -1,0 +1,18 @@
+{
+  "name": "fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks",
+  "script": "fold_a30_actual_wall_local_force_minimum_and_flanks_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_actual_positive_wall_force_minimum_4f20805d.json",
+    "--request-sha",
+    "398ce948c6cabd2639116172772f65b55bb0d2f5fe14c1fdc949983e0654eed3",
+    "--minutes",
+    "270"
+  ]
+}

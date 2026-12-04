@@ -1,0 +1,15 @@
+{
+  "schema": "q151-actual-zero-face-event-registration-v1",
+  "body_size": "H150",
+  "h_mm": 0.4,
+  "degree": 45,
+  "event_manifest_path": "results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/run.json",
+  "event_manifest_sha256": "bab70cabbaf10e528ed04760d666567fcbe82979dd603bddb42e162a9f4dcb28",
+  "source_revision": "225397806b71a80137a732d717d33462dbf760c7",
+  "archive_id": 15878434332,
+  "archive_bytes": 646887667,
+  "archive_sha256": "55ca0d15a860e92113dab7951be59594623343c792012ce1fc4246054c20bd38",
+  "prior_manifest_path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/run.json",
+  "prior_manifest_sha256": "07dac381d9cb0f1eabd722fbb85bf2059571be4fd50920be4f57d02148f3c389",
+  "result": "results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json"
+}
