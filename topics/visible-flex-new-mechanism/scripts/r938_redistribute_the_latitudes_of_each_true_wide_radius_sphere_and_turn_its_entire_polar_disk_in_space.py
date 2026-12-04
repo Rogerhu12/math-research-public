@@ -51,7 +51,7 @@ def rotate(q,omega,c,derivative=False):
 
 class Shells:
     def __init__(self,knots,modes,turn):
-        self.knots=np.array(knots);self.modes=tuple(modes);self.turn=turn
+        self.knots=np.array(knots);self.modes=tuple(int(k) for k in modes);self.turn=turn
         if not np.all(np.diff(self.knots)>0) or not self.knots[0]>0 or not 0<turn[0]<turn[1]:
             raise ValueError('The moving layers must be confined to the positive-height half')
         if min(modes)<0 or any(int(k)!=k for k in modes):raise ValueError('Regular angular powers require integer degrees')
@@ -61,7 +61,8 @@ class Shells:
     def chart_bound(self,parameters,ball):
         Q=Fraction.from_float
         c=np.array([Q(float(x)) for x in parameters[:-3]],dtype=object).reshape(self.n,-1)
-        v=np.pad(c,((3,3),(0,0)),constant_values=0)
+        zero=[Fraction(0) for _ in self.modes]
+        v=[zero]*3+c.tolist()+[zero]*3
         t=[Q(float(x)) for x in self.B.t]
         first=[sum(abs(5*(a-b)/(t[i+6]-t[i+1])) for a,b in zip(v[i+1],v[i])) for i in range(len(v)-1)]
         harmonics=[sum(k*abs(a) for k,a in zip(self.modes,row)) for row in v]
