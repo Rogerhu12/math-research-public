@@ -1,16 +1,16 @@
 # HANDOFF：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 03:18 UTC。** 持续到题README全部标准；每条结论即推，失败换真实输入，不能以阶段报告/时长停下。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。更新2026-12-04 03:22 UTC。** 持续到题README全部标准；每条结论即推，失败换真实输入，不能以阶段报告/时长停下。
 
 ## 规则和实际同步
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 03:19:18 UTC / e3866a535b49f1064fe2ec98863f14de55e89356**。
 私库最近实际终端 pull 为 **2026-12-04 03:19:17 UTC / d4a01bf5c804ca8ecc41783c8fb390401c91ee7f**；QUEUE本会话/2026-12-02进行中。
 
-native29：47090535734/job144779179901，公先02:51:28、私02:51:40/公末02:51:41，02:51:43推bb2214e2c95ff2c4ccfe80e09706901a7012483a。art15803592012/752/86a2c600a3334fc51405f9698faf37f034f11ce5912c323fa6ebf23e5cd93413。根按实际commit独核三README/QUEUE。
-**下一真pull≤03:51:40 UTC，计划03:20 rerun144779179901。上方两句是同步接口原格式，勿改。** 每次pull（含NFF）查双README，变则只读差异照新规记commit；NFF立即pull--rebase重推至成功，不force；API不冒充pull。28曾真pull成功但H接口句改坏导致后续写H失败，29已修复；无科学重做。
+native30：47090535734/job144790919924；公先03:19:07、私03:19:17/公末03:19:18，03:19:20推db0f782be660b0b83550c3c195281bddeace8b75。art15805782925/751/9068b23c50f751509f06cf1a2eec8d592e343616d0e87fd2b8355438b74ad160。根按实际公e3866a53/私d4a01bf5独核三README/QUEUE。
+**下一真pull≤04:19:17 UTC，计划03:50 rerun144790919924。上方两句是同步接口原格式，勿改。** 每次pull（含NFF）查双README，变则只读差异照新规记commit；NFF立即pull--rebase重推至成功，不force；API不冒充pull。native28/29在前档，0科学重做。
 
-已读根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714；native29及每次API前仍同。QUEUE260b85f6f2b31b7ed46307280acc50a4f6ad6f19本行正确。
+已读根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714；native30及每次API前仍同。QUEUE260b85f6f2b31b7ed46307280acc50a4f6ad6f19本行正确。
 无附加电脑，根§8准小UTF8 API；**科学只在公开Actions**。H<10KB/open<30KB/md/code<100KB/topic<200MB；数组只工件；内时包含于外时。三Astra ultra：global整盘、exact .55联合实体、cap宽镜。§18协调comment-7392827540。
 
 ## 验收及不重复记录
@@ -24,12 +24,14 @@ native29：47090535734/job144779179901，公先02:51:28、私02:51:40/公末02:5
 真肩自身κ<3.48、reach>.25、宏幅>.7518和标记已证。47219506625唯一32k场200211732B/c1b66f16；16→32k的连续Xuu误差未证，0重肩/无因64k。原C∞平台不可套解析正K Cauchy。
 [整盘有符号Hopf矩](results/R938-one-signed-moment-per-frequency-registers-a-whole-mixed-curvature-polar-disk-to-the-actual-shoulder.md)mainf4c5808a：同g=q(r²)^−2|dz|²，逐模一矩去奇解，±迹分开，含k2非脐极点/光滑全尾。Gauss整盘为0才有整面，嵌入/全管另证。
 
-[首次完整盘47253973505](notes/2026-12-04-47253973505-the-first-complete-Hopf-disk-registers-the-shoulder-but-folds-in-the-rim-correction.md)maineeb92ea9：原q=(.70,.46,.18)、L1.19508977、12新GN/56控/512模；Gauss2.76514，rawGram.646064，硬夹6迹<5.3e−16却Gram4.76096/κ344418/有限管.0005566。原口截512损失H/Q约.0643。原control685/30c271f9；art15802363175/18318609/60617f6bf3e8aedb2ec03364aa17ebe619a371dc6c6bb2402876d8fb953e96e4。外29769930145含29242504216ns。**不重12GN/硬夹短g。**
+[首次完整盘47253973505](notes/2026-12-04-47253973505-the-first-complete-Hopf-disk-registers-the-shoulder-but-folds-in-the-rim-correction.md)maineeb92ea9：原q=(.70,.46,.18)、L1.19508977、12新GN/56控/512模；Gauss2.76514，rawGram.646064，硬夹6迹<5.3e−16却Gram4.76096/κ344418/有限管.0005566。原口截512损失H/Q约.0643。control30c271f9和全部工件/耗时在note。**不重12GN/硬夹短g。**
 
-[长腰至极的转向长度定理](results/R938-the-turn-from-the-long-waist-to-a-central-pole-forces-a-minimum-remaining-arclength.md)main3c969679/blob14a367：真实支持A>1.082、D≥2A、曲率≤5/A、初切不向内，任意保留肩截口至中央极L>1.205。保材料镜反射及硬口1jet时近等距也有ε≥(L*/L+)²−1，无需度量导误差。精确有理旧q长度上界和ε由新run给，尚未预称实际数值。
+[长腰至极的转向长度定理](results/R938-the-turn-from-the-long-waist-to-a-central-pole-forces-a-minimum-remaining-arclength.md)main3c969679/blob14a367：真实支持A>1.082、D≥2A、曲率≤5/A、初切不向内，任意保留肩截口至中央极L>1.205。保材料镜反射及硬口1jet时近等距也有ε≥(L*/L+)²−1，无需度量导误差。旧q有向长度及误差间隙已由下述run给出。
 
-**新整盘已触发5d6da3109d66e9ad80926682d25e8ae17dbe1fe9，待真return。**
-entry3eabd285/cfgde7f95a9/wf573261a5，cutbankd5972e49、轴746ccc46、全谱物理核b6a756fb。从同已付肩.s035/.10/.17/.24真实行选cut，保标记；q加入零端三jet自由，完整边界共同高度Schur/全Spin、真实两镜n=Kb/ell=1/b、共同正则极；全部原k≤16382参与。选择合格才11个新Gauss+实际端位/切架联合步。根全审；不冒采样门为证明。World空间角220/348仍须防高模alias，最终要冻结输入作独立加密/偏移与连续误差。
+**新全谱整盘47257977559/job144790020446已实际返回**，trigger5d6da310，entry3eabd285/cfgde7f95a9/wf573261a5。同旧肩4真实截点×562新q，50新双镜后选.s1005、q=(.36,.95,.15,0)、H1.2324539545、L1.74864854；五端最大7.9782e−6、κ3.99116、轴R1.23750，379全经线位/架门有余（仅数值）。16382模在原32k节点H/Q损≤5.94e−8。11新物理SE3步全采用，Jac独差1.923e−8；辅助n仍离所选真镜2.0288、Gauss峰4.26878/RMS.70415、κ5.17737。
+细真实整图Gram **.4610441243**、κ6.436134、面积比>.95627、支持>.06920；硬夹6迹<3.8e−16，raw端位/切差.075412/.195981。7490点/56092610序对Dlower2.464907909、有限法半径 **.1586238641**、角移共同g必要下界.223481，仍失败。
+新轴250004/773a6308；全谱控189863/0bc8091f；whole1 12365059/084dab47；summary77284/bf5e568e；art15804542329/20563257/28371a783d631d60c8be5b754b5a08aa9678138342682a3ea64e5a46575e79bc。外102011730159含101634577257ns，0旧PDE/12GN。旧长度真上1.196314656118262<必要1.206475409335807，旧反镜类ε≥.01705889454247已严格排。
+**从此真实whole与q/H继续，硬留真镜/极/全口；0重50镜/11步。** 合格预选两镜不能冒作拟合后镜线；World角220/348仍防高模alias，最终须固定输入后独立加密/连续误差。
 
 [正芯凸锥及边平衡](results/R938-a-convex-Gauss-inequality-and-one-rim-value-determine-a-whole-spherical-core.md)mainedc73f3e：常K正芯至赤道、精确Codazzi、固定ell/m时SOC+Zrim=1充分必要唯一；过赤道另Zeq。有限误差另需Lip/面积，不替代混合过渡。global正推K单调正芯凸二次边平衡，未发前不当定理。
 旧Q六球盘口47250121569有限Z−1严格正(.019362/.015051/.010325及邻域)排指定有限迹，未含解析供体误差；不重Robin/GC；换帽不继承原>.938宏幅。
