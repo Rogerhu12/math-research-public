@@ -76,3 +76,5 @@
 - [两口各傅里叶阶独立转相，给任意旋转度量的实形约束](results/R938-independent-fourier-rotations-at-both-marked-rims-test-the-whole-family-of-rotational-annular-metrics.md)。不同角阶的 Dirichlet 能量相关系数绝对值至多为度量误差，完整多模见证无需预设径钟或两端相位。
 
 - [两端真实法向改形和两项标号能量](results/R938-moving-both-physical-wide-collars-lowers-their-curvature-and-leaves-a-marked-two-energy-discrepancy.md)。474481 两张实体细领峰降至4.422与4.452；两套能量余项未取得真实积分有向上界。
+
+- [指定完整g的精确有理面积界](results/R938-the-selected-complete-reference-requires-a-larger-diameter-than-the-current-thick-budget.md)：47448026858证明A_g>37π，D≤4.71且reach≥.1D时相对误差必>.1446；1ppm实现需D>5.09。只排旧g/当前尺寸预算，继续改g与真实物体。
