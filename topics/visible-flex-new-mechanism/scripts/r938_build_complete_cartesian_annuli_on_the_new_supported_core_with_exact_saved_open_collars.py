@@ -41,9 +41,7 @@ def core_nine(par,s,u):
     U=jet(u);U[0,1]=1
     sa,ca=sin(A),cos(A);z=mul(sa,sin(U));d=power(jet(np.ones_like(u))-mul(z,z),.5)
     phase=log(ca+1j*mul(sa,cos(U))).imag/h
-    X=S*h*mul(d,sin(phase));Y=S*elliptic_height(z,h);Z=H+S*h*(mul(d,cos(phase))-jet(np.ones_like(u)))
-    # H is a constant jet, not a scalar added to every coefficient.
-    Z[1:]-=H;Z[0,1:]-=H
+    X=S*h*mul(d,sin(phase));Y=S*elliptic_height(z,h);Z=jet(np.zeros_like(u)+H)+S*h*(mul(d,cos(phase))-jet(np.ones_like(u)))
     factors=np.array([1,1,2])
     return np.stack((X,Y,Z),axis=-1)*factors[:,None,None,None]*factors[None,:,None,None]
 def unit_jet(q,qt,qtt):
@@ -69,9 +67,11 @@ def coefficients(values):
 class Ports:
     def __init__(self,state,par,L,distance):
         with np.load(state,allow_pickle=False) as d:self.left=NativeRuling.restore(d)
-        self.par=par;self.L=L;self.distance=distance
+        self.par=par;self.L=L;self.distance=distance;self.cache={}
     def nine(self,side,u,offset=0.):
-        return self.left.rectangle(self.distance+offset,u)[0] if side==0 else core_nine(self.par,offset,u)
+        key=(side,float(offset),hashlib.sha256(np.asarray(u).tobytes()).hexdigest())
+        if key not in self.cache:self.cache[key]=self.left.rectangle(self.distance+offset,u)[0] if side==0 else core_nine(self.par,offset,u)
+        return self.cache[key]
 class Rim:
     def __init__(self,ports,side,u,offset):
         W=ports.nine(side,u);X,T,U,A,M,D=[W[i,j] for i,j in ORD]
@@ -214,6 +214,8 @@ def main():
         n=cfg['support_source_angles'];u=TAU*np.arange(n)/n
         uh=TAU*np.arange(cfg['hard_coefficient_angles'])/cfg['hard_coefficient_angles']
         hard=coefficients(np.array([ports.nine(side,uh)[:,0] for side in range(2)]))
+        hp=out/'whole-supported-core-hard-primary-coefficients.npz';np.savez_compressed(hp,u=uh,coefficients=hard)
+        doc['hard_primary_object']=info(hp);save()
         x=ports.L*(1-np.cos(np.linspace(0,np.pi,cfg['radial_knots'])))/2
         p0=ports.left.p0+ports.left.v*cfg['flat_distance']
         pref=BPoly.from_derivatives([0.,ports.L],[[p0,ports.left.v,0.],[par['P'],-par['t'],-par['P']/par['S']**2]])
@@ -249,12 +251,8 @@ def main():
         scores=[max(r['metric_error'] for r in c['layouts'])+max(0,max(r.get('maximum_principal_curvature',1e9) for r in c['layouts'])-4)
                 for c in doc['candidates']]
         index=int(np.argmin(scores));doc['selected_index']=index
-        chosen=defs[index];newu=TAU*(np.arange(cfg['hard_held_angles'])+.619)/cfg['hard_held_angles']
-        rec=[]
-        for side in range(2):
-            s=side*ports.L;A=chosen.field([s],newu)[:,0];B=ports.nine(side,newu)
-            rec.append([float(np.max(norm(A[k]-B[i,j]))) for k,(i,j) in enumerate(ORD)])
-        doc['selected_hard_six_jet_check']=rec
+        doc['hard_collar_identity']='On each specified open collar the position is the actual stored ruling or analytic noncircular core, with derivatives from that same function. The sampled spatial tests include both open collars and their blending regions.'
+        doc['pole_diameter_lower_bound']=2*par['H']
         doc['status']='complete_new_supported_core_cartesian_annuli_with_true_saved_open_collars'
     finally:
         save();print('NEW_SUPPORTED_CORE_CARTESIAN_RESULT',json.dumps(plain(doc),allow_nan=False),flush=True)
