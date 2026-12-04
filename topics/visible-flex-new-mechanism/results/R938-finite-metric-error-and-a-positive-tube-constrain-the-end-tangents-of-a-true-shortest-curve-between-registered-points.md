@@ -4,7 +4,7 @@ Let $X$ be a closed embedded $C^2$ surface with reach at least $r>0$, $B=1/r$, a
 $$
  0<\ell_-\le\ell\le U,\qquad L_P\le d_h(P,E)
 $$
-for each fixed neighboring material point $P$. A spatial chord is a lower bound for $\ell$. An upper $g$-length times $b$ bounds $U$ from above in the required sense by choosing that product as $U$. A lower bound on the full $g$-distance times $a$ gives $L_P$. Everything below also holds with bounds obtained directly on the induced surface. In particular, it does not assume that the image of a specified $g$-geodesic remains an $h$-geodesic.
+for each fixed neighboring material point $P$. A spatial chord is a lower bound for $\ell$. One may take $U$ to be $b$ times the length of any registered $g$-path from $A$ to $E$. A lower bound on the full $g$-distance times $a$ gives $L_P$. Everything below also holds with bounds obtained directly on the induced surface. In particular, it does not assume that the image of a specified $g$-geodesic remains an $h$-geodesic.
 
 ## A linear inequality for every registered neighbor
 
@@ -61,4 +61,4 @@ $$
  \int_{s_P}^{s_E}\sqrt{1-c^2/p(s)^2}\,ds+c\Delta
  \right\}. \tag{4}
 $$
-A path leaving the band pays at least the corresponding radial return distance provided the band boundaries are latitude levels of the global meridian-length coordinate. A path inside it lifts to the angular universal cover. Each potential $\int^s\sqrt{1-c^2/p^2}\,ds\ \pm cu$ has gradient of norm one. Choose its sign for the lifted endpoint displacement, whose magnitude is at least $\Delta$. This proves (4), allowing every winding and routes over a pole. In particular the length of a particular through geodesic may be used as an upper bound directly. Using its value as a lower bound requires a separate global minimization or a calibration with both radial escape costs. This is essential when charging a finite metric error at given registered labels.
+A path leaving the band pays at least the corresponding radial return distance provided $s$ extends to a real-valued 1-Lipschitz meridian coordinate on the whole carrier, as on the rotational sphere with regular poles. This condition excludes a periodic meridian with a second route from one band boundary to the other. A path inside it lifts to the angular universal cover. Each potential $\int^s\sqrt{1-c^2/p^2}\,ds\ \pm cu$ has gradient of norm one. Choose its sign for the lifted endpoint displacement, whose magnitude is at least $\Delta$. This proves (4), allowing every winding and routes over a pole. In particular the length of a particular through geodesic may be used as an upper bound directly. Using its value as a lower bound requires a separate global minimization or a calibration with both radial escape costs. This is essential when charging a finite metric error at given registered labels.
