@@ -1,0 +1,28 @@
+{
+  "source": "8ec6b8fd50af6ea88de4d6e6008c25620386b79e",
+  "producer": "47348018379/1/H010-two-actual-3711-3975-equator-and-shoulder-redistributions/15849256344/fd3916c8f51c8ae06f5d1f34bd57cbf98324e459ee94b31055d56a9cb4103145",
+  "job_id": 145092788464,
+  "archive_bytes": 14930416,
+  "base": "results/runs/47348018379/extension-1-H010-two-actual-3711-3975-equator-and-shoulder-redistributions",
+  "run_sha256": "b88fafc3111e07205cbb14519a2a47e0c193766ba4cb3feda3c63c5144e9c6ef",
+  "run_bytes": 3848,
+  "report_sha256": "f925c9a010ceedb6ccf7f2bba393aa4ef7aad2270a690ed0299539ceaf96d003",
+  "report_bytes": 44985,
+  "source_npz_sha256": "c455dc4de4269896d9a33b326240f2289f6141b60920a372a125aaf2423de81f",
+  "labels": [
+    "H150_h010-a90-i00",
+    "H150_h010-zero90"
+  ],
+  "physical_state_pairs": {
+    "H150_h010-a90-i00": [
+      "d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8",
+      "9e7c8f939bae54831df07b08e5e2c5d61d308501ad881fb99678965789f58432"
+    ],
+    "H150_h010-zero90": [
+      "86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b",
+      "4a6245adf756d353436745b62823f72188a33e48e3949cd4d9579acd60393b29"
+    ]
+  },
+  "plan_sha256": "efa129c5a1acb5803b034a6942fff40a9ab414665a80542a949581fb4816806c",
+  "script_sha256": "436bd8d809821cc2dd346bb83fe7d901f36c00c345cd31b93bd111d849ecbf99"
+}
