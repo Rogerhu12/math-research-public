@@ -1,14 +1,14 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 12:51 UTC。** 全部README标准达到前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 12:57 UTC。** 全部README标准达到前持续，每条结论即推。
 
 ## 实际同步与规则
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 12:55:16 UTC / 855cf4fd8816b9fccb07a366566ba60ca16a6461**。
 私库最近实际终端 pull 为 **2026-12-04 12:55:16 UTC / fd1ae0d4f9316c8d1ee56e06439e0c743ee28f9b**；QUEUE本会话/2026-12-02进行中。
 
-native50：47090535734/job145041320701，公先12:18:46/c288a58c、私12:18:56/1de1682e、公复12:18:57/4eef84fe，push12:18:59/32d96e9ddc09f5a8d94c691d497c832fac7ff2f2。根在实公push/私head核规则/QUEUE同49；art15840066668/778/81185237c3c410e6b54cb4d4752af7059ecca01e56d408405bd933bee2fa350a。
-**native51于12:40:59请求rerun145041320701，等receipt；当前绝限13:18:56 UTC。上两句保自动同步接口。** 每pull/NFF核双README，变只读差异即遵新规；禁止force。
+native51：47338694090/job145060593297，公先12:55:07/d1888ea8、私12:55:16/fd1ae0d4f9316c8d1ee56e06439e0c743ee28f9b、公复12:55:16/855cf4fd，push12:55:18/caa11ea319762fe89e571ef1c60b3c2314c42a9b。根按实公push/私head核规则/QUEUE同50；art15842436510/776/0d7d8163c3bef643410adb387f888234371ade9b9d25276ca386cc3ea0696170。
+**下一计划13:20、绝限13:55:16 UTC，rerun145060593297。旧run attempt50 startup_failure无job，已新run恢复。上两句保自动同步接口。** 每pull/NFF核双README，变只读差异即遵新规；禁止force。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3713a1a222c11d99138daac5b71a12fda13df53b。
 无附加电脑，根§8准小UTF8 API；科学只公开Actions，数组只工件。H<10KB/open<30KB/其他<100KB；根外workflow先登记log.md。三Astra ultra：global专整体/GAPS/文献；exact完整自由极f/P；cap宽环真C²空间；根新实际空间一般角场。已付PDE/方向/幅/旧门不重。
 
