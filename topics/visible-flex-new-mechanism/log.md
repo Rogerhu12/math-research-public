@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-04 负曲率 Smyth 对偶极盘的首次整域复算
+
+已登记[新脚本](scripts/r938_transfer_the_certified_positive_smyth_disk_to_its_complete_negative_polar_dual.py)与[参数](computations/complete-negative-smyth-polar-dual-from-the-certified-native-disk-20261204.json)。从官方 47357240311 的同一真整数位置和法向中心云作精确有理线性变换，生成另一张穿至正则极的严格负曲率盘。四种高度、两种受盘轴位、四种内心半径的有向全盘直径/覆盖区间，以及一次无镜早延伸门同时读取。此前的极盘积分、负领解、连接整面评估均为零次。其余自由环与全域同一度量独立待解。
+
 ## 两斜切平面的全类排除
 
 已证 $l=2.87$ 上下盘强迫无材料标签的空间禁区与至少 $.007$ 的垂直于其中一极切平面的越界。未触发在被排母体上插入两条负曲率领的计算。[证明](results/R938-a-thick-completion-of-the-two-skew-circular-caps-must-miss-a-whole-lens-and-cross-a-polar-support-plane.md)。
