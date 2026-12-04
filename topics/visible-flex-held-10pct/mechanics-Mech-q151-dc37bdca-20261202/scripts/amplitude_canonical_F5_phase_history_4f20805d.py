@@ -104,14 +104,26 @@ def prepared_model(a, plan, docs, tmp):
     gp, geometry_docs, chart, _, geometry_proof = first.qualified_geometry(a, plan, tmp)
     original = geom.load_signed(a.base, gp['original_pilot_plan'], gp['original_pilot_plan_sha256'])
     anchor = geom.load_signed(a.base, original['original_anchor_plan'], original['original_anchor_plan_sha256'])
-    old0, basis, old, retained, _ = first.native_replay.restore_hierarchy(a, anchor, geometry_docs)
+    explicit = plan.get('explicit_native_frame')
+    if explicit is None:
+        old0, basis, old, retained, native = first.native_replay.restore_hierarchy(a, anchor, geometry_docs)
+    else:
+        old0, basis, old, retained, native = first.explicit_frame.restore_hierarchy(a, anchor, geometry_docs, explicit)
     model, chart_proof, _ = full.build(retained, saved=chart)
     require(model is not None and model.size == 3009 and model.h == .6 and model.scale == 1 and
             chart_proof['identified'] and np.array_equal(model.parent_indices, np.arange(2985)),
             'Different fixed physical dictionary')
     rules = [radial.RadialRule(old._geom, *r) for r in radial.RULES]
-    first.verify_source_identity(model, rules, geometry_docs, chart)
+    if explicit is not None:
+        first.explicit_frame.attach_chart(a, model, chart_proof, native)
+    first.verify_source_identity(model, rules, geometry_docs, chart,
+                                 native if explicit is not None else None)
     source = docs['source.json']
+    if explicit is not None:
+        require(source['explicit_native_frame'] == explicit and
+                first.explicit_frame.coordinate_identity(source['native_coordinate_replay']) ==
+                    first.explicit_frame.coordinate_identity(native),
+                'A history cannot switch the accepted explicit coordinate frame')
     signed_chart = source['fixed_dictionary_chart']
     stable_keys = ('identified', 'old_dimension', 'new_dimension', 'added_columns', 'representation_rank',
                    'chart_sha256', 'physical_basis_independent_of_thickness',
@@ -123,8 +135,12 @@ def prepared_model(a, plan, docs, tmp):
     # freshly rounded Gram diagnostics are observations, not a new task identity.
     numeric, outline = pilot.previous.axes(old0, basis, rules)
     hs = sorted(case['h_mm'] for case in anchor['cases'])
-    cm, cb, _ = pilot.inputs.saved_metric(a, original, original['original_anchor_plan_sha256'], old0,
-        radial.SplitQuadrature(old0, rules[0], False), numeric, outline, hs, tmp)
+    if explicit is None:
+        cm, cb, _ = pilot.inputs.saved_metric(a, original, original['original_anchor_plan_sha256'], old0,
+            radial.SplitQuadrature(old0, rules[0], False), numeric, outline, hs, tmp)
+    else:
+        cm, cb, _ = first.explicit_frame.accepted_bulk_components(a, original,
+            original['original_anchor_plan_sha256'], old0, numeric, outline, tmp)
     record = docs['canonical_natural_components.json']
     identity = record['identity']
     require(identity['script_sha256'] == radial.sha(Path(border.__file__)) and
@@ -134,6 +150,11 @@ def prepared_model(a, plan, docs, tmp):
             identity['canonical_extras_sha256'] == [radial.digest(v) for v in model.basis.extra] and
             identity['gauge_sha256'] == radial.digest(model.gauge),
             'The saved physical natural border belongs to a different space')
+    if explicit is not None:
+        require(identity['explicit_coordinate_frame'] == first.explicit_frame.coordinate_identity(native) and
+                record['current_normalized_source_columns_pass'] and
+                record['current_explicit_coordinate_checks']['verified_blocks'] == 328,
+                'The actual current source columns did not qualify before the saved natural tensor')
     numeric_path = a.out / safe(record['border_archive'])
     cursor = json.loads((numeric_path.parent / 'cursor.json').read_bytes())
     require(cursor['contract'] == record['contract'] and cursor['complete'] and cursor['blocks'] == 328 and
@@ -251,6 +272,7 @@ def work(a, p, tmp):
         operators=p['operators'], first_point=p['first_point'], first_point_restoration=proof,
         geometry_producer=plan['qualified_geometry'], geometry_restoration=geometry_proof,
         fixed_dictionary_chart=chart, dictionary_replay_diagnostics=replay,
+        explicit_native_frame=plan.get('explicit_native_frame'),
         n_coeff=model.size, size='H150', scale=1., h_mm=.6,
         degrees=degrees, physical_rules=[r.meta for r in rules], native_whitening_reused_only_for_same_h=True,
         accepted_natural_tensors_recomputed=0, accepted_natural_eigendecompositions_recomputed=0,
