@@ -47,7 +47,7 @@ The exact archived waist-axis bounds from the input reader are $a>1.11260911$ an
 
 Each original image is $C^{2,1}$; its finitely many smooth pieces have matching second jets and bounded one-sided third jets. The three new graph rims are exactly the failure locus of image $C^{2,1}$ regularity, since the transverse second derivative has nonzero square-root leading term there. Their unequal radii force the three centers to match individually under any endpoint congruence. The centers are noncollinear, so this congruence would restrict to the native quarter-turn on the plane $x=p$, allowing also composition with reflection through that plane. Both choices send $Q_0=(p,-\eta,0)$ to $(p,0,\pm\eta)$. The former has a planar image neighborhood; every neighborhood of the latter contains a rolled point of nonzero principal curvature, since the prescribed curvature ramp is strictly nonzero immediately beyond $|z|=\eta$. All three markers miss these neighborhoods. This rules out every endpoint congruence. Compactness of $O(3)$ and bounded translations along any sequence of finite Hausdorff errors imply $\delta_E>0$.
 
-On the transported disk the sole change to each induced first form is the fixed tensor $dB\otimes dB$. Adding that same tensor to a proposed common target $g$ preserves any existing relative spectral error bound. The preceding material, image and thickness conclusions are strict geometry on one movie. They do not supply the required $10^{-6}$ whole-movie fixed Gram bound, its fixed-input refinement, or the corresponding completed mesh delivery. Local proof-run outputs and source identities are recorded above. A separate public Actions reproduction is pending.
+On the transported disk the sole change to each induced first form is the fixed tensor $dB\otimes dB$. Adding that same tensor to a proposed common target $g$ preserves any existing relative spectral error bound. The preceding material, image and thickness conclusions are strict geometry on one movie. They do not supply the required $10^{-6}$ whole-movie fixed Gram bound, its fixed-input refinement, or the corresponding completed mesh delivery. Local proof-run outputs and source identities are recorded above. The separate public Actions reproduction has passed, with its full actual return recorded below.
 
 
 ## Public reproduction entry
@@ -61,4 +61,21 @@ g++ -O2 -std=c++17 -ffp-contract=off computations/c9e73f4a_curvature_bound.cpp -
 python computations/c9e73f4a_inward_support.py step3.json shape4.json
 ```
 
-It also checks the marker, diameter and material inequalities by exact rational arithmetic. Every radial-piece index must occur exactly once with finite strictly positive bounds. Source identities, the full interval rows and all analytic budgets are kept in the public artifact. This entry is a launch record; the public actual run identity and output will be appended after their return.
+It also checks the marker, diameter and material inequalities by exact rational arithmetic. Every radial-piece index must occur exactly once with finite strictly positive bounds. Source identities, the full interval rows and all analytic budgets are kept in the public artifact. The actual complete public return is recorded next.
+
+
+## Actual complete public return
+
+Commit `fe7015c5136e731c337292e3b2b6e3e11d4bbaae`, [run 47445703598](https://github.com/Rogerhu12/math-research-public/actions/runs/47445703598), job `145434493591`, artifact `15899736976`. The root read the complete 46821-character official log, including every row 0 through 58, and the official artifact metadata. All 59 pieces passed: 160798 tested boxes, 82287 leaves, depth at most 14, smallest positive scalar enclosure `1.1140877599755549e-15`. This is the full partition, including its waist and actual rolled-collar cells. The packet and the complete 4660-byte output have exactly the local SHA-256 identities recorded above.
+
+The independent whole inner-offset run returned support `.0023115623656491386` and true-cap support `.2382203779825215`, using 96 angular cells and 156 radial checks. Exact rational checks gave reach margin `266933/1948330000000` beyond one tenth of the strict diameter bound and material margin `6131/500000000` beyond `.202` times that bound. The marked-patch support bound was `24198535663180559778738171/100000000000000000000000000`. These margins cover the same movie and the fixed marker height `1/100000000`.
+
+The uploaded ZIP is 207572 bytes, official SHA-256 `90e3e9724eb45cc9844154ae4c8e21d443e7fd381be77be398086c9c9f2756c6`. Its manifest records all four complete source hashes given above and these additional full output identities:
+
+| Full artifact member | Bytes | SHA-256 |
+|---|---:|---|
+| analytic-budgets.json | 370 | `e12b07ae5117e3a1f93613ad34af9cdfd56d4dea621e48036a133d3be3a3e01a` |
+| inputs.json | 613 | `aafc87bcd3b661a259dae9540cc9816f132ed8e9b59ad07fd27c549a679b6cf8` |
+| inward-support.json | 188 | `45fb5300b03d7c47b233be2af56a23fa922acb385a09586fb03f9cf4008d714b` |
+
+The actual runtime was CPython 3.12.16, NumPy 2.3.5, mpmath 1.3.0 and g++ 15.2.0 with floating-point contraction disabled. The complete untruncated tree census was 199990769 tracked topic bytes at this commit. The archive digest here comes from the official upload and metadata; a separate local ZIP rehash is not asserted. The original fixed-target metric problem, its actual fixed-input refinement and the final complete material meshes remain unresolved.

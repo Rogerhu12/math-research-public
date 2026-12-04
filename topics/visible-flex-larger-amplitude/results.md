@@ -6,7 +6,7 @@
 
 ## 新增结论
 
-- **[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)**：原2228整球及固定三标的强C²全族严格有D<2.566299、含反射材料商>.51840466>.202D、像商>0、全时reach≥100000/389666>.1D。59段有向二主曲率/直径和完整内倾支持覆盖近远全部点对。像差由固定10⁻⁸标高给出；共同g误差及真正冻结输入精化仍未解。完整源/局部全通过/公开复算入口见正文。
+- **[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)**：原2228整球及固定三标的强C²全族严格有D<2.566299、含反射材料商>.51840466>.202D、像商>0、全时reach≥100000/389666>.1D。59段有向二主曲率/直径和完整内倾支持覆盖近远全部点对。像差由固定10⁻⁸标高给出；共同g误差及真正冻结输入精化仍未解。完整源与公开47445703598全域通过的实际回执见正文。
 
 - **[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)**：真实单位弧长肩的C²帽/镜缝上，面积钟及全时材料作用为C²；一个圆平均固定g的全时谱误差恰等单时整面误差。明确实际纬线表示仍须解混合/角向度量行，纯滑移像差为零。
 
