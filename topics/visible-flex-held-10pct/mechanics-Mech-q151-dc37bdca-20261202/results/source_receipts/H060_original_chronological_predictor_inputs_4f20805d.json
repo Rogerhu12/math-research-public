@@ -1,0 +1,23 @@
+{
+  "source_repository": "Rogerhu12/math-research-public",
+  "source_checkpoint": "33eb5e03e2fb27a233771e5988a21183438e26ee",
+  "files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_first_cycle_from_measured_candidate_4f20805d.py",
+      "bytes": 24007,
+      "sha256": "5a1ef38dbd0bd772dc538297e157915545c72f5cfacf1128a4946127ec7812af"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_measured_chronological_chord_4f20805d.py",
+      "bytes": 7975,
+      "sha256": "a4e3f197f402a10e1dc5d0282658c397854f2d00f43358cd23fef0392ddc9b19"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_measured_path_receipt_4f20805d.py",
+      "bytes": 7581,
+      "sha256": "2c2ebd1bb23ec4ba72a5133efd0e6781353f13f77434eecf6b2a29cc90430fdd"
+    }
+  ],
+  "new_jobs": 0,
+  "method": "Optional chronological chord predictor from two original stored shell gradients in one identical material frame; new-control acceptance uses the actual original G5 potential and residual; no unreceived source state is declared."
+}

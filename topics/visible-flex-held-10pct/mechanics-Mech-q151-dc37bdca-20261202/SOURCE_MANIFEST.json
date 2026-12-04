@@ -21480,6 +21480,12 @@
       "provenance_file": "results/source_receipts/own_document_archives_122_to130_and76_to79_4f20805d.json",
       "provenance_bytes": 1037,
       "provenance_sha256": "ca3b2064346fe49f48731bfe0570db5ff05d7831009531c929a14a9a27f64568"
+    },
+    "H060_actual_chronological_predictor_preparation": {
+      "source_checkpoint": "33eb5e03e2fb27a233771e5988a21183438e26ee",
+      "provenance_file": "results/source_receipts/H060_original_chronological_predictor_inputs_4f20805d.json",
+      "provenance_bytes": 1200,
+      "provenance_sha256": "81827929cbe38fabe0899d14a6a12cc63d0ec20944797e256eb77a80e6012c52"
     }
   }
 }
