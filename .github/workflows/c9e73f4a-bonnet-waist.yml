@@ -1,0 +1,61 @@
+name: Bonnet cap and hard-closed Cartesian shoulder
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/c9e73f4a-bonnet-waist.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_constructive_bonnet.js'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_constructive_world.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_constructive_audit.py'
+permissions:
+  contents: read
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      C: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-larger-amplitude/computations/c9e73f4a_constructive_*
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Nonlinear Gauss-Codazzi design and independent spatial integration
+        run: |
+          mkdir -p out
+          node "$C/c9e73f4a_constructive_bonnet.js" | tee out/gauss-codazzi.json
+      - name: Exact-jet reflected Cartesian designs
+        shell: bash
+        run: |
+          set -euo pipefail
+          previous=()
+          for stroke in 0 .06 .14 .24 .36 .48 .60 .705; do
+            outfile="out/bonnet-${stroke}.npz"
+            python "$C/c9e73f4a_constructive_world.py" "$outfile" \
+              --params "$stroke" .97 -.3 --length .83 --budget 1.42 --curvature 3.45 \
+              --nt 24 --nq 19 --eval 70 "${previous[@]}" | tee "out/design-${stroke}.jsonl"
+            previous=(--initial "$outfile")
+          done
+      - name: Developed solid geometry, all eight labels and actual rescaled area clock
+        shell: bash
+        run: |
+          set -euo pipefail
+          for stroke in .48 .60 .705; do
+            python "$C/c9e73f4a_constructive_audit.py" "out/bonnet-${stroke}.npz" \
+              --nt 49 --nq 33 --budget 1.42 --curvature 3.45 | tee "out/audit-${stroke}.json"
+          done
+          sha256sum out/*.npz out/*.json out/*.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bonnet-hard-closed-design
+          path: out/
