@@ -40,7 +40,7 @@ class Section:
             if abs(d).max()<8e-14:break
             a=np.where(d<0,s,a);b=np.where(d>=0,s,b)
             prop=s-d/W[1,:,2]
-            s=np.where((prop>a)&(prop<b),prop,(a+b)/2)
+            s=np.where(abs(d)<4e-14,s,np.where((prop>a)&(prop<b),prop,(a+b)/2))
         else:raise ArithmeticError('The pilot horizontal cuts did not close')
         H,phi,J=horizontal(W)
         v=np.unwrap(phi);delta=np.diff(np.r_[v,v[0]+2*np.pi])
