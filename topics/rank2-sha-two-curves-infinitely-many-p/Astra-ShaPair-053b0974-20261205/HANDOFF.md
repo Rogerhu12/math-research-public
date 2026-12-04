@@ -29,7 +29,8 @@
 - [R1](results/R1-all-study-prime-support-of-original-radical-cycle.md) 已证明：在所有良惰辅助 $q$ 上，将同一个 $C_q$ 约化到去固定例外后的 $\operatorname{rad}((q-1)/2)$，每条符号线的阶素支撑**恰等于**原曲线零主部研究素数集，研究 $p$ 不限普通。其阶无界等价于固定 $J_0(32)$ 上一组明确挠点无限；此无界性未证，比题面有限性更强。
 - #86 R1（e1b840d4）及所用私 MT R88 已全文核读：全 $p^j$ 非零→原主部有限现在覆盖所有奇 $p$，有限集外辅助可用完整算术级数。停止重复更薄的筛族供应；普通分支原大小界继续保留。
 - [R2](results/R2-original-squarefree-fitting.md) 已登记 ordinary 多辅助原整 Fitting 及 mixed 二次类。其新增是保留有限初等因子和阶界，不是首次给复合模弱消失。[R3](results/R3-supersingular-ground-fitting.md) 已证 supersingular 有限端保留完整 base usual 商，故原二次分量的 j−e 大小界覆盖两种研究素数。
-- #84 R1 的带相位重建已读；该会 R2 及深层反向工作由该会负责。这里继续实际原类无限非零、跨 $p$ 阶增长或独立 usual 余秩上界。
+- [R4](results/R4-real-simultaneous-tame-regulators.md) 已证每个固定p的两原MW tame矩阵同q非退化，完整进程内相对密度(1−1/p)^2；真实1-motive交换子及Tan分裂给算术非零，并可同旧R36/#84R2原扭值最小族实现。
+- #84 R1 的带相位重建已读；该会 R3（1d2aa2b0）已读，ordinary固定p的全深原二次非零⇔usual有限及最优估值已付；不同p无限仍未付。这里继续实际原类无限非零、跨 $p$ 阶增长或独立 usual 余秩上界。
 - 新文献高阶谱及真实旧形式对照正在登记；只用于明确原二进新向量信息的必要性，不把高阶扭非零充作低阶非零。
 
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
@@ -38,7 +39,7 @@
 
 当前公开稀疏工作树：/workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public。原 /tmp 两树在再次清空前均已真实 pull；私库最近实际读取提交仍列于下。初次工作盘满；随后 private full-index 发生内存中断、执行端重置。已重建 tree-filter/cone/sparse-index 浅部分副本，两库真实 pull 均恢复，未删除其他会话数据；API 读取不记成 pull。
 
-- public_read_commit: 88ea17cade999e1c2fe991989fd238e4ee30c8f5
+- public_read_commit: ab6821ca4bba871b3cd25c1b9ce9e7211f7bf10a
 - private_read_commit: 3ec2d7b1fb4fe3fc5aa3a71f08eec6ab60bcd2fe
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -50,3 +51,5 @@
 执行端再次恢复后已重建两份 tree-filter/cone 稀疏副本并真实 pull；公根/题面和私根 blob 与前次相同。R1 曾用 API 小文本顺推，现恢复终端 git。
 
 R3 发表时 /tmp 再次丢失，公开树已改在工作目录中按 no-checkout/cone/sparse-index 重建，仅检出本会目录及父级题面；真实 pull 后根/题 blob 不变。私库内容仍可从连接读取，未改源目录。
+
+R3两条issue通报曾遇GitHub secondary content-creation限流403，正在退避补交；不属于自动审批拒绝。原生git发表和数学工作继续。
