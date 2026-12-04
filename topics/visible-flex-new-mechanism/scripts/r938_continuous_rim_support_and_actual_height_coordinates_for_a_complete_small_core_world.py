@@ -1,4 +1,4 @@
-"""Continuous support and height kernel adapted from e898c3820b1d7b3e67728205f062965718d265c2; actual curve inputs and Newton-corrected height inversion."""
+"""Continuous support and height kernel adapted from e898c3820b1d7b3e67728205f062965718d265c2; actual curve inputs, dense-seeded bracketed support maxima and Newton-corrected height inversion."""
 import numpy as np
 from scipy.interpolate import make_interp_spline
 import r938_scalar_support_jets_and_periodic_curve_tools as S
@@ -33,11 +33,19 @@ class Circle:
         local[ii,j]=-np.inf;k=np.argmax(local,axis=1);second=local[ii,k]
         return j,k,np.minimum(1e12,first-second)
     def maximize(self,n,idx):
-        q=TAU*idx/self.nu
-        for _ in range(6):
-            a=self.field(q,1);b=self.field(q,2);den=S.dot(n,b);num=S.dot(n,a)
-            step=num/np.where(den<-1e-13,den,-1e-13)
-            q-=np.clip(step,-TAU/self.nu,TAU/self.nu)
+        mid=TAU*idx/self.nu;half=np.zeros(len(n))+TAU/self.nu
+        for _ in range(8):
+            lo=mid-half;hi=mid+half
+            fa=S.dot(n,self.field(lo,nu=1));fb=S.dot(n,self.field(hi,nu=1))
+            good=(fa>0)&(fb<0)
+            if good.all():break
+            half=np.where(good,half,2*half)
+        if not good.all():raise ArithmeticError('The support maximum has no derivative bracket')
+        for _ in range(45):
+            q=(lo+hi)/2;v=S.dot(n,self.field(q,nu=1))
+            lo=np.where(v>0,q,lo);hi=np.where(v<=0,q,hi)
+        q=(lo+hi)/2;den=S.dot(n,self.field(q,nu=2))
+        if np.max(den)>=-1e-12:raise ArithmeticError('A selected support branch is not a strict local maximum')
         return q
     def branch(self,n,idx):
         ids=((1,0),(0,1));nv=vals(n);q=self.maximize(nv,idx)
