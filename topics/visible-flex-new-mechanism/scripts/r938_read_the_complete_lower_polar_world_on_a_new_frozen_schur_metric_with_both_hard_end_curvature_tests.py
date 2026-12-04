@@ -30,11 +30,17 @@ def main(cfg,src,out):
             xy.append((x,a,W[0]))
     if heights[0]!=heights[1]:raise ValueError('The two layouts read different cap poses')
     doc=dict(old_height=float(H),height=heights[0],initial=[s.report(metric) for s in sources],steps=[],hard=[])
+    doc['any_diagonal_metric_pointwise_floor']=[]
+    for sample,(_,angle,_) in zip(sources,xy):
+        sine_error=abs(sample.F)/np.sqrt(sample.E*sample.G)
+        idx=int(np.argmax(sine_error))
+        doc['any_diagonal_metric_pointwise_floor'].append(dict(relative_error=float(sine_error[idx]),
+            material_x=float(sample.x[idx]),material_u=float(angle[idx])))
     def save():(out/'summary.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
     def emit(name,z):print('SCHUR_ROTATIONAL_METRIC',name,json.dumps(z,allow_nan=False),flush=True)
     # Keep one layout entirely held while fitting both radial functions.
     doc['original_certificate']=cert.read(metric,(b,q,h),op['depth'])
-    emit('original',dict(metric=doc['initial'],hard=doc['original_certificate']));save()
+    emit('original',dict(metric=doc['initial'],hard=doc['original_certificate'],diagonal_floor=doc['any_diagonal_metric_pointwise_floor']));save()
     chk=np.unique(np.r_[np.linspace(old.xh,1,311),old.rk])
     off0,C0=metric.curvature_rows(chk,0);off1,C1=metric.curvature_rows(chk,1)
     rng=np.random.default_rng(5321);direction=rng.normal(size=metric.n);direction/=np.linalg.norm(direction)
