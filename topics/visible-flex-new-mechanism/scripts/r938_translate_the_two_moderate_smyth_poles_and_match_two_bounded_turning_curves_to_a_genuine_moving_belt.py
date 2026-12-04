@@ -11,6 +11,8 @@ import time
 import numpy as np
 from flint import arb,ctx
 from scipy.integrate import quad
+from scipy.optimize import brentq
+from scipy.spatial.distance import cdist
 from scipy.spatial import cKDTree
 from r938_enclose_the_true_early_moderate_smyth_meridians_and_the_full_rounded_square_marking_belt import ar,belt,highq
 
@@ -43,7 +45,7 @@ def translated_width(data,shift,m):
     z=d[:,2]*int(increment)
     hi=np.maximum(s[0]+z,s[3]-z)
     back=np.maximum(s[1]-z,s[2]+z)
-    error=ar(F(12852,10**6))+ar(F(m,100))*ar(F(8509,10**6))
+    error=ar(F(12855,10**6))+ar(F(m,100))*ar(F(8509,10**6))
     widths=[(ar(int(w))/ar(scale)/(ar(int(v@v)).sqrt())+2*error)/(1-ar(F(1,324))) for w,v in zip(hi+back,d)]
     return max(v.upper() for v in widths)+ar(F(2*m,100))
 
@@ -157,29 +159,80 @@ def max_width(X):
     d=dirs/np.linalg.norm(dirs,axis=1)[:,None]
     return float(np.max(np.ptp(X@d.T,axis=0)))
 
-def pair_choice(rows,r):
-    best=None
-    for p in rows[0][:12]:
-        for q in rows[1][:12]:
-            data=[]
-            for i,z in enumerate((p,q)):
-                st=z['length']*np.linspace(0,1,101)
-                sx,ph=path_at(np.array(z['X0']),z['heading'],z['arcs'],st)
-                data.append(copies(*world_rows(sx,ph,i),i))
-            (X,N),(Y,M)=data
-            two=np.concatenate([X,Y]);nor=np.concatenate([N,M])
-            both=penetration(two,nor,r,cKDTree(two))
-            # Exact in this common normalized material gauge, conditional on its radial length mismatch separately recorded.
-            dist=lambda u:np.linalg.norm(u[:,None,:]-u[None,:,:],axis=2)
-            A=dist(X);B=dist(Y);shift=0.
-            for x,y in ((A,B),(B,A)):
-                mask=x<2*r
-                if mask.any():shift=max(shift,float((y[mask]-1.000002*2*r*np.arcsin(np.minimum(1,x[mask]/(2*r)))).max()))
-            da=max_width(two);ce=max_width(two-r*nor)+2*r;dl=abs(p['length']-q['length'])
-            score=max(p['score'],q['score'],both,shift,dl,da-10*r,ce-10*r)
-            if best is None or score<best['score']:best=dict(score=score,length_difference=dl,quarter_excess=shift,all_self=both,
-                    candidate_Dlower=da,center_required_Dlower=ce,axes=[p,q])
-    return best
+def length_match(row,length,r,a):
+    # Vary the three steering radii by one common dilation. Keep the
+    # same continuous CSC/CCC branch, then check the actual terminal
+    # position, angle and length independently of the root solver.
+    x0=np.array(row['X0']);phi=row['heading'];end=np.array([circle_axis(a),.006]);base=np.array(row['radii'])
+    target=(row['typ'],*row['signs'])
+    def at(t):
+        for typ,sa,sb,arcs in path_list(x0,phi,end,-PI/2,*(t*base)):
+            if (typ,sa,sb)==target:return arcs
+        return None
+    pts=np.unique(np.r_[np.linspace(max(r/min(base),.58),1.55,14),1.])
+    prev=None
+    for t in pts:
+        z=at(t)
+        if z is None:prev=None;continue
+        value=sum(l for _,l in z)-length
+        if prev is not None and prev[1]*value<=0:
+            def fun(a0):
+                q=at(a0)
+                if q is None:raise ValueError('branch ends inside a bracket')
+                return sum(l for _,l in q)-length
+            try:rate=brentq(fun,prev[0],t,xtol=3e-14)
+            except ValueError:prev=(t,value);continue
+            arcs=at(rate)
+            if abs(sum(l for _,l in arcs)-length)>2e-9:prev=(t,value);continue
+            X,theta=path_at(x0,phi,arcs,np.array([length]))
+            if np.linalg.norm(X[0]-end)>1e-7 or np.linalg.norm(unit(theta[0])-unit(-PI/2))>1e-7:continue
+            return {**row,'length':length,'radii':list(rate*base),'arcs':arcs,'resized':rate}
+        prev=(t,value)
+    return None
+
+def axis_read(row,i,ct):
+    sx,ph=path_at(np.array(row['X0']),row['heading'],row['arcs'],row['length']*np.linspace(0,1,ct))
+    return copies(*world_rows(sx,ph,i),i)
+
+def pair_value(p,q,r,hard,ct):
+    (X,N),(Y,M)=(axis_read(row,i,ct) for i,row in enumerate((p,q)))
+    two=np.concatenate([X,Y]);nor=np.concatenate([N,M])
+    both=penetration(two,nor,r,cKDTree(two))
+    cross=max(penetration(two,nor,r,hard[2]),max(r-t.query(two)[0].min() for t in hard[3]))
+    perm=np.concatenate([Y,X.reshape(4,ct,3)[[1,0,3,2]].reshape(-1,3)])
+    d=cdist(two,two);m=d<2*r
+    ds=cdist(perm,perm)
+    shift=float(np.max(ds[m]-1.000002*2*r*np.arcsin(np.minimum(1,d[m]/(2*r)))))
+    da=float(d.max());ce=float(cdist(two-r*nor,two-r*nor).max())+2*r
+    # Complete sampled hard-to-axis diameters in both position and inward centers.
+    cmax=0.;xmax=0.
+    for block in np.array_split(np.arange(len(hard[0])),32):
+        xmax=max(xmax,float(cdist(two,hard[0][block]).max()))
+        cmax=max(cmax,float(cdist(two-r*nor,hard[0][block]-r*hard[1][block]).max()))
+    da=max(da,xmax);ce=max(ce,cmax+2*r)
+    dl=abs(p['length']-q['length'])
+    score=max(both,cross,shift,dl,da-10*r,ce-10*r)
+    return dict(score=score,length_difference=dl,quarter_excess=shift,all_self=both,hard_penetration=cross,
+                candidate_Dlower=da,center_required_Dlower=ce,axes=[p,q])
+
+def pair_choice(rows,r,a,hard):
+    ranked=[]
+    for p in rows[0][:14]:
+        for q in rows[1][:14]:
+            ranked.append((max(p['score'],q['score'],abs(p['length']-q['length'])),p,q))
+    ranked.sort(key=lambda z:z[0]);best=None;common=None;count=0;matched=0
+    for _,p,q in ranked[:12]:
+        v=pair_value(p,q,r,hard,29);count+=1
+        if best is None or v['score']<best['score']:best=v
+        for i in (0,1):
+            z=[p,q]
+            z[i]=length_match(z[i],z[1-i]['length'],r,a)
+            if z[i] is None:continue
+            g=pair_value(*z,r,hard,29);count+=1;matched+=1
+            if common is None or g['score']<common['score']:common=g
+    if best:best=pair_value(*best['axes'],r,hard,113)
+    if common:common=pair_value(*common['axes'],r,hard,113)
+    return best,common,count,matched
 
 def main():
     ctx.prec=100;t0=time.perf_counter_ns()
@@ -225,9 +278,9 @@ def main():
             r,a,H=map(lambda q:float(F(q)),(win['r'],win['a'],win['H']))
             hard=hard_samples(X,C,scale,H-1.06,r,a)
             paths=[individual(i,ports,H,r,a,hard) for i in (0,1)]
-            choose=pair_choice(paths,r)
+            choose,same,nread,nmatch=pair_choice(paths,r,a,hard)
             if choose:
-                d=dict(H=H,r=r,a=a,counts=[len(q) for q in paths],best=choose)
+                d=dict(H=H,r=r,a=a,counts=[len(q) for q in paths],pair_reads=nread,matched=nmatch,best=choose,common_length=same)
                 best_by_height.append(d)
                 print('TRANSLATED_COMPLETE_MERIDIAN_PAIR',json.dumps(d,default=jsonable),flush=True)
     report=dict(windows=rows,pairs=best_by_height,macro_lower=str(macro.lower()),polar_integrations=0,previous_polygon_integrations=0,
