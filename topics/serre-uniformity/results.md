@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1897：原有理盘点的 MW 系数与真实原像指数**：[R1897](results/R1897-original-rational-disc-Mordell-Weil-coefficients-and-required-index.md)：在真正 X₁(Q) 原盘点上，原简单商的 MW 系数属于同一 F₀；全原有理点的归一化对数整性给系数格下界，实际点达到。浅三次 vπz=3、4 分别迫真实原像指数被 p^f、p^(2f) 整除，允许非极大 order；只有本位整闭包有精确指数等式。尚无原像指数的统一上界。
+
 - **R1896：四 CM 原有向碰撞的二次整除与固定级数坐标**：[R1896](results/R1896-original-four-CM-oriented-collision-and-fixed-series-criterion.md)：原 D_Q 的真实符号由二挠互反显式固定，D_Q=0 恰为指定二次式整除首一 L_p。原不变微分递推、Jacobi 加法与 Lagrange 给固定幂级数的两个余式坐标；末端 h_n/p 有完整有限域求和，保原三个必要零。尚无两坐标共同非零定理。
 
 - **R1895：真正 whole 上全部高关系的准确起始位**：[R1895](results/R1895-original-high-relations-on-actual-whole-inputs-exact-depth.md)：原 J_h 在实际整 whole 上经任一原行提升所取值的理想恰 p^(2+⌈d/3⌉)W；以同一个 LT 关系乘原惰性 Frobenius 迹及显式整 whole 达到。d≥5 的第三位全自动零，最早第五位；不能把商类 W₂ 的第三位差当作合法输入矛盾。
