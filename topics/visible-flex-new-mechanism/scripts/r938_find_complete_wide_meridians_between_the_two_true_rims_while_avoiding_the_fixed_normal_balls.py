@@ -1,7 +1,6 @@
 """Construct full chord paths in the world meridian plane with true fixed-source ball costs."""
 import numpy as np
-from scipy.optimize import lsq_linear
-from scipy.sparse import csr_matrix,eye,vstack
+from scipy.sparse import csr_matrix
 from scipy.spatial import cKDTree
 import r938_control_the_covariant_acceleration_of_the_wide_annulus_while_moving_both_ends_of_its_normal_ball_pairs as trust
 
@@ -50,8 +49,17 @@ def solve_line(x,phi,V,Y,radii,work,hard,recipe):
     def bending(angle,length):
         k=angle/np.maximum(length,1e-12)
         return length*(recipe['bend_weight']*(k/B)**2+recipe['excess_weight']*np.maximum(0.,k/B-1)**2)
+    def edge_charge(i):
+        a=Q[i][:,None,:];b=Q[i+1][None,:,:]
+        chord=np.linalg.norm(b-a,axis=-1);cost=np.zeros_like(chord)
+        for fraction in (.25,.5,.75):
+            u=(1-fraction)*a+fraction*b
+            for w,(_,tree) in zip(recipe['ball_weights'],hard,strict=True):
+                dst=tree.query(u.reshape(-1,3),k=1)[0].reshape(chord.shape)
+                cost+=w*np.maximum(0.,1-B*dst)**2
+        return cost*chord/3
     left=P[1][None,:,:]-P[0][:,None,:];sl=np.linalg.norm(left,axis=-1)
-    cur=position[0,:,None]+position[1,None,:]+bending(turn(left,tangents[0]),.5*sl)
+    cur=position[0,:,None]+position[1,None,:]+bending(turn(left,tangents[0]),.5*sl)+edge_charge(0)
     refs=[]
     for i in range(1,len(x)-1):
         right=P[i+1][None,:,:]-P[i][:,None,:];sr=np.linalg.norm(right,axis=-1)
@@ -59,7 +67,7 @@ def solve_line(x,phi,V,Y,radii,work,hard,recipe):
         ds=(sl[:,:,None]+sr[None,:,:])/2
         score=cur[:,:,None]+bending(angle,ds)
         # Excessive excursions increase the integrated arc length as well.
-        score+=recipe['length_weight']*sr[None,:,:]
+        score+=(recipe['length_weight']*sr+edge_charge(i))[None,:,:]
         idx=score.argmin(axis=0);cur=np.take_along_axis(score,idx[None],axis=0)[0]+position[i+1][None,:]
         refs.append(idx);left=right;sl=sr
     cur+=bending(turn(left,tangents[-1]),.5*sl)
