@@ -8,10 +8,25 @@ from r938_build_complete_cartesian_poisson_fields_between_both_rims_of_a_fixed_r
 from r938_fit_positive_inverse_longitude_densities_to_both_registered_small_core_gauss_rims import Height,TAU,dot,norm
 
 
+class RadialCoordinate(Conformal):
+    """Use the same Gauss rule and material breakpoints as Conformal, caching full cells."""
+    def coordinate(self,r):
+        r=np.clip(np.atleast_1d(r),self.r0,1.)
+        def cell(a,b):
+            half=(b-a)/2
+            x=(a+b)[:,None]/2+half[:,None]*self.nodes
+            return half*np.sum(self.weights/(x*np.sqrt(self.g.jjet(x*x)[0])),axis=1)
+        if not hasattr(self,'tail'):
+            mass=cell(self.knots[:-1],self.knots[1:])
+            self.tail=np.r_[np.cumsum(mass[::-1])[::-1],0.]
+        i=np.clip(np.searchsorted(self.knots,r,side='right')-1,0,len(self.knots)-2)
+        return cell(r,self.knots[i+1])+self.tail[i+1]
+
+
 class Frame:
     def __init__(self,g,x,coeff,ends,order):
         self.g=g;self.height=Height(x,coeff,ends);self.ends=ends;self.order=int(order)
-        self.C=Conformal(g,self.order);self.T=self.C.T
+        self.C=RadialCoordinate(g,self.order);self.T=self.C.T
         k=self.C.knots;self.r=np.unique(np.r_[k,np.linspace(k[0],k[-1],97)])
         yy=self.C.coordinate(self.r);self.inverse_r=PchipInterpolator(yy[::-1],self.r[::-1])
         self.gauss=np.polynomial.legendre.leggauss(self.order)
