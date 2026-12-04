@@ -67,7 +67,7 @@ def field(path,M,knobs,modes,samples):
     if np.max(abs(t[0]))>1e-11 or np.max(abs(t[-1]-M.L))>1e-10:raise ValueError('Two material rims differ')
     # The paid chart can include both a fixed mirror and a nearby shifted regular sample.
     # Only columns that are strict in material radius can be interpolated this way.
-    if np.min(np.diff(t,axis=0))<=0:raise ValueError('This published mesh needs a general triangle-plane intersection')
+    if np.min(np.diff(t,axis=0)) < -1e-12:raise ValueError('This published mesh needs a general triangle-plane intersection')
     u=np.unwrap(u,axis=0)
     P,v,acc=M.values(t);lam,prime=M.speed(t,knobs)
     normal=np.cross(W[2],W[1]);normal/=np.linalg.norm(normal,axis=-1)[...,None]
@@ -79,8 +79,9 @@ def field(path,M,knobs,modes,samples):
     mesh=np.unique(np.r_[mesh,M.t,M.L*M.shape,M.width,M.L-M.width])
     nr=len(mesh);nc=t.shape[1];interp=np.empty((nr,nc,4))
     for j in range(nc):
-        interp[:,j,0]=np.interp(mesh,t[:,j],u[:,j])
-        for k in range(3):interp[:,j,k+1]=np.interp(mesh,t[:,j],metric[:,j,k])
+        ix=np.argsort(t[:,j],kind='stable');x,keep=np.unique(t[ix,j],return_index=True);ix=ix[keep]
+        interp[:,j,0]=np.interp(mesh,x,u[ix,j])
+        for k in range(3):interp[:,j,k+1]=np.interp(mesh,x,metric[ix,j,k])
     p,v,_=M.values(mesh);lam,_=M.speed(mesh,knobs)
     coeff=np.empty((nr,len(modes),3),complex);max_gap=0.;min_gap=2*np.pi
     for i in range(nr):
