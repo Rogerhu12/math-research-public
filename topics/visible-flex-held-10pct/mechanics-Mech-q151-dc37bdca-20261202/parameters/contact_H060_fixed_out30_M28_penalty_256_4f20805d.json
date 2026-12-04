@@ -1,0 +1,51 @@
+{
+  "schema": "q151-H060-actual-going-30-M28-double-penalty-v1",
+  "anchor": {
+    "run": "47224326225",
+    "case": "contact-H060-out30-M28-finer-pads-source-roles",
+    "source_sha": "4be8f4dd90c12a04c89faaf1f576d6085eb71f27",
+    "job_id": 144674549157,
+    "receipt_path": "results/runs/47224326225/extension-1-contact-H060-out30-M28-finer-pads-source-roles/run.json",
+    "receipt_sha256": "f99fb0a034bbe53dde8f1fdaff17f0d8e9bb857d5d1217a6210fc98f755a6c85",
+    "artifact_id": 15785614724,
+    "zip_bytes": 307278,
+    "zip_sha256": "718c8b86dda48b2d328b51c293402006f348b9f1f595701444efdc65725bbf22",
+    "h_mm": 0.6,
+    "theta_deg": 29.999999999999996,
+    "index": 6,
+    "direction": "increasing",
+    "producer_sha256": "8b67262bf26823475a1346a1b0aff287c16e12aa381110cc423bdd5e92e13029",
+    "producer_plan": "parameters/contact_H060_fixed_free_out30_M28_source_roles_finer_pad_4f20805d.json",
+    "producer_plan_sha256": "c7153ee99b306297c2124d2e7084cd74ba96cc68577ee2dade2410f7e1deae23",
+    "summary_sha256": "b6e9b16c2b9f02d2aa0236f8f701393b160804d67ab522187b9af0ec190a99bc",
+    "detailed_sha256": "0e499c8c24dc24b35a634ed4f22771d89df65d25050cbc2aea4a9643165188c6",
+    "declared_spectrum": {
+      "dimension": 4113,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.03903302587125956,
+      "projected_inf": 2.2084913036124476e-06,
+      "tolerance": 0.0002
+    },
+    "effective_classification": "resolved_positive",
+    "spectrum_sha256": "bb61076abbfa8a18f18f1d328d859dc39f0bb2701d22b258595c39b27f85e1ff",
+    "endpoint": "completed/6dc77391007b87328aa6202b356787f63e8414edbce2d87128f1c0c5f776ccdd.npz",
+    "endpoint_sha256": "6dc77391007b87328aa6202b356787f63e8414edbce2d87128f1c0c5f776ccdd",
+    "x_sha256": "3da6e0551c04a4d4f3f5bf7e6a45a85c4c995b71bbeca823a2e265c2eadaa9a3",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "loader_sha256": "a94a684b9b6989bf48ff45ddd92dd4f6be636e6bc7515a0297ea01fb3e1d823c",
+  "fixed_pad": [
+    96,
+    3072
+  ],
+  "penalties": [
+    128.0,
+    256.0
+  ],
+  "matched_face_grid": [
+    96,
+    512
+  ],
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "scope": "Retain both fixed travels, the measured material quadrature, six upper controls and all 4113 shell directions of the actual finer-pad equilibrium. Change only the penalty coefficient. Reuse the signed parent shell gradient for this same-field replay, independently verify linear contact scaling, and equilibrate and classify the new-Kp state."
+}

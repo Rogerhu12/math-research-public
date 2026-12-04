@@ -110,6 +110,8 @@ RECEIPTS = (
      ('batch60_four_actual_held_space_neighbors', 'batch60_H020_four_second_cycles_and_return_release', 'batch60_full90_M13_source_orbit_and_fixed_section', 'batch60_D150_sixty_measured_source_angles_and_remaining', 'batch60_H150_eight_original_binding_recovery', 'batch60_same_absolute_h010_actual_K81_and_h005_successor', 'batch60_canonical_phase_first_point_implementation', 'batch60_execution_and_scope')),
     ('extension_progress67_measured_fine_pad_paths_and_same_wall_angles_4f20805d.json', 'a2b339edbfc1453a32f996ea459b8c16ec8f4a07b725e52b485b69bdf6423d21',
      ('batch61_H080_measured_fine_pad_and_displacement_successor', 'batch61_H040_two_distinct_held_successors', 'batch61_K65_fixed_wall_h005_source_angular_comparison', 'batch61_H150_measured_interiors_and_registered_histories', 'batch61_five_angular_midplane_source_peaks', 'batch61_execution_and_scope')),
+    ('extension_progress68_held_fine_pad_sources_and_four_radial_fold_brackets_4f20805d.json', '4ce77a178ace3830f7378c657592f56c25ae96f73036d744fcda23b13efcef05',
+     ('batch62_actual_soft_return295_and_fixed_out30_fine_pad', 'batch62_actual_H040_force_and_surface_candidates', 'batch62_actual_H8_D40_angular_source_fields', 'batch62_actual_a30_K81_M5_radial_bracket', 'batch62_four_true_successors')),
 )
 
 
