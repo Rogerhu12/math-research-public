@@ -37,3 +37,5 @@
 - [R18](results/R18-three-cyclic-axes-and-a-single-hilbert-eisenstein-period.md)（已证明，中间结果）：原全积是单轴实际立方，并由单个真Hilbert Eisenstein对角的CM Petersson首留数表示；全Q幂、固定dyadic操作、非Eisenstein整边界局部化均付清。尚无首留数的水平非消失。
 
 - [R19](results/R19-finite-depth-hurwitz-neighbors-for-the-full-joint-period.md)（已证明，中间结果）：有限深度原Hurwitz邻点精确计算联合周期所有jet，深度3包括第二、第三阶全global修正和carry。另保存960嵌入和40类的实际genus符号证明；仍未证明二/三阶对无界研究p非零。
+
+- [R21](results/R21-full-second-correction-and-nondegenerate-affine-logarithm-kernel.md)（已证明，中间结果）：原联合周期二阶全修正的有限域公式，含一体项/carry；实际仿射log核满足K^p−K=ind_Q(p)Id，相容正密度子族上三个真实系数向量非零。可逆性与向量非零不决定指定配对或完整二阶。

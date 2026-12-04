@@ -47,3 +47,5 @@
 2026-12-05（Asia/Taipei；核查2026-12-04 23:10:08 UTC）｜环境重置后再次部分克隆并实际pull：公7de37afa于23:05:48 UTC、私f2237662于23:06:16 UTC；根/题规则blob均未变。根全文读053b会R7真实offdiagonal反例，并读已刊Hsieh–Yamana§4/Thm7.4，区分真实toric展开接口与不适用的weight derivative；范围笔记已存。恢复被环境中断的三个子代理，继续R19/R20实际非零工作。
 
 2026-12-05（Asia/Taipei；核查2026-12-04 23:26:58 UTC）｜登记R19：实际有理Hurwitz邻点给完整原联合周期任意阶递推，二/三阶包含全部泛函修正与carry；根逐式核。补R17全960嵌入与40约化类枚举，root运行得20正/20负genus类。native push会话49663因transport断开不可收尾，API查main未见R19，按根8/17顺推本会小文本，继续非零研究，不计API为pull。
+
+2026-12-05（Asia/Taipei）｜R19已顺推bfa53258e4fe9b88070cc5da73b013675f0a0e4a，#86评论7427145529。登记R21：原二阶全修正、全部chart/carry项和affine log核Fourier恒等式；相容Chebotarev子族给真K及三个系数向量非退化。root逐式核对并改首段公式号(6)为(4)。完整指定配对仍可能零；继续全二阶简化及投影。
