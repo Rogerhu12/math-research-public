@@ -62,23 +62,24 @@ def geometry(site,p,fixed,r,diff,opt):
     cr.append((r*opt['fixed_shoulder_peak'],np.zeros(len(c))))
     return info,(f,c,cr,[(1+opt['dynamic_ball_weight']*y,opt['dynamic_ball_weight']*g) for y,g in br])
 
-def score(geo,reg,r,weights,opt):
+def score(geo,reg,path,r,weights,opt):
     return float(weights@np.r_[max(geo['curvature'],opt['fixed_shoulder_peak'])*r,
-                1+opt['dynamic_ball_weight']*max(b['penetration'] for b in geo['balls'])/r,reg['maximum']+.15*reg['rms']])
+                1+opt['dynamic_ball_weight']*max(b['penetration'] for b in geo['balls'])/r,reg['maximum']+.15*reg['rms'],opt['bounded_distance_weight']*path['spread']])
 
-def propose(p,sp,v,J,weights,step,opt):
+def propose(p,sp,v,J,path,dpath,weights,step,opt):
     f,c,cr,br=sp;n=len(c);A=[];rhs=[]
     def add(y,g,j):
-        z=np.zeros((len(y),n+3));z[:,:n]=g;z[:,n+j]=-1
+        z=np.zeros((len(y),n+4));z[:,:n]=g;z[:,n+j]=-1
         A.append(z);rhs.append(-np.asarray(y))
     for j,rs in enumerate((cr,br)):
         if rs:y,g=zip(*rs);add(y,np.stack(g),j)
     w=v.ravel();D=J.reshape(len(w),n);add(w,D,2);add(-w,-D,2)
-    limits=opt['bounded_trust'];T=trust_rows(f,c,limits,opt['trust_sites']);T=np.pad(T,((0,0),(0,3)))
+    scale=opt['bounded_distance_weight'];add([scale*path['spread']],scale*dpath[None,:],3)
+    limits=opt['bounded_trust'];T=trust_rows(f,c,limits,opt['trust_sites']);T=np.pad(T,((0,0),(0,4)))
     A.extend((T,-T));rhs.extend((np.ones(len(T)),np.ones(len(T))))
     b=np.minimum(step,.96-p);a=np.maximum(-step,-.96-p)
-    lp=linprog(np.r_[np.zeros(n),weights],A_ub=np.vstack(A),b_ub=np.concatenate(rhs),bounds=list(zip(a,b))+[(0,None),(1,None),(0,None)],method='highs')
+    lp=linprog(np.r_[np.zeros(n),weights],A_ub=np.vstack(A),b_ub=np.concatenate(rhs),bounds=list(zip(a,b))+[(0,None),(1,None),(0,None),(0,None)],method='highs')
     if not lp.success:raise ArithmeticError(lp.message)
     d=lp.x[:n];jet,sc=fit.trust(f,np.tensordot(d,c,axes=1),limits)
     return d*sc,dict(epigraph=lp.x[n:].tolist(),six_jet=jet,scale=float(sc),shape_controls=n,
-                     rows=[len(cr),len(br),2*len(v.ravel()),2*len(T)])
+                     rows=[len(cr),len(br),2*len(v.ravel()),1,2*len(T)])
