@@ -229,7 +229,7 @@ def main():
             cells,diamlo,axis_hi,shape=enclosures(raw,ref,n)
             contained=bool(axis_hi<ar(H));low=max(2*H,data.down(diamlo));B=F(10)/low
             item=dict(subdivisions=n,whole_cells=len(cells),shape_control_rows=len(shape),axis_radius_upper=str(axis_hi),
-                hard_diameter_lower=str(low),hard_diameter_upper=str(2*H) if contained else str((2*axis_hi).upper()),
+                hard_diameter_lower=str(low),hard_diameter_upper=str(2*H) if contained else str(max((2*ar(H)).upper(),(2*axis_hi).upper())),
                 hard_diameter_exact=str(2*H) if contained else None,curvature_budget=str(B))
             item['frame_tests']=inspect(cells,shape,B);doc['layers'].append(item);save()
             print('REGISTERED_HARD_FRAME',json.dumps(item,allow_nan=False),flush=True)
