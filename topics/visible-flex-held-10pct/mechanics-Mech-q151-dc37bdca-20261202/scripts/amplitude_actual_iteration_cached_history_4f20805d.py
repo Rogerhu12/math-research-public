@@ -77,11 +77,15 @@ def main():
     p = json.loads(a.plan.read_bytes())
     spec = p['underlying_history']
     supported = {'amplitude_canonical_F5_recovered_history_4f20805d.py',
-                 'amplitude_canonical_D150_F5_history_4f20805d.py'}
+                 'amplitude_canonical_D150_F5_history_4f20805d.py',
+                 'amplitude_canonical_F5_thickness_history_4f20805d.py'}
     cached.require(spec['entry'] in supported, 'Unsupported original physical history')
     cached.require(cached.sha(a.base / 'scripts' / spec['entry']) == spec['entry_sha256'],
                    'Changed original physical history implementation')
     original = cached.read_signed(a.base, spec['plan'], spec['plan_sha256'])
+    if spec['entry'] == 'amplitude_canonical_F5_thickness_history_4f20805d.py':
+        cached.require(original['size'] == 'H150' and original['h_mm'] == .6,
+                       'The original generic entry is retained only for its actual H060 histories')
     metadata = {'underlying_history', 'fixed_sample_transport', 'archived_material_frame',
                 'material_increment_predictor', 'corrector_numeric_resume'}
     physical_copy = {k: v for k, v in p.items() if k not in metadata}
