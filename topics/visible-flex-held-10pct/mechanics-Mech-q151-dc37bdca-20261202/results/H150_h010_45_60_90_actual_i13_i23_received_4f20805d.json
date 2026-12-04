@@ -1,0 +1,102 @@
+{
+  "source": {
+    "case_label": "H150_h010",
+    "degrees": [
+      45,
+      60,
+      90
+    ],
+    "first": 13,
+    "last": 23,
+    "run_id": 47238973475,
+    "job_id": 144726324086,
+    "producer": "41dc56d341bd22ac10278a14e019f577acb7f7d0",
+    "artifact_id": 15803522160,
+    "archive_sha256": "ce7f0bb8ebc2bd2fd96d5f739d221d18336ce662c0d32492925afcec43bb743d",
+    "manifest_git_blob_sha1": "c2a537d6e1efb178f8b911d9812e4da52c82a383",
+    "summary": {
+      "path": "results/runs/47238973475/extension-1-H150-h010-three-actual-positive-i13-to23/output/path_summary.json",
+      "bytes": 26178,
+      "sha256": "96c1f4aecb0958878bffd6e1fbfe7280c33540d7c338298e196c4d33b2e35ba3"
+    },
+    "earlier_distinct_degrees": {
+      "degrees": [
+        0,
+        30
+      ],
+      "count": 22,
+      "actual_received": "results/measured_90_M7_center_H010_paths_D_peaks_4f20805d.json"
+    }
+  },
+  "contract": "3366bd9827e507bb862f5be28e716d4474d94463f5cc33e5dec759cb80883587",
+  "case_label": "H150_h010",
+  "total_new_controls": 33,
+  "measured": [
+    {
+      "degree": 45,
+      "source_states": 11,
+      "indices": [
+        13,
+        23
+      ],
+      "qualified_chains": 11,
+      "G3_G5_energy_and_force_2pct": 11,
+      "G3_G5_midsurface_and_crossface_2pct": 11,
+      "G3_G5_outer_face_2pct": 11,
+      "G3_G5_inner_face_2pct": 11,
+      "terminal": {
+        "member": "points/H150_h010-a45-i23/states/2b8396c49d085f4cdc18a6e9032cd856db3d9e3de9f35a96e04567b48d8e38ab.npz",
+        "x_sha256": "2b8396c49d085f4cdc18a6e9032cd856db3d9e3de9f35a96e04567b48d8e38ab",
+        "npz_sha256": "6a837384214e2ba8dd663fd2deb54b61014d0b9b923736ae235d92cb7cf51330",
+        "iteration": 35
+      },
+      "terminal_result": "points/H150_h010-a45-i23/point_result.json",
+      "terminal_result_sha256": "3f10da30e187390393fe92b3b46796309c69110bb2821ae972087239040f10d7"
+    },
+    {
+      "degree": 60,
+      "source_states": 11,
+      "indices": [
+        13,
+        23
+      ],
+      "qualified_chains": 11,
+      "G3_G5_energy_and_force_2pct": 11,
+      "G3_G5_midsurface_and_crossface_2pct": 11,
+      "G3_G5_outer_face_2pct": 11,
+      "G3_G5_inner_face_2pct": 11,
+      "terminal": {
+        "member": "points/H150_h010-a60-i23/states/edd51fd79f083f5b390afb789d3b0d89819c22ccf17071521012c09ac4da8e53.npz",
+        "x_sha256": "edd51fd79f083f5b390afb789d3b0d89819c22ccf17071521012c09ac4da8e53",
+        "npz_sha256": "4472d3d8454a81864ebeb0791f82b5c07b7b2abe1f010936030b205b84918c81",
+        "iteration": 37
+      },
+      "terminal_result": "points/H150_h010-a60-i23/point_result.json",
+      "terminal_result_sha256": "a899febf5beca2ea8b721f9b80ab677ac53d7d0db9b289f793b283c804518300"
+    },
+    {
+      "degree": 90,
+      "source_states": 11,
+      "indices": [
+        13,
+        23
+      ],
+      "qualified_chains": 11,
+      "G3_G5_energy_and_force_2pct": 11,
+      "G3_G5_midsurface_and_crossface_2pct": 11,
+      "G3_G5_outer_face_2pct": 11,
+      "G3_G5_inner_face_2pct": 11,
+      "terminal": {
+        "member": "points/H150_h010-a90-i23/states/a3b2d7b894dc179bb5c163f7bafee5b2d8e56122f82f1d7445b18f5c4bb6bbb7.npz",
+        "x_sha256": "a3b2d7b894dc179bb5c163f7bafee5b2d8e56122f82f1d7445b18f5c4bb6bbb7",
+        "npz_sha256": "5ee821a20239fb1b99141f76e70143ea5be72b1abc89eb08cabf46a449c27ce6",
+        "iteration": 35
+      },
+      "terminal_result": "points/H150_h010-a90-i23/point_result.json",
+      "terminal_result_sha256": "a4b8d05d94e1eb060d5550199d33484976e9f9a7dceb465dc6219870a286f709"
+    }
+  ],
+  "source_displacement_space_or_stability_assumed": false,
+  "closed_terminal_zero_connections_by_this_calculation": 0,
+  "new_solutions_by_receiver": 0
+}

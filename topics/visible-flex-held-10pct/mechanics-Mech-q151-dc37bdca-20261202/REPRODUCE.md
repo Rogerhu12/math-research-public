@@ -899,3 +899,22 @@ cmp /tmp/q151-fold30-48-K81-M7.json results/fold_30_original48_actual_K81_M7_cen
 ```
 
 30°的两套源折点方程、定幅截面、M5→M7厚度及幅值差、同级经向比较和双侧括区分别列在该折点回件中。
+
+### 11.83 第七十批的压区角积分、固定材料首点和薄壳五条末段（4f20805d）
+
+同一请求有三个独立作业，次序与[第70批冻结文件](parameters/extension_jobs_4f20805d_batch70.json)一致。每个作业的脚本、参数SHA和命令行均在该文件中。实算前先核各自的父场与工作坐标。
+
+1. H150/0.6 mm固定指距去80°使用实际36个压区增量的4149维场，从已保存G5/512梯度读回，再以G5/1024的真实势能和梯度校正。G3/1024独立读同场，96×512同网面峰保留原比较。只有细场上的512梯度仍超门才增加一次2048角同场测量。[物理源、位形与压区归一](parameters/contact_H060_fixed_out80_M28_pressure_regions_G5_1024_4f20805d.json)。
+2. H150/0.6 mm固定材料5°首点从自然A与当前解析F5种子起算。在实测三角坐标中核Y00平移、当前39列及独立原始字段。原膜、弯天然矩阵只接受同一2970维体部子阵。328个积分块新增其余39列，检查完整向量作用，再计算本级G3/G5平衡。Actions #62的几何与#73的当前三角坐标分别签名。[坐标参数](parameters/amplitude_canonical_F5_explicit_native_frame_4f20805d.json) · [首点物理计划](parameters/amplitude_H060_canonical_F5_explicit_frame_first_point_4f20805d.json)。
+3. H150/0.1 mm的五条i23正幅历史各自接向同厚、同48环的公共零场。两个真实正幅生产档按各自Git blob、原结果、NPZ及位形核验，五支分别保留材料配准、相对入步变化和各源物量。[五条历史及公共零](parameters/amplitude_H150_h010_five_actual_i23_terminal_connections_4f20805d.json)。
+
+三件实测摘要可由原始公开小文件逐字重建：
+
+```sh
+node scripts/contact_H060_80_footprint_reception_4f20805d.mjs . parameters/contact_H060_fixed_out80_M28_pressure_regions_G5_1024_4f20805d.json /tmp/q151-70-finger.json
+cmp /tmp/q151-70-finger.json results/contact_H060_fixed_out80_M28_pressure_regions_actual_4f20805d.json
+node scripts/receive_original_ring_measured_angular_fold_4f20805d.mjs . parameters/receive_45_original48_K65_M7_center_4f20805d.json /tmp/q151-70-fold45.json
+cmp /tmp/q151-70-fold45.json results/fold_45_original48_actual_K65_M7_center_received_4f20805d.json
+node scripts/receive_positive_fixed_path_suffix_4f20805d.mjs . parameters/receive_H150_h010_45_60_90_actual_i13_i23_4f20805d.json /tmp/q151-70-h010.json
+cmp /tmp/q151-70-h010.json results/H150_h010_45_60_90_actual_i13_i23_received_4f20805d.json
+```

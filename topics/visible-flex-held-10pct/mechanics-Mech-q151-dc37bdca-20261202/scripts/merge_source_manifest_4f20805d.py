@@ -126,6 +126,8 @@ RECEIPTS = (
      ('batch68_soft_out295_phase_first_variation', 'batch68_return310_same_field_and_angular_successor', 'batch68_twelve_measured_midplane_peaks', 'batch68_canonical_frame_replay_received', 'batch68_registered_requests')),
     ('extension_progress75_fixed_pad_penalty_and_original48_fold_4f20805d.json', '80e78f623102dfd02df537a6dabc0d2703797537b221a81fe08afedb2896dd1a',
      ('batch69_measured_fixed75_penalty_and_angular_successor', 'batch69_original48_measured_a30_M7_center', 'batch69_registered_requests')),
+    ('extension_progress76_measured_pressure_regions_and_explicit_phase_4f20805d.json', '8ebe3d20a2300c02dc07378e0aae48a8ae6e1a2392f77c8accd1f75fcd1b662d',
+     ('batch70_out80_measured_pressure_region_field', 'batch70_explicit_material_F5_first_equilibrium', 'batch70_original48_measured_fold45_M7', 'batch70_h010_five_positive_suffixes_and_zero', 'batch70_registered_requests')),
 )
 
 

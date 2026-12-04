@@ -20,6 +20,7 @@ import amplitude_multithickness_registered_sweeps_4f20805d as sweeps
 from koiter_block_tangent_kernel_4f20805d import local_material_tangent
 from q151_ritz import E, NU
 from amplitude_multithickness_source_geometry_4f20805d import require
+import amplitude_canonical_explicit_frame_4f20805d as explicit_frame
 
 HVP_GATE = 2.e-8
 SKEW_GATE = 1.e-7
@@ -65,10 +66,12 @@ def component_matrix(accepted, left, right, nb):
 
 
 def source_components(a, model, accepted_m, accepted_b, rule, origin,
-                      geometry_receipt, prepared=None):
+                      geometry_receipt, prepared=None, coordinate_frame=None):
     """Resume one genuine G3 traversal of the 39-column canonical border.
 
-    Geometry must already be qualified on every main and half source node.
+    The accepted analytic geometry remains tied to its original source audit.
+    A distinct explicit frame is checked against raw analytic columns on this
+    required traversal; its old coordinate hashes are never asserted equal.
     The input matrices retain their original signed producer identity in origin.
     Independent complete-source HVPs check the reused Cartesian bulk action.
     """
@@ -89,7 +92,21 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
     require(accepted_m.shape == accepted_b.shape == (2985, 2985) and
             np.isfinite(accepted_m).all() and np.isfinite(accepted_b).all(),
             'Invalid signed legacy natural components')
-    identity = dict(origin=origin, geometry_receipt=geometry_receipt,
+    if coordinate_frame is not None:
+        require(coordinate_frame['same_analytic_raw_material_span'] and
+                not coordinate_frame['original_byte_coordinate_identity'] and
+                coordinate_frame['native_canonical_extra_sha256'] ==
+                    [radial.digest(v) for v in model.parent.basis.extra],
+                'Different explicit frame before its physical source traversal')
+    source_origin = origin
+    if coordinate_frame is not None:
+        source_origin = dict(origin)
+        keep = ('producer', 'manifest_sha256', 'document_sha256', 'identity',
+                'square_matrix_sha256', 'recovered_source_blocks', 'reused_physical_columns')
+        source_origin['metric'] = {k: origin['metric'][k] for k in keep}
+    identity = dict(origin=source_origin, geometry_receipt=geometry_receipt,
+        explicit_coordinate_frame=(explicit_frame.coordinate_identity(coordinate_frame)
+                                   if coordinate_frame is not None else None),
         script_sha256=radial.sha(Path(__file__)), rule=rule.meta,
         natural_components_sha256=[radial.digest(accepted_m), radial.digest(accepted_b)],
         canonical_extras_sha256=[radial.digest(v) for v in model.basis.extra],
@@ -106,6 +123,8 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
         ('m_bulk_action', (n,)), ('b_bulk_action', (n,)))}
     done, generation, previous = 0, 0, None
     worst = dict(membrane=0., bending=0.)
+    coordinates = dict(verified_blocks=0, material_nodes=0,
+        maximum_relative_by_column_and_jet=np.zeros((ne, 6)).tolist(), natural_relative=0.)
     if pointer.exists():
         meta = json.loads(pointer.read_bytes())
         require(meta['contract'] == signature and 0 <= meta['blocks'] <= 328 and
@@ -121,6 +140,10 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
                         'Changed physical natural accumulator ' + name)
                 value[:] = saved
         done, generation, worst = meta['blocks'], meta['generation'], meta['maximum_block_HVP_relative']
+        if coordinate_frame is not None:
+            coordinates = meta['current_coordinate_checks']
+            require(coordinates['verified_blocks'] == done,
+                    'Natural border checkpoint lost its current coordinate checks')
     resumed = done
     zero = np.zeros(n)
     bulk_probe = np.r_[np.sin(.63 * np.arange(1, nb + 1)), np.zeros(ne)]
@@ -137,7 +160,7 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
         receipt = dict(contract=signature, blocks=done, generation=generation,
             file=data.name, sha256=radial.sha(data),
             payload_sha256={k: radial.digest(v) for k, v in arrays.items()},
-            maximum_block_HVP_relative=worst,
+            maximum_block_HVP_relative=worst, current_coordinate_checks=coordinates,
             complete=done == 328, reused_bulk_columns=nb, new_physical_columns=ne)
         # Commit the pointer only after its immutable archive is durable.
         radial.save(pointer, receipt)
@@ -156,6 +179,15 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
             if time.monotonic() >= a.deadline:
                 save()
                 raise TimeoutError('Saved canonical natural border before the next source block')
+            if coordinate_frame is not None:
+                comparison = explicit_frame.compare_source_block(model, block)
+                coordinates['maximum_relative_by_column_and_jet'] = np.maximum(
+                    coordinates['maximum_relative_by_column_and_jet'],
+                    comparison['maximum_relative_by_column_and_jet']).tolist()
+                coordinates['natural_relative'] = max(coordinates['natural_relative'],
+                                                       comparison['natural_relative'])
+                coordinates['verified_blocks'] += 1
+                coordinates['material_nodes'] += comparison['material_rows'] * comparison['angular_nodes']
             for short, label, cm, cb in (
                     ('m', 'membrane', E / (2 * (1 - NU**2)), 0.),
                     ('b', 'bending', 0., E / (24 * (1 - NU**2)))):
@@ -176,6 +208,8 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
             if done % 8 == 0 or done == 328 or time.monotonic() >= a.deadline:
                 save()
     require(done == 328, 'Incomplete canonical physical natural support')
+    require(coordinate_frame is None or coordinates['verified_blocks'] == done,
+            'Current physical coordinates were not checked on every integrated block')
     components, skew, replay = [], {}, {}
     for short, label, accepted in (('m', 'membrane', accepted_m), ('b', 'bending', accepted_b)):
         predicted = np.r_[accepted[:nb, :nb] @ bulk_probe[:nb],
@@ -192,7 +226,12 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
         component_sha256=[radial.digest(v) for v in components], component_skew=skew,
         maximum_block_HVP_relative=worst, complete_source_bulk_HVP_relative=replay,
         border_archive=str(previous.relative_to(a.out)), border_archive_sha256=radial.sha(previous),
-        physical_natural_reference_constructed=True, deformed_stability_assessed=False)
+        physical_natural_reference_constructed=True, deformed_stability_assessed=False,
+        explicit_frame_diagnostics=coordinate_frame,
+        accepted_input_restoration_diagnostics=origin.get('metric'),
+        current_explicit_coordinate_checks=coordinates if coordinate_frame is not None else None,
+        current_normalized_source_columns_pass=bool(coordinate_frame is None or
+            coordinates['verified_blocks'] == 328))
     radial.save(a.out / 'canonical_natural_components.json', record)
     return components[0], components[1], record
 

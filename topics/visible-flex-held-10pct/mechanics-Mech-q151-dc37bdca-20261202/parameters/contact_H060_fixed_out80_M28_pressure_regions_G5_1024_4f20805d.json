@@ -1,0 +1,40 @@
+{
+  "schema": "q151-signed-local-displacement-angular-axis-v1",
+  "anchor": {
+    "run": "47238973475",
+    "case": "contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks",
+    "job_id": 144726323988,
+    "source_sha": "41dc56d341bd22ac10278a14e019f577acb7f7d0",
+    "receipt_path": "results/runs/47238973475/extension-1-contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks/run.json",
+    "receipt_sha256": "e06ceaff059d9c39585e59f7659c1ee9d7f81014cf9b1788ccb9990f7e0604d6",
+    "artifact_id": 15802487484,
+    "zip_sha256": "c3d932a8c5cd52a1394ddfdc31f2aa6bf28129590e2dceebf06ef21925c8c0d8",
+    "zip_bytes": 1361006,
+    "parent_plan": "parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
+    "parent_plan_sha256": "623c598b7829d5ec0cce5b20b4d5293c68e7a3a7f21ac185f4903689aca51b09",
+    "producer_sha256": "64a833e139257e89637e4e4196dd906cf0d3f63ca9ea3bcb223ee54f83842d62",
+    "summary_sha256": "e142ff35248a1749c7b4b97a49ee9716ea09c664d39d26e21f13eb4ef1312824",
+    "spectrum_sha256": "548f382cc82156a3815038ee4a513d5f8aa305f8fe8945204e8441b363ef31e5",
+    "spectrum_bytes": 119898,
+    "spectrum": {
+      "dimension": 4149,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0011406615885652545,
+      "projected_inf": 0.000008017037596785848,
+      "tolerance": 0.0002
+    },
+    "progress_sha256": "61e71c043ca2a5897c93d28e684ce61b93a4645276a5b68a08c71b818c0d256f",
+    "local_reference_sha256": "f04d41e90d9cf39df66416173db977d2b260d8ddc723ca5f821a6550bd8c87ed",
+    "state_file": "states/51154f64c5112edbeccd219a2ef11387a3131d958bab6a78bb2b311231047183.npz",
+    "state_sha256": "51154f64c5112edbeccd219a2ef11387a3131d958bab6a78bb2b311231047183",
+    "x_sha256": "7acf78f08051311372c572d79a12743bb947b018e4b23963044a0e9953cc2b77",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "original_face_grid": [
+    96,
+    512
+  ],
+  "source_rule": "g5t1024",
+  "target_allowed": 4149,
+  "scope": "Re-equilibrate the saved 36-direction pressure-region state on the measured failing angular source axis. Keep K24/M28, the local column frame, both pads and their 96 by 3072 integration, the penalty of 256, and all six controlled upper means fixed."
+}
