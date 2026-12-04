@@ -152,7 +152,8 @@ def local_check(cur,p,vel,x,g,B):
         om=box.frame.norm([vel,pc]);w=arb.pi()*om/4;q=g['spin']
         dot=q[0]*w.cos()-arb.pi()/4*box.sinc(w)*(q[2]*pc+q[3]*vel)
         cost=arb.pi()*p*d/4
-        rows['unsigned_quarter_spin']=abs(dot)-cost.cos() if cost.upper()<arb.pi()/2 else ar(0) if cost.lower()>=arb.pi()/2 else abs(dot)-cost.cos()
+        co=max(ar(0),min(ar(1),abs(dot).lower()))
+        rows['unsigned_quarter_spin']=cost-co.acos()
         k=2*round((float(om.mid())-1)/2)+1;rows['positive_full_spin']=p*d-abs(om-k)
     return rows
 
