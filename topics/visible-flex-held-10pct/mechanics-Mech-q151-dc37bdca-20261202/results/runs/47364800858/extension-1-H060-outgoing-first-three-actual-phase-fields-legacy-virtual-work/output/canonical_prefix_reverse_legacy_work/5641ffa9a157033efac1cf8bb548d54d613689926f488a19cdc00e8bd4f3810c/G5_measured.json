@@ -1,0 +1,201 @@
+{
+  "source": {
+    "rule": {
+      "order": 5,
+      "nt": 128,
+      "source_aligned": true,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "cap_panels": 32,
+      "axes": {
+        "shoulder": {
+          "panels": 855,
+          "nodes": 4275,
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588
+        },
+        "cap": {
+          "panels": 32,
+          "nodes": 160,
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354
+        }
+      },
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+    },
+    "signature": "4e68ed32966a3c3420743f5d1c58066c8a01dd0250345ba71d58ca06f20ef817",
+    "blocks": 556,
+    "restored": 0,
+    "path": "canonical_prefix_reverse_legacy_work/5641ffa9a157033efac1cf8bb548d54d613689926f488a19cdc00e8bd4f3810c/G5_4e68ed32966a3c3420743f5d1c58066c8a01dd0250345ba71d58ca06f20ef817.npz",
+    "file_sha256": "c3f517dbeb194606b5c0b04375cd0f2cc2b28414c0842188c01c14a3330438bc",
+    "directly_accumulated_legacy_columns": 15
+  },
+  "fields": [
+    {
+      "degree": 5.0,
+      "x_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+      "source_gradient_sha256": "b206e132fbf0453f4833d1212898d09c19172e9544d965ab72864d87b09f32f0",
+      "original_canonical_projected_inf": 1.1218346519768126e-06,
+      "replayed_canonical_projected_inf": 1.1218346519768126e-06,
+      "canonical_unit_tangent_work_bound": 3.5977652953280445e-06,
+      "greatest_legacy_coordinate": 0,
+      "largest_legacy_projected_magnitude": 1.0974969441815852e-06,
+      "tested_direction_sha256": "030b85af6e9cb4a4480dc429797ababb078719c3f51f14c44a4cb65e56fdf439",
+      "tested_work": 1.0974969444869864e-06,
+      "independent_same_direction_direct_work": 1.0974969453373886e-06,
+      "estimated_arithmetic_error": 4.840833290150311e-10,
+      "absolute_work_above_canonical_bound": -2.500752434170073e-06,
+      "direction_norm": 0.9999999999992518,
+      "constraint_error": 7.610688000364726e-15,
+      "amplitude_direction_mm": 0.8012403913365611,
+      "registration_min_eigen_mm2": 1854.1600092893555,
+      "C_mm": 8.814425957779429,
+      "true_legacy_covector_tail": [
+        -2.9887701245819903e-16,
+        4.4027811804732597e-16,
+        -8.621207590329615e-05,
+        0.1170087645030576,
+        0.6235077243787294,
+        0.1766407080678099,
+        0.1840665601440066,
+        0.0735319651678494,
+        0.001206119794280156,
+        -0.07347816526596866,
+        -0.10437331033336583,
+        -0.09723802462852338,
+        -0.06291295835544973,
+        -0.02794774470467936,
+        -0.006444136110646979
+      ],
+      "signed_bulk_entries_reused": 2970,
+      "direct_source_probes": [
+        -0.481330616361066,
+        0.6235077243787338
+      ],
+      "signed_probe_values": [
+        -0.481330616361066,
+        0.6235077243787336
+      ],
+      "probe_indices": [
+        1537,
+        2974
+      ],
+      "membrane_J": 6.040057785061358e-05,
+      "bending_J": 0.0015429435222650619,
+      "minimum_area_ratio": 0.9998525545806857
+    },
+    {
+      "degree": 10.0,
+      "x_sha256": "1202110e357b45a54fc052d258d28cc103ac95123ee175671a48b80db8ccab7a",
+      "source_gradient_sha256": "1e4c5769e7a2393d22c77bbb6a0579f9514e570b460ad1d9e3ae0a3d48f40ef8",
+      "original_canonical_projected_inf": 4.933943471632464e-07,
+      "replayed_canonical_projected_inf": 4.933943471632464e-07,
+      "canonical_unit_tangent_work_bound": 1.2366269297567989e-06,
+      "greatest_legacy_coordinate": 2930,
+      "largest_legacy_projected_magnitude": 2.833998555990376e-07,
+      "tested_direction_sha256": "926b41fb665ee318bf4e4829d25e934859724ed8d37d3f8db8ff4766db2cfef5",
+      "tested_work": -2.8339985559942686e-07,
+      "independent_same_direction_direct_work": -2.8339985551536885e-07,
+      "estimated_arithmetic_error": 6.348579689095819e-12,
+      "absolute_work_above_canonical_bound": -9.532334227370611e-07,
+      "direction_norm": 1.0000000000000002,
+      "constraint_error": 3.531785920200924e-17,
+      "amplitude_direction_mm": -4.7341682512364565e-20,
+      "registration_min_eigen_mm2": 1859.0126389099723,
+      "C_mm": 8.346551450249393,
+      "true_legacy_covector_tail": [
+        -3.0924310605689046e-14,
+        1.061764675212184e-14,
+        0.0004365584815683407,
+        0.4359308461416066,
+        1.1179269538896377,
+        0.3178658515923526,
+        0.36756235924326347,
+        0.17188185171926945,
+        0.04177642429763154,
+        -0.1058619761520777,
+        -0.17815165812349182,
+        -0.17938409763571406,
+        -0.12306053410752099,
+        -0.05819641365840741,
+        -0.014582119662571322
+      ],
+      "signed_bulk_entries_reused": 2970,
+      "direct_source_probes": [
+        0.8681378473608046,
+        1.1179269538896461
+      ],
+      "signed_probe_values": [
+        0.8681378473607904,
+        1.117926953889646
+      ],
+      "probe_indices": [
+        726,
+        2974
+      ],
+      "membrane_J": 0.00022108179557031325,
+      "bending_J": 0.005846693766978266,
+      "minimum_area_ratio": 0.9997159361265391
+    },
+    {
+      "degree": 15.0,
+      "x_sha256": "427f3e373a4d39872b879429be254157e321f83a178ce02ea1276dc825f48eba",
+      "source_gradient_sha256": "ea3f09900acb47c13893dff3f79e291fe6b9cf39e5aa03905a730edf00e81e3d",
+      "original_canonical_projected_inf": 1.1207056917234165e-06,
+      "replayed_canonical_projected_inf": 1.1207056917234165e-06,
+      "canonical_unit_tangent_work_bound": 4.7987696479668765e-06,
+      "greatest_legacy_coordinate": 2936,
+      "largest_legacy_projected_magnitude": 1.047444602018978e-06,
+      "tested_direction_sha256": "bd040ff0d402d4178bc726aa3a8c5cfd7a2efe4cd0a6f1d391f009d7fcfca648",
+      "tested_work": -1.0474446020193167e-06,
+      "independent_same_direction_direct_work": -1.0474446020019572e-06,
+      "estimated_arithmetic_error": 7.50453056880177e-12,
+      "absolute_work_above_canonical_bound": -3.7513325504781286e-06,
+      "direction_norm": 1.0,
+      "constraint_error": 6.699644034355751e-18,
+      "amplitude_direction_mm": 9.5242796627731e-20,
+      "registration_min_eigen_mm2": 1866.3899955577742,
+      "C_mm": 7.621689991121812,
+      "true_legacy_covector_tail": [
+        -1.00122671885861e-09,
+        1.6917266451000295e-10,
+        0.0034923335198877733,
+        0.8827624479506496,
+        1.416261454580207,
+        0.40435362177087014,
+        0.5205034840421063,
+        0.2762699468885932,
+        0.11082761815216323,
+        -0.09627516464329557,
+        -0.21254714551074438,
+        -0.23461090782214283,
+        -0.1708936219852202,
+        -0.08555234801787792,
+        -0.02290758950758208
+      ],
+      "signed_bulk_entries_reused": 2970,
+      "direct_source_probes": [
+        1.1081605599121378,
+        1.416261454580218
+      ],
+      "signed_probe_values": [
+        1.1081605599121342,
+        1.416261454580218
+      ],
+      "probe_indices": [
+        726,
+        2974
+      ],
+      "membrane_J": 0.00044347801044962356,
+      "bending_J": 0.012091931941104132,
+      "minimum_area_ratio": 0.999599971434826
+    }
+  ]
+}
