@@ -1,13 +1,13 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 16:10 UTC。** 全部README标准达到前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 16:20 UTC。** 全部README标准达到前持续，每条结论即推。
 
 ## 实际同步与规则
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 16:18:29 UTC / a69f44f0307fd426928f74d8313225c6c771fb50**。
 私库最近实际终端 pull 为 **2026-12-04 16:18:29 UTC / 77038b01a9b30100a4512bdbeb296f9b897fcc4f**；QUEUE本会话/2026-12-02进行中。
 native58：47338694090/job145169880845；公先15:54:25，push1fa9d93b18e0370c78d77df8be9ffe05af0fe06a。根按两head核三README/QUEUE同57。art15857353714，全hash见log-2026-12-04.md。
-**下一计划16:20、绝限16:54:32 UTC，rerun145169880845。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁止force。原native50无job启动失败，51已恢复。
+**native59已请求rerun145169880845，根待实回执；原绝限16:54:32 UTC。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁止force。原native50无job启动失败，51已恢复。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3510c945b3a7dd7c4a4484354094bd8c6987d7e1。
 无电脑，根§8准小UTF8 API；科学仅本公开Actions，数组仅工件。H<10KB/open<30KB/其他<100KB；根外workflow先登记log.md。三Astra ultra：global整体/GAPS/新螺腰；exact双镜/共同g/宏幅；cap宽冠；根小完整空间/物理周期。已付程序不重。
 
@@ -24,21 +24,20 @@ native58：47338694090/job145169880845；公先15:54:25，push1fa9d93b18e0370c78
 [凸plane足定理](results/R938-a-convex-normal-chart-finds-the-actual-physical-plane-foot-with-a-direct-residual-bound.md)cc5dcfd0/c19f6e54根/cap核：e<ρ保证唯一真实足、|δX|≤√(1+T²)|plane res|；kernel80bb03dc、真inverse全二jet核bab6cf3e。
 **[473699两真领](notes/2026-12-04-47369990167-both-true-collars-of-the-fixed-smooth-support-are-retained-with-their-actual-boundary-maps.md)**166e30b8/dd331874：run47369990167/J145169970043，trigger50b46bcf，entryd4be1034/cfg0ea35f32/wfe0b8fbb3。τ2e−7的两端127角0/.008真inverse maps都保存，φ_q下.118/.117及.982/.971，实际a0±.00015、a1非1。两71×11真物理领κ3.99406974/3.95813395，r.249有限自/反球负；四13chunk全保存。两新raw31×101、47×163 κ≤3.92156863、R<1.147080、固定Gaussφ的Z_a>.146939；raw坐标g约75.6/73.6，非共同g。
 τ2e−8左领κ9.3267684（球网仍负，不能报reach通过），右外anchor Newton不降，右第704chunk前以plane res3.15e−12停；共24chunk已存，不重已付。优先首τbody。科学391.396609s。art15858213463/4520676/d409ec27c5c43e381291d6f6d306ee68f2237a0a63fa26ac1ada62a7962704ec；summary24102/b72345780186a78d3888825179b16274fa29305ff8cb25fb8270746a157228c3。全输入/67项完整文件hash在note。
-根接用真实边界(a_i(q),φ_i(q))延拓正二维材料图，并读取真实周期作用/固定g误差；两物理领仍须接原材料开带。同频不等于真周期，正Jac不等于等距。R930/R933全局Killing potential/双正面积坐标根已读，不重证明。
+根新47374356860已触发aebcebf08d582e7bdcf945af01f01123a63e293f，kernel efe4949d/entry f295ce51/cfg5e75ebfe/wf792caae5：恢复真零距anchor，以严格正的真实height反解两jet，读两新全材料图/真周期及同一角均g；两物理领仍须接原材料开带。同频不等于真周期，正Jac不等于等距。R930/R933全局Killing potential/双正面积坐标根已读，不重证明。
 
-## B. exact：已修全盘仍不合厚，现全时宏幅排后换输入
+## B. exact：新硬腰自身已支付任一厚闭合体所需宏幅
 
-旧三轴、全P排、二维可达及正转角D>2.46110965详归档，均不重。
-473600结构K双真镜H1.417012535/R1.753518467/r.2929509535过有限空间/quarter；473614两w窗闭数值末值。**[473633连续共同P根](notes/2026-12-04-47363322120-a-continuous-common-polar-clock-closes-both-exact-spatial-meridians.md)**85955500/2ed7676f根核：真单位速两轴/同P两末值根存在，较大根盒未继承全部球余；finite原供体解析转移开。
-473651首完整分频盘g.529/κ651失败，镜横II差2.359。**[473678物理频衰减](notes/2026-12-04-47367803399-physical-frequency-decay-restores-both-mirror-shapes-and-lowers-the-whole-polar-curvature-peak.md)**6c18cd31/3a1d97d8根读：真实高尾原贡献+652.54已消；γ1.35两完整网g.5175/.5190、κ11.2037/11.2034、D下2.928613、球+.00166/+.05002，镜II差1.67e−7。art15857653888/16769913/75a18b9a9189556b42423c2342d6a5c7e86120b10ce01cb44ac627e6cb444974；全源不重。
-**[全O3季度同一最优J](results/R938-the-quarter-turn-of-a-mirror-registered-embedded-carrier-has-one-global-optimal-rigid-motion.md)**ca4ea244/e80a9582根全文核：嵌入/三镜登记使八轨最小均方同一Rz90逐点取等，给完整quarter minimax等式；任期固定刚动网+近g给连续全材/全时上界。
-exact刚报**47370693302/J145172467933**全球有向结果：真原腰≤.771082453、真完整.24肩≤.867137383、短领≤.821242754、两盘≤.804582898；D≥2.928949178−2δ，δ≤.00444的共同C0样点邻域在1ppm下宏幅<.3D（有额外mark另扣）。正式note92f03a09/c6b424e0根全文核。停止当前两γ微调，改真实H/r/L及公共标纬，把大幅w·ΔX≥3r与同弧长约束同时放入新真实轴输入。
+旧三轴/全P排/旧正转角D限制等皆在归档，不重。473633共同P连续根85955500/2ed7676f仍有效但空间预算未自动转移。473678修复旧全盘高尾后仍κ11.2037/大g，两现γ的全部δ≤.00444位置邻域在1ppm下被473706全球有向宏幅严格排（note92f03a09/c6b424e0根读）：真腰≤.771083、完整.24肩≤.867138、全盘≤.804583，D≥2.928949178−2δ。全O3季度最优J定理ca4ea244/e80a9582根核；不能再修这两小邻域。473722新公共标的1728组/552有限可行仍最大有向2.83289r<3r，完整四分/横曲率失败；只排该有限方向，不泛化。
+**[新R1.17/d.37真腰肩](results/R938-a-larger-relieved-waist-and-its-complete-negative-shoulder-pay-the-material-amplitude-of-every-thick-completion.md)**mainc14a7f03f1cf8e01b19ed26f03b6a3935fe08343/blobb14baddb36a954b78b98fe26a08f8ec6ed456f9e根全文独核：改实际曲率分布、肩长.30/qmax.22。真全O3腰幅>1.1534；保真腰κ=1/.37，reach≥D/10必D≤3.70⇒.3D≤1.11，故厚闭合即自动付宏幅（标片离腰）。真肩|X|<1.683、|κ|<2.722、四正常图严余给闭±.34管；真圆开片足quarter标。正时间加权导论证继承已付对角Cauchy，不只靠值界排shock。
+**47373671387**新原料PDE官跑：trigger e7c5077ea2174dccec397a274207e6bc77b10a5f，kernelf25cbd8a/cfga8db899b/wf1c7647c4。8192/16384保存每径站真实GC/全架、原theta及u六导、D2完整系数和轻末态；后续无既定Smyth芯，需新真实端布局/共同g完整厚闭合。
 
-## C. cap：真正非凸共长图越过旧凸限制，继续实际峰/球/度量
+## C. cap：宽冠实体κ已降，真实法经线先焦；联合改变h与实体
 
-旧宽支持系列全部paid，变峰规则无C²保证。**[473658凸镜长度排](notes/2026-12-04-47365810018-a-convex-wide-mirror-is-too-short-and-three-distinct-nonround-cap-assemblies-retain-a-diagonal-shortcut.md)**f8395774/3b806473根全文核：固定h.998/H1.45/S1.14/α.52两硬口，ρ.29的全凸中心类含两.0104领第二镜≤1.268903<同标所需1.307579，排1ppm；不排非凸。
-**[473684真正非凸三图](notes/2026-12-04-47368410984-three-nonconvex-wide-graphs-reach-a-common-mirror-length-and-meet-both-hard-rims.md)**4da059bb/8f9c5d04根读：直接物理R(z,φ)，两真原开领六迹<6.6e−14，无旧支撑分支。原h.998双镜都1.360318583，独立72偏角条件ε.005469，κ5.5598/内球穿.051758；偏置第三κ5.4747/穿.04603。h.76网无短路但κ7.92/R1.641/双球坏。
-cap新**47370513086/job145171818993**：8LP/32实幅/8收，第三物体释放其他方位、只保两真镜共长至1.379128469959；r.30049独立穿降.00118514，r.29仍.00077561。第二独立x=.06122449,φ4.71687037峰5.4697645（其他网≈3.57），84偏角ε.009128，度量仍坏。note47fb541e/e4bf0f09根全文核；art15859241130/2400145/4a8ae4a5ade2dbd46b7d28922aff5222cbb5666c27b67df37239267b5271d1fd。47372313982/J145178163595正在科学步：消真实窄峰并读冠法测地/末标；拟联实际core形h，保持其原内禀g而改端空间，不重8/32。
+旧凸类排f8395774/3b806473、非凸三整图4da059bb/8f9c5d04及原8LP/32幅47fb541e/e4bf0f09根全文核，详归档，全部不重。固定原H1.45/S1.14/cut.52/h.998两口，非凸共长已跨旧凸长度限制，但短链/角度量不付。
+**[473723窄峰及真射线](notes/2026-12-04-47372313982-the-narrow-wide-rim-peak-is-reduced-and-the-physical-normal-geodesics-focus-before-the-upper-rim.md)**51cb45cd/7dedf000根全文读：30阶/宽.048真实高尾运输+6新LP/24幅4收，聚焦22308点κ3.51935、独立全图3.52566/3.52481，R1.4923124；r.30049内穿.00118231、r.29穿.00010583；镜长1.38124712053546，96偏角13/96条件ε.01128073。76真实法射线46到口/30先焦，首1.01425（40网1.01232），到口偏角.41636/切分量.43769；全图正则不代表此Cauchy经线不焦。只作实体残差，无1ppm排定理。
+art15858334162/4043039/36476d64662b075852743da79016a1704705bf7748058b0a34c721bff91104fd，科学78.842391989s。
+**新trigger a69f44f0307fd426928f74d8313225c6c771fb50**：h=.998/.962/.922/.875四真芯保持整个内禀g，连同真实端位/切/形及全部物形作15组方向，读法射线/同差双端弧。核7758eabf/ff216a05、entry466862bc/cfgb0ee9694。不重6/24或单降κ。
 
 ## D. global：真Smyth固定H全排后，改真实螺旋平腰
 
