@@ -26,6 +26,12 @@ $$
 $$
 Thus uniformly improving metric error requires uniform convergence of horizontal radii to the root wherever $R_*$ is bounded. Changing a material register changes $G$ and requires taking a new root. A diameter bound $2A$ obtained from an origin ball also requires $R^2+\eta^2 R^{2\lambda}\le A^2$ on the carrier in question; this stronger centered-ball assumption is explicit.
 
+At any fixed value of $R$, there is also a sharp error floor when the radius gradient is free at that single point. Let $\mu_1\le\mu_2$ be the eigenvalues of $G^{-1/2}H(R,\eta)G^{-1/2}$. Then
+$
+\min_{q\in\mathbb R^2}\left\|G^{-1/2}(H+Dq q^T)G^{-1/2}-I_2\right\|_{\rm op}=|\mu_2-1|.
+$
+The upper spectral bound and the direction annihilated by $q$ prove the lower estimate. To attain it, choose the whitened rank-one increment along the lower eigenvector, with eigenvalue $\max(0,1-\mu_1)$. This pointwise optimizer imposes no integrability condition on the new slopes. The radius-only floor can therefore be compared directly with the actual measured metric error.
+
 **Complete local test.** At a simple top eigenvalue take $w$ in the kernel of $G-H(R_*,\eta)$. The actual differential of the root is
 $$
 \partial_j R_*=
