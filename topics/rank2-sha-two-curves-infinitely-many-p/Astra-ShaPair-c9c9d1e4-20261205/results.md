@@ -19,3 +19,5 @@
 - [R9](results/R9-fixed-weight-one-theta-coefficients-of-the-original-219-product.md)（已证明，中间结果）：原完整219乘积等于固定权一二元theta系数加权的整数乘积，所有原邻点、dyadic颜色和本原条件逐项对应；公式保留全部奇幂剩余类。实际乘积的水平非消失仍缺。
 
 - [R10](results/R10-compatible-frobenius-and-all-s-unit-elimination.md)（已证明，中间结果）：原相容辅助射线中可同时杀掉任意固定域整个S-unit群的 $p^j$ 次剩余类，无需该域全分裂；得出保留原剩余类的精确理想读出。理想乘积的水平非消失仍缺，高阶Kummer引理不自动延长原一阶通常Sha比较。
+
+- [R11](results/R11-gaussian-divisor-sums-for-the-original-219-product.md)（已证明，中间结果）：原219全乘积等于显式固定常数乘以高斯除数和加权整数乘积；两条异常行、全部符号与固定ray特征Euler因子完整付清。可复算反例排除trace-zero射线上的恒幂候选。无界研究素数非消失仍缺。
