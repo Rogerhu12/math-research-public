@@ -111,7 +111,12 @@ def main():
         if path.suffix=='.json':return json.loads(path.read_bytes())
         with np.load(path,allow_pickle=False) as f:return {q:f[q] for q in f.files}
     try:
-        save();definition=read('reference','field');field=read('hard','field');edge=read('chart','definition')
+        save();field=read('reference','field');hard=read('hard','field');edge=read('chart','definition')
+        definition=edge
+        for a,b in [('meridians','controls'),('source_knots','knots'),('W','W'),('Q','Q'),('gate','gate'),('length','length')]:
+            if not np.array_equal(edge[a],field[b]):raise ValueError('Changed original integral law '+a)
+        if not np.isfinite(hard['hard_right_rotated']).all():raise ValueError('Nonfinite original right trace')
+        doc.update(input_metric=cfg['reference']['field'],complete_primaries=cfg['chart']['definition']);save()
         bank=read('origin','field');W=ar(Q(float(bank['w'][0])));c=ar(Q(float(bank['c'])))
         if int(bank['angle_sign'])!=1 or not np.isfinite(float(bank['travel'][-1])):raise ValueError('Wrong marked disk')
         def decimal_and_float(value):
@@ -119,7 +124,7 @@ def main():
         arc=decimal_and_float(op['pole_station'])-decimal_and_float(op['right_station'])
         pd,vd,record=smyth(W,c,decimal_and_float('0.37'),arc,op['degree'])
         doc.update(source={k:cfg[k]['field'] for k in ('reference','hard','origin')},registered_rims=cfg['chart']['definition'],
-            analytic_registered_disk=record,old_station_actual=[float(field['physical'][0,0]),float(field['physical'][-1,0])]);save()
+            analytic_registered_disk=record,old_sampled_endpoint_radius=[float(field['physical'][0,0]),float(field['physical'][-1,0])]);save()
         f0,g0,d0=circle(edge['original_left']);f1,g1,d1=circle(edge['original_right'])
         doc.update(angular_fields=[d0,d1],analytic_right_against_finite_rim=compare(g1,pd));save()
         M=moment.Moments(definition,field,cfg['sign_scale'],cfg['negative_curvature_blend'],op['arc_panels'])
