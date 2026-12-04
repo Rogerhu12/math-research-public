@@ -1,0 +1,280 @@
+{
+  "schema": "q151-four-histories-native-control-replay-received-v1",
+  "run": "47335232192",
+  "source": "1c3f3878ab82ae2acce3fdc97b88a2cac0544d73",
+  "failure": {
+    "exception": "KeyError",
+    "key": "amplitude_source_section_4f20805d.py",
+    "stage": "cache identity after prepared-model and observed controls"
+  },
+  "archive_integrity": "Actions artifact size and digest are registered. UTF-8 members are checked against run.json; NPZ identities come from run.json and the prior restoration ledger.",
+  "numerical_scope": "All point documents and target whitening files listed here are inherited. The 37 control readings use the H reference frame. D150 retains its own recorded scale and loaded points.",
+  "rows": [
+    {
+      "case": "D150-archived-frame-control-replay-resume-step5",
+      "run_manifest_bytes": 22263,
+      "run_manifest_sha256": "6457ff1f0799a9195d746ecd7d62d58b9523dcf7e3aaf7f2737aa3758b6adfe8",
+      "artifact_id": 15840047938,
+      "artifact_bytes": 412430543,
+      "artifact_sha256": "16116e058dd712d3c0efb9b0d418858b359f7704757118e7100c9e3829cdfb95",
+      "resume_producer": "47335232192/1/D150-archived-frame-control-replay-resume-step5/15840047938/16116e058dd712d3c0efb9b0d418858b359f7704757118e7100c9e3829cdfb95",
+      "physical_size": "D150",
+      "h_mm": 0.6,
+      "scale": 0.8268001397202,
+      "history_contract": "a2a5eea7553d1232b836895b5380dbe38dbfa6284bc18bc90e76d2346b708855",
+      "identity_sha256": "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b",
+      "parent_producer": "47329819390/1/D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/15839621912/bd52b8ce208427c99cbfce61fa52ecd6a289eb0a708cd17735871b272307232b",
+      "archived_frame_sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58",
+      "replayed_material_columns": 39,
+      "independent_39_column_source_probe_max": 1.4210854715202004e-13,
+      "harmonic_document_sha256": "774e82a42ffef5b545029e4982ae5e4775d1bc1840358fd950e80b44207dd20a",
+      "harmonic_examples": 37,
+      "max_control_difference_mm": 0,
+      "max_gauge_difference": 0,
+      "original_two_row_payload_available": false,
+      "loaded_H_reference_C_S_delta_mm": {
+        "G3": [
+          0,
+          0
+        ],
+        "G5": [
+          0,
+          0
+        ]
+      },
+      "thickness_references_carried_from_parent": [
+        {
+          "file": "thickness_reference_cache/full_F5_D150/reference.json",
+          "reference_sha256": "90adee9dea58fee7310bbee1820e5d7345712ded8674c441dcd0597b76e605ac",
+          "whitening_npz_sha256": "78d7edd9ce36e809ae91561b9313e5d63882a7548a30df323a00a3a92f98abe8",
+          "allowed_dimension": 3003,
+          "whitening_error": 2.6712088097013975e-10
+        },
+        {
+          "file": "thickness_reference_cache/retained_canonical_F15_D150/reference.json",
+          "reference_sha256": "1e40d11f2637c05461477c6ea8d05171f8d5da792797e37d19e45af75bfa3148",
+          "whitening_npz_sha256": "11effede5f82ce82851ca5c3be69872bf4b3c42e6210edd54f67beaa44537ea1",
+          "allowed_dimension": 2979,
+          "whitening_error": 5.01683805609332e-10
+        }
+      ],
+      "accepted_nonzero_points_carried_from_parent": [
+        {
+          "degree": 5,
+          "x_sha256": "d4f61db345f2ad58b81f1c2a3d49e69dc44702c991c22757c9413480c2886cf8",
+          "document_sha256": "3005f98d3e36d5cf1b1c7948f58c6104fcd22d6ce8e1d1fa0bce9dd0ce05af44"
+        },
+        {
+          "degree": 10,
+          "x_sha256": "f0ff863f9e6d57c35183e69575c50525053cbdd6df7a27bce8c09fb1a8f8c48c",
+          "document_sha256": "18699a4f577060fbbf0f3a7ffe70b25f118a7c8fe58c36216da7ca78542da604"
+        }
+      ],
+      "last_unfinished_field_carried_from_parent": {
+        "degree": 15,
+        "status": "correcting",
+        "iteration": 17,
+        "x_sha256": "ae0fa7bf0b9ebd70d0b38e7fa0084dbe546485fe4e25cbfc88e33d0e20190efc",
+        "document_sha256": "00f9ce5d867d0492f9ca9efcc4002c3ff05ef978ce29b172108bbb2c39722fe0",
+        "energy_J": 0.012357331241014307,
+        "G3_full_projected_inf": 0.0011925393196112039
+      },
+      "new_history_points": 0,
+      "inherited_D150_homothety": {
+        "document_sha256": "647be0c7e4e9173bad93f9d37d3439e5740d0630d6b0df2e040dcc20b1183e38",
+        "reference_contract": "e9735bc065aa517956405d9b16e96327627183f697a6c44a0958230b9a2600f8",
+        "C0_D_mm": 7.422533934205775,
+        "reference_C0_H_mm": 8.977422205948898,
+        "equivalent_H_h_mm": 0.7256892823010986,
+        "max_gauge_row_error": 2.842170943040401e-14,
+        "max_control_row_error": 0,
+        "energy_map": "U_D(x_D,h_D)=s^3*U_H(x_D/s,h_D/s)",
+        "original_physical_blocks": 4
+      }
+    },
+    {
+      "case": "H010-archived-frame-control-replay-resume-step5",
+      "run_manifest_bytes": 17741,
+      "run_manifest_sha256": "3dc1a8841bbf1d34367c7a2f868e7ed2c55c4ccc8e52f545d753a976b74a8d33",
+      "artifact_id": 15841852324,
+      "artifact_bytes": 413181771,
+      "artifact_sha256": "f087c7b14b8eef6f863fa50b16196c0637089451575ec69cc5ef06afa9f93a72",
+      "resume_producer": "47335232192/1/H010-archived-frame-control-replay-resume-step5/15841852324/f087c7b14b8eef6f863fa50b16196c0637089451575ec69cc5ef06afa9f93a72",
+      "physical_size": "H150",
+      "h_mm": 0.1,
+      "scale": 1,
+      "history_contract": "5283f150716d7db7a47e27c5cb665f5efadaabdc36475d0ac10d00de94162b11",
+      "identity_sha256": "e9d31d69151a525811532fd6babf945fb216a3bcfa8bd03b86cb42608d84da4a",
+      "parent_producer": "47329819390/1/H010-archived-material-frame-cached-actual-step5-prefix-resume/15838512850/1fd7ef2dc6388af56203a39b44831363b4dbda7c74697859aceb3e7e5cea7353",
+      "archived_frame_sha256": "5a2b24a6101cb685fdc6deb06932513094888a2f8369c1ca099151bd85cef02b",
+      "replayed_material_columns": 39,
+      "independent_39_column_source_probe_max": 1.4210854715202004e-13,
+      "harmonic_document_sha256": "0c29aab2d4dd101664a1828224d6218087eace72651302be94662165bbae19cb",
+      "harmonic_examples": 37,
+      "max_control_difference_mm": 3.552713678800501e-15,
+      "max_gauge_difference": 0,
+      "original_two_row_payload_available": false,
+      "loaded_H_reference_C_S_delta_mm": {
+        "G3": [
+          0,
+          4.440892098500626e-16
+        ],
+        "G5": [
+          0,
+          4.440892098500626e-16
+        ]
+      },
+      "thickness_references_carried_from_parent": [
+        {
+          "file": "thickness_reference_cache/full_F5/reference.json",
+          "reference_sha256": "4ea07d3cbd06fdf309acc7eefefbfb16e2eeaeaff1f79bea7d9d7a4d29da21d2",
+          "whitening_npz_sha256": "3e2a4f769211b6cdc576da18751802f6cc11e19fd4fc4ceb02c9a630d111b249",
+          "allowed_dimension": 3003,
+          "whitening_error": 3.25713577636888e-10
+        },
+        {
+          "file": "thickness_reference_cache/retained_canonical_F15/reference.json",
+          "reference_sha256": "d087cdf1287e234e78eaf47f34ee00bcd97c916d59d12c4b70373558d25430a1",
+          "whitening_npz_sha256": "e8326b7a29de2e55143c24e4f09825a1ec9b8f0f81d3daefa9540472d0f7a045",
+          "allowed_dimension": 2979,
+          "whitening_error": 3.185245400771919e-10
+        }
+      ],
+      "accepted_nonzero_points_carried_from_parent": [
+        {
+          "degree": 5,
+          "x_sha256": "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+          "document_sha256": "2219e0591f21801f6a0a600ceff9f2267e2f9a18f28e4fd149d5c9a187f3e600"
+        }
+      ],
+      "last_unfinished_field_carried_from_parent": {
+        "degree": 10,
+        "status": "correcting",
+        "iteration": 22,
+        "x_sha256": "ac604caefc91a6606a04a916b9ddaa8a018b09fbaaf1a36adc58bf518f950cc4",
+        "document_sha256": "d48f4604246d69b53eb2d178fd47168030d9d83b954675fe1b248641a1f653e7",
+        "energy_J": 0.000030316036662912204,
+        "G3_full_projected_inf": 0.023419252631518044
+      },
+      "new_history_points": 0
+    },
+    {
+      "case": "H020-archived-frame-control-replay-resume-step5",
+      "run_manifest_bytes": 19259,
+      "run_manifest_sha256": "50c4d55573b40560161f46cd9c8af1d5f0a2dab9547121f7e76aee47e5fb1d3d",
+      "artifact_id": 15842325582,
+      "artifact_bytes": 412939856,
+      "artifact_sha256": "fdf5b8ed110e03adcc10b890778712468855fd4a93b19239afe5402a4ebdc9d7",
+      "resume_producer": "47335232192/1/H020-archived-frame-control-replay-resume-step5/15842325582/fdf5b8ed110e03adcc10b890778712468855fd4a93b19239afe5402a4ebdc9d7",
+      "physical_size": "H150",
+      "h_mm": 0.2,
+      "scale": 1,
+      "history_contract": "81c8158ec7e5049820d3a8906dd69438ef4a0b778ef6d5546de02fe47611a5c2",
+      "identity_sha256": "8b91449797e4189fac0d7068d989c7e1e9a9aa0736200c078c72abf26cdc035b",
+      "parent_producer": "47329819390/1/H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/15837968042/6e6dfa9e26081d99d5a5743d068470b71f7a854a656a649d06505b4724cdf3dc",
+      "archived_frame_sha256": "9fcf9ee02da7c48d3d630e6068d3589a4a83bce14865a31e058f43eba7f753f8",
+      "replayed_material_columns": 39,
+      "independent_39_column_source_probe_max": 1.4210854715202004e-13,
+      "harmonic_document_sha256": "97925579ae422c365d74c5414f234cc0774619b274acec4ffc275f6400cfadc8",
+      "harmonic_examples": 37,
+      "max_control_difference_mm": 0,
+      "max_gauge_difference": 0,
+      "original_two_row_payload_available": false,
+      "loaded_H_reference_C_S_delta_mm": {
+        "G3": [
+          0,
+          0
+        ],
+        "G5": [
+          0,
+          0
+        ]
+      },
+      "thickness_references_carried_from_parent": [
+        {
+          "file": "thickness_reference_cache/full_F5/reference.json",
+          "reference_sha256": "71733915a5bbaa5a3409ffd2805f535d49b507e12fed61a8ca95146529ebbc4b",
+          "whitening_npz_sha256": "83cb0eb321414d2de4448735bcaad97914342aa4b981c219183c84c05465fcab",
+          "allowed_dimension": 3003,
+          "whitening_error": 2.840025992156825e-10
+        },
+        {
+          "file": "thickness_reference_cache/retained_canonical_F15/reference.json",
+          "reference_sha256": "8379451bf4ae5a9643a41de951cfcf4d65c3c9e229e856ef30d53edb09c98438",
+          "whitening_npz_sha256": "2d9935c1692c41cf29f18bf114e4458d6dfeb58b2c6fe005ea5cc18a460c6582",
+          "allowed_dimension": 2979,
+          "whitening_error": 3.036315643356602e-10
+        }
+      ],
+      "accepted_nonzero_points_carried_from_parent": [
+        {
+          "degree": 5,
+          "x_sha256": "818a1f1ff97d77f02e0285baf23b7b160f126246c03fe4cb346ffca01a3b38d5",
+          "document_sha256": "e0c012224d507db043b64d8298d5880d60cc8217fa130f7e138b4a724b3fe82d"
+        }
+      ],
+      "last_unfinished_field_carried_from_parent": {
+        "degree": 10,
+        "status": "G3_assessed",
+        "iteration": 21,
+        "x_sha256": "560e16623c582b89dd8eeed352c739ed882fc159256c77c5d7294764f12545ec",
+        "document_sha256": "ac0e38c0540cfe06ce14bbc68ba81c1232b1f907cd80b34881c5e3e099eb5e08",
+        "energy_J": 0.0002368549729147455,
+        "G3_full_projected_inf": 8.440517312299865e-7
+      },
+      "new_history_points": 0
+    },
+    {
+      "case": "H080-archived-frame-control-replay-resume-step5",
+      "run_manifest_bytes": 9156,
+      "run_manifest_sha256": "ae3cbcb54c89653ea6ad9bab98f86910d8479bc1c945be363a63e49bad22f796",
+      "artifact_id": 15841936953,
+      "artifact_bytes": 354559107,
+      "artifact_sha256": "cc440c23722d5ebee81e469d4298a06ec6b877e389f05a1b53e4be72e2428161",
+      "resume_producer": "47335232192/1/H080-archived-frame-control-replay-resume-step5/15841936953/cc440c23722d5ebee81e469d4298a06ec6b877e389f05a1b53e4be72e2428161",
+      "physical_size": "H150",
+      "h_mm": 0.8,
+      "scale": 1,
+      "history_contract": "e0fe20533252fada1581c16f4fd782f67ef5041acc7f58a02b5a01854b0bb9cc",
+      "identity_sha256": "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807",
+      "parent_producer": "47329819390/1/H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path/15838932525/c03615c22d7034394219ffe64a28e7eb89bdbcc5a15829e05f1ae7e5c35a4674",
+      "archived_frame_sha256": "3faab7fede614c1e82f25cdd0ce13f87080c70720a9c5ea700e1143f87c1f435",
+      "replayed_material_columns": 39,
+      "independent_39_column_source_probe_max": 1.4210854715202004e-13,
+      "harmonic_document_sha256": "4a35f9213b893fe74e92784245b3b249de33ecfb0b0bc936f83d7beb30602418",
+      "harmonic_examples": 37,
+      "max_control_difference_mm": 0,
+      "max_gauge_difference": 0,
+      "original_two_row_payload_available": false,
+      "loaded_H_reference_C_S_delta_mm": {
+        "G3": [
+          0,
+          0
+        ],
+        "G5": [
+          0,
+          0
+        ]
+      },
+      "thickness_references_carried_from_parent": [
+        {
+          "file": "thickness_reference_cache/full_F5/reference.json",
+          "reference_sha256": "72fc7f3948d57869b3511ac170bd5cd8b02c1eb2639fb20b5d8e1b829b8a6ea3",
+          "whitening_npz_sha256": "907889dff68826dfe66eac4f41456f239f0ad3bd8a5b31aa0619c5544e2d6f17",
+          "allowed_dimension": 3003,
+          "whitening_error": 4.71377048505417e-10
+        },
+        {
+          "file": "thickness_reference_cache/retained_canonical_F15/reference.json",
+          "reference_sha256": "4e24296041f30ba1a8c67ddf5c00d474552aac3bcd3ef8db16551a560fd65c58",
+          "whitening_npz_sha256": "2f2a5e51ab0fb6197e6085eb2172541bf7ddf050461a4d5694652970ce94c82f",
+          "allowed_dimension": 2979,
+          "whitening_error": 3.966469375171755e-10
+        }
+      ],
+      "accepted_nonzero_points_carried_from_parent": [],
+      "last_unfinished_field_carried_from_parent": null,
+      "new_history_points": 0
+    }
+  ]
+}
