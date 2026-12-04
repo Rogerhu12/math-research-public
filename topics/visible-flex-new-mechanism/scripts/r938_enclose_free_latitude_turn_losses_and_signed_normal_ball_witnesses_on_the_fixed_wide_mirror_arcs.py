@@ -68,7 +68,7 @@ def candidates(a,b,r,masked=False,count=12):
         Z=2*float(r)*abs(np.einsum('ijk,ik->ij',D,N[k:k+40]))-np.einsum('ijk,ijk->ij',D,D)
         if masked:
             i=np.arange(len(Z));Z[i,k+i]=-np.inf
-        ids=np.argpartition(Z.ravel(),-count)[-count:]
+        kkeep=min(count,Z.size);ids=np.argpartition(Z.ravel(),-kkeep)[-kkeep:]
         best+= [(float(Z.ravel()[i]),k+int(i//len(Y)),int(i%len(Y))) for i in ids]
     return sorted(best,reverse=True)[:count]
 
