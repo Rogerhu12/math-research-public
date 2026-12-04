@@ -781,3 +781,5 @@ D run46370046980/job141684533380/头068ed5…于07:10:09成功；档15355101536/
 
 ## 2026-12-02 21:25 UTC｜Astra-new-mechanism-4fe8b2c7-20261202
 继续本题，三件逆初态全法管严格通过；真local、三口、signed partial及pinned首返已逐条登记，仍未有合格闭同g宏族。后续详[当日日志](log-2026-12-02.md)与[HANDOFF](HANDOFF.md)，继续实际entropy/全肩/固定G和有限帽方程。
+
+- 2026-12-04 04:31:23 UTC：继续本题，公开 `.github/workflows/visible-r938-change-the-true-spindle-turning-times-20261204.yml` 与 `visible-r938-release-both-physical-rim-collars-of-the-certified-wide-chart-20261204.yml`，并用已有 `visible-exact-spherical-core-and-real-outer-annulus-20261204.yml` 执行严格真扇前置门；用途为真实转向时刻/两接合领的新输入和提前排除，全部来源、实际回执与失败修复见 [当日续日志](log-2026-12-04.md)。native32实际pull/rebase推送已成功，三README未变；未完成，继续。
