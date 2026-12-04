@@ -1,0 +1,5 @@
+{
+  "exception": "ValueError",
+  "parameter_sha256": "2f0646144de156a3ed29a2b66c737e2e84e16f1250fdccc80a10a04f7b5c5f8d",
+  "reason": "Different saved physical D150 homothety"
+}
