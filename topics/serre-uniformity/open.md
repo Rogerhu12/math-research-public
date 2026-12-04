@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1891](results/R1891-original-graph-Kummer-Brauer-depth-drop-and-global-pullback-cancellation.md)已算原图商自身的全部 p 主 Brauer 商：恰 p^(h−1)，原乘积为p^h；原阶p类拉回全曲面恒零。h=1时图商无任何非恒 p 主类，不能把 R1888 实际点与 R1890 乘积类混用。图商几何格不在 Várilly-Alvarado–Viray 的乘积族；该文固定素数界也不付变化 p。此入口已核清，仍须独立全局输入。
+
 [R1890](results/R1890-original-twist-Kummer-Brauer-depth-and-actual-toric-Selmer-difference.md)已识别原 ε 扭 Kummer 的 p 主 Brauer 阶与全部地方求值：整性下沿真实深度保持 Selmer 条件，非整时有实际点生成 toric 差。模 p 整性运输已属 R301，不重复计入。现在仍缺同一有理扭曲上两侧点在唯一分母位同时给非零 cup 的全局定理；互反恰禁止其发生。整支 n=1 及全部变化 E 均仍在。
 
 [R1889](results/R1889-all-ordinary-bitangent-contacts-nontorsion-and-orbit-rank.md)已证明所有原普通双切的指定接触差非挠，每个非有理完整共轭轨道的秩至少二；一般接触点不在三次域合成的困难已处理。剩下的是指定接触子群在原 p 图下的饱和/连接类，不能由无限阶、轨道秩或纯二挠等式推出。
