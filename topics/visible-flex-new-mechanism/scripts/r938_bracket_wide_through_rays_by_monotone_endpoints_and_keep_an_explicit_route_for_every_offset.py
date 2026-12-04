@@ -23,9 +23,13 @@ class Profile(old.Profile):
     def route(self,target):
         # One through path with this fixed c, then a segment on the registered
         # last circle. It is available for every shift, including large offsets.
-        cap=self.cap();best=None
-        for ratio in (0.,.16,.34,.50,.65,.77,.85,.91,.95,.975):
-            c=ar(rational(cap*ratio));shift=self.angle(c);ell=self.traverse(c,c)
+        if not hasattr(self,'fixed_routes'):
+            self.fixed_routes=[];cap=self.cap()
+            for ratio in (0.,.16,.34,.50,.65,.77,.85,.91,.95,.975):
+                c=ar(rational(cap*ratio))
+                self.fixed_routes.append((c,self.angle(c),self.traverse(c,c)))
+        best=None
+        for c,shift,ell in self.fixed_routes:
             route=ell+self.p1*abs(target-shift)
             if best is None or bounds(route)[1]<bounds(best[0])[1]:best=(route,bounds(c),bounds(shift))
         return dict(length=bounds(best[0]),constant=best[1],advance=bounds(best[2]))
