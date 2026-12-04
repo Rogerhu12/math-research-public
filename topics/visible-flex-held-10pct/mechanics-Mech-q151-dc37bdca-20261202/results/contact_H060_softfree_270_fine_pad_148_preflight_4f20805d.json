@@ -1,0 +1,25 @@
+{
+  "previous_attempt": {
+    "run": "47428554747",
+    "case": "contact-H060-soft-free270-finer-fingertips-actual635-G5-newton",
+    "source_sha": "f65b7b86ba56f12cfad7b3986b0a7fe4969a4743",
+    "job_id": 145375494865,
+    "artifact_id": 15890577801,
+    "zip_bytes": 42496,
+    "zip_sha256": "01deae2a0eebb83f6c035d8fd8eb5d25494c022870f75aeffb85c7854c8ea3f2",
+    "manifest_sha256": "e82af121d094a471c35fd656f4e086b51fdbeb1d21bf9ba26715c05c2a42794a",
+    "member_sha256": {
+      "failure_small.json": "dcfe526d96d55de125e6278ea86f0110cbfb9e194c37032dc4970ecdc4748381",
+      "fingertip_summary.json": "2805b9520c00e5fab6c8e91bca47dc06bbe425b609340ca280a976ebdd27c4ef",
+      "field/progress.json": "109bd77ea1f514f6d428b1396dd4109ad4b5b34bcde4feafb213e72cc8e7e673",
+      "accepted_fingertip_budget.json": "2925d5f43e3d63ddc9e11ab797eb88e0c5c63e9089858f9c77b817fe13fbabc8"
+    }
+  },
+  "diagnosis": "No new Newton iterate was reached. Only old_reference_weight_hashes in bands 1–12 and new_reference_weight_hashes in bands 1–24 differ between the restored and newly constructed contracts.",
+  "restored_state": "9a537e8690ebc82864fa5949d7d0bd92ca3d20bba266666683713ae64d776a47",
+  "retained_gradient": "c8fc727699b2c1f683c3953d85bd4092d2308508e5bdf1b910bdfde4111bb719",
+  "other_contract_differences": [],
+  "accepted_step_count": 0,
+  "original_budget_field": "H.6 mm compliant/free outgoing 270 degrees; 633 allowed shell directions and two spring travels; G5×512, 96×3072 pads and kp=128.",
+  "scope": "The last projected residual remains above 2e-5. The mismatch is confined to the discrete contact quadrature weight hashes. Both original parent and failed attempt are retained."
+}
