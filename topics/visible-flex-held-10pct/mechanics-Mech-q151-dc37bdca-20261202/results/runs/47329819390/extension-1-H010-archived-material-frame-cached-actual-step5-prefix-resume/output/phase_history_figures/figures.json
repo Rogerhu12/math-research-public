@@ -1,0 +1,67 @@
+{
+  "schema": "q151-actual-phase-history-figures-v1",
+  "source_commit": "0fd7ecd58b2a2063a6b3cb2314fb99af9c54203f",
+  "run_id": "47329819390",
+  "attempt": "1",
+  "case": "H010-archived-material-frame-cached-actual-step5-prefix-resume",
+  "contract": "5283f150716d7db7a47e27c5cb665f5efadaabdc36475d0ac10d00de94162b11",
+  "size": "H150",
+  "h_mm": 0.1,
+  "parameter_sha256": "1870bec8b8aa23a40dfbe3cda20b05f1d660ff781307a302e1fd038c1ff672a4",
+  "script_sha256": "2f85b0105b087baeee3f7749a7307c7849a02d8557243effc60511a5b4a9162c",
+  "csv_sha256": "66cc9d2fff2457571b41d6847ddbae8f4ba99e154117582f19d3cffc97fdbb33",
+  "source_document_sha256": "483e9312e39b855769094655bf5c184b1d0a1fb053d6387f0681c76ea940166e",
+  "summary_sha256": "03ef22ced8ad5599904268bb968ac6895d2626d57e734af9d52667ed4b7b54ed",
+  "actual_controls": 2,
+  "requested_controls": 73,
+  "last_actual_degree": 5.0,
+  "last_actual_leg": "out",
+  "full_control_history_complete": false,
+  "source_stationarity_both_for_plotted_rows": true,
+  "no_uncomputed_tail_drawn": true,
+  "phase_step_convergence_complete": false,
+  "complete_deformed_stability_classification": false,
+  "full_space_convergence_complete": false,
+  "actual_return_pairs": 0,
+  "maximum_same_angle_absolute_differences": {
+    "C_mm": null,
+    "total_J": null,
+    "torque_Nm": null,
+    "maximum_surface_abs": null
+  },
+  "cycle_work": null,
+  "actual_documents": [
+    {
+      "index": 0,
+      "degree": 0.0,
+      "leg": "out",
+      "document": null,
+      "document_sha256": null,
+      "x_sha256": "301749369f61cbd006543aa7e440403b1b3c78a9a61c66153109a1c51342b61c",
+      "node_contract": "analytic_X_equals_A"
+    },
+    {
+      "index": 1,
+      "degree": 5.0,
+      "leg": "out",
+      "document": "points/cycle_001/point_result.json",
+      "document_sha256": "2219e0591f21801f6a0a600ceff9f2267e2f9a18f28e4fd149d5c9a187f3e600",
+      "x_sha256": "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+      "node_contract": "72f2bf2e970419fa34c396fdaeee0d63a15d00dd82ca73321ebc5542bc6dfab3"
+    }
+  ],
+  "figures": {
+    "phase_history_figures/amplitude_vs_orientation.png": {
+      "bytes": 80663,
+      "sha256": "5835abd1a5bdb0f1149da96abc55100dc213a824df3dafd3bb45bb5f338fa6f5"
+    },
+    "phase_history_figures/energies_vs_orientation.png": {
+      "bytes": 75637,
+      "sha256": "6cb7626b95d85ca4e1aca8b95990421a001c9562d4956733dcbb445526ca6905"
+    },
+    "phase_history_figures/torque_and_strains_vs_orientation.png": {
+      "bytes": 137067,
+      "sha256": "5990123bfe8992d0f757e17b27e55bf2e6c88389bcba94283e455584c4997e82"
+    }
+  }
+}
