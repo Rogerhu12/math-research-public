@@ -102,6 +102,20 @@ def save(out,name,model,x,c):
     return info(path)
 
 def generate_clock(curve,c,out,index,kind):
+    if index<len(c.get('restored_clock_sources',[])):
+        import hashlib
+        record=c['restored_clock_sources'][index];path=Path('restored')/record['name']
+        raw=path.read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=record['sha256']:raise ArithmeticError('A retained positive clock source changed')
+        with np.load(path,allow_pickle=False) as z:
+            if str(z['kind'])!=kind:raise ArithmeticError('Wrong retained clock kind')
+            tensor=TensorDensity(z['knots'],z['coefficients'],float(z['offset']))
+            clock=PositiveClock(kind,tensor,z['window'],float(z['amplitude']))
+            world=z['six_source_jets'][0].reshape(-1,3).copy()
+        return ClockedCurve(curve,clock),clock,dict(kind=kind,definition=info(path),
+            global_positive_derivative_lower=clock.global_derivative_lower,
+            coefficient_range=[float(tensor.D.min()),float(tensor.D.max())],
+            restored_source_run=c['restore_run'],source_field_scientific_evaluations_repeated=0),world
     count=c['clock_radial_controls'];q=greville(knots_for(count));n=c['clock_angles'];u=2*np.pi*(np.arange(n)+.317)/n
     qq,uu=np.meshgrid(q,u,indexing='ij');W=curve.evaluate(qq.ravel(),uu.ravel())
     speed=norm(W[2]) if kind=='angular' else norm(np.cross(W[1],W[2]))/norm(W[2])
