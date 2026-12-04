@@ -1,0 +1,15 @@
+{
+  "request_sha256": "aadb865cfe97fbfe585a6f8a3d929b7aefe7273ca52721d99aa47e079f3bc7e3",
+  "peaks": {
+    "status": "complete",
+    "count": 7,
+    "file_sha256": "db62f9f641e3552cf24426d0584ffec00d509cec0af8dfaa74975a49ebbedc6f",
+    "passing_256_to_512": 7
+  },
+  "curves": {
+    "status": "complete",
+    "source_compiler_sha256": "0166145713866940c5e7595177d615e92c6ba43ca46ca49254401bc7ed42d002",
+    "physical_source_integrations": 0,
+    "equilibria": 0
+  }
+}
