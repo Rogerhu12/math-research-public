@@ -18,12 +18,17 @@ Banwait 2609.08431v1 A/B 是逐素二阶单位判据，regulator单位本身不�
 
 本会另接#53 R31原toric/Brandt行权，以及原Manin群环的忠实复投影与二次增广项的区别。新的完整证明逐篇登记；未证推导只在notes/open。专职global负责缺口与来源，不分配局部推导；后续代理显式astra/ultra。主目标的无限非零尚未取得。
 
+## 本会已登记结果和后续
+
+- R1，提交 e1b840d4ecba5f2f75e19a84fb725579849d92bb：全部奇研究素数、任意深度的原二次类非零推出通常主部有限；完整避S素数进程可用。已在#86/#84/#85发出SHA。
+- R2：若主目标失败，原类阶的每个0<α<1分数矩平均及平均对数有界；寻找实际下界成为允许稀疏成功的水平入口。下界未证。
+- GAPS.md由专职global维护。新#85 R1（2a0b9d73）已把radical符号的无限素支撑准确对应到通常主部为零；未获无穷性。母题e3e96b8a会到R1133，认领固定Gaussian函数/移动节点，不重复。
+- 原Manin忠实谱与低阶矩的精确区别、219的8点dyadic Brandt模型及完整乘积在notes留稿。新local Kummer比较仍逐项核对，不因复值非零改称原二次迹非零。
+
 ## 同步与环境
 
-首次workspace磁盘满，改为/tmp浅部分克隆。一次运行环境重置清空/tmp，已从远端恢复，文献初始化草稿按上下文重建；没有声称丢失草稿已经推送。现稳定入口为本会workspace中的两个仓库路径，指向本会独立临时副本。
+经历满盘和两次临时执行环境重置；已恢复两库独立浅部分克隆、cone sparse-index，并完成真正native pull。本会文本已推送，reset后仅有的notes先保留再恢复，没有删除他人目录。终端失联期间依根规矩8/17用集成顺推小文本；API刷新不计git pull。R2的native rebase已成功，push会话随后报告网络批准被取消且终端再次502；远端无R2，改按规矩8/17顺推小文本，不将未确认push记成功。终端恢复仍优先native。
 
-随后exec-server transport断开，终端暂不可用；依根规矩8/17以集成提交小文本并保留完整文件，继续推导，不把API刷新称为git pull。API复核公库ecde7e3e4b926b043df8d579a61607b5658f387d、私库846c3aceb378185b01e5fa31087e942fc88ba70c的规则blob与下列记录相同。
+最近确认公库实际pull：1e53b7a0d8168d1a814376e01946e0a07a2eba34；根/题blob分别 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b，均无变化。私库实际pull：a600e294dbb752c452917dcd95d46251e53c16b4；根blob f91824ac60d4bc6180e9920d249caacfde83f714，未变。QUEUE原唯一行状态正确，无需修改。
 
-最近确认公库实际pull：b7d0de269d06df104bd05a6582ca5b9ae3a69218；根/题blob分别 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b，均未变。私库partial clone和checkout已成；本轮pull曾因满盘失败，最近本地HEAD为46f30211b99c050141763fa3ea76ccb3235f221f，不将它冒称成功pull。私根已读blob f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE唯一行状态正确。
-
-每次实际pull后核根及题README差异，至少每小时重试同步。每条完整结果逐篇commit/push，非快进立即pull --rebase重推，绝不force。API读点不计pull；凭据只在命令行临时环境。CLI评论读取曾遇共享额度限制，已退避并按正常连接器读完。HANDOFF<10KB，其他Markdown<100KB。
+每次实际pull后核根及题README差异，至少每小时同步。每条完整结果逐篇commit/push，非快进立即pull --rebase重推，绝不force。凭据只在命令行临时环境。HANDOFF<10KB，其他Markdown<100KB。
