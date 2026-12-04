@@ -184,3 +184,16 @@ def accepted_bulk_components(a, plan, anchor_sha, model, numeric, structure, tmp
         reused_physical_columns=2970, legacy_extra_rows_and_columns_discarded=15,
         full_legacy_coordinate_identity_inferred=False,
         complete_source_bulk_HVP_required_in_new_border=True)
+
+
+def coordinate_identity(record):
+    """Only immutable inputs and physical arrays identify a resumed frame.
+
+    Recomputed diagnostics such as a condition number or a zero control reading
+    remain in the receipt; their low bits do not create a different task.
+    """
+    names = ('schema', 'frozen_parameter', 'measured_source', 'geometry_contract',
+             'helper_sha256', 'native_canonical_extra_sha256', 'triangular_rows_sha256',
+             'centroid_mm', 'original_geometry_native_columns', 'bulk_columns',
+             'fixed_chart_sha256', 'complete_raw_labels_deg')
+    return {name: record[name] for name in names}

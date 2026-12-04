@@ -18,7 +18,7 @@
         "--plan",
         "parameters/amplitude_H060_canonical_F5_explicit_frame_first_point_4f20805d.json",
         "--plan-sha",
-        "49b33830a3920d9163103a3c79d6d495a297554a0d485d3a013f554bf7374fa6",
+        "7a89953b34200aeba584816ce0e37f32ba4d8555fa9cc5ea23a1481083fd4a5c",
         "--minutes",
         "270",
         "--max-steps",

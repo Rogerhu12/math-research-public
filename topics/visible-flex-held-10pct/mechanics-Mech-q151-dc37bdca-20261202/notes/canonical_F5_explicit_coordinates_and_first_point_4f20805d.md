@@ -32,3 +32,5 @@
 通过本会话现有 GitHub Actions 工作流提交 parameters/extension_jobs_canonical_F5_explicit_frame_first_4f20805d.json。物理源由签名参数和已提交 manifest 定位；新增大数组仅存在 Actions artifact，JSON 记录生成脚本、参数、父来源和哈希。实际 run 号由工作流回件补入，不使用虚构的将来 producer。
 
 终端在 2026-12-04 02:48 UTC 的实际探测仍返回 HTTP 502，故按根 README 的普通 UTF-8 小文本后备方式保存此次源码；没有二进制编码、分片上传或借用他人会话。两仓实际 partial clone 和 pull 已由本会话 read-only job 144773836327 完成，公仓 02:39:10 UTC、私仓 02:45:31 UTC，根规则 blob 均未变。
+
+恢复身份只包括冻结参数、物理数组和原始源身份。条件数、重新读得的近零控制量以及被弃用旧额外方向的数值布局仍完整记录，但不以它们的舍入末位人为划分新任务。实际源梯度、几何与 HVP 门槛没有改变。

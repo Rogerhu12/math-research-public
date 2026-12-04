@@ -98,8 +98,15 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
                 coordinate_frame['native_canonical_extra_sha256'] ==
                     [radial.digest(v) for v in model.parent.basis.extra],
                 'Different explicit frame before its physical source traversal')
-    identity = dict(origin=origin, geometry_receipt=geometry_receipt,
-        explicit_coordinate_frame=coordinate_frame,
+    source_origin = origin
+    if coordinate_frame is not None:
+        source_origin = dict(origin)
+        keep = ('producer', 'manifest_sha256', 'document_sha256', 'identity',
+                'square_matrix_sha256', 'recovered_source_blocks', 'reused_physical_columns')
+        source_origin['metric'] = {k: origin['metric'][k] for k in keep}
+    identity = dict(origin=source_origin, geometry_receipt=geometry_receipt,
+        explicit_coordinate_frame=(explicit_frame.coordinate_identity(coordinate_frame)
+                                   if coordinate_frame is not None else None),
         script_sha256=radial.sha(Path(__file__)), rule=rule.meta,
         natural_components_sha256=[radial.digest(accepted_m), radial.digest(accepted_b)],
         canonical_extras_sha256=[radial.digest(v) for v in model.basis.extra],
@@ -220,6 +227,8 @@ def source_components(a, model, accepted_m, accepted_b, rule, origin,
         maximum_block_HVP_relative=worst, complete_source_bulk_HVP_relative=replay,
         border_archive=str(previous.relative_to(a.out)), border_archive_sha256=radial.sha(previous),
         physical_natural_reference_constructed=True, deformed_stability_assessed=False,
+        explicit_frame_diagnostics=coordinate_frame,
+        accepted_input_restoration_diagnostics=origin.get('metric'),
         current_explicit_coordinate_checks=coordinates if coordinate_frame is not None else None,
         current_normalized_source_columns_pass=bool(coordinate_frame is None or
             coordinates['verified_blocks'] == 328))

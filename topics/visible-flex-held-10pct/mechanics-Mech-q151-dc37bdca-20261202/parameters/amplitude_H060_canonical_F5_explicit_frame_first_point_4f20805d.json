@@ -22,9 +22,9 @@
     "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
     "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
     "amplitude_actual_canonical_F5_geometry_4f20805d.py": "1850415bb84364c5b22cea342ca45e916e6d0f346b6dc1bfb2cc3db40d89c5ad",
-    "amplitude_canonical_natural_border_4f20805d.py": "99d44125bbd58d43624f8b9ed2648d72dd3e3416809c8deeb33ae066336ed6e8",
+    "amplitude_canonical_natural_border_4f20805d.py": "bce79db867492334e814bdac87377de26077152de2f3b27c064a1ad773c0b9cb",
     "amplitude_canonical_native_replay_4f20805d.py": "3b3be6076b33ef481d985da8aa338e0f2fb723e20941e0bb0eafba86ed42943e",
-    "amplitude_canonical_explicit_frame_4f20805d.py": "ce32b2c196ad66ea1dd2b4c6b9769b935d93a2a4bf82586dbf20a73313067c59"
+    "amplitude_canonical_explicit_frame_4f20805d.py": "43e5dc968689f44caa49042a439f1659077017d4a58304958be9135dd1ee4550"
   },
   "qualified_geometry": {
     "producer": "47213375578/1/H060-actual-one-F5-to-fixed-canonical-material-F5-geometry/15788089671/034e3d08e62878ca884bb89e8f8ddb9135c38bdfbba02c04654136831b9550c4",
