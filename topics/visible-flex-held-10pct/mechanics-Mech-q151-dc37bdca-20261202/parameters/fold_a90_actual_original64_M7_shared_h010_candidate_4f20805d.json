@@ -1,0 +1,12 @@
+{
+  "center_plan": "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_4f20805d.json",
+  "center_plan_sha256": "be0a63c6722700ce3cd691679a4d90e2cddec256938c27b532bf789f8753589f",
+  "h_mm": 0.01,
+  "source_sha256": {
+    "scripts/fold_common_h005_actual_K65_M5_to_M7_4f20805d.py": "5e4c7f44cd9355f39f83d327767e64ae2a8c2fcc9ef43a61d8f40b5e5b71e501",
+    "scripts/fold_original64_actual_M7_center_inputs_4f20805d.py": "02f8250ce1e27d85dea5b902777b096786db7d49b7554979b27174c3a774b7a4",
+    "scripts/fold_K65_angular_deformed_border_4f20805d.py": "615afec2250a25612461b218d5375d51fc5d75b0ecbeaaed4af5542641e9d680",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99"
+  }
+}
