@@ -1,0 +1,61 @@
+{
+  "model_plan": "parameters/fold_source_center_4f20805d.json",
+  "model_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "actual_pair": {
+    "producer": "47228614340/1/escape-a90-original64-h005-actual-K65-to-K81-stored-reference/15790725962/9e414fe26a1f54845a9a640ba71e95178b3da1286b680f97df58a85305b872f0",
+    "source_sha": "62c74df5680e84d51814adb2c8e6bcad26ece337",
+    "entry_sha256": "91eb6d4b0982ee2aa586c8787d248566c5601b1557dadb4016cbe794db9bc2e4",
+    "report": "wall_results.json",
+    "report_sha256": "2d3530d40dbe7d3d985bc244baaf7418ae7fb9d2a91dbbdacb2fc7c979048255",
+    "states": {
+      "saddle": {
+        "field": "points/saddle/G5/states/e45e60da30d8ca404bfd390e77dd9739f9e090a079d20a66ea1d65863f8102e2.npz",
+        "npz_sha256": "e45e60da30d8ca404bfd390e77dd9739f9e090a079d20a66ea1d65863f8102e2",
+        "x_sha256": "7390122366402ca01d5b5c810bbda9b68f7b56120b3da03f27a4248cdf6f4b85",
+        "progress": "points/saddle/G5/progress.json",
+        "progress_sha256": "a42ec2bb3e8a247e64df30879c3c6928c680a7f8125198a590ba04725e7d9a32",
+        "index": "points/saddle/G5/states/blocks/full_section/index.json",
+        "index_sha256": "15ab997b4a95bb21600974818126cd5e4b2f238232685c9da931134e25be971f"
+      },
+      "minimum": {
+        "field": "points/minimum/G5/states/4e6c856f4497831280259aa545f52d4deb797c427a70eadb0d75592a3488a5a6.npz",
+        "npz_sha256": "4e6c856f4497831280259aa545f52d4deb797c427a70eadb0d75592a3488a5a6",
+        "x_sha256": "01bb564381d6ca6303c5950f541220745baa46f24f82171c66a976d1f282a0cd",
+        "progress": "points/minimum/G5/progress.json",
+        "progress_sha256": "5dcf31315285d3b30bb4953183a042cfb03ab553d042b8611aec24adddebb34b",
+        "index": "points/minimum/G5/states/blocks/full_section/index.json",
+        "index_sha256": "74e57baaea4360c4cd03dd21563a6b2bdf3696f2f04d7e1743362ca20f6185db"
+      }
+    },
+    "manifest_git_blob_sha1": "7d0c830a51d1e02de64e913a54b3e17ee4b6f3f4",
+    "manifest_bytes": 198646
+  },
+  "existing_H0": {
+    "producer": "47180386168/1/escape-a90-original64-actual-h010-K65-to-K81/15782467046/c6e15b98f79e6ff17956c104665b14e9324b31e25e6d1d1be206ec55e0b71c92",
+    "source_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "entry_sha256": "494490eeaf8c7494a3e17f3451b9a6e47cdf06225a8bbda4762c371665192fdc",
+    "manifest_sha256": "917767829f9019a6582983103f03001fb48383994c8fdcd1ec7dcbaa8ed5b0db",
+    "identity": "b3172dd6253d6be1c74bf5da06e99e6ea582a62ac791d942bcf8583a3a7289a4",
+    "matrix_sha256": "63eb4fcbe50b03d500c3319071ceb4a1c9e642c12a3c8b5df16b59c50133bb66",
+    "spatial_output": "K81_natural_reference.json",
+    "spatial_output_sha256": "b06bf21c72296e9db814313385f602706f8ca745f76acb29f0faebdce066b64a",
+    "index_sha256": "99b5720cd6ce7138abb92c12c313c374a2bd219f3b5da7b1c78140c475e5536a"
+  },
+  "operators": {
+    "scripts/fold_true_common_wall_root_inputs_4f20805d.py": "5e3cdf1689236d9555ba342814a9cc3006a9c7e793400a36a77dc9006e06660e",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_a90_ring_pair_existing_arrays_4f20805d.py": "7b665d27288094d08445f6e066b0af8e808b30a00b77592909be1236e84ed7b0",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/free_shell_source_angular_half_4f20805d.py": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5"
+  },
+  "h_mm": 0.005,
+  "K": 81,
+  "degree": 90,
+  "scope": "At 0.005 mm read only the additional 128 odd angles on both measured original-64-ring K81/M5 fields. Reuse their measured G5 even gradients and stored K81 native reference, then report each full first variation, physical peak and the difference of the two energies."
+}

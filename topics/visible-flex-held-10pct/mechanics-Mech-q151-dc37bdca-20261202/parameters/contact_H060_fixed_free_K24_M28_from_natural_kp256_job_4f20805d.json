@@ -1,0 +1,24 @@
+{
+  "name": "contact-H060-fixed-K24-M28-kp256-natural-through-out35",
+  "script": "contact_source_path_from_actual_penalty_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--path-plan",
+    "{task}/parameters/contact_H060_fixed_free_K24_M28_from_natural_kp256_4f20805d.json",
+    "--path-plan-sha256",
+    "fbb411e5597b4949f19f96c0aedfcd6425ab95ea1f9a7d91d3af0755da7b16f1",
+    "--through-index",
+    "7",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

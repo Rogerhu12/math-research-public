@@ -118,6 +118,8 @@ RECEIPTS = (
      ('batch64_fixed_material_geometry_and_state_transfer', 'batch64_actual_one_F5_qualified_first_point_next', 'batch64_actual_full_cycle_successor_preparation', 'batch64_registered_single_request')),
     ('extension_progress71_measured_shell_spectra_and_common_h005_barrier_4f20805d.json', '230e7a7de4f9d9d905a39ba587cd97f3fa313263bc045418e8c989ba6f856803',
      ('batch65_true_held_fine_penalty_and_returning_K20', 'batch65_true_highest_controlled_spectra_in_three_F15_fields', 'batch65_true_fixed_h005_K65_to_K81_and_other_source_axes', 'batch65_signed_sources_and_registered_requests')),
+    ('extension_progress72_measured_contact_axes_fold_and_path_segments_4f20805d.json', '54b862fbdb16d455e7facbb33593765914528f598c2a466e886c5ee8bcf1acc7',
+     ('batch66_measured_penalty_pad_radial_and_synchronous_responses', 'batch66_measured_90_original64_M7_fold_and_successor', 'batch66_measured_positive_amplitudes_and_three_membrane_peaks', 'batch66_first_phase_diagnostic_and_near_zero_resolution', 'batch66_nine_registered_requests')),
 )
 
 
