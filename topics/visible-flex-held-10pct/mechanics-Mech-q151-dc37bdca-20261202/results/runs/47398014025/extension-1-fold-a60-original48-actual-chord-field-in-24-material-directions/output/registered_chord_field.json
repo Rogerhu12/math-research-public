@@ -1,0 +1,99 @@
+{
+  "parent": {
+    "producer": "47283505948/1/fold-a60-K65-M9-actual-single-chord-fixed-h-C-G3-G5/15816911357/c22bba7fd9b9b5100eecd1968922cdf3de88fdca4527b046078feedf30297f3d",
+    "job_id": 144874575995,
+    "archive_bytes": 1076576,
+    "source_revision": "c20e2750b4680fd639f66c25c42c95d979553f14",
+    "manifest_sha256": "e0420d0be72ab43829bc553575f9f0a04bb7676c39385252df03d044a09b8bf0",
+    "entry_sha256": "c3d20c0b835df8f5b9cd2dc3d1139c69220a0fc2ad9dcddf28cdb27ba637927e"
+  },
+  "state": {
+    "x_sha256": "8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d",
+    "member": "states/8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d-82d42c8b52f3b8c6-b274d69d76ae.npz",
+    "npz_sha256": "6c3c05153f67f63403ae8e934e7d919f2a2521cbfb1b9f088682af6297db4eee",
+    "accepted_steps": 4,
+    "chord_coordinate": 0.16821778205495375
+  },
+  "retained_coordinate_witness": {
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_grid_raw_equal": true,
+    "different_native_arrays": [],
+    "native_four_point_rule": {
+      "q_max_abs": 2.220446049250313e-16,
+      "w_max_abs": 7.632783294297951e-17,
+      "side_equal": true,
+      "angular_max_abs": 0.0
+    },
+    "reference_three_actions_relative": 0.0,
+    "ring_error_mm": 0.0,
+    "control_rows_relative": 0.0,
+    "gauge_rows_relative": 0.0,
+    "actual_control_error_mm": 8.881784197001252e-16,
+    "pose_inf": 2.2648549702353193e-14
+  },
+  "physical_coordinates_sha256": "928435d76e41dec9f0d9d17418af8dae947e56776383dceaf467464907cb0f26",
+  "saved_physical_coordinates_sha256": "928435d76e41dec9f0d9d17418af8dae947e56776383dceaf467464907cb0f26",
+  "same_physical_coordinate_bytes": true,
+  "six_jet_relative": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "old_section_reference_h_mm": 0.028,
+  "native_added_border_HVP_relative": [
+    1.1557875945903556e-15,
+    1.6272136138209616e-15,
+    2.6452179080085226e-15
+  ],
+  "raw_chord_norm": 0.703445970847181,
+  "added_direction": {
+    "direct_native_curvature": 0.003062010514780467,
+    "border_native_curvature": 0.003062010514875091,
+    "metric_observed_error": 1.2304567089771634e-13,
+    "retained_leakage_squared": 2.3205444166664122e-23,
+    "new_coordinate_identified": true,
+    "normalized_curvature": 1.0000000000003613,
+    "normalized_gauge_inf": 1.3689599518942782e-12,
+    "normalized_control_inf": 8.258845802016174e-15,
+    "physical_C_S_variation": [
+      2.225444097548065e-15,
+      8.258845802016174e-15
+    ],
+    "signed_original_gauge_inf": 2.2648549702353193e-14,
+    "new_last_coordinate": 18.07160232516123,
+    "finite_orthogonality_old_work_bound": 1.2161048774850757e-19,
+    "orthogonality_inf": 7.440987280756901e-11
+  },
+  "retained_3720_native_reference_reused": true,
+  "original_source_rules": {
+    "3": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    },
+    "5": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    }
+  },
+  "signed_actual_gradient_replay": {
+    "G3": {
+      "projected_inf": 1.5689727990383764e-09,
+      "force_N": 3.4790953135176705e-05
+    },
+    "G5": {
+      "projected_inf": 1.5608558516777053e-09,
+      "force_N": 3.479095288336262e-05
+    }
+  },
+  "original_deformed_block_reused": false
+}

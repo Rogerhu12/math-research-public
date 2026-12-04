@@ -1,0 +1,4 @@
+{
+  "reason": "Actual single-chord state did not transfer at the original six-jet tolerance",
+  "exception": "ValueError"
+}
