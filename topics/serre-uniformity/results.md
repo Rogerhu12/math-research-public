@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1886：实际MW联合分点域与全p>37四次域判据**：[R1886](results/R1886-actual-Mordell-Weil-Kummer-fields-quartic-test-and-Cartan-field-recovery.md)：真实图同源拉回由Abel同调证几何连通，HIT产生两独立原E点，联合p分点域仅p²。已刊全GL₂/N/指数三分类给满像当且仅当所有quartic两点联合满p⁴，缺额quartic域交恰原K；同一Q quartic也给三/四次域上的真两扭点。原双切非重合接触无限阶，指定连接类仍未非零。
+
 - **R1885：共同Q三fold的类数多重极化与唯一Q双切**：[R1885](results/R1885-common-rational-threefold-class-number-quartics-and-unique-bitangent.md)：从原Θ图及必要时2图构造同一X/Q；负属/偶型给h(−4p)/4、h(−p)/2、h(−8p)/4−O(1)个几何不同主极化。真实椭圆度与短方向平面证明不可分解及区分类；真模2正规C₃排超椭圆并固定唯一奇theta，给Q平面quartic、唯一Q双切与次数≤12共同双切域。二次Torelli扭可变，无绝对p界。
 
 - **R1884：共同图曲面的全部Q形式类型与原始极化**：[R1884](results/R1884-rational-forms-of-common-graph-surface-and-dihedral-polarizations.md)：真Hom(E,A)=Z²给有限整τ，分类为两共轭二扭的乘积或End_Q^0=Q的简单二面体型。控制原符号域K的类域构造实现Gaussian/Eisenstein型，分别恰p≡3 mod4、p≡2 mod3；原始有理极化类型(1,p²)、(1,3p²)。小几何RM判别式不能经换Q形式变成Q上实乘法。
