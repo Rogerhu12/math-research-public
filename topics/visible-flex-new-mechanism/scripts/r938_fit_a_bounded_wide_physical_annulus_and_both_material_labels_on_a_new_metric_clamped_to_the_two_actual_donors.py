@@ -115,7 +115,7 @@ def main():
                 v,report,cert=clock_fit(small[1],F,v0)
                 info,_,_=read(small,p,labels,v,r)
                 cost=merit(info,r,np.array(o['bounded_selection_weight']))
-                row=dict(index=j,spec=spec,inward=width,metric=report,certificate=cert,field=info,score=cost)
+                row=dict(index=j,spec=spec,inward=width,initial_programs=profile.initial_lp,metric=report,certificate=cert,field=info,score=cost)
                 d['recipes'].append(row);save()
                 if cert['passed'] and (best is None or cost<best[0]):best=(cost,j,width,v.copy(),p.copy())
             del small
@@ -171,7 +171,7 @@ def main():
         allf=np.concatenate(fields,axis=1);bud=budget.Budget(allf,None,hardpoints,H/5);d['diameter']=bud.identity()
         d['balls']=[dict(radius=rv,ordered=bud.balls(rv)[0]) for rv in (bud.r,r,.30049,.29)]
         d['hard_bound']=dict(lower_floor=.24,lower_width=.047,maximum_upper_smoothing=spec[2]+spec[3],
-                            minimum_possible_radius=float(min(.24,np.sqrt(spec[1]**2-H**2))-(3/16)*(spec[2]+spec[3])),
+                            minimum_possible_radius=float(.1*(min(.24,np.sqrt(spec[1]**2-H**2))-(3/16)*(spec[2]+spec[3]))),
                             assumes_absolute_height_at_most=H,maximum_possible_origin_radius=spec[0])
         for j,m in enumerate(o['bounded_final_material']):
             ts,u=material(m);site=new.Material(space,chart,lab,ts,u,None)
