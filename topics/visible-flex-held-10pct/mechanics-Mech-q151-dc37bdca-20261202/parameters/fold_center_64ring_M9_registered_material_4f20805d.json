@@ -1,0 +1,101 @@
+{
+  "fold_plan": "parameters/fold_source_center_4f20805d.json",
+  "fold_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "K": 65,
+  "M": 9,
+  "angle_deg": 90,
+  "independent_phase_labels": [
+    5,
+    10,
+    20,
+    25,
+    35,
+    40,
+    50,
+    55,
+    65,
+    70,
+    80,
+    85,
+    95,
+    100,
+    110,
+    115,
+    125,
+    130,
+    140,
+    145,
+    155,
+    160,
+    170,
+    175
+  ],
+  "center": {
+    "producer": "47288469971/1/fold-a90-original64-K65-actual-near-full-M7-to-M9-resume-G3/15826910073/9cca274aa4f54812fa526161d454686f5d2ecd5d9fc408032a92f1cfee9d7f67",
+    "source_sha": "b202f59832a9ed342999f79504f57e466426099b",
+    "entry_sha256": "7400a206b44e214adace65a70cb319de9ef47ad1bc4559439be75ea396eea164",
+    "manifest_git_blob_sha1": "1b4c70dbbcb9bb3fbbfac5e6a0fbcb5bf7d7d747",
+    "manifest_bytes": 218097,
+    "contract": "104735a3af548c7b73c810a5367360d47a2e3a783bc70fb949ca8fbb5a56557c",
+    "x_sha256": "60f2b4e768117c00d4795c25ad63db31733af0796d4b2367b0193202486da618",
+    "h_mm": 0.007471574548569957,
+    "C_mm": 8.450346190346902,
+    "rule_pair_sha256": "fbf423686311d6f76014ab59b063f64cd828e030bb22b3acf05b869ac2cbe460"
+  },
+  "levels": {
+    "G3": {
+      "progress": "G3/progress.json",
+      "progress_sha256": "de5da70cce0d611f3904ccc20a9cfdd5a521f855cec334ce7a0a4fa4eadda68c",
+      "field": "G3/states/ac9ab1a27747aa862b8598fdd2b6fb4cf5530a936b770aee70fba543f0c77687.npz",
+      "field_sha256": "ac9ab1a27747aa862b8598fdd2b6fb4cf5530a936b770aee70fba543f0c77687",
+      "index": "G3/states/blocks/full_section/index.json",
+      "index_sha256": "14aeaa0946df146255b9ffa64f1a8818c0aa1a97ec6b8589394afacc333f905c",
+      "source_contract": "779b7faa756cdd6e90e4e5d044bcb1611593486905ffb6b1e766b0a81773be3b"
+    },
+    "G5": {
+      "progress": "G5/progress.json",
+      "progress_sha256": "7a3f48b8cb3e2bdf04691f8d69cab69f9868aed0d789cbb9bb1fa35bce672a16",
+      "field": "G5/states/fb25bdc73de82be4a665ca50261bd2fd2f7f3973f87498fb8af965872350618b.npz",
+      "field_sha256": "fb25bdc73de82be4a665ca50261bd2fd2f7f3973f87498fb8af965872350618b",
+      "index": "G5/states/blocks/full_section/index.json",
+      "index_sha256": "ccda273686d172f970993b94613fb20f503574da25c68f189a1d7f782118531b",
+      "source_contract": "3874538350e1ca9180103b18c33fce74c6ac85bcab42902e66282ea97aed66d7"
+    }
+  },
+  "natural": {
+    "identity": "b30a984110ad53a7017f1c2aae4df6bb0f5b5a0508e821ea2ea8900a91330e79",
+    "transfer_sha256": "cd556cbc814d721bc0157a2f8e98abcede5254df036bd2edce2b91cfe2472c49",
+    "index_sha256": "cd9add4f2a8656b1f3633c11183c79ea0785ffcc2d7abf349072349373f6d51f",
+    "matrix_sha256": "0fdce8a0f9db27fb5a78e1742c69a6e5fbfabfd80e9b415e549c21bae56f8a46"
+  },
+  "material_coordinates": {
+    "producer": "47303600032/1/fold-a90-h005-K65-M7-embedded-M9-both-fields-all-F5-material-work/15826002714/a0f18930c4ddef1cc83feb884b9a994491af91000b01dc97d9121c99c51913e6",
+    "manifest_sha256": "8da8dae321cef64b1e2ac6789a34d09469092a2c3a07c82d68481d0743a8f1f5",
+    "members": {
+      "phase_chart.json": "8a7110794d6d040b5bf42102a449df89ede33da6524a6b5e86d8421edd053ace",
+      "phase_natural_coordinates.npz": "65c48b03ab85b5a0fb5ce32feac4b082faa718bf34e53cb2cac70d4eae3cc975"
+    }
+  },
+  "operators": {
+    "scripts/fold_a90_original64_actual_M7_to_M9_center_4f20805d.py": "7400a206b44e214adace65a70cb319de9ef47ad1bc4559439be75ea396eea164",
+    "scripts/fold_a60_original48_actual_M7_to_M9_center_4f20805d.py": "40941c095db9dba3118702dfa4dcf34aba8bd45b95328ba591ab5487bc110f3b",
+    "scripts/fold_original48_M7_to_M9_deformed_border_4f20805d.py": "86c44e557ae1cd08ca20b46f7a0605d73bb5a6f75ac14fdc3d11091cc31b413a",
+    "scripts/fold_original64_actual_M7_center_inputs_4f20805d.py": "02f8250ce1e27d85dea5b902777b096786db7d49b7554979b27174c3a774b7a4",
+    "scripts/fold_actual_wall_angular_first_variation_4f20805d.py": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7",
+    "scripts/fold_actual_64ring_M7_wall_phase_inputs_4f20805d.py": "98d8634a3f70ff2a9a8c42ef3cd5a65f7adab3fca0b0eebac7fb308922d81f49",
+    "scripts/fold_K65_source_M5_to_M7_center_4f20805d.py": "d3d74a2e2571cfe147ab89199ba163741ea2aa07bf315f0539217e718d4106bd",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_measured_24_material_space_4f20805d.py": "a20bf6b339c99a0a7be893a084d069d00400983869615482bce7dab433ffdfeb",
+    "scripts/fold_true_material_phase_directions_4f20805d.py": "16e85148bbc79088562b46e8cd8774edd6232530279125d79c9387aa94150e48",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/amplitude_angular_M9_reference_border_4f20805d.py": "9fb83097542959a153ac8daf192e8788701b0f4e6eba10c4ca2137126869f6d9",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/fold_source_derivatives_4f20805d.py": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a",
+    "scripts/fold_center_64ring_material_parents_4f20805d.py": "cd33419fe9159d9ea5687f11284a2810c6e2a2807f401a2a0c3dfca288d9e633",
+    "scripts/fold_center_64ring_material_border_4f20805d.py": "19caafa1867b5db78e348a3e1b64d4f6e20e4df2f200a15d6cf1775924a2a34f",
+    "scripts/fold_center_64ring_material_4f20805d.py": "504b61c463cdb8d949e86e3458893c979f54dd89f79d3b3951922d403e1d1138"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a90-original64-actual-M9-center-in-registered-material-space",
+      "script": "fold_center_64ring_material_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_center_64ring_M9_registered_material_4f20805d.json",
+        "--request-sha",
+        "97deaef81502e6efb9da1dba47fa3415cd0b77b6568f42278f4efa84cde22d4c",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}
