@@ -109,7 +109,13 @@ def main():
             score=objective(val,sc)
             systems=[body.active(g,*lay[i][:2],hard,R,b,lam,shape,o) for i,g in enumerate(gn)]
             paths,pathread=arc.path_rows(Y,shape,o['through_length'],o);systems.append(paths)
-            dx,dl,diag=joint.direction(Y,shape,reg,cz,ref,systems,xwork,uwork,o)
+            schedule=o['joint_priorities'][it]
+            changed=dict(o,joint_metric_weight=schedule[0],total_area_weight=schedule[1],family_weights=list(o['family_weights']))
+            for key in (3,4):changed['family_weights'][key]*=schedule[2]
+            for key in (9,10):changed['family_weights'][key]*=schedule[3]
+            changed['family_weights'][14]*=schedule[4]
+            dx,dl,diag=joint.direction(Y,shape,reg,cz,ref,systems,xwork,uwork,changed)
+            diag['priority']=schedule
             diag['physical_paths']=pathread
             row=dict(stage=it,solve=diag,direction=dump('coupled-Cartesian-and-label-proposal-%d.json'%it,dict(shape=dx.tolist(),labels=dl.tolist())),
                 trials=[],accepted=0);doc['stages'].append(row);save()
@@ -142,7 +148,7 @@ def main():
                     val,gm,gn,rr=z,ag,an,ar
                     row['accepted']=factor;accepted=True;break
             state()
-            if not accepted:break
+            if not accepted:continue
         if np.any(cshape):
             doc['area_checks'].append(dict(tag='new_joint_physical_graph',**capacity.bounds(Y,metric,pr,F(o['area_epsilon']),o['directed_area'])));save()
         doc['held']=[]
