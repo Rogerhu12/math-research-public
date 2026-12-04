@@ -29,6 +29,17 @@ def restore(z,graph_state,original,hard):
     return g
 
 
+def principal_site(W,p,x,u,B):
+    I,form,normal,area,_,_,k,_=parent.cart.geometry(W,p[:,None],B)
+    branch,i,j=np.unravel_index(np.argmax(abs(k)),k.shape)
+    G=fit.matrix(I)[i,j];II=fit.matrix(form)[i,j];inv=np.linalg.inv(np.linalg.cholesky(G))
+    ev,vec=np.linalg.eigh(inv@II@inv.T);a,b=inv.T@vec[:,branch]
+    parts=[float(a*a*II[0,0]),float(2*a*b*II[0,1]),float(b*b*II[1,1])]
+    return dict(physical_parameter=[float(x[i]),float(u[j])],physical_frame_radial_angular=[float(a),float(b/p[i])],
+                true_signed_curvature=float(ev[branch]),terms_ss_su_uu=parts,area=float(area[i,j]),
+                log_radius=float(np.log(np.linalg.norm(W[0,i,j,:2]))))
+
+
 def main():
     ap=argparse.ArgumentParser()
     for key in ('config','input','out'):ap.add_argument('--'+key,type=Path,required=True)
@@ -81,7 +92,7 @@ def main():
             if np.max(gaps)>3e-8 or pd>2e-11:raise ValueError('Cannot reproduce a stored physical annulus')
             v=fit.roots.read(snap['X'],rad[0],rad[1],g.lam,g.radius,op['root_eps'])
             doc['initial_root_reads'].append(dict(file=cfg['chart'][name],physical_six_replay=gaps,reference_replay=pd,
-                stats=fit.root_summary(v),field=write('saved-eliminated-radius-%d.npz'%j,x=x,u=u,
+                stats=fit.root_summary(v),peak_geometry=principal_site(W,rad[0],x,u,B),field=write('saved-eliminated-radius-%d.npz'%j,x=x,u=u,
                  **{k:v[k] for k in ('root_horizontal','root_gradient_sh_physical','root_gap','simple','window_lower',
                     'window_upper','center_ball_incompatible','eliminated_metric','local_best_metric')})))
             save()
@@ -125,7 +136,7 @@ def main():
         for j in range(2):
             result,x,u,W=parent.snap(g,axes,C,hard,B,op,j)
             rad=axes.at(x)[1];rr=fit.roots.read(W,rad[0],rad[1],g.lam,g.radius,op['root_eps'])
-            result.update(eliminated_radius=fit.root_summary(rr),file=write('held-certified-collar-%d.npz'%j,x=x,u=u,X=W,
+            result.update(eliminated_radius=fit.root_summary(rr),peak_geometry=principal_site(W,rad[0],x,u,B),file=write('held-certified-collar-%d.npz'%j,x=x,u=u,X=W,
                 p=rad[0],p_s=rad[1],root=rr['root_horizontal'],simple=rr['simple'],root_slope=rr['root_gradient_sh_physical']))
             doc['held'].append(result);save()
         doc.update(status='complete',scope='Rowwise directed controls and the original full hard-rim proof certify an embedded cylindrical annulus. The two independent samples compare its Cartesian curvature, common fixed metric, ordered phase, both reflected normal balls and normalized mirror frames. The eliminated-radius slope is read only at simple roots.');save()
