@@ -1,0 +1,23 @@
+# An actual twist lengthens the paths through two wide annuli, and tracing the angular bend identifies the source at the lower rim
+
+**Observed on two independent layouts.** Run 47432191994, job 145388065464, released the two interior vertical mirrors of both registered wide surfaces while preserving their original hard cuts and metrics. The central sections rotate by up to .3420 and .3278 radians. Comparing the finished maps to the same maps with just this rotation set to zero gives point movements .4200 and .4060. Both measured diameters remain below 2.98. The longer inter-rim paths still fall below their required values, and the full principal curvature and the rolling balls both fail.
+
+| Larger independent layout | First body | Second body |
+|---|---:|---:|
+| Required radial length | 1.55 | 1.37 |
+| Previous and new nine-point upper chains | 1.165209 → 1.337409 | 1.083699 → 1.205809 |
+| Actual finite diameter | 2.944649 | 2.973049 |
+| Peak principal curvature on the smaller and larger layouts | 5.61656, 9.97931 | 6.90764, 11.60941 |
+| Parallel normal curvature at the larger layout's peak | −6.31278 | −6.67210 |
+| Two ordered-ball penetrations at the measured $D/10$ | .04062, .02336 | .06160, .02876 |
+| Relative metric error at the original labels | 3.16156 | 2.79265 |
+| Measured best tolerance after uniform leaf arclength and endpoint phase, with $g$ fixed | 2.83461 | 2.37947 |
+| Lower bound from variation of transverse speed across a sampled leaf, with free radial lapse | .66744 | .68798 |
+
+The preceding maps were reconstructed directly from the retained endpoint terms and the 91 archived coefficients. Across 77 stored nodes the maximum discrepancy in any spatial two-jet field was below $3.2\times10^{-15}$. Resolving the angular normal curvature at the two preceding large-layout peaks into its lower and upper endpoint position, tangent and acceleration contributions and its free correction identifies the lower-end acceleration term alone as −14.59893 and −13.75303. The sum of all seven terms recovers −15.31555 and −14.48761. These are geometric values from the actual finite Cartesian position. The global quintic prolongation of the lower acceleration causes most of the transverse peak on these maps.
+
+Each new map used a positive discrete angular convolution in the rotating horizontal frame, radial and vertical spatial corrections, and a physical rotation depending on the leaf. The convolution has positive total mass one at every azimuth. Three smoothing widths were available. There were six finite seed shapes per donor followed by six new LP directions and 24 new trial amplitudes per donor. All twelve LP directions were accepted at positive amplitudes. Both independent grids registered zero six-field boundary discrepancy at their floating-point outputs. The full-circle phase read uses positive trapezoidal arclength and the intersection of the two normalized spectral constraints, followed by the numerical endpoint phase integral. Its tolerance and the lower bound in the last table row are finite readings. The latter holds for a fixed choice of physical leaves and the measured values at the indicated labels. It motivates changing the transverse speed of the spatial leaves themselves.
+
+**Proved for the preceding maps on their fixed registered references.** The stored path lengths on the preceding bodies, obtained by directed short-chord comparison at $H/5$, were bounded above by 1.165208780086 and 1.083698710867. The fixed-reference relative metric error is therefore greater than .43487554 and .37428584, respectively, if the reach requirement is met. The two exclusions at tolerance $10^{-6}$ hold for per-point neighborhoods of $294310877/12884901888$ and $147119843/8589934592$, with the original two boundary labels and the required radius retained.
+
+The science entry took 11.037659104 seconds. Configuration and summary SHA-256 are `44f824c4a5a5f0f139fb5e03c19a98af86ff01d5b72f22335f97052c2b175f00` and `d6706c3772019995817c88a8d7309d946a65c92bf34d74b4a2447a1c0baf055d`. Artifact 15893244464 has 3,314,562 bytes, ZIP SHA-256 `4b7c5a68ed03ae5c8b1d0d6d4dd0b991835a9b03851f4e8ee8a1873208853ffb`. The two larger-layout six-field archives have SHA-256 `c0324e922b3ef6fd6d5411a740633aed2c57c4eb027c378c50e9b99365af2752` and `429b51d4112118367226f69d1ec2f921d52e9acd07618cd52c49b2ab05b3dcd5`. [Official run](https://github.com/Rogerhu12/math-research-public/actions/runs/47432191994) · [Official job](https://github.com/Rogerhu12/math-research-public/actions/runs/47432191994/job/145388065464) · [Complete archive](https://github.com/Rogerhu12/math-research-public/actions/runs/47432191994/artifacts/15893244464)
