@@ -94,3 +94,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ### 2026-12-04 13:39 UTC：在已付款的完整小口几何上求空间速度
 
 根级新增工作流 `.github/workflows/visible-r938-physical-angular-velocity-on-saved-support-20261204.yml` 服务于本课题，配置在本目录 `computations/physical-angular-velocity-on-saved-support-20261204.json`。只恢复 47338521844 的工作/独立完整六迹，另恢复既有真 native 状态和真 core 参数；不重算旧高度世界、旧材料速度 LP 或旧肩 PDE。新的未知量是在世界坐标写出的三分量速度，先用精确恒等式计算其切向投影的完整 Lie 应变，再以 255 个紧端点空间模态和三个 core 内禀 Killing 系数求解。活动方向行交换使用 highs-ipm，每步保存算子、系数和完整行残差；独立旧空间站上读取新的真实切向场及导数。有限点最小值不构成连续误差证，也不补父世界尚未完成的硬开领。本动作是新的物理场求解，不重复 47338521844 的两套材料坐标程序。
+
+### 2026-12-04 13:46 UTC：实际空间角场后的第一步真实半径修改
+
+根级工作流 `.github/workflows/visible-r938-actual-radius-step-on-physical-velocity-20261204.yml` 及配置 `computations/actual-radius-step-on-physical-velocity-20261204.json` 属本课题。恢复47346004343已付款的两组实际W6和切投影B/Bs/Bu；新球面σ及k=1/|X|的完整六导从这组同一位置导数计算。以在x≤.004或x≥.996字面为零的52个C³标量模态修改真实X=n/k，一次CVXPY/Clarabel凸锥同时控制真实曲率、法支撑、原点半径和角应变的充分上界；独立已保存站读取改变后的完整实际六导。只有新步及必要退半幅，不重旧速度LP、height或肩PDE。该步是新物理形设计，不是合格同g的精化，也不修父图原硬jet。所有输出和失败中间量保工件。使用CVXPY1.7.5/Clarabel0.11.1官方PyPI已发布x86轮包，版本固定。
