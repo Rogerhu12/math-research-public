@@ -51,3 +51,5 @@ R9 已证：直接把原全部四颜色乘积写成固定权一二元 theta 系�
 R10 已证：对任意固定 Galois 标记域和固定 S，原相容 Teichmüller 射线可同时消去整个 S-unit 群的任意 $p^j$ 次剩余类，不要求辅助Q在固定域全分裂。以有限阶素于p的 Frobenius lift 给出完整证明，并得到无隐藏变动 S-unit 的理想生成元读出。没有推出该理想乘积非零；未要求或声称 $v_p(Q-1)=j$，也未把原一阶Sha比较推广到高阶。
 
 R11 已证：在 $Q\equiv1\pmod8$ 的原完整219族，直接高斯因子分解给 $\mathcal B_Q=T\prod b^{4(\chi_8(m_b)A(m_b)-2D(m_b))}$，$T=(97^3/(5\cdot7\cdot17^2\cdot109))^8$。付清两条各向同性遗漏行和全乘积符号；A/D有完整Euler表。原R3复算排除“trace-zero射线令变动部分恒为pth幂”的候选，未排除无限非零。继续真实乘积研究。
+
+R12 已证：改变固定读方向为(5,5,13)，对每个充分大固定split研究p，原射线族上的方向性有理lift有≫_p X²/log⁴X对(Q,P)，满足v_P=-2，平均分母对数≫_p X/log²X；亦给模有理pth幂与固定S-unit的无限独立。该lift与R7 CM范数在特征零不同；各自同Q的实际剩余类仍可能消失。新输入Frei–Tinková的Thm1.4已核为正式Mathematika刊本（2026-11-26），只用无条件固定域Artin版本；完整ray传递、seed全解、联合局部相容均证明。不用其有HRH前件的primitive-root版本。

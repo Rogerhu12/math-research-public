@@ -21,3 +21,5 @@
 - [R10](results/R10-compatible-frobenius-and-all-s-unit-elimination.md)（已证明，中间结果）：原相容辅助射线中可同时杀掉任意固定域整个S-unit群的 $p^j$ 次剩余类，无需该域全分裂；得出保留原剩余类的精确理想读出。理想乘积的水平非消失仍缺，高阶Kummer引理不自动延长原一阶通常Sha比较。
 
 - [R11](results/R11-gaussian-divisor-sums-for-the-original-219-product.md)（已证明，中间结果）：原219全乘积等于显式固定常数乘以高斯除数和加权整数乘积；两条异常行、全部符号与固定ray特征Euler因子完整付清。可复算反例排除trace-zero射线上的恒幂候选。无界研究素数非消失仍缺。
+
+- [R12](results/R12-exact-moving-prime-denominators-on-original-auxiliary-rays.md)（已证明，中间结果）：每个充分大固定split研究p的原辅助射线上，方向性有理lift确有≫_p X²/log⁴X对精确-2素分母，平均分母对数≫_p X/log²X，并模pth幂及固定S-unit无限独立。通过正式刊本的无条件Artin线性素数星座及完整ray转移证明；此特征零下界仍不计算同Q的整体幂剩余类。
