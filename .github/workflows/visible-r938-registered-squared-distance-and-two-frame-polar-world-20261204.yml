@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/visible-r938-registered-squared-distance-and-two-frame-polar-world-20261204.yml'
-      - 'topics/visible-flex-new-mechanism/topics/visible-flex-new-mechanism/computations/fit-a-single-squared-distance-and-a-rotational-clock-then-develop-the-two-hard-rims-20261204.json'
+      - 'topics/visible-flex-new-mechanism/computations/fit-a-single-squared-distance-and-a-rotational-clock-then-develop-the-two-hard-rims-20261204.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 90
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: topics/visible-flex-new-mechanism/computations/fit-a-single-squared-distance-and-a-rotational-clock-then-develop-the-two-hard-rims-20261204.json
+      CFG: computations/fit-a-single-squared-distance-and-a-rotational-clock-then-develop-the-two-hard-rims-20261204.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
       PYTHONDONTWRITEBYTECODE: '1'
@@ -33,7 +33,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r938_build_complete_cartesian_annuli_on_the_new_supported_core_with_exact_saved_open_collars.py
             /topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_native_shoulder_spectrum_and_evaluate_all_mixed_ruling_jets_at_original_labels.py
             /topics/visible-flex-new-mechanism/scripts/r938_develop_the_physical_short_negative_taper_and_continue_its_actual_normal_rulings_across_a_flat_metric.py
-            /topics/visible-flex-new-mechanism/topics/visible-flex-new-mechanism/computations/fit-a-single-squared-distance-and-a-rotational-clock-then-develop-the-two-hard-rims-20261204.json
+            /topics/visible-flex-new-mechanism/computations/fit-a-single-squared-distance-and-a-rotational-clock-then-develop-the-two-hard-rims-20261204.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
