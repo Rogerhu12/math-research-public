@@ -4,10 +4,9 @@ from scipy.stats import qmc
 from scipy.spatial.distance import cdist
 from fractions import Fraction as Q
 from flint import arb
-import r938_select_a_new_wide_rotational_lapse_that_pays_every_registered_hard_rim_phase_on_the_complete_sphere as phase
+import r938_bound_registered_wide_rim_distances_by_material_paths_and_both_true_endpoint_tangent_planes as gate
 from r938_restore_the_earlier_wide_donor_collars_on_true_common_height_and_azimuth_rays import product
-a=phase.a
-gate=phase.gate
+a=gate.a
 
 def weights(z,z0,z1,kind):
     D=z1-z0;x=np.clip((z-z0)/D,0,1);inside=((z>=z0)&(z<=z1))
