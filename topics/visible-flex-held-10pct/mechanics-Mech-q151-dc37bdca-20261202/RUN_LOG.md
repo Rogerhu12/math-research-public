@@ -589,3 +589,7 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 第110次运行从已接收的CSV与五个实测零端生成两张PNG。每图含五个方位的125个控制点，分别画总能、膜能和弯能。0.1 mm作业145049908502的PNG为203660字节，SHA-256 `a8ff4f46d2655d7a3de325267bc711433717cf4c1fc6a861422d77acd4145d0d`。0.8 mm作业145049908494的PNG为221698字节，SHA-256 `eedae111a09003178ed5f652d33776ce7ce80f2b6085c8d938e1c4a5dfca9e0d`。两项新积分与平衡次数均为零。[0.1 mm逐图来源](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d_figure_source.json) · [0.8 mm逐图来源](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d_figure_source.json)。
 
 本会话单独重跑只读规则作业145043113707，第10次尝试在12:22:29和12:22:36 UTC分别完成公、私库实际pull，根README仍为 `b9484a59` 和 `f91824ac`。[两库回执](results/runs/46952928086/extension-10-rules-refresh/output/rules.json)。
+
+## 2026-12-04　收回重复运行输出的工作树空间
+
+工程快照占 231,699,735 字节。本会话清理 4,981 个可由原提交逐字节恢复的运行输出，收回 45,443,259 字节。核对了保留的各次运行文件索引、当前数值入口、历史报告引用，并在清理后的独立目录重新生成四份握持接收、32 工况汇总及两图、三个 125 点定幅表和到 40° 的同控比较表。[复核范围、清单与原件恢复方法](notes/reproducible_run_output_storage_4f20805d.md)。
