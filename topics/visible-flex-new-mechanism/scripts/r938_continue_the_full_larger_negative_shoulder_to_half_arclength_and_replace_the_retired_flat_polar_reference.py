@@ -1,5 +1,6 @@
 """Complete negatively curved shoulder, replacement polar radius and an independently enclosed old ruling reversal."""
 import numpy as np
+from fractions import Fraction
 from flint import arb, ctx, fmpq
 import r938_continue_the_full_negative_cauchy_collar_of_the_signed_polar_metric_and_attach_one_integrated_spatial_field_to_the_whole_annulus as gc
 import r938_follow_the_flat_normal_rulings_from_the_saved_signed_cauchy_rim_and_restore_an_angularly_regular_full_polar_annulus as spec
@@ -57,7 +58,8 @@ def certify_old_reversal(datafile,indices):
     def exact(x):
         n,d=float(x).as_integer_ratio();return arb(fmpq(n,d))
     def interval(center,radius):
-        return arb(fmpq(center),fmpq(radius))
+        a,b=Fraction(center),Fraction(radius)
+        return arb(fmpq(a.numerator,a.denominator),fmpq(b.numerator,b.denominator))
     def bound(z):
         return [float(np.nextafter(float(z.lower()),-np.inf)),float(np.nextafter(float(z.upper()),np.inf))]
     with np.load(datafile) as f:
