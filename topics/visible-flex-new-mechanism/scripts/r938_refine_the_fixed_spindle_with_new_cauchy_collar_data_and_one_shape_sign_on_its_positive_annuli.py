@@ -65,7 +65,7 @@ def main():
             with np.load(files[4],allow_pickle=False) as f:
                 old={key:f[name] for key,name in [('theta','theta'),('u','material_u'),('rho','rho'),('rhot','rho_theta'),('body','final_unprojected_radial_frame')]}
                 if len(old['theta'])!=32768:raise ValueError('Expected the resolved parent circle')
-                old['state']=f['residual_C_and_signed_Y'][-1];old['v']=float(f['meridian'][-1,1])
+                old['state']=f['residual_C_and_signed_Y'][-1];old['v']=float(f['meridian'][-1,1]);old['p']=float(f['meridian'][-1,0])
             cauchy,history=cc.develop(M,knobs,old,cut,full,co,keep)
             fine=history[-1]
             good=fine['maximum_raw_Gram']<co['accept_raw_gram'] and fine['maximum_raw_k']<co['accept_raw_k']
@@ -93,7 +93,6 @@ def main():
             gr,k,rad=reads[i][3]
             # Full-band samples on these compressed grids are not a Cartesian product.
             ids=np.arange(len(gr));base=ids[::op['sample_point_stride']]
-            G=sp.dot(W[1],W[1]);target_gauss=signfit.signed_read(W,g.param,B,op['positive_sign'])
             hard_peak=signfit.prior.worst(k,g.s,g.u,op,op['tail_sites'])
             metric_peak=signfit.prior.worst(gr,g.s,g.u,op,op['tail_sites'])
             gc_sites=np.flatnonzero(g.given)[::op['cauchy_site_stride']]
@@ -121,8 +120,14 @@ def main():
             if stale>=op['stop_after_stalls']:break
         for i,b in enumerate(banks):
             gg=last.Grid(b,basis,M,knobs,op['selection'][i],dense,op,True);W=gg.base+gg.change(z)
-            doc['held'].append(dict(physical=gg.full_return(out,i,z,control,origin,op),
-                earlier_projection_controls=previous.tolist(),
+            item=gg.full_return(out,i,z,control,origin,op)
+            src=out/item['object']['name'];new=out/('complete-signed-cauchy-spindle-%d.npz'%i)
+            with np.load(src,allow_pickle=False) as f:
+                shell={k:f[k] for k in ('material_t','material_u','material_six','arc_six','local_refinement_breaks','modes')}
+            np.savez_compressed(new,**shell,signed_projection_controls=z,extremum_controls=control,projection_controls=previous,
+                original_world_label_controls=origin)
+            src.unlink();item['object']=dict(name=new.name,bytes=new.stat().st_size,sha256=hashlib.sha256(new.read_bytes()).hexdigest())
+            doc['held'].append(dict(physical=item,
                 all_signed=signfit.signed_read(W,gg.param,B,op['positive_sign']),
                 old_signed=signfit.signed_read(gg.base,gg.param,B,op['positive_sign'])));save()
         doc.update(status='whole_frozen_spindle_with_signed_gauss_targets',scope='All targets and both complete immersions refer to the frozen compatible spindle metric. The Cauchy advance uses a finite approximation of the original true shoulder on a directed negative-curvature prefix. Its two new resolutions and the selected physical shape are numerical. Hard world rim jets are preserved by the final clamped physical correction.');save()
