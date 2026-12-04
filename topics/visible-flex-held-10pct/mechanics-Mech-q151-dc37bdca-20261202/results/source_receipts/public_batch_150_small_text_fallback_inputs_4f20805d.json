@@ -1,0 +1,39 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 150,
+  "request_sha256": "4179a7c8f86805a4cd1b7afba9e53ad7881bd01fe44bf2f495dc568ccd8ad5c9",
+  "source_repository": "https://github.com/Rogerhu12/math-research-public",
+  "hand_source_checkpoint": "2fc8269f93cc9c8a1694ff4485624e32dc7f09e1",
+  "rules_source_original_blob": "744e8f6f21653fcf45157ee706ef7539ed719d1c",
+  "publication_mode": "Small UTF-8 text only during the continuing terminal outage, under unchanged root README rules 8 and 17.",
+  "verified_root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "large_source_manifest_update_pending": true,
+  "numerical_jobs": 1,
+  "independent_actual_rules_pull_jobs": 1,
+  "files": [
+    {
+      "path": "scripts/contact_H060_softfree_270_original_pad_numeric_profile_4f20805d.py",
+      "bytes": 9978,
+      "sha256": "7af220d3cdcc07031212d509faa1db418f72fb5ec7f168017c8f43719aadfd6d",
+      "blob": "58c40f125cc34b6aad1d4f1c0b4ed66cce6542cc"
+    },
+    {
+      "path": "parameters/contact_H060_softfree_270_fine_pad_original_weights_4f20805d.json",
+      "bytes": 5728,
+      "sha256": "415ebeae18def2dd27a5b0b4c7631835cc7becfe980b9d8fdf19779617440c94",
+      "blob": "e0c1ae462c098ee50d8698277dedfe9d0c1b35be"
+    },
+    {
+      "path": "results/contact_H060_softfree_270_fine_pad_148_preflight_4f20805d.json",
+      "bytes": 1695,
+      "sha256": "35e1ec806c8173ff7b39ec2474cd371bee3d7775f66e1045ec9c5420bbf21b54",
+      "blob": "2134b96df57446cf0678b1645ef4add11ec71aa4"
+    },
+    {
+      "path": "scripts/rules_pull_private_sparse_index_4f20805d.py",
+      "bytes": 5128,
+      "sha256": "b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0",
+      "blob": "2a8e305909444d36c4b8c6d584bde574bd3c8fc8"
+    }
+  ]
+}

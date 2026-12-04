@@ -1,25 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 149: continue only the H150 0.8 mm full-amplitude 90-degree field from its actual 4107-coordinate equilibrium, adding the 132 coordinates selected by the measured exterior-peak locations. The original displacement space, source quadratures and acceptance gates are retained. This small-text publication uses root README rules 8 and 17 during repeated terminal transport failure; the large source manifest pointer and pending report edits will be integrated by ordinary Git after recovery.",
+  "purpose": "Extension 150: resume only the measured H060 compliant/free 270-degree iterate after exact recovery of all original contact quadrature weights and centers in an independently initialized numeric runtime; independently perform actual public and private main pulls using a sparse private index. No original state, full gradient, physical model or acceptance threshold is relaxed. Small-text publication under root README rules 8 and 17 during the continuing executor outage.",
   "jobs": [
     {
-      "name": "H080-full90-retained-4107-two-measured-exterior-shoulders-4239",
-      "script": "amplitude_H080_measured_exterior_4239_relaxation_4f20805d.py",
+      "name": "contact-H060-soft-free270-original-pad-weights-current-Newton",
+      "script": "contact_H060_softfree_270_original_pad_numeric_profile_4f20805d.py",
       "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_softfree_270_fine_pad_original_weights_4f20805d.json",
+        "--registration-sha256",
+        "415ebeae18def2dd27a5b0b4c7631835cc7becfe980b9d8fdf19779617440c94",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H080_full_4107_to4239_measured_exterior_4f20805d.json",
-        "--plan-sha",
-        "ed69f4bc68bbff7f4035c9b977efd59f145be5577d210695fb18e9a477ba427b",
         "--minutes",
-        "265",
-        "--max-steps",
-        "75"
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "rules-refresh",
+      "script": "rules_pull_private_sparse_index_4f20805d.py",
+      "args": [
+        "--work",
+        "{grid}/rules-checkout",
+        "--out",
+        "{out}/rules.json"
       ]
     }
   ]
