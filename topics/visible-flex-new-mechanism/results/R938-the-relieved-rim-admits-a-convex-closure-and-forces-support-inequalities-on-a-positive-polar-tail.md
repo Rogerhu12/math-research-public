@@ -50,3 +50,35 @@ Indeed outside flat points a support-function trial $X=hN+\nabla_{S^2}h$ has rad
  X_{ij}=(\nabla_{N_j}R)N_i+R\nabla_jN_i-\langle N_j,RN_i\rangle N .
 \]
 These are linear data on the first three jets of $h$ for fixed $N$. On a flat circle $M$ can lose rank, and a finite smooth $R$ cannot yield two independent spatial tangent columns there. A strict positive interior cutoff or a separately controlled singular boundary limit is necessary in that chart. True two-sided normal balls across the remaining negative shoulder, the cap diameter and the full material-family conditions still refer to the actual entire closed position.
+
+## A regular support chart can include the true flat inlet
+
+The singular radius tensor at a flat circle in the original Gauss chart does not require truncating every support-function trial away from that physical circle. There is an explicit change of ambient coordinates that retains the entire registered flat patch. It applies to a cap with $N_z<0$ on its flat inlet, positive semidefinite shape on the adjoining disk, and strictly positive shape elsewhere up to the regular pole. It also applies locally to each of its two given hard boundary pieces without assuming that a solution between them has been found.
+
+Let $e_z$ be the world vertical and $Q_0=I-2e_z e_z^T$. Choose $M>0$ with $-M e_z$ outside the construction. For $Y=X+Me_z$ put
+\[
+ \widehat X=M^2 Q_0(Y/|Y|^2-e_z/M),\qquad Q_Y=I-2YY^T/|Y|^2.
+\]
+The differential is $\mu Q_0Q_Y$, where $\mu=M^2/|Y|^2$. Both factors after $\mu$ are reflections, and their product preserves orientation. Hence $\widehat N=Q_0Q_YN$. For original principal curvatures measured as eigenvalues of $dN$ relative to $dX$ the transformed values are
+\[
+ \widehat\kappa_i=\frac{|Y|^2\kappa_i-2\,Y\cdot N}{M^2}.
+ \tag{1}
+\]
+To verify the term with the sign, differentiate the reflection in a tangent vector $v$. Its normal derivative contribution obeys $(dQ_Y[v])N=-2(Y\cdot N)Q_Y v/|Y|^2$ since $v\cdot N=0$. The two transformed tangent columns then give (1).
+
+By compactness we have $N_z\le-\eta<0$ in a neighborhood of the flat inlet, retaining a true open sleeve. For large $M$ one has $Y\cdot N<0$ throughout that neighborhood. There the whole transformed shape, including each old rank-one flat point, is positive definite. On the remaining compact interior portion $\kappa_{\min}$ has a positive lower bound, so the $|Y|^2\kappa_{\min}$ term dominates $2Y\cdot N$ uniformly. This establishes strictly positive shape on the full transformed candidate disk. The true negative-curvature shoulder before the inlet stays outside this chart and is glued in the original world. A second flat patch where $N_z>0$ requires a different chart or a separate test of (1).
+
+For the known $.24$ shoulder even the sign of the vertical limit is quantitative. On its final $.21$, $|n|\ge .814(.46)^2(.36)$, where $n$ is the meridian second form entering $N_{z,s}=m e_z+nT_z$ and $n<0$. Here $|m/n|\le[2(.814)(.46)(.36)]^{-1}$, $|e_z|<.065$ and $T_z>.83$. Thus $N_{z,s}<-.036$ there and $\max N_z<-.0075$ at the original rim. It follows that sufficiently short true extensions preserve, for example, $N_z<-.007$. A large $M$ supplies a mathematical regularization even when a much smaller measured value gives better numerical conditioning. The rest of the unknown cap has no asserted quantitative uniform eigenvalue lower bound. The transform tends to the identity on bounded world sets as $M\to\infty$. If the original rim Gauss curve is a strictly increasing longitude graph, its transformed curve is still one for large $M$ by $C^1$ closeness on the actual hard rim. The transformed pole-side Gauss map is then one-to-one on the disk for large $M$: its interior has positive orientation, its boundary is a simple degree-one curve, and its total spherical area is close to the original value strictly between $0$ and $4\pi$. The degree counts on the two complements differ by one and cannot contain an additional complete sheet.
+
+For direct construction use the two **transformed** physical hard pieces and a regular candidate normal $\widehat N$; taking the old $N$ as the transformed normal would change this problem. In its spherical domain let $\widehat X=h\widehat N+\nabla h$, with $\widehat R=\nabla^2h+hI>0$, and set
+\[
+ W=e_z/M+Q_0\widehat X/M^2,\qquad
+ X=W/|W|^2-Me_z,\qquad
+ \mu=M^2|W|^2=1-2\widehat X_z/M+|\widehat X|^2/M^2 .
+ \tag{2}
+\]
+Exclude $W=0$ on the chosen patch. For $\widehat M=[\widehat N_u/P,\widehat N_x/\lambda]$, a positive radius tensor realizes the original metric exactly if and only if
+\[
+ \widehat R=\mu(\widehat X)(\widehat M\widehat M^T)^{-1/2}
+\]
+throughout this chart. The only nonlinear coefficient here is the displayed convex quadratic in $(h,\nabla h)$. The normalized original first form of any candidate is $(\widehat R\widehat M)^T(\widehat R\widehat M)/\mu^2$. All transformed hard Cartesian two-jets are evaluated from the same smooth diffeomorphism; in a regular support chart the preceding linear matching conditions therefore also apply at the physical flat inlet. Conversely (2) restores the original six hard traces. Local regularity of this new chart supplies neither a solution of the radius equation nor the global two-sided normal tube of the reconstructed original sphere. In particular a curvature bound in the transformed world cannot replace full bounds or ordered-pair checks after (2).
