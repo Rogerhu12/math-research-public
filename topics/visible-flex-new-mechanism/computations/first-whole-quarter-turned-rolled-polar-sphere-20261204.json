@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_read_one_quarter_turned_rolled_sphere_in_one_registered_material_chart.py",
-  "source_git_blob": "623f2a20edc98ec7d76605f6731d7e223603a28c",
+  "source_git_blob": "bec464207e90beead782b45a09945249bc08998e",
   "proof_blobs": {
     "results/R938-a-quarter-turned-rolled-sphere-has-one-closed-bridge-position-and-an-explicit-common-clock-on-both-whole-mirrors.md": "da2c1e999bc1e2ac5ac95fbbb8c3aef5a58dcd0c",
     "results/R938-two-rolled-flat-polar-disks-carry-the-registered-macro-motion-on-an-explicit-complete-thick-sphere.md": "81e127f06f01faa2a3e0978963edcc07f9a5d02e"
