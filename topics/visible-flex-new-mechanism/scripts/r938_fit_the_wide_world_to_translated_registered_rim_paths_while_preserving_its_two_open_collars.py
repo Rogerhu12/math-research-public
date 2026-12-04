@@ -41,11 +41,10 @@ def main():
                     ids=sel[i:i+64];v[:,ids]=g.registered(x[ids],u[ids],v[:,ids])
             return v
         basis=path.Space(o['distance_shape_breaks'],o['distance_shape_modes']);c=np.zeros(basis.n)
-        full=[];work=[]
+        full=[]
         for z in states:
             x,u=np.meshgrid(z['fraction'],z['u'],indexing='ij');x=x.ravel();u=u.ravel()
             ff=z['six'].reshape(6,-1,3);full.append((ff,basis(x,u),x,u,len(z['u'])))
-        xx=np.array([.001,.28,.68,.999]);uu=np.array([.407,2.14,3.62,5.8])
         jp=np.array([0,6,-11,-1]);kp=np.array([3,14,26,7])
         replay=real(states[1]['fraction'][jp],states[1]['u'][kp])-states[1]['six'][:,jp,kp]
         if np.max(abs(replay))>3e-6:raise ValueError('Material data replay failed')
@@ -94,14 +93,19 @@ def main():
             st=dict(states[1],six=current.reshape(states[1]['six'].shape));run=path.Paths(st,o['path_cut_nodes'],o['surrogate_order'],o['path_modes'])
             paths=[];groups=[];catalog=[];details=[];actuals=[path.Paths(st,o['path_cut_nodes'],k,o['path_modes']) for k in o['true_orders']]
             analytic=[[],[]]
+            checkpoints=doc.setdefault('route_checkpoints',[])
             for j,(d,u0) in enumerate(zip(offsets,us)):
                 tests=[run.solve(u,d) for u in u0];doc['counts']['interpolated_path_searches']+=len(tests)
                 catalog.extend(tests);values=np.array([y['length'] for y in tests]);rank=np.argsort(values)
                 sel=np.unique(np.r_[rank[:2],rank[-2:],0,np.argmin(abs(u0-np.pi/2))]);groups.append([])
+                checkpoints.append(dict(stage=stage,offset=float(d),interpolated_searches=len(tests),selected_indices=sel.tolist(),completed=0,
+                    proposed=file('wide-route-proposals-'+str(stage)+'-'+str(j)+'.npz',c=[z['c'] for z in tests],u=[z['u'] for z in tests],length=values)))
+                save()
                 for i in sel:
                     route=tests[i];groups[-1].append(len(paths));paths.append(route)
                     for k,g in enumerate(actuals):analytic[k].append(g.actual(real,basis,route))
-                    doc['counts']['physical_path_pair_reads']+=1
+                    doc['counts']['physical_path_pair_reads']+=1;checkpoints[-1]['completed']+=1
+                    save()
                 details.append(dict(offset=float(d),phase_searches=len(tests),selected=len(sel),interpolated_extrema=[float(min(values)),float(max(values))]))
             pathfile=file('wide-registered-distance-paths-'+str(stage)+'.npz',phase=[z['u'] for z in catalog],offset=[z['offset'] for z in catalog],
                 path_coefficients=np.array([z['c'] for z in catalog]),surrogate_length=[z['length'] for z in catalog],
