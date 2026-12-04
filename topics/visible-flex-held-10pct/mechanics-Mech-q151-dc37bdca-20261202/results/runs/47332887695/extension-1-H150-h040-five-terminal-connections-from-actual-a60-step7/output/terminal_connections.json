@@ -1,0 +1,91 @@
+{
+  "contract": "7e868e088d279c40ff3e3a3aa7ec3acd82ded77964dc4206c914bd0fe2ff9405",
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "size": "H150",
+  "h_mm": 0.4,
+  "cases": {
+    "0": {
+      "file": "points/a0/connection.json",
+      "sha256": "da6b2849162522ea71be34fe69ff4d8a997da0ef375023c2deec7056b370fe9b",
+      "dual_source_stationarity": true,
+      "exact_same_x": false,
+      "sampled_meeting": true,
+      "source_G3_status": "G3_assessed",
+      "source_G3_steps": 31,
+      "state_storage_contract": "8c519b3a86be648c2db687bbb551ddcc99a25005a545773665e235a9c38fc65f",
+      "state_storage_producer": "current signed run artifact",
+      "registered_RMS_mm": 2.876076810370084e-08,
+      "ratio_to_incoming": 1.9534105840435378e-07,
+      "G5_physical_observables_match_common": true,
+      "source_energy_reaction_within_2pct": true
+    },
+    "30": {
+      "file": "points/a30/connection.json",
+      "sha256": "d02a0f1cf2980f82abb67213f5671c54ddbd3d3d4a9f48d91ea22883df2e21a3",
+      "dual_source_stationarity": true,
+      "exact_same_x": false,
+      "sampled_meeting": true,
+      "source_G3_status": "G3_assessed",
+      "source_G3_steps": 29,
+      "state_storage_contract": "bfc1afa97841e742ce7e9d3015c8cbeebe5318fa9bc1871a690dc3983985c9ea",
+      "state_storage_producer": "current signed run artifact",
+      "registered_RMS_mm": 2.9560766058694153e-08,
+      "ratio_to_incoming": 2.0084752228853117e-07,
+      "G5_physical_observables_match_common": true,
+      "source_energy_reaction_within_2pct": true
+    },
+    "45": {
+      "file": "points/a45/connection.json",
+      "sha256": "0ec8768693cd074167d817c93895816b100dc2fb60c82441bf631efe2253c585",
+      "dual_source_stationarity": true,
+      "exact_same_x": false,
+      "sampled_meeting": true,
+      "source_G3_status": "G3_assessed",
+      "source_G3_steps": 30,
+      "state_storage_contract": "68b1be19473762a951a72f9c1c8f70f133631a1ed96d29c1e1beac7bb67bd919",
+      "state_storage_producer": "current signed run artifact",
+      "registered_RMS_mm": 2.4112301031513263e-08,
+      "ratio_to_incoming": 1.6385107809220453e-07,
+      "G5_physical_observables_match_common": true,
+      "source_energy_reaction_within_2pct": true
+    },
+    "60": {
+      "file": "points/a60/connection.json",
+      "sha256": "ef3f1faadccf66a6b5fe506e981517feb180b473fb06b80457100a16fe39a1b7",
+      "dual_source_stationarity": true,
+      "exact_same_x": false,
+      "sampled_meeting": true,
+      "source_G3_status": "G3_assessed",
+      "source_G3_steps": 31,
+      "state_storage_contract": "859d86df87f3324bbd1d9c3fefa28ce5b4b09b9b0e9c1e1171ed882fef53540e",
+      "state_storage_producer": "current signed run artifact",
+      "registered_RMS_mm": 7.591400390212323e-08,
+      "ratio_to_incoming": 5.158172296849406e-07,
+      "G5_physical_observables_match_common": true,
+      "source_energy_reaction_within_2pct": true
+    },
+    "90": {
+      "file": "points/a90/connection.json",
+      "sha256": "293ce71aebc62ca4829b14667d96a565725fa7a5d27618b20ccab7a61325eeb4",
+      "dual_source_stationarity": true,
+      "exact_same_x": false,
+      "sampled_meeting": true,
+      "source_G3_status": "G3_assessed",
+      "source_G3_steps": 32,
+      "state_storage_contract": "17f4310a9cd9bb3853b113813678e8bc0bd99f593014d6f53494855f2de26f23",
+      "state_storage_producer": "current signed run artifact",
+      "registered_RMS_mm": 7.515750027905354e-08,
+      "ratio_to_incoming": 5.105224420497113e-07,
+      "G5_physical_observables_match_common": true,
+      "source_energy_reaction_within_2pct": true
+    }
+  },
+  "common_zero_resolved_again": false,
+  "full_branch_uniqueness_claimed": false
+}
