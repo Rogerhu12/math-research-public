@@ -44,7 +44,10 @@ class Released(chamber.ChangingPair):
             cc[i][3:-3]+=cy[i];cc[i][:,1]+=y[-2]*self.shift
         L,curves,roots=quad.common(cc,self.ray,self.original_extra+y[-1],self.opt['smooth_max'])
         g,w=leggauss(order);g=(1+g)/2;w=w/2
-        edge=np.arange(n+1)/n;nodes=((np.arange(n)[:,None]+g)/n).ravel();x=np.r_[edge,nodes]
+        edge=np.unique(np.r_[np.arange(n+1)/n,getattr(self,'extra_points',[]),self.collar,self.knots])
+        edge=np.r_[0.,edge[(edge>1.e-10)&(edge<1-1.e-10)],1.]
+        edge=edge[np.r_[True,np.diff(edge)>1e-12]];n=len(edge)-1
+        dx=np.diff(edge);nodes=(edge[:-1,None]+dx[:,None]*g).ravel();x=np.r_[edge,nodes]
         axes=[quad.evaluate(c,L,x) for c in curves]
         f=np.stack([v['curvature'] for v in axes]);F=f[0]*f[1]
         # Normalization is positive. Therefore f0*f1 <= 0 gives p_ss >= 0
@@ -59,7 +62,7 @@ class Released(chamber.ChangingPair):
         coeff=self.Bs(x);inside=coeff[:,1:-1]
         fixed=(coeff[:,[0,-1]]@we)*signed-(coeff[:,[0,-1]]@qe)*gate
         Z=np.column_stack((fixed,inside*signed[:,None],-inside*gate[:,None]));acc=F[:,None]*Z
-        h=L/n;AQ=acc[n+1:].reshape(n,order,-1)
+        h=L*dx[:,None];AQ=acc[n+1:].reshape(n,order,-1)
         dv=h*np.einsum('j,ijk->ik',w,AQ)
         vv=np.vstack((np.zeros(acc.shape[1]),np.cumsum(dv,axis=0)));vv[:,0]+=self.E[1]
         dp=h*vv[:-1]+h*h*np.einsum('j,ijk->ik',w*(1-g),AQ)
@@ -69,14 +72,38 @@ class Released(chamber.ChangingPair):
         full=np.stack((pp,vv,acc[:n+1]),axis=1)
         pieces=[bisect_controls(c,self.opt['position_subdivision']) for c in curves]
         hull=np.concatenate([np.linalg.norm(s,axis=2).max(axis=1) for s in pieces])
-        return dict(length=L,controls=np.stack(curves),roots=roots,n=n,meridians=axes,height=self.original_height+y[-2],
+        return dict(length=L,normalized_stations=edge,controls=np.stack(curves),roots=roots,n=n,meridians=axes,height=self.original_height+y[-2],
                     coefficients=full,Z=Z[:n+1],radius_control_maxima=hull,positive_endpoint_W=we,positive_endpoint_Q=qe,
                     normalized_product=signed[:n+1],elliptic_gate=gate[:n+1],factors=f[:,:n+1],final_moment_matrix=full[-1,:2,:])
 
 
 class Restoration(prior.Stage):
     def evaluate(self,g,z):
-        s,rr,d=super().evaluate(g,z)
+        self.nstates+=1
+        s=self.model.state(g,z);x=g['normalized_stations'];s['normalized_stations']=x
+        rr,d=prior.space.rows(s,self.hard,g['height'],self.r0)
+        B=d['B'];P,V,acc=s['physical'].T;f0,f1=[a['curvature'] for a in s['meridians']]
+        dx=np.diff(x)*s['length'];spent=np.r_[0.,np.cumsum(dx*(abs(V[:-1])+abs(V[1:]))/2.)]
+        jl,jr=self.hard['angular_curvature_moments']
+        lo=np.maximum(jl-B*spent,jr-B*(spent[-1]-spent));hi=np.minimum(jl+B*spent,jr+B*(spent[-1]-spent))
+        active=(acc<0)&(f0*f1>0)
+        low=np.where(active&(f0>0),-acc/B,-B*P);high=np.where(active&(f0<0),acc/B,B*P)
+        rr['two_rim_Codazzi_interval']=(np.maximum(low,lo)-np.minimum(high,hi))/np.maximum(1.,P*B)
+        rr['complete_mirror_control_radii']=g['radius_control_maxima']/self.opt['origin_bound']-1.
+        rr['protected_curvature_and_actual_diameter']=np.array([self.hard['fixed_prefix_peak']*d['diameter_sample_lower']/10.-1])
+        d['hard_origin_prefix_excess']=max(0.,max(rr['complete_mirror_control_radii']),rr['protected_curvature_and_actual_diameter'][0])
+        d['spatial_subset_radius_upper_float']=float(max(g['radius_control_maxima']))
+        d['physical_cap_vertical_shift']=g['height'];d['endpoint_moment_error']=s['moment_gap'].tolist()
+        right=self.raw_right.copy();right[0,:,2]+=g['height']-self.hard['old_shift']
+        def ev(ss):
+            return [np.interp(ss/s['length'],x,v) for v in (np.maximum(P,.03),acc,f0,f1)]
+        for mode in (False,True):
+            R=prior.rim.clock(ev,x*s['length'],3,B,mode)
+            rep=prior.rim.compare(R,self.left,right,self.u,self.model.E[[0,3]],self.model.E[[1,4]],B)
+            name='definite' if mode else 'general'
+            for tag in ('same_label_chord_excess','full_frame_and_displacement_excess','ordinary_SO3_excess'):
+                rr[name+'_meridian_'+tag]=np.array([rep[tag]['maximum']])
+            rr[name+'_meridian_common_Spin']=np.array([min(v['maximum'] for v in rep['signed_common_choice_excess'])])
         B=self.B0;delta=self.opt['curvature_margin'];margin=self.opt['radius_margin']
         for i,a in enumerate(s['meridians']):
             rr['target_bend_'+str(i)]=abs(a['curvature'])/(B-delta)-1.
@@ -86,6 +113,8 @@ class Restoration(prior.Stage):
         # The frame must improve whenever another part of the previous design improves.
         main=max([0.,*map(abs,s['moment_gap']),*[float(np.max(v)) for v in rr.values()]])
         d['joint_defect']=main
+        d['hard_error']=max([0.,*abs(s['moment_gap']),*[max(v) for k,v in rr.items() if k in prior.HARD or k.startswith('target_')]])
+        d['remaining_frame_error']=max([0.,*[max(v) for k,v in rr.items() if k not in prior.HARD and not k.startswith('target_')]])
         d['meridian_speed_lower']=[v['min_speed'] for v in s['meridians']]
         d['arc_inverse_error']=[v['max_arc_residual'] for v in s['meridians']]
         active=np.flatnonzero(s['physical'][:,2]<0.)
