@@ -85,3 +85,6 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 2026-12-04 12:15 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-continuous-small-rim-support-20261204.yml；借cap连续两曲线support核，原16k肩/新真芯的C4有限圈直接活跃极值+紧支平滑max，并反解同一实际Z，消Gauss参数集中。独读2布局、真原6迹及mixed/自法球，径jet/连续活跃唯一性明确未付；0旧支持场/旧钟/PDE重做，数组只工件。
 
 2026-12-04 12:26 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-small-support-branch-diagnosis-20261204.yml。473324首height被非正导保护停，下一首次全16384²左self rho.255及新18×257法向站，比较原6步Newton/密峰有界驻点根与独立正高度恒等式。旧失败43×127整图不重跑、原PDE不重，逐块存部分结果。
+
+
+2026-12-04 12:47 UTC，Astra-new-mechanism-4fe8b2c7-20261202：登记根外工作流 .github/workflows/visible-r938-general-angular-flow-on-the-supported-small-disk-20261204.yml，配题内 computations/general-angular-flow-on-the-supported-small-disk-20261204.json。只恢复47334747981新完整支撑定义与473214真芯/473204原有限口，不重复旧PDE/原support格/相位/Hamiltonian或双调和钟。新增实际空间新格的六导构成完整Lie_I，两个独立一般材料速度分量、固定左原角场，右先原角场再放真圆芯三个内禀Killing系数，一次各线性minimax；所有坐标/孔口误及有限网格范围明记。科学/全场数组只Actions与工件；保存每个已付求解和完整源/工件hash。此处不预称C²硬载体、连续管或同g精化。
