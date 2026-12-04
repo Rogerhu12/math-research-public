@@ -51,4 +51,4 @@ For an estimate which remains valid up to either side of the equator, suppose \(
 \[
   \int(E+\eta)\,dA\le J_w/\nu+4\pi U\nu/K .
 \]
-The band \(|v|<\nu\) has area at most \(4\pi\nu/K\), since \(dv=-Kp\,dt\). Use this unweighted bound in (4) when a bound on \(L\) is available. With bounded \(U,K^{-1},q_{\max},L\), small \(J_w,\eta\) control the full supremum even across the equator. The argument applies to the constant-curvature core of a mixed-curvature dome. The transition region retains its full Gauss and registration conditions.
+The band \(|v|<\nu\) has area at most \(4\pi\nu/K\), since \(dv=-Kp\,dt\). Use this unweighted bound in (4) when a bound on \(L\) is available. For a fixed core, or with uniformly bounded \(U,K^{-1},q_{\max},L\) and \(r_R\) bounded below away from zero, small \(J_w,\eta\) control the full supremum even across the equator. The argument applies to the constant-curvature core of a mixed-curvature dome. The transition region retains its full Gauss and registration conditions.
