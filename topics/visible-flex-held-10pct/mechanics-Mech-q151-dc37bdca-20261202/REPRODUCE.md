@@ -929,3 +929,26 @@ cmp /tmp/q151-74-wall.json results/fold_a90_actual_K65_M7_common_h005_angular_re
 node scripts/receive_fixed_saddle_material_peak_512_4f20805d.mjs . parameters/receive_K81_M5_h005_actual_saddle_peaks_512_4f20805d.json /tmp/q151-74-saddle.json
 cmp /tmp/q151-74-saddle.json results/fold_a90_actual_K81_M5_h005_saddle_material_peaks_512_received_4f20805d.json
 ```
+
+### 11.88 第七十五批，同一材料相位字典的真实方位历程、松极后的联合松弛与三个M9中心（4f20805d）
+
+[冻结请求](parameters/extension_jobs_4f20805d_batch75.json)。0.8 mm软指去270°从K24/M16真实细指垫场开始，在相同96×3072、kp128和两根独立弹簧下，保留2387个允许坐标，加至2963。0.2 mm松极留腰从实测材料相移−12.65625°开始，保持原825个形状坐标、加一个以实际六组几何量表示的位移方向，连同6个世界位姿自由度共同松弛；两固定腰指球心与原接触规则48×1536保持。沿当前位形至自然A的预测分16段取17个实点，核下降功和两指接触；预测未过时按原联合梯度松弛。真实832维驻点的材料相移若仍能降能则记录该方向，否则计算本场完整释放截面。[软指](parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d.json) · [松极留腰](parameters/contact_H020_actual_downhill_secant_relax_4f20805d.json)。
+
+H150/.6的两条历史沿同一套3009维固定材料F5字典，由0°到180°再返回。5°步长复用该厚度已经双源验收的真实首5°；2.5°步长从自然A另算2.5°再到5°。H150/.1、.2、.4、.8 mm各按5°步长从自己的A起步。每条路径保留相邻真实前驱、能量、幅和力矩。每次历史输出按实际CSV、逐态检查点和回件SHA绘制瓣幅、能量及力矩／应变三张PNG，未完部分留空。[绘图和逐点核验](notes/actual_phase_history_figures_4f20805d.md)。六条历史读取同组已验单位膜、弯矩阵；.6 mm直接恢复两套天然参考，其余厚度用 $hC_m+h^3C_b$ 重建本厚度度量和预条件，不重复天然积分。[源场、固定字典和六个计划](notes/actual_canonical_F5_first_point_and_histories_4f20805d.md)。
+
+60°K65/M9从已经签名的G5首阶段第433块续算；30°K81/M9、45°K65/M9各用本角的真实M7两规则父场及原48环组成M9初始空间。可复用同一参考几何已完成的K65/M9膜、弯分量；30°另核K81/M7与K65/M9的2940维交叠并补缺失矩阵项。变形态或厚度改变后重新计算物理切线。[两个相邻中心](parameters/fold_two_actual_original48_centers_M7_to_shared_M9_jobs_4f20805d.json) · [60°真实G5断点](results/fold_a60_original48_K65_M9_G3_and_G5_prefix_received_4f20805d.json)。
+
+下列命令从工程根逐份重建小回件，运行日志和各算子对应的真实文件SHA均在各自登记中。
+
+```sh
+node scripts/reduce_actual_canonical_F5_first_point_4f20805d.mjs . > /tmp/q151-75-first5.json
+cmp /tmp/q151-75-first5.json results/amplitude_actual_canonical_F5_first_point_run76_4f20805d.json
+node scripts/contact_held_fine_pad_partial_and_M16_reception_4f20805d.mjs results/runs/47232027285/extension-1-contact-H080-soft-270-M12-to-M16-on-actual-fine-pads parameters/contact_H080_soft_out270_fine_pad_actual_K24_M16_4f20805d.json /tmp/q151-75-soft-M16.json
+cmp /tmp/q151-75-soft-M16.json results/contact_H080_soft_out270_fine_pad_actual_K24_M16_4f20805d.json
+node scripts/contact_held_fine_pad_partial_and_M16_reception_4f20805d.mjs results/runs/47227661233/extension-1-contact-H020-soft-out295-K16-to-K20-on-fine-pads parameters/contact_H020_soft_out295_fine_pad_K20_G3_prefix_4f20805d.json /tmp/q151-75-K20-prefix.json
+cmp /tmp/q151-75-K20-prefix.json results/contact_H020_soft_out295_fine_pad_K20_G3_prefix_4f20805d.json
+node scripts/contact_H020_true_material_slide_received_4f20805d.mjs parameters/contact_H020_true_material_slide_received_4f20805d.json /tmp/q151-75-material-slip.json
+cmp /tmp/q151-75-material-slip.json results/contact_H020_true_material_slide_received_4f20805d.json
+node scripts/receive_fold_a60_M9_solved_G3_and_G5_prefix_4f20805d.mjs . parameters/receive_fold_a60_K65_M9_G3_and_G5_prefix_4f20805d.json /tmp/q151-75-fold60.json
+cmp /tmp/q151-75-fold60.json results/fold_a60_original48_K65_M9_G3_and_G5_prefix_received_4f20805d.json
+```

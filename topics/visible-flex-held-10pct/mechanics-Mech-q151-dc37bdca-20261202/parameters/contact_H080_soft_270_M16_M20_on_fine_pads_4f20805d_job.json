@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads",
+  "script": "contact_H080_on_finer_pads_M16_to_M20_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d.json",
+    "--plan-sha256",
+    "7cecbe13c7d6eeb55d5e9778caff0d239dd3075e053113947e646b4e44cf0de2",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

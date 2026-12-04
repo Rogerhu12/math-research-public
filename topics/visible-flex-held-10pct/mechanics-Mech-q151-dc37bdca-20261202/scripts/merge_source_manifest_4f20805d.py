@@ -136,6 +136,8 @@ RECEIPTS = (
      ('batch73_H020_release_and_admissible_material_phase', 'batch73_D150_measured_positive_amplitude_curves', 'batch73_D150_actual_zero_end_resume', 'batch73_other_thickness_material_coordinates', 'batch73_registered_requests')),
     ('extension_progress80_measured_second_cycles_and_thin_wall_angular_checks_4f20805d.json', 'b9b268b2a170ace44cdf4017ab904fcf116e4a0f3e89e150a4d897573b980bcf',
      ('batch74_H020_four_second_cycle_prefixes', 'batch74_H150_150_sources_seven_midplane_peaks', 'batch74_thin_M7_K65_pair_and_M5_K81_saddle', 'batch74_registered_requests')),
+    ('extension_progress81_canonical_first_point_released_shape_and_M9_continuations_4f20805d.json', '94374973b18eae4b3358b88a1fdc493bd972d98cc702df29e4be01d15e94e452',
+     ('batch75_actual_H060_fixed_material_F5_first5', 'batch75_soft_H080_M16_and_H020_G3_prefix', 'batch75_actual_60_M9_single_rule_center_and_G5_continuation', 'batch75_released_polar_K16_first_downhill_seed', 'batch75_registered_requests')),
 )
 
 

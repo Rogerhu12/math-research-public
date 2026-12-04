@@ -1,0 +1,16 @@
+{
+  "run": "47265338412",
+  "case": "contact-H020-released-pole-K16-actual-downhill-material-slide",
+  "source_sha": "2ae8af2ab9e9aff26276b1d076f6057434114349",
+  "producer_sha256": "1b03a9989cca58ac72c70a1309fb28ad27c9f2f70f7dc7dacbbba47845c7f1d8",
+  "receipt_sha256": "e761f3a974adef9dd017246be71d4286df3d42d45d304d56a2970b3adffd5090",
+  "directory": "results/runs/47265338412/extension-1-contact-H020-released-pole-K16-actual-downhill-material-slide",
+  "summary": "downhill_phase_seed.json",
+  "csv": "all_512_material_shifts.csv",
+  "original_run": "47228614340",
+  "original_x_sha256": "2f8e6d4fd5c95de32e20e6c6945f850517432c29c26f6d748d6acdf96bfedd89",
+  "original_pose_sha256": "0ff163172bca655eb3cec108294cf470293fc622214bb67ea0763b88c22c2ba9",
+  "artifact_id": 15808832354,
+  "zip_sha256": "eb963ebe226de38dcd1a043a82db82cbf4e47cc6d92eb1dab94dabc4265ed762",
+  "zip_bytes": 25795
+}
