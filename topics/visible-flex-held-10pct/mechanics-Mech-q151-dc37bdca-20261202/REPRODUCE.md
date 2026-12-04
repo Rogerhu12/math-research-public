@@ -951,3 +951,10 @@ done
 node scripts/compile_H150_measured_full_to_zero_paths_4f20805d.mjs . parameters/H150_h040_five_verified_zero_curve_inputs_4f20805d.json results
 python scripts/plot_H150_measured_full_to_zero_paths_4f20805d.py --table results/H150_h040_L2_125_actual_zero_connections_4f20805d.csv --summary results/H150_h040_L2_125_actual_zero_connections_4f20805d.json --summary-sha 8dc06a8212380458c43a2c67f034def0cac2bf9fbac998bc970fe54fd703e5c5 --out figures
 ```
+
+
+同一 H150/.6 去程的两种材料位移空间对照图使用已验收的72行 G5 同控数值。每格先用两实值重新计算百分差，再与 CSV 所记相邻判定逐项核对。命令在工程目录运行。
+
+```sh
+python scripts/plot_H060_two_material_spaces_actual_outgoing_to40_4f20805d.py --table results/source_receipts/H060_two_material_spaces_actual_outgoing_to40_4f20805d.csv --summary results/source_receipts/H060_two_material_spaces_actual_outgoing_to40_4f20805d.json --summary-sha 3faa09a09a38bafb1907a3ca052e07e90983cb81b65e6c0efeec593869ba5b73 --png figures/H060_two_material_spaces_actual_outgoing_to40_4f20805d.png
+```
