@@ -90,3 +90,41 @@ class WeakRows:
             diag=dict(step=h,max_error=float(np.max(abs((above-below)/(2*h)-slope))),maximum_slope=float(abs(slope).max()))
         # All low harmonics and every radial cutoff are imposed with both signs.
         return np.vstack((J,-J)),np.r_[resid,-resid],np.tile(self.families,2),diag
+
+
+def exchange(grids,states,weak,weak_states,peaks,B,H,op,it):
+    info=[geo.rows(g,W,B,H,op,False) for g,W in zip(grids,states,strict=True)]
+    info+= [q.rows(W,op,it==0) for q,W in zip(weak,weak_states,strict=True)]
+    A=np.vstack([d[0] for d in info]);V=np.concatenate([d[1] for d in info]);F=np.concatenate([d[2] for d in info])
+    scale=op['coefficient_size'][it%len(op['coefficient_size'])]/np.maximum(np.max(abs(A),axis=0),op['coefficient_floor'])
+    ns=A.shape[1];nc=9;ep=np.eye(nc)[F]
+    cuts=[np.column_stack((A*scale,-ep))];rhs=[-V]
+    weights=np.array(op['merit_weights']);obj=np.r_[np.zeros(ns),weights]
+    caps=np.maximum(peaks,np.array([np.max(V[F==j],initial=0.) for j in range(nc)]))+np.array(op['linear_slack'])
+    bounds=[(-1,1)]*ns+[(0,float(x)) for x in caps]
+    logs=[];proposal=None
+    for ix in range(op['exchanges']):
+        mat=geo.csr_matrix(np.vstack(cuts));sol=geo.linprog(obj,A_ub=mat,b_ub=np.concatenate(rhs),bounds=bounds,method='highs')
+        log=dict(success=bool(sol.success),rows=mat.shape[0],message=str(sol.message));logs.append(log)
+        if not sol.success:break
+        proposal=sol.x[:ns]*scale
+        log['epigraph']=sol.x[ns:].tolist()
+        more=[];limits=[];tr=np.array(op['jet_trust'])
+        for g in grids:
+            D=g.change(proposal)
+            for k,(dr,du) in enumerate(sp.ORD):
+                mag=np.linalg.norm(D[k],axis=1)
+                ids=geo.old.worst(mag/tr[k],g.s,g.u,op,op['trust_sites'])
+                ids=ids[mag[ids]>tr[k]*1.001]
+                if len(ids):
+                    ray=D[k,ids]/mag[ids,None]
+                    J=np.concatenate([ray[:,a,None]*g.basis.matrix(g.f,dr,du,a,ids) for a in range(3)],axis=1)
+                    more.append(np.column_stack((J*scale,np.zeros((len(ids),nc)))));limits.extend([tr[k]]*len(ids))
+        log['additional_trust_cuts']=len(limits)
+        if not limits or ix+1==op['exchanges']:break
+        cuts+=more;rhs.append(np.asarray(limits))
+    if proposal is not None:
+        actual=np.max([np.linalg.norm(g.change(proposal),axis=2).max(axis=1) for g in grids],axis=0)
+        shrink=min(1.,np.min(np.array(op['jet_trust'])/actual.clip(1e-16)))
+        proposal*=shrink;logs[-1].update(unscaled_all_six=actual.tolist(),actual_scale=float(shrink))
+    return proposal,logs,[d[3] for d in info]
