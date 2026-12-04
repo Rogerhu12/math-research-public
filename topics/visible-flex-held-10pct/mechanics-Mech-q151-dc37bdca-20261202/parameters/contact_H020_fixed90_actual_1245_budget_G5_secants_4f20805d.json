@@ -1,0 +1,63 @@
+{
+  "source": {
+    "run": "47328052763",
+    "case": "contact-H020-fixed-free-out90-K24-M8-twelve-real-material-directions",
+    "source_sha": "5e1dec7b20fd96c5f0f1a7177c03d7be8a5b539a",
+    "job_id": 145024328210,
+    "receipt_path": "results/runs/47328052763/extension-1-contact-H020-fixed-free-out90-K24-M8-twelve-real-material-directions/run.json",
+    "receipt_sha256": "ed21651de6a1b2cbbbea6831686bd020cc45949f2a30edf161a328beecd52bdc",
+    "artifact_id": 15861636051,
+    "zip_sha256": "362ee4d7a353d320040351b3c14547bb62a5aaa7222daf7f387f7a767e8b8cfe",
+    "zip_bytes": 284250,
+    "producer_solver_step": "failure",
+    "producer_sha256": "c2d3e4cb70b37a716fcf59677d23ef770977c17e2a06ea8cdbf02dc87be38592",
+    "original_plan_sha256": "7f50dcb0104481c3ff26985b34130124ee2a0bb53d7965e8e0ce1e5a12141676",
+    "source_frame_sha256": "5584fca71920cd214e5fde3a2997581e65f19bb581ca1c38be6dd1ab790edd77",
+    "initial_sha256": "8480d5b1edb7bc7859c2a323d620aa6a4dc1338ab2d0eb048a378bc60d8224bf",
+    "pointer_sha256": "9149252384217f5e5507fa5baba08980340a7ea38ee71d12cddd8307f6893240",
+    "accepted_x_sha256": "00696100a2c25827f3bf81c4840f63e77e20fb9c27415b1754f4e047f63fdad8",
+    "accepted_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "endpoint": "field/states/a59cc1e6addf085978260b699c25451988710f90ceb5b3064e2c5380c187ec2f.npz",
+    "endpoint_sha256": "a59cc1e6addf085978260b699c25451988710f90ceb5b3064e2c5380c187ec2f",
+    "added_work_inf": 0.8154263845601755
+  },
+  "geometry_capture": {
+    "run": "47350839421",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+    "artifact_id": 15857421710,
+    "zip_bytes": 86712983,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  },
+  "original_plan": "parameters/contact_H020_fixed_free_out90_K24_M8_direct_material_phases_4f20805d.json",
+  "implementations": {
+    "contact_H020_fixed_free_90_material_phase_4f20805d.py": "c2d3e4cb70b37a716fcf59677d23ef770977c17e2a06ea8cdbf02dc87be38592",
+    "contact_H020_fixed_free_90_phase_stationary_4f20805d.py": "136016fc483973d5bb158fa0ea8d0aeac695c7a76cbaa39cc74800667668b4e0",
+    "contact_saved_secant_source_1245_4f20805d.py": "6ed4e3a20cb7b24645074e0421ae2721679307cb1ab547f5022768b33fd3076a",
+    "contact_H020_fixed90_last_G5_secants_4f20805d.py": "83573a262f4f7e0ac45306a7802c85efa84d45cf131216424f48314bf8bb4f66"
+  },
+  "historical_field": {
+    "thickness_mm": 0.2,
+    "theta_deg": 90,
+    "end": "free",
+    "gap": "fixed",
+    "zero_travel_mm": [
+      0,
+      0
+    ],
+    "control_rows": 6,
+    "physical_shell_coefficients": 1251,
+    "allowed_dimension": 1245,
+    "phase_extra_count": 12,
+    "material_rule": "G5 x 512",
+    "pad_grid": [
+      96,
+      3072
+    ],
+    "penalty_N_per_mm3": 256
+  },
+  "scope": "Continue the last accepted displacement and the same G5 Koiter/contact operator. Small archived data register the original failed 270-minute solve and the geometry-only native array donor. New secants act only as a search preconditioner. Stationarity remains 2e-5. All physical adjacent results use their original 2% gates."
+}

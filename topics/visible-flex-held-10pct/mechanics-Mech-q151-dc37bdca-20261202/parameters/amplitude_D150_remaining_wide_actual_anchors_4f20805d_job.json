@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "D150-one-measured-L3-to-wide-shoulder-actual-corrections",
+      "script": "amplitude_remaining_five_wide_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_remaining_wide_actual_anchors_4f20805d.json",
+        "--plan-sha",
+        "9fd182ce6595da9a072b7c7d7bd382ac35ed4a613ef65a9d1c4d782063ef85e9",
+        "--minutes",
+        "266",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

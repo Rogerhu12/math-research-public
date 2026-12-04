@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H150-four-measured-L3-to-wide-shoulder-actual-corrections",
+      "script": "amplitude_remaining_five_wide_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_remaining_wide_actual_anchors_4f20805d.json",
+        "--plan-sha",
+        "05fa36bfa5d4820492888eac5cc510ed160504688dcfd36e45a710bc25f8d620",
+        "--minutes",
+        "266",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

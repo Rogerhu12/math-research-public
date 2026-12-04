@@ -1,10 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 128: reuse the measured H010 natural matrix and two source fields with a full six-gauge coordinate representation, continue the actual a90 G3 center prefix at block 272, and refine only the fingertip quadrature at the measured H060 soft-free 270-degree phase field.",
+  "purpose": "Extension 129: continue only the five remaining measured outer-thickness anchors in their adjacent wide shoulder spaces and the actual H020 fixed-finger free-end outgoing 90-degree G5 budget field; reuse all accepted source states and natural matrix blocks.",
   "jobs": [
     {
-      "name": "H010-two-measured-shoulders-full-gauge-metric-resume",
-      "script": "amplitude_H010_shoulder_metric_recovery_4f20805d.py",
+      "name": "H150-four-measured-L3-to-wide-shoulder-actual-corrections",
+      "script": "amplitude_remaining_five_wide_anchors_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,9 +13,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_shoulder_metric_recovery_4f20805d.json",
+        "parameters/amplitude_H150_remaining_wide_actual_anchors_4f20805d.json",
         "--plan-sha",
-        "f4b02f4d22a51d5f61ed2dfac1558714f9108d17ff3a7dbb9532f3c70791bf98",
+        "05fa36bfa5d4820492888eac5cc510ed160504688dcfd36e45a710bc25f8d620",
         "--minutes",
         "266",
         "--max-steps",
@@ -23,6 +23,8 @@
       ]
     },
     {
+      "name": "D150-one-measured-L3-to-wide-shoulder-actual-corrections",
+      "script": "amplitude_remaining_five_wide_anchors_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -30,38 +32,36 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_center_64ring_M9_registered_material_4f20805d.json",
-        "--request-sha",
-        "97deaef81502e6efb9da1dba47fa3415cd0b77b6568f42278f4efa84cde22d4c",
+        "--plan",
+        "parameters/amplitude_D150_remaining_wide_actual_anchors_4f20805d.json",
+        "--plan-sha",
+        "9fd182ce6595da9a072b7c7d7bd382ac35ed4a613ef65a9d1c4d782063ef85e9",
         "--minutes",
-        "273",
-        "--resume",
-        "47325759696/1/fold-a90-original64-actual-M9-center-in-registered-material-space/15859013046/10b85bf4ccfcdee63bfe789e058b9991c2e14559c3ace3ec8d13ab8db7b361c7"
-      ],
-      "name": "fold-a90-K65-M9-measured-material-center-G3-full-section-resume",
-      "script": "fold_center_64ring_material_4f20805d.py"
+        "266",
+        "--max-steps",
+        "75"
+      ]
     },
     {
-      "name": "contact-H060-soft-free-out270-actual-phase-635-finer-fingertips",
-      "script": "contact_H060_soft_free_270_phase_finer_fingers_4f20805d.py",
+      "name": "contact-H020-fixed-out90-K24-12phase-from-actual-G5-budget",
+      "script": "contact_H020_fixed90_last_G5_secants_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_soft_free_270_actual_phase_same_635_finer_fingertips_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed90_actual_1245_budget_G5_secants_4f20805d.json",
         "--plan-sha256",
-        "0ee695beb579f5ac0becc0a9bc2ffdd2543c790ad374c1409250606b72bc9161",
+        "007527ad00552e389ccccc34b1c350efcaef365d62cb83085a617648fcb83089",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "7500",
+        "--minutes",
+        "270",
         "--tile-rings",
         "4",
-        "--minutes",
-        "270"
+        "--kernel-cache-mib",
+        "7500"
       ]
     }
   ]

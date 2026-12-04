@@ -1,0 +1,42 @@
+{
+  "size": "H150",
+  "distribution": [
+    "results/runs/47370170054/extension-1-H150-L2-L3-remaining-physical-face-profiles-from-archived-points/output/outer_anchor_distributions.json",
+    "49308ce546da9bd9c3a444623583fb58ce564e0accfbfe0a871aca7b3417c0a3"
+  ],
+  "original_location_request": [
+    "parameters/amplitude_H150_remaining_L2_L3_physical_face_archive_registered_material_locations_4f20805d.json",
+    "31f263a296868b95d792dcab30aa49b1116665fbeb3a82641b49b6ad4e771549"
+  ],
+  "labels": [
+    "H150_h020-a90-i00",
+    "H150_h020-zero90",
+    "H150_h040-zero90",
+    "H150_h080-a90-i00"
+  ],
+  "wide_definition": [
+    "parameters/amplitude_H150_four_measured_shoulder_L3_to_wide_4f20805d.json",
+    "0c48cfae304e5a00c228322a5e2ad23d4036058d33555cdb075c50c9b9074d51"
+  ],
+  "sources": {
+    "scripts/amplitude_remaining_five_wide_source_inputs_4f20805d.py": "36a62ec0b3935e86c32e6fc50710c5f40f45de16d57a44e43d6f9ea2868a4fb0",
+    "scripts/amplitude_remaining_five_wide_anchors_4f20805d.py": "6179ccca0616ae751ea5be203366808187cfb2c0a3054af73a543c10dedc319c",
+    "scripts/amplitude_measured_outer_L3_to_wide_4f20805d.py": "efbb3387ed0dad81468759e77328e06280a3fbeb55d76e8466c22a8a4caca5d9",
+    "scripts/amplitude_measured_outer_L3_wide_metric_4f20805d.py": "23607702b9915b6792217de287017a33b29640b30b0d9455d39cf0d71b6b4906",
+    "scripts/amplitude_H010_distal_shoulder_relaxation_4f20805d.py": "476158b40a209f4cbd9167bccca37e0103273a7cf62998591211276c0f6c092e",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_L4_peak_band_basis_4f20805d.py": "e7a51cb36748e979dffb4992c38ef7726fa6dcc38b6daea8e3d06a110c84f888",
+    "scripts/amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+    "scripts/amplitude_measured_meridian_pair_inputs_4f20805d.py": "a55a57eaab4877b65e1b46863675292b06b9e7372cdf225d57223b6132b1ef38",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8"
+  },
+  "reason": "Across these fields the largest exterior strain difference is near material q=.271. The largest bending-energy redistribution is in [.27146,.27466]. The eight retained wide meridian columns overlap this region.",
+  "signed_H150_wide_operator": {
+    "producer": "47304670579/1/H150-measured-h010-three-h040-full90-broad-meridian-actual-relaxation/15827896670/ea727c9f534ffeb4db51b37074b87c3819deb853ea65e224197b78e1b9355cef",
+    "source_sha": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+    "entry_sha256": "efbb3387ed0dad81468759e77328e06280a3fbeb55d76e8466c22a8a4caca5d9",
+    "manifest_git_blob_sha1": "75c783110acffd17f82fafbbbe2b13cba8443396",
+    "manifest_bytes": 104852
+  }
+}
