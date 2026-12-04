@@ -1,0 +1,234 @@
+{
+  "contract": "fdda1e62cd483fd8f0f8bdf4abba429a4046674bb98af03ae214eda7598e5839",
+  "structure": {
+    "old_M": 5,
+    "new_M": 7,
+    "K": 81,
+    "old_size": 2688,
+    "new_size": 3660,
+    "new_cartesian_coordinates": 972,
+    "unchanged_extra_fields": 15,
+    "material_rings": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ],
+    "levels": [
+      {
+        "old_size": 2688,
+        "new_size": 3660,
+        "meridian_columns": 81,
+        "retained_coordinate_sha256": "baa73c53ba81654c8003fff1d726697928050894fdc07d2a6d6fb01e3f5fdbe1"
+      }
+    ],
+    "new_natural_metric_rank_checked": false
+  },
+  "registered_transfer": {
+    "old_x_sha256": "97effa453e4b79e536bc98c4772c232e67eaa676a8a74082f85e898432f66108",
+    "embedded_x_sha256": "51caa36889e299c61f473a2e3b1270d9fb51ec2d3ae6ec90191c024a346ca994",
+    "retained_indices_sha256": "baa73c53ba81654c8003fff1d726697928050894fdc07d2a6d6fb01e3f5fdbe1",
+    "new_zero_coordinates": 972,
+    "independent_points": 456,
+    "native_six_jets_also_checked": true,
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "six_jet_absolute": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjoint_relative": 2.1881845563705523e-15,
+    "control_change_mm": 0.0,
+    "body_gauge_change": 0.0,
+    "registered_C_S_mm": [
+      8.299791925934638,
+      0.0
+    ]
+  },
+  "independent_added_columns": {
+    "old_M": 5,
+    "new_M": 7,
+    "first_global_mode_row": 11,
+    "worst_column_index_format": "added-mode row starting at first_global_mode_row, then meridian column (zero-based)",
+    "scalar_columns": 324,
+    "cartesian_coordinates": 972,
+    "spherical_columns": 324,
+    "local_columns": 0,
+    "source_native_and_independent_material_points": 59848,
+    "maximum_relative_bound_by_jet": [
+      1.0125646668906084e-13,
+      9.942537164564657e-14,
+      1.0309405586841846e-13,
+      6.310225867733439e-14,
+      1.012629608250042e-13,
+      1.0485852361340024e-13
+    ],
+    "maximum_absolute_bound_by_jet": [
+      1.2967404927621828e-13,
+      4.796163466380676e-12,
+      7.921641422756122e-13,
+      1.4995293895481154e-10,
+      2.930883969560832e-11,
+      4.834332787790271e-12
+    ],
+    "worst_column_by_jet": [
+      [
+        0,
+        77
+      ],
+      [
+        0,
+        77
+      ],
+      [
+        0,
+        77
+      ],
+      [
+        0,
+        77
+      ],
+      [
+        0,
+        77
+      ],
+      [
+        0,
+        77
+      ]
+    ],
+    "method": "Normalized associated Legendre functions and polar ODE, independent truncated powers, explicit azimuthal sine/cosine derivatives on every Cartesian column.",
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "original_sources": {
+    "3": {
+      "six_jet_relative": [
+        5.677021658932744e-16,
+        3.501841805008506e-16,
+        3.08588437775423e-16,
+        7.124011129680049e-16,
+        3.5297429754242835e-16,
+        5.388699223548197e-16
+      ],
+      "native_grid_raw_equal": false,
+      "different_native_arrays": [
+        "dqq",
+        "polqq",
+        "y0",
+        "yr",
+        "samples"
+      ],
+      "native_four_point_rule": {
+        "q_max_abs": 2.220446049250313e-16,
+        "w_max_abs": 7.632783294297951e-17,
+        "side_equal": true,
+        "angular_max_abs": 0.0
+      },
+      "reference_three_actions_relative": 7.337097868111158e-16,
+      "ring_error_mm": 0.0,
+      "control_rows_relative": 5.204170427930421e-17,
+      "gauge_rows_relative": 1.0556510314405686e-15,
+      "actual_control_error_mm": 0.0,
+      "pose_inf": 5.329070518200751e-15,
+      "exact_source_rule": {
+        "original_nodes_and_weights": true,
+        "recovered_Gauss_scalars": false
+      },
+      "old_source_array_replay": {
+        "energy_J": 3.68384480590859e-06,
+        "membrane_J": 2.1856411756623652e-07,
+        "bending_J": 3.4652806883423533e-06,
+        "mid_abs": 8.709498350228375e-05,
+        "exterior_abs": 0.00023452850692242126,
+        "interior_abs": 0.00022654026249071721,
+        "force_N": 4.635556465591717e-10,
+        "projected_inf": 2.1263651939478628e-10
+      }
+    },
+    "5": {
+      "six_jet_relative": [
+        5.677021658932744e-16,
+        3.501841805008506e-16,
+        3.08588437775423e-16,
+        7.124011129680049e-16,
+        3.5297429754242835e-16,
+        5.388699223548197e-16
+      ],
+      "native_grid_raw_equal": false,
+      "different_native_arrays": [
+        "dqq",
+        "polqq",
+        "y0",
+        "yr",
+        "samples"
+      ],
+      "native_four_point_rule": {
+        "q_max_abs": 2.220446049250313e-16,
+        "w_max_abs": 7.632783294297951e-17,
+        "side_equal": true,
+        "angular_max_abs": 0.0
+      },
+      "reference_three_actions_relative": 7.337097868111158e-16,
+      "ring_error_mm": 0.0,
+      "control_rows_relative": 5.204170427930421e-17,
+      "gauge_rows_relative": 1.0556510314405686e-15,
+      "actual_control_error_mm": 0.0,
+      "pose_inf": 5.329070518200751e-15,
+      "exact_source_rule": {
+        "original_nodes_and_weights": true,
+        "recovered_Gauss_scalars": false
+      },
+      "old_source_array_replay": {
+        "energy_J": 3.6838448070371854e-06,
+        "membrane_J": 2.1856411746027566e-07,
+        "bending_J": 3.4652806895769097e-06,
+        "mid_abs": 8.709440455571612e-05,
+        "exterior_abs": 0.0002345292273295399,
+        "interior_abs": 0.00022654117613350969,
+        "force_N": 4.653002122056299e-10,
+        "projected_inf": 1.9292013315628728e-10
+      }
+    }
+  },
+  "shared_native_reference": {
+    "shared_components": {
+      "component_pointer": "reference_matrices/original48_M7_components.json",
+      "component_pointer_sha256": "b0eebd8d0ec018e9cc3ef03487ba0395682baf49ef90290e88155d936c9c87b4",
+      "membrane_per_h_sha256": "22424679276c2528a0f8ff2f5f372d1916383a035ecbf74fe2b75e0e4190e90f",
+      "bending_per_h3_sha256": "4888ae0213256f07f49d678965778a7852e7bdaf2098b996b6b3b797cc28893b",
+      "structural_identity": "18576f12a25d06bda7dd9e4b7fdb137cef6c078ceaee02af9f1a214e52fba0bb",
+      "done": 464,
+      "reused_rows": 464,
+      "native_reference_action_relative": 1.5977720136857445e-15,
+      "individual_component_action_relative": {
+        "membrane": 1.7383681131471241e-15,
+        "bending": 1.6960260310419667e-15
+      },
+      "reference_seed_h_mm": 0.05,
+      "actual_native_metric_sha256": "e4e4107418412e6da871e1b2bf05d2ce33c3ad0f01d2da22cd9db87010acccc4",
+      "state": "18576f12a25d06bda7dd9e4b7fdb137cef6c078ceaee02af9f1a214e52fba0bb-0789cf0a03026c116aa197ca25fb6afc5a4b7ee53a32527638142faeb59517a0-464"
+    },
+    "shared_material_axes_exact": true,
+    "retained_dimension": 2940,
+    "added_dimension": 720,
+    "coupling_resume_row": 0,
+    "native_rows": 464,
+    "native_metric_reference_h_mm": 0.05,
+    "retained_block_reused": true,
+    "native_reference_action_relative": 1.9258405462163175e-15,
+    "identity": "80a01f71afd6b38d0c5a313669adb0526f553aa92d7fa87cb06cf416af68d718",
+    "matrix_sha256": "302327d4eac9fd410ac25532ba0a34f74e164422a282fdf7d61fe0f77974c4f1"
+  },
+  "natural_metric_sha256": "302327d4eac9fd410ac25532ba0a34f74e164422a282fdf7d61fe0f77974c4f1",
+  "old_M5_source_tangent_recomputed": false,
+  "old_center_optimization_performed": false
+}
