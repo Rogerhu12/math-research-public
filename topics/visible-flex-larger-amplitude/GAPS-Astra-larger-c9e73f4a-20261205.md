@@ -12,8 +12,14 @@ R1306 对旧帽和旧 $g$ 的闭合给出真正排除。R1308 支付新帽、新
 
 [R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)把静态球上**存在任意材料旋转**改写为真实整面保角因子给出的六维矩阵存在非零核，并给出每个候选流在整个区间上的最优固定度量误差。对于三镜、非常曲率的球，所有可能旋转的极点必须是三个实际空间坐标轴交点对中的一对；另外两对具有相同内蕴 Gauss 曲率。于是三个真实轴点对曲率各异便足以完全排除该固定像，且无需数值保角坐标。旧真滚盘的极点曲率零，2228 两个腰轴点的全二阶数值给异号；后两数尚需可靠包围才能用于严格排除。曲率不等本身不给 $10^{-6}$ 的误差下界。可改变整个空间图再寻找本征的旋转流；只重标相同图的整像位移始终为零，需在真正可搬运的标片接缝另付共同度量、整像区分及全时法管。
 
+## 实际整面流、真实材料相位与闭合
+
+[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)已在真实单位经速肩、C²正交帽/镜缝的表示下支付C²面积密度、全极强C²材料作用，并把圆平均固定g的全时最大谱误差等同为单个整面空间最大误差。该正则性子缺口已缩小；实际肩的混合/角向度量方程、整体空间几何及非零像差仍开。
+
+对已空间闭合的自由设计，设实际诱导度量为 $I$，$h$ 在球面恰有两个 Morse 极点。其水平圈的 Hamilton 流周期为 $T(c)=\int_{h=c}d\ell_I/|\nabla_I h|$。由余面积公式，$J=\operatorname{Area}_I\{h<c\}/(2\pi)$ 满足 $dJ/dc=T(c)/(2\pi)$，其真实流所有水平圈均在 $2\pi$ 返回。在非极盘区可由原生有符号径坐标上的 $h_s>0$ 保证无临界点，极盘用真公式检查。两条经向镜面使每圈四段的面积积分相同，故 $\pi/2$ 确实交换两组腰部对径标。若用任意真实半径函数 $r(s)$ 的硬旋转盘，其固定角钟的势为 $\pm\int r(s)\,ds+\mathrm{const}$。这些构造可直接在实际闭世界提供材料周期和幅度见证；尚需计算该流的真实整域 Gram，并冻结同一 $g$ 作精化。自由肩的平面接腰未闭时，重新定钟不能修补位置或二阶连接。八标镜面双体的通用平方误差公式已在 [R1243](results/R1243-an-oblique-spherical-spindle-disk-on-a-thick-nonconvex-closed-comparison.md) 给出；新 Bonnet 帽需要新实物上的参数和直径、全时厚度以及整肩共同度量。
+
 ## 邻题与换物件
 
 - [母题 R9036](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)的固定输入、全时管和五网格可复用；[R9032](../visible-flexible-closed-surface/results/R9032-bf5e-all-time-material-and-image-upper-bounds.md)严证原命名族材料比小于 .171259。
-- [邻题同轴同向双盘](../visible-flex-new-mechanism/results/R938-two-coaxial-evenly-oriented-planar-poles-on-a-rounded-u-shaped-sheet-have-a-strict-thickness-and-material-amplitude-budget.md)已有真闭球 $D<4.49$、reach $>.46699$；在两极实现相反材料角向即可用两单位圆得 $\delta_{\rm mat}\ge\sqrt2$。实际 U 形产品的前后内距失配排除直接重标；邻题正改变整个空间连接区。[进度](../visible-flex-new-mechanism/HANDOFF.md)。
+- [邻题同轴同向双盘](../visible-flex-new-mechanism/results/R938-two-coaxial-evenly-oriented-planar-poles-on-a-rounded-u-shaped-sheet-have-a-strict-thickness-and-material-amplitude-budget.md)已有真闭球 $D<4.49$、reach $>.46699$；在两极实现相反材料角向即可用两单位圆得 $\delta_{\rm mat}\ge\sqrt2$。实际 U 形产品的前后内距失配排除直接重标。首个真实全空间连接区 run47417579394 的独立两网 Gram 为 7.97784／7.45573，主曲率为 38.2391／6.10585，该次变形没有继承厚度。其余强肩在真实半弧长兑现，整闭仍待。[相邻试算](../visible-flex-new-mechanism/notes/2026-12-04-47417579394-the-exact-thick-u-seed-has-poor-material-conditioning-and-its-first-free-bridge-develops-off-grid-curvature-peaks.md)。
 - Hu (2026), *Smooth isometric bending of a closed sphere*, 定理 2.5、10.3，给出定性精确闭族；其选非径向解的 $q$ 改变设计度量，同一度量的变量是相位，内外平领均逐点固定；宏幅未付。[作者论文](https://hexagonmath.org/2611.00534v1)。

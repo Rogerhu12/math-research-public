@@ -6,9 +6,15 @@
 
 本轮已读根/课题/定义README、上轮H/open/log及全部当前分支notes。执行器重置后于2026-12-05 04:46–04:50（Asia/Taipei）恢复公共部分浅克隆/稀疏索引并真实pull到 **2a0b9d734cb497b14f23ae074b830bf90840c052**，相对上次1a84cc4e的两README差异为空；根/topic blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。私库重新部分克隆根目录并真实pull到 **dd8c51b52303140083b35fc9aabf1ec94a94a351**，根blob f91824ac60d4bc6180e9920d249caacfde83f714不变，QUEUE仍本会话进行中。最新API规则核e36fd9b64d7a42940057fb559a2abb24b719952c，两README不变；API核不冒称pull。
 
-04:56左右执行器再次重置，先将完整未推源码在内存重建、核SHA并普通快进发布。05:04恢复根目录稀疏partial clone并真实pull到 **1ca4b20a22dcfcc320a39b2e0f0306c2b78da6cf**，此次两README差异空且blob仍同上。当前公共工作树 `/tmp/larger-c9e73f4a-root-checkout` 仅检出根，按需读取题内文件；继续至少每小时真pull及差异核。原私库真实pull事实已付，其暂存树在重置中丢失可按根稀疏恢复。05:14执行器再报502，完整未推文本已留内存，按根8/17小文本普通快进继续。终端恢复即回CLI提交推送，不force。根15仅存源/参数/run/SHA，大数据只工件，topic<200000000B；全局子代理保持。
+04:56左右执行器再次重置，先将完整未推源码在内存重建、核SHA并普通快进发布。05:04恢复根目录稀疏partial clone并真实pull到 **1ca4b20a22dcfcc320a39b2e0f0306c2b78da6cf**，此次两README差异空且blob仍同上。当前公共工作树 `/tmp/larger-c9e73f4a-root-checkout` 仅检出根，按需读取题内文件；继续至少每小时真pull及差异核。原私库真实pull事实已付，其暂存树在重置中丢失可按根稀疏恢复。05:14执行器再报502，完整未推文本已留内存，按根8/17小文本普通快进继续。随后终端恢复，根目录partial clone真实pull到 **2bd54d52f7f5a8f520e078731e31c283c33922c4**，两README blob仍同上、差异空；本条证明回到CLI普通提交推送，不force。首次push遇NFF，已立即真实pull --rebase到 **6959ff4492077e0c6235d4f23bda8d0e6a5390d5**，再次核两README差异空。根15仅存源/参数/run/SHA，大数据只工件，topic<200000000B；全局子代理保持。
 
 完整旧科学断点见[上一H全文](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[当前GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[接手实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。下列更新不取消旧任务或重算既有结论。
+
+本条发布NFF后真实pull/rebase及两README无差异核：d57bd1647e5634849c822c2269684003c181a083。
+
+本条发布NFF后真实pull/rebase及两README无差异核：4e4683b133a1d72c1b778012704fc3148dd5fedc。
+
+本条发布NFF后真实pull/rebase及两README无差异核：97bafee862b8d96bd77b17ee278ef4bfdb53e348。
 
 ## 当前可工作的完整曲面
 
@@ -26,6 +32,8 @@
 - R1307：共同无限平权遗漏法向势响应，仅排指定有界C²表达。
 - R1308：真强腰/两交叉帽的整球连续Codazzi张量及统一高模逆；Gauss未解。
 - **[R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)**：全未知材料圆作用的六维精确判据、实际矩阵流和全时最优固定g误差；三镜面下只有三条可能轴，另两轴处K及整镜腰K必须相等。当前2228极盘K=0、两轴腰K约+9.2864/−1.8917仅为数值读数，未声称严格或ppm排除。新构造可直接约束真实腰K一致并改形。
+
+- **[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)**：真实单位经速且焊缝正交时，面积密度跨C²缝为C²，给全极强C²材料圆作用；圆平均固定g的全时谱误差等于单时整面误差。尚需实际肩的两余Gram、厚度和真像差。
 
 ## 已读真实.20内带，外肩仍坏
 

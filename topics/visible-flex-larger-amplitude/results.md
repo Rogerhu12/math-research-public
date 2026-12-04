@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)**：真实单位弧长肩的C²帽/镜缝上，面积钟及全时材料作用为C²；一个圆平均固定g的全时谱误差恰等单时整面误差。明确实际纬线表示仍须解混合/角向度量行，纯滑移像差为零。
+
 [逐条结论及来源](https://github.com/Rogerhu12/math-research-public/blob/56663882b101566dc1d85aacf8f388a33b3f6d5a/topics/visible-flex-larger-amplitude/results.md#L5-L202)
 
 ## 最近已发表入口
