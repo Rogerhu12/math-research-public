@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-five-original-half-amplitude-fields-L2-to-L3-actual-source",
+      "script": "amplitude_H060_five_half_amplitude_L3_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
+        "--plan-sha",
+        "36ff73ed36c4e6560fa0284f28c02e76c82b476bf8ffda342f2156af05deb571",
+        "--minutes",
+        "273",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}
