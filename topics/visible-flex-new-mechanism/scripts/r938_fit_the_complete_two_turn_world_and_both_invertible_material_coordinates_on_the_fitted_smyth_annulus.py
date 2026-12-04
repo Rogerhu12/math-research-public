@@ -304,13 +304,13 @@ def main():
     xh,nh=sparse(xh,nh/mag(nh)[:,None],1100)
     raw=Path('physical-longitude-8-1-1-definition.npz');base=Path('two-ended-spatial-turn-8-registered-definition.npz')
     obj,par,d=restore(raw,base)
-    cut,bend,pole,axis,phase,*_=par
+    cut,bend,pole,axis,hard_phase,*_=par
     cap=ReleasedReceiver(cut,bend,pole,axis,start=.17)
     cx,cn=cap.cloud(27,113);hard=(np.vstack((xh,cx)),np.vstack((nh,cn)))
     small=sparse(hard[0],hard[1],600)
     class Shift:
         def __init__(self):self.cut=cut
-        def jet(self,r,u):return cap.jet(r,u+phase)
+        def jet(self,r,u):return cap.jet(r,u+hard_phase)
     rec=dict(definition_sha256=hashlib.sha256(raw.read_bytes()).hexdigest(),turns_sha256=hashlib.sha256(base.read_bytes()).hexdigest(),
              old_LP_or_flow_integrations=0,steps=[],versions=[])
     def save():
