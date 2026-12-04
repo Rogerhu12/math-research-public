@@ -98,7 +98,12 @@ def main():
             aa=A*t[1]**2+Q*v[1]**2;cc=A*t[1]*t[2]+Q*v[1]*v[2];bb=A*t[2]**2+Q*v[2]**2
             h=shoot.norm(W[1]);hu=shoot.norm(W[2]);rv=h/np.sqrt(aa)-1
             angular=hu/np.sqrt(bb)-1;cs=shoot.dot(W[1],W[2])/(h*hu)-cc/np.sqrt(aa*bb)
-            return dict(minimum_signed=float(rv.min()),maximum_signed=float(rv.max()),rms=float(np.sqrt(np.mean(rv**2))),
+            turn=shoot.norm(np.cross(W[1],W[3]))/(h*h)
+            n=np.cross(W[2],W[1]);n/=shoot.norm(n)[...,None]
+            normal_curvature=shoot.dot(n,W[3])/(h*h)
+            total=float(L)*np.trapezoid(turn,x,axis=0)
+            return dict(maximum_meridian_curvature=float(np.max(turn/h)),maximum_absolute_meridian_normal_curvature=float(np.max(abs(normal_curvature))),
+                radial_total_turn=[float(total.min()),float(total.max())],minimum_signed=float(rv.min()),maximum_signed=float(rv.max()),rms=float(np.sqrt(np.mean(rv**2))),
                 angular_speed_rms=float(np.sqrt(np.mean(angular**2))),angular_cosine_rms=float(np.sqrt(np.mean(cs**2))))
         def ends(f,dh):
             dif=f.nodes[[0,-1]]-Y.nodes[[0,-1]];dif[1,0,0,2]-=dh
@@ -112,7 +117,7 @@ def main():
         window=Y.x[[min(stop-1,int(abs(Y.x-f).argmin())) for f in o['velocity_window'][:3]]+[stop]]
         doc['target_window']=window.tolist();save()
         family=shoot.Paths(Y,reg,cz,ref,window,o['shoot_angles'],o['shoot_order'])
-        best=None;lowest=None
+        best=None;lowest=None;rejected=[]
         def save_field(Z,dh,tag):
             f=out/(tag+'.npz')
             np.savez_compressed(f,x=Z.x,L=str(L),nodes=Z.nodes,labels=cz,reference=cfg['new_metric']['selected']['sha256'],
@@ -139,7 +144,20 @@ def main():
                 k=objective(z,sc);trial['score']=k;trial['position']=save_field(Z,dh,'physical-speed-shot-%02d'%i)
                 if best is None or k<best[0]:best=(k,i,Z,dh,ch)
                 if lowest is None or speed['rms']<lowest[0]:lowest=(speed['rms'],i)
+            else:rejected.append((objective(z,sc),i,Z,dh))
             save()
+        doc['bounded_partial_shots']=[]
+        for _,i,Z,d0 in sorted(rejected,key=lambda row:row[0])[:o['mixed_shots']]:
+            for f0 in o['partial_fractions']:
+                part=bound.Position(Y.x,Y.L,Y.nodes+f0*(Z.nodes-Y.nodes));dh=f0*d0
+                ch=certify(part);item=dict(source_shot=i,physical_fraction=f0,whole_graph=ch);doc['bounded_partial_shots'].append(item);save()
+                if not admissible(ch):continue
+                z,gm,gn=views(part,dh);speed=speed_data(part);k=objective(z,sc)
+                j=len(o['shots'])+len(doc['bounded_partial_shots'])-1
+                item.update(index=j,objectives=z.tolist(),score=k,speed=speed,two_full_angle_endpoint_jet_bounds=ends(part,dh),
+                    position=save_field(part,dh,'bounded-partial-physical-shot-%02d'%j));save()
+                if best is None or k<best[0]:best=(k,j,part,dh,ch)
+                if lowest is None or speed['rms']<lowest[0]:lowest=(speed['rms'],j)
         if best is None:
             field=Y;dh=0.;doc.update(retained_parent=True,chosen_index=None,lowest_speed_error_index=None)
         else:
