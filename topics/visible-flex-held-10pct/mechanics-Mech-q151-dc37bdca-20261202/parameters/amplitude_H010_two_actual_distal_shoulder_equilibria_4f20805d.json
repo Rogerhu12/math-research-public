@@ -1,0 +1,69 @@
+{
+  "locator_plan": [
+    "parameters/amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.json",
+    "efa129c5a1acb5803b034a6942fff40a9ab414665a80542a949581fb4816806c"
+  ],
+  "locator_result": [
+    "results/runs/47348018379/extension-1-H010-two-actual-3711-3975-equator-and-shoulder-redistributions/output/measured_meridian_pairs.json",
+    "f925c9a010ceedb6ccf7f2bba393aa4ef7aad2270a690ed0299539ceaf96d003"
+  ],
+  "fields": {
+    "H150_h010-a90-i00": {
+      "result_sha256": "ab6f2451def6450182fc896122b7910997d17d7c2e47c14fdc13976542417d4c",
+      "x_sha256": "9e7c8f939bae54831df07b08e5e2c5d61d308501ad881fb99678965789f58432"
+    },
+    "H150_h010-zero90": {
+      "result_sha256": "e4ab93c127e3a9623dcd08c3c800b5d4ab8be3e64a490ddf103b28e139ef5c4e",
+      "x_sha256": "4a6245adf756d353436745b62823f72188a33e48e3949cd4d9579acd60393b29"
+    }
+  },
+  "metric_document_sha256": "67cad2287aaad55d2ef8b605deb6500c831869d8d8c66aeae9b3b6dbd54602f4",
+  "parent_component_sha256": {
+    "bending": "0771191ece34365f8f0823e4ee37b0d9ae0a0588807126b68c43719e50050fad",
+    "membrane": "982f125f9459584ec64caf15b3e519f4efc745f024a3de51331897d7b29cf7a6"
+  },
+  "target_positive_band_knots": [
+    [
+      0.14,
+      0.184,
+      0.208,
+      0.229,
+      0.255,
+      0.289
+    ],
+    [
+      0.214,
+      0.282,
+      0.335,
+      0.391,
+      0.474,
+      0.65
+    ]
+  ],
+  "maximum_knot_offset": 0.007,
+  "support_selection": "The first band covers the observed physical-face maxima at q=0.220\u20130.222. The overlapping second band spans the largest local face differences at q=0.286\u20130.374 and the measured membrane redistribution at shoulder median q=0.361, including its q80=0.508/0.549. Controls are the two original rings. The support is a trial-space choice requiring actual neighboring-field comparison.",
+  "sources": {
+    "scripts/amplitude_H010_distal_shoulder_fields_4f20805d.py": "79e3f67dfce05f15361753d55b50557b7ebb6d5029d50d6716e73bc69d627c53",
+    "scripts/amplitude_H010_distal_shoulder_relaxation_4f20805d.py": "476158b40a209f4cbd9167bccca37e0103273a7cf62998591211276c0f6c092e",
+    "scripts/amplitude_H010_distal_shoulder_subspace_4f20805d.py": "156ce42d2b6841b0f0f901fcb2f8310b626f3496637baed02d1bf1ebbf5d0460",
+    "scripts/amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.py": "436bd8d809821cc2dd346bb83fe7d901f36c00c345cd31b93bd111d849ecbf99",
+    "scripts/amplitude_L4_peak_band_basis_4f20805d.py": "e7a51cb36748e979dffb4992c38ef7726fa6dcc38b6daea8e3d06a110c84f888",
+    "scripts/amplitude_actual_L2_zero_well_to_L3_4f20805d.py": "9614f9a3bca36c9e21f23cbf3ad2fd69313d546156644ea8a81573a33a2711ae",
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+    "scripts/amplitude_actual_canonical_F5_first_point_4f20805d.py": "1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "scripts/amplitude_fixed_path_angular_source_4f20805d.py": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "scripts/amplitude_measured_meridian_pair_distributions_4f20805d.py": "1f9de21c0b961c56f32fc842cb59d9e6f8a8b2cea5f9b11f6153224e3240282b",
+    "scripts/amplitude_measured_meridian_pair_inputs_4f20805d.py": "a55a57eaab4877b65e1b46863675292b06b9e7372cdf225d57223b6132b1ef38",
+    "scripts/amplitude_measured_outer_L3_to_wide_4f20805d.py": "efbb3387ed0dad81468759e77328e06280a3fbeb55d76e8466c22a8a4caca5d9",
+    "scripts/amplitude_measured_outer_L3_wide_inputs_4f20805d.py": "2d525c484ded893ae7baf61f4b85ddf745555a1f4c27db3c5fc534281f6677da",
+    "scripts/amplitude_measured_outer_L3_wide_metric_4f20805d.py": "23607702b9915b6792217de287017a33b29640b30b0d9455d39cf0d71b6b4906",
+    "scripts/amplitude_measured_shoulder_second_space_4f20805d.py": "c2b7dae1ad7466b42171cb36191c44143407083c74d6e2ca5f00effdc915350d",
+    "scripts/amplitude_measured_wide_parent_fields_4f20805d.py": "691d136fc174c1e415a0b8a50ab416a7ce4d8c2294dde05c27e1bf9bb5109372",
+    "scripts/amplitude_measured_wide_parent_source_relaxation_4f20805d.py": "0ecaf92c4b5b092353e6996b710239940b21a60c55bd07f93eb672070d236096",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc",
+    "scripts/amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py": "ace2bba1e8a5587571a61b79da3deba3b3547f0359a3b00744b36f2a1c742e7a"
+  }
+}

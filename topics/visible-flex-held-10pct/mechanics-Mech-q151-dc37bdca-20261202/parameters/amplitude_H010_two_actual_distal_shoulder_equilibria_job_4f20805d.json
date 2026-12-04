@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-two-actual-3975-to-4239-overlapping-shoulder-supports",
+      "script": "amplitude_H010_distal_shoulder_relaxation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_two_actual_distal_shoulder_equilibria_4f20805d.json",
+        "--plan-sha",
+        "6b9532dd62fe3c7b98d5f5f63c3e854111cca9427e60634d761e70139df4f9d6",
+        "--minutes",
+        "266",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}
