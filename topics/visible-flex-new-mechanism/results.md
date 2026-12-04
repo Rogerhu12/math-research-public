@@ -1,5 +1,11 @@
 # 结果索引
 
+## 极高全类排除、真实标记腰与闭合双经线（2026-12-04 15:30 UTC）
+
+- [固定 $H=1.06$ 的全部四分之一交换双镜桥在一 ppm 下排除](results/R938-the-fixed-moderate-smyth-poles-exclude-every-quarter-swapped-mirror-bridge-at-one-part-per-million.md)，依据真极盘边界的有向射线和内切球。此前[三个未穿轴的正径整图](notes/2026-12-04-47361300024-the-positive-moderate-smyth-height-strips-are-unfolded-but-retain-a-long-quarter-shifted-shortcut.md)是同一已排输入上的实际试算。
+- [圆角正方形腰带的整片交叉球与有正体积的运动标记](results/R938-a-rounded-square-cylindrical-belt-supplies-a-real-moving-window-for-the-moderate-smyth-poles.md)给出可用于改摆位真极盘的材料位移与变像预算。
+- [同一连续目标半径和精确闭合的双极经线](notes/2026-12-04-47363322120-a-continuous-common-polar-clock-closes-both-exact-spatial-meridians.md)、[保持两开领的宽冠空间弯曲及独立短路](notes/2026-12-04-47363827616-two-horizontal-world-bends-lengthen-the-shortest-registered-wide-chains-while-keeping-both-hard-collars.md)分属两种硬口。
+
 ## 真实极盘、三种整桥和两个独立物理分支（2026-12-04 14:56 UTC）
 
 - [较强曲率双 Smyth 极盘的全域直径、法管和材料幅度](results/R938-two-moderately-curved-smyth-poles-leave-a-certified-diameter-budget-for-their-entire-inward-ball-centers.md)，并见[第一次完整柱环和双镜共同钟](notes/2026-12-04-47359052359-the-moderate-smyth-meridians-close-but-their-first-three-cylindrical-annuli-fold.md)。真极盘可保留，三种具体连接均失败。
