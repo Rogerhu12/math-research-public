@@ -1,0 +1,36 @@
+{
+  "type": "TimeoutError",
+  "message": "Actual target frame and accepted shell and finger states are resumable",
+  "frames": [
+    {
+      "file": "contact_H020_true_radial_K20_G5_gradient_continue_4f20805d.py",
+      "line": 198,
+      "function": "run"
+    },
+    {
+      "file": "contact_H020_true_radial_gradient_descent_4f20805d.py",
+      "line": 60,
+      "function": "correct"
+    },
+    {
+      "file": "contact_source_predict_correct_4f20805d.py",
+      "line": 63,
+      "function": "read"
+    },
+    {
+      "file": "contact_source_predict_correct_4f20805d.py",
+      "line": 30,
+      "function": "__call__"
+    },
+    {
+      "file": "contact_parent_stream_rule_4f20805d.py",
+      "line": 114,
+      "function": "evaluate"
+    },
+    {
+      "file": "contact_H020_true_radial_K20_G5_gradient_continue_4f20805d.py",
+      "line": 72,
+      "function": "guard"
+    }
+  ]
+}
