@@ -179,3 +179,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ## 2026-12-04，固定两口的倾斜物理经线图
 
 登记工作流 `.github/workflows/visible-r938-tilted-smyth-longitude-graphs-on-the-new-helical-waist-20261204.yml`。恢复已付中等盘和 473708 选中的 H=1.185、A=.71、c=−.31 螺腰参数。在每条世界经度同时夹住两端真切线与位移，使用单调图及两个导数为零的末端位移校正。若共同入口不容许该图，只记录实际见证。否则五个新的截面速度形及两套留出检查全角位置、共同径钟、完整六迹、顺逆法球和直径。旧十九参拟合、倾斜腰和极盘的 PDE 不重算。
+
+### 2026-12-04 16:19 UTC：固定光滑support的实际height材料图
+
+根登记专用 `.github/workflows/visible-r938-true-height-material-world-20261204.yml`。恢复473684首固定body和473699零距真inverse maps；新kernel efe4949d、入口f295ce51，从真实end anchors以物理height解全局两jet，保原材料开领，保存两新全图/逐径行及显式u周期作用的同一角均g诊断。新cfg `computations/true-height-material-world-20261204.json`。不重两已成物理领、旧FD、旧失败钟；所有科学仅该公开Actions，逐块checkpoint/总finally工件。
