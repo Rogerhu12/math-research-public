@@ -4,8 +4,8 @@
 
 ## 实际同步与规则
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-04 07:38:50 UTC / 8e996e6b02d1dbe637a027148e30436309f32cf3**。
-私库最近实际终端 pull 为 **2026-12-04 07:38:50 UTC / 196519dc418aee9a0eff3c094bce11eaf24941f4**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-04 08:04:53 UTC / 47fd64c225d48636886144cd6ddbab6cda94d396**。
+私库最近实际终端 pull 为 **2026-12-04 08:04:52 UTC / fb59ac63e7cd236683710d8ed61d3f36bdb2cde2**；QUEUE本会话/2026-12-02进行中。
 native39：47090535734/job144898631928，公先07:38:41、私/公再07:38:50，07:38:52推033999f0c99d17e606bdbd8c8275331de04fe3b2。根独读push双README和私196519dc418aee9a0eff3c094bce11eaf24941f4的README/QUEUE，三规则/QUEUE同。art15818714096/748/449fed38ee1f，0科学。
 **下次真pull绝限08:38:50 UTC，计划08:08 rerun144898631928。上两句保同步接口。** 每pull/NFF查双README，变化只读差异遵新规；NFF立即pull--rebase重推，禁force。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每小API发布核规则。无附加电脑，根§8准小UTF8 API；科学只公开Actions；数组仅工件。H<10KB/open<30KB/其他文本<100KB/topic<200MB，耗时内含于外。
