@@ -63,6 +63,8 @@ class TrigTable:
             co.append(d);si.append(e)
         i=(np.arange(n)[:,None]*np.arange(N)[None,:])%N
         self.C=np.array(co,dtype=np.int64)[i];self.S=np.array(si,dtype=np.int64)[i]
+        q=6.284/N+1/units
+        self.circle=[interval(np.array(z)/units-q,np.array(z)/units+q) for z in (co,si)]
 
     def hull(self,arr,order,err):
         # arr has dimensions radial Bernstein control, span, frequency, xyz.
@@ -106,6 +108,11 @@ def proof(field,table,lam,R):
     zaxis=interval(lam,lam)
     M=add(add(times(J[0],P[0]),times(J[1],P[1])),times(J[2],times(zaxis,P[2])))
     rr=add(add(square(P[0]),square(P[1])),square(P[2]))
+    # The position at the original left rim has positive projection on
+    # the material angle's unit vector. The straight homotopy to that
+    # unit vector avoids the origin and fixes its winding to one.
+    proj=add(*[times([v[0] for v in P[i]],table.circle[i]) for i in (0,1)])
+    degree_one=float(proj[0].min())>0
     # Use both the coordinate box over each entire cell and the angular
     # interpolation of individual vector-valued Bernstein controls.
     def at(v,side):
@@ -116,5 +123,5 @@ def proof(field,table,lam,R):
         squared_origin_upper=rrmax,origin_upper=float(up(np.sqrt(rrmax))),upper_z_positive=float(P[2][0].min()),
         minimum_azimuth_cell=at(az[0],'min'),minimum_flow_cell=at(M[0],'min'),
         maximum_coordinate_box_radius_cell=at(rr[1],'max'),angular_cells=table.N,radial_cells=len(h),primary_control_absolute_error=float(e),
-        first_radial_control_absolute_error=float(ev),graph=bool(az[0].min()>0 and M[0].min()>0 and P[2][0].min()>0),
+        first_radial_control_absolute_error=float(ev),left_degree_one_lower=float(proj[0].min()),graph=bool(degree_one and az[0].min()>0 and M[0].min()>0 and P[2][0].min()>0),
         within_ball=bool(F(float(rrmax))<F(R)**2))
