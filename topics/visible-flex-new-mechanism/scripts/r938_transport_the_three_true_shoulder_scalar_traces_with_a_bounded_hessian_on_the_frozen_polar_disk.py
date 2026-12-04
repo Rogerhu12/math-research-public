@@ -151,7 +151,7 @@ def direction(gs,c,trust):
     for G in gs:
         D,up,lo,radius=fields(G,c)
         for j,q in enumerate((up,lo)):
-            ix,iu=base.old.targets(q,G.x,G.u,9,12);idx=(ix,iu)
+            ix,iu=base.old.targets(q,G.x,G.u,min(9,len(G.x)),min(12,len(G.u)));idx=(ix,iu)
             def basis(i,k):return model.basis_rows(G.x,G.u,ix,iu,i,k)
             p=np.where(G.x[ix,None]==0,1.,D['p'][ix]);v=D['v'][ix]
             b0=basis(0,0);bs=basis(1,0);bu=basis(0,1)
@@ -165,8 +165,11 @@ def direction(gs,c,trust):
                 top=D['large'][idx][:,None]
                 deriv=np.where(top>B*h0,2*top*dl/B**2,0)-dh
             else:deriv=ddev/np.maximum(radius[idx][:,None],1e-14)-(l+n)/2
-            ep=np.zeros((len(ix),2));ep[:,j]=-1
+            ep=np.zeros((len(ix),3));ep[:,j]=-1
             A.extend(np.column_stack((deriv*scales,ep)));b.extend(-q[idx])
-    result=linprog(np.r_[np.zeros(model.nc),1.,1.],A_ub=np.array(A),b_ub=b,
-        bounds=[(-1.,1.)]*model.nc+[(0,None)]*2,method='highs',options={'time_limit':90})
-    return (result.x[:model.nc]*scales if result.success else None),dict(rows=len(b),columns=model.nc+2,success=bool(result.success),message=str(result.message))
+    for sign in (1.,-1.):
+        block=np.zeros((model.nc,model.nc+3));block[:,:model.nc]=sign*np.eye(model.nc);block[:,-1]=-1
+        A.extend(block);b.extend(np.zeros(model.nc))
+    result=linprog(np.r_[np.zeros(model.nc),1.,1.,.0002],A_ub=np.array(A),b_ub=b,
+        bounds=[(-1.,1.)]*model.nc+[(0,None)]*3,method='highs',options={'time_limit':90})
+    return (result.x[:model.nc]*scales if result.success else None),dict(rows=len(b),columns=model.nc+3,success=bool(result.success),message=str(result.message))
