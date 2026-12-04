@@ -116,10 +116,10 @@ def one(out,h,states,anchors,source):
         turns=[dict(i=i,C_over_C0=1-i/24,U_J=U[i],kind='sampled_minimum' if U[i]<U[i-1] else 'sampled_maximum')
                for i in range(1,23) if (U[i]-U[i-1])*(U[i+1]-U[i])<0]
         brackets=[dict(indices=[i,i+1],C_over_C0=[1-i/24,1-(i+1)/24],signed_radial_forces_N=g[i:i+2])
-                  for i in range(23) if g[i]*g[i+1]<0 and min(abs(g[i]),abs(g[i+1]))>1.e-7]
+                  for i in range(23) if g[i]*g[i+1]<0]
         summaries[str(degree)]=dict(represented_controls=24,highest_sample_index=high,highest_sampled_energy_J=U[high],
             maximum_sampled_increase_above_full_J=U[high]-U[0],lowest_sample_index=low,lowest_sampled_energy_J=U[low],
-            internal_sampled_turns=turns,internal_resolved_reaction_sign_brackets=brackets,
+            internal_sampled_turns=turns,sampled_reaction_sign_brackets=brackets,
             sampled_peak_minus_neighboring_sampled_minimum_J=[dict(high=t['i'],low=v['i'],difference=U[t['i']]-U[v['i']])
                 for j,t in enumerate(turns) if t['kind']=='sampled_maximum' for v in turns[max(0,j-1):j+2] if v['kind']=='sampled_minimum'],
             classified_interior_saddle_barrier_J=None,terminal_connected_to_reference_zero=None)
