@@ -2,6 +2,11 @@
 
 ## 最新完整实物与精度范围
 
+- [跑道截面整环的两项全时共度量、同末宏幅及严格全管](results/R938-two-balanced-twists-on-a-rounded-racetrack-torus-preserve-both-material-diagonals-through-a-thick-large-motion.md)。$D<4.394$、reach $\ge.535$，$\delta_{\rm mat}>1.405$、$\delta_E>.031$；原硬近径又迫同标误差 $>.36$。
+- [474454 的六次真实首／中／末全周期空间变更与同一参考](notes/2026-12-04-47445428229-six-whole-torus-updates-reduce-the-common-metric-error-while-preserving-the-sampled-normal-balls.md)。两独立全集误差 $.547446/.547457$、曲率 $2.0600/2.0603$，$r=.441$ 的两号有限法球无正穿；当前真实 $D$ 上界与连续管未证。
+- [不同于标准圆环的非中心截面厚运动与两点全重标排除](results/R938-a-nontight-torus-with-asymmetric-closed-fibers-has-a-whole-thick-motion-and-a-material-and-hausdorff-gap.md)。标准光滑圆环每个半径比均全局刚性。新非 tight 比较的七点 $.025$ 邻域仍排一 ppm。
+- [474392 同时释放首和后面真闭纤的双周期修正](notes/2026-12-04-47439279581-three-nonlinear-torus-families-close-every-material-fiber-but-the-moving-first-and-later-worlds-lose-their-normal-tubes.md)。
+
 - [非中心对称的真实闭截面生出精确等距解析环带，中心对称类则回到刚圆管](results/R938-centered-transverse-symmetry-forces-the-round-tube-and-asymmetric-closed-fibers-give-exact-analytic-isometric-annuli.md)。已有完整横向周期；纵向完整返回仍开。
 - [474359 六次双周期世界位移变分及三十个真实有限幅位置](notes/2026-12-04-47435906179-periodic-displacements-of-the-actual-helix-torus-fibers-reach-a-large-chord-change-and-lose-the-metric-and-tube.md)。宏弦可达约1，固定参考度量与法管均失败。
 
