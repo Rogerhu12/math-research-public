@@ -16,7 +16,7 @@
 - A’Campo–Bekki–Horawa，arXiv:2612.03407v1，研究 $h^2(A)$ 在 $s=1$ 的 Beilinson 调节子；Theorem 1.4 的具名模曲线范围不能扩为本题普通 $V_pE_d$ 的 Selmer 上界。其 Tate 权也不同。
 - 本轮复核 openai/math 的目录/Lean 清单及 Banwait Statements/Global 的关键 blob，与前会话版本相同。05:35增量已核Hexagon、Zenodo、相关作者GitHub和openai/math；未见新增覆盖本题的定理，详见notes。
 
-在目前已核范围未找到覆盖本题的完整证明；这是检索范围说明，不声称穷尽文献。尚未将未公认外部论证或新预印本用作本会话定理。
+09:25增量：已发表DHRV的输入和分歧范围不含原两行；强Q族的实二次单位p次离散对数恒零，详见notes/literature-increment-derived-hecke-20261204.md。Zhang及Chida–Wakatsuki只核具体范围，未采用未公认预印本黑箱。未见覆盖本题的完整证明；此为已核范围，非穷尽声明。
 
 ## 接续与分工
 
@@ -50,13 +50,15 @@
 
 - R30：四条真实第三曲线标记点非挠、两列根号(+,-)及C11独立第二点给明确fine行；转置Kato提升障碍在每p为奇正维。PT配对等于原唯一finite提升的p局部值，尚未计算，不重命名为已结清R12。
 
-当前工作：反对角两原角色使dominant固定，核全level迹的narrow四点Kummer和与wide Hamilton首末标记；原Waldspurger首导的真Brandt权；R30实际finite提升及原usual上界。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
+新短证排除#55 R24四模型中任一椭圆坐标差为挠的二次点给两自由迹；137侧为新增，219侧引用旧分析并给统一逆图，见notes/three-adic-exclusion-of-quadratic-torsion-differences.md。
+
+当前工作：反对角使dominant固定，核全旧level迹的narrow四点Kummer和及wide两端标记。旧norm-cosets必须保留，不能统写Hamilton；判别式3的JL筛选正在全文审核。另核原Waldspurger首导的实际Brandt权和R30的finite提升/通常上界。R23 primitive有界性已付，仍无原J比较。
 
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，现分别指向本会public6/private7浅部分克隆；08:40共享盘满后把已核验只读private7移至/home/agent并保留稳定符号入口。共享盘与终端多次故障期间原文核对继续，已推结果及context草稿保全。此前多轮502后已恢复并终端推送R28–R30。现本轮终端再次502，继续原文推导并按规矩8/17以API提交小文本。私库使用filter/depth1获取main快照、切新只读分支再对该SHA真实pull/rebase，避免补全浅历史。仅移动本会失败fetch临时包及旧只读clone，未清理他人数据。
+- 本会稳定路径 checkout-public3/private3 分别指向public6/private7浅部分克隆；共享盘满后仅移动已核验的本会只读private7并保留入口。现无可用终端，依根规矩8/17用API保全并提交小文本；恢复后补真实pull/rebase，不清理他人数据。私库仍按filter/depth1快照后真实pull，避免补全历史。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
-- 私库最新main快照的实际 pull `d3f33f20de91b6d833963b65cf56f6b2f600fe02`（2026-12-04T08:25:01.041570+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个BSD会话HANDOFF与指定路线审计已读；本次4个BSD交接变化（484/834/957/d05）已全文核增量：R382–383、R93、R157–158、R470–472均保留原非消失/比较缺口，未给本题新上界。
+- 私库最近实际pull `d3f33f20de91b6d833963b65cf56f6b2f600fe02`（08:25台北）；09:25:06故障期API核main `5f2535a858d7979c6992ac3eaef97ac473afcedc`，根blob `f91824ac60d4bc6180e9920d249caacfde83f714`未变。19个BSD交接与指定路线审计已读；本次484/834/957/d05增量R387–389、R94–95、R161–163、R473–474仍缺原非消失/保阶比较，未付本题上界。API读取未冒称pull。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
@@ -68,5 +70,5 @@
 <!-- LIVE_PULL_END -->
 
 <!-- API_SYNC_BEGIN -->
-故障期API核main `d51293e64f5ffb995bf100b2039436517848fe90`（2026-12-04T09:02:26+08:00），根与题面README blob均未变；此为远端读取，未记实际pull，恢复后补pull。R30评论#53/7397119645、#55/7397213535成功。
+故障期API核公库main `12fe6932b00f9254d9dad968ae1ac075bb62ca0a`（2026-12-04T09:26:00+08:00），根与题面README blob均未变；此为远端读取，未记实际pull，恢复后补pull。R28统一权补篇评论#53/7397443339、#55/7397443688成功。
 <!-- API_SYNC_END -->

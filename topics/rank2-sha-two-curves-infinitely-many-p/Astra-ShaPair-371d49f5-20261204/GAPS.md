@@ -150,4 +150,11 @@ The transposed R12 extension gives a test on the *same* unique crystalline lift 
 
 [新补篇](results/R28-supplement-uniform-ordinary-normalization-near-the-central-weight.md)已付实际两份完整矩的阶乘、CM周期、旧权一étale投影和primitive Katz损失。此前固定权的分母界现可在权趋中心时统一，真实ordinary测试读e_ord(f_A D⁻¹ θ_s^[p])。这缩短归一化缺口，不给该中心非零。
 
-指定residual packet的有限Hecke多项式不能无证投到整个移动level空间；排全Q-new可能引入U_Q和nQ指标。当前另取两原角色互逆，使dominant固定，计算完整旧level迹：narrow系数可接固定四点Kummer曲线，wide系数仍带Norm(nQ²) Hamilton首末标记。形式Dγ U_Q^j Dγ⁻¹只有在真实operator trace中才可循环取消；原q¹或toric matrix coefficient尚须实际比较，不能自动删除其两端。
+指定residual packet的有限Hecke多项式不能无证投到整个移动level空间；排全Q-new可能引入U_Q和nQ指标。当前另取两原角色互逆，使dominant固定，计算完整旧level迹：narrow系数可接固定四点Kummer曲线，wide系数仍带Norm(nQ²)的实际两端标记；旧norm-cosets不可统一简化成Hamilton，判别式3的JL筛选正在全文审核。形式Dγ U_Q^j Dγ⁻¹只有在真实operator trace中才可循环取消；原q¹或toric matrix coefficient尚须实际比较，不能自动删除其两端。
+
+
+### 文献与二次点路线增量
+
+[derived-Hecke核对](notes/literature-increment-derived-hecke-20261204.md)保留DHRV的实际输入和分歧范围；强Q族实二次Stark单位的p次离散对数为零，不能用作原四次项的非零输入。
+
+[三进排除](notes/three-adic-exclusion-of-quadratic-torsion-differences.md)证明#55 R24四模型的二次点若任一因子与共轭之差为挠，至少一条自由迹为零。新增覆盖137坐标；保留两差均非挠的真实转移，不计算R12的局部值。
