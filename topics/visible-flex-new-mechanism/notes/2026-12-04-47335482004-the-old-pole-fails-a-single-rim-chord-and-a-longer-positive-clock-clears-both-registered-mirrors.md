@@ -14,9 +14,9 @@ The signed mirror test uses an additional hypothesis. The candidate is locally c
 
 These two mirrors exclude the **old fixed length at every pole height** under the preceding hypotheses for the finite terminal data. The long mirror chord gives H<.87. On the short mirror the radial displacement is less than .39, the height exceeds .24, the heading is between 1.9 and 2 radians, and 1.4<tan(θ/2)<1.5. The circle and its reflection enforce B<4.5. As BL<2π, there is no extra winding. Projection of the remaining displacement onto its middle heading gives
 
-$
+$$
  L\le r+(H-z)\tan(\theta/2)+\frac{\theta-2\tan(\theta/2)}{B}.
-$
+$$
 
 It follows that H>.24+(1.26−.39+.8/4.5)/1.5>.938. For the half-turned polar frame the outward short-meridian displacement is negative, while its monotone heading ends below π/2 with no available extra turn. Its radial displacement must be positive. This signed-curve argument concerns exact geodesic meridians and the stated convex mirror class. The elementary chord inequality above separately covers a single nonzero tolerance for the fixed pole and metric.
 
