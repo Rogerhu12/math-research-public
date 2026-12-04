@@ -48,14 +48,18 @@ R16 6985825a已证：原完整ind_Q(B_Q)为真CM测试Fθ=AI(λθ²) Petersson�
 
 R17 b4287697已证：在相反χ137、χ219的真实Gaussian辅助族，用k=Q√−30003的固定属字符η得到单个原属周期Pη，其valuation恰为两个原J137/J219之和。无条件v(Pη)≥2；若两条通常主部均无限则≥4，故v=2或3对无界研究p足够。真实首divided row向量多数行非零而其实际全配对恒零，完整证明normalizer及唯一极点；不可丢掉下一阶global泛函。
 
-R18已证：原完整B_Q是三个实际相同单轴乘积的积，故为C_j³；单轴只需χ8(m)Σχ−4(d)。真Hilbert Eisenstein对角eν与单轴theta对角全系数模ϖ²相等，非Eisenstein整局部化后其单CM Petersson首留数为r·ind(B)/[6(1+r)(r−s)]。剩余绝对不可约用固定ℓ=5，p≥7足够；边界不引入变化分母。仍缺首留数非零。Fricke实际为+，不排U_Q=−1新层，笔记已保存。
+R18 03ae4e5e已证：原完整B_Q是三个实际相同单轴乘积的积，故为C_j³；单轴只需χ8(m)Σχ−4(d)。真Hilbert Eisenstein对角eν与单轴theta对角全系数模ϖ²相等，非Eisenstein整局部化后其单CM Petersson首留数为r·ind(B)/[6(1+r)(r−s)]。剩余绝对不可约用固定ℓ=5，p≥7足够；边界不引入变化分母。仍缺首留数非零。Fricke实际为+，不排U_Q=−1新层，笔记已保存。
 
 ## 同步、规则与环境
 
-最近公库实际pull：c2fb4f6cc5e7f96f85d876cb5edb044057d15a13（2026-12-04 22:59:38 UTC）；已读该提交根/题规则，blob均未变。
-最近私库实际pull：0396e5a6cc3e715b91fd6b1335159a5f8e083df6（2026-12-04 22:57:04 UTC）；已读该提交根规则。
+最近公库实际pull：f13c8a8f61445cd2ab65293015ce6afa6f8ab90d（2026-12-04 23:15:07 UTC）；根/题规则blob核对未变。
+最近私库实际pull：f2237662e27bcc5585c28b62af3233341103d1c8（2026-12-04 23:06:16 UTC）；根/题规则blob核对未变。
 根/题blob：公 b9484a599d60e395cafa7258690df32bca330fc2 / 4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714，均无变化。每次实际pull即核差异，至少每小时一次；只读改动并立刻依新规。QUEUE原唯一条目正确。
 
 临时环境重置/502时依根8/17仅用小文本API顺推，API刷新不算git pull；终端已恢复并重建两库部分克隆。R15 c3de60a0、R16 6985825a均native推送，非快进立即rebase重推；规则每次核查。私库先前超时后已在22:57:04 UTC成功pull，公库最近rebase22:57:36 UTC；详情见log。凭据仅命令行临时环境，H<10KB，其余Markdown<100KB。
 
 23:02 UTC执行器再次断开并擦除临时clone；R18本地写入调用未返回成功，未声称native提交。依根8/17先API顺推小文本，再恢复部分克隆；API检查不计实际pull。R15/R16/R17的native成功提交均已远端确认。
+
+23:05/23:06 UTC已重建两库部分克隆并成功native pull，规则未变。workspace无可用块，使用现有临时挂载继续；未删除他人文件。R18 API顺推03ae4e5e已确认，相关评论#86 7426659902、#53 7426660139；#55 R13补告7426660670。
+
+新增原文审计：已刊Hsieh–Yamana§4可提供R18 real-torus展开接口，原向量及变化局部因子仍须核；Thm7.4的weight derivative不是本题tame首留数。已全文读053b会R7实际offdiagonal反例，不能把R12 lift在另一个Q的非零移给原mixed系数。见notes/2026-12-05-hilbert-period-source-scope.md。
