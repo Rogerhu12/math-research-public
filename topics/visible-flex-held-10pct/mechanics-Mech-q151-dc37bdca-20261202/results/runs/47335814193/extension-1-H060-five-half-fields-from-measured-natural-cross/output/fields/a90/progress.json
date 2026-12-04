@@ -1,0 +1,52 @@
+{
+  "contract": "b5a6c3458fc03ae4dca616f7866fe30ca567a07d2d4fdb17f1725cf4fe8f0883",
+  "original": {
+    "producer": "47106720222/1/H060-L2-interiors-phase-source-bank-restored/15726146314/e66081866fbe5b6d74ad514d3b63b136155a3f5bbd3d9c901ac8280b3558fc2e",
+    "document": "points/fixed_a90_down_i12/source_result.json",
+    "document_sha256": "d03c43e1e6b484a826870a1d69037b8b4c8ef11a8a1b9e0ab6fcb412fa0240e8",
+    "field": {
+      "member": "points/fixed_a90_down_i12/states/e6840a2cef603a735fb60ea55d82d40175145a814d039fe09caa9f9553be456e.npz",
+      "x_sha256": "e6840a2cef603a735fb60ea55d82d40175145a814d039fe09caa9f9553be456e",
+      "npz_sha256": "f8586feaf59ef1798ad6bd75917870e082c29660888d4dd0b44bb7b410e0875b",
+      "iteration": 31
+    },
+    "node_contract": "8b0185baa2ca0b4d8197d385666cc7eb7b5343818c1ed7dadabc709a3c5eb7d4"
+  },
+  "actual_previous_parent": {
+    "member": "points/fixed_a90_down_i12/states/e6840a2cef603a735fb60ea55d82d40175145a814d039fe09caa9f9553be456e.npz",
+    "x_sha256": "e6840a2cef603a735fb60ea55d82d40175145a814d039fe09caa9f9553be456e",
+    "npz_sha256": "f8586feaf59ef1798ad6bd75917870e082c29660888d4dd0b44bb7b410e0875b",
+    "iteration": 31
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "U_J": 0.09106476727663626,
+      "full_inf": 0.017335865573825625,
+      "retained_L1_inf": 1.23151093488662e-06,
+      "accepted_step": 0.25
+    },
+    {
+      "iteration": 1,
+      "U_J": 0.09106471860149705,
+      "full_inf": 0.012991669646405425,
+      "retained_L1_inf": 0.0070548972922431265
+    }
+  ],
+  "sample_witness": {
+    "file": "fields/a90/states/236cc41a7bbb522421af9abac327d266ba86a7ac55c64898e5edafb029f892e2-witness.npz",
+    "sha256": "1533f8d131c8db4ad2084627caa4e3629afd79deca22aefc0551285842aa8f2d",
+    "x_sha256": "236cc41a7bbb522421af9abac327d266ba86a7ac55c64898e5edafb029f892e2"
+  },
+  "field": {
+    "member": "fields/a90/states/236cc41a7bbb522421af9abac327d266ba86a7ac55c64898e5edafb029f892e2.npz",
+    "x_sha256": "236cc41a7bbb522421af9abac327d266ba86a7ac55c64898e5edafb029f892e2",
+    "npz_sha256": "4817c2e40edfc7df1a75a374fd834bb897d2390903d52aed28dfe205ee4b6491",
+    "iteration": 1
+  },
+  "status": "correcting",
+  "preconditioner_only_native_eigenvalue_range": [
+    -0.031494875070912844,
+    27.111341129505732
+  ]
+}
