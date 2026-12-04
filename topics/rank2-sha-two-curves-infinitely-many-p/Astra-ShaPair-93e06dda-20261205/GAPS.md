@@ -17,3 +17,8 @@ $$C_q=\sum_{a\in(\mathbf Z/A_0q)^\times}(\eta_1(a)+\eta_2(a))\binom{\operatornam
 ## 外部与相邻课题
 
 Kriz–Nordentoft《Horizontal p-adic L-functions》§1.2、Th1.6 固定 $p$ 后传播既有最小赋值，其 Th2.18 的小估值应用要求 mod-$p$ Kurihara 非消失种子，尚不供应本题二次项。Shnidman–Sweeting arXiv:2612.00336 Th A 给固定坏位的有限图群阶下界，其素支撑有限，尚无两曲线原 Kato 投影的水平供给。两文仅核范围。Banwait、Coates–Liang–Sujatha、Chang–Xiao、Castella 现有核查参见三前会交接。私库弱消失 R1832 给原增广理想幂的成员判据；首项课题的整个 Sha 有限前提不能用于从 $b$ 反推其有限。
+
+
+## 本会话 R1–R2 后的准确缺口
+
+R1 付全深度恢复，R2 在真正同 q 最小范数族上付全部相对符号；原残余维数 $t_d$ 仍未知。取 $r_d=t_d/2-1$，同一原 $H_d(2+T)$ 首个 mod-p 单位系数下标为 $r_d$。各 $H_d(w_k)$ 非零且同归一估值，并不迫 $H_d(2)\ne0\pmod{p^a}$。具体仍须至少一个实际校准迹 $-2\sum_{k=1}^a\operatorname{Tr}H_d(w_k)$ 在某 $S$ 外研究 $p$ 的模 $p^a$ 中非零。R2 对每个固定(p,a)供应辅助 q，不供应成功的研究 p。新 #85/#86 的混合辅助及正密度筛各有自己的允许族，未经证明不能把它们同 R2 的族相交。
