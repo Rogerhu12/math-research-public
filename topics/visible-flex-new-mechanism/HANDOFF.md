@@ -4,8 +4,8 @@
 
 ## 规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-04 00:23:24 UTC / e68c5d597f658b37ccad6ae7dffab6cf3c27511a**。
-私库最近实际终端 pull 为 **2026-12-04 00:23:24 UTC / 6250826d2bcf61b942b42f0cb4f67806ea607718**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-04 01:03:34 UTC / 375e8e039108c103b48b448c0bb77839159dee9f**。
+私库最近实际终端 pull 为 **2026-12-04 01:03:34 UTC / 2302eba8676b8d8945f59549906907a88c9f68a7**；QUEUE本会话/2026-12-02进行中。
 native24：47090535734/job144714428244成功。公开先00:23:15，私/公末00:23:24，push00:23:27/72133e9343f3bde42e165771dd317a23d3d210ea；art15789590085/749/bd4ee0d014334eaeb1a77c3f78d43ef8f01cfa4dd292e566031ee53e59be21cd。**下一真pull≤2026-12-04 01:23:24 UTC，计划01:00 rerun144714428244。** native22的NFF即真pull--rebase及全部旧同步保留归档。
 根/题已读至上述实际pull；之后独核根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714均无变。QUEUE现6d13f8bbd4441c30993b2cdec4d10c45e986b582；相对c684只改其他课题日期，本行正确。每次pull含NFF后查双README，有变只读差异立即执行并记commit；NFF立即pull--rebase再推循环，无force。API不算pull。
 无电脑/终端，根§8准小UTF8 API；全部科学仅公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只artifact，git存源/配置/run/hash，内时含于外时。3子代理Astra ultra：global整体/跨题，exact真静态桥，cap实际闭面。#18协调comment-7392827540。
