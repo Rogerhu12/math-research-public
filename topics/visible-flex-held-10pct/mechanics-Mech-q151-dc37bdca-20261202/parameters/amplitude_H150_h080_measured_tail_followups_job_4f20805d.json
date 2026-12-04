@@ -1,0 +1,42 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h080-five-actual-i23-to-own-signed-zero",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h080_actual_five_terminal_i23_4f20805d.json",
+        "--plan-sha",
+        "b3700fec37f42da3ae16a08869a12c9e2ac7d2d09206fc878620582a9f8ec833",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H150-h080-75-actual-i09-to23-positive-material-G5-odd-orbit",
+      "script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h080_actual_75_positive_odd_orbit_4f20805d.json",
+        "--plan-sha",
+        "030d771dbab31aa7f0e4bede1d21d9cf1c033c7f40e82fabddb2a8b8fa4bf702",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}

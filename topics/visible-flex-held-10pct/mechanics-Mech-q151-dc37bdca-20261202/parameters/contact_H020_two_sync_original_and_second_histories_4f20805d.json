@@ -1,0 +1,58 @@
+{
+  "first_closure": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+  "first_closure_sha256": "48bdd26e1c92e649a2eca8b282bd73f3aea699e85763649da734f05d328eeaa8",
+  "cases": {
+    "h020-fixed-sync": {
+      "first": {
+        "run": "47098040898",
+        "case": "contact-h020-fixed-sync-from130-signed-ancestor",
+        "source_sha": "99cad8dae2df24408aae9ab5fab83855809a6964",
+        "receipt_path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/run.json",
+        "receipt_sha256": "d0144c827b3d7d9e4944d92317831dc66003f6c9634bbcfc99d876de7d25e733",
+        "artifact_id": 15720130586,
+        "zip_sha256": "775631c84cc44beb0b3583851e3b28ea7db6ea2cb68d152afabef159ff977ab5",
+        "zip_bytes": 1430611
+      },
+      "second": {
+        "run": "47267791095",
+        "case": "contact-h020-fixed-sync-actual-second-cycle-from-14-native-curvature",
+        "receipt_path": "results/runs/47267791095/extension-1-contact-h020-fixed-sync-actual-second-cycle-from-14-native-curvature/run.json",
+        "receipt_sha256": "115ac931638250b07b7ef4f571fd438701290ef9e4102300ca7f26cd50a659df",
+        "source_sha": "a66dcadf857ccb2b295569007b57c4f19b958b3f",
+        "artifact_id": 15813158336,
+        "zip_bytes": 1556534,
+        "zip_sha256": "df9aeaef6f97312b9fa6a1a443acdc00888538ff3aa88efc7f0ed40f11d87427"
+      },
+      "second_measured": "results/contact_H020_measured_phase_and_second_turn_received_4f20805d.json",
+      "second_measured_sha256": "0562fd1dc364a4a14a0d1ddc07d1b43c07b6af39c823ba58e5da7fe82f14769f",
+      "second_summary_key": "fixed_sync_second_turn"
+    },
+    "h020-compliant-sync": {
+      "first": {
+        "run": "47050351115",
+        "case": "resume-contact-h020-compliant-sync-L2-releases",
+        "source_sha": "0f7a63930d1f08cea9ebc593bd5810fbbbbaa916",
+        "receipt_path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/run.json",
+        "receipt_sha256": "2d502ba30fa0d6f62d42b86551dc1beeddf3eead06b3f9d89bd3a6fd4d2221a3",
+        "artifact_id": 15693880404,
+        "zip_sha256": "92b9efcc2e4acb88cd59d534a33a9c53788cb0333d03ddb1d8748f97c7d8ed8d",
+        "zip_bytes": 1429460
+      },
+      "second": {
+        "artifact_id": 15819959709,
+        "case": "contact-h020-compliant-sync-actual-second-cycle-from-15-native-curvature",
+        "fixture": "h020-compliant-sync",
+        "inherited_prefix": 15,
+        "receipt_path": "results/runs/47267791095/extension-1-contact-h020-compliant-sync-actual-second-cycle-from-15-native-curvature/run.json",
+        "receipt_sha256": "71d8a45d04bdacdf67d0d41a065039bf889cf9a253c1c09dec473ca04d63f6c5",
+        "run": "47267791095",
+        "source_sha": "a66dcadf857ccb2b295569007b57c4f19b958b3f",
+        "zip_bytes": 1582564,
+        "zip_sha256": "84cc7cc9be184cc59c86c1ace9c606d8bbc9d470d3c50c2d797ca5dfeaf24988"
+      },
+      "second_measured": "results/contact_H020_compliant_sync_second_turn_received_4f20805d.json",
+      "second_measured_sha256": "302a14b79d264eb894f53036193892005ab764246fe2038c8682b566f601f56a",
+      "second_summary_key": "compliant_sync"
+    }
+  }
+}

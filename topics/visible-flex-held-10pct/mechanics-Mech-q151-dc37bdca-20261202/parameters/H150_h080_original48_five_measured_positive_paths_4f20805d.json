@@ -1,0 +1,53 @@
+{
+  "full_anchors": {
+    "path": "results/free_shell_H150_four_thickness_16_actual_full_endpoints_4f20805d.json",
+    "sha256": "f704d4de07e460478d8145922dd283bbb868d1f911c7e009efa6200f6c0a5ad3"
+  },
+  "first_two": {
+    "path": "results/free_shell_H150_actual_four_all_i1_to2_corrected_received_4f20805d.csv",
+    "sha256": "ed0fd4be85f54b5f7f0f88681e6dbff8bc7ee20ee564e78017c20802c30b48d6"
+  },
+  "free_anchors": {
+    "path": "results/free_shell_actual_L2_other_thickness_anchors_4f20805d.csv",
+    "sha256": "5c6966f95aeccda3437e837457c4a665cbb69be8671d3a745828c5b8ffc5e166"
+  },
+  "natural_reference": {
+    "path": "results/H060_L2_fixed_125_4f20805d.csv",
+    "sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+  },
+  "h_mm": 0.8,
+  "groups": [
+    {
+      "output": "results/runs/47191054342/extension-1-H150-h040_h080-actual-L2-positive-i3-to8/output",
+      "source_sha256": "24ed362b6e0cd076be72936408bfbcb91b2f5af795fde2d5139d502aed2860e4",
+      "summary_sha256": "7d738ac623b502d6526a605125721e014f89cb975d652f3f50a000040bf78d73",
+      "physics_plan": "parameters/amplitude_H150_h040_h080_actual_positive_i3_to8_4f20805d.json",
+      "physics_plan_sha256": "31f3de660316f001b3363d2e676f538327eadbd90d5ccd322f7985880e365e18",
+      "total_recorded_states": 60,
+      "selected_states": 30
+    },
+    {
+      "output": "results/runs/47249054908/extension-1-H150-h080-a0-a30-a45-actual-i09-to23/output",
+      "source_sha256": "c23b47a1a85ba670aacf993f5f88d69c4af217989396da21f5bccc83d873328a",
+      "summary_sha256": "d91c8e425f526611548d8ede180f4da862744b97d23edd499087c1626d4f43cb",
+      "physics_plan": "parameters/amplitude_H150_h080_a0_a30_a45_actual_i09_to23_4f20805d.json",
+      "physics_plan_sha256": "f2c2744a72e539e90cd58968867bd18b47e148fa90cc8f51ca3118948dc05779",
+      "total_recorded_states": 45,
+      "selected_states": 45
+    },
+    {
+      "output": "results/runs/47249054908/extension-1-H150-h080-a60-a90-actual-i09-to23/output",
+      "source_sha256": "7df621eab933e95c505473ebfe108b51b167278a70e40e4f45bb22bb6dc29163",
+      "summary_sha256": "fd368ef5273896cb7ab9d7aa0f7de438a35d3d851cec0fa341e6cd2c460c1fc7",
+      "physics_plan": "parameters/amplitude_H150_h080_a60_a90_actual_i09_to23_4f20805d.json",
+      "physics_plan_sha256": "de80f48319c7c0efdf7af799c70c4664e8d337bbce72776f0f25348527da2053",
+      "total_recorded_states": 30,
+      "selected_states": 30
+    }
+  ],
+  "operators": {
+    "compile_original48_H150_h010_h020_actual_positive_curves_4f20805d.py": "0166145713866940c5e7595177d615e92c6ba43ca46ca49254401bc7ed42d002",
+    "plot_actual_original48_positive_curve_summary_4f20805d.py": "ed50e78837b5bb29ec553cf36ee2dce7383b86e1fbc10cbfd4198f1db4ccf70f",
+    "compile_H150_measured_positive_fixed_paths_4f20805d.py": "37fa9c2f666f5bf0027b5988a88665882a5f92b1c2699b4f150783c727866c96"
+  }
+}

@@ -1,50 +1,32 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Test the material directions of the measured held states, correct the measured soft-contact field, continue the independent D150 terminal histories, and compare four nested shoulder fields.",
+  "purpose": "Continue the measured 0.8 mm positive paths, read their independent angular source, and compare two synchronous grip histories at the same prescribed controls.",
   "jobs": [
     {
-      "name": "contact-H060-11-actual-G5-fields-12-new-material-phases-and-3-force-histories",
-      "script": "contact_H060_actual_source_phase_fields_4f20805d.py",
+      "name": "contact-H020-two-sync-nine-first-second-fields-and-two-force-equilibria",
+      "script": "contact_H020_sync_two_turn_material_phase_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_three_G5_true_phase_after_source_4f20805d.json",
+        "{task}/parameters/contact_H020_two_sync_first_second_G5_phase_4f20805d.json",
         "--plan-sha256",
-        "08d8e9c9a5c00f09fe354a4ca54e86ea974cf0d782cfd06866cb802b1616c5f4",
+        "4bf9fdcfa0a80337fe7e27101e68771014e0583f83d7367f4c0278c8dd427195",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "7500",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H080-soft-270-pressure36-actual-G5-512-to-1024",
-      "script": "contact_H080_pressure36_actual_source_1024_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_pressure36_same_field_512_1024_4f20805d.json",
-        "--plan-sha256",
-        "2775d2222e7cffb6be481c86a93b1da53b363c18f5b7f0826d9137e525341c95",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "7500",
         "--tile-rings",
         "4",
+        "--kernel-cache-mib",
+        "7500",
         "--minutes",
         "270"
       ]
     },
     {
+      "name": "H150-h080-five-actual-i23-to-own-signed-zero",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -53,23 +35,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json",
+        "parameters/amplitude_H150_h080_actual_five_terminal_i23_4f20805d.json",
         "--plan-sha",
-        "76aa14d7af050d1f2000ae79a67a051fe418011ee75762ab396eeda609fea148",
+        "b3700fec37f42da3ae16a08869a12c9e2ac7d2d09206fc878620582a9f8ec833",
         "--minutes",
-        "266",
+        "268",
         "--max-steps",
-        "110",
-        "--stream",
-        "--resume",
-        "47265338412/1/D150-original48-five-terminal-connections-from-actual-a45-step13/15824167330/1d4a1bceea9f9e5685e69631fb6bf64294941700624423bb3df20bc412417720"
-      ],
-      "name": "D150-five-actual-terminal-connections-from-saved-a90-step13",
-      "script": "amplitude_D150_zero_connections_with_positive_curve_figure_4f20805d.py"
+        "110"
+      ]
     },
     {
-      "name": "H150-measured-h010-three-h040-full90-broad-meridian-actual-relaxation",
-      "script": "amplitude_measured_outer_L3_to_wide_4f20805d.py",
+      "name": "H150-h080-75-actual-i09-to23-positive-material-G5-odd-orbit",
+      "script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -78,20 +55,17 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H150_four_measured_shoulder_L3_to_wide_4f20805d.json",
+        "parameters/amplitude_H150_h080_actual_75_positive_odd_orbit_4f20805d.json",
         "--plan-sha",
-        "0c48cfae304e5a00c228322a5e2ad23d4036058d33555cdb075c50c9b9074d51",
+        "030d771dbab31aa7f0e4bede1d21d9cf1c033c7f40e82fabddb2a8b8fa4bf702",
         "--minutes",
-        "266",
-        "--max-steps",
-        "75"
+        "270"
       ]
     }
   ],
   "source_parameters": [
-    "parameters/contact_H060_three_G5_true_phase_after_source_4f20805d.json",
-    "parameters/contact_H080_soft_pressure36_same_field_512_1024_4f20805d.json",
-    "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json",
-    "parameters/amplitude_H150_four_measured_shoulder_L3_to_wide_4f20805d.json"
+    "parameters/contact_H020_two_sync_first_second_G5_phase_4f20805d.json",
+    "parameters/amplitude_H150_h080_actual_five_terminal_i23_4f20805d.json",
+    "parameters/amplitude_H150_h080_actual_75_positive_odd_orbit_4f20805d.json"
   ]
 }

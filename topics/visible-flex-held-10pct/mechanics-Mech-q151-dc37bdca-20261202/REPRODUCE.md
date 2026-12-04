@@ -895,3 +895,7 @@ D150壁厚0.6 mm的缩尺系数为0.8268001397202，H150几何对应壁厚0.7256
 ### 11.103 第90批，独立源上的握持场和经向位移空间比较
 
 0.6 mm的11个已校正加载态保留原指簧数和极片约束行，新的12个材料方向按每个实际场读虚功；只对已选定的三个力峰执行超门校正。0.8 mm软指去270°从同一实测2999维场上的1024角源梯度接续。D150第90°的余下G3及五个G5末段使用原模型和原步进，由第79次运行恢复；可通过原图文件及其SHA核实图中120个正幅和独立零参考。四个H150实场的宽肩方向以原3447个L3坐标为子空间，新增264个，不改变厚度、原材料环或相位约束。[逐场数据](results/contact_H060_three_fixture_source_received_4f20805d.json) · [同一双压区场](results/contact_H080_soft_pressure36_measured_source_4f20805d.json) · [D150原图及七个H150膜峰](results/D150_actual_terminal_progress_and_seven_peaks_4f20805d.json) · [四项请求](parameters/extension_jobs_4f20805d_batch90.json)。
+
+### 11.104 第91批，0.8 mm五方位定幅图与薄壳同步握持的同控场
+
+`compile_H150_measured_positive_fixed_paths_4f20805d.py` 读取原45和30个末段正幅态及累积前段。每个场按真实父签名、控制、驻点和材料源回执核验，仅在连续的正幅父子间连线。参数及原文件的SHA随图表保存。五支末段另从各自i23接向该厚度的零幅端，75个末段场的独立角积分只读取尚缺的半格。同步握持的首、次圈场按各自真实签名处理。[0.8 mm作图参数](parameters/H150_h080_original48_five_measured_positive_paths_4f20805d.json) · [两圈同控场](results/contact_H020_two_sync_first_and_second_phase_candidates_4f20805d.json) · [请求及源参数](parameters/extension_jobs_4f20805d_batch91.json)。

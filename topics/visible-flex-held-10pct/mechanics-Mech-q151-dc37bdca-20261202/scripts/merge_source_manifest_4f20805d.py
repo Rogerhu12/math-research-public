@@ -168,6 +168,8 @@ RECEIPTS = (
      ('batch89_held_return_310_M16_on_fine_pads', 'batch89_four_outer_meridional_comparisons_and_thin_wall_work')),
     ('extension_progress96_held_phases_and_actual_shoulder_fields_4f20805d.json', '1cd82a6208f4a4eaa971b48099bbcbe72e97c06cb6183cb212959e7d837a6a1a',
      ('batch90_three_held_histories_and_two_local_pressure_regions', 'batch90_D150_true_end_progress_and_material_bands')),
+    ('extension_progress97_four_thickness_curves_and_synchronous_fields_4f20805d.json', 'bb95d88d38f6c4db8e834dc3a72ba121293053203d001519f23509afeab06d00',
+     ('batch91_four_H150_fixed_amplitude_curve_coverage', 'batch91_synchronous_same_control_and_source_geometry')),
 )
 
 
