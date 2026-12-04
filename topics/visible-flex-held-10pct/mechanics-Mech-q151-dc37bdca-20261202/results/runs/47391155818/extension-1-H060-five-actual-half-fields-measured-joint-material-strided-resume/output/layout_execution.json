@@ -1,0 +1,11 @@
+{
+  "execution_plan_sha256": "7bf41dc39ff622fe3056978fb0819b30276456fb97c44d97a5ab9dfbdecd85db",
+  "execution_entry_sha256": "1184d2d67628c9dff2c1ce0f330fa95c0f4d9c6e93b1961b2b942f33fdbff011",
+  "physical_plan_sha256": "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+  "physical_entry_sha256": "6864edcf4b273b3e10bcc71fe25d0383d08edb5bca98204f1efd99dc2a94e078",
+  "original_five_field_producer": "47335814193/1/H060-five-half-fields-from-measured-natural-cross/15864387206/d4512cc6680ecb67591b8c64f61032c8d17bb2d539870c3dbd4919314170bf09",
+  "resume_producer": "47335814193/1/H060-five-half-fields-from-measured-natural-cross/15864387206/d4512cc6680ecb67591b8c64f61032c8d17bb2d539870c3dbd4919314170bf09",
+  "actual_parent_manifest_sha256": "75be64359895b930414a88b283f3ce54c8951e8ce4e5451acd891dc73047c867",
+  "stride_cache_source_sha256": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+  "cache_scope": "Process-local fixed sampler for the same owner, material, controls and rule."
+}
