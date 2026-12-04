@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_connect_the_actual_translated_smyth_rim_to_a_nonplanar_flat_helical_waist_and_measure_the_full_world.py",
-  "source_git_blob": "a7d7edda2c1084e034e1bb24d1a1a9db3a6cfb21",
+  "source_git_blob": "8aeca5b801bf5b9852d37bd9cbd4b0b5a478688a",
   "dependency_blobs": {
     "scripts/r938_construct_the_four_quadrant_smoothed_space_helix_and_its_true_flat_material_strip.py": "aa621b1e6aac2eecadeae29605e1edbe0c13d16c"
   },
@@ -10,64 +10,51 @@
   "fine_sha256": "e88bdb1204cc5b8d1e1566febc7b28deac818a17b4f28b1394d5971e46951e20",
   "setups": [
     [
-      1.15375,
-      0.28
-    ],
-    [
-      1.21625,
+      1.185,
       0.29
     ],
     [
-      1.27875,
+      1.2475,
       0.3
     ]
   ],
   "waists": [
     [
-      0.49,
-      -0.43
+      0.48,
+      -0.46
     ],
     [
-      0.62,
-      -0.43
+      0.58,
+      -0.38
     ],
     [
-      0.78,
-      -0.43
+      0.71,
+      -0.31
     ],
     [
-      0.55,
-      -0.25
-    ],
-    [
-      0.63,
-      0.37
-    ],
-    [
-      0.83,
-      0.37
+      0.8,
+      0.42
     ]
   ],
-  "seam_fraction": 0.003,
+  "seam_fraction": 0.004,
   "angular_hard": 8192,
   "lengths": [
-    1.05,
-    1.39,
-    1.74
+    1.18,
+    1.51
   ],
-  "angular_drift": 0.78,
+  "angular_drift": 0.86,
   "fit_count": 2,
-  "nfev": 24,
+  "nfev": 29,
   "held": [
     [
-      55,
-      170,
-      0.23
+      62,
+      192,
+      0.28
     ],
     [
-      106,
-      318,
-      0.41
+      111,
+      342,
+      0.39
     ]
   ]
 }
