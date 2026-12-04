@@ -1,5 +1,6 @@
 """Repair the independent latitude peaks of the archived physical radius while preserving both endpoint moments."""
 import hashlib,json,sys,time,traceback
+import r938_solve_the_two_polar_radius_moments_in_exact_arithmetic_and_bound_both_entire_meridian_second_forms as rigorous
 from pathlib import Path
 import numpy as np
 from scipy.optimize import linprog
@@ -86,7 +87,8 @@ def main():
         P,v,K,ell=C.data(w);f=out/'refined-common-signed-radius-of-the-first-new-polar-meridian-pair.npz'
         np.savez_compressed(f,parameters=input['parameters'],heading_knots=input['knots'],heading_controls=input['controls'],hard_left=input['hard_left'],
              hard_right=input['hard_right'],radius_knots=C.knots,weights=w,x=C.x,P=P,v=v,K=K,ell=ell,n=C.turn,quarter=C.gates(P,v,K),X=C.world,T=C.tan,N=C.norm)
-        doc.update(status='complete',old=old,final=new,history=hist,object=dict(name=f.name,bytes=f.stat().st_size,sha256=hashlib.sha256(f.read_bytes()).hexdigest()));save()
-        print('REFINED_TRUE_POLAR_RADIUS',json.dumps(dict(old=old,final=new,accepted=sum(q.get('returned',1)<q.get('before',0) for q in hist),object=doc['object'])),flush=True)
+        proof=rigorous.certify(input,C,w,o)
+        doc.update(status='complete',directed=proof,old=old,final=new,history=hist,object=dict(name=f.name,bytes=f.stat().st_size,sha256=hashlib.sha256(f.read_bytes()).hexdigest()));save()
+        print('REFINED_TRUE_POLAR_RADIUS',json.dumps(dict(old=old,final=new,directed=proof,accepted=sum(q.get('returned',1)<q.get('before',0) for q in hist),object=doc['object'])),flush=True)
     except BaseException as exc:doc.update(status='partial',error=repr(exc),trace=traceback.format_exc());save();raise
 if __name__=='__main__':main()
