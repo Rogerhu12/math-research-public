@@ -6,8 +6,8 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 02:15:26 UTC / 44bae26eb9449d6ce558d6c8d211178b703e5fe9**。
 私库最近实际终端 pull 为 **2026-12-04 02:15:26 UTC / d4082c35d28e8f6416f8c8338bb844a1d50217ca**；QUEUE本会话/2026-12-02进行中。
-native26：47090535734/job144745729092，01:36:51请求，公先01:37:05、私/公末01:37:13，01:37:16推737259e4e4ec6d1044c429f0118fd9db749889af。art15794305973/749/SHA256 64e3cec922b3b52f48887a84a94d84631e0322f393b0738c21768e2c445dbe91。**下一真pull≤2026-12-04 02:37:13 UTC，02:15:03已请求native27 rerun144745729092，尚不冒作实际pull。**
-根/题已读至该真pull；之后独核根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714均未变。QUEUE432417b6a3e7ca41f7461a4e5020df4d5b491850，本行正确。每次pull含NFF立即比根/题README，有变只读差异照新规矩并记commit；NFF立即pull--rebase再推直到成功，不force；API不冒充pull。
+native27：47090535734/job144763394226，02:15:03请求，公先02:15:17、私/公末02:15:26，02:15:29推c0de7e6a432cc73c347ab163258b46ada30bfe8e。art15797551705/749/SHA256 7cb0d49fabac74a0fff93208b2374c2c8f2d79e51ba1ebf9de1a4cfba70b383b。**下一真pull≤2026-12-04 03:15:26 UTC，计划02:50 rerun144763394226。**
+根/题已读至该真pull；之后独核根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714均未变。QUEUE260b85f6f2b31b7ed46307280acc50a4f6ad6f19，本行正确。每次pull含NFF立即比根/题README，有变只读差异照新规矩并记commit；NFF立即pull--rebase再推直到成功，不force；API不冒充pull。
 无附加电脑，根§8准小UTF8 API；全部科学只在公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只工件，源/配置/run/hash进git；内时包含于外时。3代理Astra ultra：global真整体、exact .55全场、cap新物理镜。#18协调comment-7392827540。
 
 ## 完成标准与完整历史
@@ -15,14 +15,15 @@ native26：47090535734/job144745729092，01:36:51请求，公先01:37:05、私/�
 同闭连通M，全τ C²连续嵌入，D=diamF0；全O3+平移后δmat≥.3D、δE>0，全时reach≥.1D。同一固定g在全M×τ相对Gram≤1e−6后，保g/参数/时间真精化到机器/solver。若干全闭面mesh每个<5MB。全部过再继续.5D/最大比例。**当前没有合格完整闭族。**
 [最近原样H档](notes/2026-12-04-state-before-the-all-radius-returns-and-the-three-real-spherical-rims.md)main30523cac/blob a852f352，串接6720ffb6、e95d3585及全部早期科学、native/NFF与费用。旧open整档33c27628，当前open/GAPS/log-2026-12-04.md同步接续。归档不撤结论，不重复已付运算。
 
-## 主进路：三个实际全角球盘口与真实径场（02:12 UTC）
+## 主进路：三个实际全角球盘口与真实径场（02:21 UTC）
 
 [真非平正K赤道带](results/R938-a-complete-positive-curvature-equatorial-band-between-the-quarter-turned-rolled-polar-disks.md)main2ec5161c及[两真可展环](results/R938-the-real-quarter-turned-equatorial-band-continues-along-two-whole-developable-annuli-to-explicit-registered-rims.md)main7767cf78已证：Γ=(1.22cosφ,1.22sinφ,.08cos2φ)，真实材料u；真外纬t=±(1/2048+2^-22+.119)，整带全部异法距±.28管，和R.46/H1.035两完整真卷盘管相隔，硬件D<2.73。尚余连接环及整个同g闭族。
 
 **[47247548448实际全角续解](notes/2026-12-04-47247548448-three-spherical-receiving-rims-before-the-flat-cap-guard.md)main09b2a61d**，job144754561615/trigger6cc4edde。两层112/24、160/36共用原pc/短K步，三新clock L=.39/.60/.80含α=.12/.20/.28真负K环。六条都未达末平盘口，fine实际guard s=.437049886/.584949286/.707639838；最后完整径行的同一位置held Gram7.36e−5/2.64e−5/1.26e−4，κ34.0808/17.5399/10.47485。段内guard真全场和初始AB截断差均已落档；非连续爆破解释。
 六条均到p²K+v²=1的早球盘口；fine p1.229578/1.236781/1.247175，v南−.118171/−.197232/−.276361，角半径1.68924/1.76933/1.85080，κ≤1.158241/1.110935/1.052848。完整角框误≤1.18e−10。三fine口SHA256 3e973b4c/b8187253/2c6192d1（全长在note）；只是同一真实场的候选口，不冒正规整盘。
 src8bb33fe0/cfg213da22c/wff13ecbfa；art15795205925/3099300/e7e7eb5de03a5ced8eb47d028afa9dc58d5dc5923134c47f7196ffb6f90d854c；summary86365/9daa8b59；外5977718154含5445241862ns，0旧科学。
-**紧接：只恢复六口及已存全径场检正规球盘W=1与模态收支，0重GC/0旧Robin。** 新4c888/5f420/9c122已主44bae26e；root全审原I/H与新全角误界，Z证明主7f81923c；若W拒则据真实收支改变内clock，不能只挪一格或改末K。替换两rolled盘必须重付δmat；h=.08的中心/极四标只给约.16，不继承原>.938。原全K≥0clock7e24运行前已排，0科学；原Q两失败完整图47236253838/47239068198、3幅、旧LP/PDE全部在H链，不重。
+**[47250121569六口Z实返](notes/2026-12-04-47250121569-the-six-spherical-rim-balances-stay-strictly-above-the-regular-pole-value.md)**：job144763411497/44bae26e；完整有限A/B所定ell/m在fine Z−1=.01936234/.01505065/.01032539均严格正，固定P,v下额外全形误2^-8/2^-8/2^-9也排。只排这些精确定义有限迹和邻域，不冒未知真Cauchy包含。所有已存径站无符号括，主收支k2。art15797622214/284395/87d0fef2e343ec32a103bb44ba3cd0b72fb7dd9c3706a0e98c4816e84cf5826a；summary15046/85f1185a，外776365627含640548376ns，0GC/盘。
+**紧接换有宏幅/marker的原非圆腰真肩出口c1b66f16（47219506625/200211732B），只恢复/读真P≈.815–.823、原v与Z/可接盘几何，0重32k肩。** 原C∞平台不能套解析正K Cauchy；负K用光滑双曲，正盘须真正全角边值匹配。Q换帽不继承>.938；h=.08中心/极见证约.16。原两Q图/全非负clock取消及所有旧费用均在H链，不重。
 
 ## .55两真实闭轴：两个旧p被排，新103p尚可能
 
