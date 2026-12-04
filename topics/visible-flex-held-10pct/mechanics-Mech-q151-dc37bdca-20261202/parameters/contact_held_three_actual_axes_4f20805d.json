@@ -1,0 +1,59 @@
+{
+  "schema": "q151-receive-three-measured-loaded-hand-axes-v1",
+  "cases": {
+    "h040_out75_k24_fine_pad": {
+      "run": "47232027285",
+      "case": "contact-H040-fixed-free-75-K24-M8-measured-finer-pads",
+      "job_id": 144701380476,
+      "source_sha": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+      "receipt_path": "results/runs/47232027285/extension-1-contact-H040-fixed-free-75-K24-M8-measured-finer-pads/run.json",
+      "receipt_sha256": "a9bb83a775614fa4a6fc97cfc3a7369c6434664a913397db760a97ec3d98db8f",
+      "member": "fine_pad_summary.json",
+      "summary_sha256": "98117bcd1c848ee751c98b095461b5dd0360c08f5cc0ff0aa874845bc3211b37",
+      "detail_member": "fine_pad_result.json",
+      "spectrum_member": "current_fixed_spectrum.json",
+      "producer_plan_sha256": "3f307fbe73cec5e0898d8ecf1e95fdf1638801f27f2eba17621757e5f6c9fa5d",
+      "artifact_id": 15788942739,
+      "zip_bytes": 124973,
+      "zip_sha256": "3105b6d21c2225f5548e7175e9bebad3945956b72d5725a80e31bb23c3e44219",
+      "allowed": 1233,
+      "axis": "fixed/free, increasing 75°, h=0.4 mm, K24/M8 and kp128; finger quadrature 48 × 1536 to 96 × 3072"
+    },
+    "h040_soft_out270_k24": {
+      "run": "47232027285",
+      "case": "contact-H040-soft-270-K20-to-K24-on-fine-pads",
+      "job_id": 144701380638,
+      "source_sha": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+      "receipt_path": "results/runs/47232027285/extension-1-contact-H040-soft-270-K20-to-K24-on-fine-pads/run.json",
+      "receipt_sha256": "582b39b4f6d89ed9a040476ddcd7beb4d3d1ae6df3d8799d464b451dc0886e60",
+      "member": "ritz_summary.json",
+      "summary_sha256": "c8e6247919dcffa8a45e7697e210606f6bb26efc4c6b237fba10580aee217da9",
+      "detail_member": "ritz_result.json",
+      "spectrum_member": "current_soft_spectrum.json",
+      "producer_plan_sha256": "d6c7899dbe995f7b6d4070d6a5621db100ec87c79176f2f99a45c32efb22d429",
+      "artifact_id": 15787883570,
+      "zip_bytes": 19710079,
+      "zip_sha256": "deba8c9c2390010407751fcdad010114d864e7b4f11456a9e672a3cf43aa2023",
+      "allowed": 1235,
+      "axis": "compliant/free, increasing 270°, h=0.4 mm, M8 and K20 to K24, 96 × 3072 fingers at kp128 with two k=1 N/mm springs"
+    },
+    "h080_sync_out310_k16": {
+      "run": "47214967981",
+      "case": "contact-H080-fixed-sync-out310-K12-to-K16",
+      "job_id": 144642050208,
+      "source_sha": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+      "receipt_path": "results/runs/47214967981/extension-1-contact-H080-fixed-sync-out310-K12-to-K16/run.json",
+      "receipt_sha256": "b915b0a693471b4c6d4e8dded9caf9e4f94d768a5573d48826fd105dbea222bc",
+      "member": "ritz_summary.json",
+      "summary_sha256": "9eb94fd8f7debc7c80aaa06f68d6e5222f3bc51115fd483f3eb2002e1b03d347",
+      "detail_member": "ritz_result.json",
+      "spectrum_member": "current_fixed_spectrum.json",
+      "producer_plan_sha256": "1bdb33589fe24b8b244fbb76e2ca8955b65022521efd36b52c19e410fe274e9f",
+      "artifact_id": 15793825739,
+      "zip_bytes": 9665113,
+      "zip_sha256": "83f81a034f6f22356828e26f720d03274d7881e9aa76b219717bace7ecb6f479",
+      "allowed": 824,
+      "axis": "fixed/synchronous, increasing 310°, h=0.8 mm, K12 to K16, M8, 48 × 1536 fingers at kp128"
+    }
+  }
+}
