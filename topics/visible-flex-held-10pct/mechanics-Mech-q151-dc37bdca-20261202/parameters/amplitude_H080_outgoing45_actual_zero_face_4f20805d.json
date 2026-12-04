@@ -1,0 +1,77 @@
+{
+  "schema": "q151-H150-0p8-actual-outgoing45-zero-face-event",
+  "degree": 45,
+  "h_mm": 0.8,
+  "stationarity_gate": 2e-05,
+  "spectral_sign_gate": 1e-07,
+  "original_history_plan": [
+    "parameters/amplitude_H080_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "4e7102f9f89cf52e65337e655aa9a8be637600f8dd51a7c930b71467a2e0104d"
+  ],
+  "archived_frame": [
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+  ],
+  "operators": {
+    "amplitude_H060_zero_face_event_tangent_4f20805d.py": "210144cabf1707b131b04fb058dca9e88008895007f8d3791c66843eaa929045",
+    "amplitude_canonical_first5_complete_phase_tangent_4f20805d.py": "153d4d97cb52db24172ef53d0044c55976a7ec79d876d692dd9ca6d5e3a4be66",
+    "amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "amplitude_saved_section_coordinates_4f20805d.py": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "amplitude_source_section_4f20805d.py": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542",
+    "amplitude_H060_outgoing45_actual_zero_face_4f20805d.py": "a9df640e9397e30fb973710733275257d61fa5c44d91003e5a234c5445a471eb",
+    "amplitude_H040_outgoing45_actual_zero_face_4f20805d.py": "8d2a029b6b14161a778f790abac038463dc33e00e78c12595f0fe9b66870f110",
+    "amplitude_H080_outgoing45_actual_zero_face_4f20805d.py": "b072d157c2774d63515341820a13406e85ef93d68a256b5fdd0017a9720d8182"
+  },
+  "stopped": {
+    "producer": "47339909482/1/H080-actual-phase-history-saved-prefix-material-increment/15868580857/64590452a8a493ab2c1af5a789f56625b0234c372d5144dbecee0ba0c3b93d1c",
+    "manifest_sha256": "68eaf8e31904683c9c325cef0e8ff4e22d137db643dba4069dbd0fc2cb448ac4",
+    "producer_revision": "b27f7b81b0448a74c07ece02aaa01c2b3c7e4842",
+    "underlying_entry_sha256": "44fb7020304e61b6f91eeb3058f8981958a05326fd0b9ed5063e09996b026c1e",
+    "document": "points/cycle_009/point_result.json",
+    "progress": "points/cycle_009/progress.json",
+    "prior": "points/cycle_008/point_result.json",
+    "x_sha256": "965a07ee32c0274a11dc06a3f0916bd6c8c66157627e6c049859f7f94ae6bf99",
+    "signed_inputs": {
+      "points/cycle_009/point_result.json": "7d7beed7632e632f50c717d28f8671e24cc3e5cfebf2d880d08c730c9decd8cd",
+      "points/cycle_009/progress.json": "f4080f689f6a53ce5a62544bf49f3a67f24e19a8a538b34b524d91723b0e03b7",
+      "points/cycle_008/point_result.json": "cbc25205f775d6c5b4c09d0ee179489f9d440c06ff72c5184622f6d7b00b2bdb",
+      "points/cycle_009/states/965a07ee32c0274a11dc06a3f0916bd6c8c66157627e6c049859f7f94ae6bf99.npz": "9db30da22dd667e9bcbc505001fba92fff902ca057634ac71ecd1cab9f536baf",
+      "points/cycle_009/states/965a07ee32c0274a11dc06a3f0916bd6c8c66157627e6c049859f7f94ae6bf99-witness.npz": "26369186d020af5d17aead9ba77d5390938a1b656d0400c893e08d42c9cfb29d"
+    }
+  },
+  "size": "H150",
+  "historical_contract": "e0fe20533252fada1581c16f4fd782f67ef5041acc7f58a02b5a01854b0bb9cc",
+  "target_source_members": {
+    "history_identity.json": "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807",
+    "source.json": "20a4b4a1775e3ef7016c969f1085187572f6fffeb403706aa953fa8b9e3c4c25",
+    "target_thickness_native/reference_cache/native_preconditioner/natural_native.npz": "4e35172024ed08015dfb348abaaa7bedfbb0bdb72fef3b1eb292d7e53088e309",
+    "target_thickness_native/reference_cache/native_preconditioner/reference.json": "b5eaace9b2fa1ccbcc28688c04f39a5f54de8b6d8b673a8662302f65a2a6b371",
+    "thickness_reference_cache/full_F5/reference.json": "72fc7f3948d57869b3511ac170bd5cd8b02c1eb2639fb20b5d8e1b829b8a6ea3",
+    "thickness_reference_cache/full_F5/whitening.npz": "907889dff68826dfe66eac4f41456f239f0ad3bd8a5b31aa0619c5544e2d6f17",
+    "thickness_reference_cache/retained_canonical_F15/reference.json": "4e24296041f30ba1a8c67ddf5c00d474552aac3bcd3ef8db16551a560fd65c58",
+    "thickness_reference_cache/retained_canonical_F15/whitening.npz": "2f2a5e51ab0fb6197e6085eb2172541bf7ddf050461a4d5694652970ce94c82f"
+  },
+  "source_history_receipt": {
+    "producer": "47339909482/1/H080-actual-phase-history-saved-prefix-material-increment/15868580857/64590452a8a493ab2c1af5a789f56625b0234c372d5144dbecee0ba0c3b93d1c",
+    "archive_bytes": 413213188,
+    "run_relative": "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/run.json",
+    "manifest_sha256": "68eaf8e31904683c9c325cef0e8ff4e22d137db643dba4069dbd0fc2cb448ac4",
+    "source_commit": "b27f7b81b0448a74c07ece02aaa01c2b3c7e4842",
+    "summary_sha256": "a2611faa18bdb0d07a1b9f5cc2b2fc81c1b726e55af28fb8d92af7431d9a7ad4",
+    "history_identity_sha256": "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807",
+    "x_sha256": "965a07ee32c0274a11dc06a3f0916bd6c8c66157627e6c049859f7f94ae6bf99",
+    "iteration": 18,
+    "h_mm": 0.8,
+    "last_accepted_index": 8,
+    "stop_status": "G3_line_search_stalled",
+    "result_stem": "H080_actual_history_to40_and_45_boundary_stop_4f20805d"
+  }
+}

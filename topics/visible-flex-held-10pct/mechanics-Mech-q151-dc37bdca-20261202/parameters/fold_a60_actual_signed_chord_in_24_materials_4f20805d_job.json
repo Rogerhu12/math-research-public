@@ -1,0 +1,18 @@
+{
+  "name": "fold-a60-original48-actual-chord-field-in-24-material-directions",
+  "script": "fold_a60_joint_material_source_bridge_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/fold_a60_actual_signed_chord_in_24_materials_4f20805d.json",
+    "--plan-sha",
+    "67d7ef50ba1e0df0fe60079252155b6f4df2ca7cfa2a401dc3d6b2e04793e48f",
+    "--minutes",
+    "267"
+  ]
+}

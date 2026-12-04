@@ -1,0 +1,29 @@
+{
+  "schema": "q151-fold-residual-scaling-sources-v1",
+  "inputs": [
+    {
+      "run": "47342392457",
+      "path": "results/runs/47342392457/extension-1-fold-a45-original48-measured-material-center-parent-source-replay/output/G3/progress.json",
+      "bytes": 65616,
+      "sha256": "612b56d4910c221d2f7c6005d2071391fa058c191a4d3cb7853c8f1cbcb390e5",
+      "angle_deg": 45,
+      "physical_coefficients": 3744
+    },
+    {
+      "run": "47293587313",
+      "path": "results/runs/47293587313/extension-1-fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5/output/G3/progress.json",
+      "bytes": 87193,
+      "sha256": "4f60b46f04ccaf241a9e296e9ee4682705a7d813d24e24a8a54bf96bb1fa4975",
+      "angle_deg": 60,
+      "physical_coefficients": 3721
+    },
+    {
+      "run": "47336326796",
+      "path": "results/runs/47336326796/extension-1-fold-a60-original48-K65-M9-actual-chord-center-G3-step9-resume/output/G3/progress.json",
+      "bytes": 85208,
+      "sha256": "06b9f9fe581a77ccdeefed9f1473e1062e280612e6736ea27107a4ff666d888f",
+      "angle_deg": 60,
+      "physical_coefficients": 3721
+    }
+  ]
+}

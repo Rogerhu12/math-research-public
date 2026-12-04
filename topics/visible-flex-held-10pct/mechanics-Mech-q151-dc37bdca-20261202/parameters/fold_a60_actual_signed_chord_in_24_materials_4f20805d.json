@@ -1,0 +1,51 @@
+{
+  "schema": "q151-a60-actual-single-chord-to-24-materials-physical-work-v1",
+  "original_request": [
+    "parameters/fold_a60_actual_chord_near_full_center_4f20805d.json",
+    "86a6d848ce121e8159dff38cf6ca968a752adb97a0a806c27901a3c21eba9ef0"
+  ],
+  "producer": "47283505948/1/fold-a60-K65-M9-actual-single-chord-fixed-h-C-G3-G5/15816911357/c22bba7fd9b9b5100eecd1968922cdf3de88fdca4527b046078feedf30297f3d",
+  "original_x": "8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d",
+  "archived_unit_borders": {
+    "producer": "47335814193/1/fold-a45-original48-K65-M9-center-true35-material-virtual-work/15842384294/79598e1abbe520a423eaa710909f0a3aaf857e1a71ef72554d468ffabc3b2f86",
+    "manifest_sha256": "c0bfed3021a89620a14dab22404f955c12ec28cffb1db68a175d2ac5a4a27abb",
+    "members": {
+      "material_coordinate_replay.json": "6cb41ef66aea7c7118b7546d0c1baa4401d9abc24a29dac0d91022d9e6d24309",
+      "measured_material_work_pair.json": "f16095a2b9f34b558f0ca6bb089f6845af9a1eb6ab601e7c0d2f2c5563941523",
+      "G5_measured_material_work.json": "2b14649387c8ec472b486d99d95d60cb295a44cf4384ce9d83bcb82941ed806f",
+      "native_material_borders/55b6986926c7a40d84b85c73198baf2ea8bfa95585284369098892fbf6ef1d33/columns.npz": "0cf7b4b3b8f75a56acf8d459f758f574bf99d12d2604ec119a98664210f77f42",
+      "native_material_borders/d3d82b601df25cf470e74d0977f72c553698bca54fd333af353375204f0c02e3/columns.npz": "54e8d48eb44bde766bbed0ce09d807d697fd68565dfb6b9ad7ffa9c80241352a"
+    }
+  },
+  "sources": {
+    "scripts/fold_source_center_4f20805d.py": "b01497553dac953e8d110e79e8a05e7f36099dc0ab5de1224d32d122743a9c4d",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/fold_source_derivatives_4f20805d.py": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a",
+    "scripts/fold_source_inner_relax_4f20805d.py": "8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076",
+    "scripts/fold_K65_source_M5_to_M7_center_4f20805d.py": "d3d74a2e2571cfe147ab89199ba163741ea2aa07bf315f0539217e718d4106bd",
+    "scripts/fold_original48_M7_to_M9_deformed_border_4f20805d.py": "86c44e557ae1cd08ca20b46f7a0605d73bb5a6f75ac14fdc3d11091cc31b413a",
+    "scripts/fold_a60_actual_M9_one_phase_section_4f20805d.py": "c3d20c0b835df8f5b9cd2dc3d1139c69220a0fc2ad9dcddf28cdb27ba637927e",
+    "scripts/fold_actual_single_phase_virtual_work_4f20805d.py": "5a2497fd83b6c90fda6bbef0e0ebd07e8480e176d71986b59fd3b58bdc66d461",
+    "scripts/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.py": "431dc48e3ca24a709ddf9b4c36f800e982bd25ad9744db5ef9821e8cce8b7052",
+    "scripts/single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+    "scripts/fold_a60_original48_actual_M7_to_M9_center_4f20805d.py": "40941c095db9dba3118702dfa4dcf34aba8bd45b95328ba591ab5487bc110f3b",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/fold_actual_wall_angular_first_variation_4f20805d.py": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "scripts/amplitude_source_section_4f20805d.py": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_single_phase_section_relax_4f20805d.py": "5bffc73dae3e254ec7a056704f4cd75adf356f823b12ef81d451f95be0212bbb",
+    "scripts/fold_a60_actual_material_chord_center_4f20805d.py": "5a238cf4fa8610caf98637cbf543572bc59cbb43cbd33eee46b4aed89cb27567",
+    "scripts/fold_a60_actual_chord_to_common_materials_4f20805d.py": "1e75f238f5c38612d9de46d2edbc3a88a92b593901f5a2610c2b52dece4e6d6a",
+    "scripts/fold_original48_registered_material_space_4f20805d.py": "bfcb0f4097baf13f0a4719fe0829209f5339cb7053c553c144950eabde129e2e",
+    "scripts/fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070",
+    "scripts/fold_true_material_phase_directions_4f20805d.py": "16e85148bbc79088562b46e8cd8774edd6232530279125d79c9387aa94150e48",
+    "scripts/fold_measured_24_material_space_4f20805d.py": "a20bf6b339c99a0a7be893a084d069d00400983869615482bce7dab433ffdfeb",
+    "scripts/fold_a60_joint_material_source_bridge_4f20805d.py": "d2c4760c655e51d268879b3e46646787c32eee5d99d65db0aa065a5ed987e63d"
+  }
+}

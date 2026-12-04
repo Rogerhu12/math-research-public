@@ -1,0 +1,50 @@
+{
+  "schema": "q151-measured-h020-k20-signed-gradient-and-secant-restart-v2",
+  "original_producer_sha256": "533b5c0208c9a5342e4c4332d56181b28efd27a3e38fd844c7d3441b4584855e",
+  "original_plan_sha256": "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+  "checkpoint": {
+    "run": "47338260804",
+    "case": "contact-H020-soft-out295-true-phase-K20-last-G5-gradient-continuation",
+    "source_sha": "b1f26234c1bf7b006f4b201d89ac123140a9edee",
+    "receipt_path": "results/runs/47338260804/extension-1-contact-H020-soft-out295-true-phase-K20-last-G5-gradient-continuation/run.json",
+    "receipt_sha256": "972750b36e37e69d3fbcd519787e7767d674cd256f8c44d2c4f751c610d8d320",
+    "job_id": 145059177033,
+    "artifact_id": 15867297157,
+    "zip_bytes": 14516511,
+    "zip_sha256": "ed6e672f7176176b451dddf6b7cf7eb9460e7415994f9be45f905d759360b07f",
+    "producer_solver_step": "failure",
+    "producer_plan": "parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
+    "producer_plan_sha256": "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+    "producer_sha256": "19454455d3d619068e50857921f64cecaac0bd42ca6c9cf1a5572d3347c2040d",
+    "summary_sha256": "6c4226202f156bfdc0f18a5060c9b69d22131351d099977ae1fd55031d6b6df4",
+    "pointer_sha256": "b7d9e5f7ec00995d9ebaccc7132005e034e613fbc66f0474f68b601b464a98f0",
+    "failure_sha256": "cfe63ad27bdf7743258105d13c26af488c78b6ace8f556570d568f1ff86f1dac",
+    "detailed_sha256": "1c5b068a53763606b0f3a58f3bfda76bd79acfcc9beef48dfb40da74df561294",
+    "endpoint_sha256": "7e391be20765b56c7f5617497e1db49ee3e57f49eb323e974118042a9ca186b0",
+    "x_sha256": "b9c8213e82ae74e5b26e4a1f6f2b736af66334b19a7444c9e7fa22fde7aaacef",
+    "d_sha256": "2fe3e825eba2d482c25da33fbd5bfff63d2afdb4d82fdb2ea1b332a8a2741c35",
+    "target_frame_identity": {
+      "A_sha256": "631d537ccbe838adb44724092907b9ee654db732582cb655a21659f4a02870f0",
+      "W_sha256": "bde92858382a911b29eb9b7fdce2244ed94ef36fad8ec7996e2b5827d513ca9b",
+      "H0_sha256": "e3f48242df2e79c23aa5e5dbb564634c6f88ca0e97982db7ebce20ce96d994ea"
+    }
+  },
+  "loader_sha256": "7ed702d5c8d263d09644d2dc0efe4ad6158d769e8ebd1566dd66edc54b824ab3",
+  "gradient_descent_sha256": "9c994ab060557f2b9f93d0e3934953fe95ece13afbf02d8ba3f740a0e7cdcca6",
+  "scope": "Continue the signed outgoing 295-degree K20 field. Bind the measured 1047 shell gradient before the first 1043-coordinate reading, which adds the current contact and both physical springs. Persist new L-BFGS pairs at their owner (x,d,operator) and verify each new trial with the true G5 potential and full gradient. No optimizer pairs were archived by the preceding run. Keep independent G3, angular, peak and terminal spectrum checks on the stationary field.",
+  "source_gradient": {
+    "state_sha256": "7e391be20765b56c7f5617497e1db49ee3e57f49eb323e974118042a9ca186b0",
+    "file_sha256": "533b611fe5f17cefaa5799c8ff75ede188df19470e75be21be6206cf75b18669",
+    "raw_sha256": "53def0a3ef3b776c0840ec85cecc503d9c6fec3a9f1d02adf3394c9e47c1df1a",
+    "shape": [
+      1047
+    ]
+  },
+  "saved_optimizer": null,
+  "implementations": {
+    "scripts/contact_H020_true_radial_K20_G5_gradient_continue_4f20805d.py": "19454455d3d619068e50857921f64cecaac0bd42ca6c9cf1a5572d3347c2040d",
+    "scripts/contact_H020_true_radial_gradient_descent_4f20805d.py": "1e9654fc327a0e08b2b6550d424f65c78336b8c02fc20687966c7312bea06dec",
+    "scripts/contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "scripts/contact_saved_secant_source_1245_4f20805d.py": "6ed4e3a20cb7b24645074e0421ae2721679307cb1ab547f5022768b33fd3076a"
+  }
+}

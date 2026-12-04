@@ -1,0 +1,117 @@
+{
+  "source": {
+    "run": "47335814193",
+    "case": "contact-H040-fixed-free-out75-M12-actual-G3-to-enriched-G5",
+    "source_sha": "7cf409a101a2643e60d0940e21ebd28cd17fdd9d",
+    "job_id": 145050825117,
+    "receipt_path": "results/runs/47335814193/extension-1-contact-H040-fixed-free-out75-M12-actual-G3-to-enriched-G5/run.json",
+    "receipt_sha256": "1134ea9f7d2d1e4946b7c541f1dbf201635c14ae73ea0743cda237f06079174b",
+    "artifact_id": 15865410758,
+    "zip_bytes": 417042,
+    "zip_sha256": "aa9e816531f97d9df144635265120952fc47944d022a61bb647a06a960b9a703",
+    "producer_solver_step": "failure",
+    "producer_sha256": "13df5f19f6b57e65ec0c6b1c199fd8769c0af775045c9e3469bff4699adaf680",
+    "original_plan_sha256": "ae4f9258936fd59cba7ff266feab97c4cb2818a4c4bbb7aabf039e79d275394f",
+    "members": {
+      "failure_small.json": "313fbcb97258553d949ba7a78d53eeb96926417407445ff68fd05a086043061e",
+      "field/progress.json": "8a084edd462e42b1d97e5c9b38a225486ebc920b44b8400ee72b20147227a766",
+      "initial_fine/reference_arrays/shell_gradient.npz": "8995af964dbe85bf0ead7f181868b21178f2e07d7f54b3f42cef52a669d491c4",
+      "initial_fine/signed_source.json": "6568d39bbc591a46946a4ae95fb66e5988b73fc1756899dc352689b83a9fb6fb",
+      "phase_frame.json": "68791ded463db299e125d819d08b09f57bf2255feef0cdae36aadfa16f5a2218",
+      "phase_work_summary.json": "7147800058228232ae6b39539132450170fce26afe93f088987c3db157ccdf1e",
+      "reference_arrays/phase_allowed_columns.npz": "28b7a226348ed4ecfc063ace94dab4a57d2d98d2e5c1183e38699c4eb8f8ecae",
+      "reference_arrays/phase_reference_border.npz": "64298528c7dfb0f170d6662182834c884a3ec46530217894796f5b72ed391629",
+      "same_field.json": "70777454380337bb74fa94b805e08a76e5fad593d0b06f950518aa4ba34c33a5"
+    },
+    "endpoint": "field/states/43e32763ab24b9948421b069543fb8afdb66b29336d17ed15e111982c7d91124.npz",
+    "endpoint_sha256": "43e32763ab24b9948421b069543fb8afdb66b29336d17ed15e111982c7d91124",
+    "x_sha256": "e880d09b49424001b8666df8331e37cde541bae0b9cf31eb6b768dfefd022603",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "initial_source_gradient_sha256": "8610d9e87b6fbb6f445c6fee39b3985049e037c5d8416546e4bf5202e92eaae1",
+    "reference_frame": {
+      "A": "3f72f2cfb8a2bc472fcf7a980f1d1c7ad1bc261cce6a66f7e83c0900f23f8904",
+      "W": "9325a4ea134074bbf8053ae29cf3ff3557602ab0a2cfcc684f2ba5f0bead8e78",
+      "H0": "858c44e95152664564554c4b4e8d14548aadb3d63b80ae59ee1e578f9c259f16"
+    },
+    "saved_g5_projected_inf": 0.014694374586237242
+  },
+  "geometry_capture": {
+    "run": "47350839421",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+    "artifact_id": 15857421710,
+    "zip_bytes": 86712983,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  },
+  "original_plan": "parameters/contact_H040_fixed_free_out75_K24_M12_actual_G3_material_G5_4f20805d.json",
+  "implementations": {
+    "contact_H040_fixed75_M12_saved_G5_material_descent_4f20805d.py": "5d468570cdf4fcf3fcba6ecfe84f19cf817645fb2e8947347c54ad2883ea5f2c",
+    "contact_K24_retained_geometry_phase_columns_4f20805d.py": "1b70af37ef4fe9059e1fc19c0d4f3f3e8d46cb81f0eef9412fc05f7bf1356ff2",
+    "contact_fixed_retained_phase_G5_descent_4f20805d.py": "158e3094fbe6572cbb82ff554870a164d4c9097d98767b66495fa4810c66573e",
+    "contact_H040_free_K24_material_peak_equilibrium_4f20805d.py": "e1b67f98ad57bf0d8eef572c43ae21c8d1a68c5f055fc5b98dfe5308d56e289f",
+    "contact_H020_fixed90_last_G5_secants_4f20805d.py": "83573a262f4f7e0ac45306a7802c85efa84d45cf131216424f48314bf8bb4f66",
+    "contact_saved_secant_source_1245_4f20805d.py": "6ed4e3a20cb7b24645074e0421ae2721679307cb1ab547f5022768b33fd3076a",
+    "contact_H040_from_actual_G3_to_enriched_G5_4f20805d.py": "13df5f19f6b57e65ec0c6b1c199fd8769c0af775045c9e3469bff4699adaf680",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "contact_H040_fixed75_M12_after_signed_source_binding_4f20805d.py": "cbb80005f7853c082be10d163f4823484f3500fbc8000352e1ce6e0b883d11b3"
+  },
+  "history": {
+    "h_mm": 0.4,
+    "fixture": "fixed/free",
+    "index": 15,
+    "angle_deg": 75,
+    "direction": "increasing",
+    "K": 24,
+    "M": 12,
+    "added_material_angles_deg": [
+      7.5,
+      22.5,
+      37.5,
+      52.5,
+      67.5,
+      82.5,
+      97.5,
+      112.5,
+      127.5,
+      142.5,
+      157.5,
+      172.5
+    ],
+    "source": "g5t512",
+    "array_coordinates": 1827,
+    "allowed": 1821,
+    "fixed_gap_travel": [
+      0,
+      0
+    ],
+    "penalty_N_per_mm3": 256
+  },
+  "scope": "Restore the unchanged H040 fixed/free 75-degree K24/M12+12 G5 budget endpoint. Register the source-tile cache only after the original physical workflow has loaded its six signed model files; verify each actual in-memory module. The observed preceding setup failure accepted no new field. Preserve the original fixed travel, actual source gradients, six gauge rows, and 1821 admissible coordinates.",
+  "frozen_model": {
+    "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "frozen_source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "previous_setup": {
+    "run": "47391155818",
+    "source_sha": "225397806b71a80137a732d717d33462dbf760c7",
+    "case": "contact-H040-fixed-free-out75-M12-actual1821-G5-budget",
+    "job_id": 145244651781,
+    "producer_sha256": "5d468570cdf4fcf3fcba6ecfe84f19cf817645fb2e8947347c54ad2883ea5f2c",
+    "receipt_path": "results/runs/47391155818/extension-1-contact-H040-fixed-free-out75-M12-actual1821-G5-budget/run.json",
+    "receipt_sha256": "16d0047e8ad299bc1967c264e11f0395cc0f240eb84401f07d136c24e370a5ed",
+    "artifact_id": 15870223343,
+    "zip_bytes": 422300,
+    "zip_sha256": "63c3d8aa6a7e228a37929adaed82b6b964338cfdc93c2a063e8801193a806420",
+    "failure_sha256": "05ce28c39acfab46eea865d262e1a5500a1c95229967ec9c650ff274261d5923",
+    "observed_error": "Different active shell implementation"
+  }
+}

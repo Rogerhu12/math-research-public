@@ -1,0 +1,240 @@
+"""Change only fingertip quadrature at the actual H080 direct-phase fixed/free 50 degree field."""
+import argparse
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import sys
+import tempfile
+from time import monotonic
+import traceback
+from types import SimpleNamespace
+
+for name in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','BLIS_NUM_THREADS'):
+    os.environ[name]='1'
+import numpy as np
+from contact_F15_30deg_fine_4f20805d import BASE,DEFAULT,check,digest,raw,save,snapshot
+from contact_H080_fixed_free50_phase_parent_4f20805d import parent,install,sample_check
+from contact_source_path_inputs_4f20805d import archive,member
+from contact_thin_compliant_history_K12_signed_4f20805d import branch_archive
+
+
+def restore(reg,plan_sha,out,grid):
+    run,pack=branch_archive(reg,grid)
+    with pack as z:
+        root=json.loads(member(z,run,'fingertip_summary.json'))
+        check(run['script_sha256']==digest(__file__) and root['plan_sha256']==plan_sha and
+              run['job']['args'][run['job']['args'].index('--plan-sha256')+1]==plan_sha,
+              'Different finer-pad continuation')
+        for key in run['outputs']:
+            path=Path(key)
+            check(not path.is_absolute() and '..' not in path.parts,'Unsafe output member')
+            if key=='fingertip_summary.json' or (key.startswith('field/') and path.suffix in ('.npz','.json')):
+                dest=out/path
+                dest.parent.mkdir(exist_ok=True,parents=True)
+                dest.write_bytes(member(z,run,key))
+
+
+def differences(a,b):
+    out={}
+    for k,y in b.items():
+        x=a[k];delta=abs(x-y);rel=delta/abs(y) if y else None
+        out[k]=dict(coarse=x,fine=y,absolute=delta,relative_to_fine=rel,within_two_percent=rel<=.02 if rel is not None else None)
+    return out
+
+
+def run(a):
+    from contact_resume_4f20805d import freeze
+    check(digest(a.plan)==a.plan_sha256,'Different fine-finger plan')
+    q=json.loads(a.plan.read_bytes())
+    have=lambda path,h:check(digest(path)==h,'Different registered file '+str(path))
+    for key,h in q['implementations'].items():have(BASE/'scripts'/key,h)
+    a.out.mkdir(parents=True,exist_ok=True)
+    a.grid_dir.mkdir(parents=True,exist_ok=True)
+    if a.resume:
+        have(a.resume,a.resume_sha256);restore(json.loads(a.resume.read_bytes()),a.plan_sha256,a.out,a.grid_dir/'partial')
+    report=a.out/'fingertip_summary.json'
+    if report.exists():check(json.loads(report.read_bytes())['plan_sha256']==a.plan_sha256,'Different local run')
+    p=parent(q['parent'],q['geometry_capture'],a.grid_dir/'parent')
+    rr,z=archive(q['native_cycle'],a.grid_dir/'native')
+    with z:
+        check(rr['outputs']['cycle.json']['sha256']==q['native_cycle_sha256'],'Different original H080 cycle')
+        cycle=json.loads(member(z,rr,'cycle.json'))
+    param=argparse.Namespace(**cycle['parameters'])
+    check((param.h,param.nr,param.nt,param.K,param.M,param.gap,param.end,param.radius,param.finger_stiffness,
+           param.contact_radial,param.contact_angular,param.penalty,param.gtol,param.hessian_step)==
+          (.8,16,128,12,8,'fixed','free',10.,1.,48,1536,128.,2e-5,2e-5) and
+          rr['source_fields_sha256']==p['geometry']==q['source_geometry'] and
+          (cycle['states'][10]['direction'],cycle['states'][10]['theta_deg'])==('increasing',50.) and p['contract']['original']==q['native_cycle'] and
+          q['original_pad']==[48,1536] and q['target_pad']==[96,3072],'Different physical hand or shell operator')
+    model=cycle['model_source_sha256']
+    mf=json.loads(DEFAULT.read_bytes())
+    have(BASE/mf['frozen_model_manifest'],mf['frozen_model_manifest_sha256'])
+    manifest=json.loads((BASE/mf['frozen_model_manifest']).read_bytes())
+    for k,h in p['geometry'].items():have(a.cache/k,h)
+    origin=p['term']['origin'];x0,d0=p['x'],p['d'];g0=p['gradients'];old=p['term']['final']
+    F=p['frame'];A,W=F['A_free'],F['W_free'];theta=np.deg2rad(origin['theta_deg'])
+    report_data=dict(plan_sha256=a.plan_sha256,producer_sha256=digest(__file__),parent=q['parent'],stage='verified capture',
+                     original_pad=q['original_pad'],target_pad=q['target_pad'],theta_deg=origin['theta_deg'],
+                     shell_coordinates=len(x0),shell_allowed=W.shape[1],independent_spring_travels=0,complete_allowed=W.shape[1],
+                     former_spectrum=p['term']['spectrum_head'],former_face=p['term']['face'],old=old,
+                     frame_sha256={k:raw(v) for k,v in F.items()},capture_files=len(p['arrays']))
+    def publish():save(report,report_data)
+    publish()
+    stop=monotonic()+60*a.minutes
+    def guard():
+        if monotonic()>=stop:raise TimeoutError('Finer pad work budget; accepted fields and gradients are saved')
+    with tempfile.TemporaryDirectory(prefix='q151-h080-fixed-finer-pad-') as tmp:
+        before=[Path(k).stem for k in model if Path(k).stem in sys.modules]
+        frozen,_=freeze(Path(tmp),manifest);sys.path.insert(0,str(frozen))
+        from contact_cycle_4f20805d import Contact,Experiment,FreeShell
+        from q151_geometry import Q151Geometry
+        from contact_F15_native_frame_replay_4f20805d import loaded_sources
+        from contact_source_predict_correct_4f20805d import LoadedControl,ShellRule
+        from contact_parent_stream_rule_4f20805d import StreamedShell
+        from contact_phase_shoulder_moments_4f20805d import ShoulderMomentTangent
+        from contact_selected_phase_gradient_polish_4f20805d import correct
+        from contact_source_fixed_tile_cache_4f20805d import attach
+        from contact_material_family_source_field_4f20805d import stationary_field
+        from contact_F15_ritz_source_correct_4f20805d import compare_values
+        from contact_held_finger_vector_4f20805d import finger_vectors
+        from q151_ritz import D
+        from contact_measured_force_phase_continue_4f20805d import save_gradient
+        check(loaded_sources(frozen,model,(FreeShell,Contact,Experiment,Q151Geometry),before)['actual_files_match_signed'],
+              'Different in-memory geometry or shell physics implementation')
+        geom=Q151Geometry.from_cache(a.cache);sh=install(a.cache,a.grid_dir/'captured-native',p,geom)
+        native_check=sample_check(p,sh,q['parent'])
+        save(a.out/'captured_native_replay.json',native_check)
+        report_data['native_replay_sha256']=digest(a.out/'captured_native_replay.json')
+        report_data['original_native_reference']=raw(sh._reference)
+        if a.check_native_only:
+            publish()
+            return 0
+        actual=sh.frame(((sh.grid.d<=.1*D)&(sh.grid.side==1))[:,None])
+        rowerr=np.linalg.norm(actual-A,axis=1)/np.linalg.norm(A,axis=1)
+        report_data['applied_pose_rows_relative']=rowerr.tolist()
+        check(max(rowerr)<2e-10 and max(abs((actual/np.linalg.norm(actual,axis=1)[:,None])@W).ravel())<1e-7,
+              'Different actual upper mean-pose controls')
+        co=Contact(sh,*q['original_pad'],param.radius)
+        def measured_W(rows):
+            check(rows.shape==A.shape and np.allclose(rows,actual,rtol=1e-12,atol=1e-12),'Different mean-pose subspace')
+            return W
+        sh.whitener=measured_W
+        try:ex=Experiment(sh,co,param)
+        finally:del sh.whitener
+        ex.constraint_rows=A;ex.W=W;ex.Wrel=W
+        def event(item):
+            with (a.out/'fingertip_trials.jsonl').open('a',encoding='utf8') as fp:
+                fp.write(json.dumps(item,separators=(',',':'),allow_nan=False)+'\n')
+        def rule(order,nt,cap,fraction):
+            stream=StreamedShell(sh,SimpleNamespace(geometry=geom),None,'source',nt,None,cap,order,a.grid_dir,
+                                  0,a.tile_rings,guard)
+            if fraction>0:
+                report_data['fixed_sample_cache']=attach(stream,a.grid_dir,a.kernel_cache_mib*fraction,
+                    dict(parent=raw(x0),source=q['source_geometry'],basis=raw(W),order=order,nt=nt),guard)
+            return ShellRule(stream,'g%dt%d'%(order,nt))
+        high=rule(5,512,32,1.)
+        try:
+            high.stream=ShoulderMomentTangent(high.stream,event)
+            material_keys=('shell_J','membrane_J','bending_J','min_area_ratio','quadrature_strain_extrema')
+            high.bind_signed(x0,1000*old['shell_J'],g0['shell_gradient'],{k:old[k] for k in material_keys})
+            old_id=sha256(json.dumps(p['contract'],sort_keys=True).encode()).hexdigest()
+            ctl=LoadedControl(sh,ex,co,W,param,theta,old_id)
+            was=ctl.read(high,x0,d0)
+            ec,gc,gd,torque,stats=co.value(x0,theta,d0,param.penalty)
+            reference_checks={}
+            for key,current in [('contact_gradient',gc),('contact_travel_gradient',gd),('fixed_gap_travel',d0),('projected_total',was[1])]:
+                ref=g0[key]
+                reference_checks[key]=dict(actual=raw(current),source=raw(ref),max_absolute=float(np.max(abs(current-ref))),
+                                           matches=bool(np.allclose(current,ref,atol=2e-8,rtol=2e-7)))
+            check(all(v['matches'] for v in reference_checks.values()) and ctl.operator_identity==old['operator_identity'] and
+                  abs(ec/1000-old['contact_J'])<2e-11 and abs(torque/1000-old['drive_torque_Nm'])<3e-8 and
+                  [v['active_nodes'] for v in stats['fingers']]==[v['active_nodes'] for v in p['term']['hand']['fingers']] and
+                  np.allclose(was[2]['finger_N'],old['finger_N'],atol=2e-8,rtol=2e-7) and
+                  np.allclose(was[2]['finger_area_mm2'],old['finger_area_mm2'],atol=2e-8,rtol=2e-7),
+                  'Different original contact, activity, opening forces or registered source gradient')
+            report_data.update(original_contact_replay=reference_checks,old_vectors=finger_vectors(co,x0,theta,d0,param.penalty,stats,guard))
+            ref_mass=[raw(b.weights) for b in co.bands]
+            ex.contact=None
+            del ctl,co
+            cp=Contact(sh,*q['target_pad'],param.radius)
+            ex.contact=cp
+            contract=dict(parent=q['parent'],original_operator=old['operator_identity'],source_rule='g5t512',
+                          capture=q['geometry_capture']['members']['captured_native/capture.json'],A=raw(A),W=raw(W),H0=raw(F['H0']),
+                          contact_radial=96,contact_angular=3072,centers=raw(cp.rest_centers),old_reference_weight_hashes=ref_mass,
+                          new_reference_weight_hashes=[raw(b.weights) for b in cp.bands],penalty=param.penalty,fixed_gap=True,spring_travel_coordinates=0)
+            new_id=sha256(json.dumps(contract,sort_keys=True).encode()).hexdigest()
+            ctrl=LoadedControl(sh,ex,cp,W,param,theta,new_id)
+            ctrl.refine_contact_switch=True
+            start=ctrl.read(high,x0,d0)
+            check(high.traversals==0 and len(start[1])==633 and not ctrl.soft and not np.any(d0) and ctrl.operator_identity!=old['operator_identity'],
+                  'Unexpected initial shell integration or different displacement space')
+            folder=a.out/'field';folder.mkdir(exist_ok=True)
+            report_data.update(stage='actual finer-pad same-field reading',new_contract=contract,first=start[2],
+                initial_shell_traversals=high.traversals,actual_gradient_sha256=raw(start[1]))
+            publish()
+            if a.read_initial_only:return 0
+            ptr=folder/'progress.json';x=x0.copy();d=d0.copy();current=start
+            if ptr.exists():
+                rec=json.loads(ptr.read_bytes());file=folder/rec['file']
+                check(rec['model_contract']==contract and rec['origin']==origin and digest(file)==rec['state_sha256'],'Different fine-pad checkpoint')
+                with np.load(file,allow_pickle=False) as ar:x,d=ar['x'].copy(),ar['d'].copy()
+                check(raw(x)==rec['x_sha256'] and raw(d)==rec['d_sha256'],'Changed saved physical field')
+                signed=folder/('saved_g5_'+raw(x)+'.npz')
+                if signed.exists():
+                    with np.load(signed,allow_pickle=False) as ar:gs=ar['gradient'].copy();m=json.loads(ar['metadata'].item())
+                    check(m['owner']==new_id and m['x']==raw(x) and m['g']==raw(gs),'Changed saved shell gradient')
+                    high.bind_signed(x,m['Nmm'],gs,m['material'])
+                current=ctrl.read(high,x,d)
+            def keep(cx,cd,obs):
+                en,gg,m=high(cx)
+                file=save_gradient(folder,cx,en,gg,m,new_id)
+                snapshot(folder,cx,cd,origin,contract,'g5t512',obs)
+                report_data.update(stage='accepted actual G5 field',current=obs,accepted_gradient_sha256=raw(gg))
+                publish()
+                for oldfile in folder.glob('saved_g5_*.npz'):
+                    if file!=oldfile:oldfile.unlink()
+            if not ptr.exists():keep(x,d,current[2])
+            if not ctrl.allowed(current[2]):x,d,current=correct(ctrl,high,x,d,current,keep,event,guard)
+            result=stationary_field(folder,ctrl,high,start,(x0,d0),origin,contract,guard,rule,p['term']['face'])
+            report_data.update(stage=result['stage'],final=result['final'],terminal_sha256=digest(folder/'terminal.json'),
+                               old_to_new=compare_values(old,result['final']),source_axes=result.get('source_axes',{}),
+                               spectrum_head=result.get('spectrum_head'))
+            def actuator_values(ob):
+                return dict(finger_springs_J=ob['finger_J'],upper_drive_torque_Nm=ob['upper_drive_torque_Nm'],
+                    lower_drive_torque_Nm=ob['lower_drive_torque_Nm'],plus_travel_mm=ob['finger_travel_mm'][0],
+                    minus_travel_mm=ob['finger_travel_mm'][1])
+            report_data['old_to_new'].update(differences(actuator_values(old),actuator_values(result['final'])))
+            publish()
+            if result['stage']!='complete':return 2
+            with np.load(folder/result['endpoint'],allow_pickle=False) as end:xx,dd=end['x'].copy(),end['d'].copy()
+            check(raw(xx)==result['final']['x_sha256'] and raw(dd)==result['final']['d_sha256'],'Different completed endpoint')
+            st=cp.value(xx,theta,dd,param.penalty)[-1]
+            report_data.update(final_vectors=finger_vectors(cp,xx,theta,dd,param.penalty,st,guard),
+                 matched_face=differences(p['term']['face']['envelope'],result['face']['envelope']),
+                 final_face_sampling=result['face'],old_shell_and_spring_potential_J={k:old[k] for k in ('membrane_J','bending_J','shell_J','finger_J','contact_J','total_potential_J')},
+                 new_shell_and_spring_potential_J={k:result['final'][k] for k in ('membrane_J','bending_J','shell_J','finger_J','contact_J','total_potential_J')})
+            # Test the next penalty on the same terminal shell gradient and same two physical displacements.
+            e2,c2,d2,m2,s2=cp.value(xx,theta,dd,2*param.penalty);gs=high(xx)[1]
+            g2=W.T@(gs+c2)
+            check(g2.shape==(633,) and not np.any(dd),'Fixed fingers gained travel coordinates')
+            report_data['twice_penalty_same_field']=dict(x=raw(xx),d=raw(dd),penalty=2*param.penalty,projected_inf=float(max(abs(g2))),
+                        shell_gradient=raw(gs),complete_projected_sha256=raw(g2),opening_forces_N=(-d2).tolist(),
+                        contact_J=e2/1000,upper_torque_Nm=m2/1000,lower_torque_Nm=0.)
+            publish();return 0
+        finally:high.stream.close()
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    for name in ('plan','cache','grid-dir','out'):parser.add_argument('--'+name,type=Path,required=True)
+    parser.add_argument('--plan-sha256',required=True);parser.add_argument('--resume',type=Path);parser.add_argument('--resume-sha256')
+    parser.add_argument('--read-initial-only',action='store_true');parser.add_argument('--check-native-only',action='store_true')
+    parser.add_argument('--tile-rings',type=int,default=4);parser.add_argument('--kernel-cache-mib',type=float,default=7500.)
+    parser.add_argument('--minutes',type=float,default=270.);args=parser.parse_args()
+    if bool(args.resume)!=bool(args.resume_sha256):parser.error('Supply the resume registration and its SHA together')
+    try:sys.exit(run(args))
+    except Exception as e:
+        args.out.mkdir(parents=True,exist_ok=True)
+        save(args.out/'failure_small.json',dict(error=type(e).__name__,message=str(e),traceback=traceback.format_exc()[-3500:]))
+        raise

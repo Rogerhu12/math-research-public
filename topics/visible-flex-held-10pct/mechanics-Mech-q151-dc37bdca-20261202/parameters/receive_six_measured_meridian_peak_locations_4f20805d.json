@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "producer": "47391155818/1/H010-two-measured-full-zero-inner-face-location-only/15872055630/c4ba7dd9f1693704ea913b889613dfdc2b10f13e1311f0ac35a12a06a8b58691",
+      "job_id": 145244651845,
+      "directory": "results/runs/47391155818/extension-1-H010-two-measured-full-zero-inner-face-location-only",
+      "manifest_sha256": "b2a2fe86366f70aeec4f6705b798552c3ab7585e8ebe51fe62f17862af83f9c6",
+      "source_sha": "225397806b71a80137a732d717d33462dbf760c7",
+      "solver_sha256": "feac33caf7339540832ab3eda20af904638bb966dcb9f3a2223fab7f0e883ebb",
+      "result_files": {
+        "inner_face_measured_locations.json": "b79b06e086a83ca4d805847066c13a2730760b19d8ecac4386f79313815a2960"
+      }
+    },
+    {
+      "producer": "47391155818/1/H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles/15870891916/5f5fb655a419dac1e3e4b83fdf21305c0f5f23cfd94bbab2060f2974a3b54365",
+      "job_id": 145244651883,
+      "directory": "results/runs/47391155818/extension-1-H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles",
+      "manifest_sha256": "1466bec656a2c49f2569ae4cdc3171acb3bbc6a9e2603b90a832123c57eb014e",
+      "source_sha": "225397806b71a80137a732d717d33462dbf760c7",
+      "solver_sha256": "62e1302c4197185095f685aaf2ff70c2a4cc71431b08f0ec84003244137e1e9f",
+      "result_files": {
+        "D150_wide_peak_locations.json": "b030f70e4a077db6ca8e35f23250d915c74a02a203b391a273faa1c64a92cd43",
+        "H150_wide_peak_locations.json": "ccec72e0606a13c1b118792f4a741c8b474341cd44e43329cb026b830afa8ecf"
+      }
+    }
+  ]
+}

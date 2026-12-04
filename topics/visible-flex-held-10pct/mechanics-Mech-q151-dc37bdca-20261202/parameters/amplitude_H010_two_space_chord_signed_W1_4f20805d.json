@@ -1,0 +1,49 @@
+{
+  "schema": "q151-H010-two-physical-fields-common-virtual-work-v1",
+  "odd_plan": [
+    "parameters/amplitude_H010_first_phase_common_angular_grid_4f20805d.json",
+    "cd23e590cc6554b1411a86f21b61332aaf90004846274608dca8eb54301fd455"
+  ],
+  "combined_registration": [
+    "parameters/receive_H010_common_angle_and_a90_measured_center_progress_4f20805d.json",
+    "3a390924e034e690627e306eade27805c8b1959009da4a324df27a04053521aa"
+  ],
+  "w2_solver_plan": [
+    "parameters/amplitude_H010_W2_actual_equator_and_shoulder_4f20805d.json",
+    "a38b805363d23c81905e6434198e97141e3bb68eb2bfc52a1033f52cde5e8ea2"
+  ],
+  "w2_registration": [
+    "parameters/receive_H010_actual_phase5_W2_4f20805d.json",
+    "13b6f87e2fb29a8764124a77c5f96257f637c4236e67031f98a8d3f7c314b989"
+  ],
+  "sources": {
+    "scripts/amplitude_H010_common_field_chord_work_4f20805d.py": "667e67409fb6fad40900f2fd3533c88059a1b2875df9d144fc0832ca5b3fcd8b",
+    "scripts/amplitude_H010_chord_actual_fields_4f20805d.py": "38fc5f3009d3685a884a5625612b0a27940fef643ed015ed3f8b7448276e4aa7",
+    "scripts/amplitude_H010_first_phase_common_angular_grid_4f20805d.py": "3c738f5133f44fb4c4445dea78dd5d4c6d9188e493cc8d11f91586caa5e5dbea",
+    "scripts/amplitude_H010_W2_actual_equator_and_shoulder_4f20805d.py": "b306a22b3a5cdbbfd300f226bdec82cf03681442fdd7d7106f5b0d390479e242",
+    "scripts/amplitude_H010_W2_signed_W1_inputs_4f20805d.py": "93565b44f6d4a34aff7a0f42c634e1bdd82bd0dd92f2aa479f01a5138eb79417",
+    "scripts/amplitude_H010_W1_measured_meridian_grid_path_4f20805d.py": "846d9c6994be5878ddff587c590323a39283c2998a0a5dccdb1ee07d80561381",
+    "scripts/amplitude_H010_W1_W2_source_supports_4f20805d.py": "eb51e186ffb44cff33213a5b6b36930ff1c9d3826db2ae3581f02f2b836e3cc0",
+    "scripts/fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "scripts/amplitude_H010_two_space_chord_from_signed_W1_4f20805d.py": "a3968d0bbc879d6bd4d51fdd26433ac4270d362f0eda48ab6c4bc2a9ff013434"
+  },
+  "W1_receipts": {
+    "producer": "47299891983/1/H010-W1-original-native-material-tables-production-long-spectra/15825344856/daa1da0fc4cac9115b0cf0bbbe6925204ce134b9dfde5719d2b9875ea131f6e5",
+    "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+    "entry_sha256": "984ab6bd80434fc5b3bb6b1f62684c45b1c29c4365b8902005c52bbb7aa59000",
+    "manifest_sha256": "9618ccf80d40a36abb4f124e58be6403bbd0a8b9fa8279044fa0ee992f5aded6",
+    "archived_documents": {
+      "correction/progress.json": {
+        "bytes": 5659,
+        "sha256": "6ca529b6193869bb4da2b085f2d5c484e975d3da606a42a5f62931efcf94fbe4"
+      },
+      "W1_native_material_capture/capture.json": {
+        "bytes": 4592,
+        "sha256": "74715418629ba54d26d6e559517af9cd512ec009298c1d6451ef55c0803468ba"
+      }
+    }
+  }
+}

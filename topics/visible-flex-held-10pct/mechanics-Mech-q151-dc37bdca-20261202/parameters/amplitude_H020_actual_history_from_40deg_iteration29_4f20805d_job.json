@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "name": "H020-actual-40deg-iteration29-material-history-continue",
+      "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_actual_history_from_40deg_iteration29_4f20805d.json",
+        "--plan-sha",
+        "b3aa0734b0538c00aa920124a50ff472b00ee165ee9759ea1016933fa564dafb",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47339909482/1/H020-actual-phase-history-saved-prefix-material-increment/15867713618/af0c35825b0a5b1e6f411d10bf73346dd25b131742c67afa5690c93b420fe079"
+      ]
+    }
+  ]
+}

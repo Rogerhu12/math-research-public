@@ -1,0 +1,769 @@
+{
+  "sampling": "G5 on 256 azimuths, including the original equatorial and control-ring traces",
+  "source_archives": [
+    {
+      "producer": "47391155818/1/H010-two-measured-full-zero-inner-face-location-only/15872055630/c4ba7dd9f1693704ea913b889613dfdc2b10f13e1311f0ac35a12a06a8b58691",
+      "job_id": 145244651845,
+      "directory": "results/runs/47391155818/extension-1-H010-two-measured-full-zero-inner-face-location-only",
+      "manifest_sha256": "b2a2fe86366f70aeec4f6705b798552c3ab7585e8ebe51fe62f17862af83f9c6",
+      "source_sha": "225397806b71a80137a732d717d33462dbf760c7",
+      "solver_sha256": "feac33caf7339540832ab3eda20af904638bb966dcb9f3a2223fab7f0e883ebb",
+      "result_files": {
+        "inner_face_measured_locations.json": "b79b06e086a83ca4d805847066c13a2730760b19d8ecac4386f79313815a2960"
+      }
+    },
+    {
+      "producer": "47391155818/1/H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles/15870891916/5f5fb655a419dac1e3e4b83fdf21305c0f5f23cfd94bbab2060f2974a3b54365",
+      "job_id": 145244651883,
+      "directory": "results/runs/47391155818/extension-1-H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles",
+      "manifest_sha256": "1466bec656a2c49f2569ae4cdc3171acb3bbc6a9e2603b90a832123c57eb014e",
+      "source_sha": "225397806b71a80137a732d717d33462dbf760c7",
+      "solver_sha256": "62e1302c4197185095f685aaf2ff70c2a4cc71431b08f0ec84003244137e1e9f",
+      "result_files": {
+        "D150_wide_peak_locations.json": "b030f70e4a077db6ca8e35f23250d915c74a02a203b391a273faa1c64a92cd43",
+        "H150_wide_peak_locations.json": "ccec72e0606a13c1b118792f4a741c8b474341cd44e43329cb026b830afa8ecf"
+      }
+    }
+  ],
+  "fields": {
+    "H150_h010-a90-i00": {
+      "physical_fields_sha256": [
+        "9e7c8f939bae54831df07b08e5e2c5d61d308501ad881fb99678965789f58432",
+        "4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e"
+      ],
+      "point_receipts_sha256": [
+        "ab6f2451def6450182fc896122b7910997d17d7c2e47c14fdc13976542417d4c",
+        "b4e6adffca5a95eb3759d6c20c0fb8f76e85a4d58c917f53e9759d7289785dc2"
+      ],
+      "inner": {
+        "adjacent_spaces": [
+          3975,
+          4239
+        ],
+        "peaks_with_material_traces": [
+          {
+            "value": 0.00166086511078681,
+            "q": 0.22021436690605858,
+            "azimuth_deg": 184.21875,
+            "chart": "shoulder",
+            "side": 1,
+            "left_q": 0.21717049905001753,
+            "right_q": 0.2203641828595766
+          },
+          {
+            "value": 0.0016046184542267109,
+            "q": 0.22021436690605858,
+            "azimuth_deg": 354.375,
+            "chart": "shoulder",
+            "side": -1,
+            "left_q": 0.21717049905001753,
+            "right_q": 0.2203641828595766
+          }
+        ],
+        "adjacent_relative_to_fine": 0.03505297873892717,
+        "passes_2pct": false,
+        "maximum_pointwise_absolute_strain_change": {
+          "value": 0.00006112492078370652,
+          "q": 0.2205139988130946,
+          "azimuth_deg": 0,
+          "chart": "shoulder",
+          "side": 1,
+          "left_q": 0.2203641828595766,
+          "right_q": 0.22355786666913566
+        },
+        "three_largest_source_span_changes": [
+          {
+            "value": 0.00006112492078370652,
+            "q": 0.2205139988130946,
+            "azimuth_deg": 0,
+            "chart": "shoulder",
+            "side": 1,
+            "left_q": 0.2203641828595766,
+            "right_q": 0.22355786666913566
+          },
+          {
+            "value": 0.0000611187088026717,
+            "q": 0.2205139988130946,
+            "azimuth_deg": 180,
+            "chart": "shoulder",
+            "side": -1,
+            "left_q": 0.2203641828595766,
+            "right_q": 0.22355786666913566
+          },
+          {
+            "value": 0.000060279261303166276,
+            "q": 0.22021436690605858,
+            "azimuth_deg": 0,
+            "chart": "shoulder",
+            "side": 1,
+            "left_q": 0.21717049905001753,
+            "right_q": 0.2203641828595766
+          }
+        ]
+      },
+      "source_archive": "47391155818/1/H010-two-measured-full-zero-inner-face-location-only/15872055630/c4ba7dd9f1693704ea913b889613dfdc2b10f13e1311f0ac35a12a06a8b58691",
+      "result_document": "b79b06e086a83ca4d805847066c13a2730760b19d8ecac4386f79313815a2960",
+      "profile_sha256": "d85be695306f4ddf8657428c1235e7bba94e7378b1d3645f30668f940c466541"
+    },
+    "H150_h010-zero90": {
+      "physical_fields_sha256": [
+        "4a6245adf756d353436745b62823f72188a33e48e3949cd4d9579acd60393b29",
+        "9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374"
+      ],
+      "point_receipts_sha256": [
+        "e4ab93c127e3a9623dcd08c3c800b5d4ab8be3e64a490ddf103b28e139ef5c4e",
+        "e18948f87daa7707d371a3fe017eaea4ef9be31491bfd88843c14a1b6fd807cf"
+      ],
+      "inner": {
+        "adjacent_spaces": [
+          3975,
+          4239
+        ],
+        "peaks_with_material_traces": [
+          {
+            "value": 0.0008865250994657711,
+            "q": 0.2205139988130946,
+            "azimuth_deg": 270,
+            "chart": "shoulder",
+            "side": -1,
+            "left_q": 0.2203641828595766,
+            "right_q": 0.22355786666913566
+          },
+          {
+            "value": 0.0008611099616896578,
+            "q": 0.2205139988130946,
+            "azimuth_deg": 90,
+            "chart": "shoulder",
+            "side": -1,
+            "left_q": 0.2203641828595766,
+            "right_q": 0.22355786666913566
+          }
+        ],
+        "adjacent_relative_to_fine": 0.029514392942620347,
+        "passes_2pct": false,
+        "maximum_pointwise_absolute_strain_change": {
+          "value": 0.000032157847986130314,
+          "q": 0.2716129397660399,
+          "azimuth_deg": 270,
+          "chart": "shoulder",
+          "side": 1,
+          "left_q": 0.27146312381252186,
+          "right_q": 0.27465680762208095
+        },
+        "three_largest_source_span_changes": [
+          {
+            "value": 0.000032157847986130314,
+            "q": 0.2716129397660399,
+            "azimuth_deg": 270,
+            "chart": "shoulder",
+            "side": 1,
+            "left_q": 0.27146312381252186,
+            "right_q": 0.27465680762208095
+          },
+          {
+            "value": 0.00003213795807292721,
+            "q": 0.2716129397660399,
+            "azimuth_deg": 90,
+            "chart": "shoulder",
+            "side": -1,
+            "left_q": 0.27146312381252186,
+            "right_q": 0.27465680762208095
+          },
+          {
+            "value": 0.000031541956368909036,
+            "q": 0.27131330785900387,
+            "azimuth_deg": 270,
+            "chart": "shoulder",
+            "side": 1,
+            "left_q": 0.2682694400029628,
+            "right_q": 0.27146312381252186
+          }
+        ]
+      },
+      "source_archive": "47391155818/1/H010-two-measured-full-zero-inner-face-location-only/15872055630/c4ba7dd9f1693704ea913b889613dfdc2b10f13e1311f0ac35a12a06a8b58691",
+      "result_document": "b79b06e086a83ca4d805847066c13a2730760b19d8ecac4386f79313815a2960",
+      "profile_sha256": "d85be695306f4ddf8657428c1235e7bba94e7378b1d3645f30668f940c466541"
+    },
+    "D150_h060-a90-i00": {
+      "source_archive": "47391155818/1/H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles/15870891916/5f5fb655a419dac1e3e4b83fdf21305c0f5f23cfd94bbab2060f2974a3b54365",
+      "result_document": "b030f70e4a077db6ca8e35f23250d915c74a02a203b391a273faa1c64a92cd43",
+      "old_panel_sha256": "5e7180c82f464b1528e051f8f53e198969a52c9ce6e63cf79c8183c9a3e83c6a",
+      "new_panel_sha256": "06f87c72e698428a2b7ec1827e6bfddc3b965f79ef8f8783fba6963a1230d224",
+      "difference_scope": "Change of each material panel maximum; the two peak locations are recorded separately.",
+      "physical_fields_sha256": [
+        "499a6ab7b277734923c1fd1efd511fe0fdc18a07bb39d4b2bce2358abf4baf34",
+        "37acb28cece435c24a7ca77fcccef97cc1a56b0ff76f9638c9c07183036214be"
+      ],
+      "exterior": {
+        "adjacent_spaces": [
+          3447,
+          3711
+        ],
+        "peaks_with_material_traces": [
+          {
+            "value": 0.011312900917989244,
+            "side": -1,
+            "chart": "shoulder",
+            "panel_q": [
+              0.17884629333530855,
+              0.1820399771448676
+            ],
+            "q": 0.18130298559890257,
+            "azimuth_deg": 270
+          },
+          {
+            "value": 0.011705231891847117,
+            "side": 1,
+            "chart": "shoulder",
+            "panel_q": [
+              0.19162102857354488,
+              0.19481471238310394
+            ],
+            "q": 0.1917708445270629,
+            "azimuth_deg": 90
+          }
+        ],
+        "adjacent_relative_to_fine": 0.03351757380655888,
+        "passes_2pct": false,
+        "three_largest_signed_panel_peak_changes": [
+          {
+            "signed_difference": -0.001258129408719143,
+            "L3": {
+              "value": 0.008641806747546586,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 281.25
+            },
+            "wide": {
+              "value": 0.007383677338827443,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 75.9375
+            }
+          },
+          {
+            "signed_difference": -0.001258129406175124,
+            "L3": {
+              "value": 0.00864180673920062,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 258.75
+            },
+            "wide": {
+              "value": 0.007383677333025495,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 104.0625
+            }
+          },
+          {
+            "signed_difference": -0.0012320816423554547,
+            "L3": {
+              "value": 0.00862711064107542,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856927982040933,
+                0.28695352017696796
+              ],
+              "q": 0.2857519387689551,
+              "azimuth_deg": 281.25
+            },
+            "wide": {
+              "value": 0.007395028998719966,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856927982040933,
+                0.28695352017696796
+              ],
+              "q": 0.28632315919053064,
+              "azimuth_deg": 75.9375
+            }
+          }
+        ]
+      }
+    },
+    "H150_h020-a90-i00": {
+      "source_archive": "47391155818/1/H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles/15870891916/5f5fb655a419dac1e3e4b83fdf21305c0f5f23cfd94bbab2060f2974a3b54365",
+      "result_document": "ccec72e0606a13c1b118792f4a741c8b474341cd44e43329cb026b830afa8ecf",
+      "old_panel_sha256": "f9a005ff2dbf8748ce7f86b6b61b8cd576217322a9e85c02c9d809f86ed5edbd",
+      "new_panel_sha256": "ddac4e2c30e4af92a648ba2922d20f890ad647c3a136e4372027f58d7a85630a",
+      "difference_scope": "Change of each material panel maximum; the two peak locations are recorded separately.",
+      "physical_fields_sha256": [
+        "5c66b546e33ff9c414b82619d9dc1badcab7f8e5b473283e0aeaaf11726c5ea8",
+        "6847f1cd9ede2aa2a6a38e7b912b74adfa86f69e53e827246af966437abfe2bd"
+      ],
+      "middle": {
+        "adjacent_spaces": [
+          3447,
+          3711
+        ],
+        "peaks_with_material_traces": [
+          {
+            "side": 1,
+            "trace": "equator",
+            "q": 0,
+            "azimuth_deg": 180,
+            "value": 0.0005803691598114572
+          },
+          {
+            "side": 1,
+            "trace": "equator",
+            "q": 0,
+            "azimuth_deg": 358.59375,
+            "value": 0.0005652337319511278
+          }
+        ],
+        "adjacent_relative_to_fine": 0.02677729053445465,
+        "passes_2pct": false,
+        "three_largest_signed_panel_peak_changes": [
+          {
+            "signed_difference": 0.000021357191919308197,
+            "L3": {
+              "value": 0.00032067985155171774,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.28695352017696796,
+                0.28826286187968153
+              ],
+              "q": 0.2870149414971017,
+              "azimuth_deg": 90
+            },
+            "wide": {
+              "value": 0.00034203704347102594,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.28695352017696796,
+                0.28826286187968153
+              ],
+              "q": 0.2870149414971017,
+              "azimuth_deg": 270
+            }
+          },
+          {
+            "signed_difference": 0.00002135697036156133,
+            "L3": {
+              "value": 0.00032067984826934527,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.28695352017696796,
+                0.28826286187968153
+              ],
+              "q": 0.2870149414971017,
+              "azimuth_deg": 270
+            },
+            "wide": {
+              "value": 0.0003420368186309066,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.28695352017696796,
+                0.28826286187968153
+              ],
+              "q": 0.2870149414971017,
+              "azimuth_deg": 90
+            }
+          },
+          {
+            "signed_difference": 0.000021223669096343445,
+            "L3": {
+              "value": 0.0003094720444630085,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.28826286187968153,
+                0.2895722035823951
+              ],
+              "q": 0.2883242831998153,
+              "azimuth_deg": 90
+            },
+            "wide": {
+              "value": 0.00033069571355935195,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.28826286187968153,
+                0.2895722035823951
+              ],
+              "q": 0.2883242831998153,
+              "azimuth_deg": 270
+            }
+          }
+        ]
+      },
+      "exterior": {
+        "adjacent_spaces": [
+          3447,
+          3711
+        ],
+        "peaks_with_material_traces": [
+          {
+            "value": 0.003198636095852744,
+            "side": 1,
+            "chart": "shoulder",
+            "panel_q": [
+              0.22994523428825386,
+              0.23313891809781292
+            ],
+            "q": 0.23240192655184788,
+            "azimuth_deg": 90
+          },
+          {
+            "value": 0.003272292604421102,
+            "side": -1,
+            "chart": "shoulder",
+            "panel_q": [
+              0.2203641828595766,
+              0.22355786666913566
+            ],
+            "q": 0.2205139988130946,
+            "azimuth_deg": 90
+          }
+        ],
+        "adjacent_relative_to_fine": 0.022509144955082206,
+        "passes_2pct": false,
+        "three_largest_signed_panel_peak_changes": [
+          {
+            "signed_difference": -0.0003681107110968837,
+            "L3": {
+              "value": 0.002879076220766952,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 80.15625
+            },
+            "wide": {
+              "value": 0.0025109655096700683,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 78.75
+            }
+          },
+          {
+            "signed_difference": -0.0003681091284287131,
+            "L3": {
+              "value": 0.002879076225198919,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 99.84375
+            },
+            "wide": {
+              "value": 0.002510967096770206,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 258.75
+            }
+          },
+          {
+            "signed_difference": -0.0003627537215911379,
+            "L3": {
+              "value": 0.002873562336966809,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856927982040933,
+                0.28695352017696796
+              ],
+              "q": 0.2857519387689551,
+              "azimuth_deg": 80.15625
+            },
+            "wide": {
+              "value": 0.0025108086153756712,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856927982040933,
+                0.28695352017696796
+              ],
+              "q": 0.2857519387689551,
+              "azimuth_deg": 78.75
+            }
+          }
+        ]
+      }
+    },
+    "H150_h020-zero90": {
+      "source_archive": "47391155818/1/H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles/15870891916/5f5fb655a419dac1e3e4b83fdf21305c0f5f23cfd94bbab2060f2974a3b54365",
+      "result_document": "ccec72e0606a13c1b118792f4a741c8b474341cd44e43329cb026b830afa8ecf",
+      "old_panel_sha256": "f9a005ff2dbf8748ce7f86b6b61b8cd576217322a9e85c02c9d809f86ed5edbd",
+      "new_panel_sha256": "ddac4e2c30e4af92a648ba2922d20f890ad647c3a136e4372027f58d7a85630a",
+      "difference_scope": "Change of each material panel maximum; the two peak locations are recorded separately.",
+      "physical_fields_sha256": [
+        "9f5256e327f91ecaa0e6f9cd1d7131972ff628f21639eede404f31fc53f58bb0",
+        "dfbadbdbf06f1a273b352a3acb8ea2b05dac490ecf8fa98aa7deb9125cc6985b"
+      ],
+      "interior": {
+        "adjacent_spaces": [
+          3447,
+          3711
+        ],
+        "peaks_with_material_traces": [
+          {
+            "value": 0.0016174143640789863,
+            "side": -1,
+            "chart": "shoulder",
+            "panel_q": [
+              0.19800839619266303,
+              0.20120208000222212
+            ],
+            "q": 0.19960523809744257,
+            "azimuth_deg": 270
+          },
+          {
+            "value": 0.0016534011633696027,
+            "side": 1,
+            "chart": "shoulder",
+            "panel_q": [
+              0.2203641828595766,
+              0.22355786666913566
+            ],
+            "q": 0.22110117440554164,
+            "azimuth_deg": 90
+          }
+        ],
+        "adjacent_relative_to_fine": 0.02176531629944899,
+        "passes_2pct": false,
+        "three_largest_signed_panel_peak_changes": [
+          {
+            "signed_difference": -0.0000855780586553204,
+            "L3": {
+              "value": 0.0014284160018857728,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28566848833917385,
+              "azimuth_deg": 345.9375
+            },
+            "wide": {
+              "value": 0.0013428379432304524,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28569051744882135,
+              "azimuth_deg": 344.53125
+            }
+          },
+          {
+            "signed_difference": -0.00008557758605703958,
+            "L3": {
+              "value": 0.001428415870489195,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28566848833917385,
+              "azimuth_deg": 345.9375
+            },
+            "wide": {
+              "value": 0.0013428382844321554,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28569051744882135,
+              "azimuth_deg": 164.53125
+            }
+          },
+          {
+            "signed_difference": -0.00008516207255611927,
+            "L3": {
+              "value": 0.001427760072204496,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856927982040933,
+                0.28695352017696796
+              ],
+              "q": 0.2857519387689551,
+              "azimuth_deg": 345.9375
+            },
+            "wide": {
+              "value": 0.0013425979996483767,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856927982040933,
+                0.28695352017696796
+              ],
+              "q": 0.2857519387689551,
+              "azimuth_deg": 344.53125
+            }
+          }
+        ]
+      }
+    },
+    "H150_h080-a90-i00": {
+      "source_archive": "47391155818/1/H-D-four-actual-wide-meridian-fields-five-remaining-surface-peak-profiles/15870891916/5f5fb655a419dac1e3e4b83fdf21305c0f5f23cfd94bbab2060f2974a3b54365",
+      "result_document": "ccec72e0606a13c1b118792f4a741c8b474341cd44e43329cb026b830afa8ecf",
+      "old_panel_sha256": "f9a005ff2dbf8748ce7f86b6b61b8cd576217322a9e85c02c9d809f86ed5edbd",
+      "new_panel_sha256": "ddac4e2c30e4af92a648ba2922d20f890ad647c3a136e4372027f58d7a85630a",
+      "difference_scope": "Change of each material panel maximum; the two peak locations are recorded separately.",
+      "physical_fields_sha256": [
+        "36ad952ab4cc164728fa88ab31f2bb54969d5c7fc7acb98e95918ca944501917",
+        "8ba65a96ef36ad07b9f5fddf43b6ae74d99137cd3ff04acb7d318ff5358bc399"
+      ],
+      "exterior": {
+        "adjacent_spaces": [
+          3447,
+          3711
+        ],
+        "peaks_with_material_traces": [
+          {
+            "value": 0.012453193939799354,
+            "side": 1,
+            "chart": "shoulder",
+            "panel_q": [
+              0.031738242052694925,
+              0.031743644244899255
+            ],
+            "q": 0.03174239760615175,
+            "azimuth_deg": 0
+          },
+          {
+            "value": 0.01277453119988026,
+            "side": -1,
+            "chart": "shoulder",
+            "panel_q": [
+              0.19162102857354488,
+              0.19481471238310394
+            ],
+            "q": 0.1917708445270629,
+            "azimuth_deg": 270
+          }
+        ],
+        "adjacent_relative_to_fine": 0.02515452465949734,
+        "passes_2pct": false,
+        "three_largest_signed_panel_peak_changes": [
+          {
+            "signed_difference": -0.0013257778685309852,
+            "L3": {
+              "value": 0.009318565969799623,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 101.25
+            },
+            "wide": {
+              "value": 0.007992788101268638,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 255.9375
+            }
+          },
+          {
+            "signed_difference": -0.0013257778439932852,
+            "L3": {
+              "value": 0.009318565970957208,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 281.25
+            },
+            "wide": {
+              "value": 0.007992788126963923,
+              "side": 1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856441784742544,
+                0.2856927982040933
+              ],
+              "q": 0.28564645922952636,
+              "azimuth_deg": 104.0625
+            }
+          },
+          {
+            "signed_difference": -0.0012974928730020794,
+            "L3": {
+              "value": 0.00930273760376753,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856927982040933,
+                0.28695352017696796
+              ],
+              "q": 0.2857519387689551,
+              "azimuth_deg": 101.25
+            },
+            "wide": {
+              "value": 0.00800524473076545,
+              "side": -1,
+              "chart": "shoulder",
+              "panel_q": [
+                0.2856927982040933,
+                0.28695352017696796
+              ],
+              "q": 0.28632315919053064,
+              "azimuth_deg": 255.9375
+            }
+          }
+        ]
+      }
+    }
+  }
+}

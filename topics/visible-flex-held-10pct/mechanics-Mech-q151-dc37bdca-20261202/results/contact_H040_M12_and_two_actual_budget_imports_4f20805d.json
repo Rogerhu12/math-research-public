@@ -1,0 +1,265 @@
+{
+  "cases": {
+    "old-M12": {
+      "entry": "contact_H040_fixed75_M12_saved_G5_material_descent_4f20805d.py",
+      "entry_sha256": "5d468570cdf4fcf3fcba6ecfe84f19cf817645fb2e8947347c54ad2883ea5f2c",
+      "preloaded": [
+        "q151_ritz",
+        "q151_geometry",
+        "free_shell_4f20805d",
+        "contact_waist_4f20805d",
+        "contact_cycle_4f20805d",
+        "ritz_tangent"
+      ],
+      "imports": {
+        "FreeShell": {
+          "module": "free_shell_4f20805d",
+          "actual": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+          "signed": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+        },
+        "Contact": {
+          "module": "contact_waist_4f20805d",
+          "actual": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+          "signed": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+        },
+        "Experiment": {
+          "module": "contact_cycle_4f20805d",
+          "actual": "066ad2493370edae801cdb2233e1483107f9e6d6802229425628f94c2f1c9a7e",
+          "signed": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+        },
+        "Q151Geometry": {
+          "module": "q151_geometry",
+          "actual": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+          "signed": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+        },
+        "module:q151_ritz": {
+          "module": "q151_ritz",
+          "actual": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+          "signed": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+        },
+        "module:q151_geometry": {
+          "module": "q151_geometry",
+          "actual": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+          "signed": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+        },
+        "module:free_shell_4f20805d": {
+          "module": "free_shell_4f20805d",
+          "actual": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+          "signed": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+        },
+        "module:contact_waist_4f20805d": {
+          "module": "contact_waist_4f20805d",
+          "actual": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+          "signed": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+        },
+        "module:contact_cycle_4f20805d": {
+          "module": "contact_cycle_4f20805d",
+          "actual": "066ad2493370edae801cdb2233e1483107f9e6d6802229425628f94c2f1c9a7e",
+          "signed": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+        },
+        "module:ritz_tangent": {
+          "module": "ritz_tangent",
+          "actual": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+          "signed": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+        }
+      },
+      "pass": false
+    },
+    "fixed-M12": {
+      "entry": "contact_H040_fixed75_M12_after_signed_source_binding_4f20805d.py",
+      "entry_sha256": "cbb80005f7853c082be10d163f4823484f3500fbc8000352e1ce6e0b883d11b3",
+      "preloaded": [
+        "q151_ritz",
+        "free_shell_4f20805d",
+        "contact_waist_4f20805d",
+        "ritz_tangent"
+      ],
+      "imports": {
+        "FreeShell": {
+          "module": "free_shell_4f20805d",
+          "actual": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+          "signed": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+        },
+        "Contact": {
+          "module": "contact_waist_4f20805d",
+          "actual": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+          "signed": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+        },
+        "Experiment": {
+          "module": "contact_cycle_4f20805d",
+          "actual": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+          "signed": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+        },
+        "Q151Geometry": {
+          "module": "q151_geometry",
+          "actual": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+          "signed": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+        },
+        "module:q151_ritz": {
+          "module": "q151_ritz",
+          "actual": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+          "signed": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+        },
+        "module:q151_geometry": {
+          "module": "q151_geometry",
+          "actual": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+          "signed": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+        },
+        "module:free_shell_4f20805d": {
+          "module": "free_shell_4f20805d",
+          "actual": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+          "signed": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+        },
+        "module:contact_waist_4f20805d": {
+          "module": "contact_waist_4f20805d",
+          "actual": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+          "signed": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+        },
+        "module:contact_cycle_4f20805d": {
+          "module": "contact_cycle_4f20805d",
+          "actual": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+          "signed": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+        },
+        "module:ritz_tangent": {
+          "module": "ritz_tangent",
+          "actual": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+          "signed": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+        }
+      },
+      "pass": true
+    },
+    "soft-295": {
+      "entry": "contact_H020_soft_out295_signed_full_gradient_4f20805d.py",
+      "entry_sha256": "667b8b789aea35b770917bfb3ac9c4fa77c2f2b2c159e71922b6466e6864b0aa",
+      "preloaded": [
+        "q151_ritz",
+        "free_shell_4f20805d",
+        "contact_waist_4f20805d",
+        "ritz_tangent"
+      ],
+      "imports": {
+        "FreeShell": {
+          "module": "free_shell_4f20805d",
+          "actual": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+          "signed": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+        },
+        "Contact": {
+          "module": "contact_waist_4f20805d",
+          "actual": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+          "signed": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+        },
+        "Experiment": {
+          "module": "contact_cycle_4f20805d",
+          "actual": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+          "signed": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+        },
+        "Q151Geometry": {
+          "module": "q151_geometry",
+          "actual": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+          "signed": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+        },
+        "module:q151_ritz": {
+          "module": "q151_ritz",
+          "actual": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+          "signed": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+        },
+        "module:q151_geometry": {
+          "module": "q151_geometry",
+          "actual": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+          "signed": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+        },
+        "module:free_shell_4f20805d": {
+          "module": "free_shell_4f20805d",
+          "actual": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+          "signed": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+        },
+        "module:contact_waist_4f20805d": {
+          "module": "contact_waist_4f20805d",
+          "actual": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+          "signed": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+        },
+        "module:contact_cycle_4f20805d": {
+          "module": "contact_cycle_4f20805d",
+          "actual": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+          "signed": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+        },
+        "module:ritz_tangent": {
+          "module": "ritz_tangent",
+          "actual": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+          "signed": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+        }
+      },
+      "pass": true
+    },
+    "fine-50": {
+      "entry": "contact_H080_fixed_free50_phase_finer_fingers_4f20805d.py",
+      "entry_sha256": "c1c007d0b2f52aacb2cc2aa0e4b1c4e7b9fc62f8736137dcdc135bd7fac3dc3d",
+      "preloaded": [],
+      "imports": {
+        "FreeShell": {
+          "module": "free_shell_4f20805d",
+          "actual": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+          "signed": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+        },
+        "Contact": {
+          "module": "contact_waist_4f20805d",
+          "actual": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+          "signed": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+        },
+        "Experiment": {
+          "module": "contact_cycle_4f20805d",
+          "actual": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+          "signed": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+        },
+        "Q151Geometry": {
+          "module": "q151_geometry",
+          "actual": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+          "signed": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+        },
+        "module:q151_ritz": {
+          "module": "q151_ritz",
+          "actual": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+          "signed": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+        },
+        "module:q151_geometry": {
+          "module": "q151_geometry",
+          "actual": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+          "signed": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+        },
+        "module:free_shell_4f20805d": {
+          "module": "free_shell_4f20805d",
+          "actual": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+          "signed": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+        },
+        "module:contact_waist_4f20805d": {
+          "module": "contact_waist_4f20805d",
+          "actual": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+          "signed": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+        },
+        "module:contact_cycle_4f20805d": {
+          "module": "contact_cycle_4f20805d",
+          "actual": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+          "signed": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9"
+        },
+        "module:ritz_tangent": {
+          "module": "ritz_tangent",
+          "actual": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+          "signed": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+        }
+      },
+      "pass": true
+    }
+  },
+  "registered_model": {
+    "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "source_sha256": "c2bed7d2b9c0043f55638246aecdbf5a4dbeff9cf01229193e5417683bbcbd0e",
+  "plan_sha256": "9d270c3e56f998c6da9a97cd1bc56858aaafdcf3551309c42ec74147a8f33047",
+  "equilibrium_evaluations": 0,
+  "scope": "Imports and live source files for the path to numerical assembly at the signed parent."
+}

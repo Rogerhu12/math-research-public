@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "wall_mm": 0.1,
+      "file": "results/source_receipts/H010_actual_history_to25_and_30_budget_4f20805d.json",
+      "sha256": "cb1a07f97aaa40a7c5794609a493932de534cd046c1d4471c5c5fea1599b37ba"
+    },
+    {
+      "wall_mm": 0.2,
+      "file": "results/source_receipts/H020_actual_history_to35_and_40_budget_4f20805d.json",
+      "sha256": "52923c4f0b0380f723c48e6ed98e10f0e9c8de0a86949b97fd068ed55a222c3c"
+    },
+    {
+      "wall_mm": 0.4,
+      "file": "results/source_receipts/H040_actual_history_to40_and_45_boundary_stop_4f20805d.json",
+      "sha256": "df001dfc2a95353e6a5a8c910f578ccbd4a700c21b258416cfebaae4a9d4a5be"
+    },
+    {
+      "wall_mm": 0.6,
+      "file": "results/source_receipts/H060_actual_F5_step5_vs_step2p5_prefix_to40_4f20805d.json",
+      "sha256": "1833de992789ec90b8b3cca9022f88c147a02a03f6977b1d94e76d626d2970ac"
+    },
+    {
+      "wall_mm": 0.8,
+      "file": "results/source_receipts/H080_actual_history_to40_and_45_boundary_stop_4f20805d.json",
+      "sha256": "e9df92cf7ce2b52eb67dfb2ddac29303d0d34bca0de7b442f7ea5797aaea2a91"
+    }
+  ]
+}

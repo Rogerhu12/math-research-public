@@ -1,0 +1,18 @@
+{
+  "source_history_receipt": {
+    "h_mm": 0.2,
+    "last_accepted_index": 7,
+    "stop_status": "correcting",
+    "result_stem": "H020_actual_history_to35_and_40_budget_4f20805d",
+    "producer": "47339909482/1/H020-actual-phase-history-saved-prefix-material-increment/15867713618/af0c35825b0a5b1e6f411d10bf73346dd25b131742c67afa5690c93b420fe079",
+    "source_commit": "b27f7b81b0448a74c07ece02aaa01c2b3c7e4842",
+    "run_relative": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/run.json",
+    "manifest_sha256": "ded81c29c7f082678dafdb0d765396adb645f75bec9732e06f2001b51015fd5a",
+    "archive_bytes": 413923738,
+    "history_identity_sha256": "8b91449797e4189fac0d7068d989c7e1e9a9aa0736200c078c72abf26cdc035b",
+    "summary_sha256": "56dd10e350b005c738956d27467bc63e70868d12170d6b61375d71ed6ff4ee5c",
+    "progress_sha256": "b3c811b979e4ea5918cd22b7e43c410bebc0e6a32713200999a681b26c275609",
+    "x_sha256": "c0b00c19182173ed0ad0b93e522e9f26edc31a361a8a29d1eed0b04d8efa6264",
+    "iteration": 29
+  }
+}

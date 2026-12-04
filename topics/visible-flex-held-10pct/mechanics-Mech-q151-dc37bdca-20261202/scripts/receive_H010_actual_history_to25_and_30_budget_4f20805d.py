@@ -32,8 +32,10 @@ def receive(base, plan_path, manifest_path, archive_path, out):
         h, last, status = .1, 5, 'G3_iteration_budget'
         stem = 'H010_actual_history_to25_and_30_budget_4f20805d'
     require((h, last, status, stem) in (
+        (.2, 7, 'correcting', 'H020_actual_history_to35_and_40_budget_4f20805d'),
         (.1, 5, 'G3_iteration_budget', 'H010_actual_history_to25_and_30_budget_4f20805d'),
-        (.4, 8, 'G3_line_search_stalled', 'H040_actual_history_to40_and_45_boundary_stop_4f20805d')),
+        (.4, 8, 'G3_line_search_stalled', 'H040_actual_history_to40_and_45_boundary_stop_4f20805d'),
+        (.8, 8, 'G3_line_search_stalled', 'H080_actual_history_to40_and_45_boundary_stop_4f20805d')),
         'Unexpected material or scope of the loading prefix')
     manifest_bytes = (manifest_path or (base / reg['run_relative'])).read_bytes()
     require(digest(manifest_bytes) == reg['manifest_sha256'], 'Different run manifest')
@@ -73,7 +75,8 @@ def receive(base, plan_path, manifest_path, archive_path, out):
                 rows[0]['field']['analytic_undeformed_A'] and summary['contract'] == identity['contract']
                 and summary['stop']['index'] == last+1 and not summary['full_control_history_complete'],
                 'Unexpected phase history')
-        for index in range(1, last+2):
+        next_point_published = "document" in summary["stop"]
+        for index in range(1, last+1+int(next_point_published)):
             anchor = rows[index] if index < len(rows) else summary['stop']
             point = document(anchor['document'], anchor['document_sha256'])
             folder = str(Path(anchor['document']).parent)
@@ -121,6 +124,32 @@ def receive(base, plan_path, manifest_path, archive_path, out):
                 comparisons.append(dict(index=index,degree=5*index,accepted=index<len(rows),quantity=quantity,
                                     coarse=coarse,fine=fine,absolute_difference=c['absolute_difference'],
                                     relative_to_abs_fine=relative,passes_fine_2pct=c['passes_fine_2pct']))
+        if not next_point_published:
+            index = last + 1
+            require(summary['stop'] == {'status': 'point_in_progress', 'index': index}
+                    and status == 'correcting', 'Unexpected in-progress source control')
+            folder = f'points/cycle_{index:03d}'
+            progress = document(folder + '/progress.json', reg['progress_sha256'])
+            previous = {k: rows[-1][k] for k in ['index','degree','field','node_contract','document_sha256']}
+            field = progress['field']
+            require(progress['actual_previous_parent'] == previous == progress['original']['parent']
+                    and progress['original']['index'] == index and progress['original']['physical_degree'] == 5*index
+                    and progress['status'] == status and field['iteration'] == reg['iteration'],
+                    'Different actual unfinished control or chronological parent')
+            numerical(field, 'x', 'x.npy', field['x_sha256'])
+            witness = progress['sample_witness']
+            require(witness['x_sha256'] == field['x_sha256'], 'Different unfinished physical witness')
+            member(witness['file'], witness['sha256'])
+            last_step = progress['history'][-1]
+            require(last_step['iteration'] == field['iteration'] and last_step['full_inf'] > 2e-5
+                    and folder+'/point_result.json' not in manifest['outputs']
+                    and not any(name.startswith(folder+'/forces/G5/') for name in manifest['outputs'])
+                    and document('incomplete.json')['status'] == 'time_budget',
+                    'Unexpected completed field or stopping reason')
+            fields.append(dict(index=index,degree=5*index,accepted=False,status=status,
+                node=progress['contract'], previous_x=previous['field']['x_sha256'],field=field,
+                signed_G3_iteration=last_step, completed_G5_at_this_iteration=False,
+                current_BFGS_inverse_published=folder+'/corrector_resume_cache.npz' in manifest['outputs']))
     accepted = [v for v in comparisons if v['accepted']]
     require(len(accepted) == 10*last and all(v['passes_fine_2pct'] for v in accepted)
             and fields[-1]['field']['x_sha256'] == reg['x_sha256'] and

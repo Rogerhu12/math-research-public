@@ -1,0 +1,8 @@
+{
+  "first_producer": "47342392457/1/fold-a45-original48-measured-material-center-parent-source-replay/15870628141/ad5441f8ecb1bd4cf2e9491bf9bab1eee3cc7bc4478f22f200a085f498ef3513",
+  "first_manifest_sha256": "ec0bde6ed1c8682d0a6b3521df64693e914c38968b488473aaf1e69edc7c2063",
+  "first_source_commit": "63e2a30f1776e89230f56517629ea8070e0da73b",
+  "original_entry_sha256": "c560b09d275051f7bef0d2f6972baf0a21c44a31de214d4b397f2d6ae1410352",
+  "original_request": "parameters/fold_a45_original48_material_center_measured_producer_sources_4f20805d.json",
+  "original_request_sha256": "7e290818a55d9ce96230213a41b108ba44677fabcd58650327bced39095c5c07"
+}

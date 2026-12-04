@@ -1,0 +1,122 @@
+{
+  "schema": "q151-signed-held-terminal-measurements-v1",
+  "run": {
+    "run": "47338260804",
+    "case": "contact-H020-soft-out295-true-phase-K20-last-G5-gradient-continuation",
+    "source_sha": "b1f26234c1bf7b006f4b201d89ac123140a9edee",
+    "job_id": 145059177033,
+    "artifact_id": 15867297157,
+    "zip_bytes": 14516511,
+    "zip_sha256": "ed6e672f7176176b451dddf6b7cf7eb9460e7415994f9be45f905d759360b07f",
+    "receipt_path": "results/runs/47338260804/extension-1-contact-H020-soft-out295-true-phase-K20-last-G5-gradient-continuation/run.json",
+    "receipt_sha256": "972750b36e37e69d3fbcd519787e7767d674cd256f8c44d2c4f751c610d8d320",
+    "producer_sha256": "19454455d3d619068e50857921f64cecaac0bd42ca6c9cf1a5572d3347c2040d"
+  },
+  "archive_members": {
+    "ritz_summary.json": "6c4226202f156bfdc0f18a5060c9b69d22131351d099977ae1fd55031d6b6df4",
+    "ritz_result.json": "1c5b068a53763606b0f3a58f3bfda76bd79acfcc9beef48dfb40da74df561294",
+    "progress.json": "b7d9e5f7ec00995d9ebaccc7132005e034e613fbc66f0474f68b601b464a98f0",
+    "failure_small.json": "cfe63ad27bdf7743258105d13c26af488c78b6ace8f556570d568f1ff86f1dac",
+    "latest_accepted_shell_g.npz": "533b611fe5f17cefaa5799c8ff75ede188df19470e75be21be6206cf75b18669",
+    "states/7e391be20765b56c7f5617497e1db49ee3e57f49eb323e974118042a9ca186b0.npz": "7e391be20765b56c7f5617497e1db49ee3e57f49eb323e974118042a9ca186b0"
+  },
+  "rule": "g5t512",
+  "endpoint": "states/7e391be20765b56c7f5617497e1db49ee3e57f49eb323e974118042a9ca186b0.npz",
+  "state_sha256": "7e391be20765b56c7f5617497e1db49ee3e57f49eb323e974118042a9ca186b0",
+  "x_sha256": "b9c8213e82ae74e5b26e4a1f6f2b736af66334b19a7444c9e7fa22fde7aaacef",
+  "d_sha256": "2fe3e825eba2d482c25da33fbd5bfff63d2afdb4d82fdb2ea1b332a8a2741c35",
+  "complete_within_original_space": false,
+  "observed": {
+    "membrane_J": 8.766644358737291e-05,
+    "bending_J": 0.003799828826286776,
+    "shell_J": 0.0038874952698741486,
+    "min_area_ratio": 0.9996264340517342,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0005010591694815223,
+      "middle_max": 0.00038308166340017384,
+      "exterior_min": -0.0023655331537275576,
+      "exterior_max": 0.0025279209292585255,
+      "interior_min": -0.002923100736361343,
+      "interior_max": 0.0027533676906785296
+    },
+    "source_rule": "g5t512",
+    "x_sha256": "b9c8213e82ae74e5b26e4a1f6f2b736af66334b19a7444c9e7fa22fde7aaacef",
+    "d_sha256": "2fe3e825eba2d482c25da33fbd5bfff63d2afdb4d82fdb2ea1b332a8a2741c35",
+    "total_potential_J": 0.0040084876784383374,
+    "contact_J": 2.1808403703184417e-06,
+    "finger_J": 0.00011881156819387033,
+    "drive_torque_Nm": -0.007946049674330075,
+    "upper_drive_torque_Nm": -0.007946049674330075,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      0.3446886824759793,
+      0.34468868247622186
+    ],
+    "finger_travel_mm": [
+      0.3446905397510571,
+      0.3446905397510433
+    ],
+    "finger_area_mm2": [
+      0.5800541599150656,
+      0.5800541599150656
+    ],
+    "C_over_C0": 0.2619222728742581,
+    "projected_C_mm": 2.351349851485642,
+    "projected_S_mm": 10.826368072798415,
+    "amplitude_ratio": 1.2340894279962644,
+    "projected_inf": 0.000625965675456748,
+    "projected_l2": 0.001248445879998126,
+    "constraint_residual": 4.749379380308274e-16,
+    "operator_identity": "42a1a1dab9fb08be3262de73e7daf99d2b0a859062a749f9725cab13b5ba51e7",
+    "upper_pose_min_correlation": 0.9994787189882973,
+    "lower_yaw_correlation": 0.9999332485512011,
+    "proper_pose": true
+  },
+  "measured_stage": "real accepted K20 state and signed frame recovered",
+  "interruption": {
+    "type": "TimeoutError",
+    "message": "Actual target frame and accepted shell and finger states are resumable",
+    "frames": [
+      {
+        "file": "contact_H020_true_radial_K20_G5_gradient_continue_4f20805d.py",
+        "line": 198,
+        "function": "run"
+      },
+      {
+        "file": "contact_H020_true_radial_gradient_descent_4f20805d.py",
+        "line": 60,
+        "function": "correct"
+      },
+      {
+        "file": "contact_source_predict_correct_4f20805d.py",
+        "line": 63,
+        "function": "read"
+      },
+      {
+        "file": "contact_source_predict_correct_4f20805d.py",
+        "line": 30,
+        "function": "__call__"
+      },
+      {
+        "file": "contact_parent_stream_rule_4f20805d.py",
+        "line": 114,
+        "function": "evaluate"
+      },
+      {
+        "file": "contact_H020_true_radial_K20_G5_gradient_continue_4f20805d.py",
+        "line": 72,
+        "function": "guard"
+      }
+    ]
+  },
+  "admissible_dimension": 1043,
+  "stored_shell_gradient_raw_sha256": "53def0a3ef3b776c0840ec85cecc503d9c6fec3a9f1d02adf3394c9e47c1df1a",
+  "actual_target_frame": {
+    "A_sha256": "631d537ccbe838adb44724092907b9ee654db732582cb655a21659f4a02870f0",
+    "W_sha256": "bde92858382a911b29eb9b7fdce2244ed94ef36fad8ec7996e2b5827d513ca9b",
+    "H0_sha256": "e3f48242df2e79c23aa5e5dbb564634c6f88ca0e97982db7ebce20ce96d994ea"
+  },
+  "previous_state_sha256": "bc73763d2777658c13db698d2ea01e5cc579d161ffa674cef2f5cd584f7b942b",
+  "terminal_spectrum": null,
+  "independent_peak_read": null
+}

@@ -21446,6 +21446,12 @@
       "restorer_sha256": "640bcf0d311e86546477054f6a3e6483df35728a2ba21340d8138bd020e3809f",
       "roster": "results/historical_manifest_receipt_inventory_4f20805d.json",
       "artifact_required": false
+    },
+    "original_controls_and_actual_phase_continuations_133": {
+      "request_sha256": "920e7bc2652ff28f1c791d572c2ae0d5c620b70ec20b72534042280ee82c50a1",
+      "provenance_file": "results/source_receipts/public_batch_133_inputs_4f20805d.json",
+      "provenance_sha256": "d35b35be241f313e87153ae8f3e699a91979f3b74d631006da06b5e25c7d86a6",
+      "provenance_bytes": 19519
     }
   }
 }
