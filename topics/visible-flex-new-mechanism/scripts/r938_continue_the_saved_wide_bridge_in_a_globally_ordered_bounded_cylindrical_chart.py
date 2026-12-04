@@ -1,6 +1,5 @@
 """Build and fit one ordered wide annulus from the retained two rim spectra and the returned continuous reference."""
 import argparse
-from fractions import Fraction
 import hashlib
 import json
 from pathlib import Path
@@ -57,7 +56,7 @@ def actual_mirrors(surface,params,axes,B,x):
         an-=2*np.pi*np.rint(an[-1]/(2*np.pi));angs.append(an)
         l=np.r_[0.,np.cumsum(np.diff(x)*surface.L*(speed[:-1]+speed[1:])/2.)]
         lengths.append(float(l[-1]));arc.append(float(np.max(abs(l-x*surface.L))))
-        dirsign.append(float(np.min(np.sum(ee*ea,axis=1))))
+        dirsign.append(float(np.min((1 if i==0 else -1)*ee[:,1-i])))
         orth.append(float(np.max(abs(np.sum(ee*tt,axis=1)))))
     a0,b0=angs;ad=(a0-b0)/2;am=(a0+b0)/2
     graph.update(tangents=ft,normals=ns,quaternion=np.column_stack((np.cos(ad),-np.sin(am),np.sin(ad),-np.cos(am)))/np.sqrt(2),
