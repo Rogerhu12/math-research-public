@@ -1,0 +1,84 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h040-a0-a30-a45-actual-i09-to23",
+      "script": "amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_a0_a30_a45_actual_i09_to23_4f20805d.json",
+        "--plan-sha",
+        "d999b5c362e3de712c7f77a7265bf64b31b03274651cb8f2b1691e0892d1cff6",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H150-h040-a60-a90-actual-i09-to23",
+      "script": "amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_a60_a90_actual_i09_to23_4f20805d.json",
+        "--plan-sha",
+        "f527c32d4e7baade7fb38a03219b88d4627d0d9f2f5c96bc439d3844575fb4f3",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H150-h080-a0-a30-a45-actual-i09-to23",
+      "script": "amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h080_a0_a30_a45_actual_i09_to23_4f20805d.json",
+        "--plan-sha",
+        "f2c2744a72e539e90cd58968867bd18b47e148fa90cc8f51ca3118948dc05779",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "H150-h080-a60-a90-actual-i09-to23",
+      "script": "amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h080_a60_a90_actual_i09_to23_4f20805d.json",
+        "--plan-sha",
+        "de80f48319c7c0efdf7af799c70c4664e8d337bbce72776f0f25348527da2053",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    }
+  ]
+}
