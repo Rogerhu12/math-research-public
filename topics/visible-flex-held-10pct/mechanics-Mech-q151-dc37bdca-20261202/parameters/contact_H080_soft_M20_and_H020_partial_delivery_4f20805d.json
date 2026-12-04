@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "scripts/contact_H080_soft_K24_M16_fine_grid_terminal_4f20805d.py",
+      "bytes": 6129,
+      "sha256": "1679b1877e00747ae57ef2fc03baee1040f61677fd1d5650375e4b0700cf8a62"
+    },
+    {
+      "path": "scripts/contact_H080_on_finer_pads_M16_to_M20_4f20805d.py",
+      "bytes": 27203,
+      "sha256": "081545dc0e7d8c0f68cbbf395451860b273e3dddefe2eb5f68d89c12ec91706c"
+    },
+    {
+      "path": "parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d.json",
+      "bytes": 3476,
+      "sha256": "7cecbe13c7d6eeb55d5e9778caff0d239dd3075e053113947e646b4e44cf0de2"
+    },
+    {
+      "path": "parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d_job.json",
+      "bytes": 524,
+      "sha256": "388b00b5ec57aa78ffcf8b5d64c9c1696b96139ea61aa53c71d0c5935778ecf7"
+    },
+    {
+      "path": "scripts/contact_held_fine_pad_partial_and_M16_reception_4f20805d.mjs",
+      "bytes": 3542,
+      "sha256": "ab8c01bb4db11667d0fff8ac5adb341bea5777ad5032fcac5cca1f5f9ddfdccd"
+    },
+    {
+      "path": "parameters/contact_H020_soft_out295_fine_pad_K20_G3_prefix_4f20805d.json",
+      "bytes": 2133,
+      "sha256": "7f9d1ff0dd6a00cb2c1e2bd918d77f81a8fe528a485138cfe182eef9fae9d7cb"
+    },
+    {
+      "path": "results/contact_H020_soft_out295_fine_pad_K20_G3_prefix_4f20805d.json",
+      "bytes": 7701,
+      "sha256": "5665466233da801da29ed675abc5e2f3ca672c8936bf9ca5f008dfacb48c6407"
+    },
+    {
+      "path": "parameters/contact_H080_soft_out270_fine_pad_actual_K24_M16_4f20805d.json",
+      "bytes": 1138,
+      "sha256": "4fbde8371fc0b60b406f4fd994d1ff1d23e2983030c850cb2dedefa11322a502"
+    },
+    {
+      "path": "results/contact_H080_soft_out270_fine_pad_actual_K24_M16_4f20805d.json",
+      "bytes": 23440,
+      "sha256": "059810f1b0b0dbc3c372ed6d3fdedf63e2315a3d97bbff7bb78e7f7470f9b5ad"
+    }
+  ],
+  "jobs": [
+    "parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d_job.json"
+  ]
+}
