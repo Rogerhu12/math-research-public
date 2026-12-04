@@ -39,6 +39,8 @@
 
 - [R7](results/R7-offdiagonal-residue-and-zero-actual-mixed-coefficients.md) 已构造真实辅助反例族：#86 R12 的同一方向提升在另一 Q2 非 p 次幂，而两原 usual mixed 系数同时为零。完整 cochain 与有限端 Fitting 比较已核；不再将 off-diagonal Kummer 非零直接识别为原读数。
 
+- [R8](results/R8-original-single-first-division-unit.md) 已将原 CLS 成功精确化为实际全局 Kummer 类在原扭曲一级域 J=Q(i,E_d[π]) 的局部非零：V的p⁴类阶p²、p、1分别对应c_p赋值2、3、≥4。V每个p非挠，仍需跨p局部非零；Yager的普通irregularity因原p²整除已总成立，不支付较高深度。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
@@ -55,4 +57,4 @@
 
 R6 曾用小文本 API 创建孤立提交 c91de8d8（不是 main），后续 native 本地提交 3cd976b 在终端失效中丢失。22:36 UTC 按 main 的 R6 路径查询确认尚无提交，现用持久备份恢复，并修正公式(7)的 TeX 换行。完整证明不依赖这些孤立提交。
 
-此前 secondary/primary 限流已恢复；R3–R6 的 #85 协调评论7426194242已成功补交。R6 最终 main 提交为1c4c43efba5ba369a493347f953430250ea39acb；旧孤立提交不用作引用。R7 原生本地提交87cd4c48b后的 pull 因共享盘满失败，尚未上线；现按根规则的小文本 API 备用入口续交。API基准 ac066d3911086e82717256b66b88536ca82913d0 的两个规则blob均未变，不记为pull。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。
+此前 secondary/primary 限流已恢复；R3–R6 的 #85 协调评论7426194242已成功补交。R6 最终 main 提交为1c4c43efba5ba369a493347f953430250ea39acb；旧孤立提交不用作引用。R7原生pull因共享盘满失败后按根规则API续交，main为f899f517b4bd0c0d65923aa7746a0c4b201cffa4，#86评论7426399311已发。API基准 ac066d3911086e82717256b66b88536ca82913d0 的两个规则blob均未变，不记为pull。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。
