@@ -1,0 +1,134 @@
+{
+  "body": "D150",
+  "h_mm": 0.6,
+  "C0_mm": 7.422533934205774,
+  "original_control_rings": 48,
+  "displacement_space": "L2 meridian, M5, F15",
+  "energy_source": "G5 / 128-angle",
+  "full_counts": 125,
+  "positive_amplitude_controls": 120,
+  "terminal_controls_measured": 5,
+  "separate_reference_zero_J": 0.043307983444184364,
+  "separate_reference_zero_Um_J": 0.0015851589564673278,
+  "separate_reference_zero_Ub_J": 0.04172282448771704,
+  "independent_free_30_low_well_to_zero_J": 0.009632992389986543,
+  "by_angle": {
+    "0": {
+      "represented_controls": 25,
+      "terminal_connected_to_reference_zero": true,
+      "actual_i23_x_sha256": "b6ece91c87d4ba9064c493812c7a422a517e992ee43a4e25541e6ba94d9ab7cf",
+      "actual_i24_x_sha256": "4e36dcdd127251282609c63e0407a5211c6323749c5e3cb40c58a61e94b27773",
+      "corrected_zero_G5_J": 0.043307983444162985,
+      "registered_RMS_to_common_mm": 1.2846873685936939e-8,
+      "highest_sample_index": 24,
+      "lowest_sample_index": 0,
+      "lowest_sampled_energy_J": 0,
+      "maximum_sampled_increase_above_full_J": 0.043307983444162985,
+      "corrected_zero_minus_lowest_sample_J": 0.043307983444162985,
+      "reaction_sign_brackets_between_measured_controls": []
+    },
+    "30": {
+      "represented_controls": 25,
+      "terminal_connected_to_reference_zero": true,
+      "actual_i23_x_sha256": "572f58b2941a6cd3cfac86015504fce4c12b4a00b191e3ac49f9909444d2a269",
+      "actual_i24_x_sha256": "5f9a21c65567170e7ae070297989e3cf75527f1ec2fdb31c2aa49fc659f57d24",
+      "corrected_zero_G5_J": 0.04330798344416851,
+      "registered_RMS_to_common_mm": 1.659840300204503e-8,
+      "highest_sample_index": 0,
+      "lowest_sample_index": 12,
+      "lowest_sampled_energy_J": 0.03368850343845748,
+      "maximum_sampled_increase_above_full_J": 0,
+      "corrected_zero_minus_lowest_sample_J": 0.009619480005711029,
+      "reaction_sign_brackets_between_measured_controls": [
+        {
+          "before": 12,
+          "after": 13,
+          "radial_forces_N": [
+            0.2093480772187192,
+            -0.28802795932865866
+          ]
+        }
+      ]
+    },
+    "45": {
+      "represented_controls": 25,
+      "terminal_connected_to_reference_zero": true,
+      "actual_i23_x_sha256": "6cb092ae37b7a26f7168a9d0d40fea72560838f3bdc6ed7609eabc904774be76",
+      "actual_i24_x_sha256": "7f194d8e1fd810178b92c618504d8bdd62989aee455782299fd3e77f533fdfcb",
+      "corrected_zero_G5_J": 0.04330798344416828,
+      "registered_RMS_to_common_mm": 2.0790505798548412e-8,
+      "highest_sample_index": 0,
+      "lowest_sample_index": 24,
+      "lowest_sampled_energy_J": 0.04330798344416828,
+      "maximum_sampled_increase_above_full_J": 0,
+      "corrected_zero_minus_lowest_sample_J": 0,
+      "reaction_sign_brackets_between_measured_controls": []
+    },
+    "60": {
+      "represented_controls": 25,
+      "terminal_connected_to_reference_zero": true,
+      "actual_i23_x_sha256": "3279e7af6a8a4f339de59ee8774969139fadfba249b1b49cd8662f317eb3e7c9",
+      "actual_i24_x_sha256": "ea5d3e600d29529959237f16a26504c335a71fc6578e0abd1b83a6d0ae7e78de",
+      "corrected_zero_G5_J": 0.04330798344417026,
+      "registered_RMS_to_common_mm": 1.4727969602160238e-8,
+      "highest_sample_index": 0,
+      "lowest_sample_index": 24,
+      "lowest_sampled_energy_J": 0.04330798344417026,
+      "maximum_sampled_increase_above_full_J": 0,
+      "corrected_zero_minus_lowest_sample_J": 0,
+      "reaction_sign_brackets_between_measured_controls": []
+    },
+    "90": {
+      "represented_controls": 25,
+      "terminal_connected_to_reference_zero": true,
+      "actual_i23_x_sha256": "316df8520d8cd2e89690d2d050443c4c042187049d9a0ba9fdc3fc906ad9b908",
+      "actual_i24_x_sha256": "743ef531e62de80aeb3dce84ca6f4bfe027ed817a4bb4628cf44d5da0c8a1844",
+      "corrected_zero_G5_J": 0.0433079834441813,
+      "registered_RMS_to_common_mm": 2.016939652490903e-8,
+      "highest_sample_index": 0,
+      "lowest_sample_index": 24,
+      "lowest_sampled_energy_J": 0.0433079834441813,
+      "maximum_sampled_increase_above_full_J": 0,
+      "corrected_zero_minus_lowest_sample_J": 0,
+      "reaction_sign_brackets_between_measured_controls": []
+    }
+  },
+  "csv_sha256": "58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d",
+  "sources": {
+    "positive_csv": {
+      "path": "results/D150_original48_120_positive_fixed_amplitudes_4f20805d.csv",
+      "bytes": 61269,
+      "sha256": "e0c13aca19674a87d66bb5e06664ae4450c1f51969e282c9fa24e4e67b9de235"
+    },
+    "positive_summary": {
+      "path": "results/D150_original48_120_positive_fixed_amplitudes_4f20805d.json",
+      "bytes": 6098,
+      "sha256": "27ce31a98e9c06acf3a3a1256c814977a89ad8e7a2ce7229127489b973a2e497"
+    },
+    "five_corrected_endpoints": {
+      "path": "results/D150_h060_actual_zero_connections_received_4f20805d.json",
+      "bytes": 19904,
+      "sha256": "bc1cee3747193fabc79f61ab9ff0fd6d833c532b1811c8dcb3a8a529d7c96cba"
+    },
+    "terminal_producer": {
+      "case": "D150-five-actual-terminal-connections-from-saved-a90-step13",
+      "run_id": 47304670579,
+      "attempt": 1,
+      "job_id": 144944597319,
+      "artifact_id": 15831570694,
+      "zip_bytes": 14577695,
+      "zip_sha256": "dca07a5e24ec5c630109cf52ddbb051f12f184d0b4ba42cdd21ad7e9b755aa6a",
+      "source_sha": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+      "manifest_sha256": "2f0d60802219cfc69a9b6c3a78db16f307d20e99ad4d9e4e110d34bf84ce92dc",
+      "entry_sha256": "67c5c4465faf7a21fced60fb3c8c1704bb4ba4107c1081baac7443743b29bb49",
+      "original_request_sha256": "76aa14d7af050d1f2000ae79a67a051fe418011ee75762ab396eeda609fea148"
+    }
+  },
+  "endpoint_C_over_C0_is_prescribed": true,
+  "endpoint_C_mm_and_S_mm_are_measured": true,
+  "endpoint_B_registration_against_B_unmeasured": true,
+  "sampled_extrema_only": true,
+  "branch_uniqueness_proved": false,
+  "adjacent_displacement_spaces_verified": false,
+  "new_equilibria": 0
+}
