@@ -88,7 +88,7 @@ def basis_rows(Bas,fac,ix,xyz,p,v,lam,prime):
     return cov(np.stack(M),p,v,lam,prime)
 
 
-def reduced_ls(Bas,fac,W,ix,params,B,H,opts,anchor):
+def reduced_ls(Bas,fac,W,ix,params,B,H,opts,anchor,extra):
     p,v,acc,lam,prime=(w[ix] for w in params)
     Y=W[:,ix];g,k,n,area,rad=geometry(Y,lam,p)
     tar=target(Y,p,v,acc,lam,prime,B,opts);delta=tar-cov(Y,p,v,lam,prime)
@@ -96,15 +96,25 @@ def reduced_ls(Bas,fac,W,ix,params,B,H,opts,anchor):
     wg=(1+np.minimum(5,g/opts['metric_focus'])**2)**.5
     wk=(1+np.maximum(0,k/B-.75)**2*opts['curvature_focus'])**.5
     weight=np.stack((wg,wg,wk*anchor,wk*(2**.5)*anchor,wk*anchor))
-    ans=[];reports=[]
+    ans=[];reports=[];inverse_blocks=[]
     for xyz in range(3):
         C=basis_rows(Bas,fac,ix,xyz,p,v,lam,prime)
         J=(weight[:,:,None]*C).reshape(-1,Bas.n);b=(weight*delta[:,:,xyz]).ravel()
         norm=np.linalg.norm(J,axis=0).clip(1e-9)
         A=J/norm
         y,_,rank,sv=lstsq(np.vstack((A,opts['damping']*np.eye(Bas.n))),np.r_[b,np.zeros(Bas.n)],lapack_driver='gelsd')
-        dx=y/norm;ans.append(dx);reports.append(dict(rank=int(rank),residual=float(np.linalg.norm(J@dx-b)),minimum_scale=float(norm.min())))
-    return np.concatenate(ans),reports
+        dx=y/norm;ans.append(dx)
+        augmented=A.T@A+opts['damping']**2*np.eye(Bas.n)
+        inverse_blocks.append(np.linalg.solve(augmented,np.eye(Bas.n))/norm[:,None]/norm[None,:])
+        reports.append(dict(rank=int(rank),residual=float(np.linalg.norm(J@dx-b)),minimum_scale=float(norm.min())))
+    answer=np.concatenate(ans);J,b=extra
+    if len(b):
+        # Woodbury performs the coupled ball/position-row least squares in the original displacement metric.
+        invJT=np.vstack([block@J[:,i*Bas.n:(i+1)*Bas.n].T for i,block in enumerate(inverse_blocks)])
+        factor=opts['constraint_weight']*np.sqrt(len(ix)/len(b))
+        rhs=b-J@answer
+        answer+=invJT@np.linalg.solve(J@invJT+np.eye(len(b))/factor**2,rhs)
+    return answer,reports
 
 
 def hard_samples(shoulder,wide,selected,P,H,hs,hu):
@@ -144,7 +154,7 @@ def balls(X,N,fixed,r):
     return best,wits
 
 
-def select_sites(shape,idx,g,k,rad,H,B,op,seed):
+def select_sites(shape,g,k,rad,H,B,op,seed):
     ids=np.arange(g.size).reshape(shape);initial=ids[::op['sample_r'],::op['sample_u']].ravel()
     rng=np.random.default_rng(seed)
     # Rank on physical angle and radius cells so narrow bad regions are not crowded out.
@@ -154,3 +164,53 @@ def select_sites(shape,idx,g,k,rad,H,B,op,seed):
             j=gu.ravel()
             if len(j):more.extend([j[np.argmax(g[j])],j[np.argmax(k[j])],j[np.argmax(rad[j])]])
     return np.unique(np.r_[initial,more,rng.choice(g.size,size=min(g.size,op['random_sites']),replace=False)]).astype(int)
+
+
+def active_constraints(Bas,fac,W,ix,params,fixed,H,B,opts):
+    # Jacobians in the actual three ambient coordinates. Mirrored hard samples carry
+    # no design columns. Both moving endpoints and the moving normal contribute.
+    p,v,acc,lam,prime=(w[ix] for w in params)
+    X,T,U=W[0,ix],W[1,ix],W[2,ix];N=np.cross(U,T);area=np.linalg.norm(N,axis=1);N/=area[:,None]
+    space,normals=half_cloud(X,N,fixed);half=len(space)//2;tree=cKDTree(space);n=len(ix);r=1/B
+    value=[];source=[];target=[];sign=[];limit=opts['ball_rows']
+    for sg in (-1,1):
+        dist,jj=tree.query(space+sg*r*normals,k=6)
+        good=np.sum((space[jj]-space[:,None])**2,axis=2)>1e-19
+        ids=np.arange(len(space))
+        movable=((ids%half)<n)[:,None]|(jj%half<n)
+        gap=np.where(movable&good,dist-r,np.inf)
+        col=np.argmin(gap,axis=1);scores=gap[ids,col]
+        taken=set()
+        for i in np.argsort(scores):
+            if scores[i]>=-opts['ball_pad'] or len(taken)>=limit:break
+            j=jj[i,col[i]];key=(int(i%half),int(j%half))
+            if key in taken:continue
+            value.append(float(-scores[i]));source.append(i);target.append(j);sign.append(sg);taken.add(key)
+    rows=[];rhs=[];refl=np.array([1.,1.,-1.])
+    def add(result,i,d0,d1,d2):
+        f=refl if i>=half else np.ones(3);j=i%half
+        if j>=n:return
+        ii=np.array([ix[j]])
+        for xyz in range(3):
+            result[xyz]+=f[xyz]*(d0[xyz]*Bas.matrix(fac,0,0,xyz,ii)[0]+d1[xyz]*Bas.matrix(fac,1,0,xyz,ii)[0]
+                +d2[xyz]*Bas.matrix(fac,0,1,xyz,ii)[0])
+    zero=np.zeros(3)
+    for pen,i,j,sg in zip(value,source,target,sign,strict=True):
+        q=space[j]-space[i]-sg*r*normals[i];d=np.linalg.norm(q)
+        if d<=1e-10:continue
+        a=q/d;D=np.zeros((3,Bas.n));add(D,i,a,zero,zero);add(D,j,-a,zero,zero)
+        if i%half<n:
+            b=i%half
+            # Move the reflected normal contribution back to the original surface,
+            # then differentiate its cross product using the two original tangents.
+            covector=(refl*a if i>=half else a)
+            g=sg*r*(covector-N[b]*np.dot(N[b],covector))/area[b]
+            dr=np.cross(g,U[b]);du=np.cross(T[b],g)
+            add(D,b,zero,dr,du)
+        rows.append(D.ravel());rhs.append(-opts['correct_ball_fraction']*pen)
+    for j in np.argsort(-np.linalg.norm(X,axis=1))[:opts['sphere_rows']]:
+        mag=np.linalg.norm(X[j])
+        if mag<=H-opts['sphere_pad']:continue
+        D=np.zeros((3,Bas.n));add(D,int(j),X[j]/mag,zero,zero)
+        rows.append(D.ravel());rhs.append(H-opts['sphere_pad']-mag)
+    return np.asarray(rows).reshape(-1,3*Bas.n),np.asarray(rhs)
