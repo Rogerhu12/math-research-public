@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit",
+      "script": "amplitude_registered_positive_path_source_angles_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_4f20805d.json",
+        "--plan-sha",
+        "98d94e40da1480c0ef66ce5cbe92973ff79795614c42371f8651e5ea08393b40",
+        "--minutes",
+        "272"
+      ]
+    }
+  ]
+}

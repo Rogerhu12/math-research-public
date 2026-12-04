@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json",
+      "bytes": 6175,
+      "sha256": "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162"
+    },
+    {
+      "path": "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_job_4f20805d.json",
+      "bytes": 625,
+      "sha256": "77878dcc55aac27fb759beee38172c85b425c29c04acadf3cf380151bc01318b"
+    },
+    {
+      "path": "parameters/receive_H150_h020_five_actual_i13_i23_4f20805d.json",
+      "bytes": 662,
+      "sha256": "b494a65be4283a029e9bdb2a3909a89b23504bf5121c71e1b849925c65e9e0e8"
+    },
+    {
+      "path": "results/H150_h020_five_actual_i13_i23_received_4f20805d.json",
+      "bytes": 5152,
+      "sha256": "2d8db1d04f363ac567126298ef06ad7716f18eb1a42a8dbbb16660bd994845c5"
+    },
+    {
+      "path": "scripts/amplitude_registered_positive_path_source_angles_4f20805d.py",
+      "bytes": 5276,
+      "sha256": "08f06c098fc9cc3e33c7a415ce8cac59728f8f655af895db833542eb598d9764"
+    },
+    {
+      "path": "parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_4f20805d.json",
+      "bytes": 8329,
+      "sha256": "98d94e40da1480c0ef66ce5cbe92973ff79795614c42371f8651e5ea08393b40"
+    },
+    {
+      "path": "parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_job_4f20805d.json",
+      "bytes": 573,
+      "sha256": "bb4808a279e9c9c426a6196b5310e29ad29caceb7ca3bbc8c5776b1a791e6fb8"
+    }
+  ],
+  "job_parameters": [
+    "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_job_4f20805d.json",
+    "parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_job_4f20805d.json"
+  ],
+  "new_fixed_path_equilibria": 0
+}
