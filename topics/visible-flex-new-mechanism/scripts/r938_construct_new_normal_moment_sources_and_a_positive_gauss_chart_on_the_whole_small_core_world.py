@@ -102,7 +102,7 @@ class BoundedMomentFit:
         self.direction=DirectionField(position,cfg,kind,stage)
         self.degree=cfg['moment_modes'];self.C=Conformal(self.g,cfg['moment_quadrature'])
         self.tangent_width=tangent_width
-        self.u=TAU*(np.arange(cfg['moment_angles'])+.137)/cfg['moment_angles']
+        self.u=TAU*np.arange(cfg['moment_angles'])/cfg['moment_angles']
         r=self.C.r;u=self.u;N,F,P,K=self.direction.evaluate(r,u)
         frame=self.axes(N)
         mid,width=self.window(K)
@@ -134,6 +134,7 @@ class BoundedMomentFit:
         result=minimize(loss,np.zeros(len(b)),method='L-BFGS-B',jac=True,
             options={'maxiter':cfg['moment_max_iterations'],'maxls':35,'ftol':2e-13,'gtol':cfg['moment_gradient_tolerance'],'maxcor':20})
         self.theta=transform.T@result.x
+        if not np.all(np.isfinite(self.theta)) or not np.isfinite(result.fun):raise ValueError('Nonfinite bounded-source dual')
         value=bias+V.T@self.theta
         residual=V@(weights*np.tanh(value))-target
         self.read.update(elapsed_ns=time.perf_counter_ns()-start,rank=int(np.sum(supported)),
