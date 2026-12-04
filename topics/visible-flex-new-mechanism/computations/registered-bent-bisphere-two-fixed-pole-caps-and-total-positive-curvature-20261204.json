@@ -1,0 +1,68 @@
+{
+  "source_script": "scripts/r938_deform_bent_spheres_with_a_fixed_polar_metric_area_and_distance_and_a_balanced_positive_gauss_measure.py",
+  "source_git_blob": "f027adbe0a1fb08a15b9af85d680a46c7f79e009",
+  "dependency_blobs": {},
+  "work": [
+    49,
+    14,
+    0.381
+  ],
+  "held": [
+    [
+      103,
+      29,
+      0.247
+    ],
+    [
+      157,
+      41,
+      0.713
+    ]
+  ],
+  "times": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "train": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "stages": [
+    [
+      0.12,
+      0.23
+    ],
+    [
+      0.1,
+      0.19
+    ],
+    [
+      0.09,
+      0.25
+    ],
+    [
+      0.075,
+      0.18
+    ],
+    [
+      0.07,
+      0.23
+    ],
+    [
+      0.06,
+      0.2
+    ]
+  ],
+  "radius": 0.69,
+  "body": "S2 with two unchanged open unit-sphere polar metrics, 8 fixed positive/negative meridian swings on each side through all times, fixed area and minimizing pole distance and fixed integral K+. Actual Cartesian and common-g coefficients at every time include the initial body and release the remaining intrinsic data."
+}
