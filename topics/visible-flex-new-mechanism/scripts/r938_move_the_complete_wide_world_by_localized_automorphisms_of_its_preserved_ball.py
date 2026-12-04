@@ -84,7 +84,7 @@ def candidates(geometries,op,R,H,guards):
     # tangential strain, and the two ends of each worst oriented ball contact.
     cloud=[]
     for g in geometries:
-        for key in ('curvature','metric','gauss_normalized'):
+        for key in (('curvature','metric','gauss_normalized') if g['material'] else ('curvature',)):
             order=np.argsort(g[key])[::-1]
             for j in order[:op['site_pool']]:cloud.append((float(g[key][j]/max(1e-12,g[key][order[0]])),g,int(j),key))
         for row in g['balls']:
