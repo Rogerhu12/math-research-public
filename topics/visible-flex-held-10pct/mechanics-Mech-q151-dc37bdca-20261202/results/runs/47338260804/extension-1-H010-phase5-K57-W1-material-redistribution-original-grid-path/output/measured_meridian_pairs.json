@@ -1,0 +1,784 @@
+{
+  "contract": "12c04a51092f163bb4da3924f4887b126d02d74650861742aa2fd278a7492ddb",
+  "cases": {
+    "H150_h010_a5": {
+      "h_mm": 0.1,
+      "control": {
+        "degree": 5.0,
+        "target_mm": null
+      },
+      "spaces": [
+        "K57",
+        "W1"
+      ],
+      "states": [
+        "3ba2b491859d9fc3d3adf69b6fef93e0f4854befd0aa38649826c7d0ffce436d",
+        "dfb5fbc79ba5abaacf5c7162ab30fc0bcf01ac938a8e996e0ed2e26bf2d92a04"
+      ],
+      "embedded_parent_sha256": "f5d2c7a36cec13498a10f079b8b6d41563e32d9f7a7694d346bfd48deccbc9f6",
+      "signed_readback": {
+        "K57": {
+          "even": {
+            "replayed": [
+              5.4353252179295684e-08,
+              7.941126794665168e-06,
+              1.4051379194002405e-05,
+              0.00018281184114490696,
+              0.00018281184114490696,
+              0.00017795778378952058
+            ],
+            "signed": [
+              5.435325217929568e-08,
+              7.941126794665171e-06,
+              1.4051379194002405e-05,
+              0.00018281184114490696,
+              0.00018281184114490696,
+              0.00017795778378952058
+            ],
+            "absolute_difference": [
+              6.617444900424222e-24,
+              3.3881317890172014e-21,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "combined": {
+            "replayed": [
+              5.4353252179550164e-08,
+              7.941126794665185e-06,
+              1.4054531311437014e-05,
+              0.00018281184114490696,
+              0.00018281184114490696,
+              0.00017806939298383275
+            ],
+            "signed": [
+              5.435325217955015e-08,
+              7.941126794665186e-06,
+              1.4054531311437014e-05,
+              0.00018281184114490696,
+              0.00018281184114490696,
+              0.00017806939298383275
+            ],
+            "absolute_difference": [
+              1.3234889800848443e-23,
+              1.6940658945086007e-21,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "W1": {
+          "even": {
+            "replayed": [
+              7.312123222019612e-08,
+              7.857895602930525e-06,
+              3.277776294393886e-05,
+              0.00019131274589036218,
+              0.00019131274589036218,
+              0.00017832784355875344
+            ],
+            "signed": [
+              7.312123222019617e-08,
+              7.857895602930523e-06,
+              3.277776294393886e-05,
+              0.00019131274589036218,
+              0.00019131274589036218,
+              0.00017832784355875344
+            ],
+            "absolute_difference": [
+              5.293955920339377e-23,
+              1.6940658945086007e-21,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "combined": {
+            "replayed": [
+              7.31212322200083e-08,
+              7.857895602930535e-06,
+              3.277776294393886e-05,
+              0.00019131274589036218,
+              0.00019131274589036218,
+              0.00017832784355875344
+            ],
+            "signed": [
+              7.312123222000829e-08,
+              7.857895602930531e-06,
+              3.277776294393886e-05,
+              0.00019131274589036218,
+              0.00019131274589036218,
+              0.00017832784355875344
+            ],
+            "absolute_difference": [
+              1.3234889800848443e-23,
+              3.3881317890172014e-21,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "peaks": {
+        "K57": {
+          "middle": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.009581051428677243,
+              0.011177893333456784
+            ],
+            "value": 1.4054531311437014e-05,
+            "q": 0.011102985356697778,
+            "azimuth_deg": 211.640625
+          },
+          "both_faces": {
+            "side": 1,
+            "chart": "shoulder",
+            "q_span": [
+              0.07984209523897703,
+              0.08303577904853611
+            ],
+            "value": 0.00018281184114490696,
+            "q": 0.08057908678494209,
+            "azimuth_deg": 354.375
+          },
+          "exterior": {
+            "side": 1,
+            "chart": "shoulder",
+            "q_span": [
+              0.07984209523897703,
+              0.08303577904853611
+            ],
+            "value": 0.00018281184114490696,
+            "q": 0.08057908678494209,
+            "azimuth_deg": 354.375
+          },
+          "interior": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.12455366857280416,
+              0.12774735238236323
+            ],
+            "value": 0.00017806939298383275,
+            "q": 0.12759753642884522,
+            "azimuth_deg": 175.078125
+          }
+        },
+        "W1": {
+          "middle": {
+            "side": 1,
+            "chart": "shoulder",
+            "q_span": [
+              0.0,
+              0.003193683809559081
+            ],
+            "value": 3.277776294393886e-05,
+            "q": 0.00014981595351801376,
+            "azimuth_deg": 210.9375
+          },
+          "both_faces": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.0,
+              0.003193683809559081
+            ],
+            "value": 0.00019131274589036218,
+            "q": 0.00014981595351801376,
+            "azimuth_deg": 352.96875
+          },
+          "exterior": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.0,
+              0.003193683809559081
+            ],
+            "value": 0.00019131274589036218,
+            "q": 0.00014981595351801376,
+            "azimuth_deg": 352.96875
+          },
+          "interior": {
+            "side": 1,
+            "chart": "shoulder",
+            "q_span": [
+              0.054292624762504384,
+              0.05748630857206346
+            ],
+            "value": 0.00017832784355875344,
+            "q": 0.05588946666728392,
+            "azimuth_deg": 172.96875
+          }
+        },
+        "absolute_pointwise_change": {
+          "middle": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.0,
+              0.003193683809559081
+            ],
+            "value": 1.8864137680917124e-05,
+            "q": 0.00014981595351801376,
+            "azimuth_deg": 155.390625
+          },
+          "both_faces": {
+            "side": 1,
+            "chart": "shoulder",
+            "q_span": [
+              0.0,
+              0.003193683809559081
+            ],
+            "value": 4.3711093405902705e-05,
+            "q": 0.00014981595351801376,
+            "azimuth_deg": 49.92187499999999
+          },
+          "exterior": {
+            "side": -1,
+            "chart": "shoulder",
+            "q_span": [
+              0.025549470476472647,
+              0.027096663370528216
+            ],
+            "value": 3.0860481772416367e-05,
+            "q": 0.025906508978369172,
+            "azimuth_deg": 217.265625
+          },
+          "interior": {
+            "side": 1,
+            "chart": "shoulder",
+            "q_span": [
+              0.0,
+              0.003193683809559081
+            ],
+            "value": 6.017953257989297e-05,
+            "q": 0.00014981595351801376,
+            "azimuth_deg": 139.21875
+          }
+        }
+      },
+      "energy_redistribution": {
+        "membrane": {
+          "chart": {
+            "shoulder": {
+              "absolute_change_J": 3.999296964208447e-08,
+              "net_change_J": 1.8834188993188537e-08,
+              "q_fractions_of_own_absolute_change": {
+                "0.1": 0.006387367619118162,
+                "0.5": 0.24591365333604928,
+                "0.8": 0.3864357409566488,
+                "0.9": 0.5493136152441619,
+                "0.95": 0.8878440990574246
+              }
+            },
+            "cap": {
+              "absolute_change_J": 2.5478403842994655e-10,
+              "net_change_J": -6.62089527304038e-11,
+              "q_fractions_of_own_absolute_change": {
+                "0.1": 0.06453125,
+                "0.5": 0.1475,
+                "0.8": 0.23046875,
+                "0.9": 0.258125,
+                "0.95": 0.2765625
+              }
+            }
+          },
+          "largest_material_panels": [
+            {
+              "side": -1,
+              "chart": "shoulder",
+              "q_span": [
+                0.0,
+                0.003193683809559081
+              ],
+              "positive_change_J": 1.2976333340830056e-09,
+              "negative_change_J": -4.688030828546941e-12,
+              "share": 0.03235761616037865
+            },
+            {
+              "side": 1,
+              "chart": "shoulder",
+              "q_span": [
+                0.0,
+                0.003193683809559081
+              ],
+              "positive_change_J": 1.2976333341010996e-09,
+              "negative_change_J": -4.688030810295598e-12,
+              "share": 0.03235761616037474
+            },
+            {
+              "side": 1,
+              "chart": "shoulder",
+              "q_span": [
+                0.003193683809559081,
+                0.004790525714338622
+              ],
+              "positive_change_J": 6.16520746167805e-10,
+              "negative_change_J": -2.4046905340162346e-12,
+              "share": 0.015377887710574722
+            },
+            {
+              "side": -1,
+              "chart": "shoulder",
+              "q_span": [
+                0.003193683809559081,
+                0.004790525714338622
+              ],
+              "positive_change_J": 6.165207461733348e-10,
+              "negative_change_J": -2.4046905108626192e-12,
+              "share": 0.01537788771013684
+            },
+            {
+              "side": 1,
+              "chart": "shoulder",
+              "q_span": [
+                0.004790525714338622,
+                0.006387367619118162
+              ],
+              "positive_change_J": 5.807918568521974e-10,
+              "negative_change_J": -2.7842002829219866e-12,
+              "share": 0.014499593238607313
+            },
+            {
+              "side": -1,
+              "chart": "shoulder",
+              "q_span": [
+                0.004790525714338622,
+                0.006387367619118162
+              ],
+              "positive_change_J": 5.807918568807135e-10,
+              "negative_change_J": -2.784200235436459e-12,
+              "share": 0.014499593238135995
+            },
+            {
+              "side": 1,
+              "chart": "shoulder",
+              "q_span": [
+                0.006387367619118162,
+                0.007984209523897702
+              ],
+              "positive_change_J": 5.372163410841132e-10,
+              "negative_change_J": -3.481664895214053e-12,
+              "share": 0.013434240585732397
+            },
+            {
+              "side": -1,
+              "chart": "shoulder",
+              "q_span": [
+                0.006387367619118162,
+                0.007984209523897702
+              ],
+              "positive_change_J": 5.372163411294458e-10,
+              "negative_change_J": -3.4816648489262714e-12,
+              "share": 0.013434240585708664
+            }
+          ],
+          "absolute_change_J": 4.024775368051442e-08
+        },
+        "bending": {
+          "chart": {
+            "shoulder": {
+              "absolute_change_J": 4.0209003406852823e-07,
+              "net_change_J": -8.301154195444806e-08,
+              "q_fractions_of_own_absolute_change": {
+                "0.1": 0.009581051428677243,
+                "0.5": 0.08303577904853611,
+                "0.8": 0.2908815452851087,
+                "0.9": 0.4183725790522397,
+                "0.95": 0.5141830933390119
+              }
+            },
+            "cap": {
+              "absolute_change_J": 4.784169585211603e-10,
+              "net_change_J": -2.196497802014498e-10,
+              "q_fractions_of_own_absolute_change": {
+                "0.1": 0.046093749999999996,
+                "0.5": 0.1659375,
+                "0.8": 0.258125,
+                "0.9": 0.2765625,
+                "0.95": 0.28578125
+              }
+            }
+          },
+          "largest_material_panels": [
+            {
+              "side": -1,
+              "chart": "shoulder",
+              "q_span": [
+                0.0,
+                0.003193683809559081
+              ],
+              "positive_change_J": 8.600789986465232e-09,
+              "negative_change_J": -8.511072311577189e-13,
+              "share": 0.02136690312355955
+            },
+            {
+              "side": 1,
+              "chart": "shoulder",
+              "q_span": [
+                0.0,
+                0.003193683809559081
+              ],
+              "positive_change_J": 8.600789986136458e-09,
+              "negative_change_J": -8.51107233791134e-13,
+              "share": 0.021366903122749397
+            },
+            {
+              "side": 1,
+              "chart": "shoulder",
+              "q_span": [
+                0.031743644244899255,
+                0.03415832941522622
+              ],
+              "positive_change_J": 9.51550243924157e-13,
+              "negative_change_J": -4.761813581311153e-09,
+              "share": 0.01183094482293412
+            },
+            {
+              "side": -1,
+              "chart": "shoulder",
+              "q_span": [
+                0.031743644244899255,
+                0.03415832941522622
+              ],
+              "positive_change_J": 9.515502440794653e-13,
+              "negative_change_J": -4.761813581309002e-09,
+              "share": 0.011830944822929162
+            },
+            {
+              "side": -1,
+              "chart": "shoulder",
+              "q_span": [
+                0.03415832941522622,
+                0.03657841677775752
+              ],
+              "positive_change_J": 5.074647206338189e-13,
+              "negative_change_J": -4.627504404894092e-09,
+              "share": 0.011496211036427595
+            },
+            {
+              "side": 1,
+              "chart": "shoulder",
+              "q_span": [
+                0.03415832941522622,
+                0.03657841677775752
+              ],
+              "positive_change_J": 5.074647211411074e-13,
+              "negative_change_J": -4.627504404870596e-09,
+              "share": 0.011496211036370487
+            },
+            {
+              "side": -1,
+              "chart": "shoulder",
+              "q_span": [
+                0.03657841677775752,
+                0.03899850414028881
+              ],
+              "positive_change_J": 3.4431556753424257e-13,
+              "negative_change_J": -4.458537687526355e-09,
+              "share": 0.011076084059041895
+            },
+            {
+              "side": 1,
+              "chart": "shoulder",
+              "q_span": [
+                0.03657841677775752,
+                0.03899850414028881
+              ],
+              "positive_change_J": 3.443155679975472e-13,
+              "negative_change_J": -4.4585376874664935e-09,
+              "share": 0.01107608405889435
+            }
+          ],
+          "absolute_change_J": 4.0256845102704934e-07
+        }
+      },
+      "exact_shoulder_traces": [
+        {
+          "level": "K57",
+          "side": 1,
+          "q": 0.0,
+          "trace": "equator",
+          "peaks": {
+            "mid": {
+              "value": 1.393658392953899e-05,
+              "azimuth_deg": 30.937499999999996
+            },
+            "exterior": {
+              "value": 0.00017987460989177126,
+              "azimuth_deg": 173.671875
+            },
+            "interior": {
+              "value": 0.00017452560613740185,
+              "azimuth_deg": 352.96875
+            },
+            "surface": {
+              "value": 0.00017987460989177126,
+              "azimuth_deg": 173.671875
+            }
+          }
+        },
+        {
+          "level": "K57",
+          "side": 1,
+          "q": 0.0027717919587358225,
+          "trace": "control_ring",
+          "peaks": {
+            "mid": {
+              "value": 1.39598237085059e-05,
+              "azimuth_deg": 30.937499999999996
+            },
+            "exterior": {
+              "value": 0.00017989297893557308,
+              "azimuth_deg": 353.671875
+            },
+            "interior": {
+              "value": 0.0001745208093535835,
+              "azimuth_deg": 352.96875
+            },
+            "surface": {
+              "value": 0.00017989297893557308,
+              "azimuth_deg": 353.671875
+            }
+          }
+        },
+        {
+          "level": "W1",
+          "side": 1,
+          "q": 0.0,
+          "trace": "equator",
+          "peaks": {
+            "mid": {
+              "value": 3.277882507013376e-05,
+              "azimuth_deg": 210.9375
+            },
+            "exterior": {
+              "value": 0.00019131334750330332,
+              "azimuth_deg": 172.96875
+            },
+            "interior": {
+              "value": 0.00016309687905742483,
+              "azimuth_deg": 353.671875
+            },
+            "surface": {
+              "value": 0.00019131334750330332,
+              "azimuth_deg": 172.96875
+            }
+          }
+        },
+        {
+          "level": "W1",
+          "side": 1,
+          "q": 0.0027717919587358225,
+          "trace": "control_ring",
+          "peaks": {
+            "mid": {
+              "value": 3.240145255112795e-05,
+              "azimuth_deg": 30.937499999999996
+            },
+            "exterior": {
+              "value": 0.00019111503499798276,
+              "azimuth_deg": 172.96875
+            },
+            "interior": {
+              "value": 0.00016328566069213018,
+              "azimuth_deg": 353.671875
+            },
+            "surface": {
+              "value": 0.00019111503499798276,
+              "azimuth_deg": 172.96875
+            }
+          }
+        },
+        {
+          "level": "K57",
+          "side": -1,
+          "q": 0.0,
+          "trace": "equator",
+          "peaks": {
+            "mid": {
+              "value": 1.393658392953899e-05,
+              "azimuth_deg": 30.937499999999996
+            },
+            "exterior": {
+              "value": 0.00017987460989177126,
+              "azimuth_deg": 173.671875
+            },
+            "interior": {
+              "value": 0.00017452560613740185,
+              "azimuth_deg": 352.96875
+            },
+            "surface": {
+              "value": 0.00017987460989177126,
+              "azimuth_deg": 173.671875
+            }
+          }
+        },
+        {
+          "level": "K57",
+          "side": -1,
+          "q": 0.0027717919587358225,
+          "trace": "control_ring",
+          "peaks": {
+            "mid": {
+              "value": 1.3959823708505897e-05,
+              "azimuth_deg": 30.937499999999996
+            },
+            "exterior": {
+              "value": 0.00017989297893557308,
+              "azimuth_deg": 353.671875
+            },
+            "interior": {
+              "value": 0.0001745208093535835,
+              "azimuth_deg": 352.96875
+            },
+            "surface": {
+              "value": 0.00017989297893557308,
+              "azimuth_deg": 353.671875
+            }
+          }
+        },
+        {
+          "level": "W1",
+          "side": -1,
+          "q": 0.0,
+          "trace": "equator",
+          "peaks": {
+            "mid": {
+              "value": 3.277882507013376e-05,
+              "azimuth_deg": 210.9375
+            },
+            "exterior": {
+              "value": 0.00019131334750330332,
+              "azimuth_deg": 172.96875
+            },
+            "interior": {
+              "value": 0.00016309687905742483,
+              "azimuth_deg": 353.671875
+            },
+            "surface": {
+              "value": 0.00019131334750330332,
+              "azimuth_deg": 172.96875
+            }
+          }
+        },
+        {
+          "level": "W1",
+          "side": -1,
+          "q": 0.0027717919587358225,
+          "trace": "control_ring",
+          "peaks": {
+            "mid": {
+              "value": 3.240145254993144e-05,
+              "azimuth_deg": 30.937499999999996
+            },
+            "exterior": {
+              "value": 0.0001911150350003172,
+              "azimuth_deg": 172.96875
+            },
+            "interior": {
+              "value": 0.00016328566068990076,
+              "azimuth_deg": 353.671875
+            },
+            "surface": {
+              "value": 0.0001911150350003172,
+              "azimuth_deg": 172.96875
+            }
+          }
+        }
+      ]
+    }
+  },
+  "source_archive": {
+    "producer": "47299891983/1/H010-W1-original-native-material-tables-production-long-spectra/15825344856/daa1da0fc4cac9115b0cf0bbbe6925204ce134b9dfde5719d2b9875ea131f6e5",
+    "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+    "entry_sha256": "984ab6bd80434fc5b3bb6b1f62684c45b1c29c4365b8902005c52bbb7aa59000",
+    "manifest_sha256": "9618ccf80d40a36abb4f124e58be6403bbd0a8b9fa8279044fa0ee992f5aded6"
+  },
+  "new_equilibria": 0,
+  "new_natural_or_deformed_matrices": 0,
+  "actual_source_rules": [
+    {
+      "order": 5,
+      "nt": 256,
+      "source_aligned": true,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "cap_panels": 32,
+      "axes": {
+        "shoulder": {
+          "panels": 855,
+          "nodes": 4275,
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588
+        },
+        "cap": {
+          "panels": 32,
+          "nodes": 160,
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354
+        }
+      },
+      "u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+      "angular_weights_sha256": "fcdfa8b4b985b60c7f4c74b9c5459b14881cff6c290ded0287b1538562862fc6"
+    },
+    {
+      "order": 5,
+      "nt": 256,
+      "source_aligned": true,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "cap_panels": 32,
+      "axes": {
+        "shoulder": {
+          "panels": 855,
+          "nodes": 4275,
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588
+        },
+        "cap": {
+          "panels": 32,
+          "nodes": 160,
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354
+        }
+      },
+      "u_sha256": "6744fdb395f8d0bd6ff8d9d38275b48823845548bebea78b8c10d151186c4fad",
+      "angular_weights_sha256": "fcdfa8b4b985b60c7f4c74b9c5459b14881cff6c290ded0287b1538562862fc6",
+      "angular_offset_radian": 0.01227184630308513
+    }
+  ],
+  "material_panels": {
+    "total_source_blocks": 2220,
+    "resumed_from": 0,
+    "arrays": "measured_parent_child_panels.npz",
+    "arrays_sha256": "30a21afba1416c15b3d87d0749e6ed816956127e023c228676aab1104b6e6b6b"
+  },
+  "per_panel_units": "J",
+  "angular_order": [
+    "even",
+    "odd"
+  ],
+  "nearby_resolution_scope": "Field-to-field differences at the sampled material nodes and two physical traces."
+}
