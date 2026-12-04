@@ -1,0 +1,34 @@
+{
+  "source": "b1f26234c1bf7b006f4b201d89ac123140a9edee",
+  "producer": "47338260804/1/H010-phase5-K57-W1-material-redistribution-original-grid-path/15847290994/108aa834e36a5739ebc900f2f2490fce250ffdad9a2dc93c3545a361e709f6ba",
+  "job_id": 145059176939,
+  "archive_bytes": 14360336,
+  "base": "results/runs/47338260804/extension-1-H010-phase5-K57-W1-material-redistribution-original-grid-path",
+  "run_sha256": "941768c0215eada88e53606643e5511999b24f72ef22e7e0c84c519746212412",
+  "run_bytes": 4125,
+  "report_sha256": "fe184f224eb4cdc64e1492f7d19d488405b80a0067ea6a8686580643fcc42ac6",
+  "report_bytes": 24590,
+  "source_npz_sha256": "30a21afba1416c15b3d87d0749e6ed816956127e023c228676aab1104b6e6b6b",
+  "labels": [
+    "H150_h010_a5"
+  ],
+  "physical_state_pairs": {
+    "H150_h010_a5": [
+      "3ba2b491859d9fc3d3adf69b6fef93e0f4854befd0aa38649826c7d0ffce436d",
+      "dfb5fbc79ba5abaacf5c7162ab30fc0bcf01ac938a8e996e0ed2e26bf2d92a04"
+    ]
+  },
+  "source_even_nt": 256,
+  "source_combined_nt": 512,
+  "controls": {
+    "degree": 5,
+    "target_mm": null
+  },
+  "material_grid_sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+  "verified_W1_state_source": {
+    "producer": "47299891983/1/H010-W1-original-native-material-tables-production-long-spectra/15825344856/daa1da0fc4cac9115b0cf0bbbe6925204ce134b9dfde5719d2b9875ea131f6e5",
+    "source_sha": "e6c0ecc477b0dd50a614dd20e140ded24e225193",
+    "entry_sha256": "984ab6bd80434fc5b3bb6b1f62684c45b1c29c4365b8902005c52bbb7aa59000",
+    "manifest_sha256": "9618ccf80d40a36abb4f124e58be6403bbd0a8b9fa8279044fa0ee992f5aded6"
+  }
+}
