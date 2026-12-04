@@ -12,9 +12,9 @@ bounds=core.rim.bounds
 
 
 def point_delta(x,L,correction,frac):
-    width=L*frac
-    if x<=frac:i=0;t=x*L
-    elif x>=1-frac:i=1;t=(x-1)*L
+    width=L*ar(frac)
+    if x<=frac:i=0;t=ar(x)*L
+    elif x>=1-frac:i=1;t=ar(x-1)*L
     else:return ar(0)
     y=abs(t)/width
     a,b,c=correction[i]
