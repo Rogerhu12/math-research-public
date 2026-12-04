@@ -1,0 +1,96 @@
+{
+  "G3_states": {
+    "H150_h020-a90-i00": {
+      "field": {
+        "iteration": 42,
+        "member": "points/H150_h020-a90-i00/states/6847f1cd9ede2aa2a6a38e7b912b74adfa86f69e53e827246af966437abfe2bd.npz",
+        "npz_sha256": "8a26f3a2bff46075fb7d5dc885c3aba3086ee638e8b27d895ce6aa5bb9973dad",
+        "x_sha256": "6847f1cd9ede2aa2a6a38e7b912b74adfa86f69e53e827246af966437abfe2bd"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h020-zero90": {
+      "field": {
+        "iteration": 26,
+        "member": "points/H150_h020-zero90/states/dfbadbdbf06f1a273b352a3acb8ea2b05dac490ecf8fa98aa7deb9125cc6985b.npz",
+        "npz_sha256": "61aa14edb38e04c0bf6e02e9feee2affca1fc0d75767d391a4021ddc89773ca0",
+        "x_sha256": "dfbadbdbf06f1a273b352a3acb8ea2b05dac490ecf8fa98aa7deb9125cc6985b"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h040-zero90": {
+      "field": {
+        "iteration": 22,
+        "member": "points/H150_h040-zero90/states/984269df1b99f36ee255a7d8a8450a2dbf1f1e39a6137e79d8faef89935da8e6.npz",
+        "npz_sha256": "ec8ffff9548f6b60e337bd2095e2b295cc9edcbf1ec644ca0ba2c22d3b323fd1",
+        "x_sha256": "984269df1b99f36ee255a7d8a8450a2dbf1f1e39a6137e79d8faef89935da8e6"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    },
+    "H150_h080-a90-i00": {
+      "field": {
+        "iteration": 49,
+        "member": "points/H150_h080-a90-i00/states/8ba65a96ef36ad07b9f5fddf43b6ae74d99137cd3ff04acb7d318ff5358bc399.npz",
+        "npz_sha256": "a1de453c20b1d4354d94d1d093d0e09af72fd7a3b22d037f12bf6b22b5b3f4e4",
+        "x_sha256": "8ba65a96ef36ad07b9f5fddf43b6ae74d99137cd3ff04acb7d318ff5358bc399"
+      },
+      "source_G3_qualified": true,
+      "status": "G3_assessed"
+    }
+  },
+  "all_requested_returned": true,
+  "contract": "02aec201bc6a074e3df6eef6fa913fe760ef4a0b2606e79037d652c780244988",
+  "final": {
+    "H150_h020-a90-i00": {
+      "field": {
+        "iteration": 42,
+        "member": "points/H150_h020-a90-i00/states/6847f1cd9ede2aa2a6a38e7b912b74adfa86f69e53e827246af966437abfe2bd.npz",
+        "npz_sha256": "8a26f3a2bff46075fb7d5dc885c3aba3086ee638e8b27d895ce6aa5bb9973dad",
+        "x_sha256": "6847f1cd9ede2aa2a6a38e7b912b74adfa86f69e53e827246af966437abfe2bd"
+      },
+      "result": "points/H150_h020-a90-i00/result.json",
+      "sha256": "326bebb3284485be4f25121306c1536d590aec6ec473d8da0da85d660460476c",
+      "source_stationarity": true
+    },
+    "H150_h020-zero90": {
+      "field": {
+        "iteration": 26,
+        "member": "points/H150_h020-zero90/states/dfbadbdbf06f1a273b352a3acb8ea2b05dac490ecf8fa98aa7deb9125cc6985b.npz",
+        "npz_sha256": "61aa14edb38e04c0bf6e02e9feee2affca1fc0d75767d391a4021ddc89773ca0",
+        "x_sha256": "dfbadbdbf06f1a273b352a3acb8ea2b05dac490ecf8fa98aa7deb9125cc6985b"
+      },
+      "result": "points/H150_h020-zero90/result.json",
+      "sha256": "346a8b698b62022acd648ca89ba9af33b8a803567706057180932a13b55da7c1",
+      "source_stationarity": true
+    },
+    "H150_h040-zero90": {
+      "field": {
+        "iteration": 22,
+        "member": "points/H150_h040-zero90/states/984269df1b99f36ee255a7d8a8450a2dbf1f1e39a6137e79d8faef89935da8e6.npz",
+        "npz_sha256": "ec8ffff9548f6b60e337bd2095e2b295cc9edcbf1ec644ca0ba2c22d3b323fd1",
+        "x_sha256": "984269df1b99f36ee255a7d8a8450a2dbf1f1e39a6137e79d8faef89935da8e6"
+      },
+      "result": "points/H150_h040-zero90/result.json",
+      "sha256": "b3b40367718afac9ddde3738cfc3f4a7095bbb0c671ae5dcdfc23001a656bb45",
+      "source_stationarity": true
+    },
+    "H150_h080-a90-i00": {
+      "field": {
+        "iteration": 49,
+        "member": "points/H150_h080-a90-i00/states/8ba65a96ef36ad07b9f5fddf43b6ae74d99137cd3ff04acb7d318ff5358bc399.npz",
+        "npz_sha256": "a1de453c20b1d4354d94d1d093d0e09af72fd7a3b22d037f12bf6b22b5b3f4e4",
+        "x_sha256": "8ba65a96ef36ad07b9f5fddf43b6ae74d99137cd3ff04acb7d318ff5358bc399"
+      },
+      "result": "points/H150_h080-a90-i00/result.json",
+      "sha256": "2e21533bc17902565c736d433b60d933047573f9e9c80737f0e4682bd97dfea1",
+      "source_stationarity": true
+    }
+  },
+  "new_deformed_stability_assessments": 0,
+  "source_count": 4,
+  "source_size": "H150",
+  "space_axis": "L3 (3447) to measured broad shoulders (3711)"
+}
