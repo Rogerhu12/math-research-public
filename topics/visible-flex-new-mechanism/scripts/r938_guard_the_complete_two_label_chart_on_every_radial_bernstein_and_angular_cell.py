@@ -11,7 +11,8 @@ class CellLabels(Labels):
     def __init__(self,q,u,c):
         super().__init__(q,u,c);self.c=c
         total=len(self.knots)-6;B=BSpline(self.knots,np.eye(total)[:,3:-3],5,extrapolate=False)
-        knots=np.unique(self.knots)
+        original=np.unique(self.knots);subdiv=c['radial_guard_subdivisions']
+        knots=np.unique(np.concatenate([np.linspace(a,b,subdiv+1) for a,b in zip(original[:-1],original[1:])]))
         for z in knots[1:-1]:
             amount=5-int(np.sum(B.t==z))
             if amount>0:B=B.insert_knot(z,amount)
