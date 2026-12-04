@@ -1,0 +1,138 @@
+{
+  "owner": {
+    "parent": {
+      "A_sha256": "09b71cbf3a63ff9960f9ca2787c5db987bdb517aab69f9e8ca9c0be6e59183a9",
+      "K": 24,
+      "M": 20,
+      "contact": [
+        96,
+        3072,
+        128.0
+      ],
+      "h": 0.8,
+      "implementation": {
+        "contact_footprint_reference_metric_4f20805d.py": "b29c244b2b0ef31f37db0d67551f2ef165617b61c69fa25b51680d3ad2cf64d3",
+        "contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+        "contact_footprint_source_tangent_4f20805d.py": "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a",
+        "contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+        "contact_held_actual_fine_direction_4f20805d.py": "e91f3447e2e43d5ebc675efb3196e6690af8761353bc823e4b67e6961228ba8e",
+        "contact_held_exterior_local_indentation_4f20805d.py": "da9073462889db5a1e937afad53e360f2f3afe44d2dc63a92f4e194b73456cee",
+        "contact_held_material_equator_4f20805d.py": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2",
+        "contact_inactive_native_band_4f20805d.py": "6e267c4b506075cb161b5de446df5e58c572855b3cae196a147f3121c960fc8a",
+        "contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
+        "contact_material_shoulder_moments_4f20805d.py": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+        "contact_measured_finer_pad_field_4f20805d.py": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+        "contact_measured_outer_band_evidence_4f20805d.py": "1d18d5b694f3705d540ec47e16edd6ed22ed1a388479e586227611b403c3ce2d",
+        "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+      },
+      "local_W_sha256": "2cbd431c907b69ab10f5efa4a25afb631e82eb3af6d3927380e827612b7d0c96",
+      "local_basis": [
+        {
+          "g_sigma_sigma": 3706.456863194045,
+          "g_sigma_u": -2.907967282663775e-13,
+          "g_u_u": 3706.5768545261744,
+          "label": "plus",
+          "radius_mm": 5.042445214646599,
+          "radius_to_equivalent_active_disk": 5.0,
+          "sigma0": 0.01164959169458124,
+          "sigma_bound": 0.0828250512623719,
+          "source_peak": {
+            "chart": "shoulder",
+            "q": 0.01164959169458124,
+            "side": 1,
+            "u": 3.141592653589793
+          },
+          "u0": 3.141592653589793
+        },
+        {
+          "g_sigma_sigma": 3706.456863194045,
+          "g_sigma_u": 0.0,
+          "g_u_u": 3706.5768545261744,
+          "label": "minus",
+          "radius_mm": 5.042445214646599,
+          "radius_to_equivalent_active_disk": 5.0,
+          "sigma0": 0.01164959169458124,
+          "sigma_bound": 0.0828250512623719,
+          "source_peak": {
+            "chart": "shoulder",
+            "q": 0.01164959169458124,
+            "side": 1,
+            "u": 0.0
+          },
+          "u0": 0.0
+        }
+      ],
+      "local_coupling_sha256": "33ba5e224e04b2a41a8fdb41b7051e189c16ca8dd96d8b02f0597628e366b45e",
+      "natural_metric": "archived-native-old-and-orthogonalized-native-local",
+      "old_W_sha256": "d693d40303e98e240ec40e4de35fb43f974145f3c72c828c09ed0d15be38a646",
+      "original_travel": "1526e90a1269c3d2641e2132031c9c4792ac8b0478aeb86b34aee01e77ec8cba",
+      "parent_x": "2cca7035141323fc1a56d660c8576a5ed15b65aeec60fba9c95617d2acb66c0d",
+      "source": "g5t512",
+      "spring_stiffness": 1.0,
+      "theta": 270.0
+    },
+    "source": "g5t1024",
+    "endpoint": "6a8ca76eb8635343a32398be35fda1b98775680142f6c7df79acf88080495eab",
+    "producer": "941abba6cd45a7cde275ca28f0a7fd61fd3e64c902e99839258dadc6c9a6c64a",
+    "physical_W": "7701ddd87d5fef26ce78fd368a3e693bc87b9df6b6273b7cbcb3ecc1a26d1f09",
+    "spring_indices": [
+      2997,
+      2998
+    ],
+    "source_plan": "2775d2222e7cffb6be481c86a93b1da53b363c18f5b7f0826d9137e525341c95"
+  },
+  "observed": {
+    "membrane_J": 0.0040624855241350325,
+    "bending_J": 0.08703045121051037,
+    "shell_J": 0.09109293673464539,
+    "min_area_ratio": 0.9988506543432215,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0017845952698794713,
+      "middle_max": 0.001597604348241796,
+      "exterior_min": -0.014109994432252776,
+      "exterior_max": 0.005896769597821515,
+      "interior_min": -0.005603977008788714,
+      "interior_max": 0.013126789560177808
+    },
+    "source_rule": "g5t1024",
+    "x_sha256": "36f7d0a57e87e350cddb74ed2ebf3b2136d8db89d5f3b84c0036041c0a9395b3",
+    "d_sha256": "7fe7a9e0ba35a4b7da7d808f3e3b5ce39d21845b2e199acdb460ee818e0035ec",
+    "total_potential_J": 0.18450120188349814,
+    "contact_J": 0.0002830579025538283,
+    "finger_J": 0.09312520724629894,
+    "drive_torque_Nm": -5.8135718461471694e-15,
+    "upper_drive_torque_Nm": -5.8135718461471694e-15,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      9.650140268279658,
+      9.650140268284398
+    ],
+    "finger_travel_mm": [
+      9.65014027080943,
+      9.650140270809537
+    ],
+    "finger_area_mm2": [
+      3.469447928984509,
+      3.469447928984509
+    ],
+    "C_over_C0": 0.08895555933848996,
+    "projected_C_mm": 0.7985790553207188,
+    "projected_S_mm": 7.776729086752342e-15,
+    "amplitude_ratio": 0.08895555933848996,
+    "projected_inf": 0.006551347719409471,
+    "projected_l2": 0.007407973977238593,
+    "constraint_residual": 1.3877787807814457e-16,
+    "operator_identity": "1bd9c86d9b8f95e79802cbc332bab4cc2441d75102cc7bc9d42a1f72b467d1b9",
+    "upper_pose_min_correlation": 0.9998603823335221,
+    "lower_yaw_correlation": 1.0000439874988083,
+    "proper_pose": true
+  },
+  "shell_gradient": {
+    "path": "reference_arrays/gs.npz",
+    "npz_sha256": "7700f9e4ff5213d13df83b30bc9ea66764e18c1ce329e158986339df9b051897",
+    "raw_sha256": "c1ef1ff714f1e5bc0fdae0eb2caac1f6ab44712a101b5c05f7e31d079e9c2a9d",
+    "shape": [
+      3003
+    ]
+  }
+}
