@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Finish only the missing source readback and stability of the actual H150 0.6 mm soft-finger free-end 270-degree equilibrium; correct the actual soft-finger synchronous return 90-degree state. Independently refine the measured H150 0.1 mm 5-degree field at its equator and shoulder, and locate the two remaining measured 0.1 mm shoulder discrepancies. Reuse accepted states and operators. The accompanying source receipts, observed history figures and numerical resume helpers add no separate calculations.",
+  "purpose": "Continue three actually measured hand-contact states under explicitly verified native coordinate migration, preserve all physical source and stationarity criteria, and resolve the actual H150 0.6 mm outgoing 45-degree zero-amplitude boundary with the original one-sided phase control. Reuse all accepted fields, gradients and prior history; do not restart independent running refinements.",
   "jobs": [
     {
-      "name": "contact-H060-soft-free-out270-true-phase-saved-G5-readback-spectrum",
-      "script": "contact_H060_one_measured_phase_history_4f20805d.py",
+      "name": "contact-H040-fixed-sync-return105-checked-frame-G5-continuation",
+      "script": "contact_H040_fixed_sync_measured_frame_continue_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_soft_free_out270_actual_true_phase_continuation_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_return105_true_phase_frame_recovery_4f20805d.json",
         "--plan-sha256",
-        "e3b18200370694e9218a7ba9cd98491770e4fa2e6e855d8a2ebd03450cb5c08c",
+        "d6788caee6c4b5cb18638efd049485ac07e263b978582224662d054671d932a7",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,13 +25,13 @@
       ]
     },
     {
-      "name": "contact-H060-soft-sync-return90-true-phase-actual-G5-correct",
-      "script": "contact_H060_one_measured_phase_history_4f20805d.py",
+      "name": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+      "script": "contact_H060_spring_phase_frame_continue_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_soft_sync_return90_actual_true_phase_continuation_4f20805d.json",
+        "{task}/parameters/contact_H060_soft_free_out270_checked_frame_true_phase_replay_4f20805d.json",
         "--plan-sha256",
-        "6c23983d61a3877f78729d8c9931e554f0b8388d1f471378421b3fcd0389a4a6",
+        "b5b056d7c020ec2a0d4b1daac6e22180294b6336f088a3dc5609d0f571562a17",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -47,8 +47,30 @@
       ]
     },
     {
-      "name": "H010-phase5-W1-to-W2-actual-equator-and-broad-shoulder",
-      "script": "amplitude_H010_W2_actual_equator_and_shoulder_4f20805d.py",
+      "name": "contact-H060-soft-sync-return90-checked-phase-actual-G5-correct",
+      "script": "contact_H060_spring_phase_frame_continue_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_soft_sync_return90_checked_frame_true_phase_replay_4f20805d.json",
+        "--plan-sha256",
+        "c2a804a313186a33925a044a862f8e4f4ab1947e0408469b9b0766147842778f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-outgoing45-actual-zero-face-and-one-sided-KKT",
+      "script": "amplitude_H060_outgoing45_actual_zero_face_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -57,31 +79,13 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_W2_actual_equator_and_shoulder_4f20805d.json",
+        "parameters/amplitude_H060_outgoing45_actual_zero_face_4f20805d.json",
         "--plan-sha",
-        "a38b805363d23c81905e6434198e97141e3bb68eb2bfc52a1033f52cde5e8ea2",
+        "663a3a44a788a72548fcb20513a1df9a19c1c3096f2c9176e841692ccb5bc951",
         "--minutes",
-        "267",
+        "268",
         "--max-steps",
-        "72"
-      ]
-    },
-    {
-      "name": "H010-two-actual-3711-3975-equator-and-shoulder-redistributions",
-      "script": "amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.json",
-        "--plan-sha",
-        "efa129c5a1acb5803b034a6942fff40a9ab414665a80542a949581fb4816806c",
-        "--minutes",
-        "257"
+        "65"
       ]
     }
   ]
