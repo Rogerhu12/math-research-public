@@ -59,6 +59,7 @@ class RimNormal:
 class Crown(C.Model):
     def __init__(self,base,ends,curves,opt,recipe):
         super().__init__(base,curves,recipe);self.corner=[RimNormal(c,v,self.r,opt['normal_angles'],opt['canal_width'],opt['canal_core_fraction']) for c,v in zip(curves,ends)]
+        self.normal_coefficients=None;self.windows=opt['direction_windows'];self.modes=opt['direction_modes']
         self.fixed=bool(recipe.get('normal_restore',True));self.info.update(normal_corrections=[c.info for c in self.corner])
         u=S.tau*np.arange(opt['section_hard_angles'])/opt['section_hard_angles'];orig=[]
         for co in ends:
@@ -96,6 +97,14 @@ class Crown(C.Model):
                     chi=1-t**3*(10-15*t+6*t*t)
                     w=w+S.Jet(delta)*chi
             Xj=[q+w*n for q,n in zip(Xj,N)]
+        if self.normal_coefficients is not None:
+            displacement=S.Jet.scalar(np.zeros(len(x)))
+            for (lo,hi),row in zip(self.windows,self.normal_coefficients,strict=True):
+                t=(xt-lo)*(1/(hi-lo));t=C.select(t.val()<=0,0.,C.select(t.val()>=1,1.,t))
+                window=64*t**3*(1-t)**3
+                for m,coef in zip(self.modes,row,strict=True):
+                    displacement=displacement+window*S.trig_jet(a,m)*coef
+            Xj=[q+displacement*n for q,n in zip(Xj,N)]
         out=J.arr(Xj)
         V,l,h=combine(out);center=out[0]-self.r*V
         Q=np.zeros((len(x),2,2))
@@ -104,6 +113,7 @@ class Crown(C.Model):
         return Q,center,out
     def fast_height(self,x,a,t0,dt):
         # Inverting the old chart is enough to register a different image, but the true-height chart requires the same whole field.
+        if self.normal_coefficients is not None:return self.geometry(x,a)[2][0,:,2]
         if not self.sections and not self.fixed:return super().fast_height(x,a,t0,dt)
         th=t0+dt*x;ct=np.cos(th);n=np.stack((ct*np.cos(a),ct*np.sin(a),np.sin(th)),axis=1);vals=[];ids=[]
         for curve in self.circles:
@@ -125,3 +135,21 @@ class Crown(C.Model):
                 t=np.clip((d[good]-.09)*10,0,1);chi=1-t**3*(10-15*t+6*t*t)
                 height[good]+=body.ac(q)*body.core.kernel(abs(v)/body.w,0)*chi*nn[:,2]
         return height
+
+def normal_direction(model,data,regularity):
+    """Project the measured derivative of a same-rim log energy ratio onto true normal shape changes."""
+    import r938_construct_the_full_wide_annulus_from_its_vertical_or_horizontal_spatial_support_and_check_the_actual_offset_tube as world
+    s,u=data['s'],data['u']
+    a=world.linear_material(model,s,u)[0]
+    nn=C.vals(model.normal(s,a)[0]);orient=dot(nn,data['N'])
+    basis=[];cost=[]
+    for lo,hi in model.windows:
+        t=np.clip((s-lo)/(hi-lo),0,1);w=64*(t*(1-t))**3
+        for m in model.modes:
+            basis.append(w*np.cos(m*a)*orient)
+            cost.append((1+m*m+1/(hi-lo)**2)**2)
+    V=np.column_stack(basis);weight=data['weight']/data['weight'].sum()
+    derivative=V.T@data['slope']
+    matrix=(V.T*weight)@V+regularity*np.diag(cost)
+    result=-np.linalg.solve(matrix,derivative);result/=max(np.sum(abs(result)),1e-20)
+    return result.reshape(len(model.windows),len(model.modes)),float(derivative@result)
