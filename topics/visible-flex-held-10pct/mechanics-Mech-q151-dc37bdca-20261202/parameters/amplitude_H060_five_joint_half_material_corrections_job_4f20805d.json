@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-five-actual-half-amplitude-joint-material-corrections",
+      "script": "amplitude_H060_five_joint_half_material_corrections_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_five_actual_half_fields_joint_material_corrections_4f20805d.json",
+        "--plan-sha",
+        "41688f97f718cd235537456a5e6bfdc222bd0a810b20b8337619e801558564ed",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "60"
+      ]
+    }
+  ]
+}
