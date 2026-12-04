@@ -114,7 +114,7 @@ class BoundedMomentFit:
         V=np.einsum('aruc,rucd->arud',feature,frame,optimize=True).reshape(feature.shape[0],-1)
         chi=self.cutoff(r)
         normal_width=np.broadcast_to(width[:,None],scalar.shape)
-        widths=np.stack((normal_width,np.full_like(scalar,tangent_width),np.full_like(scalar,tangent_width)),axis=-1)
+        widths=np.stack((normal_width,np.full_like(scalar,tangent_width/np.sqrt(3)),np.full_like(scalar,tangent_width/np.sqrt(3)),np.full_like(scalar,tangent_width/np.sqrt(3))),axis=-1)
         measure=(self.C.mass[:,None]*np.ones((1,len(u)))/len(u))
         weights=(measure[...,None]*chi[:,None,None]*widths).reshape(-1)
         target=np.einsum('aruc,ruc,ru->a',feature,F-mid[:,None,None]*N,measure*chi[:,None],optimize=True)
@@ -132,6 +132,7 @@ class BoundedMomentFit:
             grad=A@(weights*np.tanh(value))-b
             return val,grad
         result=minimize(loss,np.zeros(len(b)),method='L-BFGS-B',jac=True,
+            bounds=[(-cfg['moment_dual_box'],cfg['moment_dual_box'])]*len(b),
             options={'maxiter':cfg['moment_max_iterations'],'maxls':35,'ftol':2e-13,'gtol':cfg['moment_gradient_tolerance'],'maxcor':20})
         self.theta=transform.T@result.x
         if not np.all(np.isfinite(self.theta)) or not np.isfinite(result.fun):raise ValueError('Nonfinite bounded-source dual')
@@ -144,20 +145,10 @@ class BoundedMomentFit:
             fitted_moments_pass=bool(np.max(abs(residual))<cfg['moment_residual_tolerance']),
             scope='Positive quadrature bounded-force dual only. The generated actual position receives a separate exact endpoint clamp and full geometry checks. Failure for a direction field or finite grid is not a continuous obstruction.')
     def axes(self,N):
-        # A smooth tangent basis where the fixed z-axis would be singular is avoided by
-        # deriving both axes from the same actual angular tangent and projecting it.
-        # The stable algebraic Householder frame below is used away from its south pole.
-        # Choosing its reference from the mean N makes this a candidate-domain condition.
-        a=np.zeros_like(N);a[...,0]=1.
-        b=a-np.sum(a*N,axis=-1)[...,None]*N
-        bad=norm(b)<.2
-        a2=np.zeros_like(N);a2[...,1]=1.
-        b2=a2-np.sum(a2*N,axis=-1)[...,None]*N
-        # This finite piecewise basis is only used to define a square tangent window.
-        # The physical source polynomial, not this basis, is the final C2 object.
-        b=np.where(bad[...,None],b2,b);b/=np.maximum(norm(b),1e-14)[...,None]
-        c=np.cross(N,b)
-        return np.stack((N,b,c),axis=-1)
+        # The three projected coordinate axes are globally smooth and require no chart switch.
+        # With half-width tangent_width/sqrt(3), their box has tangent norm at most tangent_width.
+        projector=np.eye(3)-N[..., :,None]*N[...,None,:]
+        return np.concatenate((N[...,None],projector),axis=-1)
     def window(self,K):
         B=self.cfg['shape_cap'];bound=B+K/B
         low=-bound
@@ -194,7 +185,7 @@ class BoundedMomentFit:
         frame=self.axes(N);mid,width=self.window(K)
         scalar=np.sum(F*N,axis=-1)
         widths=np.stack((np.broadcast_to(width[:,None],scalar.shape),
-            np.full_like(scalar,self.tangent_width),np.full_like(scalar,self.tangent_width)),axis=-1)
+            np.full_like(scalar,self.tangent_width/np.sqrt(3)),np.full_like(scalar,self.tangent_width/np.sqrt(3)),np.full_like(scalar,self.tangent_width/np.sqrt(3))),axis=-1)
         base=np.einsum('ruc,rucd->rud',F-mid[:,None,None]*N,frame)
         bias=np.arctanh(np.clip(np.divide(base,widths,out=np.zeros_like(base),where=widths>0),-.95,.95))
         potential=self.vector_potential(self.C.coordinate(r),u)
