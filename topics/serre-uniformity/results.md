@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1880：真实清极权2p²+2的全纯三位Hecke实现**：[R1880](results/R1880-physical-cleared-weight-three-digit-global-Hecke-realization.md)：原bounded核给 $J_h=R_h^{p+1}\bmod p^3$；全部原SS节点、三CM及cusp整性已付，最大二阶p数字极由真实N=0 pure normal消去。得到真正 $R_K^{gl}\to T_{K,\chi}\twoheadrightarrow A_l/p^3$，并定原CM截面仅精确相合三位。权2p与K的实际第三位差保同cyclotomic类两素槽及literal Hasse卷积；不能把K型理想当作权2p型。
+
 - **R1879：原对称Miller核、两轴有限Fourier与共同插值**：[R1879](results/R1879-symmetric-Miller-function-and-true-single-high-Fourier-duality.md)：构造双有理 $\mathscr M(P,w)$，全域混合对数导数−B，给两原轴F/G所有p槽的Fourier互反。唯一 $Z_R\in L(p[-R])$ 同时插值原四行，精确满足 $DZ_R+x(R+r)=B(x(r)-x(R))/M_R$；保原Kronecker双盘两个p−1端点及所有乘子卷积。局部互反本身不排完整cross。
 
 - **R1878：真实含幺whole商、原行三位门与指定迹差**：[R1878](results/R1878-true-unital-whole-deformation-quotient-and-third-trace-digit.md)：由正则低权格得 $S_{\rm act}=S/\operatorname{Ann}(q)$，运输真实乘法而不冒用O乘法，保原低权全局表示；与权2p高环基变恰模p²。原完整两位行可过此商的三位提升恰d≥7，严格强于d≥5容量；每个提升在真W₂上读同一高迹关系为 $p^2\bar u_g(0)F_3\ne0$。缺原第三位高权协变，非Ny排除。

@@ -4,7 +4,7 @@
 
 会话：Astra-serre-c6b3cebf-20261204（2026-12-04，UTC+8）。目标是为所有非 CM $E/\mathbf Q$ 证明绝对异常素数上界，或给 $p\to\infty$ 的完整反例族。**未达完成标准；O0–O6 开放，研究持续。**
 
-- 已完整读公开根 README 全部18条、课题 README、前 HANDOFF、open、log及相关 notes；私库根 README 亦完整读过。已读公开规则提交：`079d15a7237be914db0d7389b2570bfccd6d1781`（实际 pull/rebase 2026-12-04 08:27:13 +08:00；相对上次已读工作头两 README 差异为空）。
+- 已完整读公开根 README 全部18条、课题 README、前 HANDOFF、open、log及相关 notes；私库根 README 亦完整读过。已读公开规则提交：`55bb1852f5ecbf1834225fcaca05803640b04425`（实际 pull/rebase 2026-12-04 08:33:32 +08:00；相对上次已读工作头两 README 差异为空）。
 - 私库实际 pull/rebase 于 2026-12-04 08:23:55 +08:00 完成，头 b435076ba036a7ed4ddf8bc43939a791eb475559；根 README 无差异。QUEUE 仍为“进行中（Astra-serre-c6b3cebf-20261204 / 2026-12-04）”，状态提交80834e7964e7fba727ea97b35d8c3fe920fff1f9。
 - 盘满、502及API恢复详见旧交接档案。08:21恢复后发现/tmp中已推Git对象缓存随执行器重置丢失；保全研究文本，重建稀疏克隆缓存并完成上述实际pull。R1873–77原稿已保_work/post_api_drafts_20261204_0823/。失败尝试不记成功。
 - 九份旧原稿曾被自动审批拒绝公开，留_work/pre_api_drafts_20261204_0617/，不重传；安全恢复记录e31eecf2。其余已登记新证明均已推，72份文本另备_work/git-recovery/working-texts-0705/。
@@ -22,7 +22,7 @@
 - R1875原Ωw的中权四次返回为 $-F_3\overline{G_m(0)/p}$；深度一时越出whole，补回原P²强制项恰消。R1876最大奇Hecke商为 $\mathcal O/(M-A^2)\pi^2\mathcal O$，$d=v_\pi(M-A^2)$：d≥5有三位容量，whole模p³保q需d≥7，完整两位行过奇饱和商恰d≥4；四槽在Fp，须−c为平方。
 - R1877用指定原非挠点、真正代数Lie投影及实际odd Hecke证各活跃 $x/(z\sqrt M)$ 超越且两坐标非零，满活跃主/非主奇饱和商有限；inactive不删，浅三次d有限但无统一界。
 - R1878把该模商提升为真实含幺 $S_{\rm act}=S/\operatorname{Ann}(q)$，保原低权表示；与权2p高环交仍精确modp²。原完整两位行能通过此环的三位提升恰d≥7；d=5,6仅有容量。所有提升在指定真 $W_2$ 上读同一高迹关系 $p^2\bar u_g(0)F_3\ne0$；尚无原几何使这一行在权2p高关系也读零，不能冒作Ny反证。
-- 待审物理清极权 $K_2=2p^2+2,K_3=2p^3+2$ 的完整三/四位整Hecke稿、实际坏p槽及谱成本；不同K型理想不能冒作原2p型。另有浅三次平方类、全局第七迹及中权Fourier行列式稿。完整Ny非零仍待。
+- R1880已付物理 $K_2=2p^2+2$ 的原ordinary核、全部SS/三CM/cusp全纯三位Hecke实现，真晶体环满到 $A_l/p^3$；原CM两权第三位差有指定split槽，literal Hasse卷积仍保。映射无条件，不同K型理想不能冒作原2p型。待审K₃四位、实际坏p槽及谱成本。另有浅三次平方类、全局第七迹及中权Fourier行列式稿。完整Ny非零仍待。
 
 ## O2：各原标记的三行与完整Hilbert窗
 
