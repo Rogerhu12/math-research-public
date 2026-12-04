@@ -1,0 +1,25 @@
+# Local curvature drops on the actual larger-waist annulus while its two mirror lengths remain incompatible
+
+Run 47387338359, job 145231092933, attempt 1, completed on main. The parent annulus is the selected physical graph over height and world longitude from 47383540162 with the deformation returned by 47385817843. The polar parameters remain $S=.94$, $h=.47$, $H=1.45$, $\alpha=.69$. The unchanged material radial length is $L=1.64$. The radius tested for the two normal balls is $.339$. These numbers refer to this specific finite, fully recoverable function.
+
+The physical controls include localized splines in height and $\sin^2\phi$. A new diffeomorphism is composed with the preceding material chart. The physical directions are consequently available even when the derivative estimate for the preceding material chart reaches its limit. Each material map fixes both mirrors as sets. The augmented objective reads the actual physical arc lengths $\ell_0,\ell_1$ on those mirrors by integrating $|X_t|$ on the original height graph. The twelve different direction and trust configurations tested five amplitudes each. The accepted amplitudes in order were $.6,.32,.32,.16,.6,.07,.32,.32,.16,0,.07,.32$. Stage 9 retained stage 8. The files for all directions and accepted parameters are in the archive.
+
+| Quantity | Initial independent read | Final first read | Final second read |
+|---|---:|---:|---:|
+| Largest $|\kappa|$ | 6.23285227 | 3.07325905 | 3.10749197 |
+| Largest relative Gram error | .86571355 | .86184144 | .86184144 |
+| Least $X\cdot N$ | .37770100 | .33920893 | .33925800 |
+| Largest $|X|$ | 1.65951598 | 1.68162253 | 1.68163482 |
+| Largest inward ball penetration | .06553730 | .00139344 | .00145911 |
+| Largest outward ball penetration | $-4.80\,10^{-9}$ | $-2.94\,10^{-10}$ | $-1.70\,10^{-10}$ |
+| Least material Jacobian | .35634903 | .36273394 | .36236423 |
+| First mirror length | 1.50865402 | 1.52219466 | 1.52219466 |
+| Second mirror length | .76087437 | .76974274 | .76974274 |
+
+The two independent curvature peaks occur at $(t,\phi)=(.5909091,6.0263642)$ and $(.6,3.4001897)$. The fixed threshold is $1/.339=2.94985251\ldots$. The maximum sampled distortion on both final reads occurs at material $(x,u)=(.82608696,\pi/2)$. The second read gives relative Gram eigenvalues from $.13815856$ to $1.83353181$. The largest absolute seam differences for $(X,X_s,X_u,X_{ss},X_{su},X_{uu})$ are respectively $7.84\,10^{-8}$ across all six quantities against the original shoulder data, $8.00\,10^{-6}$ against the independent shoulder data and $2.37\,10^{-10}$ against the polar data. The largest shoulder discrepancies are in second derivatives.
+
+For a common material length $d$ on the two registered mirrors, $(1-\epsilon)g\le I\le(1+\epsilon)g$ implies $(1-\epsilon)d^2\le\ell_i^2\le(1+\epsilon)d^2$. Minimizing the resulting necessary lower bound on $\epsilon$ over all $d$ gives $(\ell_{\max}^2-\ell_{\min}^2)/(\ell_{\max}^2+\ell_{\min}^2)$. The two final quadrature orders 36 and 44 give $.59272211686161$ for this lower bound and $.77970557367278$ at $d=1.64$. Both quantities are stable across these integrations. The principal curvatures, ball penetrations, Gram eigenvalues, seam errors and arc quadratures are numerical reads. Positive centered support on the finite grids and the separate existence theorem for a centered star-shaped completion do not certify the tube or the metric on this particular graph. Further metric fitting with the same physical mirror arcs cannot overcome their measured length disparity.
+
+The trigger is `221834d73261d582630c0fe8a63dc145552fefed`, entry blob `de64164f926788ffb4c36c5f2e34be4b802b67a5`, local physical and material operator `6909a8445daafbf000e1973c629ca36604d444b9`, configuration `cbf34c767c415c4176aa3cb128cfb82c2e8ff318`, workflow `832647e40c7659967b670d1533e71ad8af440f6f`. The config and entry SHA-256 are `93da0b1ebaf55e88cadafb67974e6ee2890f2f1eaa99b4f1fed7c231073760f3` and `bb92b323e26bc5c8bdecbf03ecda626014aa7c402fe4083624c6c8d3f9c86b51`. Outer execution took 126770604301 ns, including the contained computation of 126249508371 ns. The 123429-byte summary is `e948153a6e12d736dcf042665fb83d99e37dafcf021f2d2cbecc853e45c0b50a`.
+
+Archive 15866923553 has 14567178 bytes and SHA-256 `066907f9bc6bd6548f31e01279e96e0c236c56bee30f7019ca6a90b61661d50a`. The selected parameter file `local-curvature-and-mirror-length-state-11.npz` has 2382 bytes and SHA-256 `ac96e5d6c61cbaeb96012e2a389c2abbd4d4cdc0758cd1d49333c1d1f6b29991`. The two files `complete-larger-waist-with-composed-labels-final-0.npz` and `complete-larger-waist-with-composed-labels-final-1.npz` contain both coordinate grids, both sets of six physical derivatives, shape and metric spectra and the full parameters. Their byte counts and SHA-256 values are 4884449 / `76b7329e1c9a1e6277b7c9d9c747d8f4a2f87c6984e667de3ca53164cb711559` and 9594857 / `34c6b329f2e0e7d86c9de8272ef6d47efd642bda94a6377b1122ba29025e1b32`. The next problem is to change the actual mirror lengths subject to the radius, curvature and fixed-rim budgets.
