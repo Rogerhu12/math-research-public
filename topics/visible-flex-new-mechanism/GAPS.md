@@ -1,5 +1,11 @@
 # 离完成还缺什么
 
+## 两条等半径斜极圈与一个真负曲率赤道
+
+取单位整圆、互相垂直的真实法轴、圆心距 $2.64$。半周材料位移对所有 $O(3)$ 配准至少 $\sqrt2$，每圈32个真实等角点已经给 $>1.4$。[双圈尖锐下界](results/R938-two-equal-circular-latitudes-with-different-axes-force-a-sharp-material-displacement-under-every-orthogonal-registration.md)。这两个开平盘、南极的开球面标片与拥有自身精确旋转度量的负曲率赤道开领，可以同处一张 $D<4.64$、全双向法管 $>.464$ 的闭球。真共同度量尚需两侧自由环带把三个开件连成一个带正确端口相位的 $g$；达成后才可把固定球面标片、全时变像及固定 $g$ 精化用于同一族。[完整闭体和真赤道证明](results/R938-two-skew-planar-polar-disks-and-a-true-negative-equatorial-collar-fit-one-closed-sphere-with-a-strict-tube-and-diameter-budget.md)。
+
+上一种单北盘的五个真实南端姿态给两独立格度量相对误差 $.64917/.67311$；末一步固定所有材料标签与参考度量，对四个相位做实际空间修正后，短弦缺仍 $.142714$、持出 $\kappa=3.799/3.814$、$D\ge2.79636$。这条有限路线现停止。[五姿态](notes/2026-12-04-47393921742-the-flat-southern-hard-circle-and-a-new-northern-bend-improve-the-complete-sphere-on-one-frozen-metric.md)；[末次四相位](notes/2026-12-04-47396014120-four-actual-material-shifts-locate-two-short-chords-inside-the-free-smyth-annulus.md)。
+
 ## 2026-12-04 18:00 UTC，固定单盘已允许下极倾转，整球仍欠同一度量与厚度
 
 对 $W=.15,h=1.17$ 真北盘，材料注册、$10^{-6}$ 与十倍直径条件共同给 $D<3.027$。沿同一竖轴放置平行强轴的反射北盘作为南盘，已对所有高度严格排除；该结论允许自由桥无空间镜。改用有开球面标片的圆接收帽时，南极可倾转和横移。设真实两极相对位置分解为竖向 $l$ 和水平 $b$。若 $|l|/\sqrt2-|b|>.913$ 且南盘旋轴距北极 $<\sqrt2 r$，则任一合格闭体自动支付 $\delta_{\rm mat}>.913>.3D$，其南帽可承载真正改变图像的固定标片。完成品仍需同一整球、同一参考度量及固定标片的精化。[平行双盘的全高度排除](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)；[南盘可用位姿与真实标](results/R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md)
