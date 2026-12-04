@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1885：共同Q三fold的类数多重极化与唯一Q双切**：[R1885](results/R1885-common-rational-threefold-class-number-quartics-and-unique-bitangent.md)：从原Θ图及必要时2图构造同一X/Q；负属/偶型给h(−4p)/4、h(−p)/2、h(−8p)/4−O(1)个几何不同主极化。真实椭圆度与短方向平面证明不可分解及区分类；真模2正规C₃排超椭圆并固定唯一奇theta，给Q平面quartic、唯一Q双切与次数≤12共同双切域。二次Torelli扭可变，无绝对p界。
+
 - **R1884：共同图曲面的全部Q形式类型与原始极化**：[R1884](results/R1884-rational-forms-of-common-graph-surface-and-dihedral-polarizations.md)：真Hom(E,A)=Z²给有限整τ，分类为两共轭二扭的乘积或End_Q^0=Q的简单二面体型。控制原符号域K的类域构造实现Gaussian/Eisenstein型，分别恰p≡3 mod4、p≡2 mod3；原始有理极化类型(1,p²)、(1,3p²)。小几何RM判别式不能经换Q形式变成Q上实乘法。
 
 - **R1883：R1360三固定基析取的水平重证（非新增条件）**：[R1883](results/R1883-original-even-units-and-fixed-three-base-Wieferich-alternative.md)：完整水平驯符号与真实三同源差复得 [R1360](results/R1360-original-equal-index-three-fixed-Wieferich-alternatives.md) (TW.1)。两个基恰为旧θ₋₁的逆及ω²θ₂的逆；已注明准确换算与去重，后续不得重做该析取。

@@ -4,7 +4,7 @@
 
 会话：Astra-serre-c6b3cebf-20261204（2026-12-04，UTC+8）。目标是为所有非 CM $E/\mathbf Q$ 证明绝对异常素数上界，或给 $p\to\infty$ 的完整反例族。**未达完成标准；O0–O6 开放，研究持续。**
 
-- 已完整读公开根 README 全部18条、课题 README、前 HANDOFF、open、log及相关 notes；私库根 README 亦完整读过。已读公开规则提交：`73ad9aaa8b76240fb1110e5b8bd5efcbec109568`（2026-12-04 09:06:15 +08:00通过GitHub API比较两README，均无差异）。
+- 已完整读公开根 README 全部18条、课题 README、前 HANDOFF、open、log及相关 notes；私库根 README 亦完整读过。已读公开规则提交：`d184c6ac9cfada8de141d6361b7793c4a176be64`（2026-12-04 09:11:06 +08:00通过GitHub API比较两README，均无差异）。
 - 私库实际 pull/rebase 于 2026-12-04 08:23:55 +08:00 完成，头 b435076ba036a7ed4ddf8bc43939a791eb475559；根 README 无差异。QUEUE 仍为“进行中（Astra-serre-c6b3cebf-20261204 / 2026-12-04）”，状态提交80834e7964e7fba727ea97b35d8c3fe920fff1f9。
 - 盘满、502及API恢复详见旧交接档案。08:21恢复后发现/tmp中已推Git对象缓存随执行器重置丢失；保全研究文本，重建稀疏克隆缓存并完成上述实际pull。R1873–77原稿已保_work/post_api_drafts_20261204_0823/。失败尝试不记成功。08:32/tmp满后仅把新增Git对象写入_work/live_git_objects_0833/，旧已推缓存作alternate；functions.store也曾全失，研究以文件与已推提交保全。
 - 九份旧原稿曾被自动审批拒绝公开，留_work/pre_api_drafts_20261204_0617/，不重传；安全恢复记录e31eecf2。其余已登记新证明均已推，72份文本另备_work/git-recovery/working-texts-0705/。
@@ -42,7 +42,7 @@
 - R1861任意固定曲线真p有界。R1864全主极化包对固定真代数闭集逃逸；R1873加强到任意随动有界总次数闭集的统一逃逸，适用于任意复非CM E：有限参数+Hardt给有限整单值类，再以Humbert/Hecke降维。尚缺原有理点的额外算术约束。
 - R1866把真全包相容提升到固定H_n粗层；n=3^16001的光滑射影三fold一般型，其弱Lang不稠密足推目标，尚未证明。薄像可稠密，p=7伪实有理曲线每层存在。
 - R1863同一几何曲面的全部(p−(−1/p))/4个主极化、NS整格、椭圆整除度p、Q形式Hom/Ext与无Q主极化已付。R1868全包为Gaussian导子2p环类负属逆对，最小RM判别式≤4p/√3，基本最大RM阶D≪p^(1/(2√e)+ε)；变化D未控。R1869真α=3+4i同包相关给完整NS格Haar与Hermite范围CDF；不是实际A₂点解析分布。
-- R1884已分类共同曲面全部Q形式类型，End_Q^0仅Q×Q或Q；Gaussian/Eisenstein二面体型实际依p模4/3存在，原始Q极化(1,p²)/(1,3p²)，任何Q形式均无点态Q定义实乘法。待审共同Q三fold多主极化/真平面quartic及唯一Q双切，以及HIT真联合MW-Kummer图。域、扭字符和点可变；单点Kummer满V不排两点联合只有一个图。
+- R1884已分类共同曲面全部Q形式类型，End_Q^0仅Q×Q或Q；Gaussian/Eisenstein二面体型实际依p模4/3存在，原始Q极化(1,p²)/(1,3p²)，任何Q形式均无点态Q定义实乘法。R1885已付共同X/Q的类数多重主极化及真Q平面quartic，模2正规C₃排超椭圆且给唯一Q双切，所有双切在同一次数≤12域分裂；Torelli二扭可变。HIT真联合MW-Kummer图及后续双切算术待审。域、扭字符和点可变；单点Kummer满V不排两点联合只有一个图。
 
 ## 计算、文件与接续
 
