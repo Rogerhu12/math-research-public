@@ -1,0 +1,50 @@
+{
+  "schema": "q151-actual-canonical-first-point-inputs-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "source": {
+    "run": 47256585748,
+    "attempt": 1,
+    "job": 144785315156,
+    "case": "H060-explicit-native-canonical-F5-natural-and-first5",
+    "source_commit": "ca222279b815f65abe86d23bbe06302b993d87ba",
+    "artifact_id": 15809750471,
+    "artifact_zip_sha256": "61b6102ff394f4ac712216ef1f9e97012bd17e9a4e3274a29817967aaf01340c",
+    "producer": "47256585748/1/H060-explicit-native-canonical-F5-natural-and-first5/15809750471/61b6102ff394f4ac712216ef1f9e97012bd17e9a4e3274a29817967aaf01340c",
+    "entry": "scripts/amplitude_actual_canonical_F5_first_point_4f20805d.py",
+    "entry_sha256": "1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c",
+    "parameter": "parameters/amplitude_H060_canonical_F5_explicit_frame_first_point_4f20805d.json",
+    "parameter_sha256": "7a89953b34200aeba584816ce0e37f32ba4d8555fa9cc5ea23a1481083fd4a5c"
+  },
+  "documents": {
+    "manifest": {
+      "path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/run.json",
+      "sha256": "ed47a3755654d13392e31d6fa2e416609564aa86e31851e82eff1f14a6d99d26",
+      "bytes": 9706
+    },
+    "finished": {
+      "path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/finished.json",
+      "sha256": "d15a2ecb448357656052786acc5cc10e434840cf809eb97acb94fd3be218251b",
+      "bytes": 785
+    },
+    "source": {
+      "path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+      "sha256": "7b936c0b65d25a55616eb492a2a68172467bd901678d0bdf1208279db8e3443f",
+      "bytes": 30278
+    },
+    "references": {
+      "path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/natural_references.json",
+      "sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff",
+      "bytes": 3556
+    },
+    "components": {
+      "path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+      "sha256": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1",
+      "bytes": 46658
+    },
+    "point": {
+      "path": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/points/H150_h060_first5_canonical_F5/point_result.json",
+      "sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+      "bytes": 12569
+    }
+  }
+}

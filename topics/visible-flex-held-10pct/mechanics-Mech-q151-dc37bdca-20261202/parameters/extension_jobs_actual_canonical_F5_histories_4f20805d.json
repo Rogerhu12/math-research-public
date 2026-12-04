@@ -1,0 +1,134 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Six actual phase histories using the qualified fixed material F5 natural tensors: independent 5/2.5-degree histories for H150 h=0.6 mm and 5-degree histories for h=0.1,0.2,0.4,0.8 mm.",
+  "source_parameters": [
+    "parameters/amplitude_H060_actual_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H060_actual_canonical_F5_history_step2p5_4f20805d.json",
+    "parameters/amplitude_H010_actual_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H020_actual_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H040_actual_canonical_F5_history_step5_4f20805d.json",
+    "parameters/amplitude_H080_actual_canonical_F5_history_step5_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "H060-actual-canonical-F5-phase-history-step5",
+      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "49510ef671aed6b9d28b7ea6bc2536d28fd287043aac6abae3bd87ccc848e2e7",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H060-actual-canonical-F5-phase-history-step2p5",
+      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_canonical_F5_history_step2p5_4f20805d.json",
+        "--plan-sha",
+        "663f74412b3a30b0f7c5f3410ee19a081ffa8ee7b0113ff12387ddad28ad6a4a",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H010-actual-canonical-F5-phase-history-step5",
+      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_actual_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "35cb7499a74d85d3f88e87ba047f6d1c72b1cccbc180f18c84a19da228a9ff75",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H020-actual-canonical-F5-phase-history-step5",
+      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_actual_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "fb3c72bdb0be55714a2887782292b962c0cb9f4329348bf00de838f1fc605ffe",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H040-actual-canonical-F5-phase-history-step5",
+      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H040_actual_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "891eb9c37b10dd17fbdecb36397e1f41a09853fbd806732c339152f8c99110a8",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H080-actual-canonical-F5-phase-history-step5",
+      "script": "amplitude_canonical_F5_thickness_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H080_actual_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "9150e4c256d1009571e6c0a1390703edb869018ca7e980820562e33d6c5c1286",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}
