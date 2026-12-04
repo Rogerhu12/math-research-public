@@ -54,3 +54,37 @@ With $A,\tau$ held fixed every entry of (3) is affine separately in $p,q,d$. Mul
 On any grid or cell these box restrictions on $p,q,d,Z$ are affine in the forcing of (1); they are also affine in the directly parameterized $U,Z$ of the complete density fit. They may be centered on a propagated hard circle or on the diagonal $p=q=\sigma,d=0$. At the latter point the two derivative magnitudes are $b/\sigma$ and $|\tau|\sigma/b$. There is a strict admissible interval $b/A<\sigma<Ab/|\tau|$ when $|\tau|<A^2$, omitting the upper endpoint when $\tau=0$. Thus a derivative spike in a previous trial need not define a linearization center. The endpoint moments, angular means, positivity and chart registration must still be compatible across all the chosen boxes. Failure in a finite collection of boxes leaves other shapes and forcings open.
 
 Formula (2) bounds the two normal derivatives of an actual angular field. A complete spatial annulus also requires a registered tangent frame, the correct mean displacement and periods, and control of the normal curl and the derivatives needed to recover the true second fundamental form. The [physical angular-primitive construction](R938-registered-sphere-rotations-close-every-latitude-period-and-adjust-the-mean-polar-height.md) makes the angular Gram exact under its hypotheses and identifies the remaining two Gram and curvature entries. Global directed normal balls, the actual diameter and the common-metric refinement apply to that final position.
+
+## Curl, preferred height and the curvature of the angular primitive
+
+Write $D_N=(D_{ij})$ in the basis of (2), with columns $(u,y)$ and rows (longitude,height). For the registered tangent pair $e=\cos\phi\,e_\Theta+\sin\phi\,e_Z$, $T_1=-\sin\phi\,e_\Theta+\cos\phi\,e_Z$, set $\omega=N_u\cdot T_1-N_y|_u\cdot e$. The vector curl in the [physical position formula](R938-registered-sphere-rotations-close-every-latitude-period-and-adjust-the-mean-polar-height.md) is $P\omega N$. Pointwise,
+$$
+ \omega=\cos\phi\,(D_{21}-D_{12})-\sin\phi\,(D_{11}+D_{22}).         \tag{4}
+$$
+The parallel-frame phase is affine in $U,Z$ for fixed registration: at any longitude it is $t[U-U(y,0)]-\int_0^\Theta Z\,d\Theta+\phi_0(y)$ with $(\phi_0)_y=t\,\partial_yU(y,0)$. Thus a chosen interval for the lifted $\phi$ also gives affine constraints. For fixed $b,\phi,\tau$, the two inequalities $|(p+q)\omega|\le (p+q)\omega_*$ are separately affine after the two signs are taken. They hold on each box if they hold at its corners. For fixed $\phi$ and corner, the expression to be bounded in absolute value has the form $A_1 b+A_2/b$. Its maximum absolute value on a positive interval occurs at an endpoint: the terms either have the same sign, giving convexity in $\log b$ after taking the absolute value, or they have opposite signs, giving a monotone signed expression. At either endpoint $b$ the largest absolute value of $C\cos\phi-S\sin\phi$ on a phase interval is found by testing the ends and the stationary directions lying inside. These finitely many tests add a bound on the actual registered curl to (3). Derivative bounds alone do not fix the polar height. With the two vertical mirror symmetries the angular periods vanish, and the preferred polar height is $H_{\rm off}+\int P\langle j b\cos\phi\rangle_\Theta\,dy$. This is a direct scalar check on the same field.
+
+The curvature read of the angular primitive can use angular integral errors in place of pointwise bounds on all second derivatives of $N$. Suppose both the preferred spatial displacement and all latitude periods have been matched, and the hypotheses in the cited construction give the correct two end jets (including the end radial derivative of the curl). At a fixed $y$ put $G=\omega N$, let $\mathcal I$ be the zero-mean periodic angular antiderivative in the true material label $u$, and set
+$$
+ \delta={1\over2}\int_0^{2\pi}|G|\,du,\qquad
+ \delta_1={1\over2}\int_0^{2\pi}|\partial_yG|_u\,du.
+$$
+Here the second integrand denotes the norm of the vector derivative at fixed material angle. Since the periodic primitive has convolution kernel bounded by $1/2$ in unnormalized angular measure, $|\mathcal I G|\le\delta$ and $|\partial_y\mathcal I G|\le\delta_1$. Each vector bound can be replaced by a tighter direct bound on the corresponding signed primitive. The actual map satisfies $X_u=Pe$ and $X_y=P(T_1+\mathcal I G)$. If $\delta<1$, write $\mathcal I G=\alpha e+\beta T_1+\gamma N$ and $1+\beta+i\gamma=w e^{i\theta}$. Then $1-\delta\le w\le1+\delta$, $\cos\theta\ge\sqrt{1-\delta^2}$ and $|\sin\theta|\le\delta$. The radial derivative of the orthonormal frame $(e,T_1,N)$ has operator norm $|N_y|$ because its tangent-plane connection coefficient in the material $y$ direction vanishes. Consequently
+$$
+ |\theta_y|\le{\delta_1+\delta |N_y|\over 1-\delta}.                \tag{5}
+$$
+
+Suppose (3) gives $\|D_N\|\le BP$. Set $h=(1-\sqrt{1-\delta^2})B$ and
+$$
+ C=\begin{pmatrix}
+ h+|t|\delta/P &h+|\omega|/(2P)\\
+ h+|\omega|/(2P)&2\delta B+
+   (1+\delta)(\delta_1+\delta BP)/[P(1-\delta)]
+ \end{pmatrix}.
+$$
+The actual maximal absolute principal curvature of the angular primitive at this point is at most
+$$
+ \frac{B+\lambda_{\max}(C)}{(1-\delta)^2}.                          \tag{6}
+$$
+Indeed let $A$ have columns $P^{-1}N_u,P^{-1}N_y$ in the basis $(e,T_1)$. In the normalized coordinates $(u,y)$ the actual second form has entries $L=-\cos\theta\,A_{11}-(t/P)\sin\theta$, $M=-\cos\theta\,A_{12}$ and $Q=-\alpha\cos\theta\,A_{12}+w(\theta_y/P-A_{22})$. Their differences from the entries of $-\operatorname{sym} A$ are bounded in absolute value by the corresponding entries of $C$, using $P(A_{21}-A_{12})=\omega$ for the mixed component. The first form is bounded below by $(1-\delta)^2 I$ because its normalized differential differs by at most $\delta$ from the orthonormal frame. This proves (6) and gives a relative Gram error at most $2\delta+\delta^2$. Formula (6) allows large angular gradients supported on short arcs insofar as their true integral in $\delta_1$ stays small; the pointwise factors $|\omega|$ and $\|D_N\|$ still have to pass their own bounds. Across a finite set of material radial interfaces use the one-sided estimates and the clamped smoothing assumptions in the cited construction. Actual nonlocal normal balls on the completed sphere remain a separate condition.
+
+For choosing a free support in (1), on a monotone interval of $t$-length $\Delta$ take the probability weight uniform in $t$. Then the off-diagonal Gram entry is a unit phase times $\operatorname{sinc}(k a\Delta)$, giving smaller eigenvalue $1-|\operatorname{sinc}(k a\Delta)|$. This expression compares candidate supports before choosing smooth cutoffs; for a smooth weight the off-diagonal is exactly its normalized Fourier integral in $t$. A broad variation of $t$ or separated supports with compensating phases can reduce the low-frequency forcing cost. A region with $t_y=0$ supplies just one phase to the two endpoint conditions.
