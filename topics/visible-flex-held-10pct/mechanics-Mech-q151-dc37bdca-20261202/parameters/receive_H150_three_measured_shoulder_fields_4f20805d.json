@@ -1,0 +1,11 @@
+{
+  "producer": "c4fb4a19cfc98ee4a77fdade6e3f5ed69c724b00",
+  "run": 47341293163,
+  "job": 145069581403,
+  "artifact": 15846394019,
+  "ZIP_SHA256": "948e348e317e7ec0304017c69e2ccba1c3d304b3062af553a43fe5f7762ccd60",
+  "output": "results/runs/47341293163/extension-1-H010-H040-three-actual-wide-shoulder-fields-measured-interior-bands/output",
+  "summary_sha256": "9e07c99aa7a918d37f8fb2fd50676ad781e036bde5650d176d21a57354766c52",
+  "metric_sha256": "67cad2287aaad55d2ef8b605deb6500c831869d8d8c66aeae9b3b6dbd54602f4",
+  "source_sha256": "2a57536cb525c01f6e909e2938f78e7db53b7850c1af375a91b9fad7045afb61"
+}

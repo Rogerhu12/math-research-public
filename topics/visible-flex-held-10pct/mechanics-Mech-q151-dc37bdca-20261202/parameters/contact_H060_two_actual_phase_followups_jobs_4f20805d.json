@@ -1,0 +1,48 @@
+{
+  "jobs": [
+    {
+      "name": "contact-H060-soft-free-out270-true-phase-saved-G5-readback-spectrum",
+      "script": "contact_H060_one_measured_phase_history_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_soft_free_out270_actual_true_phase_continuation_4f20805d.json",
+        "--plan-sha256",
+        "e3b18200370694e9218a7ba9cd98491770e4fa2e6e855d8a2ebd03450cb5c08c",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H060-soft-sync-return90-true-phase-actual-G5-correct",
+      "script": "contact_H060_one_measured_phase_history_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_soft_sync_return90_actual_true_phase_continuation_4f20805d.json",
+        "--plan-sha256",
+        "6c23983d61a3877f78729d8c9931e554f0b8388d1f471378421b3fcd0389a4a6",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}

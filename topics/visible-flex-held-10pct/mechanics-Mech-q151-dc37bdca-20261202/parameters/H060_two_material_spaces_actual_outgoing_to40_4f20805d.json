@@ -1,0 +1,65 @@
+{
+  "schema": "paired-free-phase-source-documents-v1",
+  "canonical_manifest": {
+    "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/run.json",
+    "bytes": 44931,
+    "sha256": "a3de7b0c2c8925178da4f990561fe7ca7f45a65ac7a6a844de6ca4dcf51d2742"
+  },
+  "canonical_source": "dd571c4fe232c44d04f0d4fb7984c5e93b10a15f",
+  "canonical_output": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/",
+  "canonical_csv": "phase_history.csv",
+  "canonical_summary": "path_summary.json",
+  "canonical_figures": "phase_history_figures/figures.json",
+  "legacy_csv": {
+    "path": "results/runs/47168598134/extension-1-H060-actual-L2-return-135-to-zero-and-three-meetings/output/actual_phase_cycle_5deg.csv",
+    "bytes": 21308,
+    "sha256": "bcb077626093264e4fdc4dcbce3c75cb5e66ba268c360b6aa9c3369b794b7b00"
+  },
+  "legacy_joins": {
+    "path": "results/free_shell_H060_complete_5deg_actual_phase_cycle_received_4f20805d.json",
+    "bytes": 6123,
+    "sha256": "1f0582a3fa1f7222f3d8dbcd3221d62908c5a2e7dd284623e9956e14a1e81c65"
+  },
+  "legacy_points": [
+    {
+      "path": "results/runs/47133821200/extension-1-H060-L2-true-A-forward-phase-5-10-15/output/points/phase_forward_from_A_a5/source_result.json",
+      "bytes": 7222,
+      "sha256": "4fa5bf3ed17c50b99b0ebde5ac0b79d795ee11fd014640c4527629b1099df1f1"
+    },
+    {
+      "path": "results/runs/47133821200/extension-1-H060-L2-true-A-forward-phase-5-10-15/output/points/phase_forward_from_A_a10/source_result.json",
+      "bytes": 7533,
+      "sha256": "e1f1cf91724cdcdc108ba79f2d7936a178aea60989a28b7a7b237adc3f66d4b3"
+    },
+    {
+      "path": "results/runs/47133821200/extension-1-H060-L2-true-A-forward-phase-5-10-15/output/points/phase_forward_from_A_a15/source_result.json",
+      "bytes": 7509,
+      "sha256": "9d662e5ddb93c7bfb6cf183d6c7803d4e43be1154d4ae930e2e825912de9a214"
+    },
+    {
+      "path": "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/output/points/phase_forward_from_A_a20/source_result.json",
+      "bytes": 7457,
+      "sha256": "ffb3a3ccdd4a1bac93b18c82f1b08804bcc7584493bc91baeb168bab409f3c9b"
+    },
+    {
+      "path": "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/output/points/phase_forward_from_A_a25/source_result.json",
+      "bytes": 7516,
+      "sha256": "c5083fc86bd688dca3b3b131d9510460de5dd8f5e4460fc4ece479bb8f9faa58"
+    },
+    {
+      "path": "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/output/points/phase_forward_from_A_a30/source_result.json",
+      "bytes": 7500,
+      "sha256": "6bc6bec0d5c33680405a7fa944b9e0dc499b7730445921959a24cf3fc18db0ff"
+    },
+    {
+      "path": "results/runs/47106720222/extension-1-H060-L2-interiors-phase-source-bank-restored/output/points/phase_from30_increasing_a35/source_result.json",
+      "bytes": 7483,
+      "sha256": "906b690cafb597c906ec08fdec5d94b395864d838cd6d15592792fe7669e1abf"
+    },
+    {
+      "path": "results/runs/47106720222/extension-1-H060-L2-interiors-phase-source-bank-restored/output/points/phase_from30_increasing_a40/source_result.json",
+      "bytes": 7518,
+      "sha256": "41935b813290a51b7e58522298a714dc0dfef3e9f74663011aab71e8f05cd8b8"
+    }
+  ]
+}

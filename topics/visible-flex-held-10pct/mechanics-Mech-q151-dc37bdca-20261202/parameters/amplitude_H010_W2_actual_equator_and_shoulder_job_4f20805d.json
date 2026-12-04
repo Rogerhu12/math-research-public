@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-phase5-W1-to-W2-actual-equator-and-broad-shoulder",
+      "script": "amplitude_H010_W2_actual_equator_and_shoulder_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_W2_actual_equator_and_shoulder_4f20805d.json",
+        "--plan-sha",
+        "a38b805363d23c81905e6434198e97141e3bb68eb2bfc52a1033f52cde5e8ea2",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "72"
+      ]
+    }
+  ]
+}
