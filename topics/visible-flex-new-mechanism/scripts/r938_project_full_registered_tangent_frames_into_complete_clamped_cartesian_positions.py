@@ -107,6 +107,7 @@ def project_frame(current,frame,cfg,out,label,quadrature,angles):
     if np.max(abs(end))!=0:raise ValueError('Nonzero homogeneous complete end jet')
     obj=archive(out,label,knots=knots,coefficients=coeff,radial_degree=np.array(5),
         quadrature_y=y,quadrature_r=r,quadrature_weight=weight,source_y_modes=ay,source_u_modes=bu,
+        radial_stiffness=K0,radial_mass=M,
         metric_sha256=np.array(cfg['selected_state']['sha256']))
     return profile,dict(object=obj,elapsed_ns=time.perf_counter_ns()-start,radial_basis_functions=B.shape[1],
         quadrature_order=quadrature,angular_count=angles,radial_quadrature_points=len(y),integration_cells=len(all_y)-1,
