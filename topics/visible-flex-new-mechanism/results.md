@@ -1,5 +1,11 @@
 # 结果索引
 
+## 自由极盘、投影阈值与真实材料运动（2026-12-04 12:55 UTC）
+
+- [真肩两条对径弦的严格排除](results/R938-two-opposite-points-of-the-genuine-relieved-shoulder-exclude-the-short-free-polar-clock-throughout-its-height-window.md)与[长子午线的新实读](notes/2026-12-04-47335482004-the-old-pole-fails-a-single-rim-chord-and-a-longer-positive-clock-clears-both-registered-mirrors.md)区分了已排的 $L\approx1.268$ 和新选的 $L=1.48$。共同度量、曲率、支撑与法管的整盘误差统一见[平方距离标量的笛卡尔发展](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)。
+- [正极盘的投影通量与角场重建](results/R938-projecting-a-positive-polar-cap-gives-threshold-fluxes-for-its-registered-angular-velocity.md)给出所有超水平截的必要符号，并给出在同一真实位置上通过一般角流和法向位移控制全时间相对度量的充分条件。[两档原肩口的全部所选阈值](notes/2026-12-04-47335074949-the-projective-threshold-fluxes-of-the-ruled-rim-give-no-negative-proper-section-in-the-selected-directions.md)没有给出可分辨的负超额。
+- [小芯的整体高度支撑位置](notes/2026-12-04-47334747981-the-bracketed-continuous-small-support-completes-in-actual-height-with-controlled-curvature-and-an-unresolved-material-metric.md)和[宽环的两真口补偿](notes/2026-12-04-47334734161-the-two-supported-wide-rim-accelerations-and-the-first-spatial-boundary-energy-steps.md)、[不同支撑宽度与两正材料标](notes/2026-12-04-47336471235-the-resolved-wide-canal-and-two-positive-harmonic-material-coordinates.md)分别记录同一实际图的接缝、曲率、定点对与度量误差。
+
 ## 真厚闭球、固定标记和单硬边极盘（2026-12-04 12:13 UTC）
 
 - [短真肩及正规极帽给出完整厚闭族](results/R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md)。同一族已同时达到 $D<2.88$、全相位 $\operatorname{reach}>D/10$、材料位移 $>.3237D$ 及像集位移 $>0$。自由环上的共同度量误差及固定度量精化仍未实现，文末给出真实负曲率的必要预算。
