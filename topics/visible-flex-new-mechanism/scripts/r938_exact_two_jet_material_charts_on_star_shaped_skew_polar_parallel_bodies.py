@@ -50,7 +50,6 @@ class PolarMaterialChart:
         self.radius=BPoly.from_derivatives([0,w,end,.5],[[a,L,0,0],[a+L*w,L,0,0],[peak,0,0,0],[peak,0,0,0]])
         # The seven-degree Bernstein controls are monotone on the only transition interval.
         if 3*L*(end-w)/7>peak-(a+L*w):raise ValueError('Chart radial profile lacks its proved monotonicity')
-        if core_module.field if hasattr(core_module,'field') else False:pass
         f0=self.body.field(self.O[None],0)[0]
         if f0>=0:raise ValueError('The declared ray origin is outside the core')
         self.origin_field=float(f0)
