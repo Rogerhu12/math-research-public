@@ -1,0 +1,48 @@
+{
+  "schema": "q151-h080-compliant-sync-seven-held-fields-on-actual-geometry",
+  "original_selection": "results/contact_H080_compliant_sync_six_held_native_fields_4f20805d.json",
+  "selection_sha256": "8d54273dbebb23e93ea843c45cf582532cd49a90a6d16de46b0109f737ebb15d",
+  "source_result": {
+    "run": "47200813531",
+    "case": "contact-H080-compliant-sync-actual45-source-and-two-releases",
+    "source_sha": "6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855",
+    "receipt_path": "results/runs/47200813531/extension-1-contact-H080-compliant-sync-actual45-source-and-two-releases/run.json",
+    "receipt_sha256": "956cc67f9c3427c24b34d238fc18b81443187517bc7003bd2480ef550982b147",
+    "zip_bytes": 9333496,
+    "zip_sha256": "3b31c31e89dd5e0e8441f19f0cbebb86a31901b140a96aff20ff850f400bbd49",
+    "artifact_id": 15781570547,
+    "producer_solver_step": "success",
+    "summary_sha256": "47c7347bd8fb10b2beab51a655e98b2f10a6188d3c80141a0b97cde5396d46ff",
+    "branch_sha256": "9c040cdbbc5e7419674b16d8ec7784bcf90c20bc5f5fd44190a248b5c66dcfa8",
+    "pointer_sha256": "ed2711ded6aff001dfb3cb7f9b39ee04b4fa42cf822d384da23d28dc0aa3938c",
+    "prior_plan_sha256": "e575fdc9b528585e19ffa42ffdb0cc749717c4079348e2db294d63ca15667e21",
+    "endpoint_sha256": "c1ec0cac1ce4131a20db6726220b83a96bb63db9bbed85e141fc52cb137d317f",
+    "x_sha256": "be2fa01d51a7a6a19e99d897304206b8db299d856d157e246f2130f8f96fff2f",
+    "d_sha256": "5ab35d106548aa6809145df6ceb238efb8c7af97e3d242d80ea0d014ed6a2a67",
+    "spectrum_sha256": "0c16c1bd5dc00c43946f9d77649d8aee71dc48825ee33bacc9b6d410d76585e2"
+  },
+  "prior_driver_sha256": "9fa46443a6079be417040a5bc8d112b364a6a8aefbc54a96816dca05fd90ca7f",
+  "implementations": {
+    "contact_actual_family_virtual_work_4f20805d.py": "ff30f6c9c7c009c7d993a8d052563c2884dd4e4ca8f790ec9375f7e482e78ad4",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_H080_sync_held_phase_archive_4f20805d.py": "8da9b1357b9f52a17044480d4ecda1dc59b97cfa160baba70aadd1e32e7e5f9c",
+    "contact_H080_sync_missing_phase_work_4f20805d.py": "96e921e9b113feae5d8c87963364d432ea994014532b05c8d30487b7c80f4819",
+    "contact_H080_sync_seven_held_fields_material_phases_4f20805d.py": "f49af0bc3e1923be66d8e5f5facb6b29553cb39c7c8fbff5c34ae6e716979b4d",
+    "contact_multiple_source_tiles_4f20805d.py": "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd",
+    "contact_source_path_inputs_4f20805d.py": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7"
+  },
+  "targets": [
+    "native-18",
+    "source-45"
+  ],
+  "scope": "Five native and one corrected held field retain their full 627 signed shell derivatives. All seven use their original x and both physical actuator displacements. Only the lower moment peak at native i94 needs the complete source adjoint. The corrected held 45-degree endpoint is distinct from its native starting state at i9 and from both released states. Source controls are the upper six mean pose rows and lower mean yaw. Extra phase work is measured on all seven fields. The full 634-coordinate stationary corrections and stability checks concern only the 90-degree force peak and actual pre-release state at 45 degrees."
+}
