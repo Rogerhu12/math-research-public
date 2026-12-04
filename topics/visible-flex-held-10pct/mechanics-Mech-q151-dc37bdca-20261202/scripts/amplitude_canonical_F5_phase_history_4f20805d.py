@@ -114,8 +114,15 @@ def prepared_model(a, plan, docs, tmp):
     rules = [radial.RadialRule(old._geom, *r) for r in radial.RULES]
     first.verify_source_identity(model, rules, geometry_docs, chart)
     source = docs['source.json']
-    require(source['fixed_dictionary_chart'] == chart_proof and source['physical_rules'] == [r.meta for r in rules],
-            'Different actual source rules or phase chart')
+    signed_chart = source['fixed_dictionary_chart']
+    stable_keys = ('identified', 'old_dimension', 'new_dimension', 'added_columns', 'representation_rank',
+                   'chart_sha256', 'physical_basis_independent_of_thickness',
+                   'canonical_physical_columns_retained', 'legacy_physical_columns_retained',
+                   'canonical_F15_labels_are_direct_material_F')
+    require(all(signed_chart[key] == chart_proof[key] for key in stable_keys) and
+            source['physical_rules'] == [r.meta for r in rules], 'Different actual source rules or phase chart')
+    # build() checked the original rank, inverse and retained-row gates. Its
+    # freshly rounded Gram diagnostics are observations, not a new task identity.
     numeric, outline = pilot.previous.axes(old0, basis, rules)
     hs = sorted(case['h_mm'] for case in anchor['cases'])
     cm, cb, _ = pilot.inputs.saved_metric(a, original, original['original_anchor_plan_sha256'], old0,
@@ -162,7 +169,7 @@ def prepared_model(a, plan, docs, tmp):
     del cm_new, cb_new
     opts = SimpleNamespace(stationarity=radial.GATE, maxiter=0)
     solver, lower_solver = radial.PathSolver(model, opts), radial.PathSolver(retained, opts)
-    return model, solver, lower_solver, rules, chart_proof, geometry_proof
+    return model, solver, lower_solver, rules, signed_chart, geometry_proof, chart_proof
 
 
 def restore(a, contract, tmp):
@@ -235,7 +242,7 @@ def work(a, p, tmp):
     degrees = schedule(step)
     require(p['degrees'] == degrees, 'Changed loading and unloading order')
     plan, docs, initial_point, first_x, proof = incoming(a, p, tmp)
-    model, solver, lower_solver, rules, chart, geometry_proof = prepared_model(a, plan, docs, tmp)
+    model, solver, lower_solver, rules, chart, geometry_proof, replay = prepared_model(a, plan, docs, tmp)
     require(initial_point['material_ring_q'] == model.grid.q[model.rings].tolist() and
             initial_point['C0_mm'] == model.natural_C, 'Different physical amplitude definition')
     contract = nested.signature(dict(plan=a.plan_sha, entry=radial.sha(Path(__file__)), operators=p['operators'],
@@ -245,7 +252,8 @@ def work(a, p, tmp):
     radial.save(a.out / 'source.json', dict(contract=contract, parameter_sha256=a.plan_sha,
         operators=p['operators'], first_point=p['first_point'], first_point_restoration=proof,
         geometry_producer=plan['qualified_geometry'], geometry_restoration=geometry_proof,
-        fixed_dictionary_chart=chart, n_coeff=model.size, size='H150', scale=1., h_mm=.6,
+        fixed_dictionary_chart=chart, dictionary_replay_diagnostics=replay,
+        n_coeff=model.size, size='H150', scale=1., h_mm=.6,
         degrees=degrees, physical_rules=[r.meta for r in rules], native_whitening_reused_only_for_same_h=True,
         accepted_natural_tensors_recomputed=0, accepted_natural_eigendecompositions_recomputed=0,
         accepted_geometry_audits_repeated=0, fine_history_has_own_actual_parents=step == 2.5))
@@ -285,6 +293,15 @@ def work(a, p, tmp):
                                       radial.sha(destination)))
                 parent_x = x
                 continue
+            terminal = point['G3_status'] in (
+                'G3_line_search_stalled', 'G3_physical_check_failed', 'G3_assessed')
+            if terminal:
+                point_record(a, destination, contract)
+                save_summary(a, contract, rows, degrees, dict(status='unchanged_physical_stop_preserved',
+                    index=index, document=str(destination.relative_to(a.out)),
+                    document_sha256=radial.sha(destination), G3_status=point['G3_status'],
+                    same_state_source_checks_repeated=0))
+                return
             # A resumed iterate may supersede the old unresolved point's array.
             # Its signed result remains in the previous artifact, not as a stale new result.
             destination.unlink()
