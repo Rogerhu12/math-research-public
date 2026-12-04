@@ -253,3 +253,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 2026-12-04 19:17 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增仓库外路径 .github/workflows/visible-r938-tilted-carrier-lens-continuation-20261204.yml；从474019已存末控和完整场恢复，精确插结后只求新全空间透镜/全点源两序球/实际直径约束，不重旧两段；所有新空间数组和网格只存工件。
 
 2026-12-04 19:20 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47406686842/job145299019471在下载旧工件的302后收到401，0科学评估、0旧场重算；修复同一workflow的跨主机重定向头，仅GitHub API请求带认证，签名下载不带认证，保留每次恢复回执并退避重试。修复后继续唯一未付新空间计算。
+
+## 长前支斜盘的全部空间短路
+
+注册 `.github/workflows/visible-r938-skew-caps-long-horizontal-front-20261204.yml`、配置 `computations/construct-the-long-front-of-a-thick-skew-circular-sphere-20261204.json`。首次做三张新的长前支真实完整闭面：斜硬盘原位、两弯楔刀后为真实水平段/凸圆头；前端及双侧翼宽可变。每张独立两网、前轮廓700/1880段和跨硬件40²/64²对，按必要reach积分短弦路径的全半转检验；持出曲率/球/全体方向宽和末位真实六导接口另存。不重复474063三短前支。
