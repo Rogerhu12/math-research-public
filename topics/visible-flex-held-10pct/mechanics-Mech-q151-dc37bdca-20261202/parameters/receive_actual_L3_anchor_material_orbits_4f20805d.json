@@ -1,0 +1,38 @@
+{
+  "groups": [
+    {
+      "size": "D150",
+      "count": 3,
+      "run_id": 47289328048,
+      "case": "D150-3-actual-L3-anchors-source-G5-128-to-256",
+      "job_id": 144893728493,
+      "artifact_id": 15819283800,
+      "zip_sha256": "57659621931d4932dee008d1b7711aaa7b715ad86946d223b622128df0949b60",
+      "zip_bytes": 90993,
+      "source_revision": "38d7711485f948b7836353b7e193af361e4132a4",
+      "entry_sha256": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+      "manifest_sha256": "924119d91dc20067857d9effb5d6cbb82c5fd151017fbc0ab3b05a98a899a4da",
+      "outputs": {
+        "angular_anchors.json": "bb213cc90bff60bdce0a569a5489b17d1919a50a6f95470ef538095093b06fa4",
+        "angular_observables.csv": "5355d965cb20aceca8f8a101c0e79134873b78d0b5e64bf34ee52671f6e66539"
+      }
+    },
+    {
+      "size": "H150",
+      "count": 12,
+      "run_id": 47289328048,
+      "case": "H150-12-actual-L3-anchors-source-G5-128-to-256",
+      "job_id": 144893728458,
+      "artifact_id": 15818857007,
+      "zip_sha256": "72b0711c4634991876b6f70ecf5aafcbbc0935d77a795a4c0ab0e2219f50ef93",
+      "zip_bytes": 14270673,
+      "source_revision": "38d7711485f948b7836353b7e193af361e4132a4",
+      "entry_sha256": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+      "manifest_sha256": "534f37c57fafc50ae6f71d9e5a1977ed9c4b22e03cf69ab5b2c60dc9d153bb18",
+      "outputs": {
+        "angular_anchors.json": "5a1c6788dac62eaac921d1743e9936a5d0397a39ad6d9ce6a8fdf7eac12d6a37",
+        "angular_observables.csv": "4b8979e8bcc55a1916440dc6c7d7772d1c8adc1b13689b64666862adfd12d783"
+      }
+    }
+  ]
+}

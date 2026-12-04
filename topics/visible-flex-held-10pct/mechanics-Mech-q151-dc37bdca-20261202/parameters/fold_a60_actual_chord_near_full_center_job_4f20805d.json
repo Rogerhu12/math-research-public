@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5",
+      "script": "fold_a60_actual_material_chord_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a60_actual_chord_near_full_center_4f20805d.json",
+        "--plan-sha",
+        "86a6d848ce121e8159dff38cf6ca968a752adb97a0a806c27901a3c21eba9ef0",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}

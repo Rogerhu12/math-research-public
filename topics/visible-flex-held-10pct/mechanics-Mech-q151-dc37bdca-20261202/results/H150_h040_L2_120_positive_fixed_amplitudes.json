@@ -1,0 +1,116 @@
+{
+  "body": "H150",
+  "h_mm": 0.4,
+  "C0_mm": 8.977422205948898,
+  "full_counts": 120,
+  "positive_amplitude_controls": 120,
+  "terminal_controls_measured": 0,
+  "original_material_grid": [
+    48,
+    128
+  ],
+  "displacement_space": "L2 K57 meridian, M5, F15",
+  "source_rule": "G5/128",
+  "source_plan_sha256": "4b0b1a09f7d3759bc18aad23eaa764cbe9e29c0f94b612e3985ea4c99ab537ce",
+  "csv_sha256": "1d3c88c6accb250879eac4248af4d1bd6b07df4d13f0d9c99d368b7baf7d2809",
+  "by_angle": {
+    "0": {
+      "represented_controls": 24,
+      "highest_sample_index": 23,
+      "highest_sampled_energy_J": 0.0123284176221677,
+      "maximum_sampled_increase_above_full_J": 0.0123284176221677,
+      "lowest_sample_index": 0,
+      "lowest_sampled_energy_J": 0.0,
+      "internal_sampled_turns": [],
+      "sampled_reaction_sign_brackets": [],
+      "sampled_peak_minus_neighboring_sampled_minimum_J": [],
+      "classified_interior_saddle_barrier_J": null,
+      "terminal_connected_to_reference_zero": null
+    },
+    "30": {
+      "represented_controls": 24,
+      "highest_sample_index": 0,
+      "highest_sampled_energy_J": 0.014491056490721806,
+      "maximum_sampled_increase_above_full_J": 0.0,
+      "lowest_sample_index": 12,
+      "lowest_sampled_energy_J": 0.010353967223461703,
+      "internal_sampled_turns": [
+        {
+          "i": 12,
+          "C_over_C0": 0.5,
+          "U_J": 0.010353967223461703,
+          "kind": "sampled_minimum"
+        }
+      ],
+      "sampled_reaction_sign_brackets": [
+        {
+          "indices": [
+            12,
+            13
+          ],
+          "C_over_C0": [
+            0.5,
+            0.45833333333333337
+          ],
+          "signed_radial_forces_N": [
+            0.04967868345967566,
+            -0.07632390009712489
+          ]
+        }
+      ],
+      "sampled_peak_minus_neighboring_sampled_minimum_J": [],
+      "classified_interior_saddle_barrier_J": null,
+      "terminal_connected_to_reference_zero": null
+    },
+    "45": {
+      "represented_controls": 24,
+      "highest_sample_index": 0,
+      "highest_sampled_energy_J": 0.02670610082699943,
+      "maximum_sampled_increase_above_full_J": 0.0,
+      "lowest_sample_index": 23,
+      "lowest_sampled_energy_J": 0.01332232309174161,
+      "internal_sampled_turns": [],
+      "sampled_reaction_sign_brackets": [],
+      "sampled_peak_minus_neighboring_sampled_minimum_J": [],
+      "classified_interior_saddle_barrier_J": null,
+      "terminal_connected_to_reference_zero": null
+    },
+    "60": {
+      "represented_controls": 24,
+      "highest_sample_index": 0,
+      "highest_sampled_energy_J": 0.03757449419429523,
+      "maximum_sampled_increase_above_full_J": 0.0,
+      "lowest_sample_index": 23,
+      "lowest_sampled_energy_J": 0.013815336679252775,
+      "internal_sampled_turns": [],
+      "sampled_reaction_sign_brackets": [],
+      "sampled_peak_minus_neighboring_sampled_minimum_J": [],
+      "classified_interior_saddle_barrier_J": null,
+      "terminal_connected_to_reference_zero": null
+    },
+    "90": {
+      "represented_controls": 24,
+      "highest_sample_index": 0,
+      "highest_sampled_energy_J": 0.047501742046739924,
+      "maximum_sampled_increase_above_full_J": 0.0,
+      "lowest_sample_index": 23,
+      "lowest_sampled_energy_J": 0.0143057915976375,
+      "internal_sampled_turns": [],
+      "sampled_reaction_sign_brackets": [],
+      "sampled_peak_minus_neighboring_sampled_minimum_J": [],
+      "classified_interior_saddle_barrier_J": null,
+      "terminal_connected_to_reference_zero": null
+    }
+  },
+  "separate_reference_zero_J": 0.013301061367876238,
+  "separate_reference_zero_Um_J": 0.0003118656296414325,
+  "separate_reference_zero_Ub_J": 0.012989195738234805,
+  "separate_reference_zero_x_sha256": "a987c7ef1b256a40d9c37256f62e833ff72c034cc9bba569604d90ac5615222c",
+  "free_30_low_well_to_separate_signed_zero_rise_J": 0.0029507234459768238,
+  "low_well_C_mm": 4.342356755829515,
+  "low_well_x_sha256": "6dcd14094c1265786e000fc86bb992095d366494cb628e940bcb4007bdeaeca5",
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "accepted_character_of_interior_turns": false,
+  "adjacent_displacement_space_closed_for_full_table": false
+}

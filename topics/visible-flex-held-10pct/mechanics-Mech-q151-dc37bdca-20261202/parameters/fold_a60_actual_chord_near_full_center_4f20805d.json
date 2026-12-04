@@ -1,0 +1,22 @@
+{
+  "fixed_section_request": [
+    "parameters/fold_a60_actual_M9_single_chord_fixed_section_4f20805d.json",
+    "85335e2b7d348679cfaf81bb078a9b549e37f01c3c556b9bf8f60bb4aae9d9e2"
+  ],
+  "actual_section_receipt": [
+    "results/a60_M9_actual_material_chord_received_4f20805d.json",
+    "ef182f3eb65bf4590c98be8944ff77ec4d95905c5a5b1e345b5b5d201500ea8d"
+  ],
+  "operators": {
+    "scripts/fold_source_center_4f20805d.py": "b01497553dac953e8d110e79e8a05e7f36099dc0ab5de1224d32d122743a9c4d",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/fold_source_derivatives_4f20805d.py": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a",
+    "scripts/fold_source_inner_relax_4f20805d.py": "8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076",
+    "scripts/fold_K65_source_M5_to_M7_center_4f20805d.py": "d3d74a2e2571cfe147ab89199ba163741ea2aa07bf315f0539217e718d4106bd",
+    "scripts/fold_original48_M7_to_M9_deformed_border_4f20805d.py": "86c44e557ae1cd08ca20b46f7a0605d73bb5a6f75ac14fdc3d11091cc31b413a",
+    "scripts/fold_a60_actual_M9_one_phase_section_4f20805d.py": "c3d20c0b835df8f5b9cd2dc3d1139c69220a0fc2ad9dcddf28cdb27ba637927e"
+  },
+  "scope": "60 degrees, original 48x128 material control, K65/M9 and one chord; center only, original G3 and blind G5"
+}

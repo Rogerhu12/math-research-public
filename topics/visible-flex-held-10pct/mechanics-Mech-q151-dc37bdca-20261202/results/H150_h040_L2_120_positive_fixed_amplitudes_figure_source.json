@@ -1,0 +1,13 @@
+{
+  "points": 120,
+  "positive_amplitude_controls": 120,
+  "terminal_controls_measured": 0,
+  "table_sha256": "1d3c88c6accb250879eac4248af4d1bd6b07df4d13f0d9c99d368b7baf7d2809",
+  "summary_sha256": "ec6fc4b8f2d8411646dc1a2eadf85b8fb32ba59bcc2c9155df80e7c09c369c6c",
+  "renderer_sha256": "ed50e78837b5bb29ec553cf36ee2dce7383b86e1fbc10cbfd4198f1db4ccf70f",
+  "figure_sha256": "1ca32accbb4e44d1cc3ad720599f1eb8bed3965ae9ffd0effc192571a8e18820",
+  "figure_bytes": 201887,
+  "physical_solves": 0,
+  "source_integrations": 0,
+  "independent_branches_joined_by_plot": false
+}
