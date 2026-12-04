@@ -3,13 +3,13 @@
   "sources": [
     {
       "path": "scripts/r938_test_only_the_invariant_wide_mirror_curves_and_registered_hard_sets_before_changing_a_free_surface.py",
-      "blob": "94d19cf5a40a1725c2472acc1bdf5b9a18db2e9f",
-      "sha256": "2e03f344a096037909d914ffdf23a3b4343f3431c4881f1d864d742232a664f1"
+      "blob": "393fc537816185db3e7ad7515971662f2a717ab5",
+      "sha256": "d855f0eca60c28caeedb3352a4fc080881e5db970f2a072766318061c7095b75"
     },
     {
       "path": "scripts/r938_enclose_free_latitude_turn_losses_and_signed_normal_ball_witnesses_on_the_fixed_wide_mirror_arcs.py",
-      "blob": "17876af1f4ea68896b54f5178eaca1878dfc67bc",
-      "sha256": "11293ab9067cd4fd769347055bd2cb2a5d824374c5e099b25bda821a896b013b"
+      "blob": "6d8d4dc0a1c4e4dd238de8b5e245199e886b732b",
+      "sha256": "b53349167d99d47fc2827700a61d6d717f172bdba1a8ffe66b39a6728287103d"
     },
     {
       "path": "scripts/r938_lock_the_two_returned_wide_mirrors_and_enforce_every_signed_radius_and_quarter_chord_constraint.py",
