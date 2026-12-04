@@ -558,6 +558,14 @@ export Q151_OUT=/tmp/q151-mechanics-output
 python scripts/recover_inputs.py --cache "$Q151_CACHE" --archived-basis
 ```
 
+当前主分支把部分已完成的旧循环及优化器诊断作了无损压缩。读取这些历史路径前，在本工程目录运行：
+
+```sh
+python scripts/restore_completed_optimizer_diagnostics_4f20805d.py
+```
+
+恢复入口按索引校验原字节和SHA-256，再还原原路径；已存在的同路径文件也须一致。详见[已完成输出的无损恢复说明](notes/completed_optimizer_diagnostics_4f20805d.md)。工作流在数值计算前执行同一入口。检出归档以前的冻结源码时，原文件已在该历史提交内，不需要这一步。恢复出的文件只是原始计算记录，不能当作重新求解或新增收敛核对。
+
 原始 ZIP 下载凭证只从命令行/环境或 Actions secret 传入，不能写入脚本、参数或回执。使用对应运行 `run.json` 的 `source_sha` 检出源码；活动参数只是下一批指针，不能据此重建历史运行。冻结批次为 `parameters/extension_jobs_4f20805d_{initial,second,third,smoke,fourth}.json`，工作流的字节副本在 `workflows/mechanics-q151-extension-4f20805d.yml`。该新工作流仍在执行，与第9节已归档关闭的旧25份工作流分开。
 
 ### 11.2 手持完整循环与独立读回
