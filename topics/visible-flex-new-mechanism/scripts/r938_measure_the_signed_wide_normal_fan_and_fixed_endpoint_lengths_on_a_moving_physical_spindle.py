@@ -32,21 +32,32 @@ class Physical(Table):
     def fan(self,n,steps,phase,distances):
         u=(np.arange(n)+phase)*2*np.pi/n;s0,err=self.launch(u)
         y=np.column_stack((s0[:,1],s0[:,3]/s0[:,2],np.zeros(n),s0[:,4],s0[:,5]))
-        hist=[y.copy()]
+        hist=[y.copy()];reached=np.ones(n,bool);stop_x=np.ones(n)
         splits=np.unique(np.r_[np.linspace(0,1,steps+1),self.world.B.knots,self.world.family.knots,self.world.end_width,1-self.world.end_width])
         for x,b in zip(splits[:-1],splits[1:]):
             dt=b-x;mid=(b+x)/2
-            a1=self.rhs_x(x,y);a2=self.rhs_x(mid,y+dt*a1/2);a3=self.rhs_x(mid,y+dt*a2/2);a4=self.rhs_x(b,y+dt*a3)
-            y+=dt*(a1+2*a2+2*a3+a4)/6;hist.append(y.copy())
+            def safe(z,state):
+                ok=reached&np.all(np.isfinite(state),axis=1)&(abs(state[:,1])<16)
+                out=np.zeros_like(state)
+                if np.any(ok):out[ok]=self.rhs_x(z,state[ok])
+                return out,ok
+            a1,m1=safe(x,y);a2,m2=safe(mid,y+dt*a1/2);a3,m3=safe(mid,y+dt*a2/2);a4,m4=safe(b,y+dt*a3)
+            nxt=y+dt*(a1+2*a2+2*a3+a4)/6
+            good=m1&m2&m3&m4&np.all(np.isfinite(nxt),axis=1)&(abs(nxt[:,1])<16)
+            stop_x[reached&~good]=x;reached=good
+            y[good]=nxt[good];hist.append(y.copy())
         hist=np.array(hist);dist=np.asarray(distances);jj=np.stack([np.interp(dist,hist[:,i,2],hist[:,i,3]) for i in range(n)],axis=1)
-        if min(y[:,2])<max(dist):raise ValueError('An equal arc station exceeds the first arrival of a normal ray')
+        if not np.any(reached):raise ValueError('No through ray in this monotone-height chart')
+        observed=dist[:,None]<=y[None,:,2]
         q,z=self.world.Q.material(u);de=np.angle(np.exp(1j*(y[:,0]-q[0,0])))
         f=self.single(1.,y[:,0]);V=f[1]+y[:,1,None]*f[2];inc=dot(V,f[2])/length(V)/length(f[2]);L=y[:,2]
-        centered=jj-jj.mean(axis=1)[:,None];res=np.r_[centered.ravel(),.65*de,.55*inc,2.3*(L-L.mean())]
-        report=dict(focal=int(sum(np.any(hist[:,:,3]<=0,axis=0))),rays=n,arrival_lengths=[float(min(L)),float(max(L))],angular=float(max(abs(de))),incidence=float(max(abs(inc))),
-                    minimum_signed_jacobi=float(np.min(hist[:,:,3])),equal_arcs=[dict(arc=float(t),minimum=float(min(v)),maximum=float(max(v))) for t,v in zip(dist,jj)],
+        mean=np.sum(jj*observed,axis=1)/np.maximum(1,observed.sum(axis=1))
+        centered=np.where(observed,jj-mean[:,None],0.)
+        res=np.r_[centered.ravel(),.65*de*reached,.55*inc*reached,2.3*(L-L[reached].mean())*reached,np.where(reached,0.,.35+1.-stop_x)]
+        report=dict(focal=int(sum(np.any(hist[:,:,3]<=0,axis=0))),rays=n,height_guard_stops=int(sum(~reached)),arrival_lengths=[float(min(L[reached])),float(max(L[reached]))],angular=float(max(abs(de[reached]))),incidence=float(max(abs(inc[reached]))),
+                    minimum_signed_jacobi=float(np.min(hist[:,:,3])),equal_arcs=[dict(arc=float(t),observed=int(sum(keep)),minimum=float(min(v[keep])) if any(keep) else None,maximum=float(max(v[keep])) if any(keep) else None) for t,v,keep in zip(dist,jj,observed)],
                     rms=float(np.sqrt(np.mean(res**2))),maximum=float(max(abs(res))),start_hard_tangent_discrepancy=err)
-        return report,res,dict(u=u,x=splits,state=hist)
+        return report,res,dict(u=u,x=splits,state=hist,through=reached,stop_at_x=stop_x)
     
 class Paths:
     def __init__(self,world,opt):
