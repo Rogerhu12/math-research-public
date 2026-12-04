@@ -1,0 +1,121 @@
+name: Correct the independent quarter-frame peak and enclose both complete physical axes
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-refine-the-first-new-polar-meridian-radius-at-its-independent-peak-and-certify-the-full-axes-20261204.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261204-repair-the-held-quarter-frame-peak-on-the-first-new-polar-disk-and-exactly-correct-its-two-meridian-moments.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261204-repair-the-held-quarter-frame-peak-on-the-first-new-polar-disk-and-exactly-correct-its-two-meridian-moments.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_correct_the_active_quarter_frame_and_curvature_peaks_of_the_first_new_closed_polar_mirror_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_both_mirror_headings_and_the_full_polar_disk_scale_under_world_normal_ball_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_and_test_one_signed_meridian_radius_for_both_new_larger_waist_mirrors_and_their_quarter_frames.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_two_polar_radius_moments_in_exact_arithmetic_and_bound_both_entire_meridian_second_forms.py
+            /topics/visible-flex-new-mechanism/computations/20261204-repair-the-held-quarter-frame-peak-on-the-first-new-polar-disk-and-exactly-correct-its-two-meridian-moments.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Recover the two new full registered curve definitions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15872427816/zip" > "$RUNNER_TEMP/larger-shoulder.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          temp=Path(os.environ['RUNNER_TEMP'])
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          inp=cfg['input_archive'];op=cfg['operator'];a=temp/'larger-shoulder.zip'
+          assert a.stat().st_size==inp['bytes']
+          with a.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==inp['sha256']
+          folder=temp/'registered';folder.mkdir()
+          with zipfile.ZipFile(a) as z:
+              abi={Path(n).name:n for n in z.namelist()}
+              for k in op['objects']:
+                  raw=z.read(abi[k['name']]);assert len(raw)==k['bytes'] and hashlib.sha256(raw).hexdigest()==k['sha256']
+                  (folder/k['name']).write_bytes(raw)
+          PY
+      - name: Recover the already computed first common signed radius
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for retry_delay in 1 3 8 16 24; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15876030074/zip" > "$RUNNER_TEMP/saved-radius.zip"; then break; fi
+            sleep "$retry_delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          temp=Path(os.environ['RUNNER_TEMP'])
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          inp=cfg['radius_archive'];op=cfg['operator'];a=temp/'saved-radius.zip'
+          assert a.stat().st_size==inp['bytes']
+          with a.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==inp['sha256']
+          folder=temp/'registered';folder.mkdir(exist_ok=True)
+          with zipfile.ZipFile(a) as z:
+              abi={Path(n).name:n for n in z.namelist()}
+              for k in [op['radius_object']]:
+                  raw=z.read(abi[k['name']]);assert len(raw)==k['bytes'] and hashlib.sha256(raw).hexdigest()==k['sha256']
+                  (folder/k['name']).write_bytes(raw)
+          PY
+      - name: Correct the actual missed latitude peak and solve both polar endpoint moments on every span
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='241fbeac6054a5055147d8a87aeb6875c281c941'
+          for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              src=(root/k).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
+              compile(src,k,'exec')
+          script=root/c['source_script'];tmp=Path(os.environ['RUNNER_TEMP']);out=Path('result');out.mkdir()
+          sys.argv=[str(script),str(cfg),str(tmp/'registered'),str(out)]
+          sys.path.insert(0,str(script.parent));t=time.perf_counter_ns()
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),source_sha256=hashlib.sha256(script.read_bytes()).hexdigest())
+          try:
+              runpy.run_path(str(script),run_name='__main__');rec['status']='complete'
+          except BaseException as e:
+              rec.update(status='partial',error=repr(e));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-t
+              f=out/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();rec.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest(),contained_science_ns=json.loads(data)['inner_ns'])
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('REFINED_POLAR_RADIUS_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: refined-physical-polar-radius-and-two-complete-curvature-enclosures-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
