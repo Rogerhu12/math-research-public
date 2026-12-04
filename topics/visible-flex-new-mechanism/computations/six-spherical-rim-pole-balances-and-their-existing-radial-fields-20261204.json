@@ -1,0 +1,14 @@
+{
+  "source_script": "scripts/r938_check_the_spherical_pole_balance_on_six_registered_receiving_rims.py",
+  "source_git_blob": "4c888065ea5374442fbc1d7c375e4944348bfb21",
+  "parent_run": 47247548448,
+  "parent_artifact": 15795205925,
+  "parent_zip_bytes": 3099300,
+  "parent_zip_sha256": "e7e7eb5de03a5ced8eb47d028afa9dc58d5dc5923134c47f7196ffb6f90d854c",
+  "parent_summary_sha256": "9daa8b59bcdea30eda60f4a21873c45a201c8f55fad75b0a9214b85046be5382",
+  "precision_bits": 160,
+  "sample_angles": 2048,
+  "approximation_degree": 60,
+  "feedback_angles": 1024,
+  "feedback_degree": 70
+}
