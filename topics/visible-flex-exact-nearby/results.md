@@ -109,3 +109,5 @@
 - [R393. 单圈真实正帽图与一条完整混合行闭合](results/R393-one-circle-positive-cap-chart-and-physical-mixed-row-closure.md)：明确γ使真根|Btanγ/C|<10/11；R371真过半帽图全曲率统一有界，若其全B一致趋真负根，则轴退化及两个低行由实际quarter period自动消除，R373给完整C²接合。V已由R394付，B趋零的真实帽序列仍待构造。
 
 - [R394. 全负非线性相对熵付实际根的完整quarter预算](results/R394-negative-relative-entropy-controls-the-original-quarter-turn.md)：两固定真实输入的E与均值守恒/不等式在同格整数传播，整角V分别<1.171240/1.171064<acos(1/3)，允许(l,h)点态.035插值扰动；同时核真腰方差及根u、uθ。非有限角采样，未提供正帽全B归零。
+
+- [R395. 同一冻结有限腰的真球极正帽与全部最终预算](results/R395-spherical-pole-positive-cap-with-complete-finite-budget.md)：明示C∞正K径向profile和A能量IVT给真光滑球极、L<1.6856及cofactor<53.69。若R393完整B收敛，则实际帽shape<7.33，插h=.650/α=.880后D≤4.182、held>.21061、H>.838529、reach≥.13及独立四标记全部付；仅这条真实整函数存在条件未证。BigInt全部ODE/极点/焦距/支撑检查已独立Node通过。
