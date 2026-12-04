@@ -1,0 +1,51 @@
+{
+  "actual_source": {
+    "run": "47304670579",
+    "case": "contact-H060-11-actual-G5-fields-12-new-material-phases-and-3-force-histories",
+    "source_sha": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+    "job_id": 144944597261,
+    "receipt_path": "results/runs/47304670579/extension-1-contact-H060-11-actual-G5-fields-12-new-material-phases-and-3-force-histories/run.json",
+    "receipt_sha256": "690b8f4f46a7e6418aa57f71a7698fd67d489f7485b0ede30b4662882ec7c5e6",
+    "artifact_id": 15847583692,
+    "zip_sha256": "bc8055650f588f11b1546836994860190de6b1be319fe8f7110c67b5e0111e42",
+    "zip_bytes": 9403406,
+    "producer_solver_step": "failure",
+    "producer_sha256": "601640a1cdc619f13f440346c27b9087887d010d2127fa1cc9fd06694bf24477",
+    "original_plan_sha256": "08d8e9c9a5c00f09fe354a4ca54e86ea974cf0d782cfd06866cb802b1616c5f4",
+    "summary_sha256": "8c470fa3c532bea1127765a1f6811e4a4c0681f95abae3d2f8505cdcfb1f25a1",
+    "frame_sha256": "de5dd1f3099d6167d3aa7dba78d9db8d137dc5839f6a38d569573d7acfdb7790",
+    "bank_sha256": "88ada5af00b6509873b9fc64826be41b006eb64e558c9e33bcf8c24a214b2cf9",
+    "same_state_sha256": "3b828eed1ccc8f6e97f574971aa7be5e6d49b0948dcbde3415c0ea4ad0ee200f",
+    "pointer_sha256": "465295c1fc9ae6d2d414f5f61fbc3079d70e374ac195c0402ddd2dd4e03e3629",
+    "endpoint_sha256": "1cc6edc3b3a13cc1f730304105f38208747639091f49e65ed0539c03bb831443",
+    "restored_terminal_sha256": "8d39daf426225c95e240c6eed0eaa90a2fcfb9e48cd79adbe92b3805d56902ff"
+  },
+  "target": "h060-compliant-free-54",
+  "role": "complete_saved_stationary_readback",
+  "original_plan": "parameters/contact_H060_three_G5_true_phase_after_source_4f20805d.json",
+  "implementations": {
+    "contact_H060_measured_phase_gradient_polish_4f20805d.py": "c8365c25bc6dfff0c9561913ed6f2a51511272c36d868acf77563681a1c94db1",
+    "contact_H060_one_measured_phase_history_4f20805d.py": "d909f1f1710331e134a20ea623b7eb196573ea48008793dd26514fa909b5d44c",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_measured_phase_frame_equivalence_4f20805d.py": "367f5ea733de64713fda0c430702905297d5ebf7b4c5d6d9eaf8aff4e42889c5",
+    "contact_H060_spring_phase_frame_continue_4f20805d.py": "56c7f2a5ca97b805a13eeae7052c968a527e52227f44a64cb6fdd788ef529b7d",
+    "contact_H060_spring_phase_frame_replay_4f20805d.py": "2c5ef4d4fb6986724c58ffe393e50afb68fb23853734d159d70a0b20e0159501"
+  },
+  "failed_attempt": {
+    "run": "47348018379",
+    "case": "contact-H060-soft-free-out270-true-phase-saved-G5-readback-spectrum",
+    "source_sha": "8ec6b8fd50af6ea88de4d6e6008c25620386b79e",
+    "job_id": 145092788403,
+    "receipt_path": "results/runs/47348018379/extension-1-contact-H060-soft-free-out270-true-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "3c977f785b37355890cb1e58591f6c9d525e05f007abdd15246d387f796b4be7",
+    "failure_sha256": "a0d5605ab2d1f3a3c412a74b4663cd8891955a31b3b5b6832f44e708aec5608e",
+    "failure_message": "\"There is no item named 'fields/h060-compliant-free-54/fine_trials.jsonl' in the archive\"",
+    "producer_sha256": "d909f1f1710331e134a20ea623b7eb196573ea48008793dd26514fa909b5d44c",
+    "solver_step": "failure",
+    "artifact_id": 15849085862,
+    "zip_sha256": "655703830dd84ec28d4181f12ea9a5e6c61b8c6652cfa2527edefb99b727fd51",
+    "zip_bytes": 9309799
+  },
+  "original_continuation_plan": "parameters/contact_H060_soft_free_out270_actual_true_phase_continuation_4f20805d.json",
+  "original_continuation_plan_sha256": "e3b18200370694e9218a7ba9cd98491770e4fa2e6e855d8a2ebd03450cb5c08c"
+}
