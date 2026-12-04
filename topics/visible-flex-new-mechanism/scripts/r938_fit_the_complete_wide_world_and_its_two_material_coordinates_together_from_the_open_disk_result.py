@@ -132,17 +132,17 @@ def main():
                 tr.update(score=cost,objectives=z.tolist(),registered_metrics=[float(np.max(g['metric'])) for g in ag],
                     native_curvatures=[float(np.max(g['curvature'])) for g in an])
                 if cost<score-o['gain'] and np.all(z<=np.maximum(val,o['score_floors'])*o['slack']):
-                    candidates.append((cost,factor,cx,cl,z,Z,gg,len(row['trials'])-1))
+                    candidates.append((cost,factor,cx,cl,z,Z,gg,len(row['trials'])-1,ag,an,ar))
                 save()
             accepted=False
-            for _,factor,cx,cl,z,Z,gg,j in sorted(candidates,key=lambda d:d[0]):
+            for _,factor,cx,cl,z,Z,gg,j,ag,an,ar in sorted(candidates,key=lambda d:d[0]):
                 test=certify(Z);row['trials'][j]['physical_certificate']=test;save()
                 if admissible(test):
                     Y,cshape,cz,guard,certificate=Z,cx,cl,gg,test
+                    val,gm,gn,rr=z,ag,an,ar
                     row['accepted']=factor;accepted=True;break
             state()
             if not accepted:break
-            val,gm,gn,rr=views(Y,cz)
         if np.any(cshape):
             doc['area_checks'].append(dict(tag='new_joint_physical_graph',**capacity.bounds(Y,metric,pr,F(o['area_epsilon']),o['directed_area'])));save()
         doc['held']=[]
