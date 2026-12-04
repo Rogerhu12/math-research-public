@@ -1,0 +1,61 @@
+{
+  "source_script": "scripts/r938_bound_every_pair_of_monotone_polar_meridians_at_the_registered_shoulder_by_their_angular_arclength_measures.py",
+  "source_git_blob": "6699558de8782dea09b4f2c60b664936c8d0e183",
+  "dependency_blobs": {},
+  "input_objects": {
+    "mouth": {
+      "name": "radius-by-two-conserved-moments-and-its-reached-meridian-functions-1.npz",
+      "bytes": 2902,
+      "sha256": "bfa5b864169dd5ef0ed0b5074e254c873e471537a405936f39078e4dc81e0979"
+    }
+  },
+  "archives": [
+    {
+      "id": 15848128785,
+      "bytes": 458169,
+      "sha256": "d427ee8aec743ca4aca95154b3f8ff6599003a852ac859f5de1d1d67051a2d63",
+      "keys": [
+        "mouth"
+      ]
+    }
+  ],
+  "operator": {
+    "hard_boxes": {
+      "position": "1/100000",
+      "angle": "1/10000",
+      "length_ratio": "500001/500000"
+    },
+    "meshes": [
+      [
+        32,
+        3
+      ],
+      [
+        96,
+        4
+      ],
+      [
+        192,
+        5
+      ]
+    ],
+    "cases": [
+      [
+        null,
+        null
+      ],
+      [
+        "5/4",
+        null
+      ],
+      [
+        null,
+        "1253/500"
+      ],
+      [
+        null,
+        "3"
+      ]
+    ]
+  }
+}
