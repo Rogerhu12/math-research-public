@@ -1,0 +1,58 @@
+{
+  "partial_archive": {
+    "run": "47370755794",
+    "case": "contact-H020-soft-return295-original-fine-weights-twelve-real-phases",
+    "source_sha": "372deb884c8320489387b4080cab313aa9548504",
+    "producer_solver_step": "failure",
+    "producer_sha256": "5b989898c62c591f0a62041b2a031e9a8bbe0f8d9c762d9ab73b1fb4c8b5093d",
+    "job_id": 145172801378,
+    "receipt_path": "results/runs/47370755794/extension-1-contact-H020-soft-return295-original-fine-weights-twelve-real-phases/run.json",
+    "receipt_sha256": "37fac0d12396ed9e6e518039e6e9e2e3288bbd144feffc1aaec80509e99b6b88",
+    "artifact_id": 15887105288,
+    "zip_bytes": 56134,
+    "zip_sha256": "be1a3d1ac6a80827ebc0f1d37c5abcd3f0e58a427f524cf97c2acaa587373834",
+    "original_plan": "parameters/contact_H020_return295_phase_material_4f20805d.json",
+    "original_plan_sha256": "42e35e31d78ae40a64a048efac9d3e0c522f095285d40bed43dfda1eebd72bb3",
+    "pad_recovery": "parameters/contact_H020_return295_exact_original_pad_stage_4f20805d.json",
+    "pad_recovery_sha256": "6376f5e1da2b1764729e436c33b4986580ad3a84075cae91c3d6a80824c65322",
+    "original_args": [
+      "--plan",
+      "{task}/parameters/contact_H020_return295_phase_material_4f20805d.json",
+      "--plan-sha256",
+      "42e35e31d78ae40a64a048efac9d3e0c522f095285d40bed43dfda1eebd72bb3",
+      "--grid-dir",
+      "{grid}",
+      "--cache",
+      "{cache}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "7500",
+      "--tile-rings",
+      "4",
+      "--pad-recovery",
+      "{task}/parameters/contact_H020_return295_exact_original_pad_stage_4f20805d.json",
+      "--pad-recovery-sha256",
+      "6376f5e1da2b1764729e436c33b4986580ad3a84075cae91c3d6a80824c65322"
+    ],
+    "sample_cache_sha256": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "members": {
+      "failure_small.json": "68069e977772dba93abb7e442e2acea0f64bb34cfecd3487ec3f2c399bf64a26",
+      "field/first_order.json": "3c518e250d89313b45f1d6fd6f48d6211471a57fa684d97d81a12a182a4ea711",
+      "field/progress.json": "22f27a8fb84accadc7174f83aba84347ea1317e4b06a1f537f0c236d41e8c3be",
+      "field/saved_g5_e7f5412cc0c6c853622cb93ea335f5ef25e3de5bb846bd3ea4c4a30b271fb132.npz": "065b1191d9c4daffbf75a2690de34f0bc15ff69d463bd6328b817fed43c3413d",
+      "field/states/4474a6ab32c6ddeaab55196224a891ce0d2888246186ded46b2d2a4ac75ea012.npz": "4474a6ab32c6ddeaab55196224a891ce0d2888246186ded46b2d2a4ac75ea012",
+      "field/states/64f6c1caca9c2ca5993ccbe796a415a040e0e78849957167da5bb18a08b840b4.npz": "64f6c1caca9c2ca5993ccbe796a415a040e0e78849957167da5bb18a08b840b4",
+      "material_work.npz": "985bbe877a6ef3707b0d7daf8725735ff982cf94fac0e3a8e40623defb27f9f9",
+      "phase_frame.json": "a154b0efe6f01b4818f8d0830a1b485468008b67b94f8449906ab93ecb794217",
+      "phase_work_summary.json": "dd685ff3193ed2b9213de8981cdd383a1a4e0b97c164ac52d9bf5c84d3b9eb2e",
+      "retained_pad_source_identity.json": "1e8bc4e5e8651ee71ddcb7dc607ce9d0273aaedc3e602ec25fdcf8aac903fcee",
+      "same_field.json": "f1740840c0f0ab2a3e317285421af963c74c95a92e22925d00f6839138cba37d"
+    }
+  },
+  "mirror_only": [
+    "field/fine_trials.jsonl"
+  ]
+}
