@@ -87,5 +87,5 @@ def solve(archive,op,save):
     y=np.r_[a,z];res=H.displacement(y)[0];margins=exact_margins(final,z[:2*m].reshape(2,m))
     return y,dict(initial=initial.tolist(),cases=history,held_four_positions=res.tolist(),held_max=float(max(abs(res))),
                   terminal_turn_and_curvature_linear_error=float(max(abs(eq@z-rhs))),same_radius_exact=ref,
-                  height=float(D['H']+z[-1]),finite_both_axes_passed=bool(max(abs(res))<op['goal'] and all(v['positive'] for v in margins.values())),
+                  height=float(D['H']+z[-1]),finite_both_axes_passed=bool(max(abs(res))<op['goal'] and max(abs(eq@z-rhs))<1e-8 and z[:2*m].min()>0 and all(v['positive'] for v in margins.values())),
                   exact_all_span_margins=margins,linear_inequalities_checked=len(final))
