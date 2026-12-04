@@ -98,7 +98,7 @@ def graph_at(X,columns,needs,n,world_index,opt,phase):
     g=Reader.__new__(Reader);g.points=np.concatenate((X[None],columns));g.n=n;g.r=opt['necessary_reach'];g.last=len(X)-n;g.needed=np.array(needs)
     return g
 
-def line_problem(model,g,v,states,o,r,step):
+def line_problem(model,g,v,states,o,r,step,mirrors):
     report,net=g.read_at(v,True);n=len(v);quality=report['worst'][0]['ratio']
     # Variables are the actual increments, an objective lower bound, and
     # absolute values of resulting coefficients for the continuous warp guard.
@@ -106,6 +106,11 @@ def line_problem(model,g,v,states,o,r,step):
     for grad,one,i,path in net:
         row=np.zeros(m);row[:n]=-grad[1:];row[n]=1
         A.append(row);b.append(one+grad@np.r_[1.,v])
+    for original,df,weights,old in mirrors:
+        T=original+np.einsum('k,kni->ni',v,df)
+        length=old+weights@(np.linalg.norm(T,axis=1)-np.linalg.norm(original,axis=1))
+        grad=np.einsum('n,ni,kni->k',weights,T/np.linalg.norm(T,axis=1)[:,None],df)
+        row=np.zeros(m);row[:n]=-grad/g.needed[0];row[n]=1.;A.append(row);b.append(length/g.needed[0])
     kcount=0;pc=0
     for f0,cols,fixed in states:
         f=changes(f0,cols,v);k,dK,_=curvature_rows(f,cols)
