@@ -173,7 +173,7 @@ class Grid:
         if min(p)<=.22 or np.max(abs(acc/p))>=B*B:
             # Keep a stable set of residual families while restoring the physical fields.
             val=max(1.,np.max(abs(acc/np.maximum(p,.05)))-B*B)
-            return {'meridian_joint':val,'meridian_global_spin':val,'meridian_chord':val}
+            return {'meridian_joint':val,'meridian_global_spin':val,'meridian_chord':val,'unconditional_meridian_joint':val,'unconditional_meridian_spin':val}
         def ev(t):
             u=t*c.L0/L
             modes=[np.interp(u,old_s,v) for v in (p,acc)]
@@ -187,7 +187,12 @@ class Grid:
         # The separated exact-rational final reading evaluates its own integrated clock.
         ref=meridian.clock(ev,old_s*L/c.L0,3,B,True)
         rep=meridian.compare(ref,first,last,labels[::self.stride],(c.p0,c.p1),(c.v0,c.v1),B)
-        return dict(meridian_joint=rep['full_frame_and_displacement_excess']['maximum'],
+        # h=0 gives P(L)=L e2, center=L e2/2, and V=L²/12 exactly.
+        general=dict(length=L,end_angle=0.,P_end=np.array([0.,L,0.]),mean=np.array([0.,L/2,0.]),var=L**2/12,W=B*L)
+        un=meridian.compare(general,first,last,labels[::self.stride],(c.p0,c.p1),(c.v0,c.v1),B)
+        return dict(unconditional_meridian_joint=un['full_frame_and_displacement_excess']['maximum'],
+                    unconditional_meridian_spin=min(r['maximum'] for r in un['signed_common_choice_excess']),
+                    meridian_joint=rep['full_frame_and_displacement_excess']['maximum'],
                     meridian_global_spin=min(r['maximum'] for r in rep['signed_common_choice_excess']),
                     meridian_chord=rep['same_label_chord_excess']['maximum'])
 
