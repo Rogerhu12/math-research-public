@@ -44,6 +44,10 @@ native56三README同55，QUEUE只加他题；本题仍本会话进行中。最�
 
 [473658局部位置/导数审计](notes/2026-12-04-47365876280-an-active-peak-count-change-breaks-the-small-support-position-and-its-claimed-derivatives.md)保49新点：3e−9邻域仍跳约.00054；原同圈粗峰数变动改变平滑max，旧C²假设撤回。473605两完整W与473624的16块只保留为各自有限诊断；不在旧raw上继续求根。根复用已付固定中心熵支撑的真实解析公式，用新窄温度/两原中心圈/两真物理领重建；既有R930/R933周期/面积公式无需重证。其余真肩/芯、global真Smyth排除不依赖此缺陷。
 
+### 473699：固定光滑支撑的双物理领与实际边界全二jet
+
+[正式结论](notes/2026-12-04-47369990167-both-true-collars-of-the-fixed-smooth-support-are-retained-with-their-actual-boundary-maps.md)166e30b8/dd331874已推。τ2e−7两真领完整κ3.99407/3.95813；两raw新图κ≤3.92156863，Z_a>.146939。τ2e−8左领峰9.32677，右领残差3.15e−12中止，所有50chunk和已成全图保存。无旧FD/校准/失败材料钟重算。下一步首body实际边界正材料图与周期度量。art15858213463/4520676/d409ec27c5c43e381291d6f6d306ee68f2237a0a63fa26ac1ada62a7962704ec；科学391.396609074s，完整回执/全hash在note。
+
 ## 1. 历史阶段与保留的完整物体
 
 目标是一张同一固定旋转对称度量 $g$ 的完整闭 $C^2$ 嵌入，保留原真刚转扫片，并满足原全局reach≥D/10；水平镜与完整真肩/真柱可给标记相关点对的严格余量。达到这一步后，[一个固定光滑标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)可同时处理所有相位、所有真实精化层的同一 $g_*$、材料幅度与非合同空间像。标记定理没有提供缺失的中环。微标的存在不代实际异像幅度测量与后续放大。
