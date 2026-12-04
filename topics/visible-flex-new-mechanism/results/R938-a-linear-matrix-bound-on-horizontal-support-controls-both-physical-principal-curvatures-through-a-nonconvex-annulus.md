@@ -33,3 +33,21 @@ $$
 is also convex at fixed physical height and ensures the diameter requirement when it holds on all pieces. These conditions concern a single physical shape. A common rotational metric on it and a full material family remain separate requirements.
 
 At a horizontal hard boundary, pull the true source to $(z,\phi)$ with $\phi=\arg(N_x+iN_y)$. If the true source is given in material coordinates $(s,u)$, the required inverse uses the actual Jacobian of $(z,\phi)$ and the positive orientation of the horizontal section. The three functions $h_i,h_{i,z},h_{i,zz}$ determine the six spatial boundary traces. Indeed $X$ also contains $h_\phi$, so the full comparison uses their angular derivatives through orders three, two and one respectively. At a slanted boundary, tangential differentiation of a trace mixes in higher $z$ derivatives; three slanted-edge values alone do not establish equality in a common material two-jet. A retained true open collar or separately verified reparametrization can handle those edges. A finite spline approximation of hard functions, finite cone witnesses, and convergence to a smooth hard donor each require their own estimates. The formulas above do not certify a numerical candidate without those checks.
+
+## Reading a $C^2$ support in the true position azimuth
+
+The physical position also admits a gauge needing only $h\in C^2$. At fixed world azimuth $\alpha$ its horizontal radius is
+$$
+ R(z,\alpha)=\min_{\cos(\alpha-\phi)>0}\frac{h(z,\phi)}{\cos(\alpha-\phi)}.
+$$
+Indeed the convex section is the intersection of the support half-planes and contains the axis in its interior. At the minimizing normal $\phi$, $\tan(\alpha-\phi)=h_\phi/h$ and $\partial_\phi\alpha=h\rho/(h^2+h_\phi^2)>0$. This gives a single periodic inverse modulo $2\pi$. For $\psi=\log R$ let $k=h_\phi$, $d=h_z$, $b=h_{z\phi}$, with all the support data evaluated at this inverse. The actual gradient is $(d/h,k/h)$. The Hessian in $(z,\alpha)$ is
+$$
+ \nabla^2\psi=
+ \begin{pmatrix}
+ h_{zz}/h-d^2/h^2&0\\ 0&R^2/h^2
+ \end{pmatrix}
+ -\frac{h}{\rho}
+ \begin{pmatrix}b/h-dk/h^2\\-R^2/h^2\end{pmatrix}
+ \begin{pmatrix}b/h-dk/h^2&-R^2/h^2\end{pmatrix}.             \tag{4}
+$$
+This is the implicit-minimum Hessian of $\log h-\log\cos(\alpha-\phi)$. Its second derivative in the minimized variable is $\rho/h>0$. Formula (4) yields $R_{ij}=R(\psi_{ij}+\psi_i\psi_j)$ and hence the full Cartesian two-jet of $(R e_\alpha,z)$ using only the actual support two-jet. In this physical gauge, matching the full support two-jet across a boundary gives a $C^2$ join whenever the genuine local inverse exists on both sides. This removes a third-derivative demand that occurs if the Gauss normal angle itself is retained as the spatial coordinate. The original material registration and any proposed rotational reference must still be realized on this one position.
