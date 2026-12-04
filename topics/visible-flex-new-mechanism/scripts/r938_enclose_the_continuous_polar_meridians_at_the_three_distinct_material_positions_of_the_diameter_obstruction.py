@@ -198,9 +198,13 @@ def curve_input(f):
         mass+=(b-a)*density.total()
         moment+=(b-a)*(x*density).total()
     amp=1+vj-mass
+    if min(R,amp,K0,frozen(f['B']),frozen(f['ell'][1]),frozen(f['pole_n'][1]))<=0 or tail<0:
+        raise ValueError('Missing positive input for the two rate envelopes')
     C=(Pj+vj*R-moment)/amp
     h=width*R
     ramp=h*edge
+    if not 0<C-h<C-h+ramp<C<C+h-ramp<C+h<R:
+        raise ValueError('The central pulse meets a physical endpoint')
     def mu(x,m):
         val=baseline(x,m)
         if C-h<m<C+h:
