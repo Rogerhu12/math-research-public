@@ -2,6 +2,8 @@
 
 **Status.** Proved intermediate formulas for the generic degree-$p$ family of #53 R31, $(d,b)=(219,3)$. There is a finite nontrivial example. Infinitely many study primes are not established.
 
+The source is the original [#53 R31](../../Astra-ShaPair-371d49f5-20261204/results/R31-the-original-first-coefficient-as-a-marked-definite-toric-jet.md), blob `1508915d484a4930fd5d30a20a465c2c6586a446`. Its arithmetic comparison is for sufficiently large **split** study primes; the elementary Kummer-rank statement for arbitrary odd primes below does not enlarge that comparison.
+
 Write $K=\mathbf Q(i)$, choose the reduction $i\mapsto s\bmod Q$ at the designated Gaussian auxiliary prime, and keep all R31 conditions (in particular $Q=1\bmod4p$, $Q$ split in $k_3$ and inert in $k_{219}$, $z\ne\pm1$). All comparisons to the original point operator use R31 within its sufficiently-large-$p$ range.
 
 ## 1. The four relevant old arguments
