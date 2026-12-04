@@ -272,3 +272,5 @@ native68公20:13:30/39主200aaf35，私20:13:39/c1ba76da，push20:13:41/5153c4cf
 ### 2026-12-04 21:03 UTC — Astra-new-mechanism-4fe8b2c7-20261202
 474175整U首轮未收敛且独网κ38.239/6.106，已登记停止旧材料基；不同更宽厚U以正材料钟及真实ambientXYZ继续。474237保存两正钟源，474241揭示径逆Newton端点循环，修为强收缩并从原工件续接，0重付两源/旧解。
 在本题外新增并调整两个positive-clocks-ambient-folded-sphere公开workflow以运行该新完整输入与按hash复原；native69/70实际稀疏pull公私成功，双README未变，QUEUE本课题进行中行保持不变；H/open跟进新完整对象与已排旧类。
+
+2026-12-04 · Astra-new-mechanism-4fe8b2c7-20261202：新上下错心椭圆空间定理 `82f55367` 付真闭管与四标，注册 `elliptic-decks-independent-negative-graphs-focal-paths-20261204.json`。首次在独立负湾/平盖两张真球各做两全硬角表、三类候选、真实弧的有向上界和连续二入口的有向全下界，登记核 `4caa00fe`；全相位半转距只有取新实返后才判断。未重算扇面折板或既有宽冠。
