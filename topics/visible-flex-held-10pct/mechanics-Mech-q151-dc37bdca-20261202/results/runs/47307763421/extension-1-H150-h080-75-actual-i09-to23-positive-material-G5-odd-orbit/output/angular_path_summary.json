@@ -1,0 +1,104 @@
+{
+  "contract": "4e340767931e3a4386827a59f5271bae904c59943dfe0ac637e660692b3fd527",
+  "points": 75,
+  "passing_combined_stationarity": 75,
+  "numerical_comparisons": {
+    "total_J": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 1.2665649661814675e-12,
+      "zero_denominator_absolute_differences": []
+    },
+    "membrane_J": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 3.1954577718373765e-13,
+      "zero_denominator_absolute_differences": []
+    },
+    "bending_J": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 1.3159051334458289e-12,
+      "zero_denominator_absolute_differences": []
+    },
+    "C_reaction_N": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 2.7750523874776048e-11,
+      "zero_denominator_absolute_differences": []
+    },
+    "torque_Nm": {
+      "fine_nonzero": 75,
+      "passed_2pct": 74,
+      "maximum_relative_to_abs_256": 4.923843217297585,
+      "zero_denominator_absolute_differences": []
+    },
+    "C_mm": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 0.0,
+      "zero_denominator_absolute_differences": []
+    },
+    "quadrature_mid_abs": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 0.0018247165319234292,
+      "zero_denominator_absolute_differences": []
+    },
+    "quadrature_exterior_abs": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 0.00705153467301906,
+      "zero_denominator_absolute_differences": []
+    },
+    "quadrature_interior_abs": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 0.0033818643397932635,
+      "zero_denominator_absolute_differences": []
+    },
+    "maximum_surface_abs": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 0.00705153467301906,
+      "zero_denominator_absolute_differences": []
+    },
+    "B_registered_rms_mm": {
+      "fine_nonzero": 75,
+      "passed_2pct": 75,
+      "maximum_relative_to_abs_256": 4.642274898179443e-14,
+      "zero_denominator_absolute_differences": []
+    }
+  },
+  "fields_csv_sha256": "c4f60470309b695ddcb2ae6a73104912be99df3102e6b309c26acc22ff02463f",
+  "source_natural_coordinate_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "document_sha256": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    },
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "square_matrix_sha256": {
+      "membrane": "657322f80b397493ff246d742c299f3a09b2aa6ce0ce977ab944e3366a30f489",
+      "bending": "033f611cb8ea9cd59d45e3b8e44242d0145eb4aa161011cdcd2743ed3f701416"
+    },
+    "original_numerical_axes": [
+      "cf76c630c8c652b695f12abe1590ac34cee68a00afda440c1e9728da29515901",
+      "ec5bbb912676e3bfe76a84e7cf035376b5cf259f70e18aaf701d0713546426dc"
+    ],
+    "current_numerical_axes": [
+      "cf76c630c8c652b695f12abe1590ac34cee68a00afda440c1e9728da29515901",
+      "ec5bbb912676e3bfe76a84e7cf035376b5cf259f70e18aaf701d0713546426dc"
+    ],
+    "exact_original_G3_layout": true,
+    "portable_complete_natural_HVP_relative": {},
+    "recovered_source_blocks": 328,
+    "new_complete_natural_matrices_assembled": 0,
+    "only_used_as_coordinate_metric": true
+  },
+  "new_equilibria": 0,
+  "new_deformed_hessians": 0,
+  "radial_displacement_space_convergence_measured": false
+}

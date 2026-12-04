@@ -755,6 +755,41 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch91_four_H150_fixed_amplitude_curve_coverage": {
+      "receipt": {
+        "path": "results/H150_h080_L2_120_positive_fixed_amplitudes.json",
+        "bytes": 4186,
+        "sha256": "fd326261d3e1f0552af772fb32c33f475a52cc41282ad8f5e05a0cacc135b381"
+      },
+      "physical_fields": 120,
+      "parent_edges": 115,
+      "zero_connections_certified": 0,
+      "coefficient_table_sha256": "7bc11d3031147deb211951ac5c36d09659f2987046a23b49a9f3b993372d3a26",
+      "figure": {
+        "path": "figures/H150_h080_L2_120_positive_fixed_amplitudes.png",
+        "bytes": 218030,
+        "sha256": "d1ada5700ae540d856014e5fcd117d0e0bade464e55699e654259fbfc8ab4e52"
+      },
+      "source_git_revision": "ee86c9704f5a3f457013fb6de7a0d0810e67d478",
+      "group_plans": [
+        "parameters/amplitude_H150_h080_actual_five_terminal_i23_4f20805d.json",
+        "parameters/amplitude_H150_h080_actual_75_positive_odd_orbit_4f20805d.json"
+      ]
+    },
+    "batch91_synchronous_same_control_and_source_geometry": {
+      "synchronous_receipt": {
+        "path": "results/contact_H020_two_sync_first_and_second_phase_candidates_4f20805d.json",
+        "bytes": 21405,
+        "sha256": "07e33263d1ffba6da414cae33b4b0a869c773df225902b96475ec9ca698daf24"
+      },
+      "source_sample_transport": {
+        "path": "results/fixed_sample_storage_audit_4f20805d.json",
+        "bytes": 15226,
+        "sha256": "7ce42f79ef085d4641cf988e6015e4ba90af82049010ecc5bee0dd6157a7fa30"
+      },
+      "previous_main": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+      "previous_run": 47304670579
+    },
     "batch90_three_held_histories_and_two_local_pressure_regions": {
       "three_held_receipt": {
         "path": "results/contact_H060_three_fixture_source_received_4f20805d.json",
