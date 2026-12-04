@@ -1,0 +1,219 @@
+{
+  "schema": "q151-H040-two-actual-saved-G5-states-independent-fine-pads",
+  "correct": [
+    "force_candidate",
+    "surface_candidate"
+  ],
+  "states": {
+    "force_candidate": {
+      "index": 59,
+      "theta_deg": 295,
+      "direction": "increasing",
+      "x_sha256": "bcd7139d702a68550994c417cf537c2dcaa949815d28306b0df7271e9973e792",
+      "finger_travel_mm": [
+        2.533480745149766,
+        2.5335065249071094
+      ],
+      "finger_force_N": [
+        2.5334795536089127,
+        2.5335090535112306
+      ],
+      "amplitude_ratio": 1.177824747555822,
+      "total_potential_J": 0.0277191938454575,
+      "torque_Nm": -0.07312564202589511
+    },
+    "surface_candidate": {
+      "index": 89,
+      "theta_deg": 275,
+      "direction": "decreasing",
+      "x_sha256": "e3bea8eb111117271f95f41542c1212a73b077ff49c94d6be0ef3a29a89c993c",
+      "finger_travel_mm": [
+        2.2555183559103877,
+        2.255523150983311
+      ],
+      "finger_force_N": [
+        2.2555165260980785,
+        2.2555265107993714
+      ],
+      "amplitude_ratio": 0.8024149293629984,
+      "total_potential_J": 0.043208696906935296,
+      "torque_Nm": -0.018983513349827896
+    }
+  },
+  "parents": {
+    "force_candidate": {
+      "kind": "thin-compliant-history-source-K12",
+      "run": "47180386168",
+      "case": "contact-H040-compliant-free-actual-force59-surface89",
+      "source_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+      "receipt_path": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/run.json",
+      "receipt_sha256": "c2e74fb89a60439ba5092a339bdd638488d5217387fd8d34575756babb2d3144",
+      "artifact_id": 15785255615,
+      "zip_sha256": "531f4f6c8207c0e6f9155adfad4e0c000a0516909f04847e725c810417084c55",
+      "zip_bytes": 6177544,
+      "producer_solver_step": "success",
+      "branch_name": "force_candidate",
+      "root_summary_sha256": "c333353837c30794dcd472477d3d9292112a03cd9976038cf1838df8fb0a1eee",
+      "summary_member": "branches/force_candidate/branch_summary.json",
+      "summary_sha256": "0d8429c86baff1493970df619411c3d7c75352172171b3ce7fa77a85165570fb",
+      "detailed_member": "branches/force_candidate/branch_details.json",
+      "detailed_sha256": "8f88d2b13973530051b30192ba28b7bb706eba5e4b57d6e0e09e7b595b34b5ad",
+      "spectrum_member": "branches/force_candidate/spectrum.json",
+      "spectrum_sha256": "6737b6c0e273eefc8bc5bb9236279fe7ddbb04a22a7d00e3d0a06bda3b84b7b9",
+      "endpoint": "branches/force_candidate/states/c5ceb9ad6bc4a67a56321a14c86fb80f75bee505ce999da353c69233491f4455.npz",
+      "endpoint_sha256": "c5ceb9ad6bc4a67a56321a14c86fb80f75bee505ce999da353c69233491f4455",
+      "x_sha256": "93b74fd630ae5194e6c3381a9d3aab0a5b118386fbff3d7ccc48643b7cdab6ed",
+      "d_sha256": "7d019c7726484a71baeda8a7d7fc920058b2b00477afe4a8961e492bbbc0b4e8",
+      "original_history": {
+        "index": 59,
+        "theta_deg": 295,
+        "direction": "increasing",
+        "x_sha256": "bcd7139d702a68550994c417cf537c2dcaa949815d28306b0df7271e9973e792",
+        "finger_travel_mm": [
+          2.533480745149766,
+          2.5335065249071094
+        ],
+        "finger_force_N": [
+          2.5334795536089127,
+          2.5335090535112306
+        ],
+        "amplitude_ratio": 1.177824747555822,
+        "total_potential_J": 0.0277191938454575,
+        "torque_Nm": -0.07312564202589511
+      },
+      "index": 59,
+      "theta_deg": 295,
+      "direction": "increasing",
+      "h_mm": 0.4,
+      "worker_sha256": "06be68d42a9756d35bbb94db1d63ae5a436fb0b8abc38326649b02297a155cbd",
+      "original_source": {
+        "run": "46926975423",
+        "case": "contact-h040-compliant-free-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+        "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+        "artifact_id": 15700952625,
+        "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+        "zip_bytes": 1373598
+      },
+      "declared_source_spectrum": {
+        "dimension": 623,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.008439677940277515,
+        "tolerance": 0.0002,
+        "projected_inf": 0.0000044253293260965165
+      },
+      "physical_frame": {
+        "W_sha256": "56279ffa0405c090ef4eb9954255658e0352769afbf0f7ac3eccfc61e2b5513e",
+        "A_sha256": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+        "H0_sha256": "8990f6ba67b36e15e83bbaa2dec25b8af8827dba351c5af75d2608bb3a4702eb",
+        "shell_allowed": 621,
+        "free_fingers": 2,
+        "complete_allowed": 623
+      }
+    },
+    "surface_candidate": {
+      "kind": "thin-compliant-history-source-K12",
+      "run": "47180386168",
+      "case": "contact-H040-compliant-free-actual-force59-surface89",
+      "source_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+      "receipt_path": "results/runs/47180386168/extension-1-contact-H040-compliant-free-actual-force59-surface89/run.json",
+      "receipt_sha256": "c2e74fb89a60439ba5092a339bdd638488d5217387fd8d34575756babb2d3144",
+      "artifact_id": 15785255615,
+      "zip_sha256": "531f4f6c8207c0e6f9155adfad4e0c000a0516909f04847e725c810417084c55",
+      "zip_bytes": 6177544,
+      "producer_solver_step": "success",
+      "branch_name": "surface_candidate",
+      "root_summary_sha256": "c333353837c30794dcd472477d3d9292112a03cd9976038cf1838df8fb0a1eee",
+      "summary_member": "branches/surface_candidate/branch_summary.json",
+      "summary_sha256": "2697dc18294a4388c08ccc626bec6b922ec55607dda671b07a66371b38d55222",
+      "detailed_member": "branches/surface_candidate/branch_details.json",
+      "detailed_sha256": "7ed212620210932eea5d7d0837a0c55e076971f74fabadcea7e52218b4e20108",
+      "spectrum_member": "branches/surface_candidate/spectrum.json",
+      "spectrum_sha256": "56b1fa0830950f6e0d2c12369d04956031d89718db4b36cca2aeb192c6db33bf",
+      "endpoint": "branches/surface_candidate/states/416502896c3ad23df38a4c2cf8193087ecbfde555cab18ca500a7c78db3c4749.npz",
+      "endpoint_sha256": "416502896c3ad23df38a4c2cf8193087ecbfde555cab18ca500a7c78db3c4749",
+      "x_sha256": "62fa5af8b2c9fd94fcf65e316220f1a8bdce29b2b920e6c5e589248b0794c102",
+      "d_sha256": "f3dd8c27b6a957f48cd12b9119f034269c4b38c962e1ebf80c815518a32c40e7",
+      "original_history": {
+        "index": 89,
+        "theta_deg": 275,
+        "direction": "decreasing",
+        "x_sha256": "e3bea8eb111117271f95f41542c1212a73b077ff49c94d6be0ef3a29a89c993c",
+        "finger_travel_mm": [
+          2.2555183559103877,
+          2.255523150983311
+        ],
+        "finger_force_N": [
+          2.2555165260980785,
+          2.2555265107993714
+        ],
+        "amplitude_ratio": 0.8024149293629984,
+        "total_potential_J": 0.043208696906935296,
+        "torque_Nm": -0.018983513349827896
+      },
+      "index": 89,
+      "theta_deg": 275,
+      "direction": "decreasing",
+      "h_mm": 0.4,
+      "worker_sha256": "06be68d42a9756d35bbb94db1d63ae5a436fb0b8abc38326649b02297a155cbd",
+      "original_source": {
+        "run": "46926975423",
+        "case": "contact-h040-compliant-free-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+        "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+        "artifact_id": 15700952625,
+        "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+        "zip_bytes": 1373598
+      },
+      "declared_source_spectrum": {
+        "dimension": 623,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0009481939801043527,
+        "tolerance": 0.0002,
+        "projected_inf": 3.2075087208482955e-7
+      },
+      "physical_frame": {
+        "W_sha256": "56279ffa0405c090ef4eb9954255658e0352769afbf0f7ac3eccfc61e2b5513e",
+        "A_sha256": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+        "H0_sha256": "8990f6ba67b36e15e83bbaa2dec25b8af8827dba351c5af75d2608bb3a4702eb",
+        "shell_allowed": 621,
+        "free_fingers": 2,
+        "complete_allowed": 623
+      }
+    }
+  },
+  "native_source": {
+    "run": "46926975423",
+    "case": "contact-h040-compliant-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+    "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+    "artifact_id": 15700952625,
+    "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+    "zip_bytes": 1373598
+  },
+  "original_producer_plan": "parameters/contact_H040_compliant_force_surface_saved_sources_4f20805d.json",
+  "original_producer_plan_sha256": "41410b409e8ba87468bd610dc18686ca40485cdcafa7c15bfbe5058bcd69a10b",
+  "branch_loader_sha256": "cebd6ab87975a049ee6ef2289b69326243772bf468acbc7b965da42c702db46a",
+  "corrector_sha256": "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4",
+  "previous_pad": [
+    48,
+    1536
+  ],
+  "actual_pad": [
+    96,
+    3072
+  ],
+  "report_face_grids": {
+    "force_candidate": [
+      96,
+      512
+    ],
+    "surface_candidate": [
+      48,
+      512
+    ]
+  }
+}
