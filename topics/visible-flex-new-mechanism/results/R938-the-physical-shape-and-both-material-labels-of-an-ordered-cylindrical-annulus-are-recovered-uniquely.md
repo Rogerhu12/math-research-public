@@ -9,13 +9,13 @@ $$
  b(s,u)=\Phi(s,u)-\Phi_0(s,u),\qquad
  A(s,\phi)=E_0(\,\cdot\,,\phi)^{-1}\big(\eta(s,\Phi(s,\cdot)^{-1}(\phi))\big).
 $$
-The derivative $A_s$ is strictly positive. The two angular inverse maps here have period-one lifts in the sense of degree one. In particular there is a unique material point at each pair $(a,\phi)$ of the parent rectangle with periodic angular sides. Call the candidate's radius there $R_1(a,\phi)$. The unique remaining scalar is
+The derivative $A_s$ is strictly positive. The angular inverse lifts satisfy $U(s,\phi+2\pi)=U(s,\phi)+2\pi$. In particular there is a unique material point at each pair $(a,\phi)$ of the parent rectangle with periodic angular sides. Call the candidate's radius there $R_1(a,\phi)$. The unique remaining scalar is
 $$
  h(a,\phi)=\frac{R_1/R_0-1}{1-y_0},\qquad y_0=R_0/C(E_0).
 $$
 Conversely evaluate the world position with $R=R_0[1+(1-y_0)h]$ and $z=E_0R^\lambda$, at $(a,\phi)=(A(s,\Phi(s,u)),\Phi(s,u))$. These two operations invert one another. All the inverses used have nonzero derivative on compact sets and preserve $C^2$ regularity. The exact admissible shape interval is $-1/(1-y_0)<h<1/y_0$. A sufficient symmetric box is $|h|<1$. If the two positions agree through their registered two-jets at both boundaries, then $A-s$ and $h$ have zero boundary two-jets, as does $b$ after the lift is fixed in the same relative winding class. In a different winding class $b$ can instead end at an integer multiple of $2\pi$. With both labeled vertical mirrors fixed throughout, the first mirror fixes the lift continuously and removes that ambiguity.
 
-At fixed $(a,\phi)$ both material functions disappear from the position. Normal curvature, normal chords and physical contacts evaluated there are independent of those two functions. In contrast, varying $h$ through $h+\tau f$ gives the true world velocity
+At fixed $(a,\phi)$ both material functions disappear from the position. Normal curvature in a fixed world tangent direction, normal chords between fixed world sites, and contacts of the whole image are independent of those two functions. In contrast, varying $h$ through $h+\tau f$ gives the true world velocity
 $$
  \partial_\tau X=R_0(1-y_0)R^{-1}V f,
  \qquad V=R e_r+\lambda z e_z.
