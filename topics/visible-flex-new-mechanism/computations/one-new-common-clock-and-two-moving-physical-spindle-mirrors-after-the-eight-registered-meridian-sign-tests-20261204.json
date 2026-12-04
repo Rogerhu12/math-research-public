@@ -39,7 +39,7 @@
     },
     {
       "path": "scripts/r938_move_the_spindle_mirrors_and_two_registered_rims_on_a_variable_length_and_one_common_polynomial_radius.py",
-      "blob": "fa167d4f47c020f227a28b40cdcf36c6b0ed9a19"
+      "blob": "b132a54819161699336d74ccce4b1a0ce221ec80"
     },
     {
       "path": "scripts/r938_close_and_enclose_both_spindle_mirrors_after_the_radius_length_and_pole_position_change_together.py",
