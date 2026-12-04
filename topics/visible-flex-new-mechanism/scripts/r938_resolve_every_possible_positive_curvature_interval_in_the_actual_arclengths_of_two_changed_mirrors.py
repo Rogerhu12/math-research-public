@@ -94,7 +94,7 @@ def compress(states):
     for a,b,k in states:
         if out and out[-1][2]==k and out[-1][1]==a:out[-1]=(out[-1][0],b,k)
         else:out.append((a,b,k))
-    return [[float(a),float(b),k] for a,b,k in out]
+    return [[float(a),float(b),k,str(a),str(b)] for a,b,k in out]
 
 
 def audit(curves,W,Qf,knots,sign_scale,ends,depth,subdepth):
