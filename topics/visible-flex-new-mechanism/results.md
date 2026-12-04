@@ -11,6 +11,9 @@
 
 ## 新增结论：物理纬圈、真实周期流与一个共同度量
 
+- **两等圆新宏幅（已证明）**：[不同空间轴的两真圆纬圈在材料半转下强迫全O(3)配准误差](results/R938-two-equal-circular-latitudes-with-different-axes-force-a-sharp-material-displacement-under-every-orthogonal-registration.md)（链接见 results/；main d066cf6e/blob3818ee31）。中心距l、共同R、无向轴角θ给δmat≥min(l,2R sin(θ/2))；偶N真点再乘cosπ/N。正交轴/R=1/l=2.64给√2，N32仍>1.4，可支付任何D<4.64载体的.3D；不假定桥空间镜，也未给缺失的共同g桥。
+
+
 - [两物理标量场的全角误差控制同一个固定度量](results/R938-two-physical-latitude-fields-and-their-true-periodic-transport-give-one-fixed-metric-with-an-explicit-whole-angle-error.md)：真正交流给零剪切，径向累积误差给显式相对Gram界；截断/双向拼合的真实剪切和末口相位另计。main38f8ea3e，global全文二审。
 
 ## 单盘强制材料幅度与真实端口的整图
