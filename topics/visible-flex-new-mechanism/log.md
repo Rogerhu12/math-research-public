@@ -168,6 +168,6 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 
 登记 `.github/workflows/visible-r938-fixed-small-entropy-physical-world-20261204.yml`、`scripts/r938_fixed_small_entropy_support_and_convex_physical_plane_coordinates.py`、`scripts/r938_build_new_fixed_support_worlds_with_both_true_physical_donor_collars.py` 和同名computations配置。重用已付ad1cba8d/11fd20c7熵支撑六导恒等式，换当前两完整中心圈/r=.255/新窄温度；依实际切平面凸根构造原真领。0旧峰选择、旧473295两温度、旧473605图/钟/球和473624块。新每个实际完整图与局部六导立即存；先注册后建workflow，科学仅公开Actions。
 
-## 2026-12-04 15:53 UTC：独立物理图接固定熵支撑的原真领
+## 2026-12-04 15:51 UTC：独立物理图接固定熵支撑的原真领
 
 登记 `.github/workflows/visible-r938-fixed-support-physical-charts-20261204.yml`、`scripts/r938_read_both_true_physical_collar_charts_on_the_retained_fixed_supports.py` 及相应配置。473684两新support位置FD收敛，但材料钟Y越界/折叠；只恢复其固定C/ρ/τ，对未付的真物理(y,q)领图、两实际端口逆参数完整二jet、和支持中间新图继续，0重原局部FD/两钟/成功cut。新增 `r938_physical_plane_inverse_jets_with_the_actual_parameter_maps.py` 只将已得implicit系数保出，没有换足点方程。每块立即存，科学只在公开Actions。
