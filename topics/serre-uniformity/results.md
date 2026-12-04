@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1906：原全型双深反圆分角色与精确分母筛**：[R1906](results/R1906-original-full-type-anticyclotomic-character-and-denominator-support-test.md)：所有原p本位类型及全局指数1/3都给双深反圆分p主角色；p导子恰p^(2h)，实际Tate位惯性恰p^(2h−t_q)，有限虚单位系统精确判环类角色可解。给任意固定有限分母支撑造无限不合格K；但h=1时一个可自由选的辅助q总能修复抽象系统，甚至保任意固定分点层全裂。原实际分母仍是必需输入。
+
 - **R1905：原浅三次整个 Hecke 局部商的精确 CM 指数**：[R1905](results/R1905-original-shallow-cubic-Hecke-localization-and-exact-CM-index.md)：原浅三次剩余 Hecke 极大理想的全部系数共轭均被 Savitt 真惯性类型锁回 V_m；全部泛特征回到原较小 deck，得 W⊗Â_m=Bχ。该极大理想上仅一个全歧三次 p 本位，原无权 CM 商的整个 m 部恰为 R1904 表；s=2 时指定点类的阶准确 p²。其余极大理想及全局指数仍未控制。
 
 - **R1904：原无权 CM 迹的 Hecke 序与未整闭包真商**：[R1904](results/R1904-original-unweighted-CM-Hecke-order-and-unsaturated-Mordell-Weil-quotients.md)：全部原最小无权 CM 迹在指定本位恰生成原 Hecke 序 Bψ；证明用真实算术 Lie 格及较小 deck 的自由秩一性。浅三次未整闭包商有精确两种窗口：s=1 迫原无权商 p 秩至少二，s=2 迫指定点类阶被 p² 整除；极大黏合指定坐标也有精确格。仍无全局指数上界。

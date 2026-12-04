@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1906](results/R1906-original-full-type-anticyclotomic-character-and-denominator-support-test.md)：所有原p本位类型及全局指数1/3都给双深反圆分p主角色；p导子恰p^(2h)，实际Tate位惯性恰p^(2h−t_q)，有限虚单位系统精确判环类角色可解。给任意固定有限分母支撑造无限不合格K；但h=1时一个可自由选的辅助q总能修复抽象系统，甚至保任意固定分点层全裂。原实际分母仍是必需输入。若反圆分塔无扭且p|h_K，则实际候选须h=1、j非整且有t_q=1；类数素于p时固定支撑系统可自动。未排任何大p的全部数据。
+
 [R1905](results/R1905-original-shallow-cubic-Hecke-localization-and-exact-CM-index.md)：原浅三次剩余 Hecke 极大理想的全部系数共轭均被 Savitt 真惯性类型锁回 V_m；全部泛特征回到原较小 deck，得 W⊗Â_m=Bχ。该极大理想上仅一个全歧三次 p 本位，原无权 CM 商的整个 m 部恰为 R1904 表；s=2 时指定点类的阶准确 p²。其余极大理想及全局指数仍未控制。仍限R1857同一充分大p浅三次原点假设，不能把本处上界当作所有p位上界。
 
 [R1904](results/R1904-original-unweighted-CM-Hecke-order-and-unsaturated-Mordell-Weil-quotients.md)：全部原最小无权 CM 迹在指定本位恰生成原 Hecke 序 Bψ；证明用真实算术 Lie 格及较小 deck 的自由秩一性。浅三次未整闭包商有精确两种窗口：s=1 迫原无权商 p 秩至少二，s=2 迫指定点类阶被 p² 整除；极大黏合指定坐标也有精确格。仍无全局指数上界。前提仍是真正 X₁(Q) 原盘点，并未推广到所有异常 j。
