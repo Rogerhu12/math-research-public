@@ -166,3 +166,8 @@ $$
 后续必须真正改变自由空间环带，并在同一个闭面上解决这一度量缺口。若需要负曲率腰带，可以在现有正宽柱面内接入从零曲率出发的实际全角 Gauss--Codazzi 带，但这也只解决中间局部片，不替代两侧的全域度量方程。
 
 宏幅引用：[R938 两个不同轴等圆纬线在任意正交配准下的材料位移下界](R938-two-equal-circular-latitudes-with-different-axes-force-a-sharp-material-displacement-under-every-orthogonal-registration.md)。该定理覆盖 $O(3)$ 和任意平移；这里的两轴夹角为 $\pi/2$，中心距离 $l>\sqrt2$。它所需的真实材料半转必须由最终共同度量族实现。
+
+
+### 后续已证明的空间限制
+
+[双倾圆的全空间透镜与越切面定理](R938-a-thick-completion-of-the-two-skew-circular-caps-must-miss-a-whole-lens-and-cross-a-polar-support-plane.md)随后证明：本条凸母体的真实像穿过一个任何合格共同度量闭面都必须避开的开透镜。因此即使放开全部腰部材料注册，也不能把这个不变的空间像改标成完成解。这里已证的精确局部片和厚度仍成立；后续必须真正改变自由空间部分，并越过至少一个原极盘切面。不能只在原像上求角钟或保留两平面为全局支撑面。
