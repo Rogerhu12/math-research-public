@@ -755,6 +755,134 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch84_H040_actual_positive_amplitude_paths": {
+      "table": {
+        "path": "results/H150_h040_L2_120_positive_fixed_amplitudes.csv",
+        "bytes": 62723,
+        "sha256": "1d3c88c6accb250879eac4248af4d1bd6b07df4d13f0d9c99d368b7baf7d2809"
+      },
+      "figure": {
+        "path": "figures/H150_h040_L2_120_positive_fixed_amplitudes.png",
+        "bytes": 201887,
+        "sha256": "1ca32accbb4e44d1cc3ad720599f1eb8bed3965ae9ffd0effc192571a8e18820"
+      },
+      "summary": {
+        "path": "results/H150_h040_L2_120_positive_fixed_amplitudes.json",
+        "bytes": 4201,
+        "sha256": "ec6fc4b8f2d8411646dc1a2eadf85b8fb32ba59bcc2c9155df80e7c09c369c6c"
+      },
+      "parent_edges": 115,
+      "fixed_amplitudes": 120,
+      "terminal_controls_measured": 0,
+      "independent_zero_J": 0.013301061367876238
+    },
+    "batch84_L3_stationary_material_angles": {
+      "receipt": {
+        "path": "results/actual_L3_anchor_source_angles_received_4f20805d.json",
+        "bytes": 20583,
+        "sha256": "2a066e2a035e054627ab45e5d35ccf0918bda230fd7db086042809bf8c4b8f68"
+      },
+      "stationary": 15,
+      "comparisons": 173,
+      "passes": 173,
+      "new_spectra": 0
+    },
+    "batch84_measured_hand_pressure_sites_and_penalty": {
+      "soft_M20_receipt": {
+        "path": "results/contact_H080_M20_pressure_support_coverage_4f20805d.json",
+        "bytes": 25276,
+        "sha256": "f93959056901972d023b697b94bf0171a7f4363fe6949e55461c1c6aeb0dcd37"
+      },
+      "coverage": true,
+      "minimum_window_at_controlling_peak": 0.77526552172744,
+      "fixed_sync_kp256_field_sha256": "d20c62efc7533a93b1c24fae6026226f6a17ece97788316a48b7f4ad0b9efd80",
+      "fixed_sync_kp256": {
+        "dimension": 1808,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.004565636186025847,
+        "projected_inf": 1.8733444097362995e-07,
+        "tolerance": 0.0002
+      },
+      "fixed_sync_kp256_fine_face_absolute_peaks_percent": [
+        0.1977367073477741,
+        0.7377093039499371,
+        0.8959609529065481
+      ]
+    },
+    "batch84_fixed_pad_continuation_and_chord_fold": {
+      "prior_commit": "38d7711485f948b7836353b7e193af361e4132a4",
+      "prior_run": 47289328048,
+      "new_jobs": [
+        "contact-H080-fixed-sync-return310-kp256-M12-to-M16",
+        "fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5"
+      ],
+      "reading_scope": "The H040 terminal connections, the finer M16 state, and the expanded 60-degree critical thickness remain independently measured quantities.",
+      "new_fold_thickness_mm": null
+    },
+    "batch85_all_four_measured_second_turns": {
+      "figure": {
+        "path": "figures/contact_H020_two_native_turns_four_fixtures_4f20805d.png",
+        "bytes": 193474,
+        "sha256": "b7adddd248d475c613c79ea5dd6db8eb4afb40f6c55acdad979f5e5c86b07181"
+      },
+      "input_plan": {
+        "path": "parameters/contact_H020_two_native_turns_four_fixtures_4f20805d.json",
+        "bytes": 1230,
+        "sha256": "117f3dd07f2492b31a7269905975ce1d3839787069cb5ef470b17d57ed43c7ac"
+      },
+      "compliant_sync": {
+        "path": "results/contact_H020_compliant_sync_second_turn_received_4f20805d.json",
+        "bytes": 9983,
+        "sha256": "302a14b79d264eb894f53036193892005ab764246fe2038c8682b566f601f56a"
+      },
+      "true_transitions_per_fixture": 144,
+      "compliant_sync_spectrum": {
+        "inconclusive": 3,
+        "no_resolved_negative": 141
+      },
+      "compliant_sync_terminal": {
+        "amplitude_ratio": 1.0446774898015956,
+        "analytic_positive_used": true,
+        "exact_active_symmetric_difference": 0,
+        "exact_state": false,
+        "field": "144-ca370f150b8550a8831b9bd23950838a5d1fbacabed1374367d4fcae64de77de.npz",
+        "full_native_material_position_RMS_mm": 1.010508244504874e-05,
+        "index": 144,
+        "minus_force_N": 0.12445249530053246,
+        "native_spectrum": "no_resolved_negative",
+        "plus_force_N": 0.12445828081343993,
+        "potential_J": 0.0005709437205478647,
+        "same_at_native_local_resolution": true,
+        "stationary": true,
+        "theta_deg": 0.0,
+        "torque_Nm": -0.0012845770141892774
+      },
+      "space": "original K12/M8/F15, 5-degree controls"
+    },
+    "batch85_retained_real_phase_and_pressure_endpoints": {
+      "H020_phase_compliant_fine_pad": "results/contact_H020_out295_true_phase_finepad_received_4f20805d.json",
+      "H080_supported_new_displacements": 36,
+      "hand_jobs": [
+        "contact-H020-true-phase-out295-on-finer-pads-K16-to-K20",
+        "contact-H080-soft-out270-K24-M20-add36-actual-pressure-fields"
+      ]
+    },
+    "batch85_actual_positive_orbits_and_terminal_resume": {
+      "receipt": {
+        "path": "results/H150_h010_actual_terminal_budget_4f20805d.json",
+        "bytes": 8538,
+        "sha256": "8080a09724e2d2029e16b0f382aecf7ab4723aeee69dc85ba0fec7e9b21dd62b"
+      },
+      "signed_terminal_connections": 0,
+      "received_G5": 0,
+      "requested_odd_128_fields": 135,
+      "free_jobs": [
+        "H150-h010-five-terminal-connections-from-actual-a60-step8",
+        "H150-h040-105-and-h080-30-actual-positive-material-G5-odd-orbit"
+      ],
+      "prior_main": "1cd1f10fa7ea509de9a85142a35969d44d1f4ea5",
+      "prior_run": 47293587313
+    },
     "batch82_H060_fixed_paths_and_actual_H040_controls": {
       "figure": {
         "path": "figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png",
