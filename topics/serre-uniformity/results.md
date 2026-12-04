@@ -2,6 +2,8 @@
 
 - **R1904：原无权 CM 迹的 Hecke 序与未整闭包真商**：[R1904](results/R1904-original-unweighted-CM-Hecke-order-and-unsaturated-Mordell-Weil-quotients.md)：全部原最小无权 CM 迹在指定本位恰生成原 Hecke 序 Bψ；证明用真实算术 Lie 格及较小 deck 的自由秩一性。浅三次未整闭包商有精确两种窗口：s=1 迫原无权商 p 秩至少二，s=2 迫指定点类阶被 p² 整除；极大黏合指定坐标也有精确格。仍无全局指数上界。
 
+- **R1903：原双深余循环、不投降与 Stark 根的真单位范数**：[R1903](results/R1903-original-double-depth-cocycle-capitulation-and-Stark-root-unit-norm.md)：原双深环类指定因子 N 上有全局真实 O/p^(2h) 余循环及普通类群满商；理想延拓准确读出 p^(2h−1)κ，故 κ 检出的原类在该层不投降。忠实单位范数指数等于该投降核，迫原 Stark 单位的 p 根属于上层真单位范数格。条件仅针对指定 N；没有全素数失败定理。
+
 - **R1902：原四 CM 碰撞的真实 Hecke 载体与有权 Cartier 边界**：[R1902](results/R1902-original-four-CM-collision-Hecke-carrier-and-weighted-Cartier-boundary.md)：原四 CM 列的两个碰撞坐标是指定 Γ₁(36) 尖形式的真 T_p 首槽；清极后准确需 Hasse³，商落在四个固定权二十形式中。三级 eta 字典锁住源半点，完整 T_d 在下降 CM 邻点引入新极；双碰撞的有权 Cartier 迹为 −dlog v，但该权尚未由原允许输入支付。未证两坐标全素数同时零不可能。
 
 - **R1901：原双深环类分裂与实际理想幂筛**：[R1901](results/R1901-original-double-depth-ring-class-splitting-and-ideal-power-test.md)：原整 j、p≡1 mod12 的射影矩阵 Cartan 坐标模 p^(2h) 是真角色，迫导子 p^(2h) 的整个环类正合列分裂。理想 p^r 次幂须满足准确反变单位同余；若反圆分本位指数 a>0，普通 p 类群须有阶 p^(a+2h−1) 循环商。每个 p 可显式造无限多个不合格二次域，仍未排该 p 的全部域。
