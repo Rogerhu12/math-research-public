@@ -755,6 +755,262 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch82_H060_fixed_paths_and_actual_H040_controls": {
+      "figure": {
+        "path": "figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png",
+        "bytes": 52181,
+        "sha256": "3339f262030d644e6cc5787a4b21a58d457bb666dc1320ab6ae7b1e72809d6d2"
+      },
+      "positive_and_zero_controls": 125,
+      "actual_source_edges": 120,
+      "matched_interior_and_terminal_seams": [
+        5,
+        5
+      ],
+      "H040_remaining_two_angles": {
+        "path": "results/H150_h040_a60_a90_actual_i09_i23_received_4f20805d.json",
+        "bytes": 2892,
+        "sha256": "a79ae0de76087a7285bd2864b95a45f9d496282c31ca55d156cd1a76345b2f99"
+      },
+      "H040_new_positive_controls": 30,
+      "H040_completed_terminal_connections_in_this_batch": 0
+    },
+    "batch82_signed_held_chronological_and_spatial_fields": {
+      "receipt": {
+        "path": "results/contact_H020_actual_G3_and_H060_positive5_received_4f20805d.json",
+        "bytes": 8303,
+        "sha256": "67b06a3979caf57008b300e6b396cb20a57104a3c188552d072580c13205c30c"
+      },
+      "H060_measured_positive_step": {
+        "completed": true,
+        "entry": "0c152d9a4dd346cd58c905928a12df140bd179c62ad4c7759c360e42816aeb22.json",
+        "file": "c91d0182d005939c5829c1d2509040167e46e0e2e4dc5073f4f7b14e5f18615b.npz",
+        "observed": {
+          "C_over_C0": 1.008421360531137,
+          "amplitude_ratio": 1.0084219035639868,
+          "bending_J": 4.316044635409345e-06,
+          "constraint_residual": 3.178067618098135e-17,
+          "contact_J": 1.0535685110566546e-07,
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "drive_torque_Nm": 0.0002273138495094888,
+          "finger_J": 0.0,
+          "finger_N": [
+            0.05770304730582414,
+            0.05770474477810192
+          ],
+          "finger_travel_mm": [
+            0.0,
+            0.0
+          ],
+          "membrane_J": 4.2703673490935763e-07,
+          "projected_inf": 1.9803753507612703e-06,
+          "projected_l2": 3.6103646660131465e-06,
+          "proper_pose": true,
+          "source_rule": "g5t512",
+          "total_potential_J": 4.848438221424367e-06,
+          "x_sha256": "49f6f1af9ec18846fae662c276e916dd4ea42e391e93627bb9ee3d916a252ff3"
+        },
+        "origin_x": "ed3513195f4a7c616e5600ffa5d21050669d86af88c5d68bb8ed837923fe6914",
+        "source_rule": "g5t512",
+        "spectrum": {
+          "active_side_lowest": 0.8811369569379075,
+          "classification": "resolved_positive",
+          "dimension": 4113,
+          "tolerance": 0.0002
+        },
+        "state": {
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "physical_size": 4119,
+          "travel_mm": [
+            0.0,
+            0.0
+          ],
+          "x_sha256": "49f6f1af9ec18846fae662c276e916dd4ea42e391e93627bb9ee3d916a252ff3"
+        }
+      },
+      "H020_enriched_last_G3": {
+        "C_over_C0": -0.8039744293485935,
+        "amplitude_ratio": 1.2392878591778074,
+        "bending_J": 0.006729632414329051,
+        "constraint_residual": 6.099287741534454e-15,
+        "contact_J": 2.9454519678172995e-06,
+        "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "drive_torque_Nm": 0.01164870119274689,
+        "finger_J": 0.0,
+        "finger_N": [
+          0.5299427374518083,
+          0.5395808626524994
+        ],
+        "finger_travel_mm": [
+          0.0,
+          0.0
+        ],
+        "membrane_J": 0.00035887873231530153,
+        "projected_inf": 0.10112303312176756,
+        "projected_l2": 0.2444697676402737,
+        "proper_pose": true,
+        "source_rule": "g3t256",
+        "total_potential_J": 0.007091456598612171,
+        "x_sha256": "4b259cc6f8626609741724c965eb12dc21b983e49e90abe7be948cbf4a01ebfc"
+      },
+      "H020_enriched_accepted": false
+    },
+    "batch82_actual_M9_source_checkpoint": {
+      "receipt": {
+        "path": "results/a90_actual_K65_M9_G3_partial_received_4f20805d.json",
+        "bytes": 3722,
+        "sha256": "ca5fbc6fa5c82bbb2e21cfdfbdf15ecd910e9269618d2b178ee7f4b4fdd2b925"
+      },
+      "current_G3_x": "c7d41529ed5f6ede801a36bb0da89b18f841657d02515688ae4435dd284f117d",
+      "current_G3_gradient": 8.494780530033629e-08,
+      "critical_thickness": null,
+      "independent_G5_started": false,
+      "prior_source": "00a730a1163952ec453afd8e64f145efa4cb32b7",
+      "prior_run": 47284809603,
+      "foreign_readonly_status": {
+        "head": "00a730a1163952ec453afd8e64f145efa4cb32b7",
+        "old": "c3e36808a126d3df3d5edf8ccb0a6e9edb3b04fb",
+        "utc": "2026-12-04 07:19:55 UTC",
+        "notes": [
+          [
+            "AMPLITUDE_METRIC_RMS_c813950b.md",
+            "d7a406a789fdd80421814e9af5682291bbc17c8f"
+          ],
+          [
+            "AMPLITUDE_NATIVE_CONTINUATION_REPRO_c813950b.md",
+            "84c883d5b126b6e320fece5cb57911113be3970d"
+          ],
+          [
+            "AMPLITUDE_NATURAL_ORIGIN_c813950b.md",
+            "b4fe44e6fdf9a63b3f886ed601a703f74ca6b5af"
+          ],
+          [
+            "AMPLITUDE_POLAR_READBACK_c813950b.md",
+            "e2f836c7797fceac4ebca0be8ced5162f2dfb8d2"
+          ],
+          [
+            "AMPLITUDE_RELAXED_SCALING_c813950b.md",
+            "314fc3921b0461a5858ff4f99f5d0fde9dddac0d"
+          ],
+          [
+            "AMPLITUDE_THICKNESS_SCALING_c813950b.md",
+            "d2a27c21bcb5f6a3bbab43a824caa67ac0c5f458"
+          ],
+          [
+            "FREE_SPLINE_C813950B.md",
+            "7b3864d7764de94e12555bd2d78dbef884099617"
+          ],
+          [
+            "RUN_LOG_c813950b_20261203_before0927.md",
+            "0996d6e24e9db763c53fbdbe750fedfd0cce4c36"
+          ],
+          [
+            "amplitude_evidence_requirements_c813950b.json",
+            "50aba811cdcfab6d62fe4f3c66a63e4642c3a599"
+          ],
+          [
+            "amplitude_stability_c813950b.md",
+            "1bece498862ce8c7c0eab36b03c6246cfecbd2ee"
+          ]
+        ],
+        "results": [
+          [
+            "amplitude_c813950b",
+            "2548bc7a7397dca2d73d4068b722859b4f0f610c"
+          ],
+          [
+            "amplitude_stability_c813950b",
+            "0c0f20f0934000298c8984933b63fe83c16f0e66"
+          ],
+          [
+            "thickness_scaling_reference_c813950b.csv",
+            "f52683eea05baf42de0521bf66f9f1709303208f"
+          ],
+          [
+            "thickness_scaling_reference_c813950b.json",
+            "638020f3f930386363c4aca0920869416b31ee65"
+          ]
+        ],
+        "identical": true
+      }
+    },
+    "batch83_fixed_free_second_turn": {
+      "receipt": {
+        "path": "results/contact_H020_fixed_free_second_turn_received_4f20805d.json",
+        "bytes": 9706,
+        "sha256": "9555f05a0b69257ce1d6b3f92123340793d7ac666d913122ee41236f33df9596"
+      },
+      "native_stationary_steps": 144,
+      "native_spectrum_status": {
+        "inconclusive": 1,
+        "no_resolved_negative": 143
+      },
+      "terminal": {
+        "amplitude_ratio": 1.060677672572774,
+        "analytic_positive_used": true,
+        "exact_active_symmetric_difference": 0,
+        "exact_state": false,
+        "field": "144-0960257fadd1aacae42c7de32bde7138a8906c054e250c510a3d39936b46e2d0.npz",
+        "full_native_material_position_RMS_mm": 4.018966811959633e-06,
+        "index": 144,
+        "minus_force_N": 0.1387112570645661,
+        "native_spectrum": "no_resolved_negative",
+        "plus_force_N": 0.1387111198497359,
+        "potential_J": 0.0005881283676347427,
+        "same_at_native_local_resolution": true,
+        "stationary": true,
+        "theta_deg": 0.0,
+        "torque_Nm": -0.0014285502449716133
+      },
+      "first_work_J": 0.11159342307553151,
+      "second_work_J": 0.10751064105229888,
+      "prior_run": 47288469971,
+      "prior_main": "b202f59832a9ed342999f79504f57e466426099b"
+    },
+    "batch83_actual_chord_at_restricted_center": {
+      "receipt": {
+        "path": "results/a60_M9_actual_material_chord_received_4f20805d.json",
+        "bytes": 6704,
+        "sha256": "ef182f3eb65bf4590c98be8944ff77ec4d95905c5a5b1e345b5b5d201500ea8d"
+      },
+      "fixed_section_dimension": 3713,
+      "center_force_N": 3.479095288336262e-05,
+      "force_gate_N": 1e-07,
+      "critical_h_mm": null,
+      "new_deformed_spectrum": false
+    },
+    "batch83_first_phase_stability_and_L3_material_sources": {
+      "prepared_jobs": [
+        "H060-canonical-first5-full-fixed-phase-tangent-G3-G5",
+        "H150-12-actual-L3-anchors-source-G5-128-to-256",
+        "D150-3-actual-L3-anchors-source-G5-128-to-256"
+      ],
+      "canonical_first_point": {
+        "producer": "47256585748/1/H060-explicit-native-canonical-F5-natural-and-first5/15809750471/61b6102ff394f4ac712216ef1f9e97012bd17e9a4e3274a29817967aaf01340c",
+        "manifest_sha256": "ed47a3755654d13392e31d6fa2e416609564aa86e31851e82eff1f14a6d99d26",
+        "source_commit": "ca222279b815f65abe86d23bbe06302b993d87ba",
+        "entry_sha256": "1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c",
+        "contract": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+        "document": "points/H150_h060_first5_canonical_F5/point_result.json",
+        "document_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+        "field": {
+          "member": "points/H150_h060_first5_canonical_F5/states/a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542.npz",
+          "x_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+          "npz_sha256": "fa2ac8828b0e6002efa64a45e16ee8efc596551df138cda2e9d282bfa5518034",
+          "iteration": 7
+        }
+      },
+      "canonical_allowed": 3002,
+      "physical_source_orders": [
+        3,
+        5
+      ],
+      "new_equilibria_requested": 0,
+      "H150_L3_source_fields": 12,
+      "D150_L3_source_fields": 3,
+      "new_tangent_outcome": null,
+      "new_material_orbits_outcome": null
+    },
     "batch81_signed_curves_and_material_peaks": {
       "receipt": {
         "path": "results/H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json",
