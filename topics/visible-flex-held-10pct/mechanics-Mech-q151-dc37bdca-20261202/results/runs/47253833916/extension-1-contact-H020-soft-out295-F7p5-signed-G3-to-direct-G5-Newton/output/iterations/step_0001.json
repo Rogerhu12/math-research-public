@@ -1,0 +1,13 @@
+{
+  "status": "initial complete shoulder matrices checked",
+  "source_tiles": [
+    0,
+    1
+  ],
+  "calibration": {
+    "physical_relative_Frobenius": 6.4304686580615526e-15,
+    "physical_max_abs": 9.816591983735634e-13,
+    "allowed_relative_Frobenius": 6.068441737987947e-15,
+    "allowed_max_abs": 1.9120132677141774e-14
+  }
+}

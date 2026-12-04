@@ -1,0 +1,47 @@
+{
+  "kind": "fine_direction",
+  "iteration": 10,
+  "x_sha256": "8ed13624adf7c0263de115f3d9c1472e2aa7f250b8a193466097542238367a84",
+  "d_sha256": "8c3cce29d0eea6bebe33ef127bb7d6efaa30b3012c9cd8cac706546e2d792c95",
+  "material_linearization": "44a4dc0704eca27c85b640e1d03c515f404828423767d663062c818115b4ea3d",
+  "material_age": 4,
+  "pad_active_set": "02c5d9945666d94cc678be68ce04ff531933af9632854b3debea83bcb9f98f58",
+  "radius": 4.0,
+  "shift": 0.0008326229335363595,
+  "gradient_inf": 3.078019752445556,
+  "energy_before_J": 0.004256707754254335,
+  "slope_Nmm": -0.025920435400142584,
+  "trials": [
+    {
+      "alpha": 1.0,
+      "energy_J": 0.004299102987955952,
+      "gradient_inf": 3.9190559108253353,
+      "constraint": 1.622910640311597e-15,
+      "proper_pose": true,
+      "accepted": false
+    },
+    {
+      "alpha": 0.5,
+      "energy_J": 0.004263778914020927,
+      "gradient_inf": 0.9200460308376281,
+      "constraint": 1.6831310167969029e-15,
+      "proper_pose": true,
+      "accepted": false
+    },
+    {
+      "alpha": 0.25,
+      "energy_J": 0.004255630522325488,
+      "gradient_inf": 1.025182697275765,
+      "constraint": 1.817324633450499e-15,
+      "proper_pose": true,
+      "accepted": true
+    }
+  ],
+  "accepted": true,
+  "accepted_step_norm": 0.7330295757468748,
+  "gain_ratio": 0.18277397141189752,
+  "actual_delta_J": -1.077231928846345e-06,
+  "x_after": "545c9ded90f6eae508cced00fd7a78eec27b112a865a1fb91d5bb16616f08c7d",
+  "d_after": "b5cf90bb8be94ebcab5878a97d69efde014c15db9e0f04c45a362989ca73bda0",
+  "elapsed_s": 134.5841687469997
+}
