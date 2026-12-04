@@ -37,6 +37,8 @@ class Bridge:
         self.ng=self.low+1
         self.edge_idx=np.arange(0,self.ng,2)
         self.nparam=1+self.nclock+self.ng*self.nr+len(self.edge_idx)
+        from numpy.polynomial.legendre import leggauss
+        self.gl,self.gw=leggauss(24)
         self.xproj=grid(cfg["projection_stations"])
         self.xr=grid(cfg["fit_radial"])
         self.ua=2*np.pi*(np.arange(cfg["fit_angles"])+.31)/cfg["fit_angles"]
@@ -81,8 +83,11 @@ class Bridge:
         N[:,self.edge_idx]+=(xcol**2*(3.-2*xcol))*z[-len(self.edge_idx):][None,:]
         J0=self.d.P*self.l0
         M0=self.d.P**2*self.m0
-        R=cum(P**-2,x)
-        tail=R[-1]-R
+        # One common smooth finite weight on all grids. The Gauss nodes
+        # depend only on the queried x and the frozen polynomial clock.
+        nodes=x[:,None]+.5*(1.-x[:,None])*(1.+self.gl[None,:])
+        pnodes=self.model(z,nodes.ravel())[1].reshape(nodes.shape)
+        tail=.5*(1.-x)*((pnodes**-2)@self.gw)
         w=np.where((self.k%4==0)[None,:],-k*L*Pc,
                    (L*v)[:,None]-k**2*L**2*Pc*tail[:,None])
         W=(xcol*(1-xcol))**2*w
