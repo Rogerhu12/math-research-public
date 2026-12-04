@@ -35,3 +35,5 @@
 
 
 [完整历史索引和更早归档链](results-index-archive-2026-12-04-through-the-two-moving-flat-marks.md)。当前全族缺口见 [GAPS](GAPS.md)，各活动输入的唯一正式运行见 [HANDOFF](HANDOFF.md)。
+
+- [R938：更宽真硬盘／短回弯的完整新母体](results/R938-wider-exact-polar-disks-and-a-shorter-fold-increase-the-complete-thick-seed-material-margin.md)：已证 $D<4.699$、reach≥.499、硬宏余>.0752；同一固定U又由真近/远路迫任旋转g误>.247，须真改连接区。
