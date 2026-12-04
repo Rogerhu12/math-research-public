@@ -187,3 +187,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ### 2026-12-04 16:33 UTC：只续473743未完height根
 
 登记 `.github/workflows/visible-r938-extended-height-recovery-20261204.yml`。kernel163f0e70、entry9a0fe715、cfg `computations/extended-height-recovery-20261204.json`。恢复473743全部31成行、3个新anchor角集、已付校准和左cut；仅未成右cut/其后行改用longdouble居中熵求根，原固定全中心支持不变，截尾Gibbs质量显式报告。全部科学仅公开Actions，逐行checkpoint/总finally，不重已成行/原物理领/FD。
+
+## 2026-12-04，一张 Smyth 上盘与真实已弯的平外环下帽
+
+登记 `.github/workflows/visible-r938-one-smyth-cap-and-a-rolled-flat-round-southern-receiver-20261204.yml`。只用已付上盘，释放第二非圆盘及四分交换。新南盘含真实球面开区、回到水平的旋转片、显式保持欧氏度量的非圆柱弯外环；完整硬件先查径、曲率和内球中心。48种新切口/弯向/南极位置按两枚真实空间镜的有号曲率控制与末端位移选取。对有弧长交区的两镜求同一弧长，随后最多两件由物理经度下单位切向的 Bernstein 控制组装全环；两套持出读完整真实导数、固定度量、两向法球和跨相位短弦。0旧倾图、0旧双盘 Cauchy 或镜线重算。
