@@ -1,0 +1,60 @@
+{
+  "scope": "One actual polar-release field and one joint post-slip correction. No repeat release or phase scan.",
+  "files": [
+    {
+      "path": "scripts/contact_released_material_secant_4f20805d.py",
+      "bytes": 7438,
+      "sha256": "4d06e5376d817d03622317303d82c90d01ba4de54daff2bcab0d89fef0d6b6c8"
+    },
+    {
+      "path": "scripts/contact_H020_actual_downhill_secant_relax_4f20805d.py",
+      "bytes": 17828,
+      "sha256": "606ac7f19abeba7592491e13b705aea2a0b8a53f7c0e3ed5a55d951c271ea50b"
+    },
+    {
+      "path": "parameters/contact_H020_actual_downhill_secant_relax_4f20805d.json",
+      "bytes": 2096,
+      "sha256": "1e21b7c3190343d6dd105c219e588a5872b2756ab2e78c1bd0a9a26796675ce4"
+    },
+    {
+      "path": "parameters/contact_H020_actual_downhill_secant_relax_4f20805d_job.json",
+      "bytes": 503,
+      "sha256": "a2727d8b02d40436f8c5fe8e3bb35d39b7bcf0d8795a7bf677dc91bc7009c01a"
+    },
+    {
+      "path": "scripts/contact_H020_true_material_slide_received_4f20805d.mjs",
+      "bytes": 3806,
+      "sha256": "2e9767b523591f449d3237dbd363f1d04d32be699bb5ca3ca10531b26aaaefe0"
+    },
+    {
+      "path": "parameters/contact_H020_true_material_slide_received_4f20805d.json",
+      "bytes": 891,
+      "sha256": "bf0900d34b28883ae1aaa608004be0428ee6a9820eba240a3ecfd6b4bf1f5a34"
+    },
+    {
+      "path": "results/contact_H020_true_material_slide_received_4f20805d.json",
+      "bytes": 4719,
+      "sha256": "d1c8e8038f1f60e32c4d1a72fe06219098978e3e24ec3467e94c3283aa55644a"
+    }
+  ],
+  "job": {
+    "name": "contact-H020-released-true-slip-seed-to-free-shape-and-pose",
+    "script": "contact_H020_actual_downhill_secant_relax_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "{task}/parameters/contact_H020_actual_downhill_secant_relax_4f20805d.json",
+      "--plan-sha256",
+      "1e21b7c3190343d6dd105c219e588a5872b2756ab2e78c1bd0a9a26796675ce4",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "6500"
+    ]
+  }
+}

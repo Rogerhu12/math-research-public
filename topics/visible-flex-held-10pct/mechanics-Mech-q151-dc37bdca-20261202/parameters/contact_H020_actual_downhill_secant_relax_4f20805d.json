@@ -1,0 +1,44 @@
+{
+  "schema": "q151-actual-H020-polar-release-phase-secant-relaxation-v1",
+  "seed_archive": {
+    "run": "47265338412",
+    "case": "contact-H020-released-pole-K16-actual-downhill-material-slide",
+    "source_sha": "2ae8af2ab9e9aff26276b1d076f6057434114349",
+    "receipt_path": "results/runs/47265338412/extension-1-contact-H020-released-pole-K16-actual-downhill-material-slide/run.json",
+    "receipt_sha256": "e761f3a974adef9dd017246be71d4286df3d42d45d304d56a2970b3adffd5090",
+    "artifact_id": 15808832354,
+    "zip_bytes": 25795,
+    "zip_sha256": "eb963ebe226de38dcd1a043a82db82cbf4e47cc6d92eb1dab94dabc4265ed762",
+    "producer_sha256": "1b03a9989cca58ac72c70a1309fb28ad27c9f2f70f7dc7dacbbba47845c7f1d8"
+  },
+  "seed_sha256": "8e37400d22ac45b2fdba8a8de301341f0f01636896f66357e94394682e7bd5d0",
+  "original_scan_plan": "parameters/contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.json",
+  "original_scan_plan_sha256": "c58c21bf9016d0b0d48837e6a76777dd1afeb0f8910ab823a46b06fde6a9ade1",
+  "held_ritz_sha256": "a009d75f64bf9bcad140081f26aa3845555553adbcce56d5fbc4a3c7617b17ed",
+  "original_frame": {
+    "A_sha256": "8c5408997faafad6036038f4a9cce55cb32a64b809287b6156621d29575edd50",
+    "W_sha256": "b3469a06ab702736926b3312af5b4291c2dc962f1bcad13cadf976fbd20489d4",
+    "H0_sha256": "69b61ccf26c7b8f2a03b3626b778e18a97dd5df6c190ac98d3b67bf4ae5a2ab3"
+  },
+  "basis_sha256": "4d06e5376d817d03622317303d82c90d01ba4de54daff2bcab0d89fef0d6b6c8",
+  "hessian_step": 0.00002,
+  "restarts": 1,
+  "maxiter": 450,
+  "final_stationarity_N": 0.00002,
+  "theta_deg": 0,
+  "polar_release": true,
+  "retained_shell_coordinates": 825,
+  "world_pose": 6,
+  "extra_shape": 1,
+  "joint_dimension": 832,
+  "fixture": {
+    "gap": "fixed",
+    "end": "free",
+    "contact_grid": [
+      48,
+      1536
+    ],
+    "kp_N_per_mm3": 128
+  },
+  "scope": "Start on the signed 512-node descending material orbit at step -18. Vary every old shape coordinate and all six world-pose coordinates together with the measured additional displacement. Use independent phase work again at the corrected field."
+}
