@@ -1,0 +1,167 @@
+{
+  "plan_sha256": "a09f3e0cb7cd1aa6632e060643af2f6609e584f7370b74a87bb230e50fa57ead",
+  "producer_sha256": "8fce3867001bf5d74593b4085f037a405bd3b15e0a110baef83df47ab2159476",
+  "source_selection_sha256": "2ee999a2606a8bc0f309235967948b15b7934ff5ae26eabbc20947c06b51456b",
+  "thickness_mm": 0.8,
+  "stage": "all source and phase directions measured",
+  "fields": {
+    "h080-fixed-free-10": {
+      "origin_sha256": "1cb13d65b102b4c9d071f49d813aea79ff8627043e303243b83f213b98654094",
+      "x": "b3840d8d2743a1dbf02538c48b596e45185a4d55a98ff13549f3a5f171bd3cf4",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "added_phase_inf": 2.6880833000552626,
+      "original_source_inf": 0.08755116372667386,
+      "complete_expanded_source_inf": 2.6880833000552626,
+      "initial_sha256": "bd8d47bb8d761b658159e22353405b10617417ce6707fbd77c28312bd0e65810"
+    },
+    "h080-fixed-free-16": {
+      "origin_sha256": "979ea44c27b55ccb07d959dd90c75b83e1afeba1664e23f2f5ddf763d75348ce",
+      "x": "09f7bb4467e0f9599d2328fca47b12128a86febab3ec6d8c1bfbd5e028836e6e",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "added_phase_inf": 0.41994402629525124,
+      "original_source_inf": 0.1425154440523637,
+      "complete_expanded_source_inf": 0.41994402629525124,
+      "initial_sha256": "d59333a084a861caf914c808a3951b03916f64ce2ee570d2b8f42db929a4a8df"
+    },
+    "h080-fixed-free-54": {
+      "origin_sha256": "77280e8af207744675a9a430de7fda9ac5f6c20e0779a03891fb607a575a6589",
+      "x": "a0d3502d3c60333599dae4ef89924bf07976f4d881e70e3b1051fd3c9bddf97f",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "added_phase_inf": 0.2752218171396331,
+      "original_source_inf": 0.1716482888813097,
+      "complete_expanded_source_inf": 0.2752218171396331,
+      "initial_sha256": "c6a3038e9bf0f29730f440c6f15f216de0555131874dc1ae918d20a113198a51"
+    }
+  },
+  "phase_source": {
+    "retained": [
+      "rigid_rotation_0",
+      "rigid_rotation_1",
+      "rigid_rotation_2",
+      "revolution_minus_natural",
+      "phase_15",
+      "phase_30",
+      "phase_45",
+      "phase_60",
+      "phase_75",
+      "phase_90",
+      "phase_105",
+      "phase_120",
+      "phase_135",
+      "phase_150",
+      "phase_165"
+    ],
+    "added": [
+      "phase_7.5",
+      "phase_22.5",
+      "phase_37.5",
+      "phase_52.5",
+      "phase_67.5",
+      "phase_82.5",
+      "phase_97.5",
+      "phase_112.5",
+      "phase_127.5",
+      "phase_142.5",
+      "phase_157.5",
+      "phase_172.5"
+    ],
+    "native_coefficients": {
+      "phase_7.5": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+      "phase_22.5": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+      "phase_37.5": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+      "phase_52.5": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+      "phase_67.5": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+      "phase_82.5": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+      "phase_97.5": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+      "phase_112.5": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+      "phase_127.5": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+      "phase_142.5": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+      "phase_157.5": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+      "phase_172.5": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec"
+    }
+  },
+  "normalized_source_check": {
+    "passed": true,
+    "threshold": 1e-07,
+    "columns": [
+      {
+        "label": "phase_7.5",
+        "absolute_L2": 9.395094020009246e-13,
+        "reference_L2": 45.29960004588864,
+        "relative_L2": 2.0739905011284838e-14
+      },
+      {
+        "label": "phase_22.5",
+        "absolute_L2": 2.3106578819538002e-12,
+        "reference_L2": 31.093285208297768,
+        "relative_L2": 7.431372614615718e-14
+      },
+      {
+        "label": "phase_37.5",
+        "absolute_L2": 3.435703304120372e-12,
+        "reference_L2": 53.82584270715365,
+        "relative_L2": 6.382999561776958e-14
+      },
+      {
+        "label": "phase_52.5",
+        "absolute_L2": 4.047686757524938e-12,
+        "reference_L2": 33.57458374673735,
+        "relative_L2": 1.2055806225500193e-13
+      },
+      {
+        "label": "phase_67.5",
+        "absolute_L2": 4.368408922524265e-12,
+        "reference_L2": 54.75567329806683,
+        "relative_L2": 7.978002386610216e-14
+      },
+      {
+        "label": "phase_82.5",
+        "absolute_L2": 4.587292724497245e-12,
+        "reference_L2": 35.33608049866428,
+        "relative_L2": 1.298189459544232e-13
+      },
+      {
+        "label": "phase_97.5",
+        "absolute_L2": 4.56212456190088e-12,
+        "reference_L2": 53.80895816684436,
+        "relative_L2": 8.478373708249827e-14
+      },
+      {
+        "label": "phase_112.5",
+        "absolute_L2": 4.8062969671176656e-12,
+        "reference_L2": 35.41016307479649,
+        "relative_L2": 1.357321330874805e-13
+      },
+      {
+        "label": "phase_127.5",
+        "absolute_L2": 4.415319514727656e-12,
+        "reference_L2": 53.91206909665794,
+        "relative_L2": 8.189853568431055e-14
+      },
+      {
+        "label": "phase_142.5",
+        "absolute_L2": 5.278552993141944e-12,
+        "reference_L2": 36.98451599119074,
+        "relative_L2": 1.4272332222488003e-13
+      },
+      {
+        "label": "phase_157.5",
+        "absolute_L2": 3.843917817356662e-12,
+        "reference_L2": 58.293635012150474,
+        "relative_L2": 6.594060940882228e-14
+      },
+      {
+        "label": "phase_172.5",
+        "absolute_L2": 8.842042200344773e-12,
+        "reference_L2": 56.289749990505044,
+        "relative_L2": 1.570808575599687e-13
+      }
+    ]
+  },
+  "common_source": {
+    "new_geometry_tiles": 2218,
+    "restored": 0,
+    "fields": 3,
+    "rule": "g5t512"
+  }
+}
