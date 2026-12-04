@@ -136,13 +136,16 @@ class PositiveClock:
         target=u if self.kind=='angular' else q
         source=target.copy();lo=np.zeros_like(source);hi=np.full_like(source,TAU if self.kind=='angular' else 1.)
         which=1 if self.kind=='angular' else 0
-        for unused in range(64):
+        for unused in range(84):
             f=self.forward(q,source) if self.kind=='angular' else self.forward(source,u)
             error=f.v-target;der=f.g[:,which]
             if der.min()<=0:raise ArithmeticError('A positive clock has lost its actual derivative')
             if abs(error).max()<3e-13:break
             hi=np.where(error>0,source,hi);lo=np.where(error<0,source,lo)
-            candidate=source-error/der;inside=(candidate>lo)&(candidate<hi)
+            candidate=source-error/der;width=hi-lo
+            # A valid Newton step can oscillate arbitrarily close to the two old endpoints.
+            # Require central progress, and use only bisection after twenty attempts.
+            inside=(candidate>lo+.1*width)&(candidate<hi-.1*width)&(unused<20)
             source=np.where(abs(error)<1e-14,source,np.where(inside,candidate,(hi+lo)/2))
         f=self.forward(q,source) if self.kind=='angular' else self.forward(source,u)
         if abs(f.v-target).max()>2e-11:
