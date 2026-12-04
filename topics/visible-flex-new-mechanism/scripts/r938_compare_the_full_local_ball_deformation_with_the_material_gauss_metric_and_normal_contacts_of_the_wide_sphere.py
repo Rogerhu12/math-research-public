@@ -161,7 +161,13 @@ def choose(gs,controls,R,b,op):
     nz=np.max(abs(T),axis=1)>1e-13;T=T[nz]
     H=np.vstack((np.c_[D,-tag],np.c_[T,np.zeros((len(T),6))],np.c_[-T,np.zeros((len(T),6))]))
     rhs=np.r_[-r,np.ones(2*len(T))]
-    sol=linprog(np.r_[np.zeros(n),weights/base],A_ub=H,b_ub=rhs,bounds=[(-op['coefficient_limit'],op['coefficient_limit'])]*n+[(0,None)]*6,
+    # Penalize unused control amplitudes so that inactive patches do not consume the global derivative budget.
+    from scipy.sparse import csr_matrix,eye,hstack,vstack
+    old_rows=len(rhs);HH=hstack((csr_matrix(H),csr_matrix((old_rows,n))))
+    zeros=csr_matrix((n,6));unit=eye(n,format='csr')
+    H=vstack((HH,hstack((unit,zeros,-unit)),hstack((-unit,zeros,-unit))),format='csr')
+    rhs=np.r_[rhs,np.zeros(2*n)]
+    sol=linprog(np.r_[np.zeros(n),weights/base,np.full(n,op['coefficient_cost'])],A_ub=H,b_ub=rhs,bounds=[(-op['coefficient_limit'],op['coefficient_limit'])]*n+[(0,None)]*(6+n),
                 method='highs',options={'time_limit':op['seconds']})
     if not sol.success:raise RuntimeError(str(sol.message))
-    return sol.x[:n],dict(rows=len(rhs),controls=n,working_peaks=base.tolist(),predicted=sol.x[n:].tolist(),objective=float(sol.fun))
+    return sol.x[:n],dict(rows=len(rhs),controls=n,working_peaks=base.tolist(),predicted=sol.x[n:n+6].tolist(),objective=float(sol.fun))
