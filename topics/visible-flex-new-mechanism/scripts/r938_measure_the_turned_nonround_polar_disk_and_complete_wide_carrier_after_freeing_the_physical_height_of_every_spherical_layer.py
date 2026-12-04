@@ -118,7 +118,14 @@ def main():
             return float(ws@np.array([rad*max(a['curvature'],o['fixed_shoulder_peak']),
                 1+o['dynamic_ball_weight']*max(q['penetration'] for q in a['balls'])/rad,
                 b['maximum']+.15*b['rms'],o['bounded_distance_weight']*hp['spread']]))
-        weights=np.asarray(o['shell_select_weights']);small=sites(o['shell_seed_grid'],o['shell_seed_material'],o['shell_seed_paths'])
+        weights=np.asarray(o['shell_select_weights']);paid=None;small=None
+        if 'measured_seeds' in cfg:
+            parent_receipt=load('measured_seeds','summary')
+            paid=parent_receipt['recipes']
+            if len(paid)!=len(o['shell_seeds']) or parent_receipt['physical_window']!=proof or parent_receipt['knots']!=knots.tolist() or parent_receipt['turn']!=list(turn):
+                raise ValueError('Recovered physical pose seeds belong to another world')
+            d['recovered_seed_readings']=len(paid)
+        else:small=sites(o['shell_seed_grid'],o['shell_seed_material'],o['shell_seed_paths'])
         options=[]
         for j,(wx,wy,wz,shapeamp) in enumerate(o['shell_seeds']):
             p=zero.copy();p[-3:]=wx,wy,wz
@@ -127,7 +134,12 @@ def main():
             co[:,1]=shapeamp*.65*np.cos(2*np.pi*y)
             domain=shell.chart_bound(p,spec[0])
             if not domain['passed']:raise ValueError('A pose seed lost its ambient diffeomorphism')
-            info,_=read(small,p,initial_labels);cost=merit(info,weights)
+            if paid is None:info,_=read(small,p,initial_labels)
+            else:
+                row=paid[j]
+                if row['index']!=j or row['domain']!=domain:raise ValueError('Seed domain or order changed')
+                info=row['field']
+            cost=merit(info,weights)
             options.append((cost,j,p.copy()));d['recipes'].append(dict(index=j,field=info,cost=cost,domain=domain));save()
         del small
         best=min(options,key=lambda x:x[0])
@@ -140,7 +152,10 @@ def main():
             d['branches'].append(log);save()
             for i,stage in enumerate(o['shell_steps'][branch]):
                 ws=np.array(stage[3:]);w0,lin=read(work,p,labels,True);h0,_=read(held,p,labels)
-                ds,dl,direction=ops.proposal(p,labels,lab,shell,spec[0],*lin,ws,stage[:3],o)
+                def checkpoint(ds,dl,epi):
+                    log['last_linear_solution']=file('raw-physical-direction-%d-%d.npz'%(branch,i),p=p,l=labels,ds=ds,dl=dl,epigraph=epi)
+                    save()
+                ds,dl,direction=ops.proposal(p,labels,lab,shell,spec[0],*lin,ws,stage[:3],o,checkpoint=checkpoint)
                 rec=dict(index=i,work=w0,check=h0,direction=direction,accepted=False,trials=[])
                 log['stages'].append(rec);rec['direction_file']=file('shell-and-cap-direction-%d-%d.npz'%(branch,i),shape=p,labels=labels,ds=ds,dl=dl);save()
                 if i==0:
