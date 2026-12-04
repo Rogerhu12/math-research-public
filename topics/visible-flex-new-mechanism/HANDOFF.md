@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 17:24 UTC。** 全部README标准达到前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 17:20 UTC。** 全部README标准达到前持续，每条结论即推。
 
 ## 实际同步与规则
 
