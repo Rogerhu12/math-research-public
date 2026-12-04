@@ -4,7 +4,7 @@
 
 ## 1. Precise statement
 
-Let $g_*$ be the complete rotational reference retained in run 47440422676, defined by the final member identified below. Its two polar disks have Euclidean radius $a=1.003$; on the annulus
+Let $g_*$ be the complete rotational reference retained in run 47440422676, defined by the final member identified below. Its two polar disks have Euclidean radius $a$, the exact binary parameter represented by 1.003 in the retained configuration; on the annulus
 $$
  g_*=\lambda(q)^2\,dq^2+p(q)^2(du+\alpha(q)dq)^2,\qquad
  \lambda=6e^{v_\lambda},\quad p=p_0e^{v_p}.
