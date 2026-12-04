@@ -80,10 +80,11 @@ class Donor:
         Kpos=h*h*(-np.expm1(-2*we))
         Kneg=-np.min(ell)/4
         def K(x):
-            return Kpos+(Kneg-Kpos)*step((x-.25)/.25)
-        # The numerical taper uses the value Kpos on its first quarter.
-        # K, P and its first two traces match at a=1; a short segment of
-        # analytic Smyth continuation is not assumed for this finite clock.
+            theta=step((x-.25)/.25)
+            if theta==1.: return Kneg
+            qq=brentq(lambda z:sol.sol(z)[2]-(1.+x*width),qe-1e-12,qe+2.1*width+1e-12,xtol=5e-15)
+            exact_K=h*h*(-np.expm1(-2*sol.sol(qq)[0]))
+            return exact_K+(Kneg-exact_K)*theta
         def c_rhs(x,S):
             ell,m,P,v=S
             n=(K(x)+m*m)/ell
