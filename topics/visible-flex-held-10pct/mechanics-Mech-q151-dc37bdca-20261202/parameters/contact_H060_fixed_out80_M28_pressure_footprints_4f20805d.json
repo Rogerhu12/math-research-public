@@ -1,0 +1,269 @@
+{
+  "schema": "H060-actual-pressure-footprints-at-M28",
+  "anchor": {
+    "run": "47213375578",
+    "case": "contact-H060-fixed-free-80-K24-M24-to-M28",
+    "source_sha": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+    "receipt_path": "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/run.json",
+    "receipt_sha256": "1b05d9a033ff966df7f71aebcbcc8cb52994eeddbc94243d70b750be3fd9b72f",
+    "artifact_id": 15782136398,
+    "zip_bytes": 206056958,
+    "zip_sha256": "f076ca7fef406d695929384cfdc9d381041bc844fd859188468bad127a650c6a",
+    "kind": "registered-angular-peak",
+    "h_mm": 0.6,
+    "index": 16,
+    "theta_deg": 80,
+    "direction": "increasing",
+    "producer_sha256": "6b5654ed33af71d1444b1ce2ee1a7f61de2b675ffad45e18b4097180cb056f74",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "5a91f74b8221574f3e58cab2c606c6613b4989192ce9c192809e4ff9b60837fd",
+    "endpoint": "completed/0349c9f334aa3583658bf41031e9ec3db4562a033950ea7120497c28611d8d7a.npz",
+    "endpoint_sha256": "0349c9f334aa3583658bf41031e9ec3db4562a033950ea7120497c28611d8d7a",
+    "x_sha256": "27af91c3334ffa00e8fdbcc4f6607ef51b799d6f457f33305bf8966f53de7d8c",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "registered_parent_x_sha256": "1d8bdedc7cd69b164e388540e1bb942e661bb6ed1127c6c64fc9c9791f1c9bea",
+    "registered_control": {
+      "K": 24,
+      "M": 28,
+      "theta_deg": 80,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 256,
+      "W_sha256": "d90a3a57986e8e3f41cb9fb598c3fcbc465db3bacb07a302bb701ac30f41d42b",
+      "A_sha256": "d071877045664d7197ae115be3936cb402fb1a18504281f9609f854223568376"
+    },
+    "declared_spectrum": {
+      "dimension": 4113,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0005970040754859454,
+      "tolerance": 0.0002,
+      "projected_inf": 4.117664431646517e-09
+    },
+    "effective_classification": "resolved_positive",
+    "matrix_block_rows": 128,
+    "original_source": {
+      "run": 46979218720,
+      "case": "resume-contact-h060-fixed-free-L2",
+      "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+      "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+      "artifact_id": 15670344876,
+      "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+      "zip_bytes": 1337051
+    }
+  },
+  "original": {
+    "run": 46979218720,
+    "case": "resume-contact-h060-fixed-free-L2",
+    "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+    "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+    "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+    "artifact_id": 15670344876,
+    "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+    "zip_bytes": 1337051
+  },
+  "pressure_peaks": [
+    {
+      "label": "plus",
+      "area_mm2": 2.192545778362717,
+      "pressure_peak_material": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0018712991071635238,
+        "u": 0.2045307717180855
+      },
+      "reference_midsurface_body_mm": [
+        67.87057406043513,
+        12.171145397043356,
+        -0.11392595696920972
+      ],
+      "current_midsurface_body_mm": [
+        51.326491246369514,
+        7.788055051465024,
+        0.013633338197604941
+      ],
+      "current_exterior_body_mm": [
+        51.61317937294432,
+        7.876428050275217,
+        0.013995501355759155
+      ]
+    },
+    {
+      "label": "minus",
+      "area_mm2": 2.192545778362717,
+      "pressure_peak_material": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0018712991071635238,
+        "u": 3.3461234253078787
+      },
+      "reference_midsurface_body_mm": [
+        -67.87057406043512,
+        -12.171145397043356,
+        -0.11392595696920972
+      ],
+      "current_midsurface_body_mm": [
+        -51.32649124637108,
+        -7.788055051460482,
+        0.01363333819807637
+      ],
+      "current_exterior_body_mm": [
+        -51.61317937294568,
+        -7.8764280502706026,
+        0.013995501356229529
+      ]
+    }
+  ],
+  "radius_factors": [
+    5
+  ],
+  "measured_peak_locations": {
+    "middle_min": {
+      "strain": -0.0013761935976951824,
+      "chart": "shoulder",
+      "side": -1,
+      "q": 0.029990687024140747,
+      "u_rad": 3.727573314562108,
+      "sample": "hotspot zoom 2",
+      "reference_midsurface_body_mm": [
+        -54.81383689073227,
+        -31.14280882844655,
+        -1.8257003632677768
+      ],
+      "current_midsurface_body_mm": [
+        -42.069245616057174,
+        -28.98031333895604,
+        -1.6951479042039703
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 100.3872328112681,
+        "minus": 23.188970251356036
+      }
+    },
+    "middle_max": {
+      "strain": 0.0024902883934006166,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0,
+      "u_rad": 3.347657406095764,
+      "sample": "hotspot zoom 2",
+      "reference_midsurface_body_mm": [
+        -67.83770281841396,
+        -12.258558958860359,
+        0
+      ],
+      "current_midsurface_body_mm": [
+        -51.2990197213281,
+        -7.877194218271335,
+        0.1278444911887937
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 103.81429853469832,
+        "minus": 0.1474607175331414
+      }
+    },
+    "exterior_min": {
+      "strain": -0.010324108608071005,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.06126746740860068,
+      "u_rad": 0.10354370318228079,
+      "sample": "hotspot zoom 2",
+      "reference_midsurface_body_mm": [
+        69.6216930721434,
+        6.278203755063249,
+        3.7288410721232137
+      ],
+      "current_midsurface_body_mm": [
+        53.285063616729175,
+        1.9491485196987348,
+        3.8467051154641494
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 7.254052278989765,
+        "minus": 105.13364344257886
+      }
+    },
+    "exterior_max": {
+      "strain": 0.008980322868640287,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.23418665640783656,
+      "u_rad": 1.9297478311601364,
+      "sample": "hotspot zoom 2",
+      "reference_midsurface_body_mm": [
+        -22.58987832902479,
+        52.73958683580412,
+        13.49453017905577
+      ],
+      "current_midsurface_body_mm": [
+        -26.329882555726776,
+        66.80423018673297,
+        14.270443246085277
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 98.57321110949552,
+        "minus": 79.95058531267196
+      }
+    },
+    "interior_min": {
+      "strain": -0.008234360874946396,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.2860344953836231,
+      "u_rad": 4.924845319506851,
+      "sample": "hotspot zoom 2",
+      "reference_midsurface_body_mm": [
+        13.776500372174361,
+        -56.659982914939974,
+        15.902197093363617
+      ],
+      "current_midsurface_body_mm": [
+        17.17064251409093,
+        -69.29775598764874,
+        17.182338087642965
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 86.04422519236185,
+        "minus": 93.6486255394683
+      }
+    },
+    "interior_max": {
+      "strain": 0.01230140954306935,
+      "chart": "shoulder",
+      "side": -1,
+      "q": 0.03208635283417598,
+      "u_rad": 3.3402431656209837,
+      "sample": "hotspot zoom 2",
+      "reference_midsurface_body_mm": [
+        -68.00719953701537,
+        -11.839913924065566,
+        -1.953356861162121
+      ],
+      "current_midsurface_body_mm": [
+        -51.49107106036751,
+        -7.463268015715648,
+        -1.8283166742649093
+      ],
+      "current_midsurface_chord_to_pressure_peak_mm": {
+        "plus": 103.95887049139999,
+        "minus": 1.8775923365244678
+      }
+    }
+  },
+  "implementation": {
+    "contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
+    "contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+    "contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "contact_footprint_source_tangent_4f20805d.py": "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a",
+    "contact_held_material_equator_4f20805d.py": "b30b842d2121a13ca436ce9add7b95f845e66a5a2635c083a9ac154b7f8471a2",
+    "contact_source_higher_angular_terminal_4f20805d.py": "ff1c7704c61595a9e029bf38a6fc38ef389d9d68277b60a0656e199c0695de94",
+    "contact_material_shoulder_moments_4f20805d.py": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_footprint_reference_metric_4f20805d.py": "b29c244b2b0ef31f37db0d67551f2ef165617b61c69fa25b51680d3ad2cf64d3",
+    "contact_held_peak_material_locations_4f20805d.py": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7"
+  },
+  "scope": "Preserve each original physical shell direction, the upper six averages, the two fixed centers and the measured fine pad rule. Add six smooth scalar shapes times three Cartesian directions per actual pressure footprint. Compare neighboring displacement spaces at this one actual loading state. Retain unresolved quantities and all independent source and strain-peak checks. The common reference metric uses the signed native old H0 and the exact old/local and local/local blocks on the same native rule. The 36 new directions remain intact if that rule cannot normalize them; that case explicitly leaves common-native near-zero and stationary margins unresolved."
+}

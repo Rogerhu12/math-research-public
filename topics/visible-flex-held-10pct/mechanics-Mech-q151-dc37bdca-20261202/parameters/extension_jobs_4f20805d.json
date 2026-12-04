@@ -1,16 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Refine independent controls at three signed hand states, and resolve only the three remaining previously measured D150 zero-degree membrane peaks on the angular grid.",
+  "purpose": "Test two actual hand fields, continue the three missing H150 low-thickness amplitude routes, and distinguish the actual K65/M7 thickness-center and fixed 0.005 mm barrier comparisons on their registered 64 material rings.",
   "source_parameters": [
-    "parameters/contact_H020_soft_return295_K16_K20_on_fine_pads_4f20805d.json",
-    "parameters/contact_H060_fixed_out30_M28_penalty_256_4f20805d.json",
-    "parameters/contact_H080_fixed_sync_return310_K16_K20_4f20805d.json",
-    "parameters/amplitude_D150_three_actual_a0_i4_to6_membrane_peak_512_4f20805d.json"
+    "parameters/contact_H020_fixed_out90_K24_M8_penalty_256_4f20805d.json",
+    "parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
+    "parameters/amplitude_H150_h010_three_actual_i13_to23_4f20805d.json",
+    "parameters/fold_actual_K65_M5_to_M7_original64_signed_fetch_4f20805d.json",
+    "parameters/fold_actual_a90_h005_64ring_K65_M5_to_M7_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H020-soft-return295-K16-to-K20-on-fine-pads",
-      "script": "contact_soft_history_fine_pad_ritz_successor_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -19,29 +18,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H020_soft_return295_K16_K20_on_fine_pads_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_out90_K24_M8_penalty_256_4f20805d.json",
         "--plan-sha256",
-        "f34a9028e14fa82bf8dfbe05a319235fb8ea1138df6711cabe3a290771808182",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "{task}/parameters/contact_H060_fixed_out30_M28_penalty_256_4f20805d.json",
-        "--plan-sha256",
-        "8d8995051b07a74406ec666dc9f3ff3bfc669ed4a1a989f37863a06134286f75",
+        "8fae901564adecc44f504226d838ec6b98c10b349d7e53f26e606bea26f72437",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -49,12 +28,10 @@
         "--tile-rings",
         "4"
       ],
-      "name": "contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads",
-      "script": "contact_H060_30_M28_fixed_penalty_256_4f20805d.py"
+      "name": "contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads",
+      "script": "contact_thin_fixed_K24_same_pad_penalty_4f20805d.py"
     },
     {
-      "name": "contact-H080-fixed-sync-return310-K16-to-K20",
-      "script": "contact_fixed_sync_branch_K16_K20_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -63,20 +40,22 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H080_fixed_sync_return310_K16_K20_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
         "--plan-sha256",
-        "8e3c51633447dba1952fad84231f9c030c2edecd0fd9b3e65c42544bd24ea574",
+        "623c598b7829d5ec0cce5b20b4d5293c68e7a3a7f21ac185f4903689aca51b09",
         "--minutes",
         "270",
         "--kernel-cache-mib",
         "6500",
         "--tile-rings",
         "4"
-      ]
+      ],
+      "name": "contact-H060-fixed-out80-M28-local-trials-at-actual-pressure-peaks",
+      "script": "contact_H060_80_pressure_footprints_4f20805d.py"
     },
     {
-      "name": "D150-three-actual-membrane-peaks-i4-i5-i6-source-angle512",
-      "script": "amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py",
+      "name": "H150-h010-three-actual-positive-i13-to23",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -85,11 +64,51 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_D150_three_actual_a0_i4_to6_membrane_peak_512_4f20805d.json",
+        "parameters/amplitude_H150_h010_three_actual_i13_to23_4f20805d.json",
         "--plan-sha",
-        "48355b40c0bffee48cb7588af7e2da98432eb4e826af6d59a5e217140c6d1689",
+        "785dbac042da21ef8f4df59203ec95dceded849c6857734434aaf71cc754c309",
         "--minutes",
-        "258"
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_K65_M5_to_M7_original64_signed_fetch_4f20805d.json",
+        "--request-sha",
+        "3683e4ef111423b9164b5cefb64b65c2712c74f27e5e18f71ada94225b5a2422",
+        "--minutes",
+        "278",
+        "--resume",
+        "47168598134/1/fold-source-a90-actual-K65-M5-to-M7-G3-G5/15787279082/c3af7b89490e5ace03e89cb472cf16e7f3d926b4f586ff57cb8e623bddaf4a31"
+      ],
+      "name": "fold-a90-original64-K65-M7-continue-actual-G3-outer-budget",
+      "script": "fold_K65_source_M5_to_M7_center_4f20805d.py"
+    },
+    {
+      "name": "escape-a90-h005-original64-K65-actual-M5-to-M7",
+      "script": "fold_common_h005_actual_K65_M5_to_M7_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_a90_h005_64ring_K65_M5_to_M7_4f20805d.json",
+        "--request-sha",
+        "38b6497d77cc6c670bcdc29fb8be21f128b4e7ef619fa7d88b42701f34675542",
+        "--minutes",
+        "274"
       ]
     }
   ]

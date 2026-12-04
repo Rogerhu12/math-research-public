@@ -1,0 +1,51 @@
+{
+  "schema": "q151-H020-actual-outgoing-90-K24-M8-double-penalty-v1",
+  "anchor": {
+    "run": "47227661233",
+    "case": "contact-H020-fixed-free-90-K24-M8-measured-finer-pads",
+    "source_sha": "8256d58f543dd5bdef4c200d7d70c58d652b43f9",
+    "job_id": 144686202703,
+    "receipt_path": "results/runs/47227661233/extension-1-contact-H020-fixed-free-90-K24-M8-measured-finer-pads/run.json",
+    "receipt_sha256": "476880b0989fc8692ca8c63f849e011a8ddc2265f13e9eb1fe87fb72c7465f1c",
+    "artifact_id": 15784989078,
+    "zip_bytes": 125193,
+    "zip_sha256": "35bb8d3ae6863c1c28e9025b9a1b6960c4d2c19aa093801725319f53d74ba49e",
+    "h_mm": 0.2,
+    "theta_deg": 90.0,
+    "index": 18,
+    "direction": "increasing",
+    "producer_sha256": "7b22ef1e574ccc4ae59478ed34db4656b200ad596b32306701358afcd2616b12",
+    "producer_plan": "parameters/contact_H020_fixed_free_90_K24_M8_finer_pad_4f20805d.json",
+    "producer_plan_sha256": "b39601b05058ae61d473bca39ceed9f7f75d0ad0b4cb9671a4f3ee1a79097883",
+    "summary_sha256": "5f7cdc04d3163b99675a0265a937e551681d203e28e221662870eb147f14e8a5",
+    "detailed_sha256": "9377e6be61f98df8834654b670e4c963a17e28496adf81ee0e8cf1a232a8832a",
+    "declared_spectrum": {
+      "dimension": 1233,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0010774955793141174,
+      "projected_inf": 1.3790416364400926e-07,
+      "tolerance": 0.0002
+    },
+    "effective_classification": "resolved_positive",
+    "spectrum_sha256": "a1fb593e6343520eb998cbd16bfbdcdaaa13bfbb5a7758998eb775ae3783db03",
+    "endpoint": "completed/bea33e6ea00c2deabcf7903f8a081ae73ad48ee4064077cfec520fd3ff97a049.npz",
+    "endpoint_sha256": "bea33e6ea00c2deabcf7903f8a081ae73ad48ee4064077cfec520fd3ff97a049",
+    "x_sha256": "42531d6a31111786a4a6b725d08def1ee9b87249cffe27e90751bae10aede83c",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "loader_sha256": "d96a414c8e549a7f62a580b90e9ede838a32c69cc42862450dc33c6c74c7e10b",
+  "fixed_pad": [
+    96,
+    3072
+  ],
+  "penalties": [
+    128.0,
+    256.0
+  ],
+  "matched_face_grid": [
+    48,
+    512
+  ],
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "scope": "Keep the measured two fixed fingers, both zero travels, all 1233 allowed coefficients and the same G5 material and 96 by 3072 pad rules. Re-equilibrate at 256 N/mm^3 using the actual doubled-penalty residual of the signed i18 terminal. The previous radial and angular displacement space comparisons retain their own limits."
+}
