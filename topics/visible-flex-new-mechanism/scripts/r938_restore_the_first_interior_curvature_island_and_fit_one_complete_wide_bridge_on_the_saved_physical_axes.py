@@ -141,7 +141,7 @@ def main():
             rims=np.stack((f['hard_left'],f['hard_right_rotated']))
         opt={**cfg['chamber'],**cfg['resolved']}
         def signature(C,W,Q,gate,level):
-            return isle.audit(C,W,Q,src['radial_knots'],opt['sign_scale'],gate,*level)
+            return isle.audit(C,W,Q,src['radial_knots'],opt['sign_scale'],gate,*level,negative_blend=opt['negative_curvature_blend'] if gate[0]>0 else 0.)
         former=signature(src['controls'],src['W'],src['Q'],[-2.,-1.],opt['initial_enclosure'])
         doc['original_signature']=former;save()
         x=1./(len(src['physical'])-1);component=None;open_group=[]
