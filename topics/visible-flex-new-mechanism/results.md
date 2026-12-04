@@ -2,8 +2,8 @@
 
 ## 单个真闭球向全相位的转移（2026-12-04）
 
-- [一个光滑标记在所有时刻及所有精化层保持同一度量、严格法管和非合同像](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)。真闭球的完整扫片、全域法管余量和非圆腰的两轴材料弦是前件。新增体积的中心惯性矩给两个时刻间严格为正的像距下界，也允许未知外环失去中央反演对称。主线 db1c7cee。
-- [真实宽圆柱腰的一块固定平滑压痕](results/R938-the-true-wide-cylindrical-waist-carries-one-fixed-mark-with-the-same-diameter-through-the-entire-slide.md)把第三条静态路线也接到完整全相位要求。圆腰上的横弦和竖弦使每个时刻精确保住同一直径，给定整闭球的统一厚度余量后，固定体积的移动标记给所有精化层同一下界。主线 a56da412。
+- [完整 relieved 真肩上的一个固定内凹标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)。保整段 $.24$ 真肩、水平镜交换两材料半球、$2\le D\le2.5$ 的静态闭球只须原全 reach $\ge D/10$。同一标记给全部时刻与加密层同度量、同直径和统一正像距；达到等号亦可。整环可以离开中心球。主线 95cafe4a。
+- [真实宽圆柱腰上的固定平滑压痕](results/R938-the-true-wide-cylindrical-waist-carries-one-fixed-mark-with-the-same-diameter-through-the-entire-slide.md)。宽腰上的弦保住每一相位的真实直径，移动体积的中心矩区分其像。在带真 $\pm.01$ 圆柱领和上下镜的完整闭球上，原全局 reach $\ge D/10$ 自动使自由片和两硬端避开中央薄层，故同一标记也允许达到等号。主线 204b9f1e。
 - [保持两端材料标签时增长中环的径长](results/R938-lengthening-the-interior-radial-metric-increases-every-registered-through-geodesic-length.md)。穿越型 Clairaut 测地线有严格正的长度导数，两端切向角的变化可在选钟前控制。原固定 [spindle 径钟](results/R938-the-exact-registered-relief-shoulder-and-spindle-cannot-be-joined-thickly-on-the-admitted-rational-metric.md)被真硬口的两条斜线排除；[改径长的实际返回](https://github.com/Rogerhu12/math-research-public/actions/runs/47278568043)已使同两项超额翻负。主线 4e62beab。
 - [旧 $+80$ 材料斜线在 $10^{-6}$ 误差下仍排除十分之一直径的法管](results/R938-the-original-registered-spindle-diagonal-excludes-ten-percent-reach-at-one-part-per-million-metric-error.md)。在真实闭面上校准最短路，再用真双端邻点约束其空间切向；原来仅适用于精确等距的两口障碍，现在在规定单次容差仍有 $>.0087$ 的余量。主线 f25f4198。
 - [光滑负肩的一维真钟与早截长盘的有向排除](results/R938-the-true-smooth-shoulder-generates-the-excluded-early-cut-long-polar-clock.md)。384 个区间的误差传到全部三项接圈系数，原幸存圆扇见证现适用于相同的真肩。转窗内存盘的二阶比较值与真正的 $p_{ss}$ 分列。主线 b8e13f31。
