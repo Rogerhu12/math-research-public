@@ -854,3 +854,16 @@ node scripts/receive_actual_90_M7_center_H010_paths_D_peaks_4f20805d.mjs . param
 ```
 
 0.6 mm手持的高阶加载从自然态开始，以5°实走至35°。30°留有独立高阶实场，可比系数、两指行程和可观量。H150两种厚度、各五角的固定幅续段均取该厚度与角度自己的i7、i8原场，按顺序到i23。薄壁0.005 mm的K81能量角读保留原G5/128，仅积奇半格；90°/K65的M9折点用不同母场。[九项实际运行命令](parameters/extension_jobs_4f20805d_batch66.json)，SHA256 `420e3adb51de0b69deaff9366e44ea821645895781cb61184a0325eaedfc0b82`。
+
+### 11.80 第六十七批的固定材料首点、同角两支与未决中面峰（4f20805d）
+
+固定材料字典直接引用#62的3009维几何与16组源网回执。首项检查原生缓存重载前后的逻辑数组与15个原生物理列、15条三角行，全部符合才继续天然积分及平衡。H150/.4软指270°保持96×3072细指垫、原K24及两个实际弹簧行程，由M8升至M12；独立副读用0.8 mm固定/同步去、返310°各自的原场、七约束行和自然度量回放。固定幅路径中面峰只补256至512的奇角，并在实际赤道、原肩环保留256与512的配对实测。全部原始调用、工件、参数和SHA见[三项冻结请求](parameters/extension_jobs_4f20805d_batch67.json)及[固定材料首点恢复说明](notes/canonical_F5_replay_identity_and_cache_recovery_4f20805d.md)。
+
+108个定幅实态的汇总复用原H8、D40两个受签回件，从H60的真实CSV和0.010 mm K81两根的变分读数重建其余部分。由工程目录运行：
+
+```sh
+node scripts/receive_actual_108_fixed_fields_and_K81_angular_4f20805d.mjs . parameters/receive_actual_108_fixed_fields_and_K81_angular_4f20805d.json /tmp/q151-67-angular.json
+cmp /tmp/q151-67-angular.json results/actual_108_fixed_fields_and_K81_angular_received_4f20805d.json
+```
+
+相邻能量、反力和驻点通过只用于相应场及积分轴。工作点中面峰、材料变形空间和所受控制的稳定性分别查询对应栏。

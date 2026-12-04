@@ -104,9 +104,7 @@ def prepared_model(a, plan, docs, tmp):
     gp, geometry_docs, chart, _, geometry_proof = first.qualified_geometry(a, plan, tmp)
     original = geom.load_signed(a.base, gp['original_pilot_plan'], gp['original_pilot_plan_sha256'])
     anchor = geom.load_signed(a.base, original['original_anchor_plan'], original['original_anchor_plan_sha256'])
-    _, _, old0, basis = geom.hierarchy(a, anchor)
-    old = geom.material(old0, .6)
-    retained = canonical.build(old)
+    old0, basis, old, retained, _ = first.native_replay.restore_hierarchy(a, anchor, geometry_docs)
     model, chart_proof, _ = full.build(retained, saved=chart)
     require(model is not None and model.size == 3009 and model.h == .6 and model.scale == 1 and
             chart_proof['identified'] and np.array_equal(model.parent_indices, np.arange(2985)),

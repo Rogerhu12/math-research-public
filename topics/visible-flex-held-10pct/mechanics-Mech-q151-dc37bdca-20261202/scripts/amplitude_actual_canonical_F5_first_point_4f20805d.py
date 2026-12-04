@@ -16,6 +16,7 @@ import numpy as np
 
 import amplitude_actual_canonical_F5_geometry_4f20805d as geometry
 import amplitude_canonical_natural_border_4f20805d as border
+import amplitude_canonical_native_replay_4f20805d as native_replay
 
 pilot, canonical, full = geometry.pilot, geometry.canonical, geometry.full
 radial, geom, nested, sweeps = geometry.radial, geometry.geom, geometry.nested, geometry.sweeps
@@ -270,9 +271,7 @@ def work(a, p, tmp):
     gp, docs, chart, candidate, proof = qualified_geometry(a, p, tmp)
     original = geom.load_signed(a.base, gp['original_pilot_plan'], gp['original_pilot_plan_sha256'])
     anchor = geom.load_signed(a.base, original['original_anchor_plan'], original['original_anchor_plan_sha256'])
-    _, _, old0, basis = geom.hierarchy(a, anchor)
-    old = geom.material(old0, .6)
-    retained = canonical.build(old)
+    old0, basis, old, retained, native_identity = native_replay.restore_hierarchy(a, anchor, docs)
     model, chart_proof, restored_chart = full.build(retained, saved=chart)
     require(model is not None and model.size == 3009 and model.h == .6 and model.scale == 1 and
             chart_proof['identified'] and np.array_equal(model.parent_indices, np.arange(2985)),
@@ -297,7 +296,8 @@ def work(a, p, tmp):
             return
     radial.save(a.out / 'source.json', dict(contract=contract, parameter_sha256=a.plan_sha,
         operators=p['operators'], qualified_geometry=p['qualified_geometry'], restored_geometry_members=proof['members'],
-        fixed_dictionary_chart=chart_proof, physical_rules=[r.meta for r in rules],
+        fixed_dictionary_chart=chart_proof, native_coordinate_replay=native_identity,
+        physical_rules=[r.meta for r in rules],
         n_coeff=model.size, retained_canonical_dimension=retained.size, original_bulk_dimension=old.basis.size,
         actual_candidate_sha256=radial.digest(candidate), candidate_is_exact_legacy_embedding=False,
         old_legacy_natural_extra_blocks_reused=False, fixed_dictionary_for_all_phases=True,

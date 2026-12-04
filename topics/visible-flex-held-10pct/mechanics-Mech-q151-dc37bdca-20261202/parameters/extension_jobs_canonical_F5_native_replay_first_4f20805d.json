@@ -1,0 +1,29 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Restore the original signed native coordinate frame, then perform the previously unstarted canonical F5 first physical point.",
+  "source_parameters": [
+    "parameters/amplitude_H060_canonical_F5_exact_native_replay_first_point_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "H060-canonical-F5-exact-native-replay-and-first-physical-point",
+      "script": "amplitude_actual_canonical_F5_first_point_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_canonical_F5_exact_native_replay_first_point_4f20805d.json",
+        "--plan-sha",
+        "a53b427694c6ea5a18dc7caaf1cdffb49cd612c3a39a1650d5b12a5842a97c9a",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}
