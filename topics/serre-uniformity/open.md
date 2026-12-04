@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1894](results/R1894-original-deep-period-elimination-and-three-complete-coordinates.md)在 d≥5 的真实浅三次分支，以原 H 的唯一近根 μ²=M 代 A，误差乘 U₋ 已在 p²O；完整原 N+δD 等价于三个明确坐标。选根由原第一周期符号确定，全部 GH、正 p 返回和同一 δ 均保留；未证明三式必不合。
+
 [R1893](results/R1893-integral-lawful-good-twists-abstract-Selmer-multiplicities-and-height-gate.md)证明整 j 的实际 E/K 为 lawful good，全部扩域及二扭根数均正，故不存在该路线所需的负根数测试。真实深度内的有限 Selmer 群抽象偶重数不独立于首层与 Cassels 配对；仍须指定类和局部条件。非整分母迫 h_F/p→∞，已有同源估计仅给相容下界方向，没有上界。两个异常素数投影继续开放。
 
 [R1892](results/R1892-rational-Kummer-curves-with-nonzero-evaluation-need-p-divisible-class.md)排除用本原或算术亏格≤p²的有理参数曲线获得原乘积的非零 Brauer 求值；任一成功像必须在几何 NS 中被p整除且算术亏格≥p²+1。此为十九条实际零曲线的交数约束，不是对所有有理曲线或有理点的排除，原两侧点共同局部实现仍缺。

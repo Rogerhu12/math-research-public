@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1894：原深分歧完整总行消去高位周期**：[R1894](results/R1894-original-deep-period-elimination-and-three-complete-coordinates.md)：在 d≥5 的真实浅三次分支，以原 H 的唯一近根 μ²=M 代 A，误差乘 U₋ 已在 p²O；完整原 N+δD 等价于三个明确坐标。选根由原第一周期符号确定，全部 GH、正 p 返回和同一 δ 均保留；未证明三式必不合。
+
 - **R1893：整支实际商域上 lawful good 与两个全局测试的边界**：[R1893](results/R1893-integral-lawful-good-twists-abstract-Selmer-multiplicities-and-height-gate.md)：整 j 的原 E 在 K 及全部扩域/二扭根数均正；明确局部交换像和 Q 上无条件 p 奇偶性。深层抽象 Selmer 偶重数已由首层、配对及非规范分裂决定；非整分母迫 h_F/p→∞，使同源高度估计渐近自动满足，未给绝对 p 界。
 
 - **R1892：非零原 Brauer 求值的有理参数曲线必须付 p 可除类与二次亏格**：[R1892](results/R1892-rational-Kummer-curves-with-nonzero-evaluation-need-p-divisible-class.md)：原乘积 Kummer 的十九条零求值有理曲线在度≤12域张满 p-unimodular NS；交点 corestriction 迫非零常数类的像曲线为 p 倍类。零平方纤维不可约性排掉边界，故算术亏格至少 p²+1；不排高奇异有理曲线或一般有理点。
