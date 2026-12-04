@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "reason": "Command '['/home/runner/work/_temp/q151-venv/bin/python', '/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_H010_W1_exact_native_environment_4f20805d.py', '--cache', '/home/runner/work/_temp/q151-cache', '--base', '/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202', '--grid-dir', '/home/runner/work/_temp/q151-grid', '--out', '/home/runner/work/_temp/q151-output', '--plan', 'parameters/amplitude_H010_K57_actual_W1_four_native_material_payloads_4f20805d.json', '--plan-sha', 'db1de3ca17c09b2cab0ac91e24615e777cd40d5223fcc617f533241ec8a844fb', '--minutes', '260.0', '--absolute-deadline', '15708.009218622', '--max-steps', '60', '--operation', 'compute']' returned non-zero exit status 1.",
+  "exception": "CalledProcessError"
+}

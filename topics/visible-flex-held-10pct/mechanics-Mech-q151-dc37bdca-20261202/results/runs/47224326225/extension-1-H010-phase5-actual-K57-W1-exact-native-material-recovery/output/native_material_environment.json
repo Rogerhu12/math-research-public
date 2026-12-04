@@ -1,0 +1,50 @@
+{
+  "request_sha256": "db1de3ca17c09b2cab0ac91e24615e777cd40d5223fcc617f533241ec8a844fb",
+  "original_W1": "8a38bbb1145a3895e87a11300bed493753b97e5646ff51ebdca8c98c642e6040",
+  "attempts": [
+    {
+      "index": 0,
+      "environment": [
+        "automatic",
+        ""
+      ],
+      "exit_code": 0,
+      "measurement": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "q_sha256": {
+          "shoulder/1": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+          "cap/1": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+          "shoulder/-1": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+          "cap/-1": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff"
+        },
+        "native_meridians_match": {
+          "shoulder/1": true,
+          "cap/1": true,
+          "shoulder/-1": true,
+          "cap/-1": true
+        },
+        "shoulder_weights_sha256": "7c77af9b88abd47848ead6c7b10e06e06ca658b59077a1afc5417748079a8748",
+        "cap_weights_sha256": "b2ed78b8b62198460aa060775763ae18203647456e4f0b907a25cf5e9bd9a0ef",
+        "all_four_native_material_payloads_exact": true,
+        "raw_angular_material_sha256": {
+          "shoulder/1": "4fac422917c86dafee2766bafcf9e70bcd570419d28af759b2f91c59eb53acf9",
+          "cap/1": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2",
+          "shoulder/-1": "69939f435ea740223fbb2707b056fe294af2b9e1160e33259358ac99d8a66b0d",
+          "cap/-1": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59"
+        },
+        "per_chart_payload_exact": {
+          "shoulder/1": true,
+          "cap/1": true,
+          "shoulder/-1": true,
+          "cap/-1": true
+        }
+      }
+    }
+  ],
+  "matched": true,
+  "selected": [
+    "automatic",
+    ""
+  ]
+}
