@@ -44,7 +44,16 @@ def main():
         reports=lambda z:[s.read_grid(q,z,opt) for q in work]
         def persist(z,name):
             p=out/name;F.save(p,z);return info(p)
-        before=reports(c);doc.update(ends=F.ends.tolist(),scalar_boundary=terminal,baseline=before,
+        before=reports(c)
+        rng=np.random.default_rng(opt['derivative_seed']);vec=rng.normal(size=F.nc);vec/=np.linalg.norm(vec)
+        view=work[0];ix=np.linspace(2,len(view.s)-3,11).round().astype(int);iu=(7*ix+3)%len(view.u)
+        mid=view.vals(c);jac=view.rows(mid,ix,iu);eps=1e-6;plus=view.vals(c+eps*vec);minus=view.vals(c-eps*vec)
+        errors={}
+        for key,column in zip(('E','h2','small','large','K'),jac):
+            def take(q):return q[key][ix,0] if key=='K' else q[key][ix,iu]
+            fd=(take(plus)-take(minus))/(2*eps);errors[key]=float(np.max(abs(fd-column@vec)))
+        doc['directional_derivative_discrepancy']=errors
+        doc.update(ends=F.ends.tolist(),scalar_boundary=terminal,baseline=before,
             scalar_basis=[F.nr,len(F.modes)],radius_basis=F.nr,initial_object=persist(c,'clamped-hard-scalar-before-the-poisson-step.npz'));save()
         direction=s.poisson(work[0],c);doc['new_poisson']=1
         p=out/'weak-poisson-direction.npz';np.savez_compressed(p,base=c,delta=direction)
@@ -70,7 +79,9 @@ def main():
             else:hist['accepted']=False
             print('REGISTERED_SCALAR_STEP',json.dumps(s.spatial.plain(dict(index=i,accepted=hist['accepted'],factor=hist.get('factor'),base=initial,score=best,fields=choice[2] if choice else rec['base']))),flush=True);save()
             if not choice:break
-        doc['selected']=persist(c,'selected-registered-squared-distance-and-metric.npz');doc['scalar_held']=[]
+        doc['selected']=persist(c,'selected-registered-squared-distance-and-metric.npz')
+        bc,_=s.metric_bernstein(F,c);doc['floating_bernstein_lower_bounds_radius_negative_Pss_Bsquared_P_plus_Pss']=[float(v.min()) for v in bc]
+        doc['scalar_held']=[]
         for layout in opt['scalar_held']:
             report=s.read_grid(grid(layout),c,opt);doc['scalar_held'].append(report);save()
         print('REGISTERED_SCALAR_HELD',json.dumps(s.spatial.plain(doc['scalar_held'])),flush=True)
