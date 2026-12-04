@@ -60,7 +60,7 @@ class World(fixed.World):
                 self.cache.append((x,u,key))
                 self.cache=self.cache[-6:]
         for i,(idx,A) in enumerate(key,self.base_count):
-            if columns:V[:,idx,:,i]=A[:len(V)]
+            if columns:V[...,i][:,idx,:]=A[:len(V)]
             elif coeff[i]!=0.:V[:,idx]+=coeff[i]*A[:len(V)]
         return V
 
