@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1904](results/R1904-original-unweighted-CM-Hecke-order-and-unsaturated-Mordell-Weil-quotients.md)：全部原最小无权 CM 迹在指定本位恰生成原 Hecke 序 Bψ；证明用真实算术 Lie 格及较小 deck 的自由秩一性。浅三次未整闭包商有精确两种窗口：s=1 迫原无权商 p 秩至少二，s=2 迫指定点类阶被 p² 整除；极大黏合指定坐标也有精确格。仍无全局指数上界。前提仍是真正 X₁(Q) 原盘点，并未推广到所有异常 j。
+
 [R1902](results/R1902-original-four-CM-collision-Hecke-carrier-and-weighted-Cartier-boundary.md)：原四 CM 列的两个碰撞坐标是指定 Γ₁(36) 尖形式的真 T_p 首槽；清极后准确需 Hasse³，商落在四个固定权二十形式中。三级 eta 字典锁住源半点，完整 T_d 在下降 CM 邻点引入新极；双碰撞的有权 Cartier 迹为 −dlog v，但该权尚未由原允许输入支付。未证两坐标全素数同时零不可能。各 d 使用自身 p；原三个必要零、独立 (r,p) 与全 E 覆盖仍须另付。
 
 [首层 Heisenberg 独立性核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)：已核首个原未分歧、p全裂的二维 W 商本身就能经 Poitou–Tate 和反变 idèle 中心校正提升为非交换二步 p 商；类数素于p时直接为阶p³的Heisenberg群。该候选门不独立，不再作为新增排除。更深的单位/解析约束仍未支付。
