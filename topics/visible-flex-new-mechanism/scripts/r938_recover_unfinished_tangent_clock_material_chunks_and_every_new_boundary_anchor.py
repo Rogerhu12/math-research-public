@@ -91,7 +91,7 @@ def main():
         clock=BracketedTangentClock(base,definition,c,previous['clock_fit'])
         doc['clock_definition']=c['paid_clock_definition'];doc['original_clock_run']=c['original_clock_run']
         doc['previous_inverse_failures']=previous['errors'];doc['initial_clock_report']=clock.report.copy()
-        doc['prior_uncached_anchor_queries']=previous['final_coordinate_report'].get('new_anchor_queries',None)
+        doc['prior_uncached_anchor_queries']=previous['final_coordinate_report']['new_anchor_points']
         retained={(r['layout'],r['row'],r['first']):r for r in previous['chunks']}
         save();reference=None
         for j,(nr,nu,shift) in enumerate(c['new_clock_layouts']):
