@@ -116,7 +116,7 @@ class PhysicalLeastSquares:
             dE=F@np.stack((0*D[:,0],D[:,2],-D[:,1]),axis=1)
             return out,[dX,dT,dE]
         return out
-    def fit(self,z,out,doc,save):
+    def fit(self,z,out,doc,save,alternatives=()):
         from r938_fit_a_whole_regular_positive_core_and_free_transition_to_the_registered_relief_shoulder import archive
         nr,nu=self.cfg['work_grid']
         r=np.unique(np.r_[(1-np.cos(np.linspace(0,np.pi,nr)))/2,np.sqrt(self.disk.g.cut)])
@@ -145,7 +145,19 @@ class PhysicalLeastSquares:
                 if ja:M.append(c*deriv[j].reshape(-1,C))
             V=np.concatenate(v)
             return float(V@V),np.array([np.max(abs(q)) for q in vals]),V,(np.vstack(M) if ja else None)
-        route=doc['physical_steps'];lo=read(z,True)
+        route=doc['physical_steps']
+        A0=self.axis_cols[...,1:].reshape(-1,C);target=(self.desired_n-self.axis_cols[...,0]).ravel()
+        scales=np.maximum(np.linalg.norm(A0,axis=0),1e-5)
+        Af=A0/scales
+        dz=np.linalg.solve(Af.T@Af+.01*np.eye(C),Af.T@target)/scales
+        seeds=[('neutral',z),('axis-linear',np.r_[1.,dz]),*alternatives]
+        choice=None;doc['pose_starts']=[]
+        for name,y in seeds:
+            base,pk,_,_=read(y,False)
+            doc['pose_starts'].append(dict(name=name,weighted_cost=base,peaks=pk))
+            if choice is None or base<choice[0]:choice=(base,y.copy(),name)
+        z=choice[1];doc['chosen_seed']=choice[2];save()
+        lo=read(z,True)
         test=np.cos(np.arange(C)+.238);test/=np.linalg.norm(test)
         dz=np.r_[0.,test]*2.e-6;delta=(read(z+dz,False)[2]-read(z-dz,False)[2])/(4e-6)
         doc['full_first_variation']=float(np.linalg.norm(delta-lo[3]@test)/max(1e-12,np.linalg.norm(delta)));save()
