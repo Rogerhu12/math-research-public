@@ -48,12 +48,17 @@ class ActualGaussLayout(Layout):
         read['normal_balls'],v,J=self.ball_rows(X,G,jac)
         if jac:values.append(v);rows.append(J)
         read['normal_balls'].pop('derivative_pairs',None)
+        self.extra_peak_sites=[(float(read[k]['r']),float(read[k]['u'])) for k in ('actual_gauss_upper','actual_gauss_lower','common_negative_second_form') if k in read]
         peaks=np.maximum([x['excess'] for x in read.values()],0.)
         merit=float(max(peaks)+.10*np.linalg.norm(peaks))
         if read['normal_balls']['duplicate_distinct']:merit+=10.
         return merit,read,(np.concatenate(values),np.vstack(rows)) if jac else None
 
+previous_layouts=[]
 def dense_layouts(field,cfg,hot):
+    global previous_layouts
+    hot=list(hot)
+    for old in previous_layouts:hot.extend(getattr(old,'extra_peak_sites',[]))
     result=[];knots=np.unique(field.position.sp.t)
     subdivisions=np.ravel([a+(b-a)*np.array([.07,.3,.5,.7,.93])
         for a,b in zip(knots[:-1],knots[1:])])
@@ -65,6 +70,7 @@ def dense_layouts(field,cfg,hot):
         for a in [0.,np.pi/2,np.pi,3*np.pi/2,*[x[1] for x in hot]]:
             u=np.r_[u,np.mod(a+np.array([-.0043,-.0011,0.,.0011,.0043]),TAU)]
         result.append(ActualGaussLayout(field,r,np.unique(u),cfg))
+    previous_layouts=result
     return result
 
 old_direction=base.make_direction
