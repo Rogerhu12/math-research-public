@@ -61,7 +61,9 @@ class Material:
         As=az*zs;Au=az*zu+au;Ass=azz*zs**2+az*zss;Asu=azz*zs*zu+azu*zs+az*zsu
         Auu=azz*zu**2+2*azu*zu+auu+az*zuu
         w=a.copy();lo=a-np.pi/2;hi=a+np.pi/2
-        freq=self.world.mfull;co=self.world.b((z-zl)/(zr-zl))@self.world.coefficients(self.c)
+        freq=self.world.mfull
+        if hasattr(self.world,"radial_coefficients"):co=self.world.radial_coefficients(z,0)
+        else:co=self.world.b((z-zl)/(zr-zl))@self.world.coefficients(self.c)
         for it in range(56):
             w=(lo+hi)/2;E=np.exp(1j*w[:,None]*freq)*co
             v=E.real.sum(axis=1);k=-(E.imag@freq)
