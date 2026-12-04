@@ -21486,6 +21486,12 @@
       "provenance_file": "results/source_receipts/H060_original_chronological_predictor_inputs_4f20805d.json",
       "provenance_bytes": 1200,
       "provenance_sha256": "81827929cbe38fabe0899d14a6a12cc63d0ec20944797e256eb77a80e6012c52"
+    },
+    "identical_original_export_permanent_targets": {
+      "source_checkpoint": "0d432e90bd6b994840097da472312d8907905bd5",
+      "provenance_file": "results/source_receipts/original_duplicate_exports_permanent_targets_4f20805d.json",
+      "provenance_bytes": 15185,
+      "provenance_sha256": "ef8c0df3372c24e020427a3de0a70309e5b9a5c2f5685b4cc2a8e8f31e20e912"
     }
   }
 }
