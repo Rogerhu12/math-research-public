@@ -3,8 +3,8 @@
   "sources": [
     {
       "path": "scripts/r938_exchange_the_transverse_principal_bends_on_one_closed_wide_turning_field_without_changing_its_donors_or_metric.py",
-      "blob": "e14bbb7eddbc8412688bfb41d4a723bf70cccd74",
-      "sha256": "7124054b7861b79e4c88c0d7cd30968d6758556ee940c2b8e067b0575bd949a9"
+      "blob": "c7e64fddb00e904b54c72bba8b8a361e2370023f",
+      "sha256": "e4f790fd8ea4123ab4e05725b95feac6677e013716092b345d42be9c5bf80a8a"
     },
     {
       "path": "scripts/r938_limit_the_transverse_bending_of_the_same_wide_body_by_positive_angular_averages_of_its_reciprocal_radius.py",
@@ -1056,5 +1056,20 @@
     "distance_angles": 157,
     "distance_rows": 69,
     "distance_levels": 24
+  },
+  "recovered_identity": {
+    "failed_run": 47403944069,
+    "job": 145289401746,
+    "zip_sha256": "b18830cd6ea763815ada24b0adb44cfcc93c36eb7d947461521cf1d340d2c788",
+    "summary_sha256": "df772d2c13b071c6a09b2ffc0ac7add1c9a60f962e8eb620658e9dc991507be8",
+    "parent_sha256": "a92322553b7b16099ecea40245ecc26bacd23ef9026c6dee29b95800fc986dca",
+    "six": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
   }
 }
