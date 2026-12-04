@@ -74,7 +74,7 @@ jobs:
           Path('output/input.json').write_text(json.dumps(receipt,indent=2)+'\n')
           print(json.dumps(receipt))
           PY
-      - name: Restore the actual curvature-corrected fourth deformation
+      - name: Restore the actual fourth accepted state after the logging failure
         run: |
           set -euo pipefail
           python - <<'PY'
@@ -83,21 +83,21 @@ jobs:
           target=Path('warm/shape.zip');file=Path('warm/shape4.json')
           for i in range(6):
               with target.open('wb') as out:
-                  cmd=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15788110867/zip'],stdout=out)
-              if cmd.returncode==0 and hashlib.sha256(target.read_bytes()).hexdigest()=='02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659':break
+                  cmd=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15890175853/zip'],stdout=out)
+              if cmd.returncode==0 and hashlib.sha256(target.read_bytes()).hexdigest()=='d0710408ebdf808d1560949957e64e5d2b760e7c90e2d5b57124575f30553b32':break
               time.sleep(min(3*2**i,40))
           else:raise RuntimeError('radial warm archive checksum mismatch')
           with zipfile.ZipFile(target) as z:
               matches=[q for q in z.namelist() if Path(q).name=='shape4.json']
               if len(matches)!=1:raise RuntimeError('wrong radial warm archive member')
               file.write_bytes(z.read(matches[0]))
-          if hashlib.sha256(file.read_bytes()).hexdigest()!='2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b':raise RuntimeError('wrong radial warm geometry')
-          print('47233290736/144705685635/15788110867',matches[0],file.stat().st_size)
+          if hashlib.sha256(file.read_bytes()).hexdigest()!='778b98ea2ef5d293f861bb2dcbed1421ae9239c4f3ea7cd91369c794f5e8bad4':raise RuntimeError('wrong radial warm geometry')
+          print('47421550915/145351103736/15890175853',matches[0],file.stat().st_size)
           PY
       - name: Solve the complete intrinsic-rotation equations with curvature-matrix separation
         run: |
           set -euo pipefail
-          python "$TOPIC_CODE/c9e73f4a_conformal_exchange.py" warm/source.json warm/shape4.json output/maps --steps 12 --harmonics 32 --factor 3 --trust .0018 | tee output/whole-radial.jsonl
+          python "$TOPIC_CODE/c9e73f4a_conformal_exchange.py" warm/source.json warm/shape4.json output/maps --steps 12 --start-step 4 --resume-sha 778b98ea2ef5d293f861bb2dcbed1421ae9239c4f3ea7cd91369c794f5e8bad4 --harmonics 32 --factor 3 --trust .0018 | tee output/whole-radial.jsonl
       - name: Hash the whole-chart numerical audit
         if: always()
         run: |

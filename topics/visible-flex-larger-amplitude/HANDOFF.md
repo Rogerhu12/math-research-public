@@ -4,9 +4,9 @@
 
 ## 同步和保存
 
-本轮已读根/课题/定义README、上轮H/open/log及全部当前分支notes。公共真实partial clone/pull/rebase后，接手结果已CLI推到1a84cc4e1e384e3d191e58c03cc768e9bfa25905；该链相对b658b6b7两README差异为空。最新API规则核107e21833b778188037938acde7e07219eab1326，根/topic blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。API核不冒称真实pull；每小时继续真实pull，恢复后立刻差异核。
+本轮已读根/课题/定义README、上轮H/open/log及全部当前分支notes。执行器重置后于2026-12-05 04:46–04:50（Asia/Taipei）恢复公共部分浅克隆/稀疏索引并真实pull到 **2a0b9d734cb497b14f23ae074b830bf90840c052**，相对上次1a84cc4e的两README差异为空；根/topic blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。私库重新部分克隆根目录并真实pull到 **dd8c51b52303140083b35fc9aabf1ec94a94a351**，根blob f91824ac60d4bc6180e9920d249caacfde83f714不变，QUEUE仍本会话进行中。最新API规则核e36fd9b64d7a42940057fb559a2abb24b719952c，两README不变；API核不冒称pull。
 
-工作盘及/tmp陆续满；私库pull遇pack/浅父错误，另用稀疏索引于/dev/shm完成新partial clone和checkout，但其pull超时。之后root执行器失联，公共目录/tmp→/dev/shm的移动结果尚未知。恢复时先识别两目录的真实完整状态，保留本地未推文本，比较main再提交；不覆盖已API发布内容。只删除本会话失败fetch的临时pack，未清理其他会话文件。小文本接口按根8/17继续普通期望head快进；不force。令牌未入文件。根15仅存源/参数/run/SHA，大数据只工件，topic<200000000B；全局子代理保持。
+04:56左右执行器再次重置，刚恢复的两本地工作树已失。未推源码逐字在内存重建并核原SHA后，小文本普通期望head快进发布；不force。先前真实pull事实和已推科学均保留；恢复后继续至少每小时真pull及差异核，只清理本会话临时件，不动他人数据。根15仅存源/参数/run/SHA，大数据只工件，topic<200000000B；全局子代理保持。
 
 完整旧科学断点见[上一H全文](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[当前GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[接手实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。下列更新不取消旧任务或重算既有结论。
 
@@ -16,7 +16,7 @@
 
 最后旧run47234952075/job144711469662/artifact15788007113已读：五预算步零接受。原图独立M42/5角指标.00544197320122，坐标逆度量误差.000140287829525，材料下界/采样D .202005590728、κD9.99939232556。alpha=.125新曲率峰移到(.0857143,.89908)，κD10.0033032；更大试步更坏。原最小试步和只沿原峰的约束漏掉峰迁移。
 
-新19331B `c9e73f4a_conformal_exchange.py`及6572B workflow已完整编写，SHA分别c6ff1358beb2f07e7ccacb373de05be0d1710dc2242833247827e2572137b16a、f39dc14c037d53040f78e83b6faf621a53744b6d1991bdc40808304749a824ed；本地git add因满盘未成，现经小文本接口将完整源码与工作流正式快进发布；实际run尚待读回。它用真实2×2曲率矩阵全部切向、试探新峰切平面、较小alpha、有限设计越界后恢复和12纬带极大目标。正式拟用12步M32/3及末M42/5。全240列探索满秩但无约束线性余峰.00164964，最大系数需.08258；故扩充表示也必要。代码和workflow逐字重建并核原SHA后发表；run/实际结果见[本轮完整求解](notes/2026-12-05-c9e73f4a-conformal-exchange.md)。
+新曲率矩阵分离完整源已于ef16b06e发表，正式run47421550915/job145351103736/artifact15890175853实际4步后日志NumPy布尔序列化异常。前三步谱.00495060/.00477922/.00470971下降但κD10.0340/10.0418/10.0428均超限；第四shape SHA778b98ea2ef5d293f861bb2dcbed1421ae9239c4f3ea7cd91369c794f5e8bad4已保存，末独审未执行。现修正常标量JSON，从该实际shape按原count4/总12预算续行，不重置恢复阶段；源、精确命令、原ZIP和全部形状SHA见[完整求解记录](notes/2026-12-05-c9e73f4a-conformal-exchange.md)。原2228仍是已知采样可行基准。
 
 另实作真实诱导度量的Hamiltonian Killing方程 `(Hess_I h)^0=0`，联合未知世界形状和材料流，绕过当前近似保角逆的离散误差。真实极盘上h=c−r²/2定相位，镜腰保h=0。需完整全域源、实际C²流与固定g检验；局部方程不是解。
 

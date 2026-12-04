@@ -20,7 +20,13 @@ WARM_SHA = '2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b'
 
 
 def emit(stage, **fields):
-    print(json.dumps(dict(stage=stage, **fields)), flush=True)
+    def encode(value):
+        if isinstance(value, np.generic):
+            return value.item()
+        if isinstance(value, np.ndarray):
+            return value.tolist()
+        raise TypeError(f'cannot encode {type(value).__name__}')
+    print(json.dumps(dict(stage=stage, **fields), default=encode), flush=True)
 
 
 def geometry(g):
@@ -90,15 +96,20 @@ def top_direction(q):
     return np.einsum('ij,ij->i', weights, q), weights
 
 
-def transfer(source, warm):
-    if hashlib.sha256(source.read_bytes()).hexdigest() != BASE_SHA or hashlib.sha256(warm.read_bytes()).hexdigest() != WARM_SHA:
+def transfer(source, warm, resume_sha=None):
+    expected = resume_sha or WARM_SHA
+    if hashlib.sha256(source.read_bytes()).hexdigest() != BASE_SHA or hashlib.sha256(warm.read_bytes()).hexdigest() != expected:
         raise ValueError('wrong actual starting geometry')
     data = json.loads(warm.read_text())
-    if data['source_sha256'] != BASE_SHA or data.get('free_cardinal', False):
+    if data['source_sha256'] != BASE_SHA or bool(data.get('free_cardinal', False)) != bool(resume_sha):
         raise ValueError('wrong graph metadata')
     base = CurvedRaw(source)
     k, knots = data['modes'], data['meridian_internal_knots']
     make = lambda v: Graph(base, k, v, knots, True)
+    if resume_sha:
+        new = make(np.asarray(data['coefficients']))
+        emit('resume_actual_geometry', source=BASE_SHA, shape=expected, coefficients=new.dim)
+        return make, new
     old = Graph(base, k, data['coefficients'], knots)
     new = make(np.r_[old.z, 0., 0.])
     t, u = np.linspace(0, 1, 21), np.linspace(0, np.pi/2, 25)
@@ -285,9 +296,15 @@ def main():
     parser.add_argument('--harmonics', type=int, default=32)
     parser.add_argument('--factor', type=int, default=3)
     parser.add_argument('--trust', type=float, default=.0018)
+    parser.add_argument('--resume-sha', default=None)
+    parser.add_argument('--start-step', type=int, default=0)
     parser.add_argument('--check-only', action='store_true')
     args = parser.parse_args()
-    make, g = transfer(args.source, args.warm)
+    if not 0 <= args.start_step < args.steps:
+        parser.error('start-step must lie in the original total-step schedule')
+    if bool(args.resume_sha) != bool(args.start_step):
+        parser.error('resuming requires both a nonzero start-step and an exact saved shape SHA')
+    make, g = transfer(args.source, args.warm, args.resume_sha)
     if args.check_only:
         check_derivative(make, g)
         return
@@ -296,13 +313,14 @@ def main():
     geo.update(screen(g, geo['D_sample'], True))
     check_derivative(make, g)
     best = None
-    for count in range(args.steps):
+    for count in range(args.start_step, args.steps):
         _, _, r, J = residual(g, args.harmonics, args.factor, True)
         met = summary(r)
-        if count == 0:
+        if count == args.start_step:
             diagnostics(r, J)
+            initial_sha = save(args.out, g, count)
             if geo['kD'] <= 10 and geo['delta_over_D'] >= .2 and geo['phi_normalized_min'] >= 0.:
-                best = (met['conformal_peak'], 0, save(args.out, g, 0))
+                best = (met['conformal_peak'], count, initial_sha)
         # The design iterates do not index the eventual physical time family. Allow
         # a temporary .09 curvature excess and restore it during the final third.
         phase = min(1., max(0., 3.*count/max(1, args.steps-1)-1.))
@@ -359,7 +377,7 @@ def main():
             break
         _, g, geo, met = selected
         sha = save(args.out, g, count+1)
-        feasible = geo['kD'] <= 10 and geo['delta_over_D'] >= .2 and geo['phi_normalized_min'] >= 0.
+        feasible = bool(geo['kD'] <= 10 and geo['delta_over_D'] >= .2 and geo['phi_normalized_min'] >= 0.)
         if feasible and (best is None or met['conformal_peak'] < best[0]):
             best = (met['conformal_peak'], count+1, sha)
         emit('accepted', iteration=count+1, sha=sha, sampled_feasible=feasible, metric=met, geometry=geo)
