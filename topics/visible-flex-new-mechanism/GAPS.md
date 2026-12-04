@@ -1,12 +1,13 @@
 # 离完成还缺什么
 
-## 完整对象，2026-12-04 23:02 UTC
+## 完整对象，2026-12-04 23:18 UTC
 
 本题要求在同一连通闭材料面和同一固定 $g$ 上取得整段 $C^2$ 运动。全部时间的 reach 至少 $.1D$，全刚体扣除后的材料位移至少 $.3D$，无标记 Hausdorff 像距须严格为正。尚无同一物件同时付清。每个日期、脚本和原严格常数均可从[此前全表](gaps-archive-2026-12-04-through-the-two-moving-flat-marks.md)与[运行交接](HANDOFF.md)恢复。
 
 | 完整实物或固定输入 | 已实付 | 当前边界 |
 |---|---|---|
 | 同向双极盘折返板 | 平滑母体 $D<4.704$、reach $\ge .499$；硬圆给 $\delta_{\rm mat}\ge\sqrt2$；双偏心标给可计算正 $\delta_E$ | 固定产品像有内距短路。474319 的真实空间修正后，三独立网同 $g$ 误差 5.018、5.117、4.794，最大曲率 2.921、2.832、3.081，$D\ge4.727$。后继 474404 保原候选 $g$ 并进三次材料重基，四比较网误差 2.185、3.297、3.354、2.988，$D\ge4.813$，仍有法球实穿。[新实际变形](notes/2026-12-04-47440422676-composing-the-good-material-chart-preserves-the-reference-and-lowers-the-complete-world-error.md)。继续改实际桥、正材料图与候选 $g$；达到阈值后须冻结 $g$ 再加密。[实际全场](notes/2026-12-04-47431990981-whole-cell-material-jacobians-open-large-real-directions-on-the-complete-thicker-world.md) |
+| 跑道截面反向扭转的完整环面 | 解析全时两对角固定，$D<4.394$、reach $\ge.535$，同末材料位移 $>1.405$、无标像距 $>.031$，固定参考全谱误差 $<.563$ | 固定原比较及两标的内距已严排 $\varepsilon\le.36$。474454 真实改变六次首／中／末位置，同一新度量两独立误差 $.547446/.547457$，曲率 $2.0600/2.0603$，$r=.441$ 的两号球有限测试皆负。末真形全域和同一度量的精化仍开。[全域证明](results/R938-two-balanced-twists-on-a-rounded-racetrack-torus-preserve-both-material-diagonals-through-a-thick-large-motion.md) · [真实完整校正](notes/2026-12-04-47445428229-six-whole-torus-updates-reduce-the-common-metric-error-while-preserving-the-sampled-normal-balls.md) |
 | 非 tight 厚环 | 解析全时闭嵌入，reach $\ge .325$，首径 $<3.006$，同一末态 $\delta_{\rm mat}>.9399$、$\delta_E>.027$，全物料纤速恒 $.49$ | 已登记标准圆环对每个长短半径比的 smooth 精确刚性。新环全时 $\int K_+>4\pi$。固定其两对宏标，即使其它物料和共同 $g$ 全释放，初末内距仍迫 $\varepsilon>.49$；在七个指定点的 $.025$ 邻域也严格排一 ppm。下一输入须改变这批真实内距或宏标对应。[新整环和端点证](results/R938-a-nontight-torus-with-asymmetric-closed-fibers-has-a-whole-thick-motion-and-a-material-and-hausdorff-gap.md) |
 | 错心对向椭圆双盖 | 完整真实非凸体 $D<5.593$、reach $\ge.562$、硬位移 $>1.685$ | 固定侧壁允许全部规定的非凸盖图仍真近路 $<5.266$、远路 $>5.55554$，一 ppm 不可行。须改侧壁或硬注册位置。[完整类排除](results/R938-the-elliptic-sidewall-excludes-all-registered-independent-deck-graphs-by-two-actual-half-turned-pairs.md) |
 | 全负 Smyth 极盘 | 从真正盘一次对偶得整盘 $K<0$、独立法管 $.29246$、双盘四点 $>.90968$；新 $H=.88$ 转位双盘的真硬径 $<2.399$ | 单盘已迫任意一 ppm 闭合的 reach $<.260$、$D<2.60$；围负盘的整圈必遇渐近线，逐圈齐次 Cauchy 除法不成立。八硬摆位未获得完整桥。[真场与全部有向预算](results/R938-the-complete-negative-smyth-polar-dual-has-a-strict-disk-tube-and-a-smaller-reach-ceiling-for-every-completion.md) |
