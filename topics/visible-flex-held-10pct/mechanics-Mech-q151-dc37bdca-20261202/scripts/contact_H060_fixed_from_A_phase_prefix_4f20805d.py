@@ -204,7 +204,7 @@ def run(a):
                        independent_out30_role='separate same-control measured source, never substituted for a chronological predecessor')
             save(docfile,doc)
             def record(event):
-                with (a.out/'material_tangent_events.jsonl').open('a',encoding='utf-8') as handle:handle.write(json.dumps(event)+'\\n')
+                with (a.out/'material_tangent_events.jsonl').open('a',encoding='utf-8') as handle:handle.write(json.dumps(event)+'\n')
             high.stream=ShoulderMomentTangent(high.stream,record)
             terminal=stationary_field(a.out/'field',ctrl,high,initial,(z,travel),origin,contract,guard,rule,None)
             doc.update(stage=terminal['stage'],terminal_sha256=digest(a.out/'field'/'terminal.json'),
