@@ -20,8 +20,8 @@ def diameter(tip,wings):
         for sign,n in ((1,f.NORTH),(-1,f.SOUTH)):
             d=P-(sign*f.H*f.EZ-f.RHO*n)
             D=max(D,float(np.sqrt(d@d+f.B**2+2*f.B*np.linalg.norm(d-(d@n)*n))+r))
-    # Sphere grid has angular cover at most pi/32 by first latitude then longitude.
-    return dict(reference_center_diameter=D,upper=(D+2*f.PAD)/np.cos(np.pi/32)+2*f.RHO)
+    # Straight interpolation in latitude-longitude has speed at most the Euclidean chart speed.
+    return dict(reference_center_diameter=D,upper=(D+2*f.PAD)/np.cos(np.pi*np.sqrt(2)/64)+2*f.RHO)
 
 def hard(u,n,sg):
     e=np.array([1.,0.,-sg])/f.ROOT
