@@ -193,6 +193,24 @@ class Disk:
             lo, hi = np.where(left,u,lo), np.where(left,hi,u)
         return H-self.curve(np.cos((lo+hi)/2))[1][0]
 
+def jmul(a,b):
+    return np.array([a[0]*b[0],a[1]*b[0]+a[0]*b[1],
+                     a[2]*b[0]+2*a[1]*b[1]+a[0]*b[2]])
+
+
+def jinv(a):
+    return np.array([1/a[0],-a[1]/a[0]**2,2*a[1]**2/a[0]**3-a[2]/a[0]**2])
+
+
+def jstep(s,ds):
+    v,d,dd=step_derivatives(s)
+    return np.array([v,d*ds,dd*ds**2])
+
+
+def jwindow(s,a,b,w):
+    return jmul(jstep((s-a)/w,1/w),jstep((b-s)/w,-1/w))
+
+
 class Meridian:
     def __init__(self, disk, cfg):
         self.disk = disk
@@ -235,35 +253,34 @@ class Meridian:
         t = np.stack([np.sin(th),-np.cos(th)],-1)
         normal = np.stack([np.cos(th),np.sin(th)],-1)
         self.axis = BPoly.from_derivatives(nodes,np.stack([pos,t,n[:,None]*normal],1))
-        n1 = self.angle(l-nodes)[1]
-        W = window(nodes,l/2-.145,l/2+.145,.01)
-        outer = .65*(window(nodes,.1,.4,.02)+window(l-nodes,.1,.4,.02))
-        chi = step((np.abs(nodes-l/2)-.145)/.01)
-        f = outer + 1e-6*chi*n**2*n1**2
-        # The same finite p'' is integrated twice to determine p,p' and the whole frozen g.
-        ef = make_interp_spline(nodes,f,k=5)
-        ew = make_interp_spline(nodes,W,k=5)
-        self.coefW = (2+ef.integrate(0,l))/ew.integrate(0,l)
-        self.p2 = make_interp_spline(nodes,f-self.coefW*W,k=5)
-        i1 = self.p2.antiderivative()
-        i2 = i1.antiderivative()
-        self.ip1,self.ip2 = i1,i2
-        self.pole0 = i1(0.)
-        self.ip20 = i2(0.)
-        self.turn_bounds = [float(np.min(n)),float(np.max(n))]
-        # The quotient is continued through n=0 by its factorized analytic value.
-        p,v,_ = self.metric(nodes)
-        self.target = []
-        for i, (ni,no) in enumerate(((n,n1),(n1,n))):
-            h = th if not i else self.angle(l-nodes)[0]
-            sin,cos = np.sin(h),np.cos(h)
-            T = np.stack([sin,-cos],-1) if not i else np.stack([-sin,-cos],-1)
-            N = np.stack([cos,sin],-1) if not i else np.stack([cos,-sin],-1)
-            force = self.coefW*W-outer
-            ell = (np.divide(force,ni,out=np.zeros_like(ni),where=np.abs(ni)>1e-14)
-                   -1.e-6*chi*ni*no**2)/p
-            expected = -(p*v)[:,None]*T+(p**2*ell)[:,None]*N
-            self.target.append(make_interp_spline(nodes,expected,k=5))
+        self.hnodes=np.unique(np.r_[nodes[nodes<l/2],l/2])
+        a,b=self.hnodes[:-1],self.hnodes[1:]
+        f16,w16=self.integral_parts(a,b,16)
+        f24,w24=self.integral_parts(a,b,24)
+        self.coefW=(1+f24.sum())/w24.sum()
+        self.quad_diff=[float(np.sum(np.abs(f16-f24))),float(np.sum(np.abs(w16-w24)))]
+        V=f24-self.coefW*w24
+        moment=integrate(lambda q:q*self.density(q),a,b)
+        self.cum0=np.r_[0.,np.cumsum(V)]
+        self.cum1=np.r_[0.,np.cumsum(moment)]
+        self.turn_bounds=[float(np.min(n)),float(np.max(n))]
+        self.mid_v_unrounded=1+self.cum0[-1]
+
+    def parts(self,s):
+        l=self.L
+        n=self.angle(s)[1];m=self.angle(l-s)[1]
+        f=.65*(window(s,.1,.4,.02)+window(l-s,.1,.4,.02))
+        f+=1e-6*step((np.abs(s-l/2)-.145)/.01)*n**2*m**2
+        return f,window(s,l/2-.145,l/2+.145,.01)
+
+    def integral_parts(self,a,b,order):
+        nodes,weights=leggauss(order)
+        x=(a[:,None]+b[:,None]+(b-a)[:,None]*nodes)/2
+        return [np.sum(z*weights,axis=1)*(b-a)/2 for z in self.parts(x)]
+
+    def density(self,s):
+        f,w=self.parts(s)
+        return f-self.coefW*w
 
     def pieces(self,j,m):
         d,h,t0,t1,D = self.germ,self.ramp,self.t0,self.t1,self.delta
@@ -309,20 +326,67 @@ class Meridian:
     def angle(self,s):
         return self.heading(np.asarray(s),self.cuts,self.pars)
 
+    def rate_jet(self,s):
+        j=np.clip(np.searchsorted(self.cuts,s,side='right')-1,0,len(self.pars)-1)
+        out=np.zeros((3,len(s)))
+        for k,(_,k0,k1,h) in enumerate(self.pars):
+            m=j==k;x=s[m]-self.cuts[k]
+            if k1 is None:
+                v=(1+.2*k0)**2+.4*x/(TURN*self.delta)
+                c=.4/(TURN*self.delta)
+                out[:,m]=[-1/TURN/np.sqrt(v),.5*c/TURN/v**1.5,-.75*c*c/TURN/v**2.5]
+            else:
+                out[:,m]=(k1-k0)*jstep(x/h,1/h)
+                out[0,m]+=k0
+        return out
+
     def metric(self,s):
-        return (1+s*(1-self.pole0)+self.ip2(s)-self.ip20,
-                1+self.ip1(s)-self.pole0,self.p2(s))
+        s=np.asarray(s)
+        x=np.minimum(s,self.L-s)
+        idx=np.clip(np.searchsorted(self.hnodes,x,side='right')-1,0,len(self.hnodes)-2)
+        a=self.hnodes[idx]
+        xq=(a[...,None]+x[...,None]+(x-a)[...,None]*GX)/2
+        weighted=self.density(xq)*GW*(x-a)[...,None]/2
+        f=self.cum0[idx]+np.sum(weighted,axis=-1)
+        moment=self.cum1[idx]+np.sum(weighted*xq,axis=-1)
+        return (1+x+x*f-moment,np.sign(self.L/2-s)*(1+f),self.density(x))
+
+    def target_components(self,s,i):
+        p,v,acc=self.metric(s);l=self.L
+        nj=self.rate_jet(s);mj=self.rate_jet(l-s);mj[1]*=-1
+        outer=.65*(jwindow(s,.10,.40,.02)+jwindow(s,l-.40,l-.10,.02))
+        W=jwindow(s,l/2-.145,l/2+.145,.01)
+        chi=jstep((np.abs(s-l/2)-.145)/.01,np.sign(s-l/2)/.01)
+        pi=np.array([p,v,acc])
+        full=outer+1.e-6*jmul(chi,jmul(jmul(nj,nj),jmul(mj,mj)))-self.coefW*W
+        vi=np.array([v,acc,full[1]])
+        ni,no=(nj,mj) if i==0 else (mj,nj)
+        numer=self.coefW*W-outer
+        safe=ni.copy()
+        tiny=np.abs(ni[0])<.01
+        if np.any(np.abs(numer[:,tiny])>1.e-12): raise ValueError("angular curvature division support")
+        safe[:,tiny]=np.array([[1.],[0.],[0.]])
+        ell=jmul(jinv(pi),jmul(numer,jinv(safe))-1.e-6*jmul(chi,jmul(ni,jmul(no,no))))
+        tt=self.angle(s if i==0 else l-s)[0]
+        t1=ni[0]*(-1 if i else 1)
+        t2=ni[1]*(-1 if i else 1)
+        sn,cs=np.sin(tt),np.cos(tt)
+        sj=np.array([sn,cs*t1,cs*t2-sn*t1**2])
+        cj=np.array([cs,-sn*t1,-sn*t2-cs*t1**2])
+        T=[sj if not i else -sj,-cj]
+        N=[cj,sj if not i else -sj]
+        return np.stack([-jmul(jmul(pi,vi),T[k])+jmul(jmul(jmul(pi,pi),ell),N[k])
+                         for k in range(2)],axis=-1)
 
     def edges(self,s,i):
-        p,v,acc = self.metric(s)
-        target = self.target[i]
-        jj = self.axis(s if i==0 else self.L-s)
+        p,v,acc=self.metric(s)
+        target=self.target_components(s,i)
         vals=[]
         for d in range(3):
             x,z = (self.axis(s if i==0 else self.L-s,nu=d) * ((-1)**(i*d))).T
             z=z*((-1)**i)
             zero=np.zeros_like(x)
-            a,b=target(s,nu=d).T
+            a,b=target[d].T
             rad=(p,v,acc)[d]
             if i==0:
                 rows=[[x,zero,z],[zero,rad,zero],[a,zero,b]]
@@ -669,6 +733,9 @@ def seam_and_axes(world,cfg):
         expected=np.array([E[0,0],E[0,1],E[1,0],E[0,2],E[1,1],E[2,0]])
         axis_delta.append(np.max(np.linalg.norm(jets[:,:,i]-expected,axis=-1),axis=1))
     return dict(order=["X","Xs","Xu","Xss","Xsu","Xuu"], true_donor_collar_six=seam,
+                fixed_metric_end_jets=np.array(axis.metric(np.array([0.,axis.L]))).T,
+                fixed_metric_flat_core_error=np.max(np.abs(axis.metric(np.linspace(0,axis.germ,101))[2])),
+                physical_axis_Gauss_minus_target=np.max(np.abs(np.prod(vls["principal"],axis=0)+acc[:,None]/p[:,None]),axis=0),
                 finite_axis_field_difference=axis_delta,
                 mirror_max_gram=np.max(vls["gram"],axis=0),
                 positive_band_signed_radial_curvature_range=[[np.min(vls["II"][0,acc<-.01,i]),
@@ -679,7 +746,7 @@ def seam_and_axes(world,cfg):
                 wrap_max=np.max(np.linalg.norm(F0[:,:,0]-F0[:,:,1],axis=-1),axis=1))
 
 
-def ordered(world,cfg,out):
+def ordered(world,cfg,out,index):
     m=cfg["pair_angles"]; u=2*PI*np.arange(m)/m
     sr=np.unique(np.r_[make_stations(world.axis,cfg["pair_radial"],.45),
                        np.linspace(0,world.rwidth,13),world.L-np.linspace(0,world.rwidth,13)])
@@ -701,7 +768,7 @@ def ordered(world,cfg,out):
         sets.append((np.array([[0.,0.,H if N else -H]]),np.array([[0.,0.,1. if N else -1.]]),
                     np.array([[1 if N else 2,-1. if N else 1+world.L,0.]])))
     X,N,P=(np.concatenate([a[j] for a in sets]) for j in range(3))
-    np.savez_compressed(out/"ordered-material-cloud.npz",X=X,N=N,patch_s_u=P)
+    np.savez_compressed(out/("ordered-material-cloud-"+str(index)+".npz"),X=X,N=N,patch_s_u=P)
     records={}
     duplicate=0
     def change(k,val,i,j,comparison,**args):
@@ -741,14 +808,14 @@ def main():
     result=dict(science_start_ns=started,zero_old_pdes=0,zero_old_fits=0,
                 source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                 J=mer.j, dwell=mer.dwell,L=mer.L,endpoint_displacement_residual=mer.disp,
-                positive_band_coefficient=mer.coefW, target_ball_radius=BALL,
+                positive_band_coefficient=mer.coefW, target_ball_radius=BALL, integral_16_24_L1_differences=mer.quad_diff, raw_midpoint_slope=mer.mid_v_unrounded,
                 field="One radial Fourier spline with true Cartesian donor collars and exact quadrant-edge lifts per model. Curvature uses Xs cross Xu.",
-                approximation="Q is the shared tabulated C2 quintic realization of the smooth step; the registered axis and p'' have one saved piecewise-polynomial representation. The two layouts use identical coefficients.",
+                approximation="Q is the shared tabulated C2 quintic realization of the smooth step; the registered axis uses one saved position spline. The fixed reference uses its factorized density on one half, reflection, and a common 24-point primitive. The two layouts use identical coefficients.",
                 scope="All numbers are finite. The old aligned shell reach and the smaller convex-hull diameter have not been transferred.")
     s=mer.nodes
     np.savez_compressed(out/"frozen-clock-and-axis.npz",s=s,axis=mer.axis(s),
                         theta=mer.angle(s)[0],n=mer.angle(s)[1],p=mer.metric(s)[0],
-                        dp=mer.metric(s)[1],p2_knots=mer.p2.t,p2_coef=mer.p2.c,
+                        dp=mer.metric(s)[1],p2=mer.metric(s)[2],half_knots=mer.hnodes,half_primitive=mer.cum0,half_moment=mer.cum1,
                         axis_knots=mer.axis.x,axis_coeff=mer.axis.c,breaks=mer.breaks,
                         j=mer.j,dwell=mer.dwell,delta=mer.delta)
     result["models"]=[]
@@ -758,7 +825,7 @@ def main():
         result["models"].append(rec)
         np.savez_compressed(out/("free-field-"+str(index)+".npz"),radial_knots=W.field.t,
                             coefficients=W.field.c,angular_modes=W.k,
-                            target_knots=mer.target[0].t,target0=mer.target[0].c,target1=mer.target[1].c)
+                            clock_coefficient=mer.coefW, heading_breaks=mer.cuts, primitive_nodes=mer.hnodes)
         for key,n,m,shift,off in (("coarse",cfg["coarse_radial"],cfg["coarse_angles"],.24,0.),
                                   ("held",cfg["held_radial"],cfg["held_angles"],.63,.41)):
             ss=make_stations(mer,n,shift)
@@ -766,7 +833,7 @@ def main():
             rec[key]=read_layout(W,ss,u,out,"model-"+str(index)+"-"+key)
             write_json(out/"progress.json",result)
         rec["seams"]=seam_and_axes(W,cfg)
-        rec["normal_and_diameter"]=ordered(W,cfg,out)
+        rec["normal_and_diameter"]=ordered(W,cfg,out,index)
         dil=rec["normal_and_diameter"]["records"]["diameter"]["value"]
         kappa=max(rec[k]["max_curvature"]["value"] for k in ("coarse","held"))
         rec["sampled_diameter_times_curvature"]=dil*kappa
