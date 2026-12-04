@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [474497 的闭球全时间实物与共同度量搜寻](notes/2026-12-04-47449710055-two-fixed-polar-metrics-survive-the-full-sphere-motion-while-the-common-metric-error-remains-large.md)：固定两个单位球极片、同一对极的完整最短路、总面积及 $\int K_+$；初末极弦 $6.39831\to2.00937$。三个新方向18幅、接受两步，两个独立全场的同度量误差为 $.69591/.69631$。
+
 - [跑道截面整环的两项全时共度量、同末宏幅及严格全管](results/R938-two-balanced-twists-on-a-rounded-racetrack-torus-preserve-both-material-diagonals-through-a-thick-large-motion.md)。$D<4.394$、reach $\ge.535$，$\delta_{\rm mat}>1.405$、$\delta_E>.031$；原硬近径又迫同标误差 $>.36$。
 - [474454 的六次真实首／中／末全周期空间变更与同一参考](notes/2026-12-04-47445428229-six-whole-torus-updates-reduce-the-common-metric-error-while-preserving-the-sampled-normal-balls.md)。两独立全集误差 $.547446/.547457$、曲率 $2.0600/2.0603$，$r=.441$ 的两号有限法球无正穿；当前真实 $D$ 上界与连续管未证。
 - [不同于标准圆环的非中心截面厚运动与两点全重标排除](results/R938-a-nontight-torus-with-asymmetric-closed-fibers-has-a-whole-thick-motion-and-a-material-and-hausdorff-gap.md)。标准光滑圆环每个半径比均全局刚性。新非 tight 比较的七点 $.025$ 邻域仍排一 ppm。
