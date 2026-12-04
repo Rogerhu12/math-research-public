@@ -1,0 +1,6 @@
+{
+  "type": "ModuleNotFoundError",
+  "error": "No module named 'threadpoolctl'",
+  "profile": "source_avx2",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_softfree_270_original_pad_numeric_profile_4f20805d.py\", line 183, in <module>\n    raise SystemExit(run(a))\n                     ^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_softfree_270_original_pad_numeric_profile_4f20805d.py\", line 146, in run\n    return probe(a,reg)\n           ^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_softfree_270_original_pad_numeric_profile_4f20805d.py\", line 48, in probe\n    from threadpoolctl import threadpool_info\nModuleNotFoundError: No module named 'threadpoolctl'\n"
+}

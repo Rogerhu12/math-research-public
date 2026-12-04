@@ -1,0 +1,6 @@
+{
+  "type": "RuntimeError",
+  "error": "Source-weight probe failed for source_avx2 with exit 1",
+  "profile": "selection",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_softfree_270_original_pad_numeric_profile_4f20805d.py\", line 183, in <module>\n    raise SystemExit(run(a))\n                     ^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_softfree_270_original_pad_numeric_profile_4f20805d.py\", line 162, in run\n    raise RuntimeError('Source-weight probe failed for '+profile+' with exit '+str(probe_status))\nRuntimeError: Source-weight probe failed for source_avx2 with exit 1\n"
+}
