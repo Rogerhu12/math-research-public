@@ -1,0 +1,95 @@
+{
+  "checkpoint": "b9e3b01058e2f14d950c6c9ef3ba5c9f0d85b453",
+  "source_branches": {
+    "five_reviewed_jobs": "0bc021bd48a1c69deec98af458000bfd0af5a873",
+    "single_M9_job": "b9e3b01058e2f14d950c6c9ef3ba5c9f0d85b453"
+  },
+  "files": [
+    {
+      "path": "scripts/amplitude_positive_paths_from_published_parents_4f20805d.py",
+      "bytes": 2875,
+      "sha256": "a171eee8a41fa527d86f01519905b7c5444fa4b293b9152d5ccad09689c5cbce"
+    },
+    {
+      "path": "parameters/amplitude_H150_h040_a0_a30_a45_actual_i09_to23_4f20805d.json",
+      "bytes": 6158,
+      "sha256": "d999b5c362e3de712c7f77a7265bf64b31b03274651cb8f2b1691e0892d1cff6"
+    },
+    {
+      "path": "parameters/amplitude_H150_h040_a60_a90_actual_i09_to23_4f20805d.json",
+      "bytes": 4773,
+      "sha256": "f527c32d4e7baade7fb38a03219b88d4627d0d9f2f5c96bc439d3844575fb4f3"
+    },
+    {
+      "path": "parameters/amplitude_H150_h080_a0_a30_a45_actual_i09_to23_4f20805d.json",
+      "bytes": 6158,
+      "sha256": "f2c2744a72e539e90cd58968867bd18b47e148fa90cc8f51ca3118948dc05779"
+    },
+    {
+      "path": "parameters/amplitude_H150_h080_a60_a90_actual_i09_to23_4f20805d.json",
+      "bytes": 4773,
+      "sha256": "de80f48319c7c0efdf7af799c70c4664e8d337bbce72776f0f25348527da2053"
+    },
+    {
+      "path": "parameters/amplitude_H150_h040_h080_four_actual_fixed_C_i09_to23_jobs_4f20805d.json",
+      "bytes": 2223,
+      "sha256": "e13b34dab2b7dff538e86a891dab0efea26f2d9f492fa8369c4edabdf14a3f89"
+    },
+    {
+      "path": "scripts/receive_actual_90_M7_center_H010_paths_D_peaks_4f20805d.mjs",
+      "bytes": 3464,
+      "sha256": "58a20d7e23197b093e4310eabac4dcfbc1af36558f4cb30b68bdc4cc971633db"
+    },
+    {
+      "path": "parameters/receive_actual_90_M7_center_H010_paths_D_peaks_4f20805d.json",
+      "bytes": 1440,
+      "sha256": "612209ac10bbd79d97d4cc42cc430381d9e775ff3dbd4af88cf9894aceadc59c"
+    },
+    {
+      "path": "results/measured_90_M7_center_H010_paths_D_peaks_4f20805d.json",
+      "bytes": 8883,
+      "sha256": "8a2b663bdf331d406c90c379daf9776608486cd5aa52f3b930fc46051ccb315b"
+    },
+    {
+      "path": "parameters/fold_actual_a90_common_h005_K81_angular128_256_4f20805d.json",
+      "bytes": 4573,
+      "sha256": "6d65fe2910cd532e626b1db405de4c11444c9e267faca9f1610bb0fa602c27e0"
+    },
+    {
+      "path": "parameters/fold_actual_a90_common_h005_K81_angular128_256_job_4f20805d.json",
+      "bytes": 547,
+      "sha256": "e043a85ec8593b6f32aba55fc197f43d483643f7a2e7efa9b15c02215b583576"
+    },
+    {
+      "path": "scripts/fold_original64_actual_M7_center_inputs_4f20805d.py",
+      "bytes": 5178,
+      "sha256": "02f8250ce1e27d85dea5b902777b096786db7d49b7554979b27174c3a774b7a4"
+    },
+    {
+      "path": "scripts/fold_original64_M9_native_direct_border_4f20805d.py",
+      "bytes": 4389,
+      "sha256": "41e9bea09dbf64059333fa81c60114ecdf26903f7c098b4b1a2e2e120485d433"
+    },
+    {
+      "path": "scripts/fold_a90_original64_actual_M7_to_M9_center_4f20805d.py",
+      "bytes": 6028,
+      "sha256": "7400a206b44e214adace65a70cb319de9ef47ad1bc4559439be75ea396eea164"
+    },
+    {
+      "path": "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_4f20805d.json",
+      "bytes": 5142,
+      "sha256": "be0a63c6722700ce3cd691679a4d90e2cddec256938c27b532bf789f8753589f"
+    },
+    {
+      "path": "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_job_4f20805d.json",
+      "bytes": 549,
+      "sha256": "374747f459474a1c2a53833f0cd73c5231927df1a10097fa70aafd66dc7ebece"
+    }
+  ],
+  "jobs": [
+    "parameters/amplitude_H150_h040_h080_four_actual_fixed_C_i09_to23_jobs_4f20805d.json",
+    "parameters/fold_actual_a90_common_h005_K81_angular128_256_job_4f20805d.json",
+    "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_job_4f20805d.json"
+  ],
+  "scope": "Five reviewed requests plus the original-64-ring M9 fold successor. Source and results only; no central workflow edits."
+}
