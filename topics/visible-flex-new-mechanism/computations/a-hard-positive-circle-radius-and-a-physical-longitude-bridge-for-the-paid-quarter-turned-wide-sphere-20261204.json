@@ -13,8 +13,8 @@
     },
     {
       "path": "scripts/r938_lift_the_admissible_two_mirror_radius_in_a_positive_longitude_chart_and_restore_all_three_rim_traces.py",
-      "blob": "937130e23892cb6fcc239b1a8315a6756fd937c9",
-      "sha256": "8f10ae1a948bb56f1044e375a8c2682e4ac402057d2411b8f02e37d642a25bf2"
+      "blob": "2ea510a07fedea62082cd639f239cca7ca5cbc0d",
+      "sha256": "c3a4b3564306dbaf7b8ee76b2ae7e545bb0bbfcc1098ccdf35bf1e0189eb9551"
     },
     {
       "path": "scripts/r938_fit_independent_mirror_meridians_and_evaluate_a_complete_quarter_turned_wide_sphere.py",
