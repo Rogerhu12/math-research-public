@@ -294,3 +294,5 @@ native68公20:13:30/39主200aaf35，私20:13:39/c1ba76da，push20:13:41/5153c4cf
 - 2026-12-04 22:14 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：474319完整新世界20方向取14、三网同g误4.79–5.12但曲率/双球/D未过，记录740145f9；474330点群真实改动、474343支撑ρ失败由各分线逐条登记，继续真实新体。
   课题外新增 `.github/workflows/visible-r938-retained-world-cellwise-material-jacobians-20261204.yml`（43eb05c2）及 `visible-r938-retained-world-original-smooth-material-coordinates-20261204.yml`（9df91cfc），分别实现整cell材料门及三正钟前新材料图，计算仍仅公开Actions。
   native71/72/73实际公私pull成功，每次双README未变；最新22:01:55/296b93ec，私2a0cce7c，QUEUE本会话进行中。下一22:24；新实物原始坐标联合求解触发1024367b，未作固定g精化或完成声明。
+
+- 2026-12-04 22:33 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：源 61bca21b、配置 45919544 注册 computations/registered-closed-arclength-torus-with-movable-initial-fibers-and-three-physical-strokes-20261204.json。独立于 474359 六个圆初态切场，本次从全新半径 .348 与可动、三重非中心对称初截面起，以物理闭曲线归一每纤真弧长。每阶段释放该实际首帧诱导的完整 g，按共同物料角比中间与终帧的非平凡两分量，同时变三个世界坐标。三个新行程 .275/.60/.995、两独立全周期布局、9时相/阶段，计算初态直径和全时两号法球/曲率/硬宏弦；源码含完整有限数值拟合及可恢复的实际族。将新增题外workflow visible-r938-moving-first-torus-and-physical-unit-arclength-fibers-20261204.yml，仅用公开Actions，不重原六LS、旧时相扫描、圆管PDE或旧U。
