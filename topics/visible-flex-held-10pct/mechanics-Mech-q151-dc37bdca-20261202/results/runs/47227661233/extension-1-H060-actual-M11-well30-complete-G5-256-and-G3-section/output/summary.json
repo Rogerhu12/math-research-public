@@ -1,0 +1,128 @@
+{
+  "both_full_sections_positive": true,
+  "case": "well30",
+  "complete": true,
+  "contract": "2871beb68bdc2e3d8e4189e1dd58eb92a0f9934f406aaace472ee6f8ace33d01",
+  "finite_space_only": true,
+  "new_equilibria": 0,
+  "sections": {
+    "G3_128": {
+      "archived_gradient_relative_replay": null,
+      "classification": "positive_on_full_tangent",
+      "complete": true,
+      "generalized": {
+        "all_modes_assembled": true,
+        "eigenvalues_sha256": "43af894d2982b051df4b2ba939153d700bfd1a04640f0d6d9d05f23e1dbdf0d8",
+        "lambda_max": 61.51719131695146,
+        "lambda_min": 0.012625565248796636,
+        "lowest_eigenpair_residual": 2.2083219959692632e-10,
+        "lowest_ten": [
+          0.012625565248796636,
+          0.03656256788362955,
+          0.03747630270251698,
+          0.05697083976093188,
+          0.05807957780794684,
+          0.07151739945934732,
+          0.07594751839264359,
+          0.09090749270594105,
+          0.09178332593356867,
+          0.0928265866053393
+        ],
+        "n": 7184,
+        "near_zero": 0,
+        "negative": 0,
+        "sign_gate": 1e-07
+      },
+      "path": "sections/G3_128/tangent.json",
+      "phase_only_interior": {
+        "C_positive": true,
+        "amplitude_first_variation_N": 1.0743003113791988e-07,
+        "amplitude_is_free": true,
+        "implied_torque_Nm": 0.06955596372094398,
+        "measured_C_derivative": 0.9999999999999997,
+        "measured_S_derivative": -1.785975296995525e-15,
+        "phase_constraint_reaction_N": 7.996022360695721,
+        "reported_torque_Nm": 0.06955596372094297,
+        "whole_fixed_S_tangent": 7184
+      },
+      "sha256": "ce6a2bc0a25992340f654d6542babd664aa0b56df8bb3cf11d61b301db684154",
+      "source_stationarity": {
+        "C_mm": 4.349410280719376,
+        "C_over_C0": 0.4844832047486009,
+        "C_reaction_N": null,
+        "S_mm": -8.881784197001252e-16,
+        "active_C_nonnegative": false,
+        "boundary_reaction_N": null,
+        "constraint_error_mm": 8.881784197001252e-16,
+        "constraint_pose_pass": true,
+        "pose_error": 2.6316622492306152e-12,
+        "projected_inf": 1.938191212861903e-06,
+        "projected_l2": 1.2405066458596753e-05,
+        "stationarity_gate": 2e-05,
+        "stationarity_pass": true,
+        "torque_Nm": 0.06955596372094358
+      },
+      "status": "assembled",
+      "zero_harmonics": null
+    },
+    "G5_256": {
+      "archived_gradient_relative_replay": 2.5777255303330337e-12,
+      "classification": "positive_on_full_tangent",
+      "complete": true,
+      "generalized": {
+        "all_modes_assembled": true,
+        "eigenvalues_sha256": "fd9fedd2a24477fec0532cb35a00ca4e0dc69dc1f67f8996997f4347d0c412b2",
+        "lambda_max": 61.51719131733513,
+        "lambda_min": 0.012625565253285186,
+        "lowest_eigenpair_residual": 2.9241438829122884e-10,
+        "lowest_ten": [
+          0.012625565253285186,
+          0.03656256788395558,
+          0.03747630270290434,
+          0.056970839761179726,
+          0.0580795778082317,
+          0.0715173994605746,
+          0.0759475183937317,
+          0.09090749270660965,
+          0.09178332593423451,
+          0.09282658660609411
+        ],
+        "n": 7184,
+        "near_zero": 0,
+        "negative": 0,
+        "sign_gate": 1e-07
+      },
+      "path": "sections/G5_256/tangent.json",
+      "phase_only_interior": {
+        "C_positive": true,
+        "amplitude_first_variation_N": 1.0458641004031313e-07,
+        "amplitude_is_free": true,
+        "implied_torque_Nm": 0.06955596377157036,
+        "measured_C_derivative": 0.9999999999999997,
+        "measured_S_derivative": -1.785975296995525e-15,
+        "phase_constraint_reaction_N": 7.996022366515635,
+        "reported_torque_Nm": 0.06955596377156928,
+        "whole_fixed_S_tangent": 7184
+      },
+      "sha256": "dd7efaa967ce43fdc78e143326d5fb007c2cf50c46f125c454c553715acce0c0",
+      "source_stationarity": {
+        "C_mm": 4.349410280719376,
+        "C_over_C0": 0.4844832047486009,
+        "C_reaction_N": null,
+        "S_mm": -8.881784197001252e-16,
+        "active_C_nonnegative": false,
+        "boundary_reaction_N": null,
+        "constraint_error_mm": 8.881784197001252e-16,
+        "constraint_pose_pass": true,
+        "pose_error": 2.6316622492306152e-12,
+        "projected_inf": 1.9382120556191067e-06,
+        "projected_l2": 1.2405282749837852e-05,
+        "stationarity_gate": 2e-05,
+        "stationarity_pass": true,
+        "torque_Nm": 0.06955596377156982
+      },
+      "status": "assembled",
+      "zero_harmonics": null
+    }
+  }
+}
