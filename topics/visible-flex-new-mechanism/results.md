@@ -72,3 +72,4 @@
 - [两项试函数能量对所有旋转度量与两口相位给同一精度门](results/R938-two-annular-trial-energies-test-both-marked-boundaries-against-every-rotational-metric-and-material-phase.md)。已证有向上包乘积若小于4π²，便有与经长、径钟和相位均无关的平方根下界。
 
 - [474462 当前完整参考的面积预算与真实压缩](notes/2026-12-04-47446296712-the-selected-complete-reference-exceeds-the-area-budget-and-the-old-spatial-coefficient-limit-is-active.md)：旧g面积约120.045，高于当前D≤4.71允许的99.429；旧XYZ系数距.5仅1.095e−5。下一改变g与真世界，严格面积界另付。
+- [474473 逐角搬运两条真肩导线的整环](notes/2026-12-04-47447334617-transferring-the-complete-polar-annulus-between-two-true-shoulder-guides.md)。全部六迹与两端材料圆保留，最佳新接环两网度量误差 .3936/.3939、曲率 5.067/5.061。
