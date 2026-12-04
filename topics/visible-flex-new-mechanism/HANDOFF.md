@@ -4,8 +4,10 @@
 
 ## 规则与实际同步
 
-最近公库实际终端pull/双README检查为 **2026-12-04 02:15:26 UTC /44bae26eb9449d6ce558d6c8d211178b703e5fe9**；私库同刻 **d4082c35d28e8f6416f8c8338bb844a1d50217ca**。native27：47090535734/job144763394226，02:15:03请求，公先02:15:17、私/公末02:15:26，02:15:29推c0de7e6a432cc73c347ab163258b46ada30bfe8e。art15797551705/749/SHA256 7cb0d49fabac74a0fff93208b2374c2c8f2d79e51ba1ebf9de1a4cfba70b383b。
-**下一真pull≤03:15:26 UTC，计划02:50 rerun144763394226。** API不冒充pull；NFF立即pull--rebase再推直到成功、不force；每次pull都查双README，有变只读差异并记commit。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-04 02:49:58 UTC / 8bef58d2167d4ecafe7a1cd59725277481535b21**。
+私库最近实际终端 pull 为 **2026-12-04 02:49:58 UTC / 0198e5f5e6716f311fe12e144ed12c2355ed82d3**；QUEUE本会话/2026-12-02进行中。
+native28：47090535734/job144778473006，02:49:32请求，公先02:49:46、私/公末02:49:58均成功；三README未变、QUEUE正确，根按两真实commit独核。之后仅H同步句式因本次改写未匹配而报Public pull sentence missing，未到push；非git/NFF/授权失败。修回既有两句接口后即重跑，不重科学。
+art15803850991/742/SHA256 52a2c4c525e8288e02e289abd850d655c6eda30a6be4e51ff6a3d073f11f78dc。前native27完整回执在前状态档。**下一真pull≤03:49:58 UTC；此刻先复跑修正同步，之后约03:20再续。** API不冒充pull；NFF立即pull--rebase再推直到成功、不force；每次pull查双README，有变只读差异并记commit。
 
 根已读blob b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。本次每次API提交前核根/题仍同。QUEUE260b85f6f2b31b7ed46307280acc50a4f6ad6f19，本行维持本会话/2026-12-02进行中。
 无附加电脑，根§8准小UTF8 API；科学只在公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只工件。内时包含于外时。三代理Astra ultra：global整盘、exact .55真改镜、cap真宽镜；§18协调comment-7392827540。
