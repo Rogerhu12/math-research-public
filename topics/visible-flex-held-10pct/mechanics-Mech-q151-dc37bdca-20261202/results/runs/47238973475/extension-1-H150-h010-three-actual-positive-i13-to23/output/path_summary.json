@@ -1,0 +1,603 @@
+{
+  "contract": "3366bd9827e507bb862f5be28e716d4474d94463f5cc33e5dec759cb80883587",
+  "requested": 33,
+  "states": {
+    "H150_h010-a45-i13": {
+      "result": "points/H150_h010-a45-i13/point_result.json",
+      "result_sha256": "fda1d34e4c35259f7ad3c58ae5b58806156be76b293f264f9f42c376fd94c8ab",
+      "field": {
+        "member": "points/H150_h010-a45-i13/states/c545a6ac39ad3b00ab9d73e3cd134e664ca3f93217d24bd9c63e1e1e83398b74.npz",
+        "x_sha256": "c545a6ac39ad3b00ab9d73e3cd134e664ca3f93217d24bd9c63e1e1e83398b74",
+        "npz_sha256": "4029ee8f6d956a5eaa17a56e2c5e79a46eb46df513178559a80771bd1acec936",
+        "iteration": 36
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i13": {
+      "result": "points/H150_h010-a60-i13/point_result.json",
+      "result_sha256": "6d865b7c6d85833ba596c20b970462905dc3b5c0de09adbb614800d4c1c5c33a",
+      "field": {
+        "member": "points/H150_h010-a60-i13/states/2cd7f6c5d05de96b7c51878744360a2053431a6835c9c124acdc246485196ead.npz",
+        "x_sha256": "2cd7f6c5d05de96b7c51878744360a2053431a6835c9c124acdc246485196ead",
+        "npz_sha256": "b96cba304681913569b6dab9e66eafe92915964672f064370540a52149050866",
+        "iteration": 39
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i13": {
+      "result": "points/H150_h010-a90-i13/point_result.json",
+      "result_sha256": "856f828bab318546193f4c0bec5243fa1abde254ec984a5f27fe5639458b9a78",
+      "field": {
+        "member": "points/H150_h010-a90-i13/states/4db58e1334aecbd82c6e8192960a91fb4128f91b69bfce064bf3f40a53851046.npz",
+        "x_sha256": "4db58e1334aecbd82c6e8192960a91fb4128f91b69bfce064bf3f40a53851046",
+        "npz_sha256": "e8895547b31ba516f789d91b7c4d71bc1e508368e9321b97fd51bba861e52e50",
+        "iteration": 40
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i14": {
+      "result": "points/H150_h010-a45-i14/point_result.json",
+      "result_sha256": "829b7d45bf3db75fd1d23ba40b07ead73d90a6412c9c79b82262b2854d82bd3d",
+      "field": {
+        "member": "points/H150_h010-a45-i14/states/149ce153fb5e2e238bacfbaffde2e7998783b6ecfb9ba9d4fca90ee5d3c802de.npz",
+        "x_sha256": "149ce153fb5e2e238bacfbaffde2e7998783b6ecfb9ba9d4fca90ee5d3c802de",
+        "npz_sha256": "a7c2fd7c3e4c6195f3d16f1554936e82dbc89dfb09a7f9ce967dd5f043399d03",
+        "iteration": 38
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i14": {
+      "result": "points/H150_h010-a60-i14/point_result.json",
+      "result_sha256": "858e88fc73d3b22ae45d3748c4d8cebbb3f072952bd188752358a9d4d96f4f8c",
+      "field": {
+        "member": "points/H150_h010-a60-i14/states/6f41b23431fa32265245c9f3768f9391f3c703a5ffd79d5f8479adf19411b1fc.npz",
+        "x_sha256": "6f41b23431fa32265245c9f3768f9391f3c703a5ffd79d5f8479adf19411b1fc",
+        "npz_sha256": "5362303e6a58e01805ea98a6b2da924fa93bb546583dd96cb498e91afe71ab60",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i14": {
+      "result": "points/H150_h010-a90-i14/point_result.json",
+      "result_sha256": "eebf203efb31db4eb11fc71fdea8c9065e756dd05e9afb102c84b135d0fea1cb",
+      "field": {
+        "member": "points/H150_h010-a90-i14/states/64d0445d3322b7367aceedda9639f7768a1354ab671a7fbfed5b0d3bd9d13207.npz",
+        "x_sha256": "64d0445d3322b7367aceedda9639f7768a1354ab671a7fbfed5b0d3bd9d13207",
+        "npz_sha256": "f8680883cf42fca4a5fb055a4ca9b2bc5d12efb84e680f0f2060e11d129e8261",
+        "iteration": 38
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i15": {
+      "result": "points/H150_h010-a45-i15/point_result.json",
+      "result_sha256": "5c94bb655c0de11bf5f72923bbf98eeef4e79529b3ca8dbdd5d8022c1d21acef",
+      "field": {
+        "member": "points/H150_h010-a45-i15/states/d02d6172bb1a4d816441f9f5d4cc115cc6a2e9bd760cf39dd54086fabac8db90.npz",
+        "x_sha256": "d02d6172bb1a4d816441f9f5d4cc115cc6a2e9bd760cf39dd54086fabac8db90",
+        "npz_sha256": "5ce2dd90c171cf7670897836b7391aaa81a60db2eb03e50fd7e60cd92faa46bd",
+        "iteration": 34
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i15": {
+      "result": "points/H150_h010-a60-i15/point_result.json",
+      "result_sha256": "6aa3d08b3f228b73dc349673be6890bbe2eb1c550133f6f7694a7737c1d9738d",
+      "field": {
+        "member": "points/H150_h010-a60-i15/states/8ea1404658e1d1ab433d49a08bfb20ca33969e9a88ba2d4986a7455c5b6a45ae.npz",
+        "x_sha256": "8ea1404658e1d1ab433d49a08bfb20ca33969e9a88ba2d4986a7455c5b6a45ae",
+        "npz_sha256": "bf78d902bb62466bf248d246a0309e6ea78ba87f5357a54dc7f6fc126b48553b",
+        "iteration": 33
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i15": {
+      "result": "points/H150_h010-a90-i15/point_result.json",
+      "result_sha256": "7338ffeb17972ab8c05750293484d161d5b34f366131ac200eb4b0175fc6d672",
+      "field": {
+        "member": "points/H150_h010-a90-i15/states/d6a1044ce10eb028bc1dcf55d65646b0069b6459981f8ebe3ec182f94540c5f0.npz",
+        "x_sha256": "d6a1044ce10eb028bc1dcf55d65646b0069b6459981f8ebe3ec182f94540c5f0",
+        "npz_sha256": "bbb630d05d0c1c677ee9c55e3fabc63ee8b291d3143245c9e8d5d78f30e9b594",
+        "iteration": 38
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i16": {
+      "result": "points/H150_h010-a45-i16/point_result.json",
+      "result_sha256": "b456ccd8fcf215e64dbbffed345be799c7a5439eefba41bcf29e6d7b865b877c",
+      "field": {
+        "member": "points/H150_h010-a45-i16/states/05b7cc15da6254061f6395138a45e7e695d81760ad81ba5c0aad6e526741df6f.npz",
+        "x_sha256": "05b7cc15da6254061f6395138a45e7e695d81760ad81ba5c0aad6e526741df6f",
+        "npz_sha256": "a989d183dd1384d02943add0e6e7f127e66aabd90dc7c6118d2b74d12e45dede",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i16": {
+      "result": "points/H150_h010-a60-i16/point_result.json",
+      "result_sha256": "52d04ecb007c5cd79b2ef22456b4ea961559eadc98c385a422dee978b857608f",
+      "field": {
+        "member": "points/H150_h010-a60-i16/states/bce1e7868f399f361e3b739c024fdf6f9a96af733017e6ab1fe484e995ea5596.npz",
+        "x_sha256": "bce1e7868f399f361e3b739c024fdf6f9a96af733017e6ab1fe484e995ea5596",
+        "npz_sha256": "483f19bc7f87964a82aea63055e8756ad8f46bad9bbd9ffa531902367295e453",
+        "iteration": 36
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i16": {
+      "result": "points/H150_h010-a90-i16/point_result.json",
+      "result_sha256": "5404a0d507caff4a00c20bddf010eb83ef9f5f6994cefaf0b3ee6a091a928c51",
+      "field": {
+        "member": "points/H150_h010-a90-i16/states/35e8ea98914a2542a1c66ed150440a94a0154ef84683b79fb63f0b778dc2086d.npz",
+        "x_sha256": "35e8ea98914a2542a1c66ed150440a94a0154ef84683b79fb63f0b778dc2086d",
+        "npz_sha256": "19d243a80d634cee415b88f5b8df3a5b520f28bf6065a3b5ac8030df1dcad152",
+        "iteration": 34
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i17": {
+      "result": "points/H150_h010-a45-i17/point_result.json",
+      "result_sha256": "80fffdae5a35040f581831256ed49041bf5f2a24a3bce497a343e877316a7192",
+      "field": {
+        "member": "points/H150_h010-a45-i17/states/f6ee4e73bb948c5f2ac16e9a82c0aaf8b37ae355ca1bf8bbb8d0ddb8dcb93ebf.npz",
+        "x_sha256": "f6ee4e73bb948c5f2ac16e9a82c0aaf8b37ae355ca1bf8bbb8d0ddb8dcb93ebf",
+        "npz_sha256": "a1cd761cd9b2d102ad4d2295954898e33cd657397e57d9cef0e5fa21d83fcdb3",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i17": {
+      "result": "points/H150_h010-a60-i17/point_result.json",
+      "result_sha256": "77a8ff81a2a0ee56307db5602e55868779995aad4c4196c1e57278ba0d295410",
+      "field": {
+        "member": "points/H150_h010-a60-i17/states/f38380e2584c0059917a73fbbcdf5181bd488ae49b8d5d84c42aed0d6b0d5347.npz",
+        "x_sha256": "f38380e2584c0059917a73fbbcdf5181bd488ae49b8d5d84c42aed0d6b0d5347",
+        "npz_sha256": "16925f9ecac94f79e68fefed2d5ba120c6da0c52240e6360ce96e8cae2bbe1da",
+        "iteration": 40
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i17": {
+      "result": "points/H150_h010-a90-i17/point_result.json",
+      "result_sha256": "dfee64d85c6c9625d0df2f6241c306c7f113b88c49bffc4e11947c53e58fe3fe",
+      "field": {
+        "member": "points/H150_h010-a90-i17/states/600fe779902815715ba173f736a8712a64bf733501214e1b3de64e4b33844538.npz",
+        "x_sha256": "600fe779902815715ba173f736a8712a64bf733501214e1b3de64e4b33844538",
+        "npz_sha256": "833abfc77a697662fb856e9c157251c70f0b6fae0733e36f69c86ff855db2147",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i18": {
+      "result": "points/H150_h010-a45-i18/point_result.json",
+      "result_sha256": "c2f3fcd4327c12f67ba8a15512e6dec1dcf939e190c79c21b1ec743959ffa735",
+      "field": {
+        "member": "points/H150_h010-a45-i18/states/e1cb651d40eaae003d1298cacb528fc795d9df36506dc64a9c4a0a7160d86cb7.npz",
+        "x_sha256": "e1cb651d40eaae003d1298cacb528fc795d9df36506dc64a9c4a0a7160d86cb7",
+        "npz_sha256": "33cb018acfc84ccce6ec0fe167619e62da411966e46668b09f5095bf428a5570",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i18": {
+      "result": "points/H150_h010-a60-i18/point_result.json",
+      "result_sha256": "76b96a0bf768aa4dbcad412315c9d92b8603f5cfac832e79b3bcc8ebb0587b36",
+      "field": {
+        "member": "points/H150_h010-a60-i18/states/6a14c248d456701835b72eca0eb15e44802e75783429bd478644c91e042cb5f2.npz",
+        "x_sha256": "6a14c248d456701835b72eca0eb15e44802e75783429bd478644c91e042cb5f2",
+        "npz_sha256": "1cf3431a53ded1d863ca0b5cf14f226b10fe6242400b3e975093250473d847b9",
+        "iteration": 37
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i18": {
+      "result": "points/H150_h010-a90-i18/point_result.json",
+      "result_sha256": "e0c786223eceb08d373d54ed14af33043ad15532bb3f72d1cd0fb8452b826a7b",
+      "field": {
+        "member": "points/H150_h010-a90-i18/states/973fa3ceb977d0cff542eafd2b1a027a6e641266c325299c986e02a572e6fbe7.npz",
+        "x_sha256": "973fa3ceb977d0cff542eafd2b1a027a6e641266c325299c986e02a572e6fbe7",
+        "npz_sha256": "979f4087f7573abfacd5a1b7eefb44dcbf758853247a1ffea8ff6b0a29bee6fa",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i19": {
+      "result": "points/H150_h010-a45-i19/point_result.json",
+      "result_sha256": "74806dd43eb0f1d1ca66f3d6ca6a45eab183951be2732d799fa698f45a9c26d8",
+      "field": {
+        "member": "points/H150_h010-a45-i19/states/30c8c20b06c9b2663ceebff503f90fcdafe6b62d663d60f84b0b43e3c5575d52.npz",
+        "x_sha256": "30c8c20b06c9b2663ceebff503f90fcdafe6b62d663d60f84b0b43e3c5575d52",
+        "npz_sha256": "a5ab2bddfe82e12a62de39528be6c1881bda5f0dc133c432566b403524d0f625",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i19": {
+      "result": "points/H150_h010-a60-i19/point_result.json",
+      "result_sha256": "15f5548f3af2e9d282f2efd36fa8b2e73cbd90cb47c47d47b0c8b7d5933d9eaa",
+      "field": {
+        "member": "points/H150_h010-a60-i19/states/ea8b6224d11acf20886a55857bba7bd2769baa664d771dba071c6a4a7238a667.npz",
+        "x_sha256": "ea8b6224d11acf20886a55857bba7bd2769baa664d771dba071c6a4a7238a667",
+        "npz_sha256": "4cbf57d73644221300762b831a59c6a76a8af8a2e985c5930e5a6a21bb283676",
+        "iteration": 40
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i19": {
+      "result": "points/H150_h010-a90-i19/point_result.json",
+      "result_sha256": "2ae722b9c4c727d077ac549d0928ac4fc7e3cc18a69cc5005ea8facdfb684079",
+      "field": {
+        "member": "points/H150_h010-a90-i19/states/e14a50d120be65e8897fd2587ca27238add9b57a76e6ad4fe5afb263fc6dde7c.npz",
+        "x_sha256": "e14a50d120be65e8897fd2587ca27238add9b57a76e6ad4fe5afb263fc6dde7c",
+        "npz_sha256": "cb2410be097204f5aca6f5ab13e6f470793019ca4385e19d44a9b6adc10e585d",
+        "iteration": 37
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i20": {
+      "result": "points/H150_h010-a45-i20/point_result.json",
+      "result_sha256": "865d3baa008e4efe98a0b8bcb8438602c4d9dbf3b663dfd3a6c76e11afbf0b59",
+      "field": {
+        "member": "points/H150_h010-a45-i20/states/150d590eebf1369850cd6d0f84b8e97598c79cdbbe50e4f2881a1c4f8766c298.npz",
+        "x_sha256": "150d590eebf1369850cd6d0f84b8e97598c79cdbbe50e4f2881a1c4f8766c298",
+        "npz_sha256": "3c85d9e5eb8914b2f1ea99d023fc1f11a95f7acddc22199de423226bfc6744d1",
+        "iteration": 34
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i20": {
+      "result": "points/H150_h010-a60-i20/point_result.json",
+      "result_sha256": "32cbbb0feac96f3aca3e4bf832bfe44debcac2341418a0b7f9112be55fcfc86e",
+      "field": {
+        "member": "points/H150_h010-a60-i20/states/15e1e6394994b7a2620656a86f0bc192f7d883010c613f1ce6f9268c0767b2df.npz",
+        "x_sha256": "15e1e6394994b7a2620656a86f0bc192f7d883010c613f1ce6f9268c0767b2df",
+        "npz_sha256": "28acde95fd48559cd71354109139bf98519bbe28543fa2531e87e0c12aa249bf",
+        "iteration": 32
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i20": {
+      "result": "points/H150_h010-a90-i20/point_result.json",
+      "result_sha256": "cf9f873ab0f3909313b2f88721d9cb702e24f67382c9cb91c7d66424713e7bf4",
+      "field": {
+        "member": "points/H150_h010-a90-i20/states/360a05ec56b1f6142368dd6b4d583af66c654475270b191ccd2f7a3b495df88b.npz",
+        "x_sha256": "360a05ec56b1f6142368dd6b4d583af66c654475270b191ccd2f7a3b495df88b",
+        "npz_sha256": "4df105911aba637450a62aaef4d23a9edce34dca1d24410e7de755a7686bfb7a",
+        "iteration": 34
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i21": {
+      "result": "points/H150_h010-a45-i21/point_result.json",
+      "result_sha256": "eb186911f4899b141ae4c5be2cc2615ce93d9a22fa6e2fa0d3172fda6bf5c254",
+      "field": {
+        "member": "points/H150_h010-a45-i21/states/a56d5332fc7bf72ade50f91bc8058921440afa2ed60faee1f124a8491a3603a0.npz",
+        "x_sha256": "a56d5332fc7bf72ade50f91bc8058921440afa2ed60faee1f124a8491a3603a0",
+        "npz_sha256": "5ec30dc1c4d0454b87a3c142a66a52c9c2667c98548f10bd9a798a92761f1f6d",
+        "iteration": 36
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i21": {
+      "result": "points/H150_h010-a60-i21/point_result.json",
+      "result_sha256": "fc104ee34c30c5bca13a3a7ad95d8548604e81d8d66cb6bf294e367ce57c09b0",
+      "field": {
+        "member": "points/H150_h010-a60-i21/states/1303d9ba5505e081b9a4144b2c87599f2f1510960f2b3b2e72564fd934148b27.npz",
+        "x_sha256": "1303d9ba5505e081b9a4144b2c87599f2f1510960f2b3b2e72564fd934148b27",
+        "npz_sha256": "cde146931cbf2571cfcab8f57f966b6473bc7aee1c7ba09199d7dbc0f509d7aa",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i21": {
+      "result": "points/H150_h010-a90-i21/point_result.json",
+      "result_sha256": "5ba0fb0b45fc59587baa0e482d44808cb708622aa2dcb8046663c25693261508",
+      "field": {
+        "member": "points/H150_h010-a90-i21/states/543648bc8745766b68a7a412b689ed14e254aa0f9f56d729e9c722046d82eeee.npz",
+        "x_sha256": "543648bc8745766b68a7a412b689ed14e254aa0f9f56d729e9c722046d82eeee",
+        "npz_sha256": "d57eef9bcec5589b16c422734d6cd3fbfd1e75d719b03691d8cf9d8bbf64d5f3",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i22": {
+      "result": "points/H150_h010-a45-i22/point_result.json",
+      "result_sha256": "9ce6d2df6fdd8cb24e22fb711df950986a628dd971274bbc4cfeaffadb4794f9",
+      "field": {
+        "member": "points/H150_h010-a45-i22/states/73c5bc5bdf32f64fe623b7d618deaa6f4aaf6bb40593bff141fc3da11bf08002.npz",
+        "x_sha256": "73c5bc5bdf32f64fe623b7d618deaa6f4aaf6bb40593bff141fc3da11bf08002",
+        "npz_sha256": "de848e65ab86edea6ddeb5f0b8adff58645ac51964ebee9739158b939247c6e3",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i22": {
+      "result": "points/H150_h010-a60-i22/point_result.json",
+      "result_sha256": "d91ce880aedff8ef73bf242f993d3a5c742bb9a6a66d09a2e9adf20ff28a4372",
+      "field": {
+        "member": "points/H150_h010-a60-i22/states/3c0a26e0a936b77199ceba8429c99d311e92bdbb1847632d94a88be11263a1b5.npz",
+        "x_sha256": "3c0a26e0a936b77199ceba8429c99d311e92bdbb1847632d94a88be11263a1b5",
+        "npz_sha256": "a22aad8b78ab0f65113230b8735cdeb7cd4cd56910162a650053faaf05219480",
+        "iteration": 36
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i22": {
+      "result": "points/H150_h010-a90-i22/point_result.json",
+      "result_sha256": "da01548ead6fcb7df3943c213f23a0e503490dc5d8e7fce85fea9fc413142606",
+      "field": {
+        "member": "points/H150_h010-a90-i22/states/237fee0245090f9b8fd3265f025d26ff582deb406070f0adad5173a1ad958924.npz",
+        "x_sha256": "237fee0245090f9b8fd3265f025d26ff582deb406070f0adad5173a1ad958924",
+        "npz_sha256": "799347814af1cc47c94272d7a4a144f62ccf1c5f1df38266db2a668d18eacfa1",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a45-i23": {
+      "result": "points/H150_h010-a45-i23/point_result.json",
+      "result_sha256": "3f10da30e187390393fe92b3b46796309c69110bb2821ae972087239040f10d7",
+      "field": {
+        "member": "points/H150_h010-a45-i23/states/2b8396c49d085f4cdc18a6e9032cd856db3d9e3de9f35a96e04567b48d8e38ab.npz",
+        "x_sha256": "2b8396c49d085f4cdc18a6e9032cd856db3d9e3de9f35a96e04567b48d8e38ab",
+        "npz_sha256": "6a837384214e2ba8dd663fd2deb54b61014d0b9b923736ae235d92cb7cf51330",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a60-i23": {
+      "result": "points/H150_h010-a60-i23/point_result.json",
+      "result_sha256": "a899febf5beca2ea8b721f9b80ab677ac53d7d0db9b289f793b283c804518300",
+      "field": {
+        "member": "points/H150_h010-a60-i23/states/edd51fd79f083f5b390afb789d3b0d89819c22ccf17071521012c09ac4da8e53.npz",
+        "x_sha256": "edd51fd79f083f5b390afb789d3b0d89819c22ccf17071521012c09ac4da8e53",
+        "npz_sha256": "4472d3d8454a81864ebeb0791f82b5c07b7b2abe1f010936030b205b84918c81",
+        "iteration": 37
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "H150_h010-a90-i23": {
+      "result": "points/H150_h010-a90-i23/point_result.json",
+      "result_sha256": "a4b8d05d94e1eb060d5550199d33484976e9f9a7dceb465dc6219870a286f709",
+      "field": {
+        "member": "points/H150_h010-a90-i23/states/a3b2d7b894dc179bb5c163f7bafee5b2d8e56122f82f1d7445b18f5c4bb6bbb7.npz",
+        "x_sha256": "a3b2d7b894dc179bb5c163f7bafee5b2d8e56122f82f1d7445b18f5c4bb6bbb7",
+        "npz_sha256": "5ee821a20239fb1b99141f76e70143ea5be72b1abc89eb08cabf46a449c27ce6",
+        "iteration": 35
+      },
+      "chain_source_qualified": true,
+      "G3_status": "G3_assessed",
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    }
+  },
+  "complete": true,
+  "source_rule_stationarity_and_observables_reported_separately": true,
+  "source_displacement_space_or_stability_assumed": false
+}
