@@ -14,6 +14,9 @@ class OuterClock:
     """Each coefficient vector defines one target; changing it is not fixed-metric refinement."""
     def __init__(self,base,breaks,bound,quadrature=48):
         self.base=base
+        if float(base.bump)<0:raise ValueError('The proved base-density bound requires a nonnegative original bump')
+        breaks=np.asarray(breaks,dtype=float)
+        if len(breaks)<3 or np.any(breaks<=0) or np.any(breaks>=1) or np.any(np.diff(breaks)<=0):raise ValueError('Clock knots must be strictly ordered interior points')
         for key in ('a','b','cut','co','outer','bump'):setattr(self,key,getattr(base,key))
         knots=np.r_[[self.cut]*4,self.cut+(1-self.cut)*np.asarray(breaks),[1.]*4]
         self.sp=BSpline(knots,np.eye(len(knots)-4),3)
