@@ -1,0 +1,22 @@
+{
+  "stages": {
+    "K81_h010": {
+      "status": "complete",
+      "request_sha256": "4e7f3483ed50fbdd8eaf598eff4fee171a3b44f8b70de59631c4eaad06815925",
+      "label": "K81_h010",
+      "result_sha256": "3d0705deb5f70f00f202908407fcd1ea696277e5c0878f8b3db3258c82f00c8f",
+      "field_count": 1,
+      "passed_sampling_2pct": 1
+    },
+    "H150": {
+      "status": "complete",
+      "request_sha256": "4e7f3483ed50fbdd8eaf598eff4fee171a3b44f8b70de59631c4eaad06815925",
+      "label": "H150",
+      "result_sha256": "228ce59907c43f25686b269ddb13d6b688100cf489190467b80673695a701475",
+      "field_count": 11,
+      "passed_sampling_2pct": 11
+    }
+  },
+  "request_sha256": "4e7f3483ed50fbdd8eaf598eff4fee171a3b44f8b70de59631c4eaad06815925",
+  "new_equilibria": 0
+}
