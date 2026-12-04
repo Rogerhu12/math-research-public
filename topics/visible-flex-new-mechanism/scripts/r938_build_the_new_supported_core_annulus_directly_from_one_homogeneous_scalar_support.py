@@ -71,7 +71,7 @@ class Boundary:
                 gauss_height_range=[float(N[:,2].min()),float(N[:,2].max())]))
         raw=np.column_stack((fields[0],fields[1]))
         self.coeff=coeff(raw);self.material=coeff(np.column_stack(material));self.radius=radius
-        self.records=records;self.n=n
+        self.records=records;self.n=n;self.jet_cache={};self.material_cache={}
         y0,b0,z0,y1,b1,z1=raw.T;d=y1-y0;dz=z1-z0
         if min(d.min(),dz.min())<=0:raise ArithmeticError('The same-longitude hard heights are not ordered')
         m=(b1-b0-d*z0)/(d*dz)
@@ -81,11 +81,14 @@ class Boundary:
             normalized_moment=[float(m.min()),float(m.max())])
         self.margin=float(min(m.min(),1-m.max()))
     def jets(self,phi):
+        key=hashlib.sha256(np.asarray(phi).tobytes()).hexdigest()
+        if key in self.jet_cache:return self.jet_cache[key]
         v=evaluate(self.coeff,phi);out=[]
         for k in range(6):
             a=jmake(v[0,:,k])
             for d in range(1,4):a[0,d]=v[d,:,k]/factorial(d)
             out.append(a)
+        self.jet_cache[key]=out
         return out
 
 class HomogeneousWorld:
