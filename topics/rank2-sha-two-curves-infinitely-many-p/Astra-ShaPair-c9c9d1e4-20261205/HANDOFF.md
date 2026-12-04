@@ -60,9 +60,11 @@ R20 e0357249：原实二次torus完整展开，全部local因子及primitive Bet
 
 R23 98f04374已证：原ind(B)≠0恰等价于无任选周期比值L(g⊗χ−219,1)/L(f#,1)的valuation=2。完整Waldspurger因子、另一水平L值单位与split-p共轭的两首留数均付清；未证明无界p的最小valuation。
 
-R24已证：对无界合法split研究p，真实完整二阶系数向量的Γψ不变投影非零；Iwaniec二变量素数族和trace阶筛给≫X/log^(3/2)X个Q配p>log⁴X。尚不保证跨过span{1,uψ}或与指定tψ的全配对非零。
+R24 4c08bbaa已证：对无界合法split研究p，真实完整二阶系数向量的Γψ不变投影非零；Iwaniec二变量素数族和trace阶筛给≫X/log^(3/2)X个Q配p>log⁴X。尚不保证跨过span{1,uψ}或与指定tψ的全配对非零。
 
-R25原Robert数高度反界已审待登记；R26正核旧Robert函数的辅助Q扭点公式。
+R25已证：#85 R8的原Robert整数乘积对任意Teich lifts均有h≫p^(7/2−4/φ(p−1))/log^10p；双曲线真实twist范数给h(V137^xV219^y)≥max(|x|hV137,|y|hV219)。不能用这些原数的小绝对高度排除四阶深度，亦未断言其实际深度大。
+
+R26旧Robert函数在辅助Q双方向扭点上的原二阶公式已核待登记；继续真正加权矩非零。
 
 ## 同步、规则与环境
 

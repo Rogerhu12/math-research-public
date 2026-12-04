@@ -47,3 +47,5 @@
 - [R23](results/R23-a-single-horizontal-central-value-for-the-original-first-residue.md)（已证明，中间结果）：原219首留数非零恰等价于单个显式代数比值L(gχ−219,1)/L(f#,1)的valuation为2；付清真Waldspurger方程、所有变化局部因子、另一水平L因子单位与split-p共轭问题。最低valuation的无限出现仍缺。
 
 - [R24](results/R24-infinitely-many-moving-study-primes-with-nonzero-stabilizer-projected-coefficient.md)（已证明，中间结果）：无穷合法split研究p具有真实混合辅助Q，使原完整二阶系数向量的Γψ投影非零；定量≫X/log^(3/2)X个Q可配p>log⁴X。固定二变量素数族、整数trace阶及坏集计数给无条件证明。仍未证模span{1,uψ}非零或原指定总配对非零。
+
+- [R25](results/R25-no-small-height-for-the-original-robert-orbit-products.md)（已证明，中间结果）：两条原曲线的first-division Robert整数乘积，对任何允许lifts均有h≫p^(7/2−4/φ(p−1))/log^10p；两曲线乘法组合的高度至少是两项高度最大值。完整统一Hecke值下界与实际twist双范数证明排除原raw产品的小高度路线，不提供局部深度上界。
