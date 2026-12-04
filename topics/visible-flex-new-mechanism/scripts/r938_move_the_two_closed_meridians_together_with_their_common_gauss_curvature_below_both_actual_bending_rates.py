@@ -163,6 +163,7 @@ class JointClock:
         er=np.r_[self.work.d,self.left_value]-E@V[:p]
         bounds=[]
         for i,(lo,hi) in enumerate(self.work.bounds):
+            if i==1:lo=max(lo,self.ell)
             if i==0:w=.35
             elif i==1:w=.30
             elif i==p-1:w=max(2.,abs(V[i])+1.)
@@ -205,6 +206,16 @@ class JointClock:
                 v0=V.copy();v1=V.copy();epsilon=1e-5;v0[j]-=epsilon;v1[j]+=epsilon
                 fd=(self.solve_clock(v1,edges)[1]-self.solve_clock(v0,edges)[1])/(2*epsilon)
                 row['material_derivative_test']=dict(column=j,calculated=J[:,j],central=fd)
+                for i in (0,1):
+                    # Two positive interior coefficients give a two-sided derivative while preserving total physical length.
+                    offset=2+i*self.n
+                    selected=np.flatnonzero(V[offset:offset+self.n][2:-2]>1e-4)+2
+                    if len(selected)>=2:
+                        p,q=selected[:2];mass=self.shape.mass(1.)
+                        dr=np.zeros(self.size);dr[offset+p]=1.;dr[offset+q]=-mass[p]/mass[q]
+                        em=min(epsilon,.05*V[offset+q]/abs(dr[offset+q]))
+                        fd=(self.solve_clock(V+em*dr,edges)[1]-self.solve_clock(V-em*dr,edges)[1])/(2*em)
+                        row['material_derivative_test']['density_'+str(i)]=dict(columns=[int(p),int(q)],calculated=J@dr,central=fd)
             record.append(row);save()
             if old<self.op['initial_discretization_tolerance'] and max(abs(tighter))<self.op['initial_discretization_tolerance']:break
             d,sol=self.direction(V,end,J,bh,trust);row['direction']=sol
