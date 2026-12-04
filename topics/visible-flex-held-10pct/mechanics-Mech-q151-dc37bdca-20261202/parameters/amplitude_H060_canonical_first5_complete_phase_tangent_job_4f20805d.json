@@ -1,0 +1,27 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Inspect the complete fixed-phase stability of the already accepted canonical-F5 H150 h=0.6 mm first 5-degree equilibrium, reusing its state, source forces and natural reference.",
+  "source_parameters": [
+    "parameters/amplitude_H060_canonical_first5_complete_phase_tangent_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "H060-canonical-first5-full-fixed-phase-tangent-G3-G5",
+      "script": "amplitude_canonical_first5_complete_phase_tangent_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/amplitude_H060_canonical_first5_complete_phase_tangent_4f20805d.json",
+        "--plan-sha",
+        "6f183f1f56f54c80d93dffcac548b697c8d0322501c4bc1bda9189d04b27e882",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}
