@@ -62,7 +62,7 @@ jobs:
           import hashlib,json,os,runpy,sys,time,traceback
           from pathlib import Path
           root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
-          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='a0ecc32285c5ecf5e6500364aedfdc92a73a6c31'
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='3d128b17fa1fc3f46c633e85bb5ea83ed77ff687'
           for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
               src=(root/k).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
