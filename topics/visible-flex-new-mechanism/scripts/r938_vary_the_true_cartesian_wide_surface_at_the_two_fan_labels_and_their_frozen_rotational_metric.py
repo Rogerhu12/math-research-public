@@ -1,6 +1,7 @@
 """Choose the two positive radial metric coefficients and deform the wide Cartesian surface on a frozen material chart."""
 import numpy as np
 from scipy.optimize import minimize_scalar,linprog
+from scipy.interpolate import make_interp_spline
 from r938_register_the_wide_world_by_the_two_opposed_normal_fans_and_a_positive_physical_arclength_clock import pull
 import r938_preserve_the_two_registered_mirror_lengths_while_releasing_the_other_nonconvex_wide_sections as mirror
 from r938_differentiate_the_entire_registered_wide_normal_geodesic_and_its_jacobi_field_under_a_physical_shape_change import angular
@@ -58,7 +59,7 @@ class Stations:
     def reference(self,world,table=None):
         return np.array([one_metric(f) for f in self.fields(world,table)])
     def evaluate(self,world,clock,differential=False,table=None):
-        target=np.column_stack([np.interp(self.t,clock[:,0],clock[:,i]) for i in (1,2)])
+        target=np.exp(make_interp_spline(clock[:,0],np.log(clock[:,1:3]),k=3,bc_type='natural')(self.t))
         f=self.fields(world,table);values=[];columns=[];I=[]
         for z,(x,p,info),m in zip(f,self.rows,target):
             W=z[1:3]/np.sqrt(m)[:,None,None]
