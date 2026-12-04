@@ -1,54 +1,54 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 15:39 UTC。** 全部README标准达到前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-04 16:01 UTC。** 全部README标准达到前持续，每条结论即推。
 
 ## 实际同步与规则
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-04 15:54:33 UTC / 50b46bcf179e80805f69c5a365f8f71859782116**。
 私库最近实际终端 pull 为 **2026-12-04 15:54:32 UTC / 8f2445b5a501d8f2da2830bd3dee3be950c125d9**；QUEUE本会话/2026-12-02进行中。
-native57：47338694090/job145153495233，公先15:29:19、私/公复15:29:29，push15:29:31/5f5b374a68855b914fedcf0d75937a57a98c318e。根按实际两head核三README/QUEUE均同56。art15856772655/748/6f5273bed217d8c0e60ba7a7affd5f72406808a06bc6644db9ad2d28b476c06a。
-**下一计划15:55、绝限16:29:29 UTC，rerun145153495233。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁止force。原native50启动失败无job，51已恢复。
+native58：47338694090/job145169880845；公先15:54:25，push1fa9d93b18e0370c78d77df8be9ffe05af0fe06a。根按两head核三README/QUEUE同57。art15857353714，全hash见log-2026-12-04.md。
+**下一计划16:20、绝限16:54:32 UTC，rerun145169880845。上两句保自动同步接口。** 每pull/NFF核双README，有变只读差异即遵新规；禁止force。原native50无job启动失败，51已恢复。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE3510c945b3a7dd7c4a4484354094bd8c6987d7e1。
-无电脑，根§8准小UTF8 API；科学仅本公开Actions，数组仅工件。H<10KB/open<30KB/其他<100KB；根外workflow先登记log.md。三Astra ultra：global整体/GAPS/文献；exact双镜/共同g；cap宽冠；根小完整空间/物理周期。已付程序不重。
+无电脑，根§8准小UTF8 API；科学仅本公开Actions，数组仅工件。H<10KB/open<30KB/其他<100KB；根外workflow先登记log.md。三Astra ultra：global整体/GAPS/新螺腰；exact双镜/共同g/宏幅；cap宽冠；根小完整空间/物理周期。已付程序不重。
 
-## 完成标准与恢复链
+## 完成标准与完整恢复链
 
 同一闭M，全τ C²嵌入；D=diamF0，扣全O3/平移δmat≥.3D、δE>0、reach≥.1D。ONE固定g全M×τ相对Gram≤1e−6，再同g/参数/τ真正精化至机器/solver；完整mesh各<5MB。达.3继续.5/最大。有限ρ只给reach上界。
-[刚归档H](notes/2026-12-04-state-before-the-small-support-local-derivative-audit-and-the-fixed-smyth-layout-exclusion.md)dfdc3a082dc14cb407b1dc4df75dfe19391ae4b2/7672e822a5ba0bd7b1eb3b61f602031c140c251d；再接ebee8a47/52736ebb/40b829cd/1191516d/b309ae1b等全文。所有已付输入、失败、全hash在唯一notes/config。旧代码读定义不等于重放旧科学。
+[刚归档H](notes/2026-12-04-state-before-the-direct-smooth-support-physical-charts-and-the-wide-nonconvex-length-graphs.md)596f2045c2b80f0d7dd2877d9140c89598810cb2/ac185f0cbfdd0e017f144670a014600879191701；再接7672e822/ebee8a47/52736ebb/40b829cd/1191516d/b309ae1b等全文。已付输入/失败/全hash在唯一notes/config。
 [真宽厚闭族](results/R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md)fc02daac/4eaea0cf根全文核：D<2.88/reach≥.29/δmat>.3237D/δE>0；中环无小等距界。负面积预算禁止薄肩偷压。
 
-## A. 根：旧小支撑出现真实位置跳，改固定全局支撑
+## A. 根：固定全局支撑已消旧跳，直接真物理图正在读
 
-原473204的16k短肩、473214真core(S=.568036293251147,α=.7289686567971111,H1.2,h.99)仍可用；解析肩C²转移未付。473295固定中心熵支撑的ρ.26/τ.002,.0002已付且硬口不合，不能重跑；核ad1cba8d/宽核11fd20c7可复用。后473347连续中心曲线取粗网局部峰，现发现换峰数缺陷。
-**47365876280/job145155378498局部诊断成功**：失败足点a=.021765070102039725、φ=4.512292796750347，邻距3e−8/3e−9时位置跳仍.00054008/.00053991；一阶差商错8998/89982。整个邻域新球面径控为0，原/新六导一致。下圈粗候选11984/11982支持差~8.4e−10，邻点候选数1↔2；同圈smoothmax在等值时增加Γ(0)=.000546875，峰数改变会换空间定义。**原raw不可继续当C²载体，旧有限κ/球不作连续保证。**
-trigger36cbd044、source61403897/cfg2f407406/wf49fba276；summary8457/661e69116bee2e41979ef55fbf944279c2546a1c01ae915c97f173e1a6383120；art15857540170/22850/7650769832f1f09ad2b28f48b72b048a0732cf35d3be12f4985b5f2f5533ad1f。局部完整49点W/两圈峰JSON已存，0旧图/薄层/钟/LP/球。
-同run只读两旧W发现Z_s负24/42点、最小−46.12/−44.74，不能据此直接用保持原u的正高度钟。根已全文重读既有R930周期作用/R933双正面积坐标，不重证；下一新支撑与原真领后才接实际周期与固定g。
-[473605双真领有限图](notes/2026-12-04-47360521961-both-actual-small-collar-worlds-are-retained-before-an-independent-plane-foot-interruption.md)51065aa6/b82d9446：61×131/77×179，κ3.962/环R1.14709、r.249有限球负，但g2.19e5/2.15e5且继承上述raw缺陷。原九导核2.4e−11/4e−15、正端钟、字面hard宽4e−7是各自有限事实。art15854181226/3554287/2f16c4e2bad07c3674761eba06d3f629038272755d0d5a453d3b8256786fd56e。
-[473624独立薄层](notes/2026-12-04-47362494475-sixteen-new-physical-collar-chunks-are-retained-before-a-second-plane-foot-interruption.md)805e9d10/2beece13：16×64块存，下一块足点残.0002691494、40Newton+回溯停；art15855618906/163589/470c94e336c38014c6fb91253a9355bc950deac33c19dcea2d1786acac0c13c9。旧图最大径速在x=.99307，非微领。停止在旧raw上恢复剩余薄层，已有16块保留，不删不重。
-47351727物理球面控、473561同频81角控及473580冻结行>.48全部paid：前者仅有限η.575724，后者η.797608且全工作余.135；冻结有限矩阵所有81列为0严格排该族。旧径控473470/490已被新κ排。全部note见归档，不再优化这些固定族。原native Killing负通量在允许≤0侧，不是正冠排除。
+原473204的16k短肩、473214真core(S=.568036293251147,α=.7289686567971111,H1.2,h.99)保留；解析肩C²转移仍未付。473295 r.26/τ.002,.0002固定中心旧世界不重，其熵六导/正radius恒等式ad1cba8d/11fd20c7复用。
+**[473658原raw跳](notes/2026-12-04-47365876280-an-active-peak-count-change-breaks-the-small-support-position-and-its-claimed-derivatives.md)**b8db6f85/c6d447f3：a=.021765070102039725、φ4.512292796750347，3e−9邻域仍跳.0005399143；径控全零。同圈粗峰数1↔2而等支撑smoothmax加Γ(0)=.000546875，固定branch导不含离散列表跳。停止473347及后继raw作为C²输入。非严格隔离跳点位置的证明，但数值明示不可继续。
+473605两完整W/原真领和473624的16×64薄层各自保留，不重；其κ约3.962/有限球负不能弥补原raw连续性。最坏旧g2e5，旧Z_s负24/42站，不能据此用原u的正height钟。473517/561/580/470/490全部已付停止的shape/角场/有限族，详见上一H。
+**[473684两新固定support](notes/2026-12-04-47368481306-fixed-smooth-supports-remove-the-position-jump-and-expose-two-material-coordinate-failures.md)**d5d12561/e2362b5f：当前两原中心圈/r.255，τ2e−7及2e−8；原跳点FD收敛，前者末一导误约8e−8，body本身解析光滑且radius tensor≥rI。新的两钟仅合切向，依次在首全图Y越口/首cut二维Jac折叠，0完整物料图；不能暗锚旧0/1当实际foot。
+art15858141482/1046656/e69d8b931d7401abfcba5b735ba8c53304925583c0b61dae63c5e9006e2191ac；defs465468/f0fbd8fc、465467/5632693b；两个新钟/成功cut/局部W都在note，全hash可还原，0重。
+[凸plane根定理](results/R938-a-convex-normal-chart-finds-the-actual-physical-plane-foot-with-a-direct-residual-bound.md)cc5dcfd0/c19f6e54根/cap核：e<ρ，则|t|≤T>e/√(ρ²−e²)有唯一实际足；|δX|≤√(1+T²)|plane res|不乘巨大radius。kernel80bb03dc，theta→原a正确。
+**47369990167/job145169970043仍在科学步**：trigger50b46bcf179e80805f69c5a365f8f71859782116，entryd4be1034、cfg0ea35f32、wfe0b8fbb3，inverse-maps核bab6cf3e。只读两保存固定body的新(y,q)真领、实际inverse参数全二jet、两新raw图；完全不使用失败物料钟，不重局部FD/校准/cut，逐块即存。优先读此回执，失败仅从已有新chunk续。
+根已全文重读R930全局Killing potential/真周期作用和R933双正面积坐标/固定g误差，不重证明。后续重建同一新body的正材料图和真实periodic作用；同频不等于真周期。
 
-## B. exact：真实双镜与连续共同钟已付，完整盘全角仍坏
+## B. exact：已修全盘仍不合厚，现全时宏幅排后换输入
 
-旧三轴473479→473509四点排→473526连续转移完全停止。全单正转角外关b66f4047/b0bd3c9a仅D>2.46110965，不排一般面；二维heading端可达bb19221a/56ca3ef6、旧全P排均根读。
-473600结构K≤min横容量的真实两轴：H1.417012535/R1.753518467/r.2929509535，κ径3.410131/横3.409388，Dcloud2.927318，球/1ppm弦/四quarter有限负。473614两内部w窗令数值末P/v闭，未重轴。
-**[473633连续根](notes/2026-12-04-47363322120-a-continuous-common-polar-clock-closes-both-exact-spatial-meridians.md)**85955500/2ed7676f根全文核：65536有向格+3矩微校给两真单位速曲线，同连续P两末值真根存在；较大参数盒尚不继承全部球/quarter余量，finite donor解析转移仍开。
-**[473651完整盘](notes/2026-12-04-47365157759-the-complete-cartesian-disks-preserve-the-registered-mirrors-and-fail-away-from-them.md)**9f49ee0e/969ad673根全文核：band先去四镜X/Xu再共宽补，镜位置8.4e−14、镜Gram3.51e−8，两硬口六迹<8.89e−16。分频两全图g.52960/.52925、κ43.82/651.36、双球正.01995/.06001、D下2.92862，未过。镜横曲率差2.3594，不宣称II已合。
-art15857095901/19411872/9fecfdb69edcaeea1972c3dd5ca28088d3c25983830bfa922a6e5b297fbdc212；分频定义a55d95d9、独立W091f1d86。共宽另一图g896/D6.84停止。exact复用分频完整场，改实际肩频传播；0再轴/P。八标δ下.72418未付.3D≈.8786，旧腰.7518仍不足；全幅另查。
+旧三轴、全P排、二维可达及正转角D>2.46110965详归档，均不重。
+473600结构K双真镜H1.417012535/R1.753518467/r.2929509535过有限空间/quarter；473614两w窗闭数值末值。**[473633连续共同P根](notes/2026-12-04-47363322120-a-continuous-common-polar-clock-closes-both-exact-spatial-meridians.md)**85955500/2ed7676f根核：真单位速两轴/同P两末值根存在，较大根盒未继承全部球余；finite原供体解析转移开。
+473651首完整分频盘g.529/κ651失败，镜横II差2.359。**[473678物理频衰减](notes/2026-12-04-47367803399-physical-frequency-decay-restores-both-mirror-shapes-and-lowers-the-whole-polar-curvature-peak.md)**6c18cd31/3a1d97d8根读：真实高尾原贡献+652.54已消；γ1.35两完整网g.5175/.5190、κ11.2037/11.2034、D下2.928613、球+.00166/+.05002，镜II差1.67e−7。art15857653888/16769913/75a18b9a9189556b42423c2342d6a5c7e86120b10ce01cb44ac627e6cb444974；全源不重。
+**[全O3季度同一最优J](results/R938-the-quarter-turn-of-a-mirror-registered-embedded-carrier-has-one-global-optimal-rigid-motion.md)**ca4ea244/e80a9582根全文核：嵌入/三镜登记使八轨最小均方同一Rz90逐点取等，给完整quarter minimax等式；任期固定刚动网+近g给连续全材/全时上界。
+exact刚报**47370693302/J145172467933**全球有向结果：真原腰≤.771082453、真完整.24肩≤.867137383、短领≤.821242754、两盘≤.804582898；D≥2.928949178−2δ，δ≤.00444的共同C0样点邻域在1ppm下宏幅<.3D（有额外mark另扣）。正式note92f03a09/c6b424e0根待读。停止当前两γ微调，改真实H/r/L及公共标纬，把大幅w·ΔX≥3r与同弧长约束同时放入新真实轴输入。
 
-## C. cap：原宽凸支持类长度排，新各向异性与非凸空间继续
+## C. cap：真正非凸共长图越过旧凸限制，继续实际峰/球/度量
 
-473439原双领、473482旧两世界及.0535邻域严排、473541新非圆盘、473565两镜斜支撑、473603真非圆盘Minkowski平均均已付，不回放。S1.14/H1.45/α.52/h.998原硬盘支持可独立复用；底图若含同圈变峰须另审C²。
-[473638两实体径弯](notes/2026-12-04-47363827616-two-horizontal-world-bends-lengthen-the-shortest-registered-wide-chains-while-keeping-both-hard-collars.md)5c43ca08/e18d35c0根读：4LP/20实幅只2×.08收，真镜长1.312885/1.191867；80偏角最坏1.363781<1.515163，条件ε.104874，κ3.313334，两原硬6迹0、有限球仅自身。art15856201137/1220280/b045343af3dad6996bb61596c0bbbe594e4db9b8048b3d57203f3c57cc92fc7c。
-cap刚报47365810018真有向凸镜容量：上述原硬输入的全允许凸中心体+ρB类，第二镜含两.0104真领长度上界1.268903(ρ.29)/1.264936(.3058)<所需1.307579，可排1ppm；正式proof待根全文核。非凸一般桥不排。
-同run36新h/朝向/跨度与3完整物已paid；h=.978转90°/.69有限κ3.31636/R1.45/设计球过，但74偏角67/74仍1.261117<1.412997。其余两κ3.4937/3.4149且小球穿。下一换硬各向异性与真实非凸场，原36/3/20不重。
+旧宽支持系列全部paid，变峰规则无C²保证。**[473658凸镜长度排](notes/2026-12-04-47365810018-a-convex-wide-mirror-is-too-short-and-three-distinct-nonround-cap-assemblies-retain-a-diagonal-shortcut.md)**f8395774/3b806473根全文核：固定h.998/H1.45/S1.14/α.52两硬口，ρ.29的全凸中心类含两.0104领第二镜≤1.268903<同标所需1.307579，排1ppm；不排非凸。
+**[473684真正非凸三图](notes/2026-12-04-47368410984-three-nonconvex-wide-graphs-reach-a-common-mirror-length-and-meet-both-hard-rims.md)**4da059bb/8f9c5d04根读：直接物理R(z,φ)，两真原开领六迹<6.6e−14，无旧支撑分支。原h.998双镜都1.360318583，独立72偏角条件ε.005469，κ5.5598/内球穿.051758；偏置第三κ5.4747/穿.04603。h.76网无短路但κ7.92/R1.641/双球坏。
+cap新**47370513086/job145171818993**：8LP/32实幅/8收，第三物体释放其他方位、只保两真镜共长至1.379128469959；r.30049独立穿降.00118514，r.29仍.00077561。第二独立x=.06122449,φ4.71687037峰5.4697645（其他网≈3.57），84偏角ε.009128，度量仍坏。note47fb541e/e4bf0f09根待读；art15859241130/2400145/4a8ae4a5ade2dbd46b7d28922aff5222cbb5666c27b67df37239267b5271d1fd。接真实窄峰/球/角度量，不重8/32。
 
-## D. global：原Smyth位置全类排，真硬盘平移与异像腰继续
+## D. global：真Smyth固定H全排后，改真实螺旋平腰
 
-[真W=.15/h1.17盘](results/R938-two-moderately-curved-smyth-poles-leave-a-certified-diameter-budget-for-their-entire-inward-ball-centers.md)809eb06e/731621b6根全文核：H1.06时两整盘δ>.88363328、D<2.549766、内球(.29)并集径+.58<2.605773、整±.30管；native短负口真转移另付。473572fine入口e88bdb12归档可用，不重PDE。
-**[固定H全桥类排](results/R938-the-fixed-moderate-smyth-poles-exclude-every-quarter-swapped-mirror-bridge-at-one-part-per-million.md)**f85367d8根全文核：真弱硬口强制D/10>.252；有界曲率强侧s=.28可达39顶点给2R²+4Z²<.253229<.504²，Q换后的弱弦>1.43，与reach短弦/1ppm比较矛盾。任意P、K正负均排此固定位置的两镜/Q类；改H不套此结论。
-**[真rounded-square腰标](results/R938-a-rounded-square-cylindrical-belt-supplies-a-real-moving-window-for-the-moderate-smyth-poles.md)**02bf567b根全文核：a=.90,d=β=.004，四硬球余>.01250等，真实偏心圆弧可固定材料小凹片刚移；体积二矩严格变 ⇒δE>0。两原盘向外平移保硬球清空。仍须全连接环和同g精化，非全局重标冒充变像。
-473590三柱图/473613η正径场均paid失败。新H/全硬件/直径/球筛要容强镜z非单调；global报真端有向值可将四标下界提>.906，缩窄标片τ1.55得>.885、容D<2.95，正式新筛待返。不重真盘PDE。旧有限真实H谱双极刚性47e42306/8a7a0d3a仍有效。GAPS由global持续更新。
+[真W=.15/h1.17盘](results/R938-two-moderately-curved-smyth-poles-leave-a-certified-diameter-budget-for-their-entire-inward-ball-centers.md)809eb06e/731621b6根核：H1.06时δ>.88363328、D<2.549766、硬±.30管，真入口有限e88bdb12可复用。**[原H全桥类排](results/R938-the-fixed-moderate-smyth-poles-exclude-every-quarter-swapped-mirror-bridge-at-one-part-per-million.md)**f85367d8根核：r>.252及强s=.28 reach短弦反证排任意P/K的固定两镜Q类；变H不套。
+原rounded-square标腰02bf567b真异像/清空根核。473673新57组平移真盘/圆腰硬预算过，δmat> .885864644（相位1.55），但634新CSC/CCC镜段、6配对无共同长度；最优D下3.1496/球穿.2557，原平腰此推进失败，不重。
+**[真螺旋flat腰](results/R938-a-quarter-swapped-helical-waist-has-an-exact-flat-strip-inclined-mirror-ends-and-a-moving-three-dimensional-mark.md)**maina41fb9f6/blob a540b67b根全文核：四螺段Γ作偶核平滑，Pu=α+sβ，X=Γ+s(B+βT)，β=τ/κ，真Xs=B/Xu=PT；Q换s符号，两镜高/方向可不同。投影offset嵌套及Jac1−vκ(1+β²)>0给足够小固定宽整正常管；仍须具体d/宽和全连接环。螺旋标片的质心含非零轴移，其二体积矩必变，δE真量词成立。
+47370543327的6螺腰/54初环/首LS后角拼接失败、未保存系数，已付不重。新47370851129/job145173037957有8组口/16真整环/2LS全保存：H1.185/r.29/A.71/c−.31真螺腰半宽.00035084/κ1.57027、四硬球负.067526、mark开宽1.553832；整环近折g.99993/κ51436/内心所需D3.341。另A.80/c.42本身κ1.542但硬反球+.0009999，整环仍坏。新硬腰保留，global换保证浸入的全图；旧54/16/2LS不重，正式note待读。GAPS持续更。
 
 ## 尚缺
 
-无达标同g闭族。真C²输入转移、原开领/极/全τ管、共同g及同对象精化、实际δmat/δE与完整mesh必须同属一对象。继续open，不等回复。
+无达标同g闭族；所有标准须同属一对象。继续open，不等回复。
