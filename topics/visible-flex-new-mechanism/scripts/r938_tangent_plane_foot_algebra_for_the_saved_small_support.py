@@ -26,22 +26,34 @@ def apply(p,v):
 
 def plane_foot(fun,frame,target,x,u,lo,hi,report):
     p,du,ddu=frame
-    a=x.copy();v=u.copy()
-    for j in range(12):
-        f=fun(a,v);d=f[0]-target[0];res=apply(p,d)
-        err=np.linalg.norm(res,axis=1)
+    a=x.copy();v=u.copy();f=fun(a,v);backtracks=0
+    for iteration in range(40):
+        d=f[0]-target[0];res=apply(p,d);err=np.linalg.norm(res,axis=1)
         if float(max(err))<2.5e-13:break
         jac=np.stack((apply(p,f[1]),apply(p,f[2])),axis=-1)
         step=np.linalg.solve(jac,res[:,:,None])[:,:,0]
-        # A fraction-to-boundary step keeps the root iterate inside this signed collar.
         da=step[:,0];room=np.where(da>0,a-lo,hi-a)
-        frac=np.minimum(1.,.9*np.maximum(room,0.)/np.maximum(abs(da),1e-30))
-        frac=np.minimum(frac,.04/np.maximum(abs(step[:,1]),1e-30))
-        a-=frac*da;v-=frac*step[:,1]
-    else:
-        f=fun(a,v);d=f[0]-target[0];err=np.linalg.norm(apply(p,d),axis=1)
+        fraction=np.minimum(1.,.9*np.maximum(room,0.)/np.maximum(abs(da),1e-30))
+        fraction=np.minimum(fraction,.04/np.maximum(abs(step[:,1]),1e-30))
+        pending=err>2.5e-13;an=a.copy();vn=v.copy();fn=f.copy()
+        for search in range(16):
+            ids=np.flatnonzero(pending)
+            if not len(ids):break
+            aa=a[ids]-fraction[ids]*step[ids,0];uu=v[ids]-fraction[ids]*step[ids,1]
+            trial=fun(aa,uu);rr=apply(p[ids],trial[0]-target[0,ids]);newerr=np.linalg.norm(rr,axis=1)
+            accepted=(newerr<=err[ids]*(1-1e-4*fraction[ids]))|(newerr<4e-12)
+            take=ids[accepted];an[take]=aa[accepted];vn[take]=uu[accepted];fn[:,take]=trial[:,accepted]
+            pending[take]=False;fraction[ids[~accepted]]*=.5
+            backtracks+=int((~accepted).sum())
+        if pending.any():
+            ids=np.flatnonzero(pending);j=int(ids[np.argmax(err[ids])])
+            raise ValueError('Damped physical plane foot could not decrease residual '+str(float(err[j]))+' at '+repr((float(a[j]),float(v[j]))))
+        a,v,f=an,vn,fn
+    d=f[0]-target[0];err=np.linalg.norm(apply(p,d),axis=1)
     mx=float(max(err));report['max_plane_residual']=max(report['max_plane_residual'],mx)
-    if mx>4e-10:raise ValueError('Plane foot residual '+str(mx))
+    report['maximum_foot_iterations']=max(report.get('maximum_foot_iterations',0),iteration+1)
+    report['rejected_backtracking_trials']=report.get('rejected_backtracking_trials',0)+backtracks
+    if mx>4e-10:raise ValueError('Damped physical plane foot residual '+str(mx))
     jac=np.stack((apply(p,f[1]),apply(p,f[2])),axis=-1)
     det=np.linalg.det(jac);report['minimum_plane_orientation']=min(report['minimum_plane_orientation'],float(min(-det)))
     # Rows are e, conormal and columns are radial, angular, so the determinant is negative.
