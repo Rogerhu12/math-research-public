@@ -1,0 +1,19 @@
+{
+  "active": null,
+  "completed": [
+    {
+      "checkpoint_seconds": 83.94854389500051,
+      "contract_sha256": "19addcddee67b801791d27f8a9b594ca230018c03329953757ffcae0caa38faf",
+      "elapsed_wall_seconds": 677.067726021,
+      "field_sha256": "d23988c6ea8d97d553e89ef3725fecfebcbacb944e32dbedd409b9c051c4d5e8",
+      "new_block_geometry_seconds": 76.11986312699855,
+      "new_block_operator_seconds": 516.984660589002,
+      "new_completed_blocks": 328,
+      "phase": "full_section",
+      "restore_and_setup_seconds": 0.00048334899975088774,
+      "restored_blocks": 0,
+      "status": "complete",
+      "total_blocks": 328
+    }
+  ]
+}

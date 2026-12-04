@@ -1,0 +1,108 @@
+{
+  "events": [
+    {
+      "method": "Complete column-scaled pivoted QR with unscaled physical residual refinement",
+      "D_sha256": "55a47951769c455c515480e5c72f0a4f821b72a006f89f9d2f8a3430f4ceae00",
+      "physical_sha256": "f5d47252147486ad84789d11fb9e6bdb6c1f7ac1f7e80bdd21c0066e58c1ab24",
+      "shape": [
+        7191
+      ],
+      "columns": 7183,
+      "physical_norm": 0.08409315982819113,
+      "original_absolute_gate": 1e-09,
+      "recovered_absolute_error": 1.4178084228335733e-15,
+      "recovered_coefficients_sha256": "cc6afc82778741057aaeaeb5df15718154649419585b85aff9946500587e5b77",
+      "source_metric_dual_map_absolute_error": 1.596809709144036e-08,
+      "source_metric_dual_map_exception": null,
+      "pivot_sha256": "71f940c62d1c1190ff2f5e9d8985f354bae9e99ee8b639f2b1d45cc98e29895d",
+      "column_scale_sha256": "705cdf68b1a1c027d6fae2125fcf88c0786c362185a5840878d13136d766be01",
+      "minimum_scaled_QR_diagonal_abs": 4.408071016758942e-05,
+      "maximum_scaled_QR_diagonal_abs": 1.0000000000000073,
+      "retained_columns": 7183,
+      "columns_truncated": 0,
+      "reused_QR": true,
+      "refinement": [
+        {
+          "before": 2.5357648457355993e-15,
+          "after": 1.759460356896634e-15
+        },
+        {
+          "before": 1.759460356896634e-15,
+          "after": 1.4178084228335733e-15
+        }
+      ]
+    },
+    {
+      "method": "Complete column-scaled pivoted QR with unscaled physical residual refinement",
+      "D_sha256": "55a47951769c455c515480e5c72f0a4f821b72a006f89f9d2f8a3430f4ceae00",
+      "physical_sha256": "8c1b70918067e0a1fb7d62450416fed374d30f94d5f280d7a4105f25dcb46929",
+      "shape": [
+        7191,
+        2
+      ],
+      "columns": 7183,
+      "physical_norm": 17.445936723398017,
+      "original_absolute_gate": 1.744593672339802e-08,
+      "recovered_absolute_error": 2.05889421353861e-14,
+      "recovered_coefficients_sha256": "ba717d0d7d3e24e0b46386c0747179acf988ddc0a9fedf504d8294751a1625e4",
+      "source_metric_dual_map_absolute_error": 4.7455693035244487e-07,
+      "source_metric_dual_map_exception": null,
+      "pivot_sha256": "71f940c62d1c1190ff2f5e9d8985f354bae9e99ee8b639f2b1d45cc98e29895d",
+      "column_scale_sha256": "705cdf68b1a1c027d6fae2125fcf88c0786c362185a5840878d13136d766be01",
+      "minimum_scaled_QR_diagonal_abs": 4.408071016758942e-05,
+      "maximum_scaled_QR_diagonal_abs": 1.0000000000000073,
+      "retained_columns": 7183,
+      "columns_truncated": 0,
+      "reused_QR": true,
+      "refinement": [
+        {
+          "before": 8.372543204333857e-14,
+          "after": 2.6167027779232494e-14
+        },
+        {
+          "before": 2.6167027779232494e-14,
+          "after": 2.05889421353861e-14
+        }
+      ]
+    },
+    {
+      "method": "Complete column-scaled pivoted QR with unscaled physical residual refinement",
+      "D_sha256": "55a47951769c455c515480e5c72f0a4f821b72a006f89f9d2f8a3430f4ceae00",
+      "physical_sha256": "c048384f2b03bf423a9f87d085387e19a19c3ce0216797819474a50e71b99fee",
+      "shape": [
+        7191
+      ],
+      "columns": 7183,
+      "physical_norm": 16.949812282005485,
+      "original_absolute_gate": 1.6949812282005487e-08,
+      "recovered_absolute_error": 2.4797395157561828e-14,
+      "recovered_coefficients_sha256": "ae99f57938ac0e2f290fbb7238e80a0cc5ba10989ccb18d40738756601957481",
+      "source_metric_dual_map_absolute_error": 5.614590228199248e-07,
+      "source_metric_dual_map_exception": null,
+      "pivot_sha256": "71f940c62d1c1190ff2f5e9d8985f354bae9e99ee8b639f2b1d45cc98e29895d",
+      "column_scale_sha256": "705cdf68b1a1c027d6fae2125fcf88c0786c362185a5840878d13136d766be01",
+      "minimum_scaled_QR_diagonal_abs": 4.408071016758942e-05,
+      "maximum_scaled_QR_diagonal_abs": 1.0000000000000073,
+      "retained_columns": 7183,
+      "columns_truncated": 0,
+      "reused_QR": true,
+      "refinement": [
+        {
+          "before": 9.750988969752822e-14,
+          "after": 2.805721532242458e-14
+        },
+        {
+          "before": 2.805721532242458e-14,
+          "after": 2.647258670401707e-14
+        },
+        {
+          "before": 2.647258670401707e-14,
+          "after": 2.4797395157561828e-14
+        }
+      ]
+    }
+  ],
+  "no_new_shell_integrals": true,
+  "no_new_complete_diagonalization": true,
+  "original_unscaled_physical_reconstruction_gate_unchanged": true
+}

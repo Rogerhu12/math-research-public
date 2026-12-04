@@ -1,0 +1,44 @@
+{
+  "actual_field": "d23988c6ea8d97d553e89ef3725fecfebcbacb944e32dbedd409b9c051c4d5e8",
+  "angular_source": {
+    "ZIP_SHA256": "b2953a13fc0a32cd0a7652272a1456278046ced07a4fcee8b7e2d204040cddae",
+    "artifact": "15779097474",
+    "attempt": "1",
+    "case": "H060-two-actual-M11-low-fields-G5-angular-128-to256",
+    "members": {
+      "points/zero90/result.json": "ba1c4acc5ec15667d8edfce82011c74e7bc11def023a6ed40c7b6e2f68189a56",
+      "points/zero90/same_field_first_variations.npz": "8fc6028fd7922d69853342b0bd063f0e6b353871d317b114923f588032fa28a2",
+      "summary.json": "71175482c7904589a1d6d1df3a68376d5e1925895c7da7bb608905821fc05e15"
+    },
+    "receipt_sha256": "f1f04bbbebd4b885f21fd1dad96235685334d4d84862a7f410225753fc558fab",
+    "run": "47205864405"
+  },
+  "case": "zero90",
+  "contract": "83296b11e5165b457aeaaccd78aa36458d5dd79edd86390a9a8925e043912728",
+  "new_equilibria": 0,
+  "new_natural_matrix_blocks": 0,
+  "old_deformed_blocks_at_different_x_reused": 0,
+  "original_source": {
+    "actual_M11_L3_natural_sha256": "666d220a45b5089e32a1829720f78376a091553c5ff7ac2c17e15468f0fe20e7",
+    "actual_M9_L3_principal_sha256": "239c1ab449e19093c5386337100b83d3af0d886cfc7d076ea606047968219590",
+    "natural_source_blocks_reused": 328,
+    "new_even_source_blocks": 0,
+    "new_natural_matrices": 0,
+    "original_reported_M9_basis_recomputed_bitwise": false,
+    "producer": {
+      "ZIP_SHA256": "96862408558014df58a8b47dea2c608ad60b1e1fa7293a6749e062fafceb8e32",
+      "artifact": "15770446732",
+      "attempt": "1",
+      "case": "H060-three-actual-M9-anchors-to-M11-membrane-peak",
+      "receipt_sha256": "affc953156606fae2894992b27e4a5be955299f652f5de63833f1a7cb2a119c4",
+      "run": "47168598134"
+    },
+    "retained_M9_L3_indices_in_M11_L3_sha256": "83c08a894f6cabf5279ca5b551e4b796bfefb95272e1b3ce34a89708096ffedf",
+    "source_M11_contract": "a1f0922be4e44d53f9a89d39587e2e2f9fbba92009878aab3bba01c717762e4b"
+  },
+  "plan_sha256": "2c359e6001a1c69e772842f4e67877d63237cd0322fd0fda95651ca97bbc0d9e",
+  "source_spaces": [
+    "G3/128",
+    "G5/(even128+odd128)"
+  ]
+}
