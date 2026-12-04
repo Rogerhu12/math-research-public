@@ -31,6 +31,8 @@ def main():
                             width=d.width)
     B=Bridge(high,cfg)
     z,iterations=B.solve()
+    np.savez_compressed(out/"fit-checkpoint.npz",parameters=z,correction=B.modes(z,B.xproj)["coef"])
+    print("REVERSE_SMYTH_FIT",json.dumps(iterations),flush=True)
     Xw=World(B,z,*cfg["world"])
     held=[]
     for count,n,phase,dr in cfg["held"]:
