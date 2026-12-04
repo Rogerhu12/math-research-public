@@ -1,0 +1,29 @@
+# 两次实返停在同一傅里叶区间表示；没有新完整图或固定子集排除
+
+**分类：实际计算失败与恢复依据。** 本次读取公开 Actions 的完整日志和已上传回执。两个任务都恢复了既登记的同一硬半径输入；失败位置是有限傅里叶曲线的区间包络。没有把包络未能证明正性解释为实际法向退化，也没有把失败记为几何不可行。后续先恢复固定子集必要门，再决定是否继续原镜线的完整位置。
+
+## 47239514815：有界主迹尚未产生第一张完整图
+
+[实际运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47239514815)，job144727135955，trigger53eb8d9392c8926c38fb7ad922ceb5b9fc27871c。entry95b4f5076699528c7bf6608e152832ddf2698021，core9046769ba8c730299619ee8474e0154fbc9f8e29，cfg e1a45be7bbfad74894c51cf0616ddfc06e1c94b8，workflow829d666e482d7a4de984aab9e0b16d03ccbd183d。配置实际 SHA256 为 ef27176a9f7d234e597dae97be08a4690a3001adcfe8ab639cabe55bfca88652；entry实际 SHA256 为42507e3654f4cd2dedb9f1e32a23ae18a16a2fdf05ca5bf385fac7d24c066bf6。
+
+父输入 hard-radius-at-the-original-two-turning-curves.npz，228745 bytes，SHA256 fd36893fbaa6747f800d323d0ae85a16894c828bbdcc2886b2135a4bd3bcdb56，已经逐项核验；旧原两轴 controls 为30059 bytes/771968177787c0fe446eb7610766fa2dbae512dce8223c39cbf3c2ad119b0a86。实际径长1.6008633558378442、真盘高度修正−0.000010734331322157304保持。原3LP、12LS和两供体 PDE 的重复次数均为0。
+
+程序在第一个 Primary 的 control_enclosure 报 ArithmeticError('Nonfinite interval for a physical control radius')。路径是六条实际端部控制曲线的区间半径；还没进入第一张完整位置的角领矫正与采样。因此新完整图0、完成的控制圈包络0。不能报告任何新的 E/F/G、曲率、法管或全图直径。
+
+回执给出的极点直径下界2.8199785313373553来自保留极点；旧固定盘采样弦2.924021551728903与旧肩采样弦2.8478191329303155仍各带原来的采样/供体假设，不能冒充本次新完成的连续包络。
+
+外耗时1066986411 ns已经包含内部373957414 ns，不另相加。summary.json 为3700 bytes/SHA256 8152c9566a78878123a6d208921af1521e15fbf17e03fc31a7de4dbf0282ebc1。[工件15791380818](https://github.com/Rogerhu12/math-research-public/actions/runs/47239514815/artifacts/15791380818)为4011 bytes，ZIP SHA256 5d48135ee0b101133c620ed56a347a61e6bd675c009707f4cb1c5d2b10ed6387。
+
+## 47241528362：固定子集门在第一条有限硬口法向前中断
+
+[实际运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47241528362)，job144733739555，triggerd51293e64f5ffb995bf100b2039436517848fe90。entry393fc537816185db3e7ad7515971662f2a717ab5，core31f2a17b9cc645e0cb30aebbb48f8b3321a77830，cfg ac72da8984e97526385e16da14169f7a20fc4750，workflowae1d81352b60d93617555442d10b306adf29b0ff。配置 SHA256 72cb7baba927b06d8ef67da669c5dd3c5ebf4d885ef29011094c6321e0823a61；entry SHA256 d855f0eca60c28caeedb3352a4fc080881e5db970f2a072766318061c7095b75。
+
+运行在 exact_rim(uu,left,...) 的第一个肩部有限硬口处报 ArithmeticError('A hard finite rim lost its normal')；这是区间法向分母未能证为正的断言。此前构建的轴区间未独立持久化，不能在失败后宣称这些盒或任何法球门已成功输出。回执只含 partial、错误栈与时间。新自由图0，旧优化0；本次没有完成可引用的固定子集排除或全弧通过。
+
+外耗时2921614829 ns包含内部2151455243 ns。summary1104 bytes/SHA256 f842078fa68636ce31d6f4f938e56734711301a79cf2a91ab4c549dc0bf745e5。[工件15790959872](https://github.com/Rogerhu12/math-research-public/actions/runs/47241528362/artifacts/15790959872)为1414 bytes，ZIP SHA256 4c6c186f4bc3df64aae850d7667903a6c0efdab94bceafbca070977f8b16e4b5。
+
+## 恢复的具体依据与继续条件
+
+两份源都把高阶有限 Fourier 和放进复矩形球 Horner，再在单位根处求值。重复乘加的包络相关性丢失能放大到失去有限半径或正法向；这些异常没有提供对真实函数的反例。新的包络应对同一有限函数使用实数正弦、余弦逐项和，单位根角按模编号；范数使用各坐标绝对值的严格上、下端点构造，再以外包络积分/导数界覆盖节点之间。这只修正计算表示，不改变保留的实际硬边界。
+
+优先恢复固定子集任务，并先独立保存数学镜轴区间、极点、必要直径预算及轴对轴有序法球结果，再接有限硬口。这样后续依赖失败不会抹掉已完成门。固定镜轴法球若在必要半径严格失败，换原镜线或姿态；仅共同半径/全纬框架失败时才考虑改变同一 p。必要门未排除的输入才继续有界主迹与收缩镜领。任何恢复回执仍须另登记实际新成本、输出 hash 和适用假设。
