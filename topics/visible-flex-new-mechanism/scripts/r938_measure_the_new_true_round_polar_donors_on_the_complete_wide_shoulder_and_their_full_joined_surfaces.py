@@ -6,6 +6,7 @@ from fractions import Fraction as Q
 from flint import arb
 import r938_recover_both_true_transverse_wide_collars_on_the_uncut_new_rolling_support_without_a_material_interpolation as paid
 import r938_build_the_full_wide_rolling_world_from_a_true_round_cap_with_a_positive_meridian_radius_taper as shape
+import r938_replace_a_true_round_polar_donor_by_an_explicit_nonround_isometric_spindle_on_the_same_complete_wide_assembly as perturb
 pose=shape.port
 geom=paid.geom
 P=paid.proof
@@ -22,18 +23,19 @@ def hard_proof(co,sel,o):
     s,h,a=[ar(sel[k]) for k in ('S','H','cut')];r=ar(o['auxiliary_radius']);w=ar(o['polar_taper']);b=s-r
     result=[]
     for n in o['whole_plane_cells']:
-        floors=[Q(10),Q(10)];ok=True
+        floors=[Q(10),Q(10)];ok=True;distance_four=True
         for X,T,U in P.grid(co,n):
             nn=P.cross(U,T);length=P.dot(nn,nn).sqrt()
             if not length>0:ok=False;break
             nn=[v/length for v in nn];C=[x-r*y for x,y in zip(X,nn)]
             # The taper is a positive average of spherical caps truncated at
             # turning angles between a+w/3 and a+w, by integration by parts.
+            distance_four &= bool(P.dot(C,C).sqrt()+abs(h-s)+b<4)
             lo=P.dot(nn,X)-r-(h-s)*nn[2]-b*upper(nn,a+w)
             C[2]-=h-s;hi=b-upper(C,a+w/3)
             for j,m in enumerate((lo,hi)):
                 if not m>P.old.ar(floors[j]):floors[j]=min(floors[j],P.old.outward(m,-1))
-        report=dict(cells=n,regular=ok,minimum_margin=[str(v) for v in floors],pass_gate=bool(ok and min(floors)>Q.from_float(o['round_smooth_width'])))
+        report=dict(cells=n,regular=ok,contracted_distance_less_than_four=distance_four,minimum_margin=[str(v) for v in floors],pass_gate=bool(ok and min(floors)>Q.from_float(o['round_smooth_width'])))
         result.append(report)
         if report['pass_gate']:break
     return result
@@ -118,8 +120,43 @@ def main():
                     controls=field('wide-round-polar-controls-'+str(idx)+'.npz',rim=rims,pose=[H,S,cut],core=core,extent=extent))
                 rec['fields']=[field('wide-round-material-'+str(idx)+'-'+str(j)+'.npz',fraction=z['fraction'],u=z['u'],six=f) for j,(z,f) in enumerate(zip(st,fields))]
                 rec['sections']=[field('wide-round-transverse-'+str(idx)+'-'+str(j)+'.npz',y=y,q=q,six=f) for j,(y,q,f) in enumerate(sections)]
+                save()
+                rec['nonround']=[]
+                for nh in o['spindle_h']:
+                    m=perturb.Spindle(S,H,cut,nh,o['polar_taper'])
+                    guide=m.hard_errors(rec['directed_hard_supports'],rr,o['polar_taper'])
+                    if not rec['directed_hard_supports'][-1]['contracted_distance_less_than_four']:guide['both_signed_contracted_supports']=False
+                    Fm=[];pp=[];nn=[];kg=0.;rb=0.
+                    def check(f):
+                        nonlocal kg,rb
+                        y=m.map(f);p0,n0,k0,*_=paid.old.measures(y);pp.append(p0);nn.append(n0)
+                        kg=max(kg,float(np.max(abs(k0))));rb=max(rb,float(np.max(np.linalg.norm(p0,axis=1))))
+                        return y
+                    for z,f in zip(st,fields):Fm.append(check(f.reshape(6,-1,3)).reshape(f.shape))
+                    for y,q0,f in sections:check(f)
+                    check(read(t.ravel(),u.ravel()))
+                    for i,pr in enumerate(ph):
+                        ss=1-2*i;xx,uu=np.meshgrid(i+ss*core/L*np.array([0.,.011,.021,.031,.05,.11,.27,.67,1.12]),q,indexing='ij')
+                        check(read(xx.ravel(),uu.ravel()))
+                    PA=np.concatenate(pp);NA=np.concatenate(nn);Hc=m.points(*fixed);bc=paid.old.paid.probe.test_contacts(PA,NA,Hc,[r,rr])
+                    ng=128;ang=np.arange(ng)*2*np.pi/ng
+                    f0=hard[0](np.zeros(ng),ang);f1=m.map(hard[1](np.ones(ng),ang));n0=shape.original.figure.combine(f0)[0];n1=shape.original.figure.combine(f1)[0]
+                    geomB=10/max(2*H,2*float(max(abs(f0[0,:,0]))))
+                    offsets=[0,8,19,30,43];hard_lowers=[]
+                    for off in offsets:
+                        _,bound=pose.turns(f0[0],np.roll(f1[0],-off,axis=0),n0,np.roll(n1,-off,axis=0),geomB);hard_lowers.append(float(max(bound)))
+                    z=st[1];xx=z['fraction'];ix=np.unique([np.argmin(abs(xx-s)) for s in np.linspace(.025,.975,39)])
+                    nodes=[[int(i),int(j)] for i in ix for j in range(0,len(z['u']),2)];wf=Fm[1][0]
+                    network=paid.prior.cert.Network(np.vstack((f0[0],f1[0],np.array([wf[i,j] for i,j in nodes]))),nodes,ng,1/geomB,.50,2)
+                    history=network.read(0.,offsets);upper_costs=[v['upper'] for v in history]
+                    members=[field('wide-nonround-'+str(idx)+'-'+str(nh)+'-'+str(j)+'.npz',fraction=z['fraction'],u=z['u'],six=ff) for j,(z,ff) in enumerate(zip(st,Fm))]
+                    rec['nonround'].append(dict(h=nh,hard_analytic=guide,peak_curvature=kg,origin_radius=rb,flow=geom.flow(PA,NA,r),balls=bc,
+                       hard_offset_lowers=hard_lowers,short_chain_uppers=upper_costs,conditional_relative_metric_gaps=[(lo*lo-hi*hi)/(lo*lo+hi*hi) for lo,hi in zip(hard_lowers,upper_costs)],fields=members,
+                       disk_pole_principal_curvatures=[nh/S,1/(nh*S)],literal_collar='Each open collar is composed with the same ambient map. The upper donor is the analytic nonround spindle on its entire disk and an open collar.'))
+                    save()
+
             except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:rec.update(status='unresolved',error=repr(e))
             save()
-        d.update(status='complete',scope='The current spherical donor is a different true physical input. The all-angle support certificate concerns its analytic cap and the lower finite Fourier record. A physical moment return restores the two open hard collars. The shoulder-to-cap assembly reads and the preliminary mirror length comparisons are finite evaluations. No earlier full world or center fit was repeated.');save()
+        d.update(status='complete',scope='The current spherical donor is a different true physical input. The all-angle support certificate concerns its analytic cap and the lower finite Fourier record. A physical moment return restores the two open hard collars. The shoulder-to-cap assembly reads and the preliminary mirror length comparisons are finite evaluations. The spherical and nonround donors are distinct hard positions on the same polar metric. Unique angular Cauchy continuation with nonzero circumferential curvature from the round cap would preserve rotations. The nonround spindle has unequal pole curvatures and supplies distinct angular Cauchy data. No common whole metric or certified whole reach is inferred.');save()
     except BaseException as e:d.update(status='failure',error=repr(e));save();raise
 if __name__=='__main__':main()
