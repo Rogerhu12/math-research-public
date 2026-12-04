@@ -138,3 +138,64 @@ def dual(axes,R,P,v,B,den):
     return dict(positive=bool(gap>0),normalized_defect=float(gap),exact_defect=str(gap),endpoint_functional=[str(a),str(b)],
         target=str(target),upper=str(sup),common_x_cells=den,directions=len(choices),
         dual_hypothesis='0<=-p_xx<=R^2*B*min(n_long,n_short)*p, p=P(Rx)/R; both genuinely closed speed fields use their exact Cramer weights.')
+
+def anchored_clocks(axes,R,Pj,v,ell,B,ngrid,blend):
+    # These two numerical profiles interpolate the same physical Gaussian curvature
+    # at the pole and on a one-sided collar. The exact all-clock dual above is separate.
+    x=np.linspace(0,1,ngrid+1)
+    for C,b,*rest in axes:x=np.unique(np.r_[x,C.integrals(C.nodes,b,9)[:,0]/R])
+    x=np.unique(np.clip(x,0,1));curves=[z[0] for z in axes];b=[z[1] for z in axes]
+    rho,dt=R*x[:-1],R*np.diff(x);poles=[c.turn(np.array([0.]))[0]/c.speed(np.array([0.]),v0)[0] for c,v0 in zip(curves,b)]
+    K0=float(np.prod(poles));mid=(x[:-1]+x[1:])/2
+    def fields(xx):
+        nr=[]
+        for c,v0 in zip(curves,b):
+            y=c.invert(xx,v0,R);nr.append(c.turn(y)/c.speed(y,v0))
+        return np.array(nr)
+    def smooth(z):
+        s=np.clip(z,0,1);return s*s*(3-2*s)
+    n=fields(mid);ne=fields(x)
+    def curvature(xx,nn,pct,early):
+        ub=B*np.min(nn,axis=0)
+        # A smooth switch in physical radius, with low positive curvature on the free side.
+        center=pct if early else 1-pct
+        w=smooth(.5+(center-xx)/(2*blend))
+        if not early:w=1-w
+        K=ub*(.00005+.9994*w)
+        l=smooth((xx-.00008)/.00055);r=smooth((1-xx-.00008)/.00055)
+        return r*((1-l)*K0+l*K)+(1-r)*ell[0]*nn[0]
+    def apply(K):
+        v0=np.sqrt(np.maximum(K,0));s=dt*np.sinc(v0*dt/np.pi);c=np.cos(v0*dt)
+        p=np.zeros(len(x));j=np.ones(len(x))
+        for i in range(len(K)):p[i+1],j[i+1]=c[i]*p[i]+s[i]*j[i],-K[i]*s[i]*p[i]+c[i]*j[i]
+        return p,j
+    def profile(pct,early):
+        K=curvature(mid,n,pct,early);p,j=apply(K);return j[-1]+(v/Pj)*p[-1],p,j
+    roots=[]
+    for early in (True,False):
+        last=None;br=None
+        for pct in np.linspace(0,1,33):
+            residual,p,j=profile(pct,early)
+            if last is not None and last[1]>=0>=residual:
+                br=[last[0],pct];break
+            last=[pct,residual]
+        if br is None:return dict(attained=False,reason='terminal logarithmic slope was not bracketed',early=early,last=last),None
+        pct=brentq(lambda s:profile(s,early)[0],*br,xtol=2e-14)
+        res,p,j=profile(pct,early)
+        if p[1:].min()<=0:return dict(attained=False,reason='positive radius lost before the rim'),None
+        roots.append((pct,p,j,curvature(x,ne,pct,early),curvature(mid,n,pct,early)))
+    lo,hi=roots;span=hi[1][-1]-lo[1][-1]
+    record=dict(attained=False,switch_fraction=[lo[0],hi[0]],radius_interval=[lo[1][-1],hi[1][-1]],target=Pj,
+        terminal_slope_errors=[lo[2][-1]+v*lo[1][-1]/Pj,hi[2][-1]+v*hi[1][-1]/Pj])
+    if span<1e-14:return record,None
+    weight=(Pj-lo[1][-1])/span;record['mix']=weight
+    if not 0<=weight<=1:return record,None
+    p=(1-weight)*lo[1]+weight*hi[1];j=(1-weight)*lo[2]+weight*hi[2]
+    K=np.full(len(x),K0)
+    K[1:]=((1-weight)*lo[3][1:]*lo[1][1:]+weight*hi[3][1:]*hi[1][1:])/p[1:]
+    # Piecewise constant midpoint propagators provide one numerical integration
+    # of the stored smooth input; the independent grid performs a fresh comparison.
+    record.update(attained=True,pole_curvature=K0,end=[p[-1],j[-1]],maximum_K=float(max(K)),
+        curvature_budget_excess=float(np.max(K-B*np.min(ne,axis=0))))
+    return record,dict(x=x,P=p,P_rho=j,K=K,early_midpoint_K=lo[4],late_midpoint_K=hi[4],early_P=lo[1],late_P=hi[1],
+        early_P_rho=lo[2],late_P_rho=hi[2],switches=[lo[0],hi[0]],mix=weight,transition_width=blend)
