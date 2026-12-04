@@ -1,54 +1,36 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue two measured hand-contact states first: the actual H080 synchronous return310 M20 material-phase equilibrium to M24, and the H060 fixed/free 80-degree two-radius pressure state at its last G5 iterate. Continue the actual H010 two shoulder fields in the next overlapping support space, and the independent H060 2.5-degree phase history at its own unfinished 42.5-degree state. All completed fields, original physical parameters and original acceptance thresholds are retained. The source receivers and report updates perform no new shell solves.",
+  "purpose": "Prioritize the actual H060 hand-held first loading and return from its newly measured five-degree equilibrium. Independently continue the original H060 phase-only history using its qualified zero-face event and each next actual one-sided source test; resume the two actual 0.005 mm material-space checkpoints with a bit-preserving strided sample cache; recover exactly two archived H010 shoulder progress documents before the unchanged next-space relaxation. Accepted physical states and original gates are retained. No already-running job is repeated.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-sync-return310-K24-M20-to-M24-same-12-phases",
-      "script": "contact_H080_sync_return310_measured_phase_M20_to_M24_4f20805d.py",
+      "name": "contact-H060-actual-phase-from-five-through-first-loaded-return",
+      "script": "contact_H060_phase_event_history_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_sync_return310_K24_M20_M24_same_direct_phases_4f20805d.json",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
         "--plan-sha256",
-        "60f02d21e90746bb8b2e7552a01bdc6e1ea5a55332d98b89b57acd35446182dd",
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "7500"
-      ]
-    },
-    {
-      "name": "contact-H060-fixed-out80-two-radii-resume-4185-G5-gradient",
-      "script": "contact_H060_two_radii_continue_actual_4096_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_two_radii_resume_measured_4096_4f20805d.json",
-        "--plan-sha256",
-        "74d9c987716039f7974960f6bc219433f374d8d1da436e80e04f84bf588035e2",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "2",
+        "--through-index",
+        "144",
+        "--release-action",
+        "register",
         "--kernel-cache-mib",
         "7500",
+        "--tile-rings",
+        "4",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "H010-two-actual-3975-to-4239-overlapping-shoulder-supports",
-      "script": "amplitude_H010_distal_shoulder_relaxation_4f20805d.py",
+      "name": "H060-actual-zero-face-original-step5-history-continuation",
+      "script": "amplitude_actual_zero_face_history_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -57,35 +39,55 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_two_actual_distal_shoulder_equilibria_4f20805d.json",
+        "parameters/amplitude_H060_actual_zero_face_history_step5_4f20805d.json",
         "--plan-sha",
-        "6b9532dd62fe3c7b98d5f5f63c3e854111cca9427e60634d761e70139df4f9d6",
+        "5fc514d4f08bd8f07980e1397f89785e83a52677c745746a8cb83c4a74bd701d",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "80",
+        "--resume",
+        "47317152853/1/H060-restored-native-grid-cached-actual-step5-prefix-resume/15845726374/6bf010675dc1d72cdf6ba956ffd9a7913472706ceec2484c61f5ea928e73b402"
+      ]
+    },
+    {
+      "name": "fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume",
+      "script": "fold_h005_joint_material_strided_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_h005_joint_material_strided_checkpoint_continuation_4f20805d.json",
+        "--request-sha",
+        "5228007f59ae51352e6851d5a6d8bf3ed36bb61944c82527b73d89f929b3b3e1",
+        "--minutes",
+        "273",
+        "--resume",
+        "47311366441/1/fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots/15852690730/c18e5b51230174cf3600bda65aca112f524419820c31fa9e43f8a9c7b5a48180"
+      ]
+    },
+    {
+      "name": "H010-two-3975-to-4239-shoulders-from-archived-ancestor-progress",
+      "script": "amplitude_H010_distal_shoulder_archived_progress_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_distal_shoulder_archived_progress_4f20805d.json",
+        "--plan-sha",
+        "df4b076eb302793697b0a734157760382f118aebe7ab826718479b000d3ff785",
         "--minutes",
         "266",
         "--max-steps",
         "75"
-      ]
-    },
-    {
-      "name": "H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume",
-      "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_actual_iteration_cached_history_step2p5_4f20805d.json",
-        "--plan-sha",
-        "84c7410a8b99ebe028776d70e7c1eea563380f7d3f54c15430b32038256d7f3f",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "145",
-        "--resume",
-        "47309669649/1/H060-cached-canonical-F5-actual-prefix-resume-step2p5/15850652197/4870b1317a900b4dfc214b0ef22fc0c5b93d2f9667946222fe5eef1cd52a674c"
       ]
     }
   ]
