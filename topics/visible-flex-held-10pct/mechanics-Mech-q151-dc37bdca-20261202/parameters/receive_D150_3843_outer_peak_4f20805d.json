@@ -1,0 +1,13 @@
+{
+  "directory": "results/runs/47398789644/extension-1-D150-actual-3711-exterior-shoulders-3843",
+  "run_id": 47398789644,
+  "job_id": 145271382194,
+  "case": "D150-actual-3711-exterior-shoulders-3843",
+  "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+  "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+  "plan_sha256": "46e69dcc067453f5561dbf67cf883e796654018750edbb40ab3701d1c6004f92",
+  "manifest_sha256": "fb9f1ff03dd1748e75f94e33c2583c2063753e9eed8b8544f3fcadad84c1e8ab",
+  "artifact_id": 15873724493,
+  "zip_bytes": 134882338,
+  "zip_sha256": "9df594c3c7d7f501eb4b4e09d695b73f1d14497b26db23b516e1f6682297d991"
+}

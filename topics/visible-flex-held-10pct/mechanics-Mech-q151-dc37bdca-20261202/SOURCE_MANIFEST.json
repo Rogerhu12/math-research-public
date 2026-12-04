@@ -21492,6 +21492,12 @@
       "provenance_file": "results/source_receipts/original_duplicate_exports_permanent_targets_4f20805d.json",
       "provenance_bytes": 15185,
       "provenance_sha256": "ef8c0df3372c24e020427a3de0a70309e5b9a5c2f5685b4cc2a8e8f31e20e912"
+    },
+    "actual_H080_pressure_field_material_directions_and_D150_peak_receipt_136": {
+      "request_sha256": "9b21e7b8dddfcb8a342b31475f3555ee8252c814b83c4e2badb5158f395e7c75",
+      "provenance_file": "results/source_receipts/public_batch_136_inputs_4f20805d.json",
+      "provenance_sha256": "352489cc4e827abb0ad91d9ae0a422fc14f5236afba49769b26071ff6348ed4a",
+      "provenance_bytes": 2949
     }
   }
 }
