@@ -117,8 +117,12 @@ class Pair:
         L,con,rec=quadrature.common(centers,rays,extra,self.options['smooth_max'])
         return L,con,rec
 
-    def shape(self,pars,ray_sign,n,order,curve_panels,curve_order):
-        quad=Arclength(curve_panels,curve_order);L,controls,rec=self.compose(pars,ray_sign,quad)
+    def shape(self,pars,ray_sign,n,order,curve_panels,curve_order,locked=None):
+        quad=Arclength(curve_panels,curve_order)
+        if locked is None:
+            L,controls,rec=self.compose(pars,ray_sign,quad)
+        else:
+            L,controls,rec=locked['length'],locked['controls'],locked['roots']
         end=np.arange(n+1)/n;g,w=leggauss(order);g=(1+g)/2;w=w/2
         samples=((np.arange(n)[:,None]+g)/n).ravel()
         x=np.r_[end,samples]
@@ -136,7 +140,10 @@ class Pair:
         rhs=np.array([self.E[4]-self.E[1],self.E[3]-self.E[0]-L*self.E[1]])
         A=M[:,1:-1];gram=A@A.T
         if np.linalg.cond(gram)>1e10:raise ValueError('Singular radius moment projection')
-        z[1:-1]+=A.T@np.linalg.solve(gram,rhs-M@z)
+        if locked is None:
+            z[1:-1]+=A.T@np.linalg.solve(gram,rhs-M@z)
+        else:
+            z=locked['z'].copy()
         ac=factor*(rad@z);aa=ac[n+1:].reshape(n,order)
         dv=h*(aa@w);dx=h*h*(aa@(w*(1-g)))
         v=np.r_[self.E[1],self.E[1]+np.cumsum(dv)]
