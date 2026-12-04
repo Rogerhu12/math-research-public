@@ -89,13 +89,22 @@ def test(Y,n,rq,near_angle):
             rows.append(dict(source=side,target=target,near_second_derivative_lower=(local if side==target else None),
                 far_margin_lower=far,actual_negative_midpoint_upper=bad,
                 all_directed_supports_proved=bool(far>0 and (side!=target or local>0))))
-    shapes=[];B=inv(r)
+    shapes=[];gauss=[];B=inv(r)
     for i,Q in enumerate(rims):
+        nh2=add(w.square(Q.N[0]),w.square(Q.N[1]))
+        theta=sub(mul(Q.N[0],Q.Nu[1]),mul(Q.N[1],Q.Nu[0]))
+        mark=add(mul(Q.N[0],tab.circle[0]),mul(Q.N[1],tab.circle[1]))
+        gt=mul(theta,inv(nh2)) if float(nh2[0].min())>0 else None
+        gauss.append(dict(side=i,minimum_horizontal_squared=float(nh2[0].min()),
+            horizontal_mark_projection_lower=float(mark[0].min()),positive_degree_one=bool(mark[0].min()>0),
+            azimuth_derivative_lower=(float(gt[0].min()) if gt is not None else None),
+            z_lower=float(Q.N[2][0].min()),z_upper=float(Q.N[2][1].max())))
         a,m,l=Q.shape;gap=sub(mul(l,sub(B,l)),w.square(m))
         det=sub(mul(a,l),w.square(m));high=sub(mul(sub(B,a),sub(B,l)),w.square(m))
         shapes.append(dict(side=i,ell_lower=float(l[0].min()),ell_upper=float(l[1].max()),
             adjustable_entrance_gap_lower=float(gap[0].min()),original_det_lower=float(det[0].min()),
             original_upper_det_lower=float(high[0].min()),upper_ell_margin=float(sub(B,l)[0].min())))
-    return dict(radius=str(rq),full_cells=n,near_cells=nb,ordered=rows,curvature=shapes,
+    return dict(radius=str(rq),full_cells=n,near_cells=nb,ordered=rows,curvature=shapes,gauss=gauss,
+        uniform_height_gap_lower=float(w.down(gauss[1]['z_lower']-gauss[0]['z_upper'])),
         all_circle_supports_proved=bool(all(x['all_directed_supports_proved'] for x in rows)),
         actual_incompatible_centers=bool(any(x['actual_negative_midpoint_upper'] is not None for x in rows)))
