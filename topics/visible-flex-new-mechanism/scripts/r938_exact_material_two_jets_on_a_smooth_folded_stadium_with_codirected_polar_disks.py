@@ -1,4 +1,4 @@
-"""A complete C5 folded stadium with two exact codirected planar polar disks.
+"""A complete C4 folded stadium with two exact codirected planar polar disks.
 The material chart is single-sheet; the free Cartesian controls are supplied by the continuation entry.
 """
 import numpy as np
