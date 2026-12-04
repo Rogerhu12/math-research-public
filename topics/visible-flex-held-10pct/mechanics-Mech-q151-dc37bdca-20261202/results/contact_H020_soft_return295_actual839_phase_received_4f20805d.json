@@ -1206,5 +1206,5 @@
       ]
     }
   },
-  "interpretation": "The two separately solved 295-degree histories nearly coincide in these measured quantities at K16 with twelve additional material-phase directions and the fine fingertip grid. Their coefficient arrays are distinct. The rest of either loading and release path requires its own measured states. Numerical arrays in the official archive are identified here through the signed run member records."
+  "interpretation": "The two separately solved 295-degree histories nearly coincide in these measured quantities at K16 with twelve additional material-phase directions and the fine fingertip grid. Their coefficient arrays are distinct. The rest of either loading and release path requires its own measured states. Numerical arrays in the official archive are identified here through the hash-registered run member records."
 }
