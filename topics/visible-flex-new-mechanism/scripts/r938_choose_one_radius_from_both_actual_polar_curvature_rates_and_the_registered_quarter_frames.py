@@ -103,3 +103,56 @@ class Source:
         bounds=[(max(l-v,-step),min(h-v,step)) for v,(l,h) in zip(w,self.bounds)]+[(0,None)]
         res=linprog(np.r_[np.zeros(len(w)),1.],A_ub=rows,b_ub=rhs,A_eq=np.column_stack((self.eq,[0.,0.])),b_eq=np.array(self.target)-self.eq@w,bounds=bounds,method='highs')
         return (res.x[:-1],float(res.x[-1])) if res.success else (None,res.message)
+
+def weighted_closures(axis,terminal,subdivisions):
+    # Bound each direction column around its own exact angular mean. The first
+    # Taylor term integrates to zero and the variance is at most (angle span)^2/4.
+    from fractions import Fraction as Q
+    ar=prev.arc;ex=ar.exact;Z=(Q(0),Q(0))
+    def scal(v,a):return ar.mul(v,(a,a))
+    B,theta,R,A,C,n,alpha=map(ex,[axis[z] for z in ('B','theta','R','A','C','rate','start')])
+    beta=alpha+n*(C-A);delta=theta-beta
+    t4=[(A-alpha/B,)*2,(R-C-delta/B,)*2,*[(ex(x),)*2 for x in axis['D']]]
+    for lo,hi,den in [(Q(0),alpha,B),(alpha,beta,n),(beta,theta,B)]:
+        c0,s0=ar.trig(lo);c1,s1=ar.trig(hi)
+        for j,p in enumerate((ar.add(s1,ar.minus(s0)),ar.add(c0,ar.minus(c1)))):
+            t4[j+2]=ar.add(t4[j+2],ar.minus(scal(p,1/den)))
+    acc=[[[Q(0),Q(0)] for j in range(5)] for i in range(4)]
+    for side in (0,1):
+        grid=list(map(ex,axis['grid']));base=[(ex(v),ex(v)) for v in axis['base'][side]]
+        if side==0:base[-2:]=[(alpha*(1/n-1/B),)*2]*2
+        else:base[:2]=[(3*delta*(1/n-1/B)/2,)*2]*2;base[-2:]=[terminal]*2
+        th=lambda y:alpha*y if side==0 else beta+delta*y*(3-y*y)/2
+        for k,(u,v) in enumerate(zip(grid,grid[1:])):
+            h=v-u
+            for j in range(subdivisions):
+                aa,bb=Q(j,subdivisions),Q(j+1,subdivisions)
+                points=[aa+(bb-aa)*Q(t,6) for t in range(7)]
+                weight=[41,216,27,272,27,216,41];angles=[th(u+h*x) for x in points];delta_angle=angles[-1]-angles[0];tail=delta_angle**2/8
+                blend=[x*x*(3-2*x) for x in points]
+                for off in (0,1):
+                    cw=[v*(x if off else 1-x) for v,x in zip(weight,blend)]
+                    total=sum(cw);mass=h*(bb-aa)*total/840
+                    if not mass:continue
+                    mu=sum(a*w for a,w in zip(angles,cw))/total
+                    c,s=ar.trig(mu);d=[Z,Z,*( (ar.down(l-tail),ar.up(r+tail)) for l,r in (c,s))]
+                    d[side]=(Q(1),Q(1))
+                    for col,coeff in [(0,base[k+off])]+[(i+1,(Q(1),Q(1))) for i,(part,node) in enumerate(axis['basis']) if part==side and node==k+off]:
+                        for idx in (side,2,3):
+                            l,r=ar.mul(scal(d[idx],mass),coeff);acc[idx][col][0]+=ar.down(l);acc[idx][col][1]+=ar.up(r)
+    cols=[row[1:] for row in acc];rhs=[ar.add(b,ar.minus(row[0])) for b,row in zip(t4,acc)]
+    w=list(map(ex,axis['weights']));M=[[scal(o,c) for o,c in zip(row,w)] for row in cols]
+    mid=np.array([[(float(l)+float(r))/2 for l,r in row] for row in M])
+    L=[[ex(n) for n in v] for v in np.linalg.inv(mid)];zvec=[ar.add(b,ar.minus((sum(v[0] for v in row),sum(v[1] for v in row)))) for row,b in zip(M,rhs)]
+    def sumint(vals):
+        vals=list(vals);return sum(v[0] for v in vals),sum(v[1] for v in vals)
+    e=Q(0);r=Q(0)
+    for i,row in enumerate(L):
+        dz=sumint(scal(v,c) for v,c in zip(zvec,row));r=max(r,abs(dz[0]),abs(dz[1]));bound=Q(0)
+        for j in range(4):
+            a,b=sumint(scal(M[k][j],row[k]) for k in range(4));c=int(i==j);bound+=max(abs(a-c),abs(b-c))
+        e=max(e,bound)
+    if e>=1 or r>=1-e:return None,dict(subdivisions=subdivisions,relative_operator_error=float(e),relative_right_error=float(r))
+    err=ar.up(r/(1-e));boxes=[(ar.down(v*(1-err)),ar.up(v*(1+err))) for v in w]
+    return boxes,dict(subdivisions=subdivisions,relative_operator_error=float(e),relative_right_error=float(r),
+        relative_radius_upper=float(err),positive_intervals=[[float(a),float(b)] for a,b in boxes])
