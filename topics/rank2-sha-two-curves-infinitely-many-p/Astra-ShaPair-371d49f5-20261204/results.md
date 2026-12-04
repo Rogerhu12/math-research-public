@@ -90,3 +90,6 @@ R28的[权趋中心统一归一补篇](results/R28-supplement-uniform-ordinary-n
 
 
 R28的[反对角完整旧level迹](results/R28-supplement-the-antidiagonal-trace-to-the-full-old-level.md)：两原角色互逆后取dominant的真正Q球形向量，完整K/K₀(Q²)迹给精确narrow二次特征和与Q^(2−k)的wide norm(nQ²)和，保全部旧平移和参考损失。投影已在固定旧层级；正权JL只余判别式3的完整theta成分。给同一narrow核的秩二超椭圆角色描述及精确逆角色对称；尚无原整个第四项非零。
+
+
+R28的[wide有序双单步补篇](results/R28-supplement-two-ordered-norm-Q-vectors-for-the-antidiagonal-wide-coefficient.md)：保两真实端点，把norm(NQ²)的原wide和精确拆成固定有限环上的两norm-Q向量有序乘积，减真实回退Kummer和。显式B₃最大序的norm-Euclidean证明给w=12，计数无p损失；全部0阶由固定theta/Frobenius及两轴校正读出，j共轭确定一次项的对称部分。未把正阶向量或反对称相关当固定Frobenius，也未证明原第四项非零。

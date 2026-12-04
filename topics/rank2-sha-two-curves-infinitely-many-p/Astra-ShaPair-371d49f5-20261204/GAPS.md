@@ -166,3 +166,10 @@ The transposed R12 extension gives a test on the *same* unique crystalline lift 
 
 
 反对角上，原两J各从I²起，故原(2,2)仍是单变量第四项；参考log的固定p损失继续保留。完整迹指数Q(Q+1)为单位，primitive旧r及固定old-vector坐标用同一统一权补篇控制；没有把正权definite JL直接放到经典权一。新的精确核有ε↔ε⁻¹对称与秩二超椭圆实现，尚未证明其经过实际旧投影并加上wide后的四次非零。Q处同步共轭使真端点角色乘ε(u/v)²，不能另做全flag平均而保持原测试。
+
+
+### R28 wide项的真实有序分解
+
+[双单步补篇](results/R28-supplement-two-ordered-norm-Q-vectors-for-the-antidiagonal-wide-coefficient.md)保持完整旧有限测试，把同一个norm(NQ²)和写成式(2)的两个norm-Q向量及回退。首末角色在反转末步后同向，乘法次序不可交换；N和精度模L先固定，Q才变化。显式B₃序给12个单位，真primitive数为12Q(Q+1)。式(3)给每个a,g的完整0阶，来自固定权2coset theta与有限Gaussian两轴校正；式(4)的j作用给对称一次项=ind_Q(−3)乘0阶。仍未知的是实际正阶反对称数据及两端相关；有限值域并未给固定有限域上的全正阶Frobenius模型。
+
+open.md同步改明：R16强支只有无条件I²，I³及两低阶点全局p可除需要原行usual坏；完整权归一和反对角全Q-new的已付步骤不再列为待证。

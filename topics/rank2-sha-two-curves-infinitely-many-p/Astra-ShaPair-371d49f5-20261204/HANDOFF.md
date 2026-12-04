@@ -44,7 +44,7 @@
 
 - R27：两原Castella类可共用固定g,h；其指定系数c_d,p非零恰为原usual有限，非同时零未付。compact注入直接引旧校正；新补篇以Frob5整算子分开两个完整8维张量。
 
-- R28：原common800两标记的unsquared Shimizu、全权ordinary/CM及primitive Katz损失已付。反对角完整迹现回固定旧level，统一排全Q-new；narrow给固定二次特征和，wide保norm(nQ²)双端。正权JL仅余B₃，不能循环消标；仍缺整个原四次项非零及真正BSV类比较。
+- R28：原common800两标记的unsquared Shimizu、全权ordinary/CM及primitive Katz损失已付。反对角完整迹现回固定旧level，统一排全Q-new；narrow给固定二次特征和，wide保norm(nQ²)双端。正权JL仅余B₃，不能循环消标。wide现拆两有序norm-Q和与真回退；0阶及j对称一次项由固定Frob/Kummer读，反对称相关仍缺。未证原四次项非零或真正BSV类比较。
 
 - R29：另选ordinary检验t去掉两study局部算子，得原始Robert恒等式与精确primitive L比；Lapid–Rallis付J固定共轭相位。实际四点混合高度保两原J的(2,2)阶，未证其非零。
 
@@ -54,7 +54,7 @@
 
 新短证排除#55 R24四模型中任一椭圆坐标差为挠的二次点给两自由迹；137侧为新增，219侧引用旧分析并给统一逆图，见notes/three-adic-exclusion-of-quadratic-torsion-differences.md。
 
-当前工作：反对角全迹及B₃支持筛选已付，继续带两端的wide双单步分解、原narrow旧测试与投影。R31的B₂真实带权和及real-torus/geodesic首导并行；R30仍需具体finite局部值和usual上界。R23 primitive有界性已付，仍无原J比较。
+当前工作：反对角全迹、B₃支持及wide双单步分解已付，继续真反对称相关、原narrow旧测试与投影；另核同一原行自配对。R31的B₂真实带权和及real-torus/geodesic首导并行；R30仍需具体finite局部值和usual上界。R23 primitive有界性已付，仍无原J比较。
 
 ## 同步、规则与环境
 
@@ -72,5 +72,5 @@
 <!-- LIVE_PULL_END -->
 
 <!-- API_SYNC_BEGIN -->
-故障期API核公库main `6720ffb690cd8853f3a41a01092270184771c502`（2026-12-04T09:52:18+08:00），根与题面README blob均未变。09:45重试仍无执行环境，未记实际pull；恢复后补pull。R31评论#53/7398038028、#55/7398038276成功。
+故障期API核公库main `89b4935753b6cc0cb1e7d583709729abd5112842`（2026-12-04T10:01:02+08:00），根与题面README blob均未变。09:45重试仍无环境，未记实际pull；恢复后补pull。反对角迹评论#53/7398356424、#55/7398356631成功。
 <!-- API_SYNC_END -->
