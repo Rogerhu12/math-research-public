@@ -11,12 +11,12 @@ The starting world was the recovered thirty-mode rim-tail graph from run 4737231
 | First focal events | 6 | 10 |
 | Reached the upper rim before a focal event | 42 | 74 |
 | Earliest observed focal length | 1.17796113 | 1.18018885 |
-| Largest arrival azimuth defect, radians | 0.28710249 | 0.28754869 |
-| Largest absolute arrival tangential component | 0.27644774 | 0.27648319 |
+| Largest end azimuth defect in the continuation through focus, radians | 0.28710249 | 0.28754869 |
+| Largest absolute end tangential component in the continuation through focus | 0.27644774 | 0.27648319 |
 | Minimum signed Jacobi field in the integration through focus | −0.43578797 | −0.38725337 |
 | Largest fixed-offset spread among the boundary paths | 0.10613904 | 0.11042800 |
 
-The parent first-event layout found 30 focal events among 76 rays, with the earliest at 1.01425 and a maximum arrival azimuth defect of 0.41636 radians. These layouts sample different starting labels. The finer new angular table disagreed with the direct analytic world by at most $1.91\times10^{-4}$ across all six sampled fields. The independent fixed-end path solver used 36 iterations on both layouts and retained gradient norms 0.01183 and 0.01842. Its output gives feasible curves and length upper estimates. A global minimum has not been proved.
+The parent first-event layout found 30 focal events among 76 rays, with the earliest at 1.01425 and a maximum arrival azimuth defect of 0.41636 radians. These layouts sample different starting labels. On the 84-ray first-event integration, the 74 rays that reached the receiving rim had maximum azimuth defect 0.28740942 and tangential component 0.27632906. The finer new angular table disagreed with the direct analytic world by at most $1.91\times10^{-4}$ across all six sampled fields. The independent fixed-end path solver used 36 iterations on both layouts and retained gradient norms 0.01183 and 0.01842. Its output gives feasible curves and length upper estimates. A global minimum has not been proved.
 
 The independent 100-offset chord-chain scan gave a largest discrepancy parameter of **−0.01237210** at offset 15, using length 1.56852691 and required value 1.54923951. Run 47372313982 had given +0.01128073 on its own 96-offset layout. The new list contains no separating chain. Other paths and intervening material shifts remain open.
 
