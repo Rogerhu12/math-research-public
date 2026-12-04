@@ -1,0 +1,121 @@
+name: Resolve every entrance sign component and fit the whole changed wide material annulus
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-resolved-signed-entrance-and-the-complete-wide-physical-annulus-20261204.yml'
+      - 'topics/visible-flex-new-mechanism/computations/continue-the-resolved-elliptic-island-and-fit-one-actual-wide-material-annulus-20261204.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole-wide-annulus:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 80
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/continue-the-resolved-elliptic-island-and-fit-one-actual-wide-material-annulus-20261204.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_first_interior_curvature_island_and_fit_one_complete_wide_bridge_on_the_saved_physical_axes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_two_moving_mirrors_with_a_nonpositive_entrance_and_a_resolved_elliptic_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resolve_every_possible_positive_curvature_interval_in_the_actual_arclengths_of_two_changed_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_make_one_whole_wide_bridge_from_the_two_released_mirrors_and_frequency_resolved_hard_rim_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_actual_off_axis_wide_annulus_without_changing_its_two_registered_rims_or_mirror_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_moved_wide_mirrors_to_the_diameter_budget_and_fit_the_structurally_signed_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r938_parameterize_a_signed_wide_radius_by_two_nonnegative_fields_on_changed_cartesian_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_meridian_rotation_and_displacement_of_the_two_full_hard_rims_on_the_three_new_wide_pairs.py
+            /topics/visible-flex-new-mechanism/scripts/r938_reconstruct_the_physical_length_and_gauss_signs_of_a_returned_wide_mirror_pair_without_refitting.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_full_rotation_and_position_between_two_registered_rims_at_every_material_angle.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_two_released_wide_mirror_curves_and_one_common_radius_against_their_joint_position_and_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r938_replace_both_excluded_wide_mirror_meridians_by_cartesian_curves_with_one_true_common_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_two_changed_wide_meridians_against_the_full_spatial_frame_and_chord.py
+            /topics/visible-flex-new-mechanism/computations/continue-the-resolved-elliptic-island-and-fit-one-actual-wide-material-annulus-20261204.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the unchanged end data, the excluded mirror centers and ordinary any-radius receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          for ref in cfg['sources']:
+              b=(base/ref['path']).read_bytes()
+              assert sha(b)==ref['sha256']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==ref['blob']
+              compile(b,ref['path'],'exec')
+          for name in ('current','winner','hard','exclusion','moved','chamber_parent'):
+              pin=cfg[name]
+              folder=Path('returned')/name;folder.mkdir(parents=True)
+              z=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              with z.open('rb') as f:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==pin['zip_sha256']
+              files=([pin['field'],*pin['rims']] if name=='current' else [pin['field']] if name=='hard' else [pin['summary'],pin['field']] if name=='chamber_parent' else [pin['summary'],*pin['states']] if name=='moved' else [pin['summary']])
+              with zipfile.ZipFile(z) as ar:
+                  for ref in files:
+                      matches=[x for x in ar.infolist() if not x.is_dir() and (x.filename.strip('/')==ref['archive_member'] if 'archive_member' in ref else Path(x.filename).name==ref['name'])]
+                      assert len(matches)==1
+                      b=ar.read(matches[0]);assert sha(b)==ref['sha256'] and len(b)==ref['bytes']
+                      (folder/ref['name']).write_bytes(b)
+              print('VERIFIED_SAFE_REFERENCE_INPUT',name,json.dumps(files),flush=True)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Resolve the nonpositive entrance and evaluate the fully registered Cartesian map
+        run: |
+          python - <<'PY'
+          import os,sys,json,hashlib,subprocess,time
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);c=base/os.environ['CFG'];cfg=json.loads(c.read_bytes())
+          out=Path('resolved-wide-results');out.mkdir();start=time.perf_counter_ns()
+          try:code=subprocess.call([sys.executable,str(base/cfg['source']),'--config',str(c),'--input','returned','--out',str(out)],timeout=70*60)
+          except subprocess.TimeoutExpired:code=124
+          r=dict(rc=code,outer_ns=time.perf_counter_ns()-start,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                 configuration_sha256=hashlib.sha256(c.read_bytes()).hexdigest())
+          p=out/'summary.json'
+          if p.exists():
+              raw=p.read_bytes();d=json.loads(raw)
+              r.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+              for k in ('status','error','traceback','inner_ns','previous_64_lines_repeated','previous_geometry_masters','new_curve_masters',
+                        'new_curve_candidates','new_surface_directions','geometry_replay','former_first_component','normalized_true_arc_gate',
+                        'initial_moments','initial_candidate','material_map_initial','current_shape','working_and_independent','scope'):
+                  if k in d:r[k]=d[k]
+              if 'original_signature' in d:r['original_signature']=d['original_signature']
+              r['new_curves']=[dict(stage=s['stage'],iteration=s['index'],stations=len(s['derivative_stations']),master=s['master'],
+                  scales=[(v['amp'],v.get('admitted'),v.get('full',{}).get('joint')) for v in s['trials']],
+                  chosen=s.get('chosen'),accepted=s.get('accepted'),file=s.get('file')) for s in d['new_curves']]
+              if 'final_curves' in d:r['final_curves']=d['final_curves']
+              r['steps']=[dict(accepted=v.get('accepted'),derivative=v['derivative'],trials=v['trials']) for v in d.get('all_angle_steps',[])]
+              r['whole_body']=d.get('whole_body',[])
+          (out/'receipt.json').write_text(json.dumps(r,allow_nan=False)+'\n')
+          for k in ('original_signature','new_curves','final_curves','steps','whole_body'):
+              if k in r:print('RESOLVED_WIDE_'+k.upper()+' '+json.dumps(r[k],allow_nan=False),flush=True)
+          print('RESOLVED_WIDE_RESULT '+json.dumps({k:v for k,v in r.items() if k not in ('original_signature','new_curves','final_curves','steps','whole_body')},allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: resolved-sign-collar-and-whole-wide-material-annulus-${{ github.run_id }}-${{ github.run_attempt }}
+          path: resolved-wide-results/
+          if-no-files-found: warn
+          retention-days: 7
