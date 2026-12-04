@@ -1,5 +1,14 @@
 # 结果索引
 
+## 2026-12-04 01:41 UTC：同一真中带扩大，原共同p被联合框架排除
+
+- [真实完整正K赤道带](results/R938-a-complete-positive-curvature-equatorial-band-between-the-quarter-turned-rolled-polar-disks.md)，main2ec5161c：非平Γ、实际闭周期、Wiener宽.01/二形<2.29，|t|≤1/2048上全异法距±.28管。
+- [从该解接出两完整可展环](results/R938-the-real-quarter-turned-equatorial-band-continues-along-two-whole-developable-annuli-to-explicit-registered-rims.md)，main7767cf78：真材料外纬t=±(1/2048+2^-22+.119)，全部跨中线/异偏距管与两真盘管分离；硬件D<2.73。连接环仍开。
+- [47242149831保标联合框架严格反例](results/R938-the-joint-normal-and-tangent-frame-of-the-paid-spindle-mirrors-excludes-the-first-closed-radius.md)，main12fe6932：816格单R/Gauss过而一真站双列缺陷>3.452866，原24607d2+同p的精确厚实现被排。下一真正改变p，未自动排一次1e−6近等距。
+- [47242844786固定宽镜真实恢复](notes/2026-12-04-47242844786-the-registered-wide-mirrors-force-a-larger-diameter-before-the-free-bridge.md)，mainfb255236：D≥3.05335557迫r≥.305335557，旧容器不可迁；513盒落档，514新方向搜索，所选球/转角/单列未排，不能称全管通过。
+- [两次零图区间失败](notes/2026-12-04-two-full-rim-interval-readers-stop-before-a-new-map-or-a-fixed-subset-exclusion.md)，main41333d7b；[4个实际整纬弧长图](notes/2026-12-04-47239611137-four-actual-quarter-length-registrations-of-the-frozen-spindle-mirrors.md)，mainc1636d24；[Q原材料整图](notes/2026-12-04-47239068198-the-native-material-clock-removes-the-end-explosion-but-the-whole-positive-band-still-fails.md)，main73ad9aaa。完整回执/原始成本保存，旧幅/LP/PDE不再重做。
+- [联合两框与凸共同p](results/a-mixed-curvature-integral-compares-the-two-fixed-spatial-frames-on-a-whole-material-latitude.md)、[整纬Spin/短弦](results/the-spin-of-an-embedded-latitude-and-its-short-chords-constrain-a-thick-rotational-metric.md)、[连续II原函数](results/a-continuous-mirror-acceleration-has-a-quantitative-cartesian-extension-by-two-radial-primitives.md)、[整角Gram六门](results/full-latitude-polynomial-metric-gates-and-second-derivative-control-for-a-physical-mirror-bridge.md)均有明确整域或条件量词，不能代替完整闭族验收。
+
 ## 2026-12-04 00:43 UTC：硬轴与全纬长度通过，三个完整图的真实失败已分别登记
 
 - [.55四真实位移机器闭合](notes/2026-12-04-47234428119-the-four-mirror-displacements-close-before-the-full-collar-lift-fails.md)：同一有理p，3LP/21试幅后误差≤6.67e−15、1632曲率系数门全正；实际整图g约1e10，不能转成完成。
