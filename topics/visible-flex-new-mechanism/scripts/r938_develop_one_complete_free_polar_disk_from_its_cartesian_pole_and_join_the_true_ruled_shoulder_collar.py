@@ -75,20 +75,30 @@ def measure(F,c,nr,nu,phase,hard_cloud):
     a,b,e,f=[v[0] for v in parts];U=d1((a,b,e,f));M=d1([v[1] for v in parts]);D=(-a+16*b-30*X+16*e-f)/(12*du**2)
     W=np.stack((X,T,U,A,M,D));pole=F.pole(c);R=report['R'];h=np.sqrt(2*pole[0])
     k0=(1-2*(pole[1]+np.array([pole[2],-pole[2]]))/R**2)/h
+    # Smooth Cartesian polar harmonics allow an independent low-frequency derivative evaluation near the common pole.
+    polar=np.flatnonzero((rho>0)&(rho<.035*R))
+    polar_diff=[]
+    for ix in polar:
+        XX=(X[ix:ix+1]-X[0,:1])[0]
+        first=ann.angular(XX[None],1)[0];second=ann.angular(XX[None],2)[0];mixed=ann.angular(T[ix:ix+1],1)[0]
+        polar_diff.append([float(np.max(s.norm(U[ix]-first))),float(np.max(s.norm(D[ix]-second)))])
+        W[2,ix]=first;W[4,ix]=mixed;W[5,ix]=second
+    # This subset is the literal donor in the physical definition. Preserve the independent stencil discrepancies first.
+    at=np.flatnonzero(rho>=R);direct=[]
+    for ix in at:
+        s0=max(0.,R+F.collar-rho[ix]);ww=F.true(float(s0),u)
+        direct.append([float(np.max(s.norm(W[i,ix]-ww[j,k]))) for i,(j,k) in enumerate(s.ORD)])
+        for i,(j,k) in enumerate(s.ORD):W[i,ix]=ww[j,k]
     met,N=s.spatial.metric_report(W[:,1:],p[1:])
     ind=np.linspace(0,len(N)-1,25).round().astype(int);ju=np.linspace(0,nu-1,51).round().astype(int)
     px=np.vstack((X[1:][ind][:,ju].reshape(-1,3),X[0,:1],hard_cloud[0]))
     pn=np.vstack((N[ind][:,ju].reshape(-1,3),[[0.,0.,1.]],hard_cloud[1]))
     refl=np.array([1,1,-1]);roll=s.spatial.balls(np.vstack((px,px*refl)),np.vstack((pn,pn*refl)),.25,48)
     original=F.true(0.,u);seam=np.array([np.max(s.norm(W[i,-1]-original[j,k])) for i,(j,k) in enumerate(s.ORD)])
-    # In the open true collar the actual angular derivatives are available without a finite difference.
-    at=np.flatnonzero(rho>R);direct=[]
-    for ix in at:
-        s0=R+F.collar-rho[ix];ww=F.true(float(s0),u)
-        direct.append([float(np.max(s.norm(W[i,ix]-ww[j,k]))) for i,(j,k) in enumerate(s.ORD)])
+    met['smallest_origin_support']=float(np.min(s.dot(W[0,1:],N)))
     report.update(physical=met,ordered_balls=roll,polar_principal_curvatures=k0.tolist(),
         terminal_differences=seam.tolist(),open_collar_stencil_errors=np.max(direct,axis=0).tolist(),
         maximum_second_stencil_difference=float(np.max(s.norm(D-(e-2*X+b)/du**2))),
-        angular=nu,radial=len(rho),phase=phase)
+        polar_angular_stencil_difference=np.max(polar_diff,axis=0).tolist(),angular=nu,radial=len(rho),phase=phase)
     return report,dict(physical_radius_coordinate=rho,u=u,six=W,p=p,pole_principal_curvatures=k0,
         outward_normal_off_pole=N,pole_position=X[0,0])
