@@ -1,0 +1,133 @@
+{
+  "schema": "q151-H060-fixed-sync-out300-direct-material-632-finer-pads-v2",
+  "parent": {
+    "run": "47304670579",
+    "source_sha": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+    "case": "contact-H060-11-actual-G5-fields-12-new-material-phases-and-3-force-histories",
+    "receipt_path": "results/runs/47304670579/extension-1-contact-H060-11-actual-G5-fields-12-new-material-phases-and-3-force-histories/run.json",
+    "receipt_sha256": "690b8f4f46a7e6418aa57f71a7698fd67d489f7485b0ede30b4662882ec7c5e6",
+    "producer_sha256": "601640a1cdc619f13f440346c27b9087887d010d2127fa1cc9fd06694bf24477",
+    "producer_solver_step": "failure",
+    "artifact_id": 15847583692,
+    "zip_bytes": 9403406,
+    "zip_sha256": "bc8055650f588f11b1546836994860190de6b1be319fe8f7110c67b5e0111e42",
+    "members": {
+      "frame.json": "de5dd1f3099d6167d3aa7dba78d9db8d137dc5839f6a38d569573d7acfdb7790",
+      "phase_work_summary.json": "8c470fa3c532bea1127765a1f6811e4a4c0681f95abae3d2f8505cdcfb1f25a1",
+      "fields/h060-fixed-sync-60/progress.json": "4339c5882416ff7d80cdb2cab216ae669300ec5396ee00ee9b14d12a6aaae6b6",
+      "fields/h060-fixed-sync-60/terminal.json": "1c237c7e78df014fe06b0608f24831e29059caac2693194b9ba9a090a13486c6",
+      "fields/h060-fixed-sync-60/spectrum.json": "80c1de3436ff4b0f5cc4ffe0b0ec98b959f22c5a366d19cbbf45d9c7eae7088c",
+      "fields/h060-fixed-sync-60/states/aa5a8831c87220c3c0aab4d66e23b812375334ee0448337a5105edde6ec7bf30.npz": "aa5a8831c87220c3c0aab4d66e23b812375334ee0448337a5105edde6ec7bf30",
+      "fields/h060-fixed-sync-60/reference_arrays/shell_gradient.npz": "d17ade1ef719dbd4aaadc15c2ae56b2a9bb604c373bafefd1c2c6064845da6e4",
+      "fields/h060-fixed-sync-60/reference_arrays/contact_gradient.npz": "e9ff1a4c9bfe7d2c77dec6c4888308e82094cd8c17a8bf6fde806bcdb9c25d54",
+      "fields/h060-fixed-sync-60/reference_arrays/contact_travel_gradient.npz": "9f78c009c7cb3db41ac1e7ee2d3092a661702bae75af787a45da563486a85619",
+      "fields/h060-fixed-sync-60/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+      "fields/h060-fixed-sync-60/reference_arrays/projected_total.npz": "23c3bfb6d7e48c429a07d024575b6002002ce75a13e5fc5e3d910d4c1d6e10f3"
+    },
+    "x_sha256": "f4c28f27a6564c3df3d16d8413a17c72c9de98c1c5aec25ba6074fe493f33898",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "native_cycle": {
+    "run": "46979218720",
+    "case": "resume-contact-h060-fixed-sync-L2",
+    "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+    "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/run.json",
+    "receipt_sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d",
+    "artifact_id": 15683447726,
+    "zip_sha256": "5dbf81292ba92424e11a4bf24ca1cdc850bd8d673da34c67d05a9e68dd8879fc",
+    "zip_bytes": 1354303
+  },
+  "native_cycle_sha256": "c88d0f0a89c6464f71a8b160702bd80ee30d9f48085f7f452f8770345e02145e",
+  "source_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "h_mm": 0.6,
+  "theta_deg": 300,
+  "index": 60,
+  "penalty_N_per_mm3": 128,
+  "finger_stiffness_N_per_mm": 1,
+  "allowed_shell": 632,
+  "moving_fingers": 0,
+  "source_rule": "g5t512",
+  "source_axes": [
+    "g3t512",
+    "g5t256"
+  ],
+  "surface_grid": [
+    48,
+    512
+  ],
+  "implementations": {
+    "contact_F15_30deg_fine_4f20805d.py": "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73",
+    "contact_source_path_inputs_4f20805d.py": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7",
+    "contact_thin_compliant_history_K12_signed_4f20805d.py": "f82cf417ae39dccaf3158b5480c3bb3c20b86eeef052ea4acbf086470531470e",
+    "contact_resume_4f20805d.py": "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_H060_measured_phase_gradient_polish_4f20805d.py": "c8365c25bc6dfff0c9561913ed6f2a51511272c36d868acf77563681a1c94db1",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_F15_ritz_source_correct_4f20805d.py": "9a90f58efca6a252d7a2dca1b9b44407252e817d352d6df274bad6f9d91b1cfa",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_H060_captured_phase_free_parent_4f20805d.py": "a227a77e66e622d549038b5c9ddfec27b7af266f4cb84a68f9fd9e19c36ec123",
+    "contact_H060_soft_free_270_phase_finer_fingers_4f20805d.py": "51d5ff635f89e2857cef9748550e94cb5ce342c30f40df774eed0925a6414ccd",
+    "contact_H060_fixedsync300_material_and_field_4f20805d.py": "d441bb4358d685205188bf11c6e57f8fa87d37da4135cbd98931f140652f47f4",
+    "contact_H060_fixedsync300_fine_fingertips_current_4f20805d.py": "0af0ea6c15a5df1b1a3777b25586afc0c97b33d5843537f70552206e5806efa7"
+  },
+  "native_capture": {
+    "run": "47398254849",
+    "case": "contact-H040-soft-sync-out115-continue-signed-G5-and-two-fingers",
+    "source_sha": "19b701eb5ab1c88767dd146d88fa59e864e96847",
+    "receipt_path": "results/runs/47398254849/extension-1-contact-H040-soft-sync-out115-continue-signed-G5-and-two-fingers/run.json",
+    "receipt_sha256": "1e6466776c8a53991ce587fded8f271f7859ccd3d32992d8a293b5d0cf95cf19",
+    "producer_solver_step": "failure",
+    "artifact_id": 15897957702,
+    "zip_bytes": 86674147,
+    "zip_sha256": "11139b11478ee225280c5ef5c1097392c9bde6ce03bd1733b99338314f2f4374",
+    "capture_sha256": "4bbe9f62ad586d54019d4ac240495746164cddcc0c1d0bcebc7a30b26e59b58c",
+    "role": "84 immutable material arrays only. Parent state, forces, A, W, H0 and curvature come from the H060 fixed/synchronous run."
+  },
+  "capture_comparison": {
+    "source_grid_hashes": {
+      "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+      "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+      "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+      "y0": "ff714c32663aa5316040a72c3895ad474207862c56c9dee69f79d29407317baa"
+    },
+    "source_direct_phase_coefficients": {
+      "phase_7.5": "c32af074156dc01318a75a7ebadb925491a4e338cd8b56134a7b37d3f41d0e66",
+      "phase_22.5": "9a7602bdb053c8c8ad8015c260772791ad4c7ed062f3b0dcd1695e6784cb2abb",
+      "phase_37.5": "3edabb118d6d6a7275175e3636c7b4b326d2b764ae8c2b6c9b7a8e828e5e22b0",
+      "phase_52.5": "c9108b037a0fe8064f63bfb3de48e4780ced88912e28b4d78ad78de915e90d6a",
+      "phase_67.5": "278af7a628dbfd1362b4fff04e0469f25baa444d8a2a4c016e62e515f661af0a",
+      "phase_82.5": "1fc7e3eced29854cafa5810d8322d48545997a879b571809574ae2e0ebd9f3fc",
+      "phase_97.5": "320a1224f1ce90deb50b8a6274d37ec0fc1808c9681657b5ec2865066994534b",
+      "phase_112.5": "359f69ceef852aa26e2976748900bca7df44d7204d46a8d663607c5b64738e4a",
+      "phase_127.5": "74d7fc4182955bce4700f44bd470d96ed71e5eb89bbf7c7cfaa19bfdbef6dcaa",
+      "phase_142.5": "90753289b24a1e405d1f7c40358b4023bc4b824a9530da1eb1a8884c691a347a",
+      "phase_157.5": "d674e80f282dec7276669441a4573bdab9b0a6f24daab061a919e6162158a4bd",
+      "phase_172.5": "8aa14f20bae26db03be0d6b80bdc0311ed86b23525467f9ffa1ac5a1a687571d"
+    },
+    "identical_original_grid": 5,
+    "identical_added_coefficients": 12
+  },
+  "scope": "Keep the measured H060 fixed/synchronous 300-degree shell basis, seven controls, zero travel, penalty and source rules. Replace fingertip quadrature on the same field, correct if required, then read the new independent source residuals, global peaks, opening forces, vector resultants, and separate end torques."
+}
