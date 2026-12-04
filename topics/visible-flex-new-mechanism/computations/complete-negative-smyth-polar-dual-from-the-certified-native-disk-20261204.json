@@ -1,0 +1,22 @@
+{
+  "source_script": "scripts/r938_transfer_the_certified_positive_smyth_disk_to_its_complete_negative_polar_dual.py",
+  "source_git_blob": "c4a3ffb1408dfd1d42578471afaa5e1c42c823be",
+  "dependency_blobs": {},
+  "source_zip_bytes": 889130,
+  "source_zip_sha256": "3f855281081d83415ee7656ce58239042e793f4d5e7c14596ffe7dc9f3b0cdfb",
+  "net_bytes": 470244,
+  "net_sha256": "40605f94c25fdb3f339e8521d286b62cfcacbe31608d500436decdb7d8b5b07a",
+  "pole_heights": [
+    ".80",
+    ".88",
+    ".96",
+    "1.00"
+  ],
+  "contracted_radii": [
+    "0",
+    ".24",
+    ".255",
+    ".29"
+  ],
+  "directions": 18
+}
