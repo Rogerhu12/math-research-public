@@ -1,54 +1,32 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 152: continue only two measured H040 held states in their actual source and admissible spaces, resume the five actual H060 half-amplitude states with byte-identical private mapped source samples, and correct the actual D150 fine-step 45-degree field before comparing to the accepted coarse field. Receive completed fields and report their existing convergence limits without repeating accepted solves.",
+  "purpose": "Extension 154: continue the actual 633-coordinate H080 fixed/free 50-degree fine-fingertip iterate using its stored G5 derivative, and measure at most three actual fixed-amplitude controls at h=0.00218 mm and 90 degrees. Existing accepted states are reused. The preserved but unpublished batch 153 has not been queued by this request.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free-out75-actual1245-current-G5-Newton",
-      "script": "contact_H040_fixed75_actual1245_current_tangent_4f20805d.py",
+      "name": "contact-H080-fixed-free-out50-fine-pads-actual633-current-Newton",
+      "script": "contact_H080_fixed_free50_actual633_pad_runtime_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H040_fixed75_actual1245_current_tangent_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_free50_actual633_current_tangent_4f20805d.json",
         "--registration-sha256",
-        "35b28d200bbd3188386ad7cdaea54ca686f9da537b0210dae3068cf8c2d47793",
+        "d22e04e23c3dfb3852f7aa0ed21696d870400872b0519ba705fce155cc70b260",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--kernel-cache-mib",
         "14000",
+        "--tile-rings",
+        "4",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "contact-H040-soft-free270-2435-pressure-512-to-1024-source",
-      "script": "contact_H040_pressure_2435_source1024_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_pressure_2435_source1024_4f20805d.json",
-        "--plan-sha256",
-        "403ba582972e796b1ab821fd9c3a95ffdc017b7ca0254316d094c9d09bf96bd3",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000"
-      ]
-    },
-    {
-      "name": "D150-local45-zero-face-from-measured42p5-and-compare-outgoing45",
-      "script": "amplitude_D150_local45_zero_face_comparison_4f20805d.py",
+      "name": "fold-a90-h00218-two-measured-sections-and-conditional-third",
+      "script": "fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -56,36 +34,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_D150_local45_actual_face_and_coarse_comparison_4f20805d.json",
-        "--plan-sha",
-        "1732fcfe13a00f1d70fe3d1088e8cac4566a26bf0720f9b5face72449e7f7b30",
+        "--request",
+        "parameters/fold_a90_joint_h00218_adaptive_sections_4f20805d.json",
+        "--request-sha",
+        "86f1c3edc8f71fc5f2383ec961694c209414242b24382404f092863c13e884f1",
         "--minutes",
-        "270",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "H060-five-actual-half-fields-private-mapped-G3-correction",
-      "script": "amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.json",
-        "--plan-sha",
-        "8999457e8e5c62f48187006a9774a128ce33ed0f75ff6ed6afacaf724a5bbecf",
-        "--minutes",
-        "269",
-        "--max-steps",
-        "60",
-        "--resume",
-        "47391155818/1/H060-five-actual-half-fields-measured-joint-material-strided-resume/15893669335/c9ca06e36ad13bae6aa481ab172aede4f530195dd03c330dd47b675614362d00"
+        "270"
       ]
     }
   ]
