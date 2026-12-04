@@ -61,7 +61,7 @@ def new_enclosures(raw,ref,n):
 
 def members(folder,cfg):
     for pin in cfg['files']:
-        f=folder/pin['name']
+        f=folder/pin.get('as_name',pin['name'])
         with f.open('rb') as fd:
             if f.stat().st_size!=pin['bytes'] or hashlib.file_digest(fd,'sha256').hexdigest()!=pin['sha256']:
                 raise ValueError('The saved exact register or a hard rim changed')
@@ -120,8 +120,8 @@ def main():
     save()
     try:
         raw,ref,rims,Hport=members(args.parent,cfg);opt=cfg['operator'];ctx.prec=opt['precision']
-        previous=json.loads((args.parent/cfg['files'][3]['name']).read_bytes())
-        prior_meridians=json.loads((args.parent/cfg['files'][4]['name']).read_bytes())
+        previous=json.loads((args.parent/cfg['files'][3]['as_name']).read_bytes())
+        prior_meridians=json.loads((args.parent/cfg['files'][4]['as_name']).read_bytes())
         if len(previous['steps'])!=6 or not previous['directed']['physical_exclusions'].get('positive_unsigned') or prior_meridians['stages'][-1]['excluded_even_with_unrestricted_interior_mirror_turns']:
             raise ValueError('The actual starting curves or the complete-hard-rim decision changed')
         model0=model.Coordinates(raw,ref,opt,rims)
