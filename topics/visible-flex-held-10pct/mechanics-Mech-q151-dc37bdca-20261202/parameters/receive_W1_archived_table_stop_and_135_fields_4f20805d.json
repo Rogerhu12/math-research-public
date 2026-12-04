@@ -1,0 +1,30 @@
+{
+  "H135": {
+    "directory": "results/runs/47294168700/extension-1-H150-h040-105-and-h080-30-actual-positive-material-G5-odd-orbit",
+    "run_id": 47294168700,
+    "job_id": 144909606463,
+    "artifact": 15820663906,
+    "zip_sha256": "7e14e5f6fc109c41906af08f7a6ed752927cd403061616c0ee91783812821090",
+    "production_revision": "1f5a574c23230a802c989980e12a6e7db205b2f1",
+    "manifest_sha256": "084fe9073e3cae92177efeadd4abc78c1a252664cb19eac61d24098b23283e38",
+    "files": {
+      "angular_path_fields.csv": "40dcd00a9ff97a9bdf508f6ac18a081d961d380317b963a96816522d6b61bc8d",
+      "angular_path_summary.json": "d29535fa661f1ffe054f6538b7501f0e5b3be5918e3673c8d0df1cde3d029cc3",
+      "angular_source.json": "5d3419831b234017558f06135d50caf34096aa351ff2dedb5c5742689a8a514b"
+    }
+  },
+  "W1": {
+    "directory": "results/runs/47297257657/extension-1-H010-W1-actual-captured-native-grid-signed-2937-metric-and-correction",
+    "run_id": 47297257657,
+    "job_id": 144919864674,
+    "artifact": 15822761298,
+    "zip_sha256": "75ecd6f64b9e7893885bb2908e232d8fda1b370e8f037cd4685a5209c21f6308",
+    "production_revision": "ce6225737a4edf60757e8b1cafc98fe82987f46c",
+    "manifest_sha256": "e78e36915c181862fb3429ee8e2c8c768239b1cb4a1fc6e6ba1607a08e275a27",
+    "files": {
+      "W1_physical_failure.json": "7290b00ec5e03bd56213044059c7889e9e07e023813efe9e1c826b5b67a2bf11",
+      "native_material_environment.json": "3492d04bdde328cac49b3b9c5c1d790d6a119a4d1f0bdabc997b08968a696d80",
+      "incomplete.json": "9b5c01e11485fb26436670d4efafac5091ccb02ccc64273d9d09049d08a8976a"
+    }
+  }
+}

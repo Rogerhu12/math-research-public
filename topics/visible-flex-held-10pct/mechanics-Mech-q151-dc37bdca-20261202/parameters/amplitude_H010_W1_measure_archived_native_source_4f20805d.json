@@ -1,0 +1,25 @@
+{
+  "producer": "47289328048/1/H060-canonical-first5-full-fixed-phase-tangent-G3-G5/15820922454/7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b",
+  "producer_source": "38d7711485f948b7836353b7e193af361e4132a4",
+  "manifest_sha256": "a5c1b433fe4592e2e3218f29c038ec56ade454a41bcda71e2e5dd8528f5c47f9",
+  "capture_sha256": "27062ab84771b8a024ee26806551170700a9f2b9cbadeb859a3f921e20099c09",
+  "grid_sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+  "grid_bytes": 14557000,
+  "restoration_request": "parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_4f20805d.json",
+  "restoration_request_sha256": "0e14369f864971e8e11e0d6613a7a4c907b586bf375d7529d451627fd3b3a926",
+  "sources": {
+    "scripts/amplitude_H010_W1_restore_metric_and_correct_4f20805d.py": "6f9ef503fddb98bf90205416e1d009ae2f63b01a33fa467c453d00b0464986d6",
+    "scripts/amplitude_H010_W1_exact_native_environment_4f20805d.py": "94e2698fb60d7762f740673e2f60d5373163f410d74edaf48c3beafd10f0f665",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/capture_W1_original_native_material_grid_4f20805d.py": "e9b13484a23bc44cd681304879795a986cd7b7bf940c40f9ee2a23d5e2ebe1d4",
+    "scripts/amplitude_H010_W1_from_actual_native_grid_4f20805d.py": "4152b0dcf79a591df25577338c12f3f816b2f0ff6de5cf57bb421a498a102d0b",
+    "scripts/phase_density_extended_production_4f20805d.py": "322ab516d2c27ab33c25233853355c74a1dace5707cc281345676ed5bf51d729"
+  },
+  "failed_producer": "47297257657/1/H010-W1-actual-captured-native-grid-signed-2937-metric-and-correction/15822761298/75ecd6f64b9e7893885bb2908e232d8fda1b370e8f037cd4685a5209c21f6308",
+  "observed_stop": {
+    "run.json": "e78e36915c181862fb3429ee8e2c8c768239b1cb4a1fc6e6ba1607a08e275a27",
+    "output/W1_physical_failure.json": "7290b00ec5e03bd56213044059c7889e9e07e023813efe9e1c826b5b67a2bf11",
+    "output/native_material_environment.json": "3492d04bdde328cac49b3b9c5c1d790d6a119a4d1f0bdabc997b08968a696d80",
+    "output/incomplete.json": "9b5c01e11485fb26436670d4efafac5091ccb02ccc64273d9d09049d08a8976a"
+  }
+}

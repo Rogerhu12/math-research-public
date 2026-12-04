@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h040-h080-seven-actual-a0-midplane-peaks-256-to512",
+      "script": "amplitude_actual_unresolved_membrane_peaks_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H040_H080_actual_seven_midplane_peaks_4f20805d.json",
+        "--plan-sha",
+        "21863a4e916fb65fe5d4be854e382392198fbdd343914e921c53ed105380af45",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}

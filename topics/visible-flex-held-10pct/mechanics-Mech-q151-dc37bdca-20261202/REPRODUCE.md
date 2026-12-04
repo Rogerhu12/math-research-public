@@ -930,3 +930,7 @@ python scripts/receive_canonical_first5_complete_tangent_4f20805d.py --plan para
 ### 11.100 第87批，三种原握法的沿程极值与同厚末端续算
 
 力峰、跨面峰、最低二维幅均按每个握法自己的去返场列出。原始数组和载荷表内的x、d、角度及方向可逐态复核。[三种握法原始来源](parameters/contact_three_remaining_native_controls_4f20805d.json) · [32个实控制](results/contact_three_remaining_native_controls_4f20805d.csv)。0.2 mm零幅续算沿原参数60774e8f的G3迭代接续，复用已通过的两个G3末场。[原父及停止原因](results/H150_h020_actual_terminal_budget_received_4f20805d.json) · [恢复请求](parameters/extension_jobs_4f20805d_batch87.json)。
+
+### 11.101 第88批，实际握持源的相位虚功与正幅实场的角采样
+
+两种同步握法共享0.4 mm的壳源几何，0.8 mm固定指距、自由下端单列；每个原场按其受控行数及实际弹簧数恢复。第91次运行的135个正幅场由原偶角和新增奇角组成。第92次运行另保留W1四张材料原表和当代公式重算的停因。[三种握法的原场](results/contact_three_remaining_native_controls_4f20805d.json) · [两次实际回执](results/W1_archived_table_stop_and_135_source_fields_received_4f20805d.json) · [四项请求](parameters/extension_jobs_4f20805d_batch88.json)。

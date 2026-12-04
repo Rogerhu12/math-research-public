@@ -1,0 +1,31 @@
+{
+  "groups": [
+    {
+      "label": "H040_H080_original48_a0_seven_material_midplane_peaks",
+      "family": "path",
+      "angular_plan": "parameters/amplitude_H150_actual_h040_105_h080_30_source_angles_4f20805d.json",
+      "angular_plan_sha256": "331d9d214ea924f3a23fc2c81845c9cf9f94863335fc23835556e698225dee9f",
+      "angular_path": "results/runs/47294168700/extension-1-H150-h040-105-and-h080-30-actual-positive-material-G5-odd-orbit",
+      "angular_summary_sha256": "d29535fa661f1ffe054f6538b7501f0e5b3be5918e3673c8d0df1cde3d029cc3",
+      "angular_source_sha256": "5d3419831b234017558f06135d50caf34096aa351ff2dedb5c5742689a8a514b",
+      "measured_failing_fields": {
+        "H150_h040-a0-i03": "1e5054c0386b84f3aea96cef8f7a3c9b8c641471b96577ab4599c8e2d3178322",
+        "H150_h040-a0-i04": "d5cb07f7cb0821522d1a5e552dc861d937c7db7dbf0dc3a881a5eca8dcc59885",
+        "H150_h040-a0-i05": "cf5a2f1fc1ddfee4a6856604e308b7975c8c760c379fef2d96a6d4f5059b70b2",
+        "H150_h040-a0-i06": "f1b15d38a2860cb178a462bb8157e11a886062487919927d48f59ab23906c161",
+        "H150_h080-a0-i04": "7e8134102837bb6960931ecceb23ab27d6cc130dc0151dbc4fa60663f7b497bc",
+        "H150_h080-a0-i05": "4e8f6634cd8a267e6473a9afc94eb23ae38b73385c3a7f548e8a63a7e39b3842",
+        "H150_h080-a0-i06": "91ec280de3a024707c26a91c763c3be275d51c47c87264355d7ef25f7848beda"
+      }
+    }
+  ],
+  "operators": {
+    "scripts/amplitude_shared_odd_angle_membrane_sweep_4f20805d.py": "feb00b245ffd741e4c96360b2e6b1083b1339040037b0505e0ae6424cc7286a3",
+    "scripts/amplitude_selected_path_midplane_fields_4f20805d.py": "85efb52fcccc9a366500e0136fcbfdb0aa21ee10425042f631458d0c81d571de",
+    "scripts/fold_selected_wall_midplane_fields_4f20805d.py": "aefc914b1fa2e50de6888b05d73fa1e63cf17a993dc857b4f1a6605077b4086e",
+    "scripts/amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py": "3a9dc2c4978107ea499308c532b467820dfa57564b470a05c8750114a27bd56c",
+    "scripts/fold_actual_wall_midplane_angular_peaks_4f20805d.py": "a7858f04b50d043c176c071dc69f6a9e60b3b45825472e75ff6f2e993d028319",
+    "scripts/amplitude_fixed_path_angular_source_4f20805d.py": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "scripts/fold_actual_wall_angular_first_variation_4f20805d.py": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7"
+  }
+}

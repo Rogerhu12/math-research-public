@@ -559,14 +559,10 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 
 [实收和发布记录](notes/RUN_LOG_batches83_and84_before_batch85_4f20805d.md)。
 
-### 2026-12-04 16:02（Asia/Taipei） 第85批，四种握法的第二圈与实际末端延续
+### 第85至87批，手持次圈、实际材料网格及零幅末段
 
-第84批于07:58:47.916417 UTC一次普通推送至main，提交 1cd1f10fa7ea509de9a85142a35969d44d1f4ea5，启动[运行#90](https://github.com/Rogerhu12/math-research-public/actions/runs/47293587313)。0.2 mm四种握法都从自己的首圈返零场走完144个第二圈驻点，图按同一实际往返角次序画力、驱动矩、幅和材料RMS差。自由壳0.1 mm的五条末端连接从已保存状态继续；0.4 mm的105个和0.8 mm的30个实际中段场共用一次新增奇角积分。最近公开实际pull于07:58:36.571853 UTC，私库07:28:26.802120 UTC，两库根README仍为b9484a5及f91824a。[本批请求](parameters/extension_jobs_4f20805d_batch85.json)。
+[发布和实收记录](notes/RUN_LOG_batches85_to87_before_batch88_4f20805d.md)。
 
-### 2026-12-04 16:14（Asia/Taipei） 第86批，固定方位首点的切线谱与历史材料网格
+### 2026-12-04 16:41（Asia/Taipei） 第88批，三握法的材料相位余力与七个中面峰
 
-第85批于08:02:58.057647 UTC普通推送至main，提交 1f5a574c23230a802c989980e12a6e7db205b2f1，启动[运行#91](https://github.com/Rogerhu12/math-research-public/actions/runs/47294168700)。第89次运行收回0.6 mm壳首个5°实驻点的G3及G5两套3002维变形谱，同一归档保存了0.1 mm薄壳W1的原生材料网格。本批按已有2937维矩阵接续W1白化与平衡，另对四对实际L2和L3代表场读取经向能量及应变变化。公开实际pull于08:14:26 UTC，私库07:28:26.802120 UTC，两根README为b9484a5及f91824a。[首点回执](results/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.json) · [本批请求](parameters/extension_jobs_4f20805d_batch86.json)。
-
-### 2026-12-04 16:25（Asia/Taipei） 第87批，三种握法沿程极值与0.2毫米零幅末端
-
-第86批在08:24:21.033500 UTC推送至main，提交 ce6225737a4edf60757e8b1cafc98fe82987f46c，启动[运行#92](https://github.com/Rogerhu12/math-research-public/actions/runs/47297257657)。三个原生工况共435个场按各自145个控制还原，去、返方向及两指实际行程分别记录。公开仓08:24:08.008896 UTC、私库08:24:34.740203 UTC均已实际pull，两个根README无变。H150/.2五个原i23终点继续向同厚零幅控制推进。0°与30°已达G3驻定，45°从原第13步接续，60°与90°和所有实际G5末段仍待收。[原实停点](results/H150_h020_actual_terminal_budget_received_4f20805d.json) · [本批请求](parameters/extension_jobs_4f20805d_batch87.json)。
+第87批因并发更新执行pull --rebase后于08:28:11.020510 UTC普通推送，提交 0e35bda77828614ec54ac28b9c53a26d7ff9f359，启动[运行#93](https://github.com/Rogerhu12/math-research-public/actions/runs/47297817211)。三种握法的九个原场先按自己的姿态约束和指行程测F15及新增材料相位方向的完整余力，三处原力峰才作条件校正。第91次运行对0.4、0.8 mm的135个正幅状态完成独立角积分，七个中面峰需在相同状态再读峰。第92次薄壳W1已核四个真实材料数组，原公式重算字节未复现；本批沿归档物理网格及已存天然矩阵继续。最近公开、私库实际pull分别为08:27:58.342519和08:24:34.740203 UTC，两根README无变化。[实际回执](results/W1_archived_table_stop_and_135_source_fields_received_4f20805d.json) · [本批请求](parameters/extension_jobs_4f20805d_batch88.json)。

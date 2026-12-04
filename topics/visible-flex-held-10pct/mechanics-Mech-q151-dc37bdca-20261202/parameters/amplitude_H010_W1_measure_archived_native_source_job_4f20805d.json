@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-W1-original-native-material-tables-production-long-spectra",
+      "script": "amplitude_H010_W1_archived_native_table_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_W1_measure_archived_native_source_4f20805d.json",
+        "--plan-sha",
+        "0fa49955284e68cea491fab8810414778be551c3c99f6230ade14cc39a6772bc",
+        "--minutes",
+        "272",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}
