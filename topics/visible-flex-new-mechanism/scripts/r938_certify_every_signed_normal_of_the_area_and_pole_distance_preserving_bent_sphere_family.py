@@ -16,10 +16,10 @@ N=8
 R=D('.68')
 
 def hull(a,b):
-    return (a+b)/2+(b-a)*arb(0,1)/2
+    return a.union(b)
 
 def smooth(x):
-    return x**3*(10-15*x+6*x*x)
+    return x*x*x*(10-15*x+6*x*x)
 
 def cap_coef(per):
     A=[Z,Z]; c=[Z,Z]; d=[Z,Z]; I=[Z,Z,Z]
@@ -120,6 +120,7 @@ def main():
     S=4+2*poly(CC,O)
     _,_,m=params(O);A=poly(AA,O)
     TARGET=A*(4+A)+2*poly(II,O)+2*m
+    print('DIRECTED MOMENTS',AA,CC,DD,II,S,TARGET,params(O),flush=True)
     margin=2.;amin=2.;amax=0.
     n=cfg['turn_cells']
     for i in range(n):
