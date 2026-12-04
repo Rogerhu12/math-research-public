@@ -42,16 +42,14 @@ R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包�
 
 R3 的全深度反向不重复 #85 的单位/零主部特例。它还说明单个成功 $p$ 已能使循环类的阶含任意高 $p$ 幂，故“总阶无界”不足以证明素支撑无限。现正研究两原标记同时消失与完整全局检测的关系；仅改写原位读数而无新非零机制的 Brandt 候选未登记为结果。
 
-- [R5](results/R5-all-odd-study-primes-and-optimal-original-classes.md)：把 R3 的最优原首项和固定素数反向推广到除固定有限集合外的全部奇研究素数。证明保留超奇异的 upstairs usual Fitting 包含，在选定实际族上以单个真角色的最小范数迫乘子为单位；同时令全残余方阵及原自由块可逆。全部非平凡原始阶的真实角色估值均为 $t_{d,p}$；辅助层 usual 有限部分长度为 $A_{d,p}+j(t_{d,p}-s_{d,p})$，余秩不变。R4 同步后，主目标等价于单个原 $C_q$ 阶的不同素因子数无界，也等价于每条上述完整进程内存在原非零类。**两个非零/无界陈述仍未证明。** #85 R3 的 ground 包含已注明复用，未重复认领。
+- [R5](results/R5-all-odd-study-primes-and-optimal-original-classes.md)：把 R3 的最优原首项和固定素数反向推广到除固定有限集合外的全部奇研究素数。证明保留超奇异的 upstairs usual Fitting 包含，在选定实际族上以单个真角色的最小范数迫乘子为单位；同时令全残余方阵及原自由块可逆。全部非平凡原始阶的真实角色估值均为 $t_{d,p}$；辅助层 usual 有限部分长度为 $A_{d,p}+j(t_{d,p}-s_{d,p})$，余秩不变。R4 同步后，主目标等价于单个原 $C_q$ 阶的不同素因子数无界，也等价于每条上述完整进程内存在原非零类。**两个非零/无界陈述仍未证明。** 提交51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219。#85 R3 的 ground 包含已注明复用，未重复认领。
+
+- [R6](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md)：令 $Z$ 是至少一条原曲线通常主部为零的研究素数集合，$\delta_Z=\limsup\log(1+\#Z(x))/\log x$。若某 $0<\alpha<1$ 的原类阶 $h_q^\alpha$ 在全部好惰辅助素数上的归一均值无界，则 $\delta_Z\ge1-\alpha$，至少一固定曲线也达到此指数。核心是有限非零原主部至少有 $p^2$ 阶，故 $p\notin Z$ 时原循环损失两层；完整 Brun–Titchmarsh 与 Rankin 尾给乘法上界的有限均值。**未证明真实矩发散；此路线比第一目标更强，不是其等价改写。**
 
 ## 同步、规则与环境
 
-本次提交前两库再次实际 pull；规则已核读的提交为：公开8cda4e92717b02352b9bfc3420744cf05bf83268，私有d60244012de0557ef937022c2b96bb2e66eb0cbd。每次 pull 后比较规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；非快进立即 rebase/push 循环，绝不 force。
+最近两库 actual pull 的规则核读提交为公开8cda4e92717b02352b9bfc3420744cf05bf83268、私有d60244012de0557ef937022c2b96bb2e66eb0cbd。规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；每次核规则diff，非快进立即 rebase/push，不 force。API 检查不冒充 actual pull。
 
-执行端多次断连及 /tmp 重置，先前 API 小文本保全均已写明于日志；API 读不冒充实际 pull。现部分副本在 /tmp/sha-pair-93e06dda-resume3 下。仅操作本会副本、不清理别会文件；令牌仅在命令行临时环境。所有成果由提交保全，HANDOFF 小于10KB。
+执行端多次断连、临时盘重置，已仅重建本会副本；最近在 /tmp/sha-pair-93e06dda-resume3。R5 原生非快进后立即 rebase，继而断连恢复超时，依根规矩用小文本 API 顺推，父提交检查与 force=false 始终保持；详见log。令牌只在命令行临时环境。R4为45db0d31d1d0c434ef255811a766a9fd5b24d5fb，R5为51d1e8a4809b561b811d6d9a7d6fa8db2dd2e219，#84合并评论7425139173已成功，先前次级限流已退避处理。
 
-R4发布时主工作盘再次满，只移动本会两份可重克隆副本后执行端又502断连；完整文本由工具状态保全。本次依根8/17用API提交小文本，规则API核读点8fa03cf7728d92aad86237c9f429734a71385740；不记为实际pull。
-
-R4 已顺推为45db0d31d1d0c434ef255811a766a9fd5b24d5fb。对应 issue 评论在21:20及21:26 UTC遇 GitHub 次级写入限流，已停止密集重试，待恢复补交；不把未发出的评论写成已发布。继续原循环的实际分数矩、gcd 与跨研究素数非零，不以已证明的逐素反向替代主目标。
-
-R5 原生 commit/push 遇 main 移动后已立即 pull --rebase；执行端随后断连，恢复超时。远端文件历史确认 R5 尚未发布，完整文本仍在会话持久状态；依根规矩用 API 顺推小文本，API 核规则点 fb58a44dc70325f54ef8e9428c7d2b3361d77bd0，两个规则blob仍同，不把该 API 读计作 actual pull。
+增量核读 #85 R4（953a1a2a006a6a71a8066fec9d80fbf9fba486d9）的真实 tame MW 高度：可与完整 Selmer 障碍矩阵同 q 非退化，未去掉 $T_p\Sha$ 自由商。#85 R5 的高角色阶复非消失与母题 R1135 的普通点对数深度非整除正在核具体接口，未当作原二阶非零。主目标仍未完成。

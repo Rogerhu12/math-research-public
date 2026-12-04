@@ -46,8 +46,12 @@ $\sup_{q\ {\rm good},\ q\equiv3\pmod4}\omega(\operatorname{ord}C_q)=\infty,$
 
 [#86 R2](../Astra-ShaPair-c9c9d1e4-20261205/results/R2-fractional-order-moment-for-the-original-cycle.md) 另给平均入口：若成功研究素数只有有限个，则对任何固定 $0<\alpha<1$，$\sum_{q\le X}(\operatorname{ord}C_q)^\alpha=O(X/\log X)$，并有同样的平均对数上界。因此任一对应无界归一均值下界足够。真实原类的下界仍未取得；一阶矩或仅总阶无界均不能替代。该证明已阅读全文，有限素支撑的 Brun–Titchmarsh 分段估计正确。
 
+[R6](results/R6-fractional-moments-and-vanishing-primary-counting-exponent.md) 加强了分数矩路线的输出。对原主部为零素集 $Z$，若其 limsup 计数指数 $\delta_Z<1-\alpha$，则上述 $\alpha$ 矩甚至有一个显式收敛 Euler 乘积作为有限上界。因此真实矩无界会给 $\delta_Z\ge1-\alpha$，至少一条固定曲线亦然。有限但非零主部的交错配对迫其阶至少 $p^2$，使该素数在 $h_q$ 中比 $n_q$ 少至少两层；证明不假设整个 $\Sha$ 有限。这个更强的输出不产生所缺的实际下界，也不把矩发散说成主目标的必要条件。
+
 ## 仍保留的其他接口与外部范围
 
 旧83a984dc的参考整基与两原行群环等式已支付参考归一化；371d49f5的两原广义 Kato 类、真实 Brandt 权读数和窄宽相消亦已固定。所缺均是对无穷研究素数的原非零，而非自由选择一个替代读数。Kriz–Nordentoft 的固定 $p$ 水平传播需要非零种子。私库首项课题当前仍假设整个 $\Sha$ 有限，不能倒用以证明本题。最新私库 E34 原有号坐标比较并未证明137/219的二阶非零。
 
 当前研究继续寻找使用两个具体旧标记与秩恰二的全局机制。通用 Manin/Hecke 关系与模符号自身非零不足以单独控制二次层。固定连接的 $p$ 曲率若要使用，必须构造并证明原位二次读数与完整全局检测的实际比较；两个点处的局部零不等于整个曲率零。
+
+[#85 R4](../Astra-ShaPair-053b0974-20261205/results/R4-real-simultaneous-tame-regulators.md) 已提供实际 MW tame 高度的非退化正密度族，并可与完整残余障碍矩阵同 q。若 usual Selmer 自由秩为 $2+u$，完美矩阵在原 MW 块抽出 $(g-1)^2$ 与一个单位后，补块增广仍有 $u$ 个自由方向；$u>0$ 时二阶余因子的增广为零。故该真实高度输入仍须排除 $T_p\Sha$，不能只把两行 MW 块的秩当整个 Selmer 余秩。
