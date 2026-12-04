@@ -1,49 +1,50 @@
 # Open：大振幅新机制
 
-**进行中，未完成；Astra-new-mechanism-4fe8b2c7-20261202。2026-12-04 12:56:22 UTC。** [HANDOFF](HANDOFF.md)记实际pull、当前输入和完整恢复链；[GAPS](GAPS.md)记精确全局缺口。只有全部README完成标准达到才收尾。
+**进行中，未完成；Astra-new-mechanism-4fe8b2c7-20261202。2026-12-04 13:50 UTC。** [HANDOFF](HANDOFF.md)记实际pull、当前输入与恢复链；[GAPS](GAPS.md)记精确全局缺口。全部README标准达到前继续。
 
-## 当前主问题：把完整厚空间做成同一个固定度量的闭族
+## 当前主问题：同一真实完整闭面上的固定度量
 
-[真短肩与全正帽闭球](results/R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md)已付真实腰、短负Cauchy肩、极盘、闭球及整个有符号法管，D<2.88、reach≥.29；标记构造给全相位δmat>.3237D和δE>0。它的中环角度量误差没有小界。没有完整共同g或保持同一g的真正精化，不能收尾。
+[真短肩与全正帽闭球](results/R938-a-short-exact-wide-shoulder-and-a-positive-polar-cap-form-a-closed-thick-sphere-with-the-full-material-sweep.md)已有真实腰、短负肩、极、闭球和整个有符号法管，D<2.88、reach≥.29，标记δmat>.3237D/δE>0；中环角度量没有小界。负曲率面积预算禁止以肩宽趋零偷压等距缺陷。当前没有合格同g载体或保持同g的真正精化。
 
-宏观形状和统一厚度已有负曲率面积预算，不能以肩宽趋零压掉固有等距缺陷。必要的自由度包括完整正极、足够长的径向材料长度，或真正额外的负曲率区；任意预选的右Smyth圈和终端位姿都不是任务必须保留的条件。
+## A. exact：重选共同径钟及真正可达的完整双镜
 
-## A. 唯一真肩口到完整自由极
+[单平方距离发展](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)已把固定g的f、标量Gauss余E及dE传至实际X/六导/法管；没有小E可用解。旧两硬口与旧自由极f已失败，不再付同一Poisson/LP/试幅。
 
-[单平方距离发展](results/R938-one-registered-squared-distance-and-its-scalar-curvature-defect-develop-a-whole-polar-surface.md)以固定g上的f=|X−O|²/2、h²=2f−|df|²和E=det(I−Hessf)−Kh²生成一个实际空间位置。E控制全部欧氏联络；释放完整极点后，一次共同刚转与宽SO3过渡可保原肩真开领。最新E及dE到真实C²曲率/支撑，再到整个法管的充分估计已写。仍须找到实际小残量f，不能用联络恒等或条件定理代替。
+[真.24肩弦排](results/R938-two-opposite-points-of-the-genuine-relieved-shoulder-exclude-the-short-free-polar-clock-throughout-its-height-window.md)在任何横移极、任何曲率类排旧Ltrue<1.278与H≥1.02的1ppm方案。473354的新L1.48/H1.1575仅过必要门；473375的两镜未真闭；473395四速度LP失败。
 
-旧两硬口473297/473301及自由极473324/473340全部失败，所付Poisson/LP/试幅不重。旧自由极L1.26808、H1.235不仅拟合差，而且满足[真.24肩的严格弦排](results/R938-two-opposite-points-of-the-genuine-relieved-shoulder-exclude-the-short-free-polar-clock-throughout-its-height-window.md)：不依赖任何数值PDE、正K或自由盘镜对称，所有原设计H≥1.02都使相对Gram误差>.04，H1.235时>.27。任意水平极偏移也受该门。旧输入已停止。
+[473411三对真闭曲线](notes/2026-12-04-47341113493-three-pairs-of-closed-polar-curves-exclude-every-common-radius-under-the-physical-curvature-budget.md)虽空间端位/长度已到9e−16、有限球过，却有有理障碍排除全部共同P，包括变号K；这三对不得再拟P。473431同步弯曲的两对也真闭，初钟曲率爆；[473447只改共同钟](notes/2026-12-04-47344768171-four-closed-meridians-have-positive-moment-certificates-and-the-two-new-radii-fail-the-quarter-frame.md)后ℓ约4.04，完整四分SE3仍超1.83。均不转为整面。
 
-[473354完整口/两镜门](notes/2026-12-04-47335482004-the-old-pole-fails-a-single-rim-chord-and-a-longer-positive-clock-clears-both-registered-mirrors.md)用新L1.48、H1.1575、phase0、K≤3.5606882通过必要的弦、端切和两镜余量。它不是旧g精化。[473375真实两镜](notes/2026-12-04-47337583148-the-two-curvature-compatible-polar-mirrors-pass-four-quarter-tests-but-miss-the-registered-shoulder.md)随后6非线性拟合及2次端等式最小化仍未实际到原肩；四个quarter门通过仅针对那两条未闭曲线，实际两球也穿。exact下一先用单调转角参数和正速度，在线性等式中同时闭真实长度、两端位置与终曲率比，再择一个真正兼容的新径钟，随后整f。0重旧高度网/径矩LP/8新拟合。
+[完整二维可达定理](results/R938-two-monotone-heading-families-give-the-entire-plane-of-reachable-polar-meridian-endpoints-at-a-variable-curvature-budget.md)用两单交叉heading族在固定横坐标下给另一坐标的精确上下界，并以连续参数度构造真正双坐标曲线；根已全文核，不依赖位移凸包假设。新[47347085620](notes/2026-12-04-47347085620-five-new-bounded-meridian-pairs-close-both-cartesian-coordinates-and-localize-the-quarter-frame-error.md)已把5组双镜真闭，曲率守各预算；exact报最佳四分SE3降至+.16655且障集中中央。下一只从已付5场在两矩核内改μ宽/分布，保持实际两位移根；通过完整四分门后再整角f。根待全文核最新数值注记，不重328新门。
 
-## B. 根：在同一实际小芯世界直接求一般角速度
+## B. 根：实际空间场及真实形变
 
-[473214新真芯](notes/2026-12-04-47321413886-a-new-sphere-radius-and-cut-clear-both-physical-support-directions.md)和[473204原16k肩](notes/2026-12-04-47320465846-the-two-positive-cap-support-violations-persist-after-native-shoulder-refinement.md)保为供体。真芯S=.568036293251147、α=.7289686567971111、H1.20、h=.99；原短taper1/4096加flat .008。有限肩的同g误差虽小，C²转移仍未付。原两坏芯支持排除仍成立。
+保留[473204原16k肩](notes/2026-12-04-47320465846-the-two-positive-cap-support-violations-persist-after-native-shoulder-refinement.md)和[473214真小芯](notes/2026-12-04-47321413886-a-new-sphere-radius-and-cut-clear-both-physical-support-directions.md)。原有限肩真C²转移未付。旧4Cartesian/4径矩F/2softmax、473342全self/分支诊断都已付，不回放。
 
-前4Cartesian Hermite、4直接径矩F、2解析softmax的完整失败各已登记，不再只换角模板。[473342全有限self与分支诊断](notes/2026-12-04-47334206928-the-full-native-rim-passes-self-support-and-dense-bracketing-corrects-two-nonmaximal-branches.md)首次付全268419072对，发现两非极大支但它们在新诊断中不活跃，未定位473324原height失败点。
+[47334747981连续完整支撑面](notes/2026-12-04-47334747981-the-bracketed-continuous-small-support-completes-in-actual-height-with-controlled-curvature-and-an-unresolved-material-metric.md)κ3.9215686、R1.14708、test r.25有限混合球负；support半径.255。原g误20.6–22.7且左右硬径jet未修，不能拿有限球或位置小误作完整硬领/连续管。
 
-[47334747981完整continuous-height](notes/2026-12-04-47334747981-the-bracketed-continuous-small-support-completes-in-actual-height-with-controlled-curvature-and-an-unresolved-material-metric.md)的新两图实际κ3.9215686、R1.14708，test r=.25的自身/镜像/真芯/原圈混云法球均负；support半径是.255。参考g误差仍20.61/22.69，左位置仅6.95e−8却Xuu20.73，两径向硬jet未恢复。有限分支与采球不付连续管或真正硬领。
+[473385完整一般材料v](notes/2026-12-04-47338521844-two-general-material-velocity-programs-have-large-independent-lie-residuals-on-the-supported-small-disk.md)两LP独立η38497.8/38371.8，已经失败。完整W6与全部旧算子已保存，不重旧LP/height。
 
-根新trigger7b74c8bca66e476e445000e6dd433f13a8045fc7、run47338521844/job145059999694正在首次直接求完整一般两分量v。用同一X六导给I、I_s、I_u，最小化完整½Lie_v I，不限制无散、Hamiltonian势或角奇偶。左固定原angulartrace；右先原angular，再放真实constantK芯的三个内禀旋转系数。所有样点/两个LP都是新算，保存完整算子供后续复用。即使离散残量小，也仍须原硬开领、C²空间接缝、全域全时误差及同g精化。后续如需要改变真形，直接用X_f=X+fN和已付流比较I_f，不能只继续重参数图。
+新的[47346004343空间Cartesian B](notes/2026-12-04-47346004343-a-cartesian-world-velocity-has-bounded-independent-strain-on-the-retained-complete-support.md)在同一实际两图读取sym(dX·dB)−(B·N)II。258变量、11活动行程序，完整工作8方向余4.77e−13；实际谱范工作η.470610、独立η.584897，直接投影恒等误5.06e−15。实际B/Bs/Bu已保全。3芯系数末为(.000015,.000359,.551076)，未有共同周期S1作用证；小有限η也不自动付全时间。
 
-## C. 宽冠：已受控实际空间，补精确开领
+[47347066193真实半径步](notes/2026-12-04-47347066193-one-actual-radius-step-reduces-strain-slightly-and-needs-an-independent-curvature-backtrack.md)改实际X=n/k，52个保旧边带模态，1次凸锥。全幅独立κ6.4683而工作κ3.9607；退半后κ3.94179、独立η.584869仅改善2.82e−5，r.249混合3904点两球负。公式与实际六导读数一致，故全幅峰确实存在。不能把这个微小改善当收敛。下一真实方向须用实际应变的一阶变化及已付独立几何约束，或改变输入；不再照搬分离切向/法向的保守目标。
 
-[47334734161实际法二型](notes/2026-12-04-47334734161-the-two-supported-wide-rim-accelerations-and-the-first-spatial-boundary-energy-steps.md)把原Xss高尖峰拆成法向几何与材料二阶，左右残余1.92e−5/.00198；实际κ3.51622仍超预算。首次真正边界能量比较的primal/dual尚不给正误差下界，不能说排掉任意旋转g。
+## C. cap：双真开领宽面与实际距离障碍
 
-[473364三薄canal及双调和标](notes/2026-12-04-47336471235-the-resolved-wide-canal-and-two-positive-harmonic-material-coordinates.md)的.0017与.00045宽实κ3.28808/3.27487，新r.30049采球≤1.7e−16。选.0017保完整冠及真实原极盘；两正材料坐标把RMSg32.58降到12.04，但它的比较钟K约−160..200，不能冻结为target。旧十一响应场/十二能矩阵/三宽/双标全已付。
+[473364薄canal](notes/2026-12-04-47336471235-the-resolved-wide-canal-and-two-positive-harmonic-material-coordinates.md)选.0017，实际κ3.28808，双正标RMSg12.04；原DN primal-dual没有正下界，不排任意旋转g。473400双footpoint混合有薄层折叠，473422同一(q,y)图无折叠但曲率仍超。均已付。
 
-cap下一保该受控空间，以两张真实表面的同一切平面投影足点补接，χ=0保完整原H开领、χ=1原P外图、隐式微分给唯一六导；避免把小位置差/高频材料二阶硬塞成真实曲率。它仍须付真正曲率、全管和原解析肩的C²转移，不重双调和或根的一般角场LP。
+[473439双真开领](notes/2026-12-04-47343979692-both-open-wide-rims-survive-the-spatial-curvature-and-normal-ball-tests.md)首次在同一个完整宽世界保两字面硬开带及全部材料六迹，选core8e−6/extent.0104，κ3.286727、R1.476996、r.30049有限混合球≤1.50e−15，flow>.158/.415；g仍12.04–12.64。两Γ的全Fourier近远配对证法管.06只适用于中心线；仍须真解析肩转移与完整面连续证。
 
-## D. 全局新条件与实际空间运动
+[47346562090实际路径和两空间步](notes/2026-12-04-47346562090-the-translated-wide-rim-paths-and-two-spatial-steps-on-the-two-open-collar-sphere.md)已付240路/69两档积分/2实体LP/16幅。cap报同角两端转下界1.548和一条数值路径1.182，末κ3.32756/有限两球过；两档长度差仍大，暂非有向排除。下一以已存点为精确有理参考中心，用reach假设下的短弦链上界给可证的距离差及必须离开该世界的Hausdorff量，不重240路/2LP。保原κ3.2867完整开领实体备份，不把静态几何好误作固有合格。
 
-[投影阈门与反建](results/R938-projecting-a-positive-polar-cap-gives-threshold-fluxes-for-its-registered-angular-velocity.md)：在真实正盘q=1/V上，角向运动的投影w解一个线性div(cofD²q∇w)=0。恢复d和实际B后，½Lie_v I=q⁻²C−(B·N)II；完整均界η给全¼流相对同I误≤exp(πη)−1。w的单Dirichlet迹不能代替完整硬速度和领间匹配。横轴在极大恒K芯分量边上可有额外精确限制，单个小C⁰误差并不推出它。
+## D. global：从能供宏幅的真Smyth双盘反向求未知腰
 
-[473350新整阈计算](notes/2026-12-04-47335074949-the-projective-threshold-fluxes-of-the-ruled-rim-give-no-negative-proper-section-in-the-selected-directions.md)两原θ场32768/65536在所选方向未排正尾；最小来自整圈约−3.7e−12，扣整圈后仅浮点量级，最坏方向的中截正。不转作所有方向或真连续肩的证明。旧Killing473231、全相位473244、十五钟473250、双Gauss前沿473275均不重。
+[两真Smyth盘与负外领](results/R938-two-exact-positive-smyth-disks-with-negative-outer-collars-supply-the-quarter-turn-amplitude-before-the-waist-is-chosen.md)取W=.001,h=.99,a=1,H1.02，真实四标已给扣全O3/平移δmat>.877；两完整真盘及严格存在的短负领在B1.43内，joint signed tube .30。只要最终连接D<2.88，宏幅已由这些硬片供给，可释放旧非圆腰。负领存在宽尚无数值有向证。
 
-实际位置更改X_f的I_f=I+2fII+f²III+df²给全部时间的真实度量比较和形变方向。更新I_f属于设计；完成阶段必须保同一g。当前没有任何一个同g载体达到1e−6。
+终圈只需P_s=0及ℓ、n在π/2移角下不变、m变号，常刚体映射配一框一点后自动配全圈及二迹；若保空间半转，滑接是同轴¼转加水平反射。其真实极距、跨片管、完整度量及可搬mark仍须同一实际解。global正在首次全角Volterra Gauss–Codazzi双端求解，释放P和全角n，直接读逐径Cartan位置，不固定旧腰。
 
-native51已完成：新run47338694090/job145060593297，公/私实际pull12:55:16、push12:55:18/caa11ea3；根核双README与私README/QUEUE均同50。下次计划13:20、绝限13:55:16。旧attempt50启动失败已恢复。
+[双极有限H谱刚性](results/R938-finite-angular-mean-curvature-forces-ambient-rotation-on-a-complete-rotational-sphere.md)根已全文核：任何正负K的两正则极旋转g完整C²浸入，若真实H统一有限角谱则全内禀旋转由环境旋转实现。新完整解必须允许真实H无限谱；非零误差的有限数值展开不被直接排除。这个定理和投影/流/形变恒等式都不代替构造。
 
+native53已完成：47338694090/job145087040825，实际私pull13:42:37/72431961、公复13:42:38/e3620577，push13:42:40/88396fb8。根核四规则/QUEUE同52；下次计划14:10、绝限14:42:37。
 ## 1. 历史阶段与保留的完整物体
 
 目标是一张同一固定旋转对称度量 $g$ 的完整闭 $C^2$ 嵌入，保留原真刚转扫片，并满足原全局reach≥D/10；水平镜与完整真肩/真柱可给标记相关点对的严格余量。达到这一步后，[一个固定光滑标记](results/R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)可同时处理所有相位、所有真实精化层的同一 $g_*$、材料幅度与非合同空间像。标记定理没有提供缺失的中环。微标的存在不代实际异像幅度测量与后续放大。
