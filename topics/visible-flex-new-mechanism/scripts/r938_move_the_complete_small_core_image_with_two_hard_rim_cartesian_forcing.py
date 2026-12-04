@@ -175,7 +175,10 @@ def main():
             row.update(after=merit,selected_amount=amount,working=reads,
                 state=archive(out,'whole-poisson-control-step-'+str(step),control=z))
             rejected=rejected+1 if amount==0 else 0;save()
-            if rejected>=cfg['force_rejection_limit']:break
+            # With unchanged z, layouts, source columns and trust box the next LP is identical.
+            # Preserve the paid rejection and leave this source space immediately.
+            if amount==0:
+                row['stopped_unchanged_direction_space']=True;save();break
         doc['final_control']=archive(out,'whole-poisson-final-control',control=z)
         doc['final']=final_report(field,z,cfg,out);doc['final_working']=[L.assess(z)[1] for L in work]
         if not np.array_equal(g.jcontrol,state['inverse_lapse_control']) or not np.array_equal(g.qcontrol,state['clock_control']):
