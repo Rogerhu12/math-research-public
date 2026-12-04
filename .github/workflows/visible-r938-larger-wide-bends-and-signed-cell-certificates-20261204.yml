@@ -110,7 +110,8 @@ jobs:
               r.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
               r.update({k:d[k] for k in ('status','error','traceback','inner_ns','previous_linear_programs','previous_fractions','new_linear_programs','old_local_amplitudes','previous_boundary_enclosures','source','initial_replay','initial','selected_domain','selected','scope','work_and_guard','initial_domain','chosen','trials','held') if k in d})
           (out/'receipt.json').write_text(json.dumps(r,allow_nan=False)+'\n')
-          for k in ('initial','initial_replay','source','trials','held'):
+          for j,trial in enumerate(r.get('trials',[])):print('SIGNED_CELL_TRIAL '+str(j)+' '+json.dumps(trial,allow_nan=False),flush=True)
+          for k in ('initial','initial_replay','source','held'):
               if k in r:print('SIGNED_CELL_'+k.upper()+' '+json.dumps(r[k],allow_nan=False),flush=True)
           print('SIGNED_CELL_RESULT '+json.dumps({k:v for k,v in r.items() if k not in ('initial','initial_replay','source','trials','held')},allow_nan=False),flush=True)
           sys.exit(code)
