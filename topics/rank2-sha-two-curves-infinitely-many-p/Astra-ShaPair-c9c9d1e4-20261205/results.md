@@ -49,3 +49,5 @@
 - [R24](results/R24-infinitely-many-moving-study-primes-with-nonzero-stabilizer-projected-coefficient.md)（已证明，中间结果）：无穷合法split研究p具有真实混合辅助Q，使原完整二阶系数向量的Γψ投影非零；定量≫X/log^(3/2)X个Q可配p>log⁴X。固定二变量素数族、整数trace阶及坏集计数给无条件证明。仍未证模span{1,uψ}非零或原指定总配对非零。
 
 - [R25](results/R25-no-small-height-for-the-original-robert-orbit-products.md)（已证明，中间结果）：两条原曲线的first-division Robert整数乘积，对任何允许lifts均有h≫p^(7/2−4/φ(p−1))/log^10p；两曲线乘法组合的高度至少是两项高度最大值。完整统一Hecke值下界与实际twist双范数证明排除原raw产品的小高度路线，不提供局部深度上界。
+
+- [R26](results/R26-the-original-tame-second-residue-on-both-auxiliary-torsion-directions-of-the-fixed-robert-unit.md)（已证明，中间结果）：原219首留数恰等价于旧固定Robert正规导数在辅助Q两方向torsion上的完整二次角log加权和；精确CRT、Euler、Ω单位及−δ/8常数均证明。其无限非零仍缺。

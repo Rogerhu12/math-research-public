@@ -59,3 +59,5 @@
 2026-12-05（Asia/Taipei）｜登记R24：变量研究p上真实Γψ投影非零。root独立展开投影cocycle、Gaussian两轴及Iwaniec Thm1(ii)原文，核P=1+1752((137x+4)²+(137y)²)、D=Δ非零和四个坏集。order counting给p>log⁴X且p∥Q−1、generic、split，原混合符号保持。没有把可见系数向量非零换成完整配对非零，也未偷偷加固定p spin分布。R23已推98f04374。
 
 2026-12-05（Asia/Taipei；核查2026-12-04 23:48:17 UTC）｜登记R25：root全文读#85 R8后证明原Robert products所有整数lifts的统一大高度；Gaussian格点字符和、3+4cos+cos2及有限Hecke功能方程全付，global独立审过。两固定曲线的真实quadratic twist双范数同时排除乘法小高度取消。只限制原raw产品，不误扩大到任意p⁴次幂修改，更不推actual坏Sha。R24已推4c08bbaa，终端仍502。
+
+2026-12-05（Asia/Taipei）｜登记R26：旧R219的同一正规导数在辅助Q两方向torsion上的原二阶测试。root重算primary CRT与Ω/M、旧marking的δ两重原像、偶投影−δ/4及二阶−δ/8；完整p积分性和primitive denominator单位由固定曲线直接核。附H的dlog唯一性完整pushforward证明，明确Finis塔范围不适用最低tame位数。R25已推27984cb2；继续真实Frobenius与加权总和。
