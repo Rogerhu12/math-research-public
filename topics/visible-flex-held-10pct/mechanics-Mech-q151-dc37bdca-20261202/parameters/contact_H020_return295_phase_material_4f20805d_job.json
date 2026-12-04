@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-free-return295-own-fine-pad-K16-plus12",
+  "script": "contact_H020_return295_phase_material_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_return295_phase_material_4f20805d.json",
+    "--plan-sha256",
+    "13009f46c572924734bd432c58b2669befff15523219b83b7cd01a4012204337",
+    "--grid-dir",
+    "{grid}",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "7500",
+    "--tile-rings",
+    "4"
+  ]
+}
