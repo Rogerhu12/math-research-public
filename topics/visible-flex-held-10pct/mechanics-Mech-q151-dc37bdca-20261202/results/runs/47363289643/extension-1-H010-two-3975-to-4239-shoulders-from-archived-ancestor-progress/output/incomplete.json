@@ -1,0 +1,5 @@
+{
+  "exception": "ValueError",
+  "reason": "No new source knot close enough to the requested physical band",
+  "status": "failure"
+}

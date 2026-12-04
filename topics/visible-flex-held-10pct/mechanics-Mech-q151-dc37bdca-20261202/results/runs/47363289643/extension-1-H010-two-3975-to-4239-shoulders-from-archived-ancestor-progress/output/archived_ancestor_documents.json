@@ -1,0 +1,40 @@
+{
+  "fields": {
+    "points/H150_h010-a90-i00/progress.json": {
+      "bytes": 12924,
+      "original_contract": "e71b6272b3c0d4a54fe5a03bd497535e3e571836cd4a4b0e153fb713b325a7cb",
+      "original_field": {
+        "iteration": 50,
+        "member": "points/H150_h010-a90-i00/states/a07abb2a78c00abc35cc6ead34de798d371cb65f0646f00c83ca6d2c2996367c.npz",
+        "npz_sha256": "d518d0930eb797c5786c877ad97f56b9f8dbcd517bc21bb1a9467992163543e8",
+        "x_sha256": "a07abb2a78c00abc35cc6ead34de798d371cb65f0646f00c83ca6d2c2996367c"
+      },
+      "sha256": "4d3cdf023cf6a866dc7b8299cbb95b29cf62e690562832f4f1fa07119d33c2d1"
+    },
+    "points/H150_h010-zero90/progress.json": {
+      "bytes": 8643,
+      "original_contract": "455fb1d29987d2d3fb10bff8e0bd03b811a541a6f08a55c6335985f958a852cb",
+      "original_field": {
+        "iteration": 27,
+        "member": "points/H150_h010-zero90/states/7e0f155440a30ee688fcb1cafb6681f75687e1fdabb76695e30aff6e33517c6e.npz",
+        "npz_sha256": "78521312617f01ee4e332d00ddc4e4efb20053683d2bb1baa6e37cff3ed0dff2",
+        "x_sha256": "7e0f155440a30ee688fcb1cafb6681f75687e1fdabb76695e30aff6e33517c6e"
+      },
+      "sha256": "11e68b072869abcd26eab9ec55e3f0425908576fb4a7498023b17d548897404f"
+    }
+  },
+  "numerical_parent_recomputed": false,
+  "physical_plan": [
+    "parameters/amplitude_H010_two_actual_distal_shoulder_equilibria_4f20805d.json",
+    "6b9532dd62fe3c7b98d5f5f63c3e854111cca9427e60634d761e70139df4f9d6"
+  ],
+  "source": {
+    "manifest_sha256": "66be6d9e8b9bb9bb5ff5dafa73f3221f5ec0a46e52586e7ad6b6b39271378cea",
+    "members": {
+      "points/H150_h010-a90-i00/progress.json": "4d3cdf023cf6a866dc7b8299cbb95b29cf62e690562832f4f1fa07119d33c2d1",
+      "points/H150_h010-zero90/progress.json": "11e68b072869abcd26eab9ec55e3f0425908576fb4a7498023b17d548897404f"
+    },
+    "producer": "47274920796/1/H150-actual-original48-three-anchors-source-L2-to-L3/15816000151/abf5279a50bc38f30d05bee2b177489a72498abdff086d3463758b30ce92f3fa",
+    "source_commit": "5c4bf7bb5fa6b6139f602871a857d3fde86922b0"
+  }
+}
