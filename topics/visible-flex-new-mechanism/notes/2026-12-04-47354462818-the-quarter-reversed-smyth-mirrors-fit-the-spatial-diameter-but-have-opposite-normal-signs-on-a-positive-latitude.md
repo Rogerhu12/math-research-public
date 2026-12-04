@@ -1,0 +1,25 @@
+# Quarter-reversed mirror curves and their three complete surface extensions
+
+Run [47354462818](https://github.com/Rogerhu12/math-research-public/actions/runs/47354462818), job [145115184899](https://github.com/Rogerhu12/math-research-public/actions/runs/47354462818/job/145115184899), restored the fine two-disk donor and the final radial coefficients of [47351656591](../notes/2026-12-04-47351656591-the-quarter-swapped-smyth-star-joins-the-two-hard-rims-but-its-geodesic-latitudes-develop-caustics.md). It performed two new nonlinear fits of one physical meridian. Quarter rotation and horizontal reflection determine the second meridian in reverse arclength. Both spatial endpoints are built into the actual radial curve. The two held lengths were $2.00437952$ and $2.00437969$.
+
+## Common radius and spatial budgets
+
+A symmetric scalar $b(s)$ was used to set $-P''=b(s)n(s)n(L-s)$, where $n$ is the signed meridional normal curvature. The two mirror circumferential curvatures then equal $b(s)n(L-s)/P$ and $b(s)n(s)/P$. One half-length moment sets $P'(L/2)=0$. This representation remains finite through a zero of either mirror curvature. The two fine endpoint radii are $0.99975898$ and the waist radius is $1.31834036$. The recomputed waist derivative before symmetry projection had magnitude below $8\times10^{-16}$ on both held grids.
+
+The geometry and the clock fail different checks. On 1025 meridian stations the two registered curves and their hard pieces produced a largest sampled moving-pair distance of $2.68578$ and inward-center diameter plus $0.58$ of $2.69705$. The measured meridional curvature was $4.81316$, penetration at radius $0.29$ was $0.01212$, and one corresponding-pair chord exceeded the adopted short-chord test by $0.0008871$. The quarter-endpoint turning charge had a margin of $0.16992$. These are finite observations. The common-radius normalization integral was $-3.83560$ and its multiplier $-0.23656$. At a positive-$K$ station ($K$ approximately $4.20411$) the two mirror normal curvatures have opposite signs. A definite shape operator on a connected positive-curvature latitude must have the same normal sign at the two mirrors. The mirrorwise Gauss residual of $8.9\times 10^{-16}$ consequently gives no admissible common isometric design. This candidate was retired from fixed-clock refinement.
+
+## Whole objects
+
+Three whole physical positions used the same curves, polar disks and radius function. A spatial longitude change and two strictly increasing meridional clock interpolants registered their material coordinates. The finest grid returned a minimum coordinate Jacobian of $0.23373$. A cutoff protected both end jet traces. Their measured largest error in the 4096-angle native boundary check was $0.002236$ in the twice-meridional derivative, as in the restored radial seed.
+
+| Extension | Fine Gram error | Four-mirror Gram error | Physical curvature, two grids | Sampled diameter lower bound | Inward-center diameter plus 0.58 | Two ordered penetrations |
+|---|---:|---:|---:|---:|---:|---:|
+| Mirror positions with the original transverse acceleration | 2.81727 | .02559 | 13.3155, 13.3155 | 2.70530 | 2.73157 | .12439, .12833 |
+| Full transverse correction, first angular envelope | 21.22633 | .02559 | 449.62, 346.02 | 2.83783 | 2.94490 | .13211, .18005 |
+| Full transverse correction, narrower angular envelope | 3.75506 | .02559 | 200.84, 199.73 | 2.77833 | 2.82966 | .12440, .12509 |
+
+Each cloud contained 7254 labels and 52,613,262 ordered distinct-label pairs. The 392 pairs at separation $10^{-5}$ or less were reported separately. The large errors on the two transverse corrections are already present in each individual complete physical graph. Fine-grid relative speed corrections in those two geodesic integrations reached $2.46$ and $1.04$, respectively. Their event positions are unreliable at this resolution. On the position-only graph, with maximum speed correction $0.00217$, eight of 112 rays reached the lower rim, 34 returned to the upper rim, and 70 stopped at a detected Jacobi zero. At $s=0.53958$ all labels were still live and $J$ ranged from $.58289$ to $3.94113$. A common radial scale and the global normal tube remain unconstructed.
+
+## Reproducibility
+
+The two fits used 19 and 15 solver function evaluations, with 16 and 12 numerical Jacobian evaluations. The source entry blob was `792824281cf51b5862e553a2a209078f268d39be`, trigger `913f1d5d2b8445708657925171f5afad3a77d923`, and configuration SHA-256 `5e425769ed5551172d6d93a87fb18e5cab021e6ff2df933f90828519a648e92a`. New scientific wall time was 19.311316185 seconds and outer wall time 19.866550372 seconds. Artifact `15852831443` has 3,683,588 bytes and SHA-256 `b77be8333e337e859640604875658a4b52796f438e8b8ba2b928097709476345`. The 22,649-byte summary has SHA-256 `f14f5788eeec5a041d1c6c9e0badf2aea7a576de0a5345e01370f93f2683937a`. The artifact preserves the common clock, two mirror shapes, three whole position definitions and fine-grid ray histories. The earlier donor integrations and both earlier free-star fits were read from storage.
