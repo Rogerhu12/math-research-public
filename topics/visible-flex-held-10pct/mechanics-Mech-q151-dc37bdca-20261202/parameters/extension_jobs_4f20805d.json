@@ -1,10 +1,54 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 145: at the unchanged positive thickness h=0.005 mm, solve the measured reaction minimum and two actual flanks in the original 64-ring M9 plus 24 material space. Preserve the completed right field and its genuine source observations, use the actual unfinished left field, and qualify G3 and G5 independently. Local positive samples do not establish a critical thickness or a barrier.",
+  "purpose": "Extension 146: continue the measured H150 0.2 mm compliant return-295 field and H150 0.4 mm compliant outgoing-270 pressure field from their original states and exact saved shell gradients. Independently compare two actual D150 increments, 40 to 42.5 to 45 degrees, against the original 5-degree event at the same control.",
   "jobs": [
     {
-      "name": "fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks",
-      "script": "fold_a90_joint_h005_positive_force_minimum_4f20805d.py",
+      "name": "contact-H020-soft-return295-actual-839-G5-budget-and-two-fingers",
+      "script": "contact_H020_return295_actual_G5_checkpoint_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_return295_actual_839_G5_budget_4f20805d.json",
+        "--registration-sha256",
+        "fdd68ce305898b144daff5431b6739340cc486d1249db134eee1f74af9e93a01",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-free270-2435-joined-actual-pressure-G5-newton",
+      "script": "contact_H040_M16_pressure_budget_newton_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_M16_pressure_actual2435_budget_4f20805d.json",
+        "--registration-sha256",
+        "d3678f8909d1dc2e717197332766b3dd7390fca1e7babbc660d1641667d7284d",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "D150-two-local-phase-increments-from-actual40-to42p5-and45",
+      "script": "amplitude_D150_local_two_step_phase_history_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -12,12 +56,14 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_joint_h005_positive_force_minimum_4f20805d.json",
-        "--request-sha",
-        "0248df63f73751315b8d83cc1303f8b3fb7576ad0ee25ca06481b0ed3a498d43",
+        "--plan",
+        "parameters/amplitude_D150_local_outgoing40_42p5_45_4f20805d.json",
+        "--plan-sha",
+        "ef13e0dc3b0c3380307ed5bf3be8d290adf57a19ec01019effb3c7d9eb1106d1",
         "--minutes",
-        "270"
+        "270",
+        "--max-steps",
+        "65"
       ]
     }
   ]

@@ -1,0 +1,20 @@
+{
+  "name": "D150-two-local-phase-increments-from-actual40-to42p5-and45",
+  "script": "amplitude_D150_local_two_step_phase_history_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_D150_local_outgoing40_42p5_45_4f20805d.json",
+    "--plan-sha",
+    "ef13e0dc3b0c3380307ed5bf3be8d290adf57a19ec01019effb3c7d9eb1106d1",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65"
+  ]
+}
