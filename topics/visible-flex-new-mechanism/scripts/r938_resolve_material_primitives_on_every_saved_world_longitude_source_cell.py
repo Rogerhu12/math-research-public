@@ -25,6 +25,8 @@ def plain(v):
 def world_values(frame,y,theta,co):
     geom,raw=frame.station(float(y),np.asarray(theta),co)
     P,tau=geom;t=co[1];Z,Ztheta,j,phase,flow,U=raw
+    # station uses periodic primitives; restore the integer lift of the material angle.
+    U=U+np.floor(np.asarray(theta)/TAU)*TAU
     if np.min(j)<=0 or np.max(abs(Z))>=1:raise ValueError('The frozen angular field lost its chart')
     b=np.sqrt(1-Z*Z);a=np.stack((-np.sin(theta),np.cos(theta),np.zeros_like(theta)),axis=-1)
     N=np.stack((b*np.cos(theta),b*np.sin(theta),Z),axis=-1);z=np.cross(N,a)
