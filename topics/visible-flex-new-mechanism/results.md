@@ -1,5 +1,13 @@
 # 结果索引
 
+## 2026-12-04 03:53 UTC：同一真实位置的三次新结果与精确正芯
+
+- [47261679455：真正固定两镜与释放两镜的完整圆盘](notes/2026-12-04-47261679455-two-registered-meridians-and-eight-physical-steps-on-the-long-polar-sphere.md)，main890bb890。16新Cartesian LP，硬镜离轴失败；释放8步全收，fine Gram .296274、κ7.296962、有限法半径.1913178703<所需.2464907909。冻结q/H、原位置重放全0；后继979243e7，不重16LP。
+- [固定长极盘度量内的完整精确非圆芯](results/R938-an-exact-noncircular-spherical-core-and-its-normal-tube-inside-the-long-registered-polar-metric.md)，main945695a3。h∈[.94,1)，r²≤.15，精确g、κ²<2.36、B(H)内±.25管且和原肩管分离；全二jet匹配给局部替换C²成本趋零。外环的完整六迹/跨管仍开放。
+- [47261584049：16个联合端点和曲率恢复全部通过，仍有严格全纬障碍](notes/2026-12-04-47261584049-all-sixteen-restored-spindle-trials-pass-the-hard-rows-but-the-final-frame-and-chord-still-fail.md)，main45a44a7c。L=.8969737151/H1.2199188554、端Arb≤1.585e−13、有理双shape严格；真3×4>.02435680817、普通SO3>.00622278264，0整面。接raw01008147/whole66f93763移动实际分割。
+- [47260691546：入口全正K分割与真实完整宽桥](notes/2026-12-04-47260691546-the-resolved-wide-entrance-and-the-actual-whole-bridge.md)，main67727e6c。4/12曲线试及1/4空间试；首.19373非正K严格覆盖，但整图离轴Gram359.232/κ164207，不能继承原镜2jet。转真柱图正Jac并释放失败轴。
+- [47258968638全部30个闭端候选的硬界失败](notes/2026-12-04-47258968638-all-thirty-joint-spindle-proposals-close-the-endpoints-and-cross-a-hard-shape-or-sign-bound.md)及[47260031367旧哨兵不属物理区间](notes/2026-12-04-47260031367-the-old-signature-sentinel-was-not-a-physical-interval.md)已正式登记；修复不重原方向。native31实际公/私pull03:45:52，三README未变、QUEUE仍进行中；具体提交和下一同步限见H。
+
 ## 2026-12-04 02:58 UTC：真实镜线变化、完整极盘及全域必要条件
 
 - [旧原镜103p的空间联合严格排除47251929940](notes/2026-12-04-47251929940-the-registered-quarter-frame-and-chord-exclude-the-103-coefficient-spindle-radius-on-the-unchanged-mirrors.md)，mainc9b44d68，动态必要B下3×4真点缺陷>.130841215527；[固定厚度的同标一致度量正间隙](results/R938-a-directed-positive-latitude-frame-witness-forces-a-positive-uniform-metric-gap-at-fixed-thickness.md)，main2e95b57c，给C0-Gram趋零序列的定性排除，无单次1e−6阈值。
