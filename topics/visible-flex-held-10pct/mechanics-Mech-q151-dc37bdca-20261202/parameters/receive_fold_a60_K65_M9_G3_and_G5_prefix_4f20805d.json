@@ -1,0 +1,41 @@
+{
+  "producer": "47227661233/1/fold-a60-actual-original48-K65-M7-to-M9-shared-natural/15808243618/e44acfe0fd33e2d7aece09261fcf12593a8d5ea432de3476c8838ad61df52bff",
+  "revision": "8256d58f543dd5bdef4c200d7d70c58d652b43f9",
+  "job": 144686202670,
+  "run_manifest": [
+    299639,
+    "259a6960db33cef4132fc618c8c0d6ade0f47a73"
+  ],
+  "files": {
+    "pair": {
+      "path": "results/runs/47227661233/extension-1-fold-a60-actual-original48-K65-M7-to-M9-shared-natural/output/rule_pair.json",
+      "bytes": 7223,
+      "sha256": "0960711d2841e6b743eee510ee144e3446d31f509472c18ec46216decb3e1655"
+    },
+    "transfer": {
+      "path": "results/runs/47227661233/extension-1-fold-a60-actual-original48-K65-M7-to-M9-shared-natural/output/actual_M7_to_M9_transfer.json",
+      "bytes": 8709,
+      "sha256": "93027bf5124dfb15bb6d0889b4c3741e4807bcc1be66cba025810d39f16cbff9"
+    },
+    "prefix": {
+      "path": "results/runs/47227661233/extension-1-fold-a60-actual-original48-K65-M7-to-M9-shared-natural/output/G5/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json",
+      "bytes": 1858,
+      "sha256": "a1bf27fdb94e63462174137ef8b6ab88d2b6191e362a95d54c2b1a7ddc922e8d"
+    },
+    "natural": {
+      "path": "results/runs/47227661233/extension-1-fold-a60-actual-original48-K65-M7-to-M9-shared-natural/output/reference_matrices/a707cbd29f124750f22149c753c1623a09d1ea0e82832b9f63dc4bca0d720422/index.json",
+      "bytes": 50421,
+      "sha256": "cc474208548203dee80fafe0f2b0d1939ce3d55c2036eb20eba9908690171490"
+    },
+    "stop": {
+      "path": "results/runs/47227661233/extension-1-fold-a60-actual-original48-K65-M7-to-M9-shared-natural/output/incomplete.json",
+      "bytes": 100,
+      "sha256": "c2bbd164b5101c69409d3550d05a3e05daeb0e4b3f6d17246f4684374b0aa982"
+    },
+    "origin": {
+      "path": "results/runs/47227661233/extension-1-fold-a60-actual-original48-K65-M7-to-M9-shared-natural/output/continuation_identity.json",
+      "bytes": 1849,
+      "sha256": "47dc0ceeb8312382dfb8a2f0d06c4331a6e0256c5631aefce1b23d0d3154c1ca"
+    }
+  }
+}
