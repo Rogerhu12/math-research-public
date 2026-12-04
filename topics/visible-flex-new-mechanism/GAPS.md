@@ -1,10 +1,12 @@
 # 离完成还缺什么
 
-**截至 2026-12-04 00:43 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-04 01:41 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
-## 最新完整图没有核销固定g与全时法管
+## 最新变化：扩大真已解域，淘汰被排的共同p
 
-午夜已把.55四镜真实位移闭至6.67e−15、408整格四分纬弦门严格通过；真旋盘另一个硬半径通过18892有理约束。三组实际完整位置仍分别有约1e10、2043.9、146475.5的相对Gram峰，不能把两轴、硬口或整纬单个分量通过当作完整等距。具体返回和新有界端领／真实弧长构造见[当前open](open.md)、[完整源与费用](log-2026-12-04.md)。这些真实失败保留可恢复轴与半径，改变剩余空间位置；原已登记的拟合、LP和PDE不重复。
+[原.55有理p被联合两框严格排除](results/R938-the-joint-normal-and-tangent-frame-of-the-paid-spindle-mirrors-excludes-the-first-closed-radius.md)，尽管闭轴、全四分弦和816格单R/Gauss均过；下一改实际公共p。宽盘[保留轴迫更大D](notes/2026-12-04-47242844786-the-registered-wide-mirrors-force-a-larger-diameter-before-the-free-bridge.md)，旧容器和r预算不可迁用；所选球/转角未排不等于法管成立。[完整弧长图](notes/2026-12-04-47239611137-four-actual-quarter-length-registrations-of-the-frozen-spindle-mirrors.md)与[原材料Q全图](notes/2026-12-04-47239068198-the-native-material-clock-removes-the-end-explosion-but-the-whole-positive-band-still-fails.md)各有真实全g/曲率失败，不重旧试幅。
+
+已证的[同一真赤道带及两可展环](results/R938-the-real-quarter-turned-equatorial-band-continues-along-two-whole-developable-annuli-to-explicit-registered-rims.md)把整个同g区域扩到真纬t=±(1/2048+2^-22+.119)，全部±.28法管并与两真盘管分离，硬件D<2.73相容。现在确有三块同参考的完整真实硬件；两间隙由对称对应，只余一张待接的真实上环。它尚未给出整个闭面上的g，也未完成同一全时族验收。后继从已解全圈向外继续，具体源与实际费用见[当前open](open.md)和[日志](log-2026-12-04.md)。
 
 ## 三个可核销的缺口
 
