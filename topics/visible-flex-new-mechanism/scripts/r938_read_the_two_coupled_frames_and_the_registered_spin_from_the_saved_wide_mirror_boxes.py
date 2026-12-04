@@ -106,10 +106,9 @@ def read(curves,pdata,angs,pc,r,L,caplength,pole_axes):
     spin_active=0
     if min(pmin)<=0 or n%len(pc):raise ArithmeticError('Missing true radius floor on a physical strip')
     step=n//len(pc)
-    # The actual two checked outward pole directions are near ex,ey.
-    # For an exact isometric polar chart their discrepancy bounds a single
-    # relative rotation; the stronger gate is conditional on that registered
-    # polar gauge (and not on other unregistered disks).
+    # Both physical mirrors meet the regular pole. They fix the exact radial
+    # directions on the horizontal coordinate axes. The finite columns select
+    # the two discrete signs at that pole; no continuous pose is rounded away.
     err=norm([ar(v-Q(int(i==j))) for i,row in enumerate(pole_axes) for j,v in enumerate(row)])
     angle_tolerance=ar(Q(1,100))
     polar_ok=err<ar(Q(1,1000)) and ar(B*caplength)+angle_tolerance<pi
@@ -190,6 +189,7 @@ def read(curves,pdata,angs,pc,r,L,caplength,pole_axes):
         diff=[dx-U*(u+w)-V*(-g*(t0-t1)+a*(n0-n1)) for dx,u,w,t0,t1,n0,n1 in zip(D,e0,e1,*tt,*nn,strict=True)]
         test('registered_two_ended_quarter_chord',norm(diff)-half_chord_error(d,Lq),j)
     return dict(radius=str(r),B=str(B),stations=len(pdata),odd_spin_nonvacuous_stations=spin_active,polar_gauge_enabled=polar_ok,pole_rate_travel_bound=str(ar(B*caplength)),
+                signed_quarter_conditional_hypothesis="Both prescribed vertical Cartesian reflection planes extend to the regular pole, where symmetry fixes the two outward radial directions exactly on the horizontal x and y axes. The finite pole-column comparison at 1e-3 identifies only their discrete orientation signs.",
                 maximum_pole_column_difference=str(err.upper()),real_angular_lift_offsets=ks,
                 tests={k:v[1] for k,v in doc.items()},proved_exclusions=[k for k,v in doc.items() if v[1]['positive']])
 
@@ -243,7 +243,7 @@ def main():
         for radius in (r,Q(cfg['second_radius'])):
             data['budgets'].append(read(ac,pd,angles,pc,radius,L,a,pole_axes))
             persist()
-        data.update(status='complete',scope='The two-column and unsigned quarter-frame tests concern the exact fixed meridian curves and radius. The signed quarter-frame lift uses the specified oriented ordinary upper pole, its registered radial tangent columns and the given remaining g-length. The odd period and strip chord use a once-covered smooth sphere pole and its complete rotational reference. Positive lower bounds exclude the stated ideal registered hypothesis. Nonpositive finite probes do not certify an embedded sphere or the entire metric.')
+        data.update(status='complete',scope='The two-column and unsigned quarter-frame tests concern the exact fixed meridian curves and radius. Both prescribed vertical Cartesian reflection planes extend to the regular pole, where symmetry fixes the two outward radial directions exactly on the horizontal x and y axes. The finite pole-column comparison at 1e-3 identifies only their discrete orientation signs. The signed quarter-frame lift uses these registered signs and the given remaining g-length. The odd period and strip chord use a once-covered smooth sphere pole and its complete rotational reference. Positive lower bounds exclude the stated ideal registered hypothesis. Nonpositive finite probes do not certify an embedded sphere or the entire metric.')
         persist()
     except Exception as exc:
         data.update(status='partial',exception=repr(exc),traceback=traceback.format_exc())
