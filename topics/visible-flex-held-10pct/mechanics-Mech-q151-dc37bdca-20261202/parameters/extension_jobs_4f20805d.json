@@ -1,53 +1,31 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Assess missing physical material-phase directions at the actual H150 0.8-mm fixed-gap synchronous return-310 endpoint and the five actual H150 0.6-mm half-amplitude fields. Preserve the original fields, controls, natural blocks and acceptance gates; append only measured independent physical directions and correct actual residual failures. These new small UTF-8 sources are first executed in Actions during the terminal outage; no new field or convergence result is assumed in advance.",
+  "purpose": "Continue only the measured source-quadrature residual failure of the actual H150 0.8-mm compliant/free outgoing-270 field. Reuse the saved G5x2048 full shell derivative and actual two spring travels; retain the existing 2997 shell directions, 36 local fields, moving finger pads, penalty and physical acceptance thresholds. Do not recompute the accepted 1024 equilibrium, its spectrum or natural reference.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-sync-return310-M20-twelve-real-material-directions",
-      "script": "contact_H080_sync_return310_M20_direct_material_4f20805d.py",
+      "name": "contact-H080-soft-270-pressure36-actual-G5-1024-to-2048",
+      "script": "contact_H080_pressure36_actual_source_2048_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_sync_M20_return310_direct_material_phases_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_pressure36_same_field_1024_2048_4f20805d.json",
         "--plan-sha256",
-        "2d25e4959c42f9977a787978bc3a467dfbbcaab9189fc463891eb34367de4226",
+        "df8b7d6808e2eddd39236d168013154261a34b68d7f6b09e6623dcf4b89f4391",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
+        "--kernel-cache-mib",
+        "7500",
         "--tile-rings",
         "4",
-        "--kernel-cache-mib",
-        "7500"
-      ]
-    },
-    {
-      "name": "H060-five-actual-half-amplitude-joint-material-corrections",
-      "script": "amplitude_H060_five_joint_half_material_corrections_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_five_actual_half_fields_joint_material_corrections_4f20805d.json",
-        "--plan-sha",
-        "41688f97f718cd235537456a5e6bfdc222bd0a810b20b8337619e801558564ed",
         "--minutes",
-        "269",
-        "--max-steps",
-        "60"
+        "270"
       ]
     }
   ],
   "source_parameters": [
-    "parameters/contact_H080_sync_M20_return310_direct_material_phases_4f20805d.json",
-    "parameters/amplitude_H060_five_actual_half_fields_joint_material_corrections_4f20805d.json",
-    "parameters/amplitude_H060_five_joint_half_material_corrections_job_4f20805d.json"
+    "parameters/contact_H080_soft_pressure36_same_field_1024_2048_4f20805d.json"
   ]
 }
