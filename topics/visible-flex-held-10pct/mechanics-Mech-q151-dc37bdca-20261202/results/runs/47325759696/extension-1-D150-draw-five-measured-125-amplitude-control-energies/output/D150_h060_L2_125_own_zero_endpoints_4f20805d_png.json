@@ -1,0 +1,33 @@
+{
+  "matplotlib_version": "3.10.8",
+  "measured_zero_field_x_sha256": {
+    "0": "4e36dcdd127251282609c63e0407a5211c6323749c5e3cb40c58a61e94b27773",
+    "30": "5f9a21c65567170e7ae070297989e3cf75527f1ec2fdb31c2aa49fc659f57d24",
+    "45": "7f194d8e1fd810178b92c618504d8bdd62989aee455782299fd3e77f533fdfcb",
+    "60": "ea5d3e600d29529959237f16a26504c335a71fc6578e0abd1b83a6d0ae7e78de",
+    "90": "743ef531e62de80aeb3dce84ca6f4bfe027ed817a4bb4628cf44d5da0c8a1844"
+  },
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "png_bytes": 213657,
+  "png_filename": "D150_h060_L2_125_own_zero_endpoints_4f20805d.png",
+  "png_sha256": "88e4f90802357524bf67a02d55a310740fa9f98083820873b7e3727dc612c94a",
+  "positive_amplitude_controls": 120,
+  "renderer_sha256": "5b7dd59db1b448f20dacf43e42efab08832cd30fec29d79e7010860bcd1c425a",
+  "sampled_controls": 125,
+  "summary_sha256": "2b38d902d95b222a26e8372fe23aa36aeea4a1ca67963468dc7fff5cc5cedbcd",
+  "table_sha256": "58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d",
+  "terminal_producer": {
+    "artifact_id": 15831570694,
+    "attempt": 1,
+    "case": "D150-five-actual-terminal-connections-from-saved-a90-step13",
+    "entry_sha256": "67c5c4465faf7a21fced60fb3c8c1704bb4ba4107c1081baac7443743b29bb49",
+    "job_id": 144944597319,
+    "manifest_sha256": "2f0d60802219cfc69a9b6c3a78db16f307d20e99ad4d9e4e110d34bf84ce92dc",
+    "original_request_sha256": "76aa14d7af050d1f2000ae79a67a051fe418011ee75762ab396eeda609fea148",
+    "run_id": 47304670579,
+    "source_sha": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+    "zip_bytes": 14577695,
+    "zip_sha256": "dca07a5e24ec5c630109cf52ddbb051f12f184d0b4ba42cdd21ad7e9b755aa6a"
+  }
+}
