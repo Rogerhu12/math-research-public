@@ -1,0 +1,30 @@
+{
+  "source_script": "scripts/r938_enclose_the_two_exact_spatial_meridian_closures_and_a_simultaneous_continuous_polar_clock_root.py",
+  "source_git_blob": "27762d6c9bb7c1e893382523aa18947cae19f0c9",
+  "dependency_blobs": {},
+  "input_objects": {
+    "root": {
+      "name": "registered-joint-polar-clock-restored-in-two-interior-curvature-windows.npz",
+      "bytes": 4798,
+      "sha256": "d41f40c6ab3d42a1d6256aed53203a5279f71762fe40559adc6b3458b3f22acd"
+    }
+  },
+  "archives": [
+    {
+      "id": 15855116208,
+      "bytes": 101621,
+      "sha256": "8d6fe9e709ffec57938470776138e0c9134a16f8da2974ffdea465e695361e86",
+      "keys": [
+        "root"
+      ]
+    }
+  ],
+  "operator": {
+    "directed_cells": [
+      16384,
+      65536,
+      262144,
+      1048576
+    ]
+  }
+}
