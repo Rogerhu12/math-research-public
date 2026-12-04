@@ -1,0 +1,98 @@
+{
+  "case_label": "H150_h020",
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "positive_path_plan": "parameters/amplitude_H150_h020_five_actual_i13_to23_4f20805d.json",
+  "positive_path_plan_sha256": "6632421de7519abe351b8e22347d7e7441706a26a969826452d72535575463dd",
+  "common": {
+    "summary_sha256": "0a2cdc92bd1ebec81f5392c919ae62b750478b9185705dc451b56dc0967b1d15",
+    "point_sha256": "41ca7a71d09461a6228707ab4c0d4427ce02ab1cad54f8213a9da227e646dec9",
+    "cursor_sha256": "1c46c1ffbca6fcdf3c0c51e561e74b880db933389519354deb50d1a038c4161c",
+    "accumulator_sha256": "1cd82cd25ff39407a6bfe72190d697482445bb9e94ce370150688aae5274a502"
+  },
+  "operators": {
+    "scripts/amplitude_original48_actual_i23_to_zero_4f20805d.py": "fa17f7a256527c5cb86231c9b89f5ba4fa2c498b6a24a7048325b4f49fa8ba75",
+    "scripts/amplitude_original48_common_zero_field_4f20805d.py": "514fad660f4fe43112cb3415c731e60e4ab10045abddf75f5d0c47fa687d939f",
+    "scripts/amplitude_stepwise_positive_fixed_curves_4f20805d.py": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+    "scripts/amplitude_H060_five_actual_i23_to_zero_4f20805d.py": "a7e2accf2fb6f0b3e08f7c105ecd076e4d3097c3a74b958f61e1039aff2dc3e6",
+    "scripts/amplitude_H060_fixed_zero_meeting_fields_4f20805d.py": "eebdc454fb5c73fb064048363d4a4dfa01e307e02680d92eb4b3e73f591ff6b2",
+    "scripts/amplitude_H060_phase45_actual_active_correction_4f20805d.py": "303fbc8872acc7528b77d373c9875143ea102cbbe737b0fb517a8ae77798c815",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_multithickness_fixed_path_inputs_4f20805d.py": "57cb2e69727e11ddaf151e58d3eb8b4da220b660eacdb87dbb827a007b205e8f",
+    "scripts/amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e"
+  },
+  "relative_to_magnitude_of_incoming_registered_step": 0.02,
+  "terminal_worker_sha256": "fa17f7a256527c5cb86231c9b89f5ba4fa2c498b6a24a7048325b4f49fa8ba75",
+  "actual_producers": [
+    {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "manifest_bytes": 240051,
+      "manifest_git_blob_sha1": "3b462d31186ae600273f90cb02baa24c72c0058a",
+      "summary_sha256": "625bb0a7e945b3cdb78e513e5c7f5bafd686c4f27123b9cd96f0089297a062ec",
+      "source_sha": "1eea012cad2887c94491c3ef9238157d538f0ccb"
+    }
+  ],
+  "incoming": {
+    "H150_h020-a0-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a0-i23/point_result.json",
+      "document_sha256": "edd47201f2968c4b746ef2fdff657fcb6fdca761da053bbd85ac391eb2def930",
+      "field": {
+        "member": "points/H150_h020-a0-i23/states/163e383b55c807aae3b4eb47a9e2377c820cf2351d26868a32569b6e530d7213.npz",
+        "x_sha256": "163e383b55c807aae3b4eb47a9e2377c820cf2351d26868a32569b6e530d7213",
+        "npz_sha256": "e6bc7422887195ebe23bab70e825e012b185446dc423444590d69181a469a4bf",
+        "iteration": 33
+      }
+    },
+    "H150_h020-a30-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a30-i23/point_result.json",
+      "document_sha256": "a337b11908bb2d85124cc5bef23126fe26bd72a0254c847ff1ace30ef98a3adb",
+      "field": {
+        "member": "points/H150_h020-a30-i23/states/7226745f049ce14c552899ddfa0fb249eeacb0fe5298298a3f0043bd6aeac162.npz",
+        "x_sha256": "7226745f049ce14c552899ddfa0fb249eeacb0fe5298298a3f0043bd6aeac162",
+        "npz_sha256": "a01dd9b3ac5e3b82ebd2cfbe4aca6aa16cf0b66aaef1b67bf61f900a526a16cd",
+        "iteration": 37
+      }
+    },
+    "H150_h020-a45-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a45-i23/point_result.json",
+      "document_sha256": "def005aa31c48f368fdee9440aaf8345321c0a51da9e5d829408b6c81e6a8829",
+      "field": {
+        "member": "points/H150_h020-a45-i23/states/41479dcca9807cd7c4defc88ee8b44680ed873f942226dd17c83a8b7f7328a44.npz",
+        "x_sha256": "41479dcca9807cd7c4defc88ee8b44680ed873f942226dd17c83a8b7f7328a44",
+        "npz_sha256": "95a08320638fce1b842398b40f5f604a7b80100754f01fd6c224501405947854",
+        "iteration": 39
+      }
+    },
+    "H150_h020-a60-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a60-i23/point_result.json",
+      "document_sha256": "4ceef2d4e72fc80db8cd0330d0585969f76e6d926b2a656cee9e8ebc15880adb",
+      "field": {
+        "member": "points/H150_h020-a60-i23/states/ef03581bdcc1a2bb9ea4c0ecd2ee22546a5c1586a0829376e1060fab440c5f80.npz",
+        "x_sha256": "ef03581bdcc1a2bb9ea4c0ecd2ee22546a5c1586a0829376e1060fab440c5f80",
+        "npz_sha256": "49f0cb828d7f665de2ba3b97fb0d37a07776374550bdb9b3f027914aab815381",
+        "iteration": 37
+      }
+    },
+    "H150_h020-a90-i23": {
+      "producer": "47232027285/1/H150-h020-five-actual-positive-paths-i13-to23/15804785054/6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "document": "points/H150_h020-a90-i23/point_result.json",
+      "document_sha256": "03eda2e4924dba34cb17f11d8781caff94c983b392b4ab0b7f08a412b2f43f0d",
+      "field": {
+        "member": "points/H150_h020-a90-i23/states/44702a985e2ddf16e823b5e4e3dfef94379d633962c50da20b044d748dcbb1d8.npz",
+        "x_sha256": "44702a985e2ddf16e823b5e4e3dfef94379d633962c50da20b044d748dcbb1d8",
+        "npz_sha256": "9df96d858e4bed52a4abd628886242a096a6f7681a51e73e07d0c5dabdd2eb76",
+        "iteration": 40
+      }
+    }
+  }
+}
