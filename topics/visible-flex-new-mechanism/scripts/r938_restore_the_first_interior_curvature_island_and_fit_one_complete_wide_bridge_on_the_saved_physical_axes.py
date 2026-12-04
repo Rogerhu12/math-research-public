@@ -14,7 +14,7 @@ prior=update.prior;old=prior.old;plain=prior.plain
 
 def read(folder,rec,copy=False):
     f=folder/rec['name']
-    if old.digest(f)!=rec:raise ValueError('Different paid member '+str(f))
+    if old.digest(f)!={k:rec[k] for k in ('name','bytes','sha256')}:raise ValueError('Different paid member '+str(f))
     if copy:
         with np.load(f,allow_pickle=False) as z:return {k:z[k].copy() for k in z.files}
     return json.loads(f.read_bytes())
