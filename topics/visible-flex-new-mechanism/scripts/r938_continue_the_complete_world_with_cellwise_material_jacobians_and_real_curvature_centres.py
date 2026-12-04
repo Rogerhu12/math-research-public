@@ -20,6 +20,14 @@ class AmbientChangeCurve:
         W=self.base.evaluate(q,u);B,unused=self.ambient.material(W)
         return W+(B.reshape(6*len(q),len(self.C))@self.C[:,0]).reshape(6,len(q),3)
 
+def compose_saved_ambient(curve,definition,seed):
+    if 'base_shape_coefficients' in definition:
+        parent={k[5:]:v for k,v in definition.items() if k.startswith('base_')}
+        curve=compose_saved_ambient(curve,parent,seed)
+    config=json.loads(str(definition['configuration']))
+    ambient=AmbientBasis(definition['ambient_centres'],definition['ambient_radii'],config,seed.height)
+    return AmbientChangeCurve(curve,ambient,definition['shape_coefficients'])
+
 def read_retained(row):
     path=Path('restored')/row['name'];raw=path.read_bytes()
     if len(raw)!=row['bytes'] or hashlib.sha256(raw).hexdigest()!=row['sha256']:raise ArithmeticError('A retained whole field changed')
@@ -77,7 +85,7 @@ def save_definition(out,name,model,labels,x,c):
         for key,value in clock.definition().items():data['clock_'+str(i)+'_'+key]=np.asarray(value)
     if hasattr(model,'base_definition'):
         data.update({'base_'+key:value for key,value in model.base_definition.items()})
-        data['geometry_composition_depth']=np.array(2)
+        data['geometry_composition_depth']=np.array(int(model.base_definition.get('geometry_composition_depth',1))+1)
     path=out/(name+'.npz');np.savez_compressed(path,**data);return info(path)
 
 def objective(model,grid,labels,reference,hard,x,opt,c):
@@ -132,8 +140,7 @@ def main():
         oldc=json.loads(str(old['configuration']))
         for key in ('sheet_half_width','bend_radius','parallel_radius','axis_smoothing','edge_smoothing','bend_smoothing'):
             if c[key]!=oldc[key]:raise ArithmeticError('The retained geometry has different physical parameters')
-        oldambient=AmbientBasis(old['ambient_centres'],old['ambient_radii'],oldc,seed.height)
-        curve=AmbientChangeCurve(curve,oldambient,old['shape_coefficients'])
+        curve=compose_saved_ambient(curve,old,seed)
         fields=restored_worlds(c);q=fields[0]['q'];u=fields[0]['u'];W=fields[0]['W'];w=c['hard_coordinate_width']
         doc['retained_whole_world_fields']=[a['definition'] for a in fields]
         doc['original_seed_proof']=dict(diameter_upper=4.704,whole_two_sided_radius=.499,
