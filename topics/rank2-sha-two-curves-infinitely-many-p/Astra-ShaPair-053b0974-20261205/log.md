@@ -25,6 +25,10 @@ R6已native推送1c4c43efba5ba369a493347f953430250ea39acb，非快进即rebase�
 
 R7 原生提交87cd4c48b后，pull已fetch到4b9b05ef6但promisor取对象因共享盘满失败，未完成rebase、不记为成功pull。六文件已留本，会话工作树约30MB、未删除他人文件。22:50 UTC API基准ac066d3911086e82717256b66b88536ca82913d0，根/题blob未变，按已读根规则小文本备用提交，更新main使用expected_sha且force=false。
 
-## 2026-12-04 22:56 UTC：R8单个原Kummer类
+## 2026-12-04 22:53 UTC：R8单个原Kummer类
 
 R7已main f899f517b4bd0c0d65923aa7746a0c4b201cffa4、#86评论7426399311。R8根全文复核并统一到J=Q(i,E_d[π])：Mellin整性、负矩常数、Gauss赋值、换权误差、最小域无μ_p的边界log论证。根另读BKT(27)/Prop2.2及Yager1982全文/Thm3，Brumer出版原页核题录。共享盘满使新增备份失败，但完整R8原稿仍在staging；五份元数据从main 66c4e7251355f8fc4ef2cd98118ab16a21e23a50读取后续写，根/题blob未变，API不记pull。完整判据尚无无限研究p局部非零。
+
+## 2026-12-04 23:25 UTC：R9实际Hilbert分量与原生同步
+
+全文接读#86 R15–18；R9给真正trivial-diamond层的E1残余局部化、完整模p微分提升及原固定种子v673=−8。一般非零G_Q可来自实际U_Q=−1分量，E1原标量仍需非零。两库已恢复真正pull，三规则blob未变；原私库一次被kill后的新HEAD不单独当成功，后续62ef23a6d的pull成功。修正R8日志标题22:56为实际22:53，不改证明。R9原生54f7684b提交后在pull/rebase中执行端离线，main路径两次仍空；按根规则8/17以API接续小文本。实际Bachmann Lean CI公理表与精确终定理并入文献记录。继续Q变原投影与新固定矩阵桥。

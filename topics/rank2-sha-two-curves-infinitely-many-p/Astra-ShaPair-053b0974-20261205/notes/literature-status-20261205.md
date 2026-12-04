@@ -31,3 +31,13 @@
 本轮按两参数、秩二 CM、Sha 及水平扭值检索。Hexagon 的 2612.00109v2 固定 $L(E,1)\ne0$ 且研究循环扩域的不变部分；2612.00036v1 在变化二次扭中产生 25 阶类。Zenodo 23102070 v1 目前公开说明仍明列三个开放环节，文件受限，本次未获得受限正文。[Hexagon 循环扩域](https://hexagonmath.org/2612.00109v2)；[扭族](https://hexagonmath.org/2612.00036v1)；[Zenodo](https://zenodo.org/records/23102070)。
 
 直接打开 openai/math 原始 CONTENTS.md（730 份稿件、375 族），并取 Lean 清单 blob `94045f5f34d8f2bdf8da17fca9a06632170efa14`。002 的完整 $q$-Selmer 余秩前件为 0 或 1，与两条曲线对每个 $q$ 均有下界 2 冲突；006 用变化的二次扭。指定 TomasOrtega/RH 提交 `a6ac91a412dcbaab31801355ec5707024a71bf65` 的 Main.lean（重新取得 blob `dbd5db70bc11b35f18fa5751216ab335321e7bfc`）五个陈述只涉及 Riemann zeta 与 Dirichlet $L$ 函数的指定复零点/非消失性质，陈述明细及 Statements.lean 的核验见上述 12 月 3 日 ShaPair 记录。本轮不调用这五定理，不据此添加任意 Hecke/Artin/Dedekind GRH 或 $p$ 进估值结论。[目录](https://raw.githubusercontent.com/openai/math/main/CONTENTS.md)；[清单](https://github.com/openai/math/blob/main/lean/formalization.yaml)；[固定 Main](https://github.com/TomasOrtega/RH/blob/a6ac91a412dcbaab31801355ec5707024a71bf65/extracted/lean/src/Main.lean)。
+
+### Bachmann 的 Lean 定理与适用范围
+
+母题 e3e96b8a 会话已于 2026-12-04 21:49 UTC 登记研究 Bachmann 行列式向 CM 标量迁移。本次增核作者仓库的终定理和实际 CI 公理输出。[母题记录](../../../rank2-sha-infinitely-many-p/HANDOFF-before-matrices-20261205.md)
+
+Bachmann 的 *There are infinitely many non-Wolstenholme and non-Wieferich primes* 有两条分别的无限性结论。固定源代码提交为 f4299ce9096c29d65393aec86c31cfbd94ba0ac7。终定理断言满足 $p\ge5,\ p\nmid\operatorname{num}(B_{p-3})$ 的素数有无穷多，也断言满足 $p>2,\ p^2\nmid 2^{p-1}-1$ 的素数有无穷多。第二条只用底数 2。两条行列式非奇异引理均显式要求反证中选出的 $q=24m+1$ 满足相应坏条件。[终定理](https://github.com/henrik3141/NonWolstenholmeWieferichLean/blob/f4299ce9096c29d65393aec86c31cfbd94ba0ac7/NonWolstenholme/Wieferich/Main1.lean) · [第一条的非奇异引理](https://github.com/henrik3141/NonWolstenholmeWieferichLean/blob/f4299ce9096c29d65393aec86c31cfbd94ba0ac7/NonWolstenholme/Main.lean)
+
+该 CI run 46077929353、job 140769938642 构建通过。已读 2026-11-27 22:41:46 UTC 的实际日志，两条单独定理和合取终定理的三行 Lean 公理输出均为 `[propext, Classical.choice, Quot.sound]`。本次未另行本地构建。[验证脚本](https://github.com/henrik3141/NonWolstenholmeWieferichLean/blob/f4299ce9096c29d65393aec86c31cfbd94ba0ac7/Check.lean) · [构建记录](https://github.com/henrik3141/NonWolstenholmeWieferichLean/actions/runs/46077929353/job/140769938642)
+
+该形式化没有保证共同子列或 $p\equiv1\bmod4$，也没有将 Fermat 商送到原两曲线的 Robert 局部 Kummer 类。Matsusaka 的有限节点法与 Lozano-Robledo 的判据沿用既有审计，后者排除高斯 CM 判别式 $-4$。[#14 既有审计](../../Astra-TwoSha-421b40c0-20261203/GAPS.md) · [母题既有审计](../../../rank2-sha-infinitely-many-p/notes/2026-11-12-inert-deformation-scope.md)

@@ -16,6 +16,8 @@
 - 增量核 Hexagon、Zenodo、相关作者公开 GitHub、openai/math 目录及 Lean 清单。指定 RH 档案的五项陈述只按其复零点范围理解，本会尚未调用。所查范围未取得覆盖本题的完整证明，不据此断言不存在。
 - 已独立核 Fuchs–Hsu–Rickards–Schindler–Stange 的原文 §3.1、Proposition 3.8。它可加强 #52 R39 的同一辅助类型，使 $n_q=(q-1)/2$ 无平方因子；已核其无平方因子加强；#86 新 R1 的全奇素数/全进程入口已使它不再是有限性目标所需的筛。
 
+- 增核 Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7 的真实终定理及同提交CI：三条 axioms 输出仅 propext、Classical.choice、Quot.sound。可按用户规则使用两项分别无限（非 Wolstenholme、底数2非 Wieferich）；无共同/分裂子列或原Robert接口。Matsusaka有限节点与Lozano判据沿用既审，未重做。
+
 ## 接续资料与分工
 
 旧六份 HANDOFF 已全文读；用户指定的后三会话 open/log 已读。旧 #14/#16/#17/#52/#53/#55 共462条评论按线程逐条接读：global 负责 #14/#16/#52，原式分支负责 #17 并核 #52，主代理负责 #53/#55。新会 93e06dda 的 HANDOFF 和 #84 正文、当前评论已读。
@@ -41,20 +43,20 @@
 
 - [R8](results/R8-original-single-first-division-unit.md) 已将原 CLS 成功精确化为实际全局 Kummer 类在原扭曲一级域 J=Q(i,E_d[π]) 的局部非零：V的p⁴类阶p²、p、1分别对应c_p赋值2、3、≥4。V每个p非挠，仍需跨p局部非零；Yager的普通irregularity因原p²整除已总成立，不支付较高深度。
 
+- [R9](results/R9-original-hilbert-diagonal-and-residual-localization.md) 已证明 #86 R15 原 Hilbert 对角在 E1 残余局部化中 1+U_Q 可逆；同时原固定种子 S₃ 的 v₆₇₃=−8 给正密度真实非零 T₃G_Q 落在 U_Q=−1 的其他局部化。原分量的跨p非零仍缺。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-公开工作树路径：/workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public。两库均已部分克隆和真实 pull。临时盘克隆丢失后，2026-12-04 22:39 UTC 已将公开克隆恢复在本会 workspace 路径；未改动其他会话数据。未发表稿在本会 staging 留本。
+两库均已部分克隆和真实 pull。最近本会工作树由 /workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public、private 指向本会 /tmp/sha-pair-053b0974-public-2313、private-2317。旧 public-current 的未推原生R7已保留 recovery/053b0974-native-r7-87cd4c48b；其正式文本此前已API提交，不再重推旧分支。
 
-- public_read_commit: 7a82d6316109838ccfc95c3d3120640a7a3bc1d2
-- private_read_commit: 2058a0f1ce4ac490101180275cca619ee75c8411
+- public_read_commit: 2be8d4501f6b505bbd75f8ff4f7dd819a04343c3
+- private_read_commit: 62ef23a6d836e44fc1616735a2ebf8072af7a434
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-最新实际公开 pull 为上列 f56738bb，私库上次实际 pull 于 22:23 UTC 为上列 2058a0f1；根/题文件 blob 均未变。以实际检出文件的同一 blob 核实无差异，避免对已缺失的旧树运行 diff 触发大量 promisor 对象下载。API 读取不记成 pull；有终端认证时使用原生 git。每次 pull 核规则，至少每小时同步；非快进立即 pull --rebase 重推，绝不 force。
+2026-12-04 23:17–23:21 UTC 已恢复公开原生 pull 和私库 pull；私库一次命令在更新HEAD后被终止，随后再次真正pull成功，以上记录以成功命令为准。三份规则blob均未变。每次pull核规则、至少每小时同步；API读取不记pull，非快进立即pull --rebase重推，绝不force。23:12旧公开克隆因共享盘满pull失败，未记为成功。R9本地54f7684b在pull至20079124的过程中终端离线；路径查询确认main尚无R9，故按根规则8/17用小文本API继续，API基准另记log。
 
-R6 曾用小文本 API 创建孤立提交 c91de8d8（不是 main），后续 native 本地提交 3cd976b 在终端失效中丢失。22:36 UTC 按 main 的 R6 路径查询确认尚无提交，现用持久备份恢复，并修正公式(7)的 TeX 换行。完整证明不依赖这些孤立提交。
-
-此前 secondary/primary 限流已恢复；R3–R6 的 #85 协调评论7426194242已成功补交。R6 最终 main 提交为1c4c43efba5ba369a493347f953430250ea39acb；旧孤立提交不用作引用。R7原生pull因共享盘满失败后按根规则API续交，main为f899f517b4bd0c0d65923aa7746a0c4b201cffa4，#86评论7426399311已发。API基准 ac066d3911086e82717256b66b88536ca82913d0 的两个规则blob均未变，不记为pull。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。
+正式main结果：R6 1c4c43efba5ba369a493347f953430250ea39acb；R7 f899f517b4bd0c0d65923aa7746a0c4b201cffa4；R8 ca652c0544e6ebbf8f9d2a2c0956a3b4099f992f。旧孤立/未推提交不用作引用。#85评论7426194242、7426462795和#86评论7426399311已成功，R3–R8协调无欠项。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。
