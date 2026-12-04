@@ -8,8 +8,8 @@
     },
     {
       "path": "scripts/r938_enclose_free_latitude_turn_losses_and_signed_normal_ball_witnesses_on_the_fixed_wide_mirror_arcs.py",
-      "blob": "6d8d4dc0a1c4e4dd238de8b5e245199e886b732b",
-      "sha256": "b53349167d99d47fc2827700a61d6d717f172bdba1a8ffe66b39a6728287103d"
+      "blob": "31f2a17b9cc645e0cb30aebbb48f8b3321a77830",
+      "sha256": "5fe169c9273aeefdec67631d71d36cccc3c1e63cb6e13bcc0773768be9dbab34"
     },
     {
       "path": "scripts/r938_lock_the_two_returned_wide_mirrors_and_enforce_every_signed_radius_and_quarter_chord_constraint.py",
