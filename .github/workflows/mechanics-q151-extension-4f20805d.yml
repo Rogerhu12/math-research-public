@@ -135,6 +135,10 @@ jobs:
           print('argv', json.dumps(command), flush=True)
           subprocess.run(command, cwd=task, check=True)
           PY
+      - name: Draw the actual canonical phase-history prefix
+        if: always()
+        continue-on-error: true
+        run: python "$TASK/scripts/amplitude_actual_phase_history_figures_4f20805d.py" --out "$RUNNER_TEMP/q151-output"
       - name: Preserve finite-element and Ritz coefficient arrays
         if: always()
         uses: actions/upload-artifact@v4
