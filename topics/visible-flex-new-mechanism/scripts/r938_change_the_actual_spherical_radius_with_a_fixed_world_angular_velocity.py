@@ -56,15 +56,18 @@ def scalar_forms(S,F):
     Hbar=np.stack((a*a*H0+k,a*(b*H0+c*H1),b*b*H0+2*b*c*H1+c*c*H2+k),axis=1)
     return k,grad,Hbar
 
+def world_velocity_fields(S,V,Vs,Vu):
+    dB=np.einsum('nai,nik->nak',S['L'],np.stack((Vs,Vu),axis=1))
+    A0=np.einsum('nai,nbi->nab',S['orth'],dB);A0=(A0+A0.transpose(0,2,1))/2
+    return dict(B=V,Bs=Vs,Bu=Vu,A=pack(A0),beta=np.einsum('ni,nai->na',S['n'],dB),
+                tangent=np.einsum('ni,nai->na',V,S['orth']),normal=dot(V,S['n']))
+
 def world_velocity(W,v,vs,vu,S):
     X,A,B,C,D,E=W.reshape(6,-1,3)
     V=A*v[:,0,None]+B*v[:,1,None]
     Vs=C*v[:,0,None]+D*v[:,1,None]+A*vs[:,0,None]+B*vs[:,1,None]
     Vu=D*v[:,0,None]+E*v[:,1,None]+A*vu[:,0,None]+B*vu[:,1,None]
-    dB=np.einsum('nai,nik->nak',S['L'],np.stack((Vs,Vu),axis=1))
-    A0=np.einsum('nai,nbi->nab',S['orth'],dB);A0=(A0+A0.transpose(0,2,1))/2
-    return dict(B=V,Bs=Vs,Bu=Vu,A=pack(A0),beta=np.einsum('ni,nai->na',S['n'],dB),
-                tangent=np.einsum('ni,nai->na',V,S['orth']),normal=dot(V,S['n']))
+    return world_velocity_fields(S,V,Vs,Vu)
 
 def strain_forms(S,V,F):
     k,grad,H=scalar_forms(S,F);b=V['beta'];A=V['A'];T=V['tangent']
