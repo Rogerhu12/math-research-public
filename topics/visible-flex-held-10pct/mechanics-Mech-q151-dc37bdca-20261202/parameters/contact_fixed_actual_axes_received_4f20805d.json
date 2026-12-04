@@ -1,0 +1,39 @@
+{
+  "schema": "q151-receive-two-signed-loaded-fixed-hand-axes-v1",
+  "cases": {
+    "h060_out30_m28_kp256": {
+      "run": "47235743285",
+      "case": "contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads",
+      "job_id": 144714387318,
+      "source_sha": "e68c5d597f658b37ccad6ae7dffab6cf3c27511a",
+      "receipt_path": "results/runs/47235743285/extension-1-contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads/run.json",
+      "receipt_sha256": "64dc4cf759d3deef6b356a594c0df95c878c5a3ddfa44d75d6644858e7caf4cf",
+      "member": "penalty_summary.json",
+      "summary_sha256": "3d7080ad7d7490b413f20613993662b3a6420d697cfb207b7f5868fde177e249",
+      "detail_member": "penalty_result.json",
+      "producer_plan_sha256": "8d8995051b07a74406ec666dc9f3ff3bfc669ed4a1a989f37863a06134286f75",
+      "artifact_id": 15790326595,
+      "zip_bytes": 271784,
+      "zip_sha256": "0758148640ecf74f86a336c5ea8996049a47c06626a5238ab3c45415d9347ad4",
+      "allowed": 4113,
+      "axis": "fixed/free, increasing 30°, h=0.6 mm, K24 M28, 96 x 3072 fingers, penalty 128 to 256 N/mm^3"
+    },
+    "h080_return310_k20": {
+      "run": "47235743285",
+      "case": "contact-H080-fixed-sync-return310-K16-to-K20",
+      "job_id": 144714387247,
+      "source_sha": "e68c5d597f658b37ccad6ae7dffab6cf3c27511a",
+      "receipt_path": "results/runs/47235743285/extension-1-contact-H080-fixed-sync-return310-K16-to-K20/run.json",
+      "receipt_sha256": "1d074917a072b4e17ec3bffd77cf6fb22f76e27050c43eb2e2b8e4dc82a66aa8",
+      "member": "ritz_summary.json",
+      "summary_sha256": "f7ec72000cd1892f30a06d5e37973a198aa7b24eb05cfe22e89bd85872c66315",
+      "detail_member": "ritz_result.json",
+      "producer_plan_sha256": "8e3c51633447dba1952fad84231f9c030c2edecd0fd9b3e65c42544bd24ea574",
+      "artifact_id": 15789874685,
+      "zip_bytes": 14182619,
+      "zip_sha256": "b61b4dc57ffef6bb70a4fc62b3ee3910fb7df46a4dae28722edc6f401d8189df",
+      "allowed": 1028,
+      "axis": "fixed/synchronous, decreasing 310°, h=0.8 mm, K16 to K20, M8, 48 x 1536 fingers, penalty 128 N/mm^3"
+    }
+  }
+}
