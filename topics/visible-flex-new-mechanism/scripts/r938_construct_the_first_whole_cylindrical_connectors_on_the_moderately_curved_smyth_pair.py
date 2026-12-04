@@ -38,6 +38,7 @@ def main():
         warm.append(rec)
         if min(d['dwell'])>0 and d['den']>1e-4:candidates.append((float(trial.cost),trial.x))
     print('MODERATE_TRUE_TURNS',json.dumps(warm),flush=True)
+    (out/'warm-turn-checkpoint.json').write_text(json.dumps(warm,indent=2)+'\n')
     hard=None;history=[]
     if candidates:
         _,z=min(candidates,key=lambda a:a[0])
@@ -56,9 +57,11 @@ def main():
             history.append(dict(initial_norm=before,final_norm=float(np.linalg.norm(sol.fun)),
                         used=bool(valid),nfev=sol.nfev,njev=sol.njev,trial=sol.x.tolist()))
             if valid:z=sol.x
+            (out/'joint-fit-checkpoint.json').write_text(json.dumps(dict(parameters=z.tolist(),history=history),indent=2)+'\n')
         diag=[]
         for n in cfg['axis_held']:
             d=ax.read(z,n);row=axisread(ax,d,max(1,n//170))
+            row.pop('min_k',None)
             row.update(positive_dwells=d['dwell'].tolist(),shared_central_length=float(d['overlap']),
                 actual_terminal_error=float(d['closure']))
             diag.append(row)
