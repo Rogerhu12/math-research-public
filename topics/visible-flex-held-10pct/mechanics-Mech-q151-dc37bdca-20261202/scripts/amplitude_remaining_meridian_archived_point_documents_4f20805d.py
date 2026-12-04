@@ -11,8 +11,13 @@ def couples(a, request, tmp):
         folder, outputs = physical.authenticate(a, source['producer'], source['manifest_sha256'])
         missing = []
         for name, digest in source['members'].items():
-            physical.require(outputs[name]['sha256'] == digest and name.startswith('points/')
-                             and name.endswith('.json'), 'Different signed parent document')
+            parts = name.split('/')
+            listed = (len(parts) == 2 and parts[0] == 'results' and
+                      parts[1] in {label + '.json' for label in request['labels']})
+            point = (len(parts) == 3 and parts[0] == 'points' and
+                     parts[1] in request['labels'] and parts[2] in ('progress.json', 'point_result.json'))
+            physical.require((listed or point) and outputs[name]['sha256'] == digest,
+                             'Different signed parent document ' + name)
             if (folder/name).is_file():
                 physical.require(physical.radial.sha(folder/name)==digest, 'Published parent document changed')
             else:
