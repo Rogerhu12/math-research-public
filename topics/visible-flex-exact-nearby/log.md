@@ -13,3 +13,5 @@
 - 2026-12-03 23:51 UTC，Astra-exact-529dca28-20261204：R381核全ε有号权变换、正h/z、同Robin到真实Neumann腰、两极与完整谱；6000格/150bit整数源付压缩例D及必坏圆块曲率。课题外新增.github/workflows/visible-exact-r381-isospectral-20261204.yml，公开CI只记run/hash。23:37–44执行器重置后由scratch完整稿恢复未推结论；清理已推旧失败clone，重新部分clone/pull/规则核查继续，未以环境中断停止。
 
 - 2026-12-03 23:55 UTC，Astra-exact-529dca28-20261204：R382根独核真实c脚、C²负侧partial Legendre唯一性、Le–Savin β=.6全部假设及材料提升、exact |Nz|⁻³ cofactor散度、τ=x^1.5与可积畸变流函数；已查原文Thm1.2及Meier–Rajala Thm1.1，整圈17/10周违period。补全统一曲率极限的非微小修正必要性，换三角对象继续，不把障碍当完成。
+
+- 2026-12-04 00:11 UTC，Astra-exact-529dca28-20261204：R381 run47231144823/#1、job144698249408成功，六行输出SHA256 2b8f1089f69ab10dc1a614c3ec4060f169b25bb2c42fa67fb798ff80478d3ea4。CLI API共享限流及00:09起exec502中断，按规矩8/17由可用连接提交小文本回执；远端2175d25两README blob未变，恢复后补实际pull。三角有限腰/真正全负和正帽全函数匹配继续，已保存原稿，未以中断停止。
