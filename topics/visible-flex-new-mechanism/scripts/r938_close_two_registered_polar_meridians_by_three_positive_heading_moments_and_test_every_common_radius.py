@@ -50,7 +50,7 @@ def make(trial,theta,position,R,B,terminal,polar):
     C=m.Curve(y,theta,B);matrix,v=C.moments(18);A=matrix@waves.T
     weights=np.linalg.solve(A,np.r_[R,position]-v-matrix@b)
     if np.min(weights)<=0:return None
-    return C,b,waves,weights,np.array([middle,theta/B,R-theta/B,middle-np.arccos(1.)])
+    return C,b,waves,weights
 def certified(C,base,W,R,position,nsub):
     # Exact statement for the dyadic headings, R and target positions supplied to this model.
     # Every nonnegative density is integrated exactly on each polynomial cell for the mass,
@@ -82,11 +82,11 @@ def certified(C,base,W,R,position,nsub):
     if min(k for k,_ in bounds)<=0:return None
     return bounds
 def build_axis(theta,position,R,B,terminal,polar,scales):
-    tried=[];loose=None
+    tried=[]
     for z in scales:
         r=make(z,theta,position,R,B,terminal,polar)
         if r is None:tried.append([z,'outside']);continue
-        C,base,W,w,unused=r
+        C,base,W,w=r
         for n in (24,96,256):
             boxes=certified(C,base,W,R,position,n)
             if boxes is None:continue
