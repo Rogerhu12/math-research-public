@@ -56,6 +56,11 @@ def sqrt_upper(v,bits=72):
     return F(k,1<<bits)
 
 
+def dyadic_upper(v,bits=72):
+    scale=1<<bits
+    return F(-((-v.numerator*scale)//v.denominator),scale)
+
+
 def certificate(w,out,subdivisions=8192):
     start=time.perf_counter_ns();g=w.g
     a,b,c,k=map(lambda v:F(float(v)),(g.a,g.b,g.cut,g.bump));width=1-c
@@ -101,7 +106,9 @@ def certificate(w,out,subdivisions=8192):
         gap=1-rho_hi*rho_hi*vabs*vabs
         if gap<=0:
             stop='The comparison slope denominator was not certified';break
-        ds=(r-l)/qp[0];dJ=ds*sqrt_upper(-kb[0]/gap)
+        # Directed common-denominator bounds prevent irrelevant denominator growth
+        # when adding a long prefix; every rounded quantity remains an upper bound.
+        ds=dyadic_upper((r-l)/qp[0]);dJ=dyadic_upper(ds*sqrt_upper(-kb[0]/gap))
         angular+=dJ;length+=ds
         acc=(-kb[1])*l/qp[1];normal=rho_lo*acc
         row=dict(radial_interval=[str(l),str(r)],q_bounds=list(map(str,qp)),
