@@ -49,11 +49,12 @@ def magnitude(rep):
                     5*w['penetration'][1]/w['pole_height'],*w['column_errors'],max(w['maximum_center_radius']/1.25-1,0.)] for w in rep],axis=0)
 
 
-def proposals(m,D,r,fam,x,S,opt,trust):
+def proposals(m,D,r,fam,x,S,opt,trust,include_newton=True):
     n=m.n;B=m.block;out=[]
     for name,mask in [('new_pose_and_free_world',np.r_[np.ones(7),np.zeros(2*B),np.ones(3*B)].astype(bool)),
                       ('both_material_coordinates',np.r_[np.zeros(6),np.ones(1+2*B),np.zeros(3*B)].astype(bool)),
                       ('coupled_pose_labels_world',np.ones(n,bool))]:
+        if not include_newton:continue
         w=np.zeros(len(r))
         for k,g in enumerate(opt['families']):
             ids=fam==k;v=abs(r[ids])
@@ -122,7 +123,7 @@ def main():
             trust=op['trust_levels'][min(stalls,len(op['trust_levels'])-1)]
             part=[g.derivative_rows(x,op) for g in work]
             D,r,fam=[np.concatenate([q[j] for q in part]) for j in range(3)]
-            ds,lp=proposals(model,D,r,fam,x,smooth,op,trust);rec=dict(iteration=it,lp=lp,proposals={n:v.tolist() for n,v in ds},trials=[],accepted=False)
+            ds,lp=proposals(model,D,r,fam,x,smooth,op,trust,include_newton=stalls==0);rec=dict(iteration=it,lp=lp,proposals={n:v.tolist() for n,v in ds},trials=[],accepted=False)
             if it==0:
                 v=np.sin(.419*(np.arange(model.n)+1))
                 for g,q in zip(work,part,strict=True):
