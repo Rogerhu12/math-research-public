@@ -32,6 +32,8 @@ R1122已把原upper轨精确为r=p−h−1+ε，原先剩余的一格是1−ε�
 
 **完整 C_q 的新存在门。** 邻题 ShaPair R37/R39 已把普通素数问题接到固定 X₀(32) 的实际二阶模符号类 C_q∈H₁(X₀(32),Z/n)，n=(q−1)/2。对每个有限排除集 S，原 primitive shifted-prime 筛给无穷 q，使 n 的全部素因子是 S 外普通素数；其中某一个整个 C_q 非零就给原固定两曲线之一的一个新成功 p。须证明这个整体存在命题。分项、Fricke 对、固定 p₀ 分量和非退化算术高度矩阵均不能排除整个加权和相消；这些信息已经由原 governing 构造取得，不另算跨 p 进展。
 
+**已取得的原点横向输入。** [R1135](results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md) 对任一固定 Gaussian 曲线的非挠有理点 P 及 d≥2，给每个大分裂 ℓ 的普通 p 见证 ord(P mod p)∈{ℓ,2ℓ}、d∤v_p(log P)，并有 ≫log X/loglog X 个 p≤X。已证但非主门：rank-two strict usual Selmer 的余秩仍是 1+c_p，与点局部格指数无关；变到 strict 点基的 height determinant 因子是 log(P)²。旧 R127/R131 的分母归一化还消掉这个深度，留下整个原 p-unit 的 Fermat 和。须证明控制该全局分子的新输入。
+
 R1110每个大惰p有Linnik辅助ℓ的原scalar-line单位非p幂。R1111指定增长H_m角色有长轨，多个m不能合并为同一个fullΔ角色。R1112半维筛给无穷双惰p,ℓ、p∥ℓ+1、真Hall height o(p)和多个全阶Δ长轨，尚未指定完整ω末端。R1117两物理log坐标的2(p−1)个转移在Qbar独立，D/J特征0非零；需在可用射线精度内的估值界。R1116未Hall首导的非零密度不能搬进odd Hall迹，后者特征0首导全零。
 
 R1100惰无权Hecke和0；R1101原packet异值、R1107固定Gaussian四元数壳的真实幂余、R1108同源环后的运输角非零都保原标记。尚欠原入射全平均。R1109固定r11塔所有深层有新角色，但真canonical norm是原κ乘单位；新支非零不改旧迹可能为零。

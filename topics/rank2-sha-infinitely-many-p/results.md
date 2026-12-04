@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
+- **R1135（已证明）**：[固定有理点的普通素数非整除深度与计数](results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md)。每大 Gaussian 素数范数 ℓ 给原固定点的普通见证 p，ord(P mod p)∈{ℓ,2ℓ} 且 d∤v_p(log P)；Faltings 覆盖与正则高度给计数 liminf 常数 1/(4ĥ(P))。付 Gaussian 惰支持排除、残余特征排除、覆盖连通及属、原深度等式、计数和 strict usual Selmer 精确列；不把点局部深度当 Sha 余秩或调节子非零。
+
 - **R1134（已证明）**：[同一真实平面的一个例外严格方向](results/R1134-one-exceptional-strict-direction-in-a-genuine-ring-class-plane.md)。实际严格长度轮廓为 (2,1,…,1)，每个 cyclic trace 的 whole Sha 为零；固定 D 双侧提升、两位 commutator、三标量插值及真 Kummer 局部条件给完整构造。uJ/uJ² 留同循环整格及共同 cap 线而全 H¹ 分别 p²/指数 p；原点分支仍不可能有 p² WC 核。即使实际可除 cap 成功也仍容纳原正余秩，主目标未解。
 
 - **R1133（已证明）**：[原平面的整 WC 限制核与严格半线性障碍](results/R1133-maximal-order-capitulation-and-the-strict-semilinear-obstruction.md)。G=C_p² 的全增广有理表示格 C 有全阶 H¹ 类 iff C≅J；真实嵌入即 K=uJ。严格全方向 π 指数要求 u 的线性因子在全部 F_p 角非零，半线性复共轭却迫其为 F_p 射影点，矛盾；故整个 WC 核被 p 杀、旧 Div(U)[p] 全范数为零。非严格旧 Sha 分支 p² 核 iff K=J，核恰 W/p²、p 倍恰 Wa，仍未付可除成员资格或跨 p 非零。

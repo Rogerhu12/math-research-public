@@ -19,6 +19,8 @@
 
 ## 本会话新结论
 
+- **R1135**：[固定原有理点的普通素数深度](results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md)。每个固定 d≥2、每个大分裂辅助 ℓ 都有普通 p 使 ord(P mod p)∈{ℓ,2ℓ} 且 d∤v_p(log P)，计数 liminf≥1/(4ĥ(P))·log X/loglog X。Gaussian 共轭排除惰支持，固定高属覆盖给存在，实际高度给计数。严格 usual Selmer 仍有余秩 1+c_p；点深度非整除不控制原 c_p，未给 Sha 成功素集。
+
 - **R1134**：[真实例外严格方向](results/R1134-one-exceptional-strict-direction-in-a-genuine-ring-class-plane.md)。同一真实平面一个方向严格长度恰二、其余恰一，每个循环迹核 whole Sha=0。二阶双向 cochain 与三点插值排除第三层；同循环数据的 uJ/uJ² 模型证明该轮廓不决定全平面 cap。即使实际可除 p²-cap 成功，cor Div(U)[p]=pH 仍与旧正余秩相容，不能单独完成目标。
 
 - **R1133**：[同一原平面的整 WC 核与严格半线性障碍](results/R1133-maximal-order-capitulation-and-the-strict-semilinear-obstruction.md)。全阶 H¹ 类等价于实际迹零格是增广格；严格原线的复共轭作用排除它，整个原 WC 核被 p 杀且原 Div 的 p 阶全范数为零。非严格旧 Sha 线有 p² 核 iff K=J，成立时核恰 W/p²、p 倍恰旧线；仍须原 Sha 的可除成员资格。由此关闭整个 R1131 严格平面范数路线。
@@ -28,7 +30,7 @@
 ## 本会话正在做的事
 
 1. R1132–R1134 已完成统一/例外严格轮廓的真实局部与整格比较。停止把更深 cap 当独立矛盾；若继续此支，必须给同一 U/I 上约束原 c 的独立上界。优先检验邻题 R37/R39 先选辅助 q 再选研究 p 的完整 C_q：每个有限排除集 S 都须有筛出 q 使整个类非零，不能以个别非零项替代。
-2. 对原复合除点纤维单位和类的横向非零继续推导，保留同一原完整角色及有限精度问题。
+2. R1135 已给原固定点真正跨 p 非整除及计数，但原高度证书用 p-unit 的整个 Fermat 加权和，分母深度已被归一化消去；下一输入必须控制原整体高度分子/完整 C_q，不能把点深度的奇性当调节子奇性。原复合除点纤维单位分支保留完整角色及有限精度问题。
 3. 专职全局代理维护准确缺口，核对邻题与外部主文献，评估是否应改变固定对象或存在性表述。另两代理负责局部推导；均为 gpt-6.2-astra / ultra。
 
 ## 运行与规则读点
@@ -42,8 +44,10 @@
 - 每条完整新结论单独提交推送，不 force；终端恢复即优先 native git。API fallback 同样用最新 main 为父提交并只作 fast-forward。凭据仅临时命令行，不入文件。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实 pull：2026-12-04 21:05:24 UTC，已读 b0264b397c58c611473b188b13621ae641747c1c；根/课题 README 无未读变化。
+公开真实 pull：2026-12-04 21:20:26 UTC，已读 779070b901ea2b884fc03d0e3b4bdd1ea6c8a60d；根/课题 README 无未读变化。
 私库真实 pull：2026-12-04 21:04:02 UTC，已读 f0f0527ecf9e99b1175c4973ba39078f0558ebfd；根 README 无变，QUEUE 本会话已登记。
 <!-- END_NATIVE_RECEIPTS -->
 
 - 2026-12-04 20:38 UTC：exec-server 连续 502；R1132 已确认 native 推送 31474d52220a4d39b5af826a73a6d7b308530eba。依根规矩用小文本 API 发表 R1133；规则 API 核对 main 23e4e8f50721f10fbe0a05c49f78d445b0e65b49，两 README blob 均无变化。这是 API 读取点，不冒充 native pull。
+
+- 2026-12-04 21:18 UTC：R1135 第一次本地写入失败，完整文本保留；执行器恢复、共享盘空余恢复后继续 native 发布。规则 API 核对 45db0d31d1d0c434ef255811a766a9fd5b24d5fb，两 README blob 均同上；此 API 点不代替真实 pull。

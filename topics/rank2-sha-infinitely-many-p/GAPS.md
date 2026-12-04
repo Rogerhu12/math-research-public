@@ -26,6 +26,18 @@ $$
 
 原 CM 函数、复合单位、增长支撑、中央系数、E389 和其它高权门仍按归档继续。上述三项是不同充分输入，不宣称当前文献已证明其中任何一项。
 
+## 2A. 真正取得的无限素数输入及它的边界
+
+R1135 已无条件证明：固定 $E_A:y^2=x^3+Ax$、非挠 $P\in E_A(\mathbf Q)$、$d\ge2$ 和有限排除集，对每个大 $\ell\equiv1\bmod4$ 都有普通 $p$ 满足 $\operatorname{ord}(P\bmod p)\in\{\ell,2\ell\}$ 及 $d\nmid v_p(\log_E P)$；相应 $p\le X$ 的个数具有下界 $(1/(4\widehat h(P))+o(1))\log X/\log\log X$。这是原固定点的真正横向信息，但尚不是 Sha 有限的无限素集。
+
+rank-two 的实际 strict usual Selmer 有精确序列
+$$
+0\to(\mathbf Q_p/\mathbf Z_p)\oplus\mathbf Z/p^{e_p}
+\to\operatorname{Sel}_{\mathrm{str},p^\infty}
+\to\Sha(E/\mathbf Q)[p^\infty]\to0,
+$$
+其中 $e_p$ 是原点局部对数格指数。因此点深度只控制左端有限部分，右端余秩仍未知。原 R127/R131 的实际证书另要求完整的 p-unit Fermat 加权和非零；它不是该深度的奇偶。新结果缩小了局部点的横向缺口，尚未缩小唯一完成门。
+
 ## 3. 平面路线：必须有独立约束，cap 不是矛盾
 
 R1131 在同一真实 $C_p^2$ 平面同时构造全部循环方向；R1132 证明整个 full trace Sha 有限并被 $p$ 杀。R1133 证明统一严格轮廓的整个原 WC 限制核被 $p$ 杀，因此旧 Div 的 $p$ 阶范数为零，关闭原路线。R1134 已真正构造严格长度 $(2,1,\ldots,1)$，各循环 trace 的 whole Sha 仍为零。它补上一个局部构造，但没有限制原可除余秩。
