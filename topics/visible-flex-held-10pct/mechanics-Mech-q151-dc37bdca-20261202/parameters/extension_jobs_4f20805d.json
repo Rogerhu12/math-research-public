@@ -1,15 +1,14 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Refine the azimuthal displacement space of one held shell, the material strain peaks at one measured saddle, and the angular first variations of a measured well–saddle pair.",
+  "purpose": "Measure the first downhill material-phase seed of an actual polar-released held shell and continue the five existing D150 zero-amplitude terminal connections.",
   "source_parameters": [
-    "parameters/contact_H040_soft_270_M12_M16_on_signed_fine_pads_4f20805d.json",
-    "parameters/fold_a90_original64_K81_h005_actual_saddle_material_peaks_512_4f20805d.json",
-    "parameters/fold_K65_M7_measured_a90_h005_material_angles_4f20805d.json"
+    "parameters/contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.json",
+    "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H040-soft-out270-K24-M12-to-M16-same-fine-pads",
-      "script": "contact_H040_soft_out270_on_finer_pads_M12_to_M16_4f20805d.py",
+      "name": "contact-H020-released-pole-K16-actual-downhill-material-slide",
+      "script": "contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -18,20 +17,18 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H040_soft_270_M12_M16_on_signed_fine_pads_4f20805d.json",
+        "{task}/parameters/contact_H020_K16_actual_polar_release_downhill_slide_4f20805d.json",
         "--plan-sha256",
-        "18b4dfc1f9327e6c9e3992e1f17cc1c427d631238c86ebefe25ea533e091e175",
+        "c58c21bf9016d0b0d48837e6a76777dd1afeb0f8910ab823a46b06fde6a9ade1",
         "--minutes",
-        "270",
+        "265",
         "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
+        "3500"
       ]
     },
     {
-      "name": "escape-a90-original64-actual-K81-h005-saddle-material-peak512",
-      "script": "fold_actual_saddle_material_peak_half_4f20805d.py",
+      "name": "D150-original48-five-terminal-connections-from-actual-a45-step13",
+      "script": "amplitude_D150_zero_connections_with_positive_curve_figure_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -40,29 +37,16 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_a90_original64_K81_h005_actual_saddle_material_peaks_512_4f20805d.json",
+        "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json",
         "--plan-sha",
-        "320b242761d4434b5a4d8f1037aef210d58721254258aba8ff087eb9f107a580",
+        "76aa14d7af050d1f2000ae79a67a051fe418011ee75762ab396eeda609fea148",
         "--minutes",
-        "250"
-      ]
-    },
-    {
-      "name": "escape-a90-original64-K65-M7-h005-actual-pair-odd128",
-      "script": "fold_measured_M7_wall_material_angles_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_K65_M7_measured_a90_h005_material_angles_4f20805d.json",
-        "--request-sha",
-        "7f96ccc748371993a4c36458b6d8e666eff6d767aea79c0f7f925fa2655ff20f",
-        "--minutes",
-        "267"
+        "266",
+        "--max-steps",
+        "110",
+        "--stream",
+        "--resume",
+        "47224326225/1/D150-original48-five-actual-i23-meet-common-zero/15805334863/76de30723c4163208890827a3e58bd2655e8ab1b418970ef56c005b33ecb4984"
       ]
     }
   ]
