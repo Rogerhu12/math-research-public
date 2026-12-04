@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_close_the_two_polar_meridians_and_their_shared_metric_with_the_actual_diameter_and_ordered_ball_constraints.py",
-  "source_git_blob": "01b54016a21b868d774d2107ba0d7992b771aca3",
+  "source_git_blob": "66b2205b4e13c7424d0cd58f7ad8d5e7b79e500c",
   "dependency_blobs": {
     "scripts/r938_close_both_real_polar_axis_positions_before_solving_the_two_shared_metric_moments.py": "fa0683cf5203c62ae04eb075ccddb727b3ff525a",
     "scripts/r938_close_two_real_polar_meridians_under_their_compatible_gauss_curvatures_and_registered_quarter_frames.py": "cf43d4fa87650ba20776211bed0e5e223d9b4d20",
