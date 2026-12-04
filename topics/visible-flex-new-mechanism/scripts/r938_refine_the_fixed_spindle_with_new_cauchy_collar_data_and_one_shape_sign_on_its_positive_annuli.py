@@ -66,12 +66,16 @@ def main():
                 old={key:f[name] for key,name in [('theta','theta'),('u','material_u'),('rho','rho'),('rhot','rho_theta'),('body','final_unprojected_radial_frame')]}
                 if len(old['theta'])!=32768:raise ValueError('Expected the resolved parent circle')
                 old['state']=f['residual_C_and_signed_Y'][-1];old['v']=float(f['meridian'][-1,1]);old['p']=float(f['meridian'][-1,0])
-            cauchy,history=cc.develop(M,knobs,old,cut,full,co,keep)
-            fine=history[-1]
-            good=fine['maximum_raw_Gram']<co['accept_raw_gram'] and fine['maximum_raw_k']<co['accept_raw_k']
-            if fine['change_from_coarse'] is None or np.max(np.array(fine['change_from_coarse'])[:,0:3])>co['accept_first_difference']:good=False
-            doc['cauchy_target_retained']=bool(good)
-            if not good:cauchy=None
+            try:
+                cauchy,history=cc.develop(M,knobs,old,cut,full,co,keep)
+                fine=history[-1]
+                good=fine['maximum_raw_Gram']<co['accept_raw_gram'] and fine['maximum_raw_k']<co['accept_raw_k']
+                if fine['change_from_coarse'] is None or np.max(np.array(fine['change_from_coarse'])[:,0:3])>co['accept_first_difference']:good=False
+                doc['cauchy_target_retained']=bool(good)
+                if not good:cauchy=None
+            except (ArithmeticError,ValueError) as ex:
+                cauchy=None;doc['cauchy_target_retained']=False
+                doc['cauchy_failure']=dict(type=type(ex).__name__,detail=str(ex),traceback=traceback.format_exc());save()
         else:doc['cauchy_target_retained']=False
         for i,b in enumerate(banks):
             b['CG']=np.zeros_like(b['six']);b['given']=np.zeros_like(b['s'],dtype=bool)
