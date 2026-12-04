@@ -1,0 +1,61 @@
+{
+  "origin": {
+    "run": "47335814193",
+    "case": "contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5",
+    "source_sha": "7cf409a101a2643e60d0940e21ebd28cd17fdd9d",
+    "receipt_path": "results/runs/47335814193/extension-1-contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5/run.json",
+    "receipt_sha256": "81017d265c366bc2af7b2dbf0f014093890e4eb725faffa41d7af53bf598a0e0",
+    "artifact_id": 15858871922,
+    "zip_bytes": 599521,
+    "zip_sha256": "76d0727695f3ef0db7b7dbe514f2c92a1809ae9593c84e4a8f6d7325d37f1b7b",
+    "producer_plan": "parameters/contact_H040_soft_free_out270_K24_M16_actual_G3_material_G5_4f20805d.json",
+    "producer_plan_sha256": "1c8c82cb4b017f7318a6489c202af6c5a4fcd250b003849dec64423d894ee9d9",
+    "producer_sha256": "13df5f19f6b57e65ec0c6b1c199fd8769c0af775045c9e3469bff4699adaf680",
+    "terminal_sha256": "f2efcef43dca6148e63436c8317166559f458e0c972a0a70131105a15a95f026",
+    "endpoint_sha256": "079581011da9f74bc13e8b457d826a05b1ddbd763392d0283ba0908ea078b607",
+    "x_sha256": "7bed1d508f5fa692b71f15b7d2efa5811744b7e2aaac91949ec1ea7128392509",
+    "d_sha256": "59e4965f50f52afa57367b24b67bd53f3cef8211126008d9de087f9decfdda28",
+    "frame_sha256": "c77dce6b1fc28bc5861e40cfa02c7f6db51cd463a1ab21a4d16f80bb299e848e",
+    "spectrum_sha256": "31e9a0de2576086b89bf22383571e6374645f792eb8cb346e6374ae49710fb1b",
+    "theta_deg": 270,
+    "index": 54
+  },
+  "original_x": "7bed1d508f5fa692b71f15b7d2efa5811744b7e2aaac91949ec1ea7128392509",
+  "original_d": "59e4965f50f52afa57367b24b67bd53f3cef8211126008d9de087f9decfdda28",
+  "opening_N": [
+    2.2082519615168046,
+    2.208251962429567
+  ],
+  "travel_mm": [
+    2.2082519615206984,
+    2.2082519624283368
+  ],
+  "full_allowed": 2399,
+  "spectrum": {
+    "dimension": 2399,
+    "classification": "resolved_positive",
+    "active_side_lowest": 0.0006059865024457369,
+    "tolerance": 0.0002,
+    "projected_inf": 7.187961434951262e-07
+  },
+  "gradient_shapes": {
+    "shell_gradient": [
+      2403
+    ],
+    "contact_gradient": [
+      2403
+    ],
+    "contact_travel_gradient": [
+      2
+    ],
+    "spring_gradient": [
+      2
+    ],
+    "projected_total": [
+      2399
+    ]
+  },
+  "registered_gradient_inf": 7.187961452183571e-07,
+  "native_basis_identity": "1965544dcb36b91eb4cd2e99775a882cb76a80a36b37d133a0144b43d98df69b",
+  "new_shell_or_contact_integrations": 0
+}

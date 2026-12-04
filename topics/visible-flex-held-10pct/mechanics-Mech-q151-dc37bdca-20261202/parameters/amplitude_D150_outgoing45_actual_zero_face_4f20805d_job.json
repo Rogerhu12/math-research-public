@@ -1,0 +1,20 @@
+{
+  "name": "D150-outgoing45-own-zero-face-and-one-sided-KKT",
+  "script": "amplitude_D150_outgoing45_actual_zero_face_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_D150_outgoing45_actual_zero_face_4f20805d.json",
+    "--plan-sha",
+    "2f0646144de156a3ed29a2b66c737e2e84e16f1250fdccc80a10a04f7b5c5f8d",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "80"
+  ]
+}
