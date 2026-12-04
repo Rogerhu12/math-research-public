@@ -94,3 +94,39 @@ class Shape:
         return X
     def field(self,x,phi,p,table=None):
         return self.apply(self.prepare(x,phi,table),p)
+
+def hard_bounds(left,cap,lo,hi,recipes):
+    """Bound the finite Fourier lower rim and the analytic upper spindle before choosing a body."""
+    from flint import arb,acb,ctx
+    from fractions import Fraction
+    ctx.prec=112
+    def ar(x):
+        v=Fraction.from_float(float(x));return arb(v.numerator)/arb(v.denominator)
+    S,H,cut,h,axis,L=cap;S,H,cut,h,L=map(ar,(S,H,cut,h,L))
+    upper=cut+L*(1-ar(hi))/S
+    if not (upper<arb('.60') and h>arb('.92') and h<=1 and H>=S):raise ValueError('Upper rim left the circular comparison range')
+    y=upper.sin();eps=S*((1-h)*(1+(1+(upper/h)**2).sqrt())+(1-h*h)*y**3/(6*(1-y*y)))
+    # The round cap lies in B(H), and at its rim the horizontal length is S*sin(upper).
+    top_norm=H+eps;top_horizontal=S*y-eps
+    C=np.asarray(left.coefficients(np.array([lo]))[0][0]);n=min(45,len(C));N=256
+    data=[[acb(ar(v.real),ar(v.imag)) for v in row] for row in C]
+    tail=sum((sum(abs(q) for q in row) for row in data[n:]),arb(0))
+    sec=sum((int(k)**2*sum(abs(q) for q in row) for k,row in enumerate(data[:n])),arb(0))
+    first=sum((int(k)*sum(abs(q) for q in row[:2]) for k,row in enumerate(data[:n])),arb(0))
+    pi=arb.pi();delta=2*pi/N;upper_norm=arb(0);upper_z=arb(0);lower_xy=arb(10)
+    for j in range(N):
+        theta=delta*j;w=acb(theta.cos(),theta.sin());power=acb(1);a=[arb(0),arb(0),arb(0)]
+        for row in data[:n]:
+            a=[v+(power*q).real for v,q in zip(a,row)];power*=w
+        val=sum(v*v for v in a).sqrt();xy=(a[0]**2+a[1]**2).sqrt()
+        upper_norm=upper_norm.max(val);upper_z=upper_z.max(abs(a[2]));lower_xy=lower_xy.min(xy)
+    err=sec*delta**2/8+tail;upper_norm+=err;upper_z+=err;lower_xy-=first*delta/2+tail
+    fixed=[]
+    for B,Bs,w0,w1 in recipes:
+        capmin=(ar(Bs)**2-H**2).sqrt()
+        low=ar(.24).min(capmin)-arb(3)/16*(ar(w0)+ar(w1))
+        gap=ar(Bs)-top_norm.max(upper_norm)-ar(w0)
+        fixed.append(dict(positive_lower=str(low),hard_upper_identity_margin=str(gap),
+                passed=bool(low>0 and gap>0 and lower_xy>ar(.24)+ar(.047) and top_horizontal>ar(.24)+ar(.047) and upper_z<H)))
+    return dict(lower_rim_norm=str(upper_norm),lower_rim_abs_z=str(upper_z),lower_rim_horizontal_floor=str(lower_xy),
+                upper_disk_norm=str(top_norm),upper_rim_horizontal_floor=str(top_horizontal),round_comparison_error=str(eps),recipes=fixed)
