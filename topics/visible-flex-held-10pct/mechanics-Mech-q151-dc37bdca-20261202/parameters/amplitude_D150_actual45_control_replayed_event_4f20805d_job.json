@@ -1,0 +1,20 @@
+{
+  "name": "D150-actual45-own-zero-face-complete-material-control-replay",
+  "script": "amplitude_D150_actual45_control_replayed_event_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_D150_actual45_control_replayed_event_4f20805d.json",
+    "--plan-sha",
+    "de658a12be0f41bfe264c797c91b68d3f766c24eec7c087b92dda9e4aedead2b",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "80"
+  ]
+}
