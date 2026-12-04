@@ -529,3 +529,14 @@
 - **条件整数证书与数值证据：** [三份完整位置的多纬宽度与8个早硬口](notes/2026-12-03-47181255791-the-three-returned-position-width-certificates-and-the-earlier-released-rim.md)，run47181255791。分别恢复cddff/7c8/cdcb并各付72证，0旧拟合；±.001/r=.28全身必要g误差分别≥.65782960/.04691650/.40601398。选择释放至cut68，完整新桥和母图包盒仍待做；补回先前未执行的五圈二jet盒，未排格如实列出。
 
 - **已证明（条件判据）：** [每一完整空间纬圈的真刚体运动容量](results/the-full-mixed-metric-capacity-of-rigid-latitude-motions-on-one-fixed-material-sphere.md)。按实际周长付G，F成为六列全角线性投影加一个角原点，E仍为真实横速度二次方程；完整SE3末姿态和全正常管仍须解。非恒实际角速使用带权七列及全部Gram矩阵，小奇异值截断不充排除。
+
+
+## 2026-12-04 03:25 — 真全谱整盘、完整双口与新实体
+
+[长腰至极的长度](results/R938-the-turn-from-the-long-waist-to-a-central-pole-forces-a-minimum-remaining-arclength.md)main3c969679给L>1.205及反镜近等距gap；[47257977559实返](notes/2026-12-04-47257977559-a-longer-registered-polar-disk-and-the-actual-full-spectrum-spatial-fit.md)main68dd2ae0有向L旧上1.196314656、需下1.206475409、ε≥.01705889454。新同(q,H)全盘已有真实输出，细Gram .461044、κ6.43613、有限法半径.158624仍失败。50新双镜/11新SE3步已经付，0重复旧肩/12GN；从完整084dab47位置继续，软罚后的曲线不继承预选镜。
+
+[变K正帽凸Gauss能量](results/R938-one-convex-curvature-gradient-energy-controls-a-whole-positive-dome-with-varying-material-curvature.md)mainc042e337：在正K、C<4、v与K′适配时，精确Codazzi+正锥和一个凸二次能量界迫整个Gauss；跨赤道固定非均值ell迹后两门仍凸。边值是否可行、外混合环/全嵌入厚度另证。
+
+[47256360936两整硬口](notes/2026-12-04-47256360936-the-two-whole-spindle-rims-on-all-eight-positive-curvature-sign-assignments.md)maina1be5a5f：全部8正K符号在512标签和4160有向格均尚留一个全局Spin支，3×4不严排；不抵消原纬向反例，负见证下界不是全角上界。已从eeb1实际曲线触发17096156，联合p/两镜/L/H且共用R的曲率与法球预算。
+
+[47256125231新宽镜](notes/2026-12-04-47256125231-the-signed-radius-restores-the-mirror-diameter-and-a-short-elliptic-island-remains.md)maine3218225：8迭代64试/7采用，恢复直径-肩曲率必要预算；但288格首站正K岛3×4+1.495576919，真实整图未成立。继续从79a774b8定义整入口非正K和全弧长符号分片，并直接测同一新Cartesian整桥。
