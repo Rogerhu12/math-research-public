@@ -39,6 +39,7 @@ class NestedCaps:
         self.a=cut+width/3;self.b=cut+width
         nodes,w=np.polynomial.legendre.leggauss(order);self.nodes=(nodes+1)/2;self.weights=w/2
         self.q_residual=0.;self.min_negative_hessian=np.inf
+        self.center_delta=2.0
         if not 0<self.a<self.b<.9 or not .97<h<=1 or not 0<r<S*h:raise ValueError('Outside the positive polar support chart')
 
     def axial(self,z):
@@ -147,7 +148,24 @@ class World(base.RoundWorld):
         if active.any():
             other,_=curve.branch(N,np.where(active,k,q));C,_=mix.mix(A,other,N,self.within)
             A=[mix.select(active,c,b) for c,b in zip(C,A)]
-        upper=self.caps.center(N);center,_=mix.mix(A,upper,N,self.width)
+        cap=self.caps
+        # The round comparison uses the largest truncated disk of the
+        # entire nest. An outward bound on the nonround displacement is
+        # supplied by the independent all-angle arithmetic before use.
+        cn=n[:,2];sph=np.where(cn>=np.cos(cap.b),1.,np.linalg.norm(n[:,:2],axis=1)*np.sin(cap.b)+cn*np.cos(cap.b))
+        upper_bound=(cap.H-cap.S)*cn+(cap.S-cap.r)*sph+cap.center_delta
+        take=upper_bound+1e-10>=np.sum(n*mix.vals(A),axis=1)-self.width
+        center=A
+        if np.any(take):
+            subn=[subset(v,take) for v in N]
+            high=cap.center(subn);blended,_=mix.mix([subset(v,take) for v in A],high,subn,self.width)
+            center=[]
+            for old,new in zip(A,blended):
+                out={}
+                for key in old.c.keys()|new.c.keys():
+                    v=np.broadcast_to(old.c.get(key,0.),x.shape).copy();v[take]=new.c.get(key,0.)
+                    out[key]=v
+                center.append(J(out))
         mask=x<.19
         w=J.scalar(np.zeros(len(x)))
         if np.any(mask):
