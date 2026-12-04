@@ -1,0 +1,27 @@
+{
+  "source_commit": "41dc56d341bd22ac10278a14e019f577acb7f7d0",
+  "run_id": 47238973475,
+  "job_id": 144726324040,
+  "artifact_id": 15805136302,
+  "archive_sha256": "09bcde8dbb936f55d8d09cf019c89182c0b8179367ccd163330c6ce923681d1e",
+  "manifest": {
+    "path": "results/runs/47238973475/extension-1-escape-a90-h005-original64-K65-actual-M5-to-M7/run.json",
+    "bytes": 233809,
+    "git_blob_sha1": "a009823f3c1dab8028086d055e0e699b38ce2ac5"
+  },
+  "producer_plan": {
+    "path": "parameters/fold_actual_a90_h005_64ring_K65_M5_to_M7_4f20805d.json",
+    "bytes": 8464,
+    "sha256": "38b6497d77cc6c670bcdc29fb8be21f128b4e7ef619fa7d88b42701f34675542"
+  },
+  "result": {
+    "path": "results/runs/47238973475/extension-1-escape-a90-h005-original64-K65-actual-M5-to-M7/output/wall_results.json",
+    "bytes": 17427,
+    "sha256": "009ddc7b720cf5ad21e643c6662ebf2dacd285513ee60d8bb878e80c5ca616e4"
+  },
+  "embedding": {
+    "path": "results/runs/47238973475/extension-1-escape-a90-h005-original64-K65-actual-M5-to-M7/output/common_wall_M7_embedding.json",
+    "bytes": 7044,
+    "sha256": "c49f4f3d3c32d473a4b09a1a73244e83da62fa09986d61755599fedf6cf569fd"
+  }
+}
