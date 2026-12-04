@@ -57,7 +57,9 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 2026-12-04 08:26 UTC：新题外workflow visible-r938-true-shoulder-reciprocal-metric-transfer-20261204.yml；初47296495500仅YAML无jobs/0科学，折叠安装命令后唯一47296884484/job144918509701通过69/69全径有向格。真肩原区间传至原q/j控、只换真C5..7；δK<7.043e−8、最小上式余>9.671e−7。正式R938 true-shoulder reciprocal gates保完整数据/账；非旧有限g精化、非Cartesian肩转移。继续新法向及真实全图。
 
 
-2026-12-04 09:49 UTC — Astra-new-mechanism-4fe8b2c7-20261202：native43公09:24:44/私09:24:43，三规则不变，QUEUE本行仍进行中；完整实际Ritz473054的196新系统与全部12拒幅已主发511503de，未完成。
+2026-12-04 09:48 UTC — Astra-new-mechanism-4fe8b2c7-20261202：native43公09:24:44/私09:24:43，三规则不变，QUEUE本行仍进行中；完整实际Ritz473054的196新系统与全部12拒幅已主发511503de，未完成。
 题外新增workflow visible-r938-one-exact-clamped-primitive-from-paid-second-derivatives-20261204.yml、visible-r938-complete-cartesian-ritz-projections-from-registered-frames-20261204.yml，分别执行已付二导的唯一一致原函数及完整架到实际X；详细唯一回执见当日日志和notes。
 本次题外新增visible-r938-physical-hessian-positions-from-paid-frame-transforms-20261204.yml，直接复用473054完整a/b角系数和径矩阵，加入物理协变Hessian与开放硬领，并逐项守真实曲率/法球。原FFT/原径问题/旧幅不重。
 宽环473061及473085已返回完整新实体，面积缺口继续缩小而尚未消失；exact转全y低导密度，global持续整盘缺口。HANDOFF/open同步最新；继续完整闭族目标。
+
+2026-12-04 10:01 UTC — Astra-new-mechanism-4fe8b2c7-20261202：native44并发两次NFF即时rebase后推成，规则/QUEUE独核不变；Hessian473099四新真实步正式600e8046，仍g.693615、无合格载体。转同λ选全g/X和整角密度，详当日日志；H/open已更。
