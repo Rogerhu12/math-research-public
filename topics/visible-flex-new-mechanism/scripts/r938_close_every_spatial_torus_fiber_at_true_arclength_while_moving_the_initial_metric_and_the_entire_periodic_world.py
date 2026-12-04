@@ -174,7 +174,7 @@ class Layout:
         min_arc = np.min(np.diff(np.c_[u[:self.nq],np.full(self.nq,TAU)],axis=1),axis=1)
         return dict(X=flat(y), N=flat(normal), K=flat(curv), L=self.align(flat(orth),flat(u)),
                     F=self.align(flat(shear),flat(u)), min_speed=float(speed.min()),
-                    min_jac=float(area.min()), min_arc=min_arc, initial_half=float(half),
+                    min_jac=float(area.min()), min_arc=min_arc, material_map=flat(u), initial_half=float(half),
                     corrected_half=float(norm(y[-2,0]-y[-1,0])/2), shift=shift, fix_min=float(required))
 
     def reference_and_states(self, coeff, times, stroke):
@@ -260,9 +260,13 @@ def full_check(family, coeff, cfg, spec, stroke):
         r0=.10*Dlo
         b0=ball(s,r0)
         bu=ball(s,.10*Dup)
+        actual_material=np.stack([layout.align(s["X"][:,:,j],s["material_map"]) for j in range(3)],axis=2)
+        assert layout.nv%2==0
+        opposite_centers=.5*(actual_material+np.roll(actual_material,layout.nv//2,axis=1))
+        asymmetry=norm(opposite_centers-np.mean(opposite_centers,axis=1,keepdims=True)).max()
         report.append(dict(t=t,initial_sample_diameter=Dlo,initial_origin_diameter_envelope=Dup,
             sampled_diameter=diameter(s["X"]),true_formula_half_chord_change=abs(s["corrected_half"]-base["corrected_half"]),
-            gram_peak=float(np.max(em)),gram_rms=float(np.sqrt(np.mean(em**2))),
+            max_registered_opposite_center_fluctuation=float(asymmetry),gram_peak=float(np.max(em)),gram_rms=float(np.sqrt(np.mean(em**2))),
             min_angular_step=float(s["min_arc"].min()),min_section_speed=s["min_speed"],min_material_height=float(np.min(s["L"])),
             min_integration_chart_area=s["min_jac"],max_abs_curvature=float(s["K"].max()),
             r_lower_times_curvature=float(r0*s["K"].max()),min_arc_normal_ratio=float(scale.min()),
