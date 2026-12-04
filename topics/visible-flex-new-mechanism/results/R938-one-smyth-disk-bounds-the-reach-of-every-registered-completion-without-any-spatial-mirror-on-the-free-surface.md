@@ -54,3 +54,27 @@ $$
 Their squared sum exceeds $.914^2$. Both extrapolated radii exceed $.359$ and $.996$, and the height gap remains below $.73$. Hence their radius product exceeds half the squared height gap, exactly as required for the orthogonal trace argument in the [six-label theorem](R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md). That calculation bounds the extrapolated six-label discrepancy below by $.914$, also on the improper branch since $1.30/\sqrt2>.914$. Replacing source and target by their actual endpoints costs at most $2(.000272)$ for every rigid motion. The claimed $.913$ follows.
 
 Only the original north disk and the aligned pole positions are required here. For the marked-family application take the swept dent in a round open patch near the southern pole, separated from the north-rim points and their $.005k$ neighborhoods. This leaves all six labels used above unchanged. The positive displacement margin also permits a sufficiently small uniform change of diameter. The construction of one complete thick sphere with the required metric and the actual image-separating dent remain independent requirements.
+
+## An aligned reflected copy cannot supply the other hard disk at any axial separation
+
+Consider replacing the free receiver by an equally large copy of this entire Smyth disk, reflected in a horizontal plane. Its two horizontal principal axes are parallel to the respective upper axes, the polar centers are on the same vertical line, and the labels on each disk use its rotational metric. An independent constant angular phase and either orientation on each disk are allowed. There is no thick completion within one part per million under these assumptions, for any pole separation. In particular this replacement cannot eliminate the receiving boundary condition. The proof imposes no symmetry on the free annulus.
+
+Translate the origin vertically to the plane midway between the two poles and write $Z$ for the height of the upper strong-axis boundary point and $Z_w$ for that of either upper weak-axis boundary point. The lower values are $-Z,-Z_w$. The upper pole is above the plane. If $Z\le0$, the upper strong meridian meets the plane and its reflected copy has the same point, contradicting embedding of the two material disks. Thus $Z>0$ and $Z_w>Z+.6509$. The two weak points on opposite horizontal rays of the upper rim yield $r=D/10>.199$. The single-disk result already gives $r<.3027$. Use $k<1.000002$ for the material quarter shift.
+
+Select the strong points on the **same** horizontal ray, one on each disk. They have vertical separation $2Z$ and outward material tangents $(-m,0,-c)$ and $(-m,0,c)$ after choosing the positive $x$ axis along their common ray. Here $.60<m<.62$, $.78<c<.8$ and $m^2+c^2=1$. A single material shift by $\pi/2$ on the completed rotational reference takes these strong labels to weak labels on their respective disks, irrespective of the two choices of angular origin and orientation. Their vertical separation becomes $2Z_w$. If $0<Z<r$, the original strong chord is shorter than $2r$, whereas $2Z_w>1.3018>k\pi r$. This contradicts the reach distortion inequality.
+
+Suppose $Z\ge r$ and follow the actual unit geodesic from each of these strong points for $s=.8r$ in the indicated tangent direction. For a spatial unit vector of vertical component $w$, the two initial tangent projections in the difference of the developments have mean $-cw$. Concavity of $f_\delta$ from the first section bounds the directed chord by
+$$
+ 2Zw+2\int_0^s f_{t/r}(-cw)\,dt .
+$$
+Concavity also bounds $f_\delta'(-cw)$ above by $f_\delta'(-c)=\cos\delta+(c/m)\sin\delta$. Hence the last display increases in $w$; its derivative is at least $2[Z-.8r(.718+(.8/.60)\,.304)]>0$. Evaluation at $w=1$ bounds the spatial chord by
+$$
+ 2[Z-r(c\sin(.8)-m(1-\cos(.8)))]<2(Z-.370r).
+$$
+The shifted endpoints each lie within $ks$ of their own weak hard point. Their chord is at least $2(Z_w-ks)>k\pi r$. Consequently $Z\ge1.370r$.
+
+For the diameter use a *different pair*, the upper weak point on the positive $y$ ray and the lower weak point on the negative $y$ ray. Each admits an interior tangent ball of radius $r$, using smaller radii and passage to the limit if necessary. These two centers have horizontal separation at least $2(.9966-.110r)$ and vertical separation at least $2(Z_w-r)$. The true horizontal normal component along each of the weak axes has absolute value below $.110$. The separation bounds hold for either choice of surface orientation. Two balls in the bounded solid give center distance plus $2r$ at most $D=10r$. It follows that
+$$
+ 16r^2\ge(.9966-.110r)^2+(.6509+.370r)^2 .
+$$
+The left side minus the right side is strictly increasing on $[.199,.3027]$ and is still below $-.04$ at the right endpoint. This excludes every height. A receiving cap with a different shape or genuinely different orientation has different hard pairs and remains a separate problem.
