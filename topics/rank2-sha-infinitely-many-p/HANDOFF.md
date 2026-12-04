@@ -31,6 +31,7 @@
 - [实际 MST 高度分子](notes/2026-12-05-fixed-point-depth-and-the-global-height-numerators.md)：精确四次局部缺陷保留整体 Fermat 分子。E39、\(p=15289\) 的原点深度均一，而真实 MST 调节子估值一；公开 [Actions 47430627927](https://github.com/Rogerhu12/math-research-public/actions/runs/47430627927) 成功，源及日志 hash 在笔记。没有从有限证书推无穷性。
 - [形式可除模型与真塔](notes/2026-12-05-formal-divisible-models-and-the-tower-mismatch.md)：任意旧余秩的形式模型和实际 cyclotomic 塔的差异。
 - [形式对数 Hankel 比较](notes/2026-12-05-formal-log-hankel-determinants.md)：精确连分式积及分母常数；没有从原坏 Sha 到该矩阵降秩的桥梁。已发表 0e67372554494e76e82ea3e55b98fbdf57072c08。
+- [有限平坦取值的第二位障碍](notes/2026-12-05-finite-flat-sampling-obstruction.md)：真实导数的最高差分与 connected π-torsion 的 Eisenstein 递推不相容；即使原第四位为零，第二位修正仍可有线性增长的秩。R1136 已 native 推送 f2548d750460bf6bec9a3eb0cdbee0a5aef5b673。
 - 原完整 \(C_q\) 的正能量/对角项消去、有限平坦误差、第四位校准及新构造的工作稿继续保存；完成的符号证明逐条发表，未核数表不用作项目结论。
 
 ## 规则、同步与运行记录
