@@ -17,7 +17,7 @@
 
 原F15空间里，H150/.6的井30和零90（M11）、满90（M13）均已在G3/128及G5/256得到完整正的受控谱；放开控制后的方向按表中问题1处理。30°／45°原48环的M7实测中心分别为.01693325／.01292160 mm，相对M5差48.58%／48.36%。[30°](../../results/fold_30_original48_actual_K81_M7_center_received_4f20805d.json) · [45°数值见正文](../../REPORT.md#114-厚度缩放方位循环与薄壳极限的判据)。
 
-在H150/.6固定材料5°字典上，两条实去程分别达到15°（步长5°）和7.5°（步长2.5°）；共同5°上的驱动矩差2.49×10⁻⁸ N·m，该点3002维定方位切线双源全正。全圈的跳变角、平台、圈功和其余厚度的步长仍待实路。H150/.1、5°的W1已足秩校正，K57→W1膜能、中面峰、外面峰仍差25.67%、57.12%、4.44%。[实际步长比较](../../results/H060_canonical_two_actual_prefixes_received_4f20805d.json) · [W1及薄壳折点](../../results/original64_material_work_M9_and_W1_received_4f20805d.json)。
+在H150/.6固定材料5°字典上，两条实去程分别达到40°（步长5°）和7.5°（步长2.5°）；共同5°上的驱动矩差2.49×10⁻⁸ N·m，该点3002维定方位切线双源全正。全圈的跳变角、平台、圈功和其余厚度的步长仍待实路。H150/.1、5°的W1已足秩校正，K57→W1膜能、中面峰、外面峰仍差25.67%、57.12%、4.44%。[实际步长比较](../../results/H060_canonical_two_actual_prefixes_received_4f20805d.json) · [W1及薄壳折点](../../results/original64_material_work_M9_and_W1_received_4f20805d.json)。
 
 ## 捏端手的控制、反力和零能比较
 
@@ -64,4 +64,4 @@ D150五条零幅末段均已双源接合，终场对独立零幅场的最大配�
 
 [此前各轴来源和比较](GAPS_before_batch92_stationarity_4f20805d.md)。
 
-H150/.6去5°、10°的膜能在F15与固定F5之间仍显著变化，去15°中面峰差5.35%；角步比较和位移字典比较分别登记。0.4 mm固定F5去5°、10°、15°各自通过双源驻点及物量比较，15°幅比.849714；20°第5次迭代余力仍为.562。[0.4 mm去程](../../results/runs/47280244657/extension-1-H040-exact-runtime-canonical-F5-actual-history-step5/output/phase_history.csv)。固定指距去80°新增紧支撑位移前先检查同场36个方向的虚功。第二半径2.762 mm、第一半径4.177 mm。[实际方位比较](../../results/H060_measured_early_phase_spaces_4f20805d.json) · [压区材料坐标](../../results/contact_H060_pressure36_actual_two_radii_coverage_4f20805d.json)。
+H150/.6去5°、10°的膜能在F15与固定F5之间仍显著变化，去15°中面峰差5.35%，20°膜能及中面峰差5.09%、8.73%。25–40°的九项量在两有限空间接近，45°候选场余力4.85×10⁻⁵超门。去程的边界平衡、往返跳变、空间与角步各自仍待核。[八对同控场](../../results/source_receipts/H060_two_material_spaces_actual_outgoing_to40_4f20805d.json)。0.4 mm固定F5去5°、10°、15°各自通过双源驻点及物量比较，15°幅比.849714；20°第5次迭代余力仍为.562。[0.4 mm去程](../../results/runs/47280244657/extension-1-H040-exact-runtime-canonical-F5-actual-history-step5/output/phase_history.csv)。固定指距去80°新增紧支撑位移前先检查同场36个方向的虚功。第二半径2.762 mm、第一半径4.177 mm。[实际方位比较](../../results/H060_measured_early_phase_spaces_4f20805d.json) · [压区材料坐标](../../results/contact_H060_pressure36_actual_two_radii_coverage_4f20805d.json)。
