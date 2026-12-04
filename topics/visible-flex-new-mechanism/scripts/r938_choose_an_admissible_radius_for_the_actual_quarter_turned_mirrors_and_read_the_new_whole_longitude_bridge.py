@@ -74,16 +74,7 @@ def main():
         model=SimpleNamespace(s=SimpleNamespace(x=np.unique([float(Q(t)) for t in cert['z_knots']])))
         def assess(W,j,grid):
             outrow=prior.full(op,model,cert,w,W,pt,pu,P,zm,H0,grid,out,j)
-            s=np.unique(np.r_[W.knots,np.linspace(0,L,grid[1]),W.cut,L-W.cut])
-            q=2*np.pi*np.arange(grid[0])/grid[0]
-            # The raw-chart test before rim correction is independent of the final clamped surface.
-            raw,diag=W.chart(s,q)
-            phi,polar=diag
-            az=phi.derivative(0,1);rho=polar[0].derivative(0,0)
-            D=[y.derivative(1,0)-y.derivative(0,1)*phi.derivative(1,0)/az for y in polar]
-            lower=rho*az*np.hypot(*D)
-            outrow['unclamped_chart']=dict(minimum_azimuth_speed=float(az.min()),minimum_radius=float(rho.min()),
-                       minimum_fixed_azimuth_speed=float(np.hypot(*D).min()),minimum_area_lower=float(lower.min()))
+            outrow['unclamped_chart']=W.last_chart
             outrow['angular_chart_envelope_float']=W.chart_certificate
             outrow['actual_boundary_spectral_differences']=W.fft_errors
             return outrow
