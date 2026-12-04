@@ -91,6 +91,12 @@ class Polar:
                 res[i,j,:,:,0]=(r0[:,None]*(3*c1+c3)+p[:,None]*(c1-c3))/4
                 res[i,j,:,:,1]=(r1[:,None]*(3*s1-s3)+p[:,None]*(s1+s3))/4
                 res[i,j,:,:,2]=(z0[:,None]*(const+c2)+z1[:,None]*(const-c2))/2
+        # Angular differentiation annihilates the constant pole height. Form its
+        # small variation before adding H to avoid cancellation of two O(H) terms.
+        dz=np.stack([q(s)[:,1] for q in self.intvel],axis=1)
+        for j in (1,2):
+            c2=2**j*np.cos(2*u+j*np.pi/2)
+            res[0,j,:,:,2]=((dz[:,0]-dz[:,1])/2)[:,None]*c2
         return res
 
     def rim_data(self,u):
@@ -154,6 +160,20 @@ class Polar:
             dp=self.prim(X+h,i,2);dm=self.prim(X-h,i,2)
             g=(fp+fm-2*f)/(2*scale**2);gx=(pp+pm-2*f1)/(2*scale**2);gt=(pp-pm)/(2*scale)
             gxx=(dp+dm-2*d0)/(2*scale**2);gxt=(dp-dm)/(2*scale);gtt=(dp+dm)/2
+            lo=np.minimum(X-h,X+h);hi=np.maximum(X-h,X+h)
+            below=hi<self.y[0]
+            if below.any():
+                k=np.array([3.,3.,4.]);dd=d0[below];hh=h[below,None]*k
+                g[below]=dd*(2*np.sinh(hh/2)**2)/(k*scale)**2
+                gx[below]=k*g[below];gxx[below]=k*k*g[below]
+                gt[below]=dd*np.sinh(hh)/(k*scale);gxt[below]=k*gt[below];gtt[below]=dd*np.cosh(hh)
+            same=(lo>=self.y[0])&(np.searchsorted(self.y,lo,side='right')==np.searchsorted(self.y,hi,side='right'))
+            if same.any():
+                xx=X[same];hh=h[same,None];tt=T[same,None];d=d0[same]
+                d1=self.forces(xx,nu=1)[:,i];d2=self.forces(xx,nu=2)[:,i];d3=self.forces(xx,nu=3)[:,i]
+                g[same]=tt**2/2*(d+hh**2*d2/12);gx[same]=tt**2/2*(d1+hh**2*d3/12)
+                gt[same]=tt*(d+hh**2*d2/6);gxx[same]=tt**2*d2/2
+                gxt[same]=tt*(d1+hh**2*d3/6);gtt[same]=d+hh**2*d2/2
             center=(T==0.)
             if center.any():
                 for val in (g,gx,gt,gxx,gxt):val[center]=0
