@@ -1,0 +1,51 @@
+{
+  "source_script": "scripts/r938_run_the_first_complete_reverse_smyth_annulus_with_a_free_quarter_shifted_waist.py",
+  "source_git_blob": "7b7fdd12a4a14afba876464a0406b9ccc115238a",
+  "dependency_blobs": {
+    "scripts/r938_restore_two_near_cylindrical_smyth_disks_and_their_first_negative_cauchy_circles.py": "81ea36a1e5a64851ef7c15bb5f842c2356786fc2",
+    "scripts/r938_solve_the_complete_codazzi_moments_and_the_quarter_shifted_smyth_seam.py": "f3646cda674f8b55eb9edcc837f4dc52ebc47944",
+    "scripts/r938_recover_one_complete_cartesian_double_and_all_quarter_seam_jets_from_the_polar_shape.py": "74c420fa99231b1678c5715bb8b31cfe2e2c3f3b"
+  },
+  "donor_coarse": [
+    1024,
+    256,
+    8
+  ],
+  "donor_fine": [
+    2048,
+    512,
+    16
+  ],
+  "collar_width": 3.725290298461914e-9,
+  "modes": 160,
+  "free_angles": 6,
+  "free_radial": 4,
+  "clock_controls": 4,
+  "projection_stations": 257,
+  "fit_radial": 61,
+  "fit_angles": 100,
+  "frame_angles": 32,
+  "nfev": 14,
+  "world": [
+    257,
+    1024
+  ],
+  "held": [
+    [
+      102,
+      512,
+      0.29,
+      0.11
+    ],
+    [
+      161,
+      1024,
+      0.17,
+      -0.17
+    ]
+  ],
+  "balls": [
+    39,
+    96
+  ]
+}
