@@ -92,3 +92,28 @@ $$
  \min\!\left\{\frac r4,\ \frac{8|\Delta J|}{25 A(D+r/4)^2}\right\}. \ }
 $$
 The endpoint supplies a lower bound for the maximum over time. For an exact marked solution its area is the area of $g_*$. Both displaced surfaces also lie within $\mu$ of the unmarked surface, so $2\mu$ is an upper bound on their unregistered Hausdorff distance. The explicit height is deliberately small. Reporting the certified lower bound and increasing the support and height under the actual complete tube check remain different tasks; a tiny nonzero lower bound does not establish a visibly large change of the unlabelled image.
+
+## The free annulus needs no Euclidean half-turn symmetry
+
+For either relieved-waist input the enclosing ball and the true waist already suffice. Suppose the unmarked body has its boundary inside $\overline B(1.25)$ and retains two points at distance at least $2.28$ outside the swept disk (the two poles at heights $\pm H$, $H\ge1.14$, suffice). The waist, the fixed angular metric and its genuine rigid sweep are as above. Its four material witnesses still give the same quarter-phase displacement. In this variant the unmarked body need not have any Euclidean symmetry.
+
+Let $g_0$ now denote the unmarked **volume centroid** and write $V$ for the volume. The time-dependent term in the parallel-axis formula is $vV|A_t c-g_0|^2/(v+V)$. The centroid lies in the convex hull of the unmarked body. Its horizontal distance $b_c$ from the waist rotation axis is therefore at least $|b|-1.25>4.95$. The volume centroid of the added lump has horizontal distance $a_c>7.319$ from that same axis. The variable part of $|A_tc-g_0|^2$ is a sinusoid of amplitude $2a_cb_c$. Write $\alpha=\pi/(4\varrho)$, half the full rotation angle. At times $0,T/2,T$ the three cosine factors have the form $\cos(\theta-\alpha),\cos\theta,\cos(\theta+\alpha)$. Their range is at least
+$$
+ \max\big\{2|\sin\theta|\sin\alpha,\ |\cos\theta|(1-\cos\alpha)\big\}
+ \ \ge\ (1-\cos\alpha)/\sqrt2.
+$$
+The first term uses the endpoint difference and the second the midpoint minus the average of the endpoints. At least one of the last two observations differs from the first by half the range or more. It follows that at one of these **two fixed nonzero phases**
+$$
+ |J_t-J_0|\ \ge\ \frac{vV}{v+V}\frac{a_c b_c(1-\cos\alpha)}{\sqrt2}
+ \ >\ .078\,\frac{vV}{v+V}.
+$$
+Here $\varrho<9.94$ and $1-\cos(\pi/(4\cdot9.94))>.00311$. The earlier Hausdorff estimate applies at that phase. The material lower bound is evaluated at $T$ within the same family. The two suprema in the problem allow different witnessing phases.
+
+For the diameter, let $B$ be the physical short axial support of the relieved waist, after applying the normalization $R=2.56/\pi$. The common bound $1.114$ and their difference greater than $.7518$ give $B<.363$. The short-axis point is collinear with the circular center. A waist point deviating by turning angle $|\delta|\le.09$ along that true arc thus has
+$$
+ |x|^2\le B^2+2a|b|(1-\cos\delta)
+ <.363^2+2(8.2)(9.22)(1-\cos .09)<.745 .
+$$
+The swept support of radius $2^{-12}$ and its displaced copy both remain inside $B(.87)$. Every chord with one changed endpoint is shorter than $.87+1.25=2.12$ or, for two changed points, $1.74$. The old maximum chord, at least $2.28$, has both endpoints outside the swept region and remains a maximum chord at every time. This gives the identical $D$ without assuming antipodal extremizers.
+
+It is consequently legitimate to vary the unprescribed annulus without imposing an extrinsic half-turn, provided the true swept patch, the enclosing ball, the long retained chord, the rotational material isometries and the full tube reserve survive. A separate Gauss–Codazzi uniqueness argument may force symmetry on part of a chosen metric. Arbitrary changes of the annulus still have to be tested on its actual complete image.
