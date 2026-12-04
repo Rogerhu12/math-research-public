@@ -1,0 +1,36 @@
+{
+  "message": "Saved accepted candidates and path nodes are resumable",
+  "stack": [
+    {
+      "file": "contact_source_predict_correct_4f20805d.py",
+      "function": "candidate",
+      "line": 254
+    },
+    {
+      "file": "contact_source_predict_correct_4f20805d.py",
+      "function": "relax",
+      "line": 171
+    },
+    {
+      "file": "contact_source_material_tangent_reuse_4f20805d.py",
+      "function": "local_matrix",
+      "line": 59
+    },
+    {
+      "file": "contact_source_predict_correct_4f20805d.py",
+      "function": "local_matrix",
+      "line": 100
+    },
+    {
+      "file": "contact_parent_stream_rule_4f20805d.py",
+      "function": "tangent",
+      "line": 182
+    },
+    {
+      "file": "contact_source_path_from_actual_penalty_4f20805d.py",
+      "function": "guard",
+      "line": 94
+    }
+  ],
+  "type": "TimeoutError"
+}

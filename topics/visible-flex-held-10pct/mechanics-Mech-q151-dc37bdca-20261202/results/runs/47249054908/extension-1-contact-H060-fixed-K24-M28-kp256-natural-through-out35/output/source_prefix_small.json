@@ -1,0 +1,32 @@
+{
+  "driver_sha256": "a75075046c3c77fb696ff7909328d2071a1f8ce712d472b4f41153132ad2f980",
+  "physical_model_sha256": "38699292dc071a33c2cb59c183bd606a8b194e709602da6e97624e1b4df603b0",
+  "requested_last_index": 7,
+  "rows": [
+    {
+      "amplitude_ratio": 1.0,
+      "bending_J": 0.0,
+      "c_over_c0": 1.0,
+      "endpoint": "path_objects/f9d55606f052137b1e63d0b9587ca9a5cca3fb997af098aabfd808bd145eb814.npz",
+      "fine_stable": true,
+      "fine_stationary": true,
+      "finger_N": [
+        -0.0,
+        -0.0
+      ],
+      "index": 0,
+      "membrane_J": 0.0,
+      "positive_predecessor_chain": true,
+      "projected_inf": 0.0,
+      "selected": "source_predecessor",
+      "source_predecessor_chain": true,
+      "theta_deg": 0.0,
+      "torque_Nm": 0.0,
+      "total_potential_J": 0.0
+    }
+  ],
+  "run_plan_sha256": "fbb411e5597b4949f19f96c0aedfcd6425ab95ea1f9a7d91d3af0755da7b16f1",
+  "signed_30_degree_sha256": "d9367bb327e65b4b1183534ee8259965bfc5964c6ef92a50f6b0fa8d6144e6dc",
+  "stage": "path-progress",
+  "unresolved_index": null
+}
