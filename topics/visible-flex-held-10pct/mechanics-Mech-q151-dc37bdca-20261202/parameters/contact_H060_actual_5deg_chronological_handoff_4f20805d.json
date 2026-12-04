@@ -1,0 +1,18 @@
+{
+  "original_driver": "scripts/contact_source_path_from_actual_penalty_4f20805d.py",
+  "original_driver_sha256": "a75075046c3c77fb696ff7909328d2071a1f8ce712d472b4f41153132ad2f980",
+  "original_path_sha256": "fbb411e5597b4949f19f96c0aedfcd6425ab95ea1f9a7d91d3af0755da7b16f1",
+  "original_artifact_id": 15816600093,
+  "original_zip_sha256": "02db9e282e40889ee6f7a3d66d10d98bacd3a179f1e8f564a41ac4afbc784685",
+  "original_receipt": "results/runs/47249054908/extension-1-contact-H060-fixed-K24-M28-kp256-natural-through-out35/run.json",
+  "original_receipt_sha256": "3bf7aa18582cb00466f1450fb84911f56a92c1e2d2589bcbff17d80f5bf5d0d2",
+  "original_source_sha": "2f45b77623717a012cc04a8915b900b34f934b1b",
+  "positive_5deg_state": "c91d0182d005939c5829c1d2509040167e46e0e2e4dc5073f4f7b14e5f18615b.npz",
+  "positive_5deg_entry": "0c152d9a4dd346cd58c905928a12df140bd179c62ad4c7759c360e42816aeb22.json",
+  "method_files": {
+    "contact_stable_chronological_source_select_4f20805d.py": "c1993a5244a8e7aab68803d7b37e53fab2f5f5c98b3adc9f3e737f04ce68efd1",
+    "contact_K24_fine_held_descent_4f20805d.py": "971533f284ff0ae6b91313097c4638c3119260d465c21c88d29619d7ee560825",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_material_shoulder_moments_4f20805d.py": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4"
+  }
+}

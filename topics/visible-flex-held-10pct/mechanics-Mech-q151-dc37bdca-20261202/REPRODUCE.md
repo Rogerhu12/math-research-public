@@ -896,3 +896,23 @@ python scripts/receive_two_sizes_actual_L3_anchors_4f20805d.py --family D150 --b
 ~~~
 
 原F15手持的两个作业分别在0.6 mm去80°保持4149方向而提高G5源角分辨率、在0.8 mm固定同步返310°保持1808方向及两指网不变而把罚系数从128加到256。输入登记保留实际末点、原完整梯度、两端分矩及峰网。W1的辅助步骤只检查已有原生网格缓存，逐项吻合原始四份材料数组及节点才保留供重放。[两项物理请求](parameters/extension_jobs_4f20805d_batch81.json) · [手持三个实收](results/contact_H060_source2048_H080_sync_pad_H020_second_turn_4f20805d.json)。
+
+### 11.95 第八十二批，已接合的主尺寸五条定幅曲线及真实断点续算
+
+下列命令按原125点CSV及十个实际接合逐一核对场身份，重画五条实线；0°、30°、60°、90°的中段缺口原在i11→12，45°在i22→23，五条零端原在i23→24。所有其余边均有原表登记的直接前驱。图的横轴为实际定幅比，纵轴为总能、膜能、弯能，单位mJ。
+
+~~~sh
+python scripts/plot_H060_L2_joined_fixed_paths_4f20805d.py --base . --plan parameters/H060_L2_five_joined_fixed_paths_4f20805d.json --output /tmp/H060-joined.png
+cmp /tmp/H060-joined.png figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png
+~~~
+
+H150/.4五个零端任务各从自己的i23实场出发；90°原64环M9继续原G3断点，尚无M9双源折点。手持0.6 mm去程读取已存5°实场和4113谱，0.2 mm去90°使用原M12迭代与两条固定指程。
+
+~~~sh
+python scripts/contact_measured_G3_and_stable5_reception_4f20805d.py --archives /tmp/q151-signed-contact-archives --out /tmp/q151-contact-handoffs.json
+cmp /tmp/q151-contact-handoffs.json results/contact_H020_actual_G3_and_H060_positive5_received_4f20805d.json
+python scripts/receive_a90_actual_K65_M9_G3_partial_4f20805d.py --base . --plan parameters/receive_a90_actual_K65_M9_G3_partial_4f20805d.json --out /tmp/q151-a90-partial.json
+cmp /tmp/q151-a90-partial.json results/a90_actual_K65_M9_G3_partial_received_4f20805d.json
+~~~
+
+[原参数、恢复工件与四条命令行](parameters/extension_jobs_4f20805d_batch82.json) · [H150/.4最后两角实收](results/H150_h040_a60_a90_actual_i09_i23_received_4f20805d.json)。

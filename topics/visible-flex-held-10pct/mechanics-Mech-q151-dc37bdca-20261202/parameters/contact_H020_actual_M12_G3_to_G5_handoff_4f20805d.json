@@ -1,0 +1,16 @@
+{
+  "original_driver": "scripts/contact_thin_fixed_actual_penalty_M8_M12_4f20805d.py",
+  "original_driver_sha256": "8e0b1537d3c030a3a18ba6245b769d7cd02b4fdbbb0e0275a53b5d5d8f254ab5",
+  "original_plan_sha256": "354be18973aee922d9accb2f0a121356b5b4ac70bfd47a3630a02a6f8a7f0f1c",
+  "original_artifact_id": 15815708481,
+  "original_zip_sha256": "c74aeada1b1d4fc1dadf81e89f22329129b26eab08afb50b7b0d381d22430d52",
+  "original_receipt": "results/runs/47249054908/extension-1-contact-H020-fixed-out90-K24-kp256-M8-to-M12/run.json",
+  "original_receipt_sha256": "20752b3d6d724c26ce5c1529c564b10a22ee5e09a25d01a5fa63a8f1bc48e8d2",
+  "original_source_sha": "2f45b77623717a012cc04a8915b900b34f934b1b",
+  "original_state_sha256": "06eadac580805eae2ffb4051149f0303d3d53a2e3e2a140fafabe872f25a8e49",
+  "method_files": {
+    "contact_K24_fine_held_descent_4f20805d.py": "971533f284ff0ae6b91313097c4638c3119260d465c21c88d29619d7ee560825",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_material_shoulder_moments_4f20805d.py": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4"
+  }
+}

@@ -150,6 +150,8 @@ RECEIPTS = (
      ('batch80_held_fixture_extrema_and_same_angle_turns', 'batch80_f15_fold_and_fixed_control_phase_relaxation', 'batch80_registered_requests')),
     ('extension_progress87_measured_positive_curves_and_radial_anchors_4f20805d.json', 'b383ba09af7add878f271e1a2db81f1b9b43a6d7f7e93287b334f0d81283a235',
      ('batch81_signed_curves_and_material_peaks', 'batch81_l3_radial_anchors', 'batch81_actual_held_axes')),
+    ('extension_progress88_measured_control_paths_and_real_checkpoints_4f20805d.json', 'a8f19f3d56212637c6c5a62df6bf1a67088c9a6b74849c5db0937402d303f1f2',
+     ('batch82_H060_fixed_paths_and_actual_H040_controls', 'batch82_signed_held_chronological_and_spatial_fields', 'batch82_actual_M9_source_checkpoint')),
 )
 
 

@@ -1,0 +1,214 @@
+{
+  "H020_actual_M12_G3_to_G5": {
+    "artifact": 15815708481,
+    "case": "contact-H020-fixed-out90-K24-kp256-M8-to-M12",
+    "frame": {
+      "A_sha256": "9f83e96d4551201b24085dfb5ef4dede6bdc7a8326923c98c00efe2e898be87d",
+      "H0_sha256": "15b807538f8a7b545bc9fb0e293112d96021a3da10ee0f5bc85f66aefd6ded60",
+      "W_sha256": "b14b795db4227361808ab8471e45d1fc2e5495043f2815eb5ae73632243ae073"
+    },
+    "initial_G5": {
+      "C_over_C0": -0.7135742191298443,
+      "amplitude_ratio": 1.338291679723066,
+      "bending_J": 0.007043349159200672,
+      "constraint_residual": 6.446232436729815e-15,
+      "contact_J": 6.57851268101203e-06,
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "drive_torque_Nm": 0.024586431166157538,
+      "finger_J": 0.0,
+      "finger_N": [
+        0.9122264375641735,
+        0.9122264375639682
+      ],
+      "finger_travel_mm": [
+        0.0,
+        0.0
+      ],
+      "membrane_J": 0.000965477057582224,
+      "projected_inf": 1.2104996017977465,
+      "projected_l2": 2.4224457119985,
+      "proper_pose": true,
+      "source_rule": "g5t512",
+      "total_potential_J": 0.008015404729463906,
+      "x_sha256": "3442e2dfe76fdbef7cfa6cbe98bfd39955bde93e03dde49f35d48672c61330b4"
+    },
+    "last_G3": {
+      "C_over_C0": -0.8039744293485935,
+      "amplitude_ratio": 1.2392878591778074,
+      "bending_J": 0.006729632414329051,
+      "constraint_residual": 6.099287741534454e-15,
+      "contact_J": 2.9454519678172995e-06,
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "drive_torque_Nm": 0.01164870119274689,
+      "finger_J": 0.0,
+      "finger_N": [
+        0.5299427374518083,
+        0.5395808626524994
+      ],
+      "finger_travel_mm": [
+        0.0,
+        0.0
+      ],
+      "membrane_J": 0.00035887873231530153,
+      "projected_inf": 0.10112303312176756,
+      "projected_l2": 0.2444697676402737,
+      "proper_pose": true,
+      "source_rule": "g3t256",
+      "total_potential_J": 0.007091456598612171,
+      "x_sha256": "4b259cc6f8626609741724c965eb12dc21b983e49e90abe7be948cbf4a01ebfc"
+    },
+    "new_576_inf": 1.2104996017977465,
+    "original_exit": {
+      "message": "Actual target frame and accepted shell and finger states are resumable",
+      "type": "TimeoutError"
+    },
+    "original_status": "failure",
+    "parameter": "parameters/contact_H020_actual_M12_G3_to_G5_handoff_4f20805d.json",
+    "parameter_sha256": "649ba4400cd556c106c89fa9829b77573d42f08d75ed9fd0a6618fe1859506b0",
+    "retained_1233_inf": 7.777723209487133e-07,
+    "run_id": "47249054908",
+    "scope": "The stored G3 iterate is a starting field. The archive contains no stationary enriched M12 result.",
+    "signed_state_sha256": "06eadac580805eae2ffb4051149f0303d3d53a2e3e2a140fafabe872f25a8e49",
+    "source": "2f45b77623717a012cc04a8915b900b34f934b1b",
+    "state": {
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "physical_size": 1815,
+      "travel_mm": [
+        0.0,
+        0.0
+      ],
+      "x_sha256": "4b259cc6f8626609741724c965eb12dc21b983e49e90abe7be948cbf4a01ebfc"
+    },
+    "target_allowed": 1809,
+    "zip_sha256": "c74aeada1b1d4fc1dadf81e89f22329129b26eab08afb50b7b0d381d22430d52"
+  },
+  "H060_actual_5deg_chronological": {
+    "artifact": 15816600093,
+    "candidates": {
+      "0/source_predecessor": {
+        "completed": true,
+        "entry": "bfc6d7b376032c3a8209832e84e2861b820957c26d8851350fb4ba391a0784e9.json",
+        "file": "f9d55606f052137b1e63d0b9587ca9a5cca3fb997af098aabfd808bd145eb814.npz",
+        "observed": {
+          "C_over_C0": 1.0,
+          "amplitude_ratio": 1.0,
+          "bending_J": 0.0,
+          "constraint_residual": 0.0,
+          "contact_J": 0.0,
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "drive_torque_Nm": 0.0,
+          "finger_J": 0.0,
+          "finger_N": [
+            -0.0,
+            -0.0
+          ],
+          "finger_travel_mm": [
+            0.0,
+            0.0
+          ],
+          "membrane_J": 0.0,
+          "projected_inf": 0.0,
+          "projected_l2": 0.0,
+          "proper_pose": true,
+          "source_rule": "g5t512",
+          "total_potential_J": 0.0,
+          "x_sha256": "ed3513195f4a7c616e5600ffa5d21050669d86af88c5d68bb8ed837923fe6914"
+        },
+        "origin_x": "ed3513195f4a7c616e5600ffa5d21050669d86af88c5d68bb8ed837923fe6914",
+        "source_rule": "g5t512",
+        "spectrum": {
+          "active_side_lowest": 0.9629882235875187,
+          "classification": "resolved_positive",
+          "dimension": 4113,
+          "tolerance": 0.0002
+        },
+        "state": {
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "physical_size": 4119,
+          "travel_mm": [
+            0.0,
+            0.0
+          ],
+          "x_sha256": "ed3513195f4a7c616e5600ffa5d21050669d86af88c5d68bb8ed837923fe6914"
+        }
+      },
+      "1/same_control_native": {
+        "completed": false,
+        "file": "cea4809b3266df70d42b6bb534a643e5617348b6d364dd48f3e30c1cdee7a9fa.npz",
+        "origin_x": "fca5be730a591db8481ea84ca1087b4c9623f81d8ad821e26abec2ffae7ea511",
+        "source_rule": "g3t256",
+        "state": {
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "physical_size": 4119,
+          "travel_mm": [
+            0.0,
+            0.0
+          ],
+          "x_sha256": "818ca788cee726f4d70f21f94c60d0afdcd79b54c44f0a95a1b715a200f40950"
+        }
+      },
+      "1/source_predecessor": {
+        "completed": true,
+        "entry": "0c152d9a4dd346cd58c905928a12df140bd179c62ad4c7759c360e42816aeb22.json",
+        "file": "c91d0182d005939c5829c1d2509040167e46e0e2e4dc5073f4f7b14e5f18615b.npz",
+        "observed": {
+          "C_over_C0": 1.008421360531137,
+          "amplitude_ratio": 1.0084219035639868,
+          "bending_J": 4.316044635409345e-06,
+          "constraint_residual": 3.178067618098135e-17,
+          "contact_J": 1.0535685110566546e-07,
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "drive_torque_Nm": 0.0002273138495094888,
+          "finger_J": 0.0,
+          "finger_N": [
+            0.05770304730582414,
+            0.05770474477810192
+          ],
+          "finger_travel_mm": [
+            0.0,
+            0.0
+          ],
+          "membrane_J": 4.2703673490935763e-07,
+          "projected_inf": 1.9803753507612703e-06,
+          "projected_l2": 3.6103646660131465e-06,
+          "proper_pose": true,
+          "source_rule": "g5t512",
+          "total_potential_J": 4.848438221424367e-06,
+          "x_sha256": "49f6f1af9ec18846fae662c276e916dd4ea42e391e93627bb9ee3d916a252ff3"
+        },
+        "origin_x": "ed3513195f4a7c616e5600ffa5d21050669d86af88c5d68bb8ed837923fe6914",
+        "source_rule": "g5t512",
+        "spectrum": {
+          "active_side_lowest": 0.8811369569379075,
+          "classification": "resolved_positive",
+          "dimension": 4113,
+          "tolerance": 0.0002
+        },
+        "state": {
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "physical_size": 4119,
+          "travel_mm": [
+            0.0,
+            0.0
+          ],
+          "x_sha256": "49f6f1af9ec18846fae662c276e916dd4ea42e391e93627bb9ee3d916a252ff3"
+        }
+      }
+    },
+    "case": "contact-H060-fixed-K24-M28-kp256-natural-through-out35",
+    "original_exit": {
+      "message": "Saved accepted candidates and path nodes are resumable",
+      "type": "TimeoutError"
+    },
+    "original_finalized_nodes": [
+      "0"
+    ],
+    "original_status": "failure",
+    "parameter": "parameters/contact_H060_actual_5deg_chronological_handoff_4f20805d.json",
+    "parameter_sha256": "f34502359333104de399658f1288d25be68eb454406285952397c15bfefa1ac1",
+    "run_id": "47249054908",
+    "scope": "The original path pointer closed zero degrees. Its independently stored positive 5-degree chronological candidate is complete. The same-control native-seed attempt was unfinished.",
+    "source": "2f45b77623717a012cc04a8915b900b34f934b1b",
+    "zip_sha256": "02db9e282e40889ee6f7a3d66d10d98bacd3a179f1e8f564a41ac4afbc784685"
+  }
+}

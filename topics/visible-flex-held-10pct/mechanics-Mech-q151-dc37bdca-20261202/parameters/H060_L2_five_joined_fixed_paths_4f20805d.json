@@ -1,0 +1,37 @@
+{
+  "body": "H150",
+  "h_mm": 0.6,
+  "angles": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "provenance": {
+    "table_summary": {
+      "path": "results/H060_L2_fixed_125_summary_4f20805d.json",
+      "git_blob": "cc578b184e2be7c39dbb6887f3c8153fd2ac5c4b",
+      "bytes": 10362,
+      "sha256": "dd6b9bf2898c152de0e84beb783df05fc3f99d1244ebf353f35ea1506f3a7e48"
+    },
+    "controls": {
+      "path": "results/H060_L2_fixed_125_4f20805d.csv",
+      "git_blob": "da322a822fb0ed911be523aadee74d9e08d05683",
+      "bytes": 60340,
+      "sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+    },
+    "interior": {
+      "path": "results/amplitude_H060_L2_five_actual_interior_path_meetings_received_4f20805d.json",
+      "git_blob": "0183c7c6610bc71b75f1d62e60210554699572c2",
+      "bytes": 34180,
+      "sha256": "46674d6be59f81dd40fc10836f1507ca48a40f31cb908c36aabc660e77e3265c"
+    },
+    "terminal": {
+      "path": "results/free_shell_H060_L2_five_actual_terminal_zero_connections_4f20805d.json",
+      "git_blob": "e61e782661e164fc7ea320a3df4de38571c7a2ac",
+      "bytes": 17686,
+      "sha256": "30b2d32e21859509ad66bc34a910169c184ddd359dbae16e4448609fe0d8ada8"
+    }
+  }
+}

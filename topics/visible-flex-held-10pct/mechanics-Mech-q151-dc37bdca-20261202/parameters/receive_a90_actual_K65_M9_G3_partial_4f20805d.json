@@ -1,0 +1,11 @@
+{
+  "producer": "47249054908/1/fold-a90-original64-K65-actual-near-full-M7-to-M9/15816571910/1be78703b2c8990db8b21478e5a7b6fdc228f6576269340f41dd4a12a9bcceb9",
+  "archive_bytes": 476197143,
+  "source_revision": "2f45b77623717a012cc04a8915b900b34f934b1b",
+  "manifest_bytes": 153087,
+  "manifest_sha256": "27b023adc797ef83d4444c739668b714ba5de3f1819757a23de65e2960a947ff",
+  "job_script_sha256": "7400a206b44e214adace65a70cb319de9ef47ad1bc4559439be75ea396eea164",
+  "request": "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_4f20805d.json",
+  "request_sha256": "be0a63c6722700ce3cd691679a4d90e2cddec256938c27b532bf789f8753589f",
+  "source_archive_notes": "The manifest and all named JSON documents are read locally. Coefficient payloads are identified from the producer manifest."
+}

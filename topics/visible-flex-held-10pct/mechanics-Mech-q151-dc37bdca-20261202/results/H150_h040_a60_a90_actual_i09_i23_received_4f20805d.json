@@ -1,0 +1,76 @@
+{
+  "source": {
+    "case_label": "H150_h040",
+    "degrees": [
+      60,
+      90
+    ],
+    "first": 9,
+    "last": 23,
+    "run": 47249054908,
+    "job": 144759784760,
+    "producer": "2f45b77623717a012cc04a8915b900b34f934b1b",
+    "artifact": 15815954287,
+    "archive_bytes": 3437255,
+    "zip_sha256": "7d1cb9d29a15737584a66eef7be0e96be93143dd750fdb342a4b5878df784d5c",
+    "official_manifest_bytes": 132194,
+    "official_manifest_sha256": "52268d50384aecf9b0b178d765c0689126b66fb447dea3031f69cd8cad31e3ca",
+    "summary": {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a60-a90-actual-i09-to23/output/path_summary.json",
+      "bytes": 23823,
+      "sha256": "cb633826e7901f9896aedc2c69056b2995a49142f261b3efff96dd454cb18a42"
+    },
+    "receiver_file": "scripts/receive_positive_fixed_path_suffix_4f20805d.mjs",
+    "receiver_sha256": "397938b396ec9f83762328fb1ea33b9ed740748d5d3c3b493688b81f59410478"
+  },
+  "contract": "dabef7419e15f35a333b3e298200bca0dfa0a76a55c64692d7d1a85d50152686",
+  "case_label": "H150_h040",
+  "total_new_controls": 30,
+  "measured": [
+    {
+      "degree": 60,
+      "source_states": 15,
+      "indices": [
+        9,
+        23
+      ],
+      "qualified_chains": 15,
+      "G3_G5_energy_and_force_2pct": 15,
+      "G3_G5_midsurface_and_crossface_2pct": 15,
+      "G3_G5_outer_face_2pct": 15,
+      "G3_G5_inner_face_2pct": 15,
+      "terminal": {
+        "member": "points/H150_h040-a60-i23/states/f26478cccfbb5757ad3507257823d68ac6a73f020e0ceb2e418c318342eabd7c.npz",
+        "x_sha256": "f26478cccfbb5757ad3507257823d68ac6a73f020e0ceb2e418c318342eabd7c",
+        "npz_sha256": "39929e30d261831a00ca64c22a69490c1a33e9632b8fb1ff9d6f0f2263ff9f3a",
+        "iteration": 27
+      },
+      "terminal_result": "points/H150_h040-a60-i23/point_result.json",
+      "terminal_result_sha256": "a58e1747c4e5416f7ada9bc5b9d0728cd95c01545196f939cfbb2096ff5267b9"
+    },
+    {
+      "degree": 90,
+      "source_states": 15,
+      "indices": [
+        9,
+        23
+      ],
+      "qualified_chains": 15,
+      "G3_G5_energy_and_force_2pct": 15,
+      "G3_G5_midsurface_and_crossface_2pct": 15,
+      "G3_G5_outer_face_2pct": 15,
+      "G3_G5_inner_face_2pct": 15,
+      "terminal": {
+        "member": "points/H150_h040-a90-i23/states/88ffca4cc5ee698a4c6246fd97ec3948a667bb6c2a9e501c9a7e122874cb9b10.npz",
+        "x_sha256": "88ffca4cc5ee698a4c6246fd97ec3948a667bb6c2a9e501c9a7e122874cb9b10",
+        "npz_sha256": "a51cf59e9418538c01e401b6b6567dae22d1ede49cee9820c42e05cb6b7a1d3e",
+        "iteration": 25
+      },
+      "terminal_result": "points/H150_h040-a90-i23/point_result.json",
+      "terminal_result_sha256": "616257681cd8b2935823fdc36146c3e99f7c83037bf82dafd119af98b8b5361c"
+    }
+  ],
+  "source_displacement_space_or_stability_assumed": false,
+  "closed_terminal_zero_connections_by_this_calculation": 0,
+  "new_solutions_by_receiver": 0
+}

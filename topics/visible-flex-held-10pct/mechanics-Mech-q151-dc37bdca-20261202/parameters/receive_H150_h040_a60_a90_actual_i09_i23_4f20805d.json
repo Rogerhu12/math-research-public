@@ -1,0 +1,24 @@
+{
+  "case_label": "H150_h040",
+  "degrees": [
+    60,
+    90
+  ],
+  "first": 9,
+  "last": 23,
+  "run": 47249054908,
+  "job": 144759784760,
+  "producer": "2f45b77623717a012cc04a8915b900b34f934b1b",
+  "artifact": 15815954287,
+  "archive_bytes": 3437255,
+  "zip_sha256": "7d1cb9d29a15737584a66eef7be0e96be93143dd750fdb342a4b5878df784d5c",
+  "official_manifest_bytes": 132194,
+  "official_manifest_sha256": "52268d50384aecf9b0b178d765c0689126b66fb447dea3031f69cd8cad31e3ca",
+  "summary": {
+    "path": "results/runs/47249054908/extension-1-H150-h040-a60-a90-actual-i09-to23/output/path_summary.json",
+    "bytes": 23823,
+    "sha256": "cb633826e7901f9896aedc2c69056b2995a49142f261b3efff96dd454cb18a42"
+  },
+  "receiver_file": "scripts/receive_positive_fixed_path_suffix_4f20805d.mjs",
+  "receiver_sha256": "397938b396ec9f83762328fb1ea33b9ed740748d5d3c3b493688b81f59410478"
+}

@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a90-original64-K65-actual-near-full-M7-to-M9-resume-G3",
+      "script": "fold_a90_original64_actual_M7_to_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_4f20805d.json",
+        "--request-sha",
+        "be0a63c6722700ce3cd691679a4d90e2cddec256938c27b532bf789f8753589f",
+        "--minutes",
+        "273",
+        "--resume",
+        "47249054908/1/fold-a90-original64-K65-actual-near-full-M7-to-M9/15816571910/1be78703b2c8990db8b21478e5a7b6fdc228f6576269340f41dd4a12a9bcceb9"
+      ]
+    }
+  ]
+}

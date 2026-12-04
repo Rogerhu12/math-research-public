@@ -1,14 +1,18 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Resolve the actual material-source angular residual at held 80 degrees and measure the contact-penalty response of the actual fixed synchronous returning 310-degree equilibrium.",
+  "purpose": "Continue four registered paths from their measured fields and source checkpoints.",
   "source_parameters": [
-    "parameters/contact_H060_fixed_out80_pressure36_actual_4096_4f20805d.json",
-    "parameters/contact_H080_fixed_sync_return310_K24_M12_penalty256_4f20805d.json"
+    "parameters/contact_H060_fixed_free_K24_M28_from_natural_kp256_4f20805d.json",
+    "parameters/contact_H060_actual_5deg_chronological_handoff_4f20805d.json",
+    "parameters/contact_H020_fixed_out90_K24_kp256_M8_M12_4f20805d.json",
+    "parameters/contact_H020_actual_M12_G3_to_G5_handoff_4f20805d.json",
+    "parameters/amplitude_H150_h040_five_actual_i23_terminal_connections_4f20805d.json",
+    "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096",
-      "script": "contact_H060_pressure36_two_rule_correction_4f20805d.py",
+      "name": "contact-H060-fixed-natural-path-after-positive-5deg-to35",
+      "script": "contact_H060_actual_5deg_source_path_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -16,21 +20,33 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "{task}/parameters/contact_H060_fixed_out80_pressure36_actual_4096_4f20805d.json",
-        "--plan-sha256",
-        "7038a02dc340ec52d50581c6e59dc290602fbbbe15cf19ebe048aaf0eef0873a",
+        "--path-plan",
+        "{task}/parameters/contact_H060_fixed_free_K24_M28_from_natural_kp256_4f20805d.json",
+        "--path-plan-sha256",
+        "fbb411e5597b4949f19f96c0aedfcd6425ab95ea1f9a7d91d3af0755da7b16f1",
+        "--through-index",
+        "7",
         "--minutes",
         "270",
-        "--tile-rings",
-        "2",
         "--kernel-cache-mib",
-        "12000"
+        "6500",
+        "--tile-rings",
+        "4",
+        "--handoff",
+        "{task}/parameters/contact_H060_actual_5deg_chronological_handoff_4f20805d.json",
+        "--handoff-sha256",
+        "f34502359333104de399658f1288d25be68eb454406285952397c15bfefa1ac1",
+        "--resume-artifact-id",
+        "15816600093",
+        "--resume-zip-sha256",
+        "02db9e282e40889ee6f7a3d66d10d98bacd3a179f1e8f564a41ac4afbc784685",
+        "--resume-pointer-sha256",
+        "331cfdd6dae2f62ef0fdeb09ea855de4c04c0e635bcb896fd97b99c7ee6811e6"
       ]
     },
     {
-      "name": "contact-H080-fixed-sync-return310-K24-M12-fine-pads-kp128-to-256",
-      "script": "contact_H080_fixed_sync_return310_same_fine_pad_penalty_4f20805d.py",
+      "name": "contact-H020-fixed-out90-K24-M12-from-registered-G3-to-G5",
+      "script": "contact_H020_fixed_M12_actual_G3_to_G5_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -39,15 +55,66 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H080_fixed_sync_return310_K24_M12_penalty256_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_out90_K24_kp256_M8_M12_4f20805d.json",
         "--plan-sha256",
-        "8bc60080a0a45b455e206bc56a024a739a0ce66f066b94f9a60c9267edb6e193",
+        "354be18973aee922d9accb2f0a121356b5b4ac70bfd47a3630a02a6f8a7f0f1c",
         "--minutes",
         "270",
         "--kernel-cache-mib",
-        "9500",
+        "6500",
         "--tile-rings",
-        "4"
+        "4",
+        "--handoff",
+        "{task}/parameters/contact_H020_actual_M12_G3_to_G5_handoff_4f20805d.json",
+        "--handoff-sha256",
+        "649ba4400cd556c106c89fa9829b77573d42f08d75ed9fd0a6618fe1859506b0",
+        "--resume-artifact-id",
+        "15815708481",
+        "--resume-zip-sha256",
+        "c74aeada1b1d4fc1dadf81e89f22329129b26eab08afb50b7b0d381d22430d52",
+        "--resume-sha256",
+        "06eadac580805eae2ffb4051149f0303d3d53a2e3e2a140fafabe872f25a8e49"
+      ]
+    },
+    {
+      "name": "H150-h040-five-actual-i23-to-signed-common-zero",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_five_actual_i23_terminal_connections_4f20805d.json",
+        "--plan-sha",
+        "2f5a40b7587e3934ea39552b08ea1b9d0b0aee5393e56dd1b573c5e7a04695fd",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "110",
+        "--stream"
+      ]
+    },
+    {
+      "name": "fold-a90-original64-K65-actual-near-full-M7-to-M9-resume-G3",
+      "script": "fold_a90_original64_actual_M7_to_M9_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_a90_original64_K65_M7_to_M9_source_4f20805d.json",
+        "--request-sha",
+        "be0a63c6722700ce3cd691679a4d90e2cddec256938c27b532bf789f8753589f",
+        "--minutes",
+        "273",
+        "--resume",
+        "47249054908/1/fold-a90-original64-K65-actual-near-full-M7-to-M9/15816571910/1be78703b2c8990db8b21478e5a7b6fdc228f6576269340f41dd4a12a9bcceb9"
       ]
     }
   ]
