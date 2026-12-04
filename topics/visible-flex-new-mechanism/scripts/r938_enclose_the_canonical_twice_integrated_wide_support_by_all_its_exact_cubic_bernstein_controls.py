@@ -17,6 +17,10 @@ def primitive(P,N):
                     ix=4*i+j;v=float(B);out[ix,k]+=1j*v if imag else v
                     err[ix]+=abs(B-Q(v))*abs(1-k*k)
                 h=nxt;p+=d*(a[i]+a[i+1])/2
-    r=certificate.verify(out,N);loss=max(err);floor=Q(r['minimum_lower'])-loss
-    return dict(lower=str(floor),upper=str(Q(r['maximum_upper'])+loss),positive=floor>0,radial_intervals=n-1,angular_degree=m-1,
+    mags=np.max(np.sum((abs(out.real)+abs(out.imag))*abs(1-np.arange(m)**2),axis=1))
+    power=max(0,int(np.ceil(np.log2(max(1.,mags/100.)))))
+    scaled=out/(2**power)
+    if not np.array_equal(scaled*(2**power),out):raise ArithmeticError('The trigonometric enclosure rescaling changed an exact dyadic coefficient')
+    r=certificate.verify(scaled,N);loss=max(err);floor=Q(r['minimum_lower'])*(2**power)-loss
+    return dict(lower=str(floor),upper=str(Q(r['maximum_upper'])*(2**power)+loss),positive=floor>0,radial_intervals=n-1,angular_degree=m-1,
                 trig_grid=N,rounded_control_error=float(loss))
