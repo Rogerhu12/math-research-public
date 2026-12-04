@@ -80,7 +80,7 @@ class Registered:
                     -(ph[4]+ph[5]*ux)*ua/ph[2],-ph[5]*ua**2/ph[2])
             X=self.curve.evaluate(x[ids],src)
             mean=Jet(p.p[0],p.p[1],0.,p.p[2]);scale=1+w*(p.P/mean-1)
-            center=Jet(p.center[0],p.center[1],0.,p.center[2])
+            center=Jet(np.full(len(src),p.center[0]),p.center[1],0.,p.center[2])
             for j in range(3):
                 z=Jet.array(X[:,:,j])
                 if j==2:z=center+scale*(z-center)
