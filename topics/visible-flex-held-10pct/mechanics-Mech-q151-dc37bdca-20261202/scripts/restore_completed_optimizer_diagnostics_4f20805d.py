@@ -1,6 +1,7 @@
 """Restore original optimizer progress and first-level contact cycle records."""
 import csv
 import hashlib
+import re
 from pathlib import Path
 import tarfile
 import tempfile
@@ -15,8 +16,9 @@ def restore(base, prefix="completed_original_optimizer_diagnostics_4f20805d", me
         for member in archive:
             key = member.name
             path = Path(key)
+            name_ok = path.name == member_name if isinstance(member_name, str) else member_name.fullmatch(path.name)
             if (key not in records or key in seen or not member.isfile() or path.is_absolute() or ".." in path.parts
-                    or path.parts[:2] != ("results", "runs") or path.name != member_name):
+                    or path.parts[:2] != ("results", "runs") or not name_ok):
                 raise ValueError("Unexpected optimizer diagnostic member")
             target = base / path
             if target.parent.resolve() != base.resolve() / path.parent or target.is_symlink():
@@ -45,3 +47,9 @@ if __name__ == "__main__":
     print("Original completed optimizer diagnostics:", restore(base))
     print("Original first-level contact cycles:",
           restore(base, "contact_first_level_original_cycles_4f20805d", "cycle.json"))
+
+    print("Original baseline records:",
+          restore(base, "original_free_native_path_records_4f20805d", re.compile(r"4f20805d-(?:amplitude|cycle)-[A-Za-z0-9_.-]+(?:\.json|-readback\.csv)")))
+
+    print("Original completed records:",
+          restore(base, "completed_intermediate_solver_records_4f20805d", re.compile(r"(?:branch_details\.json|branch_summary\.json|connection\.json|current_fixed_spectrum\.json|current_soft_spectrum\.json|fold\.json|fold_search\.json|measured_profile\.json|path_segment_summary\.json|peak_source_result\.json|point\.json|point_result\.json|progress\.json|radial_equilibrium\.json|result\.json|ritz_result\.json|ritz_summary\.json|rule_pair\.json|source_result\.json|spectrum\.json)")))
