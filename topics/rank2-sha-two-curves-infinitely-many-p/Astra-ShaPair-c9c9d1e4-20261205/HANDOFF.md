@@ -54,9 +54,11 @@ R19 bfa53258已证：通过原有理Hurwitz邻点和24元平均，精确计算�
 
 R21 e988adbd已证：真实二阶全修正有显式有限域log核K与全部单变量/carry项；在相容正密度子族，K^p−K=ind_Q(p)Id使仿射零和空间上的K可逆，三条真实系数向量非零。指定三项内积及全二阶仍可能抵消，未证主目标。
 
-R22已证：chart的一体项与真实carry完全抵消，局部intertwiner消去二次row矩，给原二阶的完整对称式；交换A、B不能提供独立方程。剩余是指定tψ与含逆边、log核及真实sphere坐标的全配对，尚未证明非零。
+R22 1c7bf2bd已证：chart的一体项与真实carry完全抵消，局部intertwiner消去二次row矩，给原二阶的完整对称式；交换A、B不能提供独立方程。剩余是指定tψ与含逆边、log核及真实sphere坐标的全配对，尚未证明非零。
 
-R20实二次torus、R23单临界值归一在核验。
+R20已证：原Eisenstein周期在固定实二次torus的完整展开，Q、3、73及固定dyadic/infinite因子付清；old Gram单位给整Betti old/new分解，固定CM quarter-translation配对±periods，真正Petersson分母亦付清。原首留数等价一个primitive toric周期valuation=1，尚未证明跨p非零。
+
+R23单临界值、R24无界study p的可见系数向量、R25原Robert数高度反界已审/待登记；R26正核旧Robert函数的辅助Q扭点公式。
 
 ## 同步、规则与环境
 

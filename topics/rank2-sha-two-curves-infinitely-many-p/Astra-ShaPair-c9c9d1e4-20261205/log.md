@@ -51,3 +51,5 @@
 2026-12-05（Asia/Taipei）｜R19已顺推bfa53258e4fe9b88070cc5da73b013675f0a0e4a，#86评论7427145529。登记R21：原二阶全修正、全部chart/carry项和affine log核Fourier恒等式；相容Chebotarev子族给真K及三个系数向量非退化。root逐式核对并改首段公式号(6)为(4)。完整指定配对仍可能零；继续全二阶简化及投影。
 
 2026-12-05（Asia/Taipei）｜登记R22：真实chart项与全部二阶carry消去，有限intertwiner给first/second row矩的精确恒等式；完整s₂对A↔B对称，双嵌入不能额外约束。root核一体项、整p余项、det-normalized intertwiner及相容Kummer消去Mψ。R21已推e988adbd，#86评论7427193322。继续真实可见投影与总配对非零。
+
+2026-12-05（Asia/Taipei；核查2026-12-04 23:41:01 UTC）｜登记R20：原real-torus展开与全变化local/Petersson因子。root指出Betti residual维数论证需补old Gram单位左逆，已补整direct old/new与U²−1；原Q=1321例只证固定局部数据非零，root此前已运行，正文列精确复核参数。已读Keaton–Pitale§4及Cai–Shu–Tian一般torus范围；终端仍502。R22通告曾403，按退避保留后再补，不以此停研究。

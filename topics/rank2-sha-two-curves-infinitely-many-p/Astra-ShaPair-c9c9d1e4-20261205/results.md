@@ -41,3 +41,5 @@
 - [R21](results/R21-full-second-correction-and-nondegenerate-affine-logarithm-kernel.md)（已证明，中间结果）：原联合周期二阶全修正的有限域公式，含一体项/carry；实际仿射log核满足K^p−K=ind_Q(p)Id，相容正密度子族上三个真实系数向量非零。可逆性与向量非零不决定指定配对或完整二阶。
 
 - [R22](results/R22-the-complete-second-joint-scalar-and-its-symmetry.md)（已证明，中间结果）：全chart/carry消去及实际局部intertwiner给联合周期第二阶的完整对称公式，明确两个study嵌入只给同一约束。相容子族可再消全部常数矩；指定完整配对的非零仍缺。
+
+- [R20](results/R20-the-original-eisenstein-period-on-a-fixed-real-quadratic-torus.md)（已证明，中间结果）：原单Eisenstein周期完整展开为固定实二次torus上的真周期，付清Q、3、73、dyadic/infinite及实际Petersson分母；整Betti和CM符号比较证明原首留数对应primitive周期valuation恰1。该最低valuation的无限出现仍未证明。
