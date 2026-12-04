@@ -1,0 +1,77 @@
+{
+  "commit": "d85098d47d6218b203d30c99fbf5e58e1ce6e4b5",
+  "files": [
+    {
+      "path": "scripts/amplitude_outer_actual_L2_to_L3_source_inputs_4f20805d.py",
+      "bytes": 5564,
+      "sha256": "600cdc9e0ad2ec0a426a46e1986a4f5b4da5191255a83a398afeabdc08eaebd2"
+    },
+    {
+      "path": "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py",
+      "bytes": 6072,
+      "sha256": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc"
+    },
+    {
+      "path": "scripts/amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
+      "bytes": 11734,
+      "sha256": "ace2bba1e8a5587571a61b79da3deba3b3547f0359a3b00744b36f2a1c742e7a"
+    },
+    {
+      "path": "parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+      "bytes": 11636,
+      "sha256": "70f848205d514e02e1d7daf2c5fa2d1e8458b35a898942eb9b9cff97945ca626"
+    },
+    {
+      "path": "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+      "bytes": 5303,
+      "sha256": "149159d332f0a75e756a333e32212bdb12bb7c14cf56b59c57f2a78302398756"
+    },
+    {
+      "path": "parameters/amplitude_outer_actual_15_anchors_L3_jobs_4f20805d.json",
+      "bytes": 1171,
+      "sha256": "9383a51372276953fad313cad415c29bc5287cb8910a7573eb911a96be1fd965"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "H150-actual-original48-three-anchors-source-L2-to-L3",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+        "--plan-sha",
+        "70f848205d514e02e1d7daf2c5fa2d1e8458b35a898942eb9b9cff97945ca626",
+        "--max-steps",
+        "75",
+        "--minutes",
+        "273"
+      ]
+    },
+    {
+      "name": "D150-actual-original48-three-anchors-source-L2-to-L3",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+        "--plan-sha",
+        "149159d332f0a75e756a333e32212bdb12bb7c14cf56b59c57f2a78302398756",
+        "--max-steps",
+        "75",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}
