@@ -46,6 +46,8 @@ def main():
     nodes=(mid[:,None]+h[:,None]*t).ravel();P,L,_,_=metric.first(nodes)
     target_T=float(np.sum(h*((L/P).reshape(-1,10)@w)))
     target_area=float(2*np.pi*np.sum(h*((L*P).reshape(-1,10)@w)))
+    capacity_area=forms.CapacityArea(metric,ends,t,w)
+    if max(abs(capacity_area.T-target_T),abs(capacity_area.area-target_area))>1e-8:raise ArithmeticError("Reference measure changed")
     chosen=[]
     def response(form,y,tf=None):
         blocks=[]
@@ -58,6 +60,7 @@ def main():
         obj['fixed']=form.report(sol,target_T,0.)
         obj['finite_area']=float(sol['measure'].sum())
         obj['area_error']=abs(obj['finite_area']/target_area-1.)
+        obj['capacity_area']=capacity_area.read(sol)
         return obj,sol
     for i,form in enumerate(fitting):
         obj,sol=response(form,c)
@@ -66,14 +69,17 @@ def main():
         obj,sol=response(form,y,tf);v,ss=form.linear(sol,*tf)
         area=sol['measure'].sum()/target_area
         astress=(sol['inverse']@sol['tangent'])*sol['measure'][:,None,None]/target_area
-        covectors=np.concatenate((ss,astress[None]),axis=0)
+        moment,ms=capacity_area.rows(form,sol)
+        covectors=np.concatenate((ss,astress[None],ms),axis=0)
+        nresponse=len(ss)
         J=np.zeros((len(covectors),len(c)))
         for j in range(0,len(form.ids),64):
             sl=slice(j,min(j+64,len(form.ids)));q=form.Q[:,sl];a=form.A[:,sl]
             _,D=pos.move(form.st[0][:,sl],q[0],a[0],y[:pos.size],True)
             tang=np.stack([q[i,:,None,None]*D[1]+a[i,:,None,None]*D[2] for i in (1,2)],axis=1)
             J[:,:pos.size]+=np.einsum('knic,nicp->kp',covectors[:,sl],tang,optimize=True)
-        return [(6,v,J[:-1]),(7,np.array([area-1,1-area]),np.array([J[-1],-J[-1]]))],obj
+        return [(6,v,J[:nresponse]),(7,np.array([area-1,1-area]),np.array([J[nresponse],-J[nresponse]])),
+                (8,np.r_[moment,-moment],np.concatenate((J[nresponse+1:],-J[nresponse+1:]),axis=0))],obj
     def complete(i,st,y,form=None):
         wk=full(st,y,True);form=fitting[i] if form is None else form
         obj,sol=response(form,y,chosen[i])
@@ -152,8 +158,9 @@ def main():
     def all_components(read,extra=None):
         if extra is None:
             extra=[v.get('response',b) for v,b in zip(read,baseline_response)]
-        return np.r_[components(read),max(0.,max(v['excess'] for v in extra)),max(v['area_error'] for v in extra)]
-    den=np.maximum(all_components(initial),[.12,.16,.045,.014,.04,.02,.015,.012])
+        return np.r_[components(read),max(0.,max(v['excess'] for v in extra)),max(v['area_error'] for v in extra),
+                 max(v['capacity_area']['moment_max'] for v in extra)]
+    den=np.maximum(all_components(initial),[.12,.16,.045,.014,.04,.02,.015,.012,.004])
     rng=np.random.default_rng(197514)
     # Distinct geometric families share one dimensionless objective. The original true quantities
     # are also absolute acceptance guards, including physical geometry, labels and the metric.
@@ -195,6 +202,9 @@ def main():
     direct=np.r_[direct,(f@dlow@f-ratio*(g@dhigh@g))/(2*np.sqrt(ratio))]
     audit=dict(response_error=float(abs(direct-base_rows[0][2]@y).max()),
           response_change=float(abs(direct).max()),area_derivative_error=float(abs((plus['finite_area']-minus['finite_area'])/(2*eps*target_area)-base_rows[1][2][0]@y)))
+    moment_delta=(np.asarray(plus['capacity_area']['moment_residual'])-np.asarray(minus['capacity_area']['moment_residual']))/(2*eps)
+    audit['capacitary_moment_derivative_error']=float(abs(moment_delta-base_rows[2][2][:len(moment_delta)]@y).max())
+    audit['capacitary_moment_change']=float(abs(moment_delta).max())
     emit('response_derivative',audit);report['response_derivative']=audit;save()
     extra=[np.array([],int) for _ in sites];trust=.78;stale=0;seen=set()
     for step in range(op['continued_steps']):
@@ -234,6 +244,7 @@ def main():
                 if raw[i]>den[i]*1.025:rejected.append(key)
             if raw[6]>den[6]*1.06:rejected.append('multimode_rim_energy')
             if raw[7]>den[7]*1.06:rejected.append('physical_area')
+            if raw[8]>den[8]*1.06:rejected.append('physical_capacity_area_moments')
             if min(v['horizontal'] for v in R)<0:rejected.append('horizontal_support')
             if max(v['radius'] for v in R)>5*r:rejected.append('diameter_radius')
             if cost>=score-3e-7:rejected.append('joint_merit')
@@ -269,7 +280,9 @@ def main():
         info['held_phase_refit']=checking[i].fit_phase_modulus(sol,target_T)
         info['response_matrices']=write('two-physical-rim-dirichlet-matrices-'+str(i)+'.npz',upper=sol['high'],lower=sol['low'],
             fixed_reference=checking[i].reference(target_T,0.),fitted_reference=checking[i].reference(*chosen[i]),
-            actual_area=obj['finite_area'],target_area=target_area,terminal_angles=chosen[i],target_modulus=target_T)
+            actual_area=obj['finite_area'],target_area=target_area,terminal_angles=chosen[i],target_modulus=target_T,
+            working_indices=checking[i].ids,physical_weights=sol['measure'],capacity_trial=sol['capacity_trial'],
+            reference_levels=capacity_area.f,reference_weights=capacity_area.mass)
         newst=[Z,fq,fa,st[3],st[4]]
         # The material nodes moved. Recompute transport integrals from their new labels at both full mesh scales.
         g=net.Net(newst,metric,r,(40,52)[i],(65,97)[i]);fr,tr,*_=g.metrics(g.work)
