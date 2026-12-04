@@ -21528,6 +21528,12 @@
       "provenance_file": "results/source_receipts/public_batch_142_inputs_4f20805d.json",
       "provenance_sha256": "ac9773e5040643f9c766ec5ab9d5ffb15ae599420fd866f359031ad0f23a47bb",
       "provenance_bytes": 5716
+    },
+    "four_thickness_half_amplitude_relaxations_and_D150_zero_face_143": {
+      "request_sha256": "7df01730854ec7762db532d2535895e9ae4f109622d396e721eed303435ce924",
+      "provenance_file": "results/source_receipts/public_batch_143_inputs_4f20805d.json",
+      "provenance_sha256": "95b0485707cf1a8dd64043b421565e175565fafd09c31890d3111c0bfbed958c",
+      "provenance_bytes": 7161
     }
   }
 }

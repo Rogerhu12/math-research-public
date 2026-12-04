@@ -1,0 +1,27 @@
+{
+  "producer": "47408445327/1/H150-own-actual-i12-fixed-amplitude-joint-material-work/15883107870/002744cb826cdabbcda475ffc8d2c96fcc6ee264fbb69a658443662dbd3a6e9d",
+  "manifest_sha256": "bdf29ae85714bac02db95b9ead117e7dcc5326299ea7bce9a5d2d63bb6974982",
+  "source_commit": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+  "h_mm": 0.2,
+  "screen_plan": [
+    "parameters/amplitude_H150_actual_i12_joint_material_screen_4f20805d.json",
+    "d5a84bdc1cef0264d0661b17497d9cd0d0b9fb08ff32a085b0fbaa408b2723ae"
+  ],
+  "members": {
+    "screen_source.json": "7899b8cc151720d70646a8bdaa93ad4a6ac1bf8280a82c0765e61669eac3a220",
+    "screen_results.json": "ae9e8e359e66386e2fca82ad7cec8cb33e2f1cbb1cd401fa5f4601d6e36c619e",
+    "prefix/G3.npz": "f3c76fe9574086df76de490d1141dc23dfe000b85061d806791e4bff8fac94a7",
+    "prefix/G5.npz": "d23acf4bc2461741fbee3b55babb4b74b401af569d45aaebbab8b9fdb26f635c"
+  },
+  "operators": {
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "scripts/amplitude_H150_actual_half_material_corrections_4f20805d.py": "04ed0085ed95e762fb8203984b9b5543ae037ff25e04496e920253ac46f02e45",
+    "scripts/amplitude_actual_i12_measured_material_corrections_4f20805d.py": "7857fbfc9cb0c295de48e9c9720b180bca31975b3ec3eb585c8c0f0514326f3b",
+    "scripts/amplitude_joint_material_half_metric_4f20805d.py": "d772c41b0805ee4c5a0f3a52044f762576e6d2e42fee63b035768b75bf5ae827",
+    "scripts/amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
+    "scripts/amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "scripts/amplitude_measured_natural_frame_extension_4f20805d.py": "56b841d5fd1a50d9bae2b3015885a854901295746c1675896db8f5ea78447351",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38"
+  }
+}

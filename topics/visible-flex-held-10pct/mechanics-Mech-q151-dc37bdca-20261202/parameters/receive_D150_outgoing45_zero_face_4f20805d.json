@@ -1,0 +1,14 @@
+{
+  "schema": "q151-D150-actual-boundary-event-reception-v1",
+  "run_id": "47394422287",
+  "source_revision": "12a8eb1d1df8b186e23e5649f5a06076f3de435f",
+  "entry_sha256": "6f596299040afc7b31a576895d6b3f1d4f75e62a064ef2d03e961dcd68837d43",
+  "archive_id": 15880603428,
+  "archive_bytes": 646726389,
+  "archive_sha256": "92a73fa122a97f36d4b2322dc536a4b440df8cd101270751e3c4e82a69d277d8",
+  "event_manifest_path": "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/run.json",
+  "event_manifest_sha256": "d6a182677f530c2357f269c5edc9e51bd6a41d67b82bd186647e925a837cf725",
+  "prior_manifest_path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/run.json",
+  "prior_manifest_sha256": "6d61d42f66936e68968f837df68de95485d18f12b085f61b38a60e327a3abf31",
+  "result": "results/source_receipts/D150_actual_outgoing45_zero_face_4f20805d.json"
+}

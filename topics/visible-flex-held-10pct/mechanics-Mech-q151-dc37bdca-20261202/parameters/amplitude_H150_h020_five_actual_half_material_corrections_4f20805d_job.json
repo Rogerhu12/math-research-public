@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h020-five-actual-half-amplitudes-24-material-directions-corrected",
+      "script": "amplitude_H150_actual_half_material_corrections_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h020_five_actual_half_material_corrections_4f20805d.json",
+        "--plan-sha",
+        "f7988abb54914d59eb108e69435dc80d449d2072768c1a672d803b097f95da1c",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}

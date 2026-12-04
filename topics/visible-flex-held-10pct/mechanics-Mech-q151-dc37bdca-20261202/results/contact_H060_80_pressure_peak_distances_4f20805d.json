@@ -1,0 +1,219 @@
+{
+  "run": 47360470464,
+  "case": "contact-H060-fixed-out80-two-radii-resume-4185-G5-gradient",
+  "source_sha": "4d051f435da94c36d0a8c1cfb53680b1b035c3fd",
+  "artifact_id": 15880821934,
+  "zip_sha256": "3635a1707c347836b6ed053a5697cc196bd644d6ce5d0a7c01f3ec4758db06a0",
+  "source_member_hashes": {
+    "pressure_radii_summary.json": "9d22502bda739fe296c068a6a39715e1ca6f131136fa1f40ed03e207c34360c8",
+    "nested_reference.json": "1115a7d44991f25d3e3c94accb6e7f9f0b5e9109a3265a58a5ee7950e395d9f1"
+  },
+  "state_npz": "states/72c1b25dfe8b5a14ac3da79b2b390e0f83349929f245d1810086e261c280338c.npz",
+  "state_npz_sha256": "72c1b25dfe8b5a14ac3da79b2b390e0f83349929f245d1810086e261c280338c",
+  "x_sha256": "dfa3bf006196fb6d6e248468caa7786ca1f35a75140809bcf9810bbecd3f5f70",
+  "h_mm": 0.6,
+  "theta_deg": 80.0,
+  "fixture": "fixed finger gap, free lower pole",
+  "displacement_space": {
+    "K": 24,
+    "M": 28,
+    "pressure_patch_directions": 72,
+    "physical": 4191,
+    "allowed": 4185
+  },
+  "source_rule": "g5t4096",
+  "surface_peak_grid": [
+    96,
+    512
+  ],
+  "pressure_centers": [
+    {
+      "label": "plus",
+      "contact_area_mm2": 2.793105589165852,
+      "material": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0018712991071635238,
+        "u": 0.2045307717180855
+      },
+      "current_midsurface_body_mm": [
+        51.324160172460694,
+        7.772400589053706,
+        0.00490106782177932
+      ]
+    },
+    {
+      "label": "minus",
+      "contact_area_mm2": 2.793105589165852,
+      "material": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.0018712991071635238,
+        "u": 3.3461234253078787
+      },
+      "current_midsurface_body_mm": [
+        -51.32416017246116,
+        -7.772400589052542,
+        0.0049010678218842085
+      ]
+    }
+  ],
+  "patch_radii_mm": {
+    "plus": [
+      4.177047393684285,
+      2.761675283160315
+    ],
+    "minus": [
+      4.177047393684285,
+      2.761675283160315
+    ]
+  },
+  "layer_absolute_adjacent_relative_to_fine_percent": {
+    "middle": 8.630874214356373,
+    "exterior": 14.15873802439758,
+    "interior": 12.008139919410093
+  },
+  "peaks": [
+    {
+      "layer": "middle",
+      "signed_extreme": "min",
+      "strain": -0.0013218266010333337,
+      "strain_percent": -0.13218266010333338,
+      "controls_absolute_layer_peak": false,
+      "material_chart": "shoulder",
+      "side": -1,
+      "q": 0.029990687024140747,
+      "u_rad": 3.705330593137766,
+      "localized_sample": "hotspot zoom 2",
+      "current_midsurface_body_mm": [
+        -42.80293766835232,
+        -27.81561672608307,
+        -1.7039345167415791
+      ],
+      "midsurface_chord_to_each_pressure_peak_mm": {
+        "plus": 100.64461060291072,
+        "minus": 21.846323835723997
+      },
+      "nearer_finger": "minus",
+      "minimum_chord_mm": 21.846323835723997
+    },
+    {
+      "layer": "middle",
+      "signed_extreme": "max",
+      "strain": 0.0031232556771281133,
+      "strain_percent": 0.31232556771281134,
+      "controls_absolute_layer_peak": true,
+      "material_chart": "shoulder",
+      "side": -1,
+      "q": 0.0006237663690545081,
+      "u_rad": 3.3453564349139358,
+      "localized_sample": "hotspot zoom 2",
+      "current_midsurface_body_mm": [
+        -51.338029405288836,
+        -7.7278719768596655,
+        0.08108710605698147
+      ],
+      "midsurface_chord_to_each_pressure_peak_mm": {
+        "plus": 103.82576473509748,
+        "minus": 0.08932785313110073
+      },
+      "nearer_finger": "minus",
+      "minimum_chord_mm": 0.08932785313110073
+    },
+    {
+      "layer": "exterior",
+      "signed_extreme": "min",
+      "strain": -0.018021303961030744,
+      "strain_percent": -1.8021303961030744,
+      "controls_absolute_layer_peak": true,
+      "material_chart": "shoulder",
+      "side": -1,
+      "q": 0.0018712991071635238,
+      "u_rad": 3.3453564349139358,
+      "localized_sample": "hotspot zoom 2",
+      "current_midsurface_body_mm": [
+        -51.337911859099606,
+        -7.727834373571704,
+        0.004899817725571201
+      ],
+      "midsurface_chord_to_each_pressure_peak_mm": {
+        "plus": 103.8256149401961,
+        "minus": 0.04663964460895016
+      },
+      "nearer_finger": "minus",
+      "minimum_chord_mm": 0.04663964460895016
+    },
+    {
+      "layer": "exterior",
+      "signed_extreme": "max",
+      "strain": 0.008931310304893601,
+      "strain_percent": 0.8931310304893602,
+      "controls_absolute_layer_peak": false,
+      "material_chart": "shoulder",
+      "side": 1,
+      "q": 0.23293912366972755,
+      "u_rad": 1.9305148215540795,
+      "localized_sample": "hotspot zoom 2",
+      "current_midsurface_body_mm": [
+        -26.370565195850634,
+        66.72801763535625,
+        14.187246722582163
+      ],
+      "midsurface_chord_to_each_pressure_peak_mm": {
+        "plus": 98.55645113151498,
+        "minus": 79.83816847936606
+      },
+      "nearer_finger": "minus",
+      "minimum_chord_mm": 79.83816847936606
+    },
+    {
+      "layer": "interior",
+      "signed_extreme": "min",
+      "strain": -0.008240954401502885,
+      "strain_percent": -0.8240954401502885,
+      "controls_absolute_layer_peak": false,
+      "material_chart": "shoulder",
+      "side": -1,
+      "q": 0.2860344953836231,
+      "u_rad": 1.7863206274928292,
+      "localized_sample": "hotspot zoom 2",
+      "current_midsurface_body_mm": [
+        -17.366657059920442,
+        69.23679604935558,
+        -16.928561193753556
+      ],
+      "midsurface_chord_to_each_pressure_peak_mm": {
+        "plus": 93.7178874362678,
+        "minus": 85.85027972403712
+      },
+      "nearer_finger": "minus",
+      "minimum_chord_mm": 85.85027972403712
+    },
+    {
+      "layer": "interior",
+      "signed_extreme": "max",
+      "strain": 0.02105050047332667,
+      "strain_percent": 2.105050047332667,
+      "controls_absolute_layer_peak": true,
+      "material_chart": "shoulder",
+      "side": -1,
+      "q": 0.004366364583381554,
+      "u_rad": 3.3461234253078787,
+      "localized_sample": "hotspot zoom 2",
+      "current_midsurface_body_mm": [
+        -51.32493138054126,
+        -7.772629059522356,
+        -0.1474703608569322
+      ],
+      "midsurface_chord_to_each_pressure_peak_mm": {
+        "plus": 103.81958948331457,
+        "minus": 0.15237355163637165
+      },
+      "nearer_finger": "minus",
+      "minimum_chord_mm": 0.15237355163637165
+    }
+  ],
+  "scope": "Chords join current midsurface points carrying the signed extremum and a maximum sampled finger penetration. Distances refer to this one field. All surface extrema retain their original all-domain search, including the opposite signs far from the active fingers.",
+  "new_shell_integrals": 0,
+  "new_equilibria": 0
+}
