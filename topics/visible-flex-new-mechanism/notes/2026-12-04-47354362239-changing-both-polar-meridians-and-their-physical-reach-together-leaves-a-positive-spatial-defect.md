@@ -1,0 +1,21 @@
+# Changing both meridians, the radius and the physical reach together leaves a spatial defect
+
+Run [47354362239](https://github.com/Rogerhu12/math-research-public/actions/runs/47354362239), job 145114827977, produced a new pair of plane meridians and a new rotational metric. On both independent layouts all eight terminal equations closed within $1.12\times10^{-15}$. The finer layout nevertheless has an antipodal diameter of at least 2.64262710 and a meridional chord deficit of 0.00367607 at that diameter. This pair cannot serve as the next Cartesian disk input. The experiment did not establish infeasibility for other physical curves.
+
+The unknowns were pole height $H$, common arclength $R$, desired normal-tube radius $r$, two independently controlled meridional curvatures $n_0,n_1$ and a common acceleration $\mu=-P''$. The last three are continuous piecewise-linear functions of physical arclength. The solver integrated the rates once to obtain the two headings and then integrated their unit tangents to obtain both real spatial curves. The endpoint conditions prescribe both headings, four spatial coordinates, $P(R)$ and $P'(R)$. The polar product and the two limiting principal curvatures at the actual $0.0087$ shoulder mouth were built into the endpoint controls. Earlier meridians supplied starting values for the rates.
+
+All stages used the same chosen $r$ in $n_i\le1/r$, the full-interval Bernstein sufficient test for $r\mu\le Pn_i$, the polar radius bound $|X|\le5r$, both signs of the ordered normal-ball tests, and the four quarter-frame inequalities. The spatial radius bound on each meridian subarc included its $\max(n_i)\,\Delta s^2/8$ deviation from the endpoint chord. A spatial reflection supplies the diameter witness. The two lower-dimensional meridian families and samples of the true open donor collar enter the normal-ball test. The remaining angular surface was never constructed.
+
+| Independent result | 175 stations | 307 stations |
+|---|---:|---:|
+| Largest absolute terminal residual | $4.45\times10^{-16}$ | $1.12\times10^{-15}$ |
+| Diameter lower bound | 2.64261961 | 2.64262710 |
+| Largest sampled meridional curvature | 3.95122302 | 3.95122302 |
+| Largest sampled transverse curvature | 3.95278339 | 3.95276528 |
+| Normalized ordered normal-ball excess at the design $r$ | .02191943 | .02191943 |
+| Chord, Gauss, Spin, and joint quarter excesses | $(-.0810621,.0173127,-.00001715,.0221091)$ | $(-.0810617,.0173209,-.00001715,.0221230)$ |
+| Meridional chord deficit at observed $D/10$, including one-ppm Gram tolerance | .00367491 | .00367608 |
+
+The selected $H=1.25$ reached its upper search bound, $R=1.5813748044856852$ and $r=0.2586337012982962$, giving $1/r=3.8664721379316536$. The two initial curvatures were 3.95104001289 and 0.04500000000. The latter reached its lower search bound. The first stage ran 80 SLSQP iterations. Repeating the constrained solve after adding genuinely new physical point pairs tested 84 then 104 active pairs, after 42 in the first stage. Both later stages took two iterations and changed the common epigraph only at rounding scale. They supplied no second distinct viable geometry. On the finer read the meridional chord obstruction used the second curve from $\rho=0.37840678581260107$ to $0.8254385326636782$. These are numerical diagnostics on the new actual input. They are independent of the previously certified obstructions for the three earlier curves.
+
+The source, configuration and workflow blobs were `66b2205b4e13c7424d0cd58f7ad8d5e7b79e500c`, `e0360e68e92fba2939b76de548d17a1e2b8cf08c` and `f3bcb3703a50120d0690eac9817488953035966e`, triggered by `9132e6154c4c2de0e5498a3f2f4b59ccb73b5637`. Artifact 15852490758 contains the controls and both independent layouts, 119035 bytes, SHA-256 `c8d4d40bbebf09537e5aee5f057ea67da17a7280781c546e5e8a959b24df05e8`. The 41001-byte and 73520-byte layout hashes are `695f048c7971d0173802b397e48038e20d48d103a988d17748ad4386c427134d` and `1a09d9f565a49bada1f5921d294ebc8d70e27995fafcfa408c82f716af6e3c86`. The 12016-byte summary has SHA-256 `6156dbc74a1c8122cc580274febf6ab3858b19558a574c5122feeec92a9c6897`. Inner time was 10,062,943,760 ns. Total measured time including imports and the inner computation was 10,784,576,137 ns.
