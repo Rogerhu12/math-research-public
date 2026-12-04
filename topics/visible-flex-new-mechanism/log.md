@@ -74,4 +74,6 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 
 2026-12-04 11:02 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增根外工作流 .github/workflows/visible-r938-new-scaled-core-support-selection-20261204.yml。仅恢复473204原θ完整短肩，以圆芯连续支持公式选真正新S/α，再验证两实际非圆完整芯；不重任何旧PDE、硬点对扫、Gauss拟合或空间步。源944cf25f，配置见computations/new-true-core-radius-and-cut-from-native-rim-supports-20261204.json。
 
-2026-12-04 11:14 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-hard-rim-angular-killing-flux-20261204.yml。按新Herglotz整体必要式，只从已付原θ单一完整平领读两个新角密度的Ω与三个有限相位Cayley通量；0旧PDE、帽支持、径钟或Gauss拟合。入口95666a90，配置computations/hard-rim-angular-killing-flux-20261204.json。
+2026-12-04 11:13 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-hard-rim-angular-killing-flux-20261204.yml。按新Herglotz整体必要式，只从已付原θ单一完整平领读两个新角密度的Ω与三个有限相位Cayley通量；0旧PDE、帽支持、径钟或Gauss拟合。入口95666a90，配置computations/hard-rim-angular-killing-flux-20261204.json。
+
+2026-12-04 11:30 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-new-supported-core-cartesian-annuli-20261204.yml。已通过硬支持的新S=.568芯与原θ平领生成两新凸支持种子/四完整实际X；所有开硬领使用同一原函数，1.05临时钟仅作比较，实读g、κ、反射有向球。0旧PDE、失败径钟及空间幅；源7db01d77，配置computations/new-supported-core-cartesian-annuli-20261204.json。
