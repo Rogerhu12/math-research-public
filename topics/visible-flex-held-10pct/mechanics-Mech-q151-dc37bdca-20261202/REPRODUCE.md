@@ -910,3 +910,22 @@ cmp /tmp/q151-73-D.svg results/D150_original48_120_positive_fixed_amplitudes_4f2
 第二项沿用原五角末端计划及266分钟预算。0°、30°各38步实际G3驻点直接恢复，45°从第13步实场继续；60°、90°按各自末个实正幅场起步。末段需过原G3/G5和同材料零幅接缝核对。独立附读仅根据已签正幅表绘制PNG；上传后的图文件大小和SHA以图件收据为准。[原预算及三个恢复场](results/D150_five_terminal_connections_first_budget_received_4f20805d.json)。
 
 另保存H150不同厚度的相位历程候选源码。由同几何的单位膜、弯矩阵构成目标厚度的天然参考，满空间与保留空间分别核度量和六个刚体规范；各厚从本身的自然A起步。该入口的生产者和请求须待合格首点实收后登记。[厚度坐标与归档范围](notes/canonical_F5_other_thickness_history_candidate_4f20805d.md)。
+
+### 11.87 第七十四批，四条原生第二圈、薄壁鞍谷源角和两个厚度的定幅曲线（4f20805d）
+
+[五项冻结请求](parameters/extension_jobs_4f20805d_batch74.json)。前四项分别恢复软指／自由、软指／同步、固定／自由、固定／同步的第二圈。原59个状态逐个校验位形、指程和前驱，随后沿相同5°控制继续。每个新松弛场可用该场完整解析原生切线作正谱判断；若余力、原阈值、原扰动步半或接触活动集检验有一项未过，从同一步原始输入执行原双侧扰动与分支判定。仅位形、指程及控制逐字相同才可引用原确定性后段。原局部近似相合仍逐步测量。[四个实前缀](results/contact_H020_measured_second_turn_first_59_4f20805d.json)。
+
+第五项只读H150/.1的60°、i03–09。七场共用512格中新增的奇256角，并补南北赤道及原两材料环的迹。原150场记录由完整档的Git对象及实际文件SHA验证。七个实场的峰与两厚各120个正幅态的CSV、PNG分别登记状态；两张图继续用空心点表示尚未接入的独立零幅。[七个实场与原源归档](parameters/amplitude_actual_h010_a60_seven_membrane_peaks_and_curves_4f20805d.json)。
+
+由工程根重建四份回件可运行以下命令，分别核对对应的results文件。两个薄壁回件分别采用M7的K65与M5的K81。
+
+```sh
+node scripts/contact_H020_measured_second_turn_prefix_reception_4f20805d.mjs results/runs/47228614340/extension-1-contact-H020-four-actual-return-zero-second-cycle-branches parameters/contact_H020_measured_second_turn_first_59_4f20805d.json /tmp/q151-74-hand.json
+cmp /tmp/q151-74-hand.json results/contact_H020_measured_second_turn_first_59_4f20805d.json
+node scripts/receive_registered_material_source_angular_comparisons_4f20805d.mjs . parameters/receive_H150_actual_two_thicknesses_remaining_150_source_angles_4f20805d.json /tmp/q151-74-source.json
+cmp /tmp/q151-74-source.json results/H150_actual_150_h010_h020_G5_source_angles_received_4f20805d.json
+node scripts/receive_fixed_wall_pair_material_angle_4f20805d.mjs . parameters/receive_a90_original64_K65_M7_h005_source_angles_4f20805d.json /tmp/q151-74-wall.json
+cmp /tmp/q151-74-wall.json results/fold_a90_actual_K65_M7_common_h005_angular_received_4f20805d.json
+node scripts/receive_fixed_saddle_material_peak_512_4f20805d.mjs . parameters/receive_K81_M5_h005_actual_saddle_peaks_512_4f20805d.json /tmp/q151-74-saddle.json
+cmp /tmp/q151-74-saddle.json results/fold_a90_actual_K81_M5_h005_saddle_material_peaks_512_received_4f20805d.json
+```

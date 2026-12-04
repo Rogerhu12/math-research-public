@@ -1,0 +1,23 @@
+{
+  "run_id": 47261821872,
+  "job_id": 144802902431,
+  "artifact_id": 15807712612,
+  "archive_sha256": "45f86b9a9beb0f629d6d6065f927c47f64945b8c5c3730e9fe2869ee6e3c9d2a",
+  "revision": "424e85e6bb714c12861dae4b117ec92898f8f8f2",
+  "case": "escape-a90-original64-actual-K81-h005-saddle-material-peak512",
+  "manifest": {
+    "path": "results/runs/47261821872/extension-1-escape-a90-original64-actual-K81-h005-saddle-material-peak512/run.json",
+    "bytes": 1804,
+    "sha256": "4e8839f9891638d513cf430f3dc1d126c342e10328ed65ddb611632fd5aea4f7"
+  },
+  "result": {
+    "path": "results/runs/47261821872/extension-1-escape-a90-original64-actual-K81-h005-saddle-material-peak512/output/saddle_material_peaks.json",
+    "bytes": 11858,
+    "sha256": "60c1fb7a8270b41b2cce6aff2169d205a4cb0cc2777ff5d415b6c251117b3b79"
+  },
+  "physical_parent": {
+    "path": "results/fold_a90_actual_K81_M5_common_h005_angular_received_4f20805d.json",
+    "sha256": "f6adfd495df4e20124cf316aaf0e8a26120beeedfdf4b5800a8cc961d3830ea4",
+    "bytes": 7469
+  }
+}

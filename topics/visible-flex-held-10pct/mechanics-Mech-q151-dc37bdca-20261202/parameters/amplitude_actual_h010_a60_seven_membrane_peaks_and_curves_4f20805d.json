@@ -1,0 +1,39 @@
+{
+  "label": "H150_h010_a60_seven_measured_midsurface_peaks",
+  "angular_directory": "results/runs/47260661804/extension-1-H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit",
+  "original_manifest": {
+    "bytes": 138551,
+    "git_blob": "65cd61f7f9d76cefbe1efa72f3c1eac9d2a9ce32",
+    "source_revision": "79add72bc3f591c7c4cc551df2fb2110837a473b",
+    "case": "H150-h010-h020-remaining-150-actual-positive-fields-odd-orbit"
+  },
+  "angular_plan": "parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_4f20805d.json",
+  "angular_plan_sha256": "98d94e40da1480c0ef66ce5cbe92973ff79795614c42371f8651e5ea08393b40",
+  "angular_summary_sha256": "99be299812d383a0bd5150b2c1d4b9d00bd5d2473b8ebb8885f532db06da2a83",
+  "angular_source_sha256": "7868828a2ffc6e4fbadfd1bf048c7d569e878c7308c9f8e4c77602b433d2f949",
+  "angular_exception_sha256": "931502154c67dd5388952418b66d8f9abf9a989b7d4cbe61f4f7ebc2364dba99",
+  "actual_fields_sha256": "699e62824366d272f4365a0ec30eb8eed82602fb580f4aa46d843a2310368e2a",
+  "table_bytes": 197764,
+  "selected_parent": "47213375578/1/H150-h010-actual-restored-angles-i3-to12/15787766880/4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+  "measured_failing_fields": {
+    "H150_h010-a60-i03": "6df3780b1fa436cde1fe3740e6aa64e81bf085a7eee19f5097d1e3f219cc35b8",
+    "H150_h010-a60-i04": "acc12cbda4c3ba227ff4293d0c46fbc76efc537ae7fc0f31c0a10f8a4f61bd6b",
+    "H150_h010-a60-i05": "cc71544c99d826e49a5f27530ba90f0a9a06e28faa72d09c76a99c58f77b31a9",
+    "H150_h010-a60-i06": "79e93bd38bd6abafde4fc59d2f9c6f8da73e822ca64c3a85c70b96271f445bd1",
+    "H150_h010-a60-i07": "714035ed895d941ec2b3adfd6d41c09c83f31dd2603a0e833ae721c6b8522443",
+    "H150_h010-a60-i08": "b17a0f43289529f7aff6067da22e91460fb15dd67d96f9b53d7245edfa082573",
+    "H150_h010-a60-i09": "c6b4971e21d52b053b8ce18a09b591a317c2ae04026e970149c1cbe7ac4ea50e"
+  },
+  "received_summary": "results/H150_actual_150_h010_h020_G5_source_angles_received_4f20805d.json",
+  "received_summary_sha256": "c8bdd22f36bca10e222f5cf9e0e01b63adf2c667d5e5d720d7812e70257a27df",
+  "curve_compiler": "scripts/compile_original48_H150_h010_h020_actual_positive_curves_4f20805d.py",
+  "curve_compiler_sha256": "0166145713866940c5e7595177d615e92c6ba43ca46ca49254401bc7ed42d002",
+  "curve_request": "parameters/H150_h010_h020_original48_120_positive_each_4f20805d.json",
+  "curve_request_sha256": "7f77d0d13273526f31824389fb10542376be0a0b6ae56d0b90f8bd4bd0d9f0ba",
+  "operators": {
+    "scripts/amplitude_selected_path_midplane_fields_4f20805d.py": "85efb52fcccc9a366500e0136fcbfdb0aa21ee10425042f631458d0c81d571de",
+    "scripts/amplitude_registered_positive_path_source_angles_4f20805d.py": "08f06c098fc9cc3e33c7a415ce8cac59728f8f655af895db833542eb598d9764",
+    "scripts/amplitude_shared_odd_angle_membrane_sweep_4f20805d.py": "feb00b245ffd741e4c96360b2e6b1083b1339040037b0505e0ae6424cc7286a3",
+    "scripts/amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py": "3a9dc2c4978107ea499308c532b467820dfa57564b470a05c8750114a27bd56c"
+  }
+}

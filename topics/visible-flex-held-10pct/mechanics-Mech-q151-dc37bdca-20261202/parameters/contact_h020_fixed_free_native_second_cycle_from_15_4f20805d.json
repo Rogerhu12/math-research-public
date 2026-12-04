@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H020-original-single-second-cycle-signed-prefix-v1",
+  "fixture": "h020-fixed-free",
+  "original_plan": "parameters/contact_H020_four_native_second_cycles_4f20805d.json",
+  "original_plan_sha256": "eec61512e5f6525d4a094a58b4d8a9e136a89def9378ad267451227677a0418a",
+  "original_driver_sha256": "67a93425d49d33bd1995e9bef2ef0f5437d28dc6a3344c3ab576f3b4772f16f9",
+  "native_spectrum_worker_sha256": "eea7cee99acccbbbf0d5e199bef10a3d4d63d2fe005bf806d64bbb8cac18d6f5",
+  "four_case_checkpoint": {
+    "run": "47228614340",
+    "case": "contact-H020-four-actual-return-zero-second-cycle-branches",
+    "source_sha": "62c74df5680e84d51814adb2c8e6bcad26ece337",
+    "receipt_path": "results/runs/47228614340/extension-1-contact-H020-four-actual-return-zero-second-cycle-branches/run.json",
+    "receipt_sha256": "12a455c9d55bdbd5fc50dec71a6ea87809a93eb37560f3c57bde8280a3e1e6dc",
+    "producer_solver_step": "failure",
+    "artifact_id": 15808315499,
+    "zip_bytes": 615034,
+    "zip_sha256": "42c03ccf92d662603b0298891ac809ef86d16dd9ed32679cd5aa3853b9d43ab3",
+    "summary_sha256": "3ed61569619cb5405fab72b65874e1f56e1fe7b37dc5bd675b4eb855831b5eae"
+  },
+  "actual_prefix_count": 15,
+  "last_saved_index": 15,
+  "signed_last_member": "015-b18df38edcb6f24d1dd79a81e9715ab29e63cd4e25f8d88d8b6e3f427a5c696a.npz"
+}
