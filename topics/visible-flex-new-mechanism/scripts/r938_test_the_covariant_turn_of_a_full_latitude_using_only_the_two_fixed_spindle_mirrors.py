@@ -32,14 +32,14 @@ def dot(a,b):
     return sum(x*y for x,y in zip(a,b,strict=True))
 
 
-def state(P,V,acc,theta,position):
+def state(P,V,acc,theta,position,normal_curvature):
     st=[angle.sin() for angle in theta];ct=[angle.cos() for angle in theta]
     (r0,z0),(r1,z1)=position
     delta=[-r0,r1,z1-z0]
     tangent=[-st[0],st[1],ct[1]-ct[0]]
     residual=[t-(V/P)*d for t,d in zip(tangent,delta,strict=True)]
     normals=[[ct[0],ar(0),-st[0]],[ar(0),ct[1],-st[1]]]
-    return P,-acc/P,residual,normals
+    return P,-acc/P,residual,normals,delta,normal_curvature
 
 
 def frozen_cells(z,depth):
@@ -79,8 +79,8 @@ def frozen_cells(z,depth):
                 wholepos.append([x+(-dh).union(dh) for x in mid])
                 diam=max(diam,(2*norm(mid)).lower())
             s=knots[j]+(k+F(1,2))*h
-            midstate=state(*[ar(exact.split(q)[0][-1]) for q in (pc,vc,ac)],midangle,midpos)
-            wholestate=state(*map(bounds,(pc,vc,ac)),[bounds(t0),bounds(t1)],wholepos)
+            midstate=state(*[ar(exact.split(q)[0][-1]) for q in (pc,vc,ac)],midangle,midpos,ar(exact.split(f0)[0][-1]))
+            wholestate=state(*map(bounds,(pc,vc,ac)),[bounds(t0),bounds(t1)],wholepos,bounds(f0))
             out.append((j,k,s,midstate,wholestate))
             pos=nextpos
     if p!=F(ref['p1']) or v!=F(ref['v1']):raise ArithmeticError('Radius end moments changed')
@@ -88,7 +88,7 @@ def frozen_cells(z,depth):
 
 
 def raw_capacity(st,B):
-    P,K,R,N=st
+    P,K,R,N=st[:4]
     return ((arb.pi()*P/4)*(B-K/B)-norm(R),B**2-abs(K))
 
 
@@ -106,15 +106,44 @@ def upper_projection(a,st,B,parts):
     return (abs(dot(e,R))-cap).lower()
 
 
+def operator_lower(first,second):
+    # The positive square root of the larger eigenvalue of the two-column Gram.
+    a=norm(first)**2;b=norm(second)**2;cross=dot(first,second)
+    sep=norm([a-b,2*cross])
+    value=((a+b+sep)/2).lower()
+    return max(ar(0),value).sqrt().lower()
+
+
+def paired_defect(st,B):
+    P,K,R,N,delta,f=st
+    length=arb.pi()*P/2
+    D=(B-K/B)/2
+    nchange=[v-u for u,v in zip(*N,strict=True)]
+    if not D>0:return None
+    if K>0:
+        signs=(1,) if f>0 else (-1,) if f<0 else (1,-1)
+        ans=[]
+        for sign in signs:
+            c=sign*(B+K/B)/2
+            ncol=[v+c*d for v,d in zip(nchange,delta,strict=True)]
+            ans.append(((operator_lower(ncol,R)-D*length)/D).lower())
+        return min(ans)
+    # For arbitrary K the columns N_l and m N are orthogonal; their respective
+    # bounds are B and D. Normalize by those positive bounds before integration.
+    return (operator_lower([x/B for x in nchange],[x/D for x in R])-length).lower()
+
+
 def read_budget(cells,B,opt):
-    gap=None;point=None;gauss=None;best=None
+    gap=None;point=None;gauss=None;best=None;paired=None
     for j,k,s,center,cell in cells:
         gm,gk=raw_capacity(cell,B);pm,pk=raw_capacity(center,B)
         ident=[j,k,str(s)]
         if gap is None or gm.lower()<gap[0]:gap=(gm.lower(),ident)
         if gauss is None or gk.lower()<gauss[0]:gauss=(gk.lower(),ident)
         if point is None or pm.upper()<point[0]:point=(pm.upper(),ident)
-        P,K,R,N=center
+        pair=paired_defect(center,B)
+        if pair is not None and (paired is None or pair>paired[0]):paired=(pair,ident)
+        P,K,R,N=center[:4]
         float_r=np.array([float(x.mid()) for x in R]);rn=np.linalg.norm(float_r)
         directions=[np.asarray(row,float) for row in ((1,0,0),(0,1,0),(0,0,1))]
         if rn>0:directions.append(float_r/rn)
@@ -134,8 +163,9 @@ def read_budget(cells,B,opt):
     return dict(B_upper=str(B),B_numeric=float(B),cells=len(cells),
         norm_margin_all=rep(gap),norm_margin_point_upper=rep(point),gauss_margin_all=rep(gauss),
         projected_defect_point_lower={**rep(best),'direction':best[2]},
+        coupled_normal_and_tangent_defect_point_lower=None if paired is None else rep(paired),
         scalar_condition_proved_everywhere=bool(gap[0]>=0 and gauss[0]>=0),
-        physical_exclusion=bool(point[0]<0 or best[0]>0 or
+        physical_exclusion=bool(point[0]<0 or best[0]>0 or (paired is not None and paired[0]>0) or
             any((B**2-abs(row[3][1])).upper()<0 for row in cells)))
 
 
@@ -146,6 +176,7 @@ def main():
     name=cfg['files'][0];path=args.parent/name['name']
     assert path.stat().st_size==name['bytes'] and hashlib.sha256(path.read_bytes()).hexdigest()==name['sha256']
     start=time.perf_counter_ns();ctx.prec=cfg['operator']['precision_bits']
+    if cfg['operator']['panels']<1 or cfg['operator']['depth']<0:raise ValueError('Invalid enclosure resolution')
     with np.load(path,allow_pickle=False) as archive:cells,diam=frozen_cells(archive,cfg['operator']['depth'])
     result=dict(source_field=name,diameter_lower=str(diam),diameter_numeric=float(diam),
         dynamic=read_budget(cells,(10/diam).upper(),cfg['operator']),
