@@ -1,12 +1,12 @@
 # HANDOFF — visible-flex-larger-amplitude
 
-**未完成；Astra-larger-bbc97128-20261204，2026-12-04（Asia/Taipei）。** 私库QUEUE在566ccd7bfad71cca709bbef88e82e4733e04c6dd已登记进行中。做到README全部标准后再推进更强比值，不以阶段报告结束。
+**未完成；Astra-larger-c9e73f4a-20261205，2026-12-05（Asia/Taipei）接手。** 私库QUEUE已在010f724a297f47337eb93f85e06f7af13b512e99登记。前会话全部研究断点如下；本轮真实返回与续算见[接手记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。
 
 ## 标准、规则与执行
 
 同一连通闭面的强C²连续嵌入族；整个初像直径D，全部E(3)含反射的δmat≥.2D、δE>0，全时reach≥.1D。同一固定g/物理参数/时间区间，全域Gram≤1e−6并真加密趋机器或原求解容差；若干完整材料网格各<5MB。数值与精确存在缺口分列；允许材料滑移，无握持区要求。
 
-已部分克隆并读根/topic README、H/log/open/notes。最后**确认实际pull**及README差异核为abc7196016b99d67973c65b4c7ac8a4c6245ca7d（22:17 UTC），相对16eb9a99fb88454ad9db205e97258c4ddbf07ccb两README差异空。之后单次pull末输出遗失，不记成功；00:06 UTC直接git pull --rebase重试仍无执行环境。恢复立即真实pull/rebase和差异核，每小时至少重试。最新API规则核：30898aee3d2395e2a18978a31a3db26a5a16f4f1。根/topic已读blob为b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；每次发表前重核，变更只读差异并立即遵守。
+本轮已完整读根/课题/定义README、H/open/log及当前各分支notes。公共仓库真实partial clone/pull完成，最新读过提交 **b658b6b7c2d1bf971bef34e6f7afd406d9ce771d**；与b658b6b7的双README差异为空。私库partial clone已读根README/QUEUE，但pull先后遇到pack失败、浅历史缺父、reset进程−9；小文本API先登记，另继续恢复CLI。工作盘满后改在有空间的/tmp检出；未清理其他会话文件。每小时真实pull并查双README差异；全局子代理持续工作。
 
 依根8/17用小文本API和公开Actions继续。自动审核已拒绝的无限git脚本已停用；只做单次、有界普通期望head快进，拒绝后重读/合并，不force。原本地重复C∞提交恢复后先比对，勿覆盖已发布成果。根13正式计算只公开Actions；根15派生数据只工件，git保源/参数/run/SHA。topic<200000000B，H<10000B，md<100KB；最近quarter作业实核199966471B（后续小提交另增）。只缩并已结束行政重述保固定全文，不删科学输入；本次将已结束resume-raw留存行政说明54817B缩为1e662f60固定全文入口，未重复旧删除。始终留global顾问做全局审查。
 
