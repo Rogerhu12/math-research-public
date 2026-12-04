@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_test_complete_cartesian_ritz_positions_of_both_registered_small_core_frames.py",
-  "source_git_blob": "389952c5eb2bae651ce92861e6b58312534ec473",
+  "source_git_blob": "0f2a0fbfea11b5c197ecf58090a741783ff52a2a",
   "dependency_blobs": {
     "scripts/r938_register_the_two_polar_mirror_jets_and_vary_the_entire_cartesian_disk.py": "650e137ed5f3171b3301db3f73e56eaf55afb4f7",
     "scripts/r938_enclose_the_original_short_polar_clock_and_restore_full_mirrored_cut_rows_of_the_same_shoulder.py": "d5972e492f5b0e81e28ed63160103b05f9ee1e35",
@@ -28,11 +28,12 @@
     "scripts/r938_construct_new_normal_moment_sources_and_a_positive_gauss_chart_on_the_whole_small_core_world.py": "af5dd8bc9f6d2ebec3e4fbd96023041cfd919c7e",
     "scripts/r938_move_the_complete_small_core_image_with_two_hard_rim_cartesian_forcing.py": "521a21f83d942721b99b60b1e12fa026c9b620d3",
     "scripts/r938_integrate_paid_nodal_second_derivatives_into_one_exact_clamped_cartesian_primitive.py": "0b601592445e06ddb6f59621b08e6fd616308f52",
-    "scripts/r938_project_full_registered_tangent_frames_into_complete_clamped_cartesian_positions.py": "d8c767e9bc7d996068db745d8bfca196f3773f35",
+    "scripts/r938_project_full_registered_tangent_frames_into_complete_clamped_cartesian_positions.py": "23b74a3cf68fd940f50796933bf1870828b5c7a3",
     "scripts/r938_fit_positive_inverse_longitude_densities_to_both_registered_small_core_gauss_rims.py": "b66601d1372d70ba0683d1a6ea1cf695d421b9d4",
     "scripts/r938_recover_the_complete_small_core_gauss_field_and_its_parallel_frame_in_the_original_material_chart.py": "ffb8c3778b1357b8161bfe1d5ff52d93d6365ba3",
     "scripts/r938_transport_the_registered_longitude_along_the_actual_meridian_without_repeating_a_hard_latitude.py": "6e0c4a6f811a2939f61583b92c085c0b35595121",
-    "scripts/r938_join_positive_longitude_densities_separately_on_each_attained_intrinsic_curvature_branch.py": "f7b191c1b393ff885d12dc883097e08303f46a1e"
+    "scripts/r938_join_positive_longitude_densities_separately_on_each_attained_intrinsic_curvature_branch.py": "f7b191c1b393ff885d12dc883097e08303f46a1e",
+    "scripts/r938_carry_the_first_short_turn_and_vary_the_complete_longitude_by_period_preserving_angular_functions.py": "eeb19c357d18c2ae4e35784297401485b85f75e0"
   },
   "shoulder": {
     "field_name": "shoulder-32768-restorable-field.npz",
@@ -131,8 +132,17 @@
       "sha256": "7661de41bfd9349f2f3fbd4597f6d794a1d573bbbafb65791bcbc066c603629f",
       "folder": "transport",
       "members": [
-        "full-small-core-branchwise-transport-free_height.npz",
         "full-small-core-branchwise-transport-registered_height.npz"
+      ]
+    },
+    {
+      "artifact": 15826300811,
+      "run": 47304800268,
+      "bytes": 35119613,
+      "sha256": "a0a13f6a9bcc1d40ab0c1f1601c104374b7b34650f1672c27b4b12627979d78d",
+      "folder": "periodic",
+      "members": [
+        "selected-complete-period-preserving-gauss-frame.npz"
       ]
     }
   ],
@@ -334,7 +344,7 @@
     "sha256": "299aa0bffb5a06cb12c82d6d880bb87a8f21445b30b4d83ab36cdeef72ce1b8e"
   },
   "world_pose_count": 2,
-  "new_scope": "New full Cartesian Ritz projections of the two archived branchwise registered N/U fields, starting from the original f566 full world on the unchanged59903 target without any paid Green displacement. Two explicit admitted receiving heights, two independent new integration rules per frame, new whole-position amplitudes and up to three distinct actual angular-group LP steps. All source arrays, radial operators and complete polynomial definitions are retained; original PDE/FFT/pose fits/normal fits/Green solves are not replayed.",
+  "new_scope": "First actual Cartesian Ritz projections of the archived473048 periodic full frame and473031 registered-height full frame. The earlier473031 free-height frame was configured but never run before this new input arrived; zero old Ritz work is repeated. Start from original f566 on unchanged59903 without Green profiles. Two new integration rules per full source, complete position amplitudes and up to three distinct angular-group LPs. All actual sources, radial operators and complete polynomial definitions are retained.",
   "previous_complete_files": [
     {
       "name": "summary.json",
@@ -713,16 +723,18 @@
   },
   "ritz_frames": [
     {
-      "label": "free_height",
+      "label": "periodic",
+      "kind": "periodic",
+      "folder": "periodic",
       "pole": [
         0,
         0,
         1.17
       ],
       "object": {
-        "name": "full-small-core-branchwise-transport-free_height.npz",
-        "bytes": 1939,
-        "sha256": "e608d28ed2b8a5e111fe5ca1715222cce62e9314a0293d0f720297039d2b867d"
+        "name": "selected-complete-period-preserving-gauss-frame.npz",
+        "bytes": 1873,
+        "sha256": "90a51da85708da4ff83b785fcdaecd2fe88e5f5937f9049b8604ed04a2eb46c5"
       }
     },
     {
@@ -736,7 +748,9 @@
         "name": "full-small-core-branchwise-transport-registered_height.npz",
         "bytes": 1944,
         "sha256": "65e10861e61aecb527651c8c67cdc68db8c4d7f8aa5a3b4545b1d1c06ff48beb"
-      }
+      },
+      "kind": "branch",
+      "folder": "transport"
     }
   ],
   "ritz_radial_break_count": 49,
