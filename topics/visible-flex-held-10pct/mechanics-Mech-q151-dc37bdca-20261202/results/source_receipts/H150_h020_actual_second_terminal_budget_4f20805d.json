@@ -1,0 +1,180 @@
+{
+  "producer": {
+    "producer": "47297817211/1/H150-h020-five-terminal-connections-from-actual-a45-step13/15843825499/467ceeeb3cea08b29b47e69008075f7297569ae8798918839d3e618b5278505b",
+    "job_id": 144921680339,
+    "source_sha": "0e35bda77828614ec54ac28b9c53a26d7ff9f359",
+    "archive_bytes": 228810,
+    "manifest_sha256": "b5f7b4fb171494e91e2f67d7e2707c8546921a0d1d1fecb6e145d73cf65c43bb",
+    "entry_sha256": "250273ced2ce4081d34da6e0ac86565cb33573fe1a98d3db6e7f3d9d67d81641",
+    "original_plan": "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json",
+    "plan_sha256": "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
+    "restored_previous": "47260661804/1/H150-h020-five-actual-i23-to-signed-common-zero/15820448553/9611abd2991d1fec753bb34dcd499718e962493b51b7647b8216ea62df3f2a03",
+    "new_name": "H150-h020-five-terminal-connections-from-actual-a60-step30",
+    "size": "H150",
+    "h_mm": 0.2,
+    "completed_G3_degrees": [
+      0,
+      30,
+      45
+    ],
+    "partial_degree": 60,
+    "partial_step": 30,
+    "unstarted_degrees": [
+      90
+    ]
+  },
+  "status": {
+    "status": "time_budget",
+    "reason": "Saved a path iterate before a further line-search trial"
+  },
+  "source_contract": "edf02db4469f44cde7a88bf0c1b5a169ebbcf18a5a2eb7032c96d72bde6e247a",
+  "measured_own_zero": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "point_sha256": "41ca7a71d09461a6228707ab4c0d4427ce02ab1cad54f8213a9da227e646dec9",
+    "common_source_contract": "bff95d61e746cfee64aef3557a7a3c459f9bba2e46e30c9fe91a6e23f2b50c48",
+    "common_field": {
+      "member": "points/H150_h020-zero90/states/44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26.npz",
+      "x_sha256": "44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26",
+      "npz_sha256": "e09974a68d53381a0b207c2630b46425efb2a135b6d1231aec1f48622850f124",
+      "iteration": 36
+    },
+    "original_G5_accumulator_sha256": "1cd82cd25ff39407a6bfe72190d697482445bb9e94ce370150688aae5274a502",
+    "complete_G5_source_blocks": 556,
+    "signed_gradient_row": 1,
+    "original_G5_gradient_sha256": "8abaede22f83ac5d41487d2249e286b98a551e44a209d97bb0ff9f4450e8effe",
+    "G3_full_l2": 0.000007129769612173264,
+    "actual_six_jet_relative_max": 2.0713581481974968e-16
+  },
+  "latest_terminal_G3": {
+    "0": {
+      "degree": 0,
+      "incoming": {
+        "member": "points/H150_h020-a0-i23/states/163e383b55c807aae3b4eb47a9e2377c820cf2351d26868a32569b6e530d7213.npz",
+        "x_sha256": "163e383b55c807aae3b4eb47a9e2377c820cf2351d26868a32569b6e530d7213",
+        "npz_sha256": "e6bc7422887195ebe23bab70e825e012b185446dc423444590d69181a469a4bf",
+        "iteration": 33
+      },
+      "state": {
+        "member": "points/a0/states/9157e95a475fea8bccb9b6223758d6f1a489d324b045f8f31a0961bfef376b6b.npz",
+        "x_sha256": "9157e95a475fea8bccb9b6223758d6f1a489d324b045f8f31a0961bfef376b6b",
+        "npz_sha256": "4a2eb33b04dfdc95b7fbd8c291acb424f82b522bcb57811b9322b35fca223ad6",
+        "iteration": 44
+      },
+      "material_witness": {
+        "file": "points/a0/states/9157e95a475fea8bccb9b6223758d6f1a489d324b045f8f31a0961bfef376b6b-witness.npz",
+        "sha256": "0eee4862677b63272cda08201240135ea18ba6da34809388292e5fb23f3757a5",
+        "x_sha256": "9157e95a475fea8bccb9b6223758d6f1a489d324b045f8f31a0961bfef376b6b"
+      },
+      "progress_sha256": "cc012fcbe82a283a732dedfe503e3a39c6c503f63531ecec15415c710ac818e0",
+      "status": "G3_assessed",
+      "G3_qualified": true,
+      "last_source_iteration": {
+        "iteration": 44,
+        "U_J": 0.0017029872305532772,
+        "full_inf": 0.0000012724630816648206,
+        "retained_L1_inf": 0.0000011688593512045893
+      }
+    },
+    "30": {
+      "degree": 30,
+      "incoming": {
+        "member": "points/H150_h020-a30-i23/states/7226745f049ce14c552899ddfa0fb249eeacb0fe5298298a3f0043bd6aeac162.npz",
+        "x_sha256": "7226745f049ce14c552899ddfa0fb249eeacb0fe5298298a3f0043bd6aeac162",
+        "npz_sha256": "a01dd9b3ac5e3b82ebd2cfbe4aca6aa16cf0b66aaef1b67bf61f900a526a16cd",
+        "iteration": 37
+      },
+      "state": {
+        "member": "points/a30/states/213e50e7fe1c599f8616c1e4556dc473a5c03b26c6b2d691b96a85bc8c107f21.npz",
+        "x_sha256": "213e50e7fe1c599f8616c1e4556dc473a5c03b26c6b2d691b96a85bc8c107f21",
+        "npz_sha256": "993215be3bc136e50d88c7ebcbb2431b4ccd3f840b02b7aeb3243dba0b325b32",
+        "iteration": 48
+      },
+      "material_witness": {
+        "file": "points/a30/states/213e50e7fe1c599f8616c1e4556dc473a5c03b26c6b2d691b96a85bc8c107f21-witness.npz",
+        "sha256": "60804d2849ea000a1033d85c197693632e4a3e1fe471eb7dde331561a481800b",
+        "x_sha256": "213e50e7fe1c599f8616c1e4556dc473a5c03b26c6b2d691b96a85bc8c107f21"
+      },
+      "progress_sha256": "9baf84fe7da9e20471eefe1c082c835cb72b1693eb99aba6327f48d1358582a1",
+      "status": "G3_assessed",
+      "G3_qualified": true,
+      "last_source_iteration": {
+        "iteration": 48,
+        "U_J": 0.0017029872305730762,
+        "full_inf": 0.0000015178461031843071,
+        "retained_L1_inf": 0.000001574000069809061
+      }
+    },
+    "45": {
+      "degree": 45,
+      "incoming": {
+        "member": "points/H150_h020-a45-i23/states/41479dcca9807cd7c4defc88ee8b44680ed873f942226dd17c83a8b7f7328a44.npz",
+        "x_sha256": "41479dcca9807cd7c4defc88ee8b44680ed873f942226dd17c83a8b7f7328a44",
+        "npz_sha256": "95a08320638fce1b842398b40f5f604a7b80100754f01fd6c224501405947854",
+        "iteration": 39
+      },
+      "state": {
+        "member": "points/a45/states/cac9b78566e32c02def08285cda0cba343c535d723b8ecd545424ec15c5c8c2d.npz",
+        "x_sha256": "cac9b78566e32c02def08285cda0cba343c535d723b8ecd545424ec15c5c8c2d",
+        "npz_sha256": "56e694e21f7c8662821c5420151e23af921eabdd365025538068521c16396c41",
+        "iteration": 51
+      },
+      "material_witness": {
+        "file": "points/a45/states/cac9b78566e32c02def08285cda0cba343c535d723b8ecd545424ec15c5c8c2d-witness.npz",
+        "sha256": "63e9473d639b36bd6a4e48bcbea2bf084eddfd29207eccc30fc9398e8a2a2097",
+        "x_sha256": "cac9b78566e32c02def08285cda0cba343c535d723b8ecd545424ec15c5c8c2d"
+      },
+      "progress_sha256": "cb451eec6323c7cdb4c91202e56fe9a7be6b8db581f54a1a9b42a83acc57325a",
+      "status": "G3_assessed",
+      "G3_qualified": true,
+      "last_source_iteration": {
+        "iteration": 51,
+        "U_J": 0.0017029872305614742,
+        "full_inf": 0.0000011347507754313149,
+        "retained_L1_inf": 8.575190325818884e-7
+      }
+    },
+    "60": {
+      "degree": 60,
+      "incoming": {
+        "member": "points/H150_h020-a60-i23/states/ef03581bdcc1a2bb9ea4c0ecd2ee22546a5c1586a0829376e1060fab440c5f80.npz",
+        "x_sha256": "ef03581bdcc1a2bb9ea4c0ecd2ee22546a5c1586a0829376e1060fab440c5f80",
+        "npz_sha256": "49f0cb828d7f665de2ba3b97fb0d37a07776374550bdb9b3f027914aab815381",
+        "iteration": 37
+      },
+      "state": {
+        "member": "points/a60/states/4d1f493ae0e4349c3a3195fd691af0245f1a7b2df0994f8ea3df2a9eae016e81.npz",
+        "x_sha256": "4d1f493ae0e4349c3a3195fd691af0245f1a7b2df0994f8ea3df2a9eae016e81",
+        "npz_sha256": "7504bd39daeecad8df363447709c1d9b06c8d142810de9dee0cd1706c3be5f15",
+        "iteration": 30
+      },
+      "material_witness": {
+        "file": "points/a60/states/4d1f493ae0e4349c3a3195fd691af0245f1a7b2df0994f8ea3df2a9eae016e81-witness.npz",
+        "sha256": "0c402d4ddde21c076773295ac29084a93e9e7b51f6cbe203b892d87538f00e0f",
+        "x_sha256": "4d1f493ae0e4349c3a3195fd691af0245f1a7b2df0994f8ea3df2a9eae016e81"
+      },
+      "progress_sha256": "66f08fee47bb20d29fd6ff573b6079754b7c79f4246de9f0d059bc00a82f1faa",
+      "status": "correcting",
+      "G3_qualified": false,
+      "last_source_iteration": {
+        "iteration": 30,
+        "U_J": 0.0017030054081207985,
+        "full_inf": 0.0011852852421752483,
+        "retained_L1_inf": 0.0012453663833817822
+      }
+    },
+    "90": {
+      "degree": 90,
+      "incoming": {
+        "member": "points/H150_h020-a90-i23/states/44702a985e2ddf16e823b5e4e3dfef94379d633962c50da20b044d748dcbb1d8.npz",
+        "x_sha256": "44702a985e2ddf16e823b5e4e3dfef94379d633962c50da20b044d748dcbb1d8",
+        "npz_sha256": "9df96d858e4bed52a4abd628886242a096a6f7681a51e73e07d0c5dabdd2eb76",
+        "iteration": 40
+      },
+      "started": false
+    }
+  },
+  "completed_terminal_G5": 0,
+  "verified_terminal_connections": 0,
+  "preserved_positive_fields": 120,
+  "original_common_zero_reoptimized": false
+}

@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "name": "H040-actual-history-from-saved20-material-increment",
+      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H040_archived_increment_cached_history_step5_4f20805d.json",
+        "--plan-sha",
+        "c865fef70cb0362fdca822634f58dd38949a9289d57992ae000cedb15344d871",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47280244657/1/H040-exact-runtime-canonical-F5-actual-history-step5/15838309906/78b60f1d30f014ecf8965cfab65643c9148116a99554d0ee2c166218c6e8712b"
+      ]
+    }
+  ]
+}

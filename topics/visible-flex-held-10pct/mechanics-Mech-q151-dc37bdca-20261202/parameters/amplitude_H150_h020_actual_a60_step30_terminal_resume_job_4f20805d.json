@@ -1,0 +1,27 @@
+{
+  "jobs": [
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json",
+        "--plan-sha",
+        "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "110",
+        "--stream",
+        "--resume",
+        "47297817211/1/H150-h020-five-terminal-connections-from-actual-a45-step13/15843825499/467ceeeb3cea08b29b47e69008075f7297569ae8798918839d3e618b5278505b"
+      ],
+      "name": "H150-h020-five-terminal-connections-from-actual-a60-step30",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py"
+    }
+  ]
+}

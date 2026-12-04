@@ -1,9 +1,9 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the four actual run-109 canonical phase histories after registering the unchanged source-section dependency needed by the fixed-geometry cache. Reuse all saved target references, accepted points, unfinished states and source accumulations. Change only the starting guess for an unstarted control to the measured-amplitude material increment; retain the original physical parameters, controls, corrector and acceptance thresholds. Preserve the older guess whenever its source accumulation already started, even before a point progress file exists.",
+  "purpose": "Continue the actual saved H150 0.4 mm phase history, the measured 45-degree center in its 24 resolved material directions, three observed shoulder-space discrepancies, and H150 0.2 mm terminal connections from the measured 60-degree step 30. Reuse accepted states, natural operators, existing source accumulations and the original controls and convergence gates.",
   "jobs": [
     {
-      "name": "H020-actual-phase-history-saved-prefix-material-increment",
+      "name": "H040-actual-history-from-saved20-material-increment",
       "script": "amplitude_archived_increment_cached_history_4f20805d.py",
       "args": [
         "--cache",
@@ -13,20 +13,20 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H020_archived_increment_cached_history_step5_4f20805d.json",
+        "parameters/amplitude_H040_archived_increment_cached_history_step5_4f20805d.json",
         "--plan-sha",
-        "7afdbb58187b2cdb2684819a420fc6eca7c23c120d9e0cfbdd0ef5affeac88f1",
+        "c865fef70cb0362fdca822634f58dd38949a9289d57992ae000cedb15344d871",
         "--minutes",
         "270",
         "--max-steps",
         "65",
         "--resume",
-        "47335232192/1/H020-archived-frame-control-replay-resume-step5/15842325582/fdf5b8ed110e03adcc10b890778712468855fd4a93b19239afe5402a4ebdc9d7"
+        "47280244657/1/H040-exact-runtime-canonical-F5-actual-history-step5/15838309906/78b60f1d30f014ecf8965cfab65643c9148116a99554d0ee2c166218c6e8712b"
       ]
     },
     {
-      "name": "D150-actual-phase-history-saved-prefix-material-increment",
-      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "name": "H010-H040-three-actual-wide-shoulder-fields-measured-interior-bands",
+      "script": "amplitude_measured_wide_parent_source_relaxation_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -35,20 +35,16 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_D150_archived_increment_cached_history_step5_4f20805d.json",
+        "parameters/amplitude_H150_h010_h040_measured_source_shoulder_insertions_4f20805d.json",
         "--plan-sha",
-        "74caeec7f74cb37ee834fbf9251bdfe1aadab12aeca8ac3830564c1ad872da12",
+        "3afd79fc003a0c0970f5140b37ea088c5340dd614b3bc58ed6eb748488a48b66",
         "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47335232192/1/D150-archived-frame-control-replay-resume-step5/15840047938/16116e058dd712d3c0efb9b0d418858b359f7704757118e7100c9e3829cdfb95"
+        "260"
       ]
     },
     {
-      "name": "H080-actual-phase-history-saved-prefix-material-increment",
-      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "name": "fold-a45-original48-actual-M9-center-in-measured-24-material-space",
+      "script": "fold_center_original48_measured_a45_material_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -56,21 +52,15 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H080_archived_increment_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "6587d2adbcf23c728a0687e83308a7edd10b5b36e1da9f8d638f82721f23dcfa",
+        "--request",
+        "parameters/fold_center_a45_actual_48ring_M9_in_24_materials_4f20805d.json",
+        "--request-sha",
+        "1d8a734675bce21c8a8790bac24ad850896845e90c3f1a50c75aec44db50235f",
         "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47335232192/1/H080-archived-frame-control-replay-resume-step5/15841936953/cc440c23722d5ebee81e469d4298a06ec6b877e389f05a1b53e4be72e2428161"
+        "273"
       ]
     },
     {
-      "name": "H010-actual-phase-history-saved-prefix-material-increment",
-      "script": "amplitude_archived_increment_cached_history_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -79,16 +69,19 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_archived_increment_cached_history_step5_4f20805d.json",
+        "parameters/amplitude_H150_h020_five_actual_i23_terminal_connections_4f20805d.json",
         "--plan-sha",
-        "1cd25dcb3b29c7f4bdb3db5042a5e6a5713664c198d04bbd6e00df995f5e254f",
+        "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
         "--minutes",
-        "270",
+        "268",
         "--max-steps",
-        "65",
+        "110",
+        "--stream",
         "--resume",
-        "47335232192/1/H010-archived-frame-control-replay-resume-step5/15841852324/f087c7b14b8eef6f863fa50b16196c0637089451575ec69cc5ef06afa9f93a72"
-      ]
+        "47297817211/1/H150-h020-five-terminal-connections-from-actual-a45-step13/15843825499/467ceeeb3cea08b29b47e69008075f7297569ae8798918839d3e618b5278505b"
+      ],
+      "name": "H150-h020-five-terminal-connections-from-actual-a60-step30",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py"
     }
   ]
 }

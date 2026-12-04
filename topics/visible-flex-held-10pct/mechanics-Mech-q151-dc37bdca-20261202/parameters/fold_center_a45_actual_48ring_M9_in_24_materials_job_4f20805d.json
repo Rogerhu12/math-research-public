@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a45-original48-actual-M9-center-in-measured-24-material-space",
+      "script": "fold_center_original48_measured_a45_material_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_center_a45_actual_48ring_M9_in_24_materials_4f20805d.json",
+        "--request-sha",
+        "1d8a734675bce21c8a8790bac24ad850896845e90c3f1a50c75aec44db50235f",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}

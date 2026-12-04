@@ -1,0 +1,68 @@
+{
+  "survey_plan": [
+    "parameters/amplitude_H010_H040_actual_L3_broad_shoulders_population_and_peaks_4f20805d.json",
+    "591765dd6f2a386da1c9319f1ec3d2060f741ec0bac0f7ed626a26664420f6b5"
+  ],
+  "survey_result": [
+    "results/runs/47336326796/extension-1-H010-full-zero-H040-full-L3-wide-shoulder-material-redistribution/output/measured_meridian_pairs.json",
+    "8ed739018f5f560c8ac3a99ec66962daea0bf9a3a48120e7afaafc5e77a33481"
+  ],
+  "fields": {
+    "H150_h010-a90-i00": {
+      "h_mm": 0.1,
+      "x_sha256": "d5e088e94ed71199bd8dacd7b4a049530b186fa80e3e7ce68473175e74cc8eb8",
+      "point_sha256": "cd58a67b7b641189dce95c389eed7a752e3a4871b13e05ed81c8d90833639978"
+    },
+    "H150_h010-zero90": {
+      "h_mm": 0.1,
+      "x_sha256": "86ad470ef071555e44a01c0c5e2cc30a005d09ac78d796a7134ee3d763c6162b",
+      "point_sha256": "3c992e9da08110372dabb49f93ca3176a437d2441c48d3f7edebce05d1a012bc"
+    },
+    "H150_h040-a90-i00": {
+      "h_mm": 0.4,
+      "x_sha256": "7ad47a2f1053c9b48ae7c18bd48f74c399a42161173f6128c5b1d5d601eb912c",
+      "point_sha256": "baf7bce806207a531aa745aac2f9c08cf9c75a212a6ad0de9f2147c197ed83ad"
+    }
+  },
+  "parent_component_sha256": {
+    "bending": "dfad311e707eb2cd96c219236048b675c643d7de6a9652ec8b7151bb279609f1",
+    "membrane": "ecb51a1ad55dc7da816eb313eaf30c919acbd9da47a471865ab2c3fb30c416e6"
+  },
+  "target_positive_band_knots": [
+    [
+      0.087,
+      0.146,
+      0.173,
+      0.195,
+      0.215,
+      0.244
+    ],
+    [
+      0.181,
+      0.232,
+      0.262,
+      0.307,
+      0.373,
+      0.482
+    ]
+  ],
+  "maximum_knot_offset": 0.007,
+  "support_selection": "First band spans observed absolute physical-face maxima at q=0.192 to 0.235; second band overlaps the largest paired face change at q=0.286 and the zero-state signed membrane redistribution near q=0.262 and 0.379. Equator and both original material rings are free and are read separately.",
+  "sources": {
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+    "scripts/amplitude_L4_peak_band_basis_4f20805d.py": "e7a51cb36748e979dffb4992c38ef7726fa6dcc38b6daea8e3d06a110c84f888",
+    "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc",
+    "scripts/amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py": "ace2bba1e8a5587571a61b79da3deba3b3547f0359a3b00744b36f2a1c742e7a",
+    "scripts/amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_fixed_path_angular_source_4f20805d.py": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "scripts/amplitude_actual_L2_zero_well_to_L3_4f20805d.py": "9614f9a3bca36c9e21f23cbf3ad2fd69313d546156644ea8a81573a33a2711ae",
+    "scripts/amplitude_measured_outer_L3_wide_inputs_4f20805d.py": "2d525c484ded893ae7baf61f4b85ddf745555a1f4c27db3c5fc534281f6677da",
+    "scripts/amplitude_measured_outer_L3_wide_metric_4f20805d.py": "23607702b9915b6792217de287017a33b29640b30b0d9455d39cf0d71b6b4906",
+    "scripts/amplitude_measured_outer_L3_to_wide_4f20805d.py": "efbb3387ed0dad81468759e77328e06280a3fbeb55d76e8466c22a8a4caca5d9",
+    "scripts/amplitude_measured_meridian_pair_inputs_4f20805d.py": "a55a57eaab4877b65e1b46863675292b06b9e7372cdf225d57223b6132b1ef38",
+    "scripts/amplitude_measured_shoulder_second_space_4f20805d.py": "c2b7dae1ad7466b42171cb36191c44143407083c74d6e2ca5f00effdc915350d",
+    "scripts/amplitude_measured_wide_parent_fields_4f20805d.py": "691d136fc174c1e415a0b8a50ab416a7ce4d8c2294dde05c27e1bf9bb5109372",
+    "scripts/amplitude_measured_wide_parent_source_relaxation_4f20805d.py": "0ecaf92c4b5b092353e6996b710239940b21a60c55bd07f93eb672070d236096"
+  }
+}

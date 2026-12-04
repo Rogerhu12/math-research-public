@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H010-H040-three-actual-wide-shoulder-fields-measured-interior-bands",
+      "script": "amplitude_measured_wide_parent_source_relaxation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_h040_measured_source_shoulder_insertions_4f20805d.json",
+        "--plan-sha",
+        "3afd79fc003a0c0970f5140b37ea088c5340dd614b3bc58ed6eb748488a48b66",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}
