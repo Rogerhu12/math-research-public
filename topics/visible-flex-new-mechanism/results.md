@@ -1,5 +1,9 @@
 # 结果索引
 
+## 新增结论：物理纬圈、真实周期流与一个共同度量
+
+- [两物理标量场的全角误差控制同一个固定度量](results/R938-two-physical-latitude-fields-and-their-true-periodic-transport-give-one-fixed-metric-with-an-explicit-whole-angle-error.md)：真正交流给零剪切，径向累积误差给显式相对Gram界；截断/双向拼合的真实剪切和末口相位另计。main38f8ea3e，global全文二审。
+
 ## 单盘强制材料幅度与真实端口的整图
 
 - [从单一真北盘推出 $D<3.027$ 与 $\delta_{\rm mat}>.913$](results/R938-one-smyth-disk-bounds-the-reach-of-every-registered-completion-without-any-spatial-mirror-on-the-free-surface.md)。
