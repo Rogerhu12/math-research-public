@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a45-original48-measured-material-center-parent-source-replay",
+      "script": "fold_center_a45_original48_verified_producer_sources_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_original48_material_center_measured_producer_sources_4f20805d.json",
+        "--request-sha",
+        "7e290818a55d9ce96230213a41b108ba44677fabcd58650327bced39095c5c07",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}
