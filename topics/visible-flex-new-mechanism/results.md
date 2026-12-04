@@ -68,3 +68,5 @@
 - [两个新帽姿通过硬圈比较，整环内部弯曲上升](results/R938-two-moved-nonround-polar-caps-clear-the-hard-rim-tests-and-increase-the-interior-bending-of-the-earlier-wide-annuli.md)。474455 新整域实测峰16.550与13.558；两原实体在旧固定度量上有向排除。
 
 - [两真实硬边的谐通量及对完整空间形的响应](results/R938-two-harmonic-boundary-fluxes-guide-new-spatial-variations-of-the-actual-earlier-wide-annuli.md)。474468 四次空间方向与16实幅，第一负法球穿由.02759降至.00702，独立细领峰4.643仍在。
+
+- [两项试函数能量对所有旋转度量与两口相位给同一精度门](results/R938-two-annular-trial-energies-test-both-marked-boundaries-against-every-rotational-metric-and-material-phase.md)。已证有向上包乘积若小于4π²，便有与经长、径钟和相位均无关的平方根下界。
