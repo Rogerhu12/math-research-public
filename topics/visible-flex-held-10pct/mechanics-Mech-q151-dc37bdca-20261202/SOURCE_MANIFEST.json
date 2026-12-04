@@ -755,6 +755,127 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch87_native_extrema_three_held_fixtures": {
+      "receipt": {
+        "path": "results/contact_three_remaining_native_controls_4f20805d.json",
+        "bytes": 74947,
+        "sha256": "2ee999a2606a8bc0f309235967948b15b7934ff5ae26eabbc20947c06b51456b"
+      },
+      "table": {
+        "path": "results/contact_three_remaining_native_controls_4f20805d.csv",
+        "bytes": 11380,
+        "sha256": "f33360d427326b4512f915724e8be776dfc0aba120394357a4adc6e31c1ee689"
+      },
+      "loaded_fields": 435,
+      "selected": 32,
+      "first_targeted_reads": 9,
+      "fixtures": {
+        "h040-compliant-sync": [
+          19,
+          23,
+          126
+        ],
+        "h040-fixed-sync": [
+          18,
+          87,
+          123
+        ],
+        "h080-fixed-free": [
+          10,
+          16,
+          54
+        ]
+      },
+      "new_integrals": 0,
+      "new_equilibria": 0
+    },
+    "batch87_signed_zero_terminal_continuation_h020": {
+      "receipt": {
+        "path": "results/H150_h020_actual_terminal_budget_received_4f20805d.json",
+        "bytes": 7536,
+        "sha256": "fc2a42ef369059928f446f7b450550d0329b60af545905b56c2a492c0135faa8"
+      },
+      "producer": {
+        "producer": "47260661804/1/H150-h020-five-actual-i23-to-signed-common-zero/15820448553/9611abd2991d1fec753bb34dcd499718e962493b51b7647b8216ea62df3f2a03",
+        "job_id": 144799064713,
+        "archive_bytes": 163875,
+        "revision": "79add72bc3f591c7c4cc551df2fb2110837a473b",
+        "manifest_sha256": "4e34eef189bda9fa5ab49490660ef1c657dbf2148294e65214d90beea4b62bf7",
+        "script_sha256": "250273ced2ce4081d34da6e0ac86565cb33573fe1a98d3db6e7f3d9d67d81641",
+        "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py",
+        "size": "H150",
+        "h_mm": 0.2,
+        "scientific_plan_sha256": "60774e8f5a9a83c698d940d1e13733232f6adaca1a4233e4227c2ca8895c4162",
+        "completed_G3_states": 2,
+        "continuation_name": "H150-h020-five-terminal-connections-from-actual-a45-step13"
+      },
+      "prior_main": "ce6225737a4edf60757e8b1cafc98fe82987f46c",
+      "prior_run": 47297257657,
+      "registered_G3_qualified": 2,
+      "registered_G5_terminal_fields": 0,
+      "signed_joined": 0
+    },
+    "batch88_three_held_fixtures_actual_phase_work": {
+      "source_controls": "results/contact_three_remaining_native_controls_4f20805d.json",
+      "source_controls_sha256": "2ee999a2606a8bc0f309235967948b15b7934ff5ae26eabbc20947c06b51456b",
+      "actual_at_indices": {
+        "h040-fixed-sync": {
+          "indices": [
+            18,
+            87,
+            123
+          ],
+          "primary_index": 123
+        },
+        "h040-compliant-sync": {
+          "indices": [
+            19,
+            23,
+            126
+          ],
+          "primary_index": 23
+        },
+        "h080-fixed-free": {
+          "indices": [
+            10,
+            16,
+            54
+          ],
+          "primary_index": 10
+        }
+      },
+      "requested_sources": [
+        "contact-H040-two-sync-six-real-fields-material-phase-source-and-force",
+        "contact-H080-fixed-free-three-real-fields-material-phase-source-and-force"
+      ]
+    },
+    "batch88_original_w1_source_and_135_measured_states": {
+      "real_receipt": {
+        "path": "results/W1_archived_table_stop_and_135_source_fields_received_4f20805d.json",
+        "bytes": 13391,
+        "sha256": "c4c9c7126902950259166debe1ad76d5a2043a58e771f4f55bcc54e8aaf72c28"
+      },
+      "G5_combined_stationary": 135,
+      "midplane_within_two_percent": 128,
+      "seven_measured_states": [
+        "H150_h040-a0-i03",
+        "H150_h040-a0-i04",
+        "H150_h040-a0-i05",
+        "H150_h040-a0-i06",
+        "H150_h080-a0-i04",
+        "H150_h080-a0-i05",
+        "H150_h080-a0-i06"
+      ],
+      "current_runtime_table_reconstructed_identically": false,
+      "original_four_data_sources_matched": true,
+      "new_W1_state_assessed": false,
+      "previous_main": "0e35bda77828614ec54ac28b9c53a26d7ff9f359",
+      "previous_run": 47297817211,
+      "registered_free_probes": [
+        "H010-W1-original-native-material-tables-production-long-spectra",
+        "H150-h040-h080-seven-actual-a0-midplane-peaks-256-to512"
+      ]
+    },
     "batch86_actual_canonical_first5_complete_tangent": {
       "receipt": {
         "path": "results/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.json",

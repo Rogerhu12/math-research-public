@@ -1,0 +1,14 @@
+{
+  "stages": {
+    "H040_H080_original48_a0_seven_material_midplane_peaks": {
+      "status": "complete",
+      "request_sha256": "21863a4e916fb65fe5d4be854e382392198fbdd343914e921c53ed105380af45",
+      "label": "H040_H080_original48_a0_seven_material_midplane_peaks",
+      "result_sha256": "157fc22b8ae05649898c79af0f7073802ca05ab41f84f582502c44c7ed2e5b1a",
+      "field_count": 7,
+      "passed_sampling_2pct": 7
+    }
+  },
+  "request_sha256": "21863a4e916fb65fe5d4be854e382392198fbdd343914e921c53ed105380af45",
+  "new_equilibria": 0
+}
