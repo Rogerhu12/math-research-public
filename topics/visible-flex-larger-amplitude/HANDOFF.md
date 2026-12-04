@@ -4,17 +4,7 @@
 
 ## 同步和保存
 
-本次非快进后实际pull --rebase读入 2764d86ed77b20fd0ab2061d8085252edaf61e98；两README无差异。
-
-本次非快进后实际pull --rebase读入 38ec8da84ea411b5a0854384a469b7154f3635d6；两README无差异。
-
-本次非快进后实际pull --rebase读入 0830f8ebaff9732519f913e3c5a182098577f382；两README无差异。
-
-本次非快进后实际pull --rebase读入 6b5234e75815f170d0523b1c108d753750e95c9e；两README无差异。
-
-本次非快进后实际pull --rebase读入 828530296f217d108802ec5f3d3af6f94b5abbf6；两README无差异。
-
-本次非快进后实际pull --rebase读入 1341bfefc1def1cdc4270cc4d70c1b0b249b8516；两README无差异。
+此前NFF均已实际pull/rebase并核两README无差异，读入号：2764d86ed77b20fd0ab2061d8085252edaf61e98,38ec8da84ea411b5a0854384a469b7154f3635d6,0830f8ebaff9732519f913e3c5a182098577f382,6b5234e75815f170d0523b1c108d753750e95c9e,828530296f217d108802ec5f3d3af6f94b5abbf6,1341bfefc1def1cdc4270cc4d70c1b0b249b8516。
 
 06:21（台北）执行器恢复，重新partial clone并真pull --rebase读入 b5065646b63dc84e2bc3d41926a7573ac07d1481；根/topic README两blob无差异。22:18UTC REST曾限流403，已退避；不把API读作pull。
 
@@ -30,7 +20,7 @@ d57bd1647e5634849c822c2269684003c181a083，
 97bafee862b8d96bd77b17ee278ef4bfdb53e348，
 b9a0939d2f311f3147f9b5125a851acb6f289572，
 85b7e2079be5987d269de2f4f314a186d612325e。
-此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI推送60deabd后执行器曾断连，临时按根8/17 API expected-head普通快进保存；06:21已重建并真pull，现恢复CLI，每小时同步规则不变。
+此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI推送60deabd后执行器曾断连，临时按根8/17 API expected-head普通快进保存；06:21已重建并真pull，06:21恢复CLI、06:27又断连，正文均已保，临时回API普通快进；每小时同步规则不变。
 
 根15保源/参数/run/SHA，数据只Actions工件；题<200000000B、H<10000B。run25/28/29仅压重复观察JSON，后两组直接净49174B、独立输入/失败/未知/全部叙述保持，交叉链固定原提交。run31/33/41重复观察JSON三链共直接净60131B（31已计10035，后四件50096），独立源参、未知/失败及全部非JSON叙述不变。GLOBAL代理持续在岗。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
 
@@ -44,7 +34,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572，
 
 真实移动腰run47430561435/job145382420709/artifact15895300855已整读：8接受步末κD11.15719794、有限法弦/D .09120341047，厚度失败；时钟导数下包−.05798，ODE实际流被跳过，没有有限流Gram。M42/5峰.05124407。真实mobile8 SHA e3904827…保作不同起点，主候选仍原2228；[全部身份/实际结果](notes/2026-12-05-c9e73f4a-mobile-waist.md)。
 
-新完整2228等经长源 c9e73f4a_constructive_rayfit.py 已发布：宽低次真实径向变量保两端六jet，逐ray解固定目标1.82693的λ；训练65角与98角真实κ墙、终129角/401纬线冻结世界/λ/两种g。局测密Gram .0095302、κD10.00572仍失败；正式另加真纬圈钟两独立解析式，不能把坐标正规化当同g解。[源/参数/实物与钟](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
+真等经长run47433280165/job145391840973/artifact15894905948已整读：4真世界步后，独立129角/401纬线长度差4.17597e−7；原钟Gram .00870656437、κD10.00043337，失败。另真纬圈钟Gram .01707356，两个y公式差1.92132e−6；有限法弦/D .10005251不是reach下界。实际整父保存作后续联合world/角钟/径g，未将冻网评价当向零精化。[全部身份/实物与钟](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。
 
 直接首基本式 c9e73f4a_first_gram.py+共享theta_cone已发布：真实世界、两个独立C²材料坐标与自由径向g联合解三Gram；角钟以实际谱对应凸锥降峰。首公开两臂为原2228和刚回实际mobile8（非新冷初值），每臂实际双向Jac/6起点×4相位。冻结抽样不冒充向零精化，LP失败不冒称严格不可行。[完整对象/公式/源参](notes/2026-12-05-c9e73f4a-first-gram.md)。
 
