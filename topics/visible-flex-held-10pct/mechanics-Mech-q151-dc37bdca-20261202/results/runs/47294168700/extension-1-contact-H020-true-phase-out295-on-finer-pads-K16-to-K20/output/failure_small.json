@@ -1,0 +1,36 @@
+{
+  "type": "TimeoutError",
+  "message": "Actual target frame and accepted shell and finger states are resumable",
+  "frames": [
+    {
+      "file": "contact_H020_actual_direct_phase_radial_K16_K20_4f20805d.py",
+      "line": 273,
+      "function": "main"
+    },
+    {
+      "file": "contact_H020_actual_direct_phase_radial_K16_K20_4f20805d.py",
+      "line": 197,
+      "function": "run"
+    },
+    {
+      "file": "contact_held_actual_fine_direction_4f20805d.py",
+      "line": 21,
+      "function": "correct"
+    },
+    {
+      "file": "contact_phase_shoulder_moments_4f20805d.py",
+      "line": 87,
+      "function": "tangent"
+    },
+    {
+      "file": "contact_phase_shoulder_moments_4f20805d.py",
+      "line": 115,
+      "function": "_tangent"
+    },
+    {
+      "file": "contact_H020_actual_direct_phase_radial_K16_K20_4f20805d.py",
+      "line": 70,
+      "function": "guard"
+    }
+  ]
+}
