@@ -20,13 +20,21 @@ class Map:
             if (len(z['material_s'])-1)%sample[0]:
                 s=np.concatenate((s,z['material_s'][-1:,::sample[1]]))
                 u=np.concatenate((u,z['material_u'][-1:,::sample[1]]))
+            def fixed_grid(name):
+                a=z[name][::sample[0],::sample[1]]
+                return np.concatenate((a,z[name][-1:,::sample[1]])) if (len(z[name])-1)%sample[0] else a
+            paid_p=fixed_grid('evaluation_target_radius').ravel();paid_lambda=fixed_grid('evaluation_target_speed').ravel()
             W=z['material_six'][:,::sample[0],::sample[1]].copy()
             if (len(z['material_s'])-1)%sample[0]:W=np.concatenate((W,z['material_six'][:,-1:,::sample[1]]),axis=1)
             self.physical=float(z['height']);self.control=z['control'].copy()
         self.dim=s.shape;self.s=s.ravel();self.u=u.ravel();self.base=W.reshape(6,-1,3)
         if abs(s[0]).max()>1e-13 or abs(s[-1]-M.L).max()>1e-13:raise ValueError('A true hard rim is unavailable')
         self.f=basis.factors(self.s,self.u);self.basis=basis;self.fixed=hard
-        self.param=(*M.values(self.s),*M.speed(self.s,knobs))
+        P,v,acc=M.values(self.s);lam,prime=M.speed(self.s,knobs)
+        self.radius_evaluation_difference=float(np.max(abs(paid_p-P)))
+        if self.radius_evaluation_difference>5e-7 or np.max(abs(lam-paid_lambda))>4e-14:
+            raise ValueError('Different stored evaluations of the frozen radial metric')
+        self.param=(paid_p,v,acc,paid_lambda,prime)
     def change(self,z):return self.basis.field(self.f,z)
     def read(self,W,B,options):
         p,v,acc,lam,prime=self.param
@@ -77,6 +85,10 @@ def main():
         if list(map(sel.F,clock['free_knobs']))!=list(map(lambda x:sel.F(str(x)),knobs)):raise ValueError('Changed true speed')
         left=list(map(arb,paid['true_initial_metric_jets']));right=sel.ar(sel.F(ref['v1']))+arb(paid['endpoint_corrections'][1][1])
         M=sel.Material(ref,left,right,dict(clock_knots=clock['clock_knots'],endpoint_fraction=clock['collar_fraction']))
+        # The six small differences are enclosed directly in the paid clock receipt. This avoids
+        # subtracting two large independently rounded IVP end values in the numerical shape reader.
+        M.delta=[[arb(v) for v in row] for row in paid['endpoint_corrections']]
+        M.center=np.array([[float(v.mid()) for v in row] for row in M.delta])
         H=float(sel.F(definition['H']));P=float(sel.F(definition['P']));B=5/H
         basis=space.Basis(M.L,op['radial_knots'],op['modes'])
         hard=space.hard_samples(files[4],files[5],files[6],P,H,*op['hard_strides'])
@@ -123,7 +135,7 @@ def main():
             held=Map(files[i+1],basis,M,knobs,(1,1),dense)
             W=held.base+held.change(z);ref=held.read(held.base,B,op)[0];stats=held.read(W,B,op)[0]
             record=held.output(out/('complete-projected-spindle-on-its-fixed-metric-%d.npz'%i),z,M,knobs)
-            doc['held'].append(dict(shape=list(held.dim),old_world=ref,new_world=stats,archive=record));save()
+            doc['held'].append(dict(shape=list(held.dim),radius_evaluation_difference=held.radius_evaluation_difference,old_world=ref,new_world=stats,archive=record));save()
         doc.update(status='complete_world_jet_projection_read',scope='Physical image changes on one fixed metric, keeping both hard six-jets in the original material coordinates. The independent dense reads of induced metric, principal curvatures and signed rolling balls are finite measurements.');save()
     except Exception as e:
         doc.update(status='failed',error=str(e),traceback=traceback.format_exc());save();raise
