@@ -2,7 +2,7 @@
   "jobs": [
     {
       "name": "D150-original48-five-terminal-connections-from-actual-a45-step13",
-      "script": "amplitude_original48_actual_i23_to_zero_4f20805d.py",
+      "script": "amplitude_D150_zero_connections_with_positive_curve_figure_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",

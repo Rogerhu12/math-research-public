@@ -1,0 +1,58 @@
+{
+  "files": [
+    {
+      "path": "parameters/amplitude_D150_five_terminal_actual_a45_step13_resume_job_4f20805d.json",
+      "bytes": 808,
+      "sha256": "82cdbfe34f930df540bcc1992f8a7918ff50b66ea2b8a38c10afa3d5dd5c91a1"
+    },
+    {
+      "path": "results/D150_five_terminal_connections_first_budget_received_4f20805d.json",
+      "bytes": 2935,
+      "sha256": "65b07a1efb0a9f14c7aefbccdeab8c2086061f1829a71e36771178c2b98a9aa9"
+    },
+    {
+      "path": "scripts/compile_D150_original48_five_fixed_C_curves_4f20805d.mjs",
+      "bytes": 10054,
+      "sha256": "12c0dc72f2e776e4fdb4512423d5ae3780d9c62eb75d1049d80ff45eeabb99d5"
+    },
+    {
+      "path": "parameters/D150_original48_120_positive_fixed_amplitudes_4f20805d.json",
+      "bytes": 1664,
+      "sha256": "569bf3cf1943f775f169a180b07c285278d08624b00077f68d444e4059e90bcc"
+    },
+    {
+      "path": "results/D150_original48_120_positive_fixed_amplitudes_4f20805d.csv",
+      "bytes": 61269,
+      "sha256": "e0c13aca19674a87d66bb5e06664ae4450c1f51969e282c9fa24e4e67b9de235"
+    },
+    {
+      "path": "results/D150_original48_120_positive_fixed_amplitudes_4f20805d.json",
+      "bytes": 6098,
+      "sha256": "27ce31a98e9c06acf3a3a1256c814977a89ad8e7a2ce7229127489b973a2e497"
+    },
+    {
+      "path": "scripts/plot_D150_original48_fixed_amplitudes_svg_4f20805d.mjs",
+      "bytes": 4678,
+      "sha256": "ab6fd939d4b5d1680277f2e66fca56eda37a20cdd40858675eed41ac58fef87d"
+    },
+    {
+      "path": "results/D150_original48_120_positive_fixed_amplitudes_4f20805d.svg",
+      "bytes": 37905,
+      "sha256": "f239b9f47196ebc61c25d3c884f95976600886b078ae2b32517aae8a99bf5dcf"
+    },
+    {
+      "path": "scripts/plot_D150_actual_L2_five_fixed_curves_4f20805d.py",
+      "bytes": 4545,
+      "sha256": "eb9fa8ed3fab006487d704416fee3954533c273bfe66e0eb92262334dfd37d9b"
+    },
+    {
+      "path": "scripts/amplitude_D150_zero_connections_with_positive_curve_figure_4f20805d.py",
+      "bytes": 4803,
+      "sha256": "67c5c4465faf7a21fced60fb3c8c1704bb4ba4107c1081baac7443743b29bb49"
+    }
+  ],
+  "job_parameters": [
+    "parameters/amplitude_D150_five_terminal_actual_a45_step13_resume_job_4f20805d.json"
+  ],
+  "new_curves_recomputed": false
+}
