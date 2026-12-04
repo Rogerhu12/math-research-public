@@ -29,8 +29,14 @@ assert hashlib.sha256(tensor.read_bytes()).hexdigest()=='8a22e8937614ee28c619a33
 with np.load(tensor,allow_pickle=False) as data:geo.data=dict(data)
 geo.rep=g['SharedJetQuintic'](geo.data['knots'],geo.data['jets'])
 print('raw shoulder tensor ready',flush=True)
-z,w=np.polynomial.legendre.leggauss(5);u=np.arange(512)*2*np.pi/512
-knots=geo.data['knots'];ss={k:(knots[k]+knots[k+1])/2+(knots[k+1]-knots[k])*z[:4]/2 for k in (3,175,784)}
+u=np.arange(512)*2*np.pi/512
+knots=geo.data['knots']
+gauss_source=args.scripts/'amplitude_radial_equilibrium_4f20805d.py'
+gauss_code=ast.parse(gauss_source.read_bytes())
+gauss_code.body=[n for n in gauss_code.body if isinstance(n,ast.FunctionDef) and n.name=='gauss']
+gauss_globals={'np':np}
+exec(compile(gauss_code,str(gauss_source),'exec'),gauss_globals)
+ss={k:gauss_globals['gauss'](knots[k:k+2],5)[0][:4] for k in (3,175,784)}
 angles=[0.,*np.arange(7.5,180,15)]
 def series():
  times={};sig={}
@@ -46,7 +52,7 @@ def series():
  return sig,times
 r,a=series();print('reference',sum(a.values()),flush=True)
 metrics=attach_shoulder_factors(geo);s,b=series();assert r==s
-out=dict(operator_sha256=hashlib.sha256(Path(sys.modules[attach_shoulder_factors.__module__].__file__).read_bytes()).hexdigest(),source_files_sha256={k:hashlib.sha256(path.read_bytes()).hexdigest() for k,path in source.items()},peak_process_RSS_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,source_tensor_sha256=hashlib.sha256(tensor.read_bytes()).hexdigest(),rules='Four true G5 nodes in each shoulder span and full 512-circle with the original 2x64 split',phases=angles,spans=list(ss),comparisons=len(r),reference_seconds=a,cache_seconds=b,stats=metrics,all_raw_hashes_identical=True,individual_six_jet_sha256=s,scope='Local shoulder source coordinates before unchanged common scale. This times the evaluation of these raw six jets only.')
+out=dict(gauss_source_sha256=hashlib.sha256(gauss_source.read_bytes()).hexdigest(),sample_radii_sha256={str(k):hashlib.sha256(q.tobytes()).hexdigest() for k,q in ss.items()},operator_sha256=hashlib.sha256(Path(sys.modules[attach_shoulder_factors.__module__].__file__).read_bytes()).hexdigest(),source_files_sha256={k:hashlib.sha256(path.read_bytes()).hexdigest() for k,path in source.items()},peak_process_RSS_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,source_tensor_sha256=hashlib.sha256(tensor.read_bytes()).hexdigest(),rules='Four true G5 nodes in each shoulder span and full 512-circle with the original 2x64 split',phases=angles,spans=list(ss),comparisons=len(r),reference_seconds=a,cache_seconds=b,stats=metrics,all_raw_hashes_identical=True,individual_six_jet_sha256=s,scope='Local shoulder source coordinates before unchanged common scale. This times the evaluation of these raw six jets only.')
 args.out.parent.mkdir(parents=True,exist_ok=True)
 args.out.write_text(json.dumps(out,indent=2)+'\n')
 print('cached',sum(b.values()),'matches',len(s),metrics,flush=True)
