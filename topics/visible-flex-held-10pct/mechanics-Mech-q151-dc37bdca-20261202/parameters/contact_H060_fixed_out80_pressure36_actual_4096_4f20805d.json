@@ -1,0 +1,48 @@
+{
+  "schema": "q151-real-2048-pressure36-to-measured-4096",
+  "anchor": {
+    "run": "47271945242",
+    "case": "contact-H060-fixed-out80-pressure36-G5-1024-to-2048",
+    "source_sha": "6afb67a24e8f19fd202a72376b7f98de8402c2ca",
+    "job_id": 144836432694,
+    "receipt_path": "results/runs/47271945242/extension-1-contact-H060-fixed-out80-pressure36-G5-1024-to-2048/run.json",
+    "receipt_sha256": "6e1f7d5ea7c3319c1acb6c242a088c23c52b972ff535de41ae4c2323493d0267",
+    "artifact_id": 15815725558,
+    "zip_sha256": "ff301f236c4f61114a17ad990b26cbee6e15b521a6ded1fd33e8eade7c90d501",
+    "zip_bytes": 210123,
+    "producer_sha256": "80a405e3f18a6b0c75bd3c3b6c9f08e040c519548c7911fdc410b1a259695651",
+    "producer_plan_sha256": "841545d980be6c9d58ad5d0d0d38168446b85c6b28d5427ab2d191c1bb193d89",
+    "summary_sha256": "cd09cb3e1d95a65ed3d6c737b65ca1788751eb4773cc23973cf8727c84c42cfc",
+    "progress_sha256": "12732ae3c007dac8915b72c09d9d0d8ccce2f7483549da22f9c28ebc61eaa850",
+    "state_file": "states/eddb1d15d7a8d2063dfa04b649754e9e152cd53075d13548f51d3c6a60207bf6.npz",
+    "state_sha256": "eddb1d15d7a8d2063dfa04b649754e9e152cd53075d13548f51d3c6a60207bf6",
+    "x_sha256": "36b9b5a170f6c64796e3bab1f6544c83b330e0c0434044ea95464920fb1e05a8",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "measured_4096_inf": 2.6269255578389248e-05,
+    "registered_fine_arrays": {
+      "g5t4096_shell_gradient": {
+        "path": "reference_arrays/g5t4096_shell_gradient.npz",
+        "npz_sha256": "518b7008307124305c33628d530d0c9a5b97852b326ae82475ae81b46982ff8c",
+        "raw_sha256": "b0a1c004f454d02ca6914491755a16585cef4a731091c1eba4360ca439564bff",
+        "shape": [
+          4155
+        ]
+      },
+      "g5t4096_projected_total": {
+        "path": "reference_arrays/g5t4096_projected_total.npz",
+        "npz_sha256": "49ceb6107e56617b7bdb2a085bd86778559997b6ed73d1280585f3e76b18e3af",
+        "raw_sha256": "ee380e72355757e420cdc434a879fc8ad27a46f4da27e753efed8798739cea06",
+        "shape": [
+          4149
+        ]
+      }
+    }
+  },
+  "previous_angular_worker": "scripts/contact_H060_pressure36_measured_angular_next_4f20805d.py",
+  "previous_angular_sha256": "80a405e3f18a6b0c75bd3c3b6c9f08e040c519548c7911fdc410b1a259695651",
+  "earlier_2048_plan": "parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json",
+  "earlier_2048_plan_sha256": "841545d980be6c9d58ad5d0d0d38168446b85c6b28d5427ab2d191c1bb193d89",
+  "pressure_plan": "parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
+  "pressure_plan_sha256": "623c598b7829d5ec0cce5b20b4d5293c68e7a3a7f21ac185f4903689aca51b09",
+  "indentation_worker_sha256": "da9073462889db5a1e937afad53e360f2f3afe44d2dc63a92f4e194b73456cee"
+}

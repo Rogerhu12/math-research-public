@@ -139,6 +139,15 @@ jobs:
         if: always()
         continue-on-error: true
         run: python "$TASK/scripts/amplitude_actual_phase_history_figures_4f20805d.py" --out "$RUNNER_TEMP/q151-output"
+      - name: Retain an existing grid with the original four native material fields
+        if: always()
+        continue-on-error: true
+        run: >-
+          python "$TASK/scripts/capture_W1_original_native_material_grid_4f20805d.py"
+          --base "$TASK" --grid-dir "$RUNNER_TEMP/q151-grid"
+          --out "$RUNNER_TEMP/q151-output/W1_native_material_capture"
+          --plan parameters/capture_W1_original_native_material_grid_4f20805d.json
+          --plan-sha 585cec7b519aac424b5a12f86526f0e9df4f28810b564a755437992ca2550bda
       - name: Preserve finite-element and Ritz coefficient arrays
         if: always()
         uses: actions/upload-artifact@v4

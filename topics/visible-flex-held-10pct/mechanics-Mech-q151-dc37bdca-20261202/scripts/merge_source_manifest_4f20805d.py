@@ -148,6 +148,8 @@ RECEIPTS = (
      ('batch79_measured_hand_repetition_and_phase_equilibrium', 'batch79_four_canonical_preparation_stops_and_separate_histories', 'batch79_D150_current_sources', 'batch79_registered_requests')),
     ('extension_progress86_held_source_extrema_and_single_phase_correction_4f20805d.json', '626476fdb91c48cd32866c03b5dfc00e5c72b40c6bbae7aa854c95c5a5e43911',
      ('batch80_held_fixture_extrema_and_same_angle_turns', 'batch80_f15_fold_and_fixed_control_phase_relaxation', 'batch80_registered_requests')),
+    ('extension_progress87_measured_positive_curves_and_radial_anchors_4f20805d.json', 'b383ba09af7add878f271e1a2db81f1b9b43a6d7f7e93287b334f0d81283a235',
+     ('batch81_signed_curves_and_material_peaks', 'batch81_l3_radial_anchors', 'batch81_actual_held_axes')),
 )
 
 

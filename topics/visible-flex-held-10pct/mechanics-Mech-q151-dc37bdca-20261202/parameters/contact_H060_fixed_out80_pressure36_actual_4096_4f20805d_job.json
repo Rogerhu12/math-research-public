@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096",
+  "script": "contact_H060_pressure36_two_rule_correction_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_out80_pressure36_actual_4096_4f20805d.json",
+    "--plan-sha256",
+    "7038a02dc340ec52d50581c6e59dc290602fbbbe15cf19ebe048aaf0eef0873a",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "12000"
+  ]
+}

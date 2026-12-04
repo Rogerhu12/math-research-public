@@ -1,0 +1,49 @@
+{
+  "anchor": {
+    "run": "47274920796",
+    "case": "contact-H080-fixed-sync-return310-M12-genuine-fine-pads",
+    "source_sha": "5c4bf7bb5fa6b6139f602871a857d3fde86922b0",
+    "job_id": 144846302564,
+    "receipt_path": "results/runs/47274920796/extension-1-contact-H080-fixed-sync-return310-M12-genuine-fine-pads/run.json",
+    "receipt_sha256": "2abef1ddd781a3a55f7523b3735af7925594893067dfe93565409b6ecc655910",
+    "artifact_id": 15813728240,
+    "zip_bytes": 94454,
+    "zip_sha256": "8d19ef1edb4173137425bba7bf6669a6ecf59c8d84c3eacb83c1577ec82ea4c4",
+    "h_mm": 0.8,
+    "index": 82,
+    "direction": "decreasing",
+    "theta_deg": 310.0,
+    "producer_sha256": "bd30a551c2a31e9e0aba3e70efb37fed17eb8098012b97003c8c151a5375eabc",
+    "producer_plan": "parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json",
+    "producer_plan_sha256": "cabfc9449851d9678718c83cc87099793ac7303a5df15f1d8a0e4608416cc4a5",
+    "summary_sha256": "88de91c8de11013c9b450359d0cb8dfc8a05dc7bac400ba9ff22280cb4f541d9",
+    "spectrum_sha256": "479baa89b65bc0e928b5e52f892eb439d0bf184139225d57797bdccf07e17be2",
+    "progress_sha256": "0c76e1825b12a2256285a4eb7abe0e0d4e2319479a50399f139db99273d425f0",
+    "endpoint": "states/5a92b8e5334fa71b0cb659691bb31da6c882b5f021bf9ac8bb9395f7560809d1.npz",
+    "endpoint_sha256": "5a92b8e5334fa71b0cb659691bb31da6c882b5f021bf9ac8bb9395f7560809d1",
+    "x_sha256": "bf25447799e25929dd30f9e57303afbfd1326b08739e57bec049b104560b465b",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "spectrum": {
+      "dimension": 1808,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.005193615940569376,
+      "projected_inf": 7.124485108533918e-06,
+      "tolerance": 0.0002
+    },
+    "measured_kp256_inf": 8.076672744101328
+  },
+  "loader_sha256": "f5f47bf5737ab4d8a4b313ece6d20585eedc1239ea6013be771a4828af3ce9e7",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "matched_face_grid": [
+    96,
+    512
+  ],
+  "fixed_pad": [
+    96,
+    3072
+  ],
+  "penalties": [
+    128.0,
+    256.0
+  ]
+}

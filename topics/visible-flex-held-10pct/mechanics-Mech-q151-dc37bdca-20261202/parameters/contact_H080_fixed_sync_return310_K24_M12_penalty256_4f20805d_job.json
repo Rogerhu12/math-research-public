@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-fixed-sync-return310-K24-M12-fine-pads-kp128-to-256",
+  "script": "contact_H080_fixed_sync_return310_same_fine_pad_penalty_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_K24_M12_penalty256_4f20805d.json",
+    "--plan-sha256",
+    "8bc60080a0a45b455e206bc56a024a739a0ce66f066b94f9a60c9267edb6e193",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "9500",
+    "--tile-rings",
+    "4"
+  ]
+}

@@ -880,18 +880,19 @@ cmp /tmp/q151-four-preparations.json results/canonical_four_history_preparation_
 
 D150壁厚0.6 mm的缩尺系数为0.8268001397202，H150几何对应壁厚0.7256892823 mm。采用同一位移基，以毫米为单位的位移系数乘缩尺系数；D150自身的两套规范化参考经全维Gram及刚体规范核过后，才从D150的A取第一个真实5°控制。另用D150原单F5场作同控数值对照。三锚L2→L3读回走独立D150原矩阵与实际材料环，G3无量纲积分轴和实现恢复核列在参数中。[独立D150历程](notes/D150_canonical_F5_actual_history_request_4f20805d.md) · [三锚的D150矩阵与源轴](parameters/amplitude_D150_original48_G3_direct_metric_axis_registration_4f20805d.json) · [冻结请求](parameters/extension_jobs_4f20805d_batch79.json)。
 
-### 11.93 第八十批，两次手持历程的逐角对照与薄壳定幅相位校正（4f20805d）
+### 11.93 第八十批，两圈手持轨迹、11个实场与一个定幅相位方向
 
-图中两圈各有145个控制位置。第二圈首点取第一圈实测返零末态，其后144个状态按原始转移排列。以两个实际ZIP的工件ID命名，将其放在同一目录。下面的命令分别核对两个档案、两份CSV、各角状态及上、下端合矩的圈功，然后绘制反力、矩、幅比和手框内的材料位置RMS差。
+[输入归档、命令及固定厚度和幅度的适用范围](notes/REPRODUCE_before_batch81_amplitude_curves_4f20805d.md)。
+
+### 11.94 第八十一批，两种厚度的实测曲线、十五个端态及两项握持校正
+
+以下命令从原始公开文件接收两张图和240个正幅点、七个中面材料峰，并分别复现H150四厚十二态和D150三态的L2→L3对照。两个PNG均可从证据目录直接打开。
 
 ~~~sh
-python scripts/plot_H020_fixed_sync_first_two_turns_4f20805d.py --plan parameters/H020_fixed_sync_first_two_turns_figure_4f20805d.json --archives "$Q151_ARCHIVES" --output /tmp/H020_fixed_sync_two_actual_turns.png
-node scripts/contact_H080_M20_and_H040_two_finepad_fields_4f20805d.mjs parameters/contact_H080_M20_and_H040_two_finepad_fields_4f20805d.json "$Q151_ARCHIVES" /tmp/held-source-80.json
-cmp /tmp/held-source-80.json results/contact_H080_M20_and_H040_two_finepad_fields_4f20805d.json
-python scripts/receive_fold_a60_actual_F15_M9_complete_source_4f20805d.py --base . --out /tmp/fold-source-80.json
-cmp /tmp/fold-source-80.json results/fold_actual_a60_original_F15_M9_complete_source_4f20805d.json
+python scripts/receive_H150_positive_curves_and_measured_membrane_peaks_4f20805d.py --base . --out /tmp/q151-H150-positive-curves.json
+cmp /tmp/q151-H150-positive-curves.json results/H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json
+python scripts/receive_two_sizes_actual_L3_anchors_4f20805d.py --family H150 --base . --out /tmp/q151-h150-L3
+python scripts/receive_two_sizes_actual_L3_anchors_4f20805d.py --family D150 --base . --out /tmp/q151-d150-L3
 ~~~
 
-0.6 mm三种握法各使用自身原始145态，按单指力、总驱动矩绝对值、二维幅比极小、总势极大及两面绝对应变峰选点，去重后分别为固定／同步4个、软指／自由4个、软指／同步3个。一次G5/512材料积分分别读取11个实场，只有完整余力超门者才作同控校正。六或七个平均约束、两固定指程或两个独立弹簧随实际夹具保留，终态输出各自的独立源、面网和变形谱。[真实11个父场](parameters/contact_H060_three_fixture_actual_source_states_4f20805d.json)。
-
-薄壳60°另在原F15/M9双源折点固定 $h,C,S$，加入已测得下降虚功的一个材料相位方向。较低规则用完整新梯度松弛，较高规则独立读回同场。新旧两空间的高规则比较使用原存G5环、节点和权；本步不解增广空间的折点厚度。[薄壳参数](parameters/fold_a60_actual_M9_single_chord_fixed_section_4f20805d.json) · [冻结请求](parameters/extension_jobs_4f20805d_batch80.json)。
+原F15手持的两个作业分别在0.6 mm去80°保持4149方向而提高G5源角分辨率、在0.8 mm固定同步返310°保持1808方向及两指网不变而把罚系数从128加到256。输入登记保留实际末点、原完整梯度、两端分矩及峰网。W1的辅助步骤只检查已有原生网格缓存，逐项吻合原始四份材料数组及节点才保留供重放。[两项物理请求](parameters/extension_jobs_4f20805d_batch81.json) · [手持三个实收](results/contact_H060_source2048_H080_sync_pad_H020_second_turn_4f20805d.json)。

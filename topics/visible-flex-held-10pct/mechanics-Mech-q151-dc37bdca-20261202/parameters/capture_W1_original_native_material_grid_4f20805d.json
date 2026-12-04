@@ -1,0 +1,15 @@
+{
+  "schema": "q151-capture-existing-original48-angular-material-v1",
+  "signed_carrier": "results/runs/47110704060/extension-1-H010-alpha5-K41-F1p875-extended-material-actual-parent/output/phase_F1p875.json",
+  "carrier_sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051",
+  "grid_filename": "ritzgrid6_48_128_0.05000_2.npz",
+  "angular_nodes": 128,
+  "oversample": 2,
+  "required_groups": [
+    "shoulder/1",
+    "cap/1",
+    "shoulder/-1",
+    "cap/-1"
+  ],
+  "scope": "Copy at most one already existing grid after comparing all four original sample fields and radial node lists. Store the binary only in the producing Actions artifact."
+}

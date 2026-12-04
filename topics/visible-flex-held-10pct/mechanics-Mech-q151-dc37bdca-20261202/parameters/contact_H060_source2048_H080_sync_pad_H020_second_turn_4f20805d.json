@@ -1,0 +1,34 @@
+{
+  "pressure2048": {
+    "run": "47271945242",
+    "case": "contact-H060-fixed-out80-pressure36-G5-1024-to-2048",
+    "source_sha": "6afb67a24e8f19fd202a72376b7f98de8402c2ca",
+    "receipt_path": "results/runs/47271945242/extension-1-contact-H060-fixed-out80-pressure36-G5-1024-to-2048/run.json",
+    "receipt_sha256": "6e1f7d5ea7c3319c1acb6c242a088c23c52b972ff535de41ae4c2323493d0267",
+    "artifact_id": 15815725558,
+    "zip_bytes": 210123,
+    "zip_sha256": "ff301f236c4f61114a17ad990b26cbee6e15b521a6ded1fd33e8eade7c90d501"
+  },
+  "synchpad": {
+    "run": "47274920796",
+    "case": "contact-H080-fixed-sync-return310-M12-genuine-fine-pads",
+    "source_sha": "5c4bf7bb5fa6b6139f602871a857d3fde86922b0",
+    "receipt_path": "results/runs/47274920796/extension-1-contact-H080-fixed-sync-return310-M12-genuine-fine-pads/run.json",
+    "receipt_sha256": "2abef1ddd781a3a55f7523b3735af7925594893067dfe93565409b6ecc655910",
+    "artifact_id": 15813728240,
+    "zip_bytes": 94454,
+    "zip_sha256": "8d19ef1edb4173137425bba7bf6669a6ecf59c8d84c3eacb83c1577ec82ea4c4"
+  },
+  "second": {
+    "run": "47267791095",
+    "case": "contact-h020-compliant-free-actual-second-cycle-from-15-native-curvature",
+    "source_sha": "a66dcadf857ccb2b295569007b57c4f19b958b3f",
+    "receipt_path": "results/runs/47267791095/extension-1-contact-h020-compliant-free-actual-second-cycle-from-15-native-curvature/run.json",
+    "receipt_sha256": "5cf4dc5f3ad39c6755b30ccd71e7a847c2bc6a6c8d2f465dd2dc315f5dbc3c2b",
+    "artifact_id": 15814821983,
+    "zip_bytes": 1577768,
+    "zip_sha256": "4b53376ffac7fb198521236cd5b04f1849f9ce60af044823b5a1837a7f906a8d",
+    "fixture": "h020-compliant-free",
+    "inherited_prefix": 15
+  }
+}

@@ -1,14 +1,14 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Evaluate eleven actual held H150 0.6 mm fields from three historical fixtures and relax the measured 60-degree thin-shell section at fixed h,C,S with its additional material-phase displacement.",
+  "purpose": "Resolve the actual material-source angular residual at held 80 degrees and measure the contact-penalty response of the actual fixed synchronous returning 310-degree equilibrium.",
   "source_parameters": [
-    "parameters/contact_H060_three_fixture_actual_source_states_4f20805d.json",
-    "parameters/fold_a60_actual_M9_single_chord_fixed_section_4f20805d.json"
+    "parameters/contact_H060_fixed_out80_pressure36_actual_4096_4f20805d.json",
+    "parameters/contact_H080_fixed_sync_return310_K24_M12_penalty256_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H060-fixed-sync-and-compliant-free-sync-11-signed-source-fields",
-      "script": "contact_H060_three_fixture_shared_source_4f20805d.py",
+      "name": "contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096",
+      "script": "contact_H060_pressure36_two_rule_correction_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -17,18 +17,20 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H060_three_fixture_actual_source_states_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed_out80_pressure36_actual_4096_4f20805d.json",
         "--plan-sha256",
-        "c10e6da95b8e2f27a3b23c152f3d55012c572a728092c31a85b02a2e8c54dbc3",
+        "7038a02dc340ec52d50581c6e59dc290602fbbbe15cf19ebe048aaf0eef0873a",
         "--minutes",
         "270",
+        "--tile-rings",
+        "2",
         "--kernel-cache-mib",
-        "8500"
+        "12000"
       ]
     },
     {
-      "name": "fold-a60-K65-M9-actual-single-chord-fixed-h-C-G3-G5",
-      "script": "fold_a60_actual_M9_one_phase_section_4f20805d.py",
+      "name": "contact-H080-fixed-sync-return310-K24-M12-fine-pads-kp128-to-256",
+      "script": "contact_H080_fixed_sync_return310_same_fine_pad_penalty_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -37,15 +39,15 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_a60_actual_M9_single_chord_fixed_section_4f20805d.json",
-        "--plan-sha",
-        "85335e2b7d348679cfaf81bb078a9b549e37f01c3c556b9bf8f60bb4aae9d9e2",
-        "--max-steps",
-        "30",
-        "--cache-blocks",
-        "40",
+        "{task}/parameters/contact_H080_fixed_sync_return310_K24_M12_penalty256_4f20805d.json",
+        "--plan-sha256",
+        "8bc60080a0a45b455e206bc56a024a739a0ce66f066b94f9a60c9267edb6e193",
         "--minutes",
-        "267"
+        "270",
+        "--kernel-cache-mib",
+        "9500",
+        "--tile-rings",
+        "4"
       ]
     }
   ]
