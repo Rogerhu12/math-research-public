@@ -1,5 +1,12 @@
 # 结果索引
 
+## 两个真口之间的完整位置（2026-12-04 10:31 UTC）
+
+- [移动经度包络及两个正权重](results/R938-expanding-and-contracting-longitude-envelopes-join-the-two-hard-gauss-circles-with-bounded-angular-speed.md)构造完整角方向、同一固定度量和同一空间位置，并按原标签匹配硬开领。对两种不同的真实极帽，整个中央带的角导界分别是 $2.08$ 和 $1.82$。真实全场的径导、度量和法管仍需验证。
+- [经向速度与完整位置的同一参数](results/R938-one-free-meridian-speed-selects-a-rotational-metric-and-the-complete-physical-position-from-registered-gauss-directions.md)给出整圈空间列、极高与半径矩、固定法向的全方向约束，以及全管与面积对材料角速的限制。
+- [59903 完整空间的四步 Hessian 调整](notes/2026-12-04-47309903575-four-hessian-controlled-cartesian-steps-still-fail-the-full-metric-and-tube.md)及[同位置上复核遗漏的曲率峰](notes/2026-12-04-47314260346-historical-peaks-persist-and-free-speed-gram-tests-need-resolved-angular-primitives.md)给出原场仍失败的具体物料点。后者亦解释了仅从有限角网推断全速度下界时的积分不稳定。
+- [宽环两条保持单嵌的面积路径](notes/2026-12-04-47312753530-two-wide-area-roots-and-the-insufficient-area-near-the-shoulder.md)取得两个恰等目标总面积的存在结论，并对两个实际保存的近根逐一证明肩端带的面积不够。
+
 ## 整纬闭合与平均极高（2026-12-04 09:32 UTC）
 
 - [保每条纬线周期的球面变形、真实极高调节与一张有完整端二迹的空间位置](results/R938-registered-sphere-rotations-close-every-latitude-period-and-adjust-the-mean-polar-height.md)给出固定 Gauss 场的有限角度变形、导数代价及原角空间原函数。后者令 $G=P^2$，将其余度量与二型写为同一实际位置的显式量。调节高度的球面薄环仍需验证真实全曲率和法管。
