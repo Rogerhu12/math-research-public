@@ -14,7 +14,7 @@
     "scripts/r938_refine_the_saved_long_polar_position_using_the_actual_metric_and_ordered_normal_balls.py": "18592274cf441e8e863041a55bc4e866bf516542",
     "scripts/r938_use_an_exact_noncircular_core_and_read_all_remaining_registered_meridian_frames.py": "4005a7d5c3fe2e9ad72ccdaa59822c11de557c20",
     "scripts/r938_insert_the_actual_spherical_core_and_change_a_resolved_band_of_the_true_rim_transport.py": "b47f45ff98b8afbc736141aada4a588193f93867",
-    "scripts/r938_test_the_uneaten_true_circular_sector_before_any_new_long_polar_annulus_fit.py": "7c1b018ca8ab35e1ac5f3ceeef3bfe93489efc7c"
+    "scripts/r938_test_the_uneaten_true_circular_sector_before_any_new_long_polar_annulus_fit.py": "92347a8d65d8802ae03146113ebe7b714e8add6b"
   },
   "shoulder": {
     "field_name": "shoulder-32768-restorable-field.npz",
@@ -253,5 +253,12 @@
     0.04,
     0.015
   ],
-  "preflight_scope": "First enclose the surviving exact circular sector of the true early-cut shoulder on the new radial polynomial, uniformly over a 2^-32 coefficient box. A strict curvature witness skips all new concentric-window scans and annulus fits. The old donor and old optimizations are not solved again."
+  "preflight_scope": "First enclose the surviving exact circular sector of the true early-cut shoulder on the new radial polynomial, uniformly over a 2^-32 coefficient box. A strict curvature witness skips all new concentric-window scans and annulus fits. The old donor and old optimizations are not solved again.",
+  "prior_preflight_failure": {
+    "run": 47265451153,
+    "job": 144814822943,
+    "reason": "Fraction string conversion limit while summing a prefix; no completed sector certificate or new core/annulus fit",
+    "outer_ns": 2688105014,
+    "contained_science_ns": 1865240221
+  }
 }
