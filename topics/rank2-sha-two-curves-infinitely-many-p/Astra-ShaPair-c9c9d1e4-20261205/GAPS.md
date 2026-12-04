@@ -7,7 +7,7 @@ $$
    \forall S\text{ 有限},\quad \exists p\notin S,\quad
    \min(s_{137,p},s_{219,p})=0 .
 $$
-第一次成功允许非零有限的主部，既不需要预选胜出的曲线，也不需要密度。已登记的 $p=7,11$ 四个通常主部皆零，尚无无穷性结论。惰性分支的等价表述是无穷多个惰 $p$ 上 $\min_d\tau_{d,p}=0$，其中 $\tau$ 是 #16 R42 的指定 signed 挠长度；普通异 Frobenius 符号分支可用 #16 R45–46 某个有限深度的原反对角读数。每一分支各自成功都足以解题，原题没有预定分支。上述等价只在相应分支内成立。
+第一次成功允许非零有限的主部，既不需要预选胜出的曲线，也不需要密度。已登记 $p=7,11$ 的四个通常主部皆零。同期会话 [85a4227b R1](../Astra-ShaPair-85a4227b-20261205/results/R1-exact-large-study-prime-original-cycles.md) 又以完整整数模符号给出 $p=30269,60083,100043,200033$，两原通常主部均零。仍需超出每个有限集的素数。惰性分支的等价表述是无穷多个惰 $p$ 上 $\min_d\tau_{d,p}=0$，其中 $\tau$ 是 #16 R42 的指定 signed 挠长度；普通异 Frobenius 符号分支可用 #16 R45–46 某个有限深度的原反对角读数。每一分支各自成功都足以解题，原题没有预定分支。上述等价只在相应分支内成立。
 
 ## 原循环现在允许的辅助素数
 
@@ -48,6 +48,16 @@ $
 $
 右端的变化因子对 $0<\alpha<1$ 有有界的平均 $\alpha$ 阶矩，故原完整乘积的平均对数阶无界已足以证明 $219$ 一条曲线在无穷多个普通研究素数上成功。这个有界性定理使用一个固定族，不依赖未知成功素数集。尚无真实阶下界；R12、R14 的分母与幂剩余分布在各自的原射线族上成立。
 
+## 原 219 第一留数与两条曲线的共同属周期
+
+[R15](results/R15-a-one-sided-hilbert-diagonal-on-the-conductor-32-hecke-line.md) 给所有 Fourier 系数的整等式 $2(1+U_Q)G_Q=\operatorname{ind}_Q(\mathcal B_Q)f_{E_1}$。右端是原带符号乘积的指数。对于 R16 的非例外根 $r,s$，[R16](results/R16-the-original-219-coefficient-as-a-cm-petersson-first-residue.md) 将它读成单个真实特征零 CM 尖点形式 $F_\theta=\operatorname{AI}_{\mathbf Q(i)}(\lambda\theta^2)$ 的 Petersson 投影，第一留数为 $r\operatorname{ind}_Q(\mathcal B_Q)/(2(1+r)(r-s))$。在相同的 $219$ 负二次符号辅助族，[R18](results/R18-three-cyclic-axes-and-a-single-hilbert-eisenstein-period.md) 在离散对数前证明 $\mathcal B_Q=C_{2,1,Q}^{\,3}$，并从 $\mathbf Q(\sqrt{219})$ 上一个指定的权一 Hilbert Eisenstein 级数读出 $r\operatorname{ind}_Q(\mathcal B_Q)/(6(1+r)(r-s))$。在非 Eisenstein 极大理想处，边界消失的固定例外可独立于 $Q$。完整投影已被 $\varpi=\zeta_p-1$ 整除。所需是在无穷多个研究 $p$，各有一个相容的 $Q$，该实际投影恰被 $\varpi$ 整除一次；特征零非消失允许更高阶。Hsieh–Yamana §4 的对角展开与实二次环面有关。他们的定理 7.4 在 $E$ 导子 $pN$、$p$ 在实二次域惰且局部表示为 special 时求权方向的导数，未给这里阶 $p$ 的 tame 特征第一留数。[期刊原文](https://doi.org/10.5802/jtnb.1182)
+
+[R17](results/R17-single-genus-period-for-both-original-point-operators.md) 用另一族辅助素数，同时处理两条原曲线。在 $k=\mathbf Q(\sqrt{-30003})$ 上取固定非平凡无分歧属角色 $\eta=\chi_{137}\circ N_{k/\mathbf Q}$，在 $Q$ 对 137、219 为相反二次符号时，同一阶 $p$ 原 Gaussian 比值角色 $\gamma$ 给出一个真实周期
+$
+v_\varpi(P_\eta)=v_\varpi(J_{137}^{\#}(\gamma))+v_\varpi(J_{219}^{\#}(\gamma)).
+$
+两个原增广皆零，故周期的第一留数已恒零；两原通常主部若同为无限，则此赋值至少四。无穷多个分裂 $p$ 各有一个这样的 $Q,\gamma$ 使赋值为二或三，便达第一目标。尚缺这个低阶非零。#53 R28–29 的 Shimizu 双特征、各行高度与 #55 R19/R22 使用的第二层角向类群没有证明这一个属周期的赋值上界。
+
 ## 其他已经比较到原通常群的对象
 
 - #55 R3、R5–7、R12–13 在同一真实属域给整半属类 $U_q$。$U_q$ 的好奇阶素因子并集无限足够；某个原类已有种子后，固定 $p$ 的交替律把许多辅助 $q$ 的测试联系起来。多个 $q$ 不能按相互独立的试验计算。伴随点的约化阶给原类阶的上界，不能提供它的非零下界。
@@ -73,3 +83,15 @@ $
 [#85 R5](../Astra-ShaPair-053b0974-20261205/results/R5-original-high-order-spectrum-and-dyadic-newvector.md) 对每个充分大惰辅助 $q$ 证明两条原行在阶 $m>q^{45/52+\varepsilon}$ 的每个复特征处非零；相应精确阶扭的模阿贝尔簇有有限通常 $\Sha$。原 $p$ 二次类只见纯 $p$ 幂特征。相同好处 Hecke 本征值及范数递推的实际二进旧形式能保留几乎全部这些高阶值并使二次类恒零。本会已有 faithful 特征非零，后续不需重做该步。原二进新向量满足 $U_2f_d=0$，从这个差别得到原二次非零仍待证明。
 
 母题会话 Astra-rank2-Sha-e3e96b8a-20261205 的 R1132–1134 控制了真实严格平面的旧可除范数及全部循环方向，非严格旧线的实际增广点格和可除 Sha 成员资格仍待定。[R1135](../../rank2-sha-infinitely-many-p/results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md) 对一个固定原点 $P$ 给出真正的跨研究素数非整除。对每个固定整数 $k\ge2$ 及每个充分大的分裂辅助素数 $\ell$，存在普通 $p$ 使 $\operatorname{ord}(P\bmod p)\in\{\ell,2\ell\}$ 且 $k\nmid v_p(\log P)$，并给出数量下界。该深度在原完整高度的分母归一化中消去，严格通常 Selmer 仍有未知额外余秩。R1135 尚未控制原完整高度分子或 $C_q$ 的素支撑。
+
+[#85 R6](../Astra-ShaPair-053b0974-20261205/results/R6-first-division-moment-formula.md) 从三个真实第一次除点矩读出普通 CLS 剩余。[该会 R8](../Astra-ShaPair-053b0974-20261205/results/R8-original-single-first-division-unit.md) 对每条曲线及每个充分大分裂 $p$，找到原连通除点域 $J=\mathbf Q(i)(E_d[\pi])$ 中单个非挠 Robert 数 $V_{d,p}$，其未截断负一矩也严格非零。仍有精确等价
+$$
+ v_p(c_p(d))\ge4\quad\Longleftrightarrow\quad
+ V_{d,p}\in(J_\pi^\times)^{p^4}\quad\Longleftrightarrow\quad
+ v_{\zeta_p-1}(V_{d,p}-1)\ge4(p-1)+1.
+$$
+尚无无穷多个分裂 $p$ 的反向严格上界，非挠性和 Brumer 的对数线性无关性本身不限制深度。
+
+#84 R8–10 控制本会 R7 真正有理 CM 范数的素支撑及分裂、惰素数处有号交重数。[R11](../Astra-ShaPair-93e06dda-20261205/results/R11-fixed-curve-cm-norms-with-exact-moving-denominators.md) 对另一固定切曲线证明范数与原曲线范数同模 $Q$，同时有 R12 移动分母的精确负赋值，原曲线范数在所选移动分母处是单位。[R12](../Astra-ShaPair-93e06dda-20261205/results/R12-off-diagonal-kummer-readings-of-two-actual-cm-norms.md) 证明两个真范数在别处 $R$ 的阶 $p$ Kummer 读数不等的相对密度为 $1-1/p$。[#85 R7](../Astra-ShaPair-053b0974-20261205/results/R7-offdiagonal-residue-and-zero-actual-mixed-coefficients.md) 更在正密度的第二辅助素数上将 R12 方向提升的异素数幂剩余取非零，同时两条原曲线的真实二辅助混合 Mazur–Tate 系数均为零。这排除了异素数读数直接替代本题同素数首留数。
+
+私库 [q-bsd R4920](https://github.com/Rogerhu12/math-research/blob/main/topics/q-bsd/results/R4920-rational-point-anticyclotomic-mixed-height-nonvanishing.md) 对每个固定良普通 $p$ 及每个指定的非挠有理点 $P$，构造无穷多个可避有限扩张的虚二次域 $K$ 及真实反不变点 $Q_K$，使 $h^-_{K,p}(P,Q_K)\ne0$。所得函数能在不同域上逐个分离原有理点空间的有理向量，未控制固定域内的通常 Selmer 余秩。私库 BSD 会话 484698d4 的 R463–464 计算 $E_{34}$ 的原反向杯积及特定高权参考中心因子，原带号标量仍需单位上界。95751727 的 R245 在 $y^2=x^3+39x$ 的权边界按全部消失阶除去后给真实严格类，未界定该阶。d05e1c1f 的 R528–530 在 $y^2=x^3+34x$ 证明未除去的匹配对角类与该曲线通常主部有限等价，确定了两几何类的实际点坐标，但允许原 $\kappa_p$ 为零。这些比较没有指定本题两个固定原系数之一在新素数非零。
