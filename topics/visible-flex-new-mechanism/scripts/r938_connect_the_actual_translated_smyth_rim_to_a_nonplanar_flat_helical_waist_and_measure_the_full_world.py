@@ -109,6 +109,9 @@ def basis(t,u):
 
 def gridcase(left,right,L,drift,p,v,K,P,nt,nu,shift=0):
     t=np.unique(np.r_[0.,(np.arange(nt)+.24)/nt,1.]);u=PER*(np.arange(nu)+shift)/nu
+    if nu>=120:
+        near=np.r_[0.,-.022,-.010,-.0058,-.0035,-.0011,.0011,.0035,.0058,.010,.022]
+        u=np.unique(np.r_[u,np.mod((np.arange(4)*np.pi/2)[:,None]+near[None,:],PER)])
     xx,uu=np.broadcast_arrays(t[:,None],u[None,:])
     # Include extra points in both smoothing transitions at the two exact mirrors.
     t0=np.sin(np.pi*xx)**3
@@ -175,7 +178,10 @@ def main():
         for H,r in cfg['setups']:
             X0=src['X'].copy();X0[:,2]+=H-1.06;left=Boundary(us,X0,V0,A0)
             hard=hard_cloud(src,H-1.06);xx,nn=hard
-            hrec=dict(H=H,r=r,waist=wd,waist_to_poles=pen(we,wn,xx,r),poles_to_waist=pen(xx,nn,we,r),
+            frame=src['F'];e0=frame[:,:,1];n0=frame[:,:,2]
+            exact_left=[X0,V0,P0*e0,A0,v0*e0-P0*src['m'][:,None]*n0,-P0*v0*V0-P0*P0*src['ell'][:,None]*n0]
+            left_at=[left.x(us),left.v(us),left.x(us,1),left.a(us),left.v(us,1),left.x(us,2)]
+            hrec=dict(H=H,r=r,waist=wd,left_six_physical_trace_discrepancies=[float(np.max(mag(x-y))) for x,y in zip(left_at,exact_left)],waist_to_poles=pen(we,wn,xx,r),poles_to_waist=pen(xx,nn,we,r),
                 hard_cross_width=maxcross(we,xx),hard_center_required=maxcross(we-r*wn,xx-r*nn)+2*r)
             hardreceipts.append(hrec)
             for L in cfg['lengths']:
