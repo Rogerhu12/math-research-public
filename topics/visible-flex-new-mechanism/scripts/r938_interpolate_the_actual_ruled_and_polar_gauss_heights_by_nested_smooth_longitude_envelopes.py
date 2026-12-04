@@ -65,11 +65,16 @@ class Envelope:
         ta,tb=-C.vf,-C.ends[1,1]
         if max(abs(self.mean[[0,-1]]-[ta,tb]))>1e-10:raise ValueError('Height means differ from the selected radius')
         self.mean[[0,-1]]=[ta,tb]
-        self.correction=np.empty((degree+1,0))
         for end,s,off in [(0,self.a,1),(1,self.b,4)]:
             _,j,js=self.base_weights(s)
             self.basis[:,:,degree+1+end]=co[:,:,off+1]-F@j
             self.basis[:,:,degree+3+end]=co[:,:,off+2]-F@js
+        hard_bc=BPoly.from_power_basis(f).c
+        slope_bc=BPoly.from_power_basis(PPoly(self.basis[:,:,degree+3:degree+5],x)).c
+        for end,off in [(0,2),(1,5)]:
+            self.slope_width=min(self.slope_width,float(hard_bc[:,:,off].min())/(8*self.L*max(1.,float(np.abs(slope_bc[:,:,end]).max()))))
+        if self.slope_width<=0:raise ValueError("No positive endpoint density interval")
+        slope_width=self.slope_width
         self.phase=CubicHermiteSpline([self.a,self.b],ed[:,0]+[0,TAU*round((ed[0,0]-ed[1,0])/TAU)],ed[:,1])
         self.nodes=np.unique(np.r_[self.a,self.b,self.a+self.L*collar,self.b-self.L*collar,self.a+self.L*slope_width,self.b-self.L*slope_width,self.C.stop])
         self.g,self.w=np.polynomial.legendre.leggauss(20)
