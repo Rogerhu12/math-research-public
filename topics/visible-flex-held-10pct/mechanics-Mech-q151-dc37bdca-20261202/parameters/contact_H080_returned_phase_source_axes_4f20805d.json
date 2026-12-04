@@ -1,0 +1,35 @@
+{
+  "fixed_sync_phase": {
+    "run": "47320763566",
+    "case": "contact-H080-fixed-sync-return310-M20-twelve-real-material-directions",
+    "directory": "results/runs/47320763566/extension-1-contact-H080-fixed-sync-return310-M20-twelve-real-material-directions",
+    "run_sha256": "3522ca0c3152e3b6ffc17a760cceaa8805a623bad438fff8305f900776df59ec",
+    "source_sha": "fd7863319bf491defe59ea05dc396ce506d311a6",
+    "artifact_id": 15850530439,
+    "zip_bytes": 707117,
+    "zip_sha256": "9c001870062ffac807cc519b91c83aacdd2053c8a93f856b4cd9e7fdd6e701d1",
+    "members": [
+      "phase_work_summary.json",
+      "field/terminal.json",
+      "field/spectrum.json",
+      "same_field.json"
+    ]
+  },
+  "soft_free_source": {
+    "run": "47325759696",
+    "case": "contact-H080-soft-270-2048-from-signed-factor-replay",
+    "directory": "results/runs/47325759696/extension-1-contact-H080-soft-270-2048-from-signed-factor-replay",
+    "run_sha256": "1be9c14c966acb841d995d97942bd51f43a0f1bd553f7bc60bda6d3194330902",
+    "source_sha": "79451f13e537cb4ac2a1597e7b93eec2a1a1c761",
+    "artifact_id": 15850526839,
+    "zip_bytes": 1047562,
+    "zip_sha256": "110f47cec2317dcf86467b7327ee9960e4afde036cbb7411cb1f26b1385230e3",
+    "members": [
+      "angular_summary.json",
+      "progress.json",
+      "spectrum2048.json"
+    ]
+  },
+  "phase_parent_summary": "results/runs/47309669649/extension-1-contact-H080-fixed-sync-return310-kp256-M20-from-signed-frame/output/ritz_summary.json",
+  "phase_parent_summary_sha256": "31fccbf6c0eadeb8137494022673c78ee3ec183451f5a528835ec2ebfeceb67a"
+}

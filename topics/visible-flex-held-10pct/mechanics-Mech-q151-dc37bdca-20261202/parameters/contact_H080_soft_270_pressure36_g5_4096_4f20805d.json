@@ -1,0 +1,96 @@
+{
+  "anchor": {
+    "run": "47325759696",
+    "case": "contact-H080-soft-270-2048-from-signed-factor-replay",
+    "source_sha": "79451f13e537cb4ac2a1597e7b93eec2a1a1c761",
+    "receipt_path": "results/runs/47325759696/extension-1-contact-H080-soft-270-2048-from-signed-factor-replay/run.json",
+    "receipt_sha256": "1be9c14c966acb841d995d97942bd51f43a0f1bd553f7bc60bda6d3194330902",
+    "artifact_id": 15850526839,
+    "zip_bytes": 1047562,
+    "zip_sha256": "110f47cec2317dcf86467b7327ee9960e4afde036cbb7411cb1f26b1385230e3",
+    "producer_plan": "parameters/contact_H080_soft_270_2048_signed_factor_recovery_4f20805d.json",
+    "producer_plan_sha256": "4061dc277406da6a59691bca3a9cd4afad8ff7b0dfda30524f11ff4742ef6822",
+    "producer_sha256": "399873b6051c0f6b7eaa4b45535a853ae556a09a35d7f2c798f22cf870afa3f4",
+    "producer_solver_step": "success",
+    "endpoint": "states/ef0cff06c3a1de259c4281ef64800a7edd209d8e8f952a3c19a32711cf6ff7b1.npz",
+    "endpoint_sha256": "ef0cff06c3a1de259c4281ef64800a7edd209d8e8f952a3c19a32711cf6ff7b1",
+    "x_sha256": "f8ba90ce3330194a82f185c0ed5d49e764ceb45fc162959526b3848f67574382",
+    "d_sha256": "469345686bd87aadd211e7941987b296446658734c62fd8b50ff4657812a77c9",
+    "source_inf": 3.3705618626055877e-10,
+    "readback_inf": 0.000028870043680304273,
+    "readback_raw_sha256": "659bc9a6867f2eba228ea1628350ceb1a09a86a91a098c1425d23bdb62ef48b8",
+    "control_reg": {
+      "h_mm": 0.8,
+      "index": 54,
+      "theta_deg": 270,
+      "direction": "increasing"
+    },
+    "effective_classification": "inconclusive_contact_tangent_calibration",
+    "members": {
+      "angular_summary.json": "5fa8d318a6f46171cb4bc3483981d250c54990face4e9bf13b7641e9320a312f",
+      "indentation2048.json": "b86d8755b2ba4b76c32875eb3fa8cece634bea8fd2608735efe50674ce1b021a",
+      "independent_work/g3t2048/reference_arrays/gs.npz": "dd4b7aa3de5c6a47c4c8abdb76db9aba8669eed71c98508015bb8294317399c8",
+      "independent_work/g5t4096/reference_arrays/gs.npz": "f24f7a0e439a043e19ba8963ca39832c192d0bf75f3a31f46d3ae3484b1d5387",
+      "initial2048.json": "571d8e1872630f1e664970d6048606d7c0593bff4635aa8b1402324e5ef339d5",
+      "initial_work/reference_arrays/gs.npz": "9dd5fba13ea8ccf66423c7fd1e17837746b09fa57e016f0520366123afaaef76",
+      "progress.json": "93fd156d170ee0850886083feafc7e891874932abc08c7f18153d146ae520144",
+      "reference_arrays/contact_gradient.npz": "28405e7fff1c08e5183cd32e36a1b5a59de0d143a2fb150d0d035c53aabb7f53",
+      "reference_arrays/contact_travel_gradient.npz": "762f265da2223e874b213f7a254af876e514ac606d210d683862c6658a5ed84b",
+      "reference_arrays/projected_total.npz": "a4c6d3392a9efda1f236d3c6b590440d261466d45888e8c04233c5224ada0c06",
+      "reference_arrays/shell_gradient.npz": "2bf5e1ceb95cd78ea0cdcf1c1ff47a20403445a50fde04ca79aff3a3bb4d1ca8",
+      "reference_arrays/spring_gradient.npz": "eb3cfc3390034201b58c83aee71829cd11b9dc992f2553b7dbd6fff5024c88d8",
+      "retained_frame/reference_arrays/bulk_local_cross.npz": "fa5ac85499217ae723110ae2a8a61cab080c4bdab483404e0b735327d99aa93f",
+      "retained_frame_replay.json": "82037dde196d6c2e69c36a199b992b2618ec5e085b1e9c5d1cab032677b0ac1c",
+      "spectrum2048.json": "dd85ec1220d8e8a13451721a1169801879fd67f398d9d1c429a9f468ff9c937b",
+      "states/ef0cff06c3a1de259c4281ef64800a7edd209d8e8f952a3c19a32711cf6ff7b1.npz": "ef0cff06c3a1de259c4281ef64800a7edd209d8e8f952a3c19a32711cf6ff7b1"
+    }
+  },
+  "implementation": {
+    "contact_H080_pressure36_measured_terminal_4f20805d.py": "d735c6e6dd52bbb737558902ff0d57d4a8f66299eb3c0fcf3090996603b962c6",
+    "contact_H080_pressure36_actual_source_1024_4f20805d.py": "941abba6cd45a7cde275ca28f0a7fd61fd3e64c902e99839258dadc6c9a6c64a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_two_spring_activity_probes_4f20805d.py": "011f8572da5b43dd4a2415af48ed49cbde2e98e143ae04e2b8827150183efd49",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_held_peak_material_locations_4f20805d.py": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+    "contact_held_actual_fine_direction_4f20805d.py": "e91f3447e2e43d5ebc675efb3196e6690af8761353bc823e4b67e6961228ba8e",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_F15_ritz_source_correct_4f20805d.py": "9a90f58efca6a252d7a2dca1b9b44407252e817d352d6df274bad6f9d91b1cfa",
+    "contact_H080_pressure36_actual_source_2048_4f20805d.py": "c06f583a295f0dadbad955481b6ae49c1f58f3ecb0f40f1a1d4a65a5118f3fc2",
+    "contact_H080_pressure36_measured_1024_4f20805d.py": "1eb4444dee0f23e49fc1812692a75ae94673eb35e3ef84c34c8b54fae8c07a8d",
+    "contact_H080_pressure36_signed_factor_coordinates_4f20805d.py": "190c499eff3164f44888d158c3d6a885975a1ac3783728dd92e7277811602b5f",
+    "contact_H080_pressure36_source2048_frame_replay_4f20805d.py": "399873b6051c0f6b7eaa4b45535a853ae556a09a35d7f2c798f22cf870afa3f4",
+    "contact_H080_pressure36_measured_2048_4f20805d.py": "520fd66dbe6aa86b23b4e2d0cd8de5e75cafc91f5c2fd603bfb89509fceb420c",
+    "contact_soft_same_field_finger_probes_4f20805d.py": "36defd5a9721d56285f399dd615fb21f6c47a356d3646d52857bba1f1ab287d8",
+    "contact_H080_soft_pressure36_g5_4096_4f20805d.py": "4f03daadcdae276674e85acc55405b582bdf12e2393b396e94797bfa2aaf64ed",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba"
+  },
+  "source": "g5t4096",
+  "independent_readback": [
+    "g3t4096",
+    "g5t8192"
+  ],
+  "physical": {
+    "h_mm": 0.8,
+    "held": "mean upper-patch pose and free lower pole",
+    "finger": "two independent sliding normal-contact springs",
+    "stiffness_N_mm": 1,
+    "K": 24,
+    "M": 20,
+    "phase_carrier": "F15",
+    "extra_localized_displacements": 36,
+    "allowed_shell_directions": 2997,
+    "independent_finger_travels": 2,
+    "contact_quadrature": [
+      96,
+      3072
+    ],
+    "penalty_N_mm3": 128,
+    "matched_face_grid": [
+      48,
+      512
+    ]
+  },
+  "previous_rule": "g5t2048",
+  "scope": "Same actual H080 outgoing 270 degree endpoint, unchanged K24/M20 and 36 pressure supports, actual 96x3072 two moving fingers at kp128. The old two-spring probe is separate from the new field and its own full spectrum. The source-rule axis and deformation-space axis are reported independently."
+}
