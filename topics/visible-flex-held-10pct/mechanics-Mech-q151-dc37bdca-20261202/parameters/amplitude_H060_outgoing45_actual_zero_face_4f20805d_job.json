@@ -1,20 +1,24 @@
 {
-  "name": "H060-outgoing45-actual-zero-face-and-one-sided-KKT",
-  "script": "amplitude_H060_outgoing45_actual_zero_face_4f20805d.py",
-  "args": [
-    "--cache",
-    "{cache}",
-    "--grid-dir",
-    "{grid}",
-    "--out",
-    "{out}",
-    "--plan",
-    "parameters/amplitude_H060_outgoing45_actual_zero_face_4f20805d.json",
-    "--plan-sha",
-    "663a3a44a788a72548fcb20513a1df9a19c1c3096f2c9176e841692ccb5bc951",
-    "--minutes",
-    "268",
-    "--max-steps",
-    "65"
+  "jobs": [
+    {
+      "name": "H060-outgoing45-actual-zero-face-and-one-sided-KKT",
+      "script": "amplitude_H060_outgoing45_actual_zero_face_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_outgoing45_actual_zero_face_4f20805d.json",
+        "--plan-sha",
+        "663a3a44a788a72548fcb20513a1df9a19c1c3096f2c9176e841692ccb5bc951",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "65"
+      ]
+    }
   ]
 }
