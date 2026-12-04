@@ -1,5 +1,14 @@
 # 结果索引
 
+## 2026-12-04 00:43 UTC：硬轴与全纬长度通过，三个完整图的真实失败已分别登记
+
+- [.55四真实位移机器闭合](notes/2026-12-04-47234428119-the-four-mirror-displacements-close-before-the-full-collar-lift-fails.md)：同一有理p，3LP/21试幅后误差≤6.67e−15、1632曲率系数门全正；实际整图g约1e10，不能转成完成。
+- [408整格严格四分纬弦与失败项分解](notes/2026-12-04-47235882272-every-quarter-chord-fits-the-frozen-radius-and-the-real-collar-defect-is-separated.md)：弦余量>.053148，固定宽端领高混迹是巨大空间峰的来源，内部快速ell另有峰。
+- [连续镜迹跨径切换的C²位置](results/R938-a-continuous-mirror-shape-trace-has-a-two-sided-Cartesian-lift-across-every-radial-switch.md)及[全四分纬规定速度](results/R938-a-quarter-latitude-can-attain-its-full-prescribed-speed-while-keeping-both-physical-mirrors-and-both-spindle-rims.md)：后者以长度严格凸根、真实硬端正投影及累计ω C²保持硬jet，给全G；两者均不自动给全E/F或法管。
+- [真旋盘硬半径和完整正经度图](notes/2026-12-04-47236295396-the-hard-circle-radius-passes-before-the-complete-longitude-collar-fails.md)：18892精确门全正，新的p消除旧正K号冲突；实际完整端领仍raw g7166、压缩g2043.9、双法球负。下一只恢复fd36893。
+- [Q交换双卷盘首完整材料图](notes/2026-12-04-47236253838-the-first-complete-quarter-turned-rolled-sphere-and-its-failed-material-clock.md)：全真实硬盘六缝机器相合、镜g约1e−10，整图却g146475/κ359295，12770点全有序对直接给双法球反例；下一只恢复ad119087。
+- [Q硬子集可置入D<2.73的光滑凸体并延拓](results/R938-the-hard-subsets-of-the-quarter-turned-rolled-sphere-fit-a-common-convex-body-of-diameter-below-2-73.md)：当前真实四标宏观幅可用，完整g和目标reach仍缺；此容器未套到已运行的球图上。所有已付费用保留，未获合格闭等距族。
+
 ## 2026-12-04 00:18 UTC：同径双镜实返、完整旋盘失败与另一完整几何
 
 - [局部半径容量的12新分支实返](notes/2026-12-04-47232364888-the-common-radius-and-both-mirrors-after-the-true-local-curvature-capacity.md)：连续p/两轴曲率/整圈符号全部通过，最佳四端差.00207463；36×135迭代已付，后继47234428119只恢复winner。
