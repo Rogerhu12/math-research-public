@@ -583,3 +583,9 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 - H150/.6五个半幅旧场均出现可行的定控降能步。H150/.8的软指去270°有新的1024角源实平衡，固定指距／同步返310°有2960维实平衡。三项均保留原场和独立积分的逐量比较。[半幅虚功](results/H060_five_half_fields_joint_material_virtual_work_received_4f20805d.json) · [软指1024](results/contact_H080_soft_free_270_pressure36_source1024_4f20805d.json) · [固定指距M20](results/contact_H080_fixed_sync_return310_M20_actual_4f20805d.json)。
 - 单独复跑规则读取作业145019275059。公库、私库均在第一次尝试完成实际pull，UTC时间分别为11:36:04、11:36:10。两仓根README分别仍为 `b9484a59`、`f91824ac`。[双仓回执](results/runs/46952928086/extension-9-rules-refresh/output/rules.json)。
 - 第105次运行的H150/.2、D150/.6、H150/.8方位历史与H150/.6五个半幅作业均在读取参考框架归档时停止。四份实际失败记录给出的原因为Python将字符串与`PosixPath`相加，均未进入新的积分或平衡校正。H150/.2固定指距去90°的材料相位作业独立运行。[失败记录与该批五项](https://github.com/Rogerhu12/math-research-public/actions/runs/47328052763)。
+
+## 2026-12-04　H150两种厚度的完整定幅图
+
+第110次运行从已接收的CSV与五个实测零端生成两张PNG。每图含五个方位的125个控制点，分别画总能、膜能和弯能。0.1 mm作业145049908502的PNG为203660字节，SHA-256 `a8ff4f46d2655d7a3de325267bc711433717cf4c1fc6a861422d77acd4145d0d`。0.8 mm作业145049908494的PNG为221698字节，SHA-256 `eedae111a09003178ed5f652d33776ce7ce80f2b6085c8d938e1c4a5dfca9e0d`。两项新积分与平衡次数均为零。[0.1 mm逐图来源](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d_figure_source.json) · [0.8 mm逐图来源](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d_figure_source.json)。
+
+本会话单独重跑只读规则作业145043113707，第10次尝试在12:22:29和12:22:36 UTC分别完成公、私库实际pull，根README仍为 `b9484a59` 和 `f91824ac`。[两库回执](results/runs/46952928086/extension-10-rules-refresh/output/rules.json)。

@@ -618,7 +618,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-**H150四种厚度的定幅曲线。** 每种厚度有五个方位，每支有24个从满幅到 $C/C_0=1/24$ 的实态，115条正幅相邻连接均已核实。0°从自然A缩幅升能；30°在半幅采得最低能，下一段径向反力变号。45°、60°、90°随减幅逐点降能。各厚度的零幅平衡独立测得，原120点图以空心点标出。
+**H150四种厚度的定幅曲线。** 每个厚度均有五个方位，各支从满幅到 $C/C_0=1/24$ 的24点按实际前驱相连。减幅时，0°从自然A升能，30°在半幅采得最低能，紧接一段的幅反力变号。45°、60°、90°逐点降能。
 
 | 厚度/mm | 0°末个正幅能量/J | 30°满幅能量/J | 30°半幅能量/J | 30°从半幅到11/24的两端幅反力/N | 独立零幅能量/J |
 |---:|---:|---:|---:|---:|---:|
@@ -627,15 +627,15 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 | .4 | .01232842 | .01449106 | .01035397 | +.04968，−.07632 | .01330106 |
 | .8 | .09439988 | .11086187 | .07926401 | +.41323，−.55508 | .10190823 |
 
-0.1与0.8 mm的五支均已通过双源零端接合，最大配准RMS分别为1.70×10⁻⁷和1.21×10⁻⁸ mm。0.1 mm、30°由半幅采样最低点到零幅升能47.3168 µJ；独立自由低幅井到零幅的能差为47.4148 µJ，0.8 mm对应能差为.02267693 J。内部鞍垒尚未确定。0.2和0.4 mm仍待双源接合。[.1 mm完整125点](results/H150_h010_L2_125_actual_zero_connections_4f20805d.json) · [.2 mm](results/H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json) · [.4 mm](results/H150_h040_L2_120_positive_fixed_amplitudes.csv) · [.8 mm](results/H150_h080_L2_120_positive_fixed_amplitudes.csv)。
+0.1与0.8 mm各有125点，五支均接至双源核过的零端，最大配准RMS分别为1.70×10⁻⁷、1.21×10⁻⁸ mm。30°从半幅采样低点到零端分别升能47.3168 µJ、.02264422 J，从独立自由低井到零端分别升能47.4148 µJ、.02267693 J。内部鞍垒待定。0.2和0.4 mm的图用空心点表示独立零幅参考，末段仍待双源接合。[.1 mm](results/H150_h010_L2_125_actual_zero_connections_4f20805d.json) · [.2 mm](results/H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json) · [.4 mm](results/H150_h040_L2_120_positive_fixed_amplitudes.csv) · [.8 mm](results/H150_h080_L2_125_actual_zero_connections_4f20805d.json)。
 
-![H150、厚0.1 mm在五个方位的实测总能、膜能及弯能随正幅的变化](results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes.png)
+![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 
 ![H150、厚0.2 mm在五个方位的实测总能、膜能及弯能随正幅的变化](results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h020_L2_120_positive_fixed_amplitudes.png)
 
 ![原48环H150、厚0.4毫米五条正幅路径的膜能、弯能和总能以及独立零幅参考](figures/H150_h040_L2_120_positive_fixed_amplitudes.png)
 
-![H150、厚0.8毫米五个方位的总能、膜能和弯能，零幅为独立参考](figures/H150_h080_L2_120_positive_fixed_amplitudes.png)
+![H150、0.8 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d.png)
 
 0.4及0.8 mm已核的135个场在256角的余力、能量、幅反力和两面峰均过门。另以512角复核的7个中面峰与256角逐值相同。[同场读数](results/D150_actual_terminal_progress_and_seven_peaks_4f20805d.json)。
 
