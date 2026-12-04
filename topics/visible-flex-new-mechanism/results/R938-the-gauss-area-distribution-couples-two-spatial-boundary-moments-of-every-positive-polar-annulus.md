@@ -63,3 +63,28 @@ A continuous or bounded Borel function \(v(n)\) gives the following computable u
 \]
 This follows by subtracting \(v\) inside the coupling and maximizing over the spherical point at fixed \(K\). It avoids individual divergent \(1/K\) evaluations near the start. Taking \(v\) constant on height bins is admissible. The spherical mass of \([l,h]\) equals
 \(\int[\min(h,f_b)-\max(l,f_a)]_+\,d\Theta\), including partially covered boundary bins. For a rigorous numerical exclusion every bin mass, radial bound and physical scalar on the left needs outward enclosure. Ordinary optimization can propose \(d,e,v\); only a positive outward-enclosed gap then gives an exclusion. A nonpositive tested gap leaves the original geometric question open.
+
+## Selecting a new metric with a prescribed registered Gauss field
+
+On a single positive branch use any smooth increasing intrinsic scalar \(t(x)=-P_s\) on a working interval \(0<x<1\). Let \(\eta(x)=P\,ds/dx>0\) be the material area weight of each longitude. A field in Gauss longitude has height \(Z(x,\Theta)\), mean \(\langle Z\rangle_\Theta=t\), and material density \(j=U_\Theta>0\) with \(Z_x=t_x j\). The metric and curvature are then determined by
+\[
+ P(x)^2=P_L^2-2\int_0^x t\,\eta\,dx,\qquad
+ \frac{ds}{dx}=\frac{\eta}{P},\qquad K=\frac{t_x}{\eta}.                    \tag{7}
+\]
+The same original-angle mean of the vertical normal is
+\[
+ \langle n_z\rangle_u=\langle Zj\rangle_\Theta
+   =t+\frac{1}{2t_x}\frac{d}{dx}\operatorname{Var}_\Theta Z .
+\]
+This formula is evaluated by \(\langle Zj\rangle_\Theta\) wherever \(t_x=0\). Thus end radius and projected spatial area together impose two *linear* equalities on the one positive function \(\eta\):
+\[
+ \int_0^1 t\eta\,dx=\tfrac12(P_L^2-P_R^2),\qquad
+ \int_0^1\langle Zj\rangle_\Theta\eta\,dx=A_z/(2\pi).                      \tag{8}
+\]
+The second requirement uses the same finite or exact hard curves as the first. Equivalently, let \(D_i=\pi P_i^2-\tfrac12\int(q_i\times q_{i,u})_z\,du\) be the deficit in their horizontal signed projected area. Then
+\[
+ D_L-D_R=-\pi\int_{t_L}^{t_R}w(t)\,\partial_t\operatorname{Var}_\Theta Z\,dt .
+\]
+The statement concerns a prescribed whole family of normal rings and is independent of its spatial fitting algorithm. A field of round horizontal Gauss latitudes has zero variance and requires equal deficits at the two ends. The full vector form of the second row of (8) is \(\int\eta\langle n\rangle_u\,dx=A/(2\pi)\).
+
+These rows allow a positive clock search to keep both physical ends from the outset. Choosing \(t_x=O(x^2)\) and a smooth strictly positive \(\eta\) at the junction with a flat segment gives \(K=K_s=0\) there. At a spherical core of radius \(S\), keep \(\eta=S^2t_x\) on the entire adjoining spherical collar. The necessary inequalities \(K\le 1/r^2\) and \(|N_u|\le P/r\) become \(\eta\ge r^2t_x\) and \(P(x)^2\ge r^2\sup_u|N_u|^2\). Both are linear in \(\eta\) with \(P^2\) replaced by (7). Positive \(P^2\), the meridian length, the second moment vector in (3), spatial boundary registration, actual two-form matching and the complete normal tube must still be checked on any selected metric.
