@@ -1,0 +1,244 @@
+{
+  "scope": "First-cycle native K12/M8/F15 displacement space, 16 by 128 material rule, original 5 degree step. Two successive fields that meet the local native resolution estimate flag a candidate join; distinct coefficient or travel bytes continue along the actual second cycle. An identical state with the same control can reference the original deterministic continuation. The second terminal shape and pose are assessed numerically, independent of byte equality.",
+  "producer_sha256": "67a93425d49d33bd1995e9bef2ef0f5437d28dc6a3344c3ab576f3b4772f16f9",
+  "plan_sha256": "eec61512e5f6525d4a094a58b4d8a9e136a89def9378ad267451227677a0418a",
+  "model_sha256": {
+    "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "stage": "partial time budget",
+  "cases": {
+    "h020-compliant-free": {
+      "first_terminal_x_sha256": "068c4ac2465bb3b99d1fdd89a285310531e8179fa772398f62acd7db8988cc2f",
+      "first_terminal_travel_sha256": "87e93850e59a191a6c71893e10af08ea1e24ec08cc90cab2b4cea96db1b8e73f",
+      "stationary_clip": 2e-05,
+      "first_source": {
+        "run": "47044728558",
+        "case": "resume-contact-h020-compliant-free-L2",
+        "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+        "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+        "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+        "artifact_id": 15699112427,
+        "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+        "zip_bytes": 1402318
+      },
+      "stage": "continuing original terminal field",
+      "first_two_consecutive_nearby_indices": [
+        8,
+        9
+      ],
+      "table": "h020-compliant-free_second_cycle.csv",
+      "table_sha256": "98a7b91dcd1c828f24e5f93f720dc24e6dbe72a5b630a8f980f0e4b12477acb9",
+      "computed_or_restored": 15,
+      "last_two": [
+        {
+          "index": 14,
+          "theta_deg": 70.0,
+          "field": "014-606b3d7d2e7bca994f521cd5a9d1f351c23748e1ab051d96019e930bfe4f0743.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": false,
+          "stationary": true,
+          "native_spectrum": "no_resolved_negative",
+          "amplitude_ratio": 1.17357654420504,
+          "plus_force_N": 0.5406342201564375,
+          "minus_force_N": 0.5406345311717495,
+          "torque_Nm": 0.01138392137786164,
+          "potential_J": 0.004964277027229349,
+          "full_native_material_position_RMS_mm": 6.954953678266375e-06,
+          "exact_active_symmetric_difference": 0
+        },
+        {
+          "index": 15,
+          "theta_deg": 75.0,
+          "field": "015-32d010d7eddfc52428c11257d3b45a0aaf4bf5974937fde0eb7084c49fb016bb.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": false,
+          "stationary": true,
+          "native_spectrum": "no_resolved_negative",
+          "amplitude_ratio": 1.2344386168624009,
+          "plus_force_N": 0.8650393199645593,
+          "minus_force_N": 0.8650697357934278,
+          "torque_Nm": 0.0218228036054353,
+          "potential_J": 0.00635923889856195,
+          "full_native_material_position_RMS_mm": 2.239107327383193e-05,
+          "exact_active_symmetric_difference": 0
+        }
+      ]
+    },
+    "h020-compliant-sync": {
+      "first_terminal_x_sha256": "bf0eb7eacdbe7cfab8ce28a4a4d85a7cadaa27a3f50bb346559011e9669bb193",
+      "first_terminal_travel_sha256": "ac944d9bd91eb575486d2396c10c669529dfb85839cbb665b7478ba0fe811a77",
+      "stationary_clip": 2e-05,
+      "first_source": {
+        "run": "47050351115",
+        "case": "resume-contact-h020-compliant-sync-L2-releases",
+        "source_sha": "0f7a63930d1f08cea9ebc593bd5810fbbbbaa916",
+        "receipt_path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/run.json",
+        "receipt_sha256": "2d502ba30fa0d6f62d42b86551dc1beeddf3eead06b3f9d89bd3a6fd4d2221a3",
+        "artifact_id": 15693880404,
+        "zip_sha256": "92b9efcc2e4acb88cd59d534a33a9c53788cb0333d03ddb1d8748f97c7d8ed8d",
+        "zip_bytes": 1429460
+      },
+      "stage": "continuing original terminal field",
+      "first_two_consecutive_nearby_indices": [
+        8,
+        9
+      ],
+      "table": "h020-compliant-sync_second_cycle.csv",
+      "table_sha256": "476490d95d6e09f58e8e8d4b0d92dd2d3a91669e4dd3434435fb9c8f8650946b",
+      "computed_or_restored": 15,
+      "last_two": [
+        {
+          "index": 14,
+          "theta_deg": 70.0,
+          "field": "014-b1316e5cf7ae28d9a83c99d2c002ea0e0e25f80c448f5db6f91709792d1bdb2f.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": false,
+          "stationary": true,
+          "native_spectrum": "inconclusive",
+          "amplitude_ratio": 1.1735927166430153,
+          "plus_force_N": 0.5406713198880883,
+          "minus_force_N": 0.5406673677571502,
+          "torque_Nm": 0.011385591752136149,
+          "potential_J": 0.004964344058868386,
+          "full_native_material_position_RMS_mm": 2.1191614786756074e-05,
+          "exact_active_symmetric_difference": 0
+        },
+        {
+          "index": 15,
+          "theta_deg": 75.0,
+          "field": "015-3db6d57fa997084b99b32496505ebd080045cf3cc163fd61518bccf654cb6c7b.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": true,
+          "stationary": true,
+          "native_spectrum": "no_resolved_negative",
+          "amplitude_ratio": 1.2344763169075825,
+          "plus_force_N": 0.8652268243918865,
+          "minus_force_N": 0.8652269370435526,
+          "torque_Nm": 0.021828956167193447,
+          "potential_J": 0.006359590271593469,
+          "full_native_material_position_RMS_mm": 5.7243833608564e-06,
+          "exact_active_symmetric_difference": 0
+        }
+      ]
+    },
+    "h020-fixed-free": {
+      "first_terminal_x_sha256": "d8ba13c686d15e8c04a4945371123b2e3dfffb94cccca4662360552564a48bf2",
+      "first_terminal_travel_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "stationary_clip": 2e-05,
+      "first_source": {
+        "run": "47024586442",
+        "case": "resume-contact-h020-fixed-free-L2",
+        "source_sha": "61d215769cadac16357d101d06b05bf7d8a561ed",
+        "receipt_path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+        "receipt_sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162",
+        "artifact_id": 15702469732,
+        "zip_sha256": "346fdcab0f4158164dd347a4833495dcdce968da00961e7845904b1d95b4f696",
+        "zip_bytes": 1362568
+      },
+      "stage": "continuing original terminal field",
+      "first_two_consecutive_nearby_indices": [
+        7,
+        8
+      ],
+      "table": "h020-fixed-free_second_cycle.csv",
+      "table_sha256": "22d98e0aef609fc18ca5f1fd67e5372bf89d58c2597f01e074aca2d7aa04e575",
+      "computed_or_restored": 15,
+      "last_two": [
+        {
+          "index": 14,
+          "theta_deg": 70.0,
+          "field": "014-454c0d3ffad2c488a135969d3ea9b9f43594bb58088b73070d6354f9f7e6b4e8.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": true,
+          "stationary": true,
+          "native_spectrum": "no_resolved_negative",
+          "amplitude_ratio": 1.2301023294009528,
+          "plus_force_N": 0.7575314925938418,
+          "minus_force_N": 0.7575302973206495,
+          "torque_Nm": 0.016075695576475993,
+          "potential_J": 0.005366431653123463,
+          "full_native_material_position_RMS_mm": 0.00010918419697717213,
+          "exact_active_symmetric_difference": 0
+        },
+        {
+          "index": 15,
+          "theta_deg": 75.0,
+          "field": "015-b18df38edcb6f24d1dd79a81e9715ab29e63cd4e25f8d88d8b6e3f427a5c696a.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": false,
+          "stationary": true,
+          "native_spectrum": "inconclusive",
+          "amplitude_ratio": 1.3246924957607873,
+          "plus_force_N": 1.50858210116376,
+          "minus_force_N": 1.5085770449113058,
+          "torque_Nm": 0.03929767251421083,
+          "potential_J": 0.007617487525982928,
+          "full_native_material_position_RMS_mm": 1.398849634620097e-05,
+          "exact_active_symmetric_difference": 0
+        }
+      ]
+    },
+    "h020-fixed-sync": {
+      "first_terminal_x_sha256": "77aaab5192c603ca5b3aafddde27e6d526c137daa434856ed4388943ed609a06",
+      "first_terminal_travel_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "stationary_clip": 2e-05,
+      "first_source": {
+        "run": "47098040898",
+        "case": "contact-h020-fixed-sync-from130-signed-ancestor",
+        "source_sha": "99cad8dae2df24408aae9ab5fab83855809a6964",
+        "receipt_path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/run.json",
+        "receipt_sha256": "d0144c827b3d7d9e4944d92317831dc66003f6c9634bbcfc99d876de7d25e733",
+        "artifact_id": 15720130586,
+        "zip_sha256": "775631c84cc44beb0b3583851e3b28ea7db6ea2cb68d152afabef159ff977ab5",
+        "zip_bytes": 1430611
+      },
+      "stage": "continuing original terminal field",
+      "first_two_consecutive_nearby_indices": [
+        9,
+        10
+      ],
+      "table": "h020-fixed-sync_second_cycle.csv",
+      "table_sha256": "aaa429aa54c9833f9a874e3600e4953cd68be57d4811ecef84d88720bc264af8",
+      "computed_or_restored": 14,
+      "last_two": [
+        {
+          "index": 13,
+          "theta_deg": 65.0,
+          "field": "013-9231931b5effebc3932b65b385a4f253977e658e88700d0d0e45c92f3368132d.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": false,
+          "stationary": true,
+          "native_spectrum": "inconclusive",
+          "amplitude_ratio": 1.1510627514660718,
+          "plus_force_N": 0.4481374656805606,
+          "minus_force_N": 0.44813335644733665,
+          "torque_Nm": 0.007493003185168689,
+          "potential_J": 0.004395367450665188,
+          "full_native_material_position_RMS_mm": 1.4818442267643594e-06,
+          "exact_active_symmetric_difference": 0
+        },
+        {
+          "index": 14,
+          "theta_deg": 70.0,
+          "field": "014-da5fcb5d605c5bd9668aa5606dcf17835c29aadc3eb1e7ca69318d655414e3ad.npz",
+          "exact_state": false,
+          "same_at_native_local_resolution": true,
+          "stationary": true,
+          "native_spectrum": "no_resolved_negative",
+          "amplitude_ratio": 1.2301325508478127,
+          "plus_force_N": 0.7576448097382895,
+          "minus_force_N": 0.7576472401128127,
+          "torque_Nm": 0.01607929631429694,
+          "potential_J": 0.005366580565539017,
+          "full_native_material_position_RMS_mm": 4.415346183338216e-06,
+          "exact_active_symmetric_difference": 0
+        }
+      ]
+    }
+  }
+}
