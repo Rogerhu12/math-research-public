@@ -920,3 +920,24 @@ python scripts/plot_D150_measured_zero_connected_curves_4f20805d.py --table /tmp
 ```
 
 表的SHA-256为 `58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d`。渲染参数、五条终点所属的实际场、绘图库版本及生成图的校验码见[正式绘图记录](results/runs/47325759696/extension-1-D150-draw-five-measured-125-amplitude-control-energies/output/D150_h060_L2_125_own_zero_endpoints_4f20805d_png.json)。
+
+### H150 两个已接至零幅的厚度
+
+在工程目录运行以下命令可重建0.1及0.8 mm各125行的数据并渲染两张图。每一厚度的五个零端均来自本厚度实际末段。曲线使用原48环与L2位移空间。
+
+```bash
+out_dir=/tmp/q151-H150-joined-curves
+for thickness in 010 080
+do
+  plan="parameters/H150_h${thickness}_five_verified_zero_curve_inputs_4f20805d.json"
+  stem="H150_h${thickness}_L2_125_actual_zero_connections_4f20805d"
+  node scripts/compile_H150_measured_full_to_zero_paths_4f20805d.mjs . "$plan" "$out_dir"
+  case "$thickness" in
+    010) summary_sha=750268a46f52acfae4194fa38b22921a71aedfb4b24c5df300f923e14d22421c ;;
+    080) summary_sha=b8d89ff0677b33e9101a75277d3df5ed15b303be979c7c9049045b20c92fbd56 ;;
+  esac
+  python scripts/plot_H150_measured_full_to_zero_paths_4f20805d.py --table "$out_dir/$stem.csv" --summary "$out_dir/$stem.json" --summary-sha "$summary_sha" --out "$out_dir"
+done
+```
+
+两份正式绘图记录均给出CSV、分角摘要、五个末态、渲染程序及PNG的SHA-256。第110次运行使用Matplotlib 3.10.8。[0.1 mm绘图记录](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d_figure_source.json) · [0.8 mm绘图记录](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d_figure_source.json)。
