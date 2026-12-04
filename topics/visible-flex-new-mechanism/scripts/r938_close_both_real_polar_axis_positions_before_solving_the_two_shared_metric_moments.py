@@ -186,3 +186,53 @@ def read_pair(curves,b,R,k,H,F,B,ell_hard,x,order,cloud):
         actual_rim_ell_residual=ell[-1]-ell_hard,maximum_Gauss_product_residual=float(np.max(abs(K[:,None]-n*ell))),
         measured_quarter_max=four.max(axis=1),quarter_peak_x=x[1:][four.argmax(axis=1)],minimum_support=float(h.min()),sampled_balls=ball,
         ball_test_radius=H/5,source_axis_ends=pos[-1],radius_end=[P[-1],v[-1]],maximum_K=float(K.max()))
+
+def unconstrained_clock_moments(curves,b,R,Pj,vj,Bphysical,sub):
+    # Exact dyadic speed controls; rescale the two integrated lengths exactly to the same R.
+    # The end comparison uses only concavity, the two prescribed radius moments, and K/n <= B.
+    from fractions import Fraction as Rat
+    from bisect import bisect_right
+    Q=lambda z:Rat.from_float(float(z))
+    R,P,v,B=map(Q,(R,Pj,vj,Bphysical))
+    if v<0:raise ValueError('An outward turn at the shoulder is required for this tangent bound')
+    keys=[];rates=[]
+    for C,coeff in zip(curves,b):
+        th,Bgen=Q(C.angle),Q(C.B);nodes=list(map(Q,C.nodes));cs=list(map(Q,coeff))
+        s=[Rat(0)];cap=[]
+        for j,(a,e) in enumerate(zip(nodes,nodes[1:])):
+            h=e-a
+            for loc in range(sub):
+                l=Rat(loc,sub);r=Rat(loc+1,sub);y=a+h*l;z=a+h*r
+                ss=lambda t: t*t*(3-2*t)
+                integ=lambda t: t**3-t**4/2
+                speedmin=min(cs[j]+(cs[j+1]-cs[j])*ss(l),cs[j]+(cs[j+1]-cs[j])*ss(r))
+                theta=3*th*(1-y*y)/2
+                cap.append(theta/(theta/Bgen+speedmin))
+                s.append(s[-1]+th*(z-y)*(3-y*y-y*z-z*z)/(2*Bgen)+h*((r-l)*cs[j]+(cs[j+1]-cs[j])*(integ(r)-integ(l))))
+        length=s[-1];keys.append([x/length for x in s]);rates.append([x*length for x in cap])
+    edges=sorted(set(keys[0]+keys[1]));cells=[];den=2**64
+    for l,r in zip(edges,edges[1:]):
+        active=[bisect_right(nodes,l)-1 for nodes in keys]
+        bound=B*min(R*r,P+v*R*(1-l))*min(rates[j][i] for j,i in enumerate(active))
+        cells.append((l,r,Rat(-(-bound.numerator*den//bound.denominator),den)))
+    def weight(l,r,m,c):
+        if m==0:return r-l
+        aa,bb=m*(l-c),m*(r-c)
+        if aa<=0 and bb<=0:return 0
+        if aa>=0 and bb>=0:return (aa+bb)*(r-l)/2
+        return max(aa,bb)**2/2
+    candidates=[(0,Rat(0))]+[(m,Rat(j,64)) for j in range(65) for m in (-1,1)]
+    found=None
+    for m,c in candidates:
+        moment=(1+v if not m else m*((P/R+v)-c*(1+v)))
+        total=0
+        for l,r,bound in cells:
+            val=bound*weight(l,r,m,c)
+            if val:total+=-(-val.numerator*den//val.denominator)
+        excess=moment-Rat(total,den)
+        if found is None or excess>found[0]:found=(excess,m,c,moment,Rat(total,den))
+    gap,m,c,required,allowed=found
+    return dict(normalized_equal_physical_lengths=True,curvature_bound=float(B),cells=len(cells),test_weights=len(candidates),
+        maximum_strict_defect_lower=float(gap),exact_positive=bool(gap>0),weight=[m,str(c)],required_moment=str(required),
+        interval_integrated_upper=str(allowed),exact_defect_fraction=str(gap),
+        convention='For m=0 the weight is constant one; otherwise it is m(x-c). The upper integral charges only its positive part.')
