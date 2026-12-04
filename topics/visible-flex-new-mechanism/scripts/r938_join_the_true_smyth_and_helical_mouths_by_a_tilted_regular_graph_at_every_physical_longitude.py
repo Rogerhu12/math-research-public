@@ -135,3 +135,48 @@ class Graph:
         TU=cart(R*(Yxp[...,0]+Yx[...,0]*Yp[...,0]),R*Yx[...,0],Yxp[...,1])
         UU=cart(R*(Ypp[...,0]+Yp[...,0]**2-1),2*R*Yp[...,0],Ypp[...,1])
         return X,T,U,TT,TU,UU
+
+    def choose_width(self,L):
+        phi=PER*np.arange(4096)/4096
+        a,ap,b,bp=[f(phi)*power for pair in self.endpoint for f,power in zip(pair,(L,L**2))]
+        width=.15
+        for it in range(35):
+            c=(1-width*(2*(a+b)+width*(ap-bp)/4)/5)/(1-4*width/5)
+            if min(np.min(a),np.min(b),np.min(a+width*ap/4),np.min(b-width*bp/4),np.min(c))>.001:break
+            width*=.7
+        else:raise ValueError('No positive finite radial clock in the actual boundary registration')
+        self.chart_width=width
+        self.diagnostics['finite_positive_chart_control_min']=float(min(a.min(),b.min(),c.min(),(a+width*ap/4).min(),(b-width*bp/4).min()))
+        return width
+
+    def transport(self,t,phi,L):
+        from math import comb
+        d=self.chart_width
+        if d is None: d=self.choose_width(L)
+        t=np.asarray(t);phi=np.asarray(phi)
+        xx=np.clip(np.minimum(t,1-t)/d,0,1)
+        def ber(n):return np.stack([comb(n,j)*xx**j*(1-xx)**(n-j) for j in range(n+1)],axis=-1)
+        b4=ber(4);b5=ber(5);integ=np.flip(np.cumsum(np.flip(b5,axis=1),axis=1),axis=1)[:,1:]/5
+        ans=[];il=t<d;ir=t>1-d
+        for j in range(3):
+            a,ap,b,bp=[fn(phi,j)*power for pair in self.endpoint for fn,power in zip(pair,(L,L**2))]
+            v=1. if j==0 else 0.
+            c=(v-d*(2*(a+b)+d*(ap-bp)/4)/5)/(1-4*d/5)
+            SL=np.stack((a,a+d*ap/4,c,c,c));SR=np.stack((b,b-d*bp/4,c,c,c))
+            x=(t[:,None]-d)*c+d*SL.sum(axis=0)/5
+            xt=np.tile(c,(len(t),1))
+            x[il]=d*integ[il]@SL;xt[il]=b4[il]@SL
+            x[ir]=v-d*integ[ir]@SR;xt[ir]=b4[ir]@SR
+            ans.append((x,xt))
+        return ans
+
+    def end_error(self,jets,side):
+        X,T,U,A,TU,UU=jets;R=mag(X[:,:2]);er=X[:,:2]/R[:,None];et=np.column_stack((-er[:,1],er[:,0]))
+        ps=dot(T[:,:2],et)/R;pu=dot(U[:,:2],et)/R;ds=dot(T[:,:2],er)/R;du=dot(U[:,:2],er)/R
+        pss=dot(A[:,:2],et)/R-2*ds*ps;psu=dot(TU[:,:2],et)/R-ds*pu-du*ps;puu=dot(UU[:,:2],et)/R-2*du*pu
+        phi=np.arctan2(X[:,1],X[:,0]);Y,Yx,Yp,Yxx,Yxp,Ypp=self.xyz(np.full_like(phi,float(side)),phi)
+        f0,f1=self.endpoint[side];xs=f0(phi);xin=f0(phi,1)
+        res=(Y,sc(xs,Yx)+sc(ps,Yp),sc(pu,Yp),
+             sc(xs*xs,Yxx)+2*sc(xs*ps,Yxp)+sc(ps*ps,Ypp)+sc(f1(phi)+2*xin*ps,Yx)+sc(pss,Yp),
+             sc(xs*pu,Yxp)+sc(ps*pu,Ypp)+sc(xin*pu,Yx)+sc(psu,Yp),sc(pu*pu,Ypp)+sc(puu,Yp))
+        return [float(np.max(mag(a-b))) for a,b in zip(res,jets)]
