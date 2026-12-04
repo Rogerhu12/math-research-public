@@ -62,7 +62,7 @@ class TensorDensity:
         integral_weights=(t[:,None]*powers)@CI.T
         integral=self.prefix[:,idx].T+(k//self.nu)[:,None]*self.prefix[:,-1]
         integral+=self.h*np.einsum('ink,nk->ni',selected,integral_weights)
-        return *rows,integral
+        return (*rows,integral)
     def parts(self,q,u):
         q=np.asarray(q);a,au,auu,C=self._circle(u);C=C-self.origin
         B=[self.sp(q,nu=d) for d in range(3)]
