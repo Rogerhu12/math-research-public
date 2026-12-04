@@ -9,7 +9,27 @@ from scipy.sparse.linalg import LinearOperator
 from r938_exact_material_two_jets_on_a_smooth_folded_stadium_with_codirected_polar_disks import FoldedStadium
 from r938_complete_two_tilted_round_disks_with_free_spatial_splines_and_one_rotational_metric import Carrier,Grid,Objective,radial_basis,ball_pairs,plain,info,norm,dot
 from r938_solve_the_new_complete_tilted_round_carrier_and_its_actual_fixed_metric_reads import save_state
-from r938_continue_the_saved_tilted_carrier_outside_the_proved_lenses_with_refreshed_normal_balls import diverse_pairs
+
+
+def diverse_pairs(X,N,r,minimum):
+    """Retain inactive close-to-contact pairs too, so the first real change has tube constraints."""
+    rows=[];far=[];maximum=[-1e30,-1e30];worst=[None,None];diam=0.
+    for start in range(0,len(X),96):
+        d=X[None]-X[start:start+96,None];d2=dot(d,d);nd=np.einsum('ik,ijk->ij',N[start:start+96],d)
+        diam=max(diam,float(np.sqrt(d2.max())))
+        far.extend([[start+i,int(d2[i].argmax())] for i in range(len(d2))])
+        for j,sg in enumerate((1.,-1.)):
+            raw=np.where(d2>1e-12,2*r*sg*nd-d2,-1e30)
+            ij=np.unravel_index(raw.argmax(),raw.shape)
+            if raw[ij]>maximum[j]:maximum[j]=float(raw[ij]);worst[j]=[start+int(ij[0]),int(ij[1])]
+            ratio=np.where(d2>minimum**2,raw/np.maximum(d2,1e-14),-1e30)
+            safe_raw=np.where(d2>minimum**2,raw,-1e30)
+            for i in range(len(d)):
+                for k in set([int(ratio[i].argmax()),int(safe_raw[i].argmax())]):
+                    if d2[i,k]>minimum**2:rows.append([start+i,k,sg])
+    return np.asarray(rows,dtype=float).reshape(-1,3),np.asarray(far,dtype=int).reshape(-1,2),dict(
+        diameter_lower=diam,maximum_signed_ball_defect=maximum,pairs=worst,retained_pairs=len(rows),
+        selection='Every source and sign: worst relative and actual defect, including initially inactive contacts')
 
 class FullModel(Carrier):
     def __init__(self,c):
