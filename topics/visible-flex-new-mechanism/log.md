@@ -81,3 +81,5 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 2026-12-04 11:49 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-direct-homogeneous-support-20261204.yml，因473259后处理失效，改同一齐次F直接生成全部XYZ/二导。复用16384原θ肩及真新芯；4个新正两矩密度，读完整凸性/g/κ/法球，原开领恢复另记未做；0旧PDE/旧4场/旧钟重复，数组只Actions工件。
 
 2026-12-04 11:56 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-direct-analytic-convex-support-20261204.yml。473286四正径矩场角向凸性全失败，改全原左/真整芯中心的解析logsumexp支持，全部XYZ与6导直接求，不插值/不夹缝。复用已存Gauss坐标，仅两新温度实场，读g/κ/接缝差/自身及mixed法球；0旧肩/旧4场/旧钟重复，数组只工件。
+
+2026-12-04 12:15 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-continuous-small-rim-support-20261204.yml；借cap连续两曲线support核，原16k肩/新真芯的C4有限圈直接活跃极值+紧支平滑max，并反解同一实际Z，消Gauss参数集中。独读2布局、真原6迹及mixed/自法球，径jet/连续活跃唯一性明确未付；0旧支持场/旧钟/PDE重做，数组只工件。
