@@ -21534,6 +21534,12 @@
       "provenance_file": "results/source_receipts/public_batch_143_inputs_4f20805d.json",
       "provenance_sha256": "95b0485707cf1a8dd64043b421565e175565fafd09c31890d3111c0bfbed958c",
       "provenance_bytes": 7161
+    },
+    "D150_own_actual_zero_face_and_original_phase_history_144": {
+      "request_sha256": "c49bcf7a294bac77ae2817ee534ce823073f4a27e527d1a009e30466e009de47",
+      "provenance_file": "results/source_receipts/public_batch_144_inputs_4f20805d.json",
+      "provenance_sha256": "b35183d7f71e6abe76dfba1e786a2ed3de847425ccf1566228250a35b323d7ee",
+      "provenance_bytes": 1542
     }
   }
 }
