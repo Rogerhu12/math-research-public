@@ -94,7 +94,7 @@ Its derivative jumps by one at zero, its periodic endpoint jets match, and
 \]
 On the unchanged circular arc, \(\Delta P''+\Delta P=0\). Even symmetry gives \(\Delta P'(0)=0\), so its circle-center displacement is at most \(\epsilon\). The whole-image two-support lower bound therefore loses at most \(4\epsilon\), including the rotation of that center.
 
-The negative radial estimates and root heights are unchanged; the certified horizontal root interval merely widens to
+The negative radial estimates and root heights are unchanged. For clarity, the initial support perturbation lowers the old polar-angle determinant by at most $(1+.184)\epsilon$, and lowers its height Jacobian by at most $1.32\epsilon$. The old positive floors $.55$ and $.23$ therefore still give strict injection; those two decimal floors themselves are not asserted unchanged. The certified horizontal root interval merely widens to
 \([1.036-\epsilon,1.250+\epsilon]\), and a root radius still exceeds \(1.151-\epsilon\). In the [R395](../results/R395-spherical-pole-positive-cap-with-complete-finite-budget.md) enclosing-sphere comparison, widening the root interval decreases the root-distance lower bound by at most \(\epsilon\). The pole-height increase from decreasing the largest guaranteed root radius is at most \(\epsilon\), since
 \(2(1.151)^2<1.690^2\). Thus the entire focal sum decreases by at most \(2\epsilon=.00002\). Its previously proved excess over \(1.690\) exceeds \(.00024\), so the same \(D\le4.182\) follows whenever the new root is completely matched by the same positive metric. The meridian clock, selected regular pole, cofactor bound and length of that positive metric are unchanged, because the radial data \(a_*,a_s\) are unchanged.
 
