@@ -34,7 +34,8 @@ def work_layouts(field,cfg):
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_bytes())
-    shoulder,old,released,core,selected,framefolder,transportfolder,out=map(Path,sys.argv[2:10]);out.mkdir(exist_ok=True)
+    shoulder,old,released,core,selected,framefolder,transportfolder,periodicfolder,out=map(Path,sys.argv[2:11]);out.mkdir(exist_ok=True)
+    inputs={'transport':transportfolder,'periodic':periodicfolder}
     started=time.perf_counter_ns();doc=dict(status='entered',new_frames=[],new_mix_steps=[],
         old_PDE=0,old_FFT=0,old_pose_search=0,old_normal_moment_fit=0,old_Green_integral=0,
         old_LP=0,old_amplitudes=0,new_metric_choices=0)
@@ -45,7 +46,7 @@ def main():
     try:
         verify(selected/cfg['selected_state']['name'],cfg['selected_state'])
         verify(framefolder/cfg['frame_definition']['name'],cfg['frame_definition'])
-        for case in cfg['ritz_frames']:verify(transportfolder/case['object']['name'],case['object'])
+        for case in cfg['ritz_frames']:verify(inputs[case['folder']]/case['object']['name'],case['object'])
         original,metadata=restore_seed(cfg,shoulder,old,released,core,doc)
         state=arrays(selected/cfg['selected_state']['name'])
         g=FixedReciprocalClock(metadata['new_metric_windows'][cfg['take_profile']],state,cfg)
@@ -66,7 +67,7 @@ def main():
             row=dict(index=number,label=case['label'],source=case['object'],pole=case['pole'],levels=[],actual_amplitudes=[])
             doc['new_frames'].append(row);save()
             loader={'branch':BranchTransport,'periodic':Shear}[case['kind']]
-            frame=loader.load(framefolder/cfg['frame_definition']['name'],transportfolder/case['object']['name'])
+            frame=loader.load(framefolder/cfg['frame_definition']['name'],inputs[case['folder']]/case['object']['name'])
             if not (np.array_equal(frame.g.qcontrol,g.qcontrol) and np.array_equal(frame.g.jcontrol,g.jcontrol)
                     and np.array_equal(frame.g.co,g.co)):
                 raise ValueError('The frame and complete spatial parent have different targets')
