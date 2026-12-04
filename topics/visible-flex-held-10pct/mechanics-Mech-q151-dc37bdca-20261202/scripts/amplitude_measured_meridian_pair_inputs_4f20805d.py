@@ -117,7 +117,7 @@ def broad_fields(a,p,tmp):
                 g['x_sha256']==st['sample_witness']['x_sha256'] and f['x_sha256']==oldstate['sample_witness']['x_sha256']
                 and g['npz_sha256']==members[g['member']]['sha256'] and f['npz_sha256']==oldmembers[f['member']]['sha256'] and
                 st['contract']==new['contract'] and oldstate['contract']==old['contract'] and
-                new['control']==old['row'] and new['h_mm']==old['h_mm']==.1 and
+                new['control']==old['row'] and new['h_mm']==old['h_mm']==p['thickness_mm'][name] and
                 old['source_stationary_both'] and item['source_stationarity'] and
                 all(new['complete_and_retained_stationarity'].values()),'Incorrect pair or unqualified field '+name)
         gather[name]=(oldstate,st,old,new)
@@ -136,7 +136,7 @@ def broad_fields(a,p,tmp):
             xs.append(x)
         first,t=prior.original.local.mer.embed(model,xs[0],new['control']['degree'])
         require(radial.digest(first)==wide_source['parents'][name]['x'],'Wrong zero embedding')
-        records[name]=dict(xs=(first,xs[1]),h=.1,row=new['control'],levels=('L3','wide_shoulders'),
+        records[name]=dict(xs=(first,xs[1]),h=new['h_mm'],row=new['control'],levels=('L3','wide_shoulders'),
             source=[os['field']['x_sha256'],ts['field']['x_sha256']],embedded=radial.digest(first),
             even=(old['L3_G5'],new['source_G5_128']),combined=(new['original_L3_G5_256'],new['source_G5_256']))
     even=rules[1]; half=wide.orbits.angles.half.half_rule(even)

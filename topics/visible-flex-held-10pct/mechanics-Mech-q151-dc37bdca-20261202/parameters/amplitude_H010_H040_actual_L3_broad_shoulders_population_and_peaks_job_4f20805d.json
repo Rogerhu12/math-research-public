@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H010-full-zero-H040-full-L3-wide-shoulder-material-redistribution",
+      "script": "amplitude_measured_meridian_pair_distributions_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_H040_actual_L3_broad_shoulders_population_and_peaks_4f20805d.json",
+        "--plan-sha",
+        "591765dd6f2a386da1c9319f1ec3d2060f741ec0bac0f7ed626a26664420f6b5",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}
