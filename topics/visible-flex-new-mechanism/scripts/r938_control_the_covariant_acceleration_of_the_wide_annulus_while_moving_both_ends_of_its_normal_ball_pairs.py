@@ -32,7 +32,7 @@ def restrictions(s):
             for i,j in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
 
 
-def directed_controls(s,dc):
+def directed_controls(s,dc,center=None):
     # Bounds on both complete signed control increments in physical a and y=sin(phi)^2.
     q=lambda v:Fraction.from_float(float(v))
     t=[q(v)*q(s.L) for v in s.rad.t];u=list(map(q,s.ang.t))
@@ -40,9 +40,14 @@ def directed_controls(s,dc):
         n=net.shape[axis];rates=[degree/(knots[i+degree+1]-knots[i+1]) for i in range(n-1)]
         return np.diff(net,axis=axis)*np.array(rates,dtype=object).reshape((-1,1) if axis==0 else (1,-1))
     extrema=[]
-    for z in dc.reshape(2,*s.shape):
+    nets=dc.reshape(2,*s.shape)
+    for index,z in enumerate(nets):
         net=np.full((s.shape[0]+6,s.shape[1]),Fraction(0),dtype=object)
-        net[3:-3]=np.array([q(v) for v in z.ravel()],dtype=object).reshape(z.shape)
+        values=[q(v) for v in z.ravel()]
+        if center is not None:
+            origin=center.reshape(2,*s.shape)[index]
+            values=[v-q(w) for v,w in zip(values,origin.ravel(),strict=True)]
+        net[3:-3]=np.array(values,dtype=object).reshape(z.shape)
         da=deriv(net,t,3,0);du=deriv(net,u,3,1)
         terms=[net,da,du,deriv(da,t[1:-1],2,0),deriv(da,u,3,1),deriv(du,u[1:-1],2,1)]
         extrema.append([str(max(map(abs,a.ravel()))) for a in terms])
@@ -67,6 +72,18 @@ def frames(Y,J):
     cov=np.stack([hess[0],hess[1],hess[1],hess[2]],axis=-2).reshape(n,*T.shape[:-1],2,2,3)
     norm_h=np.einsum('...ki,n...ijc,...lj->n...klc',C,cov,C,optimize=True)
     return N,dN,[dP,norm_t[...,0,:],norm_t[...,1,:],norm_h[...,0,0,:],norm_h[...,0,1,:],norm_h[...,1,1,:]]
+
+
+def realized_trust(layout,before,after,limits):
+    Y=layout.s.fields(layout.x,layout.u,before,True)[0]
+    Z=layout.s.fields(layout.x,layout.u,after,True)[0]
+    _,_,d=frames(Y,(Z-Y)[None])
+    norms=[]
+    for column,maximal in zip(d,limits,strict=True):
+        v=np.linalg.norm(column[0],axis=-1);i,j=np.unravel_index(np.argmax(v),v.shape)
+        norms.append(dict(maximum=float(v[i,j]),limit=float(maximal),ratio=float(v[i,j]/maximal),
+                          site=[float(layout.x[i]),float(layout.u[j])]))
+    return norms
 
 
 def contacts(work,Y,J,N,dN,op):
@@ -168,7 +185,7 @@ def step(work,c,op,stage):
     report=dict(working_sites=work.n,full_geometric_rows=len(b),full_absolute_trust_rows=len(tl),keys=list(keys),initial=old.tolist(),
         contacts=loc,history=hist,orbit_and_covariant_limits=limit,spline_derivative_limits=op['spline_derivative_trust'][stage])
     if best is None:return None,report
-    d=best[1];limits=list(map(Fraction.from_float,map(float,op['spline_derivative_trust'][stage])))
+    d=best[1]*(1-2e-12);limits=list(map(Fraction.from_float,map(float,op['spline_derivative_trust'][stage])))
     for attempt in range(3):
         bounds=directed_controls(s,d)
         excess=max(Fraction(v)/t for side in bounds for v,t in zip(side,limits,strict=True))
