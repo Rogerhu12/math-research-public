@@ -931,3 +931,18 @@ cmp results/runs/47250893159/extension-1-contact-H040-soft-out270-K24-M8-to-M12-
 node scripts/receive_positive_fixed_path_suffix_4f20805d.mjs . parameters/receive_H150_h020_five_actual_i13_i23_4f20805d.json /tmp/q151-71-h020.json
 cmp /tmp/q151-71-h020.json results/H150_h020_five_actual_i13_i23_received_4f20805d.json
 ```
+
+### 11.85 第七十二批的软指M16与0.005 mm谷鞍（4f20805d）
+
+[三项冻结请求](parameters/extension_jobs_4f20805d_batch72.json)。0.4 mm软指去270°从#73取得K24/M12完整场、两指行程和1811维谱。同控制增576个壳自由度，目标2387维。附读在同一外表面测两条正交弦的下凹与两组材料环二次拟合，分别给出自然形与持住形的差，并核到两球的间隙。[原场与指垫参数](parameters/contact_H040_soft_270_M12_M16_on_signed_fine_pads_4f20805d.json)。
+
+90°、原64环、h=.005 mm的两项都沿原位形读材料场。K81/M5仅选真实鞍，保留已存256角峰值，补奇256及南北q=0和原环四条迹。K65/M7两实场各复用G5的556块原梯度、弯梯度和能量；重读2940维天然矩阵，经三个向量作用校对后只积奇128。合成256角的梯度检验固定截面和径向一阶条件。完整谱取原G3/128、G5/128各2932维固定截面。[K81单鞍](parameters/fold_a90_original64_K81_h005_actual_saddle_material_peaks_512_4f20805d.json) · [K65双场](parameters/fold_K65_M7_measured_a90_h005_material_angles_4f20805d.json)。
+
+从工程根执行以下两组命令，可复现本批两个薄壁回件：
+
+```sh
+node scripts/receive_fixed_wall_pair_material_angle_4f20805d.mjs . parameters/receive_a90_original64_K81_h005_source_angles_4f20805d.json /tmp/q151-72-K81.json
+cmp /tmp/q151-72-K81.json results/fold_a90_actual_K81_M5_common_h005_angular_received_4f20805d.json
+node scripts/receive_M7_common_wall_escape_4f20805d.mjs . parameters/receive_M7_h005_K65_common_wall_4f20805d.json /tmp/q151-72-M7.json
+cmp /tmp/q151-72-M7.json results/fold_a90_actual_K65_M7_common_h005_received_4f20805d.json
+```

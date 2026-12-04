@@ -130,6 +130,8 @@ RECEIPTS = (
      ('batch70_out80_measured_pressure_region_field', 'batch70_explicit_material_F5_first_equilibrium', 'batch70_original48_measured_fold45_M7', 'batch70_h010_five_positive_suffixes_and_zero', 'batch70_registered_requests')),
     ('extension_progress77_two_thin_paths_and_paired_loaded_fields_4f20805d.json', 'b9aee1a15d4a2014ae42ce024479c274e9438b102579d98dfb5260eab729e673',
      ('batch71_H040_soft_K24_M12_measured', 'batch71_H080_fixed_sync_K16_same310', 'batch71_H020_five_measured_positive_suffixes', 'batch71_H010_H020_unread_G5_angles', 'batch71_registered_requests')),
+    ('extension_progress78_shared_wall_angular_space_and_soft_hand_4f20805d.json', 'dea59dee19206b657e38d33887c19881d8b0e98658dc652838dcd1839303d41e',
+     ('batch72_H040_M16_same_fine_pad', 'batch72_K81_M5_h005_source_orbit', 'batch72_K65_M7_h005_angular_space', 'batch72_K65_M7_h005_source_orbit', 'batch72_registered_requests')),
 )
 
 

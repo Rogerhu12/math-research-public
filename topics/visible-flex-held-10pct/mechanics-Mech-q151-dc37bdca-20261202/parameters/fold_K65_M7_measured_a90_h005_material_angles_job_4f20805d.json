@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "escape-a90-original64-K65-M7-h005-actual-pair-odd128",
+      "script": "fold_measured_M7_wall_material_angles_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_K65_M7_measured_a90_h005_material_angles_4f20805d.json",
+        "--request-sha",
+        "7f96ccc748371993a4c36458b6d8e666eff6d767aea79c0f7f925fa2655ff20f",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}
