@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1895：真正 whole 上全部高关系的准确起始位**：[R1895](results/R1895-original-high-relations-on-actual-whole-inputs-exact-depth.md)：原 J_h 在实际整 whole 上经任一原行提升所取值的理想恰 p^(2+⌈d/3⌉)W；以同一个 LT 关系乘原惰性 Frobenius 迹及显式整 whole 达到。d≥5 的第三位全自动零，最早第五位；不能把商类 W₂ 的第三位差当作合法输入矛盾。
+
 - **R1894：原深分歧完整总行消去高位周期**：[R1894](results/R1894-original-deep-period-elimination-and-three-complete-coordinates.md)：在 d≥5 的真实浅三次分支，以原 H 的唯一近根 μ²=M 代 A，误差乘 U₋ 已在 p²O；完整原 N+δD 等价于三个明确坐标。选根由原第一周期符号确定，全部 GH、正 p 返回和同一 δ 均保留；未证明三式必不合。
 
 - **R1893：整支实际商域上 lawful good 与两个全局测试的边界**：[R1893](results/R1893-integral-lawful-good-twists-abstract-Selmer-multiplicities-and-height-gate.md)：整 j 的原 E 在 K 及全部扩域/二扭根数均正；明确局部交换像和 Q 上无条件 p 奇偶性。深层抽象 Selmer 偶重数已由首层、配对及非规范分裂决定；非整分母迫 h_F/p→∞，使同源高度估计渐近自动满足，未给绝对 p 界。
