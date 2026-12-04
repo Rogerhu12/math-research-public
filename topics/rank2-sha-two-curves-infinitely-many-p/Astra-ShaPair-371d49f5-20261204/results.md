@@ -93,3 +93,6 @@ R28的[反对角完整旧level迹](results/R28-supplement-the-antidiagonal-trace
 
 
 R28的[wide有序双单步补篇](results/R28-supplement-two-ordered-norm-Q-vectors-for-the-antidiagonal-wide-coefficient.md)：保两真实端点，把norm(NQ²)的原wide和精确拆成固定有限环上的两norm-Q向量有序乘积，减真实回退Kummer和。显式B₃最大序的norm-Euclidean证明给w=12，计数无p损失；全部0阶由固定theta/Frobenius及两轴校正读出，j共轭确定一次项的对称部分。未把正阶向量或反对称相关当固定Frobenius，也未证明原第四项非零。
+
+
+R28的[中间因子与精确窄项抵消](results/R28-supplement-the-middle-factorization-and-exact-narrow-cancellation.md)：把旧norm-N因子置于两norm-Q因子之间，所有所需Fourier指标共用同一S_Q表。回退的四点Kummer和严格等于实际narrow核；旧a(Q⁻²)平移、Gaussian标记及Q^(k−2)齐次因子完整抵消，whole仅余真实有序二次读数。先固定p、精度、正权与有限旧投影坐标，后取Q大，避免越过无界U_p指标。未证明该二次读数非零。

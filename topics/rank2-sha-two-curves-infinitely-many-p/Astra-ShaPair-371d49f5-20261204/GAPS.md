@@ -173,3 +173,8 @@ The transposed R12 extension gives a test on the *same* unique crystalline lift 
 [双单步补篇](results/R28-supplement-two-ordered-norm-Q-vectors-for-the-antidiagonal-wide-coefficient.md)保持完整旧有限测试，把同一个norm(NQ²)和写成式(2)的两个norm-Q向量及回退。首末角色在反转末步后同向，乘法次序不可交换；N和精度模L先固定，Q才变化。显式B₃序给12个单位，真primitive数为12Q(Q+1)。式(3)给每个a,g的完整0阶，来自固定权2coset theta与有限Gaussian两轴校正；式(4)的j作用给对称一次项=ind_Q(−3)乘0阶。仍未知的是实际正阶反对称数据及两端相关；有限值域并未给固定有限域上的全正阶Frobenius模型。
 
 open.md同步改明：R16强支只有无条件I²，I³及两低阶点全局p可除需要原行usual坏；完整权归一和反对角全Q-new的已付步骤不再列为待证。
+
+
+### R28：完整窄项已与宽回退抵消
+
+[中间因子补篇](results/R28-supplement-the-middle-factorization-and-exact-narrow-cancellation.md)证明原whole trace中的narrow正好是wide拆分后扣除的回退和。精确Kummer参数为ad/(bc)=-A/B，标记为ε(b/c)，没有遗漏旧a(Q⁻²)移位或Q^(2−k)。把norm-N因子移到中间后，所有有限投影坐标均只用同一个S_Q(g)，因此不能靠改变n取得许多独立narrow核来消去wide。先固定p/h、单个足够接近中心的正权、所需有限Fourier坐标及分母损失，然后才选Q大；未将n<Q恒等式直接移过无限U_p极限。当前缺口是原S_Q⊗S_Q在实际两旧标记和dominant投影后的四次非零，仍未给通常群上界。
