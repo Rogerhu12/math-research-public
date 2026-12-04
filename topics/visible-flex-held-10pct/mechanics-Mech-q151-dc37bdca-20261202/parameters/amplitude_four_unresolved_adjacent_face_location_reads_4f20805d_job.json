@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H010-full-both-zero-inner-D060-full-outer-measured-pointwise-locations",
+      "script": "amplitude_four_outstanding_face_peak_locations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_four_unresolved_adjacent_face_location_reads_4f20805d.json",
+        "--plan-sha",
+        "38bbebc86d0aa608ee9aa3dad08aab89dd3abf74b06504a31f8aa44de60d4d20",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}

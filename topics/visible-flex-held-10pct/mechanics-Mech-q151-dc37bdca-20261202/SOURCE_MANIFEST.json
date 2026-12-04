@@ -21498,6 +21498,12 @@
       "provenance_file": "results/source_receipts/public_batch_136_inputs_4f20805d.json",
       "provenance_sha256": "352489cc4e827abb0ad91d9ae0a422fc14f5236afba49769b26071ff6348ed4a",
       "provenance_bytes": 2949
+    },
+    "real_middle_amplitudes_remaining_peaks_and_measured_hand_newton_138": {
+      "request_sha256": "e7e8d0d21338fbde9d9953938457ca0eaa483ab9c0d1d92c7b4c5f42d0317611",
+      "provenance_file": "results/source_receipts/public_batch_138_inputs_4f20805d.json",
+      "provenance_sha256": "edbcafc9e8f859d63604014973f33fd734eb3924f18c8a9449048425aa69ff84",
+      "provenance_bytes": 10813
     }
   }
 }

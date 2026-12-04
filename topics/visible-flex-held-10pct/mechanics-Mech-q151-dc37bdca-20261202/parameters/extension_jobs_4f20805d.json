@@ -1,10 +1,54 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 137: continue the actual H010 35-degree iteration 65 with its signed current G3 force and complete inverse approximation; the accepted 0–30-degree history is reused. No other job is repeated.",
+  "purpose": "Extension 138: continue two real unresolved held equilibria with their current tangents; measure omitted material directions at 25 actual half-amplitude fields; isolate four remaining face-peak discrepancies and two uncomputed shoulder fields. Receive completed actual H010 and H020 field and history results without recomputation.",
   "jobs": [
     {
-      "name": "H010-actual-35deg-iteration65-cached-G3-inverse-continue",
-      "script": "amplitude_actual_history_from_archived_force_4f20805d.py",
+      "name": "contact-H040-fixed-sync-return105-actual-632-current-G5-Newton",
+      "script": "contact_two_sync_budget_measured_Newton_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_sync_return105_actual_639_G5_Newton_4f20805d.json",
+        "--plan-sha256",
+        "51d95cccc401ccceb48096fc56d4872450692f91deafd8c1f89b20647350f832",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "7000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H060-soft-sync-return90-actual-634-current-G5-Newton",
+      "script": "contact_two_sync_budget_measured_Newton_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_soft_sync_return90_actual_639_G5_Newton_4f20805d.json",
+        "--plan-sha256",
+        "89d3cad85c27d04c5dcb7b63817f5999065bfbd1ff5a27fa8902b5ebe648c955",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "7000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "D150-own-actual-i12-fixed-amplitude-joint-material-work",
+      "script": "amplitude_fixed_half_material_screen_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,15 +57,67 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_actual_30deg_saved_force_history_4f20805d.json",
+        "parameters/amplitude_D150_actual_i12_joint_material_screen_4f20805d.json",
         "--plan-sha",
-        "7c31157c73b9ff0eef853aadd9a77b4e618bedd3e2fb3069bca2b8afbdd7fbb7",
+        "4dc7742dce69dee062df78706282260bc598c5ecac0c9bc61573c26f2301f16f",
         "--minutes",
-        "270",
+        "267"
+      ]
+    },
+    {
+      "name": "H010-full-both-zero-inner-D060-full-outer-measured-pointwise-locations",
+      "script": "amplitude_four_outstanding_face_peak_locations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_four_unresolved_adjacent_face_location_reads_4f20805d.json",
+        "--plan-sha",
+        "38bbebc86d0aa608ee9aa3dad08aab89dd3abf74b06504a31f8aa44de60d4d20",
+        "--minutes",
+        "260"
+      ]
+    },
+    {
+      "name": "H020-zero-H080-full-4107-actual-shoulders-separate-native-caches",
+      "script": "amplitude_two_shoulder_fields_scoped_preconditioners_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_zero_H080_full_scoped_shoulder_recovery_4f20805d.json",
+        "--plan-sha",
+        "5ceb8c9e00ea856fbd4606d60263c2de7c986f9571f43a33fdeef705f7e4d717",
+        "--minutes",
+        "267",
         "--max-steps",
-        "65",
-        "--resume",
-        "47387579401/1/H010-actual-30deg-iteration65-signed-G3-force-continue/15878755947/dca6b8bf2dfa440b6268ae8d0b3bc47bd899f0b802edb527a4f83e4f9f1138cd"
+        "75"
+      ]
+    },
+    {
+      "name": "H150-own-actual-i12-fixed-amplitude-joint-material-work",
+      "script": "amplitude_fixed_half_material_screen_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_actual_i12_joint_material_screen_4f20805d.json",
+        "--plan-sha",
+        "d5a84bdc1cef0264d0661b17497d9cd0d0b9fb08ff32a085b0fbaa408b2723ae",
+        "--minutes",
+        "267"
       ]
     }
   ]

@@ -1,0 +1,62 @@
+{
+  "families": [
+    {
+      "size": "H150",
+      "producer": {
+        "producer": "47398789644/1/H010-two-actual-4239-inner-shoulder-fields-4371/15878565961/1d8dbbd35b3d656e2685c6c79d85b8b556d1033bd2a753ddca3e1e7e2412c51e",
+        "manifest_sha256": "93c9bf1fddd88a0ec3b900918e48c9bf193074a3a4d6adf16d6efa7230b84ef0",
+        "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+        "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e"
+      },
+      "physical_plan": [
+        "parameters/amplitude_H010_measured_inner_faces_local_peak_relaxation_4f20805d.json",
+        "8cdb33fdf0c45671122ed3656423413fd90016c84a1fe271d28b18c98815ea48"
+      ],
+      "selected": {
+        "H150_h010-a90-i00": [
+          "exterior",
+          "interior"
+        ],
+        "H150_h010-zero90": [
+          "interior"
+        ]
+      },
+      "point_sha256": {
+        "H150_h010-a90-i00": "b61fae4fb6aaf37e4940f585eda384ac974e1cd99b2ec924c6cf6dcead2d4e6b",
+        "H150_h010-zero90": "387f9abb14fff5c690e9aa2395e96944077417c1d301fdad1ea87ab8c22b400b"
+      }
+    },
+    {
+      "size": "D150",
+      "producer": {
+        "producer": "47398789644/1/D150-actual-3711-exterior-shoulders-3843/15873724493/9df594c3c7d7f501eb4b4e09d695b73f1d14497b26db23b516e1f6682297d991",
+        "manifest_sha256": "fb9f1ff03dd1748e75f94e33c2583c2063753e9eed8b8544f3fcadad84c1e8ab",
+        "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+        "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e"
+      },
+      "physical_plan": [
+        "parameters/amplitude_D150_measured_exterior_shoulder_local_peak_relaxation_4f20805d.json",
+        "46e69dcc067453f5561dbf67cf883e796654018750edbb40ab3701d1c6004f92"
+      ],
+      "selected": {
+        "D150_h060-a90-i00": [
+          "exterior"
+        ]
+      },
+      "point_sha256": {
+        "D150_h060-a90-i00": "472816dfa5ea6e8fe46fc9b32ade52d5e3a7b1d8b953a55086e5b5a0e069e937"
+      }
+    }
+  ],
+  "operators": {
+    "scripts/amplitude_four_outstanding_face_peak_locations_4f20805d.py": "8c9257c2642537a8c97e0a4e1edc2a7b092143a1716f86b439dc62cd0a9e828a",
+    "scripts/amplitude_measured_local_peak_sources_4f20805d.py": "a3375aac500942c128bc41733197066f2cf6f4fc6ccadd5e2d56c58eb1d36653",
+    "scripts/amplitude_remaining_wide_selected_surface_locations_4f20805d.py": "62e1302c4197185095f685aaf2ff70c2a4cc71431b08f0ec84003244137e1e9f",
+    "scripts/amplitude_H010_two_inner_face_material_locations_4f20805d.py": "feac33caf7339540832ab3eda20af904638bb966dcb9f3a2223fab7f0e883ebb",
+    "scripts/amplitude_measured_local_peak_basis_4f20805d.py": "4e64239bf2fc0ee8743ce113e0045fed9cbdd07f3f939f5e0bcefecd1062d73f",
+    "scripts/amplitude_G5_meridian_profiles_4f20805d.py": "b7a2f118b59829bc71383bd44aae3e601e9af58300aa53602016e44ee4bd7cc3",
+    "scripts/amplitude_measured_meridian_pair_inputs_4f20805d.py": "a55a57eaab4877b65e1b46863675292b06b9e7372cdf225d57223b6132b1ef38",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070"
+  }
+}

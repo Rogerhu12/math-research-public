@@ -22,13 +22,20 @@ def receive(base, spec):
     args = manifest['job']['args']
     plan = load(base,args[args.index('--plan')+1],spec['plan_sha256'])
     check(str(manifest['run_id'])==str(spec['run_id']) and manifest['case']==spec['case'] and
-          manifest['source_sha']==spec['source_sha'] and manifest['solver_step']=='success' and
+          manifest['source_sha']==spec['source_sha'] and manifest['solver_step']==spec.get('expected_solver_step','success') and
           manifest['script_sha256']==spec['entry_sha256'] and args[args.index('--plan-sha')+1]==spec['plan_sha256'],
           'Different numerical producer or execution scope')
     members = manifest['outputs']
     def read(n):
         return load(folder/'output',n,members[n]['sha256'])
     summary,source,metric = (read(n) for n in ('summary.json','source.json','physical_metric.json'))
+    if spec.get('expected_solver_step', 'success') != 'success':
+        failure = load(folder/'output', 'incomplete.json', spec['incomplete_sha256'])
+        check(manifest['solver_step'] == 'failure' and members['incomplete.json']['sha256'] == spec['incomplete_sha256']
+              and failure == {'exception': 'ValueError', 'reason': 'Changed native preconditioner checkpoint', 'status': 'failure'}
+              and sorted(summary['final']) == sorted(spec['assessed_fields'])
+              and set(summary['G3_states']) == set(spec['assessed_fields']),
+              'Different failure stage or completed field set')
     check(summary['contract']==source['contract'] and source['fixed_phase_dictionary']=='original F15'
           and metric['parent_metric_producer']==plan['metric_owner'] and
           metric['extended']['exact_old_matrix_sha256']==plan['components_sha256'] and metric['extended']['source_blocks']==328,
@@ -84,4 +91,8 @@ if __name__=='__main__':
     parser.add_argument('--out',type=Path,required=True)
     a=parser.parse_args()
     p=json.loads((a.base/a.registration).read_bytes())
-    a.out.write_text(json.dumps(receive(a.base,p),ensure_ascii=False,indent=2)+'\n')
+    if 'producers' in p:
+        result = {'producers': [receive(a.base, item) for item in p['producers']]}
+    else:
+        result = receive(a.base, p)
+    a.out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')

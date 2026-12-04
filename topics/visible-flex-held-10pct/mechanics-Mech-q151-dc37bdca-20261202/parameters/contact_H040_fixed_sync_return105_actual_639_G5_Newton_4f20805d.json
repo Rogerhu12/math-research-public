@@ -1,0 +1,56 @@
+{
+  "target": "h040-fixed-sync-123",
+  "anchor": {
+    "run": "47350839421",
+    "case": "contact-H040-fixed-sync-return105-checked-frame-G5-continuation",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H040-fixed-sync-return105-checked-frame-G5-continuation/run.json",
+    "receipt_sha256": "8dae7739877e17a2da8da8accbd8585e5d8b573e9024452f83e38e60ae480bfe",
+    "producer_solver_step": "failure",
+    "producer_sha256": "57349588d133c6d14d00d41472693b310bdb74d8feb2f1152b9980f97635bdd9",
+    "producer_plan_sha256": "d6788caee6c4b5cb18638efd049485ac07e263b978582224662d054671d932a7",
+    "artifact_id": 15876157979,
+    "zip_bytes": 86661260,
+    "zip_sha256": "efcbae79801ad337a95f936610519902c61c47cbc0c4cc94ddbf76db4906d3a2",
+    "pointer": "fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/progress.json",
+    "members": {
+      "failure_small.json": "1cd4c39c9703afc57b033f8b1880fe208c250fbbb7a5fb727965c97006a89383",
+      "single_force_progress.json": "8c709e4b886914c6247862fba46053b7d2e1b081fd14df3fb41791f0dd33e182",
+      "captured_native/capture.json": "4bbe9f62ad586d54019d4ac240495746164cddcc0c1d0bcebc7a30b26e59b58c",
+      "frame_identity_audit.json": "c184ff7dafd605f0e6d0513d90f7117903bc8204d2fc12be0e1d64c510d7b6b3",
+      "frames.json": "5741bb349050fb2c886bb79960cd8a0179da38cf222f83ac13ee8510bdce44b0",
+      "fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/progress.json": "6ee5a04fb3e6ff047c49560ca097e580539d912ece76b57ab19e622db61bd1bb",
+      "fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/states/a723e03209acc2c8aeb8a64aaacf853050d239802ce67d0b751aeaae7a83044e.npz": "a723e03209acc2c8aeb8a64aaacf853050d239802ce67d0b751aeaae7a83044e",
+      "fields/h040-fixed-sync-123/current_49cc921e67955a2b6cedf1e330f783d65e23076d6de4957e30fa61943b5f7777/saved_g5_d62de2a48b42645da032f611c493488e43879a338724fc321042d7140d55c412.npz": "2a2d1ce34a28b4284f36551bb101e741373cd2021322181d04399aa69231c167"
+    },
+    "shell_gradient_sha256": "d844a1b428296d4e87b90f2ea0d9f126852751b919107a5029155cabded78780"
+  },
+  "original_cycle": {
+    "run": "47094511658",
+    "case": "contact-h040-fixed-sync-L2-actual90-resume",
+    "source_sha": "319f0453993b4b1b15a5e3800e167d5c93f48230",
+    "receipt_path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+    "receipt_sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f",
+    "artifact_id": 15726823904,
+    "zip_sha256": "6cd1e97ca8205f1bc652634491757389c9ff83d725efc241eee709f74e794c34",
+    "zip_bytes": 1416413
+  },
+  "implementations": {
+    "contact_sync_budget_captured_state_4f20805d.py": "fc320e529ae7715dbbab1071d8250dd8f4d1365a90eab964b360cbab76251e0b",
+    "contact_two_sync_budget_measured_Newton_4f20805d.py": "6638d69352f4754997d454262906d53317c5a6ef455312647a89ef284e47306a",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_soft_same_field_finger_probes_4f20805d.py": "36defd5a9721d56285f399dd615fb21f6c47a356d3646d52857bba1f1ab287d8"
+  },
+  "scope": "Resume only this return-branch force candidate from its own captured native chart, saved G5 shell gradient and two measured travels. Use the previous field only as the displacement-lineage anchor. Every trial evaluates its true energy and residual. A reused deformation matrix supplies search directions only. The final spectrum is measured at the actual stationary point."
+}

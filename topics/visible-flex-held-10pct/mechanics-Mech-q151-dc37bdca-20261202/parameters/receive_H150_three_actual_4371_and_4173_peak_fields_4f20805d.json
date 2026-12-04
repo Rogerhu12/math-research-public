@@ -1,0 +1,35 @@
+{
+  "producers": [
+    {
+      "directory": "results/runs/47398789644/extension-1-H010-two-actual-4239-inner-shoulder-fields-4371",
+      "run_id": 47398789644,
+      "job_id": 145271382094,
+      "case": "H010-two-actual-4239-inner-shoulder-fields-4371",
+      "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+      "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+      "plan_sha256": "8cdb33fdf0c45671122ed3656423413fd90016c84a1fe271d28b18c98815ea48",
+      "manifest_sha256": "93c9bf1fddd88a0ec3b900918e48c9bf193074a3a4d6adf16d6efa7230b84ef0",
+      "artifact_id": 15878565961,
+      "zip_bytes": 166193232,
+      "zip_sha256": "1d8dbbd35b3d656e2685c6c79d85b8b556d1033bd2a753ddca3e1e7e2412c51e"
+    },
+    {
+      "directory": "results/runs/47398789644/extension-1-H020-H080-three-actual-3711-equator-and-shoulders-4173",
+      "run_id": 47398789644,
+      "job_id": 145271382333,
+      "case": "H020-H080-three-actual-3711-equator-and-shoulders-4173",
+      "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+      "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+      "plan_sha256": "9a84afd1192840e2a7f891cc754d6789f092fd6eae6b3fc11541ee6d50b8b440",
+      "manifest_sha256": "7cd64dacb664dd164a78a7c4a0f4fd48d039d76af98859cb64189a0c688b9727",
+      "artifact_id": 15874079751,
+      "zip_bytes": 198434632,
+      "zip_sha256": "205fbe0ff2e171b109a0eca654ab81b763c2c0a714b88a0a845452d6926d1513",
+      "expected_solver_step": "failure",
+      "assessed_fields": [
+        "H150_h020-a90-i00"
+      ],
+      "incomplete_sha256": "76ef2e7cee69c8834fafc3d6f8a75bbffa7bc8a261189a33911568ac83672c1d"
+    }
+  ]
+}

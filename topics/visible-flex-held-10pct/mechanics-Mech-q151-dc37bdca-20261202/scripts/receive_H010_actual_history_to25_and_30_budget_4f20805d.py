@@ -34,6 +34,7 @@ def receive(base, plan_path, manifest_path, archive_path, out):
     require((h, last, status, stem) in (
         (.2, 7, 'correcting', 'H020_actual_history_to35_and_40_budget_4f20805d'),
         (.1, 5, 'G3_iteration_budget', 'H010_actual_history_to25_and_30_budget_4f20805d'),
+        (.1, 6, 'G3_iteration_budget', 'H010_actual_history_to30_and_35_budget_4f20805d'),
         (.4, 8, 'G3_line_search_stalled', 'H040_actual_history_to40_and_45_boundary_stop_4f20805d'),
         (.8, 8, 'G3_line_search_stalled', 'H080_actual_history_to40_and_45_boundary_stop_4f20805d')),
         'Unexpected material or scope of the loading prefix')
@@ -124,6 +125,37 @@ def receive(base, plan_path, manifest_path, archive_path, out):
                 comparisons.append(dict(index=index,degree=5*index,accepted=index<len(rows),quantity=quantity,
                                     coarse=coarse,fine=fine,absolute_difference=c['absolute_difference'],
                                     relative_to_abs_fine=relative,passes_fine_2pct=c['passes_fine_2pct']))
+        if 'numeric_cache' in reg:
+            cache_reg = reg['numeric_cache']
+            folder = str(Path(summary['stop']['document']).parent)
+            receipt = document(folder+'/corrector_resume_cache.json', cache_reg['receipt_sha256'])
+            owner = receipt['owner']
+            record = receipt['array']
+            cache_file = folder + '/' + record['name']
+            require(receipt['iteration'] == field['iteration'] == reg['iteration'] and
+                    owner['physical_state_sha256'] == field['x_sha256'] == reg['x_sha256'] and
+                    owner['actual_previous_parent'] == previous and owner['node_contract'] == progress['contract'] and
+                    owner['source_layout'] == progress['G3_numeric_layout'] and owner['coefficient_count'] == 3009 and
+                    owner['reduced_dimension'] == 3002 and receipt['has_BFGS_inverse'] and
+                    record['gradient_sha256'] == forces['G3'] and record['sha256'] == cache_reg['npz_sha256'],
+                    'Different saved iteration, gradient, inverse frame or predecessor')
+            cache_bytes = member(cache_file, cache_reg['npz_sha256'])
+            hashes = manifest['outputs'][cache_file]['npy_raw_payload_sha256']
+            shapes = {'gradient.npy': (3009,), 'inverse.npy': (3002, 3002)}
+            with ZipFile(io.BytesIO(cache_bytes)) as data:
+                for name, shape in shapes.items():
+                    with data.open(name) as payload:
+                        version = np.lib.format.read_magic(payload)
+                        require(version == (1, 0), 'Unexpected numeric payload version')
+                        actual_shape, fortran, dtype = np.lib.format.read_array_header_1_0(payload)
+                        require(actual_shape == shape and not fortran and dtype == np.dtype('float64'),
+                                'Unexpected saved numeric coordinate array')
+                        measured = hashlib.file_digest(payload, 'sha256').hexdigest()
+                        require(measured == hashes[name] == record[name.split('.')[0]+'_sha256'],
+                                'Different saved numeric payload')
+            fields[-1]['measured_iteration_cache'] = dict(owner=owner, array=record,
+                numeric_filter='Exact field and source for the gradient; the saved inverse also requires the same reduced basis.',
+                used_as_deformed_stability_spectrum=False)
         if not next_point_published:
             index = last + 1
             require(summary['stop'] == {'status': 'point_in_progress', 'index': index}
