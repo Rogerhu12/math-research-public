@@ -1,6 +1,6 @@
 # 在两张真实闭图上沿径向改变空间形状
 
-先前极点保角解已在两张实际球面上完成，两坐标均放开后，等势圈采样的最大相对因子差仍约 .01109、.01216。此次用同一批冻结源和真极盘，实际改为 X_new=(1+f(t,u))X。f 取三次样条及 cos(2ku)，北端至真极盘时 f 和两阶导数为零，中央反射腰 f_t=0。四个对径材料标的 f 恒为零；另有允许腰部其余角点移动的自由行。原世界源上的滚盘、四个腰点和两镜对称可从公式直接复核。
+先前极点保角解已在两张实际球面上完成，两坐标均放开后，等势圈采样的最大相对因子差仍约 .01109、.01216。此次用同一批冻结源和真极盘，实际改为 X_new=(1+f(t,u))X。f 取三次样条及 cos(2ku)，北端至真极盘时 f 和两阶导数为零，中央反射腰 f_t=0。首阶段四个对径材料标的 f 恒为零，另有允许腰部其余角点移动的自由行；下述自由腰续行才放开这些端值。原世界源上的滚盘、四个腰点和两镜对称可从公式直接复核。
 
 每次设计步对完整世界度量求极点归一的调和 ξ，并以帽 DtN 延拓到整个极盘。对每个实际空间系数解同一椭圆刚度矩阵的线性化方程，再扣除真实等 ξ 标签漂移。只去掉每条圈的径向均值。几何约束对实际位置、世界两jet、支撑及两个主曲率求导，四组向量有限差分与独立重解完整调和的两档差分均在首步检验。真实线搜索每个步长都重建全图、重新解 ξ、检查采样曲率与材料，最高层另以细坐标网独立求解。
 
@@ -33,3 +33,13 @@ The next design26 step will use actual close-point normal-chord inequalities. Th
 继续只从上述原实物读取。径样条在 .33 以前现有各段插入中点，使用 BSpline.insert_knot 保持母曲面及六jet，角阶升至十一。两条有符号主曲率及半径分别从全域密格和全部真实径结点找局部峰，再对每峰做五次包括相邻两侧的自适应细样，把峰旁的实际位置/曲率导数加入QP。若入口已有κD超限，凸步对超限行用真实负右端修复，有限步按重新搜索的细峰选择。此自适应有限最险值仍不是连续包围。
 
 完整 whole-radial.jsonl 18103B，SHA256 28eff46cb02cbaa826cd56d7d649be1e6f388b24c6c7a7427b4f604e29adaaea。首同图真结点重解后 M30/3 共轭逆度量误差 .0001235181，M36/4 .0000851765；末图 M36/4 为 .00008017091。六jet零延拓最大1.42e−14、900行实际法弦方向核5.00794e−7、整面调和形变核1.16e−7。末Dsample 2.565573801620165，材料下界 .5184047047149818；这些采样量没有升级为连续证书。
+
+## Actual extrema-constrained return and moving waist radii
+
+Root read run47233290736/job144705685635 at commit1e662f60bdc97d6ebe531e8083e22b78e4a207b6. Artifact15788110867 ZIP17422B SHA256 02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659; shape4.json5955B 2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b; whole-radial.jsonl23008B f637f29561376524d210243db23b8497c84e25dd7feaa71adfd783019da09d63. Tracked topic tree9bf418de2c31b4d3447ce7f0db0cae8d9db7cad8 had199974156B.
+
+The true knot insertion and angular zero extension preserve all six world jets within3.47e−14. Actual signed-chord derivative error is7.31e−9; complete harmonic/shape directional checks are2.745e−6/5.000e−7 at two steps, and radius/support/principal checks≤1.056e−7. Dense adaptive search initially raises κD from the previous sampled10.04115 to10.0554116218. Accepted actual step fractions .125/.125/.35/.35 reduce it through10.04358/10.03327/10.01252 to9.99939232556.
+
+Final M38/factor4 gives angular conformal peak .005441820275944091 and independent conjugate inverse-metric error .00023952385438421084. Dsample2.5662888974885223, four-cardinal material lower.5184047047149818, ratio.20200559072765126, W/Dsample.08416625870487983. Adaptive κ peaks include(.02857142857,.51159843953) and the opposite signed branch(.62857142857,.37326162146). The28,179,647 measured near pairs have minimumΦ/chord² .0026476069009022662 and finite normal-chord radius upper bound .10026546353317259Dsample. Neither this nor the sampled curvature is a continuous reach certificate.
+
+Continue only the actual2228 field, retaining its20 internal radial knots and eleven angular orders. Two newly free waist-end rows allow the true cardinal radii to move. For a positive radial graph each point radius and each signed cardinal radius difference is affine in the coefficients. Add a diameter budget D* as a QP variable: all included point/adaptive-peak radii satisfy2R≤D*, the actual cardinal difference satisfiesδ≥.200001D*, and both signed curvature inequalities include their κ δD* term. NormalizedΦ has D* derivative−(1−Φ/chord²)/D*. The pair search anticipates the bounded allowed budget increase; an independent joint shape/D* finite difference checks the formula. D* is a finite-design budget, not a certified upper bound for the continuous whole diameter. Every accepted world is independently remeasured, with adaptive extrema and all finite near pairs. Five actual steps are followed by M42/factor5 audit. This removes the former fixed-cardinal and per-step .0003D restrictions without declaring exact isometry or tube control.

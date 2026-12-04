@@ -18,8 +18,8 @@ dot=lambda a,b:np.sum(a*b,axis=0)
 
 
 class Graph:
-    def __init__(self,raw,modes,z=None,inner=None):
-        self.base=raw;self.modes=modes
+    def __init__(self,raw,modes,z=None,inner=None,free_cardinal=False):
+        self.base=raw;self.modes=modes;self.free_cardinal=free_cardinal
         for key in ('k','j','l','p','rho','endcap','lift'):
             if hasattr(raw,key):setattr(self,key,getattr(raw,key))
         ds=np.array([.018,.035,.055,.083,.12,.17,.24,.33,.44,.57,.72,.86])
@@ -30,7 +30,7 @@ class Graph:
         self.conformal_breaks=ds
         # Free meridian functions vanish with one derivative at the waist and two at the cap.
         self.na=nr-5
-        self.dim=self.na*(modes+1)+max(0,modes-1)
+        self.dim=self.na*(modes+1)+max(0,modes-1)+2*int(free_cardinal)
         self.z=np.zeros(self.dim) if z is None else np.array(z)
         if self.z.shape!=(self.dim,):raise ValueError("radial graph coefficient shape mismatch")
     def design(self,t,u,a,b):
@@ -41,7 +41,15 @@ class Graph:
         if self.modes>=2:
             edge=(rad[:,0]+rad[:,1])[:,None,None]*(ang[:,:-2]-ang[:,2:])[None,:,:]
             mat=np.concatenate((mat,edge),axis=2)
+        if self.free_cardinal:
+            extra=(rad[:,0]+rad[:,1])[:,None,None]*ang[None,:,:2]
+            mat=np.concatenate((mat,extra),axis=2)
         return mat
+    def material_pair(self):
+        u=np.array([0.,np.pi/2]);t=np.array([0.])
+        raw=np.linalg.norm(self.base.at(t,u)[:,0],axis=0);basis=self.design(t,u,0,0)[0]
+        val=raw*(1+basis@self.z);grad=raw[:,None]*basis
+        return float(abs(val[0]-val[1])),np.sign(val[0]-val[1])*(grad[0]-grad[1])
     def world_jets(self,t,u):
         base=[self.base.at(t,u,*s) for s in SLOTS]
         if not np.any(self.z):return base
@@ -241,6 +249,7 @@ def main():
     a=argparse.ArgumentParser(description=__doc__);a.add_argument('source');a.add_argument('out')
     a.add_argument('--source-sha',required=True);a.add_argument('--modes',type=int,default=6)
     a.add_argument('--harmonics',type=int,default=20);a.add_argument('--factor',type=int,default=2)
+    a.add_argument('--free-cardinal',action='store_true',help='free actual waist radii with an explicit material and diameter inequality')
     a.add_argument('--refine-shape-knots',action='store_true',help='insert physical meridian cells and constrain continuous curvature maxima')
     a.add_argument('--federer',action='store_true',help='use actual signed close chords and the peak oscillation')
     a.add_argument('--resume',help="previous radial-graph coefficient file for this same frozen source")
@@ -254,28 +263,32 @@ def main():
     if args.refine_shape_knots:
         edges=np.r_[0.,inner[inner<=.33]]
         inner=np.unique(np.r_[inner,.5*(edges[:-1]+edges[1:])])
-    make=lambda z:Graph(original,args.modes,z,inner)
+    loose=args.free_cardinal or bool(prior and prior.get('free_cardinal',False))
+    make=lambda z:Graph(original,args.modes,z,inner,loose)
     warm=None
     if args.resume:
         stored=prior
         if stored['source_sha256']!=args.source_sha or stored['modes']>args.modes:
             raise ValueError("wrong resumed radial graph")
-        old=Graph(original,stored['modes'],stored['coefficients'],stored['meridian_internal_knots'])
+        old=Graph(original,stored['modes'],stored['coefficients'],stored['meridian_internal_knots'],stored.get('free_cardinal',False))
         new=make(None);warm=new.z.copy()
         i=old.na*(old.modes+1);j=new.na*(new.modes+1)
         c=np.zeros((len(old.sp.t)-4,new.modes+1));c[2:-3,:old.modes+1]=old.z[:i].reshape(old.na,old.modes+1)
-        edge=old.z[i:];c[:2,:len(edge)]+=edge;c[:2,2:2+len(edge)]-=edge
+        edgecount=max(0,old.modes-1);edge=old.z[i:i+edgecount]
+        c[:2,:len(edge)]+=edge;c[:2,2:2+len(edge)]-=edge
+        if old.free_cardinal:c[:2,:2]+=old.z[-2:]
         spl=BSpline(old.sp.t,c,3)
         for knot in np.setdiff1d(new.conformal_breaks,old.conformal_breaks):spl=spl.insert_knot(knot)
         warm[:j]=spl.c[2:-3].ravel()
         warm[j:j+len(edge)]=edge
+        if old.free_cardinal:warm[-2:]=old.z[-2:]
         check=make(warm);tt=np.linspace(0,1,21);uu=np.linspace(.016,1.55,23)
         delta=[float(abs(old.at(tt,uu,*sl)-check.at(tt,uu,*sl)).max()) for sl in SLOTS]
         if max(delta)>1e-10:raise ArithmeticError("refined angular graph changed the saved state")
         print(json.dumps(dict(stage='true_graph_warm_refinement',old_modes=old.modes,new_modes=args.modes,six_jet_max=delta)),flush=True)
     def true_geometry(obj):
         geo=geom_rows(obj,True)
-        if args.refine_shape_knots:
+        if args.refine_shape_knots or obj.free_cardinal:
             from bbc97128_radial_extrema import refine_extrema
             geo.update(refine_extrema(obj,geo))
         return geo
@@ -292,7 +305,7 @@ def main():
         p,lev,r,J=residual(g,args.harmonics,args.factor,True)
         met=summary(r);score=lambda m,h:m["conformal_peak"]+.35*m["angular_RMS"]+.025*max(0,h["kD"]-10)+1.2*max(0,.1-h["support_over_D"])
         if args.federer:
-            curve_weight=.15 if args.refine_shape_knots else .025
+            curve_weight=.15 if args.refine_shape_knots or g.free_cardinal else .025
             score=lambda m,h:m['conformal_peak']+.25*m['angular_RMS']+curve_weight*max(0.,h['kD']-10.)+.02*max(0.,-h['phi_normalized_min'])
         print(json.dumps(dict(stage="actual_source",iteration=it,**met,**geo)),flush=True)
         if it==0:
@@ -309,13 +322,18 @@ def main():
                 dfd=(plus[j][0]-minus[j][0])/(2*ep);analytic=phys[j][1]@d
                 mask=abs(phys[2][0]-phys[3][0])>1e-4 if j>=2 else np.ones(len(dfd),dtype=bool)
                 physical.append(float(np.linalg.norm((dfd-analytic)[mask])/max(1.,np.linalg.norm(dfd[mask]))))
+            if g.free_cardinal:
+                gap,dgap=g.material_pair();gp=make(z+ep*d).material_pair()[0];gm=make(z-ep*d).material_pair()[0]
+                pair_error=abs((gp-gm)/(2*ep)-dgap@d)
+                print(json.dumps(dict(stage="true_material_cardinal_variation",gap=gap,derivative_error=pair_error)),flush=True)
+                if pair_error>1.e-7:raise ArithmeticError("true waist chord derivative mismatch")
             print(json.dumps(dict(stage="whole_shape_and_harmonic_direction",relative=checks,
                                   radius_support_principal_relative=physical)),flush=True)
             if max(physical)>1.e-4:raise ArithmeticError("radial graph geometry derivative mismatch")
             if min(checks)>1.e-4:raise ArithmeticError("whole moving-level derivative mismatch")
-        if args.refine_shape_knots and args.federer:
+        if (args.refine_shape_knots or g.free_cardinal) and args.federer:
             from bbc97128_radial_extrema import active_rows
-            direction,pred=constrained(g,r,J,args.trust,geo,lambda obj:active_rows(obj,geo,geom_rows),restore=True)
+            direction,pred=constrained(g,r,J,args.trust,geo,lambda obj:active_rows(obj,geo,geom_rows),restore=True,variable_d=g.free_cardinal)
         else:direction,pred=constrained(g,r,J,args.trust,geo,geom_rows) if args.federer else world_step(g,r,J,args.trust,geo)
         print(json.dumps(dict(stage="qp",**pred)),flush=True)
         if direction is None or np.max(abs(direction))>1.002*args.trust:break
@@ -327,7 +345,7 @@ def main():
             trials.append(dict(alpha=alpha,**m,**h))
             v=score(m,h)
             required=m['conformal_peak']<met['conformal_peak']
-            if args.refine_shape_knots:
+            if args.refine_shape_knots or g.free_cardinal:
                 if geo['kD']>10.:required=h['kD']<geo['kD']-1e-4 and m['conformal_peak']<met['conformal_peak']*1.06
                 else:required=required and h['kD']<=10.
             if h['delta_over_D']>=.2 and required and v<best-1.e-7:
@@ -336,9 +354,9 @@ def main():
         if choice is None:break
         _,z,g,geo=choice
         payload=dict(reader='Graph',source_sha256=args.source_sha,modes=args.modes,
-                     coefficients=z.tolist(),meridian_internal_knots=g.sp.t[4:-4].tolist())
+                     coefficients=z.tolist(),meridian_internal_knots=g.sp.t[4:-4].tolist(),free_cardinal=g.free_cardinal)
         (out/('shape%d.json'%(it+1))).write_text(json.dumps(payload,sort_keys=True)+'\n')
-    for M,h in ((args.harmonics,args.factor),(max(36 if args.federer else 30,args.harmonics+6),max(4 if args.federer else 3,args.factor))):
+    for M,h in ((args.harmonics,args.factor),(max(36 if args.federer else 30,args.harmonics+6),max(5 if g.free_cardinal else (4 if args.federer else 3),args.factor))):
         p=Polar(g,M,h);p.solve()
         last=true_geometry(g)
         if args.federer:last.update(screen(g,last["D_sample"],True))
