@@ -37,6 +37,17 @@ $$
 
 [R10](results/R10-compatible-frobenius-and-all-s-unit-elimination.md) 对固定研究 $p$ 及深度 $j$，在兼容的正密度 Gaussian 射线中可同时消去固定数域的全部 $S$-单位的 $p^j$ 次幂剩余类，并可用固定 $S$-类数清去理想类。留下随 $Q$ 改变的质因子及其在本身 $Q$ 的完整幂剩余配对。R31 接通常群时须有首个模 $p$ 的非零读数，不能只用高深度的非零。
 
+[R12](results/R12-exact-moving-prime-denominators-on-original-auxiliary-rays.md) 从三平方球面取一个固定整方向。其正有理提升 $U_Q^{\rm dir}$ 在 $\mathbf F_Q^\times/\{\pm1\}$ 给出完整 $\mathcal B_Q$。对每个充分大分裂研究 $p$，固定原射线上有 $\gg_p X^2/(\log X)^4$ 对 $(Q,P)$，其中 $Q\asymp X,\ 130X<P<140X$ 且 $v_P(U_Q^{\rm dir})=-2$。这些数的有理 Kummer 类能独立于任意固定有限 $S$-单位群。此有理提升与 R7 范数的特征零高度只能分开读取。
+
+[R14](results/R14-diagonal-power-residues-of-exact-moving-denominators.md) 在同一对 $(Q,P)$ 真正取 $P\bmod Q$ 的 $p$ 次幂剩余类。存在只依赖旧数据的 $\eta>0$；逐行任意排除最多 $\eta p$ 个类后，仍有上述数量下界，$X$ 的起始范围可依赖 $p$。故有任意大的合格 $Q$，各有一批确切分母素数代表超过 $\eta p$ 个类。对于每个充分大分裂 $p$，确已有整个离散对数中的真实非零加项。要推原 $219$ 行通常主部有限，须这些项连同全部其余质因子的带符号加权和在某个同一 $Q$ 非零。
+
+[R13](results/R13-fixed-sifted-family-and-bounded-original-order-moments.md) 取一套事先固定的筛出辅助族，计数 $\gg X/(\log X)^{3/2}$，其 $Q-1=C_QM_Q$，$C_Q$ 有界，$M_Q$ 平方自由且仅含普通研究素数。若 $219$ 成功的普通 $p$ 仅有限，则 $H_0$ 可取这些素数的固定乘积；除去固定例外后，写 $Q=a_Q^2+b_Q^2$、$b_Q$ 偶，有
+$
+ \operatorname{ord}_{\mathbf F_Q^\times}(\mathcal B_Q)
+ \mid C_QH_0\gcd(M_Q,|b_Q|).
+$
+右端的变化因子对 $0<\alpha<1$ 有有界的平均 $\alpha$ 阶矩，故原完整乘积的平均对数阶无界已足以证明 $219$ 一条曲线在无穷多个普通研究素数上成功。这个有界性定理使用一个固定族，不依赖未知成功素数集。尚无真实阶下界；R12、R14 的分母与幂剩余分布在各自的原射线族上成立。
+
 ## 其他已经比较到原通常群的对象
 
 - #55 R3、R5–7、R12–13 在同一真实属域给整半属类 $U_q$。$U_q$ 的好奇阶素因子并集无限足够；某个原类已有种子后，固定 $p$ 的交替律把许多辅助 $q$ 的测试联系起来。多个 $q$ 不能按相互独立的试验计算。伴随点的约化阶给原类阶的上界，不能提供它的非零下界。
@@ -52,6 +63,8 @@ $$
 本会分段读完 #16 的 95 条与 #55 的 59 条评论，并核六份旧 HANDOFF 及 83a984dc 的 log。另自私库取回 19 个 BSD 会话的当前 HANDOFF 并检查最新目标与结果范围。484698d4 的 R457、834295e7 的 R128、95751727 的 R238 和 d05e1c1f 的 R517 分别保留原余项、原本原性、三读数非同时零或原高阶类非消失条件；其曲线或投影也与本题有别。私库 MT 首项课题的当前陈述预设整个 $\Sha$ 有限。MT 弱消失可直接利用的较强输入是前述 R88。
 
 [#84 R3](https://github.com/Rogerhu12/math-research-public/commit/1d2aa2b0d2324696435e88ba30b736c9bfba6865) 的普通素数最优性结合该会 [R4](../Astra-ShaPair-93e06dda-20261205/results/R4-simultaneous-original-witnesses-at-different-study-primes.md)，可把任意给定有限组普通研究素数的最优全深首项和惰研究素数的单位测试同步在一个 $q$ 上，并避开给定有限集。普通成功素数集无限，当且仅当单个原 $C_q$ 的阶所含不同普通素因子数可以任意大。这个无界性仍待证明。该会 R1 的带相位插值与绝对平方读数的精度损失继续适用。
+
+[#84 R7](../Astra-ShaPair-93e06dda-20261205/results/R7-distribution-of-original-unit-classes-on-all-inert-auxiliaries.md) 取消了单位测试中辅助 $q$ 的旧处额外分裂要求。在全部好 $q=3\bmod4,\ q=1\bmod p$ 中，真实 $C_q$ 至少一符号为 $p$ 单位的精确相对密度为 $1-p^{-k_p}$，$k_p$ 是两条原曲线中整个 $p$ 主部为零的曲线数。可固定正深度，且任意有限组 $p$ 的事件独立。尚无对 $k_p>0$ 素数数目的横向下界。
 
 [#85 R1](https://github.com/Rogerhu12/math-research-public/commit/2a0b9d734cb497b14f23ae074b830bf90840c052) 把每个符号的原平方自由商的素支撑并集识别为固定例外外该曲线通常主部为零的研究素数集。其 [R2](../Astra-ShaPair-053b0974-20261205/results/R2-original-squarefree-fitting.md) 与 [R3](../Astra-ShaPair-053b0974-20261205/results/R3-supersingular-ground-fitting.md) 分别在普通及惰研究素数给出多辅助完整 Fitting 包含。原二次项在 $\mathbf Z/p^j$ 中有阶 $p^e>1$ 即给通常主部有限，且 $v_p(\#\Sha[p^\infty])\le j-e$。#85 在 #84 的评论还核对了固定 $p$ 的最小取值条件与本会避 $S$ 完整进程相容。
 
