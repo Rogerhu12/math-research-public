@@ -1,0 +1,26 @@
+name: Visible exact R385 cylinder geometry reduction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/results/R385-cylinder-geometry.py'
+      - '.github/workflows/visible-exact-r385-cylinder-20261204.yml'
+permissions:
+  contents: read
+jobs:
+  exact-static-target:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-exact-nearby/results/R385-cylinder-geometry.py
+          sparse-checkout-cone-mode: false
+      - name: Verify the finite triangle offset and all conditional marked ratios
+        shell: bash
+        run: |
+          python3 topics/visible-flex-exact-nearby/results/R385-cylinder-geometry.py > /tmp/r385-cylinder.txt
+          cat /tmp/r385-cylinder.txt
+          sha256sum /tmp/r385-cylinder.txt

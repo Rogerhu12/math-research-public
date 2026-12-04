@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新2026-12-04 00:26 UTC（台北2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新2026-12-04 00:34 UTC（台北2026-12-04）。
 **未达完成标准，持续研究。** 同一连通闭材料面、固定度量、C²连续的精确C²嵌入族；闭握区H有内部且全时逐点固定，diam H≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改材料位移不取消本题标准。
 
 ## 同步与接续
 
-- 实际部分克隆并pull完成；根与本题 README 已读提交：`b7086cbf7813271fc27e4bc19b355b412ca32bfc`（实际pull并核差异；2026-12-04 00:26 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
+- 实际部分克隆并pull完成；根与本题 README 已读提交：`0e8f83ebf0956e56dd875b01ea382634bfbb3ef4`（实际pull并核差异；2026-12-04 00:34 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
 - 私库2026-12-04 00:19 UTC实际pull至`3d4ca5c9f60400000fef616593096b4c5109e017`，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍进行中（本会话/2026-12-04），原认领a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。令牌只在临时CLI进程，不入文件。
 - 历次环境中断与完整恢复见[00:11时H](https://github.com/Rogerhu12/math-research-public/blob/edacb07344f1aa476b7d321c8b889089acdb00bc/topics/visible-flex-exact-nearby/HANDOFF.md)。00:09起exec502后/tmp清空；恢复后再次partial clone/pull，公共库仍/tmp/astra-529dca28-live、cone results+workflows及sparse-index，独立源稿保scratch。R381回执和R383证明中断时已由允许的小文本接口直接存远端；现恢复终端推送。
 - 三代理均gpt-6.2-astra/ultra：full_operator做实际d*到0/全局非线性零；existence_route做有限闭面与全物理接缝；global_route专做全局存在/替换对象/标准缺口，不分局部工。详见[GAPS](GAPS.md)。工具中断后检查代理并恢复。
@@ -17,9 +17,7 @@
 原flat17 candidate ac1d5b98fbe77294c363e0a766c4322e8dd8c2024ef839d548f930c70330a413；repair440866a368f68b472bc904c90fbe9862f2ff13e9f884ffced6a4819c04866a47；Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。α=6890507429876859/9007199254740992，ν₀=−2572625729470897/72057594037927936，η₀=−7789843107295549/4611686018427387904。实际δ*≠0，不准用中心0代替。
 
 - R338原低96头逆<1.547638，M<.143895，mean<.523466，原坐标+free<.504864是子和。R341稀疏补逆<1.038，保留实频<2^773；有限Schur及完整逆范数仍未付。
-- R347同一R276真正帽已到全负腰；R349真紧支metric下降，未付有限C²成本的收敛；R352正角解析宽非有效。R353独立height固定时完整真右帽Cauchy图；R354–356真全体有限观测与精确phase控制。R357全源/mean的真正两端Jacobi与回负；R358同原phase和有限值固定的strict有限部连续半线。
-- R359–360完整真Airy/4⁄3强余项与左右全物理匹配Fredholm；R361同一actual member、共同非线性period图上的真实有限metric列消移动余核，不将不同base的raw mean当冗余。
-- R366真正源自由内体图、全部own-flow J/mean与整个负腰、固定短领圈全角阶smooth tame、精确folded Ω及共轭；R369在该全smooth图付实际有限jet Airy、同β窗口graph域、HS低operator连续。原r单位b=β，ds=a_phys γdr，γ不是1/a_phys。
+- R347–369已付真帽到全负、有限metric下降方向、真实两端/全源图、完整Fredholm与同点余核、全smooth own-flow/mean/J与finite-jet Airy tame；R352角解析宽非有效。完整逐项参数与单位见[R384时H](https://github.com/Rogerhu12/math-research-public/blob/079d15a7237be914db0d7389b2570bfccd6d1781/topics/visible-flex-exact-nearby/HANDOFF.md)，禁止退回重做。下降有限C²总成本仍缺；原ds=a_phys γdr，γ≠1/a_phys。
 - **R370完整selected非线性局部section已证**：两腰、精确phase、两物理seam、全部独立有限行和真实远Lip selector均在同图。全open tame边框逆/有限核预补已付；跨块用frozen-current Jacobi top，own-flow还原允许有限grade loss。实际输出中心仍d*。当前分析缺口是**0在此实际像中的覆盖或受控全程继续**，随后才消费同解几何。
 - R376原Ω15本已Δ5/golden tail；真足够负β可选所有signed频/四Maslov统一gap。Actions run47218106975/#1成功，参数1/16/256，输出SHA256 ad1be3d55d38a09f6e7b79cbe0fbb8d38d0e37feb9de0205b36866a5b31c028f。示例M实际可达性未证；diagonal界不代完整逆或非线性覆盖。
 
@@ -52,7 +50,9 @@
 
 - **R383**真闭三角reference（d4/3,n6j2）与唯一恒弧有限腰：正常角ρ=1+λf，λ=.22/α=.53给H>.6197、held>.1568，条件D≤3.09；全部物理两极/全模已付，真p脚在正根前结束；整数CI run47235399794/#1成功（hash在正文）。完整负体、全正帽匹配及reach未付。三foot数值不当全函数；当前换λ≈.16、自由腰/径向metric的真全模控制继续。
 
-- **R384**每个原R347真帽保整帽附真实有限负领圈及C²停肩，在原物理moving角使u_sin4精确0，全部周期保；两端分子margin>.022，原压缩系数有pin/hash及整数checker。有限解析cube保essential图。其余整odd函数和同解几何未付，非新闭解。
+- **R384**每个原R347真帽保整帽附真实有限负领圈及C²停肩，在原物理moving角使u_sin4精确0，全部周期保；两端分子margin>.022，原压缩系数及全部Fraction界已在run47236329246/#1成功（完整hash见正文）。有限解析cube保essential图。其余整odd函数和同解几何未付，非新闭解。
+
+- **R385**零K平腰插直柱保持全部真实接缝和原reach，diam≤B+h且H≥h。对同λ=.15/e≤.05三角静态闭体，若B≤3.10、r≥.1165及明示全局germ条件，h=.780/α=.995加四微标即可过本题全部要求；当前真正缺这一个静态目标，而非族的生成。也可优化λ/H/h。
 
 ## 正在继续
 

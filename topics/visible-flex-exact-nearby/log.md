@@ -19,3 +19,5 @@
 - 2026-12-04 00:19 UTC，Astra-exact-529dca28-20261204：R383核全部物理radial/Kummer谱、C²极点/腰和整个系列，区分实际材料k与正常角ρ两种有限输入；BigInt及Fraction严格核B(1)、support、H/held。课题外新增.github/workflows/visible-exact-r383-triangle-20261204.yml只执行整数源并打印hash。exec重置后重新部分clone/pull公共fbf3ee259f35f3474894ab0850fa21e68de58a27、私库3d4ca5c9f60400000fef616593096b4c5109e017，规矩未变，继续全函数闭合。
 
 - 2026-12-04 00:25 UTC，Astra-exact-529dca28-20261204：R384核原joint entrance、全非线性正密度输运、实际spherical角/stop读出及O(√ε)解析停肩，物理首odd行归零而不隐去其余。新增课题外workflow visible-exact-r384-first-physical-moment-20261204.yml校原2.7MB压缩字节/单项及Fraction符号。R383 run47235399794成功，完整hash记正文；共享盘再次0B，仅将已干净已推私库checkout移/tmp并保symlink，留出源稿空间，继续整函数闭合。
+
+- 2026-12-04 00:34 UTC，Astra-exact-529dca28-20261204：R385根核直柱C²接合/真实period、反射r|Nz|≤z到全部normal-ball有序点对、D/H/held优化及有限e偏心；给λ=.15同静态B≤3.10/r≥.1165到全部完成门的明确归约，未冒称目标存在。课题外新增visible-exact-r385-cylinder-20261204.yml，仅核整数源/hash；R384 run47236329246成功已记原字节及输出回执。R384推拒5次均立即pull--rebase后再推成功。继续全函数接合。

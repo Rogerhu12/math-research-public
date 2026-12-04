@@ -89,3 +89,5 @@
 - [R383. 真闭三角oscillator与两种有限单圆握腰](results/R383-a-closed-triangular-reference-and-genuine-finite-circular-waists.md)：径向d=4/3给完整物理n6j2、C²腰/两平极与全模级数；唯一恒弧的真实脚在正根前结束。实际材料k=.72至1.56和正常角ρ=1+λf两有限局部带分别给H/held严格界，λ=.22可条件D≤3.09。整数cube/Taylor源已核，不给完整有限闭面或reach。
 
 - [R384. 原真帽的首条物理腰行有限强度精确归零](results/R384-an-actual-finite-strength-zero-of-the-first-physical-waist-row.md)：每个R347真实零shift帽，保整帽附真实有限负带和C²停肩，原spherical moving角的u_sin4由两端严格>.022异号而真为零；真实位置/标架周期全保。固定解析方向的有限cube保R282 essential图，无选择假设。其余完整odd row、嵌入和几何预算仍待。
+
+- [R385. 零曲率腰插直柱精确保reach并降低幅度门](results/R385-straight-cylinder-insertion-preserves-reach-and-reduces-the-finite-amplitude-target.md)：反射点先付r|Nz|≤|z|，全部有序帽/柱点对转移原正常管；D≤B+h，H可用全柱高。有限正常角λ=.15/e≤.05若同一静态闭体B≤3.10、reach≥.1165及明示germ条件，插h=.780、α=.995与四微标即过全部题标准；该静态目标仍未构造。
