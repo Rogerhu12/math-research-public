@@ -4,37 +4,42 @@
 
 ## 同步和保存
 
-真pull/rebase已读 b4287697cda99baec1ffdf566d3f21f3c321cf27；两README无差异。
+真pull/rebase已读 ad9f116131bd0c7ee4d8d714f374a4963c11861e；两README无差异。
 
-真pull/rebase已读 c3de60a0567082a8bd859e43f55fc3139f74d9fd；两README无差异。
+真pull/rebase已读 c7ea265692dde9987ff36f44c264c80a3033a086；两README无差异。
 
-真pull/rebase已读 9856a5fca434575c9017a0d76332b951c0e22e26；两README无差异。
+真pull/rebase已读 7bfe424bbe58f8cb9e4892d2e34975b7a6ede23f；两README无差异。
 
-真pull/rebase已读 5284f73aea7d202be71cafa3d7ad77e81f89a258；两README无差异。
+根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
 
-真pull/rebase已读 d1e5fbc8c40edaacf2a1f53e51bbc4838eb89e11；两README无差异。
-
-本次两轮重建后真pull读入 e775545a3a5541761cb216f10709a87d9409618e、5b49abbce16c39712c0894efd35b06046b74f004，两README无差异；工作克隆现放scratch工作区以承受/tmp重置，CLI已恢复。
-
-此前NFF均已实际pull/rebase并核两README无差异，读入号：2764d86ed77b20fd0ab2061d8085252edaf61e98,38ec8da84ea411b5a0854384a469b7154f3635d6,0830f8ebaff9732519f913e3c5a182098577f382,6b5234e75815f170d0523b1c108d753750e95c9e,828530296f217d108802ec5f3d3af6f94b5abbf6,1341bfefc1def1cdc4270cc4d70c1b0b249b8516。
-
-06:21（台北）执行器恢复，重新partial clone并真pull --rebase读入 b5065646b63dc84e2bc3d41926a7573ac07d1481；根/topic README两blob无差异。22:18UTC REST曾限流403，已退避；不把API读作pull。
-
-本轮已读根/课题/定义README、原HANDOFF/log/open及当前分支notes。根/topic规则blob为 b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE本会话进行中。
-
-公共恢复partial clone后各次真实pull/rebase读入号如下，两README每次均无差异：
-2a0b9d734cb497b14f23ae074b830bf90840c052，
-1ca4b20a22dcfcc320a39b2e0f0306c2b78da6cf，
-2bd54d52f7f5a8f520e078731e31c283c33922c4，
-6959ff4492077e0c6235d4f23bda8d0e6a5390d5，
-d57bd1647e5634849c822c2269684003c181a083，
-4e4683b133a1d72c1b778012704fc3148dd5fedc，
-97bafee862b8d96bd77b17ee278ef4bfdb53e348，
-b9a0939d2f311f3147f9b5125a851acb6f289572，
+公共各次真实pull/rebase已读提交（两README逐次均无差异；每小时继续）：
+b4287697cda99baec1ffdf566d3f21f3c321cf27,
+c3de60a0567082a8bd859e43f55fc3139f74d9fd,
+9856a5fca434575c9017a0d76332b951c0e22e26,
+5284f73aea7d202be71cafa3d7ad77e81f89a258,
+d1e5fbc8c40edaacf2a1f53e51bbc4838eb89e11,
+e775545a3a5541761cb216f10709a87d9409618e,
+5b49abbce16c39712c0894efd35b06046b74f004,
+2764d86ed77b20fd0ab2061d8085252edaf61e98,
+38ec8da84ea411b5a0854384a469b7154f3635d6,
+0830f8ebaff9732519f913e3c5a182098577f382,
+6b5234e75815f170d0523b1c108d753750e95c9e,
+828530296f217d108802ec5f3d3af6f94b5abbf6,
+1341bfefc1def1cdc4270cc4d70c1b0b249b8516,
+b5065646b63dc84e2bc3d41926a7573ac07d1481,
+2a0b9d734cb497b14f23ae074b830bf90840c052,
+1ca4b20a22dcfcc320a39b2e0f0306c2b78da6cf,
+2bd54d52f7f5a8f520e078731e31c283c33922c4,
+6959ff4492077e0c6235d4f23bda8d0e6a5390d5,
+d57bd1647e5634849c822c2269684003c181a083,
+4e4683b133a1d72c1b778012704fc3148dd5fedc,
+97bafee862b8d96bd77b17ee278ef4bfdb53e348,
+b9a0939d2f311f3147f9b5125a851acb6f289572,
 85b7e2079be5987d269de2f4f314a186d612325e。
-此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI推送60deabd后执行器曾断连，临时按根8/17 API expected-head普通快进保存；06:21已重建并真pull，06:21恢复CLI、06:27又断连，正文均已保，临时回API普通快进；每小时同步规则不变。
 
-根15仅保源/参数/run/SHA、数据只工件；题<200000000B、H<10000B。历史JSON容量明细见log，独立源参、输入、失败、全部非JSON行及固址原文均保。GLOBAL持续复核。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
+API规则核 e36fd9b64d7a42940057fb559a2abb24b719952c 无差异，不算pull。NFF均实际pull --rebase后普通重推。执行器断连时按根8/17以expected-head普通快进保存，恢复即回CLI；当前工作克隆在scratch，已发布到8543d5c142。22:18UTC REST403已退避恢复。完整逐次断连/重建历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/8543d5c14278f9bfe2ba1e0272bab83144431be9/topics/visible-flex-larger-amplitude/HANDOFF.md)。
+
+根15仅保源/参数/run/SHA，数据只工件；题<200000000B、H<10000B。历史容量明细见log：本次仅run32/34的重复观察JSON指向b658固定全行，所有源参/输入/非替换行逐字保留，直接净17830B。GLOBAL持续复核。[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)保完整旧科学责任；这里只压重复导航。
 
 ## 当前可工作的完整曲面
 
