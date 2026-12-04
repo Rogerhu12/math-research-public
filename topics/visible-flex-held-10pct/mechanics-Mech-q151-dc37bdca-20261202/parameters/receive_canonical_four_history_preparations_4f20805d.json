@@ -1,0 +1,73 @@
+{
+  "accepted_H060_point_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+  "accepted_components_sha256": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1",
+  "accepted_references_sha256": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff",
+  "cases": [
+    {
+      "case": "H010-actual-canonical-F5-phase-history-step5",
+      "h_mm": 0.1,
+      "job": 144831387972,
+      "manifest": {
+        "bytes": 5522,
+        "path": "results/runs/47270394616/extension-1-H010-actual-canonical-F5-phase-history-step5/run.json",
+        "sha256": "b1091ef6649f059503a26e3cbd1a2a2bd2df71b5ac377ae4c79a4c664cab7c78"
+      },
+      "reason": "The material grid differs from the measured explicit frame",
+      "stop": {
+        "bytes": 128,
+        "path": "results/runs/47270394616/extension-1-H010-actual-canonical-F5-phase-history-step5/output/incomplete.json",
+        "sha256": "bd095db460c507b2450d2eebaebe193317b56903d6a47b1f1f9234df73ae5478"
+      }
+    },
+    {
+      "case": "H020-actual-canonical-F5-phase-history-step5",
+      "h_mm": 0.2,
+      "job": 144831387990,
+      "manifest": {
+        "bytes": 5681,
+        "path": "results/runs/47270394616/extension-1-H020-actual-canonical-F5-phase-history-step5/run.json",
+        "sha256": "f4af3269e3498bafdaeadd96135539716683f1a6cc2b9373d5f2cf19243bd7ee"
+      },
+      "reason": "'Field' object has no attribute 'h'",
+      "stop": {
+        "bytes": 109,
+        "path": "results/runs/47270394616/extension-1-H020-actual-canonical-F5-phase-history-step5/output/incomplete.json",
+        "sha256": "c597e229e4c25f0dec87f382ba0c49618b59d243c609e8d117dd84d419df910a"
+      }
+    },
+    {
+      "case": "H040-actual-canonical-F5-phase-history-step5",
+      "h_mm": 0.4,
+      "job": 144831388045,
+      "manifest": {
+        "bytes": 5522,
+        "path": "results/runs/47270394616/extension-1-H040-actual-canonical-F5-phase-history-step5/run.json",
+        "sha256": "42fa6d9a9a61c4d5cbad09a8f055a02ced6cb5f5a9d1137d1809dee9e2468fa4"
+      },
+      "reason": "The material grid differs from the measured explicit frame",
+      "stop": {
+        "bytes": 128,
+        "path": "results/runs/47270394616/extension-1-H040-actual-canonical-F5-phase-history-step5/output/incomplete.json",
+        "sha256": "bd095db460c507b2450d2eebaebe193317b56903d6a47b1f1f9234df73ae5478"
+      }
+    },
+    {
+      "case": "H080-actual-canonical-F5-phase-history-step5",
+      "h_mm": 0.8,
+      "job": 144831387963,
+      "manifest": {
+        "bytes": 5522,
+        "path": "results/runs/47270394616/extension-1-H080-actual-canonical-F5-phase-history-step5/run.json",
+        "sha256": "e53ced7a984581755e5c99a7199e7c32a2116023e3d4a45cd10792644a639707"
+      },
+      "reason": "The material grid differs from the measured explicit frame",
+      "stop": {
+        "bytes": 128,
+        "path": "results/runs/47270394616/extension-1-H080-actual-canonical-F5-phase-history-step5/output/incomplete.json",
+        "sha256": "bd095db460c507b2450d2eebaebe193317b56903d6a47b1f1f9234df73ae5478"
+      }
+    }
+  ],
+  "entry_sha256": "04ca5ad247f10eca7f396ae2a8977693273c9df7226dc460c79dc9e4fb28803f",
+  "source_commit": "10299d12c452c9e5233a92c7642a3bd5ac608cd3"
+}

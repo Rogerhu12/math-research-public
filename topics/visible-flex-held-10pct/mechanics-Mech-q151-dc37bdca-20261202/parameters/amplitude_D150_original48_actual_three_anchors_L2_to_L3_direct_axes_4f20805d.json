@@ -1,0 +1,93 @@
+{
+  "size": "D150",
+  "matrix_request": [
+    "parameters/amplitude_D150_L2_four_actual_fixed_full_4f20805d.json",
+    "6834fe6b6707dec118fbe837a7af09fdbdd9d1996c090d0bf9fed32de9595b60"
+  ],
+  "old_low_receipt": [
+    "parameters/amplitude_D150_original48_G3_direct_metric_axis_registration_4f20805d.json",
+    "e6e43750098d4c075cd4f2e160fb2053b9c2f1257aa1d7054038f486c4271c20"
+  ],
+  "broad_support_request": [
+    "parameters/amplitude_H060_actual_L2_zero_well_to_L3_4f20805d.json",
+    "5ec6868ead8e90e3fb45429e9641e38c876cf43e731a7ed63214dd7ed062f851"
+  ],
+  "producers": [
+    {
+      "producer": "47122671430/1/D150-h060-actual-zero-well-L2-source/15730624534/d2c9ea9f0fb9df29a12e3b70018326c9ababf0503d4c12f0dc8ec2bf5c4918e1",
+      "source_sha": "aa3a8472cd7ed0a8da9dd622c07c809a09a427b9",
+      "manifest_sha256": "df130f2fee277b91d362b79a10318923cf64d0842b86e47e1a1e6bed236709f7",
+      "script_sha256": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+      "states": {
+        "D150_h060-zero90": {
+          "role": "zero90",
+          "document": "points/D150_h060-zero90/point_result.json",
+          "document_sha256": "59c3ed6eb00d31655e735895e67bf1fc5af868848ea70cb8d4625934e4fe45f0",
+          "field": {
+            "member": "points/D150_h060-zero90/states/d12cf15c89a1792a0e94a43cb3ed48817cbafc5f2b123fa34ea6bf589110f895.npz",
+            "x_sha256": "d12cf15c89a1792a0e94a43cb3ed48817cbafc5f2b123fa34ea6bf589110f895",
+            "npz_sha256": "628422222f9d862037cc4ac501502d93c4125d8d6b9938b8d19ae3da137a4552",
+            "iteration": 30
+          },
+          "node_contract": "23f146254e5f101ead6870b3847fc238a26f0c094044eb5aa1a49f23ff84d207"
+        },
+        "D150_h060-well30": {
+          "role": "well30",
+          "document": "points/D150_h060-well30/point_result.json",
+          "document_sha256": "e9dfc0536b1830a8cb4b28b5003fea17624ecd654d19aa282497f06713cb319c",
+          "field": {
+            "member": "points/D150_h060-well30/states/3c4eca09312ce5c21d59058221170ccac88515d95c25110379af1cf87f6344a9.npz",
+            "x_sha256": "3c4eca09312ce5c21d59058221170ccac88515d95c25110379af1cf87f6344a9",
+            "npz_sha256": "4a77a42ee6e9a0c05e6b9359ceb114d10f674e7a8e4015ac81b7db680a1e0ac7",
+            "iteration": 34
+          },
+          "node_contract": "457c45e12c5f8f07ebd8ac5d9bd8cadb2469925c66d8bd5a088026f8d60250a4"
+        }
+      }
+    },
+    {
+      "producer": "47136847566/1/D150-L2-actual-fixed-full-a30-45-60-90/15747771504/0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf",
+      "source_sha": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91",
+      "script_sha256": "90f5027ee98070d5e2f275d511aa50eb9ab38bb17d1e1209225496872147468d",
+      "manifest_sha256": "035782fa177c5c61b51de581a79b2d1240ac8328ef3af93274aa8e215b48af73",
+      "states": {
+        "D150_h060-a90-i00": {
+          "role": "full90",
+          "document": "points/D150_h060-a90-i00/point_result.json",
+          "document_sha256": "bbd8fbd2f626cf93ffc95aedb23e6de754288f80c03e79745c4da57201bb6f3e",
+          "field": {
+            "member": "points/D150_h060-a90-i00/states/a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df.npz",
+            "x_sha256": "a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df",
+            "npz_sha256": "5ce40ec6082a44f3ca68ca0806d4a18f25933b07e5b23ebddff17110448cbd63",
+            "iteration": 57
+          },
+          "node_contract": "8ec924a107e1c060ef346ad0dd86925ea83f781dd1d56462f98a4219b7b22593"
+        }
+      }
+    }
+  ],
+  "sources": {
+    "scripts/amplitude_outer_actual_L2_to_L3_source_inputs_4f20805d.py": "600cdc9e0ad2ec0a426a46e1986a4f5b4da5191255a83a398afeabdc08eaebd2",
+    "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc",
+    "scripts/amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py": "ace2bba1e8a5587571a61b79da3deba3b3547f0359a3b00744b36f2a1c742e7a",
+    "scripts/amplitude_multithickness_fixed_paths_4f20805d.py": "90f5027ee98070d5e2f275d511aa50eb9ab38bb17d1e1209225496872147468d",
+    "scripts/amplitude_multithickness_fixed_path_inputs_4f20805d.py": "57cb2e69727e11ddaf151e58d3eb8b4da220b660eacdb87dbb827a007b205e8f",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "scripts/amplitude_broad_L3_basis_4f20805d.py": "5d1185c777fa77e504e0331ddbcc1d70e459af7c5116d1bfe603f063a59d558b",
+    "scripts/amplitude_actual_L2_zero_well_to_L3_4f20805d.py": "9614f9a3bca36c9e21f23cbf3ad2fd69313d546156644ea8a81573a33a2711ae",
+    "scripts/amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b"
+  },
+  "original_D150_direct_metric_receipt": [
+    "results/free_shell_D150_h060_actual_L2_zero_and_30well_received_4f20805d.json",
+    "813ad6aed5a11a40ab5e2df118b96c3768bd6de5297264a738cd975adae6f4e9"
+  ],
+  "original_failed_plan": [
+    "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json",
+    "149159d332f0a75e756a333e32212bdb12bb7c14cf56b59c57f2a78302398756"
+  ],
+  "direct_metric_response_scope": "Signed D150 direct matrix; the axis document supplies the original dimensionless Gauss candidate only."
+}

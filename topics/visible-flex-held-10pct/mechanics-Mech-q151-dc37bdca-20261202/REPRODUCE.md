@@ -864,3 +864,18 @@ cmp /tmp/q151-78-half.json results/H060_five_actual_half_amplitudes_L2_L3_4f2080
 0.4 mm软指的去295°力峰与返275°面峰各用自己的原G5末位形、两指行程与623维谱。两支先在同一位形上比较原48×1536与细96×3072的双指作用；初始壳梯度直接重用。必要的细垫校正和终点谱按分支留存。去295°在原、细指垫的各自终场分别给48→96径向面峰差，两场之间同96×512另比；返275°同48×512。[两工况登记](parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d.json)。
 
 0.1 mm真实相位5°的W1肩部经向空间，恢复原654个G3块组成的2937阶天然矩阵及92份上三角分片。以三个独立算子作用再核对矩阵，在原六行规范下保留全部2931个方向。白化使用全秩三角修正，仍须Gram无穷范数误差小于10⁻⁵且规范残差小于10⁻⁸。只有通过后才沿原物理场继续G3/G5校正与读数。[W1恢复登记](parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_4f20805d.json) · [两项冻结请求](parameters/extension_jobs_4f20805d_batch78.json)。
+
+### 11.92 第七十九批，第二圈返零、真实相位驻点与五个厚度或尺寸的独立历程（4f20805d）
+
+0.2 mm固定／同步的第二圈来源含144份实际控制转换。按原手框、最佳正刚体对齐、两端投影余力与活动集合分别比较第一次及第二次返零。0.2 mm软指去295°的相位比较另取原K16和两根指簧的839维实际驻点，核五类导数、双指独立行程与完整谱，再由原48×1536升至96×3072；同场若已满足余力门即可保留。两项物理边界分别见[第二圈回执](results/contact_H020_measured_phase_and_second_turn_received_4f20805d.json)及[F7.5回执](results/contact_H020_measured_phase_and_second_turn_received_4f20805d.json)。
+
+原H150四个厚度的准备阶段有八份官方小件。以下命令重建停止原因和已恢复的参考来源。
+
+```sh
+python scripts/receive_canonical_four_history_preparations_4f20805d.py --base . --inputs parameters/receive_canonical_four_history_preparations_4f20805d.json --out /tmp/q151-four-preparations.json
+cmp /tmp/q151-four-preparations.json results/canonical_four_history_preparation_stops_4f20805d.json
+```
+
+四厚各自从自然A出发。恢复时先逐字核原生13个材料数组、冻结坐标、完整新增列与规范，再在同一数值运行时将天然单位膜、弯矩阵按本厚度组合。恢复检查点须同时匹配参数、入口、源参考和实际历程。厚度探针读取生产积分壳块的h、膜及弯系数。[四厚入口](notes/canonical_four_thickness_runtime_recovery_4f20805d.md)。
+
+D150壁厚0.6 mm的缩尺系数为0.8268001397202，H150几何对应壁厚0.7256892823 mm。采用同一位移基，以毫米为单位的位移系数乘缩尺系数；D150自身的两套规范化参考经全维Gram及刚体规范核过后，才从D150的A取第一个真实5°控制。另用D150原单F5场作同控数值对照。三锚L2→L3读回走独立D150原矩阵与实际材料环，G3无量纲积分轴和实现恢复核列在参数中。[独立D150历程](notes/D150_canonical_F5_actual_history_request_4f20805d.md) · [三锚的D150矩阵与源轴](parameters/amplitude_D150_original48_G3_direct_metric_axis_registration_4f20805d.json) · [冻结请求](parameters/extension_jobs_4f20805d_batch79.json)。

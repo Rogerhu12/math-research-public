@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "D150-three-real-anchors-L2-to-L3-D-direct-operator-axes",
+      "script": "amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_direct_axes_4f20805d.json",
+        "--plan-sha",
+        "64f6b1bb987132ee2378457df18e654d9d08d7fc92333e6cae8fd2fb8e997c8f",
+        "--max-steps",
+        "75",
+        "--minutes",
+        "273"
+      ]
+    }
+  ]
+}

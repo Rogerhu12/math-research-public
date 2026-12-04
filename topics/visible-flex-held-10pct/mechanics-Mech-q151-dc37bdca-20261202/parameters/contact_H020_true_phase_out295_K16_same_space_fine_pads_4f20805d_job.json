@@ -1,0 +1,20 @@
+{
+  "name": "contact-H020-soft-out295-actual-F7p5-K16-to-finer-pads",
+  "script": "contact_actual_measured_space_fine_pad_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_true_phase_out295_K16_same_space_fine_pads_4f20805d.json",
+    "--plan-sha256",
+    "3c5f5bc2708cb39f0fea0aaccd9f07e94fbd5f68eaa82a2045ebb0a539783ed4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "8500"
+  ]
+}

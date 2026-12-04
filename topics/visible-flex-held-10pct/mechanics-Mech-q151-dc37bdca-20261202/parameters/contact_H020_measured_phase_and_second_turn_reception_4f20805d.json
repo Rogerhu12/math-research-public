@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "phase": {
+      "run": "47253833916",
+      "case": "contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton",
+      "receipt_path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/run.json",
+      "receipt_sha256": "ca6bf34c6f98be2fda7c18471a69c57de7fd2ef6af284179a95b89156d08a12a",
+      "source_sha": "386143312dba106fbab2dc996d6aae5b5d365840",
+      "artifact_id": 15814346332,
+      "zip_bytes": 10068723,
+      "zip_sha256": "bd9414840f9fa9b09901386d0d75792a6204aa1b69139b3d7ac99e31379e1b1d"
+    },
+    "second": {
+      "run": "47267791095",
+      "case": "contact-h020-fixed-sync-actual-second-cycle-from-14-native-curvature",
+      "receipt_path": "results/runs/47267791095/extension-1-contact-h020-fixed-sync-actual-second-cycle-from-14-native-curvature/run.json",
+      "receipt_sha256": "115ac931638250b07b7ef4f571fd438701290ef9e4102300ca7f26cd50a659df",
+      "source_sha": "a66dcadf857ccb2b295569007b57c4f19b958b3f",
+      "artifact_id": 15813158336,
+      "zip_bytes": 1556534,
+      "zip_sha256": "df9aeaef6f97312b9fa6a1a443acdc00888538ff3aa88efc7f0ed40f11d87427"
+    }
+  }
+}

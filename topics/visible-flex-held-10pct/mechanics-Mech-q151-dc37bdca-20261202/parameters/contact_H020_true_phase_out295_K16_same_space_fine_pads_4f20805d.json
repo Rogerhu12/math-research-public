@@ -1,0 +1,60 @@
+{
+  "schema": "q151-H020-soft-free-out295-measured-phase-equilibrium-same-space-finer-pads",
+  "anchor": {
+    "run": "47253833916",
+    "case": "contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton",
+    "source_sha": "386143312dba106fbab2dc996d6aae5b5d365840",
+    "producer_sha256": "433719ca88c5eafab4f0bed85e44dab27206a91b0d700a8749b4da3366a31b6d",
+    "receipt_path": "results/runs/47253833916/extension-1-contact-H020-soft-out295-F7p5-signed-G3-to-direct-G5-Newton/run.json",
+    "receipt_sha256": "ca6bf34c6f98be2fda7c18471a69c57de7fd2ef6af284179a95b89156d08a12a",
+    "artifact_id": 15814346332,
+    "zip_sha256": "bd9414840f9fa9b09901386d0d75792a6204aa1b69139b3d7ac99e31379e1b1d",
+    "zip_bytes": 10068723,
+    "producer_plan": "parameters/contact_H020_out295_signed_phase_G5_newton_4f20805d.json",
+    "producer_plan_sha256": "8990a7b3af5fde76b56e4f0b4fd8bd3d4abac85f79607f7410be9f329af3a808",
+    "summary_sha256": "3995c1e170d8adc80d95bd3d5a0c796326311b3175167909b1f0959e15356748",
+    "detail_name": "phase_result.json",
+    "detailed_sha256": "48ab38cf80090535923646c40d8236928310f3950737b5e82ed965fe39448f57",
+    "spectrum_name": "spectrum.json",
+    "spectrum_sha256": "5dd1be1d7c2abb11ddc1ed48ad96ae51ff429371edf193a9be788355962339cf",
+    "spectrum_head": {
+      "dimension": 839,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.00047560500509386867,
+      "projected_inf": 3.141429174569055e-07,
+      "tolerance": 0.0002
+    },
+    "endpoint": "completed/883518b07b8cfb80ef0e7fb071cc5a549b2651589b3d5f5a941775124823ccb4.npz",
+    "endpoint_sha256": "883518b07b8cfb80ef0e7fb071cc5a549b2651589b3d5f5a941775124823ccb4",
+    "x_sha256": "f696e0bb1903d899ef0cc7083981f0652575c2fc96402bad3eba624a696eaf33",
+    "d_sha256": "62c388656f9a39414e842e6ace3bdf2ce914b517279d175c98dd6dbdf56d13c1",
+    "progress_sha256": "ba1c246d0509e591f9b9d9eeb2c5bf891a286c027055d746ceef371d367ace3d",
+    "h_mm": 0.2,
+    "index": 59,
+    "theta_deg": 295.0,
+    "direction": "increasing"
+  },
+  "native_archive": {
+    "run": "47044728558",
+    "case": "resume-contact-h020-compliant-free-L2",
+    "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+    "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+    "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+    "artifact_id": 15699112427,
+    "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+    "zip_bytes": 1402318
+  },
+  "space": "K16_M8_direct_midpoints",
+  "coordinates": [
+    843,
+    837,
+    2
+  ],
+  "row_block": 256,
+  "common_face_grid": [
+    48,
+    512
+  ],
+  "loader_sha256": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+  "appended_source_sha256": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4"
+}
