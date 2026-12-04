@@ -1,0 +1,268 @@
+{
+  "normalized_direct_six_jet_comparison": {
+    "columns": [
+      {
+        "label": "phase_7.5",
+        "absolute_L2": 9.395094020009246e-13,
+        "reference_L2": 45.29960004588864,
+        "relative_L2": 2.0739905011284838e-14
+      },
+      {
+        "label": "phase_22.5",
+        "absolute_L2": 2.3106578819538002e-12,
+        "reference_L2": 31.093285208297768,
+        "relative_L2": 7.431372614615718e-14
+      },
+      {
+        "label": "phase_37.5",
+        "absolute_L2": 3.435703304120372e-12,
+        "reference_L2": 53.82584270715365,
+        "relative_L2": 6.382999561776958e-14
+      },
+      {
+        "label": "phase_52.5",
+        "absolute_L2": 4.047686757524938e-12,
+        "reference_L2": 33.57458374673735,
+        "relative_L2": 1.2055806225500193e-13
+      },
+      {
+        "label": "phase_67.5",
+        "absolute_L2": 4.368408922524265e-12,
+        "reference_L2": 54.75567329806683,
+        "relative_L2": 7.978002386610216e-14
+      },
+      {
+        "label": "phase_82.5",
+        "absolute_L2": 4.587292724497245e-12,
+        "reference_L2": 35.33608049866428,
+        "relative_L2": 1.298189459544232e-13
+      },
+      {
+        "label": "phase_97.5",
+        "absolute_L2": 4.56212456190088e-12,
+        "reference_L2": 53.80895816684436,
+        "relative_L2": 8.478373708249827e-14
+      },
+      {
+        "label": "phase_112.5",
+        "absolute_L2": 4.8062969671176656e-12,
+        "reference_L2": 35.41016307479649,
+        "relative_L2": 1.357321330874805e-13
+      },
+      {
+        "label": "phase_127.5",
+        "absolute_L2": 4.415319514727656e-12,
+        "reference_L2": 53.91206909665794,
+        "relative_L2": 8.189853568431055e-14
+      },
+      {
+        "label": "phase_142.5",
+        "absolute_L2": 5.278552993141944e-12,
+        "reference_L2": 36.98451599119074,
+        "relative_L2": 1.4272332222488003e-13
+      },
+      {
+        "label": "phase_157.5",
+        "absolute_L2": 3.843917817356662e-12,
+        "reference_L2": 58.293635012150474,
+        "relative_L2": 6.594060940882228e-14
+      },
+      {
+        "label": "phase_172.5",
+        "absolute_L2": 8.842042200344773e-12,
+        "reference_L2": 56.289749990505044,
+        "relative_L2": 1.570808575599687e-13
+      }
+    ],
+    "threshold": 1e-07,
+    "passed": true
+  },
+  "natural_actions": [
+    {
+      "direction": 627,
+      "absolute_l2": 8.649854015218925e-11,
+      "applicable_norm": 116.49951604976879,
+      "relative": 7.424798238237911e-13
+    },
+    {
+      "direction": 628,
+      "absolute_l2": 2.1084313543183483e-10,
+      "applicable_norm": 54.21151190762861,
+      "relative": 3.889268681365906e-12
+    },
+    {
+      "direction": 629,
+      "absolute_l2": 3.078356647867623e-10,
+      "applicable_norm": 30.96972759560086,
+      "relative": 9.939889326972616e-12
+    },
+    {
+      "direction": 630,
+      "absolute_l2": 3.731723858270794e-10,
+      "applicable_norm": 30.266783101113745,
+      "relative": 1.232943668246486e-11
+    },
+    {
+      "direction": 631,
+      "absolute_l2": 3.8612909627539586e-10,
+      "applicable_norm": 27.919994858825405,
+      "relative": 1.3829841238432102e-11
+    },
+    {
+      "direction": 632,
+      "absolute_l2": 3.678612083962383e-10,
+      "applicable_norm": 25.88316370698316,
+      "relative": 1.4212374212082544e-11
+    },
+    {
+      "direction": 633,
+      "absolute_l2": 3.530843087943814e-10,
+      "applicable_norm": 26.753064037277902,
+      "relative": 1.3197901679687655e-11
+    },
+    {
+      "direction": 634,
+      "absolute_l2": 3.6899356963768395e-10,
+      "applicable_norm": 31.94297972592667,
+      "relative": 1.1551632715660168e-11
+    },
+    {
+      "direction": 635,
+      "absolute_l2": 3.612514365366055e-10,
+      "applicable_norm": 40.403418879639446,
+      "relative": 8.941110592961515e-12
+    },
+    {
+      "direction": 636,
+      "absolute_l2": 4.557620120790765e-10,
+      "applicable_norm": 46.21325866019164,
+      "relative": 9.862148337781521e-12
+    },
+    {
+      "direction": 637,
+      "absolute_l2": 3.363068265901174e-10,
+      "applicable_norm": 40.42286688152304,
+      "relative": 8.31971734156838e-12
+    },
+    {
+      "direction": 638,
+      "absolute_l2": 8.133670604219234e-10,
+      "applicable_norm": 20.282314857954255,
+      "relative": 4.0102279553309454e-11
+    },
+    {
+      "direction": -1,
+      "absolute_l2": 5.707679178377112e-11,
+      "applicable_norm": 34537.44853482505,
+      "relative": 1.6526059163351059e-15
+    },
+    {
+      "direction": -2,
+      "absolute_l2": 5.2614407037070394e-11,
+      "applicable_norm": 37702.54865788046,
+      "relative": 1.3955132719143935e-15
+    }
+  ],
+  "natural_direct_separate_jets": [
+    {
+      "chart": "shoulder",
+      "side": 1,
+      "rows": 72,
+      "u_nodes": 128,
+      "max_abs_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "relative_L2_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "chart": "shoulder",
+      "side": -1,
+      "rows": 72,
+      "u_nodes": 128,
+      "max_abs_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "relative_L2_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "chart": "cap",
+      "side": 1,
+      "rows": 12,
+      "u_nodes": 128,
+      "max_abs_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "relative_L2_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "chart": "cap",
+      "side": -1,
+      "rows": 12,
+      "u_nodes": 128,
+      "max_abs_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "relative_L2_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "physical_control_row_relative": [
+    3.2669820630573227e-16,
+    3.2099475881340514e-16,
+    1.558289500438487e-15,
+    9.95360650062569e-17,
+    1.4843685744063556e-16,
+    1.4924652194815748e-16
+  ],
+  "current_constraints_times_signed_W_inf": 1.2975731600306517e-15,
+  "signed_H0": "1e440ae3b17094998c824550d3c9dad97eabfd704dd00ee10a2ab221d1f503e7",
+  "signed_A": "34d39278f12741b57898c8fbc5ffd0568b0a46bebfe53573bce0b2db37d95979",
+  "signed_W": "3c5958e23dd92a80bd1a7baea73e150c9818aae42d7170bbea0908b98dfb5b8b"
+}

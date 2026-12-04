@@ -1,0 +1,37 @@
+{
+  "shell_gradient": {
+    "signed_sha256": "8db45b9abfec2672601b3504381e760a94c9ec42d2823abafbd203c0c8ccce44",
+    "current_sha256": "5b82e8ad4dfb0ca3d975ad0d539db933fa65521d4dd365e7c22163970d87da54",
+    "absolute_inf": 5.258016244624741e-12,
+    "relative_l2": 6.730981508268679e-13,
+    "passes": true
+  },
+  "contact_gradient": {
+    "signed_sha256": "01892d40e6d7fb320d4888e5ca0ff7c63f1a08dd6cd23e9ef839ccfb87788f4c",
+    "current_sha256": "8f4782c0c18d88035961db9fbd0da7a6eaa4229eb1426ef9bca0d63b13b4667e",
+    "absolute_inf": 5.622169396701793e-13,
+    "relative_l2": 1.2654312743296052e-13,
+    "passes": true
+  },
+  "contact_travel_gradient": {
+    "signed_sha256": "23745b65ae1caf6a968a9a31029b51108cbce39278b2b73324646e504c7c1d7c",
+    "current_sha256": "234a3ba89a50d7b63330927a1244703957047cd4cf7ee826ae66f7cad7a852cc",
+    "absolute_inf": 9.592326932761353e-13,
+    "relative_l2": 1.1544386986006987e-13,
+    "passes": true
+  },
+  "spring_gradient": {
+    "signed_sha256": "caf3d4884b1a5e15b1a836dd2c6a8457a0579a1493586750a67c63603e61f5da",
+    "current_sha256": "caf3d4884b1a5e15b1a836dd2c6a8457a0579a1493586750a67c63603e61f5da",
+    "absolute_inf": 0.0,
+    "relative_l2": 0.0,
+    "passes": true
+  },
+  "projected_total": {
+    "signed_sha256": "c89006d871a4909b8eb17fee5e658f065eb3f4d3f75a05331f1e8729eb3b3d0a",
+    "current_sha256": "153c6f74c81ec13d6367f55699fc172d378be7ed85f35c6b7cd084f650bd0add",
+    "absolute_inf": 1.5286348033737018e-12,
+    "relative_l2": 7.322673008869003e-07,
+    "passes": true
+  }
+}
