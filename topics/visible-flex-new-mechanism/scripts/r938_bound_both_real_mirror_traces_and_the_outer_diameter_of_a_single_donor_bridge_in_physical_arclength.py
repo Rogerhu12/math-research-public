@@ -219,7 +219,7 @@ class PhysicalGraph(Graph):
     def xyz(self,x,phi):
         x,phi=np.broadcast_arrays(x,phi);shape=x.shape
         if x.size>1400:
-            data=[self.xyz(xx,pp) for xx,pp in zip(np.array_split(x.ravel(),int(np.ceil(x.size/1400))),np.array_split(phi.ravel(),int(np.ceil(phi.size/4500))))]
+            data=[self.xyz(x.ravel()[i:i+1400],phi.ravel()[i:i+1400]) for i in range(0,x.size,1400)]
             return tuple(np.concatenate([d[k] for d in data]).reshape((*shape,3)) for k in range(6))
         q=self.psi(phi);pq=self.psi(phi,1);pqq=self.psi(phi,2)
         a=np.stack((np.cos(q),np.sin(q)),axis=-1);b=np.stack((-a[...,1],a[...,0]),axis=-1)
