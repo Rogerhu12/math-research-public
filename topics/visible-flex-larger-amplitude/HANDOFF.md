@@ -18,7 +18,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572，
 85b7e2079be5987d269de2f4f314a186d612325e。
 此前API规则核e36fd9b64d7a42940057fb559a2abb24b719952c也未变，不算pull。每次NFF均已真pull --rebase后普通重推，全部成功。CLI普通推送60deabd后执行器再次断连，05:46重试502；当前完整待交文本已保，按根8/17以API expected-head普通快进继续，恢复即真实pull并回CLI，至少每小时重试真pull。
 
-根15保源/参数/run/SHA，数据只Actions工件；题<200000000B、H<10000B。run25/28/29仅压重复观察JSON，后两组直接净49174B、独立输入/失败/未知/全部叙述保持，交叉链固定原提交。run31两段重复观察JSON另直接净10035B，源/未知/全部非JSON叙述不变。GLOBAL代理持续在岗。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
+根15保源/参数/run/SHA，数据只Actions工件；题<200000000B、H<10000B。run25/28/29仅压重复观察JSON，后两组直接净49174B、独立输入/失败/未知/全部叙述保持，交叉链固定原提交。run31/33/41重复观察JSON三链共直接净60131B（31已计10035，后四件50096），独立源参、未知/失败及全部非JSON叙述不变。GLOBAL代理持续在岗。完整断连/重建/逐次发布历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/22c76d53c9e0ef229657ab6f57ff4b09f37e7d6d/topics/visible-flex-larger-amplitude/HANDOFF.md)；旧科学断点保[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)。仅合并重复导航，未取消旧科学任务。
 
 ## 当前可工作的完整曲面
 
