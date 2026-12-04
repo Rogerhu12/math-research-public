@@ -1,0 +1,27 @@
+# Two exact wide donor jets select a new complete rotational metric on the retained physical sphere
+
+Official public run [47290542357](https://github.com/Rogerhu12/math-research-public/actions/runs/47290542357), job `144897608788`, completed on commit `ff60f567b51a658d5fa0fc76b1dbd502da564794`. Its new metric definition is `selected-complete-wide-rotational-metric.json`, 4,145 bytes, SHA256 `a6fae966e9e45c866a9935dab5b1bc10fe383365ce5a3557b0f27f4f8d1898a9`. The physical sphere remains `cf656b22615b636f9247051079bd2ac538ffbe4705aa7cc84cfef2ba41dc7ef1`. Its old rotational target failed the complete terminal circumference at the prescribed tolerance. [Terminal obstruction](../results/R938-the-original-wide-terminal-rim-excludes-the-selected-two-curve-radius-at-one-part-per-million.md)
+
+The material interval uses $t=Lx$, $L=438280584964815/281474976710656$. The new middle metric is $A(x)dt^2+Q(x)du^2$, with period $2\pi$ and positive degree-14 Bernstein polynomials. The baseline $A=1$ and the quintic Hermite interpolant of $p^2$ at both ends are elevated to degree 14. Coefficients 3 through 11 receive the eighteen exact dyadic increments in the selected file. The two endpoint jets for $(p,p_t,p_{tt})$ are enclosed by
+
+| End | Radius | First derivative | Second derivative |
+|---|---:|---:|---:|
+| Original shoulder | [1.0256030724598568, 1.0256030724598624] | [.16761902945251997, .16761902945252008] | [.4127161330979515, .4127161330979518] |
+| True Smyth cut | [.4721603707443092, .4721603707443095] | [−.9247327382854515, −.9247327382854512] | [−.22998886203067165, −.22998886203066785] |
+
+The actual definition uses the analytic endpoint functions. The right disk uses the two binary64 values $W,c$ from the original polar archive as exact dyadics. The original shoulder and this analytic disk complete the target through its waist and regular poles. The full registered Fourier boundary circles, independently tested in their own material angle, have squared angular speed relative to this target in $[.99999993564813,1.00000006430880]$ and $[.99999999999796,1.00000000000208]$. These two angular inequalities hold for every angle. The nonzero endpoint discrepancies of the returned Fourier surface and its true space donors still require their own treatment.
+
+Sixteen new small linear feasibility solves on the coarse stored material grid selected one interior direction. Nine distinct metric amplitudes underwent the full-interval curvature and two-ended tests. The .875 amplitude had the smallest coarse Gram error among those admitted. At amplitude one the upper bound for the positive-curvature mean test was +.003603. Its sign left that trial unresolved. For the admitted .875 amplitude the same upper bound was −.35245750, relative to $|J|\le\min(1+B(p_A-1)+B\,\mathrm{TV}_{\rm left}, (c/.37)p_R+B\,\mathrm{TV}_{\rm right})$ with $B=5/R_{\rm world}$. This checks the displayed envelope. It does not determine the two mean-shape traces throughout the bridge. The new true meridian length lies in $[1.4810845950816658,1.4849075641215683]$. Every same-label chord of the two registered finite Fourier rims has length at most 1.3640012148379488, giving a margin of at least .11708338024371727. The complete bridge satisfies $|K|<9.5$ by the positive Bernstein certificate for $4A^2Q^2(9.5\pm K)$. Its two hard portions satisfy the established smaller curvature bounds. The physical principal curvature is a separate field.
+
+| Relative first fundamental form | Coarse grid | Independent fine grid |
+|---|---:|---:|
+| Previous target | .74234703797 | .74230320242 |
+| Selected new target | .63805876309 | .63812403688 |
+| Smallest relative eigenvalue | .36194123691 | .36187596312 |
+| Largest relative eigenvalue | 1.62682194034 | 1.62950267767 |
+
+An independent alternative adds two disjoint Taylor corrections to the previous radius. Each has width $L/5$ and a quintic cutoff equal to one through second order at the end. The two corrected jets equal the exact donor jets. The global changes have $|\Delta p|<6.426\times10^{-7}$ and $|\Delta p''|<.000045736$. Reusing the entire paid 6,156-cell table gives $|K|<4.828395$ throughout that bridge. Its estimated grid errors remain .74235 and .74231. The finer grid served only as a read of the candidate already selected on the coarse grid.
+
+The selected metric moves no spatial point. On the two original finer physical grids the measured maximum principal curvatures remain 11.8358136 and 11.8338006. The separate continuous local search attained 11.8370761. The ordered phase errors remain 3.0306864 and 3.0310315. On the finer grid the two fixed-source ball penetrations remain .00479738 and .00085476 and the two moving-source penetrations remain .00842772 and .01356200. These are direct entries in the old physical receipt. An isometric realization of the new target and a complete tube remain open.
+
+Sources `3fdca6b2eb93aac882db6fc4142084eb8134bd8d`, `07909bb405d2b078309072e5dba05834a9a853ac`, `fc5dceb57f64f1e5ecd7b27527760bb5189df83f`; configuration `c6e842fa90150bdbaab3c26648d6f3ccb485285f`; workflow `084fce71054a8679bcd62a535257d00767715629`. The run used 1,083,165,172 ns within the scientific program and 1,567,619,744 ns around it. It repeated zero endpoint integrals, old directed cells, spatial trust programs or old geometry amplitudes. Artifact `15819996741`, 22,168 bytes, SHA256 `7861a9bcd0b5d0290baed12d6d58be7481f857fcd69a7927856561ed5e949622`; `summary.json`, 27,741 bytes, SHA256 `a4b9d1b672bc4c32ff00269a4de7d959764e830dca3ed060f98eac8995f249d6`.
