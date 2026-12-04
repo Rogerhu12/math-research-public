@@ -135,3 +135,54 @@ $$
 Indeed $dX_f(v)=dX(Lv)+df(v)N$, which proves the first two formulas. Differentiate it covariantly and take the negative scalar product with $N_f$ to obtain the last one. Codazzi makes its right side symmetric. These expressions, with $I_f$ in the shape-operator denominator, test the new spatial curvature without replacing it by a label-space proxy. On a fixed closed spherical carrier a shared $O$, $N_f\cdot(X_f-O)>r$ and $\|S_f\|<1/r$ give the two-sided tube of radius $r$: each offset projects diffeomorphically to the unit sphere and its radial distance is strictly increasing with the offset at fixed world direction. Alternatively the [ordered two-point constraints](R938-one-centered-primitive-of-the-latitude-tangent-builds-the-whole-two-ended-spindle-bridge.md) can be applied to the same affine family $X_f$ when a suitable spherical origin is unavailable. The unchanged hard waist supplies the large material displacement. A fixed marked patch and the strict geometric margins still have to be verified on the chosen complete carrier.
 
 If the upper disk contains a true round-intrinsic core, all three of its local angular Killing fields can be used as trace parameters in the initial search. A field with transverse angular axis may cross its original rim and move its original material pole. An exactly Killing field on the completed, connected surface with the specified hard waist has time-$2\pi$ map equal to the identity. This does not prescribe the local angular speed on a core that contains neither a full orbit nor a fixed point. There is a different exact restriction if a genuine open arc of the core rim bounds the connected open region of locally constant Gaussian curvature. An intrinsic isometry preserves this region under the identity component, hence the generator must be tangent along that arc. In polar coordinates centered on the given core pole its transverse radial component is proportional to $c_x\sin u-c_y\cos u$. Vanishing on an open arc forces $c_x=c_y=0$. A finite strain tolerance by itself supplies no such curvature-level restriction.
+
+## With the world velocity held fixed the complete physical radius is a convex design variable
+
+A different shape step avoids transporting all pairs through the old material flow. Assume one common origin $O$ gives a spherical radial chart on the unmarked closed world. This holds on the complete thick family constructed above. Write $n\in\mathbb S^2$, let $\sigma$ be its unit round metric, and allow a *single scalar function on the whole sphere* to define the new position,
+$$
+ k(n)>0,\qquad X_k=O+\frac{n}{k(n)},\qquad p=kn+\nabla_\sigma k .
+$$
+On the known open waist, shoulder and any retained polar parts fix $k$ to the actual radial function there. The material identification on those pieces is their original one. Freeze a smooth **world vector field** $B(n)\in\mathbb R^3$, for instance $dX(v)$ from a previous two-component material-velocity solve, transferred by the original spherical direction. It need not be tangent to the new surface. On the protected moving corridor prescribe the actual world angular velocity.
+
+All signs use $dN=dX\,S$. There are explicit identities on this one complete position,
+$$
+ N=\frac{p}{|p|},\quad N\cdot(X_k-O)=\frac{1}{|p|},\quad
+ I_k=\frac{1}{k^2}\left(\sigma+\frac{dk\otimes dk}{k^2}\right),\quad
+ II_k=\frac{\nabla^2_\sigma k+k\sigma}{k|p|}.                         \tag{11}
+$$
+Indeed $dX_k(a)=a/k-n\,dk(a)/k^2$ is orthogonal to $p$. Differentiating once more in the round connection, then taking the negative scalar product with $p/|p|$, gives the last formula, including at the two material poles in regular charts. Define the following symmetric form and scalar,
+$$
+\begin{split}
+ C_k(a,b)&=\operatorname{sym}_{a,b}
+   \{k\,a\cdot dB(b)-dk(a)\, n\cdot dB(b)\},\\
+ d_k&=p\cdot B .
+\end{split}                                                            \tag{12}
+$$
+Both are linear in $k,dk$ when $B$ is fixed. They equal $k^2\operatorname{sym}(dX_k\cdot dB)$ and $|p|\,B\cdot N$. Therefore the complete equations **$C_k=0$, $d_k=0$ are linear equations for a physical surface**. If they hold, $B$ is tangent and generates an intrinsic Killing flow of $I_k$. Its angular speed on the retained waist is the prescribed one.
+
+For explicit nonzero tolerances fix nonnegative $\eta_T,\eta_N$, a curvature budget $b_*>0$, a radius $r>0$ and a bounding radius $R>0$. The following conditions are convex in the unknown $k$:
+$$
+\begin{gathered}
+ -\eta_T\sigma\preceq C_k\preceq\eta_T\sigma,\qquad
+       |d_k|\le\eta_N k,\qquad k\ge 1/R,\\
+ -b_*\sigma\preceq \nabla^2_\sigma k+k\sigma\preceq b_*\sigma,\qquad
+       |kn+\nabla_\sigma k|\le1/r .
+\end{gathered}                                                          \tag{13}
+$$
+Let $v_k$ be the actual material velocity given by the tangential projection $dX_k(v_k)=B-(B\cdot N)N$. Since $k^2 I_k\succeq\sigma$ and $|p|\ge k$, (11)–(13) imply
+$$
+ \|S_k\|_{I_k}\le b_* ,\qquad
+ \left\|\tfrac12{\cal L}_{v_k}I_k\right\|_{I_k}
+       \le\eta_T+b_*\eta_N .                                            \tag{14}
+$$
+This uses the derivative of the given world field $B$; after projection its normal contribution to first-form variation is $(B\cdot N)II_k$, exactly as in (6). No derivative of the normal error is charged. If $b_*\le1/r$, the full radial bound in (13) and the curvature bound give $\operatorname{reach}(X_k)\ge r$. In fact for every $|d|<r$, $N\cdot(X_k+dN-O)>0$ and $1+d\kappa_i>0$. The radial projection of that offset is a covering of the unit sphere, hence one-to-one; at a fixed world direction $\omega$ the radial distance has derivative $1/(N\cdot\omega)>0$ with respect to $d$. This establishes disjointness across offsets. Also $D\le2R$. On pieces fixed in an open band one may verify the exact formulas (11) and (14) directly. The unknown part then only needs (13) or the sharpened bounds below. The tests allow either sign of Gaussian curvature. For a sphere centered at $O$ the support and curvature comparisons in (13) are exact.
+
+A useful sharper convex step uses the actual geometry of a previous physical radius to avoid excluding a strictly admissible shape solely through the estimate $I_k\succeq\sigma/k^2$. Set a fixed tangent vector field $z_0$ and $\delta\ge0$. Impose the cone $|\nabla k-k z_0|\le\delta k$. For $z=\nabla k/k$ put
+$$
+ M_0=\sigma+z_0^\flat\otimes z_0^\flat-2|z_0|\delta\,\sigma,\qquad
+ c_0=\sqrt{1+(|z_0|-\delta)_+^2}.
+$$
+Use it where $M_0$ is positive definite. For any vector $a$,
+$(z\cdot a)^2\ge(z_0\cdot a)^2-2|z_0|\delta |a|^2$. Thus $k^2 I_k\succeq M_0$ and $|p|/k\ge c_0$. In (13) one may replace the two bounds on $C_k$ by $\pm\eta_T M_0$, the scalar bound by $\eta_N c_0 k$, and the Hessian bounds by $\pm b_* c_0 M_0$. They still prove (14). At $z_0=\nabla k_{\rm old}/k_{\rm old}$ the matrix bounds tend to the exact old metric and curvature allowances as $\delta\downarrow0$. This supplies feasible neighborhoods for strictly admissible base constraints without presuming that any chosen world velocity has small strain.
+
+This step searches for a complete physical radius. Holding $k$ fixed instead makes $C_k,d_k$ linear in $B,dB$, giving the reciprocal velocity step. The alternating problems have no established convergence theorem here. A trial needs actual whole-sphere control of (13), the true hard material field, and whatever open-patch and strict-margin conditions the physical mark uses. With those conditions, (7) bounds the entire marked movie at the single reference of the selected surface. Repeated changes of $k$ remain different physical candidates until one target is frozen for refinement.
