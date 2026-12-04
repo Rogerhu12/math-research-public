@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1898：原全除法塔与最小反圆分底**：[R1898](results/R1898-original-projective-division-tower-and-minimal-anticyclotomic-base.md)：整 j、p≡1 mod12 的原全部射影 pⁿ 除法域，在 p 位与导子 pⁿ 环类域精确相同；于是得到处处未分歧、p 全分裂的三维开 pro-p 商，有限层次数 p^(3n+O(1)) 且导出长度无界。所需底可缩至原 P₁K⁻∞，是 H∞ 内含 P₁ 并吸收全本位塔的唯一最小底；仍无排除此商的统一定理。
+
 - **R1897：原有理盘点的 MW 系数与真实原像指数**：[R1897](results/R1897-original-rational-disc-Mordell-Weil-coefficients-and-required-index.md)：在真正 X₁(Q) 原盘点上，原简单商的 MW 系数属于同一 F₀；全原有理点的归一化对数整性给系数格下界，实际点达到。浅三次 vπz=3、4 分别迫真实原像指数被 p^f、p^(2f) 整除，允许非极大 order；只有本位整闭包有精确指数等式。尚无原像指数的统一上界。
 
 - **R1896：四 CM 原有向碰撞的二次整除与固定级数坐标**：[R1896](results/R1896-original-four-CM-oriented-collision-and-fixed-series-criterion.md)：原 D_Q 的真实符号由二挠互反显式固定，D_Q=0 恰为指定二次式整除首一 L_p。原不变微分递推、Jacobi 加法与 Lagrange 给固定幂级数的两个余式坐标；末端 h_n/p 有完整有限域求和，保原三个必要零。尚无两坐标共同非零定理。
