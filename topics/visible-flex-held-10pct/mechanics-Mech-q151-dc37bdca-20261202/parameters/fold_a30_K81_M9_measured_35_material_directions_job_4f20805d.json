@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a30-original48-K81-M9-center-measured-35-material-directions",
+      "script": "fold_a30_K81_M9_measured_material_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a30_K81_M9_measured_35_material_directions_4f20805d.json",
+        "--plan-sha",
+        "9af601362296abb0e549e21f74ac1d7d564ea1e6701ab33174583d88583a16a3",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}
