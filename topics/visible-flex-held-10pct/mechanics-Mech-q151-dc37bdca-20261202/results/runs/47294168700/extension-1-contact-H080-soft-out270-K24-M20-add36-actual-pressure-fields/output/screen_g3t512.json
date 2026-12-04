@@ -1,0 +1,100 @@
+{
+  "owner": {
+    "source": {
+      "run": "47270394616",
+      "case": "contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads",
+      "source_sha": "10299d12c452c9e5233a92c7642a3bd5ac608cd3",
+      "job_id": 144831387994,
+      "receipt_path": "results/runs/47270394616/extension-1-contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads/run.json",
+      "receipt_sha256": "650423fc4097e067a7dbed9777377e38711caf3b88c4eb1fcd9b10b9dc4de7d8",
+      "artifact_id": 15813299535,
+      "zip_bytes": 108165126,
+      "zip_sha256": "94237cd195a00d9a64cca42abf48cd62659b837991e14599df6d154075937415",
+      "producer_sha256": "081545dc0e7d8c0f68cbbf395451860b273e3dddefe2eb5f68d89c12ec91706c",
+      "producer_plan": "parameters/contact_H080_soft_270_M16_M20_on_fine_pads_4f20805d.json",
+      "producer_plan_sha256": "7cecbe13c7d6eeb55d5e9778caff0d239dd3075e053113947e646b4e44cf0de2",
+      "summary_sha256": "b8977c9266d3b26d3dd5ff612e0e4eaf275a3549ac5808019602097b8d3a9665",
+      "detail_name": "ritz_result.json",
+      "detailed_sha256": "f87e63723bb2328374904205e80a2be8b96cb361be8d1eb624a9ec590d61a12e",
+      "spectrum_name": "current_soft_spectrum.json",
+      "spectrum_sha256": "c978e61594059995cdeb09d45691dbe783fa1c17c4b55152acc6a757da635008",
+      "spectrum_head": {
+        "dimension": 2963,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.001634252570599095,
+        "tolerance": 0.0002,
+        "projected_inf": 6.204269437759535e-06
+      },
+      "endpoint": "completed/ace05acebe62719530729c03ea7aabc1fb3171028b0ccfed58a0d8a654291463.npz",
+      "endpoint_sha256": "ace05acebe62719530729c03ea7aabc1fb3171028b0ccfed58a0d8a654291463",
+      "x_sha256": "2cca7035141323fc1a56d660c8576a5ed15b65aeec60fba9c95617d2acb66c0d",
+      "d_sha256": "1526e90a1269c3d2641e2132031c9c4792ac8b0478aeb86b34aee01e77ec8cba",
+      "progress_sha256": "55455311f974b2df1396a5555f0f03819d1bd2ed4439ef1820cc8b6dcc7972cb",
+      "h_mm": 0.8,
+      "index": 54,
+      "theta_deg": 270.0,
+      "direction": "increasing"
+    },
+    "worker": "2bea3a3addc71a76c341802e760a47eb30bc50c1be12d9ceb2252656e8cd4ead",
+    "plan": "3ca774e6a67f3c3669ce7649e691b6c5606034e37aec3515998f7a255a45427f",
+    "x": "2cca7035141323fc1a56d660c8576a5ed15b65aeec60fba9c95617d2acb66c0d",
+    "d": "1526e90a1269c3d2641e2132031c9c4792ac8b0478aeb86b34aee01e77ec8cba",
+    "original_A": "2e60a1c55a77b62acff1e46257c33f89f437964fea3900d8733e10c302195d6d",
+    "original_W": "d693d40303e98e240ec40e4de35fb43f974145f3c72c828c09ed0d15be38a646",
+    "original_H0": "748229e48a9c0e6537552689b7c35c2dfa074fc8beed18bbfa16174db9847123",
+    "direction": "a345f79cb1fdbbad4d05705a932670e120978fa6572348298aa4b903f87d7af8"
+  },
+  "rule": "g3t512",
+  "arrays": {
+    "gradient_g3t512": {
+      "path": "reference_arrays/gradient_g3t512.npz",
+      "npz_sha256": "f89a632438234c57c91f6c910450b003ad4c93ac0dbdffa501508f0751899202",
+      "raw_sha256": "15cf4cc2aec470e553c79686be726a9a535229f9a3a59cbe9b5ea594b74a07ba",
+      "shape": [
+        36
+      ]
+    },
+    "gram_g3t512": {
+      "path": "reference_arrays/gram_g3t512.npz",
+      "npz_sha256": "3302bffcb266e52edc80c792ade5a430b3161a526b04b229fa49ac27cc58fd17",
+      "raw_sha256": "e5e9b6950216aca3451ac1e3eb501e4e1bcb9ec2f964573291e7092ea6fccc7a",
+      "shape": [
+        36,
+        36
+      ]
+    },
+    "map_g3t512": {
+      "path": "reference_arrays/map_g3t512.npz",
+      "npz_sha256": "495e0c3c55644af06e7d346113ffd4815ccd7606e9d882a9ee8b73b1149002db",
+      "raw_sha256": "b8a6e512b232e67eba15f8894ed713ad98b9c3dbc5f56ddf4997be333a20cb4d",
+      "shape": [
+        36,
+        36
+      ]
+    }
+  },
+  "report": {
+    "active_source_nodes": 5520,
+    "active_tiles": 31,
+    "natural_eigenvalue_range": [
+      3.7054273594784966,
+      2863.928946397962
+    ],
+    "source_action_Nmm": 0.11971708951085969,
+    "central_shell_action_Nmm": [
+      0.1197170895732985,
+      0.11971708953686931
+    ],
+    "centered_difference_between_steps_Nmm": 3.642919299551295e-11,
+    "directional_energy_changes_Nmm": [
+      [
+        -1.1837750631474298e-06,
+        1.2105667283185406e-06
+      ],
+      [
+        -5.952364897227058e-07,
+        6.019344056459874e-07
+      ]
+    ]
+  }
+}
