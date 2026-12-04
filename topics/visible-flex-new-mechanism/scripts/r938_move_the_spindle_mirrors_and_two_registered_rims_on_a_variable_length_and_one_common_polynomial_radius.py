@@ -37,6 +37,7 @@ class Coordinates:
         # All radius endpoints retain their physical acceleration. Additional free
         # nodes beside the two formerly obstructed latitudes resolve genuine local changes.
         extra=opt['extra_radius_nodes']
+        if any(not 0<k<len(self.a)-1 for k in extra):raise ValueError('A local radius control changed a hard end acceleration')
         self.aphi=np.column_stack((self.aphi,np.eye(len(self.a))[:,extra]))
         self.na=self.aphi.shape[1];self.n=g.n+self.na+2
         self.geo=slice(0,g.n);self.rad=slice(g.n,g.n+self.na)
@@ -197,7 +198,7 @@ class Grid:
         # actual height and pole positions in the normal-ball readings.
         pwork=pp.copy();pwork[:,0]=np.maximum(pwork[:,0],.2)
         pwork[:,2]=np.clip(pwork[:,2],-.999*B**2*pwork[:,0],.999*B**2*pwork[:,0])
-        vals=move.body_metrics(X,pwork,self.b.sign,R)
+        vals=location_metrics(X,pwork,R,self.b.sign)
         for name,val in self.hard_rims(y,pp).items():vals[name]=np.array([val])
         hardrows=c.hard_rows(y)
         for key,arow in hardrows.items():vals['Bernstein_'+key]=arow
@@ -210,7 +211,11 @@ class Grid:
 def location_metrics(X,p,H,sign):
     B=5/H;q=p.copy();q[:,0]=np.maximum(q[:,0],.2)
     q[:,2]=np.clip(q[:,2],-.999*B**2*q[:,0],.999*B**2*q[:,0])
-    return move.body_metrics(X,q,sign,H)
+    vals=move.body_metrics(X,q,sign,H)
+    p,v,a=q.T;K=-a/p;h=p*(B+K/B)/2;d=p*(B-K/B)/2
+    speed=np.hypot(v,h);odd=2*np.rint((speed-1)/2)+1
+    vals['positive_whole_spin']=np.where((K>0)&(sign!=0),abs(speed-odd)-d,-1.)
+    return vals
 
 
 def summary(grid,y):
