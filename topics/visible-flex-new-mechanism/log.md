@@ -28,3 +28,7 @@ native35公先05:43:59、私05:44:08、公再05:44:08，推a0443e5b170857376d019
 
 native36实际公06:10:50、私06:11:00、公06:11:00，推f6f87ca39793e51d8c1315787b127a638e6e06dd；三README和QUEUE独比无变化。art15814726224/751/99d4b46e810a02150d4f86c8be71b99c67329d874e99c63939a24228a50ccebf，0科学；下一≤07:11。
 根47275456356六新LP/30幅及47278363736首倾线均官返并主发，时间包含与每个对象SHA见唯一notes。新增根外题workflow visible-r938-first-smaller-core-tilted-geodesics-20261204.yml 只运行此新测试，按根§8/13授权；旧480姿/FFT不重。exact真旧g排除后新λ目标47278568043已官返；cap47276663707与47278062915为不同实际几何，H现列三支及下一真实操作。上版H原样归档e4195bcd，现H未完成状态保留。
+
+## 2026-12-04 06:21 UTC：小芯独立径长首发
+
+新workflow visible-r938-select-a-new-independent-small-core-radial-length-20261204.yml，trigger3cab58428be881e0e4dd686bd597b3c6461b798a/run47280432575，源e9c2401a、cfg2d9547c7，依根§8/13只付新q倾线及h=λ²目标选择。已有两网Gram直接用于矩阵区间，不重任何完整空间方向/幅。open已指向spindle新真g四步后、宽环两新实体各自逆标；均未完成。
