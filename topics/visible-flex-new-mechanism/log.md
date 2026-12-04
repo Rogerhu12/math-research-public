@@ -296,3 +296,7 @@ native68公20:13:30/39主200aaf35，私20:13:39/c1ba76da，push20:13:41/5153c4cf
   native71/72/73实际公私pull成功，每次双README未变；最新22:01:55/296b93ec，私2a0cce7c，QUEUE本会话进行中。下一22:24；新实物原始坐标联合求解触发1024367b，未作固定g精化或完成声明。
 
 - 2026-12-04 22:33 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：源 61bca21b、配置 45919544 注册 computations/registered-closed-arclength-torus-with-movable-initial-fibers-and-three-physical-strokes-20261204.json。独立于 474359 六个圆初态切场，本次从全新半径 .348 与可动、三重非中心对称初截面起，以物理闭曲线归一每纤真弧长。每阶段释放该实际首帧诱导的完整 g，按共同物料角比中间与终帧的非平凡两分量，同时变三个世界坐标。三个新行程 .275/.60/.995、两独立全周期布局、9时相/阶段，计算初态直径和全时两号法球/曲率/硬宏弦；源码含完整有限数值拟合及可恢复的实际族。将新增题外workflow visible-r938-moving-first-torus-and-physical-unit-arclength-fibers-20261204.yml，仅用公开Actions，不重原六LS、旧时相扫描、圆管PDE或旧U。
+
+- 2026-12-04 22:50 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：474361新原始材料图完整失败已记1106a2fb；新宽盘母体空间预算及原像路径门32b49370。回较好474319原世界/原g，47440422676以正材料复合、逐阶段重置及实际κ门继续，0旧方向。
+  课题外新增 `.github/workflows/visible-r938-retained-world-composed-good-material-charts-20261204.yml`（f974b64a），为新复合材料图求解与整场输出；全部科学仍仅公开Actions。
+  22:18:48 API限流按退避恢复并补交；native74 NFF立即pull --rebase后推成，native75公22:47:45/55主4b9b05ef、私22:47:54/b8358793，三README及QUEUE均未变；下一23:10，HANDOFF保持进行中。
