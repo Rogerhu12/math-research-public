@@ -5,31 +5,31 @@
 ## The actual function that was tested
 
 The left source was the full 16,384-angle native finite ruling, at distance .008. The right source was the genuine analytic core with
-\[
+$
  S=.568036293251147,\quad \alpha=.7289686567971111,\quad
  h=.99,\quad H=1.20.
-\]
-The independent saved six-jet core data agreed with the new analytic rectangular jet evaluator to \(2.528\,10^{-15}\). The evaluator produces every mixed derivative through radial order two and angular order two from the same analytic position. No old shoulder evolution or old metric-clock search was repeated.
+$
+The independent saved six-jet core data agreed with the new analytic rectangular jet evaluator to $2.528\,10^{-15}$. The evaluator produces every mixed derivative through radial order two and angular order two from the same analytic position. No old shoulder evolution or old metric-clock search was repeated.
 
-At 256 angular labels, each of seven offsets at each rim supplied a contracted center, for 3,584 centers in total. The auxiliary rolling radius was .26. At the left flat rim the radial acceleration was changed by \(-.2N\) in the auxiliary collar before taking its normals; the true original rim was retained separately. A log-sum-exp support used temperatures .0002 and .00002. Its positions and first two radial derivatives were evaluated at 73 Chebyshev radial knots and 1,024 angles. A quintic Hermite interpolant in the radial variable and a finite angular Fourier series defined the interior position. A frequency-dependent radial correction restored the Fourier representation of the three true hard radial traces, with two different base widths, .24 and .42. The minimum correction width was .0025.
+At 256 angular labels, each of seven offsets at each rim supplied a contracted center, for 3,584 centers in total. The auxiliary rolling radius was .26. At the left flat rim the radial acceleration was changed by $-.2N$ in the auxiliary collar before taking its normals; the true original rim was retained separately. A log-sum-exp support used temperatures .0002 and .00002. Its positions and first two radial derivatives were evaluated at 73 Chebyshev radial knots and 1,024 angles. A quintic Hermite interpolant in the radial variable and a finite angular Fourier series defined the interior position. A frequency-dependent radial correction restored the Fourier representation of the three true hard radial traces, with two different base widths, .24 and .42. The minimum correction width was .0025.
 
 Finally the actual native ruling and the actual analytic core replaced this finite field on open collars of width .0003. The transition ended at .0006, with all derivatives computed by the product rule from one position function. Thus the boundary condition here is an identity of functions on an open collar, rather than a replacement of sampled derivative arrays. This identity gives no curvature estimate for the transition.
 
-The provisional reference was the single new quintic radial function on length \(L=1.05\), with
-\[
+The provisional reference was the single new quintic radial function on length $L=1.05$, with
+$
  (P,P_s,P_{ss})_L=(.8193743055868251,.038052729489629455,0),
-\]
-\[
+$
+$
  (P,P_s,P_{ss})_R=(.3783694009168971,-.7458617773788708,
  -1.172637660365885).
-\]
+$
 This was a diagnostic reference for the four new spatial seeds. It was not the failed long two-moment clock in run 47325028063, and it was not the earlier frozen 59903 reference.
 
 ## Results on the complete position functions
 
 Both spatial layouts include independent interior labels and stations inside both exact collars and their transition intervals. Layout A has 65 radial stations and 151 angular labels; B has 93 radial stations and 223 angular labels. Curvature comes from the actual first and second derivatives of the finite position.
 
-| Temperature | Width | Relative Gram error A / B | Maximum absolute principal curvature A / B | Maximum \(\lvert X\rvert\) A / B |
+| Temperature | Width | Relative Gram error A / B | Maximum absolute principal curvature A / B | Maximum $\lvert X\rvert$ A / B |
 |---|---|---|---|---|
 | .0002 | .24 | 1,304,390.52 / 1,123,166.91 | 79,672,625.7 / 187,688,544.1 | 3.26263 / 2.42271 |
 | .0002 | .42 | 1,304,398.08 / 1,123,274.07 | 56,469,590.9 / 187,688,544.1 | 3.35294 / 2.50655 |
@@ -37,28 +37,28 @@ Both spatial layouts include independent interior labels and stations inside bot
 | .00002 | .42 | 3,614,788,944.0 / 2,392,140,093.6 | 19,367,646.6 / 378,478,680.0 | 227.98787 / 185.53717 |
 
 The smallest sampled normalized metric eigenvalue in each case was positive, but this finite observation does not establish immersion at all labels. The signed ball defects at radius .25 were respectively
-\[
+$
  (.06238363927,.06027537226),\quad
  (.06234361222,.06235892584),
-\]
-\[
+$
+$
  (.06241535547,.06241568537),\quad
  (.06239881247,.06181887613).
-\]
+$
 Each pair reports the two normal signs on the same 1,804-point cloud consisting of the annulus, the two poles and reflection in the horizontal plane. It does not include every point in the retained shoulder and receiving core. Positive defects already reject those sampled pairs, and the much larger curvature violations independently reject the target tube.
 
 ## What the enormous spatial radius does and does not mean
 
-For the raw analytic softmax support with centers \(C_i\), temperature \(\tau\), radius \(r\), unit normal \(n\) and normalized weights \(w_i\), the position is
-\[
+For the raw analytic softmax support with centers $C_i$, temperature $\tau$, radius $r$, unit normal $n$ and normalized weights $w_i$, the position is
+$
  X_{\mathrm{raw}}=\sum_i w_iC_i+
  \bigl(r+\tau[-\sum_iw_i\log w_i]\bigr)n.
-\]
+$
 Consequently
-\[
+$
  |X_{\mathrm{raw}}|\le \max_i|C_i|+r+\tau\log M.
-\]
-Here \(M=3584\) and the recorded center radius is .8881584877952521. Thus the exact raw support stays below 1.150 in radius for either tested temperature. The radius 228 in the table cannot belong to that raw convex surface. It is introduced by the subsequent radial/angular representation, hard-trace correction, or collar transition. The existing result does not isolate their individual contributions, so it is not a proof that radial interpolation alone caused the failure.
+$
+Here $M=3584$ and the recorded center radius is .8881584877952521. Thus the exact raw support stays below 1.150 in radius for either tested temperature. The radius 228 in the table cannot belong to that raw convex surface. It is introduced by the subsequent radial/angular representation, hard-trace correction, or collar transition. The existing result does not isolate their individual contributions, so it is not a proof that radial interpolation alone caused the failure.
 
 The selected index zero only means the least bad value under the recorded diagnostic score. It is not an admissible whole carrier. Narrowing the softmax temperature while keeping this finite Hermite-and-correction construction is especially unsuccessful. A next actual construction should retain a single support or a single position as its definition and derive all spatial derivatives from it. Direct homogeneous support coordinates and the two-moment hard-collar restoration lemma give new constructions to test, with their own convexity, metric, and distant-pair obligations.
 
