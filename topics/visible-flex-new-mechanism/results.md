@@ -57,3 +57,12 @@
 - [真负肩和降低的非圆极帽给完整星形球，肩宽增至 .638](results/R938-a-longer-exact-negative-shoulder-and-two-lowered-nonround-caps-fit-a-complete-sphere-with-the-quarter-amplitude-and-diameter-budgets.md)。已证硬部法管、完整球的直径与材料宏幅，自由接环的曲率与共同度量仍待付。
 - [474422 的31次完整空间更新与共同端架实测](notes/2026-12-04-47442249791-thirty-one-accepted-complete-polar-updates-and-the-two-independent-shoulder-frame-fans.md)。两网峰曲率降至 3.518/3.519，固定度量误差 .184/.185。
 - [474448 两个完整负肩延拓与四张新接图](notes/2026-12-04-47444837603-a-longer-true-negative-shoulder-and-four-complete-polar-transitions.md)。两层 Cauchy 真数据已归档。保留至 .60 的完整图在自由接环出现 8.999/10.981 的曲率峰。
+
+## 早肩真实极帽、法管和配准
+
+- [原生早肩与偏心非圆帽的整角距离证](results/R938-a-translated-nonround-cap-clears-the-full-hard-phase-comparison-at-an-earlier-wide-shoulder.md)。环23第一组硬件在共同经长1.65时过全部移相。
+- [以单位法线倾角控制竖向斜率与真实主曲率](results/R938-one-normalized-vertical-slope-closes-the-two-horizontal-supports-and-controls-the-rank-one-part-of-the-true-spatial-curvature.md)。已证秩一曲率分解、两端水平支撑的高度积分。
+- [早肩两张移动水平截面的整环读数](results/R938-translating-complete-horizontal-sections-gives-two-new-wide-annuli-on-the-earlier-shoulder.md)。474407 证水平截面曲率半径为正；独立薄领主曲率峰7.607和8.159。
+- [将所有硬口端向预算与直径联立的凸平移窗](results/R938-one-convex-translation-window-couples-every-hard-meridian-budget-to-the-witnessed-diameter.md)。已证任一允许的帽平移与法管半径同属该凸必要集合。
+- [同一物理方位修复两张真肩的薄领](results/R938-a-common-physical-bearing-reduces-both-narrow-donor-peaks-on-the-translated-wide-shoulders.md)。474435 两个独立细领峰降至4.643和4.487，两真实整环的曲率、球与固定度量仍未达标。
+- [两个新帽姿通过硬圈比较，整环内部弯曲上升](results/R938-two-moved-nonround-polar-caps-clear-the-hard-rim-tests-and-increase-the-interior-bending-of-the-earlier-wide-annuli.md)。474455 新整域实测峰16.550与13.558；两原实体在旧固定度量上有向排除。
