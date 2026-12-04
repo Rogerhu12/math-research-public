@@ -45,6 +45,7 @@ class Arclength:
         def arc(i,a):return float(np.sum(lengths(z[i]+a*br[i])@self.w)/self.N)
         lengths0=[arc(i,0.) for i in range(2)];a,b=lengths0
         L=(a+b+np.hypot(a-b,smooth))/2+extra
+        if not L>max(lengths0):raise ValueError("Common length must exceed both initial lengths")
         pos=[];reports=[]
         for i in range(2):
             hi=.1
@@ -77,12 +78,16 @@ class Arclength:
             converged=abs(err)<=3.e-14*max(1.,L)
             t=np.where(converged,t,np.where((new>lo)&(new<hi),new,(lo+hi)/2))
         t=np.where(x==0,0.,np.where(x==1,1.,t))
+        nodes=start[:,None]+(t-start)[:,None]*self.nodes
+        fitted=cum[ii]+(t-start)*(lengths(velocity(c,nodes))@self.w)
+        max_arc_residual=float(np.max(np.abs(fitted-x*L)))
         x0,v,a=jets(c,t);speed=lengths(v)
         if np.min(speed)<1e-7:raise ValueError('Singular mirror tangent')
         T=v/speed[:,None];N=T[:,[1,0]]*np.array([1.,-1.])
         f=np.sum(N*a,axis=1)/speed**2
         return dict(position=x0,tangent=T,normal=N,curvature=f,original_parameter=t,
-                    min_speed=float(np.min(speed)),computed_length=float(cum[-1]))
+                    min_speed=float(np.min(speed)),computed_length=float(cum[-1]),
+                    max_arc_residual=max_arc_residual)
 
 
 class Pair:
