@@ -153,3 +153,24 @@ $$
 The scalar trial can thus be evaluated directly from the same frozen angular and radial coefficients. If a *new* rotational clock is sought in the material area coordinate $x$, write $g=dx^2/q+q\,du^2$ with $q=P^2>0$. Its curvature is $-q''/2$. Holding $q,q'$ and the scalar two-jet fixed at one station, the pointwise residual is $\det A+q''h^2/2$ at **all** angles. The only clock choice at that station is a shared scalar $q''$. A changed $q$ defines a new metric, whose two hard joins and spatial realization need their own checks.
 
 This construction keeps the scale, material labels, radial clock and both hard registrations explicit. A smooth scalar solution with the correct receiving rotation supplies a whole isometric immersion. Embeddedness, the global diameter, the full two-sided normal tube, and the marked common-metric family still have to be demonstrated on that same physical position.
+
+## One regular free pole removes the opposite frame condition
+
+Suppose the unknown piece is a whole polar disk. Measure meridian arclength $s$ **outward from the pole**, with $0\le s\le L$, $P(s)>0$ for $s>0$. At the rim $s=L$ only, prescribe the true hard collar in its registered world pose. For smoothness at $s=0$ one can take $P=s c(s^2)$, $c(0)=1$, and a smooth scalar in Cartesian material coordinates $(s\cos u,s\sin u)$. For example a finite Fourier mode $m$ has radial coefficient $s^{|m|}a_m(s^2)$. No polar cap embedding, polar second form or particular Euclidean pose at the pole is fixed by the original material-sweep requirement.
+
+Develop $Q^-$ from **one** world frame in the Cartesian pole chart. In a smooth bundle frame its value at $x$ is determined by the ODE along $t\mapsto tx$ with coefficient $x^i C_i(tx)$, $0\le t\le1$. Smooth dependence on $x$ gives a smooth pole gauge for a smooth trial, regardless of its curvature defect. Changing its initial world frame by any proper rotation left-multiplies $Q^-$ by that rotation across the entire disk. Develop $Q^+$ inward from the true fixed rim on $s>0$. Choose the pole frame to make $L(u_0)=I$ in (5) at one chosen material angle. This uses only the free global rotation about $O$, and does not change $f$. The pole height and its world position are now **outputs**. A specified second pose or a separate prescribed pole position would have to be checked in addition.
+
+Put $M_0=\sup |E|R/h^3$ and $a(s)=\int_0^s P(t)\,dt$. The pole-side error bound starts at zero: in a regular frame $\vartheta_u=O(s)$ and the angular derivatives of a smooth gauge vanish at the Cartesian pole. Thus $I^-(s,u)\le M_0a(s)$. The bound on the relative angle becomes
+$$
+    \theta_*\le \pi M_0 a(L).
+$$
+Here the shorter material angle path from $u_0$ has length at most $\pi$. In particular $M_0 a(L)<1$ suffices for the principal logarithm on the entire circle. In (5) choose $\chi$ identically zero in a polar neighborhood and one on the true rim collar. With $R_{\max}=\sup R$ and $c_*$ as there, uniform estimates for the two normalized position derivatives are
+$$
+ \begin{split}
+ d_s&\le R_{\max}|\chi'|\pi M_0 a(L),\\
+ d_u&\le\frac{M_0}{P(s)}
+     \left[\int_0^s(s-t)P(t)\,dt+
+                 R_{\max}\chi(s)c_*a(L)\right].
+ \end{split}
+$$
+At the pole the second bound is $O(M_0s^2)$ since $P(s)/s\to1$ and $\chi=0$. On every remaining compact annulus $P$ has a positive minimum. Formula (3) consequently controls the **whole disk**, with a literal open hard rim, by the uniform scalar residual and explicit constants of the chosen metric and scalar bounds. This supplies positions for a fixed-metric refinement if those residuals and bounds have actually been obtained. Outer-mirror registration, pole placement when constrained, curvature, diameter and the ordered normal balls of the resulting complete carrier remain independent checks. Allowing $P$ to vary to discover a disk does not make those trials a refinement of one fixed $g$.
