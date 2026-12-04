@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/visible-r938-joint-two-material-coordinates-and-true-curvature-after-the-polar-shape-iterations-20261204.yml'
-      - 'topics/visible-flex-new-mechanism/computations/20261204-full-polar-metric-and-both-material-labels-after-the-curvature-and-three-point-updates.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261204-full-polar-metric-and-both-material-labels-with-all-spatial-columns-after-the-curvature-and-three-point-updates.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 90
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/20261204-full-polar-metric-and-both-material-labels-after-the-curvature-and-three-point-updates.json
+      CFG: computations/20261204-full-polar-metric-and-both-material-labels-with-all-spatial-columns-after-the-curvature-and-three-point-updates.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
       PYTHONDONTWRITEBYTECODE: '1'
@@ -59,7 +59,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r938_measure_joint_displacement_and_parallel_tangent_moments_on_the_whole_material_grid_of_a_polar_surface.py
             /topics/visible-flex-new-mechanism/scripts/r938_control_the_entire_covariant_hessian_of_one_cartesian_material_map_while_varying_all_three_true_position_fields.py
             /topics/visible-flex-new-mechanism/scripts/r938_fit_three_global_cylindrical_displacements_and_both_material_maps_to_actual_bending_and_contact_of_the_lowered_polar_surface.py
-            /topics/visible-flex-new-mechanism/computations/20261204-full-polar-metric-and-both-material-labels-after-the-curvature-and-three-point-updates.json
+            /topics/visible-flex-new-mechanism/computations/20261204-full-polar-metric-and-both-material-labels-with-all-spatial-columns-after-the-curvature-and-three-point-updates.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -218,7 +218,7 @@ jobs:
           import hashlib,json,os,runpy,sys,time,traceback
           from pathlib import Path
           root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
-          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='3c3a53712404e5026cfc287b1fdf169445850804'
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='f5da680cdfb16e0e0fb27dd69a9bf4c278253a66'
           for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
               src=(root/k).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
