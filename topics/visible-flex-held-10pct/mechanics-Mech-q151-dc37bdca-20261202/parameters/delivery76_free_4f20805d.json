@@ -1,0 +1,80 @@
+{
+  "commit": "ad8bd63b003e5eba776c3d66268fb6c2305fb2e8",
+  "files": [
+    {
+      "path": "scripts/receive_H040_three_positive_tails_4f20805d.mjs",
+      "bytes": 3025,
+      "sha256": "bfbf3de64ec209db18c9e7b3e1738f2ac1d6e0ccdf57da017a4c360bd7d22eb7"
+    },
+    {
+      "path": "parameters/receive_H040_three_positive_tails_4f20805d.json",
+      "bytes": 556,
+      "sha256": "dd1607794b21e34354345aca6bfd53e3f9d09bffd6deae8d7706c3b985942f3c"
+    },
+    {
+      "path": "results/free_shell_H040_actual_a0_30_45_i9_to23_received_4f20805d.json",
+      "bytes": 4488,
+      "sha256": "19a917983314f313bab2aa256337cd197e981feaeb25a1dd4a6e56a61fecfc0e"
+    },
+    {
+      "path": "scripts/amplitude_H060_five_half_amplitude_L3_inputs_4f20805d.py",
+      "bytes": 5783,
+      "sha256": "f5269519ac61d86b7a708021bf2dc4e1a0989dcef3f728e844d54c0347aaac02"
+    },
+    {
+      "path": "scripts/amplitude_H060_five_half_amplitude_L3_4f20805d.py",
+      "bytes": 11632,
+      "sha256": "589efbb2f5b35bd958115de59606625ca9ace5d4a2507a4a6dfe6cca7f5c0598"
+    },
+    {
+      "path": "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json",
+      "bytes": 3326,
+      "sha256": "36ff73ed36c4e6560fa0284f28c02e76c82b476bf8ffda342f2156af05deb571"
+    },
+    {
+      "path": "parameters/amplitude_H060_five_half_amplitude_L2_to_L3_job_4f20805d.json",
+      "bytes": 586,
+      "sha256": "8e7683582c1f2fcf5c0794fbb4c616e73bfbce8ca292b1f771329f6a5cf1fb6b"
+    },
+    {
+      "path": "scripts/fold_actual_single_phase_virtual_work_4f20805d.py",
+      "bytes": 6387,
+      "sha256": "5a2497fd83b6c90fda6bbef0e0ebd07e8480e176d71986b59fd3b58bdc66d461"
+    },
+    {
+      "path": "scripts/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.py",
+      "bytes": 11201,
+      "sha256": "431dc48e3ca24a709ddf9b4c36f800e982bd25ad9744db5ef9821e8cce8b7052"
+    },
+    {
+      "path": "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json",
+      "bytes": 3656,
+      "sha256": "464523211966847619cadf779578bb45e724467e6dfe925d01f21b718cca938b"
+    },
+    {
+      "path": "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d_job.json",
+      "bytes": 550,
+      "sha256": "4bb49baadf989508736ea871fb193cfd59d5fc4179946e427238ebd3f77cfa6f"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "fold-a60-actual-K65-M9-G3-one-true-phase-direction",
+      "script": "fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json",
+        "--plan-sha",
+        "464523211966847619cadf779578bb45e724467e6dfe925d01f21b718cca938b",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}
