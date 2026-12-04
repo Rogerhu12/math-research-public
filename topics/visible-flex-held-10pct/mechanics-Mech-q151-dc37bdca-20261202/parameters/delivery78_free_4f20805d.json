@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "path": "scripts/receive_fold_a60_actual_M9_single_phase_descent_4f20805d.mjs",
+      "bytes": 4810,
+      "sha256": "07436e67782cbc321dd16e32384394d620cfd5ca3b96cb1d2a7f69b07b7233e3"
+    },
+    {
+      "path": "results/fold_actual_a60_M9_single_phase_descent_4f20805d.json",
+      "bytes": 4774,
+      "sha256": "6b52c79e3c185a4f4b27e90650921bd648ba4e937420a97aa887e9e8e59897b9"
+    },
+    {
+      "path": "scripts/receive_H060_five_actual_half_amplitudes_L3_4f20805d.mjs",
+      "bytes": 4313,
+      "sha256": "8abf870a0b7f2c5b99bdfa140abeb2a64aca534e50f3fa8985becaae035f901f"
+    },
+    {
+      "path": "results/H060_five_actual_half_amplitudes_L2_L3_4f20805d.json",
+      "bytes": 21015,
+      "sha256": "7d4c0ae3c9f08f6472c7d9a3d9c9d3da9b675ef4b7b3386d810c36372dbfd867"
+    },
+    {
+      "path": "scripts/amplitude_H010_W1_full_rank_whitening_4f20805d.py",
+      "bytes": 6569,
+      "sha256": "fc95dfdcb885ac2ae19af132594c7049a50e1b915710cbd07b68f527b6e4d211"
+    },
+    {
+      "path": "scripts/amplitude_H010_W1_restore_metric_and_correct_4f20805d.py",
+      "bytes": 7888,
+      "sha256": "6f9ef503fddb98bf90205416e1d009ae2f63b01a33fa467c453d00b0464986d6"
+    },
+    {
+      "path": "parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_4f20805d.json",
+      "bytes": 2529,
+      "sha256": "0e14369f864971e8e11e0d6613a7a4c907b586bf375d7529d451627fd3b3a926"
+    },
+    {
+      "path": "parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_job_4f20805d.json",
+      "bytes": 607,
+      "sha256": "b250919a78da6728723a572958fa6fcabab37d8fda1acdd6dfed7a7e0e32e01b"
+    }
+  ],
+  "jobs": [
+    "parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_job_4f20805d.json"
+  ]
+}
