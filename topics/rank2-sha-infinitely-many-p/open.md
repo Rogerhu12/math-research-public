@@ -50,6 +50,15 @@ R1120同一Euler primitive在第二Gaussian中心失算术性，不能以多中�
 
 **原 CLS 第四位矩阵的新边界。** [R1136](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md) 保留 E17 的原 torsion trace，证明实际加权旧标量 \(B_J=\sum_{j\le J}(1/6)_j/(1/2)_j\,[z^j](g\log U)\) 满足 \(\log\operatorname{den}(B_J)/J\to\infty\)。每个固定 n≡1 mod6 的真实非中央 Hecke 值迫 q≈6J/n 上精确估值 −n；不能靠假设所有原 Sha 坏来省掉这些分母。高接触 μ6 构造确能把整个原值放入 Hilbert 矩阵并冻结四位，但任意 CRT 校正的粗大小/非零论证也适用于无条件重校准，尚非原跨 p 判据。有限平坦取值在第二位的高秩误差已找到；继续原同源映射迹、保实际校准的行列式消去及完整 C_q，不重复这些被排除的简化。
 
+
+**新的固定函数完整和。** [R1138](results/R1138-the-original-fourth-digit-as-a-self-dual-etale-torsion-sum.md) 已把原 E17 临界值完整写为单位乘
+\[
+ \sum_{a\in(\mathbf Z/p^4)^\times}a^{p-1}g(aQ_4/f)\pmod{p^4},
+\]
+其中 g 就是原同一个有理 primitive，Q₄ 为另一 ordinary 轴的 étale p⁴-torsion generator。全 char-0 Fourier mass、固定 Gauss 符号及常数零已付；须证明任意 X 以上存在 p 使整个和非零。单位 summands 的数目、满 normal basis、Frobenius eigenline、非平凡有限 character 值均未证明指定 moment。已核一般 rank-four 的同 j=0 源可无条件有 p⁴ 整除，故后续必须利用 E17 本原导子等实际内容。
+
+[R1137](results/R1137-four-torsion-centers-carry-the-same-original-cls-value.md) 同时给原四个中心 z=0,∞,1,1/9 的精确值，以及六个真实字符函数。全 orbit 或固定递推消元可同时杀原值，坐标缩放须付有限处成本。新的多中心方法必须构造同一个真正非有理解析 germ 的全局算术展开，或在 R1138 的整体和上给新约束，不能只重置各中心的积分常数。
+
 ## 五、原其它分支保持开启
 
 - **E137 proper及中央位。** R1086全部无进位中央平方根同一首位；原v_p(R_{p+1})=1须无穷p，两共振不抵消不等于某首位非零。R1087高权两生成元条件与原Sha[p∞]=0等价，较高Smith因子非原usual因子。

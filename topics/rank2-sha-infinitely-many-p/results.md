@@ -4,6 +4,10 @@
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
+- **R1138（已证明）**：[整个原第四位是自对偶普通扭点的完整加权和](results/R1138-the-original-fourth-digit-as-a-self-dual-etale-torsion-sum.md)。实际原 g 的每个非平凡 Amice mass 在特征零恰为固定符号乘 \(\bar\pi^{-m}g(aQ_m/f)\)；同源范数/Weil reciprocity、导子 Gauss 对偶及常数 \(L(E,1)=0\) 全付。m=4 给整个原 CLS 判据的 p-unit 比较，无 moving-degree source；无穷 p 的整体和非零仍未证。
+
+- **R1137（已证明）**：[四个真实扭点中心读取同一个原 CLS 值](results/R1137-four-torsion-centers-carry-the-same-original-cls-value.md)。原导子在2、3处本原给全部平移迹零；z=0,∞,1,1/9 的6倍阶导数系数为1,−1/3,−1/2,1/6。六个字符函数、真实极点、扭线丛和缩放成本均已付；它们不自动给独立全局算术中心。
+
 - **R1136（已证明）**：[原非中央 Hecke 值迫实际加权旧对数的分母超线性增长](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md)。E17 原 weight-five torsion trace 的有理 primitive g 和固定 beta 核给 B_J；每个 n≡1 mod6、n≥7 在 q≈6J/n 的完整首块恰读出非零 L(ψ̄ⁿ,n)，使 v_q(B_J)=−n。不交素数区间及 PNT 给 log den(B_J)/J→∞。无 Sha 假设，关闭此实际标量的线性高度捷径；不对一般完整行列式作未经证明的下界。
 
 - **R1135（已证明）**：[固定有理点的普通素数非整除深度与计数](results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md)。每大 Gaussian 素数范数 ℓ 给原固定点的普通见证 p，ord(P mod p)∈{ℓ,2ℓ} 且 d∤v_p(log P)；Faltings 覆盖与正则高度给计数 liminf 常数 1/(4ĥ(P))。付 Gaussian 惰支持排除、残余特征排除、覆盖连通及属、原深度等式、计数和 strict usual Selmer 精确列；不把点局部深度当 Sha 余秩或调节子非零。
