@@ -2,60 +2,50 @@
 
 会话：Astra-rank2-Sha-e3e96b8a-20261205。**主目标未完成，正在继续研究。**
 
-## 目标
+## 目标与完整接续
 
-固定一条 $E/\mathbf Q$，证明其 Mordell–Weil 秩至少二，并对无穷多个不同素数 $p$ 证明整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。固定有限曲线族的存在论证也足够；变曲线、有限素数样本和条件非零均不完成。
+固定一条 \(E/\mathbf Q\)，证明秩至少二，并对无穷多个不同 \(p\) 证明整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 有限。固定有限曲线族及抽屉原理允许。有限样本、变曲线和条件非零不完成。
 
-## 接手与已有前沿
+本会话至第四位矩阵前的完整交接原样保存于 [HANDOFF-before-matrices-20261205.md](HANDOFF-before-matrices-20261205.md)，继续链接 [接手时原样归档](HANDOFF-before-R1132-20261205.md) 与此前全部归档。当前 [open](open.md)、[GAPS](GAPS.md)、[results](results.md) 保留全部未解入口。已登记结论不重做。
 
-前会话 Astra-rank2-Sha-e59f2d70-20261204 至 R1131 的完整交接原样保存于 [接手归档](HANDOFF-before-R1132-20261205.md)。该文件继续链接至 R1129 交接及全部旧 open；未撤销任何未解分支。当前 [open](open.md)、[GAPS](GAPS.md)、[results](results.md) 是入口。
+## 当前已付结论
 
-- R1089、R1102–R1104：原 weight-one 射线标量 $a_p\ne0$ 等价于固定基域整个通常主部有限，并读取其整不变因子；跨素数非零尚未证明。
-- R1121–R1122：指定原辅助族的忠实解析秩一、完整点格及有限 Sha 已接合；基域可除部分仍可贡献残余维数 $d$，不再将“解析族与 Artin 族交集”列作缺口。
-- R1126–R1129：任意深单射线、双迹核和同一无分歧中间域整群已算清；原基域可除范数源仍欠，原 source/target 不可调换。
-- R1130：指定原点的任意深无分母范数、指定旧类的整个 WC 限制核；两轴无 mixed 点时不能凭各自范数推联合深 cap。
-- R1131：同一真实 $C_p^2$ 平面的全部 $p+1$ 个度 $p$ 子域有同一预指定原残余线；每个忠实迹核 Sha 为零，局部点指数为 $\pi^\epsilon$。全平面整格是最新接续处。
-- 原 CM 全局函数、复合单位和移动点的跨 $p$ 非零分支继续；既有长轨、$\mu=0$ 和对数独立不等于指定末端非零。
+- R1089、R1102–R1104：原 weight-one 射线标量/同一紧交替标量 \(a_p\ne0\) 等价于固定基域整个 usual 主部有限，并读取整不变因子；仍缺跨 \(p\) 非零。
+- R1121–R1122 的实际忠实解析秩一族及 whole 相对 Sha 已接合；旧 Div 仍能贡献残余维数。R1126–R1131 的任意深纯射线、真实 mixed 平面、指定点范数和旧类 WC cap 已有完整证明。
+- **R1132–R1133**：同一全平面 trace 的 whole Sha 被 \(p\) 杀；严格原线使真实格落 \(J^2\)，整个 WC 核被 \(p\) 杀且旧 Div 的 \(p\) 阶全范数为零。非严格 \(p^2\)-cap iff \(K=J\)，仍不能自己给原余秩矛盾。
+- **R1134**：真实严格长度轮廓恰 \((2,1,\ldots,1)\)，所有循环 faithful trace 的 whole Sha=0；同循环资料的 \(uJ/uJ^2\) 可有不同全平面 cap。即使真实可除 \(p^2\)-cap 成功，\(\operatorname{cor}\operatorname{Div}(U)[p]=pH\) 仍与旧正余秩相容。反射包括 \(\mu_p\) 的符号，已补清，无定理撤回。
+- **R1135**：固定 Gaussian 非挠有理点，对每大分裂辅助 \(\ell\) 有普通 \(p\) 使残余阶为 \(\ell\) 或 \(2\ell\)，且点对数深度不被指定 \(d\ge2\) 整除；计数为 \(\gg\log X/\log\log X\)。此深度不决定 strict usual Selmer 余秩或原高度调节子。
+- **R1136**：[原非中央 Hecke 值迫加权旧对数的分母超线性增长](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md)。E17 原 weight-five torsion trace 的有理 primitive \(g\) 给 \(B_J=\sum_{j\le J}\beta_j[z^j](g\log U)\)。每个固定 \(n\equiv1\bmod6\)、\(n\ge7\)，在 \(q\asymp6J/n\) 的完整首块恰读出非零原 Hecke 值，故 \(v_q(B_J)=-n\)；不交素数区间给 \(\log\operatorname{den}(B_J)/J\to\infty\)。没有 Sha 假设，也不对完整混合行列式作未证下界。
 
-## 本会话新结论
+## 正在推进的原输入
 
-- **R1135**：[固定原有理点的普通素数深度](results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md)。每个固定 d≥2、每个大分裂辅助 ℓ 都有普通 p 使 ord(P mod p)∈{ℓ,2ℓ} 且 d∤v_p(log P)，计数 liminf≥1/(4ĥ(P))·log X/loglog X。Gaussian 共轭排除惰支持，固定高属覆盖给存在，实际高度给计数。严格 usual Selmer 仍有余秩 1+c_p；点深度非整除不控制原 c_p，未给 Sha 成功素集。
+1. **原 CLS 第四位。** \(j=0\) 的六重对称给高接触多项式 \(W\)，其在旧极点取一；实际多项式 \(H_N=N^{-1}\int r(W^N-1)\) 满足 \(D^{p-1}H_N(O)=-D^{p-1}g(O)/N\)。原整个临界值被放进 Hilbert 矩阵。完整四位可冻结，但任意 CRT 校准的粗大小/非零论证亦适用于无条件重校准，尚未给原非零。R1136 排除加权旧对数标量的线性高度捷径。
+2. **改变实际极点。** 正在研究原同源映射 pretrace、低阶挠点处的有理坐标及 \(W=g^2/(\lambda^2+g^2)\) 的固定放大函数。后者实轴有界，primitive 是有理 Laurent 项加一条实际对数；仍须完整四位比较与所有周期、分母成本。不能把模 \(p\) Cartier 恒等式直接升到模 \(p^4\)。有限平坦取值模型在第二位已出现高秩误差。
+3. **完整 \(C_q\) / 原四色乘积。** 邻题 c9c9d1e4 R1、053b0974 R3 已包括所有好奇 \(p\) 和任意深度；每有限 \(S\) 只须在整个 \(q\equiv-1\bmod4\prod S_{\rm odd}\) 级数找到 \(C_q\ne0\)。原平均 \(\log\operatorname{ord}C_q\) 或分数矩无界也足够。93e06dda 的固定 \(p\) 读数及有限多 \(p\) 同步已登记。c9 的完整乘积有固定二元 theta 表示，但非零分项、素因子和方向 lift 不代替全乘积的剩余类。
+4. **固定全局差分与真范数。** R1113 全盘整性仍要付全部共振 tame/wild 分支；R1120 只关闭同一 Euler primitive 的第二 CM 算术中心。多 dilation 的剩余域线性独立可过滤部分共振，尚无全部地方的净成本。若继续真实平面，须同一原 target 的独立余秩/范数上界，不能把更深 cap 自己当矛盾。
 
-- **R1134**：[真实例外严格方向](results/R1134-one-exceptional-strict-direction-in-a-genuine-ring-class-plane.md)。同一真实平面一个方向严格长度恰二、其余恰一，每个循环迹核 whole Sha=0。二阶双向 cochain 与三点插值排除第三层；同循环数据的 uJ/uJ² 模型证明该轮廓不决定全平面 cap。即使实际可除 p²-cap 成功，cor Div(U)[p]=pH 仍与旧正余秩相容，不能单独完成目标。
+专职 global_frontier 只维护全局缺口、邻题和主文献；horizontal_nonvanishing 负责原函数/挠点高精度；integral_gluing 负责实际形式核/分母及有理放大函数。均为 gpt-6.2-astra / ultra，继续并行。
 
-- **R1133**：[同一原平面的整 WC 核与严格半线性障碍](results/R1133-maximal-order-capitulation-and-the-strict-semilinear-obstruction.md)。全阶 H¹ 类等价于实际迹零格是增广格；严格原线的复共轭作用排除它，整个原 WC 核被 p 杀且原 Div 的 p 阶全范数为零。非严格旧 Sha 线有 p² 核 iff K=J，成立时核恰 W/p²、p 倍恰旧线；仍须原 Sha 的可除成员资格。由此关闭整个 R1131 严格平面范数路线。
+## 已保存的尝试与证书
 
-- **R1132**：[同一全平面迹核与真实增广格](results/R1132-the-full-plane-trace-kernel-and-its-actual-augmentation-lattice.md)。全部实际循环子域的限制/范数满足 fg=gf=[p]；整个 Sha(B_U/I)[p∞] 被 p 杀且有限，pJ^s+J^(p−1+s)⊂K⊂J^s。严格原线的旧一阶系数路线已关闭；非严格时一阶系数生成等价 K=J。没有由此断言原基域有限。
+- [实际 MST 高度分子](notes/2026-12-05-fixed-point-depth-and-the-global-height-numerators.md)：精确四次局部缺陷保留整体 Fermat 分子。E39、\(p=15289\) 的原点深度均一，而真实 MST 调节子估值一；公开 [Actions 47430627927](https://github.com/Rogerhu12/math-research-public/actions/runs/47430627927) 成功，源及日志 hash 在笔记。没有从有限证书推无穷性。
+- [形式可除模型与真塔](notes/2026-12-05-formal-divisible-models-and-the-tower-mismatch.md)：任意旧余秩的形式模型和实际 cyclotomic 塔的差异。
+- [形式对数 Hankel 比较](notes/2026-12-05-formal-log-hankel-determinants.md)：精确连分式积及分母常数；没有从原坏 Sha 到该矩阵降秩的桥梁。已发表 0e67372554494e76e82ea3e55b98fbdf57072c08。
+- 原完整 \(C_q\) 的正能量/对角项消去、有限平坦误差、第四位校准及新构造的工作稿继续保存；完成的符号证明逐条发表，未核数表不用作项目结论。
 
-## 本会话正在做的事
+## 规则、同步与运行记录
 
-1. R1132–R1134 已完成统一/例外严格轮廓的真实局部与整格比较。停止把更深 cap 当独立矛盾；若继续此支，必须给同一 U/I 上约束原 c 的独立上界。优先检验邻题完整 C_q：c9c9d1e4 R1 已允许所有好奇 p，每个有限 S 只须在整个 q≡−1 mod 4∏Sodd 级数找 C_q≠0；053b0974 R3 给 supersingular 长度。93e06dda R3/R4 的固定 p 最优读数/有限多 p 同步已登记，不重做。原平均 log ord C_q 或分数矩无界也足够，尚未证明。
-2. R1135 已给原固定点真正跨 p 非整除及计数，但原高度证书用 p-unit 的整个 Fermat 加权和，分母深度已被归一化消去；下一输入必须控制原整体高度分子/完整 C_q，不能把点深度的奇性当调节子奇性。原复合除点纤维单位分支保留完整角色及有限精度问题。
-3. 当前并行主攻原 CLS 第四位的固定矩阵。j=0 的六重对称允许高接触函数在全部原极点取同值，并把新极点放在二阶挠点；尚欠模 p⁴ 的移动微分到固定矩阵比较。原 Gaussian 形式对数的精确 Hankel 积与分母渐近已存 notes，仅作比较，不是原 Sha 判据。专职全局代理继续核对邻题与主文献；另两代理负责原源函数/高接触构造及完整精度核；均为 gpt-6.2-astra / ultra。
-
-## 运行与规则读点
-
-- 私库 QUEUE 已由本会话更新为进行中，提交 058255bfb14eab444a9486fd2eafb2accffb747a；研究仍只在公开库。该跨目录改动亦记入本题 log。
-- 两库首次 native partial clone 后执行器重置；第二次重建因共享磁盘满失败。第三次已恢复：公开于 2026-12-04 20:25:19 UTC、私库于 20:25:25 UTC 完成真实 git pull --rebase，两次 README 差异为空。公开接手的 API ref 更新遇并发 GraphQL 错误，未当作发表成功；转由恢复的终端提交。
-- 已完整读两库根 README、本题 README/HANDOFF/open，读近期 log 和 notes 入口；规则 blob 与前会话相同。每次 native pull 后均继续比较根及本题 README；至少每小时重试同步。下面 API 核对点只表示读取，不表示 pull 成功。2026-12-04 20:51:40 UTC 公开 native pull 已恢复至 2e70b4e51f2581a0435bdb9fd39a4a35ab000335，两 README 无变；R1133 的 API 发表已进入本地。私库后续 fetch 多次 signal 9；改为 tree:0 的浅部分克隆后，于 2026-12-04 21:04:02 UTC 真实 pull 至 f0f0527ecf9e99b1175c4973ba39078f0558ebfd，根 README blob 仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE 状态未变。
-- 公开已读 main：f161f7046f8f9fded96ed06de6fd9471cf287c98；根 README blob b9484a599d60e395cafa7258690df32bca330fc2，本题 README blob 01d1b899d1a0e0984c746019a952064400614199。
-- 私库已读 main：e9bc06ef43573225a466c16660763eb18fcbaa11；根 README blob f91824ac60d4bc6180e9920d249caacfde83f714。
-- 时间：2026-12-04 20:20:58 UTC（用户日期 2026-12-05，Asia/Taipei）。
-- 每条完整新结论单独提交推送，不 force；终端恢复即优先 native git。API fallback 同样用最新 main 为父提交并只作 fast-forward。凭据仅临时命令行，不入文件。
+完整读根 README、课题 README/HANDOFF/open、近期 log 和 notes 入口；旧结论依引用补读。读过的规则 blob：
+公库根 b9484a599d60e395cafa7258690df32bca330fc2；
+课题 36f50420c011fb3fe8778771f7f93e56311d674e；
+私库根 f91824ac60d4bc6180e9920d249caacfde83f714。
+每次真实 pull 后比较根及课题 README，变化仅读差异并立即执行；至少每小时同步，失败持续重试且继续数学。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实 pull：2026-12-04 22:20:27 UTC，已读 b5065646b63dc84e2bc3d41926a7573ac07d1481；根/课题 README 无未读变化。
-私库真实 pull：2026-12-04 21:04:02 UTC，已读 f0f0527ecf9e99b1175c4973ba39078f0558ebfd；根 README 无变，QUEUE 本会话已登记。
+公开真实 pull：2026-12-04 22:56:25 UTC，已读 22fa18e0bfa5154478a32d330ccd3277140cbabd；根/课题 README 无未读变化。
+私库真实 pull：2026-12-04 22:49:53 UTC，已读 dcf577170a436e58d48248c13f123dce05ebc81a；根 README 无变，QUEUE 本会话已登记。
 <!-- END_NATIVE_RECEIPTS -->
 
-- 2026-12-04 20:38 UTC：exec-server 连续 502；R1132 已确认 native 推送 31474d52220a4d39b5af826a73a6d7b308530eba。依根规矩用小文本 API 发表 R1133；规则 API 核对 main 23e4e8f50721f10fbe0a05c49f78d445b0e65b49，两 README blob 均无变化。这是 API 读取点，不冒充 native pull。
+私库 QUEUE 初次更新提交 058255bfb14eab444a9486fd2eafb2accffb747a。研究文件只在公库。此前公开真实 pull 为 22:20:27 UTC；私库因执行器 502、fetch 超时、浅边界缺对象而延误，保留旧 clean clone 后重新作 depth-one/tree:0 部分克隆，再真实 pull 成功。核对新 clone 和状态后仅移除本会话多余 clean clone，未删他人目录或未提交资料。
 
-- 2026-12-04 21:18 UTC：R1135 第一次本地写入失败，完整文本保留；执行器恢复、共享盘空余恢复后继续 native 发布。规则 API 核对 45db0d31d1d0c434ef255811a766a9fd5b24d5fb，两 README blob 均同上；此 API 点不代替真实 pull。
-
-- 2026-12-04 21:39 UTC：保存实际 MST 高度缺陷、形式可除模型和真实塔不相容的尝试于两篇 2026-12-05 notes；R1134 明确包含 μ_p 符号的 rational Cartier 反射，无定理撤回。公开 Actions 47430627927 已证明 E39、p=15289 的原点及两点深度均一，而真实 MST det 的估值恰一；源/hash 在高度 notes，有限例子不作主目标进展。完整 C_q 的对角主项恰被权重消去，继续实际非对角和；不重复仅整行非零。
-
-- 2026-12-04 21:49 UTC：exec-server 持续 502，按根规矩保留小文本 API 通道发表已完成的整数证书；API 规则读取 main 3c18b81e89ffd4940e30a357105487d826058b2c，根/课题 README blobs 未变，此点不代替真实 pull。正在核对 Bachmann 新行列式方法能否用于原 CM 标量，经典 base-2 非 Wieferich 无限性本身不完成本题。
-
-- 2026-12-04 22:18:18 UTC：执行器持续 502，私库小时 pull 已实际重试但进程未能启动；终端恢复后立即补 pull。API 已核对公库 2c687659b512e980e887cd54c4c265f15450c39b、私库 6c995b55f97d4ab43054c6a7c335f03a6841a92b，三个 README blob 均未变，QUEUE 仍为本会话进行中。这是 API 读点，不计真实 pull。保存 [形式对数 Hankel 比较](notes/2026-12-05-formal-log-hankel-determinants.md)，未声明原 Sha 非零。
-
-- 2026-12-04 22:28 UTC：公开 native pull 一度恢复成功（见上）；私库 pull 超时，随后执行器再次 502。API 22:18 返回速率限制后已退避，本次再试；本地 add/commit 的退出状态因断线未能确认，恢复后先核对，不能把它记成已推送。
+终端失败期间 API 顺推小文本，API 读取不冒充 pull。22:18 的 API 限流已退避；Hankel 文本的本地 add/commit 因断线未完成，已用具名 stash 保留，随后真实 pull 纳入 API 提交。根/课题规矩仍无变化。所有新数学计算只在公开 Actions；凭据仅临时命令行，不进文件。逐条新结论提交推送，不 force；非快进立即 rebase 重试。

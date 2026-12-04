@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
+- **R1136（已证明）**：[原非中央 Hecke 值迫实际加权旧对数的分母超线性增长](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md)。E17 原 weight-five torsion trace 的有理 primitive g 和固定 beta 核给 B_J；每个 n≡1 mod6、n≥7 在 q≈6J/n 的完整首块恰读出非零 L(ψ̄ⁿ,n)，使 v_q(B_J)=−n。不交素数区间及 PNT 给 log den(B_J)/J→∞。无 Sha 假设，关闭此实际标量的线性高度捷径；不对一般完整行列式作未经证明的下界。
+
 - **R1135（已证明）**：[固定有理点的普通素数非整除深度与计数](results/R1135-ordinary-primes-with-nondivisible-depth-of-a-fixed-rational-point.md)。每大 Gaussian 素数范数 ℓ 给原固定点的普通见证 p，ord(P mod p)∈{ℓ,2ℓ} 且 d∤v_p(log P)；Faltings 覆盖与正则高度给计数 liminf 常数 1/(4ĥ(P))。付 Gaussian 惰支持排除、残余特征排除、覆盖连通及属、原深度等式、计数和 strict usual Selmer 精确列；不把点局部深度当 Sha 余秩或调节子非零。
 
 - **R1134（已证明）**：[同一真实平面的一个例外严格方向](results/R1134-one-exceptional-strict-direction-in-a-genuine-ring-class-plane.md)。实际严格长度轮廓为 (2,1,…,1)，每个 cyclic trace 的 whole Sha 为零；固定 D 双侧提升、两位 commutator、三标量插值及真 Kummer 局部条件给完整构造。uJ/uJ² 留同循环整格及共同 cap 线而全 H¹ 分别 p²/指数 p；原点分支仍不可能有 p² WC 核。即使实际可除 cap 成功也仍容纳原正余秩，主目标未解。

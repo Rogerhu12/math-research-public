@@ -48,6 +48,8 @@ R1120同一Euler primitive在第二Gaussian中心失算术性，不能以多中�
 
 [R1124](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)进一步给每固定k的所有moving节点支持，在每大λ下于同一K^ab模λ独立（允许先商tors），条件log²ℓ=o((Nλ)^(1/k))；ℓ=p或多项式辅助ℓ均涵盖。原整体residual relation最小支撑趋∞。[R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)已把真实点轨推进到每个大p至少(p+3)/2的长度。完整Gauss算子只在椭圆点的canonical height上给p倍范数；仍须付指定tame投影的非零和小高度，再连到完整原平均及Euler积分，不能把乘法单位的对数高度当二次配对。
 
+**原 CLS 第四位矩阵的新边界。** [R1136](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md) 保留 E17 的原 torsion trace，证明实际加权旧标量 \(B_J=\sum_{j\le J}(1/6)_j/(1/2)_j\,[z^j](g\log U)\) 满足 \(\log\operatorname{den}(B_J)/J\to\infty\)。每个固定 n≡1 mod6 的真实非中央 Hecke 值迫 q≈6J/n 上精确估值 −n；不能靠假设所有原 Sha 坏来省掉这些分母。高接触 μ6 构造确能把整个原值放入 Hilbert 矩阵并冻结四位，但任意 CRT 校正的粗大小/非零论证也适用于无条件重校准，尚非原跨 p 判据。有限平坦取值在第二位的高秩误差已找到；继续原同源映射迹、保实际校准的行列式消去及完整 C_q，不重复这些被排除的简化。
+
 ## 五、原其它分支保持开启
 
 - **E137 proper及中央位。** R1086全部无进位中央平方根同一首位；原v_p(R_{p+1})=1须无穷p，两共振不抵消不等于某首位非零。R1087高权两生成元条件与原Sha[p∞]=0等价，较高Smith因子非原usual因子。
