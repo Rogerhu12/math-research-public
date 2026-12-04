@@ -1,0 +1,30 @@
+# Both open wide rims are present on a complete returned annulus with sampled curvature below the design bound
+
+The lower Cauchy field and upper scale-two polar disk coincide with the new physical surface on open pieces. Outside the two corrected strips the image is the previously selected .0017 canal. The smallest physical curvature peak among the three new choices was **3.286727**, compared with the design limit $1/.30049$. Its largest measured origin radius was **1.476996**. At radius $.30049$ the two reported ball penetrations were at most $1.50\cdot10^{-15}$. The full paired layout contained the changed physical strips, both material grids, retained earlier canal sites, the returned disk, the lower rim and their horizontal reflections. The continuous tube certificate below applies to the **two centerlines**.
+
+The [preceding three returns](2026-12-04-47342225466-three-complete-open-wide-rim-joins-in-one-physical-transverse-coordinate.md) all had a peak at $.66$ of the return width. In this run the square of the compressed physical distance and its first two derivatives vanish at the outer end. After the short initial integration the polynomial for half this square is $(1-x)^6[a+(6a+b)x+(21a+6b)x^2]$ with $x$ the remaining normalized distance. Its initial value and first derivative agree with the initial integral and its initial second derivative vanishes. The small actual differences in height and secant slope at the rim return separately over the broad interval. The scalar normal height is taken in the same spatial tubular chart on both pieces.
+
+| Core scale | Outer extent | Actual open donor width | Lower / upper physical peak | Maximum inward / outward penetration at $.30049$ |
+|---:|---:|---:|---:|---:|
+| .0000012 | .0064 | .00000030 | 3.288883 / 3.286491 | $2.67\cdot10^{-15}$ / $2.73\cdot10^{-15}$ |
+| .0000034 | .0086 | .00000085 | 3.288605 / 3.286253 | $2.95\cdot10^{-15}$ / $2.95\cdot10^{-15}$ |
+| .0000080 | .0104 | .00000200 | 3.286727 / 3.284611 | $1.34\cdot10^{-15}$ / $1.50\cdot10^{-15}$ |
+
+The earlier six-field comparison of these two input pieces with the hard rims was within $4.91\cdot10^{-15}$. On each new literal material band the six differences from its actual open donor were zero at the displaced test labels. The selected lower and upper charts retained projected oriented areas above $1.025603$ and $.373257$. The two evaluations of the physical projection identity agreed within $1.56\cdot10^{-15}$. The two signed-offset flow minima were $.15805879$ and $.41517821$. On the selected surface the test at $.286$ was within $1.39\cdot10^{-15}$ on both sides. At the larger auxiliary radius $.3058$ the inward penetration was $.000012869$. The two full material grids retain ring-RMS Gram errors $12.63564$ and $12.04294$ and phase errors $1552.9831$ and $737.4890$. A large common-metric discrepancy remains even with the open physical boundaries in place.
+
+## Verified tubular neighborhoods of the two represented Fourier rim curves
+
+For each of the two finite full angular curves $\Gamma$, its normal disk bundle is injective through **radius $.06$**. The calculation used all 1024 angles, all original Fourier coefficients and all cyclic separations. The integer trigonometric table was checked against Arb. Bounds for each component and its derivative across an angular cell used the full differentiated Fourier coefficient sum.
+
+Let $v$ bound $|\Gamma'|$ from below and $M,G$ bound $|\Gamma'|,|\Gamma''|$ from above. For two different feet with nearest-grid index separation at most $m$, the second derivative of half squared distance to a shared normal point has lower bound $v^2-G(\delta+M\pi(m+1)/1024)$. Both feet would be critical points on this interval. For larger index separation all grid chords were exhausted, with both endpoint errors charged. The lower rim used $m=20$, local second-derivative floor $.57367421$ and far-chord floor $.12480517$. The upper used $m=53$, local floor $.08648811$ and far-chord floor $.12065965$. Each far floor exceeds $2\delta=.12$. The farthest reported selected chart point was $.010610$ from its rim. These exact curve statements and finite surface measurements leave open the uniform second-form and reach inequalities for the complete physical surface and the transition from the archived Cauchy and disk inputs to the true ODE solutions.
+
+## Actual execution
+
+[Run 47343979692](https://github.com/Rogerhu12/math-research-public/actions/runs/47343979692), [job 145078745805](https://github.com/Rogerhu12/math-research-public/actions/runs/47343979692/job/145078745805). Two new directed Fourier centerline certificates and three new full spatial return choices. Previously run material fits, Cauchy developments and return choices were reused without recomputation. The centerline source is `c3a5efe63f167bd6af544a8dea90eab82f984114`, new physical core `ce49f76cf0386c0416638b08138bc55c9cb6333e`, entry `f664f3c47129c56e2397a48f2d7f5ff844284309`, configuration `d73679aee7733e38aca6a6b2efbb847e8ec344ed`, workflow `5180328baf6b01dbdc416da22e5da39dfaa37a78`, trigger `659a7d000e2ac6c5dcfcf22a9411dc2e5892e2c7`. Inner scientific time 141865010677 ns and outer command time 142389379426 ns. [Artifact 15846152647](https://github.com/Rogerhu12/math-research-public/actions/runs/47343979692/artifacts/15846152647) has 2513721 bytes with SHA-256 `50a2a4f4a8575e360c811c02c4274451f46551fefed7eb747a440365e5bcef4e`. The summary has 17493 bytes with SHA-256 `d4372df2f100061da90dc1a7711f7e8b9ce8ebda691c82b2f49e1fdbb70eb954`.
+
+| Selected field | Bytes | SHA-256 |
+|---|---:|---|
+| wide-compact-return-material-0.npz | 434448 | `eb287365ecca840d7da7f49cd1ccea31e69db8f48507a73ea07c9e1c20286fd6` |
+| wide-compact-return-material-1.npz | 830757 | `8eb0fb5de0a55c214df58bfe3bb6dd6144f2ff918b3028d126ad87335a53cc99` |
+| wide-compact-return-section-0.npz | 625308 | `d5ffd6c757352640e522e3e16a4a7bab9fc22a2df1397bb0c24772564d6c2408` |
+| wide-compact-return-section-1.npz | 626257 | `dc03a7e47b669f6796c3534c8b2562cbc65a964f82abced70357400b891d135f` |
