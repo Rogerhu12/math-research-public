@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
+- **R1133（已证明）**：[原平面的整 WC 限制核与严格半线性障碍](results/R1133-maximal-order-capitulation-and-the-strict-semilinear-obstruction.md)。G=C_p² 的全增广有理表示格 C 有全阶 H¹ 类 iff C≅J；真实嵌入即 K=uJ。严格全方向 π 指数要求 u 的线性因子在全部 F_p 角非零，半线性复共轭却迫其为 F_p 射影点，矛盾；故整个 WC 核被 p 杀、旧 Div(U)[p] 全范数为零。非严格旧 Sha 分支 p² 核 iff K=J，核恰 W/p²、p 倍恰 Wa，仍未付可除成员资格或跨 p 非零。
+
 - **R1132（已证明）**：[全平面迹核的整个初级群与真实增广点格](results/R1132-the-full-plane-trace-kernel-and-its-actual-augmentation-lattice.md)。同一 R1131 平面的实际限制/范数给 fg=gf=[p]，故整个 Sha(B_U/I)[p∞] 被 p 杀且有限；真实点格满足 pJ^s+J^(p−1+s)⊂K⊂J^s。严格原线的两个一阶系数必全零；非严格时两个独立系数恰等价 K=J。未约束原基域可除余秩，继续真实原来源。
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）

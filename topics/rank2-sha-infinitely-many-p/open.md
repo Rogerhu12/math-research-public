@@ -26,7 +26,7 @@ R1122已把原upper轨精确为r=p−h−1+ε，原先剩余的一格是1−ε�
 
 [R1130：指定原点的无分母范数与指定旧Sha线的整个限制核](results/R1130-a-prescribed-original-point-is-an-integral-norm-and-an-old-sha-line-is-the-exact-capitulation-kernel.md) 已付任意深原点精确norm及完整WC cap线；原点供体全permutation点格、原类供体MW⊕augmentation，纯两轴仍无法多cap一层。继续同一平面全部projective angles的真rank-one点与p局部整数格，不停在变供体有限性。
 
-[R1131：同一真实平面的全部循环方向具有同一个指定原线](results/R1131-every-projective-direction-in-one-true-plane-has-the-same-prescribed-original-line.md) 已同时做完全部p+1方向到原I的whole trace、同一原线及local点指数π^ε。若各方向最小残余都来自old S，全部线必相同；故不能用不同cap线交为零来跳过联合域整点格。[R1132](results/R1132-the-full-plane-trace-kernel-and-its-actual-augmentation-lattice.md) 已证明严格原线时全部实际点格落在 J²，故两个一阶增广系数都为零，这个旧下一步已经关闭。全平面整个 Sha(B_U/I)[p∞] 被 p 杀且有限，真实点格缺陷 J^(1+ε)/K 也被 p 杀。非严格原线时两个独立一阶系数等价于 K=J，仍须实际全局构造；继续其与指定旧类 p² 限制核的关系，并严格核对所得到的类是否属于原 Sha 的可除部分。
+[R1131：同一真实平面的全部循环方向具有同一个指定原线](results/R1131-every-projective-direction-in-one-true-plane-has-the-same-prescribed-original-line.md) 已同时做完全部p+1方向到原I的whole trace、同一原线及local点指数π^ε。若各方向最小残余都来自old S，全部线必相同；故不能用不同cap线交为零来跳过联合域整点格。[R1132](results/R1132-the-full-plane-trace-kernel-and-its-actual-augmentation-lattice.md) 已证明严格原线时全部实际点格落在 J²，故两个一阶增广系数都为零，这个旧下一步已经关闭。全平面整个 Sha(B_U/I)[p∞] 被 p 杀且有限，真实点格缺陷 J^(1+ε)/K 也被 p 杀。[R1133](results/R1133-maximal-order-capitulation-and-the-strict-semilinear-obstruction.md) 已进一步证明严格原线时整个原 WC 限制核被 p 杀，原 Div(U)[p] 的全基域范数为零；整个这条严格平面路线已关闭。非严格旧 Sha 线的 p² WC 核存在 iff K=J，成立时核恰 W/p²、p 倍恰 Wa，实际范数格为 p²M₀。仍须实际满性和生成元属于原可除通常 Sha 的证明；即使存在深 cap，还需独立控制同一旧核，不能把深 cap 自己当矛盾。另一可试输入是允许一个方向局部指数至少 π²，但必须证明其有界严格长度、真实解析秩一及新的主目标约束。
 
 ## 三、真正横向小高度、原角与固定塔
 
