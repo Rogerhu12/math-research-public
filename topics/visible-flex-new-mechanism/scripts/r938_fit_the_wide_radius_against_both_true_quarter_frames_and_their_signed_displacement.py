@@ -100,18 +100,25 @@ class Model:
         self.J=chord_error(self.beta);self.cos=np.cos(np.clip(HALF*self.beta,0,np.pi))
         t=HALF*self.beta
         self.dcos=np.where((t>0)&(t<np.pi),-HALF*np.sin(t),0.)
-        # Working first derivatives independently reconstructed from centered
-        # physical fields. The exact finite-state inequalities are read again.
-        self.dA=[];self.dip=[]
-        for i in range(2):
-            h=2e-5
-            if i==0:
-                plus=matrices(self.ax+h,self.v,g);minus=matrices(self.ax-h,self.v,g)
-            else:
-                plus=matrices(self.ax,self.v+h,g);minus=matrices(self.ax,self.v-h,g)
-            self.dA.append((plus[0]-minus[0])/(2*h));self.dip.append((plus[1]-minus[1])/(2*h))
-        self.dJ=(chord_error(self.beta+1e-5)-chord_error(self.beta-1e-5))/2e-5
         rho=np.hypot(self.ax,self.v)
+        t=HALF*rho;osc=np.cos(t);S=HALF*np.sinc(t/np.pi)
+        C=(HALF**2/2)*np.sinc(t/(2*np.pi))**2
+        safe=np.maximum(rho,1e-10)**2
+        ss=np.where(abs(t)<1e-3,-HALF**3/3+HALF**5*rho**2/30,(HALF*osc-S)/safe)
+        cs=np.where(abs(t)<1e-3,-HALF**4/12+HALF**6*rho**2/180,(HALF*S-2*C)/safe)
+        e=np.array([-1.,1.,0.]);dt=g['T'];dn=g['N'];q=g['q']
+        cross=self.v[:,None]*dt-self.ax[:,None]*dn
+        linear=q[:,1]*self.ax+q[:,3]*self.v
+        self.dA=[];self.dip=[]
+        for z,dc,qi in ((self.ax,-dn,q[:,1]),(self.v,dt,q[:,3])):
+            self.dA.append((ss*z)[:,None]*e+(cs*z)[:,None]*cross+C[:,None]*dc)
+            self.dip.append(-q[:,0]*HALF*S*z+ss*z*linear+S*qi)
+        be=np.maximum(self.beta,0.);u=ALPHA*be/8
+        # J(b)=16*sin(u)^2/b until saturation. The series avoids cancellation
+        # at the origin in its exact derivative.
+        self.dJ=np.where(u<1.e-3,ALPHA**2/4*(1-u*u+2*u**4/9),
+                         16*(2*u*np.sin(u)*np.cos(u)-np.sin(u)**2)/np.maximum(be,1e-12)**2)
+        self.dJ=np.where(HALF*be>np.pi,4*(np.pi-2)/np.maximum(be,1e-12)**2,self.dJ)
         self.dirx=np.divide(self.ax,rho,out=np.ones_like(rho),where=rho>0)
         self.dirv=np.divide(self.v,rho,out=np.zeros_like(rho),where=rho>0)
         self.odd=2*np.rint((rho-1)/2)+1
