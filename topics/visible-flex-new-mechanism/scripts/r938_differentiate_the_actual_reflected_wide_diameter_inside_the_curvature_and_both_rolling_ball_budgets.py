@@ -55,11 +55,13 @@ class Budget:
                     samples=len(self.X),radius=self.r)
 
 def geometry(world,grid,o,diff):
-    f=world.evaluate(grid.x,grid.phi)[0].reshape(6,-1,3)
+    field,R=world.evaluate(grid.x,grid.phi)
+    if np.min(R)<=.025:raise ValueError('The spatial radius does not stay positive on the measured layout')
+    f=field.reshape(6,-1,3)
     cols=world.columns(grid.x,grid.phi) if diff else None
     budget=Budget(f,cols,grid.fixed,o['necessary_reach']);r=budget.r
     balls,rows=budget.balls(r,budget.dr,o['dynamic_contact_rows']);peak=float(abs(budget.k).max());wp=o['dynamic_ball_weight']
-    info=dict(**budget.identity(),peak=peak,curvature_budget=r*peak,balls=balls,origin_radius=float(np.linalg.norm(f[0],axis=1).max()))
+    info=dict(**budget.identity(),peak=peak,curvature_budget=r*peak,balls=balls,minimum_radial=float(R.min()),origin_radius=float(np.linalg.norm(f[0],axis=1).max()))
     if not diff:return info,None
     k,dk,_=fit.W.curvature_rows(f,cols);cr=[]
     for j in (0,1):
