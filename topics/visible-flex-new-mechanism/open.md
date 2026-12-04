@@ -1,12 +1,12 @@
 # Open：大振幅新机制
 
-## 2026-12-03 23:42 UTC 当前紧接（未完成）
+## 2026-12-04 00:18 UTC 当前紧接（未完成）
 
-1. **保留1aec实体，撤换已排固定参考。** [824真新纬两步](notes/2026-12-03-47224526104-two-accepted-spatial-and-material-steps-on-824-common-latitudes.md)已付6LP/18trial，末g .362554、κ5.608509、两向法球均失败。其2f338参考已由[精确有理K见证](notes/2026-12-03-47226567500-a-rational-curvature-obstruction-to-the-frozen-metric-and-a-complete-small-pole-certificate.md)排除精确厚等距实现：119.17<K<119.18，而双极弦要求|K|<13；不能无定量证冒一次1e−6排除。同一次0LP读数覆盖全小极，Gram≤1.14308e−7。
-2. **新的真实全空间续算正在运行。** [47229388240](https://github.com/Rogerhu12/math-research-public/actions/runs/47229388240/job/144692141715)先从原cut68、513f8413正盘和1aec五图读取同标两端，过共同长度必要门后选一次完整|K|<8参考。真实有理径钟的积分严格等于选定L；两端解析误差与浮算分列。随后释放包含旧.3397曲率峰的整桥，联合全Gram、相位、曲率及两侧法球，最后一个LP也真正再分离。读取并登记实际返回后继续；没有资格参考时不付空间LP，不重复旧运算。
-3. **同盘改接.55；原五次参考另有严格镜轴排除。** [五口实返](results/R938-five-registered-rims-of-the-ruled-spindle-and-the-first-complete-bridge-to-its-widest-rim.md)的.75整桥仍失败；[.55两镜同长.885](results/R938-the-returned-wide-rim-admits-two-curvature-bounded-mirror-meridians-of-the-same-explicit-length.md)只给两独立曲线。其[原五次p曲率转折过早](results/R938-a-single-early-curvature-switch-in-the-fixed-quintic-clock-excludes-the-returned-short-mirror-arc.md)，在明确端窗中排全部保镜C²等距桥；真肩误差仍须包入窗。原整桥拟合未运行。下一同时选择p与两真实镜轴，并夹真实端二阶迹，再接完整单位切向原函数；32k肩和128/256宽盘不重算。
-4. **换输入的整体路线继续。** [两个卷平极盘](results/R938-two-rolled-flat-polar-disks-carry-the-registered-macro-motion-on-an-explicit-complete-thick-sphere.md)的旧.48/.90配准被跨盘内在距离严格排除；新R=.46/H1.035保完整厚几何和全部donor近对必要门。正在改变中环及下盘姿态，不能把整壳几何、两轴、端对或局部等距片冒完整共g闭族。
-5. 所有旧结论和成本保留。最终仍须同一闭连通材料面、全τ C²嵌入、全O3+平移幅≥.3D、异像、reach≥.1D，以及同一冻结g在全M×τ误差≤1e−6并同输入精化到solver/机器精度；完成后继续.5D。实际同步见[HANDOFF](HANDOFF.md)，完整缺口见[GAPS](GAPS.md)。
+1. **.55只恢复一个已付winner。** [47232364888](notes/2026-12-04-47232364888-the-common-radius-and-both-mirrors-after-the-true-local-curvature-capacity.md) 的12新LP起点/36×135迭代全付，全部连续曲率与整圈符号门通过；index4端差仍.00207463。新[47234428119](https://github.com/Rogerhu12/math-research-public/actions/runs/47234428119)正冻结它的同一有理p，用真实逐span容量闭四位移，并必读一个完整C²四镜位置的全角、两硬口和法球。原12分支、肩、盘不重算。
+2. **真旋盘的端点闭合不能当整体完成。** [47233858372完整实返](notes/2026-12-04-47233858372-the-nearly-closed-swapped-mirrors-and-their-failed-whole-angular-sphere.md)：12新LS全付、八端差1.73e−10，但正K圈3个span真违例。全角g22.7、κ达6e4、两球约−.30；原两轴g3e−7未传到余角。cap只恢复最佳真实曲线、改z作硬半径/曲率/符号/四分纬弦门，再改自由角位置；不重复12LS。
+3. **Q交换双卷盘已有单一完整几何。** [完整嵌入和共同两镜钟](results/R938-a-quarter-turned-rolled-sphere-has-one-closed-bridge-position-and-an-explicit-common-clock-on-both-whole-mirrors.md) 现主线：同两完整盘/轴/参考，B1.555及幅>.938；全部余角g和目标reach仍缺。global正在制作此同一位置首个全角实读；旧aligned厚度不能迁。
+4. **保留两次严格排除及所有已付成本。** 原2f338目标K119>厚度预算13；原.55五次p转折过早排短镜；新L2.175的6LP/24trial全拒，下一输入已改变。旧open完整记录仍在后文，不重求。
+5. 全部完成标准仍须同一闭连通M、全τ C²嵌入、全O3+平移幅≥.3D、异像、reach≥.1D，同一冻结g全M×τ≤1e−6再同输入精化到机器/solver容差，之后继续.5D。真实同步见[HANDOFF](HANDOFF.md)，完整缺口见[GAPS](GAPS.md)。
 
 **进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。** [GAPS](GAPS.md)记录三个尚未核销的整体缺口；[HANDOFF](HANDOFF.md)记录实际双库pull、已读规矩和当前真实输入。此前完整清单存入[本次归档](notes/2026-12-03-open-before-the-true-J12-hard-trace-and-full-position-affine-routes.md)，并串接所有旧open；归档不撤结论、不把未解整体问题算完成。旧计算与已登记结论不得重复。
 
