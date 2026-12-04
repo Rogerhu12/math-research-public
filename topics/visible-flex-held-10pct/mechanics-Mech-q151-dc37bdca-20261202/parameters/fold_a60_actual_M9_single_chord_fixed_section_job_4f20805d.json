@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a60-K65-M9-actual-single-chord-fixed-h-C-G3-G5",
+      "script": "fold_a60_actual_M9_one_phase_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a60_actual_M9_single_chord_fixed_section_4f20805d.json",
+        "--plan-sha",
+        "85335e2b7d348679cfaf81bb078a9b549e37f01c3c556b9bf8f60bb4aae9d9e2",
+        "--max-steps",
+        "30",
+        "--cache-blocks",
+        "40",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}

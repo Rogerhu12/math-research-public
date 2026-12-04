@@ -1,0 +1,20 @@
+{
+  "name": "contact-H060-fixed-sync-and-compliant-free-sync-11-signed-source-fields",
+  "script": "contact_H060_three_fixture_shared_source_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H060_three_fixture_actual_source_states_4f20805d.json",
+    "--plan-sha256",
+    "c10e6da95b8e2f27a3b23c152f3d55012c572a728092c31a85b02a2e8c54dbc3",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "8500"
+  ]
+}

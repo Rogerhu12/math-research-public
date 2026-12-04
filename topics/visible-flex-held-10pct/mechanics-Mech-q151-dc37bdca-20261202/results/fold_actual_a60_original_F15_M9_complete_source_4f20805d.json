@@ -1,0 +1,119 @@
+{
+  "schema": "q151-a60-original-M9-F15-complete-source-fold-v1",
+  "run": 47270394616,
+  "job": 144831388266,
+  "case": "fold-a60-original48-M9-actual-G3-complete-G5-433-block-continuation",
+  "source_sha": "10299d12c452c9e5233a92c7642a3bd5ac608cd3",
+  "artifact": 15813861865,
+  "ZIP_SHA256": "3bd00fc23dee2141ba2280e4edea15a03e2ad8c31e1f677af628e2895c602f6c",
+  "ZIP_bytes": 924200918,
+  "official_manifest_metadata": {
+    "bytes": 407085,
+    "git_blob_sha1": "29314971e9d03abc44fb1e6f04a7da09ec10e0f1"
+  },
+  "authoritative_small_documents": {
+    "results/runs/47270394616/extension-1-fold-a60-original48-M9-actual-G3-complete-G5-433-block-continuation/output/rule_pair.json": "fcd533c0ac4131e6a9074dcc5654ff2068b36f3fe3d6dc37b2276e8026d8afa3",
+    "results/runs/47270394616/extension-1-fold-a60-original48-M9-actual-G3-complete-G5-433-block-continuation/output/G5/progress.json": "ca08fd9bec4aa93cf2dd1126dcd9eb971ef237d7298b9eababbc7763abb6ba2a"
+  },
+  "original_fixed_control": "48 radial / 128 angular native grid and its two original material rings",
+  "material_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "meridional_K": 65,
+  "angular_M": 9,
+  "phase_dictionary": "original F15",
+  "critical_h_mm": 0.008178520245601341,
+  "C_mm": 8.444160952020571,
+  "x_sha256": "2faf9e141dda071e0f91e1d300adc85bfd1602f3459f1554d159356884b2e340",
+  "fixed_section_directions": 3712,
+  "source_assessments": {
+    "G3": {
+      "energy_J": 3.3156653815657196e-07,
+      "membrane_J": 1.4446321414768867e-08,
+      "bending_J": 3.171202167418031e-07,
+      "mid_abs": 5.010361699402936e-05,
+      "exterior_abs": 0.00011998263083053053,
+      "interior_abs": 0.00011981811185258192,
+      "projected_inf": 3.8490081174929455e-10,
+      "force_N": 1.5567537857262338e-09,
+      "k_N_per_mm": 1.6715664641485378e-10,
+      "fixed_section_lambda_min": 0.0008996251620872971,
+      "fixed_section_lambda_max": 88.898841111487
+    },
+    "G5": {
+      "energy_J": 3.315665381824061e-07,
+      "membrane_J": 1.4446321314285933e-08,
+      "bending_J": 3.1712021686812016e-07,
+      "mid_abs": 5.01044891943041e-05,
+      "exterior_abs": 0.00011998424154771989,
+      "interior_abs": 0.00011981846325674102,
+      "projected_inf": 3.7914492054454043e-10,
+      "force_N": 1.556342058747175e-09,
+      "k_N_per_mm": 1.6709741707189882e-10,
+      "fixed_section_lambda_min": 0.0008996251630374127,
+      "fixed_section_lambda_max": 88.89884110805745
+    }
+  },
+  "source_G3_G5": {
+    "energy_J": {
+      "coarse": 3.3156653815657196e-07,
+      "fine": 3.315665381824061e-07,
+      "absolute_difference": 2.5834134314341737e-17,
+      "relative_to_abs_fine": 7.791538451364925e-11,
+      "passes_2pct": true
+    },
+    "membrane_J": {
+      "coarse": 1.4446321414768867e-08,
+      "fine": 1.4446321314285933e-08,
+      "absolute_difference": 1.0048293454326519e-16,
+      "relative_to_abs_fine": 6.955607061286797e-09,
+      "passes_2pct": true
+    },
+    "bending_J": {
+      "coarse": 3.171202167418031e-07,
+      "fine": 3.1712021686812016e-07,
+      "absolute_difference": 1.2631707051196815e-16,
+      "relative_to_abs_fine": 3.983255049440738e-10,
+      "passes_2pct": true
+    },
+    "mid_abs": {
+      "coarse": 5.010361699402936e-05,
+      "fine": 5.01044891943041e-05,
+      "absolute_difference": 8.722002747387565e-10,
+      "relative_to_abs_fine": 1.7407627315715827e-05,
+      "passes_2pct": true
+    },
+    "exterior_abs": {
+      "coarse": 0.00011998263083053053,
+      "fine": 0.00011998424154771989,
+      "absolute_difference": 1.6107171893600713e-09,
+      "relative_to_abs_fine": 1.3424406143530608e-05,
+      "passes_2pct": true
+    },
+    "interior_abs": {
+      "coarse": 0.00011981811185258192,
+      "fine": 0.00011981846325674102,
+      "absolute_difference": 3.5140415909431805e-10,
+      "relative_to_abs_fine": 2.9328047576553103e-06,
+      "passes_2pct": true
+    }
+  },
+  "critical_h_G3_G5": {
+    "coarse": 0.008178520245601341,
+    "fine": 0.008178520245601341,
+    "absolute_difference": 0.0,
+    "relative_to_abs_fine": 0.0,
+    "passes_2pct": true
+  },
+  "critical_h_M7_M9": {
+    "coarse": 0.011123448174421022,
+    "fine": 0.008178520245601341,
+    "absolute_difference": 0.002944927928819681,
+    "relative_to_abs_fine": 0.36008077749805084,
+    "passes_2pct": false
+  },
+  "new_side_brackets_measured": false,
+  "includes_one_added_material_phase_chord": false,
+  "scope": "Fold of the near-full local equilibrium branch within the original F15 displacement space."
+}

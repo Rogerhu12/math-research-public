@@ -1,0 +1,43 @@
+{
+  "virtual_work_plan": "parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json",
+  "virtual_work_plan_sha256": "464523211966847619cadf779578bb45e724467e6dfe925d01f21b718cca938b",
+  "signed_virtual_work": "results/runs/47271945242/extension-1-fold-a60-actual-K65-M9-G3-one-true-phase-direction/output/one_phase_virtual_work.json",
+  "signed_virtual_work_sha256": "5ea97e6ee65de5c35cd4f25e10174bc8289e6176aaa10470529f8245345481a5",
+  "source_receipt": "results/runs/47271945242/extension-1-fold-a60-actual-K65-M9-G3-one-true-phase-direction/run.json",
+  "source_receipt_sha256": "534095e3868d4ecb614fdf5e896268661e06df1807d082e984cf14bf713f5314",
+  "engineering_gate": 2e-05,
+  "original_fixed_center": {
+    "angle_degrees": 60,
+    "K": 65,
+    "M": 9,
+    "h_mm": 0.008178520245601341,
+    "C_mm": 8.444160952020571,
+    "S_mm": 0
+  },
+  "basis": "original M9/F15 plus the single fixed material chord",
+  "sources": {
+    "scripts/fold_actual_single_phase_virtual_work_4f20805d.py": "5a2497fd83b6c90fda6bbef0e0ebd07e8480e176d71986b59fd3b58bdc66d461",
+    "scripts/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.py": "431dc48e3ca24a709ddf9b4c36f800e982bd25ad9744db5ef9821e8cce8b7052",
+    "scripts/single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+    "scripts/fold_a60_original48_actual_M7_to_M9_center_4f20805d.py": "40941c095db9dba3118702dfa4dcf34aba8bd45b95328ba591ab5487bc110f3b",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/fold_actual_wall_angular_first_variation_4f20805d.py": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "scripts/amplitude_source_section_4f20805d.py": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "scripts/fold_single_phase_section_relax_4f20805d.py": "5bffc73dae3e254ec7a056704f4cd75adf356f823b12ef81d451f95be0212bbb",
+    "scripts/fold_a60_actual_M9_one_phase_section_4f20805d.py": "c3d20c0b835df8f5b9cd2dc3d1139c69220a0fc2ad9dcddf28cdb27ba637927e"
+  },
+  "accepted_F15_G3_G5_pair": [
+    "results/runs/47270394616/extension-1-fold-a60-original48-M9-actual-G3-complete-G5-433-block-continuation/output/rule_pair.json",
+    "fcd533c0ac4131e6a9074dcc5654ff2068b36f3fe3d6dc37b2276e8026d8afa3"
+  ],
+  "accepted_F15_G5_progress": [
+    "results/runs/47270394616/extension-1-fold-a60-original48-M9-actual-G3-complete-G5-433-block-continuation/output/G5/progress.json",
+    "ca08fd9bec4aa93cf2dd1126dcd9eb971ef237d7298b9eababbc7763abb6ba2a"
+  ]
+}

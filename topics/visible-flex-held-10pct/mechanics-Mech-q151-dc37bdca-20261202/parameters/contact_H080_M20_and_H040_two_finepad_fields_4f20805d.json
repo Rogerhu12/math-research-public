@@ -1,0 +1,24 @@
+{
+  "H080_compliant_free_out270_M20": {
+    "run": 47270394616,
+    "case": "contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads",
+    "source_sha": "10299d12c452c9e5233a92c7642a3bd5ac608cd3",
+    "job_id": 144831387994,
+    "receipt_path": "results/runs/47270394616/extension-1-contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads/run.json",
+    "receipt_sha256": "650423fc4097e067a7dbed9777377e38711caf3b88c4eb1fcd9b10b9dc4de7d8",
+    "artifact_id": 15813299535,
+    "zip_bytes": 108165126,
+    "zip_sha256": "94237cd195a00d9a64cca42abf48cd62659b837991e14599df6d154075937415"
+  },
+  "H040_compliant_free_two_extrema": {
+    "run": 47275381911,
+    "case": "contact-H040-actual-G5-force59-and-surface89-fine-moving-pads",
+    "source_sha": "fd6db9e13e5a8261d89cdc5007eb99b3b49f2dfc",
+    "job_id": 144847797513,
+    "receipt_path": "results/runs/47275381911/extension-1-contact-H040-actual-G5-force59-and-surface89-fine-moving-pads/run.json",
+    "receipt_sha256": "18091de4b64ab68b0f8eded81541f3c6dd0cd219636409d04337a2a20e2b4a2f",
+    "artifact_id": 15815520142,
+    "zip_bytes": 6186227,
+    "zip_sha256": "e59adf87c859c816989639d5042ddc4c85f8c8510735e0bcea91b0c1e30dca02"
+  }
+}

@@ -879,3 +879,19 @@ cmp /tmp/q151-four-preparations.json results/canonical_four_history_preparation_
 四厚各自从自然A出发。恢复时先逐字核原生13个材料数组、冻结坐标、完整新增列与规范，再在同一数值运行时将天然单位膜、弯矩阵按本厚度组合。恢复检查点须同时匹配参数、入口、源参考和实际历程。厚度探针读取生产积分壳块的h、膜及弯系数。[四厚入口](notes/canonical_four_thickness_runtime_recovery_4f20805d.md)。
 
 D150壁厚0.6 mm的缩尺系数为0.8268001397202，H150几何对应壁厚0.7256892823 mm。采用同一位移基，以毫米为单位的位移系数乘缩尺系数；D150自身的两套规范化参考经全维Gram及刚体规范核过后，才从D150的A取第一个真实5°控制。另用D150原单F5场作同控数值对照。三锚L2→L3读回走独立D150原矩阵与实际材料环，G3无量纲积分轴和实现恢复核列在参数中。[独立D150历程](notes/D150_canonical_F5_actual_history_request_4f20805d.md) · [三锚的D150矩阵与源轴](parameters/amplitude_D150_original48_G3_direct_metric_axis_registration_4f20805d.json) · [冻结请求](parameters/extension_jobs_4f20805d_batch79.json)。
+
+### 11.93 第八十批，两次手持历程的逐角对照与薄壳定幅相位校正（4f20805d）
+
+图中两圈各有145个控制位置。第二圈首点取第一圈实测返零末态，其后144个状态按原始转移排列。以两个实际ZIP的工件ID命名，将其放在同一目录。下面的命令分别核对两个档案、两份CSV、各角状态及上、下端合矩的圈功，然后绘制反力、矩、幅比和手框内的材料位置RMS差。
+
+~~~sh
+python scripts/plot_H020_fixed_sync_first_two_turns_4f20805d.py --plan parameters/H020_fixed_sync_first_two_turns_figure_4f20805d.json --archives "$Q151_ARCHIVES" --output /tmp/H020_fixed_sync_two_actual_turns.png
+node scripts/contact_H080_M20_and_H040_two_finepad_fields_4f20805d.mjs parameters/contact_H080_M20_and_H040_two_finepad_fields_4f20805d.json "$Q151_ARCHIVES" /tmp/held-source-80.json
+cmp /tmp/held-source-80.json results/contact_H080_M20_and_H040_two_finepad_fields_4f20805d.json
+python scripts/receive_fold_a60_actual_F15_M9_complete_source_4f20805d.py --base . --out /tmp/fold-source-80.json
+cmp /tmp/fold-source-80.json results/fold_actual_a60_original_F15_M9_complete_source_4f20805d.json
+~~~
+
+0.6 mm三种握法各使用自身原始145态，按单指力、总驱动矩绝对值、二维幅比极小、总势极大及两面绝对应变峰选点，去重后分别为固定／同步4个、软指／自由4个、软指／同步3个。一次G5/512材料积分分别读取11个实场，只有完整余力超门者才作同控校正。六或七个平均约束、两固定指程或两个独立弹簧随实际夹具保留，终态输出各自的独立源、面网和变形谱。[真实11个父场](parameters/contact_H060_three_fixture_actual_source_states_4f20805d.json)。
+
+薄壳60°另在原F15/M9双源折点固定 $h,C,S$，加入已测得下降虚功的一个材料相位方向。较低规则用完整新梯度松弛，较高规则独立读回同场。新旧两空间的高规则比较使用原存G5环、节点和权；本步不解增广空间的折点厚度。[薄壳参数](parameters/fold_a60_actual_M9_single_chord_fixed_section_4f20805d.json) · [冻结请求](parameters/extension_jobs_4f20805d_batch80.json)。

@@ -1,0 +1,52 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Evaluate eleven actual held H150 0.6 mm fields from three historical fixtures and relax the measured 60-degree thin-shell section at fixed h,C,S with its additional material-phase displacement.",
+  "source_parameters": [
+    "parameters/contact_H060_three_fixture_actual_source_states_4f20805d.json",
+    "parameters/fold_a60_actual_M9_single_chord_fixed_section_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H060-fixed-sync-and-compliant-free-sync-11-signed-source-fields",
+      "script": "contact_H060_three_fixture_shared_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H060_three_fixture_actual_source_states_4f20805d.json",
+        "--plan-sha256",
+        "c10e6da95b8e2f27a3b23c152f3d55012c572a728092c31a85b02a2e8c54dbc3",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "8500"
+      ]
+    },
+    {
+      "name": "fold-a60-K65-M9-actual-single-chord-fixed-h-C-G3-G5",
+      "script": "fold_a60_actual_M9_one_phase_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a60_actual_M9_single_chord_fixed_section_4f20805d.json",
+        "--plan-sha",
+        "85335e2b7d348679cfaf81bb078a9b549e37f01c3c556b9bf8f60bb4aae9d9e2",
+        "--max-steps",
+        "30",
+        "--cache-blocks",
+        "40",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}
