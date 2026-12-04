@@ -1,30 +1,74 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Repair the observed startup TypeError in the archived native-frame manifest path. Restart only the four run-105 tasks that stopped before any new source integration or equilibrium, preserving their original physical parents and acceptance gates; the independent contact task remains in its original run. Also continue the actual run-85 H010 prefix at its saved 10-degree iteration after retaining the accepted A and 5-degree states. Publish measured run-104 report updates and the actual failure receipts.",
+  "purpose": "Prioritize the hand-held question: measure twelve actual material-phase directions at the real H060 natural-loading 5- and 10-degree fields and its separate 30-degree anchor, and at the actual H040 fixed/free and compliant/free peak candidates. Reuse original signed fields, constraints, springs and natural maps; correct only demonstrated residual failures in the augmented space. Continue only the unfinished H040 zero-end connections from the actual 60-degree iteration 7. Receive the completed H010 five-zero joins without resolving them.",
   "jobs": [
     {
-      "name": "H060-five-half-fields-archived-material-frame-path",
-      "script": "amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py",
+      "name": "contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase",
+      "script": "contact_H060_fixed_from_A_phase_prefix_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed_free_actual_prefix_to10_and_independent30_direct_phases_4f20805d.json",
+        "--plan-sha256",
+        "72dc8bfe3a7d383fc879288eff67b88d31cabcf0e66c4b9168256f3e4f1614c3",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.json",
-        "--plan-sha",
-        "c9c14c003b384a7f3617c79594c7631498bbbe59d4daced10865d6d78b71b46e",
         "--minutes",
-        "269",
-        "--max-steps",
-        "60"
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500"
       ]
     },
     {
-      "name": "H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path",
-      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
+      "name": "contact-H040-fixed-free-out75-K24-M8-twelve-real-material-directions",
+      "script": "contact_fixed_free_K24_M8_peak_material_phase_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_free_out75_K24_M8_direct_material_phases_4f20805d.json",
+        "--plan-sha256",
+        "15fa1692022843c754171fa6c3e0820bfb025dae060e90fb67656ee54dedb1f4",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-free-out270-K24-M12-twelve-real-material-directions",
+      "script": "contact_H040_soft_free_270_M12_direct_material_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_soft_free_out270_K24_M12_direct_material_phases_4f20805d.json",
+        "--plan-sha256",
+        "64b523ca5205eb3d83b683c19b08c52ed7e3cb7a59c1c09a03710304f7d90385",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "7500"
+      ]
+    },
+    {
       "args": [
         "--cache",
         "{cache}",
@@ -33,90 +77,27 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H020_archived_material_cached_history_step5_4f20805d.json",
+        "parameters/amplitude_H150_h040_five_actual_i23_terminal_connections_4f20805d.json",
         "--plan-sha",
-        "fa77ba3accd7869a819b0bf40befb539a4043d92f651d124b1b60634bfa65ee8",
+        "2f5a40b7587e3934ea39552b08ea1b9d0b0aee5393e56dd1b573c5e7a04695fd",
         "--minutes",
-        "270",
+        "268",
         "--max-steps",
-        "65",
+        "110",
+        "--stream",
         "--resume",
-        "47280244657/1/H020-exact-runtime-canonical-F5-actual-history-step5/15833241134/c16fb1cb57d2bb86f1b8bd780c28bd974ae0a07716344f46b0068741974138e1"
-      ]
-    },
-    {
-      "name": "D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path",
-      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_D150_archived_material_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "ef497e160c8988dd3c69b4b99dcca9d2d9215ed4771ebe4aad199332beb71e71",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47280244657/1/D150-actual-canonical-F5-phase-history-step5/15832474435/71e74dcf890dcad1b7e637c51286d6e9f475b40672bca17c6be12f4f835eef33"
-      ]
-    },
-    {
-      "name": "H080-archived-material-frame-cached-actual-step5-start-from-A-manifest-path",
-      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H080_archived_material_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "8c6b7a77760418c4a406896a026f577fd77fdc317d379662c031e993522bf621",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "H010-archived-material-frame-cached-actual-step5-prefix-resume",
-      "script": "amplitude_archived_frame_cached_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_archived_material_cached_history_step5_4f20805d.json",
-        "--plan-sha",
-        "cfa1fe33a89f2d1244e5469764d1cfd98ba9953e7950e00c987cd380e55cc91b",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47280244657/1/H010-exact-runtime-canonical-F5-actual-history-step5/15833809872/1cae6d4a4a3ae76d50637ed6be95932d9b81c04f9fea2596888a38cd47736a09"
-      ]
+        "47288469971/1/H150-h040-five-actual-i23-to-signed-common-zero/15837739161/10a33a79d56383079a5afe52b90dff3c05b4b51d4c9e1dcf1fac1591314a4983"
+      ],
+      "name": "H150-h040-five-terminal-connections-from-actual-a60-step7",
+      "script": "amplitude_original48_terminal_connections_signed_histories_4f20805d.py"
     }
   ],
   "source_parameters": [
-    "parameters/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.json",
-    "parameters/amplitude_H060_five_half_fields_from_signed_material_frame_job_4f20805d.json",
-    "parameters/amplitude_H020_archived_material_cached_history_step5_4f20805d.json",
-    "parameters/amplitude_D150_archived_material_cached_history_step5_4f20805d.json",
-    "parameters/amplitude_H080_archived_material_cached_history_step5_4f20805d.json",
-    "parameters/H020_D150_H080_archived_material_history_jobs_4f20805d.json",
-    "parameters/amplitude_H010_archived_material_cached_history_step5_4f20805d.json",
-    "parameters/H010_archived_material_history_actual_prefix_job_4f20805d.json"
+    "parameters/contact_H060_fixed_free_actual_prefix_to10_and_independent30_direct_phases_4f20805d.json",
+    "parameters/contact_H040_fixed_free_out75_K24_M8_direct_material_phases_4f20805d.json",
+    "parameters/contact_H040_soft_free_out270_K24_M12_direct_material_phases_4f20805d.json",
+    "parameters/amplitude_H150_h040_actual_a60_step7_terminal_resume_job_4f20805d.json",
+    "parameters/receive_H150_h010_actual_terminal_connections_4f20805d.json",
+    "parameters/receive_H150_h040_actual_terminal_budget_4f20805d.json"
   ]
 }

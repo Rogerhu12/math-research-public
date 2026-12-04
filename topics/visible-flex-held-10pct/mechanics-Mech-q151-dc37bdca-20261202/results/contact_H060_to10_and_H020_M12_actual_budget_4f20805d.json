@@ -1,0 +1,205 @@
+{
+  "source": "b202f59832a9ed342999f79504f57e466426099b",
+  "action_run": "47288469971",
+  "official_archives": [
+    {
+      "path": "results/runs/47288469971/extension-1-contact-H020-fixed-out90-K24-M12-from-registered-G3-to-G5",
+      "run_sha256": "5665202d9fa2113561430ba9bc9254cd7e3268edd697082b77d16bdf5afa2ac3",
+      "artifact_id": 15837504516,
+      "zip_bytes": 41484575,
+      "zip_sha256": "93b023a60de5374801a62b9322841492293a3f23396674884d8a2d3043c6c417"
+    },
+    {
+      "path": "results/runs/47288469971/extension-1-contact-H060-fixed-natural-path-after-positive-5deg-to35",
+      "run_sha256": "3a6e2c107c8751a19a3d64d24859e5d0f033147158704dc635023418c23ba45f",
+      "artifact_id": 15839311013,
+      "zip_bytes": 563821,
+      "zip_sha256": "ceadfeb24a62b467188034b33fd01ee136c8d3ae2d544b2ae68e72f23efc4088"
+    }
+  ],
+  "h060_fixed_free": {
+    "chart": "K24/M28 with the original F15 enrichment and 4113 allowed positions; fixed finger centers, upper average pose, free lower end",
+    "source_rule": "g5t512",
+    "source_path_plan_sha256": "fbb411e5597b4949f19f96c0aedfcd6425ab95ea1f9a7d91d3af0755da7b16f1",
+    "measured_rows": [
+      {
+        "amplitude_ratio": 1,
+        "bending_J": 0,
+        "c_over_c0": 1,
+        "endpoint": "path_objects/f9d55606f052137b1e63d0b9587ca9a5cca3fb997af098aabfd808bd145eb814.npz",
+        "fine_stable": true,
+        "fine_stationary": true,
+        "finger_N": [
+          0,
+          0
+        ],
+        "index": 0,
+        "membrane_J": 0,
+        "positive_predecessor_chain": true,
+        "projected_inf": 0,
+        "selected": "source_predecessor",
+        "source_predecessor_chain": true,
+        "theta_deg": 0,
+        "torque_Nm": 0,
+        "total_potential_J": 0
+      },
+      {
+        "amplitude_ratio": 1.0084219035639868,
+        "bending_J": 0.000004316044635409345,
+        "c_over_c0": 1.008421360531137,
+        "endpoint": "path_objects/c91d0182d005939c5829c1d2509040167e46e0e2e4dc5073f4f7b14e5f18615b.npz",
+        "fine_stable": true,
+        "fine_stationary": true,
+        "finger_N": [
+          0.05770304730582414,
+          0.05770474477810192
+        ],
+        "index": 1,
+        "membrane_J": 4.2703673490935763e-7,
+        "positive_predecessor_chain": true,
+        "projected_inf": 0.0000019803753507612703,
+        "selected": "source_predecessor",
+        "source_predecessor_chain": true,
+        "theta_deg": 5,
+        "torque_Nm": 0.0002273138495094888,
+        "total_potential_J": 0.000004848438221424367
+      },
+      {
+        "amplitude_ratio": 1.0334285228422846,
+        "bending_J": 0.00007143469850650121,
+        "c_over_c0": 1.0333937222470955,
+        "endpoint": "path_objects/7725e6706cb1c8677df978f61b4342485cc1badb45faa2597d4b40cc622ab6fb.npz",
+        "fine_stable": true,
+        "fine_stationary": true,
+        "finger_N": [
+          0.23649980238070317,
+          0.23649980640904006
+        ],
+        "index": 2,
+        "membrane_J": 0.000007191094260100639,
+        "positive_predecessor_chain": true,
+        "projected_inf": 0.0000010396086728468706,
+        "selected": "source_predecessor",
+        "source_predecessor_chain": true,
+        "theta_deg": 10,
+        "torque_Nm": 0.0018275859471701228,
+        "total_potential_J": 0.00007949036429916161
+      }
+    ],
+    "unfinished_15deg_candidate": {
+      "completed": false,
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "index": 3,
+      "name": "source_predecessor",
+      "operator_identity": "ade1044899f65179ce1898be97f4e02cab550f36c4612260d479a1f714df673d",
+      "rule": "g5t512",
+      "seed_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "seed_x": "9046864ccd1ec9ab79c0820a5fd267adedb3bba36e619e557393a823d1243779",
+      "state": "b5632475e091c9098a59a32dc8b1e05602e9d98344135c3c73ecc012751d155f.npz",
+      "x_sha256": "2ed5904c9d9d87e9257b5976a2f3041cddd05e0aa7716d96c1b8b01c23346e96"
+    },
+    "saved_pointer_sha256": "b16c6a3f2f71cfd041b8e90e3d8c318040b86ebb51c27e98c260fcb502e123df",
+    "interruption": {
+      "message": "Saved accepted candidates and path nodes are resumable",
+      "stack": [
+        {
+          "file": "contact_H060_actual_5deg_source_path_4f20805d.py",
+          "function": "direct",
+          "line": 399
+        },
+        {
+          "file": "contact_K24_fine_held_descent_4f20805d.py",
+          "function": "correct",
+          "line": 19
+        },
+        {
+          "file": "contact_source_material_tangent_reuse_4f20805d.py",
+          "function": "tangent",
+          "line": 36
+        },
+        {
+          "file": "contact_material_shoulder_moments_4f20805d.py",
+          "function": "tangent",
+          "line": 87
+        },
+        {
+          "file": "contact_material_shoulder_moments_4f20805d.py",
+          "function": "_tangent",
+          "line": 114
+        },
+        {
+          "file": "contact_H060_actual_5deg_source_path_4f20805d.py",
+          "function": "guard",
+          "line": 109
+        }
+      ],
+      "type": "TimeoutError"
+    },
+    "phase_enrichment_status": "not tested in this archive"
+  },
+  "h020_fixed_free_out90": {
+    "chart": "K24/M12 with the original F15 enrichment, 1809 allowed positions, two zero finger travels",
+    "stationary": false,
+    "source_rule": "g5t512",
+    "saved_state": "states/4c9032373fdf1d6177a57526e5288166e5ac1fc6f67130aa50162ff61c2c97fd.npz",
+    "saved_state_sha256": "4c9032373fdf1d6177a57526e5288166e5ac1fc6f67130aa50162ff61c2c97fd",
+    "physical_x_sha256": "86ea2fb219948ebe2dd598d53e9fc7c9b23f58392695bd7489fab9c3efad68c1",
+    "travel_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "saved_frame": {
+      "A_sha256": "9f83e96d4551201b24085dfb5ef4dede6bdc7a8326923c98c00efe2e898be87d",
+      "W_sha256": "b14b795db4227361808ab8471e45d1fc2e5495043f2815eb5ae73632243ae073",
+      "H0_sha256": "15b807538f8a7b545bc9fb0e293112d96021a3da10ee0f5bc85f66aefd6ded60"
+    },
+    "projected_inf": 2.659001346836863,
+    "projected_l2": 4.33604965232543,
+    "stage": "restored registered original inclusion and complete phase-checkpoint pointer",
+    "prior_stationary_parent": 15791947343,
+    "native_M12_to_G5_prior_partial": 15815708481,
+    "interruption": {
+      "type": "TimeoutError",
+      "message": "Actual target frame and accepted shell and finger states are resumable",
+      "frames": [
+        {
+          "file": "contact_H020_fixed_M12_actual_G3_to_G5_4f20805d.py",
+          "line": 292,
+          "function": "main"
+        },
+        {
+          "file": "contact_H020_fixed_M12_actual_G3_to_G5_4f20805d.py",
+          "line": 208,
+          "function": "run"
+        },
+        {
+          "file": "contact_K24_fine_held_descent_4f20805d.py",
+          "line": 19,
+          "function": "correct"
+        },
+        {
+          "file": "contact_material_shoulder_moments_4f20805d.py",
+          "line": 87,
+          "function": "tangent"
+        },
+        {
+          "file": "contact_material_shoulder_moments_4f20805d.py",
+          "line": 114,
+          "function": "_tangent"
+        },
+        {
+          "file": "contact_H020_fixed_M12_actual_G3_to_G5_4f20805d.py",
+          "line": 91,
+          "function": "guard"
+        }
+      ]
+    },
+    "sampled_state_role": "The recorded G5 iterate was short of stationarity. This archive supplies no adjacent-space equilibrium comparison."
+  },
+  "units": {
+    "theta_deg": "degree",
+    "finger_N": "N, each finger opening-axis reaction",
+    "torque_Nm": "N m, upper driven polar patch with the lower end free",
+    "total_potential_J": "J",
+    "membrane_J": "J",
+    "bending_J": "J"
+  },
+  "scope": "This compact reception checks official small source files and their registered member identities. Binary numerical payloads are checked by the production loader on the signed ZIP."
+}
