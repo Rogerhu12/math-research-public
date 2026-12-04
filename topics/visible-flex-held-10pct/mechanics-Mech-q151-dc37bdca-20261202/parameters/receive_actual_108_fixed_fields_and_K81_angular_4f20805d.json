@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "label": "H8",
+      "archive_id": 15785988150,
+      "archive_sha256": "36cbc77a4bd725f4a898bebd5cdf28137bbd65bfca83837b332e06bb2e9a91be",
+      "job_id": 144689474316,
+      "source_sha": "62c74df5680e84d51814adb2c8e6bcad26ece337",
+      "summary": {
+        "path": "results/runs/47228614340/extension-1-H150-eight-actual-positive-i1-i2-odd-source-corrected-loader/output/angular_path_summary.json",
+        "bytes": 4245,
+        "sha256": "44f421d7bdca443c74cf445b85c4fe553038d264f01b3e039207be451a0d93bf"
+      },
+      "csv": {
+        "path": "results/runs/47228614340/extension-1-H150-eight-actual-positive-i1-i2-odd-source-corrected-loader/output/angular_path_fields.csv",
+        "bytes": 12114,
+        "sha256": "6d5a2e2919082d4bc74ab870ef27bed00a50f5d56af8665f7b83dd10c93f14ed"
+      }
+    },
+    {
+      "label": "D40",
+      "archive_id": 15785673585,
+      "archive_sha256": "0b8379db7f769397227e040e90c1eba2b0efbf088bef6b00550818239ede2f43",
+      "job_id": 144689474325,
+      "source_sha": "62c74df5680e84d51814adb2c8e6bcad26ece337",
+      "summary": {
+        "path": "results/runs/47228614340/extension-1-D150-forty-actual-a60-a90-i4-to23-odd-source-orbits/output/angular_path_summary.json",
+        "bytes": 3938,
+        "sha256": "45235142b7d83184c90e2cb694f069433ba473f35a156cab27b63b15cf88996a"
+      },
+      "csv": {
+        "path": "results/runs/47228614340/extension-1-D150-forty-actual-a60-a90-i4-to23-odd-source-orbits/output/angular_path_fields.csv",
+        "bytes": 52184,
+        "sha256": "966e3510152469657b75d44d02cf70dad1aa35b680736a75ba990ab05661c612"
+      }
+    },
+    {
+      "label": "H60",
+      "archive_id": 15788055717,
+      "archive_sha256": "b34f599568bac6d47001037c319310c1fd786ecbe578887fe2dfbedadfe911ba",
+      "job_id": 144701380609,
+      "source_sha": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+      "summary": {
+        "path": "results/runs/47232027285/extension-1-H150-h010-h020-sixty-actual-i3-to12-shared-odd-orbit/output/angular_path_summary.json",
+        "bytes": 4265,
+        "sha256": "98512566d7a56a8041696fd6e0ac6b738c01cc2bfaaf10c8e084094056a36973"
+      },
+      "csv": {
+        "path": "results/runs/47232027285/extension-1-H150-h010-h020-sixty-actual-i3-to12-shared-odd-orbit/output/angular_path_fields.csv",
+        "bytes": 79611,
+        "sha256": "08d1ab40d8d99cb4e886507487905b391f65195b4ea6aebc22983b55dadf86c0"
+      }
+    },
+    {
+      "label": "thin_K81",
+      "archive_id": 15788637733,
+      "archive_sha256": "423c2a40a6f1a66f48c987a213c8802caacd2ac2e458e477d1867da572fdae2a",
+      "job_id": 144701380568,
+      "source_sha": "1eea012cad2887c94491c3ef9238157d538f0ccb",
+      "result": {
+        "path": "results/runs/47232027285/extension-1-escape-a90-original64-actual-K81-h010-pair-odd128/output/common_wall_angular_readback.json",
+        "bytes": 17460,
+        "sha256": "f4c39736674e044b08479be135c497798020771ec19f519a22e415f383071d98"
+      }
+    }
+  ]
+}

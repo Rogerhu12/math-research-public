@@ -1,0 +1,46 @@
+{
+  "operators": {
+    "scripts/amplitude_shared_odd_angle_membrane_sweep_4f20805d.py": "feb00b245ffd741e4c96360b2e6b1083b1339040037b0505e0ae6424cc7286a3",
+    "scripts/amplitude_selected_path_midplane_fields_4f20805d.py": "85efb52fcccc9a366500e0136fcbfdb0aa21ee10425042f631458d0c81d571de",
+    "scripts/fold_selected_wall_midplane_fields_4f20805d.py": "aefc914b1fa2e50de6888b05d73fa1e63cf17a993dc857b4f1a6605077b4086e",
+    "scripts/amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py": "3a9dc2c4978107ea499308c532b467820dfa57564b470a05c8750114a27bd56c",
+    "scripts/fold_actual_wall_midplane_angular_peaks_4f20805d.py": "a7858f04b50d043c176c071dc69f6a9e60b3b45825472e75ff6f2e993d028319",
+    "scripts/amplitude_fixed_path_angular_source_4f20805d.py": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "scripts/fold_actual_wall_angular_first_variation_4f20805d.py": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7"
+  },
+  "groups": [
+    {
+      "family": "wall",
+      "label": "K81_h010",
+      "first_variation_plan": "parameters/fold_actual_a90_common_h010_K81_angular128_256_4f20805d.json",
+      "first_variation_plan_sha256": "95333f27d9e0ab9b1e2cc18bfa90f719f20c4c87ad689d860cc28e1d9553a7c0",
+      "angular_result": "results/runs/47232027285/extension-1-escape-a90-original64-actual-K81-h010-pair-odd128/output/common_wall_angular_readback.json",
+      "angular_result_sha256": "f4c39736674e044b08479be135c497798020771ec19f519a22e415f383071d98",
+      "measured_failing_fields": {
+        "saddle": "09d3117be0e1ce175761f58fcf5b93cbdf42d73bf0af52d6482ada6bb749b49a"
+      }
+    },
+    {
+      "family": "path",
+      "label": "H150",
+      "angular_plan": "parameters/amplitude_H150_h010_h020_actual_sixty_i3_to12_odd_source_4f20805d.json",
+      "angular_plan_sha256": "c476a0cecc1efe5fd5418dfa3f0c1f85986c95203154077fb79b521aacbf0bf3",
+      "angular_path": "results/runs/47232027285/extension-1-H150-h010-h020-sixty-actual-i3-to12-shared-odd-orbit",
+      "angular_summary_sha256": "98512566d7a56a8041696fd6e0ac6b738c01cc2bfaaf10c8e084094056a36973",
+      "angular_source_sha256": "26534f4230272691ef9db8061f0339004187615beb0710bbb3e36dff5dab2311",
+      "measured_failing_fields": {
+        "H150_h010-a0-i03": "8a7dcd1fc05f93fc7e779b47f1f97c9296348d47da80674a000583f9afafa8ce",
+        "H150_h010-a0-i04": "5a5fd856366458993a7621b3d5846e5b96a16f9f52fce3a8586499532c70846c",
+        "H150_h010-a0-i05": "100fa264f92944ead19d7f91f02f037860b46fec40ee65072389fa063d721839",
+        "H150_h010-a0-i06": "c7fbcd601d33a77110037246bfe1cf2655b5af92b3f09edc7f69de273c7ca3f0",
+        "H150_h010-a0-i07": "9bc57ff947bb67833e47cd73b8c9efec122dadff77c84f5f81a717ceee7dd64d",
+        "H150_h010-a0-i08": "5f26ef666752c19c6c5851f7be2a344e9dae36e9418d297a7ab0f76bede6ef51",
+        "H150_h020-a0-i03": "5e5c4d08bc1ec4141d0d32f5da591a3ec6c229fbaff26c057ea27caf6d934e97",
+        "H150_h020-a0-i04": "b9d870df62fe7411efb61451eaa8906c6f8f04829379dda01a173c080c1daf6a",
+        "H150_h020-a0-i05": "6524341486ecf46e522394059a92eebaff27ea31e2ac03e6bfecce7051ca6414",
+        "H150_h020-a0-i06": "2cb9690efe6a9c904500e758ade66252c69d0e754cf5d27cec2894a955d4a475",
+        "H150_h020-a0-i07": "7e08532ffc645b1feaf9139147a5fc40ec02f33a7307cc57cd672ba8dfe1798d"
+      }
+    }
+  ]
+}

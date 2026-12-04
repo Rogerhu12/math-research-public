@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512",
+      "script": "amplitude_actual_unresolved_membrane_peaks_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_H020_and_thin_K81_actual_membrane_peaks_512_4f20805d.json",
+        "--plan-sha",
+        "4e7f3483ed50fbdd8eaf598eff4fee171a3b44f8b70de59631c4eaad06815925",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}
