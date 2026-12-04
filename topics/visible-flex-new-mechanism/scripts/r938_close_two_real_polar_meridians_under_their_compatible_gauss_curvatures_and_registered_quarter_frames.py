@@ -3,6 +3,7 @@ from math import comb
 from fractions import Fraction as Q
 import numpy as np
 from scipy.optimize import least_squares,minimize
+from scipy.spatial.transform import Rotation
 import r938_bound_the_free_pole_height_and_the_common_length_by_every_actual_shoulder_endpoint_and_both_signed_turns as gates
 paid=gates.paid
 d=paid.d
@@ -62,6 +63,18 @@ class Mirrors:
         kk=F.clock(source,loc.ravel())[4].reshape(loc.shape)
         tail=np.einsum('k,ijk,ijkd->ijd',w,kk,bb)*self.R*dt[:,None,None]*t[None,:,None]
         self.GLturn=self.turn[:-1,None,:]+tail
+        p=self.P[1:];h=(B+self.K[1:]/B)/2
+        body=np.column_stack((np.zeros_like(p),p*h,self.v[1:]));nu=norm(body);quarter=np.pi/2
+        self.back=Rotation.from_rotvec(-quarter*body).as_matrix()
+        cx=np.cross(body,[1.,0.,0.])/np.maximum(nu[:,None],1e-14)
+        g1,weights=np.polynomial.legendre.leggauss(20);times=quarter*(1+g1)/2
+        def integral(t):
+            t=np.atleast_1d(t)[None,:];az=nu[:,None]*t
+            return ((t*np.sinc(az/np.pi))[:,:,None]*[1.,0.,0.]+
+                (.5*nu[:,None]*t*t*np.sinc(az/(2*np.pi))**2)[:,:,None]*cx[:,None,:])
+        ip=integral(times);self.ip_end=integral([quarter])[:,0];self.ip_mean=np.einsum('j,ijk->ik',weights/2,ip)
+        self.ip_sigma=np.sqrt(np.einsum('j,ijk,ijk->i',weights/2,ip-self.ip_mean[:,None],ip-self.ip_mean[:,None]))
+        if min(self.ip_sigma)<1e-6:raise ValueError('Degenerate reference displacement variance')
     def controls(self,y):
         n=self.nn;cc=np.empty((2,n));J=np.zeros((2,n,len(y)))
         cc[0,:2]=y[0];cc[1,:2]=1/(self.K0*y[0]);J[0,:2,0]=1;J[1,:2,0]=-cc[1,0]/y[0]
@@ -116,7 +129,23 @@ class Mirrors:
         dotq=(np.sin(mid)*ry+np.cos(mid)*rz+np.cos(dif)*rw)/np.sqrt(2.)
         dq=((np.cos(mid)*ry-np.sin(mid)*rz)[:,None]*da-(np.sin(dif)*rw)[:,None]*db)/np.sqrt(2.)
         scale=np.maximum(P*P,.001);spin=(np.cos(Qtr*P*dwide/2)-dotq)/scale
-        return term.ravel(),tj,np.stack((ch,frame,spin)),np.stack((cj,fder,-dq/scale[:,None])),dict(theta=th,position=q,
+        F0=[];Fg=[]
+        for i,(er,et) in enumerate(((np.array([1.,0.,0.]),[0.,1.,0.]),(np.array([0.,1.,0.]),[-1.,0.,0.]))):
+            ez=np.array([0.,0.,1.]);normal=s[1:,i,None]*er+c[1:,i,None]*ez
+            tangent=-c[1:,i,None]*er+s[1:,i,None]*ez
+            F0.append(np.stack((np.broadcast_to(et,normal.shape),tangent,normal),axis=2))
+            Fg.append(np.stack((np.zeros_like(normal),normal,-tangent),axis=2))
+        last=F0[1]@self.back;A=last-F0[0]
+        AA=(Fg[1]@self.back)[:,:,:,None]*hj[1:,1,None,None,:]-Fg[0][:,:,:,None]*hj[1:,0,None,None,:]
+        v4=(dx/P[:,None]-np.einsum('ijk,ik->ij',last,self.ip_end)+np.einsum('ijk,ik->ij',A,self.ip_mean))/self.ip_sigma[:,None]
+        J4=(dj/P[:,None,None]-np.einsum('ijk,ik->ij',Fg[1]@self.back,self.ip_end)[:,:,None]*hj[1:,1,None,:]+
+            np.einsum('ijkd,ik->ijd',AA,self.ip_mean))/self.ip_sigma[:,None,None]
+        extended=np.concatenate((A,v4[:,:,None]),axis=2)
+        ej=np.concatenate((AA,J4[:,:,None,:]),axis=2)
+        U4,S4,V4=np.linalg.svd(extended,full_matrices=False)
+        se3=S4[:,0]/(Qtr*P)-dwide
+        dse=np.einsum('ij,ijkl,ik->il',U4[:,:,0],ej,V4[:,0,:])/(Qtr*P[:,None])
+        return term.ravel(),tj,np.stack((ch,frame,spin,se3)),np.stack((cj,fder,-dq/scale[:,None],dse)),dict(theta=th,position=q,
             n=(self.Cnode@cc.T)*self.K[:,None],ell=1/(self.Cnode@cc.T),C=cc)
     def report(self,y):
         e,_,h,_,a=self.metrics(y);pk=np.argmax(h,axis=1)
@@ -148,7 +177,10 @@ def solve(M,polar,maxeval):
     seed=M.seed(polar);active={}
     def calc(y):
         if 'y' not in active or not np.array_equal(y,active['y']):
-            active.update(y=y.copy(),r=M.metrics(y))
+            _,theta,hj,pos,jp=M.state(y)
+            term=(np.column_stack((theta[-1],pos[-1]))-M.target).ravel()
+            jac=np.concatenate((hj[-1,:,None,:],jp[-1]),axis=1).reshape(6,len(y))
+            active.update(y=y.copy(),r=(term,jac))
         return active['r']
     result=least_squares(lambda y:calc(y)[0],seed,jac=lambda y:calc(y)[1],bounds=(M.lower,M.upper),
         method='trf',ftol=5e-14,xtol=5e-14,gtol=5e-14,max_nfev=maxeval)
