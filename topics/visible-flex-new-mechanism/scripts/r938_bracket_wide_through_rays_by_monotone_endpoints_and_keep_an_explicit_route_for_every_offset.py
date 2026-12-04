@@ -32,7 +32,7 @@ class Profile(old.Profile):
         for c,shift,ell in self.fixed_routes:
             route=ell+self.p1*abs(target-shift)
             if best is None or bounds(route)[1]<bounds(best[0])[1]:best=(route,bounds(c),bounds(shift))
-        return dict(length=bounds(best[0]),constant=best[1],advance=bounds(best[2]))
+        return dict(length=bounds(best[0]),constant=best[1],advance=best[2])
 
     def shoot(self,j,count):
         if j<=0 or 2*j>count:raise ValueError('Positive nonzero shift at most a half turn required')
