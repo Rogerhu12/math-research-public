@@ -41,7 +41,11 @@ def select(cfg,bank,out,doc,save):
     stats=[];candidates=[]
     for idx,sh in enumerate(cuts):
         u=2*np.pi*np.arange(cfg['window_angles'])/cfg['window_angles'];bd=Boundary(sh,u)
-        A=max(np.linalg.norm(bd.X[:,:2],axis=1));had=0;accepted=0
+        dist=np.linalg.norm(bd.X[:,:2],axis=1)
+        if np.min(dist)<=0:raise ValueError('Selected rim hits the vertical pole axis')
+        # From the true cut toward the pole, the initial inward horizontal projection is (-T_out) dot (-e_radius).
+        ct=np.sum(bd.end[:,:,1][:,:2]*bd.X[:,:2],axis=1)/dist
+        theta=np.arccos(np.clip(ct,-1.,1.));had=0;accepted=0
         rowsets=[*cfg['old_long_profiles'],*itertools.product(*cfg['candidate_coordinates'])]
         for coefficients in dict.fromkeys(tuple(q) for q in rowsets):
             g=Receiver(sh,coefficients);r=np.linspace(0,1,257);q=g.jet(r*r)[0]
@@ -52,7 +56,9 @@ def select(cfg,bank,out,doc,save):
             lo,hi=gate['window']
             if lo+.003>hi:continue
             L=gate['L']
-            if L<A+(.5*np.pi-1)/B:continue
+            active=np.minimum(L,theta/B)
+            maximum_horizontal=(np.sin(theta)-np.sin(theta-B*active))/B+L-active
+            if np.max(dist-maximum_horizontal)>2e-7:continue
             accepted+=1
             # Favor a wide shared height window; diversify cuts and lengths below.
             score=(hi-lo)-.012*max(abs(gate['K_min']),gate['K_max'])-.05*abs(L-1.6)
