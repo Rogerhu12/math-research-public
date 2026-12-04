@@ -79,3 +79,5 @@
 
 - [指定完整g的精确有理面积界](results/R938-the-selected-complete-reference-requires-a-larger-diameter-than-the-current-thick-budget.md)：47448026858证明A_g>37π，D≤4.71且reach≥.1D时相对误差必>.1446；1ppm实现需D>5.09。只排旧g/当前尺寸预算，继续改g与真实物体。
 - [Physical area at every capacitary sublevel](results/R938-the-capacitary-coordinate-compares-the-entire-physical-area-distribution-with-a-fixed-rotational-reference-at-finite-tolerance.md) gives a finite-tolerance fixed-metric test on an annulus from one trial and a lower energy bound. It compares all levels and permits arbitrary interior registration and terminal phase.
+
+- [十六张明确三角环严格排除所有保双边标号的旋转度量](results/R938-the-exact-marked-triangle-metrics-of-two-earlier-wide-shoulders-exclude-every-rotational-annular-metric.md)。474490 两张精网所需QC分别大于1.02535与1.07273，原光滑实体的真边传递仍待付。
