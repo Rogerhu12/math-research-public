@@ -42,7 +42,7 @@ The tiny position differences do not imply full jet agreement. In particular the
 
 ## Finite signed-normal-ball tests and branches
 
-A fresh $29\times71$ grid used radial offset $.367$ and angular offset $.691$. Its annulus and reflection contained 4,118 points. The two ordered signed-ball maxima at radius $.255$ were $-.0003475277$ and $-.00001524963$. The smallest height of either offset on the upper annulus was $.1741260686$.
+A fresh $29\times71$ grid used radial offset $.367$ and angular offset $.691$. Its annulus and reflection contained 4,118 points. The two ordered signed-ball maxima at the configured test radius $.25$ (the support radius is $.255$) were $-.0003475277$ and $-.00001524963$. The smallest height of either offset on the upper annulus was $.1741260686$.
 
 A second combined cloud also included the saved true-core samples, the native rim samples and the actual pole, with their reflections. Among its 5,874 points the two signed-ball maxima were $-1.930636\times10^{-6}$ and $-7.588040\times10^{-7}$. The complete retained shoulder interiors were not in that cloud. No continuous reach lower bound follows just from these finite pair tests.
 
