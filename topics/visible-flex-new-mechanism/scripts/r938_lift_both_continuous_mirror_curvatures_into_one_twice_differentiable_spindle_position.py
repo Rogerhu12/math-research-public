@@ -1,5 +1,6 @@
 """One C2 four-quadrant position with both full mirror curvature traces at every meridian station."""
 import json
+from functools import lru_cache
 from fractions import Fraction
 import numpy as np
 from numpy.polynomial import Polynomial as Poly
@@ -57,6 +58,7 @@ class MirrorLift:
     def jet(poly,s):
         return np.array([poly.deriv(i)(s) for i in range(3)])
 
+    @lru_cache(maxsize=4096)
     def trace(self,s,j):
         v=self.spans[j];d=s-self.knot[j];P=self.jet(v['p'],d);Ps=self.jet(v['p'].deriv(),d)
         theta=np.stack([self.jet(q,d) for q in v['angles']],axis=1)
@@ -72,6 +74,7 @@ class MirrorLift:
         baseline=np.stack((2*P[:,None]-3*G[:,:,0],-2*(G[:,:,1]-G[:,::-1,1])),axis=-1)
         return P,G,ideal-baseline
 
+    @lru_cache(maxsize=4096)
     def side_trace(self,s,j,k):
         # Use the genuine branch on its own half. On the opposite half use its quadratic
         # Taylor extension, so no continuation of a small positive denominator is required.
@@ -111,6 +114,28 @@ class MirrorLift:
             q,qs,qw,qss,qsw,qww=self.smooth_difference(s,w,i,D)
             sign=1-2*i;delta=np.stack((f*q,f*qs,sign*(df*q+f*qw),f*qss,sign*(df*qs+f*qsw),ddf*q+2*df*qw+f*qww))
             out[:,i]+=delta[:,0];out[:,2]+=delta[:,1]
+        return out
+
+    def rim(self,side,angles):
+        """All nine terminal derivatives. At either radial endpoint each switch neighborhood is disjoint."""
+        s=self.knot[-1] if side else 0.;j=len(self.spans)-1 if side else 0
+        P,G,D=self.trace(s,j);out=np.zeros((3,3,len(angles),3))
+        for iu,angle in enumerate(angles):
+            a=float(angle%(2*np.pi));q=min(3,int(a/(np.pi/2)))
+            u=(a-q*np.pi/2) if q%2==0 else ((q+1)*np.pi/2-a)
+            xyz=np.array([1 if q in (0,3) else -1,1 if q in (0,1) else -1,1]);eta=1 if q%2==0 else -1
+            for i in range(3):
+                A,V=G[i,:,0];z0,z1=G[i,:,1]
+                for k in range(3):
+                    v=np.array([((3*A+P[i])*np.cos(u+k*np.pi/2)+(A-P[i])*3**k*np.cos(3*u+k*np.pi/2))/4,
+                        ((3*V+P[i])*np.sin(u+k*np.pi/2)+(P[i]-V)*3**k*np.sin(3*u+k*np.pi/2))/4,
+                        ((z0+z1 if k==0 else 0)+(z0-z1)*2**k*np.cos(2*u+k*np.pi/2))/2])
+                    for axis,w in enumerate((u,np.pi/2-u)):
+                        if w>=self.width:continue
+                        l,l1,l2=cut(np.array(w/self.width));h=1-l;hs=-l1/self.width;hss=-l2/self.width**2
+                        f=(w*w*h/2,w*h+w*w*hs/2,h+2*w*hs+w*w*hss/2)[k]*(1-2*axis)**k
+                        v[axis]+=f*D[i,axis,0];v[2]+=f*D[i,axis,1]
+                    out[i,k,iu]=v*xyz*eta**k
         return out
 
     def jets(self,stations,angles):
