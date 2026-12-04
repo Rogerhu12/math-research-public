@@ -106,7 +106,7 @@ def hard_read(state,s_values,oversample):
         target=(u+np.pi/2-u[0])%(2*np.pi)+u[0]
         Y=np.column_stack([np.interp(target,np.r_[u,u[0]+2*np.pi],np.r_[v,v[0]]) for v in X.T])
         mark=orbit(X,Y);j=np.argmax(curvature);g=np.argmax(mark)
-        rows.append(dict(s=s,n=n,maximum_curvature=curvature[j],theta=theta[j],u=u[j],position=X[j],
+        rows.append(dict(s=s,n=n,maximum_curvature=curvature[j],theta=theta[j],u=u[j],position=X[j],physical_jets=[V[0][j],Xt[j],V[1][j],Xtt[j]],normal=N[j],
                      paired_mark_lower=mark[g],mark_original_u=u[g],mark_X=X[g],mark_Y=Y[g],
                      minimum_area=float(min(area)),min_height=float(min(X[:,2])),max_radius=float(max(np.linalg.norm(X,axis=1)))))
     return rows
