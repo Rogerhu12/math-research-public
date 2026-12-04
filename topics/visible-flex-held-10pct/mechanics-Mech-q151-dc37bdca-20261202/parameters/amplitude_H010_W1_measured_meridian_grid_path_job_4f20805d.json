@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H010-phase5-K57-W1-material-redistribution-original-grid-path",
+      "script": "amplitude_H010_W1_measured_meridian_grid_path_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_W1_measured_meridian_grid_path_4f20805d.json",
+        "--plan-sha",
+        "a7397a98c2bd814a57137db6d462d550aed84a022a795140f97539a0f3d45dd6",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}

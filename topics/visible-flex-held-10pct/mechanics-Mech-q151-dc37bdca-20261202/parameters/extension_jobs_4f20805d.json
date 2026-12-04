@@ -1,30 +1,36 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the primary hand-held analysis using seven actual H080 synchronous compliant-finger fields: reuse six signed 627-component gradients and evaluate only their twelve missing material directions, with a full gradient only for the uncovered lower-torque state. Correct only the force-peak and actual held pre-release states when needed. Resume the actual 60-degree material-enriched fold iteration after its completed source sections. Locate the remaining W1 and broad-shoulder energy/strain discrepancies from saved physical fields without new equilibria or spectra.",
+  "purpose": "Continue the primary H020 compliant-finger 295-degree fine-space calculation from its actual last G5 iterate and saved reference matrices. Use source-gradient L-BFGS descent with the original physical line search and gates, retaining a current-tangent fallback only when needed. Repair only the failed W1 read-only locator path expression; the completed three wide-shoulder field comparisons are received without repeating them. No ordinary history point is promoted to a stable state without its required evidence.",
   "jobs": [
     {
-      "name": "contact-H080-soft-sync-seven-real-fields-phase-force-and-prerelease",
-      "script": "contact_H080_sync_seven_held_fields_material_phases_4f20805d.py",
+      "name": "contact-H020-soft-out295-true-phase-K20-last-G5-gradient-continuation",
+      "script": "contact_H020_true_radial_K20_G5_gradient_continue_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
         "--plan",
-        "{task}/parameters/contact_H080_soft_sync_signed_seven_held_phase_states_4f20805d.json",
+        "{task}/parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
         "--plan-sha256",
-        "f8c4640602875cb06ae1c40e0045294a569747c703d935eddb82e8a48e51e0fc",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
+        "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+        "--minutes",
+        "270",
         "--kernel-cache-mib",
-        "7500",
-        "--minutes",
-        "270"
+        "8500",
+        "--tile-rings",
+        "4",
+        "--source-checkpoint",
+        "{task}/parameters/contact_H020_true_K20_accepted_G5_295_resume_4f20805d.json",
+        "--source-checkpoint-sha256",
+        "f61283bc163d8882e8d791f8f55965a36ae3f006359079855c241b45dd25361c"
       ]
     },
     {
-      "name": "fold-a60-original48-K65-M9-actual-chord-center-G3-step9-resume",
-      "script": "fold_a60_actual_material_chord_center_4f20805d.py",
+      "name": "H010-phase5-K57-W1-material-redistribution-original-grid-path",
+      "script": "amplitude_H010_W1_measured_meridian_grid_path_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -33,47 +39,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_a60_actual_chord_near_full_center_4f20805d.json",
+        "parameters/amplitude_H010_W1_measured_meridian_grid_path_4f20805d.json",
         "--plan-sha",
-        "86a6d848ce121e8159dff38cf6ca968a752adb97a0a806c27901a3c21eba9ef0",
-        "--minutes",
-        "267",
-        "--resume",
-        "47293587313/1/fold-a60-original48-K65-M9-actual-chord-near-full-center-G3-G5/15841373104/df7f677fbc0ef576a50822b76166273b2901131d890e81ac868fc9628a464cb1"
-      ]
-    },
-    {
-      "name": "H010-phase5-K57-W1-material-redistribution-G5-even-odd",
-      "script": "amplitude_measured_meridian_pair_distributions_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_K57_W1_actual_phase5_population_and_peaks_4f20805d.json",
-        "--plan-sha",
-        "109a23353770a0321bcc5d23caa381b67c758831e32639ce49a2a17d8e4cd78b",
-        "--minutes",
-        "260"
-      ]
-    },
-    {
-      "name": "H010-full-zero-H040-full-L3-wide-shoulder-material-redistribution",
-      "script": "amplitude_measured_meridian_pair_distributions_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_H040_actual_L3_broad_shoulders_population_and_peaks_4f20805d.json",
-        "--plan-sha",
-        "591765dd6f2a386da1c9319f1ec3d2060f741ec0bac0f7ed626a26664420f6b5",
+        "a7397a98c2bd814a57137db6d462d550aed84a022a795140f97539a0f3d45dd6",
         "--minutes",
         "260"
       ]

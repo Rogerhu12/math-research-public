@@ -1,0 +1,35 @@
+{
+  "schema": "q151-registered-k20-fine-state-continuation-v1",
+  "original_producer_sha256": "533b5c0208c9a5342e4c4332d56181b28efd27a3e38fd844c7d3441b4584855e",
+  "original_plan_sha256": "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+  "checkpoint": {
+    "run": "47294168700",
+    "case": "contact-H020-true-phase-out295-on-finer-pads-K16-to-K20",
+    "source_sha": "1f5a574c23230a802c989980e12a6e7db205b2f1",
+    "receipt_path": "results/runs/47294168700/extension-1-contact-H020-true-phase-out295-on-finer-pads-K16-to-K20/run.json",
+    "receipt_sha256": "c39fe67c27d0038f68007266ff828c8ea274cd3e370b4758a0160a049a6c55d8",
+    "job_id": 144909606475,
+    "artifact_id": 15841312713,
+    "zip_bytes": 14505975,
+    "zip_sha256": "ebd7f3f67b3216eb99d8c6f6ebadd1f0e7d866c81a85649fdb7c19d4d1caadab",
+    "producer_solver_step": "failure",
+    "producer_plan": "parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
+    "producer_plan_sha256": "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+    "producer_sha256": "533b5c0208c9a5342e4c4332d56181b28efd27a3e38fd844c7d3441b4584855e",
+    "summary_sha256": "149d9388c650256b6659552d4adfbb144d3a18ad90ad7c4e9de082682ffc59d0",
+    "pointer_sha256": "3dff97c03942d46a1d293bca10067dda7a5a418ee2677560dc763c358d0a066e",
+    "failure_sha256": "97c9c78712b3b354427ea19603ffff884f731fe4e428e6cdad4e4ec82c7f2b2d",
+    "detailed_sha256": "983a4eee6a72b204d6ffb5d24d7f772d63803925edf1e0fffb0457eb0643ee4c",
+    "endpoint_sha256": "dcf66e5deaa418d15b873aec5efbdf61c3fb92e301ae9d085b1457223c24dd13",
+    "x_sha256": "1f2079aecdfa2be5ce8e6daa0922188f97f01e5e24b9e4f780447de0d3c6b01d",
+    "d_sha256": "5a73c6185092c3776042576448e2b2ded8939ca199060ffb057e0a7c3af87f7d",
+    "target_frame_identity": {
+      "A_sha256": "631d537ccbe838adb44724092907b9ee654db732582cb655a21659f4a02870f0",
+      "W_sha256": "bde92858382a911b29eb9b7fdce2244ed94ef36fad8ec7996e2b5827d513ca9b",
+      "H0_sha256": "e3f48242df2e79c23aa5e5dbb564634c6f88ca0e97982db7ebce20ce96d994ea"
+    }
+  },
+  "loader_sha256": "7ed702d5c8d263d09644d2dc0efe4ad6158d769e8ebd1566dd66edc54b824ab3",
+  "gradient_descent_sha256": "1e9654fc327a0e08b2b6550d424f65c78336b8c02fc20687966c7312bea06dec",
+  "scope": "Resume the actual H020 outgoing 295-degree K20 G5 iterate, with original 27 enriched shell columns and radial coordinate order, two real spring travels, fine pads and target frame. The changing true G5 potential and all 1043 admissible derivatives control every accepted step; the natural matrix and active contact approximate matrix provide search directions only. Full current material tangent fallback is entered only after failed or stagnant gradient descent. The final deformational spectrum is evaluated on the actual terminal field."
+}
