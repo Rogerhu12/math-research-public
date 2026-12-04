@@ -1,0 +1,69 @@
+{
+  "run_id": 47342719158,
+  "attempt": 1,
+  "job_id": 145074490643,
+  "source_revision": "a65d59da1801c275619300d4a21634da073eecc0",
+  "producer": "47342719158/1/fold-a30-original48-K81-M9-center-measured-35-material-directions/15845318975/b668559777b9fa822568696dbf07ad358519c38ee9de2c120a351967ab2794cb",
+  "archive_bytes": 16459319,
+  "base": "results/runs/47342719158/extension-1-fold-a30-original48-K81-M9-center-measured-35-material-directions",
+  "signed": {
+    "run.json": {
+      "size": 6978,
+      "sha256": "ac3008a458be576cb77c71b09105ea24b778dafbd1571b6cdc17141a7a062bd9"
+    },
+    "output/G3_measured_material_work.json": {
+      "size": 28958,
+      "sha256": "6e5a1fc705db8f5863f6b0229c1607c45f00c1c97ca9044fac0ecee924bce3c8"
+    },
+    "output/G5_measured_material_work.json": {
+      "size": 30462,
+      "sha256": "65475bb0d39d477a6bda656245629f93c94c7140cb39244084f15ce4377e1440"
+    },
+    "output/material_coordinate_replay.json": {
+      "size": 24790,
+      "sha256": "79612a7844f7b314a99119ab01c26264af5859c79cdf883778d1c7e87290e242"
+    },
+    "output/measured_material_work_pair.json": {
+      "size": 1238,
+      "sha256": "a1138af753054b79a941b481221617823ff532c73ee497997adf7d7da2a72afa"
+    }
+  },
+  "center": "6a4f88ae3643e5be51f40097899a264c9c0bfe2bc649c03124cbb4eff483cfc3",
+  "angles": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    150,
+    155,
+    160,
+    165,
+    170,
+    175
+  ]
+}
