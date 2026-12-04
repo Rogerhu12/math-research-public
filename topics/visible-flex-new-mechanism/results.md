@@ -1,5 +1,12 @@
 # 结果索引
 
+## 同向极盘的空间与内蕴几何
+
+- [非产品宽扇的全域法管、两硬盘与真实直径](results/R938-a-sector-of-a-toroidal-fold-keeps-two-complete-upward-polar-disks-a-wide-front-and-a-certified-whole-normal-tube.md)。
+- [宽扇两组有向真斜路排除所有保极圈注册（47420759123）](results/R938-the-offset-of-the-broad-toroidal-sector-has-a-certified-oblique-shortcut-for-every-registration-of-its-two-polar-disks.md)。
+- [两个同向极盘强迫第三层与任何旋转极间钟的长度](results/R938-two-upward-polar-disks-force-a-third-sheet-and-a-lower-bound-for-every-common-pole-to-pole-clock.md)。
+- [平端的单侧解析起动，以及任意活动平面的材料纬线分类](results/R938-a-one-sided-analytic-height-leaves-a-planar-polar-disk-only-as-a-surface-of-revolution.md)。
+
 ## 同向双极圆、完整折返板与实际可行范围
 
 - [真平极盘外的单侧解析高度必须先同轴](results/R938-a-one-sided-analytic-height-leaves-a-planar-polar-disk-only-as-a-surface-of-revolution.md)。
