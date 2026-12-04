@@ -1,7 +1,6 @@
 """Continue only new material past the saved relief shoulder, on the same fixed compatible metric."""
 from fractions import Fraction as F
 import numpy as np
-from scipy.interpolate import BPoly
 import r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature as relief
 import r938_bound_the_gaussian_curvature_and_tilted_geodesic_gates_of_a_new_exact_spindle_clock as gate
 
@@ -38,10 +37,12 @@ class Outside(relief.Evolution):
         self.rho=old['rho'][::stride].copy();self.rhot=old['rhot'][::stride].copy()
         self.f=np.fft.rfftfreq(n,1/n);self.filter=(self.f<=n//3).astype(float)
         self.state=old['state'][:,::stride].copy();self.body=old['body'][:,::stride].copy()
-        # Carry the old physical C,Y across the boundary. The circular-background
-        # coordinate instead uses the prescribed new p_s in its denominator.
+        # Preserve the two independent physical shapes ell=1/(p C), m=Y/(p² C).
+        # The tiny numerical p discrepancy is transferred into their coordinate coefficients.
         v=clock.data(0.)[1];prior=old['v']
-        self.state[0]+=self.rho*(1/np.sqrt(1-(self.rho*prior)**2)-1/np.sqrt(1-(self.rho*v)**2))
+        physical_C=(self.rho/np.sqrt(1-(self.rho*prior)**2)+self.state[0])*old['p']/clock.data(0.)[0]
+        self.state[0]=physical_C-self.rho/np.sqrt(1-(self.rho*v)**2)
+        self.state[1]*=clock.data(0.)[0]/old['p']
         self.steps=0;self.rejections=0;self.max_cfl=0.;self.max_speed=0.
     def rhs(self,t,fields,frame):
         first,second,speed=super().rhs(t,fields,frame);lam=self.clock.speed(t)
@@ -116,7 +117,7 @@ def develop(M,k,old,cut,field_shapes,op,store):
     state=None;history=[]
     # Add the exact metric cell boundaries; never step across a splice fourth derivative.
     cn=float(cut);mesh=np.unique(np.r_[np.linspace(0,cn,op['stations']),M.t[(M.t>0)&(M.t<cn)],
-        M.L*M.shape[(M.L*M.shape>0)&(M.L*M.shape<cn)]])
+        M.L*M.shape[(M.L*M.shape>0)&(M.L*M.shape<cn)], [a for a in (M.width,M.L-M.width) if 0<a<cn]])
     for n,h in op['levels']:
         evo=Outside(clock,old,n);rows=[];stats=[];last=0.
         for i,t in enumerate(mesh):
