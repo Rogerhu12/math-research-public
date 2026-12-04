@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables",
+      "script": "amplitude_actual_h010_a60_seven_membrane_peaks_and_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_actual_h010_a60_seven_membrane_peaks_and_curves_4f20805d.json",
+        "--plan-sha",
+        "aadb865cfe97fbfe585a6f8a3d929b7aefe7273ca52721d99aa47e079f3bc7e3",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}
