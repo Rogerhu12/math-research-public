@@ -1,0 +1,44 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a45-original48-K65-M7-continue-saved-G3-outer12",
+      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_original48_K65_M7_actual_shared_reference_4f20805d.json",
+        "--request-sha",
+        "9dd48aa16507079ae0ed0cf99ea8dac7f8c20e968c31044faf9e675a448055f4",
+        "--minutes",
+        "278",
+        "--resume",
+        "47213375578/1/fold-a45-original48-K65-M5-to-M7-shared-natural/15791402539/a877ad85b4353a0c05e566e6e640be7ed0ba998f999500fa652ff1387645b59f"
+      ]
+    },
+    {
+      "name": "fold-a30-original48-K81-M7-continue-saved-G3-outer12",
+      "script": "fold_K81_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_original48_K81_M7_actual_shared_reference_4f20805d.json",
+        "--request-sha",
+        "08d05ea5135616f3b7697a16bb7316582fac4a059ab688c34fa4349e88bc55d2",
+        "--minutes",
+        "278",
+        "--resume",
+        "47213375578/1/fold-a30-original48-K81-M5-to-M7-shared-natural/15790189306/55daba162cdad63baff30602b1574b17fc049631a4889f6a21be87bd6ac82c1f"
+      ]
+    }
+  ]
+}

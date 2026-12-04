@@ -825,3 +825,16 @@ python scripts/receive_actual_original64_M7_H010_paths_W1_4f20805d.py --base . -
 ### 11.77 第六十四计算批的固定材料相位字典与首个受控状态（4f20805d）
 
 #62几何运行给出了固定3009维材料字典的坐标变换和首点初值。按[十个签名成员和原工件](notes/canonical_F5_geometry_received_4f20805d.md)恢复；入口沿用 `scripts/amplitude_actual_canonical_F5_first_point_4f20805d.py`，其SHA256为 `7de7d819e718bec1fbbc406f5b068e8009ed8ec9dc97c4ee1c3fbe39eb0f5163`。本次只排H150/0.6 mm、5°，天然参照通过后才检验首点驻定。后续两条历史的5°和2.5°角步各有自身的入段父场，待首点实收后注册。[本批唯一作业的原命令](parameters/extension_jobs_4f20805d_batch64.json)，请求SHA256 `660b2b36e48789b581e6adf6cf325850bc892eef64165e7fd620f587e773138a`。
+
+### 11.78 第六十五批的固定厚度势垒、最高级受控截面及手持反力（4f20805d）
+
+以下命令从八份签名自由壳原小件和两套手持源收据重建本文数字，保留原计算工件的身份和适用范围。
+
+```sh
+mkdir -p /tmp/q151-b65-check
+node scripts/receive_source_spectra_and_thin_wall_4f20805d.mjs . parameters/receive_source_spectra_and_thin_wall_4f20805d.json /tmp/q151-b65-check/free_shell.json
+node scripts/contact_fixed_actual_axes_received_4f20805d.mjs parameters/contact_fixed_actual_axes_received_4f20805d.json h060_out30_m28_kp256 /tmp/q151-b65-check/held30.json
+node scripts/contact_fixed_actual_axes_received_4f20805d.mjs parameters/contact_fixed_actual_axes_received_4f20805d.json h080_return310_k20 /tmp/q151-b65-check/held310.json
+```
+
+返310°工况保留固定指距、同步七个控制和原96×512应变读网，由1028维空间升至1232维。另两项任务在原48材料环分别从45°/K65和30°/K81的实际G3断点接续，已存场与天然参照按原参数恢复。第四项任务从已签工件读回五个坐标数组，逐项对比15个原生列与15个三角变换行的身份，并记录原校验器的输出。四项任务的父场与命令见[独立作业清单](parameters/extension_jobs_4f20805d_batch65.json)，SHA256 `10f2435de395c41378e71a304363326db48650eee2dcae4be65ea092d39ef1b5`。

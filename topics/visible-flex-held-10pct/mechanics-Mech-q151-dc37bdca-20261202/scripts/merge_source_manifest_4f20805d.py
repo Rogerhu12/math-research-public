@@ -116,6 +116,8 @@ RECEIPTS = (
      ('batch63_held_three_layer_strains_at_fourteen_selected_fields', 'batch63_actual_H020_K24_fine_fixed_90_and_two_penalties', 'batch63_actual_H060_pressure_local_successor', 'batch63_actual_three_H010_original_paths', 'batch63_actual_original64_M7_G3_outer_budget_and_common_wall', 'batch63_actual_H010_local_reference_not_yet_identified', 'batch63_prepared_five_source_requests')),
     ('extension_progress70_actual_fixed_material_F5_geometry_and_first_point_4f20805d.json', '12d1d996f21766a9678641d65d8d18f119b23f75898da3664e18fbc975b4ce34',
      ('batch64_fixed_material_geometry_and_state_transfer', 'batch64_actual_one_F5_qualified_first_point_next', 'batch64_actual_full_cycle_successor_preparation', 'batch64_registered_single_request')),
+    ('extension_progress71_measured_shell_spectra_and_common_h005_barrier_4f20805d.json', '230e7a7de4f9d9d905a39ba587cd97f3fa313263bc045418e8c989ba6f856803',
+     ('batch65_true_held_fine_penalty_and_returning_K20', 'batch65_true_highest_controlled_spectra_in_three_F15_fields', 'batch65_true_fixed_h005_K65_to_K81_and_other_source_axes', 'batch65_signed_sources_and_registered_requests')),
 )
 
 

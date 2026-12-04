@@ -1,13 +1,16 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "First actual source equilibrium in the already qualified fixed canonical F5 space.",
+  "purpose": "Assess the returning hand-held 310-degree state, continue the two actual 48-ring M7 G3 fold centers, and identify the canonical F5 first-point replay mismatch before physics.",
   "source_parameters": [
-    "parameters/amplitude_H060_qualified_canonical_F5_first_point_4f20805d.json"
+    "parameters/contact_H080_fixed_sync_return310_K20_K24_4f20805d.json",
+    "parameters/fold_a45_original48_K65_M7_actual_shared_reference_4f20805d.json",
+    "parameters/fold_a30_original48_K81_M7_actual_shared_reference_4f20805d.json",
+    "parameters/amplitude_canonical_F5_replay_diagnostic_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "H060-qualified-canonical-F5-first5-natural-and-equilibrium",
-      "script": "amplitude_actual_canonical_F5_first_point_4f20805d.py",
+      "name": "contact-H080-fixed-sync-return310-K20-to-K24",
+      "script": "contact_fixed_sync_branch_K20_K24_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -16,13 +19,71 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_qualified_canonical_F5_first_point_4f20805d.json",
-        "--plan-sha",
-        "4c6fb61a1b050824c6e75adff3dc017995b8891562938a2469493565ac550651",
+        "{task}/parameters/contact_H080_fixed_sync_return310_K20_K24_4f20805d.json",
+        "--plan-sha256",
+        "1da959b3167f4119264cd723764a3cabc6c561d1d3594a7b7f59cb4c7b4785e9",
         "--minutes",
         "270",
-        "--max-steps",
-        "65"
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "fold-a45-original48-K65-M7-continue-saved-G3-outer12",
+      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_original48_K65_M7_actual_shared_reference_4f20805d.json",
+        "--request-sha",
+        "9dd48aa16507079ae0ed0cf99ea8dac7f8c20e968c31044faf9e675a448055f4",
+        "--minutes",
+        "278",
+        "--resume",
+        "47213375578/1/fold-a45-original48-K65-M5-to-M7-shared-natural/15791402539/a877ad85b4353a0c05e566e6e640be7ed0ba998f999500fa652ff1387645b59f"
+      ]
+    },
+    {
+      "name": "fold-a30-original48-K81-M7-continue-saved-G3-outer12",
+      "script": "fold_K81_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_original48_K81_M7_actual_shared_reference_4f20805d.json",
+        "--request-sha",
+        "08d05ea5135616f3b7697a16bb7316582fac4a059ab688c34fa4349e88bc55d2",
+        "--minutes",
+        "278",
+        "--resume",
+        "47213375578/1/fold-a30-original48-K81-M5-to-M7-shared-natural/15790189306/55daba162cdad63baff30602b1574b17fc049631a4889f6a21be87bd6ac82c1f"
+      ]
+    },
+    {
+      "name": "H060-canonical-F5-exact-source-replay-diagnostic",
+      "script": "amplitude_canonical_F5_replay_diagnostic_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_canonical_F5_replay_diagnostic_4f20805d.json",
+        "--plan-sha",
+        "adc27e6d701708fd3e75fe87badcc85a4631fca4093782fa90dfede089870301"
       ]
     }
   ]
