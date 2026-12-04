@@ -1,0 +1,110 @@
+{
+  "contract": "32de51c5e8ddb68288a192269bcf39ba36bb92edfe24b5a8030ccdb575250bca",
+  "inputs": {
+    "original": {
+      "metric_sha256": "cfaff66da389bb33dfa0582d8fa5e18b65b83960760b7953bf7b9c2313c811fe",
+      "metric_producer": "47122671430/1/H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/15730129569/8070e4f0349dbbfc9d46956aed3ab6f2992f5fd81ac40feb77df3d7cd35113da",
+      "source_jet_audit": {
+        "all_new_meridional_columns": 14,
+        "all_cartesian_directions": 462,
+        "source_native_and_independent_charts": true,
+        "method": "Independent divided-difference cubic and both derivatives on the original material chart; all retained Fourier factors.",
+        "maximum_absolute_by_jet": [
+          3.1046318944502604e-14,
+          1.9595262912286415e-13,
+          1.5523159472251302e-13,
+          3.367972567502875e-12,
+          9.797631456143208e-13,
+          7.761579736125651e-13
+        ],
+        "maximum_scaled_by_jet": [
+          3.1046318944502604e-14,
+          2.1919527017116177e-14,
+          4.7509809851394976e-14,
+          5.850610321267762e-15,
+          2.1919527017116177e-14,
+          4.7509809851394976e-14
+        ],
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "structure": {
+        "retained_meridional_columns": 90,
+        "retained_physical_coordinates": 2985,
+        "added_meridional_columns": 14,
+        "added_physical_coordinates": 462,
+        "new_dimension": 3447,
+        "source_knot_indices": [
+          39,
+          65,
+          83,
+          100,
+          138,
+          183,
+          233,
+          275,
+          300,
+          412,
+          729
+        ],
+        "positive_actual_knots": [
+          0.07664841142941795,
+          0.15968419047795407,
+          0.21717049905001753,
+          0.27146312381252186,
+          0.3385304838132626,
+          0.47905257143386215,
+          0.7026104381029978,
+          0.9964293485824333,
+          1.3094103619192232,
+          1.5696955923982885,
+          1.8299808228773535
+        ],
+        "physical_parent_index_sha256": "dbb06da58c967baf08a6680575ca1990e265cda4742756ffacbf5a2103131990",
+        "first_support_q": 0.07664841142941795,
+        "last_support_q": 1.8299808228773535,
+        "independent_outer_scalar_singular_range": [
+          0.5109125797001863,
+          1.948574991605659
+        ],
+        "original_L2_edge_q": 0.21717049905001753,
+        "old_and_new_material_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "no_fixed_shoulder_latitudes": true
+      },
+      "old_reference_sha256": "e1acd74a4eea6455a99d0a0df06587609b9b384c6d95b14f5e62f80c775bb6c7"
+    },
+    "canonical_parent": {
+      "producer": "47256585748/1/H060-explicit-native-canonical-F5-natural-and-first5/15809750471/61b6102ff394f4ac712216ef1f9e97012bd17e9a4e3274a29817967aaf01340c",
+      "manifest_sha256": "ed47a3755654d13392e31d6fa2e416609564aa86e31851e82eff1f14a6d99d26",
+      "source_contract": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+      "restored_members": {
+        "canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/border_000041.npz": "3dd9423f30d21fc908523e170d826c83f9e673684935ae7e736c680059c2e040",
+        "canonical_natural_border/30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593/cursor.json": "04f96fa69b4c9aa3c2c325124553dc65ef0f4a3b35c1e40a711cdba752216d09",
+        "canonical_natural_components.json": "f0088c2bd3d527c9920bd5cf5089c08f2f2746177b6360deb108eca030871ae1",
+        "natural_references.json": "808f5a851d660589ae417f0194e3bc226c4099b70c5e8f73f37b8af00133f9ff",
+        "points/H150_h060_first5_canonical_F5/states/a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542.npz": "fa2ac8828b0e6002efa64a45e16ee8efc596551df138cda2e9d282bfa5518034",
+        "reference_cache/full_F5/reference.json": "a820a781746b81a7c82c8f2838eb451b480980e2093aa68257e5c532c03c751e",
+        "reference_cache/full_F5/whitening.npz": "23642cd338076fe0d1fb1607db4239c8b9a2727f8ea56d89657d79afbffa80ae",
+        "reference_cache/native_preconditioner/natural_native.npz": "65f0913d6cb2de6177db10c35636be844159229f09a5c9f71c443c24d920cfec",
+        "reference_cache/native_preconditioner/reference.json": "5f3f93cd8a2a4fe287a470985215ce43b400b7482aebad9def01cbb299f80e24",
+        "reference_cache/retained_canonical_F15/reference.json": "1c739eb850fcfdff2e666fdc29459e43dae3407fc35e6507710625b944c959e4",
+        "reference_cache/retained_canonical_F15/whitening.npz": "e7ac1f1d4fb51623ef2b9f0bbe07a708a6577dba6d2a56f83c985561fdeec5a4"
+      }
+    },
+    "canonical_component_contract": "30a3055b3936457b472e3a71c9d27358b933073dc1b4df7df808810dd322b593",
+    "canonical_reference_sha256": "b452bf55a6ff612efc8713be585f94a39b747febf63b2547fcf37e01fe119474",
+    "original_native_physical_rows_sha256": "554e604a38529e2cf48d6023ed8892dd1eb9461b8326718c6387eaaa91e2a754",
+    "canonical_native_physical_rows_sha256": "4c629ccfebcf9bfe6327ddaf7a4f1409f5106a11c3e3e9207f2b06c86d70863d",
+    "dictionary_sha256": {
+      "degrees": "c76da95f94dd621346c8fccd43ce43bf5ad7b8dfae1495117088bb075efac7c8",
+      "marker_indices": "834648ceae9c31873542b1adbc0668fb21039ad43c50a7d45318910db18c1dce",
+      "marker_projection": "70ea5d0dd48012bc9e09b9bc3706c65e8bdd5b118a97ec2daffd93e4a52513d7",
+      "transform": "262d40d44b8ade9a3f2cfa1ff8dc982f4db8db24521302e19614117d141a97a2",
+      "inverse": "540ad281e8d1724c9d77a3c9808d5eadd5d3700938c4ae4f69740e72f7b6dcf4",
+      "singular_values": "09cd737d1492afc7e2c1806cf81d99621cfa11d4163a0799d4acf7ddb3a0f7b7"
+    }
+  }
+}
