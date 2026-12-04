@@ -1,0 +1,14 @@
+# Sixteen arclength annuli close the registered end jets but miss the off-mirror curvature and metric
+
+Restore the four archived $B=3.445$ pairs with cuts $.44,.51,.62,.69$, southern pole $-.92$ and roll $.55$ on its quarter axis. Each normalized mirror is represented by one quintic Hermite curve in $(\log R,z)$ built from its physical arclength, tangent and curvature. The complete angular map interpolates the two mirrors, then adds the two entire registered hard position, velocity and acceleration traces with clamped scalar functions. This produced 16 new complete positions. This construction uses the fourth/quarter symmetries to define a finite trial. The general marked sphere permits a free annulus without these spatial reflections.
+
+Both chosen annuli use derivative return widths $.32$ and $.145$ with angular weight $\cos^2\phi$. Their north and south six-column end discrepancies are at most $1.670\,10^{-10}$ against the actual supplied finite donor fields. The radial-length and angular-speed residuals of the stored axis parametrization remain numerical. The angular position is a single field and the frozen radius/lapse pair was shared by its two holdouts.
+
+| Cut and shared work length | Frozen Gram errors | Peak $|\kappa|$ | Self-ball penetrations, finer holdout | Sampled diameter / inward-center diameter plus $.58$, finer holdout | Quarter-chord excess, finer holdout |
+|---|---:|---:|---:|---:|---:|
+| $.69$, $2.109672$ | $.92061$, $.92073$ | $31.626$, $31.729$ | $.28337$, $.07588$ | $2.56898$, $2.68261$ | $1.18125$ |
+| $.62$, $2.144223$ | $.93182$, $.93371$ | $37.754$, $37.621$ | $.28293$, $.07631$ | $2.53596$, $2.68894$ | $1.25641$ |
+
+The held curvature peaks occur near radial fraction $.25$, world azimuth $5.18$. The ordered free-to-hard penetrations exceed $.111$ and $.118$ on the two finer holdouts. A diameter lower reading below $2.90$ does not bound the full diameter from above. The severe interior errors persist despite both hard ends matching. The separate [curvature-controlled reconstruction](2026-12-04-47379387404-the-smaller-rolled-receivers-close-two-meridians-and-their-recovered-curvature-controlled-annuli-exceed-the-diameter.md) retains different actual positions.
+
+[Run 47381090053](https://github.com/Rogerhu12/math-research-public/actions/runs/47381090053), job 145209087794, attempt 1, trigger `9af76f0b23c6e2948f7f2834720b1444c00d90ec`. Entry `a23dff1fee59435a7b5fe5bf6978ccd60c9fb2fb`, extension kernel `e1d021386133091da26d46085dfbe970127eb668`. Summary 45214 bytes, SHA256 `5a77ea44f22c1ed94a6a5bcefa129f183f6f43531ce71641a17386acc779e295`. Artifact 15863477765, 5517645 bytes, SHA256 `55851aabd2c3f849570f4582fddfd92b6defcd4d70fed2d06f37533a043db84e`. Enclosed calculation 11.549812670 s, or 12.093378909 s including imports and wrapper. The original northern Cauchy solve, 60 southern layouts and 92 axis tests were restored from their receipts.
