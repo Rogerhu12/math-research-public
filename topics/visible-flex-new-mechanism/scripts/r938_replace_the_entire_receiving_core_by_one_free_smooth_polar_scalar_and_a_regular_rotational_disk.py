@@ -95,7 +95,7 @@ class Samples:
             # f^(k)_x(1)=(-R)^k f^(k)_s. In the inward coordinate 1-x the data are +R^k f_s^(k).
             cc=np.column_stack([old.card(1-x,w,1,i,k)[:,0]*sg*R**k for k in range(3)])
             z+=cc@self.rem[j]
-            if j==0:z+=self.pol[i][:,:1]*A0+self.pol[i][:,1:2]*A1
+            if j==0:z+=self.pol[i][:,:1]*A0+self.pol[i][:,1:2]*(A1+3*A0)
             z+=self.pol[i][:,1:2]*A2*(2**j*np.cos(2*self.u+j*np.pi/2))[None,:]
             weight=c[:F.na].reshape(F.nr,-1)
             z+=(self.basis[i]*weight[None,:,:]).sum(axis=1)@self.freeang[j]
