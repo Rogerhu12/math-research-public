@@ -1,0 +1,91 @@
+{
+  "G3_inner_target": 1e-08,
+  "G3_source_axes": {
+    "original_nodes_and_weights": true,
+    "recovered_Gauss_scalars": false
+  },
+  "G5_source_axes": {
+    "original_nodes_and_weights": true,
+    "recovered_Gauss_scalars": false
+  },
+  "actual_center": {
+    "C_mm": 8.444160952020571,
+    "K": 65,
+    "M": 9,
+    "degree": 60,
+    "h_mm": 0.008178520245601341,
+    "reference_h_mm": 0.028,
+    "x_sha256": "2faf9e141dda071e0f91e1d300adc85bfd1602f3459f1554d159356884b2e340"
+  },
+  "added_direction_orthogonalization": {
+    "border_native_curvature": 0.003062010514875091,
+    "direct_native_curvature": 0.003062010514780467,
+    "finite_orthogonality_old_work_bound": 1.2161048774850757e-19,
+    "metric_observed_error": 1.2304567089771634e-13,
+    "new_coordinate_identified": true,
+    "new_last_coordinate": 18.07160232516123,
+    "normalized_control_inf": 8.258845802016174e-15,
+    "normalized_curvature": 1.0000000000003613,
+    "normalized_gauge_inf": 1.3689599518942782e-12,
+    "orthogonality_inf": 7.440987280756901e-11,
+    "physical_C_S_variation": [
+      2.225444097548065e-15,
+      8.258845802016174e-15
+    ],
+    "retained_leakage_squared": 2.3205444166664122e-23,
+    "signed_original_gauge_inf": 2.2648549702353193e-14
+  },
+  "contract": "a1df88c5ae4644a56d0b3e9ff8cc6413867fdd7fbcf6f06ff3decebd2bf85365",
+  "engineering_gate": 2e-05,
+  "independent_attempted_steps": [
+    0.0001,
+    -0.0001,
+    5e-05,
+    -5e-05
+  ],
+  "initial_gradient_sha256": "d6418a059fe8b9bfd99a1873c1cc4a86f04bffbce848497e462cf71e9c3ff8d9",
+  "new_allowed_directions": 3713,
+  "old_section_preconditioner": {
+    "full_section_index_sha256": "66e9f976ca7d8bc975cd378182229e7db870e8586cafb0bb872677dbfe706f92",
+    "old_fixed_section_directions": 3712,
+    "old_true_minimum": 0.0008996251620872971,
+    "physical_archive_sha256": "e44acfe0fd33e2d7aece09261fcf12593a8d5ea432de3476c8838ad61df52bff",
+    "use": "Search preconditioner for the old 3712 directions"
+  },
+  "old_source_G3_reused": true,
+  "original_frame_equal": true,
+  "original_material_registration": {
+    "actual_control_error_mm": 8.881784197001252e-16,
+    "control_rows_relative": 0.0,
+    "different_native_arrays": [],
+    "gauge_rows_relative": 0.0,
+    "native_four_point_rule": {
+      "angular_max_abs": 0.0,
+      "q_max_abs": 2.220446049250313e-16,
+      "side_equal": true,
+      "w_max_abs": 7.632783294297951e-17
+    },
+    "native_grid_raw_equal": true,
+    "pose_inf": 2.2648549702353193e-14,
+    "reference_three_actions_relative": 0.0,
+    "ring_error_mm": 0.0,
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "original_reference_h_mm": 0.028,
+  "physical_coefficients": 3721,
+  "physical_coordinates": "928435d76e41dec9f0d9d17418af8dae947e56776383dceaf467464907cb0f26",
+  "plan_sha256": "85335e2b7d348679cfaf81bb078a9b549e37f01c3c556b9bf8f60bb4aae9d9e2",
+  "raw_chord_norm": 0.703445970847181,
+  "retained_old_directions": 3712,
+  "search_curvatures": [
+    0.7390820968382248,
+    0.7390820967268823
+  ]
+}

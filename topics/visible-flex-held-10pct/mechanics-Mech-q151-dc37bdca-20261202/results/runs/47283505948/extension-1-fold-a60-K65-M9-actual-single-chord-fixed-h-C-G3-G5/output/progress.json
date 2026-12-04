@@ -1,0 +1,53 @@
+{
+  "G3_values": {
+    "bending_J": 3.171601096973167e-07,
+    "membrane_J": 9.17121404481992e-10,
+    "min_area_ratio": 0.9999939735937022,
+    "quadrature_exterior_abs": 0.00011378074434351292,
+    "quadrature_interior_abs": 0.00011631282327321519,
+    "quadrature_mid_abs": 8.496034552278164e-06,
+    "total_J": 3.1807723110179866e-07
+  },
+  "contract": "a1df88c5ae4644a56d0b3e9ff8cc6413867fdd7fbcf6f06ff3decebd2bf85365",
+  "frame": "b274d69d76aef63408284c554e31de8de2a886463b736434b1888a3e7ef6660d",
+  "gradient_sha256": "82d42c8b52f3b8c61d75ca4f86765bf92c47fb6b81d4b5116e2c6b0a5c242d96",
+  "iteration": 4,
+  "member": "states/8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d-82d42c8b52f3b8c6-b274d69d76ae.npz",
+  "npz_sha256": "6c3c05153f67f63403ae8e934e7d919f2a2521cbfb1b9f088682af6297db4eee",
+  "physical_coordinates": "928435d76e41dec9f0d9d17418af8dae947e56776383dceaf467464907cb0f26",
+  "steps": [
+    {
+      "armijo": true,
+      "energy_J": 3.2588350613486084e-07,
+      "projected_inf": 0.004729878591895799,
+      "scale": 1.0,
+      "source_min_area_ratio": 0.9999731041033443,
+      "step": 1
+    },
+    {
+      "armijo": true,
+      "energy_J": 3.206916325432127e-07,
+      "projected_inf": 0.0027372239295968743,
+      "scale": 1.0,
+      "source_min_area_ratio": 0.9999824321349484,
+      "step": 2
+    },
+    {
+      "armijo": true,
+      "energy_J": 3.180772320033254e-07,
+      "projected_inf": 1.9692573518599855e-07,
+      "scale": 1.0,
+      "source_min_area_ratio": 0.9999939758059595,
+      "step": 3
+    },
+    {
+      "armijo": true,
+      "energy_J": 3.1807723110179866e-07,
+      "projected_inf": 1.5689727990383764e-09,
+      "scale": 1.0,
+      "source_min_area_ratio": 0.9999939735937022,
+      "step": 4
+    }
+  ],
+  "x_sha256": "8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d"
+}
