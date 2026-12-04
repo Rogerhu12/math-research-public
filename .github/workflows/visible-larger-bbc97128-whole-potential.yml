@@ -67,14 +67,14 @@ jobs:
           Path('input/initial.npz').write_bytes(data)
           print(json.dumps(dict(run=47225481698,artifact=15784123284,zip_sha256=sha,source_sha256=digest)))
           PY
-      - name: Project only the actual fixed-metric waist to its true period and audit the whole surface
+      - name: Compare broad exact-period corrections on the original whole world and continue
         shell: bash
         run: |
           set -euo pipefail
           D=topics/visible-flex-larger-amplitude/computations
           script="$D/bbc97128_whole_potential.py"
           python "$script" audit input/initial.npz --nu 128 | tee output/input-audit.json
-          python "$script" fixed input/initial.npz output/solved.npz --J 30 --K 22 --slow-degree 6 --steps 0 --peak .02 --world-metric --world-geometry --hard-amplitude --hard-quarter --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
+          python "$script" fixed input/initial.npz output/solved.npz --J 30 --K 22 --slow-degree 6 --steps 12 --quarter-widths .35,.60,.85,1 --peak .02 --world-metric --world-geometry --hard-amplitude --hard-quarter --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
           python "$script" audit output/solved.npz --nu 160 | tee output/scalar-audit.json
           python "$script" develop output/solved.npz output/developed.npz --nt 201 --nu 256 | tee output/world-audit.json
           python "$D/bbc97128_potential_transport.py" output/solved.npz --world output/developed.npz --nt 201 --nu 256 --jac-check | tee output/transport-audit.json
@@ -88,7 +88,7 @@ jobs:
           import numpy,scipy
           out=Path('output');out.mkdir(exist_ok=True)
           rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
-          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Same actual 4e11 serialized potential and its frozen metric. Zero optimization steps: impose the true waist quarter period together with the fixed material gap, verify the complete implicit Jacobian and independently develop the actual whole surface. Record the projection change, not a claim of refinement convergence.')
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Same actual 4e11 serialized potential and its frozen metric. Four broad corrections of the actual true waist period at fixed material gap and unchanged metric; compare full world geometry before twelve genuine optimization steps. Verify the complete implicit Jacobian and independently develop the actual whole surface. No claim of refinement convergence.')
           (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
           print(json.dumps(data))
           PY

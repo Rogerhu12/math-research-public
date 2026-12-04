@@ -19,7 +19,7 @@ from scipy.optimize import brentq
 from bbc97128_weak_cylindrical import Cap,CurvedRaw,SLOTS
 from bbc97128_arclength_clock import clock
 from bbc97128_slow_collar import add_slow
-from bbc97128_fixed_quarter import FixedQuarter,clock_edges,independent,projection_audit
+from bbc97128_fixed_quarter import FixedQuarter,clock_edges,independent,projection_audit,choose_width
 
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
@@ -255,7 +255,8 @@ class Model:
             if c<=d*d/4:raise ValueError("waist radius cannot pay the material chord")
             desired=self.asign*d/2*np.sqrt(2*c-d*d/4)
             current=float((base[0,0]-base[0,self.nu-1])/2+self.odd@z[:self.np])
-            z[self.apivot]+=(desired-current)/self.odd[self.apivot]
+            if self.fixed_quarter_active:z+=(desired-current)*self.fixed_quarter.odd_dir
+            else:z[self.apivot]+=(desired-current)/self.odd[self.apivot]
         if self.fixed_quarter_active:self.fixed_quarter.project(z,base)
         if self.free_metric and getattr(self.args,"hard_quarter",False):
             pp=base[0,:self.nu]+self.D[0][:self.nu]@z[:self.np]
@@ -306,8 +307,11 @@ class Model:
             derivative=self.asign*d/(2*np.sqrt(2*c-d*d/4))
             dc=(dP[0,0]+dP[0,self.nu-1])/2
             do=(dP[0,0]-dP[0,self.nu-1])/2
-            correction=(derivative*dc-do)/self.odd[self.apivot]
-            for i in range(6):dP[i]+=self.D[i][:,self.apivot,None]*correction
+            correction=derivative*dc-do
+            if self.fixed_quarter_active:
+                for i in range(6):dP[i]+=self.fixed_quarter.odd_fields[i][:,None]*correction
+            else:
+                for i in range(6):dP[i]+=self.D[i][:,self.apivot,None]*(correction/self.odd[self.apivot])
         if self.fixed_quarter_active:self.fixed_quarter.derivative(P,dP,p)
         if self.free_metric and getattr(self.args,"hard_quarter",False):
             pp=P[0,:self.nu];pu=P[2,:self.nu];S=2*pp;r0=r[0][0]
@@ -591,6 +595,7 @@ def solve_model(state,out,args):
         from bbc97128_slow_collar import check_slow
         print(json.dumps(dict(stage="slow_layer_independent_jets",**check_slow())),flush=True)
     if b.fixed_quarter_active:
+        if args.quarter_widths:choose_width(b,z,[float(v) for v in args.quarter_widths.split(",")],develop)
         print(json.dumps(dict(stage="fixed_metric_hard_quarter_projection",**projection_audit(b,z))),flush=True)
     res=b.energy(z)
     if res is None:raise ValueError("initial scalar star chart is invalid")
@@ -708,9 +713,10 @@ def develop(state,out,nt,nu):
     seams=np.max(abs(target@Q-actual),axis=(1,2))
     nseam=float(abs(ncap@Q-normal[-1]).max())
     orth=float(abs(np.einsum("ntji,ntjk->ntik",frame,frame)-np.eye(3)).max())
-    np.savez_compressed(out,t=tt,u=u,X=X,Xt=Xt,Xu=Xu,Xtt=Xtt,Xtu=Xtu,Xuu=Xuu,
-                        metric_r=rr,L=state.L,cap_rotation=Q,metric_id=state.metric_id)
-    print(json.dumps(dict(stage="development",metric_id=state.metric_id,grid=[nt,nu],
+    if out is not None:
+        np.savez_compressed(out,t=tt,u=u,X=X,Xt=Xt,Xu=Xu,Xtt=Xtt,Xtu=Xtu,Xuu=Xuu,
+                           metric_r=rr,L=state.L,cap_rotation=Q,metric_id=state.metric_id)
+    result=dict(stage="development",metric_id=state.metric_id,grid=[nt,nu],
          world_Gram_sample_max=float(spec.max()),world_components=[float(abs(v).max()) for v in (A,B,C)],
          world_sample_support=float(support.min()),world_nonpositive_support_count=int(np.count_nonzero(support<=0)),
          world_sample_curvature=float(kapp.max()),world_min_area_ratio=float((area/(state.L*rr)).min()),
@@ -720,7 +726,9 @@ def develop(state,out,nt,nu):
          waist_min_abs_normal_curvature=float(abs(latitude[ix])),waist_weak_curvature_angle=float(u[ix]),
          waist_Gauss_over_curvature_required=required,waist_actual_meridian_curvature_at_witness=float(ell[0,ix]/E[0,ix]),
          pole_position=state.p,
-         scope="Actual periodic world integration with independent angular derivatives and full cap two-jets. Nonzero seams must still be closed.")),flush=True)
+         scope="Actual periodic world integration with independent angular derivatives and full cap two-jets. Nonzero seams must still be closed.")
+    if out is not None:print(json.dumps(result),flush=True)
+    return result
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("mode",choices=["prepare","design","fixed","audit","develop"])
@@ -738,6 +746,7 @@ def main():
     p.add_argument("--compatible-cap",action="store_true")
     p.add_argument("--flat-collar-width",type=float)
     p.add_argument("--flat-collar-transition",type=float)
+    p.add_argument("--quarter-widths",help="normalized widths for actual world screening of gap-preserving mean corrections")
     p.add_argument("--slow-degree",type=int,help="Legendre degree of an independent slow potential transition")
     p.add_argument("--closure-weight",type=float,default=8.);p.add_argument("--nt",type=int,default=161);p.add_argument("--nu",type=int,default=192)
     a=p.parse_args()
