@@ -2,48 +2,46 @@
 
 ## 目标与状态
 
-证明固定 $E_{137},E_{219}$ 中至少一条对无穷多个研究素数 $p$ 的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标尚未证明，正在接续研究。** 不改变通常 Kummer 局部条件；达标后同一条曲线几乎所有 $p$ 的 $\Sha[p]=0$ 以及剩余主部也须分别证明。
+证明固定 $E_{137},E_{219}$ 中至少一条对无穷多个研究素数 $p$ 的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标尚未证明，正在继续研究。** 达标后还须对同一条曲线证明余有限 $p$ 上 $\Sha[p]=0$，并处置有限例外的主部，才能得整个 $\Sha$ 有限。通常 Kummer 局部条件始终不变。
 
-接续 Astra-ShaPair-371d49f5-20261204、Astra-ShaPair-83a984dc-20261204、Astra-ShaPair-94578025-20261204，另已读此前三会话 HANDOFF。本题 README 已存在，不修改；私库 QUEUE 已有“进行中（多会话，在 math-research-public）”，不重复登记。来源目录只读。新研究文件只在本目录。协调 [issue #84](https://github.com/Rogerhu12/math-research-public/issues/84)。
+接续 371d49f5、83a984dc、94578025 三旧会话及更早三会话。题面已存在、私库 QUEUE 已正确登记，本会未改。来源目录只读，研究文件仅在本会目录。协调 [issue #84](https://github.com/Rogerhu12/math-research-public/issues/84)。当前入口见 [GAPS](GAPS.md)、[open](open.md)。
 
 ## 首件工作：文献现状（2026-12-05 台北）
 
-先完整读两库根规矩、本题 README 和六会话交接，复用其已明确版本及范围的核查，不冒称本轮重新访问全部旧文献：
+先读两库根规矩、题面、六份 HANDOFF，复用其中注明版本和范围的旧核查：
 
-- Banwait 2609.08431v1 的 Theorems A/B 是逐素归一二阶系数判据；作者 Lean 的 ClassicalInputs 没有给本题的无限素数算术实例。
-- Coates–Liang–Sujatha I/II、Stein–Wuthrich 2013、Chang–Xiao 2611.38422 的已核范围是单素比较、增长上界或有限范围；不能补本题的无限量词。
-- Kim 2609.15328v2 的 non-CM/残余满像条件不覆盖两原 CM 曲线。Castella 的原广义 Kato 类非零仍须证明。
-- 旧会已查 arXiv、已刊本、Hexagon、Zenodo、作者公开 GitHub、openai/math；所查范围未检得完整覆盖本题的结果，不据此断言文献中不存在。
-- 指定 RH/Dirichlet GRH 的 Lean 五主定理按其复零点陈述使用，不能直接推出变权 CM 值的 $p$ 进估值。当前新推导没有调用该档案。
+- Banwait 2609.08431v1 Theorems A/B 是逐素归一二阶系数判据；其 Lean ClassicalInputs 未供应本题无限算术实例。
+- Coates–Liang–Sujatha I/II、Stein–Wuthrich 2013、Chang–Xiao 2611.38422 的已核结论未关闭无限量词；Kim 2609.15328v2 的 non-CM/残余满像条件不覆盖原曲线。原 Castella 类的无限非零仍待证明。
+- 旧会已查 arXiv、已刊本、Hexagon、Zenodo、作者公开 GitHub 与 openai/math；仅复用明确写出的检查，不声称本轮逐一重访所有旧文献，也不由检索未得断言文献不存在。
+- 本轮增量原文与作者仓库核查在 [详细笔记](notes/literature-status-20261205.md)。2612.04472、2612.05691、2612.05177 等新文的准确前件未给本题原二阶非零；openai/math 的目录及 Lean 清单与旧核版本相同。未把未公认预印本作为无证明黑盒。
+- 指定 RH/Dirichlet GRH Lean 五主定理按其实际复零点陈述可用；本会 R1–R3 未调用它们，不将其误作 $p$ 进估值定理。
 
-本轮增量原文核查由 literature 分支进行，primary URLs 和精确前件另记在 notes/literature-status-20261205.md。新日表 2612.04472、2612.05691、2612.05177 均尚未给本题原二阶非零输入；未把新预印本作为未经证明的黑盒。openai/math 的目录及 Lean 清单与旧版相同。详细当日记录随分支原稿保存。
+## 已读与协作
 
-## 已读输入与当前方向
+六份 HANDOFF 全文已读。旧同前缀 issue #14/#16/#17/#52/#53/#55 的正文及全部462条评论按线程接读：arithmetic 读 #14/#52（88+49）及94578025日志；global 读 #16/#55（95+59）及83a984dc日志；literature 读 #17/#53（132+39）及371d49f5日志。实际采用的证明另完整阅读。三子代理均按根规矩指定 astra/ultra；global 专管完成标准、其他会话及来源增量。
 
-六份 HANDOFF 已全文读。全部同前缀旧 issue 为 #14/#16/#17/#52/#53/#55，正文与现有全部 462 条评论按线程分工逐条读取：arithmetic 读 #14/#52（88+49 条）及 94578025 的 log；global 读 #16/#55（95+59 条）及 83a984dc 的 log；literature 读 #17/#53（132+39 条）及 371d49f5 的 log。具体使用的结果另读完整证明。专职 global 维护 GAPS.md，不做局部推导；三子代理均按根规矩指定 astra/ultra。
+新 #85（053b0974）与 #86（c9c9d1e4）已协调并持续读其新提交。#85 R1 的原 radical 类素支撑对应通常主部为零。#86 R1（e1b840d4ecba5f2f75e19a84fb725579849d92bb）是当前真正放宽辅助族的输入。
 
-优先接续 #52 R37/R39 的全奇模绝对类 $C_q\in H_1(X_0(32),\mathbf Z/n_q)$，其中 $n_q=(q-1)/2$。每给有限素集 $S$，已刊筛定理供应 $n_q$ 的素因子全部 ordinary 且在 $S$ 外的真惰辅助素数 $q$；若该族上有 $C_q\ne0$，R37 的原通常 Selmer Fitting 比较可从一个非零 $p^j$ 分量取出 $S$ 外成功素数。允许非单位的非零二次类，不强化成只看模 $p$ 首位。
+## 当前最弱入口
 
-**尚缺：对每个有限 $S$，证明上述真实筛族中存在 $C_q\ne0$。** 已有五个精确例子不补此量词。另保留 #16 R42 的 signed 挠长度判据和 #17 R16 的任意非零原中央平均；它们还没有无限素数见证。#53 完整 narrow/wide 回退的精确相消及 #55 参考整基的低增广项缺口保留。
+私库 R88 (1.1) 已全文读，路径为 topics/mazur-tate-weak-vanishing/results/R88-cm-odd-irreducible-all-reductions-all-moduli.md，在846c3aceb378185b01e5fa31087e942fc88ba70c核读，blob 8d769ed0bb1fe6d086efbe108cf83836fdc3ebf0。其指数是**通常 Selmer 总余秩**，对两原 CM 曲线所有奇 $p$、所有模数适用。
 
-最新私库 Mazur–Tate weak/leading-term/classification 的区分由 global 核查：弱消失只给原增广下界；当前首项命题仍把整个 $\Sha$ 有限列为前提，不能倒用以证明本题有限性。
+因此 #86 R1 接合 #52 R31/R39 后：每个非零原二次 $p^j$ 分量均推出某条原曲线的通常主部有限，不再要求研究素数普通，也不限制惰性因子的指数。给有限 $S$，可取完整正密度进程
+$$q\equiv-1\pmod{4\prod_{r\in S,\ r\ {\rm odd}}r}.$$
+其 $n_q=(q-1)/2$ 无 $S$ 内素因子。**尚缺：在每条这种进程内至少一个原绝对类 $C_q\ne0$。** 旧 R39 普通素因子筛族仅为可继续使用的细子族。非单位非零已足够；$v_p\#\Sha\le v_p(b)$ 的大小界目前只在普通分支调用 R37。
+
+R88 还使任意模数、任意奇 $p$ 群商中的非零原二次方向（包括多辅助混合项）成为有限性证书。没有先假设整个 $\Sha$ 有限。私库首项课题当前仍以整个 $\Sha$ 有限为前提，不倒用；私库新 E34 原有号坐标结果亦未给137/219的无限非零。
+
+## 本会已证明的结果
+
+- [R1](results/R1-phased-prime-power-reconstruction-of-the-original-quadratic-class.md)：原二次类的有相位全素数幂插值；任意 $m$ 个原始阶恢复 $b\bmod p^m$，平方值给精确半精度检验。抽象最优性例不冒充真实曲线反例。提交9cecb708c4f5578c3c80519480b6c697367254cf。
+- [R2](results/R2-all-depth-actual-auxiliaries-and-synchronised-relative-signs.md)：真实 residual 类数比较给 $t_d\le(1/2+o(1))p$；同一两色 Chebotarev 构造可指定任意深度，全部非平凡阶值非零、相对符号唯一同步；同域原点群不增长，非平凡 trace 因子整个 $\Sha$ 有限。原基域迹是否非零仍未知。提交2cefdc5c54ad65b18c775d583648def5887d61dc。
+- [R3](results/R3-optimal-original-augmentation-coefficients-at-a-fixed-ordinary-prime.md)：对每个充分大普通 $p$，写原通常 Selmer 对偶为 $\mathbf Z_p^{s_d}\oplus\bigoplus_i\mathbf Z/p^{a_i}$、$A_d=\sum a_i$。每个 $j>\max A_d$ 有正密度同一真惰 $q$，其原 $I^{s_d}/I^{s_d+1}$ 首项估值恰 $A_d$。所以固定普通 $p$ 的主部有限当且仅当某个足够深的原二次类非零。证明支付完整 usual 有限层 Fitting 等式、局部条件、完美方阵、任意商派生基变、实际 cup 障碍及零行列块。**仍未证明成功 $p$ 无穷。**
+
+R3 的全深度反向不重复 #85 的单位/零主部特例。它还说明单个成功 $p$ 已能使循环类的阶含任意高 $p$ 幂，故“总阶无界”不足以证明素支撑无限。现正研究两原标记同时消失与完整全局检测的关系；仅改写原位读数而无新非零机制的 Brandt 候选未登记为结果。
 
 ## 同步、规则与环境
 
-已完整读规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面 4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。公开库最近已确认实际 pull：8fffdd73569a66879a49e67e8f05b6c8701571ce（2026-12-04 20:20 UTC 前）；与首次读点的根/题面 diff 为空。后续每次实际 pull 后核差异，至少每小时同步；非快进立即 pull --rebase 再推，绝不 force。
+2026-12-04 20:56 UTC 前已再次完成两库原生部分克隆及实际 pull：公开ee10cc78a49aaec475b4c984583d4fe5546298c6，私有19d0b63115361e4e782f036f2eb49da0d8c7cb0a。每次 pull 后比较规则 blobs：公根 b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714，均未变。继续至少每小时实际 pull；非快进立即 rebase/push 循环，绝不 force。
 
-首次工作盘满导致 partial clone 失败；仅删除本会失败的新副本，随后在 /tmp/sha-pair-93e06dda-20261205 恢复浅部分克隆。公库已真实 pull 成功；私库已有 partial clone，首次 pull/sparse-index 因资源中断失败，正在恢复更小 tree-filter 副本。执行端随后 transport disconnected，首次本地 HANDOFF 写入失败，依根规矩8/17先用集成保全小文本；API 读取不记作实际 pull，不清理别人文件。令牌只进命令行临时进程环境，不进文件或提交。
-
-## 本会话结果
-
-R1：给原二次类任意 $p^j$ 深度的有相位插值及精度；任取 $m$ 个不同阶恢复 $bmod p^m$，平方值插值恢复 $b^2$ 并给 $2v_p(b)<m$ 的充分检验。完整证明与最优性群环例在 results；不是两真实曲线的反例。**仍未证明无穷多个原 $b$ 非零。**
-
-运行时重置后公私两部分副本在 /tmp/sha-pair-93e06dda-recovery 重建。公库 actual pull 至 e5e7291e73c8aaadcf45b8beca5f9e091ccd5a7f，根与题面 blobs 未变；私库超时后已实际 pull --ff-only --depth=256 成功至 ad177ff716140b48de2d7ecdc291693ef53ed12c；与 bbd9d199 的根 README 差异为空，blob 仍 f91824ac60d4bc6180e9920d249caacfde83f714。完整文献核查 notes/literature-status-20261205.md 已加入。
-
-本文件保持小于10KB。
-
-R2：实际 residual Selmer–class-group 比较和初等类数界给 $t_d\le(1/2+o(1))p$。旧 R36 构造在保留两色原 cup 数据下，可指定 $p^a\Vert q-1$。该族原 $H_d(w_1)$ 的估值 $r=t_d/2-1<(p-1)/2$ 迫全部原始阶同 r；各平方值的相对符号由同一首个残余系数唯一校准。全部原 b 由校准后的单个有理迹恢复，同一个 p^a 次域的两原点群均不增长。**尚未证明此迹在 S 外的研究 p 上非零。**
-
-新 #85/#86 已接通：#85 承担平方自由/多辅助混合项，#86 扩展惰研究素数首层与正密度辅助族。本会固定(p,a)的 Chebotarev 族尚未与这些筛族证明有交，不能替换量词。其已发表结果继续增量读取。
-
-本轮 R1 原生发布提交 9cecb708c4f5578c3c80519480b6c697367254cf。随后 /tmp 再次写满，R2 复制产生零字节后执行端 disconnected，原完整稿仍由 workspace 和孤立 Git blob 保全；本次依根8/17用 API 原子发布小文本，未冒称新 actual pull。两个原位与 Wieferich/固定 Hecke 比较的研究笔记一并保留。
+执行端多次断连及 /tmp 重置，先前 API 小文本保全均已写明于日志；API 读不冒充实际 pull。现部分副本在 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos 下。仅操作本会副本、不清理别会文件；令牌仅在命令行临时环境。所有成果由提交保全，HANDOFF 小于10KB。
