@@ -1,0 +1,11 @@
+{
+  "execution_entry_sha256": "046ba25d96f474481c8bf4eb1d4264f90c9d3c96f4f6861ec7fead4ac2bb2c2e",
+  "execution_request_sha256": "5228007f59ae51352e6851d5a6d8bf3ed36bb61944c82527b73d89f929b3b3e1",
+  "original_entry_sha256": "f95fd83c7e1b43061a6b937b8b5713c64baa87fea760b2f57ad40dc8d1aa31fe",
+  "original_request_sha256": "f60b289249663cc67cd5d433a880f1717a802158f33117c60d4a471e3c223fde",
+  "resume_producer": "47311366441/1/fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots/15852690730/c18e5b51230174cf3600bda65aca112f524419820c31fa9e43f8a9c7b5a48180",
+  "actual_producer_entry_sha256": "f95fd83c7e1b43061a6b937b8b5713c64baa87fea760b2f57ad40dc8d1aa31fe",
+  "cache_source_sha256": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+  "cached_scope": "Process-local, exact-owner geometry arrays; unchanged original sampler on a miss.",
+  "original_force_tangent_spectrum_and_step_gates_unchanged": true
+}
