@@ -1,0 +1,326 @@
+{
+  "contract": "990f679fec3b04e4838e99199f20760d2a1616b8303143b8d18894cfd3a6ce47",
+  "source": {
+    "matrix": "1e14b0d8414f0685fcce0f674e2e08fb2684303a1dea8e81ab15be454c6d88a6",
+    "source_index": "298fd549ea114a8c456acb6262e55b3021438a73dad9479fbf33ef0678bd161e",
+    "state_producer": "47299891983/1/H010-W1-original-native-material-tables-production-long-spectra/15825344856/daa1da0fc4cac9115b0cf0bbbe6925204ce134b9dfde5719d2b9875ea131f6e5",
+    "field": {
+      "member": "correction/states/dfb5fbc79ba5abaacf5c7162ab30fc0bcf01ac938a8e996e0ed2e26bf2d92a04.npz",
+      "x_sha256": "dfb5fbc79ba5abaacf5c7162ab30fc0bcf01ac938a8e996e0ed2e26bf2d92a04",
+      "npz_sha256": "8e783cb10d8abd493b52b37784a52504177577eee9779a28bb40789cd9e0a098",
+      "iteration": 7
+    },
+    "whitener": "3a1a5e143cdb8f0bd6f60ce198d1ef83c400b8f2372ec42fbf4f93c102bf4887",
+    "W1_verified_action_relative": [
+      1.0884944631157066e-15,
+      1.4579721597980357e-15,
+      1.2125292336610644e-15
+    ],
+    "registered_rules": [
+      {
+        "order": 3,
+        "nt": 256,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 16,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 2565,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+            "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+            "q_first": 0.0003599334840320824,
+            "q_last": 1.9161652940499445
+          },
+          "cap": {
+            "panels": 16,
+            "nodes": 48,
+            "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+            "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+            "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+            "q_first": 0.0020779369554300747,
+            "q_last": 0.2929220630445699
+          }
+        },
+        "u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+        "angular_weights_sha256": "fcdfa8b4b985b60c7f4c74b9c5459b14881cff6c290ded0287b1538562862fc6"
+      },
+      {
+        "order": 5,
+        "nt": 256,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 32,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 4275,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+            "q_first": 0.00014981595351801376,
+            "q_last": 1.9161915587412588
+          },
+          "cap": {
+            "panels": 32,
+            "nodes": 160,
+            "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+            "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+            "q_first": 0.00043245227262647077,
+            "q_last": 0.29456754772737354
+          }
+        },
+        "u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+        "angular_weights_sha256": "fcdfa8b4b985b60c7f4c74b9c5459b14881cff6c290ded0287b1538562862fc6"
+      },
+      {
+        "order": 5,
+        "nt": 256,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 32,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 4275,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+            "q_first": 0.00014981595351801376,
+            "q_last": 1.9161915587412588
+          },
+          "cap": {
+            "panels": 32,
+            "nodes": 160,
+            "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+            "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+            "q_first": 0.00043245227262647077,
+            "q_last": 0.29456754772737354
+          }
+        },
+        "u_sha256": "6744fdb395f8d0bd6ff8d9d38275b48823845548bebea78b8c10d151186c4fad",
+        "angular_weights_sha256": "fcdfa8b4b985b60c7f4c74b9c5459b14881cff6c290ded0287b1538562862fc6",
+        "angular_offset_radian": 0.01227184630308513
+      }
+    ]
+  },
+  "representation": {
+    "parent_dimension": 2937,
+    "new_dimension": 3168,
+    "added_dof": 231,
+    "retained_meridional_columns": 86,
+    "added_cubic_directions": 7,
+    "signed_source_supports": [
+      {
+        "target": [
+          -0.01437,
+          -0.0047905,
+          0.0,
+          0.0047905,
+          0.01437
+        ],
+        "actual": [
+          -0.014371577143015865,
+          -0.004790525714338622,
+          0.0,
+          0.004790525714338622,
+          0.014371577143015865
+        ],
+        "absolute_source_indices": [
+          8,
+          2,
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "target": [
+          -0.006387,
+          0.0,
+          0.006387,
+          0.02236,
+          0.05
+        ],
+        "actual": [
+          -0.006387367619118162,
+          0.0,
+          0.006387367619118162,
+          0.02235578666691357,
+          0.051098940952945295
+        ],
+        "absolute_source_indices": [
+          3,
+          0,
+          3,
+          13,
+          31
+        ]
+      },
+      {
+        "target": [
+          -0.05,
+          -0.02236,
+          -0.006387,
+          0.0,
+          0.006387
+        ],
+        "actual": [
+          -0.051098940952945295,
+          -0.02235578666691357,
+          -0.006387367619118162,
+          0.0,
+          0.006387367619118162
+        ],
+        "absolute_source_indices": [
+          31,
+          13,
+          3,
+          0,
+          3
+        ]
+      },
+      {
+        "target": [
+          0.08,
+          0.16,
+          0.242,
+          0.32,
+          0.416
+        ],
+        "actual": [
+          0.07984209523897703,
+          0.15968419047795407,
+          0.24271996952649016,
+          0.31922750748534867,
+          0.4151788952426806
+        ],
+        "absolute_source_indices": [
+          40,
+          65,
+          91,
+          132,
+          162
+        ]
+      },
+      {
+        "target": [
+          0.16,
+          0.242,
+          0.32,
+          0.416,
+          0.55
+        ],
+        "actual": [
+          0.15968419047795407,
+          0.24271996952649016,
+          0.31922750748534867,
+          0.4151788952426806,
+          0.5493136152441619
+        ],
+        "absolute_source_indices": [
+          65,
+          91,
+          132,
+          162,
+          205
+        ]
+      },
+      {
+        "target": [
+          -0.416,
+          -0.32,
+          -0.242,
+          -0.16,
+          -0.08
+        ],
+        "actual": [
+          -0.4151788952426806,
+          -0.31922750748534867,
+          -0.24271996952649016,
+          -0.15968419047795407,
+          -0.07984209523897703
+        ],
+        "absolute_source_indices": [
+          162,
+          132,
+          91,
+          65,
+          40
+        ]
+      },
+      {
+        "target": [
+          -0.55,
+          -0.416,
+          -0.32,
+          -0.242,
+          -0.16
+        ],
+        "actual": [
+          -0.5493136152441619,
+          -0.4151788952426806,
+          -0.31922750748534867,
+          -0.24271996952649016,
+          -0.15968419047795407
+        ],
+        "absolute_source_indices": [
+          205,
+          162,
+          132,
+          91,
+          65
+        ]
+      }
+    ],
+    "scalar_singular_values": [
+      10.915362773140588,
+      10.915362773140584,
+      6.57634299001632,
+      6.576342990016318,
+      3.9716857274142945,
+      3.736902886243823,
+      2.3517031504758874
+    ],
+    "actual_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ],
+    "retained_indices_sha256": "79ac0b8f5be04036b073ba874d08c69a86cc5b617f898a0b216cff1f1693d239",
+    "embedded_x_sha256": "4779add80681c6bf6facebd0c81e1938f58ca6d9ba02fc39c40f0509d1782cab",
+    "sampled_six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "independent_new_six_jet_relative": [
+      1.1102230246251565e-16,
+      2.702468319193425e-16,
+      2.0507530861727422e-15,
+      1.8731327940986066e-16,
+      2.092051122918251e-15,
+      3.82314014972228e-15
+    ],
+    "adjoint_error": 6.423896454227574e-15,
+    "old_and_new_C_S_mm": [
+      [
+        8.853950651698211,
+        8.881784197001252e-16
+      ],
+      [
+        8.853950651698211,
+        1.1102230246251565e-15
+      ]
+    ]
+  },
+  "plan_sha": "a38b805363d23c81905e6434198e97141e3bb68eb2bfc52a1033f52cde5e8ea2"
+}
