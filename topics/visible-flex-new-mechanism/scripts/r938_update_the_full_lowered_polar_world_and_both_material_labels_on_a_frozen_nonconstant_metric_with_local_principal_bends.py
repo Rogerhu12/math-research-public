@@ -103,8 +103,16 @@ def main():
         return {k:rep[k] for k in ('gram','gram_rms','min_eigen','max_eigen','curvature','ordered_balls','horizontal',
              'height_azimuth_determinant','max_norm','gauss_difference','gauss_site','polar_wrong_sign','chord_gaps',
              'maximal_diagonal_error_floor','gram_site','shape_site')}
-    work=grid(op['work']);work.initial_coefficients=y.copy();rep,cache=work.read(y)
-    patches=normal.polar_sites(work,cache,op['patch_sites'],op['patch_widths'])
+    work=grid(op['work'])
+    if 'direction_seed' in op:
+        pin=op['direction_seed'];data=(src/pin['name']).read_bytes()
+        if len(data)!=pin['bytes'] or hashlib.sha256(data).hexdigest()!=pin['sha256']:raise ValueError('The selected principal directions changed')
+        before=json.loads(data)
+        if before.get('steps') or len(before['patches'])!=2*op['patch_sites']:raise ValueError('Unrecognized pre-update state')
+        patches=np.asarray(before['patches']);doc['selected_directions_from']=pin['sha256']
+    else:
+        work.initial_coefficients=y.copy();rep,cache=work.read(y)
+        patches=normal.polar_sites(work,cache,op['patch_sites'],op['patch_widths'])
     w.add(patches);y=np.r_[y[:w.base_count],np.zeros(len(patches)),y[w.base_count:]]
     guarder=restore.whole.Chart(w);guard=grid(op['guard']);one,cache=work.read(y);two,_=guard.read(y)
     doc['recovery']=recovery;doc['patches']=patches.tolist();doc['initial']=[short(one),short(two)]
