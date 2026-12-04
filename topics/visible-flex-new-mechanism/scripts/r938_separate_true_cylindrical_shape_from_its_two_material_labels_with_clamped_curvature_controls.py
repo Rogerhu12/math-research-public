@@ -115,7 +115,9 @@ class Surface:
             if not len(ix):continue
             angles,inv=np.unique(u[ix],return_inverse=True);key=(side,angles.tobytes())
             if key not in self.edge_cache:
-                self.edge_cache[key]=rim.data(base.ports[side],angles,self.radius,self.lam,True)
+                pieces=[rim.data(base.ports[side],angles[j:j+128],self.radius,self.lam,True)
+                        for j in range(0,len(angles),128)]
+                self.edge_cache[key]=np.concatenate(pieces,axis=-1)
                 if len(self.edge_cache)>16:self.edge_cache.popitem(last=False)
             rows=self.edge_cache[key][field];self.edge_cache.move_to_end(key)
             k=(self.br if side==0 else 1-self.br[::-1])*self.L;sg=1-2*side
