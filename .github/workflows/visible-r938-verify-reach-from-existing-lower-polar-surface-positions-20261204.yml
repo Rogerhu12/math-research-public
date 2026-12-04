@@ -1,0 +1,89 @@
+name: Enclose every possible surface normal at the stored polar contact points
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-verify-reach-from-existing-lower-polar-surface-positions-20261204.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261204-normal-directions-from-the-stored-lower-polar-surface-positions.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    env:
+      CFG: topics/visible-flex-new-mechanism/computations/20261204-normal-directions-from-the-stored-lower-polar-surface-positions.json
+      SOURCE: topics/visible-flex-new-mechanism/scripts/r938_enclose_the_possible_unit_normals_using_only_nearby_positions_of_the_registered_lower_polar_surface.py
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261204-normal-directions-from-the-stored-lower-polar-surface-positions.json
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_possible_unit_normals_using_only_nearby_positions_of_the_registered_lower_polar_surface.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - name: Install pinned numerical libraries
+        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Restore both complete saved spatial readings
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15891602372/zip" > "$RUNNER_TEMP/coordinates.zip"
+          python - <<'PY'
+          import hashlib, json, os, zipfile
+          from pathlib import Path
+          cfg=json.loads(Path(os.environ['CFG']).read_text())
+          bounded=cfg['archive']
+          with (Path(os.environ['RUNNER_TEMP'])/'coordinates.zip').open('rb') as f:
+              assert os.fstat(f.fileno()).st_size==bounded['bytes']
+              assert hashlib.file_digest(f, 'sha256').hexdigest()==bounded['sha256']
+              f.seek(0)
+              with zipfile.ZipFile(f) as archive:
+                  folder=Path(cfg['input_dir'])
+                  folder.mkdir()
+                  for row in cfg['objects']:
+                      matches=[p for p in archive.namelist() if Path(p).name==row['name']]
+                      assert len(matches)==1
+                      raw=archive.read(matches[0])
+                      assert len(raw)==row['bytes'] and hashlib.sha256(raw).hexdigest()==row['sha256']
+                      (folder/row['name']).write_bytes(raw)
+          PY
+      - name: Verify the spatial point certificates over exact integer half spaces
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, subprocess, sys, time
+          from pathlib import Path
+          cfg=Path(os.environ['CFG'])
+          src=Path(os.environ['SOURCE'])
+          out=Path('result')
+          out.mkdir()
+          data=json.loads(cfg.read_text())
+          source_blob=subprocess.check_output(['git','hash-object',str(src)], text=True).strip()
+          assert source_blob==data['source_blob']
+          opened=time.perf_counter_ns()
+          flag=subprocess.run([sys.executable,str(src),str(cfg),str(out)]).returncode
+          elapsed=time.perf_counter_ns()-opened
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+                       trigger=os.environ['GITHUB_SHA'],source_blob=source_blob,
+                       config_sha256=hashlib.sha256(cfg.read_bytes()).hexdigest(),
+                       outer_wall_ns_including_imports=elapsed,exit_code=flag)
+          (out/'receipt.json').write_text(json.dumps(receipt)+'\n')
+          print('POSITIONAL_NORMAL_RECEIPT',json.dumps(receipt))
+          raise SystemExit(flag)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: possible-normals-at-saved-positions-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
