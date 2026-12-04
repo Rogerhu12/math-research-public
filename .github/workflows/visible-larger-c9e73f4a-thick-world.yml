@@ -1,0 +1,128 @@
+name: Visible larger c9e73f4a complete strict thickness and diameter
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-c9e73f4a-thick-world.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_curvature_packet.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_curvature_bound.cpp'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_inward_support.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_mobile_embedding.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      TOPIC: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 mpmath==1.3.0
+      - name: Authenticate the two complete original worlds and the topic budget
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          topic='topics/visible-flex-larger-amplitude';repo='repos/Rogerhu12/math-research-public'
+          tree=subprocess.check_output(['git','rev-parse','HEAD:'+topic],text=True).strip()
+          rows=json.loads(subprocess.check_output(['gh','api',f'{repo}/git/trees/{tree}?recursive=1']))
+          count=sum(r.get('size',0) for r in rows['tree'] if r['type']=='blob')
+          if rows['truncated'] or count>=200000000:raise ValueError('invalid tracked topic size')
+          print('tracked_topic_bytes',count)
+          Path('out').mkdir();receipts=[]
+          for run,job,artifact,zipsha,name,member in [
+            (47206025779,144610298046,15776480436,'b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','step3.json','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
+            (47233290736,144705685635,15788110867,'02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659','shape4.json','2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b')]:
+              src=Path('input.zip')
+              for retry in range(6):
+                  with src.open('wb') as f:r=subprocess.run(['gh','api',f'{repo}/actions/artifacts/{artifact}/zip'],stdout=f)
+                  if r.returncode==0 and hashlib.sha256(src.read_bytes()).hexdigest()==zipsha:break
+                  time.sleep(min(3*2**retry,40))
+              else:raise ValueError('wrong input archive')
+              with zipfile.ZipFile(src) as z:
+                  names=[n for n in z.namelist() if Path(n).name==name]
+                  if len(names)!=1:raise ValueError('ambiguous archived member')
+                  data=z.read(names[0])
+              if hashlib.sha256(data).hexdigest()!=member:raise ValueError('wrong actual world')
+              Path(name).write_bytes(data)
+              receipts.append(dict(run=run,job=job,artifact=artifact,zip_sha256=zipsha,name=names[0],bytes=len(data),sha256=member))
+          Path('out/inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
+          PY
+      - name: Generate exact rational pieces and directed trigonometric intervals
+        run: python "$TOPIC/c9e73f4a_curvature_packet.py" step3.json shape4.json out/packet.txt
+      - name: Certify both principal-curvature walls and the diameter on every body cell
+        run: |
+          set -euo pipefail
+          g++ --version
+          g++ -O2 -std=c++17 -ffp-contract=off "$TOPIC/c9e73f4a_curvature_bound.cpp" -o /tmp/whole-bound
+          /tmp/whole-bound out/packet.txt | tee out/curvature-and-diameter.txt
+          python - <<'PY'
+          from pathlib import Path
+          import math
+          p=int(Path('out/packet.txt').read_text().split()[0])
+          rows=[r.split() for r in Path('out/curvature-and-diameter.txt').read_text().splitlines()]
+          if len(rows)!=p or [int(r[0]) for r in rows]!=list(range(p)):raise ValueError('incomplete actual partition')
+          if any(len(r)!=8 or int(r[3])!=1 or not math.isfinite(float(r[7])) or float(r[7])<=0 for r in rows):raise ValueError('unpaid body cell')
+          print('all_actual_radial_pieces',p,'tested',sum(int(r[4]) for r in rows),'leaves',sum(int(r[5]) for r in rows))
+          PY
+      - name: Certify complete inner-offset support and true rolled polar disks
+        run: |
+          set -euo pipefail
+          python "$TOPIC/c9e73f4a_inward_support.py" step3.json shape4.json | tee out/inward-support.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from fractions import Fraction as Q
+          s=json.loads(Path('out/inward-support.json').read_text())
+          if min(s['inward_support_lower'],s['cap_lower'])<=.0023:raise ValueError('whole inner support not paid')
+          R=Q('0.25663');C=Q('3.89666');D=Q('2.566299');delta=Q('0.51840466')
+          reach=min(R+Q('.0023'),1/C)
+          assert R*C<1 and reach>D/10 and delta>Q('.202')*D
+          m=Q(1,10**8);slope=Q('.0000271');r=Q('.0006')
+          assert 3*(Q(15,16)*m/r)**2<slope**2 and 5*m/r**2<Q('.139')<C
+          marked=Q('.3062')*(Q('1.047')-m)*(1-slope**2/2)-Q('.01')*slope-R*(Q('.3063')+slope**2)
+          assert marked>Q('.23')
+          data=[(Q('.004'),Q(0),Q('.0006')),(Q(0),Q('.004'),Q('.0007')),(Q('-.003'),Q('-.002'),Q('.0008'))]
+          assert all(y*y+z*z<(Q('.01')-r)**2 for y,z,r in data)
+          assert all((y-Y)**2+(z-Z)**2>(r+h)**2 for i,(y,z,r) in enumerate(data) for Y,Z,h in data[i+1:])
+          a=json.loads(Path('step3.json').read_text());p=Q(a['pole_x']);rho=Q(a['flat_radius'])
+          assert p>Q('1.047') and p<Q('1.048') and rho<Q('.086') and p*p+rho*rho<Q('1.107')
+          out=dict(reach_lower=str(reach),diameter_strict_upper=str(D),material_strict_lower=str(delta),
+                   reach_minus_tenth_diameter=str(reach-D/10),material_minus_202permille_diameter=str(delta-Q('.202')*D),
+                   inward_marker_support_lower=str(marked),marker_height=str(m))
+          Path('out/analytic-budgets.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out))
+          PY
+      - name: Record complete scientific artifacts and source hashes
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,mpmath
+          root=Path('out');root.mkdir(exist_ok=True)
+          names=['c9e73f4a_mobile_embedding.py','c9e73f4a_curvature_packet.py','c9e73f4a_curvature_bound.cpp','c9e73f4a_inward_support.py']
+          def row(p):return dict(path=str(p),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+          data=dict(commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+                    python=platform.python_version(),numpy=numpy.__version__,mpmath=mpmath.__version__,
+                    sources=[row(Path(os.environ['TOPIC'])/n) for n in names],
+                    files=[row(p) for p in sorted(root.rglob('*')) if p.is_file()])
+          (root/'manifest.json').write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(data))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-c9e73f4a-thick-world-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          retention-days: 30

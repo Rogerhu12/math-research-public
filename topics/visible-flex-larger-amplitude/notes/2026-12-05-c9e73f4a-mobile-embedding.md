@@ -1,8 +1,8 @@
 # Embedding of the mobile waist and transported shoulder
 
-Status: a proof reduced to explicit outward interval inequalities. The public run for the final enlarged axis boxes and the actual mobile8 state is pending; no completed public enclosure is claimed yet.
+Status: the complete final enlarged-axis interval check and the actual mobile8 state check have passed in public run 47438129889, job 145408466296. The root read the full returned scientific log and manifest.
 
-The verifier uses the genuine 2286d5e9 source and 2228f6f4 radial correction named by SHA-256 in its entry point. It tests the single complete graft used by c9e73f4a_mobile_waist.py. All subsequent positive radial multipliers give embedded closed surfaces with the same direction map. This argument addresses embedding and the existence of an actual full cylindrical collar. Reach, material displacement, a moving image and the required fixed-metric Gram refinement remain separate obligations.
+The verifier uses the genuine 2286d5e9 source and 2228f6f4 radial correction named by SHA-256 in its entry point. It tests the single complete graft used by c9e73f4a_mobile_waist.py. All subsequent positive radial multipliers give embedded closed surfaces with the same direction map. This argument addresses embedding and the existence of an actual full cylindrical collar. For the original 2228 sphere the strict thickness, material displacement and a genuinely changing marked image are now proved in [R1311](../results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md). The present certificate applies to every covered positive radial multiplier; each modified world still needs its own thickness and metric verification.
 
 ## Direction map on the original shoulder
 
@@ -45,3 +45,24 @@ python computations/c9e73f4a_mobile_embedding.py step3.json shape4.json --axes 1
 ```
 
 The complete interval report and input receipts are retained as the public Actions artifact. Reach is not inferred from this direction-map certificate.
+
+
+## Actual final public interval return
+
+Published source commit `529bb1ceec76abb89316f7c65d3ffd545fe83960`; [run 47438129889](https://github.com/Rogerhu12/math-research-public/actions/runs/47438129889), job `145408466296`, artifact `15895464283`. The root read the entire 24576-character official log. All 384 angular cells and 672 radial cells passed. The strictly positive reported lower bounds were:
+
+| Quantity | Returned lower bound |
+|---|---:|
+| U | .4261227432508582 |
+| J | .5534531979363538 |
+| D = y²+z² | .35282281619940903 |
+| P at lambda=0 | .1365684348358189 |
+| P at lambda=.113 | .05113090234612776 |
+| Outer oriented volume | .1498862543443568 |
+| Original multiplier | .9650791664031719 |
+| Outer face x | .8495181446039581 |
+| True rolled-cap support | 1.043 |
+
+The native core face x is enclosed in [.06505944800457207,.06605317902053298], giving the certified full mobile cylindrical halfwidth above .0512. The actual axis-box radial difference obeys Delta>-.0009143678787439714. The serialized mobile8 state has multiplier above .9432695914330852 and waist coefficient l1 below .025542268916748583; its actual axes lie in the specified exact rational boxes.
+
+The official uploaded archive is 1142 bytes, SHA-256 `755e4a93bb6b008106038644bc05df0e41578524da27e6592836a8fce3906a8b`. The returned manifest identifies `embedding.json` by SHA-256 `8d957307bb9214f99dee82665d2f3bb08078676bbb2003149befecbee032d7c2` and `inputs.json` by `66edd4a9ae28be5b22668b6d6b37e45fe1ec2a347a45e044e28037bb23b8573a`. These are the full official log and artifact identities; a separate local ZIP rehash is not being claimed. The mobile8 curvature and finite normal-radius failures remain as recorded in its own actual-run note.
