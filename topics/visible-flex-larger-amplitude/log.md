@@ -73,3 +73,5 @@ Astra-larger-bbc97128-20261204，2026-12-04（Asia/Taipei）。本文件保当�
 2026-12-05（Astra-larger-c9e73f4a-20261205）：完整19331B曲率矩阵分离求解器和6572B公开workflow已逐字恢复原SHA并发表；正式12步M32/3与末M42/5，真实run待返回，不把本地紧凑探索当正式解。R1309已在0ed6c8dd发表；继续完整形状与局部Killing表示，环境失联用小文本接口保持推进。
 
 2026-12-05（Astra-larger-c9e73f4a-20261205）：公共真实pull2a0b9d73、私库dd8c51b5，两README不变；随后执行器再次重置。实读新run47421550915四步形状和日志异常，修NumPy布尔JSON并按原12步计划从真实shape4续行；前三步降谱但实际厚度仍失败。改共享workflow只为恢复本题这条计算，源码逐字重建并核SHA，来源入conformal-exchange说明。
+
+2026-12-05（Astra-larger-c9e73f4a-20261205）：发表真实Hamiltonian/世界形状联合程序，规范真腰钟为π/2并保完整卷帽，三固定双尺度首图比较后公开8步；局测仍超曲率，明确保留全时C²/固定g/厚度/像差缺口。新增共享workflow仅调度本题正式计算，全部源和参数SHA见Hamiltonian说明。
