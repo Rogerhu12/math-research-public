@@ -1,6 +1,5 @@
 """Fully spatial meridian targets in chord coordinates, retaining both actual end two-jets."""
 from functools import lru_cache
-from math import comb
 import numpy as np
 from scipy.interpolate import BPoly
 from scipy.optimize import brentq
@@ -43,7 +42,7 @@ class Meridian:
         self.end_curve=dot(left(T),H)/speed**2
         if self.end_cos.min()<=op['end_cos_floor']:raise ValueError('End tangent fails the forward chord graph')
         # Each polynomial coefficient has the form A + w B with B nonnegative.
-        k=self.c*self.end_curve;z=np.zeros(2)
+        k=self.c*self.end_curve
         if template=='quartic':
             c=np.array([q[0],q[0]+k[0]/3,q[1]-k[1]/3,q[1]])
             c=np.r_[c[0],[(i*c[i-1]+(4-i)*c[i])/4 for i in range(1,4)],c[-1]]
@@ -124,11 +123,13 @@ class Meridian:
         return np.stack((r,rE*eta_a,rEE*eta_a**2+rE*eta_aa)),err
 
 
-def targets(surface,z,x,u,cut,spec,op):
-    W,V=surface.fields(np.asarray([cut,1.]),u,z,True)
+def targets(surface,z,x,u,interval,spec,op):
+    low,high=interval
+    if not 0<=low<high<=1:raise ValueError('Invalid physical collar interval')
+    W,_=surface.fields(np.asarray([low,high]),u,z,True)
     P=np.stack([plane(W[j],u) for j in (0,1,3)])
-    old,A=surface.fields(x,u,z,True);r=A['radius'][[0,1,3]].copy();E=A['eta'][[0,1,3]]
-    out=r.copy();inside=x>=cut;valid=np.zeros(len(u),bool);rows=[];failures={}
+    _,A=surface.fields(x,u,z,True);r=A['radius'][[0,1,3]].copy();E=A['eta'][[0,1,3]]
+    out=r.copy();inside=(x>=low)&(x<=high);valid=np.zeros(len(u),bool);rows=[];failures={}
     for j,phi in enumerate(u):
         try:
             curve=Meridian(P[:,:,j],surface.lam,spec['template'],spec.get('width',0.),op)
@@ -139,5 +140,5 @@ def targets(surface,z,x,u,cut,spec,op):
                 min_height_arclength_speed=curve.eta_floor,min_radius=curve.minimum_r))
         except (ValueError,ArithmeticError,RuntimeError) as error:
             key=str(error);failures[key]=failures.get(key,0)+1
-    return out,r,A,valid,dict(cut=cut,template=spec,valid_angular_generators=int(valid.sum()),total_angles=len(u),failures=failures,
+    return out,r,A,valid,dict(interval=list(interval),template=spec,valid_angular_generators=int(valid.sum()),total_angles=len(u),failures=failures,
                               successful_rows=rows)
