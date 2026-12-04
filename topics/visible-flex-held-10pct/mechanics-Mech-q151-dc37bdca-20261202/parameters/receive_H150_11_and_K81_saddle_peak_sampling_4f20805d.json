@@ -1,0 +1,38 @@
+{
+  "run_id": 47250893159,
+  "job_id": 144766098316,
+  "case": "H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512",
+  "source_commit": "cfa29ff7ca451e3af62d97c6607312dbb7a6b51a",
+  "artifact": {
+    "id": 15802445795,
+    "bytes": 6435,
+    "zip_sha256": "c4748bfca4a5247ea75945c6f1baf673f791df6fa91e65f0d5cd63df0f26aeef"
+  },
+  "files": {
+    "run": {
+      "path": "results/runs/47250893159/extension-1-H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512/run.json",
+      "bytes": 2535,
+      "sha256": "5845ffa0dc71d79462679ef1a2bc92c0e7b898e3cde83001f292c0087470d829"
+    },
+    "request": {
+      "path": "parameters/amplitude_H010_H020_and_thin_K81_actual_membrane_peaks_512_4f20805d.json",
+      "bytes": 3322,
+      "sha256": "4e7f3483ed50fbdd8eaf598eff4fee171a3b44f8b70de59631c4eaad06815925"
+    },
+    "stages": {
+      "path": "results/runs/47250893159/extension-1-H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512/output/peak_stages.json",
+      "bytes": 764,
+      "sha256": "45d1a6ec2334689c3bb1338662c7ed0a6ba0c1edb952b0ef9eaab9a667da6ecb"
+    },
+    "H150": {
+      "path": "results/runs/47250893159/extension-1-H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512/output/H150/membrane_peak.json",
+      "bytes": 36711,
+      "sha256": "228ce59907c43f25686b269ddb13d6b688100cf489190467b80673695a701475"
+    },
+    "K81_h010": {
+      "path": "results/runs/47250893159/extension-1-H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512/output/K81_h010/membrane_peak.json",
+      "bytes": 3811,
+      "sha256": "3d0705deb5f70f00f202908407fcd1ea696277e5c0878f8b3db3258c82f00c8f"
+    }
+  }
+}
