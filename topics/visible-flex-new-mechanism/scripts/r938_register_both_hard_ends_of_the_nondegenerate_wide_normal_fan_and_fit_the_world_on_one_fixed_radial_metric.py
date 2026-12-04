@@ -1,4 +1,4 @@
-"""Move a complete analytic polar donor and the adjoining nonconvex wide surface on their original material rims."""
+"""Freeze a two-ended geodesic register and measure the full wide annulus under new physical deformations."""
 import argparse,hashlib,json,time,traceback
 from pathlib import Path
 import numpy as np
@@ -16,7 +16,6 @@ import r938_vary_the_true_cartesian_wide_surface_at_the_two_fan_labels_and_their
 import r938_differentiate_the_entire_registered_wide_normal_geodesic_and_its_jacobi_field_under_a_physical_shape_change as tangent
 import r938_exchange_the_true_focal_width_against_curvature_and_two_moving_ball_contacts_of_the_wide_surface as exchange
 import r938_vary_the_actual_nonround_wide_polar_disk_and_the_full_nonconvex_annulus_with_one_common_mirror_clock as joint
-from scipy.optimize import lsq_linear
 
 def main():
     ap=argparse.ArgumentParser()
@@ -155,7 +154,7 @@ def main():
             newpaths=joint.Paths(world,o['moving_final_paths'][i]);pr,br,pcoef=newpaths.fit(table,None,o['path_iterations'])
             shot.update(table_six_error=table.compare_direct(117),first_event=full,boundary_paths=pr,archive=file('wide-final-two-fan-rays-and-paths-%d.npz'%i,**hist,first_event=states['flag'],first_arclength=states['hit'],path_controls=pcoef))
             d['ray_reads'].append(shot);save()
-        d.update(status='complete',scope='The material chart and positive radial metric on this annulus are frozen before the new physical steps. The radial metric is the natural cubic spline of the logarithms of the two positive sampled coefficients. Exact matching of the entire rotational reference to the analytic outer hard metrics has not been certified. The physical receiving disk is frozen at the returned h. All new physical surfaces are single Cartesian fields. The full shape derivative transports the true trajectory, physical arclength and signed Jacobi field. Complete curvature, chord chains and both moving contact directions are re-evaluated on each measured layout. The monotone-height normal rays continue past first focus to form a signed optimization residual. Independent arclength integration stops at first events. Each fixed-end path is a feasible graph curve from a stationary-search calculation; shortestness or a unique global branch has not been certified.');save()
+        d.update(status='complete',scope='The material chart and positive radial metric on this annulus are frozen before the new physical steps. The radial metric is the natural cubic spline of the logarithms of the two positive sampled coefficients. Exact matching of the entire rotational reference to the analytic outer hard metrics has not been certified. The physical receiving disk is frozen at the returned h. All new physical surfaces are single Cartesian fields. The shape step differentiates the physical tangents at the fixed material labels and uses both generalized metric eigenvectors. Complete curvature, chord chains and both moving contact directions are re-evaluated on each measured layout. Independent monotone-height normal rays continue through any detected focus to measure their signed widths. Independent arclength integration stops at first events. Each fixed-end path is a feasible graph curve from a stationary-search calculation; shortestness or a unique global branch has not been certified.');save()
     except BaseException as ex:d.update(status='partial',error=repr(ex),trace=traceback.format_exc());save();raise
 
 if __name__=='__main__':main()
