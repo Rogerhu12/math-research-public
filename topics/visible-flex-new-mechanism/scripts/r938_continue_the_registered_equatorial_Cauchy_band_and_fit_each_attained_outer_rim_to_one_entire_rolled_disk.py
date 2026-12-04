@@ -269,7 +269,16 @@ def projected_shape(mesh,row):
 
 def continue_case(mesh, start, clock, cfg, out, prefix):
     # Save every newly attained radial stage before considering a further one.
-    y=start[-1].copy();y[:,:2]=mesh.projected(y[:,:2])
+    left=start[-1];y=left.copy();y[:,:2]=mesh.projected(left[:,:2])
+    old_n=left[:,1]**2/left[:,0]
+    new_n=y[:,1]**2/y[:,0]
+    old_ss=old_n[:,None]*left[:,11:14];new_ss=new_n[:,None]*y[:,11:14]
+    inlet=dict(maximum_A_and_B_change=np.max(abs(left[:,:2]-y[:,:2]),axis=0),
+               original_max_norm_Xss=float(np.max(norm(old_ss))),
+               projected_max_norm_Xss=float(np.max(norm(new_ss))),
+               maximum_Xss_change=float(np.max(norm(new_ss-old_ss))),
+               archive=named(out,prefix+'-left-projection',u=mesh.u,AB_before=left[:,:2],
+                             AB_after=y[:,:2],Xss_before=old_ss,Xss_after=new_ss))
     rows=[(start[0],start[1],start[2],0.,y)]
     stats=[]; stopped=None
     def rhs(x,w):
@@ -284,7 +293,12 @@ def continue_case(mesh, start, clock, cfg, out, prefix):
         sol=solve_ivp(rhs,(left,right),y.ravel(),method='DOP853',rtol=2e-11,atol=3e-13,
                       events=guard,max_step=clock.L/80)
         if not sol.success or len(sol.t_events[0]):
-            stopped=dict(x=float(sol.t[-1]),msg=str(sol.message))
+            stop_x=float(sol.t[-1]);stop_p,stop_v,stop_K=clock.at(stop_x)
+            stop_y=sol.y[:,-1].reshape(mesh.n,14)
+            stop_row=(start[0]+stop_x,stop_p,stop_v,stop_K,stop_y)
+            stopped=dict(x=stop_x,s=stop_row[0],msg=str(sol.message),
+                         event_detected=bool(len(sol.t_events[0])),
+                         field=full_archive(out,prefix+'-actual-stop',mesh,[stop_row]))
             break
         y=sol.y[:,-1].reshape(mesh.n,14).copy()
         p,v,K=clock.at(right)
@@ -292,7 +306,7 @@ def continue_case(mesh, start, clock, cfg, out, prefix):
         rows.append(rr);stats.append(projected_shape(mesh,rr))
         if len(rows)%8==0:
             np.savez_compressed(out/(prefix+'-last.npz'),s=rr[0],p=p,v=v,K=K,field=y,u=mesh.u)
-    return rows, stats, stopped
+    return rows, stats, stopped, inlet
 
 
 class Position:
@@ -489,8 +503,8 @@ def main():
             doc['levels'].append(section);save()
             for j,L in enumerate(cfg['lengths']):
                 clock=Clock(startrow,L,cfg['flat_end_fraction'],cfg['negative_turns'][j]);name=f'level-{no}-case-{j}'
-                rows,stats,stop=continue_case(mesh,startrow,clock,cfg,out,name)
-                record=dict(length=L,raw_rows=len(rows),last=rows[-1][0],stopped=stop,
+                rows,stats,stop,inlet=continue_case(mesh,startrow,clock,cfg,out,name)
+                record=dict(length=L,raw_rows=len(rows),last=rows[-1][0],stopped=stop,inlet_projection=inlet,
                             integrability_by_stage=stats,outer=full_archive(out,name+'-developed',mesh,rows))
                 section['cases'].append(record);save()
                 record['raw_same_position_audit']=raw_map_audit(mesh,startrow,rows,clock)
