@@ -1,5 +1,8 @@
 """Exact spindle core in the frozen long-polar metric and registered endpoint tests on its remaining annulus."""
 import itertools
+from fractions import Fraction
+from functools import lru_cache
+from math import gcd,lcm
 import numpy as np
 from scipy.spatial.transform import Rotation
 from scipy.special import ellipeinc
@@ -72,17 +75,93 @@ class Core:
         return Z[0],np.stack((e,T,N),axis=2)
 
 
+def primitive(seq):
+    f=list(map(Fraction,seq))
+    while len(f)>1 and f[-1]==0:f.pop()
+    den=lcm(*(x.denominator for x in f))
+    ints=[int(x*den) for x in f];div=gcd(*ints) or 1
+    return [Fraction(x//div) for x in ints]
+
+
+def peval(seq,t):
+    x=Fraction(0)
+    for c in reversed(seq):x=x*t+c
+    return x
+
+
+@lru_cache(maxsize=8)
+def curvature_chambers(a,b,cut,bump,co):
+    # Use exact rational arithmetic for the mathematical polynomial of the frozen dyadic
+    # coefficients on y=(r²-cut)/(1-cut). Only the subsequent frame integrals are sampled.
+    F=Fraction.from_float
+    a,b,c,k=map(F,(a,b,cut,bump));w=1-c
+    q=[a+b*c,b*w,Fraction(0),Fraction(0),Fraction(0),*map(F,co),Fraction(0)]
+    for i,j in enumerate((1,-3,3,-1),5):q[i]+=200*k*j
+    d=[(i+1)*v/w for i,v in enumerate(q[1:])];dd=[(i+1)*v/w for i,v in enumerate(d[1:])]
+    def conv(f,g):
+        ans=[Fraction(0)]*(len(f)+len(g)-1)
+        for i,t in enumerate(f):
+            for j,v in enumerate(g):ans[i+j]+=t*v
+        return ans
+    factor=d.copy()
+    for i,t in enumerate(dd):factor[i]+=c*t;factor[i+1]+=w*t
+    P=conv(q,factor);dw=conv([c,w],conv(d,d))
+    for i,t in enumerate(dw):P[i]-=t
+    P=primitive(P)
+    if not peval(P,0) or not peval(P,1):raise ValueError('A curvature zero is at a transition endpoint')
+    st=[P,primitive([i*t for i,t in enumerate(P) if i])]
+    while any(st[-1]):
+        x=st[-2].copy();g=st[-1]
+        while len(x)>=len(g) and any(x):
+            n=len(x)-len(g);coef=x[-1]/g[-1]
+            for i,t in enumerate(g):x[i+n]-=coef*t
+            while len(x)>1 and not x[-1]:x.pop()
+        if not any(x):break
+        st.append(primitive([-t for t in x]))
+    def variations(t):
+        vals=[peval(f,t) for f in st];sg=[x>0 for x in vals if x]
+        return sum(a!=b for a,b in zip(sg,sg[1:]))
+    roots=[];todo=[(Fraction(0),Fraction(1))]
+    while todo:
+        left,right=todo.pop();count=variations(left)-variations(right)
+        if count==0:continue
+        if count==1 and right-left<2**-46:
+            roots.append((left,right));continue
+        mid=(left+right)/2
+        j=2
+        while peval(P,mid)==0:
+            j+=1;mid=(left*(j-1)+right)/j
+        todo.extend([(left,mid),(mid,right)])
+    roots.sort()
+    inside=[Fraction(0),*[b for a,b in roots]];outside=[*[a for a,b in roots],Fraction(1)]
+    signs=[1 if peval(P,(l+r)/2)>0 else -1 for l,r in zip(inside,outside)]
+    return tuple((str(l),str(r)) for l,r in roots),tuple(signs)
+
+
 class AnnularGate:
     """Every tested ray uses the same sign on any one positive-K component."""
     def __init__(self,w,r,u,B,n):
         self.u=u;self.r=r;self.B=B;bd=Boundary(w.sh,u)
         self.X=bd.X;self.F=bd.end
-        v=(np.arange(n)+.5)/n;x=r+(1-r)*v
-        _,_,K=w.g.geometry(x);q=w.g.jet(x*x)[0];ds=(1-r)/(n*q);self.L=sum(ds)
-        self.K=K;self.ds=ds;pos=K>0
+        root_boxes,signs=curvature_chambers(float(w.g.a),float(w.g.b),float(w.g.cut),float(w.g.bump),tuple(map(float,w.g.co)))
+        self.boxes=root_boxes;self.signs=signs
+        roots=[np.sqrt(w.g.cut+(1-w.g.cut)*float((Fraction(l)+Fraction(h))/2)) for l,h in root_boxes]
+        limits=[r,*roots,1.];xx=[];dx=[];classes=[]
+        for j,(left,right) in enumerate(zip(limits,limits[1:])):
+            segments=[left,right];knot=np.sqrt(w.g.cut)
+            if left<knot<right:segments=[left,knot,right]
+            for l,h in zip(segments,segments[1:]):
+                count=max(4,int(np.ceil(n*(h-l)/(1-r))))
+                step=(h-l)/count;xx.extend(l+(np.arange(count)+.5)*step)
+                dx.extend([step]*count);classes.extend([j]*count)
+        x=np.asarray(xx);v=x*0.;group=np.asarray(classes)
+        _,_,K=w.g.geometry(x);q=w.g.jet(x*x)[0];ds=np.asarray(dx)/q;self.L=sum(ds)
+        self.K=K;self.ds=ds;pos=np.array(signs)[group]>0
+        if not np.array_equal(pos,K>0):raise ValueError('Node sign disagrees with the isolated frozen curvature chambers')
         if np.max(abs(K))>=B*B or min(q)<=0:raise ValueError('The selected radial metric violates the prescribed pointwise budget')
-        edges=np.flatnonzero(pos&~np.r_[False,pos[:-1]])
-        groups=np.cumsum(pos&~np.r_[False,pos[:-1]])-1
+        edges=np.flatnonzero(np.asarray(signs)>0)
+        positive_number=np.cumsum(np.asarray(signs)>0)-1
+        groups=positive_number[group]
         self.ref=[]
         if not len(edges) or not pos[0]:raise ValueError('The inner exact core must lie on the initial positive component')
         if len(edges)>8:raise ValueError('Unresolved positive curvature components')
@@ -128,4 +207,5 @@ class AnnularGate:
                       endpoint_turn=peak(turn_heading),two_tangent_chord=peak(turn))
             cases.append(dict(signs=sg,peaks=vals,maximum=max(a[0] for a in vals.values()),W=W,V=V))
         j=int(np.argmin([m['maximum'] for m in cases]))
-        return dict(remaining_length=self.L,positive_components=len(self.ref[0][0]),winning=cases[j],all_signs=cases)
+        return dict(remaining_length=self.L,positive_components=len(self.ref[0][0]),winning=cases[j],all_signs=cases,
+                    exact_curvature_y_root_brackets=self.boxes,exact_curvature_interval_signs=self.signs)
