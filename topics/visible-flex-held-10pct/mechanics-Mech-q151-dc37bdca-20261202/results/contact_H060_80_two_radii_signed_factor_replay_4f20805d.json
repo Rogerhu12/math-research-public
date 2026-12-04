@@ -1,0 +1,28 @@
+{
+  "signed_W0": "d90a3a57986e8e3f41cb9fb598c3fcbc465db3bacb07a302bb701ac30f41d42b",
+  "assembled_W": "73274f6082e0f10745a34893523c501899b753cdca32ff642f9ce75c5bd550f2",
+  "cross_sha256": "365dc5a42337ec2e3c730bc2e5c6786ebc2392dc0da1f0d7905808aee72d366b",
+  "extended_mantissa": 63,
+  "max_cross_absolute_error": 7.209876684392824e-16,
+  "max_dot_roundoff_bound": 2.906685938680409e-12,
+  "max_column_natural_squared_error": 2.264252016186491e-28,
+  "constraint_inf": 1.1102230246251565e-15,
+  "directional_relative": [
+    4.647822260462247e-16,
+    3.6357139256237203e-16,
+    7.262741703642077e-16
+  ],
+  "dense_vs_factor_projection_max": [
+    7.29737545254199e-17,
+    5.880933870918846e-17
+  ],
+  "historical_W": "c7ee2e9b245b2b62802499f748bc2252d4cf2ca47205323dffd9b31a9ddcdb0e",
+  "max_errors_against_actual_4096_and_2048": [
+    6.800116025829084e-16,
+    1.6424578710982907e-15
+  ],
+  "source_zip": [
+    "f076ca7fef406d695929384cfdc9d381041bc844fd859188468bad127a650c6a",
+    "3635a1707c347836b6ed053a5697cc196bd644d6ce5d0a7c01f3ec4758db06a0"
+  ]
+}

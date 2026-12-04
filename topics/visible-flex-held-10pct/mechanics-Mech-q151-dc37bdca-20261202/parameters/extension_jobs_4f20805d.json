@@ -1,45 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 140: prioritize the actual H060 held first cycle at its saved 10-degree iterate. Complete the actual H060 free-orientation fine and coarse return histories from their current states, preserving every accepted predecessor. Continue the measured H080 M24 held return state without repeating its natural blocks.",
+  "purpose": "Extension 141: refine the four measured outstanding face peaks with 132 new meridian directions per body, recover the original native source grid for the two unsolved shoulder fields, and measure twelve actual material directions at the true H060 two-radius pressure state. Record all original source labels and avoid treating lower angular quadrature as a higher one.",
   "jobs": [
     {
+      "name": "contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases",
+      "script": "contact_H060_dual_pressure_material_phase_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
         "--plan-sha256",
-        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--release-action",
-        "register",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_phase_first_cycle_123_actual_10deg_iterate_4f20805d.json",
-        "--resume-sha256",
-        "e17c9f35867e4cca1b97ac1c2113a49774b4b5cd36ff2f4f79e1fe62385c22f9"
-      ],
-      "name": "contact-H060-fixed-free-from-measured-10deg-iterate-through-return",
-      "script": "contact_H060_first_cycle_from_measured_candidate_4f20805d.py"
-    },
-    {
-      "name": "contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget",
-      "script": "contact_H080_sync_return310_M24_measured_budget_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_return310_M24_actual_G5_budget_4f20805d.json",
-        "--plan-sha256",
-        "476c3af0374da1890970465c908c6df6238592ec872973341bd48c9deacb63df",
+        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -47,7 +17,7 @@
         "--out",
         "{out}",
         "--tile-rings",
-        "4",
+        "2",
         "--kernel-cache-mib",
         "7500",
         "--minutes",
@@ -55,8 +25,8 @@
       ]
     },
     {
-      "name": "H060-actual-step2p5-out177p5-from-saved-iteration1",
-      "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+      "name": "D150-full-3843-to-3975-at-the-measured-exterior-peak",
+      "script": "amplitude_measured_face_extrema_meridian_continuation_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -65,20 +35,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_actual_iteration_cached_history_step2p5_4f20805d.json",
+        "parameters/amplitude_D060_full_3843_outer_peak_3975_4f20805d.json",
         "--plan-sha",
-        "84c7410a8b99ebe028776d70e7c1eea563380f7d3f54c15430b32038256d7f3f",
+        "21d0c4a0099a62658ba75f3fe4f7c9d0f4c1819a5d59d007fd0c49607f998d53",
         "--minutes",
-        "270",
+        "267",
         "--max-steps",
-        "145",
-        "--resume",
-        "47360470464/1/H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/15880582071/31eb660a47a473ce8b10ff027da938de4e6f7247aa5bce5bc72ba43a45a46f08"
+        "90"
       ]
     },
     {
-      "name": "H060-step5-return145-from-actual-iteration1",
-      "script": "amplitude_actual_zero_face_history_4f20805d.py",
+      "name": "H010-full-and-zero-4371-to-4503-at-the-measured-face-extrema",
+      "script": "amplitude_measured_face_extrema_meridian_continuation_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -87,15 +55,33 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_actual_zero_face_history_step5_4f20805d.json",
+        "parameters/amplitude_H010_two_4371_face_peaks_4503_4f20805d.json",
         "--plan-sha",
-        "5fc514d4f08bd8f07980e1397f89785e83a52677c745746a8cb83c4a74bd701d",
+        "6d13682ca60d63514d741e1232dedc432a91e59d4e28bcaf0893a3db7f1aa501",
         "--minutes",
-        "270",
+        "267",
         "--max-steps",
-        "80",
-        "--resume",
-        "47363289643/1/H060-actual-zero-face-original-step5-history-continuation/15881133290/3ab40167badc14ed4b31fc4e59ec2e0da1e969237b99a7ec162711c14abf541d"
+        "90"
+      ]
+    },
+    {
+      "name": "H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid",
+      "script": "amplitude_two_shoulder_states_from_archived_native_grid_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_zero_H080_full_4107_archived_native_grid_4f20805d.json",
+        "--plan-sha",
+        "4642b50272c6fc51d70e4669eb10f39f40df096415458da6137b0d8d44b6f736",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "75"
       ]
     }
   ]

@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "D150-full-3843-to-3975-at-the-measured-exterior-peak",
+      "script": "amplitude_measured_face_extrema_meridian_continuation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D060_full_3843_outer_peak_3975_4f20805d.json",
+        "--plan-sha",
+        "21d0c4a0099a62658ba75f3fe4f7c9d0f4c1819a5d59d007fd0c49607f998d53",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "90"
+      ]
+    }
+  ]
+}

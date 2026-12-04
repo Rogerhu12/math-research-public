@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-full-and-zero-4371-to-4503-at-the-measured-face-extrema",
+      "script": "amplitude_measured_face_extrema_meridian_continuation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_two_4371_face_peaks_4503_4f20805d.json",
+        "--plan-sha",
+        "6d13682ca60d63514d741e1232dedc432a91e59d4e28bcaf0893a3db7f1aa501",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "90"
+      ]
+    }
+  ]
+}

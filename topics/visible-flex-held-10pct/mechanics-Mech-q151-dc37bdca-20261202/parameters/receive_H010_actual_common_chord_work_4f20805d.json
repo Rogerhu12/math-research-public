@@ -1,0 +1,15 @@
+{
+  "producer": "47398014025/1/H010-actual-two-space-chord-with-signed-W1-documents/15880358117/faec8719b6dabf1bb4946c85fc29f844ce455759fdf41f6a4b6df7fb7a5ea523",
+  "manifest_sha256": "b06bfb20a3a7a604b8eb743fd360a164d3d56a5c0a74e4d8e4118a4c4eaccb58",
+  "source_sha": "8dc5ec215b9ac143c56f1e433ee298979b56e26b",
+  "plan_sha256": "acf99b775059ddca4cc33deae64334ad2e802042900a07829d42163bab73eccd",
+  "field_sha256": [
+    "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+    "6777cbc81eb4eff58ba2ff82fa51e73d904f980edd285471d93d556dc5edc79d"
+  ],
+  "gradient_sha256": [
+    "d45be028653c322e3c4cebc9960d98049bb79c2550239d1619deaccf335bf511",
+    "01005bb57d57052a8171c99614fe3a1d022608eb0f72b96ba5d27d3361151a17"
+  ],
+  "output": "results/source_receipts/H010_actual_common_chord_work_4f20805d.json"
+}

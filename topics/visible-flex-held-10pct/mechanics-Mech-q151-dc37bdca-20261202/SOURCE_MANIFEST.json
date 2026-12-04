@@ -21516,6 +21516,12 @@
       "provenance_file": "results/source_receipts/public_batch_140_inputs_4f20805d.json",
       "provenance_sha256": "e616dd19ca1f51fa2699826627b323852ee06420eeb5616a98862fbabf05a697",
       "provenance_bytes": 8045
+    },
+    "remaining_measured_face_peaks_and_actual_pressure_material_directions_141": {
+      "request_sha256": "17cd0f441317ac2fa861d0c4db4af8a757a9f8c6f3d1e045654f56539bee57ea",
+      "provenance_file": "results/source_receipts/public_batch_141_inputs_4f20805d.json",
+      "provenance_sha256": "4a4ed3246ecd8694d87145c1daf6a14350bbe39954ece9b16629f9b7569cccd3",
+      "provenance_bytes": 11664
     }
   }
 }

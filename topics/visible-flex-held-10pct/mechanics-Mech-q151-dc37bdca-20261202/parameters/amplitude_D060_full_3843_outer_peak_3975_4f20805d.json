@@ -1,0 +1,89 @@
+{
+  "size": "D150",
+  "h_mm": 0.6,
+  "parent_dimension": 3843,
+  "target_dimension": 3975,
+  "positive_source_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+  "supports": [
+    {
+      "target_q": [
+        0.15968419047795407,
+        0.1692652419066313,
+        0.17565260952574946,
+        0.1820399771448676,
+        0.19162102857354488
+      ],
+      "source_q": [
+        0.15968419047795407,
+        0.1692652419066313,
+        0.17565260952574946,
+        0.1820399771448676,
+        0.19162102857354488
+      ]
+    },
+    {
+      "target_q": [
+        0.19162102857354488,
+        0.20120208000222212,
+        0.2075894476213403,
+        0.21397681524045845,
+        0.22355786666913566
+      ],
+      "source_q": [
+        0.19162102857354488,
+        0.20120208000222212,
+        0.2075894476213403,
+        0.21397681524045845,
+        0.22355786666913566
+      ]
+    }
+  ],
+  "metric_owner": {
+    "producer": "47398789644/1/D150-actual-3711-exterior-shoulders-3843/15873724493/9df594c3c7d7f501eb4b4e09d695b73f1d14497b26db23b516e1f6682297d991",
+    "manifest_sha256": "fb9f1ff03dd1748e75f94e33c2583c2063753e9eed8b8544f3fcadad84c1e8ab",
+    "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+    "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e"
+  },
+  "metric_reference": "268a891ae0e61c1cb9a480432e4bbac16eb60828799ad9e4bab8884c9ca43b3d",
+  "components_sha256": {
+    "direct": "8003e5e738d36c0199d6c20c725a1fac487d9cb926d817ccd621f03076af7ef2"
+  },
+  "locations_plan": [
+    "parameters/amplitude_four_unresolved_adjacent_face_location_reads_4f20805d.json",
+    "38bbebc86d0aa608ee9aa3dad08aab89dd3abf74b06504a31f8aa44de60d4d20"
+  ],
+  "location_receipt": [
+    "results/source_receipts/H010_D060_four_adjacent_physical_face_locations_4f20805d.json",
+    "1fcbc68a646915ab5f9557735c51578ab565988b77d03b5f96fdd26d0ac63842"
+  ],
+  "sources": {
+    "scripts/amplitude_measured_local_peak_basis_4f20805d.py": "4e64239bf2fc0ee8743ce113e0045fed9cbdd07f3f939f5e0bcefecd1062d73f",
+    "scripts/amplitude_measured_local_peak_sources_4f20805d.py": "a3375aac500942c128bc41733197066f2cf6f4fc6ccadd5e2d56c58eb1d36653",
+    "scripts/amplitude_measured_local_peak_relaxation_4f20805d.py": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+    "scripts/amplitude_H010_two_inner_face_material_locations_4f20805d.py": "feac33caf7339540832ab3eda20af904638bb966dcb9f3a2223fab7f0e883ebb",
+    "scripts/amplitude_measured_meridian_pair_inputs_4f20805d.py": "a55a57eaab4877b65e1b46863675292b06b9e7372cdf225d57223b6132b1ef38",
+    "scripts/amplitude_measured_wide_parent_fields_4f20805d.py": "691d136fc174c1e415a0b8a50ab416a7ce4d8c2294dde05c27e1bf9bb5109372",
+    "scripts/amplitude_measured_outer_L3_wide_inputs_4f20805d.py": "2d525c484ded893ae7baf61f4b85ddf745555a1f4c27db3c5fc534281f6677da",
+    "scripts/amplitude_H010_two_measured_inserted_shoulder_differences_4f20805d.py": "436bd8d809821cc2dd346bb83fe7d901f36c00c345cd31b93bd111d849ecbf99",
+    "scripts/amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "scripts/amplitude_broad_L3_basis_4f20805d.py": "5d1185c777fa77e504e0331ddbcc1d70e459af7c5116d1bfe603f063a59d558b",
+    "scripts/amplitude_H010_six_rigid_coordinate_gauge_4f20805d.py": "407bc349ebc02946471419320495af2babd8842b6bde76fcacbfe5d62e72485b",
+    "scripts/amplitude_H010_W2_complete_whitening_4f20805d.py": "9aa1f76d2dc9f9ad9d40ac02f7d3d27bd7924864aed264ebad48f89208c25f97",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc",
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+    "scripts/amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "scripts/amplitude_actual_canonical_F5_first_point_4f20805d.py": "1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/amplitude_four_outstanding_face_peak_locations_4f20805d.py": "8c9257c2642537a8c97e0a4e1edc2a7b092143a1716f86b439dc62cd0a9e828a",
+    "scripts/amplitude_remaining_wide_selected_surface_locations_4f20805d.py": "62e1302c4197185095f685aaf2ff70c2a4cc71431b08f0ec84003244137e1e9f",
+    "scripts/amplitude_G5_meridian_profiles_4f20805d.py": "b7a2f118b59829bc71383bd44aae3e601e9af58300aa53602016e44ee4bd7cc3",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070",
+    "scripts/amplitude_measured_face_extrema_meridian_continuation_4f20805d.py": "75c080c46017802e3a2b2a26b9115334d219317f8af8ad70807ed514b2ea0fa0",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820"
+  }
+}

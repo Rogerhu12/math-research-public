@@ -1,0 +1,206 @@
+{
+  "producer": "47408445327/1/H010-full-both-zero-inner-D060-full-outer-measured-pointwise-locations/15880922058/bb896735e461da80d202b9ce8de8fe952657fd6abf73db363b5e7ae49feb758a",
+  "job_id": 145305276687,
+  "run_manifest_sha256": "2c972ae674d3414066b06a0c8f286b56a1cba75971dac6494d88de79fd5bf74c",
+  "source_sha": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+  "physical_request": [
+    "parameters/amplitude_four_unresolved_adjacent_face_location_reads_4f20805d.json",
+    "38bbebc86d0aa608ee9aa3dad08aab89dd3abf74b06504a31f8aa44de60d4d20"
+  ],
+  "rules": "Original G5 meridian rule, 256 azimuths, both hemispheres and material rings",
+  "rows": [
+    {
+      "size": "H150",
+      "field": "H150_h010-a90-i00",
+      "face": "exterior",
+      "control": {
+        "degree": 90.0,
+        "target_mm": 8.977422205948898
+      },
+      "field_sha256": [
+        "4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e",
+        "726932d6d1193ef413264a02221cb4dbd859f62d24d0375a47d4794148ed2eee"
+      ],
+      "point_sha256": [
+        "b4e6adffca5a95eb3759d6c20c0fb8f76e85a4d58c917f53e9759d7289785dc2",
+        "b61fae4fb6aaf37e4940f585eda384ac974e1cd99b2ec924c6cf6dcead2d4e6b"
+      ],
+      "coarse_peak": {
+        "value": 0.0016354894624687122,
+        "q": 0.2205139988130946,
+        "azimuth_deg": 4.21875,
+        "side": 1,
+        "chart": "shoulder",
+        "left_q": 0.2203641828595766,
+        "right_q": 0.22355786666913566
+      },
+      "fine_peak": {
+        "value": 0.0015936736692186552,
+        "q": 0.2553448888112084,
+        "azimuth_deg": 265.78125,
+        "side": -1,
+        "chart": "shoulder",
+        "left_q": 0.2523010209551674,
+        "right_q": 0.25549470476472647
+      },
+      "fine_relative_peak_difference": 0.02623861713832441,
+      "peak_absolute_pointwise_difference": {
+        "value": 7.9078848261818e-05,
+        "q": 0.2205139988130946,
+        "azimuth_deg": 0.0,
+        "side": 1,
+        "chart": "shoulder",
+        "left_q": 0.2203641828595766,
+        "right_q": 0.22355786666913566
+      },
+      "source_blocks": 1110,
+      "profile": "33a3358e913c41599cf59c0b83c6574bd7773091323fea27ea1d1fc95dcbc1c9",
+      "location_document": "f86d6d05a3984febb51ff60bb7fd51de998685635914e616a5d0c5eec066f098"
+    },
+    {
+      "size": "H150",
+      "field": "H150_h010-a90-i00",
+      "face": "interior",
+      "control": {
+        "degree": 90.0,
+        "target_mm": 8.977422205948898
+      },
+      "field_sha256": [
+        "4e4495eef6d667106f08e0f0f1833d8dabed7988a8c96b575d64a740f95c992e",
+        "726932d6d1193ef413264a02221cb4dbd859f62d24d0375a47d4794148ed2eee"
+      ],
+      "point_sha256": [
+        "b4e6adffca5a95eb3759d6c20c0fb8f76e85a4d58c917f53e9759d7289785dc2",
+        "b61fae4fb6aaf37e4940f585eda384ac974e1cd99b2ec924c6cf6dcead2d4e6b"
+      ],
+      "coarse_peak": {
+        "value": 0.0016046184542266495,
+        "q": 0.22021436690605858,
+        "azimuth_deg": 354.375,
+        "side": -1,
+        "chart": "shoulder",
+        "left_q": 0.21717049905001753,
+        "right_q": 0.2203641828595766
+      },
+      "fine_peak": {
+        "value": 0.001570168431530972,
+        "q": 0.21876734095479705,
+        "azimuth_deg": 185.625,
+        "side": 1,
+        "chart": "shoulder",
+        "left_q": 0.21717049905001753,
+        "right_q": 0.2203641828595766
+      },
+      "fine_relative_peak_difference": 0.02194033582886865,
+      "peak_absolute_pointwise_difference": {
+        "value": 4.526430907421039e-05,
+        "q": 0.2205139988130946,
+        "azimuth_deg": 0.0,
+        "side": -1,
+        "chart": "shoulder",
+        "left_q": 0.2203641828595766,
+        "right_q": 0.22355786666913566
+      },
+      "source_blocks": 1110,
+      "profile": "33a3358e913c41599cf59c0b83c6574bd7773091323fea27ea1d1fc95dcbc1c9",
+      "location_document": "f86d6d05a3984febb51ff60bb7fd51de998685635914e616a5d0c5eec066f098"
+    },
+    {
+      "size": "H150",
+      "field": "H150_h010-zero90",
+      "face": "interior",
+      "control": {
+        "degree": 90.0,
+        "target_mm": 0.0
+      },
+      "field_sha256": [
+        "9ab6a7f21a35149253d85e525b328cd8259e2e34563cda100f140e97ac59d374",
+        "4130acd9165f9e79b54c06119a136a26ac448bec0cbff1bcebf5610f8140ebe1"
+      ],
+      "point_sha256": [
+        "e18948f87daa7707d371a3fe017eaea4ef9be31491bfd88843c14a1b6fd807cf",
+        "387f9abb14fff5c690e9aa2395e96944077417c1d301fdad1ea87ab8c22b400b"
+      ],
+      "coarse_peak": {
+        "value": 0.0008611099616896578,
+        "q": 0.2205139988130946,
+        "azimuth_deg": 90.0,
+        "side": -1,
+        "chart": "shoulder",
+        "left_q": 0.2203641828595766,
+        "right_q": 0.22355786666913566
+      },
+      "fine_peak": {
+        "value": 0.000838636226774952,
+        "q": 0.23328873405133094,
+        "azimuth_deg": 90.0,
+        "side": 1,
+        "chart": "shoulder",
+        "left_q": 0.23313891809781292,
+        "right_q": 0.23633260190737204
+      },
+      "fine_relative_peak_difference": 0.026797953865086953,
+      "peak_absolute_pointwise_difference": {
+        "value": 2.5666298242627244e-05,
+        "q": 0.2205139988130946,
+        "azimuth_deg": 90.0,
+        "side": -1,
+        "chart": "shoulder",
+        "left_q": 0.2203641828595766,
+        "right_q": 0.22355786666913566
+      },
+      "source_blocks": 1110,
+      "profile": "33a3358e913c41599cf59c0b83c6574bd7773091323fea27ea1d1fc95dcbc1c9",
+      "location_document": "f86d6d05a3984febb51ff60bb7fd51de998685635914e616a5d0c5eec066f098"
+    },
+    {
+      "size": "D150",
+      "field": "D150_h060-a90-i00",
+      "face": "exterior",
+      "control": {
+        "degree": 90.0,
+        "target_mm": 7.422533934205774
+      },
+      "field_sha256": [
+        "37acb28cece435c24a7ca77fcccef97cc1a56b0ff76f9638c9c07183036214be",
+        "760e704e314955a72ac110be2b2a573030aeb2ea1711daffaefcbc4138c2a6d4"
+      ],
+      "point_sha256": [
+        "c7208279694e59f1a53b2574444afd021c29290122d733c40c688d512bc145d6",
+        "472816dfa5ea6e8fe46fc9b32ade52d5e3a7b1d8b953a55086e5b5a0e069e937"
+      ],
+      "coarse_peak": {
+        "value": 0.011705231891847117,
+        "q": 0.1917708445270629,
+        "azimuth_deg": 90.0,
+        "side": 1,
+        "chart": "shoulder",
+        "left_q": 0.19162102857354488,
+        "right_q": 0.19481471238310394
+      },
+      "fine_peak": {
+        "value": 0.011391809210296894,
+        "q": 0.17550279357223145,
+        "azimuth_deg": 270.0,
+        "side": -1,
+        "chart": "shoulder",
+        "left_q": 0.17245892571619037,
+        "right_q": 0.17565260952574946
+      },
+      "fine_relative_peak_difference": 0.02751298549372868,
+      "peak_absolute_pointwise_difference": {
+        "value": 0.0003750698780271948,
+        "q": 0.20743963166782228,
+        "azimuth_deg": 270.0,
+        "side": 1,
+        "chart": "shoulder",
+        "left_q": 0.20439576381178118,
+        "right_q": 0.2075894476213403
+      },
+      "source_blocks": 1110,
+      "profile": "8822df9b47427a5e16c08c177085e0fe62022288697a8d6850de45bcc14efb10",
+      "location_document": "3966aeb53acc95452d8ee5855cc1af43fb57ac39aa45ff1569e42c684e2b8b24"
+    }
+  ],
+  "new_equilibria": 0
+}

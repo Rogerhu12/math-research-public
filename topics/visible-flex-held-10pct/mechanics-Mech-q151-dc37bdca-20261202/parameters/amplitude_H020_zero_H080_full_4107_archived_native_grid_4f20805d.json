@@ -1,0 +1,77 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H020_H080_measured_equator_shoulders_local_peak_relaxation_4f20805d.json",
+    "9a84afd1192840e2a7f891cc754d6789f092fd6eae6b3fc11541ee6d50b8b440"
+  ],
+  "resume_program_sha256": "8d0128eca9775dca5d5e546b802b45f709c86b86f0cec5fdae2e5f779fa5e1b9",
+  "physical_program_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+  "initial_producer": "47398789644/1/H020-H080-three-actual-3711-equator-and-shoulders-4173/15874079751/205fbe0ff2e171b109a0eca654ab81b763c2c0a714b88a0a845452d6926d1513",
+  "manifest_sha256": "7cd64dacb664dd164a78a7c4a0f4fd48d039d76af98859cb64189a0c688b9727",
+  "source_commit": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+  "accepted_full_case": "H150_h020-a90-i00",
+  "remaining_labels": [
+    "H150_h020-zero90",
+    "H150_h080-a90-i00"
+  ],
+  "registered_members": {
+    "source.json": "df788ebd31362e16b08a3b0cc131ad74fd47c1df843baefa7dd501425d4372ba",
+    "physical_metric.json": "ef6fab86012c0ea8092d8a940d8df530788f694b533829cb38baf131e27457c4",
+    "summary.json": "dfae193f5512e6b6086f20c6b91c1ab0c80783e19237d9e8bd99b6ac34e6d00f",
+    "shoulder_only_reference.json": "38eb9a05f99116337dd54fd68cdfceded49ef9cf87cddcad1c272a814b2bf63e",
+    "incomplete.json": "76ef2e7cee69c8834fafc3d6f8a75bbffa7bc8a261189a33911568ac83672c1d",
+    "points/H150_h020-a90-i00/result.json": "e2b6740fcf44edd82fc4f7fc289cf9776b6727ae5b87fbe1afaa91f53714167a"
+  },
+  "metric_identity": "9ea7ecf0c698d8ddb6efdb095cf1b34a5c29ca3b31222718b8510e8026626b12",
+  "unit_components_sha256": {
+    "bending": "f7bd0e8a90c9db6b4ba888bade4ad896b776461b5e294014f69ff95904e9aad7",
+    "membrane": "5ec022ed21214ffcf2ded1e8a4ee69b0c64ed5c23d4c0d11d3aae611f67094e5"
+  },
+  "native_grid": {
+    "member": "W1_native_material_capture/ritzgrid6_48_128_0.05000_2.npz",
+    "metadata": {
+      "bytes": 14557000,
+      "npy_raw_payload_sha256": {
+        "d.npy": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c",
+        "dq.npy": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489",
+        "dqq.npy": "01229014efef4979b4533f6319f436e107764f2b42a069b9ea0d89f2b44e3c76",
+        "polar.npy": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101",
+        "polq.npy": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d",
+        "polqq.npy": "3f80081f3ce384d1885715dee059e172368e58a7be8ddd3a11cc563532fd6c0e",
+        "q.npy": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b",
+        "samples.npy": "03ffa90370489d965775556e57e1cbf27560077f31cfedd550ade542a840e43a",
+        "side.npy": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1",
+        "w.npy": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4",
+        "y0.npy": "a88ac7cef218aad20b0b667200296952991e70e6f64a8a37714c0e0b87ee17b8",
+        "yr.npy": "9697611b41c2a5e28178acf40e52dcd9037bfc5fee40b96e9b575e7313c234f9"
+      },
+      "sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40"
+    },
+    "raw13": {
+      "q": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b",
+      "w": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4",
+      "d": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c",
+      "dq": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489",
+      "dqq": "01229014efef4979b4533f6319f436e107764f2b42a069b9ea0d89f2b44e3c76",
+      "side": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1",
+      "polar": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101",
+      "polq": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d",
+      "polqq": "3f80081f3ce384d1885715dee059e172368e58a7be8ddd3a11cc563532fd6c0e",
+      "y0": "a88ac7cef218aad20b0b667200296952991e70e6f64a8a37714c0e0b87ee17b8",
+      "yr": "9697611b41c2a5e28178acf40e52dcd9037bfc5fee40b96e9b575e7313c234f9",
+      "samples": "03ffa90370489d965775556e57e1cbf27560077f31cfedd550ade542a840e43a",
+      "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+    }
+  },
+  "stopped_recovery": {
+    "producer": "47408445327/1/H020-zero-H080-full-4107-actual-shoulders-separate-native-caches/15881482922/ee39a4fd588278dd33b447886d086af83c6dc38da3a5291772faf6628fd617a5",
+    "source_sha": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+    "manifest_sha256": "ef2dc21ed24654c76026e521c1b5d4ad0d5611625a33bdc1c2d17b907b8203ff",
+    "different_native_arrays": [
+      "dqq",
+      "polqq",
+      "y0",
+      "yr",
+      "samples"
+    ]
+  }
+}

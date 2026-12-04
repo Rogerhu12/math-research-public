@@ -1,0 +1,52 @@
+{
+  "producer": "47408445327/1/H010-full-both-zero-inner-D060-full-outer-measured-pointwise-locations/15880922058/bb896735e461da80d202b9ce8de8fe952657fd6abf73db363b5e7ae49feb758a",
+  "job_id": 145305276687,
+  "artifact_bytes": 14133668,
+  "run_manifest_sha256": "2c972ae674d3414066b06a0c8f286b56a1cba75971dac6494d88de79fd5bf74c",
+  "physical_request": [
+    "parameters/amplitude_four_unresolved_adjacent_face_location_reads_4f20805d.json",
+    "38bbebc86d0aa608ee9aa3dad08aab89dd3abf74b06504a31f8aa44de60d4d20"
+  ],
+  "physical_entry_sha256": "8c9257c2642537a8c97e0a4e1edc2a7b092143a1716f86b439dc62cd0a9e828a",
+  "source_sha": "027c3a777a9f71ee8c7001d305a9d7af7fc094d8",
+  "families": {
+    "H150": {
+      "labels": {
+        "H150_h010-a90-i00": [
+          "exterior",
+          "interior"
+        ],
+        "H150_h010-zero90": [
+          "interior"
+        ]
+      },
+      "point_sha256": {
+        "H150_h010-a90-i00": "b61fae4fb6aaf37e4940f585eda384ac974e1cd99b2ec924c6cf6dcead2d4e6b",
+        "H150_h010-zero90": "387f9abb14fff5c690e9aa2395e96944077417c1d301fdad1ea87ab8c22b400b"
+      },
+      "producer": {
+        "producer": "47398789644/1/H010-two-actual-4239-inner-shoulder-fields-4371/15878565961/1d8dbbd35b3d656e2685c6c79d85b8b556d1033bd2a753ddca3e1e7e2412c51e",
+        "manifest_sha256": "93c9bf1fddd88a0ec3b900918e48c9bf193074a3a4d6adf16d6efa7230b84ef0",
+        "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+        "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e"
+      }
+    },
+    "D150": {
+      "labels": {
+        "D150_h060-a90-i00": [
+          "exterior"
+        ]
+      },
+      "point_sha256": {
+        "D150_h060-a90-i00": "472816dfa5ea6e8fe46fc9b32ade52d5e3a7b1d8b953a55086e5b5a0e069e937"
+      },
+      "producer": {
+        "producer": "47398789644/1/D150-actual-3711-exterior-shoulders-3843/15873724493/9df594c3c7d7f501eb4b4e09d695b73f1d14497b26db23b516e1f6682297d991",
+        "manifest_sha256": "fb9f1ff03dd1748e75f94e33c2583c2063753e9eed8b8544f3fcadad84c1e8ab",
+        "source_sha": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+        "entry_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e"
+      }
+    }
+  },
+  "result": "results/source_receipts/H010_D060_four_adjacent_physical_face_locations_4f20805d.json"
+}

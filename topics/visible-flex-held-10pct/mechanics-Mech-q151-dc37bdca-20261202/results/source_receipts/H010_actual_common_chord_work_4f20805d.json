@@ -1,0 +1,140 @@
+{
+  "producer": "47398014025/1/H010-actual-two-space-chord-with-signed-W1-documents/15880358117/faec8719b6dabf1bb4946c85fc29f844ce455759fdf41f6a4b6df7fb7a5ea523",
+  "manifest_sha256": "b06bfb20a3a7a604b8eb743fd360a164d3d56a5c0a74e4d8e4118a4c4eaccb58",
+  "source_sha": "8dc5ec215b9ac143c56f1e433ee298979b56e26b",
+  "original_result_sha256": "d5f8b96a0567f438468251b54939947a1750c1fbbd59550311f26346d45cc117",
+  "h_mm": 0.1,
+  "phase_degrees": 5.0,
+  "wall_control": "S fixed, C positive and free",
+  "engineering_gate": 2e-05,
+  "endpoints": [
+    {
+      "space": "canonical_F5",
+      "x_sha256": "f0b99a488f2f882e6db0ecde3c361662a6592302392ef1d1deef4f99e9574883",
+      "gradient_sha256": "d45be028653c322e3c4cebc9960d98049bb79c2550239d1619deaccf335bf511",
+      "source": "47370755794/1/H010-first-phase-canonical-odd128-on-W2-common-G5-grid/15858444817/8f6ea86514b91c0fe603e7648b1dcbff555dff3fd5a6ad2378ca34ebae977539",
+      "C_mm": 8.85450356265423,
+      "S_mm": 1.1102230246251565e-15,
+      "G5_membrane_bending_J": [
+        6.98033568365439e-08,
+        7.870726857439737e-06
+      ],
+      "signed_unit_chord_work": -0.004727406403907328,
+      "dual_lower_after_old_force_and_fd": 0.004724433492070521,
+      "old_residual_dual_upper": 2.9726808720619922e-06,
+      "natural_chord_norm": 0.008033166043625842,
+      "finite_difference_uncertainty_Nmm": 1.8553781422478086e-12,
+      "membrane_bending_work_Nmm": [
+        -4.786672310672234e-06,
+        -3.318936828761546e-05
+      ],
+      "steps": [
+        {
+          "fraction": 0.03125,
+          "membrane_change_J": -1.4126997679358147e-10,
+          "bending_change_J": -1.0264079056191468e-09,
+          "total_change_J": -1.1676778824127282e-09,
+          "minimum_area_ratio": 0.9999847224021201
+        },
+        {
+          "fraction": -0.03125,
+          "membrane_change_J": 1.5789688725570168e-10,
+          "bending_change_J": 1.047927613100711e-09,
+          "total_change_J": 1.2058245003564125e-09,
+          "minimum_area_ratio": 0.9999846651887027
+        },
+        {
+          "fraction": 0.015625,
+          "membrane_change_J": -7.271338136404103e-11,
+          "bending_change_J": -5.158939161052789e-10,
+          "total_change_J": -5.886072974693199e-10,
+          "minimum_area_ratio": 0.9999847080982968
+        },
+        {
+          "fraction": -0.015625,
+          "membrane_change_J": 7.687010892009428e-11,
+          "bending_change_J": 5.212738429757234e-10,
+          "total_change_J": 5.981439518958176e-10,
+          "minimum_area_ratio": 0.9999846794915881
+        }
+      ]
+    },
+    {
+      "space": "W2_F1p875",
+      "x_sha256": "6777cbc81eb4eff58ba2ff82fa51e73d904f980edd285471d93d556dc5edc79d",
+      "gradient_sha256": "01005bb57d57052a8171c99614fe3a1d022608eb0f72b96ba5d27d3361151a17",
+      "source": "47348018379/1/H010-phase5-W1-to-W2-actual-equator-and-broad-shoulder/15854190716/ea834bc0b164e01e55a85dacac906fb8f1a324d54cec9113d38a9ee3292e2a8a",
+      "C_mm": 8.852987679485809,
+      "S_mm": 6.661338147750939e-16,
+      "G5_membrane_bending_J": [
+        7.353236803180067e-08,
+        7.848555566967783e-06
+      ],
+      "signed_unit_chord_work": 0.00013622709578882207,
+      "dual_lower_after_old_force_and_fd": 0.00013296133767769523,
+      "old_residual_dual_upper": 3.2654688956298353e-06,
+      "natural_chord_norm": 0.008033166042328049,
+      "finite_difference_uncertainty_Nmm": 2.323316109370001e-12,
+      "membrane_bending_work_Nmm": [
+        1.224756017860361e-05,
+        -1.1153225298667875e-05
+      ],
+      "steps": [
+        {
+          "fraction": 0.03125,
+          "membrane_change_J": 3.9105820297811096e-10,
+          "bending_change_J": -3.3777847428042284e-10,
+          "total_change_J": 5.327972869768812e-11,
+          "minimum_area_ratio": 0.9999846174798857
+        },
+        {
+          "fraction": -0.03125,
+          "membrane_change_J": -3.744145026024519e-10,
+          "bending_change_J": 3.592981076856222e-10,
+          "total_change_J": -1.5116394916829692e-11,
+          "minimum_area_ratio": 0.9999846561263626
+        },
+        {
+          "fraction": 0.015625,
+          "membrane_change_J": 1.9344860246254342e-10,
+          "bending_change_J": -1.7157919116603143e-10,
+          "total_change_J": 2.186941129651199e-11,
+          "minimum_area_ratio": 0.9999846271410304
+        },
+        {
+          "fraction": -0.015625,
+          "membrane_change_J": -1.8928767742445806e-10,
+          "bending_change_J": 1.7695909951733954e-10,
+          "total_change_J": -1.2328577907118517e-11,
+          "minimum_area_ratio": 0.9999846464642689
+        }
+      ]
+    }
+  ],
+  "largest_two_membrane_difference_spans": [
+    {
+      "W2_minus_canonical_bending_J": -3.3059070438500008e-09,
+      "W2_minus_canonical_membrane_J": 2.0127860604356035e-10,
+      "chart": "shoulder",
+      "first_q": 0.2780003073851581,
+      "last_q": 0.28089435928768114,
+      "negative_membrane_J": 0.0,
+      "positive_membrane_J": 2.0127860604356035e-10,
+      "side": 1,
+      "span_index": 102
+    },
+    {
+      "W2_minus_canonical_bending_J": -3.3059070471177017e-09,
+      "W2_minus_canonical_membrane_J": 2.0127860556801864e-10,
+      "chart": "shoulder",
+      "first_q": 0.2780003073851581,
+      "last_q": 0.28089435928768114,
+      "negative_membrane_J": 0.0,
+      "positive_membrane_J": 2.0127860556801864e-10,
+      "side": -1,
+      "span_index": 102
+    }
+  ],
+  "measured_descent_at_both_endpoints": true,
+  "new_equilibrium_count": 0
+}

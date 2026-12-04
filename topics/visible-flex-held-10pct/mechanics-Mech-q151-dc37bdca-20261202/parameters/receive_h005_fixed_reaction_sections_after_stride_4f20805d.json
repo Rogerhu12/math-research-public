@@ -1,0 +1,14 @@
+{
+  "run_directory": "results/runs/47363289643/extension-1-fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume",
+  "producer": "47363289643/1/fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume/15882875664/224b7e3c891b5ba6ff164058f09552bf580bdb70042eeb0dafa2cee03b0907b8",
+  "archive_bytes": 434474387,
+  "producer_commit": "aa60bb41f4f6badece6933dd76434990928f1afa",
+  "job_id": 145146359564,
+  "script_sha256": "046ba25d96f474481c8bf4eb1d4264f90c9d3c96f4f6861ec7fead4ac2bb2c2e",
+  "request_sha256": "f60b289249663cc67cd5d433a880f1717a802158f33117c60d4a471e3c223fde",
+  "manifest": {
+    "bytes": 185881,
+    "sha256": "835229053f04c13c219fc4f7e1573888405c2b2b40e4e4bbf8e10591933d942d"
+  },
+  "execution_plan_sha256": "5228007f59ae51352e6851d5a6d8bf3ed36bb61944c82527b73d89f929b3b3e1"
+}

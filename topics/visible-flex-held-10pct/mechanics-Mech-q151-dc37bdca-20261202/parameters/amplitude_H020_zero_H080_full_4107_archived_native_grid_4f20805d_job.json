@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid",
+      "script": "amplitude_two_shoulder_states_from_archived_native_grid_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_zero_H080_full_4107_archived_native_grid_4f20805d.json",
+        "--plan-sha",
+        "4642b50272c6fc51d70e4669eb10f39f40df096415458da6137b0d8d44b6f736",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}
