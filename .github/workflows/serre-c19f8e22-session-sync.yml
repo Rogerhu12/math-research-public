@@ -1,0 +1,85 @@
+name: Serre c19f8e22 actual repository synchronization
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/serre-c19f8e22-session-sync.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-c19f8e22-session-sync
+  cancel-in-progress: false
+jobs:
+  synchronize:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    steps:
+      - name: Actual sparse clones, pulls, and rules comparison
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          python - <<'PY'
+          import datetime,json,os,subprocess
+          from pathlib import Path
+          topic='topics/serre-uniformity'
+          expected={
+            'math-research':{'README.md':'f91824ac60d4bc6180e9920d249caacfde83f714'},
+            'math-research-public':{'README.md':'b9484a599d60e395cafa7258690df32bca330fc2',
+              topic+'/README.md':'5d7d672bf7ce466dde46de694d87d1a0b1d36b63'}}
+          env=dict(os.environ)
+          env.update(GIT_CONFIG_COUNT='4',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',
+            GIT_CONFIG_KEY_1='credential.helper',
+            GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',
+            GIT_CONFIG_KEY_2='gc.auto',GIT_CONFIG_VALUE_2='0',
+            GIT_CONFIG_KEY_3='maintenance.auto',GIT_CONFIG_VALUE_3='false',GIT_TERMINAL_PROMPT='0')
+          base=Path(os.environ['RUNNER_TEMP'])/('serre-c19f8e22-'+os.environ['GITHUB_RUN_ID'])
+          base.mkdir()
+          receipt={'session':'Astra-serre-c19f8e22-20261205','run':os.environ['GITHUB_RUN_ID'],
+            'scientific_evaluations':0,'repositories':[]}
+          def git(cwd,*args):
+            p=subprocess.run(['git',*args],cwd=cwd,env=env,text=True,capture_output=True,timeout=120)
+            if p.returncode:
+              err=p.stderr.replace(env.get('MR_TOKEN') or 'NO_TOKEN','<redacted>')
+              raise RuntimeError('git '+args[0]+': '+err[-1200:])
+            return p.stdout.strip()
+          try:
+            if not env.get('MR_TOKEN'): raise RuntimeError('Credential unavailable')
+            for name,blobs in expected.items():
+              path=base/name
+              git(base,'clone','--filter=blob:none','--depth=1','--no-checkout','--single-branch',
+                  '--branch','main','https://github.com/Rogerhu12/'+name+'.git',str(path))
+              paths=['/README.md','/QUEUE.md'] if name=='math-research' else ['/README.md','/'+topic+'/README.md']
+              git(path,'sparse-checkout','set','--no-cone',*paths)
+              git(path,'checkout','main')
+              before=git(path,'rev-parse','HEAD')
+              git(path,'pull','--rebase','--no-autostash','--no-tags','origin','main')
+              after=git(path,'rev-parse','HEAD')
+              actual={f:git(path,'rev-parse','HEAD:'+f) for f in blobs}
+              row={'repository':name,'before':before,'after_actual_pull':after,'readme_blobs':actual,
+                'unchanged_from_reviewed':actual==blobs,
+                'at':datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec='seconds')}
+              receipt['repositories'].append(row)
+              print('ACTUAL_PULL '+json.dumps(row,ensure_ascii=False),flush=True)
+              if actual!=blobs: raise RuntimeError(name+': rules changed; root must read the diff')
+              if name=='math-research':
+                own=[l for l in (path/'QUEUE.md').read_text().splitlines() if 'topics/serre-uniformity' in l]
+                if len(own)!=1 or '进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）' not in own[0]:
+                  raise RuntimeError('Own QUEUE status changed')
+            receipt['success']=True
+          except Exception as exc:
+            receipt.update(success=False,error=str(exc))
+          finally:
+            Path('serre-c19f8e22-sync.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
+            print('SERRE_SYNC_RECEIPT '+json.dumps(receipt,ensure_ascii=False),flush=True)
+          if not receipt.get('success'): raise SystemExit(1)
+          PY
+      - name: Preserve synchronization receipt
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: serre-c19f8e22-sync-${{ github.run_id }}-${{ github.run_attempt }}
+          path: serre-c19f8e22-sync.json
+          retention-days: 14
+          if-no-files-found: error
