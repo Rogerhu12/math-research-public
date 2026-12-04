@@ -6,13 +6,13 @@ The initial finite Green coefficients came from the completed [two-rim calculati
 
 ## Whole-annulus certificate
 
-Write $T=X_t$, $U=X_u$ and $A=\\mathrm{diag}(1,1,0.23)$. The physical azimuth is $\\phi=\\arg(X_1+iX_2)$ and the height coordinate is $\\eta=X_3/(X_1^2+X_2^2)^{0.23/2}$. On 320 angular cells in each of the 76 radial spans, the complete retained finite graph satisfies
+Write $T=X_t$, $U=X_u$ and $A=\mathrm{diag}(1,1,0.23)$. The physical azimuth is $\phi=\arg(X_1+iX_2)$ and the height coordinate is $\eta=X_3/(X_1^2+X_2^2)^{0.23/2}$. On 320 angular cells in each of the 76 radial spans, the complete retained finite graph satisfies
 
 | Quantity | Directed bound |
 | --- | ---: |
 | $X_1 U_2-X_2 U_1$ | at least 0.1523874724398510 |
 | $(U\times T)\cdot AX$ | at least 0.1628161217153361 |
-| Left-rim horizontal projection on its unit material ray | at least 0.5555027308304687 |
+| Left-rim horizontal projection on its unit material ray | at least 0.5555027308304686 |
 | Upper-half height | at least 0.2734033575400910 |
 | Squared distance to the origin | at most 2.343222236242538 |
 | Distance to the origin | at most 1.530758712613631 |
