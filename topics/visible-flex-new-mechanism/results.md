@@ -1,5 +1,13 @@
 # 结果索引
 
+## 新高度、非平腰和其他两路的整图（2026-12-04 16:00 UTC）
+
+- [改变极高后的57个硬件窗口和完整镜弧](notes/2026-12-04-47367339899-new-polar-heights-clear-the-hard-diameter-and-marking-budgets-but-the-two-meridians-miss-a-common-length.md)。
+- [四分交换空间螺线腰的真平带、全管与异像标记](results/R938-a-quarter-swapped-helical-waist-has-an-exact-flat-strip-inclined-mirror-ends-and-a-moving-three-dimensional-mark.md)。
+- [由闭合经线恢复的完整自由极图](notes/2026-12-04-47365157759-the-complete-cartesian-disks-preserve-the-registered-mirrors-and-fail-away-from-them.md)。
+- [宽冠全凸类的严格镜长上界](notes/2026-12-04-47365810018-a-convex-wide-mirror-is-too-short-and-three-distinct-nonround-cap-assemblies-retain-a-diagonal-shortcut.md)。
+- [同长双镜的新非凸宽冠](notes/2026-12-04-47368410984-three-nonconvex-wide-graphs-reach-a-common-mirror-length-and-meet-both-hard-rims.md)。
+
 ## 极高全类排除、真实标记腰与闭合双经线（2026-12-04 15:30 UTC）
 
 - [固定 $H=1.06$ 的全部四分之一交换双镜桥在一 ppm 下排除](results/R938-the-fixed-moderate-smyth-poles-exclude-every-quarter-swapped-mirror-bridge-at-one-part-per-million.md)，依据真极盘边界的有向射线和内切球。此前[三个未穿轴的正径整图](notes/2026-12-04-47361300024-the-positive-moderate-smyth-height-strips-are-unfolded-but-retain-a-long-quarter-shifted-shortcut.md)是同一已排输入上的实际试算。
