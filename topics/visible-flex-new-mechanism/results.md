@@ -2,6 +2,8 @@
 
 ## 同向双极圆、完整折返板与实际可行范围
 
+- [真平极盘外的单侧解析高度必须先同轴](results/R938-a-one-sided-analytic-height-leaves-a-planar-polar-disk-only-as-a-surface-of-revolution.md)。
+
 - [四真标的宏幅、两同向平盘和有明确平滑半宽的完整厚闭球](results/R938-two-coaxial-evenly-oriented-planar-poles-on-a-rounded-u-shaped-sheet-have-a-strict-thickness-and-material-amplitude-budget.md)。
 - [同一完整已证厚球的两个真实内距严格排一切角标注册](results/R938-a-fold-angle-distance-on-the-rounded-u-sheet-excludes-all-registrations-of-the-fixed-image-at-one-part-per-million.md)。
 - [原两斜盘越面非凸平行体的全管和短前支排除](results/R938-three-nonconvex-parallel-bodies-cross-the-skew-cap-planes-and-have-a-certified-tube-but-a-short-front-contour-excludes-every-material-registration.md)。
