@@ -1,10 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 150: resume only the measured H060 compliant/free 270-degree iterate after exact recovery of all original contact quadrature weights and centers in an independently initialized numeric runtime; independently perform actual public and private main pulls using a sparse private index. No original state, full gradient, physical model or acceptance threshold is relaxed. Small-text publication under root README rules 8 and 17 during the continuing executor outage.",
+  "purpose": "Extension 151: continue the actual H060 compliant/free 270-degree fine-pad field after removing only an optional diagnostic dependency, retaining every original quadrature and physical-state check; separately continue the actual H040 returning 275-degree field after its measured source-work bank. The completed H040 outgoing 295-degree equilibrium and its existing spectrum and peak fields are reused. The prior rules-refresh has completed and is not repeated.",
   "jobs": [
     {
-      "name": "contact-H060-soft-free270-original-pad-weights-current-Newton",
-      "script": "contact_H060_softfree_270_original_pad_numeric_profile_4f20805d.py",
+      "name": "contact-H060-softfree270-captured-pad-weights-actual635-Newton",
+      "script": "contact_H060_softfree_270_exact_original_pad_runtime_4f20805d.py",
       "args": [
         "--registration",
         "{task}/parameters/contact_H060_softfree_270_fine_pad_original_weights_4f20805d.json",
@@ -25,13 +25,27 @@
       ]
     },
     {
-      "name": "rules-refresh",
-      "script": "rules_pull_private_sparse_index_4f20805d.py",
+      "name": "contact-H040-soft-free-return275-actual635-at-finepads-after-source-work",
+      "script": "contact_H040_two_real_phase_source_work_4f20805d.py",
       "args": [
-        "--work",
-        "{grid}/rules-checkout",
+        "--plan",
+        "{task}/parameters/contact_H040_two_actual_fine_pad_extrema_plus_12_material_directions_4f20805d.json",
+        "--plan-sha256",
+        "9ca4c4b5c51459b587fcd733d4a4c67686dcc5baa33f7f5f61da9341f07520ec",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}/rules.json"
+        "{out}",
+        "--kernel-cache-mib",
+        "7500",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H040_softfree_return275_actual635_budget_4f20805d.json",
+        "--resume-sha256",
+        "deb89ac33f7edd8cadf039cf016c202620615788d6a63ab40256778004b1e76c"
       ]
     }
   ]

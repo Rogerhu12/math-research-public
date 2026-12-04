@@ -21570,6 +21570,33 @@
       "provenance_file": "results/source_receipts/public_batch_148_inputs_4f20805d.json",
       "provenance_sha256": "c67748c41dae1c0d771734435ef7021e7e78f0d660216c58dba466562afc8ac3",
       "provenance_bytes": 3576
+    },
+    "public_batch_149_verified_source_inputs": {
+      "provenance_file": "results/source_receipts/public_batch_149_small_text_fallback_inputs_4f20805d.json",
+      "provenance_bytes": 1972,
+      "provenance_sha256": "1e5e5f9a10ce67f854f305884bd7e462bb5aa1d561dfc47cc90510ab21191c1f",
+      "request_sha256": "c9642dad5ca71859e7a900a9b96c999a29a90d243dacdc9b53ce22c895597dbe",
+      "publication_commit": "5d40dfef8d69bcdf3801e8e2c60dd0e33b3bc20c",
+      "run_id": 47432932029,
+      "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery"
+    },
+    "public_batch_150_verified_source_inputs": {
+      "provenance_file": "results/source_receipts/public_batch_150_small_text_fallback_inputs_4f20805d.json",
+      "provenance_bytes": 1754,
+      "provenance_sha256": "557ed68f4f78b1ab1ae4e1e737ceaaf5a39342dcd47478405f519c95d0b0a608",
+      "request_sha256": "4179a7c8f86805a4cd1b7afba9e53ad7881bd01fe44bf2f495dc568ccd8ad5c9",
+      "publication_commit": "bca1a15690548168808b782f33c720a84a9444b1",
+      "run_id": 47435091859,
+      "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery"
+    },
+    "public_batch_151_verified_source_inputs": {
+      "provenance_file": "results/source_receipts/public_batch_151_actual_held_restart_inputs_4f20805d.json",
+      "provenance_bytes": 2079,
+      "provenance_sha256": "d4d10ecc71de3afdb1fccfa05cdd525102ec935aa90cfa39fdc043eb412344ad",
+      "request_sha256": "7d0be91663e3d4319448559130e3eff154f5feff4cc249c25c1a01b71b1eb489",
+      "publication_commit": null,
+      "run_id": null,
+      "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery"
     }
   }
 }

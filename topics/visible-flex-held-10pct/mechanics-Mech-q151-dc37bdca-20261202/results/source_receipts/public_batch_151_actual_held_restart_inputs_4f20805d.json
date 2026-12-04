@@ -1,0 +1,44 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 151,
+  "request_sha256": "7d0be91663e3d4319448559130e3eff154f5feff4cc249c25c1a01b71b1eb489",
+  "source_repository": "https://github.com/Rogerhu12/math-research-public",
+  "source_checkpoint": "adea0d4892819b2218177c7ce9acf2871e45b9c4",
+  "publication_mode": "Ordinary Git after recovery of the command executor; the earlier small-text API main-ref attempt was rejected by the GitHub rate limit and was independently confirmed absent from main.",
+  "large_source_manifest_update_pending": false,
+  "numerical_jobs": 2,
+  "files": [
+    {
+      "path": "parameters/contact_H040_softfree_return275_actual635_budget_4f20805d.json",
+      "bytes": 3540,
+      "sha256": "deb89ac33f7edd8cadf039cf016c202620615788d6a63ab40256778004b1e76c",
+      "blob": "e84804ebaadba34e002caa348790f89b81cb7d06"
+    },
+    {
+      "path": "scripts/contact_H040_two_real_phase_fields_receive_4f20805d.mjs",
+      "bytes": 5203,
+      "sha256": "4fcf83effbd7d5fb649522fd9b2058bf9fd08f260bfc22dd39d0d44ff8c0f52f",
+      "blob": "afc61c765b885b866a63ed209924c6ac9de1cbe1"
+    },
+    {
+      "path": "results/contact_H040_two_real_phase_fields_635_received_4f20805d.json",
+      "bytes": 25247,
+      "sha256": "b5fcdbc46219494e7723e886531239c25b54f2ba32563a946a9e34dbbe8986b3",
+      "blob": "13d6915ca95df62fbf7fd51a71690a47e3ddc0c6"
+    },
+    {
+      "path": "scripts/contact_H060_softfree_270_exact_original_pad_runtime_4f20805d.py",
+      "bytes": 10135,
+      "sha256": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+      "blob": "95cbf9a8653c9f26cb1524fc2444d56dbac9947c"
+    },
+    {
+      "path": "results/contact_H060_pad_runtime_150_import_received_4f20805d.json",
+      "bytes": 1215,
+      "sha256": "a83962581f8e197e5b79cec022f9dc9314183e5a74491a45ba6ed622a1ba7547",
+      "blob": "7ab5cbfbcbd9978e8753800a6439e34cdef8f128"
+    }
+  ],
+  "prepared_api_receipt_sha256": "1c1de35ccc1270b321ba29b4e2433edadddeb77bcd6d82940d00b11f04274f7b",
+  "unpublished_api_candidate": "b1295a165f2db987929600a394e1a45fad39ccee"
+}
