@@ -109,11 +109,15 @@ class Bump:
         return b*v+(i*2*self.tilt*self.B(x,i-1)/self.norm if i else 0.)
 
 class World:
-    def __init__(self,P,Q,B,negative,length,quad,edges=()):
-        self.P=P;self.Q=Q;self.B=B;self.edges=edges;self.sign=-1 if negative else 1;self.target=length;self.quad=quad;self.cache={}
+    def __init__(self,P,Q,B,negative,length,quad,edges=(),end_width=.22):
+        self.P=P;self.Q=Q;self.B=B;self.edges=edges;self.end_width=end_width;self.sign=-1 if negative else 1;self.target=length;self.quad=quad;self.cache={}
         nodes,weight=np.polynomial.legendre.leggauss(quad)
-        d=np.diff(B.knots)
-        self.xq=(B.knots[:-1,None]+d[:,None]*(nodes+1)/2).ravel();self.wq=(d[:,None]*weight/2).ravel()
+        br=np.unique(np.r_[B.knots,end_width,1-end_width]);d=np.diff(br)
+        self.xq=(br[:-1,None]+d[:,None]*(nodes+1)/2).ravel();self.wq=(d[:,None]*weight/2).ravel()
+    def base(self,x,i):
+        p=Poly([0,0,.5])*Poly([1,0,0,-10,15,-6])(Poly([0,1/self.end_width]));f=p.deriv(i)
+        left=np.where(x<self.end_width,f(x),0.);right=np.where(1-x<self.end_width,(-1)**i*f(1-x),0.)
+        return np.column_stack((basis(x,5,i),left,right))
     def data(self,phi):
         key=phi.tobytes()
         if key in self.cache:return self.cache[key]
@@ -121,8 +125,9 @@ class World:
         D=Y-Z;dd=us(D,D)
         if np.min(D[0])<=.15:raise ArithmeticError('Physical hard heights overlap')
         V=us(D,p);U=us(D,q);W=us(dd,k);T=us(dd,h)
-        co=np.stack((R,R+V/5,R+2*V/5+W/20,A-2*U/5+T/20,A-U/5,A))
-        f=np.einsum('qx,xjn->jqn',basis(self.xq,5,1),co)
+        cL=6*(A-R)-4*V-2*U;cR=-6*(A-R)+2*V+4*U
+        co=np.stack((R,R+V/5,R+2*V/5+cL/20,A-2*U/5+cR/20,A-U/5,A,W-cL,T-cR))
+        f=np.einsum('qx,xjn->jqn',self.base(self.xq,1),co)
         b=self.sign*self.B(self.xq,1)
         def lengths(a):return self.wq@np.hypot(D[0],f[0]+b[:,None]*a)
         roots=np.zeros(len(phi));edge=np.zeros_like(Z)
@@ -154,7 +159,7 @@ class World:
         self.cache[key]=out;return out
     def evaluate(self,x,phi):
         phi=np.asarray(phi);x=np.asarray(x);v=self.data(phi);co=v['co'];a=v['amp']
-        B=[basis(x,5,j) for j in range(3)]
+        B=[self.base(x,j) for j in range(3)]
         T=[np.einsum('xi,ijn->jxn',b,co)+self.B(x,k)[None,:,None]*a[:,None,:] for k,b in enumerate(B)]
         R,Rx,Rxx=T;Z=v['Z'][:,None,:]+x[None,:,None]*v['D'][:,None,:];D=v['D'][:,None,:]
         nr=np.stack([np.cos(phi),np.sin(phi),np.zeros_like(phi)],axis=-1);nt=np.stack([-np.sin(phi),np.cos(phi),np.zeros_like(phi)],axis=-1)
