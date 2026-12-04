@@ -41,3 +41,8 @@
 [完整历史索引和更早归档链](results-index-archive-2026-12-04-through-the-two-moving-flat-marks.md)。当前全族缺口见 [GAPS](GAPS.md)，各活动输入的唯一正式运行见 [HANDOFF](HANDOFF.md)。
 
 - [R938：更宽真硬盘／短回弯的完整新母体](results/R938-wider-exact-polar-disks-and-a-shorter-fold-increase-the-complete-thick-seed-material-margin.md)：已证 $D<4.699$、reach≥.499、硬宏余>.0752；同一固定U又由真近/远路迫任旋转g误>.247，须真改连接区。
+
+## 完整材料图与空间层继续
+
+- [474361 原坐标重拟合丢掉较好 g，完整候选失败](notes/2026-12-04-47436147669-the-complete-original-material-chart-is-valid-but-loses-the-better-reference-metric.md)：四独立最大相对误差23.86–29.06，不再使用这个重拟初值。
+- [474404 保留较好 g 与材料图，三次精确重基后真空间继续](notes/2026-12-04-47440422676-composing-the-good-material-chart-preserves-the-reference-and-lowers-the-complete-world-error.md)：24新方向17取、工作误5.018→2.046；四比较仍2.19–3.35，压缩、法管和直径都未达标，完整源接47444833502真空间重基。
