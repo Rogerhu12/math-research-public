@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue only the measured source-quadrature residual failure of the actual H150 0.8-mm compliant/free outgoing-270 field. Reuse the saved G5x2048 full shell derivative and actual two spring travels; retain the existing 2997 shell directions, 36 local fields, moving finger pads, penalty and physical acceptance thresholds. Do not recompute the accepted 1024 equilibrium, its spectrum or natural reference.",
+  "purpose": "Recover the actual H080 soft-finger 2048-source coordinate map from its signed factors, assess the actual 90-degree M9 center in its registered material space, and draw the five D150 amplitude paths from their 125 measured states. Reuse existing equilibria, natural matrices and sampled energy data. Preserve all physical constraints and acceptance thresholds; the new frame replay and center are first assessed by these actual jobs.",
   "jobs": [
     {
-      "name": "contact-H080-soft-270-pressure36-actual-G5-1024-to-2048",
-      "script": "contact_H080_pressure36_actual_source_2048_4f20805d.py",
+      "name": "contact-H080-soft-270-2048-from-signed-factor-replay",
+      "script": "contact_H080_pressure36_source2048_frame_replay_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_pressure36_same_field_1024_2048_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_270_2048_signed_factor_recovery_4f20805d.json",
         "--plan-sha256",
-        "df8b7d6808e2eddd39236d168013154261a34b68d7f6b09e6623dcf4b89f4391",
+        "4061dc277406da6a59691bca3a9cd4afad8ff7b0dfda30524f11ff4742ef6822",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -23,9 +23,45 @@
         "--minutes",
         "270"
       ]
+    },
+    {
+      "name": "fold-a90-original64-actual-M9-center-in-registered-material-space",
+      "script": "fold_center_64ring_material_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_center_64ring_M9_registered_material_4f20805d.json",
+        "--request-sha",
+        "97deaef81502e6efb9da1dba47fa3415cd0b77b6568f42278f4efa84cde22d4c",
+        "--minutes",
+        "273"
+      ]
+    },
+    {
+      "name": "D150-draw-five-measured-125-amplitude-control-energies",
+      "script": "plot_D150_measured_zero_connected_curves_4f20805d.py",
+      "args": [
+        "--table",
+        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv",
+        "--summary",
+        "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.json",
+        "--summary-sha",
+        "2b38d902d95b222a26e8372fe23aa36aeea4a1ca67963468dc7fff5cc5cedbcd",
+        "--out",
+        "{out}"
+      ]
     }
   ],
   "source_parameters": [
-    "parameters/contact_H080_soft_pressure36_same_field_1024_2048_4f20805d.json"
+    "parameters/contact_H080_soft_270_2048_signed_factor_recovery_4f20805d.json",
+    "parameters/fold_center_64ring_M9_registered_material_4f20805d.json",
+    "parameters/fold_center_64ring_M9_registered_material_job_4f20805d.json",
+    "parameters/D150_actual_125_fixed_amplitude_energy_4f20805d.json",
+    "parameters/D150_zero_connected_125_control_figure_job_4f20805d.json"
   ]
 }

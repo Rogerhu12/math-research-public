@@ -1,0 +1,32 @@
+{
+  "geometry": "D150",
+  "h_mm": 0.6,
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "positive_csv": {
+    "path": "results/D150_original48_120_positive_fixed_amplitudes_4f20805d.csv",
+    "bytes": 61269,
+    "sha256": "e0c13aca19674a87d66bb5e06664ae4450c1f51969e282c9fa24e4e67b9de235"
+  },
+  "positive_summary": {
+    "path": "results/D150_original48_120_positive_fixed_amplitudes_4f20805d.json",
+    "bytes": 6098,
+    "sha256": "27ce31a98e9c06acf3a3a1256c814977a89ad8e7a2ce7229127489b973a2e497"
+  },
+  "terminal_receipt": {
+    "path": "results/D150_h060_actual_zero_connections_received_4f20805d.json",
+    "bytes": 19904,
+    "sha256": "bc1cee3747193fabc79f61ab9ff0fd6d833c532b1811c8dcb3a8a529d7c96cba"
+  },
+  "original_svg_renderer": {
+    "path": "scripts/plot_D150_original48_fixed_amplitudes_svg_4f20805d.mjs",
+    "bytes": 4678,
+    "sha256": "ab6fd939d4b5d1680277f2e66fca56eda37a20cdd40858675eed41ac58fef87d"
+  },
+  "output_stem": "D150_h060_L2_125_own_zero_endpoints_4f20805d"
+}

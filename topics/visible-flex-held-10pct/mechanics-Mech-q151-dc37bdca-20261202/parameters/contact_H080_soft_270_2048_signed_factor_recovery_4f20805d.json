@@ -1,0 +1,99 @@
+{
+  "anchor": {
+    "run": "47304670579",
+    "case": "contact-H080-soft-270-pressure36-actual-G5-512-to-1024",
+    "source_sha": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+    "receipt_path": "results/runs/47304670579/extension-1-contact-H080-soft-270-pressure36-actual-G5-512-to-1024/run.json",
+    "receipt_sha256": "111d0758e0403850d76ffa6b76231cce4eb50952b4178db2def9320026bf5394",
+    "artifact_id": 15831412907,
+    "zip_bytes": 212370,
+    "zip_sha256": "b87f23c4db5c75a9b0fe7049fae9b637044fc6a3686ba70c5d643e283f9bc568",
+    "producer_plan": "parameters/contact_H080_soft_pressure36_same_field_512_1024_4f20805d.json",
+    "producer_plan_sha256": "2775d2222e7cffb6be481c86a93b1da53b363c18f5b7f0826d9137e525341c95",
+    "producer_sha256": "941abba6cd45a7cde275ca28f0a7fd61fd3e64c902e99839258dadc6c9a6c64a",
+    "producer_solver_step": "success",
+    "endpoint": "states/847f559da82843f6fcedaa8299d457174533e7ee74bd644a68156e3c4b594be9.npz",
+    "endpoint_sha256": "847f559da82843f6fcedaa8299d457174533e7ee74bd644a68156e3c4b594be9",
+    "x_sha256": "c272b36fe839290131dcb442c868210f7fed58cfe2c28a014b99a653a91c0216",
+    "d_sha256": "47f47168092d8c9f1afe4f2e38b22ebfea474cd93f9258d8bbe2c550aca0a015",
+    "source_inf": 0.000006547255724242973,
+    "readback_inf": 0.00027649888676337743,
+    "readback_raw_sha256": "5053e29107a2c974318bf54a4419061d13cc4e254b6352a5ab0ed900068f5212",
+    "control_reg": {
+      "h_mm": 0.8,
+      "index": 54,
+      "theta_deg": 270,
+      "direction": "increasing"
+    },
+    "effective_classification": "resolved_positive_at_measured_two_spring_same_field_probes",
+    "members": {
+      "angular_summary.json": "2575c1950e2bcd07aef9ed0e3057b9fd2f7e03b9fafeee650e0a8244808bc20b",
+      "progress.json": "d758662f70135cd1ad4df8169421beff849a3744411cc94546d49e4d226dfe00",
+      "initial1024.json": "8ee13f0598825542dddf932a959da8c83b5e4017c538833380482187bb6f1133",
+      "indentation1024.json": "2112ed0bd9b8af5eea63b7c7b8310dbe88894afd27003fdb324aea968aeadff4",
+      "spectrum1024.json": "9e2530b242d367dddd0264722db8998f00bc5daa19e73cd0d17b1c76c2c9c26d"
+    }
+  },
+  "implementation": {
+    "contact_H080_pressure36_measured_terminal_4f20805d.py": "d735c6e6dd52bbb737558902ff0d57d4a8f66299eb3c0fcf3090996603b962c6",
+    "contact_H080_pressure36_actual_source_1024_4f20805d.py": "941abba6cd45a7cde275ca28f0a7fd61fd3e64c902e99839258dadc6c9a6c64a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_two_spring_activity_probes_4f20805d.py": "011f8572da5b43dd4a2415af48ed49cbde2e98e143ae04e2b8827150183efd49",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_held_peak_material_locations_4f20805d.py": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+    "contact_held_actual_fine_direction_4f20805d.py": "e91f3447e2e43d5ebc675efb3196e6690af8761353bc823e4b67e6961228ba8e",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_F15_ritz_source_correct_4f20805d.py": "9a90f58efca6a252d7a2dca1b9b44407252e817d352d6df274bad6f9d91b1cfa",
+    "contact_H080_pressure36_actual_source_2048_4f20805d.py": "c06f583a295f0dadbad955481b6ae49c1f58f3ecb0f40f1a1d4a65a5118f3fc2",
+    "contact_H080_pressure36_measured_1024_4f20805d.py": "1eb4444dee0f23e49fc1812692a75ae94673eb35e3ef84c34c8b54fae8c07a8d",
+    "contact_H080_pressure36_signed_factor_coordinates_4f20805d.py": "190c499eff3164f44888d158c3d6a885975a1ac3783728dd92e7277811602b5f",
+    "contact_H080_pressure36_source2048_frame_replay_4f20805d.py": "399873b6051c0f6b7eaa4b45535a853ae556a09a35d7f2c798f22cf870afa3f4"
+  },
+  "source": "g5t2048",
+  "independent_readback": [
+    "g3t2048",
+    "g5t4096"
+  ],
+  "physical": {
+    "h_mm": 0.8,
+    "held": "mean upper-patch pose and free lower pole",
+    "finger": "two independent sliding normal-contact springs",
+    "stiffness_N_mm": 1,
+    "K": 24,
+    "M": 20,
+    "phase_carrier": "F15",
+    "extra_localized_displacements": 36,
+    "allowed_shell_directions": 2997,
+    "independent_finger_travels": 2,
+    "contact_quadrature": [
+      96,
+      3072
+    ],
+    "penalty_N_mm3": 128,
+    "matched_face_grid": [
+      48,
+      512
+    ]
+  },
+  "previous_rule": "g5t1024",
+  "future_requested_equilibria": 1,
+  "scope": "Correct only the source-quadrature failure at the signed 0.8-mm, compliant/free i54 outgoing 270-degree field. Preserve the 2997 shell plus two independent spring directions, recovered natural material reference, 96 x 3072 moving pad and penalty. The first G5x2048 shell energy and all 3003 shape derivatives are read from the actual G5x1024 parent archive.",
+  "previous_attempt": {
+    "run": "47321343499",
+    "case": "contact-H080-soft-270-pressure36-actual-G5-1024-to-2048",
+    "source_sha": "d050e59a538206c8bccbf72cdce67b5567739316",
+    "receipt_path": "results/runs/47321343499/extension-1-contact-H080-soft-270-pressure36-actual-G5-1024-to-2048/run.json",
+    "receipt_sha256": "21d7bcb90c33aea96f27192ec4ee912679d0364f481faf15e62de54caead7db6",
+    "producer_sha256": "c06f583a295f0dadbad955481b6ae49c1f58f3ecb0f40f1a1d4a65a5118f3fc2",
+    "artifact_id": 15834215893,
+    "zip_bytes": 3659,
+    "zip_sha256": "4a20518b2d82cd089adb911b0094c57a810f71f8f253fdfb554286f9eeffc947",
+    "failure_sha256": "5b4f2aa3b0ad64a64f2b6fbb4ffc0f631d98281b3fcf47295d4d83f1bfbd5877",
+    "summary_sha256": "5e27d4680fea3a63134210f3869386f6b6bb02042dfd7d5079ddea525b3c9669"
+  },
+  "frame_transport": {
+    "definition": "W=[W0,-W0@coupling;0,local_W]; all three arrays are archived with raw SHA-256 hashes. Only the mixed product was rounded anew on the failed runner.",
+    "scope": "Try the original full-matrix bits first; otherwise compare the same signed factor map, physical rows, two signed state gradients and actual natural metric effect. Keep the two assembled hashes and persist the materialized mixed block."
+  }
+}
