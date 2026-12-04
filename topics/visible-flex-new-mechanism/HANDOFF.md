@@ -54,7 +54,7 @@ art **15825928399/39748927/3bbd0505e8f3011b1e7eb4c41c638f24657e948d94d6f6d4981bc
 [473061物理/双材联合](notes/2026-12-04-47306190555-the-wide-shell-and-both-material-coordinates-after-a-joint-metric-fit.md)主df71cc72/a8989549，根全文/官日志已读：352形+110标共同Schur，5新方向、13双网幅+2单块诊断，另2幅先被全域标guard拒。收.23,1,.55,1,.23；独立注册g **.311495195**、六网κ最大 **4.5688424**、双球.00683761/.00607978；R≤1.529923081、正图完整嵌入，开真极领全控0差。
 面积 **[7.58796438,7.61761215]**，目标[7.73116100,7.73880980]，1ppm仍亏>.1135411；此固定像所有重标均不够，必须改实体。
 新整控 **d3d5a71b7389384626c51d022f3794b64f938ca95430270c12e64916b8d3b3e7**/3207050B；art15826348440/16371404/f5d5dd06cb15，summary33247/4af5d919dec2，外454008085790含453261052482ns。
-cap已接逐角3变量严格凸闭口：Y_t=v(T+wc)/|T+wc|，在相同拉回g上规定真实径速，保两端开放硬领和真接收盘统一平移；[有限正Hessian/六jet定理](results/R938-one-convex-endpoint-equation-per-angle-prescribes-the-physical-speed-of-every-meridian.md)主7223d420/21d2e84e根全文/全局互审。正在生成真正新Y与实际曲率、两标度量、全图和点对，非纯坐标变化。
+cap已接逐角3变量严格凸闭口：Y_t=v(T+wc)/|T+wc|，在相同拉回g上规定真实径速，保两端开放硬领和真接收盘统一平移；[有限正Hessian/六jet定理](results/R938-one-convex-endpoint-equation-per-angle-prescribes-the-physical-speeds-of-all-wide-meridians.md)主7223d420/21d2e84e根全文/全局互审。正在生成真正新Y与实际曲率、两标度量、全图和点对，非纯坐标变化。
 
 ## 全局未付
 
