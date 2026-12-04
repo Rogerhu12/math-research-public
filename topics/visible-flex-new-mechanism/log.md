@@ -183,3 +183,7 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ### 2026-12-04 16:19 UTC：固定光滑support的实际height材料图
 
 根登记专用 `.github/workflows/visible-r938-true-height-material-world-20261204.yml`。恢复473684首固定body和473699零距真inverse maps；新kernel efe4949d、入口f295ce51，从真实end anchors以物理height解全局两jet，保原材料开领，保存两新全图/逐径行及显式u周期作用的同一角均g诊断。新cfg `computations/true-height-material-world-20261204.json`。不重两已成物理领、旧FD、旧失败钟；所有科学仅该公开Actions，逐块checkpoint/总finally工件。
+
+### 2026-12-04 16:33 UTC：只续473743未完height根
+
+登记 `.github/workflows/visible-r938-extended-height-recovery-20261204.yml`。kernel163f0e70、entry9a0fe715、cfg `computations/extended-height-recovery-20261204.json`。恢复473743全部31成行、3个新anchor角集、已付校准和左cut；仅未成右cut/其后行改用longdouble居中熵求根，原固定全中心支持不变，截尾Gibbs质量显式报告。全部科学仅公开Actions，逐行checkpoint/总finally，不重已成行/原物理领/FD。
