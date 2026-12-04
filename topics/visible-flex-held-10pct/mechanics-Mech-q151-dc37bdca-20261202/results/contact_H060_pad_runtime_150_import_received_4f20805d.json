@@ -1,0 +1,20 @@
+{
+  "run": "47435091859",
+  "source": "bca1a15690548168808b782f33c720a84a9444b1",
+  "case": "contact-H060-soft-free270-original-pad-weights-current-Newton",
+  "manifest_sha256": "c9d272081e5026ad1dec73e829a2868d2f959be584c6227b0ca6aea6e1b54415",
+  "original_script_sha256": "7af220d3cdcc07031212d509faa1db418f72fb5ec7f168017c8f43719aadfd6d",
+  "original_registration_sha256": "415ebeae18def2dd27a5b0b4c7631835cc7becfe980b9d8fdf19779617440c94",
+  "artifact_id": 15895498128,
+  "zip_bytes": 2088,
+  "zip_sha256": "59545a7cd3e99ab1d23c4b6120b91d8f6afc4c81f624463ee06ea9880a876b65",
+  "failure_member": {
+    "bytes": 1083,
+    "sha256": "a014881f847ab523f7f4dab848002a21637de1f32f7d6e561634669e3838f65b"
+  },
+  "reason": "ModuleNotFoundError from an optional threadpoolctl diagnostic import before the first reference band was constructed.",
+  "successful_pad_probes": 0,
+  "new_g5_traversals": 0,
+  "new_accepted_steps": 0,
+  "change": "The diagnostic now uses only the NumPy module already imported; unavailable or unsupported CPU metadata is null. The identical existing registration, live material weight construction, full 38 original SHA checks, centers, saved x/d and all physical solver gates are retained."
+}
