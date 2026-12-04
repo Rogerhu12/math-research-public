@@ -534,3 +534,9 @@ H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步�
 第63批源 `6e165cdd5720471b398997ffb0ade701a94f8b60` 已由PR70合至 `41dc56d341bd22ac10278a14e019f577acb7f7d0`，Actions #69 [run 47238973475](https://github.com/Rogerhu12/math-research-public/actions/runs/47238973475) 已启动。本轮执行服务返回502。UTC 01:23经API核对两仓main的README，公、私两份仍分别为 `b9484a599d60e395cafa7258690df32bca330fc2`、`f91824ac60d4bc6180e9920d249caacfde83f714`，只计远端文件身份核对。
 
 #62 [真实几何回件](notes/canonical_F5_geometry_received_4f20805d.md) 在16组实际材料节点通过，天然矩阵与驻定两个结果待算。唯一新作业直接恢复原几何工件，计算0.6 mm真实首点。后续历史入口已备，待首点实收。原手持与定幅作业继续沿各自真实来源运行。[冻结请求](parameters/extension_jobs_4f20805d_batch64.json)，845 B，SHA256 `660b2b36e48789b581e6adf6cf325850bc892eef64165e7fd620f587e773138a`。
+
+### 2026-12-04 09:42（Asia/Taipei） 第65批，实测受控谱与相邻罚参数、经向空间比较
+
+第64批源 `75686cc730f001ac23a671a5f14904c22b1c4734` 已由PR71普通合并为 `197d278dcca6cb881fa7dbeed88de81078e5f0dc`，Actions #70 [run 47244827216](https://github.com/Rogerhu12/math-research-public/actions/runs/47244827216)。该次首点作业在核对恢复的物理列时退出，天然矩阵和新驻点均未产生；#62已接收的16组几何实测保留。[实际失败记录](results/runs/47244827216/extension-1-H060-qualified-canonical-F5-first5-natural-and-equilibrium/output/incomplete.json)。UTC 01:39两仓根README的Git对象仍为公 `b9484a599d60e395cafa7258690df32bca330fc2`、私 `f91824ac60d4bc6180e9920d249caacfde83f714`，这里仅记元数据核对。
+
+新收0.6 mm去30°的两级罚参数和0.8 mm返310°的K20源场，以及H150/.6原F15三个代表态在M11/M13的六套真实完整受控截面。90°、0.005 mm、K81的相对规定族弯垒为83.50619%，同厚K65→81垒差1.79342%。本批排返310° K24、两个真实M7中心的G3断点接续，以及#70首点的物理列身份逐项读回诊断。第4项输出坐标、原生列和三角变换行的散列，不组天然矩阵。四项任务的结果另行接收。[冻结作业清单](parameters/extension_jobs_4f20805d_batch65.json) 。

@@ -1,0 +1,25 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Identify the exact replay mismatch before any new physical evaluation.",
+  "source_parameters": [
+    "parameters/amplitude_canonical_F5_replay_diagnostic_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "H060-canonical-F5-exact-source-replay-diagnostic",
+      "script": "amplitude_canonical_F5_replay_diagnostic_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_canonical_F5_replay_diagnostic_4f20805d.json",
+        "--plan-sha",
+        "adc27e6d701708fd3e75fe87badcc85a4631fca4093782fa90dfede089870301"
+      ]
+    }
+  ]
+}

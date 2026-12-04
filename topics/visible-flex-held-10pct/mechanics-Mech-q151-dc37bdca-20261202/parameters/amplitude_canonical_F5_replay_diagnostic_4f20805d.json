@@ -1,0 +1,33 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "diagnostic_only": true,
+  "physical_solve": false,
+  "first_point_plan": "parameters/amplitude_H060_qualified_canonical_F5_first_point_4f20805d.json",
+  "first_point_plan_sha256": "4c6fb61a1b050824c6e75adff3dc017995b8891562938a2469493565ac550651",
+  "operators": {
+    "amplitude_L2_true_phase_carrier_4f20805d.py": "deb36f34cdd641413a590db43f54421a4a178e1d4c7e55ef177989a1bda06308",
+    "amplitude_actual_F5_first_phase_points_4f20805d.py": "589c337325aa92344e703f684a22ca23af8feec315f33651344c783ed449a3d6",
+    "single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+    "amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_canonical_material_F15_4f20805d.py": "d40f2a5ad17132cb3d3bbafc1633543121ae74e147b3da4b38e52e0bac33e85d",
+    "amplitude_L2_fixed_material_F5_grid_4f20805d.py": "f3e15f0fab32989b51341471cd6945cfa6ef1dba72ee1f75385be765f97c0b9d",
+    "contact_local_polar_field_comparison_4f20805d.py": "7aa3263f22ae99163baa48fe874986faa39cb9e596869847743181a50e6eadd9",
+    "contact_material_marker_disk_4f20805d.py": "01aadd491cb6da29455b5f5d0ab9af0d8b1c4d0785691647bbec8bd2371ae5d6",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "amplitude_actual_canonical_F5_geometry_4f20805d.py": "1850415bb84364c5b22cea342ca45e916e6d0f346b6dc1bfb2cc3db40d89c5ad",
+    "amplitude_canonical_natural_border_4f20805d.py": "1a21e4c7738cf90b0140f3f05dbfd98e54b1572df845d0aca423368b37f611b6",
+    "amplitude_actual_canonical_F5_first_point_4f20805d.py": "7de7d819e718bec1fbbc406f5b068e8009ed8ec9dc97c4ee1c3fbe39eb0f5163"
+  },
+  "actual_failed_attempt": {
+    "run_id": 47244827216,
+    "job_id": 144745384322,
+    "manifest": "results/runs/47244827216/extension-1-H060-qualified-canonical-F5-first5-natural-and-equilibrium/run.json",
+    "manifest_sha256": "beabea204b8f8446fb7cd57437a1cc2d0c4a26573f4c62de0a013586934e9970",
+    "incomplete": "results/runs/47244827216/extension-1-H060-qualified-canonical-F5-first5-natural-and-equilibrium/output/incomplete.json",
+    "incomplete_sha256": "ab8718eda26548f3bd5aac52ed492acb91b3093dedc51104a93782321124c06d"
+  }
+}
