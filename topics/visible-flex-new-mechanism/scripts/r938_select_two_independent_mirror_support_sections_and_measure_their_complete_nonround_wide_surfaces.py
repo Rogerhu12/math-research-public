@@ -9,6 +9,7 @@ import r938_build_the_full_wide_rolling_world_from_a_true_round_cap_with_a_posit
 import r938_replace_a_true_round_polar_donor_by_an_explicit_nonround_isometric_spindle_on_the_same_complete_wide_assembly as perturb
 import r938_lengthen_each_registered_wide_mirror_by_support_centers_in_its_own_spatial_plane as bank
 import r938_match_both_wide_mirror_lengths_using_the_actual_open_donor_graphs_and_each_running_spatial_support as arcfit
+import r938_add_oblique_wide_support_sections_and_choose_their_weight_against_five_registered_distance_offsets as fan
 pose=shape.port
 geom=paid.geom
 P=paid.proof
@@ -123,6 +124,20 @@ def main():
                         upgap.append(aa(S)-aa(rr)-upper(vc,alpha)-P.old.ar(allow))
                     rec['new_centers_upper_cap_margin']=str(min(P.old.outward(m,-1) for m in upgap))
                 raw=bank.Joined(raw,row,weights,o)
+                ob=fan.oblique(sv,row,o)
+                if len(ob):
+                    raw_d=fan.select_paths(raw,row,ob,morph,hard,L,o);rec['five_offset_spatial_search']=raw_d;dw=raw_d['selected']['weight']
+                    rec['oblique_controls']=field('wide-oblique-center-section-'+str(idx)+'.npz',points=ob,weight=dw)
+                    if dw:
+                        dd=2+int(np.ceil(np.log2(max(1,len(ob)))))
+                        allow=Q.from_float(o['mirror_outer_width'])+Q(35,256)*dd*Q.from_float(o['mirror_bank_width'])
+                        rec['oblique_source_planes']=P.certify(left,ob,Q.from_float(rr),allow,o['whole_plane_cells'])
+                        upper_gaps=[]
+                        for center in ob:
+                            vc=P.vec(center);vc[2]-=aa(H)-aa(S)
+                            upper_gaps.append(aa(S)-aa(rr)-upper(vc,alpha)-P.old.ar(allow))
+                        rec['oblique_receiving_rim_margin']=str(min(P.old.outward(m,-1) for m in upper_gaps))
+                        raw=fan.Whole(raw,ob,dw,o)
                 independent=arcfit.Integrals(raw,hard,L,morph,o,o['arc_independent_order'])
                 rec['direct_independent_mirror_lengths']=[float(d0['caps']+d0['weight']@np.linalg.norm(morph.map(d0['f'])[1],axis=1)) for d0 in independent.data]
                 rec['direct_mirror_chart_join_errors']=[d0['joinerr'] for d0 in independent.data];save()
