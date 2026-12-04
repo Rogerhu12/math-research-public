@@ -42,7 +42,7 @@ def area_rows(g,x,u,metric,reg,options):
     ii=np.unique(np.linspace(0,ns-1,min(ns,options['project_radii']),dtype=int))
     jj=np.unique(np.linspace(0,nu-1,min(nu,options['project_angles']),dtype=int))
     ind=(ii[:,None]*nu+jj).ravel();X=full[:,ind];t=x[ind//nu]
-    A,Q,at,qt=metric.read(t);K=g['targetK'][ind];N=g['N'][ind]
+    A,Q,at,qt=metric.read(t);K=g['K0'][ind];N=g['N'][ind]
     tang,acc=pull(X,A,Q,at,qt)
     U,_,V=np.linalg.svd(tang,full_matrices=False);orth=U@V
     # Pick one measured orientation on each sampled connected positive
