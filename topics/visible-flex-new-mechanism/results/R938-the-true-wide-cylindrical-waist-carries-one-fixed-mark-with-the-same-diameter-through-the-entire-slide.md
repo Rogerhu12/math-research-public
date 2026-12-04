@@ -72,3 +72,29 @@ $$
 [Central-moment Hausdorff inequality](R938-one-smooth-moving-bump-and-a-uniform-reach-buffer-transfer-a-static-carrier-to-all-refinements.md)
 
 The bump can be defined by any fixed smooth compactly supported profile and its actual volume reported with the chosen height. The bound distinguishes the full physical images under translations and reflections. Increasing the image displacement while retaining the full tube requires checking the admissible mark size on the realized surface. The currently tested Cartesian annuli retain substantial off-axis metric and rolling-ball defects. The transfer above applies after the required true static carrier or fixed-metric refinement has been furnished.
+
+## A protected horizontal slab allows equality in the global reach requirement
+
+Suppose instead that each static carrier only satisfies $\operatorname{reach}X_j(M)\ge r_j=D_j/10$. Assume that the intersection with a fixed open slab $|z|<z_0$, where $0.004<z_0\le0.01$, is exactly the corresponding true waist cylinder. The surface away from the waist can meet its radius-$r_j$ rolling balls, and can have a focal point at distance $r_j$. The following argument gives a common, strictly positive mark size under these hypotheses. The scalar slab condition must be verified on the entire returned shape whenever this version is used.
+
+The unchanged high arc gives $0.18<r_j\le R=0.31$, $D_j\le3.1$. Use the same $V',c_0$ and profile. For an affected pair with original chord shorter than $c_0$, the preceding cylinder Taylor bound is already strictly stronger than $1/r_j$. For the other pairs it suffices to enclose their parameters in a compact set. In coordinates centered on the waist take $x$ in the compact swept support, $r\in[0.18,0.31]$, $|y-x|\in[c_0,3.1]$, and a unit vector $n_y$. Impose the closure of the slab constraint: either $y$ is on the fixed waist $|z|\le0.01$, or $|y_z|\ge z_0$. For every point $w$ in the fixed cylinder $|z|\le0.009$ with horizontal radial unit normal $N_w$ to the plane convex curve, impose the four old-ball inequalities
+$$
+ |y-w\pm rN_w|\ge r,\qquad |y-w\pm r n_y|\ge r .
+$$
+Here “radial” means normal to the planar waist at the given label, not direction from the world's origin. On the selected circular arc it is $e_r$ up to sign. These are closed constraints in fixed finite-dimensional variables, and every relevant original pair belongs to the set, regardless of its order as source and target.
+
+None of the four squared ball gaps can vanish at $w=x$. For a ball centered at $x\pm rN_x$ containing $y$ on its boundary, vary the center smoothly with the two coordinates of $x$. The squared distance has a minimum there. The two derivatives of the center span the tangent plane of the cylinder: they are $e_z$ and $(1\pm rb)$ times the unit circle tangent, with the sign chosen for the normal. It follows that $y_z=x_z$ and $y=x\pm2rN_x$, since the zero chord is excluded. Conversely, a ball centered at $y\pm r n_y$ touching $x$ has its center at $x\pm rN_x$: vary $x$ on the actual waist to get the tangency. Then $y$ touches a ball centered at $x\pm rN_x$ and the same conclusion follows.
+
+The slab puts such a $y$ on the known planar section at height $x_z$. At that height the ball centered at $x\pm rN_x$ is tangent to the true curve at $y$ as well. To see this without assuming any surface smoothness in a limit, its center in the reverse case is also $y\pm rn_y$; in the forward case use the actual fixed waist's own ball inequality against every waist label. The latter inequality holds throughout the range $r\le R$ directly: the planar oval has radius of curvature $\rho\ge R$ everywhere, so it is the parallel curve of a convex body at radius $R$. Equivalently, subtract $R$ from its support function; its second derivative plus itself is $\rho-R\ge0$, hence this is the support function of a convex body. Extruding the curve preserves both ball inequalities. Thus the two points on the section are the opposite supporting points with support normal $N_x$. Their projected separation is
+$$
+ \int_0^\pi \rho(\theta+s)\sin s\,ds>2R .
+$$
+The inequality is strict since $x$ lies in the interior of the low-curvature arc, where $\rho=1/b>R$. This contradicts $|y-x|=2r\le2R$.
+
+Let $m>0$ be the minimum of the four squared gaps at $w=x$ over this compact set. If the set is empty the far tests are vacuous. For any nonempty set, all its ingredients are the fixed waist, the width $z_0$, and the known constants. No global curvature derivatives of the unknown family enter. For a fully finite lower certification one can take increasingly dense finite subsets of the $w$ constraints and use rigorous interval subdivision of the compact variables. A positive lower bound follows eventually from compactness, continuity and the strict limit result. No such numerical certificate or slab check is claimed for a particular current Cartesian output.
+
+Use the earlier mark-size formula with its last, $\eta$-dependent entry replaced by
+$$
+ \frac{m}{2(3.41)(2+1.55 M_1)} .
+$$
+The old center-to-target distance is at most $3.41$. Its vector changes by at most $(2+1.55M_1)\mu$ using the uniform normal estimate and $r\le0.31$. The loss of squared distance is bounded by twice their product. The factor $1/2$ outside the minimum leaves strict room. Far affected pairs therefore keep both true normal balls of radius $r_j$. The previous bounds preserve immersion and injectivity and pay all near pairs. Unaffected pairs retain the original radius, including equality. The common marked family has the *same exact diameter* at every time, reach at least $0.1D_j$, and the previous two quantitative amplitude conclusions. This variant replaces the extra global reach margin by an independently checkable property of a thin physical slab.
