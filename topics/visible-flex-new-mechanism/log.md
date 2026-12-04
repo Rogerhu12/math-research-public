@@ -73,3 +73,5 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 - 2026-12-04 真新输入根workflow `.github/workflows/visible-r938-new-ruled-rim-and-two-core-support-20261204.yml`：核51b15b4d/配置8b5f5e05，仅读473159真flat有限口a48c95ea，保原小芯口并生成c=.15,h=.99新芯；所有有向支撑面、精确镜轴同经线对、依H和要求r≥H/5的条件均存实际X/N。0旧肩发展/径LP/框拟合/实体步；一般内缩支撑失败不冒充普遍normal球门。
 
 2026-12-04 11:02 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增根外工作流 .github/workflows/visible-r938-new-scaled-core-support-selection-20261204.yml。仅恢复473204原θ完整短肩，以圆芯连续支持公式选真正新S/α，再验证两实际非圆完整芯；不重任何旧PDE、硬点对扫、Gauss拟合或空间步。源944cf25f，配置见computations/new-true-core-radius-and-cut-from-native-rim-supports-20261204.json。
+
+2026-12-04 11:14 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-hard-rim-angular-killing-flux-20261204.yml。按新Herglotz整体必要式，只从已付原θ单一完整平领读两个新角密度的Ω与三个有限相位Cayley通量；0旧PDE、帽支持、径钟或Gauss拟合。入口95666a90，配置computations/hard-rim-angular-killing-flux-20261204.json。
