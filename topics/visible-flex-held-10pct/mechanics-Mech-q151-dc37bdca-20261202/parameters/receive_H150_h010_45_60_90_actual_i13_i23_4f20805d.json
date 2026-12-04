@@ -1,0 +1,29 @@
+{
+  "case_label": "H150_h010",
+  "degrees": [
+    45,
+    60,
+    90
+  ],
+  "first": 13,
+  "last": 23,
+  "run_id": 47238973475,
+  "job_id": 144726324086,
+  "producer": "41dc56d341bd22ac10278a14e019f577acb7f7d0",
+  "artifact_id": 15803522160,
+  "archive_sha256": "ce7f0bb8ebc2bd2fd96d5f739d221d18336ce662c0d32492925afcec43bb743d",
+  "manifest_git_blob_sha1": "c2a537d6e1efb178f8b911d9812e4da52c82a383",
+  "summary": {
+    "path": "results/runs/47238973475/extension-1-H150-h010-three-actual-positive-i13-to23/output/path_summary.json",
+    "bytes": 26178,
+    "sha256": "96c1f4aecb0958878bffd6e1fbfe7280c33540d7c338298e196c4d33b2e35ba3"
+  },
+  "earlier_distinct_degrees": {
+    "degrees": [
+      0,
+      30
+    ],
+    "count": 22,
+    "actual_received": "results/measured_90_M7_center_H010_paths_D_peaks_4f20805d.json"
+  }
+}
