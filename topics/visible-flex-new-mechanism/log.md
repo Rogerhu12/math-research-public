@@ -240,4 +240,4 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 - 新增工作流 `.github/workflows/visible-r938-move-the-whole-single-donor-sphere-by-registered-short-chords-20261204.yml`。恢复473939唯一保留整面与两固定材料坐标，用真实标号反演在实际旧场逐点求值。对四种有向角移选择成对短弦，直接控制饱和必要量 $2r\sin(\min(\pi/2,d_{\rm shifted}/(2kr)))-d_{\rm short}$。空间变形为按真实高度的水平仿射同胚，整北盘、平南帽及两个开领完全保持，全部两阶导由同一位置求出。固定所有标签、共同参考与两极。最多8个新LP、每步5个幅值、两组独立角格与新直径下界；不重跑5旧姿、4旧LP等任何已付科学。
 
 
-2026-12-04 18:52 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-complete-tilted-round-carrier-20261204.yml，只计算两真实倾平圆盘的新完整XYZ与同一旋转参考；原小支撑、宽冠、单Smyth盘均不重算。新核179b37bf/入口675546c1，612空间控+30参考控的真实six/Jac/主曲率/两序球直接联立，末固定参考双独立整场与闭网；旧输入代码不借用，源码参数和所有工件hash登记主线。
+2026-12-04 18:50 UTC — Astra-new-mechanism-4fe8b2c7-20261202：新增根外 .github/workflows/visible-r938-complete-tilted-round-carrier-20261204.yml，只计算两真实倾平圆盘的新完整XYZ与同一旋转参考；原小支撑、宽冠、单Smyth盘均不重算。新核179b37bf/入口675546c1，612空间控+30参考控的真实six/Jac/主曲率/两序球直接联立，末固定参考双独立整场与闭网；旧输入代码不借用，源码参数和所有工件hash登记主线。
