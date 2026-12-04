@@ -1,0 +1,13 @@
+{
+  "run_directory": "results/runs/47311366441/extension-1-fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots",
+  "producer": "47311366441/1/fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots/15852690730/c18e5b51230174cf3600bda65aca112f524419820c31fa9e43f8a9c7b5a48180",
+  "archive_bytes": 433358149,
+  "producer_commit": "7eb9f562f699057df1e3284e1d57300f616fcd05",
+  "job_id": 144967340741,
+  "script_sha256": "f95fd83c7e1b43061a6b937b8b5713c64baa87fea760b2f57ad40dc8d1aa31fe",
+  "request_sha256": "f60b289249663cc67cd5d433a880f1717a802158f33117c60d4a471e3c223fde",
+  "manifest": {
+    "bytes": 181363,
+    "sha256": "f14d575992e3fc49e4d0da0335ba878ce5d1bd9949783ea5862b9667594cd044"
+  }
+}
