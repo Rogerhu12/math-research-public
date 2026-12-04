@@ -1,0 +1,15 @@
+{
+  "csv_sha256": "e0c13aca19674a87d66bb5e06664ae4450c1f51969e282c9fa24e4e67b9de235",
+  "figure": "D150_120_positive_figure/D150_h060_L2_five_fixed_amplitude_energies.png",
+  "figure_receipt_sha256": "f9d31eefec6904d20e513370bcfab25c7e82ee3aaa8b2ef75ee517dd1739431b",
+  "joined_zero_endpoints_in_figure": 0,
+  "physical_solves": 0,
+  "plot_sha256": "eb9fa8ed3fab006487d704416fee3954533c273bfe66e0eb92262334dfd37d9b",
+  "png_bytes": 211091,
+  "png_sha256": "e02bee26d9f013cdab4d172e7ff533f338bd566541423d959fd44a1088f0a1fc",
+  "positive_controls": 120,
+  "returncode": 0,
+  "source_integrals": 0,
+  "status": "complete",
+  "summary_sha256": "27ce31a98e9c06acf3a3a1256c814977a89ad8e7a2ce7229127489b973a2e497"
+}
