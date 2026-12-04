@@ -1,7 +1,7 @@
 """Complete Cartesian forcing columns from both full rims, with actual rigid core poses and all clamped two-jets."""
 import math
 import numpy as np
-from scipy.interpolate import BPoly
+from scipy.interpolate import BPoly,CubicSpline
 from scipy.optimize import minimize_scalar
 from scipy.spatial.transform import Rotation
 from r938_change_the_complete_smaller_core_position_on_its_frozen_independent_radial_metric import FrozenLapseField
@@ -41,7 +41,7 @@ class FixedReciprocalClock(ReciprocalClock):
 class Conformal:
     def __init__(self,g,order):
         self.g=g;self.r0=np.sqrt(g.cut);self.knots=np.unique(np.r_[self.r0,g.knots,1.])
-        self.nodes,self.weights=np.polynomial.legendre.leggauss(order)
+        self.order=order;self.nodes,self.weights=np.polynomial.legendre.leggauss(order)
         self.T=float(self.coordinate(np.array([self.r0]))[0])
         r=[];w=[]
         for a,b in zip(self.knots[:-1],self.knots[1:]):
@@ -214,6 +214,20 @@ class GlobalForcingField:
         Y=C.coordinate(r);yr,yrr=C.derivatives(r)
         target_grid=fft_rows(source_target(X,self.g,r,cfg['shape_cap']),self.degree)
         Z=posed.base(C.r,u);target_quad=fft_rows(source_target(Z,self.g,C.r,cfg['shape_cap']),self.degree)
+        allr=np.r_[r,C.r];order=np.argsort(allr)
+        continuous_target=CubicSpline(allr[order],np.concatenate((target_grid,target_quad),axis=0)[order],axis=0)
+        splits=[]
+        for ir,rr in enumerate(r):
+            cell=int(np.searchsorted(C.knots,rr,side='right')-1)
+            if cell<0 or cell>=len(C.knots)-1:continue
+            a,b=C.knots[cell:cell+2]
+            if min(rr-a,b-rr)<1e-13:continue
+            sr=[];sw=[]
+            for aa,bb in ((a,rr),(rr,b)):
+                sr.extend((aa+bb)/2+(bb-aa)*C.nodes/2);sw.extend((bb-aa)*C.weights/2)
+            sr=np.asarray(sr);sw=np.asarray(sw);sy=C.coordinate(sr);sp=self.g.geometry(sr)[0]
+            sm=sw*sp*sp/(sr*np.sqrt(self.g.jjet(sr*sr)[0]))
+            splits.append((ir,np.arange(cell*C.order,(cell+1)*C.order),sr,sy,sm))
         delta=np.zeros((2,3,len(r),self.degree+1,3),complex);mode_reads=[]
         for k in range(self.degree+1):
             ql,qr,_,_=harmonic(k,C.y,C.T);qphi=np.stack((ql,qr))
@@ -240,6 +254,17 @@ class GlobalForcingField:
                     z=C.y[start:start+256][None,:]
                     A+=green(k,Y[:,None],z,C.T)@forcing[start:start+256]
                     Ay+=green(k,Y[:,None],z,C.T,True)@forcing[start:start+256]
+                largest_split_gradient_change=0.
+                for ir,idx,sr,sy,sm in splits:
+                    al,ar,_,_=harmonic(k,sy,C.T);ph=np.stack((al,ar))
+                    fb=ph.T@co if family==0 else continuous_target(sr)[:,k]
+                    fw=(1-sy/C.T)[:,None]*mismatch[0]+(sy/C.T)[:,None]*mismatch[1]
+                    ff=fb+fw-((sy/C.T)*(1-sy/C.T))[:,None]*(ph.T@correction)
+                    newforce=sm[:,None]*ff
+                    dy=(green(k,Y[ir],sy,C.T,True)@newforce
+                        -green(k,Y[ir],C.y[idx],C.T,True)@forcing[idx])
+                    A[ir]+=green(k,Y[ir],sy,C.T)@newforce-green(k,Y[ir],C.y[idx],C.T)@forcing[idx]
+                    Ay[ir]+=dy;largest_split_gradient_change=max(largest_split_gradient_change,float(np.max(abs(dy))))
                 p=self.g.geometry(r)[0];Ayy=k*k*A+p[:,None]**2*fg
                 raw=np.stack((A,yr[:,None]*Ay,yr[:,None]**2*Ayy+yrr[:,None]*Ay))
                 diff=raw-old[:,:,k]
@@ -250,12 +275,14 @@ class GlobalForcingField:
                 delta[family,:,:,k]=diff
                 mode_reads.append(dict(mode=k,family=family,end_radial_trace_discrepancy=trace_error,
                     moment_error=float(np.max(abs(qphi@forcing-b))),
+                    original_unsplit_gradient_change=largest_split_gradient_change,
                     actual_forcing_L2=TAU*(1 if k==0 else 2)*float(np.sum(C.mass*np.sum(abs(fq)**2,axis=1)))))
         self.breaks=r;self.profiles=[]
         for family in range(2):
             self.profiles.append(BPoly.from_derivatives(r,[list(delta[family,:,i]) for i in range(len(r))]))
         self.read=dict(radial_nodes=len(r),modes=self.degree,new_end_transform_angles=len(u),families=self.groups,
-            mode_reads=mode_reads,
+            mode_reads=mode_reads,split_radial_sites=len(splits),
+            largest_repaired_Green_gradient_change=max(x['original_unsplit_gradient_change'] for x in mode_reads),
             maximum_unclamped_end_error=max(x['end_radial_trace_discrepancy'] for x in mode_reads),
             maximum_moment_error=max(x['moment_error'] for x in mode_reads),
             retained_high_modes='The full posed old Cartesian field is retained. Only explicit low-mode polynomials are added; their six endpoint traces vanish exactly. No discarded original angular complement or old FFT is recomputed.',
