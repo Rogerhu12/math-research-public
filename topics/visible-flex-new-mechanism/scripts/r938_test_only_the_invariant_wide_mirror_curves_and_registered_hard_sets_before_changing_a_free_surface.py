@@ -30,21 +30,29 @@ def reflect(P):
 def exact_rim(phi,J,n):
     # This is the same single finite Fourier representation of X and X_s as the hard primary.
     # X_u follows by exact multiplication by ik for every angular coefficient.
-    C=parent.whole.unique_rims(J,phi,False);sel=[]
+    C=parent.whole.unique_rims(J,phi,False)
+    roots=[acb(0,2*arb.pi()*i/n).exp() for i in range(n)]
+    fields=[]
     for i,b in ((0,0),(1,0),(0,1)):
-        fields=[]
+        row=[]
         for d in range(3):
-            v=[]
+            c=[]
             for k,z in enumerate(C[i][:,d]):
-                v.append(acb(float(z.real),float(z.imag))*acb(0,k)**b if b else acb(float(z.real),float(z.imag)))
-            fields.append(acb_poly(v))
-        sel.append(fields)
+                real=arb(float(z.real));imag=arb(float(z.imag))
+                c.append((-k*imag,k*real) if b else (real,imag))
+            row.append(c)
+        fields.append(row)
     P=[]
     for j in range(n):
-        e=acb(0,2*arb.pi()*j/n).exp()
-        X,T,V=[[p(e).real for p in fields] for fields in sel]
-        N=cross(V,T);h=sum(y**2 for y in N).sqrt()
-        if not h>0:raise ArithmeticError('A hard finite rim lost its normal')
+        def value(c):
+            return sum((a*roots[(j*k)%n].real-b*roots[(j*k)%n].imag
+                        for k,(a,b) in enumerate(c)),arb(0))
+        X,T,V=[[value(c) for c in row] for row in fields]
+        N=cross(V,T)
+        lo=sum(max(arb(0),abs(t).lower())**2 for t in N).sqrt().lower()
+        hi=sum(abs(t).upper()**2 for t in N).sqrt().upper()
+        h=lo.union(hi)
+        if not lo>0:raise ArithmeticError('Unresolved hard-rim normal at angle index '+str(j))
         aa=[arb_box(z) for z in X];bb=[arb_box(z/h) for z in N]
         P.append(([a[0] for a in aa],[b[0] for b in bb],[a[1] for a in aa],[b[1] for b in bb]))
     return P+reflect(P)
@@ -71,6 +79,10 @@ def main():
     save()
     try:
         ctx.prec=115
+        failed=json.loads(file('failed','summary').read_bytes())
+        if failed['status']!='partial' or failed['exception']!="ArithmeticError('A hard finite rim lost its normal')" or failed.get('signed_fixed_balls'):
+            raise ValueError('Different partial hard-rim entry')
+        d['restored_run']=cfg['failed']['run']
         old=json.loads(file('winner','summary').read_bytes());hard=json.loads(file('hard','summary').read_bytes())
         if hard['new_reference']!=cfg['hard']['field'] or hard['parent']!=old['field']:
             raise ValueError('The fixed hard radius and paid mirror pair do not agree')
@@ -82,39 +94,45 @@ def main():
             raise ValueError('Changed fixed meridians or unscreened shared radius')
         opt=cfg['invariant_gate']
         curves,pairs=gate.fixed_arcs(dict(left=old['physical_left']),cert,opt['level'])
-        definite=[('lower and upper fixed finite shoulder rims',exact_rim(uu,left,opt['rim_angles'])),
-                  ('lower and upper fixed finite rotated disk rims',exact_rim(uu,right,opt['rim_angles']))]
-        # The poles and the opposite mirror also directly witness the diameter for these hypotheses.
-        H=Q.from_float(float(cfg['model']['height']))+Q.from_float(cert['height_shift'])
-        pole=([Q(0),Q(0),H],[Q(0),Q(0),Q(1)],[Q(0)]*3,[Q(0)]*3)
-        definite.append(('two fixed poles',[pole,*reflect([pole])]))
-        groups=[('frozen mirror integrals',[v for a in curves for v in a]),*definite]
-        dl={k:2*max(gate.lower_norm(v[0],v[2]) for v in c) for k,c in groups}
-        # The upper and lower truly specified mirror curves have opposite positions by
-        # horizontal half-turn and z-reflection. Each finite rim has the same statement
-        # up to its numerical Fourier parity; certify the actual far pair in the rim itself.
-        for k,rows in definite[:2]:
-            m=len(rows)//2
-            actual=[]
-            for j,a in enumerate(rows[:m]):
-                b=rows[m+(j+m//2)%m]
-                actual.append(gate.lower_norm([v-u for u,v in zip(a[0],b[0],strict=True)],
-                                       [u+v for u,v in zip(a[2],b[2],strict=True)]))
-            dl[k]=max(actual)
-        scale=10**8
-        trunc=lambda q:Q(q.numerator*scale//q.denominator,scale)
-        invariant=trunc(max(2*H,dl['frozen mirror integrals']))/10
-        finite=trunc(max(dl.values()))/10
-        working=Q('0.30505');radii=list(dict.fromkeys([invariant,finite,working]))
-        d.update(physical_length=cert['exact_length'],reference=cfg['hard']['field'],diameter_lower={k:str(v) for k,v in dl.items()},
-            actual_radius_from_frozen_mirror_and_poles=str(invariant),actual_radius_including_finite_registered_rims=str(finite),
-            requested_stronger_radius=str(working),fixed_arc_intervals=1<<opt['level'])
-        save()
         def archive_rows(name,rows):
             import hashlib
-            path=out/name;path.write_text(json.dumps(rows,allow_nan=False)+'\n')
+            path=out/name
+            path.write_text(json.dumps(rows,allow_nan=False,default=str)+'\n')
             return dict(name=name,bytes=path.stat().st_size,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
-        fixed=gate.balls(curves,definite,radii)
+        d['mirror_and_metric_checkpoint']=archive_rows('directed-fixed-mirror-and-radius-boxes.json',
+                                                       dict(curves=curves,radius_position_slope_acceleration=pairs))
+        H=Q.from_float(float(cfg['model']['height']))+Q.from_float(cert['height_shift'])
+        pole=([Q(0),Q(0),H],[Q(0),Q(0),Q(1)],[Q(0)]*3,[Q(0)]*3)
+        poles=('two fixed poles',[pole,*reflect([pole])])
+        dl={'two fixed poles':2*H,'frozen mirror integrals':2*max(gate.lower_norm(v[0],v[2]) for a in curves for v in a)}
+        scale=10**8
+        trunc=lambda q:Q(q.numerator*scale//q.denominator,scale)
+        invariant=trunc(max(dl.values()))/10
+        working=Q('0.30505');early=list(dict.fromkeys((invariant,working)))
+        d.update(physical_length=cert['exact_length'],reference=cfg['hard']['field'],
+                 actual_radius_from_frozen_mirror_and_poles=str(invariant),requested_stronger_radius=str(working),
+                 fixed_arc_intervals=1<<opt['level'])
+        save()
+        fixed=gate.balls(curves,[poles],early)
+        d['early_mirror_and_pole_balls']=archive_rows('early-mirror-and-pole-balls.json',fixed)
+        d['early_strongest']=[max((v for v in fixed if v['r']==str(r)),key=lambda a:a['lower_float']) for r in early]
+        save()
+        hard_rims=[]
+        for name,field in [('fixed finite shoulder rims',left),('fixed finite rotated disk rims',right)]:
+            label='lower and upper '+name;rows=exact_rim(uu,field,opt['rim_angles']);m=len(rows)//2
+            actual=[]
+            for j,v in enumerate(rows[:m]):
+                w=rows[m+(j+m//2)%m]
+                actual.append(gate.lower_norm([b-a for a,b in zip(v[0],w[0],strict=True)],
+                                              [a+b for a,b in zip(v[2],w[2],strict=True)]))
+            dl[label]=max(actual);hard_rims.append((label,rows))
+            d.setdefault('hard_rim_box_checkpoints',[]).append(archive_rows('rim-normal-boxes-'+str(len(hard_rims))+'.json',rows))
+            save()
+        finite=trunc(max(dl.values()))/10
+        radii=list(dict.fromkeys((invariant,finite,working)))
+        if finite not in early:fixed.extend(gate.balls(curves,[poles],[finite]))
+        fixed.extend(gate.balls(curves,hard_rims,radii,include_mirrors=False))
+        d.update(diameter_lower={k:str(v) for k,v in dl.items()},actual_radius_including_finite_registered_rims=str(finite))
         d['signed_fixed_balls']=archive_rows('fixed-both-sided-ball-witnesses.json',fixed)
         d['strongest_fixed']=[max((v for v in fixed if v['r']==str(r) and pred(v['kind'])),key=lambda v:v['lower_float'])
             for r in radii for pred in (lambda k:' to axis ' in k and k.startswith('axis'),lambda k:('rim' in k or 'poles' in k))]
