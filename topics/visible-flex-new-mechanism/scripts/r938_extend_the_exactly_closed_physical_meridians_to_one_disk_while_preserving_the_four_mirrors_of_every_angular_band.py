@@ -69,8 +69,11 @@ class Radius:
         w[0]=w[1]=max(mer.rate(i,np.array([0.]))[0][0] for i in range(2))
         w[-1]=max(data['ell'])*mer.r
         self.w=BSpline(np.r_[np.zeros(3),data['multiplier_breaks'],np.ones(3)],w,3)
-        self.x=extension.separated(np.r_[np.linspace(0,1,count),data['multiplier_breaks'],self.windows.ravel(),
-            *[((1+mer.d)*mer.angles[i]*curves.psi(mer.shape.breaks)+mer.shape.mass(mer.shape.breaks)@c)/mer.L for i,c in enumerate(mer.coeff)] ,1)
+        sites=[np.linspace(0,1,count),data['multiplier_breaks'],self.windows.ravel()]
+        for i,c in enumerate(mer.coeff):
+            y=mer.shape.breaks
+            sites.append(((1+mer.d)*mer.angles[i]*curves.psi(y)+mer.shape.mass(y)@c)/mer.L)
+        self.x=extension.separated(np.concatenate(sites),1.)
         self.x=np.clip(self.x,0.,1.);self.x=np.unique(np.r_[0.,self.x,1.])
         k=np.concatenate([self.true_k(v) for v in np.array_split(self.x,1+len(self.x)//4096)])
         K=PchipInterpolator(self.x,k);R=mer.R
