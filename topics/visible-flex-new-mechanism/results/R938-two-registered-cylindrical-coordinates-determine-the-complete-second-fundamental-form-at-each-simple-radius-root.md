@@ -1,5 +1,7 @@
 # Two registered cylindrical coordinates determine the full shape at a simple radius root
 
+**Proved.** At a simple radius root, each of the two formal slope branches gives an explicit test for agreement with the first derivatives of the prescribed metric and determines the curvature tensor if that test succeeds.
+
 Fix a $C^2$ positive function $p$, the metric $g=ds^2+p(s)^2du^2$, and a $C^2$ local diffeomorphism $(\phi,\eta)$ of the material. Take $0<\lambda\le 1$. Write $e=(\cos\phi,\sin\phi,0)$, $j=(-\sin\phi,\cos\phi,0)$, $k=(0,0,1)$ and $X=R e+\eta R^\lambda k$, where $R>0$. This result tests one prescribed register. Changes of either registered coordinate change the data of the test.
 
 Put $\rho=\log R$, $Z=\eta R^\lambda$, $V=R e+\lambda Zk$, $D=|V|^2$ and $a=\lambda\eta R^{2\lambda}/D$. In $(\phi,\eta)$ coordinates let $G$ represent the prescribed metric. At any point with the correct first fundamental form,
