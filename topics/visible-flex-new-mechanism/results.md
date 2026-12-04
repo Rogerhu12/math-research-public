@@ -1,5 +1,14 @@
 # 结果索引
 
+## 单张 Smyth 北盘、真实平外环南帽及螺腰整图（2026-12-04 16:35 UTC）
+
+- [六个标记如何给大于 .90666 的材料位移及普通球帽的变像标](results/R938-one-nonround-smyth-pole-and-a-round-receiving-cap-suffice-for-the-macroscopic-material-mark-and-a-changing-image.md)。
+- [严格的南球开片、平演化非圆端和两个硬盘的完整法管](results/R938-a-round-marking-cap-exits-through-a-nonround-flat-rim-and-clears-the-single-smyth-pole-in-both-normal-directions.md)。
+- [两镜同长后的两张实际单盘整桥及其完整失败](notes/2026-12-04-47377126646-two-single-donor-annuli-close-their-mirror-lengths-but-exceed-the-diameter-and-metric-budgets.md)。
+- [非平螺旋腰的首批实际全图](notes/2026-12-04-47370851129-the-new-helical-waists-have-rigid-moving-windows-but-the-first-two-complete-bridges-nearly-fold.md)，以及[消除折叠后的五个新图](notes/2026-12-04-47373496335-tilted-physical-longitude-graphs-remove-the-fold-from-the-helical-bridges-but-the-strong-meridian-still-turns-too-fast.md)。
+- [移动上盘之后的法经线、当前世界和有限短链](notes/2026-12-04-47374422720-the-moving-wide-polar-donor-delays-the-first-focal-point-and-clears-the-finite-chord-chains.md)。
+
+
 ## 新高度、非平腰和其他两路的整图（2026-12-04 16:00 UTC）
 
 - [改变极高后的57个硬件窗口和完整镜弧](notes/2026-12-04-47367339899-new-polar-heights-clear-the-hard-diameter-and-marking-budgets-but-the-two-meridians-miss-a-common-length.md)。
