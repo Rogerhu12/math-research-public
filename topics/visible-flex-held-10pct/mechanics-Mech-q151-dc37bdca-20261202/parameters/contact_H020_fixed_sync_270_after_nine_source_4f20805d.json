@@ -1,0 +1,30 @@
+{
+  "actual_source": {
+    "run": "47307763421",
+    "case": "contact-H020-two-sync-nine-first-second-fields-and-two-force-equilibria",
+    "source_sha": "19df9197f2969b4d5c49a10fda0987bb714a2db1",
+    "producer_solver_step": "failure",
+    "producer_sha256": "b69220f63b73abcd4793b01480140f6571a655ab597364c97e88a7d53cfe8913",
+    "receipt_path": "results/runs/47307763421/extension-1-contact-H020-two-sync-nine-first-second-fields-and-two-force-equilibria/run.json",
+    "receipt_sha256": "cd263b7c7888d838fe17f1e930eb49446a946251f6545c59b3e3295f884548a0",
+    "artifact_id": 15850612066,
+    "zip_bytes": 9350530,
+    "zip_sha256": "23c38bbec5868f09573dc6137ef18205a24800bb93018de34e275e588968898d",
+    "original_plan_sha256": "4bf9fdcfa0a80337fe7e27101e68771014e0583f83d7367f4c0278c8dd427195",
+    "summary_sha256": "9d0e414cd0289640131a76e5ee7ea0d8ff67e242ecdc411a94cdd3ed78fbb368",
+    "frames_sha256": "b4b2ddbceb494eb6f5112fdc5cd87f89d779f05623aa58b3e5cfaafdfadc2fc7",
+    "tiles_sha256": "174f58c7aa1349dbd9caf5d0ed0a79dc7e9eb873d1d73695bb8c6a05f05cb55e",
+    "pointer_sha256": "60a1ae05b0e11395d56976f9656e9b820f1d99f5ccf318edf00bd6030bd2c2f1",
+    "endpoint_sha256": "5bda30278a38588e14474cddd28da6a001a9956b8c1161cf6c013693f01df5f1"
+  },
+  "target": "h020-fixed-sync-54",
+  "original_plan": "parameters/contact_H020_two_sync_first_second_G5_phase_4f20805d.json",
+  "implementations": {
+    "contact_selected_phase_gradient_polish_4f20805d.py": "f839c8f0f5b6862129a03ce8fc9dd9fecb33ff8f861861de8e0fadc3ddbac182",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_measured_phase_frame_equivalence_4f20805d.py": "367f5ea733de64713fda0c430702905297d5ebf7b4c5d6d9eaf8aff4e42889c5",
+    "contact_H040_fixed_sync_measured_frame_continue_4f20805d.py": "57349588d133c6d14d00d41472693b310bdb74d8feb2f1152b9980f97635bdd9",
+    "contact_H020_sync_returned_force_phase_continue_4f20805d.py": "2b5f83c1e6a0e92a0c834d244da9076a1f106b2b83fe49db951ea0c93b58c5cf"
+  },
+  "scope": "One actual historical force candidate from the signed 9-field two-turn calculation. Retain the measured source grid, physical grade and spring travels."
+}
