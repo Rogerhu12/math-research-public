@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_continue_the_registered_equatorial_Cauchy_band_and_fit_each_attained_outer_rim_to_one_entire_rolled_disk.py",
-  "source_git_blob": "6a3425ee5e958e7099bbed6792b2ebe4d0fe200a",
+  "source_git_blob": "8bb33fe067563f529a3debad66c28cef14968331",
   "dependency_blobs": {
     "scripts/r938_read_one_quarter_turned_rolled_sphere_in_one_registered_material_chart.py": "511017882eaaca70077abdbc0cd4d6c8f327f930"
   },
