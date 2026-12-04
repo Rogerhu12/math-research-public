@@ -1,0 +1,91 @@
+name: Certify the true scalar shoulder clock and read the paid long-cut records
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-true-scalar-shoulder-and-paid-long-cut-records-20261204.yml'
+      - 'topics/visible-flex-new-mechanism/computations/true-smooth-shoulder-clock-and-registered-receiver-coefficients-20261204.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  scalar-clock:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/true-smooth-shoulder-clock-and-registered-receiver-coefficients-20261204.json
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_true_smooth_shoulder_clock_and_the_exact_early_cut_receiver_coefficients.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature.py
+            /topics/visible-flex-new-mechanism/computations/true-smooth-shoulder-clock-and-registered-receiver-coefficients-20261204.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Check the original definition and the two unchanged summaries
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);raw=(base/os.environ['CFG']).read_bytes();cfg=json.loads(raw)
+          def blob(b):return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          assert blob(raw)=='c1eda7e9e96a48685b890ae733c137d1c05dac80'
+          for p,b in [(cfg['source'],cfg['source_blob']),(cfg['original_scalar_source']['path'],cfg['original_scalar_source']['blob'])]:
+              x=(base/p).read_bytes();assert blob(x)==b,p;compile(x,p,'exec')
+          for r in cfg['inputs']:
+              dest=Path('paid')/r['folder'];dest.mkdir(parents=True)
+              arc=dest/'archive.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                  '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],
+                  os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(r['artifact'])+'/zip']
+              with arc.open('wb') as f:subprocess.run(cmd,stdout=f,check=True)
+              with arc.open('rb') as f:assert arc.stat().st_size==r['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==r['zip_sha256']
+              with zipfile.ZipFile(arc) as z:
+                  names=[n for n in z.namelist() if Path(n).name==r['name']]
+                  assert len(names)==1
+                  b=z.read(names[0]);assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256']
+                  (dest/r['name']).write_bytes(b)
+              print('TRUE_SCALAR_PAID_INPUT',json.dumps(r),flush=True)
+          PY
+      - name: Install the pinned directed arithmetic
+        run: python -m pip install --disable-pip-version-check --only-binary=:all: python-flint==0.8.0
+      - name: Prove the short scalar transition and compare the exact receiving coefficients
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);c=root/os.environ['CFG'];cfg=json.loads(c.read_bytes());out=Path('scalar-result');out.mkdir()
+          start=time.perf_counter_ns()
+          try:rc=subprocess.call([sys.executable,str(root/cfg['source']),'--config',str(c),'--input','paid','--out',str(out)],timeout=15*60)
+          except subprocess.TimeoutExpired:rc=124
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],head=os.environ['GITHUB_SHA'],rc=rc,outer_ns=time.perf_counter_ns()-start,
+                   configuration_sha256=hashlib.sha256(c.read_bytes()).hexdigest(),objects=[])
+          for p in sorted(out.iterdir()):
+              if p.is_file():
+                  with p.open('rb') as f:rec['objects'].append(dict(name=p.name,bytes=p.stat().st_size,sha256=hashlib.file_digest(f,'sha256').hexdigest()))
+          if (out/'summary.json').exists():
+              data=json.loads((out/'summary.json').read_bytes())
+              rec.update({k:data.get(k) for k in ('status','inner_ns','error','traceback','exact_smooth_early_cut_clock_excluded','new_shoulder_PDE_solves','old_screening_repeated','old_mirror_fits_repeated','new_annulus_fits')})
+          (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+          print('TRUE_SCALAR_RECEIPT',json.dumps(rec),flush=True)
+          sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: true-scalar-shoulder-${{ github.run_id }}-${{ github.run_attempt }}
+          path: scalar-result/
+          if-no-files-found: warn
+          retention-days: 7
