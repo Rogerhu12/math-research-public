@@ -98,3 +98,8 @@ native40公08:04:53/47fd64c2、私08:04:52/fb59ac63，08:04:55推727e0dca；根�
 ### 2026-12-04 13:46 UTC：实际空间角场后的第一步真实半径修改
 
 根级工作流 `.github/workflows/visible-r938-actual-radius-step-on-physical-velocity-20261204.yml` 及配置 `computations/actual-radius-step-on-physical-velocity-20261204.json` 属本课题。恢复47346004343已付款的两组实际W6和切投影B/Bs/Bu；新球面σ及k=1/|X|的完整六导从这组同一位置导数计算。以在x≤.004或x≥.996字面为零的52个C³标量模态修改真实X=n/k，一次CVXPY/Clarabel凸锥同时控制真实曲率、法支撑、原点半径和角应变的充分上界；独立已保存站读取改变后的完整实际六导。只有新步及必要退半幅，不重旧速度LP、height或肩PDE。该步是新物理形设计，不是合格同g的精化，也不修父图原硬jet。所有输出和失败中间量保工件。使用CVXPY1.7.5/Clarabel0.11.1官方PyPI已发布x86轮包，版本固定。
+
+## 2026-12-04 13:51 UTC，逆向从两真实 Smyth 极盘求完整连接
+
+- 在题目目录外登记 `.github/workflows/visible-r938-first-reverse-smyth-whole-annulus-20261204.yml`。它只为本题新输入服务。此前没有计算过这组 $W=.001,h=.99,H=1.02$ 的两层真实极盘、负入口与四分之一滑接腰。
+- 首次计算两份整极/负 Cauchy 袖，从一份出口直接保留角模 $0,2,\ldots,320$。每个非零模只有一个完整终端 Codazzi 矩，消去后求新的径钟和全角径法曲率，并发展一张完整 Cartesian 双球。两端六迹、两个独立网格及两侧有向法球均从同一新位置读取。文件与角场存工件，旧肩、旧钟和旧 LP 不重算。
