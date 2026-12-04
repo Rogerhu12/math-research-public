@@ -37,6 +37,17 @@ def prepare(path,shape,delta,par,cfg,out,name):
     return dict(x=x,u=u,W=W,G=G,Q=Q,Qs=Qs,Qu=Qu,B=B,Bs=Bs,Bu=Bu,H=H,
         record=dict(definition=info(f),points=n,columns=3*q,elapsed_ns=time.perf_counter_ns()-started))
 
+def restore_operator(path,rec):
+    if info(path)!=rec:raise ValueError('Changed retained normalized operator')
+    with np.load(path,allow_pickle=False) as a:
+        z={k:a[k].copy() for k in a.files}
+    W=z['six_physical_jets']
+    return dict(x=z['x'],u=z['u'],W=W,G=P.geometry(W),Q=z['scalar_basis'],
+        Qs=z['scalar_basis_s'],Qu=z['scalar_basis_u'],B=z['base_world_velocity'],
+        Bs=z['base_world_velocity_s'],Bu=z['base_world_velocity_u'],H=z['normalized_half_lie_operator'],
+        record=dict(definition=rec,points=len(W[0]),columns=z['normalized_half_lie_operator'].shape[2]-1,
+                    restored_without_repeating_the_operator=True))
+
 def field(data,co):
     q=data['Q'].shape[1];cc=co[1:].reshape(3,q).T
     B=data['B']+data['Q']@cc;Bs=data['Bs']+data['Qs']@cc;Bu=data['Bu']+data['Qu']@cc
@@ -45,7 +56,7 @@ def field(data,co):
     T=B-b[:,None]*G['N'];Ts=Bs-bs[:,None]*G['N']-b[:,None]*G['Ns']
     Tu=Bu-bu[:,None]*G['N']-b[:,None]*G['Nu']
     Z=P.strain(G,T,Ts,Tu);eta=.5*abs(Z[:,0]+Z[:,2])+np.hypot(.5*(Z[:,0]-Z[:,2]),Z[:,1])
-    v=np.linalg.solve(G['g'],np.stack((P.dot(G['S'],T),P.dot(G['U'],T)),axis=1))
+    v=np.linalg.solve(G['g'],np.stack((P.dot(G['S'],T),P.dot(G['U'],T)),axis=1)[...,None])[...,0]
     error=float(np.max(abs(Z-np.einsum('nij,j->ni',data['H'],co))))
     record=dict(maximum_normalized_half_lie=float(eta.max()),half_lie_quantiles=np.quantile(eta,[.5,.9,.99]).tolist(),
         maximum_tangential_speed=float(np.linalg.norm(T,axis=1).max()),minimum_material_angular_speed=float(v[:,1].min()),
@@ -55,7 +66,8 @@ def field(data,co):
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_bytes());tmp,out=map(Path,sys.argv[2:4]);out.mkdir(exist_ok=True)
     start=time.perf_counter_ns();doc=dict(status='entered',old_height_layouts=0,old_velocity_programs=0,
-        old_shape_programs=0,exchanges=[],working_operators=[])
+        old_shape_programs=0,old_normalized_operators_repeated=0,exchanges=[],working_operators=[],
+        recovery_from_run=cfg['recovery_from_run'])
     def save():
         doc['elapsed_ns']=time.perf_counter_ns()-start
         f=out/'summary.tmp';f.write_text(json.dumps(plain(doc),allow_nan=False)+'\n');f.replace(out/'summary.json')
@@ -63,19 +75,18 @@ def main():
             elapsed_ns=doc['elapsed_ns'])),flush=True)
     save()
     try:
-        for key in ('paid_first','paid_second','paid_third','paid_fourth','paid_shape'):
+        for key in ('paid_fourth','paid_shape'):
             if info(tmp/'shape'/cfg[key]['name'])!=cfg[key]:raise ValueError('Changed shape input '+key)
-        for folder,key in [('physical','paid_physical'),('core','paid_core')]:
+        for folder,key in [('core','paid_core')]:
             if info(tmp/folder/cfg[key]['name'])!=cfg[key]:raise ValueError('Changed input '+key)
         with np.load(tmp/'shape'/cfg['paid_shape']['name'],allow_pickle=False) as a:shape=a['coefficients'].copy()
-        with np.load(tmp/'physical'/cfg['paid_physical']['name'],allow_pickle=False) as a:old=a['coefficients'].copy()
-        delta=np.asarray(cfg['target_core_rotation'],float)-np.r_[old[-3:-1],1+old[-1]]
+        delta=np.asarray(cfg['target_core_rotation'],float)-np.asarray(cfg['retained_old_core_rotation'],float)
         with np.load(tmp/'core'/cfg['paid_core']['name'],allow_pickle=False) as a:
             par={k:float(a[k]) for k in ('S','h','H','alpha','a','b','cut','P','t')}
         doc['old_core_rotation']=(np.asarray(cfg['target_core_rotation'])-delta).tolist()
         doc['target_core_rotation']=cfg['target_core_rotation'];data=[]
-        for j,key in enumerate(('paid_first','paid_second','paid_third')):
-            a=prepare(tmp/'shape'/cfg[key]['name'],shape,delta,par,cfg,out,'working-'+str(j));data.append(a)
+        for rec in cfg['paid_working_operators']:
+            a=restore_operator(tmp/'normalized'/rec['name'],rec);data.append(a)
             doc['working_operators'].append(a['record']);save()
         H=np.concatenate([a['H'] for a in data]);base=np.zeros(H.shape[2]);base[0]=1
         doc['unoptimized_normalized_boundary_fields']=[field(a,base)[0] for a in data]
