@@ -54,7 +54,14 @@ def main():
     doc=dict(status='enter',new_profile_integrations=0,old_diagonals_repeated=0,old_world_fits=0,rows=[])
     def save():
         doc['inner_ns']=time.perf_counter_ns()-start
-        t=a.out/'state.tmp';t.write_text(json.dumps(doc,allow_nan=False)+'\n');t.replace(a.out/'summary.json')
+        missing=[]
+        def finite(value,path):
+            if isinstance(value,dict):return {key:finite(v,path+'/'+str(key)) for key,v in value.items()}
+            if isinstance(value,(tuple,list)):return [finite(v,path+'/'+str(i)) for i,v in enumerate(value)]
+            if isinstance(value,float) and not np.isfinite(value):missing.append(path);return None
+            return value
+        clean=finite(doc,'');clean['unresolved_nonfinite_fields']=missing
+        t=a.out/'state.tmp';t.write_text(json.dumps(clean,allow_nan=False)+'\n');t.replace(a.out/'summary.json')
     def read(group,name):
         pick=cfg[group][name];f=a.input/group/pick['name']
         if f.stat().st_size!=pick['bytes'] or hashlib.sha256(f.read_bytes()).hexdigest()!=pick['sha256']:raise ValueError('Archive identity mismatch')
