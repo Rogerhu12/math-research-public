@@ -53,7 +53,9 @@ class Released(chamber.ChangingPair):
         # Normalization is positive. Therefore f0*f1 <= 0 gives p_ss >= 0
         # for every pair of nonnegative spline fields, over the continuous band.
         signed=F/np.hypot(F,self.opt['sign_scale'])
-        gate=self.elliptic_gate(x);end=np.array([0,n]);fe=F[end]
+        polarity=np.prod([smooth_gate(-fi,[0.,self.opt['negative_curvature_blend']]) for fi in f],axis=0)
+        gate=self.elliptic_gate(x)*polarity;end=np.array([0,n]);fe=F[end]
+        if gate[n]!=1.:raise ValueError('The right rim must lie in the full negative-sign chamber')
         if min(fe)<=0:raise ValueError('The two stored positive end products changed')
         ze=self.E[[2,5]]/fe
         if ze[0]<0:raise ValueError('The hard left rim cannot enter the selected nonpositive-curvature collar')
