@@ -1,5 +1,6 @@
 """Move the two contacts and the displaced curvature maximum of the accepted wide collar."""
 import argparse,hashlib,json,time,traceback
+from fractions import Fraction
 from pathlib import Path
 import numpy as np
 import r938_register_the_low_curvature_wide_meridian_image_by_two_free_labels_over_its_full_material_annulus as label
@@ -167,14 +168,18 @@ def main():
                 dom=s.certificate(c);test=dict(amplitude=a0,domain=dom);row['trials'].append(test);save()
                 if not dom['passed']:continue
                 # Certify the actual floating difference after addition and clipping.
-                exact=trust.directed_controls(s,c-center)
-                from fractions import Fraction
+                exact=trust.directed_controls(s,c,center)
                 lim=settings['spline_derivative_trust'][k]
                 ratios=[Fraction(v)/Fraction.from_float(float(t)) for group in exact for v,t in zip(group,lim,strict=True)]
                 test['global_spline_trust_ratio']=float(max(ratios));test['global_spline_trust_passed']=max(ratios)<=1;save()
                 if not test['global_spline_trust_passed']:continue
                 try:
-                    rs=read_both(c);merit=joint(rs);test.update(physical=rs,score=merit);retain(name,c,rs)
+                    rs=read_both(c);merit=joint(rs);test.update(physical=rs,score=merit)
+                    tr=[trust.realized_trust(w,center,c,settings['metric_tangent_and_hessian_trust'][k]) for w in workers]
+                    factor=max(v['ratio'] for grid in tr for v in grid);test.update(realized_spatial_trust=tr,realized_max_ratio=factor)
+                    if factor>settings['realized_trust_multiplier']:
+                        test['filtered_by_realized_spatial_trust']=True;save();continue
+                    retain(name,c,rs)
                     if merit<best_score-1e-9:choice,best,best_read,best_score=name,c,rs,merit;row['accepted']=a0;snapshot()
                 except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:test['failed']=repr(e)
                 save()
