@@ -1,0 +1,36 @@
+{
+  "original_tree_commit": "df735ccb15ed7eae830a66e015c816e06bff6f63",
+  "original_manifest_sha256": "9bb55b4049bfa63b7da2d154c7df1f716c057ae88f1c84c1d7049ebcac91ba3a",
+  "replacement_manifest_sha256": "df96348369b85c52a78d9ffd270ca7516d18c6c7a0ac6c87b97170680ff3db8a",
+  "unchanged_prefix_rows": 17,
+  "new_rows": 71,
+  "figures": [
+    {
+      "old_path": "results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/output/phase_history_figures/amplitude_vs_orientation.png",
+      "old_sha256": "244561ef0171248fdf9d1c16216a2cd31222e2b44dfa389a1f5721a277d8b9f1",
+      "old_bytes": 79946,
+      "old_git_blob": "63bab5a4f82b6150034e856bd0273543522254b9",
+      "new_path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/amplitude_vs_orientation.png",
+      "new_sha256": "4ad172e1eeef0a4d140b1e30725eaf01ed4941ef55eca9470e5d6c5bc6969841",
+      "new_bytes": 88200
+    },
+    {
+      "old_path": "results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/output/phase_history_figures/energies_vs_orientation.png",
+      "old_sha256": "51db366506efeb6410a93540cc3867b82a287adce9cbb01ede9ffee51d563af2",
+      "old_bytes": 86498,
+      "old_git_blob": "f27e02bc9955e1804b5d653e9d519a2d7b2b4ff2",
+      "new_path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/energies_vs_orientation.png",
+      "new_sha256": "9cea4b23ee716fd9fc7e9d9f1bdfd522b6422c56b67f627293edfcc7f3880b5d",
+      "new_bytes": 104686
+    },
+    {
+      "old_path": "results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "old_sha256": "9863e49ba3a460c2f5c4e8505a43898ee25dcb988cd999b39e729affd5f26dd7",
+      "old_bytes": 138828,
+      "old_git_blob": "3acd1945b23a380d757c0f2af21ac3d73e3a6ac3",
+      "new_path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "new_sha256": "c134db75aa91c5e6b5db90e6736555e3e8276ab1e2ba0bfeec3e513518fde36e",
+      "new_bytes": 166230
+    }
+  ]
+}
