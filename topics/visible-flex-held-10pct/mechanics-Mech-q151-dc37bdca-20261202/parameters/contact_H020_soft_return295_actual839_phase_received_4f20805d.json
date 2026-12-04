@@ -1,0 +1,34 @@
+{
+  "run": 47423309641,
+  "case": "contact-H020-soft-return295-actual-839-G5-budget-and-two-fingers",
+  "producer": "b4fe7ae3ad14421dff035849cf0cc90c8a1be82ec00d7db8f947c81596910bb4",
+  "source": "b3942a3ab329d765dc7852a2122821689450b42b",
+  "result_directory": "results/runs/47423309641/extension-1-contact-H020-soft-return295-actual-839-G5-budget-and-two-fingers",
+  "artifact": {
+    "id": 15899857974,
+    "bytes": 91861,
+    "sha256": "7d58c22443eab90b57fa584179b434f567543da0c0421eba6af4f6f60b57bc28"
+  },
+  "membership": {
+    "run.json": {
+      "bytes": 5963,
+      "sha256": "ef9a7d976964aca8624be29226ff5167fa84cb771d584105cf68011608a6f9f5"
+    },
+    "output/field/terminal.json": {
+      "bytes": 27568,
+      "sha256": "58b433b9c3986b070a238c196370a4f8615f86a3b2cb6e914c64b1af542fd3b4"
+    },
+    "output/field/spectrum.json": {
+      "bytes": 40139,
+      "sha256": "c98ad9f9312f373cdb684d8befd729b0ddf9d3c5850b0ecbc4c7e1795fecb6cf"
+    },
+    "output/phase_work_summary.json": {
+      "bytes": 29788,
+      "sha256": "413382054e48a96e5fcdd76fd354f166327c00cb63a9fdba7609175e35595a94"
+    },
+    "output/field/progress.json": {
+      "bytes": 9266,
+      "sha256": "bef78eb47b66699b6afe778a9ffca9771beb63c7a9ddd0ee52d93da22a70ed7e"
+    }
+  }
+}
