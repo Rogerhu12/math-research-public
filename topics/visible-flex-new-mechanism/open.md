@@ -1,12 +1,12 @@
 # Open：大振幅新机制
 
-## 2026-12-04 00:18 UTC 当前紧接（未完成）
+## 2026-12-04 00:43 UTC 当前紧接（未完成）
 
-1. **.55只恢复一个已付winner。** [47232364888](notes/2026-12-04-47232364888-the-common-radius-and-both-mirrors-after-the-true-local-curvature-capacity.md) 的12新LP起点/36×135迭代全付，全部连续曲率与整圈符号门通过；index4端差仍.00207463。新[47234428119](https://github.com/Rogerhu12/math-research-public/actions/runs/47234428119)正冻结它的同一有理p，用真实逐span容量闭四位移，并必读一个完整C²四镜位置的全角、两硬口和法球。原12分支、肩、盘不重算。
-2. **真旋盘的端点闭合不能当整体完成。** [47233858372完整实返](notes/2026-12-04-47233858372-the-nearly-closed-swapped-mirrors-and-their-failed-whole-angular-sphere.md)：12新LS全付、八端差1.73e−10，但正K圈3个span真违例。全角g22.7、κ达6e4、两球约−.30；原两轴g3e−7未传到余角。cap只恢复最佳真实曲线、改z作硬半径/曲率/符号/四分纬弦门，再改自由角位置；不重复12LS。
-3. **Q交换双卷盘已有单一完整几何。** [完整嵌入和共同两镜钟](results/R938-a-quarter-turned-rolled-sphere-has-one-closed-bridge-position-and-an-explicit-common-clock-on-both-whole-mirrors.md) 现主线：同两完整盘/轴/参考，B1.555及幅>.938；全部余角g和目标reach仍缺。global正在制作此同一位置首个全角实读；旧aligned厚度不能迁。
-4. **保留两次严格排除及所有已付成本。** 原2f338目标K119>厚度预算13；原.55五次p转折过早排短镜；新L2.175的6LP/24trial全拒，下一输入已改变。旧open完整记录仍在后文，不重求。
-5. 全部完成标准仍须同一闭连通M、全τ C²嵌入、全O3+平移幅≥.3D、异像、reach≥.1D，同一冻结g全M×τ≤1e−6再同输入精化到机器/solver容差，之后继续.5D。真实同步见[HANDOFF](HANDOFF.md)，完整缺口见[GAPS](GAPS.md)。
+1. **.55轴及四分纬门已过，直接修完整图。** [47234428119](notes/2026-12-04-47234428119-the-four-mirror-displacements-close-before-the-full-collar-lift-fails.md)3新LP/21试幅把四端差闭至6.67e−15；[47235882272](notes/2026-12-04-47235882272-every-quarter-chord-fits-the-frozen-radius-and-the-real-collar-defect-is-separated.md)408整格严弦余量>.053148。只恢复24607d2与同p。原g约1e10主要来自真端高混迹的固定宽传播，内部急变ell是另一个来源。exact正实现真实硬三迹基场、全纬长度根和实际弧长反标；[全速定理](results/R938-a-quarter-latitude-can-attain-its-full-prescribed-speed-while-keeping-both-physical-mirrors-and-both-spindle-rims.md)只保证G，不能代替E/F及厚度。
+2. **真旋盘新硬g已过，不重拟两轴。** [47236295396](notes/2026-12-04-47236295396-the-hard-circle-radius-passes-before-the-complete-longitude-collar-fails.md)2布局3LP，18892有理门全正；恢复fd36893，0旧12LS/新3LP。全正经度位置却raw g7166、D下界11.06；压缩后g2043.9/κ1530/双球约−.30。cap改真实端三主迹Bézier基场及收缩角领的镜差修正，分读每个实际项。
+3. **Q交换首完整材料图已实返。** [47236253838](notes/2026-12-04-47236253838-the-first-complete-quarter-turned-rolled-sphere-and-its-failed-material-clock.md)两位移≤1.12e−15、镜g≤1.77e−10、完整供体六缝≤1.34e−15；全g146475.5、κ359295.7、r.273/.311双法球均负，正K中央本身g117.67。恢复ad119087轴/同钟，换原材料坐标下的真实宽端领与整纬，0重根。新[凸容器D<2.73](results/R938-the-hard-subsets-of-the-quarter-turned-rolled-sphere-fit-a-common-convex-body-of-diameter-below-2-73.md)是另构造且不提供reach，旧aligned .312管亦不可迁。
+4. 原2f338曲率排除、原.55早转折排除、新L2.175的6LP/24拒绝及全部旧计算保持；完整源、运行、工件与费用各在实返note。下一实际双库pull计划01:00且不晚于01:23:24 UTC，见[HANDOFF](HANDOFF.md)。
+5. 同一闭连通M、全τ C²嵌入、O3+平移幅≥.3D、异像、reach≥.1D，固定g全M×τ≤1e−6后同输入精化，仍无全部达标族；达标后继续.5D。每条新结论即时推送，继续真实整体构造。
 
 **进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。** [GAPS](GAPS.md)记录三个尚未核销的整体缺口；[HANDOFF](HANDOFF.md)记录实际双库pull、已读规矩和当前真实输入。此前完整清单存入[本次归档](notes/2026-12-03-open-before-the-true-J12-hard-trace-and-full-position-affine-routes.md)，并串接所有旧open；归档不撤结论、不把未解整体问题算完成。旧计算与已登记结论不得重复。
 
