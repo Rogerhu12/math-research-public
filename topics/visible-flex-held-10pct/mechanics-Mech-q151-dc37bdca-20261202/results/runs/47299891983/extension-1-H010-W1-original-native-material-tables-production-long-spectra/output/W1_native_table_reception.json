@@ -1,0 +1,183 @@
+{
+  "source": "47289328048/1/H060-canonical-first5-full-fixed-phase-tangent-G3-G5/15820922454/7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b",
+  "grid_sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+  "requested_charts": 4,
+  "checked": {
+    "shoulder/1": {
+      "original_sha256": "4fac422917c86dafee2766bafcf9e70bcd570419d28af759b2f91c59eb53acf9",
+      "official_material_source": "verified original numerical array",
+      "recomputed_sha256": "4fac422917c86dafee2766bafcf9e70bcd570419d28af759b2f91c59eb53acf9",
+      "same": true,
+      "numerically_array_equal": true,
+      "same_definition": "independent binary64 reconstruction is byte-identical to signed table",
+      "source_q_sha256": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+      "native_rows": 200,
+      "ordinary_replay_absolute_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ordinary_replay_relative_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "extended_source_absolute_by_jet": [
+        1.002032658237173e-13,
+        2.5333383394526843e-12,
+        1.0529077609788828e-13,
+        1.9456965552611116e-10,
+        2.8974324567214438e-12,
+        4.4433944371147227e-13
+      ],
+      "extended_source_relative_by_jet": [
+        1.3117053457636182e-15,
+        4.161153378939103e-14,
+        1.438119734042797e-15,
+        1.1525441800713373e-12,
+        4.768920730141694e-14,
+        3.8463444257086386e-15
+      ],
+      "long_spectrum_source": "production.geometry.material in extended precision",
+      "local_long_spectrum_file_sha256": "8ffe2971c5f7b68d0c43b810d2b09c64050e33e1d254b85799cfb1f122f5483f"
+    },
+    "cap/1": {
+      "original_sha256": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2",
+      "official_material_source": "verified original numerical array",
+      "recomputed_sha256": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2",
+      "same": true,
+      "numerically_array_equal": true,
+      "same_definition": "independent binary64 reconstruction is byte-identical to signed table",
+      "source_q_sha256": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+      "native_rows": 32,
+      "ordinary_replay_absolute_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ordinary_replay_relative_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "extended_source_absolute_by_jet": [
+        2.209690763699257e-14,
+        4.951594689828198e-14,
+        1.518056513827304e-14,
+        1.6018436577169837e-14,
+        4.526934382909076e-14,
+        1.4700046735427463e-14
+      ],
+      "extended_source_relative_by_jet": [
+        2.946257000860474e-16,
+        8.127789817150219e-16,
+        8.526526258300878e-16,
+        5.383249190357142e-16,
+        7.435749014073608e-16,
+        8.247257113630131e-16
+      ],
+      "long_spectrum_source": "production.geometry.material in extended precision",
+      "local_long_spectrum_file_sha256": "a3dc3dc5d0dec1687bd7b0a424004f6c8a422aa4864f090b8fe8468f04de81a4"
+    },
+    "shoulder/-1": {
+      "original_sha256": "69939f435ea740223fbb2707b056fe294af2b9e1160e33259358ac99d8a66b0d",
+      "official_material_source": "verified original numerical array",
+      "recomputed_sha256": "69939f435ea740223fbb2707b056fe294af2b9e1160e33259358ac99d8a66b0d",
+      "same": true,
+      "numerically_array_equal": true,
+      "same_definition": "independent binary64 reconstruction is byte-identical to signed table",
+      "source_q_sha256": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+      "native_rows": 200,
+      "ordinary_replay_absolute_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ordinary_replay_relative_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "extended_source_absolute_by_jet": [
+        1.002032658237173e-13,
+        2.5333383394526843e-12,
+        1.0529077609788828e-13,
+        1.9456965552611116e-10,
+        2.8974324567214438e-12,
+        4.4433944371147227e-13
+      ],
+      "extended_source_relative_by_jet": [
+        1.3117053457636182e-15,
+        4.161153378939103e-14,
+        1.438119734042797e-15,
+        1.1525441800713373e-12,
+        4.768920730141694e-14,
+        3.8463444257086386e-15
+      ],
+      "long_spectrum_source": "production.geometry.material in extended precision",
+      "local_long_spectrum_file_sha256": "835e8602c3f2fa0562b4f056ce8720b5383930a624fd276fcc9f64d49697fe1e"
+    },
+    "cap/-1": {
+      "original_sha256": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59",
+      "official_material_source": "verified original numerical array",
+      "recomputed_sha256": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59",
+      "same": true,
+      "numerically_array_equal": true,
+      "same_definition": "independent binary64 reconstruction is byte-identical to signed table",
+      "source_q_sha256": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+      "native_rows": 32,
+      "ordinary_replay_absolute_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ordinary_replay_relative_by_jet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "extended_source_absolute_by_jet": [
+        2.209690763699257e-14,
+        4.951594689828198e-14,
+        1.518056513827304e-14,
+        1.6018436577169837e-14,
+        4.526934382909076e-14,
+        1.4700046735427463e-14
+      ],
+      "extended_source_relative_by_jet": [
+        2.946257000860474e-16,
+        8.127789817150219e-16,
+        8.526526258300878e-16,
+        5.383249190357142e-16,
+        7.435749014073608e-16,
+        8.247257113630131e-16
+      ],
+      "long_spectrum_source": "production.geometry.material in extended precision",
+      "local_long_spectrum_file_sha256": "233445050e80b9c5b488232537f596d8187d1ca77b181269a81526ed536f782b"
+    }
+  }
+}

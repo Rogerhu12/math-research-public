@@ -1,0 +1,14 @@
+{
+  "checked_complete_G3_blocks": 654,
+  "contract": "354460d3a7b091794ad604f593342edae384810652c262ba8145078c95a4dc0d",
+  "field_transfer": "f5d2c7a36cec13498a10f079b8b6d41563e32d9f7a7694d346bfd48deccbc9f6",
+  "matrix_index_sha256": "298fd549ea114a8c456acb6262e55b3021438a73dad9479fbf33ef0678bd161e",
+  "matrix_sha256": "1e14b0d8414f0685fcce0f674e2e08fb2684303a1dea8e81ab15be454c6d88a6",
+  "new_source_H_assemblies": 0,
+  "source_action_relative": [
+    1.0884944631157066e-15,
+    1.4579721597980357e-15,
+    1.2125292336610644e-15
+  ],
+  "source_state_producer": "47224326225/1/H010-phase5-actual-K57-W1-exact-native-material-recovery/15786549008/234667d3e27215824de0f27d989d9f8aa9e2b12bb2a9c2acfde743052d55530c"
+}

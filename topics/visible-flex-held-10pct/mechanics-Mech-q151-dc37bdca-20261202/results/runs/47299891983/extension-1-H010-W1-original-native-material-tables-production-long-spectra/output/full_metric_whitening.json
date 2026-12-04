@@ -1,0 +1,43 @@
+{
+  "accepted_physical_whitener": "3a1a5e143cdb8f0bd6f60ce198d1ef83c400b8f2372ec42fbf4f93c102bf4887",
+  "added_meridian_coordinates": 957,
+  "complete_reference_gram_inf": 1.0851097991055528e-07,
+  "discarded_directions": 0,
+  "full_gram_evaluation": "wide-accumulation-of-binary64-operator-and-coordinates",
+  "gauged_dimension": 2931,
+  "iterations": [
+    {
+      "accumulation": "binary64",
+      "dimension": 2931,
+      "largest_original_scale": 423.5024740442138,
+      "maximum_scaled_pivot": 1.0,
+      "minimum_scaled_pivot": 0.0003006542218916425,
+      "smallest_original_scale": 0.7428124922643079,
+      "step": "initial_full_cholesky"
+    },
+    {
+      "binary64_gram_inf": 0.0007635159389988576,
+      "gauge_inf": 3.889992683525634e-08,
+      "passed": false,
+      "regular_vs_wide_inf": 7.972235039940135e-05,
+      "step": "certify_or_refine",
+      "wall_seconds": 149.20022722,
+      "wide_gram_inf": 0.0007690384203563284,
+      "wide_skew_inf": 1.369659028271214e-07
+    },
+    {
+      "binary64_gram_inf": 8.642540766299734e-05,
+      "gauge_inf": 3.3661962106634746e-12,
+      "passed": true,
+      "regular_vs_wide_inf": 8.641332687952067e-05,
+      "step": "certify_or_refine",
+      "wall_seconds": 150.30549194399987,
+      "wide_gram_inf": 1.0851097991055528e-07,
+      "wide_skew_inf": 1.274490914675738e-07
+    }
+  ],
+  "new_scalar_meridian_columns": 29,
+  "physical_eigenvalues_clipped": false,
+  "retained_signed_source_natural_matrix": "1e14b0d8414f0685fcce0f674e2e08fb2684303a1dea8e81ab15be454c6d88a6",
+  "whitened_gauge_maximum": 3.3661962106634746e-12
+}

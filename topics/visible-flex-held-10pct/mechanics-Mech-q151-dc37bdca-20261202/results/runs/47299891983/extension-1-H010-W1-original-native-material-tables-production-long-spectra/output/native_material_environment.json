@@ -1,0 +1,73 @@
+{
+  "matched": true,
+  "request_sha256": "0fa49955284e68cea491fab8810414778be551c3c99f6230ade14cc39a6772bc",
+  "original_W1": "8a38bbb1145a3895e87a11300bed493753b97e5646ff51ebdca8c98c642e6040",
+  "source_producer": "47289328048/1/H060-canonical-first5-full-fixed-phase-tangent-G3-G5/15820922454/7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b",
+  "source_revision": "38d7711485f948b7836353b7e193af361e4132a4",
+  "source_manifest_sha256": "a5c1b433fe4592e2e3218f29c038ec56ade454a41bcda71e2e5dd8528f5c47f9",
+  "capture_sha256": "27062ab84771b8a024ee26806551170700a9f2b9cbadeb859a3f921e20099c09",
+  "archive_member": "W1_native_material_capture/ritzgrid6_48_128_0.05000_2.npz",
+  "cache_sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+  "charts": {
+    "shoulder/1": {
+      "material": "4fac422917c86dafee2766bafcf9e70bcd570419d28af759b2f91c59eb53acf9",
+      "q": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+      "rows": 200,
+      "material_exact": true,
+      "q_exact": true
+    },
+    "cap/1": {
+      "material": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2",
+      "q": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+      "rows": 32,
+      "material_exact": true,
+      "q_exact": true
+    },
+    "shoulder/-1": {
+      "material": "69939f435ea740223fbb2707b056fe294af2b9e1160e33259358ac99d8a66b0d",
+      "q": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+      "rows": 200,
+      "material_exact": true,
+      "q_exact": true
+    },
+    "cap/-1": {
+      "material": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59",
+      "q": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+      "rows": 32,
+      "material_exact": true,
+      "q_exact": true
+    }
+  },
+  "captured_native_13_sha256": {
+    "q": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b",
+    "w": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4",
+    "d": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c",
+    "dq": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489",
+    "dqq": "01229014efef4979b4533f6319f436e107764f2b42a069b9ea0d89f2b44e3c76",
+    "side": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1",
+    "polar": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101",
+    "polq": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d",
+    "polqq": "3f80081f3ce384d1885715dee059e172368e58a7be8ddd3a11cc563532fd6c0e",
+    "y0": "a88ac7cef218aad20b0b667200296952991e70e6f64a8a37714c0e0b87ee17b8",
+    "yr": "9697611b41c2a5e28178acf40e52dcd9037bfc5fee40b96e9b575e7313c234f9",
+    "samples": "03ffa90370489d965775556e57e1cbf27560077f31cfedd550ade542a840e43a",
+    "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+  },
+  "official_raw_member_dtypes_sha256": {
+    "q.npy": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b",
+    "w.npy": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4",
+    "d.npy": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c",
+    "dq.npy": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489",
+    "dqq.npy": "01229014efef4979b4533f6319f436e107764f2b42a069b9ea0d89f2b44e3c76",
+    "side.npy": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1",
+    "polar.npy": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101",
+    "polq.npy": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d",
+    "polqq.npy": "3f80081f3ce384d1885715dee059e172368e58a7be8ddd3a11cc563532fd6c0e",
+    "y0.npy": "a88ac7cef218aad20b0b667200296952991e70e6f64a8a37714c0e0b87ee17b8",
+    "yr.npy": "9697611b41c2a5e28178acf40e52dcd9037bfc5fee40b96e9b575e7313c234f9",
+    "samples.npy": "03ffa90370489d965775556e57e1cbf27560077f31cfedd550ade542a840e43a"
+  },
+  "environment_probes": 0,
+  "source_grid_integrations": 0,
+  "source_note": "Four material tensors and four radial coordinate arrays were compared to the K41 historical measurements. Other native array identities are those of the actual captured grid."
+}
