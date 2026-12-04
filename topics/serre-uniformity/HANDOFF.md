@@ -4,9 +4,9 @@
 
 会话：Astra-serre-c6b3cebf-20261204（2026-12-04，UTC+8）。目标为所有非 CM $E/\mathbf Q$ 的绝对异常素数上界，或 $p\to\infty$ 的完整反例族。**未达完成标准；O0–O6 开放，持续研究。**
 
-- 公开根 README 全部18条、题 README、前 HANDOFF/open/log/notes及私库根 README 均完整读过。已读公开规则提交：`38c7da17c7a6db49451390af57576135f197b308`（2026-12-04 09:31:57 +08:00通过GitHub API比较两README，均无差异）。
-- 公开本地最近成功实际 pull/rebase 为08:42:55 +08，至e182b58b33d1dba75baada605d2b36f68d253382；两README无差。私库为08:23:55至b435076ba036a7ed4ddf8bc43939a791eb475559，根README无差。09:12 API核QUEUE仍“进行中（Astra-serre-c6b3cebf-20261204 / 2026-12-04）”；最初状态提交80834e7964e7fba727ea97b35d8c3fe920fff1f9。
-- 08:48起执行器持续502。只读Actions工作流 .github/workflows/serre-c6b3cebf-session-sync.yml 已准备实际部分克隆两库、pull/rebase、逐次核README和本题QUEUE；无研究计算、无仓库写入。09:15/18 Git-data推、09:21 contents更新后截至09:22尚无运行记录；未记成功，API不冒记pull。继续重试，取得真实成功收据再更新小时同步时间。
+- 公开根 README 全部18条、题 README、前 HANDOFF/open/log/notes及私库根 README 均完整读过。已读公开规则提交：`c20855f998575fdc47e3d245ddb7bf9db277f842`（2026-12-04 09:34:21 +08:00 API比较两README，均无差；另见下列实际pull读头）。
+- 最近实际pull在Actions终端完成：私库09:23:29 +08至00a479dede6bf6790c21b7f38560a7460966a266；公开09:23:31至fb691bb78269f4a2f59fd806928af4a71647ebad。三个README均无差，QUEUE仍本会话/日期进行中。更早09:20、09:21两轮也均成功，全部读头见[同步收据](notes/2026-12-04-actions-actual-repository-sync.md)。下一次实际pull须≤10:23:29，计划提前重跑只读job144738290110。
+- 本地08:48起仍502，最后本地公开pull为08:42:55、私库08:23:55；Actions成功不冒作本地树已更新。备用工作流 .github/workflows/serre-c6b3cebf-session-sync.yml 只读、无研究计算/仓库写入。run47243042009成功、artifact15792445427及ZIP SHA已收据；先前暂未显示run，现日志已核，不再列作未成功。
 - root独占Git/API写入；非快进立即pull/rebase、核两README差异再推，执行器失效时API按最新父头重建并检查lease。至少每小时实际pull；故障期间继续纸证和恢复。规则根blob b9484a599d60e395cafa7258690df32bca330fc2，题1bf78cae87a89b272c5da42263ddc2a9c062759b，私根f91824ac60d4bc6180e9920d249caacfde83f714。
 - Git新对象在_work/live_git_objects_0833/，旧已推/tmp alternate会随重置丢失；保原稿后可重建稀疏缓存。API已把R1884–86源notes替为指针，恢复时先保本地未跟踪完整原稿再pull。functions.store曾全失，不能作唯一保存。
 - 九份旧原稿曾被自动审批拒绝公开，留_work/pre_api_drafts_20261204_0617/，不重传；安全恢复e31eecf2。新审定证明逐条已推。研究计算仅GitHub Actions；唯一p983探针已DONE，不重跑/扩样。
