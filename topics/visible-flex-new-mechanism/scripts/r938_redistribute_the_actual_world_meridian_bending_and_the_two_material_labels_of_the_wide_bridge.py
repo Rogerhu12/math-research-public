@@ -111,7 +111,15 @@ def main():
             best=(assessment(current,B),z,current,0.)
             # Full values below the strict global order threshold get a separate
             # held reading. A uniform rescaling is only a line search.
-            for amp in op['fractions']:
+            limits=[1.,1.,float(surface.cert['azimuth'])]
+            caps=[]
+            for k,(family,idx,limit) in enumerate(zip(surface.F,surface.parts,limits,strict=True)):
+                old_size=family.exact_bound(z[idx],ds=int(k==1),du=int(k==2))
+                delta_size=family.exact_bound(D[idx],ds=int(k==1),du=int(k==2))
+                if delta_size:caps.append(float((space.rational(limit)-old_size)/delta_size))
+            safe=min(1.,.92*min(caps)) if caps else 1.
+            raw=surface.ordered(z+D);row.update(full_proposed_domain=raw,conservative_admissible_scale=safe)
+            for amp in sorted({float(q)*(1. if raw['passed'] else safe) for q in op['fractions']},reverse=True):
                 c=z+amp*D;gate=surface.ordered(c);t=dict(amplitude=amp,domain=gate);row['trials'].append(t)
                 if gate['passed']:
                     try:
