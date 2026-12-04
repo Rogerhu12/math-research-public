@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "D150-local45-zero-face-from-measured42p5-and-compare-outgoing45",
+      "script": "amplitude_D150_local45_zero_face_comparison_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_local45_actual_face_and_coarse_comparison_4f20805d.json",
+        "--plan-sha",
+        "1732fcfe13a00f1d70fe3d1088e8cac4566a26bf0720f9b5face72449e7f7b30",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "parent": {
+    "run": "47423309641",
+    "case": "contact-H040-soft-free270-2435-joined-actual-pressure-G5-newton",
+    "source_sha": "b3942a3ab329d765dc7852a2122821689450b42b",
+    "producer_sha256": "66ac333716c8266c8bbead98ccb93449cd24a132fe695c9ed44cce656469fd4d",
+    "job_id": 145357332736,
+    "artifact_id": 15896626214,
+    "zip_bytes": 1479974,
+    "zip_sha256": "b18fbfc13222a169b61822c84c1b154c0a315ef3ec905f89085507d9a841e191",
+    "receipt_path": "results/runs/47423309641/extension-1-contact-H040-soft-free270-2435-joined-actual-pressure-G5-newton/run.json",
+    "receipt_sha256": "1727a0d07a7e0c96d2bfa5ff9e39dd8922138c6ffd724ec2b18f6f6e6d48c6e9",
+    "args": [
+      "--registration",
+      "{task}/parameters/contact_H040_M16_pressure_actual2435_budget_4f20805d.json",
+      "--registration-sha256",
+      "d3678f8909d1dc2e717197332766b3dd7390fca1e7babbc660d1641667d7284d",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "14000",
+      "--tile-rings",
+      "4"
+    ],
+    "x_sha256": "4e988e6505eba08e9cb2839af56fe7c900c3525f24e416343b5360613ba499c4",
+    "d_sha256": "00f0b087d015f395093cc94d09ed70731d13f95f36150f9721838f29882c600e",
+    "projected_sha256": "e8f94eda8421f77c35911b822ef1caa159aec49b0a15f7b42dc2196a0c2ced6e",
+    "members": {
+      "pressure_summary.json": "d3f1989c04430e12fa219a51b07721e5d7a270b2e0edc7d3920e6eaeb9969d97",
+      "field/terminal.json": "f32017eb2db6b20c8baa32c5d8460a1f157b194baba80e08621f6e5b34107014",
+      "field/spectrum.json": "2cde81a0149ff2df991d520ca3c2bb58820964c3ebae40dfcc176f063f38dd14",
+      "field/progress.json": "c641baf3569e0067260d1b38551dde46edfe519b877e5bf9f2b4729c62bfbc8b",
+      "reference/identity.json": "6f05cdc48922410627b7ef5effcba8793ff2024e4e735b177f3583b7b6af4548",
+      "screen/identity.json": "4387e0fd243841cd814e6b2798e6cdcbe28cc5b929a4b281fe587247309254f5",
+      "field/states/080246c1a645dcb4c4a04b83f3143ef019373f97f0c7e05bc4878b6073dee010.npz": "080246c1a645dcb4c4a04b83f3143ef019373f97f0c7e05bc4878b6073dee010"
+    },
+    "producer_solver_step": "success"
+  },
+  "assembly_plan": "parameters/contact_H040_soft_free270_M16_twelve_phase_two_pressure_patches_4f20805d.json",
+  "assembly_plan_sha256": "743fda60a145b0da104f68ecaff6651a1cc978a5eb2238fdbec179f83605e92b",
+  "implementations": {
+    "contact_H040_pressure1024_correct_4f20805d.py": "4d63651eff2d3718a0b046b7dc700dd87362fd4a28e71fe607a6ba368e9c5570",
+    "contact_H040_pressure1024_measured_4f20805d.py": "3ff49ec371074419060b2ef9faa5048573b440800c4fe5311a030dc46d9ce70a",
+    "contact_H040_pressure_2435_source1024_4f20805d.py": "89d146609de969aa99dc5ee8e1b6dbf55f77b66af23b52c4088d6cf9863767b5",
+    "contact_H040_M16_pressure_footprint_correct_4f20805d.py": "1e6ede2c1bca5444bf7cfeb6721dfc4bdcd65bc0234768690ec1e96f133df324",
+    "contact_pressure_phase_stationary_4f20805d.py": "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b"
+  },
+  "scope": "On the original 2435-dimensional fixture and saved 512-angle equilibrium, measure the 1024-angle residual, correct only outside the original gate, and check both source axes at the resulting field. The 256-angle residual belongs to the old field and is not the 1024-angle start."
+}

@@ -1,0 +1,232 @@
+{
+  "schema": "q151-five-held-fields-direct-material-position-fit-v1",
+  "registration_sha256": "efc6974f1b841f50e99dccee80fde883fed87d39e1b3d2e477a17149903df031",
+  "geometry_files": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "material_grid": [
+    168,
+    128
+  ],
+  "material_rows_by_side_and_chart": [
+    {
+      "side": 1,
+      "chart": "shoulder",
+      "rows": 72
+    },
+    {
+      "side": 1,
+      "chart": "cap",
+      "rows": 12
+    },
+    {
+      "side": -1,
+      "chart": "shoulder",
+      "rows": 72
+    },
+    {
+      "side": -1,
+      "chart": "cap",
+      "rows": 12
+    }
+  ],
+  "normalized_area_weights_sha256": "42467b9c25a5691e792ca04fb9f5b489dee21efcbe7c4102370ab202a587518f",
+  "FFT_reference_samples": 256,
+  "direct_height_scale_mm": 60.88067725470119,
+  "polar_markers": true,
+  "area_weighted": true,
+  "additional_rigid_registration": false,
+  "natural_direct_to_archived_reference_RMS_mm": 6.837038419000723e-15,
+  "natural_max_node_difference_mm": 2.0097183471152322e-14,
+  "measured": [
+    {
+      "control": "0.6 fixed/free",
+      "index": 1,
+      "theta_deg": 5.0,
+      "actual_x_sha256": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164",
+      "actual_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "coefficient_count": 4131,
+      "reconstructed_position_sha256": "58bc9a95346531b53a83485ce6cdd29ab572e29f3dbb4793df9efea6d5d0ba08",
+      "terminal_sha256": "3b31d4d3a57c80a929aa2c0e386038023424994dcb6854b2e04a8f56c42213f7",
+      "material_second_harmonic_deg": -0.029694381201013316,
+      "FFT_source_prescribed_RMS_mm": 0.6335885073624253,
+      "FFT_source_fitted_RMS_mm": 0.0355175961484966,
+      "prescribed_phase": {
+        "alpha_deg": -5.0,
+        "FFT_RMS_mm": 0.6335885073624253,
+        "direct_RMS_mm": 0.6335885073624259,
+        "direct_minus_FFT_RMS_mm": 5.551115123125783e-16,
+        "reference_RMS_difference_mm": 3.358483614024181e-14,
+        "largest_reference_node_difference_mm": 1.0990467770183457e-13
+      },
+      "at_original_best_phase": {
+        "alpha_deg": 179.97060378194837,
+        "FFT_RMS_mm": 0.03551759614849647,
+        "direct_RMS_mm": 0.035517596148496346,
+        "direct_minus_FFT_RMS_mm": -1.249000902703301e-16,
+        "reference_RMS_difference_mm": 3.2760484511874725e-14,
+        "largest_reference_node_difference_mm": 1.2814417116311057e-13
+      },
+      "independently_fitted_direct_family": {
+        "alpha_deg_used": -0.029396218121827713,
+        "alpha_mod180_deg": 179.97060378187817,
+        "phase_change_from_FFT_best_deg": -7.02016222930979e-11,
+        "RMS_mm": 0.03551759614849564,
+        "seeding_phase_deg": 0.0
+      }
+    },
+    {
+      "control": "0.4 compliant/free",
+      "index": 59,
+      "theta_deg": 295,
+      "actual_x_sha256": "307e7352ab00ea448ce1479a4638e7af7b80f3dd9a64319a72f47845903f95d4",
+      "actual_d_sha256": "f7b2b60783b657ba4f36288b1a4093dd59fe91e30fd2f8846a4734e26d52fa50",
+      "coefficient_count": 639,
+      "reconstructed_position_sha256": "16096c50a04579bf4e9ca1a9baf2e15d72b1be4ee19b503584f24496fcd6b436",
+      "terminal_sha256": "adc532853ff5930e07e7127328ca8bb32eade22211339556aa8cf1dc5260d900",
+      "material_second_harmonic_deg": 33.896102163822796,
+      "FFT_source_prescribed_RMS_mm": 4.064506678067922,
+      "FFT_source_fitted_RMS_mm": 0.6191420793989582,
+      "prescribed_phase": {
+        "alpha_deg": -295,
+        "FFT_RMS_mm": 4.064506678067922,
+        "direct_RMS_mm": 4.0645066780679215,
+        "direct_minus_FFT_RMS_mm": -8.881784197001252e-16,
+        "reference_RMS_difference_mm": 6.091065291760603e-14,
+        "largest_reference_node_difference_mm": 2.378863659652667e-13
+      },
+      "at_original_best_phase": {
+        "alpha_deg": 33.900569363903614,
+        "FFT_RMS_mm": 0.619142079398958,
+        "direct_RMS_mm": 0.6191420793989578,
+        "direct_minus_FFT_RMS_mm": -2.220446049250313e-16,
+        "reference_RMS_difference_mm": 3.451825363509926e-14,
+        "largest_reference_node_difference_mm": 1.7082609558228307e-13
+      },
+      "independently_fitted_direct_family": {
+        "alpha_deg_used": 33.90056936404465,
+        "alpha_mod180_deg": 33.90056936404465,
+        "phase_change_from_FFT_best_deg": 1.4102852219366468e-10,
+        "RMS_mm": 0.6191420793989575,
+        "seeding_phase_deg": 35.0
+      }
+    },
+    {
+      "control": "0.8 compliant/sync",
+      "index": 9,
+      "theta_deg": 45.0,
+      "actual_x_sha256": "806b370282900ca61cd4d617749e26d65bbdd95bdd45a6eeac4bb5cc98cdbcfa",
+      "actual_d_sha256": "e912b8d8eba738b5d0774a532fa033e3cc917307901c4ee9c46e93647aa41cfe",
+      "coefficient_count": 639,
+      "reconstructed_position_sha256": "68e12ebfdd8c223d429b0de1028ced94a0a0ec932bbc797265418938693768bc",
+      "terminal_sha256": "c173fc6d3b0a820bd8d0e1e6938c5dbf88cd6d3309d0956a48747c1162f15f46",
+      "material_second_harmonic_deg": -6.3371858609081855,
+      "FFT_source_prescribed_RMS_mm": 4.818168040273234,
+      "FFT_source_fitted_RMS_mm": 0.49965949620711575,
+      "prescribed_phase": {
+        "alpha_deg": -45.0,
+        "FFT_RMS_mm": 4.818168040273234,
+        "direct_RMS_mm": 4.818168040273233,
+        "direct_minus_FFT_RMS_mm": -8.881784197001252e-16,
+        "reference_RMS_difference_mm": 2.36346133314959e-14,
+        "largest_reference_node_difference_mm": 1.3373520010445028e-13
+      },
+      "at_original_best_phase": {
+        "alpha_deg": 173.65976585686175,
+        "FFT_RMS_mm": 0.49965949620711575,
+        "direct_RMS_mm": 0.4996594962071166,
+        "direct_minus_FFT_RMS_mm": 8.326672684688674e-16,
+        "reference_RMS_difference_mm": 3.330429587666537e-14,
+        "largest_reference_node_difference_mm": 1.2058310082691391e-13
+      },
+      "independently_fitted_direct_family": {
+        "alpha_deg_used": 173.6597658569491,
+        "alpha_mod180_deg": 173.6597658569491,
+        "phase_change_from_FFT_best_deg": 8.733991307963151e-11,
+        "RMS_mm": 0.4996594962071163,
+        "seeding_phase_deg": 175.0
+      }
+    },
+    {
+      "control": "0.6 compliant/sync",
+      "index": 126,
+      "theta_deg": 90.0,
+      "actual_x_sha256": "fe84afd6e14b17a373b5872eb24fd4be39baf2c837780cfa3bf6e489828a6ce5",
+      "actual_d_sha256": "215d897e4ccfaefd0ea20ee59512f198d3b0ed5c971575562cc65cd7a27eab5f",
+      "coefficient_count": 639,
+      "reconstructed_position_sha256": "d25d4c1740aa3a4ad7b56221cd4f5b953bfc43200362a3760f2c051c67569155",
+      "terminal_sha256": "e95a95eeabc271a32ce43be11c6a9284894c0940e11ee68e12e34f2b6e864cb4",
+      "material_second_harmonic_deg": -89.99999987123807,
+      "FFT_source_prescribed_RMS_mm": 2.540655762151848,
+      "FFT_source_fitted_RMS_mm": 2.540655762151845,
+      "prescribed_phase": {
+        "alpha_deg": -90.0,
+        "FFT_RMS_mm": 2.540655762151846,
+        "direct_RMS_mm": 2.5406557621518457,
+        "direct_minus_FFT_RMS_mm": -4.440892098500626e-16,
+        "reference_RMS_difference_mm": 2.5072840255018776e-14,
+        "largest_reference_node_difference_mm": 1.2515459015903087e-13
+      },
+      "at_original_best_phase": {
+        "alpha_deg": 90.00000012836382,
+        "FFT_RMS_mm": 2.5406557621518435,
+        "direct_RMS_mm": 2.540655762151844,
+        "direct_minus_FFT_RMS_mm": 4.440892098500626e-16,
+        "reference_RMS_difference_mm": 3.025443889298669e-14,
+        "largest_reference_node_difference_mm": 1.2490201464208146e-13
+      },
+      "independently_fitted_direct_family": {
+        "alpha_deg_used": 90.00000012836382,
+        "alpha_mod180_deg": 90.00000012836382,
+        "phase_change_from_FFT_best_deg": 0.0,
+        "RMS_mm": 2.540655762151844,
+        "seeding_phase_deg": 90.0
+      }
+    },
+    {
+      "control": "0.6 compliant/free",
+      "index": 54,
+      "theta_deg": 270.0,
+      "actual_x_sha256": "b7877253b93da653c8440e3a731aa4de75bcabec73a88895b421bc5bb4b59813",
+      "actual_d_sha256": "caf3d4884b1a5e15b1a836dd2c6a8457a0579a1493586750a67c63603e61f5da",
+      "coefficient_count": 639,
+      "reconstructed_position_sha256": "68c100b05c19d9f83513145c91645123763e17cc094ce27e29c27bed583c3069",
+      "terminal_sha256": "f27a0c9f61a13cb33e6bab6cb715e06e4bbf9121976acfcd50c00969012b02db",
+      "material_second_harmonic_deg": -89.99999999999984,
+      "FFT_source_prescribed_RMS_mm": 2.540655762555818,
+      "FFT_source_fitted_RMS_mm": 2.5406557625558186,
+      "prescribed_phase": {
+        "alpha_deg": -270.0,
+        "FFT_RMS_mm": 2.540655762555818,
+        "direct_RMS_mm": 2.5406557625558195,
+        "direct_minus_FFT_RMS_mm": 1.3322676295501878e-15,
+        "reference_RMS_difference_mm": 4.915026891618052e-14,
+        "largest_reference_node_difference_mm": 1.6784457288590766e-13
+      },
+      "at_original_best_phase": {
+        "alpha_deg": 90.0000000000005,
+        "FFT_RMS_mm": 2.5406557625558186,
+        "direct_RMS_mm": 2.54065576255582,
+        "direct_minus_FFT_RMS_mm": 1.3322676295501878e-15,
+        "reference_RMS_difference_mm": 2.885652049229565e-14,
+        "largest_reference_node_difference_mm": 1.156679772130055e-13
+      },
+      "independently_fitted_direct_family": {
+        "alpha_deg_used": 90.00000000000055,
+        "alpha_mod180_deg": 90.00000000000055,
+        "phase_change_from_FFT_best_deg": 5.684341886080802e-14,
+        "RMS_mm": 2.54065576255582,
+        "seeding_phase_deg": 90.0
+      }
+    }
+  ],
+  "scope": "The five held coefficient vectors and pad travels are unchanged. Each comparison uses both hemispheres, the same material nodes, hand frame and natural area weights. Angles are position fits modulo 180 degrees. The scalar position objective uses 36 direct Q151Geometry reference states and one bounded refinement for each measured field. No shell energy, reaction, contact equilibrium, strain or stability is inferred from a positional RMS.",
+  "reproduction": {
+    "geometry": "Canonical input paths and SHA256 are listed in the registration.",
+    "archives": "Save each registered original Actions artifact as ARTIFACT_ID.zip in the archives directory.",
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/contact_five_actual_material_positions_direct_isometry_4f20805d.py --base . --plan parameters/contact_five_actual_material_positions_direct_isometry_4f20805d.json --canonical /path/to/canonical-cache --archives /path/to/verified-archives --out direct_checks.json"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "predecessor": {
+    "run": "47391155818",
+    "case": "contact-H040-fixed-free-out75-K24-12phase-from-real-budget",
+    "source_sha": "225397806b71a80137a732d717d33462dbf760c7",
+    "job_id": 145244651707,
+    "receipt_path": "results/runs/47391155818/extension-1-contact-H040-fixed-free-out75-K24-12phase-from-real-budget/run.json",
+    "receipt_sha256": "4b3969ef9df6ed01f00c41e1ffe0e0a09069c177d84049f1604896765baf00d8",
+    "artifact_id": 15896386250,
+    "zip_sha256": "6d4080e5ae5a165059fa7dc89841708175ea8fe9d525177b220cfe39d4a12bad",
+    "zip_bytes": 376006,
+    "producer_solver_step": "failure",
+    "producer_sha256": "838f67b1d1d82c94120ecfc68d0940b8644453520b14d822695a52080aa8702e"
+  },
+  "actual_history": {
+    "h_mm": 0.4,
+    "gap": "fixed",
+    "end": "free",
+    "theta_deg": 75,
+    "index": 15,
+    "direction": "increasing",
+    "K": 24,
+    "M": 8,
+    "added_phase_columns": 12,
+    "coefficient_count": 1251,
+    "permitted_count": 1245
+  },
+  "accepted_field": {
+    "state_sha256": "3fbd373ba2f6db92db972a3ac174b2d728951c1ade3c1953a0ce37c4b743d733",
+    "x_sha256": "8f66d5bc88e43193e49030ccf3944fb5f5bf5bd21a104bab56c0221ea56f70c6",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "shell_gradient_sha256": "0ed8e49311feca060f628ddc5f526d4adfe8b018b8c8b4e067de7b24fd0c7f02",
+    "optimizer_sha256": "752768c961e6432e4d2d616a46f450fcb6f15027c97e36db30f210373bd60304",
+    "source_rule": "g5t512",
+    "full_residual_inf": 1.66639644499585,
+    "full_residual_l2": 3.8339050365512555,
+    "starting_full_residual_inf": 2.845663084919501,
+    "nonstationary": true
+  },
+  "scope": "Last accepted budget iteration. There is no stationarity or stability classification for this endpoint."
+}

@@ -1,0 +1,157 @@
+{
+  "producer": "47391155818/1/H060-five-actual-half-fields-measured-joint-material-strided-resume/15893669335/c9ca06e36ad13bae6aa481ab172aede4f530195dd03c330dd47b675614362d00",
+  "job_id": 145244651889,
+  "manifest_bytes": 16001,
+  "manifest_sha256": "0863a9dc6044d4da8b192c519341d0653270ab42ab2967c153c123d077f43543",
+  "entry_sha256": "1184d2d67628c9dff2c1ce0f330fa95c0f4d9c6e93b1961b2b942f33fdbff011",
+  "source_sha": "225397806b71a80137a732d717d33462dbf760c7",
+  "actual_fields": [
+    {
+      "degree": 0,
+      "source_parent_x_sha256": "a9e7b84b5592555cbf517ae65b183b862ff3b8a7c5ee45b7c7f6f30db7ec0c23",
+      "progress_sha256": "df51ebd6019ff71f69dd87e0c5bef3a6381299b1177520fc5a224a8e6f0c08af",
+      "field": {
+        "member": "fields/a0/states/fd07332b89ea9e67f323532bd602875342352aea9fb8ad8d61eebe0d19eb8353.npz",
+        "x_sha256": "fd07332b89ea9e67f323532bd602875342352aea9fb8ad8d61eebe0d19eb8353",
+        "npz_sha256": "8ee62a24ed24cf807b8bf1012077492e54ce8669d21749d923c1e99782cac48c",
+        "iteration": 13
+      },
+      "first_G3": {
+        "iteration": 0,
+        "U_J": 0.012507850716516094,
+        "full_inf": 0.02589871589286076,
+        "retained_L1_inf": 0.0000017419868225684513,
+        "accepted_step": 0.5
+      },
+      "last_G3": {
+        "iteration": 13,
+        "U_J": 0.012507153677740511,
+        "full_inf": 0.012715893049776097,
+        "retained_L1_inf": 0.0027893385998142045
+      }
+    },
+    {
+      "degree": 30,
+      "source_parent_x_sha256": "7fd12fd9e7115f3f61d6d5914d373636f3e5a831260997c130503abd560b04ef",
+      "progress_sha256": "15a4f75b1cd09b0688dc158c618a3e6446f7d2ee8fb9fdcbf3d86b9277eae9a9",
+      "field": {
+        "member": "fields/a30/states/196b69f2feb635ab7213ae9b68af3c898604014b57831b639715cd9a1398c45b.npz",
+        "x_sha256": "196b69f2feb635ab7213ae9b68af3c898604014b57831b639715cd9a1398c45b",
+        "npz_sha256": "030f5695ffadb76f125e4860f752a1aeb068970bb1ad27f29815fc5754aa4f11",
+        "iteration": 14
+      },
+      "first_G3": {
+        "iteration": 0,
+        "U_J": 0.03414315159006049,
+        "full_inf": 0.016858534434863598,
+        "retained_L1_inf": 0.0000019256864213942373,
+        "accepted_step": 0.125
+      },
+      "last_G3": {
+        "iteration": 14,
+        "U_J": 0.03414295683104424,
+        "full_inf": 0.014123779967396067,
+        "retained_L1_inf": 0.002779337672501648
+      }
+    },
+    {
+      "degree": 45,
+      "source_parent_x_sha256": "ecfb9530c32d27e5ac0500b281c306ab93598dd68a0bc1a17a76b7a7750915d5",
+      "progress_sha256": "a8854a3caa71eeaa0b9886cb8c1f89b27c1519466550c69d282544fc5e551c8e",
+      "field": {
+        "member": "fields/a45/states/5571c480fe5d9207a2f1a69bd056ca6942c3f952361b65a87c10063c4bca8599.npz",
+        "x_sha256": "5571c480fe5d9207a2f1a69bd056ca6942c3f952361b65a87c10063c4bca8599",
+        "npz_sha256": "c5a28c39452c2c6492449129e1062cdc2e3bbca883121ba9c642826c9309b1c0",
+        "iteration": 14
+      },
+      "first_G3": {
+        "iteration": 0,
+        "U_J": 0.05423629092059531,
+        "full_inf": 0.013888627968216521,
+        "retained_L1_inf": 0.000001815252077935455,
+        "accepted_step": 0.25
+      },
+      "last_G3": {
+        "iteration": 14,
+        "U_J": 0.054236151382414166,
+        "full_inf": 0.010224184069938294,
+        "retained_L1_inf": 0.004895205920925564
+      }
+    },
+    {
+      "degree": 60,
+      "source_parent_x_sha256": "1a8652c0987d4cf0a5dcb5977b6bc443840fe792c6bdd0bd69374ab13d9342f6",
+      "progress_sha256": "9a88c368b306f88e37c9c2e2854a5a1094cbe73835f80c173fba175c18ef9fd6",
+      "field": {
+        "member": "fields/a60/states/54a4361eeed43073475f1019b90e7230f0a21bbbed67e6851c04e3307096f7b4.npz",
+        "x_sha256": "54a4361eeed43073475f1019b90e7230f0a21bbbed67e6851c04e3307096f7b4",
+        "npz_sha256": "a89b38041bf92fce0e80dccf53ea69fd39aaa0724c4b1275f2cf280d4560d0cc",
+        "iteration": 14
+      },
+      "first_G3": {
+        "iteration": 0,
+        "U_J": 0.07313628596292486,
+        "full_inf": 0.017731299756482136,
+        "retained_L1_inf": 0.0000017855953790285943,
+        "accepted_step": 0.125
+      },
+      "last_G3": {
+        "iteration": 14,
+        "U_J": 0.07313615660063653,
+        "full_inf": 0.014581134974073054,
+        "retained_L1_inf": 0.004685602935015187
+      }
+    },
+    {
+      "degree": 90,
+      "source_parent_x_sha256": "e6840a2cef603a735fb60ea55d82d40175145a814d039fe09caa9f9553be456e",
+      "progress_sha256": "6735c205607238402b8639648d206a668d05c12b0118679b41b5f2aa6a36882b",
+      "field": {
+        "member": "fields/a90/states/cf9b65f5f58ce399eccf72ba4f0970da3025ad4e28a0ac0d4d45385f00914f35.npz",
+        "x_sha256": "cf9b65f5f58ce399eccf72ba4f0970da3025ad4e28a0ac0d4d45385f00914f35",
+        "npz_sha256": "313ce0960ced6c4191658dd3f06063c2007ff353e38b85fd1d43845fe3476f25",
+        "iteration": 14
+      },
+      "first_G3": {
+        "iteration": 0,
+        "U_J": 0.09106476727663626,
+        "full_inf": 0.017335865573825625,
+        "retained_L1_inf": 0.00000123151093488662,
+        "accepted_step": 0.25
+      },
+      "last_G3": {
+        "iteration": 14,
+        "U_J": 0.09106457425692285,
+        "full_inf": 0.01279640156026646,
+        "retained_L1_inf": 0.0020623458983211624
+      }
+    }
+  ],
+  "source_stop": {
+    "plan_sha256": "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+    "kind": "TimeoutError",
+    "reason": "Saved unfinished independent field corrections/readbacks"
+  },
+  "completed_G5_fields": 0,
+  "physical_gradients_and_BFGS_inverse_stored": false,
+  "transport": {
+    "calls": 277408,
+    "original_sample_calls": 332,
+    "cache_hits": 277076,
+    "writes": 332,
+    "raw_bytes_written": 3989825792,
+    "stored_bytes": 2421533931,
+    "written_array_count": 18592,
+    "original_sample_seconds": 285.4383930969994,
+    "write_seconds": 58.933229946000125,
+    "read_seconds": 13955.750739979743,
+    "io_fallbacks": 0,
+    "layout_fallbacks": 0,
+    "space_fallbacks": 0,
+    "cache_corruption_fallbacks": 0,
+    "failures": []
+  },
+  "source_kind": "Actual iterates in the 3009-coordinate material space at five fixed half-amplitude controls.",
+  "physical_plan_sha256": "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+  "execution_plan_sha256": "7bf41dc39ff622fe3056978fb0819b30276456fb97c44d97a5ab9dfbdecd85db"
+}

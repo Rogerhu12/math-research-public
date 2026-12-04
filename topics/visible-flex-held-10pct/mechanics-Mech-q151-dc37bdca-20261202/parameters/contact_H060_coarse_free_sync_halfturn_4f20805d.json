@@ -1,0 +1,38 @@
+{
+  "free": {
+    "run": "47350839421",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "artifact_id": 15857421710,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "zip_bytes": 86712983,
+    "x": "b7877253b93da653c8440e3a731aa4de75bcabec73a88895b421bc5bb4b59813",
+    "d": "caf3d4884b1a5e15b1a836dd2c6a8457a0579a1493586750a67c63603e61f5da",
+    "terminal_sha256": "f27a0c9f61a13cb33e6bab6cb715e06e4bbf9121976acfcd50c00969012b02db"
+  },
+  "sync": {
+    "run": "47408445327",
+    "case": "contact-H060-soft-sync-return90-actual-634-current-G5-Newton",
+    "artifact_id": 15889864231,
+    "zip_sha256": "3ba9765f26c23e584ee678f8de1f7a049ad832264c6ec00bdeb015544ff9ccaf",
+    "zip_bytes": 56802,
+    "x": "fe84afd6e14b17a373b5872eb24fd4be39baf2c837780cfa3bf6e489828a6ce5",
+    "d": "215d897e4ccfaefd0ea20ee59512f198d3b0ed5c971575562cc65cd7a27eab5f",
+    "terminal_sha256": "e95a95eeabc271a32ce43be11c6a9284894c0940e11ee68e12e34f2b6e864cb4"
+  },
+  "free_cycle": {
+    "run": "46926975423",
+    "case": "contact-h060-compliant-free-L2",
+    "artifact_id": 15651655783,
+    "zip_sha256": "2556a520cacb953b8046b02fb404ee32de8c2775700ea2e990dffcd72ca3ed82",
+    "zip_bytes": 1355394
+  },
+  "sync_cycle": {
+    "run": "46926975423",
+    "case": "contact-h060-compliant-sync-L2",
+    "artifact_id": 15642571593,
+    "zip_sha256": "8e2d8c4207ee09dce5acf5aa985cfbaeee9622460232e3a2d86048ddc31c6124",
+    "zip_bytes": 1373015
+  },
+  "common_frame_sha256": "de5dd1f3099d6167d3aa7dba78d9db8d137dc5839f6a38d569573d7acfdb7790",
+  "capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+}

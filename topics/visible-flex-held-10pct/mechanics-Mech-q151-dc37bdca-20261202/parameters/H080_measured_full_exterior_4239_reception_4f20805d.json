@@ -1,0 +1,26 @@
+{
+  "directory": "results/runs/47432932029/extension-1-H080-full90-retained-4107-two-measured-exterior-shoulders-4239",
+  "run_id": 47432932029,
+  "case": "H080-full90-retained-4107-two-measured-exterior-shoulders-4239",
+  "job_id": 145390705290,
+  "source_sha": "5d40dfef8d69bcdf3801e8e2c60dd0e33b3bc20c",
+  "entry_sha256": "0b6815ed7a1b59c21efd3efcc0ca7a2c7703209c9b11d7e84062f5163a9a5d88",
+  "plan": "parameters/amplitude_H080_full_4107_to4239_measured_exterior_4f20805d.json",
+  "plan_sha256": "ed69f4bc68bbff7f4035c9b977efd59f145be5577d210695fb18e9a477ba427b",
+  "manifest_sha256": "cd182aa65ec2cb0942976f61e4ec68e90cf8b389e4a2b979c71685c3e87626ef",
+  "artifact_id": 15894852970,
+  "zip_bytes": 156303921,
+  "zip_sha256": "a285b09464a447e86724d5dd31943002ee9c5e0164ee2590610df03b60f33a55",
+  "parent_receipt": "results/source_receipts/five_actual_same_control_4503_4107_3975_meridian_fields_4f20805d.json",
+  "parent_receipt_sha256": "3606a2aaa94e6f5d6b351e18564bc70d998dd543ee578031083a7fd43abe2bee",
+  "location_receipt": "results/source_receipts/H080_measured_full_3711_4107_exterior_location_4f20805d.json",
+  "location_receipt_sha256": "6ba086e341559f4cfb961a0ce24a373aa220ae35b9355d73a9326d456d4f2d74",
+  "parent_full_reference": [
+    "results/runs/47417867513/extension-1-H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid/output/physical_metric.json",
+    "ef6fab86012c0ea8092d8a940d8df530788f694b533829cb38baf131e27457c4"
+  ],
+  "parent_restricted_reference": [
+    "results/runs/47417867513/extension-1-H020-zero-H080-full-4107-shoulder-states-from-archived-native-grid/output/shoulder_only_reference.json",
+    "38eb9a05f99116337dd54fd68cdfceded49ef9cf87cddcad1c272a814b2bf63e"
+  ]
+}

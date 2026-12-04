@@ -1,0 +1,22 @@
+{
+  "name": "H060-five-actual-half-fields-private-mapped-G3-correction",
+  "script": "amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.json",
+    "--plan-sha",
+    "8999457e8e5c62f48187006a9774a128ce33ed0f75ff6ed6afacaf724a5bbecf",
+    "--minutes",
+    "269",
+    "--max-steps",
+    "60",
+    "--resume",
+    "47391155818/1/H060-five-actual-half-fields-measured-joint-material-strided-resume/15893669335/c9ca06e36ad13bae6aa481ab172aede4f530195dd03c330dd47b675614362d00"
+  ]
+}

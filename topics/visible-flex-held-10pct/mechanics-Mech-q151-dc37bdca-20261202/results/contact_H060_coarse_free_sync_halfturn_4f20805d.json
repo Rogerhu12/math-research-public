@@ -1,0 +1,233 @@
+{
+  "official_sources": {
+    "free": {
+      "run": "47350839421",
+      "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+      "artifact_id": 15857421710,
+      "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+      "zip_bytes": 86712983,
+      "x": "b7877253b93da653c8440e3a731aa4de75bcabec73a88895b421bc5bb4b59813",
+      "d": "caf3d4884b1a5e15b1a836dd2c6a8457a0579a1493586750a67c63603e61f5da",
+      "terminal_sha256": "f27a0c9f61a13cb33e6bab6cb715e06e4bbf9121976acfcd50c00969012b02db"
+    },
+    "sync": {
+      "run": "47408445327",
+      "case": "contact-H060-soft-sync-return90-actual-634-current-G5-Newton",
+      "artifact_id": 15889864231,
+      "zip_sha256": "3ba9765f26c23e584ee678f8de1f7a049ad832264c6ec00bdeb015544ff9ccaf",
+      "zip_bytes": 56802,
+      "x": "fe84afd6e14b17a373b5872eb24fd4be39baf2c837780cfa3bf6e489828a6ce5",
+      "d": "215d897e4ccfaefd0ea20ee59512f198d3b0ed5c971575562cc65cd7a27eab5f",
+      "terminal_sha256": "e95a95eeabc271a32ce43be11c6a9284894c0940e11ee68e12e34f2b6e864cb4"
+    },
+    "free_cycle": {
+      "run": "46926975423",
+      "case": "contact-h060-compliant-free-L2",
+      "artifact_id": 15651655783,
+      "zip_sha256": "2556a520cacb953b8046b02fb404ee32de8c2775700ea2e990dffcd72ca3ed82",
+      "zip_bytes": 1355394
+    },
+    "sync_cycle": {
+      "run": "46926975423",
+      "case": "contact-h060-compliant-sync-L2",
+      "artifact_id": 15642571593,
+      "zip_sha256": "8e2d8c4207ee09dce5acf5aa985cfbaeee9622460232e3a2d86048ddc31c6124",
+      "zip_bytes": 1373015
+    },
+    "common_frame_sha256": "de5dd1f3099d6167d3aa7dba78d9db8d137dc5839f6a38d569573d7acfdb7790",
+    "capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  },
+  "compared_history_indices": [
+    54,
+    126
+  ],
+  "actual_history_x": [
+    "b7877253b93da653c8440e3a731aa4de75bcabec73a88895b421bc5bb4b59813",
+    "fe84afd6e14b17a373b5872eb24fd4be39baf2c837780cfa3bf6e489828a6ce5"
+  ],
+  "material_jets": {
+    "order": [
+      "position",
+      "q",
+      "u",
+      "qq",
+      "qu",
+      "uu"
+    ],
+    "native_grid": [
+      168,
+      128
+    ],
+    "rms_euclidean_weighted": [
+      1.469085038002866e-08,
+      1.2067890686214915e-08,
+      1.0432348964410022e-08,
+      4.185834904560226e-08,
+      2.5637053908569845e-08,
+      6.338026482352742e-08
+    ],
+    "max_node_euclidean": [
+      2.434469566983352e-08,
+      3.331469426895913e-08,
+      5.351517982230632e-08,
+      2.128074586940838e-07,
+      2.0419452707805005e-07,
+      7.892688163887995e-07
+    ],
+    "free_rms": [
+      80.25443449955087,
+      60.88321143718188,
+      62.22550408536726,
+      99.80303081786059,
+      37.144504884020876,
+      62.31661145090984
+    ],
+    "sync_rms": [
+      80.25443449873026,
+      60.88321143673351,
+      62.22550408504594,
+      99.80303082157154,
+      37.14450488427497,
+      62.316611450649475
+    ],
+    "same_coordinates": false,
+    "x_difference_l2": 1.533363784127631e-07
+  },
+  "pad_centers": {
+    "free_rest_mm": [
+      [
+        5.326432419931566e-15,
+        62.09361115056326,
+        0.0
+      ],
+      [
+        -1.5991534686222224e-14,
+        -62.09361115056326,
+        0.0
+      ]
+    ],
+    "sync_rest_mm": [
+      [
+        5.326432419931566e-15,
+        62.09361115056326,
+        0.0
+      ],
+      [
+        -1.5991534686222224e-14,
+        -62.09361115056326,
+        0.0
+      ]
+    ],
+    "half_turn_and_exchange_rest_difference_mm": [
+      [
+        1.0665102266290658e-14,
+        0.0,
+        0.0
+      ],
+      [
+        1.0665102266290658e-14,
+        0.0,
+        0.0
+      ]
+    ],
+    "actual_free_travels_mapped_center_difference_mm": [
+      [
+        1.0665102266290658e-14,
+        0.0,
+        0.0
+      ],
+      [
+        1.0665102266290658e-14,
+        0.0,
+        0.0
+      ]
+    ],
+    "residual_max_mm": 1.0665102266290658e-14
+  },
+  "control_and_derivatives": {
+    "six_from_free": [
+      1.7656739158927363e-20,
+      2.379219189830786e-20,
+      5.215900033648196e-16,
+      -1.0651729980753487e-21,
+      -1.2606344799807333e-21,
+      -2.0299608183080788e-17
+    ],
+    "seven_from_free": [
+      1.7656739158927363e-20,
+      2.379219189830786e-20,
+      5.215900033648196e-16,
+      -1.0651729980753487e-21,
+      -1.2606344799807333e-21,
+      -2.0299608183080788e-17,
+      -4.2237790090668616e-17
+    ],
+    "six_from_sync": [
+      1.3419397485130745e-17,
+      7.89111184056269e-20,
+      1.7276246777303496e-16,
+      -1.2735012646315241e-20,
+      1.647098383754012e-19,
+      1.3061375130558827e-17
+    ],
+    "seven_from_sync": [
+      1.3419397485130745e-17,
+      7.89111184056269e-20,
+      1.7276246777303496e-16,
+      -1.2735012646315241e-20,
+      1.647098383754012e-19,
+      1.3061375130558827e-17,
+      4.347076735537727e-17
+    ],
+    "archived_free_g_inf": 2.633499768097715e-06,
+    "archived_sync_g_inf": 2.2552363356995436e-07,
+    "free_to_sync_g_inf_with_matched_contact": 2.6334997680963054e-06,
+    "sync_to_free_g_inf_with_matched_contact": 2.2552363357049646e-07,
+    "free_frame_to_sync_spectral_range": [
+      0.9999999999525794,
+      1.0000000000986013
+    ],
+    "sync_in_free_relative_matrix_residual": 6.1588946691677755e-15,
+    "subspace_dimensions": [
+      633,
+      632
+    ],
+    "free_H0_metric_identity_error": 6.866090696333287e-11,
+    "sync_H0_metric_identity_error": 1.327478127421955e-10
+  },
+  "independent_finger_travels": {
+    "old_free": [
+      5.962831719475181,
+      5.96283171947518
+    ],
+    "old_sync": [
+      5.962831722736936,
+      5.962831714106376
+    ],
+    "swapped_free_minus_actual_sync": [
+      -3.261755310290937e-09,
+      5.368804956162876e-09
+    ],
+    "between_history_shell_gradient_difference_l2": 1.949865470180807e-05,
+    "between_history_contact_gradient_difference_l2": 2.9198504796439186e-08,
+    "spring_swap_difference": [
+      -3.261755310290937e-09,
+      5.368804956162876e-09
+    ]
+  },
+  "free_spectrum": {
+    "dimension": 635,
+    "classification": "resolved_positive",
+    "active_side_lowest": 0.0026759203461874186,
+    "tolerance": 0.0002,
+    "projected_inf": 2.63349976670213e-06
+  },
+  "sync_spectrum": {
+    "dimension": 634,
+    "classification": "resolved_positive",
+    "active_side_lowest": 0.002676014767781613,
+    "tolerance": 0.0002,
+    "projected_inf": 2.255236317694198e-07
+  },
+  "scope": "Comparison of two actual coarse-pad states at common material coordinates. The half-turn exchanges the spherical pad labels and their travels. The projected-gradient calculation is an algebraic replay of saved derivatives; it does not recompute contact at changed centers. It neither identifies the two historical paths nor classifies any new fine-pad field."
+}

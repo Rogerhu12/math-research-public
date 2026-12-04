@@ -1,0 +1,108 @@
+{
+  "rows": [
+    {
+      "control": "0.6 fixed/free",
+      "run": "47332887695",
+      "path": "results/runs/47332887695/extension-1-contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase/output/field/terminal.json",
+      "sha256": "3b31d4d3a57c80a929aa2c0e386038023424994dcb6854b2e04a8f56c42213f7",
+      "x_sha256": "8297a1db3b8d22cc9ab69547a296c68e755fff964dea676a1d8ff871ed6c6164",
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "id": 15852694374,
+      "zip_bytes": 965658,
+      "sha": "998ba43823ef1858a1263f800405597b831cc86988a723d7a4a740fbf5c330d6",
+      "case": "contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase",
+      "manifest": "results/runs/47332887695/extension-1-contact-H060-fixed-natural-5-and-10-plus-independent30-direct-phase/run.json",
+      "manifest_sha256": "e38dd3f87da2ffc38353b4279bd1e53449b5a711deddd9904347e87354e0cf2f",
+      "terminal_member": "field/terminal.json",
+      "endpoint_member": "field/states/26e0c59c11aae5e14af87ce6bbc9d586305ccdad4d4590d540100d1ea9d50819.npz",
+      "endpoint_sha256": "26e0c59c11aae5e14af87ce6bbc9d586305ccdad4d4590d540100d1ea9d50819"
+    },
+    {
+      "control": "0.4 compliant/free",
+      "run": "47387579401",
+      "path": "results/runs/47387579401/extension-1-contact-H040-soft-free-two-actual-fine-pad-extrema-plus-12-material-directions/output/fields/force_candidate/terminal.json",
+      "sha256": "adc532853ff5930e07e7127328ca8bb32eade22211339556aa8cf1dc5260d900",
+      "x_sha256": "307e7352ab00ea448ce1479a4638e7af7b80f3dd9a64319a72f47845903f95d4",
+      "d_sha256": "f7b2b60783b657ba4f36288b1a4093dd59fe91e30fd2f8846a4734e26d52fa50",
+      "id": 15895030767,
+      "zip_bytes": 6280320,
+      "sha": "dfc1b3f85157d7c8b2afa83794991ae85acc6eec8161495f7998b36e701d858d",
+      "case": "contact-H040-soft-free-two-actual-fine-pad-extrema-plus-12-material-directions",
+      "manifest": "results/runs/47387579401/extension-1-contact-H040-soft-free-two-actual-fine-pad-extrema-plus-12-material-directions/run.json",
+      "manifest_sha256": "6842b00ab842dea03b93c9b83088bb26c15d481b47edf495402be0725b619b1c",
+      "terminal_member": "fields/force_candidate/terminal.json",
+      "endpoint_member": "fields/force_candidate/states/5e7ee9f5b3082b78e362f664874ece2d5d7cb21552363511f38a2289420919f1.npz",
+      "endpoint_sha256": "5e7ee9f5b3082b78e362f664874ece2d5d7cb21552363511f38a2289420919f1"
+    },
+    {
+      "control": "0.8 compliant/sync",
+      "run": "47398254849",
+      "path": "results/runs/47398254849/extension-1-contact-H080-soft-sync-actual-held45-from-final-measured-G5-state/output/field/terminal.json",
+      "sha256": "c173fc6d3b0a820bd8d0e1e6938c5dbf88cd6d3309d0956a48747c1162f15f46",
+      "x_sha256": "806b370282900ca61cd4d617749e26d65bbdd95bdd45a6eeac4bb5cc98cdbcfa",
+      "d_sha256": "e912b8d8eba738b5d0774a532fa033e3cc917307901c4ee9c46e93647aa41cfe",
+      "id": 15892811315,
+      "zip_bytes": 56185,
+      "sha": "b5ff498ff7da77565ed6b6a92af12a4e5a0ef1dab71edcb1adf12ba595957e9f",
+      "case": "contact-H080-soft-sync-actual-held45-from-final-measured-G5-state",
+      "manifest": "results/runs/47398254849/extension-1-contact-H080-soft-sync-actual-held45-from-final-measured-G5-state/run.json",
+      "manifest_sha256": "849b0109160dd349871e98e0b298f672a2f42bb10b67819d7240dac70fcf31d6",
+      "terminal_member": "field/terminal.json",
+      "endpoint_member": "field/states/d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639.npz",
+      "endpoint_sha256": "d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639"
+    },
+    {
+      "control": "0.6 compliant/sync",
+      "run": "47408445327",
+      "path": "results/runs/47408445327/extension-1-contact-H060-soft-sync-return90-actual-634-current-G5-Newton/output/field/terminal.json",
+      "sha256": "e95a95eeabc271a32ce43be11c6a9284894c0940e11ee68e12e34f2b6e864cb4",
+      "x_sha256": "fe84afd6e14b17a373b5872eb24fd4be39baf2c837780cfa3bf6e489828a6ce5",
+      "d_sha256": "215d897e4ccfaefd0ea20ee59512f198d3b0ed5c971575562cc65cd7a27eab5f",
+      "id": 15889864231,
+      "zip_bytes": 56802,
+      "sha": "3ba9765f26c23e584ee678f8de1f7a049ad832264c6ec00bdeb015544ff9ccaf",
+      "case": "contact-H060-soft-sync-return90-actual-634-current-G5-Newton",
+      "manifest": "results/runs/47408445327/extension-1-contact-H060-soft-sync-return90-actual-634-current-G5-Newton/run.json",
+      "manifest_sha256": "45dc96be1f745a76f97d3a52662d1804edb3aa0eb7132147bc5f1684da0735b5",
+      "terminal_member": "field/terminal.json",
+      "endpoint_member": "field/states/6652f239b5ec5e9c3fae49d38b4ab051b7620625b149c42c666aa0480ab5208b.npz",
+      "endpoint_sha256": "6652f239b5ec5e9c3fae49d38b4ab051b7620625b149c42c666aa0480ab5208b"
+    },
+    {
+      "control": "0.6 compliant/free",
+      "run": "47350839421",
+      "path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/output/fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/terminal.json",
+      "sha256": "f27a0c9f61a13cb33e6bab6cb715e06e4bbf9121976acfcd50c00969012b02db",
+      "x_sha256": "b7877253b93da653c8440e3a731aa4de75bcabec73a88895b421bc5bb4b59813",
+      "d_sha256": "caf3d4884b1a5e15b1a836dd2c6a8457a0579a1493586750a67c63603e61f5da",
+      "id": 15857421710,
+      "zip_bytes": 86712983,
+      "sha": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+      "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+      "manifest": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+      "manifest_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+      "terminal_member": "fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/terminal.json",
+      "endpoint_member": "fields/h060-compliant-free-54/current_5cac6fa0f1d113b82e739fa0b721c7559e41cab8b8c28e866a2324ef8879e3f3/states/05ac99fd31b0b01cc601e255616602aed495365de645fdfee74fb6882ed67d2f.npz",
+      "endpoint_sha256": "05ac99fd31b0b01cc601e255616602aed495365de645fdfee74fb6882ed67d2f"
+    }
+  ],
+  "old_fit_source": {
+    "path": "parameters/contact_held_family_fit_received_4f20805d.json",
+    "sha256": "39a4129cbfd9e7dc33afeaf12d5df2c5d717761895df4f1c63e66e9013a7d443"
+  },
+  "canonical_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "operators": {
+    "contact_cycle_4f20805d.py": "066ad2493370edae801cdb2233e1483107f9e6d6802229425628f94c2f1c9a7e",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "contact_five_held_material_positions_4f20805d.py": "7d32bf48336678dbc1475faff8c0dfb69494b124a26bbff7cf376eb23d90478d"
+  },
+  "geometry_archive_id": 15857421710,
+  "geometry_capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+}

@@ -21578,7 +21578,8 @@
       "request_sha256": "c9642dad5ca71859e7a900a9b96c999a29a90d243dacdc9b53ce22c895597dbe",
       "publication_commit": "5d40dfef8d69bcdf3801e8e2c60dd0e33b3bc20c",
       "run_id": 47432932029,
-      "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery"
+      "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery",
+      "earlier_pending_main_manifest_pointer_resolved_by_batch": 151
     },
     "public_batch_150_verified_source_inputs": {
       "provenance_file": "results/source_receipts/public_batch_150_small_text_fallback_inputs_4f20805d.json",
@@ -21587,15 +21588,16 @@
       "request_sha256": "4179a7c8f86805a4cd1b7afba9e53ad7881bd01fe44bf2f495dc568ccd8ad5c9",
       "publication_commit": "bca1a15690548168808b782f33c720a84a9444b1",
       "run_id": 47435091859,
-      "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery"
+      "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery",
+      "earlier_pending_main_manifest_pointer_resolved_by_batch": 151
     },
     "public_batch_151_verified_source_inputs": {
       "provenance_file": "results/source_receipts/public_batch_151_actual_held_restart_inputs_4f20805d.json",
       "provenance_bytes": 2079,
       "provenance_sha256": "d4d10ecc71de3afdb1fccfa05cdd525102ec935aa90cfa39fdc043eb412344ad",
       "request_sha256": "7d0be91663e3d4319448559130e3eff154f5feff4cc249c25c1a01b71b1eb489",
-      "publication_commit": null,
-      "run_id": null,
+      "publication_commit": "66c4e7251355f8fc4ef2cd98118ab16a21e23a50",
+      "run_id": 47442103031,
       "main_manifest_pointer_recorded_by": "ordinary Git after executor recovery"
     },
     "original_268_completed_records_lossless_archive": {
@@ -21603,7 +21605,14 @@
       "provenance_sha256": "28aeb1380c97774db779133fee812f2cd6035de1b711c44d8ea8f9cbfd3fd9ff",
       "provenance_bytes": 2021,
       "archive_source_checkpoint": "13bec9dbedd694c00cc2317efba77f8e8628d7dd",
-      "exact_restoration_script": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py"
+      "exact_restoration_script": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "published_commit": "66c4e7251355f8fc4ef2cd98118ab16a21e23a50"
+    },
+    "actual_held_states_mapped_half_fields_and_D150_local45_152": {
+      "request_sha256": "01975eaf5454c402363d9e25777a4cdc851bf0162b50825ae7d8c1cbd622938b",
+      "provenance_file": "results/source_receipts/public_batch_152_inputs_4f20805d.json",
+      "provenance_sha256": "774431e7ec1a4f2e12116d2bd87e401a3dfea372d9ef34f075910ba35dc82108",
+      "provenance_bytes": 17293
     }
   }
 }
