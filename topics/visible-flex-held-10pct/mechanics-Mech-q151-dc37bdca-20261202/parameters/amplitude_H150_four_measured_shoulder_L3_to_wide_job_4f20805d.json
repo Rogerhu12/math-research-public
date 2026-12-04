@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H150-measured-h010-three-h040-full90-broad-meridian-actual-relaxation",
+      "script": "amplitude_measured_outer_L3_to_wide_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_four_measured_shoulder_L3_to_wide_4f20805d.json",
+        "--plan-sha",
+        "0c48cfae304e5a00c228322a5e2ad23d4036058d33555cdb075c50c9b9074d51",
+        "--minutes",
+        "266",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "labels": [
+    "H150_h010-a90-i00",
+    "H150_h010-well30",
+    "H150_h010-zero90",
+    "H150_h040-a90-i00"
+  ],
+  "distribution_plan": [
+    "parameters/amplitude_H150_factual_L2_L3_meridian_four_4f20805d.json",
+    "9028def4adcd6539ce90ce89ef62ab8421f1a47dc31315b8fc7df6e87d0e1622"
+  ],
+  "distributions": [
+    "results/runs/47297257657/extension-1-H150-h010-three-and-h040-full90-measured-L2-L3-meridian/output/outer_anchor_distributions.json",
+    "82168fbdae669205b33d47e068358bc8739bd74aafb2e673f644716232b500fe"
+  ],
+  "original_partition_q": [
+    0.007984209523897702,
+    0.07026104381029978,
+    0.10858524952500877,
+    0.27146312381252186
+  ],
+  "target_positive_band_knots": [
+    [
+      0.12,
+      0.162,
+      0.188,
+      0.216,
+      0.249,
+      0.311
+    ],
+    [
+      0.154,
+      0.22,
+      0.285,
+      0.385,
+      0.516,
+      0.671
+    ]
+  ],
+  "maximum_knot_offset": 0.007,
+  "sources": {
+    "scripts/amplitude_actual_L3_thickness_anchor_source_orbits_4f20805d.py": "5be3f9af3066837d28977832a0ec8ded1eabcb1c18c33a290fa5fb5f98c851f6",
+    "scripts/amplitude_L4_peak_band_basis_4f20805d.py": "e7a51cb36748e979dffb4992c38ef7726fa6dcc38b6daea8e3d06a110c84f888",
+    "scripts/amplitude_outer_actual_L2_to_L3_radial_border_4f20805d.py": "222eb7f9660be76ebede5c0ff51fb62484ce978d07c408ed5580c8273e7b2acc",
+    "scripts/amplitude_outer_actual_L2_to_L3_three_anchors_4f20805d.py": "ace2bba1e8a5587571a61b79da3deba3b3547f0359a3b00744b36f2a1c742e7a",
+    "scripts/amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_fixed_path_angular_source_4f20805d.py": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "scripts/amplitude_actual_L2_zero_well_to_L3_4f20805d.py": "9614f9a3bca36c9e21f23cbf3ad2fd69313d546156644ea8a81573a33a2711ae",
+    "scripts/amplitude_measured_outer_L3_wide_inputs_4f20805d.py": "2d525c484ded893ae7baf61f4b85ddf745555a1f4c27db3c5fc534281f6677da",
+    "scripts/amplitude_measured_outer_L3_wide_metric_4f20805d.py": "23607702b9915b6792217de287017a33b29640b30b0d9455d39cf0d71b6b4906",
+    "scripts/amplitude_measured_outer_L3_to_wide_4f20805d.py": "efbb3387ed0dad81468759e77328e06280a3fbeb55d76e8466c22a8a4caca5d9"
+  }
+}

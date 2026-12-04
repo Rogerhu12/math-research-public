@@ -1,0 +1,72 @@
+{
+  "anchor": {
+    "run": "47294168700",
+    "case": "contact-H080-soft-out270-K24-M20-add36-actual-pressure-fields",
+    "source_sha": "1f5a574c23230a802c989980e12a6e7db205b2f1",
+    "receipt_path": "results/runs/47294168700/extension-1-contact-H080-soft-out270-K24-M20-add36-actual-pressure-fields/run.json",
+    "receipt_sha256": "c7192d70bdc8b2c99a24afd637a24784f80c2891ad7fe46e186fb853bee0e14a",
+    "artifact_id": 15823038465,
+    "zip_sha256": "230a03833c52bfa1fb6b99095f98a8cc038b03f26853b591bd3409707f2a6b98",
+    "zip_bytes": 1033268,
+    "producer_sha256": "2bea3a3addc71a76c341802e760a47eb30bc50c1be12d9ceb2252656e8cd4ead",
+    "producer_plan": "parameters/contact_H080_soft_270_M20_actual_pressure36_4f20805d.json",
+    "producer_plan_sha256": "3ca774e6a67f3c3669ce7649e691b6c5606034e37aec3515998f7a255a45427f",
+    "endpoint": "states/6a8ca76eb8635343a32398be35fda1b98775680142f6c7df79acf88080495eab.npz",
+    "endpoint_sha256": "6a8ca76eb8635343a32398be35fda1b98775680142f6c7df79acf88080495eab",
+    "x_sha256": "36f7d0a57e87e350cddb74ed2ebf3b2136d8db89d5f3b84c0036041c0a9395b3",
+    "d_sha256": "7fe7a9e0ba35a4b7da7d808f3e3b5ce39d21845b2e199acdb460ee818e0035ec",
+    "measured_classification": "inconclusive_active_set_switch_at_probe",
+    "g5t1024_source_inf": 0.006551347719409773,
+    "members": {
+      "footprint_summary.json": "d9ecbb23130ea32f1793177f02bdb48adb78794e7c067a6632bb2d32df2f90d3",
+      "progress.json": "c867c691b42ff2a09676d7f75cbbc99ac4f72503eb74e1738f7eac594b6c30ca",
+      "local_reference.json": "1dc7fd716c0fa83f4bb58009b9d2b4d8528e9ff85fc880722c38e6642196111e",
+      "local_loaded_spectrum.json": "46a5279e8dc8279b77a775b0a0e8cc2786c4ae54def4be8a8e99a8a681c73d61",
+      "local_exterior_indentation.json": "dd6d292d057a889dc69fd0caa3813b85f971cdab1d1d37432edfec03847693de"
+    },
+    "job_id": 144909606645,
+    "h_mm": 0.8,
+    "index": 54,
+    "direction": "increasing",
+    "theta_deg": 270
+  },
+  "implementation": {
+    "contact_H080_pressure36_measured_terminal_4f20805d.py": "d735c6e6dd52bbb737558902ff0d57d4a8f66299eb3c0fcf3090996603b962c6",
+    "contact_H080_pressure36_actual_source_1024_4f20805d.py": "941abba6cd45a7cde275ca28f0a7fd61fd3e64c902e99839258dadc6c9a6c64a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_two_spring_activity_probes_4f20805d.py": "011f8572da5b43dd4a2415af48ed49cbde2e98e143ae04e2b8827150183efd49",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_held_peak_material_locations_4f20805d.py": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+    "contact_held_actual_fine_direction_4f20805d.py": "e91f3447e2e43d5ebc675efb3196e6690af8761353bc823e4b67e6961228ba8e",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_F15_ritz_source_correct_4f20805d.py": "9a90f58efca6a252d7a2dca1b9b44407252e817d352d6df274bad6f9d91b1cfa"
+  },
+  "source": "g5t1024",
+  "independent_readback": [
+    "g3t1024",
+    "g5t2048"
+  ],
+  "physical": {
+    "h_mm": 0.8,
+    "held": "mean upper-patch pose and free lower pole",
+    "finger": "two independent sliding normal-contact springs",
+    "stiffness_N_mm": 1.0,
+    "K": 24,
+    "M": 20,
+    "phase_carrier": "F15",
+    "extra_localized_displacements": 36,
+    "allowed_shell_directions": 2997,
+    "independent_finger_travels": 2,
+    "contact_quadrature": [
+      96,
+      3072
+    ],
+    "penalty_N_mm3": 128,
+    "matched_face_grid": [
+      48,
+      512
+    ]
+  },
+  "new_equilibrium_target": "Actual i54 outward 270 degrees, using the signed 512 equilibrium and measured moving fingers. The 1024-point source projected infinity residual is 0.006551347719409773."
+}

@@ -1,0 +1,11 @@
+{
+  "run": "47283505948",
+  "source_sha": "c20e2750b4680fd639f66c25c42c95d979553f14",
+  "case": "contact-H060-fixed-sync-and-compliant-free-sync-11-signed-source-fields",
+  "producer_solver_step": "success",
+  "receipt_path": "results/runs/47283505948/extension-1-contact-H060-fixed-sync-and-compliant-free-sync-11-signed-source-fields/run.json",
+  "receipt_sha256": "14ee55578ac9fcceb7f751f85847bed96ae0df6f97ce74dd90ad1e727d2174f6",
+  "artifact_id": 15824520955,
+  "zip_sha256": "22a63407f678cfc21a57ca13fa31e056f60a7b9d9c163c0297dd75e3c35d152a",
+  "zip_bytes": 9856898
+}
