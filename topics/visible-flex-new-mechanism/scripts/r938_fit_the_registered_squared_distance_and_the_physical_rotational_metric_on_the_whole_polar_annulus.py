@@ -45,9 +45,14 @@ class Trial:
         PL=ports.left.p0+ports.left.v*ports.distance;self.ends=np.array([[PL,ports.left.v,0.],[cap['P'],-cap['t'],-cap['P']/cap['S']**2]])
         self.pref=BPoly.from_derivatives([0.,self.L],self.ends)
         ua=oldleft['u'];ub=TAU*np.arange(opt['right_seed_angles'])/opt['right_seed_angles']
-        if np.max(abs(ua-TAU*np.arange(len(ua))/len(ua)))>2e-12:raise ValueError('The original left spectral phase is not the registered zero phase')
-        W=oldleft['left'];Z=ports.nine(1,ub)
+        order=np.argsort(ua%TAU);ua=(ua%TAU)[order]
+        if max(abs(np.diff(np.r_[ua,ua[0]+TAU])-TAU/len(ua)))<2e-12:
+            W=oldleft['left'][:,:,order];source_phase=ua[0]
+        else:
+            uq=TAU*np.arange(len(ua))/len(ua);W=ports.nine(0,uq);source_phase=0.
+        Z=ports.nine(1,ub)
         self.co=[fourier(scalar_rim(q,self.O)[:,0]) for q in (W,Z)]
+        self.co[0]*=np.exp(-1j*source_phase*np.arange(self.co[0].shape[-1]))
         self.k=[np.arange(c.shape[-1]) for c in self.co]
         self.width=[self.L*np.minimum(1.,(opt['boundary_wavenumber']/(1+k))**opt['boundary_decay']) for k in self.k]
     def primaries(self,u):
