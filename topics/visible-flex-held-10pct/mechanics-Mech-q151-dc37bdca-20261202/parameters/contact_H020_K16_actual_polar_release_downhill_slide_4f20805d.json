@@ -27,7 +27,7 @@
     "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
     "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
   },
-  "cyclic_reader_sha256": "77d8fd9721cf053a4b059a8510e88f2ac5d7a5c8e31b3c366898d4b0ed3f065b",
+  "cyclic_reader_sha256": "0e98ea5ef84603d3c620096d90d6345947cd5c9cf52ab7cdb397b4aa52791115",
   "seed_grid_offset_rad": 0.01227184630308513,
   "scope": "Fixed finger centers; both poles physically free. Collect every discrete material shift and follow the decreasing negative sequence to the first bracket, then validate the seed with direct Koiter and contact sums on independent radial and angular rules."
 }

@@ -165,3 +165,47 @@ def point_pad(sh,cp,x,extra,step,guard):
                         f['center_reaction_N']-=float(SIGNS[i]*np.sum(load[act]*diff[:,:,1][act]/distance[act]))
                         f['active_nodes']+=int(np.count_nonzero(act));f['area_mm2']+=float(np.sum(w[act]))
     return fingers
+
+
+
+def registered_harmonics(sh, x):
+    """Read the native two-ring c,s projections after registering the upper material frame for every shift."""
+    from q151_ritz import D
+    g=sh.grid;top=(g.side>0)&(g.d<=.1*D);u=np.arange(512)*2*np.pi/512
+    check_grid=np.allclose(g.u,u[::4],rtol=0,atol=1.e-14)
+    if len(g.u)!=128 or not check_grid:
+        raise ValueError('Different original angular observable rule')
+    weights=sh.weights[top];total=weights.sum()
+    natural=np.einsum('ru,ruc->c',weights,g.y0[0,top])/total
+    moved=np.zeros((512,3));cross=np.zeros((512,3,3));mat=np.zeros((2,512,3,3))
+    force_sum=np.zeros((2,3))
+    er=np.stack((np.cos(g.u),np.sin(g.u),np.zeros_like(g.u)),axis=1)
+    for side in (-1,1):
+        for chart,mask in [('shoulder',g.dq<0),('cap',g.dq>=0)]:
+            rows=np.flatnonzero((mask&(g.side==side)) & (top|np.isin(np.arange(len(top)),sh.rings)))
+            for first in range(0,len(rows),4):
+                r=rows[first:first+4];Y=sh.sample(chart,g.q[r],u,side).jets(x)[0]
+                good=top[r]
+                if np.any(good):
+                    qw=sh.weights[r[good]]/total
+                    tab=np.zeros((len(qw),512));tab[:,::4]=qw
+                    template=g.y0[0,r[good]]-natural
+                    for i in range(3):
+                        y=Y[good,:,i];moved[:,i]+=correlate(tab,y)
+                        for j in range(3):
+                            wt=np.zeros_like(tab);wt[:,::4]=qw*template[:,:,j]
+                            cross[:,i,j]+=correlate(wt,y)
+                use=np.isin(r,sh.rings)
+                if np.any(use):
+                    for h,trig in enumerate((np.cos,np.sin)):
+                        F=er*(2*trig(2*g.u)/(len(g.u)*len(sh.rings)))[:,None]
+                        force_sum[h]+=np.count_nonzero(use)*F.sum(axis=0)
+                        for j in range(3):
+                            wt=np.zeros((np.count_nonzero(use),512));wt[:,::4]=F[:,j][None]
+                            for i in range(3):
+                                mat[h,:,i,j]+=correlate(wt,Y[use,:,i])
+    U,sv,Vt=np.linalg.svd(cross)
+    U[:,:,-1]*=np.linalg.det(U@Vt)[:,None];rotation=U@Vt
+    trans=natural-np.einsum('si,sij->sj',moved,rotation)
+    val=np.einsum('hsij,sij->sh',mat,rotation)+trans@force_sum.T
+    return val

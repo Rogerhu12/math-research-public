@@ -1,5 +1,6 @@
 """Find the first measured downhill phase basin on the signed polar-released H.2 return-zero field."""
 import argparse
+import csv
 import hashlib
 import json
 import os
@@ -58,7 +59,7 @@ def run(a):
         from q151_geometry import Q151Geometry
         from contact_F15_native_frame_replay_4f20805d import loaded_sources
         from contact_parent_stream_rule_4f20805d import StreamedShell
-        from contact_released_cyclic_phase_potential_4f20805d import shell_scan,pad_scan,point_pad,align_seed
+        from contact_released_cyclic_phase_potential_4f20805d import shell_scan,pad_scan,point_pad,align_seed,registered_harmonics
         check(digest(shell_scan.__code__.co_filename)==q['cyclic_reader_sha256'],'Different phase integration')
         check(loaded_sources(frozen,q['model_sha256'],(FreeShell,Contact,Q151Geometry),before)['actual_files_match_signed'],
               'Different imported physical model')
@@ -83,6 +84,21 @@ def run(a):
                     previous=[r0[k] for k in ('membrane_J','bending_J','contact_J','potential_J')]
                     replay=max(replay,float(np.max(np.abs(np.asarray(previous)-current))))
             check(replay<=1.e-11,'Cyclic sums changed measured source energies')
+            harmonics=registered_harmonics(sh,x)
+            reference=np.array([r['actual']['projected_C_mm'],r['actual']['projected_S_mm']])
+            check(np.allclose(harmonics[0],reference,atol=1.e-7,rtol=1.e-8),'Different registered native material harmonics at zero shift')
+            rho=np.hypot(harmonics[:,0],harmonics[:,1])
+            path=a.out/'all_512_material_shifts.csv'
+            with path.open('w',newline='') as fp:
+                csvout=csv.writer(fp)
+                csvout.writerow(('signed_512_step','phase_deg','material_c_mm','material_s_mm','amplitude_mm','amplitude_ratio',
+                                 'membrane_J','bending_J','two_pad_J','total_J','plus_active_nodes','minus_active_nodes'))
+                for j in range(-256,256):
+                    k=j%512
+                    values=[j*360/512,*harmonics[k],rho[k],rho[k]/abs(sh.natural_C),S[0,k,0],S[0,k,1],pads[k],energies[0,k]]
+                    csvout.writerow((j,*[format(t,'.12g') for t in values],*active[k]))
+            result['complete_phase_curve']=dict(path=path.name,sha256=digest(path),bytes=path.stat().st_size,rows=512,
+                        harmonic_definition='Original two near-equatorial material rings in the upper-registered body frame. c and s are signed Fourier components in mm, the nonnegative amplitude equals hypot(c,s).')
             n=min(i for i in range(1,513) if energies[0,(-i-1)%512]>energies[0,(-i)%512]+max(8*replay,1.e-13))
             target=min(range(n+1),key=lambda i:energies[0,(-i)%512])
             step=-target
@@ -91,7 +107,8 @@ def run(a):
             def row(j,level=0):
                 k=j%512
                 return dict(step=j,angle_deg=j*360/512,membrane_J=float(S[level,k,0]),bending_J=float(S[level,k,1]),
-                            contact_J=float(pads[k]),total_J=float(energies[level,k]),active_nodes=active[k].tolist())
+                            contact_J=float(pads[k]),total_J=float(energies[level,k]),active_nodes=active[k].tolist(),
+                            c_mm=float(harmonics[k,0]),s_mm=float(harmonics[k,1]),amplitude_mm=float(rho[k]),amplitude_ratio=float(rho[k]/abs(sh.natural_C)))
             result.update(stage='first descending phase basin found',signed_seven_offsets_max_energy_delta_J=replay,
                           downhill_path=[row(-i) for i in range(n+2)],candidate=row(step),neighbors=[row(i) for i in neighbors],
                           first_uphill_step=-(n+1),candidate_minus_zero_J=float(energies[0,step%512]-energies[0,0]),
