@@ -3,7 +3,7 @@
   "purpose": "Repair the observed startup TypeError in the archived native-frame manifest path. Restart only the four run-105 tasks that stopped before any new source integration or equilibrium, preserving their original physical parents and acceptance gates; the independent contact task remains in its original run. Also continue the actual run-85 H010 prefix at its saved 10-degree iteration after retaining the accepted A and 5-degree states. Publish measured run-104 report updates and the actual failure receipts.",
   "jobs": [
     {
-      "name": "H060-five-actual-half-amplitude-corrections-from-archived-material-frame-manifest-path",
+      "name": "H060-five-half-fields-archived-material-frame-path",
       "script": "amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py",
       "args": [
         "--cache",

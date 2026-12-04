@@ -1,7 +1,7 @@
 {
   "jobs": [
     {
-      "name": "H060-five-actual-half-amplitude-corrections-from-archived-material-frame-manifest-path",
+      "name": "H060-five-half-fields-archived-material-frame-path",
       "script": "amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py",
       "args": [
         "--cache",
