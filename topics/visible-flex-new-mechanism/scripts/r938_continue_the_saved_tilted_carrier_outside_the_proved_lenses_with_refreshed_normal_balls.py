@@ -24,10 +24,11 @@ def exact_insert(C,old_n,new_n,w):
     return sp.c[3:-3].copy()
 def diverse_pairs(X,N,r,minimum):
     """Two directions, one worst ratio and one worst actual penetration for each source point."""
-    rows=[];maximum=[-1e30,-1e30];worst=[None,None];diam=0.
+    rows=[];far=[];maximum=[-1e30,-1e30];worst=[None,None];diam=0.
     for start in range(0,len(X),96):
         d=X[None]-X[start:start+96,None];d2=dot(d,d);nd=np.einsum('ik,ijk->ij',N[start:start+96],d)
         diam=max(diam,float(np.sqrt(d2.max())))
+        far.extend([[start+i,int(d2[i].argmax())] for i in range(len(d2))])
         for j,sg in enumerate((1.,-1.)):
             raw=np.where(d2>1e-12,2*r*sg*nd-d2,-1e30)
             ij=np.unravel_index(raw.argmax(),raw.shape)
@@ -36,7 +37,7 @@ def diverse_pairs(X,N,r,minimum):
             for i in range(len(d)):
                 for k in set([int(ratio[i].argmax()),int(raw[i].argmax())]):
                     if raw[i,k]>0 and d2[i,k]>minimum**2:rows.append([start+i,k,sg])
-    return np.asarray(rows,dtype=float).reshape(-1,3),dict(diameter_lower=diam,maximum_signed_ball_defect=maximum,
+    return np.asarray(rows,dtype=float).reshape(-1,3),np.asarray(far,dtype=int).reshape(-1,2),dict(diameter_lower=diam,maximum_signed_ball_defect=maximum,
         pairs=worst,active_pairs=len(rows),selection='Each source, each normal sign: worst ratio and worst raw defect')
 def lens_centers(c):
     a=c['hard_radius'];H=c['pole_separation']/2;t=np.asarray(c['lens_angles'])
@@ -61,27 +62,33 @@ def lens_summary(X,c):
         tested_points=len(X),worst_lens=int(at[0]),worst_point=int(at[1]),worst_position=X[at[1]].tolist(),
         radius=2*c['lens_reach_lower'])
 class LensObjective:
-    def __init__(self,grid,hard,pairs,weights,reg,c,checkpoint):
+    def __init__(self,grid,hard,pairs,far,weights,reg,c,checkpoint):
         self.base=Objective(grid,hard,pairs,weights,reg);self.grid=grid;self.model=grid.model
-        self.c=c;self.checkpoint=checkpoint;self.last=None;self.calls=0
+        self.c=c;self.hard=hard;self.far=far;self.checkpoint=checkpoint;self.last=None;self.calls=0
     def prepare(self,x):
         if self.last is not None and np.array_equal(self.last['x'],x):return self.last
         z=self.base.prepare(x);v,d=lens_data(z['state']['W'][0],self.c)
         scale=self.c['lens_weight']/np.sqrt(v.size);v*=scale;d*=scale
-        r=np.r_[z['residual'],v.ravel()]
-        self.last=dict(x=x.copy(),residual=r,lens=d,base_count=len(z['residual']))
+        X=np.vstack((z['state']['W'][0],self.hard[0]));i,j=self.far.T;D=X[j]-X[i]
+        raw=dot(D,D)/self.c['diameter_limit']**2-1;scaleD=self.c['diameter_weight']/np.sqrt(len(D))
+        rd=np.maximum(raw,0)*scaleD;dD=2*D/self.c['diameter_limit']**2*(raw>0)[:,None]*scaleD
+        r=np.r_[z['residual'],v.ravel(),rd]
+        self.last=dict(x=x.copy(),residual=r,lens=d,base_count=len(z['residual']),diameter_gradient=dD)
         self.calls+=1
         if self.checkpoint:self.checkpoint(x,self.calls,float(norm(r)))
         return self.last
     def fun(self,x):return self.prepare(x)['residual']
     def jac(self,x):
-        z=self.prepare(x);J=self.base.jac(x);grid=self.grid;nb=z['base_count'];dd=z['lens'];model=self.model
+        z=self.prepare(x);J=self.base.jac(x);grid=self.grid;nb=z['base_count'];dd=z['lens'];model=self.model;nl=dd.shape[0]*dd.shape[1]
         def mv(dx):
             dx=np.asarray(dx).reshape(-1);C,_=model.split(dx)
             A=np.einsum('ir,rkc,jk->ijc',grid.R[0],C,grid.U[0],optimize=True).reshape(grid.n,3)
-            return np.r_[J@dx,np.einsum('lnc,nc->ln',dd,A).ravel()]
+            XX=np.vstack((A,np.zeros_like(self.hard[0])));i,j=self.far.T
+            return np.r_[J@dx,np.einsum('lnc,nc->ln',dd,A).ravel(),dot(z['diameter_gradient'],XX[j]-XX[i])]
         def rmv(y):
-            y=np.asarray(y).reshape(-1);yp=y[nb:].reshape(dd.shape[:2]);h=np.einsum('ln,lnc->nc',yp,dd)
+            y=np.asarray(y).reshape(-1);yp=y[nb:nb+nl].reshape(dd.shape[:2]);h=np.einsum('ln,lnc->nc',yp,dd)
+            p=np.zeros((grid.n+len(self.hard[0]),3));i,j=self.far.T;hh=y[nb+nl:,None]*z['diameter_gradient']
+            np.add.at(p,j,hh);np.add.at(p,i,-hh);h+=p[:grid.n]
             C=np.einsum('ir,ijc,jk->rkc',grid.R[0],h.reshape(*grid.shape,3),grid.U[0],optimize=True)
             return J.rmatvec(y[:nb])+np.r_[C.ravel(),np.zeros(model.ng*3)]
         return LinearOperator((len(z['residual']),model.size),matvec=mv,rmatvec=rmv,dtype=float)
@@ -136,7 +143,7 @@ def main():
         upper=np.r_[np.full(model.nshape,c['maximum_coordinate_coefficient']),np.tile(c['metric_upper'],model.ng)]
         if np.any(x<=lower) or np.any(x>=upper):raise ValueError('Restored coefficients do not fit the new explicit bounds')
         for stage,opt in enumerate(c['stages']):
-            state=grid.state(x);pairs,read=diverse_pairs(np.vstack((state['W'][0],hard[0])),np.vstack((state['N'],hard[1])),
+            state=grid.state(x);pairs,far,read=diverse_pairs(np.vstack((state['W'][0],hard[0])),np.vstack((state['N'],hard[1])),
                 c['test_radius'],c['minimum_ball_distance'])
             evaluations=[];last=[None]
             def checkpoint(v,call,res):
@@ -145,7 +152,7 @@ def main():
                     save_state(out,'lens-stage-'+str(stage)+'-checkpoint',model,v,c)
                     (out/('lens-stage-'+str(stage)+'-evaluations.json')).write_text(json.dumps(evaluations)+'\n')
                     print('TILTED_LENS_ITERATION',json.dumps(dict(stage=stage,call=call,residual_norm=res)),flush=True)
-            objective=LensObjective(grid,hard,pairs,opt['weights'],reg,c,checkpoint)
+            objective=LensObjective(grid,hard,pairs,far,opt['weights'],reg,c,checkpoint)
             if stage==0:
                 rng=np.random.default_rng(c['gradient_seed']);direction=rng.normal(size=model.size);direction/=norm(direction)
                 v=objective.fun(x);J=objective.jac(x);analytic=J@direction;h=c['gradient_step']
