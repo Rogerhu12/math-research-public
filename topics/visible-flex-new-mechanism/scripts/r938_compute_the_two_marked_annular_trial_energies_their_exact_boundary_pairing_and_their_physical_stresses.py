@@ -3,6 +3,15 @@ from fractions import Fraction as Q
 import numpy as np
 import r938_compute_the_annular_harmonic_coordinates_both_hard_boundary_fluxes_and_their_spatial_variations as base
 
+class UnitInterval:
+    """Exact base for the radial trial; its two endpoint means are exactly zero and one."""
+    @staticmethod
+    def map(x,order=0):
+        x=np.asarray(x)
+        if order==0:return x
+        if order==1:return np.ones_like(x)
+        return np.zeros_like(x)
+
 class MeanBoundaryBasis(base.Basis):
     def active(self,locked=False):
         if locked:raise ValueError('mixed-mean trial space does not use locked endpoints')
