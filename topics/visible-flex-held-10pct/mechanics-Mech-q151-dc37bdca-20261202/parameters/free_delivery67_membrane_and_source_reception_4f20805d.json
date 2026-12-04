@@ -1,0 +1,53 @@
+{
+  "checkpoint": "89d188b69a2f5fcbac2bf6329164d75dfcc02544",
+  "files": [
+    {
+      "path": "scripts/amplitude_shared_odd_angle_membrane_sweep_4f20805d.py",
+      "bytes": 4253,
+      "sha256": "feb00b245ffd741e4c96360b2e6b1083b1339040037b0505e0ae6424cc7286a3"
+    },
+    {
+      "path": "scripts/amplitude_selected_path_midplane_fields_4f20805d.py",
+      "bytes": 5399,
+      "sha256": "85efb52fcccc9a366500e0136fcbfdb0aa21ee10425042f631458d0c81d571de"
+    },
+    {
+      "path": "scripts/fold_selected_wall_midplane_fields_4f20805d.py",
+      "bytes": 4622,
+      "sha256": "aefc914b1fa2e50de6888b05d73fa1e63cf17a993dc857b4f1a6605077b4086e"
+    },
+    {
+      "path": "scripts/amplitude_actual_unresolved_membrane_peaks_4f20805d.py",
+      "bytes": 4071,
+      "sha256": "66a4f792df911d9b853defec451ff2bc8da26c167dcf8453ea1d5e291f327490"
+    },
+    {
+      "path": "parameters/amplitude_H010_H020_and_thin_K81_actual_membrane_peaks_512_4f20805d.json",
+      "bytes": 3322,
+      "sha256": "4e7f3483ed50fbdd8eaf598eff4fee171a3b44f8b70de59631c4eaad06815925"
+    },
+    {
+      "path": "parameters/amplitude_H010_H020_and_thin_K81_actual_membrane_peaks_512_job_4f20805d.json",
+      "bytes": 570,
+      "sha256": "0422e965b0db0395e2b31b2550410a294629f1b41bf486a954f24e43dbf7888e"
+    },
+    {
+      "path": "scripts/receive_actual_108_fixed_fields_and_K81_angular_4f20805d.mjs",
+      "bytes": 3694,
+      "sha256": "1bf1b56781cc2aee4bf2bfe1eba229041ad1d110b8a88cec4ea88a4b0b4e456b"
+    },
+    {
+      "path": "parameters/receive_actual_108_fixed_fields_and_K81_angular_4f20805d.json",
+      "bytes": 2988,
+      "sha256": "b1785d521c2381a530b72d8dd5d0c1a885b56117c37b31d7fd63d181f2137f3a"
+    },
+    {
+      "path": "results/actual_108_fixed_fields_and_K81_angular_received_4f20805d.json",
+      "bytes": 22055,
+      "sha256": "303e130859b7f8da6180d27beaac38337edf4207dbce63bf595a198888409c98"
+    }
+  ],
+  "jobs": [
+    "parameters/amplitude_H010_H020_and_thin_K81_actual_membrane_peaks_512_job_4f20805d.json"
+  ]
+}
