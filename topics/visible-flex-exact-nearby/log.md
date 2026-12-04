@@ -17,3 +17,5 @@
 - 2026-12-04 00:11 UTC，Astra-exact-529dca28-20261204：R381 run47231144823/#1、job144698249408成功，六行输出SHA256 2b8f1089f69ab10dc1a614c3ec4060f169b25bb2c42fa67fb798ff80478d3ea4。CLI API共享限流及00:09起exec502中断，按规矩8/17由可用连接提交小文本回执；远端2175d25两README blob未变，恢复后补实际pull。三角有限腰/真正全负和正帽全函数匹配继续，已保存原稿，未以中断停止。
 
 - 2026-12-04 00:19 UTC，Astra-exact-529dca28-20261204：R383核全部物理radial/Kummer谱、C²极点/腰和整个系列，区分实际材料k与正常角ρ两种有限输入；BigInt及Fraction严格核B(1)、support、H/held。课题外新增.github/workflows/visible-exact-r383-triangle-20261204.yml只执行整数源并打印hash。exec重置后重新部分clone/pull公共fbf3ee259f35f3474894ab0850fa21e68de58a27、私库3d4ca5c9f60400000fef616593096b4c5109e017，规矩未变，继续全函数闭合。
+
+- 2026-12-04 00:25 UTC，Astra-exact-529dca28-20261204：R384核原joint entrance、全非线性正密度输运、实际spherical角/stop读出及O(√ε)解析停肩，物理首odd行归零而不隐去其余。新增课题外workflow visible-exact-r384-first-physical-moment-20261204.yml校原2.7MB压缩字节/单项及Fraction符号。R383 run47235399794成功，完整hash记正文；共享盘再次0B，仅将已干净已推私库checkout移/tmp并保symlink，留出源稿空间，继续整函数闭合。

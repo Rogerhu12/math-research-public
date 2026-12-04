@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新2026-12-04 00:20 UTC（台北2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新2026-12-04 00:26 UTC（台北2026-12-04）。
 **未达完成标准，持续研究。** 同一连通闭材料面、固定度量、C²连续的精确C²嵌入族；闭握区H有内部且全时逐点固定，diam H≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改材料位移不取消本题标准。
 
 ## 同步与接续
 
-- 实际部分克隆并pull完成；根与本题 README 已读提交：`da3ba4f95fcf1c777d30013f2e27629bb8b7811c`（实际pull并核差异；2026-12-04 00:20 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
+- 实际部分克隆并pull完成；根与本题 README 已读提交：`b7086cbf7813271fc27e4bc19b355b412ca32bfc`（实际pull并核差异；2026-12-04 00:26 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
 - 私库2026-12-04 00:19 UTC实际pull至`3d4ca5c9f60400000fef616593096b4c5109e017`，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍进行中（本会话/2026-12-04），原认领a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。令牌只在临时CLI进程，不入文件。
 - 历次环境中断与完整恢复见[00:11时H](https://github.com/Rogerhu12/math-research-public/blob/edacb07344f1aa476b7d321c8b889089acdb00bc/topics/visible-flex-exact-nearby/HANDOFF.md)。00:09起exec502后/tmp清空；恢复后再次partial clone/pull，公共库仍/tmp/astra-529dca28-live、cone results+workflows及sparse-index，独立源稿保scratch。R381回执和R383证明中断时已由允许的小文本接口直接存远端；现恢复终端推送。
 - 三代理均gpt-6.2-astra/ultra：full_operator做实际d*到0/全局非线性零；existence_route做有限闭面与全物理接缝；global_route专做全局存在/替换对象/标准缺口，不分局部工。详见[GAPS](GAPS.md)。工具中断后检查代理并恢复。
@@ -50,7 +50,9 @@
 
 
 
-- **R383**真闭三角reference（d4/3,n6j2）与唯一恒弧有限腰：正常角ρ=1+λf，λ=.22/α=.53给H>.6197、held>.1568，条件D≤3.09；全部物理两极/全模已付，真p脚在正根前结束。完整负体、全正帽匹配及reach未付。三foot数值不当全函数；当前换λ≈.16、自由腰/径向metric的真全模控制继续。
+- **R383**真闭三角reference（d4/3,n6j2）与唯一恒弧有限腰：正常角ρ=1+λf，λ=.22/α=.53给H>.6197、held>.1568，条件D≤3.09；全部物理两极/全模已付，真p脚在正根前结束；整数CI run47235399794/#1成功（hash在正文）。完整负体、全正帽匹配及reach未付。三foot数值不当全函数；当前换λ≈.16、自由腰/径向metric的真全模控制继续。
+
+- **R384**每个原R347真帽保整帽附真实有限负领圈及C²停肩，在原物理moving角使u_sin4精确0，全部周期保；两端分子margin>.022，原压缩系数有pin/hash及整数checker。有限解析cube保essential图。其余整odd函数和同解几何未付，非新闭解。
 
 ## 正在继续
 

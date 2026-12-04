@@ -87,3 +87,5 @@
 - [R382. 幸存圆弧在simple正根强迫全圈旋转](results/R382-surviving-circular-sectors-and-uniqueness-through-a-simple-positive-root.md)：旧q=.5−t²族的真c脚损≤cπ/8<.232，c恒弧存活；Le–Savin C²,.6与ρ=|τ|^(1/3)可积畸变UCP使整个正圈旋转，1/c=17/10违周期。仅打破c恒弧不授闭合；统一曲率类也不能让修改量任意趋0。
 
 - [R383. 真闭三角oscillator与两种有限单圆握腰](results/R383-a-closed-triangular-reference-and-genuine-finite-circular-waists.md)：径向d=4/3给完整物理n6j2、C²腰/两平极与全模级数；唯一恒弧的真实脚在正根前结束。实际材料k=.72至1.56和正常角ρ=1+λf两有限局部带分别给H/held严格界，λ=.22可条件D≤3.09。整数cube/Taylor源已核，不给完整有限闭面或reach。
+
+- [R384. 原真帽的首条物理腰行有限强度精确归零](results/R384-an-actual-finite-strength-zero-of-the-first-physical-waist-row.md)：每个R347真实零shift帽，保整帽附真实有限负带和C²停肩，原spherical moving角的u_sin4由两端严格>.022异号而真为零；真实位置/标架周期全保。固定解析方向的有限cube保R282 essential图，无选择假设。其余完整odd row、嵌入和几何预算仍待。
