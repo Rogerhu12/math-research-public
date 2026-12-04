@@ -32,6 +32,8 @@ class ExpandedDisk(FullDisk):
         r=np.asarray(r);u=np.asarray(u);x=r[:,None]**2
         order=self.ord+extra;f0,fac=self.factors(order);lg,lw=roots_laguerre(order);gl,gw=roots_legendre(16)
         vals=np.zeros((3,len(r),len(u)));qbase=self.g.jet(r*r)[0]
+        dense=len(u)>max(self.high)+1 and np.max(abs(u-u[0]-np.pi*np.arange(len(u))/len(u)))<3e-13
+        fourier=np.zeros((3,len(r),len(u)//2+1),complex) if dense else None
         for idx in range(0,len(self.high),64):
             I=slice(idx,idx+64);kv=self.high[I];k=kv[None,:];f=f0[I][None,:];a=fac[I][None,:]
             q,d,ff,_=self.data_block(x,k,f,a)
@@ -49,9 +51,15 @@ class ExpandedDisk(FullDisk):
                 qv,dv,v,vp=self.data_block(y,k[...,None],f[...,None],a[...,None])
                 pm-=half*(((k[...,None]*qv+3*y*dv)*v+y*qv*vp)@gw)
             pm*=rad
+            if dense:
+                phase=np.exp(1j*kv*u[0])*len(u);ii=kv//2
+                fourier[0][:,ii]=h*phase
+                fourier[1][:,ii]=.5*qbase[:,None]**2*(pm+nm)*phase
+                fourier[2][:,ii]=-.5j*qbase[:,None]**2*(pm-nm)*phase
+                continue
             ang=kv[:,None]*u[None,:];co=np.cos(ang);si=np.sin(ang)
             vals[0]+=2*h@co;vals[1]+=(qbase[:,None]**2*(pm+nm))@co;vals[2]+=(qbase[:,None]**2*(pm-nm))@si
-        return vals
+        return np.fft.irfft(fourier,n=len(u),axis=-1) if dense else vals
     def affine(self,r,u,extra=0):
         vals=super().affine(r,u,extra);vals[...,0]+=self.tail(r,u,extra)
         return vals
