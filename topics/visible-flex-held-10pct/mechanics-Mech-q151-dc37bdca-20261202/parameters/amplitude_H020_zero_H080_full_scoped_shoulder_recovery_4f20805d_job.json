@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H020-zero-H080-full-4107-actual-shoulders-separate-native-caches",
+      "script": "amplitude_two_shoulder_fields_scoped_preconditioners_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H020_zero_H080_full_scoped_shoulder_recovery_4f20805d.json",
+        "--plan-sha",
+        "5ceb8c9e00ea856fbd4606d60263c2de7c986f9571f43a33fdeef705f7e4d717",
+        "--minutes",
+        "267",
+        "--max-steps",
+        "75"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "physical_plan": [
+    "parameters/amplitude_H020_H080_measured_equator_shoulders_local_peak_relaxation_4f20805d.json",
+    "9a84afd1192840e2a7f891cc754d6789f092fd6eae6b3fc11541ee6d50b8b440"
+  ],
+  "resume_program_sha256": "2fe4114c291ac6a8eaaa917cb2483d1d5e597a81ed2c4f767ee597bfd923340c",
+  "physical_program_sha256": "0de3b09ed86f1866d60ecb0db58a8093a698cbc644d939a0706427b0acf6152e",
+  "initial_producer": "47398789644/1/H020-H080-three-actual-3711-equator-and-shoulders-4173/15874079751/205fbe0ff2e171b109a0eca654ab81b763c2c0a714b88a0a845452d6926d1513",
+  "manifest_sha256": "7cd64dacb664dd164a78a7c4a0f4fd48d039d76af98859cb64189a0c688b9727",
+  "source_commit": "9e1a4dfe9043a916d0419e06bba564d72a70cc49",
+  "accepted_full_case": "H150_h020-a90-i00",
+  "remaining_labels": [
+    "H150_h020-zero90",
+    "H150_h080-a90-i00"
+  ],
+  "registered_members": {
+    "source.json": "df788ebd31362e16b08a3b0cc131ad74fd47c1df843baefa7dd501425d4372ba",
+    "physical_metric.json": "ef6fab86012c0ea8092d8a940d8df530788f694b533829cb38baf131e27457c4",
+    "summary.json": "dfae193f5512e6b6086f20c6b91c1ab0c80783e19237d9e8bd99b6ac34e6d00f",
+    "shoulder_only_reference.json": "38eb9a05f99116337dd54fd68cdfceded49ef9cf87cddcad1c272a814b2bf63e",
+    "incomplete.json": "76ef2e7cee69c8834fafc3d6f8a75bbffa7bc8a261189a33911568ac83672c1d",
+    "points/H150_h020-a90-i00/result.json": "e2b6740fcf44edd82fc4f7fc289cf9776b6727ae5b87fbe1afaa91f53714167a"
+  },
+  "metric_identity": "9ea7ecf0c698d8ddb6efdb095cf1b34a5c29ca3b31222718b8510e8026626b12",
+  "unit_components_sha256": {
+    "bending": "f7bd0e8a90c9db6b4ba888bade4ad896b776461b5e294014f69ff95904e9aad7",
+    "membrane": "5ec022ed21214ffcf2ded1e8a4ee69b0c64ed5c23d4c0d11d3aae611f67094e5"
+  }
+}
