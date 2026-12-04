@@ -1,6 +1,6 @@
 # 本会话运行输出的保留与恢复
 
-2026-12-04，在提交 `0e7695bc586f4b6793a73c468e61742a27598fed` 清点本工程工作树，14,759 个文件共 231,699,735 字节。本次从主干现行树移去本会话 4,981 个可恢复的重复输出，共 45,443,259 字节。按同一快照计算，保留项共 186,256,476 字节。后续提交另计。
+2026-12-04，在提交 `0e7695bc586f4b6793a73c468e61742a27598fed` 清点本工程工作树，14,759 个文件共 231,699,735 字节。本次从主干现行树移去本会话 5,002 个可恢复的重复输出，共 45,030,795 字节。按同一快照计算，保留项共 186,668,940 字节。后续提交另计。
 
 固定指距与弹性指的16份逐步 CSV 从保留的原始 `cycle.json` 实际重新导出；6份弹性指读回 CSV 从对应原始 `readback.json.gz` 导出。22份均与原文件逐字节相同。对于旧折叠接收器从主干按运行索引再读取的进度、矩阵索引，此次保留这些路径。
 
@@ -11,12 +11,14 @@ B=topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
 git show "0e7695bc586f4b6793a73c468e61742a27598fed:$B/$relative_path" > restored-member
 ```
 
-完整名单可从本说明初次加入的提交读取。将所有删除路径去工程前缀、按字节排序、每行一个路径并保留末尾换行，所得 SHA-256 为 `e6cbe6f8b7141550ff5423175ec27d3cc708dd4f5d710dd414db87b5470c2935`。
+完整名单取清点提交至本次修订的净删除路径。将所有删除路径去工程前缀、按字节排序、每行一个路径并保留末尾换行，所得 SHA-256 为 `f8fb95b266a155c38136bf72de960903ab7851b0b51729f07a6738911ab91406`。
 
 ```sh
-change=$(git log --diff-filter=A -1 --format=%H -- "$B/notes/reproducible_run_output_storage_4f20805d.md")
-git diff --name-only --diff-filter=D "$change^" "$change" -- "$B/results/runs"
+change=$(git log -1 --format=%H --fixed-strings --grep='Preserve original H060 cycle inputs and retire superseded diagnostics' -- "$B/notes/reproducible_run_output_storage_4f20805d.md")
+git diff --name-only --diff-filter=D 0e7695bc586f4b6793a73c468e61742a27598fed "$change" -- "$B/results/runs"
 ```
+
+0.6 mm 固定指距、另一端自由和同步的两份原始 cycle.json 与两份 readback.csv 保留在原路径，原接收器直接读取它们。清单含 13 份已被已签终态取代的分支明细备份及 12 份材料标记的角度分组诊断；各次 run.json 仍登记这 25 份原件。
 
 复核时仅用保留树重建了四份握持接收表、32 工况的汇总 JSON、CSV 与两张原图。这些结果与清理前使用相同入口所得的文件逐字节一致。另用相同保留树重建 H150 的 0.1、0.8 mm 和 D150 的 0.6 mm 三组 125 点数值表，并重建 H150 的 0.6 mm 两种方位字典到 40° 的同控比较表。三个定幅数据集及同控比较均复得原 CSV 和摘要数值。
 
