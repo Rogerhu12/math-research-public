@@ -111,6 +111,8 @@ jobs:
         env:
           HELD10_GH_TOKEN: ${{ github.token }}
         run: python "$TASK/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
+      - name: Restore completed optimizer diagnostics for existing readers
+        run: python "$TASK/scripts/restore_completed_optimizer_diagnostics_4f20805d.py"
       - name: Run the requested shell calculation
         id: solve
         timeout-minutes: 310
