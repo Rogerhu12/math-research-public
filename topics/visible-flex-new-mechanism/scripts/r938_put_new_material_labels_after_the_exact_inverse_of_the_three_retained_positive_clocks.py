@@ -93,3 +93,28 @@ def fit_natural_reference(labels,reference,W,c):
             float(np.linalg.det(labels.S[1:3].transpose(1,0,2)).min()),
             float(np.linalg.det(labels.S[1:3].transpose(1,0,2)).max())])
     return clipped,report,target
+
+
+from r938_fit_true_world_shape_two_material_labels_and_one_metric_in_the_same_jacobian import JointObjective
+
+class NaturalJointObjective(JointObjective):
+    def prepare(self,x):
+        if self.cache is not None and np.array_equal(x,self.cache['x']) and self.cache.get('natural_integration_applied'):
+            return self.cache
+        z=super().prepare(x);w=self.labels.local_weights;n=self.grid.n
+        z['residual'][:z['local_count']]=(z['residual'][:z['local_count']].reshape(-1,n)*w[None]).ravel()
+        for name in ('w','l','g'):z[name]*=w[None,None,:,None]
+        z['natural_integration_applied']=True
+        return z
+    def summary(self,x):
+        out=super().summary(x);z=self.prepare(x);U,V=z['U'],z['V']
+        H=np.stack((dot(U,U),dot(U,V),dot(U,V),dot(V,V)),axis=1).reshape(-1,2,2)
+        ev=np.linalg.eigvalsh(H);j=int(np.argmin(ev[:,0]))
+        out.update(most_compressed_material=z['chart']['M'][0,j].tolist(),
+            most_compressed_working=[float(self.grid.q[j//len(self.grid.u)]),float(self.grid.u[j%len(self.grid.u)])],
+            most_compressed_world=z['physical']['W'][0,j].tolist(),
+            original_material_at_most_compressed_point=self.labels.S[0,j].tolist(),
+            most_compressed_relative_eigenvalues=ev[j].tolist(),
+            determinant_of_outer_map_at_working_points_min=float(np.min(z['chart']['det']/np.linalg.det(self.labels.S[1:3].transpose(1,0,2)))),
+            integration_weight_range=[float(self.labels.integration_weights.min()),float(self.labels.integration_weights.max())])
+        return out
