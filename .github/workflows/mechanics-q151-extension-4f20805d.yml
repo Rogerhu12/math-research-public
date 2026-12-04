@@ -230,7 +230,8 @@ jobs:
                      'request': str(request), 'request_sha256': digest(request), 'job': spec,
                      'script_sha256': digest(script) if script.exists() else None,
                      'source_fields_sha256': inputs, 'outputs': files}
-          (dest/'run.json').write_text(json.dumps(receipt, indent=2, sort_keys=True) + '\n')
+          from extension_run_receipt_format_4f20805d import format_run_receipt
+          (dest/'run.json').write_text(format_run_receipt(receipt))
           PY
       - name: Commit the small numerical receipts
         if: always()
