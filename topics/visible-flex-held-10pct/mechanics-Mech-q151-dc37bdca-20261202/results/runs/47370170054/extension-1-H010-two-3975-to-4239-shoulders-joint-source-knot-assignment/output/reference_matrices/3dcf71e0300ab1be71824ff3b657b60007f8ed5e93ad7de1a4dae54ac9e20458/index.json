@@ -1,0 +1,858 @@
+{
+  "identity": "3dcf71e0300ab1be71824ff3b657b60007f8ed5e93ad7de1a4dae54ac9e20458",
+  "matrices": {
+    "direct": {
+      "dimension": 4239,
+      "matrix_sha256": "66a4f4c47d81e38d20ec1f43efc985e6f7bfb8ab272649be7f074941cb5a39f2",
+      "upper_parts": [
+        {
+          "first": 0,
+          "last": 32,
+          "file": "direct-0.npz",
+          "sha256": "ae3860979664371fa9f3042f1061fb11f421ca7b893944fceaa3129a4570df5e"
+        },
+        {
+          "first": 32,
+          "last": 64,
+          "file": "direct-32.npz",
+          "sha256": "e59ec57e3e07861b59d74e32e05bb128d8349eabc5297e84d627e304f2e74d48"
+        },
+        {
+          "first": 64,
+          "last": 96,
+          "file": "direct-64.npz",
+          "sha256": "6cf5e78e8fccb97ee098c11e3a6edcbf5cf65b4bb8160f0e1993e462ebc4efde"
+        },
+        {
+          "first": 96,
+          "last": 128,
+          "file": "direct-96.npz",
+          "sha256": "4c7328bfc941ef34b798d507b68d2c6584a4fa64524dbacffe3612cd9ff523cd"
+        },
+        {
+          "first": 128,
+          "last": 160,
+          "file": "direct-128.npz",
+          "sha256": "badc16e3e552a30fc092e693f186b14941a16d17be511958969d9bd9d0672cde"
+        },
+        {
+          "first": 160,
+          "last": 192,
+          "file": "direct-160.npz",
+          "sha256": "3313da4ffc2d8ec86b0d6800b17ca281fbdf1b59f2a7679208cf1fdb15d4c06c"
+        },
+        {
+          "first": 192,
+          "last": 224,
+          "file": "direct-192.npz",
+          "sha256": "a3abb8392de602a1edc098a83d083ab1755420004c6b0c112ff6753d57a340ae"
+        },
+        {
+          "first": 224,
+          "last": 256,
+          "file": "direct-224.npz",
+          "sha256": "c305b899f7441c4218d1bbdd7382566dd9bb49703773efa510ee4ea7c7dc1d68"
+        },
+        {
+          "first": 256,
+          "last": 288,
+          "file": "direct-256.npz",
+          "sha256": "97c89cad444e09fff7760a9415df5a6aa7c0b9b11025e35b03c6b44b7fa20ac1"
+        },
+        {
+          "first": 288,
+          "last": 320,
+          "file": "direct-288.npz",
+          "sha256": "b2c8156b75fcd32ac271ed7d63ebed05f3fd1d6a825a43ec3c46a97256a0c051"
+        },
+        {
+          "first": 320,
+          "last": 352,
+          "file": "direct-320.npz",
+          "sha256": "41679a448da32dfd0dca4a46c712d37cc35e4b0ebfb708a5c3c47426291168a3"
+        },
+        {
+          "first": 352,
+          "last": 384,
+          "file": "direct-352.npz",
+          "sha256": "05e79807a6c07f6f57d258d31a6f96835c5a8494b3dd7c333a08742877974db1"
+        },
+        {
+          "first": 384,
+          "last": 416,
+          "file": "direct-384.npz",
+          "sha256": "1dec7add96787a8d0e15b69e78e0888a85d2767282d37c0bf14b072c7bce47c8"
+        },
+        {
+          "first": 416,
+          "last": 448,
+          "file": "direct-416.npz",
+          "sha256": "4d364b9b7842b62b7878a502e504fa7f7ceb265410c7bfaf12ed7406a90afdb5"
+        },
+        {
+          "first": 448,
+          "last": 480,
+          "file": "direct-448.npz",
+          "sha256": "7e4553c24c8e99aa2873817344b3b622e9d4ea14160a88cfafba5842ff7bd7ca"
+        },
+        {
+          "first": 480,
+          "last": 512,
+          "file": "direct-480.npz",
+          "sha256": "a8f6b1e1a1ef90fa5cf2fc4ad8c9f657452bfd509d72d7df34a87a8618972f61"
+        },
+        {
+          "first": 512,
+          "last": 544,
+          "file": "direct-512.npz",
+          "sha256": "4a20cadbc9f41f816a9dc9aa43f71d501e078c75350f27c3159a6516fb509d43"
+        },
+        {
+          "first": 544,
+          "last": 576,
+          "file": "direct-544.npz",
+          "sha256": "a9ea98c32d85fb97293180cc8f77b9fb4190992b7b66f70cefff733bf73c714f"
+        },
+        {
+          "first": 576,
+          "last": 608,
+          "file": "direct-576.npz",
+          "sha256": "24cb5adcf04ad3ac325ee9832b131bd68ce964a413882716ef71de0ef297977d"
+        },
+        {
+          "first": 608,
+          "last": 640,
+          "file": "direct-608.npz",
+          "sha256": "5c98f01f71d71bb906ecc5c206d94d12c13efbb48d7747ec00dcc1e8ff8497d1"
+        },
+        {
+          "first": 640,
+          "last": 672,
+          "file": "direct-640.npz",
+          "sha256": "863429ec62bfa925c5d9ac93bf9ecbaf53106ee019403ecf382ad52c24f933d8"
+        },
+        {
+          "first": 672,
+          "last": 704,
+          "file": "direct-672.npz",
+          "sha256": "8e37adbce71cf5c474bdf47fd61f050c6a2fdf7d651909d18a90e6f8cd99e33a"
+        },
+        {
+          "first": 704,
+          "last": 736,
+          "file": "direct-704.npz",
+          "sha256": "b8bc97630a3a41e18105b4dc7ddafe62d8e58fb6e20c452ce8a40aee0f4441c2"
+        },
+        {
+          "first": 736,
+          "last": 768,
+          "file": "direct-736.npz",
+          "sha256": "8604d9ca639047bf5d29ebd24040ff158f5acdfa507b4e4d8be619d262f71a9b"
+        },
+        {
+          "first": 768,
+          "last": 800,
+          "file": "direct-768.npz",
+          "sha256": "79b49a65271ad8d1734a5ae71e54aceffb99fe0fa5b727f7488732202d59dc70"
+        },
+        {
+          "first": 800,
+          "last": 832,
+          "file": "direct-800.npz",
+          "sha256": "bb5875e4cdcdd341638840410c5022533ca6a4b937e9d143823e6e55687402b8"
+        },
+        {
+          "first": 832,
+          "last": 864,
+          "file": "direct-832.npz",
+          "sha256": "d2295e4cfa0df877a3f2e136ec908c7c4a62427d7f95426ab4f12f910c3f5e3a"
+        },
+        {
+          "first": 864,
+          "last": 896,
+          "file": "direct-864.npz",
+          "sha256": "92da76a86493a3bec060c6b74a3f37678c0956ee0d8cfad6fe0290ee85508c39"
+        },
+        {
+          "first": 896,
+          "last": 928,
+          "file": "direct-896.npz",
+          "sha256": "8c42dafde15a6dde3ef6592b0631e70b8be87800744ba0fa8ae520ce6f8886f7"
+        },
+        {
+          "first": 928,
+          "last": 960,
+          "file": "direct-928.npz",
+          "sha256": "8974131f0f6d6ffe5fd26c083b1803754b7b94951e0eec2df33a09a34f006c9e"
+        },
+        {
+          "first": 960,
+          "last": 992,
+          "file": "direct-960.npz",
+          "sha256": "33e826b91c7394c90cd927e63d236cf8cf44c8915bbd4e1c0b3a827646ba7ccc"
+        },
+        {
+          "first": 992,
+          "last": 1024,
+          "file": "direct-992.npz",
+          "sha256": "00e8e153e4c15fc6df2198e4ec97acdf0ec2013bad9b4e22ea01f7d86d548762"
+        },
+        {
+          "first": 1024,
+          "last": 1056,
+          "file": "direct-1024.npz",
+          "sha256": "ee2ba0ba37239be98f76b397eaabab65eb08574d08ea80637f601dd459c0ba41"
+        },
+        {
+          "first": 1056,
+          "last": 1088,
+          "file": "direct-1056.npz",
+          "sha256": "97baa14e1742e2f083b6fa775e188f82463d537305333b229a77d5b268dddeb3"
+        },
+        {
+          "first": 1088,
+          "last": 1120,
+          "file": "direct-1088.npz",
+          "sha256": "a0c9f42a3dc8f94c45869eefcd6993cfcf88d62e58b6685dd5b6789b638d0662"
+        },
+        {
+          "first": 1120,
+          "last": 1152,
+          "file": "direct-1120.npz",
+          "sha256": "65e24baac54f63c30ba081c06557987075bae6318c912063b0072dc137365eef"
+        },
+        {
+          "first": 1152,
+          "last": 1184,
+          "file": "direct-1152.npz",
+          "sha256": "d3e664b1390bae34706f1b3bca70a1c6e1d301ee56678481b5d1d0f1bc775c53"
+        },
+        {
+          "first": 1184,
+          "last": 1216,
+          "file": "direct-1184.npz",
+          "sha256": "f6e2c79c0d2fe024af6ed16ba9de6cb91a46fac8cdb5e8a8b6e486980b9f876f"
+        },
+        {
+          "first": 1216,
+          "last": 1248,
+          "file": "direct-1216.npz",
+          "sha256": "6e533acb15a09cddb2ac5b7feda2079bf3b09fdbffb3cd13e47da44cad8252ad"
+        },
+        {
+          "first": 1248,
+          "last": 1280,
+          "file": "direct-1248.npz",
+          "sha256": "763d526b09414382a35dbaf33ecbb35b653136260be7a8ad481466d59781a8ed"
+        },
+        {
+          "first": 1280,
+          "last": 1312,
+          "file": "direct-1280.npz",
+          "sha256": "e4ca731cd0df553b073179735dae30e6be6fd4845c85138bdf2f547b8feb6d88"
+        },
+        {
+          "first": 1312,
+          "last": 1344,
+          "file": "direct-1312.npz",
+          "sha256": "0fff404e249b277cbfa5bcce9e174bf7694be77c6271b6d1caadde242e882b7a"
+        },
+        {
+          "first": 1344,
+          "last": 1376,
+          "file": "direct-1344.npz",
+          "sha256": "9272ec3430067e6c4d51a50485f7cfe469d6342ef7937dd39cb9d17eb0dd02ad"
+        },
+        {
+          "first": 1376,
+          "last": 1408,
+          "file": "direct-1376.npz",
+          "sha256": "93a2c475038c71565e4e7970a1647b7ce204ec0680090e791edac72ff547a14a"
+        },
+        {
+          "first": 1408,
+          "last": 1440,
+          "file": "direct-1408.npz",
+          "sha256": "70717a82049ae9d1f506719e5056c8c5df539af7508780da40dff50dab86af4c"
+        },
+        {
+          "first": 1440,
+          "last": 1472,
+          "file": "direct-1440.npz",
+          "sha256": "3fee15ac3f0c1a8616175edc05c4eea2c919c08233c0bdc6e8b82087daf04dc4"
+        },
+        {
+          "first": 1472,
+          "last": 1504,
+          "file": "direct-1472.npz",
+          "sha256": "3f54a6bfd95ec16aadcde8803133285752b3c9fc984e822a1cc98532767de9fc"
+        },
+        {
+          "first": 1504,
+          "last": 1536,
+          "file": "direct-1504.npz",
+          "sha256": "a681adccdef9ac25c6ccb534c1d1b7d7c6ecf6f8881edb0dc58718bba2e61124"
+        },
+        {
+          "first": 1536,
+          "last": 1568,
+          "file": "direct-1536.npz",
+          "sha256": "2e3259873c86a089206c125a5d512585e6711d45f4b8aad547bb7694073af20f"
+        },
+        {
+          "first": 1568,
+          "last": 1600,
+          "file": "direct-1568.npz",
+          "sha256": "e5527c03974dde3626edc2647f2a7071fd287295991247eb6f7835b1f105ec0a"
+        },
+        {
+          "first": 1600,
+          "last": 1632,
+          "file": "direct-1600.npz",
+          "sha256": "913035446249575578a1ab479ab5015d2e6d4d02427ed155355479a42fcc0a0e"
+        },
+        {
+          "first": 1632,
+          "last": 1664,
+          "file": "direct-1632.npz",
+          "sha256": "ae685d832bd203359f71fb71026f0629c1a9e6cd3e5db28a2352dd4f5701358d"
+        },
+        {
+          "first": 1664,
+          "last": 1696,
+          "file": "direct-1664.npz",
+          "sha256": "52c46340ea5fd50a3342b1e18f658347573f9f66968b97c26b2b79ae7a94b46c"
+        },
+        {
+          "first": 1696,
+          "last": 1728,
+          "file": "direct-1696.npz",
+          "sha256": "f22c06453cf67e8359869fc55fe72a7b33bfe5feebeccfa8c1ba630b7384cc85"
+        },
+        {
+          "first": 1728,
+          "last": 1760,
+          "file": "direct-1728.npz",
+          "sha256": "e3343e112870806bed304293674c8716d6cd187e4e36c5850330260636ae7300"
+        },
+        {
+          "first": 1760,
+          "last": 1792,
+          "file": "direct-1760.npz",
+          "sha256": "416ef3638841ddeddec30caaf8d3164adef9b61f5e97719535ccb164a5721850"
+        },
+        {
+          "first": 1792,
+          "last": 1824,
+          "file": "direct-1792.npz",
+          "sha256": "004cef4a326196284c1d7e67f983e52690c8fc0efea54f20a293df97c47b47b0"
+        },
+        {
+          "first": 1824,
+          "last": 1856,
+          "file": "direct-1824.npz",
+          "sha256": "afcfa74a1ce53fa215a3b13eb991451b8cf2271ea12aa76318bd595d7bc245a2"
+        },
+        {
+          "first": 1856,
+          "last": 1888,
+          "file": "direct-1856.npz",
+          "sha256": "5da067e3ce1498b6ddc4858082d1653ab90d22107d03b310d44f22516007316b"
+        },
+        {
+          "first": 1888,
+          "last": 1920,
+          "file": "direct-1888.npz",
+          "sha256": "33e3824b2535315ab118da6bc38a84fc8b3203093d1c6588d7af45eec004f7a0"
+        },
+        {
+          "first": 1920,
+          "last": 1952,
+          "file": "direct-1920.npz",
+          "sha256": "704a7cac77653b33141a1e0bc1feb4f54d91be7f5a6b760f8c2f4d75ba730b9c"
+        },
+        {
+          "first": 1952,
+          "last": 1984,
+          "file": "direct-1952.npz",
+          "sha256": "70715ae748f99bab62e7017d7f98e272028a5efe3b0e96e7a945fb5b35eaf2db"
+        },
+        {
+          "first": 1984,
+          "last": 2016,
+          "file": "direct-1984.npz",
+          "sha256": "05d6cb59eae6f8472b63ce7185a4af7bc1f0d92c46f461a0b777bd7ae37bed41"
+        },
+        {
+          "first": 2016,
+          "last": 2048,
+          "file": "direct-2016.npz",
+          "sha256": "861782f31097a3128f836a535e49d8b56913e3b4aa278e6a33ff14af4fd9da8d"
+        },
+        {
+          "first": 2048,
+          "last": 2080,
+          "file": "direct-2048.npz",
+          "sha256": "b26b682ab49b8cf28100f753dafa9bcc8d6a5af17d3dc21047f27f2339c13fa5"
+        },
+        {
+          "first": 2080,
+          "last": 2112,
+          "file": "direct-2080.npz",
+          "sha256": "ab833b634f64d6147c8ef8057f8b5c88029583b4fc8caa7c4a885015a19829a9"
+        },
+        {
+          "first": 2112,
+          "last": 2144,
+          "file": "direct-2112.npz",
+          "sha256": "15d40fbaf785bd529d51e348fcaeb4042ee1a7e9c850a095163285635dc8c0b8"
+        },
+        {
+          "first": 2144,
+          "last": 2176,
+          "file": "direct-2144.npz",
+          "sha256": "7f71b5599a9bcd790b408a8288d0c52cf6c235c4b1bb3a06d9ea72db6501d884"
+        },
+        {
+          "first": 2176,
+          "last": 2208,
+          "file": "direct-2176.npz",
+          "sha256": "80ccaf9e5cd1f41ef4583ea141a88d302659695dabe7069279d8fc2a29bae824"
+        },
+        {
+          "first": 2208,
+          "last": 2240,
+          "file": "direct-2208.npz",
+          "sha256": "d68f2572118d9412aeb4ada38b92d6091957c4e49106ace9985129acc5673573"
+        },
+        {
+          "first": 2240,
+          "last": 2272,
+          "file": "direct-2240.npz",
+          "sha256": "98cfec0a2d23ca993f95a984575aa1d4cac49267ffd9ceb5e62ea00fab7dd9be"
+        },
+        {
+          "first": 2272,
+          "last": 2304,
+          "file": "direct-2272.npz",
+          "sha256": "facc7037307c9e16f6ebba244ee9d00b6ed263700d9cfd72123c219b2bc7e34c"
+        },
+        {
+          "first": 2304,
+          "last": 2336,
+          "file": "direct-2304.npz",
+          "sha256": "01b45220758415c18a6cfed17bf2f486a3cbd73a9c8f7bba5d51e1546fa5af89"
+        },
+        {
+          "first": 2336,
+          "last": 2368,
+          "file": "direct-2336.npz",
+          "sha256": "6fafafc37d7297eeaca15c40cc2f5e75feedef6a7eaab493cb84852c232f188d"
+        },
+        {
+          "first": 2368,
+          "last": 2400,
+          "file": "direct-2368.npz",
+          "sha256": "51b6da2848e56d4e5847626dd4d90888608a3ed3ce0d9e437f386d8ff265ec2a"
+        },
+        {
+          "first": 2400,
+          "last": 2432,
+          "file": "direct-2400.npz",
+          "sha256": "0bfafd1fcb1793a0f418ce6a4b5f179dda6d2ad29606590ec7f7335516c510d0"
+        },
+        {
+          "first": 2432,
+          "last": 2464,
+          "file": "direct-2432.npz",
+          "sha256": "0451b4ba6ed851caa5c3d788af5687346db74c7e02b83061e4ab9a26281245ee"
+        },
+        {
+          "first": 2464,
+          "last": 2496,
+          "file": "direct-2464.npz",
+          "sha256": "07ba87c23f4d7e7fdc7a2c5ca948ea93ba95b91da12468e62f12a3751050efbf"
+        },
+        {
+          "first": 2496,
+          "last": 2528,
+          "file": "direct-2496.npz",
+          "sha256": "11f7757ab37c28069e07905f19e09ca0bdd6a92cccfa851db8b0bb8851b2fc75"
+        },
+        {
+          "first": 2528,
+          "last": 2560,
+          "file": "direct-2528.npz",
+          "sha256": "bd9d618b4a32c3ee1c82f0cd662d4ac7390f08fa3deb8e3cf4dd59f6f1866c0f"
+        },
+        {
+          "first": 2560,
+          "last": 2592,
+          "file": "direct-2560.npz",
+          "sha256": "af5171f083999d44c7e45e9c9b75d8e9fdbd98e2f4c6d935ee7508954d830592"
+        },
+        {
+          "first": 2592,
+          "last": 2624,
+          "file": "direct-2592.npz",
+          "sha256": "db3af8da29473cbdfd1cf9b0e8dd99ea4cb6ce8347c11185fdcb7127290f258d"
+        },
+        {
+          "first": 2624,
+          "last": 2656,
+          "file": "direct-2624.npz",
+          "sha256": "4a87e908d26ebe10630ef7d009e7b559dcc6728763264b06ef086d8677c59faa"
+        },
+        {
+          "first": 2656,
+          "last": 2688,
+          "file": "direct-2656.npz",
+          "sha256": "21e6491880cd918c4d423c5abaec725a7cac05b68c3e2157ad63b45aac5318da"
+        },
+        {
+          "first": 2688,
+          "last": 2720,
+          "file": "direct-2688.npz",
+          "sha256": "1e8c6fc972bc5d74ca657fddd7e1e3683e01243b21b6a765241e16cb1ef4066d"
+        },
+        {
+          "first": 2720,
+          "last": 2752,
+          "file": "direct-2720.npz",
+          "sha256": "5f1d4ebe3bafcb9aca682f62bf510a2debb67161ab6b7701d41c7bcc78f27cd7"
+        },
+        {
+          "first": 2752,
+          "last": 2784,
+          "file": "direct-2752.npz",
+          "sha256": "c2969ed39db670570f0c4165451e8104acd3e4e77847ad2469ff8310e96d6c9f"
+        },
+        {
+          "first": 2784,
+          "last": 2816,
+          "file": "direct-2784.npz",
+          "sha256": "f919351b20e6a67a16411a355c62b3309a4ff27bbf9572b432dd33a36fef3549"
+        },
+        {
+          "first": 2816,
+          "last": 2848,
+          "file": "direct-2816.npz",
+          "sha256": "a7f4179496d128773e6182eb41771760c5d35d3deef3e5d0f2056625a29b063f"
+        },
+        {
+          "first": 2848,
+          "last": 2880,
+          "file": "direct-2848.npz",
+          "sha256": "70cbc23669ccf17b7d6dc17e518a27ceffe936ec8ba033ad8562e42c6ea5d6dd"
+        },
+        {
+          "first": 2880,
+          "last": 2912,
+          "file": "direct-2880.npz",
+          "sha256": "ab63964d06d7e3394aa34c39340f57ef2486ca1308c3119d5db85582774f4350"
+        },
+        {
+          "first": 2912,
+          "last": 2944,
+          "file": "direct-2912.npz",
+          "sha256": "59742ee7f73698cd869a3132aadc8f791484d1536341203a668bd9cfcfc27bcf"
+        },
+        {
+          "first": 2944,
+          "last": 2976,
+          "file": "direct-2944.npz",
+          "sha256": "69a774a9aab0f2b31055cb7fe084dbd8991032e56c40b00e038780c3b040d1b0"
+        },
+        {
+          "first": 2976,
+          "last": 3008,
+          "file": "direct-2976.npz",
+          "sha256": "1841685541be18d640c2db4391e34a23f21ca66eff41d73d16b41c2e556483d0"
+        },
+        {
+          "first": 3008,
+          "last": 3040,
+          "file": "direct-3008.npz",
+          "sha256": "da8ff5dd0c14ad15366da1508be7649c44189276360d623d9664c9927c34a964"
+        },
+        {
+          "first": 3040,
+          "last": 3072,
+          "file": "direct-3040.npz",
+          "sha256": "b940cb599e31238e183a2f0abb1742b84167e5eb99502d7a797925446f91a841"
+        },
+        {
+          "first": 3072,
+          "last": 3104,
+          "file": "direct-3072.npz",
+          "sha256": "13c1438fbe4e6cb83015f63e776a6d9f2d08118dfffbc4a8c747d9d28877caca"
+        },
+        {
+          "first": 3104,
+          "last": 3136,
+          "file": "direct-3104.npz",
+          "sha256": "bd76042239320c6bed0912b2f93ea17a71c7cbc9f98f7c99f34e01d4a6e546c6"
+        },
+        {
+          "first": 3136,
+          "last": 3168,
+          "file": "direct-3136.npz",
+          "sha256": "99cf70562dd3c5e5de04149f7eb53b1f4dc4d306dfc193c97628e9f6537d7166"
+        },
+        {
+          "first": 3168,
+          "last": 3200,
+          "file": "direct-3168.npz",
+          "sha256": "b728b9dcdb1100cdf5196282862031f12eccd982b8202e6b56419755147d6e74"
+        },
+        {
+          "first": 3200,
+          "last": 3232,
+          "file": "direct-3200.npz",
+          "sha256": "456d16c7d20f5a0e53501f657013ee9a6b48caee9b8c9780fd47d01b290391a7"
+        },
+        {
+          "first": 3232,
+          "last": 3264,
+          "file": "direct-3232.npz",
+          "sha256": "219544da8178ae84378f843d185ba43e3f765ac5aad00c20e81e2699fc1bb143"
+        },
+        {
+          "first": 3264,
+          "last": 3296,
+          "file": "direct-3264.npz",
+          "sha256": "7c01d7a380e3141ede2f0e4b7aaf852e23ccc8eb9ee76daa9f2f2b4cadbc01e1"
+        },
+        {
+          "first": 3296,
+          "last": 3328,
+          "file": "direct-3296.npz",
+          "sha256": "c3c0b50c965f254618c8e50d84aa1ded280689f0d11852db3e5d908535d092fb"
+        },
+        {
+          "first": 3328,
+          "last": 3360,
+          "file": "direct-3328.npz",
+          "sha256": "265d3bd3be0637dccb6366b41f2dc3e91b5c9e5d087c80b8011fde6c54b36a81"
+        },
+        {
+          "first": 3360,
+          "last": 3392,
+          "file": "direct-3360.npz",
+          "sha256": "bb32a5fefe9b94a497553ee41ca91a4fd788effe768088cf5d8b1c8040676680"
+        },
+        {
+          "first": 3392,
+          "last": 3424,
+          "file": "direct-3392.npz",
+          "sha256": "f9a9effc9655e321aeb9269bccdd31d290e6d4d0c314d86eb07d873ab1dd9c88"
+        },
+        {
+          "first": 3424,
+          "last": 3456,
+          "file": "direct-3424.npz",
+          "sha256": "d74e58d85c97b5706a0e1fb05d4093a0659cfd6edf89d0369fbfb7e947d99ee5"
+        },
+        {
+          "first": 3456,
+          "last": 3488,
+          "file": "direct-3456.npz",
+          "sha256": "359021c822409a9b8224400efe9e0896b3930f0416e65935bb542cb25effa82b"
+        },
+        {
+          "first": 3488,
+          "last": 3520,
+          "file": "direct-3488.npz",
+          "sha256": "6a5bdff77e6fa87967cc2b1b97294b240308397889ccdf8b7f07816efcc3c23b"
+        },
+        {
+          "first": 3520,
+          "last": 3552,
+          "file": "direct-3520.npz",
+          "sha256": "e674c303c71daacadc71ea8248d742fa84313f05d192fe214a5226da5d58eb36"
+        },
+        {
+          "first": 3552,
+          "last": 3584,
+          "file": "direct-3552.npz",
+          "sha256": "fbb0f892a1798488da3fa14d5e23dc2c49b1ceda6db623d5e10a5200581b281d"
+        },
+        {
+          "first": 3584,
+          "last": 3616,
+          "file": "direct-3584.npz",
+          "sha256": "9289f844b767a399951a01d1d84a3c769883148b8c833e0f7f6fe94d5884e670"
+        },
+        {
+          "first": 3616,
+          "last": 3648,
+          "file": "direct-3616.npz",
+          "sha256": "be5e663cc055324cd9379368e10a54863c3423c07a384753da74b65702c20092"
+        },
+        {
+          "first": 3648,
+          "last": 3680,
+          "file": "direct-3648.npz",
+          "sha256": "6e51ed1a4e6283ba71975f4a0a9aa28c7251f93735c38dd77202364e9ed7799c"
+        },
+        {
+          "first": 3680,
+          "last": 3712,
+          "file": "direct-3680.npz",
+          "sha256": "80a8e9cf1f6c3a9c85660343c9a429be9feaa67e588f3ef13fbf3ef2cbb5c953"
+        },
+        {
+          "first": 3712,
+          "last": 3744,
+          "file": "direct-3712.npz",
+          "sha256": "d5a08de516260231c2ddb8e8c220536330f165b078c7d4d9c789c15a36783ef2"
+        },
+        {
+          "first": 3744,
+          "last": 3776,
+          "file": "direct-3744.npz",
+          "sha256": "def73df261470acd8e9ba0198529697083a37d053d56b4e0660232d3bb30efb8"
+        },
+        {
+          "first": 3776,
+          "last": 3808,
+          "file": "direct-3776.npz",
+          "sha256": "1a8d9f8b92e57cf2ecdd97d0fd91ff0ef073558a92975d219a8f54670c889644"
+        },
+        {
+          "first": 3808,
+          "last": 3840,
+          "file": "direct-3808.npz",
+          "sha256": "82c2e15899b6bcbaded1e0961ce0635a96cf7ef40ecd1df3cb5938fb99e0aa42"
+        },
+        {
+          "first": 3840,
+          "last": 3872,
+          "file": "direct-3840.npz",
+          "sha256": "f26aaaf481ce23536079d3c15880d1b6fdc6ec1b09c0394b645eb78af1f0afec"
+        },
+        {
+          "first": 3872,
+          "last": 3904,
+          "file": "direct-3872.npz",
+          "sha256": "3d93154808456e2643b4ec5749cd1233484832a214de1ac95163dae940f67e06"
+        },
+        {
+          "first": 3904,
+          "last": 3936,
+          "file": "direct-3904.npz",
+          "sha256": "c40a0981d8e4e47ee27d32339e3d4de1b94bdc16f850272d7ad4b119f3fa8ba3"
+        },
+        {
+          "first": 3936,
+          "last": 3968,
+          "file": "direct-3936.npz",
+          "sha256": "0e916989078cced3deb34b0be9cfb4d0bd18512de2b42b40ae11cef4a07f9c41"
+        },
+        {
+          "first": 3968,
+          "last": 4000,
+          "file": "direct-3968.npz",
+          "sha256": "8b6af8e18d2fc21d9ee8aae10d99bed52e3767dacf637d50269194397e781d42"
+        },
+        {
+          "first": 4000,
+          "last": 4032,
+          "file": "direct-4000.npz",
+          "sha256": "7872eeb65322d17bc404d12944d01bfb06b816d397ab1ee40bb0352a3a05a2d9"
+        },
+        {
+          "first": 4032,
+          "last": 4064,
+          "file": "direct-4032.npz",
+          "sha256": "1079299d9189cb42993115b696d248daca6215822403fb45a65bf5ea671328b1"
+        },
+        {
+          "first": 4064,
+          "last": 4096,
+          "file": "direct-4064.npz",
+          "sha256": "2e8724bb20e80e0723d95da6a7a806f0a69de6e6c8de5c2b7f9f1869a423c6cb"
+        },
+        {
+          "first": 4096,
+          "last": 4128,
+          "file": "direct-4096.npz",
+          "sha256": "fc73b269fd294e3ba30239b4648346e782252fa61cecffd94e1d4b382acc8835"
+        },
+        {
+          "first": 4128,
+          "last": 4160,
+          "file": "direct-4128.npz",
+          "sha256": "e38bd5064e7016a62257864169e45f527aead22db301aae9137f468e35fa627d"
+        },
+        {
+          "first": 4160,
+          "last": 4192,
+          "file": "direct-4160.npz",
+          "sha256": "47e04f62f4204e0cfed6259bd0770bf5bd6777eea54ee656b58e8b3427d0ee03"
+        },
+        {
+          "first": 4192,
+          "last": 4224,
+          "file": "direct-4192.npz",
+          "sha256": "650e217f92dbddd589fce39c7521e2d7acdf5982e577eaf6dc081bad04147adb"
+        },
+        {
+          "first": 4224,
+          "last": 4239,
+          "file": "direct-4224.npz",
+          "sha256": "1988366439e8c541f95318d54f421a96a159848ec1898b690a0bf8072875163e"
+        }
+      ]
+    }
+  },
+  "audit": {
+    "source_blocks": 328,
+    "restored_blocks": 0,
+    "source_rule": {
+      "order": 3,
+      "nt": 128,
+      "source_aligned": true,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "cap_panels": 16,
+      "axes": {
+        "shoulder": {
+          "panels": 855,
+          "nodes": 2565,
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445
+        },
+        "cap": {
+          "panels": 16,
+          "nodes": 48,
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699
+        }
+      },
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+    },
+    "old_dimension": 3975,
+    "exact_old_matrix_sha256": {
+      "direct": "d7a02e8234bd07e0da55b1bbf4f1214056a97db5d94912072d65a9da8119eac4"
+    },
+    "new_columns": 264,
+    "component_sha256": {
+      "direct": "66a4f4c47d81e38d20ec1f43efc985e6f7bfb8ab272649be7f074941cb5a39f2"
+    },
+    "maximum_block_action_relative": {
+      "direct": 1.561740405969659e-15
+    },
+    "complete_action_relative": {
+      "direct": 7.318247603515027e-16
+    },
+    "natural_reference_only": true
+  }
+}

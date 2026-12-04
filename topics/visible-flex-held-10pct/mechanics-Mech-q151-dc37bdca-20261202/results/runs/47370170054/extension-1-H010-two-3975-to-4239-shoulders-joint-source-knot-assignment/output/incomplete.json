@@ -1,0 +1,5 @@
+{
+  "exception": "ValueError",
+  "reason": "Unresolved conditioning of new displacement directions",
+  "status": "failure"
+}
