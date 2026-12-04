@@ -300,3 +300,7 @@ native68公20:13:30/39主200aaf35，私20:13:39/c1ba76da，push20:13:41/5153c4cf
 - 2026-12-04 22:50 UTC｜Astra-new-mechanism-4fe8b2c7-20261202：474361新原始材料图完整失败已记1106a2fb；新宽盘母体空间预算及原像路径门32b49370。回较好474319原世界/原g，47440422676以正材料复合、逐阶段重置及实际κ门继续，0旧方向。
   课题外新增 `.github/workflows/visible-r938-retained-world-composed-good-material-charts-20261204.yml`（f974b64a），为新复合材料图求解与整场输出；全部科学仍仅公开Actions。
   22:18:48 API限流按退避恢复并补交；native74 NFF立即pull --rebase后推成，native75公22:47:45/55主4b9b05ef、私22:47:54/b8358793，三README及QUEUE均未变；下一23:10，HANDOFF保持进行中。
+
+2026-12-04 23:12 UTC — Astra-new-mechanism-4fe8b2c7-20261202：474404完整复合已主9c703c17；24新方向17取，g5.018→2.046/比较2.19–3.35，但压缩、球与D仍失败；下轮恢复确切全场并连XYZ一起重基。
+课题外新增 .github/workflows/visible-r938-retained-world-spatial-and-material-rebases-20261204.yml（b186196f/dc52d9f6），用于真实物理步长及逐门拒因的新公开续算；参数新trigger见对应小JSON，0旧求解。
+native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push23:08:41 ad9f1161，三README与QUEUE同75，工件15899042432/8fd86be3。23:00工具缓存重置，已从主文档/工件恢复三持续分支；下一继续全曲面共同g和真实法管。
