@@ -1,0 +1,77 @@
+{
+  "schema": "q151-H150-0p1-actual-outgoing45-zero-face-event",
+  "degree": 45,
+  "h_mm": 0.1,
+  "stationarity_gate": 2e-05,
+  "spectral_sign_gate": 1e-07,
+  "original_history_plan": [
+    "parameters/amplitude_H010_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "1870bec8b8aa23a40dfbe3cda20b05f1d660ff781307a302e1fd038c1ff672a4"
+  ],
+  "archived_frame": [
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+  ],
+  "operators": {
+    "amplitude_H060_zero_face_event_tangent_4f20805d.py": "210144cabf1707b131b04fb058dca9e88008895007f8d3791c66843eaa929045",
+    "amplitude_canonical_first5_complete_phase_tangent_4f20805d.py": "153d4d97cb52db24172ef53d0044c55976a7ec79d876d692dd9ca6d5e3a4be66",
+    "amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "amplitude_saved_section_coordinates_4f20805d.py": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "amplitude_source_section_4f20805d.py": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542",
+    "amplitude_H060_outgoing45_actual_zero_face_4f20805d.py": "a9df640e9397e30fb973710733275257d61fa5c44d91003e5a234c5445a471eb",
+    "amplitude_H040_outgoing45_actual_zero_face_4f20805d.py": "8d2a029b6b14161a778f790abac038463dc33e00e78c12595f0fe9b66870f110",
+    "amplitude_H010_outgoing45_actual_zero_face_4f20805d.py": "865ff6efd91dcf5897fa3e98f93b5878804feb3c67b830c992085dbcecaca489"
+  },
+  "stopped": {
+    "producer": "47404844908/1/H010-actual-35deg-iteration65-cached-G3-inverse-continue/15891890279/f56d124e2e445b5f31fc0606837d04e4ef0ece869dc77311ed20a3666dffaa8c",
+    "manifest_sha256": "f70065f2cb66dbd66cd6419a097381753650342c37a7dcef077f51d782e3c939",
+    "producer_revision": "797759ee67f01e2443a0046cafdbe42b0ce1ca3b",
+    "underlying_entry_sha256": "14dd9976a4ccfc596c8bcfd36aea602d29bb7c00bdc7973adc6fde49d355823c",
+    "document": "points/cycle_009/point_result.json",
+    "progress": "points/cycle_009/progress.json",
+    "prior": "points/cycle_008/point_result.json",
+    "x_sha256": "e9c3197999af148677b2992b98b61b8b5147742da306cd2843e4b2cde384b182",
+    "signed_inputs": {
+      "points/cycle_009/point_result.json": "124b85940acc86c2187d9dc51d36bc5299e9c696950f01a86c9065b1cfcee8ad",
+      "points/cycle_009/progress.json": "6644d9123a4b764cf1fceaa635aca4adcc2d4e96f8031920d90d969e5fd38139",
+      "points/cycle_008/point_result.json": "b0de4edc5eabbec5f5ecf8ddff6d2de4e9b0978541d51d77e7e7833b492b0960",
+      "points/cycle_009/states/e9c3197999af148677b2992b98b61b8b5147742da306cd2843e4b2cde384b182.npz": "9d6894c47c34eafc585b74b763c1054d0feaebd93dff03d017b1a596bc9e6408",
+      "points/cycle_009/states/e9c3197999af148677b2992b98b61b8b5147742da306cd2843e4b2cde384b182-witness.npz": "6ed39092d2a9b777540935bd30967e027ab2428ace71402d7d54f9db5ab03160"
+    }
+  },
+  "size": "H150",
+  "historical_contract": "5283f150716d7db7a47e27c5cb665f5efadaabdc36475d0ac10d00de94162b11",
+  "target_source_members": {
+    "history_identity.json": "e9d31d69151a525811532fd6babf945fb216a3bcfa8bd03b86cb42608d84da4a",
+    "source.json": "05900026907e683714d00b390e77b1a8d349c30c9e996d88c4a06d130dfa004e",
+    "target_thickness_native/reference_cache/native_preconditioner/natural_native.npz": "10de90b47e8a6a274fc471178b3f4b795801d6067a242d7804fe923032fcd826",
+    "target_thickness_native/reference_cache/native_preconditioner/reference.json": "5f98d080a7e0898a4d77596c69a642119f15d95221abbbd8b6fa45a50e3f43de",
+    "thickness_reference_cache/full_F5/reference.json": "4ea07d3cbd06fdf309acc7eefefbfb16e2eeaeaff1f79bea7d9d7a4d29da21d2",
+    "thickness_reference_cache/full_F5/whitening.npz": "3e2a4f769211b6cdc576da18751802f6cc11e19fd4fc4ceb02c9a630d111b249",
+    "thickness_reference_cache/retained_canonical_F15/reference.json": "d087cdf1287e234e78eaf47f34ee00bcd97c916d59d12c4b70373558d25430a1",
+    "thickness_reference_cache/retained_canonical_F15/whitening.npz": "e8326b7a29de2e55143c24e4f09825a1ec9b8f0f81d3daefa9540472d0f7a045"
+  },
+  "source_history_receipt": {
+    "producer": "47404844908/1/H010-actual-35deg-iteration65-cached-G3-inverse-continue/15891890279/f56d124e2e445b5f31fc0606837d04e4ef0ece869dc77311ed20a3666dffaa8c",
+    "archive_bytes": 414601772,
+    "run_relative": "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/run.json",
+    "manifest_sha256": "f70065f2cb66dbd66cd6419a097381753650342c37a7dcef077f51d782e3c939",
+    "source_commit": "797759ee67f01e2443a0046cafdbe42b0ce1ca3b",
+    "summary_sha256": "4b7f21a4bc27cd7d7025652f53a2f93b441e15b427feb476b1eefbcf51c4f417",
+    "history_identity_sha256": "e9d31d69151a525811532fd6babf945fb216a3bcfa8bd03b86cb42608d84da4a",
+    "x_sha256": "e9c3197999af148677b2992b98b61b8b5147742da306cd2843e4b2cde384b182",
+    "iteration": 48,
+    "h_mm": 0.1,
+    "last_accepted_index": 8,
+    "stop_status": "G3_line_search_stalled",
+    "result_stem": "H010_actual_history_to40_and_45_boundary_stop_4f20805d"
+  }
+}
