@@ -162,14 +162,19 @@ def mean_constraints(g,cfg,pose):
         tv=np.sum(w*abs(v)/(2*np.sqrt(x)*q),axis=1)
         factor=w*abs(v)/(2*q*q)
         a0=np.sum(factor*(B+k/B),axis=1);ac=np.sum(factor[...,None]*A/B,axis=1)
-        integrals.append((tv,a0,ac))
-    tv,a0,ac=integrals[-1]
+        dfactor=w*abs(v)/(2*x)
+        d0=np.sum(dfactor*(B-k/B),axis=1);dc=-np.sum(dfactor[...,None]*A/B,axis=1)
+        integrals.append((tv,a0,ac,d0,dc))
+    tv,a0,ac,d0,dc=integrals[-1]
     for i in range(m-1):
         v=row();v[n+i+1]=1;v[n+i]=-1
         for sign in (-1.,1.):rows.append(sign*v);rhs.append(B*tv[i])
         v=row();v[n+i+1]=p[i+1];v[n+i]=-p[i]
         for sign in (-1.,1.):
             z=sign*v;z[:n]-=ac[i];rows.append(z);rhs.append(a0[i])
+        v=row();v[n+i+1]=1/p[i+1];v[n+i]=-1/p[i]
+        for sign in (-1.,1.):
+            z=sign*v;z[:n]-=dc[i];rows.append(z);rhs.append(d0[i])
     aa,bb,cut=map(F,(g.a,g.b,g.cut));ph=F(float(pose['h']))
     sine=sqrt_interval(4*aa*bb*cut/(aa+bb*cut)**2)
     M=sqrt_interval(1+(1/ph**2-1)/(1-4*aa*bb*cut/(aa+bb*cut)**2))
@@ -181,7 +186,7 @@ def mean_constraints(g,cfg,pose):
     return np.asarray(rows),np.asarray(rhs),bounds,xx,dict(nodes=m,
         core_J_exact=[str(core_low),str(core_high)],core_J=[float(core_low),float(core_high)],
         shoulder_J=bounds[-1],quadrature_difference=delta,
-        meaning='One coherent negative-II branch uses positive J=-P mean(ell); discrete dual-end Codazzi and PJ trace budgets. Core endpoint window is directed rational/square-root; interior integrals are independent numerical diagnostics, not continuous feasibility or exclusion certificates.')
+        meaning='One coherent negative-II branch uses positive J=-P mean(ell); discrete dual-end Codazzi, PJ trace and J/P deviator budgets. Core endpoint window is directed rational/square-root; interior integrals are independent numerical diagnostics, not continuous feasibility or exclusion certificates.')
 
 def original_gram(held,state,g):
     hsp=BSpline(state['lapse_knots'],np.r_[np.zeros(3),state['lapse_control'],np.zeros(3)],3)
@@ -231,8 +236,7 @@ def solve_world(g,world,conic,mean,cfg,save_step):
         if value is None:lower=mid
         else:upper=mid;proposal=value
     # Give the exact-rational certificate room independent of HiGHS feasibility tolerances.
-    return proposal,dict(finite_error_bracket=[lower,upper],angular_floor=lower if upper-lower<0 else
-        max(float(np.max(abs(d['gram'][...,1,1]-1))) for d in world),mean=mread,
+    return proposal,dict(finite_error_bracket=[lower,upper],angular_floor=max(float(np.max(abs(d['gram'][...,1,1]-1))) for d in world),mean=mread,
         mean_node_J=proposal[n:].tolist(),mean_node_x=xx.tolist())
 
 def target_read(g,world):
