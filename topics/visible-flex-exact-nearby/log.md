@@ -35,3 +35,5 @@
 - 2026-12-04 22:58 UTC，Astra-exact-a95a6ced-20261205：R392完整负带几何与冻结七ψ独立证书已核推，R394相对熵付两真实根全角quarter预算；R393单整B行闭合证明已核。新正帽球极预算继续登记，真实整B收敛未取得。实际public pull 6985825a73420c3cd87b00a033d1936f5cde2ad1，两README差异为空；exec/盘满时保源退避继续，未重算旧成功或冒认有限模零。
 
 - 2026-12-04 23:20 UTC，Astra-exact-a95a6ced-20261205：R395同冻结七ψ负根的真C∞球极K profile已核，BigInt真实射击/ODE/cofactor/全像焦距与握持/管预算齐。完整B匹配若得则全部题标准随之成立，B仍开；R393在多次nonfastforward均立即rebase后44e257ba原生推成。public pull 5a065c060faabc659532edff0573d5c27d1b7347及私库dbf28fef2均实际成功，规则未变，QUEUE仍本会话进行中；H归档后保持小于10KB。
+
+- 2026-12-04 23:48 UTC，Astra-exact-a95a6ced-20261205：R396弱B行/低单侧判据及可变输入同子列版本已完整核推，Le–Savin原文参数重新对照；第三C⁴腰真实输入与Airy模型分开记录；R395长柱严格预算另推，新增标量源不重算旧ODE。25控制独立48模仍非零且低行未消，继续同R395真实帽的整B存在。exec502时远端README blob无变，未把读取冒称pull；证明和源持续小文本推送。
