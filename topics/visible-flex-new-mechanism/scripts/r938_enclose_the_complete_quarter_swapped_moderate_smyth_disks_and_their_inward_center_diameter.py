@@ -63,16 +63,17 @@ def hard_certificate(rad=128,az=128,direc=18):
         frame=arb_mat([[co,-si,0],[si,co,0],[0,0,1]])
         point=arb_mat([[0],[0],[H]])
         record=lambda A:[freeze(A[k,0]) for k in range(3)]
-        out[0].append(record(point));out[1].append(record(point-rho*frame[:,2:3]))
+        out[0].append(record(point));out[1].append(record(point-rho*arb_mat([[frame[i,2]] for i in range(3)])))
         for d in rates:
             n=h*(1+d*(2*u).cos());m=-h*d*(2*u).sin();f=(n*n+m*m).sqrt()
             sk=arb_mat([[0,0,n],[0,0,m],[-n,-m,0]])
             ss=sk*sk;t=ds*f
             rot=eye+(t.sin()/f)*sk+((1-t.cos())/f**2)*ss
-            v=(ds*eye+((1-t.cos())/f**2)*sk+((ds-t.sin()/f)/f**2)*ss)[:,0:1]
+            mv=ds*eye+((1-t.cos())/f**2)*sk+((ds-t.sin()/f)/f**2)*ss
+            v=arb_mat([[mv[i,0]] for i in range(3)])
             for _ in range(rad//bins):
                 point+=frame*v;frame=frame*rot
-                out[0].append(record(point));out[1].append(record(point-rho*frame[:,2:3]))
+                out[0].append(record(point));out[1].append(record(point-rho*arb_mat([[frame[i,2]] for i in range(3)])))
     # Bound the full continuous widths in every direction by a cubical
     # direction net. All sampled lower-reference points are included by
     # reflection and the physical quarter turn. Dot products are integers.
@@ -105,5 +106,5 @@ def hard_certificate(rad=128,az=128,direc=18):
             passes_design=bool(diam+(2*rho if order else 0)<ar(F(288,100))))
     info.update(frame_error=str(errF),position_error=str(errX),bins=bins,angular=az,radial=rad,
              directions=len(net),inner_radius=str(rho),center_diameter_plus_2r_upper=
-             str(ar(info['whole_inward_center_diameter']['upper'])+2*rho))
+             str(diam+2*rho))
     return info,norms
