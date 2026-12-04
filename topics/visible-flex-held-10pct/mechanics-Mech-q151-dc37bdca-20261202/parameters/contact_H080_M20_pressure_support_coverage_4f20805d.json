@@ -1,0 +1,43 @@
+{
+  "schema": "q151-H080-M20-recorded-pressure-support-coverage-plan-v1",
+  "accepted_receipt": {
+    "path": "results/contact_H080_M20_and_H040_two_finepad_fields_4f20805d.json",
+    "sha256": "6509ff764160e2206570aff0c47fb044045eb403dd039b6094ccc37c18c36dc6"
+  },
+  "actual_summary": {
+    "path": "results/runs/47270394616/extension-1-contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads/output/ritz_summary.json",
+    "sha256": "b8977c9266d3b26d3dd5ff612e0e4eaf275a3549ac5808019602097b8d3a9665"
+  },
+  "archive": {
+    "run": 47270394616,
+    "case": "contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads",
+    "source_sha": "10299d12c452c9e5233a92c7642a3bd5ac608cd3",
+    "job_id": 144831387994,
+    "receipt_path": "results/runs/47270394616/extension-1-contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads/run.json",
+    "receipt_sha256": "650423fc4097e067a7dbed9777377e38711caf3b88c4eb1fcd9b10b9dc4de7d8",
+    "artifact_id": 15813299535,
+    "zip_bytes": 108165126,
+    "zip_sha256": "94237cd195a00d9a64cca42abf48cd62659b837991e14599df6d154075937415"
+  },
+  "radius_factors": [
+    5
+  ],
+  "shoulder_parameter_length": 1.9162102857354486,
+  "compact_operator": {
+    "path": "scripts/contact_material_footprint_ritz_4f20805d.py",
+    "sha256": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6"
+  },
+  "original_constants": {
+    "path": "scripts/q151_ritz.py",
+    "sha256": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+  },
+  "existing_compact_design": {
+    "path": "parameters/contact_H060_fixed_out80_M28_pressure_footprints_4f20805d.json",
+    "sha256": "623c598b7829d5ec0cce5b20b4d5293c68e7a3a7f21ac185f4903689aca51b09"
+  },
+  "scope": "Read recorded natural metrics, pressure centers and six signed strain extrema for the actual M16 and M20 fields. Evaluate only the existing compact material basis at those coordinates. No newly accepted physical equilibrium, reference tensor, spectrum or convergence result is created.",
+  "recorded_metric_reader": {
+    "path": "scripts/contact_held_exterior_local_indentation_4f20805d.py",
+    "sha256": "da9073462889db5a1e937afad53e360f2f3afe44d2dc63a92f4e194b73456cee"
+  }
+}
