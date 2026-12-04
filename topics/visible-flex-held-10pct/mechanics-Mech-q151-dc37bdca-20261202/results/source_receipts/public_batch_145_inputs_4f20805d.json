@@ -1,0 +1,30 @@
+{
+  "request_sha256": "c96f6519097fd561248e19fcd25aa41861407d93337b17331c4c781549cda7d6",
+  "source_scope": "Only original public-repository engineering checkpoint files and actual source receipts",
+  "files": [
+    {
+      "commit": "d1f8d8114ced226a8970f48498946ca4574f3f99",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a90_joint_h005_positive_force_minimum_4f20805d.json",
+      "bytes": 1926,
+      "sha256": "0248df63f73751315b8d83cc1303f8b3fb7576ad0ee25ca06481b0ed3a498d43"
+    },
+    {
+      "commit": "d1f8d8114ced226a8970f48498946ca4574f3f99",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/fold_a90_joint_h005_positive_force_minimum_4f20805d_job.json",
+      "bytes": 463,
+      "sha256": "f1360269374c3d1d1fe3b0681f93a2f9b748754732f4e540ce1636aecb249c2b"
+    },
+    {
+      "commit": "d1f8d8114ced226a8970f48498946ca4574f3f99",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/fold_a90_joint_h005_measured_sections_4f20805d.py",
+      "bytes": 8699,
+      "sha256": "2aa98b1da4fb68174643b7ed4ecc13d0d3a8f659a8f42c44e7b9e46780a87a36"
+    },
+    {
+      "commit": "d1f8d8114ced226a8970f48498946ca4574f3f99",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/fold_a90_joint_h005_positive_force_minimum_4f20805d.py",
+      "bytes": 9783,
+      "sha256": "fc7f3a1f353fe4e510020b71b26aafd8ea3458d90290d1230a5c0b8965aee280"
+    }
+  ]
+}

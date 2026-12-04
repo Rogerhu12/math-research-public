@@ -1,0 +1,18 @@
+{
+  "name": "fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks",
+  "script": "fold_a90_joint_h005_positive_force_minimum_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_joint_h005_positive_force_minimum_4f20805d.json",
+    "--request-sha",
+    "0248df63f73751315b8d83cc1303f8b3fb7576ad0ee25ca06481b0ed3a498d43",
+    "--minutes",
+    "270"
+  ]
+}
