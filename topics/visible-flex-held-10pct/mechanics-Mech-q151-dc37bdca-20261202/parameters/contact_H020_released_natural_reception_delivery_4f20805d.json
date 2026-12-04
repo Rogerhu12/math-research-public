@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "path": "scripts/contact_H020_released_natural_received_4f20805d.mjs",
+      "bytes": 7957,
+      "sha256": "abc2a171fe014a62f872d5539851162ce8dd436a2f88d693b0197f073b91ce12"
+    },
+    {
+      "path": "scripts/contact_H020_signed_zero_832_field_4f20805d.py",
+      "bytes": 2970,
+      "sha256": "6c9bd940422b1898c81a48fd67ae7398779e26f9f44502572adb7f4025ef2840"
+    },
+    {
+      "path": "parameters/contact_H020_released_natural_received_4f20805d.json",
+      "bytes": 1845,
+      "sha256": "5f62ed2d94a42b606f157110188cb6ae8f9a108311e272783b803bf0db8eb58b"
+    },
+    {
+      "path": "results/contact_H020_released_natural_received_4f20805d.json",
+      "bytes": 8327,
+      "sha256": "eb12bfb9cbd845ae38fbe31bfcb3b9c6e7fe8f27e64b396f5d9eb14ebb09066a"
+    }
+  ],
+  "new_equilibrium_jobs": 0,
+  "command": "node scripts/contact_H020_released_natural_received_4f20805d.mjs parameters/contact_H020_released_natural_received_4f20805d.json results/contact_H020_released_natural_received_4f20805d.json",
+  "optional_zip_argument": "Append the verified archive path to receive an extra original-state audit."
+}
