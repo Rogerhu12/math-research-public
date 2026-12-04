@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1875：真whole输入的中权四次返回与完整补偿**：[R1875](results/R1875-actual-middle-fourfold-return-and-whole-compensation.md)：由真实Rankin–Cohen整同构运输 $A=(T_p^{mid})^2$ 和 $P=(T_p^h/p)^2$，在同一三维负链读 $C=(A-P)/p$ 的行列式首差。指定整whole $\Omega_w$ 给 $f(A^2\Omega_w/p)=-F_3\overline{G_m(0)/p}$，并独立于同剩余运输的选择。若中权深度一则返回确不属whole；补回原 $P^2$ 后该单位精确抵消。
+
 - **R1874：非自对偶两轨道、真实单高交叉与全几何Hasse单位**：[R1874](results/R1874-original-single-high-cross-and-geometric-Hasse-residues.md)：所有实际原标记/参考对满足 $Hf_If_{I^*}=Af_Jf_{J^*}$；整个 $p\times p$ Kronecker矩形给其单高形式。规范化真实Miller函数满足 $M_Q(T)=c^2$，并给两阶全局Cartier恒等。$J=-BK/H$ 满足 $DJ+x=B/H^2$，所有几何Hasse点均有 $KU=1,U^2\in\mathbf F_p^\times$。四个单高系数保同一 $Q+T$ 与各自 $-Bc/2$ 端点，外点校正仍须保O处新主部。
 
 - **R1873：任意随动有界次数闭集的一致全包逃逸**：[R1873](results/R1873-uniform-escape-from-moving-bounded-degree-Siegel-subvarieties.md)：用度B方程的自证有限参数化、Hardt有限分片和固定环境中的同伦得到有限个整单值群共轭类。proper单值部分落有限个固定Humbert面；full部分可统一选择真正Hecke素数，其自交降维且次数统一有界。对维数0、1、2归纳，得 $\sup_{E,C,Z:\deg Z\le d}|\mathcal P(E,p)\cap Z|/|\mathcal P(E,p)|\to0$。覆盖任意复非CM E，说明单靠有界次数几何仍不足排实际有理异常。
