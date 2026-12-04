@@ -74,7 +74,7 @@ def maximum(U,V,level):
     return f,g,h,t+q[:,None,None,None]*d[:,:,None,None]*d[:,None,:,None]*d[:,None,None,:]
 
 class Body:
-    def __init__(self,tip):
+    def __init__(self,tip,wings=()):
         self.tip=tip
         self.nu=fan(32,64)
         h=[]
@@ -82,6 +82,8 @@ class Body:
             R=sign*H*EZ-RHO*n
             h.append(self.nu@R+B*np.sqrt(np.maximum(0.,1-(self.nu@n)**2)))
         h.append(tip*self.nu[:,0]+TIP_RADIUS)
+        for x,y,radius in wings:
+            h.append(x*self.nu[:,0]+y*np.abs(self.nu[:,1])+radius)
         self.support=np.max(h,axis=0)+PAD
         self.offset=(O@self.nu.T-self.support)
     def cage(self,X,level):
