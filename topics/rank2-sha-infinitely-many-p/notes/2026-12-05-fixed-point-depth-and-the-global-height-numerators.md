@@ -43,6 +43,44 @@ $$
 where $a_P,a_Q$ are the numerators of $x([N]P),x([N]Q)$. Indeed $H_p(P,P)=-2h_p^{\rm MST}(P)$, and the diagonal and off-diagonal defects above vanish modulo $p^4$ before division by $p$. This gives a test for the unit regulator using three explicit rational-unit Fermat quotients. The point-depth condition alone has not given the nonzero determinant on the right or the analytic coefficient required to deduce finiteness of the original usual group.
 
 
-## 独立整数核验的状态
+## 独立整数核验：真实的深度一、非单位调节子
 
-另备 [纯 Python 脚本](../scripts/verify-15289-regulator.py)，拟在公开 Actions 核验 E39、p=15289：一个 R1135 型原点见证及两基点均深度一，但实际 MST 调节子并非单位。该命题在取得 run 成功和输出哈希前只作为待核验计算，不依据未公认预印本的表格当作证明；不把有限例子当作主目标进展。脚本用真除法多项式及本页 sigma 公式，保留整个既约分子；输出不入库。
+**已用整数证书证明。** 固定 $E:y^2=x^3+39x$，
+$$
+P=(3,12),\qquad Q=(27,144),\qquad R=P+Q=(1/4,25/8).
+$$
+在普通素数 $p=15289$，取分裂辅助素数 $\ell=941$。原点 $R$ 的约化阶恰为 $2\ell$，且 $v_p(\log_E R)=1$；两点 $P,Q$ 也都具有对数深度一。但其实际 MST 高度矩阵满足
+$$
+v_p\det\bigl(H_p(P_i,P_j)\bigr)_{P_i,P_j\in\{P,Q\}}=1.
+$$
+所以 R1135 型的原点见证，连同两个独立点均深度一，并不强迫该调节子为单位。这里没有断言有限性失败；此例只是排除一个过强的推论。
+
+[纯 Python 核验源](../scripts/verify-15289-regulator.py) 只有标准库，以精确有理数、整数和模运算执行，不引用预印本的表格。参数固定为以上 $A,p,\ell,P,Q$，共同乘数为 $N=624\ell$。[公开 Actions run 47430627927](https://github.com/Rogerhu12/math-research-public/actions/runs/47430627927)，job 145382658091，于 2026-12-04 21:39:40 UTC 成功；源提交为 e39bdaf99429fbbcff98c08705c904e12c917afd。标准输出 SHA-256：
+8ff5f8d214263abcadc9cb38314da0ac78105b447bc982878f02f8861b2e6fc2。
+可重算输出不入库。
+
+证书的数学依据如下。先在有理数上计算 $S=[624]P_i$，其中 $P_i=P,Q,P+Q,P-Q$；代码直接断言其既约分母被全部坏素数 $2,3,13$ 整除，故它们在这些地方都是形式点。若 $x(S)=a/d^2,y(S)=b/d^3$，在缩放曲线
+$$
+b^2=a^3+(39d^4)a
+$$
+上用标准的真除法多项式递推计算 $\psi_\ell,\psi_{\ell-1},\psi_{\ell+1}$。于是
+$$
+a_{[N]P_i}=a\psi_\ell^2-\psi_{\ell-1}\psi_{\ell+1}
+$$
+是既约 $x$ 分子：好约化且 $d$ 为单位的地方，乘法态射无基点；在坏地方或分母地方，形式点给右边模该素数等于 $a^{\ell^2}$，为单位。因而不存在未经处理的全局公因子。本例实曲线上 $x\ge0$，分子符号也已固定。算法仅求其模 $p^3$ 的值。
+
+全部 $[N]P_i$ 在 $p$ 处为形式点。上面的 quartic defect 除以 $p$ 后属于 $p^3\mathbf Z_p$，所以，若 $\ell_i=p^{-1}\log_p(a_{[N]P_i})$、$\ell_\pm=p^{-1}\log_p(a_{[N](P+Q)}/a_{[N](P-Q)})$，则
+$$
+16N^4\det H_p\equiv16\ell_P\ell_Q-\ell_\pm^2\pmod{p^2}.
+$$
+程序使用 $a^{p-1}=1+pu$ 和
+$$
+p^{-1}\log_p(a)\equiv (p-1)^{-1}(u-pu^2/2)\pmod{p^2}
+$$
+计算这一式，并断言结果被 $p$ 整除而不被 $p^2$ 整除。由于 $p\nmid16N$，得到精确估值一。
+
+对局部深度，程序在模 $p^2$ 的群律上将 $R$ 乘以 $\ell$，得到约化为非零二阶点且纵坐标恰被 $p$ 整除的点，并验证 $2R$ 约化非零；这给约化阶 $2\ell$。在一个非零二阶点附近，
+$t([2](x,y))\equiv2y/(3x^2+39)\pmod{p^2}$，
+其导数分母为单位，因此再乘二得到形式深度恰一。对 $P,Q$ 使用相应的 $2\ell$ 倍及同一论证。高度行列式非零同时认证这两点独立。
+
+这与旧有限计算的结论相容，但本次证书独立保留了真实全局分子及坏约化条件。主问题仍要求控制原解析首项或原整体循环，而不是只控制这个高度矩阵。
