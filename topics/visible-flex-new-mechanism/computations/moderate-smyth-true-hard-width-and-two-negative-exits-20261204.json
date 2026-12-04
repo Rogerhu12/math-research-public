@@ -1,0 +1,27 @@
+{
+  "source_script": "scripts/r938_register_one_moderate_smyth_polar_pair_its_complete_width_certificate_and_both_actual_negative_rims.py",
+  "source_git_blob": "cc7d72f37fcef97f9d76c09760078a7b32ff8cb8",
+  "dependency_blobs": {
+    "scripts/r938_enclose_the_complete_quarter_swapped_moderate_smyth_disks_and_their_inward_center_diameter.py": "73865f371964fe7e28a0c0cf2cf807a3723c537d",
+    "scripts/r938_develop_the_moderately_curved_true_smyth_poles_and_their_nonzero_negative_rims.py": "c70e2b4b455c205226527aa57ca28ab50ab4eaba",
+    "scripts/r938_restore_two_near_cylindrical_smyth_disks_and_their_first_negative_cauchy_circles.py": "81ea36a1e5a64851ef7c15bb5f842c2356786fc2"
+  },
+  "certificate": [
+    128,
+    128,
+    18
+  ],
+  "layouts": [
+    [
+      1024,
+      256,
+      8
+    ],
+    [
+      2048,
+      512,
+      16
+    ]
+  ],
+  "collar": 3.725290298461914e-9
+}
