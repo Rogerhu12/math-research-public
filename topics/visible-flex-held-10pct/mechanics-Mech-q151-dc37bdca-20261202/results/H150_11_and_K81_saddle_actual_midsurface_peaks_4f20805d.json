@@ -1,0 +1,167 @@
+{
+  "run_id": 47250893159,
+  "job_id": 144766098316,
+  "artifact": {
+    "id": 15802445795,
+    "bytes": 6435,
+    "zip_sha256": "c4748bfca4a5247ea75945c6f1baf673f791df6fa91e65f0d5cd63df0f26aeef"
+  },
+  "source_commit": "cfa29ff7ca451e3af62d97c6607312dbb7a6b51a",
+  "inputs": {
+    "run": {
+      "path": "results/runs/47250893159/extension-1-H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512/run.json",
+      "bytes": 2535,
+      "sha256": "5845ffa0dc71d79462679ef1a2bc92c0e7b898e3cde83001f292c0087470d829"
+    },
+    "request": {
+      "path": "parameters/amplitude_H010_H020_and_thin_K81_actual_membrane_peaks_512_4f20805d.json",
+      "bytes": 3322,
+      "sha256": "4e7f3483ed50fbdd8eaf598eff4fee171a3b44f8b70de59631c4eaad06815925"
+    },
+    "stages": {
+      "path": "results/runs/47250893159/extension-1-H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512/output/peak_stages.json",
+      "bytes": 764,
+      "sha256": "45d1a6ec2334689c3bb1338662c7ed0a6ba0c1edb952b0ef9eaab9a667da6ecb"
+    },
+    "H150": {
+      "path": "results/runs/47250893159/extension-1-H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512/output/H150/membrane_peak.json",
+      "bytes": 36711,
+      "sha256": "228ce59907c43f25686b269ddb13d6b688100cf489190467b80673695a701475"
+    },
+    "K81_h010": {
+      "path": "results/runs/47250893159/extension-1-H150-11-path-and-one-thin-K81-saddle-measured-membrane-peaks-512/output/K81_h010/membrane_peak.json",
+      "bytes": 3811,
+      "sha256": "3d0705deb5f70f00f202908407fcd1ea696277e5c0878f8b3db3258c82f00c8f"
+    }
+  },
+  "observations": {
+    "K81_h010": {
+      "points": {
+        "saddle": {
+          "h_mm": 0.01,
+          "x_sha256": "09d3117be0e1ce175761f58fcf5b93cbdf42d73bf0af52d6482ada6bb749b49a",
+          "original_128_to_256_relative": 0.04779860696214925,
+          "peak_at_256_with_traces": 0.00012492429183377494,
+          "peak_at_512_with_traces": 0.00012492429183377494,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        }
+      },
+      "passed": 1,
+      "samples_256_reused": true,
+      "new_odd_azimuths": 256,
+      "new_material_blocks": 1110
+    },
+    "H150": {
+      "points": {
+        "H150_h010-a0-i03": {
+          "h_mm": 0.1,
+          "x_sha256": "8a7dcd1fc05f93fc7e779b47f1f97c9296348d47da80674a000583f9afafa8ce",
+          "original_128_to_256_relative": 0.03457773020119638,
+          "peak_at_256_with_traces": 0.00011886765319302532,
+          "peak_at_512_with_traces": 0.00011886765319302532,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h010-a0-i04": {
+          "h_mm": 0.1,
+          "x_sha256": "5a5fd856366458993a7621b3d5846e5b96a16f9f52fce3a8586499532c70846c",
+          "original_128_to_256_relative": 0.045581822212699755,
+          "peak_at_256_with_traces": 0.00013201582115006876,
+          "peak_at_512_with_traces": 0.00013201582115006876,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h010-a0-i05": {
+          "h_mm": 0.1,
+          "x_sha256": "100fa264f92944ead19d7f91f02f037860b46fec40ee65072389fa063d721839",
+          "original_128_to_256_relative": 0.05700979163713975,
+          "peak_at_256_with_traces": 0.000137342265896303,
+          "peak_at_512_with_traces": 0.000137342265896303,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h010-a0-i06": {
+          "h_mm": 0.1,
+          "x_sha256": "c7fbcd601d33a77110037246bfe1cf2655b5af92b3f09edc7f69de273c7ca3f0",
+          "original_128_to_256_relative": 0.059650511666217855,
+          "peak_at_256_with_traces": 0.0001372441036152593,
+          "peak_at_512_with_traces": 0.0001372441036152593,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h010-a0-i07": {
+          "h_mm": 0.1,
+          "x_sha256": "9bc57ff947bb67833e47cd73b8c9efec122dadff77c84f5f81a717ceee7dd64d",
+          "original_128_to_256_relative": 0.043719204357869856,
+          "peak_at_256_with_traces": 0.000133659584762461,
+          "peak_at_512_with_traces": 0.000133659584762461,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h010-a0-i08": {
+          "h_mm": 0.1,
+          "x_sha256": "5f26ef666752c19c6c5851f7be2a344e9dae36e9418d297a7ab0f76bede6ef51",
+          "original_128_to_256_relative": 0.027304086303352296,
+          "peak_at_256_with_traces": 0.000128078388201107,
+          "peak_at_512_with_traces": 0.00012828785725551393,
+          "relative_to_512": 0.0016328049972003293,
+          "passes_sampling_2pct": true
+        },
+        "H150_h020-a0-i03": {
+          "h_mm": 0.2,
+          "x_sha256": "5e5c4d08bc1ec4141d0d32f5da591a3ec6c229fbaff26c057ea27caf6d934e97",
+          "original_128_to_256_relative": 0.037072149169690094,
+          "peak_at_256_with_traces": 0.00013645137504382518,
+          "peak_at_512_with_traces": 0.00013645137504382518,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h020-a0-i04": {
+          "h_mm": 0.2,
+          "x_sha256": "b9d870df62fe7411efb61451eaa8906c6f8f04829379dda01a173c080c1daf6a",
+          "original_128_to_256_relative": 0.0466133575361268,
+          "peak_at_256_with_traces": 0.00015543152169560974,
+          "peak_at_512_with_traces": 0.00015543152169560974,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h020-a0-i05": {
+          "h_mm": 0.2,
+          "x_sha256": "6524341486ecf46e522394059a92eebaff27ea31e2ac03e6bfecce7051ca6414",
+          "original_128_to_256_relative": 0.055981527156508205,
+          "peak_at_256_with_traces": 0.00016643244626323963,
+          "peak_at_512_with_traces": 0.00016643244626323963,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h020-a0-i06": {
+          "h_mm": 0.2,
+          "x_sha256": "2cb9690efe6a9c904500e758ade66252c69d0e754cf5d27cec2894a955d4a475",
+          "original_128_to_256_relative": 0.04209493545449558,
+          "peak_at_256_with_traces": 0.0001718410424895034,
+          "peak_at_512_with_traces": 0.0001718410424895034,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        },
+        "H150_h020-a0-i07": {
+          "h_mm": 0.2,
+          "x_sha256": "7e08532ffc645b1feaf9139147a5fc40ec02f33a7307cc57cd672ba8dfe1798d",
+          "original_128_to_256_relative": 0.027353072624212556,
+          "peak_at_256_with_traces": 0.00017358729961950204,
+          "peak_at_512_with_traces": 0.00017358729961950204,
+          "relative_to_512": 0,
+          "passes_sampling_2pct": true
+        }
+      },
+      "passed": 11,
+      "samples_256_reused": true,
+      "new_odd_azimuths": 256,
+      "new_material_blocks": 1110
+    }
+  },
+  "new_equilibria": 0,
+  "new_hessians": 0,
+  "new_total_energy_integrals": 0,
+  "scope": "Azimuth sampling of the absolute midsurface strain peak on each recorded physical field, including both equatorial and original ring traces."
+}

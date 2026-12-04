@@ -867,3 +867,20 @@ cmp /tmp/q151-67-angular.json results/actual_108_fixed_fields_and_K81_angular_re
 ```
 
 相邻能量、反力和驻点通过只用于相应场及积分轴。工作点中面峰、材料变形空间和所受控制的稳定性分别查询对应栏。
+
+### 11.81 第六十八批的去295°相位变分、同步返310°相邻场与12个中面峰（4f20805d）
+
+两项计算分别从0.2 mm软指去295°的已存G3迭代场、0.8 mm固定同步返310°的已收K24/M8驻点继续。第一项在G5用实际势与余力校正839个允许方向；第二项保持两指零行程和七个控制行，在原1232个允许方向外增加576个周向方向。两项的全部参数、时限与原场回执见[独立请求](parameters/extension_jobs_4f20805d_batch68.json)。
+
+由工程目录读取原始签名小件，重建本批三份结果：
+
+```sh
+node scripts/contact_phase_partial_reception_4f20805d.mjs . parameters/contact_H020_out295_signed_phase_G5_newton_4f20805d.json /tmp/q151-h020-phase-partial.json
+cmp /tmp/q151-h020-phase-partial.json results/contact_H020_soft_out295_F7p5_first_actual_4f20805d.json
+node scripts/contact_H080_return310_K24_reception_4f20805d.mjs . parameters/contact_H080_fixed_sync_return310_K24_M8_M12_4f20805d.json /tmp/q151-h080-return310.json
+cmp /tmp/q151-h080-return310.json results/contact_H080_fixed_sync_return310_K24_actual_4f20805d.json
+node scripts/receive_actual_membrane_peak_sampling_4f20805d.mjs . parameters/receive_H150_11_and_K81_saddle_peak_sampling_4f20805d.json /tmp/q151-12-midpeaks.json
+cmp /tmp/q151-12-midpeaks.json results/H150_11_and_K81_saddle_actual_midsurface_peaks_4f20805d.json
+```
+
+H150的11个固定幅场与一个0.010 mm鞍的中面峰读取均复用已算256角，再加256个奇角节点，同时检查两半壳的赤道与原材料环。复现文件保留每个位形的签名、粗细峰及相对细值的差。

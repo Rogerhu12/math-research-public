@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_K24_M8_M12_4f20805d.json",
+    "--plan-sha256",
+    "4ecdde225131ef6c03ad379761cfd64dcfdb41a422a78e3e94f671fd3f383506",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ],
+  "name": "contact-H080-fixed-sync-return310-K24-M8-to-M12",
+  "script": "contact_fixed_sync_K24_M8_M12_4f20805d.py"
+}
