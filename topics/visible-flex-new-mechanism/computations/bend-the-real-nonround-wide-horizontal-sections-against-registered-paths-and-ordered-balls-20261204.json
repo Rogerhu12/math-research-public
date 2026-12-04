@@ -13,8 +13,8 @@
     },
     {
       "path": "scripts/r938_bound_the_lengths_of_both_wide_convex_mirrors_by_all_their_fixed_center_supports.py",
-      "blob": "acdad466be0b9f630cc9aadffb48eb42240b5a3a",
-      "sha256": "5667c2c77483ccd2df745cc9119db417fb90d6b2230c1a8f2a7f1af637d67e5a"
+      "blob": "deb10db0681cf20d55327d2e793ad5b65b1f92df",
+      "sha256": "105f5f12d491e486b0fc9130631f79b4ab8f4427d5b527f286143680e334ffdf"
     },
     {
       "path": "scripts/r938_join_the_actual_nonround_wide_cap_by_positive_nested_supports_and_vary_the_full_spatial_sections.py",
