@@ -48,7 +48,7 @@ d57bd1647e5634849c822c2269684003c181a083,
 b9a0939d2f311f3147f9b5125a851acb6f289572,
 85b7e2079be5987d269de2f4f314a186d612325e。
 
-API规则核 e36fd9b64d7a42940057fb559a2abb24b719952c 无差异，不算pull。NFF均实际pull --rebase后普通重推。执行器断连时按根8/17以expected-head普通快进保存，恢复即回CLI；最新CLI已成功发表fe7015c5136e731c337292e3b2b6e3e11d4bbaae；其后执行器offline，暂按根8/17以expected-head普通快进续存实际回执，恢复后立即回真pull/CLI。22:18UTC REST403已退避恢复。完整逐次断连/重建历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/8543d5c14278f9bfe2ba1e0272bab83144431be9/topics/visible-flex-larger-amplitude/HANDOFF.md)。
+API规则核 fb1eb642e22e0b5f11295eeeb8f8441b69316cfe 两README无差异，不算pull；23:51UTC执行器仍502，恢复即真pull。NFF均实际pull --rebase后普通重推。执行器断连时按根8/17以expected-head普通快进保存，恢复即回CLI；最新CLI已成功发表fe7015c5136e731c337292e3b2b6e3e11d4bbaae；其后执行器offline，暂按根8/17以expected-head普通快进续存实际回执，恢复后立即回真pull/CLI。22:18UTC REST403已退避恢复。完整逐次断连/重建历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/8543d5c14278f9bfe2ba1e0272bab83144431be9/topics/visible-flex-larger-amplitude/HANDOFF.md)。
 
 根15仅保源/参数/run/SHA，数据只工件；题<200000000B、H<10000B。历史容量明细见log：本次仅run32/34的重复观察JSON指向b658固定全行，所有源参/输入/非替换行逐字保留，直接净17830B。GLOBAL持续复核。[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)保完整旧科学责任；这里只压重复导航。
 
@@ -56,7 +56,7 @@ API规则核 e36fd9b64d7a42940057fb559a2abb24b719952c 无差异，不算pull。N
 
 主静态图仍是原design26的2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b（run47233290736/job144705685635/artifact15788110867）；底图2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d在artifact15776480436。两件真实恢复核SHA，不能错用其他step3。
 
-- **直接首Gram主线**：[完整回执/源](notes/2026-12-05-c9e73f4a-first-gram.md)。实际M32/3 run47441876220/job145421407058/artifact15896947387训练.00616743，两冻结网峰.00866542/.00778554，24物理相位.00770082；仍不合格。固定731站/64角guide SHA72206cc4…与first0 SHA4d9d84e7…继续，不能冷启动。已发实际保存父的五步联合源及新workflow：全497145点峰.0088747462、2202偏网见证、三局部释墙列和可选真腰二jet列；起点数值κD9.99024，待正式实际返回及新全管。完整源/SHA和精确C²材料图规范在原note。
+- **直接首Gram主线**：[完整实际回执/源](notes/2026-12-05-c9e73f4a-first-gram.md)。旧M32/3实际47441876220→真联合47448836317/job145445111152/artifact15900298637；5步预算只首步接受，真实joint1 SHA98554f3d…；独立2017×253峰.00743185434、24相位.00721926829、κD9.98707145、有限法弦/D .10022402，均非完成证。腰仍.00553055。继续该实存244系数世界+固定731站guide，完整SOC/真腰/固定g嵌套源在准备；新世界需重新证D/reach。
 - **等经长主线**：[全部父/源](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。实际run47433280165独立长度差4.18e−7但Gram.00870656、κD10.000433失败。新真父world+theta+1/R与真实活动谱projector run47442378323/job145423142051正在计算，读其实际末态后继续。
 - [旧exchange](notes/2026-12-05-c9e73f4a-conformal-exchange.md)实际47423992518零接受，末κD10.043且法弦比.09980；[Hamiltonian](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)实际47424219834八步Gram.4744、κD10.3668；[移动腰](notes/2026-12-05-c9e73f4a-mobile-waist.md)实际47430561435八步κD11.1572、法弦比.09120，时钟导数负使真实流跳过。均失败；全状态、SHA与旧未决在各完整note，不将其结果再列待读。
 - [方向图嵌入](notes/2026-12-05-c9e73f4a-mobile-embedding.md)实际47438129889/job145408466296/artifact15895464283全384角/672径通过，覆盖真mobile8正倍乘；其厚度失败保持。

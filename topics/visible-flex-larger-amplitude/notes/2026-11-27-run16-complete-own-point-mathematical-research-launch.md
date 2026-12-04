@@ -60,28 +60,4 @@ maker真返0/6.174044017s，sourcecommit5aacee6d6e4aea51c1496926422dc8440a36fb4b
 
 2026-11-27 17:11:26 UTC完整读取17:05:46索引11136B，SHA256 b495327b8af0813814cf9d757518959e8b4797899cd066b5c02adf6a120fac90、Git blob3c3475d3e4a2c725436eeeb8c92b0090782b9de4。完整science step已running，实际sourcecommit a8b0749a3907ef7241745d07c5c24a7670aa842d、launcher ed810/PID3868。以下原17:05:45采样完整对象只说明该时刻两个小文件尚无、child未自然返回；不能据此推失败、未来数学值或accepted状态。
 
-```json
-{
-  "step_id": "complete-fixed-fejer-stage-point-observed-independent-20261127",
-  "scientific_source_commit": "a8b0749a3907ef7241745d07c5c24a7670aa842d",
-  "scientific_source_sha256": "ed81031fe1eb33684d35585e44022314c8a631821859376a200c874a2aa0e5fa",
-  "pid": 3868,
-  "observations": {},
-  "complete_small_progress_file_identities": [],
-  "observation_errors": [
-    {
-      "report": "fixed-fejer-stage-point-observed-independent/actual-normal-evaluation-progress.json",
-      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/_temp/visible-larger-research-46037017666-1/research/fixed-fejer-stage-point-observed-independent/actual-normal-evaluation-progress.json'"
-    },
-    {
-      "report": "fixed-fejer-stage-point-observed-independent/actual-mathematical-progress.json",
-      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/_temp/visible-larger-research-46037017666-1/research/fixed-fejer-stage-point-observed-independent/actual-mathematical-progress.json'"
-    }
-  ],
-  "child_exit_code": null,
-  "child_natural_return_not_observed": true,
-  "observations_are_not_a_completed_step_or_a_scientific_certificate": true,
-  "observation_identity_sha256": "0bbf1089c99957d266d974c2233e69139b16756f5d2168c56dd8fcb11f437f0b",
-  "observed_utc": "2026-11-27T17:05:45Z"
-}
-```
+[完整原始观测与缺项，第 63–87 行](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-27-run16-complete-own-point-mathematical-research-launch.md#L63-L87)。

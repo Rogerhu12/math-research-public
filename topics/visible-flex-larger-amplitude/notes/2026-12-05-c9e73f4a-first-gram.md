@@ -71,3 +71,23 @@ Local actual checks of these exact sources restored the old training value .0061
 The source resumes five real world/coordinate steps. Each candidate is checked on the full survey, and the final physical world, metric coefficients and guide are frozen before the second shifted survey and genuine phase checks. It records actual rejected and accepted steps and each complete state. Its merit may accept an intermediate world above the thickness wall; no final geometry or metric certificate is inferred from the good starting geometry. These local checks are implementation evidence; the new public numerical return is still pending. In particular, neither two frozen evaluation grids nor a change of physical target is the required solver refinement.
 
 For eventual rigorous certification, interpret the stored binary64 guide stations and values as exact rational input to the unique C² not-a-knot interpolant, and take every endpoint correction from that same real interpolant. The mirror bases are exactly B₀+B₁ and B₁+(1+h₂/h₁)B₂. Separate floating power pieces or endpoint residuals near machine zero do not themselves prove C² gluing. Certify the same resulting map's whole-annulus Jacobian and both relative Loewner bounds; the true polar disks use their exact native rotation. A truly frozen target includes the complete A(v), R(v), rW, L and rho: freezing only the correction vector while changing rW with the world still changes g.
+
+## 真实五步预算返回：只接受一步，2026-12-05
+
+正式[run47448836317](https://github.com/Rogerhu12/math-research-public/actions/runs/47448836317)/job145445111152，输入提交ea835e341ad680d87b9f8d86eccff00b7646c3e0，completed/success。根已实读全部实际科学行及完整成员清单。Python3.12.16、numpy2.3.5、scipy1.18.1、osqp1.1.3；实际topic199991910B。
+
+起点497145点峰.008874746214726649。第1步alpha=.25接受；第2步retry0/1/2均未接受并停在真实joint1，没有做完5个接受步。末1965×253峰.007430103814887197，独立2017×253峰.0074318543403947，另两偏网峰.007315470007058632/.006832857236986743；24真实物理相位同g峰.007219268286025649，协变误差9.4692e−13。腰逆Gram仍.005530553233305729，真帽2.21e−15。该加密只检查同一保存函数，**不是固定输入求解器精化成功**。
+
+实际joint1的D_sample=2.568397595729543，材料下界.5175425245936098，商样比.20150405274250538，数值κD=9.987071447249187；28218679有序近对、45162留点的有限法弦上界/D=.10022402007327677。四新增物理系数[.7415828324048106,1.1263954267230551,1.325,.0015235288044135493]。D_sample非整个D的上界，有限法弦/κ不能替代新世界全时reach证；R1311只给原2228，不能直接转移。继续从此实际保存末态做完整形状/坐标锥步、真腰匹配及严格固定g的嵌套续解。
+
+工件15900298637，29049B，官方ZIP SHA256 `2fabbb5c15a44de2e6521b7349fd756c624604733b1678a0a06d5837f7680b6f`。完整输出成员SHA256：
+
+|成员（out内）|SHA256|
+|---|---|
+|joint/joint0.json|0c0f3ac64bee5494ce67a1cef9e0641d759d6c6330eebfe92a5e957994e21f71|
+|joint/jointrelease.json|4d26ddc1cef3c6832cc7e86f8842f815ce7d1b6accc837baccafa8569bc35daf|
+|joint/joint1.json|98554f3d337a25a083d977e2698f9133da90b3a262a6786fb95d191d0641f1ae|
+|joint.jsonl|6b7414800d2f6ba296a9b0370ae680bc1e1132f4adec8349ddd4eda91c885f26|
+|inputs.json|1bbfea846d7eba16b67d3a1dde5e7c5c05ce602a258dccf0f212e6b6b7956148|
+
+没有将weak残差、线性模型或有限几何读数写成完成条件。
