@@ -1,0 +1,29 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "D150/.6 actual fixed-canonical-F5 phase history from its own natural A; accepted H150 geometry and unit tensors are used through an explicit physical homothety.",
+  "source_parameters": [
+    "parameters/amplitude_D150_actual_canonical_F5_history_step5_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "D150-actual-canonical-F5-phase-history-step5",
+      "script": "amplitude_canonical_D150_F5_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_canonical_F5_history_step5_4f20805d.json",
+        "--plan-sha",
+        "c65179351f58e910ae385b2fe399b5d5802544c3c4542467548c63b508ba9bc9",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}
