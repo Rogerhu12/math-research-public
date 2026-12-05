@@ -17,7 +17,7 @@ def to_arb(x):
 class Jet:
     """Six ordinary derivatives, in the order value, s,u,ss,su,uu."""
     def __init__(self,value,s=0,u=0,ss=0,su=0,uu=0):
-        self.j=(value,s,u,ss,su,uu)
+        self.j=(value if isinstance(value,arb) else arb(value),s,u,ss,su,uu)
 
     @staticmethod
     def wrap(x):
@@ -123,7 +123,7 @@ def exact_cell(ref,rad_index,ar,iang):
         vv=[]
         for i in range(len(rr)-1):
             A=Jet(arb(0)) if knots[i+degree]==knots[i] else (q-knots[i])/(knots[i+degree]-knots[i])*rr[i]
-            B=Jet(arb(0)) if knots[i+degree+1]==knots[i+1] else (knots[i+degree+1]-q)/(knots[i+degree+1]-knots[i+1])*rr[i+1]
+            B=Jet(arb(0)) if knots[i+degree+1]==knots[i+1] else (Jet(knots[i+degree+1])-q)/(knots[i+degree+1]-knots[i+1])*rr[i+1]
             vv.append(A+B)
         rr=vv
     v=Jet(u,0,1)*ref.na/(2*arb.pi())
