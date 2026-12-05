@@ -1,0 +1,94 @@
+{
+  "contract": "bf5a649847b70f41b2232d702c35461604654834aaa8277da96737bf81037c69",
+  "original": {
+    "index": 107,
+    "physical_degree": 92.5,
+    "parent": {
+      "index": 106,
+      "degree": 95.0,
+      "field": {
+        "member": "points/cycle_106/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+        "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+        "npz_sha256": "a0d4f8f60de1f188af48c85b1cf91c6c1212a0b62d88ae4ffd1087da839b1e85",
+        "iteration": 0
+      },
+      "node_contract": "dc37a4fc23aff067391aa8bec9353fb047f7212ae4f4e40d8e56779a5d0bedc8",
+      "document_sha256": "5aa5ce1ae2497206f6df0cee4d1866d54eaafaff7e4069f9dcb6672f4a9bac66"
+    },
+    "original_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ]
+  },
+  "actual_previous_parent": {
+    "index": 106,
+    "degree": 95.0,
+    "field": {
+      "member": "points/cycle_106/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+      "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "npz_sha256": "a0d4f8f60de1f188af48c85b1cf91c6c1212a0b62d88ae4ffd1087da839b1e85",
+      "iteration": 0
+    },
+    "node_contract": "dc37a4fc23aff067391aa8bec9353fb047f7212ae4f4e40d8e56779a5d0bedc8",
+    "document_sha256": "5aa5ce1ae2497206f6df0cee4d1866d54eaafaff7e4069f9dcb6672f4a9bac66"
+  },
+  "initial_projected_start_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+  "history": [],
+  "G3": {
+    "membrane_J": 0.0014322950823304564,
+    "bending_J": 0.042450472557949294,
+    "total_J": 0.04388276764027975,
+    "quadrature_mid_abs": 0.0009809114711864105,
+    "quadrature_exterior_abs": 0.005238335611808211,
+    "quadrature_interior_abs": 0.0045323217479439,
+    "min_area_ratio": 0.9993246891956272,
+    "maximum_surface_abs": 0.005238335611808211,
+    "projected_inf": 1.1787008244871221e-06,
+    "projected_l2": 6.345926107508014e-06,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 0.0,
+    "S_mm": 3.3306690738754696e-16,
+    "C_over_C0": 0.0,
+    "active_C_nonnegative": true,
+    "boundary_reaction_N": 8.724041846515826,
+    "constraint_error_mm": 3.3306690738754696e-16,
+    "pose_error": 2.3601267688875607e-14,
+    "constraint_pose_pass": true,
+    "C_reaction_N": 8.724041846515819,
+    "torque_Nm": -5.8113792754771376e-18,
+    "S_constraint_reaction_N": -0.7632607925901612,
+    "canonical_two_reactions_N": null,
+    "registration_min_eigen_mm2": 1935.5032501308945,
+    "old_L1_reference_projected_inf": 1.1787008244858768e-06,
+    "old_L1_affine_lift_reactions_N": [
+      -0.8775885388721282
+    ]
+  },
+  "G3_valid": true,
+  "G3_numeric_layout": "97e56f3dee428907ce115a6f0760fea3a8794bc4eb97bc25b82a12f1fb61ce4e",
+  "return_face_source": {
+    "type": "true_same_control_descent",
+    "donor": {
+      "index": 54,
+      "degree": 135,
+      "point_sha256": "c8a82de8109571ead3cff45ebb6b55c7499b84c5e95def3ac224560389492349",
+      "x": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "g3": "3d57de212d5e6c41cf6626738c9fb21eafa19b989cd46c712fdf43b70f665e9f",
+      "g5": "9dd37cb3a94e85653499cec9c6a631630dbb9259772b30c745b151199dd8aed3"
+    },
+    "stopped_document": "c783df639cf17c1d54ed1957039955bda3e43a9775428385ab74aa7a72c7f230"
+  },
+  "sample_witness": {
+    "file": "points/cycle_107/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe-witness.npz",
+    "sha256": "c87c30c26e30e69905d4ed4b35184bc0ecf2d9801ccd70cdde449aeffe9292ff",
+    "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe"
+  },
+  "field": {
+    "member": "points/cycle_107/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+    "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+    "npz_sha256": "87dbbe2762b7e2733efc3db55fc10aa6970b304e5f43dd53d7385ab504c1d4fb",
+    "iteration": 0
+  },
+  "status": "G3_assessed"
+}

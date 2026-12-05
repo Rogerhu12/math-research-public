@@ -1,0 +1,94 @@
+{
+  "contract": "11acf0ff192e54706c6c1ce972eacfaf6e96381023b1888a3c5c08e336d94467",
+  "original": {
+    "index": 119,
+    "physical_degree": 62.5,
+    "parent": {
+      "index": 118,
+      "degree": 65.0,
+      "field": {
+        "member": "points/cycle_118/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+        "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+        "npz_sha256": "dffdeae70cc3b63d4d2564e6c95f9caebf5a74391e97a3b0f42157d8432d78cf",
+        "iteration": 0
+      },
+      "node_contract": "7dd5dda12243caef907a8565383e02e21a0163f8b46f660df0a3df439972ac68",
+      "document_sha256": "cd4c6852c89bd2e80c566fd3527fa8eadd4852f7340fd8c06ac863fdc3bf4380"
+    },
+    "original_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ]
+  },
+  "actual_previous_parent": {
+    "index": 118,
+    "degree": 65.0,
+    "field": {
+      "member": "points/cycle_118/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+      "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "npz_sha256": "dffdeae70cc3b63d4d2564e6c95f9caebf5a74391e97a3b0f42157d8432d78cf",
+      "iteration": 0
+    },
+    "node_contract": "7dd5dda12243caef907a8565383e02e21a0163f8b46f660df0a3df439972ac68",
+    "document_sha256": "cd4c6852c89bd2e80c566fd3527fa8eadd4852f7340fd8c06ac863fdc3bf4380"
+  },
+  "initial_projected_start_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+  "history": [],
+  "G3": {
+    "membrane_J": 0.0014322950823304564,
+    "bending_J": 0.042450472557949294,
+    "total_J": 0.04388276764027975,
+    "quadrature_mid_abs": 0.0009809114711864105,
+    "quadrature_exterior_abs": 0.005238335611808211,
+    "quadrature_interior_abs": 0.0045323217479439,
+    "min_area_ratio": 0.9993246891956272,
+    "maximum_surface_abs": 0.005238335611808211,
+    "projected_inf": 1.1787008244872587e-06,
+    "projected_l2": 6.345926107465625e-06,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": -8.881784197001252e-16,
+    "S_mm": 1.7763568394002505e-15,
+    "C_over_C0": -9.893468295515531e-17,
+    "active_C_nonnegative": true,
+    "boundary_reaction_N": 5.0230241593536284,
+    "constraint_error_mm": 1.7763568394002505e-15,
+    "pose_error": 2.3601267688875607e-14,
+    "constraint_pose_pass": true,
+    "C_reaction_N": 5.02302415935363,
+    "torque_Nm": -3.058826043153818e-17,
+    "S_constraint_reaction_N": 7.173611466466129,
+    "canonical_two_reactions_N": null,
+    "registration_min_eigen_mm2": 1935.5032501308945,
+    "old_L1_reference_projected_inf": 1.1787008244860028e-06,
+    "old_L1_affine_lift_reactions_N": [
+      7.497405689447158
+    ]
+  },
+  "G3_valid": true,
+  "G3_numeric_layout": "97e56f3dee428907ce115a6f0760fea3a8794bc4eb97bc25b82a12f1fb61ce4e",
+  "return_face_source": {
+    "type": "true_same_control_descent",
+    "donor": {
+      "index": 54,
+      "degree": 135,
+      "point_sha256": "c8a82de8109571ead3cff45ebb6b55c7499b84c5e95def3ac224560389492349",
+      "x": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "g3": "3d57de212d5e6c41cf6626738c9fb21eafa19b989cd46c712fdf43b70f665e9f",
+      "g5": "9dd37cb3a94e85653499cec9c6a631630dbb9259772b30c745b151199dd8aed3"
+    },
+    "stopped_document": "c783df639cf17c1d54ed1957039955bda3e43a9775428385ab74aa7a72c7f230"
+  },
+  "sample_witness": {
+    "file": "points/cycle_119/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe-witness.npz",
+    "sha256": "a5671ec74ae1725865300ae448571b31512dfe62fee346e0c3436a51eeb2d01d",
+    "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe"
+  },
+  "field": {
+    "member": "points/cycle_119/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+    "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+    "npz_sha256": "27e207a0875e44195190c070f50f8a4af354683d32a89df35d60d6520e99bbbc",
+    "iteration": 0
+  },
+  "status": "G3_assessed"
+}

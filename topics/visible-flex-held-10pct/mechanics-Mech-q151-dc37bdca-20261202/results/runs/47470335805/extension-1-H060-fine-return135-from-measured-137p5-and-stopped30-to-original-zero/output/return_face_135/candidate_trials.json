@@ -1,0 +1,36 @@
+[
+  {
+    "source_index": 54,
+    "source_x": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+    "KKT_pass": true,
+    "actual_step": {
+      "C_S_start_mm": [
+        -8.192256527919867e-18,
+        0.0
+      ],
+      "C_S_end_mm": [
+        -2.6207896353950834e-18,
+        0.0
+      ],
+      "gauge_endpoint_max": 2.1325305802180325e-13,
+      "sources": {
+        "G3": {
+          "first_variation_Nmm": -1.4869626541587047e-09,
+          "delta_energy_Nmm": -7.091500719980104e-10,
+          "original_Armijo": true,
+          "original_residual": 4.881656740318603e-05,
+          "candidate_residual": 5.206244661143295e-06
+        },
+        "G5": {
+          "first_variation_Nmm": -1.486952502733963e-09,
+          "delta_energy_Nmm": -7.091500719980104e-10,
+          "original_Armijo": true,
+          "original_residual": 4.881656740721155e-05,
+          "candidate_residual": 5.206244663012758e-06
+        }
+      },
+      "incoming_coefficient_distance": 1.6558560016575976,
+      "candidate_coefficient_distance": 1.4679214456077469e-05
+    }
+  }
+]

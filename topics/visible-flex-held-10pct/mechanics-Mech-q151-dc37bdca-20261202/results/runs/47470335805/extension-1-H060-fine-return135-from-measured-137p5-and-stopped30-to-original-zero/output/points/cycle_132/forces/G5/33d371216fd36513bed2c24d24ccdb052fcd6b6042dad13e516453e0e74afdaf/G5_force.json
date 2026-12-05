@@ -1,0 +1,7 @@
+{
+  "member": "points/cycle_132/forces/G5/33d371216fd36513bed2c24d24ccdb052fcd6b6042dad13e516453e0e74afdaf/G5_force.npz",
+  "npz_sha256": "e232484381c8225e02dfc184e33d6640a45fb3cf14aee86902363707bb619dac",
+  "g_payload_sha256": "b5c705374796790331632b0f0e74ac6625ad1737ade557d29b9befe7182dfe32",
+  "x_sha256": "33d371216fd36513bed2c24d24ccdb052fcd6b6042dad13e516453e0e74afdaf",
+  "contract": "fa3a4ea6c391986d9a426edeeb0866b1020daf2b55615a692753fb5c38baad15"
+}

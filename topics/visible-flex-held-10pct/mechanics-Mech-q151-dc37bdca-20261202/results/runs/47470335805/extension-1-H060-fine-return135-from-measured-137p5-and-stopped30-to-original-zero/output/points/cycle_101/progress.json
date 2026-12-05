@@ -1,0 +1,94 @@
+{
+  "contract": "c5c111376909678730b24ce486876b3c59efe4bcf3cbb36cbe4fa7026b1aee06",
+  "original": {
+    "index": 101,
+    "physical_degree": 107.5,
+    "parent": {
+      "index": 100,
+      "degree": 110.0,
+      "field": {
+        "member": "points/cycle_100/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+        "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+        "npz_sha256": "37aaf977c83ad988764ffc72eed72a6f3e8e7e6cd07eb739d9d6534ed838e0cf",
+        "iteration": 0
+      },
+      "node_contract": "fe81083867336167c520c0d81d2763ed4f4863abe67f4caee74573628a91e53e",
+      "document_sha256": "d90f53cfe5c5313ca4c6128b5c6a632422192d94bdd3d3c37487ba8011ff9dbf"
+    },
+    "original_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ]
+  },
+  "actual_previous_parent": {
+    "index": 100,
+    "degree": 110.0,
+    "field": {
+      "member": "points/cycle_100/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+      "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "npz_sha256": "37aaf977c83ad988764ffc72eed72a6f3e8e7e6cd07eb739d9d6534ed838e0cf",
+      "iteration": 0
+    },
+    "node_contract": "fe81083867336167c520c0d81d2763ed4f4863abe67f4caee74573628a91e53e",
+    "document_sha256": "d90f53cfe5c5313ca4c6128b5c6a632422192d94bdd3d3c37487ba8011ff9dbf"
+  },
+  "initial_projected_start_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+  "history": [],
+  "G3": {
+    "membrane_J": 0.0014322950823304564,
+    "bending_J": 0.042450472557949294,
+    "total_J": 0.04388276764027975,
+    "quadrature_mid_abs": 0.0009809114711864105,
+    "quadrature_exterior_abs": 0.005238335611808211,
+    "quadrature_interior_abs": 0.0045323217479439,
+    "min_area_ratio": 0.9993246891956272,
+    "maximum_surface_abs": 0.005238335611808211,
+    "projected_inf": 1.1787008244871287e-06,
+    "projected_l2": 6.345926107342689e-06,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 1.7763568394002505e-15,
+    "S_mm": 8.881784197001252e-16,
+    "C_over_C0": 1.9786936591031062e-16,
+    "active_C_nonnegative": true,
+    "boundary_reaction_N": 7.173611466466129,
+    "constraint_error_mm": 8.881784197001252e-16,
+    "pose_error": 2.3601267688875607e-14,
+    "constraint_pose_pass": true,
+    "C_reaction_N": 7.173611466466119,
+    "torque_Nm": -3.0588260431538174e-17,
+    "S_constraint_reaction_N": -5.023024159353641,
+    "canonical_two_reactions_N": null,
+    "registration_min_eigen_mm2": 1935.5032501308945,
+    "old_L1_reference_projected_inf": 1.1787008244859598e-06,
+    "old_L1_affine_lift_reactions_N": [
+      -5.508217127896272
+    ]
+  },
+  "G3_valid": true,
+  "G3_numeric_layout": "97e56f3dee428907ce115a6f0760fea3a8794bc4eb97bc25b82a12f1fb61ce4e",
+  "return_face_source": {
+    "type": "true_same_control_descent",
+    "donor": {
+      "index": 54,
+      "degree": 135,
+      "point_sha256": "c8a82de8109571ead3cff45ebb6b55c7499b84c5e95def3ac224560389492349",
+      "x": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "g3": "3d57de212d5e6c41cf6626738c9fb21eafa19b989cd46c712fdf43b70f665e9f",
+      "g5": "9dd37cb3a94e85653499cec9c6a631630dbb9259772b30c745b151199dd8aed3"
+    },
+    "stopped_document": "c783df639cf17c1d54ed1957039955bda3e43a9775428385ab74aa7a72c7f230"
+  },
+  "sample_witness": {
+    "file": "points/cycle_101/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe-witness.npz",
+    "sha256": "2549172727264b8ed82d739b10603ec8545e6ba21c7be0ff30bb15620dd800fa",
+    "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe"
+  },
+  "field": {
+    "member": "points/cycle_101/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+    "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+    "npz_sha256": "f4bd6ef2599609ffa805658d74fd5dab466470a07bf8cf66ec27a6206bd76009",
+    "iteration": 0
+  },
+  "status": "G3_assessed"
+}

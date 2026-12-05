@@ -1,0 +1,94 @@
+{
+  "contract": "922bed5baf871103c3aa02464fe9954de46c563e84f2d2c42e5b086d93efa43f",
+  "original": {
+    "index": 113,
+    "physical_degree": 77.5,
+    "parent": {
+      "index": 112,
+      "degree": 80.0,
+      "field": {
+        "member": "points/cycle_112/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+        "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+        "npz_sha256": "a218b8a9a9ec2791931f91fe825daa53058c7231b854ce12374eff3ce12d6373",
+        "iteration": 0
+      },
+      "node_contract": "db656cd0780d214995ebda102b584be4a8b47803a053ccf302236f148060eef0",
+      "document_sha256": "399e41f46b04e9365208548f06a6a6d86dc1469dda9d02a6fa2c079d714e7665"
+    },
+    "original_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ]
+  },
+  "actual_previous_parent": {
+    "index": 112,
+    "degree": 80.0,
+    "field": {
+      "member": "points/cycle_112/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+      "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "npz_sha256": "a218b8a9a9ec2791931f91fe825daa53058c7231b854ce12374eff3ce12d6373",
+      "iteration": 0
+    },
+    "node_contract": "db656cd0780d214995ebda102b584be4a8b47803a053ccf302236f148060eef0",
+    "document_sha256": "399e41f46b04e9365208548f06a6a6d86dc1469dda9d02a6fa2c079d714e7665"
+  },
+  "initial_projected_start_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+  "history": [],
+  "G3": {
+    "membrane_J": 0.0014322950823304564,
+    "bending_J": 0.042450472557949294,
+    "total_J": 0.04388276764027975,
+    "quadrature_mid_abs": 0.0009809114711864105,
+    "quadrature_exterior_abs": 0.005238335611808211,
+    "quadrature_interior_abs": 0.0045323217479439,
+    "min_area_ratio": 0.9993246891956272,
+    "maximum_surface_abs": 0.005238335611808211,
+    "projected_inf": 1.1787008244870188e-06,
+    "projected_l2": 6.345926107023642e-06,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 0.0,
+    "S_mm": 4.440892098500626e-16,
+    "C_over_C0": 0.0,
+    "active_C_nonnegative": true,
+    "boundary_reaction_N": 7.936872259056291,
+    "constraint_error_mm": 4.440892098500626e-16,
+    "pose_error": 2.3601267688875607e-14,
+    "constraint_pose_pass": true,
+    "C_reaction_N": 7.936872259056284,
+    "torque_Nm": -7.049358660410374e-18,
+    "S_constraint_reaction_N": 3.701017687162187,
+    "canonical_two_reactions_N": null,
+    "registration_min_eigen_mm2": 1935.5032501308945,
+    "old_L1_reference_projected_inf": 1.1787008244858383e-06,
+    "old_L1_affine_lift_reactions_N": [
+      4.148317790558902
+    ]
+  },
+  "G3_valid": true,
+  "G3_numeric_layout": "97e56f3dee428907ce115a6f0760fea3a8794bc4eb97bc25b82a12f1fb61ce4e",
+  "return_face_source": {
+    "type": "true_same_control_descent",
+    "donor": {
+      "index": 54,
+      "degree": 135,
+      "point_sha256": "c8a82de8109571ead3cff45ebb6b55c7499b84c5e95def3ac224560389492349",
+      "x": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "g3": "3d57de212d5e6c41cf6626738c9fb21eafa19b989cd46c712fdf43b70f665e9f",
+      "g5": "9dd37cb3a94e85653499cec9c6a631630dbb9259772b30c745b151199dd8aed3"
+    },
+    "stopped_document": "c783df639cf17c1d54ed1957039955bda3e43a9775428385ab74aa7a72c7f230"
+  },
+  "sample_witness": {
+    "file": "points/cycle_113/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe-witness.npz",
+    "sha256": "6e93b7af64db98a003b45e447e1e4c3d0dcdcce751baba5d79312119558fff89",
+    "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe"
+  },
+  "field": {
+    "member": "points/cycle_113/states/7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe.npz",
+    "x_sha256": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+    "npz_sha256": "4c57add1c8a6d170441a2b445b357f67de6d71c900fc2d89c043bdf5f5bd8687",
+    "iteration": 0
+  },
+  "status": "G3_assessed"
+}
