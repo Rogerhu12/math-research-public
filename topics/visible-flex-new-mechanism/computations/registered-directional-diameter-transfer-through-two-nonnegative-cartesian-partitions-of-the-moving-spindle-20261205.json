@@ -1,0 +1,10 @@
+{
+  "source_script": "scripts/r939_enclose_the_initial_diameter_through_local_cartesian_partitions_without_charging_every_direction_the_global_displacement.py",
+  "source_git_blob": "f99a46a7b4065436172cee58fe2c3c40541530c5",
+  "dependency_blobs": {
+    "scripts/r939_enclose_the_unregistered_diameter_and_the_same_endpoint_spindle_displacements_without_a_prior_normal_tube.py": "0a3a6b2ebca93e128c8aef950dc74a0c69218d70"
+  },
+  "source_run": 47501397883,
+  "stages": 2,
+  "scope": "Enclose the true changed initial spatial support in every saved signed direction, including any actual cusp-region interpolation, and bound terminal diameter loss for the two selected spatial partitions. Reconstruct the individually signed old supporting planes since only the largest scalar width was retained in the old first-diameter run."
+}
