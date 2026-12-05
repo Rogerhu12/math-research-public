@@ -44,9 +44,11 @@ R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位�
 
 - [R1182](results/R1182-the-original-e153-reference-and-the-full-ternary-unit.md)：E153固定rank0，真实9挠算子保原2/17向量；h6n(R)/(-108·17·34^6)^n∈1+3Z3，2/17共同固定窗解析比值。原与参考同height规范下三进强迫收益恰抵消；未完成横向门。
 
+- [R1183](results/R1183-pure-ring-class-neighbours-with-a-unique-coefficient-prime.md)：纯q阶p邻唯一λ，p可split/inert；主轨解析秩1、whole Sha有限且 dim Sha(A)[λ]=dim Sha(E17)[p]。固定P检测与q的pure transverse局部线已付；有限邻群未给原群上界。
+
 ## 当前接续
 
-global：R1182固定E153参考及全部2/3/17同对象费用已登记，继续原实际Mellin切向非零。arithmetic：纯q唯一素位、同p多q、BF归一与真实混合log稿根审；新固定水平权1 Eisenstein截面的带log Brandt向量需跨度输入。projective：固定Fourier投影已消除大非中央分母，当前攻实际二重Euler原始系数分母lcm的线性增长下界。终端反复502；私库23:21/24/29三次启动失败，最后成功读点未变，继续退避实际pull。
+arithmetic：R1183纯q唯一λ与原剩余Sha精确相等已付；根已审同p多q完整首矩，接着登记其秩零邻，再登记BF周期全校准的真实混合log公式。固定水平权1截面端点非零仍不能代加权总和非零。global：E153已付全归一成本，追H3的primitive flex简单切向；projective：固定Fourier投影和所有深度Euler原始分母已消大非中央素，攻真实lcm增长下界。终端已恢复，公开23:45轮pull超时但origin/main已前移且两README diff空；保留旧成功读点，正重试。
 
 ## 公共计算回执
 
@@ -70,4 +72,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE确证仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64和实际ff-only pull接通，稀疏索引正常。
-- 本次API根/题规则核验：2026-12-05 23:38:41 UTC，读到c3ee0d58e4cfc65dc1fa5c6e98dd205dc0d1efbb，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 23:47:08 UTC，读到4a84095c7faadf66d7cd30ae31ac489d0ef22a57，hash仍同上。

@@ -166,3 +166,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1182 后的原门
 
 [同一真实2/17向量的E153参考与全权三进单位](results/R1182-the-original-e153-reference-and-the-full-ternary-unit.md) 已登记。该参考给全权3m/4·log3的新分母质量，但同归一高度成本恰抵消，不作为净主门突破。继续指定原中央大素的分母增长下界，以及双导子混合log的真正水平非零。
+
+
+## R1183 后的原门
+
+[纯环类唯一素位邻与原通常剩余Sha的精确秩](results/R1183-pure-ring-class-neighbours-with-a-unique-coefficient-prime.md) 已登记。唯一λ消除了在别的系数素位藏入剩余群的可能，但邻曲面的有限λ群仍可有无界秩；仍须该真实群的横向秩或估值上界。继续同p多q秩零邻和其混合log系数。

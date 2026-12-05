@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1183（已证明）**　[纯环类唯一素位邻与原通常剩余Sha的精确秩](results/R1183-pure-ring-class-neighbours-with-a-unique-coefficient-prime.md)。Fouvry原定理的正密度惰q池中，完整原CM导数首矩及固定MW检测同时成立；p=P⁺(q+1)>q^(2/3)，真实阶p邻曲面在唯一全分歧λ有有限通常Sha，其λ秩恰等于原E17的Sha[p]维数。有限平坦p条件、q处显式Frobenius和纯奇异线均逐项核清。
+
 - **R1182（已证明）**　[同一真实2/17向量的E153参考与全权三进单位](results/R1182-the-original-e153-reference-and-the-full-ternary-unit.md)。固定E153的完整地方字符、真正9挠Heisenberg算子与原[3]*S同框架；扭点单轨给几何中心非零，公开严格区间独立验证。全部六倍权参考系数满足明确三进单位式，实际2/17共同解析窗有同半径有界逆；同物理高度比较精确保留参考成本。
 
 - **R1181（已证明）**　[原联合相位在每个平方根长度窗口的局部分布](results/R1181-the-original-joint-phase-law-in-every-square-root-window.md)。原S/H3/H5的平面Gram精确提升为圆周Poisson均值；同一磁相关与均匀线段平均给每个大中心的结论。固定同余和有限resonator保全部规范，进一步由真实Poisson倾斜得到任意固定K√M短窗的联合相位与同权小比值。
