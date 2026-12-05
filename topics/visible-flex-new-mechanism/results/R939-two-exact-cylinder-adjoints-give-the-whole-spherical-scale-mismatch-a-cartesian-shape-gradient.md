@@ -505,3 +505,74 @@ maximum full relative-tensor error together with the current sampled
 physical curvature, both ordered-ball signs, and diameter gate.
 Neither (13.4), a phase-LP certificate, nor a finite collection of
 samples proves the continuous completion conditions.
+
+
+## 14. A reference supplied by one actual frame and its coupled variation
+
+An independently fitted positive tensor need not be intrinsically
+compatible with the required physical thickness. Section 12 already
+gives an elementary example in which averaging two round-cap metrics
+changes Gaussian curvature. This observation does not by itself
+exclude any numerical tensor in the present run. In particular the
+large curvature of a different pooled reference must not be transferred
+to the normalized original-coordinate reference used here.
+
+A direct alternative in the next candidate problem is to choose one
+actual material time \(a\), and use its true induced metric as the
+common reference. In the same common coordinates as the other frames,
+write
+\[
+ G_X(y)=H_a(p_a(y)),\qquad
+ H_a=C_a^TI_aC_a,\quad p_a=\chi_a^{-1},\quad C_a=(D\chi_a)^{-1}.
+                                                               \tag{14.1}
+\]
+Every candidate then has one reference metric, supplied by its actual
+anchor frame. If the anchor frame has a proved principal-curvature
+bound \(B\), the Gauss equation gives \(|K_{G_X}|\le B^2\).
+This removes a possible incompatibility of an independently fitted
+reference; it does not prove an isometric motion exists.
+
+The anchor physical world and its coordinates may vary jointly with
+the other worlds while optimizing candidates. All Cartesian
+coefficients remain in one specified vector space. At a current
+non-anchor source point \(p\), first compute \(y=\chi_\tau(p)\) and
+\(p_a=\chi_a^{-1}(y)\). A dot on \(H_a(p_a)\) in the next display means
+the change at that fixed anchor source point, including the change of
+\(C_a\). Differentiating the inverse map yields
+\[
+ \boxed{\quad
+ \delta[G_X(\chi_\tau(p))]
+   =(\delta H_a)_{p_a}
+       +G_{X,j}(y)\bigl(\delta\chi_\tau^j(p)
+                       -\delta\chi_a^j(p_a)\bigr).
+ \quad}                                                        \tag{14.2}
+\]
+The two terms involving the maps cannot be omitted. Indeed
+\(\delta p_a=C_a(\delta\chi_\tau-\delta\chi_a)\), while
+\(\partial_{p_a}H_a\,C_a=\partial_yG_X\).
+
+Formula (13.2) provides the anchor coordinate response as well as the
+other frames' responses. The same finite response can be evaluated at
+every inverse-anchor query point. Formula (13.3), evaluated there,
+then gives \(\delta H_a\). Thus (14.2) requires no new independent
+reference coefficients or independent fitted tensor derivatives.
+It uses the actual anchor two-jet, its map two-jet, and its complete
+physical-column coordinate responses.
+
+The upper fixed-Rayleigh row of section 13 acquires the extra term
+\[
+ -(1+e)\left\{v^T\delta H_a v
+          -(v^TG_{X,j}v)\delta\chi_a^j\right\};
+\]
+the lower row acquires the negative of this expression with \(1-e\).
+The original current-frame target-evaluation term is retained, giving
+exactly the combined variation (14.2). This is a coupled finite
+candidate problem, with one actual induced reference for each
+candidate.
+
+A decrease of this jointly changing candidate error must not be
+reported as a decrease against the old frozen mean tensor. After a
+candidate is selected, (14.1) defines the single metric to be frozen
+for the required full-time, fixed-parameter refinement. Neither
+choosing an anchor nor changing it between separate candidate designs
+is a substitute for that final fixed-metric test.
