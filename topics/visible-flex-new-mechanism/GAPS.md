@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[固定真初度量的四个局部物形步](notes/2026-12-05-47533301168-four-local-spindle-changes-reduce-the-focal-and-opposed-ball-excesses-on-two-held-layouts-at-one-fixed-initial-metric.md)在原极距 7.30 闭族上将两个独网的误差降至 .185913/.184515、曲率降至 1.591515/1.543425、半径 .716 的相反法球穿入降至 .007848/.008124。三工作网共用原真初体、原初速及真实开帽；另一独网用其原材料坐标重新构造。连续全管与单度量精化仍缺，下一直接检验该固定度量上的Gauss–Codazzi空间架闭合。
+
 [极距7.30电影的三个有限物形步](notes/2026-12-05-47531319779-three-finite-spindle-changes-lower-the-four-layout-errors-against-the-moving-induced-initial-metric.md)已实际改变初体、初体诱导度量及各时自由域，各候选内部同用其真初度量。工作最大误差 .22190→.19258、两独网 .19128/.19272，四网曲率1.617–1.749、两球穿入 .01240–.01311。当前结果并非固定一个 $g$ 的精化序列。[闭曲面上必须改变真实材料水平叶](results/R939-a-continuous-isometric-motion-of-a-closed-embedded-surface-must-change-its-material-horizontal-levels.md)已证到任亏格和非凸截面，只需每个初水平连通分量全时仍水平；一条完整等距族在此前件下全刚。当前自由空间电影允许改变叶。
 
 [一根闭母线的完整光滑平移环带](results/R939-a-regular-translation-annulus-with-one-closed-generator-has-only-the-generalized-cylinder-flex-and-a-quantitative-planar-stability-bound.md)已经分类。两根真材料母线保持加法、其中一根闭时，另一根若有一时不直，则同一度量的连续形变只能刚动。直柱仍能弯动其平面截形。平面闭母线另有有限应变下的整环位移界。现有独立极帽和空间三场的电影不受此限制。
