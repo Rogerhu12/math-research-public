@@ -4,7 +4,7 @@ The old and new metric radius S and intrinsic cut alpha agree.
 The first vertical operation and both subsequent horizontal operations are monotone on all of space.
 """
 import numpy as np
-from scipy.special import ellipeinc,ellipkinc
+from scipy.special import ellipeinc,ellipkinc,elliprf,elliprd
 from r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder import Jet,cap_six
 
 
@@ -30,12 +30,23 @@ def gate(z,lo,hi):
     return z.chain(value,slope,second),z.chain(slope,second,third)
 
 
+def integrals(t,h):
+    # Carlson symmetric integrals stay real on this local disk on both sides of the round value h=1.
+    if h<=1:
+        return ellipeinc(t,h*h),ellipkinc(t,h*h)
+    a=np.sin(t);x=np.cos(t)**2;y=1-(h*a)**2
+    if np.min(y)<=0:raise ValueError('Spindle ellipse leaves the chosen real branch')
+    F=a*elliprf(x,y,np.ones_like(y))
+    E=F-(h*h/3)*a**3*elliprd(x,y,np.ones_like(y))
+    return E,F
+
+
 def elliptical(eta,h,parameter=False):
     t=eta.a[0];s=np.sin(t);c=np.cos(t);d=np.sqrt(1-h*h*s*s)
-    value=ellipeinc(t,h*h)
+    value,F=integrals(t,h)
     if not parameter:
         return eta.chain(value,d,-h*h*s*c/d)
-    derivative=(value-ellipkinc(t,h*h))/h
+    derivative=(value-F)/h
     return eta.chain(derivative,-h*s*s/d,-2*h*s*c/d-h**3*s**3*c/d**3)
 
 
@@ -80,14 +91,16 @@ class Replacement:
     def __init__(self,S,h0,alpha,H,yaw,h_range,window,open_pad=.009):
         self.S,self.h0,self.alpha,self.H,self.yaw=S,h0,alpha,H,yaw
         self.low,self.high=h_range;self.lo,self.hi=window
-        if not 0<self.low<=h0<=self.high<=1 or self.hi<=self.lo:
+        if not 0<self.low<=h0<=self.high or h0>1 or self.hi<=self.lo:
             raise ValueError('No positive parameter or height interval')
         self.open=alpha+open_pad
         max_theta=min(np.pi/2,np.pi*self.low/(2*h0))
         theta0=self.open/h0
         if theta0>=max_theta:
             raise ValueError('Marked disk leaves the common sine branch')
-        self.vmax=(self.open+np.pi/2)/2
+        v_limit=np.pi/2 if self.high<=1 else np.arcsin(1/self.high)
+        if self.open>=v_limit:raise ValueError('The full cap cannot reach the enlarged branch')
+        self.vmax=(self.open+v_limit)/2
         self.xflat=S*ellipeinc(self.open,h0*h0)
         self.xmax=S*ellipeinc(self.vmax,h0*h0)
         self.yflat=np.sin(theta0)
@@ -95,7 +108,7 @@ class Replacement:
         # On the unit sphere (v,w)->(v,w/h) has tangent operator norm at most 1/h.
         # Its image of the intrinsic disk of radius open lies in the disk of radius open/h.
         # For 0<t<pi/2, 1-cos(t)-t*sin(t)<0, so h*(1-cos(open/h)) decreases with h.
-        cap_floor=H-S*self.low*(1-np.cos(self.open/self.low))
+        cap_floor=H-S*max(self.low*(1-np.cos(self.open/self.low)),self.high*(1-np.cos(self.open)))
         if cap_floor<=self.hi:raise ValueError(f'Both height cutoffs must be one on both open disks: {cap_floor}')
         self.cap_floor=cap_floor
 
@@ -143,7 +156,14 @@ def on_hard(model,h):
     s,u=np.meshgrid(np.linspace(.001,model.open,11),np.arange(91)*2*np.pi/91,indexing='ij')
     s,u=s.ravel(),u.ravel()
     def actual(t):
-        Y=cap_six(model.S,t,model.H,s,u)
+        if t<=1:
+            Y=cap_six(model.S,t,model.H,s,u)
+        else:
+            r=Jet(s,-1/model.S);angle=Jet(u,0.,1.)
+            v=(r.sin()*angle.cos()).asin();longitude=(r.sin()*angle.sin()/r.cos()).atan()
+            Y=np.stack([(model.S*elliptical(v,t)).a,
+                        (model.S*t*v.cos()*(longitude/t).sin()).a,
+                        (model.H-model.S*t+model.S*t*v.cos()*(longitude/t).cos()).a],axis=-1)
         a,b=np.cos(model.yaw),np.sin(model.yaw)
         Y=Y@np.array([[a,b,0.],[-b,a,0.],[0.,0.,1.]])
         X=Y[0];T=Y[1:3].transpose(1,0,2);A=Y[[3,4,4,5]].transpose(1,0,2).reshape(-1,2,2,3)
