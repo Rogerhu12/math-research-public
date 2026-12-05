@@ -1,0 +1,9 @@
+{
+  "attempts": [
+    {
+      "profile": "source_avx2",
+      "screen_passed": true
+    }
+  ],
+  "criterion": "First interior band on each grid is a prefilter. All 38 signed bands and both centers are verified during physical construction."
+}
