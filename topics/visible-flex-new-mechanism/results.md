@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [One angular support determines a parabolic center bridge with two true open collars](results/R939-one-angular-support-function-decides-the-parabolic-rolling-center-bridge-and-allows-both-true-open-collars-to-be-restored.md) Exact slope, one-sided curvature and horizontal convexity tests reduce to one planar convex intersection. Strict margins allow the true donor collars to be restored.
+
 - [两个完整极盘全时相隔超过1.5738及379275个实身曲率盒的严格控制](results/R939-the-two-entire-spindle-disks-are-strictly-separated-through-all-times-and-directed-tensor-tests-certify-the-first-continuous-interior-curvature-boxes.md)。[五分量正则化的实际进展](notes/2026-12-05-47498533681-one-regularized-joint-spatial-and-material-step-improves-both-held-spindle-layouts-against-the-same-induced-metric.md)给两独立网相对误差.141479/.141371，仍欠全域共同度量。
 
 - [Curvature of the complete two-sided splice and five outer parallel surfaces](results/R939-both-physical-center-splices-lower-the-first-two-widening-disk-curvature-peaks-but-three-later-outer-parallels-still-fold.md) The first two working layouts pass their slope bounds, but independent peaks exceed the curvature budget. The last three outer height maps fold.
