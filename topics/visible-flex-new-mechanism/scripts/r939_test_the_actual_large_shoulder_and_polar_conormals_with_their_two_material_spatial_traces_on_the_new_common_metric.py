@@ -143,8 +143,9 @@ def read_directed(model,vec,ranges):
             Ctest+=sg*sum(y*mass[k,j])
             if k==-1:moment+=np.outer(y,mass[k,j])
         endcharge+=sum(norm(z) for z in test[k])/m;endflux+=sum(norm(z) for z in f0[k])/m
-    cost=[arb(0),arb(0),arb(0)]
+    cost=[arb(0),arb(0),arb(0)];by_radius=[]
     for i in range(n):
+        initial=list(cost)
         l0,p0,l1,p1=map(a,ranges[i])
         for j in range(m):
             for r in (i,i+1):
@@ -154,6 +155,7 @@ def read_directed(model,vec,ranges):
                     candidates=[nuclear(P*tq[i,k]-lam*f0[r,j],lam*tu[r,j]-P*f1[i,k])
                                 for P in (p0,p1) for lam in (l0,l1)]
                     cost[1]+=max(v.upper() for v in candidates)
+        by_radius.append([str(((v-old)/(4*n*m)).upper()) for v,old in zip(cost,initial)])
     cost=[v/(4*n*m) for v in cost]
     ep=arb(1)/1000000;one=(1+ep).sqrt();k=((1+ep)/(1-ep)).sqrt()
     budget=2*(arb(25)/9)*(1+ep)*cost[0]+one*(cost[1]+(k-1)*cost[2])
@@ -172,7 +174,7 @@ def read_directed(model,vec,ranges):
                 upper_cap_rotation_matrix=[[str(v) for v in row] for row in moment],
                 cap_translation_coefficient=[str(-v) for v in scale],
                 rigid_cap_rule='C_new=C+M:(R-Id)-c dot shift. R rotates about the current marked upper pole in the same material phase.',
-                integral_upper_terms=[str(v.upper()) for v in cost],budget_upper=str(budget.upper()),
+                integral_upper_terms=[str(v.upper()) for v in cost],radial_upper_terms=by_radius,budget_upper=str(budget.upper()),
                 conormal_error_coefficient_numerator=str(endcharge.upper()),position_error_coefficient_numerator=str(endflux.upper()),
                 scope='Directed on the finite 4096-vertex measured hard position and conormal polygons. Strict comparison to a true Cauchy donor requires its own two uniform error transfers.')
 
