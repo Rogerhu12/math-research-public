@@ -4,8 +4,8 @@
 
 ## 同步、授权、完成标准
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 13:17:24 UTC / d4ae6c781dea6039cfad3febffbf472965ffce53**。
-私库最近实际终端 pull 为 **2026-12-05 13:17:21 UTC / 5c6f11c2f551b25f932e1765fba7048535bfeba0**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 13:42:32 UTC / 61ade2b7c9af157d42c9cee5c3d0b87408f793c0**。
+私库最近实际终端 pull 为 **2026-12-05 13:42:32 UTC / 7de83cfbd5ba9092b7eb3c092dadfec97e046180**；QUEUE本会话/2026-12-02进行中。
 [Native110](notes/2026-12-05-native110-the-real-nonfastforward-rebase-checks-both-readmes-and-pushes-successfully.md)：47503243916 attempt10/J145686756407。首次push被main并发拒，立即真实pull--rebase再查双README，成功推 **603be533069c38c5ea4d6b7dc1e87af66e621c55**。d4ae6c78为后来替换的本地rebase后HEAD，永久恢复用603be533，两README已在该推送头读回。先排13:46，绝限私14:17:21/公14:17:24。保上述两句接口。
 规则根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE e39961f09889a83457fdf1c71128ea43b7beed89。每pull含NFF查双README，变只读差异；禁force。旧47338694090空jobs勿重。
 无电脑/attach，根§8小UTF8 API；科学Actions、原数组仅工件，禁编码经tool传数组。H<10KB/open<30KB/其余MD<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
