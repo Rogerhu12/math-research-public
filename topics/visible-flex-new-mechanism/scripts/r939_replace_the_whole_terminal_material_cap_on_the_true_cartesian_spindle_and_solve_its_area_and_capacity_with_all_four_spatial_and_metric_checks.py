@@ -61,6 +61,24 @@ def main():
     lift=level.Lift(*op['height_window'])
     F=fixed_world(d);J=d['physical_J']
     scan=level.AreaSlice(d,pack_form(d),F,J,model,lift,A0)
+    # Locate the true upper material circle of the stored bridge in the old spindle chart.
+    angles=2*np.pi*(np.arange(257)+.179)/257
+    edge=w.eval(np.ones_like(angles),angles,True)
+    a,b=np.cos(w.yaw),np.sin(w.yaw)
+    xx=edge['X'][:,0]*a+edge['X'][:,1]*b
+    yy=-edge['X'][:,0]*b+edge['X'][:,1]*a
+    eta=cap.inverse_elliptical(cap.Jet(xx),w.cap.S,w.cap.h,model.vmax).a[0]
+    dz=edge['X'][:,2]-w.pole+w.cap.S*w.cap.h
+    theta=np.arctan2(yy,dz);radius=np.hypot(yy,dz)
+    radial_cap_error=float(abs(radius-w.cap.S*w.cap.h*np.cos(eta)).max())
+    disk_cos=np.cos(eta)*np.cos(w.cap.h*theta)
+    alpha_error=float(abs(disk_cos-np.cos(w.cap.alpha)).max())
+    hard_angle=np.arctan2(np.cos(eta)*np.sin(w.cap.h*theta),np.sin(eta))
+    phase=np.unwrap(hard_angle-angles)
+    emit('true_material_rim',dict(cap_radius_error=radial_cap_error,intrinsic_cut_cos_error=alpha_error,
+             angular_phase_range=[phase.min(),phase.max()],real_height_range=[edge['X'][:,2].min(),edge['X'][:,2].max()]))
+    if max(radial_cap_error,alpha_error)>2e-6:
+        raise ArithmeticError('The stored upper hard material circle differs from the proposed spindle donor')
     print('WHOLE_CAP_REPLACEMENT analytic hard test',flush=True)
     for hcheck in [op['terminal_shape_range'][0],w.cap.h,op['terminal_shape_range'][1]]:
         emit('hard_cap',dict(h=hcheck,min_vertical_jacobian=model.lower_jacobian(hcheck),
@@ -162,6 +180,27 @@ def main():
         np.savez_compressed(out/f'{name}-true-terminal-energy-geometry.npz',X=Y['X'],T=trueT,G=trueT@trueT.transpose(0,2,1),
             N=Y['N'],K=Y['K'],II=II,physical_T=Y['T'],physical_acc=Y['acc'],physical_J=J,**R,
             **{k:d[k] for k in ('x','u','weights','area','hard_trace','triangle','gradient','radial_grid','barycentric')})
+        # Re-evaluate the selected physical change on the independent coarse mesh. Retain full mass data.
+        path1=folder/'cartesian-spindle-quadrature-1-4.npz'
+        if path1.exists() or h!=model.h0 or l:
+            if path1.exists():
+                with np.load(path1) as z1:d1={k:z1[k] for k in z1.files}
+                F1=fixed_world(d1);J1=d1['physical_J'];r_old=pack_form(d1)
+            else:
+                with np.load(folder/'physical-dirichlet-quadrature-1-4.npz') as z1:d1={k:z1[k] for k in z1.files}
+                P1,J1=w.body.quadrature(d1);F1=w.space.make(P1).read(w.c);r_old=pack_form(d1)
+            with np.load(folder/'cartesian-spindle-quadrature-1-0.npz') as zi:
+                ref1=pack_form(zi);A1=zi['weights']@np.sqrt(np.linalg.det(zi['G']))
+            line=level.AreaSlice(d1,r_old,F1,J1,model,lift,A1)
+            r1=line.all_forms(h,l)
+            rr=movie.ratios(r1,ref1,movie.trace_rotation(d1['hard_trace'],p['shift']))
+            V1=line.actual(h,l);T1=J1@V1['T']
+            I1=T1@T1.transpose(0,2,1)
+            II1=J1@(-np.einsum('nijk,nk->nij',V1['acc'],V1['N']))@J1.transpose(0,2,1)
+            emit('independent_energy',dict(kind_of_shape=name,area_error=line.area(h,l)/A1-1,capacity_error=r1['upper'][0,0]/ref1['upper'][0,0]-1,
+                    direct_ratios=rr,curvature=abs(V1['K']).max()))
+            np.savez_compressed(out/f'{name}-coarse-energy-geometry.npz',X=V1['X'],T=T1,G=I1,II=II1,N=V1['N'],K=V1['K'],
+                  **{k:d1[k] for k in ('x','u','weights','area','hard_trace','triangle','gradient','radial_grid','barycentric')},**r1)
         for ix,lay in enumerate(op['independent']):
             x,u=root.old.compare.old.layout(*lay)
             F=w.eval(x,u,True);G=movie.target_metric(zero,w,x,u,phase,op['phase_window'])
