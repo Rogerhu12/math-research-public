@@ -1,0 +1,18 @@
+# Six physical height changes at time .81125 reduce the thin focal defect
+
+**已计算。** On the retained enlarged wide spindle at time $.81125$, six finite changes of the physical height improve the independently located outer focal radius from $.22481063$ to $.29607149$. The certified diameter of the subsequently defined common-jet initial sphere would allow the sufficient design radius $.296786031$. The independent late radius remains smaller. The two moving surfaces have different inputs. The earlier material spectra and area comparisons below retain their original numerical reference.
+
+The construction preserves the two-moment support modification and the two registered labels of run 47533921466. It inserts 21 height knots at the newly located thin region. The complete resulting height law has 62 coefficients, including 50 movable interior coefficients. At the original law the maximum position, slope and second derivative changes due to insertion are $5.56\,10^{-16}$, $1.01\,10^{-13}$ and $6.26\,10^{-11}$, respectively. For every accepted change the physical upper cap translates with the new integrated height. The actual area equation is solved after taking each step. The independent 6-by-173 quadrature gives a final area difference of $-2.938\,10^{-6}$ relative to the earlier initial numerical model.
+
+| Accepted physical step | Independently located center curvature | Corresponding outer focal radius |
+| ---: | ---: | ---: |
+| 1 | -1.82717730 | 0.24729226 |
+| 2 | -1.71595789 | 0.28276488 |
+| 3 | -1.68528332 | 0.29337204 |
+| 4 | -1.68251589 | 0.29434803 |
+| 5 | -1.67848363 | 0.29577584 |
+| 6 | -1.67765111 | 0.29607149 |
+
+The two working layouts have $707\times113$ and $152\times322$ sites. Every independently selected peak becomes an additional constraint at its true physical coordinate. Each search after a finite change starts with 100,201 evaluations and refines the peak continuously. The last peak lies at source height $.33080601774$ and bearing $4.88093145784$. The two working grids both indicate a focal radius near $.297$; they miss the last peak. A finite positive-side rolling-ball test in the second independent cloud still gives penetration $.00004791306$. Its two endpoints are free. In the two registered material layouts the generalized eigenvalue ranges are $[.41328013,3.18485334]$ and $[.41465286,3.17259855]$. Both minimum read material Jacobians exceed $.4533$. These numbers concern the retained reference of run 47533921466. The [certified common-jet initial sphere](R939-the-initial-wide-spindle-with-exactly-common-radial-jets-is-a-closed-embedded-sphere-of-diameter-below-2.967861-and-reach-at-least-point-2979.md) has a separately defined induced metric.
+
+Workflow 47538191031, job 145730262380, used 358.960 scientific seconds. Archive 15940446928 has 9,280,686 bytes and SHA-256 `ded322f14b10017eeaec7cd62725da77d1bb336c6a0362f52820b1b39ae33e9f`. It retains both source layouts, all six finite height proposals, final height, support and label controls, complete outer cloud and both complete material two-jets. The final control member is `refined-height-speed.npz`, 3,816 bytes, SHA-256 `01f4b31a90d427206b41caebf6ea4387dacc383be42a5645678c0cb62917a26f`. The earlier attempt 47537702627 stopped before the first validated candidate. [Finite-height solver](../scripts/r939_change_the_positive_physical_height_speed_on_both_sides_of_the_actual_thin_focal_peak_of_the_saved_intermediate_spindle.py) · [Retained configuration](../computations/repair_the_retained_fourth_interior_spindle_by_new_height_speed_controls_and_independent_true_focal_rows_20261205.json)
