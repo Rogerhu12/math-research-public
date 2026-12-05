@@ -144,6 +144,8 @@
 
 - [R411. 冻结真实接缝的严格负圆曲率第二矩](results/R411-a-strictly-negative-second-circular-moment-on-the-genuine-frozen-seam.md)：原R395正metric和R407同p0整B下，归一〈(C[Q*]−C*)cos2θ〉∈(−.003517,−.001264)，故sup差>.00198且一开弧不同；2394环段/132根格/球极全部验证，R414完整真输入费计入。这个固定组合及其R393全B趋零方案已排除；提供改变正metric的严格负端点。
 
+- [R412. 同完整真混合行上的首个非恒定圆曲率矩零](results/R412-genuine-first-circular-moment-zero-on-a-positive-metric-homotopy.md)：新正metric全路径已有真实全B帽；run47476176188的全部120根格/2607环段/球极完成，真u=1的归一cos2差>0.0000667；R411给u=0严格负号。连续性给同一真实参数的整B相等和cos2矩恰零，其他C行仍未配。
+
 - [R413. 全物理B图的经典根和整个C强连续](results/R413-classical-root-curvature-and-strong-continuity-of-the-complete-mixed-chart.md)：全部R399两盒C¹,¹ Q的实际正帽根C∈C^{2/3}、F∈C²,β（任β<2/3）；Savin内collar正下界、真固定period质量钟/Airy余项和全轴冻结逆两次提升均付。全盒uniform并有sup C响应≤C_box(oscδQ)^{1/4}，不含Fréchet/FIO或整接缝零。
 
 - [R414. 完整弱圆曲率的内环能量传递](results/R414-interior-energy-transfer-of-the-full-weak-circular-response.md)：精确平均Codazzi散度、对偶范数和Caccioppoli从固定正内环传到根，给Δ=oscδQ的mean/J/cos2/cos4费分别<328/121/232/236倍；原R395实际盘及C¹,¹输入无条件成立，BigInt源原生通过。变metric须先付自身chart/shape及同径向盒。
@@ -158,3 +160,7 @@
 - [R418. 完整物理原函数正帽图的真实微分](results/R418-differentiating-the-complete-positive-root-primitive-chart.md)：真实配对差分有共同period、负Sobolev线性底及全阶dyadic提升，给连续线性Hadamard导数、全部根jets和正则极。附局部版容许弧外只有原C¹,¹盒，先截未知再投影，全球有限能量/零迹唯一性识别同一个Jacobi态。完整Calderón符号及逆仍另证。
 
 - [R419. 三个有限前沿外的真实双脚和返回光滑性](results/R419-smooth-two-foot-coordinates-and-punctured-three-cycle-return.md)：真两脚几何精确消d1奇项，腰部有1/7的有界Fuchsian收缩；保front标签的重标参数全光滑，严格Goursat和末根局部全阶传播给非front接收片及F/G的C∞。不判G″符号；配[Abel平滑引理](notes/2026-12-05-a95a6ced-smooth-punctured-abel-clock.md)可在严格扫描间隙已付后用光滑相位。
+
+- [R420. 真正物理Jacobi空间上的正端Airy Calderón主行](results/R420-positive-airy-calderon-symbol-on-the-genuine-physical-jacobi-space.md)：前会话已登记的真实正侧边界符号及低阶余项；补入遗漏的索引。
+
+- [R421. 跨混合曲率零轴的真实正侧参数子](results/R421-cross-axis-parametrix-for-the-true-positive-mixed-response.md)：前会话已登记的显式q(x,n)、2/3阶余项增益及同B双侧输入估计；补入遗漏的索引，仍须完整负传播与非线性零。
