@@ -71,14 +71,14 @@ d57bd1647e5634849c822c2269684003c181a083,
 b9a0939d2f311f3147f9b5125a851acb6f289572,
 85b7e2079be5987d269de2f4f314a186d612325e。
 
-最近CLI普通发布aa51cb393f8032a5db5a103399b5151c0e3e4c7e；此前非快进已真pull/rebase并核两README后再推成功。盘满时保留已审稿并恢复空间，未把失败的API候选当已发布。根15：完整源码/参数/run/SHA留题内，生成数据只工件；题<200000000B、H<10000B。容量去重均可逆，科学内容不删，详log。完整旧科学责任由[原H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)及[接手实读](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)保留。GLOBAL持续检查全局缺口。
+最近CLI普通发布00ef11ec1a7dae1e9f0dc29724fbb903dd36827f；此前非快进已真pull/rebase并核两README后再推成功。盘满时保留已审稿并恢复空间，未把失败的API候选当已发布。根15：完整源码/参数/run/SHA留题内，生成数据只工件；题<200000000B、H<10000B。容量去重均可逆，科学内容不删，详log。完整旧科学责任由[原H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)及[接手实读](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)保留。GLOBAL持续检查全局缺口。
 
 ## 当前真实输入与解算
 
 主静态图仍是原design26的2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b（run47233290736/job144705685635/artifact15788110867）；底图2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d在artifact15776480436。两件真实恢复核SHA，不能错用其他step3。
 
-- **真实柱全肩主线**：[完整源、实际全回执](notes/2026-12-05-c9e73f4a-true-core-shoulder.md)。正式47457643972/job145475038683/art15906213433四设计把.00820415降至.00469665；冻结全部g后543→1305物理、318→739材料真延拓，两次非零接受降至.00439912809，错位.00439569799。唯一后继states/refined2.json SHA7addae3eecd1a0d6fa033758b23a2681160986cc4c9f67b028336207b2468243；固定g为design4/frozen-reference SHA58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686。7add的152片连续几何本地全过：[紧D/完整法管](notes/2026-12-05-c9e73f4a-refined-thickness.md)给2.56920<D<2.56923、reach≥.2569235>.1D；新正式入口待回执，目标材料图全Jac仍欠。伴随47462135764/job145489990687从此父固定g续算，下一新世界另核几何。独立真弧长47459881105已成功，rΓ区间宽1.73e−19，采用值绝对差<2.026e−16。旧joint1坏g严格Dκ>10.281967，旧坏g路线已取消。
-- **等经长主线**：[完整实际回执/精确新排除](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed47450771987/job145451659404/artifact15902443282五物理步后独立峰.00608590559。原射线公开47452750690全114048盒已付D>0及C²；但原腰两轴精确K异号，所有从t³起的倍乘都保留该障碍，不能接以腰为一轨道的精确圆度量。取消旧step5自由A正式续算，改真柱/全部肩。旧47442378323仍须收实际末态。
+- **真实柱全肩主线**：[完整源、实际全回执](notes/2026-12-05-c9e73f4a-true-core-shoulder.md)。正式47457643972/job145475038683/art15906213433四设计把.00820415降至.00469665；冻结全部g后543→1305物理、318→739材料真延拓，两次非零接受降至.00439912809，错位.00439569799。唯一后继states/refined2.json SHA7addae3eecd1a0d6fa033758b23a2681160986cc4c9f67b028336207b2468243；固定g为design4/frozen-reference SHA58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686。7add的152片连续几何本地全过：[紧D/完整法管](notes/2026-12-05-c9e73f4a-refined-thickness.md)给2.56920<D<2.56923、reach≥.2569235>.1D；公开几何47463281349在核，目标材料图全Jac仍欠。伴随47462135764/job145489990687从此父固定g续算，下一新世界另核几何。独立真弧长47459881105已成功，rΓ区间宽1.73e−19，采用值绝对差<2.026e−16。旧joint1坏g严格Dκ>10.281967，旧坏g路线已取消。
+- **原射线和保持旧腰二jet的路线已封存**：[全部实际回执/精确排除](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed峰约.006086；原射线47452750690的全114048盒及C²已付，但旧腰两轴精确K异号，所有从t³起的倍乘仍不能把腰当精确圆轨道，已取消此族自由A后继。旧47442378323仍在step9，必须收真实末态。
 - 旧[exchange](notes/2026-12-05-c9e73f4a-conformal-exchange.md)、[Hamiltonian](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)、[mobile](notes/2026-12-05-c9e73f4a-mobile-waist.md)实际失败及[mobile方向图嵌入](notes/2026-12-05-c9e73f4a-mobile-embedding.md)的通过范围，全run/状态/SHA/责任在各已读完整note；不再列为未读或重跑相同输入。
 
 ## 已证内容的使用范围
@@ -94,8 +94,8 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 旧[固定g慢势/宽周期](notes/2026-12-04-bbc97128-actual-shape-and-slow-potential.md)、[bf5e非零母](notes/2026-12-04-bbc97128-bf5e-nonzero-mother-scope.md)、[全谱Gauss/交叉帽](notes/2026-12-04-bbc97128-world-gauss-belt-step.md)、[Bonnet真帽](notes/2026-12-05-c9e73f4a-bonnet-cap-and-physical-waist.md)全部实际失败/未决责任仍在各note及GAPS。47234232998真.20内带外肩失败（谱.99979、κ233080）详接手说明，不重跑同图；R1292–R1303旧责任未取消。
 
-01:05–01:24UTC执行器502，44cd7618f726ccd3c7da8540e588783d769f95ad经根8/17普通API快进成功（不计pull）；01:24恢复后已真pull/rebase至6ed084a、7eb62c2并发aa51cb3；01:30再502，核cd639f5/c315089两规则和整题树不变，普通API快进60bb78e28892f52b8d27ec4182e2af07d0546dc5已保存两完整后继，不计pull；01:38恢复后继续CLI。
+执行器断续502；44cd与60bb两次根8/17普通API快进不计pull，恢复即CLI真pull/rebase，完整读号见上。最新00ef已普通CLI推送；此批CLI载荷写入又失效，继续普通expected-head API保存，恢复补真pull。
 
 ## 接着实际解决
 
-沿R1312真Γ柱联合整肩世界与连续|Kg|受控的新g，随后冻结全输入作真实精化；另一支原Γ/显式椭圆的全部H+r+真帽q正式47462135974两臂已成功返设计，但Gram约.117/.152且几何预算仍不合格，完整设计/密网格审计入口见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。固定58e g主线的完整[切向伴随](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)入口直接续7add父，5步后材料增模再3步。必须在同一闭解同时补齐20%材料商、10%全时reach、像差、固定g精化和网格。Dsample仅下界，有限κ/法弦不是连续reach证。R1311固定小标已付非零像差和完整接缝，加入同一dB⊗dB保持已有Gram界；它不产生尚未求出的共同g解。
+沿R1312真Γ柱联合整肩世界与连续|Kg|受控的新g，随后冻结全输入作真实精化；另一支原Γ/显式椭圆的全部H+r+真帽q正式47462135974两臂已成功返设计，但Gram约.117/.152且几何预算仍不合格，完整设计、两臂实际23条全回执与固定r/q/Γ真H空间精化入口见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。固定58e g主线的完整[切向伴随](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)入口直接续7add父，5步后材料增模再3步。必须在同一闭解同时补齐20%材料商、10%全时reach、像差、固定g精化和网格。Dsample仅下界，有限κ/法弦不是连续reach证。R1311固定小标已付非零像差和完整接缝，加入同一dB⊗dB保持已有Gram界；它不产生尚未求出的共同g解。

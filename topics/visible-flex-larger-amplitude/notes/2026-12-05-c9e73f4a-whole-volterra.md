@@ -16,7 +16,7 @@ Astra-larger-c9e73f4a-20261205。未完成；这是[R1313](../results/R1313-scal
 
 程序输出离散矩、真实角尾、全肩有限采样Gram/κD、末帽转角、完整焊缝二jet误差、最小面积、支持范围和全材料网格。D_bound_sample只是离散2max|X|，不视为连续D上界；有限κ及支持也不是全时reach证。ellipse与原Γ两臂都要独立支付新全域几何。
 
-全部原source/shape/field/mixed四工件的run/job/artifact、ZIP/成员SHA在.github/workflows/visible-larger-c9e73f4a-volterra.yml逐件认证，固定参数在c9e73f4a_volterra_driver.py。输入来自2286/2228、1c357射线场和c9cfd21b实际mixed step5；不混用其他step3。根已整读五个完整源码和工作流，核对实际C²重建、真帽和密审计的不同责任；新正式结果待读。
+全部原source/shape/field/mixed四工件的run/job/artifact、ZIP/成员SHA在.github/workflows/visible-larger-c9e73f4a-volterra.yml逐件认证，固定参数在c9e73f4a_volterra_driver.py。输入来自2286/2228、1c357射线场和c9cfd21b实际mixed step5；不混用其他step3。根已整读五个完整源码和工作流，核对实际C²重建、真帽和密审计的不同责任；两个正式设计分支实际回执如下。
 
 |完整源码|bytes|SHA256|
 |---|---:|---|
@@ -27,3 +27,51 @@ Astra-larger-c9e73f4a-20261205。未完成；这是[R1313](../results/R1313-scal
 |computations/c9e73f4a_volterra_driver.py|2234|844c4b345c8674be5d073edb09bef6bda9f4ce96b96444b4fd12a4dc0a128756|
 
 实际启动：c9e73f4a_volterra_driver.py source.json shape.json field.npy mixed.npz output/maps --waist original（或ellipse）--steps 12。完整系数、失败、parents、manifest与full-material.npz仅在该run的Actions工件，科学源和参数留题内。现有理论R1313所需连续精确Codazzi/端矩，以及最终1e−6和固定输入到容差，均不由本轮有限离散计算自动支付。
+
+
+## 实际正式12步设计回执
+
+[47462135974](https://github.com/Rogerhu12/math-research-public/actions/runs/47462135974)，提交60bb78e28892f52b8d27ec4182e2af07d0546dc5，两臂均completed/success。主代理分别完整取得44704/44680字符日志，整读每臂23条科学/输入/manifest记录，不把执行成功等同几何合格。
+
+|真实指标|original，job145489990963|ellipse，job145489990513|
+|---|---:|---:|
+|初始实际世界Gram|.2163843590358029|.4439182440348799|
+|末态289角×3审计Gram|.11660320852900966|.1516847828180855|
+|末态577角×5审计Gram|.11686487175311797|.15174197469534506|
+|末态采样κmax·(2max‖X‖)|11.69896506401371|11.686271768103271|
+|末态有限2max‖X‖|2.577875063162849|2.5698136441149346|
+|腰见证/该有限值|.20109768395018346|.20172863553245823|
+|两端发展位置差最大|.024289856122488386|.04247082653284542|
+|supθ∫abs(F)/r ds，离散|1.6214014458167567|1.6957082903293135|
+|末帽转角绝对值最大|.06127907326456325|.073725918921146|
+|端二jet焊误差最大|3.3306690738754696e−16|8.881784197001252e−16|
+
+上表有限2max‖X‖不是严格全像D上界，也未必等于有限点对直径，故报告的乘积不能不加说明写成已证κD。两臂都尚无厚度证、全域Gram或固定输入容差收敛。每步记录先前训练值和实际接受倍数，完整12行及参数在science.jsonl；训练的末次前态峰.10119805/.13761891不能替换最终独立物面审计峰。
+
+末端离散B/P矩分别约(3.32e−17,7.07e−15)与(1.17e−16,7.92e−15)，而真实帽角尾(H,B,P)分别为(1.25390e−5,1.41791e−6,2.12181e−5)和(9.24369e−6,1.20236e−6,2.44081e−5)。原Γ的腰P尾约4.97e−5，椭圆约1.93e−13。这些非零尾和径向积分误差必须真实处理，不能由C²焊缝回执抹掉。
+
+original工件15907056677，ZIP4561794B，SHA256 c15ceb75d1e053ce1313f5b7a99d90df828971678facf7be2594e7307cac3416；ellipse工件15907083816，ZIP4590145B，SHA256 be59a14b76a37c05aaa9d4a2d9e96d666d2d7c2bedf9196219dff55ed67f279e。实际runtime为CPython3.12.16；以下都是SHA256。
+
+|完整工件成员|original|ellipse|
+|---|---|---|
+|parents.json|c525099ba8a46803bf3580e344e50a1a175d02448cf8d7d0660cac5201514a47|c525099ba8a46803bf3580e344e50a1a175d02448cf8d7d0660cac5201514a47|
+|science.jsonl|25dc5d5c3486e81c06321251c609d5ff806e194b2e3793fc60089b0f70713641|31780eba2a8009a0bf93ba901e8a849c3325d3353ebcb0933079c30f6b7abc34|
+|maps/full-material.npz|63eb08bebc736c5a32f26b066d54cb7c3109f1feeb1cb66bc04e76201a1c562b|c3c9740036fea848842e3ff17f14eb82c47192f01bc840535c3178e3f044f675|
+|maps/checkpoint.npz|d0ad1fd266f7a16802558fe06cbe50aaf1d3b9ca7c074b496bc057192f125069|48037a5273f10e168888a87e4bf5f6947e29336845ba05ca5d32c07cbc57805b|
+|maps/field-final.npz|2fba167bca193b91c2fcd15bd702c46176a9bbb7738ae11a408a6681c2bccfa0|3f0bfd8fbb40bfc3e405f6f515c9849d65e6542e2475fecf9f4806f6b1253ae7|
+
+这些全材料网格是诊断物件；其误差不满足最终交付标准，不能拿它们宣布交付完成。下一固定输入只接各自的真实field-final.npz，不从零H或旧小样本重新开始。
+
+## 已完成源码的真正固定r、q、Γ后继
+
+新增完整c9e73f4a_fixed_shoulder.py（7558B，SHA256 82865711f0c8ffb7311632a64bd6b9fbf540b7579d9db070c7a90f08c79dd390）和c9e73f4a_fixed_shoulder_driver.py（3112B，69491a397eb9f486aadfec656a97379e2b3f667f15946bc31c9626ef2172221a）。工作流.github/workflows/visible-larger-c9e73f4a-volterra-refine.yml为5888B，SHA256 ec87c7e091ee808180c04082a4cf3a15cd718de8b4846de5ad2f569899a41333；逐件核上述两个不同真实父的ZIP/成员，并沿原四工件恢复原完整输入。
+
+固定对象b在整个两层运行中不变：r及其一、二导，滚帽q/转角、腰Γ与S/r0/rho全部固定，另在4097站记录fingerprint作实现核验；这些采样hash不被当成函数全域证明。父曲率/度量由同一源、全部14个控制系数和同一算法重建，原165站的r还先核与实际归档相同。
+
+第一层继承非零H，将原19结点和13结点修复空间合并，增加到68个双频、217径基础站和9个活动双频；第二层直接读取第一层的非零H及全部实际结点，把每个结区间平分，增加到84双频、285径基础站和12活动双频。三次H加上独立S5末端权的整个旧函数先最小二乘重建，转移误差必须<2e−8；并不是仅把旧末端几个采样重新拟合。每层记录实际未知数与源径圈数。
+
+所有H、全部1001个原r样条结点、freeR真结点和拼带切点进入共同积分分区，逐片11点Gauss计算两独立Volterra端矩，再严格在该离散高阶规则下重投。不把投影所致非零H改变冒称恒等复制，逐层输出moment_projection_H_change。先前165站Simpson锁的离散帽矩不能替代这项连续积分责任。
+
+真实发展使用两个Gauss时间节点的四阶无交换子SE(3)步，两个指数都含其完整平移Jacobian；物理源角数301→369也实际增加，随后每层做两张更密的独立实物审计。每层五次真实H求解，另在至少2max频率+1角站检查试步后才接受；真实Gram、主曲率与径向直径预算共同进入接受。两层状态和全材料网分别保存，全部冻结fingerprint和控制值不一致即失败。主代理整读核/driver/workflow，复核SE(3)系数、端重投和真正传承；正式结果随后实收。
+
+同时记录本题腰有符号面积缺额、全肩有符号剪切和加权平均Gauss残量，作为R938已有恒等式的实际诊断；有限积分闭差不当成新精确解。两端真实矩、微小全域谱、曲率与非局部reach仍须在同一最终物件完成。
