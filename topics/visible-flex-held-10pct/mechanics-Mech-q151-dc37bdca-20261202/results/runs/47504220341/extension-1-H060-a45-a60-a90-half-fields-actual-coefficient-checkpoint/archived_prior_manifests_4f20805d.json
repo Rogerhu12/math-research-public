@@ -1,0 +1,8 @@
+{
+  "source_commit": "b258f5cf4609d06f82d3c7d85026658ebf6aa4e4",
+  "retained_current_manifest": "results/runs/47504220341/extension-1-H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1784,
+  "tracked_directory_before_bytes": 199034209,
+  "registry_sha256": "233e56015908f4d10ccc4b2341db3eaefd70b488777f40eeaa055d3a3210286c"
+}
