@@ -2,6 +2,7 @@
 
 ## 新增结论
 
+- **已证明** [双可变极盘的完整厚运动](results/R939-two-genuinely-isometric-nonround-poles-can-be-carried-through-a-whole-thick-moving-sphere-without-fixing-a-rigid-polar-collar.md)在同一末态付真实厚度和两种位移；[全球精确尾部共形图](results/R939-two-exact-spherical-polar-disks-give-the-full-moving-sphere-a-finite-cylinder-poisson-problem-with-exact-fourier-boundary-conditions.md)保原双极，把自由桥的共同度量化为一个全角正标量和两条真谱检验。
 - **已证明** [固定四阶spinor块及全空间分离](results/R939-a-fixed-four-by-four-spinor-block-gives-dense-spatial-bending-cuts-without-auxiliary-unknowns.md)（7a6da939/5e7403a8）：不增逐点辅助未知量，base恰为1±rκ；真实两jet仿射块给充分曲率门，负eig给新物理列线性切，分批扫所有保存点而只在新峰装列。变形后不是必要门，有限点不代全域管。
 
 - [A finite same-metric conical bend with uniform bilateral normal balls](results/R939-one-exact-flat-metric-carries-a-finite-conical-bend-with-uniform-two-sided-balls-and-a-registered-quarter-circle-displacement.md) An exact one-parameter flat annulus keeps radius .4170 and changes four registered outer marks by at least .29204 after every rigid alignment.
