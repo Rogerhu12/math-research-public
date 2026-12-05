@@ -1,0 +1,138 @@
+{
+  "run_id": "47468397611",
+  "case": "H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume",
+  "archive": "47468397611/1/H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/15917333518/4d71882c9a6f39d1f389cbe5249243a6c006d3fdceb05b6867739dcf93a0556c",
+  "manifest": {
+    "bytes": 21140,
+    "git_blob_sha1": "a0884b217a88b80bbe8434f35c44cc1bb39d01a0",
+    "sha256": "c42de38a173d1c60edccd50fdacc02848f3f61e03f8957abaf519859c11c323b"
+  },
+  "physical_family": "H150_source_replay",
+  "wall_mm": 0.2,
+  "scale": 1,
+  "measured_source_trials": {
+    "energy_only_sweeps": 3577,
+    "rejected_full_gradients_avoided": 3272,
+    "evaluated_trial_gradients": 305,
+    "scalar_seconds": 6797.514693701018,
+    "evaluated_trial_seconds": 865.2719645569953,
+    "matching_scalar_reads": 305
+  },
+  "geometry_cache": {
+    "calls": 1277816,
+    "hits": 1277484,
+    "actual_samples": 332,
+    "read_seconds": 280.3349725485131
+  },
+  "measured_field_count": 5,
+  "stationary_fields": 0,
+  "comparison_with_prior_space_available": false,
+  "deformed_stability_assessed": false,
+  "fields": [
+    {
+      "degree": 0,
+      "iteration": 69,
+      "field_sha256": "a6f9671f6a8c3d26c49417dc0a42be4be54c697cb759cb1457dfa105c873a749",
+      "source_degree": 3,
+      "C_mm": 4.48871110297445,
+      "S_mm": -1.328377292108101e-15,
+      "energy_J": 0.0004916139420472162,
+      "full_projected_inf": 0.0018500105573301976,
+      "full_projected_l2": 0.0043249269357912,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.000723159197712584,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "708b00d2a9bc051e4cdf2abd609d4648006730950586116bcafb495044b05563",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "878b16e37d06ed307ea2c78404f55d4dd268f3b17d0e6621d148d05731abd2e6",
+        "gradient.npy": "bedfc26ba066caf4ac5015c0c275d994f6f35e3f283349327b3b4e726962015d",
+        "inverse.npy": "b957038c5112cfde7686b03c2c2cd719fa2c73dec83c8e2712c04bc5a7c99dac"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 30,
+      "iteration": 70,
+      "field_sha256": "1f22e2d9c98e6f03cb5013220adac86887250dd34df88853c4d41841e108a18f",
+      "source_degree": 3,
+      "C_mm": 4.488711102974495,
+      "S_mm": -5.684341886080802e-14,
+      "energy_J": 0.0013265891526644414,
+      "full_projected_inf": 0.0007764939822198375,
+      "full_projected_l2": 0.0024547864726571873,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0004420750952640454,
+      "latest_accepted_step": 0.000244140625,
+      "numerical_cache_npz_sha256": "12b7ac905b9ed6e068389842999bbd8dca0c13cd6c7614162c6e8405231bd0ec",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "06cd0b6e577b154b298eff4a8da27e6fee5f9b782ee6e9f7d47190770c7ab8ca",
+        "gradient.npy": "0516b474872b2c496c44cbe48a4a60d71d9277e95b722ae93ce2a0836cf50a1e",
+        "inverse.npy": "d1337dd47390e8a69e6ff73a725380f3243f02ac69c708646729bcdf68c0c4e2"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 45,
+      "iteration": 70,
+      "field_sha256": "517e93915e5705c7498acb94fcdb3f5b6c6c5aff17dcf5e2e2e310d63a9a0e34",
+      "source_degree": 3,
+      "C_mm": 4.488711102974426,
+      "S_mm": -6.394884621840902e-14,
+      "energy_J": 0.0021013714758394636,
+      "full_projected_inf": 0.0014656352116144728,
+      "full_projected_l2": 0.004564907364230704,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0006658603004262637,
+      "latest_accepted_step": 0.0009765625,
+      "numerical_cache_npz_sha256": "fc177f9f51388be39c2ca87d9ace58c99feabea62d6480c8f460ed4ba14ac767",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "aa5d59e77f8d342d83739077acf3efa1c26084ef3e588535a63b00a77afcbdf4",
+        "gradient.npy": "cb74478d1c212e2893f59f2ead57a5c357d51c17ba0c1e76fb8cffed7e7ea77b",
+        "inverse.npy": "492ef07dbffe3c80696dbf9aa8b4fa84d21f39bff888adfc905e2b451dceb611"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 60,
+      "iteration": 70,
+      "field_sha256": "9bc70ca6b83a29630cbcc773630129a7813048ecddb6a3874b2c2aa07185acf7",
+      "source_degree": 3,
+      "C_mm": 4.488711102974463,
+      "S_mm": 1.270095140171179e-13,
+      "energy_J": 0.0028295278770134177,
+      "full_projected_inf": 0.0008596078307607347,
+      "full_projected_l2": 0.0025040945339822435,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.00035109122584770386,
+      "latest_accepted_step": 0.000244140625,
+      "numerical_cache_npz_sha256": "657d1c341cc06e3bb410902e5bca6207682be2ec7bcc6c7ad4126076051b2463",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "a56f7df348116e956540c3214fb40dbc0d74c061aa15bbedb0cf0155e1af0e4d",
+        "gradient.npy": "b707fbc76253df761c946fa96e5351d3d85f2fcbcbdcdd6350abf5657dd65997",
+        "inverse.npy": "b398c35d895e45a6a36b787c77652a9fe46ba7fee588225e8285b20cb1d00fd1"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 90,
+      "iteration": 70,
+      "field_sha256": "7d12efed72a6b31a04e67c529d635ecec9e79367c31508d614d2a3e746108405",
+      "source_degree": 3,
+      "C_mm": 4.4887111029745554,
+      "S_mm": 8.276233129207889e-15,
+      "energy_J": 0.0035196722469469062,
+      "full_projected_inf": 0.0008936508198324728,
+      "full_projected_l2": 0.0024228124382736404,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.00047168046282781723,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "754aff8783554ea32bcd7a44a4e83b36401b4768523a7e31f9f1ce6f715ebf1b",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "9646db85a001b8fb760dde19ac9d36b2f4ffb9ca3e2b98e7dd56f03e5cc101d4",
+        "gradient.npy": "fd8fa05bd8f1db3205ef70617eaee9bccbfbd6ac70e5aa6ec1abff7df4777ea8",
+        "inverse.npy": "808e9ab128405e8288cee8adbd7c5fc5775d93124a847983ad087a79f0251c25"
+      },
+      "final_G5_available": false
+    }
+  ]
+}

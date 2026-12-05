@@ -1,0 +1,197 @@
+{
+  "physical_family": "H150_source_replay",
+  "physical_plan": "parameters/amplitude_H150_h020_five_actual_half_material_verified_axes_4f20805d.json",
+  "physical_plan_sha256": "d1fe8183c6a16a735e8c7be62cf5236e161eefe411b639053c633dada29ba12e",
+  "first_source_commit": "63d62de9042da43d05b698b77bb3fc2bdc7b318c",
+  "first_entry_sha256": "c59018a2e2498bf2336d402d8476f2d1509f2a7251b272298245fafaf8c8eab0",
+  "first_manifest": {
+    "bytes": 21140,
+    "git_blob_sha1": "a0884b217a88b80bbe8434f35c44cc1bb39d01a0",
+    "sha256": "c42de38a173d1c60edccd50fdacc02848f3f61e03f8957abaf519859c11c323b"
+  },
+  "first_parent": "47468397611/1/H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/15917333518/4d71882c9a6f39d1f389cbe5249243a6c006d3fdceb05b6867739dcf93a0556c",
+  "first_members": {
+    "joint_identity.json": "7325388ce7ef56a8d71e4de9d1051907145883fee2cf2a0d821430dcf292306b",
+    "joint_results.json": "593ab3968d48975c904c6a61b98a5b14950e18a0a9a53496a98f969f33042328",
+    "mapped_execution.json": "10b5eaf5cf469ae302d4098162ebf0fdfd3c12dc046b8fc021624c1399119fe8",
+    "geometry_cache.json": "8e1b425b9195d5a12d119e95f59eebc3245e23f1174ee4077f85cbaddbc4cb0d",
+    "incomplete.json": "2932a9b7dc88712946ca83128557db738e19111e59b86567d5ec09b03e5da4f0",
+    "source_trial_energy_read.json": "34c5a8d6ad3056b9152983cf26b65d3fbdf5c0267a393975298ac894d4b87d3b",
+    "actual_initial_forces_replayed.json": "1b42cc2fe8a4baa01f7584154ae68a63106b3a449ea8375018a642bc565b7107",
+    "signed_source_coordinate_replay.json": "dc329929ba8abbb7a11e438d75c0b3c5c6ab17e2e0f7e00baa7e5b973d993201",
+    "fields/a0/progress.json": "3991c869e6c9d5e7b62a29d6c1041707610c1cdf0fd6eee33ac3dc6ac98bc4d9",
+    "fields/a0/states/a6f9671f6a8c3d26c49417dc0a42be4be54c697cb759cb1457dfa105c873a749.npz": "bca176907a42db898ab198f4dd7209f65a0bb622764cc8c75a7ba10dc5e571c6",
+    "fields/a0/states/a6f9671f6a8c3d26c49417dc0a42be4be54c697cb759cb1457dfa105c873a749-witness.npz": "c84f6aa6903b0e070973f2a41fed8d4cc9d14399c3646f8850e78457a00206fe",
+    "fields/a0/corrector_resume_cache.json": "81e634ff718e53651df2bd71ed8541c1f990a463a59371d3d02b7c77e44bcf3e",
+    "fields/a0/corrector_resume_cache.npz": "708b00d2a9bc051e4cdf2abd609d4648006730950586116bcafb495044b05563",
+    "fields/a0/source/5375cb78b6a58ac117eeda7d939f1ec385f34d81aefe2aabcccc522d40694854/physical.npz": "d9cae605f3f4d954b440592922cce0551686167556c7c1d73d781cdfa9bd8556",
+    "fields/a30/progress.json": "72cf9726ede2d2d422b828a3e4bd93fd6130c15c8ef29ed8c720b99e0e616c45",
+    "fields/a30/states/1f22e2d9c98e6f03cb5013220adac86887250dd34df88853c4d41841e108a18f.npz": "9847c7407d1926996bd4cb51935d01c10359d5118da23ffb6c2d705ae722fe9b",
+    "fields/a30/states/1f22e2d9c98e6f03cb5013220adac86887250dd34df88853c4d41841e108a18f-witness.npz": "f63c468451193b71bc2d92595404e43409e4eaaaf32e35a388c937fd0b3b5680",
+    "fields/a30/corrector_resume_cache.json": "b9c41894cf732fb1a19455f69cdd1b06913913642706109046095d0931577407",
+    "fields/a30/corrector_resume_cache.npz": "12b7ac905b9ed6e068389842999bbd8dca0c13cd6c7614162c6e8405231bd0ec",
+    "fields/a30/source/3060ec0dd41db9e216f6cb54c4fd4e6e839be83f26c6dca770e3add04125e6e0/physical.npz": "7e5875d2205b3cbfd6f63bdfe698230a0fea6c0e4bc83de4756bb92265e727f5",
+    "fields/a45/progress.json": "7c11a552bb868ea52894d266b9b47045c441195c3c94d42939563b4e74e63b22",
+    "fields/a45/states/517e93915e5705c7498acb94fcdb3f5b6c6c5aff17dcf5e2e2e310d63a9a0e34.npz": "e589354e3695f004f65a1dbfc6901a5ddd0e6d06d51d9b1582433656fb989f7b",
+    "fields/a45/states/517e93915e5705c7498acb94fcdb3f5b6c6c5aff17dcf5e2e2e310d63a9a0e34-witness.npz": "83036aa3769af2012a9f93811e96eca5f949933b47d9d5113ef77d606eb14fb5",
+    "fields/a45/corrector_resume_cache.json": "5132c8cf4e9183c9695e6074458bc147b844bebc0d3f719e951489b1578fc1fd",
+    "fields/a45/corrector_resume_cache.npz": "fc177f9f51388be39c2ca87d9ace58c99feabea62d6480c8f460ed4ba14ac767",
+    "fields/a45/source/efa3001d8fbffbc45325d263553e54b131e6b143ff8385f1059e283726a76027/physical.npz": "8514b3a796a596eea5fbbfdf3026ecbe5e0d1a3e4a29b537516b69987b681d25",
+    "fields/a60/progress.json": "4f5b06954260522ddcb4d6dc237b6c496dc0d29151ade2df4b97b8cccd00eb33",
+    "fields/a60/states/9bc70ca6b83a29630cbcc773630129a7813048ecddb6a3874b2c2aa07185acf7.npz": "62c6239fad08ba8f43447433a8921f6a742389e3eeecfc3b51b6464f699e3311",
+    "fields/a60/states/9bc70ca6b83a29630cbcc773630129a7813048ecddb6a3874b2c2aa07185acf7-witness.npz": "5666196b5a97e60ddedbeda565f2b09fd89e7d352ffe63edbca51dd0a851f5d0",
+    "fields/a60/corrector_resume_cache.json": "a5a7798d6ce00d3a4e7960d4dafc8f6570b866237944370eee6760e71bcb42cf",
+    "fields/a60/corrector_resume_cache.npz": "657d1c341cc06e3bb410902e5bca6207682be2ec7bcc6c7ad4126076051b2463",
+    "fields/a60/source/b0d54bf2130217fc085389423959eea703869ac6a682f30fd81efc97796ce004/physical.npz": "d01918d06bbc243f85de4d2016c493d7b51376f220010aa7181a3ce38e216435",
+    "fields/a90/progress.json": "b1673bfbe8bce419695d36467cb2933763b7f9fafd54728713ab90ef262af879",
+    "fields/a90/states/7d12efed72a6b31a04e67c529d635ecec9e79367c31508d614d2a3e746108405.npz": "41555671f1c1551d7cd70e135b24c32bf9076bf83ac65bf64a5c4a21d5b82552",
+    "fields/a90/states/7d12efed72a6b31a04e67c529d635ecec9e79367c31508d614d2a3e746108405-witness.npz": "d69cc5ee186ce92e609baeca9d09b0e78f6ccd2a37c876fc473913a92a3e0b95",
+    "fields/a90/corrector_resume_cache.json": "df86f278a942e123d6714b13980b41d6769794ce5ed9dfc0f4e6829e7086ddba",
+    "fields/a90/corrector_resume_cache.npz": "754aff8783554ea32bcd7a44a4e83b36401b4768523a7e31f9f1ce6f715ebf1b",
+    "fields/a90/source/8ecc70bfd24d752237afd5550e24cfb13486b1a2f426a54fc0d3950e5d5327c7/physical.npz": "e47f19769f3b6b03b32c4c6b03a72587e1f5965e93d29446862856d08c0d49e1"
+  },
+  "first_parent_stored_BFGS": true,
+  "first_parent_final_G5": false,
+  "operators": {
+    "scripts/amplitude_actual_half_fields_mapped_material_resume_4f20805d.py": "705fe0e653a306af886e2d01c8346c82514c4694c48f936b5a6d24e1dd59b184",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_actual_i12_measured_material_corrections_4f20805d.py": "7857fbfc9cb0c295de48e9c9720b180bca31975b3ec3eb585c8c0f0514326f3b",
+    "scripts/amplitude_H150_actual_half_material_corrections_4f20805d.py": "04ed0085ed95e762fb8203984b9b5543ae037ff25e04496e920253ac46f02e45",
+    "scripts/amplitude_H150_actual_half_material_source_axes_4f20805d.py": "b0b00396b18f0fb202e44a240fbf6dcbb813a19aa1c6cd9dae0bf88f039bc5a9",
+    "scripts/amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "scripts/amplitude_source_trial_energy_read_4f20805d.py": "8c94aa0a2898b968d71dc9d976dc19b49fbd2de97b4f69c9c138b3e7b6f99cb3",
+    "scripts/amplitude_half_fields_mapped_source_trial_resume_4f20805d.py": "c59018a2e2498bf2336d402d8476f2d1509f2a7251b272298245fafaf8c8eab0",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "scripts/amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "scripts/amplitude_half_fields_measured_force_inverse_search_4f20805d.py": "10e00d6c687d64dc1410ad70af34b60ee3418b314dae5a2210d900e6efc7cbba",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995"
+  },
+  "previous_mapped_entry": "amplitude_half_fields_mapped_source_trial_resume_4f20805d.py",
+  "previous_execution_plan": "parameters/H150_h020_five_half_fields_mapped_source_trial_energy_4f20805d.json",
+  "previous_execution_plan_sha256": "f62450dd36a4f9a9668598efc889450b6aad98d759d864744e20144f50155479",
+  "physical_entry": "scripts/amplitude_H150_actual_half_material_source_axes_4f20805d.py",
+  "measured_fields": [
+    {
+      "degree": 0,
+      "field": {
+        "member": "fields/a0/states/a6f9671f6a8c3d26c49417dc0a42be4be54c697cb759cb1457dfa105c873a749.npz",
+        "x_sha256": "a6f9671f6a8c3d26c49417dc0a42be4be54c697cb759cb1457dfa105c873a749",
+        "npz_sha256": "bca176907a42db898ab198f4dd7209f65a0bb622764cc8c75a7ba10dc5e571c6",
+        "iteration": 69
+      },
+      "witness": {
+        "file": "fields/a0/states/a6f9671f6a8c3d26c49417dc0a42be4be54c697cb759cb1457dfa105c873a749-witness.npz",
+        "sha256": "c84f6aa6903b0e070973f2a41fed8d4cc9d14399c3646f8850e78457a00206fe",
+        "x_sha256": "a6f9671f6a8c3d26c49417dc0a42be4be54c697cb759cb1457dfa105c873a749"
+      },
+      "numeric_payloads": {
+        "energy_N_mm.npy": "878b16e37d06ed307ea2c78404f55d4dd268f3b17d0e6621d148d05731abd2e6",
+        "gradient.npy": "bedfc26ba066caf4ac5015c0c275d994f6f35e3f283349327b3b4e726962015d",
+        "inverse.npy": "b957038c5112cfde7686b03c2c2cd719fa2c73dec83c8e2712c04bc5a7c99dac"
+      },
+      "G3_projected_inf": 0.0018500105573301976,
+      "G3_projected_l2": 0.0043249269357912,
+      "G3_C_mm": 4.48871110297445,
+      "last_accepted_step": 0.00048828125
+    },
+    {
+      "degree": 30,
+      "field": {
+        "member": "fields/a30/states/1f22e2d9c98e6f03cb5013220adac86887250dd34df88853c4d41841e108a18f.npz",
+        "x_sha256": "1f22e2d9c98e6f03cb5013220adac86887250dd34df88853c4d41841e108a18f",
+        "npz_sha256": "9847c7407d1926996bd4cb51935d01c10359d5118da23ffb6c2d705ae722fe9b",
+        "iteration": 70
+      },
+      "witness": {
+        "file": "fields/a30/states/1f22e2d9c98e6f03cb5013220adac86887250dd34df88853c4d41841e108a18f-witness.npz",
+        "sha256": "f63c468451193b71bc2d92595404e43409e4eaaaf32e35a388c937fd0b3b5680",
+        "x_sha256": "1f22e2d9c98e6f03cb5013220adac86887250dd34df88853c4d41841e108a18f"
+      },
+      "numeric_payloads": {
+        "energy_N_mm.npy": "06cd0b6e577b154b298eff4a8da27e6fee5f9b782ee6e9f7d47190770c7ab8ca",
+        "gradient.npy": "0516b474872b2c496c44cbe48a4a60d71d9277e95b722ae93ce2a0836cf50a1e",
+        "inverse.npy": "d1337dd47390e8a69e6ff73a725380f3243f02ac69c708646729bcdf68c0c4e2"
+      },
+      "G3_projected_inf": 0.0007764939822198375,
+      "G3_projected_l2": 0.0024547864726571873,
+      "G3_C_mm": 4.488711102974495,
+      "last_accepted_step": 0.000244140625
+    },
+    {
+      "degree": 45,
+      "field": {
+        "member": "fields/a45/states/517e93915e5705c7498acb94fcdb3f5b6c6c5aff17dcf5e2e2e310d63a9a0e34.npz",
+        "x_sha256": "517e93915e5705c7498acb94fcdb3f5b6c6c5aff17dcf5e2e2e310d63a9a0e34",
+        "npz_sha256": "e589354e3695f004f65a1dbfc6901a5ddd0e6d06d51d9b1582433656fb989f7b",
+        "iteration": 70
+      },
+      "witness": {
+        "file": "fields/a45/states/517e93915e5705c7498acb94fcdb3f5b6c6c5aff17dcf5e2e2e310d63a9a0e34-witness.npz",
+        "sha256": "83036aa3769af2012a9f93811e96eca5f949933b47d9d5113ef77d606eb14fb5",
+        "x_sha256": "517e93915e5705c7498acb94fcdb3f5b6c6c5aff17dcf5e2e2e310d63a9a0e34"
+      },
+      "numeric_payloads": {
+        "energy_N_mm.npy": "aa5d59e77f8d342d83739077acf3efa1c26084ef3e588535a63b00a77afcbdf4",
+        "gradient.npy": "cb74478d1c212e2893f59f2ead57a5c357d51c17ba0c1e76fb8cffed7e7ea77b",
+        "inverse.npy": "492ef07dbffe3c80696dbf9aa8b4fa84d21f39bff888adfc905e2b451dceb611"
+      },
+      "G3_projected_inf": 0.0014656352116144728,
+      "G3_projected_l2": 0.004564907364230704,
+      "G3_C_mm": 4.488711102974426,
+      "last_accepted_step": 0.0009765625
+    },
+    {
+      "degree": 60,
+      "field": {
+        "member": "fields/a60/states/9bc70ca6b83a29630cbcc773630129a7813048ecddb6a3874b2c2aa07185acf7.npz",
+        "x_sha256": "9bc70ca6b83a29630cbcc773630129a7813048ecddb6a3874b2c2aa07185acf7",
+        "npz_sha256": "62c6239fad08ba8f43447433a8921f6a742389e3eeecfc3b51b6464f699e3311",
+        "iteration": 70
+      },
+      "witness": {
+        "file": "fields/a60/states/9bc70ca6b83a29630cbcc773630129a7813048ecddb6a3874b2c2aa07185acf7-witness.npz",
+        "sha256": "5666196b5a97e60ddedbeda565f2b09fd89e7d352ffe63edbca51dd0a851f5d0",
+        "x_sha256": "9bc70ca6b83a29630cbcc773630129a7813048ecddb6a3874b2c2aa07185acf7"
+      },
+      "numeric_payloads": {
+        "energy_N_mm.npy": "a56f7df348116e956540c3214fb40dbc0d74c061aa15bbedb0cf0155e1af0e4d",
+        "gradient.npy": "b707fbc76253df761c946fa96e5351d3d85f2fcbcbdcdd6350abf5657dd65997",
+        "inverse.npy": "b398c35d895e45a6a36b787c77652a9fe46ba7fee588225e8285b20cb1d00fd1"
+      },
+      "G3_projected_inf": 0.0008596078307607347,
+      "G3_projected_l2": 0.0025040945339822435,
+      "G3_C_mm": 4.488711102974463,
+      "last_accepted_step": 0.000244140625
+    },
+    {
+      "degree": 90,
+      "field": {
+        "member": "fields/a90/states/7d12efed72a6b31a04e67c529d635ecec9e79367c31508d614d2a3e746108405.npz",
+        "x_sha256": "7d12efed72a6b31a04e67c529d635ecec9e79367c31508d614d2a3e746108405",
+        "npz_sha256": "41555671f1c1551d7cd70e135b24c32bf9076bf83ac65bf64a5c4a21d5b82552",
+        "iteration": 70
+      },
+      "witness": {
+        "file": "fields/a90/states/7d12efed72a6b31a04e67c529d635ecec9e79367c31508d614d2a3e746108405-witness.npz",
+        "sha256": "d69cc5ee186ce92e609baeca9d09b0e78f6ccd2a37c876fc473913a92a3e0b95",
+        "x_sha256": "7d12efed72a6b31a04e67c529d635ecec9e79367c31508d614d2a3e746108405"
+      },
+      "numeric_payloads": {
+        "energy_N_mm.npy": "9646db85a001b8fb760dde19ac9d36b2f4ffb9ca3e2b98e7dd56f03e5cc101d4",
+        "gradient.npy": "fd8fa05bd8f1db3205ef70617eaee9bccbfbd6ac70e5aa6ec1abff7df4777ea8",
+        "inverse.npy": "808e9ab128405e8288cee8adbd7c5fc5775d93124a847983ad087a79f0251c25"
+      },
+      "G3_projected_inf": 0.0008936508198324728,
+      "G3_projected_l2": 0.0024228124382736404,
+      "G3_C_mm": 4.4887111029745554,
+      "last_accepted_step": 0.00048828125
+    }
+  ],
+  "iteration_budget_source": {
+    "job_id": 145511751404,
+    "archive_bytes": 562930076
+  }
+}
