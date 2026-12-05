@@ -1,0 +1,63 @@
+{
+  "run_id": 47519050884,
+  "job_id": 145671083268,
+  "case": "H020-and-D060-read-own-completed-low30-source-tangents-and-spectra",
+  "source_commit": "9dfe329dc7a713071ec1ed713ea8ab3ea035b4ad",
+  "publication_commit": "0e74a09da0f1728d560f91813663c25075d02e18",
+  "archive": {
+    "id": 15932359768,
+    "bytes": 23226,
+    "sha256": "d8de5f0eb5de33bb0bfa0ef1448f67a3c8781ca2d97814499015018ab6a9a09c"
+  },
+  "root": "results/runs/47519050884/extension-1-H020-and-D060-read-own-completed-low30-source-tangents-and-spectra",
+  "manifest": {
+    "bytes": 2833,
+    "sha256": "09626c638f0a33e1f17f748644e2666e99d46736802a9d7281ab17cf96088851"
+  },
+  "registration": [
+    "parameters/read_H020_D060_actual_low30_source_spectra_4f20805d.json",
+    "7ec0b0130aa1a4584838cd3c176291bbcee945c8bab301d05c4dbf329a54c369"
+  ],
+  "entry": [
+    "scripts/receive_H020_D060_actual_low30_source_spectra_4f20805d.py",
+    "87649622b6d8e4438026de04246be6246dd102ac3daa4fec6a4097b50a35caaf"
+  ],
+  "sources": {
+    "D060/low30_fixed_phase_inertia.json": {
+      "bytes": 5943,
+      "sha256": "723b49bd0173e6c4ce6f6ffb2011035bc22bc7c23535dacc98d16300616fd2df"
+    },
+    "D060/source_tangents/G3/tangent.json": {
+      "bytes": 7248,
+      "sha256": "1de587f6388507a8ec6f9a341cea2df97098993acc4250c15b6df279e609e326"
+    },
+    "D060/source_tangents/G5/tangent.json": {
+      "bytes": 7289,
+      "sha256": "a8daadc41fbaa21ad05d84e24975b50b306adf7ccb1d8c252451eaccb3e7e8fc"
+    },
+    "D060/tangent_identity.json": {
+      "bytes": 3743,
+      "sha256": "b749958d17651bd72311eb1cbb164f9533b91d8cc1849fae17bc37e7aea9340b"
+    },
+    "H020/low30_fixed_phase_inertia.json": {
+      "bytes": 5528,
+      "sha256": "44cd21027daf0c7003639880a4c8c43092a107446b7b0118e67851dec0855dca"
+    },
+    "H020/source_tangents/G3/tangent.json": {
+      "bytes": 7250,
+      "sha256": "614e83e3e5f96e81926b18301f6c0442a97093dd53c19f984f8b3261e7046df9"
+    },
+    "H020/source_tangents/G5/tangent.json": {
+      "bytes": 7297,
+      "sha256": "f930fd062e149dea4a861df187426f3068f27e969fe6e091eedb41519ed07eb6"
+    },
+    "H020/tangent_identity.json": {
+      "bytes": 3743,
+      "sha256": "302352dae265cc6ae8378d560b1911c936d0c4033c89b3f8ae806c25961b28b4"
+    },
+    "actual_low30_spectra_readback.json": {
+      "bytes": 7997,
+      "sha256": "6f849f0dfed8a57eb50f5d60b7d88ed59cc147caefd6f00b4c8ad5d1245bab82"
+    }
+  }
+}
