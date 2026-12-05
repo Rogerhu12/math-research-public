@@ -1,0 +1,99 @@
+name: Locate the angular two-jet error of the widened shoulder and integrate its complete spatial frame
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-resolve-the-widened-shoulder-two-jet-at-all-archived-radial-stations-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-close-the-two-widened-shoulders-through-their-periodic-cartesian-frame-and-resolve-the-angular-two-jet.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  entire:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261205-close-the-two-widened-shoulders-through-their-periodic-cartesian-frame-and-resolve-the-angular-two-jet.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_develop_two_genuinely_widened_negative_shoulders_and_join_them_to_the_same_polar_caps_by_one_complete_spatial_field.py
+            /topics/visible-flex-new-mechanism/scripts/r939_reconstruct_the_widened_shoulder_position_from_its_periodic_spatial_frame_and_locate_the_complete_two_jet_error.py
+            /topics/visible-flex-new-mechanism/scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_a_registered_negative_shoulder_and_positive_spindle_as_one_closed_trial_position.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_both_complete_native_resolutions_of_the_larger_relief_waist_and_save_all_registered_shoulder_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/computations/20261205-close-the-two-widened-shoulders-through-their-periodic-cartesian-frame-and-resolve-the-angular-two-jet.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the exact array and interpolation dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Verify the three-phase archive and restore its two complete native Cauchy inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/registered"
+          for delay in 1 3 8 16; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15916133969/zip" > "$RUNNER_TEMP/widened.zip"; then break; fi
+            sleep "$delay"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);out=tmp/'registered';p=tmp/'widened.zip'
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text());m=cfg['widened_archive']
+          with p.open('rb') as f:assert p.stat().st_size==m['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==m['sha256']
+          with zipfile.ZipFile(p) as z:
+              look={Path(a).name:a for a in z.namelist()};raw=z.read(look['summary.json']);(out/'source-summary.json').write_bytes(raw)
+              for phase in json.loads(raw)['phase']:
+                  if phase['beta']<=0:continue
+                  for level in phase['levels']:
+                      for v in [level['restart'],*level['stations']]:
+                          data=z.read(look[v['name']]);assert len(data)==v['bytes'] and hashlib.sha256(data).hexdigest()==v['sha256']
+                          (out/v['name']).write_bytes(data)
+          PY
+      - name: Recover both complete Cartesian primitives and locate every native angular two-jet discrepancy
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=project/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='b218b39ee11a456cba8a93eb21e02f556334b99d'
+          for path,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              data=(project/path).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
+              compile(data,path,'exec')
+          s=project/c['source_script'];out=Path('result');out.mkdir()
+          sys.path.insert(0,str(s.parent));sys.argv=[str(s),str(cfg),str(Path(os.environ['RUNNER_TEMP'])/'registered'),str(out)]
+          start=time.perf_counter_ns();rec=dict(source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],run=os.environ['GITHUB_RUN_ID'])
+          try:
+              runpy.run_path(str(s),run_name='__main__');rec['status']='completed'
+          except BaseException as error:
+              rec.update(status='partial',error=repr(error));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-start
+              p=out/'summary.json'
+              if p.exists():rec['summary_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n');print('WIDENED_FRAME_RESOLUTION receipt',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: widened-shoulder-two-jets-from-the-complete-spatial-frame-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 7
+          if-no-files-found: warn
