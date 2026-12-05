@@ -1,0 +1,5 @@
+# The first edge required the value-only coframe interface
+
+Public [run 47538272138, job 145730516907](https://github.com/Rogerhu12/math-research-public/actions/runs/47538272138/job/145730516907) recovered the 47537500370 position and rotation archives and compiled its sources. The first graph assembly called the Hermite edge routine with derivatives disabled. The subroutine still reads its derivative-basis handle before entering its conditional derivative branch. The value-only adapter lacked that key. The run stopped before solving any anchored potential or assembling the physical model.
+
+Its 862-byte artifact 15940676291 has SHA-256 `cfe90f530ea1d739aaad2b8e53df602c79a21ce2116ad1eb938fcb49c8669c62`. The 804-byte partial summary has SHA-256 `2a1c01f0943a3004d2f8ef391f761ff8f51c496d9d2c97ce4daeb7e5592bbe25`. The value-only wrapper now supplies the empty basis tuple. [The succeeding independent run](2026-12-05-47538533565-sixty-anchored-circulations-detect-position-incompatibility-and-a-single-physical-step-reduces-the-edge-error-on-five-spindle-layouts.md) recovered the retained five surfaces and twenty differential fields before their first graph solve.
