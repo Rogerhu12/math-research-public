@@ -1,0 +1,14 @@
+{
+  "actual_failure": {
+    "path": "results/runs/47574088671/extension-1-a60-existing-Cartesian-chord-responses-with-actual-source-failure-context/output/failure.json",
+    "ref": "b01fd6458d99fe9c66ef8ab620c741e0eb077ac0",
+    "bytes": 2592,
+    "sha256": "a21bd494ffcaf5425a912ba49555573f9501dabda5a98afb82193062a054586f",
+    "state": "35d440addd6f285b17739b2cd55de922f65dd3afc412fd152328a513ffd1418e"
+  },
+  "operators": {
+    "scripts/a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py": "ab1e5493320b098e307dcb00841bae546b9a3880873b2528ce854e9964434e77",
+    "scripts/a60_released_chord_response_with_original_failure_context_4f20805d.py": "5a2decf7d9cafca5e6d7cfd4502c28aeb3a8ab642dfc4a1db7cd8ec099835bee",
+    "scripts/a60_released_chord_existing_cartesian_rows_and_eight_control_rank_4f20805d.py": "6d8ee692a34fce17a25fdcef3079fe483c88b613f7e5d1fbc1731271c9b96548"
+  }
+}

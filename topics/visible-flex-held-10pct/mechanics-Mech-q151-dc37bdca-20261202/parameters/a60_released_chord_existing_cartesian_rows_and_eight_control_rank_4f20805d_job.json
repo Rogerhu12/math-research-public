@@ -1,0 +1,18 @@
+{
+  "name": "a60-released-chord-two-true-sources-with-eight-constraint-rank",
+  "script": "a60_released_chord_existing_cartesian_rows_and_eight_control_rank_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.json",
+    "--sha256",
+    "eb43745f2f53b9412c473671d808ff5676213fcfe8232bdba7892a1766be5645",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--rank-registration",
+    "parameters/a60_released_chord_existing_cartesian_rows_and_eight_control_rank_4f20805d.json",
+    "--rank-sha256",
+    "e6084a1c76601f266db710b47d037dcd4721438e51e4026dfbaf298fc1cc9c93"
+  ]
+}
