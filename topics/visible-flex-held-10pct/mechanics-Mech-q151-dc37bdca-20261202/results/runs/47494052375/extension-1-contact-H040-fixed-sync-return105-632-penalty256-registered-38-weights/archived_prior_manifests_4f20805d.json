@@ -1,0 +1,17 @@
+{
+  "source_commit": "e55d1eb44c18fa7dcf0208e27c3c1e614fbb8eb3",
+  "retained_current_manifest": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/run.json",
+  "selected_count": 5,
+  "removed_original_bytes": 46130,
+  "tracked_directory_before_bytes": 200850195,
+  "registry_sha256": "aedcb5957744cbf0d09e1c0a2634640c514984479e5ec98d863cb4dd99106806",
+  "prior_phase_summaries": {
+    "removed_count": 14,
+    "original_bytes": 3904034,
+    "registry": "results/source_receipts/archived_prior_phase_summaries_4f20805d.json",
+    "registry_bytes": 10107,
+    "registry_sha256": "43f1c2df7cab79575b51d78e0b175702e71a4959b84df80c6bd03eabec40ac19",
+    "original_source": "e55d1eb44c18fa7dcf0208e27c3c1e614fbb8eb3",
+    "all_curve_bytes_retained": true
+  }
+}
