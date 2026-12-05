@@ -573,3 +573,6 @@ I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordina
 ### R76 有限原像的准确界限
 
 变量方向池的全部素数预算及整kernel rounding已付，结果是每个H的真实affine解，非单个scalar gcd。但列仍带Nα^{CH}且解可随H改变；没有自动的逆极限紧性，也没有自动统一complex disk。全局独立下界及原usual非零性仍未证明。
+
+
+R66超奇异补篇给几何AS–Witt满像，但目标读数是原CM star的固定整数角权留数。两者量词不同；还没有这些G_q的必要span或非零配对。结果只断言eligible determinant orbit，不把别的old分量自动纳入。

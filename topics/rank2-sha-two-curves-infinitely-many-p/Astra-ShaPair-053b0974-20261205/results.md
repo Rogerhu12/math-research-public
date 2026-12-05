@@ -381,3 +381,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R76：同一原 finite jet 的 polylog 方向池与小 global 原像
 
 [完整证明](results/R76-a-polylogarithmic-pool-and-small-global-preimages-of-the-original-jet.md)。固定 ray Gaussian 生成元范数至 $(3\log(2H+10))^{200}$；小范数乘积的模 $p^2$ 分离给每个大p的真实wild primitive，完整二维Gaussian方格上的character正交给tame失败素数每dyadic仅 $O(Q^{1/10})$。在同一R75 native格，ordinary/inert及这些稀疏失败处的真实半径成本总和仍 $O_S(H)$。固定坏位一并纳入后有同一整数 $a_H\le\exp(O_S(H))$，以及实际整原像，其全部arch系数 $\le\exp(O_S(H\log\log(3H)))$；证明用真实可交换列的整Koszul核舍入。四阶旋转只对原目标子格使用，不声称所有角色皆被覆盖。逐H有限解尚未兼容，亦未供原类非零。
+
+
+### R66 补篇：两原 old 函数的超奇异主部与全 pⁿ Witt 留数
+
+[完整证明](results/R66-supplement-supersingular-principal-parts-and-full-witt-residues.md)。在实际disc622、R66 eligible determinant orbit上，两原BP函数的极点恰为旧微分非零的超奇异点，均为简单极点；同一λ_s把两行主部写作λ_s Ω_d(s)^p。实际T₅的−2/+2与共同old校正证明两AS类独立。完整q+1星的整数角权构造div G_q=D_q−pⁿD′，同一canonical Witt向量给原首导的无除法全pⁿ留数公式；两AS–Witt类几何像满。仍须证明这些特定CM星的G_q对原类有非零配对，几何满像不代此步骤。Buzzard修订作者稿及Rülling勘误Th2核原文；母R1082/R135等先例已归先。

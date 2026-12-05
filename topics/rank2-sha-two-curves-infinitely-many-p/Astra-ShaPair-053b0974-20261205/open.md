@@ -192,3 +192,8 @@ signed 中心值到原 GH 首壳的连接已付，三次真 norm-one difference 
 ### R76 后继续
 
 polylog池给同一真实有限H整原像，分母指数、arch为exp(O(HloglogH))，两者属于同一解。现在需要使列本身与H无关并逐阶保持同一解，或直接对这个真实有限presentation给独立下界。跨H兼容不能从每H存在推得；即使兼容，仍须核任何全局代数化或零估定理的具体前件，不能仅凭subfactorial系数高度推主目标。
+
+
+### R66 留数接口之后
+
+两原old函数的共同supersingular principal part与全pⁿ Witt residue现已核清。待证的是在R66真实Frobenius/old标记的q星中，某G_q的logarithmic jets不被两原Witt类同时消去；任意函数域点或任意AS覆盖的Chebotarev不能替代这族CM除子。保G_q仅在几何域存在的scope，未额外假定下降。

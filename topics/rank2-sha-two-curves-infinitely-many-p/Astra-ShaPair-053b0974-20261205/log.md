@@ -121,3 +121,8 @@ root/global全文核10.2KB稿，逐核同field normalization、坏split列系数
 ### R76 polylog池与同一有限解（2026-12-05 16:01 UTC）
 
 root全文核immutable e999f239bf2e8c4e5e91fef40aef9c8c825e242d，global已独审。模p²小范数乘积/Witt wild阶、CRT character Gram矩阵与smooth集合计数、每个地方真实source成员关系、S0指数成本、实际整核rounding均逐项核对。修正p>H+4处只能就原μ4不变target称unit source ideal，不扩大为整个jet格；结果仅有限H。R75已CAS发布9e0fc041f729e7b84bc99f6e1c29b6fce403954d。15:59 native再试502，私pull14:54到小时但未能执行；保留补同步任务，API读不冒称pull。
+
+
+### R66 全Witt留数补篇（2026-12-05 16:05 UTC）
+
+root/global全文审0b53f4b6ae2770dde01602c7fcb1279a55f1aa6a；root亲读Buzzard Th4.7(iv,v)及Prop5.1证明、Rülling勘误Th2与Rülling–Saito原文。限定eligible old determinant orbit，保同一λ_s、完整pⁿ整数角权及canonical Frobenius两种用途区别。补母R1082/R135和旧depleted-trace先例，未重复登记其原对象。R76已52c676931915157c9ca19fde663a507c482624cf，#85合报R75–76评论7440945346；16:04 native再次502，继续保待同步。
