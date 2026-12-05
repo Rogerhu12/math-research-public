@@ -6597,6 +6597,14 @@
       "producer_script": "contact_H080_return310_actual2048_retained_terminal_material_tangent_4f20805d.py"
     },
     {
+      "path": "results/runs/47529887235/extension-1-contact-H080-soft-sync-real-i12-from-measured-191-to-first-return/run.json",
+      "bytes": 52663,
+      "sha256": "1bceebff3f3b0a139a4072f0b7e0b42669cccad9d16c5cfb9e4a2260dd775303",
+      "git_blob": "85fe959fa6011a224e8b8f6d7b987197ddd7eba2",
+      "source_commit": "24ce27a3e63402c5dd5034668cbedba4b89e8ee5",
+      "producer_script": "contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py"
+    },
+    {
       "path": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/run.json",
       "bytes": 9157,
       "sha256": "01bfbff66de94a4bd755bb882fb258ae8ff247563e81167e94c842742ac1d767",

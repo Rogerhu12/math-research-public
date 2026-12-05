@@ -1,0 +1,8 @@
+{
+  "source_commit": "24ce27a3e63402c5dd5034668cbedba4b89e8ee5",
+  "retained_current_manifest": "results/runs/47556082584/extension-1-H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 52663,
+  "tracked_directory_before_bytes": 198799705,
+  "registry_sha256": "95d4e8431617cbacd5ef9498806f9fa07ef3bcfb121280ea433786053f413c0e"
+}
