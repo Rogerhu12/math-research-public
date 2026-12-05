@@ -62,3 +62,30 @@ $$
  \int \eta\big(\sqrt{\det I}\,\Delta_I X-\lambda P\,\Pi_{2B}(\Delta_I X)\big)\,dq\,du.
 $$
 The sign follows by integration by parts in the new Poisson equation. The actual mean curvature vector is $N(I^{11}N\cdot X_{qq}+2I^{12}N\cdot X_{qu}+I^{22}N\cdot X_{uu})$ and is unchanged if $N$ is reversed. This extra load can act even where $I=cg$ makes both conductivities identical. The spatial kernel reuses the same three Galerkin stiffness matrices and splits this second correction into nine further Cartesian frequency bands. The first nine alone apply the conductivity correction, and the sum of all eighteen applies the computed correction toward $Y_g$. Both physical contributions and their sum are evaluated in the original material coordinates.
+
+## A full metric test from tangential acceleration and one real scalar
+
+In the actual target conformal coordinates, put $V=X_t-iX_u$, using the complex **bilinear** extension of the Euclidean dot product. Define $F=V\cdot V$, $D=V\cdot\Delta_0 X$, and $E=|X_t|^2+|X_u|^2$. The equality on the two prescribed rims includes the two tangent vectors, so that $F=0$ at the two ends whenever the reference is attained on both hard collars. Then
+$$
+ \partial_{\bar z}F=D,\qquad
+ \Delta_0F=2(\partial_t-i\partial_u)D,\qquad
+ \|F\|_\infty\le 2C_T\|D\|_\infty,
+ \quad C_T=\frac{2T+2\pi}{\pi}\left(\frac1{\sqrt\pi}+\frac{e^{-1}}{1-e^{-3}}\right).
+\tag{4}
+$$
+Indeed $\partial_{\bar z}=(\partial_t+i\partial_u)/2$ and $\partial_{\bar z}V=\Delta_0X/2$. Apply the same Dirichlet heat estimate used in (1) to the complex flux columns $2D,-2iD$. Multiplication by $i$ is an orthogonal map on the two real components. A measured boundary error $\sup_{\partial D}|F|\le d$ adds only $d$ to the right side of the last inequality in (4), by subtracting the harmonic extension of the two boundary traces.
+
+The relative metric eigenvalues are exactly $(E\pm |F|)/(2P^2)$. In particular
+$$
+ \|I-g\|_{g,\infty}
+ \le \left\|\frac{E}{2P^2}-1\right\|_\infty+
+       \frac{d+2C_T\|D\|_\infty}{2(\inf P)^2}.
+\tag{5}
+$$
+Thus two second-order tangential equations $X_t\cdot\Delta_0 X=X_u\cdot\Delta_0X=0$ together with the pointwise scalar $E=2P^2$ suffice for exact isometry on the whole registered annulus. The equations also apply at a minimal or planar point. If the area is measured instead, write $J=|X_t\times X_u|$; the identity $E^2=4J^2+|F|^2$ recovers the same eigenvalues from $J$ and $F$. For a family with a single assigned $P,T$ the same bounds apply uniformly in the family parameter. On hard collars one can check $d$ independently. To use (5) as a precision certificate on a numerical world one must bound the supremum on each continuous cell.
+
+A source diagnostic for the scalar equation uses the real Euclidean coordinate $|X|^2/2$. For any chosen vector field $H$, including a prescribed bounded mean-curvature-vector source, its difference from $X\cdot(\Delta_0X-P^2H)$ is
+$$
+ \Delta_0(|X|^2/2)-P^2(2+X\cdot H)-X\cdot(\Delta_0X-P^2H)=E-2P^2.
+$$
+All expressions on the physical side use derivatives only through order two. In the original material coordinate $q$, write $a=P/\lambda$. The true columns are $X_t=aX_q$ and $\Delta_0 X=a^2X_{qq}+a a_q X_q+X_{uu}$. The test therefore uses the already restored two material jets without constructing new intrinsic coordinates or a new metric.
