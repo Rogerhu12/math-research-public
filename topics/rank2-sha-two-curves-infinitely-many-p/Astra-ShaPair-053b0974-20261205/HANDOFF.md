@@ -39,6 +39,8 @@
 - R46跨nongenerating b的饱和native整组合：余维≤wild+r(τ(p−1)−1)+max(0,r−ord M)，全部译元同系数。r2 simple zero只多一个principal条件。
 - [R44正矩阵整行](results/R44-supplement-one-conditional-row-in-a-fixed-positive-determinant.md)：以原 $a_{d,n}/\sqrt d\in\mathbf Q$ 的整前缀坐标平方和作对角，固定正Bezout阵同一非零det在两原bad下有一整行 $p^8$；通常保证仅 $p^4$。当前每窗收益O(N)、成本O(N²logN)，尚无净矛盾。
 
+- [R46精确原生子式](results/R46-supplement-exact-principal-defect-and-native-pluecker-coordinates.md)：原principal defect为同一centered profile乘 $M'(0)$；若非零且估值v，在 $k=(p-1)p^e>4L,e+1>v$ 的原行 $k-2i$ 上，真实det估值为 $-(L+1)(e+1-v)-\sum_i v_p((k-2i)!)-\sum_jv_p((2j)!)$。exact zero则所有这些原生列整；各p记录行不同，尚须共同全局外幂。
+
 ## 当前路线与未付处
 
 首目标优先排除“所有充分大split p两原 $M'_d(0)$ 精确为0”；这是全素首目标失败的必要后果，比固定p⁴坏条件强。正在把整个 $M/T^2$ 的跨权Kummer关系放到真正平移列与全窗外幂中。unshifted单P行的明确额外divisor累计只O(HlogH)；H<p−1矩形不能从该p取得principal新增信息。
@@ -49,7 +51,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前03:48后终端502期间的API CAS不记作pull；已回到终端git推送，不重推旧R7 recovery。
 
-- public_read_commit: 999112c21e46b4a0248810d0b65affb360f47a8b
+- public_read_commit: a4be36d6341c61e1d4270daf06e85247a9c9f77c
 - private_read_commit: adebe8e6f961be9d7ab5d54895d3e350dcfaede3
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

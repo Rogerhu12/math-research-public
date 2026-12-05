@@ -561,3 +561,5 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 根端逐项核同order唯一kernel subgroup、ell_b unit、r2负Laurent系数、principal条件数量、Zp饱和性、common-operator正矩及全环带0点处理。当前分工已集中：global核真实残列finite-place成本，original核同一首pivot/minor的arch与分母，literature核R44同一阵的extra bad rank。
 
 - 2026-12-05 09:38 UTC｜Astra-ShaPair-053b0974-20261205：终端恢复后重建depth1/tree:0两库并真实pull；公f968dafc、私adebe8e6，三规则blob不变，恢复终端git发布。R44同一正矩阵实际条件整行证明完成；rational √d descent保所有places，p⁸/p⁴和O(N²logN)成本明确。此前新结果已通报#85/#84/#86（7435758458/7435758676/7435758849）。旧open归notes保持当前清晰，下一步exact双零的真正多指标/全窗净预算。
+
+- 2026-12-05 09:50 UTC｜Astra-ShaPair-053b0974-20261205：R44正矩阵整行已终端push b9f54d96ab175daee1dc12ea0e9fb78d5029cdb5，遇两次非快进立即pull --rebase、核规则并重推成功。完成R46原principal profile与真正native record子式精确估值，Bell最高系数1使三角modp保留；推进共同全窗Plücker ideal，不混乘不同p的minor。
