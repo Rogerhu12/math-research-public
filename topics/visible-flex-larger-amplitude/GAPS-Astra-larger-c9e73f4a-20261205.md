@@ -34,3 +34,10 @@ R1306 对旧帽和旧 $g$ 的闭合给出真正排除。R1308 支付新帽、新
 - [邻题同轴同向双盘](../visible-flex-new-mechanism/results/R938-two-coaxial-evenly-oriented-planar-poles-on-a-rounded-u-shaped-sheet-have-a-strict-thickness-and-material-amplitude-budget.md)已有真闭球 $D<4.49$、reach $>.46699$；在两极实现相反材料角向即可用两单位圆得 $\delta_{\rm mat}\ge\sqrt2$。实际 U 形产品的前后内距失配排除直接重标。首个真实全空间连接区 run47417579394 的独立两网 Gram 为 7.97784／7.45573，主曲率为 38.2391／6.10585，该次变形没有继承厚度。其余强肩在真实半弧长兑现，整闭仍待。[相邻试算](../visible-flex-new-mechanism/notes/2026-12-04-47417579394-the-exact-thick-u-seed-has-poor-material-conditioning-and-its-first-free-bridge-develops-off-grid-curvature-peaks.md)。
 - 本题 [R1234](results/R1234-a-whole-small-static-cap-to-cap-weld-from-a-physical-oscillator-a-flat-half-cylinder-and-a-nonlinear-midpoint-boundary.md) 已证一闭 $C^2$ 球具有非环境回转的有效内蕴等距圆；[R1236](results/R1236-a-thick-closed-oscillator-sphere-with-a-prescribed-finite-waist-and-a-true-positive-radius-shape-changing-branch.md) 的实际小分支还给 $D<5.36$、全相位 reach $>.80$ 与材料位移 $\ge4f|\sigma|$。其存在区间能否达到 $|\sigma|\ge D/(20f)$ 仍开。全闭面 $K\ge0$ 会因闭凸刚性排除这种运动，局部凸腰、两端平盘或分片解析均不触发该全域条件。[闭 $C^2$ 的凸性命题7.1](https://ghomi.math.gatech.edu/Papers/nonnegative.pdf)及[只对等变嵌入和额外主曲率假设适用的原始文献](../visible-flex-new-mechanism/notes/intrinsic-rotation-literature-scope-20261114.md)。
 - Hu (2026), *Smooth isometric bending of a closed sphere*, 定理 2.5、10.3，给出定性精确闭族；其选非径向解的 $q$ 改变设计度量，同一度量的变量是相位，内外平领均逐点固定；宏幅未付。其命题2.3的非径向盘若接引理2.4第一步的未加标旋转帽，本身便有全局内蕴圆，平环固定环境轴而非径向高度阻止整个圆由空间转动实现。[作者论文](https://hexagonmath.org/2611.00534v1)。
+
+
+## 实际7add精化世界的连续几何已重证
+
+[完整新物件回执](notes/2026-12-05-c9e73f4a-refined-thickness.md)：真实四设计/两固定g精化的7add末世界，152径片全域D核41548盒、完整法管247402盒、全叶严格正；加真帽与移动三标的解析有理界后，2.56920<D<2.56923、|κ|<3.8922、reach≥.2569235>.1D，物理厚度余量1/2000000。不再把这个固定世界的几何列为只有采样；独立公开复现回执随后登记。
+
+同一真腰的四分之一交换给δmat>.51840466>.20177D，原三标C²∖C²,¹识别给非零微像差；实际目标材料图仍需全Jac证明。四设计后冻结的58e完整g在两真实接受精化中.00469665→.00439913，错位网.00439570；仍远高于1e−6，不能充作到原容差的收敛。接续47462135764以固定C²切向伴随改坐标条件，五物理步再材料增模三步，参数/度量不变。未来若物理世界再改变，几何须针对新末态核验。
