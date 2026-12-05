@@ -164,3 +164,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1168 后的原门
 
 [固定曲线上的真实环类 Heegner 点及忠实剩余字符的至少一半支撑](results/R1168-fixed-curve-heegner-points-and-faithful-residual-support.md) 已登记。必须选中原生标记 χ̄p 的指定 CM 分量，或给出覆盖它的无穷 p 算术论证。忠实字符的正比例非零未指定该标签；整数 p 倍高度比例 p² 亦不能直接用于只有 π 整除的信息。
+
+
+## R1169 后的原门
+
+[固定扭点平移的原 Jacobi 参考与两普通标记中的真实射线字](results/R1169-fixed-torsion-translations-and-opposite-ordinary-ray-words.md) 已登记。固定数域、共同有限字母和原主导数的双标记同余仍需一条排除无穷多个 p 同时饱和消失的算术论证。先固定扭点的阈值可依赖扭点，不能交换为对所有扭点同一 p 的断言；后者另审全截面稿。

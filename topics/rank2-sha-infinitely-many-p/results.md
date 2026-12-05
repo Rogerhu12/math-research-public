@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1169（已证明）**　[固定扭点平移的原 Jacobi 参考与两普通标记中的真实射线字](results/R1169-fixed-torsion-translations-and-opposite-ordinary-ray-words.md)。以固定非零扭点平移保留原 Jacobi 截面，实际未稳定射线字在同一固定数域内可于两个 Gaussian 素位读取；单位质量由原 Fourier 互反校准。全失效迫除共同层尺度后的原对数整数落固定饱和格，并给两个标记相容的主导数同余。
+
 - **R1168（已证明）**　[固定曲线上的真实环类 Heegner 点及忠实剩余字符的至少一半支撑](results/R1168-fixed-curve-heegner-points-and-faithful-residual-support.md)。对固定 E137 及同一固定模参数化，密度一 p 上构造高度 O(log p) 的真实 H₂p 点，全部忠实复投影非挠。CM 阿贝尔扩张的固定高度下界与整群环盒计数给至少 (1/2−o(1))φ(p−1) 个忠实 mod p 投影非零。
 
 - **R1167（已证明）**　[原始截面的十六个 coherent 轨与固定代数求积](results/R1167-sixteen-coherent-orbits-and-the-original-algebraic-quadrature.md)。原 S 的 Hermitian 投影由恰十六个点核给出；其中十二点非挠，真正四项代数求积精确恢复原源。按这些实际频率的密度得严格 Gaussian 预算改进，但完整高度预算的净常数仍为正。
