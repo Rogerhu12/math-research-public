@@ -67,7 +67,6 @@ bf587717eb5bf45a41a885be43883b35e1aacffc
 4b8aaf5f3924151e49abf0141ba2c0fb43290db4
 0fb19df939d0c634353386d3695cc56b46b4348b
 
-
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
 
 公共各次真实pull/rebase已读提交（两README逐次均无差异；每小时继续）：
@@ -103,7 +102,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 正在解决
 
-[552空间变量](notes/2026-12-05-c9e73f4a-axial-cartesian.md)从正式3675完整P/物面接续，固定58e；预检六jet/519网后两步，接受对先存，再留网及自身全管。旧270态1f8170的519网.00405313失败、176/177管片非全证；本地c92f组合三网下降但全管未完，均未冒作3675结果。[全域Gram](notes/2026-12-05-c9e73f4a-global-gram.md)正式47478448734/job145543384791准备已过132×12字段，959径片/256角胞八段运行中，ε=.004尚未全证。GLOBAL继续Gauss矩与刚转真帽动态I₀，不把有限积分当严格排除。
+[552空间变量](notes/2026-12-05-c9e73f4a-axial-cartesian.md)从正式3675完整P/物面接续，固定58e；预检六jet/519网后两步，接受对先存，再留网及自身全管。旧270态1f8170的519网.00405313失败、176/177管片非全证；本地c92f组合三网下降但全管未完，均未冒作3675结果。[全域Gram](notes/2026-12-05-c9e73f4a-global-gram.md)正式47478448734/job145543384791准备已过132×12字段，959径片/256角胞八段运行中，ε=.004尚未全证。GLOBAL继续Gauss矩与刚转真帽动态I₀；[R1319](results/R1319-the-two-mode-moment-corrected-candidate-fails-thickness.md)只严格排唯一两模C*（D|κ|>10.0392391），有限矩不排2396。
 
 原Γ8f79全参考Cartesian正式47473486594/job145527373102已success，648/1989空间分别3/25接受；417源完整保持，最终密网.07305892405，有限κD9.99428，未付全管。完整源见[Cartesian](notes/2026-12-05-c9e73f4a-cartesian-shoulder.md)，回执继续登记。旧47442378323/job145423142051已03:55:30 UTC取消，仅父态两行，无接受或终checkpoint；不得记作数学失败或成功。
 
@@ -119,12 +118,9 @@ R1311付原2228宏材料商/像差/厚度，R1312付正宽真Γ柱，R1313付真
 
 真pull/rebase的全部规则读号留上方；03:55 UTC CLI推R1317至b81a25468b5f166fa91960a3bfebebeeaf00773a，NFF已真实rebase，两README无差异。04:00后又offline；按根8/17 expected-head普通API保存，不计pull，恢复继续真pull/rebase。
 
-离线API读号（非pull，两README逐次无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b。
-
 题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run48及run49各十中间报告普通移出main，完整源/参数/末态/历史SHA与重算命令见[run48清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)及[run49清单](notes/2026-12-05-c9e73f4a-retired-run49-intermediate-outputs.md)。不改写旧提交。
 
-后续API读（非pull，两README无变）：2d22bfa654e4f16f8198e7baa9d295d1a6691580、89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a、6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1、3c0cb3d3c41b89249a0d208eaa6c757aae2b2471、95505fc51f3e2731692fede82bd52dee85e8582e、ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07。
 
-API只读同步（非pull），两README未变：b1d9cd65b201fad01dac14056123504b5d9caec2。
+API读号（非pull，两README无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b、2d22bfa654e4f16f8198e7baa9d295d1a6691580、89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a、6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1、3c0cb3d3c41b89249a0d208eaa6c757aae2b2471、95505fc51f3e2731692fede82bd52dee85e8582e、ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07、b1d9cd65b201fad01dac14056123504b5d9caec2、6ce80b96a0dece4c06fe66586f337a3486f33b0f。
 
-API只读同步（非pull），两README未变：6ce80b96a0dece4c06fe66586f337a3486f33b0f。
+API只读同步（非pull），两README未变：cf8f92889d5a368938d7f78b44f350abb10b1c8a。
