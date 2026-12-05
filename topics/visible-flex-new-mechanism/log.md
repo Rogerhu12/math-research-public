@@ -171,3 +171,7 @@ Native108实际pull私12:23:09/公12:23:10，四规则/QUEUE未变；旧初体8.
 - GLOBAL 47519235220/J145671609012: 162 actual full-band proper poses, the first LP infeasible, 13th g=.109570083/κ1.37448115; all fits and 13 worlds saved, 890c9f5d/b0c1b63c.
 
 - GLOBAL 47520291158/J145674921604, fourteen layouts, same middle metric, working .108985820 and independent .109017691. Hard cap audit 47521347192/J145678189412 gives D1>8.0404207 from two interior terminal cap points, hence Hausdorff>.44198664003 at the stated D0. Formal notes b463f2bb/fbb7c58a; closed radius rigidity 5d383f33.
+
+2026-12-05 13:00 UTC — root：47521062019真实四场新正质量/通量/Poisson成功10.749s，0旧系统/物点/物步；5e99afd4/639cfa75，完整应力已交exact，细比1.05072328、上端不变1.03120890仍需真物改变及有向证。
+为实际科学执行新增根外.github/workflows/visible-r939-mass-and-normal-stress-on-saved-repaired-spindles-20261205.yml（根§2）；当前接475206 A九体全二维材料，同一新I0，不把坐标正性当整管。
+Native109实际双pull12:52:47、4文件未变、push042943c6；前H9812B完整保1a5a9a8f/a4b7e09a，三支继续真全形/角向/全受体，未完成。
