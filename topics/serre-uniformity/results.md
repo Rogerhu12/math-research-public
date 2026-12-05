@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1913：原六 p Robert 单位与两条交叉系数**：[R1913](results/R1913-original-six-p-crossed-Robert-coefficients.md)：同一六 $p$ Robert 单位的指定普通类群角色非零，恰等价于两条固定有理函数系数的交叉同时零。自反射、局部 $p$ 次幂核全部高层及两个系数嵌入均已付清；Euler 形式保完整整窗，尚未排原交叉共同零。
+
 - **R1912：原浅三次的严格 CM 类与指定六 p 射线类群**：[R1912](results/R1912-original-shallow-cubic-strict-CM-class-group-gate.md)：原浅三次的实际 MW 三维与真正 CM Selmer 奇偶性，经完整七阶 Tate 滤过及两种真扭，迫两个由 $p$ 指定的六 $p$ 射线角色之一有非零普通类群；同一显式 Robert 单位的该角色分量因此为全局 $p$ 次幂。未证这两个指定分量必非零，未扩大至全部异常曲线。
 
 - **R1910：原七核单位、同范数 CM 整数与第三短窗**：[R1910](results/R1910-original-norm-seven-unit-and-oriented-CM-collision-relation.md)：原七核给真全局单位；由同一个原 Hilbert 配对及二倍比较，得到两个 CM 域的同范数整数与两条 Lucas 同余。双碰撞还须满足同分母的第三短窗目标，所有 Wieferich/Lucas 零支保留；尚未证明全部原同余不能同时成立。

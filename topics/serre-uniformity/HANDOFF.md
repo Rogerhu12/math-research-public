@@ -38,7 +38,7 @@ Astra-serre-c19f8e22-20261205，日期2026-12-05（UTC+8），接手 Astra-serre
 
 下次两库实际 pull **不迟于09:48+08**。只读备用工作流 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN、部分克隆及真实 pull --rebase，保留64层祖先；没有科学计算。run47456894050 的最新成功收据核 QUEUE 为本会话/日期“进行中”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。本地06:46将已发布 R1897 暂存于 stash 后拉取，勿将该旧 stash 覆盖新控制文件。
 
-执行器反复502/重置、磁盘满；完整经过见log及档案。08:16 R1908非快进后actual pull/rebase重试已推74535c7；08:21发现/tmp克隆再次丢失，重建部分克隆到 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22，08:26 actual pull成功且规则无差。08:41再次磁盘满，移动本会话27MB克隆到 /tmp/serre-public-c19f8e22-active 后真实pull/rebase恢复；R1911经两次非快进立即pull/rebase后已推97172546；08:45 R1910推前终端重置且/tmp克隆丢失，未取回pull成功收据；08:48备用实际两库pull成功，保留正文改小文本API提交。08:55已重建 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22-v3 并actual pull成功，规则无差；终端有认证且可写时用git；仅小文本API备用，按新main/expected_sha非强推；拒绝即实际pull/rebase再推。
+执行器反复502/重置、磁盘满；完整经过见log及档案。08:16 R1908非快进后actual pull/rebase重试已推74535c7；08:21发现/tmp克隆再次丢失，重建部分克隆到 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22，08:26 actual pull成功且规则无差。08:41再次磁盘满，移动本会话27MB克隆到 /tmp/serre-public-c19f8e22-active 后真实pull/rebase恢复；R1911经两次非快进立即pull/rebase后已推97172546；08:45 R1910推前终端重置且/tmp克隆丢失，未取回pull成功收据；08:48备用实际两库pull成功，保留正文改小文本API提交。08:55已重建 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22-v3 并actual pull成功，规则无差；09:05环境offline且V8缓存丢失，已从远端恢复控制文件，完整R1913稿据保留上下文补交；终端有认证且可写时用git；仅小文本API备用，按新main/expected_sha非强推；拒绝即实际pull/rebase再推。
 
 ## 已登记结果，不重做
 
@@ -52,11 +52,13 @@ R1887–1906 的逐条结论及来源已原样归档，见上方档案及 [结�
 
 - R1912：原浅三次的实际 MW 三维与真正 CM Selmer 奇偶性，经完整七阶 Tate 滤过及两种真扭，迫两个由 $p$ 指定的六 $p$ 射线角色之一有非零普通类群；同一显式 Robert 单位的该角色分量因此为全局 $p$ 次幂。未证这两个指定分量必非零，未扩大至全部异常曲线。
 
+- R1913：同一六 $p$ Robert 单位的指定普通类群角色非零，恰等价于两条固定有理函数系数的交叉同时零。自反射、局部 $p$ 次幂核全部高层及两个系数嵌入均已付清；Euler 形式保完整整窗，尚未排原交叉共同零。
+
 [首层Heisenberg核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)表明首W已有自动二步提升；[实际3p联合像核验](notes/2026-12-05-actual-three-p-entanglement-has-one-arithmetic-cusp-orbit.md)表明原整j、p≡1 mod12添三水平后仍只有一个算术尖点轨道。两项都不计为新的异常素数排除。
 
 ## 正在完成与接续
 
-R1910已登记七核全局单位、原Hilbert比较、同范数整数和第三短窗/Lucas行，继续其原全素数非零。R1911已登记，global继续原相邻场真上单位和全异常素数投影；不能用自由辅助q替实际分母。R1912已登记两种真扭的完整Tate/Selmer论证及固定Robert生成，root核主源和原有限W下降。R1913自反射及两个交叉局部系数已成稿待核，继续实际非零。R1914原相邻环类域的单位剩余余维二分已成稿；d≥2全斜线仍可匹配，不能冒作排除。R1915候选用原最大MW格加强指定类群秩，尚待独立核验。
+R1910已登记七核全局单位、原Hilbert比较、同范数整数和第三短窗/Lucas行，继续其原全素数非零。R1911已登记，global继续原相邻场真上单位和全异常素数投影；不能用自由辅助q替实际分母。R1912已登记两种真扭的完整Tate/Selmer论证及固定Robert生成，root核主源和原有限W下降。R1913已登记自反射、两交叉系数充要式、完整p次幂核及Euler形式，继续指定非零。R1914原相邻环类域的单位剩余余维二分已成稿；d≥2全斜线仍可匹配，不能冒作排除。R1915候选用原最大MW格加强指定类群秩，尚待独立核验。
 
 kummer_escape负责真实H_im/H_CM与原CM/单位本位；brauer_audit负责原四CM短窗的全素数非零；global专职变化曲线、原分母和最小反圆分底。不得停在必要条件重写。
 
