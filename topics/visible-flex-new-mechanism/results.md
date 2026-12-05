@@ -8,6 +8,9 @@
 
 ## 新增结论
 
+- [475013两层真实空间分片](notes/2026-12-05-47501397883-two-cartesian-partitions-improve-both-independent-spindle-fields-at-the-unchanged-physical-midpoint.md) 对同一实中帧两持出网误差 .126328/.126608。[475021全连续端径及位移](results/R939-directional-diameter-bounds-for-two-cartesian-partitions-of-the-midpoint-anchored-spindle-family.md) 严证 D₀<7.142620、D₁>8.284983、δE>.571182、δmat>2.288903，整身管/1ppm未付。
+- [475004有向深层盒](notes/2026-12-05-47500453867-deeper-subdivision-proves-eight-million-more-spindle-curvature-cells-and-saves-the-rest.md)、[475011适配切基](notes/2026-12-05-47501125664-all-unresolved-spindle-midpoints-stay-below-the-curvature-threshold-and-an-adapted-basis-certifies-34261-complete-cells.md)、[475018共同Bernstein权](notes/2026-12-05-47501894420-common-bernstein-weights-certify-463118-more-curvature-cells-on-the-explicit-spindle-family.md) 逐次证原474956实体的弯曲界；[475025高精原始场恢复](notes/2026-12-05-47502508729-the-last-74850-pure-fourier-curvature-cells-all-lie-in-one-source-radial-interval.md) 将余74850个纯傅里叶盒定位于唯一原径段118，另有混合帽领待付。
+
 - [Certified true rolling-center ports and size bounds on the original wide shoulder](results/R939-the-original-wide-shoulder-has-two-positive-center-height-and-longitude-charts-and-fits-a-smaller-initial-diameter-budget-on-every-retained-normal.md) Every angle reaches z=.211 at two radii. All hard pieces meet the initial size rooms for .285 through .29.
 
 - [Two complete metric-and-curvature changes enter the outward normal balls](results/R939-two-real-coupled-curvature-and-material-steps-reduce-the-five-state-metric-and-bending-peaks-but-enter-the-outward-normal-balls.md) Both measured peak quantities decrease. A .162898 chord enters the outward ball by .005482 at the larger step.
