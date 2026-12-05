@@ -405,7 +405,7 @@ H150/.1去程5°，1.875°材料字典的K57→W1虽总能与矩差<.9%，膜能
 | .8 | 软同步 | 4.090 | 8.175 | 16.454 | [两点](../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .8 | 软自由 | 4.090 | 8.175 | 16.454 | [两点](../results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json) |
 
-.4 mm两种软指握法同用96×3072指垫网、罚参数128 N/mm³及G5×512壳积分，各自从自然A接到10°。该角下极自由与两极同步的每指开口分别为.08065289、.08065332 N；下极自由时上极矩+.00061873 N·m，两极同步时上、下极矩分别为+.00031302、+.00030571 N·m。下极自由的去程至25°时，每指开口.52714 N、上极矩+.009469 N·m、幅比1.12121，30°尚在校正。[下极自由](../results/contact_H040_soft_free_actual_first_return_measured_prefix_4f20805d.json) · [两极同步](../results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json)
+.4 mm两种软指握法同用96×3072指垫网、罚参数128 N/mm³及G5×512壳积分，各自从自然A接到10°。该角下极自由与两极同步的每指开口分别为.08065289、.08065332 N；下极自由时上极矩+.00061873 N·m，两极同步时上、下极矩分别为+.00031302、+.00030571 N·m。下极自由的去程至25°时，每指开口.52714 N、上极矩+.009469 N·m、幅比1.12121，30°尚在校正。去20°的两独立源余力均通过；48×512读网的最大表面绝应变为.0679581%，幅比1.087593。最佳族方位为−1.83990°（模180°），拟合RMS为.377706 mm；强取−20°时为2.39596 mm。这些数值限于该角与当前位移空间。[下极自由](../results/contact_H040_soft_free_actual_first_return_measured_prefix_4f20805d.json) · [两极同步](../results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json)
 
 同厚度的两极同步握法各自从自然A接到10°。表中软指每指弹簧为1 N/mm，降幅以同厚固定指距为分母。四组均为639个壳系数、七个极片控制、96×3072指垫积分、G5×512壳积分；同厚两场的自然矩阵及七控许可框一致。前三种壁厚两握法都取罚参数128 N/mm³，弹簧退让对开口力与合矩的影响随壁厚增大。.8 mm固定指距用256、软指用128 N/mm³，表中最后一行测得两项条件共同变化的响应。[.6 mm软指的源规则与指垫登记](../results/runs/47466863228/extension-1-contact-H060-soft-sync-fine-pads-from-natural-A-through-first-return/output/source_path_progress.json)
 
