@@ -1,0 +1,28 @@
+{
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
+    "--registration-sha256",
+    "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "22500",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_fixed_free_actual25_unfinished30_resume_4f20805d.json",
+    "--resume-sha256",
+    "0e5515a404d19152fbdfa54d7e449ecaacfec1984d900e3fa75c5065f8d5f140"
+  ],
+  "name": "contact-H080-fixed-free-after-actual25-own30-first-return-low-search",
+  "script": "contact_H080_fixed_free_actual30_low_search_mapped_4f20805d.py"
+}
