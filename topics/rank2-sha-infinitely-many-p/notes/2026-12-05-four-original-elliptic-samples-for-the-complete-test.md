@@ -54,3 +54,19 @@ $$
 When $s=3$ the right side has valuation two. When $s=4$ this congruence reads the entire threshold. Since $\kappa$ differs from $\mathcal M(e)$ by a unit, this proves (1).
 
 The four samples give the whole test at each split prime. Their valuations have not been bounded at infinitely many such primes.
+
+## A necessary condition from the whole usual primary group
+
+Suppose the whole usual $\Sha(E/\mathbb Q)[p^\infty]$ is infinite at the chosen split prime. Write $t_{\mathbb Q,p}$ for its $\mathbb Z_p$-corank. This group is cofinitely generated, so $t_{\mathbb Q,p}>0$. The fixed curve has Mordell–Weil rank two and root number $+1$. The usual $p$-parity theorem therefore gives even $t_{\mathbb Q,p}$, hence $t_{\mathbb Q,p}\ge2$. Coates–Liang–Sujatha, *The Tate–Shafarevich group for elliptic curves with complex multiplication* (2009), Proposition 2.6 and equation (37), identify this corank with the corank $t_{\mathfrak p}$ of the chosen CM component over $K$. The corresponding ordinary base Selmer corank is $s_{\mathfrak p}=\operatorname{rank}_{\mathcal O_K}E(K)+t_{\mathfrak p}=2+t_{\mathfrak p}\ge4$. Their restriction map (31), one-variable main conjecture (Theorem 2.5), and equations (32)–(33) give
+$$
+ H_{\mathfrak p}((1+p)(1+T)-1)=T^{s_{\mathfrak p}}h(T),\qquad h(T)\in\mathcal I[[T]] .
+$$
+Evaluating at $T=(1+p)^{le}-1$ and using R1140's identification of the actual branch up to local units gives $\mathcal M(le)\in p^4$ simultaneously for $1\le l\le4$. This argument uses the full ordinary Selmer corank. The single weaker condition $v(\kappa)\ge4$ allows cancellation between $e^2\alpha$ and $e^3\beta$ and does not imply these four simultaneous congruences. [CLS, pp. 7–10](https://arxiv.org/pdf/0901.3832), [R290, root number of the original curve](../results/R290-jzero-original-schwartz-local-weil-and-full-weight-square.md), [R294, exact rank by three-isogeny descent](../results/R294-jzero-exact-rank-two-by-rational-three-isogeny.md), [R295, full ordinary Selmer comparison](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md), [R1140, original Mellin normalization](../results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md).
+
+The Euler and period factors above are units, and $v_p((le)!)=l-1$. Consequently
+$$
+ \Sha(E/\mathbb Q)[p^\infty]\ \text{infinite}
+ \quad\Longrightarrow\quad
+ v_p(b_{lh})\ge 5-l\quad(1\le l\le4).
+$$
+In particular, $v_p(b_{4h})<1$ alone suffices for finiteness of the whole usual primary group. Establishing this inequality at infinitely many split primes would suffice for the original question.
