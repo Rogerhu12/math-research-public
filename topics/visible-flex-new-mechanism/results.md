@@ -10,6 +10,8 @@
 
 ## 新增结论
 
+- [曲率与两种法球约束下的真实一步、全端界](results/R939-a-curvature-constrained-normal-and-material-step-improves-the-single-induced-metric-and-preserves-the-certified-endpoint-clearance.md)；[原两混合口全τ正宽证](results/R939-two-directed-all-time-collar-strips-extend-the-curvature-certificate-beyond-the-true-spindle-rims.md)与[五帧仿射流负读](notes/2026-12-05-47504504519-expanding-affine-trajectories-have-negative-support-on-five-retained-spindle-frames.md)分别适用于较早的474956实体。
+
 - [Transport of sixteen real center fields to the lower terminal pole](results/R939-transporting-the-complete-center-fields-to-a-lower-terminal-pole-recovers-sixteen-outer-graphs-and-exposes-a-remaining-area-and-two-sided-reach-defect.md) All sixteen physical outer height maps pass the finite orientation check. The terminal sharp curvature, external ball penetration and material area still fail.
 
 - [A terminal pole ceiling for every admissible weak mirror](results/R939-the-registered-weak-mirror-bounds-the-final-pole-height-of-every-slab-confined-center-bridge-with-the-original-wide-shoulder.md) The true hard diameter and initial slab force $H_1<1.430918$. The raised pole at $1.465$ requires common relative error above $0.0123231$.
