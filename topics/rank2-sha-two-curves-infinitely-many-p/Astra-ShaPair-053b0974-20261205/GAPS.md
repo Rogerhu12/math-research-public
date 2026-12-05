@@ -684,3 +684,8 @@ G_alpha只凭finite Heisenberg先确定projective有限型，不能直接称原P
 ### R86 精确式的归一与双向系数映射
 
 精确 $v_p\Gamma=k_t-s_t$ 使用实际未平均ordinary点族与固定old单位，不能继承任意分式GZ family的p倍归一。PT给的c′仅在较小系数层，差落primal有限ordinary Selmer；其降层在离散cohomology中是乘 $p^{N-t}$，所以可杀，不要求低类lift到紧Selmer。两次support检测分开选取，避免错误的残余同型独立假设。
+
+
+### R88反轴信用是完整的一阶，而非漏去wild层
+
+whole-annulus η以f(x)−f(0)积分逐层拼接，连续性使每项趋零且共同Gauss界保整；总质量零支付原点。反轴最大未分歧基上的tame-fixed cyclotomic整数迹由0、−Q、(p−1)Q三值直接给Q信用。bad与π信用合成同一X全局整，但其arch大小与norm没有自动小于1；trace-zero归一亦不能去掉。

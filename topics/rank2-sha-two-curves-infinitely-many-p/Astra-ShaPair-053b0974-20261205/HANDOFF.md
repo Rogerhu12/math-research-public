@@ -24,7 +24,7 @@
 - R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
 - R50–59保同一native预算、usual/q横截、largefactor packet与CM整BSD rank1 index桥（详results）。R57给无穷实际study p与负donor；R59 length Sha(A′)=2d<e且d=0恰motherprimary零。原类的非零/primitive供给仍缺，未用母秩二套rank1公式。
 
-- R60全q障碍已付：任实际local varpi读数非零⇒母Sha[p∞]=0，无q大小/p∥前件。真远端W∈原E[p]；固定packet的r密度仅在d=0下为1−1/p。惯p同父qq′<cp³的W₂点分离、真Gaussian q权/p jet短坐标均已付，两种固定原q₀差分还证薄池两真Weil字非常数；moving-q首矩检测仍缺。
+- R60任实际local varpi非零⇒母wholeprimary零，保全q与真E[p] Weil字；固定packet密度以该零性为前件。同父短星及两种薄池字非常数已付，moving-q首矩NV仍缺。
 
 - R61两真V的Gevrey type、heat首圈及DA独立已付；一次Mellin平滑可全整，原未平滑首pole仍缺NV。
 
@@ -56,6 +56,8 @@
 
 - R85原P的connected除点值已降至K(Q)，固定C后全整且arch一致有界；原cells在反侧barπ除点域，B=C barπ^j μ(cell)全整、逐个高度O(1)，新补篇更给每个复嵌入|B|≤常数，保持全层Parseval与迹。R81族所有unit cells非零；M′=0给原log加权分子的全π理想整除，未给非零和。R87更给真signed等式 barπ^j m_{a,j}=c_{d,p,j}P_d^op(aS_j)，c在固定有限Qi集合且c_{j+1}=(p/d)c_j；same-P由有限Heisenberg与真annuli证明。
 
+- R88原X_{r,j}=p^{1−j}ΣsA_{r+s,j}是真Trace0 primitive，跨层迹乘barπ。除π处无条件全整，反轴成本已全消；M′=0恰所有X全局整，非零时π分母指数j−1−v_pM′精确。任意加常数原像不能替代。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -66,7 +68,7 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 18:10恢复后公/私均重新部分克隆并完成真pull；私1a9c6a4b。公随后逐次rebase，最近18:19读6ff90d37并推R87，三个规则blob未变。环境再次offline时用Git API续存，API读取不称pull。
 
-- public_read_commit: 906c1e492c1adbbb8b94ab15071d87c4b9bb9cc5
+- public_read_commit: b2aea3ffb6010d9653b301d8a2ef35ba12555880
 - private_read_commit: 1a9c6a4b06847c50e6457e7ce94bc4d959331961
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

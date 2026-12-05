@@ -492,3 +492,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R86 补篇 — 原几何整归一下的精确专化损失
 
 [完整证明](results/R86-supplement-the-exact-precision-loss-of-the-original-specialisation.md)。固定充分大split p且通常primary有限时，任一真正dual old族在 $\rho_t(\gamma)=1+p^t$ 上满足 $v_p\Gamma_p=k_t-s_t$（充分大t）；$k_t$ 为原负母点整指数，$p^{s_t}$ 为同一正dual ordinary Selmer的最大元阶。反向PT先实现缩小的singular处方，再用primal有限群的深到浅系数映射杀余差；另一边在另一个support用真正primitive值检测。没有把任意p倍缩放的GZ family当原点，没有把最大元阶当群长度。
+
+
+## R88 — 原迹零原像的双素理想整性与精确分母
+
+[完整证明](results/R88-the-original-trace-zero-primitive-and-its-exact-two-prime-integrality.md)。令 $A_{r,j}$ 为原B的tame fibre和、$Q=p^{j-1}$、$X_{r,j}=Q^{-1}\sum_{s=0}^{Q-1}sA_{r+s,j}$。它满足 $(\sigma-1)X=A$、Trace至K为0及跨层迹 $\bar\pi X$。在反轴，原tame measure每个annulus的零质量给整差分原像，真实cyclotomic trace ideal恰含Q，故X在π以外无条件全整。原 $M'_d=0$ 当且仅当所有深度X全局整；非零则所有π位最终精确 $v_\pi(X)=v_p(M'_d)-(j-1)$。这是同一实际signed词，未以任意加常数的原像替换迹零归一；跨p全局整性障碍仍未证明。

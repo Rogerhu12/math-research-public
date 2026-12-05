@@ -234,3 +234,8 @@ original完整本地稿cd1980418cdcbd0a4e4f5983721aeb259242e9ce由根/global各�
 ### 2026-12-05 18:23:52 UTC — R86精确指数差
 
 literature共享稿fbe1169a470fc9a8fec7a876cb8f7035fa811732由根/global分别全文核；根确认PT缩小singular处方、finite Selmer到离散群的单射、primal差的真正深到浅映射和原p-stable Euler单位。R83–87已同步#85评论7443069638、#84评论7443075006、#86评论7443075173。R87实际native提交5aca1f8260bec990ced124c1eb04899d48c9a8d1已确认；执行环境再次offline，以下API保存不冒称pull。
+
+
+### 2026-12-05 18:27:24 UTC — R88双侧真正整性
+
+original全稿6f848ef956438b931692662a14467383c26ac9c2经根/global分别独核。根检查unit Mellin一次整除仅用mass0、连续test减f(0)拼全环带、Z的tame-fixed局部域、Ramanujan三值迹及跨层trace零唯一性。R86精确指数差已API推ec5f1d503f807740f84a6def6b0d026f9e1a2503，当前没有把API核main记成native pull。
