@@ -1,0 +1,14 @@
+{
+  "name": "H010-original-chord225-and-low30-and-H020-two-half-field-readbacks",
+  "script": "receive_H010_first5_finished_chord_from_original_publication_archive_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_H010_225_source_H010_low30_and_H020_two_half_fields_4f20805d.json",
+    "--sha256",
+    "3c809e36b4e477a2179bff5348a7c1ecca6fa9172804d40ced0df6476c7cbc45",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

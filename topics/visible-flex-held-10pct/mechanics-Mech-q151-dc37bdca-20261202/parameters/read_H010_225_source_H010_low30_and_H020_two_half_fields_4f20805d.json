@@ -1,0 +1,32 @@
+{
+  "two_archives_entry": [
+    "scripts/receive_original_low30_and_fixed_half_source_results_4f20805d.py",
+    "733800d22093056846fe7641b87615178f18fe9c45870f9b97bc48dc88bf46c1"
+  ],
+  "two_archives_job": [
+    "parameters/read_H010_joint_low30_and_H020_half0_45_original_sources_4f20805d_job.json",
+    "2380848f3a28e434fce81b736344f6e0808e03548490f3d54766a04a77d742bf"
+  ],
+  "completed_readback": {
+    "case": "H010-first5-chord225-original-eight-controls-saved-source-readback",
+    "run_id": 47501539093,
+    "job_id": 145616514929,
+    "source_commit": "75206bf3acbf4c3093140af24e9fc915ac34d7f5",
+    "archive_id": 15933489302,
+    "archive_name": "q151-extension-47501539093-1-H010-first5-chord225-original-eight-controls-saved-source-readback",
+    "archive_sha256": "54a1289483af05cef1b90a437a89d526d930e007d263f9eb6d7e7697a623e5bf",
+    "archive_bytes": 7529,
+    "original_job": [
+      "parameters/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d_job.json",
+      "7919b946b6e99db704e78ef10a1a5cd77e4be05840546e251781ca5a5e7c6d8c"
+    ],
+    "producer_request": [
+      "parameters/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.json",
+      "a052464ef15185f79a10844e18cc3988e4c70cd768b3454b80062bd1622308d6"
+    ],
+    "producer_entry": [
+      "scripts/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.py",
+      "b4459fabfc674406485e441eba3c293b7dc0d7e6132b38fcf2c570bd582743ed"
+    ]
+  }
+}
