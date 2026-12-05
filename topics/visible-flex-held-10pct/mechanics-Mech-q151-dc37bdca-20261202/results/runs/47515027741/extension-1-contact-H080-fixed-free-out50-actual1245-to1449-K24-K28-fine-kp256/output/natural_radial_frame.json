@@ -1,0 +1,165 @@
+{
+  "source_registration": "6d5e4b12293e0d176068490387c5cb36ffb66984c9431b3d98d65dcce72e1925",
+  "parent": "78b00e9d70e187afc75761fa87527e89f1f58a5f17c6241fab8e966857b1b227",
+  "A": "c860ac0d3cdd68064742a8d5d572448abf506493705abad4763658dc3090317c",
+  "W": "81e9960c0628c86e6915ce6ff418e71ccf47f90d2bae67de3f00a9b545b1548b",
+  "H0": "4c54e28bbac9f8f4895511d1bd3c5591959286f665918bae69f09273ddb3fc6a",
+  "files": {
+    "A": {
+      "path": "reference_arrays/A.npz",
+      "npz_sha256": "48409a36fbd2723d0db4965d19bdc49a8a6350c2df7296ad6396886f917f8458",
+      "raw_sha256": "c860ac0d3cdd68064742a8d5d572448abf506493705abad4763658dc3090317c",
+      "shape": [
+        6,
+        1455
+      ]
+    },
+    "H0_rows_0": {
+      "path": "reference_arrays/H0_rows_0.npz",
+      "npz_sha256": "61fc63c1828fde741ef0dfe61abffa6c62d1f797b5c01518e7f7902dc38d36a7",
+      "raw_sha256": "9e3d9217853ad216fd60991c47f2eb6988b9743832054f9dcb1873820e325d2d",
+      "shape": [
+        256,
+        1455
+      ]
+    },
+    "H0_rows_256": {
+      "path": "reference_arrays/H0_rows_256.npz",
+      "npz_sha256": "d38a05710faa8d415eb843c5f87bcf1ae63c150696193287ea92a4e54f975632",
+      "raw_sha256": "8d0117eb300bbc536cd36b9932ff7a262a6faefaa68602310ab92ea44ec8ad2a",
+      "shape": [
+        256,
+        1455
+      ]
+    },
+    "H0_rows_512": {
+      "path": "reference_arrays/H0_rows_512.npz",
+      "npz_sha256": "e1a3f0d9d060ca0d3a103e9f02cfe62e42eaaaa4ed2b3778d67088688c86cf3f",
+      "raw_sha256": "28d4aba1576f492d5b4bdc7c27da8d42f340d3bf6e253c8384309e4a8ad64961",
+      "shape": [
+        256,
+        1455
+      ]
+    },
+    "H0_rows_768": {
+      "path": "reference_arrays/H0_rows_768.npz",
+      "npz_sha256": "2c3e7feba36f4450096b8010f5af21fdd7a6827693d80d9b852c0983d3529355",
+      "raw_sha256": "3c33eef3f673add24ac6f6d14678147878c0a074b439ed14515700efaa34493f",
+      "shape": [
+        256,
+        1455
+      ]
+    },
+    "H0_rows_1024": {
+      "path": "reference_arrays/H0_rows_1024.npz",
+      "npz_sha256": "4bdf598b18337cdc1cb01dd131d33ec1c0c73fdf09404beada1a80dd7994c14b",
+      "raw_sha256": "5a2f4f1513fee5203fb72960efb21a20d1aef1636145b0d4edc234a7ed799122",
+      "shape": [
+        256,
+        1455
+      ]
+    },
+    "H0_rows_1280": {
+      "path": "reference_arrays/H0_rows_1280.npz",
+      "npz_sha256": "59e1acbd50b8f795d6fd592066a15dd9f704918e8de8bd9e7313ef0d941a0a83",
+      "raw_sha256": "d1ed31a234c973968a8de4b31a03a16dc10ca52740af7c57a78a9453e640b722",
+      "shape": [
+        175,
+        1455
+      ]
+    },
+    "W_rows_0": {
+      "path": "reference_arrays/W_rows_0.npz",
+      "npz_sha256": "127e1e038928b7c85e9f0b370081108d21060c6b62b67d8408952e0f1413d0a7",
+      "raw_sha256": "392dd36fdd1bfb78dc0dac0d783f07c17805865e35f727e573c8f7618c8c464f",
+      "shape": [
+        256,
+        1449
+      ]
+    },
+    "W_rows_256": {
+      "path": "reference_arrays/W_rows_256.npz",
+      "npz_sha256": "6e0fc93249046ee5d8e7864b53824222fefb8041d4829fd419043b3d940f9cb7",
+      "raw_sha256": "e344773ab804c9766e1972bf3c69645c6d04d9082fb447000b7ded07ae30eb7d",
+      "shape": [
+        256,
+        1449
+      ]
+    },
+    "W_rows_512": {
+      "path": "reference_arrays/W_rows_512.npz",
+      "npz_sha256": "d52a1930916f2474bdb6c2719782344b824dea65bdd202725cbeb8086151ef10",
+      "raw_sha256": "34a2ae8222b710c3e7b4aaf683d46ca6f0b8aad5f82a11746a665fcb9f3736eb",
+      "shape": [
+        256,
+        1449
+      ]
+    },
+    "W_rows_768": {
+      "path": "reference_arrays/W_rows_768.npz",
+      "npz_sha256": "2d862222794e75b2c6950e9c35ff0e2cd67010b916120cc553d7ac9e81121ee1",
+      "raw_sha256": "9615f06802c12738fab404cd0f870240195fae754676619de56444edaca5b6b1",
+      "shape": [
+        256,
+        1449
+      ]
+    },
+    "W_rows_1024": {
+      "path": "reference_arrays/W_rows_1024.npz",
+      "npz_sha256": "c1142a5d651be9e85652e22f7f7eb245fa414ace9f0784b8ca720f6727c389c6",
+      "raw_sha256": "d49aadd961514bb0d48b58c8aaacec9160246404d6d99cf1821dfeb1ef484257",
+      "shape": [
+        256,
+        1449
+      ]
+    },
+    "W_rows_1280": {
+      "path": "reference_arrays/W_rows_1280.npz",
+      "npz_sha256": "8c76a9cedd5418c4a43832494149b045108f832126ebec2d9012058985d12f69",
+      "raw_sha256": "c672bba70285347ef440c3b5f09718d1599ddf3a06a61a792b1b1efba4710206",
+      "shape": [
+        175,
+        1449
+      ]
+    }
+  },
+  "native_combination": {
+    "retained_H0": "adfb7a212f74920a31023687b37134cb7aa5f567dfb53c2cbf415a176eb2edd8",
+    "target_H0": "4c54e28bbac9f8f4895511d1bd3c5591959286f665918bae69f09273ddb3fc6a",
+    "common_raw_exact": true,
+    "native_new_columns": 204,
+    "new_self_block_relative_skew": 3.3272024585347144e-16,
+    "source_metric_probes": [
+      {
+        "direction": "3f3d5dcaef462090f796dbd9a28dfd33f19634c3b9eceb843ac6adbe9cb162ed",
+        "relative_l2": 8.984554536296982e-16,
+        "maximum_absolute": 2.000888343900442e-11
+      },
+      {
+        "direction": "65dfe8bde3999a143cd50647d90b2429b26b8797db3bc8c70e6a862b995b7bc2",
+        "relative_l2": 5.317435330613461e-16,
+        "maximum_absolute": 1.6370904631912708e-11
+      }
+    ],
+    "role": "Stress-free native metric. The final loaded tangent is evaluated on its own G5 field."
+  },
+  "physical_inclusion": {
+    "old_coordinates": 1251,
+    "fine_coordinates": 1455,
+    "old_allowed": 1245,
+    "fine_allowed": 1449,
+    "added": 204,
+    "old_columns_retained_exact": true,
+    "relative_A_restriction": 0.0,
+    "relative_H0_restriction": 0.0,
+    "control_residual": 9.43689570931383e-16,
+    "old_W_sha256": "afb278633863a3e6911b1c3a8b853e360a6fc4cad01921c62e52270b16bb53a8",
+    "fine_W_sha256": "81e9960c0628c86e6915ce6ff418e71ccf47f90d2bae67de3f00a9b545b1548b",
+    "old_metric_min": 0.9999999999169541,
+    "old_metric_floor": 1e-10,
+    "new_metric_min": 4633.738427635943,
+    "new_metric_floor": 4.3610837684831614e-08,
+    "new_metric_floor_count": 0,
+    "Koiter_cross_after": 8.351287495816486e-12
+  }
+}
