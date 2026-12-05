@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [两张保真帽的整闭体有全径上界](results/R938-a-single-global-ball-preserves-the-two-new-hard-polar-donors-and-bounds-the-diameters-of-both-complete-wide-worlds.md) 精确 D<3.093660/3.093802，两侧真硬圈全六迹保留；独立曲率峰6.602126/5.947530在自由中央，有限双侧球仍穿。
+
 - [两真弯肘运动的连续全管与双位移](./results/R938-two-rolling-rigid-elbows-preserve-the-complete-local-intrinsic-geometry-of-a-thick-sphere-during-a-large-motion.md)给 reach $\ge1$、$D_0<9.92$、同末 $\delta_{\rm mat}>3.00$、$\delta_E>.45$。每点邻域等距、全部局部曲率分布与面积元相同；只标两极仍由完整极距差 $>.40$ 强迫误差 $>.042$。[三组原始完整运动](./notes/2026-12-05-47455674532-two-rigid-elbows-preserve-every-local-metric-through-a-large-rolling-sphere-motion.md) 与 [首个真正修改两臂、中央和两材料标的运动](./notes/2026-12-05-47456538236-the-first-joint-elbow-deformation-moves-the-middle-and-both-arms-but-retains-a-large-common-metric-error.md)。后者两独立网同一全张量误差 $.932685/.932417$，实形移动最高 $.00366$。
 - [474546 固定整个两极帽的三组新运动](./notes/2026-12-05-47454653437-carrying-both-entire-caps-preserves-their-shape-but-the-negative-annuli-exchange-curvature-with-the-middle.md)各有正宽收缩走廊，两独立负曲率环带的总负曲率随时相改变，排其全局精确等距；本门未定量排一次百万分之一。
 
