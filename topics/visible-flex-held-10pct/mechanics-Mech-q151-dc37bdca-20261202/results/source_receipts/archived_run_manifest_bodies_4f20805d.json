@@ -6275,6 +6275,14 @@
       "git_blob": "b3a45d0e1e5be1301947959cd2ec6e75ae3f6291",
       "source_commit": "c08c42c1c1ef8cb5955294db2aba008778b94dd2",
       "producer_script": "receive_H020_D060_actual_low30_source_spectra_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/run.json",
+      "bytes": 2400,
+      "sha256": "d3456128200ecacc30ee6c7a47bff0a42fb4a8a9bfc86eb5380c6e167ba15d27",
+      "git_blob": "03221e5c998e15e29c7086ebd70b367fefc7db0a",
+      "source_commit": "6c5265010ddfc66887113e98bb7411f6833e1921",
+      "producer_script": "receive_H010_first5_finished_chord_from_original_publication_archive_4f20805d.py"
     }
   ]
 }
