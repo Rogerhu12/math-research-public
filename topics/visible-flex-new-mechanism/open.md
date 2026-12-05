@@ -11,7 +11,9 @@
 
 ## A. 根：有限曲率/动弦与保留容量伴随
 
-**47477330360/J145539796668正在科学**（trigger377ed78a、entryd655c2da/68c5f540、wf157f8df4、[输入](notes/2026-12-05-input-for-finite-curvature-chord-cones-and-retained-capacity-adjoints-on-the-wide-whole-world.md)e3c64bbb/c8c8d19e）。从47468983386末完整world恢复两measure/全五jet stress，最多176新列=64边界+64四图主弯+48Gauss；单容量目标，不重旧18混合伴随；DN硬下降.002。四图各16曲率站全角有限Hess锥，各节点图12有序两号动弦；每master先存。每真实幅先过未加ρ锥，再四图κ及新全节点D≤4.89/r.49两球（数值1e−11，非连续证）。新物体PDE/伴随实付。真有限核5443e873/全角41044175/normal块e02923a6；白化f4dad00e、交换9aa2a91f；全角根仍浮点/有限站，不代整管。
+**47477330360/J145539796668完整返：6新向47幅6微取，0旧科学重复。** [唯一实返](notes/2026-12-05-47477330360-six-small-finite-cone-world-steps-retain-the-global-node-balls-but-do-not-resolve-the-capacity-metric-defect.md)695aea4e/ae886327；art15916010938/759685091/b6aa8911，science989644953632ns含于outer990416976132ns。176列/48白化master有效，但6次8轮有限分离均未闭；每实幅独验未加ρ锥。选点锥有gap0的大幅仍实际κ5.30687，说明漏掉新空间弯峰，不能继续只缩步。
+
+末两R188.8278038/188.7434175、DN.320927781，κ2.04078036近1/.49，真移.00059509；两图全节点D下4.63891453/4.63853815、两号球均负，非连续管证。完整FD1.04e−6、R² FD2.37e−6/4.95e−6。末定义30c60227、OBJbcee7c11、nodesedb1ec98/a3e03a9e、forms65b58f87/7cc6ab12、末measure41a39dd6/658019c9全hash在唯一note。**末measure14/15尚无新adjoint；已存12/13 stress属于上一物体8303df49，禁止错配。** 新有限Pauli全空间控制/真正变帽主体接续，不重这6向47幅。
 
 父47468983386末R188.88369/188.79928、κ2.037863、DN.320936，6向52幅4极小取；物理伴随FD过，唯一7102816e/bff80ebc/art15911257119。末定义c2fb4ff0、OBJb03b2834、nodes821dfaed/a8c7636d、forms7d0a0e58/c3c67659、measure504928f9/6cc9b2c2、完整stress e27f2e00/877b4e8d可投影新列。474718新64/128/256径拟仍留约99%原R，正式ada9f323/e8a57b16；不继续只拟径函数。
 
@@ -35,14 +37,14 @@ root[闭单位切全g公式](results/R939-a-closed-unit-tangent-evolution-contro
 
 **47477104326/J145539065100正在科学**：从474707末整面+另选新g接45分布normal列/两标/有限曲率动弦，0旧物理方向；Nhat不是准确单位normal，列用真D(fNhat)。父474707的48新向45取，原同g两图.15093130/.15079630，κ3.27072/3.27076>2.77778，球+.0102522/+.0021349，DN.027352/.027496；末另选共形g、624 Arb格K[−2.12759,2.56777]且双均值门不排。唯一1520ff23/bb9a659a/art15913174479；旧474580没有完整新角系数，不能伪恢复。
 
-**Cartesian Poisson/Hopf全g充分式**已4d55112d/4fe38a4f，主全文核：[证明](results/R939-a-cartesian-poisson-problem-on-the-whole-reference-annulus-controls-the-physical-position-of-every-near-isometric-filling.md)。固定g=P²(dt²+du²)，F=(Xt−iXu)²、D=(Xt−iXu)·∆X，∂barF=D，边误d则||F||≤d+2C_T||D||；两谱(E±|F|)/(2P²)。真二jet核dbf0c8fd，data(W,q,clock,columns)给F/D/两谱及形导；要连续sup证。18新Cartesian场=9conductivity+9area-forcing，共用三Galerkin刚度、两真实材料布局；均曲率可互消，个别主κ仍独立门。物理核948c934f/02be4648，入口5fe04e68/b85bcc71，拟续474771末场而不重旧PDE。大肩后件C∞角窗/特征界不在有限解析锁定假设；主运动仍须真实形变。
+**Cartesian Poisson/Hopf全g充分式**已4d55112d/4fe38a4f，主全文核：[证明](results/R939-a-cartesian-poisson-problem-on-the-whole-reference-annulus-controls-the-physical-position-of-every-near-isometric-filling.md)。固定g=P²(dt²+du²)，F=(Xt−iXu)²、D=(Xt−iXu)·∆X，∂barF=D，边误d则||F||≤d+2C_T||D||；两谱(E±|F|)/(2P²)。真二jet核dbf0c8fd，data(W,q,clock,columns)给F/D/两谱及形导；要连续sup证。18新Cartesian场=9conductivity+9area-forcing，共用三Galerkin刚度、两真实材料布局；均曲率可互消，个别主κ仍独立门。物理核948c934f/02be4648，入口5fe04e68/b85bcc71，拟续474771末场而不重旧PDE。另新真Minkowski双转腰族8b696fd0/e2249ac6，β0→.33固定整圈长度、同负肩g，实际横宽增>.538，配全闭空间D<3.60、同末δE>.097、δmat>1.085；自由接环的实际κ/同g未付，接两新β>0硬Cauchy，不重复β0。大肩后件C∞角窗/特征界不在有限解析锁定假设；主运动仍须真实形变。
 
-硬XYZ上伸流定理3a9fcae2/4c481bfa主核；47477068571原4096顶点硬边Λ下.96170/.96619不排，32/64边调和上伸非同边上下夹，30c39885/afd25985。**47478259882**联合(F,Φ)真conormal+新g，复用保存流不重17DN；b9ad0b93/77d862db只对固定g上伸+向量∆g弱约束充要，非主κ/嵌入充要。单容量充分84d5f9be、任rotg符号矩必要eb704dce仍需真实PDE/严积分。
+硬XYZ上伸流定理3a9fcae2/4c481bfa主核；47477068571原4096顶点硬边Λ下.96170/.96619不排，32/64边调和上伸非同边上下夹，30c39885/afd25985。**47478259882**联合(F,Φ)真conormal+新g官返：两Arb比.95459185/.97476139<1未排，art15916340674/594772/7f3034b5，正式df015c78/df18c9d2；复用保存流不重17DN。b9ad0b93/77d862db只对固定g上伸+向量∆g弱约束充要，非主κ/嵌入充要。单容量充分84d5f9be、任rotg符号矩必要eb704dce仍需真实PDE/严积分。
 
 ## D. cap：新两口位置、真实cone主变化与完整接带
 
 旧正权/倾帽及柱474712/474729/474746各完整数据见档，外桥κ与球不合。原.82/.66柱的任rotg误差下界>.128753/ .190240，67c0a918/c8fc97c3、d40c48ca/b4146272，不能转新姿。**47477037544六新真柱姿均翻那项M/U，5/6严格付整帽×全柱轴段两序两号球**。
-**47479056911**恢复474774的0物体角格整除失败，triggerd1d5b79e；真双高度正logR/保序轴、两lapse、三锚与四薄缝，不重旧坏姿。**47478490502**首次6新姿两腿/9新空间变量；四纬长度窗+循环Fréchet f2c2f5b5/2617044b。
+**47479056911/J145545372497已返**：.82真双高度曲桥保硬开领、中央g<8e−16，但整图g1.38985/1.38269、κ10.95615/9.37996、D采2.95816、两球侵入；5图高度Jac≥.28188；.66旧供体门止。3提案1/3重复，只计2独立向6幅。正式f30d5138/31e04ec1，0重复旧失败科学。**47478490502**首次6新姿两腿/9新空间变量仍排队；四纬窗/循环Fréchet f2c2f5b5/2617044b。
 
 新自由非圆cone **5cb90c04/f4a91b11**、物理核6b622287/41a8ff65：X=O+ρRγ，按球面弧长u，g=dρ²+(aρ)²du²；ρmin1的指定真段全序.56球/|κ|<1.78，仅该锥。下一固定曲线球面周长、随τ把圆γ变非圆γ，整正宽cone真同g；两帽同S/cut改变h。**不以同像角移+微标收尾**。待合两真实过渡、同一全g、全τreach及直接材料幅；旧不同帽S/cut不得并成一族。
 
