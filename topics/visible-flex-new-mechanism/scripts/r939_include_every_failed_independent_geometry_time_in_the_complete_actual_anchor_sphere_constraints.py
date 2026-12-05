@@ -315,7 +315,8 @@ class ObservedActualAnchor(parent.JointActualAnchor):
                     pair=f["diameter_pair"]
                 if pair is not None:
                     i,j=pair;d=Y[0,j]-Y[0,i];length=np.linalg.norm(d)
-                    if length>self.cfg["initial_diameter_limit"]-self.cfg["diameter_cut_margin"]:
+                    if ((exchange==0 and length>self.cfg["initial_diameter_limit"]-self.cfg["diameter_cut_margin"])
+                        or length>self.cfg["initial_diameter_limit"]+2e-10):
                         ray=d/length
                         row=np.einsum("t,b,c->tbc",self.basis.time_basis(t),
                             scalar[0,j]-scalar[0,i],ray).ravel()
