@@ -1,0 +1,125 @@
+name: Enforce the actual meridian endpoints and frames on the new negative shoulder metric
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/restore_each_marked_end_pose_before_the_three_second_form_update_on_the_new_negative_native_metric_20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  end-constrained-relative-forms-on-the-new-negative-metric:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 100
+    env:
+      SRC: topics/visible-flex-new-mechanism/scripts/r939_close_the_actual_six_boundary_pose_equations_before_correcting_gauss_codazzi_on_the_compactly_repaired_initial_spindle.py
+      BVP_SOLVER: topics/visible-flex-new-mechanism/scripts/r939_fit_the_two_true_boundary_poses_and_three_relative_second_forms_on_the_free_annulus_between_the_new_fejer_shoulders_and_the_spinning_caps.py
+      FRAME: topics/visible-flex-new-mechanism/scripts/r939_build_and_measure_the_whole_spinning_cap_and_equal_perimeter_waist_bridge_with_its_true_material_frame_over_the_complete_closed_spindle.py
+      CFG: topics/visible-flex-new-mechanism/computations/restore_each_marked_end_pose_before_the_three_second_form_update_on_the_new_negative_native_metric_20261205.json
+      OMP_NUM_THREADS: "1"
+      MEASURE: topics/visible-flex-new-mechanism/scripts/r939_measure_the_closed_sphere_after_transporting_both_true_pitched_caps_and_their_full_collars_over_the_changed_waist.py
+      HARD: topics/visible-flex-new-mechanism/scripts/r939_enclose_the_two_moving_screw_caps_and_their_rolling_centers_at_every_time_of_the_new_equal_perimeter_waist_motion.py
+      KERNEL: topics/visible-flex-new-mechanism/scripts/r939_extend_the_equal_perimeter_waist_to_the_two_moving_screw_disks_by_an_ambient_flow_in_their_actual_material_tubes.py
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_extend_the_equal_perimeter_waist_to_the_two_moving_screw_disks_by_an_ambient_flow_in_their_actual_material_tubes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_measure_the_closed_sphere_after_transporting_both_true_pitched_caps_and_their_full_collars_over_the_changed_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_the_two_moving_screw_caps_and_their_rolling_centers_at_every_time_of_the_new_equal_perimeter_waist_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_the_actual_six_boundary_pose_equations_before_correcting_gauss_codazzi_on_the_compactly_repaired_initial_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_the_two_true_boundary_poses_and_three_relative_second_forms_on_the_free_annulus_between_the_new_fejer_shoulders_and_the_spinning_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r939_build_and_measure_the_whole_spinning_cap_and_equal_perimeter_waist_bridge_with_its_true_material_frame_over_the_complete_closed_spindle.py
+            /topics/visible-flex-new-mechanism/computations/restore_each_marked_end_pose_before_the_three_second_form_update_on_the_new_negative_native_metric_20261205.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Recover the two actual initial layouts, the new waist, and the continued native shoulder controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          cfg=json.loads(Path(os.environ['CFG']).read_bytes())
+          for key in ('KERNEL','SRC','HARD','MEASURE','FRAME','BVP_SOLVER'):
+              data=Path(os.environ[key]).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==cfg[key.lower()+'_blob']
+          for name in ('reference','waist','shoulder','prior'):
+              a=cfg['inputs'][name];dest=Path('ret')/name;dest.mkdir(parents=True)
+              zipped=dest/'saved.zip'
+              with zipped.open('wb') as out:
+                  subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(a['artifact'])+'/zip'],stdout=out,check=True)
+              with zipped.open('rb') as raw:
+                  assert zipped.stat().st_size==a['zip_bytes'] and hashlib.file_digest(raw,'sha256').hexdigest()==a['zip_sha256']
+              with zipfile.ZipFile(zipped) as ar:
+                  def take(n):
+                      matches=[j for j in ar.namelist() if Path(j).name==n];assert len(matches)==1
+                      return ar.read(matches[0])
+                  if name=='prior':
+                      for ref in cfg['prior_controls'].values():
+                          data=take(ref['name']);assert len(data)==ref['bytes'] and hashlib.sha256(data).hexdigest()==ref['sha256']
+                          (dest/ref['name']).write_bytes(data)
+                      continue
+                  if name=='graph':
+                      ref=cfg['selection']['graph_member'];data=take(ref['name'])
+                      assert len(data)==ref['bytes'] and hashlib.sha256(data).hexdigest()==ref['sha256']
+                      (dest/ref['name']).write_bytes(data)
+                      continue
+                  if name=='route':
+                      n='registered-initial-upper-bounds.npz';(dest/n).write_bytes(take(n))
+                      continue
+                  if name=='shoulder':
+                      for ref in list(cfg['shoulder_members'].values())+[cfg['fine_terminal']]:
+                          data=take(ref['name'])
+                          assert len(data)==ref['bytes'] and hashlib.sha256(data).hexdigest()==ref['sha256']
+                          (dest/ref['name']).write_bytes(data)
+                      continue
+                  if name=='waist':
+                      summ=take('summary.json');assert hashlib.sha256(summ).hexdigest()==a['summary']['sha256']
+                      row=next(x for x in json.loads(summ)['complete_families'] if x['template']==0)
+                  for i,n in enumerate(('work','held')):
+                      target=Path('ret')/n;target.mkdir(exist_ok=True)
+                      if name=='reference':fields=[(a[n],'reference.npz')]
+                      else:fields=[(s['field'],'waist-'+str(s['tau'])+'.npz') for s in row['layouts'][i] if 'field' in s]
+                      for f,d in fields:
+                          b=take(f.get('name',f.get('file')))
+                          assert len(b)==f['bytes'] and hashlib.sha256(b).hexdigest()==f['sha256']
+                          (target/d).write_bytes(b)
+                          print('VERIFIED_RETURNED_FULL_SPATIAL_FIELD',n,d,len(b),f['sha256'],flush=True)
+          PY
+      - name: Fit the three changes of second form and both boundary poses, then measure each sealed Cartesian surface
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          python "$SRC" --config "$CFG" --input ret --out results
+      - name: Preserve the actual tensor, curvature and ordered contacts of each completed layout
+        if: always()
+        run: |
+          python - <<'PY'
+          import json,os,time,hashlib
+          from pathlib import Path
+          p=Path('results/summary.json')
+          if p.exists():
+              b=p.read_bytes();r=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),**json.loads(b))
+              for frame in r.get('frames',[]):
+                  tr=frame.pop('restoration',[]);frame['restored']=[len(tr),tr[0],tr[-1]] if tr else None
+                  for s in frame['stage']:
+                      tr=s.pop('trace')
+                      s['directions']=len(tr);s['accepted']=sum(x['accepted'] is not None for x in tr)
+                      if tr:
+                          s['first']=tr[0];s['last']=tr[-1]
+              print('HARD_SE3_END_RESTORATION '+json.dumps(r),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: end-constrained-relative-forms-on-the-new-negative-metric-${{ github.run_id }}-${{ github.run_attempt }}
+          path: results/
+          if-no-files-found: warn
+          retention-days: 7
