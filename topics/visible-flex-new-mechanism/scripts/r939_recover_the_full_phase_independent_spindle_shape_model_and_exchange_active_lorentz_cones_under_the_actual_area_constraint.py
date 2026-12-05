@@ -10,7 +10,7 @@ def solve(F,G0,hard,en,ef,old,systems,cal,op,trust,it,out,geom,cfg,folder,counts
     if it==0:
         A=sparse.load_npz(folder/'conditional-integrated-cones-0.npz')
         with np.load(folder/'conditional-integrated-conic-direction-0.npz') as saved:
-            b,units,obj,ids,kid,ag,az,raw=(saved[k].copy() for k in ('b','units','objective','ids','bend_ids','area_derivative','area_column','reduced_boundary_rows'))
+            b,units,obj,ids,kid,ag,az,raw=(saved[k].copy() for k in ('b','units','objective','ids','bend_ids','area_column','area_derivative','reduced_boundary_rows'))
             seed=dict(primal=saved['primal'].copy(),dual=saved['dual'].copy())
         if len(units)!=nvar:raise ArithmeticError('Restored spatial fields differ from the retained model')
         L=np.linalg.inv(np.linalg.cholesky(G0[ids]));meta=dict(points=len(ids),linear_rows=A.shape[0]-6*len(ids))
@@ -44,7 +44,15 @@ def solve(F,G0,hard,en,ef,old,systems,cal,op,trust,it,out,geom,cfg,folder,counts
         A,b,meta=assemble(H,ED,obj,lo,hi,nvar,sparse.csr_matrix(ineq),np.asarray(rss))
         raw=np.array([red(row[-1]) for row in rows])
         seed=dict(primal=np.r_[np.zeros(nvar),float(err.max()),max(0.,r*top-1),max(0.,max(val for _,_,val,_ in rows)-1),max(0.,100*max(v[0] for v in ps))],dual=np.zeros(len(b)))
-    ans,z,dual,slack,ns,secs,logs=exchange(A,b,obj,meta,seed,cfg,out,f'ordered-{it}',counts)
+    if it==0 and cfg.get('accepted_active_subset'):
+        from types import SimpleNamespace
+        with np.load(folder/cfg['accepted_active_subset']) as recovered:
+            z=recovered['primal'];ids_row=recovered['original_row_indices']
+            dual=np.zeros(len(b));dual[ids_row]=recovered['reduced_dual']
+            slack=b-A@z;slack[ids_row]=recovered['reduced_slack']
+        ans=SimpleNamespace(status='Solved');logs=[{'prior_solved_subset':cfg['accepted_active_subset']}]
+    else:
+        ans,z,dual,slack,ns,secs,logs=exchange(A,b,obj,meta,seed,cfg,out,f'ordered-{it}',counts)
     ch=audit(A,b,obj,z,dual,slack,meta);gate=max(ch['maximum_stationarity'],abs(ch['signed_primal_dual_gap']),ch['maximum_primal_equation'],-ch['minimum_actual_soc_margin'],-ch['minimum_actual_linear_margin'],-ch['minimum_dual_soc_margin'],-ch['minimum_dual_linear_margin'])
     sol=z[:nvar]*units;area_col=-ag[:-2]@sol/az
     # Check true first-variation eigenvalues on the exact model material sites, independently of the affine slack.
