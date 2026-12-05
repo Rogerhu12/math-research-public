@@ -520,3 +520,8 @@ The split ordinary marked compact curve now has the exact arithmetic chart u=Ome
 ## R66 — the exact remaining first divided trace
 
 The common Buium–Poonen reciprocity function belongs to the original combined old morphism. The full p^n criterion is now the class of the actual cofactor partial trace Z_q in I/I^2 of one unramified Witt lattice. Its order is exactly the original local derivative's order, using the nonunit Frobenius root and the nonanomalous finite reduction. Chebotarev supplies every required exact depth and full local quotient; no primitive-root conjecture is being assumed. The missing statement is that some actual Z_q escapes I^2 for infinitely many study primes. Nonconstant pointwise values do not imply that their specified cofactor traces span I/I^2. Fixed remote reductions have a uniformly bounded detecting exponent even at split remote places and do not resolve this gap.
+
+
+### R67 后的精确 toric 输入
+
+两原交叉截面已识别在固定 dihedral Artin 包的 norm-one 限制；实际左角色随 n 为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$。它在 n=0 给原两椭圆曲线因子，不等于固定 adjoint 的有限 Dirichlet/Stark 角色。自然 norm-one→full torus 映射为平方，故先保留所有 quadratic norm genus extensions；须逐个付 genus 和，才可把原 jet 认作一个 full toric period。即使此比较完成，仍须证明原普通 Mellin 低阶对无穷多个 p 非零。

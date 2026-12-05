@@ -323,3 +323,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - R65 [实际Schwarz与Serre–Tate标架](results/R65-supplement-the-arithmetic-schwarz-frame-at-split-study-primes.md)：old cyclic isogenies F_j 保同一dz与Igusa Ω，dual用各target主极化而非把degree j同源作polarized iso。中心conjugate CM horizontal空间逐椭圆因子定义；真实frame=(I−tM)ω_Z，KS混项在全germ精确du。Katz3.7/4.3给q11=q22=1、u=Ω²log q12，无双offdiag的2；halfdet section实际Igusa scalar=ΩH(Ω²log q12)，其det平方=Ω²H²。已付ordinary compact arithmetic chart与R65原全measure的同一性，未把它外推为惰F₂ chart或Stark首导比较。
 
 - R66 [同一canonical-lift函数与原全深导数](results/R66-one-canonical-lift-function-and-the-original-tame-derivative-in-an-unramified-lattice.md)：先在真实fine old cover合并全部τ/φ/h权为单一非恒morphism，再取BP函数；同一Φ†适用固定p的全部q/n，special fibre函数降Fp。完整Kummer Chebotarev给正密度exact M=pⁿ∥q+1且Frob_p生成M商（可保旧AP）。partial trace Z_q∈O_n=W(F_{p^M})，Tr Z=0；非单位root r_p给ψ=(F−r_p)log/p及实际E(O_n)/M≅O_n/M。正规基使I/(F−1)²O_n≅Zp/M，原ΔZ阶恰Tr V modM阶；任一Z_q逃出I²即usual primary有限，容许浅层为0。固定remote r即使residue度增长，其原tensor检测指数也由固定CM isogeny范数压住。未证明Z_q跨越。
+
+
+## R67：同一原交叉截面的固定 Artin 包与左右 Gaussian torus
+
+[完整证明](results/R67-the-fixed-left-artin-packet-and-the-two-gaussian-torus-actions.md)。保留 R65 全部 old theta marks，真右 $T_R$ 周期给固定 $\pi_0=\operatorname{AI}_{K/\mathbb Q}\tau_D$ 的 norm-one 限制，projective field 为 $K(\sqrt{30003})$。真左 $T_L$ 第 $n\equiv0\pmod4$ 原 CM jet 的角色为 $\xi_n=\rho_{137}^{2n+1}\tau_D^{-1}$；division places 的 splitting correction 已付，含 3 处 $i\mapsto-1$。以 $\xi_n^{\rm ar}=\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，Rankin 因子正是两原 $L(\psi_d^{2n+1},n+1)$。这一步识别 norm-one 周期；full torus 的 genus 分量尚须另证，不把有限 Artin adjoint/Stark 单位当作原始 Mellin 首阶。global 全核、原刊 scope 已核。

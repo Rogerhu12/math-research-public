@@ -54,3 +54,8 @@ root/global全文审848d19ce7b69d5536638676dc713390979f0db0e；root亲读BP3.5�
 ### R66 发布前补核与终端中断（2026-12-05 14:31 UTC）
 
 全局审查通过同一 Artin–Schreier–Witt 标签 $FB-B=1$；它在所有 $M=p^n$ 的真实原始部分迹上给 $\operatorname{Tr}(BZ)=a\Delta_S Z\bmod M$，保完整阶。此式没有给逃离 $I^2$ 的非零性。终端再次返回 exec-server HTTP 502，当前仅接口可用；用新 main 的树和规则检查后作非强制 CAS 提交，不把接口读数记作 git pull。恢复后继续真实 pull。
+
+
+### R67 固定包与真左角色（2026-12-05 14:33 UTC）
+
+接 original 的完整稿及 global 独审，root 全文核并查 Chan §5.5/Lemma 5.15、Labesse–Schwermer §5.1/Th5.2.2、Deligne–Serre Th4.1 原文。修正 dyadic lower-unipotent 为相同 phase，乘积仍为1；把含混 determinant twist 改为 scalar character composed with reduced norm。补 motivic weight/原 L 因子恒等。R66 已发布 6995269d08efde38a68f8ae62ef76eeb531e5cfd；终端离线期间继续 CAS 新 main，只写本会子树。

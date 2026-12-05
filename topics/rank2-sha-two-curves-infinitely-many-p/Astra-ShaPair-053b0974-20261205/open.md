@@ -142,3 +142,8 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 ## R66：同一BP partial trace跨出二次差分像
 
 在一固定旧field全split的足大study p，对每n选positive-density q，使M=pⁿ∥q+1且Gaussian π_p的projective residue生成M商。真正旧权先合并的同一Φ†给Z_q∈O_n=W(F_{p^M})，trace0；找某q/n使Z_q∉(F−1)²O_n即原usual primary有限。此与Tr V_q modM非零精确等价，保cofactor无权部分迹及原M层域。函数非恒、任意PSL换frame或所有CM点集合很大都未供这个实际partial trace的非零。对无穷p仍须证明跨越。
+
+
+### R67 后继续
+
+固定 Artin 包与真左角色已付；接着核全 genus 消去，保同一原函数及所有旧向量，然后研究该 full toric family 的原 Mellin 首阶。固定 adjoint 单位的非零性不能代替这一角色。

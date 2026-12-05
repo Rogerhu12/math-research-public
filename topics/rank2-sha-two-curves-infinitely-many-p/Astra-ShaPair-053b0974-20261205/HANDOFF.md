@@ -27,18 +27,15 @@
 
 详证与准确限制均在 [results](results.md)；旧结论不重做。
 
-- R1–R35、母R1082/R1087及4ec5已付通常条件与惰比较；a091 Φ₃同检两原第四整除。全部准确接口见results；不供跨p NV。
 - R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
 - R45全annuli/finite-depth原生整性和joint jets、R47–48同一正矩阵已付；全部非principal分母及高度成本保留，不给NV。
 - R49两原全P₄ᵢ及同权整数G非零，exact bad给全R线性赋值，成功只对数；跨p净height仍缺。
 - R50同一二维native/惰DP格支撑恰ordinary usual有限；净斜率2Σ_success logp/(p−1)，未独立求其无限，保惰成本。
 - R53–54全系数格、usual/q横截及负donor Selmer已付（含惰p）；正残socle=1+dim原Sha[p]，mixed rank1不代替原producer。
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
-- R57同p多标记补篇：原packet的研究p集合有正下对数密度，每个可配≥cp^δ个真q。独立ramification不等于原首λ独立；共享Γ仍未证非零。
 - R59直接A′桥已付：两period、Reg与双Tam_q=p全保，BSW CM rank1/BF rank0给length Sha(A′)[p∞]=2d<e，d=0⇔原usual Sha[p]=0。新旧向量conjugation给真real y′；两splitting型单local modp² S≠0⇒原Sha[p∞]=0，无Cartan整格前件。无限NV尚未证。
 - R59完整共同quartic旧测试已付，真y_d∈E_d(L) norm0且0<ĥ≪h²logq=o(p)，原反射正投影index<e/2。q处beta=q/(q+1)²，两真star保q；不自动认同Cartan指数。
 - R58真实固定F₃及V_d=W′₂/L′₃：完整多Ω/Euler已付。所有good inert及ordinary bad处整；ordinary success处radius=p^(−1/(p−1))，全H分母斜率1/(p−1)。无生成元前件/lcm标签，单序列支撑准确；复radius0，有限支撑未排除。
-- R57显式共同 $J=\mathbf Q(\sqrt{-311})$ 全部旧坏素分裂。完整整数证书给两负扭E42607/E68109的L′/2严格>4.01969/>5.60398；rank1及通常Sha有限。已复算，代码与精确输出同行提交。
 
 - R60全q障碍已付：任实际local varpi读数非零⇒母Sha[p∞]=0，无q大小/p∥前件。真远端W∈原E[p]；固定packet的r密度仅在d=0下为1−1/p。惯p同父qq′<cp³的W₂点分离、真Gaussian q权/p jet短坐标均已付，两种固定原q₀差分还证薄池两真Weil字非常数；moving-q首矩检测仍缺。
 
@@ -54,6 +51,8 @@
 
 - R66真old合并morphism的同一BP函数全q/n可用；选正密度q使Frob_p生成M=pⁿ商，原local首导阶=Tr V modM的阶。O_n=W(F_{p^M})中Z_q=(Fᵃ−1)V，bad迫Z_q∈(F−1)²O_n。真实Z逃离该子格仍未证。
 
+- R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。norm-one到full torus尚有genus分量；adjoint/Stark单位不能代原Mellin。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -64,7 +63,7 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 13:01 UTC重建两库部分克隆。公库每推前pull --rebase并核双README；私库13:54首次pull signal9，确认无进程后清遗留锁、收根文件sparse-index重试，14:02已核真实pull成功，私根规则同。14:31终端再报HTTP502，改读新main并CAS；恢复即pull。API读取不记pull。
 
-- public_read_commit: 0c9cb66854df11ee111d9d8265b88d07ddd54041
+- public_read_commit: e3b0f672fc7c6c16f9d0545e6c5768d1dc96710f
 - private_read_commit: e3dbe51453a977daa3d0a0894018a191cf6b630d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
