@@ -125,3 +125,46 @@ def select(clock,q_to_modulus,reference,capacities,material,free_interval,curvat
                 area_quadrature='trapezoid at selected radial knots and held midpoints',
                 conformal_modulus_change_by_definition=0.,physical_surface_changed=False)
     return new,report
+
+
+def enclose_selected_polar_reference(new,cap_parameters,depth):
+    """Outward bounds for the entire particular radial chain, its physical area and both Codazzi means."""
+    from fractions import Fraction
+    from types import SimpleNamespace
+    from flint import arb
+    import r938_correct_a_whole_polar_material_foliation_and_certify_the_gauss_curvature_of_its_reciprocal_radius as fol
+    proof=fol.original.rigorous;old_clock=new.original
+    base=proof.Piece(old_clock.old.old);conf=proof.Piece(old_clock.old.carrier)
+    rec=proof.Piece(old_clock.carrier)
+    knots=np.unique(new.basis.t)
+    # Piece adds one to its scalar and pads three zero controls at each end.
+    # The extra zero in the supplied coefficient row makes the four exact outer zero controls here.
+    proto=old_clock.carrier
+    definition=SimpleNamespace(B=new.basis,knots=knots,co=[np.r_[0.,new.c,0.]],old=proto.old,
+        rk=np.unique(np.r_[proto.rk,knots]),L=proto.L)
+    corr=proof.Piece(definition)
+    edges=sorted({Fraction(0),Fraction(1)}|set(base.knots)|set(conf.knots)|set(rec.knots)|set(corr.knots))
+    area=arb(0);lower=upper=None;latitude=[]
+    for left,right in zip(edges,edges[1:]):
+        for j in range(2**depth):
+            x=left+(right-left)*j/2**depth;y=left+(right-left)*(j+1)/2**depth
+            P,Px,K=base.evaluate(x,y)
+            a,ax,_=base.jet(0,x,y);b,bx,_=base.jet(1,x,y)
+            c,cx,cxx=conf.jet(0,x,y);d,dx,dxx=rec.jet(0,x,y)
+            if not(a>0 and b>0 and c>0 and d>0 and P>0):raise ValueError('A preceding metric is not enclosed positive')
+            l0=base.L/(a*b).sqrt();dl0=-(ax/a+bx/b)/2
+            Kc=K/c-((cxx+(Px/P-dl0)*cx)/c**2-cx**2/c**3)/(2*l0**2)
+            lam=l0*c.sqrt();dp=Px/P+cx/(2*c);dl=dl0+cx/(2*c)
+            Kr=Kc+((dxx+(2*dp-dl)*dx)/d-2*(dx/d)**2)/lam**2
+            logpr=dp-dx/d
+            one,zp,zpp=corr.jet(0,x,y);z=one-1;ez=z.exp()
+            Pnew=P*c.sqrt()/d*ez
+            Knew=(Kr-(zpp+(logpr-dl)*zp)/lam**2)/ez**2
+            area+=2*arb.pi()*Pnew*lam*ez*proof.a(y-x)
+            lower=Knew.lower() if lower is None else min(lower,Knew.lower())
+            upper=Knew.upper() if upper is None else max(upper,Knew.upper())
+            if x>=base.xh:latitude.append((x,y,Pnew,Pnew*(logpr+zp),Knew))
+    B2=proof.a(Fraction(625,81))
+    return dict(radial_cells=(len(edges)-1)*2**depth,curvature_interval=[str(lower),str(upper)],
+                inside_curvature=bool(lower>-B2 and upper<B2),physical_annulus_area=str(area),
+                latitude=fol.original.latitude_window(latitude,cap_parameters),conformal_modulus_change=0)
