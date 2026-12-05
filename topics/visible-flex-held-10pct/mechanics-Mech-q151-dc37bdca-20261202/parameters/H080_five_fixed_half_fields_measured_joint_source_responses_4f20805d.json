@@ -1,0 +1,83 @@
+{
+  "publication": "27e7faf37c8193e2d85c5fa75673c46f0644f49b",
+  "run_id": 47504220341,
+  "job_id": 145624796112,
+  "run_head": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+  "artifact": {
+    "id": 15942924297,
+    "bytes": 215616529,
+    "sha256": "b4a87f773793fb26ac8d261e61930069014cc80c67f27ff3e8482fb71571ce16"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/run.json",
+      "bytes": 27863,
+      "sha256": "becc1675d73a97f53b9e9512e57a2fe9086368a7126284724f84fdd24dbf8da8"
+    },
+    "identity": {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/joint_identity.json",
+      "bytes": 2452,
+      "sha256": "55fdb35c03ff6bdb2cf90563a487f0e949b456d8b935cf0af6f41818d4295e29"
+    },
+    "aggregate": {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/joint_results.json",
+      "bytes": 36689,
+      "sha256": "81443f5eaea3ef27017b6a5b4c0d0cde87d9d584cb28f791277a9f03a0e6fdd0"
+    },
+    "plan": {
+      "path": "parameters/H080_five_measured_half_fields_next_current_source_search_4f20805d.json",
+      "bytes": 14425,
+      "sha256": "101033e266ee126ee6c050c8264aa5f99901dd378abfcf9f1a93f05daaec1353"
+    },
+    "old0": {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a0-a30-a45-actual-i09-to23/output/points/H150_h080-a0-i12/point_result.json",
+      "bytes": 7804,
+      "sha256": "e46a88773a8685ebf584518538c75fa4bad07f299286cdb5067baaa416302411"
+    },
+    "new0": {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a0/result.json",
+      "bytes": 12182,
+      "sha256": "cc826999cbccaf53b5cdd3b41cc7533afee5cbdd8563427c233ff2f526b73a95"
+    },
+    "old30": {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a0-a30-a45-actual-i09-to23/output/points/H150_h080-a30-i12/point_result.json",
+      "bytes": 7752,
+      "sha256": "ae0ee996ffefdb6e78559fd69af0f7863b9bb3bf79acfbe0d4efa146f3dbe0d2"
+    },
+    "new30": {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a30/result.json",
+      "bytes": 12018,
+      "sha256": "1399cfdc2d3abdf93509b4a325ffed386da04cd1c6769320d32aba3dc5eb7120"
+    },
+    "old45": {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a0-a30-a45-actual-i09-to23/output/points/H150_h080-a45-i12/point_result.json",
+      "bytes": 7828,
+      "sha256": "3f135ea1e43726adbc784719d10fea3c4a66899d9974d285929a1267252397e9"
+    },
+    "new45": {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a45/result.json",
+      "bytes": 12073,
+      "sha256": "57544df5b9289070ec288ae7ceca2b24248e97af37a229015265136fe1a887bf"
+    },
+    "old60": {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a60-a90-actual-i09-to23/output/points/H150_h080-a60-i12/point_result.json",
+      "bytes": 7823,
+      "sha256": "16ed0811778d3269cef26837d5c19b84299820f979db77af1437a3dc30410829"
+    },
+    "new60": {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a60/result.json",
+      "bytes": 12072,
+      "sha256": "c2edfe95d3223656b42262ad5c2f3cb6d3b3e150826aea725312c86392eb7136"
+    },
+    "old90": {
+      "path": "results/runs/47249054908/extension-1-H150-h080-a60-a90-actual-i09-to23/output/points/H150_h080-a90-i12/point_result.json",
+      "bytes": 7867,
+      "sha256": "5053273117e634d6ed095918f3ec003f13a233c3293eb1ad415a660805d17c36"
+    },
+    "new90": {
+      "path": "results/runs/47504220341/extension-1-H080-five-half-fields-short-G3-search-on-actual-material-axes/output/fields/a90/result.json",
+      "bytes": 12167,
+      "sha256": "91fd22d0208a3afe7aa433400605891ce69daad21392fd2b4011a8270be6881e"
+    }
+  }
+}
