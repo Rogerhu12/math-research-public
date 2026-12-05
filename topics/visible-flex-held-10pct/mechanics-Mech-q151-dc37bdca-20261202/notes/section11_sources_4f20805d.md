@@ -379,6 +379,8 @@ H150、.8 mm软指与两极同步，从自然态起步每5°到60°的13个点�
 
 增广K65/M9的90°局部折点中心为.002263613375 mm。沿该近满支把厚度增加1%至.002286249509 mm，实测局部幅反力最小处 $C=7.552466998$ mm。G3/G5反力的联合线性余量区间为[+1.7827072,+1.9352735]×10⁻⁸ N，因采样位置偏离 $k=0$ 带来的局部修正约−1.91×10⁻¹⁶ N。该控制附近厚侧反力同号；.99倍邻厚及M11空间的相邻验证仍在进行。[90°厚侧实测](../results/source_receipts/a90_actual_positive_reaction_minimum_above_local_fold_4f20805d.json) · [45°同场折点](../results/source_receipts/a45_measured_coupled_finite_space_fold_center_4f20805d.json) [中心和误差估计](../results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json)
 
+45°沿同一有限空间支从折点厚.00304748972 mm增厚1%至.00307796462 mm。在幅值7.36163922 mm处，双源反力估计区间为[+2.34865,+2.48573]×10⁻⁸ N，局部最小反力仍为正。对45°、90°这两个同空间解，薄侧0.99倍与相邻位移空间仍需各自实场作答。[45°厚侧的双源反力与截面](../results/source_receipts/a45_actual_positive_reaction_minimum_above_local_fold_4f20805d.json)
+
 ### 三种壁厚的去返原表
 
 [.2 mm完整圈](../results/source_receipts/H020_actual_step5_complete_return_to_zero_4f20805d.json) · [.8 mm返至140°](../results/source_receipts/H080_actual_six_return_fields_through140_and_135_stop_4f20805d.json) · [.1 mm去至160°](../results/source_receipts/H010_outgoing160_and_actual_165_iteration65_4f20805d.json)
