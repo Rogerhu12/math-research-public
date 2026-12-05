@@ -1,0 +1,170 @@
+{
+  "schema": "q151-two-actual-held-310-control-row-realizations",
+  "failed_run": {
+    "run": "47541350997",
+    "case": "contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame",
+    "source_sha": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+    "publication": "67c2b8a322e0d724af18ad5a1b71a04a7cb0e077",
+    "manifest_path": "results/runs/47541350997/extension-1-contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame/run.json",
+    "manifest_bytes": 5970,
+    "manifest_sha256": "1350262fb4a022e2a9c89ba93d48df123272ab66644cc7fe7e4b53a2fbbd4e0a",
+    "artifact_id": 15941889420,
+    "zip_bytes": 241806,
+    "zip_sha256": "155be9dafa18a6caeb20df5247c69f5e311b4ed86283164e85b571bfce1b5160",
+    "outputs": {
+      "failure_terminal_spectrum.json": {
+        "bytes": 2578,
+        "sha256": "6d787369834f9472d4ab806ece9cfb2a12d08fa54fa5a5e2d8ad2346de67a3d4"
+      },
+      "field/progress.json": {
+        "bytes": 7051,
+        "sha256": "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4"
+      },
+      "field/terminal.json": {
+        "bytes": 38234,
+        "sha256": "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7"
+      },
+      "pressure_patch_replay.json": {
+        "bytes": 5814,
+        "sha256": "29dfe161876f3513f4f456ff11d2b473f63ca76aa341744d8bf4451c2b83acb1"
+      }
+    },
+    "scope": "The material-window coefficient and derivative replay passed. The subsequent combined frame check failed. The failed archive lacks the current matrix and its separate predicates."
+  },
+  "parent_control_publication": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+  "parent_control_registration": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/output/parent_control_replay.json",
+  "parent_control_document_sha256": "067ae657ce4e440885d33bbdab9dfb87f55f945b80cfc67d3fa3ceccd97a1ee8",
+  "accepted_parent_rows": {
+    "parent_A_raw": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+    "current_A_raw": "39ebe3f1284e12fa2cf95f71c180b1e7707886f9ed32293440a42386b0cb28f2",
+    "original_A_reproduced": false,
+    "measured_kept_rows_relative": 8.731254905336893e-17,
+    "added_rows_relative_to_signed_nullspace": 4.8578609769185683e-14,
+    "normalized_rows_times_W": 1.787420646241185e-15,
+    "retained_W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+    "retained_H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+  },
+  "progress_sha256": "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4",
+  "terminal_sha256": "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7",
+  "implementations": {
+    "contact_H080_sync_return310_original_patch_coefficients_for_terminal_spectrum_4f20805d.py": "989214e635e2a29ec668af57465d1461ae4f074777abca67e92114ac8eaad5ef",
+    "contact_H080_return310_actual2048_retained_terminal_material_tangent_4f20805d.py": "34d6a4859d425c395d87a0ee3578c0ff98e50dcc5cae6b328d3a5b57bf8c6e89",
+    "contact_H080_sync3584_pressure_angular2048_4f20805d.py": "05e9bdcbafead6a8b082694476a90686d74b10dc95311e2c64e0a35af5dc0c1d",
+    "contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "contact_H080_sync_M24_pressure_parent_4f20805d.py": "a083453d74dc704f56793a6be574daa8327b836169685db59444785f53478abb",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b"
+  },
+  "scope": "Record the actual complete seven rows, all combined-check predicates and typed contract differences on this runner. The original strict path remains available on literal equality. A change confined to A requires the original retained rows, natural matrix and permitted columns, 576 added physical row actions, zero support of the 36 pressure columns, actual projected forces, pad loads and separate end moments on independent original source records. Save the resulting spectrum under the verified actual operator. An incomplete or unrelated control change stops before spectral classification.",
+  "original_row_registration": {
+    "path": "parameters/contact_H080_return310_2048_measured_seven_control_realization_4f20805d.json",
+    "sha256": "83c53e701eb05cbaa4ada9b8474f67f0c9bb6a24ca44cbcbfc547c1eb6c66e57"
+  },
+  "previous_capture_before_material_spectrum": {
+    "run": "47546457202",
+    "case": "contact-H080-sync-return310-3584-actual-seven-row-source-2048-spectrum",
+    "job_id": 145756078239,
+    "publication": "00a80f3b69cfd28c577adb2b26df9d080835d90c",
+    "manifest": "results/runs/47546457202/extension-1-contact-H080-sync-return310-3584-actual-seven-row-source-2048-spectrum/run.json",
+    "manifest_bytes": 6485,
+    "manifest_sha256": "e290102c253607f739c43b3afb498aab7e9faf519f2f841edf712ad62126a503",
+    "script": "contact_H080_return310_2048_measured_seven_control_realization_4f20805d.py",
+    "script_sha256": "0f71d1dc1a0542c1c907a5a5f326c9eecb38ca1e26101fc096a22afab9e88def",
+    "source_sha": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+    "artifact_id": 15943613915,
+    "archive_bytes": 316588,
+    "archive_sha256": "3dc3c79e338e6cadcd14a74a8fa9d2b26f5f27cc0487cf1cb095ffe43260a350",
+    "failure": {
+      "bytes": 3107,
+      "sha256": "4dbc997b96dd5fefc0f307f3806de2704fccc1d4719c1cd03032efac079ef1e3"
+    },
+    "captured_rows": {
+      "bytes": 230316,
+      "npy_raw_payload_sha256": {
+        "new_indices.npy": "a98c9ea996020f087e34b43c450e8107d8a4ce3774fb5b6780669b037653cfea",
+        "retained_indices.npy": "d7074dd9ae969776a7d885371555dd7bf977bb3e3cbafd5a72ed418b11e910a3",
+        "rows.npy": "dbfd21d50c4a25dfc67ef25687d0f5a7cca795777df5a3c7ec4dd1c257e4ae31"
+      },
+      "sha256": "9850a578a384304aefc28e04ef1e279ec786fb4273e3caf9aef7c44549c23fd9"
+    },
+    "producer_step": "failure",
+    "retained_field_outputs": {
+      "field/independent/g3t2048/reference_arrays/shell_gradient.npz": {
+        "bytes": 28247,
+        "npy_raw_payload_sha256": {
+          "values.npy": "6626adf03861613bbb8dc3af01e6ba524c71a7d120344d691cb615c512161d98"
+        },
+        "sha256": "eb0ec7f12158ae3150132e8313d477c746bbb45811b942ef6bfd317aba4e67d2"
+      },
+      "field/independent/g5t4096/reference_arrays/shell_gradient.npz": {
+        "bytes": 28238,
+        "npy_raw_payload_sha256": {
+          "values.npy": "a2974a90423b0b82d042967f43e393328298cb6b7532ff922e61c8a907ba0f0a"
+        },
+        "sha256": "4acb3dc07f348f6e110f6e2a438a399537fd37db68a4882c98dcc82d6bacc24f"
+      },
+      "field/progress.json": {
+        "bytes": 7051,
+        "sha256": "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4"
+      },
+      "field/reference_arrays/contact_gradient.npz": {
+        "bytes": 20380,
+        "npy_raw_payload_sha256": {
+          "values.npy": "bfb3d1e0e4ec6c976365973fec46adc9e02cf04303d824fb69c73bd765d7e8f5"
+        },
+        "sha256": "09dbc5333af812a21924ab7525db3b76e34681e4946d6ff7049e7c8e2bad4892"
+      },
+      "field/reference_arrays/contact_travel_gradient.npz": {
+        "bytes": 217,
+        "npy_raw_payload_sha256": {
+          "values.npy": "5e0a91b10f971dc488fa4decbf43b6e310b9dc4cd92c8f964289c5df7dc6e348"
+        },
+        "sha256": "2405e595b9ee0660426ff8d00bec767e1df269ea9456c9d24d6ad412adec2fa3"
+      },
+      "field/reference_arrays/fixed_gap_travel.npz": {
+        "bytes": 209,
+        "npy_raw_payload_sha256": {
+          "values.npy": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        "sha256": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a"
+      },
+      "field/reference_arrays/projected_total.npz": {
+        "bytes": 26633,
+        "npy_raw_payload_sha256": {
+          "values.npy": "0eec72a0daadc52b890c98fd65584e9622d8585220cd831bbb38ae14eba6e700"
+        },
+        "sha256": "9430082559e0f6039dac726ff2de1e55052d9326115a153d7ef587fa82d024b3"
+      },
+      "field/reference_arrays/shell_gradient.npz": {
+        "bytes": 28220,
+        "npy_raw_payload_sha256": {
+          "values.npy": "d70e38e46a555cafc6937d9bbc99a7607385e47bd012b40d75a0b5788e45330c"
+        },
+        "sha256": "00576cf69bd1eb7dedc975fe4f267c64f5859428f3c7eb282fea26e8115483ea"
+      },
+      "field/saved_g5_848a22c95777f35a136de062c5d57f51f2a407843af7d31d1e7c1055f5919f53.npz": {
+        "bytes": 29037,
+        "npy_raw_payload_sha256": {
+          "gradient.npy": "d70e38e46a555cafc6937d9bbc99a7607385e47bd012b40d75a0b5788e45330c",
+          "metadata.npy": "ffc8f2e6a19c43b6e19a48a7470d8f6c7eb4b2956cbea793924a41e19972f847"
+        },
+        "sha256": "3fb08105c6ed1748cec3b7213019871d6ec5307f2834b70c622a8a76ba631f49"
+      },
+      "field/states/90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb.npz": {
+        "bytes": 32334,
+        "npy_raw_payload_sha256": {
+          "d.npy": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "metadata.npy": "d1836dfab5a021132bf8d9e954ac860bfa525eae654c8aafffacb93878ba9063",
+          "x.npy": "848a22c95777f35a136de062c5d57f51f2a407843af7d31d1e7c1055f5919f53"
+        },
+        "sha256": "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb"
+      },
+      "field/terminal.json": {
+        "bytes": 38234,
+        "sha256": "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7"
+      }
+    },
+    "measured_spectrum": null,
+    "scope": "The row archive was written before the size-property exception. No row-validation JSON or terminal Hessian was published. The physical endpoint and its two independent source observations are retained by the original terminal registration."
+  }
+}
