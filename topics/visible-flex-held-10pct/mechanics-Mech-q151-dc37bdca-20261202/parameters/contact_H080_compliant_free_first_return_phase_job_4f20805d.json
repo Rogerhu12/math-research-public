@@ -1,0 +1,24 @@
+{
+  "name": "contact-H080-soft-free-from-natural-A-phase635-out360-return0",
+  "script": "contact_H080_compliant_natural_A_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
