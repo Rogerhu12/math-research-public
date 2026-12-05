@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/D150_actual_half_material_native_axes_and_two_original_source_rules_4f20805d.json",
+    "--plan-sha",
+    "c1d3dafea38a3089539fa4ebe05c2238d96e937d5fdb1ab4fd5e3a9a93faa218",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ],
+  "name": "D150-actual-0-and-90-half-fields-with-registered-source-and-natural-matrix-rows",
+  "script": "amplitude_D150_actual_half_material_native_axes_and_two_original_source_rules_4f20805d.py"
+}
