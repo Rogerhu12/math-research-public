@@ -1,0 +1,33 @@
+{
+  "directory": "results/runs/47496293428/extension-1-contact-H040-soft-free270-2435-pressure-2048-to-4096-source",
+  "published": "c335aa33ee882e7851fc8d643a29a89d9f7ed6b8",
+  "manifest_bytes": 4856,
+  "manifest_sha256": "b35c15c18fee76f92d36756f29944b4c141cec59b0f2648e96011840de5ecb70",
+  "producer": "80780f5bde25536eb2fc014da15c2c7f49a6bbda82b2db665f7d98f55a02b26e",
+  "run": "47496293428",
+  "case": "contact-H040-soft-free270-2435-pressure-2048-to-4096-source",
+  "source": "a35a169df4c10e382e81eb7672bb473b37399255",
+  "archive": {
+    "id": 15931953517,
+    "bytes": 127377,
+    "sha256": "399140512e8a9c8df44ba37c225c1175e5c98bfaaa7565de0f1998066c4667b8"
+  },
+  "members": {
+    "angular_summary.json": {
+      "bytes": 3915,
+      "sha256": "b9e65791e4c995fd595e3ecfe3acbb3677d1b1afc051c8783955b4fbefd51bfb"
+    },
+    "failure_small.json": {
+      "bytes": 4397,
+      "sha256": "5be9c30d798b29c919c24d8a5b736d0656cb594b7267eb95af31b37fe4783ea0"
+    },
+    "field/progress.json": {
+      "bytes": 6928,
+      "sha256": "40759d27b593869a1b97260954c5ca6a7709e5938d4c86ca9063f077cf9c1686"
+    },
+    "field/terminal.json": {
+      "bytes": 22439,
+      "sha256": "293aa80482d8244c9a058e008737f2fff6864d23daaa0478b7c7f9199627d4b6"
+    }
+  }
+}
