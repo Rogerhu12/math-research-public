@@ -204,3 +204,7 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R44：全窗同一p整positive beta模型，degree N/8+O(1)
 
 完整证明：[真正beta窗口模型](results/R44-supplement-one-integral-positive-beta-model-for-the-entire-prime-window.md)。Pfaff把原两sector及所有u,γ保留为同一β(1/2,3/4) Stieltjes M的原系数测试，全部半幂和标量写明。对N/2+2<p≤N，s=(p−ε)/4，局部q_p=ceil(s/2)；s偶用真实Gaussian、s奇用包括零原子的Radau，精确只读μ₀…μ_(s−1)。beta及shifted Hankel行列式逐因子证明其p-unit，避免误读split共振μ_s。用全p⁴系数CRT及dyadic Chebyshev小扰动，得到同一有理G_N=A/D，degree q=ceil((N+1)/8)，全部系数共同den/height exp(O(N))且在每研究p整；char0为q个正实节点正权，所有原H modp⁴保真。同一个无限Hankel在char0 rank q、每p rank恰q_p。这是每p先验rank，尚非原bad条件迫出的额外亏秩。
+
+## R46：nongenerating真实dilation的饱和native整组合
+
+完整证明：[真实整子格](results/R46-integral-combinations-across-nongenerating-original-dilations.md)。对任一ordinary研究p及m个b，删w个wild b后，r1/2的原Y_(b,r,d)存在可扩GL_m(Zp)的饱和整组合子格，余维≤w+r(τ(p−1)−1)+max(0,r−ord_T M_d)。真正χ(b)=1的集合只依赖χ的order；r1/2的负Laurent两项在同阶χ共用，故每order至多r个Zp线性约束。乘共同真实D_b乘积、用R45原annuli及所有正矩，证明这些组合就是同一fixed centered Y，未假设单个nongenerating Y整。全部native translation indices保同系数，full matrix局部GL基变换真实。r2在只知simplezero时仅再加一个principal条件；近满rank不能本身充当bad的额外收益，剩余列估值与全球净预算继续核。
