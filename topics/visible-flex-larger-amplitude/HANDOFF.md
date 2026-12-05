@@ -48,6 +48,7 @@
 - 164148aee67a0a6684df102b999297133806f4b1
 - 1574ae06ecda544380612eec57cd00544065c289
 - 7246bb7b643a4279d6742281024b410a979febf9
+- 831b48c879449c310336ae28b7e990acd07c5699
 
 继续每次pull只读规则差异、立即遵从并记号，至少每小时一次；API快照不算pull。公开提交使用隔离public-publish实际pull --rebase与普通push，NFF立即循环；代理独立mother-publish也真实pull读0e613927…且双README无变。已处理本地R1323与离线API记录的3处交接冲突，双方记录全保。
 
@@ -65,21 +66,19 @@ R1329仅局部轴必要二形尺度E≥ch²/排C⁴及显式三积分线化逆�
 
 ## 正在执行的完整续接
 
-1. **双边主肩。** R1331位于约.22369–.44090的正K区，纯单向椭圆Cauchy延拓不能代替双边返回。同初圈放开12谐波、使用分析式Rvv、真实两边全角位置/导数与曲率受限射击已有两边同时下降的数值步，尚未匹配。材料边圈本身周长与目标有数百ppm差，不能只重标而固定物理边圈。继续共同调整相邻世界、周期与六jet；不另起无关小片。
+1. **双边主肩。** R1335两自由物理边圈尚不接R1330，需共同改变相邻世界和六jet。R1336的105/81片本征距离+reach给真实半转纬口径、周期unknot同余给绕数±1，不需标帽等变。原高K纬SO(3)控制仍只有离散数值，任意连续控制上界未付，且盘约束只属精确GC，不能从1ppm借K误差；另试保腰/帽/A的C²紧支r新输入。
 2. **全局面积。** R1332独立全256角对0280给任意材料图>67.53ppm；R1333另对308片da28给半面积>8.612849928819、任意图>65.62ppm，覆盖R1328/R1330及68c材料后继。原核与16段精确回执齐备。停止两裸物面纯重参数路线，向真正空间步加入面积行。Fermi 65射线原run47555637235工件已取核：s=.25原9射线负面积符号是角混叠，65角+188.63ppm；s=.049稳定约−105.35ppm仍只数值，不用作C⁰界。
-3. **真实联合材料。** 两完整源码199e704e_material_refine.py/dual.py及真EarlyWorld已公开：R1324六接受末57b2b44a…工作.00369155/独立.00386266490；转t≤.99紧支撑后的8f0f80c…留网.00382080445，后进程137退出，无末网/全chart证。新全场应变二次项与R1328完整六jet在同一真实物体接受68c025a…，工作.00373532670/留网.00380065735；额外独立审计待回，全chart仍欠。早gate、帽与waist不改。
+3. **真实空间/材料。** 完整material_refine/dual及EarlyWorld已公开，57b/8f历史在前交接。68c在新增797×252及1588×503网实峰.004088125，高于原较稀.00380066。新真实面积行已有限差分核1.27e−10，空间半步f245a58d…使同两网峰.003745236/.003745685、肩面积超额87.24→46.37ppm；曲率/半径只采样过，连续全chart及全几何仍欠。第二步拒绝，正把新增密网峰加入约束续算。
 4. **精确母体。** R1334绑定run47561696069公共8725/8eec两原回代，实际K48 Lobatto/298节点均约2–3e−16；增幅G=.320334764，原49端峰.00210147。8725真626帽连续Gram≤1.749832e−7，12帽接口全降，但六肩几何接口全增；strict帽失正支拒绝。原134切线工件不重算，新步要同时约束18组物理接口。另一内r小改动在K12/18真Lobatto把G推至约.3701，端峰增到.00711，独立换目标探索，不能混作8cbc固定输入精化。原bf5e宏商不足、闭装配与全部验收继续。
 
 仍欠同一闭实体/同一g整域1ppm、固定输入真正空间/频率/全部时间精化及多个最终共同材料mesh。原bare-.004全部消费、未知/活父和历次未解问题由open及其固定历史链完整保留，均未注销。
 
 ## 保存、发布与恢复
 
-本页压缩前全部细节在[cb2e交接](https://github.com/Rogerhu12/math-research-public/blob/cb2e878981e952e386b787b83c4cbba27f335990/topics/visible-flex-larger-amplitude/HANDOFF.md)。完整输入continuation-inputs、真小NPZ和各回执在workspace，关键代码/状态另保工具会话；/tmp可失，重建有源码身份。环境反复offline及137属于执行中断，不作数学失败。
+[R1331–35前完整交接](https://github.com/Rogerhu12/math-research-public/blob/c7e131eb7b7333101ea915c845a481fe20d9fec9/topics/visible-flex-larger-amplitude/HANDOFF.md)保此前细节并衔接全部旧记录。continuation-inputs、唯一小状态及回执仍在workspace，关键新增源/状态另存工具会话。/tmp可失，offline/137/满盘只算执行中断。
 
-状态dispatch首次自动审批因输入公开授权证据不足拒绝；已核全部数值字段、13公共父及根状态授权，原路径复试获执行但REST限流。reset后同端点实际403 Resource not accessible by personal access token，GET此workflow runs=[]，尚无run；不把权限拒绝当科学失败，不重复无变权限请求。原五精确小状态仍在workspace及上传JSON，普通CLI推送继续；凭据只临时命令行。
+状态dispatch首次自动审核拒绝后，已核全部数值字段/13公共父及根公开授权，原端点复试通过审核；限流reset后实403 Resource not accessible by personal access token，实际runs=[]。尚无成功dispatch，不重复无变权限请求；五原小状态保留，普通CLI推送和push工作流继续。凭据只临时命令行。
 
-题<200000000B，H<10KB，open<30KB，MD<100KB，生成大数据只Actions artifacts。按根15已退8份及Run43/44另10份已完可复算中期，恢复说明在notes/2026-12-06-199e704e-{run42-intermediate-reports,run43-44-returned-intermediates}.md；全部赢家/末态/summary/独立输入/未知活父保留。后批105429B减2996B说明，净省102433B，CLI推2b46fac5…；current母体源码后题199917484B。逐结论CLI普通推，NFF立即真实pull/rebase并核规则后循环。
+题<200000000B，H<10KB，open<30KB，MD<100KB；派生大数据只Actions artifacts。按根15仅退已完可复算中期，全部源参/独立输入/赢家/末态/summary/未知活父保留。四份完整恢复说明统一在notes/2026-12-06-199e704e-前缀下：run42-intermediate-reports、run43-44-returned-intermediates、run45-returned-intermediates、two-r48-intermediate-domain-reports（均.md）。末批38项源参哈希完整核过，R60导航改固定历史。私库无未推文件的本会话克隆缓存在满盘时释放，QUEUE已推身份仍见页首。
 
-Run45另仅退两份已返回非赢家00/01，逐字节/原历史身份与反向解码完整核对，保02–05和全部源/参数/summary/status；恢复说明notes/2026-12-06-199e704e-run45-returned-intermediates.md，报告24080B减说明2160B净省21920B。
-
-另退R48两份已完域诊断，73582B减2077B恢复说明；38项原源/参SHA及两原exit0核过，R60唯一导航改固定历史链接。终态R60/R66、独立源参/resource/manifest均原位。R1331–34详细旧交接固定于d925304ca144f5ea1bcb661987712ce43832ab0c。
+逐结论普通CLI推；每次真pull立即核双README并记录上述完整读号，NFF或ref竞争立即rebase重推，不强推。最新退休批9f8277b576df4ce9fd17ea65865274591f8686f1；R1335 c7e131eb7b7333101ea915c845a481fe20d9fec9。

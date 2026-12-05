@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1336](results/R1336-antipodal-distance-aperture-and-cap-filling-winding.md)**：固定8bb的105/81片精确距离下界，结合reach给真实半转纬的全角口径屏障；完整指定带在自身reach≥.256926且Gram≤1ppm时离轴半径≥.256926。纬圈处于嵌入球即为unknot，Murasugi同余进一步强制半转轴绕数±1，无需两帽等变。
+
 - **[R1335](results/R1335-a-two-boundary-gauss-codazzi-solve-with-certified-physical-annulus.md)**：真61列双边Gauss–Codazzi与单标量全SE(3)周期产生同8bb的完整C²嵌入肩环带；139精确交片Gram≤5.298473e−7、139264有向几何盒通过。两物理边界仍自由，宽区曲率曾超限；完整生成/重建源独立提供。
 
 - **[R1334](results/R1334-two-coupled-original-returns-on-the-enlarged-bf5e-mother.md)**：原K48 Lobatto肩/626帽在公开8725共用新曲线实回，G=.320334764、49原端峰下降，两帽端与全域谱1.75e−7改善；六肩几何接口反而全增，闭接缝与宏20%未付。原run/工件/精确字段身份齐备，strict负支拒绝。

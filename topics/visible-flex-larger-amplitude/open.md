@@ -4,6 +4,8 @@
 
 ## 当前实际接续
 
+[R1336](results/R1336-antipodal-distance-aperture-and-cap-filling-winding.md)把1ppm和同一候选自身reach转成实际半转纬的全角口径必要条件；同一纬若在嵌入球上，轴绕数必须±1。新GC搜寻须保口径、真单绕与曲率，闭SE(3)周期本身不足。高K的Gauss控制盘依赖精确等距方程，不能借有限Gram误差直接作为K误差界。
+
 [R1335](results/R1335-a-two-boundary-gauss-codazzi-solve-with-certified-physical-annulus.md)已给真正双边61列GC场、一个全SE(3)闭合标量及重建物面267e1fae…：全139片连续Gram≤5.298473e−7，完整单绕/嵌入和曲率核通过。它仍只有v约.240–.274；两个物理边圈与R1330的真位置/六jet差明确保留。全正K带不只要周期，还要本体厚度与一次绕数，再做两侧接合。
 
 [R1332](results/R1332-the-total-area-of-the-0280-core-excludes-one-ppm-for-every-material-map.md)以总面积严格排除0280 core上任意材料重参数的1ppm目标：全闭物理半面积>8.612866353353而固定8bb半面积<8.612284761757，最小误差>67.53ppm。只改圈外帽无效；[R1333](results/R1333-the-da28-core-preserves-a-sixty-five-ppm-whole-area-excess.md)另对da28独立给>65.62ppm，覆盖R1328/R1330和同物面68c材料后继。必须真正改变主肩世界。新空间步将使用面积微分这一全域标量，而非把更多材料自由度当作能绕过面积。
