@@ -156,3 +156,11 @@ R21、R22已分别登记#84评论7428962944、7429035286；自动接续提示更
 - 自动接续提示09:39更新成功，保持原计划；当前继续原K_p固定单位比较和真H_Q单矩插值，两个目标未证明。
 
 - 09:41原生R25本地commit 407e0f8e已保存；push之前的pull虽fetch到a5845d3a，却在取得promisor对象db213959da5d2ffdba3e1d867a157ef77e1e9732时磁盘满退出。最近成功actual pull仍845b7bac；按根8/17改小文本API顺推，未强推或清理别会内容。
+
+
+2026-12-05 09:58 台北｜Astra-ShaPair-93e06dda-20261205
+- R25已推5ea0f80a5af0f5350dfdbcd86b05ca32a29624c0，全文blob5626aa4c0a8a42f0ea80b97283d6173d41106deb与本地407e0f8e完全同；#86评论7429555184、#84评论7429555643。本会public副本重建中断后恢复sparse index，09:55 actual pull至9360154ef5951acd007d64f130d43685e709f21e，根/题blob均未变且clean。此前丢失终端输出的c743a8e未冒记为pull。
+- 私库再次pull虽fetch向76b8ada9a，却因磁盘满无法创建origin/main ref目录；最近成功仍22e1ed60b6462ae6b3a35f201c391d647ef311c0。09:57确认free=0；R26按根8/17小文本顺推。
+- R26 root全文独核所有球层simple decomposition、非零层/强近似、固定差值排除有限p、Nakayama整饱和、原period递推、标量射线和移动极Frobenius卷积。另逐项核M=A h−T∂h+c m(0)N及严格一层增广下降，保留h≠0前件。
+- 先行#53 R31的全文已读，未重复其distinct-parameter compact picture。Voight Main Theorem28.5.3、Cai–Shu–Tian §2(2-1)、Wang Def2.8/Th3.4均查原文，所有test的augmentation零有独立公式依据；没有把split Q作惰辅助level raising。
+- 读完FiniteMZV正式Main与全文，准确保留三个固定有理Bernoulli组合的范围。#86 1d03640b已有finite-kernel额外残数全消，已通知arithmetic直接复用，不重算同一Bachmann桥。当前继续原Witt修正和能保usual条件的新整体输入。

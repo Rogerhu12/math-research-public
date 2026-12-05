@@ -63,3 +63,10 @@ R24 removes exact characteristic-zero vanishing for every large ordinary study p
 ### R25: the exact common polynomial, with the old signed rows retained
 
 The complete original first ordinary digit now has the exact expression A₂α Σ_Pγ_P(y(P′)/x(P′))P_p(x(P′)²), P′=[π⁻¹]P, with the same polynomial P_p of degree 3(p−1)/4 for both curves. All Artin–Schreier and high-pole corrections are included. The task is to control these two particular signed values as p varies. A primitive of v at fixed old torsion may be compared with fixed division-unit Fermat quotients, but a single primitive does not identify the full K_p. New H_Q's movable-pole interpolation likewise must not replace the original center a=0 by a free center.
+
+
+### R26: a proved local enlargement and a precise new comparison requirement
+
+All integral tests at the same split auxiliary Q, with the old factors of R18 fixed, preserve the entire original period ideal (H_Q), uniformly over their local depth and including residual scalar Satake parameters. The original usual-primary depth condition therefore propagates through these tests without loss, but this enlargement yields no additional ideal generator.
+
+For the actual angular h, additive logarithmic convolution is invertible when ind_p(p)≠0, a condition compatible with the same fixed-p abelian Gaussian ray. The moved readings remain different: if the actual original order-p projection h is nonzero, their complete ker(ind_p)-orbit aggregation M has augmentation order ord_I(h)−1. It is outside (h), with the strict drop caused by the exact −T∂_T h term. An original arithmetic comparison producing this moved element, or a different generator while retaining the usual-Sha implication, is still missing. No nonzero h assumption has been established for infinitely many study primes.

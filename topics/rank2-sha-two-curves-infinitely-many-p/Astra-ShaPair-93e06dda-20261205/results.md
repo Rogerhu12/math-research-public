@@ -55,3 +55,8 @@
 ## R25 — The complete original ordinary digit as one explicit elliptic polynomial
 
 [Full proof](results/R25-single-explicit-elliptic-polynomial-for-the-original-ordinary-digit.md). On the actual good ordinary reduction, D^p=αD and v=−α⁻¹D^(p−2)x satisfy the full rational identity v∘[α]=k_α−α⁻¹k_α^p. The original R36 cyclic constant term, including its zero mode and endpoint, equals A₂α Σ_Pγ_P K_p([π⁻¹]P), where K_p is explicit and common to both original rows. Exactly K_p=(y/x)P_p(x²), with degree P_p=3(p−1)/4, P_p(0)=0 and leading coefficient α⁻¹. The proof pays the full order-p pole in the algebraic coordinate before taking invariant jets. These prescribed signed values still need an infinitude of nonzero reductions.
+
+
+## R26 — All integral auxiliary-local tests and the actual moved-moment quotient
+
+[Full proof](results/R26-all-integral-auxiliary-local-tests-preserve-the-original-first-residue-ideal.md). In the fixed Gaussian representation of #85 R18, with every old local factor retained, the full periods from all integral Q-local vectors generate exactly (H_Q). The proof covers coincident residual Satake roots: every tree level has a saturated evaluating lattice, and the period recurrence divides only by powers of Q. The augmentation remains zero by the general central-value formula. In the actual order-p quotient, if h=4H_Q mod p is nonzero of augmentation order r, the complete ker(ind_p)-orbit aggregation M of shifted-pole readings has order exactly r−1. Its formula is M=A h−T∂_T h+c m(0)N, retaining the essential term from the zero logarithm argument. Thus this actual whole shifted quotient is outside the original local-test ideal; neither statement supplies original first-moment nonvanishing for infinitely many p.
