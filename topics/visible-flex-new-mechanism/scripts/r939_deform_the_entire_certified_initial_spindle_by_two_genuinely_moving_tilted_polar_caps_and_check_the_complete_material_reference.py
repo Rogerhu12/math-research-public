@@ -81,7 +81,7 @@ class Motion:
             c=(u*arb(self.pose[3])).cos()*(u*arb(self.pose[4])).cos()
             # Use the horizontal axis components directly at t=0.
             a=u*arb(self.pose[3]);b=u*arb(self.pose[4])
-            s=(a.sin()**2+(a.cos()*b.sin())**2).sqrt()
+            s=abs(a.sin())+abs(a.cos()*b.sin())
             d=S*h*(1-(q/h).cos())
             bottom=H-c*d-s*S*q
             low=H-d
