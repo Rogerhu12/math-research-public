@@ -19,38 +19,17 @@
 
 ## 当前已证接口
 
-详证与准确限制均在 [results](results.md)；旧结论不重做。
+完整证明、归先和适用范围见[结果目录](results.md)及[前段目录](notes/results-through-r70-20261205.md)；旧结论不重做。以下保留当前计算所用接口。
 
-- R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
-- R50–59保同一native预算、usual/q横截、largefactor packet与CM整BSD rank1 index桥（详results）。R57给无穷实际study p与负donor；R59 length Sha(A′)=2d<e且d=0恰motherprimary零。原类的非零/primitive供给仍缺，未用母秩二套rank1公式。
-
-- R60任原local varpi非零⇒母wholeprimary零；R62任真双星类非零亦然，保全q/深度/old系数。R61已付原Gevrey/heat与DA独立。原未平滑principal与CM星供给仍缺，详results。
-
-- R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；R86现已补有限（允许非零）⇒Γ≠0；固定p三者等价；原几何归一的精确式v_pΓ=k_t−s_t已付(t≫1)，R89已另校准为2v_pΓ=len通常Sha（有限前提），跨p供给仍缺。
-
-- R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。两惰checker统一杀tors；free格等价唯一trace-zero整原像，任意coboundary不够。未证NV。
-
-- R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch平均/全位radius已付；实际KS/Igusa给u=Ω²log q12及原section的ΩH标架，ordinary整图同源。惰/非principal费用未消。
-
-- R66同一old BP函数的全角、ss极、Witt留数、ST导数与高母点unit均已付；高层无权迹仍是原读数倍数。R78在固定old域装配真行，允许阶数非零minor、有效搜索窗、Mellin节点差和全部阶乘基线均付；有理改号保b个坏head时只剩h=s−b+1行基线。原辅助q半径精确斜率2q/(q²−1)，须对同一列同时核arch/全q预算，净bad不能重复基线。
-
-- R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
-
-- R69固定virtual-unit/Miller diagonal norm检测原global类；R71固定负点division tag保全阶，norm-one端点预算自动配平，仍缺非幂。R70真实inert盘及Euler积分付惰分母½HlogH；不能以改局部条件消成本。详results。
-
-- R72–74原signed GH首壳、真Gaussian差分与普通第二壳已付，保全部old与wild常数；全位预算续R75–77。
-
-- R75–77在cofinite双bad下给相容解析原像及前H分母exp(O(H))；R79/80排有限代数源及非零Dfinite物理源。R81二次tame unit给固定m方向分母exp((2^{-m−6}−o(1))HlogH)，故必无限支撑且无physical共盘正常和；实际∏ℓ>H^{1/3000}。233半阶(209,225)均unit而principal首位均0，不能混同。详results。
-
-- R82 raw同一解共盘C^n且全位分母exp(O(H))；physical首项必须付ℓ^{3n/2}。真正horizontal缩放虽可共盘，其惰分母精确½HlogH+O(H)，对固定原f任意非范数一Gaussian缩放亦成立，不能忽略。
-
-- R84原dyadic式P_d((1+i)z)=R_d(z)P_d(z)²保完整old因子；31/48阶零轨真非挠，不能当torsion Robert divisor。两半类log矩之差=原quadratic unit×log_p2已非零，半和仍是未知M′；完整加性卷积保三变量log余项。
-
-- R85原P的connected除点值已降至K(Q)，固定C后全整且arch一致有界；原cells在反侧barπ除点域，B=C barπ^j μ(cell)全整、逐个高度O(1)，新补篇更给每个复嵌入|B|≤常数，保持全层Parseval与迹。R81族所有unit cells非零；M′=0给原log加权分子的全π理想整除，未给非零和。R87更给真signed等式 barπ^j m_{a,j}=c_{d,p,j}P_d^op(aS_j)，c在固定有限Qi集合且c_{j+1}=(p/d)c_j；same-P由有限Heisenberg与真annuli证明。
-
-- R88原X_{r,j}=p^{1−j}ΣsA_{r+s,j}是真Trace0 primitive，跨层迹乘barπ。除π处无条件全整，反轴成本已全消；M′=0恰所有X全局整，非零时π分母指数j−1−v_pM′精确。任意加常数原像不能替代。新谱补篇给全复嵌入house≪√j p^{3j/4}log(2p^j)，固定p的平均平方≥c_{p,d}j；两者与bad下全整兼容。每层还总有距X≤1/√2的真整原像；仅原Trace0跨层归一检测M′，不能改常数。两整measure原像已装配成固定circle-bundle的低阶分布；真tame径向值必振荡，只其对数均值为X，未得有限θ空间。
-
-- R90原负母Ω^-的首ramified slot已付。完整bounded Mellin P与实际负Heegner族同T阶；坏则P∈T²、b^-_{d,j(p−1)−1}含p^{2+2vpj}。旧R32/4ec5 R9完整anti高度在有限前提使阶恰1，故usual有限⇔P′(0)≠0⇔某e的原系数赋值<2(e+1)。固定锚给同一prime-index两系数特征零相对密度一非零，仍无moving-p浅赋值；限old全split族。
+- R32和旧4ec5 R9保完整 usual Selmer 的 anti-Katz/Jordan 比较。已知 MW 反对称高度非退化；只有在通常 primary 已有限时，完整块才恰为 MW，因而 order=2。不能删去未知 Sha 余商。
+- R43原 signed 截面精确平方、全整measure/annuli、toric θ=(e/2)MM♯已付；233原M′赋值1。R64全部pⁿ原首/双类任一非零即原usual有限，cofinite双bad给共同AP上的1244U_q全张量皆零；其非零供给仍缺。
+- R57共同负311点/有限Sha证书与同q donor供给、R59实际CM rank1整桥已付。R63/83全深整双向量、R86 fixed-p反向及精确 v_pΓ=k_t−s_t、R89有限前提下2v_pΓ=len usual Sha已付；无限primary时Γ=0。非零仍需跨p证明。
+- R65真两原Mellin乘积落disc6紧曲，固定KS/ST标架已付。R66真实old BP函数、惰极/Witt留数、同一ST导数与高母点unit已付；固定原母点的trace仍是未知原读数倍数。
+- R67/68固定Artin包、真左角色及full genus消去保原toric period；R69/71保真Miller与负点division tag，端点预算配平但非幂供给缺。R70原Euler积付惰½HlogH费用。
+- R72–77原GH消零与同一finite jet全位预算保完整wild/old常数；cofinite双bad给兼容raw解析解。R79/80原physical解必须非代数且非D-finite。R81二次tame unit与finite方向分母下界、实际支持乘积下界已付，但非principal。R82同一raw共盘与physical必须付ℓ^(3n/2)、真正horizontal惰½HlogH费用已付。
+- R78同一622 old域的原negative jets、有效minor窗、Mellin节点/全部阶乘、坏head改号及原辅助q半径2q/(q²−1)已付；各位基线须扣净。R84dyadic真非挠余因子与半类差非零已付，半和仍是M′。
+- R85每个原signed cell在反轴除点域全整、全复嵌入一致有界；R87同一原截面的signed两轴互反含全部Gauss相位。R88唯一trace-zero X在反轴完全整，bad恰全局整，非零时π分母精确j−1−v_pM′。其house/能量界、Gaussian常数校准及固定circle分布仍与bad兼容；不能换任意整原像或取振荡radial值作普通点值。
+- R90同一负母完整Mellin P与实际负Heegner族同T阶；在old全split p上，原usual有限恰P′(0)≠0，也恰存在e使v_p b^-_{(p−1)p^e−1}<2(e+1)。bad给P∈T²及所有j的2+2v_pj整除。固定锚只给同prime-index特征零相对密度一非零，未给moving-p浅赋值。新补篇证明所有充分大split p的每个原CM child像均非挠，因此裸Euler primitives的physical radius精确止于首壳；不外推到带nonprincipal可逆项的固定差分。
 
 ## 当前路线与未付处
 
@@ -62,9 +41,9 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 ## 实际同步与规则
 
-18:59再次恢复后公、私重新部分克隆并真pull；公a2b4e139，私2ad18892。三个规则blob未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
+19:19公库恢复后再次partial clone并真pull 41fa1200；私库上次18:59真pull 2ad18892。三个规则blob未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: 4a837a0c2cbcd12a8936837172fd97c88e5d0718
+- public_read_commit: 0ff083ccdae2e8bf675e101b70c0406ef4090d2c
 - private_read_commit: 2ad1889234cdf2ad62c65066560c055164be6377
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

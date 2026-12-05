@@ -336,3 +336,8 @@ R82 后留下的费用现在有匹配答案：每个固定非零 $Z_i$ 是 $\tfr
 ### R90 完整展开与旧条件阶数接合（2026-12-05 18:56 UTC）
 
 全Heegner类到负母完整Mellin身份已付，不再只停在首层Lucas槽。旧R32/4ec5 R9使有限前提下的真实阶恰1，故新源也有固定p双向判据。剩余是对无穷moving p排除两原P′同时为0，等价寻找某e的真实固定系数赋值<2(e+1)。固定anchor的特征零prime-index非零不能代这个本位估计；继续核负母primitive在全部普通、惰及arch位的同一净预算。
+
+
+### 原个别CM点已非挠，完整平均仍待
+
+R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaussian非principal可逆逆算子不受该结论排除，继续核同一physical germ全位条件。

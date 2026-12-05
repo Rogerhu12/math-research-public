@@ -1,0 +1,25 @@
+# Individual split CM neighbours obstruct the unprojected Euler primitives
+
+Let $X$ be the fixed fine old Shimura curve in R90, $K=\mathbf Q(i)$, and $\Phi^-:X\to E^-$ one of its two actual unmarked negative toric maps. Keep its fixed Hodge clearing and all old translates. Fix the geometric component containing the original Gaussian parent $x_0$. The map is nonconstant there: its differential on this disk gives the nonzero local family of the R90 Mellin comparison. Its fixed value $Y_0=\Phi^-(x_0)$ is torsion. For every sufficiently large prime $p$ completely split in the common old field, the following holds at **every individual downward neighbour** $x_{p,a}$ of conductor $p$, before any tame average:
+$$
+                   \Phi^-(x_{p,a})-Y_0\ \text{is nontorsion}.
+$$
+In fact the conclusion holds across all eligible prime-power conductors $p^v$ outside a finite set of conductor values.
+
+To verify uniformity, include the old level, the maps, twists and full marked parent in a single fixed old field $H_0$. CM reciprocity for the downward ray with target carrying the old level puts its point in the compositum of $H_0$ and the old-ray ring-class extension whose variable local factor at the split $p$ is a quotient of
+$$
+ \mathcal O_{K,p}^{\times}/\bigl(\mathbf Z_p^{\times}(1+p^v\mathcal O_{K,p})\bigr)
+   \simeq(\mathbf Z/p^v)^\times .
+$$
+Here $p^v$ is the conductor of the endomorphism order. The construction parametrizes the cyclic isogeny through its endpoint with old level. The roots of unity used to describe the completed Serre–Tate disk impose no cyclotomic level on the global point.
+
+Choose two distinct fixed rational primes $r,r'$ of good reduction, inert in $K$, outside the old modulus. For $(r)$, the rational generator of the corresponding principal ideal is trivial in the displayed projective quotient for every $p\ne r$. Taking a fixed power to clear the old ray component and the residue degrees in $H_0$, the residue degrees at $r$ of the above composita divide one fixed integer $2f$. This is exactly the two-checker proof of [the uniform torsion supplement to R64](R64-supplement-uniform-torsion-and-the-trace-zero-integral-primitive.md); it only uses rational scalars in the variable projective quotient. At the other checker obtain $2f'$ in the same way. Reduction injects the prime-to-$r$ torsion into $E^-(\mathbf F_{r^{2f}})$ and the $r$-primary torsion into $E^-(\mathbf F_{(r')^{2f'}})$. The product of the two group orders therefore kills the torsion for every variable conductor. This argument also applies if $H_0$ and the ring-class factors intersect.
+
+There are only finitely many geometric torsion points on $E^-$ of this bounded order, and each has finite inverse image on the fixed nonconstant component. The old-split descending rays belong to that component: their reductions lie in the disk of $x_0$, and at these good split places the fixed geometric components stay disjoint. The endomorphism orders distinguish different conductor values. Hence a finite exceptional set of conductor values contains every possible torsion image. Subtracting $Y_0$ preserves nontorsion.
+
+In the original ordinary disk write $w=1+s$ and $z=c_p^2\log w$, with the same Hodge unit as R90. Put $J(z)=\log_{E^-}\Phi^-(x(z))-\log_{E^-}Y_0$ at the origin. Its pullback to the $s$-disk is the analytic abelian logarithm of the indicated map and has value different from zero at every $s=\zeta_p^a-1$ with $a$ a unit. Indeed global nontorsion remains nontorsion under the chosen embedding, and the kernel of the local elliptic logarithm over a finite local field is torsion. One may compute it in the completed unramified frame after evaluating the true algebraic point.
+
+For $r_0\ge1$ let $I_{r_0}J$ divide the coefficient of $z^n$ by $n^{r_0}$ for each $n>0$. The radius, in the physical $s$ parameter, of the pullback of $I_{r_0}J$ is exactly $p^{-1/(p-1)}$ at all these sufficiently large $p$. The same holds for the pullback of $\partial_z I_{r_0}J$. On the strict smaller open disk the exponential and logarithm are inverse, and division by a fixed power of $n$ preserves the coefficient radius in $z$. To rule out a larger disk, let $\mathcal E=z\partial_z=\log w\, w\partial_w$. This is an analytic vector field vanishing at every first-shell node. If the pullback of $I_{r_0}J$ extended there on a larger centred disk, $\mathcal E^{r_0}I_{r_0}J$ would vanish at each node. Its actual value is $J$ by the identity on the disk at the origin, contradicting the preceding paragraph. If instead $\partial_z I_{r_0}J$ extended there, apply $\mathcal E^{r_0-1}$ to $z\partial_z I_{r_0}J$ to obtain the same contradiction.
+
+The argument uses individual old marked values. Their full tame sum can vanish, including the unmarked marginal in R90. A fixed difference operator acting invertibly on nonprincipal tame characters has a different local equation. The radius bound here supplies no assertion about such an operator, or about the radius of a different power series in another coordinate.
+
