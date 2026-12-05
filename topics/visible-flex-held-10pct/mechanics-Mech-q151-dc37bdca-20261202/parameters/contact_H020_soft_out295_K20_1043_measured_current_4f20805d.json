@@ -1,0 +1,66 @@
+{
+  "schema": "q151-out295-H020-true-K20-resume-current-G5-correction",
+  "original_producer_sha256": "533b5c0208c9a5342e4c4332d56181b28efd27a3e38fd844c7d3441b4584855e",
+  "original_plan_sha256": "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+  "checkpoint": {
+    "run": "47398014025",
+    "case": "contact-H020-soft-out295-K20-actual-signed-G5-gradient-and-secants",
+    "source_sha": "8dc5ec215b9ac143c56f1e433ee298979b56e26b",
+    "receipt_path": "results/runs/47398014025/extension-1-contact-H020-soft-out295-K20-actual-signed-G5-gradient-and-secants/run.json",
+    "receipt_sha256": "cf768698abdb366fbb6e0b4c3b17c5214f442f9297dc550de6a6d126dfc455db",
+    "artifact_id": 15896834149,
+    "zip_bytes": 14676205,
+    "zip_sha256": "9cbb2f020964c0d6719b458f2e847cf956e1a8c0c6ebc5d03083bada7456f55f",
+    "producer_solver_step": "failure",
+    "producer_plan": "parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
+    "producer_plan_sha256": "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
+    "producer_sha256": "667b8b789aea35b770917bfb3ac9c4fa77c2f2b2c159e71922b6466e6864b0aa",
+    "summary_sha256": "a8d7549fd8d4e016f90c166f3501bc9bad8872a7371c3ab50d0975ddb781903c",
+    "pointer_sha256": "958614a0f2a15fa0a9f80e6456eecebfd1c23774f55df7fa6536ca9cdb4a9afd",
+    "failure_sha256": "9ba9c14c3b763be24a8b238c098deba461c1ed4ae595dddcea74f88b21999faa",
+    "detailed_sha256": "e0f7726ac2dd64a74972e5ce83341a0d72271360e02844c9a2aff268515a6ae1",
+    "endpoint_sha256": "e6177696ec1d4a479044e56792642df233f4b75cf246cb8c006f689f051730b6",
+    "x_sha256": "fb2d82039630e88282357cf1c56153dede7a31c582febb14698f05fd27b26cdf",
+    "d_sha256": "ca00815f73a3b1af7fc102e8c1ae24f0516c67f3c9d3882eb09ac4e0c13e6c54",
+    "target_frame_identity": {
+      "A_sha256": "631d537ccbe838adb44724092907b9ee654db732582cb655a21659f4a02870f0",
+      "W_sha256": "bde92858382a911b29eb9b7fdce2244ed94ef36fad8ec7996e2b5827d513ca9b",
+      "H0_sha256": "e3f48242df2e79c23aa5e5dbb564634c6f88ca0e97982db7ebce20ce96d994ea"
+    }
+  },
+  "loader_sha256": "7ed702d5c8d263d09644d2dc0efe4ad6158d769e8ebd1566dd66edc54b824ab3",
+  "scope": "Continue only the last outgoing 295-degree field at 0.2 mm. Restore the signed 1047-dimensional shell gradient and both spring travels. Use the actual source energy and all 1043 projected forces at trial points. Form a current material tangent and the two moving-contact/spring blocks. Old spectra and the separate returning 295-degree endpoint are not used for this state.",
+  "source_gradient": {
+    "state_sha256": "e6177696ec1d4a479044e56792642df233f4b75cf246cb8c006f689f051730b6",
+    "file_sha256": "9ae9620c4454e52f49d899eb9afc1abda7b21329becde75c734b8c3da1db2ca5",
+    "raw_sha256": "3d1cfdf561812710af684233265a3f815732938bd208aa2d7335313eae2c7eb5",
+    "shape": [
+      1047
+    ]
+  },
+  "saved_optimizer": null,
+  "implementations": {
+    "scripts/contact_H020_true_radial_K20_G5_gradient_continue_4f20805d.py": "19454455d3d619068e50857921f64cecaac0bd42ca6c9cf1a5572d3347c2040d",
+    "scripts/contact_H020_true_radial_gradient_descent_4f20805d.py": "1e9654fc327a0e08b2b6550d424f65c78336b8c02fc20687966c7312bea06dec",
+    "scripts/contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "scripts/contact_saved_secant_source_1245_4f20805d.py": "6ed4e3a20cb7b24645074e0421ae2721679307cb1ab547f5022768b33fd3076a",
+    "scripts/contact_H020_soft_out295_signed_full_gradient_4f20805d.py": "667b8b789aea35b770917bfb3ac9c4fa77c2f2b2c159e71922b6466e6864b0aa",
+    "scripts/contact_held_actual_fine_direction_4f20805d.py": "e91f3447e2e43d5ebc675efb3196e6690af8761353bc823e4b67e6961228ba8e"
+  },
+  "current_tangent_sha256": "e91f3447e2e43d5ebc675efb3196e6690af8761353bc823e4b67e6961228ba8e",
+  "latest": {
+    "g_inf": 0.000832964869347988,
+    "total_potential_J": 0.004008487639847663,
+    "finger_travel_mm": [
+      0.3446828651940395,
+      0.3446828646693712
+    ],
+    "finger_N": [
+      0.34468325844859315,
+      0.34468325792422694
+    ],
+    "proper_pose": true,
+    "source_rule": "g5t512",
+    "next_stage": "Continue current-tangent correction at this actual field"
+  }
+}
