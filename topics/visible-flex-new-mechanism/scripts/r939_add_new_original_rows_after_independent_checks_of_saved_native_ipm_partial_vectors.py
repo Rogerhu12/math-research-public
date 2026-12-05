@@ -48,8 +48,8 @@ def resumed_solver(folder,models,options):
     def solve(A,b,c,bounds,blocks,initial_per_block=0,add_per_block=48,iterations=24,
               feasibility=2e-8,capture=None,emit=lambda *args:None):
         index=counter[0];counter[0]+=1;frame,stage=models[index]
-        with np.load(folder/f'model-{frame}-{stage}-final-selected-rows.npz') as z:
-            initial=np.asarray(z['rows'],dtype=np.int64)
+        with np.load(folder/f'model-{frame}-{stage}-original-full-independent-residuals.npz') as z:
+            initial=np.asarray(z['original_selected_rows'],dtype=np.int64)
         if len(np.unique(initial))!=len(initial) or initial.min()<0 or initial.max()>=A.shape[0]:
             raise ArithmeticError('Invalid retained original row identifiers')
         chosen=set(initial.tolist());n,block_count=blocks;history=[];start=time.perf_counter_ns()
