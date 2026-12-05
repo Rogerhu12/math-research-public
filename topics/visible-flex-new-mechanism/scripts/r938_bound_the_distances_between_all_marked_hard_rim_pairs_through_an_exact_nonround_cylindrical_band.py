@@ -15,7 +15,7 @@ def covered(points, errors):
         ints=[round(float(v.mid())*SCALE) for v in x]
         if max(map(abs,ints))>=4*SCALE:raise ArithmeticError('Integer squared-distance budget')
         # Enclose both the representative and its entire angular cell in the same Euclidean ball.
-        delta=sum((v-a(F(n,SCALE)))**2 for v,n in zip(x,ints)).sqrt()
+        delta=sum(abs(v-a(F(n,SCALE))).upper()**2 for v,n in zip(x,ints)).upper().sqrt()
         rad=barrier.upper(err+delta,SCALE)*SCALE
         if rad.denominator!=1:raise ArithmeticError('Integer covering radius')
         coords.append(ints);radii.append(int(rad))
