@@ -1,5 +1,5 @@
 """Take finite conditional width and height steps with the physical area root eliminated from every work row."""
-import json,sys,hashlib,time
+import json,sys as runtime,hashlib,time
 from pathlib import Path
 import numpy as np
 from scipy import sparse
@@ -61,7 +61,7 @@ def fit(F,G0,hard,en,ef,old,systems,cal,op,trust,it,out):
     return sol,dict(**ch,gate=gate,iterations=ans.iterations,time=ans.solve_time,model=z[-4:].tolist(),status=str(ans.status)),np.array([red(rows[j][-1])@sol for j in (2,5)]),-ag[:-2]@sol/az
 
 def main():
-    cfg=json.loads(Path(sys.argv[1]).read_bytes());folder,out=map(Path,sys.argv[2:4]);op=cfg['conditional_spindle'];t0=time.perf_counter();M=film.Movie(cfg,folder);cap,_,_=M.parent.prepare(1.)
+    cfg=json.loads(Path(runtime.argv[1]).read_bytes());folder,out=map(Path,runtime.argv[2:4]);op=cfg['conditional_spindle'];t0=time.perf_counter();M=film.Movie(cfg,folder);cap,_,_=M.parent.prepare(1.)
     cal=[area.Axis(k,cap,op) for k in (0,1)];rows=[];allsteps=[]
     def emit(kind,**data):
         rec=dict(kind=kind,seconds=time.perf_counter()-t0,**data);rows.append(rec)
