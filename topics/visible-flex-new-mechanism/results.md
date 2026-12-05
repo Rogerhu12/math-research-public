@@ -322,3 +322,10 @@
 - [47543284864 — two large spindle-cap curvature changes and three whole-middle updates](notes/2026-12-05-47543284864-two-markedly-anisotropic-spindle-cap-families-respect-their-own-curvature-budgets-and-produce-excess-bending-in-the-connecting-surface.md). The four protected cap-curvature bounds are below 1.283. The selected connecting surface ends with five fixed-reference errors of .20049–.20252 and curvature up to 1.88021.
 
 - [Full constant-height polar donor comparisons and the marked disk](notes/2026-12-05-47543956329-the-horizontal-donor-comparison-cloud-extends-beyond-the-registered-round-cap.md) records the distinct sample sets, the true registered-jet check and the zero-step stop in 47543956329.
+
+## 2026-12-05：新物形完整材料返回与同初厚度必要检查
+
+- [四个正材料层与全部有限谱载荷](notes/2026-12-05-47541106865-four-positive-material-layers-improve-three-times-on-the-new-physical-movie-and-retain-every-full-spectral-model.md)：新实际物形三时完整谱下降，四真材料层、7完整模型及三独立布局全保。末峰仍约2，未完成固定g。
+- [全部下硬圈相位的必要短弦检查](notes/2026-12-05-47542837156-the-new-all-lower-rim-short-chord-screen-does-not-exclude-the-retained-initial-spindle.md)：复用同475273初体全部旧真点，64相均无d/U>1，不能以此排除该初体。
+- [315新实际点的初体局部极值](notes/2026-12-05-47543700984-new-actual-initial-extrema-retain-a-positive-numerical-thickness-margin-without-proving-the-full-tube.md)：真点对距离3.558004823、新曲率2.806575859，乘积9.985810443<10。局部样本未给全局曲率或reach证明。
+- [17:00完整恢复](notes/2026-12-05-recovery-after-the-new-material-return-and-the-initial-thickness-extrema.md)保上述全部成本、工件、精确源pin与三并行分支新实际输入；root开始复用已付线性化的完整2×2双SOC模型。
