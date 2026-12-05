@@ -1,0 +1,60 @@
+{
+  "source": "47464102611/1/fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/15913523988/eb465c55ed31a3980aa1f166153eea06bf7f7dee5731fb188a916d64ff7a45b2",
+  "same_middle_field_for_both_branches": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+  "prior_h_C": {
+    "G3": {
+      "x_sha256": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+      "state": "points/middle/G3/states/aecfa15a1d69d94711642bf112e1f0118c409a41044f97c5835c8ce134f845a4.npz",
+      "state_sha256": "aecfa15a1d69d94711642bf112e1f0118c409a41044f97c5835c8ce134f845a4",
+      "C_mm": 6.76198212952455
+    },
+    "G5": {
+      "x_sha256": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+      "state": "points/middle/G5/states/e8c6791a6ab3b7a83bbf4fa9d6d5c5d5d26dbae4323c448aa72bcf0723744282.npz",
+      "state_sha256": "e8c6791a6ab3b7a83bbf4fa9d6d5c5d5d26dbae4323c448aa72bcf0723744282",
+      "C_mm": 6.76198212952455
+    }
+  },
+  "witness": {
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_grid_raw_equal": true,
+    "different_native_arrays": [],
+    "native_four_point_rule": {
+      "q_max_abs": 2.220446049250313e-16,
+      "w_max_abs": 7.632783294297951e-17,
+      "side_equal": true,
+      "angular_max_abs": 0.0
+    },
+    "reference_three_actions_relative": 0.0,
+    "ring_error_mm": 0.0,
+    "control_rows_relative": 0.0,
+    "gauge_rows_relative": 0.0,
+    "actual_control_error_mm": 2.6645352591003757e-15,
+    "pose_inf": 3.959055305813308e-13
+  },
+  "actual_G5_full_tangent": {
+    "replay": {
+      "k_N_per_mm": -2.80320216585254e-08,
+      "force_N": -1.6226517055644473e-07,
+      "relaxed_radial_force_N": -1.6218506805392037e-07,
+      "dr_dh_N_per_mm": 0.00034604765365076203,
+      "projected_inf": 7.828709937648669e-10,
+      "energy_J": 1.1035739524620389e-08
+    },
+    "H_sha256": "07a3097edd2f6f13630ad66ccf5fb8e59e22bbc7196262a75b5c431d4f921e9b",
+    "radial_tangent_sha256": "205b719f4909937a52bf4f690dccdf0b0f90e1d03e99a54c94cb091fc859b194",
+    "wall_tangent_sha256": "b0c9855e5df15c1270a8cf116dc41b29f0f3a965a60cbcd9ba11cceff8c9b1f8",
+    "original_full_tangent_reassembled": false
+  },
+  "old_fixed_frame_exact": true,
+  "old_radial_lift_exact": true,
+  "distant_flank_role": "upper",
+  "distant_flank_used_as_field_parent": false
+}
