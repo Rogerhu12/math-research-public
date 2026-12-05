@@ -47,3 +47,44 @@ $$
 follows by completing a square. A discrete Dirichlet minimizer generally gives an upper bound for that minimum energy. A true divergence-free trial flux and outward integration of the last inequality or (2) give the complementary lower bound. If a known immersion $X$ already satisfies $\operatorname{div}(DX\sigma)=0$, the cross term vanishes exactly for every finite change $V$ of zero trace. Hence $E(\sigma,X+V)=E(\sigma,X)+E(\sigma,V)$.
 
 The infimum here allows arbitrary interior maps and constrains only their upper metric. A hard open collar fixes extra data. One can apply the test to the free annulus cut at its two prescribed inner boundaries, while retaining the separate collar metric bound. Attaining this one-sided extension condition still leaves lower stretch, immersion, second-jet matching, a global normal tube, and registration over the whole motion to verify.
+
+## The actual conormals constrain the weak mean-curvature equation at a fixed nonzero tolerance
+
+Along both true open collars assume that the realized metric is exactly $g$. Let $A_g=\sqrt{\det g}\,g^{-1}$, let $n$ be the coordinate outward normal, and prescribe the spatial conormal density $j=DX\,A_g n$ from the two hard surfaces. On a rotational metric $g=\lambda^2dq^2+P^2du^2$ this is $-P T_0$ on the first rim and $+P T_1$ on the second, where both unit radial tangents point toward increasing $q$. For a smooth spatial test $\Phi$ and a divergence-free $F$ set
+$$
+ C(\Phi,F)=\int_{\partial D}\Phi\cdot j\,du-B_f(F).
+$$
+If the actual immersion satisfies $(1-\epsilon)g\preceq I\preceq(1+\epsilon)g$ and each absolute principal curvature is at most $B$, with $0\le\epsilon<1$, it necessarily satisfies
+$$
+\begin{aligned}
+ |C(\Phi,F)|\le{}&
+ 2B(1+\epsilon)\int_D |\Phi|\,dA_g\\
+ &+\sqrt{1+\epsilon}\int_D
+  \|(D\Phi A_g-F)g^{1/2}\|_*\,dq\,du\\
+ &+\sqrt{1+\epsilon}(k-1)\int_D
+  \|D\Phi g^{-1/2}\|_*\,dA_g,\qquad
+  k=\sqrt{(1+\epsilon)/(1-\epsilon)}.\tag{3}
+\end{aligned}
+$$
+Indeed, integration by parts on the actual surface gives the exact identity
+$$
+ C(\Phi,F)=\int_D \Phi\cdot\Delta_I X\,dA_I+
+ \int_D (D\Phi A_I-F):DX\,dq\,du .
+$$
+The first integrand uses the actual mean-curvature vector, whose norm is at most $2B$. Also $dA_I\le(1+\epsilon)dA_g$. For the second integral insert and subtract $D\Phi A_g$. The two singular values of the normalized conductivity $g^{1/2}A_Ig^{1/2}/\sqrt{\det g}$ are reciprocals and belong to $[1/k,k]$. The actual normalized derivative satisfies $\|DXg^{-1/2}\|_{\rm op}\le\sqrt{1+\epsilon}$. Matrix trace duality proves the last two bounds. Thus (3) uses no derivative estimate for the metric error.
+
+When $\Phi=0$, (3) gives the first-order spatial bound. If $\Phi$ is a $g$-harmonic vector test take $F=D\Phi A_g$. The middle integral then vanishes. In the conformal coordinate $t=\int_0^q\lambda/P$ the harmonic fields are the ordinary harmonic functions on the flat periodic strip. For every positive angular Fourier order the two radial basis functions are $\sinh(k(T-t))/\sinh(kT)$ and $\sinh(kt)/\sinh(kT)$, with the linear radial functions at angular order zero. Their conormal boundary pairings use the actual physical positions and oriented tangents at the same material phases.
+
+There is also a sharp joint interpretation at fixed $g$. For numbers $L,H\ge0$, consider a vector-valued map with the given spatial traces and conormal densities such that $\|DYg^{-1/2}\|_{\rm op}\le L$ and $|\Delta_gY|\le H$ almost everywhere. Such a weak map exists if and only if, for every pair of tests above,
+$$
+ |C(\Phi,F)|\le H\int|\Phi|\,dA_g+
+ L\int\|(D\Phi A_g-F)g^{1/2}\|_*\,dq\,du.\tag{4}
+$$
+For sufficiency choose an unknown $3\times2$ matrix $V$ and spatial vector $W$ in the two weak-star compact $L^\infty$ balls $\|V\|_{\rm op}\le L$, $|W|\le H$. To each pair of tests assign the linear functional
+$$
+ (V,W)\longmapsto\int_D (D\Phi A_g-F):(V g^{1/2})\,dq\,du
+                   +\int_D \Phi\cdot W\,dA_g .
+$$
+Its supremum is precisely the right side of (4). The joint image of the two balls in the product of all test coordinates is compact and convex. Excluding the target values would separate by a finite linear combination of tests, which is again a single allowed pair. Thus (4) gives a common $(V,W)$ satisfying every test equality.
+
+Taking $\Phi=0$ implies $Vg^{1/2}-DY_f$ is orthogonal to every divergence-free flux for a fixed lifting $Y_f$ of the prescribed trace. The gradient subspace of $H^1_0(D;\mathbb R^3)$ is closed by Poincaré and its orthogonal complement is precisely the divergence-free fields. The smooth stream approximation above includes the constant radial flux in this assertion. Consequently $Vg^{1/2}=DY$ for the required Sobolev extension. Taking $F=0$ identifies $\operatorname{div}(DY A_g)=\sqrt{\det g}\,W$ and the required weak boundary flux $j$. The gradient bound gives a Lipschitz representative. Conversely integration by parts proves (4) for any such map. These two convex bounds on a spatial map do not impose $DY^TDY=g$. In (3) the lower metric, curvature and fixed hard conormal assumptions come from the actual immersion.
