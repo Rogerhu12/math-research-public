@@ -1,0 +1,25 @@
+{
+  "contract": "99319b1471e270ae70d1ea2f611945755e0b6a9efc6fc6aeed8e6e9726a92186",
+  "six_jet_witness_relative": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "C_S_mm": [
+    4.488711102974449,
+    -1.3990781061333953e-15
+  ],
+  "pose_inf": 6.762857535827637e-14,
+  "geometry_chart_sha256": {
+    "degrees": "c76da95f94dd621346c8fccd43ce43bf5ad7b8dfae1495117088bb075efac7c8",
+    "marker_indices": "834648ceae9c31873542b1adbc0668fb21039ad43c50a7d45318910db18c1dce",
+    "marker_projection": "70ea5d0dd48012bc9e09b9bc3706c65e8bdd5b118a97ec2daffd93e4a52513d7",
+    "transform": "262d40d44b8ade9a3f2cfa1ff8dc982f4db8db24521302e19614117d141a97a2",
+    "inverse": "540ad281e8d1724c9d77a3c9808d5eadd5d3700938c4ae4f69740e72f7b6dcf4",
+    "singular_values": "09cd737d1492afc7e2c1806cf81d99621cfa11d4163a0799d4acf7ddb3a0f7b7"
+  },
+  "old_joint_matrix": "f5bb2c17ca2ebbfe74537ec76cadedf75c86baa5a29f4935104dd84ca4642440"
+}
