@@ -144,3 +144,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1164 后的原门
 
 [首个固定低权的实际 Katz 值与指定素位两位门](results/R1164-the-first-fixed-low-weight-katz-value-and-its-marked-prime.md) 已登记。完整导子、两Galois轨、周期和Gauss因子已支付；下一步需在无穷研究p的具名素位证明 $vD<2$，或同一原中心的非零主项。密度一的全部复值非零本身不足。
+
+
+## R1165 后的原门
+
+[原带符号对数在两 Gaussian 素位的精度及固定驯分歧域中的 wild 迹](results/R1165-the-original-signed-logarithm-and-its-wild-trace.md) 已登记。须在无穷多个不同 p 上排除原类的饱和消失，或证明同一实际整数的几何均值足以击穿双素位下界。平方均值发散、固定 p 的有限字母和存在某个非零有限层本身均不够；不把新参考源与原主导数混同。
