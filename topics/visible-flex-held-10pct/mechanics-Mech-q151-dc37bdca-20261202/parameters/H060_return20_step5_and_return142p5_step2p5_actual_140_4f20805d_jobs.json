@@ -1,0 +1,48 @@
+{
+  "jobs": [
+    {
+      "name": "H060-actual-step5-return20-source-iterate0-to-original-zero",
+      "script": "amplitude_actual_zero_face_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_zero_face_history_step5_4f20805d.json",
+        "--plan-sha",
+        "5fc514d4f08bd8f07980e1397f89785e83a52677c745746a8cb83c4a74bd701d",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "80",
+        "--resume",
+        "47416840103/1/H060-step5-return145-from-actual-iteration1/15905285590/badb4cba8b7217ee47bc05ea4781e89f28fad42074462dce310cfc8411a83cfd"
+      ]
+    },
+    {
+      "name": "H060-actual-step2p5-return142p5-source-iterate32-to-original-zero",
+      "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_iteration_cached_history_step2p5_4f20805d.json",
+        "--plan-sha",
+        "84c7410a8b99ebe028776d70e7c1eea563380f7d3f54c15430b32038256d7f3f",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "145",
+        "--resume",
+        "47416840103/1/H060-actual-step2p5-out177p5-from-saved-iteration1/15904579128/0a3c4c1f297924dfb866230d350fa2f2bf418b3e65140d3549bbe477703ef670"
+      ]
+    }
+  ]
+}
