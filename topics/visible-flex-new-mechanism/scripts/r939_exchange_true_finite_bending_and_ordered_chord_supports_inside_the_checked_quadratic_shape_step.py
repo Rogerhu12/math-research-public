@@ -5,7 +5,7 @@ shortfall. The returned full step must still be checked at its actual amplitude.
 import json
 from pathlib import Path
 import numpy as np
-from r939_solve_many_actual_curvature_inequalities_with_hard_boundary_rows_and_a_checked_quadratic_step import solve_many_curvature_qp
+from r939_solve_the_actual_shape_quadratic_by_whitening_and_checked_nonnegative_projection import solve_many_curvature_qp
 from r939_separate_the_finite_covariant_bending_and_ordered_chord_constraints_for_an_affine_world_change import finite_supports
 
 def solve_guarded_quadratic(H,g,C,b,hard_rows,blocks,maximum_rounds=8,
