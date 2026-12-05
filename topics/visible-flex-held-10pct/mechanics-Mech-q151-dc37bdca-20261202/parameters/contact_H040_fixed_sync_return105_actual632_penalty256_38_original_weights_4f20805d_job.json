@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_4f20805d.json",
+    "--registration-sha256",
+    "92d2d7459aaa26aff8621d767e47838b31f70050d57806c59a0a5ea7b16d5d69",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--weight-source",
+    "{task}/parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+    "--weight-source-sha256",
+    "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
+  ],
+  "name": "contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights",
+  "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py"
+}
