@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-05 从已证的弯臂空间预算到真实多帧改善
+
+[极端弦已证](notes/2026-12-05-47469337657-the-continued-bishop-sphere-has-a-certified-endpoint-chord-and-rejects-all-four-noncircular-section-directions.md)，原纯管收在同一空间球后初径 $<7.03$，同末 $\delta_E>.5974$。[47470446835 的八个新方向和四个接受](notes/2026-12-05-47470446835-four-actual-ambient-shape-and-material-changes-improve-the-whole-bishop-sphere-tensor-while-retaining-the-spatial-budgets.md)同一物理位置的全张量误差实降至 $.25570/.25595$；记录包括八个方向和40个幅度。47471227516从原件升阶后在拟合中显式加入完整空间和两类幅度门，同时以每个真实导矩阵盒角验证过去与新系数的全时管；没有重跑原方向。
+
 ## 2026-12-05 两全臂的Bishop方向与实际多时相改形
 
 [21个不同空间末态](./notes/2026-12-05-47468849233-twenty-one-spatial-bishop-endpoints-preserve-the-curvature-fields-and-select-a-one-third-error-complete-motion.md)后，以已保存的初态和九帧单一母度量继续。已付读数表明 $w=4.67$ 时完整参考误差 $.320151$。旧第一空间步的NumPy布尔量未写出，后继47469337657恢复原件，以有向包围验证末极弦并用二次角谐及更宽实体基求四个新方向。[全时管和逐材两主曲率](./results/R938-spreading-the-curvature-direction-of-both-elbows-preserves-the-whole-tube-and-the-pointwise-curvatures-but-exposes-a-global-intrinsic-shear.md)给物形保证，严格共同度量的真缺口由曲率梯度能量检出。
