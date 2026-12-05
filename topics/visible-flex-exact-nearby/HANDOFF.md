@@ -8,11 +8,11 @@
 
 新结论立即推；nonfastforward立即pull --rebase再推，不强推。实际pull至少每小时，每次核根/题README变化并记读号。H<10KB，log单条≤5行；可再生数组不入库。凭据只用CLI临时环境。保全局代理；三代理gpt-6.2-astra/ultra。
 
-最近一次成功的原生部分clone/pull于2026-12-05 02:31:32 UTC收回执：**45e6d7d993ae6b6ae3dde771f242fb6fcc303cde**。本次两README blob均与已读版相同，无新差异。此前v11两次实读f4d135f095512bd4410426bded30592ac6b7cda7、217a0b4334a59de657e7683e80383569461667fb，成功push da2bbd9cdd2c44087cd8fdefd4224781718ced7c。
+03:08 UTC收回执：v14原生partial clone/pull实读 **d056608422efc6d306f541f231ad0740b0b7f2cc**；推拒后立即rebase成功实读 **b2648e68562d2c7cd3e77468d128125c8fb462b7**。每次两README blob均同已读版，无差异。global 03:05独立实读 **f0226d1164b9ca13cc0b05357c348d8a166b3972**、macro独立实读 **e45d797409ae577de8c0f45026ee934b782f774c**，各自确认两规则无变。前次根v13实读45e6d7d993ae6b6ae3dde771f242fb6fcc303cde及更早完整记录保在[通过R409的公开H](notes/2026-12-05-a95a6ced-handoff-through-r409.md)及递归归档。
 
-根README blob **b9484a599d60e395cafa7258690df32bca330fc2**、题blob **7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**迄今无变。v13显式稀疏仅6个入口Markdown，位置/tmp/astra-exact-a95a6ced-public-v13。02:52 UTC原生状态核对仍502；失败不算pull。每次环境恢复先核存活。
+根README blob **b9484a599d60e395cafa7258690df32bca330fc2**、题blob **7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**迄今无变。v14稀疏6入口，位置/tmp/astra-exact-a95a6ced-public-v14。原生状态提交188326d经rebase为0f5f776512b234de559c75a040944784ee2b4d46；再次推拒即pull，但取promisor对象ENOSPC，后又offline。此未推状态本次按8/17逐文件补交；不把失败pull算成功。恢复先核存活及未推备份。
 
-环境反复offline、/tmp重置、磁盘满和OOM；v12创建.git即失败，不能记成功pull。v11成功push **da2bbd9cdd2c44087cd8fdefd4224781718ced7c**，此前两次实读f4d135f/217a0b4；公开研究的旧成功/失败、备份及待补状态保在[通过R402的H](notes/2026-12-05-a95a6ced-handoff-through-r402.md)及递归归档。旧workspace clone曾缺对象/满盘，勿从旧树直接推。离线继续数学和允许的小文本提交，不等待用户。
+环境反复offline、tmp重置、磁盘满和OOM；旧workspace clone缺对象且head陈旧，勿从旧树直接推。成功/失败、备份和全部补交研究记录见递归公开H归档。离线继续数学及允许的小文本提交。
 
 ## 当前真正缺口
 
@@ -20,7 +20,7 @@
 
 R399直接规定整物理B则返回整C仍须等于同负端C；它没有规定R393的高directional行。R402真实三轨道、R404同轨折点、R405弱根包、R406相同解析metric collar各自都不替代完整C匹配。
 
-R351已有精确闭C²族、grip/D/reach/δE，仅缺有效.05D整像held；其腰β_s>0不能插零K柱。R347全负/周期腰已成，R370局部section中心仍是实际非零d*。R338低96逆、R341全部余逆已成，不重算；保留signed有限头及真实非线性覆盖仍开。R362–368另输入完整正帽仍开。旧全部义务见[原open归档](notes/2026-12-05-a95a6ced-open-through-r397.md)。
+R351/R347/R370与R338/R341的旧成功和剩余义务保在[原open归档](notes/2026-12-05-a95a6ced-open-through-r397.md)及旧H；不重算已登记结论。
 
 ## 已付的同输入几何和分析
 
@@ -42,10 +42,14 @@ R395长柱h=.900/phase=.940窗口，在完整匹配条件下D≤4.432、held>.22
 
 [冻结腰156-bit全Fourier](notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.md)已付全部尾/别名/舍入；不重跑。p0整C0场run47461053303及3脚run47461746284用于R402，原1120处缓存时刻差经run47463388681补终量<6e−18；p−.2新全场run47462763269、改正脚47463063864也完成。它们不付Bθ。
 
-finite的真正全强jet：M8184、J12288、N131072，run47465433312八片覆盖全部时间/角模。packed复FFT的跨分量舍入已发现并在[完整方法](notes/2026-12-05-a95a6ced-negative-jet-verification.md)及paired-roundoff.py补独立账，最终必须用新聚合器，不能原rows直接宣称通过。八片及完整paired补费聚合run47467786293/job145508780048已成功：真‖Q′‖≤.235227876、Q″∈[−1.201688188,1.110939645]、oscQ≤.216148625，严格过R399第二盒。R407（a2491ad）已证明同R395实际C¹,¹根正帽整B达到此真负端；仍缺整个C相等。相对48项的oscδQ≤.0000317319、‖δQ′‖≤.001887614过R405，但δQ″界[−.384642,.336980]未过；仅重聚合的新物理w²加权二阶比较继续，不重跑八片PDE。
+finite的真正全强jet：M8184、J12288、N131072，run47465433312八片覆盖全部时间/角模。packed复FFT的跨分量舍入已发现并在[完整方法](notes/2026-12-05-a95a6ced-negative-jet-verification.md)及paired-roundoff.py补独立账，最终必须用新聚合器，不能原rows直接宣称通过。八片及完整paired补费聚合run47467786293/job145508780048已成功：真‖Q′‖≤.235227876、Q″∈[−1.201688188,1.110939645]、oscQ≤.216148625，严格过R399第二盒。R407（a2491ad）已证明同R395实际C¹,¹根正帽整B达到此真负端；仍缺整个C相等。物理ω^j新聚合47469383313/job145513994164已过R405三门：oscδQ≤.000030209389、‖δQ′‖≤.00188729762、δQ″∈[−.308897410,.261235140]；根独核消项、全时间ω下界及跳账，真根a*C在P0±.085 a.e.内。新Codazzi积分真Q至dyadic的osc费<1.683e−9，至384项<1.824e−8；源/回执继续登记，旧八片未重跑。
 
 global在run47467402872核p=−.08/−.06符号及整个窄p区间的真实log d<0，两端及全四闭盒均已成功：S(−.08)∈[.00026782410,.00040191662]、S(−.06)∈[−.00038126608,−.00024678470]，全p∈[−.08,−.06]的−.062<log d<−.046，真cycle上.939<d<.956；R409（61f7b2a）已登记，充分小R404折点也保严格导数间隙；三条初扫距离D、D/d、D。新极控全C余核与period条件正在推导，不能从有限投影满射直接推全余核消失。[periodized transfer引理](notes/2026-12-05-a95a6ced-periodized-control-fredholm.md)仅在完整实际canonical关系/最慢枝/compact余项等假设下把函数障碍化有限Schur，非本体完整逆。真实G=F³−π在硬弧两翼的二阶/无另固定点、完整两端FIO、全部有限border和非线性覆盖仍开。固定19/4底体的有限正则不能直接套抽象任意高Hs，须付实际conormal空间或更高阶front及其权。
 
-R408（cb78f72）已给同R395真帽响应线性弱估计：|meanδC|≤3216 oscδQ、‖JδC‖≤6379 oscδQ；真实短整数checker成功，根已独核gnomonic恒等式、Green/桥估计和全部常数。继续把真正负端全Q接R405，并选择更高模严格输入减少整个C差；正帽上界和单独两轴不能代替匹配。旧25参48模1.75e−4、新47参48外检.00131、80→96全9.05422e−5且B→C .000265779均非零；完整137参c2cf143…已存。其他课题/外文暂无可直接替换的5% held且3%reach精确对象。
+R408（cb78f72）已给同R395真帽响应线性弱估计：|meanδC|≤3216 oscδQ、‖JδC‖≤6379 oscδQ；真实短整数checker成功，根已独核gnomonic恒等式、Green/桥估计和全部常数。真负端已接R405；用256/384项试帽及R408转费验证同一真Q的首C观测符号，并校正整个C差；正帽上界和单独两轴不能代替匹配。旧25参48模1.75e−4、新47参48外检.00131、80→96全9.05422e−5且B→C .000265779均非零；完整137参c2cf143…已存。其他课题/外文暂无可直接替换的5% held且3%reach精确对象。
+
+**R410**（e1ac386）：同R407真全B帽的根全扇Q(swap)−Q≥.135 cos2θ，热流保序；真球极gnomonic椭圆角点障碍强迫κx>κy。自身quarter严格的真实heat截帽保持整B时，极支紧径向metric对任意有限非零cosine C矩局部开像。根已独核应力、唯一period及全部rim jets；未授统一半径或全C零。
+
+[R409补节](results/R409-narrow-three-cycle-and-strict-normal-angle-derivative-gap.md)已付折点真流W4∞、G∈C3,1和小fold的G″收敛。根的[Abel扫描导数引理](notes/2026-12-05-a95a6ced-parabolic-abel-scan-derivatives.md)以收敛级数付条件C1钟、三扫导数比→d和全周期覆盖；实际二阶负号仍待，高阶FIO不由有限正则代付。
 
 所有完整证明与源见[results.md](results.md)；本页旧全文递归归档，不撤旧义务。持续到同一实际闭族满足全部验收才收尾。
