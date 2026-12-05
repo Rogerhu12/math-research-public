@@ -176,6 +176,8 @@ RECEIPTS = (
      ('batch93_actual_same_control_phase_comparison', 'batch93_wider_meridian_and_two_measured_parents')),
     ("extension_measured_returns_and_batch154_155_manifest_4f20805d.json", "9333757c7f0ebd5edd72d5086318518b07ebbf0ee7a55e6223238b0eeff7b53c",
      ("measured_return295_and_h005_with_batch154_155_requests",)),
+    ("extension_measured_phase_paths_and_batch156_157_manifest_4f20805d.json", "bb67eeccf1fc0958187a979647c2559797a3cfafc2fe1abc6fdee839289c6a55",
+     ("H020_and_H080_paths_D150_fine45_and_batch156_157_requests",)),
 )
 
 

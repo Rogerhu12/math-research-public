@@ -568,6 +568,8 @@ python scripts/restore_completed_optimizer_diagnostics_4f20805d.py
 
 原始 ZIP 下载凭证只从命令行/环境或 Actions secret 传入，不能写入脚本、参数或回执。使用对应运行 `run.json` 的 `source_sha` 检出源码；活动参数只是下一批指针，不能据此重建历史运行。冻结批次为 `parameters/extension_jobs_4f20805d_{initial,second,third,smoke,fourth}.json`，工作流的字节副本在 `workflows/mechanics-q151-extension-4f20805d.yml`。该新工作流仍在执行，与第9节已归档关闭的旧25份工作流分开。
 
+使用小批次收据时，从其中的 `jobs` 按工况名取 `script` 和完整 `args`，保留所登记的前代工件与 `--resume`，将 `{task}/{cache}/{grid}/{out}` 各自替换为本地对应目录，在该运行 `source_sha` 的工程目录以 Python 执行 `scripts/<script>` 及原参数。[第157批的实际入口及参数](results/source_receipts/public_batch_157_inputs_4f20805d.json)。
+
 ### 11.2 手持完整循环与独立读回
 
 以下是第二壳级 H150/0.6 mm 固定指距、另一端自由的完整算例；其他三种边界和0.2/0.4/0.8 mm采用第三批参数中的实际 argv：

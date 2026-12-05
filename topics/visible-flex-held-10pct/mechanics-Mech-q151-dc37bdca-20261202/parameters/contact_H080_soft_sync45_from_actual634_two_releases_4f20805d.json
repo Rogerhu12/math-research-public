@@ -1,0 +1,40 @@
+{
+  "frame_plan": "parameters/contact_H080_soft_sync45_actual_measured_phase_resume_4f20805d.json",
+  "frame_plan_sha256": "6bd4f33fdbb77c3a0048647597d7252a87222ea16ac4321c54bd82e10592e5e9",
+  "held": {
+    "run": "47398254849",
+    "case": "contact-H080-soft-sync-actual-held45-from-final-measured-G5-state",
+    "source_sha": "19b701eb5ab1c88767dd146d88fa59e864e96847",
+    "receipt_path": "results/runs/47398254849/extension-1-contact-H080-soft-sync-actual-held45-from-final-measured-G5-state/run.json",
+    "receipt_sha256": "849b0109160dd349871e98e0b298f672a2f42bb10b67819d7240dac70fcf31d6",
+    "producer_sha256": "dfcb07e8e1dc67bd8e5f6d04c42cca330d0f00ac5e1896d3cc3b8d1e06d6139a",
+    "producer_solver_step": "success",
+    "plan_sha256": "6bd4f33fdbb77c3a0048647597d7252a87222ea16ac4321c54bd82e10592e5e9",
+    "endpoint_sha256": "d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639",
+    "artifact_id": 15892811315,
+    "zip_bytes": 56185,
+    "zip_sha256": "b5ff498ff7da77565ed6b6a92af12a4e5a0ef1dab71edcb1adf12ba595957e9f",
+    "members": {
+      "pre_release_progress.json": "978fd336f2a588d9c8ba545d45ed6bf58d8b1f2d3d419765cf90303a5e2a6f6e",
+      "field/progress.json": "128250809c1f21b72a90157d150dbc8058bf80ebe9adc9bed2b6eb61d78559ba",
+      "field/terminal.json": "c173fc6d3b0a820bd8d0e1e6938c5dbf88cd6d3309d0956a48747c1162f15f46",
+      "field/spectrum.json": "7e712f7273971ef94e52658a1cb29a82104dcd9707585c98b0341f78825c07d7",
+      "field/states/d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639.npz": "d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639",
+      "field/reference_arrays/shell_gradient.npz": "28ffd5f60fc94b4b9116e73d8c82b15bdd412b478f3070a3cee86f820f6235c5",
+      "field/reference_arrays/contact_gradient.npz": "f51fdba729e67efcae92b9244018d5efcbe0e12b72f410fd047e5f4bb4602596",
+      "field/reference_arrays/contact_travel_gradient.npz": "3a025531eee7d6daa686b77a2cae524d92f008934069f634e6f5aa604e1e5d94",
+      "field/reference_arrays/spring_gradient.npz": "e0395a181e5cdc23a7445eba3f88378d6b4f796e5c09014131524f9ee61df2bc",
+      "field/reference_arrays/projected_total.npz": "36bec6382300d887a0d73efbb2ea550f52626434403249d263f180df94bbf64f"
+    }
+  },
+  "control": "45 degrees increasing; two initially compliant fingers and synchronous lower yaw; subsequent releases start independently from the identical augmented field.",
+  "implementations": {
+    "contact_source_releases_measured_4f20805d.py": "3562847915e29f1de764cf894dd5791da460af4c01eb37de585c4aff5f1bd1ae",
+    "contact_source_release_measured_control_4f20805d.py": "81d7ba1421d3936244e082db5cc852ba9afda9a773391c6adde5216c6186b281",
+    "contact_released_pose_tangent_4f20805d.py": "d0d17e709d2c539d7b64f9ffe8df581f717a8a3751533223810783c1f1879900",
+    "contact_source_face_axes_4f20805d.py": "e1256ea2a12e5b0ee163685b134ba0cdbf7031475a995c6727b1c1552e4a5806",
+    "contact_source_path_history_4f20805d.py": "ced3ee64d259a9a1eadcf5b6208ec17e0150711801d8242c7ed8c59292b82df1",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_H080_soft_sync45_release_actual634_4f20805d.py": "8f4f65b4408aa634b80b5461c43f2598b6b6f6462393f7efd27d97fe0552552b"
+  }
+}

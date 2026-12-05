@@ -1,0 +1,39 @@
+{
+  "physical_plan": "parameters/contact_H080_sync_return310_M24_pressure36_4f20805d.json",
+  "physical_plan_sha256": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988",
+  "source": {
+    "run": "47452515898",
+    "case": "contact-H080-fixed-sync-return310-M24-phase3548-plus36-pressure-fields",
+    "source_sha": "585cdebe5288ce66992b1750dc3ee89cd40b782c",
+    "receipt_path": "results/runs/47452515898/extension-1-contact-H080-fixed-sync-return310-M24-phase3548-plus36-pressure-fields/run.json",
+    "receipt_sha256": "6f970ed46a379d8b1600d45b1239597cae53bade4c3be48f4a8a1077782178b7",
+    "producer_solver_step": "failure",
+    "artifact_id": 15904055674,
+    "zip_bytes": 1827671,
+    "zip_sha256": "a27d6e9ec5c1dbf72c27ff7b42f4f057de096c3d1dc8bf762f8b320a216e620e",
+    "members": {
+      "failure_small.json": "4d074894c99c59c8e9068f2e3e8bba0bafbbe4d30081cb44b3d512da68faeee6",
+      "field/progress.json": "1ebd690348eb49eab7e2fb87849ffabf1ca63ee881418998a02a48e6bc691389",
+      "field/saved_g5_f5b770b17a4667fb05e64366831dbac40b00d91aa05ac0245795d5099c42e13b.npz": "039a2754306b92a93015a5e39299a0239852165151155c3f57ebf92abf59024e",
+      "field/states/c88433012709bddc2cce332dddc0f5606b1f87a2e88dbf83ff6b052418ee4f92.npz": "c88433012709bddc2cce332dddc0f5606b1f87a2e88dbf83ff6b052418ee4f92",
+      "parent_control_replay.json": "067ae657ce4e440885d33bbdab9dfb87f55f945b80cfc67d3fa3ceccd97a1ee8",
+      "pressure_summary.json": "f3d8302e0abac532d5fed138bdae28d608ee67ddbc4ad428b52a126be792b478",
+      "reference/identity.json": "803b00cc115fcf333dcb3a3b5e8770468fd0b4ffe3ec570ae264d8bc9ad55d9b",
+      "reference/reference_arrays/cross.npz": "4a9bf9b85194f7014b05d201745187633208d9a185518edcd29ec6030fda8640",
+      "reference/reference_arrays/local.npz": "85cbe2ab2c611e6d06ca1dfe8848ad72ed09188fc3d8d96aa5e58be1978e861d",
+      "reference/reference_arrays/small.npz": "dc0d4f8c02676cbf745b5d987525b750993a67e859b4f2fe6cbc1c1cc9ca863a",
+      "reference/reference_arrays/top.npz": "5d06ac381b31e6dfe409972a2f20d6e021f23bff20de3ae987e198857a04f1c7",
+      "same_state.json": "060148ec14898f31415d15e6ee20d58c4518ee883524a81a13f8348856e0f262",
+      "screen/identity.json": "86ae5e47ede5258f67725453ea8cd31c53b75b8add2573728e3a4c234b2031cd",
+      "screen/reference_arrays/g.npz": "352ac66d81e90fe8d3cb36e9bc701cfbe00654fbf0b5cdaabc461d9ac24f9c79",
+      "screen/reference_arrays/gram.npz": "f183a72096f4333b541c64cd68d5fdea6046a23268c12cd791015d6638f34531",
+      "screen/reference_arrays/source_map.npz": "636abf947b55d5756ce7fc32f45358255c5f3f8ccb46a8c93bf7a327b0f8d631"
+    }
+  },
+  "implementations": {
+    "contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "contact_H080_sync_pressure36_stationary_4f20805d.py": "20822ec71df27726c03bd0a3e8c477b42a859787c6bd6d91327b24149811ccff",
+    "contact_pressure_joint_gradient_descent_4f20805d.py": "ae5dda36b742e964f422fed47f81a71fa3877c59527d20f54ed96f5299ae92a9",
+    "contact_H080_sync_augmented3584_actual_screen_Newton_4f20805d.py": "305fed5a07d6cf84d219852d7319ea7cf30d9362c5a3f086097dce816c3d06a4"
+  }
+}

@@ -1,4 +1,4 @@
-"""Verify the four source receipts before the workflow publishes their manifest pointers."""
+"""Verify each registered source receipt before publishing its manifest pointers."""
 import argparse
 import hashlib
 import json
@@ -19,7 +19,9 @@ def main():
     receipt = json.loads(data)
     task = Path(__file__).resolve().parents[1]
     group = receipt["source_manifest_pending_merge"]["extension_4f20805d"]
-    pointers = group["measured_return295_and_h005_with_batch154_155_requests"]
+    if len(group) != 1:
+        raise ValueError("Expected one manifest entry in this receipt")
+    pointers = next(iter(group.values()))
     for item in pointers.values():
         source = (task / item["receipt"]).read_bytes()
         if len(source) != item["bytes"] or hashlib.sha256(source).hexdigest() != item["sha256"]:

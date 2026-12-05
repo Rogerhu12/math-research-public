@@ -1,62 +1,90 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 157: resume the actual H040 fixed/free 75-degree M12 field and H020 compliant/free outgoing 295-degree K20 field using current material/contact tangents; continue the H080 phase-only history from its own measured 45-degree event and the H020 phase-only history from its actual 150-degree iteration 49 after receiving the accepted prefix through 145 degrees. Preserve accepted fields, original controls and existing convergence gates.",
+  "purpose": "Extension 158: start the H060 compliant/free fine-pad phase-635 history at natural A through 10 degrees, independently release the two hands from the actual H080 compliant synchronous 45-degree phase-634 field, continue the actual H080 synchronous return-310 pressure field in 3584 allowed coordinates, and resume the measured sixty-degree material work using its complete archived G3 source. Publish the D150 step comparison and H020/H080 history updates through the existing source-pointer publisher. All completed equilibria and archived source integrals are reused.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free-out75-M12-1821-current-tangent-from-actual-G5",
-      "script": "contact_H040_fixed75_M12_1821_actual_current_source_4f20805d.py",
+      "name": "verify-five-measured-phase-and-batch156-157-manifest-pointers",
+      "script": "check_measured_manifest_sources_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_fixed75_M12_delayed_frozen_source_4f20805d.json",
-        "--plan-sha256",
-        "9d270c3e56f998c6da9a97cd1bc56858aaafdcf3551309c42ec74147a8f33047",
+        "--receipt",
+        "{task}/results/extension_measured_phase_paths_and_batch156_157_manifest_4f20805d.json",
+        "--receipt-sha256",
+        "bb67eeccf1fc0958187a979647c2559797a3cfafc2fe1abc6fdee839289c6a55",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "contact-H060-compliant-free-actual-phase635-fine-pads-from-A-to-10",
+      "script": "contact_H060_compliant_free_from_natural_A_phase635_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_soft_free_fine_pad_635_natural_path_4f20805d.json",
+        "--registration-sha256",
+        "b26191a8b14e352624f483fa0b1dded7dddf11ebca46942c241aefa9776e412c",
+        "--through-index",
+        "2",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
+        "--kernel-cache-mib",
+        "7500",
         "--tile-rings",
         "4",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/parameters/contact_H040_fixed75_M12_1821_actual_current_source_4f20805d.json",
-        "--resume-sha256",
-        "d8c43ee7323dc0204bb61771403f2ae7128c8db6851c7327bc0d6a316e902fdb"
+        "--minutes",
+        "270"
       ]
     },
     {
-      "name": "contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field",
-      "script": "contact_H020_soft_out295_K20_1043_measured_current_4f20805d.py",
+      "name": "contact-H080-soft-sync-actual634-held45-release-waist-and-polar",
+      "script": "contact_H080_soft_sync45_release_actual634_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json",
+        "--plan-sha256",
+        "6dab8459042c8341277a6d6af19b3568ec08b50e4452c72f2b1e9617f1cd75e8",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "{task}/parameters/contact_H020_out295_K16_K20_on_true_phase_finepads_4f20805d.json",
-        "--plan-sha256",
-        "3fda8467ed185b84ff611079f23aad3f28ee9c8335cae5ede8996b56995c96e9",
-        "--minutes",
-        "270",
         "--kernel-cache-mib",
-        "14000",
+        "7500",
         "--tile-rings",
         "4",
-        "--source-checkpoint",
-        "{task}/parameters/contact_H020_soft_out295_K20_1043_measured_current_4f20805d.json",
-        "--source-checkpoint-sha256",
-        "a6ef93af3e20aa0f24e5b92069c585bec25354f7491b44cc9d37610ac58d0ce8"
+        "--minutes",
+        "270"
       ]
     },
     {
-      "name": "H080-own-45-degree-zero-face-actual-outgoing-and-return-history",
-      "script": "amplitude_H080_actual_zero_face_history_4f20805d.py",
+      "name": "contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen",
+      "script": "contact_H080_sync_augmented3584_actual_screen_Newton_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_sync_return310_actual3584_screen_4f20805d.json",
+        "--registration-sha256",
+        "8b4deadcc860234774818e949e66572d1f68d14502c788d28f08f3c51b0ad985",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "7500",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5",
+      "script": "fold_a60_exact_field_selected_direction_resume_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -65,37 +93,13 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H080_actual_zero_face_history_step5_4f20805d.json",
+        "parameters/fold_a60_exact_field_selected_direction_resume_4f20805d.json",
         "--plan-sha",
-        "9cc81c87a326a5099dea09bca5ef94eedbab73c2fa8dda9c102913f07b5b3cfe",
+        "410a644dab9af1f3db52317693a90c70b0b4eb5fb1c339d111894c2491b23b75",
         "--minutes",
-        "270",
-        "--max-steps",
-        "65",
+        "267",
         "--resume",
-        "47339909482/1/H080-actual-phase-history-saved-prefix-material-increment/15868580857/64590452a8a493ab2c1af5a789f56625b0234c372d5144dbecee0ba0c3b93d1c"
-      ]
-    },
-    {
-      "name": "H020-actual-150deg-iteration49-material-history-continue",
-      "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H020_actual_history_from_40deg_iteration29_4f20805d.json",
-        "--plan-sha",
-        "b3aa0734b0538c00aa920124a50ff472b00ee165ee9759ea1016933fa564dafb",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47398014025/1/H020-actual-40deg-iteration29-material-history-continue/15902589174/657cb1db6a14a2e3ee330a30c2524fc7263c6ed42f81574b243668b0e2e4de15"
+        "47452515898/1/fold-a60-measured-chord-preserved-with-24-fixed-material-tests/15904196148/f0bfb147208f7f9e14c944af21c3b069a30ca746a7f191a94a22e2d27235b807"
       ]
     }
   ]
