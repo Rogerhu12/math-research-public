@@ -224,3 +224,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 单初体精确reheight、十件恢复、LP同矩阵数值fallback、真Armijo与无变化停帧已落代码730e302d/ea1e1eed；不重复旧PDE/路径/镜根。
 - 根全文核过c95f424e任亏格非凸材料水平叶连续等距刚性；一般2D径向依u可改变叶，不作全机制排除。
 - exact475325末面积比1.083775878、9模比1.108124776均待有向积分才可严格转ε界；纯标仅保局部载荷，后续换真实物形。cap91.81396%属旧支持，新reseal初g严格单列。全题继续。
+
+2026-12-05 15:01 UTC — GLOBAL 47533301168/J145715088061, four physical steps from eight LPs at one fixed induced initial metric; two held-out curvatures 1.591515/1.543425 and both opposed-ball penetrations positive. [Five-layout record](notes/2026-12-05-47533301168-four-local-spindle-changes-reduce-the-focal-and-opposed-ball-excesses-on-two-held-layouts-at-one-fixed-initial-metric.md), artifact 15938815317.
