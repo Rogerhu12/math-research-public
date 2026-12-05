@@ -251,3 +251,8 @@ B_H是同一十列image在H维physical格内的index，不是逐n任意Bézout�
 ## R95 普通全盘解析不自动有Petersson能量
 
 compatible tuple的构造保真实局部无限可延，不仅是graded equation；arch纠偏用u^n整体kernel而非s-polynomial冒充全盘。但它没有finite-cover automorphy。source的十个Hilbert前像已被谱排除，故其universal-disk全纯性不能作为Hilbert前像存在的证明。需要直接且真实的boundary norm预算，所有固定period/坐标和denominator仍保。
+
+
+## R96非主角色的真非零仍不是原principal
+
+TYZ只提供所用twists，本文另经全部原old test及split-p pairing把它们接回真实Φ⁻ quadratic值；故新结果不只是抽象L非零。但quadratic角权是惯性order2，原positive两曲的固定unram twist无法更换它。translate母点经weighted trace落E311dp，无权trace回原时消去。任同一原像的分母下界已经保原分子，和R95的O(H^(5/4))上界相容；并不排除principal bad。

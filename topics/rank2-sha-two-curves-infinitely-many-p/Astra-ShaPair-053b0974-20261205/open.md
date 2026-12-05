@@ -371,3 +371,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R95 全球系数兼容已付
 
 同一tuple、所有finite jets和G处整性可同时实现，各复完整unit disk也holomorphic；无需再把系数装配本身当缺口。仍必须从原bad额外性质得到真实边界能量控制或其它global代数限制。当前构造甚至在G空时成立，且只保证exp(O(H^(5/4)))分母，不能推出summable A-analytic size。
+
+
+### R96 quadratic供给后的principal缺口
+
+两原negative quadratic tame值已有同p正密度非零，且真实joint原像有HlogH费用。把它写作p-conductor母点的translated principal值后，加权迹落新的quadratic twist，无权unit迹却为0；不能借此转入原trivial tame Selmer。两曲相差的固定χ_(137·219)在所有大p惯性上平凡，也不把quadratic tame角色改成principal。下一输入须克服这个实际角色/迹差，或给同一principal的新全局限制。

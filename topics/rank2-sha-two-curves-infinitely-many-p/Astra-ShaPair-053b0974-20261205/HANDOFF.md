@@ -39,19 +39,21 @@
 
 - R95去掉quintic权，用同一十个δ_iδ_j：适配physical模型全位log像格指数O(H^(5/4))，保全wild及S位；full local generation的ordinary处usual无限恰全整germ像。全split范围用R94 ε。复Petersson像无条件不含原Ω；新补篇已构同一k系数兼容十tuple：G上全整、各arch完整Schwarz盘holomorphic、prefix logden O(H^(5/4))。仍未升Hilbert解或控制边界能量，arch固定缩放仍O(H²)。
 
+- R96在R81进程加311独立负号，TYZ两个真Rédei rank与原old/split新p toric test给两负母quadratic分量非零。实际点degree有界、formal log估值O(p²)，任固定m方向的原H-jet共同integer denominator有logD_H≳(2^(-7-m)/3)HlogH。此为nonprincipal实际target费用，不是usual成功p。
+
 ## 当前路线与未付处
 
-R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
+R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
 
-R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界，仍不算principal M′。R82改为单侧缩放后，raw原像可共盘正常收敛，physical原像仍必须付ℓ^{3n/2}；任何exp(O(H))分母解均不能有physical共盘正常收敛。继续原AS–Witt/CM星首导与其它实际输入。R78各位基线须扣净。
+R93已付两原同一minor的线性列窗；R95已付真实十列全位index及兼容k系数整/复全盘tuple。继续原边界能量和净算术预算。R96给真实nonprincipal HlogH费用，不能删掉该支或把它移成principal。全部wild、nongenerating、Esplit及固定arch坐标费用保留。
 
-R88–90及finite阶数更正已在API恢复后补同步，实际评论号见[协调记录](notes/coordination-backlog-20261205-1902.md)。R90个别CM非挠补篇已推7be1f8b4；R91与真实图核验继续。
+#85/#84/#86同步及提交号见[协调记录](notes/coordination-backlog-20261205-1902.md)。较早路线和已排除的桥均保存在结果/open/GAPS，不重做。
 
 ## 实际同步与规则
 
-20:10公库重建partial clone，20:13继续真实pull/rebase读7026bdca；20:15后server离线，20:21 API恢复可保存，最后原生公pull仍20:13；19:52私库经显式blob:none浅fetch、只读snapshot checkout后真pull成功c7207498。三个规则blob仍未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
+20:32公库再次partial clone并实际pull成功，读bf3be2a3；私库正在恢复原生同步，最后已确认成功仍19:52 c7207498。两公规则blob已复核未变；离线区间仅API保存，不冒称pull。三个规则blob上次均未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: 579e106baa3a572cb28bfa70b30eab814d26a024
+- public_read_commit: f711d16daa0d7831901e6c07f79229c255562212
 - private_read_commit: c7207498e244e65d226812d1beb6a79f2b063196
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

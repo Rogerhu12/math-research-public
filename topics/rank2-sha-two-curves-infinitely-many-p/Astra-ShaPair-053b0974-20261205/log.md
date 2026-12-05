@@ -372,3 +372,10 @@ literature b01e408f416ea615d26feb8f76bad2960529e311经global原blob全文核，�
 literature c9a3704aeacb635b4b043701ba2b7f2ab8d3fc0e为离线前V8计算blob hash，尚未上传时以三段全文交根/global。两者逐核实际P_e=L_e C_e*、S位unit square、ĝ_n ideal而非principal假设、每阶有限CRT、Koszul ĝ_n ker d整生成及完整形式syzygy。根核arch correction(c_e/η)^n ε_e u^(n−1)du恰改对应x系数，whole-image零；D_H的B^H一次prefix收费。全文限定universal-disk holomorphy，不预收Hilbert norm。
 
 20:23再读#84/#85/#86全评论，新增他会仍仅2e703ca1 clipped-moment等价，无独立成功p下界。R93–R95已同步：#85评论7444782775，#84评论7444782932，#86评论7444783078。最后actual公pull仍20:13、私pull19:52，后续API保存明记非pull。
+
+
+### 2026-12-05 20:33 UTC — R96原负quadratic真正非消失
+
+original正式定本d65b6178b2b39f42ee6968257dbd8a1213088a9a已在恢复的native共享盘读全。根/global逐核新增311 Kummer独立、137负三点rank2和219负五点rank4、TYZ刊版Th1.4/Cor1.6的analytic而非仅congruent结论。根实际重读R59 main52cb8685完整old-test、CST刊版Th1.6与p2553局部变体；新split-p邻点φ(2)配对真非零。same-old每项reduction同center，χ和0，故无需乘残余群阶；field degree≤fixed·2和ample moduli height给v_p log≪p²。根核真实physical有限jet积分尾及同一D_H对全Cheb primes累计，δ/3未用额外平均L估计。
+
+20:32公库再次实际partial clone/pull读bf3be2a31805f9e2df06262e632a3035abdab821，root/topic blob未变；私库恢复pull仍运行，未提前记成功。

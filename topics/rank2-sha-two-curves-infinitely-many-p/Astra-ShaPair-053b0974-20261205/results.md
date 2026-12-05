@@ -251,3 +251,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R95 补篇 — 同一k系数十tuple同时装配
 
 [完整证明](results/R95-supplement-one-compatible-global-tuple.md)。对原Ω在任一实际可全整求逆的好位集G，可选同一代数系数tuple，所有H和所有v∈G均整，各arch在完整Schwarz盘holomorphic，共同prefix分母log≤O(H)+2Σ_(v∉G∪S,n≤H)min_i v(γ_i^n−1)logNv=O(H^(5/4))。用真实commuting syzygies保全local extendibility，逐阶有限CRT与Minkowski kernel rounding，再用u-monomial零像修正保整复盘。它在G空时亦成立，故不提供Petersson有限覆盖下降或边界norm上界；bad可免的full-generation预算至多O(HlogH)。
+
+
+## R96 — 两原负母的quadratic非消失与真实共同分母下界
+
+[完整证明](results/R96-negative-quadratic-components-and-the-true-joint-denominator.md)。在R81进程再加(311/p)=−1，以两个实际Rédei矩阵和已刊TYZ证明E_(311dp)两负twist均analytic rank1；逐old新向量及split p非轴球的真实CST pairing保证原完整Φ_d⁻的quadratic toric点非挠，未套正定对象。该点定义域次数有界、直接reduce0、ĥ≪p²logp，故v_p log≪p²。真同一H-jet原像的正整数clearing D_H被quadratic root和迫liminf logD_H/(HlogH)≥2^(-7-m)/3。对每行及任何含一个固定差分的word皆成立；这是实际非齐次target费用，非裸symbol。principal M′仍未付。
