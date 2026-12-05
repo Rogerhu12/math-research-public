@@ -465,3 +465,13 @@ global原连续真族已严格具全τreach .7315、D0<7.052653、同末δmat>3.
 新单容量首试47467750669/J145508658799和多κ首试47468608951/J145511453937均在源清单把PROJECT前缀加两次处失败，科学入口尚未进入，0新科学求值/0新PDE/0新方向，无summary/数值工件。公开[定位故障档06fe62a2/a9d392e6](notes/2026-12-05-two-new-physical-inputs-fail-before-scientific-evaluation-and-the-project-relative-manifests-are-corrected.md)保精确范围，不能计作科学结果。已修相对路径：真正单容量47468983386/J145512672787，trigger daa68888ec02010fd1cf72f441f1b15206175851；真正多κ47468985981/J145512680823，trigger54c909756646d3756f06a0a13bbe6e6013c32ce6，已进入实际求解步骤。前者不重474631原场，后者不重474660八向；QP两解析例/LP对偶/KKT及实幅四图单调门均随唯一新输入保存。
 
 Native86在02:44:08实际pull并核双README/私根/QUEUE，02:44:10实际push成功，详[同步档](notes/2026-12-05-native86-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)；未有规矩变化。全前态f9017f6b/f8812102。新的global连续改轴速全管214a2fab/0a0cfde2主已全文审；原中柱B=0的证明不套拟合缩柱，所有路线继续实际共g/全τ/精化。
+
+## 2026-12-05 03:17 UTC：两条新物理实返与联合几何接续
+
+47468985981六个不同实际方向，14幅接受6步；四完整布局最大κ2.761923→2.703756，边界e .219234→.215779，硬六不变，但完整有限D下4.792884/法球最高+.032197未过。实际134列（不是配置最多136），4硬DN+48κ行，所有LPρ0/对偶检查0；FD目标1.83e−7、52行1.19e−9。唯一[正式实返](notes/2026-12-05-47468985981-six-new-many-peak-steps-lower-the-true-complete-grid-curvature-and-boundary-defect.md)1bb4a2d4/3528b42b，工件15911776041，完整字段/方向/费用均在档。
+
+47468983386新单容量物形，6方向52幅只4极小取，κ2.000054→2.037863用近r=.49预算，√R13.74455→13.74350；R、√R和完整目标实际双FD均通过预门，14新测场/10伴随均保存。唯一[正式实返](notes/2026-12-05-47468983386-the-one-capacity-physical-adjoint-passes-but-the-four-small-world-steps-use-the-curvature-margin.md)7102816e/bff80ebc，工件15911257119。有限球负不替代连续reach余量。
+
+下一唯一新径向读47471895280/J145522184840：输入3efa7256/d10bf49e、入口b82caa60、trigger09a22bb6；仅恢复以上末容量场，新增64/128/256区间径B样条及sin²容量权有符号角矩/H4。旧degree14 R不能统称角向缺陷；0旧PDE/几何/旧拟合重算。下一真实空间47472404134：输入bee1f618/3a36ca37、入口603272de、wf1420003b、triggercf21e29d；从多峰末完整体继续D/两符号法球硬行，实际整节点对三最大和四网κ都须下降，两个已付QP样例不重跑。
+
+Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README及QUEUE本行未变，03:07:28推921b297a；[回执](notes/2026-12-05-native87-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)a850c551/c78e43bb。HANDOFF完整旧态存56aea3c2/8c7d6295，现按所有实际枝进展继续；没有完成对象。
