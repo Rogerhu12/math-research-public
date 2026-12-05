@@ -110,7 +110,7 @@ def main():
                 obj=beam.Beam(t['raw'],t['speed'],o);top=cap.copy()
                 raw,den,env,pole_height=beam.envelope(obj,lower,original,cap,pose,shift,iph,M)
                 top[1]=np.nextafter(float(pole_height.lower()),-np.inf)
-                if top[1]>1.60:raise ValueError('The fixed 25/8 hard turn budget requires H<=1.60')
+                if not pole_height.upper()<check.a(Q(8,5)):raise ValueError('The fixed 25/8 hard turn budget must include the entire pole interval')
                 trial=dict(index=t['index'],speed=t['speed'],clock_checks=[],pole_height=str(pole_height),envelope=archive(f'rigid-section-phase-{i}-{t["index"]}.npz',
                     costs=np.array(raw),scale=den,field=t['raw'],speed=t['speed'],phase=ph))
                 rep['finalists'].append(trial);save()
