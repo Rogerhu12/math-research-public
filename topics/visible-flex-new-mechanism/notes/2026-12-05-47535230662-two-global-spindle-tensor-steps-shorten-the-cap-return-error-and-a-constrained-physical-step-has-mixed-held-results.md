@@ -1,0 +1,23 @@
+# Two global tensor changes reduce prescribed cap-position discrepancies; one physical step gives mixed held-out results
+
+**Numerical result.** The fixed material metric remains the actual initial metric of run 47531319779. Three new full-path systems were assembled; the first two give accepted changes to the second-form field. On eight complete cap-to-cap paths at six time stations on each of two layouts, the coordinatewise RMS of the six terminal rotation and position residuals falls from 1.071289 to 1.004823. The largest position discrepancy falls from 6.255435 to 5.934890. The largest rotation discrepancy rises from 2.670482 to 2.704846 radians. These units enter the least-squares objective without a conversion of radians to length. No full closure or upper-cap weld follows from these observations.
+
+The same 39600-by-990 Cartesian connection matrix and its 4702536 nonzero entries were reused from run 47534442839. Changing the shape targets gives a right-hand-side change of Euclidean norm 2.631632. A constrained physical solve adds 869 genuine metric, curvature and opposed-ball rows with a small quadratic penalty relaxation. This is a numerical softening of those linear inequalities. Its greatest final normalized linear violation is .00006374. All geometry and both metric eigenvalues are read again at the finite physical amplitudes. One actual Cartesian step at \(1/32\) passed the two working layouts. Two of the three independent layouts have larger metric errors than before the step, and two have increased opposed-ball penetration.
+
+| Layout | Fixed metric error before → after | Maximum physical curvature before → after | Opposed-ball penetration at .716 before → after |
+|---|---:|---:|---:|
+| Working 0 | .185314 → .184501 | 1.523501 → 1.520515 | .007860 → .007790 |
+| Working 1 | .184494 → .184514 | 1.526680 → 1.523656 | .007666 → .007557 |
+| Independent 2 | .184531 → .185547 | 1.520948 → 1.517265 | .007666 → .007683 |
+| Independent 3 | .185913 → .185314 | 1.591515 → 1.575281 | .007848 → .007705 |
+| Independent 4 | .184515 → .185782 | 1.543425 → 1.543907 | .008124 → .008220 |
+
+The table gives whole-layout sampled maxima over all stored physical times. The worst of the three independent metric maxima drops from .185913 to .185782, while the worst penetration rises from .008124 to .008220. The original physical input remains available for comparisons where its handling of contact is preferable.
+
+For the shape-form problem each material correction is a product of a diagonal stretch of determinant one and two shears of determinant one. The finite correction has zero support on both true caps and vanishes at time zero. Every path carries its full spatial rotation and position; derivatives include the cumulative lever of every later edge. A directional check on the complete working returns precedes the first solve. Three rounds considered seven finite amplitudes each; \(1/16\) and \(1/64\) were taken in the first two rounds. The third round accepted none. Peak working target curvature increases from 1.746055 to 1.761403. Terminal physical curvature and target second-form curvature are separate measurements. On the three independent path sets, the largest final position discrepancies are 5.948526, 5.887493 and 6.193741.
+
+The physical step moves the actual positions and material derivatives while holding the entire initial immersion and both moving hard caps fixed. It inherits the initial diameter and hard-pole displacement witnesses of the original frozen-reference input. Global rolling, closure of the material connection, and a fixed-metric sequence with uniformly vanishing error remain unresolved.
+
+GitHub Actions run 47535230662, job 145721039124, attempt 1; trigger ae1dbf26ea2b8f17574b2f4e13421298ac4a3a4d, source ba8d0d15aea09253e47e266fcc77faa8d97fa30a, configuration SHA-256 6cc6b74fca70cc751e704c461ee562a1750c63464fbb8e4b6f15c8f3fe5a0f8c. The scientific step took 42.069219491 seconds including imports. Archive 15939510670 contains 140103965 bytes, SHA-256 86b0e8b4998a9b3ba5ea56509df95a1d1e5b3a9009b40edacc056b8e23048e37. The 257880-byte summary has SHA-256 7b2ae6ac5098cfe467228223c377f6fce21e90e797cbfb453507e109c7de801a. The full path matrices, accepted congruence coefficients, fitted tensors, constrained Cartesian direction, normalized rows, full physical fields and path endpoints were saved.
+
+[Previous Gauss-compatible shapes and paths](2026-12-05-47534442839-exact-gauss-shape-targets-match-the-two-spindle-caps-but-develop-to-different-poses-along-eight-crossing-paths.md) · [Whole-path and physical solve](../scripts/r939_fit_eight_complete_cap_pose_returns_on_the_fixed_spindle_metric_and_reuse_the_actual_cartesian_connection_matrix.py)
