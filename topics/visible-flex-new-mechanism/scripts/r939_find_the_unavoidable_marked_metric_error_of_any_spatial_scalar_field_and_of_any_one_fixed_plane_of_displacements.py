@@ -3,7 +3,6 @@ from pathlib import Path
 import hashlib,json,sys,time
 
 import numpy as np
-from scipy.optimize import minimize
 
 
 def fields(path):
@@ -34,7 +33,7 @@ def directions():
     return np.asarray(faces)
 
 
-def cover(P,records,depth):
+def cover(P,depth):
     # Choose finite material sites only. Any of their lower bounds applies to the full labeled map.
     base=directions();best=0.;hist=[];eps=np.finfo(float).eps
     # Normalized positive convex hulls of the vertices cover the spherical triangles.
@@ -155,7 +154,7 @@ def main():
                 c=c/np.linalg.norm(c)
                 for q in (scalar_floor(P,c),np.einsum('i,nij,j->n',c,A,c)):
                     idx.update(np.argsort(q)[-12:].tolist())
-            idx=np.asarray(sorted(idx));a=plane(A[idx]);b=cover(P[idx],None,op['depth'])
+            idx=np.asarray(sorted(idx));a=plane(A[idx]);b=cover(P[idx],op['depth'])
             a['selected']=idx[np.asarray(a['selected'])].tolist()
             with np.load(folder/f'angular-scalar-world-{lev}-{j}.npz') as zz:Tex=zz['T'][idx];Gex=zz['reference_G'][idx]
             rat=exact_witnesses(Tex,Gex,P[idx],idx)
@@ -166,9 +165,12 @@ def main():
                      x=float(x[E.argmax()]),u=float((u[E.argmax()]-j*np.pi/32)%(2*np.pi))),plane=a,all_one_direction=b))
             np.savez_compressed(out/f'fixed-plane-witness-{lev}-{j}.npz',local_index=idx,x=x[idx],u=u[idx],P=P[idx],A=A[idx],current_e=e,
                 eig=lam[idx],plane_weights=a['weights'],plane_witness_indices=a['selected'])
-            if lev==op['levels'][-1]:selected.append((P[idx],A[idx]))
+            if lev==op['levels'][-1]:selected.append((P[idx],A[idx],Tex,Gex,1000000*j+idx))
     P=np.concatenate([f[0] for f in selected]);A=np.concatenate([f[1] for f in selected])
-    emit('one_direction_for_all_retained_times',dict(plane=plane(A),one=cover(P,None,op['depth'])))
+    rat=exact_witnesses(np.concatenate([t[2] for t in selected]),np.concatenate([t[3] for t in selected]),P,np.concatenate([t[4] for t in selected]))
+    (out/'exact-stress-all-selected-times.json').write_text(json.dumps(rat))
+    emit('one_direction_for_all_retained_times',dict(plane=plane(A),one=cover(P,op['depth']),
+         exact={k:dict(epsilon_lower=x['epsilon_lower'],lower_rational=x['lower_rational'],terms=len(x['weights'])) for k,x in rat.items()}))
     emit('complete',dict(seconds=time.perf_counter()-clock,files=[dict(name=p.name,bytes=p.stat().st_size,
        sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(out.glob('*.npz'))]))
 
