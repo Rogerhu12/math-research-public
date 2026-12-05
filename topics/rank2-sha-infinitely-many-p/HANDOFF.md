@@ -6,7 +6,7 @@
 
 固定一条 $E/\mathbf Q$，证明秩至少二，并证明无穷多个不同素数的整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限；允许先固定有限族再抽屉。有限样本、相对群、更多固定 $p$ 等价式均不完成。
 
-[纯四倍子序列前交接](HANDOFF-before-pure-fourth-subsequence-20261205.md) 逐字保存全部原公式、证明链接、规则及读点，并连到更早旧档；[results](results.md)、[open](open.md)、[GAPS](GAPS.md) 保留所有已证结论和未解输入，不重做。
+[五类固定行前完整交接](HANDOFF-before-five-fixed-rows-20261205.md) 逐字保存全部原公式、证明链接、规则及读点，并连到更早旧档；[results](results.md)、[open](open.md)、[GAPS](GAPS.md) 保留所有已证结论和未解输入，不重做。
 
 当前两局部代理处理真正共同矩阵的整操作；global_frontier 专职完整 $C_q$、固定有限族和其它全局输入。**不能把每个素数的局部矩阵当同一全局行列式，也不能把总矩为零当各条件块奇异。** 主目标前继续 open，不停在阶段报告。
 
@@ -61,31 +61,43 @@ d_n=\sum_{l=1}^4 C_l(P)P^{l-1}\gamma_n^{4-l}b_{ln}
 \quad\Longrightarrow\quad
 \log\operatorname{LCD}(d_1,\ldots,d_J)\ge(12-o(1))J\log J.
 $$
-普通 $q$ 上的真实 $D^q=H_qD$、最低位进位及两区间贴近末项全已付。第四项唯一存活，估值精确为 $-v_q((24n)!)$。此下界不依赖任何 Sha 假设，不是指定 minor 的分母下界；正式命题也不依赖替换 $\pi=P/\gamma_n$ 的插值断言。合并源不能按 weight one 省掉实际 factorial 成本。
+普通 $q$ 上的真实 $D^q=H_qD$、最低位进位及两区间贴近末项全已付。第四项唯一存活，估值精确为 $-v_q((24n)!)$。根另在四样本原文证明 $v_p d_h<4\iff v_p\kappa_p<4$：$Dt=1-3z$、$[\pi](t)\equiv t^p$ 给 $\gamma_h\equiv\bar\pi$，再分别模 $p^3,p^4$ 换 $\pi$ 为 $p/\gamma_h$。分母下界独立于此插值与任何 Sha 假设，亦非指定 minor 的分母下界。合并源不能按 weight one 省掉实际 factorial 成本。
+
+## 真正共同矩阵中的五类固定行
+
+[双侧四次差](notes/2026-12-05-five-fixed-hankel-rows-and-a-two-sided-fourth-difference.md) 已给实际行操作。令 $p\equiv1\bmod24$、$H=(p-1)/24$、
+$f_j(n)=(24n)_{\underline{4-j}}b_{4n}$，负指标补零，$A_{j,p}=(jp)!/p^j$。则
+$
+\mathscr D_p(r)=\sum_{j=0}^4(-1)^{4-j}\binom4j\bar\pi^{-j}A_{j,p}p^j f_j(r+jH)
+\in p^4
+\quad(-e+4\le24r<p).
+$
+真整个 Sha 坏时 $\mathscr D_p(0)\in p^5$。在固定矩阵 $M_{(j,a),k}=f_j(a+k)$ 中，这确是五行的共同线性组合，系数不依赖列。正侧 factorial cancellation 和负侧 falling polynomial 使全部调和/Γ校正由四次差消掉；根全文核。**尚须把中央这一位变成同一非零 minor 的额外秩亏，单个位置为零不充分。**
+
+[原 raw 导数矩阵](notes/2026-12-05-raw-original-hankel-operations-and-their-conditional-blocks.md) 的合法双侧 monic 操作已付：$a_n=D^{6n}g(O)$ 的 Hankel 复上界 $6s^2\log s+O(s^2)$，惯性/分裂处各有 $3s^2\log s+O(s^2)$ 的已证整除，领先恰相配，次级常数未知。规范化后实际矩阵是各 tame 残余类的 conditional moment blocks；原四阶零只给这些块的总矩消失，第一层实际各块在密度一素数仍全非零。不能从总和零直接报整矩阵降秩。
 
 ## 已付的几何实现与预算边界
 
-[正权四块](notes/2026-12-05-positive-mellin-weights-and-four-tame-blocks.md)、[两全导数](notes/2026-12-05-two-pure-derivative-traces-at-the-original-conductor.md) 给 $12B_1+B_2$、$9C_2+4C_3$ 的完整五位迹，只余 $\pi^3Z_3,\pi^4Z_4$；[两 Hermite 中心](notes/2026-12-05-two-hermite-centres-for-the-original-fourth-digit.md) 算清两位余式与旧 Frobenius 商；[单二扭点中心](notes/2026-12-05-one-centre-for-the-complete-original-fourth-digit.md) 把所有旧极点消掉。它们仍是同一原值，不是额外收益。
+全部旧公式和逐条原证明见上述完整交接。正权四块、两全导数、两 Hermite 中心、单二扭点中心和原点唯一系数核都保同一原值。严格整 $p$-typical 坐标的来源已根核 Crew (2019) §§6.1.3/6.2.1；前四块只用 $w=X+X^p/\pi$。不得把形式反指数代入 $w(T)=0$。
 
-[p-typical 坐标](notes/2026-12-05-a-p-typical-coordinate-for-the-complete-original-test.md) 已付严格整同构，根直接核 Crew (2019) §§6.1.3/6.2.1。前四块只用 $w=X+X^p/\pi$；不得把形式反指数代入 $w(T)=0$。[原点唯一系数核](notes/2026-12-05-the-original-fourth-digit-as-one-origin-coefficient-kernel.md) 已付逆幂 Hermite 与 finite-part 分布，核为固定 $B^{-3}$，$B=\sum(2/3)_jz^j/(j!(6j+1))$。必须用正向 distinguished quotient；临界圆的无限负 Laurent 尾换序会丢数据。旧 ray/Frobenius 商不再是四样本入口的缺口。
+新 [有限 Hermite 边界](notes/2026-12-05-the-finite-hermite-boundary-in-the-two-honda-modes.md) 已用 $v_p(z)=1/(8h)$ 圆上的真解析单位 $S=\pi B/\Psi$ 和正向 distinguished quotient 算清全部两位修正，恢复同一 $I_3-5\pi I_4/3$ 阈值。根核完整 Gauss 最小项、商的第一 lift、头尾有限补偿和最后两种估值分情形。无限负 Laurent 尾换序仍非法，旧 ray/Frobenius 商不再是此入口的缺口。
 
-[R1145](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md)/[R1146](results/R1146-the-original-branch-constant-vector-has-denominator-growth-71-over-35.md) 的原向量共同分母常数为 $36/35,71/35$；[旧规范首位](notes/2026-12-05-canonical-three-angular-coefficients-have-superlinear-denominators.md) 有 $\limsup\log\operatorname{den}(I_p)/p=\infty$，不控制所有同余替换。[共同窗 Abel 芽](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md) 的六节点完整读原四位，真实 shifted Hankel 非零且归一绝对值至少 $e^{-O(r^2)}$，不能套离散 $-3r^2\log r$。
-
-[原 Robert 轨道](notes/2026-12-05-a-growing-first-layer-rank-of-the-original-robert-orbit.md) 有 $\gg\sqrt p$ 个真模 $p$ 方向；[互反模式](notes/2026-12-05-reciprocal-original-hecke-modes.md) 给密度一 $\gg\log p$ 个非中央单位主元；[整 Schur](notes/2026-12-05-an-integral-central-preserving-hecke-schur-complement.md) 真消元保中央四位，余量仍有非中央单位范数。均不指定原中央非零。固定域同窗迹、四列、两中心 beta、R1135 点深度及各 cap 边界按旧档保留。
+R1145/R1146 原向量共同分母常数为 $36/35,71/35$；旧规范三角首位 $\limsup\log\operatorname{den}(I_p)/p=\infty$，不控制全部代表。共同窗 Abel 芽给六节点完整门，其 shifted Hankel 已证明非零且归一绝对值至少 $e^{-O(r^2)}$，不能套离散 $-3r^2\log r$。原 Robert 真模 $p$ 轨道有 $\gg\sqrt p$ 个方向，互反原 Hecke 模式有密度一 $\gg\log p$ 个单位主元；实际整 Schur 保中央四位，残量仍有非中央单位范数。它们均未指定中央非零。固定域同窗迹、四列、两中心 beta、R1135 点深度及各 cap 边界按旧档继续。
 
 ## 规则和同步
 
 根 README blob b9484a599d60e395cafa7258690df32bca330fc2；题 README 36f50420c011fb3fe8778771f7f93e56311d674e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每小时至少真 pull；每次比较根/题 README，有变只读 diff 即执行。新数学计算仅公开 Actions；美元数学分隔符；单条结论即推；非快进立即 pull/rebase 后重推，不 force；不改根 LOG。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实 pull：2026-12-05 02:14:44 UTC，已读 fee00b10637bc0bdc58f4a1b7368c251ebe6017d；两 README diff 空。
-私库真实 pull：2026-12-05 02:14:38 UTC，已读 6d92b79881e1139167c41b87ae3730ad08570712；根 README diff 空，QUEUE 本会话状态已核。
+公开真实 pull：2026-12-05 03:11:08 UTC，已读 b2648e68562d2c7cd3e77468d128125c8fb462b7；根/课题 README 无未读变化。
+私库真实 pull：2026-12-05 03:05:38 UTC，已读 a4c0fa423f01d2cdb0cdf28d40d3330200de8617；根 README 无变，QUEUE 本会话已登记。
 <!-- END_NATIVE_RECEIPTS -->
 
-私 QUEUE 登记058255bfb14eab444a9486fd2eafb2accffb747a。private receipt 是 scratch/math-research-latest-pull.json；publish_rank2.py 与 pull_private_rank2.py 执行真 pull。02:44、02:51、03:00 UTC 原生命令创建均遇执行端502，未冒充 pull；恢复即补。重连可能抹 /dev/shm，保 workspace/store 与已发稿继续。凭据仅命令行。
+私 QUEUE 登记058255bfb14eab444a9486fd2eafb2accffb747a。private receipt 是 scratch/math-research-latest-pull.json；publish_rank2.py 与 pull_private_rank2.py 执行真 pull。02:44–03:00 UTC 执行端502后已于03:05/03:07补成两次真 pull，规则未变。重连可能抹 /dev/shm，保 workspace/store 与已发稿继续。凭据仅命令行。
 
 <!-- NATIVE_PULL_READ_HISTORY -->
-此前全部读点逐字保留于纯四倍子序列前交接及旧档链。
-- 2026-12-05 02:14:38 UTC：private 6d92b79881e1139167c41b87ae3730ad08570712，根 README diff 空，QUEUE 已核。
-- 2026-12-05 02:14:44 UTC：public fee00b10637bc0bdc58f4a1b7368c251ebe6017d，两 README diff 空。
+此前全部读点逐字保留于五类固定行前交接及旧档链。
+- 2026-12-05 03:05:38 UTC：private a4c0fa423f01d2cdb0cdf28d40d3330200de8617，根 README diff 空，QUEUE 已核。
+- 2026-12-05 03:07:35 UTC：public f0226d1164b9ca13cc0b05357c348d8a166b3972，两 README diff 空。
+- 2026-12-05 03:11:08 UTC：public b2648e68562d2c7cd3e77468d128125c8fb462b7，两 README diff 为空。
 <!-- END_NATIVE_PULL_READ_HISTORY -->

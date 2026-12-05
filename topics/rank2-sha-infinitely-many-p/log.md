@@ -7,3 +7,5 @@
 2026-12-05（Asia/Taipei）｜同轮续：四个原meromorphic系数的两位门用直接Mellin差分闭合，根核Wilson归一、(2,12)/(0,6)消元及两种估值情形；继续同一真实源跨素数矩阵，不再沿用已消去的积分核障碍。根直接读Crew (2019) §§6.1.3/6.2.1付LT来源；Chang–Xiao原最新范围与旧记录一致，数值高度桥不当定理。归档完整交接，主目标仍未完成。
 
 2026-12-05（Asia/Taipei）｜同轮续：真全Sha无限⇒Mellin四阶零⇒四权同时整除，根直接核CLS原文；pure B4无穷真极、无界非零主Hankel阶与−12s²log s上界已完整发表并根核。合并四源的实际共同分母≥(12−o(1))JlogJ亦根核双区间carry证明；不把它当指定minor下界。继续同一矩阵的真正中央额外收益，保持rank-four校准；原生命令03:00仍502，API不计pull。
+
+2026-12-05（Asia/Taipei）｜同轮续：五fixed-row的双侧Δ⁴已完整发表并根核，真坏中央多一位尚未转完整minor秩降；raw导数Hankel实际两处领先整除恰匹配arch，conditional blocks与总矩的区别已证。固定有理d_n精确保门、有限Hermite全部两位补偿另各发表。03:05:38私库/03:07:35公开真pull成功，全部README diff空、QUEUE保持本会话；读点记H。

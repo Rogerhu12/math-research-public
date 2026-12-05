@@ -114,3 +114,11 @@ $$
 [纯四倍 Hankel](notes/2026-12-05-nonzero-principal-hankel-minors-of-the-pure-fourth-subsequence.md) 已证 $B_4=\sum b_{4n}Z^n$ 有无穷真正简单极；每个固定 shift 的主 Hankel 有任意大非零阶，无须先证明有界缺口。实际离散谱给 $\log|\det|\le-12s^2\log s+O(s^2)$。仍须在这些同一非零 minors 上建立坏素数整除净收益，不能只凭每个 $p$ 的单系数条件赋予整张矩阵秩降。
 
 [合并四源分母](notes/2026-12-05-factorial-denominators-of-the-combined-four-mode-source.md) 对固定 $\gamma_n=3[w^{6n}]z$、$P=6n+1$、$d_n=\sum C_l(P)P^{l-1}\gamma_n^{4-l}b_{ln}$ 证明共同分母下界 $(12-o(1))J\log J$。真实普通进位使第四项唯一存活；这排除该代表的 weight-one 预算，未下界指定行列式的余子式抵消。全 Sha 假设并未参与此分母下界。真 rank-four 的同 $j=0$ 源亦满足上述普遍 Mellin 条件，最终矛盾必须使用实际 E17 源或新的固定有限族约束。
+
+## 五类固定行的双侧整差分
+
+[新共同矩阵](notes/2026-12-05-five-fixed-hankel-rows-and-a-two-sided-fourth-difference.md) 以固定 $f_j(n)=(24n)_{\underline{4-j}}b_{4n}$、$j=0,\ldots,4$（负指标零）为五类行。在 $p\equiv1\bmod24$，相差 $H=(p-1)/24$ 的五行经固定于列的显式 scalar 组合，整个 $-e+4\le24r<p$ 窗口同属 $p^4$；真全 Sha 坏只在原中央另给 $p^5$。完整正负两侧 proof 已根核，未使用调和数依下标的伪 row operation。下一步必须把这一中央额外位接到同一非零 minor；对角位置零本身不降秩。
+
+[raw 原导数矩阵](notes/2026-12-05-raw-original-hankel-operations-and-their-conditional-blocks.md) 的 arch 上界和 split/inert 已证整除均明确，$6s^2\log s$ 的领先量恰相配。实际规范化 Gram 分解成各 tame 残余类的 conditional blocks；原中央只约束块的总和，且第一层在密度一素数满秩。须继续次级预算或真正保中央端点的行列消去，不能把总矩抵消当各块奇异。
+
+[有限 Hermite 边界](notes/2026-12-05-the-finite-hermite-boundary-in-the-two-honda-modes.md) 已独立恢复同一四样本门，正向 quotient 的全部头尾修正已付。四样本原文也新增固定有理 $d_n$ 的精确阈值 $v_pd_h<4\iff v_p\kappa_p<4$，其实际共同分母的 quartic 成本仍按已证 $12$ 下界支付。
