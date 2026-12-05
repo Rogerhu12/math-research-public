@@ -1,0 +1,8 @@
+{
+  "source_commit": "037190e00ce6311d98eae1987cda8c47128b9a95",
+  "retained_current_manifest": "results/runs/47504220341/extension-1-contact-H080-soft-sync-actual35-original-36-and-own-outer-to-first-return/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 28795,
+  "tracked_directory_before_bytes": 199819879,
+  "registry_sha256": "fad569708019706a14b34e3b4a363307a85b8b3e3e7ea3c0ab830f14d486aa73"
+}
