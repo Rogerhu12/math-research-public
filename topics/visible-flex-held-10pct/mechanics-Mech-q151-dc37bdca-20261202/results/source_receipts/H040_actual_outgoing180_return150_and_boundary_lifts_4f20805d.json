@@ -1,0 +1,481 @@
+{
+  "schema": "q151-h040-source-measured-return150-zero45-135",
+  "producer": "47414895521/1/H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/15904766023/6fae39af66ec10246c3dd305427b527fb2f2050b41a7307ea201c52e2d58d1a5",
+  "manifest": {
+    "bytes": 163575,
+    "git": "e9d13d5c161c8a83872f73f15c10fee7a7ed7754"
+  },
+  "csv_sha256": "2615ec0809f913f58f2c456a5fc19814c9c81ee608b8108e50d2135df041306e",
+  "accepted_rows": 43,
+  "prior_rows": 9,
+  "physical_points_after_prior_prefix": [
+    {
+      "index": 9,
+      "degree": 45,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.000002273468202037902,
+      "G5_inf": 0.0000022734681922225763,
+      "C_mm": -2.6697002432630246e-16,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 10,
+      "degree": 50,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939383644623253,
+      "G5_inf": 0.000001593938513584107,
+      "C_mm": 4.440892098500626e-16,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 11,
+      "degree": 55,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.000001593938087818926,
+      "G5_inf": 0.0000015939382353836945,
+      "C_mm": 1.7763568394002505e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 12,
+      "degree": 60,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939378221337527,
+      "G5_inf": 0.000001593937967302902,
+      "C_mm": 8.881784197001252e-16,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 13,
+      "degree": 65,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939375767914356,
+      "G5_inf": 0.0000015939377188800049,
+      "C_mm": 2.6645352591003757e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 14,
+      "degree": 70,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939373583479032,
+      "G5_inf": 0.0000015939374968314094,
+      "C_mm": 2.6645352591003757e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 15,
+      "degree": 75,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939371707530596,
+      "G5_inf": 0.000001593937305255251,
+      "C_mm": 2.6645352591003757e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 16,
+      "degree": 80,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939370161131027,
+      "G5_inf": 0.0000015939371463821994,
+      "C_mm": 3.552713678800501e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 17,
+      "degree": 85,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.000001593936895436634,
+      "G5_inf": 0.00000159393702132109,
+      "C_mm": 3.552713678800501e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 18,
+      "degree": 90,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.000001593936809425169,
+      "G5_inf": 0.000001593936930854163,
+      "C_mm": 3.552713678800501e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 19,
+      "degree": 95,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.000001593936758945125,
+      "G5_inf": 0.0000015939368759186673,
+      "C_mm": 3.552713678800501e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 20,
+      "degree": 100,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939367452939807,
+      "G5_inf": 0.0000015939368578827782,
+      "C_mm": 1.7763568394002505e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 21,
+      "degree": 105,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939367702668565,
+      "G5_inf": 0.0000015939368786226576,
+      "C_mm": 4.440892098500626e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 22,
+      "degree": 110,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939368358851626,
+      "G5_inf": 0.0000015939369402596667,
+      "C_mm": 3.552713678800501e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 23,
+      "degree": 115,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939369438855714,
+      "G5_inf": 0.0000015939370446549244,
+      "C_mm": 3.552713678800501e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 24,
+      "degree": 120,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939370948451354,
+      "G5_inf": 0.0000015939371925337232,
+      "C_mm": 2.6645352591003757e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 25,
+      "degree": 125,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.000001593937287155068,
+      "G5_inf": 0.000001593937382447972,
+      "C_mm": 8.881784197001252e-16,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 26,
+      "degree": 130,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.000001593937516100256,
+      "G5_inf": 0.0000015939376098362562,
+      "C_mm": 1.1102230246251565e-15,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 27,
+      "degree": 135,
+      "leg": "out",
+      "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "G3_inf": 0.0000015939377734977731,
+      "G5_inf": 0.000001593937866631496,
+      "C_mm": 2.659865898432496e-16,
+      "U_J": 0.013301027598185832
+    },
+    {
+      "index": 28,
+      "degree": 140,
+      "leg": "out",
+      "field": "184b121e0003b120470e8f4574160ccc60a84b5480afc1773f81cf1488e0c166",
+      "G3_inf": 7.322632116577229e-7,
+      "G5_inf": 7.322632309339275e-7,
+      "C_mm": 1.5100956173608875,
+      "U_J": 0.012953338175066898
+    },
+    {
+      "index": 29,
+      "degree": 145,
+      "leg": "out",
+      "field": "63a69ee5f67f76605875d87ac0823de86492a94a0e5ad630e8032afd8cd8245f",
+      "G3_inf": 0.0000016687917809904738,
+      "G5_inf": 0.0000016702274981283466,
+      "C_mm": 2.9722279994027048,
+      "U_J": 0.011940104475263183
+    },
+    {
+      "index": 30,
+      "degree": 150,
+      "leg": "out",
+      "field": "75e3446b2e678e556e7c27ebf862c0877503eb63b7c90fdb2a79702b1370a1f7",
+      "G3_inf": 7.056153900908925e-7,
+      "G5_inf": 7.056153870436763e-7,
+      "C_mm": 4.343359460345135,
+      "U_J": 0.010349958673003
+    },
+    {
+      "index": 31,
+      "degree": 155,
+      "leg": "out",
+      "field": "cf34df7ce85c0757bae9c7bfc03b3f780ad218a7e53135ed080e484cd18537a4",
+      "G3_inf": 0.0000017909107726778387,
+      "G5_inf": 0.0000017928567104357516,
+      "C_mm": 5.591655174565899,
+      "U_J": 0.008326834138795782
+    },
+    {
+      "index": 32,
+      "degree": 160,
+      "leg": "out",
+      "field": "0e8bafe8f3d14976956d33652246441e964b0c8480c11a6917aef5241ffbd6f7",
+      "G3_inf": 5.423134434105377e-7,
+      "G5_inf": 5.423134471322431e-7,
+      "C_mm": 6.695144387905851,
+      "U_J": 0.006064969600282332
+    },
+    {
+      "index": 33,
+      "degree": 165,
+      "leg": "out",
+      "field": "d255fffcd9f691e2e67d1cd12f0c4e6149dd01a6a42cac754b1f6468c5ae73dc",
+      "G3_inf": 7.689838085022525e-7,
+      "G5_inf": 7.702491579084178e-7,
+      "C_mm": 7.628242874056855,
+      "U_J": 0.003807187701364236
+    },
+    {
+      "index": 34,
+      "degree": 170,
+      "leg": "out",
+      "field": "87c6f24dd1c03e4d5dee295a6077f850caa541e8659b3f3a7a77acf536794f9c",
+      "G3_inf": 0.0000017340646635651263,
+      "G5_inf": 0.0000017333809674531487,
+      "C_mm": 8.351239209360877,
+      "U_J": 0.0018439267199497037
+    },
+    {
+      "index": 35,
+      "degree": 175,
+      "leg": "out",
+      "field": "b80c68920426348f5bad48a8795d660c4e962a0208ee6f33edd4660a7c6e244e",
+      "G3_inf": 0.0000015662109606950857,
+      "G5_inf": 0.0000015664050701204334,
+      "C_mm": 8.81599335493708,
+      "U_J": 0.0004875385103373889
+    },
+    {
+      "index": 36,
+      "degree": 180,
+      "leg": "out",
+      "field": "22ea202f7390e1906af7e3906eadd6baa1fd12a2976914df2e3d70f6044e6c34",
+      "G3_inf": 0.0000010269119506374543,
+      "G5_inf": 0.000001026911950559201,
+      "C_mm": 8.977420718930984,
+      "U_J": 8.105181906745295e-15
+    },
+    {
+      "index": 37,
+      "degree": 175,
+      "leg": "return",
+      "field": "87bdb9102c4729cb3b15b0bbaaccc286b29cc30c174c1567679e9ea3d41e9594",
+      "G3_inf": 5.029209611093894e-7,
+      "G5_inf": 5.029246689054168e-7,
+      "C_mm": 8.815993482199552,
+      "U_J": 0.00048753851032697695
+    },
+    {
+      "index": 38,
+      "degree": 170,
+      "leg": "return",
+      "field": "fe1e4e105c4380eb3d1489c4f8f399b00a036908f2a8297f5268547451510962",
+      "G3_inf": 9.047639535771752e-7,
+      "G5_inf": 9.054476512192907e-7,
+      "C_mm": 8.351236107207951,
+      "U_J": 0.0018439267199388619
+    },
+    {
+      "index": 39,
+      "degree": 165,
+      "leg": "return",
+      "field": "76f549f80733306814234317f8d5b9e9b8c7d703f5d2b0315e1b4560bdad58f9",
+      "G3_inf": 0.000001451416182565721,
+      "G5_inf": 0.000001452681530184761,
+      "C_mm": 7.628243382580838,
+      "U_J": 0.003807187701368661
+    },
+    {
+      "index": 40,
+      "degree": 160,
+      "leg": "return",
+      "field": "84ce0346d15af0cb100bb107ce1f80d2cc6c5767197f73cb1bdf4ef957338ddd",
+      "G3_inf": 0.0000015656922562675114,
+      "G5_inf": 0.000001565692257170099,
+      "C_mm": 6.695144302456949,
+      "U_J": 0.006064969600301027
+    },
+    {
+      "index": 41,
+      "degree": 155,
+      "leg": "return",
+      "field": "cbb08f078009c70a3ab999dcab88adedcb3615a7384199da28bc45670226deeb",
+      "G3_inf": 0.0000015649298461459163,
+      "G5_inf": 0.000001566875781986767,
+      "C_mm": 5.59165350262907,
+      "U_J": 0.008326834138808895
+    },
+    {
+      "index": 42,
+      "degree": 150,
+      "leg": "return",
+      "field": "6c5c701ff882640ee5ee8b8f54b4a0d70a891aa4fbb4070f52a4c14a24065bac",
+      "G3_inf": 8.226680108851542e-7,
+      "G5_inf": 8.208235517830109e-7,
+      "C_mm": 4.3433620542532285,
+      "U_J": 0.010349958673001395
+    }
+  ],
+  "source_quantity_exceptions_on_new_points": [
+    {
+      "index": 36,
+      "degree": 180,
+      "quantity": "quadrature_exterior_abs",
+      "coarse": 7.2043325607111176e-9,
+      "fine": 7.364803969930551e-9,
+      "absolute_difference": 1.6047140921943333e-10,
+      "relative": 0.02178895865723179
+    },
+    {
+      "index": 36,
+      "degree": 180,
+      "quantity": "maximum_surface_abs",
+      "coarse": 7.2043325607111176e-9,
+      "fine": 7.364803969930551e-9,
+      "absolute_difference": 1.6047140921943333e-10,
+      "relative": 0.02178895865723179
+    }
+  ],
+  "zero_from_45_to_135": {
+    "index": 9,
+    "degree": 45,
+    "field": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+    "G3_g": "d6d2ffc6d9726a70f285d78f83e5b756c165c12c2f1971bf4de052d971c49742",
+    "G5_g": "64ed366e2e16fea0e4c0523636c48e0a8ccf5aed0d636bb0c80dbc7cfbbef4e5"
+  },
+  "zero_replayed_count": 19,
+  "measured_positive_radial_at_same_field": [
+    {
+      "degree": 60,
+      "sources": {
+        "G3": {
+          "fixed_CS_component_l2": 0.000007434717570808368,
+          "mm_per_natural_unit": 1.5375144062184825,
+          "normalized_radial_derivative": 2.0319401346146995,
+          "phase_projected_KKT_inf": 0.0000015939378221337527,
+          "positive_radial_is_feasible": true,
+          "radial_force_N": 1.3215746964038257
+        },
+        "G5": {
+          "fixed_CS_component_l2": 0.0000074348091676637116,
+          "mm_per_natural_unit": 1.5375144062184825,
+          "normalized_radial_derivative": 2.0319401371987103,
+          "phase_projected_KKT_inf": 0.000001593937967302902,
+          "positive_radial_is_feasible": true,
+          "radial_force_N": 1.3215746980844676
+        }
+      }
+    },
+    {
+      "degree": 90,
+      "sources": {
+        "G3": {
+          "fixed_CS_component_l2": 0.000007434717571054121,
+          "mm_per_natural_unit": 1.448046566373916,
+          "normalized_radial_derivative": 3.827407031699772,
+          "phase_projected_KKT_inf": 0.000001593936809425169,
+          "positive_radial_is_feasible": true,
+          "radial_force_N": 2.643151898964177
+        },
+        "G5": {
+          "fixed_CS_component_l2": 0.000007434809167715097,
+          "mm_per_natural_unit": 1.448046566373916,
+          "normalized_radial_derivative": 3.827407036567054,
+          "phase_projected_KKT_inf": 0.000001593936930854163,
+          "positive_radial_is_feasible": true,
+          "radial_force_N": 2.6431519023254513
+        }
+      }
+    },
+    {
+      "degree": 120,
+      "sources": {
+        "G3": {
+          "fixed_CS_component_l2": 0.000007434717571217152,
+          "mm_per_natural_unit": 1.5375144062184454,
+          "normalized_radial_derivative": 2.031943987866409,
+          "phase_projected_KKT_inf": 0.0000015939370948451354,
+          "positive_radial_is_feasible": true,
+          "radial_force_N": 1.321577202560349
+        },
+        "G5": {
+          "fixed_CS_component_l2": 0.000007434809167432103,
+          "mm_per_natural_unit": 1.5375144062184454,
+          "normalized_radial_derivative": 2.0319439904504053,
+          "phase_projected_KKT_inf": 0.0000015939371925337232,
+          "positive_radial_is_feasible": true,
+          "radial_force_N": 1.3215772042409812
+        }
+      }
+    }
+  ],
+  "scope": "Only the stored normalized radial lifts are listed. The 90 degree rotation reverses the dual reactions and feasible unit-amplitude direction at the same zero field.",
+  "return_pending": {
+    "status": "correcting",
+    "field": {
+      "member": "points/cycle_043/states/75d8d13a9808ba42ea419369ad9a3007f976854bdfa1c76673c080fd30a75404.npz",
+      "x_sha256": "75d8d13a9808ba42ea419369ad9a3007f976854bdfa1c76673c080fd30a75404",
+      "npz_sha256": "b735f5c36bcef1c1c261d2234957f43ccea86b72fad2ac92f951b4caa686450a",
+      "iteration": 12
+    },
+    "previous_parent": {
+      "index": 42,
+      "degree": 150,
+      "field": {
+        "member": "points/cycle_042/states/6c5c701ff882640ee5ee8b8f54b4a0d70a891aa4fbb4070f52a4c14a24065bac.npz",
+        "x_sha256": "6c5c701ff882640ee5ee8b8f54b4a0d70a891aa4fbb4070f52a4c14a24065bac",
+        "npz_sha256": "acc5e3059763c1225dc98f446eaab749a8dfeec7c5ea1ebb9aab9f281a865e49",
+        "iteration": 36
+      },
+      "node_contract": "373ae67be6234113f656c8d1024638c236ffd4bc99d79a9ce9852d5ef7e41acd",
+      "document_sha256": "33fa76af6c0ac01cdcfea6663b07750cf31861ef022f1c0c06887ea713cbe56d"
+    },
+    "last_evaluated": {
+      "iteration": 12,
+      "U_J": 0.011988136066159744,
+      "full_inf": 0.4340618045863927,
+      "retained_L1_inf": 0.32296117302431354
+    },
+    "registered_numeric_cache": {
+      "name": "corrector_resume_cache.npz",
+      "sha256": "ac34f4808d5114e3dc5d1537e47e9880a0dcc39f82425aa10fa8fc474ed21ca8",
+      "gradient_sha256": "bd8fd06c751246bfc60e6244cf22969c3ad458a8dc9c6ce8d62305bae002e86b",
+      "inverse_sha256": "09bb7873b593d314752d82c54649bc3a17f6e5a9101b8fb69cd3541de7358c7b"
+    },
+    "reason": "Saved a path iterate at the source-gradient time limit"
+  }
+}
