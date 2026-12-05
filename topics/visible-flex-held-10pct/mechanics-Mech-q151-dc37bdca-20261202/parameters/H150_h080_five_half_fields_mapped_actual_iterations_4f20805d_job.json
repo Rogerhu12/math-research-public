@@ -1,0 +1,20 @@
+{
+  "name": "H150-h080-five-real-half-fields-private-mapped-source-iteration-resume",
+  "script": "amplitude_actual_half_fields_mapped_material_resume_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H150_h080_five_half_fields_mapped_actual_iterations_4f20805d.json",
+    "--plan-sha",
+    "d1425ce13a7ed199591e1bc5c8956f4ada29bb22d96f51bb95ccb08f36e474ee",
+    "--minutes",
+    "267",
+    "--resume",
+    "47419213137/1/H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/15905159574/3d5c91fe98ba04c8589ee24f1d4028e2710d712dd34759854d393e803daea666"
+  ]
+}
