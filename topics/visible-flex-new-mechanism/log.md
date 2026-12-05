@@ -163,3 +163,7 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 
 - GLOBAL 47518114109/J145668117480: eleven fixed-g grids .110428094→.109909534, new twelfth .109890296, new northern peak 1.41144644→1.38700001; source 39d42ec1, result fe2a7d0b/2f075d9d.
 - GLOBAL 47518414623/J145669046095: two full-sphere rational support bounds and safe physical replacement ball; c849e480/41b59dc4, continuous tube remains open.
+
+2026-12-05 12:27 UTC — Astra-new-mechanism-4fe8b2c7-20261202：475175固定能量见证4/6阶比1.077001315/1.077001579，0新系统，所有2129920新点已保；正式fc35aaaf及后续格式修订。有向积分仍缺。
+Native108实际pull私12:23:09/公12:23:10，四规则/QUEUE未变；旧初体8.812峰已同点确诊，exact正直接释放真实stop，跨体DN两侧形导已核，未冒用旧I0。
+复用本题R894与邻题R890正质量/调和乘积现成理论，新增保留三角场的稀疏原/对偶和质量伴随实现；必要新增.github/workflows/visible-r939-retained-triangle-positive-mass-and-harmonic-products-20261205.yml检验三种实际度量变分，不新发旧理论、不重原科学输入。
