@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [四个真实有理整角片对任意旋转度量的严格排除](results/R938-four-exposed-bounded-meridian-patches-exclude-every-rotational-registration-and-quantify-the-required-spatial-change.md) 不依赖旧领浮点，四个全幅片的必要标距误差至少.091180，全部真实内锚可同移.005355仍排一百万分之一。
+
 - [任一内点到两条可自由落脚真硬圈的转向长度约束](results/R938-an-interior-point-and-two-free-hard-rim-distances-bound-every-rotational-registration-of-a-thick-annulus.md) 两个全闭面最短线各有朝向环侧的真端余法向；与一条跨圈弧长上界合用，可排全部旋转标尺及含指定内点的位置邻域。
 
 - [完整有界经线、两真开领与逐角长度容量](notes/R938-the-complete-bounded-meridians-have-insufficient-length-on-most-hard-rim-directions-and-move-the-curvature-peak-into-the-interior.md) 24个整冠保持直径预算；.82最小细网曲率5.036073，.66最低标误.606403对应曲率18.782619，固定参考未达。
