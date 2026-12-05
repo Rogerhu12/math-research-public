@@ -1,0 +1,61 @@
+# R407. The complete mixed curvature of the frozen finite negative body is attained by a genuine positive cap
+
+Use the frozen seven-angle waist, $H=.32$, $\lambda=.15$, and $c=2/3-.0000993993685275221$ of the [negative-geometry certificate](../notes/2026-12-05-a95a6ced-frozen-seven-angle-full-geometry.md). Take $p=0$ on the negative meridian, with the sphere-ended positive metric of [R395](R395-spherical-pole-positive-cap-with-complete-finite-budget.md). Let $B_*(\theta)$ be the outward physical mixed second-form entry that this entire negative surface produces at its root radius $a_*$. Normalize its even $\pi$-periodic primitive by $Q_*(0)=0$ and $Q_*'=-a_*^2 B_*$. Then
+$$
+ \|Q_*'\|_\infty<.235228,\qquad
+ -1.201689<Q_*''<1.110940\quad\text{a.e.},\qquad
+ \operatorname{osc}Q_*<.216149.                                  \tag{1}
+$$
+
+The fixed positive metric admits a genuine $C^{1,1}$ limiting isometric cap through the regular pole, smooth in the strictly positive interior, whose complete physical mixed trace is exactly $B_*$. The positive second form has uniform operator bound $7.33$ in the interior. Its entire circular row $C[Q_*]$ is uniquely determined as an $L^\infty$ weak-* root trace. The remaining seam condition is $C[Q_*]=C_*$ in the same positive orientation, where $C_*$ comes from the actual frozen negative surface. A joined $C^2$ embedded surface requires this additional equality.
+
+## Continuous negative calculation
+
+The negative continuation theorem gives the true field on this complete band. Apply [R400](R400-full-negative-residual-control-and-true-root-traces.md) to the piecewise dyadic full-angle field with 8184 positive raw Fourier modes, physical frequencies $2k$ and degree eight in each normalized time slab. The partition has 12288 equal intervals in $[0,\pi/2]$. The scalar input uses the [integer waist](../notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.md) including its complete derivative tails and the outward degree-twelve analytic meridian Taylor coefficients. The initial material-jet errors were bounded by
+$$
+ (6.704\,10^{-14},\quad1.790\,10^{-9},\quad4.984\,10^{-5}).
+$$
+
+The [full error proof](../notes/2026-12-05-a95a6ced-negative-jet-verification.md) gives the angular Bernstein enclosure on 131072 nodes for the first eight time powers and the positive angular-jet convolution for every remaining power. It pays the four radial remainder terms, the infinite clock, the numerical time-step error, the principal rotations and both components of each packed FFT. In particular each separated time derivative pays the companion field's $(j+1)$-st coefficient divided by the step size. The two low raw field derivatives pay the spatial leakage of the companion through a closed Parseval bound. The resulting physical residuals and both material derivatives apply at every angle and time of each slab.
+
+Integrate R400's three transformed inequalities and its two unscaled late-$v$ inequalities by the first-exit boxes of that proof. Each restart pays its true dyadic mismatch. The eight independent intervals have identical scalar input digests and their time indices cover the required range exactly once. One join between independently generated trajectories had an additional material-jet jump bound $1.784\,10^{-8}$. It enters the comparison before the next interval. At the other six joins the endpoint fields agreed. After the final transition to the actual dyadic rim, the three $u$-jet errors and the two $v$-jet errors were bounded by
+$$
+ (8.964\,10^{-10},\ .0000128320,\ 3.548061,\ .00000244681,\ .452754).
+$$
+The physical quotient estimates of R400 give
+$$
+ \|B_*-\bar B\|_\infty<3.738\,10^{-7},\qquad
+ \|(B_*-\bar B)_\theta\|_\infty<.069042 .
+$$
+Here $\bar B=\bar u/\bar v$ is evaluated in the true angle, with the root derivatives interpreted weakly where necessary. The final kernel encloses its denominator between sampled nodes, the second quotient derivative mesh correction and the complete clock error. It gives $\|\bar B\|_\infty<.177799$ and the continuous interval $[-.770671,.839264]$ for its material derivative. For the oscillation it encloses every nodal prefix of the primitive and every angle between nodes by the full Lipschitz rectangle cost. The reflected negative solution gives the even $\pi$-periodic true primitive. The quotient estimates, $a_*^2<1.323$ and the outward enclosure give (1).
+
+## Attainment on positive disks
+
+The second physical mixed chart of [R399](R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md) asks for $\|Q'\|_\infty\le.25$, $-2\le Q''\le1.15$, and $\operatorname{osc}Q\le.230$. Inequalities (1) lie strictly inside all three bounds. The primitive $Q_*$ is $C^{1,1}$. Convolve it with smooth nonnegative symmetric periodic approximate identities. The resulting $Q_j$ preserve all three bounds and the two reflections and converge uniformly with their first derivatives. Choose cuts $\epsilon_j\downarrow0$ in the uniform R399 range. The genuine positive disks satisfy
+$$
+ B_j^{\rm out}(\epsilon_j,\theta)=-Q_j'(\theta)/a_{\epsilon_j}^2
+         \longrightarrow -Q_*'(\theta)/a_*^2=B_*(\theta)
+ \quad\text{uniformly over the entire rim}.
+$$
+Uniform second-form bounds, regular pole normalization and strict-interior elliptic compactness give the stated cap. The primitive maximum principle and radial pairing estimates in R399 give interior uniqueness up to rigid motion and the unique circular root trace. This proof uses the physical mixed boundary condition. The high directional row prescribed in R393 is an independent boundary choice and has not been imposed on these disks.
+
+## Reproduction and separate comparison
+
+The eight continuous intervals came from [run 47465433312](https://github.com/Rogerhu12/math-research-public/actions/runs/47465433312), workflow revision 36e3727874db61bd7907c9b005091aedf724d38b. The corrected aggregate used [run 47467786293, job 145508780048](https://github.com/Rogerhu12/math-research-public/actions/runs/47467786293/job/145508780048) at revision 26879f4796408367686a9cf5f540349f81f4729a. The aggregate shipped with the earlier interval jobs omits the separate companion ledger. Use the corrected aggregate. For full reproduction the first revision generates the scalar input and all eight sets of continuous bounds. The second consumes them unchanged; the transient artifact transfer can equivalently be made between local directories with the same filenames.
+
+The independent [48-harmonic endpoint calculation](../notes/2026-12-05-a95a6ced-negative-rim-48-comparison.md) on this identical negative field gives $\|\delta Q'\|_\infty<.001888$, $\operatorname{osc}\delta Q<.000031732$, and $-.384642<\delta Q''<.336980$ with this first comparator. The donor's positive-orientation circular curvature at the two material axes is respectively in $[.5925064,.5925082]$ and $[.8054643,.8054676]$. The R405 neighborhood further asks for $\|\delta Q''\|_\infty\le.32$; the first comparator leaves this threshold open.
+
+The SHA-256 manifest identifies the scalar input, the eight complete arrays of interval estimates, and the final dyadic rim consumed by the corrected calculation.
+
+```text
+16be6e6de1cab00c5ffa3fd8a7b751203d20a66a0d449655153981de41bb0887  input.bin
+6de15c2e2b66621dd801a7ebad546dd63fa24c45a1ef627aa4b499c2ed57b1b2  part-0.npz
+2da1447a695131333357cd1dc29f21dbcdb586efcc04006aa990e615c719ccd2  part-1.npz
+5770c8691fdfae1eaf547329f2e4860adfecd83c7936a5f29fa4c09b751a12ee  part-2.npz
+d7b916d396c568b4bb5930b966243ddf2ef1a4e2f263a0d27173b984328b0d8c  part-3.npz
+a64347809ff9fa9cfd844eaa2472a9273f9d76c8c668b821263d11194648d149  part-4.npz
+a9e30f216af7c0195a8d6a14783948d2cf32ffec6166f6a2cb2a784c2f20d82d  part-5.npz
+f8803a0a07bf71874edda180a7cf40bc2c5a438481a8daf66272535432a77903  part-6.npz
+41c18660789e4f357c74520989fd34d0d7999378525fb39fc1af5ec5f1e56cad  part-7.npz
+3369677831517a6198f641d8a94821e3070d085e9cd56d88dda7f0604f16687d  part-7.npz.rim.npz
+```
