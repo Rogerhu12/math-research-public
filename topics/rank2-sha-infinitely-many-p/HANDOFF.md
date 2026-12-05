@@ -35,9 +35,11 @@ $$
 - [R1154](results/R1154-the-original-tame-height-multiplier-at-every-depth.md)：固定 $E_{137},E_{219}$ 各有同一 $\Lambda_{p,E}\in\mathbf Z_p$，把固定有理点对的几何驯高度行列式乘成原完整 Mazur–Tate 二次项，涵盖全部 $p^j$、所有惰性辅助轴和 Hecke 因子。$\Lambda=0$ 恰 whole 无限，有限时 $v_p\Lambda=v_p\#\Sha[p^\infty]$。跨无穷研究素数的非零仍欠。
 - [R1155](results/R1155-faithful-first-moments-and-complete-integral-quadratic-lifts.md)：固定合法级数中密度一的辅助素数有真实忠实 Fourier 均方 $\gg q$，完整二次权整数提升均方 $\gg n^4q$。全部旧 Euler 因子已计；未把整数提升的非零当 $C_q\bmod n$ 非零。
 
+- [R1156](results/R1156-the-actual-fixed-manin-sector-at-every-large-study-prime.md)：同一实际 Manin 前段在每个充分大研究 $p$ 有双非零供应，单一固定级数内平均对数阶无界。完整尾项的相消尚未排除。
+
 ## 当前接续与公共验证
 
-专职 global 守原量词及真正横向输入；projective 继续同一个 Toda 的精确有限处整格与有符号复处费用；arithmetic 继续完整 Manin 尾项、真实低权 Katz 值及其指定素位估值。R1156 的实际 Manin 前段、R1157 同一 $B_n$ 分子门、R1158 偶位惰性精确值、R1159 2/3 物理子式已形成完整审稿，正逐条登记。更强全阶惰性 content 和17整格稿在核，不提前当已证输入。whole norm/cap、指定原点、Gaussian 原角及紧射线其它 open 均保持开启。
+专职 global 守原量词及真正横向输入；projective 继续同一个 Toda 的精确有限处整格与有符号复处费用；arithmetic 继续完整 Manin 尾项、真实低权 Katz 值及其指定素位估值。同一 $B_n$ 分子门、惰性精确内容、2/3 物理子式和17整格的完整证明正逐条登记；主目标继续要求原中央的真实额外收益。whole norm/cap、指定原点、Gaussian 原角及紧射线其它 open 均保持开启。
 
 已完成的计算均在公开 Actions，未保存可重算输出：
 
@@ -50,3 +52,5 @@ $$
 
 - 公开最后成功实际 pull：2026-12-05 20:13:17 UTC，读到 545328420260b75996c016800929b6fb8be2e7a1；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后实际 pull 于19:06 UTC成功，读到9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README blob f91824ac60d4bc6180e9920d249caacfde83f714 与最初已读相同。QUEUE状态已推 d45895e97fa402276ce9c45b12c2aa352bdac6b5：“进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）”。
+
+- 20:23 UTC终端离线时API读8c823ea7672fd40db3c0bc05f0d088d8812ab3f6，两README hashes未变；这不是实际pull。私库20:09实际pull超时，20:13再试遇执行器离线；恢复后继续真实同步。

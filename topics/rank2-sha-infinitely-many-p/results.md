@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1156（已证明）**　[每个充分大研究素数上的真实固定 Manin 前段](results/R1156-the-actual-fixed-manin-sector-at-every-large-study-prime.md)。已有完整双坐标证书固定一段真实路径；在一个固定辅助级数中，每个充分大的研究 $p$ 都按比例至少 $1-4/p$ 读到这段的双非零。前段平均对数阶无界；其完整尾项仍可能严格抵消，未推出原完整类非零。
+
 - **R1155（已证明）**　[忠实角色一次矩与原完整二次权整数提升](results/R1155-faithful-first-moments-and-complete-integral-quadratic-lifts.md)。对每个固定合法辅助级数中的相对密度一素数，两个原共同导子模符号的忠实 Fourier 均方均至少为常数乘 $q$；完整二次权整数提升平均平方至少为常数乘 $n^4q$。证明保留两个真实旧 Euler 因子及全部权项。整数提升非零和很大仍与原 $C_q\bmod n$ 为零相容，尚须控制完整余数。
 
 - **R1154（已证明）**　[原完整二次项在所有普通素数幂上的固定几何驯高度公式](results/R1154-the-original-tame-height-multiplier-at-every-depth.md)。对 $E_{137},E_{219}$ 各自和每个充分大的普通 $p$，同一 $\Lambda_{p,E}\in\mathbf Z_p$ 将固定有理点对的驯高度行列式乘为原 Mazur–Tate 二次项，在任意 $p^j$ 与任意个良好惰性辅助轴同时成立，保留完整 $(-2)^{1-|Q|}$ 因子。通常 $\Sha[p^\infty]$ 无限时 $\Lambda_{p,E}=0$，有限时其估值为群阶的 $p$ 估值；并得到两个辅助素数完整普通公因子的行列式整除。
