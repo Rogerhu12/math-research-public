@@ -11,12 +11,12 @@ function circle(r){
  switch((nr%4+4)%4){case 0:return [c,s];case 1:return [-s,c];case 2:return [-c,-s];default:return [s,-c];}}
 function values(p,F,z,r,theta=false){
  const [cs,sn]=circle(r);
- let ur=0,vr=0, u=0,v=((p[1][3][0]*z+p[1][2][0])*z+p[1][1][0])*z+p[1][0][0],f=F[0],lift=f*r,c=1,s=0,limit=p[0][0].length-1,a=p[0],b=p[1];
+ let ur=0,vr=0,urr=0,vrr=0,urrr=0,vrrr=0, u=0,v=((p[1][3][0]*z+p[1][2][0])*z+p[1][1][0])*z+p[1][0][0],f=F[0],lift=f*r,c=1,s=0,limit=p[0][0].length-1,a=p[0],b=p[1];
  for(let k=1;k<F.length;k++){
   const nc=c*cs-s*sn,ns=s*cs+c*sn;c=nc;s=ns;
   f+=2*F[k]*c;if(theta)lift+=F[k]*s/k;
-  if(k<=limit){const av=((a[3][k]*z+a[2][k])*z+a[1][k])*z+a[0][k],bv=((b[3][k]*z+b[2][k])*z+b[1][k])*z+b[0][k];u-=2*s*av;v+=2*c*bv;if(theta){ur-=4*k*c*av;vr-=4*k*s*bv;}}
- }return [u,v,f,lift,ur,vr];
+  if(k<=limit){const av=((a[3][k]*z+a[2][k])*z+a[1][k])*z+a[0][k],bv=((b[3][k]*z+b[2][k])*z+b[1][k])*z+b[0][k];u-=2*s*av;v+=2*c*bv;if(theta){ur-=4*k*c*av;vr-=4*k*s*bv;urr+=8*k*k*s*av;vrr-=8*k*k*c*bv;urrr+=16*k*k*k*c*av;vrrr+=16*k*k*k*s*bv;}}
+ }return [u,v,f,lift,ur,vr,urr,vrr,urrr,vrrr];
 }
 function normPoly(p,R){
  let total=0;for(let j=0;j<p.length;j++)total+=rowNorm(p[j],0)*R**j;return up(total);}
@@ -131,7 +131,14 @@ function curve(data,start,forward,branch,initialError=3e-13,clockIntegral=false)
     const row=p[i],r0=mid[4+i],norm=full(row,1);
     const ugen=up(3e-12*(M+8)*(1+norm)),df=quot(int(r0-ugen,r0+ugen),fmid);
     const tim=up(.5*row.reduce((sum,q,k)=>sum+k*rowNorm(q,1),0)/.65);
-    const off=up(tim+Hu[2]*(2*angleRadius+trackError));
+    const rTube=up(angleRadius+trackError/.65+5e-12),w2=full(row,2),w3=full(row,3),w4=full(row,4);
+    const rcharge=up(3e-12*(M+8)*(1+w2+w3*rTube));
+    const t2=up(.5*row.reduce((sum,q,k)=>sum+k*rowNorm(q,2),0));
+    const j2=up(Math.min(w2,Math.abs(mid[6+i])+rTube*(Math.abs(mid[8+i])+.5*rTube*w4)+t2+rcharge));
+    const j1=up(Math.min(norm,Math.abs(r0)+rTube*j2+tim+w2*rTube+ugen));
+    const fmin=Math.max(.65,lower(fmid[0]-rTube*(rowNorm(F,1)+.00005)));
+    const h2local=up(j2/(fmin*fmin)+j1*(rowNorm(F,1)+.00005)/(fmin**3));
+    const off=up(tim+Math.min(Hu[2],h2local)*(2*angleRadius+trackError));
     return plus(df,int(-off,off));
    }
    const ux=plus(angular(0,H0),int(-eFirst,eFirst)),nvx=plus(times(nI,angular(1,H1)),int(-eFirst,eFirst));
@@ -179,6 +186,7 @@ function curve(data,start,forward,branch,initialError=3e-13,clockIntegral=false)
  return {r,y,ye,trackError,jac,Hderiv:hm,Hmass:mh,Hspeed:hderiv,Hadjoint:best,log:[logLo,logHi],integratedDefect:Dint,maxDefect:peak,maxChebTail:w45};}
 function main(){
  const M=Number(process.argv[2]??2048),J=Number(process.argv[3]??4096),c=2/3-.0000993993685275221;
+ if(M!==2048)throw Error('the raw clock first-derivative tail .00005 is from the 2048-mode input');
  const d=prep(M,J,c),box=JSON.parse(readFileSync(process.env.FIRST_ROWS??'first-rows.json','utf8'));
  if(box.M!==M||box.J!==J||box.guardP!==Number(process.env.GUARDED_P)||box.guardRadius!==Number(process.env.GUARDED_RADIUS)||box.rows.length!==J)throw Error('wrong complete field bin');
  d.rows=box.rows;d.p=box.guardP;d.rad=box.guardRadius;d.vmax=[];
