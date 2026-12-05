@@ -192,3 +192,19 @@
 - [R434. 有限真负领的三个独立腰条件](results/R434-three-independent-true-waist-conditions-on-a-finite-negative-collar.md)：原完整Gauss–Codazzi全模端图对u、M4、M8真局部满秩，16384角盒det严格非零；未证明邻域达到全腰零。
 
 - [R435. 同一有限幅精确整盘的真正开放握区](results/R435-a-macroscopic-exact-polar-disk-with-a-genuine-fixed-open-grip.md)：尺度一致孔外非线性响应、温和正套和全模Hu接缝/标量period给真平握；固定正圈解析缓冲保留原有限平肩，整像>.3208及全盘.16法球。仍须真实非凸闭肩、含新片法球和闭族定标。
+
+- [R436. 有限真负带的整圈剪切矩恰零](results/R436-a-finite-negative-collar-with-a-true-mixed-curvature-moment-zero.md)：全时全角非线性比较给一个实际M4零，握扩盘保全对.16法球、完整像斜差>.305；u与其余剪切行未零。
+
+- [R437. 同一宏观握盘的.185法球](results/R437-radius-0185-normal-balls-on-the-macroscopic-gripped-disk.md)：绝对主曲率<3.23、Nz>.381和短测地引理给全盘全部有序点对，握区/整像>.3208同时保持；新增桥仍须另核。
+
+- [R438. 两脉冲连续参数条的完整外环至正规极](results/R438-a-continuous-two-pulse-strip-from-the-moving-annulus-to-the-regular-pole.md)：t=0、s∈[0,1/16]移动非恒K层、精确球平移/调和角迹、1209真外叶和极端交叉全付；实际左端附权<.000174325，完整根环交叉仍待。
+
+- [R439. 握盘的完整宏观Dirichlet与真曲率端](results/R439-uniform-macroscopic-dirichlet-and-curvature-data-on-the-gripped-fourfold-disk.md)：独立缩孔半径的全H^s外边球及真实非均值C输入，值/导数与填盘相差O(ρ³)；没有偷授穿负带的第二正端。
+
+- [R440. 真实负带第一剪切矩的横截零](results/R440-transverse-first-mixed-moment-on-the-actual-fourfold-negative-band.md)：同全场末slab的真导数严格正，M4零唯一且M4′>3.98，可随近输入唯一选时；其余完整腰条件保留。
+
+- [R441. 负握盘之后按高度局部核验的Hausdorff见证](results/R441-height-localized-Hausdorff-visibility-past-the-gripped-negative-collar.md)：同一空间点与旧盘严格分离，t=1/1.2/1.4入口整圈门对应D≤5.74/5.27/4.83；未来桥只在低处需相应竖直速度，完整闭合和新片法球另付。
+
+- [R442. 可生长真负肩上的精确第一剪切矩跟踪](results/R442-exact-first-moment-tracking-on-a-growing-fourfold-negative-collar.md)：同一真零的全函数径向反馈严格负，光滑接层可选真实起时，使一整段M4恒零或跟踪小目标；半径斜率仍增，不是完整腰零。
+
+- [R443. 同一握负盘的.1722完整法球](results/R443-radius-01722-normal-balls-on-the-gripped-disk-and-finite-negative-band.md)：新全角全时间frame核给实际Nz>.3941，结合R437旧盘、两次高度隔离与短测地，整个R436盘所有有序点对过.1722；可付D≤5.74的旧盘reach份额，新桥仍另核。
