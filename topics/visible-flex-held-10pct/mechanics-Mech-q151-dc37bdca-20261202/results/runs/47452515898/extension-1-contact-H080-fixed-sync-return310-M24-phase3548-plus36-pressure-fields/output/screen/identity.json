@@ -1,0 +1,97 @@
+{
+  "owner": {
+    "origin": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+    "x": "2fd1580644b3136de384be231f895b3e7c80f65ff225d01c9a96a1e3679b5047",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "plan": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988",
+    "patches": [
+      {
+        "label": "plus",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.01164959169458124,
+          "u": 2.382783490515696
+        },
+        "sigma0": -0.01164959169458124,
+        "u0": 2.382783490515696,
+        "radius_mm": 4.764919065995629,
+        "radius_to_equivalent_active_disk": 5.0,
+        "g_sigma_sigma": 3706.4568629180762,
+        "g_sigma_u": -1.3878043024748912e-08,
+        "g_u_u": 3706.5768545268415,
+        "sigma_bound": 0.07826652529024908
+      },
+      {
+        "label": "minus",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.01164959169458124,
+          "u": 5.524376144105489
+        },
+        "sigma0": -0.01164959169458124,
+        "u0": 5.524376144105489,
+        "radius_mm": 4.764919065995629,
+        "radius_to_equivalent_active_disk": 5.0,
+        "g_sigma_sigma": 3706.456862918076,
+        "g_sigma_u": -1.3808977630096652e-08,
+        "g_u_u": 3706.5768545268434,
+        "sigma_bound": 0.07826652529024908
+      }
+    ],
+    "source": "g5t512"
+  },
+  "info": {
+    "active_source_nodes": 8514,
+    "active_tiles": 50,
+    "natural_eigenvalue_range": [
+      4.127115582823577,
+      2862.95489434395
+    ],
+    "source_action_Nmm": -0.4304008020888251,
+    "central_shell_action_Nmm": [
+      -0.4304008021070032,
+      -0.4304008020952071
+    ],
+    "centered_difference_between_steps_Nmm": 1.1796119636642288e-11,
+    "directional_energy_changes_Nmm": [
+      [
+        4.313797766362232e-06,
+        -4.2942182757778335e-06
+      ],
+      [
+        2.154451446707145e-06,
+        -2.1495565742449263e-06
+      ]
+    ]
+  },
+  "arrays": {
+    "g": {
+      "path": "reference_arrays/g.npz",
+      "npz_sha256": "352ac66d81e90fe8d3cb36e9bc701cfbe00654fbf0b5cdaabc461d9ac24f9c79",
+      "raw_sha256": "689868a369a187ad6b8b793dbcfcf087a5e7b98986f540a22ea82a8ad0d2f60e",
+      "shape": [
+        36
+      ]
+    },
+    "gram": {
+      "path": "reference_arrays/gram.npz",
+      "npz_sha256": "f183a72096f4333b541c64cd68d5fdea6046a23268c12cd791015d6638f34531",
+      "raw_sha256": "f68a706d809e25a84e5ff4811d11b6cfcc7d3a7116f78bd29724fa087e173b48",
+      "shape": [
+        36,
+        36
+      ]
+    },
+    "source_map": {
+      "path": "reference_arrays/source_map.npz",
+      "npz_sha256": "636abf947b55d5756ce7fc32f45358255c5f3f8ccb46a8c93bf7a327b0f8d631",
+      "raw_sha256": "01e3defa8fe2664a44ffcaddc3c7765a13ac1ba884402cfddf212356777e64f0",
+      "shape": [
+        36,
+        36
+      ]
+    }
+  }
+}
