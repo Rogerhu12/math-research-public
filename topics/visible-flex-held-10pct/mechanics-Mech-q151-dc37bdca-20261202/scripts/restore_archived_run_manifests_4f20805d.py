@@ -21,6 +21,8 @@ def main():
         ("archived_prior_cache_and_closed_point_diagnostics_4f20805d.json", "q151-exact-git-superseded-cache-and-accepted-progress-v1", "prior_case_diagnostic"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
     )
+    search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
+                    "material_increment_preserved_source.json")
     records = []
     for filename, schema, member in catalogs:
         registry = receipts / filename
@@ -32,12 +34,33 @@ def main():
         for item in data["files"]:
             source = item["source_commit"] if member in ("run.json", "path_summary.json") else data["source_commit"]
             records.append((source, item, member))
+    phase_search = receipts / "archived_accepted_phase_search_diagnostics_4f20805d.json"
+    if phase_search.exists():
+        data = json.loads(phase_search.read_bytes())
+        if (data["schema"] != "q151-exact-git-accepted-phase-search-records-v1"
+                or data["owner_session"] != "Mech-q151-4f20805d-20261202"
+                or tuple(data["filenames"]) != search_names):
+            raise ValueError("Different completed phase-search registry")
+        for prefix, items in data["histories"].items():
+            directory = Path(prefix)
+            if (directory.parts[:2] != ("results", "runs") or len(directory.parts) != 6
+                    or not directory.parts[2].isdigit() or not directory.parts[3].startswith("extension-1-")
+                    or directory.parts[-2:] != ("output", "points")):
+                raise ValueError("Different completed history directory")
+            for index, kind, size, oid, digest in items:
+                if not (0 <= index < 145 and 0 <= kind < len(search_names)):
+                    raise ValueError("Invalid completed phase-search record")
+                name = directory / f"cycle_{index:03d}" / search_names[kind]
+                item = dict(path=name.as_posix(), bytes=size, git_blob=oid, sha256=digest)
+                records.append((data["source_commit"], item, "accepted_phase_search"))
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
     relative = task.relative_to(root).as_posix()
     pending = defaultdict(list)
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "accepted_phase_search":
+            matches = name.name in search_names and name.parent.parent.name == "points"
         if member == "prior_case_diagnostic":
             old_record = name.parent.name == "output" and name.name in (
                 "cache_driver.json", "captured_native_replay.json", "fixed_sample_transport.json",
@@ -93,7 +116,7 @@ def main():
         restored_indexes += sum(member == "index.json" for _, member in items)
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
-        restored_prior_diagnostics += sum(member == "prior_case_diagnostic" for _, member in items)
+        restored_prior_diagnostics += sum(member in ("prior_case_diagnostic", "accepted_phase_search") for _, member in items)
         restored_phase_summaries += sum(member == "path_summary.json" for _, member in items)
     print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries,
                           restored_prior_phase_summaries=restored_phase_summaries,

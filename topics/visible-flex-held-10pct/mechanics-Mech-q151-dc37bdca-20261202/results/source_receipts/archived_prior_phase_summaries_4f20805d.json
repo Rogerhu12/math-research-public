@@ -3,6 +3,76 @@
   "owner_session": "Mech-q151-4f20805d-20261202",
   "files": [
     {
+      "path": "results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/output/path_summary.json",
+      "bytes": 80818,
+      "git_blob": "91152430b1a7db37c380ef65b0e16a9007398607",
+      "sha256": "3bea4d5a338f84202975e6b852fb1a4d1aaf7f0d998b29c53df7c75d3efd95e2",
+      "source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+      "producer_script": "amplitude_cached_canonical_history_resume_4f20805d.py",
+      "retained_curve": "results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step2p5/output/phase_history.csv",
+      "retained_curve_sha256": "4c6d7dbe764b701317c437f9c90405ee92da78027ab1c38ad80420a82fd14fa0"
+    },
+    {
+      "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/path_summary.json",
+      "bytes": 41220,
+      "git_blob": "1151eb196d32dcc659fa277bb5f3d10bec5493b0",
+      "sha256": "0f804f0e2dadca10c10acb9934fed5f66a425caa703620f1bbe897a2556ccf38",
+      "source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+      "producer_script": "amplitude_restored_grid_cached_history_4f20805d.py",
+      "retained_curve": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history.csv",
+      "retained_curve_sha256": "613afa84be88833f627fef386ef9d5f9607346345328594208e2d1cbd6b440b0"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/path_summary.json",
+      "bytes": 41127,
+      "git_blob": "555d9f0bf23a0b37666568bedcbdc6b7fd525364",
+      "sha256": "4b9bfdc4148c864b077729f819bfa297f99f782796dd8f970688c9e5edbb5ff2",
+      "source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+      "producer_script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "retained_curve": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+      "retained_curve_sha256": "b4e29b7c8baf21487d9eb9ec76870de9fcb62b54a807a2670c97e2a02922ac1e"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/path_summary.json",
+      "bytes": 26673,
+      "git_blob": "e35a5492008ea3e445eff72faac927decd7f2189",
+      "sha256": "7da6c13d0e0c056233a782de1820fd0b7fe7f94d86fc6217d04b1bd1278b9548",
+      "source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+      "producer_script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "retained_curve": "results/runs/47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+      "retained_curve_sha256": "847c81b00a851ec315ad7146088a03b50de051322383300174ca23eeb31aa6ae"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/path_summary.json",
+      "bytes": 36267,
+      "git_blob": "cd4d7e7df68b1bb8ddefb0af5180242917dcc37b",
+      "sha256": "56dd10e350b005c738956d27467bc63e70868d12170d6b61375d71ed6ff4ee5c",
+      "source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+      "producer_script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "retained_curve": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+      "retained_curve_sha256": "8c3d43dbc25630a1304f0e90b7824273324e77a23d5e44037dce794ddb16e8f9"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/path_summary.json",
+      "bytes": 41161,
+      "git_blob": "46db4f752d46ff81c84578ca1b208dc8a271102b",
+      "sha256": "a2611faa18bdb0d07a1b9f5cc2b2fc81c1b726e55af28fb8d92af7431d9a7ad4",
+      "source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+      "producer_script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "retained_curve": "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+      "retained_curve_sha256": "bc73588234b415cf166af2a30bb62c9c7da603716db1cfb279b60b0b20752dae"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/path_summary.json",
+      "bytes": 41230,
+      "git_blob": "9a9cabd5690d165c487853e56ba25a7596551930",
+      "sha256": "46ea7df22e4285dd5853ea9ec13428acf15428e82d49547351b13175bdaf7d07",
+      "source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+      "producer_script": "amplitude_archived_increment_cached_history_4f20805d.py",
+      "retained_curve": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history.csv",
+      "retained_curve_sha256": "b055050d7ff076259cae9019711b52e760a006ce846161769bce0165ea4ce8b2"
+    },
+    {
       "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/path_summary.json",
       "bytes": 345291,
       "sha256": "984d44381e0fd042200b46c06f958eae692186ebb7d5fe37a13e674fda506ddd",
@@ -21,6 +91,16 @@
       "producer_script": "amplitude_actual_zero_face_history_4f20805d.py",
       "retained_curve": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history.csv",
       "retained_curve_sha256": "5f0228f035e87284d3666d4ea67ac41b1004da5a68acf2eb14dc528c4a7b40f0"
+    },
+    {
+      "path": "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/path_summary.json",
+      "bytes": 31555,
+      "git_blob": "e9f8898d6eb8ea98a840b3a664f89dfd03ec876e",
+      "sha256": "a6f61985ff77158e797b7c86198d23c42231bfb54f72c08e19d5cb180c458af0",
+      "source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+      "producer_script": "amplitude_actual_history_from_archived_force_4f20805d.py",
+      "retained_curve": "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/phase_history.csv",
+      "retained_curve_sha256": "7b4b5e7f5f5fcc1981c12784d79f235fed909a8b851ba7e8d3fca4205f6e6570"
     },
     {
       "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/path_summary.json",
