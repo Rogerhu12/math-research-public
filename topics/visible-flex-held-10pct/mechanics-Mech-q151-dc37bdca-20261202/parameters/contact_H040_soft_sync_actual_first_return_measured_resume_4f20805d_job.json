@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-soft-sync-first-return-from-actual-2-chronological",
+  "script": "contact_639_remaining_first_return_readback_cache_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+    "--registration-sha256",
+    "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+    "--resume-sha256",
+    "52ec63aa8ce5f5489010f851e014e8d67e5f79b1063264d26b1f114661d6f627"
+  ]
+}

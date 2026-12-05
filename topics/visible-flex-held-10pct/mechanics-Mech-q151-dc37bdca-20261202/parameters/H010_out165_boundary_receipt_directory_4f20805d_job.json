@@ -1,0 +1,22 @@
+{
+  "name": "H010-out165-actual65-boundary-receipt-directory",
+  "script": "amplitude_H010_out165_boundary_receipt_directory_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_out165_boundary_receipt_directory_4f20805d.json",
+    "--plan-sha",
+    "9e0ebee0bc53c522b4b11fe37b2593b7fe75c6292b8d2146c680b750683c2f69",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47484218549/1/H010-out160-actual-iteration65-mapped-current-source/15918909438/6e06cc3c2dde11d37c2cc387b28fad06902733e83d728fe35ca7b814b08c920e"
+  ]
+}

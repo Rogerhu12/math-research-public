@@ -1,0 +1,32 @@
+{
+  "name": "contact-H040-fixed-sync-after-actual15-check-both-registered-contact-rules",
+  "script": "contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+    "--registration-sha256",
+    "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+    "--resume-sha256",
+    "c94c985aaaf9a11d86b61994670c52aed08de8bf3963e073db7bf84086039b58",
+    "--weight-plan",
+    "{task}/parameters/contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d.json",
+    "--weight-plan-sha256",
+    "7e48455b02228b028a89b0765dacfa2331530301803534910a06b948b9cebd36"
+  ]
+}

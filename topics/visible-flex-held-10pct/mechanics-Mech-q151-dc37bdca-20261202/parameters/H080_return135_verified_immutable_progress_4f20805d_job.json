@@ -1,0 +1,22 @@
+{
+  "name": "H080-return135-verified-source-progress-from-actual-140-parent",
+  "script": "amplitude_H080_return135_verified_immutable_progress_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H080_return135_verified_immutable_progress_4f20805d.json",
+    "--plan-sha",
+    "a2775979b3e25fa574b02f74311e21c061864bab3a7de8b5c70b58cd292e81e8",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e"
+  ]
+}

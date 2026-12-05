@@ -20,7 +20,7 @@
 
 极片转5°时，材料二阶谐波量得方位−.0297°，与位置拟合的−.0294°一致。两次90°等价方位即使角度拟合一致，仍各有2.541 mm位置误差。在相同材料点直接计算标准等距族，五场各取规定方位和原拟合方位，共十次与FFT参考位置的面积加权RMS差最大为6.10×10⁻¹⁴ mm。用直接位置重新拟合，方位变化最大为1.42×10⁻¹⁰°，两场2.541 mm的形状差均保留。[原场与FFT拟合](../results/contact_held_family_fit_received_4f20805d.json) · [标准几何逐点对照](../results/contact_five_actual_material_positions_direct_isometry_4f20805d.json)
 
-**.8 mm软指／同步，去45°释放。** F15受持开口4.54597 N。松腰恢复自然幅值；松极留腰后约.000404 N，最低曲率−.000125869仍在分辨带内。增加12个材料方向后，原场余力.1130；重新松弛后，开口分力4.25050 N（相邻差6.95%），总势.02830275 J（差8.81%）。634维最低曲率+.07430，但最弱方向的切线校准未达标，增广空间的受持稳定性与释放去向待核。[634维受持场](../results/contact_H080_soft_sync_held45_phase634_received_4f20805d.json) · [受持与释放](../notes/measured_subspace_and_held_refinements_4f20805d.md#受持与释放)
+**.8 mm软指／同步，去45°释放。** F15受持开口4.54597 N。松腰恢复自然幅值；松极留腰后约.000404 N，最低曲率−.000125869仍在分辨带内。增加12个材料方向后，原场余力.1130；重新松弛后，开口分力4.25050 N（相邻差6.95%），总势.02830275 J（差8.81%）。634维最低曲率+.07430，但最弱方向的切线校准未达标，该受持点稳定性未定；从其独立释放的两种终态均恢复近A形。[634维受持场](../results/contact_H080_soft_sync_held45_phase634_received_4f20805d.json) · [受持与释放](../notes/measured_subspace_and_held_refinements_4f20805d.md#受持与释放)
 
 .2 mm软指去295°加入12个材料方向后，839维场的中面峰与F15差88.43%。细指垫上的每指开口分力为.356095 N，幅比1.184147；指网加密的三面峰差均小于.014%。同一细指垫、K16加12方向下，独立返程295°也达到驻定，余力2.64×10⁻⁸、最低曲率+.00045604。去、返两场总势差9.19×10⁻¹⁷ J、单指退让差5.32×10⁻⁸ mm，同角近合只据此一对受持场。[返295°及其去程对照](../results/contact_H020_soft_return295_actual839_phase_received_4f20805d.json)
 
@@ -338,13 +338,13 @@ F5保留2970个原位移及39个材料相位方向，首5°的定方位自由幅
 
 **.6 mm软指／自由去270°。** 松腰保留极片姿态。下极自由去270°的独立受持场幅比为.34033，释放后在极片随体框架中回到A形附近，幅比.99999996，633维最低曲率+.99047。保留腰指、松开极片时，先遇到每指仍承5.963 N的驻点，有两个负曲率−.12953、−.00756。沿最负模态的两个方向继续降势，壳均脱离两指、恢复自然瓣幅；选定末态的641维切线有六个刚体中性方向。该点从A顺序加载到达的历史另列。[两种释放及两路脱离](../results/H060_soft_free_270_actual635_waist_and_polar_releases_4f20805d.json) 同厚软指／同步返90°的受持幅比同为.34033。松腰后在保留90°极片姿态的随体框架中也恢复至A形附近，最佳族方位约0°、同材料位置RMS 8.32×10⁻⁷ mm，沿规定−90°参考比较则为7.214 mm。[同步握法的独立释放](../results/H060_soft_sync_return90_actual634_waist_release_4f20805d.json)
 
-**.8 mm软指／同步去45°。** 旧F15场松腰后恢复自然幅，松极留腰后每指约.000404 N，弱模态仍未定。新增12个材料方向后，受持开口4.54597→4.25050 N，总势差8.81%；634维最低曲率+.07430，最弱方向校准超差。从这一634维实场松腰，壳回到自然A附近，幅比.999999998、总势1.59×10⁻¹⁷ J，最佳拟合方位2.50×10⁻⁷°、材料位置RMS为1.07×10⁻⁸ mm；两套独立积分均驻定，释放后632维最低曲率+.98925。从同一父场松极留腰，641维G3余力仍为.028936。去45°受持场由独立校正得到，从A沿新空间到达该角的历程另计。[同一父场的两种释放](../results/contact_H080_sync45_actual634_release_waist_and_polar_budget_4f20805d.json)
+**.8 mm软指／同步去45°。** 旧F15场松腰后恢复自然幅，松极留腰后每指约.000404 N，弱模态仍未定。新增12个材料方向后，受持开口4.54597→4.25050 N，总势差8.81%；634维最低曲率+.07430，最弱方向校准超差。从这一634维实场松腰，壳回到自然A附近，幅比.999999998、总势1.59×10⁻¹⁷ J，最佳拟合方位2.50×10⁻⁷°、材料位置RMS为1.07×10⁻⁸ mm；两套独立积分均驻定，释放后632维最低曲率+.98925。从同一父场松极留腰，641维终态完整余力3.64×10⁻⁶，两个独立积分均驻定，膜能3.80×10⁻¹² J、弯能2.82×10⁻¹¹ J，总势1.05×10⁻¹⁰ J。幅比1.00001364，拟合RMS 5.80×10⁻⁵ mm，两指各余约.000248 N，世界刚体旋转向量z分量为−.7723 rad。最低曲率−.000154，在±.0002带内共有四个，未分辨带外负方向。去45°受持场由独立校正得到，从A沿新空间到达该角的历程另计。[同一父场的两种释放](../results/contact_H080_soft_sync45_actual_634_waist_and_polar_release_received_4f20805d.json)
 
 在原16工况的2320个加载态、146个释放态中，.4 mm两种同步握法及.8 mm固定／自由的手力峰与应变峰出现在不同角度。.8 mm固定／自由去50°，K12细垫罚128→256的开口16.50864→16.55877 N，矩与三面峰相邻差<.43%。再将K12增至K16，开口降至15.87297 N，矩差.476%，中／外／内峰却差12.25%／5.33%／8.15%。[837维受持场](../results/H080_fixed_free_out50_K16_actual_phase_837_4f20805d.json)
 
 增加12个相位方向后，.6 mm固定／自由从A实接至去30°。每指开口从5°的.05762 N增至25°的1.56111 N和30°的2.28721 N，对应25°、30°上极矩为+.02930、+.05043 N·m。首5°内面峰相邻空间差2.69%。[真实首七点与30°独立源进度](../results/H060_fixed_free_actual_first_30_and_independent_pressure_80_4f20805d.json) 同厚细垫固定／同步已接至10°，5°和10°每指开口.07110与.29749 N，10°合矩+.0022894 N·m、幅比1.03368。软指／自由仅A驻定，5°仍是迭代场。[实际前驱与通路](../results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json)
 
-同为 $C=C_0/2,S=0$，H150另四厚与D150/.6的25场均在新增24个方向中测得下降方向（G5最大归一虚功.00627–.03501）。D件与H150/.2的五场均已校正69–70步，G3余力范围分别为8.33×10⁻⁴至5.59×10⁻³、7.76×10⁻⁴至1.85×10⁻³，尚无增广平衡能。[.2 mm五个半幅场](../results/source_receipts/H020_five_half_fields_actual_G3_search_budget_167_4f20805d.json) [五场松弛记录](../results/source_receipts/D150_five_mapped_half_fields_iteration_69_70_4f20805d.json) · [逐场虚功](../results/source_receipts/H150_D150_25_actual_fixed_half_material_fields_4f20805d.json)
+同为 $C=C_0/2,S=0$，H150另四厚与D150/.6的25场均在新增24个方向中测得下降方向（G5最大归一虚功.00627–.03501）。H150/.2五场校正69–70步后，G3余力为7.76×10⁻⁴至1.85×10⁻³。D件五角经189–190步校正后的G3余力，按0°、30°、45°、60°、90°依次为2.448e-5、2.259e-5、1.793e-5、3.520e-5、2.844e-5。45°满足G3，G5保留531/556个分块；五场尚无成套独立能量比较。[D件当前五场及45°余块](../parameters/D150_half_fields_actual_189_190_and_45_source_531_4f20805d.json) [.2 mm五个半幅场](../results/source_receipts/H020_five_half_fields_actual_G3_search_budget_167_4f20805d.json) [五场松弛记录](../results/source_receipts/D150_five_mapped_half_fields_iteration_69_70_4f20805d.json) · [逐场虚功](../results/source_receipts/H150_D150_25_actual_fixed_half_material_fields_4f20805d.json)
 
 .6 mm固定／自由去80°，双压区三面峰比单压区相差8.63%／14.16%／12.01%，主峰距指压峰仅.089／.047／.152 mm。.8 mm固定／同步返310°的三面峰在增加36个压区方向后差23.58%／35.08%／41.10%。.8 mm软指／自由去270°原2999维的开口9.65021 N、幅比.0889565，新增12个相位方向在同一场测得余力.37155 N·mm。3011维完成一次G5×4096真实下降步，余力降至.004735 N·mm，仍高于2×10⁻⁵。[各场的积分、位移空间及稳定性](section11_measured_comparisons_4f20805d.md#手持各加密方向的逐量结果)
 
@@ -385,20 +385,35 @@ H150/.1去程5°，1.875°材料字典的K57→W1虽总能与矩差<.9%，膜能
 
 ### 起步角度加倍的实测载荷
 
-按每个工况自己的连续去程，用10°驻点量除以5°驻点量。表列同一片指垫的径向开口分力、上下极驱动矩之和及含接触和弹簧的总势。所有分母均为正；这十条路径覆盖四个厚度。5°和10°之间的增幅适用于这个已测区间。
+按每个工况自己的连续去程，用10°驻点量除以5°驻点量。表列同一片指垫的径向开口分力、上下极驱动矩之和及含接触和弹簧的总势。所有分母均为正；这十四条路径覆盖四个厚度。5°和10°之间的增幅适用于这个已测区间。
 
 | 壁厚 mm | 指距与下极约束 | 每指开口力比 | 合矩比 | 总势比 | 原场 |
 |---|---|---:|---:|---:|---|
+| .2 | 固定自由 | 4.114 | 8.047 | 16.034 | [两点](../results/contact_H020_fixed_free_actual_first_return_measured_prefix_4f20805d.json) |
+| .2 | 软自由 | 4.093 | 8.067 | 16.027 | [两点](../results/contact_H020_soft_free_actual_first_return_measured_prefix_4f20805d.json) |
 | .2 | 固定同步 | 4.121 | 8.106 | 16.084 | [两点](../results/contact_H020_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .2 | 软同步 | 4.093 | 8.067 | 16.027 | [两点](../results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .4 | 固定同步 | 4.173 | 8.115 | 16.505 | [两点](../results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) |
+| .4 | 软同步 | 4.100 | 8.067 | 16.325 | [两点](../results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .4 | 固定自由 | 4.155 | 8.346 | 16.419 | [两点](../results/contact_H040_fixed_free_actual_first_return_measured_prefix_4f20805d.json) |
 | .6 | 固定同步 | 4.184 | 8.378 | 16.695 | [两点](../results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json) |
 | .6 | 固定自由 | 4.098 | 8.041 | 16.393 | [5°](../results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/9b3ddc26037d6526569a2cfbe7747fac87d47bb33dcd50254e27af1a4c1d42dd.json)、[10°](../results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/f0455420d9fe1262fe1d70914dddce35cc14c8952537034bdad799a139cccd4d.json) |
 | .6 | 软同步 | 4.086 | 8.046 | 16.385 | [两点](../results/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json) |
+| .8 | 固定同步 | 4.169 | 8.360 | 16.686 | [两点](../results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .8 | 固定自由 | 4.169 | 8.360 | 16.686 | [两点](../results/contact_H080_fixed_free_natural_A_actual25_unfinished30_4f20805d.json) |
 | .8 | 软同步 | 4.090 | 8.175 | 16.454 | [两点](../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .8 | 软自由 | 4.090 | 8.175 | 16.454 | [两点](../results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json) |
+
+同厚度的两极同步握法各自从自然A接到10°。表中软指每指弹簧为1 N/mm，降幅以同厚固定指距为分母。四组均为639个壳系数、七个极片控制、96×3072指垫积分、G5×512壳积分；同厚两场的自然矩阵及七控许可框一致。前三种壁厚两握法都取罚参数128 N/mm³，弹簧退让对开口力与合矩的影响随壁厚增大。.8 mm固定指距用256、软指用128 N/mm³，表中最后一行测得两项条件共同变化的响应。[.6 mm软指的源规则与指垫登记](../results/runs/47466863228/extension-1-contact-H060-soft-sync-fine-pads-from-natural-A-through-first-return/output/source_path_progress.json)
+
+| 壁厚 mm | 每指开口力，固定／软指 N | 降幅 % | 合矩，固定／软指 N·m | 降幅 % | 两条实际路径 |
+|---:|---:|---:|---:|---:|---|
+| .2 | .024935 / .023058 | 7.53 | .00018617 / .00017272 | 7.23 | [固定](../results/contact_H020_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) · [软指](../results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
+| .4 | .107646 / .080653 | 25.08 | .00082241 / .00061874 | 24.77 | [固定](../results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) · [软指](../results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
+| .6 | .297485 / .156256 | 47.47 | .00228941 / .00121285 | 47.02 | [固定](../results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json) · [软指](../results/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json) |
+| .8 | .646574 / .218472 | 66.21 | .00499615 / .00170233 | 65.93 | [固定](../results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) · [软指](../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
+
+另在.8 mm固定指距、罚参数均为256 N/mm³的两条去程中，比较下极自由与两极同步。5°、10°、15°、20°、25°五个同角场，开口力、合矩、幅比的最大相对差（以同步场为分母）分别为.01438%、.01487%、.001563%。25°下极自由时，上极承担+.0821993 N·m；同步时上、下分担+.0420717、+.0401398 N·m。每指开口分别为4.465287、4.465929 N。[下极自由](../results/contact_H080_fixed_free_natural_A_actual25_unfinished30_4f20805d.json) · [两极同步](../results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json)
 
 ### 各级已测响应的原读数
 
@@ -428,3 +443,21 @@ M7鞍／井瓣幅7.61014／8.91777 mm，128→256角垒差5.24×10⁻¹¹。嵌�
 | D150/.6 | 43.307983 | 0 | 0 | 0 | 0 | [CSV](../results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv) |
 
 这25点之间仍可能有更窄的局部极大。原F15中段在增广材料空间的平衡响应仍待逐场核对；表内最大值只限各自已采得的控制点。
+
+### 受持与定幅实场补充读数
+
+**.6 mm软指。** 下极自由去270°：受持幅比.34033，松腰后在极片随体框架中恢复A形；松极留腰先到每指仍承5.963 N、含两个负模态的驻点，沿最负模态两个方向均脱指回A形，末态六个刚体方向中性。同步返90°松腰后也在保留极片姿态的框架中恢复A形，材料RMS误差8.32×10⁻⁷ mm。该同步受持点松极后，换指映射到本工况重新测得受压驻点的负曲率−.129529；该方向两侧的实际下降末场均脱指、幅比回到1附近。[同步松极的三态回放](../results/contact_H060_soft_sync_return90_mapped_polar_641_release_4f20805d.json) · [两种释放](../results/H060_soft_free_270_actual635_waist_and_polar_releases_4f20805d.json) · [同步松腰](../results/H060_soft_sync_return90_actual634_waist_release_4f20805d.json)
+
+四种握法两次返零的活动集各自相同；软指／自由在去285°、返255°、返75°的两圈同角RMS差仍为1.67147、1.67148、1.67142 mm。5°离散圈功尚不足以确定连续驱动耗散。
+
+.8 mm软指的两条去程在20°有同角实测。下极自由和两极同步时，每指开口分别为.880279、.880304 N，幅比分别为1.042486、1.042487；自由时上极承受+.013563 N·m，同步时上／下极分别承受+.006816、+.006747 N·m。两种握法的最佳材料方位均只转约−.686°，最佳族RMS约.182 mm，强制−20°时为2.462 mm。两条已驻路径分别到20°和30°。[下极自由](../results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json) · [两极同步](../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json)
+
+.6 mm固定／同步去300°，罚128→256后开口、合矩分别差.173%、.051%，三面峰差<2%；接触面积与数值穿透仍差42.3%、41.2%。软指／自由去270°与软指／同步返90°的两个细垫终态交换指垫后在同一材料位置重合，两端的自主加载历史分列。[实际罚参数、指垫面积与换指读数](section11_measured_comparisons_4f20805d.md#手持各加密方向的逐量结果)
+
+30°、45°的M9折点幅值相对M7仅差.078%、.053%，但在新增24个材料方向中，两套积分均找到实降能方向。各角折点厚度仍差约35%。[原中心与降能步](section11_sources_4f20805d.md#折点与能量曲线的逐级结果)
+
+60°、厚.00817852 mm、幅8.44416 mm处，保留原实弦并松弛3736个方向后，幅反力为+35.0805 µN。膜能、中面峰、矩比原单弦场变10.47%、17.40%、2.29%，总能、弯能及内外峰均差<.51%。[双源余力与逐量读数](../results/source_receipts/a60_actual_3745_section_and_single_chord_comparison_4f20805d.json)
+
+在90°、.005 mm的M9+24空间，$C=6.75936$ mm的局部反力极小仍为+7.53033 µN。左右两翼反力均正，刚度−.12970／+.22237 µN/mm；六个两源定幅截面均正，本区间未夹根。[极小及两翼](../results/source_receipts/a90_h005_joint_measured_positive_reaction_minimum_and_flanks_4f20805d.json)
+
+.2 mm固定指距、两极同步去270°，罚128→256的开口、膜能、弯能、壳能、总势和三面绝峰相邻差均<2%。上、下极和总驱动矩的绝对差依次为2.422×10⁻¹³、6.105×10⁻¹³、3.683×10⁻¹³ N·m；除以256级近零值分别为91.24、313.46、521.02倍。横向谐波 $S$ 的绝对差为5.499×10⁻¹⁰ mm，比值670.27倍。接触罚能、每指活动面积及峰值穿透相邻差分别为40.87%、38.81%、41.50%。.4 mm软指同步去115°的开口、分矩、壳能和三面峰也通过2%比较；其接触罚能、面积及穿透分别差40.64%、40.12%、41.29%。[.2 mm两级原量及近零分母](../results/contact_H020_fixed_sync_out270_actual632_penalty256_received_4f20805d.json) · [.4 mm两级原量](../results/contact_H040_soft_sync_out115_actual634_penalty256_received_4f20805d.json)

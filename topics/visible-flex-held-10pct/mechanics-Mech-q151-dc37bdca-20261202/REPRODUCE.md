@@ -857,3 +857,7 @@ The nine job parameters, source identities, accepted-field reuse, two exact sour
 ### Extension 191 — full fine-angle cycle, original hand states and half-amplitude sources
 
 The[batch191 reproduction note](notes/reproduction_batch_191_4f20805d.md) contains the seven exact source-receiver commands and the eight necessary scientific continuations. The[immutable input receipt](results/source_receipts/public_batch_191_inputs_4f20805d.json) preserves request SHA256 `d20dcd64e910b3cb278c8345d03770dcdaef3b57e89105ae386e646d4e21822c`, all original commits, bytes and hashes, the105 small original texts used by the root, and the large-manifest metadata-only scope. It distinguishes unavailable177 coefficient arrays from the152 numerical checkpoints actually selected. Original physical source checks, controls and the2% engineering-response criterion remain unchanged.
+
+### Extension 192 — measured hand prefixes, release fields and exact continuation inputs
+
+The[batch192 note](notes/reproduction_batch_192_4f20805d.md) gives the seven exact receiver commands and8 necessary continuation jobs. The[input receipt](results/source_receipts/public_batch_192_inputs_4f20805d.json) retains request SHA256 `646a23697c30ca89d0d6b2699fb9c1957ef1c176a2a9ddf1dac6141f88688fd1`, original source commits, every small-file hash, and the78-source exact replay. It documents the original H010 first-parent manifest's metadata-only check, H080 immutable progress, original H040 history-identity gate, and independent geometry reuse without altering source readbacks or engineering criteria.

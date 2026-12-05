@@ -1,0 +1,36 @@
+{
+  "before": {
+    "case": "contact-H040-fixed-sync-first-return-from-actual-3-chronological",
+    "run": "47501539093",
+    "source_sha": "75206bf3acbf4c3093140af24e9fc915ac34d7f5",
+    "job_id": 145616514887,
+    "artifact_id": 15925008536,
+    "zip_bytes": 96694,
+    "zip_sha256": "d6e0e6956fe7ee25bae597e41e0ae07e8a337085ab8c2c5e295ad486aa9fcd9f",
+    "failure": "Different earlier source path"
+  },
+  "bank": {
+    "run": "47494052375",
+    "case": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
+    "source_sha": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+    "receipt_path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/run.json",
+    "receipt_sha256": "14a49bdb8891b13fc20828bef63d14a9c787004a4557702d10fa64739dace01f",
+    "producer_solver_step": "success",
+    "artifact_id": 15924977513,
+    "zip_bytes": 5311940,
+    "zip_sha256": "6215c683006b907b5bbb7bd7009ae3a7eea7cfde3aa7527841844a36a1292e0f",
+    "index_sha256": "40013ab1187d32b9ec75486d813cfa1ddba2a53bf7e178a91cd7f4a70f7a8ffa"
+  },
+  "producer_resume_registration_sha256": "c94c985aaaf9a11d86b61994670c52aed08de8bf3963e073db7bf84086039b58",
+  "reference_replay_sha256": "46a6a70e3bf1d677b49dde98224cdbc499c20470dde14a6d5e912534a549cab6",
+  "owner_sha256": "c5df379527de09e2ca81bb50ab1d6fd7156d1fcfd631b653eab152955f764eee",
+  "continuation_sha256": "68fef94442ab3a99f49590e0bdfed10b6e920fdf37126dbc113701d20e196796",
+  "own_centers_sha256": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+  "fixture": "fixed-sync",
+  "source_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  }
+}

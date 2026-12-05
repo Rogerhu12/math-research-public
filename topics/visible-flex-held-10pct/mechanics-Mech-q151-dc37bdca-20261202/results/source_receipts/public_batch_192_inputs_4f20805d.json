@@ -1,0 +1,2377 @@
+{
+  "schema": "q151-public-engineering-batch-inputs-v2",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 192,
+  "request_sha256": "646a23697c30ca89d0d6b2699fb9c1957ef1c176a2a9ddf1dac6141f88688fd1",
+  "preceding_batch": {
+    "batch": 191,
+    "commit": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+    "run": 47504220341
+  },
+  "request": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "purpose": "Extension 192: continue four actual natural-A gripping histories, recover the original H040 fixed/synchronous history after its recorded startup-model mismatch, and resume the original H080 returning135 and H010 outgoing165 free-phase fields after two metadata/output-directory failures; finish D150 half-amplitude independent-source blocks and continue its four measured nonstationary fields. Original physical fields, source rules, controls, stationarity gates and 2% engineering-response comparisons remain unchanged. Independent-readback reuse retains only immutable source geometry and all actual state-dependent evaluations.",
+    "jobs": [
+      {
+        "name": "contact-H040-soft-sync-first-return-from-actual-2-chronological",
+        "script": "contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+          "--registration-sha256",
+          "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H040_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "52ec63aa8ce5f5489010f851e014e8d67e5f79b1063264d26b1f114661d6f627"
+        ]
+      },
+      {
+        "name": "contact-H020-soft-free-first-return-from-actual-3-chronological",
+        "script": "contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+          "--registration-sha256",
+          "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H020_soft_free_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "c1a8c47ca504733ec145115a27f4dbdcdf0a4c45172edba8c57db5f84447fc96"
+        ]
+      },
+      {
+        "name": "contact-H080-fixed-sync-first-return-from-actual-5-chronological",
+        "script": "contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+          "--registration-sha256",
+          "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H080_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "fdc6fde0c5c5701ad2dd2e2fe515c58d44583cf16381a6b115529ee048af7a77"
+        ]
+      },
+      {
+        "name": "contact-H020-fixed-free-first-return-from-actual-3-chronological",
+        "script": "contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+          "--registration-sha256",
+          "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H020_fixed_free_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "df6a830f3b3dfad175162f228640224d3ec29442c41b585f5f6a928422e1e32d"
+        ]
+      },
+      {
+        "name": "contact-H040-fixed-sync-after-actual15-check-both-registered-contact-rules",
+        "script": "contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+          "--registration-sha256",
+          "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H040_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "c94c985aaaf9a11d86b61994670c52aed08de8bf3963e073db7bf84086039b58",
+          "--weight-plan",
+          "{task}/parameters/contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d.json",
+          "--weight-plan-sha256",
+          "7e48455b02228b028a89b0765dacfa2331530301803534910a06b948b9cebd36"
+        ]
+      },
+      {
+        "name": "H080-return135-verified-source-progress-from-actual-140-parent",
+        "script": "amplitude_H080_return135_verified_immutable_progress_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/H080_return135_verified_immutable_progress_4f20805d.json",
+          "--plan-sha",
+          "a2775979b3e25fa574b02f74311e21c061864bab3a7de8b5c70b58cd292e81e8",
+          "--minutes",
+          "270",
+          "--max-steps",
+          "65",
+          "--resume",
+          "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e"
+        ]
+      },
+      {
+        "name": "H010-out165-actual65-boundary-receipt-directory",
+        "script": "amplitude_H010_out165_boundary_receipt_directory_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/H010_out165_boundary_receipt_directory_4f20805d.json",
+          "--plan-sha",
+          "9e0ebee0bc53c522b4b11fe37b2593b7fe75c6292b8d2146c680b750683c2f69",
+          "--minutes",
+          "270",
+          "--max-steps",
+          "65",
+          "--resume",
+          "47484218549/1/H010-out160-actual-iteration65-mapped-current-source/15918909438/6e06cc3c2dde11d37c2cc387b28fad06902733e83d728fe35ca7b814b08c920e"
+        ]
+      },
+      {
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/D150_five_actual_half_fields_current_source_search_4f20805d.json",
+          "--plan-sha",
+          "e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f",
+          "--minutes",
+          "269",
+          "--max-steps",
+          "120",
+          "--resume",
+          "47482461623/1/D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/15925807944/0e78643fd63fd287294950d70bc38e99e4015c0a124cefa9674e30a7db0f808b"
+        ],
+        "name": "D150-45-source531-and-four-real-half-fields-189-190-current-curvature",
+        "script": "amplitude_D150_half_fields_current_force_and_45_source_531_4f20805d.py"
+      }
+    ]
+  },
+  "immutable_inputs": {
+    "revisions": [
+      "b947b9e0f2f4939b8e4ebea0ce82c0181fc4a800",
+      "0e663c85081c5b2bfc4eeade12b582c74a7708a7",
+      "96d6f18ef2b0cfff2e2c6598b29c6678121001c6",
+      "49b0052cb6539667beae4fbaf8f68be434f07bb2",
+      "87662f6598aeec3c5e3025697d7634dbe5e81162",
+      "3ced122bd853b34f7dda7374553b838cda570ffe",
+      "8ae5cac53382bbe464d0fbe954a2bc6ec87f6f75",
+      "446e509d81328ae68aee5dd62baa91e09e4f784a",
+      "7aca2e07be9c084a7fec0464d7b1da07a5d79f53",
+      "40c189fd8b1bde06494a89d6ba6bb55e476e64d4",
+      "df8e6cbb4b6c9aa4c72ce0daaff9c0a19971c486",
+      "4f0749a2ac39afe610ba175684c0dd3fea2b31b8"
+    ],
+    "columns": [
+      "path_relative_to_project",
+      "source_revision_index",
+      "bytes",
+      "sha256",
+      "git_blob"
+    ],
+    "rows": [
+      [
+        "scripts/contact_639_independent_source_geometry_4f20805d.py",
+        0,
+        4991,
+        "a51353b6981f6cf8057e80c1fd93bc6e5787a977f2c7c0f1c22146af43cacd31",
+        "d9f3c2d93816250d4475e70cf73e0a8f4f8a0728"
+      ],
+      [
+        "scripts/contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        0,
+        8811,
+        "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed",
+        "fb23371496384f6fd8e6da6fc10ff37f0b23ce6f"
+      ],
+      [
+        "notes/contact_independent_639_readback_geometry_4f20805d.md",
+        0,
+        2001,
+        "bd5b6bc0b8c9fe3988fab923cf4a6af38b6c0dca7e54400c28c7f21e71a04602",
+        "98c6c5d0bd595015f5b061efd3ece965e6505ab1"
+      ],
+      [
+        "parameters/contact_H040_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+        1,
+        3017,
+        "52ec63aa8ce5f5489010f851e014e8d67e5f79b1063264d26b1f114661d6f627",
+        "e4c79cfae5507a52d9f704d7dac419f35999a518"
+      ],
+      [
+        "parameters/contact_H040_soft_sync_actual_first_return_measured_resume_4f20805d_job.json",
+        1,
+        815,
+        "0c6d36b883ac9c6eace09613aba0e8b69a33347ea932a21220074210e90cffa9",
+        "2a1e3c61d58b2765aa84004ef555fe5960d9e887"
+      ],
+      [
+        "results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+        1,
+        18816,
+        "452e7ff2f91dbee5a2fefb0b4895b2a5e5cb5272465045c68e43f44dba8c0ab9",
+        "0683651557f30e99a993e5f7038f5fba792efd84"
+      ],
+      [
+        "parameters/contact_H020_soft_free_actual_first_return_measured_resume_4f20805d.json",
+        2,
+        3009,
+        "c1a8c47ca504733ec145115a27f4dbdcdf0a4c45172edba8c57db5f84447fc96",
+        "5b093969e7c86cb5206426beb5f1dc8c5ecf1d9a"
+      ],
+      [
+        "parameters/contact_H020_soft_free_actual_first_return_measured_resume_4f20805d_job.json",
+        2,
+        812,
+        "17b4445c499d5866776748077b425207284e9822a3e05b4666db5352551aba33",
+        "187e734363e8cfc2ec8bb62183fe77d3acbc1d44"
+      ],
+      [
+        "results/contact_H020_soft_free_actual_first_return_measured_prefix_4f20805d.json",
+        2,
+        17248,
+        "c604baacce5bbddec35839eb3d939a8da7278d646c8071f191e6cb6bfd3bb9d0",
+        "84ed5a1778629d78a9bae98ec75e5621cad89b3f"
+      ],
+      [
+        "parameters/contact_H080_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+        3,
+        3698,
+        "fdc6fde0c5c5701ad2dd2e2fe515c58d44583cf16381a6b115529ee048af7a77",
+        "ab0314e820d3c62c0e451335870c58346d6b5319"
+      ],
+      [
+        "parameters/contact_H080_fixed_sync_actual_first_return_measured_resume_4f20805d_job.json",
+        3,
+        810,
+        "ca30787ddc7c5229e0930ec0333edfdaed228adb118f7db6a351d9e6215b3e8a",
+        "e35df5bd626d15aa724630da3340a1a6974c0240"
+      ],
+      [
+        "results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+        3,
+        23277,
+        "559eb967628b5dc6b46524b7f008899d7be97aa8cf7f07b5c08f7f0a7433f2e4",
+        "2c515615e08becebacbdbe95f224cfa701bd6cd0"
+      ],
+      [
+        "parameters/contact_H020_fixed_free_actual_first_return_measured_resume_4f20805d.json",
+        3,
+        3001,
+        "df6a830f3b3dfad175162f228640224d3ec29442c41b585f5f6a928422e1e32d",
+        "cd54e5c82b4fbe0086f2248a32fafd76fcaa2c15"
+      ],
+      [
+        "parameters/contact_H020_fixed_free_actual_first_return_measured_resume_4f20805d_job.json",
+        3,
+        810,
+        "978ca060f76456e6fd4ce1ab9de0d8c14ca894864629d645653808a57785eb1e",
+        "f37a299d2206f3dd75ed5494cb18b26a18df215e"
+      ],
+      [
+        "results/contact_H020_fixed_free_actual_first_return_measured_prefix_4f20805d.json",
+        3,
+        17126,
+        "11b7e3e1207515ce4cee61a3eafdea924fab86a84e40a8fe6ffbf5167c60424c",
+        "357243d1be12f1ef61a2df7555382666d5f1e27d"
+      ],
+      [
+        "scripts/receive_two_actual_synchronous_penalty256_endpoints_4f20805d.mjs",
+        4,
+        5624,
+        "8eeecee7cceb1a2aab2537df9e9e7b665367a6498ad88935f76970b2124c2d67",
+        "fa4abd74c6481b73fa011828171e78f9cd2e4b08"
+      ],
+      [
+        "parameters/contact_H040_soft_sync_out115_actual634_penalty256_received_4f20805d.json",
+        4,
+        3417,
+        "e4a7a7909dd923eaed17a73ad0c6bf46329a170a7ee83448d635bc31b7def8f7",
+        "6762b92c017ec054ccba0fc00387258e4f76122d"
+      ],
+      [
+        "results/contact_H040_soft_sync_out115_actual634_penalty256_received_4f20805d.json",
+        4,
+        40168,
+        "b844ed1dbea1b2b99cc787819a4839cba50b487c255b5f43a76799d9dd710148",
+        "d3f7f23a433766bfd71ad1a270d47d4186f1cd02"
+      ],
+      [
+        "parameters/contact_H020_fixed_sync_out270_actual632_penalty256_received_4f20805d.json",
+        4,
+        3430,
+        "1fec7b7ff6152f2d9ea496d7bd155004d899237eda7585432bd3053cf08b4686",
+        "49856bb1c7677c0144e9dba5bff381fdd90727d4"
+      ],
+      [
+        "results/contact_H020_fixed_sync_out270_actual632_penalty256_received_4f20805d.json",
+        4,
+        37904,
+        "04efc5e27961688643f935baa0989604ff22419c6482126f80518e6e4257d00d",
+        "43fd9dbbf4423328e04ceac6194ea747a342516f"
+      ],
+      [
+        "scripts/receive_contact_H080_soft_sync45_actual_634_waist_and_polar_release_received_4f20805d.mjs",
+        5,
+        5110,
+        "68fa5f27987d5477f32f35b8ec72eb41e40283be680bbf04f3fa9d64ab32fcf1",
+        "bd3958c5470e9d69c8e2407e7f0e2a2dd6a63c7e"
+      ],
+      [
+        "parameters/contact_H080_soft_sync45_actual_634_waist_and_polar_release_received_4f20805d.json",
+        5,
+        2668,
+        "b36587fd8ec349aed074fef8b99fb075a603dd0afff419284274d98b9f9816b5",
+        "12036a22b0e62ea979571dd8b9723d0b0f3843b6"
+      ],
+      [
+        "results/contact_H080_soft_sync45_actual_634_waist_and_polar_release_received_4f20805d.json",
+        5,
+        27015,
+        "7c1ace957ba04da577ee32fd857c2917f5ae0f65d79626cf1c834629f9962f1e",
+        "a87693cc05ae95f015b6c021b29efc2afb4a85ac"
+      ],
+      [
+        "scripts/amplitude_H080_return135_verified_immutable_progress_4f20805d.py",
+        6,
+        1341,
+        "b2acf9c579d8609ec4923464aeccaaba00faf8f0250f58947d78b9bb64fe0a01",
+        "76862c01b81fa4882d57d7dff20dbe6aecd909ae"
+      ],
+      [
+        "parameters/H080_return135_verified_immutable_progress_4f20805d.json",
+        6,
+        27021,
+        "a2775979b3e25fa574b02f74311e21c061864bab3a7de8b5c70b58cd292e81e8",
+        "dba6bd1e32f4b3f2ed5fece159561d1c252fa27b"
+      ],
+      [
+        "parameters/H080_return135_verified_immutable_progress_4f20805d_job.json",
+        6,
+        668,
+        "e457498bbc9128e8c9ce10d7aede359544ae0ccd90efc5514ae0434f2208614a",
+        "a26c8d4e4479337df531a91e14b7dbecad23adb5"
+      ],
+      [
+        "scripts/amplitude_H010_out165_boundary_receipt_directory_4f20805d.py",
+        6,
+        700,
+        "9c4e7bed200f2ceb8000be9133ceace76b3863773a367668502471904940b659",
+        "dc850f61de89250e95fc2961a7a0c8c104e5d188"
+      ],
+      [
+        "parameters/H010_out165_boundary_receipt_directory_4f20805d.json",
+        6,
+        22923,
+        "9e0ebee0bc53c522b4b11fe37b2593b7fe75c6292b8d2146c680b750683c2f69",
+        "c465e8238dfce8a4456c2bea81c79b651da52590"
+      ],
+      [
+        "parameters/H010_out165_boundary_receipt_directory_4f20805d_job.json",
+        6,
+        643,
+        "12bfce034ec70099fc9a322fab2a49606cd81616899f10bfa2fef769056f794a",
+        "b80306b7cff4eaa33e7890948ee2a5a4f9b10482"
+      ],
+      [
+        "scripts/contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d.py",
+        7,
+        10984,
+        "5aae79e0f7b402b1886d3807a0b6878254c2e71421a717d337eb223b81b8f481",
+        "345677bbceda9fc1fdaf23705c77613114348baf"
+      ],
+      [
+        "parameters/contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d.json",
+        7,
+        2037,
+        "7e48455b02228b028a89b0765dacfa2331530301803534910a06b948b9cebd36",
+        "eaf7e1e1eaad23a18853fe50f9835a933ee0cb55"
+      ],
+      [
+        "parameters/contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d_job.json",
+        7,
+        1070,
+        "85fb59d111b693cabd09584c900323cd2b9d3f53b1a55be5f99d061feec7925e",
+        "9bee432b43a5df9b83a7edafb6df28752b35e5b7"
+      ],
+      [
+        "REPORT.md",
+        8,
+        98394,
+        "139009626224d68723474f98b33e9b547d4ac221c187c990af28df27e333d6ec",
+        "2a62cb78fcc714550ecf4288a2edfb6670ebdbe1"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        8,
+        30924,
+        "a70361e947599644d2a55aca468c8cd5b9ab6401b2885066b205c7e1a2d9c153",
+        "c96258b0cd9f332e2dc5c668e77e31719b1179ae"
+      ],
+      [
+        "notes/section11_measured_comparisons_4f20805d.md",
+        8,
+        90978,
+        "55cec82d64e674ab5c42e725028e3ead1f1a070990b90ddd9a529a21609ba054",
+        "35e7dd899a9054b4ab42fb969152520108ee915a"
+      ],
+      [
+        "results/source_receipts/rules_run150_attempt17_original_4f20805d.json",
+        9,
+        1548,
+        "2d35ab5328d904412f92b5d687ed5997c1e89bb610ead02cae140620b28c627c",
+        "029565764f1a8e831417499c0d3d457c8d365da8"
+      ],
+      [
+        "results/source_receipts/rules_run150_attempt17_artifact_4f20805d.json",
+        9,
+        1398,
+        "468faaf4dd3596f7a21174d029a97ea0013bd7a687caa84b0892f0469971ea53",
+        "4d9c315d737aedda2a0490dbaec2ab610f6f8c99"
+      ],
+      [
+        "scripts/amplitude_D150_half_fields_current_force_and_45_source_531_4f20805d.py",
+        10,
+        4246,
+        "b7ffcc2750df77f1e258e37a3b549c01a69c184b3ddfdee550e1d99b663114b6",
+        "d22e6620ddcbb1b751d68621b848db882930dbb7"
+      ],
+      [
+        "parameters/D150_half_fields_actual_189_190_and_45_source_531_4f20805d.json",
+        10,
+        13792,
+        "ae3da29f96b9f04c098798aa9c14c87c97cbac4708fe60c0b421f910cdd10f0e",
+        "83f65285ad5e551e022fd01704dc5934f5d78d06"
+      ],
+      [
+        "parameters/D150_half_fields_actual_189_190_and_45_source_531_4f20805d_job.json",
+        10,
+        700,
+        "03b4cd94b2f2ba296dd1985338d5060238ebbe69e7f00154bc6ea3a541b1b25e",
+        "a7b7824554b72f1a889efd27c82c7f5469dcd5d9"
+      ],
+      [
+        "results/source_receipts/archived_accepted_phase_search_diagnostics_4f20805d.json",
+        11,
+        44622,
+        "38faf1881ad8559186de47e22ebde4c68de8d16dfb79ec1c33a5040b2ee7a252",
+        "b2646eb7c808ad8d6c0d40ac9d18ab37f8576eef"
+      ],
+      [
+        "results/source_receipts/archived_prior_phase_summaries_4f20805d.json",
+        11,
+        17998,
+        "de8fa6612ed9b350607a9a38553075b5b69bc359c15b2983df7262da420911f1",
+        "408208868c8d1dba27b50ef69d02d8d3e536a9e6"
+      ],
+      [
+        "scripts/restore_archived_run_manifests_4f20805d.py",
+        11,
+        8727,
+        "e4982936c8cd10085c3ffbcbf3f636424d07d372431a81deb7e1185d5a4cf52d",
+        "bc87923978b2b541f6d2a25715d9b60734052d4d"
+      ]
+    ]
+  },
+  "already_published_scientific_inputs": {
+    "revisions": [
+      "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+      "18672e34cb832d4474f2e0020a7e0e70216c82e2"
+    ],
+    "columns": [
+      "path_relative_to_project",
+      "source_revision_index",
+      "bytes",
+      "sha256",
+      "git_blob"
+    ],
+    "rows": [
+      [
+        "parameters/H010_actual_out160_iteration65_mapped_current_source_4f20805d.json",
+        0,
+        22476,
+        "52fe683fb9e1b83c7cbb7efda2d9ac6679eafeb3ae589b6d7cd6784c662eb584",
+        "4824813eb989e1e48ed08f6c34775dd9a65cd823"
+      ],
+      [
+        "scripts/amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py",
+        0,
+        1875,
+        "d7649bf833136c6bf6989a18fa21716d5c46d8fc2a3919c2ec3b91e4a237de18",
+        "01e317bd1ea481d5994ff9ad9be774651c59e3e1"
+      ],
+      [
+        "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py",
+        0,
+        14262,
+        "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+        "17cc8d7453b562ea76c39afff1c6d959eefa556f"
+      ],
+      [
+        "parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+        0,
+        4097,
+        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
+        "eb05954f20345c873337090c8f9d0c612cf3cb9e"
+      ],
+      [
+        "parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        0,
+        5406,
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+        "8172d387e51a14b0dfd1d3e9499a4c84c8b9a5bf"
+      ],
+      [
+        "parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+        0,
+        5457,
+        "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
+        "df23b65ffcf8b83cb61b6c588a27ccc76d874023"
+      ],
+      [
+        "parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+        0,
+        5383,
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
+        "be769d4a043448ae83d1f6e982b3ec32ecf2d023"
+      ],
+      [
+        "parameters/D150_five_actual_half_fields_current_source_search_4f20805d.json",
+        0,
+        13467,
+        "e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f",
+        "ff526934cf1e0c5d14c067e90220194fb3431974"
+      ],
+      [
+        "scripts/receive_contact_remaining_639_chronological_prefix_4f20805d.mjs",
+        1,
+        5732,
+        "9ece9b1562193b57041692a102b7377fc479f47bf55960039edc41cdc62731d5",
+        "ebf66db7a066e96cac0a905a469138457fbab562"
+      ]
+    ]
+  },
+  "job_source_identities": [
+    {
+      "name": "contact-H040-soft-sync-first-return-from-actual-2-chronological",
+      "script": {
+        "path": "scripts/contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        "source_commit": "b947b9e0f2f4939b8e4ebea0ce82c0181fc4a800",
+        "bytes": 8811,
+        "sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed"
+      },
+      "parameters": [
+        {
+          "path": "parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+          "source_commit": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+          "bytes": 4097,
+          "sha256": "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f"
+        },
+        {
+          "path": "parameters/contact_H040_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+          "source_commit": "0e663c85081c5b2bfc4eeade12b582c74a7708a7",
+          "bytes": 3017,
+          "sha256": "52ec63aa8ce5f5489010f851e014e8d67e5f79b1063264d26b1f114661d6f627"
+        }
+      ]
+    },
+    {
+      "name": "contact-H020-soft-free-first-return-from-actual-3-chronological",
+      "script": {
+        "path": "scripts/contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        "source_commit": "b947b9e0f2f4939b8e4ebea0ce82c0181fc4a800",
+        "bytes": 8811,
+        "sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed"
+      },
+      "parameters": [
+        {
+          "path": "parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+          "source_commit": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+          "bytes": 5406,
+          "sha256": "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51"
+        },
+        {
+          "path": "parameters/contact_H020_soft_free_actual_first_return_measured_resume_4f20805d.json",
+          "source_commit": "96d6f18ef2b0cfff2e2c6598b29c6678121001c6",
+          "bytes": 3009,
+          "sha256": "c1a8c47ca504733ec145115a27f4dbdcdf0a4c45172edba8c57db5f84447fc96"
+        }
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-sync-first-return-from-actual-5-chronological",
+      "script": {
+        "path": "scripts/contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        "source_commit": "b947b9e0f2f4939b8e4ebea0ce82c0181fc4a800",
+        "bytes": 8811,
+        "sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed"
+      },
+      "parameters": [
+        {
+          "path": "parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+          "source_commit": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+          "bytes": 5457,
+          "sha256": "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23"
+        },
+        {
+          "path": "parameters/contact_H080_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+          "source_commit": "49b0052cb6539667beae4fbaf8f68be434f07bb2",
+          "bytes": 3698,
+          "sha256": "fdc6fde0c5c5701ad2dd2e2fe515c58d44583cf16381a6b115529ee048af7a77"
+        }
+      ]
+    },
+    {
+      "name": "contact-H020-fixed-free-first-return-from-actual-3-chronological",
+      "script": {
+        "path": "scripts/contact_639_remaining_first_return_readback_cache_4f20805d.py",
+        "source_commit": "b947b9e0f2f4939b8e4ebea0ce82c0181fc4a800",
+        "bytes": 8811,
+        "sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed"
+      },
+      "parameters": [
+        {
+          "path": "parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+          "source_commit": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+          "bytes": 5383,
+          "sha256": "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395"
+        },
+        {
+          "path": "parameters/contact_H020_fixed_free_actual_first_return_measured_resume_4f20805d.json",
+          "source_commit": "49b0052cb6539667beae4fbaf8f68be434f07bb2",
+          "bytes": 3001,
+          "sha256": "df6a830f3b3dfad175162f228640224d3ec29442c41b585f5f6a928422e1e32d"
+        }
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-after-actual15-check-both-registered-contact-rules",
+      "script": {
+        "path": "scripts/contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d.py",
+        "source_commit": "446e509d81328ae68aee5dd62baa91e09e4f784a",
+        "bytes": 10984,
+        "sha256": "5aae79e0f7b402b1886d3807a0b6878254c2e71421a717d337eb223b81b8f481"
+      },
+      "parameters": [
+        {
+          "path": "parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+          "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+          "bytes": 3295,
+          "sha256": "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692"
+        },
+        {
+          "path": "parameters/contact_H040_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+          "source_commit": "0bca859a33e4244e4e51971b922ebb78eb2b6948",
+          "bytes": 2963,
+          "sha256": "c94c985aaaf9a11d86b61994670c52aed08de8bf3963e073db7bf84086039b58"
+        },
+        {
+          "path": "parameters/contact_H040_fixed_sync_first_return_after_measured_model_difference_4f20805d.json",
+          "source_commit": "446e509d81328ae68aee5dd62baa91e09e4f784a",
+          "bytes": 2037,
+          "sha256": "7e48455b02228b028a89b0765dacfa2331530301803534910a06b948b9cebd36"
+        }
+      ]
+    },
+    {
+      "name": "H080-return135-verified-source-progress-from-actual-140-parent",
+      "script": {
+        "path": "scripts/amplitude_H080_return135_verified_immutable_progress_4f20805d.py",
+        "source_commit": "8ae5cac53382bbe464d0fbe954a2bc6ec87f6f75",
+        "bytes": 1341,
+        "sha256": "b2acf9c579d8609ec4923464aeccaaba00faf8f0250f58947d78b9bb64fe0a01"
+      },
+      "parameters": [
+        {
+          "path": "parameters/H080_return135_verified_immutable_progress_4f20805d.json",
+          "source_commit": "8ae5cac53382bbe464d0fbe954a2bc6ec87f6f75",
+          "bytes": 27021,
+          "sha256": "a2775979b3e25fa574b02f74311e21c061864bab3a7de8b5c70b58cd292e81e8"
+        }
+      ]
+    },
+    {
+      "name": "H010-out165-actual65-boundary-receipt-directory",
+      "script": {
+        "path": "scripts/amplitude_H010_out165_boundary_receipt_directory_4f20805d.py",
+        "source_commit": "8ae5cac53382bbe464d0fbe954a2bc6ec87f6f75",
+        "bytes": 700,
+        "sha256": "9c4e7bed200f2ceb8000be9133ceace76b3863773a367668502471904940b659"
+      },
+      "parameters": [
+        {
+          "path": "parameters/H010_out165_boundary_receipt_directory_4f20805d.json",
+          "source_commit": "8ae5cac53382bbe464d0fbe954a2bc6ec87f6f75",
+          "bytes": 22923,
+          "sha256": "9e0ebee0bc53c522b4b11fe37b2593b7fe75c6292b8d2146c680b750683c2f69"
+        }
+      ]
+    },
+    {
+      "name": "D150-45-source531-and-four-real-half-fields-189-190-current-curvature",
+      "script": {
+        "path": "scripts/amplitude_D150_half_fields_current_force_and_45_source_531_4f20805d.py",
+        "source_commit": "df8e6cbb4b6c9aa4c72ce0daaff9c0a19971c486",
+        "bytes": 4246,
+        "sha256": "b7ffcc2750df77f1e258e37a3b549c01a69c184b3ddfdee550e1d99b663114b6"
+      },
+      "parameters": [
+        {
+          "path": "parameters/D150_five_actual_half_fields_current_source_search_4f20805d.json",
+          "source_commit": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+          "bytes": 13467,
+          "sha256": "e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f"
+        },
+        {
+          "path": "parameters/D150_half_fields_actual_189_190_and_45_source_531_4f20805d.json",
+          "source_commit": "df8e6cbb4b6c9aa4c72ce0daaff9c0a19971c486",
+          "bytes": 13792,
+          "sha256": "ae3da29f96b9f04c098798aa9c14c87c97cbac4708fe60c0b421f910cdd10f0e",
+          "role": "strict registration bound by entry constant"
+        }
+      ]
+    }
+  ],
+  "replayed_originals": {
+    "revisions": [
+      "c7fa681c2c9da48e39bfd4fcad410b02f2cefb1f",
+      "3e717669cc89f0b700114662c9f325433d274f72",
+      "d04d153b71a1bc34506cd522b4a7b98e64443432",
+      "a136fc10cd314eb82cb630ea87133f81a00fa0f2",
+      "127f30e5272f5d0e146a7e92a72c99c63d3cf0a3",
+      "9087a7895c6a802e7f6214eeb4b2280f1fe4e146",
+      "833181abbc2b889c49fb342dda50e6886536f7ac",
+      "fa427814b4835b988a19050ac1b092a2893f0604",
+      "e5bb79cc8dc9a9a6edf5c3af4128ef204c9f9448",
+      "ca29989738b9e3fe7947311ef2a5d3bc13634e9f",
+      "2bd54d52f7f5a8f520e078731e31c283c33922c4"
+    ],
+    "columns": [
+      "path_relative_to_project",
+      "source_revision_index",
+      "bytes",
+      "sha256",
+      "git_blob"
+    ],
+    "rows": [
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/run.json",
+        0,
+        8221,
+        "3b9c86e784060cb16f0274c35ead5feb473de5a0b4a313d8bc6c6194a953e0dc",
+        "54056df20b5b52210bfa9f255d8031238e5f27ab"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/failure.json",
+        0,
+        3641,
+        "eb984dfdb3aafa6c598061bb47249d35770d04c3f4921bba4df1f0375acde2b0",
+        "e956682f26e2e924e597150443cac27256212bf4"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/fixed_geometry_cache.json",
+        0,
+        20997,
+        "475c714507059a3df146df89f562963e6a4c4f70034054b02d5a0eca2cf55af2",
+        "8344b5d312ef08489951d1bc86c2a9be6717c997"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/node_time_000.json",
+        0,
+        408,
+        "7a58b27ccce51891b28305bda42976e5c76fa8031b124a2273f2a84ba1a8c34c",
+        "324f535bbd5366f15c4ffcf1ca6ab00561b25862"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/node_time_001.json",
+        0,
+        408,
+        "e9b6fca8fdfa0fa876f47859787228455993629e4c47bb42ffee1db4ea3ac29d",
+        "a4db46ce70fbeba6a16d2a165d2f04dac82efa80"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/node_time_002.json",
+        0,
+        413,
+        "29f186585a356b1c4b2029aa273272022a34235f39cd320d3d141beb477936dd",
+        "3b2d6ef0366bfc449e9ad0e091e00a6a679c20b9"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/physical_000.json",
+        0,
+        11452,
+        "ce8edcd99458c9709918d6c629a1edf80c95b0bc9be58f9326c73680358bcec3",
+        "75758f4aa5a92cc82054e0d907373c3c140d1d9f"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/physical_001.json",
+        0,
+        18293,
+        "ec3097be323c0b681531a7b0da25d7a65d3828e5215efbf1d9fb2da08edf35bc",
+        "ca2f8bf9a0a575d8cfd195489f72055c0b3596d1"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/physical_002.json",
+        0,
+        18256,
+        "cce8508a04d5add2915da0c811024201dc3efda6e4e756608d4f4de2898ffac9",
+        "0be367cccf0cc39dfd7506f885bd4c5f8a20d111"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/source_path_progress.json",
+        0,
+        7260,
+        "d556f7926e1003a997e366e6be63b6400a46dd87cb67d12a5fc6ab55d0613f32",
+        "558cb37d302af52797ec79b7ce847dd1fa41c495"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/source_step_000.json",
+        0,
+        3902,
+        "72d1b6d7bd592b396e0c4dc0524f45cba91ab7b15a46b3354b72e12ee57ce14e",
+        "a70e631dac4b1f64425af1708403cfb6ea15fd77"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/source_step_001.json",
+        0,
+        4640,
+        "ea992fcd9fc2b4d55b978229dbacc66256d60dd773d877b844024d79c5f02b43",
+        "75e6e2b8a7f22cc38229da4032b9b9e0246479d1"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H040-soft-sync-634-own-source-natural-A-full-first-return/output/source_step_002.json",
+        0,
+        4645,
+        "7eccca1d7be4b141c1d161fc40225d341e3414357454dd05705786743bf6c7c8",
+        "fe3ac9780fddbde77e3a95eb8f58bc5a7716fd79"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/run.json",
+        1,
+        10056,
+        "1eddbc1133b0ef2d47a928cdc33175c376e680b4679af6fbe1b33742673ea2c6",
+        "34ff6013155bd90d41025b00fed282575cab4d0c"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/failure_small.json",
+        1,
+        3723,
+        "1cde829108b6670bf55d52554e450ac834a3805e38e1a2e89b42327424b24c10",
+        "97f243f15f40e9d57332daa257c4bbff5d17f020"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/fixed_geometry_cache.json",
+        1,
+        20998,
+        "2be040aaefcf6589cc6b84e64b0eedc83de82404442b68d2e325981007bb307b",
+        "03cad099298245b153a8a9a3ff3c4cf82f226893"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/node_time_000.json",
+        1,
+        412,
+        "d0e7b5d4efd43c615efddc51870aed844626ebef3f735b51a2ccfa77549e8ea5",
+        "736fe405e33b5ccf45c01b58f7b4321a0cc07d17"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/node_time_001.json",
+        1,
+        412,
+        "efe1595ac1b8d266a2a7e40aad309f5577dec9a1f991d4aeaa147f8fab0108df",
+        "9114a211f68234d8b2f548e61b42a71a606fede0"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/node_time_002.json",
+        1,
+        416,
+        "fbb7b666e89fe2d7137809d549707c2da0df1ce2ce5e7b271ab2c0023a40c2ec",
+        "0e41d395b927bde78db0bac830007ff028d039e7"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/node_time_003.json",
+        1,
+        430,
+        "201e1e5bcd16b7412ed8cb1c51b6e2e3fe6f16c79d7d1de4d990440817d7a2dc",
+        "586eed43265093877fb2d8e4c1ccc021038e54a6"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/physical_000.json",
+        1,
+        11450,
+        "8b4adb38f647d42ccff622fd543d3a1f3377a464d145113c4c81f268324ab1bb",
+        "b30dcb94cd5bb9b91572a00bd7f76deb033970b7"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/source_path_progress.json",
+        1,
+        7858,
+        "d804ea5ec173b7431ecbc6cd41b1d87ad3fcec7cd70489759b41d05fb05e5a2c",
+        "2595a8d410be0e17ba01570274cc642aacdb59ca"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/source_step_000.json",
+        1,
+        3902,
+        "ad637673de3e9912ce70a723e6800ac4a2d3fffeba9ba6e28a6cec1f82c163c9",
+        "587691a2cbbe0f492e7afa735cfb1109876e29ca"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/source_step_001.json",
+        1,
+        4632,
+        "acd543eaa54894b0ef74308a437949c572d741cb92da095009d82b24f86d2263",
+        "392922d0a4e14369fa5d49f116088e49c2d3ee4f"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/source_step_002.json",
+        1,
+        4628,
+        "80fb30058ee1e2d43bc41aa012d3b2b088577f7d8879e225e0a6cf10cfcef2db",
+        "5f8e8982c060f658ada1c6845066283b39a4af9e"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-compliant-free-from-A-phase635-out360-return0/output/source_step_003.json",
+        1,
+        4637,
+        "c369ad676f3524c33ef5c0096c41592bb6d61724ef5d14315e5bf0f5aac2e0e8",
+        "62ee789fe359019693ba04a950b7f9b1a2dd371a"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/run.json",
+        2,
+        12729,
+        "dc1cd38ba6125502da2287d15de1982b127aac693ae2a5a7a2c7ebc3b03976a4",
+        "109faa05a1abaa9a6d5e288568a94fd341ed670b"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/failure_small.json",
+        2,
+        3887,
+        "b906fb71540155a2c1ac2770f74ddf77590f77250eacdd3047a95617fc120661",
+        "3d2a72705e4c2e3d8c49b0fa324b45ea1e7f310c"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/fixed_geometry_cache.json",
+        2,
+        21041,
+        "87d2d55bf189c20bb4106cc3cc929c1d52cb1e2854acb4ea8977c9c73e47e95b",
+        "4d213474bf394e417e24b547f93758f3d1a91646"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/node_time_000.json",
+        2,
+        407,
+        "180856cbd5f1d0b9b2b59f60267d451a61238e7839e1cce216cf7eb2cb026e3e",
+        "d9f9b2ae833efd14ff131196654b9d69d2f09d02"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/node_time_001.json",
+        2,
+        416,
+        "028301f78e7645533256c29f4d7b37741993686317a36ef97f07ce36f805b368",
+        "03ba6933ddf32b8aff901c46248677b9f6122ba2"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/node_time_002.json",
+        2,
+        417,
+        "a4e61dd140ed5b16a3f47244d417d2e517d8b317b830c3c455654a6c3b81d0b2",
+        "140f82dbffdba39b091e2de2e4a1810bd4aafac7"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/node_time_003.json",
+        2,
+        431,
+        "14f26a4fa7b467af7c1a9652ea9a728b839ca891787b4c99aa8133dabe8595a6",
+        "86b9e93451a9478341178eed51330b8b5428b6be"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/node_time_004.json",
+        2,
+        411,
+        "c9bfb555d0681a749f2a8d7889adf27d416f9d44228440cd385e389699e02747",
+        "14513627014b4b12e4a13bd48cdab05d411a8adf"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/node_time_005.json",
+        2,
+        412,
+        "acdb7055b04bfb1ed87b2cd2d6e33cc6bc899a88411bef4851d4dc8799c95570",
+        "c7f9b51602d9a4a066714d6dea1391474ec06497"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/physical_000.json",
+        2,
+        11507,
+        "e7bdde4d6f8e8f2b7223252410f414233b91b33d29c7ead4b93ad9f5826f0c2b",
+        "e0696c0233b5acc9639699725ac318857c1723ba"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/physical_004.json",
+        2,
+        18020,
+        "d743237c5b3b8d11350e4186ab5814967ac86325e244280196224b747a523d08",
+        "6f1e1f0bde029cc43551d31902c500a4c90264e1"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/source_path_progress.json",
+        2,
+        9824,
+        "1d6045dfa8eaa0a151c05efbb52a154aadbb23a8915e70f7b04571ad744e8e5d",
+        "88cdebd45b4b59c15f1cdd0165c15376624ad5b6"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/source_step_000.json",
+        2,
+        3921,
+        "252a10635268199e747d797cd1022a531d6460dbc88a750ddc7d06e8a2291b97",
+        "adf8448c69ba241f267bf288d9ce8e4204123d82"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/source_step_001.json",
+        2,
+        4596,
+        "3321a560d7c0ab54bea01757219b857b0a47a94e4f2562676fcaf5033a89e100",
+        "ebb1baf623851ff3ac285dddc65647933471e034"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/source_step_002.json",
+        2,
+        4586,
+        "b6b0082888e39c51c9ff52194425faa6dc6d1695a0635fe5717118bcce297b4d",
+        "11ccf9667c0a89527d6f51e6bd9e1e17a9a446e1"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/source_step_003.json",
+        2,
+        4594,
+        "f866843d8da447af6f3daba36e42937811b8488f009f347abf85e452e234d01d",
+        "aee05c72369c1035e49b95940c954f583f8b25a3"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/source_step_004.json",
+        2,
+        4575,
+        "303505f3a1434a3c157d84f22a3d8feb52eb3c5df076b8160f8e03f4e6655976",
+        "f1821c2dcd0725326d20e2e0fd8f41fde25cf08f"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H080-fixed-sync-from-A-phase632-out360-return0/output/source_step_005.json",
+        2,
+        4559,
+        "dbc28fb28e88ba27187ea4dd39fdaf8ae8dbff95c7098f6fd8a3cd0afba009ee",
+        "7e1ededabcea43a76b29fe046e4fd1f026e9e6f5"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/run.json",
+        3,
+        10044,
+        "ecf409304d6f78b035131d0269fcadb8db2d5dabb68bb2bf0257253315bd7fbd",
+        "02b1feb56547dd362ef8f48602164afde8f10c75"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/failure_small.json",
+        3,
+        3723,
+        "1cde829108b6670bf55d52554e450ac834a3805e38e1a2e89b42327424b24c10",
+        "97f243f15f40e9d57332daa257c4bbff5d17f020"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/fixed_geometry_cache.json",
+        3,
+        21001,
+        "23cd052d018d05e85e1df196b366eb53fcb86752cea09d0d7e72f8b2991b4af1",
+        "acafd60072a7ed4ccfc2344f50123877ac73f299"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/node_time_000.json",
+        3,
+        412,
+        "548682714a4ba7d800a4e56570db23bb8f5e6271e3cdbdcb8972fead1fd557bf",
+        "7048ed36be787b67e6c400b9f5de24347eb4e86e"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/node_time_001.json",
+        3,
+        415,
+        "6319f07faa8ae9d1f8ae47adb2c2c88da6d2cfbf7cebd6f241747ffd64161436",
+        "3b576ae5e104e2ad2a06910eda87892212f01f01"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/node_time_002.json",
+        3,
+        415,
+        "28c0d3668864c7aae934e1cb160606380512f58fc1d21cd0ec757770d7c86225",
+        "e86690f8bb571515ce7c083ed302788f3543697b"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/node_time_003.json",
+        3,
+        430,
+        "ae01b4a57ff73cbc86367606949b69a7c7f98d6fe4be9f0d155a1b4548bfc9b3",
+        "47f995e5d823d431845f086c7c84ddae32d4d604"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/physical_000.json",
+        3,
+        11450,
+        "f43daf31428764d922f41dbe4d563f707bba5e2b6b6a2f13b113a0db2d5112b1",
+        "1b9c396963f5349328b99a3d3854299ef90cc06f"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/source_path_progress.json",
+        3,
+        7854,
+        "5bd586483bcf2dd378dc2c7d581c55c439a18751101b4ca6fee38f1726b5936c",
+        "13da76e61be01ca0d694844dd695d72ea60c5a97"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/source_step_000.json",
+        3,
+        3902,
+        "56c8bd0148764697b60dad51dac9de43408d51d40b8617a4f8c641c59b055fd1",
+        "f464a6cb47997d00c67323692490453c8c3973c1"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/source_step_001.json",
+        3,
+        4578,
+        "548edade74424f4d5038b10789ea1a1e01e2c084318886e7e79bce034482336d",
+        "26337ead723874959d1b5695bdfc13667d53ba6c"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/source_step_002.json",
+        3,
+        4573,
+        "482837e8d1d619bb662032271da8f3c2ea27ff9ae2afc7fb9a3f98d8ecacd860",
+        "e4f5ef7486cdf98815de8777a71b9c2698691531"
+      ],
+      [
+        "results/runs/47476804447/extension-1-contact-H020-fixed-free-from-A-phase633-out360-return0/output/source_step_003.json",
+        3,
+        4583,
+        "fd008ef44c40f72663ed55877033aed8a3779c48a4b89bd8b1a282a06eedd4e3",
+        "4473df20cbe0b05dddab09516246ae1811591d2a"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/run.json",
+        4,
+        23612,
+        "14a49bdb8891b13fc20828bef63d14a9c787004a4557702d10fa64739dace01f",
+        "9bb323fc60887b1e3b79ebc8b8e138e0085884eb"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/penalty_summary.json",
+        4,
+        42690,
+        "d4a4f0be5e99981930f8ee55018c84c79135691c18301ee0bcfc2481546d70e7",
+        "050b5baec49ee0afa2cdfe132415732470cdba6c"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/field/terminal.json",
+        4,
+        25561,
+        "17476275534fdad79d51c7a2d052532052893048cb7d4acace9daf86f3afd766",
+        "eb64c17dd87c597f6a11df0b480e0bb39d5deaee"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/field/spectrum.json",
+        4,
+        34781,
+        "e7bc74f924052f584d9a17b5e47661a5415af19b06a408db3837865cd657d19c",
+        "7bc42dd72f0d11e6f4a6d779a129ecb2f8a8667b"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/field/progress.json",
+        4,
+        11320,
+        "ef24f50c9972332d47ac6dfdb7774059e9d16a56dc4d33a31bd80c28cbb67bc5",
+        "0b08d971b9a9312669cde6db94ababbbf209b06c"
+      ],
+      [
+        "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers/run.json",
+        5,
+        4857,
+        "bb1b8d10540d5fd961795b0af60f76da6a42c1fbab5d5c3227eb7f6eee6e1aaa",
+        "feea2403ea140e7185640df005a2e0dbfff68603"
+      ],
+      [
+        "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers/output/field/terminal.json",
+        5,
+        25503,
+        "879d59fa1acffe22aa28f38f2de77b2181313dd5263792fff7365360a466a668",
+        "f61a8e220040b90437206ae7946c9eab33dab1f6"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights/run.json",
+        6,
+        23572,
+        "7c83f69bd2160c9bb205dd3d0671087d18a1486cc99a6512c0d58ba353387ee6",
+        "051b0b97a1984943524c3473323c5977ecc8e803"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights/output/penalty_summary.json",
+        6,
+        42765,
+        "5b5c070db43579205d3248bd96c5f28c1b8c891a2a8e712d883796bd02a4d2be",
+        "ba14fc063e8025f2583c1713a66d3b49bf063aad"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights/output/field/terminal.json",
+        6,
+        24922,
+        "2f77aa7dd6cc46445806eabfc1ac930fcfd1c7c9637d764752dd08dcce9f33b1",
+        "dd22df44549ae1d2eba26320366b36783092849a"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights/output/field/spectrum.json",
+        6,
+        29032,
+        "c59ace6175132fa4bb0a6b27c4a51a62f89877eca15dc4f16a85389c3ce2c8b0",
+        "b33560d2a24eaa88542576d0b20e15d3f3253d26"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights/output/field/progress.json",
+        6,
+        11140,
+        "452c7f59a06b2835748d94531fb91497a439be07b865974fe46aaa99dc7a44b6",
+        "4f0a71c312beaee850a7740669e4c6902892d82d"
+      ],
+      [
+        "results/runs/47477744253/extension-1-contact-H020-fixed-sync-out270-actual632-finer-fingertips/run.json",
+        7,
+        4867,
+        "367091ab2665d15a19ccf8b417950e638dff884f05d4baf6ac61e7b70598f188",
+        "70fa6cd9747f9a3aa07af8b834cd3caee5269fde"
+      ],
+      [
+        "results/runs/47477744253/extension-1-contact-H020-fixed-sync-out270-actual632-finer-fingertips/output/field/terminal.json",
+        7,
+        24851,
+        "5454d4231efc10231d26e9acd9bd70617e2fe0a4d725b749e5f22ee3779d9dfb",
+        "f5a47de8dfa7a9f74212b325c0f972cb7f828b5b"
+      ],
+      [
+        "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete/run.json",
+        8,
+        4403,
+        "3961472da9dc1a96909370e9e33e80c6a3fc437670a91487212304ad11032069",
+        "2c3e56850e7440decbef80ad7f36ec52aee786d2"
+      ],
+      [
+        "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete/output/releases.json",
+        8,
+        27943,
+        "5ee5d8fa3520271ac197755ef30f1b41d188036082209a309572f659446de918",
+        "6ce238a804bdd35f0d3d84c5eeb54b2d41988dbc"
+      ],
+      [
+        "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete/output/release_source/009-waist/progress.json",
+        8,
+        41567,
+        "f9e0ded3e9404e5542b5b735fca73f21fa5ef51a855799e107b4e47be1f4e737",
+        "fc608636c49ead9eaa9a54732453df27f053cf3d"
+      ],
+      [
+        "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete/output/release_source/009-polar/progress.json",
+        8,
+        53133,
+        "2d270a9e53e57f3ac4f694ef945d63a792e53b2195e1cca38189d774e94f721c",
+        "e4cd57a8dee7b68535ca7293597b79d5449788da"
+      ],
+      [
+        "parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json",
+        9,
+        3276,
+        "6dab8459042c8341277a6d6af19b3568ec08b50e4452c72f2b1e9617f1cd75e8",
+        "7657c78a5d0b8ec9264d0d710527e6198695be2f"
+      ],
+      [
+        "parameters/contact_H080_sync45_resume_actual_641_polar_release_4f20805d.json",
+        9,
+        2870,
+        "fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4",
+        "e284a6a6443654c56407c179948ec8e49e552a04"
+      ],
+      [
+        "results/runs/47398254849/extension-1-contact-H080-soft-sync-actual-held45-from-final-measured-G5-state/output/field/terminal.json",
+        10,
+        24136,
+        "c173fc6d3b0a820bd8d0e1e6938c5dbf88cd6d3309d0956a48747c1162f15f46",
+        "6e49e1c044096bc61e038738bd848a3547daf8af"
+      ]
+    ]
+  },
+  "root_replays": [
+    {
+      "case": "contact-H040-soft-sync-634-own-source-natural-A-full-first-return",
+      "output": {
+        "path": "results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+        "bytes": 18816,
+        "sha256": "452e7ff2f91dbee5a2fefb0b4895b2a5e5cb5272465045c68e43f44dba8c0ab9"
+      },
+      "source_files": 13,
+      "exact": true
+    },
+    {
+      "case": "contact-H020-compliant-free-from-A-phase635-out360-return0",
+      "output": {
+        "path": "results/contact_H020_soft_free_actual_first_return_measured_prefix_4f20805d.json",
+        "bytes": 17248,
+        "sha256": "c604baacce5bbddec35839eb3d939a8da7278d646c8071f191e6cb6bfd3bb9d0"
+      },
+      "source_files": 13,
+      "exact": true
+    },
+    {
+      "case": "contact-H080-fixed-sync-from-A-phase632-out360-return0",
+      "output": {
+        "path": "results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+        "bytes": 23277,
+        "sha256": "559eb967628b5dc6b46524b7f008899d7be97aa8cf7f07b5c08f7f0a7433f2e4"
+      },
+      "source_files": 18,
+      "exact": true
+    },
+    {
+      "case": "contact-H020-fixed-free-from-A-phase633-out360-return0",
+      "output": {
+        "path": "results/contact_H020_fixed_free_actual_first_return_measured_prefix_4f20805d.json",
+        "bytes": 17126,
+        "sha256": "11b7e3e1207515ce4cee61a3eafdea924fab86a84e40a8fe6ffbf5167c60424c"
+      },
+      "source_files": 13,
+      "exact": true
+    },
+    {
+      "case": "contact_H040_soft_sync_out115_actual634_penalty256_received_4f20805d",
+      "output": {
+        "path": "results/contact_H040_soft_sync_out115_actual634_penalty256_received_4f20805d.json",
+        "bytes": 40168,
+        "sha256": "b844ed1dbea1b2b99cc787819a4839cba50b487c255b5f43a76799d9dd710148"
+      },
+      "source_files": 7,
+      "exact": true
+    },
+    {
+      "case": "contact_H020_fixed_sync_out270_actual632_penalty256_received_4f20805d",
+      "output": {
+        "path": "results/contact_H020_fixed_sync_out270_actual632_penalty256_received_4f20805d.json",
+        "bytes": 37904,
+        "sha256": "04efc5e27961688643f935baa0989604ff22419c6482126f80518e6e4257d00d"
+      },
+      "source_files": 7,
+      "exact": true
+    },
+    {
+      "case": "H080_two_releases",
+      "output": {
+        "path": "results/contact_H080_soft_sync45_actual_634_waist_and_polar_release_received_4f20805d.json",
+        "bytes": 27015,
+        "sha256": "7c1ace957ba04da577ee32fd857c2917f5ae0f65d79626cf1c834629f9962f1e"
+      },
+      "source_files": 7,
+      "exact": true
+    }
+  ],
+  "supplementary_small_originals": {
+    "revisions": [
+      "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+      "127f30e5272f5d0e146a7e92a72c99c63d3cf0a3",
+      "20e1af03e260a28356933a4045c7449664d01b50",
+      "74639ad0f8d02f1076904c2b00a25dc9cd63c550",
+      "cd3317272d9828e88bfa0a8c3068c03fa3a5134c",
+      "0bca859a33e4244e4e51971b922ebb78eb2b6948",
+      "b5e61b9cd5b90066000c135d318660828c4a956e",
+      "1a6434792323d1ea6b2a01490a6b79dc02e44f34",
+      "75206bf3acbf4c3093140af24e9fc915ac34d7f5"
+    ],
+    "columns": [
+      "path_relative_to_project",
+      "source_revision_index",
+      "bytes",
+      "sha256",
+      "git_blob"
+    ],
+    "rows": [
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history.csv",
+        0,
+        11149,
+        "b59101975618f2c0dc91e8f938b46433ed463835f737bea905117394c2bdad6d",
+        "22e4d29b3096b53a79dc962f6bb47f113219d358"
+      ],
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/history_identity.json",
+        0,
+        2106,
+        "e9d31d69151a525811532fd6babf945fb216a3bcfa8bd03b86cb42608d84da4a",
+        "de3c4c1ca43b4693fa6073ac2ccaeef6ab124849"
+      ],
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/points/cycle_032/point_result.json",
+        0,
+        8584,
+        "bd2d32e417baa7c5706edc0933795bd9bf47db6d300dafd02b21f3d35bfea5ae",
+        "38fd350a29f920c530fdd1cf256a189e63f4b435"
+      ],
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/points/cycle_032/progress.json",
+        0,
+        23068,
+        "1775aacd89b4a159a825c655e07117aa19684f0db9560b31429d2b6c55b284e4",
+        "8d9b239c4a39584369751241526f9a32439d606e"
+      ],
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/points/cycle_033/point_result.json",
+        0,
+        8538,
+        "fd97d3467d1154d433a6ef2de4436e25a970c92147ba254c8ad84765cfb62833",
+        "5ccf493549c90667c98d3ecf8af85ee27a45cab7"
+      ],
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/points/cycle_033/progress.json",
+        0,
+        21599,
+        "04bc68189b57a4c468a504ecb6422eb28fdaf7dc4a6625d88d1252ceb61b4ffe",
+        "1e6b6cb73acacb42c982101b39c3bbc4485defbe"
+      ],
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/points/cycle_033/corrector_resume_cache.json",
+        0,
+        3636,
+        "b31c59838e93772e23840623aac262b2192c272a4c261525909700f90aa3d4e3",
+        "cce6b955a2e6f03ea31c808004658eb3e6bcb518"
+      ],
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/cache_driver.json",
+        0,
+        12508,
+        "7f70d33b0f2cfcf329a070746104317bd8799d68601349c4625b2bc73c800c5d",
+        "bdd7b2f3317c195e3c0b7ab406da7a4b308e5e5c"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/reference_replay.json",
+        0,
+        11546,
+        "46a6a70e3bf1d677b49dde98224cdbc499c20470dde14a6d5e912534a549cab6",
+        "41e3559d37fa0ba16146cc69d936d7ae654f9633"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/captured_pad_weights/index.json",
+        1,
+        29434,
+        "40013ab1187d32b9ec75486d813cfa1ddba2a53bf7e178a91cd7f4a70f7a8ffa",
+        "e0b5f56dac06540cded26219aab6c0120dbbd06d"
+      ],
+      [
+        "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/return_face_135/candidate_trials.json",
+        2,
+        1106,
+        "8b06ec029747dd290904f6acbe211a72ec42cb730dab9d1fddadb401025a0e1c",
+        "4becfc79f68f54eb65e499b8919a1a5a8eabc6eb"
+      ],
+      [
+        "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/return_face_135/original_point_result.json",
+        2,
+        8577,
+        "4ef3a327cb126069d77dd3f574de6a72ad5db68d5fc8866502b74a768404320e",
+        "0bc7cf29fdc2c618187d0d1113403d87c833cfa1"
+      ],
+      [
+        "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/return_face_135/original_progress.json",
+        2,
+        14020,
+        "991505beaacb5246cb3739c3c809680fc6d98edae7131bb8b3744c2b705ff4d1",
+        "4fe3c75e0fb9503138e9f1a3c6031101cbf7fc91"
+      ],
+      [
+        "results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json",
+        3,
+        21029,
+        "66d463bdbd6a6fbdc02f7e9faab7bb0cf497eee8308b339e8164dcdf3fe935dd",
+        "6eca1b1a47c788e5daf640d02a196c5f8561c9f3"
+      ],
+      [
+        "results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+        4,
+        18366,
+        "cd02514e88fb6d1383fe463d298b462b23ab6d9b91c0b341963d0b0891c61292",
+        "6b57527b24e3dfa3db11cc3e7014f2338891ac9c"
+      ],
+      [
+        "results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+        5,
+        19148,
+        "32c3fe06f08eeaa35ded11b4c2e9eeb755b1d7b31f6567e7f9ad056ba674a9fb",
+        "1ee9a31ead5bcf4fab2780ee611002512844c200"
+      ],
+      [
+        "results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+        5,
+        25573,
+        "7b000a089142ce3702d3f2c954201090c2fbaaacc5a4b3869eb9921d734f53f7",
+        "d6e73882e4cfbff71b48637601c9f111b3d41fe4"
+      ],
+      [
+        "results/contact_H020_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+        6,
+        18755,
+        "cee795e5dfbbaeef4bb083d60d1e98f9053d208170f02f1b2a6907d641bf253b",
+        "278805cc195bb3458741ba74fecca02ad29cfaa3"
+      ],
+      [
+        "results/contact_H040_fixed_free_actual_first_return_measured_prefix_4f20805d.json",
+        7,
+        25456,
+        "eab59fbb92b52055b7320d48d67486d95b06b9dc53092b62e6fa6dfab1675325",
+        "c18c8f6197e2907c063e3404054fbe7805315f51"
+      ],
+      [
+        "results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json",
+        8,
+        42302,
+        "6a7e6b99c9fcbede58fe768e302da37f2b3d67353577a16a2fb172ed7360f6e1",
+        "84c3d90bc73d07a222502720e695b2a1919593db"
+      ],
+      [
+        "results/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json",
+        8,
+        35971,
+        "4bc64030f951f81b48a035f10a4272e2da2ee05698f479fb2ce6c202a9b3bf0d",
+        "e028091e4d6755db86fc69648314fd6e3e974491"
+      ],
+      [
+        "results/contact_H080_fixed_free_natural_A_actual25_unfinished30_4f20805d.json",
+        8,
+        39988,
+        "a4844bdf31bea0580427aa5477b3887328be44e6d1002cb564a931b08a9e5796",
+        "346ed20fafbca2af8fff0e02d7f7fd798948cccb"
+      ],
+      [
+        "results/runs/47466863228/extension-1-contact-H060-soft-sync-fine-pads-from-natural-A-through-first-return/output/source_path_progress.json",
+        0,
+        6936,
+        "384a63e75107617c659426004bbc796ab32ed598d19a2607e426596e0b24ce5a",
+        "7445e6feb7c2f61a187137982f1dbb46199449a8"
+      ]
+    ]
+  },
+  "D150_actual_partial_sources": {
+    "originals": {
+      "revisions": [
+        "4948f9438142e03dd5f700055559d6deb5d6d624"
+      ],
+      "columns": [
+        "path_relative_to_project",
+        "source_revision_index",
+        "bytes",
+        "sha256",
+        "git_blob"
+      ],
+      "rows": [
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/run.json",
+          0,
+          25785,
+          "0e1f14876384de2ee48f4f31f50385d98fa8637fcfdfeddf483c5d100cd8a818",
+          "c4e31ad13f54d1495773e99f128d93db18b72cff"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/mapped_execution.json",
+          0,
+          1631,
+          "d8a13b2da7b9eb6bb8cf37067116f4d693ce20e971d150d1aa69922192f0e5bf",
+          "b8fb6fb4837d8a0ddaa16a162aa6b2c3210c28b0"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/joint_results.json",
+          0,
+          824,
+          "6db23a3cedb11ca5b77263152452e6686e51655e8e8137bf508dbefcb6db1b5f",
+          "c47229e90a2950de40c001c5c728a8c5131bc434"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/incomplete.json",
+          0,
+          176,
+          "cd90b66719079a750f001703b7dfe3ba6a693748c5b7a1812496db96852bd698",
+          "8faafe14632930a2bf78651f1c15d4c86c3e9ecb"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/joint_identity.json",
+          0,
+          4929,
+          "c66d43d53d34bc73c6918857a8f7074d8976dd7267cd3ad6b97a1248f048373d",
+          "c9b5642e57534043c24556d97f40bd9efcf65c2e"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/source_short_krylov.json",
+          0,
+          228,
+          "ce3ad5bf8f6432739909c81b35ce80ea25550570b9ace3e4f1da7514004e6862",
+          "b1d2b314a56d1244e8891828527f41f832b16ae1"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/source_trial_energy_read.json",
+          0,
+          1174,
+          "d025db097d5c7639862ca85999369137352feaa7f2d70aaf4995cfe1c99c17c4",
+          "f52fb3d64f7cd6bb9e454a02e639184b83fd40d5"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a0/progress.json",
+          0,
+          48392,
+          "27107826becbdf8e41c0a38defc1041ea21ef52dbfeb93c72458bc9bc6f1bdbd",
+          "3e4386b23a5e9a1e6e9085d6ee348af08e40bd4c"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a0/corrector_resume_cache.json",
+          0,
+          3217,
+          "8dd10e7e157c099683906e2a0df7281473b1c840e3b08d2a151ce754165e880b",
+          "70f5b74debacb7099a9da6135c09bcd6a33edae9"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a30/progress.json",
+          0,
+          48619,
+          "449dcd0255e41b29ff5b9cf8bfdd4ab502355d58b64f614962fe9a9bdf6e2153",
+          "f15f6032ddafda3e3ac619163f8815ba8e151ede"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a30/corrector_resume_cache.json",
+          0,
+          3219,
+          "f82447c094d930ad938cc92550cfa10df763e7f717fb48a251ad6dc7d256ec29",
+          "51ef90ef75b1bcd4b27a7ab6f4a6a2ba6659b842"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a45/progress.json",
+          0,
+          48603,
+          "b06d95f6e6460c3575e27da90bb2817ea6f53c59d809f7a9795f6495d0d99842",
+          "01a0577bc70204f875805a2189b7dde559e3cfcd"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a60/progress.json",
+          0,
+          48461,
+          "928b23315f6cf377f1d242e93d5bcda2af5c989b3597f3674159e1d72eed250b",
+          "c7c0fe768d608751202d135ed2ba8502a52318d2"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a60/corrector_resume_cache.json",
+          0,
+          3216,
+          "aacb9ea41e648d8a77022d8a2d799491230830b12ac170da47e58095384df308",
+          "f4aba6b43d2c506e2e3fb99e91af66f03e5903ff"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a90/progress.json",
+          0,
+          48512,
+          "0ffe3354e6bb9316f35e20d2008c61eeed27f1ae209a25b8e1cb5943638bc09a",
+          "ed67cc616cffcc6e8ad8332d324a00ab422c4d1d"
+        ],
+        [
+          "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/fields/a90/corrector_resume_cache.json",
+          0,
+          3216,
+          "1160a25766eaaaff272fab41150413e20015dd44bfda585316c262f72a58115d",
+          "0aee6787c315dfce7cef1815c3665ed66f575c50"
+        ]
+      ]
+    },
+    "manifest": {
+      "ref": "4948f9438142e03dd5f700055559d6deb5d6d624",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/run.json",
+      "bytes": 25785,
+      "sha256": "0e1f14876384de2ee48f4f31f50385d98fa8637fcfdfeddf483c5d100cd8a818",
+      "git_blob": "c4e31ad13f54d1495773e99f128d93db18b72cff"
+    },
+    "registered_members": 32,
+    "actual_points": [
+      {
+        "degree": 0,
+        "iteration": 189,
+        "source_x": "41f4be8b94cf30b08e4ed2ba6e485bde5abb0395463f9ff21437c45116413728",
+        "G3_inf": 0.000024478622901224472,
+        "G3_pass": false,
+        "status": "G3_iteration_budget"
+      },
+      {
+        "degree": 30,
+        "iteration": 190,
+        "source_x": "bde9ae5bd28cdf110a8add6ec9103a19e5a0f9991a0d720fe0aff49dccaa01aa",
+        "G3_inf": 0.000022591238991056777,
+        "G3_pass": false,
+        "status": "G3_iteration_budget"
+      },
+      {
+        "degree": 45,
+        "iteration": 190,
+        "source_x": "497d42d85e711d9fee78515386b7c30b27028db9b88d21c0432e828183d459d0",
+        "G3_inf": 0.000017933628129695968,
+        "G3_pass": true,
+        "status": "G3_assessed"
+      },
+      {
+        "degree": 60,
+        "iteration": 190,
+        "source_x": "d7ff8fe11bea8c2cc1b8eb7877acb71812e8714703bfa512e58e54e264748e8a",
+        "G3_inf": 0.000035203237889668564,
+        "G3_pass": false,
+        "status": "G3_iteration_budget"
+      },
+      {
+        "degree": 90,
+        "iteration": 190,
+        "source_x": "5ef28b57c216a90c43495f6deb03a4fed61b9ceb78a741e13cb87cc524e7ab82",
+        "G3_inf": 0.000028443805496942972,
+        "G3_pass": false,
+        "status": "G3_iteration_budget"
+      }
+    ],
+    "source45": {
+      "G3_blocks": 328,
+      "G5_blocks": 531,
+      "G5_total": 556,
+      "remaining": 25,
+      "little_endian_int64_raw_SHA256_checked": true
+    },
+    "complete_independent_source_comparisons": 0,
+    "measured_current_gradient_inverse_states": 4,
+    "new_visitation_order": [
+      45,
+      0,
+      30,
+      60,
+      90
+    ],
+    "original_angle_indices_unchanged": true,
+    "original_geometry_natural_components_and_stationary_G3_45_reused": true
+  },
+  "original_resume_repairs": {
+    "H010": {
+      "large_original_manifest": {
+        "ref": "e0f9d531b2ea19f4e32a32b5f3101934dfa6e24e",
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/run.json",
+        "bytes": 127268,
+        "git_blob": "83145ec76ad6a0680c780921e6d90a9dd4f7cd59",
+        "body_not_read_through_file_API": true
+      },
+      "original_small_parent_members": 8,
+      "total_registered_parent_members": 14,
+      "old_and_new_plan_delta": "New entry registration, actual184 first-parent field/g/force/inverse references replace the old pre160 checkpoint; physical controls and source model are unchanged.",
+      "entry_action": "Create only the missing boundary_replay output directory before original continuation."
+    },
+    "H080": {
+      "original_progress_sha256": "991505beaacb5246cb3739c3c809680fc6d98edae7131bb8b3744c2b705ff4d1",
+      "entry_action": "Verify the same six-jet witness on a shallow copy; preserve immutable original progress for original actual-parent equality and two-source KKT/Armijo tests.",
+      "original_parent_contract": "caca8cb5cc4047650cccf47e9b1a70f0a1ff23bfc416329b74ad29889f5cf636",
+      "new_parameter_changes": "Only new entry identities and original witness node-contract registration."
+    },
+    "H040_fixed_sync": {
+      "actual_registered_weights": 38,
+      "reference_sha256": "46a6a70e3bf1d677b49dde98224cdbc499c20470dde14a6d5e912534a549cab6",
+      "index_sha256": "40013ab1187d32b9ec75486d813cfa1ddba2a53bf7e178a91cd7f4a70f7a8ffa",
+      "physical_history_equality_retained": true,
+      "source_weight_substitution_only_if_raw_hash_differs": true
+    }
+  },
+  "comparison_rechecks": {
+    "early_5_to_10_degree_histories": 14,
+    "new_four_ratios": [
+      {
+        "case": "contact-H040-soft-sync-634-own-source-natural-A-full-first-return",
+        "force": 4.099866300658947,
+        "torque": 8.066797517782158,
+        "total": 16.325244175791397
+      },
+      {
+        "case": "contact-H020-compliant-free-from-A-phase635-out360-return0",
+        "force": 4.09288035752567,
+        "torque": 8.067023827534223,
+        "total": 16.02744210512676
+      },
+      {
+        "case": "contact-H080-fixed-sync-from-A-phase632-out360-return0",
+        "force": 4.169067180069583,
+        "torque": 8.35978191385177,
+        "total": 16.686238808758443
+      },
+      {
+        "case": "contact-H020-fixed-free-from-A-phase633-out360-return0",
+        "force": 4.113626475358994,
+        "torque": 8.04683306146772,
+        "total": 16.03377396493799
+      }
+    ],
+    "synchronous_10_degree_pairs": [
+      {
+        "thickness": "H020",
+        "fixed": {
+          "theta": 10,
+          "force": 0.024935311898306556,
+          "torque": 0.00018616589544281792,
+          "upper": 0.00009836293233915733,
+          "lower": 0.0000878029631036606,
+          "ratio": 1.0322539421057453
+        },
+        "soft": {
+          "theta": 10,
+          "force": 0.02305842909049337,
+          "torque": 0.00017271540850807867,
+          "upper": 0.00009092432716036221,
+          "lower": 0.00008179108134771646,
+          "ratio": 1.0300630480457338
+        },
+        "force_reduction_percent": 7.527007544431996,
+        "torque_reduction_percent": 7.225000531244275,
+        "shared_A": "dfc81819ff392796f4e3ce9e9a28ff94c9298407deaddc0b939dcf309792018e",
+        "shared_H0": "7b1f3cffbce4717a2a9d77ed7a2132f34d6c61f7e165c36a3d0cad69a2d6b9e5",
+        "shared_W": "0d7b9985a8b7a0c42e9a8b6e4b3feb2cdb4c577c3b4c8e59b4597bdc8d9576d1",
+        "model_finger_fields": {
+          "fixed": {
+            "contact": [
+              96,
+              3072,
+              128
+            ],
+            "spring_coordinates": 0
+          },
+          "soft": {
+            "contact": [
+              96,
+              3072,
+              128
+            ],
+            "spring_coordinates": 2
+          }
+        },
+        "scope": "Same penalty128; actual fixed/spring comparison at10 degrees."
+      },
+      {
+        "thickness": "H040",
+        "fixed": {
+          "theta": 10,
+          "force": 0.10764625843333672,
+          "torque": 0.0008224088537012221,
+          "upper": 0.00041758477658733164,
+          "lower": 0.00040482407711389044,
+          "ratio": 1.0337173287163444
+        },
+        "soft": {
+          "theta": 10,
+          "force": 0.08065331716872716,
+          "torque": 0.0006187381540895329,
+          "upper": 0.00031302425434447974,
+          "lower": 0.00030571389974505314,
+          "ratio": 1.0256782767313848
+        },
+        "force_reduction_percent": 25.075596362994613,
+        "torque_reduction_percent": 24.765139467440843,
+        "shared_A": "47d06edaada032384968fa6abcdb53437d3df6e08c29db3b6a7769bb7261f6c1",
+        "shared_H0": "68763836544a4b93832c8e8397d3168e0b4aa170121770aabfc9c132fe47753c",
+        "shared_W": "d3519064ad5c1d03b294b2321e12cc0cd2e25d2dc368aa15626a685bd88212d8",
+        "model_finger_fields": {
+          "fixed": {
+            "contact": [
+              96,
+              3072,
+              128
+            ],
+            "spring_coordinates": 0
+          },
+          "soft": {
+            "contact": [
+              96,
+              3072,
+              128
+            ],
+            "spring_coordinates": 2
+          }
+        },
+        "scope": "Same penalty128; actual fixed/spring comparison at10 degrees."
+      },
+      {
+        "thickness": "H060",
+        "fixed": {
+          "theta": 10,
+          "force": 0.29748533497450236,
+          "torque": 0.0022894076260580897,
+          "upper": 0.001152883309996562,
+          "lower": 0.0011365243160615277,
+          "ratio": 1.0336803847019485
+        },
+        "soft": {
+          "theta": 10,
+          "force": 0.1562559545977537,
+          "torque": 0.0012128527184784002,
+          "upper": 0.0006087994810477185,
+          "lower": 0.0006040532374306817,
+          "ratio": 1.018064850313756
+        },
+        "force_reduction_percent": 47.474400843609146,
+        "torque_reduction_percent": 47.02329525447182,
+        "shared_A": "47d06edaada032384968fa6abcdb53437d3df6e08c29db3b6a7769bb7261f6c1",
+        "shared_H0": "1e440ae3b17094998c824550d3c9dad97eabfd704dd00ee10a2ab221d1f503e7",
+        "shared_W": "7c03126b5b3caddd8949427a66f42f5dd77719d9704fd544c20ba87ec64d3e6c",
+        "model_finger_fields": {
+          "fixed": {
+            "pad": [
+              96,
+              3072,
+              128,
+              1
+            ],
+            "spring_coordinates": 0
+          },
+          "soft": {
+            "pad": [
+              96,
+              3072,
+              128,
+              1
+            ],
+            "spring_coordinates": 2
+          }
+        },
+        "scope": "Same penalty128; actual fixed/spring comparison at10 degrees."
+      },
+      {
+        "thickness": "H080",
+        "fixed": {
+          "theta": 10,
+          "force": 0.6465739851516374,
+          "torque": 0.004996152620546064,
+          "upper": 0.0025085043444241415,
+          "lower": 0.002487648276121923,
+          "ratio": 1.0337024650779456
+        },
+        "soft": {
+          "theta": 10,
+          "force": 0.21847190962361018,
+          "torque": 0.0017023258720161557,
+          "upper": 0.000852380567159642,
+          "lower": 0.0008499453048565137,
+          "ratio": 1.011646835345078
+        },
+        "force_reduction_percent": 66.21084135137711,
+        "torque_reduction_percent": 65.92726441110808,
+        "shared_A": "dfc81819ff392796f4e3ce9e9a28ff94c9298407deaddc0b939dcf309792018e",
+        "shared_H0": "8f0bcf70b082094f6c3421b860d8e7e238e34e4978fad7bf5f5454f4ed46e610",
+        "shared_W": "d819611c1ab6b061a7f09b67a88fba1c0e79fcb64ad64385374581db78716bca",
+        "model_finger_fields": {
+          "fixed": {
+            "pad": [
+              96,
+              3072,
+              256
+            ],
+            "spring_coordinates": 0
+          },
+          "soft": {
+            "pad": [
+              96,
+              3072,
+              128,
+              1
+            ],
+            "spring_coordinates": 2
+          }
+        },
+        "scope": "Fixed penalty256 versus soft128; two changes, not a pure compliance contrast."
+      }
+    ],
+    "H080_fixed_lower_pole_scope": {
+      "rows": [
+        {
+          "theta": 5,
+          "free": {
+            "theta": 5,
+            "force": 0.15508764352072213,
+            "torque": 0.0005976317622806948,
+            "upper": 0.0005976317622806948,
+            "lower": 0,
+            "ratio": 1.0084301365346446
+          },
+          "sync": {
+            "theta": 5,
+            "force": 0.15508840640482216,
+            "torque": 0.0005976415021386709,
+            "upper": 0.00029913689073423336,
+            "lower": 0.00029850461140443755,
+            "ratio": 1.0084301873091412
+          },
+          "relative": {
+            "force": 0.0000049190272678367616,
+            "torque": 0.000016297157980626377,
+            "amplitude": 5.035003636955803e-8
+          }
+        },
+        {
+          "theta": 10,
+          "free": {
+            "theta": 10,
+            "force": 0.6465600464619776,
+            "torque": 0.004995916689046056,
+            "upper": 0.004995916689046056,
+            "lower": 0,
+            "ratio": 1.0337017713636898
+          },
+          "sync": {
+            "theta": 10,
+            "force": 0.6465739851516374,
+            "torque": 0.004996152620546064,
+            "upper": 0.0025085043444241415,
+            "lower": 0.002487648276121923,
+            "ratio": 1.0337024650779456
+          },
+          "relative": {
+            "force": 0.000021557764432095742,
+            "torque": 0.00004722263668213495,
+            "amplitude": 6.710966445890246e-7
+          }
+        },
+        {
+          "theta": 14.999999999999998,
+          "free": {
+            "theta": 14.999999999999998,
+            "force": 1.5021432488043085,
+            "torque": 0.017285015637650707,
+            "upper": 0.017285015637650707,
+            "lower": 0,
+            "ratio": 1.073097049504027
+          },
+          "sync": {
+            "theta": 14.999999999999998,
+            "force": 1.5022223991354173,
+            "torque": 0.017286198803652893,
+            "upper": 0.008720643583778838,
+            "lower": 0.008565555219874055,
+            "ratio": 1.0731007696043497
+          },
+          "relative": {
+            "force": 0.0000526888236751021,
+            "torque": 0.00006844570143067067,
+            "amplitude": 0.0000034666831187261535
+          }
+        },
+        {
+          "theta": 20,
+          "free": {
+            "theta": 20,
+            "force": 2.763412749146589,
+            "torque": 0.041708368286262044,
+            "upper": 0.041708368286262044,
+            "lower": 0,
+            "ratio": 1.122479310707703
+          },
+          "sync": {
+            "theta": 20,
+            "force": 2.763661771030197,
+            "torque": 0.041712795077451834,
+            "upper": 0.02117341808049544,
+            "lower": 0.020539376996956394,
+            "ratio": 1.1224885270931144
+          },
+          "relative": {
+            "force": 0.00009010577423703835,
+            "torque": 0.00010612549894030116,
+            "amplitude": 0.000008210672259949132
+          }
+        },
+        {
+          "theta": 25,
+          "free": {
+            "theta": 25,
+            "force": 4.46528693998769,
+            "torque": 0.08219929386650825,
+            "upper": 0.08219929386650825,
+            "lower": 0,
+            "ratio": 1.1765058556072927
+          },
+          "sync": {
+            "theta": 25,
+            "force": 4.465929013067263,
+            "torque": 0.0822115165673367,
+            "upper": 0.04207172180582478,
+            "lower": 0.04013979476151192,
+            "ratio": 1.1765242456809515
+          },
+          "relative": {
+            "force": 0.00014377144770862853,
+            "torque": 0.00014867382744905084,
+            "amplitude": 0.000015630849705215116
+          }
+        }
+      ],
+      "maximum_relative": {
+        "force": 0.00014377144770862853,
+        "torque": 0.00014867382744905084,
+        "amplitude": 0.000015630849705215116
+      },
+      "penalties": [
+        256,
+        256
+      ]
+    },
+    "H020_penalty270_near_zero_torques": {
+      "upper_drive_torque_Nm": {
+        "prior": 2.448425011120152e-13,
+        "current": 2.6544052208194696e-15,
+        "absolute_difference": 2.4218809589119575e-13,
+        "relative_to_current": 91.24006161215554
+      },
+      "lower_drive_torque_Nm": {
+        "prior": -6.124267835688828e-13,
+        "current": -1.9475331599345365e-15,
+        "absolute_difference": 6.104792504089482e-13,
+        "relative_to_current": 313.46282721546504
+      },
+      "drive_torque_Nm": {
+        "prior": -3.675842824568676e-13,
+        "current": 7.068720608849332e-16,
+        "absolute_difference": 3.6829115451775253e-13,
+        "relative_to_current": 521.0152938520285
+      },
+      "amplitude_ratio": {
+        "prior": 0.9985135629933197,
+        "current": 0.9988043741667267,
+        "absolute_difference": 0.0002908111734070129,
+        "relative_to_current": 0.00029115929097690244
+      }
+    },
+    "H020_penalty270_near_zero_transverse_harmonic": {
+      "coarse": 5.490753129742879e-10,
+      "fine": -8.204040670056661e-13,
+      "absolute": 5.498957170412935e-10,
+      "relative_to_fine": 670.2742455291799
+    },
+    "near_zero_relative_exceptions_are_not_counted_as_two_percent_passes": true
+  },
+  "released_H080_shape": {
+    "same_measured_held_endpoint": "d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639",
+    "waist_original_complete_reused": true,
+    "polar": {
+      "residual": 0.000003643918035401583,
+      "amplitude_ratio": 1.0000136439974123,
+      "family_RMS_mm": 0.000057981823509054744,
+      "finger_N": [
+        0.00024778973807565983,
+        0.00024786835180005783
+      ],
+      "minimum_curvature": -0.00015396856487800148,
+      "classification": "neutral_or_unresolved",
+      "inside_original_tolerance": 4,
+      "below_minus_original_tolerance": 0
+    }
+  },
+  "accepted_field_reuse": {
+    "four_contact_prefixes": "Original176 natural-A prefixes and their own measured15/20/30/20-degree successor arrays.",
+    "contact_H040": "Original1740-through15 history and the recorded190 startup-failure archive, original38-band source values and intact model/request equality gate.",
+    "two_free_phase_histories": "H080 actual140-degree predecessor and recorded135 trial; H010 actual184165-degree65th iterate with original forces/inverse.",
+    "D150": "Original five actual half fields and saved45-degree independent-source accumulation through531; no substitution with H150 fields."
+  },
+  "physics_status": {
+    "original_geometry_material_shell_and_constraints_unchanged": true,
+    "engineering_adjacent_relative_tolerance": 0.02,
+    "source_stationarity_gate": 0.00002,
+    "all_Q0_through_Q4_finished": false,
+    "refined_complete_contact_circles": 0,
+    "critical_thickness_not_yet_converged": true,
+    "H020_sync270_curvature": "unresolved",
+    "H040_soft_sync115_curvature": "inconclusive_active_set_switch_at_probe",
+    "H080_polar_release_curvature": "neutral_or_unresolved",
+    "local_penalty_comparison_scope": "Nonzero hand/energy/strain responses are compared separately from near-zero moments, transverse harmonic, penalty energy, activity area and numerical overlap."
+  },
+  "documents": {
+    "source_commit": "7aca2e07be9c084a7fec0464d7b1da07a5d79f53",
+    "protected_report": {
+      "prefix_sha256": "cfba34d94727d95739fbe7c5b591286184aaba29dfceca20d2177a0091fa98cb",
+      "suffix_sha256": "a8f66886938e83055be078e4bb19e39fe9418c96c66b4ca6b9fc3032db55c787",
+      "images": 20
+    },
+    "historical_paragraphs_moved_with_only_relative_link_rebasing": 7,
+    "generated": [
+      {
+        "path": "RUN_LOG.md",
+        "bytes": 98926,
+        "sha256": "84031bbcf24708a48ddf395d27800f1ca8d250ee0d97173b2877791158099be5"
+      },
+      {
+        "path": "REPRODUCE.md",
+        "bytes": 94827,
+        "sha256": "a3935dd9138a242360a9c6974cc3b3d777a37cb01304227a096c3b512864dbcd"
+      },
+      {
+        "path": "notes/reproduction_batch_192_4f20805d.md",
+        "bytes": 9475,
+        "sha256": "2063ebdae41443e8441845b123fd60323c683b0438ec168a137c1ffe2a5611ee"
+      },
+      {
+        "path": "parameters/extension_jobs_4f20805d.json",
+        "bytes": 7886,
+        "sha256": "646a23697c30ca89d0d6b2699fb9c1957ef1c176a2a9ddf1dac6141f88688fd1"
+      }
+    ]
+  },
+  "ordinary_publication_storage": {
+    "checked_source_commit": "f968dafc44625e534541a25d4d1453bea5d179e5",
+    "ordinary_search_diagnostics": 335,
+    "ordinary_phase_summaries": 8,
+    "deleted_regular_bytes": 1360767,
+    "index_and_restorer_net_added_bytes": 51986,
+    "net_reduction_bytes": 1308781,
+    "existing_relative_links_retained": 116,
+    "mode100644_and_Git_blob_bytes_verified_for_every_deletion": true,
+    "source_SHA256_evidence": "Search-record body hashes checked individually by source reviewer and their actual tree identities checked by root; eight phase bodies and eight retained CSVs independently read by root.",
+    "known_recent_retained_link_targets_checked": 540,
+    "no_deleted_path_is_a_retained_link_target": true,
+    "current_point_results_gradients_csv_figures_and_final_eight_fine_controls_retained": true,
+    "restorer_source": "4f0749a2ac39afe610ba175684c0dd3fea2b31b8",
+    "restorer_sha256": "e4982936c8cd10085c3ffbcbf3f636424d07d372431a81deb7e1185d5a4cf52d",
+    "diagnostic_registry_sha256": "38faf1881ad8559186de47e22ebde4c68de8d16dfb79ec1c33a5040b2ee7a252",
+    "phase_registry_sha256": "de8fa6612ed9b350607a9a38553075b5b69bc359c15b2983df7262da420911f1",
+    "physics_or_performance_jobs": 0
+  },
+  "rules": {
+    "attempt": 17,
+    "run": 47435091859,
+    "job": 145626899458,
+    "actual_pulls": [
+      {
+        "repository": "Rogerhu12/math-research-public",
+        "completed_utc": "2026-12-05T09:34:40.704738+00:00",
+        "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+        "root_matches_last_read": true,
+        "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8"
+      },
+      {
+        "repository": "Rogerhu12/math-research",
+        "completed_utc": "2026-12-05T09:34:46.642812+00:00",
+        "root_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+        "root_matches_last_read": true
+      }
+    ],
+    "original_receipts": [
+      {
+        "path": "results/source_receipts/rules_run150_attempt17_original_4f20805d.json",
+        "source_commit": "40c189fd8b1bde06494a89d6ba6bb55e476e64d4",
+        "bytes": 1548,
+        "sha256": "2d35ab5328d904412f92b5d687ed5997c1e89bb610ead02cae140620b28c627c"
+      },
+      {
+        "path": "results/source_receipts/rules_run150_attempt17_artifact_4f20805d.json",
+        "source_commit": "40c189fd8b1bde06494a89d6ba6bb55e476e64d4",
+        "bytes": 1398,
+        "sha256": "468faaf4dd3596f7a21174d029a97ea0013bd7a687caa84b0892f0469971ea53"
+      }
+    ]
+  },
+  "validation": {
+    "formal_receivers": "Seven exact JavaScript replays from78 original small texts. D15016 original texts independently checked against actual manifest, numeric states and scalar cursor payload identities.",
+    "source_review": "Four independent-readback reuse entries, two free-phase repairs, H040 original-weight/history recovery and D150 actual-source continuation independently reviewed.",
+    "no_new_gate_or_equilibrium_for_source_replay": true,
+    "local_Python_execution_claimed": false,
+    "last_local_retry_utc": "2026-12-05 08:57:38 UTC",
+    "last_local_retry_result": "Selected environment unavailable"
+  },
+  "root_publication_check": {
+    "verified_base_commit": "33ce1b0fe3543c31a25e97e8ce04e9f872016a46",
+    "base_root_tree": "1933e2ba7baac5d64815d7c0fe9351e1b1b480be",
+    "base_project_tree": "3693927dfd1b330dbaa70808a62678fa9a790c81",
+    "write_target_count": 391,
+    "regular_archive_deletions": 343,
+    "all_regular_archive_modes_blobs_and_sizes_verified": true,
+    "owned_document_targets_unchanged_from_batch191": true,
+    "target_identity_sha256": "cfec9557553e159ec3d6fdcbdd98ee4fb8d3011a0ee73af2dd595ccda3f9dc54",
+    "public_root_README_unchanged": true,
+    "public_topic_README_unchanged": true,
+    "baseline_batch191_bytes": 198998656,
+    "upstream_project_delta": 861960,
+    "before_project_bytes": 199860616,
+    "after_project_bytes": 198989735
+  }
+}
