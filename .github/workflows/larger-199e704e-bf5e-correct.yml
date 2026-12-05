@@ -1,0 +1,160 @@
+name: Larger amplitude bf5e physical endpoint corrector
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-199e704e-bf5e-correct.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+env:
+  DIR: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+  DRIVER: topics/visible-flex-larger-amplitude/computations/199e704e_construction_bf5e_correct.py
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  transfer:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - {fraction: '1', packet: '15946848011'}
+        - {fraction: '0.25', packet: '15947380042'}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy scipy
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553360426'
+        artifact-ids: '15947046165'
+        path: ${{ runner.temp }}/bf/direction
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553996296'
+        artifact-ids: ${{ matrix.packet }}
+        path: ${{ runner.temp }}/bf/cap
+        merge-multiple: true
+    - env:
+        FRACTION: ${{ matrix.fraction }}
+      run: python -u "$DRIVER" transfer "$DIR" "$RUNNER_TEMP/bf" "$FRACTION"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: bf5e-native-cap-gram-${{ matrix.fraction }}-${{ github.run_id }}
+        path: ${{ runner.temp }}/bf/out
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 190
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy scipy
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553360426'
+        artifact-ids: '15947046165'
+        path: ${{ runner.temp }}/bf/direction
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553360426'
+        artifact-ids: '15947046904'
+        path: ${{ runner.temp }}/bf/shoulder
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553996296'
+        artifact-ids: '15946848011'
+        path: ${{ runner.temp }}/bf/cap
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47041922198'
+        artifact-ids: '15689302298'
+        path: ${{ runner.temp }}/bf/matrix
+        merge-multiple: true
+    - run: python -u "$DRIVER" plan "$DIR" "$RUNNER_TEMP/bf"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: bf5e-endpoint-model-${{ github.run_id }}
+        path: ${{ runner.temp }}/bf/out
+  actual:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [cap, shoulder]
+        fraction: ['1', '0.5']
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy scipy
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553360426'
+        artifact-ids: '15947046904'
+        path: ${{ runner.temp }}/bf/shoulder
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553996296'
+        artifact-ids: '15946848011'
+        path: ${{ runner.temp }}/bf/cap
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        name: bf5e-endpoint-model-${{ github.run_id }}
+        path: ${{ runner.temp }}/bf/correction
+    - run: npm install --prefix "$RUNNER_TEMP/bfd" deno@2.9.6
+      if: matrix.side == 'cap'
+    - env:
+        SIDE: ${{ matrix.side }}
+        FRACTION: ${{ matrix.fraction }}
+        DENO_BIN: ${{ runner.temp }}/bfd/node_modules/deno/deno
+      run: python -u "$DRIVER" "$SIDE" "$DIR" "$RUNNER_TEMP/bf" "$FRACTION"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: bf5e-correct-${{ matrix.side }}-${{ matrix.fraction }}-${{ github.run_id }}
+        path: ${{ runner.temp }}/bf/out
