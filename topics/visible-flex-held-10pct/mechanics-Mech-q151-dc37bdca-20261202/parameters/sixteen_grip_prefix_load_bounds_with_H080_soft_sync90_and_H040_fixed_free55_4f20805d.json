@@ -1,0 +1,41 @@
+{
+  "schema": "q151-measured-prefix-load-lower-bounds-v2",
+  "previous_receipt": "results/source_receipts/sixteen_grip_prefix_load_bounds_after_four_measured_extensions_4f20805d.json",
+  "previous_receipt_publication": "3b2d15f31a942eda6b1e02c26fa7180c5c7a4a3b",
+  "previous_control_pairs": 120,
+  "scope": "Maxima of absolute readings on each accepted, from-A chronological path, separately for both per-finger opening forces and both pole and combined torques. Values bound what the completed path must reach. The 16 paths have different extents, and a pending control or a peak of an independently seeded stationary field does not enter.",
+  "inputs": {
+    "results/source_receipts/sixteen_grip_prefix_load_bounds_after_four_measured_extensions_4f20805d.json": {
+      "bytes": 33684,
+      "sha256": "592e411e4a9fbab52783f94c79e7f3f04315bac71a2decdbdda9b84f47469852"
+    },
+    "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json": {
+      "bytes": 59311,
+      "sha256": "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3"
+    },
+    "results/contact_H040_fixed_free_207_accepted_first_return_prefix_4f20805d.json": {
+      "bytes": 38163,
+      "sha256": "1ba7dd0ff03f39e5694d008c25d47595c400dffa03cf5088b53cec77068e76d0"
+    }
+  },
+  "updates": [
+    {
+      "thickness_mm": 0.8,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "source": "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+      "source_publication": "5169df97363f9875a4853b62ca0e5cf986c7cc61",
+      "previous_final_endpoint": "path_objects/62abdccdfeccd74cf1707b1205ab6393eecd991dce65ace049ac59edec88833b.npz"
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "fixed",
+      "lower_pole": "free_yaw",
+      "source": "results/contact_H040_fixed_free_207_accepted_first_return_prefix_4f20805d.json",
+      "source_publication": "5169df97363f9875a4853b62ca0e5cf986c7cc61",
+      "previous_final_endpoint": "path_objects/72d54236ab4202cb965f8754d98a49e0420c3a1651069a4a762d4f60a83d9729.npz"
+    }
+  ],
+  "source_commit": "5169df97363f9875a4853b62ca0e5cf986c7cc61",
+  "expected_control_pairs": 131
+}
