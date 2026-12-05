@@ -563,3 +563,8 @@ I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordina
 ### R74 已消除的普通第二壳障碍
 
 无需wild primitive即可得真正完整第二壳：普通S的谱半径估计允许逆Q_e，保整all-annulus原像。所付Gauss常数为p^{3v_p(e)}；不随H增长但随p变化，不能在所有p求和时删掉。符号D′仍只在指定quadratic/Frobenius族保证无额外tame零。全位共同矩阵与uniform local bound、以及同一矩阵的独立超线性下界/兼容小height原像仍是任务。
+
+
+### R75 的同一全位上界与准确剩余量
+
+原Hodge source及全部矩阵已在一个O_{E,S0}格；ordinary/inert和非unit Gaussian方向均处理。目标失败确给logNorm a_H=O_S(H)，不是把惰p反演或另换DP lattice后的ordinary-part上界。还没有证明该理想超线性增长。列的arch高度O(HlogH)、global原像可否相容，以及由有限jet估计进入任何正式代数化/零估定理的全部前件，仍须独立付清。

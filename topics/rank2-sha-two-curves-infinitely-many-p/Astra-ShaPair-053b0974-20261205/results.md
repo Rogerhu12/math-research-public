@@ -371,3 +371,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R74：同一个三阶差分同时越过普通与超奇异首壳
 
 [完整证明](results/R74-one-cubic-difference-through-both-ordinary-and-supersingular-shells.md)。以 $D'=B_1+7B_2+\sqrt{-7}(B_3+7B_4)$ 固定同一global函数；在 $(-7/p)=-1$ 与四向joint tame全群下，双usual无限给真实Hodge截面到第二壳：ordinary半径 $p^{-1/[p(p-1)]}$，inert半径 $p^{-1/[p(p+1)]}$。普通证明从完整原annulus的有界 $S^3V$ 出发，以真实复合的t解析族及Stirling前差付谱半径；$Q_e(S)^{-1}$保留wild深，不要求modp²生成。两splitting型各有旧筛短推论的加权无限族。补准确ordinary Gauss界及Q系数同阶变体；全位共同分母尚未由此完成。
+
+
+## R75：所有素数共用一份真实 native Hodge-image 理想
+
+[完整证明](results/R75-one-all-place-native-hodge-image-ideal.md)。固定 disc6 代数参数/Hodge框与原section，使用同一 $L_H$；Cayley方向 $\alpha_a=1+iN_0a$、$0\le a\le H+4$ 的真实 $\Delta_{\gamma_a}^3$ 经 $N\alpha_a^{CH}$ 整化成global列。坏split列足够深而已在真正good-column像内；小p全tame与a=p真wild生成、大p逐graded消元均付。cofinite双usual无限时ordinary整除，inert首壳消零与统一缩圈估计给 $v_p(a_H)\le H/[p(p+1)]+C\log_p(2H)+C$，故 **同一全位理想** $\log N a_H=O_S(H)$。保所有p与真正Hodge multiplier，不再靠惰DP换格；尚缺这理想的独立超线性下界或相容小height原像，未完成目标。

@@ -35,7 +35,7 @@
 
 - R60全q障碍已付：任实际local varpi读数非零⇒母Sha[p∞]=0，无q大小/p∥前件。真远端W∈原E[p]；固定packet的r密度仅在d=0下为1−1/p。惯p同父qq′<cp³的W₂点分离、真Gaussian q权/p jet短坐标均已付，两种固定原q₀差分还证薄池两真Weil字非常数；moving-q首矩检测仍缺。
 
-- R61两真V的精确Gevrey type、heat首圈及DA独立已付；同一2×2外幂ordinary两annuli斜率与arch主项均确定。一次原Mellin平滑可无条件全整并保DA独立；所需信息仍是未平滑首pole/原unit x⁻¹矩，未得NV。
+- R61两真V的Gevrey type、heat首圈及DA独立已付；一次Mellin平滑可全整，原未平滑首pole仍缺NV。
 
 - R62真双星global Z₁₂=ΣabY(a,b)∈E_d^(−311)(L₁L₂)/p已付；非零⇒母Sha[p∞]=0。任意双eligible q的全部mixed方向len双Sha=2d−2；bad母使全Z为0，非零Z给全d=1与混角L/L′非零。仍缺Z的NV。
 
@@ -59,17 +59,19 @@
 
 - R74同一个三阶差分在选定ordinary/inert两族均过完整首壳；普通谱半径证明保真实wild深常数，亦有Q系数变体。仍须全位共同native整格净预算。
 
+- R75全素共用同一native Hodge-image ideal；若cofinite双bad则logNorm a_H=O_S(H)，无惰DP换格。真实超线性下界或相容的小height原像仍缺。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-并行用R65紧曲原截面：R72已接真实signed/GH首壳与三次norm-one差分，旧筛供加权无限惰p；仍须同一全局对象的ordinary、其余惰处与算术size净预算。整数b>1扩复圈不是真fix-CM分支。
+R75已把真实三次差分放入同一全位native代数Hodge格，反设给指数分母上界；现求这同一理想的独立超线性下界或跨H相容的小height原像。多方向清分母的arch成本必须逐字保留。
 
 ## 实际同步与规则
 
-15:27终端恢复，另建shallow部分克隆并真实pull公库成功，双公README未变；私库最近真实pull为14:54。旧full盘rebase未发布，证明已从备份恢复。评论secondary403继续退避，接口不记pull。
+15:27重建公部分克隆，R72–74已native真实pull/rebase推送，规则未变；私最近真实pull14:54。15:46终端再离线，当前按新main校规则作CAS补交，不记pull；15:42评论限流已解除。
 
-- public_read_commit: a1a55f48bf456e1d0e268ebc8d0c766bf55dd51c
+- public_read_commit: 6ca91e037430492d4c96a97355e4e55eae677f70
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

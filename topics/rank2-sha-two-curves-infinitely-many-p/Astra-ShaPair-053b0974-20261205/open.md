@@ -182,3 +182,8 @@ signed 中心值到原 GH 首壳的连接已付，三次真 norm-one difference 
 ### R74 后继续
 
 同一算子现可同时处理ordinary与inert的所选族，普通第H格成本≤cH/[p(p−1)]+3v_p(e)，wild项真实保留。继续把全部可用真实方向放入一份global native Hodge-image理想，并给所有p统一估计；须付清非unit Gaussian方向的清分母与整体arch高度。Q系数变体可消去多余共轭ratio问题，不能据此称低height。
+
+
+### R75 后继续
+
+反设下完整global native Hodge-image理想已得O(H)对数范数。下一步针对同一理想证明独立超线性下界，或从同一实际整presentation构造跨H相容且高度足够小的全局原像。有限H逐次有解不等于相容全局解；当前每列Nα^{CH}带HlogH尺度，必须计入。正在核polylog候选池与真实Koszul核舍入，而不把单scalar gcd代整格。
