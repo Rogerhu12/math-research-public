@@ -1,0 +1,12 @@
+{
+  "contract": "72c085fc109a8228629193b4aaa78559f2fcdb5343e4c7ddf4c7c79ccf0d14cd",
+  "role": "saddle",
+  "h_mm": 0.00365,
+  "starting_C_mm": 6.76198212952455,
+  "starting_x": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+  "trial_endpoint_C_mm": 5.415368798632215,
+  "measured_neighbor_steps": [],
+  "same_branch_opposite_sign_bracket_mm": null,
+  "qualified_root": null,
+  "status": "tracing_from_common_middle"
+}

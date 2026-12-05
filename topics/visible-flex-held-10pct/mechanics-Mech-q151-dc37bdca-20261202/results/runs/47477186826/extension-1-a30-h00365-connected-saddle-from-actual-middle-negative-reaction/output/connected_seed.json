@@ -1,0 +1,66 @@
+{
+  "source": "47464102611/1/fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/15913523988/eb465c55ed31a3980aa1f166153eea06bf7f7dee5731fb188a916d64ff7a45b2",
+  "same_middle_field_for_both_branches": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+  "prior_h_C": {
+    "G3": {
+      "x_sha256": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+      "state": "points/middle/G3/states/aecfa15a1d69d94711642bf112e1f0118c409a41044f97c5835c8ce134f845a4.npz",
+      "state_sha256": "aecfa15a1d69d94711642bf112e1f0118c409a41044f97c5835c8ce134f845a4",
+      "C_mm": 6.76198212952455
+    },
+    "G5": {
+      "x_sha256": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+      "state": "points/middle/G5/states/e8c6791a6ab3b7a83bbf4fa9d6d5c5d5d26dbae4323c448aa72bcf0723744282.npz",
+      "state_sha256": "e8c6791a6ab3b7a83bbf4fa9d6d5c5d5d26dbae4323c448aa72bcf0723744282",
+      "C_mm": 6.76198212952455
+    }
+  },
+  "witness": {
+    "six_jet_relative": [
+      1.8876482620622007e-16,
+      1.1672740059008896e-16,
+      1.0292349720100144e-16,
+      1.429875371310717e-16,
+      1.7648690813845397e-16,
+      1.8347980942218928e-16
+    ],
+    "native_grid_raw_equal": false,
+    "different_native_arrays": [
+      "dqq",
+      "polqq",
+      "y0",
+      "yr",
+      "samples"
+    ],
+    "native_four_point_rule": {
+      "q_max_abs": 2.220446049250313e-16,
+      "w_max_abs": 7.632783294297951e-17,
+      "side_equal": true,
+      "angular_max_abs": 0.0
+    },
+    "reference_three_actions_relative": 7.23902915272274e-16,
+    "ring_error_mm": 0.0,
+    "control_rows_relative": 7.507883204027621e-15,
+    "gauge_rows_relative": 1.0556510314405686e-15,
+    "actual_control_error_mm": 8.881784197001252e-16,
+    "pose_inf": 4.4164671919588727e-13
+  },
+  "actual_G5_full_tangent": {
+    "replay": {
+      "k_N_per_mm": -2.8032021667216157e-08,
+      "force_N": -1.6226517055764413e-07,
+      "relaxed_radial_force_N": -1.6218506805391942e-07,
+      "dr_dh_N_per_mm": 0.00034604765364835684,
+      "projected_inf": 7.828709934676196e-10,
+      "energy_J": 1.1035739524620389e-08
+    },
+    "H_sha256": "07a3097edd2f6f13630ad66ccf5fb8e59e22bbc7196262a75b5c431d4f921e9b",
+    "radial_tangent_sha256": "acc03d3741ff1fbf9ef75c023ed6b586da4010b9dc6090a40d59721bd5a44957",
+    "wall_tangent_sha256": "a393e35b72a4bce704396b2ed32407450e64e57d4bccf8f2ac9aa8b6e0fe5a29",
+    "original_full_tangent_reassembled": false
+  },
+  "old_fixed_frame_exact": false,
+  "old_radial_lift_exact": false,
+  "distant_flank_role": "adaptive",
+  "distant_flank_used_as_field_parent": false
+}
