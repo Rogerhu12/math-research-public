@@ -5093,6 +5093,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-28-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "03d4507ff3129eefe4b414605aabe1e4c9646e03c97dfcdf36c023888b77b8c1",
+      "git_blob": "5b48f71eb26f33be4daf70d294836851bd64519f",
+      "source_commit": "07d894966b4aa4a2ce2119f7f324d88c0d02e6ce",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-3-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "c3f93d30e07e82070d567a71128be9d7abbe9baad3755cda36cc3585f8ab5cc6",
@@ -6411,6 +6419,14 @@
       "git_blob": "5643b23f9b329486102816c35860950227ced1eb",
       "source_commit": "f4b7778deefd017f1cc161a305ff1125280d8a99",
       "producer_script": "receive_M11_material_continuation_start_and_source_cursors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/run.json",
+      "bytes": 151657,
+      "sha256": "fb430ef4f4fc4c25d3a668fdd74adb565811b99134740a33279d60e4d523ecb4",
+      "git_blob": "3889e1203847a81e4f5a783e187906da9b4a104f",
+      "source_commit": "07d894966b4aa4a2ce2119f7f324d88c0d02e6ce",
+      "producer_script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py"
     },
     {
       "path": "results/runs/47529887235/extension-1-a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain/run.json",

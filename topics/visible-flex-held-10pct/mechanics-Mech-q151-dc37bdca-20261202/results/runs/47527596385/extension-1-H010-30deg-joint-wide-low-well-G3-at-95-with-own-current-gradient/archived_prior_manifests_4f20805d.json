@@ -1,0 +1,8 @@
+{
+  "source_commit": "07d894966b4aa4a2ce2119f7f324d88c0d02e6ce",
+  "retained_current_manifest": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 153086,
+  "tracked_directory_before_bytes": 199998077,
+  "registry_sha256": "369045bb87bd631f81b981c43d1549086dd0a226a2ad4e5886fb0da91445e811"
+}
