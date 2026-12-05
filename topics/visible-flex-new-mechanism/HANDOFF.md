@@ -4,8 +4,8 @@
 
 ## 同步与授权
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 07:22:55 UTC / c2af26ac59a4650d57bf4e43cf3d52fe8e139992**。
-私库最近实际终端 pull 为 **2026-12-05 07:22:55 UTC / 5f556b08c9bb6676cab15a465cf8564b973115f6**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 07:48:49 UTC / cf86dfcae7871d62ea4006932ca1fb5a474ffa57**。
+私库最近实际终端 pull 为 **2026-12-05 07:48:48 UTC / 465084030b4e819d0dc54e5a6f7c2144d80cc78c**；QUEUE本会话/2026-12-02进行中。
 [Native97](notes/2026-12-05-native97-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)c73c3f99/d5aa122e，attempt47/J145591998267，push6f28d716；四规则实head已读同、0科学重复。下次实际pull绝限08:22:55 UTC，提前排队。保上两句自动接口。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立刻真pull--rebase重推，禁force。
 07:40无电脑/attach，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其他<100KB。三Astra ultra守global/exact/cap，断则followup，不重启。
