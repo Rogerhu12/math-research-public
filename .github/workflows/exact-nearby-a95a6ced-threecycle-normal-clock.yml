@@ -1,4 +1,4 @@
-name: Guarded physical first angular residual and narrower orbit signs
+name: Guarded first angular field and three logarithmic-clock derivatives
 on:
   push:
     branches: [main]
@@ -13,12 +13,10 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 2
       matrix:
         include:
           - {label: first-center, p: '-.0697', radius: '0', first: true}
-          - {label: left-end, p: '-.073', radius: '0', first: false}
-          - {label: right-end, p: '-.066', radius: '0', first: false}
           - {label: first-bin, p: '-.0697', radius: '.000500000001', first: true}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -29,7 +27,7 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-field.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-feet.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-clock-derivative-feet.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-physical-first-residual.mjs
       - name: Continuous field and observations
         working-directory: topics/visible-flex-exact-nearby/notes
@@ -41,18 +39,14 @@ jobs:
           FIRST_ROWS: ${{ runner.temp }}/first-rows.json
         run: |
           node --version
-          sha256sum 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,threecycle-clock-field,threecycle-clock-feet,guarded-physical-first-residual}.mjs
-          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-threecycle-clock-field.mjs 2048 4096
-          if [ "$FIRST" = true ]; then
-            node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-physical-first-residual.mjs 2048 4096
-            sha256sum "$FIRST_ROWS"
-          else
-            node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-threecycle-clock-feet.mjs 2048 4096
-          fi
+          sha256sum 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,threecycle-clock-field,guarded-clock-derivative-feet,guarded-physical-first-residual}.mjs
+          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-physical-first-residual.mjs 2048 4096
+          sha256sum "$FIRST_ROWS"
+          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-clock-derivative-feet.mjs 2048 4096
       - uses: actions/upload-artifact@v4
-        if: matrix.first
+        if: always()
         with:
           name: guarded-first-${{ matrix.label }}
           path: ${{ runner.temp }}/first-rows.json
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 14
