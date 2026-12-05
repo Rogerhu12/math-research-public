@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "r": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue",
+      "key": "H020",
+      "index": 41,
+      "degree": 155,
+      "entry": "amplitude_actual_iteration_cached_history_4f20805d.py",
+      "prior": "parameters/amplitude_H020_actual_history_from_40deg_iteration29_4f20805d.json",
+      "art": "15915871932",
+      "zip": "578f5c0e6072cd78f4732d167834ad9941bba4036fa2dc11fa15cf5c5322e803",
+      "zipbytes": 488832693,
+      "manifest": [
+        169393,
+        "061347f39edcb9d6b1693b6c8fe4e8d0b5910f54"
+      ],
+      "job": 145459895704,
+      "producer": "47453163981/1/H020-actual-150deg-iteration49-material-history-continue/15915871932/578f5c0e6072cd78f4732d167834ad9941bba4036fa2dc11fa15cf5c5322e803",
+      "documents": {
+        "phase_history.csv": [
+          13445,
+          "a07eced98a43ad810881b06559542ad471cbf0261def466e58977ba3fdd3dda2"
+        ],
+        "incomplete.json": [
+          100,
+          "b9676fb1bafcead7aaf39630a1b6a3c0f57123ed396d4e752b4dce6cd5b14957"
+        ],
+        "history_identity.json": [
+          2106,
+          "8b91449797e4189fac0d7068d989c7e1e9a9aa0736200c078c72abf26cdc035b"
+        ],
+        "cache_driver.json": [
+          7465,
+          "29f236109c02a4da1b231f301100bc80e2bebf897fe815c425483ca87eaef4f5"
+        ],
+        "points/cycle_040/point_result.json": [
+          8573,
+          "863d29d108eb2e344a478529fbaa921bf3f8c73d6c49a0ee14461d706d4f8877"
+        ],
+        "points/cycle_041/progress.json": [
+          4457,
+          "4d6bf75f6e15b15ad02b8695186b25d39f1bfd07dd2eff719e957be0975fb4e2"
+        ],
+        "points/cycle_041/corrector_resume_cache.json": [
+          3319,
+          "429ca4f44640e53664718d9c9859ac38c0f5259ff485ca879137f609bb8436eb"
+        ]
+      },
+      "previous": "points/cycle_040/point_result.json",
+      "progress": "points/cycle_041/progress.json",
+      "cache": "points/cycle_041/corrector_resume_cache.json"
+    },
+    {
+      "r": "results/runs/47453163981/extension-1-H080-own-45-degree-zero-face-actual-outgoing-and-return-history",
+      "key": "H080",
+      "index": 39,
+      "degree": 165,
+      "entry": "amplitude_H080_actual_zero_face_history_4f20805d.py",
+      "prior": "parameters/amplitude_H080_actual_zero_face_history_step5_4f20805d.json",
+      "art": "15916395642",
+      "zip": "e91f6b9ba400577c18957a59b40af8b672a2c3dcea47bace32c3401aea3e82e2",
+      "zipbytes": 487304938,
+      "manifest": [
+        146811,
+        "d1e38670c7e707bd71cf8aece857329ae368f50f"
+      ],
+      "job": 145459895781,
+      "producer": "47453163981/1/H080-own-45-degree-zero-face-actual-outgoing-and-return-history/15916395642/e91f6b9ba400577c18957a59b40af8b672a2c3dcea47bace32c3401aea3e82e2",
+      "documents": {
+        "phase_history.csv": [
+          12772,
+          "d12208a93c6f34f41471ba987b9dbd6afde491799a9633875582f61683fe8bb6"
+        ],
+        "incomplete.json": [
+          100,
+          "b9676fb1bafcead7aaf39630a1b6a3c0f57123ed396d4e752b4dce6cd5b14957"
+        ],
+        "history_identity.json": [
+          2106,
+          "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807"
+        ],
+        "cache_driver.json": [
+          9303,
+          "ee564c5f91559f8110393c0aa761da96d75636eeec6159784994a29d371b951b"
+        ],
+        "points/cycle_038/point_result.json": [
+          8549,
+          "b6791709ef82e50114eb9511b3a62ee42208930538ab67104ef7b825d17c7c90"
+        ],
+        "points/cycle_039/progress.json": [
+          4266,
+          "e3d9ce08b059bb32fd8d1877fcd5b46b2fdb51d57a98c0ff5f1cec9819394806"
+        ],
+        "points/cycle_039/corrector_resume_cache.json": [
+          3319,
+          "2bb91187bb8428d358608fbe90d701408454c23db88e1d55c1801ac7eb1fdf74"
+        ]
+      },
+      "previous": "points/cycle_038/point_result.json",
+      "progress": "points/cycle_039/progress.json",
+      "cache": "points/cycle_039/corrector_resume_cache.json"
+    }
+  ],
+  "output": "results/source_receipts/H020_H080_actual_return_progress_157_4f20805d.json"
+}
