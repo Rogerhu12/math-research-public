@@ -14,6 +14,7 @@ import numpy as np
 
 import r939_reduce_the_actual_sphere_maximum_tensor_error_by_all_column_coordinate_responses_and_uniform_bands as parent
 import r939_freeze_the_actual_induced_tensor_and_the_already_solved_chart_of_one_saved_physical_frame as actual
+import r939_restore_the_unchanged_true_frame_metric_and_all_its_paid_queries_on_a_newer_physical_world as retained_actual
 import r939_refine_the_existing_whole_time_chart_certificate_by_exact_radial_and_time_bernstein_restriction as orientation
 
 previous, response, green = parent.previous, parent.response, parent.green
@@ -33,13 +34,21 @@ class TrueFrameContinuation(parent.UniformContinuation):
         for f in self.saved_current_fields:
             if not np.array_equal(f["physical_coefficients"],self.start_coeff):
                 raise ArithmeticError("The selected field has different physical coefficients")
-        self.reference = actual.TrueFrameReference(self)
+        self.reference = (retained_actual.RetainedTrueFrameReference(self)
+                          if cfg.get("retained_true_reference_directory")
+                          else actual.TrueFrameReference(self))
         self.spectral_temperature = 0.
         for file in self.selected.glob("geometry-base-*.npz"):
             shutil.copy2(file,self.out/file.name)
         self.save_summary()
-        check = self.reference.check_gradient()
-        previous.emit("TRUE_FRAME_REFERENCE_GRADIENT",check)
+        if not cfg.get("retained_true_reference_directory"):
+            check = self.reference.check_gradient()
+            previous.emit("TRUE_FRAME_REFERENCE_GRADIENT",check)
+        else:
+            previous.emit("RETAINED_TRUE_FRAME_CHECKS",dict(
+                original_derivative_checks=self.reference.gradient_checks,
+                reference_definition_sha256=self.reference.definition_sha256,
+                no_old_reference_check_repeated=True))
 
     def save_summary(self):
         previous.Experiment.save_summary(self)
@@ -64,7 +73,7 @@ class TrueFrameContinuation(parent.UniformContinuation):
         file.write_text(json.dumps(previous.plain(data),indent=2,allow_nan=False)+"\n")
 
     def complete_responses(self,state,iteration):
-        if iteration:
+        if iteration or not self.cfg.get("selected_response_pattern"):
             return super().complete_responses(state,iteration)
         if not np.array_equal(state["physical_coeff"],self.start_coeff):
             raise ArithmeticError("Old coordinate columns cannot be used on a changed world")
@@ -142,26 +151,37 @@ class TrueFrameContinuation(parent.UniformContinuation):
         if len(expected) != 1:
             raise ArithmeticError("The selected old world receipt is ambiguous")
         anchor_error = state["read"]["frames"][self.reference.anchor_index]["maximum_sampled_metric_error"]
-        self.reference.baseline_maximum_error = state["read"]["maximum_sampled_metric_error"]
+        retaining = bool(self.cfg.get("retained_true_reference_directory"))
+        if not retaining:
+            self.reference.baseline_maximum_error = state["read"]["maximum_sampled_metric_error"]
         self.reference_comparison = dict(
             old_reference_error=expected[0]["maximum_sampled_metric_error"],
-            new_actual_reference_error=state["read"]["maximum_sampled_metric_error"],
-            comparison_changes_the_reference_not_the_physical_world=True,
-            anchor_self_metric_error=anchor_error,
+            current_reference_error=state["read"]["maximum_sampled_metric_error"],
+            comparison_changes_the_reference_not_the_physical_world=not retaining,
+            current_midpoint_error_against_the_fixed_reference=anchor_error,
             new_reference_equations_solved=0)
         previous.emit("TRUE_FRAME_REFERENCE_BASELINE",self.reference_comparison)
-        if anchor_error>self.cfg["anchor_self_metric_tolerance"]:
-            self.save_summary()
-            raise ArithmeticError("The independent actual anchor evaluation is inconsistent")
-        charts = []
-        for frame in state["fields"]:
-            chart = green.Chart(self.R.reg,frame["chart"]);chart.constant=frame["shift"]
-            charts.append(chart)
-        self.initial_chart_certificate = orientation.certify(
-            charts,self.R.reg,self.cfg["orientation_sectors"])
-        previous.emit("REFINED_INITIAL_MATERIAL_CHART",self.initial_chart_certificate)
+        if retaining:
+            if abs(expected[0]["maximum_sampled_metric_error"]
+                   -state["read"]["maximum_sampled_metric_error"])>3e-9:
+                self.save_summary()
+                raise ArithmeticError("The restored true-frame target does not match its prior read")
+            self.initial_chart_certificate = dict(self.old_summary["final_chart_certificate"],
+                restored_unchanged_selected_world_certificate=True)
+            previous.emit("RETAINED_INITIAL_MATERIAL_CHART",self.initial_chart_certificate)
+        else:
+            if anchor_error>self.cfg["anchor_self_metric_tolerance"]:
+                self.save_summary()
+                raise ArithmeticError("The independent actual anchor evaluation is inconsistent")
+            charts = []
+            for frame in state["fields"]:
+                chart = green.Chart(self.R.reg,frame["chart"]);chart.constant=frame["shift"]
+                charts.append(chart)
+            self.initial_chart_certificate = orientation.certify(
+                charts,self.R.reg,self.cfg["orientation_sectors"])
+            previous.emit("REFINED_INITIAL_MATERIAL_CHART",self.initial_chart_certificate)
         if not self.initial_chart_certificate["regular_everywhere"]:
-            raise ArithmeticError("The refined initial chart proof unexpectedly failed")
+            raise ArithmeticError("The initial chart proof is not positive")
         state["all_time_certificate"] = self.initial_chart_certificate
         layout = self.geometry_layout(self.times, self.cfg["geometry"], "working")
         geo = self.initial_geometry()
