@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [非圆有限直柱带的两硬口全相移与两序法球](results/R938-a-separating-nonround-cylindrical-band-controls-all-registered-cap-distances-and-both-orders-of-hard-normal-balls.md) 最后入柱至首次出柱的精确产品长度对全闭球路径有效。全部轴高的双号法球可用段投影精确消元，在固轴下给中心、半径及轴长的凸充分窗；两外接环继续由实际整图核验。
+
 - [两次空间旋转严格闭合七谐非平面纬线](results/R939-two-finite-rotations-give-nonplanar-closed-material-latitudes-and-reduce-one-complete-sphere-metric-to-six-spatial-velocities.md)。实体的六个体速度给出完整首型，单纬两张 Loewner 行列式的最高次数为 28，真两极弦的一阶变化也是同一体速度的积分。
 
 - [固定两硬领的全空间直径映射](results/R938-a-convex-barrier-fixes-both-hard-collars-and-controls-the-diameter-of-an-entire-spatial-immersion.md) 给出对称多面体直径、真实二形、正定 Jacobian 与全两点法管转移的显式界。
