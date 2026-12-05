@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [全连续初态直径小于2.98，真实强弱镜弧长严格不同](results/R939-the-enlarged-wide-rolling-sphere-has-an-initial-diameter-below-2-point-98-and-its-two-initial-material-mirror-arcs-have-different-lengths.md) 第三个扩大极帽族有向证明 $D_0\le2.97908560508$。二十六时刻的五十二条完整自由镜线满足一个方向的曲率界。初态两条硬端之间的实际镜弧长相差 $>.04$，排除该双镜固定族按原双口标志实现同一精确度量。
+
 - [Eight later wide surfaces after joint physical and material changes](results/R939-changing-the-positive-horizontal-sections-and-both-material-labels-repairs-the-sampled-ball-contacts-of-eight-later-wide-surfaces.md) All eight independent two-sided ball clouds pass. The worst refined center curvature is −2.21909. The terminal area ratio decreased to 1.020086 and its largest relative eigenvalue to 2.370648.
 
 - [Thirty wide rolling surfaces with enlarged physical receivers](results/R939-three-complete-wide-rolling-families-with-the-enlarged-receiver-clear-both-sampled-ball-signs-at-all-ten-times-and-retain-a-large-material-strain.md) All sampled two-sided ball tests passed. The .300 family has initial diameter sample 2.962640 and minimum sampled center curvature −1.667401. Its terminal material eigenvalues span [.347071,3.890579].
