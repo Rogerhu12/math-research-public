@@ -1,0 +1,19 @@
+{
+  "run": "47442103031",
+  "source_sha": "66c4e7251355f8fc4ef2cd98118ab16a21e23a50",
+  "case": "contact-H060-softfree270-captured-pad-weights-actual635-Newton",
+  "job": 145422249480,
+  "artifact_id": 15903222336,
+  "zip_bytes": 5316433,
+  "zip_sha256": "b727c20197b54bff53e5848871b680c8527d81071f735ab8e5e7111b2703d1b4",
+  "manifest": "results/runs/47442103031/extension-1-contact-H060-softfree270-captured-pad-weights-actual635-Newton/run.json",
+  "manifest_sha256": "64a5364e2795416e985bd2208ace373159c434d224bc41a937d68152f5fcdd94",
+  "producer": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+  "members": {
+    "fingertip_summary.json": "eecd9450f9f079fc2f925c22f9526cb95ae48e0dcbb17f7151e3305b9f253612",
+    "field/terminal.json": "3f2e26df8de7461b96edf76ad86bf2896bcc8c80ff62ba0ca988853264304e9f",
+    "field/progress.json": "35d1449cd10a8f2698faea1f3b79f7b65b349ba6bc2230c6a3c1c53012c58099",
+    "field/spectrum.json": "7b4d5aba895af0f7b838298f62805ec99333db99c8fd190acca92605262598f3",
+    "exact_reference_weights.json": "c6175a5454899c1f2a0a8b86dede40c3fe1d934a2f4b7f30eb99fa889bd414d9"
+  }
+}
