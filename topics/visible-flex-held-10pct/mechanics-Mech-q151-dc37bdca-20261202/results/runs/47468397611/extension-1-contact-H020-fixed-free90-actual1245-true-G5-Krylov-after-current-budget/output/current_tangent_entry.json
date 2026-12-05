@@ -1,0 +1,57 @@
+{
+  "registration_sha256": "0fccec19d038c4ffb6ab967c01a83619e2a1dbc45b84c688d8e5d7e54759b75c",
+  "original_registration_sha256": "007527ad00552e389ccccc34b1c350efcaef365d62cb83085a617648fcb83089",
+  "registered_x_sha256": "b05d6cad99927820ba2c988753c89f2c22e0061bf7bfada04521a989fb4422d2",
+  "x_sha256": "a54754879036272613e0513db9e522c3742238e27aa85a3e5ebb6b3dd3ba5c58",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "shell_gradient_sha256": "1a13622d2d674facded782195274c329ed546e7841db6798d6d86d5fe4b67eed",
+  "actual": {
+    "bending_J": 0.006142867932427061,
+    "membrane_J": 5.491667689377637e-05,
+    "min_area_ratio": 0.9998222966673459,
+    "quadrature_strain_extrema": {
+      "exterior_max": 0.0031645702958978013,
+      "exterior_min": -0.003024789780267707,
+      "interior_max": 0.0031005407203980716,
+      "interior_min": -0.0031106988600059235,
+      "middle_max": 0.00028840586309926983,
+      "middle_min": -0.0002941764139550104
+    },
+    "shell_J": 0.006197784609320836,
+    "source_rule": "g5t512",
+    "x_sha256": "a54754879036272613e0513db9e522c3742238e27aa85a3e5ebb6b3dd3ba5c58",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "total_potential_J": 0.006199173734034542,
+    "contact_J": 1.3891247137043589e-06,
+    "finger_J": 0.0,
+    "drive_torque_Nm": 0.0008908552417915886,
+    "upper_drive_torque_Nm": 0.0008908552417915886,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      0.3222176357238752,
+      0.32221763572366885
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "finger_area_mm2": [
+      0.3893278347247786,
+      0.38932783472477855
+    ],
+    "C_over_C0": -0.9932121814321245,
+    "projected_C_mm": -8.91634487466942,
+    "projected_S_mm": -1.1191063290893284,
+    "amplitude_ratio": 1.0010047505475266,
+    "projected_inf": 1.8335952897450762,
+    "projected_l2": 3.014086266135215,
+    "constraint_residual": 6.025340812327088e-15,
+    "operator_identity": "cc5cb848fd6fb3c740028038ef674d2f6c7f1b2b68d35bc6eb2e949b352e525f",
+    "upper_pose_min_correlation": 0.999499249013437,
+    "lower_yaw_correlation": 1.00004303613463,
+    "proper_pose": true
+  },
+  "projected_gradient_sha256": "361d55b674b841565219951bc69fbbb76f4fe25771898faaa4526a51f7a29b22",
+  "material_gradient_reused": true,
+  "reason": "The signed fine-rule gradient at the latest fixed-finger state enters the original current Koiter/contact Newton method."
+}

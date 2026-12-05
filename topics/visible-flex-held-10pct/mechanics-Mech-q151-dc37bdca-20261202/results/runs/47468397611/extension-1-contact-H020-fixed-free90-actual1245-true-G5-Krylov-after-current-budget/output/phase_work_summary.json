@@ -1,0 +1,112 @@
+{
+  "plan": "7f50dcb0104481c3ff26985b34130124ee2a0bb53d7965e8e0ce1e5a12141676",
+  "producer": "c2d3e4cb70b37a716fcf59677d23ef770977c17e2a06ea8cdbf02dc87be38592",
+  "parent": {
+    "run": "47238973475",
+    "case": "contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads",
+    "source_sha": "41dc56d341bd22ac10278a14e019f577acb7f7d0",
+    "job_id": 144726323995,
+    "receipt_path": "results/runs/47238973475/extension-1-contact-H020-fixed-out90-K24-M8-kp128-to-256-same-fine-pads/run.json",
+    "receipt_sha256": "ce7b1ab0cb0bb962f195233bd877fb1026f0e0ea77896daf1c2f3520ab8e39cf",
+    "artifact_id": 15791947343,
+    "zip_bytes": 113060,
+    "zip_sha256": "5216e833e53eec5a796cdf09ff8214b3bdc8fe2c698a6cbe4b85ed7bbd0fbbf1",
+    "h_mm": 0.2,
+    "theta_deg": 90,
+    "index": 18,
+    "direction": "increasing",
+    "producer_sha256": "cc8df81e56e27fcd30e4e2063be10d6ecc9e527e8ec18dbc10833bac44470f05",
+    "producer_plan": "parameters/contact_H020_fixed_out90_K24_M8_penalty_256_4f20805d.json",
+    "producer_plan_sha256": "8fae901564adecc44f504226d838ec6b98c10b349d7e53f26e606bea26f72437",
+    "summary_sha256": "017718aa024603eae58039ac87dac15cd4692038bba5833bdd2cc0823dfefdb7",
+    "detailed_sha256": "9050c7b4ea197e72e82f57288a82ed7076387eb84c3795f9edd91b74911186bd",
+    "declared_spectrum": {
+      "dimension": 1233,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0009674189936460988,
+      "projected_inf": 7.777723540769443e-07,
+      "tolerance": 0.0002
+    },
+    "effective_classification": "resolved_positive",
+    "spectrum_sha256": "ed5f12ddcf78da37421b5d036de19f2c42f14d9a7e094354af3f454035955bab",
+    "endpoint": "completed/217582b522fa056be326d22d68dd4f31659ed03e11225e9b994e58b693eb5412.npz",
+    "endpoint_sha256": "217582b522fa056be326d22d68dd4f31659ed03e11225e9b994e58b693eb5412",
+    "x_sha256": "0faf240e994997121b16e275fd16bba9f47bd269a60ced6e27953ff61657ce1d",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  },
+  "stage": "complete",
+  "frame_sha256": "5584fca71920cd214e5fde3a2997581e65f19bb581ca1c38be6dd1ab790edd77",
+  "initial_sha256": "8480d5b1edb7bc7859c2a323d620aa6a4dc1338ab2d0eb048a378bc60d8224bf",
+  "parent_source_inf": 7.777723553381425e-07,
+  "added_work_inf": 0.8154263845601755,
+  "full_source_inf": 0.8154263845601755,
+  "terminal_sha256": "ab5aac17c14700255247cec9934497a5d2b3feb2c141f79a225863ac8377493a",
+  "final": {
+    "membrane_J": 5.3614605913613844e-05,
+    "bending_J": 0.006132207245602431,
+    "shell_J": 0.006185821851516045,
+    "min_area_ratio": 0.9998126928313769,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.00030447333402910297,
+      "middle_max": 0.00022293854685433864,
+      "exterior_min": -0.002997269797358394,
+      "exterior_max": 0.0031196532307503017,
+      "interior_min": -0.00310049657385548,
+      "interior_max": 0.0030714811816280607
+    },
+    "source_rule": "g5t512",
+    "x_sha256": "01dea9a5c6433b8038d989acc400700e3956f70e150a84209093007aaeca5e89",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "total_potential_J": 0.006187301350420365,
+    "contact_J": 1.4794989043196048e-06,
+    "finger_J": 0.0,
+    "drive_torque_Nm": -2.6330687210168734e-09,
+    "upper_drive_torque_Nm": -2.6330687210168734e-09,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      0.33681374428297844,
+      0.33681374428273336
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "finger_area_mm2": [
+      0.42242861572128865,
+      0.42242861572128865
+    ],
+    "C_over_C0": -0.9962541684083297,
+    "projected_C_mm": -8.943653646642986,
+    "projected_S_mm": 2.857863677241273e-06,
+    "amplitude_ratio": 0.9962541684083805,
+    "projected_inf": 9.077832644826254e-06,
+    "projected_l2": 1.4878011008904936e-05,
+    "constraint_residual": 6.076595622998393e-15,
+    "operator_identity": "cc5cb848fd6fb3c740028038ef674d2f6c7f1b2b68d35bc6eb2e949b352e525f",
+    "upper_pose_min_correlation": 0.9994995743875359,
+    "lower_yaw_correlation": 1.0000433766722,
+    "proper_pose": true
+  },
+  "spectrum_head": {
+    "dimension": 1245,
+    "classification": "unresolved",
+    "active_side_lowest": 0.00011746199314165299,
+    "tolerance": 0.0002,
+    "projected_inf": 9.077832645143502e-06
+  },
+  "independent_source_residuals": {
+    "g3t512": {
+      "stationary": true,
+      "projected_inf": 9.077384507590747e-06
+    },
+    "g5t256": {
+      "stationary": true,
+      "projected_inf": 9.077833256834139e-06
+    }
+  },
+  "face_grid": [
+    48,
+    512
+  ],
+  "old_spectrum_reused": false
+}
