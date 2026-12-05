@@ -4,8 +4,8 @@
 
 ## 同步、授权、标准
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 10:59:48 UTC / ce216a18c096f5bbddcf3f71987d1f32e0c9dfae**。
-私库最近实际终端 pull 为 **2026-12-05 10:59:47 UTC / 74cbe5c4af112786f2ae5806595dc10091e12268**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 11:27:07 UTC / 542ce68b33bdef7fecad5d2f348484871240a5ed**。
+私库最近实际终端 pull 为 **2026-12-05 11:27:07 UTC / 8b420bcf92273e93515ef0b9a59f711a152eb6c5**；QUEUE本会话/2026-12-02进行中。
 [Native105](notes/2026-12-05-native105-the-two-actual-pulls-preserve-rules-and-the-ongoing-queue.md)91eac2ad/073caa1a，47503243916 attempt5/J145649603563；实际部分克隆/pull后推2c79490f，实际头四读同。下次实际pull绝限私11:59:47/公11:59:48，11:30先排。保以上两句接口。
 规则根b9484a59/题54ea7190/私f91824ac/QUEUE e39961f0，完整blob见Native105。每pull/NFF查双README，变只读差异；NFF循环真实pull--rebase，禁force；旧47338694090空jobs勿重。
 无电脑/attach，根§8小UTF8 API；科学仅Actions/数组仅工件。H<10KB/open<30KB/其余<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
