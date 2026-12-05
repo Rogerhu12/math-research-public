@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [全初态自由接带的有向曲率证书](results/R939-the-entire-initial-free-rolling-bridge-has-the-directed-one-sided-center-curvature-required-by-its-diameter.md) 最后5,408个子盒全部通过，重封后的整个初态自由接带局部曲率半径大于.2979999994484。
+
 - [Compact physical support accelerations expose a weak-meridian focal failure](results/R939-local-two-moment-center-accelerations-reduce-a-real-intermediate-pair-penetration-while-exposing-a-worse-focal-radius-at-the-weak-meridian.md) At time .81125 the .298-ball cloud penetration falls to .00013784 while the independent local curvature radius worsens to .22481.
 
 - [Six real section updates at three intermediate spindle times](results/R939-positive-added-sections-repair-two-sampled-rolling-ball-tests-while-all-three-real-intermediate-spindles-still-have-focal-witnesses.md) Two independent .298 ordered-pair clouds become negative. Refined outer focal radii .28729, .29473 and .25048 still miss the requirement.
