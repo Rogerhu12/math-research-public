@@ -51,3 +51,9 @@ $$
  p_i=H_{ZZ}Z_i+H_{Z\phi}\phi_i.                                             \tag{4}
 $$
 Here (4) uses the fixed-label variation. If $w,\beta$ also vary, add $X_w\dot w+X_\beta\dot\beta$ to (3) and the ordinary material derivative of this addition to (4). Those terms use (1). The true metric variation is $\dot I_{ij}=X_i\cdot\dot X_j+X_j\cdot\dot X_i$. This works without differentiating the center support a third time. The [shape and material derivative routine](../scripts/r939_vary_the_true_outer_position_and_both_material_metric_columns_at_fixed_orbit_coordinates_of_the_moving_center_support.py) returns both physical columns and $\dot I$, including independent material variations. The geometric exclusions and global injectivity hypotheses above still apply.
+
+For a quantitative radial clock in (2), give the lower stop and the angular interpolation rate the same transition width $d$. With $P(t)=10t^3-15t^4+6t^5$, put $l'=1-P$ and $t'=P/(1-2l_0-d)$ on the lower transition, where $l_0$ is the length of the unchanged open collar. Use the reflected rates on the upper transition and a constant interpolation rate between them. The integral of $P$ over $[0,1]$ is $1/2$, so the interpolation closes exactly. Assume the two stopped collar intervals are disjoint. If $(W_i)_s\ge m>0$, $W_1-W_0\ge s_0>0$, and $\Phi_u\ge b_0>0$, the left transition has (2) bounded below by
+$$
+ b_0\min\!\left((1-t)m,\frac{s_0}{1-2l_0-d}\right).
+$$
+On the right replace $1-t$ by $t$. In the middle the bound is $b_0s_0/(1-2l_0-d)$, and inside either hard collar it is $b_0m$. This complementary choice avoids a narrow interval in which the donor has nearly stopped while the transport has barely started. Each donor angle may still differ by a full time-dependent phase.
