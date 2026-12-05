@@ -185,6 +185,11 @@ class Experiment:
             shift = self.R.data["shift"][it]
             pos = self.source_points + self.B @ c + shift
             J = np.stack([self.dx @ c, self.du @ c], axis=-1) + np.eye(2)
+            # Preserve the newly paid forward field before any nonlinear reading.
+            np.savez_compressed(self.out / ("forward-%s-time-%02d.npz" % (tag, it)),
+                                physical_coefficients=physical_coeff, world_six_jets=W,
+                                metric=I, matrix=M, rhs=RHS, chart_coefficients=c,
+                                chart_shift=shift, coordinates=pos, coordinate_jacobian=J)
             point = self.point(I, pos, J)
             tail_points = [self.mapped(v, c, shift) for v in self.tail]
             reads = [adj.read(point, self.weights)] + [
@@ -197,6 +202,7 @@ class Experiment:
             minimum_jacobian = min(minimum_jacobian, min_j)
             frame = dict(time=float(t), kind=solve_kind, weighted_objective=objective,
                          maximum_sampled_metric_error=max_error, minimum_jacobian=min_j,
+                         archived_matrix_gap=float(np.max(abs(M - self.ops["complete_matrix"][it]))) if restore else None,
                          archived_chart_residual_on_this_world=archived_residual,
                          current_forward_residual=float(np.linalg.norm(M @ c - RHS)),
                          core_and_both_whole_tails=reads)
@@ -273,6 +279,8 @@ class Experiment:
                                 gradient=grad_psi, metric_stress=S, physical_stress=stress,
                                 residual=f["matrix"] @ psi - load)
         state["gradient"], state["riesz"] = g, Riesz
+        state["read"]["has_new_adjoints"] = True
+        state["read"]["separate_adjoint_prefix"] = "adjoint-" + label
         self.save_summary()
 
     def physical_frame(self, t, xs, angles):
@@ -392,7 +400,7 @@ class Experiment:
             plus = self.evaluate(state["physical_coeff"] + h * direction, "fd-plus-%g" % h)
             minus = self.evaluate(state["physical_coeff"] - h * direction, "fd-minus-%g" % h)
             actual = (plus["read"]["objective"] - minus["read"]["objective"]) / (2 * h)
-            rel = abs(actual - analytic) / max(1., abs(actual), abs(analytic))
+            rel = abs(actual - analytic) / max(1e-12, abs(actual), abs(analytic))
             record = dict(step=h, analytic=analytic, centered_finite_difference=actual,
                           relative_error=rel, plus_serial=plus["read"]["serial"], minus_serial=minus["read"]["serial"])
             self.finite_difference.append(record)
