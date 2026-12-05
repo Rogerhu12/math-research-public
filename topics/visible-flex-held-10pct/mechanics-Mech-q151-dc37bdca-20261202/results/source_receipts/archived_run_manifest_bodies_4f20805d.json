@@ -6675,6 +6675,14 @@
       "git_blob": "f96b46e35c9e71b07b64e955afee8ba6dc6e73f3",
       "source_commit": "f6ae24c56ae72021291a58421ff5736a8e795639",
       "producer_script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47548385341/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/run.json",
+      "bytes": 2649,
+      "sha256": "492eaba27899e9b7920e74a7fc6ce9faa67aed44bce5597de75b16a9dc7932c6",
+      "git_blob": "9d0f447bc227bf221f1c178968cc640a125c0473",
+      "source_commit": "a2fec27f0ede986041647e1edc0df24742c69665",
+      "producer_script": "contact_H080_return310_seven_row_archive_size_and_terminal_spectrum_4f20805d.py"
     }
   ]
 }
