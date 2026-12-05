@@ -17,7 +17,7 @@
 
 已核Agboola2026与Burungale–Disegni2020的非零前件/变参scope，见[高度增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。BCGS2026不界最小支持，Buium–Poonen2009只检实际CL关系，见[全导子与CL增量](notes/literature-increment-kolyvagin-and-canonical-lifts-20261205.md)。R188 arbitrary-pair先例已归先。Castella–Sano2611.34704v1的finite-Sha、非CM残余像及辅助torsion前件已核，见[等变Heegner增量](notes/literature-increment-equivariant-heegner-scope-20261205.md)；未给本题供给。
 
-已核[多支容量/分行量词](notes/eight-marker-adelic-multibranch-scope.md)：BCL、CL–Noûs、Herblot、CDT均未给逐p挑一支的免费全位判据。新会8c3a7e1d R1 a82c5b6a已全文归先，近似Laurent联合优化不重做。
+已核[多支容量/分行量词](notes/eight-marker-adelic-multibranch-scope.md)：BCL、CL–Noûs、Herblot、CDT均未给逐p挑一支的免费全位判据。新会8c3a7e1d R1及b3775ba7 R1已全文归先，近似/exact Laurent优化不重做。六新会交接已接读。2611.09192v1、已刊definite toric-period与global splitting增核见[增量](notes/literature-increment-derived-classes-and-definite-toric-periods-20261205.md)。
 
 ## 当前已证接口
 
@@ -26,10 +26,7 @@
 - R32和旧4ec5 R9保完整 usual Selmer 的 anti-Katz/Jordan 比较。已知 MW 反对称高度非退化；只有在通常 primary 已有限时，完整块才恰为 MW，因而 order=2。不能删去未知 Sha 余商。
 - R43原 signed 截面精确平方、全整measure/annuli、toric θ=(e/2)MM♯已付；233原M′赋值1。R64全部pⁿ原首/双类任一非零即原usual有限，cofinite双bad给共同AP上的1244U_q全张量皆零；其非零供给仍缺。
 - R57共同负311点/有限Sha证书与同q donor供给、R59实际CM rank1整桥已付。R63/83全深整双向量、R86 fixed-p反向及精确 v_pΓ=k_t−s_t、R89有限前提下2v_pΓ=len usual Sha已付；无限primary时Γ=0。非零仍需跨p证明。
-- R65真两原Mellin乘积落disc6紧曲，固定KS/ST标架已付。R66真实old BP函数、惰极/Witt留数、同一ST导数与高母点unit已付；固定原母点的trace仍是未知原读数倍数。
-- R67/68固定Artin包、真左角色及full genus消去保原toric period；R69/71保真Miller与负点division tag，端点预算配平但非幂供给缺。R70原Euler积付惰½HlogH费用。
-- R72–77原GH消零与同一finite jet全位预算保完整wild/old常数；cofinite双bad给兼容raw解析解。R79/80原physical解必须非代数且非D-finite。R81二次tame unit与finite方向分母下界、实际支持乘积下界已付，但非principal。R82同一raw共盘与physical必须付ℓ^(3n/2)、真正horizontal惰½HlogH费用已付。
-- R78同一622 old域的原negative jets、有效minor窗、Mellin节点/全部阶乘、坏head改号及原辅助q半径2q/(q²−1)已付；各位基线须扣净。R84dyadic真非挠余因子与半类差非零已付，半和仍是M′。
+- R65–84：真两原Mellin/负母与固定KS/ST、old BP/全GH、Artin/genus及pⁿ完整jets已付。cofinite双bad给兼容raw解析解；原physical解非代数且非D-finite。R81真quadratic非主分量与支持下界，R70/82实际惯½HlogH费用均保留。共同622 old域、有效minor窗、全部factorials及R84半类差均已核，未知仍为原principal和。
 - R85每个原signed cell在反轴除点域全整、全复嵌入一致有界；R87同一原截面的signed两轴互反含全部Gauss相位。R88唯一trace-zero X在反轴完全整，bad恰全局整，非零时π分母精确j−1−v_pM′。其house/能量界、Gaussian常数校准及固定circle分布仍与bad兼容；不能换任意整原像或取振荡radial值作普通点值。
 - R90–94：同一完整负母Mellin与实际loc z同T阶；原usual有限恰M′非零，现对全部大Gaussian split p成立。R94整首项校准v([T^r]M)=v([T^r]B)只断首项。实际Qp connected线、旧Frob相位和全部annuli已付；原individual CM children非挠，裸Euler半径止于首壳。moving-p主分量非零仍缺。
 
@@ -45,21 +42,21 @@
 
 - R97–98：八方向真实四阶像、全ordinary/inert annuli、native单列max和原numerator均已付，固定一线商及恢复PF仍保惯½HlogH成本。真Hankel与压缩det给同一代数数的方向收益和q>2H费用；fixed-rank全minor理想惯费用NHlogH，不推广initial或growing-rank。全χ μ=0，principal λ∈[4,48]；原V全ordinary盘解析恰真实W整除原Mellin乘积。八固定平方marker去nonhidden余商，hidden仍A⁴；依χ选marker不产一个全局整inverse。完整证明及量词见结果目录。
 
-- R99新原principal对象：两原单位商卷积V_j,c对应M137(ιT)M219(T)。无条件全大split p/全j/c，完整trace U_j/barπ^j取同一固定有限Gaussian集。二元integral Hermitian格、finite Heisenberg intertwiner、LT trace capture全证；exact树ΣW_child=(barπ+επ)W_j−εW_(j−1)，首层sum0。还须排除原product阶≥4；有限alphabet不当finite-state。新增原反射barW(c)=ηW(−219/(137c))，principal阶≥r恰每层tame纤维和w_j在Gaussian群环I^r；双bad给唯一整third primitive及同一Hecke树。I⁴精确检测为总和0及一至三次矩mod p^(j−1)为0，保原有限相位。每固定有理slope c=219t2/(137t1)，存在仅依slope的统一j周期使真实W_j(c)=0；这不是全units principal和。每p可一次选三个compatible wild方向，使实际mixed h≤3原函数全层house≪B(p−1)√N log^h(2N) j log²(j+2)；双bad时Gaussian整，保原Hecke。方向选择依p，不等于固定κ重复primitive或全局几何算子。所有大split p原principal series非零（R45/R49），但首导仍未知；原residue标签每层states≳p^(h/4)，真log标签跨H层states≳√H，均排finite-state捷径。
+- R99新原principal对象：两原单位商卷积V_j,c对应M137(ιT)M219(T)。无条件全大split p/全j/c，完整trace U_j/barπ^j取同一固定有限Gaussian集。二元integral Hermitian格、finite Heisenberg intertwiner、LT trace capture全证；exact树ΣW_child=(barπ+επ)W_j−εW_(j−1)，首层sum0。还须排除原product阶≥4；有限alphabet不当finite-state。新增原反射barW(c)=ηW(−219/(137c))，principal阶≥r恰每层tame纤维和w_j在Gaussian群环I^r；双bad给唯一整third primitive及同一Hecke树。I⁴精确检测为总和0及一至三次矩mod p^(j−1)为0，保原有限相位。每固定有理slope c=219t2/(137t1)，存在仅依slope的统一j周期使真实W_j(c)=0；这不是全units principal和。每p可一次选三个compatible wild方向，使实际mixed h≤3原函数全层house≪B(p−1)√N log^h(2N) j log²(j+2)；双bad时Gaussian整，保原Hecke。方向选择依p，不等于固定κ重复primitive或全局几何算子。所有大split p原principal series非零（R45/R49），但首导仍未知；原residue标签每层states≳p^(h/4)，真log标签跨H层states≳√H，均排finite-state捷径。actual relative tensor两个轴成本已分离：反轴恒j+O_p(1)；原product阶r>h时正轴0，r≤h时j+O_p(1)。同三global右Galois差分可实现每p mixed方向，完整finite compositum degree和arch sum保留；非零供给未获。
 
 ## 当前路线与未付处
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
 
-当前优先研究R99实际principal固定alphabet树及高阶wild primitive；原Hankel/Padé预算仍保wild、nongenerator、marker-split与固定arch费用，已证nonprincipal下界不移作principal。
+当前优先原R99的fixed old Weil vector/definite disc3完整相位、跨study tame norm及实际principal pairing；原Hankel/Padé预算仍保wild、nongenerator、marker-split与固定arch费用，已证nonprincipal下界不移作principal。
 
 #85/#84/#86同步及提交号见[协调记录](notes/coordination-backlog-20261205-1902.md)。较早路线和已排除的桥均保存在结果/open/GAPS，不重做。
 
 ## 实际同步与规则
 
-22:10公私partial clone真pull；22:29公库non-FF循环真pull/rebase五次后推送成功，末读dce4e565。三规则blob未变。R99首次原生校验遇环境重置；API恢复后核对保存，不称新pull。
+23:08公库本会RAM副本实际fetch、新branch及pull读09a9d51b，原两规则未变且own交接一致。私库pull遇invalid index-pack，22:10的99491433仍为最近成功私pull；正重试更小partial clone。23:06 API primary限流，23:13终端再离线，证明先保全后补推。
 
-- public_read_commit: 99863984c6456c39c324f8fa2f4f5932d797db99
+- public_read_commit: acae11adade2988021ce8030ab043d3805d19435
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

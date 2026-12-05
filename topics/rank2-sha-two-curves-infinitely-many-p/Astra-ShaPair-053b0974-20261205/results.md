@@ -376,3 +376,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R99 补篇 — 原树的实际数字复杂度
 
 [原单位数字的完整证明](results/R99-supplement-unbounded-states-of-the-original-residue-tree.md)与[真正log数字的完整证明](results/R99-supplement-unbounded-states-in-the-principal-logarithmic-coordinate.md)。R45/R49原(p−1)次矩给每个大split p的principal Mellin非零，非首导非零。原unit-label W及其tame-fibre sum每深h至少c_p p^(h/4)种完整后代函数：i的非有理进位及同一Hecke树迫重复pair产生非零周期，最终迫实际cell为0，和O(p^−h/2)非零measure质量计数矛盾。真正log坐标用logκ〈−219/137〉非有理及精确反射，跨前H层至少√((H−O_p(1))/2)种states；此较弱跨层下界不冒充同层指数。modπ固定alphabet注入只断未投影W，不扩到p-dependent tame和。
+
+
+### R99 补篇 — 真relative tensor的两轴成本
+
+[完整证明](results/R99-supplement-the-two-local-costs-of-the-original-relative-tensor.md)。把原Gaussian w及其mixed primitive放回F_j⊗F_j的真实diagonal invariant，右因子三个global CM Galois自同构可同时实现每p所选方向。反轴tensor order清母数始终j+O_p(1)，由原primitive Fourier谱与LT trace ideal给下界、所有中间层normalized trace及group algebra整闭包给j+1上界；正轴étale故原阶r>h恰无母数，r≤h有j−1−v(C0A_r)到j−1的真价，r=h时精确。有限compositum的两次partial trace不损p费，各p成本出现一次，全部其它位整；总degree∏N、arch house按各p求和。Gaussian坐标整不等于tensor order整，亦无跨p统一O_p(1)。

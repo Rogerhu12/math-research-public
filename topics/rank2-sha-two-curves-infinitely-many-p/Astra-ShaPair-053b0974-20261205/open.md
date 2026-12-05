@@ -492,3 +492,6 @@ R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alph
 
 
 原R99 finite-state路线已由实际数字树排除。下一步保固定old theta向量，找其未差分时特有的arithmetic pairing或全局height约束；单有finite alphabet、Hecke、bilateral reflection及整third primitive的结构不够。
+
+
+R99 mixed方向虽能由同三global右Galois自同构实现，但真实relative tensor还保反轴j+O_p(1)成本，只有研究正轴是bad时0/非bad时j的实际增益。finite-compositum tensor与其degree随p集合/层变化。需要给这个实际对象相容的独立全局height或principal pairing，不能以坐标Gaussian整跳过非正规tensor order。

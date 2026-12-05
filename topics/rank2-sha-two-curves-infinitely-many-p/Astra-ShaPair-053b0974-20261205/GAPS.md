@@ -367,3 +367,6 @@ R99 mixed primitive三β是同p内独立选择；不同frequency和不同层无�
 
 
 R99有限格类和有限Gaussian输出不提供原标签的有限状态编码；原residue及真正log坐标现都已排除这一捷径。更不能用“principal Mellin不是零函数”推出其第一导数非零：前者已由原(p−1)次矩无条件知道，后者才检测usual成功p。
+
+
+R99 relative tensor以a⊗b↦(a g(b))_g为准；global操作是1⊗τ，普通diagonal作用本已平凡。最大group algebra order作用在LT wild子层的整数格，须每一normalized中间trace整的different算式；已完整付。原三方向的house只控normalization坐标，非未分裂tensor order。有限compositum的partial trace除数prime-to-study-p，因此不重复计degree；全p误差O_p(1)仍不可作统一常数。
