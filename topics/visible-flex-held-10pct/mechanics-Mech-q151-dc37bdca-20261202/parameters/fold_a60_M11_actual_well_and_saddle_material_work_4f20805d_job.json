@@ -1,0 +1,18 @@
+{
+  "name": "a60-M11-added-material-work-at-both-real-affine-M9-roots",
+  "script": "fold_a60_M11_actual_well_and_saddle_material_work_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_actual_well_and_saddle_material_work_4f20805d.json",
+    "--request-sha",
+    "c8f37c808191c161cf34526d368521909ea2adb8ff137045668b880f219801f6",
+    "--minutes",
+    "265"
+  ]
+}
