@@ -32,7 +32,10 @@ def main():
         if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
             raise ValueError("Different recovery schema or owner")
         for item in data["files"]:
-            source = item["source_commit"] if member in ("run.json", "path_summary.json") else data["source_commit"]
+            if member in ("run.json", "path_summary.json"):
+                source = item["source_commit"]
+            else:
+                source = item.get("source_commit", data["source_commit"])
             records.append((source, item, member))
     phase_search = receipts / "archived_accepted_phase_search_diagnostics_4f20805d.json"
     if phase_search.exists():

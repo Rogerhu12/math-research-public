@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-free-635-actual40-chronological-first-return",
+  "script": "contact_H060_small_history_measured_chord_disk_readback_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_soft_free_from_actual_40_first_return_4f20805d.json",
+    "--plan-sha256",
+    "6a8a7d1a53ca9a82f39c732aeb4e10759b329796cef911de39212647e58749ef",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}

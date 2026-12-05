@@ -1,0 +1,48 @@
+{
+  "before": {
+    "case": "contact-H040-soft-sync-first-return-from-actual-2-chronological",
+    "run": "47506555501",
+    "source_sha": "8dafc9b6258746beb42c2b450e5bab35f2511a99",
+    "job_id": 145632074354,
+    "artifact_id": 15926778982,
+    "zip_bytes": 87225,
+    "zip_sha256": "71cf79a72ff8ad7173972e4f4bce9e56549238e2c7c8d84955c01cddc7e3d664",
+    "failure": "Different earlier source path"
+  },
+  "bank": {
+    "run": "47494052375",
+    "case": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
+    "source_sha": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+    "receipt_path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/run.json",
+    "receipt_sha256": "14a49bdb8891b13fc20828bef63d14a9c787004a4557702d10fa64739dace01f",
+    "producer_solver_step": "success",
+    "artifact_id": 15924977513,
+    "zip_bytes": 5311940,
+    "zip_sha256": "6215c683006b907b5bbb7bd7009ae3a7eea7cfde3aa7527841844a36a1292e0f",
+    "index_sha256": "40013ab1187d32b9ec75486d813cfa1ddba2a53bf7e178a91cd7f4a70f7a8ffa"
+  },
+  "producer_resume_registration_sha256": "52ec63aa8ce5f5489010f851e014e8d67e5f79b1063264d26b1f114661d6f627",
+  "reference_replay_sha256": "f046c82fd4f44fbdf577e575c520082941b54fd01efbec495e10cf2799e6ebd5",
+  "owner_sha256": "68208bff3ba58044f5004e650f32a1f1e4b2e452ee27b4fbf372c696236ad05f",
+  "continuation_sha256": "ab4caec17e7e9b4d4f3c7af8fe7ccc63e4f92626b836ccb2cdbbcfacf88c13ed",
+  "own_centers_sha256": "d2df85f01550b3f3ef6d4d1021d526410b5bdef333108c8922fb769138a1d0f5",
+  "fixture": "compliant-sync",
+  "source_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "original_weight_source": {
+    "h_mm": 0.4,
+    "A": "47d06edaada032384968fa6abcdb53437d3df6e08c29db3b6a7769bb7261f6c1",
+    "W": "d3519064ad5c1d03b294b2321e12cc0cd2e25d2dc368aa15626a685bd88212d8",
+    "H0": "68763836544a4b93832c8e8397d3168e0b4aa170121770aabfc9c132fe47753c",
+    "material": {
+      "capture": "4bbe9f62ad586d54019d4ac240495746164cddcc0c1d0bcebc7a30b26e59b58c",
+      "owner": "0c6172a6666ed7c609aa989e5fd4b15e0e06a49b7459dc4955c64b035fd18fe2"
+    },
+    "fixture": "compliant-sync",
+    "spring_coordinates": 2
+  }
+}

@@ -865,3 +865,7 @@ The[batch192 note](notes/reproduction_batch_192_4f20805d.md) gives the seven exa
 ### Extension 193 — actual lower-free prefix and same-source continuation
 
 See [batch 193](notes/reproduction_batch_193_4f20805d.md) for the exact prefix receiver and four registered jobs. [The input receipt](results/source_receipts/public_batch_193_inputs_4f20805d.json) preserves request SHA-256 `6aeab6f21b9b84a5c1f157a19933d629539422e08f9d416d1f801962ecab2e56`, every new script and parameter identity, the 18-original exact prefix replay, both original-pad checks, the official completed-root archive identity and the H080 saved trial sums. This registration does not itself supply a new saddle or a resolved critical thickness.
+
+### Extension 194 — actual K36 and H060 prefix readback
+
+[Batch194](notes/reproduction_batch_194_4f20805d.md) gives both exact JavaScript receivers and four original-state continuations. The [input receipt](results/source_receipts/public_batch_194_inputs_4f20805d.json) records request SHA-256 `1105fc87b7ea9acd1066c2acc879d143cdbeb918c4105193e93d492eea5f5fb7`, all registered script/parameter identities,42 original readback texts, original pad-band checks,18th actual pull evidence and the15 reversible completed-index records. Accepted controls are distinguished from unfinished30/40-degree iterates; ordinary unsampled spectra and the failing membrane-peak comparison remain explicitly unresolved.
