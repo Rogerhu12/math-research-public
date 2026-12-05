@@ -1,0 +1,8 @@
+{
+  "source_commit": "a2dfb438bebe44a833b8a09c04159710fa238dd8",
+  "retained_current_manifest": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7953,
+  "tracked_directory_before_bytes": 199776697,
+  "registry_sha256": "a429176bdec113ca21fdf77b06d62fa1b284d58f57137231f2e43ad61908b751"
+}

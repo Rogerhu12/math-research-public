@@ -6253,6 +6253,14 @@
       "producer_script": "contact_639_remaining_first_return_readback_cache_4f20805d.py"
     },
     {
+      "path": "results/runs/47507609700/extension-1-contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles/run.json",
+      "bytes": 7953,
+      "sha256": "348a22f9130a418c7d7184a86de0cba14d01539235beaf092c758babb6b88222",
+      "git_blob": "ed1e20d11b0543c8079e5a22192ac27cba953191",
+      "source_commit": "a2dfb438bebe44a833b8a09c04159710fa238dd8",
+      "producer_script": "contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py"
+    },
+    {
       "path": "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/run.json",
       "bytes": 7253,
       "sha256": "c7c4e4e745f05e1f5aa5c2597c07ae1b1527566e41beea1e63d5484504516fef",
