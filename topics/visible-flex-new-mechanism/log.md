@@ -1,5 +1,10 @@
 # 研究日志
 
+## 2026-12-05 新两整球族完成两独立物理布局
+
+[47467308664 的唯一收据](./notes/2026-12-05-47467308664-changing-the-spine-curvature-and-central-length-reduces-the-whole-sphere-metric-error-but-misses-both-intrinsic-targets.md)记录完整改形前后两组各九帧与所有恢复件；分别带来 $.98729$ 与 $.80873$ 的同度量误差。[连续几何结论](./results/R938-redistributing-the-elbow-spine-turn-repairs-the-measured-negative-curvature-basin-and-preserves-the-complete-thick-large-sphere-motion.md)已对零中柱增量一族付严格全时管与同末两位移，两个同事全文复核。全族共同度量与同一参考精化仍欠。
+
+
 ## 2026-12-05 改变已证阻断的强内侧真实曲率，再联合实体容量与极间弧
 
 按[新两整球族配置](computations/registered-new-curvature-matched-inner-elbows-capacity-and-polar-paths-20261205.json)把真脊速改为 $1+\delta Rk+(E-\delta R\Theta)b/L$，紧端原强负区域的实际弯半径从2.04变为 $r+a(R-a)/r$，精确取展开端对应的最小高斯曲率。原任重标3ppm排除只属改形前的物像。第一组同旧连续$E(t)$配真实面积根，第二组允许改变直中段高度，按面积显式解出，再联合全圆Dirichlet容量和实际极间弧；独立对偶容量、曲率、双法球及新参考的全场Gram都按新真物体实付，初末九帧全部可恢复。0旧几何重跑。
