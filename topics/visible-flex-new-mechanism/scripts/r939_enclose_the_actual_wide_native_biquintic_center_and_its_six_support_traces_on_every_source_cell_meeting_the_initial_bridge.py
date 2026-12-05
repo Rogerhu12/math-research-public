@@ -135,8 +135,7 @@ def main(args,cfg):
                  physical_table=[nz,na],height_ends=ze[[0,-1]].tolist(),r=.30,processed_cells=0,
                  relevant_subcells=0,positive_height_speed=None,positive_height_angle_jacobian=None,
                  ring_enclosure=[],center_curvature_lower=None)
-    pitch=wide.count//na
-    if pitch*na!=wide.count:raise ValueError('The native degree check requires an exact angular refinement')
+    native_step=(na+wide.count-1)//wide.count
     far=0;min_speed=np.inf;min_j=np.inf;min_k=np.inf
     def write():
         summary['seconds']=time.perf_counter()-start
@@ -178,9 +177,9 @@ def main(args,cfg):
                 aa,bb=angular.enclosure(nh);left=np.maximum(0,np.searchsorted(ze,z.l,side='left')-1)
                 right=np.minimum(nz-1,np.searchsorted(ze,z.h,side='right')-1)
                 # A continuous lift close to the old material angle proves winding +1.
-                center=js[use]//pitch
+                center=(js[use]*na)//wide.count
                 diff=(aa-center+na//2)%na-na//2
-                far=max(far,int(max(abs(diff).max(),abs(diff+bb-aa+2).max())))
+                far=max(far,int(max(abs(diff-native_step-1).max(),abs(diff+bb-aa+1).max())))
                 if far>=na//2-2:raise ArithmeticError('Native normal winding needs an independent reference frame')
                 h1=h[...,1];a=(I(1)+h1.sq()).sqrt()
                 # Rank-one positive part only improves the center lower curvature.
