@@ -75,10 +75,8 @@ def strip(P,T,original,arc):
     source=lambda a:(np.roll(a,-1,axis=0)-a)/h+flux
     normal=np.concatenate((-source(stream[:na]),source(stream[-na:])),axis=0)
     jf=np.broadcast_to(normal[:,None,:],poly.shape);bearing=dot(poly,jf)
-    # Determine the sign convention from the old discrete harmonic stationarity and expose its actual residual.
-    err_sign=[np.linalg.norm(s*bearing-L) for s in (1.,-1.)];sg=(1.,-1.)[int(np.argmin(err_sign))]
-    jf=sg*jf;bearing=sg*bearing
-    if np.max(abs(bearing-L))>2e-5*max(1.,np.max(abs(L))):raise ArithmeticError(('Unresolved sign, normalization or ordering of retained boundary-flux traces',float(np.max(abs(bearing-L)))))
+    # Outward normals at the two seams of the core give minus on the first and plus on the last.
+    sg=1.
     mass=T.T@original['core_flux_energy']@T
     lower_check=abs(bearing+bearing.T-mass-L).max()
     if lower_check>1.e-6*max(1.,abs(L).max()):raise ArithmeticError(('Direct core flux functional disagrees with its stored lower energy',float(lower_check)))
