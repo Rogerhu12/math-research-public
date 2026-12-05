@@ -291,3 +291,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R97 补篇 — 原signed首项乘积的精确平方
 
 [完整证明](results/R97-supplement-the-exact-signed-leading-square.md)。对每个充分大惯p，原C_s²等于一个固定非零代数因子、明确ω_p∈μ_(p−1)、原a137 a219及logϑ(g)^(2s)之积。三真实GH图的Teichmüller系数逐个保留；no-carry共同binomial相消，全序列收敛迫残余Frobenius轨道恒定，不选子列。两个独立Gaussian单方向在k=s所需中心至少一个为超越数，来自Baker–Brumer；多方向次数s的log多项式独立性未证明，s>4时第四中心仍零。
+
+
+### R97 补篇 — 一个固定四阶标量及其未受控行列式
+
+[完整证明](results/R97-supplement-one-fixed-fourth-order-scalar-and-its-uncovered-cost.md)。固定b>0，以D_i=T_i+T_i^-1−2和两个四元Q_b块构原物理算子A_b。对(−b/p)=−1，精确vA_b(n)=4 min_i v(γ_i^n−1)，含ordinary及惯型；ordinary全生成t=0原全measure有界逆恰原乘积∈T⁴，惯逆有明确唯一首壳中心。复真实八角能量发散。其实际4|n扇的单scalar determinant按有理norm有½H²Σlogℓ_i主项，受控惯marker素贡献仅O(H^(9/8))，故主项在marker split。未把它当原h_n/A_b(n)共同分母，也未转移330列index界。

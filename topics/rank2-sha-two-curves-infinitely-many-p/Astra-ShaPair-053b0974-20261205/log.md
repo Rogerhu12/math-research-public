@@ -428,8 +428,15 @@ root/global完整核e1b79cf1612d4ced463d6c23443ac9e1d7b2532e。P(l)在所有惯p
 R97八角能量/统一index已native推3977f1c904f809b5cf7e280ab9bf191b64d53ee1，末次真实pull读066f4f1364664a00305f7d454a9f78ca2212c325（21:18），规则不变。
 
 
-### 2026-12-05 21:28 UTC — 首个非零shell的原signed精确平方
+### 2026-12-05 21:26 UTC — 首个非零shell的原signed精确平方
 
 root/global完整审定885b6ceaa57b62e58f2877a225a4aed40c2c7842。根重新读421b R27原式，确认p^jκ=u0B+O_p(j)的正号；两个参考、compact三图δ分别保留。无分歧环的p^ν次幂使模p误差升至p^(ν+1)，共同no-carry binomial相消；原全序列极限迫Teichmüller因子在Fp。两单方向中心限制引用已刊Baker–Brumer，并核Dasgupta原作者论文Th4.3；未声称重证该已接受定理或高次log独立性。
 
 固定商线已native推8b196984ed8c79a7bc6063343545bebe2f4ddf58；末次真实pull读3977f1c904f809b5cf7e280ab9bf191b64d53ee1（21:20），两公规则blob不变。21:20 API仍primary限流，协调评论待恢复后补送。
+
+
+### 2026-12-05 21:31 UTC — 固定四阶scalar定本，离线排队保存
+
+root/global完整审定7dd2b6a8c64f77f6d229f9d6c018de3c3cca7403。两次各向异性保even原支、复半径与临界谱，ordinary全annuli及惯中心均继承真R97原框。det计算限定4|n扇，有理norm/[fielddegree]两种归一不混；固定坏素用真实p进解析分支和最邻近整数处理O_p(H)，不冒称O(logn)逐项bound。
+
+精确平方已native推28520fd4dce825d5979ee1e184e01976d7f1fb2f；末次pull读bd85c04b872014f0f847b0695badf8768929ae08（21:26），两公规则blob未变。随后exec transport disconnected并离线，未称新的pull；本稿先缓存，恢复后立即保存与评论同步。Grieve–Wang作者版Th4.3(i)已root亲读，正在单独整理原分子/Cramer补篇。

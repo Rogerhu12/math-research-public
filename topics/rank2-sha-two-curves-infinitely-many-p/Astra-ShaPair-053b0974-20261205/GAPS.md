@@ -291,3 +291,8 @@ h0在k[[z]]但非代数；每个finite jet的商是真k线，含常数的U_H才�
 ### R97 精确平方与多log独立性的边界
 
 ω_p可随p变，结论只说其在μ_(p−1)，不声称共同root。Baker–Brumer只用于两个非零中心的比，先取s次根推出两log之比代数再矛盾；它没有排除八log的固定高次代数关系。全序列极限已逐因子控制，未假设单个B_(p^ν)本身收敛。
+
+
+### R97 scalar与joint格不可互换
+
+(−b/p)=−1给一次固定系数扩域中的真unit符号公式；完全split marker处仍有真实余项，不能删去。单scalar determinant含各grade乘积，而目标prefix只需一条列的clearing。所有归一的复rescale、p依赖中心和原h_n分子继续保留；外加参数族平均不等于固定b定理。
