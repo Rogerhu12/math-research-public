@@ -30,40 +30,26 @@
 
 ## 本会当前工作与结果
 
-全部完整证明见[结果目录](results.md)，准确剩余命题见[open](open.md)与[GAPS](GAPS.md)。已登记内容直接引用，以下为接续索引。
+全部完整证明见[结果目录](results.md)，准确剩余命题见[open](open.md)与[GAPS](GAPS.md)。已登记结论直接引用，以下保留当前接口。
 
-- R1–R23：原usual Fitting、全p支撑、原Robert/Kummer对象、第一étale无周期迹、CLS第四整除、全old level32·9·73向量和两行均已对齐。原测试比、growing-field交比和固定dyadic双行独立不付moving原读数浅度。
-- R24：原Sczech functional及全cusp有两曲分离unit坐标，含零标记端点；原两端为零，其他cusp不能替代原全和。
-- R25/R26：原完整对角非D-finite；fixed Fuchs系统内原jets的HP零估计及同minor实际分母成本已付，不能另给线性height。
-- R27：原两负矩的n、2n、3n完整三槽保共振及modπ⁴，三槽不分别继承总和深度。
-- R28及精确补篇：全部split aux（含scalar）上的raw(W)=Fitt⁰(Y_A)，保通常s=2+δ及有限Fitting因子；Y_A含usual dual，商为两条实际aux Frobenius项，regular才消失。无原浅度供给。
-- R29及全槽补篇：固定H''=4t²、B=Z/t给Aπ=[B exp(pH)]_<n modπ⁴及π的有理五位lift；全部槽合为有限fixed germs的三个in系数，保B_n分母和logB/B逆。
-- R30及无frame补篇：真实pure首二次读数降到第一étale层；固定f,G₁,G₂及全p加法carry递推精确。四固定Miller边适用于≫X/log²X研究p；无frame全迹仍待非零。
-- R31：原pure CW(a)=(p−1)∫ℓ²dμ_f/2整等式；U c_p/p²≡(p−1)CW(a) modp。CLS和R30是同一首位，不重复计数，higher moments保留。
-- R32及环类谱补篇：实际二维ρ_g的product push F精确读原ν⁻=2a−b；unit slopes是真环类packet。primitive Mellin值保−4r^j τχ χ(H_j)Lcentral/Ω_d；已刊Lapid–Rallis给central谱非负，Gauss不可丢。
-- R33：全三槽的σ加法卷积、完整积分Fay端点及两primitive族满角det已证；固定Taylor阵是原Hankel阶乘重标，尚无同一global minor水平盈余。
-- R32[全阶整regulator与已刊μ补篇](results/R32-supplement-integral-anticyclotomic-regulator-and-published-mu-zero.md)：真F=unit×原Robert反圆分特化，通常余秩δ给ord_T F≥2+δ，有限时恰2。Hsieh已刊ThA经完整local epsilon/Gauss/old period比较给μ(F)=0；高导子值的剩余常数精确为λ(F)，无跨p λ≤3上界。
+- R1–R23：原usual Fitting、完整Robert/CLS标记、两行固定旧向量及full angular输入已对齐；原读数跨p浅度仍缺。R24原Sczech functional的其他cusp单位不能替代原两端全和；R25/R26已付真同minor的Fuchs/HP分母。
+- R27/R29及补篇：原两negative moments完整三槽及fixed germs精确到modπ⁴，保唯一共振、B_n分母及完整composition；三槽不分别继承总和深度。R28及补篇：所有split辅助raw(W)=Fitt⁰(Y_A)，通常余秩及有限Fitting因子保留，aux商只有regular时消失。
+- R30/R31及补篇：原pure首二次读数降第一étale层，固定f,G₁,G₂、全p加法carry与无frame全迹准确；CW(a)=(p−1)∫ℓ²dμ_f/2整等式，CLS首位是同一读数，higher moments不丢。
+- R32及环类谱补篇：实际二维ρ_g的product push F精确读原ν⁻；primitive Mellin值保完整Gauss、H_j、central L/Ω。已刊Lapid–Rallis给central谱非负，孤立wild phase的最小分母另已算，不能丢phase或推完整式无相消。
+- R32[全阶整桥与已刊μ](results/R32-supplement-integral-anticyclotomic-regulator-and-published-mu-zero.md)：F=unit×原Robert反圆分特化；通常余秩δ给ord_T F≥2+δ，有限时恰2。Hsieh已刊ThA经全部local epsilon/Gauss/old period比较给μ(F)=0；无跨p λ≤3供给。
+- R33：全三槽σ卷积、完整Fay积分端点及两个primitive族全角det已证。固定Taylor阵含原Hankel阶乘；母题正Gram虽含真CLS h_p，尚无失败p迫同一全矩阵Smith亏量的桥。
+- R34及三补篇：原F autocorrelation有真整正循环阵，指定T⁴读CW²；去Laplacian后的primitive central traces给正整数t_j及特定α处完整级数。原real-cyclotomic整范数N_j去p部≡1 modp^(j−1)，高层估值λ；N₂浅度≤3等价λ≤3。旧421b R62已付λ偶和此时usual整个p主部零，不重做；一般正谱/高层unit仍不付首二次NV。
+- R35及[小池补篇](results/R35-supplement-a-small-common-multiple-on-most-prime-windows.md)：同窗一个固定非零rational det，full/partial angular minors及邻jets都保真native；多数p可同用近等长labels，log L=O(log P loglog P)且共同除子阶最优。Vande/Schur有限分母与O端二次高度均付，原p⁴不重复算；所有max-population/factorial条件保留。
+- [R36](results/R36-fixed-definite-form-and-integer-potentials-for-the-original-series.md)：同一个固定definite整数Φ产生每层Θ_j，ordinary θ与原F有fixed rational square的完整autocorrelation等式。真整数循环势Y_j的child energy就是t_j/b_d²，其mean modp^(j−1)读原s=[T²]θ的全部数字。未证跨p s非零。
 
-- [R34](results/R34-positive-integral-circulants-for-the-original-quadratic-coefficient.md)：原F的autocorrelation真下降到K；各primitive层barπ^(2j)正化后有理。固定B_d与正整数插值给Z[C_(p^h)]正半定阵，T⁴系数精确读原CW² modp^h，高度及高层最小p^j整化成本均付；未证指定T⁴非零。
-
-- [R35](results/R35-one-global-elliptic-determinant-through-original-fibres.md)：同一Gaussian窗口构造一个固定非零有理det，所有study p首层全角及partial principal minors精确非零，邻jets保真native因子。共同L、全部极点及O端双Schur展开均付；O首项仍为原Taylor乘积，两端增益未能重复计费。
-
-- R34[双行正整数级数](results/R34-supplement-positive-integer-series-for-both-original-rows.md)：不用q_j插值，原CW²是特定primitive central谱除循环Laplacian后全迹的正整数级数在α=π/barπ处的值。p≡5 mod8的两行以权1、2合并无局部相消；一般正数级数仍可在同一α为零，须用实际旧Φ算术。
-
-- R32[Gauss相位补篇](results/R32-supplement-exact-cost-of-the-isolated-wild-gauss-phase.md)：第一wild层τχ/p=ζ_(p²)^(Teich(−b))的任意群环实现，其非零系数差估值恰−1+2/p，最小孤立phase分母已算；不排完整central式中其他因子的补偿。
-
-- R34[原central整范数补篇](results/R34-supplement-integer-norms-of-the-native-primitive-central-products.md)：原C经整Lang单位写DιD、D∈Zp[[T]]；真实primitive正谱的实圆分整范数N_j满足去p部≡1 modp^(j−1)，高层N_j→p^λ。N_2的估值≤3等价λ≤3；旧421b R62再给λ偶及此时通常p主部全零，仍无无限p供给。
-
-- R35[小共同乘数补篇](results/R35-supplement-a-small-common-multiple-on-most-prime-windows.md)：同一近等长正整数label表覆盖每窗除$P^{2/3+o(1)}$外所有p，且log L=O(log P loglog P)，此共同除子阶最优；用已刊Montgomery–Vaughan large sieve。有限Vande/Schur分母、非零C_b及原p⁴因子重合均付，未得水平盈余。最大class与factorial单位条件仍逐项保留。
-
-当前沿原F的真正整正autocorrelation与固定旧Φ输入、同一窗口全角rational determinant的真实分母继续；不将μ=0或高层central NV算成底层二次NV。母R37已付MW反对称高度，所缺仍是原全通常Selmer余商/原读数的跨p非消失。
+当前主攻同一全局整矩阵的新增行格指数及固定旧Φ的真加权角和。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: b17ac72a36145736cd733374b280a55b2fb1e5c6
-- private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
+- public_read_commit: e7fbf9dbd5a5e488e1de75e38d32f8f33ab6449b
+- private_read_commit: f62d9305d938ac83b508e4a81c9d418dbdf52603
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

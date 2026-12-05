@@ -349,8 +349,15 @@ root全审original f96163cdbff1fc6733e17354b1f89f87179d1c39；Lang下降、真re
 全局代理按当前树机械核本会results/notes共51份Markdown，34份在fenced code外从括号式TeX分隔符转为根规则的美元式，全部配对并核Git blob SHA。只改显示分隔符及两处紧邻空格，无数学改动；五个元文件在此由root同步规范。新稿提交器已同步此格式。旧结论的内容与编号保留。
 
 
-## 2026-12-05 06:25 UTC：R35 同窗最优阶共同乘数
+## 2026-12-05 06:21 UTC（补记）：R35 同窗最优阶共同乘数
 
 root完整审1551ea4956755fcb5b30fae57922ad81aac9af9b；亲读Montgomery–Vaughan原刊Th1 (1.4)，作者PDF pp119–120。large sieve指数、小池不放回抽样、同一arch窗口minorant、覆盖/不重复、Gaussian divisor下界、有限Vande/Schur成本、Taylor同号和native因素逐项核。根发现intro可能把q界误当maximal class界，与作者确认后限定为特征零confluence/partial NV与低层覆盖，所有factorial单位条件保留。式中没有无限p原非零结论。
 
 本会34份旧稿公式分隔符改动已推c39801f51042433e264340ff5b42f5e2e85d0ef8，逐path校验原blob后新HEAD CAS，无数学改动。R35主稿和R34级数/范数合报#85 7433190573、#84 7433190753。06:18执行端重试仍502，真实pull未恢复。
+
+
+## 2026-12-05 06:22 UTC：R36 固定definite整向量与原整数势
+
+root完整核global e47d5c3f705fadf75115754f29a654ba03c92156；original独立全审通过。两个fixed dyadic/old向量、class number、moving local p^(2−j)/(p−1)²、ordinary stabilization、完整primitive Fourier等式、正有理常数的全split局部平方及Chebotarev下降、cycle整数解与mean递推全部核。固定b_d²与原F全阶桥保留，没有从central NV或positive energy推出低位NV。
+
+R35小池已推0bae57e7f37307d9abbf8454e5f5f5a4104af012。global新私库API增量至f62d9305d938ac83b508e4a81c9d418dbdf52603，仅834/957的其他curve原首位/local-height更新，路线REPORT未变；不记真实pull。母Gram225383334和421b R56/R62的对象/缺口核查写入GAPS，无新结论编号。

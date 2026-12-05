@@ -124,3 +124,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - R34[原central整数范数补篇](results/R34-supplement-integer-norms-of-the-native-primitive-central-products.md)：F的Frobenius平移经逐系数Lang方程得到V∈1+TW[[T]]、VιV=1，使D=F/V∈Zp[[T]]且C=DιD。真实Z_j=16B_d²p^jJχJχ⁻¹的实圆分范数N_j为非负整数；完整当地圆分范数群的直接证明给去p部≡1 modp^(j−1)。高层v_pN_j=λ(F)、N_j≡p^λ modp^(λ+j−1)，首层v_pN_2≤3⇔λ≤3。旧421b R62的平方比较和residual通常cochain已给λ偶、λ2⇒通常p主部零，直接引用；未证无穷p该norm浅。
 
 - R35 [小共同乘数补篇](results/R35-supplement-a-small-common-multiple-on-most-prime-windows.md)（已证明，中间结果）：同窗多数p全非零类有q重覆盖，正整数labels近等长且共乘数log L=O(log P loglog P)，此数量阶在共同除子构造内最优；真det全部Schur系数非零，有限分母及已知原深度费用明确。所有R35 factorial单位条件保留，不从平均population推最大population界；未得原水平NV。
+
+- [R36](results/R36-fixed-definite-form-and-integer-potentials-for-the-original-series.md)（已证明，中间结果）：原split study的central谱来自固定definite整数class sums Θ_j，普通稳定θ与原F有fixed rational square的完整autocorrelation等式。Θ_j有真整数循环势，原t_j是child差平方和，势的mean准确读原二次系数全部p-adic数字。未给无穷p原非零。

@@ -242,3 +242,7 @@ N_(2,d,p)是真原central-product范数，v_pN_2≤3等价λ(F)≤3。原F经R32
 ### R35 小池后的同一系数缺口
 
 共同L已降至允许distinct divisor coverage的最优数量阶，但原O端系数的高度仍为二次阶，所有已知native整除累计仅线性阶。须在同一个全局有理对象/真实整行格证明额外跨p整除，保maximal population与factorial成本；不得复收同一原p⁴。
+
+### R36 固定旧Φ的加权角和
+
+真实integer Θ_j及ordinary θ已经完整接回原usual读数。须证明无穷多个研究p至少一行s=[T²]θ非零；若s为unit则已知更强的整usual主部零。整数势的正energy与mean全精度公式本身都不提供该非零。

@@ -277,3 +277,13 @@ R34原范数：σ−1在W逐p层为Artin–Schreier满射，整V的反向norm可
 ### 小池成本更新
 
 R35小共同乘数补篇将log L降到O(log P loglog P)，没有付掉同一Schur系数的二次高度。q低层覆盖不等于所有population<p，相关confluence单位条件继续显式保留。
+
+### 母题低高度 Gram 与两个原负矩
+
+[母题五类 Hankel 行的正 Gram，225383334](../../rank2-sha-infinitely-many-p/notes/2026-12-05-a-positive-gram-integer-for-the-five-original-hankel-rows.md) 读单一泰勒序列 $b_{u+j}$ 乘固定次数的下降阶乘。每个离散 Hecke 节点在谱分解中至多重复五次，所有极大子式共同清分母后才得到 $0<\det(M^{\mathsf T}M)\le\exp(O(m^2))$。本会裸序列 $h_{4l+1,d}=[z^{4l}]f_d$ **保留真正 CLS 检测量**。由 [R6 (1)](results/R6-first-division-moment-formula.md)，$4l=p-1$ 时 $h_{p,d}=-4(\bar\lambda\sqrt d)^p c_p(d)$，前因子在大 $p$ 是单位。Gaussian 节点按模长排序为 $O(v^{-2})$，与分裂素上的半个 $(4l)!$ 高度相配。但选定的 $h_{p,d}$ 落在 $u+j=(p-1)/4$ 的斜线上，尚无整矩阵的行格指数或全部极大子式同时增加 $p$ 因子的证明。
+
+[R33 (1)、(3)、(7)](results/R33-complete-sigma-convolution-and-both-angular-determinants.md) 的完整 $M_d(-k)$ 要保留 $i=1,2,3$ 三槽及 $I^{k-1}f_d^0 S^h$ 的加权系数。一次原函数引入 $1/(4l+1)$，每个 $S$ 引入 $G_{4r}/(4r)$。即使只取一个非零谱节点 $x$，$x^{u+j}/(4(u+j)+\beta)$（$\beta=0,1$；$u\ge1,j\ge0$）的连续方阵也是满秩 Cauchy 阵。去掉节点幂后，其 $m$ 阶行列式的对数为 $O(m^2)$，由 Cauchy 乘积中分子、分母的 $m^2\log m$ 首项抵消。故母题按固定节点有限重数取得的极小子式界不能逐项移给这两族。R33 的特征零混合 Taylor 矩阵还含不可按行、列分离的 $(4(u+j))!$；其原角矩阵则逐 $p$ 取不同的除点迹。剩余输入是同一个固定、低高度、非零的整矩阵，且失败素数的额外精度迫使它的行格指数增加。现有补角单位子式也尚未给该项指数增加。[母题补角全窗结果](../../rank2-sha-infinitely-many-p/notes/2026-12-05-fourier-complements-without-a-leading-height-loss.md)
+
+### 原反圆分首项的全局缺口
+
+本会 R32 全阶 Coleman 比较与 [#14 R62 (4)–(5)](../Astra-TwoSha-421b40c0-20261203/results/R62-the-first-ordinary-theta-digit-and-a-local-quadratic-robert-kummer-product.md) 给出同一原特化（可差整单位和群逆）。因此 Hsieh 的固定普通 $p$ 定理给 $\mu(F_d)=0$，且 $\lambda(F_d)=2\lambda(K_{\theta,d})$。若在无穷多个分裂 $p$ 中总有一行 $\lambda(F_d)\le3$，则该行必为2，R62 (3) 和有限 Cassels–Tate 配对给该 $p$ 的整个通常 primary 为零。较弱的有限性只需特征零 $\operatorname{ord}_T F_d=2$，允许较大的 $\lambda$。[#14 R56](../Astra-TwoSha-421b40c0-20261203/results/R56-fixed-theta-group-transfer-of-every-original-ordinary-cylinder.md) 的每个有限角向对数逼近均由 Baker–Brumer 证非零；其式 (12) 的极限 $K'_{\theta,d}(0)$ 缺少统一精度。其补篇即使给两行全部非零柱质量同时为单位，也未估计指定角的加权和。R35 的局部额外零与全极点代价尚未在一个全局非零系数上产生正节省。单一曲线在余有限全体 $p$ 的零性还需覆盖惰素及有限例外以决定整个群。
