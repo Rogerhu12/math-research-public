@@ -141,3 +141,8 @@
 - [R409. 真三周期的窄参数区间与正常角严格导数间隙](results/R409-narrow-three-cycle-and-strict-normal-angle-derivative-gap.md)：完整场/三脚六项连续证书给S(−.08)>0>S(−.06)及整个区间−.062<log d<−.046；某同一真周期上.939<d<.956，充分小R404同轨折点也保此界。三真实初扫距为D、D/d、D；全回返二阶/固定点集和完整接口逆仍待。
 
 - [R410. 同一整B真帽的严格非脐极及固定B的有限圆曲率控制](results/R410-actual-nonumbilic-pole-and-fixed-complete-mixed-curvature-controls.md)：真根全扇有序、热核保序和球极椭圆角点障碍证明κx>κy；自身quarter严格的真实截帽上，保持整B时极邻径向metric对任意有限非零cosine C矩局部满射。含唯一period和完整边界jets；无统一半径或完整零解。
+
+- [R413. 全物理B图的经典根和整个C强连续](results/R413-classical-root-curvature-and-strong-continuity-of-the-complete-mixed-chart.md)：全部R399两盒C¹,¹ Q的实际正帽根C∈C^{2/3}、F∈C²,β（任β<2/3）；Savin内collar正下界、真固定period质量钟/Airy余项和全轴冻结逆两次提升均付。全盒uniform并有sup C响应≤C_box(oscδQ)^{1/4}，不含Fréchet/FIO或整接缝零。
+
+- [R414. 完整弱圆曲率的内环能量传递](results/R414-interior-energy-transfer-of-the-full-weak-circular-response.md)：精确平均Codazzi散度、对偶范数和Caccioppoli从固定正内环传到根，给Δ=oscδQ的mean/J/cos2/cos4费分别<328/121/232/236倍；原R395实际盘及C¹,¹输入无条件成立，BigInt源原生通过。变metric须先付自身chart/shape及同径向盒。
+
