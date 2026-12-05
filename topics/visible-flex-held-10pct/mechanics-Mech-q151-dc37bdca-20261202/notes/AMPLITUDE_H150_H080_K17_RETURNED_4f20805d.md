@@ -1,6 +1,6 @@
 # H150，h = 0.8 mm 的 K17 幅值路径与相位往返
 
-H150 取壳高 150 mm，直径按原 q151 几何等比缩放后约为 181.4223 mm。材料为 PA12，E = 1300 MPa，ν = 0.38。2026-12-03 04:45:48 UTC，原作业 143649483014 在 run 46931697963 产生工件 15686826846。官方 ZIP 共 2,491,379 字节，SHA-256 为 `021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39`。物理求解源提交为 `fa0a95e4e175de96e00964c071820d20b799863f`。官方 run.json 的 SHA-256 为 `73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4`。[官方清单](../results/runs/46931697963/extension-1-free-all-H150-h080-K17/run.json)
+H150 取壳高 150 mm，直径按原 q151 几何等比缩放后约为 181.4223 mm。材料为 PA12，E = 1300 MPa，ν = 0.38。2026-12-03 04:45:48 UTC，原作业 143649483014 在 run 46931697963 产生工件 15686826846。官方 ZIP 共 2,491,379 字节，SHA-256 为 `021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39`。物理求解源提交为 `fa0a95e4e175de96e00964c071820d20b799863f`。官方 run.json 的 SHA-256 为 `73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4`。[官方清单](https://github.com/Rogerhu12/math-research-public/blob/d3c49ca2a82c6d8c07fc38148892eed9d6ec265b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46931697963/extension-1-free-all-H150-h080-K17/run.json)
 
 原生 48×128、K17/M5 的两支固定幅值历史各含五个方位，每个方位有 25 个控制点，共 250 态。另有相位控制正返各 37 态。两套原生文档和独立读场文件均按官方清单核对 SHA。324 条读场记录的 NPZ 文件哈希、x 哈希、父链接、顺序和文件名均与清单及上一记录匹配，覆盖十条固定控制父链与一条连续相位父链。本轮已取得原工件引用，完整 ZIP、324 个单态 NPZ 和 972 份原始数组载荷的独立逐字节复核仍待执行。相关参数列出官方九个非状态成员的大小、哈希及 324 个状态成员的原始清单位置。[复现参数](../parameters/free_shell_H150_h080_K17_summary_4f20805d.json)
 

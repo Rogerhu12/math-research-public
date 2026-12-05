@@ -849,3 +849,7 @@ H080 free-return135 and H010 first5 use the source-bound scripts and parameters 
 ### Extension 189 — saved fields and necessary adjacent spaces
 
 The nine job parameters, source identities, accepted-field reuse, two exact source-receiver commands and remaining convergence requirements are in[the batch189 reproduction note](notes/reproduction_batch_189_4f20805d.md). The[immutable input receipt](results/source_receipts/public_batch_189_inputs_4f20805d.json) records request SHA256 `5b6eaa254fdf194106332af31fc16e581f5d6a6dc66c8116595773f4955ccf07`, each source file and the two reproduced outputs.
+
+### Extension 190 — actual gripping histories and measured local corrections
+
+[Batch190 reproduction](notes/reproduction_batch_190_4f20805d.md) gives the nine exact receiver commands and nine scientific job purposes. The[immutable input receipt](results/source_receipts/public_batch_190_inputs_4f20805d.json) preserves request SHA256 `c99e9b1537062a682d1722386aa5d6c7932577cfba982f7cd217fcbd982cb49e`, all source commits and hashes, and the root's exact nine-output replay against110 original small files. The original accepted fields and original parameter checks remain in force; no local Python execution is claimed.

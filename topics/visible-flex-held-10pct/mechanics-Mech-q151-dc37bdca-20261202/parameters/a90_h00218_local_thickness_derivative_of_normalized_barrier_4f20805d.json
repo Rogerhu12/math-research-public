@@ -1,0 +1,7 @@
+{
+  "input": [
+    "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+    "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e"
+  ],
+  "output": "results/source_receipts/a90_h00218_local_thickness_derivative_of_normalized_barrier_4f20805d.json"
+}

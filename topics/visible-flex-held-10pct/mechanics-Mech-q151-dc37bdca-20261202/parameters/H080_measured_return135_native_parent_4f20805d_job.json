@@ -1,0 +1,22 @@
+{
+  "name": "H080-return135-actual-stopped-parent-and-measured-trial",
+  "script": "amplitude_H080_measured_return135_native_parent_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H080_measured_return135_native_parent_4f20805d.json",
+    "--plan-sha",
+    "2befadf920ba752d2fe3f82aba51fcde50f02ab684491fff951cd76bea6465be",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e"
+  ]
+}

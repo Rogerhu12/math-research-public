@@ -1,14 +1,1 @@
-{
-  "contract": "a6b82c3f56053d9a536cf9c237db2fd63ce43fb2790237678b64a959a7755fd8",
-  "passed": true,
-  "first_signed_rule_block": [
-    {
-      "x_sha256": "07b531afbf639545c88c3953d62c95cd88b96a6830fb1f33cb40e43fa9ca9f1d",
-      "h_mm": 0.8,
-      "energy_abs_J": 3.3881317890172014e-21,
-      "strain_abs": 0.0,
-      "gradient_inf_abs": 1.214476536263169e-14,
-      "passed": true
-    }
-  ]
-}
+../../../../../../../47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/source_fields/G3/calibration/a6b82c3f56053d9a536cf9c237db2fd63ce43fb2790237678b64a959a7755fd8/first_block_validation.json

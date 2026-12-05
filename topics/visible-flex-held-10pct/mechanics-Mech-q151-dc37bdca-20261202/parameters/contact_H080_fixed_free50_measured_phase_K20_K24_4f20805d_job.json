@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256",
+  "script": "contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.json",
+    "--registration-sha256",
+    "ff1cbd0413988db5c9ab0cda84dfb31288dbbda2f39166f8f6be7011aa8bf75b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

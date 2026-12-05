@@ -4,7 +4,7 @@
 
 ## 已返回的物理事件
 
-来源为 run `47350839421`、case `H060-outgoing45-actual-zero-face-and-one-sided-KKT`，源提交 `eee8f81fe52866a9e148b4eec0503c0db5d3f720`。[原结果](../results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json) SHA 为 `f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f`，[原运行清单](../results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/run.json) SHA 为 `41bedc89f99a21c71bbd170c00d06b49e1804cdff0f758a8b153ba6ce65e25b5`。artifact `15853506774`、ZIP SHA `80d7a9a31649607f37bf6160649ed9a81c078eb827e9e01b2860a9c056ce1817` 保留实际数组。
+来源为 run `47350839421`、case `H060-outgoing45-actual-zero-face-and-one-sided-KKT`，源提交 `eee8f81fe52866a9e148b4eec0503c0db5d3f720`。[原结果](../results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json) SHA 为 `f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f`，[原运行清单](https://github.com/Rogerhu12/math-research-public/blob/170581cdb64355e4bc7ba9e79b3235efadd6fc4c/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/run.json) SHA 为 `41bedc89f99a21c71bbd170c00d06b49e1804cdff0f758a8b153ba6ce65e25b5`。artifact `15853506774`、ZIP SHA `80d7a9a31649607f37bf6160649ed9a81c078eb827e9e01b2860a9c056ce1817` 保留实际数组。
 
 该事件从原 5° 路径的实际 40° 前驱和已停的 45° 迭代继续，在固定 C=S=0 的面内完成 14 次校正，然后重新读取原“只固定 S、C 非负”条件。G3/G5 归一化余力约为 `1.84251e-6/1.84264e-6`，两源、膜和两物理面的原 2% 核对通过。两源各 3002 个允许方向的实测谱均为正，最小值约 `0.00964795263`。G5 总能 `0.043882767670876045 J`，其中膜能 `0.0014322949179197098 J`、弯曲能 `0.04245047275295633 J`；到 B 的配准 RMS 为 `0.034731792595361785 mm`。
 

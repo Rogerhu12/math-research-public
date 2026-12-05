@@ -1,0 +1,101 @@
+{
+  "angle_deg": 90,
+  "h_mm": 0.00218,
+  "reference_bending_J": 8.093697245079847e-9,
+  "by_rule": {
+    "G3": {
+      "original_section_and_root_readings": {
+        "saddle": {
+          "source_state_sha256": "67352ccbb8a324a96dc752af8c661ad6926eee9fdf3a39fcf42c8f4491803f99",
+          "C_mm": 6.992494452505707,
+          "linearized_position_resolution_mm": 0.003527737588155453,
+          "membrane_J": 1.4202174109101867e-9,
+          "bending_J": 6.419467479190667e-9,
+          "relaxed_amplitude_force_N": 2.3133050889064845e-10,
+          "measured_radial_stiffness_N_per_mm": -2.047362627648863e-7,
+          "reaction_wall_derivative_N_per_mm": 0.0007088446667302591,
+          "root_continuation_dC_dh": 3462.233104959416,
+          "fixed_section_membrane_slope_J_per_mm": -7.722936909726466e-10,
+          "membrane_energy_position_scale_J": 2.724449482739517e-12,
+          "radial_residual_motion_scale_J_per_mm": 8.009201460683116e-10
+        },
+        "minimum": {
+          "source_state_sha256": "8f7dddcf336858c8fa669216e64207a991987f4bd2718c49550434bed2c9d0b8",
+          "C_mm": 8.052865587887288,
+          "linearized_position_resolution_mm": 0.007788663260851157,
+          "membrane_J": 5.182925464506364e-10,
+          "bending_J": 7.276906011745256e-9,
+          "relaxed_amplitude_force_N": 1.4426316192952388e-9,
+          "measured_radial_stiffness_N_per_mm": 2.975109159740282e-7,
+          "reaction_wall_derivative_N_per_mm": 0.0007773866227236165,
+          "root_continuation_dC_dh": -2612.9684021122775,
+          "fixed_section_membrane_slope_J_per_mm": -8.451874713397992e-10,
+          "membrane_energy_position_scale_J": 6.582880606555984e-12,
+          "radial_residual_motion_scale_J_per_mm": 3.769550837106527e-9
+        }
+      },
+      "barrier_J": 4.448633190496315e-11,
+      "delta_membrane_J": 9.019248644595503e-10,
+      "delta_bending_J": -8.574385325545887e-10,
+      "barrier_over_B": 0.005496416601449524,
+      "stationary_branch_d_deltaU_dh_J_per_mm": -7.662342812863375e-7,
+      "stationary_branch_d_ratio_d_log_h": -0.2228709172455962,
+      "stationary_branch_d_ratio_dh_per_mm": -102.23436570898909,
+      "summed_radial_position_scale_for_delta_membrane_J": 9.3073300892955e-12,
+      "relative_position_scale_for_delta_membrane": 0.010319407365349243,
+      "corresponding_scale_for_d_ratio_d_log_h": 0.0022998957849463472,
+      "measured_radial_residual_motion_scale_for_d_ratio_d_log_h": 0.001231035266284272
+    },
+    "G5": {
+      "original_section_and_root_readings": {
+        "saddle": {
+          "source_state_sha256": "a366f499c1a4eedd0df3661351c332869a3fedd4186aac60b0b58ecb7933de33",
+          "C_mm": 6.992494452505707,
+          "linearized_position_resolution_mm": 0.003527737588155453,
+          "membrane_J": 1.4202173643246664e-9,
+          "bending_J": 6.419467481864228e-9,
+          "relaxed_amplitude_force_N": 2.313386251384302e-10,
+          "measured_radial_stiffness_N_per_mm": -2.0473627255753468e-7,
+          "reaction_wall_derivative_N_per_mm": 0.0007088446706828219,
+          "root_continuation_dC_dh": 3462.2329586645346,
+          "fixed_section_membrane_slope_J_per_mm": -7.722936831065683e-10,
+          "membrane_energy_position_scale_J": 2.724449454990057e-12,
+          "radial_residual_motion_scale_J_per_mm": 8.009482125664128e-10
+        },
+        "minimum": {
+          "source_state_sha256": "a643da3ac7cd8b265d22b7b26206ba26a78e6ba3e0bf0c7406fe60c397d1ab8c",
+          "C_mm": 8.052865587887288,
+          "linearized_position_resolution_mm": 0.007788663260851157,
+          "membrane_J": 5.182925006142692e-10,
+          "bending_J": 7.2769060147417914e-9,
+          "relaxed_amplitude_force_N": 1.4426242652823687e-9,
+          "measured_radial_stiffness_N_per_mm": 2.975109112837627e-7,
+          "reaction_wall_derivative_N_per_mm": 0.0007773866197497393,
+          "root_continuation_dC_dh": -2612.9684333099176,
+          "fixed_section_membrane_slope_J_per_mm": -8.451874791292922e-10,
+          "membrane_energy_position_scale_J": 6.582880667225722e-12,
+          "radial_residual_motion_scale_J_per_mm": 3.7695316663097414e-9
+        }
+      },
+      "barrier_J": 4.44863308328345e-11,
+      "delta_membrane_J": 9.019248637103972e-10,
+      "delta_bending_J": -8.574385328775638e-10,
+      "barrier_over_B": 0.00549641646898489,
+      "stationary_branch_d_deltaU_dh_J_per_mm": -7.662342820744469e-7,
+      "stationary_branch_d_ratio_d_log_h": -0.2228709170604761,
+      "stationary_branch_d_ratio_dh_per_mm": -102.2343656240716,
+      "summed_radial_position_scale_for_delta_membrane_J": 9.307330122215778e-12,
+      "relative_position_scale_for_delta_membrane": 0.01031940741042073,
+      "corresponding_scale_for_d_ratio_d_log_h": 0.0022998957930811404,
+      "measured_radial_residual_motion_scale_for_d_ratio_d_log_h": 0.0012310376623003673
+    }
+  },
+  "identities": {
+    "stationary_energy": "For U(h,x)=h M(x)+h^3 K(x) on a smooth stationary branch at positive thickness and fixed material frame, dU/dh=(U_m+3 U_b)/h.",
+    "normalized_barrier": "For B_iso proportional to h^3 and R=(U_saddle-U_minimum)/B_iso, dR/dln(h)=-2(U_m,saddle-U_m,minimum)/B_iso.",
+    "position_scale": "The relaxed unit-amplitude tangent gives dU_m/dC=(3r-h*r_h)/2000 in J/mm when r is in N and h,C are in mm. The two measured root position estimates multiply the absolute slopes."
+  },
+  "interpretation": "In the measured K65/M9+24 space, the local stationary-branch estimate of dR/dln(h) is negative near h=0.00218 mm. Reduction of thickness locally raises the normalized energy barrier.",
+  "resolution_scope": "The root-position propagation and residual-motion estimates use a local linear model. They do not bound all discretization or transverse errors. No second thickness, adjacent displacement order, finite interval of monotonicity, critical thickness, or h→0 limit is inferred.",
+  "physical_updates": 0
+}

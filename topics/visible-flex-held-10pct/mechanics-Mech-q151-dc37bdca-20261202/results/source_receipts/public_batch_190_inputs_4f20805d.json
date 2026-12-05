@@ -1,0 +1,2333 @@
+{
+  "schema": "q151-public-engineering-batch-inputs-v2",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 190,
+  "request_sha256": "c99e9b1537062a682d1722386aa5d6c7932577cfba982f7cd217fcbd982cb49e",
+  "preceding_batch": {
+    "batch": 189,
+    "commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+    "run": 47498768423
+  },
+  "request": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "purpose": "Extension 190: continue four actual natural-A gripping histories from their measured chronological fields; correct H080 return135 using its original typed predecessor and previously accepted downhill trial; refine the actual H080 fixed/sync return310 angular rule and fixed/free outgoing50 material space; resolve H010 low30 in the combined radial/material space; read the original 225th-iterate H010 first5 force pair in its stored constraint frame. Existing accepted physical fields, controls, actual-source acceptance and engineering 2% comparisons are retained. The four gripping histories prioritize measured available disk for immutable G5 arrays without changing physical values.",
+    "jobs": [
+      {
+        "name": "contact-H080-soft-free-first-return-from-actual-4-chronological",
+        "script": "contact_639_first_return_primary_source_disk_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+          "--registration-sha256",
+          "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H080_soft_free_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "6bb7a082abcabcd7aa604a3cf0dcf1666a066176065547878ded47855b160b01"
+        ]
+      },
+      {
+        "name": "contact-H020-soft-sync-first-return-from-actual-2-chronological",
+        "script": "contact_639_first_return_primary_source_disk_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+          "--registration-sha256",
+          "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H020_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "996543ca0b82727ace506aa35d193e56f6e23ec5ea6c79e9ccee1207c71ef724"
+        ]
+      },
+      {
+        "name": "contact-H040-fixed-sync-first-return-from-actual-3-chronological",
+        "script": "contact_639_first_return_primary_source_disk_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+          "--registration-sha256",
+          "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H040_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "c94c985aaaf9a11d86b61994670c52aed08de8bf3963e073db7bf84086039b58"
+        ]
+      },
+      {
+        "name": "contact-H080-soft-sync-first-return-from-actual-6-chronological",
+        "script": "contact_639_first_return_primary_source_disk_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+          "--registration-sha256",
+          "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--through-index",
+          "144",
+          "--kernel-cache-mib",
+          "-1",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270",
+          "--resume",
+          "{task}/parameters/contact_H080_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+          "--resume-sha256",
+          "6dc4e843e662a366c41d95cfaa8f33283d1416c9b86e45a8155238ca29922a9d"
+        ]
+      },
+      {
+        "name": "H080-return135-actual-stopped-parent-and-measured-trial",
+        "script": "amplitude_H080_measured_return135_native_parent_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/H080_measured_return135_native_parent_4f20805d.json",
+          "--plan-sha",
+          "2befadf920ba752d2fe3f82aba51fcde50f02ab684491fff951cd76bea6465be",
+          "--minutes",
+          "270",
+          "--max-steps",
+          "65",
+          "--resume",
+          "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e"
+        ]
+      },
+      {
+        "args": [
+          "--plan",
+          "{task}/parameters/contact_H080_sync3584_pressure_angular2048_4f20805d.json",
+          "--plan-sha256",
+          "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--minutes",
+          "270",
+          "--tile-rings",
+          "4",
+          "--kernel-cache-mib",
+          "14000"
+        ],
+        "name": "contact-H080-sync-return310-measured3584-1024-to-2048-source",
+        "script": "contact_H080_sync3584_pressure_angular2048_4f20805d.py"
+      },
+      {
+        "name": "contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256",
+        "script": "contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.py",
+        "args": [
+          "--registration",
+          "{task}/parameters/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.json",
+          "--registration-sha256",
+          "ff1cbd0413988db5c9ab0cda84dfb31288dbbda2f39166f8f6be7011aa8bf75b",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--kernel-cache-mib",
+          "14000",
+          "--tile-rings",
+          "4",
+          "--minutes",
+          "270"
+        ]
+      },
+      {
+        "name": "H010-30deg-actual-wide-low-well-with-resolved-material-directions",
+        "script": "amplitude_H010_low30_joint_material_relaxation_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+          "--plan-sha",
+          "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647",
+          "--minutes",
+          "266",
+          "--max-steps",
+          "95"
+        ]
+      },
+      {
+        "name": "H010-first5-chord225-original-eight-controls-saved-source-readback",
+        "script": "amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--plan",
+          "parameters/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.json",
+          "--plan-sha",
+          "a052464ef15185f79a10844e18cc3988e4c70cd768b3454b80062bd1622308d6",
+          "--minutes",
+          "85"
+        ]
+      }
+    ]
+  },
+  "immutable_inputs": {
+    "revisions": [
+      "873d7127acbe8bc8d8a75f41974e5b8e1c4ee626",
+      "f47590508346c9214d7661e27990af040e835e80",
+      "71496c6e77076d05526a995a73d0618c3c8f9ade",
+      "c2c48e730556a542b075ed86d28ce1bfcbb9eb3b",
+      "a503c2823a037af06c7cda112c2d107d01b73504",
+      "1adbee4e0cb8b990200ef735427b8885bdb2fb04",
+      "846e042306e48a9464b0a4425bed34ab98b8febf",
+      "1d44720a2103e90663acf07c40491e3c4166d56a",
+      "74639ad0f8d02f1076904c2b00a25dc9cd63c550",
+      "cd3317272d9828e88bfa0a8c3068c03fa3a5134c",
+      "0bca859a33e4244e4e51971b922ebb78eb2b6948",
+      "13e8d45de4d64926e9b5e0fb578db9eb1a915150",
+      "f8d2c549db1fb4e017c8424f8f9574e2093828c6",
+      "e76024f5afba9f40008b3f203c5092e35fa62330",
+      "4d941dfd85aad5b4bc6d85dd08189ec3d1de6aea",
+      "904afefdc359db7f2a0de15ab35eeb3981b93d3c",
+      "0118cbc99b87ba87e01a863182f596fd31f4362f",
+      "078ce447a87419260bd13cabc7cb60c1da79be53"
+    ],
+    "columns": [
+      "path_relative_to_project",
+      "source_revision_index",
+      "bytes",
+      "sha256",
+      "git_blob"
+    ],
+    "rows": [
+      [
+        "scripts/receive_six_actual_30deg_low_fields_to_zero_4f20805d.mjs",
+        0,
+        7799,
+        "3791b84730fb945a682129c052014a346de2d84d9179e70d4fb05882ab7b8e22",
+        "abce2cf68160f92631de27272ae9d8f1c97893e6"
+      ],
+      [
+        "parameters/six_actual_30deg_low_fields_to_zero_4f20805d.json",
+        0,
+        10646,
+        "e8ab4ca4efc6a7eccb476b297f16a3fefd7ef01310b481015005d82e906f2902",
+        "034ba99cb1b04ab86fc9ca8b5fddb42127fe9c62"
+      ],
+      [
+        "results/source_receipts/six_actual_30deg_low_fields_to_zero_4f20805d.json",
+        0,
+        46321,
+        "48271e4ebbc54c6b5aef0d2f29bb3132a1791d88df75af50a9dc26756fc96253",
+        "f1476ba9cf4e9df3f88df15ef79bd28c253b7ecc"
+      ],
+      [
+        "scripts/receive_a90_h00218_local_thickness_derivative_of_normalized_barrier_4f20805d.mjs",
+        1,
+        5021,
+        "8016a7b591f1aa75d59c92b1984ccb84a3c442ff429bb08d70cbfc52232fb988",
+        "a90abada2135413e4376297153d3623d48abc5a0"
+      ],
+      [
+        "parameters/a90_h00218_local_thickness_derivative_of_normalized_barrier_4f20805d.json",
+        1,
+        304,
+        "405a37011d9613a4f9e7f475e2a34b76d4c98e1185fa6efa7fb5eae26d560a6c",
+        "ec75b5a995616f10d740a82402753868a1f1cd21"
+      ],
+      [
+        "results/source_receipts/a90_h00218_local_thickness_derivative_of_normalized_barrier_4f20805d.json",
+        1,
+        5933,
+        "8e3616aabbd8c33401361a2f4f89a4dbba7c1eb645fc6208ff22608b4309c916",
+        "e932ce47194fa9a8c5010331b06eb8e98bf8980b"
+      ],
+      [
+        "scripts/receive_two_H080_fixed_actual_local_refinements_4f20805d.mjs",
+        2,
+        4504,
+        "e56bf8fc1d645a8c7c6b62ff02bd691ca540df552975a801ec84662962325e76",
+        "ccf0353e6f9e984d8aa8d3a6d374180278522776"
+      ],
+      [
+        "parameters/contact_H080_fixed_sync_return310_pressure36_1024_actual_4f20805d.json",
+        2,
+        1366,
+        "add76b85b28cbb9e5598d05e15df11f52ce78ed54869a3daeceae60a2cbb6151",
+        "dcfe8ed8a49eea23c23e473b1e3de4d7f06f33d5"
+      ],
+      [
+        "results/contact_H080_fixed_sync_return310_pressure36_1024_actual_4f20805d.json",
+        2,
+        24164,
+        "1143ef4ca3bcd58a45b923e382d8c022513861147e55d2ab7f45f7a314d4bf52",
+        "0ed1294b739e63a02eb9f89f618a0cd1646c11fd"
+      ],
+      [
+        "parameters/contact_H080_fixed_free_out50_true_K20_fine_kp256_4f20805d.json",
+        2,
+        1530,
+        "a3267ff2eda756a82f7f469da39dfa9f900d7a445772ca7e036b5c16309400b7",
+        "6d05f2d1316749fc871e152ab4459dee10b2ac95"
+      ],
+      [
+        "results/contact_H080_fixed_free_out50_true_K20_fine_kp256_4f20805d.json",
+        2,
+        23366,
+        "0283020b79b8138c46a7358a57e484e84253079378ff58f7b483231a57254548",
+        "6a160aac9617cf156c6cdf180a51e886a678a6a5"
+      ],
+      [
+        "scripts/receive_contact_H060_sync90_mapped_polar_release_4f20805d.mjs",
+        3,
+        4277,
+        "77e26a22f9be6fe0a2fdbe10db628de0be19cd293126d4a6917acfbbb6ad5be0",
+        "e626b6d299bdf11ebf07f447ef82d4cb3208e9be"
+      ],
+      [
+        "parameters/contact_H060_soft_sync_return90_mapped_polar_641_release_4f20805d.json",
+        3,
+        974,
+        "057aa5c930b51750503cbc8b65d51f72768e199691566fe32a35cfc22db87c54",
+        "f75c28e043f8d77c807b23a5b5245aebbba13b8e"
+      ],
+      [
+        "results/contact_H060_soft_sync_return90_mapped_polar_641_release_4f20805d.json",
+        3,
+        14030,
+        "0bcf3fab213f397ab41a9fdb8c62cea996ff7478816e81402ca593fec87f3e5c",
+        "2714ae4e633fc8a09647a78b43c4d5be867a9811"
+      ],
+      [
+        "scripts/amplitude_H080_measured_return135_native_parent_4f20805d.py",
+        4,
+        17256,
+        "584c4610d1e9dccb79d5ed90dec32dfa83f534041095f01baa469e7aa6d8cc91",
+        "a8206e01ed657716153dc663e12730070ebcca38"
+      ],
+      [
+        "parameters/H080_measured_return135_native_parent_4f20805d.json",
+        4,
+        26558,
+        "2befadf920ba752d2fe3f82aba51fcde50f02ab684491fff951cd76bea6465be",
+        "1c9ced112c25d962fb70d816e40278325bc3d573"
+      ],
+      [
+        "parameters/H080_measured_return135_native_parent_4f20805d_job.json",
+        4,
+        651,
+        "c8616efeb7766f6bd9c198341b3e8b9fdda289784003d7dfee06e44b77671a26",
+        "b494fffe80d031deb605c2afef7c793b51489016"
+      ],
+      [
+        "REPORT.md",
+        5,
+        98669,
+        "4c6e94f731941e7e9a1d2813b010b0a48e5aab746bbfc7978051bb32fdcdc5f2",
+        "6da33ef0f2e7261c1bdc796a2c15c495805ce711"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        5,
+        29276,
+        "86a32820934841d4a074fbcbd52770b8e5ded3c252a22599b23679f1c7e225b1",
+        "210d07cac8db4c50fb51827d0559f322aa098241"
+      ],
+      [
+        "notes/section11_measured_comparisons_4f20805d.md",
+        5,
+        75784,
+        "ed232f467503f0dafb9b23d46799a11ce68d6d501207c4ef8b96abc1232a6fb1",
+        "fe445069bda2bdb14627a7c47a4a55890f0421c7"
+      ],
+      [
+        "scripts/contact_639_chronological_chord_and_halfturn_4f20805d.py",
+        6,
+        9791,
+        "0103ea71ddfa5fe64203ed480f4fa98e0b86305c3b91620d1f9e5749bbad4ada",
+        "4606bf513e75c71b052a500ce701b58604741635"
+      ],
+      [
+        "scripts/contact_held_639_recent_material_search_4f20805d.py",
+        6,
+        6680,
+        "1f61f4c689676a5f630a6c1df490ff1a6b46ce6fea7ef5b2bbb9c42b9c802ad0",
+        "44622749a306e9297f2ffc269e94f851912ed1ee"
+      ],
+      [
+        "notes/contact_639_chronological_search_cost_and_scope_4f20805d.md",
+        6,
+        4380,
+        "e2d7ef6f1f6a683734ad40eef1569f30182b7ccc937851e18608b5a857e74819",
+        "5ebe2d882b4ca409ba52e822366e24bf58f217cf"
+      ],
+      [
+        "parameters/contact_H080_sync3584_pressure_angular2048_4f20805d_job.json",
+        7,
+        536,
+        "3a47562c4e2691cba36a970217dec1d16a470d4e9dd380401b671a6ed9b5476d",
+        "b05fa77ee534ee09603a96d181a67843842e2e6e"
+      ],
+      [
+        "parameters/contact_H080_soft_free_actual_first_return_measured_resume_4f20805d.json",
+        8,
+        3244,
+        "6bb7a082abcabcd7aa604a3cf0dcf1666a066176065547878ded47855b160b01",
+        "26907a318b34b72b922d098cd2a54708a383c4c3"
+      ],
+      [
+        "results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json",
+        8,
+        21029,
+        "66d463bdbd6a6fbdc02f7e9faab7bb0cf497eee8308b339e8164dcdf3fe935dd",
+        "6eca1b1a47c788e5daf640d02a196c5f8561c9f3"
+      ],
+      [
+        "scripts/receive_contact_639_chronological_prefix_4f20805d.mjs",
+        8,
+        5514,
+        "884599594f25e8032300e76e8ac6759f0ce25e3dd1a3710898b8b5bc22145a30",
+        "72c5c5df3ac9fe252b4798f1c6e4ffc44cd610f0"
+      ],
+      [
+        "parameters/contact_H020_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+        9,
+        2820,
+        "996543ca0b82727ace506aa35d193e56f6e23ec5ea6c79e9ccee1207c71ef724",
+        "98ea00020f6e6b6d73eba266eb29d7ab95cbc3cd"
+      ],
+      [
+        "results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+        9,
+        18366,
+        "cd02514e88fb6d1383fe463d298b462b23ab6d9b91c0b341963d0b0891c61292",
+        "6b57527b24e3dfa3db11cc3e7014f2338891ac9c"
+      ],
+      [
+        "parameters/contact_H040_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+        10,
+        2963,
+        "c94c985aaaf9a11d86b61994670c52aed08de8bf3963e073db7bf84086039b58",
+        "9435b064edf8bf88853f71ca1260e6e813a5dc4e"
+      ],
+      [
+        "results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+        10,
+        19148,
+        "32c3fe06f08eeaa35ded11b4c2e9eeb755b1d7b31f6567e7f9ad056ba674a9fb",
+        "1ee9a31ead5bcf4fab2780ee611002512844c200"
+      ],
+      [
+        "parameters/contact_H080_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+        10,
+        3803,
+        "6dc4e843e662a366c41d95cfaa8f33283d1416c9b86e45a8155238ca29922a9d",
+        "9f5fbe1d67d9773c7c546a6cdf18f0a3acba80f9"
+      ],
+      [
+        "results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+        10,
+        25573,
+        "7b000a089142ce3702d3f2c954201090c2fbaaacc5a4b3869eb9921d734f53f7",
+        "d6e73882e4cfbff71b48637601c9f111b3d41fe4"
+      ],
+      [
+        "scripts/contact_H080_sync3584_source1024_measured_4f20805d.py",
+        7,
+        3868,
+        "df70764b35529e89d3a62b979dcc7f39adad4b230529872fc686134449540630",
+        "8a59fc215cb00630ef770138f93de960ba8279a1"
+      ],
+      [
+        "scripts/contact_H080_sync3584_pressure_angular2048_4f20805d.py",
+        7,
+        10101,
+        "05e9bdcbafead6a8b082694476a90686d74b10dc95311e2c64e0a35af5dc0c1d",
+        "6a77b114fecf7a7b214c055ae573ebf7d23d3fe9"
+      ],
+      [
+        "scripts/contact_H080_sync3584_pressure_angular2048_correct_4f20805d.py",
+        7,
+        11592,
+        "610a4e8dcdd613f8bff4d30745c3f3289424dca5e9d604317ed607b69da795f0",
+        "0661aa115bdfe824788b902f5ea956798ee58dff"
+      ],
+      [
+        "parameters/contact_H080_sync3584_pressure_angular2048_4f20805d.json",
+        7,
+        7425,
+        "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94",
+        "ff1e2a69eac612320a7bc2774dbbbd8bf9a856c1"
+      ],
+      [
+        "scripts/contact_H080_fixed_free50_phase_K24_chart_4f20805d.py",
+        11,
+        8333,
+        "d8823ddfa8f81112be900a8b3d1455251205cf06c46ac062326bbb169f811c0d",
+        "47c9ba4025f0398ea1e6a4b0f092ea0c3faf8e76"
+      ],
+      [
+        "scripts/contact_H080_fixed_free50_phase_K24_equilibrium_4f20805d.py",
+        11,
+        10839,
+        "41f4f6abc951fd543391334807301e08fd51568f2a58419ef16af3e6d60c87c4",
+        "d82a8e79b63d266fd732a160612b0d756e2b950d"
+      ],
+      [
+        "scripts/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.py",
+        11,
+        24838,
+        "f3d7edf270567466972466f08de7e92e743c6f0ff82b458a5cd863724b02ad4f",
+        "57a7287d9dfd80f987d555367e8dc22844e4c2aa"
+      ],
+      [
+        "parameters/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.json",
+        11,
+        7564,
+        "ff1cbd0413988db5c9ab0cda84dfb31288dbbda2f39166f8f6be7011aa8bf75b",
+        "cfbbe75198031db8821ed2188ab00637ae3cef37"
+      ],
+      [
+        "parameters/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d_job.json",
+        11,
+        570,
+        "784c538c4b7d2e3ef75e2e8b652c079510936bd42f392304d7b6ed0fa076538c",
+        "423634be817faeb833a22969320fe4c1efcdabef"
+      ],
+      [
+        "scripts/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.py",
+        12,
+        12043,
+        "b4459fabfc674406485e441eba3c293b7dc0d7e6132b38fcf2c570bd582743ed",
+        "421103b721102c3a9bb1e7953eb011c12eb3361a"
+      ],
+      [
+        "parameters/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.json",
+        12,
+        3161,
+        "a052464ef15185f79a10844e18cc3988e4c70cd768b3454b80062bd1622308d6",
+        "f883d54a89233dddb2302e2c77ec62d9412bea79"
+      ],
+      [
+        "parameters/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d_job.json",
+        12,
+        495,
+        "7919b946b6e99db704e78ef10a1a5cd77e4be05840546e251781ca5a5e7c6d8c",
+        "d4cfc112259346a83ad74b10cd60447d5c840a6d"
+      ],
+      [
+        "scripts/amplitude_H010_low30_wide_joint_geometry_4f20805d.py",
+        13,
+        9343,
+        "681e742ad2e7ccfb893a1260b979d2b996ebae3977d14ab93eca64287d52ebec",
+        "bb064bebe672dd14c2490212714740f7d1593d21"
+      ],
+      [
+        "scripts/amplitude_H010_low30_joint_material_relaxation_4f20805d.py",
+        13,
+        15360,
+        "38019f8b48a8c1cd73b62311964a06193198f44caccdd17f5e792f5505963e46",
+        "b837fe619d7e478cb3849bce9fa5e3f9beb6301d"
+      ],
+      [
+        "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+        13,
+        2726,
+        "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647",
+        "c8ea3ee661ad8d1380ad5caf370ef120f7f5a93e"
+      ],
+      [
+        "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d_job.json",
+        13,
+        500,
+        "36dc4ab22ba70c815ea764ecfc903529aae66b667c3f4048b1a80ba49c3bff0e",
+        "6c06b3dd7e678f9c68bca3d59703340d32c3baa6"
+      ],
+      [
+        "parameters/exact_restored_history_predictors_and_H080_return135_4f20805d.json",
+        14,
+        74816,
+        "44d08f0282d7ac8357264ca79041f01580f06ac77fec6280952a8d08b30fef2d",
+        "01d185a8979236811ceb44459b9d47b2eb9442a4"
+      ],
+      [
+        "scripts/contact_held_rule_priority_disk_budget_4f20805d.py",
+        15,
+        3293,
+        "8e540f1821d9eb7249c547b070430aef8582a29ff2546fdca9e92d5ce6d7c5c1",
+        "d9230c3c5d9404e29090007302f4fdbc993ba7ba"
+      ],
+      [
+        "scripts/contact_held_private_tile_descriptor_quota_4f20805d.py",
+        15,
+        9678,
+        "b7bea5e647c0dbbf5bf6788aa72c6da99447afaf0e2eb2c8dfde122e3ccb43e3",
+        "6dd36590d027683d83f20c8b5e56e7e9e829ff5f"
+      ],
+      [
+        "scripts/contact_639_first_return_primary_source_disk_4f20805d.py",
+        15,
+        9144,
+        "68fef94442ab3a99f49590e0bdfed10b6e920fdf37126dbc113701d20e196796",
+        "070077b12a42fb3af32ec4bd0fc032e972413c1d"
+      ],
+      [
+        "parameters/contact_H080_soft_free_actual_first_return_measured_resume_4f20805d_disk_job.json",
+        15,
+        801,
+        "fb298a4669610af43fed3df8e0db57ce9ddc8d79467a3bf32141e94dacf53352",
+        "eb1b10230af78c5053deca1ab8b08f296bd0f9ce"
+      ],
+      [
+        "parameters/contact_H020_soft_sync_actual_first_return_measured_resume_4f20805d_disk_job.json",
+        15,
+        804,
+        "e2f6f0cd4dda1c182a3ae1392256101e2106881289c384eb41a40a93921903e5",
+        "4bfa38123651b283ffaf26026d9384c8a17925c2"
+      ],
+      [
+        "parameters/contact_H040_fixed_sync_actual_first_return_measured_resume_4f20805d_disk_job.json",
+        15,
+        807,
+        "ff41e7d10060749f56e559b806a8358e9675158aeecd2994773bc44a4df3e1ae",
+        "8ecc3f9db13fab01a0d00a248e3a7528ed499bec"
+      ],
+      [
+        "parameters/contact_H080_soft_sync_actual_first_return_measured_resume_4f20805d_disk_job.json",
+        15,
+        801,
+        "8965de2cdf8f5aa2a1bb04df678cc274df26581d21d5ff7d6205de8210bdf88f",
+        "9340212aba0d693725f9532da905f7f7a8cba636"
+      ],
+      [
+        "results/source_receipts/rules_run150_attempt15_original_4f20805d.json",
+        16,
+        1548,
+        "309c1eaef9d0152abb39a2c5c59126f133ffcc950e0a303d56951203890ae042",
+        "c8ad42fcd6bfde813354ec7b96489268ae0f3c89"
+      ],
+      [
+        "results/source_receipts/rules_run150_attempt15_artifact_4f20805d.json",
+        16,
+        1398,
+        "15ae0bd51d6fa45fab625459177027859ef07f32f4751d021915035b25b93b46",
+        "9f89229c7e2401b37d78c8020681a31e57167dcf"
+      ],
+      [
+        "notes/AMPLITUDE_H150_H040_K17_RETURNED_4f20805d.md",
+        17,
+        5613,
+        "340a36eceae875e268ca26f0e42f56c8bb91f6b4a4b826aa617d02c13bd94080",
+        "94989f6f0768bf5667d0b81eab7162f0adb0046c"
+      ],
+      [
+        "notes/AMPLITUDE_H150_H080_K17_RETURNED_4f20805d.md",
+        17,
+        5831,
+        "261485374805584ccb222d80089852afc674bc0a1ccd8b0aca0800071210ec32",
+        "bac7834cd268199605a03f71888fd101d98da42a"
+      ],
+      [
+        "notes/AMPLITUDE_PHASE_RESOLUTION_4f20805d.md",
+        17,
+        7223,
+        "5e7bc8e914d030dee88ff444961c9278a42dca342668797117c42545b19ea4ce",
+        "4386f17d80ea161cddd338c789ea7e7378af3465"
+      ],
+      [
+        "notes/AMPLITUDE_SOURCE_ENDPOINTS_4f20805d.md",
+        17,
+        3475,
+        "df168bb911f0a7da25e87ed182576c7054004c78c380ca41ae32087ab31242c6",
+        "06b7d4fe6ba89274c0fda12ed433ce23804309b1"
+      ],
+      [
+        "notes/AMPLITUDE_SOURCE_FIELD_BANK_4f20805d.md",
+        17,
+        2542,
+        "6a2fb32aabb9e8fdcf26e5cf1dee47c04dc71cfe661fbd75c68c6d34ad326b3f",
+        "68d015f9143abcbc915691f29aa857dfa602535d"
+      ],
+      [
+        "notes/AMPLITUDE_ZERO_PHASE_4f20805d.md",
+        17,
+        5541,
+        "7640ce9f11a52cb6dec782a17865948d06cf9c1068419fe60f3cf783232c2ba1",
+        "92359f26d17bfcaf4134fdfb350b67b85a561b2b"
+      ],
+      [
+        "notes/H060_actual_zero_face_received_and_continuation_4f20805d.md",
+        17,
+        3739,
+        "71dd871c9fb4f47dcbc8f23677aa7c3a2763b186bf6db8ba9828cdbe128cca12",
+        "756c4b169eb861f32d0acdf3a6b6a1ddb990ea37"
+      ],
+      [
+        "notes/HAND_RESULTS_HISTORY_4f20805d.md",
+        17,
+        14303,
+        "75a1ac6cc8279a514a230147e90a36afe3cd5266896706f63afea61e579811d9",
+        "ca22c5533fc9699d5d52bc05f31059bc512db146"
+      ],
+      [
+        "notes/MATERIAL_SLIDING_RECOVERY_4f20805d.md",
+        17,
+        4364,
+        "6ba83407b9c4c2c4599227d92285e1181b8e20ca52493f1e5036798f4e3f6005",
+        "1acc190bca7a622cf06adcc319aba579a1383716"
+      ],
+      [
+        "notes/canonical_F5_geometry_received_4f20805d.md",
+        17,
+        3884,
+        "3d9fc05f213fce1aa9c2f6ba9089a9058ca53c1b5f3e886db58101e2c28b3e62",
+        "ae248dba90c71481a8c828442e0771ee2b5ac473"
+      ],
+      [
+        "notes/canonical_runtime_recovery_4f20805d.md",
+        17,
+        4576,
+        "cf5e80849e9de3b996896b02853b087681dd8d7bd4b525c5813fea08ead1a2a1",
+        "2b8ee2b092f8ff1ed7c20006b4749969b848b744"
+      ],
+      [
+        "notes/global_4f20805d/GAPS_before_batch152_measured_paths_4f20805d.md",
+        17,
+        29565,
+        "bd1eb51182682a8bcb3871035af524203894cac40824fa9f417f8429765e9271",
+        "e275ba212ea26296253e39d118f715dc48b9025f"
+      ],
+      [
+        "notes/global_4f20805d/GAPS_before_batch75_fixed_phase_first_point_4f20805d.md",
+        17,
+        29817,
+        "6f73285a42057775dba962fae0b3040c0c57d4d367305b24ac0aea21c3d8550e",
+        "dd2bca0d7f129d3035db9a3a39e2ceb68385a4d6"
+      ]
+    ]
+  },
+  "already_published_scientific_inputs": {
+    "revisions": [
+      "a401e240c8df2316cc9ea8902ca8b57e98620a81"
+    ],
+    "columns": [
+      "path_relative_to_project",
+      "source_revision_index",
+      "bytes",
+      "sha256",
+      "git_blob"
+    ],
+    "rows": [
+      [
+        "parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+        0,
+        5335,
+        "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+        "10f4703e68e1cc35b981645f1a5c0e1167d1e96d"
+      ],
+      [
+        "parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+        0,
+        3415,
+        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+        "947c192a19bbc7ac2a6c6cecbe5e7f1875f14afa"
+      ],
+      [
+        "parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+        0,
+        3295,
+        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+        "5724c3a3cf2cf24910fea0ae7dc3dc977265bc78"
+      ],
+      [
+        "parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        0,
+        5324,
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "9c618cd4a1d71ce585eb15bb6e25a706d39064a8"
+      ],
+      [
+        "scripts/contact_two_synchronous_histories_from_natural_A_4f20805d.py",
+        0,
+        24122,
+        "c5df379527de09e2ca81bb50ab1d6fd7156d1fcfd631b653eab152955f764eee",
+        "0cb3eddf0ae4ede6bb6309a1418ccf15d1491a1b"
+      ],
+      [
+        "scripts/contact_H080_compliant_natural_A_first_return_4f20805d.py",
+        0,
+        22020,
+        "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058",
+        "97eb68ae29caec8690387c8b0f2601b11d2b0070"
+      ],
+      [
+        "scripts/contact_held_private_tile_capacity_4f20805d.py",
+        0,
+        9517,
+        "ae7610560dcdc9e1aba8b59de3af49cc29e8fac39392e8c8ae8fc39a2215ab58",
+        "2310081eb26ebb23224850d110b405be88c4c90e"
+      ],
+      [
+        "scripts/contact_held_source_event_continuation_4f20805d.py",
+        0,
+        14781,
+        "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+        "f0db4a9737fda9d7eaff83f6dca72c9af256305c"
+      ]
+    ]
+  },
+  "job_source_identities": [
+    {
+      "name": "contact-H080-soft-free-first-return-from-actual-4-chronological",
+      "script": {
+        "path": "scripts/contact_639_first_return_primary_source_disk_4f20805d.py",
+        "bytes": 9144,
+        "sha256": "68fef94442ab3a99f49590e0bdfed10b6e920fdf37126dbc113701d20e196796",
+        "source_commit": "904afefdc359db7f2a0de15ab35eeb3981b93d3c"
+      },
+      "parameters": {
+        "path": "parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+        "bytes": 5335,
+        "sha256": "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+        "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81"
+      }
+    },
+    {
+      "name": "contact-H020-soft-sync-first-return-from-actual-2-chronological",
+      "script": {
+        "path": "scripts/contact_639_first_return_primary_source_disk_4f20805d.py",
+        "bytes": 9144,
+        "sha256": "68fef94442ab3a99f49590e0bdfed10b6e920fdf37126dbc113701d20e196796",
+        "source_commit": "904afefdc359db7f2a0de15ab35eeb3981b93d3c"
+      },
+      "parameters": {
+        "path": "parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+        "bytes": 3415,
+        "sha256": "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+        "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81"
+      }
+    },
+    {
+      "name": "contact-H040-fixed-sync-first-return-from-actual-3-chronological",
+      "script": {
+        "path": "scripts/contact_639_first_return_primary_source_disk_4f20805d.py",
+        "bytes": 9144,
+        "sha256": "68fef94442ab3a99f49590e0bdfed10b6e920fdf37126dbc113701d20e196796",
+        "source_commit": "904afefdc359db7f2a0de15ab35eeb3981b93d3c"
+      },
+      "parameters": {
+        "path": "parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+        "bytes": 3295,
+        "sha256": "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+        "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81"
+      }
+    },
+    {
+      "name": "contact-H080-soft-sync-first-return-from-actual-6-chronological",
+      "script": {
+        "path": "scripts/contact_639_first_return_primary_source_disk_4f20805d.py",
+        "bytes": 9144,
+        "sha256": "68fef94442ab3a99f49590e0bdfed10b6e920fdf37126dbc113701d20e196796",
+        "source_commit": "904afefdc359db7f2a0de15ab35eeb3981b93d3c"
+      },
+      "parameters": {
+        "path": "parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "bytes": 5324,
+        "sha256": "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81"
+      }
+    },
+    {
+      "name": "H080-return135-actual-stopped-parent-and-measured-trial",
+      "script": {
+        "path": "scripts/amplitude_H080_measured_return135_native_parent_4f20805d.py",
+        "bytes": 17256,
+        "sha256": "584c4610d1e9dccb79d5ed90dec32dfa83f534041095f01baa469e7aa6d8cc91",
+        "source_commit": "a503c2823a037af06c7cda112c2d107d01b73504"
+      },
+      "parameters": {
+        "path": "parameters/H080_measured_return135_native_parent_4f20805d.json",
+        "bytes": 26558,
+        "sha256": "2befadf920ba752d2fe3f82aba51fcde50f02ab684491fff951cd76bea6465be",
+        "source_commit": "a503c2823a037af06c7cda112c2d107d01b73504"
+      }
+    },
+    {
+      "name": "contact-H080-sync-return310-measured3584-1024-to-2048-source",
+      "script": {
+        "path": "scripts/contact_H080_sync3584_pressure_angular2048_4f20805d.py",
+        "bytes": 10101,
+        "sha256": "05e9bdcbafead6a8b082694476a90686d74b10dc95311e2c64e0a35af5dc0c1d",
+        "source_commit": "1d44720a2103e90663acf07c40491e3c4166d56a"
+      },
+      "parameters": {
+        "path": "parameters/contact_H080_sync3584_pressure_angular2048_4f20805d.json",
+        "bytes": 7425,
+        "sha256": "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94",
+        "source_commit": "1d44720a2103e90663acf07c40491e3c4166d56a"
+      }
+    },
+    {
+      "name": "contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256",
+      "script": {
+        "path": "scripts/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.py",
+        "bytes": 24838,
+        "sha256": "f3d7edf270567466972466f08de7e92e743c6f0ff82b458a5cd863724b02ad4f",
+        "source_commit": "13e8d45de4d64926e9b5e0fb578db9eb1a915150"
+      },
+      "parameters": {
+        "path": "parameters/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.json",
+        "bytes": 7564,
+        "sha256": "ff1cbd0413988db5c9ab0cda84dfb31288dbbda2f39166f8f6be7011aa8bf75b",
+        "source_commit": "13e8d45de4d64926e9b5e0fb578db9eb1a915150"
+      }
+    },
+    {
+      "name": "H010-30deg-actual-wide-low-well-with-resolved-material-directions",
+      "script": {
+        "path": "scripts/amplitude_H010_low30_joint_material_relaxation_4f20805d.py",
+        "bytes": 15360,
+        "sha256": "38019f8b48a8c1cd73b62311964a06193198f44caccdd17f5e792f5505963e46",
+        "source_commit": "e76024f5afba9f40008b3f203c5092e35fa62330"
+      },
+      "parameters": {
+        "path": "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+        "bytes": 2726,
+        "sha256": "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647",
+        "source_commit": "e76024f5afba9f40008b3f203c5092e35fa62330"
+      }
+    },
+    {
+      "name": "H010-first5-chord225-original-eight-controls-saved-source-readback",
+      "script": {
+        "path": "scripts/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.py",
+        "bytes": 12043,
+        "sha256": "b4459fabfc674406485e441eba3c293b7dc0d7e6132b38fcf2c570bd582743ed",
+        "source_commit": "f8d2c549db1fb4e017c8424f8f9574e2093828c6"
+      },
+      "parameters": {
+        "path": "parameters/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.json",
+        "bytes": 3161,
+        "sha256": "a052464ef15185f79a10844e18cc3988e4c70cd768b3454b80062bd1622308d6",
+        "source_commit": "f8d2c549db1fb4e017c8424f8f9574e2093828c6"
+      }
+    }
+  ],
+  "replayed_originals": {
+    "revisions": [
+      "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+      "0ae8a9e18eb523b497b6b56be7aa55b6d5c941b5",
+      "9b4434f92e4495a5bdb7207ff99653435f9b2503",
+      "5c1a04f681391744399a46877df55e90a78479af",
+      "399e1de0f9bf6eda711aed9ba87a36f4c24263ef",
+      "e55d1eb44c18fa7dcf0208e27c3c1e614fbb8eb3"
+    ],
+    "columns": [
+      "path_relative_to_project",
+      "source_revision_index",
+      "bytes",
+      "sha256",
+      "git_blob"
+    ],
+    "rows": [
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h010-well30/point_result.json",
+        0,
+        9869,
+        "57274814cc0df8b3f5d047ab1c81a073369b98086af8476d1d05753f92fcf708",
+        "43782bd7c7194945c7d3e141e847b1da7c8d0d1c"
+      ],
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h010-zero90/point_result.json",
+        0,
+        9861,
+        "59da90c9aa0b822543ae86d5c3e32bc258cad7e42d6207fb542cb0664e2b51ae",
+        "e9a050b7208f9d833581727c0f16496a145703ea"
+      ],
+      [
+        "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/points/cycle_006/point_result.json",
+        0,
+        8525,
+        "fa654cde74c6a4b33dabcb204ec6ba07b221081641753227f5e65fcd9ff86080",
+        "5d230635e2401115cdf7d93dfab3a6a91eca522a"
+      ],
+      [
+        "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/points/cycle_009/point_result.json",
+        0,
+        14920,
+        "ad3d18ee49b60259e8f745e8718d53af0bfb28bc0d3616fbdd6319df785a6d62",
+        "8746bd6a3ef1148be5d75fb7e5497d6fd1d34cf0"
+      ],
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/source.json",
+        0,
+        25581,
+        "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+        "5678c33afb814b38def8a7997ce42e497d30499c"
+      ],
+      [
+        "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/source.json",
+        0,
+        23383,
+        "05900026907e683714d00b390e77b1a8d349c30c9e996d88c4a06d130dfa004e",
+        "7dd8610377356034d3e3d3748bed2261c18cfc00"
+      ],
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h020-well30/point_result.json",
+        0,
+        9920,
+        "abe7e73d3dd4763edd902dd0c82c38134fdd38fbe9361a1c84cd622ad2d1a2c4",
+        "568f17f2029e909f580b69ef2a50d4533c38e015"
+      ],
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h020-zero90/point_result.json",
+        0,
+        9833,
+        "41ca7a71d09461a6228707ab4c0d4427ce02ab1cad54f8213a9da227e646dec9",
+        "176665d410a58ebf7cf76307d1e4298021f85c82"
+      ],
+      [
+        "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/cycle_006/point_result.json",
+        0,
+        8562,
+        "7eeea5263504886b988435e1ea51aaccd5b80d218dcf36fffed32a0004a1af15",
+        "2f78154e7e53345d461eaad865fa706188f3ce9b"
+      ],
+      [
+        "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/cycle_009/point_result.json",
+        0,
+        8674,
+        "ccf05c557d75081f3cb8f7f7940b061efd54db44e0e82daf5468cf20333af2e0",
+        "cb13b4dadbef69470a096b73f688963febcdfd1e"
+      ],
+      [
+        "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/source.json",
+        0,
+        23384,
+        "2a6cfcb43d101e2e86333011f82757eb3aafeec3be9f036875cec05d6803440e",
+        "757fec77bba54b24cb645db7a1b3d69269bacdb5"
+      ],
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h040-well30/point_result.json",
+        0,
+        9869,
+        "d6660a895b6dbfcbeee071426ce892a051414418ef5d203b57f6e944d23bef5f",
+        "756b5e84efa9920e3a4f0626a055a07b117f99de"
+      ],
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h040-zero90/point_result.json",
+        0,
+        9790,
+        "536a7a45c254bcadd9ed5d048dc326b3d04fdc55b66bd2ed9dd06d11127968ff",
+        "9e48844669f4055ac5c78158b2224583e53bca1d"
+      ],
+      [
+        "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/points/cycle_006/point_result.json",
+        0,
+        8548,
+        "cdb18e2c146944d6a6b3528ec4099c1e06c3a1dcef5402566534e0fc83acf262",
+        "d6bcc39f9c28db692d62c77c122542b1a32af739"
+      ],
+      [
+        "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/points/cycle_009/point_result.json",
+        0,
+        14868,
+        "054d20318fa15a842cf764c4bc37c7b4d156cf1df3de9374ac1872937e5c59dc",
+        "44f322f5ad5c077b084947a2e6c188d9f26665e3"
+      ],
+      [
+        "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/source.json",
+        0,
+        23364,
+        "8991953284e85e23fe69a4b181b4f9c5971cfd7f782f3eb8767fff6b76288f69",
+        "624134e4344bac064df8969f014e4d6bf5da7fb8"
+      ],
+      [
+        "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/output/points/phase_forward_from_A_a30/source_result.json",
+        0,
+        7500,
+        "6bc6bec0d5c33680405a7fa944b9e0dc499b7730445921959a24cf3fc18db0ff",
+        "0b43f2faaee60399fb186fa4efc111ff35ac80a0"
+      ],
+      [
+        "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/zero90_local_result.json",
+        0,
+        14839,
+        "36424a5299556c6e1a00dbd766bc6a81c96255de451397b8f8e06ea014881737",
+        "8773ef30af4e0c6b0e4bf6d41c8e6f2fd3a51770"
+      ],
+      [
+        "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/points/cycle_006/point_result.json",
+        0,
+        8521,
+        "6c257a7109fccff4efebe057e58a6baee0f8411e7ee6aaef4463f29a9d293fd4",
+        "81cf568fc07e5722c4a9a268f9a7e68a24649cf5"
+      ],
+      [
+        "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/points/cycle_009/point_result.json",
+        0,
+        14839,
+        "bdece86196db6ae95a89bcaf624a50e0c79e1482cc20e0b378ef3de281404a34",
+        "c73cc480ede6dda061f983154f05c390f8376c1f"
+      ],
+      [
+        "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/source.json",
+        0,
+        16652,
+        "0a24b741925d03a871eb1278fcd8e360977fa8eadc35b7419dbe42ea78c48514",
+        "e18704c28b58a858cae8acb0891e51fabd7e2b06"
+      ],
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h080-well30/point_result.json",
+        0,
+        9784,
+        "0b0e3f84bac12cbdf17dba1d9715226de881d0d7549523c8cfc2d0f009fee63f",
+        "265a869b798412175c0b86377bb2d89974efd59e"
+      ],
+      [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h080-zero90/point_result.json",
+        0,
+        9690,
+        "a2fca410ee6022b277d9e3ad74701b11d865b3224468dea0b63ecfca6596c061",
+        "fca58fc0ddf0d120d9bd8ffa3f320bc7b5625ec9"
+      ],
+      [
+        "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/points/cycle_006/point_result.json",
+        0,
+        8515,
+        "a6e15e19dba78e75bc2bcc1723e9413001ceaafe8939ee471981c6356c772cb4",
+        "f4507ed149bb98b3075933ddb6a30f780767fc2e"
+      ],
+      [
+        "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/points/cycle_009/point_result.json",
+        0,
+        14668,
+        "8c54e4597b5b3a1f16242eb253ba0597460346f292a95ff6c719052bd2c2f2c1",
+        "0bb9b607e5580274ca36c27b98dace6794e4f1c1"
+      ],
+      [
+        "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/source.json",
+        0,
+        23378,
+        "20a4b4a1775e3ef7016c969f1085187572f6fffeb403706aa953fa8b9e3c4c25",
+        "b3fdf7f898259048f509ce0fc7d5d09bfe46682a"
+      ],
+      [
+        "results/runs/47122671430/extension-1-D150-h060-actual-zero-well-L2-source/output/points/D150_h060-well30/point_result.json",
+        0,
+        9758,
+        "e9dfc0536b1830a8cb4b28b5003fea17624ecd654d19aa282497f06713cb319c",
+        "9d92c8ff3b0e5ef7663f10de3051cbf0b530690c"
+      ],
+      [
+        "results/runs/47122671430/extension-1-D150-h060-actual-zero-well-L2-source/output/points/D150_h060-zero90/point_result.json",
+        0,
+        9780,
+        "59c3ed6eb00d31655e735895e67bf1fc5af868848ea70cb8d4625934e4fe45f0",
+        "ae93143b8481cbf61a4e5989a0f4b4beed8c77f2"
+      ],
+      [
+        "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/points/cycle_006/point_result.json",
+        0,
+        8544,
+        "e8e261a44398a8e39b7997e175c0958a9ed8a5f9617ab97d1066107fb2d0c060",
+        "cc0791eca75d3b17e88f99d633002d3221a2bd5e"
+      ],
+      [
+        "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/points/cycle_009/point_result.json",
+        0,
+        15243,
+        "757541be5c70fe5762cc63c9a97896d092d6b9575da8909099a23ac5b8b95d36",
+        "c106c084504e447c4fccb8c88937737b61f4b5dd"
+      ],
+      [
+        "results/runs/47122671430/extension-1-D150-h060-actual-zero-well-L2-source/output/source.json",
+        0,
+        9869,
+        "e5b1da12423d63e449ba49272116771c48d780035183dcd1ad27e73064e731b2",
+        "a8c1b583bb1d6fb1682bbb35efcac742ce159414"
+      ],
+      [
+        "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/source.json",
+        0,
+        26573,
+        "f878a34aa3446cac033803f994abf6ec2654cb9026df9b14161d9c17edae0156",
+        "0aba1b944183edfd9e3b2a0ca7c094d631b13602"
+      ],
+      [
+        "results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json",
+        0,
+        45742,
+        "d2daf7437591969b92a8c4e843a96d9e7b3c470d76eb9d471789b2e56c0bc624",
+        "e95bca7865fb90f2585a71c695ae1e0ddd6e1bf2"
+      ],
+      [
+        "results/source_receipts/H020_static_at_zero_and_H010_H020_fixed_angle_release_4f20805d.json",
+        0,
+        17542,
+        "47420381a2d34dcd23e7004fbd6c4dad3ff213dbc3b600897907b903a02d95dc",
+        "94fc5e0a6d92194404eab71583bdd3897fdd2b35"
+      ],
+      [
+        "results/H060_L2_fixed_125_summary_4f20805d.json",
+        0,
+        10362,
+        "dd6b9bf2898c152de0e84beb783df05fc3f99d1244ebf353f35ea1506f3a7e48",
+        "cc578b184e2be7c39dbb6887f3c8153fd2ac5c4b"
+      ],
+      [
+        "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/output/path_source.json",
+        0,
+        4933,
+        "c568b2630f39e90707cf09fdd6de6977e620010249116f7a550760595bd44343",
+        "6e053b6a59f3b46f8fd85b309eee2867deee472d"
+      ],
+      [
+        "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+        0,
+        18982,
+        "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e",
+        "75e411e912b6e3202f4c6b3761fbfc14eda63429"
+      ],
+      [
+        "results/runs/47468647546/extension-1-contact-H080-sync-return310-measured3584-first-1024-source/run.json",
+        1,
+        5650,
+        "8ca4566af4cbd9ac29fc77b0f09e6ca8c6db3114f63aead0f7e8e7f087b7d2af",
+        "c78d77c5e58a9fc2da0771a9abc64c6e23ccade9"
+      ],
+      [
+        "results/runs/47468647546/extension-1-contact-H080-sync-return310-measured3584-first-1024-source/output/angular_summary.json",
+        0,
+        15791,
+        "e3b48f4d8c274e787ed13ed785d53ff71faca5c755675bbefd94fc60abd0b5d9",
+        "36e60809f5fe20f5015787d07df5c46ae6a13243"
+      ],
+      [
+        "results/runs/47468647546/extension-1-contact-H080-sync-return310-measured3584-first-1024-source/output/field/terminal.json",
+        0,
+        38730,
+        "e104ede1299ca4332cbae676f5013d04519425c233c8e359638b1e687436a596",
+        "74ab52baf4e973325c07b0e73936771b07933faf"
+      ],
+      [
+        "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/run.json",
+        1,
+        26751,
+        "14344d7ff29a9b20f459b7741d67c7989614b428b6b5daf626c3809b9d439947",
+        "6095e8b2bc5892ea5235f13fd3a7ed1e44580dd5"
+      ],
+      [
+        "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/radial_space_summary.json",
+        0,
+        24599,
+        "7baadab2c0391638a851cd38d040089e1081ca8d626339ddd6170530526f265a",
+        "ff1f88c6961dbf2c96308aea31d01d8d55b0ecac"
+      ],
+      [
+        "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/field/terminal.json",
+        0,
+        26860,
+        "d974cec043c5d6e03e03eafb08d6929abdd8686090163361ce10d3ac86cfd52d",
+        "dd5abdd62ff92242610ce769127cbf304594ae9f"
+      ],
+      [
+        "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/field/spectrum.json",
+        0,
+        39653,
+        "a425268c70b69429a9ed03f791a84a6e78fe817bb336c794b0729146b5c65cdb",
+        "f42e18d732a20dc3dbc8747f422f773f46ce3a20"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback/run.json",
+        0,
+        3012,
+        "ba8ad90e93e91d516f192a54cd3b3a7b12ed95c746ee5033c22f22fc56dbb429",
+        "aa536a9aad0bb98d433f53af154496df6915653e"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback/output/mapped_polar_release.json",
+        0,
+        32101,
+        "00727535df18fab9167e58eb78d4802b5329e7d898ccc1c270667dedc34f9847",
+        "f8af24ca2db2f55c2e91ff9d907e972100cbb6ff"
+      ],
+      [
+        "results/runs/47494052375/extension-1-contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback/output/both_native_outer_bands.json",
+        0,
+        9686,
+        "c3ecf3428a5efdbef13135f8f30c06e13380df3118df642aaa7b62fdf98b6a7f",
+        "eb6ee218fcf5b9f66eee357e62e0a2df9722e50b"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/run.json",
+        2,
+        11460,
+        "f1b7e300d6b94865f940538e733b649a001fb0ece1265de6dcd0d1c452e8a784",
+        "8435e9b2b5a83bc2c7e359e4038b3258cb369e85"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/failure_execute.json",
+        2,
+        5412,
+        "ed0c8b2652f767f1a8b4ce04ddca9ef64669e1153fa01752c8034f1914ac40b2",
+        "1e229b11ae6c6799c7693e3acc57016b3296aa31"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/fixed_geometry_cache.json",
+        2,
+        20994,
+        "59e5104f0f516b00c29b9915814062350ff52537619b52cfc902ea556e84294f",
+        "da5bdf0ab5cd2576c5cc23a5f9a608a78f3e613e"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/node_time_000.json",
+        2,
+        412,
+        "eb5124274339a21eaed7c0186cbda309a48430b248b2f9f3223574e811cefdbc",
+        "06e29a27310b3d1040ee7ae8ca6ae0a6402e687c"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/node_time_001.json",
+        2,
+        416,
+        "604d7560a3c7f1c2738facc67ea8f5fed8fe3b2f620038f77e9576e6bd95ea90",
+        "2bc07c40f22e78ed7e19b426879b53167cd31764"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/node_time_002.json",
+        2,
+        417,
+        "0fc2f5cb0a37d0acbaf5be2b635857109528c40ebf122de8b7a0f75c33053c61",
+        "d7b21adc2a76259269986d2eac67821f1db3c33b"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/node_time_003.json",
+        2,
+        430,
+        "11d65966790f2979e8607d0c6eff7af88cdf1d703118a939ad3d0119aa7bb9ae",
+        "1922662337d0d7608e6b8b940540ea2066fdfd16"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/node_time_004.json",
+        2,
+        412,
+        "676bdb7ef2af70a902026b368743e50f9409166e49ee6660dd7c71b137a3611d",
+        "fad32fb8dee467159726d141587fc4ce4dd6d4c6"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/physical_000.json",
+        2,
+        11509,
+        "b983e82b27e9188a59e9bd846f34fc17348ca33182fc67d6b65086eb1ad525ff",
+        "63f41bd7b1408d6854f6f286390eb7837498f3d3"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/physical_004.json",
+        2,
+        18135,
+        "b19901ce1c04fa88b49478b336ca12eded44714d3f50da836a52990b24c8cb94",
+        "c9b84d5f63006b420ce466d5b8a2066619f2d79b"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/source_path_progress.json",
+        2,
+        9005,
+        "746cf6ad918853bca58e7fa14a78697140c3042657c86d4b026078e79420eba9",
+        "f8d32224d72032120614e5c1d459da4654f7428a"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/source_step_000.json",
+        2,
+        3921,
+        "198bc6b6eff59b5d50966134e5067360e1aa0bf02ecdd8b656fb5d55a7dac971",
+        "0bddc94e9e836be2c2873c85cfd294bbb52cd541"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/source_step_001.json",
+        2,
+        4622,
+        "ab0be898205a83fd9bef857c2f686f3530363cbe4831cdc3f942bd6341d42c76",
+        "f08ae35f4006e07323c5b3682d8fcd68e89fdb27"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/source_step_002.json",
+        2,
+        4614,
+        "114a8d8f1d25ef3df24355921bbbfd3726b7636ad084b94ca612d020c9267167",
+        "8c9f5af08e479cc0189e80fdd82e5d2ee7c953d0"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/source_step_003.json",
+        2,
+        4639,
+        "d805359f72f2ee94f91fe503f813b2827963f566f516a5169b0fecaa9c7819de",
+        "d10086c0f19c3a7bac958b0298e6c13f401e609e"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-free-from-natural-A-phase635-out360-return0/output/source_step_004.json",
+        2,
+        4601,
+        "43d180f458aea91d53c5974d2dafd3c8d07057c7f368fbc2c1d5376e19faaaa8",
+        "e80b329511645b180862d22515fc699a7b33dd99"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/run.json",
+        3,
+        8205,
+        "ab38f9c029d8a98402f150802ee9de8049e9214428bea2cebe5c63699656bd16",
+        "40a41bae47cffc207c75cf890aab0cb0659d9751"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/failure.json",
+        3,
+        5139,
+        "7f2cae53ea7c12e348e6dcfe9f02bfa207da0bac233e2b2a9782e073537f80be",
+        "8bf0df6421372078a09b900cd906cab32c8a9ef6"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/fixed_geometry_cache.json",
+        3,
+        20999,
+        "453d09862cc9e59d8cdb1a0b198d54192cc332423123d6f31f1b9ae8ba5892a0",
+        "e7dd6d0499a112d69779636f4f2f400fa5e12837"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/node_time_000.json",
+        3,
+        412,
+        "c1cf8487aa41d895ccbc2351845a8856d32b35029f09ca725d98d659279adf1c",
+        "231dce14b43c84280d409fdecfe40cd4548b9f62"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/node_time_001.json",
+        3,
+        412,
+        "c6baab71acbd5ad65b53c8d51942f80c69ecb87af7fd18e98dd8e8ad63ca9c34",
+        "b786a6f63bcab665c1a889a5c5279ee8a85533db"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/node_time_002.json",
+        3,
+        412,
+        "0552ac7669617eb657394287b5e0e12432600841afce50cbf5bde91d006f5a7d",
+        "d6b8b9aa28e0fa4aae8e4226266b6c692b1d6455"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/physical_000.json",
+        3,
+        11452,
+        "d3869d9bb87f4bc411afffaa62cf71a43441a0843e5672baad65b2536beb02ea",
+        "5230f7d3005819b2bb0aace4b41ce1660c76db9c"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/physical_001.json",
+        3,
+        18334,
+        "82073f895ee18a7d64a94133bca447affed36c2bd89cde5be5e005a00ae0287a",
+        "658bd0c81b595bd8801300dcee7a53904f6715f8"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/physical_002.json",
+        3,
+        18269,
+        "15cac0eb9686f76d3b6fb98a3f9aecae29c00fa74a9e971d4734afba93113c0f",
+        "67971e1a8b1c99a96c67d8d2978018174633befe"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/source_path_progress.json",
+        3,
+        7172,
+        "9366f1f330f31b0a274be939271db14be351132fd09df41ab322b9394125d58a",
+        "d0329653662325a53a3ddaf4604238fe488dd6b2"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/source_step_000.json",
+        3,
+        3902,
+        "abd277d004e2532110fe03753a2d59942dd44a7fdc9f3a1612db4fabea883bcf",
+        "3610e890b0e03654851ef67000cbd7cc2f2c94dd"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/source_step_001.json",
+        3,
+        4645,
+        "15c36a3aa3a6cc96383b694b8ea88472526a95b1b2c269624ad30c91510e9f00",
+        "d1866f938430a7a55ad71b8ada28ea16303f94d8"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H020-soft-sync-634-from-natural-A-to-first-complete-return/output/source_step_002.json",
+        3,
+        4640,
+        "10a4b2fa6c9172a45cb9f77071a1e1f580e1ff834cd7fdc8a8f600386eb38897",
+        "a852ec985f50ded4ac40947508de15f5acba23c4"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/run.json",
+        4,
+        8888,
+        "8749e6bd62ee156fd46f931fc8413eac6a202a943f140368cb94d4b46045e478",
+        "62be19db752e4bb631f030f5b90d7fffc1fccbc6"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/failure.json",
+        4,
+        2295,
+        "64cc9373f05d60133a0678fe54e40e121bb9b397f8d0b5829e0b5beeee95b569",
+        "50d31a524657875d8f39e721c407538be3566076"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/fixed_geometry_cache.json",
+        4,
+        21001,
+        "761bfc04e9504acd3f59347aca7c03bbe38642a59ac614dcd395f022f412507b",
+        "ef4a105927a0a395fb4a2b1da2146d23b44d9c1a"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/node_time_000.json",
+        4,
+        408,
+        "d33eaf1a9fa469e7cf83b9f0f04ca889dbe28a20fc29aaa1c0793b459fee72b1",
+        "3cb2e2d604dfeb2c0f66a7301bc716018c8b7a48"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/node_time_001.json",
+        4,
+        412,
+        "1c8a9f4a318edeffae5eea4b0e250d4644f86637acb2de03f543af2778fcd12b",
+        "4bb3b0a629d8b131d82815f0089ae178aac8bcbb"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/node_time_002.json",
+        4,
+        412,
+        "edf2ae6d0d3e1eaf212e3e7ec14b4ae0d04765d9a60f5bcde89180c22b32d962",
+        "d7d5f0abc15a395e4c5d636feee12f479ebdfd76"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/physical_000.json",
+        4,
+        11452,
+        "e65dfdef0e1aa8ac7a9fac7bfdad453fded8303510e2738479cc2957c6b63da9",
+        "dfd2f116f6524dd991e02eee8cadd6313b5ac3d9"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/physical_001.json",
+        4,
+        18257,
+        "16720c9255130a95af9110003cb274230c57d89d6b546c621ad0183bb5b49b3a",
+        "947317d843375e416027686e81ad2498bf1f11ef"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/physical_002.json",
+        4,
+        18079,
+        "2ed08fca46becd042408a909ab022069992d3ad5013ce59c40e7c8396e5e354e",
+        "1641254bd4811539e0781a7a8a42a20e41d544e6"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/source_path_progress.json",
+        4,
+        7491,
+        "d1b24e451ccf2aaf7ccf6a852faf215d888b2ab39dae5adf414526c63f28aa4c",
+        "b3c83d512a75222e58c64ce28ad836284fa66472"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/source_step_000.json",
+        4,
+        3902,
+        "b6d0d58f38080db9449f8e1fa89bd8671b3586c4115ea39d2b41b80ddfd6fa39",
+        "b695e0fcdf55f5fd96cd34a0525f3af2d1a21072"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/source_step_001.json",
+        4,
+        4584,
+        "f14c4298079bf1df4fbd3028feed3db96484ecd81ad9d1eba7349e458bbbbdfd",
+        "f0e3246a9014dc025306e7e83fd1f9de44845b49"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/source_step_002.json",
+        4,
+        4590,
+        "cfe6432154198f63901e4642d00e91fb763297ed15ebf20fc5e0d998df674c60",
+        "dd9925adb24f76779bb12775d84de6528120a099"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return/output/source_step_003.json",
+        4,
+        4606,
+        "5f0a46d2241e8582fa000cf683758de844713aa5dd4c801ed87e51d967689974",
+        "4a891d297f16b8290a16c575bfa18a596c1a954c"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/run.json",
+        5,
+        14565,
+        "d37c85df3c4d8cd7388f28eb733623fb1bd6b3001b30697a3e34f8374f48f52a",
+        "b777fc183f0c0abeffe6860fa494f053c62bcf50"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/failure_execute.json",
+        5,
+        3704,
+        "4932ba96a6ed08709268c142c319be98a241ece06a88101ca89dda7427e666fb",
+        "012295d00dd8da2a8e2f3a4c863e9a95d648cb32"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/fixed_geometry_cache.json",
+        5,
+        20999,
+        "26f6826fbb3e7ff0b0329947904b348aee392608d0c5f27c6045f83979abda3d",
+        "e6e0caa773989f85fb859d4e25b7127f31b2df58"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/node_time_000.json",
+        5,
+        406,
+        "f73181dc408c6dca17a2c205486d17e9a44468f5262ca6b3ec3a1209155a0d9f",
+        "32d7e1ce27fae6ee4f4faa22f19af030a78e3466"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/node_time_001.json",
+        5,
+        416,
+        "67af5d6e0d37af19cfd3861391fd883b7222bb35813e14e75c63825903a71d7c",
+        "334afa8b29b3fd91ecf548c891170c25c6e33bee"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/node_time_002.json",
+        5,
+        413,
+        "15910dcdbeedd40c48533ccb813de8a31485a69510f8175a13623f3081701d65",
+        "4c4a4916e7fb79c819f96f2c8b92aea706032d9e"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/node_time_003.json",
+        5,
+        430,
+        "9321c4efb7ddfd99af6e73213765876fe9bbed324b59df72e799e3a1c96b3e2d",
+        "b15439b4fc886f79e32c7a819a99f9ff5ee0f1b6"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/node_time_004.json",
+        5,
+        413,
+        "a6c7ae146ada3239cf43794ccbf3ab3c10ce9051c6c78128a9fb252b1c657167",
+        "14d7fd15872803eb08e3692a631fde505692e3c7"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/node_time_005.json",
+        5,
+        417,
+        "052b63e1a609e5a7817e0340c4813c573e6d30112e353bd406636a44048a88bd",
+        "a07ffdd33cc852801bbf86c9c37a9dbcb14ab47b"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/node_time_006.json",
+        5,
+        430,
+        "fb8a46b59ba78e687d64eca190fd9435f51ff734d801481a039a77d59d674dc3",
+        "d4ecbee79c12c43f665906892110e8851df10a31"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/physical_000.json",
+        5,
+        11509,
+        "4614f6a160a9c6495d54e5e4a1569137321e920212e6b727d9d63c00183596d1",
+        "0a5360a9db8ff5fcf987bfc55f1350445686743c"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/physical_004.json",
+        5,
+        18302,
+        "b9dedb7ec5490a2f7442469bf4dd5469eca87df79a1d884b1048222a011e3f21",
+        "db2f112074a090b15800d1702f60689c91f9b2c4"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/source_path_progress.json",
+        5,
+        10975,
+        "d916ff2463f25630b9ccc194d6c17bf7a1bb1ac10a7723ce73d6171892513444",
+        "3187121944ad3434b4c5afb4af68a5fd3c526bb5"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/source_step_000.json",
+        5,
+        3921,
+        "29a360356b747b21e7e01994b92f23ab0390b05850acb21de66557e75692fa17",
+        "fd81dad29f5f5b61b79606bf60d4a9b7b31b87ca"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/source_step_001.json",
+        5,
+        4644,
+        "252f4f8fbc3662f08a103487104ce60c5c1765101c2566c3c7a9f07d7e635d46",
+        "3cfaff641cd6528095657bca41b3fd381452d4b2"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/source_step_002.json",
+        5,
+        4639,
+        "fd7640e932d9ba949bb6bd022891eaaab879551e07a7ac23bb00492f385c109d",
+        "db91facdba8144c7155813ca68866b565f617762"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/source_step_003.json",
+        5,
+        4641,
+        "5fe94aced4d23fd161dcd4ae4086d9143cc890a26a55b836650d7acd28f4a337",
+        "01a300c67e4f701db6b78b529977ba7bc6425532"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/source_step_004.json",
+        5,
+        4629,
+        "2b4f3b71db2d2099517434b7b17560443ea6a112ec5ebda1a23ea3638190713a",
+        "b611436dd0563e3e9f313763e39ebc230a13a63e"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/source_step_005.json",
+        5,
+        4623,
+        "683252ebcad8051a1b935b3026c29b3941e987fecc71fd6c07619e37cb721773",
+        "deb0f32847cac5dee7ac294805e1b6fc515c8ef8"
+      ],
+      [
+        "results/runs/47474448774/extension-1-contact-H080-soft-sync-from-natural-A-phase634-out360-return0/output/source_step_006.json",
+        5,
+        4640,
+        "38d35cf75c2ff64936a2b6b449c4083b9daf8b5ee409821493219355ce29262f",
+        "270977bd8c5c44e77452794fddbc3bdabe973e54"
+      ]
+    ],
+    "default_git_mode": "100644",
+    "body_git_blob_defaults_to_git_blob": true,
+    "body_identity_overrides": {
+      "2": {
+        "git_mode": "120000",
+        "body_git_blob": "a5ee481fb84a35f168b54185178877007660a96c"
+      },
+      "3": {
+        "git_mode": "120000",
+        "body_git_blob": "2756f8e37ee949f2cb24073d70b7453b6b09211e"
+      },
+      "8": {
+        "git_mode": "120000",
+        "body_git_blob": "5636b89c40a6ec6013fc2e5f0eee7dc1976c1919"
+      },
+      "9": {
+        "git_mode": "120000",
+        "body_git_blob": "93a843c019f6d6d9aec952630aff9f8b8cb9cb52"
+      },
+      "13": {
+        "git_mode": "120000",
+        "body_git_blob": "6c20402ce922d0b114fb2ef3de8236b811d12a47"
+      },
+      "14": {
+        "git_mode": "120000",
+        "body_git_blob": "266cd6c917cb24fa5aff29d734d1f3db4f678835"
+      },
+      "15": {
+        "git_mode": "120000",
+        "body_git_blob": "f3614724dd822c8f372ea75d7d9701b999be37f5"
+      },
+      "18": {
+        "git_mode": "120000",
+        "body_git_blob": "a74ba1dcadda792d9ba51f9aca5e8b16fb3fc634"
+      },
+      "19": {
+        "git_mode": "120000",
+        "body_git_blob": "e0e0a636f3580e3c565c03a64a62cabc59558dc2"
+      },
+      "20": {
+        "git_mode": "120000",
+        "body_git_blob": "ca7b0b2fe55aa3b838a4fc3a1c6d8e025ed1e6d7"
+      },
+      "24": {
+        "git_mode": "120000",
+        "body_git_blob": "72f3a039d68a10c3dff042cf8718bbc1bbd8606f"
+      },
+      "28": {
+        "git_mode": "120000",
+        "body_git_blob": "0e2aa46b824d4b3d983925a2a09d48f3328daeba"
+      },
+      "29": {
+        "git_mode": "120000",
+        "body_git_blob": "a1d24c44deff45eee6b630d74dd0763661f33e1c"
+      },
+      "31": {
+        "git_mode": "120000",
+        "body_git_blob": "71829328033593a5cc98d8cc722b86ed69fb8b3c"
+      }
+    }
+  },
+  "root_replays": [
+    {
+      "case": "six",
+      "source_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "output": {
+        "path": "results/source_receipts/six_actual_30deg_low_fields_to_zero_4f20805d.json",
+        "bytes": 46321,
+        "sha256": "48271e4ebbc54c6b5aef0d2f29bb3132a1791d88df75af50a9dc26756fc96253"
+      },
+      "exact": true
+    },
+    {
+      "case": "derivative",
+      "source_indices": [
+        36
+      ],
+      "output": {
+        "path": "results/source_receipts/a90_h00218_local_thickness_derivative_of_normalized_barrier_4f20805d.json",
+        "bytes": 5933,
+        "sha256": "8e3616aabbd8c33401361a2f4f89a4dbba7c1eb645fc6208ff22608b4309c916"
+      },
+      "exact": true
+    },
+    {
+      "case": "sync",
+      "source_indices": [
+        37,
+        38,
+        39
+      ],
+      "output": {
+        "path": "results/contact_H080_fixed_sync_return310_pressure36_1024_actual_4f20805d.json",
+        "bytes": 24164,
+        "sha256": "1143ef4ca3bcd58a45b923e382d8c022513861147e55d2ab7f45f7a314d4bf52"
+      },
+      "exact": true
+    },
+    {
+      "case": "free",
+      "source_indices": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "output": {
+        "path": "results/contact_H080_fixed_free_out50_true_K20_fine_kp256_4f20805d.json",
+        "bytes": 23366,
+        "sha256": "0283020b79b8138c46a7358a57e484e84253079378ff58f7b483231a57254548"
+      },
+      "exact": true
+    },
+    {
+      "case": "release",
+      "source_indices": [
+        44,
+        45,
+        46
+      ],
+      "output": {
+        "path": "results/contact_H060_soft_sync_return90_mapped_polar_641_release_4f20805d.json",
+        "bytes": 14030,
+        "sha256": "0bcf3fab213f397ab41a9fdb8c62cea996ff7478816e81402ca593fec87f3e5c"
+      },
+      "exact": true
+    },
+    {
+      "case": "contact-H080-soft-free-from-natural-A-phase635-out360-return0",
+      "source_indices": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "output": {
+        "path": "results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json",
+        "bytes": 21029,
+        "sha256": "66d463bdbd6a6fbdc02f7e9faab7bb0cf497eee8308b339e8164dcdf3fe935dd"
+      },
+      "exact": true,
+      "accepted_controls": 5,
+      "last_accepted_degree": 20
+    },
+    {
+      "case": "contact-H020-soft-sync-634-from-natural-A-to-first-complete-return",
+      "source_indices": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "output": {
+        "path": "results/contact_H020_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+        "bytes": 18366,
+        "sha256": "cd02514e88fb6d1383fe463d298b462b23ab6d9b91c0b341963d0b0891c61292"
+      },
+      "exact": true,
+      "accepted_controls": 3,
+      "last_accepted_degree": 10
+    },
+    {
+      "case": "contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return",
+      "source_indices": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "output": {
+        "path": "results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json",
+        "bytes": 19148,
+        "sha256": "32c3fe06f08eeaa35ded11b4c2e9eeb755b1d7b31f6567e7f9ad056ba674a9fb"
+      },
+      "exact": true,
+      "accepted_controls": 4,
+      "last_accepted_degree": 14.999999999999998
+    },
+    {
+      "case": "contact-H080-soft-sync-from-natural-A-phase634-out360-return0",
+      "source_indices": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "output": {
+        "path": "results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json",
+        "bytes": 25573,
+        "sha256": "7b000a089142ce3702d3f2c954201090c2fbaaacc5a4b3869eb9921d734f53f7"
+      },
+      "exact": true,
+      "accepted_controls": 7,
+      "last_accepted_degree": 29.999999999999996
+    }
+  ],
+  "prior_return135_trial": {
+    "ref": "074d5a63f2b10e7d391e03b52724ff3ebe8a8268",
+    "manifest": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/run.json",
+      "bytes": 182533,
+      "git_blob": "2bc89098d97c509ce6aa808bec95d07e9a197725",
+      "body_not_read_through_file_API": true
+    },
+    "prior_trial": {
+      "source_index": 27,
+      "source_x": "186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c",
+      "KKT_pass": true,
+      "actual_step": {
+        "C_S_start_mm": [
+          1.041389847211171e-17,
+          0
+        ],
+        "C_S_end_mm": [
+          2.0948023015029374e-17,
+          1.0658141036401503e-14
+        ],
+        "gauge_endpoint_max": 2.1790861526963506e-13,
+        "sources": {
+          "G3": {
+            "first_variation_Nmm": -5.383628828733427e-9,
+            "delta_energy_Nmm": -2.640774710016558e-9,
+            "original_Armijo": true,
+            "original_residual": 0.000021009550439287017,
+            "candidate_residual": 0.0000015546873264747024
+          },
+          "G5": {
+            "first_variation_Nmm": -5.383628057535688e-9,
+            "delta_energy_Nmm": -2.6407604991618427e-9,
+            "original_Armijo": true,
+            "original_residual": 0.000021009549709769693,
+            "candidate_residual": 0.0000015546878944954576
+          }
+        },
+        "incoming_coefficient_distance": 3.109758572549973,
+        "candidate_coefficient_distance": 0.000011169936112709565
+      }
+    },
+    "original_node": "caca8cb5cc4047650cccf47e9b1a70f0a1ff23bfc416329b74ad29889f5cf636",
+    "original_parent_typed_float": true,
+    "small_originals": {
+      "revisions": [
+        "20e1af03e260a28356933a4045c7449664d01b50"
+      ],
+      "columns": [
+        "path_relative_to_project",
+        "source_revision_index",
+        "bytes",
+        "sha256",
+        "git_blob"
+      ],
+      "rows": [
+        [
+          "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/return_face_135/candidate_trials.json",
+          0,
+          1106,
+          "8b06ec029747dd290904f6acbe211a72ec42cb730dab9d1fddadb401025a0e1c",
+          "4becfc79f68f54eb65e499b8919a1a5a8eabc6eb"
+        ],
+        [
+          "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/return_face_135/original_point_result.json",
+          0,
+          8577,
+          "4ef3a327cb126069d77dd3f574de6a72ad5db68d5fc8866502b74a768404320e",
+          "0bc7cf29fdc2c618187d0d1113403d87c833cfa1"
+        ],
+        [
+          "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/return_face_135/original_progress.json",
+          0,
+          14020,
+          "991505beaacb5246cb3739c3c809680fc6d98edae7131bb8b3744c2b705ff4d1",
+          "4fe3c75e0fb9503138e9f1a3c6031101cbf7fc91"
+        ]
+      ],
+      "default_git_mode": "100644",
+      "body_git_blob_defaults_to_git_blob": true,
+      "body_identity_overrides": {}
+    }
+  },
+  "accepted_field_reuse": {
+    "contact_histories": "Four actual natural-A chronological prefixes and their own saved successors; H04015 accepted and independent source readback unfinished. No repeated accepted equilibria.",
+    "H080_phase_return": "Keep the actual float-typed140.0-degree parent and the original two-source successful downhill/Armijo trial at135 degrees.",
+    "H080_sync310": "Use the saved true2048 complete shell force before correcting its actual3584-dimensional field.",
+    "H080_free50": "Keep K20 actual constrained field, pad, gradients and natural blocks; add204 shell directions for K24.",
+    "H010_low30": "Combine the measured3711-dimensional radial space with24 actual material directions; compute only missing726x24 cross terms and necessary real source correction.",
+    "H010_first5": "Read225th-iterate coefficients and stored force pair with original eighth control-action column. No new source integration, equilibrium step or spectrum."
+  },
+  "physics_status": {
+    "original_geometry_material_shell_and_constraints_unchanged": true,
+    "engineering_adjacent_relative_tolerance": 0.02,
+    "all_Q0_through_Q4_finished": false,
+    "refined_complete_contact_circles": 0,
+    "critical_thickness_not_yet_converged": true,
+    "endpoint_energy_difference_is_not_full_path_barrier": true,
+    "local_thickness_derivative_is_not_thin_limit_proof": true,
+    "H080_free50_K16_to_K20_force_relative_difference": 0.0638486,
+    "H080_sync310_actual2048_projected_residual": 0.00014152853,
+    "source_stationarity_gate": 0.00002
+  },
+  "documents": {
+    "source_commit": "1adbee4e0cb8b990200ef735427b8885bdb2fb04",
+    "protected_report": {
+      "prefix_sha256": "cfba34d94727d95739fbe7c5b591286184aaba29dfceca20d2177a0091fa98cb",
+      "suffix_sha256": "a8f66886938e83055be078e4bb19e39fe9418c96c66b4ca6b9fc3032db55c787",
+      "images": 20
+    },
+    "generated": [
+      {
+        "path": "RUN_LOG.md",
+        "bytes": 94037,
+        "sha256": "9edf76c26b60ae9e4494797e6633ef4c03cdd673485301fd01e4337c28ebf7e2"
+      },
+      {
+        "path": "REPRODUCE.md",
+        "bytes": 93330,
+        "sha256": "89a085e66f3a66e5307d05b81039d9f08e283f77c047e0999fa869e84eacc776"
+      },
+      {
+        "path": "notes/reproduction_batch_190_4f20805d.md",
+        "bytes": 7803,
+        "sha256": "7bb02627a9997ccdd8363e52e783ab2015a4a23c74559c1b39755daa50a1adce"
+      },
+      {
+        "path": "parameters/extension_jobs_4f20805d.json",
+        "bytes": 7604,
+        "sha256": "c99e9b1537062a682d1722386aa5d6c7932577cfba982f7cd217fcbd982cb49e"
+      }
+    ],
+    "original_note_link_repairs": {
+      "source_commit": "078ce447a87419260bd13cabc7cb60c1da79be53",
+      "notes": 13,
+      "distinct_run_targets": 12,
+      "immutable_targets": [
+        {
+          "ref": "1a2ddabd739d52a9485035aee2bbc44530a52c31",
+          "path": "results/runs/46931697963/extension-1-free-all-H150-h040-K17/run.json",
+          "git_blob": "ca2e46b6244988a39164f14e2960cb9d21634459",
+          "bytes": 178653
+        },
+        {
+          "ref": "d3c49ca2a82c6d8c07fc38148892eed9d6ec265b",
+          "path": "results/runs/46931697963/extension-1-free-all-H150-h080-K17/run.json",
+          "git_blob": "ba1861e373379f13926af430b5952aaea19cfb04",
+          "bytes": 178653
+        },
+        {
+          "ref": "8feae619d59f30fbee30bc9e650a0e6f94a03e4f",
+          "path": "results/runs/46929352562/extension-1-free-paths-checkpoint-reader-smoke/run.json",
+          "git_blob": "04ff3234e7d8c491daf399e45c18078ee459eee6",
+          "bytes": 7857
+        },
+        {
+          "ref": "ae8179b59ba02a72de6d3c341a860b82bf167ce1",
+          "path": "results/runs/47016983500/extension-1-radial-K17-H060-zero90/run.json",
+          "git_blob": "76c3942be1fdbd88089b05015b8f4cf27ca30b4d",
+          "bytes": 2324
+        },
+        {
+          "ref": "2096b1ed30c5d5b4f14dda296a86f8349fe73d3c",
+          "path": "results/runs/47044728558/extension-1-source-K17-H060-a90-23-interior/run.json",
+          "git_blob": "d802e3bc426ec3497bf692e905be5fdc9c217c5b",
+          "bytes": 16713
+        },
+        {
+          "ref": "a1ead9d843047a8af87380b75ac9187cbce3c95b",
+          "path": "results/runs/46931697963/extension-1-free-all-H150-h060-K17/run.json",
+          "git_blob": "6fd9b476e4fce76005922f384d0c113b537f1bc1",
+          "bytes": 178653
+        },
+        {
+          "ref": "170581cdb64355e4bc7ba9e79b3235efadd6fc4c",
+          "path": "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/run.json",
+          "git_blob": "69470324b0cc2166ee07487aafcb4dc7d651aa7b",
+          "bytes": 102040
+        },
+        {
+          "ref": "afd3850e45784ccc8c02e8989a93fd5d242cac45",
+          "path": "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json",
+          "git_blob": "1796fcdf9706054e10c2197457fed6c2b7d80d39",
+          "bytes": 3002
+        },
+        {
+          "ref": "ebda1f267c2d2dc48a2f256d3a43324630af44e3",
+          "path": "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json",
+          "git_blob": "f3ea4591db420bf8659456861c8d251a131654c3",
+          "bytes": 3014
+        },
+        {
+          "ref": "14e3abc7aed830014e59ec28f94119646bb2bfda",
+          "path": "results/runs/47213375578/extension-1-H060-actual-one-F5-to-fixed-canonical-material-F5-geometry/run.json",
+          "git_blob": "7e7b503040eff2e62926ec0c7f577d304bfd1cbc",
+          "bytes": 14788
+        },
+        {
+          "ref": "0ec4fc1f1dac8319ca20c25faded70795a1881ec",
+          "path": "results/runs/47309669649/extension-1-H060-cached-canonical-F5-actual-prefix-resume-step5/run.json",
+          "git_blob": "d5d04d81c9b666e360202106a71b550138e5d6c2",
+          "bytes": 4062
+        },
+        {
+          "ref": "5f54986533126bcee50ddff4d5010cb6f89a9795",
+          "path": "results/runs/47024586442/extension-1-contact-h060-F5-vs-analytic-cap-30deg-common-n8t256/run.json",
+          "git_blob": "1f5936570b425aeeec93857a998e2e2a48eebb3d",
+          "bytes": 2441
+        }
+      ],
+      "only_original_link_destinations_and_source_link_annotations_changed": true,
+      "old_commands_and_numbers_preserved": true
+    }
+  },
+  "ordinary_publication_storage": {
+    "plan": "parameters/exact_restored_history_predictors_and_H080_return135_4f20805d.json",
+    "plan_sha256": "44d08f0282d7ac8357264ca79041f01580f06ac77fec6280952a8d08b30fef2d",
+    "verified_commit": "20e1af03e260a28356933a4045c7449664d01b50",
+    "copies": 367,
+    "retained_regular_targets": 367,
+    "source_and_target_regular_file_identities": 734,
+    "copy_bytes": 1178765,
+    "relative_link_bytes": 60283,
+    "plan_bytes": 74816,
+    "net_change_bytes": -1043666,
+    "same_Git_blob_and_size_for_every_copy": true,
+    "all_targets_retained_regular_and_not_replaced_by_links": true,
+    "current_unfinished_controls_point_results_CSV_figures_retained": true,
+    "physical_or_performance_jobs_for_storage": 0
+  },
+  "rules": {
+    "run_id": 47435091859,
+    "workflow_attempt": 15,
+    "case": "rules-refresh",
+    "workflow_head": "bca1a15690548168808b782f33c720a84a9444b1",
+    "original_job_id_rerun": 145602428744,
+    "artifact": {
+      "id": 15924073183,
+      "name": "q151-extension-47435091859-15-rules-refresh",
+      "bytes": 1721,
+      "sha256": "444201af794669c5e090696bb865c596f0138987297f6ff3522fa092cd6fd623",
+      "member": "rules.json"
+    },
+    "verbatim_result": {
+      "path": "results/source_receipts/rules_run150_attempt15_original_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "309c1eaef9d0152abb39a2c5c59126f133ffcc950e0a303d56951203890ae042"
+    },
+    "all_pulls_completed": true,
+    "completed_utc": {
+      "Rogerhu12/math-research-public": "2026-12-05T08:35:44.256483+00:00",
+      "Rogerhu12/math-research": "2026-12-05T08:35:47.652356+00:00"
+    },
+    "interval_since_previous_actual_pull_seconds": {
+      "Rogerhu12/math-research-public": 1944.426365,
+      "Rogerhu12/math-research": 1877.543845
+    },
+    "root_readmes_match_previous": true,
+    "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+    "completed_job_id": 145611232023,
+    "mirrored_manifest": {
+      "path": "results/runs/47435091859/extension-15-rules-refresh/run.json",
+      "blob": "7945423b61979a92d475776a8cb820c464213850",
+      "source_commit": "03f56fd39fafdf27db3317facd593d243958e124"
+    },
+    "rerun_requested_utc": "2026-12-05 08:35:06 UTC"
+  },
+  "validation": {
+    "source_receivers": "Nine pure JavaScript outputs were exactly reproduced from110 original small UTF-8 files, including the four chronological prefixes. Every input was checked by registered SHA256 and actual Git/body identity.",
+    "source_and_interface_review": "Original owners, helper hashes and each selected job/parameter binding checked. Independent review covered new material spaces and angular sources. Actual runtime numerical gates remain authoritative.",
+    "local_Python_execution_claimed": false,
+    "last_local_retry_utc": "2026-12-05 07:58:15 UTC",
+    "last_local_retry_result": "Selected environment unavailable"
+  },
+  "root_publication_check": {
+    "verified_base_commit": "e01f4918e4380c8d10b2f4fc0fbf7c88244efcfd",
+    "base_root_tree": "db8990ec32e9ccffd59c0a3c0857adc1ea7b7b3c",
+    "base_project_tree": "35d3a97eda3bd515d4249c8d3ee7ba52ef7243bd",
+    "all_write_targets_and_retained_link_targets_unchanged_from_batch189": true,
+    "write_target_count": 444,
+    "retained_link_targets_checked": 367,
+    "target_identity_sha256": "129adc31371e91b2e3d6eb1a7732b96dcf71553e16a58879aece21290d6b5a27",
+    "public_root_README_unchanged": true,
+    "public_topic_README_unchanged": true,
+    "baseline_project_bytes": 199572724,
+    "upstream_project_delta": -2088858,
+    "before_project_bytes": 197483866,
+    "after_project_bytes": 197028026
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "producer": "47470826871/1/H010-five-degree-actual-chord-iteration165-same-source-Armijo-resume/15914937345/351962d91f908ac40f3c2398124989ac447bc45eef7f8d88e1ef32f52bb693e2",
+  "manifest_sha256": "a3313bee19ecb13e8063ed7f76d061f0fd826a2fd9e63612525f368b7b689f9b",
+  "commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+  "entry_sha256": "b4a517fd663cf36fc7ce045f20f4e1bcdfe8ebd6add8d3ed8d81f82c68489655",
+  "execution_plan_sha256": "2f32d0f1ebe4f1a0657584d73f48b971052224161e3d69ed946b191be1099a01",
+  "physical_plan": [
+    "parameters/amplitude_H010_actual_single_chord_first_phase_relaxation_4f20805d.json",
+    "c3ad301c81593ddcfc635b06642c9102df624d9702c5c38d543fff313df705b2"
+  ],
+  "contract": "2362626e2d3495f835e945369fb659737f4b24b44a831ad046b3990b37693b08",
+  "observed_failure": {
+    "plan_sha256": "c3ad301c81593ddcfc635b06642c9102df624d9702c5c38d543fff313df705b2",
+    "kind": "TypeError",
+    "reason": "float() argument must be a string or a real number, not 'NoneType'"
+  },
+  "field": {
+    "member": "correction/states/7e445c5c482f60931130caa8d647978c89300360afe9bff6996901010486bfcc.npz",
+    "x_sha256": "7e445c5c482f60931130caa8d647978c89300360afe9bff6996901010486bfcc",
+    "npz_sha256": "2a1683f92ef20fe679a9ff30931e15596bb6c57f9cfe39ce01021e5ec610ac22",
+    "iteration": 225
+  },
+  "members": {
+    "correction/progress.json": "ff8a1ed98229ef0e3d7a5d49b220f5f1b01f50af46ed9a5d6a783795a4f147fb",
+    "correction/states/7e445c5c482f60931130caa8d647978c89300360afe9bff6996901010486bfcc-witness.npz": "5fee598179787178219d3bed3131b861e7167706a81dc0f78381eefa6c1e6e8f",
+    "correction/states/7e445c5c482f60931130caa8d647978c89300360afe9bff6996901010486bfcc.npz": "2a1683f92ef20fe679a9ff30931e15596bb6c57f9cfe39ce01021e5ec610ac22",
+    "identity.json": "79c7bcaba87be4ce69499e53f42a8d24ff8d53fa514f8236a5297717dd573596",
+    "incomplete.json": "6390b5fffdeda15edbe0891c6d85160002ca4f8a1a923b6c3cb1b871dd41c54e",
+    "initial_field.json": "4df343d8e95e8935dfe4739c32666214db7c3b9c242d8d329667d279c55015eb",
+    "natural_border.npz": "e09d27666b48ae788b2b2f5ed8470484d83c5bf6a71f368bebfbd8151d92d960",
+    "one_column_natural.json": "0e361978426dc8859e80794917c6df69901e1ed1bf3e47e82ccfdfde3196bc69",
+    "sources/G3-128-7e445c5c482f60931130caa8d647978c89300360afe9bff6996901010486bfcc.npz": "380063b1f5acbcf1002b9020d69a11fb798317f40ac322a9ea403eab26ab9847",
+    "sources/G5-256-7e445c5c482f60931130caa8d647978c89300360afe9bff6996901010486bfcc.npz": "13bbcaa38333da24006b9c31070c016cf96a5453d673c4aad00ff2a7f454405b"
+  },
+  "operators": {
+    "scripts/amplitude_H010_actual_chord_225_saved_force_pair_readback_4f20805d.py": "69b4db90eefd8ea2f3476f356411808343ab95647704b004f50237b263ba2ce5",
+    "scripts/amplitude_H010_first_phase_actual_chord_relaxation_4f20805d.py": "a2f743aa3fb8de2d1322b9020d127737109b0557bfa3210430f989f7149ee46a",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "scripts/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.py": "b4459fabfc674406485e441eba3c293b7dc0d7e6132b38fcf2c570bd582743ed"
+  }
+}

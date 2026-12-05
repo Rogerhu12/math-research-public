@@ -14,7 +14,7 @@ H150、$h=0.6$ mm、柔指、下端自由的 L1 工件中，从 $90^\circ$ 松�
 
 两次报告中的保存场与压缩表示在位置、一阶和二阶导数上的最大绝对差均为 $2.84217\times10^{-14}$，小于 $10^{-10}$ 门限。复核了原运行回执里的循环和系数档案 SHA-256、读取器、模型与各级完成块数。从保存的 $\beta=0,\pm\beta$ 三个总能值独立重算全部二阶差，最大差为 $2.422\times10^{-11}$ N·m/rad。[读取器](../scripts/contact_material_phase_4f20805d.py) · [参数](../parameters/contact_material_phase_4f20805d.json)
 
-父运行 `46921753317`，attempt 1，源提交 `2dbfd5ae0002e0ccff069ff78026f31084988ea0`，工件 `15629495708`。下列摘要均为 SHA-256。[原运行回执](../results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json)
+父运行 `46921753317`，attempt 1，源提交 `2dbfd5ae0002e0ccff069ff78026f31084988ea0`，工件 `15629495708`。下列摘要均为 SHA-256。[原运行回执](https://github.com/Rogerhu12/math-research-public/blob/ebda1f267c2d2dc48a2f256d3a43324630af44e3/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json)
 
 | 对象 | 摘要 |
 |---|---|
