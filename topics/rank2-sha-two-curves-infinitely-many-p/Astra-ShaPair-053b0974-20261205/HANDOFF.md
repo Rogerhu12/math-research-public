@@ -55,14 +55,14 @@
 
 ## 实际同步与规则
 
-两库均已部分克隆和真实pull。公开00:55恢复本会/tmp克隆并pull至ac1ee8bc；私库最后实际pull为00:34。01:04、01:12终端连续502，按规则8/17以API保存本会小文本，恢复后补真实pull。旧未推R7 recovery保留，不重推。
+两库01:26均已重新部分克隆并真实pull；公开6ed084aa，私库fe2f8f79。本会/tmp/sha-pair-053b0974-{public,private}-0126为当前干净克隆。此前502期间按规则8/17用API保存本会小文本，现已取回全部已推结果；旧未推R7 recovery保留，不重推。
 
-- public_read_commit: ac1ee8bc3335ff968a345300113154727aac8427
-- private_read_commit: 6c7763d3efae57894e82c6acefc4fd095a209225
+- public_read_commit: edab4cdb1c0c1abbed1a23752c25f3e637ae3578
+- private_read_commit: fe2f8f79ec823a2b65be1c127487e865fcf20edb
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
 00:00–00:01两库、00:09/00:13/00:27/00:31公开实际pull成功；三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。断线时按规则8/17用API只写本会小文本，恢复后真实pull。原生先pull再写；非快进立即pull --rebase，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae。更早见results.md。#85至7429155260、#53至7429155491、#86至7429105013已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。更早见results.md。#85至7429257648、#86至7429257930、#53至7429155491已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。

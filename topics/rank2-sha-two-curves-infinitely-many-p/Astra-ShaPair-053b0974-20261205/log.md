@@ -101,3 +101,9 @@ R17正式main f556f1456a39f00bcce49dfaf0738619e7c213ae，已同步#85/7429104689
 主代理完整审读三段稿及补充证明；亲读Cai–Shu–Tian §2(2-1)、Schmidt §2.4(51)、Tunnell Th3 pp328–329的β及a(3)=2，并重新读#86 R26/R23完整原文及#53 R17 fixed commit b1a09ed1c47aeba100ac62cf1a4073cccaa13b1e raw I³段。73 Kirillov Mellin积分取消全部primitive Euler因子；同角共轭由内twist和实际j,w73推导，不假定split p位受共轭固定。明确2处j保η线及±1标量、Φ的K有理模型和全角八项。Q1321仅作特征零常数校准，未套大split p定理到11。
 
 前次same-minor note正式902d9bdd35285276f68c95acab533d5120a2f277，评论#85/7429155260、#53/7429155491。本次顺手澄清R17一句：共同平移时保留同一J_r并重新计算完整混合多项式，不数值更换J_r；等式及结论不变。01:21终端仍502，三规则blob经API核未变，API不记实际pull。公开实际pull最后00:55 ac1ee8bc，私库00:34 6c7763d3；持续恢复重试。R18未证明一次原读数跨p非零。
+
+## 2026-12-05 01:26 UTC：两库原生恢复
+
+终端恢复后为两库新建depth1、filter tree:0、sparse的本会/tmp克隆并各自真实pull。公开读6ed084aa550d550e4d4b085a58504620cf679650，私库读fe2f8f79ec823a2b65be1c127487e865fcf20edb（clone后pull从fb306d93快进）。公根b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。当前workspace public/private链接分别指向/tmp/sha-pair-053b0974-public-0126和private-0126。API阶段的R17、same-minor note、R18已全部在新克隆中。
+
+R18正式6ed084aa，评论#85/7429257648与#86/7429257930。继续实际一次toric moment的跨p非零与完整Cartier原组合，不把这次同步当成数学阶段终点。
