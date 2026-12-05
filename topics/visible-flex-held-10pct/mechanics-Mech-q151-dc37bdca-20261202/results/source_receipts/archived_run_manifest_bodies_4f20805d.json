@@ -6581,6 +6581,14 @@
       "producer_script": "read_a90_actual_negative_neighbor_wall_and_measured_flanks_4f20805d.py"
     },
     {
+      "path": "results/runs/47541350997/extension-1-a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124/run.json",
+      "bytes": 747063,
+      "sha256": "43a002888083c7958d4cde3b859157a2d81e5f2d8f25d8eee1f2637705351b12",
+      "git_blob": "eec0e46fd02b48d06e1bcddd6dcd6f5c651c44fa",
+      "source_commit": "6b8221fbf86c16ec850312cfc4872427496cf5bd",
+      "producer_script": "fold_a60_connected_saddle_actual_G5_124_of_556_4f20805d.py"
+    },
+    {
       "path": "results/runs/47541350997/extension-1-contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame/run.json",
       "bytes": 5970,
       "sha256": "1350262fb4a022e2a9c89ba93d48df123272ab66644cc7fe7e4b53a2fbbd4e0a",

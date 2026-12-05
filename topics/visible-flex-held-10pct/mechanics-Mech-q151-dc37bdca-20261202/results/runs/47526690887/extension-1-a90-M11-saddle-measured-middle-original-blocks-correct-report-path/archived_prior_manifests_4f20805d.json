@@ -1,0 +1,8 @@
+{
+  "source_commit": "6b8221fbf86c16ec850312cfc4872427496cf5bd",
+  "retained_current_manifest": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 747063,
+  "tracked_directory_before_bytes": 200342646,
+  "registry_sha256": "4bbfa7eecb2a04f8ef36efb0cbc92637527cbf60f7f68a75b580e2e08afe80c5"
+}
