@@ -286,3 +286,5 @@
 - [Thirteen finite angular spatial-field updates on the true moving sphere](notes/2026-12-05-47537600200-thirteen-physical-angular-scalar-updates-reduce-the-curvature-and-both-rolling-defects-while-one-native-metric-peak-is-unchanged.md) improve both endpoint rolling-ball witnesses and curvature. A free material location at height 1.393 lies outside the physical basis and retains its 2.381 relative Gram error. (`af2da72b`)
 
 - [Exact rational subspace witnesses on the physical moving sphere](notes/2026-12-05-47538921081-exact-dyadic-stresses-rule-out-every-single-spatial-direction-and-every-fixed-spatial-plane-at-the-retained-material-correspondence.md) force retained endpoint error above 0.91886 for any one direction or 0.08454 for any fixed plane with the given labels. (`41ef8681`)
+
+- 2026-12-05｜[用真实闭路载荷改变整张旋转场](notes/2026-12-05-47539107317-changing-the-whole-spindle-rotation-by-its-binding-circulations-halves-the-position-obstruction-on-the-working-graphs.md)，47539107317四步把工作图最坏分量 .133492 降到 .068781，两独立图降到 .061118/.078509。实际闭面的同一度量误差仍约 .185，两号法球和主曲率尚未通过。
