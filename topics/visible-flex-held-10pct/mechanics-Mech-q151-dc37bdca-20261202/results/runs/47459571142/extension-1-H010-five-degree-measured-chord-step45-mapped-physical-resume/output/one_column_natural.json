@@ -1,0 +1,64 @@
+{
+  "physical_border": {
+    "archive": {
+      "rule": {
+        "order": 3,
+        "nt": 128,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 16,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 2565,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+            "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+            "q_first": 0.0003599334840320824,
+            "q_last": 1.9161652940499445
+          },
+          "cap": {
+            "panels": 16,
+            "nodes": 48,
+            "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+            "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+            "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+            "q_first": 0.0020779369554300747,
+            "q_last": 0.2929220630445699
+          }
+        },
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+      },
+      "contract": "cbbd374e1bcd8776e438d6cdb08ecc6415c901a1370752040f8b10e73117bcbf",
+      "blocks": 328,
+      "restored": 328,
+      "sha256": "e09d27666b48ae788b2b2f5ed8470484d83c5bf6a71f368bebfbd8151d92d960"
+    },
+    "complete_source_HVP_relative": [
+      6.630823952127855e-16,
+      9.519557212928211e-16,
+      6.969774099742626e-16
+    ],
+    "retained_force_probe_abs": 2.806658578506996e-14,
+    "retained_natural_sha256": "0f57da7286fe2ec9f032408e4dca3024941abc7867cc1ba5af91b22516868be2",
+    "measured_chord_natural_squared": 6.453175668449883e-05,
+    "retained_natural_integrals_recomputed": 0
+  },
+  "frame": {
+    "whitened_gram_inf": [
+      2.6303384256502985e-09
+    ],
+    "gauge_inf": 9.094947017729282e-13,
+    "tangent_directions": 3004,
+    "eliminated_material_directions": 0,
+    "old_dimension": 3009,
+    "added_dimension": 1,
+    "physical_complement_eigenvalues": [
+      4.0978039683128257e-05
+    ]
+  },
+  "physical_new_source_columns": 1,
+  "used_old_true_G3_gradient": "d03d58a0f27a4d7f18bc19055feb51fb3b075ba5f4be77de72c1f5d8f57b2164"
+}
