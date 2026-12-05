@@ -82,3 +82,24 @@ $$
 For fixed angular data the first right side has `|∂U C|<16`. The two functions of `U` in the second right side have derivatives bounded by `1/.392` and `1.4` respectively. The latter follows from `|d'/d|≤.0882(.356)/(1−.0882²)<.0317`. Integration on the fundamental reflection interval of length `π/4` gives the primitive error bound `(2/.392+1.4π/4)2.54e−7<1.61e−6`. Both mixed components are odd and `π/2`-periodic, so the anchored primitive has the same bound at every angle. This proof provides no estimate on the angle derivative of the meridian error.
 
 The fixed-donor R435 hole construction can approximate this exact filling's outer trace in every fixed smooth norm; any strictly larger enclosure is therefore also attained by a disk with a genuine open grip. The choice of the small hole depends on that larger margin. Full belt propagation, closure, reach and quantitative noncongruence for this changed input require additional arguments.
+
+## The seven-term rim selected by the waist computation
+
+The same comparison theorem now applies to the separate smooth R444 filling with the exact prescribed new coefficients
+$$
+ (q_4,q_8,q_{12},q_{16},q_{20},q_{24},q_{28})=
+ 10^{-15}(-86230918345,0,1955863717,-9100418932,-3683991708,-805238726,-52984050).
+$$
+The weighted boundary norm is exactly `5969999999936/10^15<.006`. In the formula for `Ũ` use the 16 radial derivatives in [the seven-term layer receipt](../notes/2026-12-06-e68bc6c3-seven-harmonic-positive-rim-receipt.json). They are corrections to the same exact R433 meridian derivative. The true estimates over all angles become
+
+| boundary quantity | absolute error |
+| --- | ---: |
+| meridian derivative `z_s` | `4.103e−7` |
+| tangential second-form component `C` | `6.57e−6` |
+| anchored primitive of the mixed component `M` | `2.56e−6` |
+
+The [seven-term verifier](../notes/2026-12-06-e68bc6c3-seven-harmonic-positive-rim-certificate.mjs) consumes the [fixed dyadic trial](../notes/2026-12-06-e68bc6c3-seven-harmonic-positive-rim-nodes.json) and pins the single-harmonic interval kernel. One change extends the 1/1024 ODE radial step schedule down to `r=1/32`. The other supplies the seven exact rational outer values when forming the Bernstein polynomials. All other leaf formulas and the angular convolution remain as above. There are 124 quintic layers and 7936 verification leaves. For reproducing the trial design approximately, use the former 751/1501 log radial grids with 15 nonconstant fourfold modes, replace the boundary vector by the displayed rationals, keep a constant disk through `r=1/32`, and turn on its quintic cutoff from `1/32` to `1/16`. The proof itself reads the pinned jets.
+
+The new observer gives `e_max<2.797e−6`, `c_min>.14050`, `β_max<1.097e−5`, `B<4.021e−7`, `||Hess v||op<.01929`, `|∇v|<.001383`, and `K<.979` on the verified layers. Smooth the majorant beginning after `r=.03`; there `u/r<33.334` and `z̃_s≥.067r−.001383>.00062`. The comparison product still dominates every layer residual since `1.01(1−33.334·4.103e−7/.14050)>1`. On the inner smoothing collar the unaltered constant-perturbation residual is zero. The two barriers remain convex and spacelike. They give `W'(S)<1.02(4.021e−7)<4.103e−7`.
+
+For the changed outer angular data one has `|q|<.09`, `|q'|<.359`, and `q=zθ` as above. Along the segment between the trial and actual meridian slopes, the old rim normal `>.39429` and the gradient perturbation bound `.001383+4.103e−7` give `n>.39`; also `|U|<.927`. Hence the same differentiation of the physical formulas gives `|∂U C|<16`, `|∂U arcsin(U/d)|<1/.39` and `|∂U((U d'/d−u q)/n)|<1.4`. For the primitive use `(2/.39+1.4π/4)4.103e−7<2.56e−6`. The finite-waist geometry, pointwise mixed component, and closure of this seven-term donor need their own estimates.
