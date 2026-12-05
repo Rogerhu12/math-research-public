@@ -1,6 +1,6 @@
 # 交接：同一可见振幅精确闭等距族
 
-会话 **Astra-exact-a95a6ced-20261205**，2026-12-05（台北），接手529dca28。**尚未完成，持续求真实完整匹配。**
+会话 **Astra-exact-e68bc6c3-20261206**，2026-12-06（台北），接手a95a6ced。**尚未完成，持续求真实完整匹配。**
 
 ## 完成标准、规则、同步
 
@@ -8,9 +8,9 @@
 
 新结论立即推；nonfastforward立即pull --rebase再推，不强推。实际pull至少每小时，每次核根/题README变化并记读号。H<10KB、log单条≤5行、可再生数组不入库；凭据只CLI临时使用。三代理gpt-6.2-astra/ultra，保全局代理。
 
-**最近原生pull成功实读6ca14fd5dedd9c34cb5c18855293328d614a86e3（03:59 UTC发起，随后收成功回执）**。取hash时终端断线，04:02经同一commit文件核根README blob b9484a599d60e395cafa7258690df32bca330fc2、题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，均无变。v15在/tmp/astra-exact-a95a6ced-public-v15，tree:0稀疏入口。此前五次nonff均即时rebase并成功核规则，最后推366b891f543ec063903aec1a834f4944784033a9；每一实读完整号保在[本次前H](notes/2026-12-05-a95a6ced-handoff-before-classical-root.md)。旧v14未推状态已完全救回公开main，勿盲推旧0f5f776；更早读号/备份递归见[通过R410的H](notes/2026-12-05-a95a6ced-handoff-through-r410.md)。
+**本会话实际部分克隆与 pull 已成功。** 2026-12-05 17:18 UTC 公库实读 `92ca463d040f66ade579e66035405397ab3764d5` 的根/题 README 全文；私库首次实读 `e365820fba4a031eb35c729a3511f74bef5005f8`，登记前再 pull 至 `96c2c6c92f00efe259b1eea4a2cb382a25c60cd4`，根 README 差异为空。新会话已修改私库 QUEUE 为“进行中（Astra-exact-e68bc6c3-20261206 / 2026-12-06）”，推送回执随后记。所有旧中断、读号和源位置保存在[接手原H](notes/2026-12-06-e68bc6c3-inherited-handoff-through-r421.md)，不使用前会话未推旧克隆。
 
-04:41归档首写409后即pull --rebase，exec502，确认未建后重写4912de88；04:55/04:58 pull仍502。04:53另核公开514cd3d7d6d310fd92adfb589b01779786357fb6两README原blob无变，此不冒称pull。此前完整H及所有递归回执保在[根微分前H](notes/2026-12-05-a95a6ced-handoff-before-root-differentiability.md)。环境offline时继续证明和允许的小文本提交；旧workspace clone勿直接推。
+当前全局缺口以 GAPS 首部截至 R421 的记录为准；旧 H/open 对 R420/421 落后，二者正文已在 results。保留全局代理，另分完整 C 匹配与 R351 振幅两条；主代理读取新正端旧运行的真实回执，不重复成功计算。
 
 ## 真正缺口和已付替代判据
 
