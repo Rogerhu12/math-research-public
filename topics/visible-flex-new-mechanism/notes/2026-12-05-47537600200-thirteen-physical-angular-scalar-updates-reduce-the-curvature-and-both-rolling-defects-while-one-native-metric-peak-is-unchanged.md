@@ -1,0 +1,21 @@
+# Thirteen finite angular scalar updates on the true moving sphere
+
+[Run 47537600200](https://github.com/Rogerhu12/math-research-public/actions/runs/47537600200), job 145728417110, started from the continuous area-balanced physical family of run 47535963445 and the same actual initial metric of run 475273. The workflow commit was `c781d8455dfd37a053cfdd247a4ca125f9c94f53`, the entry blob `e9a358feb2e61b7f3bc2312ec68882b46516bd0b`, and the configuration blob `a4046fffcbef49a9b5f6e8ecca9c5003f0933e56`.
+
+The weighted horizontal components of the actual normal vectors near the large principal curvatures selected the unit direction (−0.02818726, 0.99960266, 0). Individual scalar profiles vary across both horizontal coordinates and height. Each profile has zero total displacement above its support. Its area correction is taken in the same spatial direction, and one common smooth time interpolation defines all intermediate physical surfaces. The computed global lower bound on the ambient line derivative is 0.9200168 for the entire time interval. The two hard patches keep their placement and the terminal Hausdorff gap stays above 0.044144. The material displacement lower bound from the original waist is retained.
+
+All thirteen directions found accepted physical steps. Each direction used four exchange LPs. Of 104 candidate amplitudes, 90 failed a finite-curvature or ordered-chord test and 66 failed the frame's own fixed-initial Gram guard. These counts overlap. Eleven accepted amplitudes were 0.055, one was 0.12 and one was 0.025. The objective went from 1.809182 to 1.686031. The finite tests used the curvature budget for that step and localized calibrated chord radii where the parent already had penetration. They do not certify the requested final curvature or full normal tube.
+
+| Independent fine layout | Before | After |
+| --- | ---: | ---: |
+| Endpoint maximum absolute principal curvature | 3.139839 | 3.110841 |
+| Endpoint sampled first ordered-ball penetration at radius 0.357 | 0.0010621 | 0.0008472 |
+| Endpoint sampled second ordered-ball penetration at radius 0.357 | 0.0006730 | 0.0006535 |
+| Endpoint full native Gram error against the actual initial metric | 2.380721 | 2.380721 |
+| Endpoint largest of the two boundary-energy ratios | 1.0651468 | 1.0651474 |
+
+The maximum endpoint metric error occurs at material coordinates (0.89979167, 4.70829836), height 1.3927043. Its relative eigenvalues are 0.8453907 and 3.3807210. The raw physical coefficient derivative of the upper eigenvalue vanishes at this point because the scalar field stops at physical height 1.075. The corresponding raw norms at the three earlier tested time fractions are 0.00930, 0.02179 and 0.50190. These values identify the limits of this shape space for fixed labels. The largest independent relative area discrepancy over the sixteen nonzero time nodes is 3.780 ppm. At the endpoint the lower-only and constant upper traces still give a boundary-energy ratio of 1.0562734. Full isometry and the thickness budget remain open.
+
+The two boundary-energy derivatives, the maximum curvature branch and the active relative log-Gram branch passed directional finite differences with largest relative error 5.50e-9. On the midpoint and endpoint the restored analytic material derivatives yielded the same sampled second form to 1.50e-11; the computed acceleration's own normal projection differed by at most 1.34e-15. New computation took 581.389 seconds.
+
+[Artifact 15939894688](https://github.com/Rogerhu12/math-research-public/actions/runs/47537600200/artifacts/15939894688) has 104,392,281 bytes and SHA-256 `e40e53a303ffb9fc20482531c0f36f213cc92eea9b68e1f1aaf4c3b0f4abfad0`. It includes 52 LP directions, thirteen accepted fields, four times on two independent layouts, the actual initial Gram at their material coordinates, and the whole-motion coefficient file `whole-time-angular-scalar-world.npz` (3498 bytes, SHA-256 `abb108f0c4937d38cb0763b542e4b7a08ab5a43c39ffc12a1ee74373356e35f6`). In the archives the native material angle is the integration angle minus (2\pi j/64) at ease fraction (j/16). The full arbitrary-time material map is `Movie.eval(time,x,u,True)` in `r939_restore_the_complete_time_and_material_two_jet_of_the_fixed_direction_angular_shape_from_its_single_coefficient_file.py`, blob `b70ddeca46cec6047b7d60f08886813f4daf9895`.
