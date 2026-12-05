@@ -1,0 +1,8 @@
+{
+  "source_commit": "1ee1c37d58f3f5c9fe4604801074d302584f2ff0",
+  "retained_current_manifest": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5520,
+  "tracked_directory_before_bytes": 198923485,
+  "registry_sha256": "46a592f58e01ba08be5aba91ceeb15c6eec1aa6b0b7d89b6841470d138e5d411"
+}
