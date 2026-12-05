@@ -1,0 +1,15 @@
+# Positive Dirichlet trial for the second circular-curvature moment at the frozen R407 root
+
+This calculation uses the first 256 entries of the [published 384-term physical mixed input](../2026-12-05-a95a6ced-exact-384-mixed-cap-input.json), each with denominator $2^{52}$ in the material $\sin(2j\theta)$ convention. It keeps the R395 polar metric. The selected root primitive is $Q_{256}=a_*^2\sum_{j=1}^{256}b_{2j}\cos(2j\theta)/(2j)$. The whole true negative input, this selected polynomial, and the positive Dirichlet output are distinct objects.
+
+The [generator](select.mjs) reads the pinned 384-term vector, sets all remaining coefficients to zero after mode 256, and solves the nonlinear positive potential problem as a numerical design. Its two-stage Gauss rule uses 320 even modes, 1,280 nonuniform optical intervals through length 5 and 36 relaxed sweeps. The FFT overresolves the nonlinear product. The endpoint $C$ and the integrated Codazzi moment are computed separately. On the 256-input trial, the normalized positive-minus-negative second moment is approximately $-.002390672638$ and the mean difference approximately $-.000170185385$. The same experiment on the full 384-term input, with 384 modes/1,050 radial intervals and again with 512 modes/1,630 intervals, gives the same two values within $2\cdot10^{-11}$. In the larger experiment the root and bulk second Fourier coefficients differ by less than $6\cdot10^{-13}$. These are estimates for selecting a sign test.
+
+Run the following command in this directory.
+
+```sh
+node select.mjs /tmp/positive-trial
+```
+
+The program reproduces two data files. Their SHA256 digests are `d585f000581b03751713e801d7dda2c1633673fbb71db961d652f94de6ae41cd` for the root field and `d7c448a44e45186a8ecc1b99a09d57225d86ed51c00543cd6fde8e2650c89cf7` for the annular field. The three underlying programs, the physical negative input, the positive metric constructor and all selector parameters remain in the repository. No precision claim about the exact positive solution follows from convergence of these generators.
+
+The separate comparison aims at $|a_*C[Q_{256}]-P(0,\cdot)|\le.002$ almost everywhere. The root Hamilton--Jacobi trial uses $P\mp(.002-.012y)$, with comparisons at $.02,.08$. The annular trial has 799 Hermite knots, 2,394 affine weight segments and an exact spherical polar continuation from the R403 construction, here with selected axis parameter $.8810236698305022$. A preliminary outward-rounded test of the two complete polar crossings gave surplus greater than $4.2258\cdot10^{-6}$ on the upper side and less than $-3.9946\cdot10^{-6}$ on the lower side. Ten selected annular segments passed continuous-angle sign tests, and the first two root-adjacent cells passed both Hamilton--Jacobi comparisons. The candidate sign still requires both full continuous verifications and the true negative second moment. A strictly negative value for this frozen metric would exclude this particular seam and supply one side of a continuation test in a varied metric. It would not yield a closed family.
