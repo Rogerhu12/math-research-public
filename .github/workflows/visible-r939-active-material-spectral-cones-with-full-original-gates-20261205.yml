@@ -1,0 +1,124 @@
+name: Exact active spectral cones with original complete material model gates
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-active-material-spectral-cones-with-full-original-gates-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-exact-active-spectral-cones-with-complete-original-model-certificates.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  full-spectral-cone:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-exact-active-spectral-cones-with-complete-original-model-certificates.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_exact_active_lorentz_subsets_of_the_retained_material_models_and_check_every_original_primal_and_dual_row.py
+            /topics/visible-flex-new-mechanism/scripts/r939_exact_finite_two_by_two_spectral_epigraph_and_complete_conic_dual_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r939_positive_cylindrical_material_maps_and_exact_spectral_chain_rules_on_any_retained_true_two_jet.py
+            /topics/visible-flex-new-mechanism/computations/20261205-exact-active-spectral-cones-with-complete-original-model-certificates.json
+      - name: Restore original affine problems and previous complete primal dual vectors
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=Path(os.environ['CONFIG']).read_bytes()
+          def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert gitsha(raw)=='9a10a9ddc148fa30317bc35e9bd1de96cd213b74'
+          cfg=json.loads(raw);repo=os.environ['GITHUB_REPOSITORY']
+          counts=dict(checkout_sources=0,retrieved_pinned_blobs=0,retained_members=0)
+          for name,expected in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              p=project/name;data=p.read_bytes() if p.exists() else b''
+              if gitsha(data)!=expected:
+                  for attempt in range(6):
+                      response=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+expected],capture_output=True)
+                      if response.returncode==0:
+                          data=base64.b64decode(json.loads(response.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed: '+name)
+                      time.sleep(min(32,2**attempt))
+                  p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+                  counts['retrieved_pinned_blobs']+=1
+              else:counts['checkout_sources']+=1
+              assert gitsha(data)==expected,name
+              compile(data,name,'exec')
+          folder=Path(os.environ['RUNNER_TEMP'])/'active-material-cones-retained';folder.mkdir(exist_ok=True)
+          manifest=[]
+          for meta in cfg['restore']:
+              archive=folder.parent/(str(meta['id'])+'-full-spectrum.zip')
+              for attempt in range(6):
+                  with archive.open('wb') as dest:
+                      response=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=dest)
+                  if response.returncode==0:break
+                  if attempt==5:raise RuntimeError('Pinned artifact retrieval failed: '+str(meta['id']))
+                  time.sleep(min(32,2**attempt))
+              with archive.open('rb') as stream:
+                  assert archive.stat().st_size==meta['bytes']
+                  assert hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(archive) as z:
+                  members={}
+                  for m in z.infolist():
+                      if not m.is_dir():members.setdefault(Path(m.filename).name,[]).append(m)
+                  for rec in meta['files']:
+                      matches=members.get(rec['name'],[]);assert len(matches)==1,rec['name']
+                      data=z.read(matches[0]);digest=hashlib.sha256(data).hexdigest()
+                      assert len(data)==rec['bytes'] and digest==rec['sha256'],rec['name']
+                      target=folder/rec['name'];target.write_bytes(data);counts['retained_members']+=1
+                      manifest.append(dict(name=target.name,bytes=len(data),sha256=digest,source_archive=meta['id']))
+              archive.unlink()
+          assert counts['retained_members']==24
+          out=Path('active-material-spectral-cones');out.mkdir(exist_ok=True)
+          (out/'input-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+          print('ACTIVE_MATERIAL_CONES_RESTORED',json.dumps(counts),flush=True)
+          PY
+      - name: Install pinned conic runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - name: Exchange whole Lorentz cones and verify all original finite model rows
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          cfg=Path(os.environ['CONFIG']);doc=json.loads(cfg.read_bytes())
+          out=Path('active-material-spectral-cones');out.mkdir(exist_ok=True)
+          start=time.perf_counter_ns()
+          command=[sys.executable,str(Path(os.environ['PROJECT'])/doc['source_script']),
+              '--config',str(cfg),'--input',str(Path(os.environ['RUNNER_TEMP'])/'active-material-cones-retained'),
+              '--out',str(out)]
+          try:rc=subprocess.call(command,timeout=40*60)
+          except subprocess.TimeoutExpired:rc=124
+          row=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=doc['source_git_blob'],configuration_blob='9a10a9ddc148fa30317bc35e9bd1de96cd213b74',status=rc,
+              outer_wall_ns=time.perf_counter_ns()-start)
+          path=out/'summary.json'
+          if path.exists():
+              raw=path.read_bytes();summary=json.loads(raw)
+              row.update(summary_sha256=hashlib.sha256(raw).hexdigest(),summary_bytes=len(raw),
+                  scientific_status=summary['status'],counts=summary.get('counts',{}))
+          (out/'receipt.json').write_text(json.dumps(row)+'\n')
+          print('ACTIVE_MATERIAL_CONES_RECEIPT',json.dumps(row),flush=True)
+          sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: active-material-spectral-cones-${{ github.run_id }}-${{ github.run_attempt }}
+          path: active-material-spectral-cones/
+          if-no-files-found: warn
+          retention-days: 30
