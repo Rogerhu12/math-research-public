@@ -1,0 +1,8 @@
+{
+  "source_commit": "2eaa72a2e6ceb23374ba8c442c401cb310dd6b34",
+  "retained_current_manifest": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 110013,
+  "tracked_directory_before_bytes": 199045797,
+  "registry_sha256": "99caf825ad8218a485a7134ddb9ec34d9a3460d9eb0c49a39b51d9527cc9548b"
+}
