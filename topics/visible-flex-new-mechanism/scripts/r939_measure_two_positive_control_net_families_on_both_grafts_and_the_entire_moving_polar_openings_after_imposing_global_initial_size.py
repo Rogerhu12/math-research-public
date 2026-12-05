@@ -123,11 +123,20 @@ def main():
                 C.append(rows)
                 item['anchors'].append(dict(time=i/4,lowest=min(p[2] for p in stats),min_multiplier=min(p[1] for p in stats),
                     table=save(f'gauge-net-{run}-{i}.npz',controls=rows,raw=raw,cert=np.array(stats),knots=B.t,m=m)))
-            C=np.stack(C);base={}
+            C=np.stack(C);base={};old_material={}
+            if run==0:
+                previous=json.loads((a.input/'gauge_early'/'summary.json').read_bytes())['families'][0]
+                item['world']=previous['world']
+                item['material']=previous['material']
+                old_material={g['time']:g for g in item['material']}
+                for v in range(2):
+                    mat=read('gauge_early','base'+str(v));base[v]=(mat['G'],op.prior.area(mat['W'],mat['x']))
             for j,time0 in enumerate(o['times']):
+                if run==0 and (time0 not in o['material_times'] or time0 in old_material):continue
                 b,l,_=sources(time0);w=weights(time0);S=model.Section(b,B,m,np.einsum('f,fij->ij',w,C),o,time0)
-                info,arr=inspect(S,native,o['world_radial'],o['world_angle'],.381)
-                info['file']=save(f'gauge-world-{run}-{j}.npz',**arr);item['world'].append(info);write()
+                if run:
+                    info,arr=inspect(S,native,o['world_radial'],o['world_angle'],.381)
+                    info['file']=save(f'gauge-world-{run}-{j}.npz',**arr);item['world'].append(info);write()
                 if time0 in o['material_times']:
                     mr=dict(time=time0,layouts=[])
                     for v,(nx,na,ph) in enumerate(((47,60,0.),(64,77,.337))):
