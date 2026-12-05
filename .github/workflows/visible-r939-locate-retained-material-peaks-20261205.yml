@@ -1,0 +1,94 @@
+name: Locate retained independent material peaks without evaluating a surface
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-locate-retained-material-peaks-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/locate-the-retained-independent-material-peaks-without-new-surface-reads-20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  retained-peaks:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/locate-the-retained-independent-material-peaks-without-new-surface-reads-20261205.json
+            /topics/visible-flex-new-mechanism/scripts/r939_locate_the_independent_metric_peaks_using_only_retained_material_jets_and_exact_spline_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r939_register_nine_saved_actual_rolling_surfaces_by_full_positive_two_coordinate_spline_layers_without_changing_their_images.py
+      - name: Restore only already retained tensors and pure spline coefficients
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,subprocess,urllib.request,zipfile
+          from pathlib import Path
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          def blob(b):return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          raw=Path('topics/visible-flex-new-mechanism/computations/locate-the-retained-independent-material-peaks-without-new-surface-reads-20261205.json').read_bytes();assert blob(raw)=='bd017fab4fb7ec317ab085ed59078dc671d3fe1d'
+          cfg=json.loads(raw);api=os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']
+          assert blob(Path(cfg['entry']['path']).read_bytes())==cfg['entry']['blob']
+          p=Path(cfg['layer_path'])
+          if blob(p.read_bytes())!=cfg['layer_blob']:
+              req=urllib.request.Request(api+'/git/blobs/'+cfg['layer_blob'],headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=60) as f:d=json.load(f)
+              p.write_bytes(base64.b64decode(d['content']))
+          assert blob(p.read_bytes())==cfg['layer_blob']
+          for pth in (cfg['entry']['path'],cfg['layer_path']):compile(Path(pth).read_bytes(),pth,'exec')
+          r=cfg['input'];z=Path('retained.zip')
+          cmd=['curl','--fail','--silent','--show-error','--location','--retry','5','--retry-all-errors','-H',
+               'Authorization: Bearer '+os.environ['GH_TOKEN'],api+'/actions/artifacts/'+str(r['artifact'])+'/zip']
+          with z.open('wb') as f:subprocess.run(cmd,stdout=f,check=True)
+          with z.open('rb') as f:assert z.stat().st_size==r['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==r['zip_sha256']
+          out=Path('retained');out.mkdir();wanted={}
+          with zipfile.ZipFile(z) as ar:
+              names={Path(v.filename).name:v for v in ar.infolist() if not v.is_dir()}
+              raw=ar.read(names['summary.json'])
+              assert len(raw)==r['summary_bytes'] and sha(raw)==r['summary_sha256']
+              doc=json.loads(raw);full=next(v for v in doc['rows'] if v['kind']=='complete')
+              refs={v['name']:v for v in full['files']}
+              for name in refs:
+                  if name.startswith(('actual-frame-','independent-')) or name in ('nine-frame-material-family.npz','fixed-reference-work.npz'):
+                      raw=ar.read(names[name]);ref=refs[name]
+                      assert len(raw)==ref['bytes'] and sha(raw)==ref['sha256']
+                      (out/name).write_bytes(raw);wanted[name]=ref
+          print('RETAINED_ONLY_RESTORED',json.dumps(dict(files=len(wanted),new_surface_evaluations=0)),flush=True)
+          PY
+      - name: Install numerical readers
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Compare exact retained map paths and physical curvature
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          out=Path('retained-material-peaks');out.mkdir();start=time.perf_counter_ns()
+          rc=subprocess.call([sys.executable,'topics/visible-flex-new-mechanism/scripts/r939_locate_the_independent_metric_peaks_using_only_retained_material_jets_and_exact_spline_paths.py','topics/visible-flex-new-mechanism/computations/locate-the-retained-independent-material-peaks-without-new-surface-reads-20261205.json','retained',str(out)])
+          row=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              trigger=os.environ['GITHUB_SHA'],status=rc,outer_wall_ns=time.perf_counter_ns()-start)
+          p=out/'summary.json'
+          if p.exists():row.update(summary_bytes=p.stat().st_size,summary_sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+          (out/'receipt.json').write_text(json.dumps(row)+'\n')
+          print('RETAINED_MATERIAL_PEAK_RECEIPT',json.dumps(row),flush=True)
+          sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: retained-material-peaks-${{ github.run_id }}-${{ github.run_attempt }}
+          path: retained-material-peaks/
+          if-no-files-found: warn
+          retention-days: 30
