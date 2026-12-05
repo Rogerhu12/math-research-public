@@ -28,10 +28,11 @@ class Pairs(old.Pairs):
             unique=np.unique(np.r_[i,j]);self.tables={int(p):self.site(p) for p in unique}
         ei=np.array([self.tables[p][0] for p in i]);ej=np.array([self.tables[p][0] for p in j])
         # Unit axes are reflected on the lower half; inactive (hard) endpoints use zero axes.
-        cross=(np.linalg.norm(np.cross(ei,ej),axis=1)>1e-12)
+        cross=np.any(ei!=0,axis=1)&np.any(ej!=0,axis=1)&~np.all(ei==ej,axis=1)&~np.all(ei==-ej,axis=1)
         dn=Z['n'][i]-old['n'][i]
         A=(dn*ej).sum(axis=1)
-        B=((Z['X'][j]-old['X'][j])*ej).sum(axis=1)
+        square=(ej*ej).sum(axis=1)
+        B=((Z['X'][j]-old['X'][j])*ej).sum(axis=1)/np.where(square>0,square,1.)
         lin=(old['n'][i]*d).sum(axis=1)+(dn*d0).sum(axis=1)
         base=2*(c*d).sum(axis=1)-(c*c).sum(axis=1)/ell
         normal=(Z['n'][i]*d).sum(axis=1)
