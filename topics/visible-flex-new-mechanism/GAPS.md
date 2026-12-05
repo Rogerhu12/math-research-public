@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+2026-12-05 21:32 UTC，[475687 双整负翼帽](results/R939-two-complete-helicoidal-polar-disks-carry-the-same-sign-changing-metric-throughout-the-motion-and-pass-the-directed-normal-ball-tests.md)。两个真硬件的每一点已共用同一非恒K度量且全时过.723两序，包括负翼；新初D0<7.221842998、终两极及未标幅已证。四整接体中最好五网g .229055、κ7.0663、初κ4.0148、球+.041928，自由桥仍缺。另在固定弧长无相移的实际恒挠率带上找到实幅，闭返回件正在检验。
+
 2026-12-05 20:55 UTC，[475677 真变初体](results/R939-moving-the-true-initial-spindle-at-its-observed-focal-points-changes-the-induced-metric-and-preserves-the-strict-diameter-and-both-displacements.md)。两轮共42个峰试、8次全接触，首真实初体κ1.624966→1.572623，新的实际I0得到五布局e=.200256154、κ2.639992与r=.71875球+.031231924。受控初点动<.000197596566266，D0<7.179842998；δE>.060078501、δmat>2.377。完整连接面仍欠全度量/曲率/法管。下一换同一真非恒K的Bour全盘，让真负K翼进入共同g开部件。
 
 2026-12-05 20:45 UTC，[475670 扩帽完整证](results/R939-the-two-enlarged-helicoidal-disks-clear-all-ordered-normal-balls-throughout-their-entire-motion-at-radius-point-seven-one-eight-seven-five.md)。当前第4真姿的两个 .73/.65 全材料盘、所有时及两序两号严格过 .71875。早13盒一切中心到另整盘 >.784629373503，晚物理距离多余 >.00159；0新物理积分。原宽袖五布局首帧峰1.6249659，整接体尚欠真实首曲率与共同 g，下一同时动真实初/后帧并重算新初诱导张量。
