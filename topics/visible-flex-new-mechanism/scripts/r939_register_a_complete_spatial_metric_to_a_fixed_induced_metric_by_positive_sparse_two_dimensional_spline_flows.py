@@ -62,7 +62,7 @@ def measure(G,I):
     return dict(extrema=[float(v.min()),float(v.max())],sup_log=float(abs(z).max()),gram=float(abs(v-1).max()),
                 rms_log=float(np.sqrt(np.mean(z*z))),q995_log=float(np.percentile(abs(z),99.5)))
 
-def direction(base,fields,G,x,u,nr,na,settings):
+def direction(base,fields,G,x,u,nr,na,settings,spatial=None,physical_guards=None):
     f=Field(nr,na);B,Bx,Bu=f.basis(x,u);I=evaluate(base,fields,x,u)
     live=np.flatnonzero(np.asarray(B.sum(axis=1)).ravel()>0)
     if not len(live):raise ValueError('The proposed field has no independent working samples')
@@ -87,12 +87,20 @@ def direction(base,fields,G,x,u,nr,na,settings):
             g2=vi[:,1]*jv[:,k,0]+vj[:,1]*iv[:,k,0]
             factor=scale*weights*fre
             blocks.append(B.multiply((factor*g0)[:,None])+Bx.multiply((factor*g1)[:,None])+Bu.multiply((factor*g2)[:,None]))
+        if spatial is not None:
+            d=np.einsum('ni,nijd,nj->nd',vi,spatial,vj)
+            blocks.append(sparse.csr_matrix((weights*fre)[:,None]*d))
         J.append(sparse.hstack(blocks,format='csr'));R.append(weights*(z[:,i] if i==j else np.zeros(len(x))))
+    if physical_guards is not None:
+        guard,r=physical_guards
+        J.append(sparse.hstack((sparse.csr_matrix((len(r),2*f.size)),sparse.csr_matrix(guard)),format='csr'));R.append(r)
     A=sparse.vstack(J,format='csr');rhs=-np.concatenate(R)
     scale=np.maximum(np.sqrt(np.asarray(A.power(2).sum(axis=0)).ravel()),1e-3)
     out=lsmr(A@sparse.diags(1/scale),rhs,damp=settings['ridge'],atol=2e-6,btol=2e-6,maxiter=180)
     d=out[0]/scale
-    f.c=d.reshape(2,f.size).T.copy()
+    f.c=d[:2*f.size].reshape(2,f.size).T.copy()
     bound=f.norm_bound()
-    f.c*=min(1.,settings['jacobian_limit']/max(bound,1e-12))
-    return f,dict(unscaled_bound=bound,certified_derivative=f.norm_bound(),lsmr_stop=int(out[1]),iterations=int(out[2]),predicted_rms=float(np.sqrt(np.mean((A@np.r_[f.c[:,0],f.c[:,1]]-rhs)**2))))
+    rate=min(1.,settings['jacobian_limit']/max(bound,1e-12))
+    f.c*=rate
+    d*=rate
+    return f,d[2*f.size:],dict(unscaled_bound=bound,certified_derivative=f.norm_bound(),lsmr_stop=int(out[1]),iterations=int(out[2]),predicted_rms=float(np.sqrt(np.mean((A@d-rhs)**2))))
