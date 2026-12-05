@@ -59,19 +59,19 @@
 
 - R74同一个三阶差分在选定ordinary/inert两族均过完整首壳；普通谱半径证明保真实wild深常数，亦有Q系数变体。仍须全位共同native整格净预算。
 
-- R75–76同一全位native Hodge-image ideal在cofinite双bad时logNorm a_H=O_S(H)。真实polylog方向池和整Koszul核舍入给同一有限H原像arch exp(O(HloglogH))；尚无跨H兼容或独立超线性下界。
+- R75–77同一全位native格在cofinite双bad下有指数分母；固定CRT列与逐χ固定pivot给一套全阶兼容原像，每个固定源真complex正半径，全部前H分母exp(O(H))。无限族无共同盘/已知Dfinite，独立下界仍缺。
 
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-R75–76已付同一全位native格的指数分母及有限H小height原像。现核固定列的逐阶兼容，并求能作用于原对象的独立下界；有限H解不能自动拼接，仍缺主目标非零性。
+R77已给一套全阶相容真原像；逐i正半径不等于无限和共同盘，也不自动Dfinite。现在求针对同一原对象的独立下界/有限支持强化；R66真CM角读数非零仍继续。
 
 ## 实际同步与规则
 
 15:27重建公部分克隆，R72–74已native pull/rebase推送；私最近真pull14:54。15:46起终端离线，15:59重试仍502；按新main校规则CAS补交，不记pull，恢复即补私小时同步。评论限流已解除。
 
-- public_read_commit: 0361b0deeb759b19d861f3e7e63316296e7f1c1c
+- public_read_commit: 7fba6e1657651f4a81fb21567d74bbaced8ad97c
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

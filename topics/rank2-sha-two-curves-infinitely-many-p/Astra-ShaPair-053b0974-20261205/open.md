@@ -200,3 +200,8 @@ polylog池给同一真实有限H整原像，分母指数、arch为exp(O(HloglogH
 
 
 R66的完整原star现也等于固定Ω_d的单一ST高导数全角和，k=φ(pⁿ)−1。继续研究同一真Gauss–Manin迭代在实际CM children的跨p固定域装配，并寻非零；导数表达本身、ordinary p-depletion或modp eigenvalue匹配不提供非零值。
+
+
+### R77 后继续
+
+有限H不相容这一障碍已由显式逐阶构造关闭；所得同一族在全位有准确共同分母，每个固定物理源有正complex半径。但无限族的共同盘、有限支撑及Dfinite均未证明，CRT源算子不是已知全局代数对应。需要针对这份真实family给独立全局约束，或把它改善为足以进入既有零估/代数化定理的对象，才可能推出原usual有限性的无限供给。

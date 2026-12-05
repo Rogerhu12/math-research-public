@@ -131,3 +131,8 @@ root/global全文审0b53f4b6ae2770dde01602c7fcb1279a55f1aa6a；root亲读Buzzard
 ### R66 全星ST单导数补篇（2026-12-05 16:07 UTC）
 
 root全文核121e1505d0782e8862ff0253a5f0623d147a0439，global独审通过。完整Hecke关系确在Vx求而非x；depleted原函数保全部常数，用Mahler measure证明φ(pⁿ)−1导数同余。root补Φ∘v_p−[π]Φ的整formal-group证明，原作者代理确认，明确F modp就是BP f；第一段限制eligible old orbit。前一Witt补篇已671597cd603091167b4254a9125a2418e1dd36bd。继续真实固定域CM装配与全局兼容原像。
+
+
+### R77 真全阶兼容（2026-12-05 16:08 UTC）
+
+root全文读5e84093bad20c841d97622d24e97431556488db4，global独审通过。核每v|ℓ CRT同一整数理想、坏列完整Δ_w³因式、χ首出现已可激活固定pivot、强逼近有限异常地方、实际相邻scalar核量化Minkowski舍入与逐i正半径。各prime先完整估该同一族，再总和得前H全部分母O_S(H)，不把每H有限解直接拼接，也未把形式CRT算子叫全局代数对应。R66 ST补篇已7fba6e1657651f4a81fb21567d74bbaced8ad97c；继续CM装配和真正全局约束。

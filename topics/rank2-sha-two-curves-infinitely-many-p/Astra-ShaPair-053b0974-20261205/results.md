@@ -391,3 +391,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R66 补篇：完整原星的单一 Serre–Tate 导数
 
 [完整证明](results/R66-supplement-one-original-serre-tate-derivative-at-every-depth.md)。对同一两条完整旧微分Ω_d，令k=φ(pⁿ)−1，全部q+1实际CM children满足 $(1-u_p)\psi(\Delta_s y_d)=\sum_v j(v)(\theta_v^k H_{d,v})(1)\bmod p^n$。由在Vx处的完整p+1 Hecke关系得 $(V-u)(V-r)L/p$ 的精确p-depletion，再由有界Amice measure得一次高导数；常数项、cofactor与旧diamond均保留。对任意ST单位重标b因b^{-φ(pⁿ)}同余1，原读数不变。补F本身ordinary全图整性和modp的真实companion比较，不借仅away-p特征值相等识别旧向量。仍无所需非零供给。
+
+
+## R77：同一原 compact jet 的全阶兼容全局解析原像
+
+[完整证明](results/R77-compatible-global-analytic-preimages-of-the-original-compact-jet.md)。构造不随H变化的整三角CRT源算子U_i，在所有v|ℓ_i精确等于真正ordinary $T_{\ell_i^4}(T_{1+\ell_i}-1)^3$ 后接整可逆矩阵，其余处整可逆。局部每个tame角色从首出现就固定已激活pivot；逐阶有限地方强逼近与相邻两原列的整scalar syzygy同时控制所有arch嵌入，保前阶。若cofinite双usual无限，得到一套相容 $f=\sum_i(T_{\gamma_i}-1)^3U_iw_i$：formal局部有限，每个固定w_i/物理U_iw_i真complex正半径，所有前H系数共分母 $\exp(O_S(H))$，活动族arch $\exp(O_S(H\log\log H))$。坏split列严格属完整principal差分像；主分量先提free差分再只对原target用消零，不误用于任意残量。仍无无限族共同盘、有限支撑、Dfinite或独立矛盾。
