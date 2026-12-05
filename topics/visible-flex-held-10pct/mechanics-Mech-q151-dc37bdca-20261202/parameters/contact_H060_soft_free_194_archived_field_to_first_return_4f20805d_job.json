@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-free-own-i12-through-first-return",
+  "script": "contact_H060_measured_first_return_from_complete_archive_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_soft_free_194_archived_field_to_first_return_4f20805d.json",
+    "--plan-sha256",
+    "d52d653026f5a0fee35e9fd4fb49a9b9e23dd65f1e83c70be5f071b35b8ac22a",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "source": {
+    "run_id": 47526690887,
+    "job_id": 145694734092,
+    "source_commit": "32d05eaf87e0da736dbe789a7d2fcccbedc63323",
+    "publication": "e4c67d7e4e3fc572ca08972b83271a5eaf3eb096",
+    "archive_id": 15937864038,
+    "archive_bytes": 419769465,
+    "archive_sha256": "0f72c6f084183456cb4ccb92e4ea69041a6b2c6e7c6bfb976b68c03411587d19",
+    "sources": {
+      "center": {
+        "path": "results/source_receipts/a45_measured_coupled_finite_space_fold_center_4f20805d.json",
+        "bytes": 12749,
+        "sha256": "8fe0e8cfb4c18ae3994593ad1a2cc99b161e187f719001a8187bee3d30604052"
+      },
+      "side": {
+        "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/measured_wall_side.json",
+        "bytes": 20794,
+        "sha256": "2f3d4b9f49a90eabcf48d5043516ef3e50772cc4f99bf4bd8dad276bd252d8c3"
+      },
+      "replay": {
+        "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/own_center_coordinate_replay.json",
+        "bytes": 3539,
+        "sha256": "2ea84d55fe98be861542990946b7e8bb525a74a8372c03dbbb1e84f91fef13b5"
+      },
+      "identity": {
+        "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/identity.json",
+        "bytes": 173,
+        "sha256": "320808ed54d6c5b4b060a34ee9fb34d225100027708c14d572a5a90b86597e9c"
+      },
+      "G3": {
+        "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G3/progress.json",
+        "bytes": 17374,
+        "sha256": "3ca5f0354cda9e45e5d76ecbd46246c30c624a841f151a1a434b019d46f63cd0"
+      },
+      "G3source": {
+        "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G3/source_block_receipts.json",
+        "bytes": 365,
+        "sha256": "f21484b84963a94409f6a81aadc4ab9d2483a7f8c216a3fe291fc47ca3a1766a"
+      },
+      "G5": {
+        "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G5/progress.json",
+        "bytes": 16085,
+        "sha256": "8a4462255c89986543dabe64a91a07d6c0a9731101c15f18d8ef037f9eb89164"
+      },
+      "G5source": {
+        "path": "results/runs/47526690887/extension-1-a45-measured-fold-101-wall-minimum-and-conditional-flanks/output/points/force-minimum-1/G5/source_block_receipts.json",
+        "bytes": 365,
+        "sha256": "4e75bf2ab73008785c67e5731846ce4d1d8ce5327d05560be0b1dd8787a2eaa7"
+      }
+    }
+  },
+  "degree": 45,
+  "source_center_h_mm": 0.0030474897231595626,
+  "h_mm": 0.0030779646203911585,
+  "thickness_ratio": 1.01,
+  "C_mm": 7.361639222982724,
+  "source_center_state": "7438fa5c142b770e048b2531bd82e5a8d041e61f2dce516055ad1ade0f954619",
+  "source_center_x": "93d1b2519c50bfcfd5eeab6a174ffdd5c09d76d69ed9df78231e66d5df1c060d",
+  "current_constraint_rank": 8,
+  "old_to_current_projector_error": 1.0500225569007397e-14,
+  "measured_force_interval_N": [
+    2.348645513938344e-8,
+    2.4857281884344076e-8
+  ],
+  "G3_G5_relaxed_force_difference_N": 1.4613188433374263e-14,
+  "by_rule": {
+    "G3": {
+      "state": "9e134dec2de2084d7812be0290fd0c72328e284feae2f89d76bd2374696a704c",
+      "x": "39daa986d801c8940a04514f568309060e392ba3bd9785229235f32bcf0a55ef",
+      "parent": "7438fa5c142b770e048b2531bd82e5a8d041e61f2dce516055ad1ade0f954619",
+      "source_blocks": 328,
+      "H_index": "b51a9af8059c785d41cfb60fc2f6b872e12683f815d60e01ae2ffc3e175e523e",
+      "curvature_index": "4ce9d71e67176c5838275ca2f2ea5a07347dee57ba5085ca50838731532688a7",
+      "C_mm": 7.361639222982724,
+      "fixed_gradient_inf": 8.812120982388758e-11,
+      "minimum_fixed_eigenvalue": 0.00030578602319542464,
+      "r_N": 2.4174646171292352e-8,
+      "relaxed_r_N": 2.4169137047175877e-8,
+      "linear_force_uncertainty_N": 6.686940426822526e-10,
+      "k_N_per_mm": 4.8932528267920664e-11,
+      "dk_dC_N_per_mm2": 5.33387690734222e-7,
+      "local_C_offset_mm": -0.0000917391404375376,
+      "local_force_offset_N": -2.244514041367276e-15
+    },
+    "G5": {
+      "state": "ae5502ceff20f383983c79ad0f875b83ae33a63c366b3e94fbf38acf8768407e",
+      "x": "39daa986d801c8940a04514f568309060e392ba3bd9785229235f32bcf0a55ef",
+      "parent": "9e134dec2de2084d7812be0290fd0c72328e284feae2f89d76bd2374696a704c",
+      "source_blocks": 556,
+      "H_index": "410c654a6e54347a78005cc37afdf3690f7b668b48cc903bff30c03e036521aa",
+      "curvature_index": "7274067a6ca298a2993b0e60c386cd29c0cfbd24962c6c9900b98e6e303d6cc1",
+      "C_mm": 7.361639222982724,
+      "fixed_gradient_inf": 8.34244684935833e-11,
+      "minimum_fixed_eigenvalue": 0.00030578602410274156,
+      "r_N": 2.4174585363363204e-8,
+      "relaxed_r_N": 2.416915166036431e-8,
+      "linear_force_uncertainty_N": 6.826819077924381e-10,
+      "k_N_per_mm": 4.8910796108280485e-11,
+      "dk_dC_N_per_mm2": 5.333877037105039e-7,
+      "local_C_offset_mm": -0.00009169839455996687,
+      "local_force_offset_N": -2.2425207398895976e-15
+    }
+  },
+  "physical_response": {
+    "energy_J": {
+      "G3": 1.209790752058624e-8,
+      "G5": 1.209790748319596e-8,
+      "absolute_difference": 3.7390279259987286e-17,
+      "relative_to_G5": 3.09064020467362e-9,
+      "passes_2pct": true
+    },
+    "membrane_J": {
+      "G3": 1.5676464999411217e-9,
+      "G5": 1.5676464583284225e-9,
+      "absolute_difference": 4.1612699210970877e-17,
+      "relative_to_G5": 2.6544696343933565e-8,
+      "passes_2pct": true
+    },
+    "bending_J": {
+      "G3": 1.0530261020645119e-8,
+      "G5": 1.0530261024867539e-8,
+      "absolute_difference": 4.222419537393285e-18,
+      "relative_to_G5": 4.009795699671556e-10,
+      "passes_2pct": true
+    },
+    "mid_abs": {
+      "G3": 0.000015196548451138361,
+      "G5": 0.000015196548451138361,
+      "absolute_difference": 0,
+      "relative_to_G5": 0,
+      "passes_2pct": true
+    },
+    "exterior_abs": {
+      "G3": 0.00003786201605892409,
+      "G5": 0.000037863881855580855,
+      "absolute_difference": 1.8657966567621888e-9,
+      "relative_to_G5": 0.0000492764229478279,
+      "passes_2pct": true
+    },
+    "interior_abs": {
+      "G3": 0.00004017979138966693,
+      "G5": 0.000040181756895332584,
+      "absolute_difference": 1.9655056656542455e-9,
+      "relative_to_G5": 0.00004891537397864636,
+      "passes_2pct": true
+    }
+  },
+  "qualified_source_result": "positive_measured_local_minimum",
+  "side_verified": "thicker",
+  "adjacent_displacement_space_qualified": false,
+  "scope": "The local minimum of radial force is positive on this high-amplitude K65/M9 plus 24 branch at the measured wall. The reported position and force offsets are local estimates."
+}

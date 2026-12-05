@@ -1,0 +1,235 @@
+{
+  "run": "47506555501",
+  "fixtures": {
+    "H020-fixed-free": {
+      "rows": [
+        {
+          "index": 4,
+          "theta_deg": 20,
+          "G5_material_H_s": [
+            395.36719241799983,
+            393.8647880879994,
+            397.85031974200047
+          ],
+          "G5_material_H_total_s": 1187.0823002479997,
+          "current_direction_calls": 9,
+          "current_direction_time_excluding_G5_H_s": 592.9071320239996,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 126.43633950499998,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 3,
+          "chronological_solve_s": 4088.3932223740003,
+          "independent_readback_s": 1283.9613744149992
+        },
+        {
+          "index": 5,
+          "theta_deg": 25,
+          "G5_material_H_s": [
+            390.18516783299947,
+            394.40591531800055,
+            399.6329248479997,
+            395.01558822900006,
+            394.03233355500015
+          ],
+          "G5_material_H_total_s": 1973.271929783,
+          "current_direction_calls": 22,
+          "current_direction_time_excluding_G5_H_s": 1265.9830073909998,
+          "lower_rule_search_origin": "previous_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 0.0020392070000525564,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 7,
+          "chronological_solve_s": 3688.7878142789996,
+          "independent_readback_s": 0.000021985000785207376
+        },
+        {
+          "index": 6,
+          "theta_deg": 29.999999999999996,
+          "G5_material_H_s": [
+            393.45114980499966,
+            390.94684896299987,
+            386.8429808209985,
+            388.81438071699995,
+            396.95046601000104
+          ],
+          "G5_material_H_total_s": 1957.005826315999,
+          "current_direction_calls": 21,
+          "current_direction_time_excluding_G5_H_s": 948.649183548001,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 98.98629948300004,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 7,
+          "chronological_solve_s": 3453.5365433570005,
+          "independent_readback_s": 0.000018660999558051117
+        }
+      ],
+      "G5_material_H_calls": 13,
+      "G5_material_H_total_s": 5117.360056346999,
+      "chronological_solve_s": 11230.717580010001,
+      "independent_readback_s": 1283.9614150609996,
+      "material_H_fraction_of_chronological_solve": 0.4556574430698525
+    },
+    "H020-soft-free": {
+      "rows": [
+        {
+          "index": 4,
+          "theta_deg": 20,
+          "G5_material_H_s": [
+            503.540755472,
+            494.98789143200065,
+            496.8454588100003
+          ],
+          "G5_material_H_total_s": 1495.374105714001,
+          "current_direction_calls": 14,
+          "current_direction_time_excluding_G5_H_s": 647.1966312900022,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 201.52635163100013,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 2,
+          "chronological_solve_s": 5092.40698407,
+          "independent_readback_s": 1996.6377028750003
+        },
+        {
+          "index": 5,
+          "theta_deg": 25,
+          "G5_material_H_s": [
+            494.65480490900154,
+            501.69504096699893,
+            478.3390860890013,
+            483.1013596360008
+          ],
+          "G5_material_H_total_s": 1957.7902916010025,
+          "current_direction_calls": 14,
+          "current_direction_time_excluding_G5_H_s": 776.1898622689969,
+          "lower_rule_search_origin": "previous_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 0.014859405999231967,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 5,
+          "chronological_solve_s": 3275.6843536920005,
+          "independent_readback_s": 0.000024324999685632065
+        },
+        {
+          "index": 6,
+          "theta_deg": 29.999999999999996,
+          "G5_material_H_s": [
+            490.048296211,
+            509.52894342000036,
+            485.6196741189997,
+            484.17496494699844,
+            481.56561485100065
+          ],
+          "G5_material_H_total_s": 2450.937493547999,
+          "current_direction_calls": 17,
+          "current_direction_time_excluding_G5_H_s": 1093.8768234139989,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 158.1434172240006,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 5,
+          "chronological_solve_s": 4374.408463869,
+          "independent_readback_s": 0.0003384749998076586
+        }
+      ],
+      "G5_material_H_calls": 12,
+      "G5_material_H_total_s": 5904.101890863003,
+      "chronological_solve_s": 12742.499801631002,
+      "independent_readback_s": 1996.6380656749998,
+      "material_H_fraction_of_chronological_solve": 0.4633393747518282
+    },
+    "H080-fixed-sync": {
+      "rows": [
+        {
+          "index": 6,
+          "theta_deg": 29.999999999999996,
+          "G5_material_H_s": [
+            399.30653679099987
+          ],
+          "G5_material_H_total_s": 399.30653679099987,
+          "current_direction_calls": 4,
+          "current_direction_time_excluding_G5_H_s": 158.0965482460001,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 136.4887349390001,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 4,
+          "chronological_solve_s": 2633.486180856,
+          "independent_readback_s": 0.000021343999833334237
+        },
+        {
+          "index": 7,
+          "theta_deg": 35,
+          "G5_material_H_s": [
+            392.3388875799992,
+            398.7534613980006
+          ],
+          "G5_material_H_total_s": 791.0923489779998,
+          "current_direction_calls": 8,
+          "current_direction_time_excluding_G5_H_s": 317.0204310469999,
+          "lower_rule_search_origin": "previous_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 0.002044157999989693,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 6,
+          "chronological_solve_s": 1798.0828533409995,
+          "independent_readback_s": 0.00002242600021418184
+        },
+        {
+          "index": 8,
+          "theta_deg": 40,
+          "G5_material_H_s": [
+            401.0462892200003,
+            409.9724992039992
+          ],
+          "G5_material_H_total_s": 811.0187884239995,
+          "current_direction_calls": 11,
+          "current_direction_time_excluding_G5_H_s": 435.14189133700165,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 103.30846121100058,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 8,
+          "chronological_solve_s": 1920.6461986799995,
+          "independent_readback_s": 1322.5519054390006
+        },
+        {
+          "index": 9,
+          "theta_deg": 45,
+          "G5_material_H_s": [
+            393.4924883530002,
+            401.34321313700093,
+            394.6500621860014,
+            380.99634743799834
+          ],
+          "G5_material_H_total_s": 1570.4821111140009,
+          "current_direction_calls": 14,
+          "current_direction_time_excluding_G5_H_s": 676.022175697999,
+          "lower_rule_search_origin": "previous_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 0.0020557230000122217,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 8,
+          "chronological_solve_s": 2936.4170880090005,
+          "independent_readback_s": 0.000020241999663994648
+        },
+        {
+          "index": 10,
+          "theta_deg": 50,
+          "G5_material_H_s": [
+            395.74357129200143,
+            394.0521862730002,
+            388.72181472100056
+          ],
+          "G5_material_H_total_s": 1178.5175722860022,
+          "current_direction_calls": 13,
+          "current_direction_time_excluding_G5_H_s": 594.3056322250013,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 102.51452040000004,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 7,
+          "chronological_solve_s": 2446.1569655059993,
+          "independent_readback_s": 0.000023597000108566135
+        }
+      ],
+      "G5_material_H_calls": 12,
+      "G5_material_H_total_s": 4750.417357593002,
+      "chronological_solve_s": 11734.789286391999,
+      "independent_readback_s": 1322.5519930480004,
+      "material_H_fraction_of_chronological_solve": 0.40481488347658046
+    }
+  },
+  "scope": "The original Newton iteration time includes any material tangent constructed in that iteration. Subtracting its measured tangent time leaves contact assembly, step selection and actual G5 trial evaluations together. The separate readback time covers each node’s registered independent measurements."
+}

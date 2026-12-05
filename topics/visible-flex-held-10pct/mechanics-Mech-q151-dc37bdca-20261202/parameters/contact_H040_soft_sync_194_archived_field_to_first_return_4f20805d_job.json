@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-soft-sync-own-i6-through-first-return",
+  "script": "contact_H040_soft_sync_actual_first_return_after_measured_pad_replay_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+    "--registration-sha256",
+    "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_sync_194_archived_field_to_first_return_4f20805d.json",
+    "--resume-sha256",
+    "b0ac73204c5d863eed4d6682e19d9ff65977a17e571c0276b25d1fd1068b99b4"
+  ]
+}

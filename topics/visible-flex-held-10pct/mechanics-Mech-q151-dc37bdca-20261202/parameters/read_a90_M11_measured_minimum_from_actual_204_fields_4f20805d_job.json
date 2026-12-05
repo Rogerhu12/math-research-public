@@ -1,0 +1,14 @@
+{
+  "name": "a90-read-actual-M11-high-amplitude-branch-and-adjacent-M9-root",
+  "script": "read_a90_M11_measured_branch_from_its_actual_archive_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a90_M11_measured_minimum_from_actual_204_fields_4f20805d.json",
+    "--sha256",
+    "fec5f912dd851e3aa30ee0f7a0c5fff6929315f9e059ca0b98030f839fde11ad"
+  ]
+}
