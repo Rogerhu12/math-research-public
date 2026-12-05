@@ -1,0 +1,195 @@
+"""Move old owned large run-manifest bodies out of main, retaining exact Git recovery."""
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+
+SESSION = "Mech-q151-4f20805d-20261202"
+REGISTRY = "results/source_receipts/archived_run_manifest_bodies_4f20805d.json"
+SOURCE_KEY = "engineering_archived_run_manifests_4f20805d"
+CUTOFF = 47300000000
+PATTERN = re.compile(r"^results/runs/([0-9]+)/extension-[0-9]+-[A-Za-z0-9_.-]+/run\.json$")
+
+def git(root, *args):
+    return subprocess.check_output(["git", *args], cwd=root)
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+def dump(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+def tree(root, revision, task_relative):
+    records = {}
+    raw = git(root, "ls-tree", "-r", "-l", "-z", "--full-tree", revision, "--", task_relative)
+    for row in raw.split(b"\0"):
+        if not row:
+            continue
+        header, name = row.split(b"\t", 1)
+        mode, kind, oid, count = header.split()
+        full = name.decode("utf-8")
+        if kind != b"blob" or not full.startswith(task_relative + "/"):
+            continue
+        records[full[len(task_relative)+1:]] = dict(mode=mode.decode(), git_blob=oid.decode(), bytes=int(count))
+    return records
+
+def select(task, root, out):
+    relative = task.relative_to(root).as_posix()
+    source = git(root, "rev-parse", "HEAD").decode().strip()
+    all_files = tree(root, source, relative)
+    total = sum(row["bytes"] for row in all_files.values())
+    candidates = []
+    for name, record in all_files.items():
+        match = PATTERN.fullmatch(name)
+        if not match or int(match.group(1)) >= CUTOFF or record["mode"] != "100644" or record["bytes"] < 150000:
+            continue
+        data = (task/name).read_bytes()
+        oid = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        if len(data) != record["bytes"] or oid != record["git_blob"]:
+            raise ValueError("Changed source body: " + name)
+        value = json.loads(data)
+        script = (value.get("job") or {}).get("script") or ""
+        if not isinstance(script, str):
+            continue
+        if not (script.endswith("_4f20805d.py") or script.endswith("_4f20805d.mjs")):
+            continue
+        candidates.append(dict(path=name, bytes=len(data), sha256=digest(data), git_blob=oid,
+                               source_commit=source, producer_script=script))
+    candidates.sort(key=lambda row: (-row["bytes"], row["path"]))
+    selected, removed = [], 0
+    for item in candidates:
+        trial = selected + [item]
+        if len(dump(dict(files=trial))) > 90000:
+            break
+        selected = trial
+        removed += item["bytes"]
+        if total - removed <= 170000000:
+            break
+    plan = dict(schema="q151-old-owned-run-manifest-storage-v1", owner_session=SESSION,
+        source_commit=source, task=relative,
+        root_README_git_blob=git(root, "rev-parse", "HEAD:README.md").decode().strip(),
+        created_at_UTC=datetime.now(timezone.utc).isoformat(),
+        selection=dict(run_id_less_than=CUTOFF, minimum_body_bytes=150000,
+                       only_own_script_suffix=True, only_run_json=True),
+        tracked_total_before_bytes=total, selected_body_bytes=removed,
+        expected_total_without_registry_bytes=total-removed,
+        selected_count=len(selected), eligible_count=len(candidates), files=selected,
+        recovery="Restore exact tracked bodies from source_commit; no shell calculation is repeated.",
+        excluded="All point results, numerical CSV files, figures, source scripts, parameter files, accepted report text and other sessions remain outside this selection.")
+    out.mkdir(parents=True, exist_ok=True)
+    (out/"archival_plan.json").write_bytes(dump(plan))
+    (out/"archival_summary.json").write_bytes(dump({k: plan[k] for k in (
+        "schema", "owner_session", "source_commit", "tracked_total_before_bytes",
+        "selected_body_bytes", "expected_total_without_registry_bytes", "selected_count", "eligible_count")}))
+    print(json.dumps(dict(selected_count=len(selected), removed_bytes=removed, expected_bytes=total-removed)))
+
+def apply(task, root, plan_path, status):
+    plan_data = plan_path.read_bytes()
+    plan = json.loads(plan_data)
+    relative = task.relative_to(root).as_posix()
+    if plan["schema"] != "q151-old-owned-run-manifest-storage-v1" or plan["owner_session"] != SESSION or plan["task"] != relative:
+        raise ValueError("Different storage request")
+    if git(root, "rev-parse", "HEAD:README.md").decode().strip() != plan["root_README_git_blob"]:
+        raise ValueError("Root rules changed; read the actual diff before applying this request")
+    run_path = plan_path.parents[1]/"run.json"
+    run = json.loads(run_path.read_bytes())
+    if run["outputs"]["archival_plan.json"]["sha256"] != digest(plan_data):
+        raise ValueError("Changed recorded storage plan")
+    current = tree(root, "HEAD", relative)
+    registry_path = task/REGISTRY
+    existing = json.loads(registry_path.read_bytes()) if registry_path.exists() else dict(files=[])
+    records = {row["path"]: row for row in existing["files"]}
+    remove = []
+    removed = 0
+    for item in plan["files"]:
+        name = item["path"]
+        match = PATTERN.fullmatch(name)
+        if (not match or int(match.group(1)) >= CUTOFF or item["bytes"] < 150000
+            or item["source_commit"] != plan["source_commit"]
+            or not item["producer_script"].endswith(("_4f20805d.py", "_4f20805d.mjs"))):
+            raise ValueError("Out-of-scope manifest selection")
+        old = records.get(name)
+        if old and any(old[key] != item[key] for key in ("bytes", "sha256", "git_blob")):
+            raise ValueError("Conflicting previous recovery record")
+        present = current.get(name)
+        if present:
+            if present["git_blob"] != item["git_blob"] or present["bytes"] != item["bytes"]:
+                raise ValueError("Upstream changed a selected manifest: " + name)
+            data = (task/name).read_bytes()
+            if len(data) != item["bytes"] or digest(data) != item["sha256"]:
+                raise ValueError("Working body differs from original: " + name)
+            remove.append(relative + "/" + name)
+            removed += item["bytes"]
+        records.setdefault(name, item)
+    registry = dict(schema="q151-exact-git-manifest-recovery-v1", owner_session=SESSION,
+        restore_script="scripts/restore_archived_run_manifests_4f20805d.py",
+        scope="Only old large run-manifest bodies from this engineering session; immutable Git objects retain every original byte.",
+        files=[records[name] for name in sorted(records)])
+    encoded = dump(registry)
+    if len(encoded) >= 100000:
+        raise ValueError("Recovery index exceeded the small-text bound")
+    source_path = task/"SOURCE_MANIFEST.json"
+    text = source_path.read_text(encoding="utf-8")
+    old_doc = json.loads(text)
+    reference = dict(owner_session=SESSION, registry=REGISTRY, registry_sha256=digest(encoded),
+                     original_body_count=len(records), restore_script=registry["restore_script"],
+                     preserves_original_bytes=True, recalculation_required=False)
+    if SOURCE_KEY in old_doc:
+        marker = "\n  " + json.dumps(SOURCE_KEY) + ":"
+        start = text.index(marker) + len(marker)
+        while text[start].isspace():
+            start += 1
+        _, end = json.JSONDecoder().raw_decode(text, start)
+        replacement = json.dumps(reference, ensure_ascii=False, indent=2).replace("\n", "\n  ")
+        updated = text[:start] + replacement + text[end:]
+    else:
+        body = text.rstrip()
+        insertion = json.dumps({SOURCE_KEY: reference}, ensure_ascii=False, indent=2)[2:-2]
+        updated = body[:-1].rstrip() + ",\n" + insertion + "\n}\n"
+    new_doc = json.loads(updated)
+    if any(new_doc.get(key) != value for key, value in old_doc.items() if key != SOURCE_KEY):
+        raise ValueError("Unrelated source metadata changed")
+    if len(updated.encode()) >= 1000000:
+        raise ValueError("Source manifest needs a separate size-preserving update")
+    if remove:
+        subprocess.check_call(["git", "rm", "--", *remove], cwd=root)
+    registry_path.parent.mkdir(parents=True, exist_ok=True)
+    registry_path.write_bytes(encoded)
+    source_path.write_text(updated, encoding="utf-8")
+    subprocess.check_call(["git", "add", "--", relative+"/"+REGISTRY, relative+"/SOURCE_MANIFEST.json"], cwd=root)
+    staged = git(root, "write-tree").decode().strip()
+    after = sum(row["bytes"] for row in tree(root, staged, relative).values())
+    status.parent.mkdir(parents=True, exist_ok=True)
+    status.write_bytes(dump(dict(schema="q151-applied-manifest-storage-v1",
+        plan_sha256=digest(plan_data), source_commit=plan["source_commit"],
+        actual_latest_base=git(root, "rev-parse", "HEAD").decode().strip(),
+        removed_now_count=len(remove), removed_now_bytes=removed,
+        registered_original_bodies=len(records), registry_bytes=len(encoded), registry_sha256=digest(encoded),
+        staged_tree=staged, staged_directory_bytes_before_final_small_publication=after,
+        existing_directory_limit_bytes=200000000, within_existing_limit=after < 200000000,
+        numerical_recomputations=0, source_manifest_original_values_preserved=True)))
+    print(json.dumps(dict(removed_now=len(remove), staged_bytes=after, exact_recovery_records=len(records))))
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--task", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--apply-plan", type=Path)
+    parser.add_argument("--status", type=Path)
+    args = parser.parse_args()
+    task = args.task.resolve()
+    root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
+    if args.apply_plan:
+        if not args.status:
+            parser.error("--status is required with --apply-plan")
+        apply(task, root, args.apply_plan, args.status)
+    else:
+        if not args.out:
+            parser.error("--out is required")
+        select(task, root, args.out)
+
+if __name__ == "__main__":
+    main()

@@ -112,7 +112,9 @@ jobs:
           HELD10_GH_TOKEN: ${{ github.token }}
         run: python "$TASK/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
       - name: Restore completed optimizer diagnostics for existing readers
-        run: python "$TASK/scripts/restore_completed_optimizer_diagnostics_4f20805d.py"
+        run: |
+          python "$TASK/scripts/restore_completed_optimizer_diagnostics_4f20805d.py"
+          python "$TASK/scripts/restore_archived_run_manifests_4f20805d.py"
       - name: Run the requested shell calculation
         id: solve
         timeout-minutes: 310
@@ -271,6 +273,10 @@ jobs:
           git show "$source_parent:$TASK/scripts/merge_source_manifest_4f20805d.py" > "$helper" || rm -f "$helper"
           mirror="$RUNNER_TEMP/q151-extension-output-mirror.py"
           git show "$source_parent:$TASK/scripts/extension_output_mirror_4f20805d.py" > "$mirror"
+          archive_helper="$RUNNER_TEMP/q151-owned-old-manifest-storage.py"
+          if [ "$CASE" = "archive-old-owned-run-manifest-bodies" ]; then
+            git show "$source_parent:$TASK/scripts/archive_old_owned_run_manifests_4f20805d.py" > "$archive_helper"
+          fi
           previous_base="$source_parent"
           delay=3
           backoff() {
@@ -295,6 +301,9 @@ jobs:
               if git cat-file -e "$base:$status" 2>/dev/null; then exit 0; fi
             else
               git restore --source="$payload" --staged --worktree -- "$receipts"
+            fi
+            if [ "$CASE" = "archive-old-owned-run-manifest-bodies" ]; then
+              python "$archive_helper" --task "$TASK" --apply-plan "$receipts/output/archival_plan.json" --status "$receipts/archival_applied_4f20805d.json"
             fi
             if ! python "$helper" --task "$TASK" --base-commit "$base" --status "$status"; then
               if git cat-file -e "$base:$manifest" 2>/dev/null; then

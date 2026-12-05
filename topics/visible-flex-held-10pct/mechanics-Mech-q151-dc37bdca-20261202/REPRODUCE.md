@@ -917,3 +917,13 @@ python scripts/plot_H060_two_material_spaces_actual_outgoing_to40_4f20805d.py --
 ### 原材料控制、实际续点与发布文件
 
 D150原两环的全部3009控制列、保留2985列及本身40°/45°原场的检查，见[完整控制回放](notes/D150_complete_control_replay_4f20805d.md)；可先加`--verify-controls-only`只核原场，再按已登记参数继续真实边界。#132已独立执行，本批不重复。#133各脚本、参数与原字节来源见[小输入清单](results/source_receipts/public_batch_133_inputs_4f20805d.json)，由SOURCE_MANIFEST记录完整哈希。实际作业仍在相应run.json中逐件绑定。旧重复前缀PNG在Git检出后从仓内相对链接读取同字节原图；真实后续图不合并。未来清单只改变JSON排版，全部原数据字段与数组摘要保持。
+
+### 本会话旧大运行清单的原件恢复
+
+`results/source_receipts/archived_run_manifest_bodies_4f20805d.json`登记从当前主线移出的旧`run.json`正文，逐件保留原提交、Git对象号、字节数及SHA-256。它们仍在Git历史中；没有重新计算物理结果。只选择本会话在47300000000之前、生产脚本名带`4f20805d`且至少150000字节的旧运行清单，不包含逐点数值、CSV、PNG或其他会话。工作流在运行原读件程序前自动恢复原件；独立复现时先在工程目录执行：
+
+```bash
+python scripts/restore_archived_run_manifests_4f20805d.py
+```
+
+恢复器使用登记的不可变提交取回原路径，只写工作树，不重新加入Git索引；已存在文件必须与登记原件相同。原恢复指令和数值复现命令继续使用。归档选择、实际删除量和原字节恢复信息由第162批的运行清单及`archival_applied_4f20805d.json`给出。
