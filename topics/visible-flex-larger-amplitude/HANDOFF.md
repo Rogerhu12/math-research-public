@@ -102,7 +102,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 正在解决
 
-[552空间变量](notes/2026-12-05-c9e73f4a-axial-cartesian.md)已从3675两步到0280；[后复合入口](notes/2026-12-05-c9e73f4a-target-shears.md)已接真实非零XYZ和完整g⁺，144新材料列先两P步再一真XYZ步；C²法向并行。旧270态1f8170的519网.00405313失败、176/177管片非全证；本地c92f组合三网下降但全管未完，均未冒作3675结果。[全域Gram](notes/2026-12-05-c9e73f4a-global-gram.md)正式47478448734/job145543384791准备已过132×12字段，前239/959径片已严格通过，余段继续，ε=.004尚未全证。GLOBAL继续Gauss矩与刚转真帽动态I₀；[R1319](results/R1319-the-two-mode-moment-corrected-candidate-fails-thickness.md)只严格排唯一两模C*（D|κ|>10.0392391），有限矩不排2396。
+[552空间变量](notes/2026-12-05-c9e73f4a-axial-cartesian.md)已从3675两步到0280；[后复合入口](notes/2026-12-05-c9e73f4a-target-shears.md)已接真实非零XYZ和完整g⁺，144新材料列先两P步再一真XYZ步；[完整C²法向入口](notes/2026-12-05-c9e73f4a-normal-refinement.md)并行，未借旧管。旧270态1f8170的519网.00405313失败、176/177管片非全证；本地c92f组合三网下降但全管未完，均未冒作3675结果。[全域Gram](notes/2026-12-05-c9e73f4a-global-gram.md)正式47478448734/job145543384791准备已过132×12字段，前239/959径片已严格通过，余段继续，ε=.004尚未全证。GLOBAL继续Gauss矩与刚转真帽动态I₀；[R1319](results/R1319-the-two-mode-moment-corrected-candidate-fails-thickness.md)只严格排唯一两模C*（D|κ|>10.0392391），有限矩不排2396。
 
 原Γ8f79全参考Cartesian正式47473486594/job145527373102已success，648/1989空间分别3/25接受；417源完整保持，最终密网.07305892405，有限κD9.99428，未付全管。完整源和实际回执见[Cartesian](notes/2026-12-05-c9e73f4a-cartesian-shoulder.md)。旧47442378323/job145423142051已03:55:30 UTC取消，仅父态两行，无接受或终checkpoint，完整回执已入transport，不算数学失败或成功。
 
@@ -121,8 +121,8 @@ R1311–1314的原宏商/厚度、精确柱、Gauss空间转移和真帽端值�
 题<200000000B、H<10000B，生成数据仅Actions工件。容量整理详log；run46/48/49各十中间报告普通移出main，完整源/参数/末态/历史SHA与重算见[46](notes/2026-12-05-c9e73f4a-retired-run46-intermediate-outputs.md)、[48](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)、[49](notes/2026-12-05-c9e73f4a-retired-run49-intermediate-outputs.md)。不改写旧提交。
 
 
-API读号（非pull，两README无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b、2d22bfa654e4f16f8198e7baa9d295d1a6691580、89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a、6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1、3c0cb3d3c41b89249a0d208eaa6c757aae2b2471、95505fc51f3e2731692fede82bd52dee85e8582e、ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07、b1d9cd65b201fad01dac14056123504b5d9caec2、6ce80b96a0dece4c06fe66586f337a3486f33b0f、cf8f92889d5a368938d7f78b44f350abb10b1c8a、78a0896d171c0dc72346763576e6c032de3228f0。
+API读号（非pull，两README无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b、2d22bfa654e4f16f8198e7baa9d295d1a6691580、89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a、6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1、3c0cb3d3c41b89249a0d208eaa6c757aae2b2471、95505fc51f3e2731692fede82bd52dee85e8582e、ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07、b1d9cd65b201fad01dac14056123504b5d9caec2、6ce80b96a0dece4c06fe66586f337a3486f33b0f、cf8f92889d5a368938d7f78b44f350abb10b1c8a、78a0896d171c0dc72346763576e6c032de3228f0、7a6da9397c5e0ff9d2a3edcedaa7d16bf952cde7、392fd8ad8343bc08bd1bf1536d3598fb7b14503b。
 
-API只读同步（非pull），两README未变：7a6da9397c5e0ff9d2a3edcedaa7d16bf952cde7。
+API只读同步（非pull），两README未变：682c3605184694d2fe2a20a604cec3eef9f45f42。
 
-API只读同步（非pull），两README未变：392fd8ad8343bc08bd1bf1536d3598fb7b14503b。
+API只读同步（非pull），两README未变：44aaf73af18cad13270e7e19278c5f5883ea8ce1。
