@@ -1,0 +1,60 @@
+{
+  "current": {
+    "run": "47519050884",
+    "case": "contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles",
+    "artifact_id": 15943087739,
+    "zip_bytes": 5177062,
+    "zip_sha256": "8d4440ff4f8553c3275bdb429c95618a73338094c420778b69a670044a765f02"
+  },
+  "predecessor": {
+    "run": "47491015309",
+    "case": "contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget",
+    "artifact_id": 15930660868,
+    "zip_bytes": 4844869,
+    "zip_sha256": "f2f0d2a6d47d59eb2636c620faa03b76d8131360aa4d40473ba960dd625f1b7f"
+  },
+  "sources": {
+    "run": {
+      "path": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/run.json",
+      "publication": "9b730b69461ef9a12757184807acfad8e02606a8",
+      "bytes": 8530,
+      "sha256": "e86ace6e8d860b5fa57c73567fbcb276c4b0591dc902bb08c709cbba4a84149c"
+    },
+    "prior": {
+      "path": "results/runs/47491015309/extension-1-contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget/run.json",
+      "publication": "41147aff6bf11e948d6bfad3e7e121b3476a42cb",
+      "bytes": 7232,
+      "sha256": "78f29c37b828286db687d00feafd2171b0b4d72aad08548e63ffce3cbd758f23"
+    },
+    "previous": {
+      "path": "results/runs/47491015309/extension-1-contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget/output/field/progress.json",
+      "publication": "41147aff6bf11e948d6bfad3e7e121b3476a42cb",
+      "bytes": 3232,
+      "sha256": "8a151744a648eeb3ccd290445899e0b70f0280a329284f2d5b52698134a39679"
+    },
+    "field": {
+      "path": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/output/field/progress.json",
+      "publication": "9b730b69461ef9a12757184807acfad8e02606a8",
+      "bytes": 3225,
+      "sha256": "511f8d7b789ff77660bb5af0c412f3efb91eb250147a673da083de261f13ac66"
+    },
+    "received": {
+      "path": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/output/received_search_start.json",
+      "publication": "9b730b69461ef9a12757184807acfad8e02606a8",
+      "bytes": 740,
+      "sha256": "b36b41e7b9bda490f9aa72c3e679b09f58ab01b7960c0e95eb1618bdd51cf787"
+    },
+    "stop": {
+      "path": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/output/failure_small.json",
+      "publication": "9b730b69461ef9a12757184807acfad8e02606a8",
+      "bytes": 2358,
+      "sha256": "bde642cc63d0fcf58df51fbc7a9ef291482b9547fef48ab3702268a7c7e1efa3"
+    },
+    "cache": {
+      "path": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/output/fixed_source_cache.json",
+      "publication": "9b730b69461ef9a12757184807acfad8e02606a8",
+      "bytes": 4745,
+      "sha256": "8d3b561e42e81b5ebce2a9ba8ac6194535b1e72a61599791250b7e508446a6d0"
+    }
+  }
+}
