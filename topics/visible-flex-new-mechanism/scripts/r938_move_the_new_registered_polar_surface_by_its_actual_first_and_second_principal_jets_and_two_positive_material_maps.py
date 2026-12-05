@@ -126,7 +126,7 @@ def curvature_load_centers(layouts,forms,reference,hard_end,counts,radii,saved=N
         score=abs(state['delta']*k[np.arange(len(ids)),other])
         mass=sol['measure']*state['b']*state['delta']**2
         hot=np.flatnonzero(free)
-        for i in hot[np.argsort(score[hot])[-min(950,len(hot)):]]:
+        for i in (hot[np.argsort(score[hot])[-min(950,len(hot)):]] if counts else []):
             pool.append((float(score[i]),W[0,i],dirs[i,weak[i]],N[i]))
         energies.append(dict(restored_response=audit,free_fraction=float(mass[free].sum()/max(float(mass.sum()),1e-16)),
                              maximum_local_weight=float(score.max()),minimum_squared_speed=info['minimum_squared_speed']))
@@ -406,15 +406,21 @@ def main():
     saved=None;form_input=sites
     if original_input:
         saved=[];form_input=[]
-        for record,old in zip(op['archived_boundary_data'],op['original_lift_inputs']):
-            with load_npz(src,record) as z:saved.append({k:z[k] for k in z.files})
+        for response_file,old in zip(op['archived_boundary_data'],op['original_lift_inputs']):
+            with load_npz(src,response_file) as z:saved.append({k:z[k] for k in z.files})
             with load_npz(src,old) as z:form_input.append([z[k] for k in ('material_six','material_x_jet','material_u_jet','working_x','working_u')])
     retained_forms=[forms.BoundaryForms(st,57+8*i,101+8*i,13,12,4) for i,st in enumerate(form_input)]
     eps=1e-5;den=None
     for ib,iterations in enumerate(op['principal_iterations']):
-        definition=patches.pick([(st[0],st[1][0]) for st in sites],clock,hard,r,world.xh,counts,widths)
-        extra,force_reports,energies=curvature_load_centers(sites,retained_forms,reference,world.xh,16,(.14,.21,.3,.41),saved if ib==0 else None)
-        for key,values in extra.items():definition[key]=np.concatenate((definition[key],values),axis=0)
+        recovered_centers=ib==0 and 'recovered_centers' in op
+        if recovered_centers:
+            with np.load(src/op['recovered_centers'],allow_pickle=False) as z:definition={k:z[k] for k in z.files}
+            if np.bincount(definition['groups'],minlength=7).tolist()!=counts+[16]:raise ValueError('Incomplete recovered center bank')
+        else:
+            definition=patches.pick([(st[0],st[1][0]) for st in sites],clock,hard,r,world.xh,counts,widths)
+        extra,force_reports,energies=curvature_load_centers(sites,retained_forms,reference,world.xh,0 if recovered_centers else 16,(.14,.21,.3,.41),saved if ib==0 else None)
+        if not recovered_centers:
+            for key,values in extra.items():definition[key]=np.concatenate((definition[key],values),axis=0)
         model=[Layout(st,definition,basis,clock,hard,r,world.xh,form,reference) for st,form in zip(sites,retained_forms)]
         nb=model[0].nb;n=model[0].n;c=np.zeros(n)
         read=[m.read(c) for m in model]
@@ -426,7 +432,7 @@ def main():
                 raise ArithmeticError('The selected registered parent was not reproduced')
             den=np.maximum(p,[.05,.06,.014,.005,.006,.008,.012,.02,.03]);doc['initial']=[z['rec'] for z in read]
         ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
-        group=dict(centers=ws,initial_curvature_loads=force_reports,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
+        group=dict(centers=ws,initial_curvature_loads=force_reports,recovered_centers=recovered_centers,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
         doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],initial=[z['rec'] for z in read]));record()
         orders=definition['orders']
         scale=np.r_[np.choose(orders,[.035,.22,.7]),np.full(basis.count[0],.00065),np.full(basis.count[1],.00175)]
