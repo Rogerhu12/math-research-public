@@ -117,7 +117,7 @@ def direction(states,r):
     A=np.zeros((nf*2,nd))
     for i in range(nf):
         A[2*i,i*n:i*n+k]=1.;A[2*i+1,i*n+k:(i+1)*n]=1.
-    mats.append(sparse.hstack((A,A,np.zeros((nf*2,2))),format='csr'));bvec.append(np.tile([.36,.038],nf))
+    mats.append(sparse.csr_matrix(np.column_stack((A,A,np.zeros((nf*2,2))))));bvec.append(np.tile([.36,.038],nf))
     penalty=np.tile(np.r_[np.full(k,.001),np.full(18,.003)],nf)
     result=linprog(np.r_[penalty,penalty,1/metric_start,1.2],A_ub=sparse.vstack(mats,format='csr'),b_ub=np.concatenate(bvec),
         bounds=[(0.,.045)]*(2*nd)+[(0.,metric_start+1e-6),(0.,1.000001)],method='highs')
