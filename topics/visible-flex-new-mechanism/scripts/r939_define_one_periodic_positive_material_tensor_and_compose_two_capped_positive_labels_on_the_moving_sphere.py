@@ -82,6 +82,21 @@ class Labels:
             mr=max(mr,float(fmax.max()));ma=max(ma,float(hmax.max()))
         return mr,ma
 
+    def rigorous_certificate(self,ctl):
+        from fractions import Fraction
+        def frac(x):return Fraction.from_float(float(x))
+        b=self.bas.spline;knot=[frac(x) for x in b.t];deg=self.deg
+        mr=ma=Fraction(0)
+        for arr in ctl:
+            f,h=arr.reshape(2,-1,2*deg+1)
+            fc=b.c@f;hc=b.c@h
+            for i in range(len(fc)-1):
+                mr=max(mr,sum(abs(frac(a)-frac(bv)) for a,bv in zip(fc[i+1],fc[i]))*5/(knot[i+6]-knot[i+1]))
+            for row in hc:
+                ma=max(ma,sum((k+1)*(abs(frac(row[2*k+1]))+abs(frac(row[2*k+2]))) for k in range(deg)))
+        return dict(radial_bound=str(mr),angular_bound=str(ma),positive=bool(mr<1 and ma<1),
+                    det_lower=str((1-mr)*(1-ma)) if max(mr,ma)<1 else None)
+
     def step(self,t,s,u,oldJ,ctl):
         f,h=(Height.time(t)@ctl).reshape(2,self.n)
         B,Bs,Bu=self.first(s,u)
