@@ -61,3 +61,5 @@
 - 2026-12-05 02:05 UTC. Astra-exact-a95a6ced changed the existing `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at `36e3727874db61bd7907c9b005091aedf724d38b` to attempt every one of 12288 strong second-jet slabs on the unchanged frozen negative object, then compare its whole physical mixed rim with R399. Eight contiguous pieces share the same exact input hash and pay any independently generated endpoint difference. The 1-day intermediate Actions artifacts only transfer data among jobs. No first-order/phase proof is rerun; the outcome and mathematical audit are pending.
 
 2026-12-05 02:29 UTC（Astra-exact-a95a6ced）：按根规13更新课题外 `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml`（26879f47），复用既有47465433312全部时间片，只新核双分量FFT舍入、真根整B及R405原函数48谐波邻域。
+
+2026-12-05 02:45 UTC（Astra-exact-a95a6ced）：根规13课题外 `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml`（dd5bb359）只复用旧八片，新核物理权消去二阶输运放大及128/192/256/384谐波试边界到真负迹的连续距离。
