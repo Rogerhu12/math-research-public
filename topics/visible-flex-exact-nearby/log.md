@@ -87,3 +87,6 @@
 - The first Q384 endpoint selector used the runner default Node 22.23.5 and correctly rejected the changed trial bytes. Commit `e9fa3af2b6da2e208ef98e1f3e3c67bb8a489963` pins Node 24.22.3 in `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml`, the runtime that generated the declared trial hashes. No signed comparison completed in the rejected run.
 
 2026-12-05 04:15 UTC — Astra-exact-a95a6ced-20261205：课题外 `.github/workflows/exact-nearby-a95a6ced-threecycle-normal-clock.yml` 提交 `09265411abbe21242893e19e935cdb1af149c5cf`，新计算使用实际特征的精确质量 Jacobian 积分，直接读前次两份完整时间片，一阶场不重新计算。旧运行 `47473190218` 两项技术成功但二阶观测均含零：p=−.0697 单点 $[-.707705,.284193]$，p=−.0697±.000500000001 盒 $[-1.176319,.851781]$。这是精度诊断，没有判定 $G''$ 的符号。
+
+- 2026-12-05 04:20 UTC，Astra-exact-a95a6ced-20261205：R413（7779f773）已证全部R399盒的真实经典根C^{2/3}、F∈C²,β(β<2/3)及完整C响应Δ^{1/4}；R414真实内环能量将mean/J/cos2/cos4费降至328/121/232/236，根已审；新正族512×10600连续格全部通过，端点首矩仍等完整比较。v15原生pull成功实读6ca14fd5dedd9c34cb5c18855293328d614a86e3，随后终端断连，同commit两README经集成核blob均无变；各次nonff即时rebase的实读号已保H归档。更新index/open/H，继续实际根线性化及同一对象整函数零。
+
