@@ -2,6 +2,8 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
+[475107 冻结真实中帧的七张完整网格](notes/2026-12-05-47510770156-two-forward-material-labels-and-a-physical-field-improve-seven-layouts-against-one-unchanged-induced-spindle-metric.md)严格保持原475091中帧的同一度量。六工作布局三步真过，最大相对谱差从 .113767862 降到 .111707723，第七新网为 .111211265；七网实测最大主曲率 1.366452，.716 异号实球无穿。对整球族已证 $D_0<7.151795023$、$D_1>8.195375567$、同末 $\delta_{mat}>2.288903162$、$\delta_E>.521790272$。完整管与共同度量百万分之一仍开放。
+
 [475091 六完整布局的两场球族](results/R939-two-independent-spherical-vector-fields-improve-six-complete-spindle-layouts-and-preserve-the-initial-body-and-both-endpoint-displacements.md)使用两独立三维场，五旧云三步通过，异时异角第六云独检。取新候选自己的同一实中帧，六网谱误差最大 .11376787、主曲率最高 1.365512；所有 .716 两序与异号法球通过，.720 第四云有正穿。对完整实体已证 $D_0<7.151795023$、$D_1>8.197072977$、同末 $\delta_E>.522638977$、$\delta_{mat}>2.288903162$。仍未证明全域管或共同度量1ppm。[475077 五网前体及任轴凸截线排除](results/R939-a-zero-initial-cartesian-field-improves-five-spindle-layouts-and-preserves-the-strict-motion-bounds-while-the-saved-jets-exclude-convex-height-sections.md)、[474956 两混带真峰及未过的整个盒证](notes/2026-12-05-47509543207-the-two-real-spindle-transition-belts-have-measured-curvature-peaks-below-the-midpoints-of-their-interval-enclosures.md)。47509870833工件15928985320包含最近两族的全部数据和相同核；十一布局二迹回读误差≤8.882e−16。
 
 [475112 过渡领真峰邻域](results/R939-correlated-cap-and-body-jets-certify-fourteen-positive-volume-neighborhoods-in-the-two-moving-spindle-transition-belts.md)已在上述474956原体的十四个指定过渡位置上取得整盒曲率证；两侧实测最大点的时间/径向半宽 .001、角半宽 .0025 内分别有 $|\kappa|<1.357819,1.355713$。其余过渡区及新475091体的全局管仍待证明。
