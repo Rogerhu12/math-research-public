@@ -140,7 +140,7 @@ def matrix_margin(width,weight,items,cp,sp,B):
     # interval dependency patterns. Intersect both rigorous lower bounds.
     d1=-nzz+A*(a.sq()+V.sq())-(m+A*V).sq()/(c+A)
     d2=-nzz+A*a.sq()+(A*c*V.sq()-2*m*A*V-m.sq())/(c+A)
-    return np.maximum(d1.l,d2.l),r.l
+    return np.maximum(d1.l,d2.l),np.minimum(d1.h,d2.h),r.l
 
 
 def casteljau(coeff,x):
