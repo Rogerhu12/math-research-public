@@ -41,9 +41,11 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 
 - [R1170](results/R1170-the-original-whole-theta-section-and-fixed-quartic-integer.md)：同一 p 统一所有 prime-to-p 扭点，原 M′ 消失迫整 theta 截面 p^(j−1) 整除；四次射线整数的截断赋值精确读 M′。横向非零待证。
 
+- [R1171](results/R1171-principal-gram-and-joint-frobenius-phases.md)：全普通角 Gram 给 principal 六维注入；真 S/H3/H5 的联合相位为不同 Poisson 乘积，系数能量分离且每个大 dyadic 区间有增长比值。尚缺 2/17 逐项分母控制。
+
 ## 当前接续
 
-global：固定扭点平移的实际Jacobi参考、同一有限数域里的两标记未稳定字与全section整除。arithmetic：实际低权Katz指定素位、权二负号邻曲的通常Selmer反射、固定E137的真正Heegner指定特征primitive。projective：原S的16个coherent轨与固定代数转置、原principal中央精度。待审完整稿R1169均不得先冒称主目标或证明已发表；逐条根审后即推。
+global：原四次加权 toric 测度、固定权十的对侧 Katz 单位与单侧完整平方，继续追真实四次整数的横向首位。arithmetic：指定 Miller 范数、两惰辅助素的真实 CM 换槽下降，以及全深几何字符特化的非零。projective：原三源系数分离与 2/17 两临界位的相对估值。待审 R1172–R1175，逐条根审后即推；所有已发表结论见上，主目标仍未完成。
 
 ## 公共计算回执
 

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1171（已证明）**　[完整原 ordinary Gram、联合 Frobenius 相位及实际三源系数的分离](results/R1171-principal-gram-and-joint-frobenius-phases.md)。真实 p-depletion 在每条固定角同余上给完整 Gram，principal 的六维来源全都注入实际 Mellin。原 S/H3/H5 的共同系数相位遵守各自精确乘积 Poisson 律，由此得能量分离和每个大 dyadic 区间上的增长系数比；没有从 archimedean 极值跳到指定 p 赋值。
+
 - **R1170（已证明）**　[原主导数在整 theta 截面上的全层作用与固定四次整数](results/R1170-the-original-whole-theta-section-and-fixed-quartic-integer.md)。在同一普通好素数上统一全部素于 p 的扭点标记，用实际 Fourier 算子和稠密约化证明原主导数消失迫整截面双素位整除。原射线四次谐导数给具名 Gaussian 整数；一个有理整数的截断 p 赋值精确等于原主导数的截断赋值。
 
 - **R1169（已证明）**　[固定扭点平移的原 Jacobi 参考与两普通标记中的真实射线字](results/R1169-fixed-torsion-translations-and-opposite-ordinary-ray-words.md)。以固定非零扭点平移保留原 Jacobi 截面，实际未稳定射线字在同一固定数域内可于两个 Gaussian 素位读取；单位质量由原 Fourier 互反校准。全失效迫除共同层尺度后的原对数整数落固定饱和格，并给两个标记相容的主导数同余。

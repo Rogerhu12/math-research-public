@@ -174,3 +174,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1170 后的原门
 
 [原主导数在整 theta 截面上的全层作用与固定四次整数](results/R1170-the-original-whole-theta-section-and-fixed-quartic-integer.md) 已登记。须证明由同一真实射线字给出的这个有理四次整数在无穷多个 p 的某层不满足所列 p^(j−1) 整除，或等价地证明原主导数非零。固定次数、全截面强整除和两个标记相容本身仍不能提供这条横向非零。
+
+
+## R1171 后的原门
+
+[完整原 ordinary Gram、联合 Frobenius 相位及实际三源系数的分离](results/R1171-principal-gram-and-joint-frobenius-phases.md) 已登记。需把实际系数比的同指标分离接到 2、17 两处的逐项相对估值或原中央普通精度。固定同余窗口已有定性分离，但 growing conductor 的额外同余不能无证明套用定量估计。
