@@ -4,6 +4,7 @@ import hashlib,json,sys,time
 import numpy as np
 from scipy.optimize import linprog
 from types import SimpleNamespace
+import r939_transport_all_physical_donor_cloud_points_through_the_recorded_ambient_fields_and_measure_the_registered_spherical_disk_separately as donor
 import r939_rotate_the_whole_marked_spindle_cap_in_three_dimensions_about_its_translated_true_pole_and_differentiate_the_complete_annulus as spatial
 import r939_restore_either_fresh_or_archived_full_material_jets_of_the_timed_oblique_strain_repairs_on_the_same_bounded_initial_sphere as timed
 import r939_repair_the_true_fine_spindle_metric_peaks_by_timed_oblique_shears_and_checked_physical_curvature_targets as earlier
@@ -239,7 +240,18 @@ def main():
         name=('covered-baseline-1.npz' if i==1 else f'covered-selected-{i}-{1 if i==3 else 0}.npz')
         ld=Layout(read(folder/name),movie,s);P=initial_pole(movie,t,s)
         pose=dict(pole=P,height=height,radii=radii)
-        hard=movie.hard(t)
+        hard=donor.recover(movie,t,s)
+        rb=movie.parent.parent.parent;bm=rb.parent.parent
+        old_cloud=movie.hard(t)
+        h=(1-s)*bm.motion.h0+s*bm.parameters['h'];yaw=bm.motion.cap.yaw+s*bm.parameters['yaw']
+        registered,theta,level=donor.disk_ids(hard[0],P,cfg['single_movie']['S'],h,yaw,.732)
+        upper=hard[0][:,2]>1.;rho=np.linalg.norm(hard[0]-P,axis=1)
+        true=upper&registered;extra=upper&~registered
+        if not true.any() or rho[true].max()>1.0906805:raise ArithmeticError('True marked disk violates its intrinsic radial bound')
+        emit('donors',dict(frame=i,upper_samples=int(upper.sum()),on_true_open_disk=int(true.sum()),extended_samples=int(extra.sum()),
+                           true_max_chord=float(rho[true].max()),all_upper_max_chord=float(rho[upper].max()),
+                           outside_rigid_zone=int(np.sum(upper&(rho>=min(radii[:,0])))),max_theta=float(theta[upper].max()),
+                           parent_cloud_X_difference=float(abs(old_cloud[0]-hard[0]).max()),parent_cloud_N_difference=float(abs(old_cloud[1]-hard[1]).max())))
         # The cap's exact pole is supplied by the actual continuous height controls.
         upper=hard[0][:,2]>1.;close=np.min(np.linalg.norm(hard[0][upper]-P,axis=1))
         if close>.065:raise ArithmeticError(('No archived cap point near its true pole',P,close))
