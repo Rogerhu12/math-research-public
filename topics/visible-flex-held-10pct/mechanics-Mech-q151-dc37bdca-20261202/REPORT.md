@@ -653,7 +653,7 @@ K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN
 | [90°，.00218](results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) | 6.99249／8.05287 | −.20474／+.29751 | 4.44863×10⁻¹¹ | .54964%，−.22287 | .54964%，−.22287 |
 | [45°，.00285](results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) | 6.60627／8.07642 | −.31214／+.49876 | 1.35542×10⁻¹⁰ | .74948%，−.17149 | 1.33434%，−.30531 |
 
-两处定幅截面均正定，局部减薄均使 $R$ 上升。60°、.001909 mm，固定原弦系数.1682177821的仿射支在 $C=8.594315$ mm有受限井，径向刚度+.88497 μN/mm，固定 $C,S$ 的3736维截面正定。释放原弦时两源单向虚功约−4.7×10⁻¹⁸ N·mm。该方向的面积加权位移RMS仅6.1×10⁻¹⁴ mm，辨出二阶导数的北极探针均位于两积分规则的首个正权节点内侧，故完整允许方向上的稳定性及势垒仍未确定。[30°鞍与60°放弦实测](results/source_receipts/a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.json)
+两处定幅截面均正定，局部减薄均使 $R$ 上升。60°、.001909 mm，固定原弦系数.1682177821的仿射支在 $C=8.594315$ mm有受限井，径向刚度+.88497 μN/mm，固定 $C,S$ 的3736维截面正定。同一仿射支沿降幅方向已在 $C=6.00006$ 至 $6.26938$ mm 之间夹住一次反力换号，鞍点能量待求。释放原弦时两源单向虚功约−4.7×10⁻¹⁸ N·mm。该方向的面积加权位移RMS仅6.1×10⁻¹⁴ mm，辨出二阶导数的北极探针均位于两积分规则的首个正权节点内侧，故完整允许方向上的稳定性及势垒仍未确定。[30°鞍与60°放弦实测](results/source_receipts/a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.json) · [60°低幅侧四个截面](results/source_receipts/a60_actual_four_connected_saddle_sections_and_fifth_G5_cursor_4f20805d.json)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
