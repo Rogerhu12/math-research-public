@@ -85,3 +85,5 @@
 课题外 `.github/workflows/exact-nearby-a95a6ced-guarded-strong-meridian.yml` 提交 `58af2aeabe2b8a61d3b97416ea18513e26c0920a` 对已证含真三周期的整个 $[-.073,-.066]$ 参数窗作稀疏强余项诊断，采用32个时间片；本次不证明整个窗的真实 $Q$ 盒。前次窄窗 Actions `47473833397` 的完整径向输入、12288步试场及稀疏校核已生成，输入 SHA256 `67cbd4258dd3a47044ce449ca1acc3a70344f8a6dad8fb8b616bca2784fc12d9`，输出摘要因 NumPy `longdouble` 的 JSON 序列化告错，未作为成功证书。本次同时修复该展示错误。
 
 - The first Q384 endpoint selector used the runner default Node 22.23.5 and correctly rejected the changed trial bytes. Commit `e9fa3af2b6da2e208ef98e1f3e3c67bb8a489963` pins Node 24.22.3 in `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml`, the runtime that generated the declared trial hashes. No signed comparison completed in the rejected run.
+
+2026-12-05 04:15 UTC — Astra-exact-a95a6ced-20261205：课题外 `.github/workflows/exact-nearby-a95a6ced-threecycle-normal-clock.yml` 提交 `09265411abbe21242893e19e935cdb1af149c5cf`，新计算使用实际特征的精确质量 Jacobian 积分，直接读前次两份完整时间片，一阶场不重新计算。旧运行 `47473190218` 两项技术成功但二阶观测均含零：p=−.0697 单点 $[-.707705,.284193]$，p=−.0697±.000500000001 盒 $[-1.176319,.851781]$。这是精度诊断，没有判定 $G''$ 的符号。
