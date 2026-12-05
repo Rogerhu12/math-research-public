@@ -39,6 +39,8 @@
 
 ## 历史索引
 
+- [Four complete polar disk solves on the fixed repaired metric](notes/2026-12-05-the-first-height-solve-on-the-entire-positive-polar-disk-improves-the-real-metric-but-loses-ellipticity-in-the-free-collar.md) Changing the height and both planar coordinates improves the independent squared-stretch range. Ellipticity and full-tube tests fail on the actual positive free collar and bridge.
+
 - [Two actual joint position and normal Gram patches after thirty separations](notes/2026-12-05-two-position-and-normal-gram-patches-of-the-tapered-spindle-remain-indefinite-after-thirty-separations.md) Sixty zero-slack linear solves leave both terminal Gram matrices indefinite. The partial result gives no exclusion.
 
 - [A finite metric and bending test on the entire positive Darboux disk](results/R939-two-planar-affine-coordinates-for-a-darboux-height-give-a-finite-metric-and-bending-test-on-an-entire-positive-disk.md) The two affine coordinates of the planar metric give a pathwise singular-value bound and the exact normal second form of the reconstructed surface.
