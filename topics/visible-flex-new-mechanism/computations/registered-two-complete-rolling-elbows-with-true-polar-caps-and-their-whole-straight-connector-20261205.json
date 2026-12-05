@@ -1,0 +1,57 @@
+{
+  "source_script": "scripts/r938_roll_two_rigid_capped_elbows_about_their_common_axis_and_measure_the_entire_connecting_annulus.py",
+  "source_git_blob": "4e5a61512280ec1d2f552c3c48b502c19f5ff1b7",
+  "dependency_blobs": {
+    "scripts/r938_deform_bent_spheres_with_a_fixed_polar_metric_area_and_distance_and_a_balanced_positive_gauss_measure.py": "f027adbe0a1fb08a15b9af85d680a46c7f79e009"
+  },
+  "axes": [
+    [
+      1.005,
+      1.015,
+      1.03,
+      1.05,
+      1.08
+    ],
+    [
+      2.005,
+      2.02,
+      2.04,
+      2.07,
+      2.11,
+      2.16
+    ],
+    [
+      2.14,
+      2.2,
+      2.26,
+      2.31,
+      2.36,
+      2.4,
+      2.46,
+      2.52,
+      2.58
+    ],
+    [
+      0.012,
+      0.025,
+      0.045,
+      0.075,
+      0.11
+    ],
+    [
+      0,
+      0.04,
+      0.09,
+      0.14,
+      0.21,
+      0.3
+    ]
+  ],
+  "keep": 3,
+  "held": [
+    233,
+    73,
+    13
+  ],
+  "selection": "Rank the worst of motion and normal-radius fraction across the new complete U-shaped spheres. Keep three alternatives differing in at least two coordinates. Finite spatial curves and six derivatives on the same closed material sphere at thirteen times."
+}
