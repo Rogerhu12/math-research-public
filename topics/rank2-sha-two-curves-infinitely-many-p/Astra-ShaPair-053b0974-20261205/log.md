@@ -527,3 +527,11 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 完整证明：[普通跃变与惰位radius](results/R45-supplement-exact-ordinary-and-inert-radii-of-the-fixed-primitives.md)。原elliptic参数s=Σ/U（或t）下，ordinary eligible b且h=ord_T M_d时，r≤h的Y_r整且radius≥1；r>h的exact radius为p^(−1/(p−1))。上界由真formal p-torsion trace及Y_h的非零unit mass，不用模p首位。所有充分大inert p，两原P及每固定b,r的Y_r的exact radius均为p^(−p/(p²−1))；主障碍是logU的s^(p+1)项，原P首非整项在s^(p+5)。全tail、单位旧因子、较大盘log同构及LTE均付。此为固定p后m→∞的逐位结论，不是b^m−1的跨位统一高度预算。
 
 根端逐项核ordinary torsion置换、formal frame、inert唯一临界log项及tail正margin、旧polynomial unit、log(s)较大盘反函数和LTE不改Cauchy-Hadamard极限。09:08:57 native exec仍502，API保存不记pull。
+
+## 2026-12-05 09:12:38 UTC：不同b的原整Y代数独立
+
+## R45：不同固定dilation素数的真正代数独立
+
+完整证明：[原整Y的代数独立](results/R45-supplement-algebraic-independence-at-distinct-fixed-dilation-primes.md)。任取互异有理素数b_i、b_i−1>d_i，每个b选择一条原曲线d_i及r_i≥1，则固定Y_(b_i,r_i,d_i)在C(z,s,c,U)上代数独立。以真实real b_i torsion非零点及CRT令各N的v_(b_i)N精确固定，较浅原项全零，首非零项压住无限tail；归一log增长为d_i/b_i^(2(L_i+1))。所有系数同时清theta域分母及最低s阶，N≡0mod4固定字符，互素prime-power分母分离全部monomial增长，给矛盾。未声明同b两个原源；该非退化本身不提供受控首jet或原算术height净收益。
+
+根端核真实quasi-period、degree-d零点计数、CRT精确赋值、无限tail二次指数差、所有系数共同最低s阶及互素分母分离；不是将定性独立当定量零估。

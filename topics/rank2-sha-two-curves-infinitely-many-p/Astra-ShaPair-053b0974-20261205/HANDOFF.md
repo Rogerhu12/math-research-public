@@ -59,13 +59,15 @@
 
 - [R45精确radius](results/R45-supplement-exact-ordinary-and-inert-radii-of-the-fixed-primitives.md)：ordinary eligible b，r>ord_T M时exact radius=p^(−1/(p−1))，r≤ord时≥1。两原P与所有固定Y在惰p的exact radius=p^(−p/(p²−1))；未冒充跨位统一height。
 
+- [R45代数独立](results/R45-supplement-algebraic-independence-at-distinct-fixed-dilation-primes.md)：不同固定素b、每b一原曲线的真实Y在C(z,s,c,U)上代数独立；CRT real-period增长完整付尾与系数。尚未由此单独得到全位净估值。
+
 当前主攻R45真实整函数的共同jet与全位预算；R44同conic两端与惰p路径并行。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09、08:37、09:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 96ad58cc237213d6a3c41b3e7379c8cbcfc98c83
+- public_read_commit: f4786363a5509a5625a6b5ffa650727be458af0b
 - private_read_commit: c14e2c5dcd78ff821334bd2ec02dc432c02769f2
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
