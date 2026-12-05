@@ -1,0 +1,466 @@
+{
+  "schema": "q151-existing-git-tree-byte-count-v1",
+  "commit": "c1f5c5077c5cb6a1dbeb627e75f7c22077c9d932",
+  "task": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "project_tree": "3a41588de61098c2205436e880d3d8703a67a649",
+  "tracked_bytes": 202054140,
+  "existing_directory_limit_bytes": 200000000,
+  "over_limit_bytes": 2054140,
+  "source_manifest": {
+    "git_blob": "89744a3e0bf4cd32052474ebc31ddc595a49ce95",
+    "bytes": 991716
+  },
+  "baseline": {
+    "commit": "4bc1d135657b8fc0d2f195c2372f8a448840676d",
+    "project_tree": "4a1c00da9e03ed85fc22e3484cf529408b1ff2f4",
+    "measured_bytes": 200651522,
+    "source": "results/runs/47469652850/extension-1-read-current-engineering-directory-tracked-Git-bytes/output/tracked_directory_bytes.json"
+  },
+  "tracked_delta_bytes": 1402618,
+  "method": "Starting from the complete prior Git count, replace every changed top-level entry and every changed results/runs case tree by the complete sum of its blob sizes in the two Git trees. Unchanged tree object IDs contribute zero. Tree responses were checked for truncation. Symlinks contribute their stored Git blob size.",
+  "changed_subtree_or_path_deltas": [
+    {
+      "path": "REPORT.md",
+      "bytes": 1221
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 5290
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": -2517
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 1
+    },
+    {
+      "path": "results/contact_H020_fixed_sync_out270_actual632_phase_received_4f20805d.json",
+      "bytes": 20539
+    },
+    {
+      "path": "results/contact_H020_out295_actual_K28_phase_finer_pad_reception_4f20805d.json",
+      "bytes": 50516
+    },
+    {
+      "path": "results/contact_H020_soft_free_out295_phase_K24_received_4f20805d.json",
+      "bytes": 41945
+    },
+    {
+      "path": "results/contact_H020_soft_sync_out65_actual634_finer_fingers_reception_4f20805d.json",
+      "bytes": 47839
+    },
+    {
+      "path": "results/contact_H020_soft_sync_out65_actual_phase634_4f20805d.json",
+      "bytes": 30196
+    },
+    {
+      "path": "results/contact_H040_compliant_free_return275_actual635_received_4f20805d.json",
+      "bytes": 20155
+    },
+    {
+      "path": "results/contact_H040_fixed_sync_return105_actual632_fine_pad_received_4f20805d.json",
+      "bytes": 28697
+    },
+    {
+      "path": "results/contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.json",
+      "bytes": 22548
+    },
+    {
+      "path": "results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json",
+      "bytes": 42302
+    },
+    {
+      "path": "results/contact_H060_fixed_sync_out300_actual632_penalty256_received_4f20805d.json",
+      "bytes": 33268
+    },
+    {
+      "path": "results/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805d.json",
+      "bytes": 48125
+    },
+    {
+      "path": "results/contact_H080_soft270_3011_4096_search_budget_47450905019_4f20805d.json",
+      "bytes": 4982
+    },
+    {
+      "path": "results/contact_H080_sync45_actual634_release_waist_and_polar_budget_4f20805d.json",
+      "bytes": 18672
+    },
+    {
+      "path": "REPRODUCE_177_180_4f20805d.md",
+      "bytes": 5503
+    },
+    {
+      "path": "REPRODUCE_181_183_4f20805d.md",
+      "bytes": 5610
+    },
+    {
+      "path": "notes",
+      "bytes": 76146
+    },
+    {
+      "path": "parameters",
+      "bytes": 316444
+    },
+    {
+      "path": "results/runs/46931697963",
+      "bytes": -486805
+    },
+    {
+      "path": "results/runs/46979793964",
+      "bytes": -89087
+    },
+    {
+      "path": "results/runs/46980273054",
+      "bytes": -89087
+    },
+    {
+      "path": "results/runs/47014392602",
+      "bytes": -62097
+    },
+    {
+      "path": "results/runs/47044728558",
+      "bytes": -140503
+    },
+    {
+      "path": "results/runs/47084885064",
+      "bytes": -64648
+    },
+    {
+      "path": "results/runs/47102319913",
+      "bytes": -180247
+    },
+    {
+      "path": "results/runs/47110704060",
+      "bytes": -229069
+    },
+    {
+      "path": "results/runs/47114020726",
+      "bytes": -75610
+    },
+    {
+      "path": "results/runs/47122671430",
+      "bytes": -152314
+    },
+    {
+      "path": "results/runs/47133821200",
+      "bytes": -139530
+    },
+    {
+      "path": "results/runs/47136847566",
+      "bytes": -66740
+    },
+    {
+      "path": "results/runs/47141520823",
+      "bytes": -87916
+    },
+    {
+      "path": "results/runs/47149935428",
+      "bytes": -174725
+    },
+    {
+      "path": "results/runs/47151843517",
+      "bytes": -81605
+    },
+    {
+      "path": "results/runs/47156224346",
+      "bytes": -169636
+    },
+    {
+      "path": "results/runs/47161130215",
+      "bytes": -244839
+    },
+    {
+      "path": "results/runs/47168598134",
+      "bytes": -227975
+    },
+    {
+      "path": "results/runs/47180386168",
+      "bytes": -146384
+    },
+    {
+      "path": "results/runs/47191054342",
+      "bytes": -224906
+    },
+    {
+      "path": "results/runs/47200813531",
+      "bytes": -105288
+    },
+    {
+      "path": "results/runs/47213375578",
+      "bytes": -132069
+    },
+    {
+      "path": "results/runs/47214967981",
+      "bytes": -154053
+    },
+    {
+      "path": "results/runs/47232027285",
+      "bytes": -56659
+    },
+    {
+      "path": "results/runs/47238973475",
+      "bytes": -285112
+    },
+    {
+      "path": "results/runs/47249054908",
+      "bytes": -264388
+    },
+    {
+      "path": "results/runs/47260661804",
+      "bytes": -138551
+    },
+    {
+      "path": "results/runs/47267791095",
+      "bytes": -310423
+    },
+    {
+      "path": "results/runs/47270394616",
+      "bytes": -88162
+    },
+    {
+      "path": "results/runs/47274920796",
+      "bytes": -106056
+    },
+    {
+      "path": "results/runs/47283505948",
+      "bytes": -58013
+    },
+    {
+      "path": "results/runs/47289328048",
+      "bytes": -105359
+    },
+    {
+      "path": "results/runs/47293587313",
+      "bytes": -115389
+    },
+    {
+      "path": "results/runs/47294168700",
+      "bytes": -126207
+    },
+    {
+      "path": "results/runs/47304670579",
+      "bytes": -104852
+    },
+    {
+      "path": "results/runs/47307763421",
+      "bytes": -71714
+    },
+    {
+      "path": "results/runs/47309669649",
+      "bytes": -82003
+    },
+    {
+      "path": "results/runs/47311366441",
+      "bytes": -181363
+    },
+    {
+      "path": "results/runs/47319565190",
+      "bytes": -526846
+    },
+    {
+      "path": "results/runs/47325759696",
+      "bytes": -99604
+    },
+    {
+      "path": "results/runs/47336326796",
+      "bytes": -116591
+    },
+    {
+      "path": "results/runs/47339909482",
+      "bytes": -109975
+    },
+    {
+      "path": "results/runs/47341293163",
+      "bytes": -160895
+    },
+    {
+      "path": "results/runs/47342392457",
+      "bytes": -102300
+    },
+    {
+      "path": "results/runs/47350839421",
+      "bytes": -102040
+    },
+    {
+      "path": "results/runs/47356776583",
+      "bytes": -136636
+    },
+    {
+      "path": "results/runs/47360470464",
+      "bytes": -283301
+    },
+    {
+      "path": "results/runs/47363289643",
+      "bytes": -358988
+    },
+    {
+      "path": "results/runs/47370170054",
+      "bytes": -53663
+    },
+    {
+      "path": "results/runs/47377566574",
+      "bytes": -167163
+    },
+    {
+      "path": "results/runs/47379568345",
+      "bytes": -159023
+    },
+    {
+      "path": "results/runs/47391155818",
+      "bytes": -103564
+    },
+    {
+      "path": "results/runs/47394422287",
+      "bytes": -105113
+    },
+    {
+      "path": "results/runs/47398014025",
+      "bytes": -211244
+    },
+    {
+      "path": "results/runs/47398254849",
+      "bytes": -148199
+    },
+    {
+      "path": "results/runs/47398789644",
+      "bytes": -150387
+    },
+    {
+      "path": "results/runs/47404844908",
+      "bytes": -53921
+    },
+    {
+      "path": "results/runs/47408445327",
+      "bytes": -91774
+    },
+    {
+      "path": "results/runs/47414895521",
+      "bytes": -342521
+    },
+    {
+      "path": "results/runs/47416840103",
+      "bytes": -564226
+    },
+    {
+      "path": "results/runs/47417867513",
+      "bytes": -159230
+    },
+    {
+      "path": "results/runs/47419595031",
+      "bytes": -160302
+    },
+    {
+      "path": "results/runs/47422392463",
+      "bytes": -369825
+    },
+    {
+      "path": "results/runs/47432932029",
+      "bytes": -51137
+    },
+    {
+      "path": "results/runs/47435091859",
+      "bytes": 21031
+    },
+    {
+      "path": "results/runs/47442103031",
+      "bytes": 152683
+    },
+    {
+      "path": "results/runs/47444733136",
+      "bytes": 293729
+    },
+    {
+      "path": "results/runs/47449425507",
+      "bytes": -436063
+    },
+    {
+      "path": "results/runs/47450905019",
+      "bytes": -379897
+    },
+    {
+      "path": "results/runs/47453163981",
+      "bytes": 3234682
+    },
+    {
+      "path": "results/runs/47455070554",
+      "bytes": 135908
+    },
+    {
+      "path": "results/runs/47457971285",
+      "bytes": 2271348
+    },
+    {
+      "path": "results/runs/47458606490",
+      "bytes": -599018
+    },
+    {
+      "path": "results/runs/47459571142",
+      "bytes": 245312
+    },
+    {
+      "path": "results/runs/47462810417",
+      "bytes": 1678430
+    },
+    {
+      "path": "results/runs/47464102611",
+      "bytes": 776633
+    },
+    {
+      "path": "results/runs/47466863228",
+      "bytes": 798317
+    },
+    {
+      "path": "results/runs/47464909476",
+      "bytes": 525566
+    },
+    {
+      "path": "results/runs/47468397611",
+      "bytes": 254555
+    },
+    {
+      "path": "results/runs/47468647546",
+      "bytes": 267251
+    },
+    {
+      "path": "results/runs/47469652850",
+      "bytes": 35482
+    },
+    {
+      "path": "results/runs/47470335805",
+      "bytes": 141621
+    },
+    {
+      "path": "results/runs/47470826871",
+      "bytes": 105429
+    },
+    {
+      "path": "results/runs/47472429506",
+      "bytes": 139159
+    },
+    {
+      "path": "results/runs/47473411933",
+      "bytes": 241525
+    },
+    {
+      "path": "results/runs/47475712151",
+      "bytes": 51928
+    },
+    {
+      "path": "results/runs/47477186826",
+      "bytes": 12826
+    },
+    {
+      "path": "results/source_receipts",
+      "bytes": 551687
+    },
+    {
+      "path": "scripts",
+      "bytes": 572864
+    }
+  ],
+  "direct_reproduction_from_repository_root": "git ls-tree -rl --full-tree c1f5c5077c5cb6a1dbeb627e75f7c22077c9d932 -- topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202 | awk '$2==\"blob\" {sum += $4} END {print sum}'",
+  "measurements_only": true,
+  "numerical_work": 0
+}
