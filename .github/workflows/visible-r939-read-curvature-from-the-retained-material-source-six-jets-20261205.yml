@@ -32,7 +32,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install the pinned array evaluator
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
       - name: Evaluate actual principal curvatures using only saved six jets
         run: |
           python - <<'PY'
