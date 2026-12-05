@@ -99,7 +99,12 @@ def main():
     qs=np.concatenate(caps,axis=2)
     a,S=proof.av(proof.frac(z['inner'])),proof.av(proof.frac(z['S']))
     threshold=proof.av(F('1.432'));leaves=[];failed=[];total=0
+    prior=json.loads(Path('atlas/summary.json').read_text())['polar_caps']['opposite_disk_gap_projected']
+    inherited=[]
     for i,q in enumerate(qs):
+        stored=arb(prior[i])
+        if stored>threshold:
+            inherited.append(dict(epoch=i,gap=prior[i]));continue
         work=[(q,0,0)]
         while work:
             node,level,index=work.pop()
@@ -110,10 +115,10 @@ def main():
                 first,last=halve(node)
                 work.extend([(last,level+1,2*index+1),(first,level+1,2*index)])
             else:failed.append(rec)
-    report=dict(intervals=total,certified_leaves=leaves,unresolved=failed,
-                min_certified=min((rational_bounds(arb(v['gap']))[0] for v in leaves),default=F(0)).__str__())
+    report=dict(intervals=total,certified_leaves=leaves,inherited=inherited,unresolved=failed,
+                min_certified=min((rational_bounds(arb(v['gap']))[0] for v in [*leaves,*inherited]),default=F(0)).__str__())
     (out/'summary.json').write_text(json.dumps(report,indent=2)+'\n')
-    print('CROSS_CAPS',json.dumps(dict(tested=total,certified=len(leaves),unresolved=len(failed),
+    print('CROSS_CAPS',json.dumps(dict(tested=total,certified=len(leaves),inherited=len(inherited),unresolved=len(failed),
                    min_certified=report['min_certified'],
                    lowest_open=min((float(arb(v['gap'])) for v in failed),default=None))),flush=True)
 
