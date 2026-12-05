@@ -68,19 +68,14 @@ def coefficients(s,C):
 
 
 def hard(X,N,c,pole,height,radii):
-    top=X[:,2]>1.
-    if np.any(X[~top,2]>=np.min(np.asarray(height)[:,0])) or np.any(X[top,2]<=np.max(np.asarray(height)[:,1])):
-        raise ValueError('A donor lies outside the constant part of the horizontal field')
-    nc=2*len(height);sh=c[:nc].reshape(-1,2).sum(axis=0)
-    ang=c[nc:].reshape(-1,3).sum(axis=0)
-    D=X[top]-pole;Q=N[top].copy()
-    if max(np.linalg.norm(D,axis=1))>=np.min(np.asarray(radii)[:,0]):
-        raise ValueError('A sampled hard cap point is outside the rigid inner region')
-    for axis in range(3):
-        a=np.full(len(D),ang[axis]);D=rotate(D,axis,a);Q=rotate(Q,axis,a)
-    Y=X.copy();NN=N.copy()
-    Y[top]=D+pole;Y[top,:2]+=sh;NN[top]=Q
-    return Y,NN
+    # Constant-height donor sections can extend beyond the actual marked disk.
+    # Apply the same ambient diffeomorphism to every such comparison point.
+    axes=np.eye(3)[np.argmin(abs(N),axis=1)]
+    u=np.cross(N,axes);u/=np.linalg.norm(u,axis=1)[:,None]
+    F=dict(X=X,T=np.stack((u,np.cross(u,N)),axis=1),acc=np.zeros((len(X),2,2,3)))
+    Y=pose(F,c,pole,height,radii)
+    n=np.cross(Y['T'][:,1],Y['T'][:,0]);n/=np.linalg.norm(n,axis=1)[:,None]
+    return Y['X'],n
 
 
 def tangents(F,c,pole,height,radii):
