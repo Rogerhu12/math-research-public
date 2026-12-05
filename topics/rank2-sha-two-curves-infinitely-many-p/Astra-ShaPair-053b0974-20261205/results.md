@@ -460,3 +460,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R81 补篇 — 同一 233 原函数的半阶单位与首位反例
 
 [证明与证书](results/R81-supplement-the-actual-half-moments-at-233-and-the-principal-digit.md)。精确原 Hurwitz 递推给 $P_{137,116}=209$、$P_{219,116}=225\pmod{233}$，且233满足R81基础四个二次符号。已有R43证书两 $P_{d,232}/233\equiv0$ 而完整 $v_{233}(M'_d)=1$。这是同一原函数上的首位推论反例；没有套大p阈值，也不反驳完整 principal 非零。新计算独立复核并附最小可运行脚本。
+
+## R83 — 原全深整双向量与固定母点的局部饱和
+
+[完整证明](results/R83-the-integral-original-mordell-weil-bivector-at-every-tame-depth.md)。允许通常 $\Sha[p^\infty]$ 有限非零时，把给定浅层的全部 Selmer 局部行复制到任意深 exact-depth 素数；深到浅映射杀有限 Sha，故所有原 $b_{q,a}$ 属真正 $E(\mathbf Q)/p^a$。PT 给相容 $\Gamma_p\in\mathbf Z_p$，若 Sha 指数为 $p^s$ 则 $p^s\mid\Gamma_p$。固定原母点读数是同一 $\Gamma_p$ 乘两真局部对数的行列式；若它非零，其最小赋值 $e_p+v_p\Gamma_p$ 在任意更深层可由真 Chebotarev 条件取得。全深消掉局部两点同时 Wieferich 附条件，但有限非零 Sha 本身尚未提供 $\Gamma_p\ne0$。通常局部条件与完整 old 相位保留。

@@ -33,7 +33,7 @@
 
 - R62真双星global Z₁₂=ΣabY(a,b)∈E_d^(−311)(L₁L₂)/p已付；非零⇒母Sha[p∞]=0。任意双eligible q的全部mixed方向len双Sha=2d−2；bad母使全Z为0，非零Z给全d=1与混角L/L′非零。仍缺Z的NV。
 
-- R63已付本两曲线physical Fr交换old τ/共轭test、精确finite–singular J_q。按旧R66归先得同一原Γ_{d,p}控制所有first-depth b_q；R57 study p上两negative-active q的真Z非零⇔母primary零且正两MW行独立，含惯p。Γ的NV未付。
+- R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；有限非零时Γ≠0仍未付。
 
 - R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。两惰checker统一杀tors；free格等价唯一trace-zero整原像，任意coboundary不够。未证NV。
 
@@ -65,7 +65,7 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 公17:44重建后真pull至b4fb3104，根/题面未变；私17:40已核真pull至f5c4d8ed，根未变。17:40执行器再次重置，已从已推提交恢复native公clone。
 
-- public_read_commit: 6ead0dee8eb07e4141f60c644c89955ea6825fff
+- public_read_commit: f7927a16266e27a72a383c3d15c2a167c4c09de7
 - private_read_commit: f5c4d8edf54727f66d8a22b2f275a794f38489fd
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -652,3 +652,7 @@ $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效
 ### R81 半阶与principal首位
 
 原 $P_{d,(p-1)/2}$ 在R81符号族的unit不能直接代替原 $P_{d,p-1}/p$ 的unit；233确切两行同时反例已经付清。原principal全值在此非零且可除p，首目标允许这种情形。
+
+### R83：真实整标量已相容，非零仍缺
+
+深 Frobenius 复制保全 $S_a$，其 cocycle field 的平移子群被一个非1 CM 标量的交换子全部生成，故与 cyclotomic 深塔只交到 $K(\mu_{p^a})$。实际cofactor在上下星两侧同时出现，未除非单位。normalized Weil/Tate配对跨精度相容；有限Sha的额外free行给 $v_p\Gamma_p\ge s$。这是下界，没有把指数或长度变成等式，也没有证明 $v_p\Gamma_p$ 有限。

@@ -202,3 +202,7 @@ literature 的 a520840f24af79936c8c732ea91ca3ac3d94ce76 经根/global 独立全�
 ### 2026-12-05 17:46:26 UTC — R81 的233半阶核验
 
 根在V8读取immutable196cf1bc的原A表，执行R43既刊Hurwitz block仅改mod=233、limit=116，得[209,225]，并独立核四个Legendre符号。原233完整principal计算不重做。新增可运行MJS与短补篇。native执行器17:40断线且shm清空，17:44重建公库真pull，规则blob未变；私17:40确认的真pull f5c4d8ed亦记入交接。
+
+### 2026-12-05 17:49:08 UTC — R83 全文与原证交叉核验
+
+literature 3471f2801004c986a6b6c449ed16edc1a7ea8c04 经global与根全文独审。根另回读R64全三支持证明，核有限free R_a^3可替原Tate秩三、deep cyclotomic intersection、实际full-index降层及Weil pairing规范。登记有限非零Sha版本与fixed-root深层saturation，严格保留Γ非零未付。
