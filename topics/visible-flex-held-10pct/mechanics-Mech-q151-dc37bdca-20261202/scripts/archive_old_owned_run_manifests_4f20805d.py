@@ -298,6 +298,25 @@ def compact_publication(task, root, source, receipts):
             subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
             staged = git(root, "write-tree").decode().strip()
             after = sum(item["bytes"] for item in tree(root, staged, relative).values())
+    if after > 194000000:
+        from archive_retired_coarse_readbacks_4f20805d import compact as compact_readbacks
+        from archive_retired_phase_search_groups_4f20805d import compact as compact_search_groups
+        for key, compact, extra in (("old_coarse_readbacks", compact_readbacks, (linked,)),
+                                    ("old_phase_search_groups", compact_search_groups, ())):
+            result = compact(task, root, source, target, current, *extra)
+            if not result:
+                continue
+            status = receipts/"archived_prior_manifests_4f20805d.json"
+            notice = json.loads(status.read_bytes()) if status.exists() else dict(
+                source_commit=source, retained_current_manifest=target, selected_count=0,
+                removed_original_bytes=0, tracked_directory_before_bytes=before)
+            notice[key] = result
+            status.write_bytes(dump(notice))
+            subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
+            staged = git(root, "write-tree").decode().strip()
+            after = sum(item["bytes"] for item in tree(root, staged, relative).values())
+            if after <= 194000000:
+                break
     print(json.dumps(dict(archived_manifests=len(remove), archived_prior_phase_summaries=summaries,
                           tracked_before=before, tracked_after=after)))
     if after >= 200000000:

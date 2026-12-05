@@ -105,6 +105,8 @@ def main():
         ("archived_completed_grip_replays_and_phase_plot_records_4f20805d.json", "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1", "completed_output_record"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
     )
+    catalogs += (("archived_coarse_free_and_held_readbacks_4f20805d.json",
+                  "q151-original-git-coarse-readbacks-v1", "coarse_compressed_readback"),)
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
                     "material_increment_preserved_source.json")
     records = []
@@ -121,6 +123,8 @@ def main():
             else:
                 source = item.get("source_commit", data["source_commit"])
             records.append((source, item, member))
+    from archive_retired_phase_search_groups_4f20805d import restored_records
+    records.extend(restored_records(task))
     records.extend(iteration_alias_records(task, receipts / "archived_free_phase_iteration_alias_groups_4f20805d.json"))
     phase_search = receipts / "archived_accepted_phase_search_diagnostics_4f20805d.json"
     if phase_search.exists():
@@ -147,6 +151,18 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "coarse_compressed_readback":
+            from archive_retired_coarse_readbacks_4f20805d import permitted
+            parts = name.parts
+            matches = (len(parts) == 6 and parts[:2] == ("results", "runs") and parts[4] == "output"
+                       and permitted("/".join(parts[2:4]), parts[5]))
+        if member == "retired_search_group_member":
+            parts = name.parts
+            matches = (len(parts) == 8 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                       and parts[3].startswith("extension-1-") and parts[4:6] == ("output", "points")
+                       and re.fullmatch(r"cycle_[0-9]{3}", parts[6]) is not None
+                       and int(parts[6][6:]) <= 144 and int(parts[6][6:]) not in (5, 6)
+                       and parts[7] in ("progress.json", *search_names))
         if member == "prior_half_iteration":
             parts = name.parts
             cases = (
@@ -367,6 +383,7 @@ def main():
     restored_phase_summaries = 0
     restored_contact_details = 0
     restored_held_spectra = 0
+    restored_readbacks = 0
     restored_old_output_records = 0
     sources = sorted(pending)
     if any(len(s) != 40 or any(c not in "0123456789abcdef" for c in s) for s in sources):
@@ -400,7 +417,11 @@ def main():
                 raise ValueError("Restoration did not produce the original body")
         restored += len(items)
         restored_progress += sum(member in ("progress.json", "retired_free_iteration", "prior_half_iteration") for _, member in items)
-        restored_links += sum(member == "retired_free_iteration_alias" for _, member in items)
+        restored_links += sum(member == "retired_free_iteration_alias" or
+                              (member == "retired_search_group_member" and item["git_mode"] == "120000")
+                              for item, member in items)
+        restored_prior_diagnostics += sum(member == "retired_search_group_member" and item["git_mode"] == "100644"
+                                         for item, member in items)
         restored_indexes += sum(member == "index.json" for _, member in items)
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
@@ -408,8 +429,9 @@ def main():
         restored_phase_summaries += sum(member in ("path_summary.json", "finished_L2_path_summary") for _, member in items)
         restored_held_spectra += sum(member in ("retired_held_spectrum", "earlier_positive_spectrum") for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
+        restored_readbacks += sum(member == "coarse_compressed_readback" for _, member in items)
         restored_old_output_records += sum(member == "completed_output_record" for _, member in items)
-    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_links - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra - restored_old_output_records,
+    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_readbacks - restored_progress - restored_links - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra - restored_old_output_records,
                           restored_old_output_records=restored_old_output_records,
                           restored_retired_held_point_spectra=restored_held_spectra,
                           restored_completed_contact_details=restored_contact_details,
@@ -418,6 +440,7 @@ def main():
                           restored_original_history_import_and_boundary_replay_records=restored_history_records,
                           restored_original_held_ritz_summaries=restored_summaries,
                           restored_original_fold_block_indexes=restored_indexes,
+                          restored_original_coarse_readbacks=restored_readbacks,
                           restored_original_relative_links=restored_links,
                           restored_original_progress_bodies=restored_progress,
                           verified_registered_bodies=len(records), immutable_donors_needed=len(sources),
