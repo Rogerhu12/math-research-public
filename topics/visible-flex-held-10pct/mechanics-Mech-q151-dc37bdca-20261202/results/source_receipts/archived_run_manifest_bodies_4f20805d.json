@@ -6485,6 +6485,14 @@
       "producer_script": "receive_M11_material_continuation_start_and_source_cursors_4f20805d.py"
     },
     {
+      "path": "results/runs/47522775808/extension-1-contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return/run.json",
+      "bytes": 20741,
+      "sha256": "d28fa3d1562780a76f7283e46456dc9762fb28b5d0bc32582ad7a68f905d861e",
+      "git_blob": "ecc80f779078729d8ec5b099226f2f044b08d393",
+      "source_commit": "a13447a251daad58e056bdde0627ea5b3f7b3253",
+      "producer_script": "contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py"
+    },
+    {
       "path": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/run.json",
       "bytes": 2400,
       "sha256": "d3456128200ecacc30ee6c7a47bff0a42fb4a8a9bfc86eb5380c6e167ba15d27",

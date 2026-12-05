@@ -1,0 +1,8 @@
+{
+  "source_commit": "a13447a251daad58e056bdde0627ea5b3f7b3253",
+  "retained_current_manifest": "results/runs/47522775808/extension-1-contact-H040-soft-free270-2435-measured-4096-remaining-8192-and-spectrum/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 20741,
+  "tracked_directory_before_bytes": 198496946,
+  "registry_sha256": "d1af3b9fd7745f7c03fc4bcead150a74618283f67d758f214c6c68a21cb931cb"
+}
