@@ -110,7 +110,18 @@ def main():
         x,u,sh=grid(*o['work'],.13);A=[];angles=[];G=None;small=[(v[0][::9],v[1][::9]) for v in hard]
         def top(v,n=8):
             y=np.ravel(v);return np.sort(np.partition(y,-n)[-n:])
+        prior=cfg.get('horizontal_return',{})
         for i,b in enumerate(bodies):
+            if i<len(prior.get('base',[])):
+                row=prior['base'][i];spec=prior['w'+str(i)]
+                f=args.input/'horizontal_return'/spec['name'];raw=f.read_bytes()
+                assert len(raw)==spec['bytes'] and hashlib.sha256(raw).hexdigest()==spec['sha256']
+                with np.load(f,allow_pickle=False) as paid:
+                    assert np.array_equal(paid['x'],x) and np.array_equal(paid['u'],u)
+                    W=paid['W']
+                A.append((W,shape_columns(b,W)));angles.append(np.array(row['label']))
+                if G is None:G=gram(W)
+                doc['base'].append(dict(row,restored_from=prior['run']));write();continue
             W,info=b.field(x,u)
             if G is None:G=gram(W)
             c=np.zeros(4) if i==0 else fit_angles(G,W,x,u);best=None
