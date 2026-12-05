@@ -1,0 +1,78 @@
+{
+  "fixture": "H080-compliant-sync",
+  "own_centers_sha256": "034f266c212f344c47fa41b5f18aa89998e647c73f2ba7cec94049841bbbf064",
+  "source_registration_sha256": "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+  "resume_registration_sha256": "6dc4e843e662a366c41d95cfaa8f33283d1416c9b86e45a8155238ca29922a9d",
+  "old_weights": [
+    "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+    "f958c80d1ea1a4283b9133627d09b7ce121bc956ea1fd61cd986131560fbe106",
+    "149b3d6fd5ca3447c4c5667177b614a3bf0f985b208f61181abf7137db265ccd",
+    "02b5b68de6ff5c534d5d6c106c85aab5b266015e23af045dad15c7cf8ec51344",
+    "77dc18d19640d2a06aa21e387924dc9a703ab1d672c7d6c5c38ef5e7e285b139",
+    "379626dc0c89e54c6d3dce62ab1fee9e909e135d77a717696d85dfa6c9948bfb",
+    "3a472f67658340c210b106b7719ffea0a5eaf183b265259602a4ce1935881f5f",
+    "f958c80d1ea1a4283b9133627d09b7ce121bc956ea1fd61cd986131560fbe106",
+    "149b3d6fd5ca3447c4c5667177b614a3bf0f985b208f61181abf7137db265ccd",
+    "02b5b68de6ff5c534d5d6c106c85aab5b266015e23af045dad15c7cf8ec51344",
+    "77dc18d19640d2a06aa21e387924dc9a703ab1d672c7d6c5c38ef5e7e285b139",
+    "379626dc0c89e54c6d3dce62ab1fee9e909e135d77a717696d85dfa6c9948bfb",
+    "3a472f67658340c210b106b7719ffea0a5eaf183b265259602a4ce1935881f5f"
+  ],
+  "fine_weights": [
+    "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+    "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+    "371a186a278bc63b58066bba0e4aeda121ca592ab178470c769a4f471984dd8c",
+    "242f3ec0c6a9d0c69ccc3603b4ad0d7616b5abd66a4505e7e06ac12d93a997f5",
+    "21f739db034456bffceb8e2b20b97017ab8d0669e55a3e15cf41af7caf9cbe34",
+    "bc7d086a093c91631a0071c9b067178ebe500a9368577e07ce139f531caae016",
+    "51ca846ef37439c465c33b4356af9b6aa9b96a64f0f8f544abb3c6a8410eb928",
+    "d2d1b40278ce5a33e4e4326e963199958a2ec13919d8be3e0d210fa10f1ce434",
+    "02c426f150a746f35b113eb734b0ae4aa666f1428a653f1fc2fa76fbfe097005",
+    "e90604818c7ad6a2f3c0143e62163609668f6166e9e6c1442ce2177f07ff2e40",
+    "b0e7906ffa001d5a5f067a296562c14662dad39c14c26050c48d2fc456c5df95",
+    "e8d724c375a9b98faa8c8fcde3c1889049520ccb80680a0656716fb7457b4eaa",
+    "0335e656cdb7735e7156773696db03f500b5dc81442e607a6a93134024f6e019",
+    "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+    "371a186a278bc63b58066bba0e4aeda121ca592ab178470c769a4f471984dd8c",
+    "242f3ec0c6a9d0c69ccc3603b4ad0d7616b5abd66a4505e7e06ac12d93a997f5",
+    "21f739db034456bffceb8e2b20b97017ab8d0669e55a3e15cf41af7caf9cbe34",
+    "bc7d086a093c91631a0071c9b067178ebe500a9368577e07ce139f531caae016",
+    "51ca846ef37439c465c33b4356af9b6aa9b96a64f0f8f544abb3c6a8410eb928",
+    "d2d1b40278ce5a33e4e4326e963199958a2ec13919d8be3e0d210fa10f1ce434",
+    "02c426f150a746f35b113eb734b0ae4aa666f1428a653f1fc2fa76fbfe097005",
+    "e90604818c7ad6a2f3c0143e62163609668f6166e9e6c1442ce2177f07ff2e40",
+    "b0e7906ffa001d5a5f067a296562c14662dad39c14c26050c48d2fc456c5df95",
+    "e8d724c375a9b98faa8c8fcde3c1889049520ccb80680a0656716fb7457b4eaa",
+    "0335e656cdb7735e7156773696db03f500b5dc81442e607a6a93134024f6e019"
+  ],
+  "physical_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_weight_path": "parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+  "source_weight_sha256": "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea",
+  "source_material_kernel_sha256": "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058",
+  "recovered_quadrature_member": "compliant_fingertip_quadrature.json",
+  "original_quadrature_member_sha256": "c91d0ee8aae59a3bdd29a60568e404391349efa08be5ef11ef72c65e412a2e98",
+  "original_accepted_implementation": "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058",
+  "own_original_machine_profile": "native",
+  "operator_field": "#174 chronological parent, same fixed centers and both actual finger travels",
+  "early_rejection": {
+    "receipt_path": "results/runs/47501539093/extension-1-contact-H080-soft-sync-first-return-from-actual-6-chronological/run.json",
+    "original_publication": "662467c29867fbac884bb8c9f625c863e8a2b7d5",
+    "receipt_sha256": "1415f39191eae34ba730028f07cfd99e2d2d1cd9c98a561f8593d35f8ea14344",
+    "members": {
+      "failure_select.json": "c85497dfd5ee2f2b497ed51282ce65dd249b8596d8b13950cf40d6d5576854fa",
+      "numeric_profiles/haswell_only.json": "2f5cb2bc83c996573e5146ebf69202c4a9294739e77715cdeaca82d19b684df1",
+      "numeric_profiles/native.json": "fc81b8054a3a9b1db8b6cdd5d72cc31b5dc6cba0d667ddf9ab46b4f656f5a261",
+      "numeric_profiles/native_avx2.json": "6b5be41182c28a23c3be7d2b8295e2b48c41fa3c49dad956bb54a34ac0e9fb6e",
+      "numeric_profiles/source_avx2.json": "c648533b35bb132064d263c3fbc62393ac99a57e3d0d5463bb501fc7e8b57e46"
+    }
+  },
+  "operators": {
+    "contact_639_first_return_primary_source_disk_4f20805d.py": "68fef94442ab3a99f49590e0bdfed10b6e920fdf37126dbc113701d20e196796",
+    "contact_original_synchronous_pad_quadrature_4f20805d.py": "010bc1f18499f2a1a3d5c0ef8f97fcc111d55abe1a99f1b9650879bcce374dee"
+  }
+}
