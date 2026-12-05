@@ -290,3 +290,4 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 2026-12-05 18:41 UTC，同会话：补有限乘积锥零扩展、近等距圆周近相/真短领能量两严格辅助命题；记录API403期间持续推导、恢复后补交与native122实际双pull/规则无变/私QUEUE本行仍进行中。
 - 2026-12-05 18:41 UTC，同会话：新增本仓库.github/workflows中八锥精度、活动锥、六锥续算、两真幅与四真幅工作流，供本题复用存量矩阵和运行新真实点；不动根LOG、不上传原数组。
 - 2026-12-05 18:41 UTC — 47554745960，固定真初 g 的 23 个材料场与四个 PSD，五网最大 κ 1.810995、g 误差 .19986227；[完整实返](notes/2026-12-05-47554745960-material-first-and-second-jets-reach-the-polar-sleeve-and-reduce-the-largest-measured-spindle-curvature.md)。
+- 2026-12-05 18:48 UTC — 47555793828 对八张真帽逐时间全盘证出两号法球，统一 r>.75740764；[有理回执](results/R939-the-eight-helicoidal-spindle-disks-keep-their-common-spherical-metric-and-two-sided-balls-throughout-every-pitch-history.md)。
