@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1953：原二九分离、完整九核与小素数三类。** [R1953](results/R1953-original-two-nine-disjointness-and-small-prime-classes.md)：原 p≡1mod12 的全部整立方，t 奇或3|t即有完整九层首核，无模四限制或有限p例外；有理立方的分母非九次幂也强制完整首核。负侧k=K₃的原H₂∩H₉=k，两条指定三次角色在3分别未歧及导子9。整支的真实反不变三类消去所有r<p²/4且未在H₃完全分裂的素理想；Minkowski只留下H₃完全分裂的实际见证，未形成矛盾。非整重合支仍有K_p=k，潜乘法分母单独保留。
+
 - **R1952 已排四层非满的三挠小导子首层。** [证明](results/R1952-original-four-level-unit-and-three-division-discriminant.md)：原四层非满 t=16w−4w⁴ 的全部整j原异常点，不限p模十二、K=K₃或九层像，原三挠实导子D满足p≪√D log³(2D)。四次域Q(ζ₃,√(w²+2ζ₃w+3ζ₃²))在2全歧、判别式≪D；同一个普通基本单位及其复共轭共用指数，Matveev迫此指数绝对有界。合R1950，有理且(D,3p)=1时D≫p²/log⁶p，故该支D≤p^{2−ε}的全部首层排除。D是三挠交换号，与R1837原p商判别式区分；无独立D上界，主目标未闭合。
 
 - **R1951 已支付三层近线性完整高度。** [证明](results/R1951-original-three-level-cuspidal-types-and-near-linear-full-height.md)：原有理立方、三挠实导子(D,3p)=1、D≤p^{3/2−ε}时，R1950先给整性，且完整h(j)≪ε p(1+D/p)log²p log(2pD)。原固定尖点的高阶非裂尖类型平均补齐主系列，真实总一二次矩给足量原有挠包，完整共轭补谱的短整Hecke对应缩短周期门；ℓ≡1mod3p的Linnik小素消圆分尖点挠。D≤p时为p log³p，所有q≥p异常最高深度和至多一；未排跨曲线无界单首层。
