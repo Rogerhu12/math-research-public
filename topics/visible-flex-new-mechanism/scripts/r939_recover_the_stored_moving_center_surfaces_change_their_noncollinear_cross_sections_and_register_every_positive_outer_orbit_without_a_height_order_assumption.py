@@ -158,6 +158,16 @@ def main():
                         one=dict(area=area,chart=info,file=save(f'translated-orbit-material-{ig}-{it}-{il}.npz',W=W,G=G,x=xx,u=uu))
                         for side,f,i in (('lower',donor0,0),('upper',donor1,-1)):
                             hard=f(xx[i],uu[i]);one[side+'_hard_difference']=np.max(abs(W[:,i]-hard),axis=(1,2)).tolist()
+                        # The two hard opening reflections coincide on material angles.
+                        # Measure this specified involution on the actual registered interior.
+                        shift=2*phase+S.body.beta*nu/np.pi
+                        if abs(shift-round(shift))<1e-10:
+                            order=(-np.arange(nu)-int(round(shift)))%nu
+                            J=np.stack((W[1],W[2]),axis=-1);ref=J[:,order].copy();ref[...,1]*=-1
+                            src=np.swapaxes(J,-1,-2)@J;dst=np.swapaxes(ref,-1,-2)@ref
+                            Q=np.linalg.inv(np.linalg.cholesky(src))
+                            ev=np.linalg.eigvalsh(Q@dst@np.swapaxes(Q,-1,-2))
+                            one['prescribed_mirror_spectrum']=[float(ev.min()),float(ev.max())]
                         if tau==0.:baseline[il]=(G,area)
                         if il in baseline:one.update(relative_to_true_initial=op.prior.base.earlier.relative(baseline[il][0],W),area_ratio=area/baseline[il][1])
                         v['material'].append(one)
