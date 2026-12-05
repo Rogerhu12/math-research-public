@@ -269,3 +269,6 @@ R40饱和整投影现在把同一未决浅度完全写成两普通整数A_(d,p)�
 
 
 R41已消全部额外极点，原两H在degree p+D的同一个polynomial lift的trace差中保四位，且适用inert。剩余任务已经转为同窗公共系数、真正fixed matrix以及净rank/height比较，不再是R39的未付moving endpoints。纯迹构造也能为其他输入制造相同形式，不能从低极点数本身宣称原非零。
+
+
+R42已将common CM vector换成同一个固定theta的raw整数坐标，且其p-content在所有split study p为0。剩余不再是任意primitive-vector缩放：必须控制这两个固定old quadratic forms上的真实高导数除p²后的首位。正在核各k(p−1)的同一整列与固定old theta张量分解；未证明任何原无限非零。

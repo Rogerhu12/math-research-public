@@ -24,6 +24,8 @@
 
 - 新核已刊Hsieh JRAM688(2014) ThA/6.5及作者2021修订：ordinary自对偶正号branch的μ为局部和。原2及219的3处均零；Prop4.9的实际Gauss、周期与old Euler已全比较，未用BHKO预印本作黑箱。
 
+- 新核Chan已刊Forum Math. Sigma 8(2020)e25 §§3、5.3–5.5尤其Lemma5.15(c)的rational splitting；R42只按其实际scope调用，另自付2处符号和全权theta关系。
+
 ## 接续资料与分工
 
 旧六份 HANDOFF、用户指定后三会话 open/log、旧 #14/#16/#17/#52/#53/#55 共462条评论及新#84/#86已接读。母题 HANDOFF/open、私库19份 BSD HANDOFF、路线审计 REPORT（blob57da5ce4）已核，版本见日志与文献记录；R1122–R1131仍保留原未知维数。专职global维护[GAPS](GAPS.md)并跟进同行，另两代理做原式和文献分支，模型均为指定 Astra/ultra。
@@ -54,13 +56,15 @@
 
 - [R41](results/R41-common-near-frobenius-map-with-the-complete-original-trace-difference.md)：两曲共用K_p=E[Q^p/E]_<p消全部old端；degree≤p+D的A=U^p+pUK_p使完整trace差modp⁵仅为pH_d dz/z²，H_d是unit倍原c_p，覆盖两种分解型。另degree≤5p/4+D+4给char0 exact纯迹。原Cauchy系数保真，尚未转成一个跨p固定矩阵。
 
-当前主攻R41同窗固定系数及实际rank/height比较，另继续同一CM整格的指定middle period浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
+- [R42](results/R42-one-integral-theta-vector-for-both-original-ordinary-periods.md)：固定lemniscatic U的全Hecke函数恒等给原common CM vector的整数坐标u_k u_(n−k)。原θ在split p有u_(p−1)=a_p−1、u_(2p−2)=a_p(a_p−1)，raw vector本身p-primitive；原二次读数的固定整数缩放已明确。独立核36截面jets与weight2/6全1536，非抽样推全权。
+
+当前主攻R41同窗固定系数及实际rank/height比较，另继续R42固定theta中两个原middle整数的浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: c5515d9e76349ec7e777dadb5c043e3a8745b63d
+- public_read_commit: 39f9d37306a2c00d9b8a138a1e3faf7656d81a94
 - private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

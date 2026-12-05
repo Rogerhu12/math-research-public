@@ -431,3 +431,12 @@ root与global分别完整核f90e96f30596782dfdc9bdb079ffeedd51324064。U=−Y/2�
 root完整读新会d6a18f42 H d72ac488cd6fff6d5dca5d5909bb7fc360b8f351及R1 2b76876f888b6335a7699afb5deb6d1e51db96c9（5fdaf3ff3465d2296e2ec99d3dbff3d24a197ea3），#84已评论7434282069区分对象。global另读R2 2fa806822a396ddaad5e9fcb853e13fb8bbaf751（72045702e0e2d993ab0d7fb0d170a794f06940f6），尚无native Smith供给。公开目标现19份H；私dc38ba868beab34e67fb39001991c9f10dc87a0c的19份H全比，route57da不变。07:38 root再试native仍502，随后只API核私head1a54dda4936a4419e85a7253d546e67017df734e根README blob f91824ac未变；没有记为真实pull。
 
 R40 Fourier根约定澄清73a3b39ebfc5d5eef2a7f23948b4966ff2e18c0c已报#85 7434224022；其不改变任何算式。
+
+
+## 2026-12-05 08:04:47 UTC：R42 固定整数theta与全权原CM归一
+
+root完整读655298869846aa55f79af2f63962faec7c8f0a5b，global独立全审通过。root亲读Chan已刊75页版本（DOI10.1017/fms.2020.21）§5.3、§5.5和Lemma5.15(c)原文，核exact rational product与相关unitary模型，不引用Q(√−7)例子外推。逐项审common determinant、odd lattice相位、2处Heisenberg line、split ℓ中间格唯一关系、S-integer comb injectivity、ℓ5 section的相同line bundle及2处生成元。
+
+root独立纯JS枚举全部363796 norm≤1536 primary四元数，weight2和weight6同Gaussian theta全系数相同；虚部0且全部Number.safe整数，最大295749974。36个ℓ5 mixed jets另独立全核0 mismatch。global独立BigInt复核同36项。Hurwitz导数D^p−aD、Bell、freq-axis唯一原字与unit-content核通；原s作用加R40 large-good限定，不含坏素137/73误用。
+
+R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 7434566070、#86 7434566245。global私库07:52增量至034cba3dbb3e5a843616e3bf7f575709e988462b，19H中4变、route不变，未给本题两curve NV。

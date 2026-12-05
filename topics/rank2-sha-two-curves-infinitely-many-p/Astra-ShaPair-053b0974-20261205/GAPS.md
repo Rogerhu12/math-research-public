@@ -327,3 +327,10 @@ R40整投影补篇已关掉可能的Hecke congruence-index缺口：λ的残余�
 此处的degree≤p+D和全部endpoint是已付结果。尚需一个真正跨p固定的矩阵，保原H的亏秩与同一minor的高度/分母；任何输入都可作某种纯迹构造，低极点数不能独自供NV。正在把K_p改为同一窗口的五列固定logW系数并核其共振/尾精度。
 
 07:35–07:38 peer增量：公开目标现19份H，新d6a18f42 R1是同一真实prime ray的稀抽样池，保普通单b整生成与scalar gcd/lcm；R2给联合各b的char0 Padé零阶。尚未给同一native minor整像，和本会R35 divisor-label共同L不同。私库19份H仅484/834/957增量；d05 R580为另一E_+的T_*处非零，仍不付本对曲线或原v≤1。route不变。
+
+
+## R42：固定theta的全权及整content已付
+
+全权关系由published rational Weil splitting与真正ℓ+1 lattice indicators的唯一关系先得到两pure-axis函数span，2处sign再由degree(5,5)的完整section及三个topological generators确定。weight2/6 Sturm仅定span中的两个系数，不从一个weight6式擅推全权。root/global均独立审，并分别执行有限核验。
+
+Hurwitz环中D^pR=a_pDR、扇区去常数、V^p=0和Bell式给D^pU=a_pDU；有限frequency的非零Gaussian axis再给c₀=1/a_p。因此raw integer CM vector的p-unit content是真全ordinary输入。原s应用仍排R40的有限坏素，未从高权Hecke存在或单theta系数unit推出旧middle配对浅。

@@ -149,3 +149,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R41](results/R41-common-near-frobenius-map-with-the-complete-original-trace-difference.md)（已证明，中间结果）：对两种分解型，用一个先固定的old denominator及真实W截断，同时构造两曲共用的degree≤p+D polynomial map。完整pushforward差modp⁵仅pH_d dz/z²，H_d就是原c_p；old极点、所有ramification与∞均已计入。quarter exponent给degree≤5p/4+D+4的特征零exact equality。两行原Cauchy矩阵系数准确，但maps随p变，仍缺同一fixed global matrix与净估值盈余。
+
+
+- [R42](results/R42-one-integral-theta-vector-for-both-original-ordinary-periods.md)（已证明，中间结果）：真实全split Hecke解析恒等把所有unmarked CM vectors放入同一个固定U(z₁)U(z₂)的整数Taylor坐标。Hurwitz p-curvature和完整frequency-axis比较给u_(p−1)=a_p−1、raw coordinate u_(2p−2)=a_p(a_p−1)为unit，故原两period的整体缩放有全p准确控制。原G的配对除p²读原s，尚无无穷p下一个digit非零。
