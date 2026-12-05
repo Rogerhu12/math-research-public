@@ -1,0 +1,8 @@
+{
+  "source_commit": "1201a697f9c0683da61d00e20dd82a5b8b193e97",
+  "retained_current_manifest": "results/runs/47550075227/extension-1-a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 6960,
+  "tracked_directory_before_bytes": 197933810,
+  "registry_sha256": "7281683fe4d100214fd0242dfb57d734d7391c206672b843b4a4e34cfecb0343"
+}
