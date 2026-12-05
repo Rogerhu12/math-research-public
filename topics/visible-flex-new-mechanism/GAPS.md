@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[47541443205：整上帽真实刚转、横移与接带](notes/2026-12-05-47541443205-two-rigid-motions-of-the-whole-upper-spindle-cap-lower-the-anchored-vector-period-and-miss-the-physical-metric-gate.md)的两个完整新姿态都未过准入。工作图向量上界 .087782→.087771，五网中三网真实度量峰升，球仍穿入。下一改变球面材料极点，保留同一个硬帽度量和两个实际极点。
+
 [20图的整三维位置周期](results/R939-one-balanced-vector-flow-encloses-the-joint-three-dimensional-spindle-position-error-on-each-of-twenty-anchored-graphs.md)以整流和有向原始解夹住最优量，全宽<3.32e−9；[十二个有限空间模型](notes/2026-12-05-47540045443-two-finite-physical-spindle-steps-reduce-the-fixed-metric-error-on-all-five-layouts-and-increase-both-held-bending-peaks.md)两取，五网真实固定g误 .182910/.182811/.183500/.184174/.183790，两独网弯曲/球穿反升。下一改上帽实际刚姿与真实接带。
 
 [用真实闭路载荷改变整张旋转场](notes/2026-12-05-47539107317-changing-the-whole-spindle-rotation-by-its-binding-circulations-halves-the-position-obstruction-on-the-working-graphs.md)，47539107317四步把工作图最坏分量 .133492 降到 .068781，两独立图降到 .061118/.078509。实际闭面的同一度量误差仍约 .185，两号法球和主曲率尚未通过。
