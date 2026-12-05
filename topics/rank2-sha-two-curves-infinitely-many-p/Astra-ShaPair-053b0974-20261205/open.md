@@ -177,3 +177,8 @@ H为固定双椭圆primitive，Aπ modπ⁴只需[B exp(pH)]_<n，π modπ⁵亦
 ## R28 精确理想后的同一浅度问题
 
 raw(W)现等于真finite层loc-cone coker Y_A的Fitting理想。Y_A含原通常Selmer dual且余项为两aux有限Frobenius群，regular ray上余项零。需要浅度供给才可排original δ≥2；精确等号本身不提供它，scalar处也不能除以W3套regular判据。后续只操作这个同一原Y_A/原word，不把其他局部条件群替换进目标。
+
+
+## R29 全槽合并后
+
+两原负矩已保全部权与四位，成为有限固定一变量germ表的三个系数。未来任何Gram/Padé方法须证明自己的矩阵是这同一完整表的实际读数，并控制同一个global minor；单p步长n的Cauchy/Hankel阵或其他Teich余类不能替代原native角。固定列表含logB及B逆，未改变R26已支付的真实分母成本。

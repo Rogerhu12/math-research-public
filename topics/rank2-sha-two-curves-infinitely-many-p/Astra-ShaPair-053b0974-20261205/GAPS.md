@@ -204,3 +204,8 @@ JLK v2的natural det-line相等在原Ω成立，不能只在normalization逐特�
 ## R28 精确等号核对
 
 有限层dual Kummer整格满于connected H¹，由无异常、unramified normal basis及Tate完美对偶得p exp*双向满射。全部old trace与ratio-kernel corestriction已在真实zeta特化类中；后置三个单位及完整resolvent不除任何p-degree。PT local H⁰给Y_A/X_A两条aux Frobenius项，P作用平凡但它们在scalar处可非零；不将扩张的Fitting擅自乘开。此为固定层识别，非非消失。
+
+
+## R29 全固定一变量表的精度边界
+
+原A=E−X^n/π的j槽精确有限binomial合并后，hockey-stick保im+k共振。以v_p(coeff)+degree/n计weight，Φ至少4+1/n；B_n虽有一位分母，其组成项仍足该界。G正阶使两个截尾误差在index in至少5−i，prefactor后保4位；S_p五位误差也明确扣fixed germ最坏1−i亏。该表在每p准确，不能把native坏条件擅自扩至其余Teich类或逐block重复计秩。

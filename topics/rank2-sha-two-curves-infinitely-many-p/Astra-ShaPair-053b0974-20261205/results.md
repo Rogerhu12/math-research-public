@@ -83,3 +83,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R28[精确主理想补篇](results/R28-supplement-exact-raw-robert-fitting-ideal.md)：非异常unramified study晶格上p exp*是整同构，完整normal-basis resolvent是group-ring unit；故原raw(W)=Fitt⁰_R(Y_A)而非仅包含。真Y_A是附loc方阵coker，0→Xusual(A,D)→Y_A→两个aux Frobenius有限项→0；scalar项未丢，regular ray两项为零。不假设Fitting在该扩张乘法，未给跨p浅度。
+
+
+- R29[全槽固定germ补篇](results/R29-supplement-complete-original-moments-from-fixed-one-variable-germs.md)：将原j=1..3全部截断先精确binomial合并，hockey-stick系数保共振；E→B exp(pH)用真实weight计入B_n的p分母，最后只需固定G_{k,d}B^{i−k}(logB)^a H^b（i≤3、a+b≤3）的三个in系数。S_p替π时亦支付coeff最坏1−i亏，保modp⁴。无移动分点/反序/截断源，原完整两矩未变；未新增D-finite或Padé线性height断言，也无无限浅度。

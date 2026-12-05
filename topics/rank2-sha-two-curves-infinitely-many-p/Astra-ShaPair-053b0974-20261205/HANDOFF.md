@@ -40,17 +40,19 @@
 
 - R28[精确主理想补篇](results/R28-supplement-exact-raw-robert-fitting-ideal.md)：p exp*和完整normal-basis resolvent均为整同构，raw(W)=Fitt⁰(Y_A)。Y_A含usual finite层dual，商为两个实际aux Frobenius有限项；scalar误差保留，非scalar两项为零。固定层等号仍无跨p浅度。
 
+- R29[全槽固定germ补篇](results/R29-supplement-complete-original-moments-from-fixed-one-variable-germs.md)：两原矩完整合并为固定G_{k,d}B^{i−k}(logB)^aH^b（i≤3,a+b≤3）在in的系数，保共振和B_n的p分母。无moving截断源，但logB/B逆仍在，不自动给D-finiteness或跨p共同minor盈余。
+
 本轮已核JLK已刊定理的v2完整Ω版本、Lim–Sharifi非flat derived change及原#53 R17全部raw标记比较；不以未刊加强作前件。正在研究固定超几何系数的完整原数字、étale层真实一/二次moment、全辅助first moment浅度与非flat多点权成本。主目标仍未证，持续研究。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:25重试仍502，API读取不记作pull；继续重试并以新HEAD的expected-SHA CAS保存。下次两库真实pull不晚于04:48:59 UTC尝试。旧未推R7 recovery不重推。
 
-- public_read_commit: 4d55112d8d0a5ebe2c4fcc40ecad062b11de981c
+- public_read_commit: 927304ef4b28a843e571b230bff1d5216b9584c5
 - private_read_commit: 0265e0919693b7a9337373b795da15cbed1c2c42
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。最近已推R29 5e26c1454f44d161536d73e170e4a32b1e53951a、R28 932e83acafe31f0f035933059448ef245e994aef；R29已评论#85 7431941131，R28已评论#85 7431880064与源#53 7431880206。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。
+每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。最近已推R28精确补篇c3af3cda150cabfe091a968ec13f40652c496900、R29主稿5e26c1454f44d161536d73e170e4a32b1e53951a、R28主稿932e83acafe31f0f035933059448ef245e994aef；主稿均已在#85登记，源#53也已登记R28。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。

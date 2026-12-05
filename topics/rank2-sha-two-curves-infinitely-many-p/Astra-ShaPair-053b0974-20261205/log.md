@@ -251,3 +251,10 @@ R28已推932e83acafe31f0f035933059448ef245e994aef，#85 7431880064、#53 7431880
 根与两代理逐项核p exp*整格满射、normal-basis trace的resolvent单位以及#53 R17先full corestrict后raw比较。现得到(W)=Fitt⁰_R(Y_A)，并将Y_A/Xusual明确为两aux Frobenius有限项。普通非异常确保study处整Kummer full/zero，与全usual条件相符。全部statement仍为固定p/aux，没有无穷p浅度。
 
 R29已推5e26c1454f44d161536d73e170e4a32b1e53951a、#85 7431941131。其全截断合并的fixed-germ补篇正在独立复核，未用作本稿前件。
+
+
+## 2026-12-05 04:40:52 UTC：R29 两个完整原矩的固定一变量germ表
+
+根与global独立逐行核bdc22076d5163b1d22f4410186e2bbff10308c6e：精确hockey-stick、B_n一位分母的composition weight、exp总次数≥4的尾及S_p替π的最坏亏位均通过。只保三个index，源为固定有限表，未宣称三槽分别深、germ自动D-finite或跨p非零。完整证明作为R29补篇。
+
+R28精确主理想补篇已推c3af3cda150cabfe091a968ec13f40652c496900；相关评论与R29本补篇一起登记，保各自实际提交号。
