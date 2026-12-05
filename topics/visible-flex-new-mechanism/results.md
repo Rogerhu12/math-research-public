@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [Complete initial polar disk and twenty-four single-bow screens](results/R939-the-complete-initial-widening-disk-fits-both-size-budgets-and-none-of-twenty-four-common-pose-schedules-produces-a-single-parabolic-center-bridge.md) Directed initial origin radius below 1.415461 and weak halfwidth below .735946. No five-state parabolic schedule passed the sampled windows.
+
 - [Five raised widening disks recover both complete material grids](results/R939-five-raised-widening-disks-recover-both-complete-material-grids-without-outer-height-folds-and-still-exceed-the-curvature-and-common-metric-budgets.md) The five actual states and both grids recover their true polar collars. The held curvature and relative Gram spectra remain outside the required bounds.
 
 - [One angular support determines a parabolic center bridge with two true open collars](results/R939-one-angular-support-function-decides-the-parabolic-rolling-center-bridge-and-allows-both-true-open-collars-to-be-restored.md) Exact slope, one-sided curvature and horizontal convexity tests reduce to one planar convex intersection. Strict margins allow the true donor collars to be restored.
