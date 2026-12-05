@@ -1,5 +1,7 @@
 # 结果索引
 
+- **2026-12-05 08:22 UTC：** [474968 同一真实固定g的五个后续实步](notes/2026-12-05-47496814885-five-more-physical-steps-at-the-unchanged-true-frame-metric-and-a-retained-unaccepted-direction.md)（780e23c1/e9c953e8）：.440689→.426041，独网.434240/.449022；六向五取、45新forward/40824新RHS、0adjoint；末图全τdet>.315004。第六向未取，保存当前6804响应与最后十QP，后续只补未分离cuts；不重旧解、不把这当ppm或reach。另47498381566在显式修后体新算硬帽长路，无PDE。
+
 ## 新增结论
 
 - [两真极盘在整时的曲率及199格实身导数严格包](results/R939-all-times-of-the-explicit-spindle-sphere-have-enclosed-meridional-Fourier-controls-and-two-uniformly-thick-hard-caps.md)。两硬帽各自 $|\kappa|<1.048071$，整时真实核心已存三种导数控制表。[十幅五分量极射线试验](notes/2026-12-05-47497398608-two-five-component-extremal-strain-programs-overfit-the-first-active-directions-on-the-corrected-spindle-sphere.md)均未接受。
