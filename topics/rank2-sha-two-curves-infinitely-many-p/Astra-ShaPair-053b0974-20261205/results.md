@@ -222,3 +222,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - **已证明：R45 joint algebraic independence at all depths and integral scales.** [完整证明](results/R45-supplement-joint-algebraic-independence-at-all-depths-and-integral-scales.md)。所有有限中心/深度/两原曲线及对本中心coprime的正整数缩放，在共同扩大theta域上代数独立；完整injective difference descent与原period增长证明，未替代局部净预算。
 
 - **已证明：R48 original binary shift congruences and positive deep resultants.** [完整证明](results/R48-original-binary-shift-congruences-and-positive-deep-resultants.md)。自含有限微分环代替外稿周期黑箱；全部原Jacobi权保留。固定等差进程原Δ及单列特征零NV，所有深度的原binary resultant变换平方和为真正正整数且保坏素深整除；真实height差额仍开。
+
+- **已证明：R45 unshifted native multipliers and a linear joint jet cutoff.** [完整证明](results/R45-supplement-unshifted-native-multipliers-and-a-linear-joint-jet-cutoff.md)。用真实233非零矩进程给全columns Vandermonde扰动界；原den保持b^n−1。补明确H<p−1时principal新增条件为零，未把小窗维数当成功输入。
