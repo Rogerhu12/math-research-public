@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [全周真实弯带跨两个零曲率圆且保同一度量及双序 .39 法球](results/R939-one-closed-periodic-ruled-belt-and-both-of-its-mixed-curvature-collars-carry-the-same-metric-through-a-genuine-motion.md)。475799 五时两独网外圈正曲率；连续宽度另证为某统一正数，两个极盘待接。
+
 - [原全有限锥上的有向严格可行下降证](results/R939-a-retained-material-direction-has-a-directed-feasible-descent-certificate-on-every-original-affine-metric-cone.md)：保留实际系数与 AlmostSolved 状态，全原锥和独立 H/E 同证；0 新优化。
 - [严格证后第三次真实材料拉回](notes/2026-12-05-47573767725-a-directed-finite-primal-proof-leads-to-a-third-actual-new-reference-material-step.md)：i7 真实粗/细峰降到 1.003289/1.009428，三槽族完整保存。
 - [32 中央实步后的四个新完整材料模型](notes/2026-12-05-47574181990-four-new-complete-material-models-on-the-thirty-two-step-middle-physical-inputs.md)：三原门过、i2 接实际系数的严格证；全 9727 点，不重旧模型。
