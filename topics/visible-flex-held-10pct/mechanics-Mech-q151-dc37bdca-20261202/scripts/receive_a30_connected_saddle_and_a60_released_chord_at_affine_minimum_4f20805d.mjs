@@ -57,7 +57,8 @@ function receive(p,docs) {
             rank_by_jet:geo.rows.map(t=>({jet:t.jet,remaining_norm:t.distance_after_all_retained_high_modes,
                 observed_numerical_scale:t.numerical_scale,distinguished_at_sampled_precision:t.distinguished_at_sampled_precision})),
             source_work:src,new_equilibria:c.new_equilibria,full_space_minimum_certified:c.unrestricted_minimum_certified,
-            scope:'The measured negative first variation is for one unit of the freed chord in the sampled material space. The previous minimum kept the chord coefficient fixed. The work per position RMS reports a different normalization.'}};
+            integrated_domain_chord_independence_established:false,robust_unconstrained_energy_descent_established:false,
+            scope:"For the sampled finite field the previous stationary minimum holds the last chord coordinate fixed. At the tested field the directly contracted work has a negative floating-point value in both source rules. Its area-RMS position is about 6.1e-14 mm and its normalization differs from that of the stationarity test. The native cap integrals start at radius 1e-9 in model units. The independent northern material-marker probes with a large radial second derivative lie below that radius. Their reported rank concerns that sampled six-jet table. Independence and a descent direction for the energy on the integrated domain remain unresolved."}};
 }
 const base=process.argv[2]||'.';
 const read=(file,pair)=>{const raw=fs.readFileSync(path.join(base,file));if(raw.length!==pair[0]||createHash('sha256').update(raw).digest('hex')!==pair[1])throw Error('Source differs '+file);return JSON.parse(raw);};

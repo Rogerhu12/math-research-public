@@ -327,6 +327,8 @@
     },
     "new_equilibria": 0,
     "full_space_minimum_certified": false,
-    "scope": "The measured negative first variation is for one unit of the freed chord in the sampled material space. The previous minimum kept the chord coefficient fixed. The work per position RMS reports a different normalization."
+    "integrated_domain_chord_independence_established": false,
+    "robust_unconstrained_energy_descent_established": false,
+    "scope": "For the sampled finite field the previous stationary minimum holds the last chord coordinate fixed. At the tested field the directly contracted work has a negative floating-point value in both source rules. Its area-RMS position is about 6.1e-14 mm and its normalization differs from that of the stationarity test. The native cap integrals start at radius 1e-9 in model units. The independent northern material-marker probes with a large radial second derivative lie below that radius. Their reported rank concerns that sampled six-jet table. Independence and a descent direction for the energy on the integrated domain remain unresolved."
   }
 }
