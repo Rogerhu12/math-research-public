@@ -23,6 +23,12 @@
 R393的高directional图+完整B收敛判据仍可用于**改变后的同一个真实候选**。一旦取得完全匹配，R395新补的一般几何引理对同冻结负体且L<1.690、II<7.34的正帽给长柱h=.900/phase=.940下D≤4.432、held>.2236225、柱grip≥.900及reach≥.135；适用的根germ再给全部固定标记。这里保持原已证几何，不转移旧C响应，也不重跑旧成功ODE或焦距证。
 
 
+## 2d. 本会话新增的共同正帽族与真实输入比较
+
+[R422](results/R422-two-pulse-positive-metrics-with-common-whole-cap-budgets.md)给同冻结Q*的整个两脉冲二维矩形实际正帽，L<1.658139、shape<7.27。四面两个矩的浮点符号已用于选择候选，真正全参数面仍待根层/内环/球极和重叠的完整比较。[R427](results/R427-curvature-weighted-moment-transfer-on-the-two-pulse-rectangle.md)已把其真实cos2/cos4转移费降至92/97倍oscδQ，并给精确低阶代理及真径向jets；不能把费用或局部格当成整个面符号。两矩即使全为零，余下整C仍须在同一对象上消除。
+
+[R428](results/R428-short-cylinder-curvature-budgets-for-a-fully-matched-frozen-body.md)扩展共同可容许预算：短柱下L<1.690、shape<7.93可用；若L<1.659，shape可到8.12，D≤4.100、reach≥.1231、held>.21061、H≥.838529，均在实际完整匹配之后成立。这为下一径向控制留出曲率余量，不授一个全匹配帽。
+
 ## 2a. 整物理B图已经存在，完整角曲率仍须匹配
 
 [R399](results/R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md)已在固定R395真实正metric上给出所有角频同时成立的物理B图。首盒是平滑偶π周期Q满足‖Q′‖≤.25、‖Q″‖≤1、osc Q≤.24；每个充分近根实际正盘唯一解B=−Q′/a²，全II<7.33，具有C¹,¹根极限及正内唯一。4800径向格/4096角格整数核验已付；48项精确三角多项式是一个真的输入例，但不能当真实负端的完整B。
@@ -109,6 +115,12 @@ R393的高directional图+完整B收敛判据仍可用于**改变后的同一个�
 上述原正振子数据**不属于R395新球极metric**。正在求解的后续候选若改变正K、负Z或H，须分别保存全部精确输入和它自己的全负/正帽/支撑/管预算。训练误差减小只用于选择下一输入，必须有独立更高截断与最终完整论证；不将若干候选各自最好的一项拼成一个完成对象。
 
 ## 6. 保留的其他真实存在路线
+
+### 新的有限幅精确整盘路线
+
+[R424](results/R424-exact-finite-amplitude-analytic-annulus-with-complete-image-gap.md)、[R425](results/R425-the-finite-amplitude-annulus-extends-to-its-regular-pole.md)现给同一旋转metric的非轴对称C²整盘：内正规非脐极点、外r=.8、严格凸平面投影，四分转完整像支撑差>.30157028。[R426](results/R426-two-sided-normal-balls-on-the-entire-exact-polar-disk.md)付全部盘内有序点对半径.16。已减少一个内边界和盘内全管缺口，没有得到闭面、固定开放H或非全等族。
+
+当前具体存在命题是给同一个盘接真实外领和补帽，保持整周metric/位置/标架/二形，产生足大的轴对称开放握片，并控制全闭直径、全像支持侵入及涉及新片的所有法球点对。闭旋转metric可取补偿材料相位族，再在固定握片加四个不同静止标记；不要求补帽整片静止，也不把非圆动rim接在一只假定静态的刚帽上。若保持D<4.7，老盘x支持<.5857078、y支持>.8872780允许新片的x支持到.65227仍过5%门；此数值是接帽预算，不是接帽存在。
 
 R351已有同一精确闭C²族、固定有内点H、D<4.7、Hdiam>1.5、reach≥.143及含反射非同余；只缺同一族的有效.05D整像位移。其原腰β_s>0，不能直接套零K插柱；两杠杆同全局轴不提供所需位移放大。
 
