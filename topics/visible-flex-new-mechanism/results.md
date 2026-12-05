@@ -1,5 +1,10 @@
 # 结果索引
 
+## 新增结论
+
+- [闭单位切向的第三谐旋转给真实可变C²极点二jet](results/R939-a-third-harmonic-unit-tangent-rotation-gives-a-real-C2-polar-cap-with-freely-changing-principal-jets.md)：全纬长精确共用，极主曲率m±k、K=m²−k²；真实笛卡尔C²嵌入及C²时间连续已证，径向/混合共同g仍待解。核91e3e637只给真实六jet，不把一般非C³极点称解析。
+
+
 ## 最新完整实物与精度范围
 
 - [Cyclic boundary order bounds each curved leg of a prescribed material cylinder](results/R939-cyclic-order-and-reach-shortcuts-bound-the-curved-legs-of-a-cylindrical-sphere-for-every-boundary-reparametrization.md) Closed-cell monotone lift feasibility gives a rigorous Fréchet lower bound for any material circle registration. Directed reach shortcuts separately bound the two reference meridian lengths.
