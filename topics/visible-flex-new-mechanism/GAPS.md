@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+2026-12-05 20:30 UTC，[实改初体的两条精确同度量帽领](results/R939-two-larger-registered-helicoidal-collars-carry-one-exact-metric-on-a-genuinely-reshaped-initial-sphere-with-a-uniform-displacement-bound.md)已把两条真球面度量开领加入同一新初g，独立控制原初位移与宏差。短领整桥五图 e=.200256、κ=2.88225、+.030921；线性有限带预报未覆盖新尖点，全部八幅拒。待修物理过渡与全管，新初g自此另列。
+
 2026-12-05 20:04 UTC，[两端真法坐标与整个新物形](results/R939-the-signed-normal-coordinates-of-two-moving-helicoidal-caps-lower-the-complete-spindle-curvature-and-opposed-ball-defects-on-five-layouts.md)恢复三幅度域并在 .19、.39 两宽上找到真实法投影，五组全峰 .198819415/1.631021/+.0209876。另线 cap 的真负肩 ring23 首固定g传播（475627，末误 3.645e−6、三刻误 9.061e−5、末κ3.516）是局部接片，待其同g精化及曲率证。
 
 2026-12-05 19:54 UTC，[两整螺距帽全时 .716 双侧法球](results/R939-the-two-complete-moving-helicoidal-caps-clear-all-ordered-normal-balls-at-radius-point-seven-one-six-during-all-four-motions.md)已包括四个运动、两帽间双向全角以及原来缺的最初 .027 时间。五组布局中的实际接带曲率、接带或帽对接带的全局球以及全体共同度量仍缺。
