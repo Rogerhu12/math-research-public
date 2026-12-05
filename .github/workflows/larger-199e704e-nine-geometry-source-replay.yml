@@ -1,0 +1,86 @@
+name: Replay the nine-control geometry source preparation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-199e704e-nine-geometry-source-replay.yml']
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 60321451c058c6a51da58c37ae5ec6f2d1145f74
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-larger-amplitude/computations/
+            /topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-current-m32-nine-geometry-interface-r1-*.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild the eighteen gates and preserve the two measured run fields
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install 'numpy==2.1.3' 'scipy==1.14.1'
+          topic=topics/visible-flex-larger-amplitude
+          oldbase=/workspace/scratch/d1aa462cfc02
+          work="$oldbase/geometry-work"
+          response="$oldbase/strong-work/full-tangent-runtime/$topic/computations"
+          sudo install -d -o "$(id -u)" -g "$(id -g)" "$oldbase"
+          mkdir -p "$work" "$response" "$GITHUB_WORKSPACE/receipt"
+          cp -a "$topic/computations" "$work/"
+          cp "$topic/computations/strong_actual_fixed_control_response.py" "$response/"
+          export NOTES="$GITHUB_WORKSPACE/$topic/notes" OUT="$GITHUB_WORKSPACE/receipt"
+          cd "$work"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, os, subprocess
+          def sha(b):
+              return hashlib.sha256(b).hexdigest()
+          notes, out = Path(os.environ['NOTES']), Path(os.environ['OUT'])
+          prefix = '2026-11-13-strong-current-m32-nine-geometry-interface-r1-'
+          original = (notes / (prefix+'preparation.json')).read_bytes()
+          expected = 'fc9d5634e6ea5add5da920dca81178b31da11622b77d17d5028dd106de954e21'
+          assert len(original) == 25722 and sha(original) == expected
+          old = json.loads(original)
+          manifest = json.loads((notes / (prefix+'manifest.json')).read_bytes())
+          assert any(x['path']=='notes/'+prefix+'preparation.json' and x['bytes']==25722 and x['sha256']==expected for x in manifest['files'])
+          physical = old['unchanged_field_source_preparation']['source_inputs']
+          pins = {**old['source_sha256_map'], **physical}
+          assert (len(old['source_sha256_map']),len(physical),len(pins)) == (16,8,21)
+          for path, expected_source in pins.items():
+              assert sha(Path(path).read_bytes()) == expected_source, path
+          target = Path('current-m32-nine-interface-r1/preparation.json')
+          response = '/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude/computations/strong_actual_fixed_control_response.py'
+          command = ['python','-u','computations/root_geometry_anchor_current_interface_prepare.py','--out',str(target),'--response-source',response]
+          resource = json.loads((notes / (prefix+'resource.json')).read_bytes())
+          assert resource['command'] == command and resource['wait4_observed'] and resource['exitcode']==0
+          job = subprocess.run(command,check=True,stdout=subprocess.PIPE)
+          fresh = target.read_bytes()
+          result = json.loads(fresh)
+          assert result['gate_count']==18 and result['all_source_only_gates'] and all(result['gates'].values())
+          assert result['actual_geometry_fields_generated']==result['new_ODE_Node_Jacobian_calls']==0
+          measured = {key:result[key] for key in ('seconds','peak_rss_kib')}
+          historic = dict(seconds=1.2374937099957606,peak_rss_kib=63344)
+          assert all(measured[k]>0 and old[k]==historic[k] for k in measured)
+          assert resource['peak_rss_kib'] == historic['peak_rss_kib']
+          result.update(historic)
+          assert result==old
+          restored=(json.dumps(result,indent=2)+'\n').encode()
+          assert restored==original
+          (out/'stdout.txt').write_bytes(job.stdout)
+          (out/'new-measurement.json').write_bytes(fresh)
+          (out/'archived-words.json').write_bytes(restored)
+          (out/'checks.json').write_text(json.dumps(dict(sources=pins, gates=18, fresh_telemetry=measured, archived_telemetry=historic, archive_sha256=expected),indent=2)+'\n')
+          print('21 unique sources, 18 independent gates, all non-resource data and full 25,722 archived bytes verified', measured, historic)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nine-control-geometry-preparation-replay
+          path: receipt/
+          if-no-files-found: error
