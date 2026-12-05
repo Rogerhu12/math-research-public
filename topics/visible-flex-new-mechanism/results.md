@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [Two exact center acceleration moments reduce the bending and outward-ball peaks](results/R939-twice-integrating-the-actual-center-acceleration-reduces-all-five-surface-bending-peaks-and-most-of-the-outward-ball-penetration.md) Five states and both actual material grids are recovered. Curvature remains above the required bound and two positive contacts persist.
+
 - [Sharp mixed-curvature window for the inner rolling center](results/R939-a-sharp-one-sided-center-curvature-window-and-a-convex-finite-step-control-both-normal-ball-signs-of-a-closed-rolling-surface.md) A finite convex support step is tangent to the true all-principal-curvature condition, and a signed-flow projection yields both sides of the normal tube on a complete sphere.
 
 - [475013两层真实空间分片](notes/2026-12-05-47501397883-two-cartesian-partitions-improve-both-independent-spindle-fields-at-the-unchanged-physical-midpoint.md) 对同一实中帧两持出网误差 .126328/.126608。[475021全连续端径及位移](results/R939-directional-diameter-bounds-for-two-cartesian-partitions-of-the-midpoint-anchored-spindle-family.md) 严证 D₀<7.142620、D₁>8.284983、δE>.571182、δmat>2.288903，整身管/1ppm未付。
