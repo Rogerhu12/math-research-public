@@ -158,7 +158,8 @@ def direction(groups,peak,den,trust,variant):
     pos=np.r_[0,np.cumsum([min(42,len(g[1])) for g in groups])[:-1]]
     family=which[pos];active=[]
     for j in range(ng):
-        ids=np.flatnonzero(family==j);active.append(D[ids[np.argmax(v[ids])]])
+        ids=np.flatnonzero(family==j)
+        active.append(D[ids[np.argmax(v[ids])]] if len(ids) else np.zeros(n))
     diagnostics=dict(cut_count_by_family=np.bincount(which,minlength=ng).tolist(),
         dual_weight_by_family=np.bincount(which,weights=-dual,minlength=ng).tolist(),
         normalized_worst_ray_gradient_norms=np.linalg.norm(active,axis=1).tolist(),
