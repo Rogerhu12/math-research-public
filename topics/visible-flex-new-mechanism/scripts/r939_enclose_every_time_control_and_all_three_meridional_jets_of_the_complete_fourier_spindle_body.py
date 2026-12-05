@@ -135,17 +135,37 @@ def caps(z,T,alpha):
     K=max(out,key=float)
     assert all(v<arb('1.10') for v in out)
     # Project the two complete disks onto the time-cell pole chord. Each is contained in its intrinsic arclength ball.
-    basic=[]
+    basic=[];projected=[]
     for i in range(len(times)-1):
         v=pose[1][0][i]-pose[0][0][i]
         mid=(v[0]+3*v[1]+3*v[2]+v[3])/8
         norm=sum(av(x)**2 for x in mid).sqrt()
         n=[av(x)/norm for x in mid]
-        dd=[sum(n[j]*av(w[j]) for j in range(3)) for w in v]
-        floor=min(dd,key=float)-2*av(S)*theta
-        basic.append(floor)
+        chord=av(min(sum(mid[j]*w[j] for j in range(3)) for w in v))/norm
+        L=av(S)*theta
+        basic.append(chord-2*L)
+        directed=[]
+        for side in (0,1):
+            qu=pose[side][1][i]
+            box=[]
+            for col in qu.T:
+                low,high=min(col),max(col)
+                box.append(arb(av((low+high)/2),av((high-low)/2)))
+            x,y,zq,w=box
+            denom=sum(a**2 for a in box)
+            if not denom>0:raise ArithmeticError('quaternion interval')
+            c=(n[0]*(2*x*zq+2*y*w)+n[1]*(2*y*zq-2*x*w))/denom+n[2]*(1-2*(x*x+y*y)/denom)
+            low=int(np.floor(4096*float(c.lower())))-1;high=int(np.ceil(4096*float(c.upper())))+1
+            if not (c>av(F(low,4096)) and c<av(F(high,4096))):raise ArithmeticError('cosine bounds')
+            low=max(F(-1),F(low,4096));high=min(F(1),F(high,4096))
+            if high<low:raise ArithmeticError('inconsistent polar normal')
+            near=0 if low<=0<=high else min(abs(low),abs(high))
+            loss=L*(1-av(near)**2).sqrt()+arb('1.10')*L*L/2*av(max(F(0),high if side else -low))
+            directed.append(loss)
+        p=chord-sum(directed)
+        projected.append((p+basic[-1]+abs(p-basic[-1]))/2)
     return dict(h_range=[str(av(lo)),str(av(hi))],k_upper='1.10',
                 k_corner_enclosures=[str(v) for v in out],pole_to_cap_intrinsic=str(av(S)*theta),
-                opposite_disk_gap_coarse=str(min(basic,key=float)),
-                coarse_crosses_target=all(v>arb('1.432') for v in basic),
+                opposite_disk_gap_coarse=[str(q) for q in basic],opposite_disk_gap_projected=[str(q) for q in projected],
+                all_opposite_caps_separated=all(v>arb('1.432') for v in projected),
                 all_proved_time_intervals=len(basic))
