@@ -48,22 +48,22 @@ The independent [48-harmonic endpoint calculation](../notes/2026-12-05-a95a6ced-
 ## The true positive circular row lies in the R405 band
 
 The same negative input also satisfies all the hypotheses of [R405](R405-a-full-boundary-primitive-neighborhood-with-a-weak-curvature-band-at-the-true-root.md). In the notation of that result and for its exact 48-harmonic reference $Q_{48}$,
-$
+$$
  \operatorname{osc}(Q_*-Q_{48})<.000030210,\qquad
  \|(Q_*-Q_{48})'\|_\infty<.00188730,\qquad
  -.308898<(Q_*-Q_{48})''<.261236\quad\text{a.e.}                 \tag{2}
-$
+$$
 Thus for the explicit R405 comparison function $P_0(\theta)$ the **entire genuine weak circular root trace** satisfies
-$
+$$
  P_0(\theta)-.085\le a_* C[Q_*](\theta)\le P_0(\theta)+.085
  \quad\text{for almost every material angle }\theta.              \tag{3}
-$
+$$
 The bounds in (2) strictly meet $.00004,.0022,.32$. The limiting disk in (3) uses the actual complete mixed entry of the same negative body; the 48 coefficients define only the center of this positive boundary neighborhood.
 
 For the refinement use the [physical-weight comparison](../notes/2026-12-05-a95a6ced-negative-jet-physical-weight.md) on the same eight input intervals above. If $\omega=-v$, then $\omega^j$ times the $j$th derivative error cancels exactly the leading differentiated transport term on each true R400 characteristic. The weight is the same on both rows at each material point, preserving the dissipative singular matrix. The supplement proves both weighted inequalities, the two unscaled late-$v$ comparisons, and their switch/jump rules including the actual cross-runner difference. From the FFT anchors at both ends of each interval and the interior drift of the dyadic field, the true weight on every cell is $>.69547489$, and on the final cell it is $>1.24047084$. The independent componentwise five-jet bounds become
-$
+$$
  (8.964\,10^{-10},\ .000004576,\ .426790,\ .0000008807,\ .077293).
-$
+$$
 The complete quotient cost is now $\|B_*-\bar B\|_\infty<1.350\,10^{-7}$ and $\|(B_*-\bar B)_\theta\|_\infty<.011790$. In particular the frozen true boundary itself satisfies the stronger slopes $-1.125944<Q_*''<1.035196$ a.e. Apply the independent same-material-angle 48-harmonic kernel, its between-node bounds, and the cumulative primitive quadrature from the [endpoint proof](../notes/2026-12-05-a95a6ced-negative-rim-48-comparison.md) to obtain (2). The positive-orientation negative circular curvatures at the axes are correspondingly enclosed in $[.59250695,.59250758]$ and $[.80546540,.80546656]$.
 
 The [weighted aggregate run 47469383313, job 145513994164](https://github.com/Rogerhu12/math-research-public/actions/runs/47469383313/job/145513994164) used workflow revision dd5bb3599b8875e4ead62cf33b5d3de23ba4d84f. The physical-weight code is [negative-jet-weighted.py](../notes/2026-12-05-a95a6ced-negative-jet-weighted.py). The new scalar comparison and independent endpoint calculation reuse the original interval data identified below. Equation (3) is a weak full-function enclosure. Equality to the true donor circular row remains unproved.
@@ -71,20 +71,20 @@ The [weighted aggregate run 47469383313, job 145513994164](https://github.com/Ro
 ## A true-projection input for the positive circular moments
 
 Use the [exact 384-harmonic input](../notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json), with its indicated dyadic denominator. Let $B_m(\theta)=\sum_{j=1}^m b_{2j}\sin(2j\theta)$ from the first $m$ entries, and define $Q_m'=-a_*^2B_m$. These are exact finite trial primitives for the positive cap. On the real negative surface the **complete** primitive distances obey
-$
+$$
 \begin{array}{c|cccc}
 m&128&192&256&384\\ \hline
 \operatorname{osc}(Q_*-Q_m)
  &<7.618532\,10^{-7}&<1.785069\,10^{-7}
  &<7.722884\,10^{-8}&<1.823609\,10^{-8}.
 \end{array}                                                     \tag{4}
-$
+$$
 The 384 input also satisfies $\|(Q_*-Q_{384})'\|_\infty<.000012750$ and $\|(Q_*-Q_{384})''\|_\infty<.020582$ from the same weighted endpoint comparison. It follows from the stronger genuine slopes above that $Q_{384}$ lies in the second R399 box. By [R408](R408-lipschitz-transfer-of-the-complete-weak-circular-row.md), setting $g=C[Q_*]-C[Q_{384}]$ gives
-$
+$$
  |\langle g\rangle|<.00005865,\qquad
  |\langle g\cos(2\theta)\rangle|<.00011120,\qquad
  \|(-\partial_\theta^2)^{-1}(g-\langle g\rangle)\|_\infty<.00011634.
-$
+$$
 This compares outputs of two genuine positive boundary problems on the *same* metric. The matching target on the negative side is still $C_*$.
 
 For the proof of (4), apply the [conservative Codazzi identity and period estimate](../notes/2026-12-05-a95a6ced-negative-rim-codazzi-primitive.md) to the entire original negative time grid. The starting true and dyadic mixed rows are identically zero. The radial flux contains $a s_t(Kv+u^2/v)$ and the late factor $s_t/n$ is bounded at the root. Thus the original scaled zeroth error $<8.964\,10^{-10}$ suffices for its integral. The full cost for the true primitive on the final dyadic field was $<1.682994\,10^{-9}$, including $1.623775\,10^{-9}$ for the radial flux, $5.839953\,10^{-11}$ for the integrated continuous residual, and $8.193800\,10^{-13}$ for the dyadic jumps. Combine with the complete trig/angle/mesh/trapezoid comparison of each exact finite input. The [conservation program](../notes/2026-12-05-a95a6ced-negative-rim-codazzi-primitive.py) returned the four costs in (4) on the native executor. The input artifact of the weighted job was identified by SHA-256 eb500e6951f345196700c5983a8e64543a57a68e003555148a9dfd94f18ea6ce. Its exact positive parameters are in the small linked JSON; their [generation program](../notes/2026-12-05-a95a6ced-physical-rim-dyadic-trials.py) and full continuous comparison are independent of any accuracy hypothesis on the floating Fourier interpolation used to choose them.
