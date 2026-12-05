@@ -1,0 +1,44 @@
+{
+  "run": "47457971285",
+  "case": "contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget",
+  "source_sha": "ac1ee8bc3335ff968a345300113154727aac8427",
+  "manifest_path": "results/runs/47457971285/extension-1-contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget/run.json",
+  "manifest_sha256": "52b4b9733f29cc46285a63a884145d12cff50c4a5b6bc14b16c5151201612524",
+  "artifact": {
+    "id": 15913292677,
+    "bytes": 64182,
+    "zip_sha256": "7de683167eb45d4072380b971044337bbe540d5f3801bbe0a2486a9a631755bd"
+  },
+  "members": [
+    {
+      "member": "field/terminal.json",
+      "path": "results/runs/47457971285/extension-1-contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget/output/field/terminal.json",
+      "sha256": "5b19be663cc7ab278207133686917d3c3477c05ac7969eb53983d1573419bfe8"
+    },
+    {
+      "member": "field/spectrum.json",
+      "path": "results/runs/47457971285/extension-1-contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget/output/field/spectrum.json",
+      "sha256": "ec046344784b4113c74627fe24298f990c8b337838942bb78961374a9a0c74eb"
+    },
+    {
+      "member": "field/progress.json",
+      "path": "results/runs/47457971285/extension-1-contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget/output/field/progress.json",
+      "sha256": "3dc0462aa4e9db0a409c9caa51dd238cdce019960ae68bd485b2a2b38dec9471"
+    },
+    {
+      "member": "sync_newton_progress.json",
+      "path": "results/runs/47457971285/extension-1-contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget/output/sync_newton_progress.json",
+      "sha256": "77c821d57d0201d09c423dac84b8796cb85d9af882bc5faf44f17d6b95475b42"
+    },
+    {
+      "member": "real_gradient_transport_replay.json",
+      "path": "results/runs/47457971285/extension-1-contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget/output/real_gradient_transport_replay.json",
+      "sha256": "95cd88dc55dd12ce61d4dee1ab3052160e972b5d68d4a9c2c54e8440b02a23d5"
+    },
+    {
+      "member": "fixed_source_cache.json",
+      "path": "results/runs/47457971285/extension-1-contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget/output/fixed_source_cache.json",
+      "sha256": "15924da298b39e486b33b897aae6e604444770c46cfee6f26bc69d934f30fd9f"
+    }
+  ]
+}
