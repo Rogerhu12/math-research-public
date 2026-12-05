@@ -33,12 +33,12 @@ $$
 
 ## 当前接续
 
-1. **原 entire 的实际整数矩阵。** [R1149](results/R1149-short-integral-moments-and-exact-toda-for-the-original-entire-theta.md) 完整证明：$L(X^j)=7h_{6j}$，在全部小普通 $q$ 上以 $X(X^{(q-1)/6}-a_q)$ 的 Newton 基作三角 CRT；$K_{ij}=L(P_iP_j)/(M_iM_j)\in\mathbf Z$，$\log M_i=3i\log i+O(i)$，每项 $\exp(O(i+j))$。主阶无界非零；前 $35m$ 行、$m$ 列满秩，正 Gram 整数 $\exp(O(m^2))$。根已全文核，并直接核 Ônishi 2018 已出版 Hurwitz 定理及 R307 原三多项式。公共 Actions 的精确 Toda/Abel jets 脚本已随本结论提交；运行回执待记录。
+1. **原 entire 的实际整数矩阵。** [R1149](results/R1149-short-integral-moments-and-exact-toda-for-the-original-entire-theta.md) 完整证明：$L(X^j)=7h_{6j}$，在全部小普通 $q$ 上以 $X(X^{(q-1)/6}-a_q)$ 的 Newton 基作三角 CRT；$K_{ij}=L(P_iP_j)/(M_iM_j)\in\mathbf Z$，$\log M_i=3i\log i+O(i)$，每项 $\exp(O(i+j))$。主阶无界非零；前 $35m$ 行、$m$ 列满秩，正 Gram 整数 $\exp(O(m^2))$。根已全文核，并直接核 Ônishi 2018 已出版 Hurwitz 定理及 R307 原三多项式。R1149 已推1eaa57dbb1a66923ddab0559002c8f2298782a1a。公开Actions run47553507568/job145778298957成功；三源N≤24整数Toda与独立Abel jets逐项匹配，参数 `--max-n 24 --prime-bound 97`，stdout SHA256 `2495bbbd973f2a65e9ca8871c3d1d52d81d222f15a25704e0ffb96e9d80d3883`。只保存脚本/参数/回执，不保存可重算输出。
 2. **精确 Toda。** 对 $W_N=\det(S^{(i+j)})$，$W_N=\sigma^{34N}F_N(x)$，$F_0=1,F_1=x^2P_4(x^3)$；$A_N=7^NF_N\in\mathbf Z[x]$。递推
 $$
 F_{N+1}F_{N-1}=4(x^3+17)(F_NF_N''-(F_N')^2)+6x^2F_NF_N'-34NxF_N^2.
 $$
-所有 $F_N$ 非零，$\deg F_N\le17N$；$W_N(0)$ 是 $x^{17N}$ 的系数，不等于整个 polynomial content。脚本将同算 $S,H_3,H_5$ 并用独立 Abel jets 的整数 determinant 核对。
+[R1150](results/R1150-exact-ordinary-content-of-every-complete-theta-toda-polynomial.md) 已对三源每个普通 $q>17$、每个 $N$ 证明精确 $v_q(\operatorname{cont}A_N)=2\sum_{i<N}v_q(i!)$：CM除子给全字符支撑，Lucas–Schur归纳付每个首方阵。所有 $F_N$ 非零，$\deg F_N\le17N$；$W_N(0)$ 是 $x^{17N}$ 的系数，不等于整个 polynomial content。脚本将同算 $S,H_3,H_5$ 并用独立 Abel jets 的整数 determinant 核对。
 3. **中央仍欠什么。** 短基可在 $3n<q<6n$ 全 prime 窗口保 $h_{q-1}\bmod q^2$，得到非零整数 $|I|\le32760T^2$，$T=\prod q$；真坏给 $T^2\mid I$，这个界容许非零倍数。须在同一实际矩阵找到额外 conditional rank defect 或更小高度。共同 $S/H_3$ 全 prefix 的第一模 $q$ 层约化为低于中央的 Padé 条件，不能冒充中央整除；继续模 $q^2$ / 保所有边界的穿孔 prefix。
 4. **完整 $C_q$。** arithmetic 继续实际 Manin 展开与尾项控制。新 faithful complex 值平均、真实固定 Manin sector 的非零供应稿待根全文核；分项非零不能代整个 $C_q\bmod n$。whole progression / 平均 $\log h_q$ 或分数矩无界仍是完成门。
 5. **其它原输入。** R1122–R1134 whole norm/cap 已构造但 base Div 仍兼容；R1135 原点深度不能给 usual corank 上界；原紧射线标量、Gaussian 原角和固定秩二曲线对继续保持开启。专职 global 守完整量词并查新输入。

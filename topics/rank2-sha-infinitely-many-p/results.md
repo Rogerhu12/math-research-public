@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1150（已证明）**：[每个原 Toda 多项式的 ordinary content 精确值](results/R1150-exact-ordinary-content-of-every-complete-theta-toda-polynomial.md)。对三条实际来源、每个普通 $q>17$ 及每个 $N$，全系数的公因子恰有 $v_q(\operatorname{cont}A_N)=2\sum_{i<N}v_q(i!)$。CM étale 拉回的原除子迫全部 $\mu_{q^a}$ 字符出现，Lucas–Schur 与任意特征 Wronskian 证明每个首方阵非零；不把一般位置替代原点标量。进一步收益须在 primitive 多项式或其指定原点评值上取得。
+
 - **R1149（已证明）**：[原整 theta 的短整数矩阵、逐阶正 Gram 与精确 Toda](results/R1149-short-integral-moments-and-exact-toda-for-the-original-entire-theta.md)。两侧同一三角 CRT 基给 $K_{ij}\in\mathbf Z$、$|K_{ij}|\le\exp(O(i+j))$；前 $35m$ 行、$m$ 列恒满秩，正 Gram 高度 $O(m^2)$。原全部 $q^2$ 中央测试可同时保在一个非零线性高度整数，但其界尚容许全坏。另证 $A_N=7^NF_N\in\mathbf Z[x]$ 的 exact Toda 与原点六块分解；原始常数、Hurwitz 与周期均保留。
 
 - **R1148（已证明）**：[两真实椭圆源的平均分母及分离整数清分母的最优主项](results/R1148-the-actual-average-denominators-and-optimal-separated-integer-clearings.md)。完整窗口中约分后分母之和恰为 $(B/2)(\sum n)\log s+o(s^2\log s)$；两原块任意正整数行列清分母也必须付这个主项。实际 tame 分支的非零常数、完整参数周期根数、nonunit 误差及所有匹配列已计。此结论不排 determinant 约分或 rational primitive 格。
