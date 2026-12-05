@@ -205,7 +205,7 @@ function checkFirst({L,R,P,Q,clock,N,M,t,h,c,fe1}){
  const nt=64,ct=rootTable(2*nt)[0],x=new Float64Array(6),dt=new Float64Array(4);
  for(let j=0;j<=nt;j++){
    const z=j===nt?1:(1-ct[j])/2,m=metric(t+h*z,c),iv=ivMetric(t+h*z,t+h*z,c);
-   m.forEach((v,k)=>{em[k]=max(em[k],abs(v-iv.coef[k][0]),abs(v-iv.coef[k][1]));});
+   for(let k=0;k<4;k++)em[k]=max(em[k],abs(m[k]-iv.coef[k][0]),abs(m[k]-iv.coef[k][1]));
    const [a,ak,b,bk]=m;
    for(let k=0;k<N;k++){
     for(let i=0;i<6;i++){const g=G[i],p1=g[1][k],p2=g[2][k],p3=g[3][k];x[i]=g[0][k]+z*(p1+z*(p2+z*p3));if(i<4)dt[i]=(p1+z*(2*p2+z*3*p3))/h;}
@@ -226,40 +226,47 @@ function checkFirst({L,R,P,Q,clock,N,M,t,h,c,fe1}){
  const geomfactor=outward(1/((1-.5*(Math.PI*M/N+1e-12)**2)*(1-.5*(3*Math.PI/(2*nt)+1e-12)**2)));
  const HH=H.map((x,i)=>outward(geomfactor*(x+zerr[i]))),f=.65,fm=f-clock.FErr;
  const ip0=outward(clock.FErr/(fm*fm)),ip1=outward(fe1/fm**2+2*(fc[1]+fe1)*clock.FErr/fm**3);
+ const zeroResidual=[];
  const residual=raw.map((s,k)=>{
    const bb=s.map((v,i)=>outward(factor*(v+val[k][i][1]+pol[k][i][1])+pol[k][i][1]));
-   const lu=val[k][2][0],lur=val[k][3][0];
+   const lu=val[k][2][0],lur=val[k][3][0];zeroResidual.push(outward(bb[0]/fm+lu*ip0));
    return outward((bb[1]/fm+bb[0]*fc[1]/fm**2+lur*ip0+lu*ip1)/f);
  });
  const H0=[HH[0],HH[2]/f,HH[4]/f**2+HH[2]*(fc[1]+fe1)/f**3].map(outward);
  const H1=[HH[1],HH[3]/f,HH[5]/f**2+HH[3]*(fc[1]+fe1)/f**3].map(outward);
- return {residual,H0,H1,maxima:raw.map(x=>x[1]),round:val.map(a=>a[1][1]),hh:HH};
+ return {zeroResidual,residual,H0,H1,maxima:raw.map(x=>x[1]),round:val.map(a=>a[1][1]),hh:HH};
 }
 function firstMain(){
  const M=Number(process.argv[2]??2048),J=Number(process.argv[3]??4096),c=c0,N=16*M;
- const bin=JSON.parse(readFileSync(process.env.GUARDED_ROWS??'guarded-rows.json','utf8'));
- if(bin.M!==M||bin.J!==J||bin.guardP!==guardP||bin.guardRadius!==guardRadius||bin.rows.length!==J)throw Error('inconsistent zeroth field');
+ const bin={M,J,guardP,guardRadius,rows:[]};
  const waist=calculate(17),run=beginRun(M,J,c,waist),{h,clock}=run,first=seedFirst(clock,waist,M);
  clock.firstGrid=toGrid(clock.F,false,1,N);const f=.65,fp=rowNorm(clock.F,1)+first.fe1,ts=J/2;
- let le=run.state,d0=null,e1=first.initial,peak=e1,rs=[0,0],rc=[0,0];
+ let le=run.state,d0=null,e1=first.initial,prev0=clock.rhoErr,peak=e1,rs=[0,0],rc=[0,0];
  for(let j=0;j<J;j++){
   if(j%4===0&&globalThis.gc)globalThis.gc();
   const t=j*h,r=ivMetric(t,t+h,c,wpBox),[nl,nu]=r.n,early=j<ts,A=r.coef[0][1],beta=r.coef[2][1],z=early?nu*nu:1;
-  if(j===ts)e1=outward(e1*ivMetric(t,t,c,wpBox).n[1]);
-  const zero=bin.rows[j],e0=zero[0];let uu=[0,0,0],vv=[],R1=0;
+  if(j===ts){const nsw=ivMetric(t,t,c,wpBox).n[1];e1=outward(e1*nsw);prev0=outward(prev0*nsw);}
+  const dr=radialDrift(t,t+h,c);let uu=[0,0,0],vv=[],R1=0,R0=0;
   if(j===0){const q=le[1],v=rowNorm(q,0),vr=rowNorm(q,1);vv=[v,vr/f,rowNorm(q,2)/f**2+vr*fp/f**3].map(outward);
-    R1=outward(A*nu*(vv[1]**2+v*vv[2])+beta*vv[1]*(1+3*nu*nu*v*v));
+    R1=outward(A*nu*(vv[1]**2+v*vv[2])+beta*vv[1]*(1+3*nu*nu*v*v));R0=outward(A*nu*v*vv[1]+beta*v*(1+nu*nu*v*v));
   }else{
    const pr=d0??slope(le,clock.grid,t,c),rr=rk(le,clock.grid,t,h,c),qr=slope(rr,clock.grid,t+h,c);
    const s=checkFirst({L:le,R:rr,P:pr,Q:qr,clock,N,M,t,h,c,fe1:first.fe1});uu=s.H0;vv=s.H1;
-   const [da,dk,db,dg]=radialDrift(t,t+h,c),[u,ux,uxx]=uu,[v,vx,vxx]=vv;
+   const [da,dk,db,dg]=dr,[u,ux,uxx]=uu,[v,vx,vxx]=vv;
+   const ru0=outward(s.zeroResidual[0]+da*u*ux+dk*v*vx+db*u*(1+u*u)+dg*u*v*v);
+   const rv0=outward(s.zeroResidual[1]+da*(u*vx+v*ux)+db*v*(1+u*u)+dg*v*v*v);
+   R0=outward(early?ru0/nl+rv0:ru0+nu*rv0);
    const ru=outward(s.residual[0]+da*(ux*ux+u*uxx)+dk*(vx*vx+v*vxx)+db*ux*(1+3*u*u)+dg*(ux*v*v+2*u*v*vx));
    const rv=outward(s.residual[1]+da*(v*uxx+u*vxx)+db*(vx*(1+u*u)+2*v*u*ux)+3*dg*v*v*vx);
    R1=outward(early?ru/nl+rv:ru+nu*rv);rs=[max(rs[0],ru),max(rs[1],rv)];rc=rc.map((v,i)=>max(v,s.round[i]));
    le=rr;d0=qr;
   }
   const H=uu.map((v,i)=>outward( early?(v?v/nl:0)+vv[i]:v+nu*vv[i]));
-  const w=A*(early?nu:1),bad=max(0,early?-r.q[0]:r.q[1]),T=H[0]+e0;
+  const w=A*(early?nu:1),bad=max(0,early?-r.q[0]:r.q[1]);
+  const rate0=outward(bad+beta*(1+3*z*(H[0]+.02)**2)+w*H[1]+1e-12),dt=outward(h);
+  if(dt*rate0>=.2)throw Error('zeroth step');const e0=outward((prev0+dt*R0)/(1-outward(dt*rate0)));if(e0>.02)throw Error('zero order tube');prev0=e0;
+  const vdiff=outward(w*e0+dr[0]*uu[0]+dr[4]*vv[0]);const zero=[e0,outward(w*H[1]),vdiff,nu,uu[1],vv[1],early?1:0,r.coef[2][0],r.coef[2][1],nl];bin.rows.push(zero);
+  const T=H[0]+e0;
   const rhs=x=>outward(bad*x+beta*(x+3*z*(x*T*T+2*e0*T*(H[1]+x)))+w*(x*(2*H[1]+x)+e0*H[2])+R1);
   let cost=outward(1.02*h*rhs(e1)),ok=false;
   for(let i=0;i<50;i++){let top=outward(e1+cost),needed=outward(h*rhs(top));
@@ -269,6 +276,6 @@ function firstMain(){
   if((j+1)%128===0)console.log(JSON.stringify({j:j+1,firstError:e1,peak,rs,rc}));
  }
  writeFileSync(process.env.FIRST_ROWS??'first-rows.json',JSON.stringify(bin));
- console.log(JSON.stringify({M,J,guardP,guardRadius,initial:first,final:e1,peak,rs,rc}));
+ console.log(JSON.stringify({M,J,guardP,guardRadius,initial:first,finalZero:prev0,final:e1,peak,rs,rc}));
 }
 if(process.argv[1]?.endsWith('guarded-physical-first-residual.mjs'))firstMain();
