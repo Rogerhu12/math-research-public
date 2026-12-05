@@ -1,0 +1,7 @@
+# Completed full-tangent worker preparation
+
+Restore `notes/2026-11-13-strong-full-tangent-source-prepare.json` at `60321451c058c6a51da58c37ae5ec6f2d1145f74`. Its 37748-byte blob `8d634b11fe449366758def6695768dadf5298190` has SHA256 `ff4462175ea01d91e24fb3dde7745e4e94a55ec6bf0c9ddd8c9dd312ded787c4`.
+
+The output contains absolute source URLs. In an isolated replay filesystem set `B=/workspace/scratch/d1aa462cfc02` and restore this topic under `$B/math-research/topics/visible-flex-larger-amplitude`. Restore the same commit's `topics/visible-flexible-closed-surface/scripts` under `$B/strong-work/pinned-source/topics/visible-flexible-closed-surface` as its `scripts` directory. Set this latter topic directory as `VISIBLE_FLEX_SOURCE_TOPIC`. Its `source-origin.json` must contain `{"source_revision":"869436630c99aa5a68afb55bd8877c826034d117"}`, as pinned by the original q096 worker adapter. Set `VISIBLE_FLEX_FULL_TANGENT_SOURCE_ONLY=$B/strong-work/full-tangent-prepared-worker-r2.mjs` to a fresh output path. Export both variables and run `node computations/strong_full_tangent_tail_worker.mjs` from this topic, saving stdout.
+
+Two Node 24.22.3 replays used these path identities and all original input bodies. Both returned 0. The generated worker was 115460 bytes, SHA256 `f068348d1753b0608c5ea207b124615a1aff0a44601cb7d322be58c81dfaf450`, and stdout reproduced the original report exactly. The retained preparation manifest records the success. Later numerical workers construct the source directly. All sources, plans and numerical results remain.
