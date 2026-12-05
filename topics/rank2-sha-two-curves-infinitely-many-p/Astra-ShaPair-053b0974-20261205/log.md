@@ -43,3 +43,14 @@ root/global全文核67cde9edb39b81641188a560da4c059bae6d355a：完整μ乘法pus
 ### 2026-12-05 14:17 UTC — exact arithmetic frame of the compact crossed source
 
 R65已native3轮推687338ab92fe5f82b4ef725c0db4a0d01a5a4bac，公读e44398658ca95e34ae773f983a593cfc4f408fd2；评论7439313968/7439314134/7439314332。root/global全文审ca07996e820b41b2206bb8722cad232205e8194a；root亲读Katz主定理3.7.1–2与4.3.1–2并看PDF28/37页原图。正反period投影与target principal dual均核；whole-germ KS=(β²/(2πi))(I−tM)dZ(I−tM)^t=Sdu，故精确u=Ω²log q12。section平方有限jet下降与签根保完整原H，不把共享Ω自动当别的chart，也未接Stark。R66全深BP稿已独审，随后另提交。
+
+### 2026-12-05 14:19 UTC — R66 one original canonical-lift function at every tame depth
+
+root/global全文审848d19ce7b69d5536638676dc713390979f0db0e；root亲读BP3.5、4.8及4.76–77，确认root为nonunit r_p而非ordinary unit root。核old signed sum非恒不能从单summand推出，实际用R57anchor+完整old torus eigenproperty；同一Fp函数由CL稠密/Frob等变下降。Kummer radicalβ=π/barπ在cyclotomic abelian扩张仍有全C_p translations，惯q的双反转让g²可加2c，故所有M深/旧AP供给已付。正规基I/I²与E(O_n)的全M整同构逐式审；补明partial域含旧composite的选定split完成，以及remote tensor须在实际有限residue域而非Fbar。仍缺真实partial trace逃离I²。
+
+14:21 UTC补记：R65实际Schwarz/Igusa篇已3轮native推c53b12b1ed622de6a2c92f5bb148b2802ed10851，公读bf6c97ec1fee9c271c4503ba522e81166c7a973f，双规则blob同。
+
+
+### R66 发布前补核与终端中断（2026-12-05 14:31 UTC）
+
+全局审查通过同一 Artin–Schreier–Witt 标签 $FB-B=1$；它在所有 $M=p^n$ 的真实原始部分迹上给 $\operatorname{Tr}(BZ)=a\Delta_S Z\bmod M$，保完整阶。此式没有给逃离 $I^2$ 的非零性。终端再次返回 exec-server HTTP 502，当前仅接口可用；用新 main 的树和规则检查后作非强制 CAS 提交，不把接口读数记作 git pull。恢复后继续真实 pull。

@@ -516,3 +516,7 @@ The product is on the two actual additive measures pushed by multiplication, hen
 ### R65 arithmetic frame paid
 
 The split ordinary marked compact curve now has the exact arithmetic chart u=Omega_p^2 log q12. The initial antiholomorphic space is defined factor by factor, the Igusa duals use the target principal polarizations, and the complete Kodaira–Spencer matrix gives one mixed entry du without doubling. The half-determinant section is Omega_p H in the actual Igusa frame. This is a comparison of the original whole measure, not an asserted descent of its integer-dilation primitives or a comparison with an adjoint Stark value.
+
+## R66 — the exact remaining first divided trace
+
+The common Buium–Poonen reciprocity function belongs to the original combined old morphism. The full p^n criterion is now the class of the actual cofactor partial trace Z_q in I/I^2 of one unramified Witt lattice. Its order is exactly the original local derivative's order, using the nonunit Frobenius root and the nonanomalous finite reduction. Chebotarev supplies every required exact depth and full local quotient; no primitive-root conjecture is being assumed. The missing statement is that some actual Z_q escapes I^2 for infinitely many study primes. Nonconstant pointwise values do not imply that their specified cofactor traces span I/I^2. Fixed remote reductions have a uniformly bounded detecting exponent even at split remote places and do not resolve this gap.

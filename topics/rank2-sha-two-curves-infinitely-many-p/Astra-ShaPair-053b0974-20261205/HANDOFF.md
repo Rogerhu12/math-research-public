@@ -32,8 +32,7 @@
 - R45全annuli/finite-depth原生整性和joint jets、R47–48同一正矩阵已付；全部非principal分母及高度成本保留，不给NV。
 - R49两原全P₄ᵢ及同权整数G非零，exact bad给全R线性赋值，成功只对数；跨p净height仍缺。
 - R50同一二维native/惰DP格支撑恰ordinary usual有限；净斜率2Σ_success logp/(p−1)，未独立求其无限，保惰成本。
-- R53惰p补篇已付full coefficient order、actual lattice唯一性及p处通常/q处横截条件，容许largefactor的惰子列；尚无几何factoring或首ϖ非零。
-- R53实际逐位比较：受控ordinary p全部order-p负Gaussian donor的Sel_λ∞=0，BT2026 Th3.1给真L(1)非零；正socle仍1+dim原Sha[p]。R54双标负侧Sel=F/O，BT2020 Th4.4普通GL2型rank1逆给混合L′非零；不自动扩至惰p或识别原κ。
+- R53–54全系数格、usual/q横截及负donor Selmer已付（含惰p）；正残socle=1+dim原Sha[p]，mixed rank1不代替原producer。
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
 - R57同p多标记补篇：原packet的研究p集合有正下对数密度，每个可配≥cp^δ个真q。独立ramification不等于原首λ独立；共享Γ仍未证非零。
 - R59直接A′桥已付：两period、Reg与双Tam_q=p全保，BSW CM rank1/BF rank0给length Sha(A′)[p∞]=2d<e，d=0⇔原usual Sha[p]=0。新旧向量conjugation给真real y′；两splitting型单local modp² S≠0⇒原Sha[p∞]=0，无Cartan整格前件。无限NV尚未证。
@@ -53,6 +52,8 @@
 
 - R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch平均/全位radius已付；实际KS/Igusa给u=Ω²log q12及原section的ΩH标架，ordinary整图同源。惰/非principal费用未消。
 
+- R66真old合并morphism的同一BP函数全q/n可用；选正密度q使Frob_p生成M=pⁿ商，原local首导阶=Tr V modM的阶。O_n=W(F_{p^M})中Z_q=(Fᵃ−1)V，bad迫Z_q∈(F−1)²O_n。真实Z逃离该子格仍未证。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -61,9 +62,9 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 ## 实际同步与规则
 
-13:01 UTC重建两库部分克隆。公库每推前pull --rebase并核双README；私库13:54首次pull signal9，确认无进程后清遗留锁、收根文件sparse-index重试，14:02已核真实pull成功，私根规则同。旧故障/重试见log；API CAS不记pull。
+13:01 UTC重建两库部分克隆。公库每推前pull --rebase并核双README；私库13:54首次pull signal9，确认无进程后清遗留锁、收根文件sparse-index重试，14:02已核真实pull成功，私根规则同。14:31终端再报HTTP502，改读新main并CAS；恢复即pull。API读取不记pull。
 
-- public_read_commit: bf6c97ec1fee9c271c4503ba522e81166c7a973f
+- public_read_commit: 0c9cb66854df11ee111d9d8265b88d07ddd54041
 - private_read_commit: e3dbe51453a977daa3d0a0894018a191cf6b630d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

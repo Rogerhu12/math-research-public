@@ -138,3 +138,7 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 ## R65：真实乘法测度上的紧曲与全位成本
 
 双bad使同一μ137⊠×μ219的principal Mellin阶≥4；H=ΣP137,nP219,n uⁿ/n!实际Mehler restriction到disc6紧曲，真同指标arch平均已付。现在需在同一个几何/整对象支付全p的非principal零分母与惰radius p^-1/(p+1)，或从该紧曲真实代数模型得别的非消失。整数b>1 primitive虽扩复radius，却不是真fix-CM Hecke分支；后者Schwarz multiplier复绝对值1，不能借用前者扩圈。R65补篇现已逐target主极化/CM horizontal frame/KS/Katz付实际Serre–Tate比较u=Ω²log q12，原section为ΩH。它不自动给整数b-difference primitive的代数下降、不消惰与非principal分母。
+
+## R66：同一BP partial trace跨出二次差分像
+
+在一固定旧field全split的足大study p，对每n选positive-density q，使M=pⁿ∥q+1且Gaussian π_p的projective residue生成M商。真正旧权先合并的同一Φ†给Z_q∈O_n=W(F_{p^M})，trace0；找某q/n使Z_q∉(F−1)²O_n即原usual primary有限。此与Tr V_q modM非零精确等价，保cofactor无权部分迹及原M层域。函数非恒、任意PSL换frame或所有CM点集合很大都未供这个实际partial trace的非零。对无穷p仍须证明跨越。
