@@ -117,3 +117,7 @@ R15自相关已由固定level32 Hamilton向量的真整数Gram支付：投到G�
 ## R18：原219的一阶definite读数
 
 固定Π的高斯整数向量H_Q及完整交叉平方已付，E3参考在所有p^a原regular商为单位。原index成功⇔m₁,p≠0；usual primary无限⇒所有辅助深度v(m₁,p^a)≥ceil(a/2)。这些均保留原raw coset及通常局部条件。缺口现在可以直接表述为实际一次moment的无穷研究p非零，尚无供给；不以full角能量或单个系数非零顶替。
+
+## R18四平方补篇的同位约束
+
+真实固定旧权V_Q现有log(V_Q modπ)=z m₁,p^a；全部乘子与旧Q分母保留。norm-one反对称字亦同位，不能以全球非幂或其他λ处的非幂代替π读数。完整原权的theta/Hecke比较仍在审查。

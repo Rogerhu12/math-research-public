@@ -51,14 +51,16 @@
 
 - [R18](results/R18-fixed-gaussian-definite-form-and-original-first-toric-residue.md) 已将原219与E3参考的完整cross resolvent写成固定高斯整数向量H_Q的平方乘单位与平移。固定level32·9·73，每全角系数八项；73局部原因子、同角相位、E3在所有p^a商的整单位已付。原成功⇔一次moment非零；usual坏主部迫v(m₁,p^a)≥ceil(a/2)。仍缺无穷研究p的一次非零。
 
+- R18[四平方补篇](results/R18-supplement-the-same-first-residue-as-a-four-square-product.md)已给固定旧模整数权V_Q，同一π|Q处log=z m₁（所有p^a精确），可取真norm-one反对称字；同位跨p非幂仍缺。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库01:26均已重新部分克隆并真实pull；公开6ed084aa，私库fe2f8f79。本会/tmp/sha-pair-053b0974-{public,private}-0126为当前干净克隆。此前502期间按规则8/17用API保存本会小文本，现已取回全部已推结果；旧未推R7 recovery保留，不重推。
+两库01:50再次恢复本会/tmp的depth1/tree:0/sparse克隆并真实pull；当前后缀-0150。此前同步197f9c41已在main；本次按实际pull核三规则blob均未变。旧未推R7 recovery保留，不重推。
 
-- public_read_commit: edab4cdb1c0c1abbed1a23752c25f3e637ae3578
-- private_read_commit: fe2f8f79ec823a2b65be1c127487e865fcf20edb
+- public_read_commit: 2832d8ed6e5fecfc73e2f7ab6101498de168e428
+- private_read_commit: d811ee215c00f7ad3628039eb12d4405b7a54374
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
