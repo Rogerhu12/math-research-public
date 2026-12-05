@@ -18,7 +18,8 @@ def graph(z,it,tab,src,cfg):
         if not np.array_equal(data['ids'],ids) or float(data['t'])!=float(z['times'][it]):
             raise ValueError('old coframe does not use these material points')
         A=data['final_position_form'];D=data['final_derivative']
-    f=dict(s=z['s'][ids],u=z['u'][ids],p=Y[1:3].transpose(1,0,2),
+    # The value-only edge integration reads the basis handle but uses no basis values.
+    f=dict(B=(),s=z['s'][ids],u=z['u'][ids],p=Y[1:3].transpose(1,0,2),
            h=Y[[3,4,4,5]].transpose(1,0,2).reshape(-1,2,2,3))
     hard=abs(f['s'])>=cfg['connection_hard']
     if np.max(abs((A-f['p'])[hard]))>2e-12:raise ArithmeticError('nonzero hard anchor form')
