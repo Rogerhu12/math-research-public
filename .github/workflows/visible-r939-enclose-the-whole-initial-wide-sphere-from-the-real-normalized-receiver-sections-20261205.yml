@@ -1,13 +1,9 @@
 name: Enclose every initial wide rolling section from its actual positive spatial weights
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/visible-r939-enclose-the-whole-initial-wide-sphere-from-the-real-normalized-receiver-sections-20261205.yml'
-      - 'topics/visible-flex-new-mechanism/computations/bound_the_complete_initial_enlarged_rolling_surface_by_its_real_section_weights_and_the_continuous_meridian_receiver_20261205.json'
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   directed-initial-support:
     runs-on: ubuntu-24.04-arm
@@ -33,6 +29,13 @@ jobs:
         run: >-
           python -m pip install --disable-pip-version-check --only-binary=:all:
           numpy==2.3.5 python-flint==0.8.0
+      - name: Restore the original spatial coefficients
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          gh api -H 'Accept: application/vnd.github+json'
+          /repos/${{ github.repository }}/actions/artifacts/15933831304/zip
+          > original-wide-rolling.zip
       - name: Check exact width coefficients and directed circular supports
         run: |
           python - <<'PY'
