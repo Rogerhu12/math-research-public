@@ -20,7 +20,10 @@ class Space:
             return sparse.csr_matrix((r[:,:,None]*b[:,None,:]).reshape(len(a),self.size))
         return [product(r,b) for r,b in ((R[0],c),(R[1],c),(R[2],c),(R[0],s),(R[1],s),(R[0],c*(1-self.m*self.m)))]
     def evaluate(self,z,a,coef):
-        return np.stack([d@coef for d in self.rows(z,a)])
+        s=(z-self.lo)/self.span;inside=(s>0)&(s<1);s=np.clip(s,0.,1.)
+        R=[(self.B(s,nu=j)[:,3:-3]@coef.reshape(-1,len(self.m)))*(inside[:,None]/self.span**j) for j in range(3)]
+        c=np.cos(a[:,None]*self.m);s=-self.m*np.sin(a[:,None]*self.m)
+        return np.stack([np.sum(r*f,axis=1) for r,f in ((R[0],c),(R[1],c),(R[2],c),(R[0],s),(R[1],s),(R[0],c*(1-self.m*self.m)))])
 
 def select(z,a,v,n=64):
     """Keep independent witnesses of every radial/angular region as well as the global maxima."""
