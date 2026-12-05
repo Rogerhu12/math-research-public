@@ -20,16 +20,11 @@
 
 ## 接续资料与分工
 
-旧六份 HANDOFF 已全文读；用户指定的后三会话 open/log 已读。旧 #14/#16/#17/#52/#53/#55 共462条评论按线程逐条接读：global 负责 #14/#16/#52，原式分支负责 #17 并核 #52，主代理负责 #53/#55。新会 93e06dda 的 HANDOFF 和 #84 正文、当前评论已读。
-
-旧交接及母题 HANDOFF/open、私库19份 BSD HANDOFF、路线审计 REPORT（blob 57da5ce4）已核读；版本见日志和文献记录。R1122–R1131 仍保留基域未知维数，未给原两行上界。
-
-专职 global 持续维护 [GAPS](GAPS.md)，不分配局部推导；另两分支负责原模符号/群环公式及原文核查。三代理均显式 gpt-6.2-astra / ultra。
+旧六份 HANDOFF、用户指定后三会话 open/log、旧 #14/#16/#17/#52/#53/#55 共462条评论及新#84/#86已接读。母题 HANDOFF/open、私库19份 BSD HANDOFF、路线审计 REPORT（blob57da5ce4）已核，版本见日志与文献记录；R1122–R1131仍保留原未知维数。专职global维护[GAPS](GAPS.md)并跟进同行，另两代理做原式和文献分支，模型均为指定 Astra/ultra。
 
 ## 本会当前工作与结果
 
 - [R1](results/R1-all-study-prime-support-of-original-radical-cycle.md) 已证明：在所有良惰辅助 $q$ 上，将同一个 $C_q$ 约化到去固定例外后的 $\operatorname{rad}((q-1)/2)$，每条符号线的阶素支撑**恰等于**原曲线零主部研究素数集，研究 $p$ 不限普通。其阶无界等价于固定 $J_0(32)$ 上一组明确挠点无限；此无界性未证，比题面有限性更强。
-- #86 R1（e1b840d4）及所用私 MT R88 已全文核读：全 $p^j$ 非零→原主部有限现在覆盖所有奇 $p$，有限集外辅助可用完整算术级数。停止重复更薄的筛族供应；普通分支原大小界继续保留。
 - [R2](results/R2-original-squarefree-fitting.md) 已登记 ordinary 多辅助原整 Fitting 及 mixed 二次类。其新增是保留有限初等因子和阶界，不是首次给复合模弱消失。[R3](results/R3-supersingular-ground-fitting.md) 已证 supersingular 有限端保留完整 base usual 商，故原二次分量的 j−e 大小界覆盖两种研究素数。
 - [R4](results/R4-real-simultaneous-tame-regulators.md) 已证每个固定p的两原MW tame矩阵同q非退化，完整进程内相对密度(1−1/p)^2；真实1-motive交换子及Tan分裂给算术非零，并可同旧R36/#84R2原扭值最小族实现。
 - [R5](results/R5-original-high-order-spectrum-and-dyadic-newvector.md) 已证：Dasgupta–Khan 已刊定理给每个大惰辅助两原行的高阶实际非零；整投影精确限制其可确定的二次数字。真实旧形式可保留上述数据却杀掉二次类，其 $U_2$ 与原新向量不同，未给原行的无限非零。
@@ -49,18 +44,20 @@
 
 - [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md) 已将原两数字化为中心高斯区的完整调和和：恰(p−1)/4行，每行真CM除法核极阶<p/2；总核共极数为Θ(p²)，不能合并按p/2收费。原零矩消去共同Fermat商，首位只需特殊纤维；第二位仍用实际étale点modπ²。保留旧标记加权修正与原dyadic f_d，尚无跨p完整迹非零。
 
+- [R13](results/R13-full-generic-ray-dyadic-periods.md) 已去掉 #86 R20/R23 的额外 ν(2)=1：原Hilbert两dyadic角色导子均为4，实际Whittaker归一 D_X=X⁻⁶D₁；原开轨因子为固定Laurent多项式且在1非零，所有p阶X处为单位。完整generic(219,3)射线仍有 vϖ(C)=vϖ(Pν)、原index非零⇔vϖ(L比)=2；未付无穷p最小估值。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库均已部分克隆和真实 pull。本会 symlink 位于 /workspace/scratch/1353d4881126/sha-pair-053b0974-repos/{public,private}，当前指向 /tmp/sha-pair-053b0974-public-0000、private-0000。旧未推 R7 的 recovery/053b0974-native-r7-87cd4c48b 保留，不重复推送。
+两库均已部分克隆和真实pull。公开当前在 /workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public-live-0010，public symlink已更新；私库00:01 pull后/tmp随重置丢失，实际提交记录保留。旧未推R7 recovery分支仍保留，不重推。
 
-- public_read_commit: b105d02fbdf7edb0530c5f29ebb618e0f8531755
+- public_read_commit: d70be0b84c5e1eb847125d5ef53810701ff37182
 - private_read_commit: cea3edcc26d50535507e6679cd10cd3b4800d004
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-2026-12-05 00:00–00:01 UTC 两库重新部分克隆并真实pull成功，三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。R12原生bb311cff提交后，pull/rebase期间终端再次离线（transport recovery timeout），main路径查询仍空，按规则8/17续用小文本API；不将未完成的pull计成功。非快进在终端可用时pull --rebase，API按新head顺推，绝不force。
+2026-12-05 00:00–00:01 UTC 两库实际pull成功，00:09公开在workspace再次部分克隆/pull成功，三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。R12原生bb311cff在rebase时断线，main路径空后按规则8/17经API完成。现恢复原生，先在干净工作树pull再写本会小文本，非快进立即pull --rebase，绝不force。
 
-正式main：R6 1c4c43ef；R7 f899f517；R8 ca652c05；R9 f32be9adac2c0302838d33467b4ee0cd0f69bde7；R10 28ff9394c725ea8ea5e9445356de9f219f3faaef。R11正式main 9e3424b83bdb55919b3f37557defa43dba629469；其#85评论遭secondary403，退避待补。R3–R10协调评论已成功，见log；旧孤立/未推提交不引用。令牌仅临时命令环境；HANDOFF<10KB、单MD<100KB，不提交可重算大数据。
+正式main：R9 f32be9ad；R10 28ff9394；R11 9e3424b83bdb55919b3f37557defa43dba629469；R12 e245b4dd4dc690c83809e0ca0075cf8d383148b3；更早结果见results.md。#85评论7427870524已补齐R11/R12，#86评论7427905358认领dyadic比较；旧403无未交结果。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。

@@ -50,3 +50,7 @@ R10正式main 28ff9394c725ea8ea5e9445356de9f219f3faaef、#85评论7427242482。R
 本会完成R12：原最小CM导子、固定四核微分传递和dyadic f_d等式，整体消共同Fermat商，兼容tame投影保留模π⁴，中心(p−1)/4行与真实Θ(p²)共极数均已证明；未得无穷p非零。00:00–00:01两库重建部分克隆并真实pull成功，公b105d02f、私cea3edcc，三规则blob未变。原生bb311cff提交后，pull/rebase运行中终端失联，报告network approval cancelled及transport recovery timeout，并无可执行的审批提示；00:04 main路径查询为空，按规则8/17续用小文本API。R11 main 9e3424b8已验证，#85评论23:50/23:55均secondary403，退避补交；继续同一完整迹的rank/高度。
 
 R12 API发布基准 0b40410275c8c36ba1f73769f8138dfd68776248，根/题面blob与已读一致；实际pull提交另列。
+
+## 2026-12-05 00:13 UTC：R13完整generic射线的原周期比较
+
+R12正式main e245b4dd，#85评论7427870524已补R11/R12；#86评论7427905358认领dyadic补篇。R13独立核Schmidt已刊原文(20)(21)(28)(33)、两角色conductor4与D_X=X⁻⁶D₁，固定紧支给Laurent开轨比并保留两p位归一，取消ν(2)=1但未声称原最小估值无限非零。00:09公开库在workspace部分克隆并实际pull至495e2b14，根/题blob未变；私库实际pull仍为00:01 cea3edcc。采用干净工作树先pull再写本会文本，非快进仍立即rebase；继续原整体非消失及共同dyadic坐标。

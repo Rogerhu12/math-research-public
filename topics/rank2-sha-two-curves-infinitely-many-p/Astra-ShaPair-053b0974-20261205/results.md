@@ -23,3 +23,5 @@
 - [R11](results/R11-period-free-etale-formula-for-original-cls-digits.md)（已证明，中间结果）：两原 CLS c_p 的模π⁴数字由相反 étale 一级除法代数上的四个固定有理核、除法多项式与有限二项式校正的迹给出。两个 Mellin 零点允许整体换周期；最终式(9)在原代数中且无周期/框架选择。未证明完整迹对无穷研究p非零。
 
 - [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md)（已证明，中间结果）：原CLS两数字的完整中心高斯调和式保留全部原标记与dyadic核。首位仅特殊纤维；第二位只需实际étale点modπ²，无点式Witt商除法损失。恰(p−1)/4行各极阶<p/2，但共极Θ(p²)；跨研究p的完整迹非零未证。
+
+- [R13](results/R13-full-generic-ray-dyadic-periods.md)（已证明，中间结果）：以固定紧模型和精确Jacquet单壳积分得原dyadic归一D_X=X⁻⁶D₁、开轨比为固定Laurent多项式且在1非零，故取消#86 R20/R23的ν(2)=1仍保留完整generic射线上的原估值等式与index⇔vϖ=2判据。无穷研究p的最小估值未证。
