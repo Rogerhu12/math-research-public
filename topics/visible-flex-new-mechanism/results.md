@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Eight new times of the genuinely moving wide-spindle family](notes/R939-eight-intermediate-wide-spindle-worlds-expose-signed-focal-and-rolling-ball-failures-between-the-positive-center-controls.md) Four returned true focal witnesses below .298 and positive normal-ball penetration on the actual world.
+
 - [Four positive-density corrections reduce late ball penetrations and uncover a hidden radial curvature peak](notes/R939-positive-angular-center-densities-and-a-moving-cap-reduce-the-late-signed-ball-penetration-while-additional-radial-knots-reveal-a-missed-focal-peak.md) The additional knots locate −1.81921 on the preceding five-eighths body and −1.68014 after its physical update.
 
 - [A physically translated wide receiver closes the area and clears both sampled ball signs through five eighths](notes/R939-the-wide-rotated-cap-physically-translates-to-close-its-outer-area-and-clear-both-sampled-balls-through-five-eighths.md) Eight area roots and seventeen signed-curvature updates give a maximum independent half-area discrepancy of 0.00004013. Three late frames still penetrate the positive-side ball.
