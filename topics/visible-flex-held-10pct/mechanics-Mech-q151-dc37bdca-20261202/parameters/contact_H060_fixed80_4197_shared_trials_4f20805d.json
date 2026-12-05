@@ -1,0 +1,56 @@
+{
+  "run": "47458606490",
+  "case": "contact-H060-fixed80-dual-pressure-4197-current512-search-real4096",
+  "source_sha": "1b83c35657056d9387dded44cc92ed5285a83e69",
+  "job_id": 145478291940,
+  "receipt_path": "results/runs/47458606490/extension-1-contact-H060-fixed80-dual-pressure-4197-current512-search-real4096/run.json",
+  "receipt_sha256": "71fd8c70c79193ccade35a68379be0a37060d1f6df6c42e4d3423bf016c5fa0c",
+  "artifact_id": 15917856335,
+  "zip_bytes": 4511665,
+  "zip_sha256": "f42bbc0db864bcbf49f4307d54c78df5310288a5db349990c79302e697670308",
+  "producer_solver_step": "failure",
+  "producer_sha256": "e8dea5cb21e41986d506ef458dd86aab7d99592ded44d9ec17948f55987d50a8",
+  "original_plan_sha256": "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+  "members": {
+    "field/progress.json": "8a151744a648eeb3ccd290445899e0b70f0280a329284f2d5b52698134a39679",
+    "field/saved_g5_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e.npz": "004c5e4f83cdde6789660ff7f2ba5e647815646d5af438f89c3ef6f1438c4d57",
+    "field/states/269724711670f8f5ff7dcf237b004e69321a5085a4cd9807b70b640f004bb48d.npz": "269724711670f8f5ff7dcf237b004e69321a5085a4cd9807b70b640f004bb48d",
+    "initial.json": "278b8d173fcf53fba71634032c3f21ae5d5a4760fbcf6be9e0f20a68b0199827",
+    "phase_comparison.json": "e090bb125149e93ee1f10dc74d6e3cc49b742c04d7169fa924d7d226c3ec9302",
+    "reference/frame.json": "2aa7299acd4fb2dfdfe5f6ca5a7c44f991f77da4270c867f56c982a64da14b37",
+    "reference/reference_arrays/cross.npz": "5e8e9b7070ef54d46ef8dbfa91e5e22417072032c18e2c49d546a834dec2e6d7",
+    "reference/reference_arrays/local_self.npz": "c3cc49c4274134118db7d28a10d16a6ff6b4f9f4586bbb05a2be218317a88b77",
+    "reference/reference_arrays/materialized_pressure_cross.npz": "2cc6bf3e268e81b4c2cb6960b7505ee6f117babdc44020c8fae2ab6903a57e5f",
+    "reference/reference_arrays/phase_modes.npz": "9d7a9a303e507a808cd908b6d015bb10a45441faec9d35675574f2f8f54c3b13",
+    "reference/retained_pressure.json": "1575c5c22af97cf25516a025188cd97095b1abb130d53886fc0afd78481ff3f0",
+    "screen/g5t4096.npz": "29604bf6b911500753524a5bb56795bc0cb10244581ca32e01c3ad9325cbcd3e"
+  },
+  "endpoint_sha256": "269724711670f8f5ff7dcf237b004e69321a5085a4cd9807b70b640f004bb48d",
+  "x_sha256": "bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+  "raw_material_gradient": "0918b085b128127cfc139e92576ab601558282e159a62de1a4da5bf1482e6a59",
+  "implementations": {
+    "contact_H060_dual_pressure_material_phase_4f20805d.py": "7e646467ba93837f490e1612e0117276d625d75f9aa4cde916720d7fbe34c35e",
+    "contact_H060_double_pressure512_search_4096_state_4f20805d.py": "76c11390b713b12a9b48c9ec83dee9d00dbc8531248f48aee368f97c666d7893",
+    "contact_held_timed_four_array_cache_4f20805d.py": "38c060fe29e8baf8da8c9b122458c0a50f8aed6e1039b8eeedfd7dbc821371f9",
+    "contact_pressure_phase_stationary_4f20805d.py": "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69",
+    "contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.py": "e8dea5cb21e41986d506ef458dd86aab7d99592ded44d9ec17948f55987d50a8",
+    "contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py": "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e",
+    "contact_H060_4197_true_trials_on_shared_material_tiles_4f20805d.py": "b8f712991e2362b73173834342b94dd03d0771d87a40242e88bd75c6b2e35e76",
+    "contact_H060_fixed80_4197_shared_trials_4f20805d.py": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344"
+  },
+  "source_scope": {
+    "old_allowed": 4185,
+    "new_allowed": 4197,
+    "source": "g5t4096",
+    "old_orthogonal_residual": 0.000011511315148326098,
+    "new_twelve_direction_residual_Nmm": 0.18636882654448447,
+    "newton_predictor_only": "g5t512",
+    "terminal_independent": [
+      "g3t4096",
+      "g5t8192"
+    ],
+    "previous_lower_independent": "g5t2048"
+  }
+}
