@@ -38,7 +38,9 @@ def hard_audit(model,theta,h):
 class WithCartesian:
     def __init__(self,model,angle,space,coeff):
         self.tilt=model;self.angle=angle;self.space=space;self.c=coeff
-        self.h0=1.
+        # Every tested field composes a new tilt or a new cutoff with the post-cap Cartesian map.
+        # No nonzero-time finite-element system in the old archive belongs to this callable world.
+        self.h0=None
         self.low,self.high=model.model.low,model.model.high
 
     def bind(self,F):
