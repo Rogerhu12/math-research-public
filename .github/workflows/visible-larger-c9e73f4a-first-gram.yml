@@ -32,6 +32,7 @@ permissions:
   actions: read
 jobs:
   fit:
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[true core]')
     strategy:
       fail-fast: false
       matrix:

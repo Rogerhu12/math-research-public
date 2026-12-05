@@ -183,7 +183,7 @@ class Bank:
             phit=((S0[2]-1j*S0[1])/W).imag
             phiu=((V0[2]-1j*V0[1])/W).imag
         else:phi=U;phit=np.zeros(N);phiu=np.ones(N)
-        rw,dr,phase,rate,ids,disc=arc_data(g,phi,jac)
+        rw,dr,phase,rate,ids,disc=getattr(chart,'arc_data',arc_data)(g,phi,jac)
         self.rW,self.drW,self.arc_discrepancy=rw,dr,disc
         base.extend([U+c*(phase[:,0]-U),ct*(phase[:,0]-U)+c*rate[:,0]*phit,
                      1+c*(rate[:,0]*phiu-1)])
