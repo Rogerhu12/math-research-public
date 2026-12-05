@@ -20,7 +20,7 @@ def split_half(a, axis):
     z = np.moveaxis(np.asarray(a, dtype=object), axis, 0)
     left, right = [z[0].copy()], [z[-1].copy()]
     for _ in range(len(z)-1):
-        z = (z[:-1]+z[1:])/2
+        z = (z[:-1]+z[1:])*F(1,2)
         left.append(z[0].copy())
         right.append(z[-1].copy())
     return (np.moveaxis(np.stack(left), 0, axis),
