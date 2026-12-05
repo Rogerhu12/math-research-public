@@ -2,6 +2,7 @@
 
 ## 新增结论
 
+- [真实双变帽球的两次曲率修复与正材料重标](notes/2026-12-05-47495688726-two-local-changes-reduce-the-physical-bending-of-the-complete-spindle-movie-and-a-positive-material-fit-leaves-a-fourteen-percent-metric-gap.md)。四网物理峰最高1.29228，选定真中帧后两张持出网共同度量误差约0.1426。
 - [Five widening disks joined through two regular horizontal hard sections](results/R939-five-positive-horizontal-bridges-between-a-wide-shoulder-and-widening-spindles-keep-the-initial-diameter-but-fail-their-physical-curvature-tests.md) All five surfaces have positive measured charts and compact initial diameter 2.910. The independent metric spectrum spans .22677 to 2.85673 and principal curvature reaches 195.13.
 
 - [Horizontal cuts for the whole continuous widening-disk family](results/R939-a-whole-family-of-widening-spherical-disks-reaches-horizontal-joining-circles-before-the-spindle-tips-and-keeps-its-hard-tube.md) A wider initial spindle includes its true cap in an explicit horizontal open collar. Its cap, rolling balls and terminal circles leave a registration-independent displacement above .0716 for a closure in the stated .74 slab.
