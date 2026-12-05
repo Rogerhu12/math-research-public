@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [A finite same-metric conical bend with uniform bilateral normal balls](results/R939-one-exact-flat-metric-carries-a-finite-conical-bend-with-uniform-two-sided-balls-and-a-registered-quarter-circle-displacement.md) An exact one-parameter flat annulus keeps radius .4170 and changes four registered outer marks by at least .29204 after every rigid alignment.
+
 - [Two height-ordered curved joins around the retained nonround cylinder](results/R939-two-height-ordered-curved-joins-recover-the-wide-hard-collars-around-a-nonround-cylinder-but-exceed-the-tube-curvature-budget.md) Run 47479056911 recovers both hard collars and the exact middle reference. Two complete layouts exceed the tube curvature budget.
 
 - [Unequal nonround cone latitudes with a certified full normal tube](results/R939-a-free-nonround-spherical-cone-supplies-unequal-material-latitudes-an-entire-two-point-tube-and-exact-obstacle-geodesics.md) A free spherical Fourier section gives an analytic rotational annulus, a two-point radius bound, and an exact tangent-or-chord crossing cost between its outer and inner circles.
