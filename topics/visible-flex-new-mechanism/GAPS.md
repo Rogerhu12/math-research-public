@@ -2,7 +2,7 @@
 
 ## 紧凑起时的变圆截面全族，2026-12-05
 
-[圆截面与轴长都真实改变的新整球](./results/R938-a-compact-initial-elbow-sphere-with-time-varying-radius-and-arclength-keeps-its-entire-two-sided-tube-and-both-end-displacements.md)给全连续时相 $D_0<7.311404$、reach $\ge .7315>.1D_0$，同末全刚体扣后的材料幅 $>3.0105$、无标 Hausdorff 像距 $>.831$。精确保整面积，两个独立路径族长接近；共同物料度量仍欠。[三种真正闭球的27帧及两种登记](./notes/2026-12-05-47462784473-three-compact-initial-elbow-spheres-keep-the-sampled-normal-balls-and-expose-the-full-metric-error.md)的完整相对谱峰为 $.84575$ 至 $.92274$。全域管证明对应表中第一组和所列连续时钟，另外两组只有有限法球实读。
+[圆截面与轴长都真实改变的新整球](./results/R938-a-compact-initial-elbow-sphere-with-time-varying-radius-and-arclength-keeps-its-entire-two-sided-tube-and-both-end-displacements.md)给全连续时相 $D_0<7.052653$、reach $\ge .7315>.1D_0$，同末全刚体扣后的材料幅 $>3.011674$、无标 Hausdorff 像距 $>.960673$。精确保整面积，两个独立路径族长接近；共同物料度量仍欠。[三种真正闭球的27帧及两种登记](./notes/2026-12-05-47462784473-three-compact-initial-elbow-spheres-keep-the-sampled-normal-balls-and-expose-the-full-metric-error.md)的完整相对谱峰为 $.84575$ 至 $.92274$。全域管证明对应表中第一组和所列连续时钟，另外两组只有有限法球实读。
 
 ## 连续真双肘球与全球物料，2026-12-05 00:47 UTC
 
