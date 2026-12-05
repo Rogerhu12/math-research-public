@@ -1,0 +1,138 @@
+{
+  "control_row_singular_values": [
+    1.0037880954962373,
+    1.0000000000000004,
+    1.0000000000000002,
+    0.9999999999999998,
+    0.9999999999999998,
+    0.9999999999999998,
+    0.9999867405659727,
+    0.9962108100358473
+  ],
+  "affine_fixed_section_dimension": 3736,
+  "chord_released_fixed_CS_dimension": 3737,
+  "scaled_saddle_system_reciprocal_condition": 5.137861864878918e-09,
+  "old_coordinate_balance_inf": [
+    2.2757240069993605e-16,
+    6.926696629466768e-17
+  ],
+  "eight_control_balance_inf": [
+    2.858129530887341e-16,
+    1.6771354227263744e-16
+  ],
+  "coordinate_response_l2": [
+    4.531091046605967,
+    3.0428402282447027
+  ],
+  "raw_last_coordinate_work": 2.199762894334944e-08,
+  "raw_last_coordinate_curvature": 0.07874661496706618,
+  "relaxed_force_C_and_chord": [
+    -1.1344217440486068e-07,
+    -6.448651646010524e-18
+  ],
+  "relaxed_H_C_and_chord": [
+    [
+      6.449950430433714e-07,
+      2.8993481696440455e-16
+    ],
+    [
+      2.898067392142043e-16,
+      4.662812501439243e-16
+    ]
+  ],
+  "relaxed_H_from_constraint_multipliers": [
+    [
+      6.449950430436832e-07,
+      2.8986382891862774e-16
+    ],
+    [
+      2.990944793269138e-16,
+      4.611157110342624e-16
+    ]
+  ],
+  "absolute_work_summands": [
+    3.892902829083944e-07,
+    2.120685081060539e-07
+  ],
+  "absolute_H_summands": [
+    [
+      18.956537922885392,
+      7.566247208640072
+    ],
+    [
+      7.566247208640072,
+      4.326897372341608
+    ]
+  ],
+  "work_numerical_scales": [
+    3.2374066074650393e-19,
+    1.7635055009047187e-19
+  ],
+  "stiffness_numerical_scales": [
+    [
+      3.152688564590385e-11,
+      1.258353254692039e-11
+    ],
+    [
+      1.2583541763672456e-11,
+      7.19612915531478e-12
+    ]
+  ],
+  "long_double_epsilon": 1.0842021724855044e-19,
+  "chord_stiffness_above_dense_roundoff": false,
+  "chord_work_above_dense_roundoff": true,
+  "chord_with_amplitude_relaxed": {
+    "reduced_force": 4.4545284550652086e-17,
+    "reduced_curvature": 4.662812500135944e-16
+  },
+  "status": "Measured numerical response in the saved Cartesian arrays",
+  "null_row_audit": {
+    "zero_entries_in_retained_H_rows": 3,
+    "zero_row_indices_sha256": "ab25350e3e65efebe24584461683ecda68725576e825e550038b90e7b1479946",
+    "zero_row_indices": [
+      0,
+      1,
+      2
+    ],
+    "all_zero_indices_listed": true,
+    "zero_column_eight_row_rank": 3,
+    "eight_row_scaled_singular_values": [
+      0.991046106593372,
+      0.9910461065933719,
+      0.9910461065933719
+    ],
+    "numerical_rank_tolerance": 1.760451529608126e-15,
+    "unresolved_zero_column_combinations": 0,
+    "residual_force_on_zero_unconstrained_combinations": 0.0,
+    "residual_chord_coupling_on_zero_unconstrained_combinations": 0.0,
+    "coordinate_scale_on_zero_H_row": 1.0
+  },
+  "role": "middle",
+  "rule": "G5",
+  "physical_coordinates": 3745,
+  "state_sha256": "4e5d73abde947c4611002ded10720cbae6d1d42be70b6345a9f0096bf7d004bb",
+  "x": "f9f16d356c2e6ae583c38cbcb9b84d5c40a505ff4f9a5aebdf256e8de99a0929",
+  "h_mm": 0.0019089911941051888,
+  "C_mm": 8.444160952020571,
+  "parent": {
+    "C_mm": 8.444160952020571,
+    "incoming_h_mm": 0.0019089911941051888,
+    "predicted_C_mm": 8.444160952020571,
+    "state": "points/same_amplitude/G3/states/35d440addd6f285b17739b2cd55de922f65dd3afc412fd152328a513ffd1418e.npz",
+    "state_sha256": "35d440addd6f285b17739b2cd55de922f65dd3afc412fd152328a513ffd1418e",
+    "x_sha256": "f9f16d356c2e6ae583c38cbcb9b84d5c40a505ff4f9a5aebdf256e8de99a0929"
+  },
+  "original_fixed_D_sha256": "b2ba6e6eab760c7dee4b2dbe083c6c2f77ce74d2ab84f5f118563b3b7d4b067c",
+  "original_lift_sha256": "ad2e10b6a4d354d00cdef7411eddf7383fee132f13b5f3f2954a45c7e3a3f375",
+  "source_blocks": 556,
+  "source_index_sha256": "a104e1a19f59826c3ab522b10b8cb108541ef1fde7bd4de6847d6d384e517fbe",
+  "source_contract": "6c2cb27fbc882d5e2aabe29e815196ad5b404d95e43ac212d727558162e69d36",
+  "force_sha256": "90bb410fc68d1b6a0b22964219fdf3054339dc095ac19c8df5adc7110571feef",
+  "H_sha256": "deaabe9c6ff12f699961d728246fd6816657a73dfee9e0d01ad27703109b3c9f",
+  "raw_H_sha256": "08d17e7a3bafa7add490e833f15431c9ad7a921ee75ab5da8e8fec3924867723",
+  "measured_affine_radial_force": -1.1344217440486024e-07,
+  "measured_affine_radial_stiffness": 6.449950430081895e-07,
+  "radial_force_replay_difference": -4.367513634279986e-22,
+  "radial_stiffness_replay_difference": 3.5181831101562585e-17,
+  "original_radial_replay_at_source_precision": true
+}
