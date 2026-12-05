@@ -1,0 +1,42 @@
+{
+  "attempts": {
+    "from_loaded": {
+      "extra_sha256": "c47d508cbdceef29e3e0c846204564f1216fdfe896ad4c4382dd8963adaa788f",
+      "projected_inf": 0.0289362373087803,
+      "rule": "g3t256",
+      "state": "7248aae8d7f836c661391773058a8b11a524abc2c0e5161c3a7d64c40be7ce47.npz",
+      "x_sha256": "804242b2133fcc8a3fd7f2f9fd3f4e12ce83775461981f1d1d9f75bb7f0c3d3c"
+    }
+  },
+  "origin": {
+    "loaded_fingers": "e912b8d8eba738b5d0774a532fa033e3cc917307901c4ee9c46e93647aa41cfe",
+    "loaded_x": "806b370282900ca61cd4d617749e26d65bbdd95bdd45a6eeac4bb5cc98cdbcfa",
+    "operator": "b3cbf274a44657dffc7379585ea8af8add64e31ec953f5bb13c2e9f42963fca7",
+    "parent_endpoint": "d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639",
+    "parent_index": 9,
+    "physical": {
+      "frame": "a36223dbcb52b0cf69840bd4696c4218ad2a084ddd59f7b1c687c2c731bcdc3f",
+      "geometry": {
+        "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "held_operator": "cf21c5ebb8a3b3fba1e3fbf0396867bda3af83553661a6508fe095c66190136c",
+      "model": {
+        "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+        "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+        "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+        "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+        "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+      },
+      "parent": "d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639",
+      "rule": "g5t512"
+    },
+    "release": "polar",
+    "theta_deg": 45.0
+  },
+  "schema": "q151-true-held-source-release-v1",
+  "stage": "received loaded parent"
+}
