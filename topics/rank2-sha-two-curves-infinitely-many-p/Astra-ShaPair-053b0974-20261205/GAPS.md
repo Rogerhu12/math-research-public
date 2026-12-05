@@ -664,3 +664,8 @@ $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效
 ### R85 signed 全层信息不是新的平方norm
 
 四Gaussian指数Bézout固定相位和field；bad finite places用U零divisor闭包及O-section算vertical常数，不假定old碰撞消失。对原Amice值只用smooth torsion求值，不把torsion的零log代入additive Taylor。π方向整性经真实Galois置换传全部π位，反轴惯性给全部unit cell单轨。固定高度与逐cell非零已经证明，未把log加总的消去排除。
+
+
+### R86 关闭R83的固定素数反向缺口
+
+AH的ordinary控制仅推两块数目，不偷设指数1；负同一rank1实际点的Bertrand高度足付增广unit，未假设正rank2非退化。未除test的实际GZ与原整Hom点族给真指数和；p稳定Euler因子在原q群环中先作用，不能先取augmentation。单q变形类除p^t后的局部饱和用残余无invariants，finite–singular保完整cofactor且不除非单位。所有原类零与有限Sha遂矛盾。已证等价仍完全是固定p陈述，跨p非消失是独立义务。

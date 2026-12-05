@@ -214,3 +214,8 @@ original dfbf21cd80022a30fc075a63b560c070c589a981经根/global分别全文审核
 ### 2026-12-05 18:03:34 UTC — R85 定向Fourier全文通过
 
 original e01cc35c843a6c54bf45ff5fc21315a007616c5f 经根/global独立全文审查；根核四个奇范数指数gcd、theta度量、全部finite vertical div、opposite Galois Fourier、trace及真正log权π理想。原签号保留；逐unit非零来自R81与域的传递作用。新输入将用于后续principal总和估计，未宣称usual目标完成。
+
+
+### 2026-12-05 18:13:26 UTC — R86固定p反向与恢复同步
+
+literature全稿adbac51e89e7621b6a5f09c9372ad631d0098dde经根/global独立全文复核。根读AH原刊A.1/A.2/A.5/A.6、Th2.4.17，BD Lem2.4(2.11)/Th2.7未除Q的式及脚注11、Disegni10.1.1(ii)/10.2.3；复核本会R57既刊负311有限性证书。闭合有限非零Sha到原Gamma非零，保固定p范围。18:10确认公新partial clone真pull0e613927b7020b37caca317d80e6a1bd34203e98、私1a9c6a4b06847c50e6457e7ce94bc4d959331961，根/题面hash未变；私稀疏index1133字节。GitHub connector随后primary rate limit403，native git仍可用，继续原生提交。

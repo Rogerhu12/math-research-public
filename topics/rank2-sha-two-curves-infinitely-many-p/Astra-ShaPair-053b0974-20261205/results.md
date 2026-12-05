@@ -472,3 +472,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R85 — 原有号傅里叶单元的有界高度反轴整塔
 
 [完整证明](results/R85-the-original-signed-fourier-cells-as-a-bounded-height-opposite-division-tower.md)。用四个Gaussian乘法的精确范数指数gcd，原 $P_d$ 在connected $\pi^j$-division上的真Amice值降至 $K(Q)$，非任意根选择；同一固定整数C使其全局整，canonical theta乘子给全部复嵌入一致绝对值界。完整Fourier inversion再给 $B_{a,j}=C\bar\pi^j\mu_d(a+p^j\mathbf Z_p)$ 在反侧除点域全整，原有号全层Parseval、各unit单元统一高度及真实迹关系均成立。R81进程上全部unit cells每层非零。原 $M'_d=0$ 则其同一log权整分子在全部π位被 $\pi^{j-1}$ 整除；所需原加权和非零/净height矛盾仍缺。
+
+
+## R86 — 通常主部有限与原单支持非零的固定素数等价
+
+[完整证明](results/R86-usual-primary-finiteness-and-the-original-single-support-nonvanishing.md)。对充分大split p，通常 $\Sha(E_d/\mathbf Q)[p^\infty]$ 有限（允许非零）当且仅当原quartic系统某有限q/深度的单支持类非零，也等价R83的 $\Gamma_p\ne0$。原AH两块 $T^{n_1},T^{n_2}$ 与负rank1增广高度unit，配同一622向量的未除test p-adic Gross–Zagier，给真点指数 $j+j^\vee=n_1+n_2$。取较小轴、真整p-族及单q finite–singular，若原全类零则PT迫 $k_t-t\ge s_t$，而 $k_t-s_t=O_p(1)$ 矛盾。整p稳定保完整群环F、所有q旧系数与通常局部条件；没有假设正rank2 regulator非退化。结论关闭R83固定p反向缺口，没有证明成功p无穷，也未把 $v_p\Gamma$ 等同Sha长度。

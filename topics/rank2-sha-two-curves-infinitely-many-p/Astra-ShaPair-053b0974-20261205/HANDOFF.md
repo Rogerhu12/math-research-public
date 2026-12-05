@@ -30,13 +30,13 @@
 
 - R62真双星global Z₁₂=ΣabY(a,b)∈E_d^(−311)(L₁L₂)/p已付；非零⇒母Sha[p∞]=0。任意双eligible q的全部mixed方向len双Sha=2d−2；bad母使全Z为0，非零Z给全d=1与混角L/L′非零。仍缺Z的NV。
 
-- R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；有限非零时Γ≠0仍未付。
+- R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；R86现已补有限（允许非零）⇒Γ≠0；固定p三者等价，跨p供给仍缺。
 
 - R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。两惰checker统一杀tors；free格等价唯一trace-zero整原像，任意coboundary不够。未证NV。
 
 - R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch平均/全位radius已付；实际KS/Igusa给u=Ω²log q12及原section的ΩH标架，ordinary整图同源。惰/非principal费用未消。
 
-- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²；共同超奇异主部、全Witt留数和单一ST导数均付。真Cartan曲线上两原全角任意非零Fp组合有单ss极，高CM母点逐点unit；全ℓ层迹恰(-1)^jℓ^{j−1}(ℓ+1)乘原读数，未付原迹。R78以真Gauss–Manin/同步Eisenstein行装入固定old域；补篇给两原任意多q行的允许阶数非零minor。共同列本来模pⁿ同一；有效窗口K(T)=[C(2+T+m)Q]^{Cm}已付。真Mellin节点差无条件；同一minor全部ordinary/inert因子保2s²log s−O(s²)，全bad净n_p。有理±1列符号可得b个坏head因子，保留h=s−b+1行的无条件阶乘基线；同一原行辅助q的精确半径已付：v_q(C_k)/k下极限=2q/(q²−1)，不许忽略q分母；精选列同时界仍缺。
+- R66同一old BP函数的全角、ss极、Witt留数、ST导数与高母点unit均已付；高层无权迹仍是原读数倍数。R78在固定old域装配真行，允许阶数非零minor、有效搜索窗、Mellin节点差和全部阶乘基线均付；有理改号保b个坏head时只剩h=s−b+1行基线。原辅助q半径精确斜率2q/(q²−1)，须对同一列同时核arch/全q预算，净bad不能重复基线。
 
 - R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
 
@@ -64,10 +64,10 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 ## 实际同步与规则
 
-公最近真pull/rebase17:49至f7927a16，根/题面未变；私17:40核真pull至f5c4d8ed，根未变。终端现offline，证明继续由Git API保存在原子目录；API读取不称作pull，恢复后继续native同步。
+18:10恢复后确认公/私重新部分克隆并完成真实pull；公0e613927、私1a9c6a4b，根/题面三个blob均未变。后续每次native rebase仍逐一检查。
 
-- public_read_commit: afeca0f198cbf16e52b76d72077f174594f7841b
-- private_read_commit: f5c4d8edf54727f66d8a22b2f275a794f38489fd
+- public_read_commit: 1d28d104f4aa6014270292e583f53033e585c873
+- private_read_commit: 1a9c6a4b06847c50e6457e7ce94bc4d959331961
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
