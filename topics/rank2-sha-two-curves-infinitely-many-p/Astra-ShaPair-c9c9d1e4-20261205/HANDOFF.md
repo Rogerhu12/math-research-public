@@ -42,15 +42,17 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 
 - R44 e06d6a04：普通加法Miller谱逐项等于固定素于p的[N]覆盖上H_d∈Q(E)的p次幂；两完整原行的whole-period Hankel在density-one split p均满秩，且8deg(H137/H219)(L−1)<p−2B时两条L列合并真满秩。保留a091R7固定dual函数及母58b的计数优先权；完整CLS仍含全部B0/B1/B2权与移动log，未证非零。
 
-- R45（本次提交）：对两条真实g_d、每个u≥1，在density-one split p上2m原Hankel的Smith恰(1^m,(p²)^m)，m=(p−1)/4。完整二层谱det=unit·F_d(Z)^p，F=B0B2−B1²∈Q(E)有真单极；primitive旧FFT与y权的共同非零给证明。真p!行列差商整性和原首块unit后Schur已付；非线性逐块unit不推出原中心总和非零。
+- R45 a9d09897：对两条真实g_d、每个u≥1，在density-one split p上2m原Hankel的Smith恰(1^m,(p²)^m)，m=(p−1)/4。完整二层谱det=unit·F_d(Z)^p，F=B0B2−B1²∈Q(E)有真单极；primitive旧FFT与y权的共同非零给证明。真p!行列差商整性和原首块unit后Schur已付；非线性逐块unit不推出原中心总和非零。
+
+- R46（本次提交）：原Θ_{d,p²q}的wild/tame uv精确为−Ω_d/(4P_d⁺q)(1−ε/barπ)·Σ_{u,v}λ_q(Nu)ℓ(v)g_d(C_u+vQ)，固定前因子是p单位。旧Gauss τ_f=−f、p²两Gauss约消、全部lower与两轴加减均付；私MT R88明确覆盖M含p，真uv非零即usual有限。完整q-norm一阶和的无穷p非零仍缺。
 
 ## 正在推进
 
-原全量非零仍缺。R35固定短源、R36首位全谱、R37完整点迹核、R38两位共振矩阵均已付清。有限α全留数公式虽把旧点局部jet压到≤3，但完整求和回到同一个M_s，所有额外Bernoulli项抵消；只存notes，不另登记结果。三坏Euler因子能使两条完整二次张量都零，同时几乎所有单轨贡献非零；不能把轨非零代全和。
+原全量非零仍缺。R46真uv的一阶q-norm与原低中心继续。有限α全留数公式虽把旧点局部jet压到≤3，但完整求和回到同一个M_s，所有额外Bernoulli项抵消；只存notes，不另登记结果。三坏Euler因子能使两条完整二次张量都零，同时几乎所有单轨贡献非零；不能把轨非零代全和。
 
 R39真两χ行列式已有原处5/7/9阶阈值，尚缺横向上界；#85 R20 415fb773已证明其实际值域增长，不重做。R40固定四次角色给完整和的浅赋值，实际分支仍增长。R41已完成原K_p全部Bell/端项消元；notes已证两真实a_(d,4h+1)全体严格交替号及显式完整标量下界，但正性不排模p整除。R44/R45已付真实第一、二层rank/Smith；继续原中心约束与这些完整块的关系及原Cq全群迹。惰性旧137 R1082、219 4ec5 R3已给更强usual残余界，不重做私新稿较弱桥。
 
-同行#84 R25 5ea0f80a、#85 R19 f677b591已给首位共同K_p及固定旧支撑读数；#85 R22 06c9a218给固定四元germ对角，未证非零。GAPS c06b428b含最新文献和量词审计；既有Bost/p-curvature、Gaussian逆级数分母和原高度障碍不重走。私q-bsd R4948的λ≤2或两λ和≤5仍缺横向上界。
+同行#84 R25 5ea0f80a、#85 R19 f677b591已给首位共同K_p及固定旧支撑读数；#85 R22 06c9a218给固定四元germ对角，未证非零。GAPS 88361124含最新文献和量词审计；既有Bost/p-curvature、Gaussian逆级数分母和原高度障碍不重走。私q-bsd R4948的λ≤2或两λ和≤5仍缺横向上界。
 
 BFKS已刊Th1/4加R35五候选构造已给同一个polylog小b同时生成tame及principal units；原usual∞时单位measure可整除(1−[b])⁴，见c06b428b的simultaneous-generator笔记。随后#84 R32 46fab499给整dyadic区间共同polylog小β和完整annulus整除，正在核对原输入；全det分母/横向非零仍缺。
 
@@ -58,5 +60,4 @@ BFKS已刊Th1/4加R35五候选构造已给同一个polylog小b同时生成tame�
 
 2026-12-05：公库最近实际pull于03:59:26 UTC，6ca14fd5dedd9c34cb5c18855293328d614a86e3；私库03:32:00 UTC，51c34dabd477da4f9e9ff79c48dafa526befc47f。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
 
-native失效时按根8/17用fresh-head API CAS顺推本会小文本，不用force；失败/API读点不算pull。03:31恢复后两库新tree:0 depth50部分clone/pull均成功，三README未变。凭据仅命令行环境，H<10KB、其他MD<100KB。
-R41及符号notes、R42、R43均已推并核远端；先前issue secondary限流已于03:38:29 UTC恢复，#86合并评论7431222741通告b9、R42、R43、c06b及7207，无未发通告。R42本地aedbf83b及03:35本地462d76a4非快进后立即pull --rebase超时，不记成功pull；重复small-generator稿不推，采用global c06b。03:49公库新blob:none depth50 sparse-index clone/pull成功，README未变。R44 e06d6a04 native rebase后推成功、远端逐字核，#86评论7431466002。每条结论单独推并通知issue，数学持续。
+native失效时按根8/17用fresh-head CAS顺推本会小文本，不用force；API不算pull。R44 e06d6a04、R45 a9d09897均native遇非快进立即rebase、核规则再推成功，远端逐字一致；#86通告7431466002、7431505912，#84交叉7431546629。04:15/04:23执行端502，04:23 API公07bf04a2/私2c32c573只记读点，三规则blob未变；退避恢复原生pull。凭据仅命令行环境，H<10KB、其他MD<100KB。数学与提交继续。

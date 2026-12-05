@@ -91,3 +91,6 @@
 
 
 - [R45](results/R45-the-exact-second-smith-layer-of-each-original-ordinary-hankel-matrix.md)（已证明，中间结果）：对两条实际g_d及每个u≥1，2m×2m原ordinary Hankel在relative-density-one split p具有精确Smith (1^m,(p²)^m)。全部二层谱节点det为固定非零F_d∈Q(E)读数的p次幂乘单位；真极、primitive FFT、全部Hasse交叉项、整p!操作及整数Schur均已证明。逐块unit不控制原中心的指定全和，通常Ш目标仍未完成。
+
+
+- [R46](results/R46-one-wild-and-one-tame-direction-in-the-original-quadratic-mazur-tate-element.md)（已证明，中间结果）：完整原Θ_{d,p²q}的wild/tame uv精确为固定p单位乘Σ_{u,v}λ_q(Nu)ℓ(v)g_d(C_u+vQ)。旧Gauss τ_f=−f、真实p²分母约消、全部低阶项和两轴差均付；A11下降Fp，私MT R88全模数结论适用同一个usual群。完整q-norm一阶非零仍未对无穷p证明。

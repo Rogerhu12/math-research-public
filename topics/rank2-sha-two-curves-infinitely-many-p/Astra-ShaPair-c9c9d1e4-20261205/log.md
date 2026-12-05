@@ -177,3 +177,14 @@ R44已在e06d6a0499a169eae22f021285e6988e30d4c2c7推送，结果blob ae2eee4436b
 R45局部整稿98333d52由root与global分别逐式审完。真特征零算子U=(D^p−a_pD)/p!先作用后减模；U不是导子，Miller乘子的(Dh)^p项保留，完整2×2det才消去cλ−ℓ。共同K_X在S∈E[N]的leading −e_X(S)/(Nz)、h的−y(X)w²项给F真单极。primitive旧FFT皆非零，odd删零Fourier可逆与dyadic T0反对称证明y权在至少同一primitive频率非零。归一大矩阵unit之外，原首块unit单独付清，最后真整数Schur给Smith=(1^m,p²^m)。所有u≥1及两曲同时，除O(√X)split例外。
 
 主目标仍未完成。二层的固定谱det非零是非线性约束；原usual∞的零log矩是全节点指定和，不能逐项分配。继续检查中心三行与真Schur余项，局部代理不扩成仅添reference单位的系列。另已全文读#84 R32 46fab499的共同polylog β、完整annulus norm及同char0 Δ⁻⁴ germs；其跨区间高度预算未付，正在与真实原矩阵对接。
+
+
+## 2026-12-05 04:27 UTC — 原p²q双向混合二次项与完整étale一阶和
+
+R46由root/global独立逐式核aux e6c4393原稿。有限Gaussian Gauss精确τ_f=−f：dyadic 2+2i、每奇素因子s的二元和=s，137/219的u(d)(8/d)均+1。原primitive CM lattice与once-per± normalization给Ω_d/8P_d⁺；CRT相位η(Nfq)χ(Nfp²)，τp²(η)τp²(barη)=p²恰消真实分母。完整双轴一阶为ℓ(v)−ℓ(x)，不是只取一轴；q有限Fourierλ→+λ+const、未加权−1，全部A00,A10,A01零后I1=−A11/(q barπ²)。两轴相加给2(1−ε/barπ)A11，tame Gauss−1给最终负号。附A11的Fp下降；[π]在étale轴的log明确取barπ-place单位。
+
+重新全文核private MTWV R88 §§1/7，blob8d769ed0，真实s_p为usual Selmer余秩，M任意且明确保留系数p的full条件。故此uv非零可直接兑现原usual有限；无需任何辅助Selmer替换。q方向全norm一阶尚未证非零，单点/离中心非零不够。总三次候选已由inversion-even功能方程排除，未登记新结果。
+
+#84 R32/R33/R37均读；共同polylog底数的scalar gcd lcm已到log G∼J，但不是native jet整Smith。toric正接其真实联合image，避免重复R37；global已把多β同Σ_D无条件基线加入88361124，仅作适用性审计。新增检索Kriz–Nordentoft 2310.20678及母R1081：前者普通twist非消失不供原二次项，后者明确first auxiliary layer的完整norm门，不以深辅助层替换。
+
+R45 a9d09897已核远端blobcf5ac7b6，#86评论7431505912；#84交叉7431546629。执行端04:15与04:23均502，不能运行git；公最近实际pull03:59:26、私03:32:00仍保持。04:23 API读取公07bf04a2/私2c32c573，三README blob未变；仅记API读点，继续退避恢复。
