@@ -196,3 +196,8 @@ $\mathcal P_d$ 是原固定负母微分的unit x⁻¹ Mellin，非任意Coleman�
 ## R91 的裸symbol已有真阶乘费用
 
 E-split处的实际symbol prefix max不能凭density或逐n heights压成exp(O(H))，已证总费用≳HlogH并可在p>H仍出现。完整K的分子b^-可能抵消；后续若用分母界，必须核原系数而非把裸symbol下界直接搬过去。
+
+
+## R91 真graph外幂的对象范围
+
+½HlogH和¼H²logH已经保留原b^-分子，但作用于graph所有幂/shift的固定评价格，不是单个K的prefix，也不是全去权后不同forcing的评价格。此无条件惰下界不能归因于ordinary Sha∞假设。

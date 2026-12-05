@@ -196,3 +196,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R91 补篇 — 固定四向symbol自身的阶乘级分母
 
 [完整证明](results/R91-supplement-factorial-cost-of-the-fixed-four-direction-symbol.md)。在E完全split的places，A(H)=Σ max_{n≤H}vD(n)logNw满足HlogH≪A(H)≪H²。用Evertse fixed-place估计、Corvaja–Zannier真number-field gcd及五次出现的p₀-adic Vandermonde行列式，保同一prefix最大值；若p≤H费用仅O(HlogH)，p>H自身仍≳HlogH。只属1/D(n)，原b^-分子可抵消，绝未宣称K真实单列已有该下界。
+
+
+### R91 补篇 — 保原分子的graph jet及外幂下界
+
+[完整证明](results/R91-supplement-the-actual-graph-jet-and-exterior-denominator.md)。固定B_H=[z^j](z^aK(z)^b), a+b≤H的共同分母log norm/[k:Q]≥½HlogH−O(H)，其全大minor生成的实际格指数≥¼H²logH−O(H²)。各惰p的首非整系数迫局部整组合z^a(K−P)^e具有三角leading entries，Cauchy–Binet保同一全球矩阵。不同p可选不同整组合，不冒充同一minor逐处最大；这不是K单列或全去权图的下界。

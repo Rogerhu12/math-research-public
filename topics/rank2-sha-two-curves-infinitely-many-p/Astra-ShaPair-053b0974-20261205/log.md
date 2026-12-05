@@ -299,3 +299,8 @@ literature完整f5eed9956b4d8d96ac4b2f8dd941ae3c50d48eb8经根/global独立全�
 ### 2026-12-05 19:31 UTC — 固定symbol下界逐式独审
 
 根全文审global源53b80e79c3da887485f681f7224026bd612232fb；亲读CZ作者v2 Prop2(2.8)的number-field S-unit、全places及有限依赖子群例外，另核Evertse移除单个正线性项、p₀≥17双Vandermonde商的factorial界、五出现区间计数、真实prefix最大值和p>H补论。scope仅symbol，本来分子可能取消。真实图补篇已342d2af7c2239dbd24f11840946227cb83c51579。
+
+
+### 2026-12-05 19:32 UTC — 同一真实graph评价格
+
+original源a7325d88bc9b1a9ce326ca72827c37a0f4da4360经根/global全文独审。根核固定B_H包含identity、各处P只作整column combination、总次数≤H、Fitting inverse的全大minor定义、全部惰places和1/2、1/4常数。主因同一forcing首非整degree≤p+1+r，未用Sha或未付主张；symbol稿与真graph格严格分开。
