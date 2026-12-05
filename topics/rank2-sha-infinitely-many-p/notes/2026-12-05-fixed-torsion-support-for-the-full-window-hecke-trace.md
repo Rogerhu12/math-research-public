@@ -48,7 +48,41 @@ $$
 $$
 The four columns are $(p,\pi,\pi^2,\pi^3)$. In particular the degree-$p$ holomorphic constant remains as its own column. One may either keep finitely many ray classes, or restrict to a class with its corresponding loss in prime density. This fixed-rank description preserves the original scalar. The size of a nonzero determinant of actual coefficient vectors relative to the products of the primes in the window is still unbounded by these calculations.
 
+## The constant term has the same linear height bound
+
+Work over a fixed number field $L$ containing the coordinates of the fixed polar set $S$, and enlarge $S$ by $O$ and the $\mu_6$-orbits of its points. Replace the test function by $G=\frac16\sum_{\epsilon\in\mu_6} G_m\circ[\epsilon]$. This preserves its complete isogeny trace at $O$. Write $w$ for the local additive parameter with $dw=\varpi$, and let $a_{B,k}$ be the coefficient of $w^{-k}$ at $B$. The almost-holomorphic Eisenstein function $Z=E_1^*$ has residue one and put $Z_k=(-1)^{k-1}D^{k-1}Z/(k-1)!$ for $k\ge2$. Thus $Z_2=x$ on the present CM lattice. There is a unique constant $c$ such that
+$$
+G(w)=c+\sum_{B\in S}a_{B,1}Z(w-b)+\sum_{B\in S,\ k\ge2}a_{B,k}Z_k(w-b).
+$$
+Indeed $\sum_B a_{B,1}=0$ by the residue theorem on $G\varpi$, so the right polar sum is meromorphic and periodic. Subtracting it cancels every pole.
+
+For $B\ne O$ choose an integer $M>0$ killing all of $S$ and choose $f_B\in\overline K(E)^\times$ of divisor $M[B]-M[O]$. The logarithmic differential $\theta_B=M^{-1}d\log f_B$ is defined over $L$ and
+$$
+\theta_B=(Z(w-b)-Z(w))\,dw .
+$$
+To check the constant, choose any lift $b$ of $B$. The meromorphic function
+$$
+\left(\frac{\sigma(w-b)}{\sigma(w)}\right)^M\exp(\eta(Mb)w)
+$$
+is periodic by the Legendre relation $\eta(Mb)\ell-\eta(\ell)Mb\in2\pi i\mathbf Z$ for $\ell\in\Lambda$, and has precisely the divisor of $f_B$. Its logarithmic derivative divided by $M$ is $\zeta(w-b)-\zeta(w)+\eta(Mb)/M$. Since $\eta(\ell)=s_2\ell+\bar\ell/A$ on $\Lambda$, this is the displayed difference of $Z$. A Galois automorphism fixing $B$ changes $f_B$ by a constant and hence fixes $\theta_B$. Put $\theta_O=0$.
+
+The differential $\beta=G\varpi-\sum_B a_{B,1}\theta_B$ has zero residues. Its de Rham class is $c[\varpi]$. In fact the terms with $k\ge3$ are differentials of elliptic functions, and $Z_2(w-b)dw=x(w-b)dw$ represents the class of $x(w)dw$ for every $B$: their difference is the differential of $-(Z(w-b)-Z(w))$. Their summed coefficient vanishes, since $a_{\epsilon B,2}=\epsilon^2 a_{B,2}$ and $\mu_6$ has nontrivial square character. Equivalently $\beta$ belongs to the weight-one line in $H^1_{\rm dR}(E/L)$. The dual second-kind differential $\eta_0=x\varpi$ has a single double pole at $O$ and pairs nontrivially with $\varpi$ (in the parameter $w$, a primitive starts $-w^{-1}$). The algebraic residue formula for this pairing gives the exact ratio
+$$
+c=\frac{\sum_{B\in S}\operatorname{Res}_B(H_B\,\beta)}
+        {\operatorname{Res}_O(H_O\,\varpi)},\qquad dH_B=\eta_0 .
+$$
+A change of the additive constant of $H_B$ does not change the numerator because $\beta$ has zero residues. This formula avoids all the divided higher derivatives in the original polar decomposition.
+
+Precisely, suppose the maximal pole order is $d=O(m)$ and in fixed algebraic local parameters $u_B$ the coefficients required in $G\varpi$ have common denominator of logarithmic norm $O(m)$ and absolute size $\exp(O(m))$ at each complex embedding. These hypotheses hold for integer or fixed-denominator coordinate polynomials of degree $O(m)$, coefficient height $O(m)$, and fixed polar support, as well as their products of bounded total degree in fixed rational functions with a common coefficient denominator of logarithmic norm $O(m)$. To see the claim directly for such expressions, enlarge once the finite set of primes of bad reduction of the curve, the fixed functions, parameters and sections. Their local Laurent expansions are integral away from these primes; at a fixed bad prime, the algebraic implicit-function recursion gives an exponential-in-the-index bound after one fixed scaling of the parameter and function. At an archimedean place use one fixed small circle at each section and Cauchy's formula. Pole orders, polynomial degrees and the sum of the required expansion indices are $O(m)$. Subtracting the finitely many fixed $\theta_B$ with their residue coefficients preserves the same bounds. In an integral parameter the primitive $H_B$ is formed from the fixed Laurent series of $x\varpi$ by dividing its $u_B^{j-1}du_B$ coefficient by $j$; there is no logarithmic term, including at $O$. Through degree $d+O(1)$ its additional common denominator consequently divides $\operatorname{lcm}(1,\dots,d+O(1))$ up to fixed bad primes of total logarithmic cost $O(m)$. The residue ratio has logarithmic height $O(m)$. For each fixed $k$, the same proof gives height $O_k(m)$ for
+$$
+a_{B,k}=\operatorname{Res}_B(w^{k-1}G\varpi)
+$$
+using $w=\int_B\varpi$ with zero constant and a power at most $k-1$ of the same least common multiple. Constants in these height bounds depend on the fixed functions and sections. The estimate does not give a numerical surplus against the CRT modulus over a prime window.
+
 ## Sources
 
 - [The original elliptic-unit line has high-contact generators with simple poles](../results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md), for the fixed unit, its contact and the original logarithmic truncation.
 - [A fixed-field Hecke trace for the complete original fourth digit](2026-12-05-a-fixed-field-hecke-trace-for-the-original-fourth-digit.md), formulas (1)–(4), for the finite-field calibrator and the original valuation comparison.
+- Kenichi Bannai, Hidekazu Furusho and Shinichi Kobayashi, *$p$-adic Eisenstein–Kronecker series for CM elliptic curves and the Kronecker limit formulas*, Nagoya Math. J. 219 (2015), 269–302, §1.2, for the Eisenstein–Kronecker normalization. [Author preprint](https://arxiv.org/abs/0807.4007).
+- Joseph H. Silverman, *The Arithmetic of Elliptic Curves*, second edition (2009), Chapter VI, §3, Lemma 3.3, for the Weierstrass sigma quasi-periods. [Publisher](https://doi.org/10.1007/978-0-387-09494-6).
+- [R1139, One fixed rational elliptic unit has the original CLS derivative](../results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md), for the fixed curve and its chosen normalization of $E_1^*$.
