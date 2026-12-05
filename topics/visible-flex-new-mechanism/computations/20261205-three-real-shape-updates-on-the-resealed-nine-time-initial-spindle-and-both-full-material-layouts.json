@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_change_real_shape_at_three_times_of_the_resealed_spindle_using_its_new_bending_rays_two_material_spectra_and_both_normal_balls.py",
-  "source_git_blob": "deeb3e783c7584bfa0d091d852abc4810d700701",
+  "source_git_blob": "535d6a006329f222a6d995763e31d1598371b6a1",
   "dependency_blobs": {
     "scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py": "7f133675ad58410ce6f3bcc9ef98c5ef72433369",
     "scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py": "c7dd9ccb05245b33d40c4bf04e3a6ee66ebcdd73",
