@@ -1,0 +1,46 @@
+{
+  "output": "results/source_receipts/a90_h00218_joint_three_measured_sections_and_reaction_brackets_4f20805d.json",
+  "producer": "47449425507/1/fold-a90-h00218-two-measured-sections-and-conditional-third/15906836363/1a42a6644ad7c6713537f5c821baead7a2d0c65f9cb19fba1a7c948a7d419a13",
+  "source_sha": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+  "job_id": 145447171197,
+  "artifact_bytes": 1288805531,
+  "run_directory": "results/runs/47449425507/extension-1-fold-a90-h00218-two-measured-sections-and-conditional-third",
+  "manifest": {
+    "bytes": 436063,
+    "git_blob_sha1": "0cce9bc7a958c87d54a8a406123f48ed591b8781"
+  },
+  "files": {
+    "identity.json": {
+      "bytes": 173,
+      "sha256": "922dcb7b26db23eb1cf4ddcc50a250a97562391678fa174205adf9b21caa617c"
+    },
+    "fixed_sections.json": {
+      "bytes": 29011,
+      "sha256": "d733f7007fcc39cd1ca211d74fe59009496d525694c509903ceab9b932b4650c"
+    },
+    "points/middle/G3/progress.json": {
+      "bytes": 17697,
+      "sha256": "d9fd7ba76b60f77e1a7c03d5ac855e7c1c0aac7014835f426ac8465a22870e66"
+    },
+    "points/middle/G5/progress.json": {
+      "bytes": 15831,
+      "sha256": "d6f45d6566b66f46599bbff1418bd3f66ac0a18b4964256f58822a21eb918ae1"
+    },
+    "points/upper/G3/progress.json": {
+      "bytes": 17681,
+      "sha256": "69d4f0152d4a44d3a9ef7dd487140fb284731c8a3071e0e7bd654a55677f1e76"
+    },
+    "points/upper/G5/progress.json": {
+      "bytes": 15808,
+      "sha256": "113eef03615cf47efed93f70b4c10a9e2ed6b86b504cf45ba9a2ebf46e269015"
+    },
+    "points/adaptive/G3/progress.json": {
+      "bytes": 17711,
+      "sha256": "b046aa7acf7cb3a7010af9ea15c29009ae13eb81044fdafa86dea9b49b18a008"
+    },
+    "points/adaptive/G5/progress.json": {
+      "bytes": 15819,
+      "sha256": "a5ce16908ddeb6f3c9811213f97e507c9a5c34eeff3eb7b2425d13fa1782167a"
+    }
+  }
+}
