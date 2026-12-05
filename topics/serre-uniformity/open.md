@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1948 已排固定四九退化分支。** [证明](results/R1948-original-four-nine-finiteness-and-anti-invariant-cubic-class.md)：原模四不满且模九入非裂正规化子的全部有理 j 落在固定亏格五纤积，跨 p 投影有限；另一最大模九退化层为 t=u³+9u−6，与四层的纤积亏格一。因而原整立方，或 p≡1mod12 且 3|t 的原有理立方，模四不满时充分大 p 迫完整九核。负侧 k=K₃ 重合支的 LT 惯性进一步强制原混合四次数域 F 的反不变射线类群有三商；整数或九次幂分母给普通类群三商。原八维 U₃、同一循环三次扩张的精确相对秩、Selmer 条件及全高度接口均付；未证明变化数域的一致 Selmer 上界或排全部首层。
+
 - **R1947 已更新高度门槛。** [R1947](results/R1947-short-integral-hecke-operators-and-near-linear-original-height.md)：R1923 的真实两覆盖、准确奇偶根数与去 p 导子 D₀≤c p²/log⁴p 内，整性及 h(j)≪p log p·min{p,(1+D₀)log p log(2pD₀)}；两固定二挠符号得 p log³p。同一尖点的大阶主系列均方、完整共轭补谱的短整对应、真实一二次矩与 HR/HL 范数下界均已支付。D₀≤p^{1−η} 时全部 q≥p 异常深度至多一，未排跨曲线无界首层。
 
 令 $\mathcal J_p$ 为 $X_{\rm ns}^{+}(p)$ 上非尖、非 CM 有理点的 $j$ 值。主目标是 $\{p>37:\mathcal J_p\ne\varnothing\}$ 有限。以下与既有 O0–O6 同时保留；[完整量词、证明及来源](notes/2026-12-04-global-gap-audit.md)。
