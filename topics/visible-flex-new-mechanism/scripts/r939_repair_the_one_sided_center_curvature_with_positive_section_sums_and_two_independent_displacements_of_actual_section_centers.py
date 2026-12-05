@@ -33,9 +33,9 @@ class Shape:
         n=len(knots)-6;ids=np.arange(3,n-3)
         self.s=BSpline(knots,np.eye(n)[:,ids],5)
         self.count=len(ids);self.size=4*self.count+2
-        self.coeff=np.zeros(self.size);self.coeff[-2:]=.095 if time>0 else 0.
-        lo=np.r_[-.27*np.ones(self.count),np.zeros(3*self.count),[.045,.045] if time>0 else [0.,0.]]
-        hi=np.r_[.31*np.ones(self.count),np.full(3*self.count,.27),[.22,.22] if time>0 else [0.,0.]]
+        self.coeff=np.zeros(self.size);self.coeff[-2:]=.095
+        lo=np.r_[-.27*np.ones(self.count),np.zeros(3*self.count),[.045,.045] if time>0 else [.095,.095]]
+        hi=np.r_[.31*np.ones(self.count),np.full(3*self.count,.27),[.22,.22] if time>0 else [.095,.095]]
         self.bounds=np.c_[lo,hi]
         if span<=0:raise ValueError('Unordered genuine center grafts')
 
