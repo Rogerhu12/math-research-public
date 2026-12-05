@@ -10,6 +10,7 @@ from flint import arb,ctx
 from scipy.interpolate import BPoly
 
 import r938_measure_the_complete_displaced_polar_worlds_after_restoring_the_true_boundary_speed_and_preserving_the_diameter_ball as spatial
+import r938_bound_the_required_preimage_motion_of_every_nonexpansive_diameter_map_which_fixes_the_two_true_polar_rims as pinned
 import r938_fit_a_smooth_ambient_barrier_inside_the_complete_diameter_slabs_of_two_reflected_nonround_polar_caps as proximal
 import r938_move_signed_cartesian_coefficients_before_the_fixed_diameter_map_and_differentiate_the_true_transported_two_jet as preimage
 import r938_regularize_the_diameter_hull_weights_and_smooth_two_complete_displaced_wide_surfaces_inside_their_certified_convex_hulls as trial
@@ -47,6 +48,7 @@ def main():
         normals,_,_,lower_k,_=spatial.parent.diam.fit.W.geometry(lower)
         belt=lower[0,:mesh.shape[2]].copy();belt[:,2]=0.
         fixed=np.vstack((lower[0],belt)),np.vstack((normals,normals[:len(belt)]))
+        lower_rim=[row[0] for row in spatial.donor.ends.lower_rims(n,ring,256)[0]]
         for i,choices in enumerate(spec['parents']):
             pre=str(i)+'_';state=read('pose_return',pre+'state')
             cap=state['cap'].tolist();S,H,cut,h,axis,_=cap;L=float(state['L'])
@@ -83,6 +85,8 @@ def main():
                 coords=sp+th
                 poly=proximal.Polytope(cf,paid,center,spec['free_radius'],spec['padding'],opt['barrier'])
                 rec['polytope']=poly.cert
+                length=pinned.radial_lower(L,g['knots'].tolist(),g['sigma'],g['nu'])
+                rec['preimage_chain']=pinned.audit(original[1],cp,lower_rim,r,length);write()
                 rad=opt['barrier']['diameter']/10
                 def get_metric(W,j):
                     F,B=spatial.fit.frame(W,L,basis[j],radial,full[j]['locked'],full[j]['knots'].tolist())
