@@ -471,3 +471,10 @@ root/global全文核6d08035378f63bec405e6afd2fc9cd203012f8a2。L(Y0K)=W²/Y0³ K
 root/global完整审bf3215716c115e7ff7535fcfe850f9da021b14e9。复端直接用已登记R79估计的first derivative，不重做谱衰减；它允许L²已存在的新target。原处3/4阈值、全壳necessity中只乘U_b、B及U_l/l可逆域逐核。四个真X盘给Z3/Φ0 p^-3+10/p，进一步缩盘支付logg价及same physical operator范数，t0有summable size。另核same-native η gcd差，以及原R81 χ的τ/(p−1)价1/2和截断误差；l_j高度只在p≤√H累故δ/2，合八列δ。该nonprincipal真实费用始终保留。
 
 PF补篇已按expected_sha API推0430ee12d7c2a2d925454a85f5fbd150a7e4fc29；原生push未启动，不称新pull。新的原Hankel已有完整稿，global/root已核，下一步付小惰位的同一双变量核。
+
+
+### 2026-12-05 22:20 UTC — 同一Hankel的真方向信用及持久克隆恢复
+
+root/global全文复核5750f232稿：两边binomial换基虽仅有理仍det-one，measure支撑付2N(N−1)；非零初始Hankel证明用Q的首未消矩构造反对角Gram块，避开把任意minor当initial。root改正确能量来源为R97，Δ系数域E(i)及Gaussian整数下界补齐。
+
+22:10公私库已在scratch新路径恢复partial clone并实际pull main，读9cbd870dedc59df31ac0f4b9f8f09ac9af502132、99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159。公根、题面、私根三个blob未变。前一dev/shm clone失效未丢已提交稿。22:07 GitHub API仍403，协调评论缓存，原生git继续。R98 main已推25ca599beab703fb6be0a9f9541f21dcda3c5836。

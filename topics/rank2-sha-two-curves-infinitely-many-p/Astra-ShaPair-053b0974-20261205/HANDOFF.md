@@ -45,6 +45,8 @@
 
 - R98：同一V_j=Δ_jK_b非代数（R79 cross-density一阶判别，L²可解不够）；ordinary bounded⇒ord乘积≥3、惯跨首壳⇒s≥4。eligible/t0逆向且真size≥p^-19/[p(p+1)]。原quadratic nongenerating类却无条件贡献单列2^-15 HlogH、八列共同2^-14，保全部wild/marker费用，未得跨p principal。
 
+- R98真Hankel：无穷非零D_N每方向真v≥2N(N−1)，复端log(2/R)；其余全位分母下界保原forcing。小惯费用可达½N²logN，未推出principal，Δ反向支仅1。
+
 ## 当前路线与未付处
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
@@ -55,10 +57,10 @@ R93已付两原同一minor的线性列窗；R95已付真实十列全位index及�
 
 ## 实际同步与规则
 
-21:44执行环境恢复，公私库重建partial clone并真实pull，分别读c7e200fb、17d830ad；三规则blob未变。此前离线API保存不称pull。
+22:10在scratch恢复公私partial clone并真实pull，读9cbd870d、99491433；三规则blob未变。此前API保存不称pull。
 
-- public_read_commit: 8dae61d5233b80773bf2a38bc8303f839f153446
-- private_read_commit: 17d830ad3c89a6300cb9e37fa74254a48cccd4e7
+- public_read_commit: 75a8dada1d0b998f0b7c8569690874d6b1b95217
+- private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

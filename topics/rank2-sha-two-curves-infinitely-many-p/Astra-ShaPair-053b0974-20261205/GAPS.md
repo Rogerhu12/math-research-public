@@ -316,3 +316,8 @@ L的整monic性来自好GM模型和KS cyclic pivot，不能只以Wronskian非零
 ## R98 most-good local不等于all-place
 
 s≥4只是doublebad的必要后果，不能把反向解析命题改称两原usual∞的充要。ordinary order≥3也可包含恰一条finite。有限级谱的一阶导数复用R79，不把L²可解当有限级下降。单j下界只累p≤√H以付l_j深度，八j共同才可每p取unit并累至H；源为原quadratic角色，不能移到principal。
+
+
+### R98 一条实际外幂与ambient格的区别
+
+binomial基替换仅det-one，不冒称整矩阵。非零初始Hankel由原x_n的非有理性及逐次非退化Gram块扩张得到。direction收益已落在同一代数数上，但其余位费用全部保留，特别小惰阶乘可达N²logN；不能由正方向credit单独推出原principal非零。

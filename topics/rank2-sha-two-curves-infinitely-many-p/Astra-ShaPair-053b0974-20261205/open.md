@@ -436,3 +436,8 @@ L(Y0K)的确切对象、首败和graph费用已核，不再用它作为summable�
 ### R98 真差分的两端已核，整全位账仍未闭
 
 V_j已经有有限cover非代数性和原ordinary3/惯4判据；eligible/t0的summable真形状也已付。不能用此宣称反证成立：原quadratic nongenerating类无条件有首壳极及HlogH实际target费用。继续同一K/V的真实Hankel/Padé矩阵，或针对原principal的独立跨p输入；marker-split高阶角仍须逐项保留。
+
+
+### R98 原Hankel信用之后
+
+无穷非零初始D_N及八方向真实divisibility已付。剩余是在同一D_N控制小惯位、nongenerating与marker-split的真实分母；原K的单轴解析不推出K(u(s)+u(t))双轴解析。全外幂分母ideal可由不同minor实现，不得代替D_N的逐位估值。

@@ -316,3 +316,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R98 — 原四阶逆的一次真差分
 
 [完整证明](results/R98-one-true-difference-of-the-original-fourth-order-inverse.md)。固定V_j=(T_j−1)K_b保原物理线。用R79已有real-analytic finite-level cross density的**一阶**判别证明其非代数，虽8维L²解已存在。所有大ordinary处bounded⇒原乘积ord≥3，eligible/t0处逆向；所有大惯处跨完整首壳⇒s≥4，无joint/marker前件，eligible处逆向。s≥4、eligible/t0给同一真图size≥p^-19/[p(p+1)]，保wild3t及其它位。p>H的目标费用差因新增η而减至多o(H²)。但R81真实quadratic类给本V_j单列den liminf≥2^-15 HlogH，八列共同≥2^-14，且每该处真首壳不可延；这份nongenerating费用无条件存在，不是principal供给。
+
+
+### R98 补篇 — 同一真Hankel行列式的八方向收益
+
+[完整证明](results/R98-supplement-one-actual-hankel-minor-and-the-direction-credit.md)。D_N=det(binomial(i+j,i)k_(i+j))在无穷N非零；真ℓ² measure support用两次有理det-one binomial换基给每个方向vℓD_N≥2N(N−1)，没有漏掉阶乘。复端上界log(2/R)与同一product formula要求其它位至少[2Σlogℓ−log(2/R)−o(1)]N(N−1)母数。原h_n分子在q>2N仍保留；小惯位可付½N²logN，故收益未定位到principal或marker-split。一次Δ的反向ℓ支仅1，平均3/2，系数域取E(i)。
