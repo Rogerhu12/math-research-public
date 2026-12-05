@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain",
+  "job": {
+    "args": [
+      "--cache",
+      "{cache}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/a60_phase_seed_fourier_derivatives_on_original_source_domain_4f20805d.json",
+      "--plan-sha",
+      "c7ee081b6d8d6562afb818a3c241265be386f0c2fe29f70cbf88c2016bb7128f"
+    ],
+    "name": "a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain",
+    "script": "a60_phase_seed_fourier_derivatives_on_original_source_domain_4f20805d.py"
+  },
+  "outputs": {
+    "G3_geometry_by_chart_and_angle.json": {"bytes": 49524, "sha256": "0e0e303ce51629a1bd8dbbb14175d449488857230e74454d2dbbeb9bf31db46b"},
+    "G5_geometry_by_chart_and_angle.json": {"bytes": 49516, "sha256": "0f73a4a94175100711406032bafe0202ffefdce676aa2d3b9a3dcaecbc31477b"},
+    "W1_native_material_capture/capture.json": {"bytes": 1446, "sha256": "dc26b3c2c730255ea0382b887cb3b530986ffb680457f5344e8083c3ba60fb8d"},
+    "phase_sampling_derivative.json": {"bytes": 27337, "sha256": "c13dad973f0ad01ca294a70cd53fbfbc02490686043e3d106ee21f52a115d460"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "3d2e0638eb3619ef908a50c3c0205381aab7bc3d16f10d1ca58684f1eda75536",
+  "run_id": "47529887235",
+  "script_sha256": "5831cbee0e269fc1d293774663503923e847586365c56a66ab8889ecb0262f4e",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "bf6c97ec1fee9c271c4503ba522e81166c7a973f"
+}
