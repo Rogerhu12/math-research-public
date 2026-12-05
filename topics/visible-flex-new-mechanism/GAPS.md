@@ -2,6 +2,8 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
+[冻结真实中间面的度量，三次全时笛卡尔投影](notes/2026-12-05-47492608690-integrable-cartesian-projections-reduce-the-full-movie-error-against-its-frozen-midpoint-metric.md)把三张完整网的相对谱误差降至 $0.163042/0.164117/0.165198$。独立二十五时刻的两谱范围是 $[0.8373055,1.1651980]$，曲率峰 $1.273163$，半径 $0.743$ 的两号点对球样本均负。带 $0.001$ 定位窗并假定真初始 reach 至少 $D_0/10$ 时，有 $D_0<7.209113$、$\delta_E>0.612278$ 和 $\delta_{\rm mat}>2.2869029$。连续法管及百万分之一的全时同度量仍待证明。
+
 [改以真实中间帧的诱导第一形作共同参考](notes/2026-12-05-47491871178-moving-the-true-midpoint-reference-and-all-other-spindle-spheres-reduces-the-independent-full-metric-error.md)，同一原材 $s,u$ 下四个真空间步将独立二十五时刻峰从 $0.336258$ 降至 $0.260901$。四步同时移动参考面，末帧序列中的中间面随后可精确冻结。新体独立曲率 $1.271314$、初末采径 $7.228045/8.431052$，两向 $.743$ 球在三网上均负；有真管和 $.001$ 位置窗时，初径 $<7.264183$，同末 $\delta_E>.582434$、$\delta_{\rm mat}>2.2869029$。全时真管和同一固定实物度量的百万分之一精化仍是两项实质缺口。已停止前次拟合的两个高曲率目标。
 
 [在全部已配标时刻上实拟合一个三分量张量，并改变真实曲面](notes/2026-12-05-47490718962-a-single-three-component-tensor-fits-the-full-registered-movie-and-one-new-spatial-step-preserves-the-sampled-balls.md)，两网有限误差降至 $0.17645/0.17614$，独立二十五帧 $0.215901$，半径 $0.743$ 的两向采样球皆负。[真内蕴曲率的有向计算](results/R939-the-two-fitted-material-tensors-of-the-registered-spindle-sphere-cannot-be-limits-of-uniformly-thick-isometric-approximations.md)表明原池化张量与新拟合张量在同一开区真有 $K<-88022$，故任一真等距嵌入管径 $<0.00338$。小测地球面积比较也排除固定这两个 $g$、统一正管径 $0.00338$ 的零误差极限；一次 $10^{-6}$ 误差未由此排除。当前两种参考均停止，而原有非圆极帽和实物六迹可重用。新共同 $g$ 将取实际时间帧的第一形，使完整参考曲率与真实空间构造相连；所有时刻含参考面都可以在选取阶段动。现有两序法管必要门保持，公共星形中心已由四真法数据排除。
