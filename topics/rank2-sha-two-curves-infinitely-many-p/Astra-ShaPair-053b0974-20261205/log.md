@@ -289,3 +289,8 @@ R90完整稿native第一次push遇并发新main，立即pull --rebase后成功90
 根/global全文审3cab主体与c4f5ecd02e695decc0c58ebf380215e0b10ff3b9完整附节。根亲读Evertse原刊p228实际PDF图，逐核Th2(14)的house而非projective height、L^n整化与T={v}约分；明确fixed-u与physical-z不同盘，ordinary完整nonunit部分不能丢。R90个别CM补篇已native推7be1f8b4f3e875a959f4023b83dfe20a10cc8201，实际rebase读0ff083ccdae2e8bf675e101b70c0406ef4090d2c，规则blob不变。API恢复后R88–90及finite阶数更正已补评论：#85 7443930190、#84 7443940657、#86 7443940831。
 
 19:24执行环境再次offline，原生本地170092d0尚未push。已保完整文本，改用最新main的CAS Git接口保存；该API读不记成native pull。
+
+
+### 2026-12-05 19:30 UTC — R91真实图全文独核
+
+literature完整f5eed9956b4d8d96ac4b2f8dd941ae3c50d48eb8经根/global独立全文审核。根回核BCL Prop3.5/Def3.7及Th6.1/7.9的原前件；逐式查true四prime-local球函数、Petersson direct limit含noncongruence、全去权谱发散、tame y参数/G-unit壳界、Z₁精确harmonic式和原pole系数、Kronecker递推与同一Hankel各行真实分母。R91主篇已2900e7b2c40aba0ccb4cf7fc762e59482ddf91f4；#85评论7444005800，未把API读当native pull。

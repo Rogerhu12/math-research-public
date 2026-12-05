@@ -186,3 +186,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R91 — 同一负母的固定Gaussian二阶逆与physical第二壳
 
 [完整证明](results/R91-a-differentiated-fixed-gaussian-inverse-of-the-negative-mother.md)。以四固定norm-one方向和实五次域权构造D(n)，同一负母的K=∂_u D^-2 J在全部good位保首壳；direction生成且E-Frob非平凡的惰位无条件保第二壳，old全split ordinary bad位亦保第二壳。全部t_p野深保留，原整unit Mellin的T²和完整pZp部分逐项处理。对同一代数坐标给h_w(N)≤floor(N/(p−χ))+2max v_wD(n)及改进位cN/[p(p−χ)]+2t_p+O_c(1)，包含p>N；只得全局O(N²)裸symbol成本。几何证明K超越，但scalar真实图非A-analytic，未得usual结论。
+
+
+### R91 补篇 — 真实图的算术障碍、全去权谱及原首壳留数
+
+[完整证明](results/R91-supplement-the-arithmetic-graph-and-full-weight-normalization.md)。Bost–Chambert-Loir的A-analytic图条件不能由radius替代：同一scalar K和half-weight图在每个大Gaussian惰p的size≤p^-1/(p+r)，无条件不满足。全去权K/J′仍超越：真实四prime spherical谱在零附近密度正，D^-2的L²范数发散。其首壳真留数为−Z₁/[(logg)²Q(0)²]，Z₁≡−(p+2)b²[y^(2p+2)]J/[2(p+1)] modp³；a₂跨p非零未知。给同一代数坐标的真实common-denominator Hankel充分阈值avg logR≤3C/2，当前未达矛盾。

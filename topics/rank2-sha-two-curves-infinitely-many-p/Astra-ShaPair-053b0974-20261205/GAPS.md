@@ -186,3 +186,8 @@ $\mathcal P_d$ 是原固定负母微分的unit x⁻¹ Mellin，非任意Coleman�
 ## R91 局部radius、物理系数和真实图严格分开
 
 固定K的第二壳界是原代数参数z上的解析继续，不是更大的flat u逆盘。moving D(n)费用含p>N，无法只按tame gcd计；本条没有全局factorial saving。K的代数超越是无条件事实；根/global另审的真实BCL graph obstruction同样无条件，所以不能单凭改进radius导出反设矛盾。
+
+
+## R91 scalar与半权图已经排除
+
+该图的A-analytic失败来自同一原forcing Φ₀²f（或半权Φ₀f）的实际首非整系数，不依赖Sha。全去权谱超越也是无条件，不能当成功。其惯首壳极由原Z₁决定；prime-dependent tame参数系数不可偷换成fixed Taylor行。后续真差分消残数需另核是否也消耗了ordinary bad原T²增益。
