@@ -16,3 +16,6 @@
 
 
 2026-12-05（Asia/Taipei）｜同轮续：c677df8共同四主列8/16与7a94799明确最高四辅助列删除的全非零/边界/单factorial成本均根核；根988a91a证明任固定r、固定五次tag、全ordinary窗2r/4r，horizontal独核且发布回读一致。4029742及1eb900b原rank0实际unit角色、完整模3轨道和两处精确Gauss总预算根核，专门回读R1138原质量恒等式。911907f真实projective两原块去掉moving导数分子，明确谱minor与固定标签bounded-gap非零根核；列标与净预算保持开放。04:01非快进已立即尝试真实pull但502，刷新head后重推成功；完整稿保store/API，终端恢复后补同步。
+
+
+2026-12-05（Asia/Taipei）｜同轮续：871b4fe同窗双固定有理原门在暂存commit先根全文核，再更新main并逐字回读；实际z单位质量、指定ell的−2阶、Mellin r₂/r₃的p²/p精度、原κ全阈值及真实C非零均已付。继续源与低band边界预算，不停在此等价式。04:27终端重试仍502，API确认根/课题README blob均未变；每小时真实pull期限保留。

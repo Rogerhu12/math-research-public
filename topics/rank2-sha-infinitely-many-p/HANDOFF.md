@@ -6,7 +6,7 @@
 
 固定一条 $E/\mathbf Q$，证明秩至少二，并证明无穷不同素数的整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限；固定有限族后抽屉允许。局部条件、有限计算、相对群和非零矩阵本身都不完成。
 
-[任意行组前完整交接](HANDOFF-before-arbitrary-packets-20261205.md) 逐字保存上一交接及全部旧档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md) 保留每个原问题。不要重做已登记输入。原生写入再次遇到磁盘满，随后终端offline；已保留完整稿并API逐条提交，继续数学与恢复重试，不把API读写当作真实pull。
+[双固定有理系数前完整交接](HANDOFF-before-two-fixed-coefficients-20261205.md) 逐字保存上一交接及全部旧档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md) 保留每个原问题。不要重做已登记输入。原生写入再次遇到磁盘满，随后终端offline；04:27终端仍502、API核两README blob未变；已保留完整稿并API逐条提交，继续数学与恢复重试，不把API读写当作真实pull。
 
 ## 原门与新共同矩阵
 
@@ -29,13 +29,7 @@ $$
 
 ## 指定尾端矩阵与真实边界
 
-[原四主列16位](notes/2026-12-05-a-common-nonzero-minor-with-four-original-columns-and-sixteen-local-factors.md) 已根全文核：同一非零minor在 $p\equiv1\bmod24$ 普适至少8位、真坏至少16位，$C=\operatorname{lcm}|24a+j|$ 归一把额外标签成本降到 $O(M)$，无CRT。
-
-[明确删最高四辅助列](notes/2026-12-05-the-four-highest-auxiliary-columns-in-the-original-sixteen-factor-matrix.md) 已根核，7a94799b0e4f81a2dd21484f014ce00467b35eb4。$V$ 为完整三角辅助、$Y=V^{-1}U$，删 $n-3,\ldots,n$，$n=4M+4\Delta$。原导子确实足以压过辅助逆核；最近原极与四个不同节点给显式尾端Vandermonde，所以这个指定minor最终非零，arch为 $O(M)$、分母为 $O(M\log M)$。每个幸存列只需一个 $(24+\varepsilon)n$ factorial尺度，不能按整个 $R$ 阶粗成本计。
-
-真坏还给所有实际位置 $Y_{a,0}\in p\mathbf Z_p$、$\Delta_q^dY_{a,0}\in p^5\mathbf Z_p$，$1\le d\le3$；$d=3$普适已成立。末band去掉Euler积分后是原 $g$ 的dilate离散谱加固定 $F$ 的移位谱，但必须保留前面三band的完整有理边界向量及其分母。当前horizontal继续这一边界和更短的同窗标量，不能把三角重写当净收益。
-
-更早[共同实际边框](notes/2026-12-05-one-common-nonzero-border-for-a-window-of-actual-bad-primes.md) 已给同号非零和每个tagged坏素数一位，其 $10(s-1)\log n_0+O(s)$成本仍在；[最小一侧校准](notes/2026-12-05-a-fixed-one-sided-calibration-and-the-minimal-central-border.md) 的全部原值/cofactor恒等式也已付。
+[四列8/16位](notes/2026-12-05-a-common-nonzero-minor-with-four-original-columns-and-sixteen-local-factors.md) 与 [明确最高四辅助列](notes/2026-12-05-the-four-highest-auxiliary-columns-in-the-original-sixteen-factor-matrix.md) 均已根核。$Y=V^{-1}U$ 的指定四尾行由原最近极Vandermonde保证最终非零，arch $O(M)$、分母 $O(M\log M)$；每列仅一个 $(24+\varepsilon)n$ factorial尺度。真坏给 $Y_{a,0}\in p$、$\Delta_q^{1,2,3}Y_{a,0}\in p^5$，而第三差普适已成立。末band可恢复原离散谱，但前面三band的完整有理边界仍必须计。更早一侧校准/共同边框的完整公式与费用见逐字交接，未取得净预算。
 
 ## 固定秩零薄源、真实单位分支与两原块
 
@@ -57,11 +51,20 @@ $$
 
 [保两原行的projective矩阵](notes/2026-12-05-a-projective-euler-matrix-for-the-original-rank-two-curve.md) 已根全文核，911907fa84b406c8622bcd1b9f6e568891ea0061。行 $n=u,\ldots,u+2d-1$，列为 $R_nx_a^n,P_nx_a^n$，$R_n=b_{-,4n}$、$P_n=-2(-64)^{4n}b_{+,4n}$。仅在arch分析提 $R_n$，有限处不除moving分子。实际谱minor $T\sqcup q_0T$ 下三角非零；正式Dirichlet差分固定域及最小范数壳给固定 $T$ 的连续非零平移有界缺口，未给随 $T$ 的统一界。一份Vandermonde给 $-6s^2\log s-3s^2\log\log s+O(s^2+su)$。列节点的CM分母和双alternants按同一归一逐项计；标准清分母本身未闭净预算。global与integral接续同一两块的真实整格和ordinary各角色，不能把中央条件当每个minor降秩。
 
-## 仍保留的其它输入
+## 完整原门的两个固定有理系数
 
-[固定秩二曲线对](notes/2026-12-05-a-rank-two-quadratic-pair-with-complementary-primitive-poles.md) $y^2=x^3+1680,\,x^3+210000$、同导子315、全ordinary同步、两个半包等距、双行 $11-a-k$ 对普适 $7-a-k$、Norm1/13非零全部已付，原Cremona表及CLS/DD直接核。半密度收益仍须付同大导子成本。
+[同窗两个有理数](notes/2026-12-05-two-fixed-rational-coefficients-for-the-entire-original-test.md) 871b4fefe300c55e4a05805ef967723eb8f3827e 已根全文核、main逐字回读。取 $r=2,F=t^6,z=17/y^2$，三band三角 $V$；$I=S_2$ 上固定 $\ell^t=\boldsymbol1^tV_{II}$，其余为零。令 $U_{d,v}=f_j^v(a)/(6a+j)^{d+1}$、原点零，$Y_{d,v}=V^{-1}U_{d,v}$，以及
+$$
+ A=\ell Y_{0,z},\ B=\ell Y_{1,z},\ C=\ell Y_{2,g},\ J=\ell Y_{3,g},\quad
+ K_0=C/A,\quad K_1=J/A-CB/A^2.
+$$
+$M_z(0)=-(1-\pi^2\epsilon^{-2}/p)/3$ 对全部大split $p$ 为单位；真实2-torsion迹已证。$W=V^{-1}e_{(0,0)}$ 满足 $v_p\ell W=-2$，于是 $v_pA=-2$，无逐素数选择或CRT。若 $\Phi_v(x)=M_v((p-1)x/p)$、$\Phi_g/\Phi_z=r_2x^2+r_3x^3+\cdots$，实际整格给 $K_0\equiv r_2\bmod p^2$、$K_1\equiv r_3\bmod p$，所以同一全ordinary窗口
+$$
+ v_p\kappa_p<4\iff v_p(K_0+pK_1)<2.
+$$
+真whole坏给 $K_0\in p^2,K_1\in p$。原最近极与末band几何和证明 $C\ne0$，$A$ 在含素数的窗口确非零。全部前两band边界仍在；当前高度 $O(M\log M)$ 对条件收益 $O(M)$ 未闭。后续只追真实成本，不能把更多等价读数当主存在门的进展。
 
-完整 $C_q$、R1122–R1134同原线norm/cap和whole群、R1135原点深度、Gaussian全部原函数、R1145/R1146精确分母、raw Hankel领先量相配及conditional块、有限Hermite和strict LT全部见open与逐字旧档。不能回到已消的局部缺口；主存在量词未闭时接着做原open，不以阶段报告停止。
+固定秩二曲线对、完整 $C_q$、R1122–R1134 whole范数/cap、R1135点深度、Gaussian全函数、R1145/R1146分母、raw Hankel与所有旧输入，完整记录见open、逐字交接及其旧档链；仍开放的任务不撤销。
 
 ## 规则和真实同步读点
 

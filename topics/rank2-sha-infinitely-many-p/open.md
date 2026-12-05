@@ -58,3 +58,8 @@
 [真实单位tame分支](notes/2026-12-05-many-actual-tame-branches-have-a-unit-rank-zero-denominator.md) 给每大split $q$ 至少 $c_dq/\log q$ 个实际访问单位类，任固定 $6\mid d$、含24。非trivial两处精确Gauss关系给非零support上总 $v_\mathfrak q\le(1/4+o(1))M$，因此至少 $(3/4-o(1))M$单位；适用时还有逆角色双单位对。尚不能把此数量当所有秩零分母整或全Iwasawa lambda界。
 
 [真实projective两块](notes/2026-12-05-a-projective-euler-matrix-for-the-original-rank-two-curve.md) 用 $R_nx_a^n,P_nx_a^n$ 从有限处完全避开逐项商的moving分子。指定谱minor和固定标签的连续平移有界缺口非零已付；一份薄Vandermonde有 $-6s^2\log s-3s^2\log\log s$。当前必须同时付显式列节点分母、选择随标签增长的非零起点、坏中央条件在同一矩阵的真实额外整除。双alternants不能在两种归一中重复记收益。global与integral在此同一矩阵接合单位角色；horizontal继续指定尾端的实际边界与低阶标量。
+
+
+## 原完整判据已降到同窗两个固定有理数
+
+[双固定有理系数](notes/2026-12-05-two-fixed-rational-coefficients-for-the-entire-original-test.md) 已完整发表并根核。$r=2$、$F=t^6$、$z=17/y^2$ 的同一三角矩阵和指定短末band functional 给固定 $A,B,C,J$，$K_0=C/A,K_1=J/A-CB/A^2$。原真实2-torsion迹使 $M_z(0)$ 在每个大ordinary split素数为单位；同一个 $\ell W$ 恰有 $-2$ 估值。因此全部窗口有 $v_p\kappa_p<4\iff v_p(K_0+pK_1)<2$，无需非异常条件、Fermat非零、CRT或按p选functional。whole坏还各给 $p^2\mid K_0,p\mid K_1$。原最近极确使 $C\ne0$，分母 $A$ 由真实局部阶保证非零。当前缺口仍是这同一个非零有理数的 $O(M\log M)$ 高度与 $O(M)$ 整除收益；前两band的完整边界不能舍去。

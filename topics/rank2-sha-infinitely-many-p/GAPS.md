@@ -158,3 +158,6 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 [固定五次tag的任意r](notes/2026-12-05-arbitrary-fixed-packets-with-a-fifth-power-tag.md) 已给所有普通窗的同一非零minor、普适2r和whole坏4r；[明确顶端minor](notes/2026-12-05-the-four-highest-auxiliary-columns-in-the-original-sixteen-factor-matrix.md) 的非零与单factorial列成本也已证明。剩余是实际factorial/低band边界与arch预算，而非再找抽象nonzero completion。任意completion可能自动含更多普适整除，r增长的常数不能省略。
 
 [两原块projective矩阵](notes/2026-12-05-a-projective-euler-matrix-for-the-original-rank-two-curve.md) 不再逐项除rank0导数分子。其明确谱minor、连续非零平移和薄Vandermonde均成立；但列标的CM分母、双alternant同一归一及真中央条件的矩阵位置仍须付。[大量单位分支](notes/2026-12-05-many-actual-tame-branches-have-a-unit-rank-zero-denominator.md) 和精确两处Gauss估值是新的实际整格输入，不自动控制未访问分支、大分子素数或全Lambda零数。
+
+
+[同窗双有理原门](notes/2026-12-05-two-fixed-rational-coefficients-for-the-entire-original-test.md) 已排除“仍需按p选择、非异常rank0分母、Fermat quotient非零、泛functional或特征零非零”这些局部缺口。实际 $K_0\ne0$、$K_0+pK_1$ 精确保全部原四位。剩余是原源及两个较低band的真实高度：现有上界 $O(M\log M)$，条件整除只给 $O(M)$；单靠calibrator自身的 $p^{-2}$ 极不能再次净计两位收益。
