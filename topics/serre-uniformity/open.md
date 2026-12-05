@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1908](results/R1908-original-CM-character-quotient-and-two-actual-local-point-reads.md)：原整个m部的最大CM特征商已精确分支；s=2原点经本原BT商和真实负前驱的两CM局部读数恰张成pW/p²，指定非CM点类仍为p²阶。最小格对齐由原负前驱的指定数字判定，未给全局CM指数上界。 负前驱仅为局部点；原全局除法须经完整Tate格和实际最优CM商继续。
+
 [R1907](results/R1907-original-four-CM-short-window-and-complete-beta-tail.md)：原四CM的同一K_p给无除p的约p/6短窗；固定k₀的绝对常数保留。完整beta有理式与原多项式之间的全部3k−1个尾极已明确，原二挠平移不保持尾零集，不能由完整beta值直接排原双碰撞。 尚需原两短窗全大素数不能同零；原三个必要零、独立(r,p)及全部E覆盖仍在。
 
 [R1906](results/R1906-original-full-type-anticyclotomic-character-and-denominator-support-test.md)：所有原p本位类型及全局指数1/3都给双深反圆分p主角色；p导子恰p^(2h)，实际Tate位惯性恰p^(2h−t_q)，有限虚单位系统精确判环类角色可解。给任意固定有限分母支撑造无限不合格K；但h=1时一个可自由选的辅助q总能修复抽象系统，甚至保任意固定分点层全裂。原实际分母仍是必需输入。若反圆分塔无扭且p|h_K，则实际候选须h=1、j非整且有t_q=1；类数素于p时固定支撑系统可自动。未排任何大p的全部数据。
