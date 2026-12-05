@@ -361,3 +361,10 @@ root完整审1551ea4956755fcb5b30fae57922ad81aac9af9b；亲读Montgomery–Vaugh
 root完整核global e47d5c3f705fadf75115754f29a654ba03c92156；original独立全审通过。两个fixed dyadic/old向量、class number、moving local p^(2−j)/(p−1)²、ordinary stabilization、完整primitive Fourier等式、正有理常数的全split局部平方及Chebotarev下降、cycle整数解与mean递推全部核。固定b_d²与原F全阶桥保留，没有从central NV或positive energy推出低位NV。
 
 R35小池已推0bae57e7f37307d9abbf8454e5f5f5a4104af012。global新私库API增量至f62d9305d938ac83b508e4a81c9d418dbdf52603，仅834/957的其他curve原首位/local-height更新，路线REPORT未变；不记真实pull。母Gram225383334和421b R56/R62的对象/缺口核查写入GAPS，无新结论编号。
+
+
+## 2026-12-05 06:24 UTC：R36 两行共同反射与首邻完整jets
+
+root全读4ded5c94d00b2d1faff0a53485b5fabd56dd771c，核dyadic/old J-sign用同local reference E1/E3、真实群环reflection、global norm square、energy偶、child ℓ权、finite rational interpolation及primary Hurwitz adjoint角。特别审V(g)=ΣτΦ(g t_old g_d)的乘法次序，作者确认left transport c→α⁻¹c，稿中加明示句；只在真正unweighted period处使用rank2中央零。没有把任意finite V_c评价叫toric period。λ偶复用旧421b R49/R62。
+
+R36核心bc3f9351a4fa8230a42b5ecd36cfd0b813183397及R35小池0bae57e7f37307d9abbf8454e5f5f5a4104af012已合报#85 7433323981、#84 7433324242、#86 7433324476。

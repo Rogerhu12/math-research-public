@@ -246,3 +246,5 @@ N_(2,d,p)是真原central-product范数，v_pN_2≤3等价λ(F)≤3。原F经R32
 ### R36 固定旧Φ的加权角和
 
 真实integer Θ_j及ordinary θ已经完整接回原usual读数。须证明无穷多个研究p至少一行s=[T²]θ非零；若s为unit则已知更强的整usual主部零。整数势的正energy与mean全精度公式本身都不提供该非零。
+
+R36 首邻 jet 公式在实际零点P_{c_a}(a*)=0取导数，权为真实principal角h_a和l_a；应利用fixed old-state之间的完整关系，不能把这些加权导数换成unweighted Hecke trace。共同反射、norm-square和even energy仅是已付结构约束。
