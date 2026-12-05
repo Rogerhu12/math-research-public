@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-fixed-free-actual-50-and-next-field-to-first-return",
+  "script": "contact_H060_soft_sync_H080_fixed_free_actual_639_search_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
+    "--registration-sha256",
+    "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "parameters/contact_H080_fixed_free_202_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "da100c5b2385a12997c92594dfe39d1534281cfb37602cc3f51916986f9def2b"
+  ]
+}
