@@ -252,3 +252,5 @@ R36 首邻 jet 公式在实际零点P_{c_a}(a*)=0取导数，权为真实princip
 R36 全深transfer已把原s任意精度交给首p+1 generators和I−K单位逆。h=1仍是完整未知首角和；算法可逆不等于输出非零。须从真实fixed Φ/两个old projections和p变动得出不能永久消失的算术制约。
 
 R37给真实全素正密度供给并可避小池exception，但仍缺它与原读数的等式。不得由全素正密度推split交集。底2的cyclotomic生成性与反圆分dyadic Artin=1分清；研究可移植的是Bachmann完整partial-fraction/short-support rank恒等式，而非终结论套名。
+
+R38真正coarse首邻energy的unit是跨p已付约束。若用父值再加权child以造增广unit，会改变单一原π₁,p的toric period（原trivial toric functional在所有test上恒零）；须证明保原读数的桥，不能靠额外父权直接命名为原s。

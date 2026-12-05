@@ -132,3 +132,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - R36 [全数字首邻递推补篇](results/R36-supplement-all-digits-from-norm-p-neighbors.md)：原完整P¹边界ordinary measure的true branch contraction，r阶矩列可除p^r；用p+1个norm-p Hurwitz generators、固定有限old states和O_d(ph)维可逆整系统，计算同一原s modp^h。保两axis、parent subtraction、4s和log²全精度；未证明任何跨p非零精度上界。
 
 - [R37](results/R37-positive-density-from-the-verified-base-two-determinant.md)（已证明，外部供给的加强）：从Bachmann同版已核Lean定量引理推出base2 non-Wieferich素数全素下密度至少1/54，每个倍8窗正比例；可去任何density-zero例外。该density是本稿人类证明，Lean终定理原先仅称infinitude。没有指定Gaussian split交集或原Robert读数映射，主目标未解。
+
+- [R38](results/R38-unit-first-neighbor-energies-of-both-original-old-projections.md)（已证明，中间结果）：两真实old-projected首邻平方和在每个充分大split p均为p-unit；准确非整平均常数由有限四类Φ、完整138/296旧向量与全det coset theta证明，附完整可执行精确核验器。保留tame未合并；未把该粗energy传给原θ二次读数。

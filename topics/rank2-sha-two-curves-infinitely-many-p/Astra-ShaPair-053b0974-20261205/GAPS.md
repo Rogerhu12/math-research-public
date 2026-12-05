@@ -294,3 +294,5 @@ R36 all-depth首邻收缩把层数指数枚举改为O_d(ph)未知，但h=1的指
 ### 新全素密度输入的限度
 
 R37在同一已核Lean定量余量27/2−13上证明base2非Wieferich下密度≥1/54及倍8窗供给。真原finite-support矩阵桥仍缺；只在split一半p照搬Bachmann原rank估计，下界减半而13的全分母费用不变，不能声称正盈余。若日后给两行共分母矩阵或全素桥，须重新付该项。
+
+R38对原fixed old函数的coarse首邻值已给∀大split p的unit能量，较仅高层μ=0具体；但未并tame与已合并principal θ的对象不同。实际第一principal增广恒零，额外插父权会成为顶点值乘积，不是同一原局部test的toric周期。

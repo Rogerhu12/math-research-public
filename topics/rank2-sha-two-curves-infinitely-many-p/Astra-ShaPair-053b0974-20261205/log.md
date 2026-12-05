@@ -380,3 +380,10 @@ root完整核813270536ad4ec70a72f95fa904de643c2419f21。完整P¹的两axes、μ
 root完整读源commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7 的Defs、Main1、Interp1、Asymp1及Bounds1全prime/arch定理，独立核global 8b338a999c21c5b7ec9dcc6a0752a35d1d860871：局部bad-q非零、不对good primes假冒rank亏、13.5−13、最大bad 1mod24的uniform AP PNT及lower-limit bootstrap都通过，得到1/54。补入倍8窗和cyclotomic/anticyclotomic dyadic区分。未称density结论已被Lean形式化，未补原Robert NV。
 
 R36两补篇b34bed312d5e903b3676473eaefae35a737b5086和1a0f657bcfd5228ede69a99b8e39c55baec00bf3已合报#85 7433380068、#86 7433380237。06:41终端仍502；私根blob f91824ac不变。global读私58ac777c的484/R500及834/R176均是其他curve且未给uniform原whole上界，route不变，非真实pull。
+
+
+## 2026-12-05 06:50:41 UTC：R38 两原fixed old首邻energy恒为单位
+
+root完整审3d2021eca6ed8423d6a9ddccaae565922db90e7f，独立运行其中精确有限代码：192 dyadic units四orbit各48，T3/T5/w、两Φprimary action、138/296完整W、root零、−22及四行6/−6/−6/6/零列全吻合。固定表以所有norm3、5、137、219的整quaternion和八单位轨道穷尽，非研究素数抽样。另逐项核coset theta每cusp常项、norm-one CRT等距、Γ1 fixed-level展开、specified-det PSL-product Schur与noninteger mean⇒p-unit。
+
+根亲读Martin作者稿§2.2 conductor定义（AMS核已刊373(2020)4523–4559）、Scheithauer原文Introduction/Prop4.3及Deligne Weil I原刊Th8.2，未用未刊黑箱。保粗energy和原principal s区别。R37 0a07012298564f8708f1ba88e992facbb7a0cade已报#85 7433602328、#84 7433602550、#86 7433602719。

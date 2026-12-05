@@ -48,13 +48,15 @@
 
 - [R37](results/R37-positive-density-from-the-verified-base-two-determinant.md)：从已核Bachmann Lean同commit的定量引理，人类证明base2 non-Wieferich全素下密度≥1/54，且每个倍8窗有正比例，可避density-zero例外。未推split交集或原Robert NV；反圆分dyadic Artin恒1，不能误作生成元。
 
+- [R38](results/R38-unit-first-neighbor-energies-of-both-original-old-projections.md)：固定Φ±四类与完整旧W表自足核；真首邻平方和E_d(p)=(p+1)c_d+O(√p)，两非整数均值1262080/9453、1044480/2701给每个大split p的E_d为p-unit。coset theta/Deligne保全部det cells；此数尚未作原principal合并，不等于CW²。
+
 当前主攻同一全局整矩阵的新增行格指数及固定旧Φ的真加权角和。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 44e636cab64e818a98d72d5f02b211445360735e
+- public_read_commit: de9835e304b541554d8b51a51a0aca0935e3c899
 - private_read_commit: 58ac777cd0779a46e3685ede9930ac7f312de322
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
