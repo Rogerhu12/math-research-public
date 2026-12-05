@@ -207,7 +207,8 @@ def read(point, weights):
 
 
 def general_tensor_terms(metric, coordinates, map_gradient, target_tensor,
-                         target_tensor_gradient, weight=None, weight_gradient=None):
+                         target_tensor_gradient, weight=None, weight_gradient=None,
+                         spectral_temperature=0., exponent_shift=0.):
     """Use one frozen general positive tensor G and its true two derivatives.
 
     target_tensor_gradient[n,i,j,a] is d G_ij / d y^a in the same
@@ -233,11 +234,28 @@ def general_tensor_terms(metric, coordinates, map_gradient, target_tensor,
     H = C.swapaxes(1, 2) @ I @ C
     white = np.linalg.inv(np.linalg.cholesky(G))
     K = white @ H @ white.swapaxes(1, 2)
-    difference = K - np.eye(2)
-    phi = .25 * np.sum(difference * difference, axis=(1, 2))
-    RHR = R @ H @ R
-    DH = .5 * (RHR - R)
-    DG = .5 * (RHR - RHR @ H @ R)
+    temperature = float(spectral_temperature)
+    shift = float(exponent_shift)
+    if temperature < 0 or not np.isfinite([temperature, shift]).all():
+        raise ValueError("Invalid fixed spectral penalty")
+    if temperature == 0:
+        difference = K - np.eye(2)
+        phi = .25 * np.sum(difference * difference, axis=(1, 2))
+        RHR = R @ H @ R
+        DH = .5 * (RHR - R)
+        DG = .5 * (RHR - RHR @ H @ R)
+    else:
+        eigenvalue, eigenvector = np.linalg.eigh(K)
+        error = eigenvalue - 1.
+        argument = .5 * temperature * error * error
+        with np.errstate(over="ignore", invalid="ignore"):
+            phi = np.exp(-shift) * np.sum(np.expm1(argument), axis=1) / temperature
+            slope = np.exp(argument - shift) * error
+        DK = (eigenvector * slope[:, None, :]) @ eigenvector.swapaxes(1, 2)
+        DH = white.swapaxes(1, 2) @ DK @ white
+        DG = -.5 * (R @ H @ DH + DH @ H @ R)
+    if any(not np.isfinite(v).all() for v in (phi, DH, DG)):
+        raise ArithmeticError("The full spectral penalty is not finite on this actual candidate")
     DH = .5 * (DH + DH.swapaxes(1, 2))
     DG = .5 * (DG + DG.swapaxes(1, 2))
     j, omega = point["chart_jacobian"], point["weight"]
@@ -249,7 +267,9 @@ def general_tensor_terms(metric, coordinates, map_gradient, target_tensor,
                      + omega[:, None] * reference_evaluation)
     trace = np.einsum("nij,nij->n", DH, H)
     point.update(
-        objective_kind="complete_general_reference_tensor",
+        objective_kind=("complete_general_reference_tensor" if temperature == 0
+                        else "exponential_full_relative_spectrum"),
+        spectral_temperature=temperature, fixed_exponent_shift=shift,
         relative_tensor=K, common_induced_tensor=H, target_tensor=G,
         target_tensor_gradient=dG, induced_tensor_objective_derivative=DH,
         target_tensor_objective_derivative=DG,
