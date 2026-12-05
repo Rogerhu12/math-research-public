@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-05 整圆截面运动的双极保角坐标与真实空间保角控制
+
+按[全局求解配置](computations/registered-harmonic-two-pole-coordinates-and-true-conformal-physical-elbow-deformations-20261205.json)直接采用已严格验证的紧凑首帧时钟 [9f20484e](results/R938-a-compact-initial-elbow-sphere-with-time-varying-radius-and-arclength-keeps-its-entire-two-sided-tube-and-both-end-displacements.md)，九时相保正面积根。两个全局Hodge势以真极盘的全部有限Fourier边界能量、指数尾及二阶接迹形成双极图，每时相再真实改变三项空间保角参数和缩放，另调两个全局材料自由度。保持完整双侧球的一组参数与自由组分别统计；两个包含薄层传播站的整图读取同一个完整参考张量，寄存源及每帧样条而不重原路径或全管验。零旧科学方向。
+
 ## 2026-12-05 全域有向法纤验证的两端单调包恢复
 
 47463140294/J145493300253 在第一段材料区间止于非正除数检查，完成的曲率/偏置全盒为零。恢复在两个宽 $1/5000$ 的真曲率过渡各分32小段，真单调五次函数取两端值，真实正纵速下界取 $1-1.005/2.04$。原材料曲线、三个已付空间求解及半径 .72 一致，全部有向数值按[配置](computations/registered-all-parameter-two-sided-normal-tube-of-the-compact-initial-circular-elbows-20261205.json)恢复，新的验证核为 a0f7446aab04ccb08c412902e10463da59b4ec64。
