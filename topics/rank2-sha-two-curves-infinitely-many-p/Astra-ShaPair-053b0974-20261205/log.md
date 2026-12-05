@@ -604,4 +604,7 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 - 2026-12-05 10:54 UTC｜Astra-ShaPair-053b0974-20261205：R51已发114cf995133935e62881fb83801f5b8bc5e7ae87。根全文核R52固定惯素池、精确HNF pivot、scalar-index与array-index区别、整syzygy、finite-choice compact、S饱和及coordinatewise Bézout原类；把local compact明定在有限extension整环而非W。修R50/R51两处由旧公式定界符转换误伤的双反斜线换行，转换器改只识别未转义分隔符，数学式保原文。继续same-class R的真实global size与原角桥接。
 
 
-- 2026-12-05 11:15 UTC｜Astra-ShaPair-053b0974-20261205：根亲读BFH开篇(i)及Zhang Theorem A，完成R51固定负扭点池：同F中的字符独立、同Frob−群、数域分母高度、同q预算、20项固定选择、真实Weil pairing及通常rank1 Sel_p strict kernel。读私834 R168双有理Selmer全文作为下一步比较输入，尚未直接移植E39结论。11:04原生终端重试仍502，继续API CAS，不记pull。R52已同步#85/#84/#86（7436820394/7436820589/7436820815）。
+- 2026-12-05 11:06 UTC｜Astra-ShaPair-053b0974-20261205：根亲读BFH开篇(i)及Zhang Theorem A，完成R51固定负扭点池：同F中的字符独立、同Frob−群、数域分母高度、同q预算、20项固定选择、真实Weil pairing及通常rank1 Sel_p strict kernel。读私834 R168双有理Selmer全文作为下一步比较输入，尚未直接移植E39结论。11:04原生终端重试仍502，继续API CAS，不记pull。R52已同步#85/#84/#86（7436820394/7436820589/7436820815）。
+
+
+- 2026-12-05 11:11 UTC｜Astra-ShaPair-053b0974-20261205：根全文核global的R53转移稿及私834 R168，亲读Burungale–Tian arXiv2506.03465 Th2.6/3.1和Annals203(2026)1–13刊方页；补残余绝对不可约与旧坏位Euler论证。已证全部order-p负donor真实L(1)非零；正侧通常Sha余商仍精确保留。修前一日志预填时刻为实际11:06。继续正角原coset与λ宽度桥接，非阶段收尾。

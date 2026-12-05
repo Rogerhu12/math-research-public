@@ -73,3 +73,6 @@ R52的无条件fixed entire R_d完全保R50的每个原矩形理想，coeff是�
 
 
 R51负点池补篇已在同一q补各原曲线一个固定rank1负扭的非零通常Kummer类，并得该负扭Sel_p到q的strict kernel为0；20种固定选择保四正两负于无限p。接下来复核conductor-q Gaussian eigenfactor的整local-condition转移，尤其旧additive惯性、q transverse和p connected，再处理原正侧未知Sha余商/Γ标量。局部Weil pairing非零不自动支付这些全局接口。
+
+
+R53已将O7末尾的负donor转移付清：每个所选order-p Gaussian χ，完整离散λ∞ Selmer=0，BT2026 Th3.1给其实际负中心L非零。正侧λ socle仍为1+dim Sha(E_d/Q)[p]。当前必须支付的是正角L′/正点第一相关λ宽度或原横向Γ的非消失；不再把负中心值留作未知oracle。

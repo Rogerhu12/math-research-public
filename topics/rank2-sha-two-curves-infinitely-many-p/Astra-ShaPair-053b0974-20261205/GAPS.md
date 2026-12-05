@@ -441,3 +441,6 @@ R52把‘逐p可解是否能选一套全球相容原像’在有限成功假设�
 
 
 R51负点池把同q的真实rank1 donor局部输入付清：不同负扭在同一原曲线上的Frob−群形成固定独立pair，全窗短关系预算与原正pair相同。固定个别negative twist只在经有限选择的无限p子族保非零；density-one陈述属于两点pool，不偷换量词。原usual strict kernel=0已证，deformed λ∞ donor以及原Γ比较仍须完整转移核验。
+
+
+R53全局检查确实缩短一项：负rank1通常strict kernel已经通过每个实际旧/新局部条件转到全部order-p负Gaussian donor，再由已刊CM rank0 converse证中心值非零；无预设负L-value。原positive socle精确保1+dim Sha[p]，所以原rank2余商和Γ没有被消去。薄q的正导数、prime-to-p投影及λ宽度仍是准确缺口。

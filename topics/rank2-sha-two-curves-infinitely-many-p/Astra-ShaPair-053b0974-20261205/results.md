@@ -261,3 +261,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R51补篇：同一受控q的固定负扭点池
 
 完整证明：[固定负扭点池](results/R51-supplement-fixed-negative-twist-pools-at-the-same-controlled-primes.md)。BFH已刊主定理给两原各两个固定负rank1扭、old全部split，Zhang/GZ–Kolyvagin给其通常Sha有限。把每曲线两点放入同一biquadratic field的不同character空间，q处同落原E的Frob−1群（阶ph）；两点全灭则有O(√h)短关系，数域denominator norm全窗计数仍O(h²)。故R51同一相对密度一split p、同q同时保两原正行及各一负扭实际Kummer类。20种固定选择中一组在无限p保四正两负个别点；正负E[p]特征线的Weil pairing真非零，并给所选rank1负扭的通常Sel_p strict kernel=0。原全局类/比较标量及移动角λ首层仍另付，不以局部配对当Sha结论。
+
+
+## R53：受控同q上全部order-p负donor的真非消失
+
+完整证明：[全负Gaussian donor](results/R53-all-order-p-negative-gaussian-donors-on-the-controlled-packet.md)。将私834 R168 strict-kernel逐位转移到真实E137/E219：旧2,3,73,137、外负扭坏素、p connected与q transverse条件全部保整。每个order-p Gaussian角的负离散Selmer整个为0；已发表Burungale–Tian2026 Th3.1（根已亲读）遂给每个实际负中心L值非零，允许λ完全分歧及ray class含p。同一正侧socle恰1+dim通常Sha_d[p]，不删原余商。结合R51固定负点池，这在无限study p、同受控q同时供两原负输入。仍欠正角导数/原整宽度/横向Γ；没有以辅助twist的已证有限充当本题完成。
