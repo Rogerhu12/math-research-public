@@ -197,7 +197,7 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
-- [Endpoint tangent planes exclude eight separated cap fits](results/R939-the-two-endpoint-tangent-planes-exclude-eight-separated-screw-cap-poses-on-the-changing-equal-length-waist.md) The directed waist-to-cap turn losses exceed the 1-ppm ceilings by .0119571–.0331842 on four genuinely moving equal-perimeter waists; arbitrary free bridges are covered.
+- [Endpoint tangent planes exclude eight separated cap fits](results/R939-the-two-endpoint-tangent-planes-exclude-eight-separated-screw-cap-poses-on-the-changing-equal-length-waist.md) The directed waist-to-cap turn losses exceed the 1-ppm ceilings by .0119571–.0331842 on four genuinely moving equal-perimeter waists; arbitrary free bridges are covered. The eight new 11-parameter spin poses pass the finite tests; the selected pose has a proved all-time hard tube and an actual embedded closed extension whose independent terminal free-region curvature exceeds 405.
 
 - [The reverse cap-to-waist distance excludes six terminal poses](results/R939-the-original-gap-between-the-two-spherical-disks-and-the-waist-forces-a-full-diameter-of-rolling-clearance-at-every-new-pose.md) For this certified initial sphere every later cap must be at least .59254 from the entire waist. Six directed marked pairs force metric-error lower bounds ranging from .3603359 to .9420872 when the required thickness holds. Eight new fits passed both finite distance comparisons. One higher cap satisfies the .59256 clearance to the whole changing cylinder and both hard rolling signs throughout the complete time interval.
 
