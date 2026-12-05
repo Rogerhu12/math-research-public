@@ -224,3 +224,8 @@ literature全稿adbac51e89e7621b6a5f09c9372ad631d0098dde经根/global独立全�
 ### 2026-12-05 18:15:57 UTC — R85单个复嵌入界
 
 original原稿724c4b83c5d2d8d49f7afb8946a752f1ed57daa4经消息和共享staging交付，根与global逐式独审通过；核Weyl乘积正号、chirp、共同格指数与原范数。R86已native推fa5fad95b2ed601c9c7d7c48bf3e729010cba394，rebase读1d28d104，规则未变。
+
+
+### 2026-12-05 18:19:12 UTC — R87 原signed两轴公式
+
+original完整本地稿cd1980418cdcbd0a4e4f5983721aeb259242e9ce由根/global各自全文独核。根逐算Weyl交换符号、k∈2Λ消sign、S_j两次π相容、每个finite residue cycle的密网、非primitive点的四Gaussian恢复及c全部finite位。补篇house已native推39b0977f4c8be27f41e090f17c6502bd974bde81；保持跨p principal NV未证。

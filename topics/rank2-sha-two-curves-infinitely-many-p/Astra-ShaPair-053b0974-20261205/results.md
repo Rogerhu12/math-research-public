@@ -482,3 +482,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R85 补篇 — 每个原 signed cell 的全部复嵌入一致有界
 
 [完整证明](results/R85-supplement-a-uniform-house-bound-for-every-original-signed-cell.md)。同一原代数torsion值强制chirp $4c\equiv DB/A\pmod{p^j}$；真实Fourier变换是旋转方格上的degree $D=4d$ theta截面。共同指数 $p^j$ 子格上，全部Weyl平移正交，归一后 $L^2$ 范数等于原截面；固定小盘的均值不等式给 $|\sigma m_{a,j}|\le C_dp^{-j/2}$，故同一整数 $B_{a,j}$ 的每个复嵌入均一致有界。所有a及全部深度适用，原log加权和仍未由此证明非零。
+
+
+## R87 — 同一原截面的全深有号 Fourier 两轴互反
+
+[完整证明](results/R87-exact-signed-fourier-reciprocity-with-the-same-original-jacobi-section.md)。对每个充分大split p及所有j，真实原质量满足 $\bar\pi^j m_{a,j}=c_{d,p,j}P^{op}_d(aS_j)$，包括非primitive和零a；$S_j$ 是反侧除点生成元，$pS_{j+1}=\bar\pi_\pi^2S_j$。全部常数属于独立p,j的固定有限 $\mathbf Q(i)^\times$ 集，且 $c_{j+1}=(p/d)c_j$。证明以完整Weyl chirp构造真正有限Heisenberg算子，按模2D的有限周期与原annulus逐点比较，迫变换是原P本身；四Gaussian乘法恢复代数相位，Galois及各有限位消去任意常数选择。原principal和现在是真对侧同一截面带全部log权的和，未证明其非零。

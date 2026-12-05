@@ -674,3 +674,8 @@ AH的ordinary控制仅推两块数目，不偷设指数1；负同一rank1实际�
 ### R85 的逐点 Fourier 相位不可丢
 
 原arithmetic specialization的unit phase先由整数周期迫为q次根，再由Gaussian乘法唯一给quadratic chirp；旋转theta与固定L2范数依赖这个同一相位。没有对每cell任意选平方根，也没有改取正绝对值。其house界已付，principal加权和仍另需输入。
+
+
+### R87 的同一截面与同一相位
+
+G_alpha只凭finite Heisenberg先确定projective有限型，不能直接称原P的eigen。原annuli与coherent S_j在每个finite residue cycle的密除点网上才把相邻型连成同一P；r=1的scalar operator是anchor。恢复phase用integral norm代表和四指数gcd，随后全a Galois等变迫c在Qi。故有真实signed等式；主log加权和仍未排消。
