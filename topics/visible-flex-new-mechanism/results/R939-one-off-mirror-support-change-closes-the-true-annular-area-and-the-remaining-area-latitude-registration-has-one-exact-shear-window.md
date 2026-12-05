@@ -61,3 +61,37 @@ $$
 A continuously differentiable phase with derivative in this intersection at each $r$, and the prescribed constant values on the open collars, gives exactly the claimed spectrum everywhere. Conversely every such registration in the fixed cumulative-area latitudes obeys (3). For a $C^2$ material movie take the phases and charts of the corresponding regularity. At $\Lambda=1$ the equations require $g=G$ and one common shear $w=F/G-f/g$ at all angles. The determinant then supplies the remaining coefficient. For a relative error $\varepsilon$ in this equal-area gauge one may set $\Lambda=1+\varepsilon$, since its lower reciprocal exceeds $1-\varepsilon$. A failure of (3) leaves the option of changing the physical bridges or their material foliations.
 
 The [earlier released-cap construction](R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md) matched a different family's area forms by a relative Moser map. Equations (1)–(3) give the actual horizontal support change preserving the matched mirror curves and the two-sided remaining stretch budget of the present cumulative chart.
+
+
+## Moving the area latitudes as well as the angular labels
+
+There is a two-dimensional replacement for the one-function shear in (2). Start in the two area-coordinate cylinders, denoting source variables by $(x,a)$ and target variables by $(y,A)$. Both angles have period $2\pi$. In the mixed coordinates $(x,A)$ take a periodic function $\psi$ and put
+$$
+ a=A+\psi_x,\qquad y=x+\psi_A,\qquad w=1+\psi_{xA}>0. \tag{4}
+$$
+Take $\psi_A=0$ on both end collars and $\psi_x=0$ there when the lifts of the fixed angular markings agree. More generally $\psi_x$ may be an integer multiple of $2\pi$ on either collar. This accounts for a relative full turn while preserving the marked points there. The function itself may have different additive constants on the two collars. At fixed $x$, $A\mapsto a$ is a degree-one increasing circle diffeomorphism. At fixed $A$, $x\mapsto y$ is increasing and has endpoints zero and one. Both maps from the mixed cylinder therefore give global diffeomorphisms. Their Jacobians equal $w$, hence the map from source to target preserves $dx\,da=dy\,dA$ exactly. A $C^3$ function with positive $w$ gives a $C^2$ registration.
+
+Conversely take any smooth area-preserving map with these hard endpoints and $\partial A/\partial a>0$ everywhere. Solve for $a=a(x,A)$. Equality of the two Jacobians gives $a_A=y_x$. Consequently $(a-A)\,dx+(y-x)\,dA$ is closed. Its period around a circle is independent of $x$ and equals zero at $x=0$, where $y=0$. Its periodic primitive gives (4). A smooth isotopy through relative area-preserving maps can be divided into finitely many such factors: on the compact time interval the map between sufficiently close times is $C^1$ close to the identity. The single-factor characterization uses the monotonicity just stated. This factorization also avoids imposing one global angular monotonicity assumption on the end map of an isotopy.
+
+There is an exact two-residual test for the **physical** spectra. It remains valid if the densities used to form the coordinates were approximate. Write the actual source metric at $(x,a)$ as $(E,F,g)$ and the actual target at $(y,A)$ as $(e,f,G)$. Define positive $D_s=Eg-F^2$, $D_t=eG-f^2$ and $d=D_t/D_s$, and set
+$$
+ U=F+g\psi_{xx},\qquad V=f+e\psi_{AA},\qquad K=g e\, w^2.
+$$
+In the mixed coordinates the two metric matrices are exactly
+$$
+ B_s=\begin{pmatrix}(D_s+U^2)/g & wU\\ wU & gw^2\end{pmatrix},\qquad
+ B_t=\begin{pmatrix}ew^2 & wV\\ wV & (D_t+V^2)/e\end{pmatrix}.
+$$
+Their determinant ratio is $d$. The two components
+$$
+ R_1=\frac{K-\sqrt{D_sD_t}-UV}{\sqrt{K D_s}},\qquad
+ R_2=\frac{\sqrt{D_t}U-\sqrt{D_s}V}{\sqrt{K D_s}} \tag{5}
+$$
+satisfy $\operatorname{tr}(B_s^{-1}B_t)-2\sqrt d=R_1^2+R_2^2$. This follows by expanding $(D_s+U^2)(D_t+V^2)$ as $(\sqrt{D_sD_t}+UV)^2+(\sqrt{D_t}U-\sqrt{D_s}V)^2$. Thus the actual two generalized eigenvalues are determined without differentiating eigenvectors, including at a repeated eigenvalue:
+$$
+ \log\lambda_\pm=\tfrac12\log d
+ \ \pm\ 2\,\operatorname{arsinh}\!\left(\frac{\sqrt{R_1^2+R_2^2}}{2d^{1/4}}\right). \tag{6}
+$$
+Formulas (5)–(6) require the metric coefficients in the two chosen coordinate charts, including both chart Jacobians. A cumulative area model can make its own determinant constant while the actual $d$ in (6) still varies.
+
+For common true area coordinates $D_s=D_t=c^2$ identically. A relative tensor error at most $\varepsilon$ everywhere in (4) is then equivalent to the pointwise condition $R_1^2+R_2^2\le\varepsilon^2/(1+\varepsilon)$, for $0\le\varepsilon<1$. For unequal $D_s,D_t$ the relative bounds are instead obtained directly from (6). This supplies a uniform metric test for a full two-coordinate registration that can move the area latitudes. The two equations use only the first derivatives of $\psi$ to select the true points and its second derivatives to compare the two full tangent planes.
