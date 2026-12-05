@@ -291,7 +291,7 @@ def world_main():
                 if accepted is not None:
                     ir['definition']=save_definition(out,'normal-stage-'+str(stage)+'-iteration-'+str(iteration),
                         model,normals,a,old,c)
-                    ir['current_paid_fields']=save_complete(out,'normal-current',world,current,c,with_balls=False)
+                    ir['current_paid_fields']=save_complete(out,'normal-current-'+str(stage)+'-'+str(iteration),world,current,c,with_balls=False)
                 print('FINITE_CAPACITY_COMPLETE_WORLD_ITERATION',json.dumps(plain(ir),allow_nan=False),flush=True);write()
                 del J,A,H;gc.collect()
             row['complete_world']=save_complete(out,'normal-stage-'+str(stage),world,current,c);write()
