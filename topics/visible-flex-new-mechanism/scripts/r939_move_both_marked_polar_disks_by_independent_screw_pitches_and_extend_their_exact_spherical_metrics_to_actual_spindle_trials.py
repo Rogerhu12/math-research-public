@@ -128,6 +128,7 @@ def run(cfg,out):
     donor=offsets.Donors(cfg)
     with np.load('before/offset-world-1/new-spindle-0.npz') as f:coef=f['coef'].copy()
     base=[space.des.arrays(cfg['physical_file_template'].format(i=i)) for i in range(5)]
+    for source in base:source['whiten']=space.des.whiten(source['jets'][0])
     rep=dict(parent=cfg['screw_parent'],candidates=[],steps=[])
     def save():(out/'summary.json').write_text(json.dumps(rep,indent=2,default=lambda x:x.item())+'\n')
     def score(stats):return max(p['e']+.25*p['k']+1.5*max(p['ball'],0.) for p in stats)
@@ -135,9 +136,12 @@ def run(cfg,out):
     for k,plan in enumerate(cfg['screw_plans']):
         bounds=[certificate(donor,coef,plan[0],plan[1][i],i) for i in range(2)]
         actual=[];checks=[]
-        for source in base:
+        for iz,source in enumerate(base):
             trial,diag=change(source,donor,coef,plan,cfg)
             actual.append(trial);checks.append(diag)
+            progress=out/f'recovered-candidate-{k}-{iz}.npz'
+            np.savez_compressed(progress,**{key:trial[key] for key in ('s','u','times','jets','G','poles','pole_normals')})
+            rep['pending']=dict(index=k,completed_layout=iz,diagnostics=checks,certificates=bounds);save()
         stats=[wide.geometry(z,cfg) for z in actual]
         rep['candidates'].append(dict(plan=plan,certificates=bounds,six=checks,geometry=stats));save()
         print('SCREW_CAP_CANDIDATE',json.dumps(dict(index=k,bounds=[x['curvature_upper'] for x in bounds],
