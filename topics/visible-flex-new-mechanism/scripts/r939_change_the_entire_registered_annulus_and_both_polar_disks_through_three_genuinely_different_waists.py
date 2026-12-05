@@ -298,7 +298,10 @@ def optimize(f,c,hard,path,report):
             trial=c+factor*step;qmin,amin,mag=f.bounds(trial)
             if min(qmin,amin)<=.015 or mag>=.995:
                 attempts.append(dict(factor=factor,guard='coefficient bounds',q=qmin,a=amin,size=mag));continue
-            _,_,actual=loss(f,*train,trial,hard,False,shape)
+            try:
+                _,_,actual=loss(f,*train,trial,hard,False,shape)
+            except (ArithmeticError,np.linalg.LinAlgError,FloatingPointError) as error:
+                attempts.append(dict(factor=factor,guard='singular physical trial',detail=str(error)));continue
             if actual['energy']<old['energy']-1.e-10 and actual['min_jac']>.001:
                 c=trial;success=True
                 attempts.append(dict(factor=factor,accepted=True,actual=actual));break
