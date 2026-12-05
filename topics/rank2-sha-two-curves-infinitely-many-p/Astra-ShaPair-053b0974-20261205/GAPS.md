@@ -416,3 +416,8 @@ Hurwitz环中D^pR=a_pDR、扇区去常数、V^p=0和Bell式给D^pU=a_pDU；有�
 ## R46：nongenerating真实dilation的饱和native整组合
 
 完整证明：[真实整子格](results/R46-integral-combinations-across-nongenerating-original-dilations.md)。对任一ordinary研究p及m个b，删w个wild b后，r1/2的原Y_(b,r,d)存在可扩GL_m(Zp)的饱和整组合子格，余维≤w+r(τ(p−1)−1)+max(0,r−ord_T M_d)。真正χ(b)=1的集合只依赖χ的order；r1/2的负Laurent两项在同阶χ共用，故每order至多r个Zp线性约束。乘共同真实D_b乘积、用R45原annuli及所有正矩，证明这些组合就是同一fixed centered Y，未假设单个nongenerating Y整。全部native translation indices保同系数，full matrix局部GL基变换真实。r2在只知simplezero时仅再加一个principal条件；近满rank不能本身充当bad的额外收益，剩余列估值与全球净预算继续核。
+
+
+## R49后的准确缺口
+
+原P_(d,4i)及线性成本G_(d,i,R)已经逐个证明非零；不能再把原系数char0非零当作待付步骤。exact M′=0时G在p−1|4i的素数处有(R+1)(1+vp(4i/(p−1)))位整除，但此为稀的p集合，同一整数高度O(Ri log(Ri))。R48正Z现在对所有4|h非零；这不扩充单个h所能合法使用的研究素数。原2D全jet Čech格正在去除固定b生成条件，仍须统一ordinary支持无限。

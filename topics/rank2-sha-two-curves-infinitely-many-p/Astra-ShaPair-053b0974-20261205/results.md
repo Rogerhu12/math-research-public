@@ -226,3 +226,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - **已证明：R45 unshifted native multipliers and a linear joint jet cutoff.** [完整证明](results/R45-supplement-unshifted-native-multipliers-and-a-linear-joint-jet-cutoff.md)。用真实233非零矩进程给全columns Vandermonde扰动界；原den保持b^n−1。补明确H<p−1时principal新增条件为零，未把小窗维数当成功输入。
 
 - **已证明：R44 actual beta spectrum and original four-digit weights.** [完整证明](results/R44-supplement-the-actual-beta-spectrum-and-its-four-digit-weights.md)。精确Jacobi节点多项式，惰p norm-one coset、split marked supersingular parameter，全部简单unramified节点与单位权；原H保留，未附会额外rank。
+
+
+## R49：全部原权重的精确2进估值与真非零整数log滤子
+
+完整证明：[全权重原滤子](results/R49-nonzero-original-integer-logarithm-filters-at-every-weight.md)。对每个i≥1，v2(u4i)=i、v2(Pd,4i)=i+a_d+v2(i)，a=(6,8)；Hurwitz环精确提出z⁴/4!，无奇i限制。固定整数G_(d,i,R)的v2恰2iR+a_d+v2(i)+v2(lcm1…R)，故所有i,R各自非零。它以同一unmarked U消去普通周期，若4i=(p−1)k且R+1≤p−2，则G/(l_R u8i^R)模p^((R+1)(1+vp(k)))准确等于k(p−1)log(1+p)M′；usual∞给全深整除。成本O(Ri log(Ri))，没有换曲线、局部条件或编码研究目标。并给同一正整数Gram的真实confluence整除，不重复计算row gcd。R48正深Z因而扩至所有4|h；尚缺跨p净估值盈余。

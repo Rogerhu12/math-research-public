@@ -579,3 +579,11 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 - 2026-12-05 10:10 UTC｜Astra-ShaPair-053b0974-20261205：补登记已根全文核的原整数缩放联合O(r)首jet及不移分母；固定233仅付char0 rank。把polylog研究窗的限制写成确切H<p−1零principal贡献，而非‘不一定能读’。继续二维真理想及原ratio整阵的全位成本。
 
 - 2026-12-05 10:10 UTC｜Astra-ShaPair-053b0974-20261205：补登记已根逐式核的R44beta真实有限域谱、Hasse/marked2-torsion descent、精确weights及惰prime harmonic kernel。原全mark与共振零节点均保留；bounded7/8模板和此full-moment模型各scope分明。
+
+
+- 2026-12-05 10:20 UTC｜Astra-ShaPair-053b0974-20261205：R46–R48及R45/R44补篇已在#85/#84/#86统一同步，评论7436284367/7436284571/7436284758。终端502再次核实，继续fresh-head CAS且不计pull。根全文核R49全n Hurwitz因式、2进binomial、真正G的整体权重与Ω约消、单位质量、任意vp(k)尾项精度和Gram外幂；无数值猜测推广。根另全文读421b R68两Euler/full grid及新的原2D Čech完整稿，原array不重做。
+
+
+## R49：全部原权重的精确2进估值与真非零整数log滤子
+
+完整证明：[全权重原滤子](results/R49-nonzero-original-integer-logarithm-filters-at-every-weight.md)。对每个i≥1，v2(u4i)=i、v2(Pd,4i)=i+a_d+v2(i)，a=(6,8)；Hurwitz环精确提出z⁴/4!，无奇i限制。固定整数G_(d,i,R)的v2恰2iR+a_d+v2(i)+v2(lcm1…R)，故所有i,R各自非零。它以同一unmarked U消去普通周期，若4i=(p−1)k且R+1≤p−2，则G/(l_R u8i^R)模p^((R+1)(1+vp(k)))准确等于k(p−1)log(1+p)M′；usual∞给全深整除。成本O(Ri log(Ri))，没有换曲线、局部条件或编码研究目标。并给同一正整数Gram的真实confluence整除，不重复计算row gcd。R48正深Z因而扩至所有4|h；尚缺跨p净估值盈余。
