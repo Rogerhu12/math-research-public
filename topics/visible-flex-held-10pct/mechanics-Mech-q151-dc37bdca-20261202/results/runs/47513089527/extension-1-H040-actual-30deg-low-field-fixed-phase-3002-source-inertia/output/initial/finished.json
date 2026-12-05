@@ -1,0 +1,16 @@
+{
+  "contract": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+  "status": "actual_first_point_assessed",
+  "source_stationarity_both": true,
+  "result": "points/H150_h060_first5_canonical_F5/point_result.json",
+  "result_sha256": "6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65",
+  "field": {
+    "member": "points/H150_h060_first5_canonical_F5/states/a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542.npz",
+    "x_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+    "npz_sha256": "fa2ac8828b0e6002efa64a45e16ee8efc596551df138cda2e9d282bfa5518034",
+    "iteration": 7
+  },
+  "full_phase_history_complete": false,
+  "phase_density_convergence_complete": false,
+  "deformed_stability_assessed": false
+}
