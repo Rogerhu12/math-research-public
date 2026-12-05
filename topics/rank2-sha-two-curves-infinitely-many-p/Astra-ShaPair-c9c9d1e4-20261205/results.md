@@ -73,3 +73,5 @@
 - **R36（已证明，中间结果）**：[原CLS完整二次位的Taylor系数与全卷积](results/R36-the-complete-original-quadratic-cls-digit-from-taylor-coefficients.md)。逐模态计算实际centered L、J0、J1及J2整个端均值；原第一位精确为固定CM germ系数的循环卷积，旧pole Fourier再压回原带号P/P′。m=p−3精度及所有端项付清；首低模态单位不代替总迹非零，第二位谱未宣称。
 
 - **R37（已证明，中间结果）**：[完整点迹核上的原primitive二次读数](results/R37-the-original-primitive-quadratic-reading-on-a-complete-point-trace-kernel.md)。对充分大惰p取M=Φ₂p(p)，所有E₁[M]恰为Fp²p/Fp²点迹核；原norm角色、rad(M)导子和全部Gauss/Euler/period归一给真Θ首二次位。真Frob轨中1−O_d(p⁻⁴)各自贡献非零，整和仍可能抵消，未得usual成功。
+
+- **R38（已证明，中间结果）**：[原CLS共振补项的两位传输](results/R38-transport-of-both-cls-digits-at-the-missing-resonant-coefficient.md)。以真实零质量/log矩付Q₁的额外精度，奇异常移由整2×2矩阵无损传输(Q₂,πQ₃)。缺失bₚ₋₁的留数明确；补b将首位移至三次项，补7b/2则原完整两位测试乘单位。未将任意modπ提升当真值，也未证横向非零。

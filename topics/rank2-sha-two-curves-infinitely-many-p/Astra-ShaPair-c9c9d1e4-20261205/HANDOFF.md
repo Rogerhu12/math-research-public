@@ -10,7 +10,7 @@
 
 Banwait 2609.08431v1 A/B 是逐素二阶判据；regulator 单位本身不推 Sha 零，Lean仍有ClassicalInputs。CLS I/II给逐素判据、随p增长的界及有限表。Chang–Xiao 2611.38422v1为另一曲线的有限p；Kim 2609.15328v2 non-CM/large-image不适用；Castella 2204.09608v3 B需原类非零、C自身假设主部有限。openai/math 002余秩≤1及006扭密度不覆盖本题；新Castella–Sano、Calonge Fabregat仍有满像、Sha有限或非退化前件。未审外稿不作黑盒；指定RH/GRH Lean尚未调用。
 
-Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14仅用无条件固定Galois域Artin Th1.4/(1.15)。Schofer一般CM包可用，odd-D显式式不能直套Gaussian。Merel一般闭winding/Hecke级数已知，R33只登记指定raw Eis迹的精确匹配。R34的小生成元直接用已刊Pollack 1508.05035v2 Th1.1、DOI10.1090/proc/13432，不重证Burgess，不用GRH。更多核查见GAPS。
+Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14仅用无条件固定Galois域Artin Th1.4/(1.15)。Schofer一般CM包可用，odd-D显式式不能直套Gaussian。Merel一般闭winding/Hecke级数已知，R33只登记指定raw Eis迹的精确匹配。R34的小生成元直接用已刊Pollack 1508.05035v2 Th1.1、DOI10.1090/proc/13432，不重证Burgess，不用GRH。Bachmann 11/27 Lean 已由#85核；11/28三元有限zeta独立性新增已核主定理和CI仅标准公理，但没有原CLS桥，见GAPS。
 
 ## 已读来源、分工
 
@@ -50,18 +50,20 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 
 - R36 9ba6df7d：原CLS第一位全部非恒L/J0/J1模态及J2端均值化为固定CM germ的Taylor系数，给完整循环卷积；再按旧有限Fourier变换压回真实P与P′=[π⁻¹]P。Ω、移动除法多项式消去，原总量仍未知；只算第一位谱，不宣称第二位已完成。
 
-- R37：惰p取M=Φ₂p(p)、R=rad M，整个E₁[M]为Fp²p/Fp²点迹核；完整primitive权二次和精确等于原Θ_d,R首二次位。Gauss/Euler/period及非primitive零mask付清。1−O_d(p⁻⁴)真Frob轨各自贡献非零，所有轨总和仍未知。
+- R37 84ba83af：惰p取M=Φ₂p(p)、R=rad M，整个E₁[M]为Fp²p/Fp²点迹核；完整primitive权二次和精确等于原Θ_d,R首二次位。Gauss/Euler/period及非primitive零mask付清。1−O_d(p⁻⁴)真Frob轨各自贡献非零，所有轨总和仍未知。
+
+- R38：原零log矩给Q₁/π=Q₂/(2κ)−πQ₃/(3κ²) modπ²，完整奇异常移由可逆2×2矩阵付两位；共振bₚ₋₁的π留数1。补b后首位移到三次项，补7b/2则原全标量乘单位−13（modπ），实际非零仍缺。
 
 ## 正在推进
 
 R34后继续原完整加权trace；固定非零Fourier分量不能代替零阶总和。R35已固定一个短源，R36完成第一位的原全谱，继续真实完整卷积非零及原全奇模Cq整群迹；完整orbit天然除法函数已有至少全部节点数的度，不能据输入低度作恒等。另一局部代理继续R1原Cq的全局整格和真带号二次读数。
 
-GAPS含R34/35与同行增量，继续核R36/37。旧Bost/p-curvature输入的原jet与全算子差异、Gaussian逆级数分母和实际对数高度均已有登记，不重走。私q-bsd R4948给真CM单边全塔类群界：parity后λ≤2、两条λ总和≤5足够；仍无横向上界，既有Rubin/相对类群定理不补这一点。
+GAPS 3a552371含R36/37、同行及新文献。旧Bost/p-curvature输入的原jet与全算子差异、Gaussian逆级数分母和实际对数高度均已有登记，不重走。私q-bsd R4948给真CM单边全塔类群界：parity后λ≤2、两条λ总和≤5足够；仍无横向上界，既有Rubin/相对类群定理不补这一点。
 
 ## 同步、规则、环境
 
-2026-12-05：公库最近实际pull于00:57:26 UTC，77303a6e3175153b1df3f8b52489f66592be0934；私库00:49:13 UTC，eb141abde1e417f30d5a2927ccfc871fa83951f7。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
+2026-12-05：公库最近实际pull于01:29:37 UTC，a8baf33710615ba3afd5a7abbd86de1bba5f6bfa；私库00:49:13 UTC，eb141abde1e417f30d5a2927ccfc871fa83951f7。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
 
-native间歇502/超时/临时环境重置时，依根8/17 API顺推本会小文本；失败/API读点不算pull。00:49重建本会workspace浅部分克隆，两库pull成功；R36非快进后立即pull --rebase重推成功。01:05环境离线，01:11 exec探针502，继续API与推导；下次小时同步公01:57/私01:49前恢复重试。只动本会路径，凭据仅命令行环境，H<10KB、其他MD<100KB。
+native间歇502/超时/临时环境重置时，依根8/17 API顺推本会小文本；失败/API读点不算pull。00:49重建本会workspace浅部分克隆，两库pull成功；R36非快进后立即pull --rebase重推成功。01:05离线后用API推R37，01:25恢复；01:26公库pull成功，私库42秒超时未计成功，继续退避重试。只动本会路径，凭据仅命令行环境，H<10KB、其他MD<100KB。
 
-R35/R36已分别在#85评论7428740476/7428801191通告；R37已在#86评论7428796695预留。既往R20/R22–33及dyadic归属评论均已补齐；每个结论单独推送并通知对应issue。
+R35/R36在#85已通告，R37在#86评论7429147532通告。每个结论单独推送并通知对应issue。
