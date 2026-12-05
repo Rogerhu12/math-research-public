@@ -32,6 +32,9 @@ def marked_shear(T,N,II,G0,radius,budget,sign=1,reference_II=None):
     hesscost=(10/(3*np.sqrt(3)))*(3/11)**1.5*(8/11)**4*radius*np.linalg.norm(H,2)
     # Retain terms due to floating nonorthogonality of the two imported axes.
     ne=np.linalg.norm(e);op=np.linalg.norm(E,2);defect=np.linalg.norm(E.T@e)
-    cost=ne*(gradcost*op+hesscost*op**2)+defect*(np.linalg.norm(g)+radius*np.linalg.norm(H,2)*op)
+    delta=defect/ne
+    # In the taper term bound the nonperpendicular residual with |s|<=1.
+    excess=10*delta*np.linalg.norm(g)+5*radius*np.linalg.norm(H,2)*(2*op*delta+delta**2)
+    cost=ne*(gradcost*op+hesscost*op**2+excess)+defect*(np.linalg.norm(g)+radius*np.linalg.norm(H,2)*op)
     return dict(axis=e,first=direction,second=other,coeff=coeff,basis=basis,area=area,c=c,
                 desired=desired,before=np.array([small,large]),taper_cost=cost)
