@@ -1,0 +1,14 @@
+{
+  "name": "H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses",
+  "script": "read_H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.json",
+    "--sha256",
+    "589f73db78df28a8bedd1b8a7f703ddd9ddd7791d927aa290e8be6b3c22bb71f",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
