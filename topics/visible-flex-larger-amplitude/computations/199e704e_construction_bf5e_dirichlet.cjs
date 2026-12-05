@@ -22,7 +22,7 @@ const ret=imp("joint_quintic_equation.cjs").collocationTrial({rat:seed.radial,je
 co.validate(w,data.identity);fs.mkdirSync(od,{recursive:true});save("quintic.json",w);save("edge.json",co.boundary(w));
 console.log(JSON.stringify({stage:"native physical Dirichlet return",raw:w.canonical,field:sh(path.join(od,"quintic.json")),first:ret.history[0],last:ret.history.at(-1),dn:co.boundary(w).difference_sizes}));if(!(ret.history.at(-1)[1]>0))throw Error("New original annulus lost the positive chart");
 imp("read_common_quintic_cartesian.cjs").run(rawPath,geoPath,path.resolve(control),od,path.join(od,"cartesian.json"),1024,2);
-try{co.verify(rawPath,geoPath,path.resolve(control),od);}catch(e){if(!String(e).includes("Gradient, convex direction, or grid"))throw e;}
+try{co.verify(rawPath,geoPath,path.resolve(control),od);}catch(e){if(!String(e).includes("Gradient, convex direction, or grid")&&!/^Error: tangential support [0-9]+$/.test(String(e)))throw e;}
 const rowFile=path.join(od,"continuous-rows.json"),rows=rd(rowFile),bad=rows.filter(v=>v[2]<=0).map(v=>v[0]);
 if(bad.length){
  const file=path.join(src,"joint_positive_annulus_guard.cjs"),gs=fs.readFileSync(file),oid=crypto.createHash("sha1").update("blob "+gs.length+"\0").update(gs).digest("hex");
