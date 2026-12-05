@@ -1,0 +1,13 @@
+{
+  "source_script": "scripts/r939_certify_the_two_moving_spindle_caps_and_export_a_directed_three_variable_control_atlas_for_the_complete_cartesian_core.py",
+  "source_git_blob": "2763f6de035d34aea0595ed9c8250a8e43e8038e",
+  "dependency_blobs": {
+    "scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py": "760bf4210a60f982f381d41ec85fb7b80ccc34cd"
+  },
+  "source_run": 47495688726,
+  "parent_endpoint_certificate": 47496928525,
+  "source_movie_artifact": 15922350606,
+  "source_normal_fields_artifact": 15922961998,
+  "target_reach": 0.716,
+  "scope": "Enclose the complete positive-curvature hard disks and evaluate their separation for every time. Save directed tensor-product controls in time, radius and material angle for the Cartesian position and its first two meridional derivatives, with an absolute integer numerator error for each Fourier mode, coordinate and sine/cosine component. Add both spatial and temporal compact-correction slope estimates. Intermediate polar transition and whole principal curvature are separate."
+}
