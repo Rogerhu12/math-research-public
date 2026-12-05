@@ -31,9 +31,9 @@ class Time:
         for j in (4,3,5):
             angle=t*ar(q['q'][j]);self.rot.append((angle.cos(),angle.sin()))
         self.P=[t*ar(q['q'][0]),t*ar(q['q'][1]),ar(float(1.44))+t*(ar(q['q'][2])-ar(float(1.44)))]
-        if not(self.etu<ar(Q(999,1000))):raise ArithmeticError('Extend the meridian table to this latitude')
+        if not(self.etu<ar(Q(31,20))):raise ArithmeticError('The meridian table approaches a coordinate pole')
         self.D=512;self.zz=[arb(0)];self.bb=[arb(0)]
-        end=min(self.D-1,max(0,math.ceil(hi(self.etu)*self.D)+1))
+        end=max(0,math.ceil(hi(self.etu)*self.D)+1)
         for i in range(end+1):
             d=sq(interval(Q(i,self.D),Q(i+1,self.D)).cos());g=(1-sq(self.l)/d-H*(1-d)).sqrt()
             if not(g>0):raise ArithmeticError('The screw primitive left its positive branch')
