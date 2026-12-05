@@ -103,3 +103,5 @@
 - [两张有号宽环的真实空间改形与跨界距离势](results/R938-a-spatial-separation-potential-lengthens-the-two-signed-wide-bodies-while-retaining-every-hard-endpoint-jet.md)。两张固定参考的跨界短链增至1.408989和.968822，仍短于所需经长。
 
 - [The complete polar surface after 29 accepted spatial and material updates](notes/2026-12-05-47452158160-two-harmonic-area-fields-and-a-radial-conformal-search-on-the-complete-polar-surface.md) reached relative Gram errors .14910/.14884 and peak curvatures 3.3270/3.3331 on two layouts. The selected radial conformal factor was one. The two finite boundary forms gave an all-clock discrepancy above .0314.
+
+- [Two exact convex cones for the full angular label and reciprocal latitude radius](results/R938-one-fixed-material-foliation-admits-two-exact-convex-cones-for-the-entire-angular-registration-and-the-free-latitude-radius.md) characterize finite-amplitude registration on any prescribed regular material foliation and radial lapse. The conformal modulus is an affine constraint, and an explicit positive angular lift reduces the remaining error to a single shear and a scale.
