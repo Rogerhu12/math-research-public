@@ -438,3 +438,5 @@
 - [475112 原显式球两侧混领十四真峰邻域](results/R939-correlated-cap-and-body-jets-certify-fourteen-positive-volume-neighborhoods-in-the-two-moving-spindle-transition-belts.md)。全部十四个时空盒在半宽 .0004 下严证主曲率绝对值 <1.328156，两侧实测最大处扩至 .001 后分别 <1.357819、1.355713。
 
 - [独立实形闭合全接环面积，再以两次真面积累积确定剩余剪切窗](results/R939-one-off-mirror-support-change-closes-the-true-annular-area-and-the-remaining-area-latitude-registration-has-one-exact-shear-window.md)。紧支外截面修正保持两条完整镜经线，面积对首态的真实变分消去一个系数。两端同面积密度开领固定后，在所选等面积纬内只需角相位满足同一个双向速度窗，两本征值互逆。
+
+- [475107 冻结真实中帧的七组双材标球族](notes/2026-12-05-47510770156-two-forward-material-labels-and-a-physical-field-improve-seven-layouts-against-one-unchanged-induced-spindle-metric.md)。六网最大谱误差 .111707723，第七新网 .111211265，.716 两序异号球通过，连续端点位移和初径已有定界。
