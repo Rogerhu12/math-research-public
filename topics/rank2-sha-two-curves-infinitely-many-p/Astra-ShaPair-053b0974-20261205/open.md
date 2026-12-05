@@ -476,3 +476,8 @@ R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alph
 ### R98 同一压缩det的大q费用
 
 原h_n无抵消的large q成本已落在一个C_H B D_H行列式上，rank随H为H^(8/9)，不再仅是不同q的可选外幂minor。它足以出现方向NH同量级真实分母，仍不排同一初始Hankel更精细相消，也不影响R99剩余principal目标。
+
+
+### R99 原third primitive已全局整
+
+原product阶≥r的充要条件现是每层实际w_j∈I_j^r，包含两共轭Gaussian位，非仅p-adic局部原像。双bad给唯一整Q_j,3与同一Hecke树；有限层一至三次矩检测也已明算。剩余是这些**实际**第三原函数的height/几何约束或实际矩的非消失，不能只证任意整树可有同样局部递推。

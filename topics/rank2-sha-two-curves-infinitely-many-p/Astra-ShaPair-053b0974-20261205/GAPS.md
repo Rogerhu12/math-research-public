@@ -356,3 +356,8 @@ Mahler pairing先在每一strict weight disk选h，再用ST开盘半径作连续
 ### R98 压缩后仍是原quadratic费用
 
 小群例外乘积界先对所有split q成立，再从固定正密度AP扣除；未假GRH/Artin或Wieferich普遍性。整数压缩同时保留多数q，SZ系数可在Fp²而变量在Fp。p>2H使h_n及全部阶乘整，原m层单位另用R81。C_H,D_H可随H但不能随q；此仍非principal成功供给。
+
+
+### R99 双轴整性保相位与阶数
+
+反射ρ来自不同D_d的两原opposite generators，不能将它改成−1。η固定有限但不先假root of unity；只用除去固定支持后的双轴unit。r=4仅是product总阶条件，不等价两原各阶≥2。augmentation-zero primitive唯一且整，不继承W_j的固定house。I⁴矩检测为模N整式，并非普通复数矩精确为零。

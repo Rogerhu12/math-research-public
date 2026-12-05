@@ -356,3 +356,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R98 补篇 — 一个真正全局压缩det的大素数母数
 
 [完整证明](results/R98-supplement-one-compressed-hankel-with-actual-large-prime-denominators.md)。选一次固定新marker b；对每大H，N=⌊cH^(8/9)⌋，从同一真corner B[I,I]取整数entries≤16H的C_H,D_H，使同一非零Z_H=det(C_H B D_H)在q∈(2.1H,2.5H)的归一logden≳H^(17/9)。R81原m=(q−1)/2 target unit与marker inert给真反对角；八独立directions的小群例外Y^(9/8)/logH、one-shot Schwartz–Zippel保正比例q，不换q-dependent最后minor。arch O(NH)，direction≥(2−1/(ℓ−1))NH。该批p为quadratic nongenerator，未给principal或split-marker净矛盾。
+
+
+### R99 补篇 — 原principal树的双轴整原函数
+
+[完整证明](results/R99-supplement-bilateral-integral-primitives-of-the-original-principal-tree.md)。两真实S_d的不同degree因子给ρ=−219/137，精确反射barW_j(c)=η_jW_j(ρ/c)，η是固定有限S-unit集而非擅称Gaussian单位。原Mellin product阶≥r恰全部tame纤维和w_j∈I_j^r Z[i][G_j]；由π处有限measure、反射到barπ、其它位augmentation幂等逐位下降。双bad给原唯一augmentation-zero third primitive且保同一Hecke树。p>3时I⁴恰原一至三次矩模p^(j−1)为0及总和0；反射中心平方根使奇偶矩各落固定Gaussian直线。未给这些精确整条件的跨p失败供给。
