@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "name": "D150-return150-actual-iteration11-zero-face-history",
+      "script": "amplitude_D150_actual_zero_face_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_zero_face_history_step5_4f20805d.json",
+        "--plan-sha",
+        "4a791e3ee0e2a1fb89b0792dd6c0133029ec0e3785365e59b3b0a83dc52fee5b",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47419595031/1/D150-own-actual-zero-face45-and-original-outgoing-return-history/15906266130/fdab2b2251fc680215622a77c3025d9fa4e329c53be4d5c1c7442fe45dc5efa6"
+      ]
+    }
+  ]
+}
