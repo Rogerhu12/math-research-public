@@ -216,3 +216,8 @@
 - [Two free caps reach pole distance 7.30 in a complete spindle movie](notes/2026-12-05-47529311571-two-free-spindle-caps-reach-the-prescribed-pole-separation-while-the-complete-initial-metric-and-rolling-balls-still-fail.md). Four layouts against the actual fixed initial metric have maximum relative strain .22115–.22191 and positive two-sided ball penetration. The [first attempt](notes/2026-12-05-47528844342-the-superunit-spindle-needs-the-real-branch-of-the-incomplete-elliptic-integral-before-the-polar-response-solve.md) isolated the superunit elliptic integral before the velocity solve.
 
 - [Tilting the intrinsic polar disk of the actual moving-reference spindle](notes/2026-12-05-47529527658-tilting-the-intrinsic-spindle-disk-and-measuring-the-registered-two-moving-endpoints.md). Run 475295 tested four intrinsic poses and thirteen complete physical candidates. The small tilted disk gave a nine-mode ratio of 1.066664. A separate tilted disk gives an actual unmarked displacement above .075626, with marked error .60424 and positive ball penetration.
+
+
+## 2026-12-05 14:26 UTC：修正实体的逐格全谱材料结果
+
+[47527065421](notes/2026-12-05-47527065421-covered-spline-cells-and-full-spectral-material-steps-improve-the-repaired-rolling-images-on-three-independent-layouts.md)：7939点涵盖每个真材料格，14实际层使工作峰1.55905→1.26171，两原独网峰1.56289/1.56740→1.22907/1.24801；第三9506点峰1.30030。所有新六迹/模型保留。τ1/8同一无解模型被多求一次的12.06s已计入762.419s，后续无改变即停止重复层。物理曲率与1ppm共同g仍未过；下一固定475273新初体度量继续。
