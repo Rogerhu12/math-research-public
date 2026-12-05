@@ -4,8 +4,8 @@
 
 ## 同步与授权
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 09:39:16 UTC / 791c889eb3d28465e10bf825ea3b95543cd2e6ad**。
-私库最近实际终端 pull 为 **2026-12-05 09:39:15 UTC / a95f6e60b538cbe4563754d9bccf1432677773d3**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 10:05:11 UTC / 077df94cdf743efa1004b931e472e60979d662a0**。
+私库最近实际终端 pull 为 **2026-12-05 10:05:07 UTC / 37b58a6f78bdb675edd52cf4397e84114e6cba53**；QUEUE本会话/2026-12-02进行中。
 [Native102](notes/2026-12-05-native102-real-public-and-private-pulls-and-four-unchanged-files.md)fe9c30bd/6fbae744；47503243916 attempt2/J145628177721，push463a8012，09:41:46四文件在实际head复核同。下一实际pull绝限私10:39:15/公10:39:16 UTC，约10:10先排。保上两句自动接口。旧47338694090重试startup_failure空jobs后已换此新run；勿把空请求算pull。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立即真实pull--rebase再推，禁force。
 09:12无电脑/attach，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
