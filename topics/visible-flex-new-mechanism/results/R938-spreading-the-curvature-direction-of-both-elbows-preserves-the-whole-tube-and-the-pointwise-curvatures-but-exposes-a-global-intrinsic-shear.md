@@ -1,0 +1,54 @@
+# Bending both arms in space preserves the whole tube and both material principal curvatures
+
+Take the circular elbow sphere with radius $a=1.005$, bend radius $R=2.04$, turn $\Theta=2.14$, straight extension $.30$, central straight length $d$, and two smooth round caps of the registered construction. The initial pose has both arms in one plane bending toward the same side. Both arms may now change their bending **direction in three-space throughout their interiors**. The complete two-sided reach stays at least $1$ for every such choice. Every signed curvature distribution can be kept pointwise the same in one material chart. An integral of the intrinsic gradient of curvature still distinguishes a planar start from a spatially twisted endpoint.
+
+Let $s$ increase across the whole spine from the lower cap toward the upper cap, with $s=0$ at the middle. Set $\gamma(0)=0$, $T(0)=e_z$, $B(0)=e_x$, $E(0)=e_y$. With the existing unsigned curvature profile $k(s)$ on the two arms and zero on all straight pieces, develop an orthonormal frame by
+
+$$
+\gamma'=T,\qquad T'=k(\cos\beta B+\sin\beta E),\qquad
+B'=-k\cos\beta\,T,\qquad E'=-k\sin\beta\,T .
+$$
+
+The function $\beta(s,t)$ may vary continuously in time and smoothly in space. Keep it constant on both terminal straight extensions and caps. On the physical tube use the material position
+$X=\gamma+a[\cos(\theta+\beta)B+\sin(\theta+\beta)E]$.
+At each terminal glue the original whole cap by the endpoint rigid frame. Constant terminal $\beta$ just rotates its smooth polar coordinate. At the middle use the same developed frame on both sides, including both boundary jets. This constructs one $C^2$ closed immersion for every $t$.
+
+### Separation of every parallel layer
+
+On either half-spine consider two ordered points with total unsigned turn $\omega$ between them. The turn is bounded by $\Theta<\pi$ and $k\le 1/R$. If $\omega>0$, take as the projection direction the unit tangent at the **middle of the accumulated turn**. Every intermediate tangent has spherical distance from it bounded by the intervening accumulated turn. Thus the center chord projects at least
+
+$$
+R\int_{-\omega/2}^{\omega/2}\cos v\,dv=2R\sin(\omega/2).
+$$
+
+The cosine is positive. Any extra straight interval contributes positively. At each endpoint every vector in the normal disk of radius $a+1$ projects in absolute value at most $(a+1)\sin(\omega/2)$. Since $a+1<R$, those disks cannot meet. If $\omega=0$, projection on the constant tangent separates them by the positive arc length. A vector beyond the terminal center in the outward tangent direction strengthens the projection from an earlier spine point. The same estimates remain valid for the lower half, parametrized outwards from the middle.
+
+For the upper arm write $v$ for the accumulated unsigned turn from the middle and $z_c$ for the height of its center. Its outward unit tangent has vertical component at least $\cos v$. Until $v=\pi/2$, every normal disk of radius $a+1$ is therefore at height at least
+$d/2+(R-a-1)\sin v>0$. For $v\ge\pi/2$, integration of the same tangent bound gives $z_c$ at least the height of the original planar reference spine at the same arclength. On its descending branch the reference minimum occurs at the entrance to the cap and exceeds $2.016$ by the registered elementary endpoint bounds. Hence the full radius-$a+1$ disks there remain strictly above zero. The entire capped end, including offsets of magnitude at most $1$, lies within $a+.004a+1<2.010$ of its terminal center. Lower points obey the reflected scalar estimates. The middle vertical cylinder is separated from each curved arm by the same-half normal-disk argument extended along its straight axis, and from the opposite arm by the sign of height.
+
+On the tube, a parallel layer simply replaces $a$ by $a+u$, $|u|\le1$, along exactly the same normal fibers. The original cap has all of its signed meridian offsets embedded and strictly ordered. On its rounded generating meridian, the axial derivative at offset $u$ is $\cos\gamma_{\rm cap}(1+u\,d\gamma_{\rm cap}/ds)$, nonnegative until the pole and positive in the open part. The full cap therefore stays outward of its terminal disk, and its own signed normal foliation is preserved by each endpoint rigid motion. The preceding separation handles every cross pair and both signs. The result is an embedding with reach at least $1$ over the complete time interval. The compact planar starting pose keeps its original diameter bound below $8.060$, so $1>.1D_0$. [Rounded cap and underlying spine budgets](R938-two-rolling-rigid-elbows-preserve-the-complete-local-intrinsic-geometry-of-a-thick-sphere-during-a-large-motion.md)
+
+### One common material tensor with an explicit full-time error
+
+Write $H=1-a k(s)\cos\theta>0$. In these material coordinates the exact first form, its area density and its unordered pair of principal curvatures for the outward convention $dN=dX\,S$ are
+
+$$
+I_t=H^2\,ds^2+a^2(d\theta+\beta_s\,ds)^2,\qquad
+dA=aH\,ds\,d\theta,\qquad
+\{1/a,-k\cos\theta/H\}.
+$$
+
+The first derivatives follow by differentiating the position and the unit normal $N=\cos(\theta+\beta)B+\sin(\theta+\beta)E$. All the components away from the twist are exactly the original pieces, so these formulas also give a single pointwise Gaussian curvature field $K=-k\cos\theta/(aH)$ on the whole changing sphere, with its two congruent caps. The derivative $\beta_s$ may appear where $k=0$, including a straight middle without changing its flat metric up to intrinsic coordinates.
+
+For $\beta=\beta_0+t(\beta_1-\beta_0)$ choose one fixed reference $g=(I_0+I_1)/2$ and the original cap metric. In the coframe $Hds,a(d\theta+(\beta_{0s}+\beta_{1s})ds/2)$ put $v=a(\beta_{1s}-\beta_{0s})/(2H)$ and $c=|v|/\sqrt{1+v^2}$. The radial diagonal of $g$ in this coframe is $1+v^2$. Relative to $g$, the error matrix at $\sigma=2t-1$ has diagonal $-(1-\sigma^2)c^2,0$ and off-diagonal $\sigma v/\sqrt{1+v^2}$. Both Loewner inequalities with error $c$ follow from the two principal minors. For example, the determinant after adding $cI$ equals $c^2(1-\sigma^2)(1-c)$. The bound is attained at the endpoints for this reference. It covers every material point and time, and permits a nonrotational reference. For a change in curvature phase proportional to a nonnegative weighted cutoff, $\beta_{1s}-\beta_{0s}=\alpha(1-ak)\chi/\int(1-ak)\chi\,ds$ with $0\le\chi\le1$, the global error is bounded using $|v|\le a|\alpha|/[2\int(1-ak)\chi\,ds]$.
+
+The intrinsic gradient of $K$ supplies an independent distinction. On a curved tube section its squared integral is
+
+$$
+\int \left[\frac{a}{H}(K_s-\beta_s K_\theta)^2+
+                 \frac{H}{a}K_\theta^2\right]ds\,d\theta.
+$$
+
+The mixed term vanishes after integration in $\theta$ because $H,K_s$ are even while $K_\theta$ is odd. Compared with a planar start $\beta_{0s}=0$, an endpoint adds precisely
+$\int(a/H)\beta_{1s}^{\,2}K_\theta^2\,ds\,d\theta$.
+It is strictly positive if the bending phase changes on an open curved interval. The registered scalar profiles have enough piecewise regularity for this finite integral, with the same cap contributions. An exact intrinsic isometry preserves it, including when the material coordinates are free. Thus this entire pure circular-tube subfamily with a planar start and such an endpoint needs a true physical change for an exact common metric. This derivative-based distinction gives no numerical positive lower bound for a single $C^0$ metric comparison. The registered computation consequently releases the actual noncircular sections and axial positions at both endpoints, along with the intervening surfaces and two material labels. The separate continuous tube argument applies before those additional shape changes.
