@@ -55,6 +55,8 @@ c10197d91a9927e219ccfce1e5e4a8afdb756ea3
 14bef44c33fb7adef605f6350a35e02c2b9b759d
 36386b658660c1b541450e1066f287a7b62f06c2
 d900dfa2d9be67be1ea6c36c093ea27885ed17cf
+9629ca5c0601a7f0f2ee4e6e55d7086aadf625d9
+af114c8a27244e12ffd2833dcb5ad027a7e0dfb2
 
 
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
@@ -94,21 +96,16 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 - **原射线和保持旧腰二jet的路线已封存**：[全部实际回执/精确排除](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed峰约.006086；原射线47452750690的全114048盒及C²已付，但旧腰两轴精确K异号，所有从t³起的倍乘仍不能把腰当精确圆轨道，已取消此族自由A后继。旧47442378323仍在step9，必须收真实末态。
 - 旧[exchange](notes/2026-12-05-c9e73f4a-conformal-exchange.md)、[Hamiltonian](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)、[mobile](notes/2026-12-05-c9e73f4a-mobile-waist.md)实际失败及[mobile方向图嵌入](notes/2026-12-05-c9e73f4a-mobile-embedding.md)的通过范围，全run/状态/SHA/责任在各已读完整note；不再列为未读或重跑相同输入。
 
-## 已证内容的使用范围
+## 已证范围与完整既有责任
 
-- [R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)仅对原2228带固定10⁻⁸小标世界：D<2.566299、δmat>.51840466>.202D、δE>0、全时reach≥100000/389666>.1D。实际47445703598完整59片/支持已过。像差只由微小标记支付；新世界不能继承旧管证。
-- [R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)在原Γ、帽、外肩不动下，以H=1/256、w=2⁻²²七个有理片给正宽精确柱并保上述几何。正式47455340038/art15903418946全90696盒/79807叶/0未解，724701B几何SHA10f7c47a…，完整回执在原结果。
-- [R1313](results/R1313-scalar-gauss-residual-controls-a-closed-cartesian-shoulder.md)以真两端架和精确Codazzi，把有限Gauss残差转成C²闭合实物及全Gram/主曲率误差界；小F、嵌入、非局部reach仍须实求。
-- [R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)及[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)已给全时谱/圆作用和强C²焊接判据；R1305–1308的固定图排除及线性Codazzi在GAPS。原2228无等距圆不是所有新世界的1e−6误差下界。
+[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)仅原2228带10⁻⁸标：D<2.566299、δmat>.51840466>.202D、δE>0、reach≥100000/389666>.1D；公开59片全过，像差微小。新世界另核。
 
-## 其余活跃断点与完整责任
+[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)给同Γ/帽的H=1/256,w=2⁻²²真柱，47455340038/art15903418946全90696盒/0未解；[R1313](results/R1313-scalar-gauss-residual-controls-a-closed-cartesian-shoulder.md)给真实端矩下F控制的C²闭世界及Gram/曲率转移，小F与reach仍待。R1309/1310全时谱、圆作用及C²焊接，R1305–1308排除/线性Codazzi的范围均在GAPS。
 
-[本次压短前的完整H](https://github.com/Rogerhu12/math-research-public/blob/fe7015c5136e731c337292e3b2b6e3e11d4bbaae/topics/visible-flex-larger-amplitude/HANDOFF.md)逐项保所有原run/job/artifact/数值与未决；open和GAPS各条继续有效，未取消科学任务。
+[本批压短前完整H](https://github.com/Rogerhu12/math-research-public/blob/dc54b9f818fa228955091f3148e940149e78514d/topics/visible-flex-larger-amplitude/HANDOFF.md)逐项保全部慢势/bf5e/全谱Gauss/Bonnet及R1292–1303原责任、各已读note/run/job/artifact/失败/未知；只合重复导航，不取消任务或重跑旧输入。open和GAPS全部未决继续有效。
 
-旧[固定g慢势/宽周期](notes/2026-12-04-bbc97128-actual-shape-and-slow-potential.md)、[bf5e非零母](notes/2026-12-04-bbc97128-bf5e-nonzero-mother-scope.md)、[全谱Gauss/交叉帽](notes/2026-12-04-bbc97128-world-gauss-belt-step.md)、[Bonnet真帽](notes/2026-12-05-c9e73f4a-bonnet-cap-and-physical-waist.md)全部实际失败/未决责任仍在各note及GAPS。47234232998真.20内带外肩失败（谱.99979、κ233080）详接手说明，不重跑同图；R1292–R1303旧责任未取消。
-
-执行器断续失效；根8/17普通expected-head API保存不计pull，恢复即真pull/rebase并记录两README读号。
+执行器断续失效；根8/17普通expected-head API保存不计pull。恢复即真pull/rebase，逐次两README无差异的全读号均留上方；非快进持续拉后再推。
 
 ## 接着实际解决
 
-沿R1312真Γ柱联合整肩世界与连续|Kg|受控的新g，随后冻结全输入作真实精化；另一支原Γ/显式椭圆的全部H+r+真帽q正式47462135974两臂已成功返设计，但Gram约.117/.152且几何预算仍不合格，完整设计、两臂实际23条全回执与固定r/q/Γ真H空间精化入口见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。固定58e g主线的完整[切向伴随](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)入口直接续7add父，5步后材料增模再3步。必须在同一闭解同时补齐20%材料商、10%全时reach、像差、固定g精化和网格。Dsample仅下界，有限κ/法弦不是连续reach证。R1311固定小标已付非零像差和完整接缝，加入同一dB⊗dB保持已有Gram界；它不产生尚未求出的共同g解。
+沿R1312真Γ柱联合整肩世界与连续|Kg|受控的新g，随后冻结全输入作真实精化；另一支47464008808两臂真实固定g两级已success：原Γ .117188→.110433、ellipse .138840→.135554，曲率预算仍>11。完整回执与继续原Γ实际ef3f79父的主值交换/真再加密源码见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。固定58e g主线的完整[切向伴随](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)入口直接续7add父，5步后材料增模再3步。必须在同一闭解同时补齐20%材料商、10%全时reach、像差、固定g精化和网格。Dsample仅下界，有限κ/法弦不是连续reach证。R1311固定小标已付非零像差和完整接缝，加入同一dB⊗dB保持已有Gram界；它不产生尚未求出的共同g解。
