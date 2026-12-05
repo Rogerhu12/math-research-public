@@ -34,11 +34,9 @@
 
 全部完整证明见[结果目录](results.md)，准确剩余命题见[open](open.md)与[GAPS](GAPS.md)。已登记结论直接引用，以下保留当前接口。
 
-- R1–R31及补篇：通常Fitting、完整Robert/CLS标记、全角矩阵、fixed germs与第一étale层二次矩已整对齐。原CLS首位与pure CW是同一读数，不计两份独立约束；已付proof、分母和共振见结果索引。
-- R32及补篇：原product-push F为Robert反圆分特化的整unit倍，通常余秩δ给ord F≥2+δ；完整Gauss/old period比较后已刊Hsieh给μ=0。缺无穷p的原二次系数非零或λ≤3。
-- R33–R35及补篇：全三槽σ卷积与角det、真实positive integral spectra与norm、共同全局elliptic det及多数p最优阶小共同乘数均已付。N₂浅度≤3⇔λ≤3，λ偶及此时usual零是旧421b R62；全高层unit/正性不控指定首位。所有native整除、极点、分母及height不重复计费。
+- R1–R36及补篇：通常Fitting、完整Robert/CLS标记、fixed germs及第一étale层二次矩已整对齐；CLS首位与pure CW是同一读数。R32原product-push F为Robert反圆分特化的整unit倍，δ给ord F≥2+δ；完整Gauss/old period后Hsieh给μ=0。λ偶，λ≤3即λ=2时usual零；缺无穷p浅度。
 
-- R36及三补篇：固定definite整数Φ的Θ_j与ordinary θ完整接原F；整循环势mean读原s全部数字，两行有共同reflection、norm-square及even energy。首s由真实norm-p邻点jets给出；full P¹边界的收缩在p^h精度只需O_d(ph)未知。原s跨p非零仍未证；详见[结果目录](results.md)。
+- R33–R36保留全三槽卷积、真全局elliptic det、positive integral norms、最优阶小乘数、固定definite Φ的Θ_j及整循环势。高层unit/正性不控指定首位；full边界p^h精度可压到O_d(ph)未知。全部native整除/极点/分母/height见[结果目录](results.md)，不重复计费。
 
 - R37从已核Lean同commit的定量引理给base2 non-Wieferich正下密度≥1/54及每倍8窗正比例；尚无split交集/原Robert接口，dyadic Artin恒1。R38完整旧W与Φ±核验给两真首邻平方和在所有大split p为unit；未作原principal合并，不能当成CW²。见[结果目录](results.md)。
 
@@ -58,13 +56,15 @@
 
 - [R43](results/R43-the-two-fixed-jacobi-sources-as-signed-integral-squares.md)：完整原J_d=e_dP_d⊗P_d，固定P_d有整数导数，e=(1,−1)、b=(32640,23040)，P_d^(4)(0)=e_db_d。两原s是−e_d(P_d^(p−1)(0)/p)²/(2a_p barπ)。完整2、3处符号及根端两个J44整数证书已核；无穷p至少一个P_d导数估值1仍开。
 
+- [R43固定两源](results/R43-supplement-fixed-polynomial-sources-and-the-complete-common-divisor.md)：P137=U^137 A137(X)、P219=U^219 t A219(X)，X=(Σ/U)⁴，t²=1−X。完整整数表次数34/54已独立重算；gcd=X(X²−2X+5)。完整共同零除子为4[O]+[T]及两Gaussian 5核八个非零点，截面UD度13。余多项式互素不能替代移动导数NV。
+
 当前主攻R41同窗固定系数及实际rank/height比较，另继续R43两个固定单变量原源的移动导数浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: f94f8d3bd4a0759f09154cbe352ec44a8bad3568
+- public_read_commit: dae27cce227674f843038a460e115199f6ff59b5
 - private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

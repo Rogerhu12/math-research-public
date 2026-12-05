@@ -346,3 +346,7 @@ Hurwitz环中D^pR=a_pDR、扇区去常数、V^p=0和Bell式给D^pU=a_pDU；有�
 ## R43：两原固定Jacobi截面的带符号整数平方分解
 
 完整证明：[原Jacobi平方](results/R43-the-two-fixed-jacobi-sources-as-signed-integral-squares.md)。完整旧v_d,W_d,γ_y给固定J_d(z,w)=Σξ_yU(L_y)U(M_y)，精确有J_d=e_dP_d(z)P_d(w)，e_137=1、e_219=−1；P_d=(1/b_d)∂₂⁴J_d(z,0)，b_137=32640、b_219=23040，所有P_d^(m)(0)∈Z，固定且独立于研究素数。根端以BigInt从136/288个实际旧字独立算出J_137[4,4]=1065369600、J_219[4,4]=−530841600。证明保留2处Weil相位及219的惰3处：后者的三点Fourier各特征空间为一维，两个坐标旋转迫同一个真实有限Schwartz向量分离。通常原读数满足p|P_d^(p−1)(0)，2a_p barπ s_d≡−e_d(P_d^(p−1)(0)/p)²(modp)。待证仍为无穷p至少一个导数不被p²整除。
+
+## R43固定多项式与完整共同零除子
+
+完整证明及可执行重算器：[固定两源](results/R43-supplement-fixed-polynomial-sources-and-the-complete-common-divisor.md)。令s=Σ/U、t=s′、X=s⁴，则s²=1/℘、t²=1−X；实际P_137=U^137 A_137(X)，P_219=U^219 t A_219(X)。两张完整整数表次数34/54、content16/64，根端BigInt从全部旧字逐系数重算通过。其Q[X] monic gcd为X(X²−2X+5)，除content后的余多项式次数31/51、首项−2，在mod1009的gcd为1。D=Σ(z)²Σ((2+i)z)Σ((2−i)z)=U^12 X(X²−2X+5)；两源在T还各有一阶零点，所以完整共同零除子为4[O]+[T]及两5核的八个非零点，精确共同截面UD度13。余多项式互素不意味着原移动导数不会同时多一位p因子。
