@@ -1,5 +1,13 @@
 # results：最近结论与完整历史索引
 
+- [R939：完整乘积锥子集＋dual零扩展的严格有限证明](results/R939-an-exact-active-product-cone-solve-with-zero-extended-duals-certifies-the-unchanged-full-material-problem.md)：不需Slater；明确原全primal/dual条件及有限残差价，不把浮点门升级全域等距。
+- [R939：任意近等距圆周注册接近单相＋显式真短领能量](results/R939-a-near-isometric-circle-registration-is-uniformly-close-to-a-phase-with-an-explicit-true-collar-energy-error.md)：紧相位误π(k−1)/(k+1)；限定保持对应材圈，P1另付。
+- [475485九真时完整谱材料](notes/2026-12-05-47548559876-nine-actual-times-with-the-complete-material-spectrum-and-one-gated-real-layer.md)：9模型仅1原门过且真四网下降，完整130成员；剩八数值失败不冒几何排除。
+- [475505一次更严数值求解](notes/2026-12-05-47550510790-tighter-solver-settings-retain-eight-complete-finite-certificates-but-pass-no-original-full-gate.md)：八存量矩阵97.9957s，全部AlmostSolved，0接受，原2e−8门未放松。
+- [475512两个完整原模型由活动SOC过门](notes/2026-12-05-47551275460-two-complete-material-models-pass-every-original-gate-through-exact-active-lorentz-cones.md)：45新子锥18.4643s；755/965原SOC、全102969行KKT与完整谱均验。
+- [47553769590续已有pending锥再过四模型](notes/2026-12-05-47553769590-four-more-original-material-models-pass-after-continuing-only-the-saved-new-cone-constraints.md)：21新子锥19.436s，不重旧子问题；另二raw合格但状态未过，未接受。
+- [47553794545两真材料层四网均降](notes/2026-12-05-47553794545-two-full-spectrum-directions-give-actual-positive-material-layers-that-improve-all-four-layouts.md)：末work .884959/中τ7 1.186348，62.2872s/80466新点，完整family保三非零槽、同初g/物像。
+
 - [Nine yawed wide rolling centers and six positive-side contacts](notes/R939-nine-rotated-wide-rolling-center-surfaces-retain-their-two-hard-collars-and-six-later-frames-have-a-positive-side-ball-penetration.md) Six later frames contain a measured free-to-free ball violation. The terminal half-area gap is −0.03556.
 
 - [两种真实上帽刚转后的整面积与穿球实测](results/R939-two-rigid-yaws-of-the-true-upper-spindle-give-twenty-area-matched-wide-trials-and-produce-new-signed-ball-violations.md) 二十张完整外表工作面积都有根，独立积分最大差 .005123。初态整体直径严格界继续成立，终态两种旋转均出现穿球。
