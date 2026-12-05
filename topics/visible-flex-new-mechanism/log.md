@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-05 两全臂的Bishop方向与实际多时相改形
+
+[21个不同空间末态](./notes/2026-12-05-47468849233-twenty-one-spatial-bishop-endpoints-preserve-the-curvature-fields-and-select-a-one-third-error-complete-motion.md)后，以已保存的初态和九帧单一母度量继续。已付读数表明 $w=4.67$ 时完整参考误差 $.320151$。旧第一空间步的NumPy布尔量未写出，后继47469337657恢复原件，以有向包围验证末极弦并用二次角谐及更宽实体基求四个新方向。[全时管和逐材两主曲率](./results/R938-spreading-the-curvature-direction-of-both-elbows-preserves-the-whole-tube-and-the-pointwise-curvatures-but-exposes-a-global-intrinsic-shear.md)给物形保证，严格共同度量的真缺口由曲率梯度能量检出。
+
 ## 2026-12-05 新两整球族完成两独立物理布局
 
 [47467308664 的唯一收据](./notes/2026-12-05-47467308664-changing-the-spine-curvature-and-central-length-reduces-the-whole-sphere-metric-error-but-misses-both-intrinsic-targets.md)记录完整改形前后两组各九帧与所有恢复件；分别带来 $.98729$ 与 $.80873$ 的同度量误差。[连续几何结论](./results/R938-redistributing-the-elbow-spine-turn-repairs-the-measured-negative-curvature-basin-and-preserves-the-complete-thick-large-sphere-motion.md)已对零中柱增量一族付严格全时管与同末两位移，两个同事全文复核。全族共同度量与同一参考精化仍欠。
