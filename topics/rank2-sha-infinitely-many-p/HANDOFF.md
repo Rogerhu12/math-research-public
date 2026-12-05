@@ -47,6 +47,8 @@ $$
 
 - [R1161](results/R1161-the-exact-inert-content-at-every-size.md)：全部惰性 $q>17$、每个 $N$ 的完整 content 精确为 $2\sum_{i<N}\sum_{a\ge1}\lfloor i/q^{2a}\rfloor$；根与 global 独核。移动素数的同一主项也可一致控制。
 
+- [R1162](results/R1162-the-charge-prime-saturation-at-arbitrarily-large-orders.md)：同一单位模型有全阶下界 $c_N\ge2\sum_{i<N}L(i)$，且在 $N=N_0\,289^a$ 上精确取等；$17\le N_0\le289$ 来自原 seed 的微分阶。由保全部高位项的实际核消元得 $\liminf c_N/N^2=17/288$，不依赖预先计算的见证。
+
 ## 当前接续与公共验证
 
 专职 global 守原量词及真正横向输入；projective 继续同一个 Toda 的精确有限处整格与有符号复处费用；arithmetic 继续完整 Manin 尾项、真实低权 Katz 值及其指定素位估值。同一 $B_n$ 分子门、惰性精确内容、2/3 物理子式和17整格的完整证明正逐条登记；主目标继续要求原中央的真实额外收益。whole norm/cap、指定原点、Gaussian 原角及紧射线其它 open 均保持开启。
@@ -60,7 +62,7 @@ $$
 
 根 README 已完整读；每小时至少实际 pull，每次比根/题 README，有变只读差异并执行。每条结论即推，非快进立即 pull/rebase 再推，不 force；不改根 LOG；凭据只在命令行。新数学计算只用公开 Actions。子代理显式 gpt-6.2-astra / ultra，保持专职 global。单 md ≤100KB，HANDOFF ≤10KB，open 尽量≤30KB。终端故障时保存稿、退避恢复；API读写不冒充实际 pull。
 
-- 公开最后成功实际 pull：2026-12-05 20:13:17 UTC，读到 545328420260b75996c016800929b6fb8be2e7a1；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 公开最后成功实际 pull：2026-12-05 20:32:22 UTC，读到 9bcc17899b99c52d762eab02e126a3981bec1095；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后实际 pull 于19:06 UTC成功，读到9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README blob f91824ac60d4bc6180e9920d249caacfde83f714 与最初已读相同。QUEUE状态已推 d45895e97fa402276ce9c45b12c2aa352bdac6b5：“进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）”。
 
-- 最近 API 核查：2026-12-05 20:26:32 UTC，读到 1fafc5cf05593de806552e8377195ee5dcc72460；两README hashes与已读相同。终端离线期间此项不是实际pull；私库20:09实际pull超时、20:13重试离线，恢复后继续同步。
+- 最近 API 核查：2026-12-05 20:45 UTC，读到 bcd8a5f3fbcf4e91b6e5bf5b07b297552ad71ccb；两README hashes与已读相同，私库QUEUE本课题状态仍正确。20:39私库已转cone/sparse-index后实际pull，但执行端再离线、回执丢失，尚不记成功；公开本地R1162未推，以同内容API补交。恢复后核实并继续实际pull。

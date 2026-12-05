@@ -1,0 +1,26 @@
+name: Rank two charge-prime Toda saturation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/rank2-sha-charge-prime-toda.yml
+      - topics/rank2-sha-infinitely-many-p/scripts/check-charge-prime-toda.py
+permissions:
+  contents: read
+jobs:
+  unit-model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [S, H3, H5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts/check-charge-prime-toda.py
+          sparse-checkout-cone-mode: false
+      - name: Test the exact integer charge-prime bound
+        run: >-
+          python topics/rank2-sha-infinitely-many-p/scripts/check-charge-prime-toda.py
+          --source ${{ matrix.source }} --max-m 17 --precision 48 --verify-witness

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1162（已证明）**　[17 处的有限饱和见证与无穷阶精确增长率](results/R1162-the-charge-prime-saturation-at-arbitrarily-large-orders.md)。同一单位模型有全阶下界 $c_N\ge2\sum_{i<N}L(i)$，且在 $N=N_0\,289^a$ 上精确取等；$17\le N_0\le289$ 来自原 seed 的微分阶。由保全部高位项的实际核消元得 $\liminf c_N/N^2=17/288$，不依赖预先计算的见证。
+
 - **R1161（已证明）**　[每个阶数的原惰性内容精确公式](results/R1161-the-exact-inert-content-at-every-size.md)。对全部惰性 $q>17$ 和每个 $N$，精确内容为 $2\sum_{i<N}\sum_{a\ge1}\lfloor i/q^{2a}\rfloor$。新的交替阶乘格保全部高位项，两个进位的单位三角消元复现同一个核，原 Toda 完成整块归纳。whole 特有的额外收益仍须在指定特化取得。
 
 - **R1160（已证明）**　[17 处的精确临界半径和完整交替阶乘整格](results/R1160-the-exact-charge-prime-radius-and-alternate-factorial-lattice.md)。单位模型的真实半径降到 $1/288$；完整 $289$ 进位整格给 raw 导数、每个物理主子式及全多项式内容的有限阶下界。泛点内容至少为 $2\sum_{i<N}L(i)$。17 齐次因子只计一次，原高度上界的乐观二次常数仍严格为正。

@@ -129,3 +129,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1161 后的同对象缺口
 
 [每个阶数的原惰性内容精确公式](results/R1161-the-exact-inert-content-at-every-size.md) 已登记。对全部惰性 $q>17$ 和每个 $N$，精确内容为 $2\sum_{i<N}\sum_{a\ge1}\lfloor i/q^{2a}\rfloor$。新的交替阶乘格保全部高位项，两个进位的单位三角消元复现同一个核，原 Toda 完成整块归纳。whole 特有的额外收益仍须在指定特化取得。 主目标仍要求无穷多个不同研究素数上整个通常初级群有限。
+
+
+## R1162 后的原指定特化
+
+[17 处的有限饱和见证与无穷阶精确增长率](results/R1162-the-charge-prime-saturation-at-arbitrarily-large-orders.md) 已完整支付17单位模型的泛点内容。独立公开 Actions 以原 Abel raw jets 和有限环 Smith 消元核有限见证，证明不依赖测试。原 whole-primary 的额外收益仍需在指定物理中央读数上取得；一般内容饱和不决定它。
