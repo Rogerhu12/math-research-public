@@ -7,7 +7,11 @@
   "extra": [
     {
       "path": "scripts/r939_choose_five_widening_receivers_by_their_whole_angular_center_window_and_build_their_two_signed_physical_normal_offsets.py",
-      "blob": "00ce74bf18de0f1fd2e1d034e4415bd40096cfcf"
+      "blob": "976bba6ff395ca9c6003a5b6ebc53796a9781ea4"
+    },
+    {
+      "path": "scripts/r939_enclose_the_whole_initial_center_spindle_by_its_exact_highest_radius_at_the_true_physical_cut.py",
+      "blob": "1153ec84930798a5a5f3d107888f9df3f5c258c4"
     },
     {
       "path": "scripts/r939_fit_a_parabolic_rolling_center_between_true_horizontal_sections_and_round_both_negative_slope_jumps_in_physical_height.py",
