@@ -48,6 +48,8 @@
 
 ## 历史索引
 
+- [Unmarked displacement with independent horizontal centers](results/R939-the-changed-equal-perimeter-waist-and-two-original-rigid-disks-force-an-unmarked-displacement-even-with-independent-horizontal-centers.md) An all-direction interval certificate gives a terminal Hausdorff displacement above .08761090 at the original cap pose and .00744623 over the entire stated yaw and lift range.
+
 - [Twelve full surfaces with a single rigid positive disk at four times](notes/2026-12-05-rigidly-moving-the-entire-positive-disk-leaves-a-narrower-mixed-annulus-and-exposes-late-hard-distance-shortfalls.md) The actual disk metric is exact and the refined lower collar is within one ppm. The later four-parameter poses fail hard distance requirements.
 
 - [Four complete polar disk solves on the fixed repaired metric](notes/2026-12-05-the-first-height-solve-on-the-entire-positive-polar-disk-improves-the-real-metric-but-loses-ellipticity-in-the-free-collar.md) Changing the height and both planar coordinates improves the independent squared-stretch range. Ellipticity and full-tube tests fail on the actual positive free collar and bridge.
