@@ -1,0 +1,32 @@
+{
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+    "--registration-sha256",
+    "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H020_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+    "--resume-sha256",
+    "b876b842395aaf203cc84c469666e37437e184804ffe5076c7a086e10a980d10",
+    "--weight-plan",
+    "{task}/parameters/contact_H020_fixed_sync_actual15_restore_measured_36_interior_bands_4f20805d.json",
+    "--weight-plan-sha256",
+    "cb160ff60004738c411cb76840b487d08d0d3a58d2f899121f6a8664372ee7c8"
+  ],
+  "name": "contact-H020-fixed-sync-from-actual15-with-own-38-registered-pad-bands",
+  "script": "contact_H020_fixed_sync_actual15_restore_measured_36_interior_bands_4f20805d.py"
+}

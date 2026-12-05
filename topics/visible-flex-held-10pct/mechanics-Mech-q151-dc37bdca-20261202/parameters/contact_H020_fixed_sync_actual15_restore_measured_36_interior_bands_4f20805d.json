@@ -1,0 +1,98 @@
+{
+  "before": {
+    "case": "contact-H020-fixed-sync-first-return-from-actual-2-chronological",
+    "run": "47504220341",
+    "source_sha": "5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f",
+    "job_id": 145624796117,
+    "artifact_id": 15926233736,
+    "zip_bytes": 85739,
+    "zip_sha256": "181be4a6d65f49d0102c5b957276060bdc3684dc7f6145220107a5b57b659a4b",
+    "failure": "Different earlier source path",
+    "source_publication": "72a5d2866a8885bf5262072054346f1c20fc5557",
+    "manifest": {
+      "path": "results/runs/47504220341/extension-1-contact-H020-fixed-sync-first-return-from-actual-2-chronological/run.json",
+      "bytes": 8315,
+      "sha256": "203094a4836b8f8445c312318ea1205a61ea0e58ff3d3dd057fd710f9aa842b1"
+    },
+    "members": {
+      "source_path_progress.json": {
+        "bytes": 7256,
+        "sha256": "09921c41579687e6ccf7893c84052e2b1cdc57dee4e7b362f8a823669800dbce"
+      },
+      "reference_replay.json": {
+        "bytes": 11768,
+        "sha256": "f316cfe2e863684c4c3a0bb477d5824daee3f578ccac93b3399a8aa2f897f881"
+      },
+      "failure_select.json": {
+        "bytes": 1938,
+        "sha256": "255cc6d8a4c2803ee3861797703d64d7855523f403a9df57283294c2de9d8c68"
+      }
+    }
+  },
+  "bank": {
+    "run": "47494052375",
+    "case": "contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256",
+    "source_sha": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+    "receipt_path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/run.json",
+    "receipt_sha256": "14a49bdb8891b13fc20828bef63d14a9c787004a4557702d10fa64739dace01f",
+    "producer_solver_step": "success",
+    "artifact_id": 15924977513,
+    "zip_bytes": 5311940,
+    "zip_sha256": "6215c683006b907b5bbb7bd7009ae3a7eea7cfde3aa7527841844a36a1292e0f",
+    "index_sha256": "40013ab1187d32b9ec75486d813cfa1ddba2a53bf7e178a91cd7f4a70f7a8ffa"
+  },
+  "producer_resume_registration_sha256": "b876b842395aaf203cc84c469666e37437e184804ffe5076c7a086e10a980d10",
+  "reference_replay_sha256": "669826ba855a276879eec52c6c0a43e774de02bf4b127fdff8f202ead0443db9",
+  "owner_sha256": "68208bff3ba58044f5004e650f32a1f1e4b2e452ee27b4fbf372c696236ad05f",
+  "continuation_sha256": "7881650bed53802c0aca58c098e68f2f4117f62f3729ba59bb124ec33d401f99",
+  "own_centers_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+  "fixture": "fixed-sync",
+  "source_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "measured_difference_indices": {
+    "original_weights": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "fine_weights": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  }
+}
