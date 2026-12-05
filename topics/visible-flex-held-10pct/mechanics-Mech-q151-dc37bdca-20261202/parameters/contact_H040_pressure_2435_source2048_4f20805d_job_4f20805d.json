@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-soft-free270-2435-pressure-1024-to-2048-source",
+  "script": "contact_H040_pressure_2435_source2048_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_pressure_2435_source2048_4f20805d.json",
+    "--plan-sha256",
+    "03921f2b26b3d64b58c2146bbabc84643512d997a80a86f918f670cdc92f8753",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "14000"
+  ]
+}
