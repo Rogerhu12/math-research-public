@@ -144,7 +144,8 @@
     "scripts/r939_evaluate_the_closed_spectral_spindle_shape_layers_at_any_time_using_true_polar_clearances_and_both_material_derivatives.py": "b949eb7482c73c06dfeb04f2695a40524a196184",
     "scripts/r939_change_one_actual_initial_spindle_with_a_positive_radial_diffeomorphism_and_localized_normal_quadratics_continuously_in_time.py": "f876d42ad9397aa67520104f50426cdd8921c619",
     "scripts/r939_replay_the_entire_changed_reference_spindle_with_a_quadratic_intrinsic_cap_cover_and_both_motion_and_material_sources.py": "a115f9726f471b99e6f236441cfb433e623704de",
-    "scripts/r939_inspect_the_complete_early_physical_spindle_motion_and_find_curvature_extrema_between_its_initial_and_first_positive_times.py": "779169d925db2262a19468d05f44f76dbed39603"
+    "scripts/r939_inspect_the_complete_early_physical_spindle_motion_and_find_curvature_extrema_between_its_initial_and_first_positive_times.py": "779169d925db2262a19468d05f44f76dbed39603",
+    "scripts/r939_reduce_the_actual_initial_spindle_focal_peaks_and_recompute_all_eight_later_metric_errors_for_its_new_size_bounded_reference.py": "bd1ea4a5da2840ea562bc19ea74dbd94ac47dd34"
   },
   "hard_inputs": [
     {
