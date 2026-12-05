@@ -68,7 +68,7 @@ def projections(Ei,Ej,V,f,x,u,label):
     return sparse.hstack(mats,format='csr')
 
 def step(surfaces,fields,x,u,opt):
-    F=[tangents(s,f,x,u) for s,f in zip(surfaces,fields)]
+    F=[s.center_material_tangents(f,x,u) if hasattr(s,'center_material_tangents') else tangents(s,f,x,u) for s,f in zip(surfaces,fields)]
     G=F[0]['I'];n0=surfaces[0].w.delta.size
     sizes=[s.w.delta.size+(2*f.size if i else 0) for i,(s,f) in enumerate(zip(surfaces,fields))];total=sum(sizes)
     offsets=np.r_[0,np.cumsum(sizes)]
