@@ -62,7 +62,7 @@ $$
 
 [R1143](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md) 用 CW 原 Robert 函数的直接微分恒等式，已证明 $e_\omega\overline C_0=\mathbf Z_p e_\omega U(T)$。因此原门也可写为整个局部/Robert 商的长度至多3；$V^1/V^2$ 的特征部分恰多一层，适用于异常 $p$。这允许换用任何实际 Robert 生成元来给同一上界，却没有把一个未知局部指数消去。[Weil 配对笔记](notes/2026-12-05-the-finite-weil-pairing-and-the-original-log-lattice.md) 已给其与 $T_p/p^2$ 模 $p^2$ 的完整显式单位比较。
 
-Henrik Bachmann, *There are infinitely many non-Wolstenholme and non-Wieferich primes*（2026），§2–4，用整数、半整数调和端点差读取 $q_p(2)$，构造固定有理矩阵的坏素数秩降、独立 Vandermonde 检验与严格分母预算。这里的域、挠点和特征随 $p$ 变，尚无上述原子格条件导出同样固定矩阵秩降的证明；该来源不直接给新原 $\Sha$ 素数。[作者全文](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。
+Henrik Bachmann, *There are infinitely many non-Wolstenholme and non-Wieferich primes*（2026），§2–4，用整数、半整数调和端点差读取 $q_p(2)$，构造固定有理矩阵的坏素数秩降、独立 Vandermonde 检验与严格分母预算。新的 [固定域/区间同源迹笔记](notes/2026-12-05-a-fixed-field-hecke-trace-for-the-original-fourth-digit.md) 已消去变动的特征域：逆角色核将完整短对数写成 $B_p\in K$，固定 $dD_NB_p$ 全局整，显式小单位校准保原四位；整个 $(m,2m)$ 由同一有理函数 $G_m$ 的真实无权 $E[\pi]$ 迹给出。R1144 的缓增高接触仍使每个复嵌入对数大小 $o(m\log m)$。当前尚未证明这个实际固定族的坏素数矩阵降秩、非零和正净预算。旧任意校准障碍不能自动套在此新核上；但单个 $p$ 的小代理同样不足。Bachmann 的来源没有直接给新原 $\Sha$ 素数。[作者全文](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。
 
 ## 3. 平面路线：必须有独立约束，cap 不是矛盾
 

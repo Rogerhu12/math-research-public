@@ -76,7 +76,7 @@ $$
 [R1139](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md) 给同一固定 $U\in\mathbf Q(E)$，$D^p\log U=M\kappa_p$，且 $U-1$ 恰五阶、各极点至多二。新方向是其真正全部旧极点的 truncated-log/范数，而非新极点的替代 seed；总极重数1152不可省去。固定 torsion 值的 Fermat 非 Wieferich 是另一 tame 权，尚无转换。所有四中心 $g$ 值为零已付，普通第一积分与 Euler 第二积分须区别。
 
 
-[R1144](results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md) 已给原角色的实际高接触单极点生成元，完整四位对数近似的每个复嵌入对数大小可降为 $o(p\log p)$；不是省略总度，精确总度与缓增接触的统一常数均已付。可用固定素数区间的同一逆角色核把它转为真实无权同源迹，正在证明此固定族的降秩、非零及净高度。仅变 $p$ 的小数值或普通整数剩余代表不足；同 $j=0$ 秩四源也有全部通用结构，须保留原 E17 特有的非零输入。
+[R1144](results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md) 已给原角色的实际高接触单极点生成元，完整四位对数近似的每个复嵌入对数大小可降为 $o(p\log p)$；不是省略总度，精确总度与缓增接触的统一常数均已付。[固定域同源迹笔记](notes/2026-12-05-a-fixed-field-hecke-trace-for-the-original-fourth-digit.md) 已将整个素数区间由同一逆角色核转为同一 $G_m$ 的真实无权同源迹，固定整分母与原数值的单位校准均已付；正在证明此固定族的降秩、非零及净高度。仅变 $p$ 的小数值或普通整数剩余代表不足；同 $j=0$ 秩四源也有全部通用结构，须保留原 E17 特有的非零输入。
 
 ## 五、原其它分支保持开启
 

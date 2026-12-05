@@ -109,3 +109,5 @@
 2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜R1143 原固定单位与完整 Robert 特征子群整相等已单独发表；根直接读 CW 原 §3/(42)，核固定 smoothing、$\epsilon_0/2$ 及异常p的长度加一。Weil 配对笔记明确消形式周期及两位指标；主门仍欠无穷p的长度上界。归档交接并继续高接触真单位/完整矩阵。补全00:36–00:37七次非快进重拉的所有读点，规则均无变。
 
 2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜R1144 单独发表：同一原角色的任意高接触、单极点单位，精确degree及统一 $o(p\log p)$ 复估计；根读 BDG 正式 Th1.1 并核固定r的素数支持加强。继续固定区间的真实同源迹矩阵，不以单p小代理收尾。执行器再次reset/offline时保存完整稿并API同步，私库真实pull持续恢复，01:07规则与QUEUE核无变。
+
+2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜固定域/同窗Hecke迹笔记已单独推d3a1612c；根全核逆角色Γ、固定整分母、两核Weil单位及整窗奇性CRT。更新GAPS：特征域已消，剩同一真实族的rank/nonzero/净预算，不再沿用过时的变域阻碍。持续攻第一primitive整Taylor与CM格迹；环境offline/502中重试原生pull，API不冒充成功。
