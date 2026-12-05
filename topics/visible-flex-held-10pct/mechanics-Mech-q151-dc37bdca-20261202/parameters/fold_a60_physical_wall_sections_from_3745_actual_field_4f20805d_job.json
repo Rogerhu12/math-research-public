@@ -1,0 +1,18 @@
+{
+  "name": "fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks",
+  "script": "fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.json",
+    "--request-sha",
+    "95a3998ca7f6dbdfc6a95e419fdfc5e8f797acce965a5d883003c0cfc555fad2",
+    "--minutes",
+    "269"
+  ]
+}
