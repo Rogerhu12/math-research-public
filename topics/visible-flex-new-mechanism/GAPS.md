@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+47555793828 严格解决四组非零螺距、八张真标盘在同一时刻的盘内两号全对法球，统一半径 >.75740764，当前选中两端 >.79453191/.78673530。相邻袖口、盘间和外环的全管及 g 仍独立。[证明及有理数据](results/R939-the-eight-helicoidal-spindle-disks-keep-their-common-spherical-metric-and-two-sided-balls-throughout-every-pitch-history.md)
+
 47554745960 在 47553808309 的同一真实初度量上，将径向支撑延至距硬帽约 .0312 的袖口。两次各 23 个材料场、四个完整 PSD 模型与 28 个空间试幅，一幅获选。五网最大度量误差 .19986227、曲率 1.810995、相反两球穿 .02332556；原先控制不到的站仍有度量残差 .198240。五网均参与选取，全时连续管与共同度量仍待证。[实返](notes/2026-12-05-47554745960-material-first-and-second-jets-reach-the-polar-sleeve-and-reduce-the-largest-measured-spindle-curvature.md)
 
 [47553808309在一整体锥内实动初体和全家族](notes/2026-12-05-47553808309-moving-the-initial-reference-in-one-spindle-gram-cone-preserves-the-diameter-budget-and-leaves-the-largest-focal-peak.md)，新初位置最大移.002520、G0条目最大改.008024，安全球包含仍给D0<7.156448。新G0下五网谱峰.200218、真实κ1.848281、异向球+.023459。全几何与共同g仍未付，下一显式对症补上在原热点缺少径/角导的物理列。
