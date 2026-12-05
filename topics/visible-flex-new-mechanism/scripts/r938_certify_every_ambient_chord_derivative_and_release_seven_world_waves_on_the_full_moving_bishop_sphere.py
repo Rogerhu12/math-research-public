@@ -101,7 +101,7 @@ def main():
     cfg=json.load(open(sys.argv[1]));out=Path(sys.argv[2])
     zz=np.load('previous/recover.npz');z=old_data(zz['controls'])
     setup();ts=np.linspace(0.,1.,9);work=a.Family(ts[::2]);whole=a.Family(ts)
-    result=dict(previous_coeff_sha256=cfg['previous_coeff_sha256'],steps=[],parent_certificate=certify(z))
+    result=dict(previous_archive_sha256=cfg['previous_archive_sha256'],steps=[],parent_certificate=certify(z))
     def save():(out/'summary.json').write_text(json.dumps(result,indent=2,default=lambda v:v.item())+'\n')
     print('BISHOP_PARENT_CERT',json.dumps(result['parent_certificate']),flush=True);save()
     prev=a.observe(whole,z,cfg['guard'],.097)
