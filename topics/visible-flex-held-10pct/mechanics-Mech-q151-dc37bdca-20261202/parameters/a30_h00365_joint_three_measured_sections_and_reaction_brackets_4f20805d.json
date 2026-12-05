@@ -1,0 +1,50 @@
+{
+  "output": "results/source_receipts/a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.json",
+  "producer": "47464102611/1/fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/15913523988/eb465c55ed31a3980aa1f166153eea06bf7f7dee5731fb188a916d64ff7a45b2",
+  "source_sha": "c5ca487f78a847cfd1ffa19e4bb521f94c71d904",
+  "job_id": 145496551567,
+  "artifact_bytes": 1956493421,
+  "run_directory": "results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third",
+  "manifest": {
+    "bytes": 639644,
+    "git_blob_sha1": "20667fe54c95038273b21c158741a6c191e773a7"
+  },
+  "files": {
+    "identity.json": {
+      "bytes": 173,
+      "sha256": "b54fd051a7b4fe26fa6aac303ac711824373c051a1c63b91025ba220f1de9362"
+    },
+    "fixed_sections.json": {
+      "bytes": 29208,
+      "sha256": "ece285d87b74035ace55c83117e1229f933820129147d9273f0dd97e10935c4b"
+    },
+    "points/middle/G3/progress.json": {
+      "bytes": 18477,
+      "sha256": "460db101c386c03e353171471dfa89bb770c07379c72bc98ee381bca045e02ac"
+    },
+    "points/middle/G5/progress.json": {
+      "bytes": 16054,
+      "sha256": "69d83fd102367646f2d7c42e77d7e685e1e659379f5b7b8bcf7e0d8ffb7e80c8"
+    },
+    "points/upper/G3/progress.json": {
+      "bytes": 18478,
+      "sha256": "4590534e94342dfc4d19d4f3dd42d8a912884246d027330835963ba75b1a9b73"
+    },
+    "points/upper/G5/progress.json": {
+      "bytes": 16063,
+      "sha256": "11232b2e7755f773c8dfce91a3eae4d1b13270264502f4b2878295a5e53889f9"
+    },
+    "points/adaptive/G3/progress.json": {
+      "bytes": 17946,
+      "sha256": "d9dbd276b93cedd4b3691942940f32287967960ae05bcaedec5280ae617c4613"
+    },
+    "points/adaptive/G5/progress.json": {
+      "bytes": 16052,
+      "sha256": "4528fb4e09842f42c773f7b1dc991f46c8ae5332fee5abda77e9206e463d1abd"
+    },
+    "material_registration.json": {
+      "bytes": 21186,
+      "sha256": "36a3abcf5dcc4d016eacf17ac1affc4a2f525d22999093e37011e25b0485cfbe"
+    }
+  }
+}
