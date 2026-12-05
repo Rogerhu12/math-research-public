@@ -1,0 +1,69 @@
+{
+  "run": "47522775808",
+  "fixtures": {
+    "H060_compliant_sync": {
+      "rows": [
+        {
+          "index": 6,
+          "theta_deg": 29.999999999999996,
+          "G5_material_H_s": [
+            524.4150684709994,
+            503.05580859899965,
+            516.5011256099997
+          ],
+          "G5_material_H_total_s": 1543.9720026799987,
+          "current_direction_calls": 9,
+          "current_direction_time_excluding_G5_H_s": 647.7267611410007,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 201.25162473900036,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 4,
+          "chronological_solve_s": 5182.101024598001,
+          "independent_readback_s": 357.2422586169996
+        },
+        {
+          "index": 7,
+          "theta_deg": 35,
+          "G5_material_H_s": [
+            512.955142896999,
+            504.1719801349991,
+            489.20999733900135
+          ],
+          "G5_material_H_total_s": 1506.3371203709994,
+          "current_direction_calls": 11,
+          "current_direction_time_excluding_G5_H_s": 684.0612588019958,
+          "lower_rule_search_origin": "previous_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 0.005096883000078378,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 4,
+          "chronological_solve_s": 2716.2816433030002,
+          "independent_readback_s": 203.55393228699904
+        },
+        {
+          "index": 8,
+          "theta_deg": 40,
+          "G5_material_H_s": [
+            491.6042354780002,
+            489.46603590199993,
+            493.9592335690013
+          ],
+          "G5_material_H_total_s": 1475.0295049490014,
+          "current_direction_calls": 13,
+          "current_direction_time_excluding_G5_H_s": 778.7509544310033,
+          "lower_rule_search_origin": "current_low_rule_material_search",
+          "lower_rule_material_setup_or_lookup_s": 157.78744752200146,
+          "gradient_search_trials": 8,
+          "accepted_gradient_search_updates": 4,
+          "chronological_solve_s": 2928.032531539,
+          "independent_readback_s": 202.9914701680009
+        }
+      ],
+      "G5_material_H_calls": 9,
+      "G5_material_H_total_s": 4525.3386279999995,
+      "chronological_solve_s": 10826.415199440002,
+      "independent_readback_s": 763.7876610719995,
+      "material_H_fraction_of_chronological_solve": 0.4179904931259309
+    }
+  },
+  "scope": "The original Newton iteration time includes any material tangent constructed in that iteration. Subtracting its measured tangent time leaves contact assembly, step selection and actual G5 trial evaluations together. The separate readback time covers each node’s registered independent measurements."
+}

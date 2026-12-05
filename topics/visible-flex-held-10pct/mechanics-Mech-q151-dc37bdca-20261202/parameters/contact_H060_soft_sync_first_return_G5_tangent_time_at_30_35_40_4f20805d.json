@@ -1,0 +1,51 @@
+{
+  "run": "47522775808",
+  "source_publication": "c3630f61011532a1d4daa9cc8f3d41f616b4dee4",
+  "sources": {
+    "H060_compliant_sync": {
+      "case": "contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return",
+      "receipt_path": "results/runs/47522775808/extension-1-contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return/run.json",
+      "receipt_sha256": "1032f22fbb675dcb0d716b82fbc91522c547be8d07280cfacd4d62a3b49fa537",
+      "prior_count": 6,
+      "accepted_count": 9,
+      "nodes": [
+        {
+          "detail": [
+            "path_objects/6aa0f65afdfe399d7dc03ba01411fc9199528ba83afb5b4712d74d45e1eed3f2.json",
+            "6aa0f65afdfe399d7dc03ba01411fc9199528ba83afb5b4712d74d45e1eed3f2",
+            21336
+          ],
+          "timing": [
+            "node_time_006.json",
+            "f284f8ce4a3a1a86bf5a1638b76bab06bdc6ba6d56ff14916e55e7151c67b7f9",
+            425
+          ]
+        },
+        {
+          "detail": [
+            "path_objects/a1d51d1a799e47577397b187dfa1c2bbf392b9141eab0351f1ce0c7f96859c95.json",
+            "a1d51d1a799e47577397b187dfa1c2bbf392b9141eab0351f1ce0c7f96859c95",
+            21717
+          ],
+          "timing": [
+            "node_time_007.json",
+            "212598fd3c0336cca1a9cd78154d0b755b614a31d427452cae3072629f0b1eae",
+            413
+          ]
+        },
+        {
+          "detail": [
+            "path_objects/fd951deddda2534de4f5de50cb7129dd1fd1df928706f6e5e8cbf334c4c169c3.json",
+            "fd951deddda2534de4f5de50cb7129dd1fd1df928706f6e5e8cbf334c4c169c3",
+            21841
+          ],
+          "timing": [
+            "node_time_008.json",
+            "56fb355e4da37296ca04e9235e0d2fdf3efd34723b7c70e860f074b2e4146184",
+            408
+          ]
+        }
+      ]
+    }
+  }
+}
