@@ -1,0 +1,20 @@
+{
+  "name": "H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient",
+  "script": "amplitude_H010_one_low30_joint_field_from_actual_iteration95_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+    "--plan-sha",
+    "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647",
+    "--minutes",
+    "266",
+    "--max-steps",
+    "200"
+  ]
+}

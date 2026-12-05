@@ -1,0 +1,14 @@
+{
+  "original_archive_registration": [
+    "parameters/read_H010_actual_joint_low30_fixed_phase_source_and_material_responses_4f20805d.json",
+    "f7d3682d65736cfb41091749ffda5b72dedd2662f4e41a9a191c427180beabcf"
+  ],
+  "measured_state": [
+    "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H010_actual_joint_low30_readback.json",
+    "025747157e3d5c9cf8c9893cd9fccebb48f9eb0059d496fc1fd354ca8e601938"
+  ],
+  "search_memory": [
+    "scripts/amplitude_half_fields_original_BFGS_step_memory_4f20805d.py",
+    "38b610ce83b3ba88ad389bb27e82e5ff0175a44becefe41bd9b1992370f614a9"
+  ]
+}
