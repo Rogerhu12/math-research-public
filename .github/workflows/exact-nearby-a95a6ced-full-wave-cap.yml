@@ -1,4 +1,4 @@
-name: Exact nearby second-jet residual feasibility
+name: Exact nearby complete strong negative rim
 on:
   push:
     branches: [main]
@@ -7,24 +7,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
 jobs:
-  differentiated:
+  input:
     runs-on: ubuntu-24.04
-    timeout-minutes: 160
-    env:
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      PYTHONUNBUFFERED: '1'
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - script: 2026-12-05-a95a6ced-taylor-coefficient-defect.py
-            args: '4096 4800'
-          - script: 2026-12-05-a95a6ced-taylor-coefficient-defect.py
-            args: '8192 9200'
-          - script: 2026-12-05-a95a6ced-jet-majorant-navigation.py
-            args: '8192 9200 8 184'
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -32,15 +22,106 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-interval-input.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-raw-audit.cpp
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-taylor-coefficient-defect.py
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-jet-majorant-navigation.py
-      - name: Install the two numerical dependencies
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-compose.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-rim.py
+      - name: Exact waist and interval meridian
+        working-directory: topics/visible-flex-exact-nearby/notes
+        run: |
+          mkdir -p "$RUNNER_TEMP/strong"
+          g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -fPIC -shared 2026-12-05-a95a6ced-negative-jet-raw-audit.cpp -o "$RUNNER_TEMP/strong/audit.so"
+          node 2026-12-05-a95a6ced-negative-jet-interval-input.mjs "$RUNNER_TEMP/strong/input.bin" 8184 12288 131072 12
+          sha256sum "$RUNNER_TEMP/strong/input.bin"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: negative-input
+          path: ${{ runner.temp }}/strong/
+          retention-days: 1
+  slabs:
+    runs-on: ubuntu-24.04
+    needs: input
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        block: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-interval-input.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-raw-audit.cpp
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-compose.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-rim.py
+      - name: Numerical dependencies
         run: |
           python3 -m venv "$RUNNER_TEMP/jetenv"
           "$RUNNER_TEMP/jetenv/bin/python" -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0'
-      - name: Run the new differentiated test
+      - uses: actions/download-artifact@v4
+        with:
+          name: negative-input
+          path: ${{ runner.temp }}/strong
+      - name: Enclose all 1536 slabs in this interval
+        working-directory: topics/visible-flex-exact-nearby/notes
+        env:
+          BLOCK: ${{ matrix.block }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/rows"
+          start=$((1536*BLOCK))
+          stop=$((start+1536))
+          "$RUNNER_TEMP/jetenv/bin/python" 2026-12-05-a95a6ced-negative-jet-slab-check.py "$RUNNER_TEMP/strong/input.bin" "$RUNNER_TEMP/strong/audit.so" "$RUNNER_TEMP/rows/part-$BLOCK.npz" --start "$start" --stop "$stop"
+          sha256sum "$RUNNER_TEMP"/rows/*.npz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: negative-slabs-${{ matrix.block }}
+          path: ${{ runner.temp }}/rows/
+          retention-days: 1
+  endpoint:
+    needs: slabs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-interval-input.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-raw-audit.cpp
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-compose.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-rim.py
+      - name: Numerical dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/jetenv"
+          "$RUNNER_TEMP/jetenv/bin/python" -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0'
+      - uses: actions/download-artifact@v4
+        with:
+          name: negative-input
+          path: ${{ runner.temp }}/strong
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: negative-slabs-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/rows
+      - name: Compare the entire true root field and primitive
         working-directory: topics/visible-flex-exact-nearby/notes
         run: |
-          sha256sum 2026-12-05-a95a6ced-{raw-angle-taylor-residual-diagnostic,taylor-coefficient-defect,jet-majorant-navigation}.py
-          "$RUNNER_TEMP/jetenv/bin/python" ${{ matrix.script }} ${{ matrix.args }}
+          "$RUNNER_TEMP/jetenv/bin/python" 2026-12-05-a95a6ced-negative-jet-rim.py "$RUNNER_TEMP/strong/input.bin" "$RUNNER_TEMP/strong/audit.so" "$RUNNER_TEMP/rows/part-7.npz.rim.npz" "$RUNNER_TEMP"/rows/part-?.npz
