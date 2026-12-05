@@ -6939,6 +6939,14 @@
       "git_blob": "ef37382e412ee8b8ce449090ee99998c55f52aa4",
       "source_commit": "6048b80d66cae4ecf2649a4caea3d30d82922a75",
       "producer_script": "read_D150_own_full_and_retained_coarse_references_for_fine_controls_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47571135896/extension-1-read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors/run.json",
+      "bytes": 1912,
+      "sha256": "649667717d9a8a7fd8c796976bb7a34ff3b4f6400d398c6e02aa1693105a5c76",
+      "git_blob": "cca8029c9f672d8a68a14a353df161f62bee6e98",
+      "source_commit": "d62d640d271012563e37f8a11a9f9aea66c20a61",
+      "producer_script": "read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.py"
     }
   ]
 }

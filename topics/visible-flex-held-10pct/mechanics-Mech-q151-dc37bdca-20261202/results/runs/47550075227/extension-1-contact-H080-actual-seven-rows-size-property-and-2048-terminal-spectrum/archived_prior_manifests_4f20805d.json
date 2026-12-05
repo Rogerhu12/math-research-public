@@ -1,0 +1,8 @@
+{
+  "source_commit": "d62d640d271012563e37f8a11a9f9aea66c20a61",
+  "retained_current_manifest": "results/runs/47550075227/extension-1-contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1912,
+  "tracked_directory_before_bytes": 199818314,
+  "registry_sha256": "0ae6c389096c21abccbf5adf3a13ab44a1fd144694b0777c49346aee81e7a5ac"
+}
