@@ -4,8 +4,8 @@
 
 ## 同步、授权与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 03:07:26 UTC / f0226d1164b9ca13cc0b05357c348d8a166b3972**。
-私库最近实际终端 pull 为 **2026-12-05 03:07:26 UTC / 00ae845a2ff17e8d0b63470edc7d58504beada00**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 03:47:41 UTC / 6462357d7197736261dc7c40e902190cad47afdc**。
+私库最近实际终端 pull 为 **2026-12-05 03:47:38 UTC / 9aaa48e3e9ed51362bb1fd9d2a45765518131349**；QUEUE本会话/2026-12-02进行中。
 [Native87实际回执](notes/2026-12-05-native87-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)a850c551/c78e43bb，attempt37/J145519358039；push921b297a，工件15912137204。实际heads三README同、QUEUE本行同。**Native88已于03:25:19请求，J145526283727排队；实际pull尚未发生，绝限04:07:26 UTC。保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF立即真实pull--rebase重推。
 无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久GLOBAL/GAPS、exact真大肩、cap真wide体；断则followup。旧3430未导anchor损失保留。
