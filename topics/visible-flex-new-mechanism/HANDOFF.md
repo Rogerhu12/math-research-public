@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 04:44:25 UTC / e6c1901a5e566d26aaca37a995f584770da0890c**。
 私库最近实际终端 pull 为 **2026-12-05 04:44:25 UTC / e38fec49ff6ca9226931a0daef71c03163fc3ff8**；QUEUE本会话/2026-12-02进行中。
-[Native89](notes/2026-12-05-native89-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)224a7934/440ee571，attempt39/J145537411093；push8287e4a6/art15913819260，实际heads三README和QUEUE同。**Native90于04:23:24请求，J145543200777排队；未核实际pull，当前绝限05:06:37 UTC。保上两句自动接口。**
+[Native90](notes/2026-12-05-native90-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)848bdc57/9fc195c9，attempt40/J145543200777；push e69c6f6f/art15914584959，实际heads三README及QUEUE同，0科学重复。**下次真pull绝限05:44:25 UTC，提前请求；保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立刻真pull--rebase重推，禁force。
 无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其他<100KB。三Astra ultra各守global/exact/cap，断则followup，不重启。
 
@@ -21,9 +21,9 @@
 
 **47477330360/J145539796668正在科学**（trigger377ed78a、entryd655c2da/68c5f540、wf157f8df4、[输入](notes/2026-12-05-input-for-finite-curvature-chord-cones-and-retained-capacity-adjoints-on-the-wide-whole-world.md)e3c64bbb/c8c8d19e）。从47468983386末完整world恢复两measure/全五jet stress，最多176新列=64边界+64四图主弯+48Gauss；单容量目标，不重旧18混合伴随；DN硬下降.002。四图各16曲率站全角有限Hess锥，各节点图12有序两号动弦；每master先存。每真实幅先过未加ρ锥，再四图κ及新全节点D≤4.89/r.49两球（数值1e−11，非连续证）。新物体PDE/伴随实付。真有限核5443e873/全角41044175/normal块e02923a6；白化f4dad00e、交换9aa2a91f；全角根仍浮点/有限站，不代整管。
 
-父47468983386末R188.88369/188.79928、κ2.037863、DN.320936，6向52幅4极小取；物理伴随FD过，唯一7102816e/bff80ebc/art15911257119。末定义c2fb4ff0、OBJb03b2834、nodes821dfaed/a8c7636d、forms7d0a0e58/c3c67659、measure504928f9/6cc9b2c2、完整stress e27f2e00/877b4e8d可投影新列。474718新64/128/256径拟仍留约99%原R，正式ada9f323/e8a57b16；不继续只拟径函数。
+父47468983386末R188.88369/188.79928、κ2.037863、DN.320936，6向52幅4微取；物理伴随FD过，7102816e/bff80ebc/art15911257119。完整两measure/五jet stress与末nodes/forms/hash在当前输入和前态，可投影新列不重旧PDE。474718新64/128/256径拟仍留约99%R，正式ada9f323/e8a57b16；不只继续拟径函数。
 
-另r.48父47468985981→**47472404134**，144列1新向3幅1取，末κ2.651393/DN.215426/D下4.790250/两球+.023544,+.029225；第二QP失败未多出有效向。正式0214865b/c4274df1/art15913660963；完整末定义95ec8b38、所有场见档。**47476400247**只恢复失败H/g/C/b，以白化2步得原违反3.34e−15/站立2.24e−14/ρ0，但二次目标+.4791不称有限下降；首新圆盘交换误2.22e−16。正式bc211e35/21c34771/art15913469095，恢复方向215a71a6；0旧几何/PDE/成功QP重复。
+另r.48→474724仅1新实步后第二QP失败，正式0214865b/c4274df1/art15913660963；474764只恢复该失败矩阵，白化2步原违反3.34e−15、站立2.24e−14，但二次目标+.4791不称有限下降。正式bc211e35/21c34771/art15913469095；所有末场/方向hash在完整前态，0旧成功QP/PDE重复。
 
 root[闭单位切全g公式](results/R939-a-closed-unit-tangent-evolution-controls-the-complete-fixed-metric-by-one-periodic-primitive.md)29390460/ba86b846：w=Iu r/L，A=2T·w+|w|²、B=e·w，谱ε iff B²+ε|A|≤ε²，含第二口真实闭合。[C²自由极jet](results/R939-a-third-harmonic-unit-tangent-rotation-gives-a-real-C2-polar-cap-with-freely-changing-principal-jets.md)3a78344c/0a00e7cb、核bb889056/91e3e637给κ=m±k、K=m²−k²、全纬Guu=a²；其余g未解。|k|≤(B²−K0)/(2B)留严格余则共同小cap/全部cap内两号法球可付，非cap↔主体。r³e5项通常仅C²；不能cutoff留公共刚性开环。
 
