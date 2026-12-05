@@ -1,0 +1,52 @@
+{
+  "jobs": [
+    {
+      "name": "contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return",
+      "script": "contact_two_synchronous_histories_from_natural_A_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+        "--registration-sha256",
+        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H020-soft-sync-634-from-natural-A-to-first-complete-return",
+      "script": "contact_two_synchronous_histories_from_natural_A_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+        "--registration-sha256",
+        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}
