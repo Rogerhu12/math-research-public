@@ -1,0 +1,8 @@
+{
+  "source_commit": "0fa1a3970582fd8f19b57febb3594f8d0ada5178",
+  "retained_current_manifest": "results/runs/47529887235/extension-1-contact-H080-soft-sync-real-i12-from-measured-191-to-first-return/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 19309,
+  "tracked_directory_before_bytes": 198751744,
+  "registry_sha256": "d1bbfccf0672eb8a63a0faf8837b8ad3bddd964b38a59bc9c311d4a92bdb2bcb"
+}

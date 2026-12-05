@@ -6573,6 +6573,14 @@
       "producer_script": "amplitude_H010_one_low30_joint_field_from_actual_iteration95_4f20805d.py"
     },
     {
+      "path": "results/runs/47527596385/extension-1-contact-H020-soft-sync-real-i4-G5-material-carry-to-first-return/run.json",
+      "bytes": 19309,
+      "sha256": "f9a1cd104845d22364e047d3c09df731e9486d10ec1b49ee994b484e8c2eb795",
+      "git_blob": "9934d2f45f8e28e82d8d483bf6e1dc12df151a6a",
+      "source_commit": "0fa1a3970582fd8f19b57febb3594f8d0ada5178",
+      "producer_script": "contact_190_compliant_chronological_archives_to_measured_return_4f20805d.py"
+    },
+    {
       "path": "results/runs/47529887235/extension-1-a60-FFT-position-and-angular-jets-on-original-G3-G5-material-domain/run.json",
       "bytes": 2045,
       "sha256": "eecb4108edea59e7a7302717b49820d85b75e2724eb61c1442273f384baead81",
