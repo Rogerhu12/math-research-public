@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json",
+    "--plan-sha256",
+    "6dab8459042c8341277a6d6af19b3568ec08b50e4452c72f2b1e9617f1cd75e8",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "7500",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_sync45_resume_actual_641_polar_release_4f20805d.json",
+    "--resume-sha256",
+    "fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4"
+  ],
+  "name": "contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete",
+  "script": "contact_H080_soft_sync45_release_actual634_4f20805d.py"
+}

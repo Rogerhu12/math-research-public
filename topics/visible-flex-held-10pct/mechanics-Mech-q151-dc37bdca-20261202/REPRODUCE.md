@@ -951,3 +951,15 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 从本工程目录运行 `node scripts/receive_H020_H080_actual_return_progress_157_4f20805d.mjs`，重建 `results/source_receipts/H020_H080_actual_return_progress_157_4f20805d.json`，SHA-256应为 `9cc79713860ee485a8f40f17a7f16e0a7fa87044be32116d092a28b28425855f`。接收程序逐项核对原CSV、末个驻点、下一控制的实际进度、梯度及迭代矩阵元数据、执行入口和完整物理历程；不重新求解任何已接受的点。根端已用原14份小文件重建为完全相同的10599字节结果。
 
 续算分别从0.2 mm返155°第3步、0.8 mm返165°第2步出发，精确命令和全部原工件在 `parameters/H020_actual_return155_mapped_current_source_4f20805d_job.json` 与 `parameters/H080_actual_return165_mapped_current_source_4f20805d_job.json`。原完整run.json分别169393/146811字节，只登记其Git对象与大小；Actions读取完整原件核对Git对象后另记SHA-256。实际原位形、真源梯度、数值逆矩阵和已完成父链各自复用。原物理程序、方位步长、驻值和相邻2%门不变；同厚度已有去程只给尚未启动的返程控制提供候选，仍逐点通过原模型检查。
+
+### D150五个实际半幅断点的只读接收
+
+从本工程目录执行 `node scripts/receive_D150_five_mapped_half_fields_4f20805d.mjs .`，输出与 `results/source_receipts/D150_five_mapped_half_fields_iteration_69_70_4f20805d.json` 相同的5720字节JSON，SHA-256为 `fe753177f240c65908a92a28f428f0950a3f92a01161576f3deeff2b8296b9b9`。原运行47459571142的20725字节清单与13份小结果逐SHA核对；每个场独立保留其真实位形、六组几何导数、源梯度、数值逆和原源积分数组的摘要。五场均未驻定，不生成新的收敛能量曲线。
+
+唯一续算命令见 `parameters/D150_five_actual_half_fields_current_source_search_4f20805d_job.json`，输入SHA-256 `e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f`。从69/70/70/70/70步接着原D150、0.6 mm、五方位固定半幅松弛；当前真源Hessian乘向量至多三次只选择搜索方向，原标量拒步筛选、Armijo、真实G3/G5驻值及相邻2%响应门继续适用。完整数组仅保留在已登记工件中，不重复提交。
+
+### 0.8 mm软指同步45°的已完成松腰与实际松极断点
+
+原释放脚本 `scripts/contact_H080_soft_sync45_release_actual634_4f20805d.py`、物理参数 `parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json` 和实际运行47455070554共同给出 `results/contact_H080_sync45_actual634_release_waist_and_polar_budget_4f20805d.json`。新恢复参数SHA-256为 `fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4`，仅从该工件38911字节ZIP所存的自身松极G3位形及八个额外自由度继续。
+
+精确命令见 `parameters/contact_H080_sync45_actual641_polar_resume_job_4f20805d.json`。恢复程序先核原生产脚本、物理参数、同一受持父态和工件摘要；原 `sample_parent` 遇已完成松腰记录直接返回，随后验证其终点、最低模和源积分记录，不重新求解。松腰完成的632维结果不代替受持634维谱校准或从A到45°的历程；松极保留腰部双弹簧接触、放开极片并允许刚体姿态随动，其641维断点仍未驻定。原7500 MiB缓存设置保留。

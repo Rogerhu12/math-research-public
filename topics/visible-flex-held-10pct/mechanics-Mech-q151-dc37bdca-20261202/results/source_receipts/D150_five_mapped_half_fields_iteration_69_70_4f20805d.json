@@ -1,0 +1,130 @@
+{
+  "run_id": "47459571142",
+  "case": "D150-five-real-half-fields-private-mapped-source-iteration-resume",
+  "archive": "47459571142/1/D150-five-real-half-fields-private-mapped-source-iteration-resume/15915877443/dfb661f67d8458a22e991fc8cde1863b0d26d8d084e53d5d36169fc68266bca4",
+  "manifest": {
+    "bytes": 20725,
+    "git_blob_sha1": "3a99eb012b53fddf428096e18d30f8ecbccc227a",
+    "sha256": "503526f81ae7fac03178228cd181174c4657e0522526178427609ef169224a40"
+  },
+  "physical_family": "D150",
+  "wall_mm": 0.6,
+  "scale": 0.8268001397202,
+  "geometry_cache": {
+    "calls": 1234192,
+    "hits": 1233860,
+    "actual_samples": 332,
+    "read_seconds": 273.31965368849524
+  },
+  "measured_field_count": 5,
+  "stationary_fields": 0,
+  "comparison_with_prior_space_available": false,
+  "deformed_stability_assessed": false,
+  "fields": [
+    {
+      "degree": 0,
+      "iteration": 69,
+      "field_sha256": "66f653c393f644774849ded8d65222a9293e3dd2a2f6522c45165c6d03356ef7",
+      "source_degree": 3,
+      "C_mm": 3.711266967102889,
+      "S_mm": 5.340397388990657e-16,
+      "energy_J": 0.01230788667937705,
+      "full_projected_inf": 0.0055938227564828,
+      "full_projected_l2": 0.014501654914677056,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0025673731117518625,
+      "latest_accepted_step": 0.000244140625,
+      "numerical_cache_npz_sha256": "396cb2f54f3b3346797611ccd39467e8fa5f0315a19fe0c23cfc43c30e472178",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "07142cf6766c75d32879e657d85f4e542ac9ec5627e3f47442db8266141b4f1a",
+        "gradient.npy": "e14814c3a0a0d76574b0c100eb72cc2ad7cddbc2c2132fdce33540633f38196a",
+        "inverse.npy": "40dcefbb26d0f5ecd9d2050deac9f50d968ac9551112de18a745b604a85a81a9"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 30,
+      "iteration": 70,
+      "field_sha256": "b9da09fc2ede7714a47be3de466d4cfd3ec7ed9e4a7516d1042c60cb686d7034",
+      "source_degree": 3,
+      "C_mm": 3.7112669671028473,
+      "S_mm": 6.217248937900877e-15,
+      "energy_J": 0.03368791829206017,
+      "full_projected_inf": 0.0012708171517350779,
+      "full_projected_l2": 0.00597006120936779,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0012708169242567236,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "ac81197caa1f2d4d0f74f67a6d731d0a967d59ddc01d941ef97eec1859d8acec",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "624216efbaa0ade9ca085a8ad7b4f6756989b8dd1f605062213c60092757d5c3",
+        "gradient.npy": "5c832097e8b497de4474f42a4c3987055ef7ce038d767be969376f72717eebfc",
+        "inverse.npy": "9c12ac29d51fd384b578db27cec9f0ce6d2e5ffc5f34e7d3e632c1dda2867613"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 45,
+      "iteration": 70,
+      "field_sha256": "a360e51d85dbebab0f7cdeb17278042bdbfba43b49d2869ed559d106024ac6f1",
+      "source_degree": 3,
+      "C_mm": 3.711266967102894,
+      "S_mm": 3.108624468950438e-14,
+      "energy_J": 0.05355603548355566,
+      "full_projected_inf": 0.0008328656690508225,
+      "full_projected_l2": 0.004036381060968347,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0008328655754583672,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "ce3bb678297502a7ee25036ae1c5276be8f51a98cb489df2cbe95e99965069ae",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "94a1c382557e06faa04ab36ee9cd66a0bdf098bc558ca1d2a2c83c45ea073f23",
+        "gradient.npy": "0a990158cc7582a3e428e4cd7c1cc3a0a152818f510a64e535c97c9ed5ef1e47",
+        "inverse.npy": "561c1215b4069564e9ddac299ebdab2b0851024cbafbe797bdc497cde00a41fd"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 60,
+      "iteration": 70,
+      "field_sha256": "4e7e8ea08ce0c31c944875d5eff6e7d646b9abdc1326401368c8219ebf380684",
+      "source_degree": 3,
+      "C_mm": 3.7112669671028558,
+      "S_mm": 1.4210854715202004e-14,
+      "energy_J": 0.07225228198926709,
+      "full_projected_inf": 0.001757946766232907,
+      "full_projected_l2": 0.00903689873340282,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.001729798357289497,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "c5c74d1a6884ba659a4781433479318c750e98a910b245a1eceb72430504a34a",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "a91f5060ade89287e970e90b7b13f0d21e53980d7ec678c6ec64f8c1334b969a",
+        "gradient.npy": "8b55dbf2f6d25d35ea3c2beb4a61a66db48307cd798df001a40f1ceb7379dff4",
+        "inverse.npy": "dc3966bf61a927159c06f67278b7bd41787e1804f2e252cfa69822dc94a62357"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 90,
+      "iteration": 70,
+      "field_sha256": "c5f5a1e79299f002efd3833045a08510945b90245fb348ddfd8b0864d48487f3",
+      "source_degree": 3,
+      "C_mm": 3.711266967102876,
+      "S_mm": -3.927062765534079e-15,
+      "energy_J": 0.08999366340964833,
+      "full_projected_inf": 0.0019239174647798947,
+      "full_projected_l2": 0.010003518605077493,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0018191666170757643,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "8dbe35306c2e7c7cd12e160f251f73a7131c48704573a188b074f1caa98daca5",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "ca7214acc81b9fc1528e3be15cfd778fa57e8a1200b0b82a9b16dfc302433fc7",
+        "gradient.npy": "df2b055534ec6bd7662bbde2f34c417d4d001fa102de7d20a7c725735248681f",
+        "inverse.npy": "4046a4f7a1f2843940f6abae378ec82e828abf64683c12797910fce92da18646"
+      },
+      "final_G5_available": false
+    }
+  ]
+}

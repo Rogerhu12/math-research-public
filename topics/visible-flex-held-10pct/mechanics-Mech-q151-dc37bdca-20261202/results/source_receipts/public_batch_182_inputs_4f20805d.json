@@ -1,0 +1,534 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 182,
+  "request_sha256": "6f55c3bae1cdb468c54957ed5926f19e362b9e3e624fa6b8cf2bee66e1750e93",
+  "jobs": [
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json",
+        "--plan-sha256",
+        "6dab8459042c8341277a6d6af19b3568ec08b50e4452c72f2b1e9617f1cd75e8",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "7500",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_sync45_resume_actual_641_polar_release_4f20805d.json",
+        "--resume-sha256",
+        "fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4"
+      ],
+      "name": "contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete",
+      "script": "contact_H080_soft_sync45_release_actual634_4f20805d.py"
+    },
+    {
+      "name": "D150-five-half-fields-current-source-HVP-from-real-g-and-inverse",
+      "script": "amplitude_half_fields_measured_force_inverse_search_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/D150_five_actual_half_fields_current_source_search_4f20805d.json",
+        "--plan-sha",
+        "e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "120",
+        "--resume",
+        "47459571142/1/D150-five-real-half-fields-private-mapped-source-iteration-resume/15915877443/dfb661f67d8458a22e991fc8cde1863b0d26d8d084e53d5d36169fc68266bca4"
+      ]
+    }
+  ],
+  "immutable_sources": [
+    {
+      "commit": "14f95982e2d96dfaaebe8dd14373a598faa92634",
+      "parent": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+      "files": [
+        {
+          "cp": "14f95982e2d96dfaaebe8dd14373a598faa92634",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_sync45_actual641_polar_resume_job_4f20805d.json",
+          "git_blob": "40864370a1f7b9d746f595ab0881681b832f312c",
+          "bytes": 756,
+          "sha256": "7cad3bddda44449ce42b4078672e2732122a3831ddb9f0c00ed451fc13ca31d0"
+        },
+        {
+          "cp": "14f95982e2d96dfaaebe8dd14373a598faa92634",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/contact_H080_sync45_resume_actual_641_polar_release_4f20805d.json",
+          "git_blob": "e284a6a6443654c56407c179948ec8e49e552a04",
+          "bytes": 2870,
+          "sha256": "fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4"
+        },
+        {
+          "cp": "14f95982e2d96dfaaebe8dd14373a598faa92634",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/contact_H080_sync45_actual634_release_waist_and_polar_budget_4f20805d.json",
+          "git_blob": "e4b50495d72c4f4677e8183d14d2dbfc6b16e39e",
+          "bytes": 18672,
+          "sha256": "7503f6f33efb0e4d20a526c35f5fb6420632fed2fffe38d22c2c5118a9176911"
+        }
+      ]
+    },
+    {
+      "commit": "eefca88ffd87570704d5cc36aae606849743608d",
+      "parent": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+      "files": [
+        {
+          "cp": "eefca88ffd87570704d5cc36aae606849743608d",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/D150_five_actual_half_fields_current_source_search_4f20805d.json",
+          "git_blob": "ff526934cf1e0c5d14c067e90220194fb3431974",
+          "bytes": 13467,
+          "sha256": "e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f"
+        },
+        {
+          "cp": "eefca88ffd87570704d5cc36aae606849743608d",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/D150_five_actual_half_fields_current_source_search_4f20805d_job.json",
+          "git_blob": "5830e596e9cddd7bab0295a8dc381494aac77331",
+          "bytes": 689,
+          "sha256": "6a82a9585188bf3039e2dd66a9a718990ec74c60a703d7523c6d0f0758cfa49c"
+        },
+        {
+          "cp": "eefca88ffd87570704d5cc36aae606849743608d",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/D150_five_mapped_half_fields_iteration_69_70_4f20805d.json",
+          "git_blob": "a810c79376ed7399b94f5e3728fa0b7858c188dc",
+          "bytes": 5720,
+          "sha256": "fe753177f240c65908a92a28f428f0950a3f92a01161576f3deeff2b8296b9b9"
+        },
+        {
+          "cp": "eefca88ffd87570704d5cc36aae606849743608d",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_half_fields_measured_force_inverse_search_4f20805d.py",
+          "git_blob": "996a68527ad5f24f811370660d5424d195242c80",
+          "bytes": 3389,
+          "sha256": "10e00d6c687d64dc1410ad70af34b60ee3418b314dae5a2210d900e6efc7cbba"
+        },
+        {
+          "cp": "eefca88ffd87570704d5cc36aae606849743608d",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/receive_D150_five_mapped_half_fields_4f20805d.mjs",
+          "git_blob": "3539d91bf6cf546f4b04288da77ada66a02202ad",
+          "bytes": 3767,
+          "sha256": "e7119a7d341ad47db73e2a56e8dc13a6f0a8ba3474a782fa09201c6974f0251f"
+        }
+      ]
+    },
+    {
+      "commit": "868eefd59628e2cf8d315f94e9b46155a0a91cbe",
+      "parent": "ad841280bfac37e2c435776f589aaad540af4ece",
+      "files": [
+        {
+          "cp": "868eefd59628e2cf8d315f94e9b46155a0a91cbe",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/q151_measured_source_artifact_expirations_20261205_4f20805d.json",
+          "git_blob": "620ca75b8001898370636d6372935fd291d032a3",
+          "bytes": 2682,
+          "sha256": "e8c3a8acde38a1c1e600ca37d89ccffbb5b3a77d7e011dbec9221d766aa056b2"
+        },
+        {
+          "cp": "868eefd59628e2cf8d315f94e9b46155a0a91cbe",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/rules_run150_attempt8_artifact_4f20805d.json",
+          "git_blob": "1c50c936bf5c30b0eff1519a928a52170924b1ea",
+          "bytes": 1541,
+          "sha256": "686b19bc13a22013fa5d7e5f640befb5d0c612f8af0382656cd6c966ad8ac51d"
+        },
+        {
+          "cp": "868eefd59628e2cf8d315f94e9b46155a0a91cbe",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/rules_run150_attempt8_original_4f20805d.json",
+          "git_blob": "4540f8aa3103260667b52df6b7dfc42bfa273bbf",
+          "bytes": 1548,
+          "sha256": "87d9775c987e2fea50e84b679ec589dd6e6e737fc9994f83de66074771c00da1"
+        }
+      ]
+    },
+    {
+      "commit": "11942d08768873f78f6a321ccf0bcdc99abae026",
+      "parent": "3b5813b17a10c749b7b1fb55db2d45157c3ac1ae",
+      "files": [
+        {
+          "cp": "11942d08768873f78f6a321ccf0bcdc99abae026",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md",
+          "git_blob": "a10fd7156a4e01de4d9b0313f92e3621448447f2",
+          "bytes": 97885,
+          "sha256": "8a8d51bd8ec7a9337fb9f3ecc920dd291c088b828a29053e23583dc61dc2d2bf"
+        },
+        {
+          "cp": "11942d08768873f78f6a321ccf0bcdc99abae026",
+          "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/global_4f20805d/GAPS.md",
+          "git_blob": "6885b28f167b7aee4eeebe62932b32176d59fe25",
+          "bytes": 25757,
+          "sha256": "85fb15eb1c7b2a2d29bc05ecb63e93336b8fb3ff29c5d5ffe75da920e99a847c"
+        }
+      ]
+    }
+  ],
+  "actual_D150_half_fields": {
+    "run_id": "47459571142",
+    "case": "D150-five-real-half-fields-private-mapped-source-iteration-resume",
+    "archive": "47459571142/1/D150-five-real-half-fields-private-mapped-source-iteration-resume/15915877443/dfb661f67d8458a22e991fc8cde1863b0d26d8d084e53d5d36169fc68266bca4",
+    "manifest": {
+      "bytes": 20725,
+      "git_blob_sha1": "3a99eb012b53fddf428096e18d30f8ecbccc227a",
+      "sha256": "503526f81ae7fac03178228cd181174c4657e0522526178427609ef169224a40"
+    },
+    "physical_family": "D150",
+    "wall_mm": 0.6,
+    "scale": 0.8268001397202,
+    "geometry_cache": {
+      "calls": 1234192,
+      "hits": 1233860,
+      "actual_samples": 332,
+      "read_seconds": 273.31965368849524
+    },
+    "measured_field_count": 5,
+    "stationary_fields": 0,
+    "comparison_with_prior_space_available": false,
+    "deformed_stability_assessed": false,
+    "fields": [
+      {
+        "degree": 0,
+        "iteration": 69,
+        "field_sha256": "66f653c393f644774849ded8d65222a9293e3dd2a2f6522c45165c6d03356ef7",
+        "source_degree": 3,
+        "C_mm": 3.711266967102889,
+        "S_mm": 5.340397388990657e-16,
+        "energy_J": 0.01230788667937705,
+        "full_projected_inf": 0.0055938227564828,
+        "full_projected_l2": 0.014501654914677056,
+        "full_stationarity_gate": 0.00002,
+        "retained_projected_inf": 0.0025673731117518625,
+        "latest_accepted_step": 0.000244140625,
+        "numerical_cache_npz_sha256": "396cb2f54f3b3346797611ccd39467e8fa5f0315a19fe0c23cfc43c30e472178",
+        "numerical_payloads": {
+          "energy_N_mm.npy": "07142cf6766c75d32879e657d85f4e542ac9ec5627e3f47442db8266141b4f1a",
+          "gradient.npy": "e14814c3a0a0d76574b0c100eb72cc2ad7cddbc2c2132fdce33540633f38196a",
+          "inverse.npy": "40dcefbb26d0f5ecd9d2050deac9f50d968ac9551112de18a745b604a85a81a9"
+        },
+        "final_G5_available": false
+      },
+      {
+        "degree": 30,
+        "iteration": 70,
+        "field_sha256": "b9da09fc2ede7714a47be3de466d4cfd3ec7ed9e4a7516d1042c60cb686d7034",
+        "source_degree": 3,
+        "C_mm": 3.7112669671028473,
+        "S_mm": 6.217248937900877e-15,
+        "energy_J": 0.03368791829206017,
+        "full_projected_inf": 0.0012708171517350779,
+        "full_projected_l2": 0.00597006120936779,
+        "full_stationarity_gate": 0.00002,
+        "retained_projected_inf": 0.0012708169242567236,
+        "latest_accepted_step": 0.00048828125,
+        "numerical_cache_npz_sha256": "ac81197caa1f2d4d0f74f67a6d731d0a967d59ddc01d941ef97eec1859d8acec",
+        "numerical_payloads": {
+          "energy_N_mm.npy": "624216efbaa0ade9ca085a8ad7b4f6756989b8dd1f605062213c60092757d5c3",
+          "gradient.npy": "5c832097e8b497de4474f42a4c3987055ef7ce038d767be969376f72717eebfc",
+          "inverse.npy": "9c12ac29d51fd384b578db27cec9f0ce6d2e5ffc5f34e7d3e632c1dda2867613"
+        },
+        "final_G5_available": false
+      },
+      {
+        "degree": 45,
+        "iteration": 70,
+        "field_sha256": "a360e51d85dbebab0f7cdeb17278042bdbfba43b49d2869ed559d106024ac6f1",
+        "source_degree": 3,
+        "C_mm": 3.711266967102894,
+        "S_mm": 3.108624468950438e-14,
+        "energy_J": 0.05355603548355566,
+        "full_projected_inf": 0.0008328656690508225,
+        "full_projected_l2": 0.004036381060968347,
+        "full_stationarity_gate": 0.00002,
+        "retained_projected_inf": 0.0008328655754583672,
+        "latest_accepted_step": 0.00048828125,
+        "numerical_cache_npz_sha256": "ce3bb678297502a7ee25036ae1c5276be8f51a98cb489df2cbe95e99965069ae",
+        "numerical_payloads": {
+          "energy_N_mm.npy": "94a1c382557e06faa04ab36ee9cd66a0bdf098bc558ca1d2a2c83c45ea073f23",
+          "gradient.npy": "0a990158cc7582a3e428e4cd7c1cc3a0a152818f510a64e535c97c9ed5ef1e47",
+          "inverse.npy": "561c1215b4069564e9ddac299ebdab2b0851024cbafbe797bdc497cde00a41fd"
+        },
+        "final_G5_available": false
+      },
+      {
+        "degree": 60,
+        "iteration": 70,
+        "field_sha256": "4e7e8ea08ce0c31c944875d5eff6e7d646b9abdc1326401368c8219ebf380684",
+        "source_degree": 3,
+        "C_mm": 3.7112669671028558,
+        "S_mm": 1.4210854715202004e-14,
+        "energy_J": 0.07225228198926709,
+        "full_projected_inf": 0.001757946766232907,
+        "full_projected_l2": 0.00903689873340282,
+        "full_stationarity_gate": 0.00002,
+        "retained_projected_inf": 0.001729798357289497,
+        "latest_accepted_step": 0.00048828125,
+        "numerical_cache_npz_sha256": "c5c74d1a6884ba659a4781433479318c750e98a910b245a1eceb72430504a34a",
+        "numerical_payloads": {
+          "energy_N_mm.npy": "a91f5060ade89287e970e90b7b13f0d21e53980d7ec678c6ec64f8c1334b969a",
+          "gradient.npy": "8b55dbf2f6d25d35ea3c2beb4a61a66db48307cd798df001a40f1ceb7379dff4",
+          "inverse.npy": "dc3966bf61a927159c06f67278b7bd41787e1804f2e252cfa69822dc94a62357"
+        },
+        "final_G5_available": false
+      },
+      {
+        "degree": 90,
+        "iteration": 70,
+        "field_sha256": "c5f5a1e79299f002efd3833045a08510945b90245fb348ddfd8b0864d48487f3",
+        "source_degree": 3,
+        "C_mm": 3.711266967102876,
+        "S_mm": -3.927062765534079e-15,
+        "energy_J": 0.08999366340964833,
+        "full_projected_inf": 0.0019239174647798947,
+        "full_projected_l2": 0.010003518605077493,
+        "full_stationarity_gate": 0.00002,
+        "retained_projected_inf": 0.0018191666170757643,
+        "latest_accepted_step": 0.00048828125,
+        "numerical_cache_npz_sha256": "8dbe35306c2e7c7cd12e160f251f73a7131c48704573a188b074f1caa98daca5",
+        "numerical_payloads": {
+          "energy_N_mm.npy": "ca7214acc81b9fc1528e3be15cfd778fa57e8a1200b0b82a9b16dfc302433fc7",
+          "gradient.npy": "df2b055534ec6bd7662bbde2f34c417d4d001fa102de7d20a7c725735248681f",
+          "inverse.npy": "4046a4f7a1f2843940f6abae378ec82e828abf64683c12797910fce92da18646"
+        },
+        "final_G5_available": false
+      }
+    ]
+  },
+  "root_receiver_replay": {
+    "actual_input_documents": 14,
+    "manifest_bytes": 20725,
+    "manifest_git_blob": "3a99eb012b53fddf428096e18d30f8ecbccc227a",
+    "manifest_sha256": "503526f81ae7fac03178228cd181174c4657e0522526178427609ef169224a40",
+    "output_bytes": 5720,
+    "output_sha256": "fe753177f240c65908a92a28f428f0950a3f92a01161576f3deeff2b8296b9b9",
+    "exact_committed_bytes_reconstructed": true,
+    "physical_solves": 0
+  },
+  "continuation": {
+    "same_physical_family": "D150",
+    "wall_mm": 0.6,
+    "scale": 0.8268001397202,
+    "C_mm": 3.71126696710288,
+    "degree_order": [
+      0,
+      30,
+      45,
+      60,
+      90
+    ],
+    "actual_iteration_order": [
+      69,
+      70,
+      70,
+      70,
+      70
+    ],
+    "fixed_section_dimension": 3001,
+    "original_E_MPa": 1300,
+    "original_nu": 0.38,
+    "same_current_true_G3_gradient": true,
+    "same_numerical_inverse": true,
+    "same_six_jet_witness": true,
+    "same_original_source_arrays": true,
+    "maximum_current_source_HVPs_per_search": 3,
+    "physical_source_block_program_unchanged": true,
+    "original_Armijo_and_roundoff_tests_unchanged": true,
+    "scalar_rejection_filter_unchanged": true,
+    "independent_G5_results_not_yet_returned": true,
+    "stationary_fields_claimed": 0,
+    "new_deformed_stability_claimed": false,
+    "comparison_with_prior_displacement_space_claimed": false
+  },
+  "documents": {
+    "report": {
+      "bytes": 97885,
+      "sha256": "8a8d51bd8ec7a9337fb9f3ecc920dd291c088b828a29053e23583dc61dc2d2bf",
+      "prefix_sha256": "cfba34d94727d95739fbe7c5b591286184aaba29dfceca20d2177a0091fa98cb",
+      "suffix_sha256": "a8f66886938e83055be078e4bb19e39fe9418c96c66b4ca6b9fc3032db55c787",
+      "images": 20
+    },
+    "reproduce": {
+      "bytes": 97156,
+      "sha256": "1f055b6d6cc568c916b5fe57d3654b66c95d647f08200a2a53ce28b3eb33ca94"
+    }
+  },
+  "preceding_batch": {
+    "batch": 181,
+    "commit": "ad841280bfac37e2c435776f589aaad540af4ece",
+    "run": 47481123765,
+    "request_sha256": "da209ab6ce3e824e5b243203b417d373182a5a1797234753f3bd8df044eb2210"
+  },
+  "rules": {
+    "public_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_root_blob": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+    "actual_pulls_utc": [
+      "2026-12-05T04:53:56.964506+00:00",
+      "2026-12-05T04:55:05.343108+00:00"
+    ],
+    "evidence": "results/source_receipts/rules_run150_attempt8_original_4f20805d.json",
+    "evidence_sha256": "87d9775c987e2fea50e84b679ec589dd6e6e737fc9994f83de66074771c00da1",
+    "run": 47435091859,
+    "attempt": 8,
+    "job": 145542814570,
+    "elapsed_since_previous_seconds": [
+      4055.266,
+      4121.05
+    ],
+    "unchanged": true,
+    "queue_delayed_beyond_hourly_target": true,
+    "prior_incomplete_status_is_not_rewritten": true
+  },
+  "rule_artifact_metadata": {
+    "id": 15916910156,
+    "bytes": 1744,
+    "digest": "sha256:464a8c659877a9b8a1d0b3af72c3ff49515858d14e6b2e7c8b09215e1e59fbf4",
+    "created_at": "2026-12-05T04:55:06Z",
+    "expired": false
+  },
+  "rule_job": {
+    "id": 145542814570,
+    "attempt": 8,
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2026-12-05T04:53:28Z",
+    "completed_at": "2026-12-05T04:55:15Z"
+  },
+  "artifact_expiration_receipt": {
+    "path": "results/source_receipts/q151_measured_source_artifact_expirations_20261205_4f20805d.json",
+    "bytes": 2682,
+    "sha256": "e8c3a8acde38a1c1e600ca37d89ccffbb5b3a77d7e011dbec9221d766aa056b2",
+    "source_metadata_only": true,
+    "artifacts_downloaded_for_this_check": 0,
+    "retention_settings_changed": false
+  },
+  "original_gates": {
+    "stationarity": 0.00002,
+    "adjacent_relative_difference": 0.02,
+    "new_acceptance_threshold": false
+  },
+  "H080_actual_release": {
+    "formal_path": "results/contact_H080_sync45_actual634_release_waist_and_polar_budget_4f20805d.json",
+    "formal_sha256": "7503f6f33efb0e4d20a526c35f5fb6420632fed2fffe38d22c2c5118a9176911",
+    "source": {
+      "run": "47455070554",
+      "case": "contact-H080-soft-sync-actual634-held45-release-waist-and-polar",
+      "source_sha": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+      "receipt_path": "results/runs/47455070554/extension-1-contact-H080-soft-sync-actual634-held45-release-waist-and-polar/run.json",
+      "receipt_sha256": "092099fd2e8810f21c223dd67e6063898413673835b4c047fc78bc136105d6a0",
+      "artifact_id": 15915914346,
+      "zip_bytes": 38911,
+      "zip_sha256": "38233501115d953aa0675878cb18b73dc5e436a19dbfea77da1b701081cb166a",
+      "producer_solver_step": "failure",
+      "producer_sha256": "8f4f65b4408aa634b80b5461c43f2598b6b6f6462393f7efd27d97fe0552552b",
+      "original_plan_sha256": "6dab8459042c8341277a6d6af19b3568ec08b50e4452c72f2b1e9617f1cd75e8",
+      "parent_endpoint": "d174863559af31c657eb13d4cc90e50c195d2d3d3c24ef5e87939dad48d1b639",
+      "member_hashes": {
+        "W1_native_material_capture/capture.json": "6461d0380e5aadd3c8624e47ec4e18885e22ed18174d7b9a895bf08f10b47df3",
+        "failure_small.json": "6cffd77383d1d379698568bec066e0dcf4e6534c86256aa1ae79b6d87fb0aa5b",
+        "polar_direction.npz": "7d9504f79a351bd26b2a16e96d5347401364e5314d78c4a39f369b45fdb344b9",
+        "release_source/009-polar/7248aae8d7f836c661391773058a8b11a524abc2c0e5161c3a7d64c40be7ce47.npz": "7248aae8d7f836c661391773058a8b11a524abc2c0e5161c3a7d64c40be7ce47",
+        "release_source/009-polar/progress.json": "7ee11939f515c1a55e62d0d25fe2f11a3686e93c00abd91d943499314a3442b0",
+        "release_source/009-waist/e1d7143aacfb01f13b3781440f5529f4f853a6cfb8be9dfaabe57509816f2c33.npz": "e1d7143aacfb01f13b3781440f5529f4f853a6cfb8be9dfaabe57509816f2c33",
+        "release_source/009-waist/f97242b9af33be3b0267aab62176f200e8102d4f5d935edd4e19324afc92de92.npz": "f97242b9af33be3b0267aab62176f200e8102d4f5d935edd4e19324afc92de92",
+        "release_source/009-waist/progress.json": "f9e0ded3e9404e5542b5b735fca73f21fa5ef51a855799e107b4e47be1f4e737",
+        "releases.json": "15bd3cc10a38450a33f9addc1ccd40174433f145f56b9f5783ccf962140d3f22"
+      },
+      "completed_waist": {
+        "endpoint": "e1d7143aacfb01f13b3781440f5529f4f853a6cfb8be9dfaabe57509816f2c33.npz",
+        "lowest_mode": "f97242b9af33be3b0267aab62176f200e8102d4f5d935edd4e19324afc92de92.npz",
+        "progress_sha256": "f9e0ded3e9404e5542b5b735fca73f21fa5ef51a855799e107b4e47be1f4e737"
+      },
+      "continue_polar": {
+        "state": "7248aae8d7f836c661391773058a8b11a524abc2c0e5161c3a7d64c40be7ce47.npz",
+        "current_x": "804242b2133fcc8a3fd7f2f9fd3f4e12ce83775461981f1d1d9f75bb7f0c3d3c",
+        "current_extra": "c47d508cbdceef29e3e0c846204564f1216fdfe896ad4c4382dd8963adaa788f",
+        "rule": "g3t256",
+        "projected_inf": 0.0289362373087803,
+        "progress_sha256": "7ee11939f515c1a55e62d0d25fe2f11a3686e93c00abd91d943499314a3442b0"
+      },
+      "scope": "Resume the original polar release from its restored G3 state. The completed waist release is read and verified by the original controller."
+    },
+    "held_spectrum": {
+      "dimension": 634,
+      "classification": "inconclusive_contact_tangent_calibration",
+      "active_side_lowest": 0.07430068203348371,
+      "tolerance": 0.0002,
+      "projected_inf": 0.000018656138226491592
+    },
+    "waist": {
+      "stage": "complete",
+      "allowed_dimension": 632,
+      "stationary": true,
+      "energy_J": 1.592677208008254e-17,
+      "membrane_J": 4.643235796064403e-18,
+      "bending_J": 1.1283536284018136e-17,
+      "amplitude_ratio": 0.9999999975528646,
+      "projected_inf": 7.79099739038755e-8,
+      "best_family_fit": {
+        "fitted_alpha_mod180_deg": 2.501370496982324e-7,
+        "fitted_alpha_plus_theta_wrapped_deg": 45.00000025013705,
+        "fitted_family_rms_mm": 1.0700942689822885e-8,
+        "material_harmonic_angle_deg": 2.4943824367318353e-7,
+        "minus_theta_family_rms_mm": 5.1189208290057575,
+        "projected_C_mm": 8.977281007562082,
+        "projected_S_mm": 7.816552027102171e-8,
+        "projected_amplitude_ratio": 0.9999999975528646,
+        "radius_R2_mm": 8.972695866105628,
+        "radius_R2_ratio": 0.9999999975550213
+      },
+      "classification": "resolved_positive",
+      "lowest_eigenvalue": 0.9892527421233742,
+      "independent_sources": {
+        "angular_probe": {
+          "rule": "g5t256",
+          "stationary": true,
+          "projected_inf": 7.790997419449806e-8,
+          "above_two_percent": [],
+          "zero_fine_denominator": []
+        },
+        "radial_probe": {
+          "rule": "g3t512",
+          "stationary": true,
+          "projected_inf": 7.790997350193454e-8,
+          "above_two_percent": [],
+          "zero_fine_denominator": []
+        }
+      },
+      "endpoint": "e1d7143aacfb01f13b3781440f5529f4f853a6cfb8be9dfaabe57509816f2c33.npz"
+    },
+    "polar": {
+      "allowed_dimension": 641,
+      "stage": "actual G3 budget checkpoint",
+      "current": {
+        "extra_sha256": "c47d508cbdceef29e3e0c846204564f1216fdfe896ad4c4382dd8963adaa788f",
+        "projected_inf": 0.0289362373087803,
+        "rule": "g3t256",
+        "state": "7248aae8d7f836c661391773058a8b11a524abc2c0e5161c3a7d64c40be7ce47.npz",
+        "x_sha256": "804242b2133fcc8a3fd7f2f9fd3f4e12ce83775461981f1d1d9f75bb7f0c3d3c"
+      },
+      "initial_projected_inf": 4.487615803821613,
+      "stationarity_claimed": false,
+      "complete": false
+    },
+    "scope": "The two releases share the independently measured 45-degree held parent. Releasing the waist retains the pole controls and removes the two spherical contacts. Releasing the poles retains both spring-mounted spheres and permits a freely varying rigid pose. The reported polar iterate uses the G3 rule.",
+    "chronological_connection_to_natural_A_not_established_by_this_release": true,
+    "root_verification": {
+      "actual_source_files": 5,
+      "manifest_sha256": "092099fd2e8810f21c223dd67e6063898413673835b4c047fc78bc136105d6a0",
+      "all_registered_member_sha256_match": true,
+      "existing_original_entry_sha256": "8f4f65b4408aa634b80b5461c43f2598b6b6f6462393f7efd27d97fe0552552b",
+      "waist_complete_source_equals_formal": true,
+      "polar_actual_source_equals_formal": true,
+      "waist_complete_short_circuit_verified": true,
+      "waist_recomputed": false,
+      "polar_new_state_not_assumed": true,
+      "cache_mib": 7500
+    }
+  }
+}
