@@ -27,9 +27,21 @@ def solve_many_curvature_qp(H,g,C,b,hard_rows,feasibility_tolerance=2e-7,
         raise ArithmeticError('Hard boundary rows have no reported feasible phase-I step: '+phase.message)
     shortfall=max(0.,float(phase.x[-1]))
     relaxed=b+shortfall*soft
+    dual=-np.asarray(phase.ineqlin.marginals)/rownorm
+    dual_balance=C.T@dual
+    dual_value=-float(b@dual)
+    dual_gap=abs(shortfall-dual_value)/max(1.,abs(shortfall),abs(dual_value))
+    dual_balance_error=float(np.linalg.norm(dual_balance))/max(1.,float(np.linalg.norm(C))*float(np.linalg.norm(dual)))
+    dual_negative=float(max(0.,-dual.min())) if m else 0.
+    dual_soft_excess=float(max(0.,np.sum(dual[soft])-1.))
+    if max(dual_gap,dual_balance_error,dual_negative,dual_soft_excess)>1e-6:
+        raise ArithmeticError('The numerical curvature-shortfall phase failed its LP dual check')
     phase_violation=float(np.max(C@phase.x[:n]-relaxed)) if m else 0.
     phase_read=dict(hard_rows=hard_rows,total_rows=m,minimum_common_curvature_shortfall=shortfall,
-        maximum_phase_inequality_violation=phase_violation,phase_iterations=int(phase.nit))
+        maximum_phase_inequality_violation=phase_violation,phase_iterations=int(phase.nit),phase_dual_multipliers=dual.tolist(),
+        phase_dual_value=dual_value,phase_duality_gap=dual_gap,phase_dual_balance_error=dual_balance_error,
+        phase_dual_nonnegativity_error=dual_negative,phase_soft_dual_budget_excess=dual_soft_excess,
+        phase_is_an_ordinary_floating_point_LP_not_a_directed_certificate=True)
     print('MULTIPEAK_QP_PHASE_I',json.dumps(phase_read),flush=True)
     A=C/rownorm[:,None];bound=relaxed/rownorm
     scale=max(1.,float(np.max(abs(np.diag(H)))),float(np.max(abs(g))))
@@ -40,6 +52,7 @@ def solve_many_curvature_qp(H,g,C,b,hard_rows,feasibility_tolerance=2e-7,
         options=dict(maxiter=maximum_iterations,ftol=1e-12,disp=False))
     x=np.asarray(fit.x);slack=relaxed-C@x
     absolute_tolerance=feasibility_tolerance*max(1.,float(np.max(abs(relaxed))))
+    hard_tolerance=feasibility_tolerance*max(1.,float(np.max(abs(b[:hard_rows])))) if hard_rows else absolute_tolerance
     if float(np.min(slack)) < -absolute_tolerance:
         raise ArithmeticError('The many-peak quadratic solve violates a true inequality: '+str(float(-slack.min())))
     active=np.flatnonzero(slack<=max(10*absolute_tolerance,1e-7))
@@ -76,7 +89,7 @@ def solve_many_curvature_qp(H,g,C,b,hard_rows,feasibility_tolerance=2e-7,
     print('MULTIPEAK_QP_KKT',json.dumps(read),flush=True)
     if (relative_station>stationarity_tolerance or complementarity/comp_scale>stationarity_tolerance
         or read['maximum_inequality_violation']>absolute_tolerance
-        or read['maximum_hard_boundary_violation']>absolute_tolerance):
+        or read['maximum_hard_boundary_violation']>hard_tolerance):
         raise ArithmeticError('The many-peak quadratic step failed its complete KKT check')
     return x,read
 
