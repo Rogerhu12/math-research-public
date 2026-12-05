@@ -59,15 +59,15 @@ class Bounds:
         v=lambda a:arb(int(a))/SCALE
         I=np.diag([arb(1)]*3);Hs=np.array([[sum(sum(q*q for q in row).sqrt()*xi[i]*xi[j] for row,xi in zip(V,freq))
                                            for j in range(3)] for i in range(3)],object)
-        assert pos(v(H)*I-Hs) and pos(v(daU)**2*I-DA.T@DA)
+        assert pos(I*v(H)-Hs) and pos(I*v(daU)**2-DA.T@DA)
         assert sum(sum(x*x for x in row).sqrt() for row in dV)+v(daU)*oldbase<v(amp)
         # All signs act on the same spatial derivative and all parameter values use the same true time Bernstein form.
         for sign in SIG.tolist():
             D=A.copy();DD=DA.copy()
             for j,s in enumerate(sign):
                 D=D+s*np.outer(V[j],freq[j]);DD=DD+s*np.outer(dV[j],freq[j])
-            assert pos((D+D.T)/2-v(m)*I) and pos(v(M)**2*I-D.T@D)
-            assert pos(v(dd)**2*I-DD.T@DD)
+            assert pos((D+D.T)/2-I*v(m)) and pos(I*v(M)**2-D.T@D)
+            assert pos(I*v(dd)**2-DD.T@DD)
         self.m=min(self.m,m/SCALE);self.M=max(self.M,M/SCALE);self.H=max(self.H,H/SCALE)
         self.h=max(self.h,amp/SCALE);self.der=max(self.der,dd/SCALE)
         self.rows.append([m,M,H,amp,dd])
@@ -103,7 +103,7 @@ def calc(final,old,depth):
                 if alpha<arb.pi()/2:
                     ang=alpha.cos();tube=(R-h)*ang;tube=min(tube,1/K)
                     row.update(alpha=str(alpha),m=str(ang),whole_r=str(tube),thousandths=int(float(tube.lower())*1000)-1)
-                    assert tube>arb(row['thousandths'])/1000
+                    assert (R-h)*ang>arb(row['thousandths'])/1000 and 1/K>arb(row['thousandths'])/1000
             out[name]=row
         out['complete_controls']=groups['complete'].rows
         print('SIGNED_TUBE_SLAB',i,json.dumps({k:{j:v for j,v in row.items() if j!='control_integers'} for k,row in out.items() if isinstance(row,dict)}),flush=True)
