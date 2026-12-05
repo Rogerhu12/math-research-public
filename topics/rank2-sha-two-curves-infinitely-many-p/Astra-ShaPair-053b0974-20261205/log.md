@@ -422,3 +422,12 @@ root全读ac7eba97a3febdf11af4052f46ac63980e09223e及reality修订187e78802b794a
 ## 2026-12-05 07:33:23 UTC：CM Fourier根与Hamilton primary的符号约定
 
 original指出Gaussian primary与四元数x≡1(4)代表在p≡5(8)的符号差。root核p5例、偶degree/projective旧作用及σ central sign均消，故所有R算子和已证等式不变；但λ、a_p和J3的barπ须始终用R36实际CM根。已在R40主稿及两补篇明写，删去可能暗示重选Fourier符号的短语。非新数学结论；防止后续读数符号混用。整投影c20ce127e413fe518319c7722f01bd8bebbcef8a已报#85 7434198486、#86 7434198654。
+
+
+## 2026-12-05 07:50:43 UTC：R41 全素共同纯迹
+
+root与global分别完整核f90e96f30596782dfdc9bdb079ffeedd51324064。U=−Y/2、两完整μ4投影与original scalar比例、E/K整截断、actual pole list、trace在ramification的regularity、mixed项最小p+b、l-sector、quarter b选择及两个Cauchy baseline均核通。明确裸Cauchy factor满秩，不声称其pH倍数非零。把旧端和∞支付后，余任务为same fixed matrix横向转移，未报目标完成。
+
+root完整读新会d6a18f42 H d72ac488cd6fff6d5dca5d5909bb7fc360b8f351及R1 2b76876f888b6335a7699afb5deb6d1e51db96c9（5fdaf3ff3465d2296e2ec99d3dbff3d24a197ea3），#84已评论7434282069区分对象。global另读R2 2fa806822a396ddaad5e9fcb853e13fb8bbaf751（72045702e0e2d993ab0d7fb0d170a794f06940f6），尚无native Smith供给。公开目标现19份H；私dc38ba868beab34e67fb39001991c9f10dc87a0c的19份H全比，route57da不变。07:38 root再试native仍502，随后只API核私head1a54dda4936a4419e85a7253d546e67017df734e根README blob f91824ac未变；没有记为真实pull。
+
+R40 Fourier根约定澄清73a3b39ebfc5d5eef2a7f23948b4966ff2e18c0c已报#85 7434224022；其不改变任何算式。

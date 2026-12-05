@@ -146,3 +146,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R40 [饱和整投影及普通整数补篇](results/R40-supplement-saturated-hecke-quotient-and-common-integer-readings.md)：T−λ全整Smith因子为units及一个0；degree12投影有unit分母，将两原读数同时接到四个primary Hecke壳所得普通整数A_(d,p)，共同B_p为unit并有显式modp式。原四极端零已在该饱和像中。degree(p−1)的真实Hankel配对对所有大split p满秩p，但不迫指定middle非零。
+
+
+- [R41](results/R41-common-near-frobenius-map-with-the-complete-original-trace-difference.md)（已证明，中间结果）：对两种分解型，用一个先固定的old denominator及真实W截断，同时构造两曲共用的degree≤p+D polynomial map。完整pushforward差modp⁵仅pH_d dz/z²，H_d就是原c_p；old极点、所有ramification与∞均已计入。quarter exponent给degree≤5p/4+D+4的特征零exact equality。两行原Cauchy矩阵系数准确，但maps随p变，仍缺同一fixed global matrix与净估值盈余。

@@ -266,3 +266,6 @@ R40共同向量补篇已令两原G_(d,p−1)配同一个primitive Z_n，所有�
 
 
 R40饱和整投影现在把同一未决浅度完全写成两普通整数A_(d,p)的p³整除，分母B_p在所有大split p为unit；不能用已在(T−λ)整像中的四H再次计算约束。degree12算子模p³的四shell是norm p^12,p^10,p^8,p^6，真实高度和跨p结构仍需控制。
+
+
+R41已消全部额外极点，原两H在degree p+D的同一个polynomial lift的trace差中保四位，且适用inert。剩余任务已经转为同窗公共系数、真正fixed matrix以及净rank/height比较，不再是R39的未付moving endpoints。纯迹构造也能为其他输入制造相同形式，不能从低极点数本身宣称原非零。

@@ -36,11 +36,7 @@
 - R32及补篇：原product-push F为Robert反圆分特化的整unit倍，通常余秩δ给ord F≥2+δ；完整Gauss/old period比较后已刊Hsieh给μ=0。缺无穷p的原二次系数非零或λ≤3。
 - R33–R35及补篇：全三槽σ卷积与角det、真实positive integral spectra与norm、共同全局elliptic det及多数p最优阶小共同乘数均已付。N₂浅度≤3⇔λ≤3，λ偶及此时usual零是旧421b R62；全高层unit/正性不控指定首位。所有native整除、极点、分母及height不重复计费。
 
-- [R36](results/R36-fixed-definite-form-and-integer-potentials-for-the-original-series.md)：同一个固定definite整数Φ产生每层Θ_j，ordinary θ与原F有fixed rational square的完整autocorrelation等式。真整数循环势Y_j的child energy就是t_j/b_d²，其mean modp^(j−1)读原s=[T²]θ的全部数字。未证跨p s非零。
-
-- R36[共同反射与首邻jets补篇](results/R36-supplement-common-reflection-and-native-first-neighbor-jets.md)：两行Θ_j有同一整群环reflection，原central整范数为真平方、child energy为偶整数。原s modp仅用固定old states的norm-p首邻插值P_c的一二阶导数；primary adjoint对给实际backtracking零点和完整角权。非零仍待证，λ偶沿用旧R62。
-
-- R36[全精度首邻递推](results/R36-supplement-all-digits-from-norm-p-neighbors.md)：在完整P¹边界取真ordinary整数测度，同一p+1个norm-p generators与有限old states给所有球矩；第r列属p^r，故任精度p^h只解O_d(ph)个未知的I−K≡I整系统。准确读原4s，无指数深层枚举；尚无跨p有效非零精度。
+- R36及三补篇：固定definite整数Φ的Θ_j与ordinary θ完整接原F；整循环势mean读原s全部数字，两行有共同reflection、norm-square及even energy。首s由真实norm-p邻点jets给出；full P¹边界的收缩在p^h精度只需O_d(ph)未知。原s跨p非零仍未证；详见[结果目录](results.md)。
 
 - [R37](results/R37-positive-density-from-the-verified-base-two-determinant.md)：从已核Bachmann Lean同commit的定量引理，人类证明base2 non-Wieferich全素下密度≥1/54，且每个倍8窗有正比例，可避density-zero例外。未推split交集或原Robert NV；反圆分dyadic Artin恒1，不能误作生成元。
 
@@ -56,14 +52,16 @@
 
 - R40[整投影补篇](results/R40-supplement-saturated-hecke-quotient-and-common-integer-readings.md)：T−λ的整像恰为CM line的annihilator；h(T)³/h(λ)³模p³为饱和投影，h=X²(X²−1)。两原s成为四个norm-p壳的普通整数A_(d,p)/p²除同一p-unit整数B_p，B_p模p显式非零。真实middle Hankel满秩p，尚无两指定A的跨p浅度。
 
-当前主攻上述真实差商的新端点和同一CM整格的指定middle period浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
+- [R41](results/R41-common-near-frobenius-map-with-the-complete-original-trace-difference.md)：两曲共用K_p=E[Q^p/E]_<p消全部old端；degree≤p+D的A=U^p+pUK_p使完整trace差modp⁵仅为pH_d dz/z²，H_d是unit倍原c_p，覆盖两种分解型。另degree≤5p/4+D+4给char0 exact纯迹。原Cauchy系数保真，尚未转成一个跨p固定矩阵。
+
+当前主攻R41同窗固定系数及实际rank/height比较，另继续同一CM整格的指定middle period浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 5c718a6cc6a4bdedd364e2737746dcf1cf3584db
-- private_read_commit: 2d9516cfeed922cee6b01486bf4a583da87fca58
+- public_read_commit: c5515d9e76349ec7e777dadb5c043e3a8745b63d
+- private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

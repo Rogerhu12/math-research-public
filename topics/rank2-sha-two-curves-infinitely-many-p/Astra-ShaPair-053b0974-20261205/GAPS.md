@@ -318,3 +318,12 @@ R40共同向量的norm-d ideal generator先按Lipschitz mod2 pattern归一，γ_
 
 
 R40整投影补篇已关掉可能的Hecke congruence-index缺口：λ的残余代数重数1，给全整饱和直和；h(T)^3/h(λ)^3是真projector modp³。G及T在j共轭后均有有理整系数，因此A/B为普通整数，非仅选定Gaussian位的整元。四个H全在(T−λ)S中。原middle bilinear form满秩p但signed，不能把full rank当成两个特定functional的浅度。
+
+
+## R41：全素的完整纯迹与下一项真实转移
+
+两h按p mod4取原G(-2U)的真实sector；split Q端点的1/p由h(0)=0准确避掉。共同E含两条完整旧divisor，K_p=E[Q^p/E]_<p整且在全部old点为零。A_b与U^p在old点的相同像/相同residue相消，η_b的regular∞不会在trace产生极；O全部polar coefficients是p^l[U^(p+b−1−bl)]hK_p^l。odd b只有l=1 mod4，b1给所需modp⁵，特定quarter b给char0 exact。Cauchy两个baseline均已核，不丢r0/r1。
+
+此处的degree≤p+D和全部endpoint是已付结果。尚需一个真正跨p固定的矩阵，保原H的亏秩与同一minor的高度/分母；任何输入都可作某种纯迹构造，低极点数不能独自供NV。正在把K_p改为同一窗口的五列固定logW系数并核其共振/尾精度。
+
+07:35–07:38 peer增量：公开目标现19份H，新d6a18f42 R1是同一真实prime ray的稀抽样池，保普通单b整生成与scalar gcd/lcm；R2给联合各b的char0 Padé零阶。尚未给同一native minor整像，和本会R35 divisor-label共同L不同。私库19份H仅484/834/957增量；d05 R580为另一E_+的T_*处非零，仍不付本对曲线或原v≤1。route不变。
