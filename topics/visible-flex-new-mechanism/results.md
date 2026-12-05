@@ -223,3 +223,4 @@
 ## 2026-12-05 14:26 UTC：修正实体的逐格全谱材料结果
 
 [47527065421](notes/2026-12-05-47527065421-covered-spline-cells-and-full-spectral-material-steps-improve-the-repaired-rolling-images-on-three-independent-layouts.md)：7939点涵盖每个真材料格，14实际层使工作峰1.55905→1.26171，两原独网峰1.56289/1.56740→1.22907/1.24801；第三9506点峰1.30030。所有新六迹/模型保留。τ1/8同一无解模型被多求一次的12.06s已计入762.419s，后续无改变即停止重复层。物理曲率与1ppm共同g仍未过；下一固定475273新初体度量继续。
+- [A new early separating velocity on the fixed actual initial spindle](notes/2026-12-05-47530381381-a-new-separating-velocity-changes-the-early-spindle-motion-while-the-actual-initial-shape-remains-fixed.md). The initial peak strain rate falls from .15542 to .13204. All four full-time trajectories retain a later metric error above .221 and positive ball penetration.
