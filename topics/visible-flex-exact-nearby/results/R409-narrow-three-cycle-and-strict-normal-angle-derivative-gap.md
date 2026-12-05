@@ -95,3 +95,21 @@ $$
  -.00018703393<S(-.066)<-.00005266901.
 $$
 Both continuous zeroth tubes completed without exit; their terminal transformed errors were below $.000029288$ and $.000029310$, respectively. The executed waist, field and three-foot source hashes are the same as in the six-job table. The two independent endpoint jobs are [145518358050 at $-.073$](https://github.com/Rogerhu12/math-research-public/actions/runs/47470709796/job/145518358050) and [145518358003 at $-.066$](https://github.com/Rogerhu12/math-research-public/actions/runs/47470709796/job/145518358003), workflow commit 7a0f1a276f7f78946b7b70a9e4a78aa4930abc39. Thus the actual symmetric cycle and the sufficiently small self-aligned fold cycles in this result can be chosen in $(-.073,-.066)$, with the previously proved derivative bounds. The separate first-angular-derivative attempt in this workflow does not enter either endpoint sign.
+
+## Smooth angular root rows of the frozen waist
+
+For the smooth frozen seven-angle waist, including $p=0$ and all the R401 compact guard parameters, the actual full root functions $u,v,C,B$ and the normalized primitive $Q$ are $C^\infty$ in the material angle. This concerns pure angular regularity. No uniformity in derivative order or numerical value of a high-order bound is required.
+
+Indeed for every fixed integer $k$ the frozen initial pair has bounded $W^{k+1,\infty}$ norms, since the material clock and its inverse are smooth and the waist radius stays positive. The preceding transformed commutator induction is valid for every $2\le j\le k+1$ with the same top coefficient $(j+1)wM_1+|\beta|(1+3zM_0^2)+\zeta$. The initial positive-time comparison and the transfer at the common switch apply identically. Thus $u$ and $nv$ have bounded angular derivatives through $k+1$ throughout the late interval. These bounds may depend on $k$ and are uniform for the indicated compact family.
+
+Write $A$ for the positive angular-speed coefficient and $\chi_t=-Au(t,\chi)$ for the central material characteristic with $\chi(t_s,\theta)=\theta$ at a strict switching time. Its angular derivatives and those of its inverse through order $k$ have uniform bounds and limits since $A$ is integrable and the spatial velocity has the stated derivative bounds. The unscaled equation gives the exact identity
+$$
+ v(t,\chi(t,\theta))=v(t_s,\theta)\exp\!\left(
+ \int_{t_s}^t[-A u_\theta+\beta(1-u^2+(nv)^2)](\sigma,\chi(\sigma,\theta))\,d\sigma
+ \right).
+$$
+Every angular derivative through $k$ of the integrand is dominated by a constant depending on $k$ times $|A|+|\beta|$. Dominated integration gives a $C^k$ terminal limit, and inversion of the limiting central flow gives this limit in the original material angle. Similarly
+$$
+ u_t=A[u u_\theta-(nv)(nv)_\theta]-\beta u[1+u^2-(nv)^2]
+$$
+has integrable $C^k$ norm. Its actual root limit is $C^k$. As described in R401, the limiting $v$ is separated from zero; taking the reciprocal, quotient and angular primitive gives the asserted regularity of the physical rows in the chosen orientation. Since $k$ was arbitrary this proves the claim. The R404 finite-front input only has the earlier finite-order bounds; with the four orders available there, the same reasoning gives $C^3$ angular limits for its unscaled $u,v$.
