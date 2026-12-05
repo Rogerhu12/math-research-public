@@ -1,0 +1,8 @@
+{
+  "source_commit": "292b31ae91ffcbc9a8700861ecfce4eac746b4cc",
+  "retained_current_manifest": "results/runs/47541350997/extension-1-a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2328,
+  "tracked_directory_before_bytes": 198748713,
+  "registry_sha256": "9151f1c4e4b0d64e38aa6cfc59cc4be8100759e0f0afb7bcd834ab1ad792df17"
+}

@@ -6595,6 +6595,14 @@
       "git_blob": "d1f4eb1add96e39908985abe2c53d9489d119968",
       "source_commit": "cc4309843536e7f79603ddf0da86ed8f189f72d0",
       "producer_script": "read_H010_actual_out165_through_last_original_control_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47543295868/extension-1-H080-original-73-control-amplitude-energy-torque-strain-plots/run.json",
+      "bytes": 2328,
+      "sha256": "3999e9c8ba094c3dfde13b029c4520247c3c034d5d7891db3cec1a580b24e75d",
+      "git_blob": "2400ba3383a3a7a4428f4280cda1de872f60645d",
+      "source_commit": "292b31ae91ffcbc9a8700861ecfce4eac746b4cc",
+      "producer_script": "read_H080_complete_phase_plot_sources_4f20805d.py"
     }
   ]
 }
