@@ -26,6 +26,8 @@ R1306 对旧帽和旧 $g$ 的闭合给出真正排除。R1308 支付新帽、新
 
 在同一原2228的首个真实正侧解析片，保持轴坐标 $x(t,u)$，只改两个横向坐标的 $t$ 向加速度。抹去宽 $w$ 的腰内加速度，用两处支撑分离的多项式回补其零、一阶矩，积分便得到真实原腰曲线 $\Gamma$ 的正宽广义柱，外侧原肩及其二阶迹完全恢复。对某个充分小的正有理 $w$，中心第二形式趋近原腰两条主曲率中经向分量的凸缩放，外部真正 $C^2$ 近原世界；R1311 严格曲率、支持、直径余量遂给同一新世界的厚度、材料与标记结论。芯上用真实轴长和 $\Gamma$ 弧长角即得精确不变度量，此存在命题没有把整个肩的度量一并确定。现在固定 $H=1/256,w=1/4194304$ 的724701字节真系数包已在本地用有向区间覆盖：90696检验盒、79807终止叶、无未解盒，四个曲率正定式、直径及内支持全部严格通过，真实柱半宽 $>6.3284260047\times10^{-7}$。独立公开47455340038/job145467260240/artifact15903418946已success，724701B有理系数逐字相同、同90696盒全部通过；固定候选的嵌入由SPD支持流投影的单叶覆盖证明支付，完整八余量与工件SHA见[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)。**共同度量仍须在这个真腰柱与原极盘之间的全部肩上实现。** 若新肩继续变化，每个最后冻结世界还需同物件厚度证明和全域 Gram／精化；此前自由 Codazzi 的非线性 Gauss 与空间闭合责任仍在。
 
+[R1313](results/R1313-scalar-gauss-residual-controls-a-closed-cartesian-shoulder.md)把满足真实端矩的Codazzi张量转为每个有限Gauss残量下已实际C²闭合的Cartesian肩，并量化全Gram与真曲率误差。全肩F/Fθ的小界仍须真正求得；该重建没有抵扣最终嵌入、reach、直径和固定输入精化。
+
 ## 邻题与换物件
 
 - [母题 R9036](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)的固定输入、全时管和五网格可复用；[R9032](../visible-flexible-closed-surface/results/R9032-bf5e-all-time-material-and-image-upper-bounds.md)严证原命名族材料比小于 .171259。
