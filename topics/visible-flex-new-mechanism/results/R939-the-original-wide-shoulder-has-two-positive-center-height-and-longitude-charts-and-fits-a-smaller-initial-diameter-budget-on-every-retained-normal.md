@@ -1,0 +1,30 @@
+# The original wide shoulder admits two positive offset height and normal-longitude charts up to the true joining height
+
+**已证明。** For the physical wide-shoulder definition with SHA-256 <code>6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3</code>, retain the original waist through material ring 23 and continue it on the same defined surface up to inward-center height $.211$. For $r=.2997$ and $r=.29$ separately, ordinary height and horizontal normal longitude give coordinates on this inward center from the waist seam. Every constant-height section is a regular strictly convex oval supporting the vertical axis in its interior. The outward companion $X+rN$ has positive height derivative at fixed normal longitude with respect to the inward-center height. Both conclusions refer to the original physical map. They do not require choosing an interpolating Fourier trace for its ports.
+
+| Certified bound on the full retained piece | $r=.2997$ | $r=.29$ |
+| --- | ---: | ---: |
+| Inward-center material height speed, lower | .99999988 | .99999988 |
+| Inward height-longitude numerator, lower | .20996577 | .20996577 |
+| Outward height-longitude numerator, lower | .00001915 | .00450167 |
+| Positive section-orientation numerator, lower | .00012087 | .03434261 |
+| $\lvert N_h\rvert^2$, lower | .90484502 | .90320645 |
+| $C_h\cdot N_h$, lower | .14588972 | .15558823 |
+| $\lvert C\rvert+r$, upper | 1.425486 | 1.421858 |
+| Weak-axis halfwidth of all inner balls, upper | .480518 | .481248 |
+| Greatest inward-center height through ring 23, upper | .183311 | .180875 |
+
+Here $C=X-rN$, the index $s$ is the original radial material coordinate, and $[A,B]$ is the oriented horizontal determinant. For $Y_d=X+dN$ write $Z_d=(Y_d)_z$, $K_s=[N_h,N_{s,h}]$, $K_u=[N_h,N_{u,h}]$. The slope of normal longitude is $K_i/|N_h|^2$. The computed quantities
+$$
+ J_d=(Z_d)_sK_u-(Z_d)_uK_s,\qquad
+ Q_d=[N_h,(Z_d)_s(Y_d)_{u,h}-(Z_d)_u(Y_d)_{s,h}]
+$$
+give the longitude Jacobian numerator and section-orientation numerator. At fixed $Z_{-r}$, positive $(Z_{-r})_s$ and $J_{-r}$ give a strictly increasing longitude in the original material angle. The seam normals wind once on the genuine waist. Since $N_h$ never vanishes, homotopy supplies degree one on each section, and the increasing longitude is a global angle coordinate there. The centered height sections have positive radius of curvature $|N_h|Q_{-r}/J_{-r}$ and horizontal support $C_h\cdot N_h/|N_h|>0$. Each weak support is attained on the material weak mirror. The full weak width follows from the two reflected supports. On a ray of fixed longitude, the companion height derivative is $J_{+r}/J_{-r}$. Its certified lower bounds were .00004689 and .00882879 respectively. Reflection gives the same geometry on the lower shoulder.
+
+**Smaller rolling radii.** Every $r'\in[.285,.29]$ retains a true center chart up to height $.2094$ and all of ring 23 lies below $.18244$. Work on the already covered $.29$ shoulder cells. The horizontal Jacobian $J_d$ is affine in $d$ and hence positive for all $|d|\le .29$ from the two certified endpoints. The established full-shoulder bound $\lVert dN\rVert<2000/601$ and $|X_s|=1$ show $(Z_{-r'})_s>.99999988-.005(2000/601)>.983$. The height changes by at most $.005\sqrt{1-.90320645}<.00156$ at each material point. Every angular cell has a certified terminal height above $.2110027$ at $.29$. The section-orientation numerator stays positive while reducing the radius. Indeed the tangent $(Z_d)_s(Y_d)_u-(Z_d)_u(Y_d)_s$ is horizontal, is orthogonal to $N$, and is nonzero by regularity of the signed normal strip and $(Z_d)_s>0$. Its horizontal determinant against $N_h$ therefore cannot vanish. The center support remains positive since decreasing the distance moves the inward center in direction $+N$. The inward ball $\overline B(X-r'N,r')$ is contained in $\overline B(X-.29N,.29)$ at the same true original point. In particular the original hard shoulder and all its inner balls remain inside the origin ball of radius $1.421858<5(.285)$. The waist cylinder follows by vertical translation and reflection between its two seam heights.
+
+The initial widening cap plus its $.2997$ inner balls lies inside the radius-$1.415461$ origin ball by the separate [complete-disk bound](R939-the-complete-initial-widening-disk-fits-both-size-budgets-and-none-of-twenty-four-common-pose-schedules-produces-a-single-parabolic-center-bridge.md). Ball nesting gives the same bound for its smaller radii. Both real hard pieces are therefore compatible with the initial $D\le10r'$ size budget throughout $[.285,.29]$. To attain it, the free spatial bridge must itself stay in the corresponding size bound and satisfy all the normal and metric conditions.
+
+The [directed source](../scripts/r939_certify_the_height_and_normal_longitude_coordinates_and_the_ball_size_of_the_original_negative_shoulder_before_its_positive_center_bridge.py) used the six physical body fields of the already fixed surface. It intersected independent direct and Weingarten bounds for both $N_s$ and $N_u$, then tested the two signed offsets on full material boxes. Adaptive quarter-circle subdivisions at 384, 768, 1536 and 3072 sectors accepted respectively 36, 153, 807 and 558 sectors. Their exact rational total measure is one quarter-circle. At both radii every angle reached the true target by material ring 47. Original Gram and signed-strip bounds used here are established in [the ring-68 normal strip](R938-the-complete-reflected-wide-waist-normal-strip-through-circle-68-has-radius-at-least-0.3005.md).
+
+[Official run 47502182708, job 145618447773](https://github.com/Rogerhu12/math-research-public/actions/runs/47502182708/job/145618447773). Scientific elapsed time was 102.444 seconds. Artifact 15925107431 has 3780 bytes and ZIP SHA-256 <code>eadc62deb444f06dd59d686c0edc1d7f7a6205b45a9839495e6b935cf07c9353</code>. The 3958-byte summary has SHA-256 <code>7ecbaada4bb90621d85e9f562f83b9d7e3f4566a8ec2ff574fbbe508de7c8b1b</code>.
