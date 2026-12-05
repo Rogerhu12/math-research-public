@@ -1,0 +1,26 @@
+{
+  "source_commit": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+  "run_id": 47546457202,
+  "job_id": 145756078285,
+  "archive_id": 15944041994,
+  "archive_sha256": "340a8102130d7173122757a3837efac6387ed715e766daf26baea0119fc6feb8",
+  "archive_bytes": 364023,
+  "actual_controls": 73,
+  "csv_sha256": "1c93068241aa367733c5e6a7a61e5eaaddc69d366ea669e2827ade145ab3cfe4",
+  "archive_receipt_sha256": "5dd2e778e66788c652ede7fd6389b2f643b9767b0f17805e0b31174d4054bd2b",
+  "original_plot_index_sha256": "e19fc83226127b8b807faf9e159b6711024bd12e6c696fbd6d03f983e1411ff8",
+  "figures": {
+    "phase_history_figures/amplitude_vs_orientation.png": {
+      "bytes": 93808,
+      "sha256": "3072fe131b8db0bbb94235086ead0bb44a985362bb7fd8bfa0ba5b25d37aba84"
+    },
+    "phase_history_figures/energies_vs_orientation.png": {
+      "bytes": 109108,
+      "sha256": "755cad91c15f36e21ed69ba6be41c5ab2dfd4b76fb0074ea3f546d104ae4d043"
+    },
+    "phase_history_figures/torque_and_strains_vs_orientation.png": {
+      "bytes": 184524,
+      "sha256": "9f3343ebdfa5fc3f25790b743292c58478e6a1e4923b8d63168b8437eaaa970c"
+    }
+  }
+}
