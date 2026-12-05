@@ -6,7 +6,7 @@
 
 [R1328](results/R1328-a-thick-spatial-successor-with-a-wider-one-ppm-material-collar.md)是固定8bb的新已证厚实体：D<2.56925、reach≥.256926、δmat>.20177D、δE>0；v≥.9971闭带全角全相位达8.633e−7，v≥.998与两帽精确。主肩约.00382，完整精化未付。下一联合求解必须重算同一物体和材料图，不能相加不同对象的有限改善。
 
-[R1329](results/R1329-a-compulsory-bend-and-a-constructive-gram-correction-at-the-rolled-axes.md)付真卷轴必要二形尺度和显式三积分；首步在常用宽度实际变坏，四交汇点与全肩仍缺。现有同号两卷还有负K下的Gauss绕数约束，正在改**新增横卷的物理符号**而保持目标A/R/49b7及原帽不变，必须另付新全管，不声称已成精确闭解。
+[R1329](results/R1329-a-compulsory-bend-and-a-constructive-gram-correction-at-the-rolled-axes.md)付真卷轴必要二形尺度和显式三积分；首步在常用宽度实际变坏，四交汇点与全肩仍缺。同号两卷的负K/Gauss绕数约束促使改新增横卷的物理符号；[R1330](results/R1330-an-opposite-transverse-roll-with-a-certified-thick-one-ppm-collar.md)已在同一目标A/R/49b7及原帽上另付反号实体全管，仍保两完整材料领1ppm。主肩尚未精确，改符号并非存在证明。
 
 Fermi真实run47554027824已完成9射线两档，s=.25时j的半宽相对约1.4356%，说明当前物面的测地分离明显依角，不能只改轴对称r就精确；这不是任意图的C⁰误差下界。母体原肩全步真实G+.018651（6.22%）而内F约8.6e−13，端M/N及全六jet仍失配；帽后继47553996296已恢复原方程正支。继续在已获G上校正整个共同接缝。
 

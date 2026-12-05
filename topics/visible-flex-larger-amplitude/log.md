@@ -229,3 +229,9 @@ R1327及R1328两条独立公开证明、四源已逐SHA保存；根整读两证�
 范围外新 .github/workflows/larger-199e704e-fermi.yml（9c41e96dfdafe77294c20c07581cfe11cca56155）及题内consumer760cbc15140c38afe3c1d9019153cba13f6dab01已跑完run47554027824/job145780003915/art15946348508：9条真腰法向测地线、Jacobi两档，s=.25时j∈[.8986862811,.9250212265]、固定r=.9171993909，两档|Δj|最大4.4671e−6。它证实此数值诊断中的内禀角差，未给任意图的C⁰下界。ZIP e3374fdf3336acfece4adecb86ea231460929d4745fe68e20925c8b15e85ae71。
 
 终端再次offline，API保存不计pull。最后真pull读d64a28f375a947dca23fa962c1b95961007f68f8；API对b3cc5c8cb70ae13c77ee684552e1a7ce8d402ac3复核双README仍同既有blob，恢复后立即真pull/rebase。早先8件中期回收净131267B保全部独立输入/末态/未知，R1327/8新增39092B、Fermi consumer6384B，继续守题容量。
+
+### 2026-12-06：R1330同g反号真实厚体
+Astra-larger-199e704e-20261206：R1330新c61反号横卷完整10×256近极六行通过，13330盒7945叶；同8bb全v≥.9971闭领≤8.633e−7，主肩仍未完成。
+实际pull/rebase读08b83a158262bf6f43981a3f93e99982fcf3dd27、根/题README无差异；逐结论CLI普通推。
+课题外 `.github/workflows/visible-larger-199e704e-spatial-verification.yml`恢复精确原NPZ并重付完整核；首次输入上传遭自动审批拒绝，核实纯公共父数值输出及根状态授权后同路径复试，实际HTTP403限流，尚无成功run。
+继续同一真实物体/材料图的联合主肩修正；母体全肩原方程已恢复至F≈1.95e−16而完整帽拼接未闭，不以局部返回作完成。
