@@ -1,0 +1,15 @@
+{
+  "source_script": "scripts/r939_test_expanding_affine_normal_flows_on_the_archived_two_cap_sphere_before_searching_all_long_chords.py",
+  "source_git_blob": "5b580191e0d0438d83a5fdc4dcf4ed3e2322b8ec",
+  "dependency_blobs": {},
+  "source_run": 47495688726,
+  "target_reach": 0.716,
+  "times": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "scope": "Read four existing finite spatial layouts at common times, zero PDEs, varying all possible expanding affine normal-flow parameters per time. A negative outer bound for the most general matrix covers its more restricted subclasses."
+}
