@@ -109,3 +109,7 @@ R15自相关已由固定level32 Hamilton向量的真整数Gram支付：投到G�
 ## 2026-12-05 R17 增量
 
 正式普通Dirichlet GRH的输入范围已核并实际调用；修正LLS给全部大split p的log²p素数生成元。结合#86 R34，任意原深度重建不再付非Wieferich分母的一位成本；源共同分母逐p O(log⁵p)、全窗口O(log⁶X)。这些界不计长轨道合成后的次数，不使原CLS完整迹自动非零。#86 R35固定源稀子族直接引用，不重做。主缺口仍是原低阶读数的无穷研究p非零。
+
+## 原ordinary minor的低角条件
+
+本会notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md已核原raw cylinder、真实Mahler窗口与七角条件。高层同七个modp测试整行拉回r=2，不能重复计入determinant；真实pivot与初始窗口仅O(√n)秩差。还需同一实际minor的新增独立估值或精度供给。

@@ -91,3 +91,7 @@ R16原生在真实pull bf39f69ea4e8efbe323568f2460779edec1fe58b、核规则后�
 逐个核对Tomas固定Main/Statements、Rubinstein五定理axioms.out，以及homeow冻结as-published树的src与三构建输入完全相同；没有声称本终端重编。修正LLS 1309.3595v3 p.2 Th1.1(2)适用于每个大素数p，给log²p以内素底生成Fp×。直接接#86 R34单位逆，得原全部深度零精度损失及源分母O(log⁵p)/O(log⁶X)；#86 R35固定源无穷子族不重做。原完整迹非零仍未证。
 
 上次正式R16提交297147a22f3252f797241b8091c5ca572d2875ed；已评论#85/7428669761、#86/7428669974。本次R17只写本会子目录，不改题面、来源或他会文件。
+
+## 2026-12-05：保存已核原ordinary minor比较
+
+R17正式main f556f1456a39f00bcce49dfaf0738619e7c213ae，已同步#85/7429104689、#86/7429105013。保存此前完成、主代理已逐源核对的same-minor note：#16 R46原cylinder，#14 R68完整grid，#52 R2 raw measure与R4真实pivot位移预算，#53 R1 factorial归一。只给原初始窗口的node-by-jet比较与O(√n)秩差，不偷换行列式；正通常余秩的七个modp低角条件在所有高层整行拉回r=2，不重复收费。R18混合固定definite向量及73局部因子正在独立审查，尚未作为证明登记。

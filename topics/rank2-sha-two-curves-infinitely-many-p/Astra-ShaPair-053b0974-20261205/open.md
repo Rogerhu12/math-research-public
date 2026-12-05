@@ -77,3 +77,7 @@ R15自相关已由固定level32 Hamilton向量的真整数Gram支付：投到G�
 用户许可的正式Dirichlet GRH已按陈述、公理记录和同源树核对，并用于修正LLS Th1.1(2)。每个大split p现有至多log₂((p−1)/4)个素底b≤log²p生成原节点群；#86 R34使原L减唯一全局均值在任意模π^r深度零损失重建。共同真源分母的逐p/窗口预算是O(log⁵p)/O(log⁶X)。
 
 未证明该小源预算控制长轨道算子的像、原四标记的完整迹或某个固定minor。#86 R35在一无穷子族已有更小的固定四源degree21；本结果的增量是全部大split p覆盖。两者均不提供原CLS跨p非零，不得把LLS的生成元非消失当成原Sha判据成功。
+
+## 同一ordinary minor：七个低角条件的高层拉回
+
+[已核对的原cylinder比较](notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md) 将原raw Mahler初始窗口识别为固定两变量有理核的node-by-jet矩阵；与真实后移pivot集只得O(√n)的秩差，未把两行列式等同。正通常余秩才给I⁴的七个额外低角条件；所有高r的这些modp行作为整个形式级数拉回r=2的同一行，且行自身非零。因此未产生所需n²/p额外估值。不能以单个CLS深消失代替正余秩前件，亦不能把同七条件每层重复收费。

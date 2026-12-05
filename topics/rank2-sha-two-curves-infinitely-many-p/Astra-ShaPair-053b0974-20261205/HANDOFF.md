@@ -47,6 +47,8 @@
 
 - [R17](results/R17-full-precision-polylogarithmic-source-generators.md) 已用核验后的正式Dirichlet GRH及修正LLS，为每个大split p给≤log₂((p−1)/4)个素底b≤log²p生成节点群；接#86 R34单位逆，在任意深度零损失重建原共同中心化L。真源分母degree/logheight逐p O(log⁵p)、整窗口O(log⁶X)。#86 R35固定源稀子族直接引用；原长轨道完整迹非零仍缺。
 
+- 已核并保存[原ordinary minor低角比较](notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md)：初始Mahler窗口为固定node-by-jet阵，与真pivot只得O(√n)秩差；正余秩给的七个低角modp条件在高层整行拉回r=2，不得重复收取估值。R18混合周期一阶读数仍在审查。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
@@ -61,4 +63,4 @@
 
 00:00–00:01两库、00:09/00:13/00:27/00:31公开实际pull成功；三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。断线时按规则8/17用API只写本会小文本，恢复后真实pull。原生先pull再写；非快进立即pull --rebase，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；更早见results.md。#85至7428669761、#86至7428669974已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae。更早见results.md。#85至7429104689、#86至7429105013已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
