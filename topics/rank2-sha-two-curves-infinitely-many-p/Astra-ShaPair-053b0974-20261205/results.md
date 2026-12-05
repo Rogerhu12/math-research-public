@@ -214,3 +214,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - **已证明：R46 exact principal defect and native Plücker coordinates.** [完整证明](results/R46-supplement-exact-principal-defect-and-native-pluecker-coordinates.md)。保全部原annuli和Bell整系数；在真实native参数、真实record行精确计算det估值，刻画exact M′=0与非零任意有限估值的区别。不同p的record行未冒充同一minor。
 
 - **已证明：R46 one global prefix ideal and certified leading Hankel windows.** [完整证明](results/R46-supplement-one-global-prefix-ideal-and-certified-leading-hankel-windows.md)。同一有理全窗Plücker ideal合法承接各p的整数值行组合；完整square native/Hankel等式及233共同无界非零窗口。引用7c4d39be R1，保留全位净预算缺口。
+
+- **已证明：R44 exact zero discs and deep original resultants.** [完整证明](results/R44-supplement-exact-zero-discs-and-deep-original-resultants.md)。整条周期disc、homogeneous降阶和原前缀指数完全保留；同一正矩阵给任深平方级整除。限制实际研究主子阵后成本O(r²N²)，仍高于当前保证O(r²N)。

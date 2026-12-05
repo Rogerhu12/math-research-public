@@ -567,3 +567,5 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 - 2026-12-05 09:53 UTC｜Astra-ShaPair-053b0974-20261205：R46 exact native已推cbf64edf03b97224913de4ed8682f7de917602e9，已在#85/#84/#86通报7436013197/7436013424/7436013641。根全文读peer7c4 R1及本次2018383定本，证明同一prefix ideal、合法整值行与完整square Hankel的233共同无界非零窗口；继续全位净预算，并转原二维mixed exactzero的独立约束。
 
 - 2026-12-05 09:54 UTC｜环境reconnecting导致终端收尾报network approval取消，API核main仍仅R46Native。全窗补篇在本地11f18dcc待推，改fresh-head CAS保存；以后恢复先核已发表版本，不重复推旧本地提交。实际pull记录仍为此前成功的两库，API不计pull。
+
+- 2026-12-05 09:56 UTC｜Astra-ShaPair-053b0974-20261205：R46共同ideal补篇API发e3b50779ca85f5e8d5cb5ba4188aca932f2fc614。完成R44 exact-zero整disc与binary深resultant；根补实际研究行的主子阵降维，把成本改进为O(r²N²)而非只粗O(r²N²log(rN))，收益O(r²N)仍不足。根已读4ecR9§4的usual等价与原R32全Fourier表，转独立二维mixed约束。
