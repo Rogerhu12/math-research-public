@@ -14,6 +14,7 @@ def main():
     catalogs = (
         ("archived_run_manifest_bodies_4f20805d.json", "q151-exact-git-manifest-recovery-v1", "run.json"),
         ("archived_completed_progress_bodies_4f20805d.json", "q151-exact-git-progress-recovery-v1", "progress.json"),
+        ("archived_completed_fold_block_indexes_4f20805d.json", "q151-exact-git-fold-block-index-v1", "index.json"),
     )
     records = []
     for filename, schema, member in catalogs:
@@ -24,7 +25,7 @@ def main():
         if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
             raise ValueError("Different recovery schema or owner")
         for item in data["files"]:
-            source = data["source_commit"] if member == "progress.json" else item["source_commit"]
+            source = item["source_commit"] if member == "run.json" else data["source_commit"]
             records.append((source, item, member))
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
     relative = task.relative_to(root).as_posix()
@@ -33,6 +34,8 @@ def main():
         name = Path(item["path"])
         if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or name.name != member:
             raise ValueError("Out-of-scope recovery path")
+        if member == "index.json" and ("/states/blocks/" not in item["path"] or "/extension-1-fold-" not in item["path"]):
+            raise ValueError("Out-of-scope completed fold block index")
         path = task/name
         if not path.exists():
             return False
@@ -46,6 +49,7 @@ def main():
             pending[source].append((item, member))
     restored = 0
     restored_progress = 0
+    restored_indexes = 0
     for source, items in pending.items():
         if len(source) != 40 or any(c not in "0123456789abcdef" for c in source):
             raise ValueError("Invalid immutable source commit")
@@ -60,7 +64,9 @@ def main():
                 raise ValueError("Restoration did not produce the original body")
         restored += len(items)
         restored_progress += sum(member == "progress.json" for _, member in items)
-    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress,
+        restored_indexes += sum(member == "index.json" for _, member in items)
+    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes,
+                          restored_original_fold_block_indexes=restored_indexes,
                           restored_original_progress_bodies=restored_progress,
                           verified_registered_bodies=len(records), numerical_recomputations=0)))
 
