@@ -723,7 +723,7 @@ H150/.4的36对去返同角，幅、能、矩最大绝对差分别为3.99×10⁻
 
 .1和.2 mm各自45°的3002维固定S截面正定。五厚度共同测过的5°–25°内，驱动矩均在20°最大，25°的幅比61.79%–62.29%。[各厚度与前驱](notes/section11_measured_comparisons_4f20805d.md#自由方位加载与返回)
 
-H150/.1去5°的W1→W2经向最大差.559%。沿两原场连线扩维后，双源驻点九项响应较W2差<.469%，较原F5的膜能差4.627%。30°固定方位放松幅值，在3735坐标联合空间得到正幅驻点 $C=4.31526$ mm。G3、G5余力均约1.884×10⁻⁶；原3009坐标与新场的膜能、内面峰分别差5.764%、4.110%，3728维变形切线仍待测。[30°实场与两种位移空间](results/source_receipts/H010_thirty_degree_positive_low_field_material_and_source_comparisons_4f20805d.json) [原场和余力](results/source_receipts/H010_first5_chord_and_low30_checkpoint_H020_five_half_fields_4f20805d.json)
+H150/.1去5°的W1→W2经向最大差.559%。沿两原场连线扩维后，双源驻点九项响应较W2差<.469%，较原F5的膜能差4.627%。30°固定方位放松幅值，在3735坐标联合空间得到正幅驻点 $C=4.31526$ mm。G3、G5余力均约1.884×10⁻⁶；原3009坐标与新场的膜能、内面峰分别差5.764%、4.110%，固定方位放松幅值时，两源3728维切线全正（最低均约.000374072）；撤去方位约束后，+.03892787 N的相位反力给出一阶降能方向。[完整谱](results/source_receipts/H010_actual_low30_joint_fixed_phase_full_inertia_4f20805d.json) [30°实场与两种位移空间](results/source_receipts/H010_thirty_degree_positive_low_field_material_and_source_comparisons_4f20805d.json) [原场和余力](results/source_receipts/H010_first5_chord_and_low30_checkpoint_H020_five_half_fields_4f20805d.json)
 
 ### 11.6 新增结果的验收与来源
 
