@@ -297,3 +297,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 2026-12-05 19:32 UTC — 47559536892 全圈架三宽30幅和 47559987343 的跨帽严证，[物形](notes/2026-12-05-47559536892-the-full-rim-frame-recovers-the-helicoidal-spindle-caps-but-none-of-thirty-sleeve-trials-improves-all-five-layouts.md)、[端片](results/R939-the-real-pole-poses-separate-all-four-helicoidal-cap-pairs-after-the-first-point-zero-two-seven-of-the-motion.md)。
 
 2026-12-05 19:47 UTC — [两张真实螺旋帽的域依点切架与五个完整物形](results/R939-two-spatially-varying-helicoidal-cap-frames-improve-the-five-measured-spindle-metric-and-curvature-peaks.md)。37 个真空间自由度，完整上/下谱带，八幅选五图。run 47561066773。
+
+2026-12-05 19:54 UTC — [两整螺距帽全时 .716 双侧法球](results/R939-the-two-complete-moving-helicoidal-caps-clear-all-ordered-normal-balls-at-radius-point-seven-one-six-during-all-four-motions.md)，官返 47562075365，全时有序半径 .716，早时双向支撑余 >.09694321。
