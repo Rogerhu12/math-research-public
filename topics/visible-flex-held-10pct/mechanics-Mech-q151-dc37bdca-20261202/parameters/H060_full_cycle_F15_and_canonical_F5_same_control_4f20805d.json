@@ -21,5 +21,11 @@
   "reference_sources": [
     "results/free_shell_H060_complete_5deg_actual_phase_cycle_received_4f20805d.json",
     "results/source_receipts/H060_actual_step5_complete_return_to_zero_4f20805d.json"
-  ]
+  ],
+  "fine_prefix": {
+    "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history.csv",
+    "sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265",
+    "history": "47416840103/1/H060-actual-step2p5-out177p5-from-saved-iteration1/15904579128/0a3c4c1f297924dfb866230d350fa2f2bf418b3e65140d3549bbe477703ef670",
+    "received_degrees_descending_to": 145
+  }
 }

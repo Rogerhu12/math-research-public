@@ -49,7 +49,26 @@ function compare(plan, read, hash) {
       detailed.push([leg,angle,k,x,y,diff,rel??'',pass].join(','));
     }
   }
-  return {summary:{schema:'q151-H060-5deg-entire-cycle-legacy-versus-canonical-material-dictionaries',
+  function peak(series, key) {
+    const row=series.reduce((a,b)=>Math.abs(Number(a[key]))>=Math.abs(Number(b[key]))?a:b);
+    return {leg:row.leg??row.direction,degree:Number(row.degree),signed_value:Number(row[key]),
+      absolute_peak:Math.abs(Number(row[key]))};
+  }
+  function peakDifference(seriesA, keysA, seriesB, keysB) {
+    return Object.fromEntries(columns.map((name,i)=>{
+      const compared=peak(seriesA,keysA[i]), reference=peak(seriesB,keysB[i]);
+      const relative=Math.abs(compared.absolute_peak-reference.absolute_peak)/reference.absolute_peak;
+      return [name,{compared,reference,relative_to_abs_reference:relative,passes_2pct:relative<=.02}];
+    }));
+  }
+  const half=rows(plan.fine_prefix).filter(x=>x.leg==='out');
+  checked(half.length===73&&half.every((v,i)=>Number(v.index)===i&&Number(v.degree)===2.5*i
+    &&v.source_stationarity_both==='True'),'Incomplete 2.5-degree outgoing leg');
+  const peaks={five_degree_entire_cycle_legacy_vs_canonical:peakDifference(old,legacyKeys,fine,columns),
+    canonical_loading_only_five_vs_2p5_degrees:peakDifference(fine.filter(v=>v.leg==='out'),columns,half,columns),
+    fine_loading_source:plan.fine_prefix,
+    definition:'Each maximum uses the absolute response across the measured set. Equal maxima may occur at more than one control on the zero-amplitude plateau.'};
+  return {summary:{peaks,schema:'q151-H060-5deg-entire-cycle-legacy-versus-canonical-material-dictionaries',
     controls:73,quantities_per_control:9,comparisons:657,classification_by_original_controls:counts,statistics:categories,
     canonical_source:plan.canonical,legacy_source:plan.legacy,
     scope:'Same body, thickness, material control, 5-degree step and leg; compares the two relaxed states in their respective dictionaries. The duplicated original 180-degree turning state is counted once.'},
