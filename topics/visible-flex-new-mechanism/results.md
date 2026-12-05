@@ -88,3 +88,5 @@
 
 - [传递真实极帽有标差降低两幅新姿态的内部弯曲](results/R938-the-true-polar-donor-difference-reduces-interior-bending-on-two-moved-earlier-wide-shoulders.md)。474501 十五个完整实体，独网κ5.426与6.265；有号法球及各固定参考仍失败。
 - [Mixed area modes on the same physical annulus](results/R938-the-capacitary-coordinate-compares-the-entire-physical-area-distribution-with-a-fixed-rotational-reference-at-finite-tolerance.md#a-mixed-area-test-for-every-positive-radial-metric-and-every-terminal-phase) test every rotational metric at finite tolerance. Two uniform latitude estimates eliminate both the unknown reference area density and the terminal phase.
+
+- [两张早肩宽环的两个有号径向度量因子](results/R938-two-signed-radial-metric-factors-pass-the-complete-hard-shift-and-mean-tests-on-the-two-transported-wide-worlds.md)。两种新径钟通过全部256相移、全径曲率和两端均值筛查。独立实体曲率仍为5.3680及6.1687。
