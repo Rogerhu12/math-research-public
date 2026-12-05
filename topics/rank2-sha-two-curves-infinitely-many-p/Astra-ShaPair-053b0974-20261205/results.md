@@ -43,3 +43,5 @@
 - [R20](results/R20-growing-cyclotomic-subfield-of-the-actual-two-curve-katz-ratio.md)（已证明，中间结果）：#86 R39实际两曲Katz交比R含增长圆分子域Qi(ω(137/219)²⁴)，以其完整Euler积的统一小扇区界证明稳定子必固定该根单位。实际次数在所有大split p上≫√logp，在relative-density-one子族≥p^(1/2−o(1))。不把R39未除det的估值传给分母可能更深的比值，不排有限精度小域代表，未得原局部非零。
 
 - [R21](results/R21-complete-two-row-hecke-identity-for-the-original-four-square-word.md)（已证明，中间结果）：原四平方字的所有prime-to-level norm-mQ壳满足K_Q(m)=a_m(Π)H_Q/2，非squarefree由Hurwitz norm-Euclidean右ideal支付。同π处first-row与opposite-row完整相加才得到此Hecke系统。固定旧字符theta积的真正变动Artin分量及F=Q√−73/unit representation已识别；T7分离表明Hecke-equivariant转送到levelQ Shimura收缩不提供原一次moment。未证明跨研究p非零。
+
+- [R22](results/R22-fixed-four-variable-coefficients-of-the-complete-original-ordinary-digits.md)（已证明，中间结果）：原R19全部三项是有限多个固定四变量椭圆germ的同指标(p−1)^4系数，准确单位为α/A₂及(p/d)。整性通过同一核的唯一共振项精确相消，未丢p精度；与至多两份经典finite-li₁权的全部CM整数乘法平均及固定Gregory差分算子等价。固定germ/完整finite平均的跨p非零仍未证明，未识别为代数对角或mixed Tate有限周期。

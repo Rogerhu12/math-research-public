@@ -139,3 +139,9 @@ R19已以CAS正式推f677b5910c253ccb46b0fb355ff48e03365cee93，#85/7429948946�
 R20已推415fb773d400dbe063124efea509144e54405dda，#85/7429992087、#86/7429992415同步。主代理两次完整审读R21，核所有norm m（非squarefree含中央格）的唯一primary代表、Hecke右代表d*与左乘d/m、β b_D*/Q整性、原全字H/2因子、同π的两kernel行及固定旧gcd strata。用R18补篇的norm-Euclidean右ideal证明替代Jacobi外引计数。
 
 逐式核旧unit投影后ψφ^c=η^c、张量变化方向、D4 Hilbert class field、-292/-1168两class group枚举及固定Ad(g)分量。重新打开作者DHRV原PDF，亲读Th4.9及Th1.2：只使用前者给T7分离，明确后者odd prime discriminant+unramified ψ不覆盖本F和level1168。新one-sided CM family的相位/整归一尚在核查，不在本结果中偷用。原local NV仍未证。
+
+## 2026-12-05：R22全四变量系数与完整finite logarithm
+
+R21已在一次CAS竞写后刷新HEAD重建并成功推b714e83a596198ac22813b989865430447a2c5d2，#85/7430074791、#86/7430075064同步。主代理全文审阅R22(1)–(9)：Wilson阶乘、变参数残数只看首个p分母之前、m=p−1两polar项精确抵消、V₂/V₃符号以及四外槽α幂逐项核对。特别保留c=q(σQ)、h=u(σQ)为外部常数再作Lie导数，两者分别冻结原qᵖ/uᵖ，不能混成同一endpoint。
+
+核finite-li₁全权正交：h=p−1−k−i的唯一存活项给beta分式，所有所需k在p分母之外，无endpoint多项式。fixed Gregory积分恒等及差分的t-adic收敛另逐式核。补单H真实p−3系数2a_p/p+整项，说明只主张完整抽取整性。global已查两主题，无同一ordinary四变量定本先例；#55 R20为惰p移动输入，#86 R36和#84 R25为本结果直接原对象前件。Matsusaka固定nested harmonic与Rosen conjectural sequential period不能代入本椭圆全和。未声称代数对角、固定mixed Tate动机或原水平NV。

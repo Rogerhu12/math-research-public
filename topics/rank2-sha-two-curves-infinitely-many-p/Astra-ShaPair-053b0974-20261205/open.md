@@ -103,3 +103,9 @@ R18已将原219测试降为固定level32·9·73 Gaussian definite形式的真实
 ## R21：全Hecke两行及实际投影
 
 原norm-mQ字的主行U_Q Pπ和补行Pπ^opp在同一个π处加起来，才在prime-to-level系数等于a_m(Π)H_Q/2；不能删补行，不能先将complex eigenvector换成其有理trace。共同Artin W可实现为F=Q√−73的class-field单位分量，但Π⊗W仍含原E219与参考E3。T7-equivariant转送到levelQ Shimura类的收缩必为零，不能作为原非零桥；DHRV Th1.2的奇素判别式前件也不覆盖本F。真正原angular/相对CM字的非零继续研究。
+
+## R22：原固定四变量系数与有限对数平均
+
+对每个旧Frobenius作用σ，已给两个固定germ D_{d,σ}，α C_{d,p}=A₂(p/d)Δ⁴_{p−1}D_{d,σ}。全部三项、固定旧符号与Frobenius冻结常数、endpoint均保留；这是第一位，非第二位。单H的p−3系数有p分母，完整sector积分使实际抽取避开它，故不可任意删其中一半。
+
+同一抽取还可用W_{r,p}(a)=(1−a)^{r−1}li₁,p(a)/(r−1)!的全CM平均，没有遗漏endpoint多项式。此实现去log倒数却引入a=1,…,p−1的全部[a]，不能同时声称固定代数复杂度。固定Gregory算子亦为无界阶。非Wieferich底2或已证有限MZV线性独立不直接给这个两原signed平均非零；下一步须建立其完整比较或直接估计。

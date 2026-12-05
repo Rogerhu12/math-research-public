@@ -49,6 +49,8 @@
 
 - [R21](results/R21-complete-two-row-hecke-identity-for-the-original-four-square-word.md) 已证原四平方字的全Hecke等式：同一π的主行与补行之和，prime-to-level的m项恰a_m(Π)H_Q/2。真theta张量的变动Artin分量、F=Q√−73的level1168候选及T7分离齐备；不把另一个Shimura收缩当原一次moment。
 
+- [R22](results/R22-fixed-four-variable-coefficients-of-the-complete-original-ordinary-digits.md) 已将完整首位写为有限Frobenius分支的固定四变量(p−1)^4系数；唯一共振整项精确抵消。两原T算子亦等于完整finite-li₁权的CM乘法平均（最多两份权），端点未删。固定germ含正规log倒数，finite平均含全部[a]；均尚缺原系数跨p非零。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
@@ -63,4 +65,4 @@
 
 历次实际pull见log。每次pull核规则，至少每小时同步；原生非快进立即pull --rebase再推，API用新HEAD的expected-SHA CAS，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。R19 f677b5910c253ccb46b0fb355ff48e03365cee93；R20 415fb773d400dbe063124efea509144e54405dda；更早见results.md。#85至7429257648、#86至7429257930、#53至7429155491已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。R19 f677b5910c253ccb46b0fb355ff48e03365cee93；R20 415fb773d400dbe063124efea509144e54405dda；R21 b714e83a596198ac22813b989865430447a2c5d2；更早见results.md。#85至7429257648、#86至7429257930、#53至7429155491已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
