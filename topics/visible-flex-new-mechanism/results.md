@@ -37,6 +37,8 @@
 
 ## 历史索引
 
+- [Two actual joint position and normal Gram patches after thirty separations](notes/2026-12-05-two-position-and-normal-gram-patches-of-the-tapered-spindle-remain-indefinite-after-thirty-separations.md) Sixty zero-slack linear solves leave both terminal Gram matrices indefinite. The partial result gives no exclusion.
+
 - [A finite metric and bending test on the entire positive Darboux disk](results/R939-two-planar-affine-coordinates-for-a-darboux-height-give-a-finite-metric-and-bending-test-on-an-entire-positive-disk.md) The two affine coordinates of the planar metric give a pathwise singular-value bound and the exact normal second form of the reconstructed surface.
 
 - [Full form development and two-rim flux on the real tapered spindle](notes/2026-12-05-developing-all-three-second-form-components-between-the-true-rims-and-testing-their-two-dimensional-boundary-flux.md) The two-boundary reconstruction retained large actual curvature after 48 steps. The numerical signed-flux test reached 0.8502 of its available support.
