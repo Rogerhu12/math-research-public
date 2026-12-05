@@ -1,0 +1,64 @@
+{
+  "completed_explicitly": [
+    9,
+    10
+  ],
+  "exact_transition_replays": [],
+  "first_five_degree_candidate_from_archived_multilevel_continuation": true,
+  "last": {
+    "C_over_C0": 1.0988266581196249,
+    "amplitude_ratio": 1.3866463640518754,
+    "bending_J": 0.04185401844081009,
+    "constraint_residual": 2.1246635635747968e-16,
+    "contact_J": 0.0001046032524192795,
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "drive_torque_Nm": 0.177888126721714,
+    "finger_J": 0.0,
+    "finger_N": [
+      5.996214185912413,
+      5.996215540412016
+    ],
+    "finger_area_mm2": [
+      1.8883957096599018,
+      1.888395709659902
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "lower_drive_torque_Nm": 0.0,
+    "lower_yaw_correlation": 0.9999861272315066,
+    "membrane_J": 0.004052956756184045,
+    "min_area_ratio": 0.9989580777522571,
+    "operator_identity": "ad0537f9e7bd8378df8370091e7986eed722f93f051d8f3b6722747c2cc2f916",
+    "projected_C_mm": 9.86447571267993,
+    "projected_S_mm": -7.592933742178297,
+    "projected_inf": 1.061509047798996e-05,
+    "projected_l2": 1.7650944896488556e-05,
+    "proper_pose": true,
+    "quadrature_strain_extrema": {
+      "exterior_max": 0.006222155663706326,
+      "exterior_min": -0.005138144275198253,
+      "interior_max": 0.006648682290130337,
+      "interior_min": -0.0069534749215539905,
+      "middle_max": 0.0017479847127003637,
+      "middle_min": -0.001128059621477009
+    },
+    "shell_J": 0.04590697519699413,
+    "source_rule": "g5t512",
+    "total_potential_J": 0.046011578449413414,
+    "upper_drive_torque_Nm": 0.177888126721714,
+    "upper_pose_min_correlation": 0.9998902188699318,
+    "x_sha256": "c7690a4be29ec69dcd0b9a65c8edba9f58740e34bab22641b3ed853f759ba042"
+  },
+  "last_index": 10,
+  "last_release_milestone": {
+    "all_due_processes_finished": null,
+    "index": 9
+  },
+  "last_stability": "not_assessed_on_this_ordinary_stationary_field",
+  "model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "requested_last_index": 144,
+  "schedule": "0 to 360 to 0 in five-degree increments; second cycle from the actual first end",
+  "stage": "actual chronological progress"
+}

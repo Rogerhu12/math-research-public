@@ -1,0 +1,78 @@
+{
+  "largest_observed_single_step_changes": {
+    "amplitude_ratio": {
+      "angles_deg": [
+        40.0,
+        45.0
+      ],
+      "current_class": "not_assessed_on_this_ordinary_stationary_field",
+      "endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+      "index": 9,
+      "previous_class": "not_assessed_on_this_ordinary_stationary_field",
+      "previous_endpoint": "path_objects/fe7f9f5dec9d1bf4883c48845a29330a8996296f6e64b52ba040e4c6882d82c3.npz",
+      "signed_change": 0.03244369590720564
+    },
+    "lower_torque_Nm": {
+      "angles_deg": [
+        40.0,
+        45.0
+      ],
+      "current_class": "not_assessed_on_this_ordinary_stationary_field",
+      "endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+      "index": 9,
+      "previous_class": "not_assessed_on_this_ordinary_stationary_field",
+      "previous_endpoint": "path_objects/fe7f9f5dec9d1bf4883c48845a29330a8996296f6e64b52ba040e4c6882d82c3.npz",
+      "signed_change": 0.0
+    },
+    "opening_reaction_0_N": {
+      "angles_deg": [
+        40.0,
+        45.0
+      ],
+      "current_class": "not_assessed_on_this_ordinary_stationary_field",
+      "endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+      "index": 9,
+      "previous_class": "not_assessed_on_this_ordinary_stationary_field",
+      "previous_endpoint": "path_objects/fe7f9f5dec9d1bf4883c48845a29330a8996296f6e64b52ba040e4c6882d82c3.npz",
+      "signed_change": 0.9798530347683965
+    },
+    "opening_reaction_1_N": {
+      "angles_deg": [
+        40.0,
+        45.0
+      ],
+      "current_class": "not_assessed_on_this_ordinary_stationary_field",
+      "endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+      "index": 9,
+      "previous_class": "not_assessed_on_this_ordinary_stationary_field",
+      "previous_endpoint": "path_objects/fe7f9f5dec9d1bf4883c48845a29330a8996296f6e64b52ba040e4c6882d82c3.npz",
+      "signed_change": 0.9798530906707859
+    },
+    "total_potential_J": {
+      "angles_deg": [
+        45.0,
+        50.0
+      ],
+      "current_class": "not_assessed_on_this_ordinary_stationary_field",
+      "endpoint": "path_objects/d6294514086fcb9dd3d2e512f78573ad8908a6f9e9d7842e63d2f9fc12582518.npz",
+      "index": 10,
+      "previous_class": "not_assessed_on_this_ordinary_stationary_field",
+      "previous_endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+      "signed_change": 0.01423353196682136
+    },
+    "upper_torque_Nm": {
+      "angles_deg": [
+        40.0,
+        45.0
+      ],
+      "current_class": "not_assessed_on_this_ordinary_stationary_field",
+      "endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+      "index": 9,
+      "previous_class": "not_assessed_on_this_ordinary_stationary_field",
+      "previous_endpoint": "path_objects/fe7f9f5dec9d1bf4883c48845a29330a8996296f6e64b52ba040e4c6882d82c3.npz",
+      "signed_change": 0.034939695462599576
+    }
+  },
+  "scope": "Measured finite control increments for retrospective branch and step-size checks. No scalar jump determines stability or a branch by itself.",
+  "through": 10
+}

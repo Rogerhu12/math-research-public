@@ -1,0 +1,23 @@
+{
+  "aliases": {},
+  "first_loading_cycle_complete": false,
+  "latest_available_index": 9,
+  "parents": {
+    "9": {
+      "endpoint": "path_objects/cbfde7f4739a7ccb01c343d1008c4d3867a3acf0a20f993864f9fb491132ee9b.npz",
+      "node": {
+        "detail": "1abb698e8c523c867025982e0d2ae4333218ee7f413e8fb0785b1364801f8a51.json",
+        "selected": "source_predecessor",
+        "summary": "85c0868fffa07f6fca881ee9aae03abce7fb9f9655b03e39ab96e7e03c207b2a.json"
+      },
+      "reasons": [
+        "original outward angle 45.0"
+      ],
+      "requested_hands": [
+        "waist",
+        "polar"
+      ]
+    }
+  },
+  "physical_model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c"
+}

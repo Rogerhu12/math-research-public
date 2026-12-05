@@ -1,0 +1,141 @@
+{
+  "actual_geometry_tiles": 1308,
+  "complete_gradient_dimension": 4125,
+  "projected_gradient_sha256": "6e19d4dfc96b5004105ecc1d730822be1586025633a290e9728d7d6ff93a7417",
+  "projected_inf": 6.278523822667286e-06,
+  "quantities": {
+    "above_two_percent": [],
+    "items": {
+      "C_over_C0": {
+        "absolute_difference": 0.0,
+        "coarse": 1.2480554734697171,
+        "fine": 1.2480554734697171,
+        "relative_to_fine": 0.0
+      },
+      "amplitude_ratio": {
+        "absolute_difference": 0.0,
+        "coarse": 1.3398118814325397,
+        "fine": 1.3398118814325397,
+        "relative_to_fine": 0.0
+      },
+      "bending_J": {
+        "absolute_difference": 1.7580683436824174e-11,
+        "coarse": 0.018315806590748804,
+        "fine": 0.018315806608329488,
+        "relative_to_fine": 9.598640023218524e-10
+      },
+      "contact_J": {
+        "absolute_difference": 0.0,
+        "coarse": 6.041261445849953e-05,
+        "fine": 6.041261445849953e-05,
+        "relative_to_fine": 0.0
+      },
+      "drive_torque_Nm": {
+        "absolute_difference": 0.0,
+        "coarse": 0.1120339218449352,
+        "fine": 0.1120339218449352,
+        "relative_to_fine": 0.0
+      },
+      "exterior_max_abs_strain": {
+        "absolute_difference": 3.2036555058095884e-09,
+        "coarse": 0.004293248069668323,
+        "fine": 0.0042932512733238285,
+        "relative_to_fine": 7.462073151216522e-07
+      },
+      "finger_J": {
+        "absolute_difference": 0.0,
+        "coarse": 0.0,
+        "fine": 0.0,
+        "relative_to_fine": null
+      },
+      "finger_N_0": {
+        "absolute_difference": 0.0,
+        "coarse": 4.104893951244734,
+        "fine": 4.104893951244734,
+        "relative_to_fine": 0.0
+      },
+      "finger_N_1": {
+        "absolute_difference": 0.0,
+        "coarse": 4.1048939512397515,
+        "fine": 4.1048939512397515,
+        "relative_to_fine": 0.0
+      },
+      "finger_travel_mm_0": {
+        "absolute_difference": 0.0,
+        "coarse": 0.0,
+        "fine": 0.0,
+        "relative_to_fine": null
+      },
+      "finger_travel_mm_1": {
+        "absolute_difference": 0.0,
+        "coarse": 0.0,
+        "fine": 0.0,
+        "relative_to_fine": null
+      },
+      "interior_max_abs_strain": {
+        "absolute_difference": 4.881740054731021e-09,
+        "coarse": 0.004925891132932489,
+        "fine": 0.0049258960146725435,
+        "relative_to_fine": 9.910359537006066e-07
+      },
+      "lower_drive_torque_Nm": {
+        "absolute_difference": 0.0,
+        "coarse": 0.0,
+        "fine": 0.0,
+        "relative_to_fine": null
+      },
+      "membrane_J": {
+        "absolute_difference": 9.638990994265129e-14,
+        "coarse": 0.0020956768148534108,
+        "fine": 0.0020956768149498007,
+        "relative_to_fine": 4.599464442944662e-11
+      },
+      "middle_max_abs_strain": {
+        "absolute_difference": 3.524848080755337e-08,
+        "coarse": 0.001196308452412343,
+        "fine": 0.0011963437008931505,
+        "relative_to_fine": 2.9463506834397194e-05
+      },
+      "shell_J": {
+        "absolute_difference": 1.76770750814903e-11,
+        "coarse": 0.020411483405602213,
+        "fine": 0.020411483423279288,
+        "relative_to_fine": 8.66035785587715e-10
+      },
+      "surface_most_compressive_strain": {
+        "absolute_difference": 4.881740054731021e-09,
+        "coarse": -0.004925891132932489,
+        "fine": -0.0049258960146725435,
+        "relative_to_fine": 9.910359537006066e-07
+      },
+      "surface_most_tensile_strain": {
+        "absolute_difference": 8.061632586313372e-09,
+        "coarse": 0.00452888933745418,
+        "fine": 0.004528897399086767,
+        "relative_to_fine": 1.7800431045178825e-06
+      },
+      "total_potential_J": {
+        "absolute_difference": 1.7677078550937253e-11,
+        "coarse": 0.02047189602006071,
+        "fine": 0.02047189603773779,
+        "relative_to_fine": 8.634802813745935e-10
+      },
+      "upper_drive_torque_Nm": {
+        "absolute_difference": 0.0,
+        "coarse": 0.1120339218449352,
+        "fine": 0.1120339218449352,
+        "relative_to_fine": 0.0
+      }
+    },
+    "zero_fine_denominator": [
+      "finger_J",
+      "lower_drive_torque_Nm",
+      "finger_travel_mm_0",
+      "finger_travel_mm_1"
+    ]
+  },
+  "rule": "g3t512",
+  "shared_material_fields": 2,
+  "shell_gradient_sha256": "f3feb29ee33ca0fe938d067574fc17579aeb66235869c4ac6011b157d68706ff",
+  "stationary": true
+}
