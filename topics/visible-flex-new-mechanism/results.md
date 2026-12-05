@@ -22,6 +22,8 @@
 
 ## 历史索引
 
+- [The eleven-parameter cap on the tapered full shoulder and twelve actual finite bridge fields](notes/2026-12-05-first-physical-velocities-and-discrete-hard-edge-chains-on-the-fully-tapered-native-shoulder.md) The new hardware passes 17,280 sampled material chains. The free bridge still violates both the metric and curvature bounds at amplitude 1/64.
+
 - [Finite-tolerance propagation of hard chord directions through free material points](results/R939-discrete-turns-propagate-the-directions-of-two-hard-chords-through-an-arbitrary-material-chain-at-finite-metric-tolerance.md) A four-corner length bound propagates both terminal directions through an arbitrary initial material chain.
 
 - [等周正谱腰及完整23环负肩的同度量细化](results/R939-a-positive-tapered-waist-strengthens-the-material-witness-and-keeps-all-twenty-three-registered-shoulder-rings-below-the-target-curvature-at-four-times.md) 真实腰 δmat≥.91656666，四时完整肩独网≤.578 ppm，曲率门与全闭接帽分别记账。
