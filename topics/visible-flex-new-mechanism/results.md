@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [Two excluded separating cylinders and six changed physical poses](notes/R939-the-second-displaced-cylindrical-band-excludes-every-rotational-metric-and-six-new-poses-change-the-hard-intrinsic-distance-budget.md) The second original band forces relative error above .19024038 for every rotational reference and every curved join. Five revised bands clear both orders of the complete polar cap tests.
+
 - [真早肩与偏极.82帽间首个非圆直柱排任旋转g](notes/R938-the-two-displaced-hard-rims-and-one-nonround-cylinder-exclude-every-rotational-metric-on-the-first-complete-layout.md) 全标相下界1.4078195095，两个真硬圈加原柱段上界1.236852900，强迫相对误差>.12875326；原柱整段刚移.03364仍排1ppm。
 
 - [两个保持真硬帽的光滑直径多面体及强制内部移动](notes/R938-two-smooth-diameter-polytopes-fix-the-displaced-polar-donors-and-short-rigid-ended-chains-force-an-interior-shape-change.md) D严格小于3.053953/3.051262；两旧真端链即使内部预像独立动.01772/.03228仍排该g。五步后新物体独网κ11.4613/12.6035且两序球均失败。
