@@ -26,7 +26,12 @@ def main():
                 w.support=a.w.support
                 f=morph.PhysicalFrame(w,(a.prev,a.label),a.den,a.amp,a.hard,cfg,t)
             else:f=morph.interpolate(anchors[j//2],anchors[j//2+1],new[j],t,cfg)
-            w=f.w;p=f.p;surf=f.material(anchors[0].den)
+            w=f.w;p=f.p
+            try:surf=f.material(anchors[0].den)
+            except (ValueError,ArithmeticError) as err:
+                if not j%2:raise
+                emit("donor_difference",dict(time=t,error=repr(err),replacement="positive same-height Minkowski collar"))
+                w.positive_mix=True;surf=f.material(anchors[0].den)
             df=morph.old.compare.old.layout(11,23,.393);sample=surf.eval(*df,True)
             emit('intermediate_bridge',dict(time=t,heights=[p.lo,p.hi],positive_rho=sample['H'][5].min(),
                        cap=[p.raw.right.S,p.raw.right.h,p.raw.right.H,p.raw.right.alpha],
@@ -54,7 +59,10 @@ def main():
                     if q['selected'][1]==0.:break
             areas=[]
             for n,g in o['area_rules']:
-                A=fit.Area(f,level,n,g,True);before=A.value(0.);correction=A.root(o['area'])
+                A=fit.Area(f,level,n,g,True);before=A.value(0.)
+                try:correction=A.root(o['area'])
+                except (ValueError,ArithmeticError) as err:
+                    emit("area_unbracketed",dict(time=t,area=before,message=repr(err)));correction=0.
                 f.bump+=correction;areas.append(dict(points=A.count,before=before,increment=correction,total=f.bump,
                              selected=A.value(correction),hard=A.hard));del A
             A=fit.Area(f,level,*o['area_held'],False);heldarea=A.value(0.);del A
@@ -62,7 +70,7 @@ def main():
             emit('area',dict(time=t,equations=areas,target=o['area'],independent=heldarea))
             np.savez_compressed(out/f'nine-physical-definition-{j}.npz',time=t,level=level,bump=f.bump,sites=f.sites,site_coeff=f.co,
                       spatial_modes=free.cfg,spatial_coeff=free.c,previous=f.prev.c,material=f.free.c,den=f.den.c,amp=f.amp,
-                      cut_heights=[p.lo,p.hi],native_cap=[p.raw.right.S,p.raw.right.h,p.raw.right.H,p.raw.right.alpha])
+                      positive_mix=getattr(w,"positive_mix",False),cut_heights=[p.lo,p.hi],native_cap=[p.raw.right.S,p.raw.right.h,p.raw.right.H,p.raw.right.alpha])
             for l,g in enumerate(o['held']):
                 x,a=old.compare.old.layout(*g);raw=surf.eval(x,a,True);Y=saved.transform(raw,p,level)
                 if not j:G[l]=Y['I']
