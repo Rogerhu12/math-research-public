@@ -124,3 +124,5 @@
 
 - [两共享周期支持和两完整经线](results/R939-the-resealed-periodic-supports-are-strictly-convex-and-both-complete-scalar-meridians-stay-inside-their-radius-target.md)：47563582862给真2π支持ρ>0及完整标量经线radius<1.781；仅四部件，完整混合/端替换仍待认证。
 - [Native125实际双pull及持久提交引用](notes/2026-12-05-native125-actual-pulls-five-nonfastforward-rebases-and-a-durable-readme-reference.md)、[第三共享限流与恢复](notes/2026-12-05-third-shared-api-limit-and-cached-new-support-and-relative-metric-work.md)：恢复后已补交，无旧科学重算。
+
+- [All ordered normal balls on the two enlarged moving helicoidal disks](results/R939-the-two-enlarged-helicoidal-disks-clear-all-ordered-normal-balls-throughout-their-entire-motion-at-radius-point-seven-one-eight-seven-five.md) — the entire .73/.65 disks clear radius .71875 on the full time interval. Run 47567099018 reuses thirteen earlier time enclosures.
