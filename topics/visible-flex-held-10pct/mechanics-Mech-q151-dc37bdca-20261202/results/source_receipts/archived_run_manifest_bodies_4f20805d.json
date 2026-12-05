@@ -5037,6 +5037,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-21-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "5f24f0432dbc4f89fc16b85d2a9e3a817ba7e9732451873f9983b0b1cd290a18",
+      "git_blob": "48735b426935fb7b37c6cfd288b4410e1342752e",
+      "source_commit": "c0cbe5b44680862a16cbb394cbdafcf7a2d0b26a",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-3-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "c3f93d30e07e82070d567a71128be9d7abbe9baad3755cda36cc3585f8ab5cc6",
@@ -5989,6 +5997,22 @@
       "producer_script": "amplitude_half_fields_measured_force_inverse_search_4f20805d.py"
     },
     {
+      "path": "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products/run.json",
+      "bytes": 32570,
+      "sha256": "92452be7ce2c1fb62879c71a75a0da7e372777f202fe8c67d44c71881220872f",
+      "git_blob": "8aef7da9c1df182e811cf6eed43d3594a78ce845",
+      "source_commit": "c0cbe5b44680862a16cbb394cbdafcf7a2d0b26a",
+      "producer_script": "contact_H060_first_return_after_30_current_products_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget/run.json",
+      "bytes": 7232,
+      "sha256": "78f29c37b828286db687d00feafd2171b0b4d72aad08548e63ffce3cbd758f23",
+      "git_blob": "f2a7ffd90c1cd7c60d25d2e0f2a93858b1d883cc",
+      "source_commit": "c0cbe5b44680862a16cbb394cbdafcf7a2d0b26a",
+      "producer_script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+    },
+    {
       "path": "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/run.json",
       "bytes": 26751,
       "sha256": "14344d7ff29a9b20f459b7741d67c7989614b428b6b5daf626c3809b9d439947",
@@ -6107,6 +6131,14 @@
       "git_blob": "1801b719350bfd7b23279590baaeb2c232c022f9",
       "source_commit": "88016b927c88b5c37310353013be37049734d6e1",
       "producer_script": "receive_a90_measured_coupled_fold_source_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47513089527/extension-1-H080-actual-30deg-low-field-fixed-phase-3002-source-inertia/run.json",
+      "bytes": 1658,
+      "sha256": "9308cfd380de231dcbf9d8607f5edfca9dabe69a9bba0837be3d3bf078ce879f",
+      "git_blob": "96b7ec6c857737858faa32fda5ba42cbabc43e18",
+      "source_commit": "c0cbe5b44680862a16cbb394cbdafcf7a2d0b26a",
+      "producer_script": "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py"
     }
   ]
 }

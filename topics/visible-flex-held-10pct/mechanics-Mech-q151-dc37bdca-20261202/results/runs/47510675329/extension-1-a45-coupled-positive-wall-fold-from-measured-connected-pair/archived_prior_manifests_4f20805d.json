@@ -1,0 +1,8 @@
+{
+  "source_commit": "c0cbe5b44680862a16cbb394cbdafcf7a2d0b26a",
+  "retained_current_manifest": "results/runs/47510675329/extension-1-a45-coupled-positive-wall-fold-from-measured-connected-pair/run.json",
+  "selected_count": 4,
+  "removed_original_bytes": 42889,
+  "tracked_directory_before_bytes": 199447880,
+  "registry_sha256": "78a6e08e064b3b07de575628a9d225614790d269025e6e6e54b29b80a1900559"
+}
