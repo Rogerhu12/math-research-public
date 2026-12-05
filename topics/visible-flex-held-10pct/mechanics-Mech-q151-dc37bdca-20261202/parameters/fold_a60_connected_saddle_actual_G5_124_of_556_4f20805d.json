@@ -1,0 +1,32 @@
+{
+  "run_id": 47498768423,
+  "job_id": 145607815040,
+  "attempt": 1,
+  "case": "a60-h001909-own-connected-saddle-from-actual-three-source-fields",
+  "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+  "archive_id": 15939970075,
+  "archive_name": "q151-extension-47498768423-1-a60-h001909-own-connected-saddle-from-actual-three-source-fields",
+  "archive_bytes": 2108264442,
+  "archive_sha256": "e759338e93097212de42fd7b09999f7321160a7bae380f39d01dac0ef62e7612",
+  "producer_entry": [
+    "scripts/fold_a60_same_wall_connected_amplitude_roots_4f20805d.py",
+    "2f5253d61b1f635c47cc7020b11fa5712eabec5a8d9a3557cadf3c3c38677399"
+  ],
+  "producer_request": [
+    "parameters/fold_a60_same_wall_connected_amplitude_roots_saddle_4f20805d.json",
+    "4c36f4a0a54f9381804ce9531b0204d6d94734c22ba5f38b632c69ac6e7f26a1"
+  ],
+  "archive_reader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "readback": [
+    "results/runs/47537653041/extension-1-a60-original-affine-saddle-and-connected-pair-from-actual-archive/output/actual_60_degree_saddle_and_affine_pair.json",
+    "afa3080974699606ef3e269646b27d20bc874a292172430ec3a6d6f6d135ad7d"
+  ],
+  "readback_source": "715d6793d2ebb3c816487fcc543e12bfaa974f15",
+  "archive_probe": [
+    "scripts/read_a60_same_branch_saddle_and_measured_affine_pair_4f20805d.py",
+    "25bc248a5f0b7642409c7006ede086d1f6ad7c7eb2ea4165545701eda196ed16"
+  ]
+}
