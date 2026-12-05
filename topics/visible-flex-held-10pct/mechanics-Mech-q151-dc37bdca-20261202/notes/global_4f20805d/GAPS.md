@@ -1,6 +1,6 @@
 # q151 薄壳工程验收缺口
 
-2026-12-04 23:40 UTC。H150固定高度150 mm，D150固定直径150 mm；PA12壳取 $E=1300$ MPa、$\nu=0.38$。本表分别说明原六个问题在哪个边界条件、离散空间和角度范围内得到实算支持。[工程报告](../../REPORT.md#11-瓣幅路径与厚度依赖) · [此前逐工况结果与未通过项原文](GAPS_before_batch152_measured_paths_4f20805d.md)
+2026-12-05 00:21 UTC。H150固定高度150 mm，D150固定直径150 mm；PA12壳取 $E=1300$ MPa、$\nu=0.38$。本表分别说明原六个问题在哪个边界条件、离散空间和角度范围内得到实算支持。[工程报告](../../REPORT.md#11-瓣幅路径与厚度依赖) · [此前逐工况结果与未通过项原文](GAPS_before_batch152_measured_paths_4f20805d.md)
 
 ## 0 捏端手的整圈、两种松手与手力
 
@@ -32,7 +32,7 @@ H150五厚及D150/0.6 mm各有五条已接合的25点定幅曲线。原48环F15�
 
 H150/0.6 mm在固定5°材料字典中，5°加载步的45°–135°共19个近零瓣幅单边驻点；2.5°步在同一区间有37个实场。140°重现正幅。2.5°步去程至175°，5°步经180°已返150°；150°–175°六对去返场的54项比较均通过2%门槛。35个去程共同角的平台上有31项瓣幅或矩相对越线、2项分母为零，绝对差分别不超过4.45×10⁻¹⁵ mm、4.00×10⁻¹⁷ N·m。整圈及相邻位移空间仍待闭合。旧F15完整5°圈的有符号功为−4.3551×10⁻⁸ J。[F5共同角与回程](../../results/source_receipts/H060_actual_coarse_return150_and_fine_out175_4f20805d.csv) · [F15完整圈](../../results/free_shell_H060_complete_5deg_actual_phase_cycle_received_4f20805d.json)
 
-H150/0.1 mm去35°、40°均双源驻定，40°瓣幅1.51227 mm、总能0.000210043 J；45°候选虽接近零幅，G5余力5.60466×10⁻⁴仍超门。0.2 mm去程曾接受到35°，0.4及0.8 mm各自通过40°，其中0.4 mm另已取得自身的45°单边驻点。D150/0.6 mm的5°步45°两源单边余力1.5153×10⁻⁶，3002维截面最低值+0.01402988；由D件自己的40°改走细步，42.5°得0.624919 mm、0.04302226 J，细步45°候选余力0.00231，粗细步45°待核。[0.1 mm逐点记录](../../results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json) · [0.4 mm边界](../../results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json) · [D150实步](../../results/source_receipts/D150_measured_42p5_and_stopped_fine45_4f20805d.json)
+H150/0.1 mm去35°、40°均双源驻定，40°瓣幅1.51227 mm、总能0.000210043 J；45°候选虽接近零幅，G5余力5.60466×10⁻⁴仍超门。0.2 mm在5°材料字典及5°加载步下已通过至145°的29个加载点。45°–135°有19个近零幅实场，140°、145°重现1.51266、2.97678 mm正幅；150°第49步尚未驻定。该路径未计算完整稳定谱。0.4和0.8 mm均由各自的40°前驱得到45°单边驻点；0.8 mm场的3002维截面最低值+0.01697984。D150/0.6 mm的5°步45°两源单边余力1.5153×10⁻⁶，3002维截面最低值+0.01402988；由D件自己的40°改走细步，42.5°得0.624919 mm、0.04302226 J，细步45°经边界校正后两源单边余力均为1.212×10⁻⁶。粗细两场在同材料位置的RMS差1.324×10⁻⁸ mm，每种源积分的十项同角比较均为八项通过，近零幅和矩的相对差超门，绝对差为2.106×10⁻¹⁶ mm、4.412×10⁻¹⁸ N·m。细步场未另作谱，整条去返路径仍待实收。[0.1 mm逐点记录](../../results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json) · [0.4 mm边界](../../results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json) · [0.2 mm去程至145°](../../results/source_receipts/H020_actual_phase_prefix_to_145_and_150_iteration49_4f20805d.json) · [0.8 mm边界](../../results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json) · [D150同角实场比较](../../results/source_receipts/D150_measured_fine45_vs_coarse45_4f20805d.json)
 
 ## 4 高幅逃逸垒
 
