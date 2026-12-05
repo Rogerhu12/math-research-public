@@ -284,3 +284,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 47550666230/J145769375434：[四个真螺距整球、21新幅与三接受全空间步](notes/2026-12-05-47550666230-four-helical-spindle-cap-motions-preserve-the-exact-open-disk-metric-and-three-whole-surface-updates-reduce-the-measured-error.md)，保持原初g，尚缺全域管及等距。
 
 - 47551435108/J145771807416：[两整体系数Gram/6锥解24幅及两次真物步](notes/2026-12-05-47551435108-two-global-coefficient-gram-fits-recover-physical-spindle-updates-with-a-negligible-tangent-rank-remainder.md)，新旧实g相同、初径不动。
+
+- 47553808309/J145779249679：[一32阶整体锥、七初模/三解十五幅及真实新G0](notes/2026-12-05-47553808309-moving-the-initial-reference-in-one-spindle-gram-cone-preserves-the-diameter-budget-and-leaves-the-largest-focal-peak.md)，初径另证，伸缩与法管未齐。
