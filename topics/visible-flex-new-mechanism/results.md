@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Both contracted spindles have new paths excluding a three-sixteenths shoulder advance](results/R939-the-new-short-paths-on-both-contracted-spindles-exclude-the-same-three-sixteenths-shoulder-motion-that-pays-the-waist-amplitude.md) On the same two terminal marks, new conditional 16-edge paths force relative error above .01544955 and .01538138. A .001 neighborhood of their interior initial vertices and of the two terminal positions is still excluded.
+
 - [Two complete spindles fit the diameter required by the three-sixteenths marked waist](results/R939-two-actually-contracted-spindles-fit-the-entire-diameter-required-by-the-certified-three-sixteenths-waist-displacement.md) All 57 free slabs and the complete receivers give $D_0<2.838619$, paying the marked amplitude. The four-grid curvature and rolling-ball failures are separately quantified.
 
 - [One antipodal material pair determines the three-sixteenths waist displacement to within .000014](results/R939-one-antipodal-waist-pair-almost-determines-the-three-sixteenths-rigid-displacement-and-prices-the-actual-bending-of-two-independent-spindle-contractions.md) The whole waist has $d>.85167130355317$. Six larger fractional advances fail the old native-rim path test. Two physical contractions and a third material layout expose the remaining curvature and ball deficits.
