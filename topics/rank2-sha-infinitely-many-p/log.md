@@ -113,3 +113,5 @@
 2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜固定域/同窗Hecke迹笔记已单独推d3a1612c；根全核逆角色Γ、固定整分母、两核Weil单位及整窗奇性CRT。更新GAPS：特征域已消，剩同一真实族的rank/nonzero/净预算，不再沿用过时的变域阻碍。持续攻第一primitive整Taylor与CM格迹；环境offline/502中重试原生pull，API不冒充成功。
 
 2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜R1145 已单独推7eb62c20，根全核原第一次积分的split 7q/inert 5q首分母、2/3/17潜好整换元及精确36/35常数；继续原完整矩阵，不混用R1136加权标量。至R1144交接逐字归档。公库01:27:06、私库01:27:51 UTC真实pull成功，规则无变、QUEUE已核；随后环境再次offline，API保存与推导继续。
+
+2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜固定支撑四列/deRham线性高度、无CRT参数完整四位、两中心同窗beta矩三稿均独立发表并根逐式审完。原7p整带与无限尾、所有≤6共振和−2−H校正、twisted Q3稳定子及三位CRT成本均保；尚无跨素数矩阵净收益，继续。根直接读BFK正式PDF§2.1/§3.1并纠正旧版章节引用；公库01:40:32 UTC真pull，两README无变。

@@ -79,7 +79,10 @@ $$
 [R1144](results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md) 已给原角色的实际高接触单极点生成元，完整四位对数近似的每个复嵌入对数大小可降为 $o(p\log p)$；不是省略总度，精确总度与缓增接触的统一常数均已付。[固定域同源迹笔记](notes/2026-12-05-a-fixed-field-hecke-trace-for-the-original-fourth-digit.md) 已将整个素数区间由同一逆角色核转为同一 $G_m$ 的真实无权同源迹，固定整分母与原数值的单位校准均已付；正在证明此固定族的降秩、非零及净高度。仅变 $p$ 的小数值或普通整数剩余代表不足；同 $j=0$ 秩四源也有全部通用结构，须保留原 E17 特有的非零输入。
 
 
-[R1145](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md) 给原 $A/B$ 在 $z=17/y^2$ 的系数向量精确共同分母常数 $36/35$，两类素数的首次分母和全部固定坏处均已付。继续此实际源的 Taylor/固定扭点极纤近似、同窗迹及参数 $A([a]Z)$ 的矩阵；Abel 换元、整数值基和行列式成本须单独证明。固定支撑插值的四列迹在审查，尚未取得净正预算。
+[R1145](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md) 给原 $A/B$ 在 $z=17/y^2$ 的系数向量精确共同分母常数 $36/35$，两类素数的首次分母和全部固定坏处均已付。继续此实际源的 Taylor/固定扭点极纤近似、同窗迹及参数 $A([a]Z)$ 的矩阵；Abel 换元、整数值基和行列式成本须单独证明。固定支撑插值的四列迹已证明，尚未取得净正预算。
+
+
+**当前无 CRT 输入。** [完整参数投影笔记](notes/2026-12-05-crt-free-connected-angular-four-digits.md) 用同窗 $-P_{m,a}(z)/(1-z)$ 给原第四位；只有至多六个 $a^{1+\ell(p-1)}$ 系数，精确估值和高共振校正已算齐。继续该固定多项式的实际矩阵、integer-valued/Abel 基成本及 E17 特有非零，不能把无条件非共振消失当多份坏 Sha 收益。[固定支撑笔记](notes/2026-12-05-fixed-torsion-support-for-the-full-window-hecke-trace.md) 的四列和所有低系数线性高度已证明；[两中心 beta](notes/2026-12-05-a-two-centre-rational-beta-window.md) 给全 split 同窗有理数，但三位 CRT 无净收益。正权 Mellin 的共同形式核仍在继续，未列已证结果。
 
 ## 五、原其它分支保持开启
 

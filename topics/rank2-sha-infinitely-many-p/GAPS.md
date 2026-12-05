@@ -94,3 +94,9 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 ## 原第一次积分的可用精确分母
 
 [R1145](results/R1145-the-original-first-primitive-has-denominator-growth-36-over-35.md) 已证明 $F=(M\int g\varpi)/(y/x^2)=\sum f_jz^j$ 的完整系数向量至 $L$ 的最小共同分母满足 $\log d_L=(36/35)L+o(L)$。这与 R1136 的 beta 加权标量不同；该明确常数可以用于实际有理近似与矩阵，但不自动控制 Abel 坐标下的整系数或完整余子式。当前须构造保原源的坏素数降秩，并同时支付所有非中央通道、CRT 校准和非零性；不能把同一角色的无条件消失重复计作坏 Sha 增益。
+
+## 已完成的同窗输入，尚欠实际跨素数收益
+
+[固定支撑与 de Rham 高度](notes/2026-12-05-fixed-torsion-support-for-the-full-window-hecke-trace.md) 已给同窗整 Riemann–Roch 核、真实四列 $p,\pi,\pi^2,\pi^3$ 及低系数的线性高度；“四列”不是任意所需矩阵已降秩。[无 CRT 参数式](notes/2026-12-05-crt-free-connected-angular-four-digits.md) 进一步移去整个校准 CRT，用同一个 $A([a]Z)$ 截断、$hB=-1/(1-z)$ 和参数特征投影精确保完整四位。每窗至多六个原共振，$v_pC_\ell=\ell$；较高共振的全部第四位校正已合并为已知调和数系数，没有额外独立坏 Sha 约束。当前应直接研究此真实固定族的矩阵与高度，不再把 CRT 成本当这个新输入仍有的障碍。
+
+[两中心 beta 窗口](notes/2026-12-05-a-two-centre-rational-beta-window.md) 则把原真值写为 $2p c(P_m)\bmod p^4$，同一个有理 beta 矩适用于所有 split $p$。其正负号可人工强制，三位 CRT 的成本又恰等于整除收益，因此该构造自身尚无净正预算。两种输入的成本不能混用。
