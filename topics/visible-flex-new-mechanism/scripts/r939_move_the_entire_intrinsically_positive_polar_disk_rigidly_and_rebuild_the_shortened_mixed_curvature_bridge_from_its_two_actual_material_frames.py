@@ -132,7 +132,7 @@ def main(a,c):
     xv=np.unique(np.r_[np.linspace(ELL,cut,62),0.,ELL-.000037,ELL+.000037,cut-.000037,cut+.000037,cut+.001,1.,1.22,1.55])
     uv=TAU*(np.arange(97)+.431)/97;V=src.read(xv,uv)
     for t in (.25,.5,.75,1):
-        lower=hard.get(False,t,x[lo],u[up]);pose_tests=select(net,lower)
+        lower=hard.get(False,t,x[lo],u)[:,:,up];pose_tests=select(net,lower)
         record=dict(t=t,screened=pose_tests,families=[]);choices=[pose_tests[0]['parameters'],[0.,0.,0.,0.]]
         horizontal=next(q['parameters'] for q in pose_tests if q.get('common_rigid_pose_of_reflected_caps'))
         if np.linalg.norm(choices[0])<1.e-5:choices=choices[:1]
