@@ -28,6 +28,7 @@ def main():
         ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
         ("archived_superseded_partial_sweep_plots_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_positive_amplitude_plots_and_first_33_controls_after_complete_curves_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
+        ("archived_provisional_H060_K17_render_figures_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_free_orientation_prefix_plots_after_complete_returns_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_completed_grip_replays_and_phase_plot_records_4f20805d.json", "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1", "completed_output_record"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
@@ -90,7 +91,14 @@ def main():
                           and parts[2].isdigit() and parts[3].startswith("extension-1-")
                           and parts[4] == "output")
             run_id = int(parts[2]) if own_output else 0
-            if item["kind"] == "native_grip_resume":
+            if item["kind"] == "original_provisional_H060_K17_plot":
+                matches = (parts[:-1] == ("results", "runs", "46957360340",
+                                          "extension-1-render-H060-K17-provisional-free-paths", "output", "figures")
+                           and name.name in ("free_amplitude_energy_4f20805d.png",
+                               "free_amplitude_partition_H150_h0p6_4f20805d.png",
+                               "free_barrier_ratio_4f20805d.png", "free_fold_resolution_4f20805d.png",
+                               "free_phase_cycle_4f20805d.png"))
+            elif item["kind"] == "native_grip_resume":
                 matches = (own_output and 46978155586 <= run_id <= 47149935428
                            and parts[3].startswith(("extension-1-contact-", "extension-1-resume-contact-"))
                            and parts[5:] == ("contact_resume.json",))
