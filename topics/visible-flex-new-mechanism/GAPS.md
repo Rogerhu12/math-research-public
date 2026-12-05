@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[用真实闭路载荷改变整张旋转场](notes/2026-12-05-47539107317-changing-the-whole-spindle-rotation-by-its-binding-circulations-halves-the-position-obstruction-on-the-working-graphs.md)，47539107317四步把工作图最坏分量 .133492 降到 .068781，两独立图降到 .061118/.078509。实际闭面的同一度量误差仍约 .185，两号法球和主曲率尚未通过。
+
 [双硬帽全部循环的精确势判据](results/R939-the-circulation-of-a-prescribed-isometric-position-form-measures-its-uniform-distance-from-one-physical-primitive-on-both-hard-caps.md)与[47538533565 全图实物](notes/2026-12-05-47538533565-sixty-anchored-circulations-detect-position-incompatibility-and-a-single-physical-step-reduces-the-edge-error-on-five-spindle-layouts.md)。20图60个势，末三分量最优量合长 .17340–.19804。五网真边误全降，独网固定度量误差 .185302/.184422，最大主曲率1.56928，半径 .716 相反球仍穿。相同旋转场的闭路费用在真实硬端固定的空间修补下不变，下一要据实对偶流改变旋转场并回接同一真空间图。
 
 [同一全域旋转场的真实位置积分](notes/2026-12-05-47537500370-one-periodic-rotation-field-sharply-reduces-the-two-cap-position-gaps-while-the-physical-metric-and-tube-still-fail.md)消去旋转路径分歧。五个有限旋向更新使两工作网的跨帽位置差 .70085/.69200→.02494/.03409，三独网 .11312/.03749/.10226；中间横向差仍大，两个独网实际度量误差 .184964/.185273，半径 .716 仍穿。下一在同一冻结度量上改整图三分量可积势与真空间，而不把端点靠近当作全径合格。
