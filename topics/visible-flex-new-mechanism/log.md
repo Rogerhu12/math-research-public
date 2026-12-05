@@ -94,3 +94,5 @@ Native97双库实际07:22:55、三README/QUEUE实head同，08:22:55前再pull；
 Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pull；严格整球端界正文澄清点量化与角弦余分开，不改已证D/两幅度。
 
 2026-12-05 07:58 UTC — [47495688726 双变帽球两次曲率修复](notes/2026-12-05-47495688726-two-local-changes-reduce-the-physical-bending-of-the-complete-spindle-movie-and-a-positive-material-fit-leaves-a-fourteen-percent-metric-gap.md)，33时刻物理曲率1.290149，持出共同度量.1426，点测两向球均通过。
+
+2026-12-05 08:04 UTC — [47496928525 真端点/正坐标严证](results/R939-the-corrected-spindle-sphere-retains-certified-endpoint-motion-and-every-close-pair-on-nineteen-meshes-has-a-short-material-path.md)。修后 $D_0<7.127096816$，同末 $\delta_E>.659034848$；19网新3维搜峰1.30558。
