@@ -1,5 +1,6 @@
 # results：最近结论与完整历史索引
 
+- [新面积物形后的四个第三材料完整模型](notes/2026-12-05-47583352390-four-new-third-material-models-follow-the-real-middle-area-maps-on-the-retained-two-layer-jets.md)：八保存六迹做38908真空间变换点，三原门过，i6接严格primal；0旧物求值。
 - [16个实际初始经线的三阶相容检验及细化后的符号反转](notes/2026-12-05-47583285564-changing-sixteen-actual-initial-meridians-lowers-the-cubic-but-the-coarse-sign-change-disappears-on-the-same-reference.md)。宽比1.46的一次粗正数在同一冻结初体两细解均负。
 
 - [早时两完整布局的51826点材料模型](notes/2026-12-05-47576978993-one-complete-51826-point-material-model-on-the-two-entire-early-layouts.md)：保原AlmostSolved与完整103652锥，0旧模型重跑。
