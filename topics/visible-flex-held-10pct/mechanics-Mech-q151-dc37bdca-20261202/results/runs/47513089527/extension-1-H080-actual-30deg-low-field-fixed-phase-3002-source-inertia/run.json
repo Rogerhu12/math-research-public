@@ -1,0 +1,38 @@
+{
+  "attempt": "1",
+  "case": "H080-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+  "job": {
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/H080_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+      "--plan-sha",
+      "1921ecfed7c237b1fa763a0f15da9724a45c9d4fa61671d0d2f19e893175d3d8",
+      "--minutes",
+      "266"
+    ],
+    "name": "H080-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+    "script": "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1802, "sha256": "6673e258384a5b428b30f33aea675321be871a559650f855a983ad7abc76fcfb"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "f01610b480b23ee21456d7553683eaa35366f5443aadb271721a03b32897d246",
+  "run_id": "47513089527",
+  "script_sha256": "41ed6456b6d2eb19b439f01003366da3a97746be5dec4e365c38eff1b02e45ec",
+  "solver_step": "skipped",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "fee1a84e2ff00d0d31c39d1a42e516d612d284b6"
+}
