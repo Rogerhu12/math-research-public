@@ -871,3 +871,7 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 第206批
 
 四项入口与原参数、终态接收及检查点见 [第206批复现说明](notes/reproduction_batch_206_4f20805d.md)。原Git可恢复谱目录须由既有恢复脚本在数值步骤前载入；H8两种握持使用各自真实场，H010仅续原五场G5。全部输出仍按源、峰网、位移空间分别验收。
+
+### 第207批
+
+[第207批复现说明](notes/reproduction_batch_207_4f20805d.md) 对应三项原场动作；已完成的梯度、平衡和高阶源沿用原数据，新增方向功与原档标量接收分别输出。

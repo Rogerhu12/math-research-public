@@ -1,0 +1,14 @@
+{
+  "name": "a90-read-actual-plus-one-percent-wall-local-reaction-minimum",
+  "script": "receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/a90_actual_plus_one_percent_wall_archive_readback_4f20805d.json",
+    "--sha256",
+    "b5cf764fc9a493b31a14cb143d2f08f41cc40058b6a8d7973e44292a60151d67"
+  ]
+}

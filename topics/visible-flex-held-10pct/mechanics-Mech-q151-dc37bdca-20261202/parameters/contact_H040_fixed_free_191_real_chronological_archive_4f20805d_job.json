@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-fixed-free-real-i8-from-measured-191-to-first-return",
+  "script": "contact_H040_fixed_free_H080_soft_sync_archived_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_fixed_free_191_real_chronological_archive_4f20805d.json",
+    "--resume-sha256",
+    "3802aa7df9a037eb63bfc301c9bb455912752a8a25a9491f1ddbe1d5a70ea177"
+  ]
+}

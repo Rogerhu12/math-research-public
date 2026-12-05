@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work",
+      "script": "H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.json",
+        "--plan-sha",
+        "2e1cf9a889032c66beb0a2992265a4a9bf82e047acf1577107805e4376c422b7",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}
