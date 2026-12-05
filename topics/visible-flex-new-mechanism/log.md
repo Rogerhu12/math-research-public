@@ -145,3 +145,4 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 - 47512339356/47512721437 完成原显式球两侧全时间、全角、正宽混合纬带曲率证，29,149 已证叶、0 未决。[正式结果](results/R939-two-entire-spindle-transition-rings-of-positive-width-have-a-directed-curvature-bound-for-the-whole-movie.md)。
 - 47512115727 完成 18 个全方向有限谱模型，2 次真实接受，第八新全网揭示 .716 焦门失守。[八网结果及严格端界](notes/2026-12-05-47512115727-two-finite-physical-and-material-updates-reduce-the-fixed-spindle-metric-error-and-an-eighth-layout-exposes-a-curvature-peak.md)。
 - 47514090612 两次真实修弯后九个完整云均过有限 .716 焦/异号球门，固定度量峰 .110459843；极帽刚姿未入选。[正式结果](notes/2026-12-05-47514090612-two-compact-spatial-corrections-repair-the-eighth-spindle-focal-peak-and-a-ninth-layout-tests-the-same-fixed-metric.md)。
+- 47514795529、47514951918 完成真实十云参考贴片与另两真标邻域复核；分别登记不同物面的焦峰。[联合正式记录](notes/2026-12-05-47514795529-and-47514951918-the-two-earlier-focal-witnesses-are-repaired-but-a-neighbouring-bend-survives-and-five-reference-patches-change-the-ten-layout-world.md)。
