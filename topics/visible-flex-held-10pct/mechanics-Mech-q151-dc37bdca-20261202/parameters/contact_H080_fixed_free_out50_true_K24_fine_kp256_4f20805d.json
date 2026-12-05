@@ -1,0 +1,32 @@
+{
+  "run": "47501539093",
+  "case": "contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256",
+  "source_sha": "75206bf3acbf4c3093140af24e9fc915ac34d7f5",
+  "receipt_path": "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/run.json",
+  "receipt_bytes": 26757,
+  "receipt_sha256": "78b00e9d70e187afc75761fa87527e89f1f58a5f17c6241fab8e966857b1b227",
+  "producer_sha256": "f3d7edf270567466972466f08de7e92e743c6f0ff82b458a5cd863724b02ad4f",
+  "artifact_id": 15928619265,
+  "zip_bytes": 25227404,
+  "zip_sha256": "467fe0a503ad09ebd682a0d0a03f293c93fddf0cff316eaa700c5286f9cb31f2",
+  "index": 10,
+  "degree": 50,
+  "direction": "increasing",
+  "allowed": 1245,
+  "summary": "radial_space_summary.json",
+  "text_inputs": {
+    "radial_space_summary.json": {
+      "bytes": 24598,
+      "sha256": "b636e9580bd5d78b452cf9b60d3ad4c52e8ba13b84d9925d9acb5b1846e0aed0"
+    },
+    "field/terminal.json": {
+      "bytes": 27016,
+      "sha256": "379cd46dbf0ed9955eb4e58d6f7f079230c36955c402f6b6e8a1f4794873ae20"
+    },
+    "field/spectrum.json": {
+      "bytes": 44947,
+      "sha256": "f773add9966557123e7e04c2209ca1c772750d17f1821bf47fbce101dd8971eb"
+    }
+  },
+  "scope": "Fixed fingertips and one driven upper end, with the lower end free at 50 degrees on the outward path. K20 and K24 use the same M8 and 27 material directions, 96 by 3072 contact rule and penalty 256 N/mm3. Each equilibrium, its full spectrum, independent shell rules and the common 48 by 512 surface measures are registered separately. The full chronological history has its own states."
+}
