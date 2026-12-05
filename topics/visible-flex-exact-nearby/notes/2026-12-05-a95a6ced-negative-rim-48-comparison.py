@@ -33,7 +33,21 @@ def compare(state,F,FE,library,N,wu,wv,fj,vmin,Br,Brr,B,Eu,Eu1,Ev):
     if ans:raise ArithmeticError('reference angle, Fourier table or denominator '+str(ans))
     deltaTheta=up(math.pi*FE[0])
     numer=1+sum(wu[:2])+sum(wv[:2])+sum(fj[:2])
-    rounding=up(2e-10+12000*np.finfo(np.longdouble).eps*(np.log2(N)+1)**2*numer*(1+T[2])/min(.5,vmin)**3)
+    eps=np.finfo(np.longdouble).eps
+    e=up(81*eps*(np.log2(N)+1)**2*numer)
+    vlow=vmin-e
+    if vlow<=0 or fm<=e:raise ArithmeticError('floating denominator')
+    bu=up(e/vlow+wu[0]*e/(vlow*vmin))
+    bru=up(e/vlow+wu[1]*e/(vlow*vmin)+(e*(wv[1]+e)+wu[0]*e)/vlow**2
+           +wu[0]*wv[1]*(2*wv[0]+e)*e/(vlow**2*vmin**2))
+    btu=up(bru/(fm-e)+Br*e/(fm*(fm-e)))
+    # One base rotation costs two clock errors and its principal FFT root.
+    # Propagation through at most 48 products and exact-decimal conversion.
+    angle=up(50*(3*e+150*eps*(1+np.log2(N))+2e-18)+3e-16)
+    target=up((1+T[0]+T[1])*angle)
+    integrand=up((bu+target)*(f0+e)+(B+T[0])*e)
+    accum=up(math.pi*((N+20)*eps*(B+T[0]+1)*(f0+1)+integrand))
+    rounding=up(2e-10+max(bu+target,btu+target,accum,e))
     mesh1=up((Br+T[1]*f0)*step/2)
     mesh2=up((Brr/f+Br*f1/f**2+T[2]*f0)*step/2)
     e0=up(rounding+T[1]*deltaTheta+mesh1+Eu)
