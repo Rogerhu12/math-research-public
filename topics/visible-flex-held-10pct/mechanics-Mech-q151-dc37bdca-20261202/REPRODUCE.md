@@ -845,3 +845,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ## Extension 200
 
 [Actual contact angular refinement, original low30 spectra and the recovered60-degree affine minimum](notes/reproduction_batch_200_4f20805d.md). The three-job request has SHA-256 `80bfc6be7a246d176410c75abe7d596c9f9eb10a6cefb58d437fe98e5e3a5d7c`. The source receipt is [public_batch_200_inputs_4f20805d.json](results/source_receipts/public_batch_200_inputs_4f20805d.json). All accepted physical fields and matrices are reused; no new critical thickness or completed refined grip cycle is assigned by this batch.
+
+## Extension 201
+
+[Actual M11 source continuation and physical-coordinate checks](notes/reproduction_batch_201_4f20805d.md). The three-job request has SHA-256 `49d40ea6fad2ecd74a36adf9914764bb3a9ca05371dbe3e743c8eb1dfcf594aa`. The root's full source and validation receipt is [public_batch_201_inputs_4f20805d.json](results/source_receipts/public_batch_201_inputs_4f20805d.json). The same-control comparison is a received result; the M11 roots and their barrier remain pending.

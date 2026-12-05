@@ -1,0 +1,26 @@
+{
+  "source_commits": {
+    "M9_pair": "9f6ab171ffb2acbb02fc4a759b84b38c1313ade7",
+    "M11_readback": "c747f16c4b9dd6bb7926e5eeda69821c740a3f28"
+  },
+  "angle_deg": 90,
+  "h_mm": 0.00218,
+  "files": {
+    "m9": "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+    "m11": "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json",
+    "manifest": "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/run.json",
+    "original_archive_registration": "parameters/read_a90_M11_original_pair_and_source_checkpoints_4f20805d.json"
+  },
+  "inputs": {
+    "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json": "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e",
+    "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json": "6fc3eb2f256e9ce14feb258a3ff9da3084426e0764ea3e57d04980d44db93078",
+    "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/run.json": "da7ca570b014580ece12fe50c5244a50c761bae8a350a15ad959c0f22b5497fe",
+    "parameters/read_a90_M11_original_pair_and_source_checkpoints_4f20805d.json": "5ac3d3001433319b7aa62806f82c8fb8ed317507b0bcd7f270a7a24c4252745c"
+  },
+  "input_bytes": {
+    "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json": 18982,
+    "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json": 32484,
+    "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/run.json": 1783,
+    "parameters/read_a90_M11_original_pair_and_source_checkpoints_4f20805d.json": 1178
+  }
+}

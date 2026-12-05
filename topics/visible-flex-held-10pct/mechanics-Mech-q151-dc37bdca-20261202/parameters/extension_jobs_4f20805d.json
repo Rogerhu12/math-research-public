@@ -1,68 +1,60 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 200: continue the actual H020 compliant/free 295-degree field on G5 angular1024; read the already completed H020 and D060 fixed-phase low30 spectra from their own original archives; repair only the original producer-status enum for the H060 80-degree shared-trial continuation. Receive the existing H040 fixed-phase full tangent and a60 affine-branch minimum without recomputing accepted physics.",
+  "purpose": "Extension 201: continue the actual 90-degree M11 high-amplitude minimum from its G5 block236 checkpoint and a separate saddle from the same measured M11 negative middle; preserve all completed physical work. Recover the measured M9+24 positive-wall center through its full eight physical constraint rows before continuing only the 1.01 thicker side. Receive the original same-control M9/M11 comparisons without assigning a new critical thickness.",
   "jobs": [
     {
-      "name": "contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024",
-      "script": "contact_H020_K36_membrane_actual_angular1024_4f20805d.py",
+      "name": "a90-M11-own-negative-middle-to-minimum-resume-G5-block236",
+      "script": "fold_a90_M11_follow_original_measured_branch_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_K36_membrane_actual_angular1024_4f20805d.json",
-        "--plan-sha256",
-        "e5e4559cc2adb25381f5eb6fd652bdc2f4ca2a6ac16a4191c54169462a58b67b",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--request",
+        "parameters/fold_a90_M11_continue_shared_middle_minimum_4f20805d.json",
+        "--request-sha",
+        "3e9d6ce7b802b36664aa43f30aa01db0d164cd6f4198ddb25d4e9ce0fb5c5782",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
+        "264"
       ]
     },
     {
-      "name": "H020-and-D060-read-own-completed-low30-source-tangents-and-spectra",
-      "script": "receive_H020_D060_actual_low30_source_spectra_4f20805d.py",
+      "name": "a90-M11-own-negative-middle-to-connected-saddle",
+      "script": "fold_a90_M11_follow_original_measured_branch_4f20805d.py",
       "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--registration",
-        "parameters/read_H020_D060_actual_low30_source_spectra_4f20805d.json",
-        "--sha256",
-        "7ec0b0130aa1a4584838cd3c176291bbcee945c8bab301d05c4dbf329a54c369"
-      ]
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
-        "--plan-sha256",
-        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
+        "--request",
+        "parameters/fold_a90_M11_continue_shared_middle_saddle_4f20805d.json",
+        "--request-sha",
+        "80cb87e7eca6d6906f14839cce37bb1e97c362e7a0963ac070d5ff74ec779a75",
         "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_fixed80_4197_registered_shared_trial_tiles_actual_status_4f20805d.json",
-        "--resume-sha256",
-        "45ced4b17c6d8eaae91a6fde45305ec953c72e1e63e12cc2545664328a9262af"
-      ],
-      "name": "contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles",
-      "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+        "264"
+      ]
+    },
+    {
+      "name": "a90-101-wall-positive-center-with-eight-measured-control-rows",
+      "script": "fold_a90_positive_neighbor_from_full_physical_rows_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_101wall_actual_eight_row_center_4f20805d.json",
+        "--request-sha",
+        "8808289cebc4cc463909361c7f41d1544ae25515f06c4b0ef2b85758925f8554",
+        "--minutes",
+        "264"
+      ]
     }
   ]
 }
