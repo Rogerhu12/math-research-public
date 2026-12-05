@@ -1,0 +1,18 @@
+[
+  {
+    "label": "H020",
+    "size": "H150",
+    "h_mm": 0.2,
+    "accepted_rows": 73,
+    "fields_with_two_gradients": 72,
+    "result_sha256": "b6d5061b8cf8317c3f3c90f33d6c48bca1ac69eb6f1fc8db9b4ae88f01741da0"
+  },
+  {
+    "label": "H040",
+    "size": "H150",
+    "h_mm": 0.4,
+    "accepted_rows": 73,
+    "fields_with_two_gradients": 72,
+    "result_sha256": "a9dc70bc8421501c359c17b0518992820cd3b9dbead762c5a417f20e9bd05139"
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "size": "H150",
+  "h_mm": 0.2,
+  "producer": {
+    "run_id": 47481123765,
+    "archive_id": 15919998162,
+    "archive_name": "q151-extension-47481123765-1-H020-return155-actual-iteration3-mapped-current-source",
+    "archive_sha256": "f9e9ea9b5def827a4450b566d8eef931bde173ac74b9aeb9bbc2ec80fb93f013",
+    "archive_bytes": 423542594,
+    "source_commit": "ad841280bfac37e2c435776f589aaad540af4ece"
+  },
+  "accepted_rows": 73,
+  "cycle_complete": true,
+  "history_contract": "81c8158ec7e5049820d3a8906dd69438ef4a0b778ef6d5546de02fe47611a5c2",
+  "source_identity": {
+    "member": "history_identity.json",
+    "bytes": 2106,
+    "sha256": "8b91449797e4189fac0d7068d989c7e1e9a9aa0736200c078c72abf26cdc035b",
+    "whole_small_original_saved": true
+  },
+  "source_material": {
+    "member": "source.json",
+    "bytes": 23384,
+    "sha256": "2a6cfcb43d101e2e86333011f82757eb3aafeec3be9f036875cec05d6803440e",
+    "whole_small_original_saved": true
+  },
+  "source_csv": {
+    "member": "phase_history.csv",
+    "bytes": 24248,
+    "sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6"
+  },
+  "source_summary": {
+    "member": "path_summary.json",
+    "bytes": 355657,
+    "sha256": "0afbe28595f14acb79ed1515074b327edca9ee2e7a085927d09b2c90a7bba84e",
+    "whole_small_original_saved": false
+  },
+  "fields_with_two_gradients": 72,
+  "reference_document_count": 4,
+  "new_source_integrals": 0,
+  "new_equilibria": 0,
+  "new_control_points": 0,
+  "scope": "This is an inventory of already accepted own-wall coarse fields and matrices. No fine-history equilibrium or convergence result is inferred.",
+  "local_originals": {
+    "receipt": {
+      "path": "results/source_receipts/H020_actual_step5_complete_return_to_zero_4f20805d.json",
+      "bytes": 25721,
+      "git_blob_sha1": "3a2575e787283463755544a0c3da8916546131fb",
+      "sha256": "a6a3261386c054a89e3aca623c651ce5f43579d840c983467a7b6b10d8afb9c9"
+    },
+    "job": {
+      "path": "parameters/H020_actual_return155_mapped_current_source_4f20805d_job.json",
+      "bytes": 662,
+      "git_blob_sha1": "f016df7122c979d13dc1b7eb037fa39c4e51a47a",
+      "sha256": "70e79434d1b5079b778a7e08872dd38e276f95e8a6c0d4ce829088e4124435fb"
+    },
+    "execution": {
+      "path": "parameters/H020_actual_return155_mapped_current_source_4f20805d.json",
+      "bytes": 16692,
+      "git_blob_sha1": "0217b95aacdfa8dcbc524c32f556a6c8006dc56f",
+      "sha256": "318c7ef89f4da8ade13ef798ae6043f8814f2f81ff1e20dd35e1811f7ab9a111"
+    },
+    "physical": {
+      "path": "parameters/amplitude_H020_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+      "bytes": 5850,
+      "git_blob_sha1": "5bd9bcaa57745d6090d197a4e85516476e361043",
+      "sha256": "81b30f14a248c2a5172114067d180347853ed7523e6159f86cbb1fa5c24b61f5"
+    }
+  },
+  "original_cli": {
+    "script": "amplitude_actual_H020_H080_return_registered_source_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/H020_actual_return155_mapped_current_source_4f20805d.json",
+      "--plan-sha",
+      "318c7ef89f4da8ade13ef798ae6043f8814f2f81ff1e20dd35e1811f7ab9a111",
+      "--minutes",
+      "270",
+      "--max-steps",
+      "65",
+      "--resume",
+      "47453163981/1/H020-actual-150deg-iteration49-material-history-continue/15915871932/578f5c0e6072cd78f4732d167834ad9941bba4036fa2dc11fa15cf5c5322e803"
+    ]
+  }
+}
