@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "manifest": {
+      "ref": "f0fdbff09eb12024bebb34c7a18a1f79015bd4e7",
+      "path": "results/runs/47571135896/extension-1-read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors/run.json",
+      "bytes": 1912,
+      "sha256": "649667717d9a8a7fd8c796976bb7a34ff3b4f6400d398c6e02aa1693105a5c76"
+    },
+    "thirty": {
+      "ref": "f0fdbff09eb12024bebb34c7a18a1f79015bd4e7",
+      "path": "results/runs/47571135896/extension-1-read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors/output/a30_K81_M9_original_coupled_fold_source.json",
+      "bytes": 22227,
+      "sha256": "c58de648cb88bc168534764be4bbcf9fb667e8c2ad4ab791e0735936f90c951a"
+    },
+    "fortyfive": {
+      "ref": "f0fdbff09eb12024bebb34c7a18a1f79015bd4e7",
+      "path": "results/runs/47571135896/extension-1-read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors/output/a45_K65_M11_original_coupled_fold_source.json",
+      "bytes": 30257,
+      "sha256": "944c3f54d225744a3b4466ea22eb0f437781f795c40c9ccffb245c15afb549fb"
+    },
+    "registration": {
+      "ref": "064bfc297a0f7c5c4bb62f19670d9fbc9b02a08f",
+      "path": "parameters/read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d.json",
+      "bytes": 2648,
+      "sha256": "d5fa148d7fcd173b14511f91ee079dec74fbeb79eea81d557500f33fd45b673e"
+    },
+    "old": {
+      "ref": "bf3ae46435997eaf1b64cb89988b46279e819738",
+      "path": "results/source_receipts/a45_measured_coupled_finite_space_fold_center_4f20805d.json",
+      "bytes": 12749,
+      "sha256": "8fe0e8cfb4c18ae3994593ad1a2cc99b161e187f719001a8187bee3d30604052"
+    }
+  },
+  "archive": {
+    "run_id": 47571135896,
+    "job_id": 145834018407,
+    "archive_id": 15954308337,
+    "archive_bytes": 13080,
+    "archive_sha256": "b51bb3d0026767d3d97bd65de390ffb733af9d95efe277ad7bd60fc07d1aa114"
+  }
+}
