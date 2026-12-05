@@ -1,0 +1,18 @@
+{
+  "name": "H010-actual-30-low-amplitude-joint3735-static-full-phase-section",
+  "script": "amplitude_H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.json",
+    "--plan-sha",
+    "9ad041ebed0eb02b007e729ea81491f4fe003658305ccd2511e2cb67ff23148b",
+    "--minutes",
+    "265"
+  ]
+}
