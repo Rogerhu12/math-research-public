@@ -1,10 +1,10 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 212: enlarge the 45-degree fold to M11 from each of its own measured 48-ring G3 and G5 parent fields, retaining both original complete 3744-coordinate material blocks and measuring only the 780 new virtual works and matrix borders before actual relaxation. Read the original H080 phase-only return archive with its first 45 accepted controls unchanged. Read the original one-percent-thinner 90-degree wall and conditional flanks without new equilibrium or matrix work. Receive the actual M11 high-amplitude minimum and its M9 comparison. All current hand histories continue in their existing jobs.",
+  "purpose": "Extension 213: continue the 60-degree connected affine saddle from its four measured G3/G5 sections and fifth-section G3 complete/G5 124-of-556 source, preserving the original field, wall, chord and actual branch. Restore the exact original Python numeric types in four H080 return310 patch-registration fields and complete the already stationary 2048-rule field's 3584-direction terminal spectrum with unchanged physical inputs and strict ownership checks. Receive the measured 60-degree force bracket without claiming a saddle or barrier. Record actual two-repository main pulls from rules attempt30. All existing hand histories continue in their own jobs.",
   "jobs": [
     {
-      "name": "a45-M11-coupled-fold-from-both-actual-48-ring-M9-center-fields",
-      "script": "fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.py",
+      "name": "a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124",
+      "script": "fold_a60_connected_saddle_actual_G5_124_of_556_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,40 +13,42 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_a45_M11_coupled_center_from_two_actual_M9_fields_4f20805d.json",
+        "parameters/fold_a60_same_wall_connected_amplitude_roots_saddle_4f20805d.json",
         "--request-sha",
-        "96bd058a24e5e0965c7e55d5628a687fcaf08cd94a9dd21ab054175d4d5b948b",
+        "4c36f4a0a54f9381804ce9531b0204d6d94734c22ba5f38b632c69ac6e7f26a1",
         "--minutes",
         "265"
       ]
     },
     {
-      "name": "H080-read-original-return135-through-last-measured-control",
-      "script": "read_H080_measured_return135_through_last_original_control_4f20805d.py",
       "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_sync3584_pressure_angular2048_4f20805d.json",
+        "--plan-sha256",
+        "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--registration",
-        "parameters/read_H080_measured_return135_through_last_original_control_4f20805d.json",
-        "--sha256",
-        "67e8a0b2f99faadb82836ce7b88d1c09697968c41295932db2623c81d48a66a5"
-      ]
-    },
-    {
-      "name": "a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks",
-      "script": "read_a90_actual_negative_neighbor_wall_and_measured_flanks_4f20805d.py",
-      "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--registration",
-        "parameters/a90_actual_minus_one_percent_wall_and_flanks_4f20805d.json",
-        "--sha256",
-        "0b06a5fffedd4453f190a285efefc17c5ca9379108fd98abceb2af80e2e4d162"
-      ]
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
+        "--resume",
+        "{task}/parameters/contact_H080_fixed_sync_return310_3584_actual2048_terminal_spectrum_4f20805d.json",
+        "--resume-sha256",
+        "0ba02f50ed57f8f55b0a3e1bd6a23bbf5f1dcfb58b419f3cbb97fda6b4891d84",
+        "--patch-registration",
+        "{task}/parameters/contact_H080_sync_return310_terminal_spectrum_with_original_typed_patch_contract_4f20805d.json",
+        "--patch-registration-sha256",
+        "440477f0b3c40292e1c1cafe94ef1b099070c2a0691a61a2e5bcdd89b32a028b"
+      ],
+      "name": "contact-H080-sync-return310-3584-terminal-spectrum-original-typed-patch-frame",
+      "script": "contact_H080_sync_return310_original_patch_coefficients_for_terminal_spectrum_4f20805d.py"
     }
   ]
 }

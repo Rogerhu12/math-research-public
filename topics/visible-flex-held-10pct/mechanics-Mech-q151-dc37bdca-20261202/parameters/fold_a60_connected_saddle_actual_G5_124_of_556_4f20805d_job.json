@@ -1,0 +1,18 @@
+{
+  "name": "a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124",
+  "script": "fold_a60_connected_saddle_actual_G5_124_of_556_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_same_wall_connected_amplitude_roots_saddle_4f20805d.json",
+    "--request-sha",
+    "4c36f4a0a54f9381804ce9531b0204d6d94734c22ba5f38b632c69ac6e7f26a1",
+    "--minutes",
+    "265"
+  ]
+}

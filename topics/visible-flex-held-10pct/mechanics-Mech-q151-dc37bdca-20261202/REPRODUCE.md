@@ -826,47 +826,14 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 
 [第187至195批复现记录](REPRODUCE_held_histories_free_cycles_and_folds_4f20805d.md)保留各次受持续点、罚轴、释手、自由方位去返和折点的原始命令、参数及来源链接。请在本工程根目录先执行 `python scripts/restore_archived_run_manifests_4f20805d.py`，再按相应批次的命令运行接收器。各批输入收据 `results/source_receipts/public_batch_<批号>_inputs_4f20805d.json` 登记原提交、脚本与参数摘要。
 
-### Extension 196 — actual fold neighbors and complete positive-amplitude tangents
+### 握持场、低幅井和临界厚度的原场复现
 
-[Batch196](notes/reproduction_batch_196_4f20805d.md) identifies the measured90-degree fold and its .99/1.01 wall jobs, plus four stored positive-amplitude30-degree states. The six complete script/argument pairs are in `parameters/extension_jobs_4f20805d.json`, request SHA-256 `f01610b480b23ee21456d7553683eaa35366f5443aadb271721a03b32897d246`; the [input receipt](results/source_receipts/public_batch_196_inputs_4f20805d.json) binds all source fields, code, parameters and the immutable original results. Restore the archived manifests before running the registered jobs. Full tangents use original stored gradients and natural references; no accepted equilibrium is re-solved. Local fold resolution, neighbor-wall signs and displacement-space convergence remain separate.
+第196至205批的复现说明保留了各场原始工件、参数、读回命令和数值判据。可按所需物理量进入对应批次。
 
-### Extension 197 — actual radial refinement and unfinished amplitude controls
+- 握持历程、角积分、经向空间和半幅场见 [197](notes/reproduction_batch_197_4f20805d.md)、[198](notes/reproduction_batch_198_4f20805d.md)、[200](notes/reproduction_batch_200_4f20805d.md)、[202](notes/reproduction_batch_202_4f20805d.md)、[205](notes/reproduction_batch_205_4f20805d.md)。
+- 正幅低井的受限谱、井鞍、M11空间、临界厚度两侧及两种势垒分母见 [196](notes/reproduction_batch_196_4f20805d.md)、[199](notes/reproduction_batch_199_4f20805d.md)、[201](notes/reproduction_batch_201_4f20805d.md)、[203](notes/reproduction_batch_203_4f20805d.md)、[204](notes/reproduction_batch_204_4f20805d.md)。60°弦方向的解释按[实际盖冠求积节点](notes/a60_actual_cap_quadrature_scope_correction_4f20805d.md)读取。
 
-[Batch197](notes/reproduction_batch_197_4f20805d.md) contains the receiver commands, immutable source identities and three registered jobs; [the input receipt](results/source_receipts/public_batch_197_inputs_4f20805d.json) records request SHA-256 `21027e1ba1642a7fb52384da1398c05f77b274207a92ab276a83de1a47692b43`. Restore archived original bodies first. The H080 K24 result and H020 three completed half-amplitude fields are consumed unchanged; only the next radial space, two unfinished half-amplitude controls and one spectrum skipped before physics run. Relative historical links retain byte-identical canonical bodies; the57 old cache-count records remain recoverable at their original paths and immutable Git commits. Numerical and convergence limitations remain explicit.
-
-### Extension 198 — actual H060 history and retained fold source blocks
-
-[Batch198](notes/reproduction_batch_198_4f20805d.md) provides exact receiver commands for the actual35/40-degree H060 fields, the separate80-degree partial source traversal and the two original fold archives. The four registered job/argument pairs have request SHA-256 `cbbd9432235456e1ddccfba9cf602cf03b9b45b4847c3adf870e92300140ce7b`; their [source receipt](results/source_receipts/public_batch_198_inputs_4f20805d.json) binds all original fields, operators, manifests and artifact identities. Restore archived originals before the readers. The45-degree adapter supplies its own measured whitening error and retains the original complete source blocks; the60-degree job only reads an existing archive. A continued field or positive finite-space tangent remains distinct from a2% convergence result.
-
-### Extension199 — original M11 matrix and branch readback
-
-[Batch199](notes/reproduction_batch_199_4f20805d.md) gives the exact archive-reader command and producer identity. Request SHA-256 is `8cf24c9d03ed4ff1d132030d40bf051991dd72a6c27be4380902b5f32580673a`; the [source receipt](results/source_receipts/public_batch_199_inputs_4f20805d.json) binds the original2.1GB numerical artifact, its finite-space model and the checked reader dependencies. No new integral or equilibrium solve is requested. A paired barrier is reported only if the original archive contains both qualified roots from the same M11 middle field; critical thickness and spatial convergence are not inferred from execution success.
-
-## Extension 200
-
-[Actual contact angular refinement, original low30 spectra and the recovered60-degree affine minimum](notes/reproduction_batch_200_4f20805d.md). The three-job request has SHA-256 `80bfc6be7a246d176410c75abe7d596c9f9eb10a6cefb58d437fe98e5e3a5d7c`. The source receipt is [public_batch_200_inputs_4f20805d.json](results/source_receipts/public_batch_200_inputs_4f20805d.json). All accepted physical fields and matrices are reused; no new critical thickness or completed refined grip cycle is assigned by this batch.
-
-## Extension 201
-
-[Actual M11 source continuation and physical-coordinate checks](notes/reproduction_batch_201_4f20805d.md). The three-job request has SHA-256 `49d40ea6fad2ecd74a36adf9914764bb3a9ca05371dbe3e743c8eb1dfcf594aa`. The root's full source and validation receipt is [public_batch_201_inputs_4f20805d.json](results/source_receipts/public_batch_201_inputs_4f20805d.json). The same-control comparison is a received result; the M11 roots and their barrier remain pending.
-
-## Extension 202 — source-preserving continuation and exact receivers
-
-The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists the two actual held-history predecessors, the accepted 4096-source contact field, low30 tangent inputs, original 30° archive reader and 60° physical-chord diagnostic. Restore the original diagnostic bodies before running the listed receivers. The [immutable input receipt](results/source_receipts/public_batch_202_inputs_4f20805d.json) records exact commands, file identities, original archives, receiver replays and the publication size check. The H8 original run manifest plus all 15 required JSON members are included at their original paths. Source continuation does not replace accepted work with a newly initialized trajectory.
-
-## Extension 203
-
-[Original archive recovery and the two energy-barrier denominators](notes/reproduction_batch_203_4f20805d.md). The three-job request SHA-256 is `9593fa371a0501add3863bbed91efad53edcf5b4c5d341dc5ef92e8f9df3357e`; [the immutable input receipt](results/source_receipts/public_batch_203_inputs_4f20805d.json) binds each original archive and exact receiver. The normalization JSON is reproduced directly with the registered Node receiver. Existing accepted physical calculations are reused.
-
-### 批次204：保留原场的两侧与空间核验
-
-[复现204](notes/reproduction_batch_204_4f20805d.md)列出四个任务的精确脚本/参数/哈希，以及三个不重积分的原读数汇集命令。先运行既有恢复入口，按归档目录校验并恢复26件原详细记录；不把它们当成新计算。M11仅更正输出路径，45°两侧直接使用原折点的G5场和完整源块。[204输入清单](results/source_receipts/public_batch_204_inputs_4f20805d.json)绑定全部新增文件、原工件和仓库容量核验。
-
-### 批次205：实际前缀和积分游标的继续
-
-[复现205](notes/reproduction_batch_205_4f20805d.md)给出两握持原ZIP、30°高井480/556块、.1低幅30°迭代95的继续命令。原位形、模型、梯度及接触序列均校验后才推进；不复算已接受节点。另有只读汇集器重放30°已测鞍及60°原场的单向功，不把未分辨方向称为已发生失稳。[输入清单205](results/source_receipts/public_batch_205_inputs_4f20805d.json)含参数、源文件与原数值校验。
-
-205的60°源范围更正见[实际盖冠求积](notes/a60_actual_cap_quadrature_scope_correction_4f20805d.md)。同一只读命令现输出15010字节、SHA-256 d2ce7d156ce904922d0d5ff58aa0aa330e79c0e10e44da45663425039078eaa6；只改来源解释，原数值与分类不变，不启动新求解。
+在工程根目录运行 `python scripts/restore_archived_run_manifests_4f20805d.py` 可按原路径恢复所需原件。各批 `results/source_receipts/public_batch_<批号>_inputs_4f20805d.json` 登记命令、文件身份与请求哈希。[原十批逐字说明](https://github.com/Rogerhu12/math-research-public/blob/16906d808affbf68e756913298cc04b029bbef5e/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L829-L870)
 
 ### 第206批
 
@@ -910,3 +877,7 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 批次212a：旧完成记录原样恢复
 
 [归档说明](notes/reproduction_batch212a_capacity_4f20805d.md)列37份完整原件、不可变Git来源与保留数据的核验范围。既有恢复器新增同名目录，在原计算读文件前按字节、Git对象和SHA恢复；本批无数值重算。
+
+### 批次213：四截面夹区与原型控制
+
+[复现213](notes/reproduction_batch213_4f20805d.md)给两项原场续算、60°纯接收器及H8控制哈希复演入口。60°复用四双源完整截面和第五G3，只续G5剩余432块；H8仅修四处数字字面类型，原物理量与验收不变，稳定性仍由实际终谱判定。R30及两原档登记见本批收据。

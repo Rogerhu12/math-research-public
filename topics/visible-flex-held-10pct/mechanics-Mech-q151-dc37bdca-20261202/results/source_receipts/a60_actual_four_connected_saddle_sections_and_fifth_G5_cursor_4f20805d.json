@@ -1,0 +1,153 @@
+{
+  "degree": 60,
+  "h_mm": 0.0019089911941051888,
+  "physical_coordinates": 3745,
+  "fixed_C_S_dimension": 3736,
+  "preserved_affine_chord": 0.16821778205495375,
+  "common_middle": "4e5d73abde947c4611002ded10720cbae6d1d42be70b6345a9f0096bf7d004bb",
+  "initial_saddle_side_state": "b9c72bd8accd2c4810ae45d99796d9e6a1b9043edd280cf17db2a5a9dd738f9a",
+  "sections": [
+    {
+      "C_mm": 7.436445309402808,
+      "reaction_interval_N": [
+        -4.443662061444326e-7,
+        -2.1632676898714462e-7
+      ],
+      "parent": "b9c72bd8accd2c4810ae45d99796d9e6a1b9043edd280cf17db2a5a9dd738f9a",
+      "source_states": {
+        "G3": {
+          "state": "b5359d6fb901cbf9b37574a74a0b544bcc9b286d21663da356dcda8746381080",
+          "x": "0ec65ca88571ffc97a31d48c6ac0908b823c446acdcb9d1329061535f1866a1a",
+          "blocks": 328,
+          "index": "4f1a7878b4d48d606addf848ebaa3d4c38a872c1be414eb9bc8842ad8c7fc9e4"
+        },
+        "G5": {
+          "state": "1a15259f25967c021b03487c25d57c9192243309735259836ed666df7053dd7f",
+          "x": "0ec65ca88571ffc97a31d48c6ac0908b823c446acdcb9d1329061535f1866a1a",
+          "blocks": 556,
+          "index": "89e29d31d23fec0c4362d3adf7a124cabd25786afb29c048fe91ebbfecd0540a"
+        }
+      },
+      "predictor_correction_ratio": 0.030619889143550367,
+      "oriented_increment": 0.9733286054795476
+    },
+    {
+      "C_mm": 6.85291286601613,
+      "reaction_interval_N": [
+        -3.237597066326093e-7,
+        -1.6331141390575445e-7
+      ],
+      "parent": "1a15259f25967c021b03487c25d57c9192243309735259836ed666df7053dd7f",
+      "source_states": {
+        "G3": {
+          "state": "d17e25617a979d9d3303c3ea60cf0e0dd74d9a6790db964813b257ae74f7a96e",
+          "x": "a9ef0f28cf825c179604c06288f448426e38ceae6af7f8181390d7f277e9746c",
+          "blocks": 328,
+          "index": "189c28bccda3beb8cbacaa61d8a15a6f38e19d77ab52ce098e5b97f9caa16a1a"
+        },
+        "G5": {
+          "state": "0b256112e77f3f1b6cfe9935c7887dffbdfe2580b3d19ec04d4bde3dd2d352e4",
+          "x": "a9ef0f28cf825c179604c06288f448426e38ceae6af7f8181390d7f277e9746c",
+          "blocks": 556,
+          "index": "66416b3df60cb107862a9ea8630dc91c27ff108156c21e60b93807192de837ae"
+        }
+      },
+      "predictor_correction_ratio": 0.030866539719845067,
+      "oriented_increment": 0.9730771879495185
+    },
+    {
+      "C_mm": 6.269380422629451,
+      "reaction_interval_N": [
+        -1.3785322449883404e-7,
+        -2.420284258622573e-8
+      ],
+      "parent": "0b256112e77f3f1b6cfe9935c7887dffbdfe2580b3d19ec04d4bde3dd2d352e4",
+      "source_states": {
+        "G3": {
+          "state": "3443f8e6e0ce4728f8695d31c65785ee566edcf11d652bfe09b17ce76ebd745b",
+          "x": "e391c72d265d323ca4391654d4ce3ee826aebf52b28a0c4aad402eb2c81da5e5",
+          "blocks": 328,
+          "index": "3d7e5007605b4ccc3475c7290a8e232c8a276142127a8c03e8b61ea24c72b950"
+        },
+        "G5": {
+          "state": "b8d38191d72c8c7dbf864b59bc972e12f5b4f68756b4bfb8272b7478211f61e1",
+          "x": "e391c72d265d323ca4391654d4ce3ee826aebf52b28a0c4aad402eb2c81da5e5",
+          "blocks": 556,
+          "index": "d2b273dae2cc2e8f80f240530bcd02b300619bce0e6e62aa96bfc5a99d929664"
+        }
+      },
+      "predictor_correction_ratio": 0.031232509226316138,
+      "oriented_increment": 0.9727337812932181
+    },
+    {
+      "C_mm": 6.0000577564509845,
+      "reaction_interval_N": [
+        1.2757738624645794e-8,
+        1.3279849746331422e-8
+      ],
+      "parent": "b8d38191d72c8c7dbf864b59bc972e12f5b4f68756b4bfb8272b7478211f61e1",
+      "source_states": {
+        "G3": {
+          "state": "7ff3c991db832ad4cee4920f77258f1bb0441c946f1db6644f7316e8e5c14628",
+          "x": "ca522c465fbf2461da65e2e708e58d771cadb548610c1a61a39ecc686147928a",
+          "blocks": 328,
+          "index": "da733c07c71c1935d11a6848c8df5fc0be57033a0c476ec70fa792e11946d6f0"
+        },
+        "G5": {
+          "state": "d37736b5fe9c4a47bfe79bf2217a1d24eeba9a8e0c445ea502361c4c16dd646d",
+          "x": "ca522c465fbf2461da65e2e708e58d771cadb548610c1a61a39ecc686147928a",
+          "blocks": 556,
+          "index": "234c5ab4ddb619820d8cda4e3eae74015440e7e1069cab7f7c6ebfe6abd99d7a"
+        }
+      },
+      "predictor_correction_ratio": 0.014744292808141816,
+      "oriented_increment": 0.9871663079612207
+    }
+  ],
+  "opposite_sign_C_bracket_mm": [
+    6.0000577564509845,
+    6.269380422629451
+  ],
+  "partial_fifth_section": {
+    "G3": {
+      "state": "d864f85168267892166c75094b4ce0be3f0defe16dc27c1d08279a53bc9601d8",
+      "x": "4af70b63d1f512bf98679256d165cc2b2402c82a9da27b72924b1867cb0793be",
+      "C_mm": 6.0368775493192715,
+      "status": "solved",
+      "blocks": 328,
+      "total_blocks": 328,
+      "index": "c2c94f197ee78d418734be54109010f7d0c8286d724315a455fafc53595e3a44",
+      "progress_sha256": "1855692140a18b1fb4c49dce2a0feaa1ae679dfaa90191ca3932ba2515b6813f"
+    },
+    "G5": {
+      "state": "f6f7c9141ea8b7564869112ed75055601b00a430f6a9bc881ae205b250ce2122",
+      "x": "4af70b63d1f512bf98679256d165cc2b2402c82a9da27b72924b1867cb0793be",
+      "C_mm": 6.0368775493192715,
+      "status": "assembling_source_section",
+      "blocks": 124,
+      "total_blocks": 556,
+      "index": "10450acfc674132e21945c00cf846dd26d0b45fece52e045bd450ad8f85c87b9",
+      "progress_sha256": "58589d1a2aee587bc2802b10d432c1ad885b245757623cf107e032044ca68de5"
+    }
+  },
+  "remaining_G5_blocks": 432,
+  "measured_saddle": null,
+  "measured_barrier_J": null,
+  "critical_thickness_mm": null,
+  "source_archive": {
+    "id": 15939970075,
+    "bytes": 2108264442,
+    "sha256": "e759338e93097212de42fd7b09999f7321160a7bae380f39d01dac0ef62e7612",
+    "role_table_sha256": "a9b63fa7c63c55711bd77c27c50b76744645fbafd66b5869e5b5de8859acb026",
+    "physical_contract": "76efdfec3501d6f2bdf4a8cf389121c0e1e5ec8a93e5030bbb73a70452a9cb84"
+  },
+  "readback": {
+    "run": 47537653041,
+    "job": 145728619087,
+    "publication": "715d6793d2ebb3c816487fcc543e12bfaa974f15",
+    "archive_id": 15940840770,
+    "archive_bytes": 4522,
+    "archive_sha256": "c6dafac45e47aa81e11feba9652f8780c5d2bd1e91e82f4f10cc74270c41b3f3"
+  },
+  "scope": "Four connected fixed-C,S fields on the measured affine wall establish opposite signs. The fifth section has a partial fine-source tangent."
+}
