@@ -1,0 +1,41 @@
+{
+  "schema": "q151-process-local-fixed-sample-cache-v1",
+  "context": {
+    "actual_chord": "2362626e2d3495f835e945369fb659737f4b24b44a831ad046b3990b37693b08"
+  },
+  "context_sha256": "7e8b4ebcfb24c210f2e2cc2c3666e978c9410fefeec30f76b38f51851364128a",
+  "implementation_sha256": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+  "cached_sample_count": 332,
+  "sample_manifest_sha256": "54d1212536b12fe90bd62dec2a547f44adc0330ee92ccf5df984ac8423ae3bed",
+  "cache_closed": true,
+  "stats": {
+    "calls": 170314,
+    "original_sample_calls": 332,
+    "cache_hits": 169982,
+    "writes": 332,
+    "raw_bytes_written": 4086162944,
+    "stored_bytes": 2488795171,
+    "written_array_count": 18924,
+    "original_sample_seconds": 938.6992155050018,
+    "write_seconds": 86.91130787099974,
+    "read_seconds": 12736.77804873553,
+    "io_fallbacks": 0,
+    "layout_fallbacks": 0,
+    "space_fallbacks": 0,
+    "cache_corruption_fallbacks": 0,
+    "failures": []
+  },
+  "model_coefficients": 3010,
+  "material_h_mm": 0.1,
+  "scale": 1.0,
+  "old_sample_operator_changed": false,
+  "cached_equilibrium_or_force_arrays": 0,
+  "owner_sampler_replaced": false,
+  "copied_model_cannot_share_bound_sampler": true,
+  "full_raw_payload_digest_verified_on_every_load": true,
+  "restored_cross_process_cache_members": 0,
+  "numerical_acceptance_gates_changed": false,
+  "cache_disposable_not_an_official_array_artifact": true,
+  "stride_preserving_source_sha256": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+  "layout_check": "Shape/dtype/payload SHA256, byte strides, address modulo 64, alignment and writeability."
+}
