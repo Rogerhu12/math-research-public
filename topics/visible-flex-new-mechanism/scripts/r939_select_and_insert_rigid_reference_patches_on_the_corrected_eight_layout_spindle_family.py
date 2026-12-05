@@ -65,7 +65,7 @@ def validate_source(movie,layouts):
 def records(L,part,movie):
     s=L.s;u=L.u;w=patch.material_window(s,u,part.c);ids=np.flatnonzero(w[0]>0)
     if not len(ids):return [],dict(points=0,peak=0.)
-    keep=[];mismatch=np.zeros(3);peak=0.;observed_core=0;inside_error=0.
+    keep=[];mismatch=np.zeros(3);peak=0.;observed_core=0;nonmiddle=0;affected=0;inside_error=0.
     for k,t in enumerate(L.times):
         phi,_=movie.chart(t,s[ids],u[ids])
         Z=movie.model.read(.5,phi[0,:,0],phi[0,:,1]);Z=patch.compose(Z,phi)
@@ -80,10 +80,12 @@ def records(L,part,movie):
             v=core.fast_metric((W+delta)[:,core_points],K[core_points])
             direct=core.cap.metric((W+delta)[:,core_points])-K[core_points]
             inside_error=max(inside_error,float(abs(direct).max()));observed_core+=len(v)
+            if t!=.5:nonmiddle+=len(v)
+        affected+=int(np.count_nonzero(a[0]>1e-10))
         peak=max(peak,float(core.fast_metric(W,K).max()))
         keep.append((k,ids,delta,core_points))
     return keep,dict(points=len(ids),frames=len(L.times),maximum_baseline=peak,exact_core_samples=observed_core,
-                     maximum_core_matrix_error=inside_error,reference_check=mismatch.tolist())
+                     nonmiddle_core_samples=nonmiddle,affected_samples=affected,maximum_core_matrix_error=inside_error,reference_check=mismatch.tolist())
 
 
 def local_trial(layouts,measure,scale):
