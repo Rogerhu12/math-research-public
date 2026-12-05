@@ -173,4 +173,4 @@ def geometry(j,poles):
     A=points[0][indices];B=points[-1][indices]
     delta=abs(pdist(A)-pdist(B)).max()/2
     return dict(k=vmax,ball=balls,r=r,diameters=Ds,marked_chord=float(delta),
-                pole_chord=float(abs(np.linalg.norm(A[-1]-A[-2])-np.linalg.norm(B[-1]-B[-2]))/2)
+                pole_chord=float(abs(np.linalg.norm(A[-1]-A[-2])-np.linalg.norm(B[-1]-B[-2]))/2))
