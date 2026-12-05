@@ -35,6 +35,8 @@ class JoinedWidths:
             val=rim.section(np.full_like(phi,z),phi)[:3]*np.array([1.,self.length,self.length**2])[:,None]
             real=logjet(val);old=self.candidate(np.array([x]))[:,0,:]
             discrepancy.append(real-old)
+        self.endpoint_log_jet_error=np.stack(discrepancy)
+        self.scale=.0015+np.sqrt(1.e-24+np.sum(self.endpoint_log_jet_error[:,0]**2,axis=0))
         self.correct=BPoly.from_derivatives([0.,1.],discrepancy)
     def candidate(self,x):
         out=np.zeros((3,len(x),2))
@@ -46,7 +48,13 @@ class JoinedWidths:
     def __call__(self,z,nu=0):
         z=np.asarray(z);x=(z.ravel()-self.start)/self.length
         log=self.candidate(x)
-        for k in range(3):log[k]+=self.correct(x,nu=k)
+        a,b,k=[self.correct(x,nu=i) for i in range(3)]
+        # Saturate only beyond both true end discrepancies. The edge jets are untouched.
+        u=a/self.scale;v=np.clip(abs(u)-1.,0.,1.);sgn=np.sign(u)
+        fun=np.where(abs(u)<=1.,u,sgn*(1.+v-v**4*(2.5+v*(-3.+v))))
+        dp=np.where(abs(u)<=1.,1.,1.-flat(v))
+        dd=-sgn*30*v*v*(1.-v)**2/self.scale
+        log[0]+=self.scale*fun;log[1]+=dp*b;log[2]+=dp*k+dd*b*b
         y=np.exp(log[0]);v=(y,y*log[1]/self.length,y*(log[2]+log[1]**2)/self.length**2)[nu]
         return v.reshape(z.shape+(2,))
 
@@ -60,7 +68,7 @@ class Path:
         k=int(np.clip(np.searchsorted(self.times,t,side='right')-1,0,len(self.times)-2))
         q=(t-self.times[k])/(self.times[k+1]-self.times[k])
         if not 0<=q<=1:raise ValueError('Time outside the closed physical path')
-        b=flat(q);weights=[1-b,b]
+        b=float(np.clip(flat(q),0.,1.));weights=[1-b,b]
         pairs=[self.states(s) for s in self.times[k:k+2]]
         # Original physical caps at the current time, including their full material chart and pose.
         field,_,_=self.F.field(t);body=field.body
