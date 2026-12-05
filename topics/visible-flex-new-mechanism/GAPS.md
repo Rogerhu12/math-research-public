@@ -1,5 +1,10 @@
 # 离完成还缺什么
 
+## 新负曲率轴速与九帧共同物料，2026-12-05
+
+[重新分配真实弯曲速度](./results/R938-redistributing-the-elbow-spine-turn-repairs-the-measured-negative-curvature-basin-and-preserves-the-complete-thick-large-sphere-motion.md)后，连续全族 $D_0<7.302$、reach $\ge.7315$，同末 $\delta_{\rm mat}>2.96,\ \delta_E>.836$。原内弯小盘的曲率底已与展开端相等。[两组实际完整九帧](./notes/2026-12-05-47467308664-changing-the-spine-curvature-and-central-length-reduces-the-whole-sphere-metric-error-but-misses-both-intrinsic-targets.md)的独立全度量误差仍为 $.987286/.808728$，紧端另有更负曲率；空间/材料和同一个 $g$ 都需继续联立。前一组对应连续几何证明，后一组变动中柱长度，目前只有两独立网。原首末 3ppm 排除仅对下一节旧像成立。[全极坐标初次九帧](./notes/2026-12-05-47464918154-global-harmonic-charts-on-nine-elbow-spheres-and-their-first-true-conformal-world-deformations.md)和[球谐曲率面积给单一参考度量的充分界](./results/R938-finite-spherical-harmonics-of-the-signed-gauss-area-and-one-area-scale-control-a-single-metric-on-a-whole-moving-sphere.md)说明如何同查两极、尺度与全部角模。
+
+
 ## 紧凑起时的变圆截面全族，2026-12-05
 
 [圆截面与轴长都真实改变的新整球](./results/R938-a-compact-initial-elbow-sphere-with-time-varying-radius-and-arclength-keeps-its-entire-two-sided-tube-and-both-end-displacements.md)给全连续时相 $D_0<7.052653$、reach $\ge .7315>.1D_0$，同末全刚体扣后的材料幅 $>3.011674$、无标 Hausdorff 像距 $>.960673$。精确保整面积，两个独立路径族长接近；共同物料度量仍欠。[三种真正闭球的27帧及两种登记](./notes/2026-12-05-47462784473-three-compact-initial-elbow-spheres-keep-the-sampled-normal-balls-and-expose-the-full-metric-error.md)的完整相对谱峰为 $.84575$ 至 $.92274$。全域管证明对应表中第一组和所列连续时钟，另外两组只有有限法球实读。首组紧端有半径 $.09$ 的内在盘 $K<-.983$，展开端全域 $K>-.962$；[同一证明末节](./results/R938-a-compact-initial-elbow-sphere-with-time-varying-radius-and-arclength-keeps-its-entire-two-sided-tube-and-both-end-displacements.md)比较两真球面积，已对任意重标和任意 $g$ 严排这两张固定空间像，必要 $\varepsilon>3\times10^{-6}$。后续必须真改首或末世界。
