@@ -107,3 +107,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R32[全阶整regulator与已刊μ补篇](results/R32-supplement-integral-anticyclotomic-regulator-and-published-mu-zero.md)：有限截环中D_Nγ_X=(1+T)^−1D_N，保Mackey res/cor和原primitive Coleman，得到(p−1)s_dF=U(T)b((1+T)^−1−1,T)，U(0)=(1−r)CW(e₀)为unit。原通常余秩δ给F∈T^(2+δ)，有限恰ord2。Hsieh已刊ThA的branch以Prop4.9逐项比较：local ε^-1=r^jχ(barπ^−2j)τχ，H_j兼容，old factors仅unit及固定translation。故μ(F)=0，高层v_p(L/Ω_d)=−j/2+λ(F)/φ(p^(j−1))，不由此得无限p λ≤3。
+
+
+- [R34](results/R34-positive-integral-circulants-for-the-original-quadratic-coefficient.md)：完整C=F·ιF的Galois translation取消，primitive j层乘barπ^(2j)后是有理非负谱16p^j JχJχ⁻¹。固定B_d清所有非p分母，正整数q_j按真实projector p分母插值，给整数PSD循环阵A_m，T⁴准确读B_d²barπ^(2m)((1−r)/((p−1)s_d))²CW(ν⁻)² modp^(m−1)。系数/最大谱≤O_d(p⁴)（m2）或O_d(p^(3h+1))；Hsieh比较付高层unit及裸central谱至少p^j的有理整化成本，不付T⁴非零。

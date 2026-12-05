@@ -246,3 +246,8 @@ y=tC^(−1/m)=z exp(−pS/m)，二次Lagrange后的系数因子为(−4)^−in/(
 局部原free rank-one Λ模块先在S=(W/p^h)[T]/T^(k+1)上用加权norm D_N，后用primitive Φ。D_N在opposite γ给(1+T)^−1、Φ在formal γ给1+T；所有refinement靠full semilocal res/cor，不丢分裂多素点。T=0原Euler与CW整同构使U真正unit，故全部usual深度沿原F保留。
 
 Hsieh已刊ThA/6.5假ordinary、自对偶、正号、p∤D_F；两原曲全满足。ψ_d^-1在2及219的3处非平凡prime-to-p单位字符使局部μ=0。Prop4.9及(4.16)中ξ_w(p)=(επ)^−1χ(barπ²)，所以ε(0)^−1=r^jχ(barπ^−2j)τχ，恰对原H_j的兼容phase；old ramifiedL因子为1，fixed Gauss和period单位。此为原measure的unit/translation比较，不只central values的估值猜测。μ=0只保证某阶unit，未付二阶或infinitely many p的λ界。
+
+
+## R34：整正化各成本均属同一个原F
+
+σF为群平移，σ(FιF)=FιF；每primitive层乘barπ^(2j)后通过real/inversion对称从K下降Q。固定old poles与非p-primary点在good模型不相遇，固定B_d清非p分母。q_j−barπ²q_(j+1)的精度h+m−j恰支付P_≤j的p^(m−j)分母，不能直接省略projector成本。primitive谱16p^j JχJχ⁻¹、native T⁴系数、其高度和barecentral最小p^j缩放均保留。Hsieh μ=0只付高层全向量unit，未把它移到第四augmentation坐标。

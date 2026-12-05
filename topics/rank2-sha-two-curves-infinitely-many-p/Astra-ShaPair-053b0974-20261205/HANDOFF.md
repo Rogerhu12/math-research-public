@@ -44,13 +44,15 @@
 - R33：全三槽的σ加法卷积、完整积分Fay端点及两primitive族满角det已证；固定Taylor阵是原Hankel阶乘重标，尚无同一global minor水平盈余。
 - R32[全阶整regulator与已刊μ补篇](results/R32-supplement-integral-anticyclotomic-regulator-and-published-mu-zero.md)：真F=unit×原Robert反圆分特化，通常余秩δ给ord_T F≥2+δ，有限时恰2。Hsieh已刊ThA经完整local epsilon/Gauss/old period比较给μ(F)=0；高导子值的剩余常数精确为λ(F)，无跨p λ≤3上界。
 
+- [R34](results/R34-positive-integral-circulants-for-the-original-quadratic-coefficient.md)：原F的autocorrelation真下降到K；各primitive层barπ^(2j)正化后有理。固定B_d与正整数插值给Z[C_(p^h)]正半定阵，T⁴系数精确读原CW² modp^h，高度及高层最小p^j整化成本均付；未证指定T⁴非零。
+
 当前沿原F的真正整正autocorrelation与固定旧Φ输入、同一窗口全角rational determinant的真实分母继续；不将μ=0或高层central NV算成底层二次NV。母R37已付MW反对称高度，所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: ce095959a45e2c84637e953d1b835453ee62eb93
+- public_read_commit: 0043c230977b6c86297de2fa48d330a24ef113d1
 - private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

@@ -311,3 +311,10 @@ R33已推bcc80bbb2879be36acfd58cecdf98cada83ad647，#85 7432745789、#84 7432745
 root及global完整审original a926a39aabaa2c66e522b75d48402652d5ce89bb；finite weighted norm、semilocal Mackey、formal Mellin tame p−1和U(0)全核。root亲读Hsieh作者VMUv3.pdf ThA/6.5、(4.16)、Prop4.9及作者已刊清单，与2012 arxiv版核同定理；又读Dokchitser–Dokchitser Ann172(2010)567–596原刊Th1.4。所用均已刊，无BHKO黑箱。05:44 exec仍502，私根规则API blob仍f91824ac，无实际pull。
 
 环类补篇已推5a565b66e0ed274d0b94aec4f0589041a693a282，#85 7432788002。另读新e643a9b1 HANDOFF blob3cd320693d936dae8099b201be5abe18c2e6a170和#84长窗R1评论：其是单b全maximal minors公分母的多数底数下界，非选定minor/原NV；本会不重做。
+
+
+## 2026-12-05 05:48 UTC：R34 原二次系数的整正循环阵
+
+root全核global 1646cb661a69b428b4c6cf8e3205a888d11c80e5；original独立通过。原Galois平移、nonp整性、各primitive层real下降、projector真实p分母、T⁴提取及arch预算均付。高层unit及最小有理整化成本改用已推R32全阶补篇的Hsieh比较，不用未刊BHKO。
+
+R32整regulator已推38f157d54a19797a6679535e6db4ed14c56d3432；root亲读DD原刊p.568 Th1.4。全局代理回整体缺口/同会与私库增量及其他课题真实无限p输入，JL固定Φ的局部energy稿交original接续；不把多个原等价式数作多个已缩短缺口。
