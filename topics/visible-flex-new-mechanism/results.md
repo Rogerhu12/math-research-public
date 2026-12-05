@@ -195,3 +195,5 @@
 - [Four interior material positions on the sixteen-layout spindle require physical motion in every one-ppm thick realization. The six-position radius exceeds .00433 and the hard-pole four-position radius exceeds .00155.](results/R939-four-interior-material-positions-force-a-positive-physical-change-in-any-thick-realization-of-the-sixteen-layout-spindle.md)
 
 - [Changing the actual terminal disk to $h=1.138537$ and raising its pole .0137042 closes the fine-mesh area and capacity together. The same surface has nine-mode ratio 1.10387 and peak curvature 3.938.](notes/2026-12-05-47526667360-changing-the-actual-terminal-spindle-cap-shape-and-pole-height-closes-both-discrete-integrals-on-the-coupled-bridge.md)
+
+- [Two of three nested physical spline levels reduce one frozen induced metric on the spindle. A new seventeenth layout gives .1085724, and the working curvature 1.399038 still exceeds the design limit.](notes/2026-12-05-47525618712-two-levels-reduce-the-same-frozen-spindle-metric-error-and-the-third-has-no-admissible-step.md)
