@@ -53,7 +53,7 @@ class Products:
         for m in M:
             v,p,k=m;w,d,dd=self.mass
             sums.append([p*w+v*d,k*w+2*p*d+v*dd])
-        return M,coeff,sums
+        return M,coeff,sums,rad.box(cell,j,n)[2]
 
 def projected(coeff,sums,j,angle,arc,n):
     # Only the z derivatives enter the second form. A fixed reference section
@@ -76,14 +76,13 @@ def projected(coeff,sums,j,angle,arc,n):
 
 def margin(rad,cell,table,arc,j,index,nz):
     cp,sp,hs,ts,rho=arc;co,si=cp[index],sp[index]
-    M,C,W=table
+    M,C,W,weights=table
     mx,my=M[0][0][j],M[1][0][j]
     nx,ny=co/mx,si/my;nn=f.length([nx,ny]);n=[nx/nn,ny/nn]
     tx,ty=-mx*si,my*co;kt=f.length([tx,ty]);t=[tx/kt,ty/kt]
     p,k=projected(C,W,j,index,arc,n);v=projected(C,W,j,index,arc,t)[0]
     # The five positive curvature radii need only the original scalar weights.
     # Their closeness to a reference radius is retained when the weights vary.
-    _,_,weights=rad.box(cell,np.arange(nz),nz)
     rr=I(0.)
     for i in range(5):
         wi=weights[i][0][j]
