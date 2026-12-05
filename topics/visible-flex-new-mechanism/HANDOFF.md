@@ -26,9 +26,9 @@
 
 **47463194176/J145493489800完成**首次新宽种b1.07/R1.02/rho.5/a1.05；解析全D<4.699/reach≥.499，硬幅>1.4849；真两图κ2.0000537/D4.6388845/e .3209531。r.49/D4.89只此支。12计划方向实际上仅4唯一，72实幅中24唯一/48内部重复，0取；最小幅κ2.079–2.137仍越1/.49。费用全部保留，不能写0内部重复。原因stage重置damping且初始几何残差0；新入口已跨stage缓存/延续damping/去重。唯一档[宽盘实返](notes/2026-12-05-47463194176-the-first-wider-polar-world-retains-its-thickness-but-its-new-boundary-steps-all-hit-curvature.md)17d92373/4c7de7c9。art15908134837/381534938/b6b8a110325baaf71ae9fcf9631a51bcfa16d52d6f4e1cc5c9bdff68e1d96d90；原零层定义7243/f3b24d31、OBJdf430e8f，stage2n0a5fc0d4/0c30b983、fd09b8330/4936e8ec全hash在档。后续直接恢复，禁止重新初建/重解这些原场。
 
-**47466034625/J145502947725正在跑**，triggerd900dfa2d9be67be1ea6c36c093ea27885ed17cf，从474628最后真体恢复。新64边界/32主弯/至多8法球列，mφ×1,s,s²/2完整二阶；真实κ四图+归一e四行同一≤8约束QP。2×4新向，r.48/D4.71，跨stage缓存/去重。多项核0f91be52/dfcd2e43，entrya4831452/47aefcda，cfg61b9e784，wf9bd24ea8/1436657a。[输入](notes/2026-12-05-input-for-joint-principal-curvature-ball-normal-and-boundary-descent-on-the-complete-world.md)36386b65/7429ec22。中心二阶列位置/一阶0及曲率完整导独审；全部幅仍必须真曲面四图复核。
+**47466034625/J145502947725完成**，8唯一方向34幅8取，边界e .223111→.219234；节点κ降但四图max2.761636→2.761923未降，D下升4.79143、球最高+.030509；硬六0，实际新移.06676。FD目标1.22e−7/八行1.85e−8。104真实边界/二阶主弯/一阶法球列，其他曲率峰接替原四选点；继续时须多峰而非重复旧八步。唯一档[八步实返](notes/2026-12-05-47466034625-eight-true-principal-and-ball-jet-steps-lower-boundary-incompatibility-but-unconstrained-curvature-sites-remain.md)6e4b65ee/f2f5052d；art15909203652/507643318/e4a7a9d45751de93cda10254e349a3ed7fe2c49a5308ce94b37f7a9ed5d61b46，完整定义1f5592df、OBJ73ec540f、nodes8e9cd2f0/d5e6119f、forms431edb4f/9c95e711全hash在档。跨stage缓存和去重保留。
 
-**当前写新宽盘单容量空间入口**：exact的有号Gauss单势残差R=∫(K−G(t)|∇t|²)²/|∇t|²dA，在真恒定非正边界测地曲率下给全共形因子角振荡充分上界，不只有限DN门。核de9bd4c8、20978432已完整读；Q1一新稀疏Dirichlet伴随，含K二jet、容量尺度及拟合包络完整导，须独立FD。在474631既存完整体/两场上真改形，不重原场；此阶段径G自由拟合只作真物理下降，不称同一固定g或全域证。固定g/模长/领相扩展06527a44/ec012842由exact推进。
+**单容量新完整宽盘已触发47467750669**，trigger18eab8eceda8cb693265c295e5bc74ab1fd1326e。从474631原零层完整体/已存两Q1场直接接，不重初建或旧24幅。最多144列含24个新Gauss敏感中心的0/2jet互补主向；2×3新步，r.49/D4.89。真实单容量R及一新稀疏Dirichlet伴随、全K二jet/容量尺度/投影包络导，双布局初值归一固定，共享一对新probe独验R和√R，不额外重解Q1。自由G只作真物理下降，不称一个共同g/连续证。entry45e6d7d9/ab0bc278，核de9bd4c8/ea206c8c已exact全审；cfg756fefac/wfbe2f71ec，24源。输入4e34a21e/9074d20d，全新标量场/伴随/stress/方向/试幅保留。
 
 ## B. global：真全τ厚幅已付，原两像任意g已排，继续真实改形
 
