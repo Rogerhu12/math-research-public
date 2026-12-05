@@ -37,9 +37,9 @@ def main():
     packed=json.loads(raw)['npz'];raw=base64.b64decode(packed['base64'])
     if hashlib.sha256(raw).hexdigest()!=packed['sha256']:raise ValueError('Stored controls did not recover')
     h=A(Q(69,100));S=A(Q(11,10));H=A(Q(144,100));r=A(Q(3,10));vg=A(Q(836,1000));O=H-S*h
-    g=h*vg.sin();cg=(1-g*g).sqrt();w=A(Q(45,10000));a=S*h*vg.cos();R=S*cg/(h*vg.cos())
+    g=h*vg.sin();cg=(1-g*g).sqrt();collar=A(Q(45,10000));a=S*h*vg.cos();R=S*cg/(h*vg.cos())
     d1=S*(h*h-1)/(h*vg.cos())**3;d2=-3*S*(h*h-1)*cg/(h*vg.cos())**5
-    bulk=(a-w*(R/2-w*d1/7+5*d2*w*w/168))/(cg-w/2);bc=bulk-r
+    bulk=(a-collar*(R/2-collar*d1/7+5*d2*collar*collar/168))/(cg-collar/2);bc=bulk-r
     # A lower Riemann sum for the retained meridian axial coordinate.
     nn=384
     Xg=S*vg/nn*sum((1-(h*(vg*i/nn).sin())**2).sqrt() for i in range(1,nn+1))
@@ -68,7 +68,7 @@ def main():
             lo=zz[-1]-stopped(zz[-1]-(z-ze),stop);hi=zz[-1]-stopped(zz[-1]-(z+ze),stop)
             # Both axial supports are attained on the constant center height in the exact bulk cap.
             t=(A(hi)-O)/bc
-            if not (0<t and t<cg-w):raise ArithmeticError('The strong-axis support is outside the spherical tip formula')
+            if not (0<t and t<cg-collar):raise ArithmeticError('The strong-axis support is outside the spherical tip formula')
             aa=center_x_lower+bc*(1-t*t).sqrt()
             bb=((S*h-r)**2-(A(hi)-O)**2).sqrt()
             cap_horizontal=(receiver**2-A(lo)**2).sqrt()
