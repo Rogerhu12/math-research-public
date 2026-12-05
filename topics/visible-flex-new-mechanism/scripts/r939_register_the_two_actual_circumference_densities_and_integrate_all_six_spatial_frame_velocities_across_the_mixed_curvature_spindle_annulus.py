@@ -68,7 +68,7 @@ def change(R0,R,x,u,amplitude):
         f,dx,du,xx,xu,uu=V[:,:,j].copy()
         g=Jet(f,dx+du*vx,du*vu,xx+2*xu*vx+uu*vx*vx+du*vxx,
               (xu+uu*vx)*vu+du*vxu,uu*vu*vu+du*vuu)
-        center=Jet(R.center[0,j],R.center[1,j],0.,R.center[2,j])
+        center=Jet(np.full(len(u),R.center[0,j]),R.center[1,j],0.,R.center[2,j])
         V[:,:,j]=(center+scale*(g-center)).a
     return V,[min(vu),p.p[0]/p0.p[0]]
 
