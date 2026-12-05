@@ -185,6 +185,24 @@ def decompose(sites,forms,clock,labels,normal_banks):
               after_projected_two_labels_rms=rms(perp+2*ideal_g@vi+vi@ideal_H@vi),
               actual_global_shape_and_two_labels_linear_rms=rms(base+2*g@co+co@H@co),
               projected_ridge=ri,actual_ridge=re,normal_approximation=shape_align)
-    return info,dict(ideal_label_direction=vi,actual_shape_and_label_direction=co,
-                     ideal_label_hessian=ideal_H,ideal_label_gradient=ideal_g,
-                     actual_joint_hessian=H,actual_joint_gradient=g)
+    fields=dict(ideal_label_direction=vi,actual_shape_and_label_direction=co,
+                ideal_label_hessian=ideal_H,ideal_label_gradient=ideal_g,
+                actual_joint_hessian=H,actual_joint_gradient=g)
+    for k,(st,form,bank) in enumerate(zip(sites,forms,normal_banks)):
+        W,Q,A=st[:3];data={key:[] for key in ('strain','normal_vector','ideal_f','projected','actual_linear')}
+        ids=form.ids
+        for group in np.array_split(np.arange(len(ids)),max(1,(len(ids)+127)//128)):
+            i=ids[group];X=W[:,i];q=Q[:,i];a=A[:,i];r,b,J,_=strain_rows(X,q,a,clock,labels)
+            after=r+J@vi
+            active=(np.max(abs(bank.scalar(i)[0]),axis=1)>1e-12)&(np.linalg.norm(bank.normal[0,i],axis=1)>.999)
+            norm=np.sum(b*b,axis=1)
+            f=np.where(active&(norm>1e-14),-np.einsum('ni,ni->n',after,b)/np.maximum(norm,1e-14),0.)
+            dX=bank.directions_at(i)@co[:ns]
+            P,L,_,_=clock.first(q[0]);T=X[1]/L[:,None];U=X[2]/P[:,None];dT=dX[1]/L[:,None];dU=dX[2]/P[:,None]
+            real=np.column_stack([2*np.sum(T*dT,axis=1),np.sqrt(2.)*np.sum(T*dU+U*dT,axis=1),2*np.sum(U*dU,axis=1)])
+            for key,value in zip(data,(r,b,f,after+b*f[:,None],r+real+J@co[ns:])):data[key].append(value)
+        suffix='_'+str(k)
+        fields['working_indices'+suffix]=ids;fields['position'+suffix]=W[0,ids]
+        fields['material_coordinates'+suffix]=np.array([Q[0,ids],A[0,ids]])
+        for key,values in data.items():fields[key+suffix]=np.concatenate(values)
+    return info,fields
