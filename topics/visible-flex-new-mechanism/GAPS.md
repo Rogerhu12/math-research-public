@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[47544387677的三次真单轴场](notes/2026-12-05-47544387677-three-integrable-directional-changes-of-the-anisotropic-spindle-reduce-the-largest-fixed-metric-error-and-leave-a-focal-excess.md)沿不同世界方向改变整个内部，固定原初度量。十二模型三实取后五网最大相对谱误 .20161746、曲率最高 1.88016146，.716 两向球仍穿入最高 .02701307。[正则横谱根的材料梯度](results/R939-an-anisotropic-spatial-line-field-forces-the-scalar-position-and-its-entire-first-derivative-on-each-regular-metric-branch.md)将非标量空间线场上的位移与其两真斜率联系起来；新47545361525从这五张已存全物形开始核验。
+
 [47543284864的两组显著变帽与真实整桥](notes/2026-12-05-47543284864-two-markedly-anisotropic-spindle-cap-families-respect-their-own-curvature-budgets-and-produce-excess-bending-in-the-connecting-surface.md)保持原初g和两极，硬盘全时κ<1.283；初次真全桥κ达1.88044/2.21695。首组十二模型三实取后五谱误 .201502/.200493/.201958/.201847/.202514，仍有球穿。下一以全场挑真实空间单轴，解可积标量改形和全部有序球/弯曲锥。
 
 [47542650132：两真帽的材料球面极点移动](notes/2026-12-05-47542650132-moving-the-two-material-poles-on-the-spindle-donors-preserves-the-hard-metric-and-exposes-an-unchanged-central-peak.md)恢复五网原真盘六迹至2.06e−15，两新全体在第四网降弯，中央固定g峰仍 .184174。未证全域管。下一从保存的joint分支扩大两帽各自主曲率的变化，并把真实更新延伸到中央。
