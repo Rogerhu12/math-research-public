@@ -1,0 +1,14 @@
+{
+  "name": "contact-H060-read-true-out45-waist-release-4131-three-face-and-spectrum",
+  "script": "read_H060_actual45_original_one_hand_release_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_actual_out45_released_waist_original_215_4f20805d.json",
+    "--plan-sha256",
+    "5995a397d4d7404e53b39378811196491e7f305158b1d103e5328f23d87126c1",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
