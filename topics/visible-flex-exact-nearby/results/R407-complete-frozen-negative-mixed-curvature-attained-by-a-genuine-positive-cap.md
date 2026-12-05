@@ -45,6 +45,29 @@ The eight continuous intervals came from [run 47465433312](https://github.com/Ro
 
 The independent [48-harmonic endpoint calculation](../notes/2026-12-05-a95a6ced-negative-rim-48-comparison.md) on this identical negative field gives $\|\delta Q'\|_\infty<.001888$, $\operatorname{osc}\delta Q<.000031732$, and $-.384642<\delta Q''<.336980$ with this first comparator. The donor's positive-orientation circular curvature at the two material axes is respectively in $[.5925064,.5925082]$ and $[.8054643,.8054676]$. The R405 neighborhood further asks for $\|\delta Q''\|_\infty\le.32$; the first comparator leaves this threshold open.
 
+## The true positive circular row lies in the R405 band
+
+The same negative input also satisfies all the hypotheses of [R405](R405-a-full-boundary-primitive-neighborhood-with-a-weak-curvature-band-at-the-true-root.md). In the notation of that result and for its exact 48-harmonic reference $Q_{48}$,
+$
+ \operatorname{osc}(Q_*-Q_{48})<.000030210,\qquad
+ \|(Q_*-Q_{48})'\|_\infty<.00188730,\qquad
+ -.308898<(Q_*-Q_{48})''<.261236\quad\text{a.e.}                 \tag{2}
+$
+Thus for the explicit R405 comparison function $P_0(\theta)$ the **entire genuine weak circular root trace** satisfies
+$
+ P_0(\theta)-.085\le a_* C[Q_*](\theta)\le P_0(\theta)+.085
+ \quad\text{for almost every material angle }\theta.              \tag{3}
+$
+The bounds in (2) strictly meet $.00004,.0022,.32$. The limiting disk in (3) uses the actual complete mixed entry of the same negative body; the 48 coefficients define only the center of this positive boundary neighborhood.
+
+For the refinement use the [physical-weight comparison](../notes/2026-12-05-a95a6ced-negative-jet-physical-weight.md) on the same eight input intervals above. If $\omega=-v$, then $\omega^j$ times the $j$th derivative error cancels exactly the leading differentiated transport term on each true R400 characteristic. The weight is the same on both rows at each material point, preserving the dissipative singular matrix. The supplement proves both weighted inequalities, the two unscaled late-$v$ comparisons, and their switch/jump rules including the actual cross-runner difference. From the FFT anchors at both ends of each interval and the interior drift of the dyadic field, the true weight on every cell is $>.69547489$, and on the final cell it is $>1.24047084$. The independent componentwise five-jet bounds become
+$
+ (8.964\,10^{-10},\ .000004576,\ .426790,\ .0000008807,\ .077293).
+$
+The complete quotient cost is now $\|B_*-\bar B\|_\infty<1.350\,10^{-7}$ and $\|(B_*-\bar B)_\theta\|_\infty<.011790$. In particular the frozen true boundary itself satisfies the stronger slopes $-1.125944<Q_*''<1.035196$ a.e. Apply the independent same-material-angle 48-harmonic kernel, its between-node bounds, and the cumulative primitive quadrature from the [endpoint proof](../notes/2026-12-05-a95a6ced-negative-rim-48-comparison.md) to obtain (2). The positive-orientation negative circular curvatures at the axes are correspondingly enclosed in $[.59250695,.59250758]$ and $[.80546540,.80546656]$.
+
+The [weighted aggregate run 47469383313, job 145513994164](https://github.com/Rogerhu12/math-research-public/actions/runs/47469383313/job/145513994164) used workflow revision dd5bb3599b8875e4ead62cf33b5d3de23ba4d84f. The physical-weight code is [negative-jet-weighted.py](../notes/2026-12-05-a95a6ced-negative-jet-weighted.py). The new scalar comparison and independent endpoint calculation reuse the original interval data identified below. Equation (3) is a weak full-function enclosure. Equality to the true donor circular row remains unproved.
+
 The SHA-256 manifest identifies the scalar input, the eight complete arrays of interval estimates, and the final dyadic rim consumed by the corrected calculation.
 
 ```text
