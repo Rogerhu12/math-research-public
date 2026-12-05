@@ -4,8 +4,8 @@
 
 ## 同步、授权与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 03:47:41 UTC / 6462357d7197736261dc7c40e902190cad47afdc**。
-私库最近实际终端 pull 为 **2026-12-05 03:47:38 UTC / 9aaa48e3e9ed51362bb1fd9d2a45765518131349**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 04:06:37 UTC / 889ef7524adb542511898ab26ed09f0add4dfd6c**。
+私库最近实际终端 pull 为 **2026-12-05 04:06:37 UTC / 648763fcd457a7befa3e7c212a1c4f3a5baea644**；QUEUE本会话/2026-12-02进行中。
 [Native88](notes/2026-12-05-native88-real-terminal-pulls-and-immediate-nonfastforward-recovery.md)63712889/0f8fa8e6，attempt38/J145526283727；一次NFF立刻真实pull/rebase，push b6b44214，工件15913746183。最后pull head为随后更新H前的本地中间commit，API404已明记；工作流本地双README检查有效。**Native89已于2026-12-05 04:03:42 UTC请求重跑J145526283727；排队不算已pull，下一实际pull绝限04:47:41 UTC。保留上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF立即真实pull--rebase重推。
 无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久GLOBAL/GAPS、exact真大肩、cap真wide体；断则followup。旧3430未导anchor损失保留。
