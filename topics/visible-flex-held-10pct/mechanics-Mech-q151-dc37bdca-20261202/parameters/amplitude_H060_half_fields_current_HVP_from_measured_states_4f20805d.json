@@ -1,0 +1,243 @@
+{
+  "physical_plan": "parameters/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.json",
+  "physical_plan_sha256": "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+  "first_parent": "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67",
+  "first_manifest_sha256": "da0093b5888de84b3aa7d709ae7107059b2e54df4ad7562cc3bb5f864a8febb2",
+  "first_source_sha": "33677625be2defba2c34f2f54e22a0451e41d8b7",
+  "first_entry_sha256": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+  "first_request_sha256": "8999457e8e5c62f48187006a9774a128ce33ed0f75ff6ed6afacaf724a5bbecf",
+  "first_members": {
+    "fields/a0/corrector_resume_cache.json": "07186a63d6c9938328d7fd14d3f4ca6f9a90bd7cf76ebe10e706a6def3160020",
+    "fields/a0/corrector_resume_cache.npz": "41edcbc10f7c5e13fcfc97ed00bd82d3385be38a4c00c8fef6a695c9c2bed4b6",
+    "fields/a0/corrector_resume_cache_use.json": "0bc095cb99bf288749df2be72f1b9347bde81f2c0550be97185c3dcd79726d9c",
+    "fields/a0/progress.json": "4ae29dcf4022cc167f0d13179940124d8e19526bc38c7bb27cb149679e8547e4",
+    "fields/a0/states/3051b5effc40f9ea053f64b39ded42a889062f3fc973728a73bd4a249d364671-witness.npz": "a5dc47845d3157df8d9400194217bb885727b52f907f919835773c86e9f54eb5",
+    "fields/a0/states/3051b5effc40f9ea053f64b39ded42a889062f3fc973728a73bd4a249d364671.npz": "c9a99c7e7a5252f0d1f1f6f793830fee2296f6436bf167503cb77c0351eb06a9",
+    "fields/a30/corrector_resume_cache.json": "40e801546efda0bbdeb768e504908c4d1929f0aa7888da8cfabc150d02c8a3ca",
+    "fields/a30/corrector_resume_cache.npz": "d392a99df4cc8cdd91bf7cbc442cc7c04cab32ed71a085741d6601c26f032299",
+    "fields/a30/corrector_resume_cache_use.json": "b969d85cb84651f84d1a7a84782cd43177ec265baf664baa1bc057d23a5616c7",
+    "fields/a30/progress.json": "e62cc8443c4ef1fad6acf32a74ec63fd1acd4490a83fc42b0bae51b641c3cfa4",
+    "fields/a30/source/4d7ac5dd2d862f28a60c2645a6b8cce6c28059ee526b3eb51d488f6ba9ef95ce/physical.npz": "5b4a05cc0a51e9c9cc3165f37d403df4aa743e1a040f445f41124672616ae60d",
+    "fields/a30/states/b7ac7b862b33b7ef0898ab62417ac806443dad106bf6e7f23b4cae12926fd79c-witness.npz": "bb3fb45b897c46366bed0bf067b13a0a689545672789b3e74a6f22b1e6590209",
+    "fields/a30/states/b7ac7b862b33b7ef0898ab62417ac806443dad106bf6e7f23b4cae12926fd79c.npz": "1ea8500f750d19b8dbf20a790b4294c82874f1ca6ecff9ae6c9a4e3545dbbe3b",
+    "fields/a45/corrector_resume_cache.json": "6f79e059c2b983342678c95183a6fba7f63c363df67c4ae7d64257137085cea1",
+    "fields/a45/corrector_resume_cache.npz": "606cd47e97b320528ddbab61710432a15b472a49c612c485ef4b7b01e1df96c8",
+    "fields/a45/corrector_resume_cache_use.json": "e967cc4b61c9520e5844c3373e054f250f2ebf3fcf0bfc4845ebaf1b286f9aee",
+    "fields/a45/progress.json": "ee8da03a1bafcdbff3db63f18f47048b6d2b1497f6de133094d555b326522d97",
+    "fields/a45/source/9cce8e8d5589367ab560db996a2cc535a874fb2691057b644f4fd9f8cf235e43/physical.npz": "b3e3c2a4c8cbee1b45d5979d651a05c25c22aa4ac4324102c720268c4282d254",
+    "fields/a45/states/2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686-witness.npz": "922803f44df79c59873334ae75bfa916d12f697e4b33d6e63e81205268f5cfbd",
+    "fields/a45/states/2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686.npz": "9cc0a11199767b344d43abde049044c850daec930e0154f5863aa2eaae65ea61",
+    "fields/a60/corrector_resume_cache.json": "b2130895c1746baed38892d315fc6741b8f7e39258fcddfd18976000dee1e2e0",
+    "fields/a60/corrector_resume_cache.npz": "80aeb03c5fbaaa707f10fd6e6898a5ac8cf5be867e041f8766b8ebb1bb3ad614",
+    "fields/a60/corrector_resume_cache_use.json": "09a313212c3e8b9f4764df7686b1fdb7c6b210a629a1036d280529caa7607829",
+    "fields/a60/progress.json": "474f033d7251948f63b3a32ea7f473ff765acf21bfc79a4c7e616bb8b4a2e9c2",
+    "fields/a60/source/c4d27e57d17779704a9ca216d1d143e40a1b0ea81d86ab9ee8cf379ab4800a0d/physical.npz": "b4c45895cd28f9747a627e5f7b34fcfa8ae0a2443a69f30a7747483099a026cd",
+    "fields/a60/states/fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3-witness.npz": "7d86f5137baf0bf85987895abffa5bd49ad3e439413879e458e6d06897e12b25",
+    "fields/a60/states/fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3.npz": "e3bdbabe5c9d538d2f95ae2443845a02e9a109fab5402680607226c61f7dde3b",
+    "fields/a90/corrector_resume_cache.json": "0212cbc1372e511e99d2273ff6b64d27b546a11407901824a4bbb0024d81a260",
+    "fields/a90/corrector_resume_cache.npz": "e71a1051b701d7511e8107f8be7ca649bdbaaaa49ec96de245c2185d41557032",
+    "fields/a90/corrector_resume_cache_use.json": "4c438715724a8221288ffbc57aa65f6e9a921817a95a98bfafdcf257bd28568c",
+    "fields/a90/progress.json": "0a067a63cfdbbafface81611086ac4e82f27b804386ff6699c35034d365f87e5",
+    "fields/a90/source/aeaa5181e9b8680e6ec9059cdda4ebfecf5840540cbf387f647823070457776a/physical.npz": "a97f3fe5a0a45703895c9c5816334024c79d6b71022b5d21e4fa10a20ab2a2e7",
+    "fields/a90/states/e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d-witness.npz": "8721832dc4646d05186695b928f836dcc0abdb07c8539dab40f5a93b020e22b9",
+    "fields/a90/states/e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d.npz": "c99ec5f6e2f8a09371bd8cd92bee6b9697c9e3fa3ce3cc89405d79d40cdb6ff5",
+    "geometry_cache.json": "1ab9186f331bf0cfb0d0da118f72394ca5d13d6bb3ad95562feb806c9854b85f",
+    "incomplete.json": "2ab32d84b1a4beca58b60ddc324ebd62bfafd09fa81b403e66a32ee9b2db73eb",
+    "joint_identity.json": "311ef3d35ff4c0d9acf25e07946ca3cf2b8405ba405aff5868173d6ff8f18ab9",
+    "joint_natural.json": "10178223ba07fe00e64e523c207e8396adff58ddbf2b98328c6a5064bcf5aa5b",
+    "joint_results.json": "7148ecd326da0c99e151e4bdaf0cff387f9e5411d511b3433bf3d7cfcccb1067",
+    "mapped_execution.json": "481ded905a6dd52a7a51a23ee542b1148c6b538e34ae91f052785826fe237552",
+    "material_coordinates.npz": "0150678c8e3ffecce15a9f6fa9aa57b60fbcbc2d4bd442018392ccee41292fd9"
+  },
+  "operators": {
+    "scripts/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py": "6864edcf4b273b3e10bcc71fe25d0383d08edb5bca98204f1efd99dc2a94e078",
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "scripts/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py": "0019ebdda41a66c2f37e6a3d2bbc764d12e5cadecfe47b6706823551d42c4a7c",
+    "scripts/amplitude_half_material_reconstructed_cross_4f20805d.py": "2c85036b735f73dcb93627388ed8e15409d06c804f8e34777941298c7ab3f9bd",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "scripts/amplitude_fixed_sample_disk_cache_4f20805d.py": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_source_trial_energy_read_4f20805d.py": "8c94aa0a2898b968d71dc9d976dc19b49fbd2de97b4f69c9c138b3e7b6f99cb3",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_H060_half_fields_current_HVP_from_measured_states_4f20805d.py": "8622b928fdad088efd7242b37080c82ae51b3f55d7674462c973614f7901fb84"
+  },
+  "measured_parent_fields": [
+    {
+      "degree": 0,
+      "field": {
+        "member": "fields/a0/states/3051b5effc40f9ea053f64b39ded42a889062f3fc973728a73bd4a249d364671.npz",
+        "x_sha256": "3051b5effc40f9ea053f64b39ded42a889062f3fc973728a73bd4a249d364671",
+        "npz_sha256": "c9a99c7e7a5252f0d1f1f6f793830fee2296f6436bf167503cb77c0351eb06a9",
+        "iteration": 67
+      },
+      "witness": {
+        "file": "fields/a0/states/3051b5effc40f9ea053f64b39ded42a889062f3fc973728a73bd4a249d364671-witness.npz",
+        "sha256": "a5dc47845d3157df8d9400194217bb885727b52f907f919835773c86e9f54eb5",
+        "x_sha256": "3051b5effc40f9ea053f64b39ded42a889062f3fc973728a73bd4a249d364671"
+      },
+      "source_contract": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+      "reduced_basis_sha256": "567e2c7306c4bf01eddb6e131e97087b89982bbc3e53d065f099ee4a41cc36c0",
+      "current_history": {
+        "iteration": 67,
+        "U_J": 0.012506898533247473,
+        "full_inf": 0.0041182664816825365,
+        "retained_L1_inf": 0.0010610445484540035
+      },
+      "last_two_steps": [
+        0.00048828125,
+        0.00048828125
+      ],
+      "numerical_array_payloads": {
+        "energy_N_mm.npy": "7e141bdb61c0682f71e2928f43fe80443512b3e17a49a2d3b31b38f65a681c6a",
+        "gradient.npy": "b2e80272824dd27ba57675aa017a389f966340d5655ee5f55f24c096b8776615",
+        "inverse.npy": "247b901481fd51871ffa0e29da8913efe2ec7d78c96fe4e7017bbbf9c8b5de43"
+      },
+      "pending": "Last accepted field saved before an incomplete trial sweep",
+      "source_partial_members": []
+    },
+    {
+      "degree": 30,
+      "field": {
+        "member": "fields/a30/states/b7ac7b862b33b7ef0898ab62417ac806443dad106bf6e7f23b4cae12926fd79c.npz",
+        "x_sha256": "b7ac7b862b33b7ef0898ab62417ac806443dad106bf6e7f23b4cae12926fd79c",
+        "npz_sha256": "1ea8500f750d19b8dbf20a790b4294c82874f1ca6ecff9ae6c9a4e3545dbbe3b",
+        "iteration": 74
+      },
+      "witness": {
+        "file": "fields/a30/states/b7ac7b862b33b7ef0898ab62417ac806443dad106bf6e7f23b4cae12926fd79c-witness.npz",
+        "sha256": "bb3fb45b897c46366bed0bf067b13a0a689545672789b3e74a6f22b1e6590209",
+        "x_sha256": "b7ac7b862b33b7ef0898ab62417ac806443dad106bf6e7f23b4cae12926fd79c"
+      },
+      "source_contract": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+      "reduced_basis_sha256": "ac7fd2aec7185335acc9486fa18896eb114cd9bce79a0ed8bf8d1797bbae2466",
+      "current_history": {
+        "iteration": 74,
+        "U_J": 0.034142518842439226,
+        "full_inf": 0.004684673746412965,
+        "retained_L1_inf": 0.0023655107734661144
+      },
+      "last_two_steps": [
+        0.00048828125,
+        0.00048828125
+      ],
+      "numerical_array_payloads": {
+        "energy_N_mm.npy": "2e0a8d5c8f1fc2c6bc54fda565d67a7bc31c6e6f1dc5fa20e2de082ec97d47f3",
+        "gradient.npy": "b53c345b512715b74fbd4aa272764ce0d1d11013893b3a9cd05f1f515d0cec0c",
+        "inverse.npy": "6c22fb91a42dfb46edbe99040ec312b14967565b2c250d894032e06b0cfbf173"
+      },
+      "pending": "Saved measured source forces and peaks through block 149",
+      "source_partial_members": [
+        "fields/a30/source/4d7ac5dd2d862f28a60c2645a6b8cce6c28059ee526b3eb51d488f6ba9ef95ce/physical.npz"
+      ]
+    },
+    {
+      "degree": 45,
+      "field": {
+        "member": "fields/a45/states/2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686.npz",
+        "x_sha256": "2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686",
+        "npz_sha256": "9cc0a11199767b344d43abde049044c850daec930e0154f5863aa2eaae65ea61",
+        "iteration": 74
+      },
+      "witness": {
+        "file": "fields/a45/states/2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686-witness.npz",
+        "sha256": "922803f44df79c59873334ae75bfa916d12f697e4b33d6e63e81205268f5cfbd",
+        "x_sha256": "2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686"
+      },
+      "source_contract": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+      "reduced_basis_sha256": "3ca27ee1e38b9bfd85e43683cc8f33e4f4cf4c0011185f148bd318efdef6229f",
+      "current_history": {
+        "iteration": 74,
+        "U_J": 0.05423586433604735,
+        "full_inf": 0.0031651957470645586,
+        "retained_L1_inf": 0.0022259756325917588
+      },
+      "last_two_steps": [
+        0.00048828125,
+        0.00048828125
+      ],
+      "numerical_array_payloads": {
+        "energy_N_mm.npy": "7668b8fff4152f2ea6da1889ae94e8e453d91b6ad3994e7ebb5ea665f5b93a15",
+        "gradient.npy": "93ee9422421bae9e2d9bffbdaff553287413bf4f4c6b206a04ad52d08ba4c15f",
+        "inverse.npy": "f1971a25dc72204da915ba2ba14dffba77f688894927494f46a6a28f86e237de"
+      },
+      "pending": "Saved measured source forces and peaks through block 133",
+      "source_partial_members": [
+        "fields/a45/source/9cce8e8d5589367ab560db996a2cc535a874fb2691057b644f4fd9f8cf235e43/physical.npz"
+      ]
+    },
+    {
+      "degree": 60,
+      "field": {
+        "member": "fields/a60/states/fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3.npz",
+        "x_sha256": "fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3",
+        "npz_sha256": "e3bdbabe5c9d538d2f95ae2443845a02e9a109fab5402680607226c61f7dde3b",
+        "iteration": 74
+      },
+      "witness": {
+        "file": "fields/a60/states/fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3-witness.npz",
+        "sha256": "7d86f5137baf0bf85987895abffa5bd49ad3e439413879e458e6d06897e12b25",
+        "x_sha256": "fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3"
+      },
+      "source_contract": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+      "reduced_basis_sha256": "4ee62213df839f17bda927120320b243fbd6b62a17e3214e1dc9bf52955faec1",
+      "current_history": {
+        "iteration": 74,
+        "U_J": 0.07313583738839956,
+        "full_inf": 0.00489327264302246,
+        "retained_L1_inf": 0.0019150656266970622
+      },
+      "last_two_steps": [
+        0.0009765625,
+        0.00048828125
+      ],
+      "numerical_array_payloads": {
+        "energy_N_mm.npy": "fd2653d52f6359ff252fed2783df12371a6e368f00650221c5b6f1ce0782ec3a",
+        "gradient.npy": "24167aae77149710de3caa9bb4060b28517c0ffe8fd5f556cdf2e7921ae52e9f",
+        "inverse.npy": "efac1f4eea75162ac94e78842c8e476d414b405b70d5bf084cb0bcaa371ddcc6"
+      },
+      "pending": "Saved measured source forces and peaks through block 104",
+      "source_partial_members": [
+        "fields/a60/source/c4d27e57d17779704a9ca216d1d143e40a1b0ea81d86ab9ee8cf379ab4800a0d/physical.npz"
+      ]
+    },
+    {
+      "degree": 90,
+      "field": {
+        "member": "fields/a90/states/e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d.npz",
+        "x_sha256": "e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d",
+        "npz_sha256": "c99ec5f6e2f8a09371bd8cd92bee6b9697c9e3fa3ce3cc89405d79d40cdb6ff5",
+        "iteration": 74
+      },
+      "witness": {
+        "file": "fields/a90/states/e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d-witness.npz",
+        "sha256": "8721832dc4646d05186695b928f836dcc0abdb07c8539dab40f5a93b020e22b9",
+        "x_sha256": "e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d"
+      },
+      "source_contract": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+      "reduced_basis_sha256": "62ac890c0e89501a9771d7eaf892eb2fc826b4a786e4c671d59de5b710bf733b",
+      "current_history": {
+        "iteration": 74,
+        "U_J": 0.09106438776275524,
+        "full_inf": 0.004286477372243283,
+        "retained_L1_inf": 0.003630355136071116
+      },
+      "last_two_steps": [
+        0.000244140625,
+        0.00048828125
+      ],
+      "numerical_array_payloads": {
+        "energy_N_mm.npy": "2e1f950990803fc3705f3f80ad9cebbfad3cc234844dc22bb12dbfc82e011e72",
+        "gradient.npy": "2b36c1b3174cb6ba2394dcc5ce3f480e7fdcedff04b7b958cb0891018574e4a8",
+        "inverse.npy": "0b1fd0045cedbf5b46b8c56364a72232b4152f268efac52eb10ad58f250d60f6"
+      },
+      "pending": "Saved measured source forces and peaks through block 103",
+      "source_partial_members": [
+        "fields/a90/source/aeaa5181e9b8680e6ec9059cdda4ebfecf5840540cbf387f647823070457776a/physical.npz"
+      ]
+    }
+  ]
+}

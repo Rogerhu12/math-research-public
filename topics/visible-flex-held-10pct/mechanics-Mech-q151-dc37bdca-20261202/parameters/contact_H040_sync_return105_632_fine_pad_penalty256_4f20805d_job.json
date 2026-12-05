@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-fixed-sync-return105-632-fine-pads-penalty128-to256",
+  "script": "contact_H040_sync_return105_632_fine_pad_penalty256_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_sync_return105_632_fine_pad_penalty256_4f20805d.json",
+    "--registration-sha256",
+    "eb68df6c104b9e8dfbf515aea60fa172a4aa04afc55f8218dc83f8b32b8e1cac",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

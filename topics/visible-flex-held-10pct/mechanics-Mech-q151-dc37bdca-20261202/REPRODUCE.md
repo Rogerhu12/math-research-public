@@ -941,3 +941,17 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 第一条写回 `results/source_receipts/H060_actual_fine_return137p5_and_stopped135_4f20805d.json`，SHA-256应为 `864d9db6d20a81ca9bc0bcacd131ea963ac46369ba7fd897c7f1b03d8c8979d8`。它从粗圈、细圈实际行程、未过门的返135°停点、六个本厚度零幅场及各自完整切线记录，重建同控比较和局部幅斜率。第二条的输出SHA-256应为 `25a3079331faaf33303ad071f66ee50211e5895ab265714f3a69ac6b60c12e36`，内含同步返90°与自由去270°的本场控制、六组材料位形与导数、换指、两源、应变和接触量。两命令分别逐项核对原运行及输入成员的字节身份。
 
 新求解的入口、原父场工件与参数SHA见[第172批两项请求](results/source_receipts/public_batch_172_inputs_4f20805d.json)。其中松腰保留同步极片的七行控制，去掉两个指垫与两根弹簧；K16加密从原50°的实际633维父场嵌入837维，恢复已经计算的自然矩阵后继续。它们的实际后续数值以各自运行回件为准。
+
+### 第177批实际受持点和30°薄壁截面的接收
+
+从本工程目录运行下面三条只读接收程序。它们核对已保存数值与原运行清单，不重新求解壳；已移出当前树的旧清单先按上节恢复。
+
+```bash
+node scripts/contact_H020_fixed_sync_out270_actual632_phase_received_4f20805d.mjs . /tmp/q151-H020-fixed-sync270.json
+node scripts/contact_H060_fixed_sync_out300_actual632_penalty256_received_4f20805d.mjs . /tmp/q151-H060-fixed-sync300-penalty256.json
+node scripts/receive_a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.mjs
+```
+
+前两输出SHA-256分别为`c4b38dabb08e00f7a9bcb16f9f999f41a0aa2e04539c126794338fc62a6e9098`、`fe5878f51d3c69f45f10fc1840229ae213e0c55ebf174de8b724497841f877d7`。第三条写回`results/source_receipts/a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.json`，SHA-256为`6830a116e2747f813b68da0ff09049c2aba737856221a9567b6b3ef0cd47c991`。三份参数各给不可变源运行、成员路径和完整摘要；受持场的谱与位移空间适用范围、30°三截面尚待连成同支根对的限制保留在输出中。
+
+新物理后续的四项精确命令与原父工件见[第177批输入](results/source_receipts/public_batch_177_inputs_4f20805d.json)；从已保存的实际场、梯度及源累计块续算，原驻定和相邻2%门不变。

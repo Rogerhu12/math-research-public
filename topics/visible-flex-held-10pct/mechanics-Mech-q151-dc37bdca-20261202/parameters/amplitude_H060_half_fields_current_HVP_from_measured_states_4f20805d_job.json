@@ -1,0 +1,22 @@
+{
+  "name": "H060-five-half-fields-continue-from-current-force-and-inverse",
+  "script": "amplitude_H060_half_fields_current_HVP_from_measured_states_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_half_fields_current_HVP_from_measured_states_4f20805d.json",
+    "--plan-sha",
+    "a7294f8412f2afe55f293a87bafba7b8e96e6f49c218ea8de5c30f8386c6c808",
+    "--minutes",
+    "269",
+    "--max-steps",
+    "120",
+    "--resume",
+    "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67"
+  ]
+}

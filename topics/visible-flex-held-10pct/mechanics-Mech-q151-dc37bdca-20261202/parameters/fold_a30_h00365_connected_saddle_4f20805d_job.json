@@ -1,0 +1,18 @@
+{
+  "name": "a30-h00365-connected-saddle-from-actual-middle-negative-reaction",
+  "script": "fold_a30_h00365_connected_fixed_wall_root_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_h00365_connected_saddle_4f20805d.json",
+    "--request-sha",
+    "611b39edaa96ddf4571d84d170084c1b7d1c2f502292f10e8fb43b4f4b4296b0",
+    "--minutes",
+    "269"
+  ]
+}

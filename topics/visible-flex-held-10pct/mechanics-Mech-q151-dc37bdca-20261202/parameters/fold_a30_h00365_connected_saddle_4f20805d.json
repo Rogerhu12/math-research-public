@@ -1,0 +1,26 @@
+{
+  "role": "saddle",
+  "bracket_receipt": [
+    "results/source_receipts/a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.json",
+    "6830a116e2747f813b68da0ff09049c2aba737856221a9567b6b3ef0cd47c991"
+  ],
+  "source_request": [
+    "parameters/fold_a30_joint_h00365_adaptive_sections_4f20805d.json",
+    "7f6de5405ad095632a4442f542be4c02937e18aa4a7e6026b6131ddb3fd4b4fc"
+  ],
+  "inner_force_read_target": 2e-11,
+  "root_force_read_target_N": 1e-7,
+  "operators": {
+    "scripts/fold_a30_h00365_connected_root_inputs_4f20805d.py": "bb5a69ce3e85e194cc68d2ed3fe6351aeaf49eb66b5de2380f4d5f1fbd8ba031",
+    "scripts/fold_a30_h00365_connected_fixed_wall_root_4f20805d.py": "b0601298b3b33f4dd7cc0ec1a66a280196be6125f9ff11065a4eced2a6461aaa",
+    "scripts/fold_a90_h00218_connected_fixed_wall_root_4f20805d.py": "a7f8287b1e8304a1dcf291b0ecdce3086fa541dd0de67bc338ae102cb40c1069",
+    "scripts/fold_a90_h00218_connected_root_inputs_4f20805d.py": "35f215e1f355b3749e60dea12b2c0156725ed1c94a36704c93585e3eba4fd002",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_a30_joint_h00365_adaptive_sections_4f20805d.py": "1c2de3a38b4dc6d97a18ed21f0aab0ad665e0a3a4120f59aad8a204d44d2239c"
+  },
+  "original_material_registration": [
+    "results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/material_registration.json",
+    "36a3abcf5dcc4d016eacf17ac1affc4a2f525d22999093e37011e25b0485cfbe"
+  ]
+}
