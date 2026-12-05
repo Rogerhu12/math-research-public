@@ -1,0 +1,120 @@
+# Two exact cylinder adjoints give the whole spherical scale mismatch a Cartesian shape gradient
+
+**Proved.** Fix the two marked material poles and the same spherical first forms on open neighborhoods of them. Use the [exact finite-cylinder operator and its two harmonic tails](R939-two-exact-spherical-polar-disks-give-the-full-moving-sphere-a-finite-cylinder-poisson-problem-with-exact-fourier-boundary-conditions.md). A weighted discrepancy from one general conformal metric on the entire common material sphere has a shape derivative obtained from two adjoints of that same operator. The number of adjoints does not grow with the number of Cartesian shape columns. The derivative includes the motion of the conformal registration and its exact polar tails.
+
+The result gives a physical optimization direction, not existence of a zero of the nonlinear equations. Its integral objective does not itself give the required uniform one-part-per-million bound.
+
+## Fixed coordinates and the complete scalar objective
+
+Write $p=(x,u)\in\mathcal C=\mathbb R\times S^1$ for the common original cylinder. For an actual immersion $X$ put
+$$
+ I=(DX)^TDX,\qquad d=\sqrt{\det I},\qquad A=dI^{-1}.
+$$
+The two prescribed polar first forms make $A=I_2$ off one fixed compact cylinder $\Omega$. The true polar disks may move in space. Their first forms remain fixed in these original material coordinates. Let $\chi=(U,a)$ be the exact two-pole conformal chart with the left-end angular mean of each correction fixed to zero. Write
+$$
+ B=D\chi,\qquad j=\det B>0,\qquad C=B^{-1}.
+$$
+Here $B_{ai}=\partial_i\chi_a$; thus $C_{ia}$ has a material-coordinate row index and a common-coordinate column index. The complete induced conformal factor, in common coordinates $y=\chi(p)$, is
+$$
+ \rho(y)=\frac{d(p)}{j(p)}.
+$$
+
+Choose one fixed positive reference factor $\rho_*(y)$ which defines a regular metric at both poles, and put $\ell_*=\log\rho_*$. Use a fixed positive weight $\omega(y)=\operatorname{sech}^2 U$, or any smooth weight with the same integrability properties. For a continuously differentiable function $\Phi$, with its derivative bounded on the attained residual range, set
+$$
+ e(p)=\log d(p)-\log j(p)-\ell_*(\chi(p)),\qquad
+ \mathcal J(X)=\int_{\mathcal C}\omega(y)\Phi(\log\rho(y)-\ell_*(y))\,dy
+             =\int_{\mathcal C}j\,\omega(\chi)\Phi(e)\,dp.       \tag{1}
+$$
+The usual choice is $\Phi(e)=e^2/2$. Then $\mathcal J=0$ if and only if the exact conformally registered first form equals the reference everywhere, including the regular pole limits. Small positive $\mathcal J$ is only a weighted integral diagnostic. When $\chi$ is an approximate numerical chart, $d/j$ remains the actual area factor, but its equality to $\rho_*$ alone does not remove the two anisotropic metric errors. Those must be tested using the full relative eigenvalues.
+
+## Direct variation before eliminating the chart response
+
+Consider a differentiable family of actual Cartesian positions whose first form is fixed on the two open polar ends. The variations $\dot I,\dot A,\dot d$ vanish there. All expressions below are in the fixed original material coordinates. Put
+$$
+ t=j\omega\Phi'(e),\qquad
+ q=j\omega\big(\Phi(e)-\Phi'(e)\big),\qquad
+ h_a=j\big(\Phi(e)\partial_a\omega-\omega\Phi'(e)\partial_a\ell_*\big),
+                                                               \tag{2}
+$$
+where the functions of $y$ are evaluated at $\chi(p)$. Differentiating (1), including the moved evaluation of the reference factor, gives
+$$
+ \dot{\mathcal J}
+ =\frac12\int_\Omega t\,\operatorname{tr}(I^{-1}\dot I)\,dp
+ +\sum_{a=1}^2\int_{\mathcal C}
+       \left(q\,C_{ia}\partial_i\dot\chi_a+h_a\dot\chi_a\right)\,dp .
+                                                               \tag{3}
+$$
+Indeed $\dot{\log d}=\tfrac12\operatorname{tr}(I^{-1}\dot I)$ and
+$\dot{\log j}=C_{ia}\partial_i\dot\chi_a$. The term involving $h$ includes both the weight evaluation and the evaluation of the same fixed $\ell_*$. It cannot be discarded when the physical shape changes its registration.
+
+## The two adjoints include the entire polar tails
+
+Let $\mathcal H$ consist of periodic $H^1(\Omega)$ functions with zero angular mean on the left boundary. Denote by $E\eta$ their exact harmonic extensions to both half-cylinders: the nonzero Fourier mode $m$ decays by $\exp(-|m|\,\text{distance})$ and the zero mode is constant. The right and left boundary means need not agree. Define
+$$
+ \mathfrak b(f,\eta)=\int_\Omega\nabla f\cdot A\nabla\eta\,dp
+    +\sum_{\pm}\int_{S^1}f(x_\pm,u)|\partial_u|\eta(x_\pm,u)\,du .
+                                                               \tag{4}
+$$
+The fixed left mean removes the constant kernel. Uniform ellipticity on the compact cylinder gives coercivity by Poincare's inequality, with the trace quadratic forms nonnegative.
+
+For $a=1,2$ solve, using this *same* bilinear form,
+$$
+ \mathfrak b(\psi_a,\eta)
+   =\int_{\mathcal C}\left(q\,C_{ia}\partial_i(E\eta)
+                          +h_a E\eta\right)\,dp,\qquad \eta\in\mathcal H .
+                                                               \tag{5}
+$$
+This includes the true tail contribution to the mismatch. It is not a zero boundary approximation. For the regular spherical ends, $\chi$ is affine plus exponentially decaying Fourier modes, $j\to1$, $\rho$ and $\rho_*$ have the regular spherical pole behavior, and $e$ stays bounded. With the chosen weight, $q,h$ decay exponentially at both ends. The harmonic extension is bounded from the boundary $H^{1/2}$ trace space to the weighted $L^2$ and gradient spaces needed in (5). This follows mode by mode from the exponential formula; its zero modes are controlled by the core $H^1$ norm. Consequently the right side is a continuous linear functional on $\mathcal H$. Coercivity gives the unique two adjoints. Tail integrals may equivalently be assembled as boundary linear functionals, without adding infinite-cylinder unknowns.
+
+Differentiating the original two harmonic equations, with their fixed gauges, yields
+$$
+ \mathfrak b(\dot\chi_a,\eta)
+       =-\int_\Omega\nabla\eta\cdot\dot A\,\nabla\chi_a\,dp.       \tag{6}
+$$
+The variations outside $\Omega$ are precisely the harmonic extensions of their traces, because $\dot A=0$ on both ends. One can justify differentiation in the energy space directly by subtracting the two coercive weak equations and using the derivative of the bounded coefficient matrix. Symmetry of (4), followed by (5) and (6), eliminates every chart variation from (3).
+
+## The actual Cartesian stress
+
+Set
+$$
+ T=\sum_{a=1}^2\operatorname{sym}
+          \big(\nabla\psi_a\otimes\nabla\chi_a\big),\qquad
+ S=\tfrac12(t-T:A)I^{-1}+d\,I^{-1}TI^{-1}.                      \tag{7}
+$$
+Then
+$$
+ \boxed{\displaystyle
+ \dot{\mathcal J}=\int_\Omega S:\dot I\,dp
+                =2\int_\Omega (DX\,S):D\dot X\,dp .}
+                                                               \tag{8}
+$$
+For the first equality use
+$$
+ \dot A=d\left[\tfrac12\operatorname{tr}(I^{-1}\dot I)I^{-1}
+                    -I^{-1}\dot I I^{-1}\right]
+$$
+in
+$\tfrac12t\,I^{-1}:\dot I-T:\dot A$.
+For the second use
+$\dot I=(D\dot X)^TDX+(DX)^TD\dot X$.
+Thus the final physical stress uses first Cartesian derivatives; it needs no derivatives of curvature. Although the final integral is on the core, the polar changes of registration have already entered its two adjoints. In particular keeping the true cap metric fixed does not justify ignoring its new scale in the common chart.
+
+For any number of true Cartesian columns $V_m$, their derivatives are obtained by projecting the one retained stress:
+$$
+ \partial_{a_m}\mathcal J=2\int_\Omega(DX\,S):DV_m\,dp.
+$$
+The geometric derivatives of each column must be actual derivatives of its whole spatial field. With a finite Galerkin chart, the same algebra gives the derivative of the corresponding finite objective if (5) uses the same stiffness matrix, quadrature, tail representation and gauge as the forward solves. It then remains a finite derivative and not a continuum error certificate.
+
+If a post-chart translation $c\in\mathbb R\times S^1$ is an optimization variable, its derivative is simply $\partial_c\mathcal J=\int_{\mathcal C}h\,dp$, because $D\chi$ does not change. The two corresponding constants must not be independently fixed at both radial ends.
+
+## One reference for many worlds
+
+For a reference perturbation $\dot\ell_*(y)$, with the worlds and charts fixed,
+$$
+ \dot{\mathcal J}_{\rm reference}
+   =-\int_{\mathcal C}\omega(y)\Phi'(\log\rho(y)-\ell_*(y))
+                                   \dot\ell_*(y)\,dy .
+$$
+For several times with fixed positive weights, these expressions add while there is only one $\ell_*$. In the unrestricted quadratic case the minimizing reference log-factor is their weighted mean at the *same* common coordinate. In a prescribed finite linear space it is the corresponding weighted projection. If this minimization is solved accurately, its stationarity removes the derivative of the fitted reference from the derivative of the minimized objective; the physical gradients (8) still use each world's full chart response.
+
+This provides an economical way to change actual whole surfaces and one common general metric together. It does not substitute a separate metric per time. A final construction must still demonstrate the common tensor bound on the entire sphere and all times, convergence with the reference and parameter range fixed, an actual global chart, the material displacement, unmarked shape displacement, and the complete two-sided normal tube.
