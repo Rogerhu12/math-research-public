@@ -188,3 +188,5 @@ root九体A完整材料47522749133仍唯一科学运行；真切二迹的最大�
 root475227九体24层/480迭代实际返：工作2.3885→.9397，独网却3.2742/4.9819，拒作全域改进；575六迹/1004876点全存15934722811。正式 9bfb96d6/ca766232；新A2恢复f6dc1708确保L只一次，先用原数据定位再换真物/覆盖网。
 
 2026-12-05 13:33 UTC — 47524013925/J145686346806 completed 69 reduced masters and 33 physical trials. Selected moving-middle .02 gives .108867576 working and .109197017 held, terminal focal 1.40695693. Frozen three-axis refinement 47525618712/J145691400995 uses all sixteen layouts.
+
+按根§2新增.github/workflows/visible-r939-locate-retained-material-peaks-20261205.yml，triggerc20d52d3；仅读18已存独图/源六迹和三层坐标路径，核空样条格、度量拉回及同物理点曲率不变，0新几何，用于决定A2的新覆盖网。
