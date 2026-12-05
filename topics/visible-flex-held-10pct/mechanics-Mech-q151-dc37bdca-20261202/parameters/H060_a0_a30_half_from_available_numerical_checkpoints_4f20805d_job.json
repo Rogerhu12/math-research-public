@@ -1,0 +1,22 @@
+{
+  "name": "H060-a0-a30-half-fields-actual-coefficient-checkpoint",
+  "script": "amplitude_H060_half_fields_from_available_numeric_checkpoints_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_a0_a30_half_from_available_numerical_checkpoints_4f20805d.json",
+    "--plan-sha",
+    "83d81ab30711f495d689a15e82e69b175b32193e83748b2654fc266b35b2c99b",
+    "--minutes",
+    "269",
+    "--max-steps",
+    "120",
+    "--resume",
+    "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67"
+  ]
+}
