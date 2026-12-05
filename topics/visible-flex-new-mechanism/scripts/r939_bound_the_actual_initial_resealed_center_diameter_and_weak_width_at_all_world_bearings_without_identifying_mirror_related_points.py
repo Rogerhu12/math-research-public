@@ -24,6 +24,7 @@ def main(args,cfg):
     cap=yaw.receiver.Uniform(1.10,.69,par['H0'],.83,rolling=float(par['r']))
     stop=min(par['stop'],.50*(zr-cap.O),.15*(zr-zl));kn=np.r_[np.zeros(6),[.065,.16,.29,.44,.60,.75,.89],np.ones(6)]
     W=np.einsum('i,ijk->jk',yaw.outer.paid.audit.weights(0.),np.stack([archive.member(a['file'])['weights'] for a in fam['anchors']]))
+    if W.min()<0:raise ArithmeticError('A negative generator mass invalidates the support combination')
     rad=f.Radial(curve,W,kn,stop);pin=cfg['two_forms']
     def load(name):return np.load(args.input/'two_forms'/pin[name]['name'])
     raw=load('native');native=src.bank(load('lower_inverse'),f.Table(raw['z_edges'],raw['lower'],raw['upper']))
@@ -55,7 +56,8 @@ def main(args,cfg):
             t,_,_=f.step((z-edge)*sg,stop);zz=edge+sg*t
             a=source.tight_axis(zz,0)[...,0];b=source.tight_axis(zz,1)[...,0]
             V=[(axes[0][0]/a)[:,None]*nx[None,:],(axes[1][0]/b)[:,None]*ny[None,:]]
-            q=f.length(V);dat=source(zz[:,None],V[0]/q,V[1]/q)[...,0]
+            q=f.length(V);zfield=I(np.broadcast_to(zz.l[:,None],q.l.shape),np.broadcast_to(zz.h[:,None],q.h.shape))
+            dat=source(zfield,V[0]/q,V[1]/q)[...,0]
             all_support.append(q*dat)
         tx=axes[0][0][:,None]*nx;ty=axes[1][0][:,None]*ny
         v=f.length([tx,ty])
