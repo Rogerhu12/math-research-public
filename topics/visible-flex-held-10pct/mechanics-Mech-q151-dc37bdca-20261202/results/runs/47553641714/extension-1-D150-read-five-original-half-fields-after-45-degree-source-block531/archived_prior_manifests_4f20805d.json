@@ -1,0 +1,8 @@
+{
+  "source_commit": "b3564f2ddfc1d9b03f74107222674fbd28d00735",
+  "retained_current_manifest": "results/runs/47553641714/extension-1-D150-read-five-original-half-fields-after-45-degree-source-block531/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2364,
+  "tracked_directory_before_bytes": 199918075,
+  "registry_sha256": "ac088296e86c8f1a1092e05a47f1146596cc8594c2098c9e20fefb1ea40af295"
+}
