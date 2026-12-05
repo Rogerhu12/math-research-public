@@ -1,0 +1,23 @@
+name: Certify signed 2125 central values
+
+on:
+  push:
+    paths:
+      - '.github/workflows/rank2-sha-signed-2125-central-values.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/verify-2125-signed-central-values.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  central-values:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts
+      - name: Bound both complete central values using rational intervals
+        run: python3 topics/rank2-sha-infinitely-many-p/scripts/verify-2125-signed-central-values.py
