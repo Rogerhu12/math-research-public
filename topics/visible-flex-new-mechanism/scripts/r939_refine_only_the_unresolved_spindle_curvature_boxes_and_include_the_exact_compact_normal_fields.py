@@ -108,13 +108,20 @@ def run(cfg,out):
         s=list(map(a.frac,z['source_radial']));t=list(map(a.frac,z['source_times']));ix=z['radial_indices']
     with np.load('repaired/normal-fields.npz') as z:
         rows=z['rows'];cw=z['coefficients']
-    with np.load('boxes/remaining-pure-core-boxes.npz') as z:
-        old=z['boxes'];na=int(z['sectors'])
-    # Each remaining address is (epoch,time-subcell,stored radial-cell,radial-subcell,angle).
-    pending=np.column_stack([old[:,:3],np.zeros(len(old),dtype=np.int32),old[:,3]])
-    report=dict(parent=cfg['source_run'],source_boxes=len(old),rounds=[])
+    start=cfg.get('completed_level',0)
+    if start:
+        with np.load(f'previous/pending-pure-core-{start}.npz') as z:
+            pending=z['boxes'].copy()
+            if int(z['level'])!=start or int(z['n'])%2**start:
+                raise ValueError('subdivision coordinates do not agree with the recorded level')
+            na=int(z['n'])//2**start
+    else:
+        with np.load('boxes/remaining-pure-core-boxes.npz') as z:
+            old=z['boxes'];na=int(z['sectors'])
+        pending=np.column_stack([old[:,:3],np.zeros(len(old),dtype=np.int32),old[:,3]])
+    report=dict(parent=cfg['source_run'],source_boxes=len(pending),initial_level=start,rounds=[])
     B=cfg['curvature_threshold']
-    for level in range(1,cfg['depth']+1):
+    for level in range(start+1,cfg['depth']+1):
         # Split all three coordinates independently; a child outside all normal supports is tested with just the core.
         n=na*2**level;tables=c.lookup(n,f[0].shape[-3])
         trig=[sine_cosine(n,r) for r in rows]
