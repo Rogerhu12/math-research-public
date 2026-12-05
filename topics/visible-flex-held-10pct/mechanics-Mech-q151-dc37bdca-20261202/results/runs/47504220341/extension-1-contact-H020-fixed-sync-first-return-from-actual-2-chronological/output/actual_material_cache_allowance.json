@@ -1,0 +1,10 @@
+{
+  "available_bytes": 91280666624,
+  "retain_free_bytes": 2684354560,
+  "physical_output_bytes": 197115,
+  "spendable_disk_bytes": 88596312064,
+  "fd_limit": 65536,
+  "open_descriptors": 4,
+  "reserved_descriptors": 64,
+  "rules": {}
+}
