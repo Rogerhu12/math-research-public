@@ -396,3 +396,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R77：同一原 compact jet 的全阶兼容全局解析原像
 
 [完整证明](results/R77-compatible-global-analytic-preimages-of-the-original-compact-jet.md)。构造不随H变化的整三角CRT源算子U_i，在所有v|ℓ_i精确等于真正ordinary $T_{\ell_i^4}(T_{1+\ell_i}-1)^3$ 后接整可逆矩阵，其余处整可逆。局部每个tame角色从首出现就固定已激活pivot；逐阶有限地方强逼近与相邻两原列的整scalar syzygy同时控制所有arch嵌入，保前阶。若cofinite双usual无限，得到一套相容 $f=\sum_i(T_{\gamma_i}-1)^3U_iw_i$：formal局部有限，每个固定w_i/物理U_iw_i真complex正半径，所有前H系数共分母 $\exp(O_S(H))$，活动族arch $\exp(O_S(H\log\log H))$。坏split列严格属完整principal差分像；主分量先提free差分再只对原target用消零，不误用于任意残量。仍无无限族共同盘、有限支撑、Dfinite或独立矛盾。
+
+
+## R78：两个原全角导数共用固定 old 数域
+
+[完整证明](results/R78-a-fixed-old-field-for-both-full-original-angular-derivatives.md)。用同一两原Ω_d的整Gauss–Manin迭代及CM投影，定义全部真实q邻点的代数b_{d,q,v,k}，特征零完整边际为0，且同一parent Igusa period比较ST高导数。同步Gaussian q-lines上的固定5-torsion trace marker把完整J(v/a)卷积装为一个old域数C_{d,q,k}，无q+1域范数/除法；同一C同时读所有φ(pⁿ)|k+1的原首导。Vélu把marker化为先于q的固定X₁(5) Eisenstein行h=x(T)−x(2T)，实际总质量q(1−q)h是研究p单位；归一可去额外5-splitting。搬回parent CM投影消moving q分母并给v_q C≥ceil((k+2)/(q+1))，但arch q^{k+1}k!仍保。p-unit读数给usual primary零，一般modpⁿ非零给有限。自相关定号部分恰有q+1因子，不能冒称所需非零。

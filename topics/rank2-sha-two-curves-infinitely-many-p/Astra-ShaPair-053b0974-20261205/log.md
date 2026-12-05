@@ -136,3 +136,8 @@ root全文核121e1505d0782e8862ff0253a5f0623d147a0439，global独审通过。完
 ### R77 真全阶兼容（2026-12-05 16:08 UTC）
 
 root全文读5e84093bad20c841d97622d24e97431556488db4，global独审通过。核每v|ℓ CRT同一整数理想、坏列完整Δ_w³因式、χ首出现已可激活固定pivot、强逼近有限异常地方、实际相邻scalar核量化Minkowski舍入与逐i正半径。各prime先完整估该同一族，再总和得前H全部分母O_S(H)，不把每H有限解直接拼接，也未把形式CRT算子叫全局代数对应。R66 ST补篇已7fba6e1657651f4a81fb21567d74bbaced8ad97c；继续CM装配和真正全局约束。
+
+
+### R78 原全角固定域装配（2026-12-05 16:17 UTC）
+
+root全文核0f2a028fc9d6eee00d77fcd0dc0ed01a6e839de7（前版604695），global独审通过。逐核真polarization/KS的q^{k+1}、所有子点共同Igusa母period、Galois同步Morita lines、Vélu完整Eisenstein质量、moving q处parent投影与height2 Newton斜率。补5-axis归一、R60 unit/非unit区别及实际角阵对称恒等；保旧83a R30先例。Brooks书目信息核作者机构及已刊DOI，PDF端点不可用；所需ST作用已有本稿完整局部计算，不假称读取未取得的全文。16:15 native仍502；R66/R77已在#85评论7441134424协调。

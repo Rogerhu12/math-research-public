@@ -45,7 +45,7 @@
 
 - R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch平均/全位radius已付；实际KS/Igusa给u=Ω²log q12及原section的ΩH标架，ordinary整图同源。惰/非principal费用未消。
 
-- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²。两行共同超奇异主部、全Witt留数及单一ST高导数均付；真正CM星非零读数仍缺。
+- R66同一old BP函数全q/n可用，原首导阶=Tr V modM阶，bad迫Z_q∈(F−1)²；共同超奇异主部、全Witt留数和单一ST导数均付。R78以真Gauss–Manin及同步Eisenstein行装入一个固定old域，完整角权保留；实际非零仍缺。
 
 - R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
 
@@ -69,9 +69,9 @@ R77已给一套全阶相容真原像；逐i正半径不等于无限和共同盘�
 
 ## 实际同步与规则
 
-15:27重建公部分克隆，R72–74已native pull/rebase推送；私最近真pull14:54。15:46起终端离线，15:59重试仍502；按新main校规则CAS补交，不记pull，恢复即补私小时同步。评论限流已解除。
+15:27重建公部分克隆，R72–74已native pull/rebase推送；私最近真pull14:54。15:46起终端离线，16:15重试仍502；按新main校规则CAS补交，不记pull，恢复即补私小时同步。评论限流已解除。
 
-- public_read_commit: 7fba6e1657651f4a81fb21567d74bbaced8ad97c
+- public_read_commit: 15f01b359971c1d8e885610a7ba8de185ef89d80
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
