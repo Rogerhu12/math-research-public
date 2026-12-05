@@ -2,6 +2,9 @@
 
 ## 新增结论
 
+- **数值与有向离散证** [The common-material endpoint witness, opposed normal balls and the unchanged reference curvature](notes/2026-12-05-47493724435-opposed-normal-balls-a-common-material-rigid-quotient-witness-and-the-unchanged-reference-curvature.md)：474904旧物面34完整点云强双法球采过.736；841同材新点、精确权/6×6 LDL给全O3平移商>2.2743254430112654，仅二进制坐标；解析位置及D前件仍开。原p1400G三步K差分约−5.1616，非严格排除。
+- **数值** [Six further uniform tensor steps and the first unaccepted chart certificate](notes/2026-12-05-47492079995-six-more-complete-uniform-tensor-steps-and-the-first-unaccepted-chart-certificate.md)：同一G七新方向/六取，sup .610356→.502621，独网.519932/.549548；47628新响应RHS/162forward/9复用。末全τχdet>.0001491563；12已付候选因整图证未取，不能断言折叠，所有场保留。
+
 - [Three direct joins between the true wide waist and genuinely widening polar disks](results/R939-three-material-registrations-of-the-bridge-between-a-genuinely-widening-spindle-and-the-fixed-wide-waist-fail-the-induced-metric-and-rolling-ball-tests.md) The hard-shoulder and inward-ball halfwidths are below .457239 and .553653. All three five-frame joins fail the initial-induced tensor and signed-ball tests; the best held spectrum spans .13002 to 7.0574.
 
 - **数值** [Three coupled Cartesian strain steps with finite spectral bounds and opposed rolling balls](notes/2026-12-05-47493608898-the-coupled-cartesian-strain-and-two-finite-metric-bounds-reduce-the-independent-spindle-movie-error.md) reduce the independent fixed-metric error from 0.165198 to 0.142070.
