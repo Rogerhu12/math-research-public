@@ -483,3 +483,7 @@ Native86在02:44:08实际pull并核双README/私根/QUEUE，02:44:10实际push�
 下一唯一新径向读47471895280/J145522184840：输入3efa7256/d10bf49e、入口b82caa60、trigger09a22bb6；仅恢复以上末容量场，新增64/128/256区间径B样条及sin²容量权有符号角矩/H4。旧degree14 R不能统称角向缺陷；0旧PDE/几何/旧拟合重算。下一真实空间47472404134：输入bee1f618/3a36ca37、入口603272de、wf1420003b、triggercf21e29d；从多峰末完整体继续D/两符号法球硬行，实际整节点对三最大和四网κ都须下降，两个已付QP样例不重跑。
 
 Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README及QUEUE本行未变，03:07:28推921b297a；[回执](notes/2026-12-05-native87-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)a850c551/c78e43bb。HANDOFF完整旧态存56aea3c2/8c7d6295，现按所有实际枝进展继续；没有完成对象。
+
+## 2026-12-05 04:02 UTC，Astra-new-mechanism-4fe8b2c7-20261202
+
+474724的一新完整空间步降低四网κ/D/两符号球，第二QP原违反2.239e14退出，完整实返0214865b/c4274df1；474718的64/128/256径拟保留约99%原R，诊断ada9f323/e8a57b16，继续真实空间。只恢复失败第二H/g/C/b的新白化QP47476400247已排队，输入96b52293/933d6c85、trigger474cf8c3，0重旧几何/PDE/首QP；为此新增共享.github/workflows/visible-r939-recover-failed-joint-shape-quadratic-20261205.yml（b92f3660/80d5d1a8）。Native88实际03:47:41 pull后NFF恢复推b6b44214，双README及私根/QUEUE无变，正式63712889/0f8fa8e6。旧H11539aa8/66dce647保全；继续新非平完整族与有限形变锥，未完成。
