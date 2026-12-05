@@ -1,0 +1,217 @@
+{
+  "producer": "47464102611/1/fold-a60-exact-chord-3745-common-material-fixed-wall-and-amplitude-relax/15909197770/0cab901974514ee4c996c387e46038b5ba727732ad7cc25e87c5eaac822b3f94",
+  "job_id": 145496551678,
+  "producer_commit": "c5ca487f78a847cfd1ffa19e4bb521f94c71d904",
+  "manifest": {
+    "bytes": 60244,
+    "sha256": "c1515cc186de424ef1c02b932d80a869a729a23e577b650bfa20b62b231cc7be"
+  },
+  "actual_controls": {
+    "C_mm": 8.444160952020571,
+    "S_mm": 0,
+    "angle_deg": 60,
+    "h_mm": 0.008178520245601341
+  },
+  "stages": {
+    "G3": {
+      "iteration": 41,
+      "member": "G3/states/040cadee759b707e2a073dfa06dc7c5e9da62f93e031b17a52037201b0f0996b-7be9c694fa70e78b-871318088d2a.npz",
+      "npz_sha256": "fdc7e80e98177b079386fe6814c9395cd48c11321a2fcf964de47b87819b260b",
+      "actual": {
+        "membrane_J": 8.302292837024497e-10,
+        "bending_J": 3.1715213051604016e-7,
+        "quadrature_mid_abs": 0.000007237216707105032,
+        "quadrature_exterior_abs": 0.0001132120370239063,
+        "quadrature_interior_abs": 0.00011664507928491352,
+        "min_area_ratio": 0.9999924135664189,
+        "total_J": 3.179823597997426e-7,
+        "x_sha256": "040cadee759b707e2a073dfa06dc7c5e9da62f93e031b17a52037201b0f0996b",
+        "gradient_sha256": "7be9c694fa70e78b4ba321738e7250268330170241ce156010d098d109c9b04c",
+        "fixed_section_inf": 6.232596025917584e-9,
+        "fixed_section_l2": 2.1535566393426904e-8,
+        "original_3712_inf": 6.232596025917584e-9,
+        "common_24_inf": 4.326425371882763e-9,
+        "original_single_chord_work": 1.512582819900802e-9,
+        "actual_C_S_mm": [
+          8.444160952020573,
+          -3.552713678800501e-15
+        ],
+        "control_reactions_N": [
+          0.000035080454363759456,
+          0.000018114963234192935
+        ],
+        "torque_Nm": 3.0593133037892055e-7,
+        "gauge_inf": 9.1938065988841e-14,
+        "registration_min_eigen_mm2": 1858.0183553239494,
+        "exact_chord_coordinate": 0.16821778205495375
+      }
+    },
+    "G5": {
+      "iteration": 0,
+      "member": "G5/states/040cadee759b707e2a073dfa06dc7c5e9da62f93e031b17a52037201b0f0996b-a3284fed7d217140-871318088d2a.npz",
+      "npz_sha256": "b775b33a8ca298976da82021ccb2210021b90cc6619d116daa0a688b2562019b",
+      "actual": {
+        "membrane_J": 8.302291457066983e-10,
+        "bending_J": 3.1715213064256714e-7,
+        "quadrature_mid_abs": 0.000007237230864062829,
+        "quadrature_exterior_abs": 0.00011321872092223583,
+        "quadrature_interior_abs": 0.00011664567286959207,
+        "min_area_ratio": 0.9999924135664189,
+        "total_J": 3.179823597882738e-7,
+        "x_sha256": "040cadee759b707e2a073dfa06dc7c5e9da62f93e031b17a52037201b0f0996b",
+        "gradient_sha256": "a3284fed7d21714034c3d55a116414cc6756fa89c7c074edb3db90324683d091",
+        "fixed_section_inf": 6.240639689235868e-9,
+        "fixed_section_l2": 2.156169764710914e-8,
+        "original_3712_inf": 6.240639689235868e-9,
+        "common_24_inf": 4.326304621982884e-9,
+        "original_single_chord_work": 1.5091332970340165e-9,
+        "actual_C_S_mm": [
+          8.444160952020573,
+          -3.552713678800501e-15
+        ],
+        "control_reactions_N": [
+          0.000035080454035538465,
+          0.00001811496296645499
+        ],
+        "torque_Nm": 3.0593132585727593e-7,
+        "gauge_inf": 9.1938065988841e-14,
+        "registration_min_eigen_mm2": 1858.0183553239494,
+        "exact_chord_coordinate": 0.16821778205495375
+      }
+    }
+  },
+  "previous_field": {
+    "producer": "47283505948/1/fold-a60-K65-M9-actual-single-chord-fixed-h-C-G3-G5/15816911357/c22bba7fd9b9b5100eecd1968922cdf3de88fdca4527b046078feedf30297f3d",
+    "job_id": 144874575995,
+    "archive_bytes": 1076576,
+    "source_revision": "c20e2750b4680fd639f66c25c42c95d979553f14",
+    "manifest_sha256": "e0420d0be72ab43829bc553575f9f0a04bb7676c39385252df03d044a09b8bf0",
+    "entry_sha256": "c3d20c0b835df8f5b9cd2dc3d1139c69220a0fc2ad9dcddf28cdb27ba637927e"
+  },
+  "degree_of_independence": {
+    "candidate_natural_norm_squared": 1.5034349612557845e-19,
+    "raw_dense_norm_squared": 1.1440810047694678e-12,
+    "direct_vs_dense_error_scale": 1.1440808544259716e-12,
+    "maximum_retained_natural_overlap": 8.44405457892083e-12,
+    "chord_residual_resolved": false,
+    "allowed_directions": 3736,
+    "original_chord_field_preserved": true,
+    "original_reference_thickness_mm": 0.028,
+    "common_source_contract_equal": true
+  },
+  "original_11_phase_columns_agree_in_all_jets": false,
+  "original_normalized_chord_work_max": 1.512582819900802e-9,
+  "initial_C_S_reactions_N": [
+    0.000034790952880981406,
+    0.000018529262398600222
+  ],
+  "final_C_S_reactions_N": [
+    0.000035080454035538465,
+    0.00001811496296645499
+  ],
+  "source_rule_comparison": {
+    "membrane_J": {
+      "old": 8.302292837024497e-10,
+      "new": 8.302291457066983e-10,
+      "absolute": 1.379957514086179e-16,
+      "relative_to_abs_new": 1.6621405321919253e-7,
+      "within_2_percent": true
+    },
+    "bending_J": {
+      "old": 3.1715213051604016e-7,
+      "new": 3.1715213064256714e-7,
+      "absolute": 1.265269758642096e-16,
+      "relative_to_abs_new": 3.9894726738193184e-10,
+      "within_2_percent": true
+    },
+    "quadrature_mid_abs": {
+      "old": 0.000007237216707105032,
+      "new": 0.000007237230864062829,
+      "absolute": 1.4156957797009976e-11,
+      "relative_to_abs_new": 0.0000019561290862376275,
+      "within_2_percent": true
+    },
+    "quadrature_exterior_abs": {
+      "old": 0.0001132120370239063,
+      "new": 0.00011321872092223583,
+      "absolute": 6.683898329528119e-9,
+      "relative_to_abs_new": 0.00005903527504182765,
+      "within_2_percent": true
+    },
+    "quadrature_interior_abs": {
+      "old": 0.00011664507928491352,
+      "new": 0.00011664567286959207,
+      "absolute": 5.935846785479941e-10,
+      "relative_to_abs_new": 0.000005088784383897481,
+      "within_2_percent": true
+    },
+    "total_J": {
+      "old": 3.179823597997426e-7,
+      "new": 3.179823597882738e-7,
+      "absolute": 1.1468773166264023e-17,
+      "relative_to_abs_new": 3.606732516200087e-11,
+      "within_2_percent": true
+    },
+    "torque_Nm": {
+      "old": 3.0593133037892055e-7,
+      "new": 3.0593132585727593e-7,
+      "absolute": 4.521644619801825e-15,
+      "relative_to_abs_new": 1.4779933395612051e-8,
+      "within_2_percent": true
+    }
+  },
+  "original_single_chord_to_common_material": {
+    "membrane_J": {
+      "old": 9.171212574087584e-10,
+      "new": 8.302291457066983e-10,
+      "absolute": 8.689211170206007e-11,
+      "relative_to_abs_new": 0.10466039665241665,
+      "within_2_percent": false
+    },
+    "bending_J": {
+      "old": 3.171601098238804e-7,
+      "new": 3.1715213064256714e-7,
+      "absolute": 7.979181313264484e-12,
+      "relative_to_abs_new": 0.000025158845053628482,
+      "within_2_percent": true
+    },
+    "quadrature_mid_abs": {
+      "old": 0.000008496191171859836,
+      "new": 0.000007237230864062829,
+      "absolute": 0.0000012589603077970074,
+      "relative_to_abs_new": 0.17395607953430045,
+      "within_2_percent": false
+    },
+    "quadrature_exterior_abs": {
+      "old": 0.00011378725647266761,
+      "new": 0.00011321872092223583,
+      "absolute": 5.685355504317726e-7,
+      "relative_to_abs_new": 0.005021568392582979,
+      "within_2_percent": true
+    },
+    "quadrature_interior_abs": {
+      "old": 0.00011631366132434888,
+      "new": 0.00011664567286959207,
+      "absolute": 3.3201154524319185e-7,
+      "relative_to_abs_new": 0.002846325432186201,
+      "within_2_percent": true
+    },
+    "total_J": {
+      "old": 3.180772310812892e-7,
+      "new": 3.179823597882738e-7,
+      "absolute": 9.487129301536188e-11,
+      "relative_to_abs_new": 0.0002983539498182579,
+      "within_2_percent": true
+    },
+    "torque_Nm": {
+      "old": 3.129281480320061e-7,
+      "new": 3.0593132585727593e-7,
+      "absolute": 6.996822174730148e-9,
+      "relative_to_abs_new": 0.022870564676970438,
+      "within_2_percent": false
+    }
+  },
+  "deformed_stability_assessed": false,
+  "new_fold_or_hc_measured": false,
+  "scope": "The rank-resolved fixed-C,S tangent and the original physical chord work were measured separately. The positive amplitude reaction is the derivative along the released control. These two measurements compare actual relaxed fields at one thickness and one amplitude."
+}
