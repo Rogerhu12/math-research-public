@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Five true quarter-shifted waists and counterrotated polar joins](results/R939-five-true-quarter-shifted-waists-and-counterrotated-polar-joins-close-their-rims-but-the-physical-curvature-and-common-tensor-fail.md) Both angular phase laws recover all six hard traces. The independent common-tensor errors are 2.2790 and 1.3782, and the true shoulder collar still has large curvature.
+
 - [A true quarter shift and a shorter polar displacement](results/R939-the-true-quarter-shift-of-the-wide-waist-and-a-shorter-polar-translation-pay-the-two-motion-bounds-at-the-same-endpoints.md) One pair of compact and expanded frames pays a marked displacement above .9323 and an unmarked Hausdorff gap of at least .3715 under a diameter upper bound of 2.997.
 
 - [Cap rotations, full Cartesian contact repair, and two rigorous endpoint displacements under a thick completion](notes/2026-12-05-47487935762-the-two-real-polar-rotations-reduce-contact-and-the-anchored-vertex-neighborhood-forces-both-endpoint-displacements.md).
