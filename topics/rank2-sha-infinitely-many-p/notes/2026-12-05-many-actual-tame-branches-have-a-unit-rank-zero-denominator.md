@@ -69,3 +69,28 @@ $$
  \le \left(\tfrac12+O_d(\log\log q/\log q)\right)M .
 $$
 At the selected place the field of the division points and character values is unramified, so each nonunit in this sum costs at least one. At least $(1/2-o(1))M$ characters in $\mathcal S$ therefore give units. Discarding the trivial character costs at most one. These are distinct classes in the stated decimation and the first section proves the claimed assertion about their actual arithmetic denominators.
+
+## Exact comparison of the two valuations and reciprocal units
+
+For a nontrivial character the preceding opposite-place bound has a stronger exact form. Fix the embedding $\iota$ at $\mathfrak q$ and compute the valuation at $\bar{\mathfrak q}$ using $\iota\circ c$, where $c$ is complex conjugation. Write $\iota(\chi(a))=\omega(a)^k$, $0<k<e$. Then
+$$
+ v_{\bar{\mathfrak q}}(F_\chi)=k/e+v_{\mathfrak q}(F_\chi)
+ \qquad(F_\chi\ne0).
+$$
+Indeed $cQ$ generates the connected first torsion layer at $\iota$. In the integral formal multiplicative trivialization $\eta$ used to define the actual measure $\mu$ at $\mathfrak q$, the element $\zeta=1+\eta(cQ)$ is a primitive $q$th root of unity. The rationality of $g$ and the Amice evaluation of its series at these torsion points give
+$$
+ (\iota\circ c)(F_\chi)
+ =\sum_{a\in\mathbb F_q^\times}\omega(a)^{-k}
+      \int_{\mathbb Z_q}\zeta^{ax}\,d\mu(x)
+ =\tau_\zeta(\omega^{-k})\int_{\mathbb Z_q^\times}\omega(x)^k\,d\mu(x).
+$$
+The inner character sum is zero at nonunits and is the Gauss sum times $\omega(x)^k$ at units. By the original finite Fourier mass identity in the first section, the last integral equals $\iota(F_\chi)$ times a unit; changing the generator used in that identity just changes the unit. To see that $v(\tau_\zeta(\omega^{-k}))=k/e$, expand $\zeta^a=(1+(\zeta-1))^a$ for $1\le a\le q-1$. For $j<k$ the coefficient $\sum_a\omega(a)^{-k}\binom aj$ is zero modulo $q$ by the degrees of the reduced polynomial in $a$. At $j=k$ its reduction is $-1/k!$. Higher terms have strictly larger valuation since $v(\zeta-1)=1/e$. This proves the comparison.
+
+The first extra integral digit can also be seen on the opposite formal group itself. For the tame-linearized parameter $T$ above the Abelian coordinate satisfies $w(\xi T)=\xi w(T)$, so $w(T)=T+O(T^{e+1})$. Up to degree $e-1$ the coefficient of $T^k$ in $g$ is the rational number $D^kg(O)/k!$. For a nonunit at the selected place it vanishes modulo $q$ by the original moment comparison, and the next possible term in its opposite-place character projection has degree $k+e$.
+
+Remove the trivial character from $\mathcal S$, if present, and use its remaining cardinality $M'$ in the same norm argument. This removes at most one character, preserves Galois stability, and leaves $M'\gg_d q/\log q$. The exact comparison and the orbit sum prove
+$$
+ \sum_{\substack{\chi\in\mathcal S\\\chi\ne1}} v_{\mathfrak q}(F_\chi)
+ \le \left(\tfrac14+O_d(\log\log q/\log q)\right) M'.
+$$
+Thus at least $(3/4-o(1))M'$ of these actual branches are units. When $3\nmid e/l$, the character coefficient field at this level is disjoint from $K$, so the nonzero support is stable under inversion. At least $(1/2-o(1))M'$ ordered characters then have **both** $\chi$ and $\chi^{-1}$ unit at the selected place, by applying the union bound to the nonunits and their inverses. This supplies actual reciprocal off-central denominator classes on those primes. It does not assert that the set of unit classes itself is Galois stable.
