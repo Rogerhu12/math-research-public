@@ -37,6 +37,7 @@ def endpoint(rows,c,t):
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
+    mod.native.fit.f.wide.setup(.048)
     info=json.loads(Path('input/summary.json').read_text())
     X=shape.base.Movie.load(Path('input')/f"movie-{info['selected']}.npz")
     src=[loadz(Path('input')/f'final-six-{i}.npz') for i in range(3)]
