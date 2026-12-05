@@ -1,0 +1,8 @@
+{
+  "source_commit": "3fa6b3f540653e4028654fcacec61b9ca6979a7e",
+  "retained_current_manifest": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 27345,
+  "tracked_directory_before_bytes": 199672296,
+  "registry_sha256": "68f8dca4d9a097d2621d0f10fcf16123975b632306a5fb8d5594c4c57e552041"
+}
