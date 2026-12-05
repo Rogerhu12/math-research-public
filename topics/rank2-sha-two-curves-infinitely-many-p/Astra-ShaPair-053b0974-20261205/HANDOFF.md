@@ -57,7 +57,7 @@
 
 - R72–74原signed阶给真实GH逐次首壳消零；双bad时三次真γ差分的完整Hodge截面越壳。四向固定算子及ordinary完整第二壳已付，wild常数保留；全位兼容预算续见R75–77。
 
-- R75–77同一全位native格在cofinite双bad下有全阶兼容原像，逐源真complex正半径、全部前H分母exp(O(H))。R79独立排任有限个代数物理源；当前无限解析族尚无共同盘/代数性，未得矛盾。
+- R75–77在cofinite双bad下给全阶相容解析原像，前H公共分母exp(O(H))。R79排有限代数源；R80用各ℓ_i两CM轴真ST根平移，证明每个非零物理源在代数曲线坐标均非Dfinite。仍未矛盾。
 
 ## 当前路线与未付处
 
@@ -69,7 +69,7 @@ R77相容原像与R79有限代数源障碍已付；缺无限解析族的独立�
 
 公最近真pull/rebase至f561b6af，effective推a0499ca7；私16:59真pull完成defa0354（稀疏index1133字节）。两根/题面blob均未变。17:06终端再断，未推本地提交转接口CAS补交；接口读取不记pull。
 
-- public_read_commit: 2604a348de11d2978e59fbf6bcc2c51bac32ee59
+- public_read_commit: f5753da3363b4309bd5760834cee336855408935
 - private_read_commit: defa0354bc74d3cf34ad048415a5657436deadaa
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

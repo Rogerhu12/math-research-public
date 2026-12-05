@@ -613,3 +613,8 @@ root在4b29612e全文中补共同Igusa周期列归一后的rank-one同余：s列
 ### R78 同一矩阵的全位阶乘保底
 
 e86e0bc6证明的2s²log s来自实际完整ordinary moments及height-two parent GH参数，与bad hypothesis无关。固定m的aτ(odd m)常数可用，但依m的O项不可跨p当uniform；m>4也不等于首sector的m/2。此为真实整除下界，不是原det的所有赋值或height等式，更未给原usual首导非零。
+
+
+### R80 是实际非 D-finite，不能当反设矛盾
+
+两CM completion的true root branches作用在同一代数同余塔和同一最小ODE上，全部level与Hodge因子保留；实密度已用outside-∞版本逐步证明。结论显示R77实际非零源不属Dfinite类，不是R77在逻辑上自相矛盾。需要针对无限family的新全局约束。

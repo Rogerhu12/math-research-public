@@ -421,3 +421,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R78 补篇：同一原 minor 的全素数阶乘因子
 
 [完整证明](results/R78-supplement-a-common-all-prime-factorial-divisor-of-the-original-minor.md)。对实际A=q^{-k−1}C的同一s阶minor，所有好ordinary处用完整Amice product measure和整数值Stirling矩阵付∏_{a<s}a!，再用x^m残类碰撞；所有好inert处以真实Morita/GH同一亲本周期和t(w)等距盘，精确比较k!导数、共同CM角色及Cauchy–Binet的不同Taylor行。q_i>s时，无条件全位共同因子至少2s²log s−O_X(s²)。固定m=2^a u还得aτ(u)s²log s−O_{X,m}(s²)，m>4不能消首sector全部阶乘；q导子分母未消。各p的基线与条件整除不得未经商计算相加。
+
+
+## R80：相反 Serre–Tate 平移迫每个非零物理源非 D-finite
+
+[完整证明](results/R80-opposite-serre-tate-translations-force-non-d-finite-physical-sources.md)。实际Y_i=U_iw_i在ℓ_i两个CM嵌入的完整Igusa盘都对μ_{ℓ_i^4}平移不变。通过Kummer p-divisible model、任意深全ℓ-level及真实Hodge multiplier，得到上/下两个真实unipotent Hecke branches。若Y有最小线性微分方程，两处解析恒等迫同一方程稳定于整个SL₂(Q_ℓ)；只用outside-∞ strong approximation加实lattice overgroup短证得到实稠密群，进而有限维正weight1解空间矛盾。R77没有声称Dfinite，本条排明确类别而非主目标。

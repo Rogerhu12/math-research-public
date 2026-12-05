@@ -163,3 +163,8 @@ root全文读7954b7960b5a2fab4099f2a38e6fb3e1a6a641cb，global独审通过。核
 root全文核e86e0bc6f2d2ee916b462c3abaf9127ac54c1c31，global独审通过；核全部nonunit Amice积分、真实m次幂节点、inert GH/代数水平坐标同轴单位、KS投影恰k!、Yu首strict盘等距与不同Taylor行。补固定m的精确AP平均常数及非uniform限制。有效窗口已native推a0499ca7e78a393f15f89b4150926ea6836a1eba。私原生pull终于完成defa0354bc74d3cf34ad048415a5657436deadaa，根blob未变，no-checkout先sparse-index使index从旧129MB降至1133字节；/workspace余9.9MB，保本会shm克隆可写，不动其它会话文件。
 
 17:06推送尝试因exec transport恢复45秒超时失败，终端随后offline。结论已存本会完整bundle，转按最新main核规则的CAS补交；原本地f2d5baf7未冒称已推。
+
+
+### R80 两处原 unipotent 分支（2026-12-05 17:08 UTC）
+
+root全文核6f92816fbdda8f85f084a5dd9f81432ebbc7af8c，global独审通过。Howe arXiv2003.11129v2原文Lemma3.2.7、Th6.2.1、Cor6.3.1的Kummer及全level根坐标已核，AMS端点失败后取作者稿。逐核最小ODE常数域下降、整盘延续、CM轴互换、根子群生成及正weight1有限维解空间。修原Voight引用scope：改用标准outside-∞逼近产生无界Cartan，再lattice overgroup+Zariski density证明实稠密。R78全位补篇已ef5b878f49b65727b47b43b7291dff4671796137；17:06 terminal offline继续接口。
