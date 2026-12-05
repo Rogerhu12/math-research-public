@@ -1,0 +1,70 @@
+name: Replay the frontload fullflow source preparation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-199e704e-frontload-source-replay.yml']
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 60321451c058c6a51da58c37ae5ec6f2d1145f74
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-larger-amplitude/computations/
+            /topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-frontload-fullflow-source-preparation-r1.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compare original and compact reports from the original source transform
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install 'numpy==2.1.3' 'scipy==1.14.1'
+          topic=topics/visible-flex-larger-amplitude
+          oldbase=/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime
+          sudo install -d -o "$(id -u)" -g "$(id -g)" "$oldbase"
+          mkdir -p "$oldbase/$topic/notes" "$GITHUB_WORKSPACE/receipt"
+          cp -a "$topic/computations" "$oldbase/$topic/"
+          export ORIGINAL="$GITHUB_WORKSPACE/$topic" OUT="$GITHUB_WORKSPACE/receipt"
+          cd "$oldbase/$topic"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, os, subprocess
+          def sha(b):
+              return hashlib.sha256(b).hexdigest()
+          out = Path(os.environ['OUT'])
+          report = Path('notes/2026-11-13-strong-frontload-fullflow-source-preparation-r1.json')
+          reference = (Path(os.environ['ORIGINAL']) / report).read_bytes()
+          assert len(reference) == 29829 and sha(reference) == 'bfd25667df5566c615eb0c08bfd87a546bc4a130fd63f7d6edfcb0299c8d33e7'
+          old = json.loads(reference)
+          pins = old['provenance']['source_sha256']
+          assert len(pins) == 28
+          for path, expected in pins.items():
+              assert Path(path).parent == Path.cwd() / 'computations'
+              assert sha(Path(path).read_bytes()) == expected, path
+          cmd = ['python','-u','computations/strong_full_tangent_initial_laws_actual_bvp.py','--prepare-source-record',str(report)]
+          job = subprocess.run(cmd, stdout=subprocess.PIPE, check=True)
+          result = json.loads(job.stdout)
+          worker = '7e048eef2e5ba855b2050c41b6b90540d97bfeea67dffb6b27d9da4a059d01f5'
+          assert result == dict(prepared=True, production_executed=False, transformed_source_sha256=worker)
+          actual = report.read_bytes()
+          assert actual == reference and old['source_bytes'] == 44749
+          compact = (json.dumps(json.loads(actual),separators=(',',':'))+'\n').encode()
+          assert len(compact) == 26857 and sha(compact) == '07c838655b69bdb42c6aa4bc7fb32dbdef0b063d36cc16c37ca6a7249dc0942e'
+          (out/'stdout.txt').write_bytes(job.stdout)
+          (out/'original.json').write_bytes(actual)
+          (out/'compact.json').write_bytes(compact)
+          print('Verified all 28 source hashes, 44,749-byte worker, byte-identical 29,829 and 26,857-byte reports')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frontload-source-replay
+          path: receipt/
+          if-no-files-found: error
