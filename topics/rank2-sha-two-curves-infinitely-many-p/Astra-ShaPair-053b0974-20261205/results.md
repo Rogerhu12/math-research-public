@@ -65,3 +65,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R25](results/R25-complete-diagonals-first-double-connected-shell.md)（已证明，中间结果）：原四变量的**完整**对角在每个大split p的精确半径为p^(−2/(p−1))，并非D-finite；任一非零代数两行组合亦如此。证明保所有双/单极项，用t⁵首非线性分离pole products、j=−1/4只读simple×simple、有限指数多项式排真实P-recursion。N=p^h−1的两个全系数极限精确回原M(−1)、M(−2)，几何尺度后的深度恰是原深度；两curve的slice比极限由原unit行Brumer独立为超越数。跨h没有新增独立秩亏，全部性质仍不证明无限研究p成功。
+
+
+- R24[显式完整尖点补篇](results/R24-supplement-explicit-complete-cusp-coordinates.md)：完整边界在每个旧尖点由A⁻、A⁺两个独立cohomology坐标给出，包含变换后第一标记为零的真实Laurent端点。CRT对两原曲线在j=1、2分别给对角的固定单位行；j=1恰原D²f_d(O)，j=2是primitive k⁴d的权4Hecke Euler值乘固定非零因子。原weighted路径两端的完整边界为零，这些分离单位尚不控制原moving functional的浅赋值。

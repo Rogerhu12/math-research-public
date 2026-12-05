@@ -26,46 +26,36 @@
 
 ## 本会当前工作与结果
 
-- R1–R17的完整证明、提交和边界见[结果目录](results.md)。已付原usual Fitting、全研究p支撑、原三级矩与Robert Kummer对象、无周期étale迹、中心调和和、完整换权成本、固定level32能量及polylog短源。R8原单位在选定位为p⁴次幂等价CLS第四整除；非挠与全角能量仍不控制原最低jet。
+完整证明、提交、边界及全部 R1–R25 见[结果目录](results.md)。以下只保留接续所需索引；已登记内容直接引用，不重做。
 
-- 已核并保存[原ordinary minor低角比较](notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md)：初始Mahler窗口为固定node-by-jet阵，与真pivot只得O(√n)秩差；正余秩给的七个低角modp条件在高层整行拉回r=2，不得重复收取估值。不得将同七条件逐层重复收费。
+- R1–R17已付 usual Fitting、全研究p支撑、原Robert Kummer对象、无周期étale迹、完整换权成本、固定level32能量和polylog短源。R8原单位在选定位为p⁴次幂等价CLS第四整除。原ordinary minor低角比较见notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md：高层七个modp条件整行拉回r=2，不得逐层重复收费。
 
-- [R18](results/R18-fixed-gaussian-definite-form-and-original-first-toric-residue.md) 已将原219与E3参考的完整cross resolvent写成固定高斯整数向量H_Q的平方乘单位与平移。固定level32·9·73，每全角系数八项；73局部原因子、同角相位、E3在所有p^a商的整单位已付。原成功⇔一次moment非零；usual坏主部迫v(m₁,p^a)≥ceil(a/2)。仍缺无穷研究p的一次非零。
+- [R18](results/R18-fixed-gaussian-definite-form-and-original-first-toric-residue.md)及四平方补篇给固定level32·9·73的原Gaussian整数向量H_Q，同一π的原log读数恰一次moment；E3参考在各p^a深度为unit。usual无限迫v(m₁,p^a)≥ceil(a/2)，未给跨p浅度。[R21](results/R21-complete-two-row-hecke-identity-for-the-original-four-square-word.md)付全Hecke双行等式；同Q补篇保全nonsplit核、±i轴monodromy、相对积分端点和次数2Q的真实主除子。另一个Shimura收缩不自动成为原一次moment。
 
-- R18[四平方补篇](results/R18-supplement-the-same-first-residue-as-a-four-square-product.md)已给固定旧模整数权V_Q，同一π|Q处log=z m₁（所有p^a精确），可取真norm-one反对称字；同位跨p非幂仍缺。
+- [R19](results/R19-complete-dyadic-polynomial-and-fixed-original-robert-residues.md)给完整首位的共同dyadic多项式及固定29984维Taylor行；任意两正指标列minor非零，实际共同B_p未受控。[R20](results/R20-growing-cyclotomic-subfield-of-the-actual-two-curve-katz-ratio.md)证#86 R39实际交比含Qi(ω(137/219)²⁴)，所有大split p次数≫√logp、密度一≥p^(1/2−o(1))。未排有限精度整替代，det的5/7/9估值不能不计分母传给比值。
 
-- [R19](results/R19-complete-dyadic-polynomial-and-fixed-original-robert-residues.md) 已把#84 R25的完整三项投到同一dyadic多项式，固定D⁴三对角和原Robert留数保留endpoint。两原行进一步在固定29984维Taylor行读取；任意两个正指标列的minor非零，但实际共同B_p未受控，不能删去其余项。
+- [R22](results/R22-fixed-four-variable-coefficients-of-the-complete-original-ordinary-digits.md)给有限旧Frobenius分支的完整固定四变量(p−1)^4系数，唯一共振整项抵消，所有endpoint保留。[极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md)的完整outer投影回原M(−1)，真双极槽回原M(−2)；CLS坏/通常无限对双槽分别迫3+2/(p−1)、4+2/(p−1)。正负两矩modp⁴只差可逆阵，没有新增第三读数。
 
-- [R20](results/R20-growing-cyclotomic-subfield-of-the-actual-two-curve-katz-ratio.md) 已证#86 R39的实际交比R满足Qi(ω(137/219)²⁴)⊂Qi(R)。所有大split p实际次数≫√logp，relative density one上≥p^(1/2−o(1))。这是实际域而非天然字符计数；未排有限精度整替代，det的5/7/9估值也不能不计分母传给R−1。
+- [R23](results/R23-original-angular-order-from-two-fixed-old-cm-evaluations.md)将原order-p角深度写成同一one-sided CM包两个固定old测试之比Z，E73整参考、共用Q归一与全局scalar已付，O[Cp]粘合给(Z)=(H_Q)，未外推p^a。[首位补篇](results/R23-supplement-the-two-point-first-coefficient-and-opposite-branch.md)在r非±1、±i的子射线精确给[h]Z=m₁(H_Q)/(a_Q(Π)Φ₃(1))；companion消去全部共同旧Hecke输运，未留下独立Kummer项。
 
-- [R21](results/R21-complete-two-row-hecke-identity-for-the-original-four-square-word.md) 已证原四平方字的全Hecke等式：同一π的主行与补行之和，prime-to-level的m项恰a_m(Π)H_Q/2。真theta张量的变动Artin分量、F=Q√−73的level1168候选及T7分离齐备；不把另一个Shimura收缩当原一次moment。
+- [R24](results/R24-three-integral-eisenstein-cocycle-sums-for-the-original-ordinary-test.md)以固定Γ(N)整cocycle jets读取完整第四位；[边界补篇](results/R24-supplement-two-independent-original-classes-on-the-fixed-old-boundary.md)在K∞上定义原weighted functional，恰读αBⱼ⁻¹Mⱼ。两原类与固定全边界由diamond区分而独立，Menal-Ferrer–Porti单射已核。[显式尖点补篇](results/R24-supplement-explicit-complete-cusp-coordinates.md)给含x′=0的完整A⁻/A⁺公式；两曲在j=1、2均有显式分离的固定unit行，j=2为primitive k⁴d权4 Euler值。原路径两端边界为0，其他尖点浅值尚不界原weighted值。
 
-- [R22](results/R22-fixed-four-variable-coefficients-of-the-complete-original-ordinary-digits.md) 已将完整首位写为有限Frobenius分支的固定四变量(p−1)^4系数；唯一共振整项精确抵消。两原T算子亦等于完整finite-li₁权的CM乘法平均（最多两份权），端点未删。固定germ含正规log倒数，finite平均含全部[a]；均尚缺原系数跨p非零。
+- [R25](results/R25-complete-diagonals-first-double-connected-shell.md)证两原完整对角的精确p进半径p^(−2/(p−1))，任一非零代数组合均非D-finite。N=p^h−1的修正系数极限精确读M(−1)、M(−2)，比为−4M(−2)/M(−1)²；两曲slice比极限超越。跨h重复同一幅度，不能重复计秩亏。
 
-- R21[同Q补篇](results/R21-supplement-same-auxiliary-torus-kernel-and-relative-integral.md) 给完整nonsplit-torus核与真实endpoint；scalar子射线原梯度的轴monodromy为±i，真单annulus与相对积分差项明确。Q项加法平均等于原moment，且由次数2Q的K有理主除子精确实现；不是固定全局unit非零。
-
-- R22[原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md) 指定outer第4槽后，整germ三零截面的每一级连通分点留数赋值恰5/(p−1)；完整ω⁻¹投影恰接R8原unit log，第四整除阈值4+1/(p−1)。另已给其余三槽自由的完整outer χ投影；一般σ用固定Gaussian β及Fay展开仍归同一原f_d。双槽原χ投影为Jacobi单位乘原M(−2)，CLS坏/通常无限分别迫3+2/(p−1)、4+2/(p−1)深度。真截面非D-finite；完整对角见R25。正负两矩modp⁴只差可逆阵，尚无无穷p低估值。
-
-- [R23](results/R23-original-angular-order-from-two-fixed-old-cm-evaluations.md) 已将原order-p角深度等同于同一one-sided CM包Πθ在两个固定old测试点的比值Z：E73为整单位参考、共用新Q归一、共轭共享标量已付，O[Cp]粘合得(Z)=(H_Q)。旧点固定但eigenpacket随Q、θ变；尚无原一阶非零，无全p^a兼容断言。
-
-- R23[首位补篇](results/R23-supplement-the-two-point-first-coefficient-and-opposite-branch.md) 在r不等于±1、±i的子射线，双数companion恒零分支消去全部旧Hecke输运项，精确得到[h]Z=m₁(H_Q)/((a_Q(Π))Φ₃(1))。真实两星核只留下原完整矩，无另一个固定Kummer项。
-
-- [R24](results/R24-three-integral-eisenstein-cocycle-sums-for-the-original-ordinary-test.md) 用固定Γ(N) cocycle的整jet把完整第四位降为三个余和。[补篇](results/R24-supplement-two-independent-original-classes-on-the-fixed-old-boundary.md)在K∞上定义真原weighted functional，精确读αBⱼ⁻¹Mⱼ；两原classes及完整固定边界以diamond区分而独立。两值仍恒在π²，未给指定组合跨p浅赋值。
-
-- [R25](results/R25-complete-diagonals-first-double-connected-shell.md) 证两原完整对角的精确p进半径p^(−2/(p−1))，任一非零代数组合均非D-finite。N=p^h−1系数经尺度修正后深度恰读M(−1)、M(−2)，其比极限为−4M(−2)/M(−1)²；两曲线slice比极限超越。跨h重复同一幅度，不能重复计秩亏；仍缺无穷p浅赋值。
+当前继续：共同log平方分母后的固定微分系统及真实Padé整除预算；原toric第一moment的固定theta/CM轨比较；固定旧边界到原weighted路径的精确系数。新判据、独立类或浅的其他坐标均不算目标完成。
 
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库03:05:55 UTC再次depth1/tree:0/sparse克隆并真实pull成功（后缀0305），三规则blob未变。此前02:49至03:02执行端502导致本次略过一小时，恢复即同步；API不记pull。评论因secondary limit退避待补，原生流程已恢复。旧未推R7 recovery不重推。
+两库03:32:28 UTC再次depth1/tree:0/sparse克隆并真实pull成功（后缀0335）；公根、题面、私根三个规则blob未变。API读取不记作pull。评论secondary rate limit正在退避；原生提交已恢复。旧未推R7 recovery不重推。
 
-- public_read_commit: 92279321dd644a88bb3a797e076cef13a1feaa8c
-- private_read_commit: a4c0fa423f01d2cdb0cdf28d40d3330200de8617
+- public_read_commit: 38463529f7217a32e173875c4f8279ce692fa52b
+- private_read_commit: 5368c64d01b0acadb4651a98a7027820efb42332
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-历次实际pull见log。每次pull核规则，至少每小时同步；原生非快进立即pull --rebase再推，API用新HEAD的expected-SHA CAS，绝不force。
+每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。
 
-最近main：R24 f0e74bc8b497412145a15dcb21f244229ad87964；R23首位补篇c55904595a9b9d7859c536874d182cb100b2ae76。其余提交、评论及限制见results.md/log.md。007c66d及后续issue说明受secondary限流，正文待补。令牌只在临时命令环境，单MD<100KB，不提交可重算大数据。
+最近已推：R25 e64aa7e06a37f02e8dc83506fa35c2bcc09072d9，R24 f0e74bc8b497412145a15dcb21f244229ad87964，R23首位c55904595a9b9d7859c536874d182cb100b2ae76，R22扩篇007c66d019ed0a7959b919341669bf924835e616。对应issue说明受secondary限流待补。令牌只在临时命令环境；单MD<100KB，HANDOFF<10KB。

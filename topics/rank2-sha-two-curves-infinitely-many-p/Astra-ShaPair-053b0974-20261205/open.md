@@ -145,3 +145,8 @@ nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中�
 ### R25原固定系数序列的分母缺口
 
 完整ordinary对角自身已证明非D-finite，因此不能把这个固定序列识别为固定有理函数的完整对角。真正slice系数b_N的修正赋值v_p(b_{p^h−1})+(p^h−1)/(p−1)最终恰等于v_p(M(−1))；完整d_N修正2倍尺度同理读M(−2)，零值时趋∞。两行比极限超越仍不给浅度。要控制跨p的这些实际缺口或同一可核minor，不能把h的增加重复当独立vanishing。
+
+
+## R24显式旧尖点及原路径
+
+完整原cusp坐标已逐个写为A⁻、A⁺；x′=0的A⁺来自原regular cocycle的meromorphic Laurent展开，未对不连续E₀值求导。CRT在两个对称次数均给两曲分离unit行，j=2通过单个primitive dyadic权4 Euler和证明非零。原standard cusp和A₀ cusp的两坐标都为零，原带权路径的coefficients依然随p变。尚须给该真实functional的无穷p浅值，不能直接替换成新增的固定尖点unit。

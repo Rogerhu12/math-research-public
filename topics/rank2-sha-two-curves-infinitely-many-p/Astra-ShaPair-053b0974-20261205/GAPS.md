@@ -172,3 +172,8 @@ Sczech单项导数中的πᵏ本会先发现只是形式清分母；真正额外
 先前R22补篇只排截面/整个多变量germ的D-finiteness；R25现在通过真正双极principal parts及P-recursion的指数多项式比较，排了**完整对角序列**的D-finiteness，并给p^(−2/(p−1))精确半径。这里不使用错误的“所有D-finite都在大p半径1”（exp即反例）：关键是本序列的有限polar exponential分解。
 
 (12)–(14)在固定p沿N=p^h−1取极限。正确M−1前因子vp为0且非零，因而修正系数赋值最终稳定为原CLS深度；原full d_N读M−2，不假设其非零。全coef比消去torsion/Gauss/Ω。两old quadratic fields与p-division field因ramification不交，使两行unit的Q-log spans直和，再用Brumer，而不在Cp上施不连续Galois。两行代数组合的非Dfinite由D⁴,D⁸两列minor付；不把独立性本身转成NV。
+
+
+## R24显式旧尖点及原路径
+
+完整原cusp坐标已逐个写为A⁻、A⁺；x′=0的A⁺来自原regular cocycle的meromorphic Laurent展开，未对不连续E₀值求导。CRT在两个对称次数均给两曲分离unit行，j=2通过单个primitive dyadic权4 Euler和证明非零。原standard cusp和A₀ cusp的两坐标都为零，原带权路径的coefficients依然随p变。尚须给该真实functional的无穷p浅值，不能直接替换成新增的固定尖点unit。

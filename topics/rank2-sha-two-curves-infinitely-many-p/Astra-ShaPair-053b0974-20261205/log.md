@@ -203,3 +203,12 @@ R24经原生非快进重拉重基并循环已推f0e74bc8b497412145a15dcb21f24422
 根全文核R25定本：唯一T₄T₃双极、C11−1/64原primitive、首项−3D⁴f/6!，尾分母v_p(n)+floor(log_p((n−1)/3))全范围；t([a]P)=at+2(a⁵−a)t⁵/5使pole product相撞只在同μ4无序pair，选定λ⁴=s⁸恰16对。保C₁₂/C₂₁/C₂₂后代j=−1/4杀它们，simple×simple非零。解析剩余各正则槽可取接近1，给ρ>r²；binom²只有subexponential p分母。有限unit exponential沿j₀+Lp^e收敛及差分分离，递推在j=∞的最高项迫16/s⁸是固定多项式根，严格矛盾。没有借普遍p-adic ODE半径口号。
 
 两极限的p^h指数Teich分解、central binomial no-carry单位、Gauss/Jacobi乘积=p及−4ratio全独立重算。固定两行组合若D⁴消则D⁸非零、首系数−68；两sqrt反号在代数乘性等式上施后再于原Cp取log，Brumer给真实极限比超越。R25保留实际原深度与跨h不重复计秩的边界。目标尚未证明，继续原跨p检验。
+
+
+## 2026-12-05 03:32 UTC：再次实际同步、显式旧尖点
+
+运行环境恢复后重建两份depth1/tree:0/sparse原生克隆并真实pull；公库f27bd8c12f99b3d18b1175ea369d99b57a8e549d，私库5368c64d01b0acadb4651a98a7027820efb42332，三规则blob不变。此前03:05同步及其后原生发表均保留。007c66d、c5590459、f0e74bc8、e64aa7e的issue评论仍因secondary limit退避待补，不属审批拒绝。
+
+根完整审读Sczech显式边界稿与j=2补算：奇旧标记使B非unit或零的分支分离；奇非unit但非零时两个坐标均消失。真正x′=0 Laurent奇项给A⁺，两个parabolic cocycle由t与bar(t)独立。j=2的u₂ dyadic residue字符在i上−i、在1+k³上−1，原Robert双点的两个奇分量均非零，U的三阶导数之μ₄投影选一个primitive k⁴d字符，绝对收敛权4Euler积支付非零。合并发布完整显式尖点补篇。保持主目标未证。
+
+根全文接读#84 R30 08c5eb0487450c960b5c9e8c0b0220f705af7e1d，以及#86 R41 78f8cb54322b2fdd4932f4b03abb328f2584fdbc和其sign note、R42 63e91ff5c89dce6cbe67ff24488e588cea0871d4。R30任一固定深度的u_j原Haar行仍无跨p浅度；R41固定三变量是有理系数germ，含z及其倒数，不能称rational function diagonal；R42完整U_p²式保两位但高导数随p。五份其他会话更新由global全文接读，有限素数表不外推。R43已取得待根全文审核。
