@@ -43,7 +43,10 @@ class Movie:
         Y=self.parent.eval(t,x,u,True);actions=self.additions(t)
         if actions:
             F=earlier.mid.old.compose(Y,actions);F.update(frame=F['T'],I=F['G'],q=Y['q'],angle=Y['angle'],J=Y['J']);return F
-        return Y
+        # The retained source exposes frame/I in time intervals where no preceding physical map is active.
+        T=Y['frame'];G=T@T.transpose(0,2,1);II=-np.einsum('ni,nabi->nab',Y['N'],Y['acc'])
+        L=np.linalg.inv(np.linalg.cholesky(G));K=np.linalg.eigvalsh(L@II@L.transpose(0,2,1))
+        Y=dict(Y,T=T,G=G,II=II,K=K,I=G);return Y
     def eval(self,t,x,u,second=True):
         layer=[];r=self.registration
         if r is not None:
