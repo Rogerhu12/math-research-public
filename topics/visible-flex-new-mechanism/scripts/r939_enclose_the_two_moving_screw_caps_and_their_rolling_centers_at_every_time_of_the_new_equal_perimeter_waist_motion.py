@@ -85,6 +85,7 @@ class Time:
 def main(a,c):
     start=time.perf_counter();ctx.prec=144
     q=c['whole_pitched_motion']['fit'];D=c['whole_pitched_motion']
+    required_z=ar(BASE+D.get('vertical_clearance_radii',1)*R)
     T,M,N=D['initial_grid'];cache={};stats=[];accept=0
     def graph(j,n):
         key=(Q(j,n),Q(j+1,n))
@@ -99,7 +100,7 @@ def main(a,c):
             o=graph(i,n);z,center,radius=o.read(interval(Q(j,m),Q(j+1,m))*ar(CUT),
                                                 2*arb.pi()*interval(Q(k,l),Q(k+1,l)))
             calls+=1
-            if o.curv>0 and o.reg>0 and z>ar(R+BASE) and center>ar(R+BASE):
+            if o.curv>0 and o.reg>0 and z>required_z and center>ar(R+BASE):
                 accept+=1;mass+=Q(1,n*m*l);curve=min(curve,lo(o.curv));minz=min(minz,lo(z));mincenter=min(mincenter,lo(center));continue
             if dep==D['levels']:
                 unresolved.append([i,n,j,m,k,l,lo(z),hi(z),lo(center),hi(center),lo(o.curv)]);continue
@@ -122,7 +123,7 @@ def main(a,c):
         h=P-sum(2*(P-ar(Q(31,100)))*ar(Q(7-k,7))*(2*k*ph).cos()/(4*k*k-1) for k in range(1,7))
         waist=waist.max(h)
     wc=(waist**2+ar(BASE)**2).sqrt()
-    detail=dict(complete=not unresolved,volume_fraction=str(mass),stages=stats,calls=calls,positive_boxes=accept,
+    detail=dict(complete=not unresolved,required_cap_z_upper=hi(required_z),volume_fraction=str(mass),stages=stats,calls=calls,positive_boxes=accept,
                 time_tables=len(cache),signed_curvature_margin=curve,cap_z_lower=minz,cap_center_z_lower=mincenter,
                 endpoint_cap_norm_upper=upper,endpoint_cap_z_lower=zshort,endpoint_cap_center_lower=centerlo,
                 complete_terminal_waist_norm_upper=hi(wc))
