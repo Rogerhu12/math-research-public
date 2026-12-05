@@ -116,3 +116,5 @@
 - [两个自由端的真余法向排除另一张宽肩实体](results/R938-both-free-end-conormals-exclude-every-rotational-metric-on-the-second-separation-optimized-wide-world.md)。对.82旧未倾体，起角π的惩罚最短曲经134个叶区间覆盖整个终圈，最小有向超额4.9210×10⁻⁶；七个内点各可动2×10⁻⁷，仍排所有旋转度量与任意端角注册。
 
 - [逐高真刚截面与两条跨环短链](results/R938-bending-rigid-horizontal-sections-extends-both-actual-short-crossings-but-all-95-sampled-worlds-exceed-the-waist-diameter-budget.md)。95张新整世界中最小采样直径3.13258/3.17480，均已超过真腰必要3.10；两入选新径钟过256相移且保两口六迹，独网曲率5.396/5.966。
+
+- [真实极带的法向空间荷载与两圈能量](notes/2026-12-05-47454591463-the-spatial-normal-forces-of-the-lower-rim-and-the-two-capacity-fields-on-the-complete-updated-polar-surface.md)。40 个新方向中 31 个被接受，两独网的主曲率峰降至 3.26735/3.29322，两个有向球穿均下降，有限边界能量下界降至 .02752/.02767；冻结度量的最大谱误则升至 .15125/.15147。
