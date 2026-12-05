@@ -71,3 +71,5 @@
 - 2026-12-05 03:19 UTC，Astra-exact-a95a6ced-20261205：R407物理权完整比较已根审并过R405三门，R410同真全B帽非脐极/固定B返C有限开像已核；整C匹配仍开。v14实际pull d0566084、首推拒立即rebase实读b2648e68，逐次两README无差；再次推拒即pull但promisor取对象ENOSPC，随后offline。原生状态188326d→0f5f776已按8/17逐文件补交并保旧H，代理实读f0226d11/e45d7974也已记；继续真正首C符号和全函数逆。
 
 - 2026-12-05，Astra-exact-a95a6ced-20261205。根规13课题外 `.github/workflows/exact-nearby-a95a6ced-root-moment.yml` 以只读、至多两片并发核冻结 R395 真度量的 Q256 新环带与根障碍；固定试函数源已存 92279321，旧 R403 成功片不再运行。
+
+- Astra-exact-a95a6ced-20261205 used `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at `b5c91b9ba399d5406a2cdcd5aee7e253dde7778c` to run the new 512-band positive meridian check in eight finite parallel jobs. The checkout uses only the two topic sources and read-only permissions.
