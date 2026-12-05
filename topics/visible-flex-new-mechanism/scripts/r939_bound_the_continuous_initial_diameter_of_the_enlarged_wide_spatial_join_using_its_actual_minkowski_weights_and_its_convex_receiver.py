@@ -63,7 +63,7 @@ def main():
         for j in range(sub):
             y=Q(2*j+1,2*sub);eps=Q(1,2*sub)
             A0,B0=[B(d,y)+m*eps for d,m in zip(controls,rate)]
-            weak=max(weak,B0+Q(3,10))
+            weak=max(weak,(1+mass_error)*B0+Q(3,10))
             z=zz[zi]+width*y;ze=width*eps
             lo=zz[-1]-stopped(zz[-1]-(z-ze),stop);hi=zz[-1]-stopped(zz[-1]-(z+ze),stop)
             # Both axial supports are attained on the constant center height in the exact bulk cap.
@@ -78,15 +78,15 @@ def main():
                 X=x*ca;Y=y*sa
                 box=X+Y;rounded=cap_horizontal*((X/aa)**2+(Y/bb)**2).sqrt()
                 h1=min(upper(box),upper(rounded));q0=upper(box);q2=upper((X**2+Y**2).sqrt())
-                d=A(Q(27,100));q3=upper(((X**2+(d*Y)**2).sqrt()+((d*X)**2+Y**2).sqrt())/(1+d))
-                d=A(Q(29,100));v=c2*(X+Y);u=c2*(Y-X);norm=(2*(1+d*d)).sqrt()
+                d=A(Q(float(.27)));q3=upper(((X**2+(d*Y)**2).sqrt()+((d*X)**2+Y**2).sqrt())/(1+d))
+                d=A(Q(float(.29)));v=c2*(X+Y);u=c2*(Y-X);norm=(2*(1+d*d)).sqrt()
                 q4=upper(((v*v+d*d*u*u).sqrt()+(u*u+d*d*v*v).sqrt())/norm)
                 remain=Q(1);s=Q(0)
                 for v,lim in sorted(zip([q0,h1,q2,q3,q4],coeff),reverse=True):
                     w=min(remain,lim);s+=w*v;remain-=w
                 if remain:raise ArithmeticError('Lost a positive-partition control')
                 if s>great:great=s;bearing=i
-            value=upper(((A(great)*sec)**2+A(z+ze)**2).sqrt()+r)
+            value=upper(((A((1+mass_error)*great)*sec)**2+A(z+ze)**2).sqrt()+r)
             if value>Rmax:Rmax=value;point=[zi,j,bearing,float(z),float(z+ze),float(great)]
         rads.append(float(Rmax))
     result=dict(free_outer_origin_radius_upper=str(Rmax),free_outer_diameter_upper=str(2*Rmax),
