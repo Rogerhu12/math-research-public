@@ -1,0 +1,20 @@
+{
+  "name": "contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback",
+  "script": "contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_sync_return90_polar_release_halfturn_readback_4f20805d.json",
+    "--registration-sha256",
+    "9130c54e12a1bdddb46bc467837072f8b4fbe9612236f857383c7525ccfb2187",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
