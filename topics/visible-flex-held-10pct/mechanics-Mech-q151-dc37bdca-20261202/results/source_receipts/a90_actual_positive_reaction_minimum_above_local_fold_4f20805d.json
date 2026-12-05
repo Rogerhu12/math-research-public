@@ -1,0 +1,154 @@
+{
+  "readback": {
+    "run_id": "47530530083",
+    "job_id": 145706486707,
+    "publication": "65f1fa84dc7bb68964912bb1a65ef1795d41d470",
+    "source_commit": "8eafa69fd47aa81819febda8054ea91b8a5879c5",
+    "reader_artifact": {
+      "id": 15937083384,
+      "bytes": 3671,
+      "sha256": "f98f22af1148b96fa0d9d9a6dde76c491e751a8523001eb655f5a78339e9c725"
+    },
+    "sources": {
+      "producer": {
+        "path": "results/runs/47530530083/extension-1-a90-read-actual-plus-one-percent-wall-local-reaction-minimum/run.json",
+        "bytes": 1761,
+        "sha256": "6d3eedc10538398bc922cddba894534df0b504419ed40dbca5903683349a6bac"
+      },
+      "side": {
+        "path": "results/runs/47530530083/extension-1-a90-read-actual-plus-one-percent-wall-local-reaction-minimum/output/actual_90_degree_positive_neighbor_wall_readback.json",
+        "bytes": 7981,
+        "sha256": "dfb1e9a97b111cfcd2ba1330d73b08f1e2788e92a8c4f59e8e07e5f94fe9d0e6"
+      },
+      "center": {
+        "path": "results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json",
+        "bytes": 20498,
+        "sha256": "3cb938de0ec2ae0d09e9e53f02e1ce809735bb3d1f51f29307e57466e9c5147b"
+      }
+    }
+  },
+  "physical_producer": {
+    "run_id": 47520434089,
+    "job_id": 145675398507,
+    "archive_id": 15936616121,
+    "archive_bytes": 429402857,
+    "archive_sha256": "d0c6a5d654b197798564881046250c4a38f3b1d47f017e05976568a689ed55d4",
+    "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+  },
+  "original_documents": {
+    "identity.json": {
+      "bytes": 173,
+      "sha256": "efc6da3681c8fef30a588fd1e9a9e435ab1667d682b635833e42ab1dcefa412b"
+    },
+    "own_center_coordinate_replay.json": {
+      "bytes": 3536,
+      "sha256": "9f56f843df4aae29eca189fe9b6b0abff2cb09f079991c8c3515d846f4e088dd"
+    },
+    "measured_wall_side.json": {
+      "bytes": 20361,
+      "sha256": "7fe3a75c7a4bddfdde19bf661cba836efda868f1d58e6d95d454fba9745b4a7c"
+    }
+  },
+  "center": {
+    "x_sha256": "b0667c80848b518940c7635df3918f1d8f90d0ce7b2aaec8f67cdea4707f83fd",
+    "state_sha256": "57947cb23633a0f6d36aeb299e9c61367cfa982581904f721b39cbdb1deb3d98",
+    "C_mm": 7.555844063556434,
+    "h_mm": 0.0022636133749746315
+  },
+  "controls": {
+    "degree": 90,
+    "physical_columns": 3744,
+    "fixed_C_and_S_directions": 3736,
+    "h_mm": 0.002286249508724378,
+    "ratio": 1.01
+  },
+  "h_above_center_mm": 0.000022636133749746445,
+  "C_at_local_reaction_minimum_mm": 7.552466997561849,
+  "local_reaction_interval_N": [
+    1.782707189704545e-8,
+    1.9352735335771917e-8
+  ],
+  "G3_G5_relaxed_force_difference_N": 9.697959204591486e-16,
+  "original_eight_row_projector_error": 3.61464373331356e-15,
+  "by_rule": {
+    "G3": {
+      "state_sha256": "93c5928a9d32135376619e899abcaaab74a410bd2070124161447b41db0f1e91",
+      "x_sha256": "da9346f898c49a62557a6219043a5d6bdc3814ecfc9d87d9297777c3f50d5b72",
+      "source_blocks": 328,
+      "full_H_index_sha256": "3fdd74c56ffc3e22cede9c0c5d3749761df0ad1f7d064d9443197c654a7a6fd3",
+      "derivative_index_sha256": "0114590abe46c8fd939d5b3ffad89414ddeae1446ae18adfceb51e5c016a3a21",
+      "fixed_gradient_inf": 6.226223422715386e-11,
+      "minimum_fixed_eigenvalue": 0.0001612409078099473,
+      "force_N": 1.8587315418434105e-8,
+      "relaxed_force_N": 1.8592718526457346e-8,
+      "linear_force_uncertainty_N": 6.018536779693209e-10,
+      "stiffness_N_per_mm": 1.3391805234578563e-11,
+      "dk_dC_N_per_mm2": 4.681052330258892e-7,
+      "estimated_local_C_offset_mm": -0.00002860853562352274,
+      "estimated_local_r_offset_N": -1.9155996855835956e-16
+    },
+    "G5": {
+      "state_sha256": "c3c9ad4c99bdb97db57ac296baeb0acf252287e4e07a3dd5e7bc4afd207375a6",
+      "x_sha256": "da9346f898c49a62557a6219043a5d6bdc3814ecfc9d87d9297777c3f50d5b72",
+      "source_blocks": 556,
+      "full_H_index_sha256": "df4744a2b5baf267f4d6c03cbcbf6fd674f6c1e82eee84a3b92921421319a4c3",
+      "derivative_index_sha256": "42d3431c73de9979a4d2bca29a7a3dad6f1f66cfd90219224097303ad28d6684",
+      "fixed_gradient_inf": 5.837056510806206e-11,
+      "minimum_fixed_eigenvalue": 0.00016124090833666673,
+      "force_N": 1.85870877365641e-8,
+      "relaxed_force_N": 1.8592719496253267e-8,
+      "linear_force_uncertainty_N": 7.600148697227298e-10,
+      "stiffness_N_per_mm": 1.3378954905698036e-11,
+      "dk_dC_N_per_mm2": 4.6810526228188414e-7,
+      "estimated_local_C_offset_mm": -0.00002858108204227254,
+      "estimated_local_r_offset_N": -1.911925038998101e-16
+    }
+  },
+  "physical_response": {
+    "energy_J": {
+      "G3": 8.916539660122316e-9,
+      "G5": 8.916539617123428e-9,
+      "absolute_difference": 4.2998888067896934e-17,
+      "relative_to_G5": 4.822373915697225e-9,
+      "passes_2pct": true
+    },
+    "membrane_J": {
+      "G3": 1.000979305717459e-9,
+      "G5": 1.0009792594647775e-9,
+      "absolute_difference": 4.625268138273731e-17,
+      "relative_to_G5": 4.6207432317297526e-8,
+      "passes_2pct": true
+    },
+    "bending_J": {
+      "G3": 7.915560354404857e-9,
+      "G5": 7.915560357658651e-9,
+      "absolute_difference": 3.2537943488161394e-18,
+      "relative_to_G5": 4.1106304567154885e-10,
+      "passes_2pct": true
+    },
+    "mid_abs": {
+      "G3": 0.00001386366679277523,
+      "G5": 0.00001386366679277523,
+      "absolute_difference": 0,
+      "relative_to_G5": 0,
+      "passes_2pct": true
+    },
+    "exterior_abs": {
+      "G3": 0.00003919122528403582,
+      "G5": 0.00003919210154557627,
+      "absolute_difference": 8.762615404464416e-10,
+      "relative_to_G5": 0.000022358115688882927,
+      "passes_2pct": true
+    },
+    "interior_abs": {
+      "G3": 0.00004578546321053827,
+      "G5": 0.000045783577964916424,
+      "absolute_difference": 1.8852456218446676e-9,
+      "relative_to_G5": 0.00004117733269534582,
+      "passes_2pct": true
+    }
+  },
+  "status": "positive_measured_local_minimum",
+  "independent_displacement_space_qualified": false,
+  "scope": "Positive radial force at the local minimum on the traced high-amplitude branch, one percent above its M9 plus 24-direction coupled fold. The force interval incorporates the two rules and linearized residuals. The local point corrections estimate the sensitivity to the sampling position. A second thickness side and adjacent displacement-space closure remain separate."
+}
