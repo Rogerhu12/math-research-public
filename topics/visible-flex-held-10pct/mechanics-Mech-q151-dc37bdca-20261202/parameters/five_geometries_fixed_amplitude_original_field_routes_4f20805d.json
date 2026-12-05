@@ -1,0 +1,796 @@
+{
+  "schema": "q151-fixed-amplitude-source-routes-v1",
+  "source_commit": "7292920f73fff8b9999dbd0751e2939a747d70af",
+  "scope": "H150 h=0.1,0.2,0.4,0.8 mm and D150 h=0.6 mm. One original L2 state for each of five fixed phase curves and 25 amplitude controls per body.",
+  "checked_artifact_metadata_utc": "2026-12-05 20:55 UTC (minute precision)",
+  "controls": {
+    "angles_deg": [
+      0,
+      30,
+      45,
+      60,
+      90
+    ],
+    "index_range": [
+      0,
+      24
+    ],
+    "C_over_C0": "1 - i / 24",
+    "natural_A": "Each own 0 degree i=0 uses its natural model with 2985 zero coefficients. Read the prescribed C and body from that same registered CSV.",
+    "coefficients": 2985
+  },
+  "curves": [
+    {
+      "body": "H010",
+      "case_size": "H150",
+      "h_mm": 0.1,
+      "C0_mm": 8.977422205948898,
+      "csv": "results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
+      "bytes": 66302,
+      "sha256": "43b2fea587012011591f285f89917d6da712e6885f58d94836887e1ce1b3ff28",
+      "summary": "results/H150_h010_L2_125_actual_zero_connections_4f20805d.json",
+      "summary_bytes": 9361,
+      "summary_sha256": "750268a46f52acfae4194fa38b22921a71aedfb4b24c5df300f923e14d22421c",
+      "terminal_index": {
+        "path": "results/runs/47294168700/extension-1-H150-h010-five-terminal-connections-from-actual-a60-step8/output/terminal_connections.json",
+        "bytes": 3683,
+        "sha256": "4c59f552528075fab3d98f2ae6d4bf8848f72802e6b6d4f014370ee4c1aac3b9"
+      }
+    },
+    {
+      "body": "H020",
+      "case_size": "H150",
+      "h_mm": 0.2,
+      "C0_mm": 8.977422205948898,
+      "csv": "results/H150_h020_L2_125_actual_zero_connections_4f20805d.csv",
+      "bytes": 65881,
+      "sha256": "eb21773f1239f0d897b13cad9931f04fc465e17fb9049219f344358dd522712e",
+      "summary": "results/H150_h020_L2_125_actual_zero_connections_4f20805d.json",
+      "summary_bytes": 9648,
+      "summary_sha256": "d7d0d9fc96885ec8cec6ae1b6eed60cdc0209bddd99fce46f503c5585a087cc6",
+      "terminal_index": {
+        "path": "results/runs/47341293163/extension-1-H150-h020-five-terminal-connections-from-actual-a60-step30/output/terminal_connections.json",
+        "bytes": 3676,
+        "sha256": "427d94281885247eef38c1de150e0e71409e89c45dbd3eb9450a090464af5e1c"
+      }
+    },
+    {
+      "body": "H040",
+      "case_size": "H150",
+      "h_mm": 0.4,
+      "C0_mm": 8.977422205948898,
+      "csv": "results/H150_h040_L2_125_actual_zero_connections_4f20805d.csv",
+      "bytes": 65177,
+      "sha256": "2d2faf1ac49a2ccadb37a23c7a5e0484a5d52a06952b1c3c7bd540470b562ec9",
+      "summary": "results/H150_h040_L2_125_actual_zero_connections_4f20805d.json",
+      "summary_bytes": 9072,
+      "summary_sha256": "8dc06a8212380458c43a2c67f034def0cac2bf9fbac998bc970fe54fd703e5c5",
+      "terminal_index": {
+        "path": "results/runs/47332887695/extension-1-H150-h040-five-terminal-connections-from-actual-a60-step7/output/terminal_connections.json",
+        "bytes": 3683,
+        "sha256": "bdce8d80bb59aa688db0728ff0120672571228d0a100e1e08a19bcdc9cf2a3cb"
+      }
+    },
+    {
+      "body": "H080",
+      "case_size": "H150",
+      "h_mm": 0.8,
+      "C0_mm": 8.977422205948898,
+      "csv": "results/H150_h080_L2_125_actual_zero_connections_4f20805d.csv",
+      "bytes": 64706,
+      "sha256": "f5f43d4e7bae7ad4d6b2c4e3e75746ae0260191c3f26e26a88fb5f03a7940e0a",
+      "summary": "results/H150_h080_L2_125_actual_zero_connections_4f20805d.json",
+      "summary_bytes": 9209,
+      "summary_sha256": "b8d89ff0677b33e9101a75277d3df5ed15b303be979c7c9049045b20c92fbd56",
+      "terminal_index": {
+        "path": "results/runs/47307763421/extension-1-H150-h080-five-actual-i23-to-own-signed-zero/output/terminal_connections.json",
+        "bytes": 3679,
+        "sha256": "60f387818445aef2d329a7d2463286d6a4899a84763be542de6e53b7200953fa"
+      }
+    },
+    {
+      "body": "D060",
+      "case_size": "D150",
+      "h_mm": 0.6,
+      "C0_mm": 7.422533934205774,
+      "csv": "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.csv",
+      "bytes": 63732,
+      "sha256": "58a66787320dcb6ed0133f9201e41b06de1e78dd660453d6fff8be6b103e238d",
+      "summary": "results/D150_h060_L2_125_own_zero_endpoints_4f20805d.json",
+      "summary_bytes": 5939,
+      "summary_sha256": "2b38d902d95b222a26e8372fe23aa36aeea4a1ca67963468dc7fff5cc5cedbcd",
+      "terminal_index": {
+        "path": "results/D150_h060_actual_zero_connections_received_4f20805d.json",
+        "bytes": 19904,
+        "sha256": "bc1cee3747193fabc79f61ab9ff0fd6d833c532b1811c8dcb3a8a529d7c96cba"
+      }
+    }
+  ],
+  "archives": [
+    {
+      "run": 47213375578,
+      "case": "H150-h010-actual-restored-angles-i3-to12",
+      "artifact": 15787766880,
+      "bytes": 3453115,
+      "sha256": "4107b10bc94d3a6f2508c3f6b5f746e1de4dc798598c5b8c2f4abc00a8b641e2",
+      "expires_at": "2026-12-09T00:15:05Z",
+      "selection": {
+        "bodies": [
+          "H010"
+        ],
+        "angles": [
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          3,
+          12
+        ]
+      },
+      "path_summary_sha256": "80d90da1f882b3b2df1d56556acc9546d6f9f2528793fb76ccdec0f53259b8ea",
+      "source_contract_document_sha256": "5dfede1d84fb657dc92cefcbb236c0f3a1af9f7b5ff543d43169d02d6923cbd3",
+      "original_request": "parameters/amplitude_H150_h010_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+      "original_request_sha256": "0a46f0ce9bdcc4b2e5fcc793557d9f732214fe34887fc1a37b28508edd6fff7a"
+    },
+    {
+      "run": 47214967981,
+      "case": "H150-h010-original-a0-a30-from-i12-to-i23",
+      "artifact": 15786804510,
+      "bytes": 2529588,
+      "sha256": "556d450f2e7b4e16b3047aa5a91d28a68efb7110a74f47127522a76903a661f7",
+      "expires_at": "2026-12-09T00:16:06Z",
+      "selection": {
+        "bodies": [
+          "H010"
+        ],
+        "angles": [
+          0,
+          30
+        ],
+        "index_range": [
+          13,
+          23
+        ]
+      },
+      "path_summary_sha256": "64af6be7f45086dfac1e7ce2393f76cbbae02b8a54c510693f1bb7aade51187f",
+      "source_contract_document_sha256": "f693218d109c9f1768e205ae72fb019f2911f4cf4ac08bc88c243743ab2c9efb",
+      "original_request": "parameters/amplitude_H150_h010_actual_a0_a30_i13_to23_4f20805d.json",
+      "original_request_sha256": "32d4532fee98c288848738ece6a007d3166ea4246a2d1a556538e6102c6410d5"
+    },
+    {
+      "run": 47213375578,
+      "case": "H150-h020-actual-restored-angles-i3-to12",
+      "artifact": 15785427151,
+      "bytes": 1152803,
+      "sha256": "5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+      "expires_at": "2026-12-08T23:30:29Z",
+      "selection": {
+        "bodies": [
+          "H020"
+        ],
+        "angles": [
+          60
+        ],
+        "index_range": [
+          3,
+          12
+        ]
+      },
+      "path_summary_sha256": "8192564518d172f53cfd91d6c339f66974bdd5e2d9b9faeaaf3f99a54623e428",
+      "source_contract_document_sha256": "e433293ac5fb827abafcd97e2545f60664178b2178af504280bcb191bbed9606",
+      "original_request": "parameters/amplitude_H150_h020_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+      "original_request_sha256": "ee1d267905bc9d8afda78db8232b7cc0f444a7f5bf4be847506c7ed26e857315"
+    },
+    {
+      "run": 47238973475,
+      "case": "H150-h010-three-actual-positive-i13-to23",
+      "artifact": 15803522160,
+      "bytes": 3782343,
+      "sha256": "ce7f0bb8ebc2bd2fd96d5f739d221d18336ce662c0d32492925afcec43bb743d",
+      "expires_at": "2026-12-09T02:42:28Z",
+      "selection": {
+        "bodies": [
+          "H010"
+        ],
+        "angles": [
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          13,
+          23
+        ]
+      },
+      "path_summary_sha256": "96c1f4aecb0958878bffd6e1fbfe7280c33540d7c338298e196c4d33b2e35ba3",
+      "source_contract_document_sha256": "7fd7f6e7157f1d328df7e86b7800e5ed3468c16f385e0be61c56385481bb71d6",
+      "original_request": "parameters/amplitude_H150_h010_three_actual_i13_to23_4f20805d.json",
+      "original_request_sha256": "785dbac042da21ef8f4df59203ec95dceded849c6857734434aaf71cc754c309"
+    },
+    {
+      "run": 47232027285,
+      "case": "H150-h020-five-actual-positive-paths-i13-to23",
+      "artifact": 15804785054,
+      "bytes": 6309651,
+      "sha256": "6c768856d1cef906ce08911e834b2a8da4fd89eb546f72396d6cefb6533e0858",
+      "expires_at": "2026-12-09T03:02:17Z",
+      "selection": {
+        "bodies": [
+          "H020"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          13,
+          23
+        ]
+      },
+      "path_summary_sha256": "625bb0a7e945b3cdb78e513e5c7f5bafd686c4f27123b9cd96f0089297a062ec",
+      "source_contract_document_sha256": "4f9747c3ccaecb4eaf2368aadb416854105089ebb491c6e5760170aa87c2c7af",
+      "original_request": "parameters/amplitude_H150_h020_five_actual_i13_to23_4f20805d.json",
+      "original_request_sha256": "6632421de7519abe351b8e22347d7e7441706a26a969826452d72535575463dd"
+    },
+    {
+      "run": 47191054342,
+      "case": "H150-h010-actual-L2-positive-i3-to12",
+      "artifact": 15776552358,
+      "bytes": 2279370,
+      "sha256": "8e1279bfe389303db153b4c50d6f032aa0a6782ec113a0631d71a8bdf0b20e13",
+      "expires_at": "2026-12-08T21:44:03Z",
+      "selection": {
+        "bodies": [
+          "H010"
+        ],
+        "angles": [
+          0,
+          30
+        ],
+        "index_range": [
+          3,
+          12
+        ]
+      },
+      "path_summary_sha256": "74e94e0d8e60fa992722e7a04ae977a1dbbc03fc7e1b26ba6f945b76d0caa6dd",
+      "source_contract_document_sha256": "b1035701154c82816965f8f3f9f9fb5604b6cf64ee178111ac78cf48fbdb3cac",
+      "original_request": "parameters/amplitude_H150_h010_actual_positive_i3_to12_4f20805d.json",
+      "original_request_sha256": "72aefd05474d4eda3d47f0a8279c13e253e27d1f638decf1c12693362ba1570c"
+    },
+    {
+      "run": 47191054342,
+      "case": "H150-h020-actual-L2-positive-i3-to12",
+      "artifact": 15783970709,
+      "bytes": 4558025,
+      "sha256": "d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "expires_at": "2026-12-08T23:10:50Z",
+      "selection": {
+        "bodies": [
+          "H020"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          90
+        ],
+        "index_range": [
+          3,
+          12
+        ]
+      },
+      "path_summary_sha256": "7221f1ff966b52a37bcf2afcb802787155d60c2379d9bda7c5efcc5543b15009",
+      "source_contract_document_sha256": "c2024603e3a7ce80fef457b116e5ea12baba7a376da250717a0e8acddacbd639",
+      "original_request": "parameters/amplitude_H150_h020_actual_positive_i3_to12_4f20805d.json",
+      "original_request_sha256": "b8d2b838d14337fd9d90782904e2f65c1d10154f429c8d81101a55a3ce2f0991"
+    },
+    {
+      "run": 47191054342,
+      "case": "H150-h040_h080-actual-L2-positive-i3-to8",
+      "artifact": 15788083950,
+      "bytes": 6763783,
+      "sha256": "28cd6093a38b8a734d55ef0aa041871e67ee561bc5cebcb85c4178135adf3e60",
+      "expires_at": "2026-12-09T00:34:24Z",
+      "selection": {
+        "bodies": [
+          "H040",
+          "H080"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          3,
+          8
+        ]
+      },
+      "path_summary_sha256": "7d738ac623b502d6526a605125721e014f89cb975d652f3f50a000040bf78d73",
+      "source_contract_document_sha256": "24ed362b6e0cd076be72936408bfbcb91b2f5af795fde2d5139d502aed2860e4",
+      "original_request": "parameters/amplitude_H150_h040_h080_actual_positive_i3_to8_4f20805d.json",
+      "original_request_sha256": "31f3de660316f001b3363d2e676f538327eadbd90d5ccd322f7985880e365e18"
+    },
+    {
+      "run": 47249054908,
+      "case": "H150-h040-a0-a30-a45-actual-i09-to23",
+      "artifact": 15810607008,
+      "bytes": 5111618,
+      "sha256": "c75658af182cd55c622420ae16b3339a25412b886978a074776df31ac4ac1ebf",
+      "expires_at": "2026-12-09T04:55:47Z",
+      "selection": {
+        "bodies": [
+          "H040"
+        ],
+        "angles": [
+          0,
+          30,
+          45
+        ],
+        "index_range": [
+          9,
+          23
+        ]
+      },
+      "path_summary_sha256": "423b3f73d90e5be76de68bfb33eba6733c5d57649009182294730667951bf1b1",
+      "source_contract_document_sha256": "d02d38bcfea04da8e96d96031d13368b716dd9d3eb713bf59b94308307f39a88",
+      "original_request": "parameters/amplitude_H150_h040_a0_a30_a45_actual_i09_to23_4f20805d.json",
+      "original_request_sha256": "d999b5c362e3de712c7f77a7265bf64b31b03274651cb8f2b1691e0892d1cff6"
+    },
+    {
+      "run": 47249054908,
+      "case": "H150-h040-a60-a90-actual-i09-to23",
+      "artifact": 15815954287,
+      "bytes": 3437255,
+      "sha256": "7d1cb9d29a15737584a66eef7be0e96be93143dd750fdb342a4b5878df784d5c",
+      "expires_at": "2026-12-09T06:45:17Z",
+      "selection": {
+        "bodies": [
+          "H040"
+        ],
+        "angles": [
+          60,
+          90
+        ],
+        "index_range": [
+          9,
+          23
+        ]
+      },
+      "path_summary_sha256": "cb633826e7901f9896aedc2c69056b2995a49142f261b3efff96dd454cb18a42",
+      "source_contract_document_sha256": "a0acb28f811f249ae973084e53cbba5b03faba7e9764363762b4dd0d9b59f77c",
+      "original_request": "parameters/amplitude_H150_h040_a60_a90_actual_i09_to23_4f20805d.json",
+      "original_request_sha256": "f527c32d4e7baade7fb38a03219b88d4627d0d9f2f5c96bc439d3844575fb4f3"
+    },
+    {
+      "run": 47249054908,
+      "case": "H150-h080-a0-a30-a45-actual-i09-to23",
+      "artifact": 15826611657,
+      "bytes": 5095515,
+      "sha256": "bc253455ed335be73d7f637fad4baf08e057b046b6020d3a1aeeaa1d47f4a286",
+      "expires_at": "2026-12-09T09:18:44Z",
+      "selection": {
+        "bodies": [
+          "H080"
+        ],
+        "angles": [
+          0,
+          30,
+          45
+        ],
+        "index_range": [
+          9,
+          23
+        ]
+      },
+      "path_summary_sha256": "d91c8e425f526611548d8ede180f4da862744b97d23edd499087c1626d4f43cb",
+      "source_contract_document_sha256": "c23b47a1a85ba670aacf993f5f88d69c4af217989396da21f5bccc83d873328a",
+      "original_request": "parameters/amplitude_H150_h080_a0_a30_a45_actual_i09_to23_4f20805d.json",
+      "original_request_sha256": "f2c2744a72e539e90cd58968867bd18b47e148fa90cc8f51ca3118948dc05779"
+    },
+    {
+      "run": 47249054908,
+      "case": "H150-h080-a60-a90-actual-i09-to23",
+      "artifact": 15823978901,
+      "bytes": 3416346,
+      "sha256": "f4db2566d9904ef2c2560b7f662f0893c2e6fed55aa49f0e5c33c201af87e85e",
+      "expires_at": "2026-12-09T08:49:01Z",
+      "selection": {
+        "bodies": [
+          "H080"
+        ],
+        "angles": [
+          60,
+          90
+        ],
+        "index_range": [
+          9,
+          23
+        ]
+      },
+      "path_summary_sha256": "fd368ef5273896cb7ab9d7aa0f7de438a35d3d851cec0fa341e6cd2c460c1fc7",
+      "source_contract_document_sha256": "7df621eab933e95c505473ebfe108b51b167278a70e40e4f45bb22bb6dc29163",
+      "original_request": "parameters/amplitude_H150_h080_a60_a90_actual_i09_to23_4f20805d.json",
+      "original_request_sha256": "de80f48319c7c0efdf7af799c70c4664e8d337bbce72776f0f25348527da2053"
+    },
+    {
+      "run": 47156224346,
+      "case": "D150-L2-actual-amplitude-five-angles-i1-to3",
+      "artifact": 15757740124,
+      "bytes": 1321547,
+      "sha256": "7f6f863b5891af111c19bd707af271f520f0a427a703192ce6c0668dba6fc307",
+      "expires_at": "2026-12-08T17:56:09Z",
+      "selection": {
+        "bodies": [
+          "D060"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          1,
+          3
+        ]
+      },
+      "path_summary_sha256": "c016c609cac46f80808ab73497dcf39ad965d5ab6d895225d383e45406de6d01",
+      "original_request": "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+      "original_request_sha256": "84ad1cddde2b7cc602bbcd4c309ab14d6c37011c3adc211956835e634740cd1d",
+      "manifest_sha256": "9291c19b7b70be4badc8c3198f87b2dd9c77c7c188430e020ecfd31c4df867a7"
+    },
+    {
+      "run": 47170403207,
+      "case": "D150-L2-actual-positive-i4-to23-a0-a30-a45",
+      "artifact": 15776630708,
+      "bytes": 6771536,
+      "sha256": "cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+      "expires_at": "2026-12-08T21:27:45Z",
+      "selection": {
+        "bodies": [
+          "D060"
+        ],
+        "angles": [
+          0,
+          30,
+          45
+        ],
+        "index_range": [
+          4,
+          23
+        ]
+      },
+      "path_summary_sha256": "5f816ee2f43799d77c639b94cd3f51f8fe7a54565fa2f37d21a7a2a2d10eaf57",
+      "original_request": "parameters/amplitude_D150_actual_secant_i3_to_i23_a0_a30_a45_4f20805d.json",
+      "original_request_sha256": "a5954f4c1db312fc9d6fc3c84b4fcefa5a83b28858cdf1b4f8a6b7e4b6904eaf",
+      "manifest_sha256": "00ba12c9003bd1fb46490b69b9bc6e31fdd57c2a55ecb7f3bb6522a35f121fdb"
+    },
+    {
+      "run": 47170403207,
+      "case": "D150-L2-actual-positive-i4-to23-a60-a90",
+      "artifact": 15778940489,
+      "bytes": 4560432,
+      "sha256": "5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce",
+      "expires_at": "2026-12-08T22:02:08Z",
+      "selection": {
+        "bodies": [
+          "D060"
+        ],
+        "angles": [
+          60,
+          90
+        ],
+        "index_range": [
+          4,
+          23
+        ]
+      },
+      "path_summary_sha256": "79fc0623ecbb04cd433f9eef3b846ae1101f7fa5d87c72073f415b8125b43ba5",
+      "original_request": "parameters/amplitude_D150_actual_secant_i3_to_i23_a60_a90_4f20805d.json",
+      "original_request_sha256": "6c744615db3d8166ce646bf2c5d7f67f11580652682ee8cd36dcdbdd1789da06",
+      "manifest_sha256": "f29afe2dff9baa195d69390ca91eb1ce994f72224d4730dba5571501b2424187"
+    },
+    {
+      "run": 47191054342,
+      "case": "H150-four-L2-actual-i1-budget-fields-to-i2",
+      "artifact": 15775370922,
+      "bytes": 3657852,
+      "sha256": "6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "expires_at": "2026-12-08T21:27:49Z",
+      "selection": {
+        "bodies": [
+          "H010",
+          "H020",
+          "H040",
+          "H080"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          1,
+          2
+        ]
+      },
+      "path_summary_sha256": "89a8d0eb47e452c32ceb41f05bc164322cfe82e1d4acfb5b7679720aaa6662ee",
+      "original_request": "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
+      "original_request_sha256": "9ef30574a80f46887992dee873a89b906712713e5169696033799cff7da16aab",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352"
+    },
+    {
+      "run": 47136847566,
+      "case": "H150-L2-actual-fixed-full-a30-45-60-90",
+      "artifact": 15747388747,
+      "bytes": 1407008,
+      "sha256": "3057101aa92ced1e1cea1bb976d0f8da7551867437c1ea4f711fdd00649b1e32",
+      "expires_at": "2026-12-08T16:27:11Z",
+      "selection": {
+        "bodies": [
+          "H010",
+          "H020",
+          "H040",
+          "H080"
+        ],
+        "angles": [
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          0,
+          0
+        ]
+      },
+      "full_endpoint_receipt": {
+        "path": "results/free_shell_H150_four_thickness_16_actual_full_endpoints_4f20805d.json",
+        "bytes": 44354,
+        "sha256": "f704d4de07e460478d8145922dd283bbb868d1f911c7e009efa6200f6c0a5ad3",
+        "field_path": "states[].actual_L2_field"
+      },
+      "manifest_sha256": "0b37f64d25608cfe49d40f4addc9ac44407495ebf876f56e395383beb0045190",
+      "path_summary_sha256": "b3693af1233db17a2c74385825dff8c97e9060b5d1e1a4811231c9ae4f206fc5"
+    },
+    {
+      "run": 47136847566,
+      "case": "D150-L2-actual-fixed-full-a30-45-60-90",
+      "artifact": 15747771504,
+      "bytes": 356655,
+      "sha256": "0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf",
+      "expires_at": "2026-12-08T16:11:53Z",
+      "selection": {
+        "bodies": [
+          "D060"
+        ],
+        "angles": [
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          0,
+          0
+        ]
+      },
+      "full_endpoint_receipt": {
+        "path": "results/amplitude_D150_h060_four_actual_L2_full_anchors_received_4f20805d.json",
+        "bytes": 14654,
+        "sha256": "c06ca4bde6e8f6ab1601623dd688d01c93d8473b3d2b7301282104c5997f07ca",
+        "field_path": "actual_points[label].field"
+      },
+      "manifest_sha256": "035782fa177c5c61b51de581a79b2d1240ac8328ef3af93274aa8e215b48af73",
+      "path_summary_sha256": "4ab9d5d2d315f3870ac1c846a75f0dc21aa94c08241dd7c5f9038c3d8ba6b532"
+    },
+    {
+      "run": 47294168700,
+      "case": "H150-h010-five-terminal-connections-from-actual-a60-step8",
+      "artifact": 15839405560,
+      "bytes": 14383696,
+      "sha256": "2c06e0a0cf85ec6914673ce763425e2c7792a6e57e17ff2356f7e00db2f02e33",
+      "expires_at": "2026-12-09T11:50:06Z",
+      "selection": {
+        "bodies": [
+          "H010"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          24,
+          24
+        ]
+      },
+      "terminal_index_sha256": "4c59f552528075fab3d98f2ae6d4bf8848f72802e6b6d4f014370ee4c1aac3b9"
+    },
+    {
+      "run": 47341293163,
+      "case": "H150-h020-five-terminal-connections-from-actual-a60-step30",
+      "artifact": 15868911016,
+      "bytes": 14383628,
+      "sha256": "bb0a46246dd05377138cc0feca741e197508d92b93bc2cdddccf30a6199a2306",
+      "expires_at": "2026-12-09T17:20:40Z",
+      "selection": {
+        "bodies": [
+          "H020"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          24,
+          24
+        ]
+      },
+      "terminal_index_sha256": "427d94281885247eef38c1de150e0e71409e89c45dbd3eb9450a090464af5e1c"
+    },
+    {
+      "run": 47332887695,
+      "case": "H150-h040-five-terminal-connections-from-actual-a60-step7",
+      "artifact": 15849588802,
+      "bytes": 14379104,
+      "sha256": "c568e65d57967fe1456b8ff59d2f1ff94d3a9d6ee4c450c04f63f7567df15af9",
+      "expires_at": "2026-12-09T14:15:34Z",
+      "selection": {
+        "bodies": [
+          "H040"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          24,
+          24
+        ]
+      },
+      "terminal_index_sha256": "bdce8d80bb59aa688db0728ff0120672571228d0a100e1e08a19bcdc9cf2a3cb"
+    },
+    {
+      "run": 47307763421,
+      "case": "H150-h080-five-actual-i23-to-own-signed-zero",
+      "artifact": 15829171667,
+      "bytes": 457196,
+      "sha256": "2ad88fb3285fb975c7274f62e815e05ca1caa847b760fb56bd659bddb2847fb6",
+      "expires_at": "2026-12-09T09:58:43Z",
+      "selection": {
+        "bodies": [
+          "H080"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          24,
+          24
+        ]
+      },
+      "terminal_index_sha256": "60f387818445aef2d329a7d2463286d6a4899a84763be542de6e53b7200953fa"
+    },
+    {
+      "run": 47304670579,
+      "case": "D150-five-actual-terminal-connections-from-saved-a90-step13",
+      "artifact": 15831570694,
+      "bytes": 14577695,
+      "sha256": "dca07a5e24ec5c630109cf52ddbb051f12f184d0b4ba42cdd21ad7e9b755aa6a",
+      "expires_at": "2026-12-09T10:26:39Z",
+      "selection": {
+        "bodies": [
+          "D060"
+        ],
+        "angles": [
+          0,
+          30,
+          45,
+          60,
+          90
+        ],
+        "index_range": [
+          24,
+          24
+        ]
+      },
+      "terminal_index_sha256": "bc1cee3747193fabc79f61ab9ff0fd6d833c532b1811c8dcb3a8a529d7c96cba"
+    }
+  ],
+  "positive_route_registers": [
+    {
+      "body": "H010/H020",
+      "path": "parameters/H150_h010_h020_original48_120_positive_each_4f20805d.json",
+      "sha256": "7f77d0d13273526f31824389fb10542376be0a0b6ae56d0b90f8bd4bd0d9f0ba"
+    },
+    {
+      "body": "H040",
+      "path": "parameters/H150_h040_original48_five_measured_positive_paths_4f20805d.json",
+      "sha256": "4b0b1a09f7d3759bc18aad23eaa764cbe9e29c0f94b612e3985ea4c99ab537ce"
+    },
+    {
+      "body": "H080",
+      "path": "parameters/H150_h080_original48_five_measured_positive_paths_4f20805d.json",
+      "sha256": "6e64805e4b6cbb5af715b5108ccb8e3e6f448bdadb88b43605869c2b35c0ca4c"
+    },
+    {
+      "body": "D060",
+      "path": "parameters/D150_original48_120_positive_fixed_amplitudes_4f20805d.json",
+      "source_commit": "7292920f73fff8b9999dbd0751e2939a747d70af"
+    }
+  ],
+  "source_workers": [
+    {
+      "path": "scripts/amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "bytes": 13234,
+      "sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff"
+    },
+    {
+      "path": "scripts/amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "bytes": 7878,
+      "sha256": "a29a43061d9ce6476e2e9e1e536ac51857aaef16b1a808f7f1cb0dd64b5c956c"
+    },
+    {
+      "path": "scripts/amplitude_curve_controls_and_source_fields_4f20805d.py",
+      "bytes": 8119,
+      "sha256": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4"
+    },
+    {
+      "path": "scripts/amplitude_multithickness_source_corrector_4f20805d.py",
+      "bytes": 7161,
+      "sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8"
+    }
+  ],
+  "interior_member_example": {
+    "run": 47191054342,
+    "case": "H150-h010-actual-L2-positive-i3-to12",
+    "label": "H150_h010-a30-i05",
+    "point_result": "points/H150_h010-a30-i05/point_result.json",
+    "field": {
+      "member": "points/H150_h010-a30-i05/states/31417fdcd52be6f8cb2b46910015d4a925ed3517a1b2e5098c3cf8c97f41fbd0.npz",
+      "x_sha256": "31417fdcd52be6f8cb2b46910015d4a925ed3517a1b2e5098c3cf8c97f41fbd0",
+      "npz_sha256": "68898d4f9177af243eced3a8a62700dc72cafe63416da5a7c6db52750cfd5b1f",
+      "iteration": 39
+    },
+    "prior": {
+      "kind": "previous_same_material_equilibrium",
+      "field": {
+        "member": "points/H150_h010-a30-i04/states/5c720f5d5c757a173e6ad6e5e5d0a21c42d18b53f9c860f4184855486c4aba12.npz",
+        "x_sha256": "5c720f5d5c757a173e6ad6e5e5d0a21c42d18b53f9c860f4184855486c4aba12",
+        "npz_sha256": "75413b52a644261f09fc52d7f7264fa0816d215fd76abbeab2dff03abeef43cf",
+        "iteration": 40
+      },
+      "own_case": "H150_h010-a30-i04"
+    },
+    "source_blocks": 556
+  },
+  "member_resolution": {
+    "positive": "Read the own manifest and archive, check archive bytes and SHA256. Match the output by point document SHA256, own case/degree/index, coefficients SHA256, original signed C and predecessor. For the stepwise producer, point_result.field.member and npz_sha256 address the numerical field. Terminal connections and full endpoints have their own registered result and member naming.",
+    "G5": "In the stepwise positive producer, match G5_corrected/<signature>/cursor.json to the actual x and h. The nested signature binds source contract, grid geometry and rule. Use its complete 556-block source_block_556.npz and verify member SHA, shape, dtype, finite full gradient, stored 27 moments and block count.",
+    "G3": "G3_predictors was evaluated before correction. Reuse the complete 328-block vector only when the field SHA and contract are identical to the final state. sample_witness stores sampled jets and pose, not a full coefficient gradient. If the final-state vector is missing, evaluate that source at the actual recovered field and save its vector for the new material comparison.",
+    "archive_availability": "Artifact identity, size, digest and expiration were read from GitHub Actions. This inventory opens the exact small source tables. It does not certify that every binary member has been extracted. Use authenticated artifact storage or independently hash-matched retained bytes before the stated expiration."
+  }
+}
