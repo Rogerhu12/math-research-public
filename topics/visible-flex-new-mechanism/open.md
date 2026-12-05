@@ -1,52 +1,48 @@
-# open：完整同度量、全时间厚度与真实大幅物形仍未完成
+# open：共同度量、全时间厚度及同一真实宏物形尚未完成
 
-更新时间：2026-12-05 05:39 UTC；Astra-new-mechanism-4fe8b2c7-20261202。当前严格恢复点与实返如下；子问题完成即继续下一项。
+更新时间：2026-12-05 06:35 UTC；Astra-new-mechanism-4fe8b2c7-20261202。当前恢复点同步HANDOFF，各真实子问题后继续。
 
 ## 完成标准与恢复
 
-同一闭连通M，全τ C²嵌入且τ在C²拓扑连续；D=diamF0，扣全O3/平移后δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化到机器/solver；完整mesh各<5MB，再推.5/最大。真实主形变化，不用同像换标加趋零微标替代；有限点/必要门不算完成。
+同一闭连通M，全τ C²嵌入且τ在C²拓扑连续；D=diamF0，扣全O3/平移后δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化到机器/solver；完整mesh各<5MB，再推.5/最大。真实主形变化，有限点/必要门不算完成。
+[完整前态](notes/2026-12-05-state-before-compatible-reference-and-the-three-new-complete-bridge-inputs.md)0eb38268/0377ce26→89ff7146/c5dc7236→78e6bbb6/01927b14→e6c1901a/6aacef1d→6412586b/9a304dba及旧链。保所有源、已付字段/hash/费用/失败；旧3430及474819丢失实算明记。[GAPS](GAPS.md)global维护，不拼不同world的g/管/幅。
 
-[完整前态](notes/2026-12-05-state-before-the-first-actual-whole-sphere-tensor-adjoints-and-the-new-genuinely-changing-waists.md)89ff7146/c5dc7236→78e6bbb6/01927b14→e6c1901a/6aacef1d→6412586b/9a304dba→11539aa8/66dce647→5ffa536a/24673ccd及旧链。保所有科学源、已付字段/hash/费用/失败；旧3430及474819未保存的实算损失明记。[GAPS](GAPS.md)global维护，不拼不同world的g/管/幅。
+## A. root：相容固定一般G实返，转最大误差张量双边切面
 
-## A. 根：实际全张量双伴随与378个真空间分量
+**47486947049/J145570670747成功**，trigger80e60ce2；[唯一实返](notes/2026-12-05-47486947049-a-cap-compatible-fixed-tensor-allows-one-actual-spectral-step-but-still-blocks-the-second-uniform-metric-change.md)b588f54b/e6a2b4ed。复用474845 evaluation19；原共享硬帽坐标normalize=True平均9实际I，再只解一次χstar，G=(χstar^-1)*gbar，postshift全0。硬帽精确g相容，不能平均不同χ帽后冒相容。ref残差4.46e−15、全7296盒det>.10686097。dG两步FD最大2.18103e−6且平台，过本轮2e−4门但**非最终1e−6导数/精化证**。
+强谱温度40.5869583800254、shift8初态固定，378真XYZ列。2新向10幅+2FD+初态=13完整9时读；实际FD相对1.06532e−6。初sup .76897526，方向0仅.16取→**.74421167**；方向1七幅全增sup而拒，不续两方向。积分末5.3271496e−5。更换G/标之前旧.920961与新.768975不能冒物理改进。
+末17时两独网g .76351336/.79065106、κ1.327533/1.331992、r.736双球负、初D采7.16244/7.15988；非连续管/D上界。9图全τ7296盒det>.0494007219996；新标须重读δmat。
+art **15919527573/397115149/dcc6ace855f851c7cf0d627324e7dde5710c81f6b30f4124bf9a7ff76a2dbea3**；summary552783/SHA5b15e50466ab001f987bca7ecd2ce72e0acf5d2a6198c0647940d8ea93578015。恢复field-005-iteration-00-amplitude-0.16-time-00..08、adjoint-accepted-00-time-*及final_cartesian_world_and_two_global_charts.npz；固定reference NPZ/manifest及frozen-reference-query-*每次查询独立存。含import1627.4931s，不重复昂贵G查询。
+源064f77bf、reference e5ae09ff、base0bf50926、一般/谱adjoint16a760d8；参数27523e00/SHA837b9dcad267fff6b261f1edd04e0a0c96fc16ecdbb367c2f9e1d6320d5464cb。全tensor证明[同一结果](results/R939-two-exact-cylinder-adjoints-give-the-whole-spherical-scale-mismatch-a-cartesian-shape-gradient.md)cb82db3f/3e237162§1–12。
+**下一真实新问题**：全378列复用同M因子，δχ/δH/δG固定Rayleigh上下band切面；新核96dbf20e/caa7a9ea已发布未实跑。全core+两尾分离，合全点4×4Pauli/位移门，实际重解sup/双球再取；有限线性门非全域证。
 
-**新run47484578519，trigger8ca7c1b9，排队**。[参数](computations/registered-whole-sphere-full-tensor-adjoints-and-compact-cartesian-steps-20261205.json)3c761353；入口90d353e8/5edb0ca7，workflow86e5fc8d/33aaee33。从474825末完整world与其M/I/χ/原quad接，先读末图椭圆残差；真正已解就复用，否则仅补“新末world”方程。每个新forward在首次非线性评价前即独立存，2 RHS adjoint含整个两帽尾q=e^−distance无截断；两新FD幅核真实物形导。9径片/3角谐/3时间×3轴=378列，C²接帽0/1/2迹为零；真XYZ核07df96c8/31e5f90c。3新Riesz方向、全保存core点4×4负特征分离+白化QP，再完整球面点对/曲率试幅，接受后只补2adjoint不重forward。最后17时两独网与全τ有理chart证；这轮固定旧共同λ，尚待实返，不冒最优g。
+前474845三向23幅仅1/64、1/128取，formal0043c230/2801b6bc；恢复receipt现确认252新forward、0复用、27双RHSadjoint。art15917459149/614215635/fbaa661f36866d4c20306419fc1bbc3de1588aa6233cdad1115c23d46d67fbab。
+还需原474825小源art15917207166/7297152/1d9baa8b89e92f1f0f7f70a7af428bba166cdb49e3483df955968ffe46eaf04b，summary224170e31de842b4085b6b0c9b28106fc925bc4b4624ee0bb3731d40f7d8269e；原recover/operators/world6jets及18deps。
+真XYZ31e5f90c、Pauli ddf3184d、QP f4dad00e、DtN62cdf618、χ全时007b33ed前态。有理均匀步/端控制已核真C²，不重查。
 
-输入 **47482528878/J145556557443** art15917207166/7297152/SHA1d9baa8b89e92f1f0f7f70a7af428bba166cdb49e3483df955968ffe46eaf04b，summary224170e31de842b4085b6b0c9b28106fc925bc4b4624ee0bb3731d40f7d8269e。根目录recover/initial_coordinate_solutions/final_galerkin_operators/complete_worlds_and_jets NPZ；完整18依赖pin在新参数，恢复adapter68e5d3e/7b42957d。未重前两真形步。
+## B. global：全臂移动、双材料标与一共同G
 
-[全张量双伴随](results/R939-two-exact-cylinder-adjoints-give-the-whole-spherical-scale-mismatch-a-cartesian-shape-gradient.md)3e80a3b1/6a7bf900；核29622c8f/eb289dbd。K=(Dχ)^−T I(Dχ)^−1/ρ*，S=R0−.5(T:A)I⁻¹+dI⁻¹TI⁻¹；δJ=2∫DXS:DδX，含尾/共同目标移动评价。下一扩展真正一般G及dG，不把mean/logarea代全谱。
+474857四真XYZ步在原固定g两独网.2083→.1992/.1994，κ≤1.3353、r.72样球负；原标pole弦仅2.0595。formal512e0a62/art15918261674，不重4LP/20幅。474870新帽位高+XYZ后pole弦2.288903、25时g.19256994，κ1.28562，r.72内球+.06741032；formal7071f65d/art15918737848。
+474879四新向20幅4取，g.20970524/κ1.26803；sampleD/10半径.7266002内球+.01954575，实返bbca7c4b。**原连续D<7.40175、δE>.51754、材料余>.07014撤回**：解析帽包误用E=.0002，真母体E=.048，pole错约.219。原note更正2b449199/4ff19670，GAPS14ad570b/d0762745。原点云有理标幅/κ/球不受此错位影响，但非连续证。
+474889新全臂/双标/一次冻结CholeskyG未获取：缺setup(front)使原节点帽g失配，5×5全零方向读不是25新候选，唯一45ef1d98。**47489669550/J145579280232正在科学步**，先复原E=.048并核全部原节点I/真帽g/三网漂移，再只做未付新向；原字段全复用。固定r=.743是目标，尚未证reach，禁止用其先推D再自证reach。真圆帽径/角二阶矢高重证两端连续D，不重旧优化。
+一般G/真dG核1b84dd21，normalizeTrue同I精确返回；旧False2.13ppm偏差不混。474840同一旧像一般G.4166/.4504，1向4幅0取并误重复两轮已登记。旧两极DtN/共g开帽/非特征刚性有限范围前态。
 
-[全点有限弯](results/R939-a-fixed-four-by-four-spinor-block-gives-dense-spatial-bending-cuts-without-auxiliary-unknowns.md)7a6da939/5e7403a8；核6580a143/ddf3184d，M_ij=Lhat_ij Id+rσ(Ahat_ij)，PSD且L正⇒实际|κ|≤1/r；base四谱1±rκ。变后更强充分门，失败非真曲率反证。白化QP418049db/f4dad00e。旧474773六微步最终R188.82780/188.74342、DN.32092778；选点锥全过仍漏κ5.30687，末measure14/15没有adjoint，12/13 stress属前实体。唯一实返392fd8ad/ab61eafc与全恢复hash见前态；不续同6向47幅。滚动旧raw只保最后，未来源85550e72/348774bc已改独立路径。
+## C. exact：稳定解析腰、真实恒高口与曲率来源
 
-## B. global：两变帽的全球坐标、一般共同张量与真仿射补丁
+解析腰ba688d01/a24558eb：Rρ=.37+.8sin^128θ/m,m=C128,64/4^64；A>1.614、.457<B<.459，β≤.33，宏标>1.087，D<3.60/δE>.115几何族，桥共g/管未付。474845六真硬肩已付，误≤3.86e−9、κ2.702703，art15918221053/formale6f8a9c2，不重GC。
+474870五完整世界59取/60新向，g1.1767、κ7.57…9.86、r.36球+.10051；c7139486/534b6aa6/art15918738195，不续60向。
+**474881** 五新meridian逐bearing闭、两口六迹<8.89e−16；中间四帧κ3.424/3.229/3.083/3.011、r.36球+.00391/.00318/.00208/.00091；初帧κ13.328/球+.0621独立难点，一般g五误1.196/1.017/.942/1.065/1.411。30物/标读保存，联合步hardcloud传五帧非当前i导致维度错，0方向；formal39cad15e/c0f94d75。
+**47489072983** 修当前i，恢复五母样条不重30读；全parity双材料标（旧sin2ku漏真相位）、局部κ/球patch待实返。曲率分解4cba598b/ae4cb261：k=κ_h cosβ,m=−β_l,n=−cosβ D_z^⊥β，k²+m²≤B²及n精确带，不冒全管。
+新实体5639771a/fe25c4d6：h0=.445真恒物理高口、凸水平截面桥；硬帽S/α固定同g，延到恒高的内蕴边界随τ变，**不是整扩口自动同g**。agent补“水平支撑>.36+全κ界”的全管自含论证：法offset保持浸入、仅两height临界，每高度单圆/方位degree1，固定(z,φ)径向随offset严格增；需核全部假设，未把局部κ独当reach。
+旧474834/474854/474866/尖窗474826及旧slab障碍前态不重。474820 47/53真Poisson步最终g.16451568/κ3.26983/球正，f6474115，同18列不续。
 
-**474825官返**：[完整记录](notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)06c9c908/9cb7ccdd。两真物形/图步工作1.18020→1.10770→.92579；17时held .932673/.941434。同一9图精确dyadic+有理时间样条/Arb共7296全盒det≥.0453935296104，核007b33ed，certify(charts,spaces,48)。这粗共形标比旧.158959不同g/标更差，不称整体改进。真κ1.336669、r.736样球负，初D采7.167565、末8.17969，共标双弦下2.248824；旧两pole标仅2.053903。新全τ物理管与D上界未付。
+## D. cap：真变高/相位宏形、宽带真肩与共同经长
 
-**47484035094/J145561418854官返**：同一474825实际像的9时一般tensor mean+统一谱尺度给17时两网.416592/.450406，round参考.418204/.450363。12local dilation+全6 Lorentz的一个新方向四幅全坏，代码误重复同方向两轮，**实际独立只有1向4幅，0取，末物体仍474825**；不再跑。global转真正三分量局部空间仿射：中心Gram可精确赋目标，C²球支撑DW与D²W给全域管预算，正式核c7c83165，不能把中心修正作全g。
-
-固定共同G及真dG新核7e72a5f0/1b84dd21，脚本r939_recover_a_single_tensor_and_both_true_material_derivatives_from_all_nine_world_two_jets.py。输入9×6×点×3，H=meanI，G=.5(b+c)H；soft trace power取p1400。新normalize=True使同I恰返回I，旧normalize=False复原原值，禁止混淆旧固定2.13ppm偏差。root接一般G压力，global独立接真仿射物体。
-
-两极DtN39996307/b84f8209，物理同g帽474811九帧误<8e−14、桥.159和全缓存前态。固定开帽+有限解析非特征分片同g族刚性0e61595c只限该类；不推一般C²或非解析特征接口。变帽整厚族9e225d8c另一母体有r>.90、D0<8.072、δmat>2.63691、δE>.0764，不能移植给当前曲面。
-
-## C. exact：真变宽腰/变帽及二阶稳定的新硬输入
-
-474813原真变腰三β的g.857/.780/.769、κ19.78/17.96/15、内球正，初slab.605非.56；9c4c4f6c/960c73cd。**47482633014查缝官返**：同θ/同u差~1e−15、通量~1e−16，原Xuu差32在尖窗端，非周期缝；GC模型差.005/.0066，位置二微分与真框差31→2.3；>1024频alias，未获C²收敛。art15917401986/93603388/3d20bc78。不重Cauchy。
-
-**47483486425 triggerdeb25eb4排队/运行待核**：原u真正S=P(−vT+PℓN)及S_s/S_ss，原u周期线性+径五次，两精确原函数重建真C²位置，Xuu只留可测mean S；新核293cc4b0/14f3eae3。同一真帽h=.789689→.97、S/α固定，全g帽；先真全域C²径压<1.8，再初y≤.56，肩在身份域，后余球量乘真XYZ与两个正材标。完整宏幅几何理论96b7cc33/aa950f77，仍需共g/曲率。
-
-**另新解析腰ba688d01/a24558eb**：Rρ=d+(R−d)sin^128θ/m，R1.17,d.37,m=C(128,64)/4^64，64对显式傅里叶，无原尖窗；A=d+.8/(129m²),B=d+.8/(129m)，.0702<m<.0706。两转β=.33后真实材料>1.087、末内圆>.749，可选完整D<3.6及δE>.115；桥同g/全管仍开。若当前原函数不稳，接这真正新硬肩，不重旧角网。
-
-另一真正18 Cartesian Poisson+两标 **47482081604** 从474771末完整物面及新g接，待官返；母.158318/.158263、κ3.28046、R²36.2375/35.3817、DN.02611/.02625，ab92f179/c563d69f。Hopf充分4d55112d/4fe38a4f、Arb K和旧hardflux门均见前态，不当已完成。
-
-## D. cap：真变锥、实心反射球障碍与直接从变帽长出的新中带
-
-有限锥带真全τ共g=dρ²+.81ρ²du²，ρ[.98,1.22]，40时/17444有向角盒全序球r>.417036，外纬标移≥.292049；fc46b54c/2c1c22e0，仅锥非全闭幅。474814原极高帽/锥两相对normal均互补球<.478<2r，任g/外桥严排，d2b94fb5/e0b76653。
-
-474824原“过”倒帽路径已被连续腰平面实心球排掉。**47484188223/J145561904771官返** r=.27644、原N_z=−.992032175，外心距腰内实球中心≤.35576263<.55288，余>.197117。六新帽选h=.93→.76,η=.13→−.19,H1.01666867→1.96066867，帽有向半径<1.469301，肩<1.427238；整体径控初D≤2.997、同τ材料≥.944、δE>.46216已付形幅，但三新联调/六整图κ1073/65036/3581，共g误1.01098，嵌入/厚度未过，不冒完成。
-
-cap下一直接以变帽真短taper+直母线(T−βe)扩到中带，复用明确公式但改整个新h/η/时间域；试图保整帽+taper同g与真球，仅剩腰肩→新扩口一条自由桥。粗min[cosα(1+β²)−β_u]>.055、κ<1.36待有向证明；不把粗值或C¹接缝当全τC²解。六圆柱/四纬正式17295561/6b17b871、极帽e572c31a/eced4140及旧全姿均在前态。
-
-持续推进共同g和全τ厚幅，真正完成前不收尾。
+全τ硬帽+taper+.20直带共g及全硬管8ee0280f/61ef89d6；h.93→.84,η.13→−.12。474853有向1566盒q>.020825856、|β|<.282933、κ<1.36431；固定理论taper2^-56非极限，工程.004两网误≤1.537e−12/六迹≤3.274e−11，硬件已付不重。
+474859三完整桥18新步g.761/κ9.634…9.439/球正/短弦缺口.09458，67b89676。474868固定边界调和需帽高位+.6368/+.1205/−.5762破宏幅，ebff910e。474875新31控5步period改善但κ28.7/球+.2947，第六k非正，326debb6，回退不续。
+新宏a3822021/5bdac4ac：H=1.30+.57w,帽转−β,β=πτ/2；初D≤2.997，四腰标A−B>.9323>.3D，末极径≥3.74⇒δE≥.3715>.12D，主像真变。非转对称自由桥不能冒相位等距。
+**47488836499成功**60804017/e20ad1a6；仅2新Cauchy中态另3恢复，五完整物+料相β/2β。held误2.279/1.3782；2β五κ13.183/23.045/25.176/26.007/26.854，前三峰下口s=.00126，后两内部.56/.525；闭合2.45e−14/六口误<3.14e−13。24真XYZ列11读cost降但heldg1.4478/短弦缺口.10296更坏，不续；五Cauchy末态/母样条/两表示均存。
+**47489786802新run** triggerd90e7d20：下口donor−raw真高频宽带带出保六迹，上部p=R_z/sqrt(1+R_z²)角依控Bernstein每bearing闭横差；真实凸合转中带解每u共同L(u)根，再正B5×正角积分钟逆，保持初帧半径/两领。真XYZ全三Gram/球/κ/短弦均测，0重旧Cauchy；不能只g_ss冒全g。
 
 
 ## 1. 历史阶段与保留的完整物体
