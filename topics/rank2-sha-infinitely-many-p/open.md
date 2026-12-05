@@ -109,3 +109,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1157 后的同对象缺口
 
 [同一列约分后分子的分裂与惰性中央整除](results/R1157-the-same-reduced-numerators-at-split-and-inert-primes.md) 已登记。原 $B_n=[z^{6n}]S/[z^{6n}]H_3$ 全部非零；两种约化的门落在同一约分后分子。保底权积的对数为 $(6+o(1))N\log N$，whole 失败再付同阶权积。尚缺该同一分子的严格高度节省。 主目标仍要求无穷多个不同研究素数上整个通常初级群有限。
+
+
+## R1158 后的同对象缺口
+
+[每个偶数进位长度上的原惰性精确内容](results/R1158-the-exact-inert-content-at-every-even-digit-length.md) 已登记。对每个惰性 $q>17$，在 $N=q^{2a}$ 精确得到 $v_q(\operatorname{cont}A_N)=N((N-1)/(q^2-1)-a)$ 及同一非零剩余多项式。完整 torsion 翻译、两变量进位配对和所有纤维均已支付；没有 whole 假设。 主目标仍要求无穷多个不同研究素数上整个通常初级群有限。
