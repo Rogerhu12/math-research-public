@@ -37,11 +37,11 @@
 **47529311571** 可选两硬帽八列Schur，末极距7.30、8时40步；独g.221147~.221900/κ1.4957~1.7991/球+.01565~.01684。正式blob19f00ce512626dfc7889a0581f9e1a18b9b98486。真θ<.616530硬片线性误≤2.41e−12；旧hard_mask含过渡。初极距2.5459983573，末给δmat>2.377、δE>.07177；原8.04042末界不迁新硬姿。
 47530381381初形三方向皆拒（第三同state误重已停），仅velocity .65收，峰.15542→.13205、三独.13641/.13242/.13559；**真初g没变**。正式de7a56f9。**47531319779/J145708935977实返**3真步.13/.25/.13，真实初物与g首次改；工作.221900→.192579，两独.191281/.192716，κ1.61669~1.74905/球+.01240~.01311仍失败。15模型13完/2个75s止，全存。保末极距7.30。
 四内部位置厚实现邻域门8c3dbf4c/c5454fe1：指定6点1ppm至少一点移>.0043371，不假定原已reach。任有限刚片图窄R1289环总幅门0452fd95/80d788ed：η1e−6时δ/D<.218，非混合姿态球。
-单闭母线translation annulus刚性及平面近等距界 **3e26e70e/3228edc9**，R939-a-regular-translation-annulus-with-one-closed-generator-has-only-the-generalized-cylinder-flex-and-a-quantitative-planar-stability-bound.md。任亏格/非凸闭曲面每初水平连通分量各自保持水平的连续等距族刚性，global已提交 **a1193881/c95f424e**，R939-a-continuous-isometric-motion-of-a-closed-embedded-surface-must-change-its-material-horizontal-levels.md；root正复核全文。
+单闭母线translation annulus刚性及平面近等距界 **3e26e70e/3228edc9**，R939-a-regular-translation-annulus-with-one-closed-generator-has-only-the-generalized-cylinder-flex-and-a-quantitative-planar-stability-bound.md。任亏格/非凸闭曲面每初水平连通分量各自保持水平的连续等距族刚性，global已提交 **a1193881/c95f424e**，R939-a-continuous-isometric-motion-of-a-closed-embedded-surface-must-change-its-material-horizontal-levels.md；root已核全文。
 
 ## D. cap：新连续初体D、全域有向覆盖91.81%；未决与晚时形变继续
 
-旧初D0≤2.97908560508为2e2a3135/40a753d8，原D₂弧差>.04排纯标。**475317揭示log-Hermite时间插后的初体须当新定义**：完整原端0–2迹误差纳界，新真D≤2.97929074306258，仍可用r_req=.298>.1D、center阈−1/.598。新g不得与旧475159/475206逐点假同；不把不同初体数值接收敛列。原档15成员hash和旧控制在前档。
+旧初D0≤2.97908560508为2e2a3135/40a753d8，原D₂弧差>.04排纯标。**475317揭示log-Hermite时间插后的初体须当新定义**：完整原端0–2迹误差纳界，新真D<2.979290744，仍可用r_req=.298>.1D、center阈−1/.598。新g不得与旧475159/475206逐点假同；不把不同初体数值接收敛列。原档15成员hash和旧控制在前档。
 475268八实面积根c8b43c8c/723b6450；475278四体5步a783f83f/9b15c0ec：71×127球t.625−.00003797/.75+.00034866/.875+.00560684/1+.00793043。新knots发现旧.625 SC−1.81921；旧−1.66945非全域界，新.625−1.680135仍不安全。
 475290八非时节点10d8403d/f485bb7f：.55625/.70625/.81125/.9325负焦半径.280500/.287193/.246205/.240991，球+.00012874/.00015055/.00190224/.00751217。完整log widths时间插+真实硬口Hermite0–2迹只保C²/正，不保g/reach。
 **47530230408** 真初49×960=47040格，191400有向子盒覆128×4096中心表；Zs>1.0536059,J>.3946146,ρ>.0098025,h>.16702及边界/绕数。正式04d3900c/0cba83a0，art15937031748/31389586B/SHA见正式记录；不是旧16k输入格。
