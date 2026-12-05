@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1323](results/R1323-certified-thick-descendant-and-a-full-phase-one-ppm-polar-collar.md)**：新315片实体自身全时D/reach与宏材料商/像差已证；同58e/49b7目标的两帽及两肩材料v≥.999全角全相位达1ppm，256闭角胞实际全正。主肩约.003827，整体未完成。
+
 - **[R1325](results/R1325-a-flat-cap-arc-excludes-a-linear-curvature-onset-for-the-frozen-metric.md)**：帽填盘的Gauss映射度与面积公式在纯C²下排除固定58e保原未标卷帽的精确等距领；不排有限ppm近似。已改用正宽精确平领的新固定目标，继续全肩求解。
 
 - **[R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md)**：在原0280/3675/58e的帽缘给真实有向点证，误差严格>4ppm；原内部XYZ、旧normal、原材料剪切全保此点，受限空间不可能达1ppm。结论仅限保同一阶jet的类，新增直到帽缘的修正已在实际推进。

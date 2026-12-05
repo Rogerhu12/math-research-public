@@ -4,11 +4,11 @@
 
 ## 当前实际接续
 
-[R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)已收原材料两步与全局图，物理0280不变；末f0e042两独立网.00385750049/.00386151132仍远高于1e−6。原法向实际方向e13b/4已收，两网略降但其完整法管未付。从这些非零状态继续同g⁺完整求解。[R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md)已严格证明旧固定帽缘一阶jet的空间不能达1ppm；直达帽缘的新C²补正已在实算并作新连续证；新空间方案与新构造并行，不将局部下降称作完成。
+R1323已补全真正新物体e13b/4+5a0b+36dd的全管与闭帽缘带证书；同58e/49b7的两帽和两肩v≥.999全角全相位达到1ppm，主肩仍约.003827。原58e保卷帽的精确C²延拓已由Gauss图面积矛盾排除，独立证明正在登记。主链实际切到新8bb精确平领度量及其已证厚物体：真平领严格等距，主肩未改误差约.0038685，继续同一新目标的完整空间/材料非线性求解、真正网格/频率精化。任何自由A/R候选另记设计身份。有限改进与旧g的有限容差均不称本题完成。
 
 ## 规则与完整历史
 
-根README与本题README均已完整读；根第18条专职全局审视已执行，当前缺口见[GAPS](GAPS-Astra-larger-bbc97128-20261204.md)。最新根真实partial clone/pull、立即双README检查及读过提交见[HANDOFF](HANDOFF.md)，至少每小时一次；API快照不是pull。每完整结论独立普通CLI commit/push，NFF立即真实pull --rebase后循环重推。私库QUEUE的当前会话登记提交见HANDOFF。
+根README与本题README均已完整读；根第18条专职全局审视已执行，当前缺口见[GAPS](GAPS-Astra-larger-199e704e-20261206.md)。最新根真实partial clone/pull、立即双README检查及读过提交见[HANDOFF](HANDOFF.md)，至少每小时一次；API快照不是pull。每完整结论独立普通CLI commit/push，NFF立即真实pull --rebase后循环重推。私库QUEUE的当前会话登记提交见HANDOFF。
 
 [本次更新前完整open/HANDOFF/log](https://github.com/Rogerhu12/math-research-public/tree/09be3eb50c9a589b36673568a6346871fab2e3cc/topics/visible-flex-larger-amplitude)：open 17864B/Git901b5d0d4d1584a3c97f2c531c6ecf40ca7958bb，H 9710B/Git9e58e3267b628447b4dd4de79160ea9f7318e398，log 15999B/Git4586e56d10f586c1f4272e5048b86222d4d259d4。[更早完整历史](https://github.com/Rogerhu12/math-research-public/tree/a2b58d9726170876460b8897db9b00e5a1f5490e/topics/visible-flex-larger-amplitude)逐字保原始问题、限定、父件和未决责任。**这里只更新过时进度、合并重复导航；所有旧未完成问题仍有效，未撤回或取消任何科学任务。** 原证明/源参/独立输入/失败原位，[完整逐条索引](results/INDEX-after-R874.md)。
 

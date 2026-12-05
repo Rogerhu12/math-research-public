@@ -1,47 +1,43 @@
 # HANDOFF — visible-flex-larger-amplitude
 
-**未完成。Astra-larger-199e704e-20261206，2026-12-06（Asia/Taipei）接手前会话 c9e73f4a。** 目标仍是同一连通闭 C² 材料面上的固定 g 连续嵌入族，δmat≥.2D、δE>0、全时 reach≥.1D、整域相对 Gram≤1e−6，以及固定度量/参数/时间下真实加密到原容差和多个完整材料网格。D 是整个初像直径，E(3) 含反射，材料滑移计入，H 已删除。
+**未完成。Astra-larger-199e704e-20261206 / 2026-12-06（Asia/Taipei）。** 完成条件仍为一个固定SPD g、同一闭连通C²材料面和强C²嵌入族；整初像直径D、含反射E(3)下δmat≥.2D、δE>0、全时reach≥.1D、整域Gram≤1e−6、固定g/参数/全部时间真正加密到原solver容差，以及多个完整材料网格各<5MB。不得把局部证书或更换设计称作精化完成。
 
-## 已读规则与同步
+## 已读规则、真实同步与登记
 
-公开仓库真实 blob:none 部分克隆、稀疏检出本题，实际 pull main 从 54d8d4188b 到 44b2a225208b2d83076ce381a53a1e31195c3ff4；根/topic README 无差异，blob 分别为 b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。定义来源 README blob 为 0fcd0958b4c11d310601a8add083087d6c038b90。私库以 blob:none 浅部分克隆，根 blob f91824ac60d4bc6180e9920d249caacfde83f714 已完整读；QUEUE 已由真实 CLI 推送提交 9677d7f3fc40b5b2ca71c5b0044c845a704593f8 登记新会话；NFF 后逐次真 pull/rebase、根 README 无差异，最后读过私库 main 为 772b03b7，原始完整 SHA 可由该登记提交父提交取得。
+公开库为真实blob:none部分克隆；实际pull由54d8d4188b至44b2a225208b2d83076ce381a53a1e31195c3ff4。根/题README全文已读，blob分别b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e；定义README为0fcd0958b4c11d310601a8add083087d6c038b90。前HANDOFF/open/GAPS/log和活动notes完整接续。私库也真实部分克隆，根README全文blob f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE“进行中”登记已CLI推成9677d7f3fc40b5b2ca71c5b0044c845a704593f8，最后私库实际pull读号为登记提交的父772b03b7，期间每次规则无差异。
 
-根/本题/定义 README、前 HANDOFF/open/GAPS、近期 log 和交接指向的活动 notes 已读。每次 pull 后继续比较两 README，至少每小时一次；API 快照不能计作 pull。新全局代理维护 [GAPS](GAPS-Astra-larger-199e704e-20261206.md)，另有空间求解与真正新构造两条并行研究。全部旧任务由[接手前完整 HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/44b2a225208b2d83076ce381a53a1e31195c3ff4/topics/visible-flex-larger-amplitude/HANDOFF.md)、[完整 open](open.md)和其中历史链保留，未注销。
+本会话公开库真实pull读号依次为44b2a225208b2d83076ce381a53a1e31195c3ff4、8aa741d99d7119fbc6ff3d5697fa7d754d87ffc2、d3182cf5328b6260526e7a94df4004ae8ff01c77、2383b98339fc2238e47540272ecb5b986d36e6b1；每次根/题README均无变化。每次后续pull立即只读规则差异并登记，至少每小时一次。发布在隔离worktree实际pull --rebase/普通push；NFF立即重做，不force，不打断共享源码中的代理工作。R1321、R1322已分别推为fb63139f81e4219d3f8333c091ee5989e99320a9、e41dc4221ededa6c028882d0e38109b574c24572。
 
-## 现在最强的已证材料父
+[接手前完整交接](https://github.com/Rogerhu12/math-research-public/blob/44b2a225208b2d83076ce381a53a1e31195c3ff4/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open全部旧任务](open.md)及历史链接保留全部失败/未知/活父责任。[专职全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)继续维护，另有数值空间、解析构造两代理并行。
 
-[R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)取回原 run47481617595/job145553643761/art15916228912 的两次真实材料接受；末 shear-2 为 f0e04229a80393a92501447549c1927200d8d7feafaf0808e24d43e8bc5f655a，全部552物理系数与原0280逐项相同。准确分数给全域 detD新P>.63808。原R1320全时物面、腰交换及帽运动完全不变，故继续有 2.56921<D<2.56925、reach≥.256926、δmat>.51840466>.20177D、δE>0。两独立网降到 .0038575004908761113 / .003861511323215375；第三联合空间步无接受。**仍未付整域1e−6、固定输入到原容差精化及最终网格。**
+## 已完成的新结论与明确范围
 
-完整目标仍为[58e肩加49b7帽的g⁺](notes/2026-12-05-c9e73f4a-marked-target.md)，参数不更换。原物理 0280/cd51、原材料3675、完整13父和所有ZIP/成员SHA已恢复验证。新材料图只换真实坐标，不更换目标。原原生3675的bare目标.004连续核与这个目标/新图分开保存。
+- [R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)：实际取回原shears run47481617595/art15916228912；两接受末f0e04229全部552空间系数逐项同0280。全有理detD新P>.63808，同像继承D、reach、宏材料商和像差；两独立网.00385750049/.00386151132。
+- [R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md)：原0280/3675/58e帽缘点有严格>4ppm；仅限制保该一阶jet的内部支持类。
+- [R1323](results/R1323-certified-thick-descendant-and-a-full-phase-one-ppm-polar-collar.md)：真正e13b/4+5a0b+36dd新物体，全315+315径片自身几何通过，2.56921<D<2.56925、reach≥.256926、δmat>.51840466>.20177D、δE>0；同一58e/49b7完整g⁺在两帽及材料v≥.999全角全相位达到1ppm。完整1079联合片的末片1078有256/256角胞正证、480786盒。主肩两独立网仍.00382596009/.00382726805，没有整域ppm或原容差精化。
 
-## 正在继续的实际工作
+旧固定完整目标为58e肩与49b7标帽，原材料3675；原13父、ZIP、准确包均已恢复逐SHA认证，来源见两条本会话note。R1323的物理/材料包哈希和所有日志身份在证明中，不混用原0280或另一材料剪切图的数值。
 
-1. **空间方向。** 原 normal run47481950080/job145554698710/art15917215222 已success，direction.npz e13b74b83d58ed2ae11649369daf79a07f874239bd73e5f7eaacdc2b23393dac，α=1/4。原两网 .0038601659390055587 / .003860417939970855；这只是新空间数值改善，**尚无该物面全有向法管**。已从完整真实方向继续三分量C²样条，并准备同一新物面的完整多项式/Fourier包。不能与R1321材料改善直接相加或借原管。
-2. **共同度量。** 从 R1321 实际末图检查全谱误差空间分布，继续完整材料与空间联合方向。固定内部支撑对帽口的精化限制由全局代理检查；若证实有固定误差，须释放边邻域或明确换设计输入，不把原类无穷加密冒成收敛。
-3. **新构造。** 从 R1234 的真实 Gauss–Codazzi 势方程测试有限角模闭合与可展帽的准确初值，同时审查 R1236 小分支的宏幅延拓。只有真正构造才算主目标进展。
-4. **原尚欠计算。** 3675 bare目标run47478448734的全部959径片消费仍需取全返回；前会话只收239片。原全几何与各失败世界的完整责任保留在前 HANDOFF/open 中，不重复冷跑。
+## 正在推进的主链
 
-## 环境与保存
+已完成审读的强C² Gauss映射面积反证表明：保原未标卷帽、固定58e的精确等距浸入不存在。该结论已独立发布为R1325，不能以原g无穷加内部模替代真正收敛。它不排除有限ppm近似或失去C²紧性的序列。
 
-2026-12-05 17:17 UTC CLI用户令牌REST配额耗尽；通过现有GitHub连接下载原ZIP到本地并逐成员SHA核实，没有重跑旧求解。终端git仍在使用；私库浅历史先触发缺父，已实际显式rebase保留本地登记，再遇NFF就立即pull --rebase重推。上述是环境事实，不是数学失败。源码、证明和小文本随完成即普通commit/push；可再生成数据仅引用脚本、参数、run和哈希，不提交数组。题内开始实际字节199883327，后续继续保持<200000000。
+主链已实际转入明确的新固定目标8bb6da01458089261021c35f78fbfdc18a8f4dc8ad5a19db40aa565eb49a356a：保持A，v≥.998用精确极径积分R，.9965至.998作五阶平滑接回，并将原卷盘扩为两不重叠正交卷曲新平领。指定新物面自身的全连续几何已付、真平领严格等距，R1324证明及其源正在隔离工作树发布。未改主肩误差仍约.0038685。固定目标下全三分量空间、两完整材料坐标在真正求解；高角模14/16/18/22/26已加入。后来任何改变空间的候选须自付新全管，任何改变A/R的设计须另冻身份，不混作同链加密。
 
-最新公开真实pull读号：8aa741d99d7119fbc6ff3d5697fa7d754d87ffc2，两README无变化。
+根的完整材料变分已核真微分和伴随；旧g试步独立网未降，不算接受。新目标材料锥真完成六接受，末57b2b44a8caeec1f171baa547dfda6216ce65e9b5bd84a6980d51321e8b7a1f8；工作网峰.00369155，但独立441×231网仅降至.00386266490，仍须密网及全图证。小内存双材料后继继续从其真非零态转移。空间代理继续新目标warm物理方向。构造代理审查全Gauss/Codazzi与新自由A/R候选。全局代理核可解性、剩余条件及可再生成的已完成中间报告容量；活父/未知/最终态保护。
 
-## 新发现与实际换方向
+## 环境与下一恢复点
 
-[R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md)用完整原190物理片/985材料片证明原帽缘固定点谱误差>4ppm，原内部支撑族不能达标。已实际开放直达帽缘、零二jet的空间场；5a0b+36dd6f2末端在独立有限网[.999,1]峰3.6456e−7，正在付其自身全管和末段有向Gram，未称全肩1ppm。固定58e继续保留；另一解析平领设计明确另起新g输入，不能冒作58e精化。
+CLI REST令牌配额用尽时，原工件通过现有GitHub连接读取，逐ZIP/成员核SHA；终端git继续实际pull/push。执行器重连清掉/tmp与临时依赖，workspace内完整父、末态、包已保留，随后恢复依赖/逐角即落盘，R1323已算完。环境中断没有登记为科学失败。公开Actions的新固定目标复核入口在准备，不能把本地结果称作公开run。
 
-R1321已真实CLI推至fb63139f81e4219d3f8333c091ee5989e99320a9；其前实际pull读号d3182cf5328b6260526e7a94df4004ae8ff01c77，两README无差异。发布使用隔离worktree，避免打断其他子代理正在写的源码。
+主源码在math-research-public；隔离public-publish只复制成熟文本/源后commit。每条真结论立即push；生成数组/包/报告仅工件、来源、参数与哈希，不直接进git。题体积严格<200000000B，H<10KB、open<30KB、单MD<100KB。原3675 bare-.004全核尚有未收原返回、其余原任务在open保留；新g全肩求解优先，不重做已有结论。
 
-真实pull/rebase读号：2383b98339fc2238e47540272ecb5b986d36e6b1；两README无差异。
+## 离线保存与恢复后的真实同步
 
+R1325证明已公开5176f0144a80f99913adb79341222611985fbe68；R1323证明已公开ccc47f63d406172410888cdbc4a3c7fe6edd2545，材料包源af477cba85b03d729fe358d96fa0989995b095c2，兼容接口645f0f16e2123f4406c1ee13a2432ba798e97531。终端offline时用Contents文件版本校验保存，API读ca90d4a57b480ba3f2f2db31fe05820fdd47a9db双README未变；不计为pull。
 
-## R1325后的主链更换与终端断线保存
+恢复后立即真实pull --rebase读0e613927b7020b37caca317d80e6a1bd34203e98，根/题README无差异。原本地R1323提交d7eba91bfa与离线记录冲突已合并保全：API已推相同证明/源不重复退回，未推的其余完整源补在本提交。
 
-[R1325](results/R1325-a-flat-cap-arc-excludes-a-linear-curvature-onset-for-the-frozen-metric.md)已完整证明：58e的负一阶K启动与原卷帽的平弧不容许强C²精确等距肩领。Gauss图重数由填帽紧圆盘上的度数控制，不能以无界角振荡绕过。原58e有限容差仍可改进，但不再当精确收敛目标。
+[中期回收记录](notes/2026-12-06-199e704e-run42-intermediate-reports.md)已逐SHA核8个已完成可复算报告，保全源参、独立输入、真实末态和有不一致的Run42 stage06/07；净省131267B。恢复说明d5d0dc5ea3d8cc5a8ee15a5bc703a3953ac7eb6c，API不计pull。
 
-主链已实际换到8bb6da01458089261021c35f78fbfdc18a8f4dc8ad5a19db40aa565eb49a356a新固定设计：正宽平领精确等距，指定种子自身几何已证；其余主肩约.0038685，正在做新目标的真实空间与双材料变量求解。R1324完整证明/源已在本地准备。R1323旧目标新实体及全相位闭帽缘带1ppm完整证已做成独立本地CLI提交d7eba91bfa，执行器随后offline、push命令无法创建进程；没有称已推。
-
-2026-12-06本次通过现有连接普通Contents API文件版本校验保存R1325；API读取main ca90d4a57b480ba3f2f2db31fe05820fdd47a9db，根/题README仍分别为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e。此记录不是git pull。终端恢复即实际pull --rebase、核规则、补推R1323和R1324；保留本地已成证书。大内存锥优化准备迁公开Actions，离线期间继续解析可解性工作。
-
-R1325证明已通过普通文件创建提交5176f0144a80f99913adb79341222611985fbe68公开；两次update_ref服务返回GQL错误，没有force，改用文件接口完成保存。
+真实pull/rebase读号：0e613927b7020b37caca317d80e6a1bd34203e98；根与本题README无差异。
