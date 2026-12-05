@@ -100,15 +100,15 @@ class Section:
         return v
     def log_radius(self,Z,beta):
         u=beta.copy();a=beta-np.pi/2;b=beta+np.pi/2;ids=np.arange(len(Z));A=np.empty((6,len(Z)))
-        for _ in range(65):
+        for iteration in range(78):
             if not len(ids):break
             h=self.section(Z[ids],u[ids]);p,g,rho=h[0],h[3],h[5]
             if min(p.min(),rho.min())<=0:raise ArithmeticError('The true support source reversed inside its donor overlap')
-            d=u[ids]-beta[ids]+np.arctan2(g,p);ok=abs(d)<2.e-11
+            d=u[ids]-beta[ids]+np.arctan2(g,p);ok=(abs(d)<6.e-11)|((b[ids]-a[ids]<2.e-12)&(abs(d)<8.e-10))
             A[:,ids[ok]]=h[:,ok];ii=ids[~ok];gap=d[~ok];H,gr,rad=p[~ok],g[~ok],rho[~ok]
             a[ii]=np.where(gap<0,u[ii],a[ii]);b[ii]=np.where(gap>=0,u[ii],b[ii]);k=u[ii]-gap*(H*H+gr*gr)/(H*rad)
-            u[ii]=np.where((k>a[ii])&(k<b[ii]),k,(a[ii]+b[ii])/2);ids=ii
-        if len(ids):raise ArithmeticError('The true bearing root did not converge')
+            u[ii]=np.where((iteration<16)&(k>a[ii]+.12*(b[ii]-a[ii]))&(k<b[ii]-.12*(b[ii]-a[ii])),k,(a[ii]+b[ii])/2);ids=ii
+        if len(ids):raise ArithmeticError(f'Bearing residual {max(abs(gap))} on bracket {max(b[ids]-a[ids])}, Z {Z[ids[0]]}, bearing {beta[ids[0]]}')
         h,p,k,g,b,rho=A;rr=h*h+g*g;v=b/h-p*g/h**2;y=-rr/h**2;c=h/rho
         return (.5*np.log(rr),p/h,g/h,k/h-(p/h)**2-c*v*v,-c*v*y,rr/h**2-c*y*y)
     def radius(self,z,beta):
