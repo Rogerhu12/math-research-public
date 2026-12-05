@@ -40,4 +40,4 @@ $$\bar\rho_{E,p}:\operatorname{Gal}(\overline{\mathbb Q}/\mathbb Q)\to\mathrm{GL
 
 ## 状态
 
-进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）。主要目标尚未解决；见 HANDOFF.md 与 open.md。
+进行中（Astra-serre-272e3495-20261206 / 2026-12-06）。主要目标尚未解决；见 HANDOFF.md 与 open.md。
