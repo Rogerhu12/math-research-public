@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1919：原全非整分母的有限型整除**：[R1919](results/R1919-original-nonintegral-denominator-divisibility-and-all-anti-packet-ranks.md)：对每个原非整j异常点，任一4p²双负新型的原差点投影为零，就迫真实分母b整除仅依赖p及有限型的Dπ^(2p)，并有log b<2p⁴log(2p³)。超界则全部反型商都有真非挠像和中央零；未排全部商共同零。
+
 - **R1918：原 CM 奇偶与整 Coleman 第三位**：[R1918](results/R1918-original-CM-parity-integral-Coleman-depth-and-third-digit.md)：Johansson–Newton真实中央Selmer奇偶使同一Coleman整矩阵增加一位；原Kato两整坐标在(p,X)^(r+δ)，非中央真非零I₂的指定p位赋值≥r+δ。最大raw格的正标签分支因而迫第三位及明确真整数模p²条件；未证该和非零。
 
 - **R1917：原全部非整 j 的符号 Prym 与非 CM 新商**：[R1917](results/R1917-original-nonintegral-sign-twist-Prym-and-non-CM-newquotients.md)：对每个原非整j异常点，以实际χ=二挠符号·Cartan商号的二次扭，构造真实非挠反型Prym点；准确新水平4p²、W₄=Wp²=−的全部因子均非CM，至少一因子的标准二扭L中央值为零。p∤condχ时共同根数逐地已算；未证这些实际扭统一秩零，整支不在本条。

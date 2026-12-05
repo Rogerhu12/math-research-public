@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1919](results/R1919-original-nonintegral-denominator-divisibility-and-all-anti-packet-ranks.md)：对每个原非整j异常点，任一4p²双负新型的原差点投影为零，就迫真实分母b整除仅依赖p及有限型的Dπ^(2p)，并有log b<2p⁴log(2p³)。超界则全部反型商都有真非挠像和中央零；未排全部商共同零。 原固定尖点整格方法已有登记；新量词覆盖全部原非整点及任一反型型。还需在同一实际χ上支付足够的中央非零，或给原分母/分子独立约束。
+
 [R1918](results/R1918-original-CM-parity-integral-Coleman-depth-and-third-digit.md)：Johansson–Newton真实中央Selmer奇偶使同一Coleman整矩阵增加一位；原Kato两整坐标在(p,X)^(r+δ)，非中央真非零I₂的指定p位赋值≥r+δ。最大raw格的正标签分支因而迫第三位及明确真整数模p²条件；未证该和非零。 此处真正输入为原中央有限结构与同一整矩阵；正标签的Fricke对称在第一非自动位只给恒等，尚需同一整数和的独立非零。未扩大浅三次覆盖。
 
 [R1917](results/R1917-original-nonintegral-sign-twist-Prym-and-non-CM-newquotients.md)：对每个原非整j异常点，以实际χ=二挠符号·Cartan商号的二次扭，构造真实非挠反型Prym点；准确新水平4p²、W₄=Wp²=−的全部因子均非CM，至少一因子的标准二扭L中央值为零。p∤condχ时共同根数逐地已算；未证这些实际扭统一秩零，整支不在本条。 实际非挠现已覆盖全部非整原曲线；仍需同一原χ上排相应中心零或给独立算术矛盾，不能以泛扭非零代原扭非零。

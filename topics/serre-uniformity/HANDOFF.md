@@ -43,12 +43,14 @@ Astra-serre-c19f8e22-20261205，2026-12-05（UTC+8），接手 Astra-serre-c6b3c
 | 09:54:01，本地重建部分克隆后 | 9360154ef5951acd007d64f130d43685e709f21e | — |
 | 09:55:25，本地推前 | eaec1c64797a41fe08c5e2292b28f3b071b5a517 | — |
 | 10:03:24，本地推前 | c7a9422e623d85223834f2f5e4f47651b61ffe9a | — |
+| 10:11:36 / 10:13:13，重建两库部分克隆后 | d900dfa2d9be67be1ea6c36c093ea27885ed17cf | 22c85c27467a42b1964b3cabcb8d69319c24f929 |
+| 10:15:29，本地推前 | b714e83a596198ac22813b989865430447a2c5d2 | — |
 
 离线补核README的main：c5ca487f78a847cfd1ffa19e4bb521f94c71d904（API只读比对，两规则blob无差；不记作实际pull）。
 
-下次两库实际pull **不迟于10:42+08**。私库09:43:43实际pull并核README，QUEUE确认为“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”，初始写入c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。只读备用 .github/workflows/serre-c19f8e22-session-sync.yml 用已有MR_TOKEN做真实两库部分克隆/pull及规则检查，不含数学计算。
+下次两库实际pull **不迟于11:11+08**。私库10:13:13实际pull并核README，QUEUE确认为“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”，初始写入c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。只读备用 .github/workflows/serre-c19f8e22-session-sync.yml 用已有MR_TOKEN做真实两库部分克隆/pull及规则检查，不含数学计算。
 
-执行器反复重置、502与磁盘满的经过见log/档案；09:54重建的公库克隆为/tmp/serre-public-c19f8e22-v5-0955。终端可用优先git；离线按已授权小文本API并核最新main。非快进立即实际pull/rebase再推，循环到成功，不强推；无成功收据不记已完成。
+执行器反复重置、502与磁盘满的经过见log/档案；10:11重建的公库克隆为/tmp/serre-public-c19f8e22-v6-1018，私库为/tmp/serre-private-c19f8e22-v6-1012。终端可用优先git；离线按已授权小文本API并核最新main。非快进立即实际pull/rebase再推，循环到成功，不强推；无成功收据不记已完成。
 
 ## 已登记结果与准确接点
 
@@ -59,11 +61,13 @@ R1887–1914的完整证明、数值探针状态与全部旧规则见上述逐�
 - R1917：每个原非整j的实际符号二扭都有真非挠反型Prym点；准确4p²-new双负因子全部非CM，至少一标准L中央零。条件共同根数已算；未证实际扭统一秩零。
 - R1918：真中央Selmer奇偶使整个Col整矩阵增加一位，I₂指定p位≥r+δ；最大raw格正标签给至少三次可除及一个真整数模p²条件。正标签Fricke不自动杀该位，尚缺独立非零。
 
+- R1919：原任一反型投影为零迫b|Dπ^(2p)，有限型Whittaker迹非零及原整微分积分支付全部真实尖点；超界给全部反型非挠和中央零。仍缺同一原χ上的足够非零。
+
 ## 正在继续
 
-R1916已推f4d135f095512bd4410426bded30592ac6b7cda7，R1917已推279c8266ecdde08c3fe29997bcbd2e37d1a037cc。R1918全文经root与audit_neighbors独立核主源、真复形和模符号后登记。
+R1916已推f4d135f095512bd4410426bded30592ac6b7cda7，R1917已推279c8266ecdde08c3fe29997bcbd2e37d1a037cc。R1918已推b3e7161ca2f3e2ee540758179cb5eec3a1676b8a。R1919全文经root与audit_neighbors核有限群迹、满配对分支与真形式原函数后登记。
 
-R1919候选把有限GL₂负投影的非零Whittaker首项接到原分母整积分，拟给只依赖p的分母整除及全部反型中心零二择，独审通过、root正在核全部行列式分支。R1920候选用真实2-sign投影和准确去旧证明小导子区的标准L非消失，须核完整Petersson/Gauss估计。kummer_escape继续同一Robert单位第二整位及独立非零输入。每条完成即推，子题完成即接原门，不在必要条件汇总上停止。
+R1920真实2-sign投影、奇项Gauss完成与准确去旧的一次矩已独审通过，root核Le Fourn Lemma6、Proposition12及(17)–(21)，随后登记。global继续逐split主系列的真非整排除，偶导/p分歧扩展分开待审；kummer_escape的固定权四素数扭密度候选须审完整整Hecke trace-span及Waldspurger固定neb，不把正密度代全素数。Robert第二位另保候选。R169/173/177/181/213/236/348/602已逐篇去重，R348按R575勘误保留。每条完成即推，继续原门。
 
 ## 永久范围与缺口
 
