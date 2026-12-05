@@ -1,0 +1,32 @@
+{
+  "run": "47491015309",
+  "case": "contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256",
+  "source_sha": "de9835e304b541554d8b51a51a0aca0935e3c899",
+  "receipt_path": "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/run.json",
+  "receipt_bytes": 26751,
+  "receipt_sha256": "14344d7ff29a9b20f459b7741d67c7989614b428b6b5daf626c3809b9d439947",
+  "producer_sha256": "043499f0a1e7e018e27eaccab559a01b75c76c329809ffa79f3006abe1d07c90",
+  "artifact_id": 15923980113,
+  "zip_bytes": 19713154,
+  "zip_sha256": "7ba9d6d59b5ec0195d46f2bf6203ca7a2ee7e74d46f520e43d6b79e0555ffc7f",
+  "index": 10,
+  "degree": 50,
+  "direction": "increasing",
+  "allowed": 1041,
+  "summary": "radial_space_summary.json",
+  "text_inputs": {
+    "radial_space_summary.json": {
+      "bytes": 24599,
+      "sha256": "7baadab2c0391638a851cd38d040089e1081ca8d626339ddd6170530526f265a"
+    },
+    "field/terminal.json": {
+      "bytes": 26860,
+      "sha256": "d974cec043c5d6e03e03eafb08d6929abdd8686090163361ce10d3ac86cfd52d"
+    },
+    "field/spectrum.json": {
+      "bytes": 39653,
+      "sha256": "a425268c70b69429a9ed03f791a84a6e78fe817bb336c794b0729146b5c65cdb"
+    }
+  },
+  "scope": "Fixed fingers, one driven end and free lower end, outward 50 degrees. K16 and K20 measured at identical M8, 27 family directions, fine pad and kp256. Independent source, peak sampling and K differences are separate. This selected field does not determine the maximum on a refined first-return history."
+}

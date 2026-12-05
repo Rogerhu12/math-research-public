@@ -1,0 +1,28 @@
+{
+  "run": "47468647546",
+  "case": "contact-H080-sync-return310-measured3584-first-1024-source",
+  "source_sha": "05b1f5580b82e93d2c6e8bb62b7a5354fc77ae92",
+  "receipt_path": "results/runs/47468647546/extension-1-contact-H080-sync-return310-measured3584-first-1024-source/run.json",
+  "receipt_bytes": 5650,
+  "receipt_sha256": "8ca4566af4cbd9ac29fc77b0f09e6ca8c6db3114f63aead0f7e8e7f087b7d2af",
+  "producer_sha256": "2b445ad8b849519a5a5387be50b872aa8510293481629a77fd1e546d4f9fecff",
+  "artifact_id": 15923148036,
+  "zip_bytes": 283892,
+  "zip_sha256": "75bc18cc62dab063118f72a84dfd825e405b223b2368d37b02a03bf8375446a5",
+  "index": 82,
+  "degree": 310,
+  "direction": "decreasing",
+  "allowed": 3584,
+  "summary": "angular_summary.json",
+  "text_inputs": {
+    "angular_summary.json": {
+      "bytes": 15791,
+      "sha256": "e3b48f4d8c274e787ed13ed785d53ff71faca5c755675bbefd94fc60abd0b5d9"
+    },
+    "field/terminal.json": {
+      "bytes": 38730,
+      "sha256": "e104ede1299ca4332cbae676f5013d04519425c233c8e359638b1e687436a596"
+    }
+  },
+  "scope": "Fixed fingers, synchronously driven ends, return 310 degrees. Corrected 1024 angular rule at fixed 3584-dimensional displacement space. The independent 2048-rule residual exceeds 2e-5. The two independent surface sampling differences and adjacent source-rule physical differences are measured separately."
+}
