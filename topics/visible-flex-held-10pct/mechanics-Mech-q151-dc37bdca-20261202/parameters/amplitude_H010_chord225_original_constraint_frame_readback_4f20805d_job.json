@@ -1,0 +1,18 @@
+{
+  "name": "H010-first5-chord225-original-eight-controls-saved-source-readback",
+  "script": "amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.json",
+    "--plan-sha",
+    "a052464ef15185f79a10844e18cc3988e4c70cd768b3454b80062bd1622308d6",
+    "--minutes",
+    "85"
+  ]
+}
