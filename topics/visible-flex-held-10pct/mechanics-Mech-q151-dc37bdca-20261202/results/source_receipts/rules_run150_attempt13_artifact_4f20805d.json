@@ -1,0 +1,36 @@
+{
+  "run_id": 47435091859,
+  "workflow_attempt": 13,
+  "case": "rules-refresh",
+  "workflow_head": "bca1a15690548168808b782f33c720a84a9444b1",
+  "original_job_id_rerun": 145585476133,
+  "artifact": {
+    "id": 15921034271,
+    "name": "q151-extension-47435091859-13-rules-refresh",
+    "bytes": 1752,
+    "sha256": "8354b020014ba3944fdeb8c15340484e7bf36b52a33bdcadf9ddcaada7eeba1d",
+    "member": "rules.json"
+  },
+  "verbatim_result": {
+    "path": "results/source_receipts/rules_run150_attempt13_original_4f20805d.json",
+    "bytes": 1548,
+    "sha256": "f377c53e718ab1ebf862b31808a5f43f81c3b21bdc522ee0a4160a7db37a6a35"
+  },
+  "all_pulls_completed": true,
+  "completed_utc": {
+    "Rogerhu12/math-research-public": "2026-12-05T07:30:44.164291+00:00",
+    "Rogerhu12/math-research": "2026-12-05T07:30:48.331284+00:00"
+  },
+  "interval_since_previous_actual_pull_seconds": {
+    "Rogerhu12/math-research-public": 1909.849837,
+    "Rogerhu12/math-research": 1910.097908
+  },
+  "root_readmes_match_previous": true,
+  "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+  "completed_job_id": 145593988902,
+  "mirrored_manifest": {
+    "path": "results/runs/47435091859/extension-13-rules-refresh/run.json",
+    "blob": "246bf9e10abaeaeae49c88b08fa50484aff12f65"
+  },
+  "rerun_requested_utc": "2026-12-05T07:30:01.129Z"
+}
