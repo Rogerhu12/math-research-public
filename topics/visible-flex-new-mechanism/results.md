@@ -7,6 +7,8 @@
 
 ## 最新完整实物与精度范围
 
+- [九帧非平面整球更新与两移动法球](notes/2026-12-05-47477603873-two-moving-normal-balls-and-nine-area-derivatives-reduce-the-full-nonplanar-sphere-error-to-twelve-percent.md)，独立同 $g$ 误差 $.11984/.11991$。前一真实世界[完整两面积、两体积](notes/2026-12-05-47477143349-the-two-exact-endpoint-areas-of-the-center-reduced-spheres-exclude-a-common-metric-and-their-enclosed-volumes-differ.md)严证任重标 $\epsilon>.00131896$；[31 条实际前锋的非特征证](results/R939-two-realizations-of-one-metric-agree-across-finite-analytic-bands-unless-a-whole-first-interface-is-asymptotic.md)说明原初态的有限解析精确延拓受刚帽约束。[闭球面积、体积矩](results/R939-vector-area-moments-and-an-affine-center-velocity-functional-enclose-the-intrinsic-area-and-the-world-volume-of-a-whole-spatial-latitude-sphere.md)与[中心线有向法管条件](results/R939-a-rolling-centerline-ball-controls-the-true-normal-to-a-nonplanar-section-and-its-entire-two-sided-spatial-tube.md)适用于后续真形。
+
 - [Cyclic boundary order bounds each curved leg of a prescribed material cylinder](results/R939-cyclic-order-and-reach-shortcuts-bound-the-curved-legs-of-a-cylindrical-sphere-for-every-boundary-reparametrization.md) Closed-cell monotone lift feasibility gives a rigorous Fréchet lower bound for any material circle registration. Directed reach shortcuts separately bound the two reference meridian lengths.
 
 - [Two excluded separating cylinders and six changed physical poses](notes/R939-the-second-displaced-cylindrical-band-excludes-every-rotational-metric-and-six-new-poses-change-the-hard-intrinsic-distance-budget.md) The second original band forces relative error above .19024038 for every rotational reference and every curved join. Five revised bands clear both orders of the complete polar cap tests.
