@@ -1,0 +1,22 @@
+{
+  "name": "H020-half-a0-fine-source244-and-a45-measured-step190",
+  "script": "amplitude_H020_half_fields_source244_and_current45_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H020_five_measured_half_fields_next_current_source_search_4f20805d.json",
+    "--plan-sha",
+    "1c30c5f97ab9d5db2b81c4fa0208c3f2968c75b5083a63a7c833ccdfb96c8000",
+    "--minutes",
+    "269",
+    "--max-steps",
+    "120",
+    "--resume",
+    "47491015309/1/H020-five-half-fields-short-G3-search-from-measured-force-and-inverse/15929287461/5d37f49317de19b62e6c3b5bfcf4b3c3f69a60862ecabea2f88fe458150ed6de"
+  ]
+}

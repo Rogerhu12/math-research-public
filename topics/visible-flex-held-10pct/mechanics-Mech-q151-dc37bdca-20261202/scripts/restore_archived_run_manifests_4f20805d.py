@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+from archive_restore_diagnostics_4f20805d import git_transfer, record_failure
 
 def git(root, *args):
     return subprocess.check_output(["git", *args], cwd=root)
@@ -68,7 +69,11 @@ def main():
             old_record = name.parent.name == "output" and name.name in (
                 "cache_driver.json", "captured_native_replay.json", "fixed_sample_transport.json",
                 "material_registration.json", "source_phase_times.json", "fixed_geometry_cache.json",
-                "phase_sample_cache_stats.json")
+                "phase_sample_cache_stats.json", "anchor_mapped_samples.json",
+                "fixed_source_cache.json", "geometry_cache.json",
+                "immutable_sample_cache.json", "mapped_samples.json",
+                "mapped_source_cache.json", "material_sample_cache.json",
+                "new_wall_mapped_samples.json", "sample_cache.json")
             source_timing = (name.name == "source_phase_times.json" and name.parent.name == "G3"
                              and "/output/" in item["path"] and "/extension-1-" in item["path"])
             closed_point = (name.name == "progress.json" and name.parent.name.startswith("cycle_")
@@ -111,9 +116,9 @@ def main():
         probe = subprocess.run(["git", "cat-file", "-e", source+"^{commit}"], cwd=root,
                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if probe.returncode:
-            subprocess.check_call(["git", "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", source], cwd=root)
+            git_transfer(root, "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", source)
         paths = [relative+"/"+item["path"] for item, _ in items]
-        subprocess.check_call(["git", "restore", "--source="+source, "--worktree", "--", *paths], cwd=root)
+        git_transfer(root, "restore", "--source="+source, "--worktree", "--", *paths)
         for item, member in items:
             if not verify(item, member):
                 raise ValueError("Restoration did not produce the original body")
@@ -134,4 +139,5 @@ def main():
                           verified_registered_bodies=len(records), numerical_recomputations=0)))
 
 if __name__ == "__main__":
-    main()
+    with record_failure("archived_run_manifests"):
+        main()
