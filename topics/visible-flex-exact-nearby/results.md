@@ -180,3 +180,5 @@
 - [R428. 完整匹配后的短柱曲率预算](results/R428-short-cylinder-curvature-budgets-for-a-fully-matched-frozen-body.md)：同冻结负体下L<1.690/shape<7.93或L<1.659/shape<8.12分别给D≤4.182/4.100及reach≥.126/.1231，保同一held>.21061、H≥.838529和标记余量；实际整C匹配是明确前提。
 
 - [R429. 可见精确整盘的固定宽度真平肩](results/R429-finite-flat-collar-on-the-visible-exact-polar-disk.md)：同R425截于r=.60，完整解析Darboux薄层接全K=0直母线至r=.83；4096全角盒付无焦、整嵌入与全点对.16法球，实际四分转支持差>.315。已选固定正层宽；第二极开放握区与完整闭合仍待。
+
+- [R430. 四重真握盘及浅壳统一小源域](results/R430-fourfold-gripped-disks-with-a-uniform-shallow-source-neighborhood.md)：Hu全模逆去二模border后给真正π/2对称平握内盘；discarded source有非零第四谐波响应，除浅坡平方后的精确方程使同一小源域贯穿零浅度。固定轮廓缩孔有统一物理形界；完整外Cauchy匹配及宏观闭合仍须另证。
