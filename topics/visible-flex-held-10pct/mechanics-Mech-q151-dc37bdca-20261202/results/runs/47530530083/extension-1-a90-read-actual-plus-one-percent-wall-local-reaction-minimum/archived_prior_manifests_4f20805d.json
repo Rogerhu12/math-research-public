@@ -1,0 +1,8 @@
+{
+  "source_commit": "b58f1c6f88f7ef1232090f678b5ed5d7d0ec560c",
+  "retained_current_manifest": "results/runs/47530530083/extension-1-a90-read-actual-plus-one-percent-wall-local-reaction-minimum/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5549,
+  "tracked_directory_before_bytes": 199819533,
+  "registry_sha256": "0b16f28368a8f7e3416a04b39dab8d337295fcd9269b6e1e71572d9f1dc2cdb0"
+}

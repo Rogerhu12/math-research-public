@@ -6411,6 +6411,14 @@
       "git_blob": "e25ceed9fa69aa214f5675082e8a1e570f45f433",
       "source_commit": "46107e4a451fbf1c2de8c265f42cb8a50f2c0169",
       "producer_script": "a60_phase_seed_fourier_derivatives_on_original_source_domain_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47529887235/extension-1-contact-H080-fixed-sync-return310-3584-actual2048-terminal-spectrum/run.json",
+      "bytes": 5549,
+      "sha256": "60b8ac40b12e957693f2480e4fae8f292957a3c54ef448e9c9007af9ec6c8306",
+      "git_blob": "6e62502511ec4c7091dec629f12a744a45e6263a",
+      "source_commit": "b58f1c6f88f7ef1232090f678b5ed5d7d0ec560c",
+      "producer_script": "contact_H080_return310_actual2048_retained_terminal_material_tangent_4f20805d.py"
     }
   ]
 }
