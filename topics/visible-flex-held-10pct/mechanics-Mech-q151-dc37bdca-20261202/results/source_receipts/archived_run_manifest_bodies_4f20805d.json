@@ -5085,6 +5085,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-27-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "a04752c182ff4be95cb3fc8f096e7f3eb44d7607d620874b623cccde609c5cff",
+      "git_blob": "46de306ef60d8c589f85402d1bf297d3322da376",
+      "source_commit": "0e7513f151f827f42505e52481f6e8ee4abf5a87",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-3-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "c3f93d30e07e82070d567a71128be9d7abbe9baad3755cda36cc3585f8ab5cc6",
@@ -6194,6 +6202,14 @@
       "sha256": "5ad48041d0871b7ecceb131d135dbb60a4b6626ee9b15116b58be95c9d75e1a8",
       "git_blob": "c4a055defc5b171682b237d5c96fe09f8a54db60",
       "source_commit": "037190e00ce6311d98eae1987cda8c47128b9a95",
+      "producer_script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47504220341/extension-1-H040-five-half-fields-short-G3-search-from-measured-force-and-inverse/run.json",
+      "bytes": 27042,
+      "sha256": "9e83c47eeeb43126fc2718a452f796fd93c4622620149efba59a9848540153f1",
+      "git_blob": "ccfbbbde83b801aab1ced9ef51cebb068e7f4c80",
+      "source_commit": "0e7513f151f827f42505e52481f6e8ee4abf5a87",
       "producer_script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py"
     },
     {

@@ -1,0 +1,8 @@
+{
+  "source_commit": "0e7513f151f827f42505e52481f6e8ee4abf5a87",
+  "retained_current_manifest": "results/runs/47529887235/extension-1-contact-H080-fixed-sync-return310-3584-actual2048-terminal-spectrum/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 28471,
+  "tracked_directory_before_bytes": 199834507,
+  "registry_sha256": "5969cc500b5ccca2392ed1cb04cad12566c5fe304b8f62fe7bc9b8d850590440"
+}
