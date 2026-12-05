@@ -100,8 +100,15 @@ class ExactModes(pos.PositiveSections):
         if np.min(lower)<=.012:
             raise ArithmeticError(f'Unfiltered radial support control fails the global angular lower certificate {np.min(lower)}')
         self.coeff=C;self.floor=float(lower.min())
-        self.ax=None;self.ax_data=None
+        self.ax=None;self.ax_data=None;self.squeeze=0.
         if axis_budget is not None:self.ax,self.ax_data=axis_curve(sec,L,R,axis_budget)
+        if self.ax is not None:
+            hy=self.coeff@np.cos(self.m*np.pi/2)
+            blo=self.ax.c.min()/hy.max();bhi=self.ax.c.max()/hy.min()
+            if min(hy.min(),self.ax.c.min())<=0:raise ArithmeticError('A true axial spline control does not stay positive')
+            # Reserve the admissible x compression through eight percent as well.
+            self.floor*=.92**2*blo**2/max(1.,bhi)**3
+            self.ax_data.update(whole_scale_interval=[float(blo),float(bhi)],maximum_width_control=float(self.ax.c.max()))
         self.report=dict(degree=degree,exact_through=tail,global_radius_control_bound=self.floor,axis=self.ax_data)
     def poly(self,z,p):
         if self.ax is None:return super().poly(z,p)
@@ -111,6 +118,11 @@ class ExactModes(pos.PositiveSections):
         h=[self.ax(z,k) for k in range(3)]
         b=h[0]/base[0];bz=(h[1]-b*base[1])/base[0]
         bzz=(h[2]-b*base[2]-2*bz*base[1])/base[0]
+        x=(z-self.lo)/(self.hi-self.lo);p0=x*(1-x);rate=1/(self.hi-self.lo)
+        sx=1-self.squeeze*64*p0**3
+        sx1=-self.squeeze*192*p0**2*(1-2*x)*rate
+        sx2=-self.squeeze*192*(2*p0*(1-2*x)**2-2*p0**2)*rate**2
+        b=b/sx;bz=(bz-b*sx1)/sx;bzz=(bzz-b*sx2-2*bz*sx1)/sx
         if b.min()<.6 or b.max()>1.8:raise ArithmeticError('The physical axis scaling leaves its positive interval')
         c=np.cos(p);s=np.sin(p)
         # Homogeneous support action, n -> diag(1,b)^T n.
@@ -125,5 +137,7 @@ class ExactModes(pos.PositiveSections):
         azp=(cross(P,Z)+cross(N,ZP))/t**2-2*az*tp/t
         H,Hz,Hzz,Hp,Hzp,rho=super().poly(z,a);Hpp=rho-H
         V=Hz+Hp*az
-        return np.stack((t*H,tz*H+t*V,tzz*H+2*tz*V+t*(Hzz+2*Hzp*az+Hpp*az*az+Hp*azz),
+        out=np.stack((t*H,tz*H+t*V,tzz*H+2*tz*V+t*(Hzz+2*Hzp*az+Hpp*az*az+Hp*azz),
                          tp*H+t*Hp*ap,tzp*H+tz*Hp*ap+tp*V+t*((Hzp+Hpp*az)*ap+Hp*azp),rho*b*b/t**3))
+        final=sx*out;final[1]+=sx1*out[0];final[2]+=2*sx1*out[1]+sx2*out[0];final[4]+=sx1*out[3]
+        return final
