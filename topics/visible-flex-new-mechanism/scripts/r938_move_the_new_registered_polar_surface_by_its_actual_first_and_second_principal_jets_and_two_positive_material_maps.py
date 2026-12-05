@@ -26,10 +26,10 @@ def load_npz(src,record):
 
 
 class Layout:
-    def __init__(self,st,definition,basis,clock,hard,r,hard_end):
+    def __init__(self,st,definition,basis,clock,hard,r,hard_end,boundary):
         self.Z,self.Q,self.A,self.x,self.u=st
         self.q,self.a=self.Q[0],self.A[0]
-        self.hard=hard;self.r=r;self.clock=clock;self.basis=basis
+        self.hard=hard;self.r=r;self.clock=clock;self.basis=basis;self.boundary=boundary
         self.bank=patches.CartesianBank(self.Z,self.q,hard_end,definition)
         self.nb=self.bank.size;self.n=self.nb+basis.size
 
@@ -57,6 +57,33 @@ class Layout:
                 radial_move=float(abs(Q[0]-self.q).max()),angle_move=float(abs(A[0]-self.a).max()))
         return dict(W=W,Q=Q,A=A,Z=Z,N=N,k=k,e=e,horizontal=horiz,hits=hits,values=values,rid=rid,
                     rec=rec,peak=peaks)
+
+    def boundary_read(self,out,with_row=False):
+        form=self.boundary;ids=form.ids
+        W=out['W'][:,ids];Q=self.Q[:,ids];A=self.A[:,ids]
+        if '_energy' not in out:
+            physical=np.stack([maps.compose(W[:,:,j],Q,A) for j in range(3)],axis=2)
+            sol=form.solve(physical);rot=form.strongest_rotation(sol);out['_energy']=(sol,rot)
+        sol,(ratio,phase,S,f)=out['_energy']
+        value=float((ratio-1)/(ratio+1))
+        out['rec']['two_boundary_epsilon']=value
+        out['rec']['physical_quadrature_area']=float(sol['measure'].sum())
+        out['peak']=np.r_[out['peak'][:6],value]
+        if not with_row:return
+        def stress(grad):
+            a=np.einsum('nij,nj->ni',sol['inverse'],grad)
+            ray=np.einsum('ni,nic->nc',a,sol['tangent'])
+            energy=np.sum(a*grad,axis=1)
+            return (energy[:,None,None]*(sol['inverse']@sol['tangent'])-2*a[:,:,None]*ray[:,None,:])*sol['measure'][:,None,None]
+        source=-2*(stress(sol['gradient_low']@f)+ratio*stress(sol['gradient_high']@(S@f)))/(1+ratio)**2
+        row=np.zeros(self.n)
+        for i in range(0,len(ids),180):
+            sl=slice(i,i+180);D=self.bank.directions_at(ids[sl])
+            dW=np.stack([D[1]*Q[k,sl,None,None]+D[2]*A[k,sl,None,None] for k in (1,2)],axis=1)
+            row[:self.nb]+=np.einsum('nic,nicm->m',source[sl],dW)
+        out['obstruction_row']=(6,np.array([value]),row[None])
+        out['phase']=phase
+        return sol,S,f,row
 
     def rows(self,c,out):
         W=out['W'];rr=out['rec']['tested_radius'];dr=np.zeros(self.n)
@@ -96,6 +123,7 @@ class Layout:
             radial=1-hs['sign']*np.einsum('ni,ni->n',N,hs['ray'])-hs['depth']/rr
             derivative=pad(ring.hit_columns(h,D,dn,rr))/rr+radial[:,None]*dr/rr
             groups.append((2+k,hs['depth']/rr,derivative))
+        groups.append(out['obstruction_row'])
         return groups
 
     def saved(self,out):
@@ -118,9 +146,9 @@ def direction(groups,peak,den,trust,variant):
     rows.extend((hstack((I,Z,-I)),hstack((-I,Z,-I))))
     maxima=np.maximum(peak,0.)/den
     importance=np.exp(2*(maxima-maxima.max()));importance/=importance.sum()
-    strength=np.array([1.35,1.,1.,1.,.25,.25]) if variant==0 else np.array([1.,1.5,1.3,1.2,.35,.35])
+    strength=np.array([1.35,1.,1.,1.,.25,.25,1.12]) if variant==0 else np.array([1.,1.5,1.3,1.2,.35,.35,.95])
     weight=(.14+importance)*strength
-    upper=(np.maximum(0.,peak)+np.array([.0015,.002,.001,.0007,.0003,.0003]))/den
+    upper=(np.maximum(0.,peak)+np.array([.0015,.002,.001,.0007,.0003,.0003,.00002]))/den
     res=linprog(np.r_[np.zeros(n),weight,np.full(n,.015/n)],A_ub=vstack(rows,format='csr'),
                 b_ub=np.r_[rhs,np.zeros(2*n)],bounds=[(-1,1)]*n+[(0,float(v)) for v in upper]+[(0,1)]*n,method='highs')
     if not res.success:raise ArithmeticError(res.message)
@@ -152,16 +180,19 @@ def main():
     r=op['tube_radius']
     basis=maps.CoordinateBasis(op['new_label_knots'],op['principal_label_modes'])
     widths=op['principal_widths'];counts=op['principal_counts']
+    retained_forms=[forms.BoundaryForms(st,57+8*i,101+8*i,13,12,4) for i,st in enumerate(sites)]
     eps=1e-5;den=None
     for ib,iterations in enumerate(op['principal_iterations']):
         definition=patches.pick([(st[0],st[1][0]) for st in sites],clock,hard,r,world.xh,counts,widths)
-        model=[Layout(st,definition,basis,clock,hard,r,world.xh) for st in sites]
+        model=[Layout(st,definition,basis,clock,hard,r,world.xh,form) for st,form in zip(sites,retained_forms)]
         nb=model[0].nb;n=model[0].n;c=np.zeros(n)
-        read=[m.read(c) for m in model];p=maxima(read)
+        read=[m.read(c) for m in model]
+        for m,w in zip(model,read):m.boundary_read(w,True)
+        p=maxima(read)
         if ib==0:
             if max(max(abs(z['rec']['gram']-a[0]),abs(z['rec']['curvature']-a[1])) for z,a in zip(read,parents))>2e-7:
                 raise ArithmeticError('The selected registered parent was not reproduced')
-            den=np.maximum(p,[.05,.06,.014,.005,.006,.008]);doc['initial']=[z['rec'] for z in read]
+            den=np.maximum(p,[.05,.06,.014,.005,.006,.008,.012]);doc['initial']=[z['rec'] for z in read]
         ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
         group=dict(centers=ws,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
         doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],initial=[z['rec'] for z in read]));record()
@@ -187,6 +218,23 @@ def main():
         dk=float(abs(((ks[1]-ks[0])/(2*eps)-kgrad@vec[:nb])[good]).max())
         group['difference']=dict(log_eigen=de,curvature=dk,separated_stretches=int(separated.sum()),nonumbilic=int(good.sum()))
         if max(de,dk)>1e-5:raise ArithmeticError('Principal shape or triangular-label derivative failed')
+        # Freeze the selected rotation and Rayleigh test vector while re-solving both trial problems.
+        if ib==0:
+            m=model[0];sl=m.boundary.ids
+            qs,az=m.Q[:,sl],m.A[:,sl];W0=m.Z[:,sl]
+            dW=np.concatenate([np.einsum('kncj,j->knc',m.bank.directions_at(ids),vec[:nb])
+                               for ids in np.array_split(sl,max(1,int(np.ceil(len(sl)/150))))],axis=1)
+            def matrix(W):
+                physical=np.stack([maps.compose(W[:,:,j],qs,az) for j in range(3)],axis=2)
+                return m.boundary.solve(physical)
+            _,(rho,_,S0,v)=read[0]['_energy'];sv=S0@v
+            def value(bank):
+                r0=(v@bank['low']@v)/(sv@bank['high']@sv)
+                return (r0-1)/(r0+1)
+            delta=float((value(matrix(W0+eps*dW))-value(matrix(W0-eps*dW)))/(2*eps))
+            analytic=float(read[0]['obstruction_row'][2][0]@vec)
+            group['difference']['fixed_boundary_ray']=abs(delta-analytic)
+            if abs(delta-analytic)>2e-6:raise ArithmeticError('The actual normalized boundary derivative failed')
         trust=.8;stale=0;used=set()
         for it in range(iterations):
             groups=[]
@@ -201,14 +249,22 @@ def main():
                 trials.append(ticket)
                 if min(der)<=.08:
                     ticket['rejected']=['material_orientation'];continue
-                new=[m.read(y) for m in model];actual=maxima(new);score=merit(actual,den)
-                growth=actual-np.maximum(0,p)
+                new=[m.read(y) for m in model];actual=maxima(new)
+                growth=actual-np.maximum(0,p[:6])
                 guard=np.flatnonzero(growth>np.array([.0008,.0014,.00065,.00045,.00025,.0002]))
                 reasons=[('gram','curvature','first_ball','second_ball','horizontal','radius')[j] for j in guard]
-                if score>=old-2e-6:reasons.append('joint_merit')
+                if not reasons:
+                    for m,w in zip(model,new):m.boundary_read(w)
+                    actual=maxima(new)
+                    if actual[6]>p[6]+1e-5:reasons.append('complete_two_boundary_response')
+                    score=merit(actual,den)
+                    if score>=old-2e-6:reasons.append('joint_merit')
+                else:score=None
                 ticket.update(read=[z['rec'] for z in new],score=score,rejected=reasons)
                 if not reasons:
-                    read=new;c=y;p=actual;accepted=amp;break
+                    read=new;c=y;p=actual;accepted=amp
+                    for m,w in zip(model,read):m.boundary_read(w,True)
+                    break
             f=write_obj('principal-direction-'+str(ib)+'-'+str(it)+'.npz',physical_and_material_direction=step,
                         accepted_coefficients=c,linear_upper=ep)
             group['iterations'].append(dict(index=it,accepted=accepted,trust=trust,definition=f,trials=trials))
@@ -229,7 +285,7 @@ def main():
         record()
     total_T=op['cone_modulus'];doc['boundary']=[]
     for i,st in enumerate(sites):
-        bf=forms.BoundaryForms(st,57+8*i,101+8*i,13,12,4)
+        bf=retained_forms[i]
         working=np.stack([maps.compose(st[0][:,:,j],st[1],st[2]) for j in range(3)],axis=2)
         sol=bf.solve(working[:,bf.ids])
         optimum=bf.fit_phase_modulus(sol,total_T)
