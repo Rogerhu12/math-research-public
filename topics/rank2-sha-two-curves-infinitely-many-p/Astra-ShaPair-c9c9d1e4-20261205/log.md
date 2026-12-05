@@ -69,3 +69,5 @@
 2026-12-05 08:09 Asia/Taipei（00:09 UTC）｜临时环境再次重置，改于workspace本会独有checkout目录重新浅部分克隆并pull：公5f278aaa、私6cb94f0d，三规则blob未变。R28已推0b404102。登记R29：原单边Eisenstein输入对任意squarefree导子的完整一阶depletion、joint整old根投影、全部bad local/Betti/对偶，及实际Robert角二次型的公共平方常数；root与global分别核全式及Fp零集/进位/删除Euler。补v=3不发生，不误称已有非零seed。
 
 00:14 UTC｜R29 native本地提交455aee9f后pull两次超时（90/55秒），未开始push；远端文件404，依根8/17 API顺推，保留实际00:09同步点，不把超时计成功。
+
+2026-12-05 08:16 Asia/Taipei（00:16 UTC）｜R29已API顺推014e72e2。登记R30：root完整核Farey四变量双射、交数方向、cusp0的D/q坐标与q≡−1模N地板同余、真正两个Eis常数及有限群环norm分量；纠正Stein网页slug并读作者原文5.8，固定分母一并入S0。945全部旧稿由global查重无此全去边公式。继续partial Fricke与真正固定旧级trace非零。
