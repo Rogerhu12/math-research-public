@@ -1,0 +1,47 @@
+{
+  "run_id": 47543295868,
+  "job_id": 145746229078,
+  "archive_id": 15942934846,
+  "archive_bytes": 859704795,
+  "archive_sha256": "6099aaa1c3eafc53ea5bf5eb297bfe51ad73cb8e2eaf08da032feb8bb87158f4",
+  "source_commit": "fa57aeba72e509e129053ecd2c0a9d32c04363b8",
+  "case": "a90-thinner-wall-upper-flank-original-G5-93-to-556",
+  "archive_name": "q151-extension-47543295868-1-a90-thinner-wall-upper-flank-original-G5-93-to-556",
+  "producer_script": "fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.py",
+  "producer_registration": [
+    "parameters/fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.json",
+    "101e66adce49abfeb817794034c981a939d3f16f472b44ec3cf3aec6ce16987a"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d_job.json",
+    "89bf17e0fe217b9a6800f2a1164b6c6b0eb03c3b86ef4e92c5a6a874b765faac"
+  ],
+  "original_request": [
+    "parameters/fold_a90_measured_neighbor_wall_thinner_4f20805d.json",
+    "f4156e41f7986f504f833ab61bbedf9e0f8bae82fcb8b9185d4628db764a475d"
+  ],
+  "earlier": [
+    "results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/output/actual_90_degree_thinner_wall_and_conditional_flanks.json",
+    "9c8d1eee6bdc5374df47eed3326c16c88b05193fb853dec217a01d7ecb7ed7a3"
+  ],
+  "earlier_publication": "4b0b50d93ef8054e25335917ce53fc5130283c77",
+  "classification_source": [
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
+    "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae"
+  ],
+  "comparison_source": [
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
+    "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca"
+  ],
+  "operators": {
+    "scripts/fold_a90_measured_neighbor_wall_sides_4f20805d.py": "c7d3eec8b3b8f4fcff7ee67793afe24a5ada39df48acac294e4d1b35e99c82a8",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_a90_positive_neighbor_from_full_physical_rows_4f20805d.py": "67e274d8aefadaa19bd817c42bd382c1ea0e50555a631d0f29ca8fb4147145b1",
+    "scripts/read_a90_actual_negative_neighbor_wall_and_measured_flanks_4f20805d.py": "4132a58b6523902c9b73bb84057a5459b856811bd778660046dd585bf9646938",
+    "scripts/receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py": "a80394c1b2f99f77209658ec4c717991c34ccf1b68aa09a3455468bb3cce0fd9",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca",
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae",
+    "scripts/fold_a90_minus_one_percent_original_G5_93_upper_wing_4f20805d.py": "491d8596e0f245ce6b27b148935dcda614dcbc09a9d0f4b13aeaba55f7614757",
+    "scripts/read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py": "e9968f8c3ed44900d7e93ddf2c7886d95cd41c97d5283cb8f0dd4d6df40e52e7"
+  }
+}

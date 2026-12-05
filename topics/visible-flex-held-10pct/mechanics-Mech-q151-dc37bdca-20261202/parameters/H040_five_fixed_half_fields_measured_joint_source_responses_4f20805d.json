@@ -1,0 +1,83 @@
+{
+  "publication": "f24a77a1c29ce2906446fc9862595e2221f391e9",
+  "run_id": 47536379766,
+  "job_id": 145724694868,
+  "run_head": "9cd494095475836ccf72bd3ae19d259ac6ac0c6f",
+  "artifact": {
+    "id": 15942509686,
+    "bytes": 215621545,
+    "sha256": "065ec1d99e1eed27801a879edc66fdf7ca800b80aef322269a4304b3bce4d942"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/run.json",
+      "bytes": 27872,
+      "sha256": "ec41ac16060fc8b08af99aea5771c1f80f4bc167f6b9e3d249398c5611f55c30"
+    },
+    "aggregate": {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/joint_results.json",
+      "bytes": 36854,
+      "sha256": "b6866d1ab91543c535b8cc71a45d48d5ea00c51bddaea273d0941d5b9ec87267"
+    },
+    "plan": {
+      "path": "parameters/H040_five_measured_half_fields_next_current_source_search_4f20805d.json",
+      "bytes": 14291,
+      "sha256": "75bc486b12279a93b6307e80ac9802c26cf84b97e9cf9ae54d8b0996b7f29290"
+    },
+    "identity": {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/joint_identity.json",
+      "bytes": 2459,
+      "sha256": "dbd8ab4d89a4a8b6b0d6724a76d472f25e16b4c8a7b82d7a48e12810dbff3fda"
+    },
+    "new0": {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/fields/a0/result.json",
+      "bytes": 12202,
+      "sha256": "8fd0e9fc614ce0491fa063d31cdf83ec070f78ff7b955d4aba33f91bfc5e0e8a"
+    },
+    "new30": {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/fields/a30/result.json",
+      "bytes": 12132,
+      "sha256": "27e7a7539fca5b2fe8b017f7719495d5babbd7adccbd888489169ba631550686"
+    },
+    "new45": {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/fields/a45/result.json",
+      "bytes": 12123,
+      "sha256": "efb344b5b11f09a1c2aae8a5a2d99b703e4e3ff5ea29cf3e31cb90044e9c6ebd"
+    },
+    "new60": {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/fields/a60/result.json",
+      "bytes": 12114,
+      "sha256": "17baf69e3edfd7848e5c65c21b37d775aa58967aa15948d286a35ee35026fc85"
+    },
+    "new90": {
+      "path": "results/runs/47536379766/extension-1-H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback/output/fields/a90/result.json",
+      "bytes": 12184,
+      "sha256": "4693ada653226a2c1df039696c02467874308ac48a55f027bef4cad96712d0f7"
+    },
+    "old0": {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a0-a30-a45-actual-i09-to23/output/points/H150_h040-a0-i12/point_result.json",
+      "bytes": 7844,
+      "sha256": "c94d82cfbae7fece950825b51bfd52af5bcc7745108f0b6e3abcdded8721a87d"
+    },
+    "old30": {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a0-a30-a45-actual-i09-to23/output/points/H150_h040-a30-i12/point_result.json",
+      "bytes": 7846,
+      "sha256": "9f064c0689c191c8030a464744958f0169f9f4b33ca2b462d387a626419fe00c"
+    },
+    "old45": {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a0-a30-a45-actual-i09-to23/output/points/H150_h040-a45-i12/point_result.json",
+      "bytes": 7847,
+      "sha256": "f093cc2a434bf3516d9835636bd9e4b4ceac6c5835ed8b40efde5151b0f9e19a"
+    },
+    "old60": {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a60-a90-actual-i09-to23/output/points/H150_h040-a60-i12/point_result.json",
+      "bytes": 7836,
+      "sha256": "39f46fec5250a7f6c1174c92dd516853282be6b5ff45d930df1b7e60220db447"
+    },
+    "old90": {
+      "path": "results/runs/47249054908/extension-1-H150-h040-a60-a90-actual-i09-to23/output/points/H150_h040-a90-i12/point_result.json",
+      "bytes": 7871,
+      "sha256": "3ee931ac312e4b2e49307aaad3fa79a891f37469e003bbd9858a3660b3c93e6c"
+    }
+  }
+}

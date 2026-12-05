@@ -26,6 +26,7 @@ def main():
         ("archived_retired_work_diagnostics_4f20805d.json", "q151-exact-git-retired-work-diagnostics-v1", "retired_working_check"),
         ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
         ("archived_superseded_partial_sweep_plots_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
+        ("archived_free_orientation_prefix_plots_after_complete_returns_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_completed_grip_replays_and_phase_plot_records_4f20805d.json", "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1", "completed_output_record"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
     )

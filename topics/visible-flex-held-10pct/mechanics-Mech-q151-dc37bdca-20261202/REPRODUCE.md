@@ -897,3 +897,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ## 批次216
 
 [原件、四接收器与四作业](notes/reproduction_batch216_4f20805d.md)登记完整H010首圈、五厚同角响应、H060五半幅与H020接触1024场。各接收器用对应parameters文件、工程根、正式结果路径可逐字重放。两接触续算仅用各自原场；H010细步独立从A出发。所有原件SHA、提交、R32实际pull与未收敛项见[发布收据](results/source_receipts/public_batch_216_sources_4f20805d.json)。
+
+## 批次217
+
+[同支井鞍、五半幅与实际源预算](notes/reproduction_batch217_4f20805d.md)列出三个逐字接收器、本批实际续算与原档读回。缺失的归档小源按参数登记原Git恢复，再核完整SHA；保留固定弦和未驻余力的适用范围。[本批提交原件与参数](results/source_receipts/public_batch_217_sources_4f20805d.json)。

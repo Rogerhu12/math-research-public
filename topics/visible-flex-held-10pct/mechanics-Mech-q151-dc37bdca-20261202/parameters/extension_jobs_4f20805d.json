@@ -1,29 +1,7 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 216: receive the complete H010 5-degree cycle, compare five complete H150 thickness histories, and publish measured H060 fixed-half and H020 contact-source responses. Continue the same actual H020 contact field on its own measured 2048 source; diagnose every original H080 terminal guard and, only for a verified A-only representation difference, compute its explicitly registered actual seven-control spectrum. Start the independent H010 2.5-degree history from natural A and recover its complete original phase PNGs. Reuse accepted fields and preserve source, space, angular-step and stability distinctions.",
+  "purpose": "Extension 217: publish measured connected well/saddle barriers at 90 degrees in M11 and 60 degrees on the original affine chord, explicitly retaining the failed 18.05-percent M9-to-M11 barrier comparison; receive all five H040 fixed-half fields and the actual independent H060 outgoing80 numerical budget. Continue only that actual H060 4197-coordinate source cursor, and test the H060 zero-orientation fixed-half exterior peak with its own 36 missing material directions and the existing same-wall natural reference. Reuse accepted source fields and preserve unresolved full-space and chronological scopes. Also correct the metadata-only H080 seven-row archive size access before the unchanged terminal source and spectrum checks, and receive the already-computed upper flank on the 90-degree one-percent thinner wall. Retire only 21 unlinked superseded prefix PNGs with exact original-Git recovery and preserve every numerical table and final plot.",
   "jobs": [
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_K36_membrane_window_measured_source2048_4f20805d.json",
-        "--plan-sha256",
-        "8838cf8c1fa9b0cb4151c03653e07607ea3f1c5ecc7660040d627df84ebc8375",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4"
-      ],
-      "name": "contact-H020-soft-free-out295-1931-from-measured-G5-2048",
-      "script": "contact_H020_K36_membrane_window_measured_source2048_4f20805d.py"
-    },
     {
       "args": [
         "--plan",
@@ -51,16 +29,42 @@
         "--patch-registration-sha256",
         "440477f0b3c40292e1c1cafe94ef1b099070c2a0691a61a2e5bcdd89b32a028b",
         "--row-registration",
-        "{task}/parameters/contact_H080_return310_2048_measured_seven_control_realization_4f20805d.json",
+        "{task}/parameters/contact_H080_return310_seven_row_archive_size_and_terminal_spectrum_4f20805d.json",
         "--row-registration-sha256",
-        "83c53e701eb05cbaa4ada9b8474f67f0c9bb6a24ca44cbcbfc547c1eb6c66e57"
+        "91b3ba8feb9e2f3c919b2227ea6a083b90123a1c95d5a657bcdae593d26965b0"
       ],
-      "name": "contact-H080-sync-return310-3584-actual-seven-row-source-2048-spectrum",
-      "script": "contact_H080_return310_2048_measured_seven_control_realization_4f20805d.py"
+      "name": "contact-H080-actual-seven-rows-size-property-and-2048-terminal-spectrum",
+      "script": "contact_H080_return310_seven_row_archive_size_and_terminal_spectrum_4f20805d.py"
     },
     {
-      "name": "H010-own-2p5deg-history-from-natural-A-and-complete-step5-candidates",
-      "script": "amplitude_H150_fine_history_from_own_coarse_fields_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+        "--plan-sha256",
+        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_fixed80_4197_second_actual_trial_group_from_7a7edd_4f20805d.json",
+        "--resume-sha256",
+        "7fcbef4913c8268d1d88b533a48078eb5b308703e67328ac69d0d1694405bd66"
+      ],
+      "name": "contact-H060-fixed80-4197-actual-second-trial-group-from-accepted-7a7edd",
+      "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+    },
+    {
+      "name": "H060-half0-actual-exterior-peak-and-36-source-midpoints",
+      "script": "amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -69,27 +73,27 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H010_fine_history_from_own_coarse_fields_4f20805d.json",
+        "parameters/H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.json",
         "--plan-sha",
-        "479b8143536de194180c0c75d20c98a5f2ba7184b4ce750bdf7148fe868d1d8c",
+        "cfab2acd7b804c605637618a76cd3fb9da055ab6b148136278b63265583d1188",
         "--minutes",
-        "270",
+        "268",
         "--max-steps",
-        "65"
+        "80"
       ]
     },
     {
-      "name": "H010-original-73-control-amplitude-energy-torque-strain-plots",
-      "script": "read_H150_complete_phase_plot_sources_4f20805d.py",
+      "name": "a90-read-continued-upper-flank-of-negative-thinner-wall-minimum",
+      "script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--registration",
-        "parameters/H010_complete_phase_plot_sources_4f20805d.json",
+        "parameters/a90_actual_thinner_wall_continued_upper_flank_4f20805d.json",
         "--sha256",
-        "9dc3b7b8e1d6a55c3769b41df6e5fe1de03f45bdb2925c460e26f895ca6a1ada"
+        "055d6ea6f9ebb16b2988653ace6477b182780c3d7fca427c13bcc0efcd14469f"
       ]
     }
   ]

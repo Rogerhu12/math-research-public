@@ -1,0 +1,65 @@
+{
+  "size": "H150",
+  "h_mm": 0.6,
+  "phase_degree": 0,
+  "fixed_amplitude_mm": 4.488711102974449,
+  "previous_formal": [
+    "results/source_receipts/H060_five_fixed_half_fields_measured_joint_source_responses_4f20805d.json",
+    "248504276c726276e1f9408764795f1a39a4c00f75a0ac3e73288ad1ad2b4efa"
+  ],
+  "original_join": [
+    "parameters/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.json",
+    "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f"
+  ],
+  "original_fixed_field": [
+    "results/runs/47106720222/extension-1-H060-L2-interiors-phase-source-bank-restored/output/points/fixed_a0_down_i12/source_result.json",
+    "32e38968a254c394c9d1ae3892a9a91032dba2896ec01c223af91c5ce1b18c4c"
+  ],
+  "joint_manifest": [
+    "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/run.json",
+    "4bd682342a477eabf86a106345964eba69bc4987f7797352d344470c7e553dca"
+  ],
+  "joint_source": "47504220341/1/H060-a0-a30-half-fields-actual-coefficient-checkpoint/15942066803/e2df48fc3a26d5f3fdcdc9e9d17dbaa611531f60d3a20ce2feeb2370a026fc69",
+  "joint_archive_bytes": 215170301,
+  "joint_reference": [
+    "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/joint_natural.json",
+    "f0b4f9553a8f9382a4ed80aba89b3a9a82b778e9f2e7c95f66faf1cdefb4b7ac"
+  ],
+  "joint_result": [
+    "results/runs/47504220341/extension-1-H060-a0-a30-half-fields-actual-coefficient-checkpoint/output/fields/a0/result.json",
+    "f25edab4c7dd0399da3604039b8ce0af9bad5a1ffe7b99a446b03c7da6346ec9"
+  ],
+  "joint_members": {
+    "joint_identity.json": "2446c4cb9d6c74490ebd4489cd6d211c5d7c4b75ae8e528478b22ac27eb9b740",
+    "material_coordinates.npz": "0150678c8e3ffecce15a9f6fa9aa57b60fbcbc2d4bd442018392ccee41292fd9",
+    "fields/a0/result.json": "f25edab4c7dd0399da3604039b8ce0af9bad5a1ffe7b99a446b03c7da6346ec9",
+    "fields/a0/states/24ba120524e9c10c44e8c921c542dee43d3020a6f361b5f6a00316d1a3b285e8.npz": "121f8c1c6182a7799a53a934749d0d295020fd1bc0dc04774d20f2910c4973f7",
+    "fields/a0/states/24ba120524e9c10c44e8c921c542dee43d3020a6f361b5f6a00316d1a3b285e8-witness.npz": "b58e174e23480037b277e0c1012dcc2c9d0397427cbb72010eaf1723537cb185",
+    "fields/a0/source/a6151a91757066d6d3c1ad9b8446732d4d2a638123792004415776c8a252d2c1/physical.npz": "fe30ac963ff00a4c001f62bcf644f27478703be5a214ceb2673f484384f226c2",
+    "fields/a0/source/de83a255555a8087f7ce57ee2bfa744d5be6b9c744621f22f2c2cd00a0b8bd6c/physical.npz": "f26b5128b57a2ec3de18986cc619cb326af01e9bc46ba373d177d7292b81423e"
+  },
+  "midpoint_measurement": [
+    "parameters/H060_first5_F2p5_actual_fixed_phase_correction_4f20805d.json",
+    "67c4116ccea925c19b04c5d25beabbdbf26cfc1443b817e045c800e02038d1d6"
+  ],
+  "midpoint_members": {
+    "material_midpoint_arrays/G3_new_angles.npz": "2d0dda5528fecffa2bf2873ff177ee0a688e473a298a2824b91d439c4ccbe824",
+    "material_midpoint_arrays/native_chart.npz": "da56271a9d57887c8a842c79bcbf6b4666c742834bb1f2494227a404f198efa9",
+    "refinement_identity.json": "68f4bd025a3d401d4795435736aa2ab9ba7f5b0453c2438758928c1a8371b163"
+  },
+  "operators": {
+    "scripts/H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.py": "817141a5c46b9512f65c5b41e9f40bc0f82c771635202d723a1b342be20d92f9",
+    "scripts/H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.py": "64b532c14e041b304b4316bdce4f73af1d4aeaa30b51a9eef2108382a851f090",
+    "scripts/amplitude_H060_first5_material_angle_refinement_4f20805d.py": "4869484e37eb62ba6cc663b4ea7961890e8700f1f244298f4c887574dde90990",
+    "scripts/amplitude_H060_first5_F2p5_measured_coordinates_4f20805d.py": "09f67d8d8b3bf51a2854f5fb5ac0421bc8dbb80cbae03b57e50dab3ef38f9dbd",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52",
+    "scripts/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py": "6864edcf4b273b3e10bcc71fe25d0383d08edb5bca98204f1efd99dc2a94e078",
+    "scripts/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py": "0019ebdda41a66c2f37e6a3d2bbc764d12e5cadecfe47b6706823551d42c4a7c",
+    "scripts/amplitude_half_material_reconstructed_cross_4f20805d.py": "2c85036b735f73dcb93627388ed8e15409d06c804f8e34777941298c7ab3f9bd",
+    "scripts/amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a"
+  },
+  "scope": "The one measured outer-face maximum at fixed half amplitude and zero phase. Reuse the stationary 3009-coordinate source and its natural matrix. Locate both archived peaks on the original G3/G5 grids, add the same-wall measured phase midpoints and correct the field only when required."
+}
