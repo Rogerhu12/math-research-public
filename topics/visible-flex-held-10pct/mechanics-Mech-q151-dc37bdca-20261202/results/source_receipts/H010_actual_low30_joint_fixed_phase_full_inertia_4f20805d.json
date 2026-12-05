@@ -1,0 +1,119 @@
+{
+  "h_mm": 0.1,
+  "angle_deg": 30,
+  "physical_coordinates": 3735,
+  "fixed_phase_tangent": 3728,
+  "accepted_field": {
+    "iteration": 160,
+    "member": "point/states/d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd.npz",
+    "npz_sha256": "e57b55c3aa372376fb2d90c491a0ef8442710a1cd3c32c5ca4d7a76c6930ee6a",
+    "x_sha256": "d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd"
+  },
+  "by_rule": {
+    "G3": {
+      "C_mm": 4.315264211506216,
+      "S_mm": 2.6645352591003757e-15,
+      "projected_gradient": 0.0000018840168475230876,
+      "amplitude_first_variation_N": -1.1938692555188728e-7,
+      "S_reaction_N": 0.038927867329481364,
+      "torque_Nm": 0.0003359680654343457,
+      "full_inertia": {
+        "positive": 3728,
+        "negative": 0,
+        "near_zero": 0
+      },
+      "lambda_min": 0.0003740717063986748,
+      "lambda_max": 1944.1116260082301,
+      "lowest_residual": 5.044418997767107e-10,
+      "H_sha256": "ccecd0dd38600b7525619b84b04781e6c20dafcb1fc22e5366be27351fa67436",
+      "eigenvalues_sha256": "40f1d3f9555e9821a9282f73d9837fbde731d60b2a01e7c4ddd1e2d7e45f696a",
+      "field_sha256": "d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd",
+      "source_index": {
+        "completed": 328,
+        "contract_sha256": "ee4c097148113e27b084d190b3bf5bc972150719b292894f9cec23dffce34938",
+        "path": "states/blocks/full_section/index.json",
+        "sha256": "06799ba38e64b2da3573b32616e0871704745351697b4a917450c8a54edc35bd",
+        "total": 328
+      }
+    },
+    "G5_even": {
+      "C_mm": 4.315264211506216,
+      "S_mm": 2.6645352591003757e-15,
+      "projected_gradient": 0.000001884002144401122,
+      "amplitude_first_variation_N": -1.1940941415176898e-7,
+      "S_reaction_N": 0.03892786737316009,
+      "torque_Nm": 0.00033596806581131714,
+      "full_inertia": {
+        "positive": 3728,
+        "negative": 0,
+        "near_zero": 0
+      },
+      "lambda_min": 0.0003740717065052818,
+      "lambda_max": 1944.1116260088327,
+      "lowest_residual": 5.75695744184688e-10,
+      "H_sha256": "633401d4faa206ee91fb739c019f3611d352bb60f8d1d8aa880681c65172dcfb",
+      "eigenvalues_sha256": "5daa3f173462c11f264400ee8eee2803ddf96c42aeb83939234102a32f1fac1e",
+      "field_sha256": "d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd",
+      "source_index": {
+        "completed": 556,
+        "contract_sha256": "2024ceef73c35c400f3aefaa5e27000f74f420458cf179dad5150716c981b3a1",
+        "path": "states/blocks/full_section/index.json",
+        "sha256": "a63ed87cd818fea519f1403914982de5ff1242598f8c0522c612ca22b36d8eeb",
+        "total": 556
+      }
+    }
+  },
+  "fixed_phase_classification": "positive_on_full_tangent",
+  "phase_released_stationary": false,
+  "scope": "Positive amplitude, fixed material phase, amplitude free. The measured phase reaction is nonzero if that phase constraint is removed.",
+  "sources": {
+    "report": {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/output/actual_low30_joint_fixed_phase_inertia.json",
+      "ref": "e07ab08e62ae3297f32fefcda29faf9fc55d0256",
+      "bytes": 8101,
+      "sha256": "4932856159d512d311b6adfdb5ec57e036231953920944f6612500d68af22bbd"
+    },
+    "identity": {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/output/tangent_identity.json",
+      "ref": "e07ab08e62ae3297f32fefcda29faf9fc55d0256",
+      "bytes": 3561,
+      "sha256": "2b6e327d3220576a3cba197527e27bc022e0335c4b78b4363ea55cc4ffe6b37c"
+    },
+    "G3": {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/output/source_tangents/G3/tangent.json",
+      "ref": "e07ab08e62ae3297f32fefcda29faf9fc55d0256",
+      "bytes": 7333,
+      "sha256": "bd0db667196af06d91b293d5d6d6c5e8624d6c36a89d08179e41b2936757c0a0"
+    },
+    "G3s": {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/output/source_tangents/G3/complete_spectrum.json",
+      "ref": "e07ab08e62ae3297f32fefcda29faf9fc55d0256",
+      "bytes": 756,
+      "sha256": "ab82a50d81265faa41bb157f15d95e23ec7b03be0f1b3213d1926f88df110531"
+    },
+    "G3b": {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/output/source_tangents/G3/source_block_receipts.json",
+      "ref": "e07ab08e62ae3297f32fefcda29faf9fc55d0256",
+      "bytes": 365,
+      "sha256": "8ded73b8f2a0d16cfa2fe3a4498bd17cfb44b682b765b37833ac85e2b2bf9b28"
+    },
+    "G5_even": {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/output/source_tangents/G5_even/tangent.json",
+      "ref": "e07ab08e62ae3297f32fefcda29faf9fc55d0256",
+      "bytes": 7340,
+      "sha256": "4f29cae1f2e607ae729a6e8a2d38c104707f5215bc69b711a8fce4e92a1407ee"
+    },
+    "G5_evens": {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/output/source_tangents/G5_even/complete_spectrum.json",
+      "ref": "e07ab08e62ae3297f32fefcda29faf9fc55d0256",
+      "bytes": 756,
+      "sha256": "e022d1b686446e5d79a2414715b302e132874dc900741f7c236a2204f4502c2a"
+    },
+    "G5_evenb": {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/output/source_tangents/G5_even/source_block_receipts.json",
+      "ref": "e07ab08e62ae3297f32fefcda29faf9fc55d0256",
+      "bytes": 365,
+      "sha256": "873e6a5041b51293bff2aed6d9c529a8ed0fd038f531a2835a9520a099511d66"
+    }
+  }
+}
