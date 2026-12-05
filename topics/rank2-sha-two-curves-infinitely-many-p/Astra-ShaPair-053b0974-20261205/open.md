@@ -361,3 +361,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R94 全split annuli后
 
 同一原marked盘的全部annuli和极除子已付old Frobenius相位；R92除old完全split外的joint、E-Frob、wild限制完整保留。不要再用未付旧水平母点作扩scope前件。多方向真实image lattice可独立去掉quintic weighted-symbol限制，但仍需核tame/wild未生成分支和同一全球前像。
+
+
+### R95 同一像格后
+
+原十列像格给全位O(H^(5/4))且在所有full-generation普通位检测真正usual bad，不再有quintic分解前件。现在须控制同一个k系数的兼容前像及其真实复/有限位范数；局部不同的前像和固定finite-jet三角pivot不能直接套全局Petersson obstruction。nongenerating tame和wild分支仍有实际cokernel，需保原Ω的真实分量。

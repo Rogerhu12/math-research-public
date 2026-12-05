@@ -241,3 +241,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R94 补篇 — 全split处同一原盘的两个horizontal arrow
 
 [完整证明](results/R94-supplement-the-original-horizontal-arrows-and-all-split-annuli.md)。完整old negative projector的两Gaussian水平标记相位互逆，Serre–Tate pairing在整盘给真实pλ及其p个根。全annulus递推变为ν_j=ε^j a_(p^j)λ^j[λ^j]ν_0、M_j=ε^j a_(p^j)(1+T)^(jℓλ)M。R92全部pole与bounded判别因此扩至所有充分大Gaussian split p，仍保原joint/E-Frob/t=0限制；bounded⇒bad无需joint/t。CM sum-of-squares唯一分解排除1−εa_p的例外（只可能p=5），finite时每层留数估值仍v_pM′−(k−1)。
+
+
+## R95 — 同一十个差分的physical像格全位指数
+
+[完整证明](results/R95-the-global-physical-joint-image-lattice.md)。不加quintic权，四个真实Hecke差δ_i的十个δ_iδ_j在固定physical整模型的H-jet像格指数logB_H=O(H^(5/4))。有限S处只选一个unit方向并以同一固定s=az清整、LTE付O(H)；S外用四生成元box collision累计所有𝔭^j，未漏Wieferich深度。所有大ordinary full-unit-generation处，原usual无限恰Ω属完整十列积分germ像，也恰每个finite jet属像；先有限处faithfully-flat下降再compact交。真实同十算子的Petersson preimage却无条件不存在。尚无把local解升到Hilbert preimage的桥，固定arch rescale另付O_a(H²)。

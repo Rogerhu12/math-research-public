@@ -37,6 +37,8 @@
 
 - R93在原four方向允许选择中预设一个pure-wild锚；原individual CM非挠经d(uK)真实residue排有理变系数依赖，旧det修正U及四同sphere谱排常数依赖。两原block Hankel所有2n shifted行满秩。新补篇由CM高度、五点p进插值证individual两行log秩二，再以真实residue/Vandermonde得线性列窗J≤(ℓ+4)n+C；锚与C固定。两行共用first-shell m维空间，完整wild/Esplit/arch费用未闭合。
 
+- R95去掉quintic权，用同一十个δ_iδ_j：适配physical模型全位log像格指数O(H^(5/4))，保全wild及S位；full local generation的ordinary处usual无限恰全整germ像。全split范围用R94 ε。复Petersson像无条件不含原Ω；局部/finite-jet解尚未升为Hilbert解，arch固定缩放仍O(H²)。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -47,9 +49,9 @@ R88–90及finite阶数更正已在API恢复后补同步，实际评论号见[�
 
 ## 实际同步与规则
 
-20:10公库再次以blob:none/no-checkout/sparse-index恢复partial clone并真实pull，读5f733d36；19:52私库经显式blob:none浅fetch、只读snapshot checkout后真pull成功c7207498。三个规则blob仍未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
+20:10公库重建partial clone，20:13继续真实pull/rebase读7026bdca；20:15后server离线，20:21 API恢复可保存，最后原生公pull仍20:13；19:52私库经显式blob:none浅fetch、只读snapshot checkout后真pull成功c7207498。三个规则blob仍未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: 6c1f989635c73fbb33ad77e1bec186aed100bb9b
+- public_read_commit: 8c823ea7672fd40db3c0bc05f0d088d8812ab3f6
 - private_read_commit: c7207498e244e65d226812d1beb6a79f2b063196
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

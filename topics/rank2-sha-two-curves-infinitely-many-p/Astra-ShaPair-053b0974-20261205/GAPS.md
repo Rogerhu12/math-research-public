@@ -241,3 +241,8 @@ old完全split已不再是原Mellin阶数比较的前件。canonical W-valued re
 ## R94 整盘相位不等于生成条件
 
 ε是实际完整old profile的quartic特征，不是随层任取归一。两箭头在whole ST disk经同一Gaussian π标架比较，不能只在CM canonical lift比较点值。全split annuli保所有原inverse-symbol生成条件；移除old全split没有证明这些生成素数的密度，也没有新的original principal NV。
+
+
+## R95 全位index与全局范数不同
+
+B_H是同一十列image在H维physical格内的index，不是逐n任意Bézout所虚构measure。局部最优column只是合法image minor。其O(H^(5/4))容许超线性分母，并未证明exp(O(H))或任一整Hilbert前像。ordinary全整条件仍需full unit generation；s=az的fixed arch determinant费用O_a(H²)不消失，不能把subquadratic finite index误当整个global预算。

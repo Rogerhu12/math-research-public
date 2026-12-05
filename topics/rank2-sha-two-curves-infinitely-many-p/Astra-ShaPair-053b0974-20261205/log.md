@@ -356,3 +356,12 @@ R93线性窗已原生推545328420260b75996c016800929b6fb8be2e7a1；第一次非�
 ### 2026-12-05 20:14 UTC — R94 full split annuli
 
 original 073ac29f850de79f55259757d5dd2109a96a3a05因connector quota以两段全文交根，global已独读原blob。根逐核old标签t→bt的barτ逆特征、π与barπ的central [p]、ST extension pairing整盘比pλ、pullback differential因子及Cμ recurrence。对ε=±i的1−εa非单位排除，根明确用Gaussian prime sum-of-squares唯一性，不把a²+1=p当Pell型不可能。R94主稿已推6c1f989635c73fbb33ad77e1bec186aed100bb9b，真rebase读7026bdca02c065c321301b6ac980d51895302bfa，规则blob不变。
+
+
+### 2026-12-05 20:19 UTC — R95真实joint physical像格
+
+literature b01e408f416ea615d26feb8f76bad2960529e311经global原blob全文核，根于connector限流时读三段完整转发并逐核。根核triangular physical columns、全𝔭^j finite-image cyclicity、四维collision计重和partial summation、固定S至少一unit方向及LTE。环带preimages先uniform整选，再centered拼贴补δ_0；finite-local-ring compactness保完整十tuple，不能在无限unram W直接取紧交。正文用已审R94 ε^j单位版本把oldsplit量词扩至all Gaussian split；生成条件完整保留。
+
+20:15左右执行server offline，R94annuli首状态检查尚未完成，未产生新local commit；该全文及R95待发布bundle均完整保留，继续原文与数学审核。
+
+20:21 connector配额恢复；R94 full annuli已CAS推8c823ea7672fd40db3c0bc05f0d088d8812ab3f6。API读取的base为6c1f989635c73fbb33ad77e1bec186aed100bb9b，根及课题规则blob未变；这是API保存，不冒称原生pull。
