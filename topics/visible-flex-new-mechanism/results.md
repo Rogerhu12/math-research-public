@@ -1,5 +1,9 @@
 # results：最近结论与完整历史索引
 
+- [原全有限锥上的有向严格可行下降证](results/R939-a-retained-material-direction-has-a-directed-feasible-descent-certificate-on-every-original-affine-metric-cone.md)：保留实际系数与 AlmostSolved 状态，全原锥和独立 H/E 同证；0 新优化。
+- [严格证后第三次真实材料拉回](notes/2026-12-05-47573767725-a-directed-finite-primal-proof-leads-to-a-third-actual-new-reference-material-step.md)：i7 真实粗/细峰降到 1.003289/1.009428，三槽族完整保存。
+- [32 中央实步后的四个新完整材料模型](notes/2026-12-05-47574181990-four-new-complete-material-models-on-the-thirty-two-step-middle-physical-inputs.md)：三原门过、i2 接实际系数的严格证；全 9727 点，不重旧模型。
+
 - [两真硬帽沿共同渐近方向进入四片有正宽的同度量直纹翼](results/R939-a-common-asymptotic-direction-continues-two-moving-helicoidal-caps-by-genuinely-ruled-wings-with-the-complete-fixed-material-metric.md)。475727三完整接体仍有曲率与法球违反。
 - [六条母线的全刚姿闭环逆和两张正帽的完整法导拼合]( results/R939-six-generator-lines-control-the-rigid-pose-of-an-entire-ruled-annulus-and-two-cap-normal-traces-close-a-common-metric.md)。给定量局部收缩，跨变号的正帽接合尚缺。
 
