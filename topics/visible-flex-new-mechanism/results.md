@@ -114,3 +114,5 @@
 - [两整极帽倾斜与跨环短链](results/R938-tilting-the-two-whole-nonround-polar-caps-lengthens-one-crossing-but-increases-the-curvature-of-the-central-wide-annuli.md)。246个真姿形、55次新径钟，两个入选新g过全256相移，独立空间主曲率11.936/10.294，跨环短链1.51432/.87169。
 
 - [两个自由端的真余法向排除另一张宽肩实体](results/R938-both-free-end-conormals-exclude-every-rotational-metric-on-the-second-separation-optimized-wide-world.md)。对.82旧未倾体，起角π的惩罚最短曲经134个叶区间覆盖整个终圈，最小有向超额4.9210×10⁻⁶；七个内点各可动2×10⁻⁷，仍排所有旋转度量与任意端角注册。
+
+- [逐高真刚截面与两条跨环短链](results/R938-bending-rigid-horizontal-sections-extends-both-actual-short-crossings-but-all-95-sampled-worlds-exceed-the-waist-diameter-budget.md)。95张新整世界中最小采样直径3.13258/3.17480，均已超过真腰必要3.10；两入选新径钟过256相移且保两口六迹，独网曲率5.396/5.966。
