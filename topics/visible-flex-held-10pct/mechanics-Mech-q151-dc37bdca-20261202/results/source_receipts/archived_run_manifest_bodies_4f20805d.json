@@ -5181,6 +5181,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-38-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "5f48fdeed1cb5b403343ff4a19adfd1b397457e5835864f3267f78f327f4b014",
+      "git_blob": "84147ec46c8b8abb48b0001c2aeeb9c8867d1cfe",
+      "source_commit": "3bda71dcddc36ba2d61f1e6d03edddd2c64584cb",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-4-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "3ce8497cdfb5389d6b7636e1b573ed7db660d71161931bf02052f947e652ba35",
@@ -6843,6 +6851,14 @@
       "git_blob": "8ff940cdbf146f6e3ebf22cb4a562319e1a17c6d",
       "source_commit": "b516a8b753ac736811fcf88883e13f6fe6ba3ac4",
       "producer_script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/run.json",
+      "bytes": 12699,
+      "sha256": "7b0848fbabd68d88a76c53aa4b4abe7eccfcf78e7397d1edf49755bad4b971b4",
+      "git_blob": "f9f27b10cf4a19752755ca1f41320f43383ec9c7",
+      "source_commit": "3bda71dcddc36ba2d61f1e6d03edddd2c64584cb",
+      "producer_script": "amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py"
     },
     {
       "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/run.json",
