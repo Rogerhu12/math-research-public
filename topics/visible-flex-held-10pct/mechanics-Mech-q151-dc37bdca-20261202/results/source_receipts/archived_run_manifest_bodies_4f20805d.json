@@ -5229,6 +5229,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-43-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "29e9c886109f348cf8b4340b49f2cf181b6db2eb35a289e6724bc32c2b2275bb",
+      "git_blob": "b40b892a9d56d7bccd6b658faa8261bf021041fb",
+      "source_commit": "9bf1c3c6fe399022c4080d7ac8c0bdc5de16da9e",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-5-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "8e1dba51a696f6da250624fbf24d4f4e568e0550d41850c31b0e815ed8d5532d",
@@ -7027,6 +7035,14 @@
       "git_blob": "51ddf5f0cf76a80e095c5b24ac421338ec54f984",
       "source_commit": "d8f3b70ac2d3ae944d1bc79a204c4b43b597acd7",
       "producer_script": "contact_H020_soft_free_1931_actual2048_independent4096_partial_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47577725236/extension-1-read-H060-midpoint-zero-phase-original-source-cursors-and-stop/run.json",
+      "bytes": 1737,
+      "sha256": "89cd2ed2a0f258e173a46a2ff8b0a4ce60928de132c934bd58bce43361f14f22",
+      "git_blob": "0d3cb8016a15dfcc1a7153c3528caf74369b17f3",
+      "source_commit": "9bf1c3c6fe399022c4080d7ac8c0bdc5de16da9e",
+      "producer_script": "read_H060_actual_half0_source_rows_and_material_cursors_4f20805d.py"
     }
   ]
 }

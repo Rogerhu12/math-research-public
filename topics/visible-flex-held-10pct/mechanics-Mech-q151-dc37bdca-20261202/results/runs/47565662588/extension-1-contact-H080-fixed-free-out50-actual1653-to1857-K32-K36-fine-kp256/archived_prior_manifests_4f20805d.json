@@ -1,0 +1,16 @@
+{
+  "source_commit": "9bf1c3c6fe399022c4080d7ac8c0bdc5de16da9e",
+  "retained_current_manifest": "results/runs/47565662588/extension-1-contact-H080-fixed-free-out50-actual1653-to1857-K32-K36-fine-kp256/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 3166,
+  "tracked_directory_before_bytes": 197354207,
+  "registry_sha256": "7ec87f737630a025751dc0fb2f37d1c4dd9b251046b7b48fbb93b750664a736f",
+  "old_coarse_readbacks": {
+    "removed_count": 32,
+    "original_bytes": 4751559,
+    "registry": "results/source_receipts/archived_coarse_free_and_held_readbacks_4f20805d.json",
+    "registry_bytes": 11747,
+    "registry_sha256": "4bd54a9c5697eae92c19a4a591a309a055c154a2c993f2c600837dae1ac7f38b",
+    "donor_commit": "9bf1c3c6fe399022c4080d7ac8c0bdc5de16da9e"
+  }
+}
