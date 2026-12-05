@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_fit_the_darboux_height_and_both_integrable_horizontal_coordinates_of_the_true_five_layout_spindle.py",
-  "source_git_blob": "e97e1e360eb0945ba017e9a77d051e2f273c702a",
+  "source_git_blob": "3ef61c4df8f08a00f3833a9440edd70105a0ae60",
   "dependency_blobs": {
     "scripts/r939_reconstruct_the_scalar_radius_at_every_material_point_about_three_distinct_spatial_centers_on_the_full_meridian_spindle.py": "b836f87426c99d325889acbb14451981ddcbc93e",
     "scripts/r939_solve_for_whole_reference_band_replacements_with_the_measured_twelve_spindle_worlds_and_one_frozen_metric.py": "9bfbf31f08beb2f4ee46d6e7d1c1b3e41b1e3054",
@@ -1220,5 +1220,38 @@
     0.06,
     0.025,
     0.01
-  ]
+  ],
+  "restored_accepted_statistics": [
+    {
+      "e": 0.20081540999516911,
+      "k": 1.8801614570365488,
+      "ball": 0.02701306339681464,
+      "k0": 1.3684259704200148
+    },
+    {
+      "e": 0.2003175836357638,
+      "k": 1.8410816414142308,
+      "ball": 0.023982752738994417,
+      "k0": 1.3873990693504015
+    },
+    {
+      "e": 0.20114424905265937,
+      "k": 1.7194422254203938,
+      "ball": 0.025753867609995318,
+      "k0": 1.3928820770426869
+    },
+    {
+      "e": 0.20108481454725302,
+      "k": 1.8703517687034599,
+      "ball": 0.025110112046592414,
+      "k0": 1.3752166798207832
+    },
+    {
+      "e": 0.2016174567031146,
+      "k": 1.8406977245072353,
+      "ball": 0.0241143964263979,
+      "k0": 1.3452790387097622
+    }
+  ],
+  "early_receipt": 47546115925
 }
