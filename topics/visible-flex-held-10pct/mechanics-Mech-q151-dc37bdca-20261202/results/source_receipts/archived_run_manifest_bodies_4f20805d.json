@@ -6659,6 +6659,14 @@
       "git_blob": "296afa0a232c08fae7ea7427aa04fc8aae4de451",
       "source_commit": "0b7b68d7e980d9ccf53d78cd862fcc0fb79722bb",
       "producer_script": "contact_H080_return310_2048_measured_seven_control_realization_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47548385341/extension-1-contact-H060-fixed80-4197-actual-second-trial-group-from-accepted-7a7edd/run.json",
+      "bytes": 2114,
+      "sha256": "85c3a7080c1ee1c38e240805738497736b4693db99ac28494c861fe53537a9a4",
+      "git_blob": "f96b46e35c9e71b07b64e955afee8ba6dc6e73f3",
+      "source_commit": "f6ae24c56ae72021291a58421ff5736a8e795639",
+      "producer_script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
     }
   ]
 }
