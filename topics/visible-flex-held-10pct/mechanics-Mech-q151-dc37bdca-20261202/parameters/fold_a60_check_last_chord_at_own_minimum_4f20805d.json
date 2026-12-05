@@ -1,0 +1,19 @@
+{
+  "original_archive": [
+    "parameters/read_a60_measured_minimum_from_original_affine_sections_4f20805d.json",
+    "ee92d467e359b7863000bb337dfa61ab5b235a397d08a2b083c06c0383d8cf4b"
+  ],
+  "actual_minimum": [
+    "results/runs/47516201494/extension-1-a60-read-original-measured-minimum-trace-and-both-source-tangents/output/actual_60deg_connected_minimum.json",
+    "25f09482b69dc10fc1720e2662fc6fe0c11c15000498920dcc78bde5b475924f"
+  ],
+  "operators": {
+    "scripts/fold_a60_material_chord_physical_rank_4f20805d.py": "56fd4e6cd5cb940713c6e5a3ef8fff5923c8f3f29a426c66c13b3a98ffa825fa",
+    "scripts/fold_a60_one_chord_at_measured_minimum_4f20805d.py": "08957c61113338651aa5d884a64eb2e852097d7774d00d834ef4c672d19fd343",
+    "scripts/fold_a60_same_wall_connected_amplitude_roots_4f20805d.py": "2f5253d61b1f635c47cc7020b11fa5712eabec5a8d9a3557cadf3c3c38677399",
+    "scripts/fold_a60_actual_chord_wall_response_4f20805d.py": "ef2a5d818f5ef3b3a7c957408db626f9d91f96e0905d719c2486c9125ae2273c",
+    "scripts/fold_a60_preserve_actual_chord_frame_4f20805d.py": "f5b50b7d888b24fcd688e5be4e891e4149fa5ad23c62aa847268df1d861436e1",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0"
+  }
+}
