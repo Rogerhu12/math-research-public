@@ -1,0 +1,22 @@
+{
+  "source_script": "scripts/r939_certify_the_new_shared_angular_supports_and_both_complete_scalar_meridians_by_exact_bernstein_bounds.py",
+  "source_git_blob": "2ef18bcac71ac7be93f4a14b25df1a442a472159",
+  "dependency_blobs": {},
+  "restore": [
+    {
+      "id": 15949139556,
+      "bytes": 261352,
+      "sha256": "c535461fb143602d63f99c6e9010f270acf8257447cb80479459cb75c89b97b9",
+      "files": [
+        {
+          "name": "rational-shared-hermite-spindle-input.json",
+          "bytes": 972844,
+          "sha256": "5cdc2bc6851c22f09c3293934fd40f78e16e621be9c91be70a3e2b5783395313"
+        }
+      ]
+    }
+  ],
+  "target_radius": "1.781",
+  "maximum_depth": 16,
+  "scope": "Exact rational Bernstein bounds on the two new normalized-angle shared Hermite supports and the two entire scalar meridians. Certify rho=h+(P/(2*pi))^2*h'' with a directed pi interval. The meridian bounds are before the separate true-donor endpoint replacement. No inference to the whole initial surface without its other donors, positive mixtures, exact endpoint patches and complete height range. No geometric evaluation, inverse, fit, old extrema or PDE."
+}
