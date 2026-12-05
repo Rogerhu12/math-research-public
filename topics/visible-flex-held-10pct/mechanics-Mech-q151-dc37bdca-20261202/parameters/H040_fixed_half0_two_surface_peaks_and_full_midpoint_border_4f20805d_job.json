@@ -1,0 +1,20 @@
+{
+  "name": "H040-half0-actual-inner-and-outer-peaks-full-midpoint-space",
+  "script": "amplitude_H040_fixed_half0_two_surface_peaks_and_full_midpoint_border_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H040_fixed_half0_two_surface_peaks_and_full_midpoint_border_4f20805d.json",
+    "--plan-sha",
+    "22254fbcd31b541a4144a51c2d79db167822a2ab838134325d074da1d36bd6ee",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}
