@@ -1,0 +1,63 @@
+{
+  "producer": "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e",
+  "source_commit": "ad841280bfac37e2c435776f589aaad540af4ece",
+  "job_id": 145556245423,
+  "archive_bytes": 418298537,
+  "manifest": {
+    "bytes": 181960,
+    "git_blob_sha1": "d2debf0e23db7e23f33e134f65c9455789cc6f23"
+  },
+  "case_directory": "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source",
+  "contract": "e0fe20533252fada1581c16f4fd782f67ef5041acc7f58a02b5a01854b0bb9cc",
+  "h_mm": 0.8,
+  "first_new_index": 39,
+  "stopped_index": 45,
+  "original_same_control_index": 27,
+  "members": {
+    "phase_history.csv": [
+      14734,
+      "a916cca9bb07a7e82946a25a4af578885e0d268c14810471e0c7370cd84e5808"
+    ],
+    "history_identity.json": [
+      2106,
+      "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807"
+    ],
+    "points/cycle_027/point_result.json": [
+      14777,
+      "2f83b54d88157449e6e5c5d5e2f67e0ba8297304eabb9e4cf2c41dae38861b12"
+    ],
+    "points/cycle_038/point_result.json": [
+      8549,
+      "b6791709ef82e50114eb9511b3a62ee42208930538ab67104ef7b825d17c7c90"
+    ],
+    "points/cycle_039/point_result.json": [
+      8493,
+      "a93eca6a25b9bdbba3532be73f1c1e2a2aaf3dade277f736b41ffe7a29a09a06"
+    ],
+    "points/cycle_040/point_result.json": [
+      8520,
+      "46da8c214ae7efbd9a366fe93d38b515456e2d45a1c56b23d71a7990aaab20ab"
+    ],
+    "points/cycle_041/point_result.json": [
+      8514,
+      "c1131cba1f521e8683bbc16be503652e5ad9539681001bea4a5c873fa5bd2ce8"
+    ],
+    "points/cycle_042/point_result.json": [
+      8528,
+      "6f68848c7d837baf51c53cdc68ae9558eb22c7ff1f8958541e7772e549a5d2a8"
+    ],
+    "points/cycle_043/point_result.json": [
+      8461,
+      "8397b38ae729aa1bdcbfd12a6bfb1630f4a5fe1fa4318e878d98511970bc8474"
+    ],
+    "points/cycle_044/point_result.json": [
+      8437,
+      "193b2177788ead6e621d7748f10b327cfd72c8f87af100418e50a9fa35e5ec6a"
+    ],
+    "points/cycle_045/point_result.json": [
+      8577,
+      "4ef3a327cb126069d77dd3f574de6a72ad5db68d5fc8866502b74a768404320e"
+    ]
+  },
+  "output": "results/source_receipts/H080_actual_six_return_fields_through140_and_135_stop_4f20805d.json"
+}
