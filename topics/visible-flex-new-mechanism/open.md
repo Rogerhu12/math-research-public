@@ -10,7 +10,7 @@
 
 47521062019真实正质量/谐和乘积已正式5e99afd4/639cfa75，四场零重旧PDE或曲面求值，细网正向比1.05072328、上端任意重标不变6维1.03120890。完整法向应力art15933221430；只属475189初末且缺有向积分，不迁新物。exact475228真面积/容量根虽能闭，却超曲率，已取原实际角向体；当前47524091265全XYZ与两标同解，且正在释放真上帽的完整同g realization 参数。
 
-root47522749133已正式失败独网：工作2.3885→.9397、独网3.2742/4.9819，575新六迹全存不重。诊断[47525682984](notes/2026-12-05-47525682984-the-independent-material-peaks-pass-through-empty-working-spline-cells-while-the-exact-pullback-and-curvature-identities-agree.md)零新几何，48/48峰经过空工作样条格，拉回及同点曲率误≤1.8e−15/1.2e−14。下一实际用475216 A2八个修正实体+原初I0，准确Orbit(newcenter)∘M∘旧L∘新Φ（f6dc1708），每真径knot格3Gauss+结点×≥64角，最大谱支撑核b7aadadf整矩阵保存且只真实Gram验收；新司机590fcb0f/cfg80092f08已经唯一47527065421运行，trigger553d522a；第三独网用每格4Gauss×97角。
+原475227空格失败已正式19a75d00。新A2 [47527065421](notes/2026-12-05-47527065421-covered-spline-cells-and-full-spectral-material-steps-improve-the-repaired-rolling-images-on-three-independent-layouts.md)在逐格覆盖后14真层，工作1.55905→1.26171、两独1.22907/1.24801、第三新9506点1.30030，仍远离1ppm且早真实κ4.75513。所有83六迹/398227点和完整模型保留。root现在固定475273这次实际新初I0，接已通过原位/二导审的3ed903e4全共同坐标接口；将保有限Q/Q0及2Q:II，用于继续真实形变，不混不同g的数列。
 
 第三完整receiver原D₂已排纯改标；475268闭真实面积、475278新4体仍有曲率/球穿，且新格暴露旧.625 SC−1.81921，不能把旧前六负采样升级全管。真初D保持时目标可用r=.298，cap新47529077692付8个非节点实体并准备实际初态完整Schur界。global两种固定g全程未过，正在改真实硬姿/两h路径；exact475273十二双实物步已返，root下一固定这一次实际新初I0作全材，不混旧g数列。
 
@@ -50,7 +50,7 @@ exact新跨体DN的两侧形导已全文核对，period项与反侧λ因子正�
 
 ## E. 同步与恢复
 
-Native111私/公实际pull均13:42:32 UTC，双README/私规/QUEUE同，push57316a4d；先排14:10，两库绝限14:42:32。每pull含NFF查双README，变只读差异并记HANDOFF；结论即推，全部标准前持续。
+Native112私/公实际pull均14:11:18 UTC，四文件同、pushdb62e553；先排14:40，两库绝限15:11:18。每pull/NFF查双README，变只读差异并记HANDOFF。
 
 ## 1. 历史阶段与保留的完整物体
 
