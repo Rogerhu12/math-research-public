@@ -298,3 +298,9 @@
 - 2026-12-05｜[20图的整三维位置周期](results/R939-one-balanced-vector-flow-encloses-the-joint-three-dimensional-spindle-position-error-on-each-of-twenty-anchored-graphs.md)以整流和有向原始解夹住最优量，全宽<3.32e−9；[十二个有限空间模型](notes/2026-12-05-47540045443-two-finite-physical-spindle-steps-reduce-the-fixed-metric-error-on-all-five-layouts-and-increase-both-held-bending-peaks.md)两取，五网真实固定g误 .182910/.182811/.183500/.184174/.183790，两独网弯曲/球穿反升。下一改上帽实际刚姿与真实接带。
 
 - [Eighteen actual updates in thirty-two differently oriented spatial regions](notes/2026-12-05-47540017633-eighteen-updates-in-thirty-two-disjoint-physical-regions-improve-the-terminal-curvature-but-miss-the-upper-material-peak.md) reduce the independent terminal curvature to 3.10238. The unchanged upper marked metric peak falls outside every region, and the second rolling-ball depth stays .00065348. (`b435b57a`)
+
+- 2026-12-05｜[初体共同有理接缝及完整法向管独立复核](notes/2026-12-05-independent-review-of-the-exactly-joined-initial-sphere-and-its-complete-directed-normal-strip.md)：根已核精确47缝、分片转移/全局C²区别、A-flow全平行覆盖、嵌套及最近点唯一，并核有向标量出口；只该新初体，未替代全时共同g。
+
+- 2026-12-05｜[向量位置对偶及固定g完整reach凸门独核](notes/2026-12-05-independent-review-of-the-vector-position-dual-and-the-fixed-metric-convex-reach-conditions.md)：核tensor核范数总质量、完整短测地线法球/中切向弦比较和远对门；正η全协变Hess只是充分限制，实际曲面仍须全域验证。
+
+- 2026-12-05｜[47540468872新物形完整二jet及法号审计](notes/2026-12-05-47540468872-retains-the-new-physical-movie-complete-jets-and-stops-before-solving-at-an-oriented-second-form-audit.md)：16678新源点已全留，13.3674s含import，0LP。X/T吻合，II审比较了相反法向；47541106865复用两完整cache按保存N重新核验再解新同初材料。完整原料压为47.96MB，禁重1.4GB恢复及旧source点。
