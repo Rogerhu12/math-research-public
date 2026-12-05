@@ -1,0 +1,24 @@
+{
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.json",
+    "--registration-sha256",
+    "41eeea0bffa7e80f7a44383b9863385143e492a0d3f3cc00902077a427ac96cd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "2",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ],
+  "name": "contact-H060-fixed-sync-own-phase632-fine-pads-natural-A-to-10",
+  "script": "contact_H060_fixed_sync_own_geometry_from_natural_A_4f20805d.py"
+}
