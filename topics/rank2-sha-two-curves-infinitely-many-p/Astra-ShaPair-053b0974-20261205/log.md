@@ -316,3 +316,8 @@ original完整0b2985d0d03162b092ed3b1a40b54865cb034b9d经根/global独立全文�
 ### 2026-12-05 19:41 UTC — 真一次差整范数及双库恢复
 
 根/global全文独审7b9abdf45c8d2684f3809684bbeb8e56ea1def22，逐式核tame-linearized wild在one-forms的norm、B(A)≤1、ΠJ的ρ^m界和dZ₁恰p⁻1，ordinary逐环带与central residual ball的finite jet极限，以及全余位实际symbol。补明确size≥ρ³的系数不等式。公库已实际部分clone+pull 1df3f0b60b6eddb3c5f2850302171941f4cdf8e8，规则blob未变；私库partial clone已checkout，但pull以invalid index-pack output失败，最后成功仍18:59的2ad18892，本次不记pull成功，继续重试。R92已e42aacdc，#85评论7444103209。
+
+
+### 2026-12-05 19:50 UTC — 真首壳与固定Hankel独核
+
+literature 98f16067a4eba3d59783aae9586984474bf4a7b5经根/global全文核：ordinary任意t的真实M′常数、有限wild fixed nodes、inert共同Z₁ residue、一次差各向异性积分、同一actual P′/P rank与所有余项范数。明确two-row[A,B]消元两种usual情形均无条件。一次差norm已native8dfd728dc2c0d9ca0d1fb9da85875e407e04922c，rebase读ef213b2ee32f8127068b5f46d083ac26d09e9c94，规则未变。私pull两次invalid index-pack output，继续显式filter+浅fetch重试，未记作成功。

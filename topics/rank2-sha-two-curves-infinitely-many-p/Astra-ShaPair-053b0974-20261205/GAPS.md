@@ -211,3 +211,8 @@ E-split处的实际symbol prefix max不能凭density或逐n heights压成exp(O(H
 ## R92 一次差的真实size仍不含bad判别
 
 同一physical h_i的改进现在是整Gauss norm，不只是radius；t_p=0的joint子集有可求和size缺陷。但ordinary这一点及全盘整都是无条件，原bad多的一次Mellin零已经消耗在固定差分中。剩余E-split、nongenerating、wild费用不能省略，尤其不能把逐n symbol gcd代替同一完整measure的像格。
+
+
+## R92 同一Hankel的pole rank成本
+
+真正第一壳极空间rank=m=p±1，所以不能让每个entry各自承担一次全scalar分母；同一minor已有精确rank上界。但首壳pole rank在p≤2n汇总只O(n²)，其消去本身还未压过完整wild/Esplit/arch成本。aux B列在finite和bad均可剪切，不能用它偷计净收益。

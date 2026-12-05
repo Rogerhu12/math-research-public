@@ -211,3 +211,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R92 补篇 — 一次真实Hecke差分的同一physical整jet
 
 [完整证明](results/R92-supplement-the-true-jet-cost-of-one-fixed-hecke-difference.md)。h_i=(g_i^*−1)A/dz在joint惰处及old-split ordinary处均无条件有ρ‖h_i‖≤p^{t_p}，ρ=p^-c/[p(p−χ)]，共同prefix分母≤floor[t_p+c(H+1)/(p(p−χ))]。t=0给真正graph size≥ρ³，普通更全盘整。原full forcing、wild log的恰一p抵消、坐标/微分导子完整付；其余good位保2vD−v(γ_i^n−1)、E-split和p>H实际费用，未得全位summable defect。
+
+
+### R92 补篇 — 真首壳留数与同一Hankel的极空间
+
+[完整证明](results/R92-supplement-the-common-first-shell-residue-and-the-fixed-hankel-matrix.md)。joint ordinary任意t_p的原首壳共同留数为−pM′/[(p−1)log(1+p)p^(2t)Q(0)²]，故原finite恰全p−1点真极，bad恰无极。一差微分的各向异性Petersson谱仍发散，故超越。原同一Hankel的principal-part rank精确m，按列多线性只收min(n,m)份极费用；two-row [A,B]虽固定源独立，但B自带极使局部剪切无条件，不能计为bad增益。所有wild和E-split费用保留。

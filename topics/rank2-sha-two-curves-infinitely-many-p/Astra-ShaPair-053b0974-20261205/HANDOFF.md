@@ -47,7 +47,7 @@ R88–90及finite阶数更正已在API恢复后补同步，实际评论号见[�
 
 19:35公库恢复partial clone并真pull 1df3f0b6，规则未变。私库重克隆后pull遇invalid index-pack output，未记成功；最后成功18:59真pull 2ad18892，重试中。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: ef213b2ee32f8127068b5f46d083ac26d09e9c94
+- public_read_commit: c3671c45defbe911c9096d2877e413a6620a1a3c
 - private_read_commit: 2ad1889234cdf2ad62c65066560c055164be6377
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
