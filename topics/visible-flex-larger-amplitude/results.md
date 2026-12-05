@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1325](results/R1325-a-flat-cap-arc-excludes-a-linear-curvature-onset-for-the-frozen-metric.md)**：帽填盘的Gauss映射度与面积公式在纯C²下排除固定58e保原未标卷帽的精确等距领；不排有限ppm近似。已改用正宽精确平领的新固定目标，继续全肩求解。
+
 - **[R1322](results/R1322-the-frozen-cap-collar-has-a-strict-four-ppm-defect.md)**：在原0280/3675/58e的帽缘给真实有向点证，误差严格>4ppm；原内部XYZ、旧normal、原材料剪切全保此点，受限空间不可能达1ppm。结论仅限保同一阶jet的类，新增直到帽缘的修正已在实际推进。
 
 - **[R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)**：原后复合实际两接受、完整物理同0280；全有理detD新P>.63808，继承原全时几何/宏材料商/像差。两独立网降到.00385750049/.00386151132，仍未付整域1e−6和原容差精化。
