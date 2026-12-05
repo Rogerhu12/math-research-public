@@ -127,3 +127,9 @@ R40 native第一次非快进后立即pull --rebase成功（02:29:57 UTC，9dfd94
 旧CM Galois与conjugation逐符号给g_d=(f_d+f_d∘[i])/(2barλ√d)∈Q(E)，固定三元源的标准diagonal只在n≡1mod4出现。原first digit=(A2/8)(p/d)barλ√d·a_(d,p)。已查重：a091R4早有全p固定一元Φ_s、#85R22有四元；R41新增为whole Hasse平方与消参数，不把固定表示再算首创或主目标。global核旧Miller/Hasse文未见同一普通K_p恒等。
 
 惰性新private8201的桥比已登137 R1082/219 4ec5 R3弱；首一元模p系数受rank2恒迫零，不作目标。继续真p²/p³位。02:50写入时native离线，按根8/17最新main CAS推本会小文本；最近成功实际pull及规则读点不变。
+
+## 02:57 UTC：完整有理diagonal的严格号
+
+R41已推78f8cb54322b2fdd4932f4b03abb328f2584fdbc，#86评论7430616479、#85 7430616681、#84 7430616867。逐字核远端blob94a68af7。
+
+对R41实际a_(d,n)，已完整证明所有n=4h+1≥5有(−1)^(h+1)a_(d,n)>0及真实critical L值乘multinomial下界。ρ=exp(πi/4)后全部输入系数同号，logconvex系数的倒数归纳付B系数非负，完整多变量求和无抵消。只存notes作为已核输入，不将实数正性称模p单位。Bachmann11/28正式机制仅从特别三/五次harmonic关系推出大矩阵降秩；global已核一般positive rational diagonal也可能对每个prime深整除，仍需本题实际整矩阵联动。
