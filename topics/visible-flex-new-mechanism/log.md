@@ -328,3 +328,8 @@ native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push
 [474448唯一完整记录](notes/2026-12-04-47444833502-exact-spatial-and-material-rebases-do-not-prevent-the-new-complete-world-from-getting-worse.md)主3935f7dd/blob9db2a99f。32新向26取/128幅，三次世界和材料6迹差0；原人工C墙解除，但五独立完整网g4.564–5.873、κ4.786–5.893、D下4.85、球+，均比父体退步。102幅拒于工作网曲率，近帽峰未被该网捕获。保全失败定义和更平父体，不继续同基同目标。下一完整面积/参考选择与两网最大谱、曲率控制联立。旧g面积严格排除已是正式结果，不能再冻结。
 
 [Native77–78实际同步](notes/2026-12-04-native77-and-native78-the-actual-non-fast-forward-rebase-and-successful-push.md)：最新public23:48:30/private23:48:28，NFF立即真pull--rebase，23:48:32 push ca83cd0d成功；最终头两公开README与private实际头根/QUEUE重读同前。下一00:10、绝限00:48:28 UTC。
+
+
+## 2026-12-05 00:04 UTC — 新共同面积与双完整图求解已触发
+
+[新输入与导数定义](notes/2026-12-05-the-flatter-parent-is-continued-with-one-common-area-and-two-complete-metric-guards.md)：47451348764/J145453628875，trigger33daa0db；明确回到较平474404，0旧方向重复，新g面积回缩及JP/PᵀJᵀ和双完整最大谱/曲率门。新workflow visible-r938-flatter-world-common-area-two-layouts-20261205.yml 为本课题执行，仅改变该公开CI文件；数组仍仅工件。返回待记。
