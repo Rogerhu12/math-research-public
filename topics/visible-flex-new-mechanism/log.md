@@ -266,3 +266,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - root转新完整2×2双SOC，三agent继续新整帽/非标量空间/压初高度输入；[完整恢复](notes/2026-12-05-recovery-after-the-new-material-return-and-the-initial-thickness-extrema.md)与H同步，全题未完。
 
 - 47544387677/J145749607476，三真单轴十二模型三幅，五网/摘要/全部物形[实返](notes/2026-12-05-47544387677-three-integrable-directional-changes-of-the-anisotropic-spindle-reduce-the-largest-fixed-metric-error-and-leave-a-focal-excess.md)。新47545361525复用五末场，解三非标量空间线场。
+
+- 47545361525/J145752654562：3组逾百万行梯度模型及15幅全回，零准入。[原世界、实物输出与摘要](notes/2026-12-05-47545361525-three-anisotropic-spatial-line-fields-have-regular-metric-roots-but-their-integrable-fits-fail-the-whole-spindle-test.md)。
