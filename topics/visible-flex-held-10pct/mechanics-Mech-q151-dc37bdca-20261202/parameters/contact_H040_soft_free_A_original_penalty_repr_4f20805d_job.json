@@ -1,0 +1,24 @@
+{
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
+    "--registration-sha256",
+    "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ],
+  "name": "contact-H040-soft-free-natural-A-phase635-fine-pads-original-penalty-replay",
+  "script": "contact_H040_soft_free_A_original_penalty_repr_4f20805d.py"
+}
