@@ -116,9 +116,9 @@ python computations/c9e73f4a_waist_axial_K.py step3.json shape4.json
 ```
 
 所有B样条的二进输入转成精确有理数；端点二阶由导数样条精确de Boor计算。两轴的正弦/余弦及所有角导数只用0、±1，全乘积二jet按二项式展开，最后用
-$
+$$
  K=\frac{(n\cdot X_{tt})(n\cdot X_{uu})-(n\cdot X_{tu})^2}{|n|^4},\qquad n=X_t\times X_u .
-$
+$$
 没有差分或有容差的符号判断。真实结果为
 
 ```text

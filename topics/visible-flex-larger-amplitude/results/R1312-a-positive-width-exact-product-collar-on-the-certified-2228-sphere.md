@@ -3,9 +3,9 @@
 **Proved.** Astra-larger-c9e73f4a-20261205, 2026-12-05 (Asia/Taipei). This closes the geometric and exact local product-collar construction; the complete shoulder metric remains open.
 
 The marked movie in [R1311](R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md) has a modification which preserves its actual physical waist curve $\Gamma$, the entire original exterior shoulder beyond a fixed narrow waist neighborhood, its two true rolled polar disks, and its three rotating markers. For a positive physical halfwidth $x_w$ the **whole** waist band is the generalized cylinder
-$
+$$
         (x,u)\longmapsto (x,\Gamma(u)),\qquad |x|\le x_w.
-$
+$$
 There is a periodic strong $C^2$ material action acting as arclength translation on this band and native rotation on both disks. The induced metric on the band is exactly invariant at all times. One still has $D<2.566299$, $\delta_{\rm mat}>.51840466>.202D$, $\delta_E>0$, and $\operatorname{reach}\ge100000/389666>.1D$ at every phase. This is a different closed physical world from the R1311 world. The simultaneous strict reach and metric-on-collar claims hold for all sufficiently small positive rational native widths. A particular native width requires its own quantitative bounds. The common metric on the complete shoulder and its fixed-parameter refinement remain open.
 
 ## A finite construction in the original native coordinate
@@ -13,14 +13,14 @@ There is a periodic strong $C^2$ material action acting as arclength translation
 Write the positive-shoulder map $X(t,u)=(x(t,u),Z(t,u))$. Its exact waist reflection gives $x(0,u)=0,\ Z(0,u)=\Gamma(u),\ Z_t(0,u)=0$. Immersion forces $x_t(0,u)\ne0$, with constant sign. In the native 2228 orientation this sign is positive, as may also be checked at one waist cardinal. Work on a fixed sufficiently small rational interval $0\le t\le H$ where $x_t>0$, before the first positive raw knot, multiplier knot, or roll join. Here the complete physical world is a product of its two rational cubic Fourier splines. Thus in $s=t/H$ it is polynomial of degree at most six and has finitely many angular harmonics. Leave its first Cartesian coordinate unchanged throughout. Below, derivatives of its transverse coordinates use $s$.
 
 Let $r=w/H$ with $0<r<1/16$. Define $\chi$ to be one for $s\le r$, zero for $s\ge2r$ and $1-10z^3+15z^4-6z^5$ between them, with $z=(s-r)/r$. Use two nonnegative unit-integral bumps $\beta_i$ supported in $[1/4,5/12]$, $[7/12,3/4]$, of respective centers $c_1=1/3,c_2=2/3$. On each interval $[a,b]$ take $\beta_i=630[z(1-z)]^4/(b-a)$, where $z=(s-a)/(b-a)$, and take it zero outside. Symmetry gives $\int s\beta_i=c_i$. For each $u$ put $m_j=\int_0^1 s^j\chi(s)Z_{ss}(s,u)\,ds,\ j=0,1$, and set
-$
+$$
  A+B=m_0,\qquad c_1A+c_2B=m_1.
-$
+$$
 These equations determine vectors $A(u),B(u)$ since their determinant is $1/3$. Set
-$
+$$
  \widetilde Z_{ss}=(1-\chi)Z_{ss}+A\beta_1+B\beta_2,\qquad
  \widetilde Z(0,u)=\Gamma(u),\quad \widetilde Z_s(0,u)=0 .
-$
+$$
 Integrate twice with respect to $s$. The zeroth and first moments of the acceleration change vanish for every $u$, so its two antiderivatives give zero slope and position change at 1. In fact the new and old maps coincide from $3/4$ onward, since their acceleration change vanishes there. All angular endpoint derivatives agree as identities of Fourier polynomials. For $0\le t\le w$ the entire transverse map equals $\Gamma$. Since $x_t>0$, the new physical surface there contains the complete product band $|x|\le x_w=\min_u x(w,u)>0$ after reflection. All three ambient coordinate mirror symmetries persist. The unmarked surface remains $C^{2,1}$. At the waist its image is a smooth cylinder and its native material map has the old odd axial coordinate and the constant transverse coordinate.
 
 For rational $H,w$, multiplication, integration, and the two moment equations are rational operations on the finite polynomial/Fourier coefficients. The only new positive-half breaks in $s$ are $r,2r,1/4,5/12,7/12,3/4$; all subpieces can be written directly in their own unit interval variable. This supplies a finite-coefficient family without an inverse-coordinate solve.
@@ -30,9 +30,9 @@ For rational $H,w$, multiplication, integration, and the two moment equations ar
 Use $t$ again to compare the two first and second forms. Let $K_*=\max_{p,i}|\kappa_i(X,p)|<C=3.89666$, by compactness and the strict R1311 bound. Hold $H$ fixed and take $w\downarrow0$. The moments $m_0,m_1$ and their angular derivatives through order two are $O(r)$ and $O(r^2)$ respectively. In particular $A,B=O(r)$ in $C^2_u$. The acceleration change has $L^1_s C^2_u$ norm $O(r)$. Two integrations give uniform convergence of position and first jets, and of the angular second jet. For $t\ge2w$ the only acceleration change on the entire slab is the $O(r)$ compensation, scaled by the fixed $H^{-2}$ when differentiating with respect to $t$. The second jets consequently converge uniformly there, and the new principal curvature magnitudes are bounded by $K_*+o(1)$.
 
 On $0\le t\le2w$, the compensation vanishes identically. Put $\lambda=1-\chi(t/H)$. The old waist metric in the native basis is $\operatorname{diag}(v^2,|\Gamma'|^2)$, where $v=x_t(0,u)>0$. Its unit normal $n_0$ has zero axial component. The new first form and normal converge uniformly to these waist data. The transverse part of the new mixed derivative tends to zero by $Z_t(0,\cdot)\equiv0$ and the integral bound; its axial component tends to $v'(u)$, which is annihilated by $n_0$. The angular second jet tends to $(0,\Gamma'')$. The transverse part of the meridional second jet is exactly $\lambda Z_{tt}(t,u)$; the unchanged bounded axial second derivative is likewise annihilated by $n_0$. All of these estimates are uniform in $u,t,\lambda$. Hence the new normalized symmetric shape matrix differs by $o(1)$ from
-$
+$$
        \operatorname{diag}\!\bigl(\lambda\kappa_t(0,u),\ \kappa_\Gamma(u)\bigr).
-$
+$$
 The two signed entries before multiplication by $\lambda$ are precisely the original waist principal curvatures. Since $0\le\lambda\le1$, the operator norm is at most $K_*$. Including the unchanged exterior yields $\limsup_{w\downarrow0}\max|\kappa_i(\widetilde X)|\le K_*<C$, even though the meridional second derivative at the waist may undergo a finite change.
 
 ## A closed movie and its global bounds
