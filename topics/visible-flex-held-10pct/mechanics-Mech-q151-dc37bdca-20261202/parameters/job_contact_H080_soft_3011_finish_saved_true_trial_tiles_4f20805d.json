@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+    "--plan-sha256",
+    "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "2",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_3011_actual4096_registered_trial_cursor_4f20805d.json",
+    "--resume-sha256",
+    "05fc1b9f67194b684c200d760806f0d2b60a86b15dfff305cb3b34bb3c0b2622"
+  ],
+  "name": "contact-H080-soft-free270-3011-finish-registered-4096-trial-tiles",
+  "script": "contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py"
+}

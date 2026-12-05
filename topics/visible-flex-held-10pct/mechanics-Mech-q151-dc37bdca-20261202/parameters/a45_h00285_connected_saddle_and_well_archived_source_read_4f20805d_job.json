@@ -1,0 +1,14 @@
+{
+  "name": "a45-h00285-read-connected-saddle-and-actual-well-barrier",
+  "script": "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/a45_h00285_connected_saddle_and_well_archived_source_read_4f20805d.json",
+    "--sha256",
+    "b63aa116f420218c7e46f9a6d8f51b4d5c327353e89b9e6dd8960f58494bcbca"
+  ]
+}

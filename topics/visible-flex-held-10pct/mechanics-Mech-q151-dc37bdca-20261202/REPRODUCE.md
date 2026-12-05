@@ -861,3 +861,7 @@ The[batch191 reproduction note](notes/reproduction_batch_191_4f20805d.md) contai
 ### Extension 192 — measured hand prefixes, release fields and exact continuation inputs
 
 The[batch192 note](notes/reproduction_batch_192_4f20805d.md) gives the seven exact receiver commands and8 necessary continuation jobs. The[input receipt](results/source_receipts/public_batch_192_inputs_4f20805d.json) retains request SHA256 `646a23697c30ca89d0d6b2699fb9c1957ef1c176a2a9ddf1dac6141f88688fd1`, original source commits, every small-file hash, and the78-source exact replay. It documents the original H010 first-parent manifest's metadata-only check, H080 immutable progress, original H040 history-identity gate, and independent geometry reuse without altering source readbacks or engineering criteria.
+
+### Extension 193 — actual lower-free prefix and same-source continuation
+
+See [batch 193](notes/reproduction_batch_193_4f20805d.md) for the exact prefix receiver and four registered jobs. [The input receipt](results/source_receipts/public_batch_193_inputs_4f20805d.json) preserves request SHA-256 `6aeab6f21b9b84a5c1f157a19933d629539422e08f9d416d1f801962ecab2e56`, every new script and parameter identity, the 18-original exact prefix replay, both original-pad checks, the official completed-root archive identity and the H080 saved trial sums. This registration does not itself supply a new saddle or a resolved critical thickness.
