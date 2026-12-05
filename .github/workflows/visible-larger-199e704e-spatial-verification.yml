@@ -1,0 +1,161 @@
+name: Verify the exact R1327 and R1328 physical states
+on:
+  workflow_dispatch:
+    inputs:
+      seed_5a0b_b64:
+        description: Standard base64 of the original 5a0b state-1.npz
+        required: true
+        type: string
+      dual_da28_b64:
+        description: Standard base64 of the original da28 physical.npz
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TOPIC: topics/visible-flex-larger-amplitude/computations
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 osqp==1.1.3 clarabel==0.11.1 mpmath==1.3.0 pyyaml==6.0.2
+      - name: Authenticate the original inputs, normal artifact and two supplied states
+        run: |
+          python - <<'PY'
+          import base64, hashlib, json, os, shutil, subprocess, time, zipfile
+          from pathlib import Path
+          import yaml
+
+          def check(data, expected):
+              actual = hashlib.sha256(data).hexdigest()
+              if actual != expected:
+                  raise ValueError(f'digest mismatch: {actual} vs {expected}')
+              return actual
+
+          repo = 'repos/Rogerhu12/math-research-public'
+          blob = '99c70c1bfe7608509b9e6dc3781a82ac35f53f4e'
+          old = json.loads(subprocess.check_output(['gh','api',f'{repo}/git/blobs/{blob}']))
+          source = base64.b64decode(old['content'])
+          check(source, 'a134da4b7becce997bc71183f59fe6bd72d6ab870475271e9e4792db1c5312cb')
+          steps = yaml.safe_load(source)['jobs']['physical']['steps']
+          restore, = [s['run'] for s in steps if s.get('name')=='Authenticate all physical, material and polynomial sources']
+          subprocess.run(['bash','-euo','pipefail','-c',restore],check=True)
+
+          ids = dict(seed_5a0b_b64=('state-1.npz','5a0b3460266142847bbe9c305cf4dfffd52483106a28aff718c24a4e292646ff'),
+                     dual_da28_b64=('physical.npz','da28d692e102e939ff0e6f91b24a28fd03e4912e4b338ebd67e063b7ecb189ab'))
+          supplied = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())['inputs']
+          out = Path('out')
+          (out/'states').mkdir()
+          for field,(name,expected) in ids.items():
+              data = base64.b64decode(supplied[field], validate=True)
+              check(data,expected)
+              (out/'states'/name).write_bytes(data)
+              print('authenticated_physical_state',name,len(data),expected)
+
+          artifact = 15917215222
+          zip_sha = '95f435903ba18cf1b4c9cfbcaaa6df273eaa66c0b141b192592447ec6f9c11f2'
+          normal_sha = 'e13b74b83d58ed2ae11649369daf79a07f874239bd73e5f7eaacdc2b23393dac'
+          path = Path('normal-source.zip')
+          for attempt in range(6):
+              with path.open('wb') as f:
+                  run = subprocess.run(['gh','api',f'{repo}/actions/artifacts/{artifact}/zip'],stdout=f)
+              if run.returncode==0 and hashlib.sha256(path.read_bytes()).hexdigest()==zip_sha:
+                  break
+              time.sleep(min(3*2**attempt,40))
+          else:
+              raise ValueError('original normal artifact failed ZIP authentication')
+          with zipfile.ZipFile(path) as z:
+              member, = [n for n in z.namelist() if Path(n).name=='direction.npz']
+              data = z.read(member)
+          check(data,normal_sha)
+          destination=Path('normal/model/direction.npz')
+          destination.parent.mkdir(parents=True)
+          destination.write_bytes(data)
+          shutil.copyfile(Path(os.environ['TOPIC'])/'c9e73f4a_cap_profile.json','cap-frozen.json')
+          check(Path('cap-frozen.json').read_bytes(),'49b7f20feb2d6590a7084072ea05f770ce52e5bab3240f3195099c52e906dbb9')
+          record = dict(run=47481950080,job=145554698710,artifact=artifact,zip_sha256=zip_sha,member=member,sha256=normal_sha)
+          (out/'normal-input.json').write_text(json.dumps(record,indent=2)+'\n')
+          PY
+      - name: Generate both exact physical packets and their shared material partition
+        shell: bash
+        run: |
+          set -euo pipefail
+          python "$TOPIC/199e704e_normal_packet.py" . warm.packet --vector out/states/state-1.npz --partition out/warm-partition.json | tee out/warm-generation.log
+          python "$TOPIC/199e704e_normal_flat_packet.py" . out/states/state-1.npz out/states/physical.npz dual.packet out/dual-partition.json | tee out/dual-generation.log
+          cmp out/warm-partition.json out/dual-partition.json
+          python "$TOPIC/c9e73f4a_waist_arc_table.py" collar.json --out arc.json | tee out/arc-generation.log
+          python "$TOPIC/199e704e_normal_material.py" . out/warm-partition.json arc.json material.packet --scope out/scope.json | tee out/material-generation.log
+          cat > out/packet-identities.sha256 <<'HASHES'
+          27cfa6bcaf699c346d92301e2087f732b7ccf837b3ec391c0167c8d56c9b51cc  warm.packet
+          d84ba30358da84240c11ca7b5afc31a6d7479325e881fde3dbe5f46a7e8747a1  dual.packet
+          03eed60fe7cdffa2c74337872e568d25c65c1749c585430724dadceba470c07e  material.packet
+          9adea0f6157ff2e446adeb092e6f0174787b30125fa9b6d0b81f2c5fc4d74995  out/warm-partition.json
+          d984cbcb973b02a0102c082aede6c586bf49bbc55fc533eef2fcbdbaaceea4a3  arc.json
+          HASHES
+          sha256sum -c out/packet-identities.sha256
+      - name: Verify all physical diameter and tube cells and both polar prescriptions
+        shell: bash
+        run: |
+          set -euo pipefail
+          c++ -O2 -std=c++17 -ffp-contract=off "$TOPIC/c9e73f4a_cartesian_bound.cpp" -o geometry
+          c++ -O2 -std=c++17 -ffp-contract=off "$TOPIC/199e704e_construction_bound.cpp" -o blend
+          c++ -O2 -std=c++17 -ffp-contract=off "$TOPIC/199e704e_normal_developed.cpp" -o early
+          for body in warm dual; do
+            ./geometry "$body.packet" diameter 0 1 > "out/$body-diameter.log"
+            ./geometry "$body.packet" tube 0 1 > "out/$body-tube.log"
+            ./blend "$body.packet" material.packet 0 256 > "out/$body-original-collar.log"
+          done
+          ./early dual.packet material.packet gram | tee out/earlier-gram.log
+          ./early dual.packet material.packet geometry | tee out/earlier-geometry.log
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          out=Path('out')
+          checks={}
+          for body in ('warm','dual'):
+              for mode in ('diameter','tube'):
+                  p=out/f'{body}-{mode}.log'
+                  rows=[l.split() for l in p.read_text().splitlines() if l.startswith('piece ')]
+                  if [int(r[1]) for r in rows]!=list(range(308)) or any(r[3:7]!=['308',mode,'ok','1'] for r in rows):
+                      raise ValueError('incomplete geometry rows')
+                  checks[p.name]=dict(pieces=len(rows),tested=sum(int(r[8]) for r in rows),leaves=sum(int(r[10]) for r in rows))
+              p=out/f'{body}-original-collar.log'
+              rows=[l.split() for l in p.read_text().splitlines() if l.startswith('new_tube_piece ')]
+              if [(int(r[1]),int(r[2]),int(r[3])) for r in rows]!=[(i,0,256) for i in range(1063,1072)]:
+                  raise ValueError('incomplete original collar')
+              checks[p.name]=dict(pieces=len(rows),tested=sum(int(r[4]) for r in rows),leaves=sum(int(r[5]) for r in rows))
+          p=out/'earlier-geometry.log'
+          rows=[l.split() for l in p.read_text().splitlines() if l.startswith('earlier_developed_piece ')]
+          if [(int(r[1]),int(r[2])) for r in rows]!=[(i,256) for i in range(1062,1072)]:
+              raise ValueError('incomplete earlier collar')
+          checks[p.name]=dict(pieces=len(rows),tested=sum(int(r[3]) for r in rows),leaves=sum(int(r[4]) for r in rows))
+          p=out/'earlier-gram.log'
+          gram,=[l.split() for l in p.read_text().splitlines() if l.startswith('material_gram_9971_to_998 ')]
+          if gram[1:3]!=['128','256'] or not 0<float(gram[3])<8.633e-7:
+              raise ValueError('incomplete material Gram')
+          checks[p.name]=dict(radial=128,angular=256,worst_upper=float(gram[3]))
+          for name,rec in checks.items():
+              rec['sha256']=hashlib.sha256((out/name).read_bytes()).hexdigest()
+          (out/'verified-receipts.json').write_text(json.dumps(checks,indent=2)+'\n')
+          print(json.dumps(checks))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R1327-R1328-source-states-and-directed-receipts-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          retention-days: 30
