@@ -119,3 +119,5 @@
 - [R398. 真负体第五阶折点的分数阶入射前沿及simple根高度算子](results/R398-true-fractional-incoming-front-and-simple-root-height-operator.md)：在真实变系数双特征系统上，经有限依赖、窄脉冲比较、先定尺度再取极限证明非零5+1/6阶入射前沿及一阶导；完整Darboux算子的所有未乘K角一阶项由Codazzi精确消去。只给真实局部前沿与Levi结构，未把冻结EPD或主符号当正帽/全逆。
 
 - [R399. R395真实正盘上全部物理混合曲率的有限幅图](results/R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md)：整条平滑Q满足‖Q′‖≤.25、‖Q″‖≤1、osc Q≤.24时，每个充分近根的正截帽均有唯一真实解B=−Q′/a²；真实primitive最大值、Hamilton–Jacobi双障碍与4800格整数界给全盘II<7.33、C¹,¹根极限及内部唯一。4096角格另付48谐波精确多项式例；它不是整个真实负端B。另一角曲率C的完整匹配仍须解。
+
+- [R400. 真负体两端的全频残差控制与完整根迹](results/R400-full-negative-residual-control-and-true-root-traces.md)：早晚两套耗散对角变量消两端不利奇项，闭三jet正majorant配未缩放vθ的精确对流抵消，给实际根C¹的u,v及整B/Bθ误差。另给真实双foot及对称三周期单标误差δ(2+e^Λ)。初腰强C² jets与连续全频残差须实证，尚未宣称某数值候选通过或整闭合。
