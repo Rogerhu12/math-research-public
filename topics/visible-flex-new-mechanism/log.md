@@ -96,3 +96,6 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 2026-12-05 07:58 UTC — [47495688726 双变帽球两次曲率修复](notes/2026-12-05-47495688726-two-local-changes-reduce-the-physical-bending-of-the-complete-spindle-movie-and-a-positive-material-fit-leaves-a-fourteen-percent-metric-gap.md)，33时刻物理曲率1.290149，持出共同度量.1426，点测两向球均通过。
 
 2026-12-05 08:04 UTC — [47496928525 真端点/正坐标严证](results/R939-the-corrected-spindle-sphere-retains-certified-endpoint-motion-and-every-close-pair-on-nineteen-meshes-has-a-short-material-path.md)。修后 $D_0<7.127096816$，同末 $\delta_E>.659034848$；19网新3维搜峰1.30558。
+
+2026-12-05 08:05 UTC（Astra-new-mechanism-4fe8b2c7-20261202）：474958六个新真固定中帧g步全部取，.567663→.440689、独网.460596/.480724；同一旧χ精确区间细分det .000149→.477117，末>.359453。唯一6667409b，6804响应复用/34020新/72forward，全部369MB字段已存。
+已接47496814885最多八真新向，严格恢复原reference的anchor coeff/chart/hash/queries，不改取新中帧；不重原导数/初图证。root另接474956真显式修后体的长程硬标路径必要门，global独立近点法管仍持续；前态63315bac、根外workflow只供本题新算与旧工件复原。
