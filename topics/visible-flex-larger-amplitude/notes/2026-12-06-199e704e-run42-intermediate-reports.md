@@ -24,3 +24,23 @@ python -u scripts/resume_20261128/bent_fermi_phase.py \
 ```
 
 The script writes these JSON measurements after computing each stage and continues with its in-memory state. The six reports are reproducible outputs. Stage 06 and 07, the geometry, summary, observer, numerical sources and parameters stay available. In particular the current stage 06 and 07 files are 15,962 and 25,214 bytes, whereas the terminal observer lists 17,928 and 29,401 bytes. These two pairs of byte representations were not used in this six-file retirement.
+
+## Two intermediate R751 cap diagnostics
+
+The curvature discrepancy was resolved in run 46156319188. The [full original investigation](2026-11-28-R751-cap-forensics-and-original-raw-replay.md) preserves both intermediate reports at their original immutable commits, with the original uncompressed report hashes and the later measured NumPy aliasing cause. The final trace and the run 46153716771 intermediate consumed by the operator script remain in the working tree.
+
+| Run / successful job | Bytes in current compact representation | SHA-256 of those bytes | Source commit |
+|---|---:|---|---|
+| 46151602924 / 140999229999 | 33261 | `a6d054a3d3c62715256ac37d2908588efe6af716a0e6b0757d4548900308269c` | `72f20474143e769506f86c3760b6eae3bc114655` |
+| 46154833248 / 141009083637 | 48424 | `82a8cf6da5f77af724712aabec4ae9331db47f7427bd1251190c77b6b2e75542` | `a3156f3c418987365a450b474fb0e034104b6204` |
+
+Each filename is `r751-actual-curvature-mixed-atlas-RUN-1.json` under the topic's `notes/`. For the exact compact bytes, use the same `44b2a225` commit and full path as above. The original views remain available for [run 46151602924](https://github.com/Rogerhu12/math-research-public/blob/6911c06ce5a90b0cd03232a9a42d0f19fc44e63b/topics/visible-flex-larger-amplitude/notes/r751-actual-curvature-mixed-atlas-46151602924-1.json) and [run 46154833248](https://github.com/Rogerhu12/math-research-public/blob/f6639c3e6825a16a2093f199016bd1794e39ab51/topics/visible-flex-larger-amplitude/notes/r751-actual-curvature-mixed-atlas-46154833248-1.json).
+
+For scientific reproduction use the indicated source commit and the original `visible-larger-r751-cap-forensics.yml` or `visible-larger-r751-trace-cap-operator.yml` workflow environment. Run the corresponding command from the topic directory:
+
+```sh
+python -u scripts/resume_20261126/forensic_r751_original_caps.py --report /tmp/r751-forensic.json
+python -u scripts/resume_20261126/trace_r751_original_cap_operator.py --report /tmp/r751-operator.json
+```
+
+The original forensic replay regenerated its inputs. The final identity tracer regenerated the actual cap matrices and only cited the operator run by number. Neither consumes either retired report. The eight intermediate report files in this note total 136,080 bytes.
