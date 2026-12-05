@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Two new wide graft families registered at all nine times](results/R939-two-new-wide-shoulder-and-spherical-disk-cuts-give-eighteen-registered-surface-frames-and-isolate-the-later-rolling-ball-defects.md) All 27 true spatial fields and 50 material layouts are saved. Initial diameter samples are 2.96253 and 2.88748 for the two regular families. Each has a terminal positive-side contact witness.
+
 - [Local focal tests of a new physical-height fit](results/R939-a-physical-center-height-redistribution-reduces-the-quarter-time-contact-but-local-optimization-finds-a-lower-shoulder-focal-fold-at-half-time.md) The true quarter-time contact decreases; the half-time offset still folds near the lower shoulder.
 
 - [Physical redistribution of center-section heights](results/R939-redistributing-the-physical-heights-of-rolling-center-sections-gives-finite-affine-curvature-windows-at-fixed-total-height.md) A single positive speed with one linear height moment controls the exact mixed-angle center curvature through finite affine sufficient bounds.
