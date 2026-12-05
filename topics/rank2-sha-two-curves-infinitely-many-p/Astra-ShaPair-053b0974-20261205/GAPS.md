@@ -508,3 +508,7 @@ The original p^n first/double classes detect finiteness, without imposing a unit
 ### R64 trace-zero qualification
 
 Uniform torsion on the projective ring-class fields follows from two fixed inert good reductions with uniformly bounded residue degree. In the true free lattice, the bounded tensor is equivalent to integrality of the unique norm-zero primitive C Delta Y/(q+1). The full coboundary condition alone loses Norm V in the invariant Mordell–Weil lattice; this is exactly an obstruction and not a harmless torsion correction. The supplement proves these identities on the full, possibly repeated torus orbit and does not infer nonvanishing from a Bogomolov lower bound.
+
+## R65 — the genuine crossed product on a compact curve
+
+The product is on the two actual additive measures pushed by multiplication, hence its full unit Mellin transform is their product. Its complete signed theta coefficients have a common positive-radius Mehler germ on the discriminant-6 quaternionic curve; compactness supplies an exact mean on the same coefficient indices, not a product of separately chosen maxima. This pays a new archimedean input only. The same paired coefficients retain inert slope 1/(p+1), and the original fourth dilation primitive is integral only with all its eligible-generator hypotheses and tame factors. The integer dilation enlarging the complex disk is not a centre-preserving geometric Hecke branch. No compactness, ordinary algebraic chart, Artin packet or global nonvanishing is silently substituted for those unpaid comparisons.

@@ -134,3 +134,7 @@ BSW/BF已刊CM范围包括当前moving系数域及inert研究p。actual A′直�
 对任意有限S包含两行固定例外，取共同约化AP：q≡3(mod8)、q≡310(mod311²)、q≡1(modℓ) 对所有奇ℓ∈S\{311}。需找到一个good q及d∈{137,219}使1244T_{q,d}≠0，其中T=Σu⊗Y_q,d(u)∈U_q⊗E_d(H_q)是同一未按study p分组的实际全轨道。R64证明目标失败会迫该AP全q的两T都被1244杀；不必先证明某固定AP上阶无界，不可用固定q₀非恒定Weil字或不同对象代替。原全p^n首类的有限性桥已经付清；余项是上述原对象的NV。
 
 R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的唯一有理原像为(1244/(q+1))ΔY。需要排除其在上述共同AP两行全整；不能改成任意(σ−1)原像，后者的norm可携带原MW读数。两固定惰checker已付统一torsion指数，重复邻点不影响群环恒等。
+
+## R65：真实乘法测度上的紧曲与全位成本
+
+双bad使同一μ137⊠×μ219的principal Mellin阶≥4；H=ΣP137,nP219,n uⁿ/n!实际Mehler restriction到disc6紧曲，真同指标arch平均已付。现在需在同一个几何/整对象支付全p的非principal零分母与惰radius p^-1/(p+1)，或从该紧曲真实代数模型得别的非消失。整数b>1 primitive虽扩复radius，却不是真fix-CM Hecke分支；后者Schwarz multiplier复绝对值1，不能借用前者扩圈。实际Serre–Tate/Igusa与全old标架比较仍在核，未以共享Ω²代替证明。

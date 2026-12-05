@@ -33,3 +33,9 @@ root/global全文审00a4d1cc，逐核Z/p^n Tate Selmer primitive双核、residua
 ### 2026-12-05 13:49 UTC — R64 trace-zero integral primitive supplement
 
 R64已原生4轮推14e09f28f89efd3743832bfac1b78100b65f3e37，公读f2b02833f544647453f46cac698c91aa09593304；评论7439001603/7439001871/7439002043。root/global交叉核两固定良惰素r,r′在projective环类层的Frob新分量为有理标量，旧residue次数统一有界，故两原tors统一固定B。root写全free格/actual-point群环证明；保σ可能低阶与U_q重复项。literature独立指出full coboundary遗失Norm V，已精确加入；不得把一般原像当trace-zero。继续真正原对象NV，未登记高度下界为解。
+
+### 2026-12-05 13:59 UTC — R65 actual crossed Mellin product
+
+root/global全文核67cde9edb39b81641188a560da4c059bae6d355a：完整μ乘法push、每tame/annulus、Mehler全部old signs、Q-rational symplectic embedding、B discr6、Minkowski compactness、sphere/Laplace-Tauber同指标均方、共同惰n序列及eligible b第a原像均核。修改73/137的split措辞及good prime有限例外范围；root亲读Bayer–Blanco-Chacón§1.2 Th1.2并纠正原末尾定位。另明记b>1扩圈非compact fix-CM Hecke分支。BCGS A/B/C与BP3.5/3.17/A.10已亲读记scope，未将all-support NV代替原first-support。R64迹零补篇7轮native推dc021a5bb944791ddb033f875391a8bbf4be1ab6，公读a924807fd0f69d267827752aa66c44b4cee0a2f0，#85评论7439171966。私库pull因signal9退出，已确认无git进程、清0byte遗留index.lock，将只读checkout收为根文件并启sparse-index后重试，未标记为同步成功。
+
+14:02 UTC补记：私库sparse-index重试真实pull main成功至e3dbe51453a977daa3d0a0894018a191cf6b630d，根blob仍f91824ac60d4bc6180e9920d249caacfde83f714。公库也启用sparse-index以减少无关路径checkout内存。下一私库同步不晚于15:02 UTC。

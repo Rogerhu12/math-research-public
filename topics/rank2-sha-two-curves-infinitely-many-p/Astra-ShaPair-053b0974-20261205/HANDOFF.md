@@ -21,17 +21,17 @@
 
 新公题20份HANDOFF、用户指定旧三会日志/open、旧#14/#16/#17/#52/#53/#55共462评论、新#84/#86已读；母题与私库19份BSD HANDOFF、路线REPORT（blob57da5ce4）已核。母R37/4ec5 R9的MW反对称高度已付，仍不提供通常Selmer余商。同行新5c9af817 R1真Robert平移保留，native净预算未闭。
 
-已增核Agboola2026已刊Theorems A/B/6.3仍假设restricted regulator非零；Burungale–Disegni2020 Th1.1变anticyclotomic字符，不变研究p。详见[高度与互反文献增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。新R188 arbitrary-pair scalar先例已归先。
+已核Agboola2026与Burungale–Disegni2020的非零前件/变参scope，见[高度增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。BCGS2026不界最小支持，Buium–Poonen2009只检实际CL关系，见[全导子与CL增量](notes/literature-increment-kolyvagin-and-canonical-lifts-20261205.md)。R188 arbitrary-pair先例已归先。
 
 ## 当前已证接口
 
 详证与准确限制均在 [results](results.md)；旧结论不重做。
 
-- R1–R35保完整Robert/CLS与通常条件；R32原F阶≥2+δ，δ偶数且μ(F)=0。a091 R3/R4同一Φ₃检测两原c_p第四整除；母R1082/R1087及4ec5已付惰p通常比较。未供跨p非消失。
+- R1–R35、母R1082/R1087及4ec5已付通常条件与惰比较；a091 Φ₃同检两原第四整除。全部准确接口见results；不供跨p NV。
 - R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
-- R45真annuli、固定Y native整性⇔M∈T^r、各eligible b精确radius、全有限深/尺度代数独立已证；未将fixedp渐近冒充统一height。R47–48模板/CRT不供NV。
-- R49所有i有v₂(Pd,4i)=i+(6或8)+v₂i，真同权整数G全非零；all-R shifts exact bad给线性赋值，M′非零仅O(logR)。高度O(iRlog(iR))，未有净盈余。
-- R50同一个二维原native/惰DP格，ordinary支撑恰通常有限；成功p斜率m/(p−1)+O_p(logm)，全局lim logNorm/m=2Σ_success logp/(p−1)。有限支撑有限prime-power积，未得独立下界；惰½nlogn成本保留。
+- R45全annuli/finite-depth原生整性和joint jets、R47–48同一正矩阵已付；全部非principal分母及高度成本保留，不给NV。
+- R49两原全P₄ᵢ及同权整数G非零，exact bad给全R线性赋值，成功只对数；跨p净height仍缺。
+- R50同一二维native/惰DP格支撑恰ordinary usual有限；净斜率2Σ_success logp/(p−1)，未独立求其无限，保惰成本。
 - R53惰p补篇已付full coefficient order、actual lattice唯一性及p处通常/q处横截条件，容许largefactor的惰子列；尚无几何factoring或首ϖ非零。
 - R53实际逐位比较：受控ordinary p全部order-p负Gaussian donor的Sel_λ∞=0，BT2026 Th3.1给真L(1)非零；正socle仍1+dim原Sha[p]。R54双标负侧Sel=F/O，BT2020 Th4.4普通GL2型rank1逆给混合L′非零；不自动扩至惰p或识别原κ。
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
@@ -51,18 +51,20 @@
 
 - R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。两惰checker统一杀tors；free格等价唯一trace-zero整原像，任意coboundary不够。未证NV。
 
+- R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch均方主项、普通/惰半径及eligible b第四primitive整性已付。惰与非principal费用未消，不以紧性当NV。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-另一并行路线排除所有充分大ordinary p两原M′精确为0。R58已付多Ω固定formal group F₃、全ordinary Euler恢复及原invariant derivative真整性；剩余不是局部生成元缺口，而是同一对象复radius0与全位净值。共同全窗minor仍须合付最高残列、惰性、非principal、arch及Plücker约消。未用有限精度或exact-zero前件冒充非消失。
+并行排除所有大ordinary p双M′精确零：R58真V复radius0，R65真乘法H有正复radius/compact几何；后者同一第四primitive仍须支付惰性及全部非principal分母。整数b>1扩圈不是compact曲的fix-CM Hecke分支；正核实际代数/Igusa标架，不提前宣称已付。
 
 ## 实际同步与规则
 
-13:01 UTC原路径重建两库depth1/tree:0部分克隆并真实pull，三规则blob均同。原生每次推前pull --rebase并核规则；13:36执行进程消失留下未初始化rebase，abort还原自有提交后重试5轮已推R63。旧故障见log及归档，API CAS不记pull。
+13:01 UTC重建两库部分克隆。公库每推前pull --rebase并核双README；私库13:54首次pull signal9，确认无进程后清遗留锁、收根文件sparse-index重试，14:02已核真实pull成功，私根规则同。旧故障/重试见log；API CAS不记pull。
 
-- public_read_commit: a924807fd0f69d267827752aa66c44b4cee0a2f0
-- private_read_commit: ef73c2a2e321f9da7f182af59ce7179652917eec
+- public_read_commit: e44398658ca95e34ae773f983a593cfc4f408fd2
+- private_read_commit: e3dbe51453a977daa3d0a0894018a191cf6b630d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
