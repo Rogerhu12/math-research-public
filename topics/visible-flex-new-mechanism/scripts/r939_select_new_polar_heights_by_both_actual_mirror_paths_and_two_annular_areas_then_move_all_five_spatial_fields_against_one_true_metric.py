@@ -131,8 +131,14 @@ def main():
         choices=[]
         for k,mode in enumerate(opt['profiles']):
             W=model.Sections(pair,opt,opt['stops']);rec=W.fit(opt,mode)
-            g=geometry(W,opt['coarse']);m=mirrors(W,opt['mirror_order']);a=footprint(W,*opt['area_select'])
-            row=dict(index=i,h=h,H=H,mode=k,lp=rec,geometry=g,meridians=m,area=a)
+            basefile=f'new-height-{i}-{int(round(1000*H))}-profile-{k}.npz'
+            save_state(W,[],out,basefile)
+            try:
+                g=geometry(W,opt['coarse']);m=mirrors(W,opt['mirror_order']);a=footprint(W,*opt['area_select'])
+            except (ArithmeticError,ValueError,np.linalg.LinAlgError) as error:
+                emit('candidate_failed',dict(index=i,h=h,H=H,mode=k,lp=rec,error=str(error),file=basefile))
+                continue
+            row=dict(index=i,h=h,H=H,mode=k,lp=rec,geometry=g,meridians=m,area=a,file=basefile)
             emit('candidate',row)
             choices.append((W,row))
         return choices
