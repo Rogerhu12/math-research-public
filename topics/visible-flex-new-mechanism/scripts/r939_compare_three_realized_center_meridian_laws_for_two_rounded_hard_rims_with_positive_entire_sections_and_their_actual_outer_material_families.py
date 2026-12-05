@@ -28,7 +28,8 @@ def measures(S,n,wide,tau,r,nr,na,phase):
     cap=S.receiver.section(zs,uf);xc,nc,_,_=op.physical.normal_data(cap,zs,uf)
     zz=.104+np.linspace(0,1,12)[:,None]*(L[None,:]-.104);uu=np.broadcast_to(ph,zz.shape).ravel();zz=zz.ravel()
     sh=wide.section(zz,uu);xs,ns,_,_=op.physical.normal_data(sh,zz,uu)
-    hard=np.vstack((P[:-1],xc,xs,[[0,0,S.body.H]])),np.vstack((PN[:-1],nc,ns,[[0,0,1.]]))
+    hard=np.vstack((P[:-1],xc,xs,[[0,0,S.body.H]])),np.vstack((PN,nc,ns,[[0,0,1.]]))
+    if hard[0].shape!=hard[1].shape:raise ValueError("Every hard position must have its own declared normal")
     Y=np.vstack((X,hard[0]))
     row.update(time=tau,weak_halfwidth=float(abs(Y[:,1]).max()),radius=float(np.linalg.norm(Y,axis=1).max()),contacts=[])
     if tau==0.:
@@ -58,13 +59,14 @@ def main():
         first=read('physical_return','controls');second=read('finite_return','controls');labels=finite.Labels()
         wide=F.wide;u=np.linspace(0.,2*np.pi,2048,endpoint=False)
         port=wide.raw(np.full_like(u,wide.ta),u);N=np.cross(port[2],port[1]);N/=np.linalg.norm(N,axis=1)[:,None]
+        cached=read('quarter_width_return','meridian'),cfg['quarter_width_return']['displacement']
         for k,settings in enumerate(opt['variants']):
             T=dict(parameters=settings,frames=[]);doc['families'].append(T);initial={};write()
             r=settings['r'];left=old.ports.Donor(wide,False,r);lo=float(np.max(port[0,:,2]-r*N[:,2])+.0045)
             F.schedule=dict(cfg['outer_transport'],initial_H=settings['H0'],terminal_H=settings['H1'])
             for j,tau in enumerate(opt['times']):
                 w=audit.weights(tau);raw,lab,_=F.field(tau);v=dict(time=tau);T['frames'].append(v);write()
-                try:S=new.Body(raw.body,o,tau,settings,left,lo,r)
+                try:S=new.Body(raw.body,o,tau,settings,left,lo,r,cached if k==0 and tau==.25 else None)
                 except (ValueError,ArithmeticError) as exc:
                     v['construction_issue']=str(exc);write();continue
                 v.update(mirror_displacements=S.info,continuous_axis_data=S.bounds,center_limits=[S.zl,S.zr],
