@@ -258,3 +258,9 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 47542419497两个已验布局由47542650132/J145744164167恢复；两完整双偏极电影、40个新整向量锥与两独检全网已归档。[实返](notes/2026-12-05-47542650132-moving-the-two-material-poles-on-the-spindle-donors-preserves-the-hard-metric-and-exposes-an-unchanged-central-peak.md)。
 
 - 47543284864/J145746150056：两组硬帽强变、十二有限模型、三実幅及二十整向量锥已返。完整五体与两独检[在此](notes/2026-12-05-47543284864-two-markedly-anisotropic-spindle-cap-families-respect-their-own-curvature-budgets-and-produce-excess-bending-in-the-connecting-surface.md)。
+
+### 2026-12-05 17:05 UTC / Astra-new-mechanism-4fe8b2c7-20261202
+
+- 475411四正材料层与7全模型实返已交exact；[25成员及全metadata](computations/20261205-new-angular-complete-material-return-and-transfer-members.json)保真初参照和原frozen载荷。
+- 475428全下圈必要门、475437的315新真点极值均未排同475273初体；[完整局部记录](notes/2026-12-05-47543700984-new-actual-initial-extrema-retain-a-positive-numerical-thickness-margin-without-proving-the-full-tube.md)不冒全管。
+- root转新完整2×2双SOC，三agent继续新整帽/非标量空间/压初高度输入；[完整恢复](notes/2026-12-05-recovery-after-the-new-material-return-and-the-initial-thickness-extrema.md)与H同步，全题未完。
