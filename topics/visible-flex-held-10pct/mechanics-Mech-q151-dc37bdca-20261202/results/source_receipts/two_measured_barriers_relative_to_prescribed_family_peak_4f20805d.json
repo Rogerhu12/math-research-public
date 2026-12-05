@@ -1,0 +1,168 @@
+{
+  "source_ref": "d67ffc632b4a14f833d80e755c8ddc01958814ad",
+  "inputs": {
+    "family": {
+      "path": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+      "bytes": 15524,
+      "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757"
+    },
+    "a45": {
+      "path": "results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json",
+      "bytes": 5247,
+      "sha256": "ad70d7336401ca58b82f08725a0ef458e5c15d9fdef49ae5780f02cd5e92a389"
+    },
+    "a90": {
+      "path": "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+      "bytes": 18982,
+      "sha256": "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e"
+    }
+  },
+  "reference_wall_mm": 0.6,
+  "whole_family_maximum_angle_deg": 90,
+  "whole_family_maximum_bending_Nmm_at_reference_wall": 168.7451212421929,
+  "definitions": {
+    "barrier": "U(saddle)-U(well) on the connected stationary finite-dimensional branch",
+    "denominators": "B(angle,h) = Ub(angle,0.6 mm) * (h/0.6 mm)^3. Bmax(h) uses the maximum of the registered family.",
+    "derivative": "At a stationary free-amplitude root, dU/dln(h)=Um+3Ub with the same fixed-phase constraint. For R=DeltaU/B with B proportional to h^3, dR/dln(h)=-2 DeltaUm/B.",
+    "scope": "Each ratio and derivative belongs to its own angle, positive wall thickness and finite displacement space. The energy and position correction scales describe local numerical resolution."
+  },
+  "results": [
+    {
+      "angle_deg": 45,
+      "h_mm": 0.00285,
+      "material_space": "Two source readings on the connected 48-ring M9 plus 24 material family at one positive thickness. Five saddle continuation records retain the same measured middle field as the well. The local energy and position estimates are numerical resolution diagnostics. The thickness of the fold, its displacement-space comparison and the thin-wall limit remain separate measurements.",
+      "common_middle_checkpoint_or_field": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+      "C_minimum_mm": 8.076417093531106,
+      "C_saddle_mm": 6.6062734156338525,
+      "local_position_resolution_mm": [
+        0.007346019770524477,
+        0.0015400370620109623
+      ],
+      "angular_reference_Nmm_at_reference_wall": 94.7819041302563,
+      "angular_reference_J": 1.0157954381709815e-8,
+      "whole_family_reference_J": 1.808473104062815e-8,
+      "source_modes": {
+        "G3": {
+          "well_J": 9.740996199479721e-9,
+          "saddle_J": 9.876538363269991e-9,
+          "saddle_minus_well_J": 1.355421637902696e-10,
+          "membrane_difference_J": 1.55065587168636e-9,
+          "bending_difference_J": -1.4151137078960887e-9,
+          "angular_ratio": 0.013343450728064284,
+          "angular_percent": 1.3343450728064283,
+          "whole_family_ratio": 0.007494839900342899,
+          "whole_family_percent": 0.7494839900342899,
+          "angular_local_d_ratio_d_log_h": -0.3053086898044032,
+          "whole_family_local_d_ratio_d_log_h": -0.17148785549563805,
+          "local_total_energy_correction_scale_J": 1.3827624181183212e-14,
+          "local_correction_scale_divided_by_whole_family_reference": 7.646021469779584e-7
+        },
+        "G5": {
+          "well_J": 9.740996169793086e-9,
+          "saddle_J": 9.876538314424243e-9,
+          "saddle_minus_well_J": 1.3554214463115693e-10,
+          "membrane_difference_J": 1.550655852631805e-9,
+          "bending_difference_J": -1.4151137080006493e-9,
+          "angular_ratio": 0.013343448841945094,
+          "angular_percent": 1.3343448841945094,
+          "whole_family_ratio": 0.007494838840934681,
+          "whole_family_percent": 0.7494838840934681,
+          "angular_local_d_ratio_d_log_h": -0.3053086860527512,
+          "whole_family_local_d_ratio_d_log_h": -0.1714878533883847,
+          "local_total_energy_correction_scale_J": 1.3827630537142774e-14,
+          "local_correction_scale_divided_by_whole_family_reference": 7.646024984324284e-7
+        }
+      }
+    },
+    {
+      "angle_deg": 90,
+      "h_mm": 0.00218,
+      "material_space": {
+        "K": 65,
+        "M": 9,
+        "original_material_rings": 64,
+        "physical_coordinates": 3744,
+        "fixed_section_coordinates": 3736,
+        "reference_h_mm": 0.024,
+        "retained_count": 3720,
+        "added_physical_labels": [
+          5,
+          10,
+          20,
+          25,
+          35,
+          40,
+          50,
+          55,
+          65,
+          70,
+          80,
+          85,
+          95,
+          100,
+          110,
+          115,
+          125,
+          130,
+          140,
+          145,
+          155,
+          160,
+          170,
+          175
+        ],
+        "all35_target_phase_jets_reproduced": false,
+        "maximum_independent_35_label_error_by_jet": [
+          2.2825849582768103e-15,
+          1.3625975974773394e-14,
+          2.7208638735488483e-14,
+          0.0007940813183114475,
+          3.809685230464716e-12,
+          1.399868698794519e-12
+        ]
+      },
+      "common_middle_checkpoint_or_field": "cbab00815e1d0660f0d7bb6023b64b4b7e7126add0397f4c567b6a03dbc706ca",
+      "C_minimum_mm": 8.052865587887288,
+      "C_saddle_mm": 6.992494452505707,
+      "local_position_resolution_mm": [
+        0.007788663260851157,
+        0.003527737588155453
+      ],
+      "angular_reference_Nmm_at_reference_wall": 168.7451212421929,
+      "angular_reference_J": 8.093697245079847e-9,
+      "whole_family_reference_J": 8.093697245079847e-9,
+      "source_modes": {
+        "G3": {
+          "well_J": 7.795198558195892e-9,
+          "saddle_J": 7.839684890100855e-9,
+          "saddle_minus_well_J": 4.448633190496315e-11,
+          "membrane_difference_J": 9.019248644595503e-10,
+          "bending_difference_J": -8.574385325545887e-10,
+          "angular_ratio": 0.005496416601449524,
+          "angular_percent": 0.5496416601449524,
+          "whole_family_ratio": 0.005496416601449524,
+          "whole_family_percent": 0.5496416601449524,
+          "angular_local_d_ratio_d_log_h": -0.2228709172455962,
+          "whole_family_local_d_ratio_d_log_h": -0.2228709172455962,
+          "local_total_energy_correction_scale_J": 1.0297987451955632e-14,
+          "local_correction_scale_divided_by_whole_family_reference": 0.0000012723465111344228
+        },
+        "G5": {
+          "well_J": 7.79519851535606e-9,
+          "saddle_J": 7.839684846188895e-9,
+          "saddle_minus_well_J": 4.44863308328345e-11,
+          "membrane_difference_J": 9.019248637103972e-10,
+          "bending_difference_J": -8.574385328775638e-10,
+          "angular_ratio": 0.00549641646898489,
+          "angular_percent": 0.5496416468984889,
+          "whole_family_ratio": 0.00549641646898489,
+          "whole_family_percent": 0.5496416468984889,
+          "angular_local_d_ratio_d_log_h": -0.2228709170604761,
+          "whole_family_local_d_ratio_d_log_h": -0.2228709170604761,
+          "local_total_energy_correction_scale_J": 1.0298012625047402e-14,
+          "local_correction_scale_divided_by_whole_family_reference": 0.0000012723496213436396
+        }
+      }
+    }
+  ]
+}

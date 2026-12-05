@@ -1,0 +1,21 @@
+{
+  "source_ref": "d67ffc632b4a14f833d80e755c8ddc01958814ad",
+  "reference_wall_mm": 0.6,
+  "original_inputs": {
+    "family": {
+      "path": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+      "bytes": 15524,
+      "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757"
+    },
+    "a45": {
+      "path": "results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json",
+      "bytes": 5247,
+      "sha256": "ad70d7336401ca58b82f08725a0ef458e5c15d9fdef49ae5780f02cd5e92a389"
+    },
+    "a90": {
+      "path": "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+      "bytes": 18982,
+      "sha256": "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e"
+    }
+  }
+}
