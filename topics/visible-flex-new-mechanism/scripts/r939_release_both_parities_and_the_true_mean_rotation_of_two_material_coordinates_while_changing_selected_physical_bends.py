@@ -8,23 +8,21 @@ moving=joint.moving
 
 def reflected_patches(W,x,sites,hard_width):
     """Form C2 spatial functions on the registered surface from one common Cartesian two-jet."""
-    n=len(x);real=[G.Jet.array(W[:,:,i]) for i in range(3)]
-    q=G.Jet(x,1.,0.)
-    a,b=hard_width
+    if not sites:return np.zeros((6,len(x),0))
+    centres=np.stack([v[0] for v in sites]);axes=np.stack([v[1] for v in sites])
+    radius=np.array([v[2] for v in sites])[:,None]
+    order=np.array([v[3] for v in sites])[:,None]
+    flips=np.array([[1.,1.,1.],[-1.,1.,1.],[1.,-1.,1.],[-1.,-1.,1.]])
+    q=G.Jet(x,1.,0.);a,b=hard_width
     active=G.smooth(G.clipjet((q-a)/(b-a),0.,1.))*G.smooth(G.clipjet((1-q-a)/(b-a),0.,1.))
-    fields=[]
-    for centre,axis,radius,order in sites:
-        patch=0.*q
-        for signs in ((1.,1.,1.),(-1.,1.,1.),(1.,-1.,1.),(-1.,-1.,1.)):
-            delta=[(v-c*s)/radius for v,c,s in zip(real,centre,signs)]
-            along=sum(v*d*s for v,d,s in zip(delta,axis,signs))
-            interior=1-sum(v*v for v in delta)
-            val=np.maximum(interior.a[0],0.)
-            window=interior.chain(val**4,4*val**3,12*val**2)
-            normalization=(1.,(1/3)*(8/9)**4,.2*.8**4)[order]
-            patch+=window*along.power(order)/normalization
-        fields.append((active*patch*.25).a)
-    return np.stack(fields,axis=-1) if fields else np.zeros((6,n,0))
+    delta=[(G.Jet.array(W[:,:,k,None,None])-centres[:,k,None]*flips[None,:,k])/radius for k in range(3)]
+    along=sum(d*axes[:,k,None]*flips[None,:,k] for k,d in enumerate(delta))
+    interior=1-sum(v*v for v in delta);s=np.maximum(interior.a[0],0.)
+    cutoff=interior.chain(s**4,4*s**3,12*s*s)
+    radial=G.Jet.array(np.where(order==2,along.power(2).a/(.2*.8**4),
+                       np.where(order==1,along.a/((1/3)*(8/9)**4),along.power(0).a)))
+    angular=(radial*cutoff).a.mean(axis=-1)
+    return moving.product(active.a[:,:,None],angular)
 
 
 def polar_basis(raw,x,u,frequencies):
@@ -65,6 +63,7 @@ class Released(moving.Family):
     def world(self,q,u,c,linear):
         W,_,gate=self.previous.world(q,u,self.old,False)
         Z=None
+        if not linear and not self.layers and not np.any(c[:self.sections[2].stop]):return W,None,gate
         # Every saved spatial layer acts on the output of its predecessor. The sites remain in world coordinates.
         for i,d in enumerate([*self.layers,c[:self.sections[2].stop]]):
             b=reflected_patches(W,q,self.sites,self.fit['release_patch_collar'])
