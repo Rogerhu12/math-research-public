@@ -39,3 +39,5 @@ The numerator is positive on the regular domain, since the trace has the sign of
 A bound strictly below \(\pi\) certifies the required azimuth branch.
 
 The result covers the two actual open disks and their prescribed material fields. The free region joining the disks must separately meet the metric and global thickness requirements. The nonzero pitch formula uses a single branch of \(v\) through each disk; on a parameter annulus wrapping the screw axis a complete turn would advance the axial position.
+
+The local two-parameter helicoidal isometry is Bour's classical family in Euclidean space. The specialization above chooses the spherical coefficient, keeps the physical material poles fixed, and provides the signed second form and direct whole-disk tests needed for the two-ended computation. [Bour's theorem, Theorem 2 in the Euclidean specialization](https://doi.org/10.1007/s10231-021-01143-0)
