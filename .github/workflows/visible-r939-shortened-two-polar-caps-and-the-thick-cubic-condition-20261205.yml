@@ -1,0 +1,59 @@
+name: Close the cubic condition on thick actual spheres with shorter polar caps
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-shortened-two-polar-caps-and-the-thick-cubic-condition-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/shortened-polar-caps-for-a-thick-frozen-sphere-with-a-closed-cubic-metric-variation-20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  band:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 35
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      SP: scripts/r939_shorten_the_two_ellipsoidal_polar_caps_until_the_closed_cubic_condition_and_initial_tube_budget_overlap.py
+      IM1: scripts/r939_solve_the_second_variation_and_project_the_third_onto_the_true_closed_mode_of_a_thick_two_cap_sphere.py
+      IM2: scripts/r939_design_a_closed_thick_initial_meridian_with_both_the_second_angular_kernel_and_its_cubic_compatibility.py
+      IM3: scripts/r939_shoot_the_forced_second_variation_from_both_real_poles_and_change_the_ellipsoidal_caps_to_cancel_the_fixed_metric_cubic.py
+      CFG: computations/shortened-polar-caps-for-a-thick-frozen-sphere-with-a-closed-cubic-metric-variation-20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_shoot_the_forced_second_variation_from_both_real_poles_and_change_the_ellipsoidal_caps_to_cancel_the_fixed_metric_cubic.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_the_second_variation_and_project_the_third_onto_the_true_closed_mode_of_a_thick_two_cap_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_design_a_closed_thick_initial_meridian_with_both_the_second_angular_kernel_and_its_cubic_compatibility.py
+            /topics/visible-flex-new-mechanism/scripts/r939_shorten_the_two_ellipsoidal_polar_caps_until_the_closed_cubic_condition_and_initial_tube_budget_overlap.py
+            /topics/visible-flex-new-mechanism/computations/shortened-polar-caps-for-a-thick-frozen-sphere-with-a-closed-cubic-metric-variation-20261205.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - name: Install the directed arithmetic and numerical libraries
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Cancel the two fixed-metric conditions using both real polar ends
+        run: |
+          cd "$PROJECT"
+          mkdir -p output
+          test "$(git hash-object "$SP")" = "$(python -c 'import json,os; print(json.load(open(os.environ["CFG"]))["source_git_blob"])')"
+          test "$(git hash-object "$IM1")" = "$(python -c 'import json,os; print(json.load(open(os.environ["CFG"]))["first"])')"
+          test "$(git hash-object "$IM2")" = "$(python -c 'import json,os; print(json.load(open(os.environ["CFG"]))["second"])')"
+          test "$(git hash-object "$IM3")" = "$(python -c 'import json,os; print(json.load(open(os.environ["CFG"]))["third"])')"
+          python "$SP" "$CFG" output
+          sha256sum output/continuation.json > output/summary.sha256
+          cat output/summary.sha256
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: shortened-real-caps-and-the-closed-cubic-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.PROJECT }}/output
+          retention-days: 7
