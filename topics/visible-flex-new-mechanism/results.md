@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Thirteen outer parallels expose sectional-radius and height failures](results/R939-thirteen-outer-parallels-of-the-rounded-wide-centers-expose-negative-sectional-radii-and-late-height-folds-between-the-optimization-stations.md) Eight times have a negative horizontal radius, and nine times have a negative height derivative. The two regular quarter-time material reads retain the original hard jets.
+
 - [Three rounded wide joins have initial diameter below 2.879905](results/R939-the-three-rounded-wide-sphere-joins-have-true-initial-diameter-below-2-point-879905.md) The complete initial surfaces require thickness below .287991. All three measured free middles still cross an inward normal ball.
 
 - [Three complete rounded-receiver joins lower the sampled diameter and expose a central inward contact](results/R939-three-complete-wide-sphere-joins-with-the-rounded-true-polar-receivers-fit-a-smaller-initial-diameter-but-their-free-middle-still-penetrates-an-inward-ball.md) Continuous receiver radii at least .32, complete actual free surfaces, two material grids and distinct inward-ball failures.
