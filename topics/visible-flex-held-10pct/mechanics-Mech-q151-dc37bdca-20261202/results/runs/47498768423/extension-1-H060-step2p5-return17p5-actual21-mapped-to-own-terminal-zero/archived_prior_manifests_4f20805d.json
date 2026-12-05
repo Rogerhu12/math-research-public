@@ -1,0 +1,8 @@
+{
+  "source_commit": "dc6a45c2603ab5ec417ee22c1789979831f06286",
+  "retained_current_manifest": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/run.json",
+  "selected_count": 4,
+  "removed_original_bytes": 47537,
+  "tracked_directory_before_bytes": 199984630,
+  "registry_sha256": "341b0936134ba22361fabe6972c2c434e887527f5e233cf8147ab739d18aa40d"
+}

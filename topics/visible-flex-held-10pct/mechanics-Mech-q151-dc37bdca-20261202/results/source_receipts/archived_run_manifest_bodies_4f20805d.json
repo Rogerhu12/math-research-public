@@ -4981,6 +4981,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-15-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "e32e5033fc8ae0378c08e91de0ad7f652e30ee2ac57c73cc6f91caa27c6d678f",
+      "git_blob": "7945423b61979a92d475776a8cb820c464213850",
+      "source_commit": "dc6a45c2603ab5ec417ee22c1789979831f06286",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-2-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "cda9a3f75d4afd8571c5b285a3f5d2c930d0ddada36162a4eab7d095160a76e4",
@@ -5709,11 +5717,27 @@
       "producer_script": "archive_old_owned_run_manifests_4f20805d.py"
     },
     {
+      "path": "results/runs/47475712151/extension-1-contact-H020-fixed-sync-632-own-source-natural-A-full-first-return/run.json",
+      "bytes": 8224,
+      "sha256": "71455b280ffe277c28df95c3c555a72ae5aced0bb3f2fbc73d107eff37ecf64a",
+      "git_blob": "182556fbe67e2e57f318a86fa70187aa1dc8cbf4",
+      "source_commit": "dc6a45c2603ab5ec417ee22c1789979831f06286",
+      "producer_script": "contact_synchronous_budget_frames_to_actual_natural_A_cycles_4f20805d.py"
+    },
+    {
       "path": "results/runs/47475712151/extension-1-contact-H040-compliant-free-natural-A-phase635-fine-pads-out360-return0/run.json",
       "bytes": 1934,
       "sha256": "94a7f5cabab2eba62dfdea5bdb2474dde6b66d7b99fdd21c00aba0e8a3482766",
       "git_blob": "59d51e9ae061adf980f4f28f99b8c5fea5c4005d",
       "source_commit": "8cd22ba3d09e52650ffe415f815d3aa87956fd51",
+      "producer_script": "contact_H040_lower_free_histories_from_A_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47475712151/extension-1-contact-H040-fixed-free-natural-A-phase633-fine-pads-out360-return0/run.json",
+      "bytes": 14295,
+      "sha256": "b3bdd7c1219b953e06177823f68d0370c6ab1f4a4337aa1c77d4443008bb8132",
+      "git_blob": "7cc979974a0d4015f624bc4396a728d92c6120e6",
+      "source_commit": "dc6a45c2603ab5ec417ee22c1789979831f06286",
       "producer_script": "contact_H040_lower_free_histories_from_A_4f20805d.py"
     },
     {
@@ -5843,6 +5867,14 @@
       "git_blob": "6095e8b2bc5892ea5235f13fd3a7ed1e44580dd5",
       "source_commit": "3dad53e32a6b593a8d3bdc28dd44b24cb40048da",
       "producer_script": "contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/run.json",
+      "bytes": 23589,
+      "sha256": "99965fd6a17eeb2ac4b7ac2e45b7515cd95391019c9c5222295f1cb22a6df02d",
+      "git_blob": "b36157e21dfd0c8b9642229ee0805bff44bea4c7",
+      "source_commit": "dc6a45c2603ab5ec417ee22c1789979831f06286",
+      "producer_script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py"
     },
     {
       "path": "results/runs/47494052375/extension-1-contact-H060-soft-sync-first-return-after-actual10-own15-low-search/run.json",
