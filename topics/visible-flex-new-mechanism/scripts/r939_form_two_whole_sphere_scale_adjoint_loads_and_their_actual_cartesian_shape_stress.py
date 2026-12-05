@@ -71,7 +71,49 @@ def terms(metric, coordinates, map_gradient, target_log,
         metric=I, inverse_metric=inv, physical_area=d, conductivity=d[:, None, None] * inv,
         coordinates=y, map_gradient=B, inverse_map_gradient=inverse_map,
         chart_jacobian=j, log_area=log_area, log_error=error,
-        objective_density=j * weight * phi, t=t, q=q, h=h)
+        objective_density=j * weight * phi, t=t, q=q, h=h,
+        target_log=log_target, weight=weight, weight_gradient=weight_gradient,
+        objective_kind='log_area',
+        direct_metric_stress=.5 * t[:, None, None] * inv,
+        chart_flux=q[:, None, None] * inverse_map)
+
+
+def tensor_terms(metric, coordinates, map_gradient, target_log,
+                 target_gradient, weight=None, weight_gradient=None):
+    """Full relative-Gram objective, including finite-chart anisotropy.
+
+    J = integral omega(y) * ||K(y)-Id||_F^2 / 4 dy.
+    K = (Dchi)^(-T) I (Dchi)^(-1) / rho_*(chi).
+    The two adjoints and physical-stress calls are otherwise unchanged.
+    """
+    point = terms(metric, coordinates, map_gradient, target_log,
+                  target_gradient, weight, weight_gradient)
+    C = point["inverse_map_gradient"]
+    I = point["metric"]
+    inverse_factor = np.exp(-point["target_log"])
+    K = (C.swapaxes(1, 2) @ I @ C) * inverse_factor[:, None, None]
+    if not np.isfinite(K).all():
+        raise ArithmeticError("The full relative metric is not finite")
+    difference = K - np.eye(2)
+    phi = .25 * np.sum(difference * difference, axis=(1, 2))
+    derivative = .5 * difference
+    trace = np.einsum("nij,nij->n", derivative, K)
+    j, weight = point["chart_jacobian"], point["weight"]
+    density = j * weight
+    flux = density[:, None, None] * (
+        C @ (phi[:, None, None] * np.eye(2) - 2 * (derivative @ K)))
+    direct = (density * inverse_factor)[:, None, None] * (
+        C @ derivative @ C.swapaxes(1, 2))
+    target_gradient = np.asarray(target_gradient, dtype=float)
+    h = j[:, None] * (
+        phi[:, None] * point["weight_gradient"]
+        - (weight * trace)[:, None] * target_gradient)
+    point.update(
+        objective_kind="complete_relative_tensor",
+        relative_tensor=K, tensor_objective_derivative=derivative,
+        objective_density=density * phi, t=density * trace, q=None, h=h,
+        direct_metric_stress=direct, chart_flux=flux)
+    return point
 
 
 def adjoint_load(point, basis, dx, du, weights):
@@ -87,7 +129,7 @@ def adjoint_load(point, basis, dx, du, weights):
         raise ValueError("Adjoint basis and actual quadrature points differ")
     if weights.shape != (count,):
         raise ValueError("Incorrect material quadrature weights")
-    flux = point["q"][:, None, None] * point["inverse_map_gradient"]
+    flux = point["chart_flux"]
     load = (dx.T @ (weights[:, None] * flux[:, 0, :])
             + du.T @ (weights[:, None] * flux[:, 1, :])
             + basis.T @ (weights[:, None] * point["h"]))
@@ -105,7 +147,8 @@ def core_stress(point, adjoint_coefficients, dx, du):
     tensor = .5 * (tensor + tensor.swapaxes(1, 2))
     contraction = np.einsum("nij,nij->n", tensor, point["conductivity"])
     inverse = point["inverse_metric"]
-    S = (.5 * (point["t"] - contraction)[:, None, None] * inverse
+    S = (point["direct_metric_stress"]
+         - .5 * contraction[:, None, None] * inverse
          + point["physical_area"][:, None, None] * (inverse @ tensor @ inverse))
     return S, gradient
 
@@ -147,9 +190,12 @@ def read(point, weights):
     induced = C.swapaxes(1, 2) @ point["metric"] @ C
     area = point["physical_area"] / point["chart_jacobian"]
     relative = np.linalg.eigvalsh(induced / area[:, None, None])
+    K = induced * np.exp(-point["target_log"])[:, None, None]
     return dict(
         quadrature_points=len(weights),
-        weighted_log_scale_objective=float(weights @ point["objective_density"]),
+        objective_kind=point["objective_kind"],
+        weighted_objective=float(weights @ point["objective_density"]),
+        maximum_sampled_relative_metric_error=float(np.max(abs(np.linalg.eigvalsh(K) - 1.))),
         maximum_sampled_log_scale_error=float(np.max(abs(point["log_error"]))),
         minimum_sampled_chart_jacobian=float(point["chart_jacobian"].min()),
         maximum_sampled_anisotropy=float(np.max(abs(relative - 1.))),
