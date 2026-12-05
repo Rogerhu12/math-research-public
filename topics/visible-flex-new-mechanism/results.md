@@ -179,3 +179,5 @@
 - [47522749133：九实体三层完整材料的工作下降未通过两独立布局](notes/2026-12-05-47522749133-full_positive_material_maps_on_nine_rolling_bodies_reduce_the_working_error_but_fail_the_two_independent_layouts.md)：工作2.3885→.9397，独网3.2742/4.9819比原更差；不报全域改善。全部575六迹/1004876点和24层保留art15934722811，接修复实体与覆盖每样条小格的网格。
 
 - [Fifteen actual spindle layouts and an independent sixteenth expose a remaining focal failure after the moving-middle step](notes/2026-12-05-47524013925-changing-the-three-saved-spindle-sections-reduces-the-metric-error-and-the-sixteenth-layout-detects-a-bending-excess.md).
+
+- [Changing the complete terminal spindle disk to $h=1.18$ and raising its pole gives an unmarked separation of at least .101. The area-matched trial retains a nine-mode boundary ratio of 1.11493.](notes/2026-12-05-47526214455-a-true-super-round-spindle-cap-increases-the-unmarked-separation-and-crosses-the-capacity-target-on-the-area-level.md)
