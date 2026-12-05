@@ -60,3 +60,34 @@ Hence the physical bearing increases strictly around each level. Its degree is o
 The interior and exterior ball inequalities together are $2r|N(X)\cdot(Y-X)|\le |Y-X|^2$ for all ordered boundary points. A point within distance $r$ with a nearest boundary point $X$ lies on its normal. For $Y\ne X$ the preceding inequalities make $Y$ strictly farther away, proving the reach bound. The local contact bound $\operatorname{reach}(\Sigma)\le1/\max|\kappa_i|$ follows by taking $Y$ to $X$ in a principal direction in the rolling-ball inequalities for any smaller reach radius.
 
 For a centered, strictly convex sectional construction this reduces certification of every spatial point pair to proving the sectional hypotheses and the two local spectral bounds over the whole surface and time interval. It supplies a test of shape and thickness. The uniform common material metric, the diameter used to set the required radius, and both motion amplitudes must still be established on the same moving surfaces. The seventeen new direct outer bridges have a measured terminal peak of $6.5463$ and explicit signed penetrations. [Actual two-point and spectral measurements](R939-seventeen-direct-physical-outer-bridges-at-the-raised-initial-and-lowered-final-poles-preserve-convex-sections-and-exhibit-a-terminal-two-point-obstruction.md)
+
+## Two affine matrices certify both physical curvature signs at finite amplitude
+
+Suppose the unknown is a new support $h$ on physical height and angle. At every regular point take the parameter columns in order $(\phi,z)$ and put
+$$
+ J=\begin{pmatrix}\rho& b\\0&p\\0&1\end{pmatrix},\qquad
+ D=\operatorname{diag}(\rho,-h_{zz}),\qquad w(p)=(1+p^2)^{-1/2}.
+$$
+In the ambient basis $(e,n,e_z)$ these are the true tangent matrix and $a$ times the true second fundamental form with the $dN$ convention. In particular the mixed entry of $D$ vanishes even for $b\ne0$. Thus the exact two-sided physical curvature constraint is $BaJ^{\mathsf T}J\pm D\succeq0$ for both signs. Here $B>0$ is the target curvature, and $\rho>0$ is imposed separately.
+
+Fix any anchor data $p_0,J_0$ and let $C=a_0J_0$, $U=C^{\mathsf T}C$, $\delta=p-p_0$. Define the affine two-by-two form
+$$
+ L=C^{\mathsf T}J+J^{\mathsf T}C-U\big(w(p_0)+w'(p_0)\delta\big).
+$$
+A finite sufficient condition consists of the two affine matrix inequalities
+$$
+ \begin{pmatrix}
+ BL\pm D& \sqrt{B/8}\,\delta\, U^{1/2}\\
+ \sqrt{B/8}\,\delta\, U^{1/2}&I_2
+ \end{pmatrix}\succeq0.                                                    \tag{5}
+$$
+Both inequalities are valid for any finite support change, including one that sends a signed slope through zero. The square root is a constant positive semidefinite two-by-two matrix.
+
+To verify (5), complete the matrix square
+$$
+ aJ^{\mathsf T}J-(C^{\mathsf T}J+J^{\mathsf T}C-w(p)U)
+ =a(J-w(p)C)^{\mathsf T}(J-w(p)C)\succeq0 .
+$$
+The global maximum of $w''(p)=(2p^2-1)/(1+p^2)^{5/2}$ occurs at $p^2=3/2$ and is less than $1/4$. Taylor's bound gives $w(p)\le w(p_0)+w'(p_0)\delta+\delta^2/8$. Therefore $aJ^{\mathsf T}J\succeq L-\delta^2U/8$. The Schur complements of (5) force $BaJ^{\mathsf T}J\pm D\succeq0$. Both the completed square and the Taylor remainder vanish to second order at the anchor, so this finite sufficient form retains the exact values and first variations there.
+
+If the new physical support traces $(\rho,b,p,h_{zz})$ are polynomials on a common cell, fix $C,p_0$ throughout that cell and express the two full matrices in a common Bernstein basis. Positive semidefiniteness of every coefficient matrix and positivity of every $\rho$ coefficient suffice on the entire cell by convexity. Equivalent interval enclosures can include analytic donor tails and time dependence. The same criterion at a finite set of stations only tests those stations. On a common-axis sphere, a complete cover including the two hard caps and both true joins certifies reach $1/B$ or greater through the preceding result.
