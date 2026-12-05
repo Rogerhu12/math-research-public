@@ -68,3 +68,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R24[显式完整尖点补篇](results/R24-supplement-explicit-complete-cusp-coordinates.md)：完整边界在每个旧尖点由A⁻、A⁺两个独立cohomology坐标给出，包含变换后第一标记为零的真实Laurent端点。CRT对两原曲线在j=1、2分别给对角的固定单位行；j=1恰原D²f_d(O)，j=2是primitive k⁴d的权4Hecke Euler值乘固定非零因子。原weighted路径两端的完整边界为零，这些分离单位尚不控制原moving functional的浅赋值。
+
+
+- [R26](results/R26-common-holonomic-numerators-and-original-shell-pade-cost.md)（已证明，中间结果）：完整原两slice消去共同Z²分母后在同一个17维有理Fuchs系统中；值/一阶torsion jets恰回原M(−2)/M(−1)，由5维子系统给出。以原旧log极的monodromy证17项独立，以实际三角导数与Cramer给真HP形式零估计。前缀共同分母log=2LlogL+O(L)，两行真实minors共同分母log=4LlogL+O(L)；两个near-L列由D⁴、D⁸独立首项和全第一shell余项估计支付。原权高阶接触下，实际非零整HP常数minor必须承担4LlogL−O(L)的norm成本，不能另给线性height预算。此成本不依赖坏Sha，不产生跨p非零结论。

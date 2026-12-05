@@ -42,20 +42,22 @@
 
 - [R25](results/R25-complete-diagonals-first-double-connected-shell.md)证两原完整对角的精确p进半径p^(−2/(p−1))，任一非零代数组合均非D-finite。N=p^h−1的修正系数极限精确读M(−1)、M(−2)，比为−4M(−2)/M(−1)²；两曲slice比极限超越。跨h重复同一幅度，不能重复计秩亏。
 
-当前继续：共同log平方分母后的固定微分系统及真实Padé整除预算；原toric第一moment的固定theta/CM轨比较；固定旧边界到原weighted路径的精确系数。新判据、独立类或浅的其他坐标均不算目标完成。
+- [R26](results/R26-common-holonomic-numerators-and-original-shell-pade-cost.md)消去共同Z²分母后给完整原两slice的17维有理Fuchs系统，真实torsion值/一阶jet在5维子系统中；monodromy独立与Cramer给真HP零估计≤17N+C。两原prefix共同分母log=2LlogL+O(L)，所有两行minor共同分母log=4LlogL+O(L)。两near-L真实列付下界，保原常数权的整HP常数minor须承担4LlogL−O(L)；此为无条件成本，不是坏Sha的新增整除。R42对有理input的全good-open整U_p不能不补偿外推到primitive模块。
+
+当前继续：非flat真多点权与同minor成本；inert高坐标的共同window；原toric第一moment的固定theta/CM轨比较；旧边界到原weighted路径的精确系数。判据、独立类或其他角分支的浅值不算目标完成。
 
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库03:32:28 UTC再次depth1/tree:0/sparse克隆并真实pull成功（后缀0335）；公根、题面、私根三个规则blob未变。API读取不记作pull。评论secondary rate limit正在退避；原生提交已恢复。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功（各目录后缀见log）；公根、题面、私根三个规则blob未变。API读取不记作pull。03:38评论恢复，#85 7431226606、#84 7431231887、#86 7431232209已补交前次待发说明。旧未推R7 recovery不重推。
 
-- public_read_commit: 38463529f7217a32e173875c4f8279ce692fa52b
-- private_read_commit: 5368c64d01b0acadb4651a98a7027820efb42332
+- public_read_commit: d10eaec0d2eb00b2891fcf571fdab3329be0fb6f
+- private_read_commit: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
 每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。
 
-最近已推：R25 e64aa7e06a37f02e8dc83506fa35c2bcc09072d9，R24 f0e74bc8b497412145a15dcb21f244229ad87964，R23首位c55904595a9b9d7859c536874d182cb100b2ae76，R22扩篇007c66d019ed0a7959b919341669bf924835e616。对应issue说明受secondary限流待补。令牌只在临时命令环境；单MD<100KB，HANDOFF<10KB。
+最近已推：R25 e64aa7e06a37f02e8dc83506fa35c2bcc09072d9，R24 f0e74bc8b497412145a15dcb21f244229ad87964，R23首位c55904595a9b9d7859c536874d182cb100b2ae76，R22扩篇007c66d019ed0a7959b919341669bf924835e616。另有R24显式尖点eafe702a5e7bd1e27692a9e8c9d0ac48f173ba5d；上述issue说明已补交。令牌只在临时命令环境；单MD<100KB，HANDOFF<10KB。

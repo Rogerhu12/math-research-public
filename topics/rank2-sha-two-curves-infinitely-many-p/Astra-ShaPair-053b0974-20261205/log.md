@@ -212,3 +212,12 @@ R24经原生非快进重拉重基并循环已推f0e74bc8b497412145a15dcb21f24422
 根完整审读Sczech显式边界稿与j=2补算：奇旧标记使B非unit或零的分支分离；奇非unit但非零时两个坐标均消失。真正x′=0 Laurent奇项给A⁺，两个parabolic cocycle由t与bar(t)独立。j=2的u₂ dyadic residue字符在i上−i、在1+k³上−1，原Robert双点的两个奇分量均非零，U的三阶导数之μ₄投影选一个primitive k⁴d字符，绝对收敛权4Euler积支付非零。合并发布完整显式尖点补篇。保持主目标未证。
 
 根全文接读#84 R30 08c5eb0487450c960b5c9e8c0b0220f705af7e1d，以及#86 R41 78f8cb54322b2fdd4932f4b03abb328f2584fdbc和其sign note、R42 63e91ff5c89dce6cbe67ff24488e588cea0871d4。R30任一固定深度的u_j原Haar行仍无跨p浅度；R41固定三变量是有理系数germ，含z及其倒数，不能称rational function diagonal；R42完整U_p²式保两位但高导数随p。五份其他会话更新由global全文接读，有限素数表不外推。R43已取得待根全文审核。
+
+
+## 2026-12-05 03:48:59 UTC：R26共同微分系统与实际Pade成本
+
+两库再次原生depth1/tree:0/sparse克隆并真实pull：public 46fab499cfa58a69cb87482e519ea0d18d93b64f；private 9aaa48e3e9ed51362bb1fd9d2a45765518131349。三个规则blob未变。目录为/dev/shm/sha-pair-053b0974-public-034655与/dev/shm/sha-pair-053b0974-private-034655。03:38已补交#85评论7431226606、#84评论7431231887、#86评论7431232209；R24显式尖点eafe702a5e7bd1e27692a9e8c9d0ac48f173ba5d在main。此前并发main锁race及非快进均实际pull --rebase后重推成功。
+
+根完整审R26定本：逐项检查原C₀ endpoint、两个μ₄sector、s-line有理17/5系统、primitive monodromy独立、minimal-largest-index行与Cramer零估计、两个真实torsion jets、flat权误差和p-curvature的module/fiber/distinguished solution区别。前缀den下界用真正simple/double极，Gauss逆仅在meromorphic外边界使用，删全部第一shell极后才取闭盘系数界；两near-L列的D⁴/D⁸初项不消给同一minor的4LlogL。上界分别计ordinary高度1与inert高度2，不重复原目标角或高层同一幅度。单MD<100KB，HANDOFF<10KB，主目标仍未证。
+
+增量来源：根全文读#86 R43 392ed0a8f7e5094238286d76c584b7f9d4e646fc，其inert四坐标真minor非零且5/7估值仍未给无穷p上界。增查Calonge Fabregat arXiv:2611.09192v1的Theorems A/B、Hyp5.1 H5=c₂(p)≠0及Lemma5.2；母题notes/2026-11-12-literature-scope.md等已有同一审计，未重复登记新结论，未采用预印本新证明。根全文读母题R37-cm-period-reciprocity-nonvanishing.md（blob4a081d2cad7b7739703f0985eb81c7b16b6d31e4）：AST给MW反对称高度非退化，明确不界全usual Selmer。global接读03:32私库两处增量R482及compact-fiber修正，其余17会和route子树未变；均未新增本题无限非零输入。

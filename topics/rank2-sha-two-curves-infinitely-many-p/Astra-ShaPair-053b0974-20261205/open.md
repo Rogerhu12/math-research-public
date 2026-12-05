@@ -150,3 +150,10 @@ nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中�
 ## R24显式旧尖点及原路径
 
 完整原cusp坐标已逐个写为A⁻、A⁺；x′=0的A⁺来自原regular cocycle的meromorphic Laurent展开，未对不连续E₀值求导。CRT在两个对称次数均给两曲分离unit行，j=2通过单个primitive dyadic权4 Euler和证明非零。原standard cusp和A₀ cusp的两坐标都为零，原带权路径的coefficients依然随p变。尚须给该真实functional的无穷p浅值，不能直接替换成新增的固定尖点unit。
+
+
+## R26：原共同分子、零估计与同minor分母
+
+原两slice完整endpoint在17维固定Fuchs系统中，真实shell两probe在5维子系统；R42四高导数有同J_d表达，但primitive模块p-curvature一般非零，不能直接除p。已付真实HP形式线性零估计，未由它得到新的p整除。
+
+同一两行prefix所有2minors之共同denominator确为exp(4LlogL+O(L))；高阶flat numerator权保持原probe时，真实非零整常数minor承担同一下界。它来自n≡4、8 mod(p−1)的非目标角，原R25幅度在n≡0；这是无条件成本，不是坏Sha的额外收益。非flat多点权、inert共同高坐标等仍须逐个支付同一原minor的真高度与额外估值。
