@@ -132,3 +132,5 @@
 
 - [Meridian speed and transverse-projection endpoint equation](results/R939-a-convex-endpoint-equation-prescribes-meridian-speed-and-its-projection-on-the-current-latitude-tangent.md) and [twelve full spindle layouts](notes/2026-12-05-47518114109-closing-both-meridian-endpoint-equations-reduces-the-northern-bend-and-the-twelve-layout-metric-maximum.md). Fixed middle metric peak .109909534, new dense northern principal curvature 1.41144644 to 1.38700001.
 - [Exact directional support envelopes and a ball for changing the initial world](results/R939-certified-directional-supports-bound-the-initial-spindle-and-leave-a-large-ball-for-changing-its-physical-surface.md). The updated full initial diameter is below 7.156447802 and a ball of radius 3.570956612 is available for bounded-diameter replacements.
+
+- [47517587202：同一个旋转能量原/对偶见证的两新求积](notes/2026-12-05-47517587202-two-new-quadrature-rules-preserve-the-gap-of-one-retained-rotational-energy-witness-without-resolving-any-system.md)（fc35aaaf）：0新系统、2129920新实际点；4/6阶比1.077001315/1.077001579，全部原场保存。有向积分仍缺，非连续严格排除；旧初体窄峰修复后不得搬用其值。
