@@ -1,0 +1,25 @@
+{
+  "source_script": "scripts/r938_separate_the_true_polar_rim_fluxes_and_independent_frequency_blocks_of_two_saved_boundary_forms.py",
+  "source_git_blob": "ef201a6dbaf4163541fd4d419ca821336fabbe0c",
+  "dependency_blobs": {},
+  "physical_archive": {
+    "id": 15902583871,
+    "bytes": 42883702,
+    "sha256": "983b727d4057daf4458a51a39b917c352e750f097b14fa6534ff3f82a92d8049"
+  },
+  "operator": {
+    "physical_capacity_profiles": [
+      {
+        "name": "two-physical-rim-dirichlet-matrices-0.npz",
+        "bytes": 244233,
+        "sha256": "67bdcd2cb691cec48883bc6eeb219f5c4fa755e55891c166eb28f0b6cd00c10b"
+      },
+      {
+        "name": "two-physical-rim-dirichlet-matrices-1.npz",
+        "bytes": 263327,
+        "sha256": "1fe3f8c66cfcc1d78f48f87f3a6caec3ef4d2d318a80ff7fa73d2a283ae106d6"
+      }
+    ]
+  },
+  "scope": "Only the two already saved finite matrices are read. Each archived binary64 matrix is reinterpreted as exact dyadic coefficients and the final pair of vectors uses exact fractions and upper square-root bounds. Transfer of the result to the smooth physical surface still needs continuous energy bounds."
+}
