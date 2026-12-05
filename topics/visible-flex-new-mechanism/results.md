@@ -126,3 +126,5 @@
 - [Native125实际双pull及持久提交引用](notes/2026-12-05-native125-actual-pulls-five-nonfastforward-rebases-and-a-durable-readme-reference.md)、[第三共享限流与恢复](notes/2026-12-05-third-shared-api-limit-and-cached-new-support-and-relative-metric-work.md)：恢复后已补交，无旧科学重算。
 
 - [All ordered normal balls on the two enlarged moving helicoidal disks](results/R939-the-two-enlarged-helicoidal-disks-clear-all-ordered-normal-balls-throughout-their-entire-motion-at-radius-point-seven-one-eight-seven-five.md) — the entire .73/.65 disks clear radius .71875 on the full time interval. Run 47567099018 reuses thirteen earlier time enclosures.
+
+- [Complete corrected hard shoulder and polar disk](results/R939-both-corrected-hard-disks-of-the-initial-spindle-have-strict-two-sided-focal-and-inner-parallel-support-bounds.md) have two-sided focal and inner-support enclosures on all 118,784 native cells and the entire analytic cap. [Twenty-four further physical changes](notes/2026-12-05-47566470687-twenty-four-real-spindle-steps-reduce-three-unmarked-spectral-gaps-and-the-terminal-curvature.md) reduce the three closed spectral ratios on both meshes, with the fine terminal curvature reaching 3.078790.
