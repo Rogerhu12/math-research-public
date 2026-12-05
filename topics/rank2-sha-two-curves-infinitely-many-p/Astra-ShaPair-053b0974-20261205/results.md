@@ -522,3 +522,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R88 补篇 — 两个真bounded原像与固定圆丛分布
 
 [完整证明](results/R88-supplement-two-bounded-primitives-and-the-original-compact-circle-distribution.md)。原tame measure有唯一保R45缩放的整原像η，含全部annulus与总质量；实际X在两轴分别是η的单位cell与反轴Amice值减精确Ramanujan均值。bad时得真signed η两轴互反。复侧同一固定圆丛上 $\mathcal Z_g=-\sum_{m\ge0}U_g^m\Phi$ 在每个负vertical Sobolev阶统一受控，其完整tame Abel读数恰X；所有解保中心频率 $g^{2m}$，无L²/有限θ度解。真径向子列的对数周期振荡方差与原X平均平方有绝对双向界，因此不能将真实Abel值当普通径向极限。未由这些性质排除全局整读数。
+
+
+### R90 补篇 — 完整负母Mellin与通常有限性的精确判据
+
+[完整证明](results/R90-supplement-the-full-negative-mellin-transform-and-the-exact-usual-finiteness-test.md)。同A、同p射线与rank1参考校准给真正bounded系列 $B_*\mathcal P_d=B_d\mathcal P_*$，且二参考常项非零、赋值相等；因此 $\operatorname{ord}_T\mathcal P_d=\operatorname{ord}_Tz_d$。无限primary迫完整 $\mathcal P_d\in T^2$ 及全部 $v_p b^-_{d,j(p-1)-1}\ge2+2v_pj$；任固定p的深index赋值精确 $r(e+1)+c$。复用已登记R32/4ec5 R9的真实ordinary anti-height：有限前提使完整Selmer恰MW，故r=1；于是usual有限恰P′(0)非零，也恰某e的上述原系数赋值<2(e+1)。纠正先前有限时还可能T阶>1的保守备注，没有消去未知Sha余商。另固定锚ℓ与Strassmann/Chebotarev给两原prime-index系数同时特征零相对密度一非零；moving P位的浅赋值仍未证。

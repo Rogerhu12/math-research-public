@@ -50,7 +50,7 @@
 
 - R88原X_{r,j}=p^{1−j}ΣsA_{r+s,j}是真Trace0 primitive，跨层迹乘barπ。除π处无条件全整，反轴成本已全消；M′=0恰所有X全局整，非零时π分母指数j−1−v_pM′精确。任意加常数原像不能替代。新谱补篇给全复嵌入house≪√j p^{3j/4}log(2p^j)，固定p的平均平方≥c_{p,d}j；两者与bad下全整兼容。每层还总有距X≤1/√2的真整原像；仅原Trace0跨层归一检测M′，不能改常数。两整measure原像已装配成固定circle-bundle的低阶分布；真tame径向值必振荡，只其对数均值为X，未得有限θ空间。
 
-- R90同一固定负母Ω^-在原parent的b^-_{d,p−2}总被p整除；其赋值1恰检测真实首T导类的connected局部原始性，足推正母通常primary有限。坏则真全局类含T²、该系数含p²；所有j的重复槽不当独立条件。限固定old全split p，供给未付。
+- R90原负母Ω^-的首ramified slot已付。完整bounded Mellin P与实际负Heegner族同T阶；坏则P∈T²、b^-_{d,j(p−1)−1}含p^{2+2vpj}。旧R32/4ec5 R9完整anti高度在有限前提使阶恰1，故usual有限⇔P′(0)≠0⇔某e的原系数赋值<2(e+1)。固定锚给同一prime-index两系数特征零相对密度一非零，仍无moving-p浅赋值；限old全split族。
 
 ## 当前路线与未付处
 
@@ -60,10 +60,10 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 ## 实际同步与规则
 
-18:45公、18:46私重新部分克隆并完成真pull；公610a2970，私f3a60662，三个规则blob未变。此前offline时API续存不称pull；每次native rebase后继续记实际读head。
+18:59再次恢复后公、私重新部分克隆并真pull；公a2b4e139，私2ad18892。三个规则blob未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: 8624651d13be2f61d9b1f10dcabe8758fe950801
-- private_read_commit: f3a60662b805c09383c9568c1055380dcb635bf0
+- public_read_commit: 788befa4b6417dfb117d992ac631f3107bdc5f4b
+- private_read_commit: 2ad1889234cdf2ad62c65066560c055164be6377
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

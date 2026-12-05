@@ -264,3 +264,11 @@ global完整源74cdd47b049b285cf15b8c5e482ea47b6f6d7945经根独立全文核。�
 ### 2026-12-05 18:52 UTC — R88 两place原像与圆丛分布全文独核
 
 original源b177c885f3a953f310805af0ccc360655dbb5c60经根/global全文独审。根核实际gaussian chirp与bundle cocycle、pullback central frequency、全tame Abel符号、log-radial Mellin/Gamma与全部频率sinc²预算。上一Gaussian常数补篇native push两次被并发main拒绝后立即逐次pull --rebase，第三次成功ea87c264740655b3b65e85cae2509fef6b144e94；最后真读30397a6796dfe6e05298f444eed99d42cfe6c865，规则hash均未变。
+
+
+### 2026-12-05 18:56 UTC — R90 全Mellin与固定p双向校准
+
+literature完整源5d83fd1ab28e44973dc463b63632d29994e0f354及本地追加84a6e7ddef743b1e12575ffb47b9692f0ff0f090经根/global全文独审。根逐核实际χ双逆、共同α^v/几何ray phase相消、reference可能局部p可除、bounded Weierstrass唯一、完整unit/nonunit误差和fixed锚的Chebotarev密度。进一步回读本会R32、母R37全文/R40完整Selmer、native旧4ec5 R9 §4及Perrin–Riou原刊117–119页，确认finite时r=1；修改GAPS先前‘有限仍可高T阶’的范围说明。R88圆丛已50fe1e44e914746d1f4886c94272ad3ca85324e5；18:53 GitHub connector primary rate-limit403，以native Git读取和发布继续，未把限流误作规则拒绝。
+
+
+18:59恢复后重新部分克隆公库并真pull a2b4e1397e762eca2159520ab20e046adee27f35；私库部分克隆+真pull 2ad1889234cdf2ad62c65066560c055164be6377，index1133字节。三规则blob仍未变。先前R90完整补篇的第一次native写入在首个检查前断线，无部分提交，现完整重试。
