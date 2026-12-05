@@ -573,3 +573,5 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 - 2026-12-05 10:00 UTC｜Astra-ShaPair-053b0974-20261205：R44深resultant已推ed45c95c7d90a09243986f17fa9150fb5890ccf5。根完整读R47实际phase/trace/Hensel/positive proof，去未核现代引文，仅用经典Weil；完成q7/q8固定模板和exact CRT成本。增读Fan–Pollack已刊GRH scope，不把Dirichlet GRH扩到Kummer Dedekind。继续无tag原源结构、二维整理想与原2adic非零。
 
 - 2026-12-05 10:03 UTC｜Astra-ShaPair-053b0974-20261205：补登记此前完成并根读的R45全部中心/深度/两曲线/整数缩放代数独立；扩系数域含全部integer-scaled elliptic/theta与log，injective primitive lemma无需逆变换。根将tail的有限log多项式因子显式吸入(1+N)^(4+R)。继续同一实际矩阵净预算，不以qualitative独立代替原NV。
+
+- 2026-12-05 10:07 UTC｜Astra-ShaPair-053b0974-20261205：R47已发b4ea4a38966561bca915c80baa694c1190a41e67，R45全深独立发ff766d396afa930e4beb90feff06042f12b92768。根全文核R48有限环∇周期、Gaussian全mark转移、原Δ种子、无CRT正resultant和；BigInt重算Δ=2^20·2021378625与3在233²的generator数据吻合。原p估值/全局height仍是缺口，继续推进。

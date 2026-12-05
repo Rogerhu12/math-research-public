@@ -31,6 +31,8 @@ exact $M'=0$ 的截断log与共用周期已给整disc及binary resultant估值�
 
 R47已把同时匹配两原scalar的正有理模型维数降至固定7/8；它也匹配任意兼容目标。把bad条件显式放入tag时，同一非零最高系数的整除收益恰等于CRT清分母成本。后续需要不编码待证明目标的原结构，不能再将有界模板的存在单独当作NV供给。
 
+R48已无CRT地给出p≡5 mod2^64上的原两列Δ非零与全部深度原resultant平方和Z>0，并保exact bad的2(R²+4R)整除。有限微分环周期已自证，未用外稿黑箱。仍缺研究p处的估值上界：目前log Z=O(r²p log(rp))，所取坏整除仅贡献O(r²logp)。单个随p变化的非零整数不能合成跨p反证。
+
 ## O4：全素四位备份
 
 [R44](results/R44-one-reciprocal-mark-and-one-delannoy-reflection-table-at-all-primes.md)、a091 R3/R4的同一固定 $\Phi_3$ 已连接所有大p的两原 $c_p(d)\in p^4$。母R1082/R1087与4ec5 R3/R2已付惰素数usual比较。所缺是无穷多个p至少一个完整原读数不满足第四整除；辅助field/twist、粗energy、未mark矩阵或只有限个p都不代替此命题。

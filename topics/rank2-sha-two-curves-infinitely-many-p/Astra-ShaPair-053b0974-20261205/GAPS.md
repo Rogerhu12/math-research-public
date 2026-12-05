@@ -1,3 +1,7 @@
+## R48消去深resultant本身可为零的一个缺口
+
+固定原Jacobi二进递推在p≡5 mod2^64给两单列及Δ的特征零非零。对全部r用原两binary form的固定近恒等变换格点平方和Z>0，不插待证明target、不用CRT。原exact zero-disc仍给2(R²+4R)的p整除；真实arch指数含rp，现尚多p因子。O1仍未闭，不能把这条char0非零进程当成功的study primes。
+
 ## R47 有界维数但无净余
 
 同一原两scalar可在Fp⁶ trace后Hensel到任意精度，q7/q8固定正模板已付。untagged局部Hankel始终满rank；tagged把原坏量显式塞入最高系数时所得8θ(W)恰由CRT分母8θ(W)+O(1)支付。此为完整成本边界，不能以模型维数有界声称O1已缩成零。
