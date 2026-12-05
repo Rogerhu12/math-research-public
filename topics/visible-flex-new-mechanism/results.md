@@ -1,5 +1,8 @@
 # results：最近结论与完整历史索引
 
+- [R939：同高支撑、水平裁剪及最后小场的直径传递](results/R939-same-height-convex-support-enclosures-pass-through-the-actual-polar-gauge-and-the-last-small-space-field.md)：真正凸截面C0差经同高1-Lipschitz裁剪和小场传递；更紧初径仍须全高度支撑界。
+- [475614十初态定义的精确控制审计](notes/2026-12-05-47561463915-exact-zero-initial-controls-and-global-derivative-bounds-for-the-last-space-field.md)：五组后控全零、最后场全DV<.042473；0几何，不冒充新初reach证。
+
 - [R939：坐标误差盒＋reach的真切面夹角证](results/R939-certified-vertex-boxes-and-the-required-reach-control-inscribed-face-angles-without-physical-normal-data.md)：精确六带polygon和独立平衡stencil，不用真N；局部几何界不能代全局degree或真实点盒。
 - [475546另四真实材料层](notes/2026-12-05-47554611944-four-additional-complete-spectrum-directions-give-real-material-improvements-on-every-independent-layout.md)：同475469物像/475273初g，四次α1全部四网下降，完整family七非零槽与36场并集。
 - [475558两个新时间正系数候选](notes/2026-12-05-47555842615-two-new-positive-time-interpolants-improve-the-remaining-real-material-frames-without-using-failed-solver-vectors.md)：不用AlmostSolved向量、0新solver；两个α1四网全降，完整九非零槽保同初，当前九时四网最大谱误1.192609。
