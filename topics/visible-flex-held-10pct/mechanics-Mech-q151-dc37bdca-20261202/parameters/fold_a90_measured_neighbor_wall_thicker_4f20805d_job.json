@@ -1,0 +1,18 @@
+{
+  "name": "a90-coupled-fold-measured-local-minimum-101-wall",
+  "script": "fold_a90_measured_neighbor_wall_sides_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_measured_neighbor_wall_thicker_4f20805d.json",
+    "--request-sha",
+    "54900447bb83d13f8d3e919969a567dfd2e4711e1cb86c155a75fea9d7099e06",
+    "--minutes",
+    "264"
+  ]
+}
