@@ -73,7 +73,11 @@ $$
  C_T^2=\frac1{2\pi T}\sum_{n\geq0,\ m\in\mathbb Z}
  \frac{2-\mathbf1_{n=0}}{(1+m^2+(n\pi/T)^2)^2}.
 $$
-The series is finite. To see the bound, expand the resolvent kernel in the normalized angular exponentials and radial Neumann cosines and apply Cauchy–Schwarz at the evaluation point. Averaging over the shift uses $\operatorname{mean}_\beta\|g\|_2^2=2\|F-\bar F\|_2^2$ and proves
+A bound for every $T>0$ is
+$
+ C_T^2\leq\frac{1+\pi/2}{2\pi T}+\frac{3}{4\pi}.
+$
+Indeed, with $q^2=1+(n\pi/T)^2$ the sum over $m$ is at most $q^{-4}+\pi/(2q^3)$ by monotone integral comparison. Summing over both signs of $n$ bounds the respective series by $1+T/2$ and $1+2T/\pi$. To see the resolvent estimate, expand the resolvent kernel in the normalized angular exponentials and radial Neumann cosines and apply Cauchy–Schwarz at the evaluation point. Averaging over the shift uses $\operatorname{mean}_\beta\|g\|_2^2=2\|F-\bar F\|_2^2$ and proves
 $$
  \|h-\bar h\|_\infty\leq 2\sqrt2\,C_T\|F-\bar F\|_2 .
 $$
