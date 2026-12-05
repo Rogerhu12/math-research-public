@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Directed full-domain curvature test for the initial wide-spindle center](results/R939-a-directed-full-domain-schur-test-covers-over-half-the-original-initial-wide-rolling-bridge-and-retains-every-unresolved-cell.md) The original lower and upper donors certify 56.566596% of the full parameter area at .298; all 776844 unresolved rectangles are retained.
+
 - [Complete directed native shoulder window in physical height and normal angle](results/R939-the-actual-finite-wide-shoulder-gives-directed-six-trace-enclosures-on-the-entire-center-height-and-normal-angle-window-of-the-initial-bridge.md) All 49×960 native rectangles give a degree-one positive chart and enclose the original six true support traces in 128×4096 physical cells.
 
 - [Eight new times of the genuinely moving wide-spindle family](notes/R939-eight-intermediate-wide-spindle-worlds-expose-signed-focal-and-rolling-ball-failures-between-the-positive-center-controls.md) Four returned true focal witnesses below .298 and positive normal-ball penetration on the actual world.
