@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1185（已证明）**　[真正有理混合离散对数矩与完整BSD周期预算](results/R1185-the-actual-rational-mixed-logarithm-and-complete-period-budget.md)。双真实惰性导子的α/ϖ²模ϖ精确为uv·M，M∈Fp有完整prime-to-p扭点E₁*公式。BF只用于真实rank0邻；实核p与Lie因子p、判别式、两Tamagawa及唯一λ均核清，M≠0直接迫固定E17的整个通常Sha[p∞]=0。
+
 - **R1184（已证明）**　[同一p的任意多惰性导子与真实秩零唯一素位邻](results/R1184-many-inert-conductors-at-one-prime-and-the-rank-zero-neighbour.md)。在无界研究p上取幂数个真实q，完整全支撑角色首矩对每个固定s及每组导子一致非零，包含所有CRT格尾和负Ramanujan项。双q给真实rank0邻，其唯一λ的通常Sha剩余秩精确为r或r+2，取决原两处局部化秩。
 
 - **R1183（已证明）**　[纯环类唯一素位邻与原通常剩余Sha的精确秩](results/R1183-pure-ring-class-neighbours-with-a-unique-coefficient-prime.md)。Fouvry原定理的正密度惰q池中，完整原CM导数首矩及固定MW检测同时成立；p=P⁺(q+1)>q^(2/3)，真实阶p邻曲面在唯一全分歧λ有有限通常Sha，其λ秩恰等于原E17的Sha[p]维数。有限平坦p条件、q处显式Frobenius和纯奇异线均逐项核清。

@@ -176,3 +176,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1184 后的原门
 
 [同一p的任意多惰性导子与真实秩零唯一素位邻](results/R1184-many-inert-conductors-at-one-prime-and-the-rank-zero-neighbour.md) 已登记。双q中心非零与rank0 BSD提供了可读的实际有限群，但原r是否零仍需混合log系数的横向非零；固定MW读数满秩只排r+2项，不能支付r本身。继续该原生剩余矩及固定水平Eisenstein表示。
+
+
+## R1185 后的原门
+
+[真正有理混合离散对数矩与完整BSD周期预算](results/R1185-the-actual-rational-mixed-logarithm-and-complete-period-budget.md) 已登记。原生混合矩M的非零仍需在无穷不同p支付。对已证至少一非零中心的q对，M≠0等价原Sha[p]=0且固定两个MW点读数矩阵满秩；后者单独不是原群的控制。继续真正固定水平加权总和，不能用PGL重标记或非零分项替代。
