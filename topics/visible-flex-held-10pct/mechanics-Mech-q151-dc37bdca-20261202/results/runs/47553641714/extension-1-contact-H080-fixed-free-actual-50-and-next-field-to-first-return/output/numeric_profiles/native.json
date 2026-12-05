@@ -1,0 +1,54 @@
+{
+  "profile": "native",
+  "bands": [
+    {
+      "grid": [
+        48,
+        1536
+      ],
+      "index": 1,
+      "q": "2d8333bb8cd4a8dcd8c526ede35f68e757d984f3ddca4907e38c89a8deb1886b",
+      "u": "2d5196505f992e3c7fe3611ef56ad3569708748abf4722c92d4095b73d0e7402",
+      "actual": "16682fbc69cf8b8c4e741d6f31f00e3d6b5a3c9413d80d1452d21d6fa6c0bf96",
+      "expected": "f958c80d1ea1a4283b9133627d09b7ce121bc956ea1fd61cd986131560fbe106",
+      "matches": false
+    },
+    {
+      "grid": [
+        96,
+        3072
+      ],
+      "index": 1,
+      "q": "c259bc419c446fa592250c06e75eb1ba54f3c0c111b0aa1c140212860bb05832",
+      "u": "f5e4e0b4e3a85b65e539cc80a4e69d81b3c7133eacdf62082bef96d3a4166c05",
+      "actual": "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+      "expected": "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+      "matches": false
+    }
+  ],
+  "numpy": "2.3.5",
+  "source": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "cpu_environment": {
+    "OPENBLAS_CORETYPE": null,
+    "NPY_DISABLE_CPU_FEATURES": null
+  },
+  "numpy_active_cpu_features": [
+    "AVX",
+    "AVX2",
+    "F16C",
+    "FMA3",
+    "MMX",
+    "POPCNT",
+    "SSE",
+    "SSE2",
+    "SSE3",
+    "SSE41",
+    "SSE42",
+    "SSSE3"
+  ]
+}
