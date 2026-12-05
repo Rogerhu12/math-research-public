@@ -381,7 +381,7 @@ def main():
     world,_,hard,*_=ring.previous.reconstruct(src,op)
     with load_npz(src,op['continued_conformal_clock']) as z:
         parent=stored.ConformalClock(world.selected,z['knots'],z['coefficients'])
-    original_input='archived_boundary_data' in op
+    original_input='original_registered_definition' in op
     if original_input:
         clock=fol.Radius(parent,parent.knots);clock.c[:]=0.
         active_reference=op['continued_conformal_clock']['sha256']
@@ -404,7 +404,7 @@ def main():
     basis=maps.CoordinateBasis(op['new_label_knots'],op['principal_label_modes'])
     widths=op['principal_widths'];counts=op['principal_counts']
     saved=None;form_input=sites
-    if original_input:
+    if 'archived_boundary_data' in op:
         saved=[];form_input=[]
         for response_file,old in zip(op['archived_boundary_data'],op['original_lift_inputs']):
             with load_npz(src,response_file) as z:saved.append({k:z[k] for k in z.files})
