@@ -342,3 +342,69 @@ measure and modulus include time. A finite nine-time quadrature
 does not supply that hypothesis. In the immediate computation the
 new function is used to choose better physical directions, and the
 independent uniform metric and geometric gates remain mandatory.
+
+
+## 12. Choose the target before the common registration to retain the hard caps
+
+Averaging tensors in different cap registrations can lose an exact
+intrinsic constraint of the cap. For example, the two metrics
+\[
+ g_1=\frac4{(1+|z|^2)^2}|dz|^2,\qquad
+ g_2=\frac{4a^2}{(1+a^2|z|^2)^2}|dz|^2
+\]
+both have Gaussian curvature one. Their arithmetic mean has curvature
+\[
+ K_{\frac12(g_1+g_2)}(0)=
+       \frac{2(1+a^4)}{(1+a^2)^2}.
+\]
+For \(a=2\) this is \(34/25\). Expanding their conformal factors to
+second order at the origin and applying
+\(K=-(2\lambda)^{-1}\Delta\log\lambda\) proves the displayed value.
+Thus the average of differently registered copies of a round cap
+does not automatically provide a reference compatible with an
+unchanged round cap. The earlier finite general-tensor comparison
+remains a legal comparison; it supplies no such compatibility claim.
+
+There is a consistent target choice for the present compact physical
+variations. First use the **original shared cap coordinates** to form
+one positive metric \(\bar g\) from the nine chosen actual tensors
+\(I_i\). The normalized mean of section 10, or their arithmetic mean,
+returns the exact common tensor wherever all \(I_i\) coincide. Hence
+\(\bar g=r(x)^2\mathrm{Id}\) on both retained polar ends. It extends
+over the original sphere and retains the exact cap metric.
+
+Next solve just one new reference coordinate equation, with the same
+fixed Galerkin space, harmonic tails and zero post-chart constants,
+using \(\bar g\). Let its certified globally invertible solution be
+\(\chi_*\), and fix
+\[
+ G(y)=(D\chi_*(p))^{-T}\bar g(p)(D\chi_*(p))^{-1},
+ \qquad p=\chi_*^{-1}(y).
+\]
+This is one tensor on the common sphere, selected once before any new
+physical step. All subsequent physical coordinate equations use the
+same zero post-chart constants. If all actual \(I_\tau\) were equal to
+\(\bar g\), uniqueness of that *same finite* Galerkin equation would
+give \(\chi_\tau=\chi_*\), and their relative tensors would be exactly
+\(G\). This consistency statement holds for the fixed finite
+coordinate space. It does not require calling the finite map exactly
+conformal, and it introduces no reference error floor merely from
+having used that coordinate space.
+
+For the actual evaluation let \(C=D\chi_*^{-1}\), and let
+\(C_{i,ac}\) denote the second derivatives of its inverse. Both target
+derivatives are
+\[
+ G_{ab,c}
+ =\bar g_{ij,k}C_{kc}C_{ia}C_{jb}
+  +\bar g_{ij}C_{i,ac}C_{jb}
+  +\bar g_{ij}C_{ia}C_{j,bc}.
+\]
+They need only the actual Cartesian two-jets of the frozen anchor
+worlds and the two-jet of the one reference map. The reference fields,
+their one new two-right-side coordinate solve, and all evaluation
+queries are retained separately from the subsequent physical worlds.
+The zero coordinate constants are a new material registration; old
+marked-displacement witnesses are therefore not transferred without
+checking them again. Positive reference-chart determinant, common
+metric convergence and the physical tube remain separate requirements.
