@@ -1,0 +1,8 @@
+{
+  "source_commit": "caef32b1b5de1616ad052935ea0e1373f95f8452",
+  "retained_current_manifest": "results/runs/47574088671/extension-1-a60-existing-Cartesian-chord-responses-with-actual-source-failure-context/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1799,
+  "tracked_directory_before_bytes": 199951220,
+  "registry_sha256": "0225582d2c9052d403b50d799b1021386788669cbd772cb03dac4b81e57b53c4"
+}
