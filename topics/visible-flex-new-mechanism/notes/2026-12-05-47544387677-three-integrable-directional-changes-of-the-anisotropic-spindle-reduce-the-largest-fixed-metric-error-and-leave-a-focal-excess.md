@@ -2,7 +2,7 @@
 
 [Run 47544387677](https://github.com/Rogerhu12/math-research-public/actions/runs/47544387677), job 145749607476, recovered all five six-jet layouts from the [first large-anisotropy movie](2026-12-05-47543284864-two-markedly-anisotropic-spindle-cap-families-respect-their-own-curvature-budgets-and-produce-excess-bending-in-the-connecting-surface.md). Its terminal spindle parameters are .85 and 1.16. Its reference is the actual initial induced metric. Each correction adds a scalar material spline times a single physical unit vector. The time basis vanishes initially and the spatial basis vanishes on both open caps.
 
-For a proposed direction (e), project the physical differential onto its perpendicular plane. In reference-orthonormal coordinates let the projected Gram eigenvalues be (h_1\le h_2). Adding an unrestricted derivative in the remaining direction can place the second eigenvalue between (h_1) and (h_2) by a positive rank-one update. The pointwise minimum of the maximum absolute relative strain is (|h_2-1|), by interlacing and a choice along the smaller eigendirection. Each search used 121,050 point/time evaluations and a finite directional search followed by local refinement. The selected score measures a necessary pointwise condition for that direction. It leaves open other directions and does not impose integrability on the independent pointwise gradients.
+For a proposed direction $e$, project the physical differential onto its perpendicular plane. In reference-orthonormal coordinates write the projected Gram eigenvalues as $h_1\le h_2$. After an unrestricted rank-one update along the smaller eigendirection, the resulting pair can be $(h_2,1)$ if $h_1\le1$. If $h_1>1$, adding zero already attains the best peak error. Eigenvalue interlacing gives the matching lower bound $|h_2-1|$ in both ranges. Each search used 121,050 point/time evaluations and a finite directional search followed by local refinement. The selected score measures a necessary pointwise condition for that direction. Integrability of the pointwise gradients is an additional condition.
 
 | Stage | Selected direction | Maximum pointwise relaxed error | Accepted amplitude | Training metric peak |
 |---|---|---:|---:|---:|
@@ -10,7 +10,7 @@ For a proposed direction (e), project the physical differential onto its perpend
 | 2 | (0.84128, -0.28288, 0.46068) | 0.179090 | 0.025 | 0.201723 |
 | 3 | (0.54407, -0.71728, 0.43531) | 0.175697 | 0.07 | 0.201144 |
 
-The twelve finite models used the source normal and its two derivatives through the fixed-direction curvature and ordered-ball cones. Each stage solved four models of 330 columns, with 864, 1,728, 2,592 and 3,456 rows. The finite line search evaluated the actual spatial jets again. Layouts 0, 2 and 3 supplied the constraints. The two others checked the final physical movie.
+The twelve finite models used the position, first derivatives and second derivatives of the source surface through the fixed-direction curvature and ordered-ball cones. Each stage solved four models with 330 physical coefficients plus one objective slack, with 864, 1,728, 2,592 and 3,456 rows. The finite line search evaluated the actual spatial jets again. Layouts 0, 2 and 3 supplied the constraints. The two others checked the final physical movie.
 
 | Layout | Relative Gram error | Maximum absolute principal curvature | Opposite-ball penetration at .716 |
 |---:|---:|---:|---:|
