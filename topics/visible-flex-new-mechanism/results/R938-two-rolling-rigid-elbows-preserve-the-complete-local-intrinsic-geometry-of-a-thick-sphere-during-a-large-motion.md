@@ -57,3 +57,27 @@ $$
 \xi=\frac{a\,\operatorname{dist}(\delta,2\pi\mathbb Z)}{d}.
 $$
 For $\delta=\pi$ this exceeds $.86$. The unrestricted nonisometry uses the curved patches to identify the circles and their midpoints intrinsically; the stated $.86$ bound uses the actual registered boundaries. Achieving the target on a related sphere requires genuine changes to its spatial connecting region or a change in the hard registration.
+
+## A quantitative gate when only the two material poles are held
+
+Keep the two physical poles and release the registration of every other point. There is still a global distance obstruction on this specific unchanged family. Let $c=aQ/a_0$ be the true meridian length of one polar cap, and put
+$$
+l_0=2(L+e-a\theta)+d.
+$$
+At $t=1$ the intrinsic pole-to-pole distance is exactly $2c+l_0$. A curve on the inward-facing side of both bends and along the straight middle realizes this value. For the lower bound the speed throughout each elbow is at least $(1-a\kappa)|ds|$, in the middle and end extensions at least $|ds|$, and on the caps at least change of meridian arclength.
+
+At $t=0$ take any rectifiable pole-to-pole path. Between its last exit from the first cap before its first encounter with the second cap, it traverses each bend and the central annulus. The two remaining cap contributions together cost at least $2c$. Use the angular coordinate $\phi$ given by parallel circular frames continued from the middle cylinder. It is globally defined modulo $2\pi$ on the portion outside both caps; let $V=\int|d\phi|$. The two respective inward offsets are opposite angles. In the full bend the speed is
+$$
+\sqrt{[1-a\kappa\cos(\phi-\gamma_i)]^2\dot s^2+a^2\dot\phi^2},
+$$
+where $\gamma_i$ is its preferred inward angle. Thus Minkowski's integral inequality gives a chain length of at least
+$$
+\sqrt{\left[l_0+2a\theta\left(1-\sin\tfrac12\min(V,\pi)\right)\right]^2+(aV)^2}.
+$$
+To see the angular term, every point of one traversed bend has circular angle distance at most $V$ to every point of the other traversed bend. For $V\le\pi$ the sum of the two cosines with opposite preferred directions is at most $2\sin(V/2)$. The measure $\kappa |ds|$ on each traversal has mass at least $\theta$ even for a backtracking path. Select a submeasure of mass $\theta$ on each and integrate the pairwise cosine bound against their normalized product. The discarded integrands $1-\cos(\phi-\gamma_i)$ are nonnegative. When $V\ge\pi$ only their nonnegativity is needed. A finite absolutely continuous lift on the compact cylinder portion suffices, and the inequality extends to all rectifiable paths by arclength parametrization.
+
+For $V\le 2.23$ the extra radial term exceeds $.43$. For $V\ge 2.23$ use $l_0<5.97$ and $a=1.005$ to get $\sqrt{l_0^2+(2.23a)^2}-l_0>.40$. Therefore the initial pole distance exceeds the terminal one by $.40$, and $2c+l_0<9.14$. If two marked-pole endpoint metrics are each within relative spectral error $\varepsilon$ of any common metric, their distance ratio is at most $\sqrt{(1+\varepsilon)/(1-\varepsilon)}$. This forces
+$$
+\varepsilon\ge\frac{(1+.40/9.14)^2-1}{(1+.40/9.14)^2+1}>.042 .
+$$
+This bound allows arbitrary angular and longitudinal material changes away from the poles. It quantifies the pole-distance change that a new spatial deformation must provide before other global metric conditions can be tested.
