@@ -1,0 +1,8 @@
+{
+  "source_commit": "26d47cfd2d9e50c7ca277bac4db2c51da07152bb",
+  "retained_current_manifest": "results/runs/47571135896/extension-1-read-a30-K81-M9-and-a45-K65-M11-original-fold-sources-and-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 43664,
+  "tracked_directory_before_bytes": 199650362,
+  "registry_sha256": "ddb8f17c8a31a63c17d0fc1aa0b59a7ec700685e59192efe25d5860a154cfb3f"
+}
