@@ -6,7 +6,6 @@ separately supplies a validated full-domain enclosure.
 """
 import numpy as np
 from scipy.interpolate import BSpline,PchipInterpolator
-from scipy.linalg import solve
 from scipy.optimize import LinearConstraint,minimize
 
 
