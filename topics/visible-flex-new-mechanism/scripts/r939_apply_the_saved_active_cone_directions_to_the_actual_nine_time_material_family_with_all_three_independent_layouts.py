@@ -93,7 +93,7 @@ def main():
             np.savez_compressed(out/'active-cone-updated-nine-time-material-family.npz',
                 coeff=controls,times=times,knots=op['knots'],angular=op['angular'],entry_bound=op['entry_bound'],
                 reference=reference,physical_definition=definition,source_movie_run=47546980289,
-                parent_material_run=47548559876,conic_direction_run=47551275460,
+                parent_material_run=int(tr['parent_material_run']),conic_direction_run=int(tr['direction_run']),
                 layer_order='last new layer acts first, before the entire saved post-joint Movie',
                 time_rule='convex quintic interpolation of every coefficient in actual tau; initial controls exactly zero')
         save_family()
