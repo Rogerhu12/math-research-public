@@ -1,0 +1,8 @@
+{
+  "source_commit": "36b669405a300facd41c117cae89b303dd60e6be",
+  "retained_current_manifest": "results/runs/47496293428/extension-1-contact-H040-soft-free270-2435-pressure-2048-to-4096-source/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 90251,
+  "tracked_directory_before_bytes": 199558557,
+  "registry_sha256": "3492654eb46a717a9085b212af06eab86747ea50e41eabd2f2cc25f96b227fd1"
+}
