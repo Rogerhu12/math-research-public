@@ -169,6 +169,41 @@ class JointActualAnchor(source.TrueFrameContinuation):
         return result
 
 
+
+    def initial_geometry(self):
+        saved=super().initial_geometry()
+        old_radius=self.cfg.get("retained_geometry_radius",self.cfg["radius"])
+        if self.cfg["radius"]>old_radius:
+            raise ArithmeticError("A weaker saved ball test cannot certify a larger requested ball")
+        return dict(saved,source_point_ball_radius=old_radius,
+            requested_point_ball_radius=self.cfg["radius"],
+            retained_residual_is_an_upper_bound_by_nested_tangent_balls=True,
+            no_old_physical_pair_scan_repeated=True)
+
+    def geometry(self,coeff,layout,label,all_pairs=True):
+        if np.array_equal(coeff,self.start_coeff) and layout["name"].startswith("held-"):
+            i=int(layout["name"].split("-")[-1])
+            old_radius=self.cfg.get("retained_geometry_radius",self.cfg["radius"])
+            if self.cfg["radius"]>old_radius:
+                raise ArithmeticError("The retained held ball test has a smaller radius")
+            return dict(self.old_summary["held"][i]["geometry"],
+                source_point_ball_radius=old_radius,requested_point_ball_radius=self.cfg["radius"],
+                retained_residual_is_an_upper_bound_by_nested_tangent_balls=True,
+                no_old_physical_pair_scan_repeated=True)
+        return super().geometry(coeff,layout,label,all_pairs)
+
+    def held_read(self,state,layout,label):
+        if (self.cfg.get("restore_current_actual_reference")
+            and np.array_equal(state["physical_coeff"],self.start_coeff)):
+            i=int(layout["name"].split("-")[-1])
+            rec=dict(self.old_summary["held"][i],
+                geometry=self.geometry(state["physical_coeff"],layout,label),
+                unchanged_actual_reference_and_held_metric_read_restored=True)
+            emit("RESTORED_UNCHANGED_JOINT_HELD_READ",dict(layout=i,
+                zero_new_physical_and_metric_reads=True))
+            return rec
+        return super().held_read(state,layout,label)
+
     def complete_responses(self,state,iteration):
         self.reference=state["reference"]
         raw=super().complete_responses(state,iteration)
@@ -266,9 +301,13 @@ class JointActualAnchor(source.TrueFrameContinuation):
         self.reference_comparison=dict(old_fixed_reference_error=expected[0]["maximum_sampled_metric_error"],
             new_current_anchor_reference_error=state["read"]["maximum_sampled_metric_error"],
             anchor_self_error=anchor_error,
-            same_physical_world_but_different_reference=True,
-            comparison_is_not_a_decrease_at_the_old_fixed_metric=True,
+                    same_physical_world_but_different_reference=not bool(self.cfg.get("restore_current_actual_reference")),
+            comparison_is_not_a_decrease_at_the_old_fixed_metric=not bool(self.cfg.get("restore_current_actual_reference")),
             zero_reference_equations_beyond_the_current_anchor_forward=True)
+        if self.cfg.get("restore_current_actual_reference"):
+            if abs(expected[0]["maximum_sampled_metric_error"]-state["read"]["maximum_sampled_metric_error"])>3e-9:
+                raise ArithmeticError("The restored current anchor target changed at the selected world")
+            self.reference_comparison["exact_prior_metric_read_restored"]=True
         emit("JOINT_ACTUAL_ANCHOR_BASELINE",self.reference_comparison)
         self.initial_chart_certificate=dict(self.old_summary["final_chart_certificate"],
             restored_unchanged_physical_world_certificate=True)
@@ -278,7 +317,7 @@ class JointActualAnchor(source.TrueFrameContinuation):
         self.initial_read["geometry"]=geo
         self.initial_read["working_geometry_restored_without_repeating_all_pairs"]=True
         self.save_summary()
-        checked=False
+        checked=not self.cfg.get("check_response_difference",True)
         for iteration in range(self.cfg["physical_iterations"]):
             self.reference=state["reference"]
             groups=self.complete_responses(state,iteration)
@@ -360,7 +399,7 @@ class JointActualAnchor(source.TrueFrameContinuation):
         for name in ["fixed_true_frame_reference.npz","fixed_true_frame_reference_manifest.json"]:
             shutil.copy2(self.reference.folder/name,self.out/name)
         retained=self.out/"retained_true_frame_queries";retained.mkdir(exist_ok=True)
-        for file in self.reference.folder.glob("true-frame-reference-query-*.npz"):
+        for file in set(self.reference.query_files.values()):
             digest=hashlib.sha256(file.read_bytes()).hexdigest()
             shutil.copy2(file,retained/(digest+".npz"))
         np.savez_compressed(self.out/"final_cartesian_world_and_two_global_charts.npz",
