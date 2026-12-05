@@ -66,6 +66,13 @@ jobs:
                           assert len(b)==f['bytes'] and hashlib.sha256(b).hexdigest()==f['sha256']
                           (target/d).write_bytes(b)
                           print('VERIFIED_RETURNED_FULL_SPATIAL_FIELD',n,d,len(b),f['sha256'],flush=True)
+          a=cfg['fitted_cap'];f=Path('ret/fitted-cap.zip')
+          with f.open('wb') as out: subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors','-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(a['artifact'])+'/zip'],stdout=out,check=True)
+          with f.open('rb') as raw: assert f.stat().st_size==a['zip_bytes'] and hashlib.file_digest(raw,'sha256').hexdigest()==a['zip_sha256']
+          with zipfile.ZipFile(f) as ar:
+              z=[v for v in ar.namelist() if Path(v).name=='summary.json'];assert len(z)==1
+              data=ar.read(z[0]);assert hashlib.sha256(data).hexdigest()==a['files'][0]['sha256']
+              fit=json.loads(data)['fits'][1]['fit'];assert all(cfg['fit'][j]==fit[j] for j in ('h','pitch','q'))
           PY
       - name: Integrate the compactly supported physical velocity and its two spatial variational equations
         run: |
