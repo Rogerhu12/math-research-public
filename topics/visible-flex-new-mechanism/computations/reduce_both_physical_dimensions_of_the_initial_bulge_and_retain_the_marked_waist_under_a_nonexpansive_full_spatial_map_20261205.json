@@ -1,0 +1,43 @@
+{
+  "source_blob": "fb47ac8b7146773941d147ff4a681a03884e2cb2",
+  "whole_return": {
+    "artifact": 15942587705,
+    "zip_bytes": 18019114,
+    "zip_sha256": "a27220eef48d6c838600ec7896715b895a7ee331f20c9983094e2a4cb50b208a",
+    "work": {
+      "name": "clean-reference-0.npz",
+      "bytes": 773667,
+      "sha256": "fc712c288682dfc1decf5e795ed563eff1b4e30a3330e425e755ee28ecf7b025"
+    },
+    "held": {
+      "name": "clean-reference-1.npz",
+      "bytes": 1764592,
+      "sha256": "7ddff6ae491149753882721f656537aedd5cf248a866c805f385587d4df58e88"
+    }
+  },
+  "sectional_contraction": {
+    "knots": [
+      0.116,
+      0.153,
+      0.195,
+      0.248,
+      0.305,
+      0.376,
+      0.45,
+      0.531,
+      0.628,
+      0.712,
+      0.797,
+      0.862,
+      0.923
+    ],
+    "source_cylinder": 1.485,
+    "rolling": 0.2821,
+    "radius": 1.4097,
+    "seeds": [
+      0.26,
+      0.54
+    ],
+    "steps": 18
+  }
+}
