@@ -57,3 +57,6 @@ R50的b^diamond_(N,M,d)在一个固定有限S整环上，完整保两原S、nati
 
 
 R49无上限补篇把固定p的精确零转换为同一J_(d,i,R)序列的线性赋值，而非零只对数增长，全部R适用。需要在同一全局序列控制这个差异的跨p分布；原2进非零及log尾分母lcm已全付。
+
+
+R50精确斜率补篇：L_d=lim logNorm(b_(N,M,d))/min(N,M)=2Σ_(ordinary usual finite p)logp/(p−1)。若成功支撑有限，则exp(L_d)是相应有限prime-power积；独立证明L无界或exp(L)不属任何这样的有限积均足够。当前只完成左右的精确等式，没有独立得出L的值。

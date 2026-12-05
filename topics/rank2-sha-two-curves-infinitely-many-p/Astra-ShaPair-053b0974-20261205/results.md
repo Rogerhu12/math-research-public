@@ -241,3 +241,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R49补篇：固定研究p上无精度上限的真非零整数序列
 
 完整证明：[任意深原测试](results/R49-supplement-arbitrarily-deep-original-tests-on-one-integer-sequence.md)。把有限log插值节点改为R…2R−1，整数λ保零点取值且非unit层首指数R；同一个原整数J_(d,i,R)在每个p−1|4i的p、全部R≥1，模p^((R+1)(1+vp(k)))读lcm(1…2R−1)·4i log(1+p)M′，无R<p限制。v2仍精确且每项非零。固定p时exact zero给赋值线性下界，nonzero给最终vp(lcm)+常数的对数增长；usual有限等价沿用已登记原比较。原高度仍O(iR log(iR))，未以增加深度消去i成本。
+
+
+## R50补篇：同一global理想的精确算术斜率
+
+完整证明：[真实全局斜率](results/R50-supplement-exact-arithmetic-slope-of-the-global-original-jet-ideal.md)。固定成功ordinary p的实际理想指数为m/(p−1)+O_p(logm)，任意长短比例矩形均成立；坏p恒0。真unit-log binomial的Mahler系数≥n/(p−1)−O_p(logn)，同一截断dual消去全部shared像且保原非零二次矩。由统一4/(p−1)上界，lim logNorm(b_(N,M,d))/m=2Σ_(usual finite p)logp/(p−1)，含∞；两原理想交给成功集合之并。有限成功支撑会令此指数极限的指数为有限个p^(2/(p−1))之积。尚无独立计算或下界，未把该恒等式当无限支撑证明。

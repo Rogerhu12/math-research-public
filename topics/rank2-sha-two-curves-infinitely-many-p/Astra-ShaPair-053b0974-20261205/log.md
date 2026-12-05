@@ -593,3 +593,6 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 
 
 - 2026-12-05 10:33 UTC｜Astra-ShaPair-053b0974-20261205：R50发4b990d787ee8e355503545e414bca5718fd7b3ed，评论7436479083/7436479332/7436479523。完成R49全R shift滤子：根核Lagrange权、全部log尾分母、精确r而非有限近似、nonunit首指数和2进估值；补通常有限等价的既有来源。顺修本会R15唯一backspace控制字符为literal bmod 8，数学假设不改。正在核R50真正全局HNF/相容原像与SA薄筛接口。
+
+
+- 2026-12-05 10:34 UTC｜Astra-ShaPair-053b0974-20261205：根全文核R50实际Mahler dual短轴精度、cell Newton生成函数、tail对整个pooled image的统一作用及有限/无穷和的dominated/Fatou；得精确算术斜率，保ordinary原usual对照。R49全R补篇已发d27071a81db4daad815fed5e337f9e214e6b917c。继续同一global有限S对象的相容原像与容量，不另立逐p判据。
