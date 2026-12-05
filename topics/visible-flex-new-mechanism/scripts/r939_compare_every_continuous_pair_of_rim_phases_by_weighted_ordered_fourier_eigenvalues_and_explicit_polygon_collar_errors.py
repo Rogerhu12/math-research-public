@@ -79,7 +79,9 @@ def strip(P,T,original,arc):
     err_sign=[np.linalg.norm(s*bearing-L) for s in (1.,-1.)];sg=(1.,-1.)[int(np.argmin(err_sign))]
     jf=sg*jf;bearing=sg*bearing
     if np.max(abs(bearing-L))>2e-5*max(1.,np.max(abs(L))):raise ArithmeticError(('Unresolved sign, normalization or ordering of retained boundary-flux traces',float(np.max(abs(bearing-L)))))
-    mass=bearing+bearing.T-L
+    mass=T.T@original['core_flux_energy']@T
+    lower_check=abs(bearing+bearing.T-mass-L).max()
+    if lower_check>1.e-6*max(1.,abs(L).max()):raise ArithmeticError(('Direct core flux functional disagrees with its stored lower energy',float(lower_check)))
     cross=dot(true,jf);full=mass+arc*dot(jf,jf)
     if np.linalg.eigvalsh(full).min()<=0:raise ArithmeticError('Original feasible flow energy plus strip lost definiteness')
     newL=cross@np.linalg.solve(full,cross.T)
@@ -94,10 +96,10 @@ def smooth_error(w,k,d):
         out.append(np.sqrt(v*v/width+width*g*g/3))
     return max(out)
 
-def virtual(P,T,init,end,N,cfg,level,emit,out):
+def virtual(P0,T0,P1,T1,init,end,cfg,level,emit,out):
     k=np.sqrt((1+1.e-6)/(1-1.e-6));K=k*k;groups=np.array([0,1,1,2,2,3,3,4,4])
     for w in cfg['virtual_widths']:
-        U0,L0,z0=strip(P,T,init,w);U1,L1,z1=strip(P,T,end,w)
+        U0,L0,z0=strip(P0,T0,init,w);U1,L1,z1=strip(P1,T1,end,w)
         if L1 is None:raise ValueError('Missing actual moving feasible stream normal traces')
         forms=[(L1,U0,True)]+([] if L0 is None else [(L0,U1,False)])
         def score(mask,y,detail=False):
@@ -130,15 +132,27 @@ def main():
         print('REGISTERED_RIM_SPECTRAL_ORDER',kind,json.dumps(rec)[:5200],flush=True)
     for terminal_prefix in cfg['terminal_prefixes']:
         for level in ('coarse','fine'):
-            with np.load(folder/f'matched-strain-spindle-{level}-16.npz') as z:P=z['hard_trace']
             with np.load(folder/f'bounded-reference-{level}-mesh-0.npz') as z:
-                emit('source_fields',which='initial',level=level,arrays={key:list(z[key].shape) for key in z.files})
-                initial={k:z[k] for k in ('upper','lower','stream','flux') if k in z};U0,L0=initial['upper'],initial['lower']
+                initial={k:z[k] for k in ('upper','lower','primal','stream','flux','G')}
+                tri,grad,weights,old_boundary=(z[k] for k in ('triangle','gradient','weights','hard_trace'))
             with np.load(folder/f'{terminal_prefix}-terminal-energy-{level}.npz') as z:
-                emit('source_fields',which=terminal_prefix,level=level,arrays={key:list(z[key].shape) for key in z.files})
-                terminal={k:z[k] for k in ('upper','lower','stream','flux') if k in z};U1,L1=terminal['upper'],terminal['lower']
-            level=f'{terminal_prefix}-{level}';T,N,err=coefficients(P);A=[T.T@M@T for M in (L1,U0,L0,U1)]
-            virtual(P,T,initial,terminal,N,cfg,level,emit,out)
+                terminal={k:z[k] for k in ('upper','lower','primal','stream','flux','G')}
+            na=len(old_boundary)//2;items=[]
+            for core in (initial,terminal):
+                P=np.r_[core['primal'][:na],core['primal'][-na:]]
+                T,N,err=coefficients(P)
+                per=len(weights)//len(tri)
+                force=np.einsum('tki,tkm->tim',grad,core['stream'][tri]);force[:,1,:]+=core['flux']
+                force=np.repeat(force,per,axis=0)
+                A=np.linalg.inv(core['G'])*np.sqrt(np.linalg.det(core['G']))[:,None,None]
+                core['core_flux_energy']=np.einsum('n,nim,nij,njk->mk',weights,force,A,force,optimize=True)
+                items.append((P,T,N,err))
+            (P0,T0,N0,e0),(P1,T1,N1,e1)=items
+            if N0!=N1:raise ValueError(('The two certified polygon edge scales differ',N0,N1))
+            N=N0;err=max(e0,e1);level=f'{terminal_prefix}-{level}'
+            A=[T.T@v@T for T,v in ((T1,terminal['lower']),(T0,initial['upper']),(T0,initial['lower']),(T1,terminal['upper']))]
+            emit('normalization',level=level,native_count=N0,initial_interpolation_residual=e0,terminal_interpolation_residual=e1,initial_saved_trace_mismatch=float(abs(P0-old_boundary).max()),different_registration_coefficients=float(abs(T0-T1).max()))
+            virtual(P0,T0,P1,T1,initial,terminal,cfg,level,emit,out)
             groups=np.array([0,1,1,2,2,3,3,4,4]);results=[];we=[];rates=[];limits=[];rng=np.random.default_rng(5411)
             for mask in range(1,32):
                 ids=np.flatnonzero([(mask>>j)&1 for j in range(5)]);ix=np.flatnonzero(np.isin(groups,ids));w=cfg['collar_width']
@@ -164,7 +178,7 @@ def main():
                 d,v,q,ij,margin,scaled=values(z);limit=max(0.,scaled)**2 if q else None
                 report=dict(mask=mask,weights=d.tolist(),side=int(ij[0]),eigen_index=int(ij[1]),ratio=float(v[ij]),largest_ordered_ratio=float(v.max()),energy_margin=margin,unit_conductivity_error=q,collar_allowance=limit,constant_only=q==0)
                 results.append(report);we.append(d);rates.append(v.max());limits.append(-1. if limit is None else limit)
-            np.savez_compressed(out/f'all-phase-spectral-order-{level}.npz',canonical=T,forms=np.stack(A),weights=we,largest_ratios=rates,conductivity_allowances=limits,coefficients_orders=np.array([0,1,1,2,2,1,1,2,2]),effective_N=N)
+            np.savez_compressed(out/f'all-phase-spectral-order-{level}.npz',initial_canonical=T0,terminal_canonical=T1,forms=np.stack(A),weights=we,largest_ratios=rates,conductivity_allowances=limits,coefficients_orders=np.array([0,1,1,2,2,1,1,2,2]),effective_N=N)
             top=sorted((r for r in results if not r['constant_only']),key=lambda r:-r['collar_allowance'])[:3]
             (out/f'all-phase-subspaces-{level}.json').write_text(json.dumps(results,indent=2,allow_nan=False))
             emit('layout',level=level,effective_polygon=N,canonical_trace_residual=err,trial_collar_width=cfg['collar_width'],constant=results[0],largest=top,without_constant=sorted((v for v in results if not (v['mask']&1)),key=lambda v:-v['collar_allowance'])[:2],n_subspaces=len(results))
