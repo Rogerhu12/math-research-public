@@ -4,8 +4,8 @@
 
 ## 同步与规则
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 20:26:49 UTC / 434ca31f3145fbb013a25f789813b1035a65648c**。
-私库最近实际终端 pull 为 **2026-12-05 20:26:48 UTC / 7f37c5e98502ed71092c8246cb0ccf127876cff7**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 20:38:33 UTC / 47b0f87bb50ebef0872df2e0b86160c9a42f3d76**。
+私库最近实际终端 pull 为 **2026-12-05 20:38:32 UTC / d2b32306476dfd4f2f093fb7a693f9107dca96d8**；QUEUE本会话/2026-12-02进行中。
 [Native124](notes/2026-12-05-native124-actual-pulls-and-unchanged-readmes-and-queue-at-1951-utc.md)：47503243916 attempt24/J145804905058，push74d9cef3，art15950800477/783B；三README和QUEUE全未变。下次20:15，私/公绝限20:51:04/05。保上述两句接口。
 根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **6dc78266908fc5c2509dd3e8dc5dc921b9735278**。每pull含NFF核README，变只读差异；禁force。
 无电脑/attach（20:00同）；根§8小UTF8 API＋Actions，数组仅工件。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮、不动根LOG。三持续agent exact_jet_extension/cap_metric_completion/constructive_global_route；后者维护GAPS。18:52:57–19:24:27共享403已恢复，期间继续证明缓存，不重算已付科学。
