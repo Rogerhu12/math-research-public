@@ -1,0 +1,70 @@
+{
+  "size": "H150",
+  "angle_deg": 5,
+  "h_mm": 0.6,
+  "field_sha256": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+  "first5_registration": [
+    "parameters/amplitude_H060_canonical_first5_complete_phase_tangent_4f20805d.json",
+    "6f183f1f56f54c80d93dffcac548b697c8d0322501c4bc1bda9189d04b27e882"
+  ],
+  "native_frame": [
+    "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+    "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+  ],
+  "unchanged_original_columns": 3009,
+  "material_midpoint_degrees": [
+    2.5,
+    7.5,
+    12.5,
+    17.5,
+    22.5,
+    27.5,
+    32.5,
+    37.5,
+    42.5,
+    47.5,
+    52.5,
+    57.5,
+    62.5,
+    67.5,
+    72.5,
+    77.5,
+    82.5,
+    87.5,
+    92.5,
+    97.5,
+    102.5,
+    107.5,
+    112.5,
+    117.5,
+    122.5,
+    127.5,
+    132.5,
+    137.5,
+    142.5,
+    147.5,
+    152.5,
+    157.5,
+    162.5,
+    167.5,
+    172.5,
+    177.5
+  ],
+  "controls": "original six body conditions and the single material 5-degree S row, positive C free",
+  "existing_legacy_work": [
+    "results/source_receipts/H060_three_canonical_phase_fields_reverse_legacy_work_4f20805d.json",
+    "238aac216be08902e2dce37a89c4c66e41c75e7a4bb5bfd0fd16e5fbd6603934"
+  ],
+  "operators": {
+    "scripts/amplitude_actual_canonical_F5_geometry_4f20805d.py": "1850415bb84364c5b22cea342ca45e916e6d0f346b6dc1bfb2cc3db40d89c5ad",
+    "scripts/amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "scripts/amplitude_canonical_first5_complete_phase_tangent_4f20805d.py": "153d4d97cb52db24172ef53d0044c55976a7ec79d876d692dd9ca6d5e3a4be66",
+    "scripts/fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070",
+    "scripts/koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "scripts/amplitude_canonical_material_F15_4f20805d.py": "d40f2a5ad17132cb3d3bbafc1633543121ae74e147b3da4b38e52e0bac33e85d",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/amplitude_canonical_first5_intermediate_material_angles_4f20805d.py": "543250c74e758e47e79430314b7c1233f24b1f0c6114c5accecaccddcb2ebf5a",
+    "scripts/amplitude_H060_first5_material_angle_refinement_4f20805d.py": "c9cba7f69f8a27ba9aa01374148fedf6f1dd75ca869d20c899d46c0f6fed1608"
+  }
+}
