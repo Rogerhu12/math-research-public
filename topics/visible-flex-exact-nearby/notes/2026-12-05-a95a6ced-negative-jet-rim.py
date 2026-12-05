@@ -8,6 +8,7 @@ def load_module(name,suffix):
     s=spec_from_file_location(name,p);m=module_from_spec(s);s.loader.exec_module(m);return m
 aud=load_module('slabs','negative-jet-slab-check.py')
 cmp=load_module('comparison','negative-jet-compose.py')
+packed=load_module('cross_fft','negative-jet-paired-roundoff.py')
 def run(inp,lib,rim,parts):
     M,J,N,d,h,rt,re,fe,rho,F,_=aud.read(inp)
     fj=aud.W(F,3)+fe;H=aud.mat(re,.65,fj)[:3];rows=[];header=None
@@ -27,6 +28,8 @@ def run(inp,lib,rim,parts):
             boundaries.append(float(np.max(cost)))
         rows.append(block);previous=a['exit']
     rows=np.vstack(rows)
+    fjfinite=aud.W(F,3)
+    rows=np.stack([packed.augment(row,raw[int(row[0])],fjfinite,fe,M,N) for row in rows])
     errs,maxs=cmp.compose(rows,header,H);Eu0,Eu1,Eu2,Ev0,Ev1=errs
     d=np.load(rim);state=np.ascontiguousarray(d['state'],np.complex128)
     if not np.array_equal(state,previous):raise ValueError('wrong final rim shard')
