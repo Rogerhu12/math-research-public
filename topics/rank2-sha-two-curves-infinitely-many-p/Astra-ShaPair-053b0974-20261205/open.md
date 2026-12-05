@@ -366,3 +366,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R95 同一像格后
 
 原十列像格给全位O(H^(5/4))且在所有full-generation普通位检测真正usual bad，不再有quintic分解前件。现在须控制同一个k系数的兼容前像及其真实复/有限位范数；局部不同的前像和固定finite-jet三角pivot不能直接套全局Petersson obstruction。nongenerating tame和wild分支仍有实际cokernel，需保原Ω的真实分量。
+
+
+### R95 全球系数兼容已付
+
+同一tuple、所有finite jets和G处整性可同时实现，各复完整unit disk也holomorphic；无需再把系数装配本身当缺口。仍必须从原bad额外性质得到真实边界能量控制或其它global代数限制。当前构造甚至在G空时成立，且只保证exp(O(H^(5/4)))分母，不能推出summable A-analytic size。

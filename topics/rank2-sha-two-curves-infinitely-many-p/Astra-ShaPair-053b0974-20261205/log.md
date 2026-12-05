@@ -365,3 +365,10 @@ literature b01e408f416ea615d26feb8f76bad2960529e311经global原blob全文核，�
 20:15左右执行server offline，R94annuli首状态检查尚未完成，未产生新local commit；该全文及R95待发布bundle均完整保留，继续原文与数学审核。
 
 20:21 connector配额恢复；R94 full annuli已CAS推8c823ea7672fd40db3c0bc05f0d088d8812ab3f6。API读取的base为6c1f989635c73fbb33ad77e1bec186aed100bb9b，根及课题规则blob未变；这是API保存，不冒称原生pull。
+
+
+### 2026-12-05 20:25 UTC — 同一global tuple
+
+literature c9a3704aeacb635b4b043701ba2b7f2ab8d3fc0e为离线前V8计算blob hash，尚未上传时以三段全文交根/global。两者逐核实际P_e=L_e C_e*、S位unit square、ĝ_n ideal而非principal假设、每阶有限CRT、Koszul ĝ_n ker d整生成及完整形式syzygy。根核arch correction(c_e/η)^n ε_e u^(n−1)du恰改对应x系数，whole-image零；D_H的B^H一次prefix收费。全文限定universal-disk holomorphy，不预收Hilbert norm。
+
+20:23再读#84/#85/#86全评论，新增他会仍仅2e703ca1 clipped-moment等价，无独立成功p下界。R93–R95已同步：#85评论7444782775，#84评论7444782932，#86评论7444783078。最后actual公pull仍20:13、私pull19:52，后续API保存明记非pull。

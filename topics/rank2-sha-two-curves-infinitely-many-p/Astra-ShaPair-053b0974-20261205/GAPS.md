@@ -246,3 +246,8 @@ old完全split已不再是原Mellin阶数比较的前件。canonical W-valued re
 ## R95 全位index与全局范数不同
 
 B_H是同一十列image在H维physical格内的index，不是逐n任意Bézout所虚构measure。局部最优column只是合法image minor。其O(H^(5/4))容许超线性分母，并未证明exp(O(H))或任一整Hilbert前像。ordinary全整条件仍需full unit generation；s=az的fixed arch determinant费用O_a(H²)不消失，不能把subquadratic finite index误当整个global预算。
+
+
+## R95 普通全盘解析不自动有Petersson能量
+
+compatible tuple的构造保真实局部无限可延，不仅是graded equation；arch纠偏用u^n整体kernel而非s-polynomial冒充全盘。但它没有finite-cover automorphy。source的十个Hilbert前像已被谱排除，故其universal-disk全纯性不能作为Hilbert前像存在的证明。需要直接且真实的boundary norm预算，所有固定period/坐标和denominator仍保。

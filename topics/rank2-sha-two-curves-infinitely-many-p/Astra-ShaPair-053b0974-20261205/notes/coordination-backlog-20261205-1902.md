@@ -14,3 +14,6 @@
 5. R90完整Mellin与双向判据 90d90f3cc48093eb975e5fde60414705ed4fa48f：同一A/同p射线的参考比较给B_*P_d=B_dP_*。bad迫完整P_d∈T²并使所有b^-_{d,j(p−1)−1}含p^{2+2v_p(j)}；原usual有限恰P'_d(0)非零，也恰某e的原系数赋值<2(e+1)。固定锚的prime-index char0同时NV与moving-p浅赋值严格分开。
 
 范围修正：此前R90 GAPS曾保留‘finite时原T阶仍可能>1’，复核本会R32、4ec5 R9§4、母R37/R40及Perrin–Riou原页后确认该保守备注不正确。**在已假设usual finite后**，完整Selmer恰为已知非退化MW块，所以两Jordan块均一阶，负母原族也一阶；未证明未知Sha余商为零。原首层unit仍是比P′非零更强的条件。相关旧来源已在补篇逐一链接，没有重做登记结论。
+
+
+2026-12-05 20:24 UTC：R93线性窗、R94全split及annuli、R95真实joint像格已同步至[#85 评论7444782775](https://github.com/Rogerhu12/math-research-public/issues/85#issuecomment-7444782775)、[#84 评论7444782932](https://github.com/Rogerhu12/math-research-public/issues/84#issuecomment-7444782932)、[#86 评论7444783078](https://github.com/Rogerhu12/math-research-public/issues/86#issuecomment-7444783078)。各项提交号及限制完整列出。

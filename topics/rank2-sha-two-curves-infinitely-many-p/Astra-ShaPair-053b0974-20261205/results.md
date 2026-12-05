@@ -246,3 +246,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R95 — 同一十个差分的physical像格全位指数
 
 [完整证明](results/R95-the-global-physical-joint-image-lattice.md)。不加quintic权，四个真实Hecke差δ_i的十个δ_iδ_j在固定physical整模型的H-jet像格指数logB_H=O(H^(5/4))。有限S处只选一个unit方向并以同一固定s=az清整、LTE付O(H)；S外用四生成元box collision累计所有𝔭^j，未漏Wieferich深度。所有大ordinary full-unit-generation处，原usual无限恰Ω属完整十列积分germ像，也恰每个finite jet属像；先有限处faithfully-flat下降再compact交。真实同十算子的Petersson preimage却无条件不存在。尚无把local解升到Hilbert preimage的桥，固定arch rescale另付O_a(H²)。
+
+
+### R95 补篇 — 同一k系数十tuple同时装配
+
+[完整证明](results/R95-supplement-one-compatible-global-tuple.md)。对原Ω在任一实际可全整求逆的好位集G，可选同一代数系数tuple，所有H和所有v∈G均整，各arch在完整Schwarz盘holomorphic，共同prefix分母log≤O(H)+2Σ_(v∉G∪S,n≤H)min_i v(γ_i^n−1)logNv=O(H^(5/4))。用真实commuting syzygies保全local extendibility，逐阶有限CRT与Minkowski kernel rounding，再用u-monomial零像修正保整复盘。它在G空时亦成立，故不提供Petersson有限覆盖下降或边界norm上界；bad可免的full-generation预算至多O(HlogH)。
