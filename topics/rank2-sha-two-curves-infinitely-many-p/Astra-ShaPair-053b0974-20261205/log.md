@@ -98,4 +98,11 @@ root/global全文核e3f89673稿，root读旧421b R27/R33、R43全篇，并亲查
 
 15:14–15:16 UTC补记：native R72提交7103aa9de0d18d5f5b36b6406fa6ab22b4b4f5a8的pull --rebase因共享盘100%而失败（fetch-pack/no-space与patch prepare错误），未发布。随后仅启动迁移本会public .git到/dev/shm/053b0974-public-git，过程中终端掉线，迁移完成状态未知；证明与全部元数据另有会话内备份。15:16评论退避重试仍403，继续20分钟退避。未把任何接口读数记作真实pull，恢复后先核本会git状态再恢复。
 
+
+### R73 同一四向原差分（2026-12-05 15:18 UTC）
+
+original本地完整稿6.4KB经root/global两次独核；root已先取到全文并会话内备份。核B_i的真实Fp平方、两层anisotropy、wild最小log方向与U(0)单位、C(0)可非单位而不影响延拓、三阶准确乘子及保首壳零。四元joint sieve使用旧R43的任4小子群界而非其13候选存在式；root亲读Wüstholz §5 p.6的Baker–Wüstholz估计。未注册projective ratio为affine分母下界，未以局部延拓宣称全局结论。终端仍离线、GitHub内容限流退避中，R72/R73内容均保留待补交。
+
 15:27 UTC恢复：新建/dev/shm/053b0974-native-public shallow部分克隆，真实pull至25695d4b5d9261c71cbcdf927924ce5b3ff253e2，根/题blob未变；新git仅31MB。旧迁移未完成且重连后tmpfs重置，原稿已从会话备份恢复；本次用已核新checkout补交，不把旧失败rebase当发布。
+
+15:29 UTC补记：R72两轮native pull --rebase/push成功，提交eb3f13fb0e206cb7531144eb34e99de92a4adb8a，所读main48299b9d20d7aa278e27126f43d97f9790ac8aad，规则未变。继续逐条补推。

@@ -361,3 +361,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R72：原 signed 阶在同一紧 theta 的 GH 首壳给真实消零
 
 [完整证明](results/R72-the-original-signed-orders-on-the-first-gross-hopkins-shell.md)。固定所有旧向量的双线性 Waldspurger 公式、两真实 reference 行及有限代数校准给 $j=p^\nu$ 时 $v_p(p^j h_{(p+1)j})\ge(r_{137,p}+r_{219,p})\nu/2-O_p(1)$。真实 GH 坐标的 Laurent residue 逐次把此斜率变成原角平均积分的精确首壳零。真 CM wild 作用与收敛算子 $B(A)$ 恢复完整 $\gamma$ 差分；双 usual 无限时三次差分的原 Hodge 截面穿首壳至下一壳。旧421b R43直接提供同一固定 $\gamma$ 的加权无限惰p集合，筛不重做；全位 arithmetic size/系数高度与ordinary成本尚未解决，未声称主目标。
+
+
+## R73：四条真实 Gaussian 方向合成同一个三阶差分
+
+[完整证明](results/R73-one-fixed-cubic-difference-from-four-actual-gaussian-directions.md)。固定四独立 old-level $\gamma_i$，令 $B_i(n)=2-\gamma_i^n-\gamma_i^{-n}$、$D=B_1+B_2+i(B_3+B_4)$、$J=\sum h_n(\gamma_1^n-1)u^n/D(n)^2$。在惰p，四方向联合加i生成全tame群时，D的非主分量为单位，主分量恰二阶；实际wild函数演算把J的主块化为原 $\Pi I_3$ 的收敛算子。双usual无限给真Hodge截面穿首壳，使用一个固定global J。四元共同生成是旧421b R43的粗数筛与四元小子群界的短推论，供每dyadic区间≫X/log²X；不误引旧13个独立候选为四元组合。Baker–Wüstholz付同一复radius。ordinary新增共振、wild常数和全位净预算仍未解决。

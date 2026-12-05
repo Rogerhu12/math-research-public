@@ -172,3 +172,8 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 ### R72 后继续
 
 signed 中心值到原 GH 首壳的连接已付，三次真 norm-one difference 可在双bad与tame generation时作原 Hodge 截面的延拓；旧421b R43供一个固定γ的加权无限惰素数。现在必须在同一固定对象上支付ordinary和其余惰素数、有限jet共同分母及算术size；仅有 holomorphic radius 增益并不给整体矛盾。另研究少数真实差分的共同主分量，不能混用旧13独立生成元与四生成元构造。
+
+
+### R73 后继续
+
+已把惰处四个局部可选方向合成同一个global J；不再逐p更换固定函数。下一步必须证明同一真实整格/系数上的ordinary及非生成惰处预算，保wild常数。多项式D的单独高度和共轭系数的projective ratio高度不能替代实际affine两系数或全jet公共分母。可研究完整多方向理想，须付其本来的全native矩阵。

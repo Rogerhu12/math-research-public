@@ -553,3 +553,8 @@ I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordina
 ### R72 已付的原 signed/GH 消零与未付全位预算
 
 原 $s_p=(r_{137,p}+r_{219,p})/2$ 在双usual无限时至少4。R72在同一真实截面上证明前三次角平均积分首壳值精确0，且真wild CM函数演算给三次γ-difference的完整Hodge extension。旧421b R43的一固定γ有加权无限tame-generating惰p；没有假设所有p均生成或wild modp²生成。延拓仍不等于算术size或可加和common-denominator bound。其它素数处的代价及全球系数高度仍须实际证明，不能把局部radius直接投入Bost/André而略去其算术假设。
+
+
+### R73 的单一四向算子
+
+四向D在inert p通过两对平方及i使非主共振全部消去；J的有效极阶恰三，原Hodge首壳消零有R72供给。四向joint group全tame的加权无限供给已由旧四元计数短证。对ordinary p，该anisotropy不成立，可能新增共振；对其余inert p，可能多个tame主块。还不能用单scalar D的height或J_n/conj(J_n)的height，推真实affine coefficient的公共分母下界：原h_n可同时清两坐标。全global整格净益仍待。

@@ -56,7 +56,7 @@
 
 - R71固定负P_-的full division tag保原正类全阶；原full星给Q有理h_q及J中norm-one c_q（只依q），[D_qc_q]=原cleared类。端点新分母与diagonal赋值自动配平，仍须真实unit/Frobenius非幂。
 
-- R72原signed阶给 $v_p(p^jh_{(p+1)j})\ge s_pv_pj-O_p(1)$；真实GH角平均逐次留数迫首壳零。双bad时三次γ差分原Hodge截面穿壳；旧421b R43供同一γ的加权无限惰p，全位算术成本未闭。
+- R72–73原signed阶给 $v_p(p^jh_{(p+1)j})\ge s_pv_pj-O_p(1)$；真实GH角平均逐次留数迫首壳零。双bad时三次γ差分原Hodge截面穿壳；旧421b R43供同一γ的加权无限惰p，四真实方向又合成同一三阶算子，联合生成由旧筛短推论给加权无限；全位算术成本未闭。
 
 ## 当前路线与未付处
 
@@ -68,7 +68,7 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 15:27终端恢复，另建shallow部分克隆并真实pull公库成功，双公README未变；私库最近真实pull为14:54。旧full盘rebase未发布，证明已从备份恢复。评论secondary403继续退避，接口不记pull。
 
-- public_read_commit: 48299b9d20d7aa278e27126f43d97f9790ac8aad
+- public_read_commit: 4ae13d1521b1d65bd1b8d7a42313f4a7f1868bb9
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
