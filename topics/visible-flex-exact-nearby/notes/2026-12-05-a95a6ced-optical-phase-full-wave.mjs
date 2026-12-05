@@ -59,7 +59,7 @@ if(bctl.length){
  let lim=.4925,dt=.27,wm=pp.map(t=>{let z=t%Math.PI;if(z>Math.PI/2)z-=Math.PI;let u=(Math.abs(z)-lim)/dt;if(u<=0)return [0,0];if(u>=1)return [1,0];let f=u**5*(126-420*u+540*u**2-315*u**3+70*u**4);let df=630*u**4*(1-u)**4/dt*Math.sign(z);return [f,df];});
  let fmode=(k,i)=>wm[i][0]*Math.cos(k*pp[i])+wm[i][1]*Math.sin(k*pp[i])/k;
  let moments=bctl.map(([k])=>pp.reduce((a,t,i)=>a+W[i]*fmode(k,i)*Math.abs(Math.sin(t)),0)),base=pp.reduce((a,t,i)=>a+W[i]*fmode(2,i)*Math.abs(Math.sin(t)),0);
- for(let i=0;i<P;i++)rho[i]+=bctl.reduce((a,[k,w],j)=>a+w*(fmode(k,i)-moments[j]/base*fmode(2,i)),0);
+ for(let i=0;i<P;i++)rho[i]+=(globalThis.looseMoment??0)*fmode(2,i)+bctl.reduce((a,[k,w],j)=>a+w*(fmode(k,i)-moments[j]/base*fmode(2,i)),0);
 }
 let arc=rho.map((z,i)=>z*W[i]-1);
 im.fill(0);fft(arc,im);for(let i=0;i<P;i++){let k=i<P/2?i:i-P,ai=arc[i],bi=im[i];arc[i]=k?bi/k:0;im[i]=k?-ai/k:0;}fft(arc,im,true);
@@ -115,7 +115,19 @@ if(delta<2e-6){trace.push([lam,it,cmin,eta[0][1],(1+E[res][0])*Cref,M[res][0]*Cr
 }
 if(it>=maxit||trace.at(-1)?.[0]==="negative")break;if(jj===steps)okay=true;
 }
-let curv=0,cmin=Infinity;for(let i=0;i<=res;i++){let G=geo[i][2],C0=geo[i][3];for(let k=0;k<nth;k++){let c=1+E[i][0],b=0;for(let j=0;j<modes;j++){c+=E[i][j+1]*co[k][j];b+=M[i][j]*si[k][j];}let A=(G+b*b)/c;curv=Math.max(curv,.5*C0*(A+c+Math.hypot(A-c,2*b)));cmin=Math.min(cmin,c*C0);}}return {R,J,poleEta:E[0][1],sphereRadius:fb.tail,poleC0:Math.sqrt(fb.F),energyA:fb.A,curv,cmin,krim:geo.at(-1)[2]*geo.at(-1)[3]**2,p:Array.from(p.at(-1)),okay,trace:trace.slice(-4),mean:(1+E.at(-1)[0])*Cref,bt:bt,cap:Array.from(M.at(-1),x=>x*Cref)};
+let curv=0,cmin=Infinity;for(let i=0;i<=res;i++){let G=geo[i][2],C0=geo[i][3];for(let k=0;k<nth;k++){let c=1+E[i][0],b=0;for(let j=0;j<modes;j++){c+=E[i][j+1]*co[k][j];b+=M[i][j]*si[k][j];}let A=(G+b*b)/c;curv=Math.max(curv,.5*C0*(A+c+Math.hypot(A-c,2*b)));cmin=Math.min(cmin,c*C0);}}
+const aR=geo[res][4],aE=geo[0][4];
+const bulk=cs.map((target,j)=>{
+  const n=2*(j+1);
+  let value=-aR*geo[res][1]*Cref*M[res][j]/n+aE*geo[0][3]*(E[0][j+1]+geo[0][1]*M[0][j]/n);
+  for(let i=0;i<res;i++){
+    const span=fb.L*Math.exp(log0+i*dy)*Math.expm1(dy);
+    const [d,vo,G,C0,r]=mid[i],u=(geo[i][3]*M[i][j]+geo[i+1][3]*M[i+1][j])/(2*n);
+    value+=span*(n*n-vo*vo-r*r*G*C0*C0)*u;
+  }
+  return value/aR-target;
+});
+return {R,J,bulk,poleEta:E[0][1],sphereRadius:fb.tail,poleC0:Math.sqrt(fb.F),energyA:fb.A,curv,cmin,krim:geo.at(-1)[2]*geo.at(-1)[3]**2,p:Array.from(p.at(-1)),okay,trace:trace.slice(-4),mean:(1+E.at(-1)[0])*Cref,bt:bt,cap:Array.from(M.at(-1),x=>x*Cref)};
 }
 
 
@@ -140,16 +152,16 @@ function exactOpticalMeridian(p,co,dtau) {
  filt.range=[Math.min(...wr),Math.max(...wr)];filt.maxshift=Math.max(...sh.map(Math.abs));filt.end=logr.at(-1);return filt;
 }
 function allHigh(v,cf,mode='full',ind=0,pre){
- let nw=cf.nw??47,nj=cf.nj??32,nk=8,H=v.at(-1),wa=v.slice(0,nw),mer=v.slice(nw,nw+nj),K=v.slice(nw+nj,nw+nj+8),dt=v.at(-2),m=cf.m??48;
+ let nw=cf.nw??47,nj=cf.nj??32,nk=8,H=v.at(-1),wa=v.slice(0,nw),mer=v.slice(nw,nw+nj),K=v.slice(nw+nj,nw+nj+8),psCount=cf.npsi??0,ep=E0.map((z,j)=>z+(j<psCount?v[nw+nj+8+j]:0)),dt=v.at(-2),m=cf.m??48;
  globalThis.profile=makeProfile(H,pot0,[]);globalThis.Hcap=H;globalThis.Ccap=pot0;globalThis.kControls=K;globalThis.linearOnly=false;
- globalThis.phiCtl=wa.map((w,j)=>[4+2*j,w]);globalThis.meridianFilter=exactOpticalMeridian(globalThis.profile,mer,dt);
- let b=pre??runNeg({nodes:cf.n??512,nx:cf.nx??600,m,H,pot:pot0,maxm:128,ep:E0,labels:mode==='fold'||(cf.fold??false)});
+ globalThis.looseMoment=(cf.freeMoment??false)?v[nw+nj+8+psCount]:0;globalThis.phiCtl=wa.map((w,j)=>[4+2*j,w]);globalThis.meridianFilter=exactOpticalMeridian(globalThis.profile,mer,dt);
+ let b=pre??runNeg({nodes:cf.n??512,nx:cf.nx??600,m,H,pot:pot0,maxm:128,ep,labels:mode==='fold'||(cf.fold??false)});
  let out={C:b.C,M:b.M,cm:b.cm,a:b.a,s:b.s,range:globalThis.meridianFilter.range,sh:globalThis.meridianFilter.maxshift,fold:b.Jfold,rmin:b.rmin,rmax:b.rmax,gp:b.rGp,O:b.O,wgrid:Array.from({length:90},(_,j)=>globalThis.meridianFilter(.045+.825*(j+.5)/90)[1])};
  if(mode==='neg')return out;if(mode==='fold')return {...out,triple:b.triple,dmin:b.dmin,optics:b.optics,tripleCos:b.tripleCos,tripleSin:b.tripleSin};
  let c=b.C.slice(0,m);if(mode==='C')c[ind]+=.00001;
  let P=runPositive(b.a,b.s,c,b.M.slice(0,m),0,0,cf.pole??8,-(cf.end??.00003),cf.res??460,cf.steps??3,100);
  let gg=geoK(b,K);
- return {...out,p:P.p,cap:P.cap,mean:P.mean,peak:P.curv,geo:gg,kfloor:P.cmin,err:P.cap.map((x,i)=>x-b.M[i])};
+ return {...out,bulk:P.bulk,p:P.p,cap:P.cap,mean:P.mean,peak:P.curv,geo:gg,kfloor:P.cmin,err:P.cap.map((x,i)=>x-b.M[i])};
 }
 function geoK(b,kk){globalThis.kControls=kk;let f=fairbody(b.a,b.s);let kkf=[];for(let j=0;j<240;j++){let s=.005+1.045*(j+.5)/240,h=.00002,k=f.forK(s),kp=f.forK(s+h),km=f.forK(s-h),del=(km+kp-2*k)/h**2+f.v(s)/f.a(s)*(kp-km)/(2*h);kkf.push(4*k-del/k);}return [f.L,...kkf];}
 import fs from 'node:fs';
@@ -158,7 +170,26 @@ if(tag==='C'){mode='C';pre=spec.b;}
 if(tag==='ang'){v[j]+=.000006;mode='neg';}
 if(tag==='mer'){v[nw+j]+=.00015;mode='neg';}
 if(tag==='pos'){v[nw+nj+j]+=.0002;pre=spec.b;}
+if(tag==='psi'){v[nw+nj+8+j]+=.000003;mode='neg';}
+if(tag==='free'){v[nw+nj+8+(cf.npsi??0)]+=.000006;mode='neg';}
 if(tag==='dt'){v[v.length-2]+=.00002;mode='neg';}
 if(tag==='H'){v[v.length-1]+=.00015;}
 if(tag==='fold')mode=tag;
-console.log(JSON.stringify(allHigh(v,cf,mode,j,pre)));
+
+if(tag==='qcheck'){
+  const {solvePhysicalMixedCap}=await import('./2026-12-05-a95a6ced-physical-mixed-potential.mjs');
+  const b=allHigh(v,cf,'neg'),K=v.slice(nw+nj,nw+nj+8);
+  globalThis.kControls=K;
+  const metric=fairbody(b.a,b.s),cells=1250,X=5.25,dx=X/cells;
+  let z=0,samples=[];
+  for(let i=0;i<=cells;i++){
+    const [d,polarSlope,G,C0,a]=metric.coeff(-z);
+    samples.push({a,v:-polarSlope,d:G,d0:C0,y:metric.L*(1-Math.exp(-z))});
+    const change=t=>1/metric.coeff(-t)[0],g1=1/d,g2=change(z+dx*g1/2),g3=change(z+dx*g2/2),g4=change(z+dx*g3);
+    z+=dx*(g1+2*g2+2*g3+g4)/6;
+  }
+  const modes=cf.m+32;
+  const out=solvePhysicalMixedCap(b.M.slice(0,cf.m),samples,X,{modes,angles:2*modes+16,iterations:22});
+  const e=out.rootAngularCosine.slice(0,cf.m).map((value,i)=>value-b.C[i]);
+  console.log(JSON.stringify({norm:Math.hypot(...e),first48:Math.hypot(...e.slice(0,48)),mean:out.rootAngularMean-b.cm,axis:[out.history.at(-1).firstAxis,out.history.at(-1).secondAxis],change:out.history.at(-1).largestSourceChange,max:Math.max(...e.map(Math.abs))}));
+}else console.log(JSON.stringify(allHigh(v,cf,mode,j,pre)));
