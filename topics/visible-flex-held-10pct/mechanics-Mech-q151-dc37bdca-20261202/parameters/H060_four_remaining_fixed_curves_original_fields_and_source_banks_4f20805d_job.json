@@ -1,0 +1,14 @@
+{
+  "name": "H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks",
+  "script": "read_H060_four_remaining_fixed_curves_original_fields_and_source_banks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H060_four_remaining_fixed_curves_original_fields_and_source_banks_4f20805d.json",
+    "--plan-sha",
+    "491d451ceb2106061c45c19d56b2799398fd261849c82d43c1e159a949ca8e81",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
