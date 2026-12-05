@@ -1,5 +1,6 @@
 # results：最近结论与完整历史索引
 
+- [四个真短椭球帽的三阶相容与初体厚度余量](notes/2026-12-05-47583898103-four-shorter-ellipsoid-cap-spheres-close-the-computed-cubic-and-recover-the-initial-thickness-margin.md)。固定各自初度量独读三阶；最佳初体的有限余量 .02614907。此前[两条长帽根](results/R939-two-regular-polar-shooting-fields-cancel-the-cubic-metric-obstruction-on-ellipsoid-capped-spheres-before-the-thickness-test.md)由极间弦和腰曲率排除。
 - [新面积物形后的四个第三材料完整模型](notes/2026-12-05-47583352390-four-new-third-material-models-follow-the-real-middle-area-maps-on-the-retained-two-layer-jets.md)：八保存六迹做38908真空间变换点，三原门过，i6接严格primal；0旧物求值。
 - [16个实际初始经线的三阶相容检验及细化后的符号反转](notes/2026-12-05-47583285564-changing-sixteen-actual-initial-meridians-lowers-the-cubic-but-the-coarse-sign-change-disappears-on-the-same-reference.md)。宽比1.46的一次粗正数在同一冻结初体两细解均负。
 
