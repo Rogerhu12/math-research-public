@@ -1,0 +1,60 @@
+{
+  "completed_explicitly": [
+    7,
+    8
+  ],
+  "exact_transition_replays": [],
+  "first_five_degree_candidate_from_archived_multilevel_continuation": true,
+  "last": {
+    "C_over_C0": 1.2480554734697171,
+    "amplitude_ratio": 1.3398118814325397,
+    "bending_J": 0.018315806608329488,
+    "constraint_residual": 2.0426368929626904e-16,
+    "contact_J": 6.041261445849953e-05,
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "drive_torque_Nm": 0.1120339218449352,
+    "finger_J": 0.0,
+    "finger_N": [
+      4.104893951244734,
+      4.1048939512397515
+    ],
+    "finger_area_mm2": [
+      1.5226731981474495,
+      1.5226731981474495
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "lower_drive_torque_Nm": 0.0,
+    "lower_yaw_correlation": 0.9999822492482293,
+    "membrane_J": 0.0020956768149498007,
+    "min_area_ratio": 0.999330404782445,
+    "operator_identity": "5afd9d31289a30bebe477eeb0403f6280ad48f59458cedbf840fc1dd3c3cef1f",
+    "projected_C_mm": 11.204144725781653,
+    "projected_S_mm": -4.374556485980501,
+    "projected_inf": 6.277240487396552e-06,
+    "projected_l2": 1.1391875935444191e-05,
+    "proper_pose": true,
+    "quadrature_strain_extrema": {
+      "exterior_max": 0.0042932512733238285,
+      "exterior_min": -0.0034342743023134505,
+      "interior_max": 0.004528897399086767,
+      "interior_min": -0.0049258960146725435,
+      "middle_max": 0.0011963437008931505,
+      "middle_min": -0.0008288216708568653
+    },
+    "shell_J": 0.020411483423279288,
+    "source_rule": "g5t512",
+    "total_potential_J": 0.02047189603773779,
+    "upper_drive_torque_Nm": 0.1120339218449352,
+    "upper_pose_min_correlation": 0.9999191992800612,
+    "x_sha256": "a95a4d7b25315777e7eb732f1b91a550ec718605488838298fa9a9ec0b2de735"
+  },
+  "last_index": 8,
+  "last_stability": "not_assessed_on_this_ordinary_stationary_field",
+  "model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "requested_last_index": 144,
+  "schedule": "0 to 360 to 0 in five-degree increments; second cycle from the actual first end",
+  "stage": "actual chronological progress"
+}
