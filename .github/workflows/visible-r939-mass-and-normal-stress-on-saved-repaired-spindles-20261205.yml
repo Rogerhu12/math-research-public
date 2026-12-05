@@ -1,0 +1,94 @@
+name: Read new positive mass forms and normal stresses from saved repaired spindle quadratures
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-mass-and-normal-stress-on-saved-repaired-spindles-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  retained:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      MASS_CFG: topics/visible-flex-new-mechanism/computations/registered-positive-mass-and-normal-stress-on-four-retained-repaired-spindle-quadratures-20261205.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_compare_positive_mass_and_harmonic_products_of_two_released_physical_spindles_using_only_saved_quadrature_and_old_harmonic_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r939_read_positive_mass_and_harmonic_product_forms_on_retained_annular_triangles_with_actual_metric_stresses.py
+            /topics/visible-flex-new-mechanism/scripts/r939_apply_a_genuine_height_dependent_rotation_and_linear_horizontal_deformation_to_the_registered_spindle_sphere_with_all_cartesian_derivatives.py
+            /topics/visible-flex-new-mechanism/computations/registered-positive-mass-and-normal-stress-on-four-retained-repaired-spindle-quadratures-20261205.json
+      - name: Install the registered numerical dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Restore only the four saved actual coefficient fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          cfg=json.loads(Path(os.environ['MASS_CFG']).read_bytes())
+          meta=cfg['restore'];root=Path(os.environ['RUNNER_TEMP']);dest=root/'retained-mass';dest.mkdir()
+          archive=root/'saved-quadratures.zip'
+          for delay in (0,2,5,10,20):
+              time.sleep(delay)
+              with archive.open('wb') as stream:
+                  result=subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=stream)
+              if result.returncode==0:break
+          if result.returncode:raise RuntimeError('Artifact restore failed')
+          if archive.stat().st_size!=meta['bytes'] or hashlib.file_digest(archive.open('rb'),'sha256').hexdigest()!=meta['sha256']:
+              raise RuntimeError('Wrong retained artifact bytes')
+          with zipfile.ZipFile(archive) as z:
+              lookup={Path(x).name:x for x in z.namelist()}
+              for field in meta['files']:
+                  raw=z.read(lookup[field['name']])
+                  if len(raw)!=field['bytes'] or hashlib.sha256(raw).hexdigest()!=field['sha256']:raise RuntimeError('Wrong retained field')
+                  (dest/field['name']).write_bytes(raw)
+          print('RELEASED_MASS_RESTORE '+json.dumps(dict(artifact=meta['id'],files=len(meta['files']),source_evaluations=0)),flush=True)
+          PY
+      - name: Solve only new positive mass and Poisson problems and retain their true normal stresses
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          path=Path(os.environ['MASS_CFG']);raw=path.read_bytes();cfg=json.loads(raw)
+          if hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()!='0a1f30924f80e876109cfe84f94dcc29944a3521':raise RuntimeError('Configuration differs')
+          for file,blob in {cfg['entry']:cfg['source_blob'],**cfg['dependency_blobs']}.items():
+              data=Path(file).read_bytes()
+              if hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()!=blob:raise RuntimeError('Source differs: '+file)
+              compile(data,file,'exec')
+          entry=Path(cfg['entry']);out=Path('released-spindle-mass');out.mkdir()
+          sys.path.insert(0,str(entry.parent));sys.argv=[str(entry),str(path),str(Path(os.environ['RUNNER_TEMP'])/'retained-mass'),str(out)]
+          started=time.perf_counter_ns()
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=cfg['source_blob'],config_sha256=hashlib.sha256(raw).hexdigest())
+          try:
+              runpy.run_path(str(entry),run_name='__main__');receipt['status']='completed'
+          except BaseException as e:
+              receipt.update(status='partial',error=repr(e));traceback.print_exc();raise
+          finally:
+              receipt['outer_wall_ns']=time.perf_counter_ns()-started
+              summary=out/'summary.json'
+              if summary.exists():receipt['summary_sha256']=hashlib.sha256(summary.read_bytes()).hexdigest()
+              (out/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('RELEASED_MASS_RECEIPT '+json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: repaired-spindle-positive-mass-and-normal-stress-${{ github.run_id }}-${{ github.run_attempt }}
+          path: released-spindle-mass
+          retention-days: 30
+          if-no-files-found: warn
