@@ -1,0 +1,10 @@
+{
+  "contract": "6d7095cc650f83344ca270b0ea5ff590691d8e53baa94b8ec8a29c0362e64a7a",
+  "request_sha256": "80cb87e7eca6d6906f14839cce37bb1e97c362e7a0963ac070d5ff74ec779a75",
+  "original_request_sha256": "c68739b476b97f371c3fa4e062ead4e524701286092cb61a2b0923996c5f7616",
+  "role": "saddle",
+  "original_entry": [
+    "scripts/fold_a90_actual_pair_M9_M11_shared_material_4f20805d.py",
+    "5615c15eb48557a1f8b92fdc8c3f99b91057c10badead929dbd7b1a68500daf7"
+  ]
+}
