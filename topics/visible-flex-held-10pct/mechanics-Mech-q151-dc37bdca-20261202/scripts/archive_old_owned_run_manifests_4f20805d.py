@@ -11,7 +11,7 @@ SESSION = "Mech-q151-4f20805d-20261202"
 REGISTRY = "results/source_receipts/archived_run_manifest_bodies_4f20805d.json"
 SOURCE_KEY = "engineering_archived_run_manifests_4f20805d"
 CUTOFF = 47474000000
-MIN_BODY_BYTES = 50000
+MIN_BODY_BYTES = 10000
 PATTERN = re.compile(r"^results/runs/([0-9]+)/extension-[0-9]+-[A-Za-z0-9_.-]+/run\.json$")
 
 def git(root, *args):
@@ -74,7 +74,7 @@ def select(task, root, out):
         trial = selected + [item]
         next_records = dict(recovery_records)
         next_records.setdefault(item["path"], item)
-        if len(dump(dict(files=trial))) > 90000 or len(dump(registry_document(next_records))) >= 98000:
+        if len(dump(dict(files=trial))) > 90000 or len(dump(registry_document(next_records))) >= 1000000:
             break
         selected = trial
         recovery_records = next_records
@@ -139,8 +139,8 @@ def apply(task, root, plan_path, status):
         records.setdefault(name, item)
     registry = registry_document(records)
     encoded = dump(registry)
-    if len(encoded) >= 100000:
-        raise ValueError("Recovery index exceeded the small-text bound")
+    if len(encoded) >= 1000000:
+        raise ValueError("Recovery index exceeded one megabyte")
     source_path = task/"SOURCE_MANIFEST.json"
     text = source_path.read_text(encoding="utf-8")
     old_doc = json.loads(text)
