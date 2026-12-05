@@ -212,3 +212,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - **已证明：R44 supplement, one conditional row in a fixed positive determinant.** [完整证明](results/R44-supplement-one-conditional-row-in-a-fixed-positive-determinant.md)。同一严格正Bezout阵加原有理标记系数整数平方和，bad给一整行p⁸、通用输入保证p⁴；真实成本O(N²logN)仍大于当前O(N)收益。
 
 - **已证明：R46 exact principal defect and native Plücker coordinates.** [完整证明](results/R46-supplement-exact-principal-defect-and-native-pluecker-coordinates.md)。保全部原annuli和Bell整系数；在真实native参数、真实record行精确计算det估值，刻画exact M′=0与非零任意有限估值的区别。不同p的record行未冒充同一minor。
+
+- **已证明：R46 one global prefix ideal and certified leading Hankel windows.** [完整证明](results/R46-supplement-one-global-prefix-ideal-and-certified-leading-hankel-windows.md)。同一有理全窗Plücker ideal合法承接各p的整数值行组合；完整square native/Hankel等式及233共同无界非零窗口。引用7c4d39be R1，保留全位净预算缺口。

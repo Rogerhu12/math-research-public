@@ -41,6 +41,8 @@
 
 - [R46精确原生子式](results/R46-supplement-exact-principal-defect-and-native-pluecker-coordinates.md)：原principal defect为同一centered profile乘 $M'(0)$；若非零且估值v，在 $k=(p-1)p^e>4L,e+1>v$ 的原行 $k-2i$ 上，真实det估值为 $-(L+1)(e+1-v)-\sum_i v_p((k-2i)!)-\sum_jv_p((2j)!)$。exact zero则所有这些原生列整；各p记录行不同，尚须共同全局外幂。
 
+- [R46共同全窗理想](results/R46-supplement-one-global-prefix-ideal-and-certified-leading-hankel-windows.md)：全部maximal minors的正分数理想g_H统一各p行选择，给整数值测试的实际估值界；$2L=(p-1)p^e$ 可用完整leading Hankel方阵。$b\equiv3\pmod{233^2}$、$L=116\cdot233^e,e\ge1$ 两原方阵均非零，233估值完全明确。引新7c4会R1，不重复其单系数阶梯。
+
 ## 当前路线与未付处
 
 首目标优先排除“所有充分大split p两原 $M'_d(0)$ 精确为0”；这是全素首目标失败的必要后果，比固定p⁴坏条件强。正在把整个 $M/T^2$ 的跨权Kummer关系放到真正平移列与全窗外幂中。unshifted单P行的明确额外divisor累计只O(HlogH)；H<p−1矩形不能从该p取得principal新增信息。
@@ -49,9 +51,9 @@
 
 ## 实际同步与规则
 
-09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前03:48后终端502期间的API CAS不记作pull；已回到终端git推送，不重推旧R7 recovery。
+09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前03:48后终端502期间的API CAS不记作pull；已回到终端git推送。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或未完成的11f18dcc补篇提交。
 
-- public_read_commit: a4be36d6341c61e1d4270daf06e85247a9c9f77c
+- public_read_commit: 6ffbb78f5afc1fb7b2e15cd1113d9a7d41963e56
 - private_read_commit: adebe8e6f961be9d7ab5d54895d3e350dcfaede3
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

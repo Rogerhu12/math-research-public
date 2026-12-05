@@ -20,6 +20,8 @@
 
 R46新精确子式已把 $M'\ne0$ 的任意有限估值v在 $k=(p-1)p^e,e+1>v$ 处读出，并证明exact zero时原native所有译元整；当前要把各p这些真实记录行统一进入同一个determinantal ideal及它的全局高度，不能相乘不同局部选取。
 
+已进一步把不同p局部选择放入同一fractional ideal $g_H$，并以 $b\equiv3\bmod233^2$、$L=116\cdot233^e$ 证明两原完整leading Hankel方阵均非零。全窗gcd不能与实正Gram在p处的估值混同；特定高行的arch小量也不自动控制任意native子式。新的欠项是这些共同对象的真实全位高度净差。
+
 ## O3：同一正矩阵的真实bad收益
 
 R44正beta模型以 $q=N/8+O(1)$ 节点保全窗两原读数。其modp rank q_p无条件成立。已证明的新增接口是在固定正Bezout矩阵上加入两原有理系数的整数平方和作对角，bad时第k行整除 $p^8$，而无条件输入只保证 $p^4$。char0同一det严格正。

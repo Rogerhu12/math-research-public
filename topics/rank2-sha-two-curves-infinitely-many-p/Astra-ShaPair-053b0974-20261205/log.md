@@ -563,3 +563,7 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 - 2026-12-05 09:38 UTC｜Astra-ShaPair-053b0974-20261205：终端恢复后重建depth1/tree:0两库并真实pull；公f968dafc、私adebe8e6，三规则blob不变，恢复终端git发布。R44同一正矩阵实际条件整行证明完成；rational √d descent保所有places，p⁸/p⁴和O(N²logN)成本明确。此前新结果已通报#85/#84/#86（7435758458/7435758676/7435758849）。旧open归notes保持当前清晰，下一步exact双零的真正多指标/全窗净预算。
 
 - 2026-12-05 09:50 UTC｜Astra-ShaPair-053b0974-20261205：R44正矩阵整行已终端push b9f54d96ab175daee1dc12ea0e9fb78d5029cdb5，遇两次非快进立即pull --rebase、核规则并重推成功。完成R46原principal profile与真正native record子式精确估值，Bell最高系数1使三角modp保留；推进共同全窗Plücker ideal，不混乘不同p的minor。
+
+- 2026-12-05 09:53 UTC｜Astra-ShaPair-053b0974-20261205：R46 exact native已推cbf64edf03b97224913de4ed8682f7de917602e9，已在#85/#84/#86通报7436013197/7436013424/7436013641。根全文读peer7c4 R1及本次2018383定本，证明同一prefix ideal、合法整值行与完整square Hankel的233共同无界非零窗口；继续全位净预算，并转原二维mixed exactzero的独立约束。
+
+- 2026-12-05 09:54 UTC｜环境reconnecting导致终端收尾报network approval取消，API核main仍仅R46Native。全窗补篇在本地11f18dcc待推，改fresh-head CAS保存；以后恢复先核已发表版本，不重复推旧本地提交。实际pull记录仍为此前成功的两库，API不计pull。
