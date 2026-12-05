@@ -72,7 +72,9 @@ def main(args,cfg):
     Xc=a[0]-b*gb.sin()
     if not Xc>0 or not O>0 or not b>r:raise ArithmeticError('Unexpected circular receiver center')
     # On the circular part, center z=O+(b-r)cos(y). Retention bounds y.
-    if O+(b-r)*B>=zr:
+    margin=O+(b-r)*B-zr
+    if not (margin<0 or margin>0):raise ArithmeticError('Cannot classify the circular joint against the retained cut')
+    if margin>0:
         cmin=((zr-O)/(b-r)).max(arb(0)).min(arb(1))
         stop=cmin.acos();crit=(Xc/O).atan()
         if crit<gb:y=gb
