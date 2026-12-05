@@ -1,0 +1,22 @@
+# The entire initial free rolling bridge has the directed one-sided center curvature required by its diameter
+
+**已证明并已计算。** On the closed parameter rectangle of the initial free bridge, the original rolling center satisfies $S_C\succeq-(500/299)I$. After continuous resealing in time, the actual time-zero free center satisfies $S_C\succeq-1.672240804218 I$. Every point of its outer parallel at distance $.30$ therefore satisfies the local two-sided curvature bound for radius $.29794$, above the initial diameter budget $2.97908560511/10$. The new initial metric is the metric induced by this resealed embedding. The free-bridge proof covers both edges at their actual height. The waist seam, the entire retained finite shoulder, the global normal strip of the closed surface, and the moving common metric require their own checks.
+
+## Completing the parameter rectangle
+
+The previous computation left 3,964,752 boxes on thirteen original radial pieces. On pieces 35 through 46 both normalized donors are held at constant physical height. On each original piece the two physical mirror widths and every mixing weight are quintic polynomials. Form their products as degree-ten Bernstein polynomials with rational coefficients. Take their exact two height derivatives before applying interval arithmetic. Subtract the support and tangent of the section's fixed reference point in each angular interval, and keep the terms involving the actual weight sum and both derivatives of that sum. These terms preserve the finite archived coefficients including rounding. The native support at each of 8,192 true midangles is isolated by the directed material inverse. The upper support uses its monotone physical Gauss-height inverse and meridian primitives. On the complete angular interval the identity $h_{\phi\phi}=\rho-h$ encloses the support tangent from its true midpoint. These enclosures test the physical Schur inequality established in the [preceding directed cover](R939-two-directed-physical-coordinate-tests-certify-over-ninety-six-percent-of-the-initial-rolling-bridge-and-the-complete-native-donor-slab.md).
+
+| Level | Boxes evaluated | Certified on this pass | Remaining |
+| ---: | ---: | ---: | ---: |
+| 6 | 3,964,752 | 3,962,108 | 2,644 |
+| 7 | 10,576 | 7,656 | 2,920 |
+| 8 | 11,680 | 10,328 | 1,352 |
+| 9 | 5,408 | 5,408 | 0 |
+
+All stationary pieces closed at level 6. The last 1,352 boxes lay only in the first radial piece of the native endpoint. Their four dyadic children per box all passed. Their smallest new lower Schur margin was $.0051863330760$. The exact tally of accepted box areas reaches the full rectangle, including cells sharing subdivision edges. The endpoint verifier accepted all 6,770 attempted local native inverse tests. The existing [spatial transfer](R939-the-two-exact-receiver-axis-integrals-transfer-the-initial-curvature-cover-to-the-continuously-resealed-physical-bridge.md) applies to the entire rectangle and gives the new bound without identifying the original and resealed first fundamental forms.
+
+## Reproducible receipts
+
+The stationary product run 47535081724 / job 145720597487 used 33.519 scientific seconds. Archive 15938623776 has 504,128 bytes and SHA-256 `f67ca02cbe08cd71933183823cf4fd73a2def4cefe7712990a0abf5203163e1c`. Its remaining member has 4,553 bytes and SHA-256 `f744b65bc47ca9b03a5e668e5cfe0fb5b08501028a71780816be66c17056c4d6`. [Stationary products](../scripts/r939_bound_stationary_normalized_sections_using_the_ten_degree_bernstein_products_of_each_real_width_and_support_weight.py) · [Midangle transport](../scripts/r939_transport_enclosed_support_values_and_tangents_from_genuine_midangles_using_the_radius_of_each_complete_normalized_section.py)
+
+The native endpoint completion 47535438674 / job 145721687347 used 4.574 scientific seconds. It read the 1,352 unresolved boxes, confirmed their stored level, then enclosed their 5,408 children. Archive 15938962282 has 2,366 bytes and SHA-256 `b7b105e0400c0d363077e3409304cd30199969d5ab749828051519a287d902d3`. The final empty-remainder member has 1,466 bytes and SHA-256 `df1da9b1a1f5c83996f83e2ae2775463531febbf0b5633eb236477ca60730ad0`. [Endpoint checker](../scripts/r939_close_the_last_native_endpoint_rectangles_of_the_actual_wide_initial_center_by_local_inverse_support_certificates.py) · [Configuration](../computations/check_only_the_1352_retained_native_endpoint_curvature_rectangles_of_the_initial_wide_bridge_20261205.json)
