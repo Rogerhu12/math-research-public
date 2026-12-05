@@ -1,0 +1,8 @@
+{
+  "source_commit": "80a823df3b378483d6678408eb427b40c86f58a8",
+  "retained_current_manifest": "results/runs/47561527976/extension-1-a60-original-affine-fold-source-centers-and-cursors-read/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5957,
+  "tracked_directory_before_bytes": 199504411,
+  "registry_sha256": "b75094037ca342ed58211a1c81c2967aef6a1cbf9100470cd858eb15a447c782"
+}
