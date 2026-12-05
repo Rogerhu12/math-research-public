@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Eight later wide surfaces after joint physical and material changes](results/R939-changing-the-positive-horizontal-sections-and-both-material-labels-repairs-the-sampled-ball-contacts-of-eight-later-wide-surfaces.md) All eight independent two-sided ball clouds pass. The worst refined center curvature is −2.21909. The terminal area ratio decreased to 1.020086 and its largest relative eigenvalue to 2.370648.
+
 - [Thirty wide rolling surfaces with enlarged physical receivers](results/R939-three-complete-wide-rolling-families-with-the-enlarged-receiver-clear-both-sampled-ball-signs-at-all-ten-times-and-retain-a-large-material-strain.md) All sampled two-sided ball tests passed. The .300 family has initial diameter sample 2.962640 and minimum sampled center curvature −1.667401. Its terminal material eigenvalues span [.347071,3.890579].
 
 - [Two new wide graft families registered at all nine times](results/R939-two-new-wide-shoulder-and-spherical-disk-cuts-give-eighteen-registered-surface-frames-and-isolate-the-later-rolling-ball-defects.md) All 27 true spatial fields and 50 material layouts are saved. Initial diameter samples are 2.96253 and 2.88748 for the two regular families. Each has a terminal positive-side contact witness.
