@@ -280,3 +280,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 47547453568/J145759189475：[五套绝对积分核查、三全轴矩阵空间模型与21幅](notes/2026-12-05-47547453568-the-full-weak-darboux-matrix-and-two-cartesian-updates-lower-all-five-spindle-metric-peaks.md)，同初g两幅准入。
 
 - 47549407570/J145765389083：[四种完整极帽扩大与两个实际接带步](notes/2026-12-05-47549407570-two-larger-exact-spindle-disks-meet-the-new-initial-diameter-budget-but-their-connecting-sleeves-bend-too-sharply.md)，新初态和同末极距已保，五网谱与管未过。
+
+- 47550666230/J145769375434：[四个真螺距整球、21新幅与三接受全空间步](notes/2026-12-05-47550666230-four-helical-spindle-cap-motions-preserve-the-exact-open-disk-metric-and-three-whole-surface-updates-reduce-the-measured-error.md)，保持原初g，尚缺全域管及等距。
