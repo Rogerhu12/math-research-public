@@ -1,0 +1,24 @@
+{
+  "purpose": "Tracked Git blob payload bytes below the engineering directory, including relative symlink payloads.",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "baseline": {
+    "commit": "27338293d40856f59810aff6eebc1938f4bf212f",
+    "tree": "6926cf52a9f2fb8b4d736efaea875e090daad863",
+    "tracked_bytes": 203980661,
+    "source": "results/runs/47485623108/extension-1-archive-old-owned-run-manifest-bodies/output/archival_summary.json",
+    "source_sha256": "d448c084b85155ea015639b56d650a7208c1773487afa83bc252ea3f8158f850"
+  },
+  "comparison": {
+    "commit": "f724751eae2225f9a9b54904fe2468b06646a6c6",
+    "tree": "adc66c4a2008c439799da63d923d7d2981dc9d04",
+    "path_size_change_count": 141,
+    "net_change_bytes": -3936616,
+    "tracked_bytes": 200044045
+  },
+  "calculation": "For each tree entry with changed object ID or mode, descend into child trees and add the new blob byte length minus the old blob byte length. Unchanged objects contribute zero.",
+  "limit_bytes": 200000000,
+  "ordinary_git_archive_applied": {
+    "path": "results/runs/47485623108/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+    "sha256": "66a8f064fe8137f46f028afd00c9a967375d9785996871ed626056321703ba69"
+  }
+}
