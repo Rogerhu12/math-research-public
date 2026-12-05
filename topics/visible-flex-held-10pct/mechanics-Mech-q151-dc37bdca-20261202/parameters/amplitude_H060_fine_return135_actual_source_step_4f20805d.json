@@ -1,0 +1,54 @@
+{
+  "schema": "q151-fine-return135-actual-secant-and-zero-face-v1",
+  "physical_contract": "3ddc0cf3763678ec9ed1c69b0cd4640ebb9f9ecb49caae9f04b16aeaebeff4e7",
+  "execution_base": "amplitude_actual_iteration_cached_history_4f20805d.py",
+  "base_sha256": "73abdadc6320b58be38832b705b2141c06cb8089a16d031b6c473cdafd8f6b49",
+  "execution_parameter": "parameters/amplitude_H060_actual_iteration_cached_history_step2p5_4f20805d.json",
+  "execution_parameter_sha256": "84c7410a8b99ebe028776d70e7c1eea563380f7d3f54c15430b32038256d7f3f",
+  "producer": "47458606490/1/H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/15910966014/2ede0760971ec461ae0040d383adbe95297a61d66ef3bfff64927d039146c673",
+  "source_commit": "1b83c35657056d9387dded44cc92ed5285a83e69",
+  "manifest_git_blob": "f68ae643d6e16324a91f2bed3330808cc8836857",
+  "manifest_bytes": 342618,
+  "history_identity_sha256": "1e1a1a452b21dba2c4be455177740574ece48e50fb07cbecb6039737c60de7db",
+  "accepted_parent": {
+    "index": 89,
+    "degree": 137.5,
+    "field": {
+      "member": "points/cycle_089/states/9b390dea2fbfbee517811a46e64f01868970eecf0800770a315c59c26c8ac36f.npz",
+      "x_sha256": "9b390dea2fbfbee517811a46e64f01868970eecf0800770a315c59c26c8ac36f",
+      "npz_sha256": "f88050129b78f36665a17f216fc221e555b192892a685b8732c62dc9b8c1c8d7",
+      "iteration": 36
+    },
+    "node_contract": "a425049ef9fa41a2dd3ab951e7050da17f426960080a7e14646acfb812de7a5b",
+    "document_sha256": "857a1e9909793ea5d27b494dc8c52b2faa2b60700224809f10ce9e5791dc2bcb"
+  },
+  "stopped": {
+    "index": 90,
+    "degree": 135,
+    "point_sha256": "c783df639cf17c1d54ed1957039955bda3e43a9775428385ab74aa7a72c7f230",
+    "progress_sha256": "bad67a37314e4daf72279466a87a1bc53cdc77ef3c32b03e977b10e2ab431f26",
+    "x": "394a70605ae36fa0647800caab19a1bc724b9490fac4c5075ad7e86f741537d5",
+    "g3": "87064ec41e04f3dddca74576236022471419f8972b5278d55bb6a409e763ed3d",
+    "g5": "a9e7e27dacc07c8d7e8ffc6801d56b87aaa8868c95ede5b411871089fba3950a"
+  },
+  "candidates": [
+    {
+      "index": 54,
+      "degree": 135,
+      "point_sha256": "c8a82de8109571ead3cff45ebb6b55c7499b84c5e95def3ac224560389492349",
+      "x": "7cb60233a94925cf9b370804392fe206c4b7022e9a6a434dccf4714e176059fe",
+      "g3": "3d57de212d5e6c41cf6626738c9fb21eafa19b989cd46c712fdf43b70f665e9f",
+      "g5": "9dd37cb3a94e85653499cec9c6a631630dbb9259772b30c745b151199dd8aed3"
+    },
+    {
+      "index": 18,
+      "degree": 45,
+      "point_sha256": "e3b2474c9a4d90e58499beb98b201e2ad1bd461b438ac116c87f23a7d81452ad",
+      "x": "dd5067ffad32c847a617ff96690974f7593c62f2ac86764d4ca7bd04f9ab3f38",
+      "g3": "bb901622981f6a17fa3870018436daa72230825f09027c58dbbd3269655e7053",
+      "g5": "f6806a6993d8c822a5c694d546feb681a0bf692be7159ec998fc6d181f8ef6ff"
+    }
+  ],
+  "fallback_direction": "fixed-C=S=0 at own measured 135-degree stopped state",
+  "source_gate": 0.00002
+}

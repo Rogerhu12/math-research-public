@@ -1,0 +1,18 @@
+{
+  "name": "a45-h00285-connected-minimum-from-actual-middle-negative-reaction",
+  "script": "fold_a45_h00285_connected_fixed_wall_root_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_h00285_connected_minimum_4f20805d.json",
+    "--request-sha",
+    "d51a2a5f87088627b6bc335599a26a855ccf641562298e089d4beff3a4e3a7a4",
+    "--minutes",
+    "269"
+  ]
+}

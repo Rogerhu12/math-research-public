@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-sync-out65-actual634-finer-fingers",
+  "script": "contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.json",
+    "--plan-sha256",
+    "e6b9a11125c42354822c8679ed12421a724c3065af5e315f3ee35d8faae1b57a",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
