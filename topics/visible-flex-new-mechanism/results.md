@@ -2,6 +2,7 @@
 
 ## 新增结论
 
+- [Cap rotations, full Cartesian contact repair, and two rigorous endpoint displacements under a thick completion](notes/2026-12-05-47487935762-the-two-real-polar-rotations-reduce-contact-and-the-anchored-vertex-neighborhood-forces-both-endpoint-displacements.md).
 - [A shared tensor and three physical radii improve the periods and fail the compact tube](results/R939-changing-three-physical-radius-fields-and-the-common-tensor-reduces-the-registered-period-errors-but-worsens-the-compact-surface.md) Five accepted changes retain the true pole positions and both registered rims. Independent physical fields discriminate the period and curvature objectives.
 
 - [Two moving poles, global integrable height, and the normal-ball penetration](notes/2026-12-05-47487004676-moving-the-two-actual-poles-improves-the-common-metric-and-marked-displacement-but-creates-a-normal-ball-penetration.md).
