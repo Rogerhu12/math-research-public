@@ -1,0 +1,52 @@
+{
+  "description": "Read the current measured affine 60-degree section Hessian, split membrane/bend gradients, relaxed wall/radial responses and actual fixed-amplitude sections at one positive own-wall prediction.",
+  "angle_deg": 60,
+  "physical_coordinates": 3745,
+  "fixed_section_coordinates": 3736,
+  "accepted_receipt": [
+    "results/source_receipts/a60_actual_3745_section_and_single_chord_comparison_4f20805d.json",
+    "ce5bc368abe118894ece49b291992dc553893f95a9933d42bb146b0738ad2f13"
+  ],
+  "receipt_registration": [
+    "parameters/a60_actual_3745_section_and_single_chord_comparison_4f20805d.json",
+    "2498cfa35b130fd127e27e412cf9d521fb5bbed295648185dbab6a25b2144051"
+  ],
+  "physical_section_request": [
+    "parameters/fold_a60_actual_3745_fixed_section_relaxation_4f20805d.json",
+    "7c8c9d4395a4c6493b285f41cf2a6a5fada6e3003e8e5c01e82563e2a2396035"
+  ],
+  "fold_plan": [
+    "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
+    "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352"
+  ],
+  "minimum_physical_wall_mm": 0.001,
+  "preferred_inner_read_target": 2e-11,
+  "source_controls": {
+    "native_grid": [
+      48,
+      128
+    ],
+    "K": 65,
+    "M": 9,
+    "reference_h_mm": 0.028,
+    "physical_h_mm": 0.008178520245601341,
+    "C_mm": 8.444160952020571,
+    "exact_chord_coordinate": 0.16821778205495375
+  },
+  "operators": {
+    "scripts/fold_a60_actual_chord_wall_response_4f20805d.py": "ef2a5d818f5ef3b3a7c957408db626f9d91f96e0905d719c2486c9125ae2273c",
+    "scripts/fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.py": "e6824acc29f850d23624df7effee44e99703a2660820c3922c10d623ed8f1c83",
+    "scripts/fold_a60_actual_3745_fixed_section_relaxation_4f20805d.py": "edf4f06cf4558bf40e5153fde41eac910a90e5c925ae86a84bfbad6a4b0131a8",
+    "scripts/fold_a60_common_chord_measured_section_frame_4f20805d.py": "767454b65160d937fdafea28cc7f1b2335e1f78efbe4983da5b7a0a7d790a975",
+    "scripts/fold_a90_h00218_connected_fixed_wall_root_4f20805d.py": "a7f8287b1e8304a1dcf291b0ecdce3086fa541dd0de67bc338ae102cb40c1069",
+    "scripts/fold_a45_joint_h00285_adaptive_sections_4f20805d.py": "045f4a39e9f1530e9eeaa3964090e536e0e16b2975653a7439f51e7791f60dfb",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_source_derivatives_4f20805d.py": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a"
+  }
+}

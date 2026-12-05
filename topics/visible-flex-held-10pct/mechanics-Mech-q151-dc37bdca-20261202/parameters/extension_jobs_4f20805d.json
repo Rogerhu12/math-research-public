@@ -1,53 +1,45 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 172: release the waist from the actual H060 synchronous return-90 fine-pad field; resume H080 out-50 K16 from its already measured native frame. Publish actual paired hand states and local zero-amplitude response derived from six measured fields.",
+  "purpose": "Extension 173: measure thickness and amplitude responses from the actual 60-degree field; continue the actual H020 soft/free out-295 field from K24 to K28. Publish its measured K24 quantities and update engineering conclusions and reproducibility commands.",
   "jobs": [
     {
-      "name": "contact-H060-soft-sync-return90-fine-634-release-waist",
-      "script": "contact_H060_sync_return90_waist_release_actual634_4f20805d.py",
+      "name": "fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks",
+      "script": "fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H060_sync_return90_waist_release_actual634_4f20805d.json",
-        "--registration-sha256",
-        "4a32c5b214f8070f99c95be005cdf893fc32280fc75427e8b8ffa0c965c47848",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
+        "--request",
+        "parameters/fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.json",
+        "--request-sha",
+        "95a3998ca7f6dbdfc6a95e419fdfc5e8f797acce965a5d883003c0cfc555fad2",
         "--minutes",
-        "270"
+        "269"
       ]
     },
     {
-      "name": "contact-H080-out50-K16-837-resume-actual-native-frame",
-      "script": "contact_H080_fixed_free50_K16_from_measured_native_frame_4f20805d.py",
+      "name": "contact-H020-soft-free-out295-actual-K24-to-K28-phase-fine-1451",
+      "script": "contact_H020_out295_K24_K28_phase_fine_pads_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K12_K16_4f20805d.json",
-        "--registration-sha256",
-        "1d7d5dfb8cdce3ca2763f4aca007c7c91a5a7ab45d86a1db36ff7785a3f26046",
+        "--plan",
+        "{task}/parameters/contact_H020_out295_K24_K28_phase_fine_pads_4f20805d.json",
+        "--plan-sha256",
+        "7513b9c25a4b1e463013f0c5fc2d81c2803c0e6e38e3a7f03968db61ff9bbb9c",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--minutes",
+        "270",
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--frame",
-        "{task}/parameters/contact_H080_fixed_free50_K16_from_measured_native_frame_4f20805d.json",
-        "--frame-sha256",
-        "b3c847695fdc7f2cb3337dda491ce0243cdf05cfc4ae18b00cf75f56cc70a581"
+        "4"
       ]
     }
   ]

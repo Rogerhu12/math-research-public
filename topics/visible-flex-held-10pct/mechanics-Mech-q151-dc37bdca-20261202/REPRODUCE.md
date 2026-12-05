@@ -920,10 +920,24 @@ D150原两环的全部3009控制列、保留2985列及本身40°/45°原场的�
 
 ### 本会话旧大运行清单的原件恢复
 
-`results/source_receipts/archived_run_manifest_bodies_4f20805d.json`登记从当前主线移出的旧`run.json`正文，逐件保留原提交、Git对象号、字节数及SHA-256。它们仍在Git历史中；没有重新计算物理结果。只选择本会话在47300000000之前、生产脚本名带`4f20805d`且至少150000字节的旧运行清单，不包含逐点数值、CSV、PNG或其他会话。工作流在运行原读件程序前自动恢复原件；独立复现时先在工程目录执行：
+`results/source_receipts/archived_run_manifest_bodies_4f20805d.json`登记从当前主线移出的旧`run.json`正文，逐件保留原提交、Git对象号、字节数及SHA-256。它们仍在Git历史中；没有重新计算物理结果。首批只选择本会话在47300000000之前、生产脚本名带`4f20805d`且至少150000字节的旧运行清单；第171批沿用相同选择与恢复方法，将运行号截止扩至47430000000，不包含逐点数值、CSV、PNG或其他会话。工作流在运行原读件程序前自动恢复原件；独立复现时先在工程目录执行：
 
 ```bash
 python scripts/restore_archived_run_manifests_4f20805d.py
 ```
 
 恢复器使用登记的不可变提交取回原路径，只写工作树，不重新加入Git索引；已存在文件必须与登记原件相同。原恢复指令和数值复现命令继续使用。归档选择、实际删除量和原字节恢复信息由第162批的运行清单及`archival_applied_4f20805d.json`给出。
+
+
+### 最新实际受持点、细步返程与局部幅响应的重建
+
+下列命令对应第172批主提交 `93f70b9dfa0da9a56991eb11c4504d741d45b822`。从本工程目录运行；若旧清单已移出当前树，先执行上面的原件恢复器。两条接收命令读取已保存的实际数值，不重新积分壳模型。
+
+```bash
+node scripts/receive_H060_actual_fine_return137p5_and_stopped135_4f20805d.mjs
+node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805d.mjs parameters/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805d.json results/runs/47462810417/extension-1-contact-H060-soft-sync-return90-real-634-fine-pads-and-mapped-free270 /tmp/q151-H060-soft-sync-return90-fine.json
+```
+
+第一条写回 `results/source_receipts/H060_actual_fine_return137p5_and_stopped135_4f20805d.json`，SHA-256应为 `864d9db6d20a81ca9bc0bcacd131ea963ac46369ba7fd897c7f1b03d8c8979d8`。它从粗圈、细圈实际行程、未过门的返135°停点、六个本厚度零幅场及各自完整切线记录，重建同控比较和局部幅斜率。第二条的输出SHA-256应为 `25a3079331faaf33303ad071f66ee50211e5895ab265714f3a69ac6b60c12e36`，内含同步返90°与自由去270°的本场控制、六组材料位形与导数、换指、两源、应变和接触量。两命令分别逐项核对原运行及输入成员的字节身份。
+
+新求解的入口、原父场工件与参数SHA见[第172批两项请求](results/source_receipts/public_batch_172_inputs_4f20805d.json)。其中松腰保留同步极片的七行控制，去掉两个指垫与两根弹簧；K16加密从原50°的实际633维父场嵌入837维，恢复已经计算的自然矩阵后继续。它们的实际后续数值以各自运行回件为准。

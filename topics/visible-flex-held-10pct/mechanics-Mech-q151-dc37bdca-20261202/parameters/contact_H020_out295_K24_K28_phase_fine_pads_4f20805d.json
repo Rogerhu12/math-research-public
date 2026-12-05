@@ -1,0 +1,79 @@
+{
+  "schema": "q151-phase-true-out295-two-spring-K24-to-K28",
+  "anchor": {
+    "run": "47464909476",
+    "case": "contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247",
+    "source_sha": "1dff6bccc716df7abfcfa672243a98695ac1e21d",
+    "receipt_path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/run.json",
+    "receipt_sha256": "028cc46ab27f3dca514005aea8085b6c336e075b4cb98525a78db8d53ad74c23",
+    "artifact_id": 15911608056,
+    "zip_bytes": 20127148,
+    "zip_sha256": "434e18556ab843c5927a1872f85f4210b650767616daa2a2fc5bf8340777f662",
+    "producer_sha256": "c0cb99cff124c0ab72dfa0794e02ebd194eb2a45521c0650cb503600a75796e1",
+    "producer_plan": "parameters/contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.json",
+    "producer_plan_sha256": "d91dffa3b0fd3e5a37e3f136d9c9e8a5d7e80b22ea42dd46aea4ca3b30fa9bc1",
+    "summary_sha256": "6c7ec1a9c7d5dcaa43f2fa9ce47cf2c18fd90688dbf5806428002ad53db2883b",
+    "detailed_sha256": "ab128ae2f23756aa6b1429d7372755161f42bddbfedc60447c674541b433ba3c",
+    "detail_name": "ritz_result.json",
+    "progress_sha256": "b7987315bdd68a7135e12809c9ca02bc2f4ab46cf58388ffe8b15ddfd31a3135",
+    "spectrum_name": "current_soft_spectrum.json",
+    "spectrum_head": {
+      "dimension": 1247,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0006442872032194959,
+      "tolerance": 0.0002,
+      "projected_inf": 0.000014826836013615008
+    },
+    "spectrum_sha256": "df102dfbabbb985156624c1b97613616cfa560d15e28f90207872edaa9b76c2d",
+    "endpoint": "completed/b770a6b2fc3e3fbd4b9762f532a58bff6119534b5ef9bf017379efdbd95862a6.npz",
+    "endpoint_sha256": "b770a6b2fc3e3fbd4b9762f532a58bff6119534b5ef9bf017379efdbd95862a6",
+    "x_sha256": "bf8386788d368cc37285ddd3f1ccdaef2e64a339bb12d2a9a4efd7c5092d6a99",
+    "d_sha256": "e9d95f778e183e32522ee60cbb1df734a2487066ce8a82f66b2a9bc6d2c09f25",
+    "h_mm": 0.2,
+    "index": 59,
+    "direction": "increasing",
+    "theta_deg": 295
+  },
+  "coordinates": [
+    1251,
+    1245,
+    2
+  ],
+  "row_block": 256,
+  "old_full_allowed": 1247,
+  "target_full_allowed": 1451,
+  "phase_columns": 27,
+  "geometry_plan": "parameters/contact_H020_true_phase_out295_K16_same_space_fine_pads_4f20805d.json",
+  "geometry_plan_sha256": "3c5f5bc2708cb39f0fea0aaccd9f07e94fbd5f68eaa82a2045ebb0a539783ed4",
+  "source_K24_plan": "parameters/contact_H020_out295_K20_K24_phase_fine_pads_4f20805d.json",
+  "source_K24_plan_sha256": "d91dffa3b0fd3e5a37e3f136d9c9e8a5d7e80b22ea42dd46aea4ca3b30fa9bc1",
+  "source_K24_frame": {
+    "A_sha256": "047c93f253fd8074696b7f833917e8995aaa9d2df919d67f909cee59dae44478",
+    "W_sha256": "31a4fd36f31e9177d419bc0ec2cb96244023f66a742de2cdd8f426caa9084700",
+    "H0_sha256": "ed5c7ee3e1224178bfbf008139f8e183dc820823cd1744ab1ebb21cc4ee8bf8a"
+  },
+  "grid": [
+    96,
+    3072
+  ],
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "common_peak_reader_sha256": "fc5f1c208dfb55bf158f67f96790fd98e2dded9796a21e33360fa071adfc8fdc",
+  "phase_moment_sha256": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+  "descent_sha256": "1632ad7492ca2f9627fb16e291df85c69965bcabf651248afe27a899d6c60cd4",
+  "scope": "Outgoing state 59 at 295 degrees, both original independent spring travels and the same 27 material fields, M8, 96 by 3072 moving pads at kp128. Embed the complete K24 reference H0 and allowable W unchanged. Compute its 204-column native border, then the 204 missing physical gradient components of the actual loaded Koiter G5 field. Release histories are separate.",
+  "implementations": {
+    "contact_measured_finer_pad_field_4f20805d.py": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+    "contact_H020_phase_K24_radial_chart_4f20805d.py": "5cb72f77265e61b057f09c6c4d1f7f7fa87198e27ae5a06cf926085ae7da642b",
+    "contact_H020_phase_radial_chart_4f20805d.py": "82417fcd45356c69d1e91117298fd171229da6fa23f2c7eedd82c7e0f6e9cb35",
+    "contact_loaded_ritz_frame_4f20805d.py": "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3",
+    "contact_F15_ritz_order_map_4f20805d.py": "9e7701b637a22cf6bc60ce18adf72a866ec8e12903154957f0fa07592c910c78",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_thin_fixed_peak_K16_K20_4f20805d.py": "fc5f1c208dfb55bf158f67f96790fd98e2dded9796a21e33360fa071adfc8fdc",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_held_peak_material_locations_4f20805d.py": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+    "contact_H020_out295_K24_K28_phase_fine_pads_4f20805d.py": "48e4f0291a27d2b9588db2b10d35905e40c633779a21ac6e6baf564134ab8018",
+    "contact_H020_phase_K28_radial_chart_4f20805d.py": "41efc0dd480806db883413a45182ca9277331885c3776d8457edba9f98d9cb4e",
+    "contact_H020_K28_phase_two_spring_newton_4f20805d.py": "1632ad7492ca2f9627fb16e291df85c69965bcabf651248afe27a899d6c60cd4",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba"
+  }
+}
