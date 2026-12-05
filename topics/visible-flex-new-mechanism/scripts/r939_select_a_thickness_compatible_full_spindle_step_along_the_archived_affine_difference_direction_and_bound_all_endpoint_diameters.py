@@ -66,26 +66,30 @@ def run(cfg,out):
         row=[screen(z0,z1,h) for z0,z1 in pairs]
         peak=max(d['metric']['value'] for d in row);curve=max(d['curvature']['value'] for d in row)
         report['full_screens'].append(dict(m=m,peak=peak,maximum_curvature=curve,locators=row));save()
-        if m and curve<=cfg['curvature_limit']:cand.append((peak,m))
+        if m and peak<.1233956107 and curve<=cfg['curvature_limit']:cand.append((peak,m))
         print('SPINDLE_CONTACT_LINE_SCREEN',m,peak,curve,flush=True)
-    keep=0;r=cfg['target_reach']
+    keep=0;r=cfg['target_reach'];final_metrics={}
     for peak,m in sorted(cand):
-        ck=[]
-        for z0,z1 in pairs:
+        ck=[];recovered={}
+        for j in [3,2,1,0]:
+            z0,z1=pairs[j]
             z=actual(z0,z1,m/32)
             b=prev.prev.field.Block(z,cfg,1)
             d=b.evaluate((z['world'],z['poles'],z['pole_normals']),.5)
             opp=float(prev.prev.all_gaps((z['world'],z['poles'],z['pole_normals']),r))
-            ck.append([float(max(d['balls'])),opp])
+            ck.append([j,float(max(d['balls'])),opp]);d['opposed']=opp;recovered[j]=d
+            if max(ck[-1][1:])>0:break
         report['contact_checks'].append(dict(m=m,results=ck));save()
         print('SPINDLE_CONTACT_LINE_BALLS',m,ck,flush=True)
-        if max(v for k in ck for v in k)<=0:
-            keep=m;break
+        if len(ck)==4 and max(v for k in ck for v in k[1:])<=0:
+            keep=m;final_metrics=recovered;break
     report['accepted_m_over_32']=keep;h=keep/32
     for j,(z0,z1) in enumerate(pairs):
         z=actual(z0,z1,h);b=prev.prev.field.Block(z,cfg,1)
-        d=b.evaluate((z['world'],z['poles'],z['pole_normals']),.5)
-        d['opposed']=float(prev.prev.all_gaps((z['world'],z['poles'],z['pole_normals']),r))
+        if j in final_metrics:d=final_metrics[j]
+        else:
+            d=b.evaluate((z['world'],z['poles'],z['pole_normals']),.5)
+            d['opposed']=float(prev.prev.all_gaps((z['world'],z['poles'],z['pole_normals']),r))
         report['final'].append(d);np.savez_compressed(out/f'final-six-{j}.npz',**z);save()
         print('SPINDLE_CONTACT_LINE_FULL',j,json.dumps(d),flush=True)
     ctx.prec=144
