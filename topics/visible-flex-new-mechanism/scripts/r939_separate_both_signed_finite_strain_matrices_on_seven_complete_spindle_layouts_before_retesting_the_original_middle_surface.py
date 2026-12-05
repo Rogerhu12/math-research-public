@@ -140,7 +140,7 @@ class Cloud:
 
 def new_held(model,table,cfg,old_controls,old_plan,total):
     z=move.seventh(model,{'held':cfg['held']})
-    # Offset both oscillating phases by changing the ruling in the independent world generator below.
+    # Its three sample counts differ from every input, including the previous independent field.
     s=z['s'];u=z['u'];tm=z['times']
     b=engine.five.outer_basis(model.base,s,u,old_plan)
     h=move.field_values(b,old_controls);Y=[];M=[];J=[];G=[]
@@ -165,7 +165,7 @@ def run(cfg,out):
     regular=sparse.block_diag([sparse.vstack((scalar,-scalar))]*7,format='csr')
     eps=cfg['design_error'];trust=cfg['trust']
     for i in range(cfg['steps']):
-        blocks=[];rhs=[];x0=np.zeros_like(total);base=total.T.ravel()
+        blocks=[];rhs=[];base=total.T.ravel()
         for L in clouds:
             A,b=L.geometry_model(cfg);blocks.append(move.lift(A,0.));rhs.append(b)
         blocks.append(move.lift(regular,0));rhs.append(np.full(regular.shape[0],cfg['smooth'])-regular@base)
