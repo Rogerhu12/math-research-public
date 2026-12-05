@@ -73,3 +73,5 @@
 2026-12-05 08:16 Asia/Taipei（00:16 UTC）｜R29已API顺推014e72e2。登记R30：root完整核Farey四变量双射、交数方向、cusp0的D/q坐标与q≡−1模N地板同余、真正两个Eis常数及有限群环norm分量；纠正Stein网页slug并读作者原文5.8，固定分母一并入S0。945全部旧稿由global查重无此全去边公式。继续partial Fricke与真正固定旧级trace非零。
 
 2026-12-05（Asia/Taipei）｜登记R31：root核固定compact模型、T/Z紧性和supercuspidal支撑、Jacquet各大annulus精确零、Whittaker导子d^-1归一；读Schmidt2.1–2.2及Miyauchi4.1/4.4原文。global找出原371会R31(2)全深平方已无需ν(2)，正文明确旧结论归属，新增只付实际Hilbert局部因子与多Q放宽。仍不宣称非消失。
+
+2026-12-05（Asia/Taipei）｜登记R32：root逐式核奇旧周期Fourier格的收敛/分部求和延拓、CRT Gauss相位、W²旧/新位下右元−1、q个整trace cosets及det唯一projective线；公式保留完整旧N，未自动压成E_d线。Gauss因子用有限原群环保证整单位，不把解析格逐项作p进求和。R31已推5d9c2b0b，继续真正原trace二次非零。

@@ -61,3 +61,5 @@
 - [R30](results/R30-the-original-character-row-as-two-eisenstein-product-coefficients.md)（已证明，中间结果）：原全奇模模符号行的精确四变量cu+dv=q公式，连同完整终端尖点校正，等于真正权一Eisenstein乘积的[q]−[1]；其有限群环版适用全部研究素数幂而不除群阶。仍需每个避S原进程的全二次类非零。
 
 - [R31](results/R31-the-dyadic-factor-on-the-full-tame-character-family.md)（已证明，中间结果）：原Hilbert open-orbit因子的完整unramified dyadic变形在z=1非零正则，Waldspurger局部扭精确抵消；多Q初项及局部格接口可去ν_i(2)=1。单Q中心值全深平方明确归属原371会R31(2)，不重作已登记结论。最低值seed仍缺。
+
+- [R32](results/R32-negative-partial-fricke-sign-and-fixed-level-determinant-trace.md)（已证明，中间结果）：R30原乘积的负partial Fricke符号、无q+1分母的完整level trace，及固定旧N双格上的整数行列式字符公式；Gauss群环因子在研究primary群上为单位。原字符行恰−[1]Tr，真正q-new项消去；固定旧级的指定二次项仍未非零。
