@@ -136,12 +136,13 @@ class Layout:
 
 
 def direction(groups,peak,den,trust,variant):
-    n=len(trust);ng=len(peak);rows=[];rhs=[]
+    n=len(trust);ng=len(peak);rows=[];rhs=[];group_ids=[];selected_vectors=[];selected_values=[]
     for g,v,J in groups:
         ids=np.argsort(v)[-42:]
         sl=np.zeros((len(ids),ng));sl[:,g]=-1
         rows.append(hstack((csr_matrix(J[ids]*trust/den[g]),csr_matrix(sl),csr_matrix((len(ids),n))),format='csr'))
-        rhs.extend(-v[ids]/den[g])
+        rhs.extend(-v[ids]/den[g]);group_ids.extend([g]*len(ids))
+        k=int(v.argmax());selected_values.append(float(v[k]));selected_vectors.append(J[k]*trust/den[g])
     I=eye(n);Z=csr_matrix((n,ng))
     rows.extend((hstack((I,Z,-I)),hstack((-I,Z,-I))))
     maxima=np.maximum(peak,0.)/den
@@ -152,7 +153,17 @@ def direction(groups,peak,den,trust,variant):
     res=linprog(np.r_[np.zeros(n),weight,np.full(n,.015/n)],A_ub=vstack(rows,format='csr'),
                 b_ub=np.r_[rhs,np.zeros(2*n)],bounds=[(-1,1)]*n+[(0,float(v)) for v in upper]+[(0,1)]*n,method='highs')
     if not res.success:raise ArithmeticError(res.message)
-    return res.x[:n]*trust,res.x[n:n+ng]*den
+    dual=np.asarray(res.ineqlin.marginals[:len(rhs)])
+    which=np.asarray(group_ids);v=np.asarray(selected_values);D=np.asarray(selected_vectors)
+    pos=np.r_[0,np.cumsum([min(42,len(g[1])) for g in groups])[:-1]]
+    family=which[pos];active=[]
+    for j in range(ng):
+        ids=np.flatnonzero(family==j);active.append(D[ids[np.argmax(v[ids])]])
+    diagnostics=dict(cut_count_by_family=np.bincount(which,minlength=ng).tolist(),
+        dual_weight_by_family=np.bincount(which,weights=-dual,minlength=ng).tolist(),
+        normalized_worst_ray_gradient_norms=np.linalg.norm(active,axis=1).tolist(),
+        normalized_worst_ray_singular_values=np.linalg.svd(active,compute_uv=False).tolist())
+    return res.x[:n]*trust,res.x[n:n+ng]*den,diagnostics
 
 
 def main():
@@ -239,7 +250,7 @@ def main():
         for it in range(iterations):
             groups=[]
             for m,state in zip(model,read):groups.extend(m.rows(c,state))
-            step,ep=direction(groups,p,den,trust*scale,stale%2)
+            step,ep,lp=direction(groups,p,den,trust*scale,stale%2)
             key=hashlib.sha256(c.tobytes()+step.tobytes()).hexdigest()
             if key in used or np.max(abs(step)/scale)<1e-9:break
             used.add(key);old=merit(p,den);trials=[];accepted=None
@@ -267,7 +278,7 @@ def main():
                     break
             f=write_obj('principal-direction-'+str(ib)+'-'+str(it)+'.npz',physical_and_material_direction=step,
                         accepted_coefficients=c,linear_upper=ep)
-            group['iterations'].append(dict(index=it,accepted=accepted,trust=trust,definition=f,trials=trials))
+            group['iterations'].append(dict(index=it,accepted=accepted,trust=trust,definition=f,linearization=lp,trials=trials))
             emit('step',dict(stage=ib,index=it,accepted=accepted,read=[z['rec'] for z in read],
                              rejected=[t['rejected'] for t in trials]));record()
             if accepted is None:stale+=1;trust*=.47
