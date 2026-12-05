@@ -17,6 +17,13 @@ def audit(c,breaks,periodic):
     knots=list(map(F.from_float,breaks.tolist()))
     n=len(knots)-1
     if c.shape[0]!=6 or c.shape[1]!=n:raise ValueError(('Expected quintic Bernstein patches',c.shape,n))
+    if any(b<a for a,b in zip(knots,knots[1:])):raise ValueError('Nonmonotone knot sequence')
+    positive=[i for i in range(n) if knots[i+1]>knots[i]]
+    empty=n-len(positive)
+    if not positive:raise ValueError('No physical polynomial interval')
+    c=c[:,positive]
+    knots=[knots[i] for i in positive]+[knots[positive[-1]+1]]
+    n=len(positive)
     polys=[[F.from_float(float(v)) for v in c[:,j]] for j in range(n)]
     widths=[b-a for a,b in zip(knots,knots[1:])]
     left=[end_jets(p,h,False) for p,h in zip(polys,widths)]
@@ -38,7 +45,7 @@ def audit(c,breaks,periodic):
         for k in range(3):
             changes[k]=max(changes[k],max(map(abs,differences)))
             differences=[(5-k)*(b-a)/h for a,b in zip(differences,differences[1:])]
-    return dict(cells=n,joins=n-int(not periodic),nonzero=count,worst=list(map(float,highest)),peak=peak,
+    return dict(cells=n,zero_width_spans_ignored=empty,joins=n-int(not periodic),nonzero=count,worst=list(map(float,highest)),peak=peak,
                 proposed_common_mean_jet_bernstein_bounds=list(map(str,changes)),rational_widths=True)
 
 def main():
