@@ -118,3 +118,7 @@
 - [逐高真刚截面与两条跨环短链](results/R938-bending-rigid-horizontal-sections-extends-both-actual-short-crossings-but-all-95-sampled-worlds-exceed-the-waist-diameter-budget.md)。95张新整世界中最小采样直径3.13258/3.17480，均已超过真腰必要3.10；两入选新径钟过256相移且保两口六迹，独网曲率5.396/5.966。
 
 - [真实极带的法向空间荷载与两圈能量](notes/2026-12-05-47454591463-the-spatial-normal-forces-of-the-lower-rim-and-the-two-capacity-fields-on-the-complete-updated-polar-surface.md)。40 个新方向中 31 个被接受，两独网的主曲率峰降至 3.26735/3.29322，两个有向球穿均下降，有限边界能量下界降至 .02752/.02767；冻结度量的最大谱误则升至 .15125/.15147。
+
+- [归一边界下降约束后的六个真实空间步](notes/2026-12-05-47461004042-six-boundary-constrained-normal-steps-change-the-complete-world-and-reduce-both-curvature-and-incompatibility.md)。6新方向/14实际幅，六步均接受；四图最大κ3.075→2.762、边界必要量数值.22858→.22491，完整物体真移.08250；两法球与直径仍不合。
+
+- [相反相对定向两真圆的全刚体材料位移下界](results/R939-two-coaxial-circles-with-opposite-relative-parities-give-a-centre-separation-sensitive-rigid-motion-lower-bound.md)。精确假设下给中心距相关下界，H1≥a时至少2^(3/4)a；不适用于已有U两盘±J同像轨道，也不构成闭面柔性族。
