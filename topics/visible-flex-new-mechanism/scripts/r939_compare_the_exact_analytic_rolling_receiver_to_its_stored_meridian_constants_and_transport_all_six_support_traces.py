@@ -34,7 +34,7 @@ class Delta:
     def inv(self):
         if np.any(self.b.l*(self.b.h)<=0) or np.any((self.b+self.d).l*(self.b+self.d).h<=0):
             raise ArithmeticError('A divisor in the transported two-jet needs a tighter parameter box')
-        return Delta(1/self.b,-self.d/(self.b*(self.b+self.d)))
+        return Delta(I(1)/self.b,-self.d/(self.b*(self.b+self.d)))
     def __truediv__(self,t):return self*asdelta(t).inv()
     def __rtruediv__(self,t):return asdelta(t)*self.inv()
     def sq(self):return Delta(self.b.sq(),self.d*(2*self.b+self.d))
