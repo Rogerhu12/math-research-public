@@ -117,10 +117,26 @@ class Vertical(Displacement):
             new=v-gap/self.kp(v)
             lo=np.where(gap<0,v,lo);hi=np.where(gap>0,v,hi)
             v=np.where(stay,v,np.where((new>=lo)&(new<=hi),new,.5*(lo+hi)))
-        # Near a pole the exact change may lie below one coordinate ulp.
-        A=self.kp(u);B=self.kp(v);A2=self.kpp(u);B2=self.kpp(v)
-        dv=ag[idx]/B[:,None];dv[:,2]=A/(B*L)
-        hh=ah[idx].copy();hh[:,2,2]=A2/L**2
-        hh=(hh-B2[:,None,None]*dv[:,:,None]*dv[:,None,:])/B[:,None,None]
-        dz[idx]=L*(v-u);d[idx]=L*dv;d[idx,2]-=1;h[idx]=L*hh
+        # Use a factored position difference and divided differences of eta=1/k'.
+        # This keeps both vertical derivatives meaningful below one coordinate ulp.
+        delt=b/((2-u-v)/((1-v)*(1-u))**2+(u+v)/(u*v)**2)
+        def eta(y):
+            a=y**3*(1-y)**3;d=2*((1-y)**3+y**3)
+            a1=3*y**2*(1-y)**2*(1-2*y);a2=6*y*(1-y)*(1-2*y)**2-6*y**2*(1-y)**2
+            d1=6*(y**2-(1-y)**2);f=a/d
+            g=(a1-f*d1)/d
+            return f,g,(a2-12*f-2*g*d1)/d
+        fu,gu,_=eta(u);fv,gv,_=eta(v)
+        ratio=fv/fu;change=ratio-1.;gdiff=gv-gu
+        close=abs(delt)<1e-4*np.minimum(u,1-u)
+        if close.any():
+            df=np.zeros_like(u[close]);dg=df.copy()
+            for x,w in zip([.5-np.sqrt(15)/10,.5,.5+np.sqrt(15)/10],[5/18,4/9,5/18]):
+                _,dd,ddd=eta(u[close]+x*delt[close]);df+=w*dd;dg+=w*ddd
+            change[close]=delt[close]*df/fu[close];gdiff[close]=delt[close]*dg
+            ratio[close]=1+change[close]
+        dz[idx]=L*delt;d[idx]=L*fv[:,None]*ag[idx];d[idx,2]=change
+        h[idx]=L*fv[:,None,None]*(ah[idx]+gv[:,None,None]*ag[idx,:,None]*ag[idx,None,:])
+        mixed=(gv*ratio)[:,None]*ag[idx]
+        h[idx,:,2]=mixed;h[idx,2,:]=mixed;h[idx,2,2]=ratio*gdiff/(L*fu)
         return dz,d,h
