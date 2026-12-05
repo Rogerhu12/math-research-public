@@ -190,3 +190,7 @@ original 给出 cfe274a06d2ed897b7e10d2ccd71c4af69af7e64 的完整同一仿射�
 ### 2026-12-05 17:31 UTC — R78 辅助 q 半径
 
 literature 全稿481d2ccd6dd7f17e68b8d49c541c71b3a86fc1c6经根全文读完、global独审通过。根核过[q]缩放各中间系数、Gauss分解群而非惯性、formal algebraic旋转到复杂Gram以及actual free-column minor的scope，登记原 q 导子费用的精确下极限。
+
+### 2026-12-05 17:35:31 UTC — R82 惰全深补篇
+
+original 全稿 b369ad8c188dc2a78c8512cbba2672d81a19a37f 由根/global 分别全文逐式核验。首壳 Hodge 方向、全部高阶尾的整性、数位递推的根数、逐素 O(H/p²+1) 误差均通过；根加入实际 horizontal 共盘说明和自足 Eisenstein 分母证明。原固定 f 的非范数一缩放是无条件结论；Y_i 部分保留 cofinite bad 前件。

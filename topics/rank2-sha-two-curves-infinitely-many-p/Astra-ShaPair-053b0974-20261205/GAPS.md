@@ -640,3 +640,7 @@ $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效
 ### R78 原角 q 半径的 scope
 
 临界 Gauss 点使用完整分解群，不把分离残余扩张误称惯性。不同旋转的局部 Galois 置换经代数 formal coefficients 回到同一复杂原行，Ratner/Gram 才迫真实权常数而矛盾。结论是整条进程的半径与同一自由列 determinant 在每个 q 的分别下极限；不推出所有 q 的最坏列同时发生。
+
+### R82 惰闭壳审查完成
+
+已证明完整惯 sector 的高阶项在 $s=\eta x$ 后落最大理想，形式代入任意有限阶不复活；其他 sector 被 integral tame projector 排除。Hodge 比为 $\Phi_0(y)/\Phi_0(s)$，所以指数是 $n+1$。有限 digit 初式没有外推，使用 Frobenius 递推覆盖所有深度。精确½系数否定把此物理缩放作为全位 G-growth 输入的尝试；不影响原 raw 解的指数分母。

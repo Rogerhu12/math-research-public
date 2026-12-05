@@ -53,7 +53,7 @@
 
 - R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛；Thorner–Zaman更给实际∏ℓ>H^{1/3000}、个数≫logH/loglogH。仍非principal导。
 
-- R82已付新的兼容同一解：raw全部系数C^n、physical系数C^nℓ^{3n/2}，全位共同分母仍exp(O(H))。任意此类physical解首系数必须≥e^{-Cn}ℓ^{3n/2}；配R81Support给实际根增长K_H≥c(log H)^{3/2}。不把缩放后复盘等同原方程physical盘。
+- R82已付新的兼容同一解：raw全部系数C^n、physical系数C^nℓ^{3n/2}，全位共同分母仍exp(O(H))。任意此类physical解首系数必须≥e^{-Cn}ℓ^{3n/2}；配R81Support给实际根增长K_H≥c(log H)^{3/2}。真正horizontal缩放Z_i虽共盘且ordinary费用exp(O(H))，每个非零Z_i的全位分母却精确½HlogH+O(H)；此惰费用对固定原f的任意N(b)≠1 Gaussian缩放亦无条件成立。
 
 ## 当前路线与未付处
 
@@ -65,7 +65,7 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 公17:23真pull/rebase至6cbbde7e，根/题面未变，R81Support已推4a670133；私最近真pull16:59至defa0354，根未变。重建后的native公clone可用。
 
-- public_read_commit: 260024cd3b6d72fb7e12c225328b8654f6180818
+- public_read_commit: e41dc4221ededa6c028882d0e38109b574c24572
 - private_read_commit: defa0354bc74d3cf34ad048415a5657436deadaa
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

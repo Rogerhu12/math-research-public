@@ -448,3 +448,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R78 补篇 — 原全角行的精确辅助导子半径
 
 [完整证明](results/R78-supplement-the-exact-auxiliary-conductor-radius-of-the-original-angular-sector.md)。同一标记 q-star 在临界 Gauss 点的残余覆盖是 $Z=-y^q-1/y$，分解群在全部 $q+1$ 条线上传递；实际权的非零角 Fourier 分量、全 old Gram 与既有旋转独立排除下降。每条允许进程上 $\liminf v_q(A_k/k!)/k=-q/(q+1)$，故 $\liminf v_q(C_k)/k=2q/(q^2-1)$；两原行任意非零代数组合亦同。固定整数列组合的一个自由列 minor 同时在每个辅助 q 各有这个下极限，但未证明共用最坏列或最优精选列估值。
+
+### R82 补篇 — 真正水平缩放的精确惰阶乘费用
+
+[完整证明](results/R82-supplement-exact-inert-factorial-cost-of-the-actual-horizontal-rescaling.md)。对固定原 $f$ 和任意 $b\in\mathbf Q(i)^\times$、$N(b)\ne1$，同一 smooth 系数前 $H$ 阶最小公共分母满足 $\log d_H(T_bf)=\tfrac12H\log H+O_b(H)$；ordinary 好位全整，故这一费用确来自惰处。对 R82 每个实际非零 $Z_i=T_{\bar\alpha_i^{-3}}Y_i$ 同样成立。证明用完整非主 tame sector 缩放消掉全部尾项，得到真 Hodge residue $x^nh(t)^{n+1}$，再用数位递推在任意深度取得非零系数；有匹配上界与自足代数 germ 指数分母证明。共盘 physical rescaling 不能同时保全位指数分母，仍未给原 principal 非消失。
