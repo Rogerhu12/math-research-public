@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Two directed curvature tests certify 96.377738% of the initial bridge](results/R939-two-directed-physical-coordinate-tests-certify-over-ninety-six-percent-of-the-initial-rolling-bridge-and-the-complete-native-donor-slab.md) All 524288 native donor cells pass. The saved 3964752 residual bridge cells occupy radial pieces 0 and 35–46.
+
 - [Exact receiver-axis integrals transfer the curvature certificate to the resealed initial bridge](results/R939-the-two-exact-receiver-axis-integrals-transfer-the-initial-curvature-cover-to-the-continuously-resealed-physical-bridge.md) The new initial diameter is below 2.97908560511. On the inherited 91.81396% of the center chart, two physical derivatives of the actual spatial resealing prove a local outer curvature radius above .2979999994484.
 
 - [Resealed initial diameter and 91.81396% directed curvature coverage of the original bridge](results/R939-inverting-the-actual-frozen-sections-certifies-over-ninety-one-percent-of-the-initial-rolling-bridge-and-bounds-its-continuously-resealed-initial-diameter.md) Actual frozen donor inverse boxes give the new initial D<2.979290744; the original-support Schur remainder is retained separately.
