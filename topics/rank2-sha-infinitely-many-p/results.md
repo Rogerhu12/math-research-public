@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1160（已证明）**　[17 处的精确临界半径和完整交替阶乘整格](results/R1160-the-exact-charge-prime-radius-and-alternate-factorial-lattice.md)。单位模型的真实半径降到 $1/288$；完整 $289$ 进位整格给 raw 导数、每个物理主子式及全多项式内容的有限阶下界。泛点内容至少为 $2\sum_{i<N}L(i)$。17 齐次因子只计一次，原高度上界的乐观二次常数仍严格为正。
+
 - **R1159（已证明）**　[实际 Hankel 子式的二进与三进精确值](results/R1159-exact-binary-and-ternary-physical-minors-and-common-content.md)。原三来源在两组无穷阶数上有实际物理主子式的精确估值；由 Toda 凸性及 $\log4/\log3$ 的无理性，在同一阶数序列上有 $c_2/N^2\to1$、$c_3/N^2\to1/4$。全部反对角和 carry 费用都来自原系数。
 
 - **R1158（已证明）**　[每个偶数进位长度上的原惰性精确内容](results/R1158-the-exact-inert-content-at-every-even-digit-length.md)。对每个惰性 $q>17$，在 $N=q^{2a}$ 精确得到 $v_q(\operatorname{cont}A_N)=N((N-1)/(q^2-1)-a)$ 及同一非零剩余多项式。完整 torsion 翻译、两变量进位配对和所有纤维均已支付；没有 whole 假设。
