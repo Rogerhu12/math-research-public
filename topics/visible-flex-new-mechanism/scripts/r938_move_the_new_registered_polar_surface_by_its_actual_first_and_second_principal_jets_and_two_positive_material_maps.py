@@ -22,7 +22,7 @@ import r938_measure_the_entire_intrinsic_metric_defect_from_one_capacity_potenti
 
 
 def load_npz(src,record):
-    f=src/record['name']
+    f=src/record.get('local_name',record['name'])
     with f.open('rb') as stream:
         if f.stat().st_size!=record['bytes'] or hashlib.file_digest(stream,'sha256').hexdigest()!=record['sha256']:
             raise ValueError('Input mismatch '+str(f))
@@ -160,6 +160,10 @@ class Layout:
         if 'normal_knots' in definition:
             from r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates import NormalBank,JointBank
             self.bank=JointBank(self.bank,NormalBank(self.Z,self.q,self.a,hard_end,definition))
+        if 'poisson_knots' in definition:
+            from r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates import JointBank
+            from r939_correct_the_actual_cartesian_conductivity_residual_by_a_smooth_poisson_field_on_both_registered_material_layouts import PoissonBank
+            self.bank=JointBank(self.bank,PoissonBank(self.Z,self.q,self.a,hard_end,definition))
         self.nb=self.bank.size;self.n=self.nb+basis.size
 
     def read(self,coef):
@@ -509,7 +513,7 @@ def main():
         active_reference=op['continued_conformal_clock']['sha256']
         if 'prior_principal_stage' in op:
             with load_npz(src,op['prior_principal_stage']) as prior:
-                if str(prior['metric_definition'])!=active_reference:raise ValueError('The previous principal stage used another reference')
+                if str(prior['metric_definition'])!=op.get('parent_active_conformal_reference',op['continued_conformal_clock'])['sha256']:raise ValueError('The previous principal stage used another reference')
             parent_definition=op['prior_principal_stage']['sha256']
         else:parent_definition=op['original_registered_definition']['sha256']
     else:
@@ -518,17 +522,25 @@ def main():
             if str(z['previous_metric'])!=op['continued_conformal_clock']['sha256']:raise ValueError('Reference identity')
         active_reference=op['cone_definition']['sha256'];parent_definition=active_reference
     raw_clock=clock;raw_reference=active_reference;starting_sigma=None
+    def recover_conformal(record):
+        with load_npz(src,record) as reference_data:
+            if str(reference_data['previous_reference'])!=raw_reference:raise ValueError('Conformal reference chain changed')
+            knots=reference_data['spline_knots']
+            metric=radialfit.Metric(raw_clock,*reference_data['hard_open_interval_sides'],intervals=len(np.unique(knots))-1)
+            if not np.array_equal(metric.basis.t,knots):raise ValueError('Different conformal support knots')
+            metric.c[:]=reference_data['interior_coefficients']
+            metric.rk=np.unique(np.r_[raw_clock.rk,knots]);metric.L=raw_clock.L;metric.xh=raw_clock.xh
+            return metric
+    inherited_sigma=None
+    if 'parent_active_conformal_reference' in op:
+        inherited_sigma=recover_conformal(op['parent_active_conformal_reference'])
+        if 'accepted_common_conformal_reference' not in op:raise ValueError('The active continuation metric was not specified')
     if 'accepted_common_conformal_reference' in op:
-        with load_npz(src,op['accepted_common_conformal_reference']) as record_metric:
-            if str(record_metric['previous_reference'])!=raw_reference:raise ValueError('Conformal reference chain changed')
-            sides=record_metric['hard_open_interval_sides']
-            knots=record_metric['spline_knots']
-            clock=radialfit.Metric(raw_clock,*sides,intervals=len(np.unique(knots))-1)
-            if not np.array_equal(clock.basis.t,knots):raise ValueError('Different conformal support knots')
-            clock.c[:]=record_metric['interior_coefficients']
-            starting_sigma=clock
-            clock.rk=np.unique(np.r_[raw_clock.rk,knots]);clock.L=raw_clock.L;clock.xh=raw_clock.xh
-            active_reference=op['accepted_common_conformal_reference']['sha256']
+        record_metric=op['accepted_common_conformal_reference']
+        if inherited_sigma is not None and op['parent_active_conformal_reference']['sha256']==record_metric['sha256']:
+            clock=inherited_sigma
+        else:clock=recover_conformal(record_metric)
+        starting_sigma=clock;active_reference=record_metric['sha256']
     sites=[];parents=[]
     for file in op['last_surfaces']:
         with load_npz(src,file) as f:
@@ -537,6 +549,7 @@ def main():
             inherited=f['metric_eigenvalues']
             if starting_sigma is not None:
                 sigma=starting_sigma.B(f['material_x_jet'][0])@starting_sigma.c
+                if inherited_sigma is not None:sigma-=inherited_sigma.B(f['material_x_jet'][0])@inherited_sigma.c
                 inherited=inherited*np.exp(-2*sigma)[:,None]
             parents.append([float(abs(inherited-1).max()),float(abs(f['principal_curvatures']).max())])
     reference,ref_report,ref_values=registered_density(clock)
@@ -565,6 +578,13 @@ def main():
             for key,values in extra.items():definition[key]=np.concatenate((definition[key],values),axis=0)
         distributed=op.get('distributed_normal_field',False)
         normal_fit=None;decomposition=None;distributed_step=None
+        poisson=op.get('poisson_shape',False)
+        if poisson and distributed:raise ValueError('Choose the physical Galerkin field for this stage')
+        if poisson:
+            import r939_correct_the_actual_cartesian_conductivity_residual_by_a_smooth_poisson_field_on_both_registered_material_layouts as spatial_poisson
+            source_knots=np.array([max(.114,world.xh+.003),.147,.183,.231,.298,.378,.472,.575,.680,.775,.852,.914,.957,.986])
+            new_params,poisson_report,operators=spatial_poisson.projection(sites,retained_forms,clock,world.xh,source_knots)
+            definition.update(new_params)
         if distributed:
             import r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates as whole_normal
             new_params,normal_fit=whole_normal.fit_normal(sites,retained_forms,np.linspace(0.,1.,20),9)
@@ -583,6 +603,14 @@ def main():
             den=np.maximum(p,[.05,.06,.014,.005,.006,.008,.012,.02,.03]);doc['initial']=[z['rec'] for z in read]
         ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
         group=dict(centers=ws,initial_curvature_loads=force_reports,recovered_centers=recovered_centers,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
+        if poisson:
+            distributed_step=np.r_[np.zeros(nb-9),np.ones(9),np.zeros(n-nb)]
+            group['poisson']=poisson_report
+            for i,layout in enumerate(model):
+                trial=layout.bank.apply(distributed_step[:nb])
+                operators['unit_jet_change_'+str(i)]=np.linalg.norm(trial-layout.Z,axis=2).max(axis=1)
+                operators['unit_xyz_change_'+str(i)]=np.max(abs(trial[0]-layout.Z[0]),axis=0)
+            group['poisson_operators']=write_obj('cartesian-poisson-projection-'+str(ib)+'.npz',**operators)
         if distributed:
             decomposition,weighted=whole_normal.decompose(sites,retained_forms,clock,basis,[m.bank.normal for m in model])
             distributed_step=np.r_[np.zeros(len(definition['orders'])),weighted['actual_shape_and_label_direction']]
@@ -594,7 +622,7 @@ def main():
             group['strain_fields']=write_obj('distributed-whole-strain-'+str(ib)+'.npz',**weighted)
         doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],strain=decomposition,initial=[z['rec'] for z in read]));record()
         orders=definition['orders']
-        scale=np.r_[np.choose(orders,[.035,.22,.7]),np.full(nb-len(orders),.023),np.full(basis.count[0],.00065),np.full(basis.count[1],.00175)]
+        scale=np.r_[np.choose(orders,[.035,.22,.7]),np.full(nb-len(orders),.85 if poisson else .023),np.full(basis.count[0],.00065),np.full(basis.count[1],.00175)]
         # One complete physical and material variation, independently centered on real traces.
         idx=np.unique(np.linspace(170,len(model[0].q)-200,175,dtype=int));m=model[0];q=m.q[idx];a=m.a[idx]
         vec=scale*np.sin(np.arange(n)*.618+.27);u=m.bank.directions_at(idx)
@@ -659,7 +687,7 @@ def main():
                 step=distributed_step/max(1.,ratio)
                 ep=np.full(len(p),-np.inf)
                 for k,v,J in groups:ep[k]=max(ep[k],float(np.max(v+J@step)))
-                lp=dict(proposal='distributed_full_strain',maximum_unscaled_coefficient_ratio=ratio)
+                lp=dict(proposal='cartesian_poisson_projection' if poisson else 'distributed_full_strain',maximum_unscaled_coefficient_ratio=ratio)
                 if blocks:
                     _,_,gap=finite_supports(blocks,step,n)
                     finite_reports.append(dict(pass_index=0,maximum_excess=gap))
@@ -716,7 +744,7 @@ def main():
             group['iterations'].append(dict(index=it,accepted=accepted,trust=trust,definition=f,linearization=lp,trials=trials))
             emit('step',dict(stage=ib,index=it,accepted=accepted,read=[z['rec'] for z in read],
                              rejected=[t['rejected'] for t in trials]));record()
-            if accepted is not None and distributed:
+            if accepted is not None and (distributed or poisson):
                 count=sum(v['accepted'] is not None for v in group['iterations'])
                 # Coefficients of every accepted step already have individual immutable files.
                 # Also retain a rolling pair of all six spatial and material jets.
