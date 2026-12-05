@@ -473,8 +473,17 @@ root/global完整审bf3215716c115e7ff7535fcfe850f9da021b14e9。复端直接用�
 PF补篇已按expected_sha API推0430ee12d7c2a2d925454a85f5fbd150a7e4fc29；原生push未启动，不称新pull。新的原Hankel已有完整稿，global/root已核，下一步付小惰位的同一双变量核。
 
 
-### 2026-12-05 22:20 UTC — 同一Hankel的真方向信用及持久克隆恢复
+### 2026-12-05 22:18 UTC — 同一Hankel的真方向信用及持久克隆恢复
 
 root/global全文复核5750f232稿：两边binomial换基虽仅有理仍det-one，measure支撑付2N(N−1)；非零初始Hankel证明用Q的首未消矩构造反对角Gram块，避开把任意minor当initial。root改正确能量来源为R97，Δ系数域E(i)及Gaussian整数下界补齐。
 
 22:10公私库已在scratch新路径恢复partial clone并实际pull main，读9cbd870dedc59df31ac0f4b9f8f09ac9af502132、99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159。公根、题面、私根三个blob未变。前一dev/shm clone失效未丢已提交稿。22:07 GitHub API仍403，协调评论缓存，原生git继续。R98 main已推25ca599beab703fb6be0a9f9541f21dcda3c5836。
+
+
+### 2026-12-05 22:20:25 UTC — 两个惯首壳及原有效矩形
+
+root/global全文复核184637e1与6222d557，合并一份证明；核F'(X)、∞处唯一wild branch value、affinoid rational reduction、固定Möbius的Newton pullback。residue公式无除n，边界根参数h中各列首项(−1)^nCy0⁵h^(n+1)保证任意char列独立。明确exact a_ij公式只用原tame-linear GH坐标。
+
+22:18 scratch卷满导致原pull index-pack失败，已提交cd647644和完整bundle保留；只复制本会public clone至有空余内存卷，未删除其他会话文件。重试pull --rebase并成功推caef32b1b5de1616ad052935ea0e1373f95f8452，读75a8dada1d0b998f0b7c8569690874d6b1b95217，公规则/题面blob未变。API评论仍待退避后同步。
+
+22:21运行环境重置使内存卷克隆消失，双GH稿113c564e未确认推送。22:22由仍存scratch克隆fetch核远端仅caef32b1、双GH路径尚无，故从该已发布状态建立本会恢复分支，按相同完整稿重建提交；此次fetch不计新的pull。

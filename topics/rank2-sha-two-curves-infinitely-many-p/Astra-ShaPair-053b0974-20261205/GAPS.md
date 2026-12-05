@@ -321,3 +321,8 @@ s≥4只是doublebad的必要后果，不能把反向解析命题改称两原usu
 ### R98 一条实际外幂与ambient格的区别
 
 binomial基替换仅det-one，不冒称整矩阵。非零初始Hankel由原x_n的非有理性及逐次非退化Gram块扩张得到。direction收益已落在同一代数数上，但其余位费用全部保留，特别小惰阶乘可达N²logN；不能由正方向credit单独推出原principal非零。
+
+
+### R98 双变量障碍的坐标范围
+
+非有理reduction在包含origin与Gauss点的good-reduction affinoid中检验；只从原点Taylor整性推出rational reduction，未假设任意解析延拓都整。固定Möbius项通过near-identity Hensel变换处理，未投影掉其角混合。精确系数价专属R70 tame-linear图，其它平滑图只保prefix格。有限rank窗不等于跨p共同initial det。

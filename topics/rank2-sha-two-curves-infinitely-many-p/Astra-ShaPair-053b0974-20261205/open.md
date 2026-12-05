@@ -441,3 +441,8 @@ V_j已经有有限cover非代数性和原ordinary3/惯4判据；eligible/t0的su
 ### R98 原Hankel信用之后
 
 无穷非零初始D_N及八方向真实divisibility已付。剩余是在同一D_N控制小惯位、nongenerating与marker-split的真实分母；原K的单轴解析不推出K(u(s)+u(t))双轴解析。全外幂分母ideal可由不同minor实现，不得代替D_N的逐位估值。
+
+
+### R98 双轴完整费用
+
+原K的独立双GH首壳已证不可同时meromorphic，固定Möbius改写无效；故不能用两次单轴Cauchy估计免掉小惯成本。真4-sector矩形已给有效rank，但该local minor依q，下一输入须作用于同一global algebraic minor或原principal，而非合并这些不同局部选择。

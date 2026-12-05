@@ -321,3 +321,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R98 补篇 — 同一真Hankel行列式的八方向收益
 
 [完整证明](results/R98-supplement-one-actual-hankel-minor-and-the-direction-credit.md)。D_N=det(binomial(i+j,i)k_(i+j))在无穷N非零；真ℓ² measure support用两次有理det-one binomial换基给每个方向vℓD_N≥2N(N−1)，没有漏掉阶乘。复端上界log(2/R)与同一product formula要求其它位至少[2Σlogℓ−log(2/R)−o(1)]N(N−1)母数。原h_n分子在q>2N仍保留；小惯位可付½N²logN，故收益未定位到principal或marker-split。一次Δ的反向ℓ支仅1，平均3/2，系数域取E(i)。
+
+
+### R98 补篇 — 双变量首壳的真障碍与有效秩窗
+
+[完整证明](results/R98-supplement-the-two-variable-inert-shell-and-an-effective-rank-window.md)。任大惯q，原K_b(u(s)+u(t))在两个闭首壳的好affinoid不可能meromorphic，独立于s_q与生成条件；固定Möbius分母亦不能改进。原4-tame reduction满足F(x)=F(y)+F(z)，H0=Cx⁴(1−ax^(q+1))；由F唯一branch value及x⁵恢复证明非有理。所有deep coefficient tails无限秩。更对每列余类r、N列j=r+(s−1)M，给≤(2M−1)L+M+4+M⌊L/(q−1)⌋的实际行窗和精确minor价。无除n的residue公式跨char q，未宣称same initial minor逐p取到。
