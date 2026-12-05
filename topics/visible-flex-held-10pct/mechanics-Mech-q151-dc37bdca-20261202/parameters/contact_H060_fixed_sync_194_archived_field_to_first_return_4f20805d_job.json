@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-sync-own-i9-through-first-return",
+  "script": "contact_H060_measured_first_return_from_complete_archive_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_sync_194_archived_field_to_first_return_4f20805d.json",
+    "--plan-sha256",
+    "fbbb7b7daa9e25ff92976f23e5ea89a1c82aa5f790e3ab69c685e9c92998cf41",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}
