@@ -285,6 +285,19 @@ def compact_publication(task, root, source, receipts):
             subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
             staged = git(root, "write-tree").decode().strip()
             after = sum(item["bytes"] for item in tree(root, staged, relative).values())
+    if after > 194000000:
+        from archive_free_phase_iterations_4f20805d import compact as compact_iterations
+        iterations = compact_iterations(task, root, source, target, current, linked)
+        if iterations:
+            status = receipts/"archived_prior_manifests_4f20805d.json"
+            notice = json.loads(status.read_bytes()) if status.exists() else dict(
+                source_commit=source, retained_current_manifest=target, selected_count=0,
+                removed_original_bytes=0, tracked_directory_before_bytes=before)
+            notice["closed_free_phase_iterations"] = iterations
+            status.write_bytes(dump(notice))
+            subprocess.check_call(["git", "add", "--", status.relative_to(root).as_posix()], cwd=root)
+            staged = git(root, "write-tree").decode().strip()
+            after = sum(item["bytes"] for item in tree(root, staged, relative).values())
     print(json.dumps(dict(archived_manifests=len(remove), archived_prior_phase_summaries=summaries,
                           tracked_before=before, tracked_after=after)))
     if after >= 200000000:

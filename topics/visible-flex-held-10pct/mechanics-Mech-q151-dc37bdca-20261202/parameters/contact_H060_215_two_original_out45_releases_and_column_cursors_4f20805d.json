@@ -1,0 +1,63 @@
+{
+  "reader": "8613ba068de49cb115e8d9f9af42b8c3f5bac810e87c08c791ff336683d0ad1e",
+  "cases": {
+    "waist": {
+      "hand": "waist",
+      "original_request": [
+        "parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+        "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762"
+      ],
+      "original_job": [
+        "parameters/contact_H060_one_release_from_actual_out45_4f20805d_waist_job.json",
+        "bbaba838639ce94ad8289ba2ffd7b3bf4aa5aa83b3e6639634efae307fb4bff1"
+      ],
+      "original_entry": [
+        "scripts/contact_H060_one_release_from_actual_out45_4f20805d.py",
+        "1fd29d32d4a6018009b3ef7e60b0889d800a60711fbb3a1d8f3afb3c8919e8af"
+      ],
+      "archive": {
+        "run_id": 47544353611,
+        "job_id": 145749536663,
+        "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694",
+        "archive_id": 15951983084,
+        "archive_name": "q151-extension-47544353611-1-contact-H060-fixed-free-held-out45-from-A-release-waist",
+        "archive_bytes": 1418896,
+        "archive_sha256": "9aa1e92db7ee9e39a60480fea9062b5823c93c6ed0970c1ef14bf8a8e0159f1f"
+      },
+      "read_sources": {
+        "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+        "contact_source_releases_measured_4f20805d.py": "3562847915e29f1de764cf894dd5791da460af4c01eb37de585c4aff5f1bd1ae",
+        "contact_source_release_measured_control_4f20805d.py": "81d7ba1421d3936244e082db5cc852ba9afda9a773391c6adde5216c6186b281"
+      }
+    },
+    "polar": {
+      "hand": "polar",
+      "original_request": [
+        "parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+        "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762"
+      ],
+      "original_job": [
+        "parameters/contact_H060_one_release_from_actual_out45_4f20805d_polar_job.json",
+        "ce8bdc7058bd7558886d3676880d769a15aac8cbb97b1fb60aba8f6554578c2d"
+      ],
+      "original_entry": [
+        "scripts/contact_H060_one_release_from_actual_out45_4f20805d.py",
+        "1fd29d32d4a6018009b3ef7e60b0889d800a60711fbb3a1d8f3afb3c8919e8af"
+      ],
+      "archive": {
+        "run_id": 47544353611,
+        "job_id": 145749536594,
+        "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694",
+        "archive_id": 15954597632,
+        "archive_name": "q151-extension-47544353611-1-contact-H060-fixed-free-held-out45-from-A-release-polar",
+        "archive_bytes": 148907391,
+        "archive_sha256": "f6abe6118dc1adeb8ef73d26ee6db916e64357223f42b3a38e58728a0170d2fa"
+      },
+      "read_sources": {
+        "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+        "contact_source_releases_measured_4f20805d.py": "3562847915e29f1de764cf894dd5791da460af4c01eb37de585c4aff5f1bd1ae",
+        "contact_source_release_measured_control_4f20805d.py": "81d7ba1421d3936244e082db5cc852ba9afda9a773391c6adde5216c6186b281"
+      }
+    }
+  }
+}

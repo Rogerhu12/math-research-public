@@ -933,3 +933,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ### 224：本场细角步与材料方向
 
 [本批复现](notes/reproduction_batch224_4f20805d.md)列六项准确CLI、四半幅纯接收器及原完整工件。三个145控制各沿自己的实际细步前驱；D150保持自己的缩放与参考矩阵。两折点原档只读，60°只续真实源块，H080原同场独立源按实际游标保存。旧诊断由登记Git逐字恢复。
+
+### 225：原场来源与共同零幅
+
+[本批复现](notes/reproduction_batch225_4f20805d.md)列三接收器和六项准确作业。H080细步从自身真70°逐点走；H060先补三个独立读数，再续65°之后实际前驱。双松手读取原完整档及真正停止位置。定幅路径只补本场材料方向，同场全梯度按原SHA复用；零幅场在共同C=S=0空间求解，再按五角实际投影。全部新原件、参数、规则刷新及实际容量见[来源收据](results/source_receipts/public_batch_225_sources_4f20805d.json)。

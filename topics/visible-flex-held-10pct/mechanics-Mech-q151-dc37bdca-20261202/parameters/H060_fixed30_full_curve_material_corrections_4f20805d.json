@@ -1,0 +1,116 @@
+{
+  "degree": 30,
+  "h_mm": 0.6,
+  "priority": [
+    13,
+    11,
+    1,
+    23,
+    6,
+    18,
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22
+  ],
+  "model_reference": [
+    "parameters/H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.json",
+    "897f1770fb95865ac1d63da31902cd6c0a605a058da4a07d1615da01f8708a71"
+  ],
+  "curve_table": [
+    "results/H060_L2_fixed_125_4f20805d.csv",
+    "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+  ],
+  "original_zero_connections": [
+    "results/free_shell_H060_L2_five_actual_terminal_zero_connections_4f20805d.json",
+    "30b2d32e21859509ad66bc34a910169c184ddd359dbae16e4448609fe0d8ada8"
+  ],
+  "operators": {
+    "amplitude_H060_fixed_curve_archived_source_fields_4f20805d.py": "2920f2ffed7ed2fd03ede561fea2ed504bcf80ce23b5bf72dcd5255a1234ac69",
+    "amplitude_H060_fixed_curve_shared_material_work_4f20805d.py": "fffbd90e8f868aaa6fd22ab0c50ee3976d92082ecab1a65a6a1ce8afb726716f",
+    "amplitude_H060_fixed30_full_curve_material_corrections_4f20805d.py": "51ca5bcb4ced2f18a02f3c2c19a2cb08bd42da88cfadb7b445af147eae365c14",
+    "amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py": "67acafa10d019f2aea8328daafed9e1701268579f07aec51b69ee35bcf1d77e6",
+    "amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py": "9cb0885bc776f7469c56ebd13a1204f977548aba0efcb21599a78019e0ad523b",
+    "amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
+    "amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+    "amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "amplitude_H060_signed_L2_path_segments_4f20805d.py": "2d2d4020f157fd693806053a36bd6be63f3007dea48c8078d4c75bb5110a9482",
+    "amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "read_H080_measured_return135_through_last_original_control_4f20805d.py": "2264335917fdb09a17e535d97bc9ec1424a1c63e188e1b43101bfc5a6c2beb7f"
+  },
+  "original_segments": [
+    {
+      "receipt": [
+        "results/free_shell_H060_original48_L2_high_amplitude_intervals_received_4f20805d.json",
+        "95f85f21e66792b57e98eb127f7afe2f82f2d8ea756cc4f485397f090c83cc19"
+      ],
+      "summary_sha256": "dff7badefb8ab55d6c8f2d9eeb982e68da77b0dd441187e4e39ae80eb5ccf2d6",
+      "run_id": 47106720222,
+      "source_commit": "bbcdbeb25cdf2901a58e8b906116fa2fedcd56ff",
+      "archive_name": "q151-extension-47106720222-1-H060-L2-high-amplitude-source-bank-restored",
+      "archive_id": 15720939329,
+      "archive_bytes": 603525,
+      "archive_sha256": "db6f728ad63d8ef7cf293c7fa58f2aa8fa9208606c0f50aab86e8356d8a3f611"
+    },
+    {
+      "receipt": [
+        "results/free_shell_H060_original48_L2_interiors_phase_received_4f20805d.json",
+        "516ca58196ba9db71ce91f0c7e45cfadeda7665fee3fbb83c4f80369a791f254"
+      ],
+      "summary_sha256": "410935d707bd119eae45a1548621ddd63c532786987cd37477869b974ac51455",
+      "run_id": 47106720222,
+      "source_commit": "bbcdbeb25cdf2901a58e8b906116fa2fedcd56ff",
+      "archive_name": "q151-extension-47106720222-1-H060-L2-interiors-phase-source-bank-restored",
+      "archive_id": 15726146314,
+      "archive_bytes": 825092,
+      "archive_sha256": "e66081866fbe5b6d74ad514d3b63b136155a3f5bbd3d9c901ac8280b3558fc2e"
+    },
+    {
+      "receipt": [
+        "results/free_shell_H060_original48_L2_from_i1_a0_a30_a60_received_4f20805d.json",
+        "c7ba6d416a2e5bfb83aafc87892f546a84c188c9dcd44802ef03e4b768ebcf70"
+      ],
+      "summary_sha256": "19e76cc4b87373e2c62123718656364ddc454e5cf313b58bb58c435136290068",
+      "run_id": 47114020726,
+      "source_commit": "901854f041e1de98959391078257000ba3806681",
+      "archive_name": "q151-extension-47114020726-1-H060-L2-fixed-from-i1-a0-30-60",
+      "archive_id": 15734473401,
+      "archive_bytes": 2221112,
+      "archive_sha256": "5ecd18693e34682e9e417d53eb87a47398776faf5742ea4504a51269279fa821"
+    },
+    {
+      "receipt": [
+        "results/amplitude_H060_a0_30_actual_L2_from_interiors_tail_4f20805d.json",
+        "fa312d16b3805d4f7f369c9409fe5772629e1e9fb93662148c1611c649038c91"
+      ],
+      "summary_sha256": "a829e7de80b8340d847b36871326807da1fcfc9d5c153d326fe310b1c192b750",
+      "run_id": 47125504537,
+      "source_commit": "adb672e833a100ee6672804b694cc7bc2d9abcb7",
+      "archive_name": "q151-extension-47125504537-1-H060-L2-fixed-from-interior-a0-30",
+      "archive_id": 15739233000,
+      "archive_bytes": 1572421,
+      "archive_sha256": "d5533749744dc34432011e12ba1dbfd16d4b32a574ea506801b2d0a0ad410576"
+    }
+  ],
+  "canonical_zero_comparison": {
+    "path": "results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json",
+    "bytes": 45742,
+    "git_blob": "e95bca7865fb90f2585a71c695ae1e0ddd6e1bf2"
+  }
+}

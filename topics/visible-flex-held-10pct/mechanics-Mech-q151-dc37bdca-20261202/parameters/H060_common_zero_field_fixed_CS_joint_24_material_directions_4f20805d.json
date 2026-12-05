@@ -1,0 +1,64 @@
+{
+  "h_mm": 0.6,
+  "fixed_controls": [
+    "C",
+    "S"
+  ],
+  "material_angles_deg": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+  "original_zero_plan": [
+    "parameters/amplitude_H060_phase45_actual_active_correction_4f20805d.json",
+    "0757c8dbb2f945aa3c1e5cb908ca9abdf8d31fe2655f28928723d985fbf00321"
+  ],
+  "original_zero_manifest": {
+    "path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/run.json",
+    "ref": "9506bbf6b4ff0d62a6f4ee6aa9a4f8ae5750c96f",
+    "bytes": 5218,
+    "sha256": "1150cb2156f3601efa4c2d73dea60d8c0ec3042103c9d16604552145fb85334b"
+  },
+  "original_zero_archive": {
+    "id": 15707879642,
+    "bytes": 169807,
+    "sha256": "d5254ec1c1426c648c4f78e1a227c6543ca9f40b51b403006972cae8679aba62"
+  },
+  "joined_model_reference": [
+    "parameters/H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.json",
+    "897f1770fb95865ac1d63da31902cd6c0a605a058da4a07d1615da01f8708a71"
+  ],
+  "five_actual_connections": [
+    "results/free_shell_H060_L2_five_actual_terminal_zero_connections_4f20805d.json",
+    "30b2d32e21859509ad66bc34a910169c184ddd359dbae16e4448609fe0d8ada8"
+  ],
+  "original_curve": [
+    "results/H060_L2_fixed_125_4f20805d.csv",
+    "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+  ],
+  "operators": {
+    "amplitude_H060_fixed_curve_archived_source_fields_4f20805d.py": "2920f2ffed7ed2fd03ede561fea2ed504bcf80ce23b5bf72dcd5255a1234ac69",
+    "amplitude_H060_fixed_curve_shared_material_work_4f20805d.py": "fffbd90e8f868aaa6fd22ab0c50ee3976d92082ecab1a65a6a1ce8afb726716f",
+    "amplitude_H060_fixed30_full_curve_material_corrections_4f20805d.py": "51ca5bcb4ced2f18a02f3c2c19a2cb08bd42da88cfadb7b445af147eae365c14",
+    "amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py": "67acafa10d019f2aea8328daafed9e1701268579f07aec51b69ee35bcf1d77e6",
+    "amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py": "9cb0885bc776f7469c56ebd13a1204f977548aba0efcb21599a78019e0ad523b",
+    "amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
+    "amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+    "amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "amplitude_H060_signed_L2_path_segments_4f20805d.py": "2d2d4020f157fd693806053a36bd6be63f3007dea48c8078d4c75bb5110a9482",
+    "amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "read_H080_measured_return135_through_last_original_control_4f20805d.py": "2264335917fdb09a17e535d97bc9ec1424a1c63e188e1b43101bfc5a6c2beb7f",
+    "amplitude_H060_fixed_zero_meeting_fields_4f20805d.py": "eebdc454fb5c73fb064048363d4a4dfa01e307e02680d92eb4b3e73f591ff6b2",
+    "amplitude_H060_phase_release_G5_fields_4f20805d.py": "0c61ead5895ecd01a3275e8f7f7a39983b26770b6b25dc2d64650a3a752ea8bc",
+    "amplitude_H060_phase45_actual_active_correction_4f20805d.py": "303fbc8872acc7528b77d373c9875143ea102cbbe737b0fb517a8ae77798c815",
+    "amplitude_phase45_signed_active_inputs_4f20805d.py": "68c18d2d5a431d43c2834dffe8a1f0b7b36a1c7706d7d0f427e342ec7c576485",
+    "amplitude_branch_source_levels_4f20805d.py": "411972cf1982ed8d0f99c7de9aeb801e638cbb223b489d15ccd72c2e3b82430e",
+    "amplitude_H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.py": "71e021063efd534d1280b177056bb311b6d3da81e7e397fe50282c26e9547c0b"
+  }
+}

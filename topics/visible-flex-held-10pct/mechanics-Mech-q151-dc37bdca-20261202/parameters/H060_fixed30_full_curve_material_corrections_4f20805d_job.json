@@ -1,0 +1,20 @@
+{
+  "name": "H060-fixed30-actual-25-controls-shared-material-sources-and-corrections",
+  "script": "amplitude_H060_fixed30_full_curve_material_corrections_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_fixed30_full_curve_material_corrections_4f20805d.json",
+    "--plan-sha",
+    "90f3baed308fabe620c22967d8edcd1a05579936165c97a59ae48cbd9beff1dc",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}

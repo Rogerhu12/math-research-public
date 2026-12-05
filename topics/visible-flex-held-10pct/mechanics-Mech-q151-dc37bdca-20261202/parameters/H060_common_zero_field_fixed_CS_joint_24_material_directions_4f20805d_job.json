@@ -1,0 +1,20 @@
+{
+  "name": "H060-common-zero-joined-material-field-five-rotated-actual-controls",
+  "script": "amplitude_H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d.json",
+    "--plan-sha",
+    "0771b673d4d82871a5b752da52efc5a13fd0074619dd6f20d1467226711c2a1b",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}

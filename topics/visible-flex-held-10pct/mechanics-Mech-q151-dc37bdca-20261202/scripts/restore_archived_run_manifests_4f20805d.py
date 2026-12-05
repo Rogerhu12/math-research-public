@@ -17,6 +17,7 @@ def main():
         ("archived_completed_progress_bodies_4f20805d.json", "q151-exact-git-progress-recovery-v1", "progress.json"),
         ("archived_completed_fold_block_indexes_4f20805d.json", "q151-exact-git-fold-block-index-v1", "index.json"),
         ("archived_old_held_ritz_summaries_4f20805d.json", "q151-exact-git-held-ritz-summary-v1", "ritz_summary.json"),
+        ("archived_free_phase_iterations_with_retained_points_4f20805d.json", "q151-exact-git-retired-free-phase-iterations-v1", "retired_free_iteration"),
         ("archived_prior_history_restorations_4f20805d.json", "q151-exact-git-history-restoration-v1", "restoration.json"),
         ("archived_prior_boundary_replay_receipts_4f20805d.json", "q151-exact-git-boundary-replay-v1", "receipt.json"),
         ("archived_prior_cache_and_closed_point_diagnostics_4f20805d.json", "q151-exact-git-superseded-cache-and-accepted-progress-v1", "prior_case_diagnostic"),
@@ -27,6 +28,7 @@ def main():
         ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
         ("archived_superseded_partial_sweep_plots_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_positive_amplitude_plots_and_first_33_controls_after_complete_curves_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
+        ("archived_provisional_H060_K17_render_figures_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_free_orientation_prefix_plots_after_complete_returns_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_completed_grip_replays_and_phase_plot_records_4f20805d.json", "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1", "completed_output_record"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
@@ -72,6 +74,13 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "retired_free_iteration":
+            parts = name.parts
+            matches = (len(parts) == 8 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                       and parts[3].startswith("extension-1-") and parts[4:6] == ("output", "points")
+                       and len(parts[6]) == 9 and parts[6].startswith("cycle_") and parts[6][6:].isdigit()
+                       and int(parts[6][6:]) <= 144 and int(parts[6][6:]) not in (5, 6)
+                       and parts[7] == "progress.json")
         if member == "path_summary.json" and item.get("kind") == "hash_only_restoration_ledger":
             from archive_prior_phase_summaries_4f20805d import RESTORATION_LEDGER
             expected = RESTORATION_LEDGER.get(item["path"])
@@ -82,7 +91,14 @@ def main():
                           and parts[2].isdigit() and parts[3].startswith("extension-1-")
                           and parts[4] == "output")
             run_id = int(parts[2]) if own_output else 0
-            if item["kind"] == "native_grip_resume":
+            if item["kind"] == "original_provisional_H060_K17_plot":
+                matches = (parts[:-1] == ("results", "runs", "46957360340",
+                                          "extension-1-render-H060-K17-provisional-free-paths", "output", "figures")
+                           and name.name in ("free_amplitude_energy_4f20805d.png",
+                               "free_amplitude_partition_H150_h0p6_4f20805d.png",
+                               "free_barrier_ratio_4f20805d.png", "free_fold_resolution_4f20805d.png",
+                               "free_phase_cycle_4f20805d.png"))
+            elif item["kind"] == "native_grip_resume":
                 matches = (own_output and 46978155586 <= run_id <= 47149935428
                            and parts[3].startswith(("extension-1-contact-", "extension-1-resume-contact-"))
                            and parts[5:] == ("contact_resume.json",))
@@ -277,7 +293,7 @@ def main():
             if not verify(item, member):
                 raise ValueError("Restoration did not produce the original body")
         restored += len(items)
-        restored_progress += sum(member == "progress.json" for _, member in items)
+        restored_progress += sum(member in ("progress.json", "retired_free_iteration") for _, member in items)
         restored_indexes += sum(member == "index.json" for _, member in items)
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
