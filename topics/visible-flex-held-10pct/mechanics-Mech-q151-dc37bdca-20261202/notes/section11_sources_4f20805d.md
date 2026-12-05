@@ -334,3 +334,13 @@ M7的27.01%属于该空间；嵌入M9后，旧鞍、井均有可行下降方向�
 H150/.6软指同步去25°的幅比1.09175，壳能.00106039 J、总势.00205345 J；20°最佳方位−1.109°、材料面积加权RMS .27614 mm，改用规定−20°为2.44535 mm。H150/.8固定指距、下极自由去40°，每指开口11.75497 N，世界合力模11.99934 N，压力标量积分12.01515 N；上矩+.299601 N·m，下矩为零。幅比1.31221，谐波方位−12.110°、最佳全场方位−12.115°；最佳参考的RMS为1.40115 mm，规定−40°参考为4.16121 mm。40°两独立源余力为3.009×10⁻⁶及3.021×10⁻⁶，本普通驻点未测谱。
 
 [软指同步前六点](../results/contact_H060_soft_sync_188_accepted_first_return_prefix_4f20805d.json) · [固定／自由前九点](../results/contact_H080_fixed_free_188_accepted_first_return_prefix_4f20805d.json)
+
+### 完整145点去返曲线
+
+完整145点的[瓣幅](../results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/amplitude_vs_orientation.png)、[膜能、弯能与总能](../results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/energies_vs_orientation.png)、[驱动矩与三面应变](../results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/torque_and_strains_vs_orientation.png)均含去程和返程。
+
+### 30°同支鞍与60°原弦的可分辨范围
+
+H150在30°、厚.00365 mm时，从原中间场接到低幅鞍 $C=5.7704671901$ mm，局部位置分辨量.00349754 mm。G5的4648维固定截面最低特征值+.000432405，消去截面自由度后径向刚度−.267425 µN/mm，鞍点能量1.113568789×10⁻⁸ J。高幅支的第三次截面校正已完成G3，G5保有480/556个积分块，本厚势差尚无数值。
+
+60°、厚.00190899119 mm的原仿射井固定末弦系数.1682177821。释放该坐标时，单向功G3/G5为−4.69960/−4.75068×10⁻¹⁸ N·mm，按本方向约6.08×10⁻¹⁴ mm的面积加权位移RMS归一后分别为−7.7249/−7.8043×10⁻⁵。两积分均从模型半径 $q=10^{-9}$ 起算，北极三个探针均在其内侧。探针读出的二阶导数不能判定积分域上的弦独立性；全空间下降与近满幅井仍待分辨。[同支鞍、放弦功与探针数据](../results/source_receipts/a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.json) · [原仿射支两源切线](../results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json) · [60°三截面](../results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)

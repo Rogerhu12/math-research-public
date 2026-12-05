@@ -638,7 +638,7 @@ $h_c(\alpha)$ 为近满幅亚稳井与邻鞍合并的厚度。严格等距 $F_\a
 
 M7→M9的30°、45°折点幅值差<.08%，折点厚度却差约35%。增广24个材料方向后仍有下降方向。
 
-K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN。更薄时，30°、45°、90°在各自厚度的三个定幅截面上均依次测得正、负、正的幅反力。30°、.00365 mm的两处反力换号区间尚待接到实际井、鞍。[三个方位的原幅值、两源反力及60°对照](notes/section11_sources_4f20805d.md#定幅截面与位移空间的对照)
+K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN。更薄时，30°、45°、90°在各自厚度的三个定幅截面上均依次测得正、负、正的幅反力。30°、.00365 mm从中间场实接鞍点 $C=5.770467$ mm，G5能量1.113569×10⁻⁸ J、径向刚度−.267425 µN/mm。高幅端仍在校正，本厚势垒待定。[三个方位的原幅值、两源反力及60°对照](notes/section11_sources_4f20805d.md#定幅截面与位移空间的对照)
 
 90°的K65/M9增广空间中，两源局部折点位于 $h=.00226361$ mm、$C=7.55584$ mm，厚度的线性分辨区间为.00226259–.00226464 mm。所问.1–.8 mm壁厚相当于该局部中心的44.2–353倍。45°增广空间的同场两源折点中心为 $h=.00304749$ mm、$C=7.36955$ mm，厚度线性分辨区间.00304536–.00304962 mm。两例均待厚侧／薄侧和相邻位移空间核验。[45°同场折点](results/source_receipts/a45_measured_coupled_finite_space_fold_center_4f20805d.json) [中心和误差估计](results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json)
 
@@ -651,7 +651,7 @@ K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN
 | [90°，.00218](results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) | 6.99249／8.05287 | −.20474／+.29751 | 4.44863×10⁻¹¹ | .54964%，−.22287 | .54964%，−.22287 |
 | [45°，.00285](results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) | 6.60627／8.07642 | −.31214／+.49876 | 1.35542×10⁻¹⁰ | .74948%，−.17149 | 1.33434%，−.30531 |
 
-两处定幅截面均正定，局部减薄均使 $R$ 上升。60°、.001909 mm，保持原弦系数.1682177821的仿射支接得受限近满幅井，$C=8.594315$ mm，径向刚度+.88497 μN/mm。固定$C,S$的3736维截面正定；第3745个弦方向在自然度量下的独立分量尚未辨清，解除弦约束后的局部稳定性与本厚势垒待测。[定厚仿射支与两源切线](results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json) · [60°三截面](results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
+两处定幅截面均正定，局部减薄均使 $R$ 上升。60°、.001909 mm，固定原弦系数.1682177821的仿射支在 $C=8.594315$ mm有受限井，径向刚度+.88497 μN/mm，固定 $C,S$ 的3736维截面正定。释放原弦时两源单向虚功约−4.7×10⁻¹⁸ N·mm。该方向的面积加权位移RMS仅6.1×10⁻¹⁴ mm，辨出二阶导数的北极探针落在积分域外，故完整允许方向上的稳定性及势垒仍未确定。[30°鞍与60°放弦实测](results/source_receipts/a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.json)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
@@ -738,7 +738,7 @@ H150/.1去5°的W1→W2经向最大差.559%。加入两原场的可行连线方�
 
 ![H150、0.6 mm固定F5空间中按5°步长从0°到180°再回到0°的实测瓣幅](results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history_figures/amplitude_vs_orientation.png)
 
-完整145点的[瓣幅](results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/amplitude_vs_orientation.png)、[膜能、弯能与总能](results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/energies_vs_orientation.png)、[驱动矩与三面应变](results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/torque_and_strains_vs_orientation.png)均含去程和返程。
+[完整145点去返曲线](notes/section11_sources_4f20805d.md#完整145点去返曲线)给出瓣幅、分能、驱动矩和三面应变。
 
 ### 11.7 极片整体规范下的幅值路径与方位响应（c813950b）
 

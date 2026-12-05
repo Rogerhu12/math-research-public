@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "publication": "eebc30d22dad4d0b5931b4d482bd307f0b8ce561",
+      "directory": "results/runs/47524046145/extension-1-a30-read-same-middle-measured-well-and-saddle-from-both-original-archives",
+      "run_id": "47524046145",
+      "job_id": 145686488869,
+      "case": "a30-read-same-middle-measured-well-and-saddle-from-both-original-archives",
+      "source": "d616cbeef30a5b180e65e03300c93417df0c8b54",
+      "archive_id": 15934703921,
+      "archive_sha256": "7a13b1247133921e3cdc27ade3ff4f50cd65842448644c0dcb64c950aa0d5d40",
+      "archive_bytes": 9182,
+      "manifest": [
+        2050,
+        "500707bb3693ba92754b7655373aa233f9508d6def38a1e894c7fba6a8adc56a"
+      ],
+      "files": {
+        "actual_30deg_connected_saddle.json": [
+          15211,
+          "db5f5ed8ea29b3b16e9e2fae395fce8c0be8590ad3772496de0bc698480fba88"
+        ],
+        "actual_30deg_connected_minimum.json": [
+          9558,
+          "c3a91c9a31add6931867f0d578842893ebbf8a2c9105193eb581dc7f6225139d"
+        ],
+        "two_original_30_degree_branches.json": [
+          1439,
+          "02e044402c1e214a5c664e41d5e46db83511ce2c15964c0b2694068cc5be3285"
+        ]
+      }
+    },
+    {
+      "publication": "0d379b9f14974ac3cc5931f7317a39f596c52f59",
+      "directory": "results/runs/47522775808/extension-1-a60-existing-minimum-original-chord-geometric-rank-and-source-work",
+      "run_id": "47522775808",
+      "job_id": 145682599358,
+      "case": "a60-existing-minimum-original-chord-geometric-rank-and-source-work",
+      "source": "d67ffc632b4a14f833d80e755c8ddc01958814ad",
+      "archive_id": 15934683536,
+      "archive_sha256": "ff77202de410b279351490cf5ab5bb9252a11c24c66d2a6b1d713bef9635a213",
+      "archive_bytes": 14062465,
+      "manifest": [
+        11689,
+        "6dd3403bf36ca2dd4304634f88bb6f51a7153073a9bb32613d807e1081353b79"
+      ],
+      "files": {
+        "actual_minimum_released_chord.json": [
+          24861,
+          "9e90367388f2dd34ce26f50d7ffffde6a2956ad10969f7461c1a3f8a279808af"
+        ],
+        "registered_chord_field.json": [
+          3344,
+          "f492b32a10b6151c0ee4804929d171329d26279b032c96222557e92a5033dd71"
+        ],
+        "identity.json": [
+          173,
+          "f7e16479cfa62dcd5302b731880afddafc11085d72d5783233cf6c32c0da6e1d"
+        ]
+      }
+    }
+  ]
+}

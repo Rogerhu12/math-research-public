@@ -861,3 +861,7 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 批次204：保留原场的两侧与空间核验
 
 [复现204](notes/reproduction_batch_204_4f20805d.md)列出四个任务的精确脚本/参数/哈希，以及三个不重积分的原读数汇集命令。先运行既有恢复入口，按归档目录校验并恢复26件原详细记录；不把它们当成新计算。M11仅更正输出路径，45°两侧直接使用原折点的G5场和完整源块。[204输入清单](results/source_receipts/public_batch_204_inputs_4f20805d.json)绑定全部新增文件、原工件和仓库容量核验。
+
+### 批次205：实际前缀和积分游标的继续
+
+[复现205](notes/reproduction_batch_205_4f20805d.md)给出两握持原ZIP、30°高井480/556块、.1低幅30°迭代95的继续命令。原位形、模型、梯度及接触序列均校验后才推进；不复算已接受节点。另有只读汇集器重放30°已测鞍及60°原场的单向功，不把未分辨方向称为已发生失稳。[输入清单205](results/source_receipts/public_batch_205_inputs_4f20805d.json)含参数、源文件与原数值校验。

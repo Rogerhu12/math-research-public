@@ -1,0 +1,28 @@
+{
+  "name": "contact-H020-soft-sync-real-i4-G5-material-carry-to-first-return",
+  "script": "contact_190_compliant_chronological_archives_to_measured_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+    "--registration-sha256",
+    "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H020_soft_sync_190_original_archive_to_first_return_4f20805d.json",
+    "--resume-sha256",
+    "afb9efd9fec69d416e7924d6dd20c60d4bed71550690c14728e75c6f6df747ad"
+  ]
+}

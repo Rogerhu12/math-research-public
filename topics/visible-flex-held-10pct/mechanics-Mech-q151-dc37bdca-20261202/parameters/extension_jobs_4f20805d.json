@@ -1,10 +1,66 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 204: resume the two original M11 branches after fixing only their report-path construction; continue the measured 45-degree finite-space fold on its 0.99 and 1.01 thickness sides. Restore all original fields and completed source blocks. Publish measured first-phase/half-amplitude and fold receipts without recomputing their accepted solutions. Preserve original held histories for subsequent continuation.",
+  "purpose": "Extension 205: prioritize the actual H020 compliant/synchronous and H080 compliant/free held histories from their own official original archives after publication-cap stops; continue the 30-degree high root from its original G5 block 480/556 and H010 low30 joint material field from its own iteration 95, gradient and inverse. Preserve accepted physical states and original chronology. Report the measured 30-degree saddle and unresolved numerical scale of the 60-degree released chord.",
   "jobs": [
     {
-      "name": "a90-M11-minimum-measured-middle-original-blocks-correct-report-path",
-      "script": "fold_a90_M11_role_report_path_from_original_middle_4f20805d.py",
+      "name": "contact-H020-soft-sync-real-i4-G5-material-carry-to-first-return",
+      "script": "contact_190_compliant_chronological_archives_to_measured_return_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+        "--registration-sha256",
+        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_soft_sync_190_original_archive_to_first_return_4f20805d.json",
+        "--resume-sha256",
+        "afb9efd9fec69d416e7924d6dd20c60d4bed71550690c14728e75c6f6df747ad"
+      ]
+    },
+    {
+      "name": "contact-H080-soft-free-real-i10-G5-material-carry-to-first-return",
+      "script": "contact_190_compliant_chronological_archives_to_measured_return_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+        "--registration-sha256",
+        "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_free_190_original_archive_to_first_return_4f20805d.json",
+        "--resume-sha256",
+        "32f9c033faf1e0193effb776c58b552c4a246772e38945c9a0c39a214539f425"
+      ]
+    },
+    {
+      "name": "a30-connected-high-minimum-after-two-sections-G5-block480",
+      "script": "fold_a30_high_root_from_measured_G5_480_of_556_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,16 +69,16 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_a90_M11_continue_shared_middle_minimum_4f20805d.json",
+        "parameters/fold_a30_high_amplitude_connected_root_from_measured_slopes_4f20805d.json",
         "--request-sha",
-        "3e9d6ce7b802b36664aa43f30aa01db0d164cd6f4198ddb25d4e9ce0fb5c5782",
+        "4b7564957b233f2caf5025e26ea4d389d71926f9489358f4860029127b1a0bc1",
         "--minutes",
         "264"
       ]
     },
     {
-      "name": "a90-M11-saddle-measured-middle-original-blocks-correct-report-path",
-      "script": "fold_a90_M11_role_report_path_from_original_middle_4f20805d.py",
+      "name": "H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient",
+      "script": "amplitude_H010_one_low30_joint_field_from_actual_iteration95_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -30,48 +86,14 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_M11_continue_shared_middle_saddle_4f20805d.json",
-        "--request-sha",
-        "80cb87e7eca6d6906f14839cce37bb1e97c362e7a0963ac070d5ff74ec779a75",
+        "--plan",
+        "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+        "--plan-sha",
+        "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647",
         "--minutes",
-        "264"
-      ]
-    },
-    {
-      "name": "a45-measured-fold-099-wall-minimum-and-conditional-flanks",
-      "script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a45_positive_neighbor_thinner_from_measured_center_4f20805d.json",
-        "--request-sha",
-        "05b06e3f49452f3eee4c58132986c14cec280249fa9f87b779136de1a174e91a",
-        "--minutes",
-        "264"
-      ]
-    },
-    {
-      "name": "a45-measured-fold-101-wall-minimum-and-conditional-flanks",
-      "script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a45_positive_neighbor_thicker_from_measured_center_4f20805d.json",
-        "--request-sha",
-        "884adade79d276724b48af1982b9d8d76ba0c32bdd83c7b996339b77569e46f0",
-        "--minutes",
-        "264"
+        "266",
+        "--max-steps",
+        "200"
       ]
     }
   ]
