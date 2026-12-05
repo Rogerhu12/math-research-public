@@ -1,0 +1,87 @@
+{
+  "end": "free",
+  "chart_plan": "parameters/contact_H080_fixed_free_out50_same_phase_633_finer_fingertips_4f20805d.json",
+  "chart_plan_sha256": "dbeac809afa2e39c13344ff6657077c9dcb9020802a8ecbb33ce11e299945b8f",
+  "pad_profile": "parameters/contact_H080_free50_phase633_penalty256_4f20805d.json",
+  "pad_profile_sha256": "d8e147aa37ba08f28542337840961e1725a499e2bc59b545886a7ae94130103f",
+  "frame_arrays": {
+    "H0": "4f6e3f47a398ecb597ced5bba7dec98628cd097eb054f4a22b81eb1ff6cefddd",
+    "A_free": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+    "W_free": "5a24d483187b4b735cc638bc2ef8ffafb80bac2296db0417a4e5aa1952b83b41"
+  },
+  "native_cycle": {
+    "run": "46926975423",
+    "case": "contact-h080-compliant-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+    "receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+    "artifact_id": 15723762624,
+    "zip_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+    "zip_bytes": 1333681
+  },
+  "native_cycle_sha256": "64a99acc356827b98dd91e24672e2c17d945716f3fdc738c12d9fd636b2cba1a",
+  "native_states_sha256": "58fb10713a9aedfdd476e077fe44305fe39827b9b85db9fa3e7cbea87007daf2",
+  "initial": {
+    "shell": "canonical natural A, all 639 coefficients zero",
+    "finger_travel_mm": [
+      0,
+      0
+    ]
+  },
+  "event_indices": {
+    "54": [
+      "original smallest amplitude, increasing 270 degrees"
+    ],
+    "72": [
+      "maximum imposed angle and reversal"
+    ],
+    "144": [
+      "actual first return before unloading"
+    ]
+  },
+  "physical_rules": {
+    "shell": "G5x512",
+    "independent": [
+      "G3x512",
+      "G5x256"
+    ],
+    "normalized_intermediate_angular_columns": 12,
+    "base_angular_columns": 15,
+    "radial_order": 12,
+    "displacement_angular_order": 8,
+    "fingertip": [
+      96,
+      3072,
+      128
+    ],
+    "finger_stiffness_N_per_mm": 1,
+    "allowed_dimension": 635
+  },
+  "implementations": {
+    "contact_H060_softfree_270_exact_original_pad_runtime_4f20805d.py": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+    "contact_source_path_history_4f20805d.py": "ced3ee64d259a9a1eadcf5b6208ec17e0150711801d8242c7ed8c59292b82df1",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_face_axes_4f20805d.py": "e1256ea2a12e5b0ee163685b134ba0cdbf7031475a995c6727b1c1552e4a5806",
+    "contact_stable_chronological_source_select_4f20805d.py": "c1993a5244a8e7aab68803d7b37e53fab2f5f5c98b3adc9f3e737f04ce68efd1",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_soft_same_field_finger_probes_4f20805d.py": "36defd5a9721d56285f399dd615fb21f6c47a356d3646d52857bba1f1ab287d8",
+    "contact_H080_compliant_natural_A_first_return_4f20805d.py": "ec00f7a7daf93e950b9a5b45b81dd138218748194b04fba5d0b01d4f1daf31d6",
+    "contact_H080_compliant_current_path_Newton_4f20805d.py": "b140545f5f08e107d1dc86d33141934d4b41bbf98649c0c2b89f1a18ba55445e",
+    "contact_H080_fixed_free50_phase_parent_4f20805d.py": "c32f47523c183f0a6ff387269d144b92b6b270e9bd4490bec4a4b2903161e87a",
+    "contact_H080_soft_sync45_measured_phase_continue_4f20805d.py": "dfcb07e8e1dc67bd8e5f6d04c42cca330d0f00ac5e1896d3cc3b8d1e06d6139a",
+    "contact_source_path_inputs_4f20805d.py": "04032c60877504d2e6661f46707563b93b7eaae929a7fc927cbc115ddfcfe3e7"
+  },
+  "scope": "Own compliant 0 to 360 to 0 history. The reference archive supplies the thickness-specific natural matrix and the appropriate six or seven fixture rows. Every accepted angle uses the real previous compliant state. Higher-space peak fields and release tests are independent observations."
+}
