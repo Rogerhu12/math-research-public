@@ -1,0 +1,8 @@
+{
+  "source_commit": "2de2d50a1b419f0eeb8f8998a2f430f0f29b00fd",
+  "retained_current_manifest": "results/runs/47522775808/extension-1-a90-M11-read-two-original-continuation-stops-and-recovered-source-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2050,
+  "tracked_directory_before_bytes": 198349853,
+  "registry_sha256": "681a56e513c34e077202a60c22644cb3959bb0f9d56143381425bf8a1b6c3520"
+}
