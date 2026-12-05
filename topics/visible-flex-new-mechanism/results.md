@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [两张真非圆直柱及两端弯段的整g、双硬口与全相移返回](notes/R938-two-nonround-cylindrical-inserts-pay-their-central-metric-and-whole-diameter-and-expose-singular-strain-in-the-curved-joins.md) 两选钟整域曲率及双Z未排。真实中央管半径>.6232/.6493；外弯接独网κ198.71/3141.29，六端迹均对，不能作全达标。
+
 - [两个真倾帽的有界空间场共接收七步](notes/R938-bounded-cartesian-shape-steps-reduce-principal-curvature-on-two-displaced-hard-cap-surfaces-inside-certified-diameter-hulls.md) 两套独立整网/薄领与硬六导已回。D严界3.056875/3.055251，独网κ降到7.452225/12.541602，g误差1.264700/.605472，实际双球均仍穿入。
 
 - [非圆有限直柱带的两硬口全相移与两序法球](results/R938-a-separating-nonround-cylindrical-band-controls-all-registered-cap-distances-and-both-orders-of-hard-normal-balls.md) 最后入柱至首次出柱的精确产品长度对全闭球路径有效。全部轴高的双号法球可用段投影精确消元，在固轴下给中心、半径及轴长的凸充分窗；两外接环继续由实际整图核验。
