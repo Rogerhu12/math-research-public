@@ -19,7 +19,7 @@
 scripts/r939_optimize_full_two_dimensional_material_tensors_on_five_unchanged_area_shaped_bridges_by_globally_positive_spline_compositions.py。
 config **d15ee03f84475e7b2a7fe904b958922c0523ff83**：
 computations/registered-fixed-five-area-shaped-bodies-and-complete-two-dimensional-material-spectrum-20261205.json。
-workflow **faf53be628c1a28a3849d47a74da5c0a787caba9**，trigger **cd13aff09315207007f5c5c4d779c7be8300769f**，取真实jobs后记。
+workflow **faf53be628c1a28a3849d47a74da5c0a787caba9**，trigger **cd13aff09315207007f5c5c4d779c7be8300769f**，**47515427329/J145659780832真运行**。
 三层graded cubic×periodic cubic完整双标，每层实际二迹精确链导，光滑真实谱β32/64/128，各24步；两工作接环网[31,67,.283]/[43,89,.619]，独立[51,107,.457]/[61,127,.731]。一次新实际梯度FD。每层控制差商用Fraction给全域范<.69、det>961/10000；五时节点逐段quintic凸插故全τ同证，原硬两开领Id。只改标，不能修实体曲率/面积缺陷，不能称全时g已成。
 
 ## B. root 先前已付结论，不重
