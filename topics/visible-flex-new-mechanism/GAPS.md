@@ -2,6 +2,8 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
+[475121 两次真物理与材料更新](notes/2026-12-05-47512115727-two-finite-physical-and-material-updates-reduce-the-fixed-spindle-metric-error-and-an-eighth-layout-exposes-a-curvature-peak.md)保同一 475091 实中帧，七工作网峰 .111707723→.110459843；第八新 22 时刻整网为 .110191426，但实主曲率达 1.410745478，已超 .716 的焦半径门。八网异号法球仍负。全初径与同末两位移有向为 $D_0<7.151795023$、$D_1>8.194377905$、$\delta_{mat}>2.288903162$、$\delta_E>.521291441$。已提升新云作真实修弯；八个有限网及原物两真纬带各有自己的适用域。
+
 [两侧完整的混合纬带](results/R939-two-entire-spindle-transition-rings-of-positive-width-have-a-directed-curvature-bound-for-the-whole-movie.md)已在原 474956 显式球上严格覆盖全部时间、角度和真纬宽 $0.7538\leq\theta\leq0.7542$，两主曲率绝对值均小于 1.38749。两次有向核验共保留 29,149 个叶盒，未决数为零。其他混合纬度及远点对仍待证明；后继移动实体另付曲率与管。
 
 [475107 冻结真实中帧的七张完整网格](notes/2026-12-05-47510770156-two-forward-material-labels-and-a-physical-field-improve-seven-layouts-against-one-unchanged-induced-spindle-metric.md)严格保持原475091中帧的同一度量。六工作布局三步真过，最大相对谱差从 .113767862 降到 .111707723，第七新网为 .111211265；七网实测最大主曲率 1.366452，.716 异号实球无穿。对整球族已证 $D_0<7.151795023$、$D_1>8.195375567$、同末 $\delta_{mat}>2.288903162$、$\delta_E>.521790272$。完整管与共同度量百万分之一仍开放。
