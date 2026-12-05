@@ -74,7 +74,6 @@ class Body(base.Body):
                                   for s,v in ((self.left,self.zl),(self.right,self.zr))])
         if self.bounds['width_control_lower']<=0:raise ValueError('A physical meridian width is not known positive from its coefficients')
         self.d=min(setting['stop'],.50*(self.zr-self.right.O),.15*L)
-        self.disk=Disk()
         self.shapes=[base.Disk(),Rounded(0.,.27),Rounded(np.pi/4,.29)]
         t=np.r_[np.zeros(6),[.065,.16,.29,.44,.60,.75,.89],np.ones(6)]
         self.spline=BSpline(t,np.eye(len(t)-6),5)
