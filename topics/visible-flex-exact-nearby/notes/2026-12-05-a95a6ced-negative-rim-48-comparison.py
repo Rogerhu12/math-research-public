@@ -20,16 +20,22 @@ WEIGHTS=np.array([
   0.00012136951249044717, -0.00022788245542195327, 0.000010167993037151916,
   0.00007615176733119126, -0.00020441143846375797, 0.000049638557539152976,
   0.000034617031953103436, -0.00017421840036023337, 0.00007418392011569616])
-def compare(state,F,FE,library,N,wu,wv,fj,vmin,Br,Brr,B,Eu,Eu1,Ev):
-    N=4*N
+def compare(state,F,FE,library,N,wu,wv,fj,vmin,Br,Brr,B,Eu,Eu1,Ev,weights=None,grid_factor=4):
+    original=weights is None
+    weights=WEIGHTS if original else np.ascontiguousarray(weights,dtype=float)
+    modes=len(weights)
+    if not (1<=modes<=2048 and grid_factor>=1):raise ValueError("invalid target degree or grid")
+    N=grid_factor*N
     f=.65;fm=f-FE[0];step=math.pi/N
     up=lambda x:abs(x)*(1+5e-12)+1e-280
-    f0,f1,f2=fj[:3];T=[up(sum(abs(WEIGHTS)*(2*np.arange(1,49))**j)) for j in range(3)]
-    R=ctypes.CDLL(str(Path(library).resolve())).astro_compare48
+    f0,f1,f2=fj[:3];T=[up(sum(abs(weights)*(2*np.arange(1,modes+1))**j)) for j in range(3)]
+    lib=ctypes.CDLL(str(Path(library).resolve()))
+    R=lib.astro_compare48 if original else lib.astro_compare_trial
     pd=ctypes.POINTER(ctypes.c_double)
-    R.restype=ctypes.c_int;R.argtypes=[pd,pd,pd,ctypes.c_int,ctypes.c_int,pd]
+    R.restype=ctypes.c_int;R.argtypes=[pd,pd,pd]+[ctypes.c_int]*(2 if original else 3)+[pd]
     data=np.zeros(7);ptr=lambda a:a.ctypes.data_as(pd)
-    ans=R(ptr(np.ascontiguousarray(state)),ptr(np.ascontiguousarray(F)),ptr(WEIGHTS),len(state[0])-1,N,ptr(data))
+    count=[] if original else [modes]
+    ans=R(ptr(np.ascontiguousarray(state)),ptr(np.ascontiguousarray(F)),ptr(weights),*count,len(state[0])-1,N,ptr(data))
     if ans:raise ArithmeticError('reference angle, Fourier table or denominator '+str(ans))
     deltaTheta=up(math.pi*FE[0])
     numer=1+sum(wu[:2])+sum(wv[:2])+sum(fj[:2])
@@ -43,7 +49,7 @@ def compare(state,F,FE,library,N,wu,wv,fj,vmin,Br,Brr,B,Eu,Eu1,Ev):
     btu=up(bru/(fm-e)+Br*e/(fm*(fm-e)))
     # One base rotation costs two clock errors and its principal FFT root.
     # Propagation through at most 48 products and exact-decimal conversion.
-    angle=up(50*(3*e+150*eps*(1+np.log2(N))+2e-18)+3e-16)
+    angle=up((modes+2)*(3*e+150*eps*(1+np.log2(N))+2e-18)+3e-16)
     target=up((1+T[0]+T[1])*angle)
     integrand=up((bu+target)*(f0+e)+(B+T[0])*e)
     accum=up(math.pi*((N+20)*eps*(B+T[0]+1)*(f0+1)+integrand))
