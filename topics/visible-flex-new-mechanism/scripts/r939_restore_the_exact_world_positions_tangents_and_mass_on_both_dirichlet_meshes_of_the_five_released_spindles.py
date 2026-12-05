@@ -41,8 +41,8 @@ def read_points(inner, height, coefficients, phase, x, u):
         position = np.c_[phys.apply(O, phys.apply(B, X[:, :2])), X[:, 2]+h[0]]
         tangent = phys.apply(B, T[:, :, :2])+T[:, :, 2, None]*phys.apply(C, X[:, :2])[:, None, :]
         tangent = np.concatenate((phys.apply(O, tangent), (1+h[1])[:, None, None]*T[:, :, 2, None]), axis=2)
-        fields.append((position, tangent, X, T))
-    return [np.concatenate([p[index] for p in fields]) for index in range(4)]
+        fields.append((position, tangent, X, T, state['phi'], state['H'].T, state['chart']))
+    return [np.concatenate([p[index] for p in fields]) for index in range(7)]
 
 
 def check_fields(saved, P, na, A, weights, density):
@@ -95,14 +95,14 @@ def main():
                 P=dn.prolong_boundary(native,len(native)//2,na)
                 x,u,tri=quadrature(f['radial_grid'],na)
                 if not np.array_equal(tri,f['triangle']):raise ArithmeticError('Parent triangle ordering changed')
-                X,T,baseX,baseT=read_points(body.s.inner,height,coefficients,phase,x,u)
+                X,T,baseX,baseT,normal_angle,support,chart=read_points(body.s.inner,height,coefficients,phase,x,u)
                 G=T@T.transpose(0,2,1);density=np.sqrt(np.linalg.det(G))
                 if not np.isfinite(density).all() or density.min()<=0:raise ArithmeticError('Singular surface quadrature')
                 A=density[:,None,None]*np.linalg.inv(G);weights=np.repeat(f['area']/3,3)
                 U,L,M,errors=check_fields(f,P,na,A,weights,density)
                 path=out/f'physical-dirichlet-quadrature-{level}-{i}.npz'
                 np.savez_compressed(path,x=x,u=u,X=X,T=T,base_X=baseX,base_T=baseT,G=G,conductivity=A,sqrt_det_G=density,
-                                    weights=weights,triangle=tri,gradient=f['gradient'],area=f['area'],barycentric=BARY,hard_trace=P,
+                                    normal_angle=normal_angle,base_support=support,base_chart=chart,weights=weights,triangle=tri,gradient=f['gradient'],area=f['area'],barycentric=BARY,hard_trace=P,
                                     primal=f['primal'],stream=f['stream'],flux=f['flux'],upper=U,lower=L,harmonic_mass=M,
                                     radial_grid=f['radial_grid'],physical_shape=coefficients,clock_weights=release.weights,phase=phase)
                 emit('field',dict(time=i/4,level=level,name=path.name,points=len(x),true_area=weights@density,checks=errors,
