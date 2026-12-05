@@ -11,7 +11,7 @@ SESSION = "Mech-q151-4f20805d-20261202"
 REGISTRY = "results/source_receipts/archived_run_manifest_bodies_4f20805d.json"
 SOURCE_KEY = "engineering_archived_run_manifests_4f20805d"
 CUTOFF = 47_483_000_000
-MIN_BODY_BYTES = 10000
+MIN_BODY_BYTES = 1000
 PATTERN = re.compile(r"^results/runs/([0-9]+)/extension-[0-9]+-[A-Za-z0-9_.-]+/run\.json$")
 
 def git(root, *args):
