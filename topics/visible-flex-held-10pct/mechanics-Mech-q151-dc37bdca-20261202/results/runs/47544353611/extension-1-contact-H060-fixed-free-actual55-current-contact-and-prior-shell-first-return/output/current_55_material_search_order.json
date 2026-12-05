@@ -1,0 +1,13 @@
+{
+  "physical_model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "index": 11,
+  "theta_deg": 55.0,
+  "x": "4238a7073fa4330c6628006f56f51509d68c5b439f315d98a2b02701c6e883b1",
+  "linearization_x": "d970c8b19d6faad21d266c06b051234711e75eac8e29b69dcef4b3b60971c69c",
+  "matrix_raw": "5448d181837f2866ae4536a94c7b3fe9e56ab78d0bdaa535e9bade769363b8dd",
+  "material_g": "87f9fc61413b5d46c9d7dca52a9d731efee2cdccb8dd5efff2e01c23ca10f16a",
+  "actual_projected_inf": 0.3323292135135041,
+  "advance_shell_traversals": 0,
+  "optional_predictor_trials_before_original_search": 0,
+  "previous_optional_trial_limit": 8
+}

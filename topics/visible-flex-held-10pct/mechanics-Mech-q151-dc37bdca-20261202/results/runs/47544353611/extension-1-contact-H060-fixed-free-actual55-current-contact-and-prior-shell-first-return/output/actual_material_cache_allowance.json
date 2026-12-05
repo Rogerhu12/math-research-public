@@ -1,0 +1,27 @@
+{
+  "available_bytes": 91025641472,
+  "retain_free_bytes": 2684354560,
+  "physical_output_bytes": 2098273,
+  "spendable_disk_bytes": 88341286912,
+  "fd_limit": 65536,
+  "open_descriptors": 4,
+  "reserved_descriptors": 64,
+  "rules": {
+    "g5t512": {
+      "tiles": 2218,
+      "upper_mapped_bytes": 20156387544,
+      "requested_disk_bytes": 20165542612,
+      "assigned_disk_bytes": 20165542612,
+      "assigned_mapping_descriptors": 2218,
+      "remaining_disk_bytes": 68175744300
+    },
+    "g3t256": {
+      "tiles": 1308,
+      "upper_mapped_bytes": 6024217104,
+      "requested_disk_bytes": 6028893196,
+      "assigned_disk_bytes": 6028893196,
+      "assigned_mapping_descriptors": 1308,
+      "remaining_disk_bytes": 62146851104
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "original_material_H_available_at_exact_x",
+  "owner": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c",
+  "x": "d970c8b19d6faad21d266c06b051234711e75eac8e29b69dcef4b3b60971c69c",
+  "W": "9ab7786f8475cf408968dbadf3432e6e7adf24bb92350b8be99ab75aeaa45741",
+  "source_control": "22482c4ffa8c11f8b8399c1ffa1e15c4fdefe588b605c5f204c41d0e614a5717",
+  "theta_rad": 0.9599310885968813,
+  "matrix_raw_sha256": "5448d181837f2866ae4536a94c7b3fe9e56ab78d0bdaa535e9bade769363b8dd",
+  "source_rule": "g5t512",
+  "extra_shell_traversals": 0
+}
