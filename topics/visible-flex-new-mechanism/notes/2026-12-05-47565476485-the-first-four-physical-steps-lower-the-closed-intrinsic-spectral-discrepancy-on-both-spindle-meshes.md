@@ -1,0 +1,15 @@
+# Four physical changes reduce two closed spectral comparisons
+
+Two new spatial steps at time 1 reduced the fine closed-spectral quotient from 1.038768503 to 1.037196112 and the largest sampled absolute principal curvature from 3.262330 to 3.229210. Two steps at time .820281918 reduced its fine quotient from 1.033023273 to 1.031118910. Both spatial resolutions improved at each accepted step. The fixed reference is the induced metric of the same resealed initial spindle.
+
+| Physical time | Accepted amplitudes | Coarse / fine quotient | Coarse / fine material error | Coarse / fine maximum absolute curvature |
+|---:|---|---|---|---|
+| .5 | none | 1.012197745 / 1.013353010 | .837942 / .832572 | 2.844691 / 2.847694 |
+| .820281918 | .05, .05 | 1.028922715 / 1.031118910 | 1.072120 / 1.058740 | 2.842802 / 2.857363 |
+| 1 | .05, .022 | 1.034666540 / 1.037196112 | .867035 / .865189 | 2.882869 / 3.229210 |
+
+Each quotient compares a corrected Crouzeix–Raviart lower eigenvalue and a conforming upper eigenvalue of the other triangulation. The lower correction uses the stronger convex-domain constant $1/\pi^2+1/48$. The self-contained $49/48$ alternative gives a separate weaker numerical test. Floating eigensolves and the geometric transfer from each triangulation to the actual smooth surface still require directed enclosures.
+
+The physical fields were regenerated from curvature directions, material stretch directions, and closed spectral loads. A pair of separate epigraphs controls the active curvature on each layout. Every component has a proved positive line speed over its full spatial domain. The terminal polar disk moved horizontally by (.001584, .0005817653) relative to the preceding state. The terminal fine positive signed ball test still has penetration .000041302 at the design radius .357. At half time a .11 trial reduced the largest negative-side penetration from .000491592 to .00005384 but increased the fine curvature beyond the prescribed acceptance window. Smaller amplitudes also failed the geometric gate and consumed zero new eigenvalue solves there.
+
+Run 47565476485, job 145816135259, evaluated sixteen new closed spectral pencils after passing the geometric trial gates. Scientific runtime was 86.645374207 seconds. Artifact 15952276134, 50,396,984 bytes, SHA256 `76c3c894b547e73e8bd68e188569a364ee088832f8a965a680cde44b4ec76bbf`, contains all five proposed directions, four accepted spatial layers, and the final hard clouds, two full material two-jet grids, and two closed meshes at each of the three times. The saved physical layers compose after the prior fifteen changes. The material tolerance, whole-interval curvature, two-sided reach and unmarked closed spectral comparison remain open. [Previous physical loads](2026-12-05-47563236759-the-closed-spectral-discrepancy-persists-after-fifteen-real-spatial-changes-and-its-full-vertex-load-is-verified.md) · [Full time-dependent reconstruction](../scripts/r939_evaluate_the_closed_spectral_spindle_shape_layers_at_any_time_using_true_polar_clearances_and_both_material_derivatives.py)
