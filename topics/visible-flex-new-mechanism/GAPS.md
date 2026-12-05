@@ -2,6 +2,8 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
+[四次真实空间切向修正](./notes/2026-12-05-47485704328-four-finite-spatial-tangent-frame-changes-lower-the-error-of-one-frozen-metric-on-the-whole-moving-sphere.md)在原材坐标中固定一个一般 $g$，两套独立十七帧的全谱峰值从 $.20825/.20833$ 降到 $.19921/.19943$，两真帽误差低于 $4.2\cdot10^{-14}$。两网测得曲率 $1.332/1.335$ 和 $.72$ 的两序球为负。当前原材双弦仅给 $2.05955$，小于初径样本 $7.16717$ 的 $30\%$；全过程的严格管径与更强同标位移均待。
+
 [同一全张量及六自由度全球重标](./notes/2026-12-05-47484035094-one-general-tensor-improves-the-two-pole-reference-while-the-first-coupled-mobius-and-dilation-step-is-rejected.md)在两套独立十七帧给出 $.416592/.450406$。参考张量由九个固定时相确定。第一组真空间膨缩与 Möbius 联合方向的四个幅度全部变差，世界仍是 474825 的末形。[三分量空间仿射修正](./results/R939-a-local-spatial-affine-change-installs-all-three-metric-coefficients-with-an-explicit-whole-surface-tube-budget.md)可在任一中心精确给定二维度量，并对修改后的全物面给出显式管径预算。现需让整片真实位置同时改善三分量，兼顾侧向过渡、全局法球及同一末相的两种位移。
 
 [两极全时正坐标与一般共同标量的首次实算](notes/2026-12-05-47482528878-the-two-pole-charts-are-globally-invertible-through-time-but-the-scalar-sphere-metric-misses-the-moving-worlds.md)给出全部 7296 时空盒真 $\det D\chi>.04539352961$；两步主动空间改变后，独立十七帧的全谱误差 $.932673/.941434$，高于此前的非共形参考。新物理场测得 $\max|\kappa|=1.336669$，原径取样 $7.16757$，新共同标号双弦给 $2.248824$。真全体管、未标像距及共同 $g$ 仍须付；全世界六迹与末态椭圆算子已存，足以独立续算。
