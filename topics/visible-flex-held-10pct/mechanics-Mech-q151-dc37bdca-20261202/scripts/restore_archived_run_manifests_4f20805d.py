@@ -18,6 +18,7 @@ def main():
         ("archived_old_held_ritz_summaries_4f20805d.json", "q151-exact-git-held-ritz-summary-v1", "ritz_summary.json"),
         ("archived_prior_history_restorations_4f20805d.json", "q151-exact-git-history-restoration-v1", "restoration.json"),
         ("archived_prior_boundary_replay_receipts_4f20805d.json", "q151-exact-git-boundary-replay-v1", "receipt.json"),
+        ("archived_prior_cache_and_closed_point_diagnostics_4f20805d.json", "q151-exact-git-superseded-cache-and-accepted-progress-v1", "prior_case_diagnostic"),
     )
     records = []
     for filename, schema, member in catalogs:
@@ -35,7 +36,16 @@ def main():
     pending = defaultdict(list)
     def verify(item, member):
         name = Path(item["path"])
-        if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or name.name != member:
+        matches = name.name == member
+        if member == "prior_case_diagnostic":
+            old_record = name.parent.name == "output" and name.name in (
+                "cache_driver.json", "captured_native_replay.json", "fixed_sample_transport.json",
+                "material_registration.json", "source_phase_times.json")
+            closed_point = (name.name == "progress.json" and name.parent.name.startswith("cycle_")
+                            and name.parent.parent.name == "points" and item["path"].startswith(
+                                "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/"))
+            matches = old_record or closed_point
+        if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or not matches:
             raise ValueError("Out-of-scope recovery path")
         if member == "index.json" and ("/states/blocks/" not in item["path"] or "/extension-1-fold-" not in item["path"]):
             raise ValueError("Out-of-scope completed fold block index")
@@ -61,6 +71,7 @@ def main():
     restored_indexes = 0
     restored_summaries = 0
     restored_history_records = 0
+    restored_prior_diagnostics = 0
     for source, items in pending.items():
         if len(source) != 40 or any(c not in "0123456789abcdef" for c in source):
             raise ValueError("Invalid immutable source commit")
@@ -78,7 +89,9 @@ def main():
         restored_indexes += sum(member == "index.json" for _, member in items)
         restored_summaries += sum(member == "ritz_summary.json" for _, member in items)
         restored_history_records += sum(member in ("restoration.json", "receipt.json") for _, member in items)
-    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records,
+        restored_prior_diagnostics += sum(member == "prior_case_diagnostic" for _, member in items)
+    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics,
+                          restored_prior_numerical_cache_and_accepted_point_records=restored_prior_diagnostics,
                           restored_original_history_import_and_boundary_replay_records=restored_history_records,
                           restored_original_held_ritz_summaries=restored_summaries,
                           restored_original_fold_block_indexes=restored_indexes,
