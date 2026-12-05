@@ -39,6 +39,14 @@ For a spherical comparison and connected closed source this also gives the initi
 
 For example a comparison with $R=1$, $h\le .05$ and $K\le1.3$ gives reach at least $1/1.3$ by the two bounds. The transversality term alone exceeds $.830$. An angular or positional mesh requires its own enclosure of height and curvature before this conclusion applies.
 
+## A comparison by an actual ambient deformation
+
+Suppose $Y=\Phi(X)$ for $X\in M_0$, with $|\Phi(X)-X|\le h<R$ and $\|D\Phi(X)-I\|_{\mathrm{op}}\le d<1$. Orient $N$ by the original orientation. Since $D\Phi(X)^{\mathsf T}N$ is normal at $X$, the tangential component of $N$ there has norm at most $d$. The inner product of the normals is positive by the straight-line homotopy of invertible derivatives from $I$ to $D\Phi(X)$. The normal angle is therefore at most $\arcsin d$. Along the segment from $X$ to $Y$, at relative time $t$ the absolute signed height is at most $th$. The Hessian bound above controls the speed of the unit normal $\nabla f$ on this segment by $h/(R-th)$. Its total angular variation is at most $-\log(1-h/R)$. Thus, with
+$
+ \alpha=\arcsin d-\log(1-h/R)<\pi/2,
+$
+the whole-deformation radius supplied by (1) is bounded below by $\min\{1/K,(R-h)\cos\alpha\}$. The homotopy $\pi((1-t)X+tY)$ gives the original degree one since it stays in the open tube. Each time and each spatial point may use its own enclosing comparison immersion and its bounds when these refer to that complete time slice. If two invertible ambient maps carry the same entire initial surface into the comparison and candidate surfaces, the relative map used here is their composition with the inverse of the comparison map.
+
 ## Finite angular checks for the moving space sections
 
 In the [degree-seven spatial latitude family](R939-two-finite-rotations-give-nonplanar-closed-material-latitudes-and-reduce-one-complete-sphere-metric-to-six-spatial-velocities.md), put $W=X_s\times X_u$ on a regular chart. For fixed radius and time, $X$ and its two-jets have angular degree at most seven. For a direction $z=(\cos v,\sin v)$ the exact curvature test $|II(z,z)|\le B I(z,z)$ is the nonnegativity of
