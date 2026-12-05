@@ -1,0 +1,53 @@
+{
+  "size": "H150",
+  "h_mm": 0.1,
+  "phase_step_degrees": 2.5,
+  "scheduled_controls": 145,
+  "source_stationarity_gate": 0.00002,
+  "coarse_execution": [
+    "parameters/H010_out165_boundary_receipt_directory_4f20805d.json",
+    "9e0ebee0bc53c522b4b11fe37b2593b7fe75c6292b8d2146c680b750683c2f69"
+  ],
+  "coarse_physical": [
+    "parameters/amplitude_H010_exact_runtime_canonical_F5_history_step5_4f20805d.json",
+    "1870bec8b8aa23a40dfbe3cda20b05f1d660ff781307a302e1fd038c1ff672a4"
+  ],
+  "archive_registration": [
+    "parameters/read_H010_actual_out165_through_last_original_control_4f20805d.json",
+    "66c82b7166302e4a45a92885cbc7b422f4618578973248745a7dd35105e80bd5"
+  ],
+  "actual_complete_history": [
+    "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_actual_160_to_last_control.json",
+    "bb72627eee2b77065d7b72c07688b324b984ac4b77484834f57069da68784eb2"
+  ],
+  "operators": {
+    "amplitude_canonical_F5_recovered_history_4f20805d.py": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4",
+    "amplitude_archived_canonical_material_frame_4f20805d.py": "2f5e033d8a168600a5bcf99df1917d416b34fbd9468cfc68b3896f5c33871820",
+    "amplitude_archived_native_harmonic_replay_4f20805d.py": "3c3a1c8727965879e0e2b201a1c1a224c0d8c6e05afb0bf66a7e30192615b73a",
+    "amplitude_actual_history_mapped_return_search_4f20805d.py": "367224881ba48a4e932d4fb0e4ece6e121c9c43a494ab179634adc56e7d10c6d",
+    "amplitude_H060_fine_return135_actual_same_control_corrector_4f20805d.py": "449fe71986496532f2fce1e403bc073962eb6a916c1d991be64d5794f356f642",
+    "read_H080_measured_return135_through_last_original_control_4f20805d.py": "2264335917fdb09a17e535d97bc9ec1424a1c63e188e1b43101bfc5a6c2beb7f"
+  },
+  "scope": "Independent loading and unloading from natural A. Same-leg measured 5-degree fields are numerical candidates; both source gradients and the true fine parent are preserved, with controls and downhill source checks for a changed field. An admissible identical physical field keeps its own newly bound parent. Actual source corrections continue whenever a candidate does not qualify. Original thickness and natural tensors are reused.",
+  "target_reference_documents": {
+    "target_thickness_native/reference_cache/native_preconditioner/reference.json": {
+      "sha256": "5f98d080a7e0898a4d77596c69a642119f15d95221abbbd8b6fa45a50e3f43de",
+      "npz_sha256": "10de90b47e8a6a274fc471178b3f4b795801d6067a242d7804fe923032fcd826",
+      "H_sha256": "f1202f4805493f06cdc8f1cd910c53b20ab84c258b194d24c7777c7d0f4ec7d2"
+    },
+    "thickness_reference_cache/full_F5/reference.json": {
+      "sha256": "4ea07d3cbd06fdf309acc7eefefbfb16e2eeaeaff1f79bea7d9d7a4d29da21d2",
+      "npz_sha256": "3e2a4f769211b6cdc576da18751802f6cc11e19fd4fc4ceb02c9a630d111b249",
+      "H_sha256": "0f57da7286fe2ec9f032408e4dca3024941abc7867cc1ba5af91b22516868be2"
+    },
+    "thickness_reference_cache/retained_canonical_F15/reference.json": {
+      "sha256": "d087cdf1287e234e78eaf47f34ee00bcd97c916d59d12c4b70373558d25430a1",
+      "npz_sha256": "e8326b7a29de2e55143c24e4f09825a1ec9b8f0f81d3daefa9540472d0f7a045",
+      "H_sha256": "3a84383db35c66783f3be28db3d821a8c9471efc796aab018db0440c5083d87d"
+    }
+  },
+  "source_join": [
+    "results/source_receipts/H010_actual_step5_complete_return_to_zero_4f20805d.json",
+    "9b111c163d1b50a5c9a416ed18a9265439c7252bc70c81003e70c85c894237da"
+  ]
+}
