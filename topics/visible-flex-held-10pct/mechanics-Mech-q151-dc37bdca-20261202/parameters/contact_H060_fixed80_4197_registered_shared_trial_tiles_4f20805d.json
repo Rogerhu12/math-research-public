@@ -1,0 +1,73 @@
+{
+  "run": "47491015309",
+  "case": "contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget",
+  "source_sha": "de9835e304b541554d8b51a51a0aca0935e3c899",
+  "job_id": 145583539183,
+  "receipt_path": "results/runs/47491015309/extension-1-contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget/run.json",
+  "receipt_sha256": "78f29c37b828286db687d00feafd2171b0b4d72aad08548e63ffce3cbd758f23",
+  "artifact_id": 15930660868,
+  "zip_bytes": 4844869,
+  "zip_sha256": "f2f0d2a6d47d59eb2636c620faa03b76d8131360aa4d40473ba960dd625f1b7f",
+  "producer_solver_step": "Run the requested shell calculation reached its physical time budget during the registered joint true-rule traversal.",
+  "producer_sha256": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344",
+  "original_plan_sha256": "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+  "members": {
+    "field/progress.json": "8a151744a648eeb3ccd290445899e0b70f0280a329284f2d5b52698134a39679",
+    "field/saved_g5_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e.npz": "004c5e4f83cdde6789660ff7f2ba5e647815646d5af438f89c3ef6f1438c4d57",
+    "field/states/269724711670f8f5ff7dcf237b004e69321a5085a4cd9807b70b640f004bb48d.npz": "269724711670f8f5ff7dcf237b004e69321a5085a4cd9807b70b640f004bb48d",
+    "initial.json": "278b8d173fcf53fba71634032c3f21ae5d5a4760fbcf6be9e0f20a68b0199827",
+    "phase_comparison.json": "e090bb125149e93ee1f10dc74d6e3cc49b742c04d7169fa924d7d226c3ec9302",
+    "reference/frame.json": "2aa7299acd4fb2dfdfe5f6ca5a7c44f991f77da4270c867f56c982a64da14b37",
+    "reference/reference_arrays/cross.npz": "5e8e9b7070ef54d46ef8dbfa91e5e22417072032c18e2c49d546a834dec2e6d7",
+    "reference/reference_arrays/local_self.npz": "c3cc49c4274134118db7d28a10d16a6ff6b4f9f4586bbb05a2be218317a88b77",
+    "reference/reference_arrays/materialized_pressure_cross.npz": "2cc6bf3e268e81b4c2cb6960b7505ee6f117babdc44020c8fae2ab6903a57e5f",
+    "reference/reference_arrays/phase_modes.npz": "9d7a9a303e507a808cd908b6d015bb10a45441faec9d35675574f2f8f54c3b13",
+    "reference/retained_pressure.json": "1575c5c22af97cf25516a025188cd97095b1abb130d53886fc0afd78481ff3f0",
+    "screen/g5t4096.npz": "29604bf6b911500753524a5bb56795bc0cb10244581ca32e01c3ad9325cbcd3e",
+    "field/joint_trials_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e/candidates.npz": "759c4e3ff5ddb139e677ffad4e2064c6f50a8c718c4fa95c55fc8fea3507137b",
+    "field/joint_trials_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e/actual_tiles.npz": "821e9f49e5a9fc4141a29f011eaeba413d48bfa9b3ec3ab16e8f65a01e1d6960"
+  },
+  "endpoint_sha256": "269724711670f8f5ff7dcf237b004e69321a5085a4cd9807b70b640f004bb48d",
+  "x_sha256": "bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+  "raw_material_gradient": "0918b085b128127cfc139e92576ab601558282e159a62de1a4da5bf1482e6a59",
+  "implementations": {
+    "contact_H060_dual_pressure_material_phase_4f20805d.py": "7e646467ba93837f490e1612e0117276d625d75f9aa4cde916720d7fbe34c35e",
+    "contact_H060_double_pressure512_search_4096_state_4f20805d.py": "76c11390b713b12a9b48c9ec83dee9d00dbc8531248f48aee368f97c666d7893",
+    "contact_held_timed_four_array_cache_4f20805d.py": "38c060fe29e8baf8da8c9b122458c0a50f8aed6e1039b8eeedfd7dbc821371f9",
+    "contact_pressure_phase_stationary_4f20805d.py": "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69",
+    "contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.py": "e8dea5cb21e41986d506ef458dd86aab7d99592ded44d9ec17948f55987d50a8",
+    "contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py": "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e",
+    "contact_H060_4197_true_trials_on_shared_material_tiles_4f20805d.py": "b8f712991e2362b73173834342b94dd03d0771d87a40242e88bd75c6b2e35e76",
+    "contact_H060_fixed80_4197_shared_trials_4f20805d.py": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344"
+  },
+  "source_scope": "Resume the same five registered G5 trial fields at the cumulative atomic tile position in actual_tiles.npz. The accepted 80-degree field is the original fixed-finger 4197-coordinate iterate. Each candidate is evaluated only after its own complete 4096-angle source and its true parent is accepted.",
+  "pending_trial_arrays": {
+    "candidates": {
+      "bytes": 165694,
+      "npy_raw_payload_sha256": {
+        "metadata.npy": "7e9f53061af5d54c3af53ec448bf48f97ea39805ea201be7f264567242941885",
+        "parents.npy": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1",
+        "vectors.npy": "7f6502d98a174b7c55a564f8ebb16045c98dc0488e2a7f27d7063c109d096296"
+      },
+      "sha256": "759c4e3ff5ddb139e677ffad4e2064c6f50a8c718c4fa95c55fc8fea3507137b"
+    },
+    "cumulative_tiles": {
+      "bytes": 167423,
+      "npy_raw_payload_sha256": {
+        "G.npy": "1861f81b9c86287500a1e826817a9061198a10af384a1b486b17913bf8e9dd85",
+        "U.npy": "1e400e9e838604599b235d04ae7e151755de3a19e79a254e5a152b8a29914b8f",
+        "area.npy": "5f3a35d14a6fbf1b748ec6c3761d824f3b7d1e5a45722dc7e9bbf76c719645b9",
+        "hi.npy": "80d44ddef0e46618b6f8f3881209499c7457e8724693033df4684e7a97102bfd",
+        "lo.npy": "975ea41e59669dfdc921a723b37a59109d8d0b4027f9eebe74514e7f0d909cb8",
+        "metadata.npy": "27ff4d9a02af730c9be68837fb868f5f07db35e9931cad24be9b09622520f0fe",
+        "valid.npy": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"
+      },
+      "sha256": "821e9f49e5a9fc4141a29f011eaeba413d48bfa9b3ec3ab16e8f65a01e1d6960"
+    },
+    "cursor": "The producer records done in its verified NPZ metadata and restarts at the first unconsumed tile.",
+    "accepted_field": "bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e",
+    "current_projected_inf": 0.015515228266362929
+  }
+}
