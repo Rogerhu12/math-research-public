@@ -41,11 +41,7 @@
 
 - [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md) 已给共同dyadic原混合迹、跨cycles唯一常数和BFKS短非Wieferich源（恰损一位）；原框架、标记和长轨道保留。R17进一步付全部split p的零损失源。
 
-- [R15](results/R15-fixed-integral-autocorrelation-for-original-angular-sums.md) 已给原219 angular blocks固定D₀全局整性，含所有坏素数及两移动Q处；真自相关可除完整有理Q而在Z[C_p]，原成功深度I⁴\I⁵、失败I⁸。先于p的唯一Z[G_Q]元投到每个p恰为同一B，无倍数。不从整性推出正性，仍缺无穷p低深度。
-
-- [R16](results/R16-fixed-definite-integer-square-and-full-angular-energy.md) 已将R15全角群投到F_Q×/μ₄后写为固定c∈Q>0乘Θ_QΘ_Q#；Θ由固定level32的Hamilton向量给出，每系数至多576个固定整数值之和。精确移动局部因子Q/(Q−1)²使所有非平凡角特征同时比较，旧73任意unramified值已计。原全角平方和a(Q+1)+O(√Q)、a>0，故每大Q有≫Q个实际非零有界整数系数。p商后的同纤维抵消及二阶jet仍缺。
-
-- [R17](results/R17-full-precision-polylogarithmic-source-generators.md) 已用核验后的正式Dirichlet GRH及修正LLS，为每个大split p给≤log₂((p−1)/4)个素底b≤log²p生成节点群；接#86 R34单位逆，在任意深度零损失重建原共同中心化L。真源分母degree/logheight逐p O(log⁵p)、整窗口O(log⁶X)。#86 R35固定源稀子族直接引用；原长轨道完整迹非零仍缺。
+- R15–R17：固定整自相关、固定level32整数平方及全角能量、所有大split p的零损失polylog源均已证明；完整证明及边界见[结果目录](results.md)。全角能量和短源仍未控制原p商的最低jet，不重做。
 
 - 已核并保存[原ordinary minor低角比较](notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md)：初始Mahler窗口为固定node-by-jet阵，与真pivot只得O(√n)秩差；正余秩给的七个低角modp条件在高层整行拉回r=2，不得重复收取估值。不得将同七条件逐层重复收费。
 
@@ -53,18 +49,20 @@
 
 - R18[四平方补篇](results/R18-supplement-the-same-first-residue-as-a-four-square-product.md)已给固定旧模整数权V_Q，同一π|Q处log=z m₁（所有p^a精确），可取真norm-one反对称字；同位跨p非幂仍缺。
 
+- [R19](results/R19-complete-dyadic-polynomial-and-fixed-original-robert-residues.md) 已把#84 R25的完整三项投到同一dyadic多项式，固定D⁴三对角和原Robert留数保留endpoint。两原行进一步在固定29984维Taylor行读取；任意两个正指标列的minor非零，但实际共同B_p未受控，不能删去其余项。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库01:47–01:48再次恢复本会/tmp的depth1/tree:0/sparse克隆并真实pull；当前后缀-0150。此前同步197f9c41已在main；本次按实际pull核三规则blob均未变。旧未推R7 recovery保留，不重推。
+本轮两库再次恢复depth1/tree:0/sparse克隆并真实pull成功（02:06 UTC核记，后缀0220），三规则blob均未变。随后执行端再次重连/key changed，按规则8/17只用API保存本会小文本；API不记pull。旧未推R7 recovery不重推。
 
-- public_read_commit: 2832d8ed6e5fecfc73e2f7ab6101498de168e428
-- private_read_commit: d811ee215c00f7ad3628039eb12d4405b7a54374
+- public_read_commit: 7eedd547399812580361ba8e66dbdc1b9255c44a
+- private_read_commit: 8a12800dedc31ab85d61f05f3a52733ccf2bc5dc
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-00:00–00:01两库、00:09/00:13/00:27/00:31公开实际pull成功；三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。断线时按规则8/17用API只写本会小文本，恢复后真实pull。原生先pull再写；非快进立即pull --rebase，绝不force。
+历次实际pull见log。每次pull核规则，至少每小时同步；原生非快进立即pull --rebase再推，API用新HEAD的expected-SHA CAS，绝不force。
 
 正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。更早见results.md。#85至7429257648、#86至7429257930、#53至7429155491已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。

@@ -37,3 +37,5 @@
 - [R18](results/R18-fixed-gaussian-definite-form-and-original-first-toric-residue.md)（已证明，中间结果）：固定Π=AI(ρτ₂₁₉η)、level32·9·73及高斯整数向量，每个全角系数恰八项。原219与rank-zero 3的完整交叉resolvent等于固定有理常数、真单位相位和平移乘H_Q²；73完整primitive局部因子、同角共轭相位与E3参考整单位均已付。原成功等价于order-p商一次moment非零；usual坏主部迫每个p^a辅助的一次moment赋值≥ceil(a/2)。无穷研究p一次非零仍未证明。
 
 - R18 [四平方补篇](results/R18-supplement-the-same-first-residue-as-a-four-square-product.md)：原同一H_Q恰等于2倍规范Hurwitz norm-Q字；旧3处四项在全角群严格合并。固定旧模M的整数权乘积V_Q∈Q(i)×在同一π|Q处满足log(V_Q)=z m₁，任意p^a深度无倍数损失；还可取真norm-one反对称字。尚无该同位余数的跨研究p非幂供给。
+
+- [R19](results/R19-complete-dyadic-polynomial-and-fixed-original-robert-residues.md)（已证明，中间结果）：#84 R25完整第一位的三项作真dyadic反投影，得到同一个q·P̂_p(q⁴)，度3(p−1)/4，首项1/(2α)，可由固定D⁴三对角产生。两原行分别是固定Robert有理微分在同一无穷点的留数；全标记固定G余式给维数29984的共同B_p与两固定Taylor行。所有两正列minor非零，实际B_p的跨p配对非零未证。
