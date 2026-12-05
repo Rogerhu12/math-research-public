@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[475192 整纬带实恢复](notes/2026-12-05-47519235220-nine-whole-reference-bands-on-the-actual-spindle-have-an-infeasible-first-bending-model.md)在九时刻、九宽纬带各求两组proper刚姿，十三全网和三焦区已存。首LP要求1.3869，比零步的实峰1.38715050更严，未发现可行系数，0有限幅；独立十三网 $\epsilon=.109570083$、$|\kappa|_{max}=1.37448115$。当前实物仍是475181；已恢复刚姿并改用满足零步的几何窗与多个真实观测中心的正径场。
+
 [475181 真经线闭口与北侧弯曲修正](notes/2026-12-05-47518114109-closing-both-meridian-endpoint-equations-reduces-the-northern-bend-and-the-twelve-layout-metric-maximum.md)，固定同一中帧度量的十一已知全网 .110428095→.109909534；第十二新网 .109563355→.109890296。北侧新扇先读1.41144644，改变实际实体后为1.38700001，三扇与十二全网最高1.38715050。半径 .716 的全部全网异号法球仍分离，整连续法管与1 ppm待证。[有向支撑锥初径与安全改形球](results/R939-certified-directional-supports-bound-the-initial-spindle-and-leave-a-large-ball-for-changing-its-physical-surface.md)给本体 $D_0<7.156447802$、$D_1>8.18243924378$、$\delta_E>.512995720$、$\delta_{mat}>2.288903162$，该初径无reach前件。可在给定中心半径3.570956612球内允许初态真实大位移。
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
