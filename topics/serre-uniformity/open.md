@@ -11,6 +11,8 @@
 
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
+[R1926](results/R1926-original-CM-contact-integral-norm-and-full-multiplicity-bound.md)：同一原反型商有挠投影时，Gaussian真接触素的完整重数之和为O(p²logp)。Q有理Hecke迹、全尖整性、Z[j]范数首项及原形式积分给逐素幂界；互补层扩到所有p的奇正赋值，并对δ₂=1/χ₋₄给一个无条件Gaussian主型筛。 变化大导子、共同负根号及未入CM接触集的素仍可存在；全j高度和全部p的排除继续。
+
 [R1925](results/R1925-original-first-crossed-coefficient-and-exact-central-vanishing.md)：原正标签b_h,1对全大p恒零；负标签r₋>0⇔b_h,2=0⇔真实L(f₋χ₋p,2)=0，且b_h′,1随之自动零。真整数首位同余、同一端点、Wald同平方类的偶赋值及亚凸界支付系数等价；Burungale–Tian任意p的CM逆定理加原Selmer夹含支付类群反向。 原浅支必要条件现在为b_h′,2=0或负标签中央零；所得两个正密度素数集上b_h,2真非零。没有全大p中央非零或正标签剩余单系数非零，全部E覆盖仍缺。
 
 [R1924](results/R1924-original-CM-endpoint-and-Robert-two-layer-integral-elimination.md)：同一原非中央I₂精确等于原六p挠点纵坐标惯性槽乘单位，指定p位赋值相同；与同一Robert真单位p²整格联立，单位行列式给rε≥2⇒B_h∈p²、B_{h+e}∈p、B_{h+2e}整。正标签另有35B_h/p²+84B_{h+e}/p+40B_{h+2e}=0(modp)。 原最大raw格在R1922负标签消失时仍须满足此正标签条件；尚缺独立非零，不能把h′或另一p位当作同一端点重复计数。
