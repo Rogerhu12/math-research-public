@@ -47,7 +47,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r938_read_actual_continuous_q1_capacity_boundary_couplings_and_true_normal_loads_on_the_complete_retained_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r938_differentiate_the_actual_normalized_boundary_obstruction_and_constrain_its_true_shape_step.py
             /topics/visible-flex-new-mechanism/scripts/r939_preserve_actual_first_jets_while_changing_principal_bends_and_ball_normals_with_saved_ambient_polynomial_layers.py
-            /topics/visible-flex-new-mechanism/topics/visible-flex-new-mechanism/scripts/r939_control_actual_principal_bends_and_boundary_obstructions_with_complete_first_and_second_jet_world_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r939_control_actual_principal_bends_and_boundary_obstructions_with_complete_first_and_second_jet_world_steps.py
             /topics/visible-flex-new-mechanism/scripts/r939_solve_many_actual_curvature_inequalities_with_hard_boundary_rows_and_a_checked_quadratic_step.py
             /topics/visible-flex-new-mechanism/computations/many-actual-principal-peaks-and-hard-boundary-complete-world-20261205.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
