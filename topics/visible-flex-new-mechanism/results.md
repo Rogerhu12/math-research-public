@@ -170,3 +170,5 @@
 - [原极带两容量场与 92 个实际空间方向的恢复](<notes/2026-12-05-47470345170-the-restored-polar-capacity-fields-and-principal-spatial-centers-before-the-first-update.md>)。两独网的指定度量曲率残差平方为 52.7589/52.4613，自由径投影为 38.4161/37.5473。首步前保存方向成功，检查点变量错误已修。
 
 - 2026-12-05：[47468983386首次单容量完整真形导与四微步](notes/2026-12-05-47468983386-the-one-capacity-physical-adjoint-passes-but-the-four-small-world-steps-use-the-curvature-margin.md)。144列，6唯一方向52幅4取，R/√R新稀疏伴随FD过；14字段/10伴随/stress全存。√R 13.74455→13.74350，e .320953→.320936，κ2.000054→2.037863接近1/.49；移仅.000851，硬六0、有限球负。14阶径拟合余未分离，不把R全当角变差，继续新径空间与真实多峰/有限幅门。
+
+- [完整固定度量的闭单位切场兼容证](results/R939-a-closed-unit-tangent-evolution-controls-the-complete-fixed-metric-by-one-periodic-primitive.md)：固定a,S,L，真实闭截形X=C+a Iu e；r=(ae)s−(Se+LT)u给Xs=Se+LT+Iu r，η=|Iu r|/L使全部相对Gram误≤2η+η²，周期primitive范≤π/2。含另一端真实中心约束，不给缺失的非线性解/硬口/管；0重旧数值。
