@@ -1,0 +1,154 @@
+{
+  "source_plan": "parameters/contact_H080_compliant_K16_K20_at_270_4f20805d.json",
+  "material_donor": "00097b66bb9faf183519d7ba7844ef5b8e539eaf76a378d391c654ff5a06a237",
+  "parent": "61efa9d4fc4761e947b3a7b133e170d46d2edef547a74740f1f1a170c90acde3",
+  "A": "b97660e5dbb646ec51788e379e2d803b7af6295f660211b5994cc1775691cd68",
+  "W": "edbfbaa05a3a685ae1e9c9ca6ad2eabe3626be767880896bff8f6f0afe0ee30a",
+  "H0": "593bbfab0daad41f81052e8c3acf3e66ff50070239fbe2a73ed43c6c491ea186",
+  "files": {
+    "A": {
+      "path": "reference_arrays/A.npz",
+      "npz_sha256": "5f5b27969cfb6c92311d06e5717a7b6422828a2285f9d30ad4a7c8fc095e3ba3",
+      "raw_sha256": "b97660e5dbb646ec51788e379e2d803b7af6295f660211b5994cc1775691cd68",
+      "shape": [
+        6,
+        843
+      ]
+    },
+    "H0_rows_0": {
+      "path": "reference_arrays/H0_rows_0.npz",
+      "npz_sha256": "8b0e0ba4487ef3f7013e14d1ff942a7da5883e29f768c442f21dceb30a482f74",
+      "raw_sha256": "94cabbd3fe899856dc67fdd66d20ac58f305be196729c3fe7a8a909feb88ae23",
+      "shape": [
+        256,
+        843
+      ]
+    },
+    "H0_rows_256": {
+      "path": "reference_arrays/H0_rows_256.npz",
+      "npz_sha256": "448eb140e79f670114fda9f32d1bfeae84b0104fda99aaaa04021999a4a3bb9d",
+      "raw_sha256": "84e9507a3acfb5a43b2cf16093fb0bbbb860e1f4f8ce5cc292ee04d1b098fe7a",
+      "shape": [
+        256,
+        843
+      ]
+    },
+    "H0_rows_512": {
+      "path": "reference_arrays/H0_rows_512.npz",
+      "npz_sha256": "2a99bcba1c88e88d28ede38a86443a3455a6f446a49c12274cdf04f0d590e14b",
+      "raw_sha256": "f82872dbcb22079f310a20530dae0965c37f744868a114f6a9b64b33b29a4e6a",
+      "shape": [
+        256,
+        843
+      ]
+    },
+    "H0_rows_768": {
+      "path": "reference_arrays/H0_rows_768.npz",
+      "npz_sha256": "fcbf5a81af175b6a5f8dfcfc88843f4c7a805b6fd10ac30b28211d102096d364",
+      "raw_sha256": "699d954187dd11c4bff0d12dc843fa4487235585f7f70571fb8c36417dfbef2f",
+      "shape": [
+        75,
+        843
+      ]
+    },
+    "W_rows_0": {
+      "path": "reference_arrays/W_rows_0.npz",
+      "npz_sha256": "5ec3436ebeaf85e39a290cf5ad67c2f3db0b230b6049789945ee04449f1bc999",
+      "raw_sha256": "65fcd7d55517d87396e26c2cd6c5662eb323e4f32f7fbb1b5f24f6d4e1d84b71",
+      "shape": [
+        256,
+        837
+      ]
+    },
+    "W_rows_256": {
+      "path": "reference_arrays/W_rows_256.npz",
+      "npz_sha256": "1de1238a4b0c5cbdfea310e611ff440458e84e3b1f1550428935e9cc6aa2393d",
+      "raw_sha256": "18712c558f9b2605c1c2a2da0bf122b9b26fa60b382048813884aff65751ea1a",
+      "shape": [
+        256,
+        837
+      ]
+    },
+    "W_rows_512": {
+      "path": "reference_arrays/W_rows_512.npz",
+      "npz_sha256": "8d1f0f605d8503f9ace882e34b42d97bd9eadc9a236561051fc4130e33989e34",
+      "raw_sha256": "7035ef2265a4f13016d495a06eebc916eb440dd440be2788a5d3c1694e6ae08c",
+      "shape": [
+        256,
+        837
+      ]
+    },
+    "W_rows_768": {
+      "path": "reference_arrays/W_rows_768.npz",
+      "npz_sha256": "e64f7656750db9547b3dbf67812cbf98028f5b5c3a5ab7f73264f8d0e698bc1d",
+      "raw_sha256": "3e6bb2ccca3eb85fb08dfb41d69b861404c36b92d8063c35e6af9ba9caa56881",
+      "shape": [
+        75,
+        837
+      ]
+    }
+  },
+  "native_combination": {
+    "original_allowed": 633,
+    "new_shell_directions": 204,
+    "original_travel": 0,
+    "target_allowed": 837,
+    "common_physical": 627,
+    "signed_bulk_H0": "7d4325866f3c3df8fb58b0199212c35a16a3e5c92f9df0c020612f1ed3379a34",
+    "signed_phase_H0": "4f6e3f47a398ecb597ced5bba7dec98628cd097eb054f4a22b81eb1ff6cefddd",
+    "common_H0_exact": true,
+    "common_H0_relative": 0.0,
+    "common_H0_max_abs": 0.0,
+    "common_A_exact": true,
+    "common_A_max_abs": 0.0,
+    "common_A_row_relative": 0.0,
+    "phase_column_action_relative_errors": [
+      1.1380300810476661e-15,
+      4.253860095857007e-15,
+      3.4492214643242075e-15,
+      3.762509831983873e-15,
+      4.687975263609326e-15,
+      2.837535585741351e-15,
+      3.148586785456355e-15,
+      3.744819032841113e-15,
+      3.663035495718288e-15,
+      3.658172805643449e-15,
+      2.9906355535635447e-15,
+      3.784184197382302e-15
+    ],
+    "source_metric_probes": [
+      {
+        "vector_sha256": "b3c9d0db5e2cbd08e80ddf581df48d2356df2951108d0958f3aae46da6941e18",
+        "relative_l2": 7.398601148990766e-16,
+        "maximum_absolute": 9.094947017729282e-12
+      },
+      {
+        "vector_sha256": "f48b65992103e5a1f61ab1f06ea9419fcea98beae758302fd18c4126531d5d13",
+        "relative_l2": 6.110715601649345e-16,
+        "maximum_absolute": 7.275957614183426e-12
+      }
+    ],
+    "new_cross_sha256": "76cb38a0c86ead144397c23a125e16a114d2446fc7cb624a0ddfbd01f13cf5cf",
+    "target_native_H0_sha256": "593bbfab0daad41f81052e8c3acf3e66ff50070239fbe2a73ed43c6c491ea186",
+    "sign": "Native stress-free Koiter second derivative. The loaded Hessian and fixed-pad contact terms are computed separately at each measured state."
+  },
+  "physical_inclusion": {
+    "old_coordinates": 639,
+    "fine_coordinates": 843,
+    "old_allowed": 633,
+    "fine_allowed": 837,
+    "added": 204,
+    "old_columns_retained_exact": true,
+    "relative_A_restriction": 1.1528890437736327e-17,
+    "relative_H0_restriction": 0.0,
+    "control_residual": 8.326672684688674e-16,
+    "old_W_sha256": "5a24d483187b4b735cc638bc2ef8ffafb80bac2296db0417a4e5aa1952b83b41",
+    "fine_W_sha256": "edbfbaa05a3a685ae1e9c9ca6ad2eabe3626be767880896bff8f6f0afe0ee30a",
+    "old_metric_min": 0.9999999999169592,
+    "old_metric_floor": 1e-10,
+    "new_metric_min": 814.0725636770753,
+    "new_metric_floor": 1.918644071711109e-08,
+    "new_metric_floor_count": 0,
+    "Koiter_cross_after": 3.4063560819278866e-12
+  }
+}
