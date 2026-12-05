@@ -1,0 +1,41 @@
+{
+  "schema": "q151-process-local-fixed-sample-cache-v1",
+  "context": {
+    "event": "dcec15925e23212362b6c6749fa928f35f130f2650ee0cd1f2c50f397a1068d2",
+    "h_mm": 0.2,
+    "natural_reference_sha256": "889deb38bff6741c9baa909dd9359769d75610cfc4ad560ef89a69f15371bd0b"
+  },
+  "context_sha256": "a59e8063b89e8e4861c81bc3b92687dbfec895999508762da358ec545c9a8d8b",
+  "implementation_sha256": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+  "cached_sample_count": 0,
+  "sample_manifest_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "cache_closed": true,
+  "stats": {
+    "calls": 0,
+    "original_sample_calls": 0,
+    "cache_hits": 0,
+    "writes": 0,
+    "raw_bytes_written": 0,
+    "stored_bytes": 0,
+    "written_array_count": 0,
+    "original_sample_seconds": 0.0,
+    "write_seconds": 0.0,
+    "read_seconds": 0.0,
+    "io_fallbacks": 0,
+    "layout_fallbacks": 0,
+    "space_fallbacks": 0,
+    "cache_corruption_fallbacks": 0,
+    "failures": []
+  },
+  "model_coefficients": 3009,
+  "material_h_mm": 0.2,
+  "scale": 1.0,
+  "old_sample_operator_changed": false,
+  "cached_equilibrium_or_force_arrays": 0,
+  "owner_sampler_replaced": false,
+  "copied_model_cannot_share_bound_sampler": true,
+  "full_raw_payload_digest_verified_on_every_load": true,
+  "restored_cross_process_cache_members": 0,
+  "numerical_acceptance_gates_changed": false,
+  "cache_disposable_not_an_official_array_artifact": true
+}
