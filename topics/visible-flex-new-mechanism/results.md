@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [Cyclic boundary order bounds each curved leg of a prescribed material cylinder](results/R939-cyclic-order-and-reach-shortcuts-bound-the-curved-legs-of-a-cylindrical-sphere-for-every-boundary-reparametrization.md) Closed-cell monotone lift feasibility gives a rigorous Fréchet lower bound for any material circle registration. Directed reach shortcuts separately bound the two reference meridian lengths.
+
 - [Two excluded separating cylinders and six changed physical poses](notes/R939-the-second-displaced-cylindrical-band-excludes-every-rotational-metric-and-six-new-poses-change-the-hard-intrinsic-distance-budget.md) The second original band forces relative error above .19024038 for every rotational reference and every curved join. Five revised bands clear both orders of the complete polar cap tests.
 
 - [真早肩与偏极.82帽间首个非圆直柱排任旋转g](notes/R938-the-two-displaced-hard-rims-and-one-nonround-cylinder-exclude-every-rotational-metric-on-the-first-complete-layout.md) 全标相下界1.4078195095，两个真硬圈加原柱段上界1.236852900，强迫相对误差>.12875326；原柱整段刚移.03364仍排1ppm。
