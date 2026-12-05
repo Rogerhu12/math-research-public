@@ -451,3 +451,8 @@ V_j已经有有限cover非代数性和原ordinary3/惯4判据；eligible/t0的su
 ### R98 真Weierstrass母数之后
 
 原principal母数次数有统一48界（canonical变量须乘p^t），但其余零点处原Mellin分子值仍未知。大多数tame角色可逆不等于指定principal非零，也不自动给一个标量在全部χ可逆。继续同一原目标的整除及全位矩阵，不以角密度替代prime密度。
+
+
+### R98 ordinary解析与整除已完全比较
+
+无需再补全ST解析到bounded measure的缺桥；原所有χ、nonunit annuli和深wild根已付。剩余为如何让一个固定global对象在全部地方满足这些真实除法，或直接迫原principal首导数在无穷p非零。原principal低degree界不计算其分子，local联合像也不是固定一个全局scalar的全角色好性。

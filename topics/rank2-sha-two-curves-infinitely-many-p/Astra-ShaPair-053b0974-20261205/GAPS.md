@@ -331,3 +331,8 @@ binomial基替换仅det-one，不冒称整矩阵。非零初始Hankel由原x_n�
 ### R98 任意χ的μ与有限λ界区别
 
 μ=0用精确不同的Zp原子和有限p^h quotient，不要求χ阶有界；λ≤48另用有限degree的cyclotomic系数norm，只有principal或满足显式阈值者。一般χ仅异常计数及≤48/≥p二分。候选bin的Q-rank≤7排除的是固定有限det素，不是任意modp超平面都可当Q超平面。
+
+
+### R98 full-disk比较保完整分量
+
+Mahler pairing先在每一strict weight disk选h，再用ST开盘半径作连续性，未把任意analytic distribution当bounded。有限门槛只在实际degree≤D，不能忽略wild乘p^t。ξ非平凡用primitive Gauss，χ=ξ=1用中心化全measure的−p/(p−1)，不漏nonunits；marker-split的其它零点条件一直存在。

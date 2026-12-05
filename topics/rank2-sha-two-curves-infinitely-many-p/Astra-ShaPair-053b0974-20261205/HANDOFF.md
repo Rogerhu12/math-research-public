@@ -33,7 +33,7 @@
 
 - R91固定逆保wild/nonunit；scalar图与外幂惯成本½HlogH、¼H²logH，裸D的Esplit成本≳HlogH。三者不可移作单列credit。
 
-- R92：joint/t=0及原E-Frob条件下，原usual∞恰固定K全盘整；finite给各p^k层非零simple pole，留数v(M′)−k+1。bounded⇒bad无需joint/t。一差无条件整；惰两真实b槽浅位非零与全位净预算仍缺，不能把未生成/wild/Esplit费用删去。
+- R92旧逆：joint/t0/E-Frob下usual∞恰全盘整；finite各p^k真simple pole价v(M′)−k+1。惰两槽浅位及全位净预算仍缺，nongenerator/wild/Esplit费用保留。
 
 - R93：预选固定pure-wild锚，原CM residue及旧det修正U证两行独立；CM高度和五点p进插值给individual log秩二。相同2n行在J≤(ℓ+4)n+C满秩。首壳两行共用m维空间，未给principal完整和非零。
 
@@ -47,7 +47,7 @@
 
 - R98真Hankel：无穷非零D_N每方向v≥2N(N−1)，复端log(2/R)，其余费用保原forcing。原双GH闭首壳核不可meromorphic，固定Möbius亦无效；全deep尾无限秩且有有效原行窗。local minor依q，不控制同一initial D_N。
 
-- R98全χ原W均μ=0，principal λ∈[4,48]（canonical wild再乘p^t）；异常角数≪m/(logp)^(1/8)、高λ角≪m/(logp)^(1/7)。该角色密度不供应原principal NV。
+- R98全χ原W均μ=0，principal λ∈[4,48]（wild乘p^t）；异常角数界不供应principal NV。任大ordinary原V全ST盘解析⇔全χ真W整除E·M137M219⇔全annuli整measure。实际D≤48可用p^-1/(192p)门槛；hidden深wild根须原乘积≥3重，marker-split另有根。
 
 ## 当前路线与未付处
 
@@ -61,7 +61,7 @@ R93已付两原同一minor的线性列窗；R95已付真实十列全位index及�
 
 22:10公私partial clone真pull成功；22:18磁盘满后只复制本会public clone至内存卷，22:19真实pull/rebase及push恢复，读75a8dada；三规则blob未变。API不称pull。
 
-- public_read_commit: 2b162808edd610d919bd7bcdc5109865e2ef28d2
+- public_read_commit: dce4e56551b86fad6330e8eb987427ee35639a37
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

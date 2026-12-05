@@ -331,3 +331,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R98 补篇 — 真49原子的Weierstrass次数和例外角色
 
 [完整证明](results/R98-supplement-weierstrass-degrees-and-the-exceptional-tame-characters.md)。所有大p、所有tameχ均μ(Wχ)=0；原principal用八维box及Vandermonde给4≤λ≤48。固定χ阶d且p>C_b^(2φ(d))时同样≤48，非hidden其实0；不推广到任意χ。任p的异常χ数分别≪m/(logp)^(1/8)、≪m/(logp)^(1/7)，来自真support的仿射rank8/7；λ≤48或λ≥p。canonical wild变量实际次数再乘p^t。已知真实distinguished母数时precision p^v原分子需vD jets，未计算原principal值。另有dyadic小阶例外界，皆保χ与p量词。
+
+
+### R98 补篇 — 真ordinary全盘解析恰原整Mellin除法
+
+[完整证明](results/R98-supplement-the-full-ordinary-disk-and-marked-mellin-divisibility.md)。任大普通p，不需marker/joint/t条件，原V_j全ST开盘解析⇔所有实际Wχ的distinguished多项式整除Eχ,j M137χM219χ⇔完整原V有界整measure。以局部解析test的Mahler系数指数衰减，先构真analytic Mellin，逐重根除法后才得bounded；全annuli及mass0消原点。实际D≤D时跨p^-1/(4Dp)已够，D48门槛只给真degree≤48者。hidden χ及所有ξ^(p^t)=1的primitive shell给原乘积至少3重；marker inert时这些测试充分，split仍保额外根。
