@@ -27,9 +27,9 @@ function prep(M,J,c){
 function getPoly(data,i){
  const {block,h,clock,c,anchors}=data,base=Math.floor(i/block)*block;
  if(data.active!==base){
-   let state=anchors[base/block],states=[state],slopes=[base?slope(state,clock.grid,base*h,c):null];
+   let state=anchors[base/block],states=[state],slopes=[base?slope(state,clock.grid,(base-1)*h+h,c):null];
    for(let j=base;j<Math.min(data.J,base+block);j++){
-    if(j)state=rk(state,clock.grid,j*h,h,c);states.push(state);slopes.push(slope(state,clock.grid,(j+1)*h,c));
+    if(j)state=rk(state,clock.grid,j*h,h,c);states.push(state);slopes.push(slope(state,clock.grid,j*h+h,c));
    }
    data.active=base;data.states=states;data.slopes=slopes;
  }
