@@ -45,16 +45,16 @@ class WindowSearch:
             near=float(d.min());t=near/(2*r)
             # Linear continuation is used only in the pose objective past the short-chord radius.
             U=2*r*np.arcsin(min(t,.998))+max(t-.998,0.)*2*r/.063
-            gap=np.min((X-center)@axis)*(2*i-1)-b/2 if i else -np.max((X-center)@axis)-b/2
+            projected=(X-center)@axis
+            gap=(projected.min() if i else -projected.max())-b/2
             metrics.append((label,U,float(gap)))
         Y,N=self.hard;Y=(Y-center)@R;N=N@R
         normals=outward[:,:2];horiz=local[:,:2]
         tube=[]
         for sg in (-1,1):
-            for fixed,oval in ((Y,horiz+sg*r*normals),(Y+sg*r*N,horiz),
-                               (Y+sg*r*N,horiz-sg*r*normals)):
+            for fixed,oval,required in ((Y,horiz+sg*r*normals,r),(Y+sg*r*N,horiz,r),
+                                        (Y+sg*r*N,horiz-sg*r*normals,2*r)):
                 distances=np.hypot(cdist(fixed[:,:2],oval),np.maximum(abs(fixed[:,2])-b/2,0.)[:,None])
-                required=2*r if fixed is not Y and oval is not horiz else r
                 tube.append(float(distances.min()-required))
         qi=self.poly.q[::13];f=qi@R;bound=np.max(horiz@f[:,:2].T,axis=0)+P*np.pi/len(G)*np.linalg.norm(f[:,:2],axis=1)
         room=float(np.min(self.poly.u[::13]-self.poly.b[::13]-qi@center-bound-b/2*abs(f[:,2])))
