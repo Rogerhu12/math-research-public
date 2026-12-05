@@ -1,0 +1,15 @@
+# The three rounded wide sphere joins have true initial diameter below 2.879905
+
+**已证明（有向区间计算）。** For each of the three complete initial surfaces built with the rounded receiver, $D_0<2.879905$. The thickness target $D_0/10$ is therefore below $.287991$. Their reflected halves use the same origin. [Three specific joins and their measured curvature](R939-three-complete-wide-sphere-joins-with-the-rounded-true-polar-receivers-fit-a-smaller-initial-diameter-but-their-free-middle-still-penetrates-an-inward-ball.md)
+
+Write $O=1.39-1.10\cdot .69$ and $b=.32$. The original spindle part was bounded on 768 latitude intervals. In the added part the inward parallel center profile has transverse radius $a-bc$ and its positive meridian mass is $(R_m-b)\,dc$ in the increasing-$c$ direction. While proceeding toward the axis, the transverse radius decreases by that mass. The axial position increases by its integral against $c/\sqrt{1-c^2}$. On each of 576 cells the exact polynomial mass times the upper endpoint weight bounds the axial increase. Combining the larger axial position with the earlier transverse radius bounds both the origin distance and the distance from the receiver center $Oe_z$. Adding $b$ encloses the entire outer parallel. This gives origin radius below $1.439953$ and receiver-centered radius below $1.072174$. [Meridian law, mass and rolling construction](R939-the-true-wide-polar-disks-extend-to-complete-convex-receivers-with-radius-at-least-point-three-two-and-a-shorter-horizontal-axis.md)
+
+At height $z$, let $l,u$ be the two stopped donor heights and $w$ the actual interpolation weight. The interpolated horizontal point equals the same convex combination of the donor horizontal points at their common normal angle. Its norm is bounded by
+$$
+(1-w)\sqrt{1.427238^2-l^2}+w\sqrt{M^2-(u-O)^2},
+$$
+where $M$ is the preceding receiver-centered radius bound. Adding $z^2$ to the square of this expression and enclosing the result over 2048 intervals gives free-middle origin radii below $1.427464$, $1.427608$, and $1.432469$, in the order of the three published joins. The homogeneous cutoffs decrease the horizontal radius at each fixed height. The largest stopped native height is $.168$.
+
+The actual zero-offset native Fourier datum with SHA-256 `6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3` covers physical height $.170$ in all material quadrants. The directed propagation closed its final 44 angular cells at 1536 subdivisions, reached its target by source ring 43 and bounded the height/normal-longitude Jacobian below by $.00097269$. This reuses the registered coefficients without rerunning the original shape evolution.
+
+Run 47513869553, job 145654967513, took 28.0124 seconds for the scientific step. Its summary SHA-256 is `4b0f105eb2a3959773cb5dc082e0821cd336611a7c5fb58be06f74a7bee746df`. The diameter proof covers these three initial joins. The previously reported inward-ball crossings persist in their free middles. [Calculation and artifact](https://github.com/Rogerhu12/math-research-public/actions/runs/47513869553)
