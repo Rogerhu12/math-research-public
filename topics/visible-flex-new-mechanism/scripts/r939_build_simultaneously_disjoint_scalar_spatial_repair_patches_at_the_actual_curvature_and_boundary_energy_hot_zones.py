@@ -1,12 +1,15 @@
 """Disjoint true ambient scalar patches with exact ambient jets and a uniform global line-derivative bound."""
 import numpy as np
 
-from r939_evaluate_both_true_finite_principal_curvature_pencils_and_all_ordered_rolling_chords_of_one_spatial_scalar_field import field
 
 
-def gauges():
+def gauges(e,u,v):
     def peak(d):return 10*(d/(d+8))**(d/2)*(8/(d+8))**4
-    return np.array((peak(1),peak(2),peak(2),peak(3)/2,peak(3),peak(3)/2))
+    ne,nu,nv=(np.linalg.norm(a) for a in (e,u,v));du,dv=abs(e@u),abs(e@v)
+    # Keep the longitudinal terms even for frames imported as rounded numbers.
+    return np.array((ne*peak(1),ne*nu*peak(2)+du,ne*nv*peak(2)+dv,
+            ne*nu*nu*peak(3)/2+nu*du,ne*nu*nv*peak(3)+nu*dv+nv*du,
+            ne*nv*nv*peak(3)/2+nv*dv))
 
 
 def tangent_frame(n,v):
