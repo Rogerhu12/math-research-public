@@ -1,0 +1,52 @@
+{
+  "snapshot": "a6b82478e80349dd85907e93ac3dd306d86df5481694bf136972494481736f4c",
+  "x": "3315df221ba1c08b443af7c0ffc20502b19b0124eb3aa1358169a0936b958cda",
+  "d": "04ec070c904318ca3f562f51d5bff491cb0ac1738d37229672795d3712ef2b27",
+  "gs": "390aabd913887df426ecf4fa4f00829b694e9fd9791ec9d3ca6dea8ccfcb94c7",
+  "observed": {
+    "membrane_J": 0.0006541397786576708,
+    "bending_J": 0.07894938590366654,
+    "shell_J": 0.0796035256823242,
+    "min_area_ratio": 0.9996815747077912,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0004089215887038671,
+      "middle_max": 0.00039344616608320496,
+      "exterior_min": -0.00641503274181342,
+      "exterior_max": 0.006861433078667653,
+      "interior_min": -0.006698582170386243,
+      "interior_max": 0.006036537192426585
+    },
+    "source_rule": "g5t512",
+    "x_sha256": "3315df221ba1c08b443af7c0ffc20502b19b0124eb3aa1358169a0936b958cda",
+    "d_sha256": "04ec070c904318ca3f562f51d5bff491cb0ac1738d37229672795d3712ef2b27",
+    "total_potential_J": 0.11531195222408248,
+    "contact_J": 0.000153154812293413,
+    "finger_J": 0.03555527172946488,
+    "drive_torque_Nm": 7.858790895820533e-12,
+    "upper_drive_torque_Nm": 7.858790895820533e-12,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      5.962824139456324,
+      5.962824139530345
+    ],
+    "finger_travel_mm": [
+      5.962824140418146,
+      5.962824140403299
+    ],
+    "finger_area_mm2": [
+      2.422728681960676,
+      2.422728681960676
+    ],
+    "C_over_C0": -0.3403275578410728,
+    "projected_C_mm": -3.0552161288331767,
+    "projected_S_mm": -3.9126285181328767e-10,
+    "amplitude_ratio": 0.3403275578410728,
+    "projected_inf": 4.7183142232751305e-08,
+    "projected_l2": 5.457648666633709e-08,
+    "constraint_residual": 6.241582500409598e-16,
+    "operator_identity": "1a754e2583021ff8c57cddec761c56170a9bdeb00645eba99f92e0f3259c7ad5",
+    "upper_pose_min_correlation": 0.9995703855389861,
+    "lower_yaw_correlation": 1.0000675876165723,
+    "proper_pose": true
+  }
+}
