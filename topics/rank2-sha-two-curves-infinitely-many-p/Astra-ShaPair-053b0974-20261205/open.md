@@ -137,4 +137,4 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 
 ## R65：真实乘法测度上的紧曲与全位成本
 
-双bad使同一μ137⊠×μ219的principal Mellin阶≥4；H=ΣP137,nP219,n uⁿ/n!实际Mehler restriction到disc6紧曲，真同指标arch平均已付。现在需在同一个几何/整对象支付全p的非principal零分母与惰radius p^-1/(p+1)，或从该紧曲真实代数模型得别的非消失。整数b>1 primitive虽扩复radius，却不是真fix-CM Hecke分支；后者Schwarz multiplier复绝对值1，不能借用前者扩圈。实际Serre–Tate/Igusa与全old标架比较仍在核，未以共享Ω²代替证明。
+双bad使同一μ137⊠×μ219的principal Mellin阶≥4；H=ΣP137,nP219,n uⁿ/n!实际Mehler restriction到disc6紧曲，真同指标arch平均已付。现在需在同一个几何/整对象支付全p的非principal零分母与惰radius p^-1/(p+1)，或从该紧曲真实代数模型得别的非消失。整数b>1 primitive虽扩复radius，却不是真fix-CM Hecke分支；后者Schwarz multiplier复绝对值1，不能借用前者扩圈。R65补篇现已逐target主极化/CM horizontal frame/KS/Katz付实际Serre–Tate比较u=Ω²log q12，原section为ΩH。它不自动给整数b-difference primitive的代数下降、不消惰与非principal分母。

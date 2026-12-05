@@ -39,3 +39,7 @@ R64已原生4轮推14e09f28f89efd3743832bfac1b78100b65f3e37，公读f2b02833f544
 root/global全文核67cde9edb39b81641188a560da4c059bae6d355a：完整μ乘法push、每tame/annulus、Mehler全部old signs、Q-rational symplectic embedding、B discr6、Minkowski compactness、sphere/Laplace-Tauber同指标均方、共同惰n序列及eligible b第a原像均核。修改73/137的split措辞及good prime有限例外范围；root亲读Bayer–Blanco-Chacón§1.2 Th1.2并纠正原末尾定位。另明记b>1扩圈非compact fix-CM Hecke分支。BCGS A/B/C与BP3.5/3.17/A.10已亲读记scope，未将all-support NV代替原first-support。R64迹零补篇7轮native推dc021a5bb944791ddb033f875391a8bbf4be1ab6，公读a924807fd0f69d267827752aa66c44b4cee0a2f0，#85评论7439171966。私库pull因signal9退出，已确认无git进程、清0byte遗留index.lock，将只读checkout收为根文件并启sparse-index后重试，未标记为同步成功。
 
 14:02 UTC补记：私库sparse-index重试真实pull main成功至e3dbe51453a977daa3d0a0894018a191cf6b630d，根blob仍f91824ac60d4bc6180e9920d249caacfde83f714。公库也启用sparse-index以减少无关路径checkout内存。下一私库同步不晚于15:02 UTC。
+
+### 2026-12-05 14:17 UTC — exact arithmetic frame of the compact crossed source
+
+R65已native3轮推687338ab92fe5f82b4ef725c0db4a0d01a5a4bac，公读e44398658ca95e34ae773f983a593cfc4f408fd2；评论7439313968/7439314134/7439314332。root/global全文审ca07996e820b41b2206bb8722cad232205e8194a；root亲读Katz主定理3.7.1–2与4.3.1–2并看PDF28/37页原图。正反period投影与target principal dual均核；whole-germ KS=(β²/(2πi))(I−tM)dZ(I−tM)^t=Sdu，故精确u=Ω²log q12。section平方有限jet下降与签根保完整原H，不把共享Ω自动当别的chart，也未接Stark。R66全深BP稿已独审，随后另提交。

@@ -512,3 +512,7 @@ Uniform torsion on the projective ring-class fields follows from two fixed inert
 ## R65 — the genuine crossed product on a compact curve
 
 The product is on the two actual additive measures pushed by multiplication, hence its full unit Mellin transform is their product. Its complete signed theta coefficients have a common positive-radius Mehler germ on the discriminant-6 quaternionic curve; compactness supplies an exact mean on the same coefficient indices, not a product of separately chosen maxima. This pays a new archimedean input only. The same paired coefficients retain inert slope 1/(p+1), and the original fourth dilation primitive is integral only with all its eligible-generator hypotheses and tame factors. The integer dilation enlarging the complex disk is not a centre-preserving geometric Hecke branch. No compactness, ordinary algebraic chart, Artin packet or global nonvanishing is silently substituted for those unpaid comparisons.
+
+### R65 arithmetic frame paid
+
+The split ordinary marked compact curve now has the exact arithmetic chart u=Omega_p^2 log q12. The initial antiholomorphic space is defined factor by factor, the Igusa duals use the target principal polarizations, and the complete Kodaira–Spencer matrix gives one mixed entry du without doubling. The half-determinant section is Omega_p H in the actual Igusa frame. This is a comparison of the original whole measure, not an asserted descent of its integer-dilation primitives or a comparison with an adjoint Stark value.

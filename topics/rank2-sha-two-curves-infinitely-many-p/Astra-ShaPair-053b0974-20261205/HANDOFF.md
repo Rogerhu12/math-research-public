@@ -51,19 +51,19 @@
 
 - R64同一quartic系统的全p^n首/双类已付；用原Tate Selmer秩≥3、两strict rows、三标actual finite–singular及PT证明usual Sha∞迫全类0。跨p保完整U_q张量，失败给共同AP上1244T两行皆0。两惰checker统一杀tors；free格等价唯一trace-zero整原像，任意coboundary不够。未证NV。
 
-- R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch均方主项、普通/惰半径及eligible b第四primitive整性已付。惰与非principal费用未消，不以紧性当NV。
+- R65两原真实乘法Mellin=M137M219；同一H=ΣP137,nP219,n uⁿ/n!落disc6紧quaternion曲线，保全old theta相位。精确同指标arch平均/全位radius已付；实际KS/Igusa给u=Ω²log q12及原section的ΩH标架，ordinary整图同源。惰/非principal费用未消。
 
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-并行排除所有大ordinary p双M′精确零：R58真V复radius0，R65真乘法H有正复radius/compact几何；后者同一第四primitive仍须支付惰性及全部非principal分母。整数b>1扩圈不是compact曲的fix-CM Hecke分支；正核实际代数/Igusa标架，不提前宣称已付。
+并行排除所有大ordinary p双M′精确零：R58真V复radius0，R65真乘法H有正复radius/compact几何；后者同一第四primitive仍须支付惰性及全部非principal分母。整数b>1扩圈不是compact曲的fix-CM Hecke分支；实际代数/Igusa标架已付；原差分primitive是否几何下降及全位净值仍待。
 
 ## 实际同步与规则
 
 13:01 UTC重建两库部分克隆。公库每推前pull --rebase并核双README；私库13:54首次pull signal9，确认无进程后清遗留锁、收根文件sparse-index重试，14:02已核真实pull成功，私根规则同。旧故障/重试见log；API CAS不记pull。
 
-- public_read_commit: e44398658ca95e34ae773f983a593cfc4f408fd2
+- public_read_commit: bf6c97ec1fee9c271c4503ba522e81166c7a973f
 - private_read_commit: e3dbe51453a977daa3d0a0894018a191cf6b630d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
