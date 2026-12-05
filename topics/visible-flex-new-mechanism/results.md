@@ -2,6 +2,7 @@
 
 ## 新增结论
 
+- **数值** [四级全空间切变与两套十七时相实物](./notes/2026-12-05-47485704328-four-finite-spatial-tangent-frame-changes-lower-the-error-of-one-frozen-metric-on-the-whole-moving-sphere.md)，50 个位置的三分量切向张量修正使同一固定 $g$ 的误差降至 $.19921/.19943$。
 - [Two moving disks and belts on one exact metric with uniform tubes](results/R939-the-two-continuously-moving-polar-disks-carry-one-exact-metric-through-a-positive-taper-and-a-finite-ruled-belt-with-whole-hard-piece-tubes.md) A single explicit positive taper, a .20 ruled extension, full hard-piece .30 strips, and a two-pole displacement of .95 reduce the problem to one free annulus on either side.
 
 - **已证明** [空间局部线性形变精确修复三个度量分量](./results/R939-a-local-spatial-affine-change-installs-all-three-metric-coefficients-with-an-explicit-whole-surface-tube-budget.md)，已给全表面两序法球的有限幅预算及中心周围的误差界。
