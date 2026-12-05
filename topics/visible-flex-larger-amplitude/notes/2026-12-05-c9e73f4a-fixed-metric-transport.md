@@ -153,3 +153,11 @@ Each of the six cut-exchange solves reached its20-round cap while still discover
 |wide.jsonl|dcebcd1d83cf58e4f40ce6745fddeea9c66ef3c421789bf51dce5803c165a8b4|
 |states/wide2.json|e1ffe8b67cc4a64e94082be2d74192ac57b6f9d018d6cff61554611600e99e25|
 |states/wide4.json|e46a0c2d1bcb08829f9afa3275ec6f0443ec08eb45bab855b00ef50b6cf0e28c|
+
+## Actual cancellation of the earlier five-hour phase-cone job
+
+The older source0a273a90b7496b3ad35bc7f95676542af035bb1f launched run47442378323/job145423142051. Its step9, “Solve phase cones and the full physical radial graph”, was actually cancelled at2026-12-05 03:55:30.356 UTC; the later manifest/upload steps completed. The root read the actual job status, full43,652-character log and artifact metadata. This is not a successful five-step solve and is not a mathematical refutation.
+
+The only scientific rows were warm_transfer and actual_parent. The latter reports Gram.016706829062979763, sampled D2.5671620791339533, κD10.00038879433395, material ratio.20193688155828032, leaf λ range[−.002114420116331761,.0005133403852939939], any-fixed-leaf gauge floor8.690335143275e−5 and the chosen-reference floor.00015466051712009765. No accepted iterate, complete final checkpoint or five-step numerical result was returned. Its remaining partial bytes are preserved as such; they cannot be carried into the new3675 continuation as a solved parent.
+
+Artifact15914127239 is1261B, ZIP SHA25674506dcecac5b50076d8ac7516e6c83b0b87f610a3d543448c7da706b9fad712. The actual cone.jsonl is614B, SHA256a5818bfe01439e23c30bea2dd06b6c805df32ba07e786f216743ed290ec4be9c; input.json is288B, SHA256a2c34b920bcfb5cb871f442c05959b324c4aaee178b2b1e9e1d6d07d763620fd. Original source, complete inputs and failure/unknown scope remain available. The original five-hour run is not repeated merely to try obtaining a different status.

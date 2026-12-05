@@ -96,15 +96,15 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 当前已付与尚欠
 
-**当前公开主态3675**完整身份36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4，固定g仍58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686。真实2396父/7add锚/14845载体完整保留。[R1318](results/R1318-a-certified-axial-successor-with-one-fixed-metric.md)新158+158片有向核付2.56921<D<2.56925、reach≥.256926；新P的956×256核det>.6384562862，付全周期强C²、δmat>.51840466>.20177D及δE>0。正式47476797397/job145538058410/art15913589850已success；两原网.00387595121/.00387810755，独立519/778网.00388286424/.00388291470；**整域1e−6、固定输入原容差精化与最终全网格仍未解**。
+**当前主态0280**：0280b060a24e08457ed1b9dcb129e7791fa39b459c2550345577cced77e84c0a，保持正式3675完整P及原58e肩。[R1320](results/R1320-a-certified-cartesian-descendant-of-the-fixed-3675-chart.md)新190+190全核付2.56921<D<2.56925、reach≥.256926；原P的956×256 det>.6384562889，强C²全族δmat>.51840466>.20177D、δE>0。真实47479330098/job145546267236/art15915213652两接受，独立两网.00386436642/.00387015337；**整域1e−6、固定输入原容差精化与最终网格未解**。下一链明确固定[完整g⁺](notes/2026-12-05-c9e73f4a-marked-target.md)，旧bare帽证明不改名；[R1318](results/R1318-a-certified-axial-successor-with-one-fixed-metric.md)保完整3675及本地c92f各自身份。
 
 [R1316](results/R1316-certified-wide-2396-shoulder-and-global-material-motion.md)保2396本身全管/P；47467668839六接受完整实返见[transport](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)属较早7e1态，其正式47471877628/job145522124967/art15911528944 success已全收。58e帽缘K斜率−27.8338，不触发R1306正斜率前提。[R1317](results/R1317-exact-positive-widened-shoulder-radius.md)只付备用规范半径的精确C²接缝与全肩正性，未付空间实现，不更换58e。
 
 ## 正在解决
 
-[552空间变量](notes/2026-12-05-c9e73f4a-axial-cartesian.md)从正式3675完整P/物面接续，固定58e；预检六jet/519网后两步，接受对先存，再留网及自身全管。旧270态1f8170的519网.00405313失败、176/177管片非全证；本地c92f组合三网下降但全管未完，均未冒作3675结果。[全域Gram](notes/2026-12-05-c9e73f4a-global-gram.md)正式47478448734/job145543384791准备已过132×12字段，959径片/256角胞八段运行中，ε=.004尚未全证。GLOBAL继续Gauss矩与刚转真帽动态I₀；[R1319](results/R1319-the-two-mode-moment-corrected-candidate-fails-thickness.md)只严格排唯一两模C*（D|κ|>10.0392391），有限矩不排2396。
+[552空间变量](notes/2026-12-05-c9e73f4a-axial-cartesian.md)已从3675两步到0280；下一接真实非零XYZ，加材料后复合与C²法向列。旧270态1f8170的519网.00405313失败、176/177管片非全证；本地c92f组合三网下降但全管未完，均未冒作3675结果。[全域Gram](notes/2026-12-05-c9e73f4a-global-gram.md)正式47478448734/job145543384791准备已过132×12字段，前239/959径片已严格通过，余段继续，ε=.004尚未全证。GLOBAL继续Gauss矩与刚转真帽动态I₀；[R1319](results/R1319-the-two-mode-moment-corrected-candidate-fails-thickness.md)只严格排唯一两模C*（D|κ|>10.0392391），有限矩不排2396。
 
-原Γ8f79全参考Cartesian正式47473486594/job145527373102已success，648/1989空间分别3/25接受；417源完整保持，最终密网.07305892405，有限κD9.99428，未付全管。完整源见[Cartesian](notes/2026-12-05-c9e73f4a-cartesian-shoulder.md)，回执继续登记。旧47442378323/job145423142051已03:55:30 UTC取消，仅父态两行，无接受或终checkpoint；不得记作数学失败或成功。
+原Γ8f79全参考Cartesian正式47473486594/job145527373102已success，648/1989空间分别3/25接受；417源完整保持，最终密网.07305892405，有限κD9.99428，未付全管。完整源和实际回执见[Cartesian](notes/2026-12-05-c9e73f4a-cartesian-shoulder.md)。旧47442378323/job145423142051已03:55:30 UTC取消，仅父态两行，无接受或终checkpoint，完整回执已入transport，不算数学失败或成功。
 
 旧腰二jet保持类已由K异号排除精确圆轨道，[范围见原记录](notes/2026-12-05-c9e73f4a-equal-material-rays.md)，不重跑。最终survey用λ/(1+λ)，已是目标g谱，不能二次归一。
 
@@ -124,3 +124,5 @@ R1311付原2228宏材料商/像差/厚度，R1312付正宽真Γ柱，R1313付真
 API读号（非pull，两README无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45、4fc1ad62dc33f3145477aeb8b69655ed7f62f18b、2d22bfa654e4f16f8198e7baa9d295d1a6691580、89ec9aeb161e5d971a0830d0badd80fbf1c5ce6a、6ce0ff66c2ef5c7af1f5575436ac4c558ab352c1、3c0cb3d3c41b89249a0d208eaa6c757aae2b2471、95505fc51f3e2731692fede82bd52dee85e8582e、ddf5b295beb1bc8f5c6eb930c12eea7e0513cc07、b1d9cd65b201fad01dac14056123504b5d9caec2、6ce80b96a0dece4c06fe66586f337a3486f33b0f。
 
 API只读同步（非pull），两README未变：cf8f92889d5a368938d7f78b44f350abb10b1c8a。
+
+API只读同步（非pull），两README未变：78a0896d171c0dc72346763576e6c032de3228f0。
