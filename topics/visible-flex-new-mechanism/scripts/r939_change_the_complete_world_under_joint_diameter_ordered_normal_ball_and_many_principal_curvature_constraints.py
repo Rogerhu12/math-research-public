@@ -81,7 +81,11 @@ class JointCompleteGeometryWorld(ManyPrincipalWorld):
         terms=[];details=[]
         for layout,(s,obj) in enumerate(zip(z['node'],self.geo)):
             X=np.vstack((s['W'][0],self.hard[0]));N=np.vstack((s['N'],self.hard[1]));count=len(X)
-            pairs=np.asarray(obj.far,dtype=int);D=X[pairs[:,1]]-X[pairs[:,0]]
+            pairs=np.asarray(obj.far,dtype=int)
+            if 'complete_geometry' in z:
+                witness=z['complete_geometry'][layout].get('diameter_pair')
+                if witness is not None:pairs=np.vstack((pairs,np.asarray(witness,dtype=int)[None,:]))
+            D=X[pairs[:,1]]-X[pairs[:,0]]
             scores=np.linalg.norm(D,axis=1)-self.c['diameter_limit']
             chosen=[]
             for index in np.argsort(scores)[::-1]:
