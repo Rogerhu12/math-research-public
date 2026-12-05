@@ -1,0 +1,11 @@
+{
+  "cells": 1024,
+  "latitude_cells": 1536,
+  "pole_mm": [
+    1390,
+    1420,
+    1440
+  ],
+  "source": "scripts/r939_certify_the_minimum_true_meridian_radius_and_the_initial_sizes_of_the_wide_receivers_with_a_spherical_closing_patch.py",
+  "blob": "1e71c777dd662eafcb44c461d607b4db851d8c65"
+}
