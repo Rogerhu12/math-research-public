@@ -208,3 +208,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R46：nongenerating真实dilation的饱和native整组合
 
 完整证明：[真实整子格](results/R46-integral-combinations-across-nongenerating-original-dilations.md)。对任一ordinary研究p及m个b，删w个wild b后，r1/2的原Y_(b,r,d)存在可扩GL_m(Zp)的饱和整组合子格，余维≤w+r(τ(p−1)−1)+max(0,r−ord_T M_d)。真正χ(b)=1的集合只依赖χ的order；r1/2的负Laurent两项在同阶χ共用，故每order至多r个Zp线性约束。乘共同真实D_b乘积、用R45原annuli及所有正矩，证明这些组合就是同一fixed centered Y，未假设单个nongenerating Y整。全部native translation indices保同系数，full matrix局部GL基变换真实。r2在只知simplezero时仅再加一个principal条件；近满rank不能本身充当bad的额外收益，剩余列估值与全球净预算继续核。
+
+- **已证明：R44 supplement, one conditional row in a fixed positive determinant.** [完整证明](results/R44-supplement-one-conditional-row-in-a-fixed-positive-determinant.md)。同一严格正Bezout阵加原有理标记系数整数平方和，bad给一整行p⁸、通用输入保证p⁴；真实成本O(N²logN)仍大于当前O(N)收益。

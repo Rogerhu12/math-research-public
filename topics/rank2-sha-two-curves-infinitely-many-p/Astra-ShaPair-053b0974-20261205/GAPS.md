@@ -1,3 +1,7 @@
+# 2026-12-05 09:38 UTC 增量：exact zero与同一det
+
+当前ordinary充分目标是每个有限S外某原M′在Qp非零；其反证用cofinite exact双零，不能降成固定四位后声称等价。R44正矩阵补篇已付一条真实条件整行，但仍差N量级预算。R46普通残列、最高pivot、p>H tame分母与arch必须在同一minor上合算；unshifted逐行新增仅O(HlogH)。完整当前命题见[open](open.md)。global继续整体路线与同行监控，不以新增接口数替代缩短O1。
+
 # 原问题的剩余命题
 
 ## 跨研究素数仍须支付的输入

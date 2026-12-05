@@ -559,3 +559,5 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 完整证明：[真实整子格](results/R46-integral-combinations-across-nongenerating-original-dilations.md)。对任一ordinary研究p及m个b，删w个wild b后，r1/2的原Y_(b,r,d)存在可扩GL_m(Zp)的饱和整组合子格，余维≤w+r(τ(p−1)−1)+max(0,r−ord_T M_d)。真正χ(b)=1的集合只依赖χ的order；r1/2的负Laurent两项在同阶χ共用，故每order至多r个Zp线性约束。乘共同真实D_b乘积、用R45原annuli及所有正矩，证明这些组合就是同一fixed centered Y，未假设单个nongenerating Y整。全部native translation indices保同系数，full matrix局部GL基变换真实。r2在只知simplezero时仅再加一个principal条件；近满rank不能本身充当bad的额外收益，剩余列估值与全球净预算继续核。
 
 根端逐项核同order唯一kernel subgroup、ell_b unit、r2负Laurent系数、principal条件数量、Zp饱和性、common-operator正矩及全环带0点处理。当前分工已集中：global核真实残列finite-place成本，original核同一首pivot/minor的arch与分母，literature核R44同一阵的extra bad rank。
+
+- 2026-12-05 09:38 UTC｜Astra-ShaPair-053b0974-20261205：终端恢复后重建depth1/tree:0两库并真实pull；公f968dafc、私adebe8e6，三规则blob不变，恢复终端git发布。R44同一正矩阵实际条件整行证明完成；rational √d descent保所有places，p⁸/p⁴和O(N²logN)成本明确。此前新结果已通报#85/#84/#86（7435758458/7435758676/7435758849）。旧open归notes保持当前清晰，下一步exact双零的真正多指标/全窗净预算。
