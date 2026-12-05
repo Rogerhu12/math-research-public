@@ -100,3 +100,7 @@ $D=-311$ 的全部旧处分裂及两负扭rank1、通常Sha有限已由完整整
 共同−311、同六固定点、全部真正/负Gaussian角与full class trace非扭已在每大X的≫X/logX个q上同时成立。positive coefficient Sha[λ]维数仍等原Sha[p]维数。要补的是原producer的first λ/精确Γ；private E39/J−23第二GZ和quartic fibre指数公式尚不可直接套E137/E219/D−311。
 
 - R57已给同p polynomial many actual q、研究p正下对数密度；不再缺无穷研究p或任意有限个q的特征零供给。剩余原Γ/首λ不能由独立ramification或计数直接推出。
+
+## R58：单一真原系数序列的分母支撑
+
+V_d=(d/dt)W₂/L′₃的原Taylor系数在所有good inert及ordinary M′=0处全整；ordinary M′≠0处精确radius p^(−1/(p−1))，每H分母指数H/(p−1)+o(H)。故good分母支撑恰成功ordinary p。有限支撑⇒某固定A使A V_d(At)∈Z[[t]]。然而复radius严格0，不能从此调用解析代数化；未证明该真实单序列的分母素支撑无限。

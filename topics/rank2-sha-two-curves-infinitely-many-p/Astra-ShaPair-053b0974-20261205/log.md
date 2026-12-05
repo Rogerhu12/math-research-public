@@ -636,3 +636,7 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 ### 2026-12-05 12:20:52 UTC — many marks and lower logarithmic density
 
 完整审global原稿687608f...，独核大筛Fourier权与Euler product概率截断、variable h计数、δ和c常数及实际Mp进程；亲读Montgomery–Vaughan1973 Th1(1.4)、Th2(1.10)。保存R57补篇。多真q不供原共同Γ非零。
+
+### 2026-12-05 12:25:08 UTC — R58 fixed formal group and invariant derivative
+
+完整读70e2CM核、f933固定F₃和22456导数稿，root逐核Lagrange主pole、CM trace分布、c_(pn−1) congruence、Dwork整互逆、真实Ω³、全部Euler及质量δ₀、Stirling/单位壳tail的全H斜率；补写惰缩放log的iterate证明。global独立复核。三篇保存，真实V_d原Taylor无lcm标签，ordinary支撑恰原usual有限；复radius0仍未闭。新h*舍入方案虽能保bounded cross项，保证净预算仍临界，未作为NV登记。

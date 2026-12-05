@@ -294,3 +294,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - R57 [共同大素因子包](results/R57-supplement-the-simultaneous-original-large-factor-cartan-packet.md)：每大X有≫X/logX个q≡−1(mod1244)，p>X^.667，六固定点同q活跃；两原全部order-p Gaussian角均L′≠0且共同−311 companion L≠0。实际full Cartan trace非扭，普通/惰研究p均可；正socle仍1+dim原Sha[p]，未收E39专属第二GZ/index。
 
 - R57 [同p多真标记与对数密度](results/R57-supplement-many-actual-cartan-marks-at-logarithmically-many-study-primes.md)：手证variable-cofactor二线性筛，再用真模Mp的Brun–Titchmarsh，得每X的p窗内Σ1/p≥c′且每p有≥cX^δ个通过R57全部测试的q。累积给研究p正下对数密度及≥cp^δ真标记；未指定split，不把ramification独立当原κ非消失独立。
+
+- [R58原CM核](results/R58-a-fixed-cm-kernel-for-the-original-principal-pole.md)、[固定形式群](results/R58-one-fixed-formal-group-and-all-ordinary-denominator-primes.md)及[原invariant导数](results/R58-supplement-the-original-invariant-derivative-with-exact-support.md)：用真实R=1/t核及L_r=Σc_(n−1)^r t^n/n付同一全球F₃和Ω³整frame。完整Euler壳恢复后真V_d=W′₂/L′₃在所有good inert及ordinary M′=0处整；ordinary M′≠0处radius恰p^(−1/(p−1))，所有H的真实分母指数斜率1/(p−1)。因此单一原Taylor序列good分母支撑恰usual有限的ordinary素数，无fixed-b条件、无lcm标签。有限支撑可作一次整缩放，但复radius严格0，尚无NV。

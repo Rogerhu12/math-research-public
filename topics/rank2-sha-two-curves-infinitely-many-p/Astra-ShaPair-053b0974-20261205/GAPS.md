@@ -472,3 +472,7 @@ p惰时F=Qp²(ζp)^{c}全分歧degree p−1，ϖ=i(ζ−ζ⁻¹)为uniformizer�
 ### R57 logarithmic supply vs original production
 
 筛已得Σ_{X^.667<p≤X^(1−δ),m(p)≥cX^δ}1/p≥c′，无ordinary限定。多个ringclass方向在Galois层独立，但modλ各为同一E[p]。同一个Γ可控制全部q的原κ首位；不能把m(p)变成独立试验或独立原Selmer类。
+
+## R58 exact fixed unary support, remaining archimedean cost
+
+多Ω相容性由原formal coefficient congruence+Dwork指数直接支付，不借几何K3模型。主simple pole由R=1/t−1/z固定源给出；完整Eulers的p^−a以真invariant导数的ξ因子清掉，惯位由ν正赋值给全整。现在无nongenerator、large tame Φ或人工lcm标签缺口。固定原V_d support exact、全H slope exact已证，但Arch radius0；formal group不是V_d的群同态结构，不能用一维群代数化代替新的全位估计。R50原二维与R58新一维都未给跨p非消失。
