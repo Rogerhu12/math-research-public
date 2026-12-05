@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_change_the_entire_area_balanced_spindle_by_an_angular_spatial_scalar_field_tested_by_finite_bending_and_chord_cones.py",
-  "source_git_blob": "cb49c928f7b3480b9e3ce27bf3b7b4224476a6c6",
+  "source_git_blob": "e9a358feb2e61b7f3bc2312ec68882b46516bd0b",
   "dependency_blobs": {
     "scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py": "7f133675ad58410ce6f3bcc9ef98c5ef72433369",
     "scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py": "c7dd9ccb05245b33d40c4bf04e3a6ee66ebcdd73",
