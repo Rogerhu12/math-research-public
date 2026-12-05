@@ -1,0 +1,24 @@
+{
+  "name": "contact-H080-soft-sync-from-natural-A-phase634-out360-return0",
+  "script": "contact_H080_compliant_natural_A_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

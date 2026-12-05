@@ -1,45 +1,101 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 173: measure thickness and amplitude responses from the actual 60-degree field; continue the actual H020 soft/free out-295 field from K24 to K28. Publish its measured K24 quantities and update engineering conclusions and reproducibility commands.",
+  "purpose": "Extension 174: start four independent actual hand histories at natural A and request the complete 0-to-360-to-0 first cycle. Receive the actual H040 compliant/free return-275 equilibrium; preserve original-source numerical search helpers for future actual checkpoints.",
   "jobs": [
     {
-      "name": "fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks",
-      "script": "fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.py",
+      "name": "contact-H040-fixed-sync-632-from-natural-A-to-first-complete-return",
+      "script": "contact_two_synchronous_histories_from_natural_A_4f20805d.py",
       "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+        "--registration-sha256",
+        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.json",
-        "--request-sha",
-        "95a3998ca7f6dbdfc6a95e419fdfc5e8f797acce965a5d883003c0cfc555fad2",
-        "--minutes",
-        "269"
-      ]
-    },
-    {
-      "name": "contact-H020-soft-free-out295-actual-K24-to-K28-phase-fine-1451",
-      "script": "contact_H020_out295_K24_K28_phase_fine_pads_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_out295_K24_K28_phase_fine_pads_4f20805d.json",
-        "--plan-sha256",
-        "7513b9c25a4b1e463013f0c5fc2d81c2803c0e6e38e3a7f03968db61ff9bbb9c",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
+        "--through-index",
+        "144",
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
-        "4"
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H020-soft-sync-634-from-natural-A-to-first-complete-return",
+      "script": "contact_two_synchronous_histories_from_natural_A_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+        "--registration-sha256",
+        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H080-soft-free-from-natural-A-phase635-out360-return0",
+      "script": "contact_H080_compliant_natural_A_first_return_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+        "--registration-sha256",
+        "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H080-soft-sync-from-natural-A-phase634-out360-return0",
+      "script": "contact_H080_compliant_natural_A_first_return_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "--registration-sha256",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
       ]
     }
   ]
