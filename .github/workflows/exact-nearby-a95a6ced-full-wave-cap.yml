@@ -24,13 +24,15 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-80-seed.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-mixed-potential.mjs
       - name: Install the two numerical dependencies
         run: |
           python3 -m venv "$RUNNER_TEMP/capenv"
           "$RUNNER_TEMP/capenv/bin/python" -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0'
-      - name: Fit 64 full physical rows and test 80 independently
+      - name: Continue with 80 physical rows and test 96 independently
         run: |
           node --version
           "$RUNNER_TEMP/capenv/bin/python" --version
           sha256sum topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.{mjs,py}
-          "$RUNNER_TEMP/capenv/bin/python" topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.py --iterations 3
+          "$RUNNER_TEMP/capenv/bin/python" topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.py --iterations 5 --seed topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-80-seed.json
