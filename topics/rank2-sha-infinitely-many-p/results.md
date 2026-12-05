@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1148（已证明）**：[两真实椭圆源的平均分母及分离整数清分母的最优主项](results/R1148-the-actual-average-denominators-and-optimal-separated-integer-clearings.md)。完整窗口中约分后分母之和恰为 $(B/2)(\sum n)\log s+o(s^2\log s)$；两原块任意正整数行列清分母也必须付这个主项。实际 tame 分支的非零常数、完整参数周期根数、nonunit 误差及所有匹配列已计。此结论不排 determinant 约分或 rational primitive 格。
+
 - **R1147（已证明）**：[同一个原 projective 整数的完整高度与不等块预算](results/R1147-the-full-height-and-ordinary-budget-of-the-original-projective-matrix.md)。实际 inert-Hasse 清分母后，任意两块 $r+e=s$ 有 $\log|Q|=((B/2)\sum n+Bre)\log s+O(s^2)$；已证 ordinary 保底为 $C_Bre\log s+O(s^2)$，真坏额外仅 $2C_Bs\log s+O(s)$。在这些标签、分离格及既有有限处估计内最优仍缺 $\tfrac32s^2\log s$；不排其它真实整除。
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
