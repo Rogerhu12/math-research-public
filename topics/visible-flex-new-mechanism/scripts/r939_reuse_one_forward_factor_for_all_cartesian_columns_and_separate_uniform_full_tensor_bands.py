@@ -148,3 +148,27 @@ class CompleteMetricResponse:
         if not parts:
             return np.empty((0, self.count)), np.empty(0)
         return np.vstack([v[0] for v in parts]), np.concatenate([v[1] for v in parts])
+
+    def on_other_points(self, world_six_jets, point, basis_zero, basis_x, basis_u, scalar_jets):
+        """Reuse the same global coordinate response on a second point set.
+
+        In particular both infinite-tail quadratures have zero compact
+        physical changes, but nonzero harmonic coordinate responses.
+        No additional coordinate equation or column system is solved.
+        """
+        out = object.__new__(type(self))
+        out.W, out.point = np.asarray(world_six_jets), point
+        out.P = np.moveaxis(out.W[1:3], 0, -1)
+        out.B0, out.dx, out.du = map(np.asarray, (basis_zero, basis_x, basis_u))
+        out.basis, out.time = self.basis, self.time
+        out.scalar = np.asarray(scalar_jets)
+        out.count, out.points = self.count, len(out.P)
+        out.C = point["inverse_map_gradient"]
+        out.H = out.C.swapaxes(1, 2) @ point["metric"] @ out.C
+        out.G = np.asarray(point["target_tensor"])
+        out.dG = np.asarray(point["target_tensor_gradient"])
+        out.white = np.linalg.inv(np.linalg.cholesky(out.G))
+        out.response, out.loads = self.response, self.loads
+        out.matrix, out.weights = self.matrix, None
+        out.read = dict(self.read, additional_right_sides=0, response_reused_on_new_points=True)
+        return out
