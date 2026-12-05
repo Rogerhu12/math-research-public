@@ -535,3 +535,11 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 完整证明：[原整Y的代数独立](results/R45-supplement-algebraic-independence-at-distinct-fixed-dilation-primes.md)。任取互异有理素数b_i、b_i−1>d_i，每个b选择一条原曲线d_i及r_i≥1，则固定Y_(b_i,r_i,d_i)在C(z,s,c,U)上代数独立。以真实real b_i torsion非零点及CRT令各N的v_(b_i)N精确固定，较浅原项全零，首非零项压住无限tail；归一log增长为d_i/b_i^(2(L_i+1))。所有系数同时清theta域分母及最低s阶，N≡0mod4固定字符，互素prime-power分母分离全部monomial增长，给矛盾。未声明同b两个原源；该非退化本身不提供受控首jet或原算术height净收益。
 
 根端核真实quasi-period、degree-d零点计数、CRT精确赋值、无限tail二次指数差、所有系数共同最低s阶及互素分母分离；不是将定性独立当定量零估。
+
+## 2026-12-05 09:16:33 UTC：原整Y的全部native列定量复核
+
+## R45：两原整函数的全部native translation jets与真实arch预算
+
+完整证明：[joint jets](results/R45-supplement-joint-native-translation-jets-of-the-entire-primitives.md)。A中m个不同b∈[y/2,y]、j1/2及全部0≤a≤L的真实formal translation columns，与常数共同有统一首次非零jet界 C N B log(2NB)（两深另乘log(2y)），N=2L+2，B保归一Gaussian相邻type间隙倒数和。证明用每块原theta除quasi-period后的整点插值、全活跃包络及双尺度三圆，未把定性type分离代替定量界。原稀池可同时取S_j≪m²log(2m)log y，保原coverage/lcm。真正系数界为exp(C(n+L+1)) b^(−2jn)n^(−n)，同row minor因此省去旧清极的Σn log(L+1)成本；但原(b^(2(n+h))−1)^j、row换坐标和native Smith均未被免除。μ的i不变性允许〈b,i〉真生成units，不允许未生成的b冒充eligible。
+
+根端全文逐步复核二维greedy packing与Lagrange分母、逆Taylor三角卷积、坏phase面积、含inactive竞争者的完整gap预算、两深三圆及真实Cauchy系数界；global独立完整审查通过。补入μ的[i]不变证明及full slope list措辞，未更改数学界。

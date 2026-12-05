@@ -61,13 +61,15 @@
 
 - [R45代数独立](results/R45-supplement-algebraic-independence-at-distinct-fixed-dilation-primes.md)：不同固定素b、每b一原曲线的真实Y在C(z,s,c,U)上代数独立；CRT real-period增长完整付尾与系数。尚未由此单独得到全位净估值。
 
+- [R45 joint jets](results/R45-supplement-joint-native-translation-jets-of-the-entire-primitives.md)：所有原平移导数列有定量首jet界，保type gap、真实稀池和双尺度log y；原arch界省去旧Σn log(L+1)清极成本。native Smith、同一非零minor及跨位移动分母净预算仍开。
+
 当前主攻R45真实整函数的共同jet与全位预算；R44同conic两端与惰p路径并行。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09、08:37、09:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: f4786363a5509a5625a6b5ffa650727be458af0b
+- public_read_commit: 816bec162af2258ebcb7f6768e1eb2ec34e1597a
 - private_read_commit: c14e2c5dcd78ff821334bd2ec02dc432c02769f2
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
