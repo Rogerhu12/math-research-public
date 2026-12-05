@@ -1,0 +1,24 @@
+{
+  "name": "contact-H080-fixed-free-natural-A-phase633-kp256-out360-return0",
+  "script": "contact_H080_fixed_free_natural_A_phase633_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
+    "--registration-sha256",
+    "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
