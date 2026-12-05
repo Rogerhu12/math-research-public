@@ -105,7 +105,10 @@ def main():
     if G is not None:
         for i in range(1,5):
             if sur[i] is None:continue
-            s=sur[i];w=s.w;f=fields[i];before_fd=verify(s,f);emit('finite_differences',dict(time=i/4,**before_fd))
+            s=sur[i];w=s.w;f=fields[i]
+            try:before_fd=verify(s,f);emit('finite_differences',dict(time=i/4,**before_fd))
+            except (ValueError,ArithmeticError,np.linalg.LinAlgError) as err:
+                emit('differential_unavailable',dict(time=i/4,error=str(err)));continue
             for sweep in range(opt['steps']):
                 try:
                     before=flow.measure(G,bearing.material(s,f,x,u)['g']);geo=compare.geometry(w,opt['guard'])
