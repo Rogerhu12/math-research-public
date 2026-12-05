@@ -47,7 +47,19 @@ def native_ipm(A,b,c,bounds,presolve,time_limit):
     empty=OptimizeResult(marginals=None)
     result=OptimizeResult(success=False,status=1,message=stats['native_message'],x=None,
         ineqlin=empty,lower=empty,upper=empty,nit=stats['ipm_iterations']+stats['simplex_iterations'])
-    if not success:return result,stats
+    if not success:
+        # Preserve any native partial vectors without upgrading their status.
+        raw=solver.getSolution()
+        xx=np.asarray(raw.col_value,dtype=float);mm=np.asarray(raw.row_dual,dtype=float)
+        dd=np.asarray(raw.col_dual,dtype=float)
+        if len(xx)==len(c) and np.all(np.isfinite(xx)):result.x=xx
+        if len(mm)==len(b) and np.all(np.isfinite(mm)):
+            result.ineqlin=OptimizeResult(marginals=mm)
+        if len(dd)==len(c) and np.all(np.isfinite(dd)):
+            result.lower=OptimizeResult(marginals=np.maximum(dd,0.))
+            result.upper=OptimizeResult(marginals=np.minimum(dd,0.))
+        stats['partial_primal_retained']=result.x is not None
+        return result,stats
     sol=solver.getSolution()
     x=np.asarray(sol.col_value,dtype=float);mu=np.asarray(sol.row_dual,dtype=float)
     reduced=np.asarray(sol.col_dual,dtype=float)
@@ -75,6 +87,10 @@ def native_ipm(A,b,c,bounds,presolve,time_limit):
         complement,unsupported)
     if gate>2e-7:
         result.message='Native optimal status failed independent primal/dual checks'
+        result.x=x
+        result.ineqlin=OptimizeResult(marginals=mu,residual=-r)
+        result.lower=OptimizeResult(marginals=lower,residual=lower_slack)
+        result.upper=OptimizeResult(marginals=upper,residual=upper_slack)
         stats['independent_native_gate_failed']=True
         return result,stats
     return OptimizeResult(success=True,status=0,message=stats['native_message'],x=x,fun=float(c@x),
