@@ -169,3 +169,5 @@ function main(){
  console.log(JSON.stringify({modes:M,slabs:J,final:s.index,E:s.E,tube_exceeded:!!s.over,lambda:s.lambda,delta:d,orbit_error:d*(2+Math.exp(s.lambda)),seed:s.clock.rhoErr,clock:s.clock.FErr,r0:s.rawR}));
 }
 if(typeof process!=='undefined'&&process.argv[1]?.endsWith('continuous-negative-zero-residual.mjs'))main();
+
+export {beginRun,rk,slope,hermite,metric,ivMetric,rootTable,rowNorm};
