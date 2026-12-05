@@ -130,7 +130,7 @@
 
 - [R404. 三个分数阶前沿落在自身真实三周期](results/R404-three-fractional-fronts-on-their-own-genuine-orbit.md)：正常角两侧零积分校正保材料钟和硬圆弧，二维中值定理把19/4阶三个front放在同一新负体的自身3cycle；C⁴∩H⁵腰与受控负几何成立。全正帽相位/完整C匹配仍须证明。
 
-- [R405. 整原函数邻域的真实根弱曲率带](results/R405-a-full-boundary-primitive-neighborhood-with-a-weak-curvature-band-at-the-true-root.md)：R399全输入相对Q48的osc/一导/二导≤.00004/.0022/.32时，307径向×1024全角HJ证书给根a*C a.e.在明确P0±.085内，含C¹,¹输入。真实内帽复用R403；未付负端是否在该邻域或完整相等。
+- [R405. 整原函数邻域的真实根弱曲率带](results/R405-a-full-boundary-primitive-neighborhood-with-a-weak-curvature-band-at-the-true-root.md)：R399全输入相对Q48的osc/一导/二导≤.00004/.0022/.32时，307径向×1024全角HJ证书给根a*C a.e.在明确P0±.085内，含C¹,¹输入。真实内帽复用R403；R407后补物理权证书已付冻结负端全三门，完整相等仍开。
 
 - [R406. 两侧相同的解析根度量及完整条件几何](results/R406-analytic-common-root-collar-with-full-cap-geometry.md)：可把正metric只在任意小根collar改成负振子的解析延拓，保持原球极、cofactor和R399两盒；非零K的四孤立germ区别全部根圈。若同一实际输入全匹配，则D<4.446、held>.22350、reach>.1345和固定H≥.900；改变metric后根数值输出须重付。
 
@@ -139,3 +139,5 @@
 - [R408. 全部弱圆曲率行的线性原函数响应](results/R408-lipschitz-transfer-of-the-complete-weak-circular-row.md)：真球尾Codazzi的gnomonic势、半周正Green核与椭圆锥估计把极积分精确化边值，给同R395全帽|meanδC|≤3216 oscδQ、‖JδC‖∞≤6379 oscδQ，二模矩≤6097 oscδQ。整数640步新证书已成功；只控弱行，不授点态或零接缝。
 
 - [R409. 真三周期的窄参数区间与正常角严格导数间隙](results/R409-narrow-three-cycle-and-strict-normal-angle-derivative-gap.md)：完整场/三脚六项连续证书给S(−.08)>0>S(−.06)及整个区间−.062<log d<−.046；某同一真周期上.939<d<.956，充分小R404同轨折点也保此界。三真实初扫距为D、D/d、D；全回返二阶/固定点集和完整接口逆仍待。
+
+- [R410. 同一整B真帽的严格非脐极及固定B的有限圆曲率控制](results/R410-actual-nonumbilic-pole-and-fixed-complete-mixed-curvature-controls.md)：真根全扇有序、热核保序和球极椭圆角点障碍证明κx>κy；自身quarter严格的真实截帽上，保持整B时极邻径向metric对任意有限非零cosine C矩局部满射。含唯一period和完整边界jets；无统一半径或完整零解。
