@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_chord_45_measured_corrector_mapped_resume_4f20805d.json",
+    "--plan-sha",
+    "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
+    "--minutes",
+    "269",
+    "--resume",
+    "47459571142/1/H010-five-degree-measured-chord-step45-mapped-physical-resume/15908327094/f211633810b3af512d9e9c7b0628b9801e6478d9d5fe167642c908ad3d9a8db7"
+  ],
+  "name": "H010-five-degree-actual-chord-iteration105-restore-inverse-and-gradient",
+  "script": "amplitude_H010_chord_actual_iteration_mapped_resume_4f20805d.py"
+}
