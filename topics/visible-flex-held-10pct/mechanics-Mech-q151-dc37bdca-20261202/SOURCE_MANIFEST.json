@@ -755,6 +755,48 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H020_and_H080_paths_D150_fine45_and_batch156_157_requests": {
+      "batch156_request": {
+        "kind": "request",
+        "run_id": 47452515898,
+        "receipt": "results/source_receipts/public_batch_156_inputs_4f20805d.json",
+        "bytes": 11325,
+        "sha256": "639982f7c57dea522183c4a2469d17d96c9ca18c690476e8ade7d55535e0d7cd",
+        "publication_commit": "585cdebe5288ce66992b1750dc3ee89cd40b782c"
+      },
+      "batch157_request": {
+        "kind": "request",
+        "run_id": 47453163981,
+        "receipt": "results/source_receipts/public_batch_157_inputs_4f20805d.json",
+        "bytes": 11122,
+        "sha256": "c60227cb0a9f6067db895368a993e94ad86e25e37033dbced4f4c54a2ed89360",
+        "publication_commit": "5ca6614e8193528628cf5217c00e64645574f2e2"
+      },
+      "H020_outgoing_to_145": {
+        "kind": "measured",
+        "run_id": 47398014025,
+        "receipt": "results/source_receipts/H020_actual_phase_prefix_to_145_and_150_iteration49_4f20805d.json",
+        "bytes": 10534,
+        "sha256": "2d6b25c700923d716bcfa810aca85ad02579849a49520995a8893b51759b64a8",
+        "publication_commit": "5ca6614e8193528628cf5217c00e64645574f2e2"
+      },
+      "H080_45_boundary": {
+        "kind": "measured",
+        "run_id": 47398014025,
+        "receipt": "results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json",
+        "bytes": 9986,
+        "sha256": "d913236eef2ccf8737e608a1fcf138075b71100bc68e9e02adfa29b42c6997c6",
+        "publication_commit": "5ca6614e8193528628cf5217c00e64645574f2e2"
+      },
+      "D150_fine45_step_comparison": {
+        "kind": "measured",
+        "run_id": 47444733136,
+        "receipt": "results/source_receipts/D150_measured_fine45_vs_coarse45_4f20805d.json",
+        "bytes": 17431,
+        "sha256": "68e40d2e948d5c9789a6d40b8b7bdf594094576a9cb081ac2f1d6e6a7c0cb534",
+        "source_checkpoint": "49cb59fb9667d32b89249d2f035d81015150f4e9"
+      }
+    },
     "measured_return295_and_h005_with_batch154_155_requests": {
       "H020_soft_return295_839": {
         "kind": "measured",
