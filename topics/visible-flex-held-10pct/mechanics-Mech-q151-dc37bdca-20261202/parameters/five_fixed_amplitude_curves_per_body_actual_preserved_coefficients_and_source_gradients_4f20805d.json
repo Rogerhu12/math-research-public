@@ -1,0 +1,25 @@
+{
+  "producer": "parameters/read_five_fixed_curve_source_archives_4f20805d.json",
+  "summary": "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/preservation_summary.json",
+  "source_commit": "fa9e31ec7f4c7fad50831b67059586370ef7b664",
+  "readback_job": {
+    "run_id": 47577725236,
+    "job_id": 145854844888,
+    "artifact_id": 15957288169,
+    "name": "q151-extension-47577725236-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients",
+    "bytes": 29019861,
+    "sha256": "5fb601366b978bf7f53482aa72b2058924594223c5f7718f16cdfd4c93a85c56"
+  },
+  "inputs": {
+    "parameters/read_five_fixed_curve_source_archives_4f20805d.json": {
+      "bytes": 9943,
+      "sha256": "c488f642552fc074c78d94c405538d75e8345d3feca55f92252af244f4bb39ae",
+      "git_blob": "e993ffb427fddc0cd3c142a709e51d627281a853"
+    },
+    "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/preservation_summary.json": {
+      "bytes": 54429,
+      "sha256": "58fe6fd94af355a519f8da16d02329c4c13bd15cc52c856406fe67af698a92aa",
+      "git_blob": "2b823f3c01fc51dd5d3e2bec9fa230fc28340f30"
+    }
+  }
+}

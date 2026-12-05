@@ -1,0 +1,194 @@
+{
+  "schema": "q151-read-registered-terminal-gradient-blocks-v1",
+  "preserved_state_summary": [
+    "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/preservation_summary.json",
+    "58fe6fd94af355a519f8da16d02329c4c13bd15cc52c856406fe67af698a92aa"
+  ],
+  "prior_numerical_archive": {
+    "id": 15957288169,
+    "bytes": 29019861,
+    "sha256": "5fb601366b978bf7f53482aa72b2058924594223c5f7718f16cdfd4c93a85c56"
+  },
+  "readers": {
+    "scripts/amplitude_H060_fixed_curve_archived_source_fields_4f20805d.py": "2920f2ffed7ed2fd03ede561fea2ed504bcf80ce23b5bf72dcd5255a1234ac69",
+    "scripts/amplitude_fixed_curve_registered_source_gradients_4f20805d.py": "21f53a4e022e2868d2eddfefecb3724fb5f80d21542f9e275f75c6406220ef44"
+  },
+  "archives": [
+    {
+      "archive_id": 15829171667,
+      "archive_name": "q151-extension-47307763421-1-H150-h080-five-actual-i23-to-own-signed-zero",
+      "archive_sha256": "2ad88fb3285fb975c7274f62e815e05ca1caa847b760fb56bd659bddb2847fb6",
+      "archive_bytes": 457196,
+      "run_id": 47307763421,
+      "source_commit": "19df9197f2969b4d5c49a10fda0987bb714a2db1",
+      "body": "H080",
+      "case": "H150-h080-five-actual-i23-to-own-signed-zero",
+      "original_manifest": "results/runs/47307763421/extension-1-H150-h080-five-actual-i23-to-own-signed-zero/run.json",
+      "manifest_sha256": "a54928869356714c4b62cbbe14f15c3c84ebfd4ffc519d413c3da9d6bf06ae34",
+      "source_sha256": "9636d330d03206bea2b480af18b3417d2a08bbf6b5b0ef3e5193f1973620f615",
+      "calibration_member": "G5/calibration/8a415b37cb976ec04808327c71daa41636ffcb9b8d70dcebe54a163da4d54516/first_block_validation.json",
+      "calibration_sha256": "88d878581e1efdca26006bdd3b20a055b5750adf5b0cd24636857a87d9980305",
+      "source_identity": "8a415b37cb976ec04808327c71daa41636ffcb9b8d70dcebe54a163da4d54516",
+      "fields": [
+        {
+          "degree": 0,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15829171667_H080_a0.json",
+            "cb1b4007d884eb7bb17fb1945806501980d9fbbb662ef961c03b30b6417183bc"
+          ],
+          "x_sha256": "cc6fa88372efd822bce284a451373ba6b4b24342606683b6764fce23a22a8b34",
+          "connection_sha256": "be52cdcdaa8da1647fd22edead0f81f4c4a15f4e362021256906640ada5a94c8",
+          "block_member": "G5/3ac6ab2dd1a457e7fcfab747a7cfdc99672a555164b6af53f284a24e2cf57f44/source_block_556.npz",
+          "block_bytes": 24280,
+          "block_sha256": "9a698ec7d8994648ff3ebe787b6c3850acdb5285968f5f751844065134b4205e",
+          "gradient_sha256": "033b4e33b9b257608ba97bc3227c2a0d4bbc75f1b395038a8f588a7a4591cc28",
+          "energy_payload_sha256": "a51e04f12984e296963d83ad859de5f2d118c45e3d616f52c5a06c4f12c6898c"
+        },
+        {
+          "degree": 30,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15829171667_H080_a30.json",
+            "29b161eba5998d2b7c14abb4204b9a0c4745bf310ab83d02e501d48c8d36ae04"
+          ],
+          "x_sha256": "08b6cdea0b633a6370f5117d93216760aea117fdae81f8109f822926d7d9cd93",
+          "connection_sha256": "11ad279c524b0df82a5af0a76764e6662e3d9e25720f57173960a936ca7355d6",
+          "block_member": "G5/b2062ee63d0d56975d0e11bad6354cac6d909d4abdb3a28835358f87bff6d3f2/source_block_556.npz",
+          "block_bytes": 24277,
+          "block_sha256": "394d1b839e7669b4abf4c66988de6f82577f924542b542816f36a79bf0ce6d82",
+          "gradient_sha256": "3eb428b57584222359583f49753a43af300638cdf0849b642c042b3b67984892",
+          "energy_payload_sha256": "f7eebd0883f8d4a6018db2275ecb518411391b824ebd3bb6574602b9b8444f62"
+        },
+        {
+          "degree": 45,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15829171667_H080_a45.json",
+            "efe58c2e6f955d016d3784d106fb663a3bfb47afb1d5835a2705dc001d4e814e"
+          ],
+          "x_sha256": "1f1a182b7a1018feae198175e98add7040bfe4ad4773a086738ae9c6cd0aa4d5",
+          "connection_sha256": "02d203bc730603b74d3d3d33dfd38dbc3423274861e8311dfbbc2afdd3bee09e",
+          "block_member": "G5/239a266c662ccb6c1c66265e2b33bf53baefad5e36b722fea12965a37f86ac29/source_block_556.npz",
+          "block_bytes": 24194,
+          "block_sha256": "d35dba0a7df1cf5bbe5da49c0a4772a744d8c7baee6b8b176cd07d54a6af726a",
+          "gradient_sha256": "6c4544c9cb21a3dc943f4f63eb71db108c2f7c38ab965b241db2f0ba432b56c3",
+          "energy_payload_sha256": "71251fd01dad83bf7cfeec6c8afdc4cbb4c7b1ec8c7b90154924f4d0ceb93b42"
+        },
+        {
+          "degree": 60,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15829171667_H080_a60.json",
+            "8e21928954d248ec54806ac407e96032b1ad83a2ba6a90be6a96725448e36c52"
+          ],
+          "x_sha256": "4da2f416294e105f7ec95107e2a6bd24d0ddce676f3177ce89aee2f3faaba4cd",
+          "connection_sha256": "137934052cbc3c522b8557d06fea2ac17e989427b48becdf1b922dd4d089cff6",
+          "block_member": "G5/8f81d20f880a605c0889c2107b7126e0008485ab04fe93370e41f4b32c5b1c48/source_block_556.npz",
+          "block_bytes": 24356,
+          "block_sha256": "6ebc4e0c1094083a827153a3ece5fca4a58c13badf74f3785720c5a919897c98",
+          "gradient_sha256": "e19d6250a550751eaf461c0ed9e62f1a35038a0db1447baafc5518ed2a93536c",
+          "energy_payload_sha256": "795fe27c86ed1c3d7531225b8c02e58f8ebe7d07f2a7ec03f6af00ad5bf4864c"
+        },
+        {
+          "degree": 90,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15829171667_H080_a90.json",
+            "c8fa7cce36119c8e3cae7542035caea521d25b9615bd6bec24727c9f4d8a85aa"
+          ],
+          "x_sha256": "5c243e27bad38042a44973908579b4e8d310c8f2f1ef73831ba64f857a6dcef8",
+          "connection_sha256": "8725fed0e83ccc7d6897155310d4091756232932edaac7a5f58a349544773a97",
+          "block_member": "G5/e631fe03a283f473f899ee3e4d21d4563667b5b8d551dc87b085a74987f58c3e/source_block_556.npz",
+          "block_bytes": 24308,
+          "block_sha256": "666b84e45dc7a5448b79d2819eb94a58770eb1d4c80ca5e47eaf681a195c52ad",
+          "gradient_sha256": "8632fcd97289c21632b4a9716f262d14e76420a160a11e1b1c8da87524c35b46",
+          "energy_payload_sha256": "4cf19d3c167475d4a55d2b724df3de500b54c51e8bd9af50833705ceb8c6b7b4"
+        }
+      ]
+    },
+    {
+      "archive_id": 15831570694,
+      "archive_name": "q151-extension-47304670579-1-D150-five-actual-terminal-connections-from-saved-a90-step13",
+      "archive_sha256": "dca07a5e24ec5c630109cf52ddbb051f12f184d0b4ba42cdd21ad7e9b755aa6a",
+      "archive_bytes": 14577695,
+      "run_id": 47304670579,
+      "source_commit": "f7e607c618f19c34403d8f1b367dff16febfb40e",
+      "body": "D060",
+      "case": "D150-five-actual-terminal-connections-from-saved-a90-step13",
+      "original_manifest": "results/runs/47304670579/extension-1-D150-five-actual-terminal-connections-from-saved-a90-step13/run.json",
+      "manifest_sha256": "2f0d60802219cfc69a9b6c3a78db16f307d20e99ad4d9e4e110d34bf84ce92dc",
+      "source_sha256": "ab68d4b7711afb3c170bd24c4e49123ba114ae5ba030d059fe3793be143eb32d",
+      "calibration_member": "G5/calibration/b467c0bc0a41f497f99a6680ccd46426d8b80ff253ef7973d123403829597512/first_block_validation.json",
+      "calibration_sha256": "35ec29fe9ae09ea875433ef4538c4318f6019ea5a7d52fef3d2f8b438255f4c9",
+      "source_identity": "b467c0bc0a41f497f99a6680ccd46426d8b80ff253ef7973d123403829597512",
+      "fields": [
+        {
+          "degree": 0,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15831570694_D060_a0.json",
+            "9a5cd3f65d8a653df2535f39d587c15f25fc257bd209592b976dcb76b33a1efa"
+          ],
+          "x_sha256": "4e36dcdd127251282609c63e0407a5211c6323749c5e3cb40c58a61e94b27773",
+          "connection_sha256": "df737c4dff0b777fb178571733a8341eb851c048a5996304404bd9f852bb1efd",
+          "block_member": "G5/30e8067d5a5d7a255ecc984443e6bb9ff59feefcf14058d1dce2837a25d54bc4/source_block_556.npz",
+          "block_bytes": 24382,
+          "block_sha256": "fd0288d9f6dd7b0c53547f6e6c17b703632f70a8b3df49f685b3d972d4ae3926",
+          "gradient_sha256": "0b24977d177a08fb26b8338ed6ccac695a2dd60a7312d19bd057547e275a1320",
+          "energy_payload_sha256": "804386d36231057b32fcdffae0f2941983fcd1b5050c8c86df64bd950c2e6b37"
+        },
+        {
+          "degree": 30,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15831570694_D060_a30.json",
+            "6603182a4cb3177474ff308bb1731571bb5f13325f5c66296ac63ddd02072161"
+          ],
+          "x_sha256": "5f9a21c65567170e7ae070297989e3cf75527f1ec2fdb31c2aa49fc659f57d24",
+          "connection_sha256": "189e383645ea5a8d70a77cd4fafaa95cfd7dabdf9bbe69f75c7d0725e439705e",
+          "block_member": "G5/141caa980c62ffcc35d6334cb8ac799503b7cd48c4f82409ede18a990cc7b577/source_block_556.npz",
+          "block_bytes": 24388,
+          "block_sha256": "188a9ca8091776049d4392f6aae96b8110949681e47596b7b4fe7dc61682c3a8",
+          "gradient_sha256": "48babecdaf26ecf872d5baede6d1c38cebcfe93f538c1e0e2ac548f92df45c9e",
+          "energy_payload_sha256": "51612dbcd492f9c50651f797e1fbbb2308cee2ecb8b8141624dd59b54479af2b"
+        },
+        {
+          "degree": 45,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15831570694_D060_a45.json",
+            "d663b6d7d37ed7cdf67f3fbfc29baced12d94f97d00aa867d42ac514523c5be3"
+          ],
+          "x_sha256": "7f194d8e1fd810178b92c618504d8bdd62989aee455782299fd3e77f533fdfcb",
+          "connection_sha256": "45f36281a4bf86344082e7ececea1fead16cf252aba3d4a8b67e96eb437c8f2c",
+          "block_member": "G5/bc4f60c513a16e957dc5ce1d589657a84abae5a85c1ecd2bd966f8b81c16cac2/source_block_556.npz",
+          "block_bytes": 24379,
+          "block_sha256": "73a7821db0f4a3874f4afd6ec248a95202a2398d689fed48202b35581d0d4da1",
+          "gradient_sha256": "12af6c6571aca66b77dc81c5e379968afe71aabcc6ab2b013a1b2639c3ae4db6",
+          "energy_payload_sha256": "e6a98c8cea56b4e89ce70d73bb7b9ad7951014830aaf9421cb69689b924efaec"
+        },
+        {
+          "degree": 60,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15831570694_D060_a60.json",
+            "30d6c9d394c507720bb797dfedbf4bea0667a198e6a380788c5b23852144e9c0"
+          ],
+          "x_sha256": "ea5d3e600d29529959237f16a26504c335a71fc6578e0abd1b83a6d0ae7e78de",
+          "connection_sha256": "7bb248a45601cd32556280e41cd7ee4cb8f4d7a8b2fac8332c6d918cd8c1b466",
+          "block_member": "G5/00785f137e5ba9bfa3c19fcd24a50d7b7934097e9d4c58379397fd7dbc9bf0b3/source_block_556.npz",
+          "block_bytes": 24372,
+          "block_sha256": "547a93ba470060ca6d46638be54e08e8a0a39c1c0cc895d777ed06063fd58e25",
+          "gradient_sha256": "f298d1c230386fb0d3947407fe59e6f5e5825458a9777dc536beb1e02875535a",
+          "energy_payload_sha256": "65b2a5cf1e3de94d15cf1dbeec1e72a76a6c5cc8dbe1212039ec675dffc2beb7"
+        },
+        {
+          "degree": 90,
+          "retained_index": [
+            "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/numerical/original_15831570694_D060_a90.json",
+            "2295cc874eec3c05f34245b45c7fe5b8c8d76d04f0913a755771080a3adc727d"
+          ],
+          "x_sha256": "743ef531e62de80aeb3dce84ca6f4bfe027ed817a4bb4628cf44d5da0c8a1844",
+          "connection_sha256": "a99fed47add813642cdf43fde0bf90fbab98c15b894019d8a7666a6dd6976c8e",
+          "block_member": "G5/90b8ac6ebc0fd6ca0cb4a8bd7b0c5c404a51e607ce995c4803b4d202e7bccaf2/source_block_556.npz",
+          "block_bytes": 24375,
+          "block_sha256": "9017d8ac5bd7e0a02e6a46b1ce9cdad6896057a0bc37f10586a4baf2838fdca4",
+          "gradient_sha256": "30dc2969785cf248b7cfdea7b2dff9d5a5730306b78a6f266776366a2a912f81",
+          "energy_payload_sha256": "7902d42b5794173b40e7b71132284975cf5d2293260ea300c55e62c82c2c185a"
+        }
+      ]
+    }
+  ]
+}

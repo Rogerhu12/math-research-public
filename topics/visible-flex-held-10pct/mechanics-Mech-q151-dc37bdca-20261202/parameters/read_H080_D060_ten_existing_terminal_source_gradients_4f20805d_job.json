@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "name": "H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes",
+      "script": "read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.py",
+      "args": [
+        "--plan",
+        "parameters/read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.json",
+        "--sha256",
+        "f20f43b8ebf57bce6cde7da6b90ecb7f668d0f277580aaad108c58f1b0e46471",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
