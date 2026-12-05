@@ -27,6 +27,10 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_build_and_measure_the_whole_spinning_cap_and_equal_perimeter_waist_bridge_with_its_true_material_frame_over_the_complete_closed_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_extend_the_equal_perimeter_waist_to_the_two_moving_screw_disks_by_an_ambient_flow_in_their_actual_material_tubes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_measure_the_closed_sphere_after_transporting_both_true_pitched_caps_and_their_full_collars_over_the_changed_waist.py
+            /topics/visible-flex-new-mechanism/computations/eliminate_the_whole_annular_velocity_before_releasing_the_true_cap_velocity_on_the_tapered_negative_shoulder_20261205.json
             /topics/visible-flex-new-mechanism/scripts/r939_propagate_the_true_new_fejer_waist_second_form_through_the_actual_nonrotational_metric_of_the_finite_native_shoulder.py
             /topics/visible-flex-new-mechanism/scripts/r939_certify_the_sign_of_the_gauss_curvature_of_every_original_native_shoulder_cell_with_the_flat_waist_factor_removed_exactly.py
             /topics/visible-flex-new-mechanism/scripts/r939_fit_the_actual_free_cartesian_annulus_to_the_tapered_full_shoulder_and_spinning_cap_by_a_covariant_second_derivative_projection.py
