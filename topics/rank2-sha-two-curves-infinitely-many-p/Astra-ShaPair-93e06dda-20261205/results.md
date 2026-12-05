@@ -31,3 +31,5 @@
 - **R15（已证明，中间结果）**：[R15](results/R15-original-fourier-sectors-and-the-exact-219-projection.md)在同一固定尖点保留两原Gauss向量，完整Fourier支撑分别为137²分母与73²分母，level-one卷积保持负赋值及同一Gauss字符。219的原偶中心系数、完整$W_p$及R14读数又可用$3/2$倍纯3分母投影精确恢复；同一原mark的Gaussian单位和det=1的V4两证明均付清。未证明完整原卷积在无穷$p$非零。
 
 - **R16（已证明，中间结果）**：[全局整算子与原两权行列式](results/R16-global-integral-operators-for-the-original-two-weight-determinant.md)。构造δ=(R^p−Ξ)/p及整第二列K，精确保留W的各阶赋值；支付全部混合求导项、两个Wilson块及原Hasse归一。原D=(κ⁴/4)k(x₀)是同一Gaussian标记上权4(p+1)整经典尖形式的模p值。固定E=0分裂及尖点整性均证明；不据此假设Hecke特征性或∞p非零。
+
+- **R17（已证明，中间结果）**：[原行列式的单尖点共同Gaussian有限和](results/R17-full-original-determinant-at-one-cusp-with-common-gaussian-coefficients.md)。两个整level-one主部、固定分离函数1−(1−s^p)^h给完整模p⁴公式；同一2处向量和219的3投影严格保留原中央系数。两行共用A:y²=x³−5x的普通Gaussian a_m、同一2/5因子，真实进程与Gauss字符均保留。所有所需非零Fourier输入均为p单位；不据此断言求和或行列式非零。

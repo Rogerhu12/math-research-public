@@ -41,7 +41,7 @@ R1–R7 已证明原增广类的全深重建、同步最优见证、全奇研究
 - [R14](results/R14-four-fixed-germs-for-the-original-two-weight-determinant.md)以四个固定真germ的$t^p,t^{2p+1}$系数恢复同一个原$W_p\bmod p^4$；支付$H=tB/T$在所需jet中唯一负阶项$\lambda t^{p+1}/p$及全部主极点，首列直接引用旧R3。原低赋值的无限素数仍待证明。8df5c52097567b4ae8993963f03f23c291e0099d。
 - [R15](results/R15-original-fourier-sectors-and-the-exact-219-projection.md)：同一真尖点的两原Gauss向量精确落在137²/73²的不同分母部分；219行在同一原mark以3/2倍纯3分母投影重建，完整W不变，卷积非消失仍缺。55c07fb619da2bd041dae8e7ccb4436f815b7d06。
 
-- [R16](results/R16-global-integral-operators-for-the-original-two-weight-determinant.md)：真正全局整算子δ、K保留原W的全深赋值；原一位D是固定有理单位κ⁴/4倍的同一超奇异mark上经典整尖形式k的模p值，无∞p非零。
+- [R16](results/R16-global-integral-operators-for-the-original-two-weight-determinant.md)：真正全局整算子δ、K保留原W的全深赋值；原一位D是固定有理单位κ⁴/4倍的同一超奇异mark上经典整尖形式k的模p值，无∞p非零。f796f7e5d2d459a9af91fd731de9600c85d8d0a3。
 
 #85 R3 ground Fitting、R4真MW高度，以及#86 R7/R8原CM/Hecke对象、R10固定S单位消去、R11精确整数乘积均复用。我们独立得到的同一R11重排不重复登记。仍缺移动原乘积的跨研究素数非消失；其固定数域不使所有移动值成为同一固定Kummer元素。
 
@@ -56,3 +56,5 @@ R1–R7 已证明原增广类的全深重建、同步最优见证、全奇研究
 每小时自动接续已启用。06:30轮85a4227b的90eef189给四个有限p证书；07:30轮0f74c3b2的720636a996b050580ad711cef2d6cac6e4094126给固定普通p、单条曲线全tame轴的共同原二次型；两者均未供应无穷成功p，不重复。保持完整目标和独立目录。
 
 R14的#84回执于07:36、07:52被GitHub secondary content限流拒绝，退避至08:23后补，不冒称已发。后续新结果继续各自单独提交、推送并报告提交号。
+
+- [R17](results/R17-full-original-determinant-at-one-cusp-with-common-gaussian-coefficients.md)以同一尖点、同一Gaussian序列的完整有限卷积计算原W模p⁴；第二列共同剪切保留，误差阶3/4精确。范围内每个Fourier输入恰零或p单位，未知整除集中于实际有权求和。

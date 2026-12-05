@@ -103,3 +103,8 @@
 - R16本地文件已写入，随后原生进程创建在transport recovery 45秒超时，环境offline。核远端路径后按根8/17改用小文本顺推；不把失败的私库pull或API读取记成actual pull。
 
 - 08:20私库重试actual pull成功到65e8a142dae2940c8f87fd6498e7b0ec3daecad1，根blob仍f91824ac。公库R16本地commit bfaae4d48后首次push非快进，立即pull --rebase却因磁盘满无法取得promisor对象5202befa；未把fetch到73a867df当actual pull。转小文本API顺推，保留本地提交直到远端核验。
+
+2026-12-05 台北 / R17
+- R16已按根8/17顺推f796f7e5d2d459a9af91fd731de9600c85d8d0a3；原生重复候选bfaae4d48尚未推，恢复时先比对证明blob，避免重复或覆盖新元数据。
+- R17完整核过两个真主部、全p⁴单尖点残数、共同2向量和准确3投影、Whittaker权二归一以及固定Gaussian系数式。Schmidt原文§1.2导数表和§2.4 Kirillov核读，conductor2指数5与trivial central排除principal/special。m≤Cp和CM系数界付清每项非零即p单位。
+- 明确保留d_p的可能p分母、高精度全部频率和完整实际权重；主问题仍缺无穷p不相消。
