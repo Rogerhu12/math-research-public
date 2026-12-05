@@ -14,7 +14,7 @@
 末17时两独网g .76351336/.79065106、κ1.327533/1.331992、r.736双球负、初D采7.16244/7.15988；非连续管/D上界。9图全τ7296盒det>.0494007219996；新标须重读δmat。
 art **15919527573/397115149/dcc6ace855f851c7cf0d627324e7dde5710c81f6b30f4124bf9a7ff76a2dbea3**；summary552783/SHA5b15e50466ab001f987bca7ecd2ce72e0acf5d2a6198c0647940d8ea93578015。恢复field-005-iteration-00-amplitude-0.16-time-00..08、adjoint-accepted-00-time-*及final_cartesian_world_and_two_global_charts.npz；固定reference NPZ/manifest及frozen-reference-query-*每次查询独立存。含import1627.4931s，不重复昂贵G查询。
 源064f77bf、reference e5ae09ff、base0bf50926、一般/谱adjoint16a760d8；参数27523e00/SHA837b9dcad267fff6b261f1edd04e0a0c96fc16ecdbb367c2f9e1d6320d5464cb。全tensor证明[同一结果](results/R939-two-exact-cylinder-adjoints-give-the-whole-spherical-scale-mismatch-a-cartesian-shape-gradient.md)cb82db3f/3e237162§1–12。
-**下一真实新问题**：全378列复用同M因子，δχ/δH/δG固定Rayleigh上下band切面；新核96dbf20e/caa7a9ea已发布未实跑。全core+两尾分离，合全点4×4Pauli/位移门，实际重解sup/双球再取；有限线性门非全域证。
+**47490476933新run正在实算**，trigger1a2048f5/参数f9fcd775，入口6bdcfc8b、restore1c50110b、全列核a0896c30；保同一G/所有旧查询、原7MB世界与完整geometry-base，不重旧两向十幅。全378列同M因子、δχ/δH/δG固定Rayleigh上下band，含core/两尾，合4×4Pauli/位移门，2新向实际sup/双球读；证明§13 93a49c4e/1a0bd841，有限模型非全域证。
 
 前474845三向23幅仅1/64、1/128取，formal0043c230/2801b6bc；恢复receipt现确认252新forward、0复用、27双RHSadjoint。art15917459149/614215635/fbaa661f36866d4c20306419fc1bbc3de1588aa6233cdad1115c23d46d67fbab。
 还需原474825小源art15917207166/7297152/1d9baa8b89e92f1f0f7f70a7af428bba166cdb49e3483df955968ffe46eaf04b，summary224170e31de842b4085b6b0c9b28106fc925bc4b4624ee0bb3731d40f7d8269e；原recover/operators/world6jets及18deps。
