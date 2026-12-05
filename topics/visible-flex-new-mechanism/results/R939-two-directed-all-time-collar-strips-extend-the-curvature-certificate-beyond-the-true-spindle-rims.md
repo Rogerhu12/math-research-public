@@ -17,11 +17,11 @@ Add the six true derivative bounds of every intersecting compact normal correcti
 
 Use the cap metric ds²+P²du², with P=S sin θ. Let q bound the operator norm of the first derivative of the full discrepancy in this orthonormal frame. Subtract the cap Levi-Civita connection from the three second discrepancies and write their norm bounds as h_ss,h_su,h_uu, with the factors P and P² included. The substrate has covariant acceleration bounded by the true cap curvature B₀. Every unit material direction then has true curvature bounded by
 
-$
+$$
   (B₀+\max(h_{ss},h_{uu})+h_{su})/(1-q)^2 .
-$
+$$
 
-The sign of the new unit normal is immaterial to this estimate. The exact input and all displayed closed-strip upper bounds are certified by Arb in 47504922703. The remaining parts of the transition up to outer angle .86 and a global rolling-ball separation still need estimates. The separate Fourier-core result covers only entire original source cells on the core side of the threshold.
+The sign of the new unit normal is immaterial to this estimate. The exact input and all displayed closed-strip upper bounds are certified by Arb in 47504922703. The remaining parts of the transition up to outer angle .86 and a global rolling-ball separation still need estimates. The Fourier-core result now also covers both pure portions of the source intervals crossing the outer interface, after 47506224309 and 47506590716.
 
 ## Run records
 
