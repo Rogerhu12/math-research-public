@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "M11_saddle": {
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/M11_connected_saddle.json",
+      "ref": "62afe5e9b6e21d81c87a3a852457b8d544098048",
+      "bytes": 45567,
+      "sha256": "f00dfdc95f84669d480ee116acf99f85672d79a8677a362215b436921649c1a7"
+    },
+    "affine_saddle": {
+      "path": "results/runs/47541350997/extension-1-a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124/output/connected_root.json",
+      "ref": "2d2f2631a7a82b4f1caf9f663cb23e4efc00a669",
+      "bytes": 52802,
+      "sha256": "c29da1830b0315ea90cb9059982828efcf866b087db6e1127ccc6726427cd287"
+    },
+    "M11_well": {
+      "path": "results/source_receipts/a90_M11_measured_high_amplitude_minimum_and_M9_comparison_4f20805d.json",
+      "ref": "0361b0deeb759b19d861f3e7e63316296e7f1c1c",
+      "bytes": 12012,
+      "sha256": "d5019f604c1cd95e986cf17dac705e5fdc9b855b3db2c053fc20a5e4cde80f8f"
+    },
+    "affine_well": {
+      "path": "results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json",
+      "ref": "9dfe329dc7a713071ec1ed713ea8ab3ea035b4ad",
+      "bytes": 4193,
+      "sha256": "5e1beb7c4ab0d7066cba5fbe05bd3fce4dce4b1a328062b3e38496faa170752a"
+    },
+    "M9_pair": {
+      "path": "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+      "ref": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+      "bytes": 18982,
+      "sha256": "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e"
+    },
+    "affine_sections": {
+      "path": "results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json",
+      "ref": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+      "bytes": 23514,
+      "sha256": "6102c366f2fe65229e4e1d32bbff5128496ee0598c628deeed0805cc2d954552"
+    },
+    "family": {
+      "path": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+      "ref": "9e6ae4a6615e1ba6bdea6ce34ce1be7480a08fe4",
+      "bytes": 15524,
+      "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757"
+    },
+    "M11_G3_progress": {
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-03/G3/progress.json",
+      "ref": "62afe5e9b6e21d81c87a3a852457b8d544098048",
+      "bytes": 19692,
+      "sha256": "9126fe3c4b94634bcfef6837e0b99ee047bf9caedc67d3cea048533a5929305b"
+    },
+    "M11_G3_index": {
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-03/G3/source_block_receipts.json",
+      "ref": "62afe5e9b6e21d81c87a3a852457b8d544098048",
+      "bytes": 653,
+      "sha256": "fe018825a7a5ee087dd5eb7564a3902307cad7dd5ff474111c86a3b9df4359a9"
+    },
+    "M11_G5_progress": {
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-03/G5/progress.json",
+      "ref": "62afe5e9b6e21d81c87a3a852457b8d544098048",
+      "bytes": 12225,
+      "sha256": "b67fb399642d160ece89db7e615ee87b0680a420e04ad108fea8b55bad2ded16"
+    },
+    "M11_G5_index": {
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/output/points/saddle-M11-03/G5/source_block_receipts.json",
+      "ref": "62afe5e9b6e21d81c87a3a852457b8d544098048",
+      "bytes": 365,
+      "sha256": "a752930c6418ad16e4964703b988c18b372b809d702fbec38d47d1dca61d75c7"
+    },
+    "affine_G3_progress": {
+      "path": "results/runs/47541350997/extension-1-a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124/output/points/section-005/G3/progress.json",
+      "ref": "2d2f2631a7a82b4f1caf9f663cb23e4efc00a669",
+      "bytes": 20790,
+      "sha256": "1855692140a18b1fb4c49dce2a0feaa1ae679dfaa90191ca3932ba2515b6813f"
+    },
+    "affine_G3_index": {
+      "path": "results/runs/47541350997/extension-1-a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124/output/points/section-005/G3/source_block_receipts.json",
+      "ref": "2d2f2631a7a82b4f1caf9f663cb23e4efc00a669",
+      "bytes": 653,
+      "sha256": "00b4445b50174026d992eda5a5f5e17d06f42f82f23e2e8998f9ad3a48a59749"
+    },
+    "affine_G5_progress": {
+      "path": "results/runs/47541350997/extension-1-a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124/output/points/section-005/G5/progress.json",
+      "ref": "2d2f2631a7a82b4f1caf9f663cb23e4efc00a669",
+      "bytes": 16135,
+      "sha256": "7e003e5aeccb5fd9762d87360003d900046ec51568028adcadd8dba44518a701"
+    },
+    "affine_G5_index": {
+      "path": "results/runs/47541350997/extension-1-a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124/output/points/section-005/G5/source_block_receipts.json",
+      "ref": "2d2f2631a7a82b4f1caf9f663cb23e4efc00a669",
+      "bytes": 365,
+      "sha256": "a36658cfeefac705c3ccef63f94f36d52d693ab49f9deff871d7d60caae64f9a"
+    }
+  },
+  "archives": {
+    "M11": {
+      "run": 47526690887,
+      "job": 145694734127,
+      "archive_id": 15942644448,
+      "bytes": 2401816674,
+      "sha256": "7d0de6e3aa1ac1fbf7f914960ccf140c0ddc40d2852ef61eae9e4a533e053313",
+      "source_commit": "32d05eaf87e0da736dbe789a7d2fcccbedc63323",
+      "publication": "62afe5e9b6e21d81c87a3a852457b8d544098048"
+    },
+    "affine": {
+      "run": 47541350997,
+      "job": 145740144889,
+      "archive_id": 15943137009,
+      "bytes": 2097893589,
+      "sha256": "6e4be4e7a3465cf035ab25b7dd63ee5f79188a0f801c6c9d3cb05bd9650a2654",
+      "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+      "publication": "2d2f2631a7a82b4f1caf9f663cb23e4efc00a669"
+    }
+  }
+}
