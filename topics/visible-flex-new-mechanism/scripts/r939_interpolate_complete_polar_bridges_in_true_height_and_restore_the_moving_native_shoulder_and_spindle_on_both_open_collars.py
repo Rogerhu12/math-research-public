@@ -48,7 +48,7 @@ def new_pair(data,t,cfg):
 class Interior:
     def __init__(self,left,right,p,weight_value,collars):
         self.nodes=left,right;self.weights=1-weight_value,weight_value;self.p=p
-        self.collars=collars;self.r=0.;self.width=.00165;self.smooth=np.array([.00047,.00255])
+        self.positive_mix=False;self.collars=collars;self.r=0.;self.width=.00165;self.smooth=np.array([.00047,.00255])
         endpoint=lambda side:sum(t*getattr(w.w.p,side) for t,w in zip(self.weights,self.nodes))
         # The same anchor heights are used on each side of a time knot.
         p.lo=endpoint('lo');p.hi=endpoint('hi');width=p.hi-p.lo
@@ -71,9 +71,11 @@ class Interior:
             d=Jet.array(dist.a[:,sel]);A=1-step(d/reach);ds=sgn*stop(d,sat)
             pp=getattr(p,start)+length*ds
             diff=donor(p,pp,uu[sel],side)
-            for w,node in zip(self.weights,self.nodes):
-                op=node.w.p;Z=getattr(op,start)+(op.hi-op.lo)*ds
-                diff-=w*donor(op,Z,uu[sel],side)
+            if self.positive_mix:diff-=S[:,sel]
+            else:
+                for w,node in zip(self.weights,self.nodes):
+                    op=node.w.p;Z=getattr(op,start)+(op.hi-op.lo)*ds
+                    diff-=w*donor(op,Z,uu[sel],side)
             S[:,sel]+=weight(diff,A)
         H[:,mid]=S;return H
 
