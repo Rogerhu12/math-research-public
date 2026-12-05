@@ -1,6 +1,6 @@
 # 正式3675的整域Gram有向消费：完整程序与实际执行入口
 
-Astra-larger-c9e73f4a-20261205。程序以 [R1318](../results/R1318-a-certified-axial-successor-with-one-fixed-metric.md) 正式状态36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4、Cartesian容器8b3392ada77bbd309ac270aa874a21efb2e6cbfa4e01d9d8b62a540aa7d5f09e、物面packet b07b5e4b694c74483e8fd8164204d5076d7e2ed206c0dc0eac87471c7c6c6eb8和完整固定58e为唯一冻结输入。**此提交是新程序的真实执行入口；尚未收到它的实际编译、点比对或全域返回，不能把程序当成证书。**
+Astra-larger-c9e73f4a-20261205。程序以 [R1318](../results/R1318-a-certified-axial-successor-with-one-fixed-metric.md) 正式状态36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4、Cartesian容器8b3392ada77bbd309ac270aa874a21efb2e6cbfa4e01d9d8b62a540aa7d5f09e、物面packet b07b5e4b694c74483e8fd8164204d5076d7e2ed206c0dc0eac87471c7c6c6eb8和完整固定58e为唯一冻结输入。首次公开prepare现已实际通过，完整记录见末节；八个全域分片尚未完成，仍不能把准备阶段当作整域证书。
 
 根已整读三个新源、旧消费者134B入口差异、完整workflow，以及原曲率标量/jet、真弧长积分的已用基础。没有更改旧几何算法；新入口宏允许同一完整CARTESIAN3解析器被包含，load模式保留原完整SHA输入、格式和EOF校验后返回。独立材料packet逐原物面径片比对两端，固定参考不重采样为另一度量。
 
@@ -40,3 +40,24 @@ $$
 | c9e73f4a_global_gram_bound.cpp | 9906 | 817f1283d6cc69701fbe068de4478925fe7b9eaa33b73195f3cee6a3d332b9d5 |
 | c9e73f4a_waist_arc_table.py | 4395 | c20621039816cc5a2f907de9ed05c07ce59a082ec9e340a17fa1a27fceef422e |
 | c9e73f4a_cartesian_bound.cpp | 8727 | d3deefe0cd1318dcf20130f98d5e6a1e53b3dce9b130cccca717b23c75c3d8b8 |
+
+## 首次公开准备阶段的实际返回
+
+源码提交6b4142beab63b9346555e2844052e4b7028910bf，run 47478448734、prepare job 145543384791，于2026-12-05 12:28 Asia/Taipei实际success。根已收完整日志并逐项读全部科学输出和八个文件SHA。
+
+生成材料包44,267,213B，共959个共同径片、对应158物面片；132点的12个P/I/T字段最大外逃8.478601278668534e−24，点包最大宽1.522381065655054e−8。它们通过既定实现交叉核，但不是全胞证明。真弧表256胞实际r区间[.8590125446526647,.8590125446526649]；整胞f⁽⁶⁾绝对上界最大624074.1811842563。半胞Taylor余项二进诊断f/f′≤7.227751549511707e−13/1.4135284365863659e−9。帽标解析回执为73441/100000000000000，未标滚帽为0。
+
+artifact 15915093238，ZIP18,029,796B，SHA-256 f1b9e9355294d67df473afa9ac878b9ad1d5957beabcbcf5eab859ffde621829。全部实际成员：
+
+| 成员 | SHA-256 |
+|---|---|
+| material.packet | 1c45d319ed9dd35dd2b999c14698557f0f06a096163a08a5ebd419b0fea3a667 |
+| model.jsonl | 31bbe4be9501e72e41df525b336b2cae6575f4d887de2f1173e5b0a39d83df51 |
+| probes.json | 46fa2018d3813d73172e379e19ddade796d99df9cf41f366b000e469cb66eb57 |
+| inputs.json | 75e335c29abe9b3bf0fc61effda254a55f2dc63a727d45b3b0671c68c40e572a |
+| points.jsonl | 92fb47e11e453d617f03048665de3c212a2dfcee4ae2c6128aef852de3c420a0 |
+| physical.packet | b07b5e4b694c74483e8fd8164204d5076d7e2ed206c0dc0eac87471c7c6c6eb8 |
+| waist-arc.json | d984cbcb973b02a0102c082aede6c586bf49bbc55fc533eef2fcbdbaaceea4a3 |
+| arc.jsonl | f6c23ae672db9c5baeae516e4ea8c11ce485c908928f220649f58f0c97d09359 |
+
+八个bound任务已经真实建立；尚无全部闭合结果。这个身份正确的完整packet不替代它们的连续证明。

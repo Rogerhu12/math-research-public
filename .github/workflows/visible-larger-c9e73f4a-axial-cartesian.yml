@@ -1,0 +1,149 @@
+name: Visible larger 552 physical Cartesian controls on the certified axial body
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-c9e73f4a-axial-cartesian.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_axial_cartesian.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  joint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      TOPIC: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 osqp==1.1.3 clarabel==0.11.1 mpmath==1.3.0
+      - name: Authenticate all physical, material and polynomial sources
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          topic='topics/visible-flex-larger-amplitude'
+          repo='repos/Rogerhu12/math-research-public'
+          tree=subprocess.check_output(['git','rev-parse','HEAD:'+topic],text=True).strip()
+          rows=json.loads(subprocess.check_output(['gh','api',f'{repo}/git/trees/{tree}?recursive=1']))
+          count=sum(r.get('size',0) for r in rows['tree'] if r['type']=='blob')
+          if rows['truncated'] or count>=200000000:raise ValueError('invalid tracked topic size')
+          print('tracked_topic_bytes',count)
+          receipts=[]
+          Path('out').mkdir()
+          sources=[
+            (47206025779,144610298046,15776480436,'b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','step3.json','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
+            (47233290736,144705685635,15788110867,'02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659','shape4.json','2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b')]
+          parent=(47441876220,145421407058,15896947387,'ae768af35b1b3dde567f1dff5f242323b971d8bc1b39a41b8d6a3fee08b9d18d')
+          sources.extend([(*parent,'guide.json','72206cc453efa3319af6d50e36f9c0928f3ea53037768d6f85e72cf5ac680d3d')])
+          sources.extend([
+            (47455340038,145467260240,15903418946,'0bc14a8690c06e77ce203243201b4ba1a5e33598e64da4bb702fdbb521e5737f','collar.json','10f7c47a9aa767fee2e32ff3d6d15bbb9ca6daa513f2af03a38dff38cdfc136f')])
+          solved=(47457643972,145475038683,15906213433,'7f90f683191b496537bdc3c4b8e43f1821acd84336a45d8a611fc47cee314ba0')
+          sources.extend([(*solved,'refined-final.json','7addae3eecd1a0d6fa033758b23a2681160986cc4c9f67b028336207b2468243'),
+                          (*solved,'frozen-reference.json','58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686'),
+                          (*solved,'mixed-guide.json','79edbbb4a39de7a1e30e97d2848c128320d2c204fd62a207ee672eefd12bb532')])
+          transport=(47462135764,145489990687,15908965704,'371e3667e505634bbac64da83bd062443a3529ae55bf5f5c8a7f9a0882239cda')
+          sources.extend([(*transport,'transport-final.json','414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49'),
+                          (*transport,'material-transport.json','14845cc8b23487bfa6d81c200343b61fd450377dca737b59e6fd8939ea0652d7'),
+                          (*transport,'state-model.json','3f64e99b4daeb7a21111dbb6e5ee0817c8f65648a9ee190d9790925d33fb0727')])
+          sources.append((47467668839,145508392626,15910807668,'1224aebc7c500bf89ccc515ab16fbf524764901399ade03a40b4820f44b0fa35','wide-final.json','2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f'))
+          axial=(47476797397,145538058410,15913589850,'c259756ccfd7e0d98062e027b49af3270f140c2d3dd114aee7d30a2598cf80d5')
+          sources.extend([(*axial,'axial-local.npz','36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4'),
+                          (*axial,'axial-cartesian.npz','8b3392ada77bbd309ac270aa874a21efb2e6cbfa4e01d9d8b62a540aa7d5f09e')])
+          cache={}
+          for run,job,artifact,zipsha,name,member in sources:
+              src=Path(f'{artifact}.zip')
+              for retry in range(6):
+                  if artifact in cache:break
+                  with src.open('wb') as f:r=subprocess.run(['gh','api',f'{repo}/actions/artifacts/{artifact}/zip'],stdout=f)
+                  if r.returncode==0 and hashlib.sha256(src.read_bytes()).hexdigest()==zipsha:break
+                  time.sleep(min(2**retry*3,40))
+              else:raise ValueError('unexpected original geometry artifact')
+              cache[artifact]=True
+              with zipfile.ZipFile(src) as z:
+                  options=[n for n in z.namelist() if Path(n).name==name]
+                  if len(options)!=1:raise ValueError('ambiguous geometry')
+                  payload=z.read(options[0])
+              if hashlib.sha256(payload).hexdigest()!=member:raise ValueError('unexpected geometry member')
+              Path(name).write_bytes(payload)
+              receipts.append(dict(run=run,job=job,artifact=artifact,zip_sha256=zipsha,name=options[0],bytes=len(payload),sha256=member))
+          Path('out/inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
+          PY
+      - name: Verify all six world jets and the true frozen 519-grid peak before two physical steps
+        id: solve
+        timeout-minutes: 78
+        run: |
+          set -euo pipefail
+          python -u "$TOPIC/c9e73f4a_axial_cartesian.py" step3.json shape4.json collar.json wide-final.json refined-final.json frozen-reference.json mixed-guide.json guide.json material-transport.json state-model.json axial-local.npz axial-cartesian.npz out/states --rounds 2 --defer-audit | tee out/solve.log
+      - name: Recover the last complete pair of nonzero physical state files
+        id: latest
+        if: always()
+        run: |
+          python - <<'PY'
+          import json,hashlib,os
+          from pathlib import Path
+          root=Path('out/states');output=Path('out');output.mkdir(exist_ok=True)
+          rows=sorted((json.loads(p.read_text()) for p in root.glob('receipt-*.json')),key=lambda r:r['index'])
+          key=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          for r in rows:
+              for kind in ('state','physical'):
+                  if key(root/r[kind])!=r[kind+'_sha256']:raise ValueError('a completed accepted pair changed')
+          latest=rows[-1] if rows else None
+          report={'saved':len(rows),'last':latest,'new_body':bool(latest and latest['index']>0)}
+          (output/'selection.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              print('new_body='+str(report['new_body']).lower(),file=f)
+              if latest:print('state='+str(root/latest['state']), 'physical='+str(root/latest['physical']),sep='\n',file=f)
+          PY
+      - name: Recheck the selected new world at two independent high densities
+        if: always() && steps.latest.outputs.new_body == 'true'
+        timeout-minutes: 28
+        run: |
+          set -euo pipefail
+          python -u "$TOPIC/c9e73f4a_axial_cartesian.py" step3.json shape4.json collar.json wide-final.json refined-final.json frozen-reference.json mixed-guide.json guide.json material-transport.json state-model.json axial-local.npz axial-cartesian.npz out/states --audit-state "${{ steps.latest.outputs.state }}" | tee out/holdouts.log
+      - name: Encode the selected actual three-coordinate world and compile the interval kernel
+        if: always() && steps.latest.outputs.new_body == 'true'
+        id: packet
+        run: |
+          set -euo pipefail
+          python -u "$TOPIC/c9e73f4a_cartesian_packet.py" step3.json shape4.json collar.json wide-final.json out/physical.packet --state-sha 2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f --lower-diameter 2.56921 --diameter 2.56925 --curvature 3.89207 --reach .256926 --witness-t .375418427508 --witness-cell 12.02 --physical "${{ steps.latest.outputs.physical }}" | tee out/packet.json
+          g++ -O2 -std=c++17 -ffp-contract=off -I"$TOPIC" "$TOPIC/c9e73f4a_cartesian_bound.cpp" -o /tmp/c9e73-552-bound
+      - name: Audit the entire new diameter
+        if: always() && steps.packet.conclusion == 'success'
+        run: |
+          set -euo pipefail
+          /tmp/c9e73-552-bound out/physical.packet diameter 0 1 | tee out/diameter.log
+      - name: Audit the entire new normal tube
+        if: always() && steps.packet.conclusion == 'success'
+        run: |
+          set -euo pipefail
+          /tmp/c9e73-552-bound out/physical.packet tube 0 1 | tee out/tube.log
+      - name: Record exact scientific sources and outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          out=Path('out');out.mkdir(exist_ok=True)
+          files={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.rglob('*')) if p.is_file()}
+          report=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],python=platform.python_version(),files=files)
+          (out/'manifest.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
+          PY
+          sha256sum "$TOPIC"/c9e73f4a_{axial_cartesian,native_cartesian,native_exchange,axial_columns,cartesian_packet}.py "$TOPIC/c9e73f4a_cartesian_bound.cpp"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-c9e73f4a-axial-cartesian-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          retention-days: 30
