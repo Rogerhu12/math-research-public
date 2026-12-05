@@ -1,6 +1,6 @@
 # q151 薄壳工程验收缺口
 
-2026-12-05 00:21 UTC。H150固定高度150 mm，D150固定直径150 mm；PA12壳取 $E=1300$ MPa、$\nu=0.38$。本表分别说明原六个问题在哪个边界条件、离散空间和角度范围内得到实算支持。[工程报告](../../REPORT.md#11-瓣幅路径与厚度依赖) · [此前逐工况结果与未通过项原文](GAPS_before_batch152_measured_paths_4f20805d.md)
+2026-12-05 01:23 UTC。H150固定高度150 mm，D150固定直径150 mm；PA12壳取 $E=1300$ MPa、$\nu=0.38$。本表分别说明原六个问题在哪个边界条件、离散空间和角度范围内得到实算支持。[工程报告](../../REPORT.md#11-瓣幅路径与厚度依赖) · [此前逐工况结果与未通过项原文](GAPS_before_batch152_measured_paths_4f20805d.md)
 
 ## 0 捏端手的整圈、两种松手与手力
 
@@ -10,9 +10,11 @@
 |---|---|
 | 0.2 mm软指、下极自由，去／返295° | 原细指垫、K16加12相位的两个独立前驱到达近同场。返程839维余力2.64×10⁻⁸，最低曲率+0.00045604，每指开口0.356095 N；两场系数向量的欧氏距7.59×10⁻⁶，指程差5.32×10⁻⁸ mm。比较范围限于此角、此空间。[返295°与去程对照](../../results/contact_H020_soft_return295_actual839_phase_received_4f20805d.json) |
 | 0.4 mm软指、下极自由，去270° | 在M16加36个局部压区方向的2435维场，G5×512余力6.76×10⁻⁶，G3×512通过，G5×256余力0.01730。开口分力2.20128 N、合力模2.20134 N、压力积分2.20347 N。中、外、内面峰相邻差41.46%、45.25%、36.83%，应变未收敛。[2435维终态](../../results/contact_H040_pressure2435_stationary_received_4f20805d.json) |
-| 0.6 mm固定指距、下极自由 | 从自然A出发的K24/M28高阶历史在增12相位后已测到5°；原10°及独立30°场在新增方向上均需校正。去80°的双压区场在G5×4096、G3×4096驻定，开口分力8.33614 N；低侧G5×2048同场余力1.0041×10⁻⁴。单压区至双压区的中、外、内面峰差8.63%、14.16%、12.01%。[去80°逐源核对](../../results/contact_H060_80_two_radii_G5_4096_terminal_4f20805d.json) |
-| 0.6 mm其余三种握法 | 固定指距／同步去300°在632维驻定，每指开口8.77705 N，较旧场差20.67%。软指／自由去270°及软指／同步返90°各自驻定，每指开口均约5.96283 N；后一工况的单指合力模5.96291 N，压力法向积分5.97070 N。细指垫和位移空间按各工况核对。[返90°的力向量](../../results/contact_H060_soft_sync_return90_actual634_received_4f20805d.json) |
+| 0.6 mm固定指距、下极自由 | 从自然A出发的K24/M28高阶历史在增12相位后已逐点到20°；25°的实际前驱正在校正。[已受理的历史与25°断点](../../parameters/contact_H060_measured_25deg_current_material_140_4f20805d.json) 去80°的双压区场在G5×4096、G3×4096驻定，开口分力8.33614 N；低侧G5×2048同场余力1.0041×10⁻⁴。单压区至双压区的中、外、内面峰差8.63%、14.16%、12.01%。再加12材料方向，同场4197维余力.18637 N·mm。[去80°逐源核对](../../results/contact_H060_80_two_radii_G5_4096_terminal_4f20805d.json) |
+| 0.6 mm其余三种握法 | 固定指距／同步去300°在632维驻定，每指开口8.77705 N，较旧场差20.67%。软指／自由去270°及软指／同步返90°各自驻定，每指开口均约5.96283 N；后一工况的单指合力模5.96291 N，压力法向积分5.97070 N。软指／自由在635维加密指垫后，三面峰差均≤.00556%，接触面积仍差5.66%。[细垫原场](../../results/contact_H060_soft_free270_phase635_fingertips_received_4f20805d.json) [返90°的力向量](../../results/contact_H060_soft_sync_return90_actual634_received_4f20805d.json) |
 | 0.8 mm软指／同步及软指／自由 | 同步去45°从622增至634维后，开口分力4.25050 N、总势0.02830275 J，较旧场差6.95%、8.81%。最弱方向的半步校准未通过，原两种释放仅限旧622维父场。下极自由去270°的原2999维场在G5×4096余力6.83×10⁻⁷；新增12相位后，第8归一方向的虚功为+0.371547 N·mm。原开口力9.65021 N和幅比0.08896的适用范围仍是2999维。[同步受持45°](../../results/contact_H080_soft_sync_held45_phase634_received_4f20805d.json) · [去270°的新增方向虚功](../../results/runs/47401285247/extension-1-contact-H080-soft-free270-actual-4096-pressure2999-plus-12-material-works/output/initial.json) |
+
+0.8 mm固定指距／下极自由去50°，细垫633维每指开口16.50864 N、合力模16.89523 N、压力积分16.93311 N，上矩.446747 N·m。固定原场加倍罚参数得到余力9.78833；该轴仍未收敛。[细垫与同场加罚](../../results/contact_H080_fixed_free50_phase633_fingertips_received_4f20805d.json)
 
 五个实际受持场已在同材料、同自然面积权重下直接比较规定相位 −θ 与最接近的等距相位。用解析位置代替原256角插值，原RMS变化至多2.23×10⁻¹⁵ mm。捏端旋转量与最接近的瓣相位可分别查表。[实际位置与相位](../../results/contact_five_actual_material_positions_direct_isometry_4f20805d.json)
 
@@ -24,15 +26,15 @@ H150五厚及D150/0.6 mm各有五条已接合的25点定幅曲线。原48环F15�
 
 ## 2 各方位的临界厚度与尺寸
 
-0°自然A对任意正厚度都是零能全局极小，按满瓣谷消失的定义没有有限临界厚度。30°、45°、60°、90°的F15近满幅折点在M7→M9时厚度仍分别相差35.50%、34.80%、36.01%、34.65%。30°和45°的旧M9中心在新增24个可分辨材料方向上皆有真实虚功。增广空间里，已测若干定C截面的松弛反力、刚度随厚度减小；有限临界厚度和两侧井／鞍仍待同一分支的实际反力根及相邻空间核对。[30°实截面](../../results/source_receipts/a30_actual_material_G3_sections_and_partial_tangent_4f20805d.json) · [45°固定厚度的13处截面](../../results/source_receipts/a45_joint_fixed_wall_thirteen_measured_G3_sections_4f20805d.json) · [90°五个截面](../../results/source_receipts/a90_joint_actual_five_positive_G3_sections_4f20805d.json)
+0°自然A对任意正厚度都是零能全局极小，按满瓣谷消失的定义没有有限临界厚度。30°、45°、60°、90°的F15近满幅折点在M7→M9时厚度仍分别相差35.50%、34.80%、36.01%、34.65%。30°和45°的旧M9中心在新增24个可分辨材料方向上皆有真实虚功。60°原场的实弦系数完整保留后，增加共同材料方向，两源同一方向的虚功均为−9.47756×10⁻⁵，G5实步降能。[60°同场增广读数](../../results/source_receipts/fold_a60_true_chord_common_material_descent_4f20805d.json) 增广空间里，已测若干定C截面的松弛反力、刚度随厚度减小；有限临界厚度和两侧井／鞍仍待同一分支的实际反力根及相邻空间核对。[30°实截面](../../results/source_receipts/a30_actual_material_G3_sections_and_partial_tangent_4f20805d.json) · [45°固定厚度的13处截面](../../results/source_receipts/a45_joint_fixed_wall_thirteen_measured_G3_sections_4f20805d.json) · [90°五个截面](../../results/source_receipts/a90_joint_actual_five_positive_G3_sections_4f20805d.json)
 
 同一冻结位形的膜能正比于厚度，弯能正比于厚度三次方。旧F15的45°半幅在各厚度分别松弛后，相邻膜能对数斜率3.48–3.85，弯能斜率2.91–2.97。625个控制下的2500次冻结场交叉试值仍属于原场与原积分，尚未给出增广模型的全局下界。[五厚度的系数与试值](../relaxed_fixed_path_thickness_readback_4f20805d.md)
 
 ## 3 只控方位的去返
 
-H150/0.6 mm在固定5°材料字典中，5°加载步的45°–135°共19个近零瓣幅单边驻点；2.5°步在同一区间有37个实场。140°重现正幅。2.5°步去程至175°，5°步经180°已返150°；150°–175°六对去返场的54项比较均通过2%门槛。35个去程共同角的平台上有31项瓣幅或矩相对越线、2项分母为零，绝对差分别不超过4.45×10⁻¹⁵ mm、4.00×10⁻¹⁷ N·m。整圈及相邻位移空间仍待闭合。旧F15完整5°圈的有符号功为−4.3551×10⁻⁸ J。[F5共同角与回程](../../results/source_receipts/H060_actual_coarse_return150_and_fine_out175_4f20805d.csv) · [F15完整圈](../../results/free_shell_H060_complete_5deg_actual_phase_cycle_received_4f20805d.json)
+H150/0.6 mm的5°、2.5°两条历史均已越过180°，分别返至25°与145°；下一真实控制为返20°与返142.5°。45°–135°的瓣幅均近零，140°恢复正幅。44个共同控制的396项角步比较中，41项近零幅、力矩或180°近自然状态量的相对差超过2%，10项的细级分母为零。超差项的幅、力矩、总能和应变绝对差分别≤4.45×10⁻¹⁵ mm、1.42×10⁻¹⁶ N·m、2.13×10⁻¹⁷ J、1.88×10⁻¹⁰；两条路径均待返零。[实测去返与角步对照](../../results/source_receipts/H060_actual_coarse_return25_and_fine_return145_4f20805d.csv) · [F15完整圈](../../results/free_shell_H060_complete_5deg_actual_phase_cycle_received_4f20805d.json)
 
-H150/0.1 mm去35°、40°均双源驻定，40°瓣幅1.51227 mm、总能0.000210043 J；45°候选虽接近零幅，G5余力5.60466×10⁻⁴仍超门。0.2 mm在5°材料字典及5°加载步下已通过至145°的29个加载点。45°–135°有19个近零幅实场，140°、145°重现1.51266、2.97678 mm正幅；150°第49步尚未驻定。该路径未计算完整稳定谱。0.4和0.8 mm均由各自的40°前驱得到45°单边驻点；0.8 mm场的3002维截面最低值+0.01697984。D150/0.6 mm的5°步45°两源单边余力1.5153×10⁻⁶，3002维截面最低值+0.01402988；由D件自己的40°改走细步，42.5°得0.624919 mm、0.04302226 J，细步45°经边界校正后两源单边余力均为1.212×10⁻⁶。粗细两场在同材料位置的RMS差1.324×10⁻⁸ mm，每种源积分的十项同角比较均为八项通过，近零幅和矩的相对差超门，绝对差为2.106×10⁻¹⁶ mm、4.412×10⁻¹⁸ N·m。细步场未另作谱，整条去返路径仍待实收。[0.1 mm逐点记录](../../results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json) · [0.4 mm边界](../../results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json) · [0.2 mm去程至145°](../../results/source_receipts/H020_actual_phase_prefix_to_145_and_150_iteration49_4f20805d.json) · [0.8 mm边界](../../results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json) · [D150同角实场比较](../../results/source_receipts/D150_measured_fine45_vs_coarse45_4f20805d.json)
+H150/0.1 mm去35°、40°均双源驻定，40°瓣幅1.51227 mm、总能0.000210043 J；45°原候选经27步零面校正，单侧两源余力1.29402×10⁻⁶、3002维截面正定，G5最低+.000273562。直接幅反力+1.84306×10⁻⁷ N，线性放松估计−8.42×10⁻¹⁴ N，分辨量2.54×10⁻⁵ N。[0.1 mm实45°](../../results/source_receipts/H010_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json) 0.2 mm在5°材料字典及5°加载步下已通过至145°的29个加载点。45°–135°有19个近零幅实场，140°、145°重现1.51266、2.97678 mm正幅；150°第49步尚未驻定。该路径未计算完整稳定谱。0.4和0.8 mm均由各自的40°前驱得到45°单边驻点；0.8 mm场的3002维截面最低值+0.01697984。D150/0.6 mm的5°步45°两源单边余力1.5153×10⁻⁶，3002维截面最低值+0.01402988；由D件自己的40°改走细步，42.5°得0.624919 mm、0.04302226 J，细步45°经边界校正后两源单边余力均为1.212×10⁻⁶。粗细两场在同材料位置的RMS差1.324×10⁻⁸ mm，每种源积分的十项同角比较均为八项通过，近零幅和矩的相对差超门，绝对差为2.106×10⁻¹⁶ mm、4.412×10⁻¹⁸ N·m。细步场未另作谱。粗步D件已越过180°返155°，42个点双源驻定；返155°–175°五对去返场的45项读数均相差小于2%。H150/.4粗步已越过180°返150°，返145°仍待驻定。[D/H同控及D去返](../../results/source_receipts/H_D_actual_phase5_same_thickness_shared_out180_return155_4f20805d.json) · [H150/.4去返](../../results/source_receipts/H040_actual_outgoing180_return150_and_boundary_lifts_4f20805d.json) [0.1 mm逐点记录](../../results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json) · [0.4 mm边界](../../results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json) · [0.2 mm去程至145°](../../results/source_receipts/H020_actual_phase_prefix_to_145_and_150_iteration49_4f20805d.json) · [0.8 mm边界](../../results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json) · [D150同角实场比较](../../results/source_receipts/D150_measured_fine45_vs_coarse45_4f20805d.json)
 
 ## 4 高幅逃逸垒
 
