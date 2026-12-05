@@ -171,3 +171,9 @@
 - [The two rigorously enclosed initial donor belts and their remaining height interval](results/R939-the-two-free-donor-belts-of-the-new-size-bounded-initial-spindle-have-a-directed-focal-and-inner-support-certificate-to-their-constant-height-cuts.md).
 - [Three early time curvature corrections of the size-bounded spindle](notes/2026-12-05-47572140893-three-actual-early-time-curvature-peaks-are-reduced-on-the-entire-size-bounded-spindle-family.md).
 - [Nine closed spectra with local triangle errors at the new reference](notes/2026-12-05-47571740375-facewise-closed-spectral-comparisons-of-nine-spindle-surfaces-with-the-new-size-bounded-initial-reference.md).
+
+- [Thirty-two real midtime shape changes on the size-bounded spindle](notes/2026-12-05-47572272306-thirty-two-actual-shape-updates-at-four-intermediate-times-of-the-size-bounded-spindle.md).
+- [Directed terminal marked and image displacement, with the complete native collar](notes/2026-12-05-directed-terminal-material-and-image-displacements-and-the-complete-native-collar-of-the-size-bounded-spindle.md).
+- [Initial focal and inner-support tests through the true radial compression](notes/2026-12-05-directed-focal-and-inner-flow-tests-through-the-positive-radial-compression-on-a-central-spindle-support-band.md).
+- [Twenty-one physical corrections at newly sampled curvature peaks and their measured area changes](notes/2026-12-05-twenty-one-actual-physical-moves-on-four-material-layouts-of-the-same-size-bounded-spindle-and-their-whole-area-cost.md).
+- [Three actual area corrections, the continuous spatial definition and two certified initial curvature bands](notes/2026-12-05-three-physical-area-corrections-on-the-guarded-spindle-and-the-remaining-initial-curvature-windows.md).
