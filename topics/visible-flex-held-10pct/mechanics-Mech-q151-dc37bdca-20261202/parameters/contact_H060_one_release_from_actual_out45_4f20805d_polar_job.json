@@ -1,0 +1,32 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+    "--plan-sha256",
+    "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--release-action",
+    "only",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_one_release_from_actual_out45_4f20805d.json",
+    "--resume-sha256",
+    "430d76f20bbd266f8bffda89379f171a30909ae8aaaa1b34a21a59a9ded31762",
+    "--release-hand",
+    "polar"
+  ],
+  "name": "contact-H060-fixed-free-held-out45-from-A-release-polar",
+  "script": "contact_H060_one_release_from_actual_out45_4f20805d.py"
+}
