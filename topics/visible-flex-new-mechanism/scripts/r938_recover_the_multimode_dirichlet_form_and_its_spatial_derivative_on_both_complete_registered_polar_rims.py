@@ -56,7 +56,9 @@ class BoundaryForms:
                 np.einsum('ni,nj->nij',b,dt).reshape(len(x),-1)]
         n=self.G[0].shape[1]
         self.ii=np.arange(n)[nang:-nang]
-        self.capacity_basis=np.einsum("ni,nj->nij",b,t).reshape(len(x),-1)[:,self.ii]
+        self.degree_basis=np.einsum("ni,nj->nij",b,t).reshape(len(x),-1)
+        self.capacity_basis=self.degree_basis[:,self.ii]
+        self.working_angle=u.copy()
         self.capacity_lift=x.copy()
         self.full=np.arange(1,n)
         self.order=trace_order;self.count=1+4*trace_order
@@ -97,7 +99,9 @@ class BoundaryForms:
         gradL=np.stack([v[:,self.full]@s for v in self.G],axis=1)
         return dict(high=(hi+hi.T)/2,low=(lo+lo.T)/2,gradient_high=gradH,gradient_low=gradL,
                     tangent=T,inverse=inv,measure=self.mass*area,capacity_trial=self.capacity_lift+self.capacity_basis@h[:,0],
-                    stiffness_factor=factor)
+                    stiffness_factor=factor,angle=self.working_angle+self.degree_basis[:,1:]@(s[:-1,0]/s[-1,0]),
+                    angle_grad=gradL[:,:,0]/s[-1,0],angle_energy=float((s[:,0]@self.B[self.full,0])/s[-1,0]**2),
+                    degree_free=cho_factor(H[np.ix_(self.full[:-1],self.full[:-1])],lower=True))
 
     def reference(self,T,delta):
         if T<=0:raise ValueError('Nonpositive conformal cylinder modulus')
