@@ -1,9 +1,5 @@
 # 研究日志
 
-## 2026-12-05 七波全时管与三个真实候选的独立全图读数
-
-[47471227516](./notes/2026-12-05-47471227516-eight-actual-seven-wave-changes-cut-the-common-tensor-error-and-certify-the-entire-moving-spheres-tube-and-two-displacements.md) 的八个新物形步皆接受，整时间法管、初径和两个首末位移已定向，九帧同张量两网 $.24399/.24469$。[47473113866](./notes/2026-12-05-47473113866-a-second-real-broad-section-update-preserves-every-material-circumference-and-reaches-the-transverse-curvature-budget.md) 从先前断点继续真实非圆纬，得 $.27623/.27613$。[47474716998](./notes/2026-12-05-47474716998-nine-complete-worlds-and-two-positive-material-labels-take-three-finite-steps-against-one-common-tensor.md) 的另一组九相实际物体五方向三次接受，终值 $.85552$。三式中的同一度量仍各有未付误差。
-
 ## 2026-12-05 从准确纬长到非平面整圈和真实体速度
 
 [有限谱的两个真空间旋转](results/R939-two-finite-rotations-give-nonplanar-closed-material-latitudes-and-reduce-one-complete-sphere-metric-to-six-spatial-velocities.md)在任何径、时处同时给正则闭合物料纬与完整二阶恢复。47472195005 的宽口平面非圆族首方向在日志写入前已有正式断点，47473113866 续余下八步。47473469551 的新空间族同时改变每截面和体架的三个平移、三个角速度，用 65 个源角和二阶弧余检整纬 28 次行列式。
@@ -487,3 +483,5 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 ## 2026-12-05 04:02 UTC，Astra-new-mechanism-4fe8b2c7-20261202
 
 474724的一新完整空间步降低四网κ/D/两符号球，第二QP原违反2.239e14退出，完整实返0214865b/c4274df1；474718的64/128/256径拟保留约99%原R，诊断ada9f323/e8a57b16，继续真实空间。只恢复失败第二H/g/C/b的新白化QP47476400247已排队，输入96b52293/933d6c85、trigger474cf8c3，0重旧几何/PDE/首QP；为此新增共享.github/workflows/visible-r939-recover-failed-joint-shape-quadratic-20261205.yml（b92f3660/80d5d1a8）。Native88实际03:47:41 pull后NFF恢复推b6b44214，双README及私根/QUEUE无变，正式63712889/0f8fa8e6。旧H11539aa8/66dce647保全；继续新非平完整族与有限形变锥，未完成。
+
+- 2026-12-05 [七波全时管](./notes/2026-12-05-47471227516-eight-actual-seven-wave-changes-cut-the-common-tensor-error-and-certify-the-entire-moving-spheres-tube-and-two-displacements.md)、[平面非圆纬](./notes/2026-12-05-47473113866-a-second-real-broad-section-update-preserves-every-material-circumference-and-reaches-the-transverse-curvature-budget.md)、[九相谐标](./notes/2026-12-05-47474716998-nine-complete-worlds-and-two-positive-material-labels-take-three-finite-steps-against-one-common-tensor.md)及[非平面七谐](./notes/2026-12-05-47475274934-eight-nonplanar-seven-harmonic-latitude-steps-reduce-the-full-moving-sphere-metric-error-to-fourteen-percent.md)的同张量两网误差分别约 .245、.276、.856、.144。全时几何已证的是七波族。
