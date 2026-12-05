@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1916：原严格 CM 类与固定权四中央消失**：[R1916](results/R1916-original-strict-CM-classes-and-fixed-weight-four-central-vanishing.md)：原指定严格类，经固定权四CM形式的真实Iwasawa余子式及局部整regulator，迫真实二次−p扭中央零；亚凸小于p²与奇偶额外位完成全大p蕴含。负标签根号正，正标签中央自动零；另给同一原类的非中央非零代数整数在指定p位至少r次可除。未得统一非零或全部E覆盖。
+
 - **R1915：原最大 MW 格与两个独立 CM 类方向**：[R1915](results/R1915-original-maximal-MW-lattice-and-two-CM-class-directions.md)：原浅三次最大raw MW格，经真实fι前向整嵌入，与完整Tate的循环上同调格矛盾；迫负号指定普通类群非零，或正号至少两个独立剩余方向。后一支原Robert单位分量为真单位整格的p²倍；循环最小格与原覆盖缺口保留。
 
 - **R1914：原单惰分母的相邻域与单位剩余二分**：[R1914](results/R1914-original-denominator-neighbor-fields-and-unit-residue-dichotomy.md)：同一原单惰分母上，纯p邻域单位剩余余维d=1时，原定向N是唯一二阶射线分支；d≥2时由原余循环改p方向给全部分支的真实O/p²射线商。自由辅助q的d=1正密度另证，未将其代作原分母，尚无实际数据的统一排除。
