@@ -1,0 +1,11 @@
+{
+  "physical_archive_sha256": "e44acfe0fd33e2d7aece09261fcf12593a8d5ea432de3476c8838ad61df52bff",
+  "full_section_index_sha256": "66e9f976ca7d8bc975cd378182229e7db870e8586cafb0bb872677dbfe706f92",
+  "old_fixed_section_directions": 3712,
+  "old_true_minimum": 0.0008996251620872971,
+  "use": "Search preconditioner for the old 3712 directions",
+  "new_directions_search_scale_Nmm": 0.9935520690641049,
+  "source_center_x_sha256": "2faf9e141dda071e0f91e1d300adc85bfd1602f3459f1554d159356884b2e340",
+  "centered_at_the_relaxed_field": false,
+  "used_only_as_an_optimization_preconditioner": true
+}

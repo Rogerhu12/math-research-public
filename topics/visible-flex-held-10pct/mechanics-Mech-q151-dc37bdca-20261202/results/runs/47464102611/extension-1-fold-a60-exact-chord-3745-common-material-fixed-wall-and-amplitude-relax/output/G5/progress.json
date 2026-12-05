@@ -1,0 +1,20 @@
+{
+  "G3_values": {
+    "bending_J": 3.1715213064256714e-07,
+    "membrane_J": 8.302291457066983e-10,
+    "min_area_ratio": 0.9999924135664189,
+    "quadrature_exterior_abs": 0.00011321872092223583,
+    "quadrature_interior_abs": 0.00011664567286959207,
+    "quadrature_mid_abs": 7.237230864062829e-06,
+    "total_J": 3.179823597882738e-07
+  },
+  "contract": "09e1b5b0f91bcbd6c65321074fe14b94c97ea958d07001aa473ffaadf17e8bdfG5",
+  "frame": "871318088d2afb985c370d6938f9d5d5fd4cca87f69e9a521c5c44820c6529ab",
+  "gradient_sha256": "a3284fed7d21714034c3d55a116414cc6756fa89c7c074edb3db90324683d091",
+  "iteration": 0,
+  "member": "states/040cadee759b707e2a073dfa06dc7c5e9da62f93e031b17a52037201b0f0996b-a3284fed7d217140-871318088d2a.npz",
+  "npz_sha256": "b775b33a8ca298976da82021ccb2210021b90cc6619d116daa0a688b2562019b",
+  "physical_coordinates": "e04e0c028bf19c18abf81bd69cc5c65a969c818b804f3c74dfee36f10116a360",
+  "steps": [],
+  "x_sha256": "040cadee759b707e2a073dfa06dc7c5e9da62f93e031b17a52037201b0f0996b"
+}
