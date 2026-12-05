@@ -17,7 +17,7 @@
 
 已核Agboola2026与Burungale–Disegni2020的非零前件/变参scope，见[高度增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。BCGS2026不界最小支持，Buium–Poonen2009只检实际CL关系，见[全导子与CL增量](notes/literature-increment-kolyvagin-and-canonical-lifts-20261205.md)。R188 arbitrary-pair先例已归先。Castella–Sano2611.34704v1的finite-Sha、非CM残余像及辅助torsion前件已核，见[等变Heegner增量](notes/literature-increment-equivariant-heegner-scope-20261205.md)；未给本题供给。
 
-已核[多支容量/分行量词](notes/eight-marker-adelic-multibranch-scope.md)：BCL、CL–Noûs、Herblot、CDT均未给逐p挑一支的免费全位判据。新会8c3a7e1d R1及b3775ba7 R1已全文归先，近似/exact Laurent优化不重做。六新会交接已接读。2611.09192v1、已刊definite toric-period与global splitting增核见[增量](notes/literature-increment-derived-classes-and-definite-toric-periods-20261205.md)。
+已核[多支容量/分行量词](notes/eight-marker-adelic-multibranch-scope.md)：BCL、CL–Noûs、Herblot、CDT均未给逐p挑一支的免费全位判据。已刊Fuchs等2026 Prop3.8/原S_sq逐项核，应用见R99全odd补充；Wei Zhang(11.1)、Voight28.5.3原文用于R100。新会8c3a7e1d R1及b3775ba7 R1已全文归先，近似/exact Laurent优化不重做。六新会交接已接读。2611.09192v1、已刊definite toric-period与global splitting增核见[增量](notes/literature-increment-derived-classes-and-definite-toric-periods-20261205.md)。
 
 ## 当前已证接口
 
@@ -32,7 +32,7 @@
 
 - R91–98：完整负母/八方向物理像格、兼容global tuple、全部ordinary/inert annuli、四阶首壳及原leading squares已付。固定一线商、PF和真实Hankel仍保惯、nongenerator、wild及marker-split费用；方向credit不能替代同一目标列的全部分母。全χ μ=0、principal λ∈[4,48]及八fixed markers均不提供原principal非零。精确结论及范围在结果目录，不重做。
 
-- R99：两原principal商卷积的完整trace W_j无条件取固定有限Gaussian alphabet；保D_d、Gauss相位、LT trace及Hecke树。真实ρ=−219/137反射给product阶≥r恰全部tame和w_j∈I^r Z[i][C_(p^(j−1))]，双bad给Gaussian整third primitive。每固定有理斜率有统一深度周期零；实际residue/log标签的states均无界，不当finite-state。每p一次选三个全塔compatible方向，原h≤3原函数house≪B(p−1)√N log^h(2N) j log²(j+2)。两轴relative tensor成本：反轴恒j+O_p(1)，正轴r>h为0、r≤h为j+O_p(1)；同三global右Galois差分实现原mixed方向。centered第三原函数的一个identity z∈Q(i)在无界层分母有界恰r≥4；r≤3保j−O_p(1)下界。有限study坐标和逐p不抵消且degree≤2，但全部bad时无独立过小高度。新跨study norm保真实完整tame角色：l^a|q−1时doublebad给(ww♯)²∈I^16，二/三阶矩分别整除l^⌈a/6⌉、l^⌈a/12⌉；第一矩原已无条件，不能作成功供给。
+- R99：两原principal商卷积的完整trace W_j无条件取固定有限Gaussian alphabet；保D_d、Gauss相位、LT trace及Hecke树。真实ρ=−219/137反射给product阶≥r恰全部tame和w_j∈I^r Z[i][C_(p^(j−1))]，双bad给Gaussian整third primitive。每固定有理斜率有统一深度周期零；实际residue/log标签的states均无界，不当finite-state。每p一次选三个全塔compatible方向，原h≤3原函数house≪B(p−1)√N log^h(2N) j log²(j+2)。两轴relative tensor成本：反轴恒j+O_p(1)，正轴r>h为0、r≤h为j+O_p(1)；同三global右Galois差分实现原mixed方向。centered第三原函数的一个identity z∈Q(i)在无界层分母有界恰r≥4；r≤3保j−O_p(1)下界。有限study坐标和逐p不抵消且degree≤2，但全部bad时无独立过小高度。新跨study norm保真实完整tame角色：l^a|q−1时doublebad给(ww♯)²∈I^16，二/三阶矩分别整除l^⌈a/6⌉、l^⌈a/12⌉；第一矩原已无条件，不能作成功供给。对任有限S，有无穷q=1+8(x²+y²)使M=(q−1)_odd平方自由且全部因子为S外大split；cofinite双bad迫这一整个原C_M行在I⁴ Z[i][C_M]。原二/三Kummer张量已有固定Q(i) determinant精确同q位还原，仍缺其本位无限非零。
 
 - R100：同一signed W在固定cofinal J|j精确成为disc3定四元数SU有限集的函数，含两原Gauss标量和完整tame和；fixed old vector、global Weil splitting、两元arch scalar和整个有限集Gaussian归一已付。cofinal augmentation条件恰真实Mellin product阶，非替代measure。尚未识别其principal导数的跨p非消失。
 
@@ -48,7 +48,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 23:08公库本会RAM副本实际fetch、新branch及pull读09a9d51b，原两规则未变且own交接一致。私库pull遇invalid index-pack，22:10的99491433仍为最近成功私pull；正重试更小partial clone。23:06 API primary限流，23:13终端再离线；23:22 API恢复，relative tensor已推80d7fb9f。23:26原生probe仍502，继续恢复实际pull，不把API读取记作pull。
 
-- public_read_commit: 5c7ea2980f4de2f1eb501de79e1d3438c99eb2ba
+- public_read_commit: 85c62927fd9441048867225ac83fd9569c2010bf
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

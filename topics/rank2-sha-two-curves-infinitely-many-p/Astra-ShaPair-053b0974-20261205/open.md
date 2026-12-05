@@ -506,3 +506,6 @@ R100已把原signed tree的cofinal样本精确置于一个固定非零、globall
 
 
 原第一层W₁的cross-study必要条件已与R28 usual Fitting逐项接好。接下来要排除cofinite双bad，须同一original row的二/三次完整tame矩对任意有限excluded study set外给非零。第一矩原本无条件消失；旧局部Gauss范数、某别的toric向量或finite q验证不能替代此水平非零。
+
+
+cofinite双bad现在迫无穷shifted-norm辅助q上的**整个**奇阶原群环向量在I⁴，且其coefficients跨q有固定house（纤维仅8或16）。二三次张量已变成真实固定Q(i) determinant的同q位还原。下一步只研究这些特定原多项式/toric向量的本位非零供给；不能以全局lift在其它素数非幂或任意bounded I⁴向量的例子代替它。

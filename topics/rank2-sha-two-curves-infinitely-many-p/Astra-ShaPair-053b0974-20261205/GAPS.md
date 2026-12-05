@@ -379,3 +379,6 @@ R100的辅助SL2与原SU须区分：前者用于清理scalar determinant并贡�
 
 
 R99跨study公式在完整Gaussian group ring成立后才移至l。R36从principal角色扩到q层odd-primary tame时，moving conductor恰一、old split quadratic类型、3处rational uniformizer及dyadic μ4逐核；不漏q−1或临时除以l。I⁸基线已足第一矩l^⌈a/4⌉，所以必须研究二三次矩。I^16给Gauss disk radius l^(−a/12)，不是默认可开四次根得到整I⁴全深结论。
+
+
+R99全odd补充的S_sq原文仅outside {2,3}平方自由，3需另由primitive sum-of-two-squares排除、2价另核≤1；因此M才全平方自由。l-local prime-to-l平均幂等用于证全群I⁴，原商向量仍是fiber sum。H_q用ordinary ∂^(q−1)，有限Fourier的(q−1)^−1=−1保负号。各det因同α还原是单位而char0非零，但这不是其Kummer tensor非零；integer coefficient lift变化不影响的仅是同α reading。

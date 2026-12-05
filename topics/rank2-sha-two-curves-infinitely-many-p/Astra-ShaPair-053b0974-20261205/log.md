@@ -567,3 +567,8 @@ root完整取读7ac13152，original独立全文审通过；再逐式核global sp
 ### 2026-12-05 23:33:36 UTC — 原第一层完整tame范数与二三次深矩
 
 root完整取读3a9164e7，global已独核R28/R32/R36全tame局部因子；root复核s_d两倍、完整character Fourier inversion及原Gaussian全环身份。原一阶矩方案已改正：baseline I⁸即给同一第一矩，真正额外二三阶估值由b(T)b(−T/(1+T))²的Gauss norm推出。未把非principal或另一q位非幂当本题供给。R100已推3d8d1ac74f920d7662478e26da5b0afa018a2d09；其B×中心角色和精确CM谱另行审稿。
+
+
+### 2026-12-05 23:34:54 UTC — 全奇群环条件及同位二三Kummer determinant
+
+root全文读00eff157，literature全文独审通过，root另亲读Fuchs等已刊记录、作者PDFProp3.8与§3.1 S_sq，全部参数和genus class1实核。精确H_q普通导数、两端zero、Gauss denominator乘opposite sum=M、有限Fourier cubic、negative Gaussian exponents和generator幂缩放逐项检查。没有把first tensor无条件零错当目标；没有把不同素位的det非幂移回本q。跨study前项已推58b9d01288473f9fcf321892e13186abab22178f，继续同一固定definite对象的谱及真实principal导数。

@@ -397,3 +397,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 
 完整证明：[tame study prime](results/R99-supplement-a-tame-study-prime-on-the-original-first-level-tree.md)。任大split辅助q及大split study l≠q，l^a|q−1，原W₁沿C_(l^a)完整fibresum为w。两原R28 raw Robert向量、R32完整偶角色谱及R36原primitive向量给精确
 $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{219}^\sharp$，保usual finite elementary divisors各两份。doublebad迫I^16和w mod l∈I⁴；完整深度二/三次ordinary矩分别有l^⌈a/6⌉、l^⌈a/12⌉整除。Gauss-radius证明未把mod l结论外推。**一阶矩的l^⌈a/4⌉整除已经无条件**（baseline I⁸），不能靠它的非幂求成功素数。上述均是同一Gaussian原row，不曾更换研究曲线或Selmer条件；二三矩的无限非零供给仍缺。
+
+
+### R99 补充：整个odd quotient与两个真实Kummer determinant
+
+完整证明：[whole odd quotient](results/R99-supplement-the-whole-odd-quotient-and-two-kummer-determinant-lifts.md)。对任有限研究例外集S，已核的shifted-form筛给无穷辅助q，其M=(q−1)_odd平方自由、q−1/M∈{8,16}、M所有素因子都是S外大split。cofinite双bad故迫同一个bounded-alphabet原向量w^odd∈I⁴ Z[i][C_M]，非若干不同l商的替代结论；原二三次全odd Kummer tensors皆零。另从原positive Taylor moments重建同α位W₁(c)的普通(q−1)阶导数多项式H_q(c⁻¹)，固定alphabet Lagrange投影与quadratic/cubic有限Fourier phase给Q(i)中的实际nonzero determinant，其同α位还原恰真Kummer张量。未用Hasse导数代普通导数；fixed-old分母、d₀偶纤维、Gaussian两坐标及generator换标均保留。仍须原det在它自己q位对任有限S外非平凡，别处非幂不能替代。
