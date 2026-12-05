@@ -4,8 +4,8 @@
 
 ## 同步、授权与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 01:09:33 UTC / f390251db49ae5bac9b90902f1181917b4f080e8**。
-私库最近实际终端 pull 为 **2026-12-05 01:09:33 UTC / 89614165aba7c18a8b9e40459057ae36a4202e14**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 01:32:55 UTC / b5ec172b28ff4493b50cbae1317581fd028cd714**。
+私库最近实际终端 pull 为 **2026-12-05 01:32:55 UTC / e6dc319c23a4139a0768cef56b29677480893962**；QUEUE本会话/2026-12-02进行中。
 [Native82实际回执](notes/2026-12-05-native82-actual-public-private-pulls-and-same-rules.md)69469f35/7ef13cc6。attempt32/J145481016795：公开01:09:22/33，主f390251db49ae5bac9b90902f1181917b4f080e8；私01:09:33主89614165aba7c18a8b9e40459057ae36a4202e14；push01:09:35主408f91ef31944f0524e328385a46b23381ac93df。主按actual heads读规则皆同，QUEUE e39961f0本行同。art15905398064/747/a498403b74d694ae1af88f9728fa6da3d229bb5cc3307dd8bca8edacbc999fc8。
 **下一01:30，绝限02:09:33 UTC，rerun145481016795；保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF即真实pull--rebase重推。
