@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-fixed-free-actual-55-and-next-field-to-first-return",
+  "script": "contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_fixed_free_207_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "3335ef3ec19fe0aceffb469e2c3c0b150220633d986efa644870579398bd5f5c"
+  ]
+}
