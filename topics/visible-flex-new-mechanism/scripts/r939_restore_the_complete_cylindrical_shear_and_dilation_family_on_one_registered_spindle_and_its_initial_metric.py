@@ -1,6 +1,7 @@
 """Evaluate the continuous family after ordered transverse shears, conditional expansions and endpoint-fixed vertical flows."""
 from pathlib import Path
 import numpy as np
+import r939_reclose_the_measured_outer_annular_area_with_one_compact_height_dependent_horizontal_dilation_after_a_finite_spatial_step as area
 import r939_restore_the_whole_spindle_film_after_joint_positive_material_and_exact_cap_fixing_spatial_cone_updates as previous
 import r939_transport_the_whole_polar_spindle_by_unconditionally_invertible_transverse_shears_which_translate_the_true_upper_cap_rigidly as shift
 import r939_change_actual_horizontal_section_widths_and_vertical_material_heights_by_globally_invertible_conditional_dilations_and_two_fixed_plane_flows as wide
@@ -26,8 +27,10 @@ class Movie:
             if kind=='shift':
                 actions.extend((shift.Shear(theta,cap,op),a*c) for theta,c in zip(f['angles'],f['coeff']))
             else:
-                ss=make_systems(op,cap,float(f['angle']));n=np.cumsum([s.size for s in ss])[:-1]
-                actions.extend(zip(ss,np.split(a*f['coeff'],n)))
+                if f['coeff'].size:
+                    ss=make_systems(op,cap,float(f['angle']));n=np.cumsum([s.size for s in ss])[:-1]
+                    actions.extend(zip(ss,np.split(a*f['coeff'],n)))
+                actions.extend((area.Axis(k,cap,op),np.array([a*float(f['area_correction'])])) for k in (0,1))
         return actions
     def eval(self,t,x,u,second=True):
         y=self.parent.eval(t,x,u,True);actions=self.actions(t)
