@@ -351,3 +351,8 @@ literature 9ef6e7450bdf78d8ccbf2a145aa55a4d9e72a0ab经根/global独审。根再�
 original 367143d8f27ecb6b05d5487d6af617108a7f9cb8经根/global全文审核。根实际读LZ1108.5954 §§2.8,4.7–9,4.15,B.4–5，核weight−1的ε中p^{v(1+j)}=1、α^v/Gauss、unramFrob幂、没有field-degree除数，以及at0 (1−α/p)/(1−α^-1)原log。自由两轴lift是在原Qp connected线，不以unram degree-f module冒充rank1。根逐核相位刚性在无限剩余域W仍成立。主稿只发布T阶及原usual判据，不预收leading valuation。
 
 R93线性窗已原生推545328420260b75996c016800929b6fb8be2e7a1；第一次非快进后立即pull --rebase重试成功，实际读b89336cb8707ed0f0a60cdea4b69ebd19c939a1a，双README blob未变。
+
+
+### 2026-12-05 20:14 UTC — R94 full split annuli
+
+original 073ac29f850de79f55259757d5dd2109a96a3a05因connector quota以两段全文交根，global已独读原blob。根逐核old标签t→bt的barτ逆特征、π与barπ的central [p]、ST extension pairing整盘比pλ、pullback differential因子及Cμ recurrence。对ε=±i的1−εa非单位排除，根明确用Gaussian prime sum-of-squares唯一性，不把a²+1=p当Pell型不可能。R94主稿已推6c1f989635c73fbb33ad77e1bec186aed100bb9b，真rebase读7026bdca02c065c321301b6ac980d51895302bfa，规则blob不变。

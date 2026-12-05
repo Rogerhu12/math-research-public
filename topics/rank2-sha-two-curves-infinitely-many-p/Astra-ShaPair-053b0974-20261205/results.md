@@ -236,3 +236,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R94 — 原完整Mellin比较扩至全部充分大Gaussian split素数
 
 [完整证明](results/R94-the-original-mellin-comparison-at-all-gaussian-split-primes.md)。在实际E_(311d)/Q_p的单一connected原线，以residual H0/H2消去构造真实两变量自由lift，twist−1后Loeffler–Zerbes slope0 regulator有界且augmentation恰非零Euler比乘原log。完整old Frobenius周期的同层Fourier式保共同unit和未知幂相位；全文证明bounded幂级数的层相位刚性，故原Mellin与loc z同T阶。usual原positive primary有限恰M′(0)≠0现在覆盖所有充分大Gaussian split p，无须old全split；不把高unramified度H1错作一维，不插入假normal-basis常数或field-degree平均。尚未给跨p非零。
+
+
+### R94 补篇 — 全split处同一原盘的两个horizontal arrow
+
+[完整证明](results/R94-supplement-the-original-horizontal-arrows-and-all-split-annuli.md)。完整old negative projector的两Gaussian水平标记相位互逆，Serre–Tate pairing在整盘给真实pλ及其p个根。全annulus递推变为ν_j=ε^j a_(p^j)λ^j[λ^j]ν_0、M_j=ε^j a_(p^j)(1+T)^(jℓλ)M。R92全部pole与bounded判别因此扩至所有充分大Gaussian split p，仍保原joint/E-Frob/t=0限制；bounded⇒bad无需joint/t。CM sum-of-squares唯一分解排除1−εa_p的例外（只可能p=5），finite时每层留数估值仍v_pM′−(k−1)。

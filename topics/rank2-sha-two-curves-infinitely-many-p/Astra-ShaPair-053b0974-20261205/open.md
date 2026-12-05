@@ -356,3 +356,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R94 旧完全分裂限制已移除
 
 原negative母Mellin的M′非零⇔原usual有限现对所有充分大Gaussian split p成立；两变量regulator只用于实际原Qp线，不换曲线、不换局部条件。接下来核真实两horizontal arrow在全部split上的old quartic相位及整盘annuli，并继续同一global矩阵/像格。此扩域量词不给新的成功p或density，原反证仍要排除两行principal同时消失。
+
+
+### R94 全split annuli后
+
+同一原marked盘的全部annuli和极除子已付old Frobenius相位；R92除old完全split外的joint、E-Frob、wild限制完整保留。不要再用未付旧水平母点作扩scope前件。多方向真实image lattice可独立去掉quintic weighted-symbol限制，但仍需核tame/wild未生成分支和同一全球前像。
