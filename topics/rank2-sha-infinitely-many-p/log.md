@@ -5,3 +5,5 @@
 2026-12-05（Asia/Taipei）｜Astra-rank2-Sha-e3e96b8a-20261205｜单二扭点完整门、同π严格LT四块、原点唯一B^-3核均单独发表并根逐式核；旧导子FQ、moving Hurwitz scalar与原极支撑已分别消去，finite-part/互逆Hermite的所有损失保留。旧规范首位limsup分母、共同窗Hankel正Gram及原Robert局部√p维数各有完整独立证明；都不替代指定中央非零。环境再次reconnect/offline时保store与已发表稿继续推导。
 
 2026-12-05（Asia/Taipei）｜同轮续：四个原meromorphic系数的两位门用直接Mellin差分闭合，根核Wilson归一、(2,12)/(0,6)消元及两种估值情形；继续同一真实源跨素数矩阵，不再沿用已消去的积分核障碍。根直接读Crew (2019) §§6.1.3/6.2.1付LT来源；Chang–Xiao原最新范围与旧记录一致，数值高度桥不当定理。归档完整交接，主目标仍未完成。
+
+2026-12-05（Asia/Taipei）｜同轮续：真全Sha无限⇒Mellin四阶零⇒四权同时整除，根直接核CLS原文；pure B4无穷真极、无界非零主Hankel阶与−12s²log s上界已完整发表并根核。合并四源的实际共同分母≥(12−o(1))JlogJ亦根核双区间carry证明；不把它当指定minor下界。继续同一矩阵的真正中央额外收益，保持rank-four校准；原生命令03:00仍502，API不计pull。

@@ -95,7 +95,7 @@ $$
 
 每个子问题完成后继续上述仍未闭的输入，主目标达标前不以阶段报告结束。
 
-[真实整 Schur](notes/2026-12-05-an-integral-central-preserving-hecke-schur-complement.md) 已在密度一素数整消指定 $\gg\log p$ 个真实非中央主元，并保原中央四位；增广行列式同时证明残量范数仍为单位，尚须控制剩余全模式。[窗口 Abel 六节点](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md) 则在同窗一个 $H_m(s)ds=(A/w)\varpi$ 中以六个 $O(p)$ 下标完整恢复原判据，无跨素数 CRT。其形式坐标本身分母线性，但 $H_m$ 的分母与 Hermite–Padé 非零尚待证明；不可沿用原离散 $g$ 的 Hankel 估计到有对数分支的 $A/w$。
+[真实整 Schur](notes/2026-12-05-an-integral-central-preserving-hecke-schur-complement.md) 已在密度一素数整消指定 $\gg\log p$ 个真实非中央主元，并保原中央四位；增广行列式同时证明残量范数仍为单位，尚须控制剩余全模式。[窗口 Abel 六节点](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md) 则在同窗一个 $H_m(s)ds=(A/w)\varpi$ 中以六个 $O(p)$ 下标完整恢复原判据，无跨素数 CRT。其形式坐标本身分母线性；后续已证明实际 shifted Hankel 非零，$H_m$ 的全局分母与坏 Sha 收益仍待；不可沿用原离散 $g$ 的 Hankel 估计到有对数分支的 $A/w$。
 
 [两 Hermite 中心](notes/2026-12-05-two-hermite-centres-for-the-original-fourth-digit.md) 已把两个全导数的完整剩余位写成固定 $O$ 核、固定无穷远超几何核、旧原导子 Frobenius 商和四个正权块；$\Psi_\pi$ 第一 lift 及单 $\pi$ Hermite 修正也已明确。原剩余式仍是带权旧单位商的整体，统一 $\delta_p(17)$ 在首位为零时消失，故没有转成单个基的非 Wieferich 门。
 
@@ -106,3 +106,11 @@ $$
 [单二扭点中心](notes/2026-12-05-one-centre-for-the-complete-original-fourth-digit.md)、[严格 $p$-typical 坐标](notes/2026-12-05-a-p-typical-coordinate-for-the-complete-original-test.md)、[原点唯一系数核](notes/2026-12-05-the-original-fourth-digit-as-one-origin-coefficient-kernel.md) 的全部局部误差与 finite part 均已证明。它们给四样本门的实际几何实现；旧 ray/Frobenius 商已消，不再作为此输入的缺口。首层抵消必须用正向 distinguished quotient；无限负 Laurent 尾在临界圆换序会误丢原数据。
 
 [旧规范首位分母](notes/2026-12-05-canonical-three-angular-coefficients-have-superlinear-denominators.md) 只排除旧 $W$ 代表的统一线性高度，不自动下界新门。[共同窗芽](notes/2026-12-05-window-abel-coordinates-for-the-complete-ramified-test.md) 的真实 shifted Hankel 现已由单一实对数分支证明非零，但归一绝对值下界 $e^{-O(r^2)}$ 排除给它套离散 $-3r^2\log r$。原 [Robert 局部轨道](notes/2026-12-05-a-growing-first-layer-rank-of-the-original-robert-orbit.md) 有 $\gg\sqrt p$ 维真实模 $p$ 方向，未控制指定中央角色。以上已付结果不能重复计作坏 Sha 的额外约束。
+
+## 整个通常群的更强条件与纯四倍子序列
+
+[四样本笔记的独立追加](notes/2026-12-05-four-original-elliptic-samples-for-the-complete-test.md) 已由 CLS Th2.5、Prop2.6、(31)–(33),(37) 与原精确秩/parity 证明：真 $\Sha[p^\infty]$ 无限迫实际 Mellin 分支至少四阶零，同时有 $v_p(b_{lh})\ge5-l$，$1\le l\le4$。故无穷 split $p=6h+1$ 有 $v_p(b_{4h})<1$ 足够。仅 $v_p\kappa_p\ge4$ 不给此同时条件，不能混淆。根已直接核原 CLS 文本和 R1140 的实际分支比较。
+
+[纯四倍 Hankel](notes/2026-12-05-nonzero-principal-hankel-minors-of-the-pure-fourth-subsequence.md) 已证 $B_4=\sum b_{4n}Z^n$ 有无穷真正简单极；每个固定 shift 的主 Hankel 有任意大非零阶，无须先证明有界缺口。实际离散谱给 $\log|\det|\le-12s^2\log s+O(s^2)$。仍须在这些同一非零 minors 上建立坏素数整除净收益，不能只凭每个 $p$ 的单系数条件赋予整张矩阵秩降。
+
+[合并四源分母](notes/2026-12-05-factorial-denominators-of-the-combined-four-mode-source.md) 对固定 $\gamma_n=3[w^{6n}]z$、$P=6n+1$、$d_n=\sum C_l(P)P^{l-1}\gamma_n^{4-l}b_{ln}$ 证明共同分母下界 $(12-o(1))J\log J$。真实普通进位使第四项唯一存活；这排除该代表的 weight-one 预算，未下界指定行列式的余子式抵消。全 Sha 假设并未参与此分母下界。真 rank-four 的同 $j=0$ 源亦满足上述普遍 Mellin 条件，最终矛盾必须使用实际 E17 源或新的固定有限族约束。
