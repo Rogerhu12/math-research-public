@@ -468,7 +468,7 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 
 根端全文核Weil转移、split两坐标、3处非退化有限Fourier、2处相位抵消、交换与实性及有理平方整数引理；global另行独立全文审查。常数检查使用纯JS BigInt，没有依赖离线终端或抽样猜测恒等式。
 
-## 2026-12-05 08:30 UTC：原固定Q表和共同除子独立核算
+## 2026-12-05 08:28 UTC：原固定Q表和共同除子独立核算
 
 
 ## R43固定多项式与完整共同零除子
@@ -476,3 +476,12 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 完整证明及可执行重算器：[固定两源](results/R43-supplement-fixed-polynomial-sources-and-the-complete-common-divisor.md)。令s=Σ/U、t=s′、X=s⁴，则s²=1/℘、t²=1−X；实际P_137=U^137 A_137(X)，P_219=U^219 t A_219(X)。两张完整整数表次数34/54、content16/64，根端BigInt从全部旧字逐系数重算通过。其Q[X] monic gcd为X(X²−2X+5)，除content后的余多项式次数31/51、首项−2，在mod1009的gcd为1。D=Σ(z)²Σ((2+i)z)Σ((2−i)z)=U^12 X(X²−2X+5)；两源在T还各有一阶零点，所以完整共同零除子为4[O]+[T]及两5核的八个非零点，精确共同截面UD度13。余多项式互素不意味着原移动导数不会同时多一位p因子。
 
 根端用不同JS BigInt实现重算全部35/55个系数、求两content、作精确整数除法及mod1009 Euclid，得到A137(1)=−68719476736、A219(1)=288230376151711744。补入T的一阶共同零并逐极点复核；未把多项式互素外推为系数抽取的乘法性质。
+
+## 2026-12-05 08:32:14 UTC：原整sigma测度完整证明
+
+
+## R43：原整sigma测度、精确单位质量及全k符号
+
+完整证明：[原整测度](results/R43-supplement-the-original-integral-sigma-measures-and-signed-moments.md)。已刊Mazur–Stein–Tate Th1.3的唯一性配合[i]迫ordinary c=0，故原complex sigma在形式参数中就是整σ_p，U=σ_p/s为整unit。由完整J及不变导数得到原P_d的整形式级数，经已刊Bannai–Kobayashi §3.1的W上普通形式群同构得到真实有界测度μ_d，矩M_m=Ω^mP_m。R42全k深度经一致极限给μ_d(Z_p×)=μ_d(pZ_p)=0精确等式；并对t=v_p(k)、k₀=k/p^t给P_(k(p−1))/p^(1+t)≡k₀a_p^(k−1)P_(p−1)/p modp，包含p|k且符号统一。单位Mellin级数位于T W[[T]]，指定线性系数为unit当且仅当原s_d非零；该线性系数横向非消失尚开。还给真实形式p-torsion迹精确为零。
+
+根端全文核c→−c、奇归一唯一性、U整性、原两变量formal addition及四次不变导数、W系数环、单位质量一致极限、binomial估值和Ω归一。根端另开原文MST Theorem1.3及BK Proposition3.1后Ω∈W×段，未借未刊猜想。此时仍未取得原Mellin线性系数的无穷p非消失。

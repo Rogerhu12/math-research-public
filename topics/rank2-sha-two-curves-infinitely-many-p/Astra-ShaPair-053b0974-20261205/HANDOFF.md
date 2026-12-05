@@ -10,11 +10,8 @@
 
 已先读旧会明确版本的核查，再做增量。完整原文、定理与限制写在 [文献记录](notes/literature-status-20261205.md)。
 
-- 复用并增量定位 CLS I/II、Stein–Wuthrich、Banwait 2609.08431v1、Chang–Xiao 2611.38422v1、Kim 2609.15328v2、Castella 2026-02-13 作者稿。逐素判据、有限表及有非零前件的逆定理不补无限研究素数；Kim 的 non-CM/大像条件不覆盖原曲线。Banwait Lean 的 ClassicalInputs 未提供本题实际无限素数实例。
-- 当日 arXiv 原文 2612.04472v1 的 rank-zero 前件和 2612.05177v1 的另一 CM 曲线/反圆分 2 塔不覆盖原题；未把新预印本作为未经证明的输入。
-- 核 Kriz–Nordentoft 的水平 L 函数与矩、Lee–Sun 的已刊模符号分布。R39 的惰辅助素数满足 $a_q=0$，不是要求 $a_q\equiv2\pmod p$ 的 Kato 素数；不同辅助的一次矩与同一个辅助的二次矩须区分。
-- 增量核 Hexagon、Zenodo、相关作者公开 GitHub、openai/math 目录及 Lean 清单。指定 RH 档案已核对陈述、同源树及公理记录；R17实际调用其中普通Dirichlet GRH，不外推范围。所查范围未取得覆盖本题的完整证明，不据此断言不存在。
-- 已独立核 Fuchs–Hsu–Rickards–Schindler–Stange 的原文 §3.1、Proposition 3.8。它可加强 #52 R39 的同一辅助类型，使 $n_q=(q-1)/2$ 无平方因子；已核其无平方因子加强；#86 新 R1 的全奇素数/全进程入口已使它不再是有限性目标所需的筛。
+- 已复用旧会版本并增核CLS I/II、Stein–Wuthrich、Banwait2609.08431v1、Chang–Xiao2611.38422v1、Kim2609.15328v2、Castella作者稿。其逐素判据/有限表/带非零前件逆定理不补本题；Kim non-CM条件不覆盖原曲线，Banwait Lean ClassicalInputs无本题实例。
+- 增核2612.04472v1、2612.05177v1、Kriz–Nordentoft、Lee–Sun及Fuchs等Prop3.8，scope均记文献记录。已查arXiv、已刊原文、Hexagon、Zenodo、作者GitHub、openai/math及指定RH Lean的同源树/公理；所查范围未取到本题全证。R17仅调用实际普通Dirichlet GRH，不外推。#86全素入口已覆盖旧辅助筛所需范围。
 
 - 增核 Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7 的真实终定理及同提交CI：三条 axioms 输出仅 propext、Classical.choice、Quot.sound。可按用户规则使用两项分别无限（非 Wolstenholme、底数2非 Wieferich）；无共同/分裂子列或原Robert接口。Matsusaka有限节点与Lozano判据沿用既审，未重做。
 
@@ -25,6 +22,8 @@
 - 新核已刊Hsieh JRAM688(2014) ThA/6.5及作者2021修订：ordinary自对偶正号branch的μ为局部和。原2及219的3处均零；Prop4.9的实际Gauss、周期与old Euler已全比较，未用BHKO预印本作黑箱。
 
 - 新核Chan已刊Forum Math. Sigma 8(2020)e25 §§3、5.3–5.5尤其Lemma5.15(c)的rational splitting；R42只按其实际scope调用，另自付2处符号和全权theta关系。
+
+- 新核已刊Mazur–Stein–Tate Th1.3的普通整sigma唯一性，及Bannai–Kobayashi Duke153(2010) §3.1真实W上形式群同构/measure。R43仅调用这些已证输入，i作用、固定P整性及精确单位质量另给全证。
 
 ## 接续资料与分工
 
@@ -58,13 +57,15 @@
 
 - [R43固定两源](results/R43-supplement-fixed-polynomial-sources-and-the-complete-common-divisor.md)：P137=U^137 A137(X)、P219=U^219 t A219(X)，X=(Σ/U)⁴，t²=1−X。完整整数表次数34/54已独立重算；gcd=X(X²−2X+5)。完整共同零除子为4[O]+[T]及两Gaussian 5核八个非零点，截面UD度13。余多项式互素不能替代移动导数NV。
 
+- [R43原整测度](results/R43-supplement-the-original-integral-sigma-measures-and-signed-moments.md)：固定P_d在普通形式参数中整，给W值有界μ_d，单位/非单位总质量均精确0。所有k的除p矩符号统一：P_(k(p−1))/p^(1+v_p(k))≡(k/p^v)a_p^(k−1)P_(p−1)/p。原s为unit等价单位Mellin线性系数为unit；横向非消失仍开。
+
 当前主攻R41同窗固定系数及实际rank/height比较，另继续R43两个固定单变量原源的移动导数浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: dae27cce227674f843038a460e115199f6ff59b5
+- public_read_commit: 727b71ff9bb27d818fe9d53d792e206bdd6a8591
 - private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
