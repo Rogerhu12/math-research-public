@@ -140,7 +140,7 @@ class Guided(join.CartesianLeg):
         for j in range(3):
             P,V,A=[f(phi) for f in self.hard[0][j]];Q,W,B=[f(phi) for f in self.hard[1][j]]
             ctrl=[P,P+L*V/9,P+2*L*V/9+L**2*A/72]
-            anchor=self.target[j]+self.bend*(join.g.cos(phi) if j==0 else join.g.sin(phi) if j==1 else 0.)
+            anchor=self.target[j]+self.bend*(phi.cos() if j==0 else phi.sin() if j==1 else 0.)
             for k in range(3,7):
                 x=k/9;guide=.38*np.sin(np.pi*(k-2)/5)
                 ctrl.append((1-guide)*((1-x)*P+x*Q)+guide*anchor)
