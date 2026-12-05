@@ -41,3 +41,5 @@
 - **R20（已证明，中间结果）**：[实际Gaussian Cartier活跃类中的两原输入](results/R20-two-original-inputs-on-each-active-gaussian-cartier-class.md)。复用旧R25真实j₈非零，证明八个旋转逆枝的全积单值，进而每个实际采样同余类上有固定unit二minor和固定部分和minor。明确区分满紧SL₂球投影与norm-one torus平均。两原digit同时零等价两条独立活跃微分分别有固定形状的vR primitive，极阶≤p−4；递推全分母为单位，唯一剩余是各自末项式。未得无穷p违背末式。
 
 - **R21（已证明，中间结果）**：[原指定Gaussian留数的同一固定平面源](results/R21-one-fixed-plane-source-for-the-original-gaussian-residue.md)。实际torsion-basis曲线商上构造无有限极的primitive，给固定L和两个K(t)独立A_d；其第p个真实迹矩在模$(p,t^{3p})$恢复原germ，并保留Q₂的完整角向剪切。明确付清定向轨道、无穷纤维、H稳定子、迹分子整性及零常数。抽取的多项式微分全局Cartier-exact，带原权后的指定留数仍未知。
+
+- **R22（已证明，中间结果）**：[全原阈值精度的固定Vandermonde矩](results/R22-fixed-vandermonde-moments-at-the-full-original-threshold.md)。两个真Picard–Fuchs级数在$x$阶≤p−1由固定h+1个归一多项式矩模p^h重建；偶周期归一分母恰一层p，保留而不假设整性。R21同一固定源的有限多jp迹矩以模p^h恢复原g；在真单位逆和原参数中Lagrange取系数，第一列误差p^h、第二列p^(h−1)，完整W误差仍p^h。h=4精确覆盖原失败阈值，无无限非零结论。

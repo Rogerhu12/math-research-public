@@ -40,9 +40,11 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 - R18：两个原行、两个真主部的四个Cartier像在全CM纤维独立；指定原mark泛函仍可杀掉它们。
 - R19：原η₁在O全纯、η₂仅简单极；真实2/5挠点函数与固定对合给原定向轨道迹，移动乘子仍在。9784ae44c30ff8b6a3be478d9e72ce29740a1f00。
 - R20：两个原活动同余类输入有固定单位二minor；原D=0精确等价唯一vR primitive的末式$q_m=20(p-4)r_{m-1}$。19d6d0f82258d5af119017d16caf78cabe81f3e5。
-- [R21](results/R21-one-fixed-plane-source-for-the-original-gaussian-residue.md)：固定平面多项式L及两个独立A_d在模$(p,t^{3p})$恢复原germ，完整Q₂给原D；抽取前的多项式微分全局Cartier-exact，不能由固定源推出带权留数非零。
+- [R21](results/R21-one-fixed-plane-source-for-the-original-gaussian-residue.md)：固定平面多项式L及两个独立A_d在模$(p,t^{3p})$恢复原germ，完整Q₂给原D；抽取前的多项式微分全局Cartier-exact，不能由固定源推出带权留数非零。097f86b27117b733a43a27787b3b390bcc05ab24。
 
-下一步：把同一固定源提高至模$p^4$的整精度，保留真Picard–Fuchs单位逆、偶周期的一个$p$分母及原两列；同时检验新真实角能量对指定order-p投影的定量含义。不再登记原输入非零或固定对象改写作为跨p非零。
+- [R22](results/R22-fixed-vandermonde-moments-at-the-full-original-threshold.md)：固定Vandermonde插值在所有$x$阶≤p−1以模p^h恢复真B、U，并以固定源的有限迹矩恢复真g；完整原W模p^h由固定次数归一矩和真单位逆重建，h=4覆盖失败阈值。B归一分母恰一层p已支付；未证明组合非零。
+
+下一步：使用R22已保全的模$p^4$精度，研究实际最后组合的非消失；同时检验新真实角能量对指定order-p投影的定量含义。不再登记原输入非零或固定对象改写作为跨p非零。
 
 ## 协调与不重做
 
