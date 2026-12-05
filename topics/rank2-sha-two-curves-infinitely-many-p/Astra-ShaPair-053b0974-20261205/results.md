@@ -338,3 +338,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R69：真全局原单星类的固定系数域 Miller 无权范数
 
 [完整证明](results/R69-the-full-original-tame-class-as-one-fixed-field-miller-norm.md)。对每个充分大好 split p 与 M=pⁿ，固定 B′=K(R)，R 原始 bar-𝔭^{2n}-torsion，σR=R+T、T=MR、B=(B′)^σ。任 R64 真 q（不要求 Frob_p 满阶），F=B′L_q、D=F^{diag(s,σ)} 上同一规范 Miller function 的无权范数 $\mathcal V_q$ 满足 $\mathcal V_q=\xi_q^M|_D$ in $D^\times/D^{\times M^2}$，$\xi_q\in B^\times/B^{\times M}$ 来自原 b 的真实 CM 轴，且三者阶完全相同。μ_p(F)=1、restriction/inclusion 单射、两CM轴全阶、真实 old cofactor、usual/strict q条件均付；F/D处处不分歧，ξ落固定S virtual units。R66地方读取保留，但全局范数还能保留其地方不可见信息。仍缺原范数非M²次幂的无限供给。
+
+
+### R69 补篇：固定 Mordell–Weil tag，把实际 Miller degree 降到 M
+
+[完整证明](results/R69-supplement-a-fixed-mordell-weil-tag-reduces-the-miller-degree-to-m.md)。固定原曲线非挠 Q，取 $[\bar\pi^n]R=Q$、$B=K(E[\bar{\mathfrak p}^n])$，真实 Kummer full image 给 $\sigma R=R+T$。一个 degree M 函数 $\operatorname{div}f_R=M(R)-(\pi^nQ)-(M-1)(O)$ 的 diagonal norm 与 baseline norm 的比在 F 的 M 幂商中恰为原 ξ_q，全阶保留。baseline 不可删，ratio只断言在 F。相对 divisor 的高高度点 $\pi^nQ$ 真消去，剩余两支撑点高度皆 $\hat h(Q)/M$；完整 q+1 children 及双范数仍付。最大阿贝尔子域/单边全分歧证 tag 与实际旧/full CM 域独立，非幂值仍待。

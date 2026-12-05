@@ -535,3 +535,6 @@ R67 后的 genus 障碍现已在同一固定原向量上消去：原第 n jet �
 ### R69 固定全局范数
 
 原全局 b_{q,n} 的全阶现等于同一固定系数域 B 的 virtual-unit 类 ξ_q，并等于真实 CM children 的无权 diagonal Miller norm 在 D 的 M²幂商中的阶。F/D处处不分歧、ξ所属群有限只描述所在群；不能推出某 ξ_q 非平凡。须在实际同一函数和原 q 星上产出非幂范数，不能换成任意局部点、任意环面标记或辅助群。对面 bar-𝔭 的所测 CM 轴局部值本来为0，tag ramification 不给信号。
+
+
+R69 degree-M 补篇已减少单slot函数次数，并使相对divisor两支撑点高度为 ĥ(Q)/M。完整的两个无权norm比、全部q+1真子点尚在，不能仅按单slot degree宣称跨p净高度节省。实际非M次幂仍是目标。
