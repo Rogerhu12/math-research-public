@@ -170,13 +170,16 @@ class Body:
         # Every strictly convex positive section has bearing phi=alpha+atan(h_alpha/h).
         # Monotonicity gives a common bracket around each original material bearing.
         beta=p.a[0];lo=beta-np.pi/2;hi=beta+np.pi/2;alpha=beta.copy()
-        for _ in range(44):
+        for iteration in range(66):
             h,hz,hzz,k,b,rho=self.supports(z.a[0],alpha);rr=h*h+k*k
             gap=alpha-beta+np.arctan2(k,h)
             if abs(gap).max()<8e-11:break
             a=gap<0;lo=np.where(a,alpha,lo);hi=np.where(a,hi,alpha)
             nxt=alpha-gap*rr/(h*rho)
-            alpha=np.where((nxt>=lo)&(nxt<=hi),nxt,(lo+hi)/2)
+            settled=abs(gap)<5e-11
+            margin=.12*(hi-lo)
+            central=(nxt>lo+margin)&(nxt<hi-margin)&(iteration<16)
+            alpha=np.where(settled,alpha,np.where(central,nxt,(lo+hi)/2))
         else:raise ArithmeticError(f'Positive bearing inverse residual {np.max(abs(gap))}')
         v=b/h-hz*k/h**2;w=-rr/h**2;c=h/rho
         f=pull(.5*np.log(rr),hz/h,k/h,hzz/h-hz**2/h**2-c*v*v,-c*v*w,rr/h**2-c*w*w,z,p).exp()
