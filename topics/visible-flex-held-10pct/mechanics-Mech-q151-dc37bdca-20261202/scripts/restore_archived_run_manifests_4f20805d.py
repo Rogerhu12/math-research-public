@@ -72,6 +72,10 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "path_summary.json" and item.get("kind") == "hash_only_restoration_ledger":
+            from archive_prior_phase_summaries_4f20805d import RESTORATION_LEDGER
+            expected = RESTORATION_LEDGER.get(item["path"])
+            matches = bool(expected and expected == (item["bytes"], item["git_blob"], item["producer_script"]))
         if member == "completed_output_record":
             parts = name.parts
             own_output = (len(parts) >= 6 and parts[:2] == ("results", "runs")
