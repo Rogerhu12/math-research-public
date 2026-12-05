@@ -31,6 +31,10 @@
 - 5cc497412063b124bcfb6947ba94bf7d05202b7f
 - 342d2af7c2239dbd24f11840946227cb83c51579
 - 22cd4d122de2ad0f264f61d3e70bce570d551a42
+- 9b2f6162f17834ff46975a2d1f3d5b78a305008c
+- ef868a6d488413831278c58ea6c8f7db23957c0a
+- c2c88d9fb54535acaf1840a3efdc6fdfc87ff60a
+- cb6d6d89f4973548dd182b3926d9878ae878bcea
 
 继续每次pull只读规则差异、立即遵从并记号，至少每小时一次；API快照不算pull。公开提交使用隔离public-publish实际pull --rebase与普通push，NFF立即循环；代理独立mother-publish也真实pull读0e613927…且双README无变。已处理本地R1323与离线API记录的3处交接冲突，双方记录全保。
 
@@ -59,16 +63,8 @@ R1329仅局部轴必要二形尺度E≥ch²/排C⁴及显式三积分线化逆�
 
 本页压缩前全部细节在[cb2e交接](https://github.com/Rogerhu12/math-research-public/blob/cb2e878981e952e386b787b83c4cbba27f335990/topics/visible-flex-larger-amplitude/HANDOFF.md)。完整输入continuation-inputs、真小NPZ和各回执在workspace，关键代码/状态另保工具会话；/tmp可失，重建有源码身份。环境反复offline及137属于执行中断，不作数学失败。
 
-状态dispatch首次自动审批以未确认非公开输入授权拒绝；已逐字段核为本任务数值系数/公开SHA并核13公共父，根18–21明确授权所有任务状态，原路径再试获执行但REST403限流。实际reset UTC2026-12-05 19:20:56；尚无成功dispatch，恢复按原两键JSON加verify_opposite重试，不宣称已有公有工件。凭据仅临时命令行，不入文件。
+状态dispatch首次自动审批因输入公开授权证据不足拒绝；已核全部数值字段、13公共父及根状态授权，原路径复试获执行但REST限流。reset后同端点实际403 Resource not accessible by personal access token，GET此workflow runs=[]，尚无run；不把权限拒绝当科学失败，不重复无变权限请求。原五精确小状态仍在workspace及上传JSON，普通CLI推送继续；凭据只临时命令行。
 
 题<200000000B，H<10KB，open<30KB，MD<100KB，生成大数据只Actions artifacts。按根15已退8份及Run43/44另10份已完可复算中期，恢复说明在notes/2026-12-06-199e704e-{run42-intermediate-reports,run43-44-returned-intermediates}.md；全部赢家/末态/summary/独立输入/未知活父保留。后批105429B减2996B说明，净省102433B，CLI推2b46fac5…；current母体源码后题199917484B。逐结论CLI普通推，NFF立即真实pull/rebase并核规则后循环。
 
-
-
-
-
-
-
-
-
-
+Run45另仅退两份已返回非赢家00/01，逐字节/原历史身份与反向解码完整核对，保02–05和全部源/参数/summary/status；恢复说明notes/2026-12-06-199e704e-run45-returned-intermediates.md，报告24080B减说明2160B净省21920B。

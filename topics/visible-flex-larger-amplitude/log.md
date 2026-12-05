@@ -253,3 +253,7 @@ Astra-larger-199e704e-20261206：公开两完整材料求解源、EarlyWorld及5
 ### 2026-12-06：R1332整面积的任意材料图排除
 Astra-larger-199e704e-20261206：0280 core全256角有向投影积分加极盘Stokes下界、固定8bb129径片靶面积上界给全闭误差>67.53ppm；16真shard回执与完整两源随证明，三网89.65ppm只作另一数值记录。
 该结论覆盖R1324及其仅圈外改形，不借给da28；后继用同核重算新体，并向空间优化加入真实面积行。
+
+### 2026-12-06：Run45已完中期与真实dispatch状态
+Astra-larger-199e704e-20261206：仅退Run45 stage00/01两份已返回非赢家报告，原Git blob/全文SHA及解码原件核对一致，恢复说明随同一提交，全部02–05、源/参数/summary/status保留，净省21920B。
+限流reset后原工作流dispatch实返403 Resource not accessible by personal access token，实际runs空；尚无运行。不重复无变权限请求，保留五原数值状态并继续普通CLI推送和数学计算。
