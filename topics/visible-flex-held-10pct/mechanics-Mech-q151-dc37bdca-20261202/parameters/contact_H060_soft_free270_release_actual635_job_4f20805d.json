@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-free270-measured635-two-releases",
+  "script": "contact_H060_soft_free270_release_actual635_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "{task}/parameters/contact_H060_soft_free270_release_actual635_4f20805d.json",
+    "--registration-sha256",
+    "edb6798433f2e55fb53660d9c381c616757fd548681e607614489a15c61ceb8d",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ]
+}
