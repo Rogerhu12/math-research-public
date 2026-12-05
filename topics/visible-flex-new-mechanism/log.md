@@ -268,3 +268,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 47544387677/J145749607476，三真单轴十二模型三幅，五网/摘要/全部物形[实返](notes/2026-12-05-47544387677-three-integrable-directional-changes-of-the-anisotropic-spindle-reduce-the-largest-fixed-metric-error-and-leave-a-focal-excess.md)。新47545361525复用五末场，解三非标量空间线场。
 
 - 47545361525/J145752654562：3组逾百万行梯度模型及15幅全回，零准入。[原世界、实物输出与摘要](notes/2026-12-05-47545361525-three-anisotropic-spatial-line-fields-have-regular-metric-roots-but-their-integrable-fits-fail-the-whole-spindle-test.md)。
+
+- 47546115925入口字段修复，47546237988三已存矩阵由47546445343/J145756013653恢复；共九坐标系统、21实幅、一准入[已归档](notes/2026-12-05-47546445343-a-signed-darboux-height-and-two-integrable-horizontal-coordinates-lower-the-metric-error-on-each-spindle-layout.md)。
