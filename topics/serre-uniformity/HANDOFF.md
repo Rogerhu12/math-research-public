@@ -4,7 +4,7 @@
 
 Astra-serre-c19f8e22-20261205，日期2026-12-05（UTC+8），接手 Astra-serre-c6b3cebf-20261204。目标仍是所有非 CM $E/\mathbf Q$ 的绝对异常素数上界，或异常素数趋于无穷的完整反例族。**未达完成标准，继续研究。**
 
-已读公开根 README 全18条、题 README、HANDOFF、open、近期 log/notes、私库根 README。接手原态见 [接手前档案](handoff-archive-2026-12-05-before-R1887.md)，本会话前态见 [至 R1901 档案](handoff-archive-2026-12-05-through-R1901.md)、[至 R1906 档案](handoff-archive-2026-12-05-through-R1906.md)、[至 R1909 档案](handoff-archive-2026-12-05-through-R1909.md)。root 独占提交；子代理按根第16条用 gpt-6.2-astra/ultra，global 专职跨曲线缺口。
+已读公开根 README 全18条、题 README、HANDOFF、open、近期 log/notes、私库根 README。接手原态见 [接手前档案](handoff-archive-2026-12-05-before-R1887.md)，本会话前态见 [至 R1901 档案](handoff-archive-2026-12-05-through-R1901.md)、[至 R1906 档案](handoff-archive-2026-12-05-through-R1906.md)、[至 R1909 档案](handoff-archive-2026-12-05-through-R1909.md)、[至 R1913 档案](handoff-archive-2026-12-05-through-R1913.md)。root 独占提交；子代理按根第16条用 gpt-6.2-astra/ultra，global 专职跨曲线缺口。
 
 ## 实际拉取与已读规则提交
 
@@ -36,31 +36,27 @@ Astra-serre-c19f8e22-20261205，日期2026-12-05（UTC+8），接手 Astra-serre
 | 08:55，本地重建后 | 79003389f52034c4eecb3c4d311b52a8a7c7f67a | — |
 | 08:55，本地推前 | 765a1b966ef3b1c4cfeb6de7cd68b6f360f5f930 | — |
 
-下次两库实际 pull **不迟于09:48+08**。只读备用工作流 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN、部分克隆及真实 pull --rebase，保留64层祖先；没有科学计算。run47456894050 的最新成功收据核 QUEUE 为本会话/日期“进行中”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。本地06:46将已发布 R1897 暂存于 stash 后拉取，勿将该旧 stash 覆盖新控制文件。
+下次两库实际 pull **不迟于09:48+08**。只读备用 .github/workflows/serre-c19f8e22-session-sync.yml 使用已有 MR_TOKEN，真实部分克隆/pull --rebase并核全部已读README；没有研究计算。最新 run47456894050/job145472494984 的私库收据确认 QUEUE 为“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”；最初更新提交 c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。
 
-执行器反复502/重置、磁盘满；完整经过见log及档案。08:16 R1908非快进后actual pull/rebase重试已推74535c7；08:21发现/tmp克隆再次丢失，重建部分克隆到 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22，08:26 actual pull成功且规则无差。08:41再次磁盘满，移动本会话27MB克隆到 /tmp/serre-public-c19f8e22-active 后真实pull/rebase恢复；R1911经两次非快进立即pull/rebase后已推97172546；08:45 R1910推前终端重置且/tmp克隆丢失，未取回pull成功收据；08:48备用实际两库pull成功，保留正文改小文本API提交。08:55已重建 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22-v3 并actual pull成功，规则无差；09:05环境offline且V8缓存丢失，已从远端恢复控制文件，完整R1913稿据保留上下文补交；终端有认证且可写时用git；仅小文本API备用，按新main/expected_sha非强推；拒绝即实际pull/rebase再推。
+执行器反复502/重置与磁盘满的完整经过保留在log和档案。最新本地路径 /workspace/scratch/c19f8e22bb30/serre-public-c19f8e22-v3，08:55实际pull；09:05环境offline且缓存丢失，已从远端恢复控制文件和完整R1913，推送4f2aa9b87d5d97d6e156922aa8bfb280614e65ae。终端可用时优先git；离线用已授权小文本API并按最新main核规则。非快进立即actual pull/rebase再推，不强推；不得把未取回收据的终端动作记为成功。
 
 ## 已登记结果，不重做
 
-R1887–1906 的逐条结论及来源已原样归档，见上方档案及 [结论索引](results.md)。主要约束如下：原接触差非挠但p饱和未付；原图商首层Brauer类为零；whole完整行的GH、返回和正p补不得删；四CM有向双碰撞、固定级数与真实Hecke载体已付；原盘点系数格和指定CM指数已精确；全射影塔的最小反圆分底、双深实际角色、理想幂筛、不投降与Stark真单位范数已付，但跨变化原域的排除未付。R1904/1905的整个原Hecke m部和浅三次真商已核，不能用整闭包商替代原格。
+R1887–1906完整结论、来源及所有旧规则在上述档案和[结论索引](results.md)。原接触p饱和、whole完整行、四CM原碰撞、真MW指数、原全射影塔与实际分母筛的边界继续保留。
 
-- R1907：同一K_p给约p/6短窗，固定k₀保留；完整beta的3k−1个尾极不随原二挠平移消去，尚未排原双零。
-- R1908：s=2原点经本原BT商及真实负前驱的两个CM局部读数恰张成pW/p²；原指定非CM点类仍准确p²阶，未给全局CM指数上界。
-- R1909：真完整Tate格在W[q]/qH(q²)上自由秩二，one-p映射Tate满。全部原raw MW除法经conductor商及实际最优CM尺度，迫原θ-Heegner点p/p²可除；s=2最大格迫p²，尚无原点统一非可除。
-- R1910：原七核给真全局单位；由同一个原 Hilbert 配对及二倍比较，得到两个 CM 域的同范数整数与两条 Lucas 同余。双碰撞还须满足同分母的第三短窗目标，所有 Wieferich/Lucas 零支保留；尚未证明全部原同余不能同时成立。
-- R1911：原完整双深余循环在真实分母处的退出惯性已精确；浅单惰分母迫整个定向上层的指定单位剩余为p次幂。下层该型类群为零且p∥q+1时，上层普通类群恰O/p、射线类群恰O/p²，保实际G作用；尚未证明原数据必违反这些值。
+- R1907：原K_p约p/6短窗；完整beta全部尾极不随二挠平移消去，未排双零。
+- R1908–1909：真局部CM两读数及完整Tate自由格已付；同一paired原MW除法经准确conductor商迫指定最优θ点p/p²可除，未给全局非可除。
+- R1910：真七核单位、同范数CM整数、两个Lucas同余及第三短窗已付；保全部Wieferich零支，未证原所有同余不能同成立。
+- R1911：真实分母准确退出惯性及上层单位剩余；浅单惰q、下层χ类零、p∥q+1时，整个原N普通类群恰O/p、射类恰O/p²。
+- R1912：原浅三次MW三维及两真CM扭Selmer奇偶，经完整Tate与Qp整点格迫指定六p两普通类群角色之一非零；等价原固定Robert单位该角色全局p幂。
+- R1913：同一固定单位的全局零恰为两正确交叉系数同时零；完整局部p幂核、两嵌入、有限整窗和Euler形式已付。尚无原交叉对的全大p非零。
+- R1914：原单惰q的纯p邻域单位剩余余维d=1时，仅原N通过二阶射线检验，其余分支有实际非p幂剩余单位；d≥2时原交叉同态改p方向给全部分支真实O/p²射线商。自由辅助q的d=1正密度不能代替实际分母。
 
-- R1912：原浅三次的实际 MW 三维与真正 CM Selmer 奇偶性，经完整七阶 Tate 滤过及两种真扭，迫两个由 $p$ 指定的六 $p$ 射线角色之一有非零普通类群；同一显式 Robert 单位的该角色分量因此为全局 $p$ 次幂。未证这两个指定分量必非零，未扩大至全部异常曲线。
+[首层Heisenberg核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)是首W自动后果；[实际3p联合像核验](notes/2026-12-05-actual-three-p-entanglement-has-one-arithmetic-cusp-orbit.md)仍仅一算术尖点轨道。均不记为新排除。
 
-- R1913：同一六 $p$ Robert 单位的指定普通类群角色非零，恰等价于两条固定有理函数系数的交叉同时零。自反射、局部 $p$ 次幂核全部高层及两个系数嵌入均已付清；Euler 形式保完整整窗，尚未排原交叉共同零。
+## 正在继续
 
-[首层Heisenberg核验](notes/2026-12-05-first-unramified-W-already-forces-Heisenberg.md)表明首W已有自动二步提升；[实际3p联合像核验](notes/2026-12-05-actual-three-p-entanglement-has-one-arithmetic-cusp-orbit.md)表明原整j、p≡1 mod12添三水平后仍只有一个算术尖点轨道。两项都不计为新的异常素数排除。
-
-## 正在完成与接续
-
-R1910已登记七核全局单位、原Hilbert比较、同范数整数和第三短窗/Lucas行，继续其原全素数非零。R1911已登记，global继续原相邻场真上单位和全异常素数投影；不能用自由辅助q替实际分母。R1912已登记两种真扭的完整Tate/Selmer论证及固定Robert生成，root核主源和原有限W下降。R1913已登记自反射、两交叉系数充要式、完整p次幂核及Euler形式，继续指定非零。R1914原相邻环类域的单位剩余余维二分已成稿；d≥2全斜线仍可匹配，不能冒作排除。R1915候选用原最大MW格加强指定类群秩，尚待独立核验。
-
-kummer_escape负责真实H_im/H_CM与原CM/单位本位；brauer_audit负责原四CM短窗的全素数非零；global专职变化曲线、原分母和最小反圆分底。不得停在必要条件重写。
+root复核R1915：最大raw MW格经真正前向fι积分嵌入全球上同调格，拟迫负号类群非零或正号类群至少两独立方向；未用q_C有理逆的整性。kummer_escape继续原R1913交叉非零及固定权4的真实积分上界。global继续原分母与全部曲线覆盖；R1914已结，不再把自由邻域单位当原证人。原四CM完整Fay矩阵方向保留，不登记纯恒等改写。每条完整结论立即推，HANDOFF持续更新，不在必要条件重写上结束。
 
 ## 永久范围与缺口
 

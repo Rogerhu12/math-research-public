@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1914：原单惰分母的相邻域与单位剩余二分**：[R1914](results/R1914-original-denominator-neighbor-fields-and-unit-residue-dichotomy.md)：同一原单惰分母上，纯p邻域单位剩余余维d=1时，原定向N是唯一二阶射线分支；d≥2时由原余循环改p方向给全部分支的真实O/p²射线商。自由辅助q的d=1正密度另证，未将其代作原分母，尚无实际数据的统一排除。
+
 - **R1913：原六 p Robert 单位与两条交叉系数**：[R1913](results/R1913-original-six-p-crossed-Robert-coefficients.md)：同一六 $p$ Robert 单位的指定普通类群角色非零，恰等价于两条固定有理函数系数的交叉同时零。自反射、局部 $p$ 次幂核全部高层及两个系数嵌入均已付清；Euler 形式保完整整窗，尚未排原交叉共同零。
 
 - **R1912：原浅三次的严格 CM 类与指定六 p 射线类群**：[R1912](results/R1912-original-shallow-cubic-strict-CM-class-group-gate.md)：原浅三次的实际 MW 三维与真正 CM Selmer 奇偶性，经完整七阶 Tate 滤过及两种真扭，迫两个由 $p$ 指定的六 $p$ 射线角色之一有非零普通类群；同一显式 Robert 单位的该角色分量因此为全局 $p$ 次幂。未证这两个指定分量必非零，未扩大至全部异常曲线。
