@@ -159,7 +159,7 @@
 
 - 2026-12-05：[47466034625八个新的主弯/法球/边界同约束完整空间步](notes/2026-12-05-47466034625-eight-true-principal-and-ball-jet-steps-lower-boundary-incompatibility-but-unconstrained-curvature-sites-remain.md)。104真列、8唯一方向34幅8取，归一边界量.223111→.219234；全四网κ2.761636→2.761923未降、D下4.79143及有限法球正，硬六0。FD目标1.22e−7/约束1.85e−8，全部新方向/场及费用保留；不能以节点κ下降代全域下降。
 
-- [正度量误差下，真容量柱上的带符号 Gauss 曲率角矩](<results/R938-near-equality-of-a-material-metric-forces-small-signed-gauss-moments-on-the-true-capacity-cylinder.md>)。在原材料共形筒上控制两个势的四次方可积导数，给出对任意注册、任意曲率符号均成立的显式角矩上限。反向圆柱的同一估计进一步消去整个未知旋转半径函数，仅需物理容量及其共形因子的四阶矩。两个实测势可用能量余项代入，保留真曲率积分与数值求积误差。
+- [正度量误差下，真容量柱上的带符号 Gauss 曲率角矩](<results/R938-near-equality-of-a-material-metric-forces-small-signed-gauss-moments-on-the-true-capacity-cylinder.md>)。在原材料共形筒上控制两个势的四次方可积导数，给出对任意注册、任意曲率符号均成立的显式角矩上限。反向圆柱的同一估计进一步消去整个未知旋转半径函数，仅需物理容量及其共形因子的四阶矩。已知实体图的零阶椭圆界可进一步上包该四阶矩，再以两个显式试函数及其能量余项夹真角矩，所需物理量均可在原曲面直接积分或包围。
 
 - 2026-12-05：[47468985981六个新多峰完整空间步](notes/2026-12-05-47468985981-six-new-many-peak-steps-lower-the-true-complete-grid-curvature-and-boundary-defect.md)。134列、52真实行、6唯一方向14幅6取，四网maxκ2.761923→2.703756逐步真降，边界e .219234→.215779；LP曲率短缺全0、KKT/FD过。D下4.79288及有限球正仍不合，硬六0，全部末场保留。不能以本次全网曲率下降代全τ/共同g完成。
 
