@@ -1,0 +1,36 @@
+name: Exact nearby finite cap full-wave fit
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 200
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.py
+      - name: Install the two numerical dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/capenv"
+          "$RUNNER_TEMP/capenv/bin/python" -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0'
+      - name: Fit 64 full physical rows and test 80 independently
+        run: |
+          node --version
+          "$RUNNER_TEMP/capenv/bin/python" --version
+          sha256sum topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.{mjs,py}
+          "$RUNNER_TEMP/capenv/bin/python" topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.py --iterations 3
