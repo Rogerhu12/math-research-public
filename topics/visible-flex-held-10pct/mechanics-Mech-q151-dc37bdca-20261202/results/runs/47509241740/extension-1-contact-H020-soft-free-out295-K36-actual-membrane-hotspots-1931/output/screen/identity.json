@@ -1,0 +1,131 @@
+{
+  "owner": {
+    "origin": "987fe1f4b39a85540b757a747b7cdd1c00efe3b71d855f2c31b58252a461a0b4",
+    "x": "3d669111e3ac625a309dae72bc490ead47405f75bceac034170647f707a08d37",
+    "d": "0d60b59b148a40627e05c9bffcd7a18d9d1f3c73c7d37629973cef71fc08a363",
+    "plan": "7b1519b3dd33aac7cc5b0a55a5ac0b7832bfe5dec64bea4ab4050c3c632c300b",
+    "patches": [
+      {
+        "label": "compressive",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.007085985952459212,
+          "u": 5.961816332117545
+        },
+        "sigma0": -0.007085985952459212,
+        "u0": 5.961816332117545,
+        "radius_mm": 2.0952696653280785,
+        "radius_to_equivalent_active_disk": 5.0,
+        "g_sigma_sigma": 3706.4568631619436,
+        "g_sigma_u": -1.1888514868462487e-08,
+        "g_u_u": 3706.4838663072856,
+        "sigma_bound": 0.03441600454794531
+      },
+      {
+        "label": "compressive_opposite",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.007085985952459212,
+          "u": 2.8202236785277517
+        },
+        "sigma0": -0.007085985952459212,
+        "u0": 2.8202236785277517,
+        "radius_mm": 2.0952696653280785,
+        "radius_to_equivalent_active_disk": 5.0,
+        "g_sigma_sigma": 3706.4568631619436,
+        "g_sigma_u": -1.1885673241858394e-08,
+        "g_u_u": 3706.483866307285,
+        "sigma_bound": 0.03441600454794531
+      },
+      {
+        "label": "tensile",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0027717919587358208,
+          "u": 5.787709512692524
+        },
+        "sigma0": -0.0027717919587358208,
+        "u0": 5.787709512692524,
+        "radius_mm": 2.0952696653280785,
+        "radius_to_equivalent_active_disk": 5.0,
+        "g_sigma_sigma": 3706.4568632018522,
+        "g_sigma_u": -9.831947764596297e-09,
+        "g_u_u": 3706.4584791998127,
+        "sigma_bound": 0.034416004547760025
+      },
+      {
+        "label": "tensile_opposite",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0027717919587358208,
+          "u": 2.6461168591027313
+        },
+        "sigma0": -0.0027717919587358208,
+        "u0": 2.6461168591027313,
+        "radius_mm": 2.0952696653280785,
+        "radius_to_equivalent_active_disk": 5.0,
+        "g_sigma_sigma": 3706.4568632018522,
+        "g_sigma_u": -9.832682368056822e-09,
+        "g_u_u": 3706.4584791998122,
+        "sigma_bound": 0.034416004547760025
+      }
+    ],
+    "source": "g5t512"
+  },
+  "info": {
+    "active_source_nodes": 3772,
+    "active_tiles": 30,
+    "natural_eigenvalue_range": [
+      0.32813854423745314,
+      716.5679604474661
+    ],
+    "source_action_Nmm": 0.002938660094533314,
+    "central_shell_action_Nmm": [
+      0.002938660133147965,
+      0.0029386601039378644
+    ],
+    "centered_difference_between_steps_Nmm": 2.921010048423378e-11,
+    "directional_energy_changes_Nmm": [
+      [
+        -2.386389642913421e-08,
+        3.4909306233825096e-08
+      ],
+      [
+        -1.3312624293925933e-08,
+        1.6073976745452714e-08
+      ]
+    ]
+  },
+  "arrays": {
+    "g": {
+      "path": "reference_arrays/g.npz",
+      "npz_sha256": "2d110fe513abc0161100ae0706bc453a7732ba750d2528e930a6157485b5a318",
+      "raw_sha256": "3e195fbd26d2ce265abfbd0bbb6ec58ed68940bdefc6b10a977f2d8e3e3370cf",
+      "shape": [
+        72
+      ]
+    },
+    "gram": {
+      "path": "reference_arrays/gram.npz",
+      "npz_sha256": "6e1a8b941e05d840e852351f7821305fde2cb00cedb3c52f3697c2a6c395dab9",
+      "raw_sha256": "410b725571114367a99a61823362c38987027e944ad4950cc87a593e88235e46",
+      "shape": [
+        72,
+        72
+      ]
+    },
+    "source_map": {
+      "path": "reference_arrays/source_map.npz",
+      "npz_sha256": "b5546c76c04aa2e136963e3e4d9984ccee09f2d766232b094be249f791de3375",
+      "raw_sha256": "9e594dc10df3131d283d1c645d3b42d74307753966fc1fef2b7d34e99e143f7f",
+      "shape": [
+        72,
+        72
+      ]
+    }
+  }
+}
