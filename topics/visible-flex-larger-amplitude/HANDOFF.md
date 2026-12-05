@@ -20,6 +20,17 @@
 - 7419ec67b59e5301af4b3671832267b1c092cb01
 - 788befa4b6417dfb117d992ac631f3107bdc5f4b
 - 90d90f3cc48093eb975e5fde60414705ed4fa48f
+- cb2e878981e952e386b787b83c4cbba27f335990
+- 41fa120015ee88d869727c91cb9bed7b86e09784
+- 0ff083ccdae2e8bf675e101b70c0406ef4090d2c
+- 7be1f8b4f3e875a959f4023b83dfe20a10cc8201
+- a0fece326f626c067a957e2bfb0e30ebb9eeb265
+- c2700b70d3fde2fbf4f84c82ab66bde8fc24f9b7
+- b632bde2b77504b84b6cd77961e8c359298f1b47
+- 64f71835dad24b9ed5b7f56a6aa4be24d7d09960
+- 5cc497412063b124bcfb6947ba94bf7d05202b7f
+- 342d2af7c2239dbd24f11840946227cb83c51579
+- 22cd4d122de2ad0f264f61d3e70bce570d551a42
 
 继续每次pull只读规则差异、立即遵从并记号，至少每小时一次；API快照不算pull。公开提交使用隔离public-publish实际pull --rebase与普通push，NFF立即循环；代理独立mother-publish也真实pull读0e613927…且双README无变。已处理本地R1323与离线API记录的3处交接冲突，双方记录全保。
 
@@ -38,7 +49,7 @@ R1329仅局部轴必要二形尺度E≥ch²/排C⁴及显式三积分线化逆�
 ## 正在执行的完整续接
 
 1. **双边主肩。** R1331位于约.22369–.44090的正K区，纯单向椭圆Cauchy延拓不能代替双边返回。同初圈放开12谐波、使用分析式Rvv、真实两边全角位置/导数与曲率受限射击已有两边同时下降的数值步，尚未匹配。材料边圈本身周长与目标有数百ppm差，不能只重标而固定物理边圈。继续共同调整相邻世界、周期与六jet；不另起无关小片。
-2. **全局面积。** Fermi run47554027824为9射线两分辨率，密角run47555637235已success待取。9角半宽不能当C⁰界。0280原世界整面积三网约比8bb大89.65ppm；全局代理已得独立有向67.53ppm面积下界，待R1332完整发布。范围只限0280 core及圈外改形，不借给da28。将面积用于实际空间修正，停止将0280纯材料重参当可完成路线。
+2. **全局面积。** Fermi run47554027824为9射线两分辨率，密角run47555637235已success待取。9角半宽不能当C⁰界。0280原世界整面积三网约比8bb大89.65ppm；R1332已正式给任意材料图的独立有向67.53ppm面积下界，两完整源和16段回执齐备。范围只限0280 core及圈外改形，不借给da28。将面积用于实际空间修正，停止将0280纯材料重参当可完成路线。
 3. **真实联合材料。** 两完整源码199e704e_material_refine.py/dual.py及真EarlyWorld已公开：R1324六接受末57b2b44a…工作.00369155/独立.00386266490；转t≤.99紧支撑后的8f0f80c…留网.00382080445，后进程137退出，无末网/全chart证。新全场应变二次项与R1328完整六jet在同一真实物体接受68c025a…，工作.00373532670/留网.00380065735；额外独立审计待回，全chart仍欠。早gate、帽与waist不改。
 4. **精确母体。** bf5e原宏幅上界.171259、真下界约.1006。run47553360426全步已得G=.31842221（+6.22%）、肩内F≈8.6e−13；47554927281真实6749肩G=.31871646/F≈1.95e−16，端口仍.002226。该6749真帽626格直接梯度核给连续Gram≤1.0172455991e−5；小极盘原严格1e−11开关未过，真实约2e−11，不冒通过。六极参数仅控外DN首模0.675%，需共享raw。完整128raw+6polar当前DtN/Cartan/真肩Lobatto多RHS工作流cb2e878981e952e386b787b83c4cbba27f335990已推；固定G与实际两接口共同校正后回代，内方程低残差不等于闭合。
 
@@ -52,22 +63,12 @@ R1329仅局部轴必要二形尺度E≥ch²/排C⁴及显式三积分线化逆�
 
 题<200000000B，H<10KB，open<30KB，MD<100KB，生成大数据只Actions artifacts。按根15已退8份及Run43/44另10份已完可复算中期，恢复说明在notes/2026-12-06-199e704e-{run42-intermediate-reports,run43-44-returned-intermediates}.md；全部赢家/末态/summary/独立输入/未知活父保留。后批105429B减2996B说明，净省102433B，CLI推2b46fac5…；current母体源码后题199917484B。逐结论CLI普通推，NFF立即真实pull/rebase并核规则后循环。
 
-真实pull/rebase读号：cb2e878981e952e386b787b83c4cbba27f335990；根与本题README无差异。
 
-真实pull/rebase读号：41fa120015ee88d869727c91cb9bed7b86e09784；根与本题README无差异。
 
-真实pull/rebase读号：0ff083ccdae2e8bf675e101b70c0406ef4090d2c；根与本题README无差异。
 
-真实pull/rebase读号：7be1f8b4f3e875a959f4023b83dfe20a10cc8201；根与本题README无差异。
 
-真实pull/rebase读号：a0fece326f626c067a957e2bfb0e30ebb9eeb265；根与本题README无差异。
 
-真实pull/rebase读号：c2700b70d3fde2fbf4f84c82ab66bde8fc24f9b7；根与本题README无差异。
 
-真实pull/rebase读号：b632bde2b77504b84b6cd77961e8c359298f1b47；根与本题README无差异。
 
-真实pull/rebase读号：64f71835dad24b9ed5b7f56a6aa4be24d7d09960；根与本题README无差异。
 
-真实pull/rebase读号：5cc497412063b124bcfb6947ba94bf7d05202b7f；根与本题README无差异。
 
-真实pull/rebase读号：342d2af7c2239dbd24f11840946227cb83c51579；根与本题README无差异。

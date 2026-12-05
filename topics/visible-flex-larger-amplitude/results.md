@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1332](results/R1332-the-total-area-of-the-0280-core-excludes-one-ppm-for-every-material-map.md)**：0280固定主肩加任意保持原界圈的极帽，整闭面面积有向下界给任意材料图相对Gram>67.53ppm；包括R1324及其仅横卷反号体，不覆盖不同的da28 core。目标/全256角严格积分源及16段精确回执齐备。
+
 - **[R1331](results/R1331-an-embedded-full-angle-shoulder-annulus-with-a-continuous-sub-ppm-gram-bound.md)**：同一8bb目标的真实非旋转整周主肩片v∈[.240,.274]，140个参考交片精确有理Gram≤1.136618e−8；139264有向盒给|κ|<3.892038、|X|<1.284622和全局嵌入。两个边圈自由，未付整闭面拼接或全局法管。
 
 - **[R1330](results/R1330-an-opposite-transverse-roll-with-a-certified-thick-one-ppm-collar.md)**：同一8bb内在目标，新增横卷反号后的真实da28闭族自身10×256近极六行全正；全时厚度/宏材料商/像差仍成立，两材料v≥.9971闭带≤8.633e−7、两帽及v≥.998精确。主肩全域仍未付。
