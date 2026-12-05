@@ -304,7 +304,7 @@ $x\in[0,1/16]$。这两个定位不同，具体体现了几何归一化不能被
 
 完整数据与实际资源：
 
-- [原连续域](../notes/2026-11-12-tail-outer-cell11-candidate-domain-r1.json) 与
+- [原连续域](https://github.com/Rogerhu12/math-research-public/blob/60321451c058c6a51da58c37ae5ec6f2d1145f74/topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-outer-cell11-candidate-domain-r1.json) 与
   [原正式资源](../notes/2026-11-12-tail-outer-cell11-candidate-domain-r1-resource.json)。
 - [完整 mean/缺陷结果](../notes/2026-11-12-tail-outer-cell11-candidate-defect-r1.json) 与
   [正式资源](../notes/2026-11-12-tail-outer-cell11-candidate-defect-r1-resource.json)。
