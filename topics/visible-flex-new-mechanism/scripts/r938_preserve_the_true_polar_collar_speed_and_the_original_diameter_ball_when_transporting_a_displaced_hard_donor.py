@@ -58,6 +58,7 @@ def field(world,s,u,L,beta,old,new,center,radius,marks,amount,recipe):
     exact = new.collar(s,u,L,beta,(far,far+.004))
     merged = moved+cap.multiply(clamp,exact-moved)
     # Avoid subtraction of identical floating arrays on the two literal open collars.
-    merged[:,clamp[0]==1.] = exact[:,clamp[0]==1.]
+    inside = s >= L-near
+    merged[:,inside] = exact[:,inside]
     merged[:,s/L<=min(.075,recipe['carry_fraction'][0])] = world[:,s/L<=min(.075,recipe['carry_fraction'][0])]
     return merged, fraction[0]
