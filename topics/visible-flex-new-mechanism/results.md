@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Two height-ordered curved joins around the retained nonround cylinder](results/R939-two-height-ordered-curved-joins-recover-the-wide-hard-collars-around-a-nonround-cylinder-but-exceed-the-tube-curvature-budget.md) Run 47479056911 recovers both hard collars and the exact middle reference. Two complete layouts exceed the tube curvature budget.
+
 - [Unequal nonround cone latitudes with a certified full normal tube](results/R939-a-free-nonround-spherical-cone-supplies-unequal-material-latitudes-an-entire-two-point-tube-and-exact-obstacle-geodesics.md) A free spherical Fourier section gives an analytic rotational annulus, a two-point radius bound, and an exact tangent-or-chord crossing cost between its outer and inner circles.
 
 - [闭单位切向的第三谐旋转给真实可变C²极点二jet](results/R939-a-third-harmonic-unit-tangent-rotation-gives-a-real-C2-polar-cap-with-freely-changing-principal-jets.md)：全纬长精确共用，极主曲率m±k、K=m²−k²；真实笛卡尔C²嵌入及C²时间连续已证，径向/混合共同g仍待解。核91e3e637只给真实六jet，不把一般非C³极点称解析。
