@@ -23,7 +23,7 @@ def square(j):
     return np.stack([sum(k*dot(j[i],j[l]) for i,l,k in row) for row in pose.PRODUCT])
 
 
-def compose(Z,y,a):
+def compose(Z,a):
     xs,vs=a[1].T;xu,vu=a[2].T
     ds=Z[1]*xs[:,None]+Z[2]*vs[:,None]
     du=Z[1]*xu[:,None]+Z[2]*vu[:,None]
@@ -68,7 +68,7 @@ class Movie:
             Y,p,n=frame.evaluate(coeff)
         if not both:return Y,p,n,a
         Z=self.model.read(.5,a[0,:,0],a[0,:,1])
-        return Y,compose(Z,a[0].T,a),p,n,a
+        return Y,compose(Z,a),p,n,a
 
 
 def orthonormal_frame(j):
