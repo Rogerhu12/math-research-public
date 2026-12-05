@@ -61,3 +61,24 @@ The lift must also have the required two boundary traces. If only the relative c
 For an exact rotational form with this radial foliation and an orientation-preserving true material angle, $d\theta=(\lambda/p)*dw$. Its period forces $k=\lambda/p$. Then $\sigma=p$ and $r$ is independent of $u$, with $c'=-r$. This also gives a positive angular initializer on a general regular foliation. To glue prescribed angular labels on the hard collars one can blend their positive angular density and $k\beta_u$ with radial weights, each of the two densities having integral $2\pi$. The full cones (2) still apply to that lift, including the transition. If only $C^2$ position is given, the initializer defined by first derivatives need only be $C^1$. On open sets with strict margins its positive density and radial primitive can be approximated in $C^1$ by smooth positive data while retaining already smooth collar data.
 
 The two-cone result tests or fits the metric on the specified physical position. Its principal curvature, ordered normal balls, diameter and material displacement must be read on the actual surface. A simultaneous change of the radial foliation changes $E,F,G$ and gives a new problem. The uniform estimates on the final common reference and the complete time family remain separate requirements.
+
+## The curvature of the same radial target
+
+Let $z=z_0 d$, where $z_0=1/p_0$ and $d$ is positive. Primes below denote $w$ derivatives. Define
+$$
+ A=d''-\{2(\log z_0)'+(\log\lambda)'\}d'.
+$$
+The rotational Gauss curvature $K=-p^{-1}\lambda^{-1}(p'/\lambda)'$ satisfies
+$$
+ \lambda^2(K-K_0)=A/d-2(d'/d)^2.                                   \tag{4}
+$$
+Consequently a prescribed lower bound $K\ge K_-$ for the new target is equivalent to the affine matrix inequality
+$$
+ \begin{pmatrix}(K_0-K_-)\lambda^2d+A&\sqrt2\,d'\\
+                 \sqrt2\,d'&d\end{pmatrix}\succeq0 .
+$$
+For an upper bound $K\le K_+$, fix any real field $t_0(w)$. The affine sufficient condition is
+$$
+ A-4t_0d'+2t_0^2d\le(K_+-K_0)\lambda^2d.
+$$
+Indeed, the omitted term $2(d'-t_0d)^2/d$ is nonnegative. Taking $t_0=d'_{\rm old}/d_{\rm old}$ gives equality of both the value and the first variation at a chosen positive old field. These true finite-amplitude restrictions on $d$ can be included with (2), the hard collars, and the modulus equality in a single convex calculation. They constrain the target curvature. The spatial second form and the Gauss–Codazzi compatibility of the candidate immersion on this target require their own tests.
