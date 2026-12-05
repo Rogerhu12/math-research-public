@@ -1,0 +1,16 @@
+{
+  "source_commit": "adb953d173ffe2f0d568a5986bcb607a8953d0f8",
+  "retained_current_manifest": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 6310,
+  "tracked_directory_before_bytes": 199860520,
+  "registry_sha256": "5fc8f5288549b1204d4be8ab1c6b83be2e65aadc51dfa694e654e359f9e2716a",
+  "closed_free_phase_iterations": {
+    "removed_count": 8,
+    "original_bytes": 48161,
+    "registry": "results/source_receipts/archived_free_phase_iterations_with_retained_points_4f20805d.json",
+    "registry_bytes": 2969,
+    "registry_sha256": "4838cf949c0f7d4d1cb398ed736f446557e718f71b8d082328a90f18b229e83d",
+    "donor_commit": "adb953d173ffe2f0d568a5986bcb607a8953d0f8"
+  }
+}
