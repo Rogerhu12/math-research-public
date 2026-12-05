@@ -1,0 +1,20 @@
+{
+  "original_source": "results/runs/47522775808/extension-1-a60-existing-minimum-original-chord-geometric-rank-and-source-work/output/actual_minimum_released_chord.json",
+  "original_rules": "results/runs/47455070554/extension-1-fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5/output/exact_field_material_work.json",
+  "physical_x_sha256": "43953d5206851b75ac7e3cf9e00d1157fabf9bef55c9a85d0d9838756ca76686",
+  "chord_norm": 0.703445970847181,
+  "phase_mesh_path": "topics/visible-flex-held-10pct/scripts/resume_a1252693/geometry/phase_mesh.py",
+  "phase_mesh_sha256": "de7b1da10738453b1d788d6cbfe2381fc60d339ff11b13b8a379a47f4d0242c1",
+  "source_sha256": {
+    "scripts/a60_phase_seed_fourier_derivatives_on_original_source_domain_4f20805d.py": "5831cbee0e269fc1d293774663503923e847586365c56a66ab8889ecb0262f4e",
+    "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/fold_a60_actual_material_chord_center_4f20805d.py": "5a238cf4fa8610caf98637cbf543572bc59cbb43cbd33eee46b4aed89cb27567",
+    "scripts/fold_a60_material_chord_physical_rank_4f20805d.py": "56fd4e6cd5cb940713c6e5a3ef8fff5923c8f3f29a426c66c13b3a98ffa825fa",
+    "results/runs/47522775808/extension-1-a60-existing-minimum-original-chord-geometric-rank-and-source-work/output/actual_minimum_released_chord.json": "9e90367388f2dd34ce26f50d7ffffde6a2956ad10969f7461c1a3f8a279808af",
+    "results/runs/47455070554/extension-1-fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5/output/exact_field_material_work.json": "0ee5760f953051bf9e24d7357b92f30bb7542699304a004046ae42fd75306f3e"
+  }
+}
