@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [两次空间旋转严格闭合七谐非平面纬线](results/R939-two-finite-rotations-give-nonplanar-closed-material-latitudes-and-reduce-one-complete-sphere-metric-to-six-spatial-velocities.md)。实体的六个体速度给出完整首型，单纬两张 Loewner 行列式的最高次数为 28，真两极弦的一阶变化也是同一体速度的积分。
+
 - [固定两硬领的全空间直径映射](results/R938-a-convex-barrier-fixes-both-hard-collars-and-controls-the-diameter-of-an-entire-spatial-immersion.md) 给出对称多面体直径、真实二形、正定 Jacobian 与全两点法管转移的显式界。
 
 - [Bishop双极真实末弦的有向证明及四个非圆截面方向](notes/2026-12-05-47469337657-the-continued-bishop-sphere-has-a-certified-endpoint-chord-and-rejects-all-four-noncircular-section-directions.md)；[四次真正改变九帧世界与材料的全幅结果](notes/2026-12-05-47470446835-four-actual-ambient-shape-and-material-changes-improve-the-whole-bishop-sphere-tensor-while-retaining-the-spatial-budgets.md)，新完整误差 $.25570/.25595$，曲率 $1.07419/1.07394$，两侧球未见实穿。
