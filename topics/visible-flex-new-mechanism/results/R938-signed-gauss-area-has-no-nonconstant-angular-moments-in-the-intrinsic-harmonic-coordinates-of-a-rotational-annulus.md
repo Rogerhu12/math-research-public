@@ -88,3 +88,38 @@ $$
  \frac{\big(K-G(t)|\nabla_I t|^2\big)^2}{|\nabla_I t|^2}\,dA.
 $$
 This follows from $|\nabla_I t|^2=e^{-2h}$. Thus the right side can be measured using the exact capacity potential and the shape two-jet alone. No angular inverse is required to evaluate it. If $\delta$ is $2\sqrt2 C_T$ times its square root, the actual relative Gram error against the explicit rotational reference $e^{2\bar h(t)}(dt^2+da^2)$ on the annulus is at most $e^{2\delta}-1$. For a preselected conformal profile $h_*(t)$, add $\|\bar h-h_*\|_\infty$ to $\delta$. This bound uses the true potential, a regular conformal annulus, and the stated boundary signs. Replacing the potential, its gradient, and the integrals by finite Ritz fields produces a numerical objective. A proof for a particular approximate field additionally needs their errors and the registrations at both physical hard openings.
+
+## A fixed reference for every member of a family
+
+Fix a rotational reference $e^{2H(s)}(ds^2+du^2)$, $0\le s\le T_*$, and set $\alpha=T_*/T$. Its boundary radii are $P_i=e^{H(s_i)}$, $s_0=0$, $s_1=T_*$. Use the comparison $G(t)=-\alpha^2 H''(\alpha t)$ in the preceding integral and call its value $R_*$. Write $d=2\sqrt2 C_T\sqrt{R_*}$ and let $L_i$ be the two physical perimeters. Then
+$$
+ \|h-H(\alpha t)\|_\infty\le
+ D=d+\max_i\left|\log\frac{L_i}{2\pi P_i}\right|
+ +\min(d,d^2/2)+\frac{T^{3/2}}{4\sqrt{6\pi}}\sqrt{R_*}.
+$$
+Indeed the mean-zero function $h_i-\bar h_i$ takes values in $[-d,d]$. Convexity of the exponential bounds its mean exponential between $1$ and $\cosh d\le e^{d^2/2}$, also at most $e^d$. Since $L_i=2\pi e^{\bar h_i}\operatorname{mean}(e^{h_i-\bar h_i})$, this bounds the endpoint deviations of the angular mean. Its interior deviation $b=\bar h-H(\alpha t)$ satisfies $-b''=\bar F-G$. The $L^2(0,T)$ norm of the Dirichlet Green kernel at $t$ is $t(T-t)/\sqrt{3T}$. The forcing has norm at most $\sqrt{R_*/(2\pi)}$. Adding the affine interpolation of the endpoint values and the angular deviation proves the estimate. In coordinates $(s,u)=(\alpha t,a)$ the absolute log of each relative Gram eigenvalue is at most $2D+2|\log \alpha|$.
+
+With $v=t/T$ and $b_0=|\nabla_I v|^2$, the same residual reads
+$$
+ R_*=\frac{1}{T^2}\int_X b_0
+ \left[\frac K{b_0}+T_*^2H''(T_*v)\right]^2dA .
+$$
+The function evaluated at $v$ is fixed throughout the family. This formula requires a single true capacity solution. It applies to a common preselected reference at all times, including changes in the physical conformal modulus. In physical reference arclength $\ell$, $H''=-K_*P^2$ at the matching reference conformal latitude.
+
+## Restoring the material on genuine open collars
+
+Suppose the hard donors and the reference have the same metric on a positive-width collar of each opening, including $L_i=2\pi P_i$. Use an orientation in which the two boundary lifts $U_i(a)$ of the native material angle have degree one. The physical arclength identity gives $l_i=U_i'=e^{h_i}/P_i$. Put $\eta=e^{2d}-1$. Each $|l_i-1|\le\eta$. Write $U_i(a)=a+\delta_i+\xi_i(a)$ with $\xi_i$ of zero mean. The oscillation bound on the circle gives $\|\xi_i\|_\infty\le\pi\eta$. The relative lift $\Delta=\delta_1-\delta_0$ is chosen modulo $2\pi$ among the allowed registrations. It is a measured datum if both material origins are prescribed.
+
+For every arbitrarily small $\epsilon>0$ the exact native material coordinates on some open collar at each end extend to a global material chart $(s,u)=H_{\rm mat}(t,a)$ satisfying
+$$
+ \|DH_{\rm mat}-{\rm Id}\|_{\rm op}
+ \le t_0=|\alpha-1|+\eta+\frac{15}{8T}(|\Delta|+2\pi\eta)
+ +4(|\alpha-1|+\eta)+\epsilon .
+$$
+Here and below $\epsilon$ can absorb all errors vanishing with the chosen collar width. First put $s=\alpha t$ and $u=(1-\sigma)U_0+\sigma U_1$ with $\sigma=10y^3-15y^4+6y^5$, $y=t/T$. These functions match both boundary positions pointwise. The angular derivative is a convex combination of the $l_i$, and $\sigma'$ vanishes at both ends. In the actual hard coordinates $H_i=(s_{\rm hard},u_{\rm hard})$, the derivative on the rim is $l_i\,{\rm Id}$ by conformity and boundary orthogonality. It follows that the discrepancy $E_i=H_i-(s,u)$ vanishes on the entire rim and its only nonzero first derivative there is $\partial_t(E_i)_1=l_i-\alpha$. On a strip of width $w$, uniform continuity of the first derivatives gives $\|DE_i\|\le|\alpha-1|+\eta+o(1)$ and $|E_i|\le w(|\alpha-1|+\eta+o(1))$. Add $\chi E_i$ to the chart using a smooth cutoff equal to one on the first quarter strip, zero outside the strip, with $|\chi'|\le3/w$. The two disjoint corrections give the stated bound. This construction permits choosing a sufficiently short positive strip. For a preassigned full width one may use measured bounds on $E_i,DE_i$ throughout that width instead.
+
+If $t_0<1$, the coordinate map is regular, has degree one by the boundary correspondence, and is a global diffeomorphism of the annuli. On both short collars it is the exact material chart. Since $H_{\rm mat}^{\,1}-\alpha t$ tends uniformly to zero with $w$, smoothness of $H$ gives $|h-H(H_{\rm mat}^{\,1})|\le D+\epsilon$. The actual log-Gram error in the restored material chart is therefore at most
+$$
+ 2(D+\epsilon)-2\log(1-t_0).
+$$
+The physical hard embeddings and their two-jets agree on true open strips. A particular numerical claim needs validated bounds for the true capacity solution, for $R_*$ and for the allowed phase. For a continuous family one may choose the lifts continuously and take a common positive strip when the hard coordinates and the stated derivative-continuity estimates hold uniformly in the family.
