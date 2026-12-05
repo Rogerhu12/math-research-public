@@ -5565,6 +5565,14 @@
       "producer_script": "contact_H080_fixed_free_natural_A_phase633_4f20805d.py"
     },
     {
+      "path": "results/runs/47468647546/extension-1-contact-H080-sync-return310-measured3584-first-1024-source/run.json",
+      "bytes": 5650,
+      "sha256": "8ca4566af4cbd9ac29fc77b0f09e6ca8c6db3114f63aead0f7e8e7f087b7d2af",
+      "git_blob": "c78d77c5e58a9fc2da0771a9abc64c6e23ccade9",
+      "source_commit": "3dad53e32a6b593a8d3bdc28dd44b24cb40048da",
+      "producer_script": "contact_H080_sync3584_pressure_angular1024_4f20805d.py"
+    },
+    {
       "path": "results/runs/47469652850/extension-1-contact-H080-fixed-free-out50-actual633-to837-same-phase-finer-pads-kp256/run.json",
       "bytes": 4781,
       "sha256": "974571fa123e3c19256e5803ccd934dfd35af9a99259e8056da27ceb78480fa7",
@@ -5797,12 +5805,28 @@
       "producer_script": "archive_old_owned_run_manifests_4f20805d.py"
     },
     {
+      "path": "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/run.json",
+      "bytes": 26751,
+      "sha256": "14344d7ff29a9b20f459b7741d67c7989614b428b6b5daf626c3809b9d439947",
+      "git_blob": "6095e8b2bc5892ea5235f13fd3a7ed1e44580dd5",
+      "source_commit": "3dad53e32a6b593a8d3bdc28dd44b24cb40048da",
+      "producer_script": "contact_H080_fixed_free50_measured_phase_K16_K20_4f20805d.py"
+    },
+    {
       "path": "results/runs/47494052375/extension-1-contact-H060-soft-sync-first-return-after-actual10-own15-low-search/run.json",
       "bytes": 2296,
       "sha256": "0315f7763dc08a8d497cb0f502f123849256280cee3ea9a5ceef8ff0b9f60554",
       "git_blob": "53e13042ae314d7481769d3a4c3b2bbfec375463",
       "source_commit": "5b172801ef3d16d612e211a2427a7bfa20eefbfb",
       "producer_script": "contact_H060_soft_sync_actual15_low_material_search_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/run.json",
+      "bytes": 182533,
+      "sha256": "f93450d4b343168d95cdaae3003145d2369b0b4dd59e76fd4ce525929a48880c",
+      "git_blob": "2bc89098d97c509ce6aa808bec95d07e9a197725",
+      "source_commit": "3dad53e32a6b593a8d3bdc28dd44b24cb40048da",
+      "producer_script": "amplitude_H080_return135_measured_face_and_actual_tail_4f20805d.py"
     }
   ]
 }

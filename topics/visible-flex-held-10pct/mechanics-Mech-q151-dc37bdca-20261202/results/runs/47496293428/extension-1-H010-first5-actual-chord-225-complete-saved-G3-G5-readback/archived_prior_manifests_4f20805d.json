@@ -1,0 +1,8 @@
+{
+  "source_commit": "3dad53e32a6b593a8d3bdc28dd44b24cb40048da",
+  "retained_current_manifest": "results/runs/47496293428/extension-1-H010-first5-actual-chord-225-complete-saved-G3-G5-readback/run.json",
+  "selected_count": 3,
+  "removed_original_bytes": 214934,
+  "tracked_directory_before_bytes": 199508888,
+  "registry_sha256": "163722add20b25c4983b1900a482e25ae81fd13a1b67de5a8659a8f49e7499e1"
+}
