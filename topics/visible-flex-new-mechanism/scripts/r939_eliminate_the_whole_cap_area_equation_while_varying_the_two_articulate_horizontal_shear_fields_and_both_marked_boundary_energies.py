@@ -2,6 +2,7 @@
 import numpy as np
 from scipy.linalg import eigh
 from scipy.optimize import linprog
+import r939_prescribe_strictly_positive_physical_height_speeds_on_each_curvature_budget_and_eliminate_one_true_area_constraint as speeds
 import r939_apply_two_global_triangular_horizontal_shears_to_the_actual_area_balanced_spindle_and_differentiate_its_full_principal_forms as shape
 import r939_step_the_true_horizontal_sections_of_the_entire_spindle_motion_while_preserving_the_marked_caps_and_measuring_every_area_and_boundary_energy as horizontal
 
@@ -12,31 +13,34 @@ class Stage:
         g=horizontal.fitting.shifted_reference(m,j)
         self.white=np.linalg.inv(np.linalg.cholesky(g))
         self.band=shape.schedule(self.s)
+        self.speed=speeds.PositiveHeight(F['X'][:,2],op['speed_grid'])
+        self.sh=(2,len(op['z_grid'])-2,len(op['horizontal_grid'])-2)
+        self.nphys=int(np.prod(self.sh))
 
     def read(self,controls,derivatives=False,old=False):
         C=np.tensordot(self.band,controls,axes=1);F=self.F;m=self.m
-        V=shape.Shear(F,C,self.op['z_grid'],self.op['horizontal_grid']);base=V.Y
-        lo,hi=self.op['window']
-        root=shape.balanced.Vertical(base,m.w,m.area0,lo,hi);d=root.root(self.op['bracket'])
-        Y=shape.transform_vertical(base,d,lo,hi);den=np.sqrt(np.linalg.det(Y['G']))
+        V=shape.Shear(F,C[:self.nphys].reshape(self.sh),self.op['z_grid'],self.op['horizontal_grid']);base=V.Y
+        d,positive=self.speed.coefficients(base,C[self.nphys:],m.w,m.area0)
+        Y=self.speed.apply(base,positive);den=np.sqrt(np.linalg.det(Y['G']))
         mu,e=np.linalg.eigh(self.white@Y['G']@self.white.transpose(0,2,1))
         vr=self.white.transpose(0,2,1)@e
         A=(den[:,None,None]*Y['inv']).reshape(-1,m.nq,2,2).mean(axis=1)
-        if old and abs(d)<1e-12:
+        if old and abs(d)<1e-12 and not np.any(C):
             U,L,pot,stream,flux=[F[k] for k in ('upper','lower','primal','stream','flux')]
         else:
             U,L,pot,stream,flux,_=m.solve(A,F['hard_trace'])
         pairs=[eigh(L,m.U0),eigh(m.L0,U)]
         high=np.max(abs(Y['K']),axis=1);gn=np.max(abs(np.log(mu)),axis=1)
-        rec=dict(step=self.j,correction=d,area_ratio=float(m.w@den/m.area0),gram=float(abs(mu-1).max()),log_gram=float(gn.max()),
+        rec=dict(step=self.j,correction=d,cap_shift=float(self.speed.m@(positive-1)),min_speed=float(min(1.,positive.min())),area_ratio=float(m.w@den/m.area0),gram=float(abs(mu-1).max()),log_gram=float(gn.max()),
                  peak_curvature=float(high.max()),energy=[float(v[0][-1]) for v in pairs])
         rows=[]
         if derivatives:
-            ww,wp,wpp=shape.balanced.window(base['X'][:,2],lo,hi)
-            tz=base['T'][:,:,2];wT=wp[:,None]*tz
-            wH=wp[:,None,None]*base['acc'][:,:,:,2]+wpp[:,None,None]*tz[:,:,None]*tz[:,None,:]
+            tz=base['T'][:,:,2]
             S=(m.w*den)[:,None,None]*(Y['inv']@Y['T'])
-            area_s=V.pull(S);area_d=root.derivative(d);height_row=-area_s/area_d
+            area_q=self.speed.pull(S,tz,positive);area_d=area_q.sum()
+            area_gradient=np.r_[V.pull(S).ravel(),area_q]
+            def eliminate(horizontal,vertical):
+                return np.r_[horizontal.ravel(),vertical]-(vertical.sum()/area_d)*area_gradient
             gp=m.gradient(pot);gd=m.gradient(stream);gd[:,1]+=flux
             for side,(lam,vv) in enumerate(pairs):
                 for ratio,v in zip(lam[-3:],vv[:,-3:].T):
@@ -44,7 +48,7 @@ class Stage:
                     p=np.einsum('nij,nj->ni',Y['inv'],g)
                     S=(m.w*den)[:,None,None]*(np.einsum('ni,ni->n',g,p)[:,None,None]*(Y['inv']@Y['T'])
                                              -2*p[:,:,None]*np.einsum('ni,nij->nj',p,Y['T'])[:,None,:])
-                    value=(V.pull(S)+np.sum(S[:,:,2]*wT)*height_row)*(-ratio if side else -1)
+                    value=eliminate(V.pull(S),self.speed.pull(S,tz,positive))*(-ratio if side else -1)
                     rows.append((0,ratio-1,value))
             for kind,values in ((1,high),(2,gn)):
                 order=np.argsort(values)[::-1];X=Y['X'];azi=np.arctan2(X[:,1],X[:,0])
@@ -54,16 +58,16 @@ class Stage:
                     for k in (0,1):
                         if kind==1:
                             kap=Y['K'][j,k];sg=1 if kap>=0 else -1
-                            slope=shape.height_bend(Y,j,k,wT,wH)
-                            grad=self.r*sg*(V.bend(Y,j,k)+slope*height_row)
+                            vertical=self.speed.bend(Y,base,j,k,positive)
+                            grad=self.r*sg*eliminate(V.bend(Y,j,k),vertical)
                             rows.append((1,self.r*abs(kap)-1,grad))
                         else:
                             val=mu[j,k];v=vr[j,:,k];sg=1 if val>=1 else -1
-                            slope=2*(v@Y['T'][j,:,2])*(v@wT[j])
-                            rows.append((2,sg*np.log(val),sg*(V.metric(Y,j,v)+slope*height_row)/val))
+                            vertical=2*(v@Y['T'][j,:,2])*(v@tz[j])*positive*self.speed.B[j]
+                            rows.append((2,sg*np.log(val),sg*eliminate(V.metric(Y,j,v),vertical)/val))
             # Protect terminal pole separation directly in the finite physical evaluation.
             rec['area_height_derivative']=float(area_d)
-        return rec,rows,Y,(U,L,pot,stream,flux)
+        return rec,rows,Y,(U,L,pot,stream,flux),area_gradient if derivatives else None
 
 
 def components(records,r):
