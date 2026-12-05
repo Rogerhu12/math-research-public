@@ -1,0 +1,19 @@
+{
+  "source": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source",
+  "producer": "47484218549/1/H010-out160-actual-iteration65-mapped-current-source/15918909438/6e06cc3c2dde11d37c2cc387b28fad06902733e83d728fe35ca7b814b08c920e",
+  "zip_bytes": 486937621,
+  "source_commit": "c1f5c5077c5cb6a1dbeb627e75f7c22077c9d932",
+  "manifest": {
+    "bytes": 127268,
+    "git_blob_sha1": "83145ec76ad6a0680c780921e6d90a9dd4f7cd59"
+  },
+  "files": {
+    "phase_history.csv": "b59101975618f2c0dc91e8f938b46433ed463835f737bea905117394c2bdad6d",
+    "history_identity.json": "e9d31d69151a525811532fd6babf945fb216a3bcfa8bd03b86cb42608d84da4a",
+    "points/cycle_032/point_result.json": "bd2d32e417baa7c5706edc0933795bd9bf47db6d300dafd02b21f3d35bfea5ae",
+    "points/cycle_032/progress.json": "1775aacd89b4a159a825c655e07117aa19684f0db9560b31429d2b6c55b284e4",
+    "points/cycle_033/point_result.json": "fd97d3467d1154d433a6ef2de4436e25a970c92147ba254c8ad84765cfb62833",
+    "points/cycle_033/progress.json": "04bc68189b57a4c468a504ecb6422eb28fdaf7dc4a6625d88d1252ceb61b4ffe",
+    "points/cycle_033/corrector_resume_cache.json": "b31c59838e93772e23840623aac262b2192c272a4c261525909700f90aa3d4e3"
+  }
+}
