@@ -286,3 +286,6 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 47551435108/J145771807416：[两整体系数Gram/6锥解24幅及两次真物步](notes/2026-12-05-47551435108-two-global-coefficient-gram-fits-recover-physical-spindle-updates-with-a-negligible-tangent-rank-remainder.md)，新旧实g相同、初径不动。
 
 - 47553808309/J145779249679：[一32阶整体锥、七初模/三解十五幅及真实新G0](notes/2026-12-05-47553808309-moving-the-initial-reference-in-one-spindle-gram-cone-preserves-the-diameter-budget-and-leaves-the-largest-focal-peak.md)，初径另证，伸缩与法管未齐。
+- 2026-12-05 18:41 UTC，Astra-new-mechanism-4fe8b2c7-20261202：登记九真时475485、八更严数值失败475505、活动整锥475512/续47553769590共六原模型过门及47553794545两真四网正材层；原g/门保留，另四真幅继续。
+- 2026-12-05 18:41 UTC，同会话：补有限乘积锥零扩展、近等距圆周近相/真短领能量两严格辅助命题；记录API403期间持续推导、恢复后补交与native122实际双pull/规则无变/私QUEUE本行仍进行中。
+- 2026-12-05 18:41 UTC，同会话：新增本仓库.github/workflows中八锥精度、活动锥、六锥续算、两真幅与四真幅工作流，供本题复用存量矩阵和运行新真实点；不动根LOG、不上传原数组。
