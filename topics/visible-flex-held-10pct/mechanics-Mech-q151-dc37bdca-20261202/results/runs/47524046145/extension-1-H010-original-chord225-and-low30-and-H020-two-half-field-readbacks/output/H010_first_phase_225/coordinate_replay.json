@@ -1,0 +1,58 @@
+{
+  "per_input_identity": {
+    "plan": true,
+    "parent": true,
+    "end": true,
+    "rules": true,
+    "chord_parent_work": true,
+    "canonical_reference": true,
+    "contract": true,
+    "field_parent": true,
+    "controls": true,
+    "original_two_endpoint_correction": true
+  },
+  "measured_correction_sha256": "8ed9155c62dab48f912de2b23eb63cb79fefdbec094c792eabfe7f6d06f7a45b",
+  "original_correction_sha256": "0c28b2aed86d5aa8602d596142c563a79df6b2bfc0e60c782d4a745e62c31e81",
+  "archived_rhs_lift_sha256": "8ed9155c62dab48f912de2b23eb63cb79fefdbec094c792eabfe7f6d06f7a45b",
+  "exact_lift_recovered": false,
+  "original_eight_actions": [
+    7.072591168564766e-22,
+    3.009256840420538e-21,
+    -8.185888933249225e-19,
+    8.330440185842982e-20,
+    2.820621036059925e-20,
+    2.032879073410321e-18,
+    -0.0015158831684223373,
+    2.8529393466643566e-19
+  ],
+  "replay_eight_actions": [
+    6.184253359000163e-22,
+    2.545449460068337e-21,
+    -7.753065942765627e-19,
+    8.278652221960986e-20,
+    1.3588617303470138e-20,
+    1.6263032587282567e-19,
+    -0.0015158831684223373,
+    2.8529393466643566e-19
+  ],
+  "maximum_eight_action_difference": 1.870248747537495e-18,
+  "source_at_two_endpoints_eight_action_difference": 2.1830118117514183e-18,
+  "original_rigid_S_lift_norm": 7.990937408759605e-15,
+  "original_rhs_and_locally_reconstructed_lifts_difference": 0.0,
+  "field_witness_relative": [
+    5.682955087955863e-16,
+    5.835857496968349e-16,
+    6.224707427699045e-16,
+    7.48121163907472e-16,
+    2.3531657367988266e-16,
+    3.8329622110212657e-16
+  ],
+  "archived_matrix_replay": [
+    6.630823952127855e-16,
+    9.519557212928211e-16,
+    6.969774099742626e-16
+  ],
+  "original_G3_normalized_l2": 1.4940215654004854e-05,
+  "reconstructed_G3_normalized_l2": 1.4940215654004233e-05,
+  "archived_force_coordinate_definition": true
+}

@@ -1,0 +1,26 @@
+{
+  "run_id": 47501539093,
+  "job_id": 145616514929,
+  "case": "H010-first5-chord225-original-eight-controls-saved-source-readback",
+  "source": "75206bf3acbf4c3093140af24e9fc915ac34d7f5",
+  "archive_id": 15933489302,
+  "original_zip_sha256": "54a1289483af05cef1b90a437a89d526d930e007d263f9eb6d7e7697a623e5bf",
+  "members": {
+    "coordinate_replay.json": {
+      "bytes": 1857,
+      "sha256": "4cd3c7d54487c1a0155b73d93b785cf01ccdfdf0680ba6df2783ece832f2e7d4"
+    },
+    "first_phase_chord_result.json": {
+      "bytes": 22926,
+      "sha256": "d1b1e32f8cd08da347aaa3a4751bb28c645387859da5b36acd87963500c2b796"
+    }
+  },
+  "stationary": true,
+  "source_result_available": true,
+  "source_blocks_integrated": 0,
+  "field_sha256": "7e445c5c482f60931130caa8d647978c89300360afe9bff6996901010486bfcc",
+  "source_projected_inf": {
+    "G3": 3.0971894733126115e-06,
+    "G5_256": 3.0971894702602266e-06
+  }
+}
