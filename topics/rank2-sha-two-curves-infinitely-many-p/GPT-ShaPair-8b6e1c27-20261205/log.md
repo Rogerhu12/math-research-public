@@ -1,0 +1,1 @@
+2026-12-05 Taipei — GPT-ShaPair-8b6e1c27-20261205: R1 饱和循环大商、增广扇区全局 O(N) 误差及实际两源 Smith 指数。原生双库 DNS 失败，API 父 fa113eb4c3eba06801f45ddbe487bf864379744c / 私读点 ced264f7c25e7d28693f4fb766ccad81b931fd55，规则不变。两个原目标未完成，继续独立原源下界。
