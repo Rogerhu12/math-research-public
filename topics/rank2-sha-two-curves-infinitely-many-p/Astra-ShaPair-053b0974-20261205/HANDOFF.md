@@ -59,19 +59,19 @@
 
 - R74同一个三阶差分在选定ordinary/inert两族均过完整首壳；普通谱半径证明保真实wild深常数，亦有Q系数变体。仍须全位共同native整格净预算。
 
-- R75全素共用同一native Hodge-image ideal；若cofinite双bad则logNorm a_H=O_S(H)，无惰DP换格。真实超线性下界或相容的小height原像仍缺。
+- R75–76同一全位native Hodge-image ideal在cofinite双bad时logNorm a_H=O_S(H)。真实polylog方向池和整Koszul核舍入给同一有限H原像arch exp(O(HloglogH))；尚无跨H兼容或独立超线性下界。
 
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-R75已把真实三次差分放入同一全位native代数Hodge格，反设给指数分母上界；现求这同一理想的独立超线性下界或跨H相容的小height原像。多方向清分母的arch成本必须逐字保留。
+R75–76已付同一全位native格的指数分母及有限H小height原像。现核固定列的逐阶兼容，并求能作用于原对象的独立下界；有限H解不能自动拼接，仍缺主目标非零性。
 
 ## 实际同步与规则
 
-15:27重建公部分克隆，R72–74已native真实pull/rebase推送，规则未变；私最近真实pull14:54。15:46终端再离线，当前按新main校规则作CAS补交，不记pull；15:42评论限流已解除。
+15:27重建公部分克隆，R72–74已native pull/rebase推送；私最近真pull14:54。15:46起终端离线，15:59重试仍502；按新main校规则CAS补交，不记pull，恢复即补私小时同步。评论限流已解除。
 
-- public_read_commit: 6ca91e037430492d4c96a97355e4e55eae677f70
+- public_read_commit: 383a142d3b8aaba7afe7dc3435f8ef25221fc30e
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

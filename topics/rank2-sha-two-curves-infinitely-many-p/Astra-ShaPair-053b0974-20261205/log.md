@@ -113,6 +113,11 @@ original本地完整稿6.4KB经root/global两次独核；root已先取到全文�
 root/global全文核9.4KB原稿。真正ordinary operator谱半径由t-family及n!Stirling证明；分清单operator norm和spectral radius，Q_e的首cyclotomic pole、V的真实all-annulus mass0、同field Hodge frame均核。root补入global审过的normalized Gauss界及Q系数同阶变体，没有删wild项。R73已native一次推77d5ebce83a424bc0ddb134c0b72e37d4e2a8730，公读4ae13d1521b1d65bd1b8d7a42313f4a7f1868bb9；共享native状态恢复正常。R75式全位池稿正独审，不把局部R74直接当全局完成。
 
 
-### R75 全位同源native池（2026-12-05 15:51 UTC）
+### R75 全位同源native池（2026-12-05 15:49 UTC）
 
 root/global全文核10.2KB稿，逐核同field normalization、坏split列系数与det包含、a=p实际wild、tame idempotents、large-p graded消元。inert改明F0=Z0/Φ0是实际weighted投影；Wronskian/(Φ1/s)、三次缩圈、B(A)范数与p³常数均保，得到全p统一C log_p H而非未知C_p。补S0理想范数定义与N0≥2。R74已native推d91520289cd4f4d029686e7291fd9d34da76a725，公读a1a55f48bf456e1d0e268ebc8d0c766bf55dd51c。15:42三issue合报R71–74评论7440659265/7440659505/7440659762，限流解除；15:46终端再次离线，继续校新main规则CAS补交，不记作git pull。
+
+
+### R76 polylog池与同一有限解（2026-12-05 16:01 UTC）
+
+root全文核immutable e999f239bf2e8c4e5e91fef40aef9c8c825e242d，global已独审。模p²小范数乘积/Witt wild阶、CRT character Gram矩阵与smooth集合计数、每个地方真实source成员关系、S0指数成本、实际整核rounding均逐项核对。修正p>H+4处只能就原μ4不变target称unit source ideal，不扩大为整个jet格；结果仅有限H。R75已CAS发布9e0fc041f729e7b84bc99f6e1c29b6fce403954d。15:59 native再试502，私pull14:54到小时但未能执行；保留补同步任务，API读不冒称pull。

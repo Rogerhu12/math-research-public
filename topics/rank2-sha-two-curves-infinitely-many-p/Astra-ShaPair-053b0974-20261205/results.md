@@ -376,3 +376,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R75：所有素数共用一份真实 native Hodge-image 理想
 
 [完整证明](results/R75-one-all-place-native-hodge-image-ideal.md)。固定 disc6 代数参数/Hodge框与原section，使用同一 $L_H$；Cayley方向 $\alpha_a=1+iN_0a$、$0\le a\le H+4$ 的真实 $\Delta_{\gamma_a}^3$ 经 $N\alpha_a^{CH}$ 整化成global列。坏split列足够深而已在真正good-column像内；小p全tame与a=p真wild生成、大p逐graded消元均付。cofinite双usual无限时ordinary整除，inert首壳消零与统一缩圈估计给 $v_p(a_H)\le H/[p(p+1)]+C\log_p(2H)+C$，故 **同一全位理想** $\log N a_H=O_S(H)$。保所有p与真正Hodge multiplier，不再靠惰DP换格；尚缺这理想的独立超线性下界或相容小height原像，未完成目标。
+
+
+## R76：同一原 finite jet 的 polylog 方向池与小 global 原像
+
+[完整证明](results/R76-a-polylogarithmic-pool-and-small-global-preimages-of-the-original-jet.md)。固定 ray Gaussian 生成元范数至 $(3\log(2H+10))^{200}$；小范数乘积的模 $p^2$ 分离给每个大p的真实wild primitive，完整二维Gaussian方格上的character正交给tame失败素数每dyadic仅 $O(Q^{1/10})$。在同一R75 native格，ordinary/inert及这些稀疏失败处的真实半径成本总和仍 $O_S(H)$。固定坏位一并纳入后有同一整数 $a_H\le\exp(O_S(H))$，以及实际整原像，其全部arch系数 $\le\exp(O_S(H\log\log(3H)))$；证明用真实可交换列的整Koszul核舍入。四阶旋转只对原目标子格使用，不声称所有角色皆被覆盖。逐H有限解尚未兼容，亦未供原类非零。

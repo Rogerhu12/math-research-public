@@ -187,3 +187,8 @@ signed 中心值到原 GH 首壳的连接已付，三次真 norm-one difference 
 ### R75 后继续
 
 反设下完整global native Hodge-image理想已得O(H)对数范数。下一步针对同一理想证明独立超线性下界，或从同一实际整presentation构造跨H相容且高度足够小的全局原像。有限H逐次有解不等于相容全局解；当前每列Nα^{CH}带HlogH尺度，必须计入。正在核polylog候选池与真实Koszul核舍入，而不把单scalar gcd代整格。
+
+
+### R76 后继续
+
+polylog池给同一真实有限H整原像，分母指数、arch为exp(O(HloglogH))，两者属于同一解。现在需要使列本身与H无关并逐阶保持同一解，或直接对这个真实有限presentation给独立下界。跨H兼容不能从每H存在推得；即使兼容，仍须核任何全局代数化或零估定理的具体前件，不能仅凭subfactorial系数高度推主目标。

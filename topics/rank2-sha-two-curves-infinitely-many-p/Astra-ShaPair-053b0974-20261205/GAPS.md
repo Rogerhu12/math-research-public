@@ -568,3 +568,8 @@ I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordina
 ### R75 的同一全位上界与准确剩余量
 
 原Hodge source及全部矩阵已在一个O_{E,S0}格；ordinary/inert和非unit Gaussian方向均处理。目标失败确给logNorm a_H=O_S(H)，不是把惰p反演或另换DP lattice后的ordinary-part上界。还没有证明该理想超线性增长。列的arch高度O(HlogH)、global原像可否相容，以及由有限jet估计进入任何正式代数化/零估定理的全部前件，仍须独立付清。
+
+
+### R76 有限原像的准确界限
+
+变量方向池的全部素数预算及整kernel rounding已付，结果是每个H的真实affine解，非单个scalar gcd。但列仍带Nα^{CH}且解可随H改变；没有自动的逆极限紧性，也没有自动统一complex disk。全局独立下界及原usual非零性仍未证明。
