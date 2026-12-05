@@ -404,7 +404,7 @@ H150/.1去程5°，1.875°材料字典的K57→W1虽总能与矩差<.9%，膜能
 | .8 | 软同步 | 4.090 | 8.175 | 16.454 | [两点](../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .8 | 软自由 | 4.090 | 8.175 | 16.454 | [两点](../results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json) |
 
-同厚度的两极同步握法各自从自然A接到10°。表中软指每指弹簧为1 N/mm，降幅以同厚固定指距为分母。四者受持几何和球指法向接触模型相同。四个壁厚从薄到厚，弹簧退让对开口力与合矩的影响逐渐增大。
+同厚度的两极同步握法各自从自然A接到10°。表中软指每指弹簧为1 N/mm，降幅以同厚固定指距为分母。四组均为639个壳系数、七个极片控制、96×3072指垫积分、G5×512壳积分；同厚两场的自然矩阵及七控许可框一致。前三种壁厚两握法都取罚参数128 N/mm³，弹簧退让对开口力与合矩的影响随壁厚增大。.8 mm固定指距用256、软指用128 N/mm³，表中最后一行测得两项条件共同变化的响应。[.6 mm软指的源规则与指垫登记](../results/runs/47466863228/extension-1-contact-H060-soft-sync-fine-pads-from-natural-A-through-first-return/output/source_path_progress.json)
 
 | 壁厚 mm | 每指开口力，固定／软指 N | 降幅 % | 合矩，固定／软指 N·m | 降幅 % | 两条实际路径 |
 |---:|---:|---:|---:|---:|---|
@@ -412,6 +412,8 @@ H150/.1去程5°，1.875°材料字典的K57→W1虽总能与矩差<.9%，膜能
 | .4 | .107646 / .080653 | 25.08 | .00082241 / .00061874 | 24.77 | [固定](../results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) · [软指](../results/contact_H040_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .6 | .297485 / .156256 | 47.47 | .00228941 / .00121285 | 47.02 | [固定](../results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json) · [软指](../results/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json) |
 | .8 | .646574 / .218472 | 66.21 | .00499615 / .00170233 | 65.93 | [固定](../results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) · [软指](../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
+
+另在.8 mm固定指距、罚参数均为256 N/mm³的两条去程中，比较下极自由与两极同步。5°、10°、15°、20°、25°五个同角场，开口力、合矩、幅比的最大相对差（以同步场为分母）分别为.01438%、.01487%、.001563%。25°下极自由时，上极承担+.0821993 N·m；同步时上、下分担+.0420717、+.0401398 N·m。每指开口分别为4.465287、4.465929 N。[下极自由](../results/contact_H080_fixed_free_natural_A_actual25_unfinished30_4f20805d.json) · [两极同步](../results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json)
 
 ### 各级已测响应的原读数
 
