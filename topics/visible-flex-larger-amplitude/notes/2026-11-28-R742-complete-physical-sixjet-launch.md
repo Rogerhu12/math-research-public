@@ -45,7 +45,7 @@
 
 ## 2026-11-28 — 原run完整科学返回与发布异常恢复
 
-[run46143141044/1](https://github.com/Rogerhu12/math-research-public/actions/runs/46143141044)、job140973302848官方failure；其中完整科学步骤success，失败仅在随后发布器。root完整核取自身58582B job日志，SHA256 `7d5ce553e549ece84b3fc8e0c1f76437db67d4b8d6ff6ab2182d158cca9555eb`，明确报新notes目录不存在的FileNotFoundError，位置Path(note).write_bytes(report)。从原stdout的完整JSON行逐字取回[全部36194B报告](r742-actual-two-jet-46143141044-1.json)，SHA256 `3cc479b15a534f452958aa610e5f69801cb5bddbbe68f42947feb13f12bc0e03`、blob `03db7718d25602b56381457d8c7d0995e32305ac`，与代理提交的全报告逐字同。未重跑科学、未用别次run替它。
+[run46143141044/1](https://github.com/Rogerhu12/math-research-public/actions/runs/46143141044)、job140973302848官方failure；其中完整科学步骤success，失败仅在随后发布器。root完整核取自身58582B job日志，SHA256 `7d5ce553e549ece84b3fc8e0c1f76437db67d4b8d6ff6ab2182d158cca9555eb`，明确报新notes目录不存在的FileNotFoundError，位置Path(note).write_bytes(report)。从原stdout的完整JSON行逐字取回[全部36194B报告](https://github.com/Rogerhu12/math-research-public/blob/8aed8547012f692f227316ff7ea470af24fbb17f/topics/visible-flex-larger-amplitude/notes/r742-actual-two-jet-46143141044-1.json)，SHA256 `3cc479b15a534f452958aa610e5f69801cb5bddbbe68f42947feb13f12bc0e03`、blob `03db7718d25602b56381457d8c7d0995e32305ac`，与代理提交的全报告逐字同。未重跑科学、未用别次run替它。
 
 真实trigger `c6487109da3d44eb997e72acd3326f36bfa1da4f`，实际source/首次规则真pull `8b19d1313f7f7531aedc6e01bcfdb51ae0ad38da`。全部13原设计×三层×全A/B/末墙原域均完成；原二进制718679200B，SHA256 `1e557505cbe385163ad4fe33deeddb21bcab3007e5b1b615d3266cfed2a12d65`，未上传。完整科学输出和每层全部原极值/位置、实际参数保全报告。
 
