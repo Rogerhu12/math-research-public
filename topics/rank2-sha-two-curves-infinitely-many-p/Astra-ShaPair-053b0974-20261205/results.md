@@ -281,3 +281,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R97 补篇 — 八方向真同窗能量和physical像格
 
 [完整证明](results/R97-supplement-eight-rotation-energy-and-the-physical-index.md)。原weight1 crossed section的同H测度H⁻¹Σ|Rⁿh_n|²δ_(γⁿ)趋有全torus正密度的真Hecke谱，四次符号八维临界使最小原像平均能量趋∞。同一global格V_H∩ΣL_aV_H之log index为O(H^(9/8))，含全部𝔭^j和固定坏位；arch rescale仍O(H²)。原positive R81给真实target任前像分母liminf logD/(HlogH)≥2^-14。三量相容，未给净乘积公式矛盾。
+
+
+### R97 补篇 — 全惯处共用一条固定商线
+
+[完整证明](results/R97-supplement-one-global-quotient-line-and-its-exact-lattice-cost.md)。固定P(l)=((l1²+l2²)²+(l3²+l4²)²)+i((l5²+l6²)²+(l7²+l8²)²)在每个惯p的primitive Zp八向量上为unit。在源初值限t·v的完整330元jet中，只商掉k(v_a h0)这一条真实全局kernel线，允许各处修正C4而不要求同一代数t。中心化后的积分商格恰加一个cyclic因子；惯处指数floor(H/(p+1))，全位按[k:Q]归一精确½HlogH+O(H)。arch正阶能量不变。未构成全局兼容解析class或净预算矛盾。

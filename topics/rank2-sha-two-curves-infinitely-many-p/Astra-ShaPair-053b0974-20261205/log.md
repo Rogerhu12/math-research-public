@@ -419,3 +419,10 @@ R97主文已native推a2077e3267cb97ce26d9224e174412ade4a74dbe；一次非快进�
 b9e3d86e051536d84b0fb0f5174c9f0c3e75156c经root/global审核。根以原生git show读取R79真实connected-component spherical平均与(4)(5)，核一阶Cartan和完整circle密度；同H正测度截断保weight1归一。根补显式global I_H=V_H∩ΣL_aV_H定义，局部只用真实选列界同一index，8方向𝔭^j box collision保wild。正母R81 δ=2^-14不与负母R96 δ/3混。
 
 21:04公库重建并真实pull读99d7f649e4ae64df49af52d60762d96aeace845b，规则未变；R97 exact已native推a3ec6a7028598caec9369dffd7f82fb80eeda772，末pull读053a5f55df69510ae74a5dd4eac99e34fa578a32。21:03 API primary限流未重复请求，改用原生git保保存。
+
+
+### 2026-12-05 21:20 UTC — 固定一条商线及其真实积分费用
+
+root/global完整核e1b79cf1612d4ced463d6c23443ac9e1d7b2532e。P(l)在所有惯p单位用两次Fp二平方无零及1,i线性独立，不靠移动选kernel。源取完整jets且中心限t·v，再商v h0；v_(4e1)=1保证恰一cyclic因子。root明确全位权重[k_w:Qp]/[k:Q]，首Newton边与integral单位换标架保每j(p+1)系数恰价−j。它是quotient格费用，不替原target分母。
+
+R97八角能量/统一index已native推3977f1c904f809b5cf7e280ab9bf191b64d53ee1，末次真实pull读066f4f1364664a00305f7d454a9f78ca2212c325（21:18），规则不变。

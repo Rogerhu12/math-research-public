@@ -281,3 +281,8 @@ fixed-k cover equidistribution只逐k使用，未假设同一有限cover容纳�
 ### R97 八方向临界的四项费用
 
 真实weight1系数能量没有负微分的1/n；八维|θ|^-8给定性发散。O(H^(9/8))是单一physical joint image格指数，2^-14 HlogH为真实正target分母下界，O(H²)为固定arch rescale covolume。没有用其中任一项冒充另一个量，或由此推算principal成功频率。
+
+
+### R97 商一条formal kernel仍有高度
+
+h0在k[[z]]但非代数；每个finite jet的商是真k线，含常数的U_H才允许此商。非零中心的local修正成为同一quotient里的不同代表，不证明共同源的系数。整商格与中心化标准格相差的单个cyclic指数全位½HlogH，不能误称330倍，也不能删成O(1)。
