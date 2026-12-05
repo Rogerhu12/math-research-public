@@ -370,3 +370,6 @@ R99有限格类和有限Gaussian输出不提供原标签的有限状态编码；
 
 
 R99 relative tensor以a⊗b↦(a g(b))_g为准；global操作是1⊗τ，普通diagonal作用本已平凡。最大group algebra order作用在LT wild子层的整数格，须每一normalized中间trace整的different算式；已完整付。原三方向的house只控normalization坐标，非未分裂tensor order。有限compositum的partial trace除数prime-to-study-p，因此不重复计degree；全p误差O_p(1)仍不可作统一常数。
+
+
+R99 identity test以centered三个差分为准，真实反射距离是 $\log_\kappa\langle-219/137\rangle$，并保留其 $t_p$ 损失。总阶≥4仅为doublebad的必要条件。跨p和的局部分母精确保留不意味着它在全部bad时有非零分母；degree≤2也不使随导子增长的arch界变小。

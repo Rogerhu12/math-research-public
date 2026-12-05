@@ -30,19 +30,9 @@
 - R85每个原signed cell在反轴除点域全整、全复嵌入一致有界；R87同一原截面的signed两轴互反含全部Gauss相位。R88唯一trace-zero X在反轴完全整，bad恰全局整，非零时π分母精确j−1−v_pM′。其house/能量界、Gaussian常数校准及固定circle分布仍与bad兼容；不能换任意整原像或取振荡radial值作普通点值。
 - R90–94：同一完整负母Mellin与实际loc z同T阶；原usual有限恰M′非零，现对全部大Gaussian split p成立。R94整首项校准v([T^r]M)=v([T^r]B)只断首项。实际Qp connected线、旧Frob相位和全部annuli已付；原individual CM children非挠，裸Euler半径止于首壳。moving-p主分量非零仍缺。
 
-- R91固定逆保wild/nonunit；scalar图与外幂惯成本½HlogH、¼H²logH，裸D的Esplit成本≳HlogH。三者不可移作单列credit。
+- R91–98：完整负母/八方向物理像格、兼容global tuple、全部ordinary/inert annuli、四阶首壳及原leading squares已付。固定一线商、PF和真实Hankel仍保惯、nongenerator、wild及marker-split费用；方向credit不能替代同一目标列的全部分母。全χ μ=0、principal λ∈[4,48]及八fixed markers均不提供原principal非零。精确结论及范围在结果目录，不重做。
 
-- R92旧逆：joint/t0/E-Frob下usual∞恰全盘整；finite各p^k真simple pole价v(M′)−k+1。惰两槽浅位及全位净预算仍缺，nongenerator/wild/Esplit费用保留。
-
-- R93真两原行有J≤(ℓ+4)n+C共同满秩窗；individual CM logs秩二，首壳却共用m维空间，不给principal完整和非零。
-
-- R95同一十列physical像格及兼容global tuple的prefix den O(H^(5/4))，保wild/S及完整arch盘。原最小能量、两行Gram λ_min→∞但无速率；兼容仅O(1/H)额外。未付边界上界及固定arch O(H²)。
-
-- R96原两负母quadratic分量NV给任固定m方向真H-jet den≳(2^(-7-m)/3)HlogH，保原test。此nonprincipal费用不是usual成功p。
-
-- R97–98：八方向真实四阶像、全ordinary/inert annuli、native单列max和原numerator均已付，固定一线商及恢复PF仍保惯½HlogH成本。真Hankel与压缩det给同一代数数的方向收益和q>2H费用；fixed-rank全minor理想惯费用NHlogH，不推广initial或growing-rank。全χ μ=0，principal λ∈[4,48]；原V全ordinary盘解析恰真实W整除原Mellin乘积。八固定平方marker去nonhidden余商，hidden仍A⁴；依χ选marker不产一个全局整inverse。完整证明及量词见结果目录。
-
-- R99新原principal对象：两原单位商卷积V_j,c对应M137(ιT)M219(T)。无条件全大split p/全j/c，完整trace U_j/barπ^j取同一固定有限Gaussian集。二元integral Hermitian格、finite Heisenberg intertwiner、LT trace capture全证；exact树ΣW_child=(barπ+επ)W_j−εW_(j−1)，首层sum0。还须排除原product阶≥4；有限alphabet不当finite-state。新增原反射barW(c)=ηW(−219/(137c))，principal阶≥r恰每层tame纤维和w_j在Gaussian群环I^r；双bad给唯一整third primitive及同一Hecke树。I⁴精确检测为总和0及一至三次矩mod p^(j−1)为0，保原有限相位。每固定有理slope c=219t2/(137t1)，存在仅依slope的统一j周期使真实W_j(c)=0；这不是全units principal和。每p可一次选三个compatible wild方向，使实际mixed h≤3原函数全层house≪B(p−1)√N log^h(2N) j log²(j+2)；双bad时Gaussian整，保原Hecke。方向选择依p，不等于固定κ重复primitive或全局几何算子。所有大split p原principal series非零（R45/R49），但首导仍未知；原residue标签每层states≳p^(h/4)，真log标签跨H层states≳√H，均排finite-state捷径。actual relative tensor两个轴成本已分离：反轴恒j+O_p(1)；原product阶r>h时正轴0，r≤h时j+O_p(1)。同三global右Galois差分可实现每p mixed方向，完整finite compositum degree和arch sum保留；非零供给未获。
+- R99新原principal对象：两原单位商卷积V_j,c对应M137(ιT)M219(T)。无条件全大split p/全j/c，完整trace U_j/barπ^j取同一固定有限Gaussian集。二元integral Hermitian格、finite Heisenberg intertwiner、LT trace capture全证；exact树ΣW_child=(barπ+επ)W_j−εW_(j−1)，首层sum0。还须排除原product阶≥4；有限alphabet不当finite-state。新增原反射barW(c)=ηW(−219/(137c))，principal阶≥r恰每层tame纤维和w_j在Gaussian群环I^r；双bad给唯一整third primitive及同一Hecke树。I⁴精确检测为总和0及一至三次矩mod p^(j−1)为0，保原有限相位。每固定有理slope c=219t2/(137t1)，存在仅依slope的统一j周期使真实W_j(c)=0；这不是全units principal和。每p可一次选三个compatible wild方向，使实际mixed h≤3原函数全层house≪B(p−1)√N log^h(2N) j log²(j+2)；双bad时Gaussian整，保原Hecke。方向选择依p，不等于固定κ重复primitive或全局几何算子。所有大split p原principal series非零（R45/R49），但首导仍未知；原residue标签每层states≳p^(h/4)，真log标签跨H层states≳√H，均排finite-state捷径。actual relative tensor两个轴成本已分离：反轴恒j+O_p(1)；原product阶r>h时正轴0，r≤h时j+O_p(1)。同三global右Galois差分可实现每p mixed方向，完整finite compositum degree和arch sum保留；非零供给未获。新增一个真实centered第三原函数的identity坐标 z∈Q(i)：沿无界层有界分母恰原product阶≥4；r≤3时max双轴分母≥j−1−v首项−v_p(logκ〈−219/137〉)。finite-study坐标和仍在Q(i)，不同p分母互不抵消，消除了compositum degree但尚无bad时的非零/小高度矛盾。
 
 ## 当前路线与未付处
 
@@ -54,9 +44,9 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 ## 实际同步与规则
 
-23:08公库本会RAM副本实际fetch、新branch及pull读09a9d51b，原两规则未变且own交接一致。私库pull遇invalid index-pack，22:10的99491433仍为最近成功私pull；正重试更小partial clone。23:06 API primary限流，23:13终端再离线，证明先保全后补推。
+23:08公库本会RAM副本实际fetch、新branch及pull读09a9d51b，原两规则未变且own交接一致。私库pull遇invalid index-pack，22:10的99491433仍为最近成功私pull；正重试更小partial clone。23:06 API primary限流，23:13终端再离线；23:22 API恢复，relative tensor已推80d7fb9f。23:26原生probe仍502，继续恢复实际pull，不把API读取记作pull。
 
-- public_read_commit: acae11adade2988021ce8030ab043d3805d19435
+- public_read_commit: a7ba2bc55ce5960c681b3ce60f57191083a10406
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -495,3 +495,6 @@ R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alph
 
 
 R99 mixed方向虽能由同三global右Galois自同构实现，但真实relative tensor还保反轴j+O_p(1)成本，只有研究正轴是bad时0/非bad时j的实际增益。finite-compositum tensor与其degree随p集合/层变化。需要给这个实际对象相容的独立全局height或principal pairing，不能以坐标Gaussian整跳过非正规tensor order。
+
+
+原R99 relative tensor的分母可由一个identity Gaussian坐标检测，并可在有限study集合直接相加，不再需携带compositum的乘积degree。剩余是这一**实际**scalar在全部bad时的独立全局约束；Gaussian整与√N house本身相容，不能从已有上界推非零或principal成功。

@@ -381,3 +381,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R99 补篇 — 真relative tensor的两轴成本
 
 [完整证明](results/R99-supplement-the-two-local-costs-of-the-original-relative-tensor.md)。把原Gaussian w及其mixed primitive放回F_j⊗F_j的真实diagonal invariant，右因子三个global CM Galois自同构可同时实现每p所选方向。反轴tensor order清母数始终j+O_p(1)，由原primitive Fourier谱与LT trace ideal给下界、所有中间层normalized trace及group algebra整闭包给j+1上界；正轴étale故原阶r>h恰无母数，r≤h有j−1−v(C0A_r)到j−1的真价，r=h时精确。有限compositum的两次partial trace不损p费，各p成本出现一次，全部其它位整；总degree∏N、arch house按各p求和。Gaussian坐标整不等于tensor order整，亦无跨p统一O_p(1)。
+
+
+### R99 补充：一个 identity 坐标保留完整分母判据
+
+完整证明：[one identity coordinate](results/R99-supplement-one-identity-coordinate-for-the-full-denominator-test.md)。原三方向作centered归一后，唯一零均值第三原函数的identity值 $z_{p,j}\in\mathbf Q(i)$ 在任意无界层子列分母有界，当且仅当原product阶至少4。若阶≤3，两共轭p位的最大分母价至少 $j-1-v_\pi(C_0[T^r]P)-t_p$，其中 $t_p=v_p(\log_\kappa\langle-219/137\rangle)<\infty$。证明以无条件 $I^2$ 得模整数仿射函数，再用真实反射将两个指定坐标联系，未任选非原坐标代替identity。有限study集合的同一个Gaussian坐标和逐p精确保留分母，arch是原house之和，度数恒≤2；双bad时仍未取得独立非零或过小高度。
