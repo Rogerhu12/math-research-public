@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 
 function receive(p, d) {
@@ -143,7 +144,9 @@ function receive(p, d) {
 const base = process.argv[2] || '.';
 const p = JSON.parse(fs.readFileSync(path.join(base,'parameters/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json'),'utf8'));
 const d = Object.fromEntries(Object.entries(p.sources).map(([key,source])=>{
-  const raw = fs.readFileSync(path.join(base,source.path));
+  const file = path.join(base,source.path);
+  const raw = fs.existsSync(file) ? fs.readFileSync(file) :
+    execFileSync('git',['-C',base,'show',source.ref+':./'+source.path],{maxBuffer:100000});
   if (raw.length !== source.bytes || createHash('sha256').update(raw).digest('hex') !== source.sha256) throw Error('Changed '+source.path);
   return [key,JSON.parse(raw)];
 }));
