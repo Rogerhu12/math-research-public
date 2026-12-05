@@ -1,0 +1,8 @@
+{
+  "source_commit": "b9167d5a776c381bf5104b051380c814141573a0",
+  "retained_current_manifest": "results/runs/47533966593/extension-1-contact-H080-soft-free270-3011-actual4096-terminal-remaining8192-faces-spectrum/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 9808,
+  "tracked_directory_before_bytes": 199620458,
+  "registry_sha256": "1aded3ead35a947e4070e34c2166acbe75eaac3e6639e870f69d1514df552e3a"
+}

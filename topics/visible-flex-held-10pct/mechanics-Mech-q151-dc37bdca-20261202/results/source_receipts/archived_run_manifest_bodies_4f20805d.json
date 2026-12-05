@@ -6789,6 +6789,14 @@
       "producer_script": "read_H010_registered_73_control_plots_from_small_archive_4f20805d.py"
     },
     {
+      "path": "results/runs/47550075227/extension-1-H040-half0-actual-inner-and-outer-peaks-full-midpoint-space/run.json",
+      "bytes": 9808,
+      "sha256": "a243a8ee4360f18eab20650797f81c73ed0fba4166a5baade7b9d7ac85df91f7",
+      "git_blob": "0168821d93faff8ddafa3c0c04918840d1880326",
+      "source_commit": "b9167d5a776c381bf5104b051380c814141573a0",
+      "producer_script": "amplitude_H040_fixed_half0_two_surface_peaks_and_full_midpoint_border_4f20805d.py"
+    },
+    {
       "path": "results/runs/47550075227/extension-1-H060-half0-actual-exterior-peak-and-36-source-midpoints/run.json",
       "bytes": 6960,
       "sha256": "18651330bfae5eb5f5e6df47810540f32aaf4f41d231ada9dabd03aea55d23ae",
