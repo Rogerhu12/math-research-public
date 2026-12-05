@@ -1,0 +1,8 @@
+{
+  "source_commit": "f87eb55794a8bd525c23c121398f153dd5da1035",
+  "retained_current_manifest": "results/runs/47540123776/extension-1-H080-read-original-return135-through-last-measured-control/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 9157,
+  "tracked_directory_before_bytes": 198639609,
+  "registry_sha256": "810f73ec8aaeaa420426ec27f59a0f9bc39fc90519affbe9efd9ea3f1d9e23a6"
+}
