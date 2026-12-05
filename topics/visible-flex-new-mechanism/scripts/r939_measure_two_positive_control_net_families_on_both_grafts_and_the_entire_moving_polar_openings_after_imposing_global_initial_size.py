@@ -115,7 +115,12 @@ def main():
             item=dict(strength=reg,anchors=[],world=[],material=[])
             doc['families'].append(item);C=[]
             for i,(span,s) in enumerate(samples):
-                raw=model.net_fit(B,m,span,s,reg);rows,stats=cert.certify(raw,o['positive_floor']);C.append(rows)
+                if run==0:
+                    prev=read('gauge_partial','net'+str(i));rows=prev['controls'];raw=prev['raw'];stats=prev['cert']
+                    if not np.array_equal(m,prev['m']) or not np.array_equal(B.t,prev['knots']):raise ValueError('Saved horizontal certificate basis differs')
+                else:
+                    raw=model.net_fit(B,m,span,s,reg);rows,stats=cert.certify(raw,o['positive_floor'])
+                C.append(rows)
                 item['anchors'].append(dict(time=i/4,lowest=min(p[2] for p in stats),min_multiplier=min(p[1] for p in stats),
                     table=save(f'gauge-net-{run}-{i}.npz',controls=rows,raw=raw,cert=np.array(stats),knots=B.t,m=m)))
             C=np.stack(C);base={}
