@@ -1,0 +1,8 @@
+{
+  "source_commit": "b2327fbaee6072ed59f3e5f4607aa029f1e44b01",
+  "retained_current_manifest": "results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 12292,
+  "tracked_directory_before_bytes": 199210442,
+  "registry_sha256": "843920646ca3b584808471e5bd8906aefab43a1d8213949311aa144503e3041e"
+}

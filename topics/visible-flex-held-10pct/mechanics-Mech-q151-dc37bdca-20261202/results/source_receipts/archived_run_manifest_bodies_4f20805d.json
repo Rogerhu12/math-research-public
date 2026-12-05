@@ -6045,6 +6045,14 @@
       "producer_script": "amplitude_H080_return135_measured_face_and_actual_tail_4f20805d.py"
     },
     {
+      "path": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/run.json",
+      "bytes": 12292,
+      "sha256": "1037c4d7b577a38a5d4b7f97db7ea50dac8c44ed05aab00faf9cf6c112a752cf",
+      "git_blob": "4c7814980862232ff382151550afd3007ede11ea",
+      "source_commit": "b2327fbaee6072ed59f3e5f4607aa029f1e44b01",
+      "producer_script": "amplitude_H060_near_A_F2p5_same_control_corrections_4f20805d.py"
+    },
+    {
       "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/run.json",
       "bytes": 514937,
       "sha256": "0040e78bd74925a47fd1d36a81e7702fd3078b88b113ad0ee30de38e72d67997",
