@@ -133,6 +133,17 @@
       "retained_curve_sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265"
     },
     {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/restoration.json",
+      "bytes": 134311,
+      "sha256": "17abab81d7d331543a336ecac9c5b3a99a5ac592f22eea670de2dcb71e54566f",
+      "git_blob": "482d84004887c51c221f3cfa92472bd99dee10fb",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+      "retained_curve": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history.csv",
+      "retained_curve_sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265",
+      "kind": "hash_only_restoration_ledger"
+    },
+    {
       "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/path_summary.json",
       "bytes": 330355,
       "sha256": "180a555b27835e370df59608f2f0d81dca0a35718a1f7361b1e6733283249f25",
@@ -193,6 +204,17 @@
       "retained_curve_sha256": "321ae3351e858ac9da44426b1b2d5f5da861b70a01fa73ebe408ce3e09092741"
     },
     {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/restoration.json",
+      "bytes": 171920,
+      "sha256": "7d0a0f150bedeada52097fd20cd884daa34926a77d96f04eb9116eab091bca6d",
+      "git_blob": "960507a501e5b5c9f6d28ddc2cd457946f29846f",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+      "retained_curve": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/phase_history.csv",
+      "retained_curve_sha256": "321ae3351e858ac9da44426b1b2d5f5da861b70a01fa73ebe408ce3e09092741",
+      "kind": "hash_only_restoration_ledger"
+    },
+    {
       "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/path_summary.json",
       "bytes": 354723,
       "sha256": "688ec7325d4f8b93f2d45228ef50b38d2bc35a5d07244099ea4546da8354747f",
@@ -201,6 +223,17 @@
       "producer_script": "amplitude_actual_zero_face_history_4f20805d.py",
       "retained_curve": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
       "retained_curve_sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/restoration.json",
+      "bytes": 124254,
+      "sha256": "b41c609842b957924239903aa066a69c05d9f75fd138485f8a7c5c32a83ddbc6",
+      "git_blob": "11bdd80891bd07b21fb132d72237fb565eadceeb",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_actual_zero_face_history_4f20805d.py",
+      "retained_curve": "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv",
+      "retained_curve_sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff",
+      "kind": "hash_only_restoration_ledger"
     },
     {
       "path": "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/path_summary.json",
@@ -233,6 +266,17 @@
       "retained_curve_sha256": "1f2bb07b0ba793fd426c08071bceb29a0c06e69e261509e00054afdeb6082eee"
     },
     {
+      "path": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/restoration.json",
+      "bytes": 179928,
+      "sha256": "83d117fcd0c3768bb481a03383e3acbd289d895c9e87ed33e6daf13d303d38b2",
+      "git_blob": "423b5648f6b83dd4745e3b7927f2c2e429079cba",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_H060_fine_return135_actual_same_control_corrector_4f20805d.py",
+      "retained_curve": "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/phase_history.csv",
+      "retained_curve_sha256": "1f2bb07b0ba793fd426c08071bceb29a0c06e69e261509e00054afdeb6082eee",
+      "kind": "hash_only_restoration_ledger"
+    },
+    {
       "path": "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/path_summary.json",
       "bytes": 355657,
       "sha256": "0afbe28595f14acb79ed1515074b327edca9ee2e7a085927d09b2c90a7bba84e",
@@ -243,6 +287,49 @@
       "retained_curve_sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6"
     },
     {
+      "path": "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/restoration.json",
+      "bytes": 74501,
+      "sha256": "ae089dbc5798505fbfa5c0fb949a879b455a18b2fb2ecb7a7503689552d75e27",
+      "git_blob": "9c931cb0c45b8ae1234503446f22dff24fa8db02",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_actual_H020_H080_return_registered_source_4f20805d.py",
+      "retained_curve": "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/phase_history.csv",
+      "retained_curve_sha256": "a916cca9bb07a7e82946a25a4af578885e0d268c14810471e0c7370cd84e5808",
+      "kind": "hash_only_restoration_ledger"
+    },
+    {
+      "path": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/path_summary.json",
+      "bytes": 160172,
+      "sha256": "430add682e738fb30fa42ee6a24e1e041269e375e54ba0b6357a56414f38c5df",
+      "git_blob": "ab71f75ad31c055ff586f11c107d4de0d3f3be25",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py",
+      "retained_curve": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history.csv",
+      "retained_curve_sha256": "b59101975618f2c0dc91e8f938b46433ed463835f737bea905117394c2bdad6d"
+    },
+    {
+      "path": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/restoration.json",
+      "bytes": 61749,
+      "sha256": "e76a456ff3082930cbdf8c0545fd6160755448e71c9bf83c85d886acf42aacc2",
+      "git_blob": "7d1c4b96e35711194916338c3b2b4196cbb4b70f",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py",
+      "retained_curve": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history.csv",
+      "retained_curve_sha256": "b59101975618f2c0dc91e8f938b46433ed463835f737bea905117394c2bdad6d",
+      "kind": "hash_only_restoration_ledger"
+    },
+    {
+      "path": "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/restoration.json",
+      "bytes": 92338,
+      "sha256": "ffe11c174b892eca09a6a3bc18f293c2b696621c9d021b8cb9162b91b0d66919",
+      "git_blob": "4a1d63ef41474d44784162f7f9220a38d99bce19",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_H080_return135_measured_face_and_actual_tail_4f20805d.py",
+      "retained_curve": "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/phase_history.csv",
+      "retained_curve_sha256": "a916cca9bb07a7e82946a25a4af578885e0d268c14810471e0c7370cd84e5808",
+      "kind": "hash_only_restoration_ledger"
+    },
+    {
       "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/path_summary.json",
       "bytes": 706469,
       "sha256": "0f5db205c7d804f70ae66a55d11d659a6c74e7a9742ac8dabc71b8d99c7ce373",
@@ -251,6 +338,17 @@
       "producer_script": "amplitude_H060_fine_actual_return17p5_registered_source_4f20805d.py",
       "retained_curve": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history.csv",
       "retained_curve_sha256": "7d9620ddabb5a042b46839d1ee0bdd7ee7b47b64390acff7f4a2336781802948"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/restoration.json",
+      "bytes": 251607,
+      "sha256": "74dae4a11608bc2736be4efd92ddec9f668f636cc816918bd040f03e27acbb78",
+      "git_blob": "3b78832d9f3594b0677903505404f31ff8b81618",
+      "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+      "producer_script": "amplitude_H060_fine_actual_return17p5_registered_source_4f20805d.py",
+      "retained_curve": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history.csv",
+      "retained_curve_sha256": "7d9620ddabb5a042b46839d1ee0bdd7ee7b47b64390acff7f4a2336781802948",
+      "kind": "hash_only_restoration_ledger"
     }
   ]
 }

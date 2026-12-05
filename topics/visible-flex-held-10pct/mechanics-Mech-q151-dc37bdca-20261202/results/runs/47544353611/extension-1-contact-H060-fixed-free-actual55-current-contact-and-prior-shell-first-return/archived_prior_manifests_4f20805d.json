@@ -1,0 +1,17 @@
+{
+  "source_commit": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+  "retained_current_manifest": "results/runs/47544353611/extension-1-contact-H060-fixed-free-actual55-current-contact-and-prior-shell-first-return/run.json",
+  "selected_count": 3,
+  "removed_original_bytes": 4517,
+  "tracked_directory_before_bytes": 200839786,
+  "registry_sha256": "c3f9a31417c16fd2435475d2a3199debd1a1213a142709c850716f80df165f4d",
+  "prior_phase_summaries": {
+    "removed_count": 9,
+    "original_bytes": 1250780,
+    "registry": "results/source_receipts/archived_prior_phase_summaries_4f20805d.json",
+    "registry_bytes": 24890,
+    "registry_sha256": "7582df4f80e9ad196da387a44d0e15d18e302cf3dee7afd4a67401f104a8235f",
+    "original_source": "a81d6434bea51ccc063ac2ba1501bd1777f3ad1c",
+    "all_curve_bytes_retained": true
+  }
+}
