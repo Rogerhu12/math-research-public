@@ -39,6 +39,43 @@ The differences $N_k-N_l=(k-l)e$ are $p$-units. Lagrange interpolation at zero g
 
 The reduction does not itself yield a modular rank drop for a fixed matrix: the individual sampling indices are $k(p-1)/6$ in the coordinate $s^6$ and the common coefficients still require a global height analysis.
 
+## A nonzero shifted Hankel determinant for the actual window germ
+
+Write $H_m(s)=\sum_{j\ge0}d_{m,j}s^{6j}$. There are constants $C,c_1,c_2>0$, independent of $m$ and of the matrix size $h$, and positive real numbers $\rho_m\to \rho=(\Omega_\infty/f)^6$ such that, for $u=\lceil Ch\rceil$ and all sufficiently large $m,h$,
+$
+ e^{-c_1h^2}\ \le\
+ \rho_m^{\,hu+h(h-1)}
+ \left|\det(d_{m,u+i+j})_{0\le i,j<h}\right|
+ \ \le\ e^{c_2h\log(2h)} .
+$
+The determinant is nonzero and has a definite sign up to the fixed sign of the local density raised to $h$. Here is a proof for these actual coefficients, which include the primitive logarithm.
+
+First check the complex coordinate neighborhood uniformly. Put $V=t^2x$. Then $V^2(1-V)=17t^6$, $V(0)=1$, and $\varpi/dt=1/(3V-2)$. For $|t|\le1/6$, Rouché's theorem on $|V-1|=1/100$ selects a unique branch with $|V-1|<1/100$, since $(99/100)^2/100>17/6^6$. Consequently $|w'(t)-1|<1/25$. On the smaller disk $|t|\le1/7$, the truncated coordinate $s_m$ and its derivative converge uniformly to $w,w'$. Both maps, for large $m$, are univalent and their images contain the disk of radius $1/10$: a derivative uniformly close to one gives univalence on the convex disk, and Rouché on its boundary gives the image assertion. On compact subsets of $|s|<1/10$ the inverse $t_m(s)$ and $w(t_m(s))$ converge to $t(w)$ and $s$, respectively, together with derivatives.
+
+For $f=34\sqrt{-3}$ the nearest old polar lifts in the $w$ plane are the six unit multiples of $\Omega_\infty/f$, each carrying a nonzero residue of $Mg\varpi$ by R1139. All other polar lifts have modulus at least $\sqrt3$ times this radius, since every other nonzero Eisenstein integer has norm at least three. Here $\Omega_\infty$ denotes the chosen generator of the CM lattice $\Omega_\infty\mathcal O_K$. The identity $\sum_{0\ne\delta\in\mathcal O_K}|\delta|^{-6}=6\zeta_K(3)\le6\zeta(3)^2$ gives $|g_3(\mathcal O_K)|\le840\zeta(3)^2$ by the defining lattice sum. This bound and $g_3(\Omega_\infty\mathcal O_K)=-68$, give $|\Omega_\infty|<2$. Thus $|\Omega_\infty/f|<1/25$, well inside the preceding disk. By R1139, $\Omega_\infty^6$ and $f^6$ are both negative reals. One of the six nearest lifts is therefore $w_* = |\Omega_\infty/f|>0$. Put $\rho_m=s_m(t(w_*))^6$. It is positive and tends to $w_*^6=\rho$. The inverse-coordinate convergence and the fixed strict gap to the next polar orbit imply that in $Y=s^6/\rho_m$ the function $H_m$ has exactly one singularity in a disk $|Y|<R_0$ for some fixed $R_0>1$: it is the logarithmic singularity at $Y=1$. Choose $R_0$ sufficiently close to one once and for all.
+
+More explicitly, on the disk slit along $[1,R_0)$ use the analytic continuation from the origin. In the $s$ disk this corresponds to six disjoint radial slits; the origin branch of $A$ continues along the complement, and the resulting $H_m$ descends since it is $\mu_6$-invariant. Across the positive slit its jump divided by $2\pi i$ is, up to a fixed orientation sign,
+$
+ J_m(y)=r_*\,\frac{(d/ds)w(t_m(s))}{w(t_m(s))},\qquad
+ s=(\rho_m y)^{1/6},
+$
+where $r_*\ne0$ is the residue of $dA$ at $w_*$. This identity follows from the additive monodromy of a primitive of $Mg\varpi$. The function $J_m$ is real on the short positive slit, and it has a common strict sign and a uniform positive lower bound in absolute value on $[1,R]$ for some fixed $1<R<R_0$ and all large $m$. Indeed $r_*$ is real by the real model and the real polar point, and $w(t_m(s))$ and its $s$ derivative converge to $s$ and $1$ there. The continued functions $H_m$ on the outer circle $|Y|=R$, using both lateral values at the slit, are bounded uniformly. For example, subtract the local residue times the logarithm near each of the six separated poles in the $w$ disk; the residual holomorphic functions are bounded on the resulting fixed compact neighborhoods, and the coordinate changes converge there.
+
+Deforming the coefficient contour to that outer circle and the two sides of the slit gives, with $a=R^{-1}<1$,
+$
+ \rho_m^n d_{m,n}=\int_a^1 x^n W_m(x)\,dx+O(a^n),\qquad
+ W_m(x)=\pm J_m(1/x)/x .
+$
+The constants of the error are uniform in $m,n$. The small circle around the logarithmic branch point gives zero in the limiting contour. Change a common sign so that $W_m$ is positive, uniformly bounded away from zero on this interval. For a fixed $a<b<1$ and every polynomial $P(x)=\sum_{j<h}v_jx^j$ one has
+$
+ \int_b^1 |P(x)|^2dx\ge C_b^{-h}\sum_{j<h}|v_j|^2 .
+$
+For completeness, expand $P$ in the orthonormal shifted Legendre polynomials on $[b,1]$. The explicit binomial formula for the usual Legendre polynomial, followed by the fixed affine substitution, bounds the Euclidean norm of the monomial coefficient vector of the degree-$j$ orthonormal polynomial by $C'_b{}^{j+1}$. Cauchy–Schwarz and orthonormality yield the displayed estimate after increasing $C_b$.
+
+The least eigenvalue of the resulting signed integral Hankel matrix of shift $u$ is at least $c\,b^u C_b^{-h}$. The error matrix has operator norm at most $C' h a^u$. Choose the fixed shift constant $C$ so large that $C_b(a/b)^C<1$. The actual signed matrix is positive definite for all large $h$, and its least eigenvalue is at least half the preceding integral bound. Its largest eigenvalue is $O(h)$ by the same entry formula. The product of eigenvalues, followed by removal of the row and column factors $\rho_m$, proves both estimates.
+
+This provides a characteristic-zero nonsingularity witness independent of the study prime. The scaled determinant has logarithmic absolute value bounded below by $-O(h^2)$ for these shifts. In particular an archimedean saving of size $-c h^2\log h$ for a fixed $c>0$, available for a different discrete meromorphic moment matrix, cannot be assigned to this one.
+
 ## Sources
 
 - [R1139, the fixed unit, its contact and the differential of its logarithmic projection](../results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md).
