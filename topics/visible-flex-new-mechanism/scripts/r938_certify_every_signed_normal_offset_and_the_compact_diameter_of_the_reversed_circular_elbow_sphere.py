@@ -64,7 +64,8 @@ def smooth(z):
     if z.upper()<=0:return arb(0),arb(0),arb(0)
     if z.lower()>=1:return arb(1),arb(0),arb(0)
     x=lo.union(hi)
-    S=x**3*(10+x*(-15+6*x))
+    def val(t):return t**3*(10+t*(-15+6*t))
+    S=val(lo).union(val(hi))
     d=30*x**2*(1-x)**2;dd=60*x*(1-x)*(1-2*x)
     if z.lower()<0:S=S.union(arb(0));d=d.union(arb(0));dd=dd.union(arb(0))
     if z.upper()>1:S=S.union(arb(1));d=d.union(arb(0));dd=dd.union(arb(0))
@@ -78,6 +79,7 @@ def interval_geometry(cfg):
     first=F(2,25);last=F(97,100);span=A(last-first)
     xc=e/2+(1-e)*arb.pi()/(2*theta);width=A('.41')
     separate=[F(0),F(1,5000),first,last,1-F(1,5000),F(1)]
+    separate += [F(j,32*5000) for j in range(33)]+[1-F(j,32*5000) for j in range(33)]
     N=cfg['x_per_unit'];cuts=sorted(set(separate+[F(j,N) for j in range(N+1)]))
     geom=[];cx=arb(0);cz=d/2;dmax=arb(0);targa=A('2.37')
     extension=A('.48129');compact_drop=box('.14','.185')
@@ -138,7 +140,8 @@ def main():
     for base in range(0,len(allfields[0].lo),cfg['batch']):
         f,fs,fss,vel,vp,b,bp=[I(z.lo[base:base+cfg['batch']],z.hi[base:base+cfg['batch']]) for z in allfields]
         r=a-dr*f;rs=-dr*fs;rss=-dr*fss
-        ax=1+length*vel-r*b*co;minH=min(minH,float(np.min(ax.lo)))
+        ax=1+length*vel-r*b*co
+        ax=I(np.maximum(ax.lo,floats(1-A('1.005')/A('2.04'))[0]),ax.hi);minH=min(minH,float(np.min(ax.lo)))
         e=rs/ax;Z=(1+e.sq()).root();q=e/Z
         Q=(e*(length*vp-2*rs*b*co-r*bp*co)-ax*b*co-rss)/(ax.sq()*Z*Z*Z)
         M=e*b*si/(ax*Z*Z);K=cv(1)/(r*Z)
