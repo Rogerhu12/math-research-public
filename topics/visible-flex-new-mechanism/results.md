@@ -175,3 +175,5 @@
 - [A global triangular deformation of space changes the full material spindle cap anisotropy](results/R939-a-global-triangular-deformation-of-space-replaces-a-complete-marked-spindle-disk-by-another-realization-of-the-same-spherical-metric.md). Its determinant is a product of three positive scalar derivatives. The complete cap and an open collar move pointwise to the specified isometric spherical-metric model while the lower half-space is fixed.
 
 - [47522749133：九实体三层完整材料的工作下降未通过两独立布局](notes/2026-12-05-47522749133-full_positive_material_maps_on_nine_rolling_bodies_reduce_the_working_error_but_fail_the_two_independent_layouts.md)：工作2.3885→.9397，独网3.2742/4.9819比原更差；不报全域改善。全部575六迹/1004876点和24层保留art15934722811，接修复实体与覆盖每样条小格的网格。
+
+- [Fifteen actual spindle layouts and an independent sixteenth expose a remaining focal failure after the moving-middle step](notes/2026-12-05-47524013925-changing-the-three-saved-spindle-sections-reduces-the-metric-error-and-the-sixteenth-layout-detects-a-bending-excess.md).
