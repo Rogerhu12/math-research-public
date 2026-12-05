@@ -59,6 +59,18 @@ R1120同一Euler primitive在第二Gaussian中心失算术性，不能以多中�
 
 [R1137](results/R1137-four-torsion-centers-carry-the-same-original-cls-value.md) 同时给原四个中心 z=0,∞,1,1/9 的精确值，以及六个真实字符函数。全 orbit 或固定递推消元可同时杀原值，坐标缩放须付有限处成本。新的多中心方法必须构造同一个真正非有理解析 germ 的全局算术展开，或在 R1138 的整体和上给新约束，不能只重置各中心的积分常数。
 
+
+**完整 prime-order 第四位。** [R1140](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md) 已在固定 \(K=\mathbf Q(\sqrt{-3})\) 上给
+\[
+T_p=\sum_{u\in E[\bar\pi]\setminus O}\sum_{j=0}^3
+ \binom{p-1}{j}p^j(-pE_1^*(u))^{p-1-j}H_j(u),
+\quad
+H_j=\sum_Ac_AE_1^*(A)^jE_1^*(z-A)\in\mathbf Q(E).
+\]
+原完整 \(\kappa_p=D^{p-2}S(O)\) 模 \(p^4\) 为明确单位乘 \(T_p\)。须在任意界以上找 \(p\) 使 \(v_{\mathfrak p}T_p<4\)；不必再引入 \(p^4\) 阶点、Teich 常数或 moving-degree source。R1140 亦付 rank-two 归一的 prime-order 两位式。char-0 六最近点优势和另一素理想 trace 的 \(m-1\) 下界见 [de Rham note](notes/2026-12-05-global-de-rham-lift-and-its-height-cost.md)，它们仍未控制所需普通处估值。
+
+[R1139](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md) 给同一固定 \(U\in\mathbf Q(E)\)，\(D^p\log U=M\kappa_p\)，且 \(U-1\) 恰五阶、各极点至多二。新方向是其真正全部旧极点的 truncated-log/范数，而非新极点的替代 seed；总极重数1152不可省去。固定 torsion 值的 Fermat 非 Wieferich 是另一 tame 权，尚无转换。所有四中心 \(g\) 值为零已付，普通第一积分与 Euler 第二积分须区别。
+
 ## 五、原其它分支保持开启
 
 - **E137 proper及中央位。** R1086全部无进位中央平方根同一首位；原v_p(R_{p+1})=1须无穷p，两共振不抵消不等于某首位非零。R1087高权两生成元条件与原Sha[p∞]=0等价，较高Smith因子非原usual因子。
