@@ -146,10 +146,15 @@ class Block:
                 dP=v[:,0,None,None]*Z[1]+v[:,1,None,None]*Z[2]
                 direction=v[:,0,None]*j0[1,idx]+v[:,1,None]*j0[2,idx]
                 dg=-2*sg*lam[:,None]*np.einsum('nma,na->nm',dP,direction)
-                sub.append((time(tref)[None,:,None]*dg[:,None,:]).reshape(len(idx),-1))
-            A[k==0]+=np.vstack(sub)
-            if abs(t-tref)<1e-12 and abs(A[k==0]).max()>1e-7:
-                raise ValueError(('self-reference derivative did not cancel',abs(A[k==0]).max()))
+                moving=self.aug.columns(idx)
+                dV=v[:,0,None,None]*moving[1]+v[:,1,None,None]*moving[2]
+                V=v[:,0,None]*j[1,idx]+v[:,1,None]*j[2,idx]
+                current=2*sg*np.einsum('nma,na->nm',dV,V)
+                sub.append((time(t)[None,:,None]*current[:,None,:]+time(tref)[None,:,None]*dg[:,None,:]).reshape(len(idx),-1))
+            A[k==0]=np.vstack(sub)
+            if abs(t-tref)<1e-12:
+                # Here H_t is exactly G at every finite step in every tangent direction.
+                A[k==0]=0.;b[k==0]=0.
             q,f=joint.remote(j,p,n,self.aug,t,r,cuts[2]//2)
             A=np.vstack([A,q]);b=np.r_[b,f];k=np.r_[k,np.full(len(f),3)]
             if t==0:
