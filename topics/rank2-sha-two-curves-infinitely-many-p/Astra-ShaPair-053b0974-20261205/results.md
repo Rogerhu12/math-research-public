@@ -452,3 +452,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R82 补篇 — 真正水平缩放的精确惰阶乘费用
 
 [完整证明](results/R82-supplement-exact-inert-factorial-cost-of-the-actual-horizontal-rescaling.md)。对固定原 $f$ 和任意 $b\in\mathbf Q(i)^\times$、$N(b)\ne1$，同一 smooth 系数前 $H$ 阶最小公共分母满足 $\log d_H(T_bf)=\tfrac12H\log H+O_b(H)$；ordinary 好位全整，故这一费用确来自惰处。对 R82 每个实际非零 $Z_i=T_{\bar\alpha_i^{-3}}Y_i$ 同样成立。证明用完整非主 tame sector 缩放消掉全部尾项，得到真 Hodge residue $x^nh(t)^{n+1}$，再用数位递推在任意深度取得非零系数；有匹配上界与自足代数 germ 指数分母证明。共盘 physical rescaling 不能同时保全位指数分母，仍未给原 principal 非消失。
+
+### R66 补篇 — 真 Cartan 全角的变化与回原母点的精确迹
+
+[完整证明](results/R66-supplement-the-original-complete-angle-on-cartan-level-and-its-exact-raised-parent-traces.md)。在同一 disc622 old 曲线的实际非分裂 Cartan level 上，两原全角任一非零 $\mathbf F_p$ 组合具有真单超奇异极，极次数 $\le q(q-1)(p-1)(g-1)$。证明直接算 $\mathrm{PSL}_2(\mathbf F_q)$ 对 $(g-1)J$ 的完整增广模，再用 ordinary canonical lift 的真实导子增长排常数。因此所有足够高的真 auxiliary-conductor 母点两原全角均为 unit，全 Witt 角色有完整像。对同一族的完整惰 $\ell$ 球，实际 $S_{2j}=(-1)^j\ell^{j-1}(\ell+1)H(z_0)$、$S_{2j+1}=0$。逐点 unit 与原迹零完全相容，未称原 usual 非零。

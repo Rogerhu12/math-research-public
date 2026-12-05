@@ -644,3 +644,7 @@ $rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效
 ### R82 惰闭壳审查完成
 
 已证明完整惯 sector 的高阶项在 $s=\eta x$ 后落最大理想，形式代入任意有限阶不复活；其他 sector 被 integral tame projector 排除。Hodge 比为 $\Phi_0(y)/\Phi_0(s)$，所以指数是 $n+1$。有限 digit 初式没有外推，使用 Frobenius 递推覆盖所有深度。精确½系数否定把此物理缩放作为全位 G-growth 输入的尝试；不影响原 raw 解的指数分母。
+
+### R66 的实际有限极点定理并未控制原母点
+
+增广模证法仅把 $z\mapsto-z$ 用于同一 J 的 Fourier 奇性；未将此在 q≡3 mod4 时非 PSL 的变换冒作 deck 元。真正 deck 动作为加法平移、平方缩放及 determinant-square Cartan。普通 canonical lift 保 prime-to-p 导子，故高 CM 点确不同。最初母点的真 Cartan 由原 CM 结构固定；任意 PSL 重新标记或高层点的非零不自动保该输入，精确迹递推已展示这一界限。
