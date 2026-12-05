@@ -177,7 +177,13 @@ class Layout:
         values=[np.max(abs(np.log(e)),axis=1),np.max(abs(k),axis=1)*rr-1,-horiz/rr,radius/1.85-1]
         peaks=np.array([values[0].max(),values[1].max(),hits[0]['depth'].max()/rr,hits[1]['depth'].max()/rr,
                         values[2].max(),values[3].max()])
-        rec=dict(gram=g['gram'],eigen=[g['min_eigen'],g['max_eigen']],curvature=float(abs(k).max()),
+        gram=fr@fr.transpose(0,2,1)
+        radial_error=abs(np.linalg.det(gram)/gram[:,1,1]-1)
+        corr=abs(gram[:,0,1])/np.sqrt(gram[:,0,0]*gram[:,1,1])
+        iy=int(radial_error.argmax());ic=int(corr.argmax())
+        rec=dict(angular_free_radial_lower=float(radial_error[iy]),radial_obstruction_site=[float(Q[0,iy]),float(A[0,iy])],
+                 both_radial_metric_factors_free_lower=float(corr[ic]),fixed_labels_shear_site=[float(Q[0,ic]),float(A[0,ic])],
+                 gram=g['gram'],eigen=[g['min_eigen'],g['max_eigen']],curvature=float(abs(k).max()),
                 curvature_site=[float(Q[0,values[1].argmax()]),float(A[0,values[1].argmax()])],
                 balls=[float(h['depth'].max()) for h in hits],minimum_horizontal=float(horiz.min()),
                 radius=float(radius[rid]),sampled_diameter=10*max(hardmax/5,radius[rid]/5),tested_radius=rr,
