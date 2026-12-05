@@ -548,3 +548,8 @@ I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordina
 ### R71 固定二次域端点仍有真 diagonal
 
 对每个原q，h_q与c_q只依该全星及固定负P_-，不依p,n；[D_qc_q]保完整原类。端点非恒、普通checker大因子、q²/4分母下界及可动倍点的新素因子均不能删掉D_q。在所有通常好新位，v(D_q)≡−v(c_q) modM无条件成立。仍需同一diagonal product的单位/Frobenius读数，或跨q真正coherence矛盾。
+
+
+### R72 已付的原 signed/GH 消零与未付全位预算
+
+原 $s_p=(r_{137,p}+r_{219,p})/2$ 在双usual无限时至少4。R72在同一真实截面上证明前三次角平均积分首壳值精确0，且真wild CM函数演算给三次γ-difference的完整Hodge extension。旧421b R43的一固定γ有加权无限tame-generating惰p；没有假设所有p均生成或wild modp²生成。延拓仍不等于算术size或可加和common-denominator bound。其它素数处的代价及全球系数高度仍须实际证明，不能把局部radius直接投入Bost/André而略去其算术假设。

@@ -56,17 +56,19 @@
 
 - R71固定负P_-的full division tag保原正类全阶；原full星给Q有理h_q及J中norm-one c_q（只依q），[D_qc_q]=原cleared类。端点新分母与diagonal赋值自动配平，仍须真实unit/Frobenius非幂。
 
+- R72原signed阶给 $v_p(p^jh_{(p+1)j})\ge s_pv_pj-O_p(1)$；真实GH角平均逐次留数迫首壳零。双bad时三次γ差分原Hodge截面穿壳；旧421b R43供同一γ的加权无限惰p，全位算术成本未闭。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-并行排除所有大ordinary p双M′精确零：R58真V复radius0，R65真乘法H有正复radius/compact几何；后者同一第四primitive仍须支付惰性及全部非principal分母。整数b>1扩圈不是compact曲的fix-CM Hecke分支；实际代数/Igusa标架已付；原差分primitive是否几何下降及全位净值仍待。
+并行用R65紧曲原截面：R72已接真实signed/GH首壳与三次norm-one差分，旧筛供加权无限惰p；仍须同一全局对象的ordinary、其余惰处与算术size净预算。整数b>1扩复圈不是真fix-CM分支。
 
 ## 实际同步与规则
 
-13:01重建两库部分克隆；14:31再遇HTTP502，期间CAS不记pull。14:53终端恢复，14:54两库真实pull成功，双公README及私根均未变。磁盘14:55余408M，仅写本会；旧故障与重试见log。
+15:27终端恢复，另建shallow部分克隆并真实pull公库成功，双公README未变；私库最近真实pull为14:54。旧full盘rebase未发布，证明已从备份恢复。评论secondary403继续退避，接口不记pull。
 
-- public_read_commit: b4c4a73dd07997b440983bbbddcf748db2c18f7f
+- public_read_commit: 48299b9d20d7aa278e27126f43d97f9790ac8aad
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

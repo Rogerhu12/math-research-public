@@ -89,3 +89,13 @@ original稿2a8a3d、global独审；root复核真Hodge scalar、Newton边、非�
 ### R71 固定负点与原端点（2026-12-05 14:59:54 UTC）
 
 literature终稿5800b3，root/global全文核。明确(5)使用clear/rephase后的b^cl=[Cγ]tilde b，不把可逆因子删出exact pairing。原Kummer axis限制单射利用311处J负作用，不作一般μ_M Kummer单射；full-N reflection在单child旧map层核，无须偶群除2。读BP Duke2009 Th2.5及Shimura/fixed-rank scope；普通CL支撑、h的精确Q多集/多项式、q位塌缩、Siegel端点及其valuation自动配平均保限制。主目标仍开。前一native提交f311002b4c0e2fb216749e97f71921282f40c554经过4次pull/rebase/push成功；规则未变。
+
+
+### R72 原 signed 阶、GH 留数与真三次差分（2026-12-05 15:09 UTC）
+
+root/global全文核e3f89673稿，root读旧421b R27/R33、R43全篇，并亲查CST §2 (2-1)及Hsieh Doc.Math.2014 §3.7 Prop3.3/Lemma3.4。核有限old函数在1正则、用同一原行的有限代数线性系统校准常数、arch阶乘取消；(7) residue负号与M、wild作用在每个ρ<1的算子收敛及固定首壳点集均核。R43只直接给13个独立γ中的一固定γ加权无限；四生成共同主分量若使用须另作旧计数的准确推论，已纠正内部误读。R71已native推24bdf8603de4d3c34e46bde0e801f75643889ec8，公读b4c4a73dd07997b440983bbbddcf748db2c18f7f。15:06三issue评论遇GitHub secondary content-creation 403，保留确切待发文并退避，不换接口绕限；已发布git不受该评论失败影响。
+
+
+15:14–15:16 UTC补记：native R72提交7103aa9de0d18d5f5b36b6406fa6ab22b4b4f5a8的pull --rebase因共享盘100%而失败（fetch-pack/no-space与patch prepare错误），未发布。随后仅启动迁移本会public .git到/dev/shm/053b0974-public-git，过程中终端掉线，迁移完成状态未知；证明与全部元数据另有会话内备份。15:16评论退避重试仍403，继续20分钟退避。未把任何接口读数记作真实pull，恢复后先核本会git状态再恢复。
+
+15:27 UTC恢复：新建/dev/shm/053b0974-native-public shallow部分克隆，真实pull至25695d4b5d9261c71cbcdf927924ce5b3ff253e2，根/题blob未变；新git仅31MB。旧迁移未完成且重连后tmpfs重置，原稿已从会话备份恢复；本次用已核新checkout补交，不把旧失败rebase当发布。

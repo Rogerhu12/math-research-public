@@ -356,3 +356,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R71：固定负点、原 full star 的实规范与同一二次域端点
 
 [完整证明](results/R71-a-fixed-negative-point-and-the-two-endpoints-of-the-original-hecke-star.md)。用 R57 的固定负点 $P_-\in E(J)$ 与 full $[M]R=P_-$，tag 高度为 ĥ(P_-)/M²；虽系数域含μ_M，J在311的真实负作用使原正类restriction仍全阶单射。原full even-order star在Fourier前归一为Q多集、清固定torsion，构造同一 $h_q=g_q(X)/g_q(-X)$、$c_q=h_q(P_-)\in J^\times$，其中c_q不随p,n变化且Norm=1。真diagonal $D_q$满足 $[D_qc_q]=e_M(T,2\tilde b_q^{cl})$，cleared Gaussian因子逐字保留。c_q≡1 modq；非平凡则分母范数≥q²/4。ordinary checker支撑及R57真h degree=N均证；可动负倍点有新端点分母，但usual条件使对角赋值自动配平，仍缺实际unit/Frobenius非幂读数。BP Duke2009 Th2.5付所有精度共同有限排除。
+
+
+## R72：原 signed 阶在同一紧 theta 的 GH 首壳给真实消零
+
+[完整证明](results/R72-the-original-signed-orders-on-the-first-gross-hopkins-shell.md)。固定所有旧向量的双线性 Waldspurger 公式、两真实 reference 行及有限代数校准给 $j=p^\nu$ 时 $v_p(p^j h_{(p+1)j})\ge(r_{137,p}+r_{219,p})\nu/2-O_p(1)$。真实 GH 坐标的 Laurent residue 逐次把此斜率变成原角平均积分的精确首壳零。真 CM wild 作用与收敛算子 $B(A)$ 恢复完整 $\gamma$ 差分；双 usual 无限时三次差分的原 Hodge 截面穿首壳至下一壳。旧421b R43直接提供同一固定 $\gamma$ 的加权无限惰p集合，筛不重做；全位 arithmetic size/系数高度与ordinary成本尚未解决，未声称主目标。

@@ -167,3 +167,8 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 ### R71 后继续
 
 固定二次域端点与原diagonal formula已付。继续实际全norm的unit/Frobenius读数和跨q约束；不以端点新分母代原非幂。R68/R70的真signed toric/GH接口也继续，须保全部旧局部因子与真实符号对数。
+
+
+### R72 后继续
+
+signed 中心值到原 GH 首壳的连接已付，三次真 norm-one difference 可在双bad与tame generation时作原 Hodge 截面的延拓；旧421b R43供一个固定γ的加权无限惰素数。现在必须在同一固定对象上支付ordinary和其余惰素数、有限jet共同分母及算术size；仅有 holomorphic radius 增益并不给整体矛盾。另研究少数真实差分的共同主分量，不能混用旧13独立生成元与四生成元构造。
