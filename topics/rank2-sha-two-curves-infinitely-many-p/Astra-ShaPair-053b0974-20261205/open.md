@@ -498,3 +498,8 @@ R99 mixed方向虽能由同三global右Galois自同构实现，但真实relative
 
 
 原R99 relative tensor的分母可由一个identity Gaussian坐标检测，并可在有限study集合直接相加，不再需携带compositum的乘积degree。剩余是这一**实际**scalar在全部bad时的独立全局约束；Gaussian整与√N house本身相容，不能从已有上界推非零或principal成功。
+
+
+## O100：同一固定definite form的真正principal导数
+
+R100已把原signed tree的cofinal样本精确置于一个固定非零、globally Gaussian normalized的disc3 Brandt函数，并证明cofinal条件检测原product阶。现须识别这个**同一**fixed old vector的Hecke/toric结构及其principal导数。有限Brandt集并不使原p-adic标签成为有限状态；某非principal环类period非零也不控制原principal导数。后续谱分解须保原标量、old phases及全部有限分量。

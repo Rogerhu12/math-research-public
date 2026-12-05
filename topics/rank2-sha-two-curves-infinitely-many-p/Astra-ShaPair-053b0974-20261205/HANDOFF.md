@@ -34,6 +34,8 @@
 
 - R99新原principal对象：两原单位商卷积V_j,c对应M137(ιT)M219(T)。无条件全大split p/全j/c，完整trace U_j/barπ^j取同一固定有限Gaussian集。二元integral Hermitian格、finite Heisenberg intertwiner、LT trace capture全证；exact树ΣW_child=(barπ+επ)W_j−εW_(j−1)，首层sum0。还须排除原product阶≥4；有限alphabet不当finite-state。新增原反射barW(c)=ηW(−219/(137c))，principal阶≥r恰每层tame纤维和w_j在Gaussian群环I^r；双bad给唯一整third primitive及同一Hecke树。I⁴精确检测为总和0及一至三次矩mod p^(j−1)为0，保原有限相位。每固定有理slope c=219t2/(137t1)，存在仅依slope的统一j周期使真实W_j(c)=0；这不是全units principal和。每p可一次选三个compatible wild方向，使实际mixed h≤3原函数全层house≪B(p−1)√N log^h(2N) j log²(j+2)；双bad时Gaussian整，保原Hecke。方向选择依p，不等于固定κ重复primitive或全局几何算子。所有大split p原principal series非零（R45/R49），但首导仍未知；原residue标签每层states≳p^(h/4)，真log标签跨H层states≳√H，均排finite-state捷径。actual relative tensor两个轴成本已分离：反轴恒j+O_p(1)；原product阶r>h时正轴0，r≤h时j+O_p(1)。同三global右Galois差分可实现每p mixed方向，完整finite compositum degree和arch sum保留；非零供给未获。新增一个真实centered第三原函数的identity坐标 z∈Q(i)：沿无界层有界分母恰原product阶≥4；r≤3时max双轴分母≥j−1−v首项−v_p(logκ〈−219/137〉)。finite-study坐标和仍在Q(i)，不同p分母互不抵消，消除了compositum degree但尚无bad时的非零/小高度矛盾。
 
+- R100：同一signed W在固定cofinal J|j精确成为disc3定四元数SU有限集的函数，含两原Gauss标量和完整tame和；fixed old vector、global Weil splitting、两元arch scalar和整个有限集Gaussian归一已付。cofinal augmentation条件恰真实Mellin product阶，非替代measure。尚未识别其principal导数的跨p非消失。
+
 ## 当前路线与未付处
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
@@ -46,7 +48,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 23:08公库本会RAM副本实际fetch、新branch及pull读09a9d51b，原两规则未变且own交接一致。私库pull遇invalid index-pack，22:10的99491433仍为最近成功私pull；正重试更小partial clone。23:06 API primary限流，23:13终端再离线；23:22 API恢复，relative tensor已推80d7fb9f。23:26原生probe仍502，继续恢复实际pull，不把API读取记作pull。
 
-- public_read_commit: a7ba2bc55ce5960c681b3ce60f57191083a10406
+- public_read_commit: e7d62f726b2b861753f5da51bd29d59084dbbbe0
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

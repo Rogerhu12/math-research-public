@@ -373,3 +373,6 @@ R99 relative tensor以a⊗b↦(a g(b))_g为准；global操作是1⊗τ，普通d
 
 
 R99 identity test以centered三个差分为准，真实反射距离是 $\log_\kappa\langle-219/137\rangle$，并保留其 $t_p$ 损失。总阶≥4仅为doublebad的必要条件。跨p和的局部分母精确保留不意味着它在全部bad时有非零分母；degree≤2也不使随导子增长的arch界变小。
+
+
+R100的辅助SL2与原SU须区分：前者用于清理scalar determinant并贡献∞的s，后者在∞固定Gaussian。J先含4与固定old modulus群指数，s_+是square才免binary quadratic scalar。b_p只对固定p的cofinal j恒定，跨p不能擅称同一个b_*；一个固定p的图遍历只用于整体Gaussian归一。ordinary limit在其自身π位取，不能转作另一study l处的极限。扩展到B×时各old局部中心−1的符号也不能由全局−1固定直接抹去。

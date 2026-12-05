@@ -386,3 +386,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R99 补充：一个 identity 坐标保留完整分母判据
 
 完整证明：[one identity coordinate](results/R99-supplement-one-identity-coordinate-for-the-full-denominator-test.md)。原三方向作centered归一后，唯一零均值第三原函数的identity值 $z_{p,j}\in\mathbf Q(i)$ 在任意无界层子列分母有界，当且仅当原product阶至少4。若阶≤3，两共轭p位的最大分母价至少 $j-1-v_\pi(C_0[T^r]P)-t_p$，其中 $t_p=v_p(\log_\kappa\langle-219/137\rangle)<\infty$。证明以无条件 $I^2$ 得模整数仿射函数，再用真实反射将两个指定坐标联系，未任选非原坐标代替identity。有限study集合的同一个Gaussian坐标和逐p精确保留分母，arch是原house之和，度数恒≤2；双bad时仍未取得独立非零或过小高度。
+
+
+## R100：原signed交叉迹的固定判别式三Brandt测试
+
+完整证明：[cofinal signed discriminant-three test](results/R100-cofinal-signed-discriminant-three-brandt-test.md)。原Hermitian plane $D=\operatorname{diag}(548,876)$ 的SU是 $B=(-1,-30003)$ 的norm-one group，ram恰3与∞。同一两原old Jacobi截面给固定有限Brandt集上的非零函数f；所有大split p与固定 $J\mid j$，真实 $W_j(c)=C_0c_{137,p,j}c_{219,p,j}f(d_c)$，标量在每p的cofinal层恒定、跨p仅取固定有限非零集合。完整Heisenberg符号和局部support，辅助binary Weil的rational scalar及∞正weight均逐项核，未丢相位。一次strong approximation和有限非回退图混合证明整个fixed finite set有同一Gaussian归一。principal tame和保全部p−1项及两squareclass；cofinal层I^r条件与原Mellin product的T^r等价。定理不声称f为单个Hecke特征向量，也未给原principal第一导数非零。

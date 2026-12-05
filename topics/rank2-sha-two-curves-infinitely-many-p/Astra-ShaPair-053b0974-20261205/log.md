@@ -554,6 +554,11 @@ root另全文读b3775ba7 R1 0ed7f4f并归先，六新会HANDOFF已接；新读26
 23:08公库实际pull读09a9d51b154171734ebaa7bb8503037b9d5c6e83，公根/题面不变，own HANDOFF比对成功。私库本会副本pull报invalid index-pack，无新成功SHA；下一次更小depth1/tree0 clone重试。23:06 API primary403，23:13环境再次离线；本条完整稿和元数据缓存，恢复后补交，未把尝试当成功pull。
 
 
-### 2026-12-05 23:31 UTC — 原identity坐标的完整分母检测
+### 2026-12-05 23:30 UTC — 原identity坐标的完整分母检测
 
 root全文读e7cc4607，global此前独审；逐核centered translate、δ²原函数整性、模Zp仿射、真实ρ反射、t_p有限及不同p坐标和的局部不抵消。未纳入尚在审查的选择方向非零论证。relative tensor前项已推80d7fb9f51a80ed0ea527d4287e5840b70a03486，23:26原生probe仍502；API恢复后的写入不当新pull。继续原fixed-vector principal非零，不停在整性等价。
+
+
+### 2026-12-05 23:31:29 UTC — 同一原交叉迹的固定disc3 Brandt函数
+
+root完整取读7ac13152，original独立全文审通过；再逐式核global splitting、真实D比、p侧Heis support与a=0 scalar、binary Weil∞生成元、cofinal unit-root limit。root亲读Wei Zhang(11.1)作者PDF完整式与有理theta不变，Voight已刊Th28.5.3明确S={∞,p}并补引用；Borade等2025 §4.1已核。固定p的nonbacktracking谱只用于遍历所有old Brandt值。未把所有p的b_p改成统一scalar；B×扩展的old中心character仍另审。前项identity test推10237274dba13fccb52ba207d7460ffa9f70a8f4；其上一日志分钟按clock校正为23:30。原生probe仍502，实际私pull恢复继续。
