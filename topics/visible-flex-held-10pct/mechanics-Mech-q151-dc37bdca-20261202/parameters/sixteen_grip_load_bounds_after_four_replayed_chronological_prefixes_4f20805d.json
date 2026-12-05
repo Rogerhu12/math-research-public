@@ -1,0 +1,73 @@
+{
+  "schema": "q151-measured-prefix-load-lower-bounds-v2",
+  "scope": "Maxima of absolute readings on each accepted, from-A chronological path, separately for both per-finger opening forces and both pole and combined torques. Values bound what the completed path must reach. The 16 paths have different extents, and a pending control or a peak of an independently seeded stationary field does not enter.",
+  "source_commit": "e634a3fe139900a12c3bdbff2d4c6af60f0ac6bf",
+  "previous_receipt": "results/source_receipts/sixteen_grip_prefix_load_bounds_with_H080_soft_sync90_and_H040_fixed_free55_4f20805d.json",
+  "previous_receipt_publication": "c1e39808146627679d68f20a4a15adc9e8266f6a",
+  "previous_control_pairs": 131,
+  "expected_control_pairs": 148,
+  "updates": [
+    {
+      "thickness_mm": 0.4,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "source": "results/source_receipts/contact_H040_fixed_sync_192_chronological_prefix_replayed_by_210_4f20805d.json",
+      "case": "contact-H040-fixed-sync-after-actual15-check-both-registered-contact-rules",
+      "physical_owner": "d335f27e8ced822bab807d9b2e74c10c0584052c1dd3e65828f9e7c729039e0e",
+      "archive_id": 15937667535,
+      "accepted_controls": 8
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "fixed",
+      "lower_pole": "synchronous",
+      "source": "results/source_receipts/contact_H060_fixed_sync_194_chronological_prefix_replayed_by_211_4f20805d.json",
+      "case": "contact-H060-fixed-sync-632-actual30-chronological-first-return",
+      "physical_owner": "fe34485ef2c5c0764283d0630cf79cc079442d2eedf2d8dd43b1333bf9904f1d",
+      "archive_id": 15938512699,
+      "accepted_controls": 10
+    },
+    {
+      "thickness_mm": 0.6,
+      "waist": "compliant",
+      "lower_pole": "free_yaw",
+      "source": "results/source_receipts/contact_H060_soft_free_194_chronological_prefix_replayed_by_211_4f20805d.json",
+      "case": "contact-H060-soft-free-635-actual40-chronological-first-return",
+      "physical_owner": "b3628aba94cc28baa97ebd52c3e4814f3628c83bdcfb44683bbf587519b4483c",
+      "archive_id": 15938194941,
+      "accepted_controls": 13
+    },
+    {
+      "thickness_mm": 0.4,
+      "waist": "compliant",
+      "lower_pole": "synchronous",
+      "source": "results/source_receipts/contact_H040_soft_sync_194_chronological_prefix_replayed_by_211_4f20805d.json",
+      "case": "contact-H040-soft-sync-actual15-from-176-two-original-contact-rules",
+      "physical_owner": "b468b48b4913c057d54c3d35b96614af4771270fca486aa8517d7e5b163e743d",
+      "archive_id": 15938576242,
+      "accepted_controls": 7
+    }
+  ],
+  "inputs": {
+    "results/source_receipts/sixteen_grip_prefix_load_bounds_with_H080_soft_sync90_and_H040_fixed_free55_4f20805d.json": {
+      "bytes": 32451,
+      "sha256": "df4a46b8543142bfee2110640441e6fda23ec90ddb5833f84aed877e71286c70"
+    },
+    "results/source_receipts/contact_H040_fixed_sync_192_chronological_prefix_replayed_by_210_4f20805d.json": {
+      "bytes": 16009,
+      "sha256": "8ebd6df2eab8f34ad3adcfa42316f7d02b738d33b64de2f114314e1e8cb75c01"
+    },
+    "results/source_receipts/contact_H060_fixed_sync_194_chronological_prefix_replayed_by_211_4f20805d.json": {
+      "bytes": 17484,
+      "sha256": "1493ef40aacde499284b611c28900e618d2d751fef8269ea963e8ff69a7f85c5"
+    },
+    "results/source_receipts/contact_H060_soft_free_194_chronological_prefix_replayed_by_211_4f20805d.json": {
+      "bytes": 22717,
+      "sha256": "f895b4aaf548646010183e0828940720ecbb3703314381fd25f12357333014b8"
+    },
+    "results/source_receipts/contact_H040_soft_sync_194_chronological_prefix_replayed_by_211_4f20805d.json": {
+      "bytes": 14803,
+      "sha256": "b5e44ec94cb6d28110d5a78a227848fe7d9f37b75043a2268c2fd4285754bc0b"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "index": 18,
+  "theta_deg": 90,
+  "node": {
+    "detail": "bdfbc6effc6b5eeae2b326884d0284691b16c3429c59d95156d6316b9114a43d.json",
+    "selected": "source_predecessor",
+    "summary": "269e242c277fe9722738e945a55c5f6388fe8d0320a8207f9f72e85e2e5b8544.json"
+  },
+  "endpoint": "path_objects/483ba0357a0445b5b51a15df7fae411260e766c99a722a7d5b2f0d9d6b643bb5.npz",
+  "x": "b2ecf19b4f3915f21a8fa734e1d8d5e429561706ef3c7bfd9282ab060a7aa867",
+  "d": "36e5e315ec453d6f742d82dd80606826d1a9c10b28e9887ecb4e05b0d7adb502",
+  "operator": "e6b4d9d6eb91c16629cc3890e6a86777e310075de8ce2107d6ce92b8a3bfe253",
+  "held_stability": "not_assessed_on_this_ordinary_stationary_field",
+  "raw_material_g": "6bc504eb53b0f5ef0fcc70b4aae7d229caf2d50e6b1397866260eb14db6f4e9e",
+  "source_members": {
+    "source_step_018.json": "269e242c277fe9722738e945a55c5f6388fe8d0320a8207f9f72e85e2e5b8544",
+    "path_objects/bdfbc6effc6b5eeae2b326884d0284691b16c3429c59d95156d6316b9114a43d.json": "bdfbc6effc6b5eeae2b326884d0284691b16c3429c59d95156d6316b9114a43d",
+    "path_objects/269e242c277fe9722738e945a55c5f6388fe8d0320a8207f9f72e85e2e5b8544.json": "269e242c277fe9722738e945a55c5f6388fe8d0320a8207f9f72e85e2e5b8544",
+    "path_objects/483ba0357a0445b5b51a15df7fae411260e766c99a722a7d5b2f0d9d6b643bb5.npz": "483ba0357a0445b5b51a15df7fae411260e766c99a722a7d5b2f0d9d6b643bb5",
+    "path_objects/ceecabed108570a5abc4781c7b8dcad4cc4600430f4d9cf57b27e2c1e1098661.npz": "ceecabed108570a5abc4781c7b8dcad4cc4600430f4d9cf57b27e2c1e1098661",
+    "materials/saved_g5_b2ecf19b4f3915f21a8fa734e1d8d5e429561706ef3c7bfd9282ab060a7aa867.npz": "74ddca903546e54e39a4ca54f58c48c3beb02f2b9e5ebdf39fed112679b017c9"
+  },
+  "chronological_archive": "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+  "registration": "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+  "implementations": {
+    "contact_H080_two_releases_from_own_fine_first_return_fields_4f20805d.py": "6f5d5d92b9ba91e543ccec2911757bbee2f4973e04f5b38010aa63d953c0020c",
+    "contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py": "18a484e73b41ff00d60da960733e010dce0394c464f250d43b832000fc127c9e",
+    "contact_H080_actual_path_resume_original_band_values_4f20805d.py": "9391d90e08a044cd91524e0f0de7f40996cce987303284e17b8059e08bbc0dc1",
+    "contact_source_releases_measured_4f20805d.py": "3562847915e29f1de764cf894dd5791da460af4c01eb37de585c4aff5f1bd1ae",
+    "contact_H080_soft_sync45_release_actual634_4f20805d.py": "8f4f65b4408aa634b80b5461c43f2598b6b6f6462393f7efd27d97fe0552552b"
+  }
+}

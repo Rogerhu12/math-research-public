@@ -399,16 +399,18 @@ H150/.2 mm、0°半幅的36个新增材料方向在自身天然度量中独立�
 
 ### 高阶首圈已测载荷下界
 
-16条从自然态A起步的去程共计131个已核控制点（含16个自然起点）。四条历程从原107点续至120点，再由两条各自的已测末场续得11点。各格依次列**已测截止角（°）／每指最大开口分力（N）／两极合驱动矩最大绝对值（N·m）**。手力取两指开口分力绝对值的较大者，合矩先按驱动约定相加，再取绝对值。各格的最大开口力均在该格截止角。合矩最大值也在截止角，惟.8 mm软指／同步已于70°达到本段合矩最大值。下极自由时，其驱动矩恒为零。
+16条从自然态A起步的去程共计148个已核控制点（含16个自然起点）。四条历程从原107点续至120点，两条续算再加11点至131点，本次四条从其各自已测末场再加17点。各格依次列**已测截止角（°）／每指最大开口分力（N）／两极合驱动矩最大绝对值（N·m）**。手力取两指开口分力绝对值的较大者，合矩先按驱动约定相加，再取绝对值。各格的最大开口力均在该格截止角。合矩最大值也在截止角，惟.8 mm软指／同步已于70°达到本段合矩最大值。下极自由时，其驱动矩恒为零。
 
 | 壁厚/mm | 固定指距／下极自由 | 固定指距／两极同步 | 软指／下极自由 | 软指／两极同步 |
 |---:|---:|---:|---:|---:|
 | 0.2 | 30° / 0.21252 / 0.0035421 | 10° / 0.024935 / 0.00018617 | 30° / 0.19155 / 0.0032898 | 40° / 0.28646 / 0.0054803 |
-| 0.4 | 55° / 2.6485 / 0.060323 | 15° / 0.25345 / 0.0028578 | 25° / 0.52714 / 0.0094690 | 10° / 0.080653 / 0.00061874 |
-| 0.6 | 50° / 5.9962 / 0.17789 | 25° / 2.0928 / 0.037837 | 35° / 1.9098 / 0.047956 | 40° / 2.4453 / 0.067964 |
+| 0.4 | 55° / 2.6485 / 0.060323 | 35° / 1.5005 / 0.032087 | 25° / 0.52714 / 0.0094690 | 30° / 0.75082 / 0.015552 |
+| 0.6 | 50° / 5.9962 / 0.17789 | 45° / 6.5816 / 0.16721 | 60° / 4.5761 / 0.15049 | 40° / 2.4453 / 0.067964 |
 | 0.8 | 50° / 16.559 / 0.44773 | 50° / 16.562 / 0.44777 | 20° / 0.88028 / 0.013563 | 90° / 9.9863 / 0.28218（70°） |
 
-这些实测值给出各自完整首圈最大载荷的下界。各格的覆盖角、位移空间和罚参数并不全相同。原始表保留两个指力、两个端矩、合矩、首次出现各最大值的节点及其场文件。后续角度的验收结果可提高本表下界。[当前131点、五项载荷和场编号](../results/source_receipts/sixteen_grip_prefix_load_bounds_with_H080_soft_sync90_and_H040_fixed_free55_4f20805d.json) · [本次两条接续来源](../parameters/sixteen_grip_prefix_load_bounds_with_H080_soft_sync90_and_H040_fixed_free55_4f20805d.json) · [原120点](../results/source_receipts/sixteen_grip_prefix_load_bounds_after_four_measured_extensions_4f20805d.json) · [四条接续来源](../parameters/sixteen_grip_prefix_load_bounds_after_four_measured_extensions_4f20805d.json) · [原107点](../results/source_receipts/sixteen_actual_grip_prefixes_observed_load_lower_bounds_208_4f20805d.json) · [原逐点登记](../parameters/sixteen_actual_grip_prefixes_observed_load_lower_bounds_208_4f20805d.json)
+这些实测值给出各自完整首圈最大载荷的下界。各格的覆盖角、位移空间和罚参数并不全相同。原始表保留两个指力、两个端矩、合矩、首次出现各最大值的节点及其场文件。后续角度的验收结果可提高本表下界。[本次148点及五项下界](../results/source_receipts/sixteen_grip_load_bounds_after_four_replayed_chronological_prefixes_4f20805d.json) · [原131点、五项载荷和场编号](../results/source_receipts/sixteen_grip_prefix_load_bounds_with_H080_soft_sync90_and_H040_fixed_free55_4f20805d.json) · [本次两条接续来源](../parameters/sixteen_grip_prefix_load_bounds_with_H080_soft_sync90_and_H040_fixed_free55_4f20805d.json) · [原120点](../results/source_receipts/sixteen_grip_prefix_load_bounds_after_four_measured_extensions_4f20805d.json) · [四条接续来源](../parameters/sixteen_grip_prefix_load_bounds_after_four_measured_extensions_4f20805d.json) · [原107点](../results/source_receipts/sixteen_actual_grip_prefixes_observed_load_lower_bounds_208_4f20805d.json) · [原逐点登记](../parameters/sixteen_actual_grip_prefixes_observed_load_lower_bounds_208_4f20805d.json)
+
+新增四条末角的上／下极片驱动矩（N·m）依次为 .4 mm固定同步去35° +.018017／+.014070，.6 mm固定同步去45° +.090085／+.077124，.6 mm软指自由去60° +.150488／0，.4 mm软指同步去30° +.008416／+.007136。相同顺序下，二维瓣幅比为1.23253、1.31121、1.12254、1.15140。各行均已受理主积分驻点，去45°缺末角独立读数，另外三行两套独立余力均过。这四个末角的谱均未评。[.4固定同步](../results/source_receipts/contact_H040_fixed_sync_192_chronological_prefix_replayed_by_210_4f20805d.json) · [.6固定同步](../results/source_receipts/contact_H060_fixed_sync_194_chronological_prefix_replayed_by_211_4f20805d.json) · [.6软指自由](../results/source_receipts/contact_H060_soft_free_194_chronological_prefix_replayed_by_211_4f20805d.json) · [.4软指同步](../results/source_receipts/contact_H040_soft_sync_194_chronological_prefix_replayed_by_211_4f20805d.json)
 
 在.8 mm软指／同步去程，70°两极分矩+.140682和+.141497 N·m。70°、75°、80°、85°、90°的二维幅比分别为.92514、.79300、.59539、.33246、.11041。80°的G3×512和G5×256余力均小于1.90×10⁻⁷，最优材料方位约−27.46°，至最佳族RMS 1.6073 mm，若取−80°则为4.6865 mm。90°每指开口力9.98628 N，合驱动矩1.1032×10⁻⁷ N·m，普通点未测谱；95°候选尚未驻定。.4 mm固定指距／下极自由去55°每指2.64848 N，单上极驱动矩+.060323 N·m。上一个有独立源和面量的40°场，最优材料方位约−14.74°、RMS 1.1313 mm，指定−40°为3.6703 mm；55°未测谱，60°为未驻候选。[.8 mm实测19点](../results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json) · [.4 mm实测12点](../results/contact_H040_fixed_free_207_accepted_first_return_prefix_4f20805d.json)
 
@@ -570,3 +572,15 @@ H150/.4 mm、0°固定半幅 $C=4.4887111$ mm，3009→3045坐标增加36个可�
 ### 0.8毫米五度步去返曲线原图
 
 .8 mm完整去、返各程的三张实测曲线可按所需量查看。[瓣幅随方位](../results/runs/47543295868/extension-1-H080-original-73-control-amplitude-energy-torque-strain-plots/output/phase_history_figures/amplitude_vs_orientation.png) · [总能、膜能及弯能](../results/runs/47543295868/extension-1-H080-original-73-control-amplitude-energy-torque-strain-plots/output/phase_history_figures/energies_vs_orientation.png) · [驱动矩与应变峰](../results/runs/47543295868/extension-1-H080-original-73-control-amplitude-energy-torque-strain-plots/output/phase_history_figures/torque_and_strains_vs_orientation.png)
+
+### 真实首圈与固定方位低井的分项读数
+
+从A去程，.6 mm固定指距、下极自由时，40°、45°、50°每指开口反力依次为4.10489、5.08475、5.99622 N，上极驱动矩为+.11203、+.14697、+.17789 N·m，下极矩为零。45°实场最接近−14.29°瓣形（RMS 1.675 mm），指定−45°时RMS为4.683 mm。50°幅比1.38665，尚待独立源读数。同握法的.4 mm壳去55°每指2.64848 N，上矩+.060323 N·m，二维幅比1.25996。[.4 mm去程至55°](../results/contact_H040_fixed_free_207_accepted_first_return_prefix_4f20805d.json) [去程至50°](../results/contact_H060_fixed_free_actual45_50_and_pending55_4f20805d.json)
+
+0.8 mm固定指距，两种极控从A去5°–50°的十个同角点，开口力最大差0.02732%，合矩最大差0.04416%。去50°自由下极的上／下矩为+.44773／0 N·m，同步时为+.23634／+.21142 N·m；每指开口分别约16.559、16.562 N。自由端工况在此角已有正谱，同步场本点尚未测谱。[两支逐点对照](../results/source_receipts/H080_natural_A_fixed_gap_two_polar_controls_through_50_4f20805d.json) 软指同步去40°，0.2／0.6 mm壳的每指力为.28646／2.44531 N，退让同数值mm；实形最优瓣方位分别为−17.49°／−7.17°，RMS为.726／.689 mm，规定−40°时为3.101／4.301 mm。[各工况逐点数值](global_4f20805d/GAPS.md#0-捏端手的整圈两种松手与手力)
+
+零幅场向正幅扰动时，0°与30°降能；60°与90°升能且定幅切面正定。45°固定S切面正定，尚分不清严格零幅与微小正幅。撤两谐波约束后六场均可降能。六个固定30°低幅驻点的 $C/C_0$ 为.481010–.484018；到各自零端须升能.047490–22.6777 mJ。四个F5场已验证固定方位局部极小，撤方位约束则有一阶降能方向。[六种试件逐场读数与固定方位切线](section11_sources_4f20805d.md#零幅与固定方位低幅)
+
+H150五个壁厚在五个方位的半幅场均已双源驻定。.1 mm两种积分下60项响应均通过2%，材料空间加密后仅37项通过；五角膜能差2.98%–11.64%，中面应变峰差9.30%–32.15%。[.1 mm五角实场](../results/source_receipts/H010_five_fixed_half_fields_joint_source_and_spatial_responses_4f20805d.json) .2 mm五角中面峰均超过2%，其中0°进一步加36个材料方向后应变峰、能量与反力均通过。在中／外／内三面中，.4 mm原0°外／内面峰差3.116%／2.348%，再加36个材料方向后，两源各12项相邻差全过2%。[.4 mm半幅0°加密](../results/source_receipts/H040_half0_full_midpoint_stationarity_and_two_face_peaks_4f20805d.json) .6 mm仅0°外面峰未过（2.403%）；.8 mm的0°外面及90°中面峰仍分别差2.025%和2.215%。[逐方位材料加密及分面峰值](section11_sources_4f20805d.md#五个半幅截面的材料加密)
+
+H150/.1去5°的W1→W2经向最大差.559%。沿两原场连线扩维后，双源驻点九项响应较W2差<.469%，较原F5的膜能差4.627%。30°固定方位放松幅值，在3735坐标联合空间得到正幅驻点 $C=4.31526$ mm。G3、G5余力均约1.884×10⁻⁶；原3009坐标与新场的膜能、内面峰分别差5.764%、4.110%，固定方位放松幅值时，两源3728维切线全正（最低均约.000374072）；撤去方位约束后，+.03892787 N的相位反力给出一阶降能方向。[完整谱](../results/source_receipts/H010_actual_low30_joint_fixed_phase_full_inertia_4f20805d.json) [30°实场与两种位移空间](../results/source_receipts/H010_thirty_degree_positive_low_field_material_and_source_comparisons_4f20805d.json) [原场和余力](../results/source_receipts/H010_first5_chord_and_low30_checkpoint_H020_five_half_fields_4f20805d.json)

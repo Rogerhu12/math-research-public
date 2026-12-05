@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "222: continue three own archived hand histories and refine the independent H080 fixed-free50 field; receive measured H010/H040 half-field comparisons and the actual H010 low30 full tangent; measure remaining material midpoint and a60 M11 work. Two read-only jobs inventory D150 reference labels and condense the original a60 free-chord response.",
+  "purpose": "223: continue six own natural-A hand histories from their actual archived prefixes; measure waist and polar release from the actual H080 soft-synchronous first-cycle states at45 and90 degrees; publish four original chronological load readbacks and the148-control measured load bounds.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-sync-from-16-archived-actual-states-to-first-return",
-      "script": "contact_H020_free_H080_fixed_sync_639_archive_search_4f20805d.py",
+      "name": "contact-H040-soft-free-from-13-archived-actual-states-to-first-return",
+      "script": "contact_H020_fixed_sync_H040_soft_free_639_archive_search_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
         "--registration-sha256",
-        "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
+        "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,19 +25,19 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H080_fixed_sync_208_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_free_209_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "143c3b54ea645e60bec2a46926d943128ee4954ea5c58044c885ac57e3a1f171"
+        "0b3428cb6c8ee234f0b46d1b93b7142cbbc93e897b5decc766ad483a568a00eb"
       ]
     },
     {
-      "name": "contact-H020-soft-free-from-10-archived-actual-states-to-first-return",
-      "script": "contact_H020_free_H080_fixed_sync_639_archive_search_4f20805d.py",
+      "name": "contact-H020-fixed-sync-from-8-archived-actual-states-to-first-return",
+      "script": "contact_H020_fixed_sync_H040_soft_free_639_archive_search_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
         "--registration-sha256",
-        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+        "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -53,19 +53,19 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H020_soft_free_208_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_sync_209_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "4f95405059d6805ddee326b1afbb5c500ccf7bd8a5992188cb2bd0db8209527f"
+        "970a851db6d8de3a9ec311f1e6796b1d724d6410d5612f3b7f67ad6493736143"
       ]
     },
     {
-      "name": "contact-H020-fixed-free-from-9-archived-actual-states-to-first-return",
-      "script": "contact_H020_free_H080_fixed_sync_639_archive_search_4f20805d.py",
+      "name": "contact-H040-fixed-sync-from-11-received-actual-states-through-first-return",
+      "script": "contact_H040_fixed_sync_639_original_pad_rules_and_current_G5_search_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
         "--registration-sha256",
-        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
+        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -81,101 +81,145 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H020_fixed_free_208_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_210_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "c13af7624d829e09bac45c2389b59fa0f3298fafae7c1142bf66b9f597ffe195"
+        "a15cee50722a971def878fc5b1d5e7a99fda996006b86514303f6909837a280f"
       ]
     },
     {
-      "name": "read-D150-own-73-point-archive-with-recorded-diameter-reference-labels",
-      "script": "read_D150_own_full_and_retained_coarse_references_for_fine_controls_4f20805d.py",
+      "name": "contact-H060-fixed-sync-from-14-received-actual-states-through-first-return",
+      "script": "contact_H060_639_measured_prefix_retained_cartesian_source_4f20805d.py",
       "args": [
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--registration",
-        "parameters/read_D150_own_full_and_retained_coarse_references_for_fine_controls_4f20805d.json",
-        "--sha256",
-        "a2d20378a4fb77735902ccda7a0ee8826082631df1b0c6d44c0db40ef1352e38"
-      ]
-    },
-    {
-      "name": "a60-release-last-chord-from-actual-middle-well-and-saddle-physical-operators",
-      "script": "a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py",
-      "args": [
-        "--registration",
-        "parameters/a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.json",
-        "--sha256",
-        "eb43745f2f53b9412c473671d808ff5676213fcfe8232bdba7892a1766be5645",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "contact-H080-fixed-free-out50-actual1653-to1857-K32-K36-fine-kp256",
-      "script": "contact_H080_fixed_free50_measured_phase_K32_K36_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K32_K36_4f20805d.json",
-        "--registration-sha256",
-        "e91170947da9e0171c48317df9c44413acac4c31d36c2c2c92bcf332f2107850",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--weight-source",
-        "{task}/parameters/contact_H080_K32_fixed_free_source_38_pad_bands_4f20805d.json",
-        "--weight-source-sha256",
-        "d6ba79ce4b59c84a6f2af76ea5f3db94b9d41c32dffa899597c3633ef73eb357"
-      ]
-    },
-    {
-      "name": "H010-five-measured-half-fields-original-source-and-material-midpoints",
-      "script": "amplitude_H010_five_half_fields_shared_material_midpoints_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
         "--plan",
-        "parameters/H010_five_half_fields_shared_material_midpoints_4f20805d.json",
-        "--plan-sha",
-        "854f1a86916683fff2c941e41d4cf99ef8f97a1287abaa22c146d24f38aa45c3",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "a60-M11-added-material-work-at-both-real-affine-M9-roots",
-      "script": "fold_a60_M11_actual_well_and_saddle_material_work_4f20805d.py",
-      "args": [
+        "{task}/parameters/contact_H060_fixed_sync_211_actual_first_return_4f20805d.json",
+        "--plan-sha256",
+        "fb9a7973cde85c6fc8d90c66e6fd666acbb4af68dc79bd98cc79169ec9c8fa08",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a60_M11_actual_well_and_saddle_material_work_4f20805d.json",
-        "--request-sha",
-        "c8f37c808191c161cf34526d368521909ea2adb8ff137045668b880f219801f6",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "-1",
         "--minutes",
-        "265"
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H060-soft-free-from-16-received-actual-states-through-first-return",
+      "script": "contact_H060_639_measured_prefix_retained_cartesian_source_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_soft_free_211_actual_first_return_4f20805d.json",
+        "--plan-sha256",
+        "fdff703ba512d6c8810f6a334c5da84bb6f55e207b7915d21898a4a7b0851ef2",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "-1",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-sync-from-13-received-actual-states-through-first-return",
+      "script": "contact_H040_soft_sync_639_current_G5_from_registered_quadratures_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_soft_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+        "--registration-sha256",
+        "8d64281a2c1da5a129ab0836a302bea916b4b6e9fea2979b4d52ce6cebf4730f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H040_soft_sync_211_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "8de40370f3ecec6f2144895257b9dd2e9d99dfb3d6ea235cfba81297514aa9a1"
+      ]
+    },
+    {
+      "name": "contact-H080-soft-sync-actual-45-from-A-two-releases-634-source",
+      "script": "contact_H080_two_releases_from_own_fine_first_return_fields_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "--registration-sha256",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_sync_206_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+        "--release-plan",
+        "{task}/parameters/contact_H080_fine_sync_from_A_at_45_two_hand_releases_4f20805d.json",
+        "--release-plan-sha256",
+        "e5bccfc358d4171ca325f4dad75ac03a64f2599d5a09ebd17a370b920c710769"
+      ]
+    },
+    {
+      "name": "contact-H080-soft-sync-actual-90-from-A-two-releases-634-source",
+      "script": "contact_H080_two_releases_from_own_fine_first_return_fields_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "--registration-sha256",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_sync_206_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+        "--release-plan",
+        "{task}/parameters/contact_H080_fine_sync_from_A_at_90_two_hand_releases_4f20805d.json",
+        "--release-plan-sha256",
+        "d54afbd5b765c8b7bf3cb2f31a2c3fdc5ea10535753ab7ca5ba47a9b72d44d5a"
       ]
     }
   ]

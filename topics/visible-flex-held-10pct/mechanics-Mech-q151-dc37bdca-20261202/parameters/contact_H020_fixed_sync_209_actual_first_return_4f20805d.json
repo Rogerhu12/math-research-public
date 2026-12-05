@@ -1,0 +1,153 @@
+{
+  "run_id": 47533966593,
+  "job_id": 145717192569,
+  "source_commit": "a2dfb438bebe44a833b8a09c04159710fa238dd8",
+  "case": "contact-H020-fixed-sync-real-i5-from-original-193-to-first-return",
+  "archive_name": "q151-extension-47533966593-1-contact-H020-fixed-sync-real-i5-from-original-193-to-first-return",
+  "archive_id": 15948924511,
+  "archive_sha256": "fe4cdced2ff389547483e7f8c6b5976646208fcbf70277922989268aee1ca8e0",
+  "archive_bytes": 258678,
+  "zip_bytes": 258678,
+  "producer_job": [
+    "parameters/contact_H020_fixed_sync_193_real_chronological_archive_4f20805d_job.json",
+    "7073a754f1e28a0755a9ab87423297af7dd2f77c0635d7160dad2c5f8ff70861"
+  ],
+  "producer_request": [
+    "parameters/contact_H020_fixed_sync_193_real_chronological_archive_4f20805d.json",
+    "491ba6b76835e719e77f8e0aaba9ee51c69c69d0a0c482da8ac36d964c0cf8b8"
+  ],
+  "producer_entry": [
+    "scripts/contact_H020_fixed_sync_H040_soft_free_measured_first_return_after_own_weights_4f20805d.py",
+    "9796a7270923337fd93032133cbbdc01b5ea2e5e70ca4a82e514f783c49d628d"
+  ],
+  "owner_module": "contact_synchronous_budget_frames_to_actual_natural_A_cycles_4f20805d",
+  "source_registration_sha256": "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+  "physical_model": {
+    "A": "dfc81819ff392796f4e3ce9e9a28ff94c9298407deaddc0b939dcf309792018e",
+    "H0": "7b1f3cffbce4717a2a9d77ed7a2132f34d6c61f7e165c36a3d0cad69a2d6b9e5",
+    "W": "0d7b9985a8b7a0c42e9a8b6e4b3feb2cdb4c577c3b4c8e59b4597bdc8d9576d1",
+    "allowed_shell": 632,
+    "bands": [
+      "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+      "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+      "165bbaf996d2edeb41610607d6a472df123d49da9223aba9d38a31539f7a50c4",
+      "55da3fbd34573781a4deab4c21f14e2e9d20d2ded903188339ad60701fc0fc92",
+      "f065b6cddfe40c4635f110cc78a8c183062dfc51edf79487da0190ab15adb7fa",
+      "1fc04459ba4e3ecf43420acf0ef02110f9bff3e09fe02a26bae6f1ab51f8a26a",
+      "aaca80edf23933c958a366f962fbab5f45ec9de297a4eb018afd42588e63283d",
+      "bc1fdbf62e1d5f8f715382a1ee9306aaf83c3318889559b03b0f83ce6bacd7d8",
+      "d556326d43c4150a228cf2861e95f2eab96f47c630d807fe749046085693044e",
+      "767a8fe2535d81a0c44e1642e34f6e6279871ce5615edbcf8a922b06f2f98d74",
+      "9339af6dfdc55532bd9c1c249dd5da8fb349bf8231b5eb1e116a85281f77557e",
+      "8ac9cbbeb3de761a31b55f62c8a783c12ca0d6009c7f89571578f72a984b22bc",
+      "92138072443cce9568d44dc8d5100074876940abe27ff3a72aa85a1e67147cc9",
+      "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+      "165bbaf996d2edeb41610607d6a472df123d49da9223aba9d38a31539f7a50c4",
+      "55da3fbd34573781a4deab4c21f14e2e9d20d2ded903188339ad60701fc0fc92",
+      "f065b6cddfe40c4635f110cc78a8c183062dfc51edf79487da0190ab15adb7fa",
+      "1fc04459ba4e3ecf43420acf0ef02110f9bff3e09fe02a26bae6f1ab51f8a26a",
+      "aaca80edf23933c958a366f962fbab5f45ec9de297a4eb018afd42588e63283d",
+      "bc1fdbf62e1d5f8f715382a1ee9306aaf83c3318889559b03b0f83ce6bacd7d8",
+      "d556326d43c4150a228cf2861e95f2eab96f47c630d807fe749046085693044e",
+      "767a8fe2535d81a0c44e1642e34f6e6279871ce5615edbcf8a922b06f2f98d74",
+      "9339af6dfdc55532bd9c1c249dd5da8fb349bf8231b5eb1e116a85281f77557e",
+      "8ac9cbbeb3de761a31b55f62c8a783c12ca0d6009c7f89571578f72a984b22bc",
+      "92138072443cce9568d44dc8d5100074876940abe27ff3a72aa85a1e67147cc9"
+    ],
+    "centers": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+    "contact": [
+      96,
+      3072,
+      128
+    ],
+    "fixture": "fixed-sync",
+    "h_mm": 0.2,
+    "material": {
+      "capture": "12832b858d8d6ae79789d3f670fcf94406f3e30757113f9e16e8486d6ff5fad5",
+      "owner": "ef96fa0073914b67c074640484243160e39bc4073e421b9c5c9dca062379d549"
+    },
+    "native": "d0144c827b3d7d9e4944d92317831dc66003f6c9634bbcfc99d876de7d25e733",
+    "native_cycle_sha256": "6fb194289e0cf861b71882aa1d7751cec4190d413b470e8500f22a27d0ce464e",
+    "native_states_sha256": "a8dc4f57d1f21ce82180b93fca8ff77d97cdc0d7c3ff4e35732b62f2cd61787b",
+    "own_reference_document": "c7b03a604d366eea786bb4939005b29e8c1679e0d4e0a4ed32b0185b8fdc01ca",
+    "shell": 639,
+    "source_geometry": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "source_rule": "g5t512",
+    "spring_coordinates": 0,
+    "start": "natural A"
+  },
+  "allowed_shell": 632,
+  "spring_coordinates": 0,
+  "control_rows_sha256": "dfc81819ff392796f4e3ce9e9a28ff94c9298407deaddc0b939dcf309792018e",
+  "allowed_frame_sha256": "0d7b9985a8b7a0c42e9a8b6e4b3feb2cdb4c577c3b4c8e59b4597bdc8d9576d1",
+  "previous_nodes": {
+    "0": {
+      "detail": "dc0d3950f6b51a39d442a7d6cfd7a667f9b552071bca92526edcaeea088b4971.json",
+      "selected": "source_predecessor",
+      "summary": "3cb1a4c13368d05e6842476a16ebcd04c4a83d0999c743571087baafdf52c88a.json"
+    },
+    "1": {
+      "detail": "d3e2346ca4989da51adefcaf831c35967193d92a86c34d38f690c93957270112.json",
+      "selected": "source_predecessor",
+      "summary": "ab0bc29a81288811616e1a671345a89776d2bc5daa4bd934f1b417310b11a596.json"
+    },
+    "2": {
+      "detail": "719a1fd0eb0d452fc85f56d29ce03350175438b2d3d5147237b9040547b245e7.json",
+      "selected": "source_predecessor",
+      "summary": "94457b3527f9b0441e4de74e857000e62b8835549207fbb6ad865cdfc2ce1a05.json"
+    },
+    "3": {
+      "detail": "3dbb79c523c5e68966aca51f19d349064d8bc7de2b86cfef02b115a9cf574646.json",
+      "selected": "source_predecessor",
+      "summary": "6796882d9dc33e85c2e9a10cb205f440e49595fe7b7f8f42008ecb877898d4bc.json"
+    },
+    "4": {
+      "detail": "d076a9b46e692c2512cf3b0b2de188c843a00ba94ab2812228dc26935d89c045.json",
+      "selected": "source_predecessor",
+      "summary": "8ffcc32b682e54d436e193ee87f2453b717bb05b1bdc808f84c808a9322598d8.json"
+    },
+    "5": {
+      "detail": "c6e9e8dd4587848cd5bac9a2bb45916bad4ce20f6767c59592bd29ddbe0c585b.json",
+      "selected": "source_predecessor",
+      "summary": "df9cb0aa2e22cf924a22bbbc4e0f9d3a0cfd17adc54b2f19be8d9e618f618dd9.json"
+    }
+  },
+  "accepted_count": 8,
+  "producer_output_bytes": 0,
+  "fine_weights": [
+    "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+    "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+    "165bbaf996d2edeb41610607d6a472df123d49da9223aba9d38a31539f7a50c4",
+    "55da3fbd34573781a4deab4c21f14e2e9d20d2ded903188339ad60701fc0fc92",
+    "f065b6cddfe40c4635f110cc78a8c183062dfc51edf79487da0190ab15adb7fa",
+    "1fc04459ba4e3ecf43420acf0ef02110f9bff3e09fe02a26bae6f1ab51f8a26a",
+    "aaca80edf23933c958a366f962fbab5f45ec9de297a4eb018afd42588e63283d",
+    "bc1fdbf62e1d5f8f715382a1ee9306aaf83c3318889559b03b0f83ce6bacd7d8",
+    "d556326d43c4150a228cf2861e95f2eab96f47c630d807fe749046085693044e",
+    "767a8fe2535d81a0c44e1642e34f6e6279871ce5615edbcf8a922b06f2f98d74",
+    "9339af6dfdc55532bd9c1c249dd5da8fb349bf8231b5eb1e116a85281f77557e",
+    "8ac9cbbeb3de761a31b55f62c8a783c12ca0d6009c7f89571578f72a984b22bc",
+    "92138072443cce9568d44dc8d5100074876940abe27ff3a72aa85a1e67147cc9",
+    "be80d303a7dc2ea94ce7e4299d8e003bda832f26aa4ecd94763cbba466408fe2",
+    "165bbaf996d2edeb41610607d6a472df123d49da9223aba9d38a31539f7a50c4",
+    "55da3fbd34573781a4deab4c21f14e2e9d20d2ded903188339ad60701fc0fc92",
+    "f065b6cddfe40c4635f110cc78a8c183062dfc51edf79487da0190ab15adb7fa",
+    "1fc04459ba4e3ecf43420acf0ef02110f9bff3e09fe02a26bae6f1ab51f8a26a",
+    "aaca80edf23933c958a366f962fbab5f45ec9de297a4eb018afd42588e63283d",
+    "bc1fdbf62e1d5f8f715382a1ee9306aaf83c3318889559b03b0f83ce6bacd7d8",
+    "d556326d43c4150a228cf2861e95f2eab96f47c630d807fe749046085693044e",
+    "767a8fe2535d81a0c44e1642e34f6e6279871ce5615edbcf8a922b06f2f98d74",
+    "9339af6dfdc55532bd9c1c249dd5da8fb349bf8231b5eb1e116a85281f77557e",
+    "8ac9cbbeb3de761a31b55f62c8a783c12ca0d6009c7f89571578f72a984b22bc",
+    "92138072443cce9568d44dc8d5100074876940abe27ff3a72aa85a1e67147cc9"
+  ],
+  "producer_weight_plan": [
+    "parameters/contact_H020_fixed_sync_actual15_restore_measured_36_interior_bands_4f20805d.json",
+    "cb160ff60004738c411cb76840b487d08d0d3a58d2f899121f6a8664372ee7c8"
+  ]
+}

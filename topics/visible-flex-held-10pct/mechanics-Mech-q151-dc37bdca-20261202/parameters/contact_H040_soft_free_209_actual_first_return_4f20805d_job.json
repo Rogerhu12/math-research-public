@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-soft-free-from-13-archived-actual-states-to-first-return",
+  "script": "contact_H020_fixed_sync_H040_soft_free_639_archive_search_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
+    "--registration-sha256",
+    "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_free_209_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "0b3428cb6c8ee234f0b46d1b93b7142cbbc93e897b5decc766ad483a568a00eb"
+  ]
+}
