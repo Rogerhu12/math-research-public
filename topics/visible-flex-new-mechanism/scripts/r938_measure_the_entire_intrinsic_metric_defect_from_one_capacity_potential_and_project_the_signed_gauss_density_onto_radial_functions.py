@@ -14,10 +14,15 @@ def resolvent_upper(T,M=160):
     # The sup-norm lattice shell j contains exactly 8j points. For j>M the denominator
     # is at least min(1,pi/T)^4 j^4, and sum_{j>M} j^-3 <= 1/(2 M^2).
     tail=4/(min(1.,np.pi/T)**4*M**2)
-    return float(np.sqrt((exact+tail)/(2*np.pi*T)))
+    elementary=(1+np.pi/2)/(2*np.pi*T)+3/(4*np.pi)
+    return float(np.sqrt(min((exact+tail)/(2*np.pi*T),elementary)))
 
 
-def measure(sol,geo,degree=14):
+def measure(sol,geo,degree=14,reference=None):
+    """reference=(T_star, density, endpoint_length_ratios), where density(v)
+    returns (K_star P_star**2, its derivative with respect to v). A periodic
+    material phase and both open collars must be checked separately.
+    """
     v=sol['capacity_trial'];grad=sol['gradient_high'][:,:,0];mass=sol['measure']
     iv=np.einsum('nij,nj->ni',sol['inverse'],grad)
     b=np.einsum('ni,ni->n',iv,grad)
@@ -25,11 +30,19 @@ def measure(sol,geo,degree=14):
     K=geo['density']/geo['area'];capacity=float(sol['high'][0,0])
     if capacity<=0:raise ValueError('Nonpositive capacity trial energy')
     T=signed.TAU/capacity
-    B=chebvander(2*v-1,degree);weights=np.sqrt(mass*b)
-    coeff,res,rank,sigma=np.linalg.lstsq(weights[:,None]*B,weights*(K/b),rcond=1e-13)
-    if rank!=degree+1:raise ArithmeticError('The weighted radial polynomial projection is rank deficient')
-    g=B@coeff
-    gp=2*chebval(2*v-1,chebder(coeff))
+    if reference is None:
+        B=chebvander(2*v-1,degree);weights=np.sqrt(mass*b)
+        coeff,_,rank,_=np.linalg.lstsq(weights[:,None]*B,weights*(K/b),rcond=1e-13)
+        if rank!=degree+1:raise ArithmeticError('The weighted radial polynomial projection is rank deficient')
+        g=B@coeff
+        gp=2*chebval(2*v-1,chebder(coeff))
+    else:
+        Tstar,density,end_ratios=reference
+        if Tstar<=0 or len(end_ratios)!=2 or min(end_ratios)<=0:raise ValueError('Invalid fixed reference')
+        value,derivative=density(v)
+        g=Tstar**2*np.broadcast_to(value,v.shape)
+        gp=Tstar**2*np.broadcast_to(derivative,v.shape)
+        coeff=np.empty(0)
     delta=K/b-g
     J=float(np.dot(mass*b,delta**2));R=J/T**2
     CT=resolvent_upper(T)
@@ -39,8 +52,16 @@ def measure(sol,geo,degree=14):
               capacity=capacity,conformal_length=T,minimum_squared_speed=float(b.min()),
               maximum_squared_speed=float(b.max()),root_mean_residual=float(np.sqrt(R)),signed_square_residual=R,
               conditional_log_factor_upper=log_bound,finite_trial_and_quadrature_only=True,
-              projected_normal_equations_error=float(abs(B.T@(mass*b*delta)).max()),
+              projection='fitted radial polynomial' if reference is None else 'fixed selected metric',
               capacity_energy_consistency=abs(float(mass@b)-capacity))
+    if reference is None:
+        info['projected_normal_equations_error']=float(abs(B.T@(mass*b*delta)).max())
+    else:
+        alpha=Tstar/T
+        mean=float(np.max(abs(np.log(end_ratios))))+min(log_bound,log_bound**2/2)
+        mean+=T**1.5*np.sqrt(R)/(4*np.sqrt(6*np.pi))
+        info.update(target_modulus=float(Tstar),radial_modulus_ratio=float(alpha),
+                    conditional_log_gram_upper=float(2*(log_bound+mean+abs(np.log(alpha)))))
     return info,data
 
 
