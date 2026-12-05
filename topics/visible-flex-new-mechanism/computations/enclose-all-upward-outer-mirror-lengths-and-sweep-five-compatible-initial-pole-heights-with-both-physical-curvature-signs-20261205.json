@@ -1,0 +1,57 @@
+{
+  "source": "scripts/r939_enclose_every_upward_physical_mirror_between_the_two_registered_wide_rims_by_both_signed_turn_rates_and_its_actual_transverse_width.py",
+  "blob": "8ccb6e6f11901d870f8b23afbd997ff827849d59",
+  "weak_return": {
+    "run": 47504524153,
+    "artifact": 15925807880,
+    "zip_bytes": 3907,
+    "zip_sha256": "b37da710499a2b1fe3ef0a51c20536aac60d8a91ce6c8cb563f8e15c039961e5",
+    "field": {
+      "name": "summary.json",
+      "bytes": 6269,
+      "sha256": "ec0ddb3feaadbf9dd71297b6d845c98133f76498793c3917a8bf3e073c8a54af"
+    }
+  },
+  "outer_mirror": {
+    "S": "1.10",
+    "h": ".69",
+    "initial_H": "1.30",
+    "center_offset": ".2997",
+    "halfwidth": ".740",
+    "epsilon": ".000001",
+    "initial_heights": [
+      "1.30",
+      "1.335",
+      "1.36",
+      "1.39",
+      "1.42"
+    ],
+    "terminal_heights": [
+      "1.27",
+      "1.30",
+      "1.33",
+      "1.36",
+      "1.40",
+      "1.465"
+    ],
+    "tilts": [
+      "0",
+      ".35",
+      ".65"
+    ],
+    "levels": [
+      [
+        24,
+        144,
+        640,
+        3
+      ],
+      [
+        48,
+        384,
+        1536,
+        4
+      ]
+    ]
+  }
+}
