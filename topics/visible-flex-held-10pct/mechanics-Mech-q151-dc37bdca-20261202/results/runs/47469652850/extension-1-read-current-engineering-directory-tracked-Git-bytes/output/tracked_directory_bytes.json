@@ -1,0 +1,211 @@
+{
+  "schema": "q151-tracked-directory-bytes-v1",
+  "source_commit": "4bc1d135657b8fc0d2f195c2372f8a448840676d",
+  "task": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "root_README_git_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "measured_at_UTC": "2026-12-05T02:55:49.374932+00:00",
+  "tracked_blob_count": 16947,
+  "tracked_total_bytes": 200651522,
+  "directory_limit_bytes": 200000000,
+  "remaining_bytes": -651522,
+  "within_existing_directory_limit": false,
+  "git_metadata_sha256": "74b50bf3f21a7d18a55da43b267fcd192d323ca223bb18d67204af735c75754a",
+  "grouped_bytes": {
+    ".gitignore": 25,
+    "REPORT.md": 97886,
+    "REPRODUCE.md": 91078,
+    "RUN_LOG.md": 93637,
+    "SOURCE_MANIFEST.json": 991715,
+    "figures": 5376963,
+    "notes": 1605531,
+    "parameters": 3730339,
+    "requirements.txt": 60,
+    "results": 175553860,
+    "scripts": 12826482,
+    "workflows": 283946
+  },
+  "largest_run_directories": [
+    {
+      "run_id": "46926975423",
+      "bytes": 9769261
+    },
+    {
+      "run_id": "46931697963",
+      "bytes": 9652203
+    },
+    {
+      "run_id": "47416840103",
+      "bytes": 4759781
+    },
+    {
+      "run_id": "47458606490",
+      "bytes": 3955468
+    },
+    {
+      "run_id": "47414895521",
+      "bytes": 2625287
+    },
+    {
+      "run_id": "47191054342",
+      "bytes": 2608699
+    },
+    {
+      "run_id": "47360470464",
+      "bytes": 2529339
+    },
+    {
+      "run_id": "47363289643",
+      "bytes": 2408755
+    },
+    {
+      "run_id": "47249054908",
+      "bytes": 2349684
+    },
+    {
+      "run_id": "47339909482",
+      "bytes": 2318004
+    },
+    {
+      "run_id": "47398014025",
+      "bytes": 2216362
+    },
+    {
+      "run_id": "47419595031",
+      "bytes": 2005437
+    },
+    {
+      "run_id": "46709564962",
+      "bytes": 1968156
+    },
+    {
+      "run_id": "47280244657",
+      "bytes": 1751943
+    },
+    {
+      "run_id": "47170403207",
+      "bytes": 1708727
+    },
+    {
+      "run_id": "47168598134",
+      "bytes": 1522276
+    },
+    {
+      "run_id": "46979218720",
+      "bytes": 1405661
+    },
+    {
+      "run_id": "47180386168",
+      "bytes": 1310234
+    },
+    {
+      "run_id": "46935118573",
+      "bytes": 1296396
+    },
+    {
+      "run_id": "47450905019",
+      "bytes": 1262341
+    },
+    {
+      "run_id": "47149935428",
+      "bytes": 1245348
+    },
+    {
+      "run_id": "47232027285",
+      "bytes": 1152116
+    },
+    {
+      "run_id": "47341293163",
+      "bytes": 1143902
+    },
+    {
+      "run_id": "47449425507",
+      "bytes": 1083776
+    }
+  ],
+  "largest_tracked_files": [
+    {
+      "path": "results/source_receipts/original_free_native_path_records_4f20805d.tar.gz",
+      "bytes": 1205891,
+      "git_blob": "4bad15bba65748debe71f9585ca3e11c8526c68b"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 991715,
+      "git_blob": "15e482cc207bef28820d03da100549a68b40c937"
+    },
+    {
+      "path": "figures/q151_contact_shell_L1_4f20805d.png",
+      "bytes": 781723,
+      "git_blob": "6aa26a1cb2e046b9b7b180cb1d8b0f663c2febba"
+    },
+    {
+      "path": "figures/q151_contact_loads_L1_4f20805d.png",
+      "bytes": 775143,
+      "git_blob": "6903bc59f3546f631fed84b7cf9170443e7c6611"
+    },
+    {
+      "path": "results/runs/46715502967/surface-envelope/phase_surface_envelope_A.csv",
+      "bytes": 771332,
+      "git_blob": "c6cad831793d5d62680b7866a66f3c100874c017"
+    },
+    {
+      "path": "results/source_receipts/contact_first_level_original_cycles_4f20805d.tar.gz",
+      "bytes": 680264,
+      "git_blob": "03818dc5dacc0a117c3a5a4d000772fe93f09e18"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/output/cycle.json",
+      "bytes": 584622,
+      "git_blob": "a82e1b4df39fb4acee98a558a96626c1c052e1ac"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/cycle.json",
+      "bytes": 582618,
+      "git_blob": "3256dfd0a59cead8287df6f8f9e602f9f461ba8d"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/output/cycle.json",
+      "bytes": 581730,
+      "git_blob": "c6105ff1a0bc08ab2197c4d017e2cb6b375fd73c"
+    },
+    {
+      "path": "results/source_receipts/completed_intermediate_solver_records_4f20805d.tar.gz",
+      "bytes": 576847,
+      "git_blob": "88c41e433adf97e782cad2b5659cb03d7ed113b9"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/output/cycle.json",
+      "bytes": 576117,
+      "git_blob": "6443c2efe2d715c871cceeaf27faff816e5cb37e"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/cycle.json",
+      "bytes": 575461,
+      "git_blob": "d388083f5a13d3958e9fe0352ba86c6e58df7d87"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/output/cycle.json",
+      "bytes": 573920,
+      "git_blob": "fa5d903faede9970ed33215736aa35bab95ff95a"
+    },
+    {
+      "path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/output/cycle.json",
+      "bytes": 573083,
+      "git_blob": "5c27c1d17ae965afdc4d7bd5110d676392bb9781"
+    },
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/output/cycle.json",
+      "bytes": 564251,
+      "git_blob": "870d95d61c4fd2dadfb8692590eb665b72d44fca"
+    },
+    {
+      "path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/output/cycle.json",
+      "bytes": 564003,
+      "git_blob": "01c51db7231cae922d9a84bf112f753d18a8a567"
+    }
+  ],
+  "read_only": true,
+  "physics_file_contents_read": 0,
+  "new_shell_evaluations": 0,
+  "scope": "Tracked Git blob bytes at this immutable commit. This is directory housekeeping, not a new physical convergence criterion."
+}
