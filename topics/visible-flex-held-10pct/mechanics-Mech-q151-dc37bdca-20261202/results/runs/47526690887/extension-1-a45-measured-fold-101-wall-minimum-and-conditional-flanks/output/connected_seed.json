@@ -1,0 +1,58 @@
+{
+  "source": "47450905019/1/fold-a45-h00285-two-measured-sections-and-conditional-third/15910512904/acbf2b49eb508fd71edf31aa463b734a2793203db0636fecbe6f4823e368c4d9",
+  "same_middle_field_for_both_branches": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+  "prior_h_C": {
+    "G3": {
+      "x_sha256": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+      "state": "points/middle/G3/states/0b49f02535808a4e05f79f3cef30954eadca57149f4b53ee2f7ad9962bdb729b.npz",
+      "state_sha256": "0b49f02535808a4e05f79f3cef30954eadca57149f4b53ee2f7ad9962bdb729b",
+      "C_mm": 7.456838297830067
+    },
+    "G5": {
+      "x_sha256": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+      "state": "points/middle/G5/states/e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108.npz",
+      "state_sha256": "e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108",
+      "C_mm": 7.456838297830067
+    }
+  },
+  "witness": {
+    "x_sha256": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+    "reference_actions_relative": 3.182124129438011e-16,
+    "six_jet_relative": [
+      1.8896273846437187e-16,
+      1.1672026869887124e-16,
+      2.0569867505430419e-16,
+      3.844553233811552e-16,
+      2.3531645584869255e-16,
+      3.608286990762426e-16
+    ],
+    "original_grid_raw_equal": false,
+    "changed_native_keys": [
+      "dqq",
+      "polqq",
+      "y0",
+      "yr",
+      "samples"
+    ],
+    "control_error_mm": 1.7763568394002505e-15,
+    "pose_inf": 2.708944180085382e-14
+  },
+  "actual_G5_full_tangent": {
+    "replay": {
+      "k_N_per_mm": 2.0139465801629187e-08,
+      "force_N": -1.3853642414226841e-07,
+      "relaxed_radial_force_N": -1.384721092761918e-07,
+      "dr_dh_N_per_mm": 0.0006395958230504038,
+      "projected_inf": 2.0104984444915954e-09,
+      "energy_J": 9.797888989411429e-09
+    },
+    "H_sha256": "6b43b0cf497ea8a6c640f16a0271dd9de7571861229b8e92c10848beb30e17d6",
+    "radial_tangent_sha256": "a19abdf63fef882855dd3cd9862a4d4e5e853ff6b46d4628aa0eb92074e8f0aa",
+    "wall_tangent_sha256": "71f0d586515015a0a14ea43f30e6f070addc5fac1502e9325d1d66e494b218e1",
+    "original_full_tangent_reassembled": false
+  },
+  "old_fixed_frame_exact": false,
+  "old_radial_lift_exact": false,
+  "distant_flank_role": "upper",
+  "distant_flank_used_as_field_parent": false
+}
