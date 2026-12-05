@@ -286,7 +286,97 @@ class Layout:
                     metric_eigenvalues=out['e'],horizontal=out['horizontal'])
 
 
-def direction(groups,peak,den,trust,variant):
+def finite_shape_blocks(model,state,cap=45):
+    """Convex finite-step bounds on true bends and on both signs of each selected spatial chord."""
+    W=state['W'];rr=state['rec']['tested_radius'];N=state['N']
+    values=state['values'][1]
+    ids=np.unique(np.r_[ring.diverse(values,W,cap),np.argsort(values)[-cap:]])
+    D=model.bank.directions_at(ids)
+    angles=np.array([0.,np.pi/4,np.pi/2])
+    bends=finite.Bends(W[:,ids],rr,angles)
+    acc=[];lin=[]
+    for col in range(model.nb):
+        a,d=bends.column(D[:,:,:,col]);acc.append(a);lin.append(d)
+    limit=max(1.,1.+state['peak'][1])+.0009
+    blocks=[(bends.base,np.stack(acc,axis=-1),np.full(len(bends.base),limit),limit*np.stack(lin,axis=-1),'curvature')]
+    # A fixed hard source uses any orthonormal basis of its actual measured tangent plane.
+    pairs=np.concatenate([np.column_stack((hs['i'],hs['j'])) for hs in state['hits']])
+    base=len(model.q)+len(model.hard[0]);unique=np.unique(pairs%base)
+    free=unique[unique<len(model.q)];hard=unique[unique>=len(model.q)]-len(model.q)
+    Z=np.zeros((6,len(unique),3));delta=np.zeros((*Z.shape,model.nb))
+    Z[:,:len(free)]=W[:,free];delta[:,:len(free)]=model.bank.directions_at(free)
+    if len(hard):
+        zh=Z[:,len(free):];zh[0]=model.hard[0][hard];nh=model.hard[1][hard]
+        axis=np.eye(3)[np.argmin(np.abs(nh),axis=1)]
+        e=np.cross(nh,axis);e/=np.linalg.norm(e,axis=1)[:,None]
+        zh[1]=e;zh[2]=np.cross(e,nh)
+    ix=np.searchsorted(unique,pairs%base)
+    signs=np.ones((*ix.shape,3));signs[:,:,2]=np.where(pairs>=base,-1.,1.)
+    chord=finite.Chords(Z,ix,signs,rr)
+    acc=[];lin=[]
+    for col in range(model.nb):
+        a,d=chord.column(delta[:,:,:,col]);acc.append(a);lin.append(d)
+    depth=min(.99,max(0.,float(max(state['peak'][2:4])))+.0004)
+    # For both signs, depth/r <= d iff 2r |N.chord| <= |chord|^2 + (2d-d²)r².
+    rhs=np.maximum(1+(2*depth-depth*depth)*rr**2*chord.inv,np.linalg.norm(chord.base,axis=1)+1e-9)
+    blocks.append((chord.base,np.stack(acc,axis=-1),rhs,np.stack(lin,axis=-1),'balls'))
+    return blocks
+
+
+def separate_binary_forms(A,D,L,dL,x):
+    """Separate every tangent ray at each selected site using its degree-two trigonometric determinant."""
+    cols=D.shape[-1]
+    A=A.reshape(-1,3,3);D=D.reshape(-1,3,3,cols)
+    L=L.reshape(-1,3);dL=dL.reshape(-1,3,cols)
+    vec=A+np.einsum('nijk,k->nij',D,x)
+    rhs=L+dL@x
+    V=np.concatenate((rhs[:,:,None],vec),axis=2)
+    mean=(V[:,0]+V[:,2])/2
+    cos=(V[:,0]-V[:,2])/2
+    sin=V[:,1]-mean
+    signature=np.array([1.,-1.,-1.,-1.])
+    product=lambda a,b:np.einsum('ni,i,ni->n',a,signature,b)
+    p=product(mean,cos);q=product(mean,sin)
+    d=product(sin,sin)-product(cos,cos);e=product(cos,sin)
+    poly=np.column_stack((e-q,-2*(p+d),-6*e,2*(d-p),q+e))
+    selected=[]
+    for i,pol in enumerate(poly):
+        # Include pi, the missing tangent-half-angle endpoint, and the minimum of the affine right side.
+        theta=np.r_[np.arange(12)*np.pi/6,np.arctan2(sin[i,0],cos[i,0])+np.pi]
+        mx=np.max(abs(pol))
+        if mx>0:
+            roots=np.roots(pol/mx)
+            real=roots.real[abs(roots.imag)<=2e-8*(1+abs(roots.real))]
+            theta=np.r_[theta,2*np.arctan(real)]
+        s=np.sin(theta);c=np.cos(theta)
+        coeff=np.column_stack(((1+c-s)/2,s,(1-c-s)/2))
+        v=coeff@V[i]
+        excess=np.linalg.norm(v[:,1:],axis=1)-v[:,0]
+        selected.append(coeff[int(np.argmax(excess))])
+    sel=np.asarray(selected)
+    return (np.einsum('ni,nij->nj',sel,A),np.einsum('ni,nijm->njm',sel,D),
+            np.einsum('ni,ni->n',sel,L),np.einsum('ni,nim->nm',sel,dL))
+
+
+def finite_supports(blocks,step,n,threshold=2e-7):
+    """Separate the finite SOC at a trial step in physical coefficient units."""
+    row=[];rhs=[];gaps={}
+    for A,D,L,dL,name in blocks:
+        nb=D.shape[-1];x=step[:nb]
+        if name=='curvature':A,D,L,dL=separate_binary_forms(A,D,L,dL,x)
+        V=A+np.einsum('nij,j->ni',D,x);size=np.linalg.norm(V,axis=1)
+        gap=size-L-dL@x;gaps[name]=max(gaps.get(name,0.),float(np.max(gap,initial=0.)))
+        bad=np.flatnonzero(gap>threshold)
+        if not len(bad):continue
+        use=bad[np.argsort(gap[bad])[-24:]]
+        unit=V[use]/np.maximum(size[use,None],1e-100)
+        C=np.einsum('ni,nij->nj',unit,D[use])-dL[use]
+        row.append(np.pad(C,((0,0),(0,n-nb))))
+        rhs.append(L[use]-np.einsum('ni,ni->n',unit,A[use]))
+    return row,rhs,gaps
+
+
+def direction(groups,peak,den,trust,variant,extra=()):
     n=len(trust);ng=len(peak);rows=[];rhs=[];group_ids=[];selected_vectors=[];selected_values=[]
     for g,v,J in groups:
         ids=np.argsort(v)[-42:]
@@ -294,6 +384,9 @@ def direction(groups,peak,den,trust,variant):
         rows.append(hstack((csr_matrix(J[ids]*trust/den[g]),csr_matrix(sl),csr_matrix((len(ids),n))),format='csr'))
         rhs.extend(-v[ids]/den[g]);group_ids.extend([g]*len(ids))
         k=int(v.argmax());selected_values.append(float(v[k]));selected_vectors.append(J[k]*trust/den[g])
+    core_count=len(rhs)
+    for M,z in extra:
+        rows.append(hstack((csr_matrix(M*trust),csr_matrix((len(M),ng+n))),format='csr'));rhs.extend(z)
     I=eye(n);Z=csr_matrix((n,ng))
     rows.extend((hstack((I,Z,-I)),hstack((-I,Z,-I))))
     maxima=np.maximum(peak,0.)/den
@@ -304,7 +397,7 @@ def direction(groups,peak,den,trust,variant):
     res=linprog(np.r_[np.zeros(n),weight,np.full(n,.015/n)],A_ub=vstack(rows,format='csr'),
                 b_ub=np.r_[rhs,np.zeros(2*n)],bounds=[(-1,1)]*n+[(0,float(v)) for v in upper]+[(0,1)]*n,method='highs')
     if not res.success:raise ArithmeticError(res.message)
-    dual=np.asarray(res.ineqlin.marginals[:len(rhs)])
+    dual=np.asarray(res.ineqlin.marginals[:core_count])
     which=np.asarray(group_ids);v=np.asarray(selected_values);D=np.asarray(selected_vectors)
     pos=np.r_[0,np.cumsum([min(42,len(g[1])) for g in groups])[:-1]]
     family=which[pos];active=[]
@@ -370,6 +463,9 @@ def clamped_gauss_moments(sol,geo,clock,reference_T,radial_mesh,eps=1e-6):
 
 def main():
     cfg,src,out=map(Path,sys.argv[1:4]);op=json.loads(cfg.read_text())['operator'];start=time.perf_counter_ns()
+    if op.get('finite_physical_cuts',False):
+        global finite
+        import r938_control_finite_cartesian_shape_changes_with_the_actual_covariant_accelerations_and_two_moving_normal_ball_tests as finite
     def write_obj(name,**arr):
         f=out/name;np.savez_compressed(f,**arr)
         with f.open('rb') as raw:return dict(name=name,bytes=f.stat().st_size,sha256=hashlib.file_digest(raw,'sha256').hexdigest())
@@ -490,7 +586,18 @@ def main():
         for it in range(iterations):
             groups=[]
             for m,state in zip(model,read):groups.extend(m.rows(c,state))
-            step,ep,lp=direction(groups,p,den,trust*scale,stale%2)
+            blocks=[]
+            if op.get('finite_physical_cuts',False):
+                for m,state in zip(model,read):blocks.extend(finite_shape_blocks(m,state))
+            cuts=[];finite_reports=[]
+            for ex in range(5 if blocks else 1):
+                step,ep,lp=direction(groups,p,den,trust*scale,stale%2,cuts)
+                if not blocks:break
+                ar,br,gap=finite_supports(blocks,step,n)
+                finite_reports.append(dict(pass_index=ex,maximum_excess=gap,new_rows=sum(len(z) for z in br)))
+                if not ar:break
+                cuts.extend(zip(ar,br))
+            lp['finite_physical_cones']=finite_reports
             key=hashlib.sha256(c.tobytes()+step.tobytes()).hexdigest()
             if key in used or np.max(abs(step)/scale)<1e-9:break
             used.add(key);old=merit(p,den);trials=[];accepted=None
@@ -500,6 +607,11 @@ def main():
                 trials.append(ticket)
                 if min(der)<=.08:
                     ticket['rejected']=['material_orientation'];continue
+                if blocks:
+                    _,_,fgap=finite_supports(blocks,amp*step,n)
+                    ticket['finite_physical_excess']=fgap
+                    if max(fgap.values(),default=0.)>3e-6:
+                        ticket['rejected']=['finite_shape_covariant_or_chord_bound'];continue
                 new=[m.read(y) for m in model];actual=maxima(new)
                 growth=actual-np.maximum(0,p[:6])
                 guard=np.flatnonzero(growth>np.array([.0008,.0014,.00065,.00045,.00025,.0002]))
