@@ -644,7 +644,7 @@ K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN
 
 90°增广K65/M9空间的两源同场折点为 $h=.00226361$ mm、$C=7.55584$ mm，厚度线性分辨区间.00226259–.00226464 mm。所问.1–.8 mm为该中心的44.2–353倍。在1.01倍厚度，近满支的局部幅反力最小值仍为正，两源区间+.01783–+.01935 µN。45°同级折点 $h=.00304749$ mm、$C=7.36955$ mm，线性分辨区间.00304536–.00304962 mm。45°增厚1%时，两源局部最小反力区间为+.02349–+.02486 µN。两角的.99倍邻厚和相邻位移空间尚待核。[两个局部中心及厚侧读数](notes/section11_sources_4f20805d.md#同厚近满瓣折点的局部厚侧)
 
-同为90°、.00218 mm，周向从M9加至M11后，旧鞍、中间场、井在780个新增方向上的余力均超过原驻点门槛。在旧井的同一幅值8.052866 mm重新松弛，M9→M11总能差.877%，膜能差15.01%，中／外／内绝峰差15.49%／4.96%／2.51%。M11两实截面在幅7.571155–8.052866 mm夹住由负转正的幅反力，本级井鞍能差仍待两根。[相邻周向空间的实场](results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json)
+同为90°、.00218 mm，周向从M9加至M11后，旧鞍、中间场、井在780个新增方向上的余力均超过原驻点门槛。在旧井的同一幅值8.052866 mm重新松弛，M9→M11总能差.877%，膜能差15.01%，中／外／内绝峰差15.49%／4.96%／2.51%。沿M11同支接得近满幅井 $C=7.908485$ mm。与M9实井相比，幅值、总能、弯能和内面峰均差<2%，膜能、中面峰、外面峰和径向刚度仍差8.82%、3.96%、4.41%和5.20%。M11邻鞍与势垒待核。[同厚两实井](results/source_receipts/a90_M11_measured_high_amplitude_minimum_and_M9_comparison_4f20805d.json) [相邻周向空间的实场](results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json)
 
 90°和45°各从负反力中间场沿幅值两侧连续接到一对鞍／井。下表分别用同厚规定族峰值弯能（90°）和本角规定弯能作分母，列出垒比 $R$ 及对应的 $\mathrm dR/\mathrm d\ln h$。[规定族各角弯能](results/runs/46709564962/phase-fine/direct_q151_n512_g4.json)
 

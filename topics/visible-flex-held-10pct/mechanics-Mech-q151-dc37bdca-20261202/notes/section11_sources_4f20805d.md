@@ -316,6 +316,8 @@ M7的27.01%属于该空间；嵌入M9后，旧鞍、井均有可行下降方向�
 
 [M9同控实井](../results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) · [M11同控实场](../results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json)
 
+同厚90°近满幅支分别在M9和M11内连续定位到井。M11从本级中场沿三个实测步达到 $C=7.908485454$ mm，双源径向反力区间[−3.92,+7.02]×10⁻¹⁰ N，线性位置分辨量.00224 mm。G5的4516维定幅截面最小特征值+6.54894×10⁻⁵，放松径向刚度+3.13825×10⁻⁷ N/mm，本级两积分的六项能量和面峰比较均通过2%。按M11作分母比较两级各自的井，幅值、总能、弯能、内面峰差1.82564%、.92526%、1.69942%、.58100%，膜能、中面峰、外面峰及径向刚度差8.81984%、3.95965%、4.41364%、5.19844%。本段两井的幅值可以不同。上表固定同幅比较另列。M11本级邻鞍及厚度折点仍未定。[两空间的实井、误差带与八项相邻量](../results/source_receipts/a90_M11_measured_high_amplitude_minimum_and_M9_comparison_4f20805d.json)
+
 ### 固定30度且允许幅值变化的实场
 
 [六个低幅场、零端及逐量差](section11_measured_comparisons_4f20805d.md#固定方位30度的低幅驻点与零幅端点) · [六场虚功与响应](section11_measured_comparisons_4f20805d.md#自由方位加载与返回)
