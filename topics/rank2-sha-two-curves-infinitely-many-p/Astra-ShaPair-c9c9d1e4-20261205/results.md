@@ -94,3 +94,6 @@
 
 
 - [R46](results/R46-one-wild-and-one-tame-direction-in-the-original-quadratic-mazur-tate-element.md)（已证明，中间结果）：完整原Θ_{d,p²q}的wild/tame uv精确为固定p单位乘Σ_{u,v}λ_q(Nu)ℓ(v)g_d(C_u+vQ)。旧Gauss τ_f=−f、真实p²分母约消、全部低阶项和两轴差均付；A11下降Fp，私MT R88全模数结论适用同一个usual群。完整q-norm一阶非零仍未对无穷p证明。
+
+
+- [R47](results/R47-the-full-wild-tame-coefficient-on-the-fixed-old-pole-set.md)（已证明，中间结果）：R46真正原uv等于明确p单位乘完整q-norm一阶和Σ_uλ_q(Nu)K_{d,p}(C_u)，其中K=barU_pD^{p−2}g_d∈Fp(E)，每个原固定旧极的阶恰2p−1。wild p²点格消去，Igusa周期差与nonunit及低质量项全付；尚未证明完整q和对无穷研究p非零。

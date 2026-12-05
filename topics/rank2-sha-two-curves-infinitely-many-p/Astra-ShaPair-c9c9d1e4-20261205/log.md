@@ -188,3 +188,12 @@ R46由root/global独立逐式核aux e6c4393原稿。有限Gaussian Gauss精确τ
 #84 R32/R33/R37均读；共同polylog底数的scalar gcd lcm已到log G∼J，但不是native jet整Smith。toric正接其真实联合image，避免重复R37；global已把多β同Σ_D无条件基线加入88361124，仅作适用性审计。新增检索Kriz–Nordentoft 2310.20678及母R1081：前者普通twist非消失不供原二次项，后者明确first auxiliary layer的完整norm门，不以深辅助层替换。
 
 R45 a9d09897已核远端blobcf5ac7b6，#86评论7431505912；#84交叉7431546629。执行端04:15与04:23均502，不能运行git；公最近实际pull03:59:26、私03:32:00仍保持。04:23 API读取公07bf04a2/私2c32c573，三README blob未变；仅记API读点，继续退避恢复。
+
+
+## 2026-12-05 04:33 UTC — 原混合二次项的固定旧极一阶核
+
+R46已顺推bf52da548b219191407724636ab31a042cefb50b，远端blob0aef62ce75c8e8e24e37ef1fc83c1d5a957cea1d逐字一致，#86评论7431902764。根另全文读母R1138（d9e029c4），其一般simple-pole投影/Weil reciprocity确允许本题Nq旧极系数，Frobenius不固定时保π²A，未偷换同一源。私库04:30:57实际pull重试仍在进程启动前502，最近成功03:32读点不变。
+
+R47原短稿2715bd4c逐式核：m=p−1，普通Igusa b^m≡α；ℓ(x)≡(x^{2m}−x^m)/(pm)modp且nonunit贡献零。R46原primitive mass=0 modp使M_m∈p，故(a_p−b^m)D^mR1项除p后仍零。Wilson给(p−1)!/m=1，完整I1=α⁻²Σλ K，接R46 I1=−A11/(q barπ²)精确得A11=−Σλ K。最高极从binom(−(p−1),p)=−1modp付，U的cD项不能消2p−1阶；所有旧极都保留，K定义于Fp。原q-norm一阶总和非零仍缺。
+
+与#84 R37对接的真实native jet image已在#84评论7431902940登记；toric核局部拓扑生成元与原椭圆形式群作用，普通与惰性的细Smith不同，正在独立审，未先宣称源membership。aux继续split q ray的完整原uv，先排K上局部增广自动消失，未拿single Gaussian点非零当原结论。

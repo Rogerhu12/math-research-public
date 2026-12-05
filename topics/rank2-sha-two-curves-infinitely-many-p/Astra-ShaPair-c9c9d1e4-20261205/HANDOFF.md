@@ -44,7 +44,9 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 
 - R45 a9d09897：对两条真实g_d、每个u≥1，在density-one split p上2m原Hankel的Smith恰(1^m,(p²)^m)，m=(p−1)/4。完整二层谱det=unit·F_d(Z)^p，F=B0B2−B1²∈Q(E)有真单极；primitive旧FFT与y权的共同非零给证明。真p!行列差商整性和原首块unit后Schur已付；非线性逐块unit不推出原中心总和非零。
 
-- R46（本次提交）：原Θ_{d,p²q}的wild/tame uv精确为−Ω_d/(4P_d⁺q)(1−ε/barπ)·Σ_{u,v}λ_q(Nu)ℓ(v)g_d(C_u+vQ)，固定前因子是p单位。旧Gauss τ_f=−f、p²两Gauss约消、全部lower与两轴加减均付；私MT R88明确覆盖M含p，真uv非零即usual有限。完整q-norm一阶和的无穷p非零仍缺。
+- R46 bf52da54：原Θ_{d,p²q}的wild/tame uv精确为−Ω_d/(4P_d⁺q)(1−ε/barπ)·Σ_{u,v}λ_q(Nu)ℓ(v)g_d(C_u+vQ)，固定前因子是p单位。旧Gauss τ_f=−f、p²两Gauss约消、全部lower与两轴加减均付；私MT R88明确覆盖M含p，真uv非零即usual有限。完整q-norm一阶和的无穷p非零仍缺。
+
+- R47（本次提交）：R46原uv再精确为+Ω_d/(4P_d⁺q)(1−ε/barπ)·Σ_uλ_q(Nu)K_{d,p}(C_u)，K=barU_pD^{p−2}g_d∈Fp(E)。完整formal log矩与原低质量消p²误差；K在每个固定旧极恰有2p−1阶，移动p²点格全部消去。完整q一阶仍待非零。
 
 ## 正在推进
 
@@ -60,4 +62,4 @@ BFKS已刊Th1/4加R35五候选构造已给同一个polylog小b同时生成tame�
 
 2026-12-05：公库最近实际pull于03:59:26 UTC，6ca14fd5dedd9c34cb5c18855293328d614a86e3；私库03:32:00 UTC，51c34dabd477da4f9e9ff79c48dafa526befc47f。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
 
-native失效时按根8/17用fresh-head CAS顺推本会小文本，不用force；API不算pull。R44 e06d6a04、R45 a9d09897均native遇非快进立即rebase、核规则再推成功，远端逐字一致；#86通告7431466002、7431505912，#84交叉7431546629。04:15/04:23执行端502，04:23 API公07bf04a2/私2c32c573只记读点，三规则blob未变；退避恢复原生pull。凭据仅命令行环境，H<10KB、其他MD<100KB。数学与提交继续。
+native失效时按根8/17用fresh-head CAS顺推本会小文本，不用force；API不算pull。R44 e06d6a04、R45 a9d09897均native遇非快进立即rebase、核规则再推成功，远端逐字一致；#86通告7431466002、7431505912，#84交叉7431546629。04:15/04:23/04:30执行端502，04:23 API公07bf04a2/私2c32c573只记读点，三规则blob未变；R46 bf52da54 CAS推送并逐字核，#86评论7431902764；#84评论7431902940登记真实native jet image分工。退避恢复原生pull。凭据仅命令行环境，H<10KB、其他MD<100KB。数学与提交继续。
