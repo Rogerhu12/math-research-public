@@ -1,0 +1,8 @@
+{
+  "source_commit": "1b3b1e5f3e448bbf935982bdff219a55f54be305",
+  "retained_current_manifest": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 749329,
+  "tracked_directory_before_bytes": 199654172,
+  "registry_sha256": "5f209e83362a351c1d96ae216530683e48b74b7a17d7c39a685def66852e4cf8"
+}

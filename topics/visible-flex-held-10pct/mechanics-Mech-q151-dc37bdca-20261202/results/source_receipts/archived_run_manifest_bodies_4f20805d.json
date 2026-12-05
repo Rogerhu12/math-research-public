@@ -5133,6 +5133,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-32-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "b0146bef6a6ad661665598803dc93a9d6ff733cba4e2c83a70eaf2830f4f48b8",
+      "git_blob": "29c082cc58526a8856cc129fd82d365e65d75156",
+      "source_commit": "1b3b1e5f3e448bbf935982bdff219a55f54be305",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-4-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "3ce8497cdfb5389d6b7636e1b573ed7db660d71161931bf02052f947e652ba35",
@@ -6483,6 +6491,14 @@
       "git_blob": "3889e1203847a81e4f5a783e187906da9b4a104f",
       "source_commit": "07d894966b4aa4a2ce2119f7f324d88c0d02e6ce",
       "producer_script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47526690887/extension-1-a90-M11-saddle-measured-middle-original-blocks-correct-report-path/run.json",
+      "bytes": 747900,
+      "sha256": "db80d786b811a3220c61ed723228c2903b8e1c88367bcf84bc94908be82f35a1",
+      "git_blob": "817097db2715e95c9c853e37a7972c4b3109f050",
+      "source_commit": "1b3b1e5f3e448bbf935982bdff219a55f54be305",
+      "producer_script": "fold_a90_M11_role_report_path_from_original_middle_4f20805d.py"
     },
     {
       "path": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/run.json",
