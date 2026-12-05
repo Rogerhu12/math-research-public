@@ -80,3 +80,17 @@ These same new disks and the genuine moving waist extend to a closed embedded fa
 on the moving tube; only its first term is used outside. Here $c(x)$ is the product of the quintic step from $.018$ to $.59$ in world height and a cutoff equal to one for $|x|\le3$ and zero for $|x|\ge4$. The cap cutoff equals one at material angle $\le.832$, $|d|\le.010$, and vanishes outside the stated tube. The two parts give exactly $\partial_t F_t$ on the retained moving hard neighborhood, which remains above $.59329$ after the permitted $.010$ tube change. Both vanish near the equatorial cylinder. The resulting smooth-in-space $C^2$ velocity, together with its reflected lower field, has a global flow. Applying this after the true changing-waist map gives one continuous motion of the entire sphere. The same $A=1.36$, $B_1=1.42$ terminal radial compression fixes both hard open neighborhoods: the cap derivative estimate in the preceding example still holds with $|\dot h|<.032$, $|\dot\ell|<.137$, and the two terminal hard radii have strict room. The complete free annuli still require their actual common-metric and whole-surface rolling checks. The six strict exclusions above apply only to the six earlier positions.
 
 [Joint pose source](../scripts/r939_fit_both_directions_of_the_intrinsic_hard_distance_comparison_on_the_changing_waists_by_moving_the_entire_spherical_screw_caps.py) · [Full moving-bridge evaluator](../scripts/r939_measure_the_closed_sphere_after_transporting_both_true_pitched_caps_and_their_full_collars_over_the_changed_waist.py)
+
+
+## The complete free transition on that same fit
+
+Run 47560265186, job 145799669755, recovered the original complete six-jet fields and the four previously saved changing-waist fields. It integrated the Eulerian flow and its two spatial variational equations. The material-tube inverse error was below $4.1\,10^{-16}$, the forward time-velocity difference below $8.0\,10^{-10}$, and the first and second spatial differences of the Eulerian field below $7.6\,10^{-11}$ and $1.40\,10^{-6}$. The calculations used the original material metric of the certified initial surface.
+
+| Layout | Time | Relative squared principal stretches | Signed principal-curvature range | Inward, outward sampled ball penetration |
+|---|---:|---|---|---|
+| Work, 2,400 points | $1/2$ | $[.24402,2.13776]$ | $[-7.50044,22.99873]$ | $.18620,\ .03692$ |
+| Independent, 8,064 points | $1/2$ | $[.22232,2.14788]$ | $[-7.70956,24.00217]$ | $.20045,\ .04606$ |
+| Work, 2,400 points | $1$ | $[.07833,3.52601]$ | $[-14.59244,268.06443]$ | $.27967,\ .21380$ |
+| Independent, 8,064 points | $1$ | $[.06361,3.53644]$ | $[-15.72253,309.00515]$ | $.29203,\ .21632$ |
+
+The same terminal grid point attained the peak bend before and after the exterior radial compression on each respective layout. The independent terminal cap and waist relative Gram errors were at most $4.19\,10^{-12}$ and $1.64\,10^{-13}$. The two free connecting regions account for the geometric failure of this complete extension. The inequalities proved on the whole three-piece hard union continue to hold, including the reverse clearance. In 24.69633 seconds the calculation saved all four true spatial six-jet arrays in artifact 15950110156 (2,823,731 bytes, SHA-256 `c06c5a6394468c989b8d9f40bf73651cc2fb77b7f1304f6984e47e2086e60613`). Its 6,124-byte summary has SHA-256 `6dad3c77fd70162f1d1aa0f44fdab6e55b0e817b23e6a6569dd302e0a567b250`.
