@@ -50,6 +50,8 @@
 
 - R22[原极点补篇](results/R22-supplement-first-shell-residues-of-the-complete-fixed-germs.md) 指定outer第4槽后，整germ三零截面的每一级连通分点留数赋值恰5/(p−1)；完整ω⁻¹投影恰接R8原unit log，第四整除阈值4+1/(p−1)。另已给其余三槽自由的完整outer χ投影；一般σ用固定Gaussian β及Fay展开仍归同一原f_d。深度条件只控三零值，不控全函数；尚无无穷p低估值。
 
+- [R23](results/R23-original-angular-order-from-two-fixed-old-cm-evaluations.md) 已将原order-p角深度等同于同一one-sided CM包Πθ在两个固定old测试点的比值Z：E73为整单位参考、共用新Q归一、共轭共享标量已付，O[Cp]粘合得(Z)=(H_Q)。旧点固定但eigenpacket随Q、θ变；尚无原一阶非零，无全p^a兼容断言。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则

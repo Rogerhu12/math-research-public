@@ -157,3 +157,11 @@ R21同Q补篇已推c3b7326bdffbbec846d68e154224336b8b8953c7。主代理完整核
 再核全ω⁻¹重索引给−4倍residue和=原unit log；R8的Gauss赋值(p−2)/(p−1)给阈值4+1/(p−1)。formal multiplicative坐标给最近非零log zeros恰一级shell，故真radius，但不推出selected residue低估值。原germ三自由变量完整投影及全Frobenius分支Fay展开继续研究。
 
 发布前补审full outer定本(12)–(14)：逐项核第一T²项的1/4、M的z₂与−2b₃因子、endpoint在outer槽正则而仍留原对角。两次primitive的affine常数被全非平凡χ和消去。固定β部分分式在E[β]两simple极族及−V/T₀−V双/单极逐主部比对，τ反变常数0；β prime-to-old确保f_d(−U)正则。增加明确边界：原第四整除仅约束三零值，不能据此声称full outer函数逐系数更深。
+
+## 2026-12-05：R23 one-sided同包固定old点
+
+R22 full outer补篇已推a1c584dd2819dca2a90152a319fd3840583d724b，保存前三槽自由的完整原χ投影及全σ的固定Fay式。R23根已全文审：两个primitive BC因子、新Q/73对侧Kirillov因子、2/3 unramified determinant twists、Pic O3两点与Pic O1一点的真计数；手算Tunnell73的16/12完整解数，确认E73参考在原r,s≠±1射线为unit及Q1321只校准特征零常数。
+
+global独立复核选定位共轭与O[Cp]粘合。定本补C=T_{ω⁻¹}^{−1}conj及Cπ(g)=ω(det g)⁻¹π(g)C，由同一reference固定bθ；Dθ的共轭系数在旧2模型中恰为固定C₂作用，故两old lines仅差固定k₁/k₃，73/Q的moving factors真相消。未假设split p位被复共轭固定，也未给不同Π任意各自定标。纤维积的product=intersection及unit inverse兼容已逐式核，未外推至p^a全塔。
+
+新的dual-number Hecke投影与companion零period方向仍在校验，尚未用未证transport消去来登记非零性。全部主目标仍未证明，继续同一原读数。

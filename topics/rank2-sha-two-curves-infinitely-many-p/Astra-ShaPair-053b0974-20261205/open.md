@@ -119,3 +119,9 @@ nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中�
 指定每项outer operator占第4槽后，三零截面确为完整D(0,0,0,t)，没有删V₃端项（它在首层处正则）。每个simple Laurent residue皆有固定低赋值5/(p−1)，其全ω⁻¹投影却精确承受R8原第四整除深度。故不能从有极点、精确p-adic radius或单残数非零推出原bad-p的反面。要继续的是全三自由槽的原χ投影或同一真非零minor上的估值，不将三零slice的投影条件扩到整个germ。
 
 完整outer投影(12)已保持其余三槽自由；全σ的(14)把冻结q(σQ)的原旧总和还原成同一f_d及固定β-kernel平移。原bad条件目前只控制(12)在三零点的值，不能给B₁(P)、B₂(P)与整个三变量函数逐系数添深度。
+
+## R23：同一one-sided CM包的两个固定old点
+
+两个真实old测试点与局部线在固定模型中已指定，新Q无需邻点translate。参考E73(γ)在原regular ray上为整unit；两个测试共享Πθ的所有moving全局/局部scalar，共轭算子在同一reference上定标，故同一选定位的valuation恰等于原H_Q。order-p纤维积给整元同理想，不是仅complex绝对值相等。
+
+剩余是Πθ随Q与θ变化时，原old点评价比值的一阶。没有固定独立于Q的global eigenbasis，也未给所有p^a的family兼容。正在核一阶Hecke projector及companion packet的全transport项；其character导数处于自扩张，不能不证前件就归入#84R26的固定Π-local test理想。

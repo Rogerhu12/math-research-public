@@ -145,3 +145,6 @@ R21同Q补篇未换辅助素点：原角读数的nonsplit核保留全部odd频�
 R22原极点补篇将固定germ的一条完整slice接回R8原分点unit：每个一级点留数恰v=5/(p−1)，而全ω⁻¹和的第四整除阈值为4+1/(p−1)。这付了真实pole/原判据接口，未排selected-character抵消；usual无限只给深度条件，不与单CLS失败等价。
 
 同补篇(12)现为全三自由槽的实际outer投影，(14)对每个σ用固定奇Gaussian β给完整Fay展开；不以σ=1替代所有分支。R27的无小因子筛族不能擅自与旧split σ=1求交；若合并它只能选有限分拆实际出现的σ。
+
+
+R23的固定old点入口保留实际原角深度：one-sided包Πθ的两个tests、rank-zero E73整参考、共同共轭scalar给vϖ Z=vϖ H，继而order-p整group ring同理想。它改变family而非任取固定Π的Q-local向量。仍须证明其真实一阶非零，不能把固定评价点当作固定函数或把norm非零当作局部unit。
