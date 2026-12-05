@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_audit_the_ten_retained_initial_definitions_and_bound_their_cartesian_control_fields_without_geometry_evaluations.py",
-  "source_git_blob": "290c1fac0d60af6c966796de05788a419b6343fc",
+  "source_git_blob": "3940949aa8cb081a5bc374d63cc38992960f3f2e",
   "dependency_blobs": {},
   "restore": [
     {
@@ -62,5 +62,12 @@
     }
   ],
   "original_reference_run": 47527370240,
-  "scope": "Read exactly ten retained initial NPZ definitions. Compute exact rational Cartesian spline displacement and derivative bounds and identify zero physical controls. No geometric evaluation, old extrema iteration, material inversion, graph, PDE, or fit. The old BPoly seam defect and its new shared-jet repair are separate; any diameter transfer to the new physical input needs a complete geometric C0 bound."
+  "scope": "Read exactly ten retained initial NPZ definitions. Compute exact rational Cartesian spline displacement and derivative bounds and identify zero physical controls. No geometric evaluation, old extrema iteration, material inversion, graph, PDE, or fit. The old BPoly seam defect and its new shared-jet repair are separate; any diameter transfer to the new physical input needs a complete geometric C0 bound.",
+  "continuation_of_failed_definition_read": {
+    "run": 47561156221,
+    "job": 145802499213,
+    "error": "zero-dimensional NumPy radius array was not converted to a Python scalar",
+    "outer_wall_ns": 243025013,
+    "new_geometric_points": 0
+  }
 }
