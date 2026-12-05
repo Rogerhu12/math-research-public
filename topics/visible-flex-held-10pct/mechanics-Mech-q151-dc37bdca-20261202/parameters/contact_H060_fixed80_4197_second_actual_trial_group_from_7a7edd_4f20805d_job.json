@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+    "--plan-sha256",
+    "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_fixed80_4197_second_actual_trial_group_from_7a7edd_4f20805d.json",
+    "--resume-sha256",
+    "7fcbef4913c8268d1d88b533a48078eb5b308703e67328ac69d0d1694405bd66"
+  ],
+  "name": "contact-H060-fixed80-4197-actual-second-trial-group-from-accepted-7a7edd",
+  "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+}

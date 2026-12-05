@@ -1,0 +1,78 @@
+{
+  "run": "47519050884",
+  "case": "contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles",
+  "source_sha": "9dfe329dc7a713071ec1ed713ea8ab3ea035b4ad",
+  "job_id": 145671083195,
+  "receipt_path": "results/runs/47519050884/extension-1-contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles/run.json",
+  "receipt_sha256": "e86ace6e8d860b5fa57c73567fbcb276c4b0591dc902bb08c709cbba4a84149c",
+  "artifact_id": 15943087739,
+  "zip_bytes": 5177062,
+  "zip_sha256": "8d4440ff4f8553c3275bdb429c95618a73338094c420778b69a670044a765f02",
+  "producer_solver_step": "failure",
+  "producer_sha256": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344",
+  "original_plan_sha256": "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+  "members": {
+    "field/joint_trials_7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18/actual_tiles.npz": "1ee7c46c90c78beb1b9d8a5b3fd4bcd8b73b2cf20b33318e1f138f9bafef95f0",
+    "field/joint_trials_7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18/candidates.npz": "98e82d8d0cb10ab6cde2a53f19c87dbba610e32df4eb3732c03cd4aebf77f4a7",
+    "field/joint_trials_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e/actual_tiles.npz": "2dd56ef37246cd3166a86d29844ee2fb97fa8c3c1f82ea37b70f2897ae33b9de",
+    "field/joint_trials_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e/candidates.npz": "759c4e3ff5ddb139e677ffad4e2064c6f50a8c718c4fa95c55fc8fea3507137b",
+    "field/progress.json": "511f8d7b789ff77660bb5af0c412f3efb91eb250147a673da083de261f13ac66",
+    "field/saved_g5_7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18.npz": "2074e187a5e46f3d0705d2162f3102ddaba4f797b14ff190825a775579fbcfb1",
+    "field/states/2da5e3ce71334b0446db9dc66749a474f6dcc01d9564a43e6feba62779f9002e.npz": "2da5e3ce71334b0446db9dc66749a474f6dcc01d9564a43e6feba62779f9002e",
+    "field/states/cc37c54a6dc7aa978756c6e1150684f0cf96b5a6f9ad3ae15d0f6b9a89810fd2.npz": "cc37c54a6dc7aa978756c6e1150684f0cf96b5a6f9ad3ae15d0f6b9a89810fd2",
+    "initial.json": "278b8d173fcf53fba71634032c3f21ae5d5a4760fbcf6be9e0f20a68b0199827",
+    "phase_comparison.json": "e090bb125149e93ee1f10dc74d6e3cc49b742c04d7169fa924d7d226c3ec9302",
+    "reference/frame.json": "2aa7299acd4fb2dfdfe5f6ca5a7c44f991f77da4270c867f56c982a64da14b37",
+    "reference/reference_arrays/cross.npz": "5e8e9b7070ef54d46ef8dbfa91e5e22417072032c18e2c49d546a834dec2e6d7",
+    "reference/reference_arrays/local_self.npz": "c3cc49c4274134118db7d28a10d16a6ff6b4f9f4586bbb05a2be218317a88b77",
+    "reference/reference_arrays/materialized_pressure_cross.npz": "2cc6bf3e268e81b4c2cb6960b7505ee6f117babdc44020c8fae2ab6903a57e5f",
+    "reference/reference_arrays/phase_modes.npz": "9d7a9a303e507a808cd908b6d015bb10a45441faec9d35675574f2f8f54c3b13",
+    "reference/retained_pressure.json": "1575c5c22af97cf25516a025188cd97095b1abb130d53886fc0afd78481ff3f0",
+    "screen/g5t4096.npz": "29604bf6b911500753524a5bb56795bc0cb10244581ca32e01c3ad9325cbcd3e"
+  },
+  "endpoint_sha256": "cc37c54a6dc7aa978756c6e1150684f0cf96b5a6f9ad3ae15d0f6b9a89810fd2",
+  "x_sha256": "7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+  "raw_material_gradient": "524b6e3eea54c0cebfd87950c8d0315d134ff89a917fb4cd992578f08e4b883d",
+  "implementations": {
+    "contact_H060_dual_pressure_material_phase_4f20805d.py": "7e646467ba93837f490e1612e0117276d625d75f9aa4cde916720d7fbe34c35e",
+    "contact_H060_double_pressure512_search_4096_state_4f20805d.py": "76c11390b713b12a9b48c9ec83dee9d00dbc8531248f48aee368f97c666d7893",
+    "contact_held_timed_four_array_cache_4f20805d.py": "38c060fe29e8baf8da8c9b122458c0a50f8aed6e1039b8eeedfd7dbc821371f9",
+    "contact_pressure_phase_stationary_4f20805d.py": "bba808515d8b54a0c2eb4c6045017ab58975125c514c66f498a0584981be4c69",
+    "contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.py": "e8dea5cb21e41986d506ef458dd86aab7d99592ded44d9ec17948f55987d50a8",
+    "contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py": "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e",
+    "contact_H060_4197_true_trials_on_shared_material_tiles_4f20805d.py": "b8f712991e2362b73173834342b94dd03d0771d87a40242e88bd75c6b2e35e76",
+    "contact_H060_fixed80_4197_shared_trials_4f20805d.py": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344"
+  },
+  "source_scope": "Continue only the current 4197-coordinate outgoing 80-degree fixed-gap field and its unconsumed real G5/4096 trial tiles. The original initial screen, both accepted new iterates, retained natural frame, and the full material gradient at the latest state come from the documented parent. Candidate energies and forces are admissible only after all their source tiles complete and the corresponding parent satisfies the original line search.",
+  "pending_trial_arrays": {
+    "candidates": {
+      "bytes": 164593,
+      "npy_raw_payload_sha256": {
+        "metadata.npy": "b9fdd1a3d4ac1815668aa933b3181305aead59400d38443f1afd14324a29ef49",
+        "parents.npy": "4d8721e6c9ec3256f2ca91ef1800d8955a154d6973a2d79e0e0c6666ae792eb1",
+        "vectors.npy": "2f05b54af8a4a7c83f6efb014b28f364c78d443286000904a28cffe469b8eb92"
+      },
+      "sha256": "98e82d8d0cb10ab6cde2a53f19c87dbba610e32df4eb3732c03cd4aebf77f4a7"
+    },
+    "cumulative_tiles": {
+      "bytes": 167517,
+      "npy_raw_payload_sha256": {
+        "G.npy": "6d57f36a06b132b9f11df87b588dce1c99a17a8530663ad81d3824bed281ab80",
+        "U.npy": "c0c08e17fe5d6cc71e2e73634c09544749442d318688fcc486b3dbe4ab90c1b1",
+        "area.npy": "2a6d68a3e5760de29ce27748a941f68cbdebde09d7f19ec9e0c0dce89a1e30ac",
+        "hi.npy": "516e8bb79e41ab345eb9e9b94154ad06891aadac6d7c449f97b0aacb32aa84ae",
+        "lo.npy": "a01dd2ccaa64cee5025f47b75781023055d63844dbe74025b460d27b670ac1a3",
+        "metadata.npy": "a2cf98f21226576117d3801b9c6fb76ca05f4e20c40d25bb8d4ff74758147ffe",
+        "valid.npy": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"
+      },
+      "sha256": "1ee7c46c90c78beb1b9d8a5b3fd4bcd8b73b2cf20b33318e1f138f9bafef95f0"
+    },
+    "cursor": "Read and verify the integer done in the raw-registered source NPZ. Continue immediately after that saved prefix.",
+    "accepted_field": "7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18",
+    "current_projected_inf": 0.002607461470333109,
+    "previous_accepted_endpoint": "2da5e3ce71334b0446db9dc66749a474f6dcc01d9564a43e6feba62779f9002e"
+  },
+  "first_publication": "9b730b69461ef9a12757184807acfad8e02606a8"
+}
