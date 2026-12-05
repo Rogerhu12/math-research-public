@@ -426,3 +426,6 @@
 - [两张真实螺旋帽的域依点切架与五个完整物形](results/R939-two-spatially-varying-helicoidal-cap-frames-improve-the-five-measured-spindle-metric-and-curvature-peaks.md)。47561066773，固定真初度量，八个实幅中 .42 给五网峰 .19916245、曲率1.65310002、对向球心缺陷+.02327318。
 
 - [两整螺距帽全时 .716 双侧法球](results/R939-the-two-complete-moving-helicoidal-caps-clear-all-ordered-normal-balls-at-radius-point-seven-one-six-during-all-four-motions.md)。47562075365 严格包住早时跨帽所有有序点对，球心距对面 >.81294321。合并既有帽内与后期定理，四族完整硬帽的所有 ± 球成立。
+
+- [The resealed negative shoulder and its two hard disks on nine physical times](notes/2026-12-05-47561453064-nine-actual-times-on-the-same-resealed-spindle-reference-and-two-new-physical-disk-clouds.md) regenerate the actual reference and both full marked layouts. The fine third-quarter metric peak is 1.25047 and the terminal curvature reaches 3.26233.
+- [Closed, unmarked spectral intervals on the complete triangulated spindle](notes/2026-12-05-47562111678-unmarked-closed-eigenvalue-comparisons-on-both-polar-disks-and-every-free-bridge-of-the-resealed-spindle.md) compare ten nonconstant modes in both reflection parities. The terminal third-mode ratio is 1.036229 and 1.038731 on the two meshes. Transfer to the smooth physical surface remains open.
