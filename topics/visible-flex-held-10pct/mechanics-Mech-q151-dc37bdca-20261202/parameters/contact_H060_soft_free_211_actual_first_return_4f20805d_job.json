@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-soft-free-from-16-received-actual-states-through-first-return",
+  "script": "contact_H060_639_measured_prefix_retained_cartesian_source_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_soft_free_211_actual_first_return_4f20805d.json",
+    "--plan-sha256",
+    "fdff703ba512d6c8810f6a334c5da84bb6f55e207b7915d21898a4a7b0851ef2",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}
