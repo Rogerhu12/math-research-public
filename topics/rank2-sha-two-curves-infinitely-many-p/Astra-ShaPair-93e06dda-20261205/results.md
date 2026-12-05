@@ -35,3 +35,5 @@
 - **R17（已证明，中间结果）**：[原行列式的单尖点共同Gaussian有限和](results/R17-full-original-determinant-at-one-cusp-with-common-gaussian-coefficients.md)。两个整level-one主部、固定分离函数1−(1−s^p)^h给完整模p⁴公式；同一2处向量和219的3投影严格保留原中央系数。两行共用A:y²=x³−5x的普通Gaussian a_m、同一2/5因子，真实进程与Gauss字符均保留。所有所需非零Fourier输入均为p单位；不据此断言求和或行列式非零。
 
 - **R18（已证明，中间结果）**：[四个独立Cartier像与实际Gaussian卷积非零](results/R18-four-independent-cartier-images-and-nonzero-original-gaussian-convolutions.md)。利用全Gaussian纤维的权二值及Serre导数注入、Cartier不同极阶与固定线丛次数，得到四个真卷积列在1≤j≤2g−1+3degF的实际jp频率上秩4。原向量与R17修改向量分别证明；不能把全纤维满秩推成原mark的非零。
+
+- **R19（已证明，中间结果）**：[原指定留数的定向Gaussian定点迹](results/R19-the-original-marked-residue-as-an-oriented-gaussian-fixed-point-trace.md)。精确支付原角参数剪切、单点/轨道的核、全部极部与log de Rham边界。两原向量共同的2/5挠点反字符函数在F处处为单位；处理dyadic有限det=1不能同层norm1提升的真实细节。固定带标记对合的F定点恰是原定向torus轨道，原判据为一个真实定点迹，未给迹跨p非零。

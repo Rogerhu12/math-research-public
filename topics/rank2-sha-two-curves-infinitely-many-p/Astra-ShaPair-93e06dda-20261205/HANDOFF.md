@@ -55,8 +55,10 @@ R1–R7 已证明原增广类的全深重建、同步最优见证、全奇研究
 
 每小时自动接续已启用。06:30轮85a4227b的90eef189给四个有限p证书；07:30轮0f74c3b2的720636a996b050580ad711cef2d6cac6e4094126给固定普通p、单条曲线全tame轴的共同原二次型；两者均未供应无穷成功p，不重复。保持完整目标和独立目录。
 
-R14的#84回执于07:36、07:52被GitHub secondary content限流拒绝，退避至08:23后补，不冒称已发。后续新结果继续各自单独提交、推送并报告提交号。
+R14–R18均已单独推送，08:28在#84评论7428289101一并登记提交号和范围；先前两次secondary content限流已退避后补成。
 
 - [R17](results/R17-full-original-determinant-at-one-cusp-with-common-gaussian-coefficients.md)以同一尖点、同一Gaussian序列的完整有限卷积计算原W模p⁴；第二列共同剪切保留，误差阶3/4精确。范围内每个Fourier输入恰零或p单位，未知整除集中于实际有权求和。6b90a6d1ddd5454e617b08febb212751424b93f5。
 
-- [R18](results/R18-four-independent-cartier-images-and-nonzero-original-gaussian-convolutions.md)：两原行两个真主部的四个Cartier像在全部CM纤维上线性独立；固定有限jp频率内实际Gaussian卷积秩4，对每个充分大惰p成立。原separator给定的线性和仍可为零。
+- [R18](results/R18-four-independent-cartier-images-and-nonzero-original-gaussian-convolutions.md)：两原行两个真主部的四个Cartier像在全部CM纤维上线性独立；固定有限jp频率内实际Gaussian卷积秩4，对每个充分大惰p成立。原separator给定的线性和仍可为零。55edd53515a58cd40cd5505ac9c12afb1ccb6e1a。
+
+- [R19](results/R19-the-original-marked-residue-as-an-oriented-gaussian-fixed-point-trace.md)：原η₁在O全纯、η₂至多简单极且留数D^(1/p)；给全极部正合列及原核。真正2/5挠点函数u补共同torus符号，固定ι的F定点恰为定向原轨道，原D变成固定Artin代数中的真实迹。移动乘子未消去，非零仍缺。
