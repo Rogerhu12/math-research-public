@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [完整有限肩与原腰接缝的双有向曲率证及全signed bearing初径](results/R939-the-full-finite-native-shoulder-and-its-exact-waist-seam-pass-both-signed-forms-and-the-actual-initial-bridge-fits-a-smaller-ball-at-every-bearing.md) 49×960源域两真形式全过，接缝九组零改；自由外半径≤1.47335735050，真肩≤1.395656565。
+
 - [全初态自由接带的有向曲率证书](results/R939-the-entire-initial-free-rolling-bridge-has-the-directed-one-sided-center-curvature-required-by-its-diameter.md) 最后5,408个子盒全部通过，重封后的整个初态自由接带局部曲率半径大于.2979999994484。
 
 - [Compact physical support accelerations expose a weak-meridian focal failure](results/R939-local-two-moment-center-accelerations-reduce-a-real-intermediate-pair-penetration-while-exposing-a-worse-focal-radius-at-the-weak-meridian.md) At time .81125 the .298-ball cloud penetration falls to .00013784 while the independent local curvature radius worsens to .22481.
