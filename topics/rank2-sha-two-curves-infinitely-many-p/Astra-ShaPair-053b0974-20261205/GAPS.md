@@ -301,3 +301,8 @@ h0在k[[z]]但非代数；每个finite jet的商是真k线，含常数的U_H才�
 ### R97 一列max与深塔分母
 
 gcd公式无需(V_n,Q_n)=1，按p|V或p∤V两支由(U,V)=1给出。GW只控制独立旋转块g_n，不控制原中央值U_n。增广矩阵的一条列只生成一个cyclic submodule，长度为max而非sum。原principal深塔U_n无p因子为无条件陈述，保两种精确指数项和p依赖阈值，不给ν=0的单位或阶数界。
+
+
+### R97 方向处收缩只在正确支上
+
+D_i对γ↔γ^-1不变，因此可为标量格选择vγ=1；其它方向norm互素保证真unit substitutions。它不授权把全局u缩放成u/∏ℓ²，后者在其它惯处不保原native整模型。长度按原positive 4-sector计数，一列收益另证。

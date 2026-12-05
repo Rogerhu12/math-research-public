@@ -301,3 +301,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R97 补篇 — 真原分子与一条目标列的cokernel
 
 [完整证明](results/R97-supplement-the-original-numerator-and-the-one-target-cokernel.md)。把A_b两真rational块约成g_n(x_n+√−b y_n)/D_n，已刊Grieve–Wang给log g_n=o(n)，primitive Q_n=x_n²+b y_n²有4nΣlogℓ主项。原k_n=h_n/A_b(n)整母数精确新增g_nQ_n/gcd(U_n,g_nQ_n)（除固定S），保原h_n=U_n/V_n。p>H+1的native换基真正整可逆，目标clearing是max(e_n−v h_n)_+，增广minor长度为Σe_n减此max。ordinary/inert真principal足够深塔中U_n已无条件p-unit，未知仍在V_n去掉指数主项后的原斜率；不能据此给跨p principal NV。
+
+
+### R97 补篇 — 八个方向素的真native逆格
+
+[完整证明](results/R97-supplement-the-native-inverse-at-the-eight-direction-primes.md)。每个方向ℓ_i按place选vγ=1，由原Igusa/flat全盘整比较，T²A_b=c(1+TE)，TE在positive finite jet模ℓ幂零。故同一真格A_b^-1V_H=T²V_H，指数2Σ_(4|n≤H)n；原K_b的bounded Amice measure确支持ℓ_i²Zℓ_i。normalized半权标量、unramified descent及完整jets均保留。这是实际support和整体格，不直接给单列同样index收益。

@@ -447,3 +447,10 @@ root/global完整审定7dd2b6a8c64f77f6d229f9d6c018de3c3cca7403。两次各向�
 root实际读R49 blob471a7a76真v2公式及Grieve–Wang2020作者版Th4.3(i)定理。literature/global分别核分块无公因子、整基primitivity、p|V时仍成立的exact denominator式。补完整native GM递归及i-projector证明p>H+1整可逆；同一列的annihilator为交，故取max，field weights与integer clearing各自明确。global再给两种真principal深塔精确v(h_m)，root核factorial p^ν−1及R97式(3)，U_m在此已无条件p-unit；未把尾性质外推第一层。
 
 21:31 API恢复，以expected_sha保存固定scalar为295330a26fd71d5a42b435b6d23d7da185287eff；这是API同步，不是git pull。已向#85评论7445745561及#84/#86评论7445747962/7445748176报六项R97提交和限制。继续查新的原native period/GM消constant对象，不把环境determinant和可动b均值当target进展。
+
+
+### 2026-12-05 21:50 UTC — 原方向素的完整逆格与真实支持
+
+root/global全文核ff1f61ac706d0ca07962822b9197fea829dd9ada，根重读R65 arithmetic-Schwarz blob52f5fb26和R75原算子，确认对非unit同源的中心归一不是额外半权norm。T²A=c(1+TE)，positive模ℓ收缩给各H兼容整逆；faithfully-flat Igusa比较下降原格。所得index不当单列credit，交由original在实际Hankel重算。
+
+21:44公私两库重新partial clone并实际pull成功，读c7e200fba2d48c250d593f1274f5ed576bec9e73、17d830ad3c89a6300cb9e37fa74254a48cccd4e7；三规则blob均与已读版本相同。原分子/一列cokernel已API推e14900cd3009b5ea0a34e6730e7392ee57ad7ee3，未冒称其为git pull。全题peer32H、私bsd19H在21:32增量无137/219新principal供给。

@@ -421,3 +421,8 @@ Q(1)不再是未付的局部因子。每个大惰p首非零C恰在k=s，且价�
 ### R97 真分子/Cramer之后
 
 g_n两四元块共同因子为o(n)，deep principal的U_n gcd每固定p足够深后为0。p>H的无损native矩阵范围不含该p原principal权。下一输入须在同一原始slopes/first coefficients或浅层给跨p控制，不能把两个不同窗口拼成成功p。继续核period-twisted GM对象的全位费用及一次真差分的finite-cover限制。
+
+
+### R97 方向素真实支撑之后
+
+无需再猜八个方向素的K_b整性或支持：真ℓ² support已付。下一步在同一个实际Hankel/Padé矩阵提取合法divisibility并付arch/其它分母；整体inverse格的H²指数不等于一条forcing的收益。作用Δ_j在反向place可能只保ℓ_j support，不能继续一概用ℓ²。

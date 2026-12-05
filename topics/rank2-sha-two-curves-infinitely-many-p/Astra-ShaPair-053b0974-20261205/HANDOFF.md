@@ -37,11 +37,11 @@
 
 - R93：预选固定pure-wild锚，原CM residue及旧det修正U证两行独立；CM高度和五点p进插值给individual log秩二。相同2n行在J≤(ℓ+4)n+C满秩。首壳两行共用m维空间，未给principal完整和非零。
 
-- R95去掉quintic权，用同一十个δ_iδ_j：适配physical模型全位log像格指数O(H^(5/4))，保全wild及S位；full local generation的ordinary处usual无限恰全整germ像。全split范围用R94 ε。复Petersson像无条件不含原Ω；新补篇已构同一k系数兼容十tuple：G上全整、各arch完整Schwarz盘holomorphic、prefix logden O(H^(5/4))。新boundary补篇无需前像automorphy即证同H最小归一energy及两行Gram λ_min→∞；兼容tuple可只多O(1/H)费用。仍缺原bad的能量上界/代数乘积公式，arch固定缩放仍O(H²)。
+- R95：同一十个δ_iδ_j的physical像格log index O(H^(5/4))，保wild/S；full generation ordinary处检测usual∞。已构兼容k-tuple，G处整、各arch完整Schwarz盘全纯，prefix den同阶。任H原像最小能量及两行Gram λ_min→∞；兼容tuple额外仅O(1/H)。缺bad给出的边界上界/代数乘积公式，固定arch缩放O(H²)仍在。
 
 - R96在R81进程加311独立负号，TYZ两个真Rédei rank与原old/split新p toric test给两负母quadratic分量非零。实际点degree有界、formal log估值O(p²)，任固定m方向的原H-jet共同integer denominator有logD_H≳(2^(-7-m)/3)HlogH。此为nonprincipal实际target费用，不是usual成功p。
 
-- R97：真实两原乘积八方向四次像已付。惯首壳C4∈p⁴，第一位为原fixed h_(p+1)/p³；ordinary anchor证明旧Q(1)非零，故首个非零C_k恰k=s，v(C_s)=s+½v(a137a219)；任预定330个初值的越壳条件恰Σc_a(logγ)^a=−C4。可逐p取整中心，不可据此声称共同k中心。固定代数线性微分算子不能杀水平constant。八维真同窗能量临界发散，physical像格log index O(H^(9/8))，保原positive target的2^-14 HlogH下界；固定各向异性v给全惯处同一条kernel商线，积分格恰付½HlogH。新精确平方C_s²=固定代数因子·ω_p·a137a219·logϑ(g)^(2s)，ω_p∈μ_(p−1)；两独立单方向所需中心至少一个超越。固定四阶scalar在(−b/p)=−1精确读4 min v(γ_i^n−1)，其quadratic determinant主项在marker split，非target母数。真分子新增母数=gQ/gcd(U,gQ)，高于H的同一native单列成本是max；深principal U无条件p-unit，区别仍在V的次阶。未给全局class或预算矛盾。
+- R97：真实两原乘积八方向四次像已付。惯首壳C4∈p⁴，第一位为原fixed h_(p+1)/p³；ordinary anchor证明旧Q(1)非零，故首个非零C_k恰k=s，v(C_s)=s+½v(a137a219)；任预定330个初值的越壳条件恰Σc_a(logγ)^a=−C4。可逐p取整中心，不可据此声称共同k中心。固定代数线性微分算子不能杀水平constant。八维真同窗能量临界发散，physical像格log index O(H^(9/8))，保原positive target的2^-14 HlogH下界；固定各向异性v给全惯处同一条kernel商线，积分格恰付½HlogH。新精确平方C_s²=固定代数因子·ω_p·a137a219·logϑ(g)^(2s)，ω_p∈μ_(p−1)；两独立单方向所需中心至少一个超越。固定四阶scalar在(−b/p)=−1精确读4 min v(γ_i^n−1)，其quadratic determinant主项在marker split，非target母数。真分子新增母数=gQ/gcd(U,gQ)，高于H的同一native单列成本是max；深principal U无条件p-unit，区别仍在V的次阶。八方向素真逆格A_b^-1V=T_i²V，原K_b measure支持ℓ_i²Zℓ_i；单列收益须另证。未给全局class或预算矛盾。
 
 ## 当前路线与未付处
 
@@ -53,10 +53,10 @@ R93已付两原同一minor的线性列窗；R95已付真实十列全位index及�
 
 ## 实际同步与规则
 
-21:26公库真实pull --rebase读bd85c04b后推28520fd4；私库20:54 filtered深32快照真实pull读e8ea1ca3。三规则blob未变。执行环境离线后仅API比较保存，不称pull。
+21:44执行环境恢复，公私库重建partial clone并真实pull，分别读c7e200fb、17d830ad；三规则blob未变。此前离线API保存不称pull。
 
-- public_read_commit: 55173a03b4234ddd8976ba7402d32d8412e9d613
-- private_read_commit: e8ea1ca32819d5369dda9a7e60a3a63313b946a9
+- public_read_commit: c5a29e7b08bb3d373b729b49edf5e7ef024a2816
+- private_read_commit: 17d830ad3c89a6300cb9e37fa74254a48cccd4e7
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
