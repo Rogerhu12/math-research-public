@@ -1,0 +1,8 @@
+{
+  "source_commit": "f6fb5c8ba0d3f75fbef46d142c8e54d58416703d",
+  "retained_current_manifest": "results/runs/47513089527/extension-1-H080-actual-30deg-low-field-fixed-phase-3002-source-inertia/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 28186,
+  "tracked_directory_before_bytes": 199606617,
+  "registry_sha256": "11302130564ffdb30e8c82adff8701eebc4107a300d4d3c7ad8c85138a888fea"
+}

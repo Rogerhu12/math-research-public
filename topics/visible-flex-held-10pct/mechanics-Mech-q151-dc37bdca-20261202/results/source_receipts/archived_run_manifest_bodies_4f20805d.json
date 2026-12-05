@@ -5029,6 +5029,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-20-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "d26f55436cadea5b61b23817a0479f4b06dc7f7b24d93d024e4a65aab0a9d171",
+      "git_blob": "ffde1af12c4dee2d967af1d869bc252c42b99ab8",
+      "source_commit": "f6fb5c8ba0d3f75fbef46d142c8e54d58416703d",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-3-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "c3f93d30e07e82070d567a71128be9d7abbe9baad3755cda36cc3585f8ab5cc6",
@@ -6067,6 +6075,14 @@
       "git_blob": "ba06a9599d9066ed084e378296d3232175166083",
       "source_commit": "7629e605f30f0578160e96c392fe9588598211ab",
       "producer_script": "contact_H020_out295_K32_K36_phase_fine_pads_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/run.json",
+      "bytes": 26757,
+      "sha256": "78b00e9d70e187afc75761fa87527e89f1f58a5f17c6241fab8e966857b1b227",
+      "git_blob": "83f0e6e0da52679caf13f2bfcf19665b4bf57ea3",
+      "source_commit": "f6fb5c8ba0d3f75fbef46d142c8e54d58416703d",
+      "producer_script": "contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.py"
     },
     {
       "path": "results/runs/47501539093/extension-1-contact-H080-soft-sync-first-return-from-actual-6-chronological/run.json",
