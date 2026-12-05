@@ -12,6 +12,8 @@
 
 ## 新增结论
 
+- [Four direct outer-section and material steps](results/R939-four-joint-changes-of-the-initial-and-moving-outer-sections-reduce-the-terminal-free-to-free-penetration-while-preserving-the-actual-two-hard-ports.md) The maximum measured curvature falls from 6.5463 to 5.3908 and the terminal negative free-to-free penetration from .10997 to .06445. Actual new sampled initial diameter is 2.94255.
+
 - [Convex horizontal sections globalize the inward curvature bound](results/R939-convex-horizontal-sections-turn-the-inward-principal-curvature-bound-into-global-rolling-balls-and-give-focal-reach-on-a-common-axis.md) For a two-pole sphere whose convex horizontal sections have a common axis, its reach equals the reciprocal of the largest absolute principal curvature. The inward-ball result also holds for moving sectional centers.
 
 - [475067/073 四网降误及同末严格幅度/端径](results/R939-a-single-rotated-cartesian-field-improves-all-four-complete-spindle-meshes-with-certified-endpoint-motion-after-a-finite-amplitude-cut.md)；[有限矩阵钟与零初态空间场](results/R939-one-rotated-integrable-cartesian-correction-on-all-frames-cancels-the-entire-quadratic-part-of-the-actual-metric-difference.md)；[475065 傅里叶核心全时闭边](results/R939-the-complete-fourier-core-of-the-corrected-spindle-movie-has-principal-curvatures-strictly-below-1-point-3875-at-all-times.md)；[475057 完整刚姿补片实测](notes/2026-12-05-47505712516-moving-eighteen-full-midpoint-patches-lowers-the-working-spindle-error-and-slightly-raises-both-held-maxima.md)。
