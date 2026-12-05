@@ -128,7 +128,21 @@ class PositiveSections:
         k=np.arange(0,len(w),2);self.m=k
         a=np.fft.rfft(samples,axis=1).real/n
         self.coeff=a[:,k]*w[k]/(1-k*k);self.coeff[:,1:]*=2.
-        self.report=dict(order=order,raw_radius_min=float(pre.min()),positive_control_min=self.floor,
+        # A disk is a feasible support for every free control. Enforce the common origin ball
+        # over each control's whole radial B-spline support and the physical initial slab.
+        probe=PER*np.arange(2048)/2048;basis=np.cos(k[:,None]*probe)
+        val=self.coeff@basis;pad=(np.abs(self.coeff)*k).sum(axis=1)*np.pi/2048
+        top=val.max(axis=1)+pad;bottom=val.min(axis=1)-pad
+        ymax=self.coeff@np.cos(k*np.pi/2)
+        hi_z=self.t[6:6+len(top)]
+        upper=np.sqrt(1.796**2-hi_z**2);disc=.42
+        factor=np.minimum(1.,(upper-disc)/np.maximum(top-disc,1e-12))
+        factor=np.minimum(factor,(disc-.367)/np.maximum(disc-bottom,1e-12))
+        if SE.tau==0:factor=np.minimum(factor,(.555-disc)/np.maximum(ymax-disc,1e-12))
+        if factor.min()<=0:raise ValueError('No strictly feasible central disk for a radial coefficient')
+        self.coeff*=factor[:,None];self.coeff[:,0]+=(1-factor)*disc
+        self.floor=min(self.floor,disc)
+        self.report=dict(minimum_disk_mix=float(factor.min()),order=order,raw_radius_min=float(pre.min()),positive_control_min=self.floor,
                          original_minimum_h=float(source.min()),projected_radius_max=float(samples.max()))
 
     def chart(self,x,u):return self.old.chart(x,u)
