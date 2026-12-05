@@ -755,11 +755,11 @@ W1→W2的经向最大差.5591%。但W2与F5在同一G5/256格的膜能仍差5.0
 
 固定F5字典含2970个位移方向和39个材料相位方向。2.5°步在42.5°、137.5°的幅均约.75678 mm，中间37点近零。
 
-**角步与滞回。** 固定F5的5°步闭圈回到自然A，圈功2.87×10⁻⁸ J（峰弹能的6.53×10⁻⁷），同角势能、矩和返回形状均未分辨出滞回。2.5°步已实接137点至返20°；回程135°–45°有37个近零幅受控点，42.5°重新长至.75678 mm。细步64对同角去返的总能最差3.61×10⁻¹⁴ J，瓣幅、矩相对差超2%的点均在近零量。5°和2.5°完整去程的九个路径峰值均差<.000042%。返17.5°尚在校正。[全部同角比较与原量](results/source_receipts/H060_actual_fine_return20_and_positive_amplitude_history_4f20805d.json)
+**角步与滞回。** 固定F5空间，5°与2.5°步分别走完73、145个控制。细步返程在135°–45°经历37个近零幅点，42.5°重现.75678 mm瓣幅；返0°时 $C/C_0=.9999999963$，壳能2.81×10⁻¹⁷ J。粗、细闭圈功分别为+2.87×10⁻⁸、−1.37×10⁻⁸ J，绝对值均小于峰弹能的7×10⁻⁷。全圈九项路径峰值的角步差均<.000042%，细步同角去返总能最大差8.41×10⁻¹⁴ J。这两个角步在此空间均未分辨出滞回。[两条完整路径与逐量比较](results/source_receipts/H060_actual_fine_return_to_zero_and_full_angle_step_comparison_4f20805d.json)
 
 ![H150、0.6 mm固定F5空间中按5°步长从0°到180°再回到0°的实测瓣幅](results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history_figures/amplitude_vs_orientation.png)
 
-同一细步历程的[膜能、弯能和总能](results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/energies_vs_orientation.png)及[驱动矩和应变](results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/torque_and_strains_vs_orientation.png)仅绘已接受场。
+完整145点的[瓣幅](results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/amplitude_vs_orientation.png)、[膜能、弯能与总能](results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/energies_vs_orientation.png)、[驱动矩与三面应变](results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/torque_and_strains_vs_orientation.png)均含去程和返程。
 
 ### 11.7 极片整体规范下的幅值路径与方位响应（c813950b）
 
