@@ -347,3 +347,7 @@ native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push
 ## 2026-12-05 00:15 UTC — 同一完整实体的新canonical谐坐标实返
 
 [474524唯一回执](notes/2026-12-05-47452427145-the-same-complete-sphere-in-canonical-coordinates-has-large-area-modes-but-the-harmonic-energy-gap-is-still-too-wide.md)：两新全场24,288/44,160点，hard6=0，图像原样；两Ritz维299/651能量乘积gap.168/.116，m2面积模.303/.321，m1.246/.255，但有限界>2未排。细图4个Jac负，不能作全局材料图；实际混矩双形导FD2.38e−9。下一真实连续A的周期Q1空间，0原谱试算重复。新workflow visible-r938-complete-canonical-harmonic-area-20261205.yml仅本题公开CI；全数组仅art15903370839/21683587/64b1249d2ab2202f31f3373893a3c017b751942d0635ca528ac1b940b74ab76b。
+
+### 2026-12-05 · 固定整个极盘的新空间族预登记
+
+输入 [六个连续控制的有限测试](computations/registered-fixed-entire-polar-caps-and-contracting-signed-spine-corridors-20261205.json) 与完整新源 `266a252184df8939b3336f8fe4c294f095e7f4b0` 已定。对每一族的同一对极帽保持完整硬几何，两侧接有正宽、变半径、有正负曲率的过渡区。候选选择于17时相；另三亲体读13时相的真正空间二阶量、两序法球、直径中心估计与末两极差。旧场不重复。全域管、全角跨时度量和任意登记另需验证。本计算仅本题公开 Actions。
