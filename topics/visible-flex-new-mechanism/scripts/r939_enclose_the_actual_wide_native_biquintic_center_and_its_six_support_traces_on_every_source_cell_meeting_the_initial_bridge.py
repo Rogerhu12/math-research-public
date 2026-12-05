@@ -37,6 +37,11 @@ def halfway(field):
     return stack(left),stack(right[::-1])
 
 
+def split_angular(a):
+    b=I(a.l.swapaxes(0,1),a.h.swapaxes(0,1))
+    return [I(x.l.swapaxes(0,1),x.h.swapaxes(0,1)) for x in halfway(b)]
+
+
 def controls2(w,i,j):
     du=I(w.du);ds=I(w.grid[i+1])-I(w.grid[i])
     ref=I(w.table[i,j,0,0])
@@ -165,15 +170,22 @@ def main(args,cfg):
             pieces=[c]
             for _ in range(wpar['radial_bisections']):
                 pieces=[q for p in pieces for q in halfway(p)]
+            nr=len(pieces)
+            for _ in range(wpar['angular_bisections']):
+                pieces=[q for p in pieces for q in split_angular(p)]
             for sub in pieces:
-                (z,nh,zs,jac),h=actual(surface(sub,ref,ds/len(pieces),du),R)
+                (z,nh,zs,jac),h=actual(surface(sub,ref,ds/nr,du/(len(pieces)//nr)),R)
                 use=(z.h>=ze[0])&(z.l<=ze[-1])
                 if not use.any():continue
                 summary['relevant_subcells']+=int(use.sum())
                 z=z[use];h=h[use];nh=nh[use]
                 min_speed=min(min_speed,float(zs.l[use].min()))
                 min_j=min(min_j,float(jac.l[use].min()))
-                if min_speed<=0 or min_j<=0 or h[...,5].l.min()<=0:raise ArithmeticError('A required native center chart margin is unresolved')
+                if min_speed<=0 or min_j<=0 or h[...,5].l.min()<=0:
+                    summary['unresolved']=dict(source_i=i,source_j=int(js[use][np.argmin(h[...,5].l)]),
+                         speed=min_speed,jacobian=min_j,rho=float(h[...,5].l.min()),
+                         rho_upper=float(h[...,5].h[np.argmin(h[...,5].l)]))
+                    write();raise ArithmeticError('A native support box needs more refinement: '+str(summary['unresolved']))
                 aa,bb=angular.enclosure(nh);left=np.maximum(0,np.searchsorted(ze,z.l,side='left')-1)
                 right=np.minimum(nz-1,np.searchsorted(ze,z.h,side='right')-1)
                 # A continuous lift close to the old material angle proves winding +1.
