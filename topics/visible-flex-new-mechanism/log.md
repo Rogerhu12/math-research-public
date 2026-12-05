@@ -278,3 +278,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - root转475469新真实联合物形的九τ/宽材核；纯材不改物形，初g0保持，未完成继续。
 
 - 47547453568/J145759189475：[五套绝对积分核查、三全轴矩阵空间模型与21幅](notes/2026-12-05-47547453568-the-full-weak-darboux-matrix-and-two-cartesian-updates-lower-all-five-spindle-metric-peaks.md)，同初g两幅准入。
+
+- 47549407570/J145765389083：[四种完整极帽扩大与两个实际接带步](notes/2026-12-05-47549407570-two-larger-exact-spindle-disks-meet-the-new-initial-diameter-budget-but-their-connecting-sleeves-bend-too-sharply.md)，新初态和同末极距已保，五网谱与管未过。
