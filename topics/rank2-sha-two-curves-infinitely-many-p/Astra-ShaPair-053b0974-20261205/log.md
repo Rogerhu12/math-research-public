@@ -513,3 +513,8 @@ ordinary全盘补篇经历non-FF五次立即pull --rebase后已推9d69e7cf8140f5
 root/global全文审181beb32，Grobner纯平方、faithfully-flat tame/finite jets、单列max及whole ordinary annuli均核。root另亲读BCL Th6.1、CL–Noûs2305.17210v2 §§2.1–2.8、Herblot Th6.1、CDT Th2.5.1与ICM Th2.6：每一支/全位固定权及finite-S约束按原文记录，未套成目标定理。Padé改半径的收益须同一完整sup allowance，已明确。
 
 已全文接读新会8c3a7e1d HANDOFF、log和R1 a82c5b6a83e00015e6f35b82b140af8ceff917c6（blob029613bb），归先jointly sharp approximate Laurent support/denominator/energy及exact-jet区别，不重做。API恢复后向#85评论7446915461、#84评论7446932794、#86评论7446920276同步九项提交及R99真实principal认领。
+
+
+### 2026-12-05 22:40:03 UTC — 原flat每固定外幂的惯费用
+
+root/global全文复核74fa2022，低digit matrix、k1与k0 polynomial避免有限根、fixed Gram positivity和两类discarded harmonic bands均逐项核。此proof承接已发表本会双GH sector，不再假双轴解析。单列最后no-carry选择另核，N随H时固定坏素不uniform，已把scope写明。八固定marker及文献scope已推debbc5cd239bff1705e36b499fb18409bc02d7f5。

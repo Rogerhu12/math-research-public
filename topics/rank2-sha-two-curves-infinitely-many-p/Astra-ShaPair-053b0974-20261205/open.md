@@ -466,3 +466,8 @@ R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alph
 ### R98 八固定marker联合像之后
 
 8个actual square-marker row可在同一native矩阵去掉各χ符号偶然零；但local v=v(p,χ)选择不产一个global scalar在全χ整。已核多支容量及分行denominator theorem不允许删掉其它七支的全位费用，也不允许把无穷places变成固定有限S。若继续Padé，须同一非零global minor及完整row norm；当前优先R99原principal树。
+
+
+### R98 固定外幂惯费用已证
+
+原flat全N-minor ideal的惯成本至少NHlogH（各固定N）已经实算，不能期待全矩阵此类费用小于方向credit而无额外结构。实际initial D_N和rank随H增长的具体minor仍须分别控制。新原principal研究集中R99。

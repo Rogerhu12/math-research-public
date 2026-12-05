@@ -47,7 +47,7 @@
 
 - R98：同一V_j=Δ_jK_b非代数（R79 cross-density一阶判别，L²可解不够）；ordinary bounded⇒ord乘积≥3、惯跨首壳⇒s≥4。eligible/t0逆向且真size≥p^-19/[p(p+1)]。原quadratic nongenerating类却无条件贡献单列2^-15 HlogH、八列共同2^-14，保全部wild/marker费用，未得跨p principal。
 
-- R98真Hankel：无穷非零D_N每方向v≥2N(N−1)，复端log(2/R)，其余费用保原forcing。原双GH闭首壳核不可meromorphic，固定Möbius亦无效；全deep尾无限秩且有有效原行窗。local minor依q，不控制同一initial D_N。
+- R98真Hankel：无穷非零D_N每方向v≥2N(N−1)，复端log(2/R)，其余费用保原forcing。原双GH闭首壳核不可meromorphic，固定Möbius亦无效；全deep尾无限秩且有有效原行窗。local minor依q，不控制同一initial D_N。flat全N-minor ideal惯logden≥(N−o(1))HlogH，仅N固定。
 
 - R98全χ原W均μ=0，principal λ∈[4,48]（wild乘p^t）；异常角数界不供应principal NV。任大ordinary原V全ST盘解析⇔全χ真W整除E·M137M219⇔全annuli整measure。实际D≤48可用p^-1/(192p)门槛；hidden深wild根须原乘积≥3重，marker-split另有根。八固定b=v²的同一native row精确去掉非hidden余商、hidden仍A⁴；v可依χ，未得固定全局整inverse。
 
@@ -65,7 +65,7 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 22:10公私partial clone真pull；22:29公库non-FF循环真pull/rebase五次后推送成功，末读dce4e565。三规则blob未变。R99首次原生校验遇环境重置；API恢复后核对保存，不称新pull。
 
-- public_read_commit: 473df563101f21b4add916145812c370f8a0560a
+- public_read_commit: 908e549c73887d7ac46f508fd6d30b3f8c32ff22
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

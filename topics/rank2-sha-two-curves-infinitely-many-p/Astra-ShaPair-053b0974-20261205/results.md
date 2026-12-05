@@ -346,3 +346,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R98 补篇 — 八个固定平方marker的同一真实像
 
 [完整证明](results/R98-supplement-eight-fixed-square-markers-on-the-same-physical-jets.md)。b=1²,…,8²同一固定row的8×Vandermonde给八quadrics，Grobner初项为八纯平方、含m⁹。对全部大ordinary/inert真finite jets，nonhiddenχ某component整可逆，hidden余商恰Vχ/A⁴Vχ，保common wild depth。p>H+1真Smith长度e_n=4min vγ_i^n−1；原单列收益仍取max。ordinary完整joint bounded image恰所有hiddenχ、ξ^(p^t)=1原乘积≥3重。按χ选不同v不产生同一global inverse。[多支原文scope](notes/eight-marker-adelic-multibranch-scope.md)核BCL、CL–Noûs、Herblot和CDT；fixed weight/逐支A-analytic、finite-S及其它行费用均不可省。
+
+
+### R98 补篇 — 同一flat矩阵每个固定外幂的惯母数
+
+[完整证明](results/R98-supplement-inert-denominators-of-every-fixed-exterior-rank.md)。同一B_H=(binomial(i+j,i)k_(i+j))所有N-minors的denominator ideal，N固定，惯位归一lognorm的liminf/(HlogH)≥N。原4-sector的exact Lagrange/Lucas矩阵在高corner每固定N可选满秩块，k≥2、k1、k0逐数字给proof；损失prime bands只Oε(loglogH)。单flat列另继承½HlogH。并未给随H增N、同一initial minor，或原physical Taylor同界。

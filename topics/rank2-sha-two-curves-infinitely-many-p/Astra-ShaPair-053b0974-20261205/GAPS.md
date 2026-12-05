@@ -346,3 +346,8 @@ Mahler pairing先在每一strict weight disk选h，再用ST开盘半径作连续
 ### R98 有限marker采样的量词
 
 8个leading quartic总有一个unit只检测给定log向量；非central character的unit component可以另选。真实联合像cokernel已付，个别inverse非代数性不能传给局部变tuple。多支曲线须先逐支A-analytic，再把全部local Green矩阵相加用同一权；固定有限S中的local linear combinations不能涵盖无穷p的逐支选择。
+
+
+### R98 固定rank与同一minor
+
+每个p可用不同局部minor实现全局外幂ideal，故ideal下界真实；它不转移到一个预先初始minor。Lucas固定Gram determinant只排依N的有限素，不能把N固定证明外推N=N(H)。flat coefficient分母和physical frame分母严格区分。
