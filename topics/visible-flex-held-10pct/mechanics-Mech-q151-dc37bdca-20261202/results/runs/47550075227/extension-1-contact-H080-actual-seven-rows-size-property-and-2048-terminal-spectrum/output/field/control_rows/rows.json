@@ -1,0 +1,58 @@
+{
+  "original": {
+    "parent_A_raw": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+    "current_A_raw": "39ebe3f1284e12fa2cf95f71c180b1e7707886f9ed32293440a42386b0cb28f2",
+    "original_A_reproduced": false,
+    "measured_kept_rows_relative": 8.731254905336893e-17,
+    "added_rows_relative_to_signed_nullspace": 4.8578609769185683e-14,
+    "normalized_rows_times_W": 1.787420646241185e-15,
+    "retained_W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+    "retained_H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+  },
+  "current": {
+    "parent_A_raw": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+    "current_A_raw": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+    "original_A_reproduced": true,
+    "measured_kept_rows_relative": 7.070041322112785e-25,
+    "added_rows_relative_to_signed_nullspace": null,
+    "normalized_rows_times_W": 1.78742064624116e-15,
+    "retained_W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+    "retained_H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+  },
+  "archive_bytes": 230316,
+  "archive_sha256": "91ed3d491f6ff49b8d91d92d23b89bb924a46be8f495159240fb66e98393a183",
+  "current_full_A_sha256": "5d896897dcf4889a44ba5188218737de0b398f2c240136ab2700a340b3c244dd",
+  "retained_input_payload_sha256": "a355886c6f10f16f61266d00f1fa32afdb1c0de7f14acbd8829e1ce44835e974",
+  "stage": "measured physical rows and the common allowed columns",
+  "upper_six_and_lower_yaw_relative": [
+    1.5086638904762278e-25,
+    1.5111784570164225e-25,
+    1.5438621092424638e-25,
+    1.1920670008120264e-25,
+    7.070041322112785e-25,
+    5.067424039928333e-25,
+    5.067424039928309e-25
+  ],
+  "added_relative_to_common_allowed_rows": [
+    9.509360172008353e-16,
+    7.105073572224572e-16,
+    4.857998192340143e-14,
+    3.5294691471201746e-16,
+    2.7803098489110635e-16,
+    1.1318317787948172e-14,
+    1.1298859993230791e-14
+  ],
+  "residual_on_3548_columns": [
+    6.245004513516506e-16,
+    8.881784197001252e-16,
+    1.78742064624116e-15,
+    1.3324841764531748e-16,
+    1.8214596497756474e-16,
+    1.2780575209259126e-15,
+    1.2797922444018894e-15
+  ],
+  "retained_array_bitwise": true,
+  "old_reported_added_relative_to_same_allowed_rows": 4.8578609769185683e-14,
+  "sum_of_reported_added_row_residuals_at_the_common_reference": 9.715859169258712e-14,
+  "original_full_A_bytes_available_in_baseline_archive": false
+}

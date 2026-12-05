@@ -1,0 +1,152 @@
+{
+  "origin": {
+    "run": "47416840103",
+    "case": "contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget",
+    "source_sha": "f2463861550a992c94d01f20223921b5bbec8d84",
+    "receipt_path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/run.json",
+    "receipt_sha256": "9863c1b9e00b7307443e5c8ee2e450a6da7bd6e580347a1aef7b86aecd744de6",
+    "producer_solver_step": "success",
+    "producer_sha256": "b09966994b0bce6319bdd9e3fd821530e910e20f0a6a49f5a6023c9cb287df49",
+    "artifact_id": 15899993198,
+    "zip_bytes": 32199165,
+    "zip_sha256": "dd952bbd3e5dae5d63e7f9a40e8e127643a005d5c80bbee7d2c945ccbf3043b6",
+    "index": 82,
+    "theta_deg": 310,
+    "direction": "decreasing",
+    "endpoint": "field/states/a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4.npz",
+    "endpoint_sha256": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+    "x_sha256": "2fd1580644b3136de384be231f895b3e7c80f65ff225d01c9a96a1e3679b5047",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "spectrum_dimension": 3548,
+    "members": {
+      "field/terminal.json": "df5b979707084e117f605e3a360eb5e255f51095a59ff13ac214d45016b1a3e2",
+      "field/progress.json": "6f6b109414da538677a586e6f9d4dd158b8806dc03201cf9c3e6f8318f7890fa",
+      "field/spectrum.json": "4661e0916174d4b0f0907b2726d73e23583713e1767c34f9408bd8e1d7d5a700",
+      "comparison.json": "cc004b3c5cd2858d10ad061579fb96c25ac9e00f555c39026b044f3024cd256e",
+      "field/states/a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4.npz": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+      "reference_arrays/retained_7row_A.npz": "b34267d5fc492ad70d5d0ef3295216ca021f40dcca26803bafb1468f75850de8",
+      "natural_frame/frame.json": "dfa436170fe066c7ac0f1def8befce220f6a59c484c8d01c559183b0ebd2422e",
+      "field/reference_arrays/shell_gradient.npz": "453e7679992f265d413c42a58e0097408234c24b904d757f479b2d8bc794b996",
+      "field/reference_arrays/contact_gradient.npz": "095b879ef7b7a5a731ed28668f6550dd610b31e15888b875ca4ad868723f29a9",
+      "field/reference_arrays/contact_travel_gradient.npz": "4750322e0aa3baa63eb84206ca222518b8b747a26eed9ca87b741655b7d035f1",
+      "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+      "field/reference_arrays/projected_total.npz": "a59b8baa473ada344af1e47e3f172fcac4670bb8f43320bf327c47127214d14c"
+    },
+    "source_endpoint": "9634c79ef90fb1de49873e9960724be909f8b02114ca5b3863359eb0e4c70c5c",
+    "source_operator": "69ab96725ecf7838ad8d9e206fd6101a8729d23b47dd9924fb4c4852ad448077"
+  },
+  "model_contract": {
+    "physical_parent": {
+      "origin": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+      "original_operator": "36482cde45eeeb04acbd204d148cf72181163f873dc618cdd82be5eca3786596",
+      "A": "dbfd21d50c4a25dfc67ef25687d0f5a7cca795777df5a3c7ec4dd1c257e4ae31",
+      "W": "d499946dac780e8aa34261476f3ebe6fe63e29eeb351d04d48909d18609ec9ad",
+      "H0": "1adebd24cc706f7eae8b1d3a47f8c191a973319b0227dffa734cbb75c96b2fb3",
+      "patches": [
+        {
+          "label": "plus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": -1,
+            "q": 0.01164959169458124,
+            "u": 2.382783490515696
+          },
+          "sigma0": -0.01164959169458124,
+          "u0": 2.382783490515696,
+          "radius_mm": 4.764919065995629,
+          "radius_to_equivalent_active_disk": 5.0,
+          "g_sigma_sigma": 3706.4568629180762,
+          "g_sigma_u": -1.3878043024748912e-08,
+          "g_u_u": 3706.5768545268415,
+          "sigma_bound": 0.07826652529024908
+        },
+        {
+          "label": "minus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": -1,
+            "q": 0.01164959169458124,
+            "u": 5.524376144105489
+          },
+          "sigma0": -0.01164959169458124,
+          "u0": 5.524376144105489,
+          "radius_mm": 4.764919065995629,
+          "radius_to_equivalent_active_disk": 5.0,
+          "g_sigma_sigma": 3706.456862918076,
+          "g_sigma_u": -1.3808977630096652e-08,
+          "g_u_u": 3706.5768545268434,
+          "sigma_bound": 0.07826652529024908
+        }
+      ],
+      "physical": 3591,
+      "allowed_shell": 3584,
+      "spring_coordinates": 0,
+      "source": "g5t512",
+      "common_face": [
+        96,
+        512
+      ],
+      "plan": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988"
+    },
+    "endpoint": "9634c79ef90fb1de49873e9960724be909f8b02114ca5b3863359eb0e4c70c5c",
+    "source": "g5t2048",
+    "registration": "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94",
+    "old_operator": "69ab96725ecf7838ad8d9e206fd6101a8729d23b47dd9924fb4c4852ad448077",
+    "source_axes": [
+      "g3t2048",
+      "g5t4096"
+    ]
+  },
+  "rule": "g5t2048",
+  "observed": {
+    "membrane_J": 0.009948687429698636,
+    "bending_J": 0.09248044052320208,
+    "shell_J": 0.10242912795290071,
+    "min_area_ratio": 0.9988209406814486,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0013758518373636235,
+      "middle_max": 0.002755792170534603,
+      "exterior_min": -0.011741791743831645,
+      "exterior_max": 0.007583255428928176,
+      "interior_min": -0.008669993346170312,
+      "interior_max": 0.01629852642788107
+    },
+    "source_rule": "g5t2048",
+    "x_sha256": "848a22c95777f35a136de062c5d57f51f2a407843af7d31d1e7c1055f5919f53",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "total_potential_J": 0.1027336514601276,
+    "contact_J": 0.0003045235072268918,
+    "finger_J": 0.0,
+    "drive_torque_Nm": -0.4047738160659736,
+    "upper_drive_torque_Nm": -0.19911122223350858,
+    "lower_drive_torque_Nm": -0.20566259383246505,
+    "finger_N": [
+      13.271616467586432,
+      13.271616467586622
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "finger_area_mm2": [
+      3.190481126436852,
+      3.190481126436852
+    ],
+    "C_over_C0": 1.1248235286517234,
+    "projected_C_mm": 10.097856925334904,
+    "projected_S_mm": 7.423001378223716,
+    "amplitude_ratio": 1.3960422804450148,
+    "projected_inf": 6.828237784223257e-10,
+    "projected_l2": 1.3635839854605097e-09,
+    "constraint_residual": 8.326672684688674e-17,
+    "operator_identity": "c00f0217e6c731241ecc15908755f89892f1afda2d547b1c899dc171d4be41f6",
+    "upper_pose_min_correlation": 0.9998935483487107,
+    "lower_yaw_correlation": 0.9999843626886317,
+    "proper_pose": true
+  },
+  "x_sha256": "848a22c95777f35a136de062c5d57f51f2a407843af7d31d1e7c1055f5919f53",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "state_sha256": "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb",
+  "file": "states/90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb.npz",
+  "previous": "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb"
+}
