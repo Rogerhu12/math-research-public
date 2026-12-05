@@ -44,7 +44,6 @@ class Site:
         w=1-lib.patch.smooth(min(2*t,1.))
         self.gate=w*b
         self.gate[0]+=1-w
-        self.baseline=Y.copy()
 
     def setup(self,level,B):
         self.level=level;self.clock=level.time(self.t);self.B=B
@@ -209,6 +208,43 @@ def run(cfg,out):
         if i<nfull:a['physical_world']=np.stack([f.Y for f in g])
         else:a['physical_world']=np.concatenate([f.Y for f in g],axis=1)
         np.savez_compressed(out/f'refined-spindle-{i}.npz',**a)
+    # This layout is evaluated only after all levels and all accepted controls have been fixed.
+    world=closed.rings.SavedWorld(cfg)
+    with np.load('rings/closed-latitudes-and-centers.npz') as z:
+        ring_model=(z['times'],z['knots'],z['coeff'])
+    with np.load('rings/accepted-latitude-and-center-update.npz') as z:ring_x=z['x']
+    with np.load('nestedparent/three-actual-time-section-controls.npz') as z:parent_x=z['controls']
+    z=closed.bd.independent(world.world,cfg)
+    s=z['s'];u=z['u']
+    base=lib.material_basis(s,u,lib.knots(cfg),cfg['deform_angles'],ORD)
+    new=[]
+    for it,t in enumerate(z['times']):
+        J=z['label_jac'][it]
+        G=z['fixed_anchor_at_mapped_point'][it]
+        H=tr(J)@G@J
+        raw=world.from_meridian(t,s,u,z['physical_world'][it],H)
+        y=closed.Frame(t,s,u,raw,H,None,None,ring_model,cfg).change(ring_x)
+        if np.any(parent_x):
+            f=lib.Frame(world.world.model,cfg,t,s,u,y,z['mapped_material'][it],J,G,z['poles'][it],
+                       z['pole_normals'][it],base)
+            y=f.moved(parent_x,range(6))
+            B=f.tangents(parent_x)[1]
+            H=tr(B)@B
+            R=B@np.linalg.inv(J)
+            z['fixed_anchor_at_mapped_point'][it]=tr(R)@R
+        new.append(Site(t,s,u,y,H,z['poles'][it],z['pole_normals'][it],cfg))
+    report['held']=[]
+    for ix,grid in enumerate(cfg['nested_grids']):
+        level=Level(cfg,grid);setup([new],level)
+        with np.load(out/f'nested-selected-{ix}.npz') as a:v=a['x']
+        before=scores([new],np.zeros_like(v),True)[0]
+        after=scores([new],v,True)[0]
+        report['held'].append(dict(grid=grid,before=before,after=after))
+        for f in new:f.Y=f.jets(v)
+        save()
+    z['physical_world']=np.stack([f.Y for f in new])
+    np.savez_compressed(out/'new-independent-fixed-metric-field.npz',**z)
+    print('NEW_LAYOUT_FIXED_REFINEMENT_LEVELS',json.dumps(report['held']),flush=True)
     from flint import arb,ctx
     ctx.prec=130
     bound=2*arb(3).sqrt()*sum(arb(float(z)) for z in cfg['nested_boxes'])
