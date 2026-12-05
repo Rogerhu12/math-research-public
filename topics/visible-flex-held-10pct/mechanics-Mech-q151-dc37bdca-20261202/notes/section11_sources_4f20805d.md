@@ -303,3 +303,22 @@ M7的27.01%属于该空间；嵌入M9后，旧鞍、井均有可行下降方向�
 | 放松后的径向刚度/µN·mm⁻¹ | .297511 | .426214 | 30.197% |
 
 [M9同控实井](../results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) · [M11同控实场](../results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json)
+
+### 固定30度且允许幅值变化的实场
+
+下表每行均从本厚度的实际正幅场组装固定相位、自由幅值的3002维切线。两种积分均无负值或落入原判别带的值；相位反力取G5。解除正交谐波约束时，可朝反力反方向降低能量。
+
+| 规格与壁厚/mm | 幅值/mm | 最低曲率 G3／G5 | 相位反力/N |
+|---|---:|---:|---:|
+| H150，.2 | 4.345231 | .001462707705／.001462707706 | +.30890346 |
+| H150，.4 | 4.343364 | .005773012035／.005773012038 | +2.4206252 |
+| H150，.8 | 4.330375 | .022449618764／.022449618772 | +18.646992 |
+| D150，.6 | 3.582216 | .018595835297／.018595835304 | +9.5756720 |
+
+[H150/.2与D150/.6](../results/source_receipts/H020_D060_verified_low30_fixed_phase_inertias_4f20805d.json) · [H150/.4](../results/source_receipts/H040_actual_low30_fixed_phase_inertia_4f20805d.json) · [H150/.8](../results/source_receipts/H080_actual_low30_fixed_phase_inertia_4f20805d.json)
+
+### 从自然A继续到25度与40度
+
+H150/.6软指同步去25°的幅比1.09175，壳能.00106039 J、总势.00205345 J；20°最佳方位−1.109°、材料面积加权RMS .27614 mm，改用规定−20°为2.44535 mm。H150/.8固定指距、下极自由去40°，每指开口11.75497 N，世界合力模11.99934 N，压力标量积分12.01515 N；上矩+.299601 N·m，下矩为零。幅比1.31221，谐波方位−12.110°、最佳全场方位−12.115°；最佳参考的RMS为1.40115 mm，规定−40°参考为4.16121 mm。40°两独立源余力为3.009×10⁻⁶及3.021×10⁻⁶，本普通驻点未测谱。
+
+[软指同步前六点](../results/contact_H060_soft_sync_188_accepted_first_return_prefix_4f20805d.json) · [固定／自由前九点](../results/contact_H080_fixed_free_188_accepted_first_return_prefix_4f20805d.json)

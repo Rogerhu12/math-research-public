@@ -1,0 +1,39 @@
+{
+  "run_id": 47498768423,
+  "job_id": 145607815044,
+  "attempt": 1,
+  "case": "a30-h00365-connected-minimum-fresh-high-control-from-actual-middle",
+  "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+  "archive_id": 15933811817,
+  "archive_name": "q151-extension-47498768423-1-a30-h00365-connected-minimum-fresh-high-control-from-actual-middle",
+  "archive_bytes": 1806130317,
+  "archive_sha256": "bc6876889d58f1edbb412ef3160af10a8407d8c55f39b56a4dae5cf38cf7e985",
+  "role": "minimum",
+  "degree": 30,
+  "h_mm": 0.00365,
+  "old_native_columns": 4632,
+  "added_columns": 24,
+  "fixed_section_dimension": 4648,
+  "producer_entry": [
+    "scripts/fold_a30_high_amplitude_connected_root_from_measured_slopes_4f20805d.py",
+    "db5e7208014c9af2e38bae5719d2da7e0f50d32c04bc1378e273f2cf983d6c58"
+  ],
+  "producer_request": [
+    "parameters/fold_a30_high_amplitude_connected_root_from_measured_slopes_4f20805d.json",
+    "4b7564957b233f2caf5025e26ea4d389d71926f9489358f4860029127b1a0bc1"
+  ],
+  "producer_job": [
+    "parameters/fold_a30_high_amplitude_connected_root_from_measured_slopes_4f20805d_job.json",
+    "b9685329f1c0ccfd050b809e456255d934c2a38d2b3739c0a17f35ae7779b8ed"
+  ],
+  "archive_operators": [
+    [
+      "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+    ],
+    [
+      "scripts/receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py",
+      "13be79e7792dc856442fcbc221b8b0005cefb3a75bc16ac4c3a5310638c83075"
+    ]
+  ]
+}

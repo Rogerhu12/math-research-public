@@ -1,10 +1,92 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 201: continue the actual 90-degree M11 high-amplitude minimum from its G5 block236 checkpoint and a separate saddle from the same measured M11 negative middle; preserve all completed physical work. Recover the measured M9+24 positive-wall center through its full eight physical constraint rows before continuing only the 1.01 thicker side. Receive the original same-control M9/M11 comparisons without assigning a new critical thickness.",
+  "purpose": "Extension 202: continue the two actual held histories from H150/.6 soft-sync 25 degrees and H150/.8 fixed-free 40 degrees; complete the remaining independent source, surfaces and spectrum at the actual H150/.4 soft-free 270-degree G5/4096 field; examine the unresolved physical chord at the original 60-degree affine minimum. Read both original 30-degree connected-branch archives and both original M11 startup stops without new equilibrium solves. Receive the exact held prefixes and complete low30 fixed-phase tangents, and preserve completed diagnostics through immutable-source restoration.",
   "jobs": [
     {
-      "name": "a90-M11-own-negative-middle-to-minimum-resume-G5-block236",
-      "script": "fold_a90_M11_follow_original_measured_branch_4f20805d.py",
+      "name": "contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return",
+      "script": "contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "--registration-sha256",
+        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_soft_sync_chronology_from_measured_i005_and_source_iterate_4f20805d.json",
+        "--resume-sha256",
+        "8389f5608fa6e774e134c1dbdd4f8a7f97e804491a045af5260d21d15162ff6d"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return",
+      "script": "contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
+        "--registration-sha256",
+        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_fixed_free_chronology_from_measured_i008_and_source_iterate_4f20805d.json",
+        "--resume-sha256",
+        "f198de76e65c23ec765f4f2e8325d41ef9d5ed72a0bf7959b18b71aef1f81a4f"
+      ]
+    },
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_pressure_2435_source4096_4f20805d.json",
+        "--plan-sha256",
+        "573d0ae295f467b786cf436acd09eecddedcccbf899aab6fafbcc786f17da6ac",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
+        "--resume",
+        "{task}/parameters/contact_H040_soft_free_270_actual_4096_continue_8192_4f20805d.json",
+        "--resume-sha256",
+        "a805fc547a4612b8c9aa8a85ab236877406b97d5f2bda05415b5035635c8eeb4"
+      ],
+      "name": "contact-H040-soft-free270-2435-measured-4096-remaining-8192-and-spectrum",
+      "script": "contact_H040_pressure_2435_source4096_4f20805d.py"
+    },
+    {
+      "name": "a60-existing-minimum-original-chord-geometric-rank-and-source-work",
+      "script": "fold_a60_one_chord_at_measured_minimum_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,47 +95,39 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_a90_M11_continue_shared_middle_minimum_4f20805d.json",
+        "parameters/fold_a60_check_last_chord_at_own_minimum_4f20805d.json",
         "--request-sha",
-        "3e9d6ce7b802b36664aa43f30aa01db0d164cd6f4198ddb25d4e9ce0fb5c5782",
+        "304cf01fb151c9087374633b688155dd2124aa6758d4e35f433c2c4fb6323e9e",
         "--minutes",
         "264"
       ]
     },
     {
-      "name": "a90-M11-own-negative-middle-to-connected-saddle",
-      "script": "fold_a90_M11_follow_original_measured_branch_4f20805d.py",
+      "name": "a30-read-same-middle-measured-well-and-saddle-from-both-original-archives",
+      "script": "receive_a30_same_branch_pair_from_two_measured_archives_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "--registration",
+        "parameters/read_a30_h00365_two_original_connected_branches_4f20805d.json",
+        "--sha256",
+        "b43c3332157de6064f4c1f6f14c0a01a9c6e7e7ef48a6ff3de2e8a5303ec8646",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_M11_continue_shared_middle_saddle_4f20805d.json",
-        "--request-sha",
-        "80cb87e7eca6d6906f14839cce37bb1e97c362e7a0963ac070d5ff74ec779a75",
-        "--minutes",
-        "264"
+        "--grid-dir",
+        "{grid}"
       ]
     },
     {
-      "name": "a90-101-wall-positive-center-with-eight-measured-control-rows",
-      "script": "fold_a90_positive_neighbor_from_full_physical_rows_4f20805d.py",
+      "name": "a90-M11-read-two-original-continuation-stops-and-recovered-source-cursors",
+      "script": "receive_M11_material_continuation_start_and_source_cursors_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "--registration",
+        "parameters/read_a90_M11_both_201_original_stops_and_saved_sources_4f20805d.json",
+        "--sha256",
+        "02fac6c228d75b52557ac351da21731d4c8974f9ef7f26628dc18f648cfdc91d",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_101wall_actual_eight_row_center_4f20805d.json",
-        "--request-sha",
-        "8808289cebc4cc463909361c7f41d1544ae25515f06c4b0ef2b85758925f8554",
-        "--minutes",
-        "264"
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

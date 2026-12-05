@@ -82,8 +82,19 @@ def main():
             matches = old_record or source_timing or closed_point
         if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or not matches:
             raise ValueError("Out-of-scope recovery path")
-        if member == "index.json" and ("/states/blocks/" not in item["path"] or "/extension-1-fold-" not in item["path"]):
-            raise ValueError("Out-of-scope completed fold block index")
+        if member == "index.json":
+            parts = name.parts
+            fold_index = "/states/blocks/" in item["path"] and "/extension-1-fold-" in item["path"]
+            full_section = parts[-5:] in (("G3", "states", "blocks", "full_section", "index.json"),
+                                          ("G5", "states", "blocks", "full_section", "index.json"))
+            zero_face = (len(parts) == 11 and parts[2] in ("47350839421", "47391155818", "47394422287", "47398014025", "47450905019", "47457971285")
+                         and parts[3].startswith("extension-1-") and parts[4:6] == ("output", "tangents"))
+            old_escape = (len(parts) == 12 and parts[2] in ("47161130215", "47180386168", "47228614340", "47238973475")
+                          and parts[3].startswith("extension-1-escape-a90-")
+                          and parts[4:6] == ("output", "points")
+                          and parts[6].split("-")[0] in ("minimum", "saddle"))
+            if not (fold_index or (full_section and (zero_face or old_escape))):
+                raise ValueError("Out-of-scope completed section index")
         if member == "ritz_summary.json" and ("/extension-1-contact-" not in item["path"] or name.parent.name != "output"):
             raise ValueError("Out-of-scope held Ritz summary")
         if member == "path_summary.json" and name.parent.name != "output":
@@ -110,13 +121,31 @@ def main():
     restored_history_records = 0
     restored_prior_diagnostics = 0
     restored_phase_summaries = 0
+    sources = sorted(pending)
+    if any(len(s) != 40 or any(c not in "0123456789abcdef" for c in s) for s in sources):
+        raise ValueError("Invalid immutable source commit")
+    missing = list(sources)
+    if sources:
+        # An ordinary cat-file probe may fetch a missing commit in a partial clone.
+        # An older Git without this option uses the explicit shallow fetch for every donor.
+        capability = subprocess.run(["git", "--no-lazy-fetch", "--version"], cwd=root,
+                                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if capability.returncode == 0:
+            queries = "\n".join(sources) + "\n"
+            states = subprocess.check_output(
+                ["git", "--no-lazy-fetch", "cat-file", "--batch-check=%(objectname) %(objecttype)"],
+                cwd=root, input=queries, text=True).splitlines()
+            missing = []
+            if len(states) != len(sources):
+                raise ValueError("Incomplete local donor probe")
+            for source, state in zip(sources, states):
+                if state == source + " missing":
+                    missing.append(source)
+                elif state != source + " commit":
+                    raise ValueError("Unexpected archived donor object type: " + source)
+    if missing:
+        git_transfer(root, "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", *missing)
     for source, items in pending.items():
-        if len(source) != 40 or any(c not in "0123456789abcdef" for c in source):
-            raise ValueError("Invalid immutable source commit")
-        probe = subprocess.run(["git", "cat-file", "-e", source+"^{commit}"], cwd=root,
-                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        if probe.returncode:
-            git_transfer(root, "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", source)
         paths = [relative+"/"+item["path"] for item, _ in items]
         git_transfer(root, "restore", "--source="+source, "--worktree", "--", *paths)
         for item, member in items:
@@ -136,7 +165,8 @@ def main():
                           restored_original_held_ritz_summaries=restored_summaries,
                           restored_original_fold_block_indexes=restored_indexes,
                           restored_original_progress_bodies=restored_progress,
-                          verified_registered_bodies=len(records), numerical_recomputations=0)))
+                          verified_registered_bodies=len(records), immutable_donors_needed=len(sources),
+                          immutable_donors_fetched=len(missing), numerical_recomputations=0)))
 
 if __name__ == "__main__":
     with record_failure("archived_run_manifests"):

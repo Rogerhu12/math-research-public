@@ -1,0 +1,39 @@
+{
+  "run_id": 47494052375,
+  "job_id": 145593060932,
+  "attempt": 1,
+  "case": "a30-h00365-connected-saddle-resume-first-G5-Hessian-block416",
+  "source_commit": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+  "archive_id": 15932604429,
+  "archive_name": "q151-extension-47494052375-1-a30-h00365-connected-saddle-resume-first-G5-Hessian-block416",
+  "archive_bytes": 3250660471,
+  "archive_sha256": "34ae6182f743f6d0011a835202d51cbe8425ac4d06eeab873b63a1e75c37dee1",
+  "role": "saddle",
+  "degree": 30,
+  "h_mm": 0.00365,
+  "old_native_columns": 4632,
+  "added_columns": 24,
+  "fixed_section_dimension": 4648,
+  "producer_entry": [
+    "scripts/fold_a30_h00365_connected_fixed_wall_root_4f20805d.py",
+    "b0601298b3b33f4dd7cc0ec1a66a280196be6125f9ff11065a4eced2a6461aaa"
+  ],
+  "producer_request": [
+    "parameters/fold_a30_h00365_connected_saddle_4f20805d.json",
+    "611b39edaa96ddf4571d84d170084c1b7d1c2f502292f10e8fb43b4f4b4296b0"
+  ],
+  "producer_job": [
+    "parameters/fold_a30_h00365_same_branch_saddle_resume_G5_416_4f20805d_job.json",
+    "51f6dcf6684c730a787498d53cfb5f0c9068f5e2fb2ca9f09a994b416dd0b555"
+  ],
+  "archive_operators": [
+    [
+      "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+    ],
+    [
+      "scripts/receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py",
+      "13be79e7792dc856442fcbc221b8b0005cefb3a75bc16ac4c3a5310638c83075"
+    ]
+  ]
+}

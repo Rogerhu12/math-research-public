@@ -1,0 +1,14 @@
+{
+  "name": "a30-read-same-middle-measured-well-and-saddle-from-both-original-archives",
+  "script": "receive_a30_same_branch_pair_from_two_measured_archives_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_a30_h00365_two_original_connected_branches_4f20805d.json",
+    "--sha256",
+    "b43c3332157de6064f4c1f6f14c0a01a9c6e7e7ef48a6ff3de2e8a5303ec8646",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

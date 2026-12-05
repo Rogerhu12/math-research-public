@@ -849,3 +849,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ## Extension 201
 
 [Actual M11 source continuation and physical-coordinate checks](notes/reproduction_batch_201_4f20805d.md). The three-job request has SHA-256 `49d40ea6fad2ecd74a36adf9914764bb3a9ca05371dbe3e743c8eb1dfcf594aa`. The root's full source and validation receipt is [public_batch_201_inputs_4f20805d.json](results/source_receipts/public_batch_201_inputs_4f20805d.json). The same-control comparison is a received result; the M11 roots and their barrier remain pending.
+
+## Extension 202 — source-preserving continuation and exact receivers
+
+The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists the two actual held-history predecessors, the accepted 4096-source contact field, low30 tangent inputs, original 30° archive reader and 60° physical-chord diagnostic. Restore the original diagnostic bodies before running the listed receivers. The [immutable input receipt](results/source_receipts/public_batch_202_inputs_4f20805d.json) records exact commands, file identities, original archives, receiver replays and the publication size check. The H8 original run manifest plus all 15 required JSON members are included at their original paths. Source continuation does not replace accepted work with a newly initialized trajectory.

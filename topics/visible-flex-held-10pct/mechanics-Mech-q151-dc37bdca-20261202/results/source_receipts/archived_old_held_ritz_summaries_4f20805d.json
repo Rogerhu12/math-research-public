@@ -302,6 +302,55 @@
       "bytes": 20239,
       "git_blob": "b17b0c9a7248e79b704520485ba8c5cd1636a889",
       "sha256": "6c4226202f156bfdc0f18a5060c9b69d22131351d099977ae1fd55031d6b6df4"
+    },
+    {
+      "path": "results/runs/47096280639/extension-1-contact-F15-outgoing80-kp256-K12-to-K16/output/ritz_summary.json",
+      "bytes": 35225,
+      "git_blob": "903c05923a8e610cd87cac85b6084c3bc9fa1ae1",
+      "sha256": "7cd106d8d9f531f4db380babd93858736ed7b9675832733ae38c444f93b2bb55",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47250893159/extension-1-contact-H040-soft-out270-K24-M8-to-M12-on-fine-pads/output/ritz_summary.json",
+      "bytes": 72394,
+      "git_blob": "e3320628d179b000b3092df9a6be9bf5d730a6c4",
+      "sha256": "8fe6725bce429e9d077dab4365e00c4c6615e285e5fc5a902fc1a772fbec5a17",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/output/ritz_summary.json",
+      "bytes": 69430,
+      "git_blob": "dfdddf231c2c6fea91c2a7ed893e9dd5bda8345f",
+      "sha256": "ceb8c7b7f44ef8ef3c3587dd007dc36f2390a307cecbb9db400a508c17de4b04",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/output/ritz_summary.json",
+      "bytes": 72531,
+      "git_blob": "e6bef8b38bedd2bcadd6d2fe60ee89c543aedab0",
+      "sha256": "6c7ec1a9c7d5dcaa43f2fa9ce47cf2c18fd90688dbf5806428002ad53db2883b",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-contact-H020-soft-free-out295-actual-K24-to-K28-phase-fine-1451/output/ritz_summary.json",
+      "bytes": 74562,
+      "git_blob": "a1f2ca5f3dd06dff6332a432f155fb4c7d3e0745",
+      "sha256": "5075ae57431dc32e0e3eb0f81bd221909cd94ad9aad30dcc84133d9aeb50cff5",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47483578121/extension-1-contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655/output/ritz_summary.json",
+      "bytes": 75304,
+      "git_blob": "d382912d9b18ea169869e851b9d519f03878e162",
+      "sha256": "90e5c06190f3d57e1293bd0e18edc19692a93e942e2dcce3a652a13f3c1d0d4c",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/output/ritz_summary.json",
+      "bytes": 76044,
+      "git_blob": "9520a818f93f75b8dc9b6004539f06fa9c3942a4",
+      "sha256": "7dff96058bfd07746a6ea594d55b03e910c55ab31a13fa9e440d50ae9e490609",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
     }
   ]
 }

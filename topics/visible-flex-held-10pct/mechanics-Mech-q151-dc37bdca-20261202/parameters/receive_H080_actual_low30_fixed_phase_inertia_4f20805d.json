@@ -1,0 +1,71 @@
+{
+  "run_id": 47515027741,
+  "job_id": 145658561463,
+  "case": "H080-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+  "run_source": "3584f6187296b3a0a0293916a4442bcdb23328a2",
+  "publication_commit": "9454e77a9ae775c5004e901fdfec023b9702c650",
+  "artifact": {
+    "id": 15932496154,
+    "bytes": 588265720,
+    "sha256": "d56e3add11b36e3f5cf669fa32e44e1788c8c92584abacd9cef023a932b0c918"
+  },
+  "root": "results/runs/47515027741/extension-1-H080-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+  "manifest": {
+    "bytes": 90251,
+    "sha256": "0e6674812e7eabc32dd38e04d54ec84ec41edcedba4f49c4d0ca9381d7d0fb66"
+  },
+  "registration": [
+    "parameters/H080_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+    "1921ecfed7c237b1fa763a0f15da9724a45c9d4fa61671d0d2f19e893175d3d8"
+  ],
+  "previous": [
+    "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/points/cycle_005/point_result.json",
+    "e4cf9a095959b5a1eea33db95c46368e5a9f84b48cb18caeb34073dbb3b26ce4"
+  ],
+  "point": [
+    "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/points/cycle_006/point_result.json",
+    "a6e15e19dba78e75bc2bcc1723e9413001ceaafe8939ee471981c6356c772cb4"
+  ],
+  "source_outputs": {
+    "low30_fixed_phase_inertia.json": {
+      "bytes": 5684,
+      "sha256": "5a8f3d39bf0a6372d891c919a6623e7d466802540e09035b27ebeca73dbfed7c"
+    },
+    "tangent_identity.json": {
+      "bytes": 3743,
+      "sha256": "f610a56fd053a0cb19a9efacac9dc8ec72806c7c14794d838042f0d8475d9c5b"
+    },
+    "source_tangents/G3/tangent.json": {
+      "bytes": 7266,
+      "sha256": "387dca5eee24c1f3fc1d03e06b3f24f6dc3d8f8ed2759b87fd6ab6e19107000b"
+    },
+    "source_tangents/G3/complete_spectrum.json": {
+      "bytes": 746,
+      "sha256": "b0f03b1c0a03ddaf39b0206f9784465c673e8e0c11b53a46900449430152217b"
+    },
+    "source_tangents/G3/source_block_receipts.json": {
+      "bytes": 365,
+      "sha256": "12fa159a8c53bc38fcce5e00485b477ec7a7c951d594623ad5342a873cf4b5ac"
+    },
+    "source_tangents/G3/states/blocks/full_section/index.json": {
+      "bytes": 31666,
+      "sha256": "630626055517dbd933bac91d96ffa31baaf88ec3d123641817d49178c51ee118"
+    },
+    "source_tangents/G5/tangent.json": {
+      "bytes": 7290,
+      "sha256": "16e709e820c54472c18b35be3c3a9376e92186669ca04322bcfb6fcbeba93f2a"
+    },
+    "source_tangents/G5/complete_spectrum.json": {
+      "bytes": 746,
+      "sha256": "e223bf5e53de1101261e4ce0af06ab0270cdd2b3b11af56755db76f396baed28"
+    },
+    "source_tangents/G5/source_block_receipts.json": {
+      "bytes": 365,
+      "sha256": "1e92f007a73ae083e1bc48cc195ab32a477bb43e7872fff01ae77f84d0b39510"
+    },
+    "source_tangents/G5/states/blocks/full_section/index.json": {
+      "bytes": 31666,
+      "sha256": "76dfd05ef8acf804be9ad3e778aced7904753cb365cd05a880ca40c6ef3fa13f"
+    }
+  }
+}
