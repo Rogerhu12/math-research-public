@@ -239,3 +239,10 @@ y=tC^(−1/m)=z exp(−pS/m)，二次Lagrange后的系数因子为(−4)^−in/(
 ## R32 环类补篇：原相位与正谱
 
 局部lattice的两个p投影均p^−m Zp，homothety全处unit⇒μ₄⇒s~±s。g的old translate sum零支付E₁*表达的constant。CRT b=f₀v(sh₊,h₋)−La给θ(a)=−θ(b)、χ(H_m)与四单位associate，故−4L/Ω_d无遗失；非平凡angular字符在两p位同导子。原F在字符最小层j计算；τχτχ⁻=p^j，不能把它当单位或省掉。Lapid–Rallis只用于cuspidal、trivial central character的真实Hecke谱，不作原矩NV假设。
+
+
+## R32 全阶整桥和μ的范围
+
+局部原free rank-one Λ模块先在S=(W/p^h)[T]/T^(k+1)上用加权norm D_N，后用primitive Φ。D_N在opposite γ给(1+T)^−1、Φ在formal γ给1+T；所有refinement靠full semilocal res/cor，不丢分裂多素点。T=0原Euler与CW整同构使U真正unit，故全部usual深度沿原F保留。
+
+Hsieh已刊ThA/6.5假ordinary、自对偶、正号、p∤D_F；两原曲全满足。ψ_d^-1在2及219的3处非平凡prime-to-p单位字符使局部μ=0。Prop4.9及(4.16)中ξ_w(p)=(επ)^−1χ(barπ²)，所以ε(0)^−1=r^jχ(barπ^−2j)τχ，恰对原H_j的兼容phase；old ramifiedL因子为1，fixed Gauss和period单位。此为原measure的unit/translation比较，不只central values的估值猜测。μ=0只保证某阶unit，未付二阶或infinitely many p的λ界。

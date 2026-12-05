@@ -104,3 +104,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R32[环类谱补篇](results/R32-supplement-ring-class-spectrum-of-the-original-cyclic-sums.md)：unit slopes的循环商恰有order Z+p^m Z[i]，同构仅s~−s。全old residues的continued E₁*经完整CRT给精确中央Hecke值，保−4p^m/Ω_d、χ(H_m)、pC_s subtraction和两p处最小导子。原product measure的primitive值额外有r^m τ(χ)，v_p τ=m/2；已刊Lapid–Rallis适用于此GL₂ induction，给central谱非负。未把phase-shifted正谱当成原quadratic非零。
+
+
+- R32[全阶整regulator与已刊μ补篇](results/R32-supplement-integral-anticyclotomic-regulator-and-published-mu-zero.md)：有限截环中D_Nγ_X=(1+T)^−1D_N，保Mackey res/cor和原primitive Coleman，得到(p−1)s_dF=U(T)b((1+T)^−1−1,T)，U(0)=(1−r)CW(e₀)为unit。原通常余秩δ给F∈T^(2+δ)，有限恰ord2。Hsieh已刊ThA的branch以Prop4.9逐项比较：local ε^-1=r^jχ(barπ^−2j)τχ，H_j兼容，old factors仅unit及固定translation。故μ(F)=0，高层v_p(L/Ω_d)=−j/2+λ(F)/φ(p^(j−1))，不由此得无限p λ≤3。

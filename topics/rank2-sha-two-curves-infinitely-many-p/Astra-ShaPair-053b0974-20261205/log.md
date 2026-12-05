@@ -304,3 +304,10 @@ R32已推5ca695110a558b7567a3eea412a00a374de25699，#85 7432424894、#84 7432425
 root完整核original的0b99702881c91f0d90fdcaf27949bb9698d191b0，global独立核全CRT、−4L/Ω_d符号、primitive导子、H_m兼容与Gauss值，均通过。Lapid–Rallis已刊Annals157(2003)891–917 Th1及GL₂条件核原文。单独的BHKO段未作为证明输入纳入；Hsieh已刊JRAM688(2014)67–100 ThA/6.5和作者2021修订已定位，原measure与其Prop4.9的local epsilon比较另核。
 
 R33已推bcc80bbb2879be36acfd58cecdf98cada83ad647，#85 7432745789、#84 7432745956、#86 7432746117。此前CAS因main并发前移返回未知GraphQL，重新读新HEAD及本会H后从新base重建六文件，非force成功；未称API为实际pull。
+
+
+## 2026-12-05 05:45 UTC：R32 全阶整比较及已刊μ=0
+
+root及global完整审original a926a39aabaa2c66e522b75d48402652d5ce89bb；finite weighted norm、semilocal Mackey、formal Mellin tame p−1和U(0)全核。root亲读Hsieh作者VMUv3.pdf ThA/6.5、(4.16)、Prop4.9及作者已刊清单，与2012 arxiv版核同定理；又读Dokchitser–Dokchitser Ann172(2010)567–596原刊Th1.4。所用均已刊，无BHKO黑箱。05:44 exec仍502，私根规则API blob仍f91824ac，无实际pull。
+
+环类补篇已推5a565b66e0ed274d0b94aec4f0589041a693a282，#85 7432788002。另读新e643a9b1 HANDOFF blob3cd320693d936dae8099b201be5abe18c2e6a170和#84长窗R1评论：其是单b全maximal minors公分母的多数底数下界，非选定minor/原NV；本会不重做。

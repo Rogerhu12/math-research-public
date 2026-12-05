@@ -67,3 +67,14 @@ R17正文提供精确固定提交链接、公理记录与推导。这里只调�
 ## R18的已刊精确输入
 
 重新亲读Cai–Shu–Tian ANT8(2014) §2(2-1)，其任意中心特征版本的条件ωΠ·χ|A×=1满足；其β_v归一完整保留primitive central factor。Schmidt Some remarks on local newforms for GL(2), §2.4 (51)给一支分歧一支不分歧的Kirillov新向量1_{v(y)≥0}μ_unr(y)|y|^(1/2)；73局部取消在R18内直接积分证明。Tunnell Invent.Math.72(1983) Th3 pp328–329给L(E_d,1)=a(d)²β/(4√d)、β=∫₁∞dx/√(x³−x)、a(3)=2，故√3L(E3,1)/Ω=1。未以BSD秩零猜想求此数。原#53 R17固定b1a09ed1的raw积分坐标与所有p^a条件逐段核对；只是原I³包含，不给非零。精确网址、群环证明和所有固定例外在R18正文。
+
+
+## R32 全阶比较实际采用的已刊同p结果（2026-12-05）
+
+T. Finis, *The μ-invariant of anticyclotomic L-functions of imaginary quadratic fields*, J. Reine Angew. Math. 596 (2006), 131–152，DOI10.1515/CRELLE.2006.056：出版社确认已刊，但本轮其全文未取得；不凭摘要套精确因子。不要与同年Annals的异素数整除定理混淆。
+
+实际引用M.-L. Hsieh, *On the μ-invariant of anticyclotomic p-adic L-functions for CM fields*, J. Reine Angew. Math.688(2014),67–100，[作者已刊清单](https://www.math.ntu.edu.tw/~mlhsieh/research.htm)、[作者2021-08-19修订原文](https://www.math.ntu.edu.tw/~mlhsieh/research/VMUv3.pdf)、[arxiv1112.1574v3](https://arxiv.org/pdf/1112.1574)。root直接核Theorem A/6.5、局部μ定义、(4.16)与Prop4.9；作者明确指出虚二次情形由Finis先证。本会补篇完整支付其branch与原F的周期、Gauss、old Euler和固定translation，得到原μ=0。该定理未给变化研究p的λ≤3，故不解决本题无限非消失。
+
+反圆分全阶比较的δ偶性用T. Dokchitser–V. Dokchitser, *On the Birch-Swinnerton-Dyer quotients modulo squares*, Annals172(2010),567–596，[原刊PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n1-p11-p.pdf)，Theorem1.4（p.568）明确对所有E/Q及所有p证明p-parity；不混用Theorem1.3中的Sha有限前提。本会已登记两原曲正号、秩2，因此通常无限的δ为正偶数。
+
+BHKO arxiv2408.13932v3的split同p公式只作出处比对，未找到已刊证据，本轮不把它作为未经完整内证的输入。R32环类谱与R34正化的证明使用已刊Lapid–Rallis；所有高层估值改由上述Hsieh实际比较及Weierstrass直接推出。
