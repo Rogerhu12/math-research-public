@@ -329,3 +329,5 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 
 47579174724四中真二层4/4全收，完整族SHA1a5b78ddb26a28e7403baef4184601df8ecf9932bcb3f2e54ec15bc0f62f7927；正式f984f771/26c1bc0c。47582819855在160bit Arb证112定义13719活项全时线速>.979023685413，科学1.937927634s、0几何/PDE/优化，正式2a9f7777/09719fb1。新bare9b44d97b的四中面积场直接接第二层八W，第三完整模型唯一trigger08373e9f，源83744019/cfg4f0d1e46，按新变换点单独计费。
 第六App403从23:04:45、23:17仍限，23:30恢复；原Actions/native持续不重科学。实际公/私pull23:18:31远端88b82a8d/f6e9bb8a已重核三README同；QUEUE72f9d98c只他题日期差、本行仍本会话进行中。当前共同g全域、全τreach与同参数精化未完成，继续新正盘/真物形/高阶兼容。
+
+Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶后仍有正厚度读数；最佳者冻结原g转五阶。 [475838唯一回执](notes/2026-12-05-47583898103-four-shorter-ellipsoid-cap-spheres-close-the-computed-cubic-and-recover-the-initial-thickness-margin.md)。
