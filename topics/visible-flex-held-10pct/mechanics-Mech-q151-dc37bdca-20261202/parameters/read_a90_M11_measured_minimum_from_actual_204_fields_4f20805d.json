@@ -1,0 +1,37 @@
+{
+  "run_id": 47526690887,
+  "job_id": 145694734093,
+  "attempt": 1,
+  "case": "a90-M11-minimum-measured-middle-original-blocks-correct-report-path",
+  "role": "minimum",
+  "degree": 90,
+  "h_mm": 0.00218,
+  "old_native_columns": 3744,
+  "added_columns": 780,
+  "fixed_section_dimension": 4516,
+  "source_blocks": {
+    "G3": 328,
+    "G5": 556
+  },
+  "source_commit": "32d05eaf87e0da736dbe789a7d2fcccbedc63323",
+  "archive_id": 15938094917,
+  "archive_bytes": 1916728207,
+  "archive_sha256": "b415e706e4071821befea9c7be747acf239d82c1a7e56728e60975a5a504d67e",
+  "producer_entry": [
+    "scripts/fold_a90_M11_role_report_path_from_original_middle_4f20805d.py",
+    "52405fc8351e47e82730f66eae0d8daadeb2a426e10f4b178538c835f06d60c6"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_M11_minimum_role_report_path_4f20805d_job.json",
+    "7f2aeccbacdc88feaa7bf9b6c018d38cca342a0d22616c6baee9a8a52b4ea217"
+  ],
+  "producer_request": [
+    "parameters/fold_a90_M11_continue_shared_middle_minimum_4f20805d.json",
+    "3e9d6ce7b802b36664aa43f30aa01db0d164cd6f4198ddb25d4e9ce0fb5c5782"
+  ],
+  "archive_reader": [
+    "scripts/receive_a90_M11_original_material_work_and_connected_sections_4f20805d.py",
+    "702caeb8f7fe0bfaeb1acef81fded1c921553f70df2d77128fa91aac4e69ec00"
+  ],
+  "archive_name": "q151-extension-47526690887-1-a90-M11-minimum-measured-middle-original-blocks-correct-report-path"
+}
