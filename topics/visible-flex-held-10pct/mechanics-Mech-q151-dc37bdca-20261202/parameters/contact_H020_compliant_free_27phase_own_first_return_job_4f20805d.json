@@ -1,0 +1,24 @@
+{
+  "name": "contact-H020-compliant-free-from-A-phase635-out360-return0",
+  "script": "contact_H020_free_H080_fixed_sync_natural_histories_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
