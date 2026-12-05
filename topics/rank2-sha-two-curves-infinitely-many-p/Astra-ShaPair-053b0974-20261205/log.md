@@ -17,3 +17,7 @@ root完整审45357f1b与a59b6170；亲读Nesterenko1996原刊p1321 Cor4/5（原�
 ### 2026-12-05 13:15:05 UTC — R62 arbitrary two-conductor mixed moment
 
 root完整审c7863f5e，global逐式独审通过。独核h_- transport/τ^-、fullC_p²双星、两个mixed root signs、完整q₁q₂局部ratio、总Tam p⁴及direct norm-kernel Reg/period，得2d−2。母strict两q维≥w给bad⇒d≥2（不借未证Sha parity），真实模p二次有限差分及零marginals给同一global Z=0；反向Z≠0迫每h d=1。任何finite checker是充分检测，不取代global NV。正研究physical Frobenius下共轭old test的finite/singular互反，其结果未提前登记。R61已推34eafdf328d026270054e7049caeef56f49cc2ee。
+
+### 2026-12-05 13:19 UTC — corrected provenance and height literature scope
+
+R62已推af941e2c028647d98c58a04776b7fdf0314079a6。随后global发现私R188追加的arbitrary-pair positive scalar篇；root全文读2429be38并立即修R62末段归先，保本会negative elliptic point object的准确差别。新查并亲读Agboola2026刊版Theorems A/B、5.6、6.1/6.3，及Burungale–Disegni1803.09268v2 Th1.1；均未供原固定rank2随p非消失，实际前件记入文献增量。继续共轭old test的真finite/singular桥，不重做已有通用Γ构造。

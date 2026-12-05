@@ -21,6 +21,8 @@
 
 新公题20份HANDOFF、用户指定旧三会日志/open、旧#14/#16/#17/#52/#53/#55共462评论、新#84/#86已读；母题与私库19份BSD HANDOFF、路线REPORT（blob57da5ce4）已核。母R37/4ec5 R9的MW反对称高度已付，仍不提供通常Selmer余商。同行新5c9af817 R1真Robert平移保留，native净预算未闭。
 
+已增核Agboola2026已刊Theorems A/B/6.3仍假设restricted regulator非零；Burungale–Disegni2020 Th1.1变anticyclotomic字符，不变研究p。详见[高度与互反文献增量](notes/literature-increment-heights-and-reciprocity-20261205.md)。新R188 arbitrary-pair scalar先例已归先。
+
 ## 当前已证接口
 
 详证与准确限制均在 [results](results.md)；旧结论不重做。
@@ -55,9 +57,9 @@ R57原largefactor供给与R59实际quartic fibre已齐；R59直接在A′用全B
 
 ## 实际同步与规则
 
-09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39、11:04、11:25、12:09、12:43及12:54重试仍502。12:58再次恢复但cwd消失，13:01已重建partial clones并真实pull两库，三规则blob仍同；此前API不记pull。12:46评论secondary limit已退避，12:56补发成功。
+13:01 UTC在原路径重新depth1/tree:0部分克隆两库并真实pull main，三规则blob均同。此前09:54–12:54终端502期间API CAS不记pull；旧本地目录已被清空，历史故障/重试见log及R59以前日志。12:46评论secondary limit已退避，12:56补发成功。原生推送严格pull --rebase后重试，不force。
 
-- public_read_commit: d764b61458a0353b239f808293ebe7bcf3906c54
+- public_read_commit: 9da2d1302ab2678c8094dd00b771c7bcaf444457
 - private_read_commit: ef73c2a2e321f9da7f182af59ce7179652917eec
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
