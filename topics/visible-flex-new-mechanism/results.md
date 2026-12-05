@@ -318,3 +318,5 @@
 - [47541906453 time-local oblique shears on the complete spindle](notes/2026-12-05-47541906453-oblique-strain-shears-reach-the-terminal-material-peak-and-leave-a-positive-ordered-ball-defect.md) measured terminal curvature 3.10031 and marked strain 2.38384 after fourteen accepted steps. Both ordered terminal ball tests still fail.
 
 - [47543284864 — two large spindle-cap curvature changes and three whole-middle updates](notes/2026-12-05-47543284864-two-markedly-anisotropic-spindle-cap-families-respect-their-own-curvature-budgets-and-produce-excess-bending-in-the-connecting-surface.md). The four protected cap-curvature bounds are below 1.283. The selected connecting surface ends with five fixed-reference errors of .20049–.20252 and curvature up to 1.88021.
+
+- [Full constant-height polar donor comparisons and the marked disk](notes/2026-12-05-47543956329-the-horizontal-donor-comparison-cloud-extends-beyond-the-registered-round-cap.md) records the distinct sample sets, the true registered-jet check and the zero-step stop in 47543956329.
