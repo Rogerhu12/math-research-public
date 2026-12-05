@@ -1,0 +1,8 @@
+{
+  "source_commit": "cb8a6c0c671a543b5284dbf4f740ebbe8528b443",
+  "retained_current_manifest": "results/runs/47515027741/extension-1-contact-H080-fixed-free-out50-actual1245-to1449-K24-K28-fine-kp256/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 316371,
+  "tracked_directory_before_bytes": 199924039,
+  "registry_sha256": "4165fe18d5dcf9fbc86132062daec1e54ea0225dbe9dc5c4c336f6c8a815134d"
+}
