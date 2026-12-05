@@ -31,7 +31,7 @@ def fields(reader,z,phi,r,lam):
 def jets(v,lam):
     X,N,J=v['X'],v['N'],v['J'];R=v['R'];rl=v['rl']
     V=v['ray'];D=v['support'];n=len(R)
-    if np.any(abs(D)<1e-13) or np.any(abs(v['det'])<1e-13):raise ArithmeticError('Singular anisotropic orbit inversion')
+    if np.any(D<=1e-13) or np.any(abs(v['det'])<1e-13):raise ArithmeticError('Singular anisotropic orbit inversion')
     dN=np.einsum('nki,nkj->nij',np.linalg.inv(J),v['dN'])
     F=np.stack((rl[:,None]*v['ez'],R[:,None]*v['et']),axis=1)
     g=-np.einsum('ni,nji->nj',N,F)/D[:,None]
@@ -67,7 +67,7 @@ class Orbit:
         w=np.asarray(w).ravel();beta=np.asarray(beta).ravel()
         _,j=self.tree.query(np.c_[w,np.cos(beta),np.sin(beta)])
         z=self.z[j].copy();u=self.u[j].copy();ids=np.arange(len(w))
-        W=np.empty((6,len(w),3));maxres=0.;mindet=np.inf
+        W=np.empty((6,len(w),3));maxres=0.;mindet=np.inf;minflow=np.inf;maxmixed=0.
         def residual(f,ii):return np.c_[f['w']-w[ii],circular(f['beta']-beta[ii])]
         for it in range(45):
             if not len(ids):break
@@ -76,7 +76,11 @@ class Orbit:
             if done.any():
                 part={k:x[done] for k,x in f.items()}
                 if part['det'].min()<=0:raise ArithmeticError('Converged orbit inverse has reversed orientation')
-                W[:,ids[done]]=jets(part,self.lam);maxres=max(maxres,float(err[done].max()));mindet=min(mindet,float(part['det'].min()))
+                block=jets(part,self.lam)
+                dN=np.einsum('nki,nkj->nij',np.linalg.inv(part['J']),part['dN'])
+                gap=np.einsum('ni,ni->n',dN[:,0],block[2])-np.einsum('ni,ni->n',dN[:,1],block[1])
+                maxmixed=max(maxmixed,float(np.max(abs(gap))));minflow=min(minflow,float(part['support'].min()))
+                W[:,ids[done]]=block;maxres=max(maxres,float(err[done].max()));mindet=min(mindet,float(part['det'].min()))
             active=~done
             if not active.any():ids=ids[:0];break
             J=f['J'][active];ids=ids[active];err=err[active]
@@ -94,4 +98,4 @@ class Orbit:
                 z[ii[ok]]=zz[ok];u[ii[ok]]=uu[ok];accepted[todo[ok]]=True
             if not accepted.all():raise ArithmeticError(f'No decreasing orbit step, residual {float(err[~accepted].max()):.8g}')
         if len(ids):raise ArithmeticError('Orbit inverse exceeded its iteration limit')
-        return W,dict(maximum_inverse_residual=maxres,minimum_read_jacobian=mindet)
+        return W,dict(maximum_inverse_residual=maxres,minimum_read_jacobian=mindet,minimum_positive_flow_support=minflow,unaveraged_mixed_normal_product_error=maxmixed)
