@@ -59,8 +59,8 @@ class System:
 def setup(z):
     Y = z['jets'][0]
     P = lib.cap.tangent(Y)
-    z['basis_whiten'] = des.whiten(Y)
-    W = z['basis_whiten']
+    z['whiten'] = des.whiten(Y)
+    W = z['whiten']
     metric = tr(P) @ P
     z['initial_metric'] = metric
     z['initial_inverse'] = W @ tr(W)
@@ -82,7 +82,7 @@ def bundle(z):
 def height_terms(z, jet):
     d = jet[[1,2]].T
     H = square(jet[[3,4,5]].T - np.einsum('ni,nik->nk',d,z['connection']))
-    W = z['basis_whiten']
+    W = z['whiten']
     gradient = matvec(z['initial_inverse'], d)
     v2 = (gradient*d).sum(axis=1)
     hw = tr(W) @ H @ W
@@ -101,7 +101,7 @@ def reference_height_fit(zs, n, cfg, out, stage):
     for zi in cfg['plane_training']:
         z = zs[zi]
         hessian_basis = bundle(z)
-        W = z['basis_whiten']
+        W = z['whiten']
         B = z['basis']
         active = np.flatnonzero(abs(z['s'])<cfg['plane_extent'])
         for it in lie.select_times(z, cfg['plane_times']):
@@ -216,7 +216,7 @@ def run(cfg,out):
     for z in worlds:
         z['basis']=lie.basis(z,cfg)
         setup(z)
-    rep=dict(parent=cfg['darboux_parent'],initial=[short(v) for v in space.aggregate(worlds,cfg)],stages=[])
+    rep=dict(parent=cfg['darboux_parent'],initial=cfg['restored_accepted_statistics'],stages=[])
     def save():(out/'summary.json').write_text(json.dumps(rep,indent=2)+'\n')
     save()
     for i,axis in enumerate(cfg['plane_directions']):
@@ -225,7 +225,7 @@ def run(cfg,out):
         coeff,ph=horizontal_fit(worlds,axis,cfg['plane_height_fraction']*height,cfg,out,i)
         item=dict(axis=axis.tolist(),height=hd,phase=ph,trials=[])
         rep['stages'].append(item);save()
-        old=[short(v) for v in space.aggregate(worlds,cfg)]
+        old=rep['initial'] if i==0 else [short(v) for v in space.aggregate(worlds,cfg)]
         def objective(v):return max(d['e']+.22*d['k']+2.3*d['ball'] for d in v)
         best=objective(old);winner=None
         for a in cfg['plane_scales']:
