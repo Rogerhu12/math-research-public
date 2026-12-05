@@ -1,0 +1,61 @@
+name: Larger amplitude bf5e full-annulus cap lift
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-199e704e-bf5e-lift.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lift:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - {fraction: '1', packet: '15946523567'}
+        - {fraction: '0.25', packet: '15946906863'}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - run: npm install --prefix "$RUNNER_TEMP/bfd" deno@2.9.6
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/bf5e/original
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553360426'
+        artifact-ids: '15947046165'
+        path: ${{ runner.temp }}/bf5e/direction
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47553360426'
+        artifact-ids: ${{ matrix.packet }}
+        path: ${{ runner.temp }}/bf5e/failed
+        merge-multiple: true
+    - env:
+        FRACTION: ${{ matrix.fraction }}
+      run: |
+        "$RUNNER_TEMP/bfd/node_modules/deno/deno" run --allow-all --v8-flags=--max-old-space-size=4650 \
+          topics/visible-flex-larger-amplitude/computations/199e704e_construction_bf5e_cap_lift.cjs \
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5 "$RUNNER_TEMP/bf5e" "$FRACTION"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: bf5e-lift-${{ matrix.fraction }}-${{ github.run_id }}
+        path: ${{ runner.temp }}/bf5e/recovery
