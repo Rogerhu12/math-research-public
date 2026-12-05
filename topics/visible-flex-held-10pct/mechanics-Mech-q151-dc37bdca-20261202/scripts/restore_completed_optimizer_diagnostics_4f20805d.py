@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 import tarfile
 import tempfile
+from archive_restore_diagnostics_4f20805d import record_failure
 
 
 def restore(base, prefix="completed_original_optimizer_diagnostics_4f20805d", member_name="progress.json"):
@@ -42,7 +43,7 @@ def restore(base, prefix="completed_original_optimizer_diagnostics_4f20805d", me
     return len(seen)
 
 
-if __name__ == "__main__":
+def main():
     base = Path(__file__).resolve().parents[1]
     print("Original completed optimizer diagnostics:", restore(base))
     print("Original first-level contact cycles:",
@@ -53,3 +54,8 @@ if __name__ == "__main__":
 
     print("Original completed records:",
           restore(base, "completed_intermediate_solver_records_4f20805d", re.compile(r"(?:branch_details\.json|branch_summary\.json|connection\.json|current_fixed_spectrum\.json|current_soft_spectrum\.json|fold\.json|fold_search\.json|measured_profile\.json|path_segment_summary\.json|peak_source_result\.json|point\.json|point_result\.json|progress\.json|radial_equilibrium\.json|result\.json|ritz_result\.json|ritz_summary\.json|rule_pair\.json|source_result\.json|spectrum\.json)")))
+
+
+if __name__ == "__main__":
+    with record_failure("completed_optimizer_diagnostics"):
+        main()

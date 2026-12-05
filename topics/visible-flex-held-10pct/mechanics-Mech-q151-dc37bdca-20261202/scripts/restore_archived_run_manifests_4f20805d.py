@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+from archive_restore_diagnostics_4f20805d import git_transfer, record_failure
 
 def git(root, *args):
     return subprocess.check_output(["git", *args], cwd=root)
@@ -111,9 +112,9 @@ def main():
         probe = subprocess.run(["git", "cat-file", "-e", source+"^{commit}"], cwd=root,
                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if probe.returncode:
-            subprocess.check_call(["git", "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", source], cwd=root)
+            git_transfer(root, "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", source)
         paths = [relative+"/"+item["path"] for item, _ in items]
-        subprocess.check_call(["git", "restore", "--source="+source, "--worktree", "--", *paths], cwd=root)
+        git_transfer(root, "restore", "--source="+source, "--worktree", "--", *paths)
         for item, member in items:
             if not verify(item, member):
                 raise ValueError("Restoration did not produce the original body")
@@ -134,4 +135,5 @@ def main():
                           verified_registered_bodies=len(records), numerical_recomputations=0)))
 
 if __name__ == "__main__":
-    main()
+    with record_failure("archived_run_manifests"):
+        main()
