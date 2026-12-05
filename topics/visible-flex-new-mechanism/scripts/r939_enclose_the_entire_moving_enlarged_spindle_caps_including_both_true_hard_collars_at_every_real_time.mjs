@@ -1,3 +1,4 @@
+import {pathToFileURL} from 'node:url';
 // Outward fixed-point enclosures for the complete enlarged isometric hard caps.
 const U=1n<<64n;
 const min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b;
@@ -62,4 +63,5 @@ function main(){
   const json=a=>Object.fromEntries(Object.entries(a).map(([k,v])=>[k,{dyadic_numerator:String(v),approximate:Number(v)/Number(U)}]));
   console.log(JSON.stringify({cells:n,denominator:String(U),all_times:json(result),initial:json(initial),terminal:json(terminal)}))
 }
-main();
+export {U,min,max,pt,rat,plus,minus,mul,div,root,sq,one,trigPoint};
+if(process.argv[1] && pathToFileURL(process.argv[1]).href===import.meta.url)main();
