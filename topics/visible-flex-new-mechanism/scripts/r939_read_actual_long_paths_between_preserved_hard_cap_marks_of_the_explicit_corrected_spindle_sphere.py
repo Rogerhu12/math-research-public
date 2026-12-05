@@ -110,8 +110,14 @@ class Paths:
         J=np.stack([self.read(t,self.mark_coordinates) for t in tt])
         # Compact normal corrections and the registered label supports
         # both vanish on these two hard disks.
-        base=np.stack([shape.paired(self.X,float(t),*self.mark_coordinates.T) for t in tt])
-        difference=float(np.max(abs(J-base)))
+        correction=np.stack([shape.apply(np.zeros((6,len(self.marks),3)),float(t),
+            *self.mark_coordinates.T,self.rows,self.coeff) for t in tt])
+        difference=float(np.max(abs(correction)))
+        support_gap=float(self.X.pole-self.X.S*self.q
+            -np.max(abs(self.rows[:,0])+self.rows[:,3])) if len(self.rows) else float(self.X.pole)
+        if support_gap<=1e-10:
+            raise ArithmeticError("The entire hard cap is not separated from every normal-field support")
+        self.report["hard_cap_radial_support_gap"]=support_gap
         if difference>1e-13:
             raise ArithmeticError("A selected hard mark moved under the compact normal correction")
         chord=np.linalg.norm(J[:,0,:,None,:]-J[:,0,None,:,:],axis=-1)
