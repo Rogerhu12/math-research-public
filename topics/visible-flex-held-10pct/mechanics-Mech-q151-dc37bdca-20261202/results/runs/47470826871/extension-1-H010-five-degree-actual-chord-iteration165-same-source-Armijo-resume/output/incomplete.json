@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "c3ad301c81593ddcfc635b06642c9102df624d9702c5c38d543fff313df705b2",
+  "kind": "TypeError",
+  "reason": "float() argument must be a string or a real number, not 'NoneType'"
+}

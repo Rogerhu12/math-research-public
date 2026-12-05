@@ -1,0 +1,12 @@
+{
+  "energy_only_sweeps": 615,
+  "ordinary_trial_gradients": 61,
+  "omitted_rejected_gradients": 554,
+  "exact_energy_comparisons": 61,
+  "energy_only_seconds": 1663.8245899850003,
+  "ordinary_trial_seconds": 136.87709607900115,
+  "queries": {
+    "('amplitude_H010_measured_chord_column_4f20805d', 'Source', '2362626e2d3495f835e945369fb659737f4b24b44a831ad046b3990b37693b08')": "same block scalar bytes"
+  },
+  "energy_trial_ast_sha256": "a5ceba0489c8e72db653c81de63267cb0538fe6349cac80a6a1f5372070d5116"
+}

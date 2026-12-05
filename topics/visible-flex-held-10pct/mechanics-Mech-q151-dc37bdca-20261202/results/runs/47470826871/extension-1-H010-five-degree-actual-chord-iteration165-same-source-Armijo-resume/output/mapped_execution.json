@@ -1,0 +1,18 @@
+{
+  "execution_plan_sha256": "2f32d0f1ebe4f1a0657584d73f48b971052224161e3d69ed946b191be1099a01",
+  "physical_plan_sha256": "c3ad301c81593ddcfc635b06642c9102df624d9702c5c38d543fff313df705b2",
+  "actual_parent": "47464909476/1/H010-five-degree-actual-chord-iteration105-restore-inverse-and-gradient/15911236612/6364d64e751bb059966e81598d89bfac918dfc56e2db97500829f1d4bc137af9",
+  "manifest_sha256": "25a7f8922acb2e29efbdf5f8530a314b58b1e227b4a5df70dedaf56557c35542",
+  "numerical_state": {
+    "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "execution_entry_sha256": "b4a517fd663cf36fc7ce045f20f4e1bcdfe8ebd6add8d3ed8d81f82c68489655",
+    "execution_parameter_sha256": "2f32d0f1ebe4f1a0657584d73f48b971052224161e3d69ed946b191be1099a01",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+    "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+    "original_line_search_BFGS_constraints_and_gates_unchanged": true,
+    "full_deformed_stability_not_inferred_from_numeric_inverse": true
+  },
+  "first_parent_had_stored_inverse": true,
+  "old_natural_border_reused": true
+}
