@@ -58,11 +58,13 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界，仍不算principal M′。R82改为单侧缩放后，raw原像可共盘正常收敛，physical原像仍必须付ℓ^{3n/2}；任何exp(O(H))分母解均不能有physical共盘正常收敛。继续原AS–Witt/CM星首导与其它实际输入。R78各位基线须扣净。
 
+已推R90完整补篇90d90f3c。API core至19:20:56 UTC限流；[待同步评论](notes/coordination-backlog-20261205-1902.md)保全部提交号及finite阶数更正，恢复后补#85/#84/#86。
+
 ## 实际同步与规则
 
 18:59再次恢复后公、私重新部分克隆并真pull；公a2b4e139，私2ad18892。三个规则blob未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: 788befa4b6417dfb117d992ac631f3107bdc5f4b
+- public_read_commit: 4a837a0c2cbcd12a8936837172fd97c88e5d0718
 - private_read_commit: 2ad1889234cdf2ad62c65066560c055164be6377
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

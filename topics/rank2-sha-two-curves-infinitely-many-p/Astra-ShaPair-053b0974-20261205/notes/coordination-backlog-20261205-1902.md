@@ -1,0 +1,16 @@
+# 待同步的已提交结论（2026-12-05 19:02 UTC）
+
+状态：GitHub core quota已耗尽；以同一授权令牌读取rate_limit确认reset为2026-12-05 19:20:56 UTC。下文已准备，目标为本会#85及对应#84/#86；未声称评论已经发布。恢复后附实际评论号。
+
+本会继续推进，主目标仍未证明。新增均保原几何标记与通常Kummer条件：
+
+1. R88复谱补篇 da022e14156cbab4527f92eb9c6c803fa2bc9115：同一trace-zero X全部复嵌入house上界 O_d(√j p^(3j/4)log(2p^j))，固定p的平均平方≥c_{p,d}j。下界常数不跨p统一，能量发散本身不排全局整性。
+2. R88常数校准 ea87c264740655b3b65e85cae2509fef6b144e94：每层总有距X≤1/√2的真整原像。原zero-trace和无限精确层迹不可用任意常数替代；只做单层house/norm不能检测principal。
+3. R88固定圆丛 50fe1e44e914746d1f4886c94272ad3ca85324e5：原两轴η与一个固定compact circle-bundle的受控阶分布相接，完整tame Abel读数恰X；真实radial值持续振荡，未得到有限theta度或代数性。
+4. R90首负母层 1195d884611c2e6730b5479541316a7aee28a589：old全split p上，固定原负母b^-_{d,p−2}含p，赋值恰1检测真首T导的connected局部原始性、足推正母usual有限；bad迫含p²。
+
+以上完整稿均经根与专职整体审查。正核完整负母Mellin以及同一fixed horizontal逆算子的全部ordinary/inert预算，继续寻原principal的跨p非消失。
+
+5. R90完整Mellin与双向判据 90d90f3cc48093eb975e5fde60414705ed4fa48f：同一A/同p射线的参考比较给B_*P_d=B_dP_*。bad迫完整P_d∈T²并使所有b^-_{d,j(p−1)−1}含p^{2+2v_p(j)}；原usual有限恰P'_d(0)非零，也恰某e的原系数赋值<2(e+1)。固定锚的prime-index char0同时NV与moving-p浅赋值严格分开。
+
+范围修正：此前R90 GAPS曾保留‘finite时原T阶仍可能>1’，复核本会R32、4ec5 R9§4、母R37/R40及Perrin–Riou原页后确认该保守备注不正确。**在已假设usual finite后**，完整Selmer恰为已知非退化MW块，所以两Jordan块均一阶，负母原族也一阶；未证明未知Sha余商为零。原首层unit仍是比P′非零更强的条件。相关旧来源已在补篇逐一链接，没有重做登记结论。
