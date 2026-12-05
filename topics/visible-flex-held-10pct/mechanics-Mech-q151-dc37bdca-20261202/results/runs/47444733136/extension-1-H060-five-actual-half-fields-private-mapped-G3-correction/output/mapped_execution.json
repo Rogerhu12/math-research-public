@@ -1,0 +1,20 @@
+{
+  "execution_plan_sha256": "8999457e8e5c62f48187006a9774a128ce33ed0f75ff6ed6afacaf724a5bbecf",
+  "physical_plan_sha256": "2d023800d2b13ad23f4c16f28bb0cd4aeaa63f9d1c1a9d432edb80852925c89f",
+  "actual_parent": "47391155818/1/H060-five-actual-half-fields-measured-joint-material-strided-resume/15893669335/c9ca06e36ad13bae6aa481ab172aede4f530195dd03c330dd47b675614362d00",
+  "parent_manifest_sha256": "0863a9dc6044d4da8b192c519341d0653270ab42ab2967c153c123d077f43543",
+  "numerical_resume": {
+    "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "execution_entry_sha256": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+    "execution_parameter_sha256": "8999457e8e5c62f48187006a9774a128ce33ed0f75ff6ed6afacaf724a5bbecf",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+    "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+    "original_line_search_BFGS_constraints_and_gates_unchanged": true,
+    "full_deformed_stability_not_inferred_from_numeric_inverse": true
+  },
+  "first_parent_had_stored_inverse": false,
+  "first_parent_had_final_G5": false,
+  "source_arrays_are_runtime_local": true,
+  "inverse_is_preconditioner_only": true
+}

@@ -1,0 +1,34 @@
+{
+  "contract": "d09a0fd2f12a6b04ef1c1e6f2bd84856b255f1d65a168de9488d0bf9c485fe8e",
+  "fields": {},
+  "pending": [
+    {
+      "degree": 0,
+      "status": "saved_numeric_budget",
+      "reason": "Last accepted field saved before an incomplete trial sweep"
+    },
+    {
+      "degree": 30,
+      "status": "saved_numeric_budget",
+      "reason": "Saved measured source forces and peaks through block 149"
+    },
+    {
+      "degree": 45,
+      "status": "saved_numeric_budget",
+      "reason": "Saved measured source forces and peaks through block 133"
+    },
+    {
+      "degree": 60,
+      "status": "saved_numeric_budget",
+      "reason": "Saved measured source forces and peaks through block 104"
+    },
+    {
+      "degree": 90,
+      "status": "saved_numeric_budget",
+      "reason": "Saved measured source forces and peaks through block 103"
+    }
+  ],
+  "all_five_assessed": false,
+  "all_five_stationary": false,
+  "full_deformed_stability_established": false
+}
