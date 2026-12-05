@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "thin_report": {
+      "path": "results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/output/actual_90_degree_thinner_wall_and_conditional_flanks.json",
+      "bytes": 23655,
+      "sha256": "9c8d1eee6bdc5374df47eed3326c16c88b05193fb853dec217a01d7ecb7ed7a3"
+    },
+    "thin_run": {
+      "path": "results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/run.json",
+      "bytes": 1784,
+      "sha256": "9ca36d1c037bb952b5d53fd9ccb06911cb65e0d0d5f11712a28f05a822de6f44"
+    },
+    "thin_plan": {
+      "path": "parameters/a90_actual_minus_one_percent_wall_and_flanks_4f20805d.json",
+      "bytes": 2101,
+      "sha256": "0b06a5fffedd4453f190a285efefc17c5ca9379108fd98abceb2af80e2e4d162"
+    },
+    "half_report": {
+      "path": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/output/H020_half0_phase_midpoint_virtual_work.json",
+      "bytes": 17771,
+      "sha256": "ebdbfd66e58e3ae5c97f7a1126390db20fa46f09952878bf73f19713f377e0fc"
+    },
+    "half_run": {
+      "path": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/run.json",
+      "bytes": 9157,
+      "sha256": "01bfbff66de94a4bd755bb882fb258ae8ff247563e81167e94c842742ac1d767"
+    },
+    "half_plan": {
+      "path": "parameters/H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.json",
+      "bytes": 3593,
+      "sha256": "2e1cf9a889032c66beb0a2992265a4a9bf82e047acf1577107805e4376c422b7"
+    },
+    "history": {
+      "path": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H020_original_half_field_responses_and_current_sources.json",
+      "bytes": 22547,
+      "sha256": "9e8dae42b0aa97a358300479450da45f900506fd31e0897c3c2c74ed2b456691"
+    }
+  },
+  "thin_publication": "4b0b50d93ef8054e25335917ce53fc5130283c77",
+  "half_publication": "fd5aaf808325c1cda3b86d8a8ea2d594f8471327",
+  "thin_reader_job": 145736326154,
+  "half_worker_job": 145706486679
+}
