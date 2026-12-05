@@ -196,3 +196,21 @@ R29初稿blob a9b16323037d211a66a956ff1613449df01983d7，根全文复核：CRT�
 R29实际API顺推父007c66d019ed0a7959b919341669bf924835e616，两规则全文仍相同。此轮不改变最近actual pull的SHA。
 
 首轮API顺推返回GraphQL错误；重新读取main为b82a241eaee723156d4626f42d5c07c2bc6764bc且结果路径无已发布提交，未把错误当成功；依当前父树重建顺推。
+
+## 2026-12-05 10:55–11:05 台北：R29回执与R30全深原二阶系数
+
+R29 API按当前父顺推成功378ac950615ca368eff6e60ce12a3f7515a191d3，全部六文件在该提交远端逐一精确核同。#84评论遇GitHub secondary rate limit；稿已保留，等待退避后补发，不伪记回执。执行端10:59只读重试仍502。10:58接续提示已更新R28/R29及R30认领，原每小时安排未变。
+
+R30原稿68f4ce4ccfdab08da58c7878f7cf84bf95a69389根全文核验：u_j dyadic极逐层抵消，Gauss相位及j<m，ρ_j有限Jacobi与generator独立下降至I(μ_m)、选择处Qp，系数相对H−2精度配合M_j∈π²，所有λ仍须精度H，connected Haar无1/p损失。G=B^(-s)F的系数v≥r−v(r!)，p>H+2使r≥H全进π^H，H−2个单位节点的Lagrange常数权逐项核。usual无限的order≥4直接引用已审R24末节，未重复当新定理。逐素整性、√d下降、α单分母和每个j的复界均复核，H≥4合O_H(p^H)，只固定H一致。
+
+根补H=4的a₂≡2N₁−N₂/4，对比R28读c_p含cubic项；注明不从四采样误计四个独立整除。母题ac5f00c01fc548056665850b8150aad677a269f2和c05f6651已由global核，是另一j=0曲线的同一κ值，不能迁为原Gaussian矩阵。#86R41 78f8cb54322b2fdd4932f4b03abb328f2584fdbc全文读，含最后U_p平方公式；其Q系数对角的输入并未证有理函数或G-function。global定向查该原marked entry是否能适用p-curvature定理。
+
+11:01 #84评论退避6分钟后仍secondary403，继续延长退避至约11:13，不尝试绕过限制。11:05执行端重连，本会/tmp两副本已丢失；只重建本会cone sparse-index部分克隆。11:06两库actual pull成功：公开f9837e489e20b25c0a312fae82cb16b6e88e7b51（公根b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变），私有7ce59991be6820a9dc6cdd9f68f82ad2c4d2ee8d（私根f91824ac60d4bc6180e9920d249caacfde83f714未变）。index12599/1133 bytes。恢复原生git流程；先保全已完成R30本地稿，等待退避后发布。
+
+11:14 issue评论在延长退避后仍secondary403，继续保留稿至下一更长间隔，不切换评论身份或端点。原生git仓库通道已恢复，恢复已授权的原生提交流程；若push为限流/非权限类错误则停止紧循环退避，只有非快进按要求立即rebase再推。
+
+原生发布同步 2026-12-05 11:14:42 台北：actual pull 694c60f446d21702a92c796a8379cc2f57a13714；根/题面规则blob逐一比较未变。
+
+原生发布同步 2026-12-05 11:14:50 台北：actual pull d7788678e28a3dadd826fcea6d9761d4778f93e0；根/题面规则blob逐一比较未变。
+
+原生发布同步 2026-12-05 11:14:59 台北：actual pull 45d7ce4896155178cb4725c3b8be756e81cfd15c；根/题面规则blob逐一比较未变。

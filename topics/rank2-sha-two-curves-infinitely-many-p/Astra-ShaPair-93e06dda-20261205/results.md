@@ -74,3 +74,7 @@
 ## R29：两个固定connected核的完整乘法算子
 
 [完整证明](results/R29-full-multiplicative-operators-of-the-two-fixed-connected-kernels.md)。同一原Robert行的第二内算子在全部计数ℓᵗ上有(1/2,3/2)|c₂|界，归一后逆范数≤2；第一奇算子有统一polylog ℓ²逆界。真第二内迹的L¹范数≍p^(3/2)，为绝对内和方法的尖锐尺度。所有实际Gaussian外系数保留后，s²/s家族的modπ⁴值仍只是同一个原四位判据乘单位；p≡5mod8时两项还有同一字面外数组。单独族的复非零和可逆性没有证明原耦合的非零模π⁴。Euler点态公式引用#85R6，常数引用#86R39，未重复列为本会新输入。
+
+## R30：原ordinary二阶系数的每个固定深度
+
+[完整证明](results/R30-every-fixed-depth-of-the-original-ordinary-quadratic-coefficient.md)。固定H≥3、p>H+2，原a₂ modπ^H由H−2个固定dyadic简单极核及原Dʲf的connected traces恢复。相同B校准后插值权为(−1)^(j−1)binom(H−2,j)/j²。原usual无限时a₂严格为零（引用R24），故任意深度非零给通常主部有限，包括c_p四位消失而a₂非零的可能情形。预定整数height O_H(p^H)不足排π^H；没有原读数在无穷研究p非零的证明。

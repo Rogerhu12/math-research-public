@@ -43,9 +43,12 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 - [R28](results/R28-two-fixed-kernels-for-the-full-original-ordinary-fourth-digit.md)：所有大普通p，固定两个简单极核、原Df与D²f的一次connected Haar无损保任意精度；3N₁+N₂/4≠0 modπ⁴精确等价原c_p估值<4。另有与两原行无关的二位ρ校准给共同unit下逐位等式。固定整倍α清分母后height O(p⁴)，不足排π⁴整除。7fc40e2c32c3b7c262827522e3985ff0ec7d6403。
 
-- [R29](results/R29-full-multiplicative-operators-of-the-two-fixed-connected-kernels.md)：原第二乘法内算子在全部计数ℓᵗ范数上下界为(1/2,3/2)|c₂|，第一奇算子有polylog的ℓ²逆界；真u₂内迹总绝对值≍p^(3/2)。实际外λ及s²/s耦合仍精确保原modπ⁴判据。单独算子可逆不排原配对整除。
+- [R29](results/R29-full-multiplicative-operators-of-the-two-fixed-connected-kernels.md)：原第二乘法内算子在全部计数ℓᵗ范数上下界为(1/2,3/2)|c₂|，第一奇算子有polylog的ℓ²逆界；真u₂内迹总绝对值≍p^(3/2)。实际外λ及s²/s耦合仍精确保原modπ⁴判据。单独算子可逆不排原配对整除。378ac950615ca368eff6e60ce12a3f7515a191d3。
 
-当前工作：R30原a₂任意固定精度的有界导数插值正在主审；继续找真实跨p矩阵或Padé非零输入。另核CGZ循环量子二对数与原R32非闭边界的分别旧角色投影、两positive轴primitive，保留有序混合式。
+
+- [R30](results/R30-every-fixed-depth-of-the-original-ordinary-quadratic-coefficient.md)：固定H、p>H+2，用H−2个固定dyadic简单极核、真原Dʲf与共同B校准，完整提取原a₂ modπ^H。usual无限迫a₂=0；非零即原主部有限，但无限非零仍缺。固定整倍α清分母后O_H(p^H)，H增长时无一致常数。
+
+当前工作：R30原a₂任意固定精度的有界导数插值已全文主审；继续找真实跨p矩阵或Padé非零输入。另核CGZ循环量子二对数与原R32非闭边界的分别旧角色投影、两positive轴primitive，保留有序混合式。
 
 ## 协调与不重做
 
@@ -53,12 +56,14 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 #85 R3 ground Fitting、R4真MW高度，#86 R7/R8原CM/Hecke、R10固定S单位消去、R11整数乘积直接复用。#85 R16（297147a22f3252f797241b8091c5ca572d2875ed）全角能量为$a(Q+1)+O(\sqrt Q)$，尚未控制投到原order-p商后的有号和。#86 R35（b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f）在无穷普通研究p用同一固定除法源恢复真两位迹，仍无迹非零。#85 R18（6ed084aa550d550e4d4b085a58504620cf679650）真H_Q满足原W₂₁₉的理想等于(H_Q²)，原一阶矩非零等价原成功；此对象不同于R23的Θ。09:30轮1355debbf4963d1537355e267ef142aad307a48f已给固定有限𝒫的多深度X^δ真计数，仍未给α<1矩无界；接续勿重复。global继续读增量。#85 R19 f677b591已给R25原两行的固定29984维实现，R20 415fb773给真Katz交比的动域下界；#86 R39 34145998的真双Katz determinant仍缺原估值上界。
 
-每小时接续有效；R28已完成，R29算子与R30全深插值均由本会接做。2b7a91ce的4e42a819改进R27首位短lift，不与R28重叠。固定有限p验证、固定深度计数及首层分裂放宽均已有，勿重复。
+每小时接续有效；R28/R29已完成，R30全深插值由本会接做。2b7a91ce的4e42a819改进R27首位短lift，不与R28重叠。固定有限p验证、固定深度计数及首层分裂放宽均已有，勿重复。
 
 ## 实际同步、规则与恢复
 
-最近两库actual pull：公开12f0b3ede22c784467e51e1a70fa099d69ba1573、私有49f2164a4b4b3dda8aa61ed7dc887d3e4dff2815。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
+最近两库actual pull：公开45d7ce4896155178cb4725c3b8be756e81cfd15c、私有7ce59991be6820a9dc6cdd9f68f82ad2c4d2ee8d。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
 
-执行端曾断连、磁盘满及临时缓存丢失；只有本会可再生clone被重建，来源和他会目录未改。两副本恢复后使用cone sparse-index（public/private 11751/1133 bytes）；执行端10:49仍502离线。10:35–10:37两库实际pull均成功，三规则blob未变。R27因写入失效按根8/17小文本API保存；R28恢复原生git发布，非快进即rebase直到成功。详细失败及实际成功SHA见log。凭据仅命令行临时环境。
+执行端曾断连、磁盘满及临时缓存丢失；只有本会可再生clone被重建，来源和他会目录未改。11:06执行端恢复、丢失的本会/tmp副本已重新部分克隆，cone sparse-index 12599/1133 bytes；两库actual pull成功，三规则blob未变。R27因写入失效按根8/17小文本API保存；R28恢复原生git发布，非快进即rebase直到成功。详细失败及实际成功SHA见log。凭据仅命令行临时环境。
 
 10:49–10:54离线期间，API父4265633cff6ca7c2fcb3f74d20b6df61fe4ccef1的公根与题面全文和上述blob精确相同；这不是actual pull。R28后仅元数据的本地ac60尝试未证实发布，R29一并保全该元数据，不登记虚假成功。
+
+#86R41 78f8cb54322b2fdd4932f4b03abb328f2584fdbc的原Hasse平方及Q系数三变量标准对角已全文读；B=tz′/z含椭圆对数倒数，不冒称有理函数diagonal或固定有限Weil谱。#17R31 007f8b5c已有真实cross-orbit圆分分解，需保两轴中心之差。
