@@ -1,0 +1,60 @@
+{
+  "receipt": "results/source_receipts/H020_static_at_zero_and_H010_H020_fixed_angle_release_4f20805d.json",
+  "cases": {
+    "H010": {
+      "folder": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+      "run_id": 47450905019,
+      "case": "H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+      "source_sha": "3fdefb52b08df42d087d3f0f268051d6949c307a",
+      "artifact_id": 15906669899,
+      "zip_bytes": 647638938,
+      "zip_sha256": "870523af6cc678b99166f0f6339a5bf11bb58b03a37a7412dc3ea84c8d538352",
+      "files": {
+        "run.json": {
+          "bytes": 92312,
+          "sha256": "329cb00fcda9df272b9d8d2099a3eece0e1eefc66d020d9e7bb966fb442662bd"
+        },
+        "output/boundary_event.json": {
+          "bytes": 22143,
+          "sha256": "bccf13960be26790e2c3a94418c1876a4e695b58480af93c918cf0010dfabd5b"
+        },
+        "output/tangents/G3/tangent.json": {
+          "bytes": 5124,
+          "sha256": "21c229722f56fbf65b68c902018d1ffefa6f61431d1610ac8152aec6613b2c4f"
+        },
+        "output/tangents/G5/tangent.json": {
+          "bytes": 5153,
+          "sha256": "124a960b58d39b626bf15ea45b15a513e952dd24562a8d6976264a3fcf7f5c76"
+        }
+      }
+    },
+    "H020": {
+      "folder": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent",
+      "run_id": 47457971285,
+      "case": "H020-actual-outgoing45-stationary-zero-static-tangent",
+      "source_sha": "ac1ee8bc3335ff968a345300113154727aac8427",
+      "artifact_id": 15908235828,
+      "zip_bytes": 590700964,
+      "zip_sha256": "d7bb6cdc8b0f0aa1cac1a5d13c4c8b192369d54bd14bd6b2c7e769c52c568eb4",
+      "files": {
+        "run.json": {
+          "bytes": 88447,
+          "sha256": "d8e8d7f9305aa93f943fac81212d377a51892e9d630a7a73fe164882ee5b5063"
+        },
+        "output/boundary_event.json": {
+          "bytes": 16060,
+          "sha256": "7e38a8b09fd41731d8d987d9755fe6b6281bbfba15ee3831b5d2240f97cb3504"
+        },
+        "output/tangents/G3/tangent.json": {
+          "bytes": 5079,
+          "sha256": "0f978363185f640082daba5875549f3baf8d9094ec61e2967b5e677522765fa5"
+        },
+        "output/tangents/G5/tangent.json": {
+          "bytes": 5102,
+          "sha256": "4f41a7b569a2531fa2f64a3e2386a67dfb5bb2a9ccb357305abccfdfe47cc8d2"
+        }
+      },
+      "job_id": 145476206823
+    }
+  }
+}
