@@ -121,7 +121,8 @@ class AreaRule:
         self.w=w;self.level=level;p=w.p;z,wt=breaks(w,order)
         if quadrant:u=np.pi/2*(np.arange(n)+.5)/n
         else:u=PER*(np.arange(n)+.319)/n
-        g,v=leggauss(order);self.hard=sum(hard_area(p,u,((g+1)/2,v/2))[:2]);self.n=n
+        g,v=leggauss(order);hard_u=PER*(np.arange(4*n)+.5)/(4*n) if quadrant else u
+        self.hard=sum(hard_area(p,hard_u,((g+1)/2,v/2))[:2]);self.n=n
         self.z=np.repeat(z,n);self.wt=np.repeat(wt*PER/n,n);self.blocks=[]
         for i in range(0,len(self.z),1800):
             sel=slice(i,i+1800);zz=self.z[sel];aa=u[np.arange(i,min(i+1800,len(self.z)))%n]
