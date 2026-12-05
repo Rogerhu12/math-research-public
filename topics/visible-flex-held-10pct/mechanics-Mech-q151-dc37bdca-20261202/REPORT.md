@@ -507,7 +507,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 **原生K12/M8/F15、5°角步的手持循环中，0.2 mm四种握法返零均有残余。** 第二圈返零复现首圈终态，每指仍承力.12445–.13872 N；圈内同角两场可相差约2 mm。同级另三厚十二种握法首圈返零RMS均小于1.33×10⁻⁶ mm。0.2 mm固定指距、下端自由时，返零后松腰回到自然形A附近，松极留腰也有降势路径到A。0.6 mm固定指距、下端自由时，去30°、80°的每指开口分力约2.29、8.34 N；两端同步去300°，放开12个材料相位方向后每指由10.59降至8.78 N。整圈峰值手力尚未收敛。
 
-**自由壳。** H150、0.6 mm在固定F5材料字典内，40°瓣幅为1.50738 mm，45°–135°满足单边平衡的场接近零幅，140°重新出现正幅。2.5°角步的去程已到175°，5°角步已到180°并返回150°。原F15给出的四个非零方位近满幅折点均在0.6 mm薄侧。90°、.005 mm的势垒比从M5的85.00%降到M7的27.01%，扩充材料方向后原井、鞍均能降能。临界厚度与增广势垒仍未收敛。[逐角实测](results/source_receipts/H060_actual_coarse_return150_and_fine_out175_4f20805d.csv)。
+**自由壳。** H150、0.6 mm在固定F5材料字典内，40°瓣幅为1.50738 mm，45°–135°满足单边平衡的场接近零幅，140°重新出现正幅。两个角步均已过180°；5°步返回25°，2.5°步返回145°。原F15给出的四个非零方位近满幅折点均在0.6 mm薄侧。90°、.005 mm的势垒比从M5的85.00%降到M7的27.01%，扩充材料方向后原井、鞍均能降能。临界厚度与增广势垒仍未收敛。[逐角实测](results/source_receipts/H060_actual_coarse_return25_and_fine_return145_4f20805d.csv)。
 
 ### 11.1 手持的边界条件与输出量
 
@@ -705,7 +705,7 @@ H150各厚度从自己的自然形A顺序加载，材料相位字典及角步均
 
 .1 mm八个加载点的80项源积分比较均通过2%门槛。[0.1 mm至40°的逐点值](results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json)。
 
-.4 mm自身45°场两源单侧余力2.27347×10⁻⁶、3002维截面正，径向刚度.303863 N/mm；至B的RMS .02325 mm，严格零幅未分。同为45°，.8 mm本厚的3002维截面最低+.01697984，释放瓣幅的径向刚度2.35496 N/mm；径向余力1.27×10⁻¹³ N，小于本次线性余力传播估计给出的8.13×10⁻⁵ N数值分辨量。[.8 mm零幅事件](results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json)。五厚度的5°–25°共同采样矩均以20°最大，25°幅比61.79%–62.29%。[五厚驱动矩](notes/measured_subspace_and_held_refinements_4f20805d.md#不同尺寸与厚度) · [H150/.4零幅事件](results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json)
+.4 mm自身45°场两源单侧余力2.27347×10⁻⁶、3002维截面正，径向刚度.303863 N/mm；至B的RMS .02325 mm，严格零幅未分。5°步实到180°并返回150°，返150°幅4.34336 mm；去45°–135°保持同一零幅场。60°／90°／120°的G5归一化径向功分别为+2.03194／+3.82741／+2.03194。[逐角实场与反力](results/source_receipts/H040_actual_outgoing180_return150_and_boundary_lifts_4f20805d.json)。同为45°，.8 mm本厚的3002维截面最低+.01697984，释放瓣幅的径向刚度2.35496 N/mm；径向余力1.27×10⁻¹³ N，小于本次线性余力传播估计给出的8.13×10⁻⁵ N数值分辨量。[.8 mm零幅事件](results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json)。五厚度的5°–25°共同采样矩均以20°最大，25°幅比61.79%–62.29%。[五厚驱动矩](notes/measured_subspace_and_held_refinements_4f20805d.md#不同尺寸与厚度) · [H150/.4零幅事件](results/source_receipts/H040_actual_outgoing45_zero_face_4f20805d.json)
 
 W1→W2的经向最大差.5591%。但W2与F5在同一G5/256格的膜能仍差5.0713%。在两场的可行连线各自向下降侧走1/32步，分别降能1.512×10⁻¹¹、1.168×10⁻⁹ J；两场均未在含该方向的空间驻定。[两端虚功与实降能](results/source_receipts/H010_actual_common_chord_work_4f20805d.json)
 
@@ -731,11 +731,11 @@ F5的5°、10°、15°三个实场在两套积分下，沿旧F15的15个方向�
 
 0–40°八个共同角、九个物理量共72项粗细步相邻差均小于2%，2.5°步的驱动功.04261853 J，比能量增量低.268%。细步至175°的70个加载点最大双源余力5.21×10⁻⁶；700项源积分比较中697项通过2%门槛，其余三项为零幅，详见逐点原值。42.5°、137.5°瓣幅均约.75678 mm，中间37点近零；175°幅比98.18%。[细步逐点原值](results/source_receipts/H060_actual_fine_history_to175_and177p5_budget_4f20805d.csv)
 
-**.6 mm零幅及返程。** 5°步的45°场两源单边余力1.843×10⁻⁶、3002维截面正，径向刚度1.00845 N/mm；若放开方位，$S$反力+8.75737 N可降能。45°–135°共19个近零幅单边驻点。140°重现正幅1.50738 mm。粗步到180°后已返150°，150°–175°六对去返场的54项同角相对差均小于2%。粗细去程35个共同角315项中，31项相对越线、2项分母为零，均为平台上的幅或矩，绝对差≤4.45×10⁻¹⁵ mm、4.00×10⁻¹⁷ N·m；上述两量之外的277项最大相对差.000437%。[共同角与回程](results/source_receipts/H060_actual_coarse_return150_and_fine_out175_4f20805d.csv) · [零幅反力与分辨率](notes/measured_subspace_and_held_refinements_4f20805d.md#零幅及去返)
+**.6 mm零幅及返程。** 5°步的45°场两源单边余力1.843×10⁻⁶、3002维截面正，径向刚度1.00845 N/mm；若放开方位，$S$反力+8.75737 N可降能。45°–135°共19个近零幅单边驻点。140°重现正幅1.50738 mm。5°步返25°时幅5.58566 mm，2.5°步返145°时幅2.96671 mm。粗细同程44个共同角的396项中，41项越2%，集中在零幅平台的瓣幅／矩或180°近自然态；绝对差至多4.45×10⁻¹⁵ mm、1.42×10⁻¹⁶ N·m、2.13×10⁻¹⁷ J及1.88×10⁻¹⁰应变。粗步31个同角去返对只有零幅平台的瓣幅和矩出现相对越线，细步14对的126项均通过2%。[共同角逐量比较](results/source_receipts/H060_actual_coarse_return25_and_fine_return145_4f20805d.csv) · [零幅反力与分辨率](notes/measured_subspace_and_held_refinements_4f20805d.md#零幅及去返)
 
-![H150、0.6 mm在固定F5位移空间中按2.5°步长去程0至175°的瓣幅](results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/amplitude_vs_orientation.png)
+![H150、0.6 mm在固定F5位移空间中按2.5°步长从0到180°再返回145°的瓣幅](results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/amplitude_vs_orientation.png)
 
-同一细步历程的[膜能、弯能和总能](results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/energies_vs_orientation.png)及[驱动矩和应变](results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/torque_and_strains_vs_orientation.png)仅绘已接受场。
+同一细步历程的[膜能、弯能和总能](results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/energies_vs_orientation.png)及[驱动矩和应变](results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/torque_and_strains_vs_orientation.png)仅绘已接受场。
 
 ### 11.7 极片整体规范下的幅值路径与方位响应（c813950b）
 

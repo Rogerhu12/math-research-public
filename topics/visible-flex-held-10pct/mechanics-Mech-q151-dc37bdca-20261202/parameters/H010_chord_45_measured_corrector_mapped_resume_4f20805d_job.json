@@ -1,0 +1,20 @@
+{
+  "name": "H010-five-degree-measured-chord-step45-mapped-physical-resume",
+  "script": "amplitude_H010_chord_actual_iteration_mapped_resume_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_chord_45_measured_corrector_mapped_resume_4f20805d.json",
+    "--plan-sha",
+    "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
+    "--minutes",
+    "269",
+    "--resume",
+    "47418396785/1/H010-five-degree-actual-canonical-plus-measured-displacement-chord/15905211543/851e16fa488fd88188314f388d2175edc68dc36156eed6b056880cce047c8a76"
+  ]
+}

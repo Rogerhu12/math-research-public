@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256",
+  "script": "contact_H080_free50_phase633_penalty256_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_free50_phase633_penalty256_4f20805d.json",
+    "--registration-sha256",
+    "d8e147aa37ba08f28542337840961e1725a499e2bc59b545886a7ae94130103f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "root": "results/runs/47455070554/extension-1-fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5",
+  "source_commit": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+  "run": 47455070554,
+  "job": 145466387625,
+  "artifact": 15904754821,
+  "zip_bytes": 165239,
+  "zip_sha256": "dd886d3befc17105975739e599a273ba9af1d270797ea6250a1863b1f0e8f137",
+  "inputs": {
+    "run.json": "0fa0bf73c0db0c7816e2d5569aa7c77e15c02ff1dd85a88493610d0f51674d52",
+    "output/registered_chord_field.json": "ab7340fcbe6db082534c6a4b2fd3aa5882e21459bbeec71902bbc12ca8287098",
+    "output/exact_field_source.json": "9bff1ef3d096b2818a3ab6b79efeb642339e0cfefcf1cd61da8171b680a334e8",
+    "output/exact_field_material_work.json": "0ee5760f953051bf9e24d7357b92f30bb7542699304a004046ae42fd75306f3e",
+    "output/selection_execution.json": "97567abb87dce530184782e281b61226f467438e4e6e459e32d2fd8812b2e88f"
+  }
+}

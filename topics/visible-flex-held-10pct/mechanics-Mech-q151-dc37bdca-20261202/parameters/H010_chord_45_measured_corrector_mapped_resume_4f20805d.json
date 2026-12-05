@@ -1,0 +1,37 @@
+{
+  "first_parent": "47418396785/1/H010-five-degree-actual-canonical-plus-measured-displacement-chord/15905211543/851e16fa488fd88188314f388d2175edc68dc36156eed6b056880cce047c8a76",
+  "first_manifest_sha256": "3d05095dd38ba4f5d342030f662fb9fcd99acac82a13429fbb0e39406cbdcbb1",
+  "first_source": "b7d0de269d06df104bd05a6582ca5b9ae3a69218",
+  "physical_plan": "parameters/amplitude_H010_actual_single_chord_first_phase_relaxation_4f20805d.json",
+  "physical_plan_sha256": "c3ad301c81593ddcfc635b06642c9102df624d9702c5c38d543fff313df705b2",
+  "first_members": {
+    "identity.json": "762947efb9bddee0eaca2b6ca1dabc0cce935f09898b8cdc3ac5bdb9835321e7",
+    "correction/progress.json": "001ffdcb0778c45aa9eae6337ceef396b1af70d46ede7c1e9f2d8f23565834cc",
+    "correction/states/2994aa92e531ed77951e749479741e479647ba1125833b5c0a09f862fdf01cc3.npz": "856b6fee624576ce24b7f9acb017d65328e8179c51821f2792d64ad4cd4e970c",
+    "correction/states/2994aa92e531ed77951e749479741e479647ba1125833b5c0a09f862fdf01cc3-witness.npz": "5b47f26a6ea71e66d35dc617ce7cf1ff96a66aca8f0fdd5a67745429865ddeaf",
+    "natural_border.npz": "e09d27666b48ae788b2b2f5ed8470484d83c5bf6a71f368bebfbd8151d92d960",
+    "one_column_natural.json": "161c2def9aeb71efd59b296ce83693bb1587c1501f4f09c13d03113b917a73c1",
+    "initial_field.json": "479a1ab0926e8745eb5aa824ba3810670ad502367117a3b9355cf7bd5357727c",
+    "incomplete.json": "cefd87cce30720f0c52cd7511e170ba382f3f9f2a42602f2601059dfbb12197a",
+    "cache.json": "c8cdc0dc157b1a0953981ef540348c62ac9406010ba66b3b966a1971ddc90a9c"
+  },
+  "observed_iterate": {
+    "member": "correction/states/2994aa92e531ed77951e749479741e479647ba1125833b5c0a09f862fdf01cc3.npz",
+    "x_sha256": "2994aa92e531ed77951e749479741e479647ba1125833b5c0a09f862fdf01cc3",
+    "npz_sha256": "856b6fee624576ce24b7f9acb017d65328e8179c51821f2792d64ad4cd4e970c",
+    "iteration": 45
+  },
+  "measured_G3": {
+    "iteration": 45,
+    "U_J": 0.000007924801786266597,
+    "full_inf": 0.0009115515472023473,
+    "retained_L1_inf": 0.0009115545564716849
+  },
+  "operators": {
+    "scripts/amplitude_H010_chord_actual_iteration_mapped_resume_4f20805d.py": "90558c1428a7979c373a841e2919398aa6cc24d01ba59f06cebe81638a110a00",
+    "scripts/amplitude_H010_first_phase_actual_chord_relaxation_4f20805d.py": "a2f743aa3fb8de2d1322b9020d127737109b0557bfa3210430f989f7149ee46a",
+    "scripts/amplitude_H060_five_half_fields_private_mapped_resume_4f20805d.py": "653040ad68f7dfda08f2d5b9cd15b09777f1c561a6c29f62cef5d9431a741e3f",
+    "scripts/amplitude_actual_corrector_numeric_resume_4f20805d.py": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a"
+  }
+}

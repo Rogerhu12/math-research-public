@@ -1,32 +1,18 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 160: complete the actual H060 five-degree and two-and-a-half-degree phase-return histories from their own saved return-20 and return-142.5 states; continue the actual H060 fixed-finger/free-other-end first loading loop from the saved outgoing-25 candidate with current material curvature; relax the actual H060 outgoing-80 field in its registered 4197-coordinate dual-pressure and material-phase space. Publish the measured new phase-history segments and same-control comparisons. Reuse every accepted node and the saved source fields; keep the original physical and convergence gates.",
+  "purpose": "Extension 161: resume the five actual D150 and five actual H150 0.8-mm half-amplitude fields, and the actual H150 0.1-mm five-degree displacement-chord field at iteration 45, with verified private mapped samples and same-state numerical continuation. Refine only the contact penalty from the actual H150 0.8-mm outgoing-50 fine-pad equilibrium. Publish the measured sixty-degree feasible descent, H040/H060 true history progress and H080 fine contact result. A short read-only ordinary-Git byte count checks the existing engineering-directory storage limit after large history receipts returned.",
   "jobs": [
     {
-      "name": "H060-actual-step5-return20-source-iterate0-to-original-zero",
-      "script": "amplitude_actual_zero_face_history_4f20805d.py",
+      "name": "read-current-engineering-directory-tracked-Git-bytes",
+      "script": "read_tracked_directory_bytes_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_actual_zero_face_history_step5_4f20805d.json",
-        "--plan-sha",
-        "5fc514d4f08bd8f07980e1397f89785e83a52677c745746a8cb83c4a74bd701d",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "80",
-        "--resume",
-        "47416840103/1/H060-step5-return145-from-actual-iteration1/15905285590/badb4cba8b7217ee47bc05ea4781e89f28fad42074462dce310cfc8411a83cfd"
+        "{out}"
       ]
     },
     {
-      "name": "H060-actual-step2p5-return142p5-source-iterate32-to-original-zero",
-      "script": "amplitude_actual_iteration_cached_history_4f20805d.py",
+      "name": "D150-five-real-half-fields-private-mapped-source-iteration-resume",
+      "script": "amplitude_actual_half_fields_mapped_material_resume_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -35,72 +21,76 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_actual_iteration_cached_history_step2p5_4f20805d.json",
+        "parameters/D150_five_half_fields_mapped_actual_iterations_4f20805d.json",
         "--plan-sha",
-        "84c7410a8b99ebe028776d70e7c1eea563380f7d3f54c15430b32038256d7f3f",
+        "f877baab64f5458b9c27cb1d7117e6ac420f6e0bdba3b70bb8a23eb8f1d78e1f",
         "--minutes",
-        "270",
-        "--max-steps",
-        "145",
+        "267",
         "--resume",
-        "47416840103/1/H060-actual-step2p5-out177p5-from-saved-iteration1/15904579128/0a3c4c1f297924dfb866230d350fa2f2bf418b3e65140d3549bbe477703ef670"
+        "47418396785/1/D150-five-actual-half-amplitudes-24-material-directions-corrected/15905166475/7260e5d809f74a5e4fea12695716a0cc366e5b33f21aba75a95661debc5fa27d"
       ]
     },
     {
+      "name": "H150-h080-five-real-half-fields-private-mapped-source-iteration-resume",
+      "script": "amplitude_actual_half_fields_mapped_material_resume_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
-        "--plan-sha256",
-        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--through-index",
-        "144",
-        "--release-action",
-        "register",
+        "--plan",
+        "parameters/H150_h080_five_half_fields_mapped_actual_iterations_4f20805d.json",
+        "--plan-sha",
+        "d1425ce13a7ed199591e1bc5c8956f4ada29bb22d96f51bb95ccb08f36e474ee",
+        "--minutes",
+        "267",
+        "--resume",
+        "47419213137/1/H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/15905159574/3d5c91fe98ba04c8589ee24f1d4028e2710d712dd34759854d393e803daea666"
+      ]
+    },
+    {
+      "name": "H010-five-degree-measured-chord-step45-mapped-physical-resume",
+      "script": "amplitude_H010_chord_actual_iteration_mapped_resume_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_chord_45_measured_corrector_mapped_resume_4f20805d.json",
+        "--plan-sha",
+        "591b969bbd9392b51a78bb6277e70b623fd9937e5cd34f4fb11b595d446c8087",
+        "--minutes",
+        "269",
+        "--resume",
+        "47418396785/1/H010-five-degree-actual-canonical-plus-measured-displacement-chord/15905211543/851e16fa488fd88188314f388d2175edc68dc36156eed6b056880cce047c8a76"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-free-out50-633-fine-pads-penalty128-to256",
+      "script": "contact_H080_free50_phase633_penalty256_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_free50_phase633_penalty256_4f20805d.json",
+        "--registration-sha256",
+        "d8e147aa37ba08f28542337840961e1725a499e2bc59b545886a7ae94130103f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
         "4",
         "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_measured_25deg_current_material_140_4f20805d.json",
-        "--resume-sha256",
-        "7acc3ed8f244d111b45dfbc620ca95d5147c12e095d36f4a08b5a641408b5795"
-      ],
-      "name": "contact-H060-fixed-free-actual25-current-material-to-first-return",
-      "script": "contact_H060_phase_chronology_from_true_25_current_4f20805d.py"
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
-        "--plan-sha256",
-        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.json",
-        "--resume-sha256",
-        "94ad9224dcb63555bb4fc69751c710f08a21fb03914d2dbdcf2253b7436c9c03"
-      ],
-      "name": "contact-H060-fixed80-dual-pressure-4197-current512-search-real4096",
-      "script": "contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.py"
+        "270"
+      ]
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "producer": "47414895521/1/H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/15904766023/6fae39af66ec10246c3dd305427b527fb2f2050b41a7307ea201c52e2d58d1a5",
+  "zip_bytes": 488002073,
+  "root": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/",
+  "run": {
+    "bytes": 163575,
+    "git": "e9d13d5c161c8a83872f73f15c10fee7a7ed7754"
+  },
+  "prior_csv": {
+    "p": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history.csv",
+    "sha": "b055050d7ff076259cae9019711b52e760a006ce846161769bce0165ea4ce8b2"
+  },
+  "members": {
+    "csv": [
+      "phase_history.csv",
+      "2615ec0809f913f58f2c456a5fc19814c9c81ee608b8108e50d2135df041306e"
+    ],
+    "stop": [
+      "incomplete.json",
+      "b9676fb1bafcead7aaf39630a1b6a3c0f57123ed396d4e752b4dce6cd5b14957"
+    ],
+    "progress": [
+      "points/cycle_043/progress.json",
+      "c74537186e3261ad0fd6d25bcd8565f429cce844cfeaf269249f613415b90aa0"
+    ],
+    "cache": [
+      "points/cycle_043/corrector_resume_cache.json",
+      "dc781017c81c1ee4504a963622d5e3217eff967960e07843599a83306562b4c8"
+    ]
+  }
+}

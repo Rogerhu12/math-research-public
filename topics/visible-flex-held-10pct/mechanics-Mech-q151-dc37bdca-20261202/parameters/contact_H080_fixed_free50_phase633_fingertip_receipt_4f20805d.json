@@ -1,0 +1,19 @@
+{
+  "run": "47449425507",
+  "source_sha": "7ce80bc7570d038e1c8133ee1aced6f762bd1e40",
+  "case": "contact-H080-fixed-free-out50-fine-pads-actual633-current-Newton",
+  "job": 145447171225,
+  "artifact_id": 15906250085,
+  "zip_bytes": 71636,
+  "zip_sha256": "4575ea6c310bc4936395400da0f8260eb9618e8824980dc7fc09a229cf75606d",
+  "manifest": "results/runs/47449425507/extension-1-contact-H080-fixed-free-out50-fine-pads-actual633-current-Newton/run.json",
+  "manifest_sha256": "77fa718f90acfccde7514b48e517672b0c11e2193aa4758ef8a4d18aac9368f0",
+  "producer": "6105f558ae81a694898a295cbab391ca61a9ac537346a93b3d80a61da7bd3117",
+  "members": {
+    "fingertip_summary.json": "c3cb4c75b22854e89fd9258ebaca4766f4f95ae32b377e761b409b71be3527ab",
+    "field/terminal.json": "a162c8ba87e405207fad2ef8ecd74df8de086b75302c3ba1cf6c2b7d61f62ec9",
+    "field/progress.json": "e1d8a9f99faa3b9c90eca5cebf2746522dd76c16aa5dbb495e23ef1acb4dc917",
+    "field/spectrum.json": "8e7d0705d52c04eca95cfa0afc413623c63afdf0b1bf8557246e794f214aa976",
+    "numeric_profile_selection.json": "68497ea9ee51232284edbb162a5cae8e63651b3246a3a2e68b7561a5008eb2fd"
+  }
+}
