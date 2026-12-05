@@ -1,0 +1,28 @@
+{
+  "contract": "d2257ce6f143ac80728066db6a1ff3cafe7b1a11e1db2d309d181ac97accef37",
+  "assessed": {},
+  "numeric_pending": [
+    {
+      "point": "D150_h060-a0-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    },
+    {
+      "point": "D150_h060-a30-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    },
+    {
+      "point": "D150_h060-a45-i12",
+      "reason": "Saved measured source forces and peaks through block 531"
+    },
+    {
+      "point": "D150_h060-a60-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    },
+    {
+      "point": "D150_h060-a90-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    }
+  ],
+  "all_five_stationary": false,
+  "deformation_stability_assessed": false
+}

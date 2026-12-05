@@ -1,0 +1,16 @@
+{
+  "energy_only_sweeps": 4928,
+  "ordinary_trial_gradients": 607,
+  "omitted_rejected_gradients": 4321,
+  "exact_energy_comparisons": 607,
+  "energy_only_seconds": 7443.9516555680175,
+  "ordinary_trial_seconds": 1380.890006239004,
+  "queries": {
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', '58581fd01d385a9b55a78d9b5d6b3b2bdc08d3f1e39bbb93178ee40067d3f4ab')": "same block scalar bytes",
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', '507ec6429b0adfe3d368b290638e58e7080a507def6ae33a39c06e7f63f1c362')": "same block scalar bytes",
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', 'af67990fcfc2f133437ada488a02c1f5636d737de9f0cb616fae5022d7d0fc6e')": "same block scalar bytes",
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', 'e118a532b5239ff722484a3b9d2b009badf5880d0a5d1a1b83be291901b852fc')": "same block scalar bytes",
+    "('amplitude_joint_material_half_read_4f20805d', 'CheckedRule', '289320c8a84962b6c0621435d812a68892fadb3f1b37fd74a03525786de18b2c')": "same block scalar bytes"
+  },
+  "energy_trial_ast_sha256": "a5ceba0489c8e72db653c81de63267cb0538fe6349cac80a6a1f5372070d5116"
+}
