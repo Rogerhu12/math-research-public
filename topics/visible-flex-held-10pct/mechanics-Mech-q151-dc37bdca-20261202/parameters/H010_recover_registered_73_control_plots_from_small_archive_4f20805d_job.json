@@ -1,0 +1,14 @@
+{
+  "name": "H010-copy-three-registered-complete-control-plots-from-small-archive",
+  "script": "read_H010_registered_73_control_plots_from_small_archive_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/H010_recover_registered_73_control_plots_from_small_archive_4f20805d.json",
+    "--sha256",
+    "da9b43d42024249c7f33f1ad600a4ec582693a783270cc6719183b9d2c54ce0d"
+  ]
+}

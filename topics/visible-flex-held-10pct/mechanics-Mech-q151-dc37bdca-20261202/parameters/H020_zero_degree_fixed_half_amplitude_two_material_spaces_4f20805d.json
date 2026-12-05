@@ -1,0 +1,61 @@
+{
+  "archive": {
+    "source_commit": "fa57aeba72e509e129053ecd2c0a9d32c04363b8",
+    "run_id": 47543295868,
+    "job_id": 145746229055,
+    "case": "H020-fixed-half0-complete-natural-midpoint-complement-and-source-response",
+    "artifact_id": 15943532125,
+    "bytes": 218354997,
+    "sha256": "e200402167658bed324cbbdbe6d7e57cb2e9fcffee219e2d61461f6754b400f8"
+  },
+  "sources": {
+    "manifest": {
+      "ref": "0459beb80450265b4713187f9a54e15ebff49cac",
+      "path": "results/runs/47543295868/extension-1-H020-fixed-half0-complete-natural-midpoint-complement-and-source-response/run.json",
+      "bytes": 9269,
+      "sha256": "1d30eef0213dc6dc7f825a10b08a3e1867fb26428ad09635c91de1804692b376"
+    },
+    "field": {
+      "ref": "0459beb80450265b4713187f9a54e15ebff49cac",
+      "path": "results/runs/47543295868/extension-1-H020-fixed-half0-complete-natural-midpoint-complement-and-source-response/output/H020_half0_complete_midpoint_response.json",
+      "bytes": 17082,
+      "sha256": "bf592e2a03c3083be4b42e5c64020212111d2884efb4c5b0a3833bbc7b0fad78"
+    },
+    "projection": {
+      "ref": "0459beb80450265b4713187f9a54e15ebff49cac",
+      "path": "results/runs/47543295868/extension-1-H020-fixed-half0-complete-natural-midpoint-complement-and-source-response/output/same_field_full_midpoint_source_projection.json",
+      "bytes": 8355,
+      "sha256": "62346f91ea3dea3451c7778d62181468ca87118f0c0a070f101f8227a54f1620"
+    },
+    "identity": {
+      "ref": "0459beb80450265b4713187f9a54e15ebff49cac",
+      "path": "results/runs/47543295868/extension-1-H020-fixed-half0-complete-natural-midpoint-complement-and-source-response/output/identity.json",
+      "bytes": 1916,
+      "sha256": "db64427d2a6997cd51b64ebd0d66059258bcabc49d99d82590bf3a5e98b7eb21"
+    },
+    "plan": {
+      "ref": "0459beb80450265b4713187f9a54e15ebff49cac",
+      "path": "parameters/H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.json",
+      "bytes": 2639,
+      "sha256": "8ff66fb01d06e4f27d8f849e7bda32f743948ad1463a16c42098093df541881f"
+    },
+    "old_registration": {
+      "ref": "0459beb80450265b4713187f9a54e15ebff49cac",
+      "path": "parameters/H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.json",
+      "bytes": 3593,
+      "sha256": "2e1cf9a889032c66beb0a2992265a4a9bf82e047acf1577107805e4376c422b7"
+    },
+    "old_field": {
+      "ref": "0459beb80450265b4713187f9a54e15ebff49cac",
+      "path": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/output/H020_original_half_field_responses_and_current_sources.json",
+      "bytes": 22547,
+      "sha256": "9e8dae42b0aa97a358300479450da45f900506fd31e0897c3c2c74ed2b456691"
+    },
+    "measured_work": {
+      "ref": "fd5aaf808325c1cda3b86d8a8ea2d594f8471327",
+      "path": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/output/H020_half0_phase_midpoint_virtual_work.json",
+      "bytes": 17771,
+      "sha256": "ebdbfd66e58e3ae5c97f7a1126390db20fa46f09952878bf73f19713f377e0fc"
+    }
+  }
+}

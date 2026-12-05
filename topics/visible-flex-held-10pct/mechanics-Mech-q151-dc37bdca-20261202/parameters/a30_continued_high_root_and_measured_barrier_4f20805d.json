@@ -1,0 +1,54 @@
+{
+  "archive": {
+    "case": "a30-connected-high-minimum-after-two-sections-G5-block480",
+    "run_id": 47527596385,
+    "job_id": 145697528889,
+    "source_commit": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+    "archive_name": "q151-extension-47527596385-1-a30-connected-high-minimum-after-two-sections-G5-block480",
+    "archive_id": 15940054202,
+    "archive_bytes": 2606997243,
+    "archive_sha256": "2a1b4e0ac63da81fce00ffdc4979c6fc4da29078a45710a97b45ec61933d1005"
+  },
+  "physical_resume_plan": [
+    "parameters/fold_a30_high_root_from_measured_G5_480_of_556_4f20805d.json",
+    "24c2a02e36276c5a67c3a003f88d973557d3d6546ce950d7200ecf7a4d4b1fb9"
+  ],
+  "execution_entry": [
+    "scripts/fold_a30_high_root_from_measured_G5_480_of_556_4f20805d.py",
+    "c22835e95f400bb2fb109fa356f8e2559608a6c48d62c41afd8b931237423c6c"
+  ],
+  "execution_job": [
+    "parameters/fold_a30_high_root_from_measured_G5_480_of_556_4f20805d_job.json",
+    "2c4115a57634ce430646f63280ea152e067d2313475c142be235f1d56529626e"
+  ],
+  "prior_minimum": [
+    "results/runs/47524046145/extension-1-a30-read-same-middle-measured-well-and-saddle-from-both-original-archives/output/actual_30deg_connected_minimum.json",
+    "c3a91c9a31add6931867f0d578842893ebbf8a2c9105193eb581dc7f6225139d"
+  ],
+  "accepted_saddle": [
+    "results/runs/47524046145/extension-1-a30-read-same-middle-measured-well-and-saddle-from-both-original-archives/output/actual_30deg_connected_saddle.json",
+    "db5f5ed8ea29b3b16e9e2fae395fce8c0be8590ad3772496de0bc698480fba88"
+  ],
+  "reference": {
+    "path": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+    "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757",
+    "wall_mm": 0.6
+  },
+  "classification_source": [
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
+    "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae"
+  ],
+  "comparison_source": [
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
+    "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca"
+  ],
+  "operators": {
+    "scripts/fold_a30_high_amplitude_connected_root_from_measured_slopes_4f20805d.py": "db5e7208014c9af2e38bae5719d2da7e0f50d32c04bc1378e273f2cf983d6c58",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py": "13be79e7792dc856442fcbc221b8b0005cefb3a75bc16ac4c3a5310638c83075",
+    "scripts/receive_a30_measured_connected_branch_from_original_source_4f20805d.py": "f7a3f6efab759ef5cca4bdc15854b15a29e0cf44d1ae25ca36f7d66a71ce03f8",
+    "scripts/receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py": "a80394c1b2f99f77209658ec4c717991c34ccf1b68aa09a3455468bb3cce0fd9",
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca"
+  }
+}

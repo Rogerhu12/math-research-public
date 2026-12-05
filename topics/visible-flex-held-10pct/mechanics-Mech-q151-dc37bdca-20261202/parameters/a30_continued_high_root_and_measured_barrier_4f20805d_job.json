@@ -1,0 +1,14 @@
+{
+  "name": "a30-read-measured-continued-high-minimum-and-common-parent-barrier",
+  "script": "read_a30_continued_high_root_and_measured_barrier_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/a30_continued_high_root_and_measured_barrier_4f20805d.json",
+    "--sha256",
+    "b8b1c1f45f71ae687720a23e58df58d1a8cd183e466249b8484bf22c3003e58a",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

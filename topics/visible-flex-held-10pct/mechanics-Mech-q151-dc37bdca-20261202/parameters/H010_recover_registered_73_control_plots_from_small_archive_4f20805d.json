@@ -1,0 +1,15 @@
+{
+  "run_id": 47546457202,
+  "job_id": 145756078285,
+  "source_commit": "53e5c95ba355985caaa9d2fdabb09c7e46a70b81",
+  "archive_id": 15944041994,
+  "archive_bytes": 364023,
+  "archive_name": "q151-extension-47546457202-1-H010-original-73-control-amplitude-energy-torque-strain-plots",
+  "archive_sha256": "340a8102130d7173122757a3837efac6387ed715e766daf26baea0119fc6feb8",
+  "plot_read_registration": [
+    "parameters/H010_complete_phase_plot_sources_4f20805d.json",
+    "9dc3b7b8e1d6a55c3769b41df6e5fe1de03f45bdb2925c460e26f895ca6a1ada"
+  ],
+  "plot_index": "phase_history_figures/figures.json",
+  "plot_receipt": "H010_complete_phase_plot_sources.json"
+}

@@ -1,17 +1,1 @@
-{
-  "runtime_selection_method": "use_existing_signed_coordinate_archive",
-  "runtime_dispatch_selected": false,
-  "independently_regenerated_all_53_native_arrays_exactly": false,
-  "producer": "47289328048/1/H060-canonical-first5-full-fixed-phase-tangent-G3-G5/15820922454/7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b",
-  "manifest_sha256": "a5c1b433fe4592e2e3218f29c038ec56ade454a41bcda71e2e5dd8528f5c47f9",
-  "capture_sha256": "2aa70ae5694d87468b0335c6d301f8b8017430d21253ab46d7ccc3276eb8c39b",
-  "npz_sha256": "f2dfe348f5d2eee2ff7db0e88f335c94f85e588e2eee0430319e9412ee04fc57",
-  "grid_sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
-  "captured_grid_path": "/home/runner/work/_temp/q151-grid/archived_frame_f2dfe348f5d2eee2/ritzgrid6_48_128_0.05000_2.npz",
-  "recovery_method": "signed native coordinates with independent analytic replay",
-  "archive_raw_members_checked": 53,
-  "native_values_source": "archived arrays",
-  "current_dispatch_byte_identity_assumed": false,
-  "equilibrium_solves": 0,
-  "natural_tensor_integrations": 0
-}
+../../../47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/native_runtime_selection.json

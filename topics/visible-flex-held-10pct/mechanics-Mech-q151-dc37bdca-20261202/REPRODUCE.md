@@ -901,3 +901,10 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ## 批次217
 
 [同支井鞍、五半幅与实际源预算](notes/reproduction_batch217_4f20805d.md)列出三个逐字接收器、本批实际续算与原档读回。缺失的归档小源按参数登记原Git恢复，再核完整SHA；保留固定弦和未驻余力的适用范围。[本批提交原件与参数](results/source_receipts/public_batch_217_sources_4f20805d.json)。
+
+
+## 批次218
+
+[两项正式接收、原场动作与恢复修正](notes/reproduction_batch218_4f20805d.md)列出逐字重放入口与原参数。H020半幅只嵌入原场；H080保留未过2%的两个峰。M13只测新增方向和局部二次响应，H040仅补本厚材料方向及两物理表面；H010只恢复小工件原图。相同JSON的相对链接逐个指向原常规文本，全部源身份、R33实际pull和容量核验见[本批收据](results/source_receipts/public_batch_218_sources_4f20805d.json)。
+
+217恢复步骤的四次实际失败均在物理计算前；本批以修正后的恢复器重新提交原四请求，原脚本、参数、源场和门槛保持。30°追加入口只读已经完成的原工件，见同一复现说明。

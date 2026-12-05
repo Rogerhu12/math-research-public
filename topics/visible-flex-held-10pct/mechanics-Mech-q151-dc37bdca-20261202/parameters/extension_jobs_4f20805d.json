@@ -1,6 +1,6 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 217: publish measured connected well/saddle barriers at 90 degrees in M11 and 60 degrees on the original affine chord, explicitly retaining the failed 18.05-percent M9-to-M11 barrier comparison; receive all five H040 fixed-half fields and the actual independent H060 outgoing80 numerical budget. Continue only that actual H060 4197-coordinate source cursor, and test the H060 zero-orientation fixed-half exterior peak with its own 36 missing material directions and the existing same-wall natural reference. Reuse accepted source fields and preserve unresolved full-space and chronological scopes. Also correct the metadata-only H080 seven-row archive size access before the unchanged terminal source and spectrum checks, and receive the already-computed upper flank on the 90-degree one-percent thinner wall. Retire only 21 unlinked superseded prefix PNGs with exact original-Git recovery and preserve every numerical table and final plot.",
+  "purpose": "Extension 218: receive the H020 zero-degree fixed-half field in both material spaces and all five H080 fixed-half fields, preserving the remaining surface or midsurface spatial discrepancies. Test only the new M13 virtual works and local current response at the original 90-degree M11 well and saddle; this diagnostic is not a new equilibrium barrier or critical thickness. Measure the H040 zero-degree fixed-half inner and outer peaks with its own full missing material border and actual source force. Recover the three original H010 complete-cycle PNGs from the already produced small archive without rerunning mechanics or plotting. Receive both actual main pulls R33. Replace only exact repeated small JSON copies by relative links to retained byte-identical regular originals, with every original access path and physical owner preserved. Read the already completed original 30-degree high-root archive and form a common-parent energy difference only if its source-qualified minimum is present. Correct the exact nine registered PNG restoration paths omitted by the old run/case predicate. All four run217 calculations were skipped before execution; reissue their unchanged requests with this corrected restoration code.",
   "jobs": [
     {
       "args": [
@@ -63,6 +63,48 @@
       "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
     },
     {
+      "name": "a90-read-continued-upper-flank-of-negative-thinner-wall-minimum",
+      "script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--registration",
+        "parameters/a90_actual_thinner_wall_continued_upper_flank_4f20805d.json",
+        "--sha256",
+        "055d6ea6f9ebb16b2988653ace6477b182780c3d7fca427c13bcc0efcd14469f"
+      ]
+    },
+    {
+      "name": "H010-copy-three-registered-complete-control-plots-from-small-archive",
+      "script": "read_H010_registered_73_control_plots_from_small_archive_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--registration",
+        "parameters/H010_recover_registered_73_control_plots_from_small_archive_4f20805d.json",
+        "--sha256",
+        "da9b43d42024249c7f33f1ad600a4ec582693a783270cc6719183b9d2c54ce0d"
+      ]
+    },
+    {
+      "name": "a30-read-measured-continued-high-minimum-and-common-parent-barrier",
+      "script": "read_a30_continued_high_root_and_measured_barrier_4f20805d.py",
+      "args": [
+        "--registration",
+        "parameters/a30_continued_high_root_and_measured_barrier_4f20805d.json",
+        "--sha256",
+        "b8b1c1f45f71ae687720a23e58df58d1a8cd183e466249b8484bf22c3003e58a",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
       "name": "H060-half0-actual-exterior-peak-and-36-source-midpoints",
       "script": "amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py",
       "args": [
@@ -83,17 +125,41 @@
       ]
     },
     {
-      "name": "a90-read-continued-upper-flank-of-negative-thinner-wall-minimum",
-      "script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py",
+      "name": "a90-M13-added-780-virtual-works-and-current-response-at-both-M11-roots",
+      "script": "fold_a90_M13_actual_well_and_saddle_virtual_work_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--registration",
-        "parameters/a90_actual_thinner_wall_continued_upper_flank_4f20805d.json",
-        "--sha256",
-        "055d6ea6f9ebb16b2988653ace6477b182780c3d7fca427c13bcc0efcd14469f"
+        "--request",
+        "parameters/fold_a90_M13_actual_well_and_saddle_virtual_work_4f20805d.json",
+        "--request-sha",
+        "7599b59864bf5e6ab9552484426a8f6f546aa9f240b2be9dce116c54988cfe51",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "H040-half0-actual-inner-and-outer-peaks-full-midpoint-space",
+      "script": "amplitude_H040_fixed_half0_two_surface_peaks_and_full_midpoint_border_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H040_fixed_half0_two_surface_peaks_and_full_midpoint_border_4f20805d.json",
+        "--plan-sha",
+        "22254fbcd31b541a4144a51c2d79db167822a2ab838134325d074da1d36bd6ee",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "80"
       ]
     }
   ]
