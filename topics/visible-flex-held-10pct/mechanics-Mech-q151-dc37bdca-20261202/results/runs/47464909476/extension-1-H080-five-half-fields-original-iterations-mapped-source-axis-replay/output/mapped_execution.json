@@ -1,0 +1,18 @@
+{
+  "execution_plan_sha256": "a4483cba3302f9f3aae380aaa1cc1833ecd5016fb2ce3c9437c3780deac122df",
+  "actual_parent": "47419213137/1/H150-h080-five-actual-half-amplitudes-24-material-directions-corrected/15905159574/3d5c91fe98ba04c8589ee24f1d4028e2710d712dd34759854d393e803daea666",
+  "manifest_sha256": "3aafceadb7ada42c42186ed2a03c3ba14badb8ccaeda1cab02359b69dc375cdb",
+  "physical_plan_sha256": "439b094b2e36526747c8a22e4a3d37e7222f9e8eee8ca8cfa2f329a8ae493ac5",
+  "physical_family": "H150",
+  "numeric_resume": {
+    "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "execution_entry_sha256": "1a50e7dfea0f4f0481cbf1816511b365c419f2789cb27f35c6822e3c31697363",
+    "execution_parameter_sha256": "a4483cba3302f9f3aae380aaa1cc1833ecd5016fb2ce3c9437c3780deac122df",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+    "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+    "original_line_search_BFGS_constraints_and_gates_unchanged": true,
+    "full_deformed_stability_not_inferred_from_numeric_inverse": true
+  },
+  "physical_fields_recovered_from_actual_progress": true
+}

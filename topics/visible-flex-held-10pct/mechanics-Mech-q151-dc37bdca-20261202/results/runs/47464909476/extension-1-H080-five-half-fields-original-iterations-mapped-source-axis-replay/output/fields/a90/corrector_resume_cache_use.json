@@ -1,0 +1,44 @@
+{
+  "schema": "q151-actual-source-corrector-numerical-resume-v1",
+  "execution": {
+    "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "execution_entry_sha256": "1a50e7dfea0f4f0481cbf1816511b365c419f2789cb27f35c6822e3c31697363",
+    "execution_parameter_sha256": "a4483cba3302f9f3aae380aaa1cc1833ecd5016fb2ce3c9437c3780deac122df",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+    "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+    "original_line_search_BFGS_constraints_and_gates_unchanged": true,
+    "full_deformed_stability_not_inferred_from_numeric_inverse": true
+  },
+  "requested_owner": {
+    "node_contract": "01ba3db876f22901902ffcb4ac9f9639c36191016c27108ac21ee898370b819f",
+    "original": {
+      "field": {
+        "member": "points/H150_h080-a90-i12/states/2bda947ee2028bfed19521d33f5ca25e30b006b552ed2150ebbffc23d938009d.npz",
+        "x_sha256": "2bda947ee2028bfed19521d33f5ca25e30b006b552ed2150ebbffc23d938009d",
+        "npz_sha256": "01a3c81a2e9e65bffed0e35bc30c5a16a3ef3c54608c2b8248b94f66df114298",
+        "iteration": 37
+      },
+      "point_sha256": "5053273117e634d6ed095918f3ec003f13a233c3293eb1ad415a660805d17c36",
+      "producer": "47249054908/1/H150-h080-a60-a90-actual-i09-to23/15823978901/f4db2566d9904ef2c2560b7f662f0893c2e6fed55aa49f0e5c33c201af87e85e"
+    },
+    "actual_previous_parent": {
+      "member": "points/H150_h080-a90-i12/states/2bda947ee2028bfed19521d33f5ca25e30b006b552ed2150ebbffc23d938009d.npz",
+      "x_sha256": "2bda947ee2028bfed19521d33f5ca25e30b006b552ed2150ebbffc23d938009d",
+      "npz_sha256": "01a3c81a2e9e65bffed0e35bc30c5a16a3ef3c54608c2b8248b94f66df114298",
+      "iteration": 37
+    },
+    "source_layout": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+    "physical_state_sha256": "1bbf418e0808e144c2253e23675d082a0786da1bc0f1bbeb7a07a804680346c8",
+    "coefficient_count": 3009,
+    "reduced_dimension": 3001,
+    "reduced_basis_sha256": "a853f3bb72dc541722d55b80beddd52fc232635760357503c1b4e822672e7346",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "energy_unit": "N_mm"
+  },
+  "restored_source_gradient": false,
+  "restored_BFGS_inverse": false,
+  "saved_iteration": 68,
+  "saved_state_sha256": "3b8dc4b971bd6c029ce216d6e970b9f56d0bb86582c1af014ba5c8754b957d11",
+  "saved_payload_sha256": "97ab9944eb0fabc7b73dfd49fe407da0036a5c1f62f91f9070958698614dec9d"
+}

@@ -1,0 +1,28 @@
+{
+  "contract": "2bd4e756cb98c1a0cf4761909d6a263556f3314b5e4f60a2e8d8e68e2b676496",
+  "assessed": {},
+  "pending": [
+    {
+      "point": "H150_h080-a0-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    },
+    {
+      "point": "H150_h080-a30-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    },
+    {
+      "point": "H150_h080-a45-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    },
+    {
+      "point": "H150_h080-a60-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    },
+    {
+      "point": "H150_h080-a90-i12",
+      "reason": "Saved a nonstationary real iterate at the G3 step budget"
+    }
+  ],
+  "all_five_stationary": false,
+  "deformed_stability_assessed": false
+}
