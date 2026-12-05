@@ -1,0 +1,60 @@
+{
+  "archive_reader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ],
+  "original_entry": [
+    "scripts/amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py",
+    "41ed6456b6d2eb19b439f01003366da3a97746be5dec4e365c38eff1b02e45ec"
+  ],
+  "cases": [
+    {
+      "label": "H020",
+      "run_id": 47513089527,
+      "attempt": 1,
+      "source_commit": "fee1a84e2ff00d0d31c39d1a42e516d612d284b6",
+      "job_id": 145652604627,
+      "case": "H020-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+      "archive_id": 15931047900,
+      "archive_name": "q151-extension-47513089527-1-H020-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+      "archive_bytes": 587358339,
+      "archive_sha256": "7b672054fefdc53dba136c5e712c0fa110b017b1fb87d31dee76e9e10db02e80",
+      "original_registration": [
+        "parameters/H020_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+        "474bc74c5e375d11c33710eff9dd59a705c62c1e2bab741bf5e96e149535cd13"
+      ],
+      "source_point": [
+        "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/cycle_006/point_result.json",
+        "7eeea5263504886b988435e1ea51aaccd5b80d218dcf36fffed32a0004a1af15"
+      ],
+      "previous_point": [
+        "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/cycle_005/point_result.json",
+        "28f2bee172a737f00abaf0c7c22f38a6d59c10fb7c27d3d236114951db8bed7b"
+      ]
+    },
+    {
+      "label": "D060",
+      "run_id": 47513089527,
+      "attempt": 1,
+      "source_commit": "fee1a84e2ff00d0d31c39d1a42e516d612d284b6",
+      "job_id": 145652604650,
+      "case": "D060-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+      "archive_id": 15931416576,
+      "archive_name": "q151-extension-47513089527-1-D060-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+      "archive_bytes": 645161732,
+      "archive_sha256": "4d8fb0e30d77a1a70e74e99ca9ce5f2885d10472b1fd14b8ddd29249c6f49042",
+      "original_registration": [
+        "parameters/D060_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+        "7e614698163ef3a92e996a33f473ae104ad02f1a1bae8be48546d393114ed469"
+      ],
+      "source_point": [
+        "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/points/cycle_006/point_result.json",
+        "e8e261a44398a8e39b7997e175c0958a9ed8a5f9617ab97d1066107fb2d0c060"
+      ],
+      "previous_point": [
+        "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/points/cycle_005/point_result.json",
+        "f54cfb8e463e9658eeacf4c102e5f8210171b068cc09a587c12a5c1c0c883d47"
+      ]
+    }
+  ]
+}
