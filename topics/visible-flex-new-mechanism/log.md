@@ -181,3 +181,6 @@ root新增必要科学workflow .github/workflows/visible-r939-nine-rolling-full-
 - GLOBAL 47521999431/J145680189850, 1975 closed latitude corrections in 2160 nonmiddle station/mode entries, seven models, physical amplitude .4, fixed metric .108968614 on fourteen and .109017721 on the independent fifteenth layout. Archive 15933084995, note 447fa1b6.
 
 2026-12-05 13:18 UTC — 47522788194/J145682597746 stored all 617291 nonzeros; solver timeout, zero physical changes. 47524013925/J145686346806 resumes the complete matrix in nested spaces. R9037 original widths now have a whole thick-branch material upper bound of .00821D.
+
+2026-12-05 13:22 UTC — Astra-new-mechanism-4fe8b2c7-20261202：Native110私13:17:21/公13:17:24，公开NFF后真实rebase/双README同，push603be533；完整H前态e491a1f4/48d7a5ed，当前c08c42c1/0c2395ee。
+root九体A完整材料47522749133仍唯一科学运行；真切二迹的最大谱支撑LP核19b264c1/b7aadadf已保整矩阵接口，尚无新数值结论。核实硬盘全域共同g而辅助receiver须trim；优先准备复用材料层到cap31步新物，三分支继续，未完成。
