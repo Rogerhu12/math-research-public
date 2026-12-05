@@ -1,0 +1,50 @@
+{
+  "schema": "q151-actual-source-corrector-numerical-resume-v1",
+  "owner": {
+    "node_contract": "4097447e60ba27e7bc510202c8723be7904cc85fabc7bd5719a5c3f202b70c29",
+    "original": {
+      "field": {
+        "member": "points/H150_h040-a30-i12/states/15a75c249767607565c3511536a79ca5c459a12c9ec4b2acadd19264244e50da.npz",
+        "x_sha256": "15a75c249767607565c3511536a79ca5c459a12c9ec4b2acadd19264244e50da",
+        "npz_sha256": "dcb5c3ba3782f18cbe6a0837cfe7d5b0ecc4c426acd4940656a3df174c02a380",
+        "iteration": 21
+      },
+      "point_sha256": "9f064c0689c191c8030a464744958f0169f9f4b33ca2b462d387a626419fe00c",
+      "producer": "47249054908/1/H150-h040-a0-a30-a45-actual-i09-to23/15810607008/c75658af182cd55c622420ae16b3339a25412b886978a074776df31ac4ac1ebf"
+    },
+    "actual_previous_parent": {
+      "member": "points/H150_h040-a30-i12/states/15a75c249767607565c3511536a79ca5c459a12c9ec4b2acadd19264244e50da.npz",
+      "x_sha256": "15a75c249767607565c3511536a79ca5c459a12c9ec4b2acadd19264244e50da",
+      "npz_sha256": "dcb5c3ba3782f18cbe6a0837cfe7d5b0ecc4c426acd4940656a3df174c02a380",
+      "iteration": 21
+    },
+    "source_layout": "ba0b86ddf85c2d0574b77e03faa0bbea57a474174ee598e1e34ea3de0867d2e3",
+    "physical_state_sha256": "030efad38cef0bf80d66ed7454e31592de1151b23dd4f30b1c69531ea525fec0",
+    "coefficient_count": 3009,
+    "reduced_dimension": 3001,
+    "reduced_basis_sha256": "d0ba3ec1d87c46b81fa62229db8e6904d91111ecc3a839a046dbf2320cba1601",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "energy_unit": "N_mm"
+  },
+  "execution": {
+    "adapter_sha256": "197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63",
+    "execution_entry_sha256": "c59018a2e2498bf2336d402d8476f2d1509f2a7251b272298245fafaf8c8eab0",
+    "execution_parameter_sha256": "4a9515d8b72e558d8f2188e52b41f77cc54f234fde716ca2cee7ab4b24034b14",
+    "original_corrector_sha256": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "original_corrector_ast_sha256": "497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc",
+    "adapted_corrector_ast_sha256": "55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb",
+    "original_line_search_BFGS_constraints_and_gates_unchanged": true,
+    "full_deformed_stability_not_inferred_from_numeric_inverse": true
+  },
+  "iteration": 75,
+  "has_BFGS_inverse": true,
+  "array": {
+    "name": "corrector_resume_cache.npz",
+    "sha256": "8931041643b2b88921465970fa90a0e7e5f9a207c77718696789699f9c211475",
+    "gradient_sha256": "08539e0e367a8d8e587ff46c130f55cc412a2ae7df0261a90a41c3483c42eada",
+    "inverse_sha256": "819e99e32a3fbddc03d07bec12bea6270a3d99d555f0890fa439e1f68d287b17"
+  },
+  "payload_is_actual_iteration_state": true,
+  "original_BFGS_update_and_line_search_unchanged": true,
+  "physical_acceptance_checks_replaced": false
+}
