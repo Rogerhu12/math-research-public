@@ -321,3 +321,6 @@ Astra-larger-199e704e-20261206：R1344剖面在特征前沿作保二jet平滑，
 
 ### 2026-12-06：完整727帽的原方程零周期公有续推
 Astra-larger-199e704e-20261206：四完整源由真实旋转场经边界谐波同伦到a240完整r∈[.018,.295]，内零模自由高程解真实周期，保全部原Darboux格。课题外新增.github/workflows/larger-199e704e-full-rim-mother.yml，SHA钉住公共控制c8a0af与旧帽7fca、固定numpy/scipy；M32/Nθ256满足二次投影Nθ>6M，实际六jet和完整连续格核随工件输出。只保存源，数值场/回执只Actions artifacts；本地帽通过不代表接缝、全闭宏商或公有返回已通过。
+
+### 2026-12-06：单件重复source-prepare中期恢复
+q122准备报告实际rc0且actual_response_executed=false；当前三份同13053B/blob/SHA，两兄弟原件均保留。十源逐SHA核完，原14432B可按JSON紧凑格式精确还原当前件；代理真实重放rc0，根独立核原wait4和响应argv不消费该报告。仅退q122一个别名，1365B恢复说明同commit保存，计划/清单/全部源/数值输入与真实回执均保。

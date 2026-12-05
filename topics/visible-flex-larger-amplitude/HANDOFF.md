@@ -64,6 +64,7 @@
 - d2e5657249b2f1da66706e422ee3ee6c6754130e
 - 77d5127855d0e56a3df987b820e680783bd9ecc5
 - 9cbd870dedc59df31ac0f4b9f8f09ac9af502132
+- 805893369344be7c647498a7baa500ff578d2393
 
 继续每次pull只读规则差异并记号，至少每小时一次；API不算pull。隔离public-publish实际pull --rebase、普通push，NFF立即循环。代理mother-publish另真pull读0e613927b7020b37caca317d80e6a1bd34203e98且双README无变；旧3处交接冲突双方记录全保。
 
@@ -86,4 +87,4 @@ R1324目标8bb6da01458089261021c35f78fbfdc18a8f4dc8ad5a19db40aa565eb49a356a保A�
 
 上列固定2efe及20e3 H保全部旧记录和恢复链。continuation-inputs、唯一小状态、原ZIP/回执在workspace；关键纯文本源另保。/tmp可失，offline/137/满盘只算中断，恢复补真pull。原manual dispatch实403（Resource not accessible by personal access token，runs=[]），不重复无变请求，普通CLI及授权push触发工作流继续。API快照90f93859bd54c26576c07e8b121ba2c4c8417cd5不算pull，恢复后的实际c7e200fba2d48c250d593f1274f5ed576bec9e73已登记。
 
-题<200000000B、H<10KB、open<30KB、MD<100KB；派生数据只Actions artifacts。根15只退已完可复算中期，源参/独立输入/赢家/末态/summary/未知活父保留。七份完整恢复说明均在notes/2026-12-06-199e704e-前缀：run42-intermediate-reports、run43-44-returned-intermediates、run45-returned-intermediates、two-r48-intermediate-domain-reports、r742-intermediate-left-handle-report、old-p-reconnaissance、first-p1-reconnaissance（.md）。最后旧P与P1-v1各单件经原件/资源/消费者/九源参独立核查，r2候选、最终证、头导出及全部源保留。逐结论CLI推，每次真pull核双README并登记完整号，NFF/ref竞争立即rebase重推。
+题<200000000B、H<10KB、open<30KB、MD<100KB；派生数据只Actions artifacts。根15只退已完可复算中期，源参/独立输入/赢家/末态/summary/未知活父保留。八份完整恢复说明均在notes/2026-12-06-199e704e-前缀：run42-intermediate-reports、run43-44-returned-intermediates、run45-returned-intermediates、two-r48-intermediate-domain-reports、r742-intermediate-left-handle-report、old-p-reconnaissance、first-p1-reconnaissance、q122-duplicate-prepare（.md）。最后旧P与P1-v1各单件经原件/资源/消费者/九源参独立核查，r2候选、最终证、头导出及全部源保留。逐结论CLI推，每次真pull核双README并登记完整号，NFF/ref竞争立即rebase重推。
