@@ -2,6 +2,10 @@
 
 ## 最新完整实物与精度范围
 
+- [七波全时弯臂整球](./notes/2026-12-05-47471227516-eight-actual-seven-wave-changes-cut-the-common-tensor-error-and-certify-the-entire-moving-spheres-tube-and-two-displacements.md) 的初径 $\le7.451238$、全时 reach $\ge.758383$，同末两种位移分别 $\ge2.239921$ 与 $.070999$。同一张量的两套独立整网实测误差 $.243993/.244686$，尚待真实空间修正。
+
+- [完整非圆平面纬的独立实物](./notes/2026-12-05-47473113866-a-second-real-broad-section-update-preserves-every-material-circumference-and-reaches-the-transverse-curvature-budget.md) 严格保每时每圈的角系数，测试全张量 $.276227/.276134$；[九相三维与双标签的五个新方向](./notes/2026-12-05-47474716998-nine-complete-worlds-and-two-positive-material-labels-take-three-finite-steps-against-one-common-tensor.md) 在另两全网为 $.855516/.855522$。[比较曲面的有号距离、法夹角和曲率给连续全管](./results/R939-the-signed-distance-to-any-tubular-comparison-surface-transfers-a-full-normal-tube-from-height-angle-and-actual-curvature.md)。
+
 - [两张真非圆直柱及两端弯段的整g、双硬口与全相移返回](notes/R938-two-nonround-cylindrical-inserts-pay-their-central-metric-and-whole-diameter-and-expose-singular-strain-in-the-curved-joins.md) 两选钟整域曲率及双Z未排。真实中央管半径>.6232/.6493；外弯接独网κ198.71/3141.29，六端迹均对，不能作全达标。
 
 - [两个真倾帽的有界空间场共接收七步](notes/R938-bounded-cartesian-shape-steps-reduce-principal-curvature-on-two-displaced-hard-cap-surfaces-inside-certified-diameter-hulls.md) 两套独立整网/薄领与硬六导已回。D严界3.056875/3.055251，独网κ降到7.452225/12.541602，g误差1.264700/.605472，实际双球均仍穿入。
