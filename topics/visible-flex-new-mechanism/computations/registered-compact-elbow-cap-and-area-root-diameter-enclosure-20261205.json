@@ -1,0 +1,30 @@
+{
+  "source_script": "scripts/r938_enclose_the_actual_compact_elbow_area_root_and_polar_norm_on_the_same_initial_sphere.py",
+  "source_git_blob": "ad325813748dd682d9e22c72210d6ee8476b42d8",
+  "dependency_blobs": {
+    "scripts/r938_certify_every_signed_normal_offset_and_the_compact_diameter_of_the_reversed_circular_elbow_sphere.py": "a0f7446aab04ccb08c412902e10463da59b4ec64"
+  },
+  "area_radial": 8192,
+  "area_angular": 96,
+  "root_brackets": [
+    [
+      ".17339",
+      ".17349"
+    ],
+    [
+      ".17325",
+      ".17364"
+    ],
+    [
+      ".1731",
+      ".1738"
+    ],
+    [
+      ".172",
+      ".175"
+    ]
+  ],
+  "diameter_radial": 98304,
+  "cap_radial": 16384,
+  "scope": "Independent compact-end scalar area enclosure and correlated cap/terminal section coordinates for the exact certified movie E=.48129. Reuses all-time curvature, projection and reach from 47463760163. Zero normal cells and zero physical optimizations are repeated."
+}
