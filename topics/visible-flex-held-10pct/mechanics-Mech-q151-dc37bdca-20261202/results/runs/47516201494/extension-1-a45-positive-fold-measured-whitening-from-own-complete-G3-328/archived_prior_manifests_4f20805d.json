@@ -1,0 +1,8 @@
+{
+  "source_commit": "c08c42c1c1ef8cb5955294db2aba008778b94dd2",
+  "retained_current_manifest": "results/runs/47516201494/extension-1-a45-positive-fold-measured-whitening-from-own-complete-G3-328/run.json",
+  "selected_count": 3,
+  "removed_original_bytes": 21574,
+  "tracked_directory_before_bytes": 199741633,
+  "registry_sha256": "e4ac6fce61a7a86063e541af48a89b58c216d5e7854878a85d4fccb5780886e0"
+}

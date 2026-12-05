@@ -5061,6 +5061,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-24-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "2a7b3acca4b703313292d59a2b019052d0fc68a80447ab14b7ed58cedf83b041",
+      "git_blob": "5d5b47ecf764388d1e7ff3634ca328f28b1c33d8",
+      "source_commit": "c08c42c1c1ef8cb5955294db2aba008778b94dd2",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-3-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "c3f93d30e07e82070d567a71128be9d7abbe9baad3755cda36cc3585f8ab5cc6",
@@ -6109,6 +6117,14 @@
       "producer_script": "contact_H060_soft_sync_15_low_search_typed_paths_4f20805d.py"
     },
     {
+      "path": "results/runs/47496293428/extension-1-contact-H080-fixed-free-real30-low-search-and-mapped-file-paths/run.json",
+      "bytes": 17312,
+      "sha256": "7c5a2a7d62c48ba5ce219ac34150ed1aae9a9b5f7c9ff3d68c3b4547eaa10314",
+      "git_blob": "cebe3d3254f6aa42b222e54a6dd49d04f80e2985",
+      "source_commit": "c08c42c1c1ef8cb5955294db2aba008778b94dd2",
+      "producer_script": "contact_H080_fixed_free_30_low_search_typed_paths_4f20805d.py"
+    },
+    {
       "path": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/run.json",
       "bytes": 12292,
       "sha256": "1037c4d7b577a38a5d4b7f97db7ea50dac8c44ed05aab00faf9cf6c112a752cf",
@@ -6235,6 +6251,14 @@
       "git_blob": "93d32dd9b27bc772e0e8bd600d9ca61173f2b86e",
       "source_commit": "fc35aaaf92ed7dc95917b37fb198d022224fa687",
       "producer_script": "receive_a90_M11_original_material_work_and_connected_sections_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47519050884/extension-1-H020-and-D060-read-own-completed-low30-source-tangents-and-spectra/run.json",
+      "bytes": 2833,
+      "sha256": "09626c638f0a33e1f17f748644e2666e99d46736802a9d7281ab17cf96088851",
+      "git_blob": "b3a45d0e1e5be1301947959cd2ec6e75ae3f6291",
+      "source_commit": "c08c42c1c1ef8cb5955294db2aba008778b94dd2",
+      "producer_script": "receive_H020_D060_actual_low30_source_spectra_4f20805d.py"
     }
   ]
 }
