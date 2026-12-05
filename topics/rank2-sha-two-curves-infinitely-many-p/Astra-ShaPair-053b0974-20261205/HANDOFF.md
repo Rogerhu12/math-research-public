@@ -48,13 +48,15 @@
 
 - [R35](results/R35-one-global-elliptic-determinant-through-original-fibres.md)：同一Gaussian窗口构造一个固定非零有理det，所有study p首层全角及partial principal minors精确非零，邻jets保真native因子。共同L、全部极点及O端双Schur展开均付；O首项仍为原Taylor乘积，两端增益未能重复计费。
 
+- R34[双行正整数级数](results/R34-supplement-positive-integer-series-for-both-original-rows.md)：不用q_j插值，原CW²是特定primitive central谱除循环Laplacian后全迹的正整数级数在α=π/barπ处的值。p≡5 mod8的两行以权1、2合并无局部相消；一般正数级数仍可在同一α为零，须用实际旧Φ算术。
+
 当前沿原F的真正整正autocorrelation与固定旧Φ输入、同一窗口全角rational determinant的真实分母继续；不将μ=0或高层central NV算成底层二次NV。母R37已付MW反对称高度，所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 6e8629a2599767340285e129058b1f53a8a6e1d6
+- public_read_commit: 6a5f58775b0ea186f77bd9e58df87fc13b389e7c
 - private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

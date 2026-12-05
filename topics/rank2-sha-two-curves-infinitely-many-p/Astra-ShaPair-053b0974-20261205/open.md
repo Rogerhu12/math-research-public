@@ -225,3 +225,8 @@ R30补篇已把两个固定RR修正化为成对简单有理式，并给整第一
 ## R35：同一个global对象已有，净算术转移仍缺
 
 一个固定H_(A,L/A)现在同时经过全窗口所有原connected fibres；每条局部首jet完整非零并含native矩，所有partial minor已用真实Euler近identity证明。另有同一O端的完整双Schur展开。需证明局部额外深度能够迫某个同一global Schur系数超出其真实高度/分母预算；原首项中的正权Mellin已自带同一个p⁴，不能再计局部的一份。共同L和惯性外素处Vande成本已显式保留，degree上界不可当小height或下界。
+
+
+## R34 正整数原级数
+
+两条原系数可合为同一p-adic正整数级数且p≡5 mod8无平方相消，所有t_j来自实际primitive central spectrum。下一步必须使用这些t_j的固定旧模形式表达或其真实同余；不能用单独正性、逐层非零、unit或指数高度上界。特定α=π/barπ已有正系数线性增长反例，故‘正数不能相消’在p-adic处无效。

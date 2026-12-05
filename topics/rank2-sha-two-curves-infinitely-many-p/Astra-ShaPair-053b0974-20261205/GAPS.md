@@ -1,5 +1,13 @@
 # 原问题的剩余命题
 
+## 跨研究素数仍须支付的输入
+
+对每个充分大的分裂 \(p\)，令 \(F_{d,p}\) 为 R32 的原乘积推送。已刊普通 \(\mu=0\) 对每个固定 \(p\) 给有限的 \(\lambda(F_{d,p})\)，完整 Coleman 比较给 \(\operatorname{ord}_{T=0}F_{d,p}\ge2+\operatorname{corank}\Sha[p^\infty]\)，且二阶系数非零恰对应通常主部有限。故任一行在无穷个研究素数有 \(\lambda\le3\) 就足够，这是充分条件；有限主部本身允许 \(\lambda>3\)。深塔原始字符的单位项、正谱或整向量中出现单位均只发生在该 \(p\) 的某个系数。所缺的是原点二阶系数的跨 \(p\) 非零，或能推广到无穷个 \(p\) 的上述一致度数上界。
+
+R35 在一整个窗口使用同一椭圆有理函数，但新增的整除发生在随 \(p\) 变动的分点及其射流。直接把这些局部项相乘，不能抬高同一个固定标量在各个素数的估值。需给出从这些实际分点到同一个全局系数、行列式或模方程的整传递，并将全极点次数、原分母和无穷处界计入同一非零量。同期 e643 R1 的正下界针对一个膨胀的全 maximal minors 公分母；它既不界定指定 minor，也不排除多个膨胀的联合整像。
+
+Bachmann 的正式 Lean 源仍是 `f4299ce9096c29d65393aec86c31cfbd94ba0ac7`。非 Wieferich 终定理只含底数 \(2\)；母题文献核过的 Fellini–Murty 定理 1.2–1.4 对一般固定代数底数需要数域 abc 或该底数超 Wieferich 素理想有限，均未由本题输入给出。Serre-uniformity R1360/R1883 的三个固定底数仅给必要析取，在不同的三次 CM 残余分支。R10 已证明原两行消去共同 dyadic 常数；即使把底数 \(2\) 推到其乘法依赖数，仍须有保留旧符号和给定局部位的原矩比较。
+
 设 $A_{d,p}=\Sha(E_d/\mathbb Q)[p^\infty]$，$d\in\{137,219\}$，始终取通常 Kummer 局部条件。令 $s_{d,p}=\operatorname{corank}_{\mathbb Z_p}\operatorname{Sel}_{p^\infty}(E_d/\mathbb Q)$。通常正合列及秩二给 $A_{d,p}$ 有限当且仅当 $s_{d,p}=2$。
 
 1. **主命题（未证）**：对每个有限素集 $S$，存在 $p\notin S$ 和 $d\in\{137,219\}$ 使 $s_{d,p}=2$。
@@ -256,3 +264,6 @@ Hsieh已刊ThA/6.5假ordinary、自对偶、正号、p∤D_F；两原曲全满�
 ## R35：共同函数与局部块的对账
 
 Gaussian A球在全窗p为unit且覆盖每个μ₄类；取B=L/A使每个partial块为对应principal compression。原Euler谱以真dbarλu_*L相位归一，identity项来自α=1，余operator norm≤ζ_Q(i)(2)−1<1，故exact jet非零。每遗漏w个native层至少增阶w(w+1)/2；9q+t≤p时全部h!为unit。全entrywise极点度是D L²(ΣNa)(Σ1/Na)，不能用一个permutation的O(M³)替代。O处z/L使L代数消去，但V(x)V(x⁻¹)在所选惰ℓ有−4m₀²(q−1)+O(m₀q²)真估值；除它后首项正是原Taylor乘积。局部点不同，尚无从其额外深度到一个global系数的正净界。
+
+
+R34级数的t_j整性由primitive trace=p^(j−2)B_d²barπ^(2j)(p b_j−b_(j−1))，p外由δχ仅支撑p，逐项皆实际原谱。多层telescope严格保α^(j−2)与barπ⁴。双行原平方的无相消仅把同时零编码为一值，未证明该值非零。

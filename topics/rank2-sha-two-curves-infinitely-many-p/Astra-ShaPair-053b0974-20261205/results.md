@@ -113,3 +113,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R35](results/R35-one-global-elliptic-determinant-through-original-fibres.md)：单一H_(A,L/A)(P)=det(D^Jf)([a_iL/a_j]P)覆盖整个p窗口。Gaussian球各μ₄类+q个外素数倍无需移动模素数分布即全覆盖；实际Euler核经合法column inversion为I+E、||E||<1，所有matching partial minors非零，exact confluent首jet含q个原M(r)，邻jet的缺层成本三角增长。真实entrywise极点界含L²；O端除显式Vande后全系数为双Schur和，首项恰原Taylor乘积。精确表明局部满角因子与O首项不是可重复收费的独立p⁴，未证跨p盈余。
+
+
+- R34[双行正整数级数补篇](results/R34-supplement-positive-integer-series-for-both-original-rows.md)：H=F/T²、D=HιH给t_(d,p,j)=16B_d²p²Σ_(condχ=p^j)JχJχ⁻¹/δχ²∈Z_≥0，固定p高层严格正。真Fourier正交得B_d²barπ⁴H(0)²=−Σ_(j≥2)(π/barπ)^(j−2)t_j，截到m误差p^(m−1)，没有任意q_j。H(0)∈Qp；p≡5 mod8以t137+2t219合并，估值恰2min v(BH)。真实高层系数≪p^(5j−2)；给同α下正整数线性增长级数为零的准确例子，故仍需这些specific central-products的额外算术。
