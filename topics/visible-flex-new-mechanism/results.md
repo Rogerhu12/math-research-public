@@ -262,3 +262,5 @@
 
 - [Eight complete spindle pose returns and one constrained physical update](notes/2026-12-05-47535230662-two-global-spindle-tensor-steps-shorten-the-cap-return-error-and-a-constrained-physical-step-has-mixed-held-results.md). Maximal training position mismatch falls from 6.2554 to 5.9349; independent metric and rolling observations are mixed.
 - [At most two Euclidean classes of projected Hopf tori on one marked metric](results/R939-a-fixed-marked-torus-metric-has-at-most-two-euclidean-classes-of-mobius-images-of-spherical-hopf-tori.md). The spherical height, fibre direction and remaining complex phase recover the embedding up to ambient rigid motion.
+
+- [Finite curvature and both rolling balls for a spatial change along one fixed direction](results/R939-one-fixed-spatial-direction-gives-affine-finite-curvature-and-two-sided-ball-cones-for-an-entire-changing-surface.md) gives affine, first-variation-tight matrix tests for arbitrary material scalar fields and the exact vertical-speed curvature pencils for a common height profile. (`ab379ba6`)
