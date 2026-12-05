@@ -250,3 +250,7 @@
 - [Six independent analytic shoulder evolutions resolve the registered angular two-jets of the entire moving hard family.](notes/2026-12-05-47484500906-three-analytic-moving-waists-develop-to-the-complete-registered-negative-shoulders-with-sub-micrometre-angular-second-derivative-agreement.md)
 
 - [47484578519：完整张量两伴随与真实FD一致，但均匀误差挡住大幅Cartesian步](notes/2026-12-05-47484578519-two-full-tensor-adjoints-pass-physical-differences-but-uniform-metric-error-blocks-the-large-cartesian-steps.md)；0043c230/2801b6bc；3新方向23幅，2小幅取，完整同g/管仍开。
+
+- [Joint three-time fits and a physical chart reversal on the narrower initial spindle.](notes/2026-12-05-47485483708-a-narrower-initial-spindle-clears-the-hard-slab-obstruction-but-the-mixed-cartesian-bridge-reverses-its-height-and-bearing-chart.md)
+
+- [The two additional interior-time analytic waists and their complete hard spatial fields.](notes/2026-12-05-47485790029-the-quarter-and-three-quarter-moving-waists-have-independent-complete-native-shoulders-and-registered-polar-disks.md)
