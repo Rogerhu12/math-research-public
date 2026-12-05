@@ -1,0 +1,15 @@
+{
+  "role": "saddle",
+  "source": "e759338e93097212de42fd7b09999f7321160a7bae380f39d01dac0ef62e7612",
+  "source_entries": 2145,
+  "G5_completed": 124,
+  "G5_total": 556,
+  "actual_state": {
+    "sha256": "58589d1a2aee587bc2802b10d432c1ad885b245757623cf107e032044ca68de5",
+    "status": "assembling_source_section",
+    "C_mm": 6.0368775493192715,
+    "h_mm": 0.0019089911941051888,
+    "x_sha256": "4af70b63d1f512bf98679256d165cc2b2402c82a9da27b72924b1867cb0793be",
+    "checkpoint_sha256": "f6f7c9141ea8b7564869112ed75055601b00a430f6a9bc881ae205b250ce2122"
+  }
+}
