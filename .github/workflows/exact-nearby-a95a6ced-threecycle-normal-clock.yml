@@ -1,4 +1,4 @@
-name: Guarded first angular field and three logarithmic-clock derivatives
+name: New physical mass Jacobian observables on saved guarded field slabs
 on:
   push:
     branches: [main]
@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   enclose:
     runs-on: ubuntu-24.04
@@ -27,26 +28,23 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-field.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-clock-derivative-feet.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-physical-first-residual.mjs
-      - name: Continuous field and observations
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-mass-derivative-feet.mjs
+      - name: Read the existing first-field enclosure
+        uses: actions/download-artifact@v4
+        with:
+          name: guarded-first-${{ matrix.label }}
+          run-id: 47473190218
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/guarded-first
+      - name: Integrate the new material-mass derivative
         working-directory: topics/visible-flex-exact-nearby/notes
         env:
           GUARDED_P: ${{ matrix.p }}
           GUARDED_RADIUS: ${{ matrix.radius }}
           FIRST: ${{ matrix.first }}
           GUARDED_ROWS: ${{ runner.temp }}/guarded-rows.json
-          FIRST_ROWS: ${{ runner.temp }}/first-rows.json
+          FIRST_ROWS: ${{ runner.temp }}/guarded-first/first-rows.json
         run: |
           node --version
-          sha256sum 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,threecycle-clock-field,guarded-clock-derivative-feet,guarded-physical-first-residual}.mjs
-          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-physical-first-residual.mjs 2048 4096
-          sha256sum "$FIRST_ROWS"
-          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-clock-derivative-feet.mjs 2048 4096
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: guarded-first-${{ matrix.label }}
-          path: ${{ runner.temp }}/first-rows.json
-          if-no-files-found: warn
-          retention-days: 14
+          sha256sum "$FIRST_ROWS" 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,threecycle-clock-field,guarded-mass-derivative-feet}.mjs
+          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-mass-derivative-feet.mjs 2048 4096
