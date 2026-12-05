@@ -1,0 +1,198 @@
+name: Complete material spectral models and physical normal loads for one fixed initial spindle
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-one-fixed-initial-spindle-complete-material-spectral-loads-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-one-fixed-initial-spindle-full-material-spectral-models-and-both-actual-normal-loads.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  full-material:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 115
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-one-fixed-initial-spindle-full-material-spectral-models-and-both-actual-normal-loads.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_and_retain_complete_spectral_material_models_and_both_physical_normal_loads_on_one_fixed_initial_whole_time_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_a_registered_negative_shoulder_and_positive_spindle_as_one_closed_trial_position.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_both_complete_native_resolutions_of_the_larger_relief_waist_and_save_all_registered_shoulder_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r939_develop_two_genuinely_widened_negative_shoulders_and_join_them_to_the_same_polar_caps_by_one_complete_spatial_field.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_all_six_cartesian_derivatives_of_the_widened_shoulders_by_two_exact_periodic_integrals_in_original_material_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_the_entire_registered_annulus_and_both_polar_disks_through_three_genuinely_different_waists.py
+            /topics/visible-flex-new-mechanism/scripts/r939_develop_the_analytic_support_waist_and_bending_spherical_caps_and_read_all_original_material_derivatives_on_the_entire_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_native_negative_shoulders_and_complete_spherical_spindles_on_true_horizontal_normal_angle_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r939_vary_the_constant_height_support_and_both_material_coordinates_of_five_analytically_joined_polar_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_positive_minkowski_sections_of_the_inner_parallel_body_under_a_single_upper_turning_bound.py
+            /topics/visible-flex-new-mechanism/scripts/r939_construct_two_real_inner_parallel_donor_sections_and_restore_the_outer_surface_and_its_original_material_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r939_transform_all_six_horizontal_support_traces_between_a_physical_surface_and_its_rolling_center_at_the_true_offset_height.py
+            /topics/visible-flex-new-mechanism/scripts/r939_build_five_physical_polar_spheres_from_their_two_true_inner_center_collars_and_measure_the_actual_outer_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_each_spatial_normal_of_the_inner_center_bridge_by_integrating_a_one_sided_signed_turn_between_its_two_actual_donors.py
+            /topics/visible-flex-new-mechanism/scripts/r939_register_a_complete_spatial_metric_to_a_fixed_induced_metric_by_positive_sparse_two_dimensional_spline_flows.py
+            /topics/visible-flex-new-mechanism/scripts/r939_join_two_new_spindle_heights_to_the_widening_shoulders_by_multiple_convex_center_sections_with_independent_curvature_jumps.py
+            /topics/visible-flex-new-mechanism/scripts/r939_compare_the_two_actual_medial_center_spheres_by_their_complete_registered_annular_areas_and_shortest_hard_label_chains.py
+            /topics/visible-flex-new-mechanism/scripts/r939_select_new_polar_heights_by_both_actual_mirror_paths_and_two_annular_areas_then_move_all_five_spatial_fields_against_one_true_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_construct_an_enlarged_final_round_receiver_and_a_new_initial_nonround_receiver_on_the_same_intrinsic_disk_with_guarded_physical_center_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_outer_height_and_bearing_by_two_ordered_inverses_and_differentiate_the_same_cartesian_jets_in_both_material_and_shape_variables.py
+            /topics/visible-flex-new-mechanism/scripts/r939_repair_horizontal_convexity_and_upper_rolling_center_turns_on_the_actual_integrated_slope_surface_with_clamped_global_spatial_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_every_normal_angle_between_two_new_true_rolling_center_cuts_by_ordered_bounded_vertical_normal_components_and_one_periodic_support.py
+            /topics/visible-flex-new-mechanism/scripts/r939_compare_five_enlarged_spindle_receivers_on_true_outer_height_and_bearing_and_jointly_move_the_spatial_and_material_tensors.py
+            /topics/visible-flex-new-mechanism/scripts/r939_select_receiver_dimensions_by_all_five_real_support_displacements_then_fit_ordered_spatial_worlds_and_their_two_material_coordinates_to_the_initial_immersion.py
+            /topics/visible-flex-new-mechanism/scripts/r939_register_actual_outer_material_points_close_to_both_true_open_rims_by_a_graded_clamped_cubic_angular_field.py
+            /topics/visible-flex-new-mechanism/scripts/r939_read_the_actual_outer_rolling_surface_directly_at_degenerate_center_sections_and_register_every_regular_outer_bearing.py
+            /topics/visible-flex-new-mechanism/scripts/r939_linearize_the_complete_outer_material_tensors_the_total_physical_area_and_both_registered_mirror_lengths_of_the_moving_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_all_five_restored_ordered_slope_worlds_and_both_outer_material_labels_against_their_moving_true_initial_tensor_and_actual_principal_bends.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_the_actual_registered_outer_mirror_lengths_and_every_support_displacement_with_a_decreasing_tilt_between_two_admissible_normal_slope_envelopes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_select_the_true_hard_shoulder_cut_and_receiver_together_from_two_opposite_physical_length_intersections_and_construct_their_meridians_at_the_actual_outer_height.py
+            /topics/visible-flex-new-mechanism/scripts/r939_build_strictly_convex_horizontal_sections_with_two_prescribed_rolling_center_meridians_by_normalizing_both_true_donors_and_varying_their_minkowski_weights.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_both_physical_principal_bend_signs_and_the_entire_radius_on_positive_normalized_horizontal_sections_with_two_realized_outer_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_the_actual_two_mirror_curves_inside_a_physical_diameter_budget_while_preserving_both_registered_outer_arclength_equalities.py
+            /topics/visible-flex-new-mechanism/scripts/r939_realize_five_positive_outer_height_supports_after_the_two_true_mirror_arcs_and_the_initial_diameter_move_together_then_update_the_material_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_match_positive_material_meridian_speeds_by_two_cumulative_integrals_on_whole_open_collars_and_differentiate_the_actual_diffeomorphism_twice.py
+            /topics/visible-flex-new-mechanism/scripts/r939_compose_two_positive_whole_meridian_mass_maps_with_the_saved_material_registration_and_its_complete_bounded_physical_shape_derivative.py
+            /topics/visible-flex-new-mechanism/scripts/r939_choose_two_physical_area_directions_inside_both_support_curvature_pencils_and_integrate_the_actual_annular_area_until_the_mirror_preserving_root_closes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_match_the_true_annular_areas_of_five_spatial_bridges_in_two_positive_cumulative_coordinates_and_differentiate_the_remaining_angular_shear_twice.py
+            /topics/visible-flex-new-mechanism/scripts/r939_transport_the_registered_lengths_of_every_true_meridian_then_move_five_physical_supports_both_material_coordinates_and_the_same_initial_induced_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_the_five_physical_bridge_areas_in_two_actual_curvature_budgets_and_register_the_accepted_surfaces_by_full_positive_area_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r939_optimize_full_two_dimensional_material_tensors_on_five_unchanged_area_shaped_bridges_by_globally_positive_spline_compositions.py
+            /topics/visible-flex-new-mechanism/scripts/r939_apply_a_genuine_height_dependent_rotation_and_linear_horizontal_deformation_to_the_registered_spindle_sphere_with_all_cartesian_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_shape_changes_and_a_nonzero_rotation_of_the_true_upper_cap_on_four_registered_spheres_with_a_fixed_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_rebuild_the_lower_focal_layer_from_the_true_extended_negative_shoulder_and_a_positive_blend_of_complete_horizontal_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r939_compare_true_initial_annular_dirichlet_energies_under_the_simultaneous_hard_circle_rotations_forced_by_two_spatial_mirrors.py
+            /topics/visible-flex-new-mechanism/scripts/r939_release_the_artificial_lower_donor_stopping_distance_while_preserving_both_real_meridians_and_the_full_material_registration.py
+            /topics/visible-flex-new-mechanism/scripts/r939_differentiate_both_annular_dirichlet_energy_bounds_on_a_genuinely_rotated_spindle_and_localize_their_physical_stress.py
+            /topics/visible-flex-new-mechanism/scripts/r939_apply_registered_shape_steps_to_both_direct_boundary_energy_ratios_with_true_material_and_principal_curvature_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r939_redistribute_the_positive_polar_curvature_of_actual_spindle_sections_at_fixed_physical_bearings_for_both_boundary_energy_stresses.py
+            /topics/visible-flex-new-mechanism/scripts/r939_evaluate_both_curvature_signs_the_common_material_metric_and_the_two_optimized_boundary_ratios_after_a_real_polar_section_change.py
+            /topics/visible-flex-new-mechanism/scripts/r939_limit_new_positive_polar_support_steps_by_the_registrations_curvatures_and_both_moving_ball_contacts_of_the_same_rotated_bridges.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_the_exact_world_positions_tangents_and_mass_on_both_dirichlet_meshes_of_the_five_released_spindles.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_the_four_terminal_spindle_bridges_by_independent_angular_curvature_fields_while_comparing_to_the_true_initial_surface_on_both_registered_meshes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_both_the_true_area_and_scalar_capacity_by_two_physical_vertical_speed_profiles_that_translate_the_actual_upper_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r939_apply_the_positive_polar_gauge_diameter_bound_to_an_actual_cartesian_six_jet_before_releasing_the_upper_spindle_height.py
+            /topics/visible-flex-new-mechanism/scripts/r939_translate_each_true_spindle_cap_to_match_the_area_and_modulus_of_the_initial_bridge_and_recheck_the_whole_registered_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r939_control_a_true_three_component_ambient_deformation_on_the_spindle_by_a_compact_height_and_bearing_spline_and_its_global_differential.py
+            /topics/visible-flex-new-mechanism/scripts/r939_compute_the_registered_dirichlet_and_area_stresses_of_an_integrable_spatial_displacement_and_the_full_two_label_metric_derivative.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_the_whole_curvature_redistributed_spindle_bridge_at_arbitrary_material_points_through_the_true_cap_height_change.py
+            /topics/visible-flex-new-mechanism/scripts/r939_select_joint_cartesian_and_material_changes_by_both_physical_curvatures_two_rolling_balls_and_both_hard_energy_orders.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_the_cartesian_spindle_movie_and_evaluate_a_common_material_cap_phase_on_its_initial_induced_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_one_area_equation_while_varying_the_complete_spindle_cap_and_measure_the_actual_capacity_derivative_on_the_same_area_level.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_the_complete_marked_spindle_cap_anisotropy_by_a_globally_invertible_triangular_map_of_space_and_differentiate_its_full_two_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r939_deform_the_actual_initial_spindle_inside_its_exact_diameter_ball_and_take_both_registered_metric_and_boundary_energy_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r939_select_a_joint_physical_change_of_the_diameter_bounded_reference_and_the_terminal_disk_from_every_marked_spindle_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r939_couple_the_true_diameter_bounded_initial_world_to_the_accepted_nonround_terminal_spindle_and_measure_all_five_marked_tensors.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_the_five_physical_spindles_at_arbitrary_common_material_points_with_the_polar_change_and_the_moving_reference_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_one_actual_bounded_spindle_for_the_whole_time_interval_and_screen_both_hard_rims_before_selecting_the_cap_lift.py
+            /topics/visible-flex-new-mechanism/scripts/r939_positive_cylindrical_material_maps_and_exact_spectral_chain_rules_on_any_retained_true_two_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r939_build_spectral_support_planes_for_true_full_material_refinement_on_retained_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r939_transport_a_saved_complete_spindle_movie_to_a_new_rim_height_without_reevaluating_the_underlying_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_just_the_bounded_initial_spindle_and_its_original_material_registration_from_ten_retained_arrays.py
+            /topics/visible-flex-new-mechanism/computations/20261205-one-fixed-initial-spindle-full-material-spectral-models-and-both-actual-normal-loads.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify every source and restore only ten actual initial members and the retained movie two-jets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=Path(os.environ['CONFIG']).read_bytes()
+          def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert gitsha(raw)=='4a87c432ed4da0a0a540d2a9300f0c87302699f7'
+          cfg=json.loads(raw);repo=os.environ['GITHUB_REPOSITORY']
+          counts=dict(checkout_sources=0,retrieved_pinned_blobs=0,retained_members=0)
+          for name,expected in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              p=project/name;data=p.read_bytes() if p.exists() else b''
+              if gitsha(data)!=expected:
+                  for attempt in range(6):
+                      response=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+expected],capture_output=True)
+                      if response.returncode==0:
+                          data=base64.b64decode(json.loads(response.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed: '+name)
+                      time.sleep(min(32,2**attempt))
+                  p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+                  counts['retrieved_pinned_blobs']+=1
+              else:counts['checkout_sources']+=1
+              assert gitsha(data)==expected,name
+              compile(data,name,'exec')
+          folder=Path(os.environ['RUNNER_TEMP'])/'single-initial-retained';folder.mkdir(exist_ok=True)
+          for meta in cfg['restore']:
+              archive=folder.parent/(str(meta['id'])+'.zip')
+              for attempt in range(6):
+                  with archive.open('wb') as dest:
+                      response=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=dest)
+                  if response.returncode==0:break
+                  if attempt==5:raise RuntimeError('Pinned artifact retrieval failed: '+str(meta['id']))
+                  time.sleep(min(32,2**attempt))
+              with archive.open('rb') as stream:
+                  assert archive.stat().st_size==meta['bytes'] and hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(archive) as z:
+                  members={}
+                  for m in z.infolist():
+                      if not m.is_dir():members.setdefault(Path(m.filename).name,[]).append(m)
+                  for rec in meta['files']:
+                      matches=members.get(rec['name'],[]);assert len(matches)==1,rec['name']
+                      data=z.read(matches[0])
+                      assert len(data)==rec['bytes'] and hashlib.sha256(data).hexdigest()==rec['sha256'],rec['name']
+                      target=folder/rec.get('destination',rec['name'])
+                      if target.exists():assert target.read_bytes()==data
+                      else:target.write_bytes(data)
+                      counts['retained_members']+=1
+              archive.unlink()
+          assert counts['retained_members']==31
+          print('SINGLE_INITIAL_RESTORED',json.dumps(dict(**counts,actual_initial_members=10,
+              retained_reference_six_jets=2,retained_movie_six_jets=18,retained_definition=1,
+              old_path_banks=0,old_pose_selections=0,old_physical_fits=0)),flush=True)
+          PY
+      - name: Install fixed numerical dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve the complete material models and retain both actual physical loads
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          cfg=Path(os.environ['CONFIG']);doc=json.loads(cfg.read_bytes());out=Path('single-initial-material');out.mkdir(exist_ok=True)
+          start=time.perf_counter_ns()
+          command=[sys.executable,str(Path(os.environ['PROJECT'])/doc['source_script']),
+              '--config',str(cfg),'--input',str(Path(os.environ['RUNNER_TEMP'])/'single-initial-retained'),'--out',str(out)]
+          try:rc=subprocess.call(command,timeout=105*60)
+          except subprocess.TimeoutExpired:rc=124
+          row=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=doc['source_git_blob'],configuration_blob='4a87c432ed4da0a0a540d2a9300f0c87302699f7',status=rc,
+              outer_wall_ns=time.perf_counter_ns()-start)
+          path=out/'summary.json'
+          if path.exists():
+              raw=path.read_bytes();summary=json.loads(raw)
+              row.update(summary_sha256=hashlib.sha256(raw).hexdigest(),summary_bytes=len(raw),
+                  scientific_status=summary['status'],counts=summary.get('counts',{}))
+          (out/'receipt.json').write_text(json.dumps(row)+'\n')
+          print('SINGLE_INITIAL_RECEIPT',json.dumps(row),flush=True)
+          sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: single-initial-material-full-spectral-loads-${{ github.run_id }}-${{ github.run_attempt }}
+          path: single-initial-material/
+          if-no-files-found: warn
+          retention-days: 30
