@@ -4,6 +4,7 @@ import numpy as np
 from scipy import sparse
 from scipy.interpolate import BSpline
 from scipy.optimize import linprog
+from scipy.spatial import cKDTree
 import r939_move_five_actual_rolling_center_surfaces_and_their_material_coordinates_against_the_same_initial_metric_and_both_signed_focal_radii as geom
 import r939_recover_the_outer_parallel_and_its_exact_material_two_jet_by_two_bracketed_physical_inversions_with_local_convergence as recover
 
@@ -73,10 +74,23 @@ def material_rows(W,P,r):
     col[1:,:,:2]=S[1:3,:,:2,None]*ratio[None,:,None,:]+X[None,:,:2,None]*d[:,:,None,:]
     return col,z,t
 
+def signed_ball_targets(W,hard,r):
+    F=W.reshape(6,-1,3);N=np.cross(F[2],F[1]);N/=np.linalg.norm(N,axis=1)[:,None]
+    nv=len(N);X=np.vstack([F[0],hard[0]]);NX=np.vstack([N,hard[1]]);nt=len(X);mirror=np.array([1.,1.,-1.])
+    X=np.vstack([X,X*mirror]);NX=np.vstack([NX,NX*mirror]);tree=cKDTree(X);out=[]
+    for sign in (-1.,1.):
+        _,ix=tree.query(X+sign*r*NX,k=12);i=np.repeat(np.arange(len(X)),12);j=ix.ravel()
+        v=X[j]-X[i];d2=np.sum(v*v,axis=1);ok=(d2>.022**2)&((i%nt<nv)|(j%nt<nv))
+        vv=2*sign*r*np.einsum('na,na->n',NX[i[ok]],v[ok])/d2[ok]
+        out.extend(1-vv[np.argsort(vv)[-min(len(vv),108):]])
+    return np.array(out)
+
 def solve(P,H,z,t,W,hard,r0,r,budget,slab,turns,field_limit):
     # All controls are physical h_zz before the two exact integrations.
     D=P.rows(z,t);p=H[1];aa=np.hypot(1.,p);B=1/(r0+r)
     col,_,_=material_rows(W,P,r0);b,sl=geom.ordered(W,col,hard,r)
+    raw_sl=signed_ball_targets(W,hard,r)
+    if not np.allclose(sl,np.maximum(0.,raw_sl),atol=3e-10):raise ArithmeticError('The normalized contact witnesses differ')
     dG=geom.labels.var.physical_gram(W,col);G=np.linalg.cholesky(W[1:3].reshape(2,-1,3).transpose(1,0,2)@W[1:3].reshape(2,-1,3).transpose(1,2,0))
     inv=np.linalg.inv(G);strain=np.einsum('nij,njkd,nlk->nild',inv,dG,inv,optimize=True)
     trace=[];solution=None;active=np.arange(len(z))%3==0
@@ -85,32 +99,33 @@ def solve(P,H,z,t,W,hard,r0,r,budget,slab,turns,field_limit):
         pre=p if solution is None else p+D[1]@solution
         f=np.hypot(1.,pre);slope=3*pre*f
         M=[];rhs=[]
-        def put(A,u,tail=(0.,0.,0.)):
+        def put(A,u,tail=(0.,0.,0.,0.,0.)):
             v=sparse.csr_matrix(A);m=v.shape[0]
-            M.append(sparse.hstack((v,sparse.csr_matrix(np.broadcast_to(tail,(m,3)))),format='csr'));rhs.append(np.broadcast_to(u,(m,)))
+            M.append(sparse.hstack((v,sparse.csr_matrix(np.broadcast_to(tail,(m,5)))),format='csr'));rhs.append(np.broadcast_to(u,(m,)))
         # Tangent to the convex (1+p^2)^(3/2). A nonzero first slack is stored explicitly.
         cut=D[2]-B*sparse.diags(slope)@D[1];lim=B*(f**3+slope*(p-pre))-H[2]-.002*f**3
         # Scale by the original a^3 so the first objective has acceleration units.
         sc=sparse.diags(aa[active]**-3)
-        put(sc@cut[active],lim[active]/aa[active]**3,(-1.,0.,0.))
+        put(sc@cut[active],lim[active]/aa[active]**3,(-1.,0.,0.,0.,0.))
         put(-D[5],H[5]-.0012)
-        put(D[0],np.sqrt((budget-r0)**2-z*z)-H[0],(0.,-1.,0.))
+        put(D[0],np.sqrt((budget-r0)**2-z*z)-H[0],(0.,-1.,0.,0.,0.))
         axis=abs(t-np.pi/2)<1e-9
-        if axis.any():put(D[0][axis],slab-r0-H[0,axis],(0.,-1.,0.))
+        if axis.any():put(D[0][axis],slab-r0-H[0,axis],(0.,-1.,0.,0.,0.))
         # The two displacement gradients are constrained on the whole working layout.
         for sign in (-1.,1.):
             put(sign*D[0],.012);put(sign*D[1],.14);put(sign*D[3],.045)
-        put(b,sl+.00002)
+        put(b,raw_sl+.000002,(0.,0.,0.,-1.,0.))
+        for sign in (-1.,1.):put(sign*sparse.eye(P.size),np.zeros(P.size),(0.,0.,0.,0.,-1.))
         for (i,k,tol) in ((0,0,field_limit),(1,1,field_limit),(0,1,.7*field_limit)):
-            for sign in (-1.,1.):put(sign*strain[:,i,k],tol,(0.,0.,-1.))
+            for sign in (-1.,1.):put(sign*strain[:,i,k],tol,(0.,0.,-1.,0.,0.))
         mat=sparse.vstack(M,format='csr')
-        sol=linprog(np.r_[np.zeros(P.size),1.,120.,.12],A_ub=mat,b_ub=np.concatenate(rhs),
-                    bounds=[(-6.,6.)]*P.size+[(0,None)]*3,method='highs-ipm')
+        sol=linprog(np.r_[np.zeros(P.size),1.,120.,.12,4.,.00025],A_ub=mat,b_ub=np.concatenate(rhs),
+                    bounds=[(-6.,6.)]*P.size+[(0,None)]*5,method='highs-ipm')
         if not sol.success:
             if solution is None:raise ArithmeticError(sol.message)
             break
         new=sol.x[:P.size];V=H+np.stack([d@new for d in D]);acc=V[2]/np.hypot(1.,V[1])**3
-        trace.append(dict(iteration=j,active=int(active.sum()),slacks=sol.x[-3:].tolist(),true_peak_qz=float(acc.max()),rho_min=float(V[5].min()),
+        trace.append(dict(iteration=j,active=int(active.sum()),slacks=sol.x[-5:].tolist(),true_peak_qz=float(acc.max()),rho_min=float(V[5].min()),
             maximum_support_change=float(abs(D[0]@new).max()),maximum_height_slope_change=float(abs(D[1]@new).max())))
         if solution is None or acc.max()<best:solution=new;best=float(acc.max())
         # Exchange the genuinely bad points from the full layout and relinearize the slope.
