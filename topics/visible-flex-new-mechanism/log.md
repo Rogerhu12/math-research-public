@@ -196,3 +196,6 @@ root475227九体24层/480迭代实际返：工作2.3885→.9397，独网却3.274
 前H完整保f2b02833/603d79db；下一用475216八个真改A2与原actual I0，按每knot格覆盖新网和实际谱峰LP继续。Native111已rerun，所有完成标准仍未满足。
 
 2026-12-05 13:50 UTC — global：47526419137/J145693852603，四已存真场5138对、8129中帧位置查询、0原source重算；指定物料四位置窗1673641/2³⁰内排1ppm。主8c3dbf4c/blobc5454fe1，art15935830175。
+
+按根§2新增必要科学workflow .github/workflows/visible-r939-covered-repaired-material-spectral-models-20261205.yml，553d522a触发47527065421；A2真物/原初g、每真knot格覆盖、2完整谱层、3独网，完整矩阵/新六迹全存。
+Native111双真实pull13:42:32，四文件同、QUEUE本会话进行中，push57316a4d；下次先排14:10，绝限14:42:32。
