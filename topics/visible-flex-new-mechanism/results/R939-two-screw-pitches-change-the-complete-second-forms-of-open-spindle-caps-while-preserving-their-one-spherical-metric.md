@@ -1,0 +1,41 @@
+# A screw pitch changes the second form of an entire marked spherical spindle cap
+
+Let the material point be a unit sphere vector ω after any one fixed rotation of the complete marked cap. In the hemisphere under consideration put \(x=\arcsin\omega_1,\ v=\operatorname{atan2}(\omega_2,\omega_3)\). The marked metric is \(S^2dx^2+S^2\cos^2x\,dv^2\). Let \(h>0\), \(\kappa=1/h\), and let \(p\) be a length. Set \(A=S\cos x,\ r=\sqrt{A^2-p^2}/\kappa,\ j=\sqrt{S^2-r'^2}\). Assume \(A>|p|,\ j>0\) on an interval containing all values of \(x\) and zero. Define primitives vanishing at zero by
+\[
+ Z'=\frac{\kappa rj}{A},\qquad
+ \varphi'=-\frac{pZ'}{\kappa r^2}.
+\]
+The map on the marked cap is
+\[
+ Y(x,v)=(Z(x)+pv,\ r(x)\sin(\kappa v+\varphi(x)),\
+                r(x)\cos(\kappa v+\varphi(x))-r(0)).
+\]
+These formulas give a smooth family for any smooth motions of \(h,p\) in the strict parameter domain. Subtract the image of the actual material pole and apply any single spatial rigid motion to prescribe both its position and its oriented tangent frame. These operations preserve the same metric on the full disk. At zero pitch the resulting formula recovers the original meridian integral \(Z(x)=S\int_0^x\sqrt{1-h^2\sin^2s}\,ds\).
+
+Indeed the squared speed in \(v\) is \(p^2+\kappa^2r^2=A^2\), the cross term is \(pZ'+\kappa r^2\varphi'=0\), and the squared speed in \(x\) is \(r'^2+Z'^2(1+p^2/(\kappa^2r^2))=S^2\). If all azimuth values \(\kappa v+\varphi(x)\) of this disk lie inside one interval of length less than \(2\pi\), the disk is embedded. Equality of two position vectors first gives equality of the azimuths in this branch. Subtract \(p/\kappa\) times that common azimuth from their axial positions. The resulting scalar \(Z-p\varphi/\kappa\) has strictly positive derivative. This recovers \(x\) and then \(v\). The proof also applies to the compact disk with its boundary.
+
+Let \(a\) be the positive axial direction and \(e_r,e_\theta\) the radial and increasing-azimuth directions about the screw axis. With the unit normal of positive radial component,
+\[
+ N=\frac jS e_r+\frac{p r'}{SA}e_\theta-\frac{\kappa r r'}{SA}a.
+\]
+In the same oriented transverse material frame \((\partial_x/S,\partial_v/A)\), the second fundamental form has entries
+\[
+ b_{22}=-\frac{\kappa^2 rj}{SA^2},\qquad
+ b_{12}=\frac{\kappa p}{A^2},\qquad
+ b_{11}=\frac{S^{-2}+b_{12}^2}{b_{22}}.
+\]
+The first two equalities follow by projecting \(Y_{vv}\) and \(Y_{xv}\). The third follows from the Gauss identity for the displayed spherical metric. In particular a nonzero pitch changes the marked second form after aligning the tangent frames and the material poles. This releases a mixed component kept zero by all earlier variations of \(h\) in these coordinates. The two ends of the closed physical trial can use different pitches.
+
+For implementation write \(d=\cos^2 x,\ l=p/S\). The absolute trace satisfies
+\[
+ S|\operatorname{tr} b|=\frac{1+h^2(2d-1)}
+ {h\sqrt{d-l^2-h^2d(1-d)}}.
+\]
+The numerator is positive on the regular domain, since the trace has the sign of \(b_{22}\) and \(\det b=S^{-2}\). For \(B\ge1/S\), both unsigned principal curvatures are at most \(B\) exactly when the displayed quotient is at most \(SB+1/(SB)\). Rational outer boxes in \(h,d,|l|\) therefore give whole-disk bounds without differentiating a numerical primitive. If the entire marked cap lies at spherical angle at most \(a_0<\pi/2\) from the local material origin then \(|x|,|v|\le a_0\). The estimate \(Z'\le S\) yields
+\[
+ |\kappa v+\varphi(x)|\le
+ a_0\kappa_{\max}(1+|l|_{\max}/(d_{\min}-|l|_{\max}^2)).
+\]
+A bound strictly below \(\pi\) certifies the required azimuth branch.
+
+The result covers the two actual open disks and their prescribed material fields. The free region joining the disks must separately meet the metric and global thickness requirements. The nonzero pitch formula uses a single branch of \(v\) through each disk; on a parameter annulus wrapping the screw axis a complete turn would advance the axial position.
