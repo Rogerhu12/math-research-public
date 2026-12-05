@@ -558,3 +558,8 @@ I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordina
 ### R73 的单一四向算子
 
 四向D在inert p通过两对平方及i使非主共振全部消去；J的有效极阶恰三，原Hodge首壳消零有R72供给。四向joint group全tame的加权无限供给已由旧四元计数短证。对ordinary p，该anisotropy不成立，可能新增共振；对其余inert p，可能多个tame主块。还不能用单scalar D的height或J_n/conj(J_n)的height，推真实affine coefficient的公共分母下界：原h_n可同时清两坐标。全global整格净益仍待。
+
+
+### R74 已消除的普通第二壳障碍
+
+无需wild primitive即可得真正完整第二壳：普通S的谱半径估计允许逆Q_e，保整all-annulus原像。所付Gauss常数为p^{3v_p(e)}；不随H增长但随p变化，不能在所有p求和时删掉。符号D′仍只在指定quadratic/Frobenius族保证无额外tame零。全位共同矩阵与uniform local bound、以及同一矩阵的独立超线性下界/兼容小height原像仍是任务。

@@ -177,3 +177,8 @@ signed 中心值到原 GH 首壳的连接已付，三次真 norm-one difference 
 ### R73 后继续
 
 已把惰处四个局部可选方向合成同一个global J；不再逐p更换固定函数。下一步必须证明同一真实整格/系数上的ordinary及非生成惰处预算，保wild常数。多项式D的单独高度和共轭系数的projective ratio高度不能替代实际affine两系数或全jet公共分母。可研究完整多方向理想，须付其本来的全native矩阵。
+
+
+### R74 后继续
+
+同一算子现可同时处理ordinary与inert的所选族，普通第H格成本≤cH/[p(p−1)]+3v_p(e)，wild项真实保留。继续把全部可用真实方向放入一份global native Hodge-image理想，并给所有p统一估计；须付清非unit Gaussian方向的清分母与整体arch高度。Q系数变体可消去多余共轭ratio问题，不能据此称低height。

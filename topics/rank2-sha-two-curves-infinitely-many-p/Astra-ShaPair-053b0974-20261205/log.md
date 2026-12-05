@@ -106,3 +106,8 @@ original本地完整稿6.4KB经root/global两次独核；root已先取到全文�
 15:27 UTC恢复：新建/dev/shm/053b0974-native-public shallow部分克隆，真实pull至25695d4b5d9261c71cbcdf927924ce5b3ff253e2，根/题blob未变；新git仅31MB。旧迁移未完成且重连后tmpfs重置，原稿已从会话备份恢复；本次用已核新checkout补交，不把旧失败rebase当发布。
 
 15:29 UTC补记：R72两轮native pull --rebase/push成功，提交eb3f13fb0e206cb7531144eb34e99de92a4adb8a，所读main48299b9d20d7aa278e27126f43d97f9790ac8aad，规则未变。继续逐条补推。
+
+
+### R74 双类真实第二壳（2026-12-05 15:35 UTC）
+
+root/global全文核9.4KB原稿。真正ordinary operator谱半径由t-family及n!Stirling证明；分清单operator norm和spectral radius，Q_e的首cyclotomic pole、V的真实all-annulus mass0、同field Hodge frame均核。root补入global审过的normalized Gauss界及Q系数同阶变体，没有删wild项。R73已native一次推77d5ebce83a424bc0ddb134c0b72e37d4e2a8730，公读4ae13d1521b1d65bd1b8d7a42313f4a7f1868bb9；共享native状态恢复正常。R75式全位池稿正独审，不把局部R74直接当全局完成。

@@ -366,3 +366,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R73：四条真实 Gaussian 方向合成同一个三阶差分
 
 [完整证明](results/R73-one-fixed-cubic-difference-from-four-actual-gaussian-directions.md)。固定四独立 old-level $\gamma_i$，令 $B_i(n)=2-\gamma_i^n-\gamma_i^{-n}$、$D=B_1+B_2+i(B_3+B_4)$、$J=\sum h_n(\gamma_1^n-1)u^n/D(n)^2$。在惰p，四方向联合加i生成全tame群时，D的非主分量为单位，主分量恰二阶；实际wild函数演算把J的主块化为原 $\Pi I_3$ 的收敛算子。双usual无限给真Hodge截面穿首壳，使用一个固定global J。四元共同生成是旧421b R43的粗数筛与四元小子群界的短推论，供每dyadic区间≫X/log²X；不误引旧13个独立候选为四元组合。Baker–Wüstholz付同一复radius。ordinary新增共振、wild常数和全位净预算仍未解决。
+
+
+## R74：同一个三阶差分同时越过普通与超奇异首壳
+
+[完整证明](results/R74-one-cubic-difference-through-both-ordinary-and-supersingular-shells.md)。以 $D'=B_1+7B_2+\sqrt{-7}(B_3+7B_4)$ 固定同一global函数；在 $(-7/p)=-1$ 与四向joint tame全群下，双usual无限给真实Hodge截面到第二壳：ordinary半径 $p^{-1/[p(p-1)]}$，inert半径 $p^{-1/[p(p+1)]}$。普通证明从完整原annulus的有界 $S^3V$ 出发，以真实复合的t解析族及Stirling前差付谱半径；$Q_e(S)^{-1}$保留wild深，不要求modp²生成。两splitting型各有旧筛短推论的加权无限族。补准确ordinary Gauss界及Q系数同阶变体；全位共同分母尚未由此完成。
