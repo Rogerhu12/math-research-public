@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Three complete bridges between the moving ruled disks and the wide waist](results/R939-three-complete-bridges-for-the-moving-ruled-polar-disks-improve-the-common-metric-but-fail-curvature-and-cross-time-chords.md) The final held metric error is .761 with peak curvature 9.635 and a positive cross-time chord excess at the required initial-frame radius.
+
 - **数值** [四级全空间切变与两套十七时相实物](./notes/2026-12-05-47485704328-four-finite-spatial-tangent-frame-changes-lower-the-error-of-one-frozen-metric-on-the-whole-moving-sphere.md)，50 个位置的三分量切向张量修正使同一固定 $g$ 的误差降至 $.19921/.19943$。
 - [Two moving disks and belts on one exact metric with uniform tubes](results/R939-the-two-continuously-moving-polar-disks-carry-one-exact-metric-through-a-positive-taper-and-a-finite-ruled-belt-with-whole-hard-piece-tubes.md) A single explicit positive taper, a .20 ruled extension, full hard-piece .30 strips, and a two-pole displacement of .95 reduce the problem to one free annulus on either side.
 
