@@ -1,0 +1,148 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": "186a",
+  "purpose": "Extension186a storage recovery only. Replace158 exact owned metadata copies with same-content relative links; archive old owned run-manifest bodies on the present source commit through ordinary Git. Late measured returns raised the live directory over its limit. No mechanical solve is requested, and the prepared scientific186 request remains unpublished until the actual storage result is checked.",
+  "request_sha256": "a29e042a8585ec581bf5e8d4ecc16817c45e7329656ea5ac26d023f9ffc6c9b3",
+  "jobs": [
+    {
+      "name": "archive-old-owned-run-manifest-bodies",
+      "script": "archive_old_owned_run_manifests_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "parameters/exact_canonical_first5_registered_metadata_links_185_4f20805d.json",
+      "commit": "3d0c66ce40e8cda10a9923669098b1f26f544cac",
+      "bytes": 85501,
+      "sha256": "9dd8540d9ddde7c8344d704dc98513589b1e4b0fe773dbe93cd3a770ce6a2957",
+      "git_blob": "9c36d8a7b417f89966c9e3675ad5b91d55e6dc6d"
+    },
+    {
+      "path": "results/source_receipts/archive_185_applied_directory_4f20805d.json",
+      "commit": "3d0c66ce40e8cda10a9923669098b1f26f544cac",
+      "bytes": 1930,
+      "sha256": "f0f75448e226bedffbbbb10d03cb0015027320608705e0b2cdc38d5649e6b8fa",
+      "git_blob": "cb57b29cdcee67247b4ce469228f9fe0489602e4"
+    },
+    {
+      "path": "results/source_receipts/rules_run150_attempt10_artifact_4f20805d.json",
+      "commit": "3a87b6713f017ee8e71fc9f817d97aba91c92b5b",
+      "bytes": 1334,
+      "sha256": "724f6c9cf175c560a4aa0831984ceeaef9288c60c2ce8246535ecaebbc34190e",
+      "git_blob": "74cb2e137bdf1e475b908d8ba1fef8d30a013f8d"
+    },
+    {
+      "path": "results/source_receipts/rules_run150_attempt10_original_4f20805d.json",
+      "commit": "3a87b6713f017ee8e71fc9f817d97aba91c92b5b",
+      "bytes": 1548,
+      "sha256": "43989e880e36d5cb998fc181ffd2a617e12fe661cacbf729858024a6414389a0",
+      "git_blob": "75398d7c9361674d0f590e087d6a649dc338e448"
+    },
+    {
+      "path": "parameters/exact_owned_measured_metadata_replays_after_185_4f20805d.json",
+      "commit": "35f7dd9ab04a0a2d9bf5fca8c439a46a365d4a34",
+      "bytes": 38531,
+      "sha256": "36348930cc5fe4f6af2f046528697d9c841503acd3ac61736172488670092d2b",
+      "git_blob": "3daba0361381465fb2bde74bf96d518510ad7eac"
+    },
+    {
+      "path": "results/source_receipts/engineering_directory_after_185_ordinary_archive_4f20805d.json",
+      "commit": "061f46634e18e17973325220a78c450d601908e1",
+      "bytes": 1286,
+      "sha256": "3b23027264dd44e083a160090b36d2ffe86d4d43c8cd0336a01caf7656718e2c",
+      "git_blob": "6b286d98d43860e8538b461c0198eb0e5b53cfab"
+    },
+    {
+      "path": "scripts/archive_old_owned_run_manifests_4f20805d.py",
+      "commit": "c05ce2efeeb98548e67c387e628d94e586e897a1",
+      "bytes": 11345,
+      "sha256": "6f94937139825637d5d17e45e0cea33b8e59c0a0b6c8c484959d01c49d7d6294",
+      "git_blob": "7b27ac73bad5235cfab92c882afecd19b0872e32"
+    }
+  ],
+  "links": {
+    "count": 158,
+    "targets": 24,
+    "net_saved_bytes": 2007241,
+    "relative_paths_resolve": true,
+    "targets_not_replaced": true
+  },
+  "source_and_target_regular_file_check": {
+    "head": "7bbc1b0bd906a1753bf6bc8c651cc70f764a9d99",
+    "checked": 182,
+    "original_body_hashes_verified": true,
+    "relative_targets_preserved": true
+  },
+  "directory_before": {
+    "commit": "a52262065d3b4e2e7591bf36d1dfc823a6ad4ca4",
+    "tree": "54cba811edb3019aa066b7b82c3a776268f79f30",
+    "tracked_bytes": 202805743,
+    "previous_complete_tree_bytes": 201300324,
+    "new_changed_path_count": 335,
+    "new_delta_bytes": 1505419
+  },
+  "archive": {
+    "old_cutoff": 47474000000,
+    "new_cutoff": 47483000000,
+    "minimum_body_bytes": 1000,
+    "only_code_change": "CUTOFF integer and MIN_BODY_BYTES from10000 to1000",
+    "registry_limit_bytes": 1000000,
+    "single_plan_limit_bytes": 90000,
+    "exact_history_restoration": true,
+    "numerical_recomputations": 0
+  },
+  "scientific_batch186": {
+    "published": false,
+    "prepared_commit": "f8b611b365c61a090658a52244ab0d45eb1db89c",
+    "failed_ref_error": "GitHub GraphQL UNKNOWN at06:04:34 UTC; fresh head differed. No success was claimed.",
+    "request_sha256": "ab932cc01883bf56829be96fcb2ffa5a9fc86cfb9d6940ce30f74e69f1fa6a4f",
+    "will_retry_after_actual_capacity_check": true
+  },
+  "rules": {
+    "public_root_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_root_blob": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_root_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+    "actual_pulls_utc": [
+      "2026-12-05T05:50:45.554534+00:00",
+      "2026-12-05T05:50:48.810201+00:00"
+    ],
+    "evidence": "results/source_receipts/rules_run150_attempt10_original_4f20805d.json",
+    "evidence_sha256": "43989e880e36d5cb998fc181ffd2a617e12fe661cacbf729858024a6414389a0",
+    "run": 47435091859,
+    "attempt": 10,
+    "job": 145567042710,
+    "artifact": 15917888830,
+    "artifact_bytes": 1720,
+    "artifact_sha256": "4bf3a7a6e66d606740926e9b42d6f118de1e305f7a822b1dee48f56a68926411",
+    "elapsed_since_previous_seconds": [
+      1524.877255,
+      1525.336973
+    ],
+    "unchanged": true,
+    "queue_delayed_beyond_hourly_target": false
+  },
+  "documents": {
+    "reproduce_bytes": 97844,
+    "reproduce_sha256": "e5fa3277909c2518e8769ea7c462b61a9decddc9a7293208f8218c77cd3d160e",
+    "run_log_bytes": 94669,
+    "run_log_sha256": "b38b6d71d1cb079c747c6307afd5fc2228409ca6777105b7db971faf70e4de01"
+  },
+  "root_publication_check": {
+    "head": "a52262065d3b4e2e7591bf36d1dfc823a6ad4ca4",
+    "engineering_tree": "54cba811edb3019aa066b7b82c3a776268f79f30",
+    "targets": 193,
+    "all_158_sources_and_24_targets_regular": true,
+    "root_and_topic_READMEs_unchanged": true
+  },
+  "intermediate_storage": {
+    "delta_bytes": -1869782,
+    "tracked_bytes": 200935961,
+    "limit_bytes": 200000000,
+    "within_limit": false,
+    "status": "strict reduction while executing ordinary archival recovery; not a completed capacity result"
+  }
+}

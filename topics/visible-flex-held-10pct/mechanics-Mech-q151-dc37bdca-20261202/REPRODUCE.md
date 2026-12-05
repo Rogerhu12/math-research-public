@@ -967,3 +967,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 `parameters/exact_owned_replay_metadata_links_184_4f20805d.json`登记92个重复元数据JSON及20个保留的普通文件。两端原Git对象、原字节数与SHA-256相同；原路径改为仓内相对链接，解析后仍读取同一正文。根端已独立读回20个目标并核对全部92条相对路径；本次净减2524572字节，另计计划和日志。六类均为本会话可重建的坐标／自然矩阵／来源回放元数据。
 
 旧`run.json`归档仍用 `scripts/archive_old_owned_run_manifests_4f20805d.py --out <输出目录>`；原运行号截止47474000000与自己的脚本后缀筛选不变，单件下限改为10000字节。计划与恢复索引由Actions直接经普通Git写入，恢复索引的实现容量为1MB；小文本API仅传脚本、参数和小收据。原目录200MB及单件5MB限制保持。实际删除量、完整恢复索引的大小及应用后的目录大小，以新运行的`archival_applied_4f20805d.json`为准；已有 `restore_archived_run_manifests_4f20805d.py`按原路径和不可变提交恢复全部原字节。
+
+### 第186a批容量恢复
+
+两份`exact_*_metadata*_185_4f20805d.json`计划登记158条同正文相对链接，普通文件原件保留。原归档脚本仅把运行号截止改为47483000000、小正文下限改为1000字节；其余筛选、SHA和历史恢复不变。本批无力学计算；实际应用记录与科学186输入分别登记。

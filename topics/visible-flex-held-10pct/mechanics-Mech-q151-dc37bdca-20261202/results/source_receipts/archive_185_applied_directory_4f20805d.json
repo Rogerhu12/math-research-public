@@ -1,0 +1,46 @@
+{
+  "run_id": 47485623108,
+  "workflow_job_id": 145566495951,
+  "originals": [
+    {
+      "path": "results/runs/47485623108/extension-1-archive-old-owned-run-manifest-bodies/output/archival_summary.json",
+      "git_blob": "040884709fa990574ec5a9db3ef07025980ad18b",
+      "sha256": "d448c084b85155ea015639b56d650a7208c1773487afa83bc252ea3f8158f850",
+      "bytes": 351
+    },
+    {
+      "path": "results/runs/47485623108/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+      "git_blob": "d183c87954a94c8ccf31833bfc66dfaaec67cc9e",
+      "sha256": "66a8f064fe8137f46f028afd00c9a967375d9785996871ed626056321703ba69",
+      "bytes": 814
+    }
+  ],
+  "selected": {
+    "schema": "q151-old-owned-run-manifest-storage-v1",
+    "owner_session": "Mech-q151-4f20805d-20261202",
+    "source_commit": "27338293d40856f59810aff6eebc1938f4bf212f",
+    "tracked_total_before_bytes": 203980661,
+    "selected_body_bytes": 4063950,
+    "expected_total_without_registry_bytes": 199916711,
+    "selected_count": 130,
+    "eligible_count": 130
+  },
+  "applied": {
+    "schema": "q151-applied-manifest-storage-v1",
+    "plan_sha256": "9c825e0ab082c9b1e6514d1c0dc7c8a12aa21f71129adb6be78c183ad43b12a3",
+    "source_commit": "27338293d40856f59810aff6eebc1938f4bf212f",
+    "actual_latest_base": "8f5372094832171cf06ffc9a766fb140a5dbba0c",
+    "removed_now_count": 130,
+    "removed_now_bytes": 4063950,
+    "registered_original_bodies": 288,
+    "registry_bytes": 127183,
+    "registry_sha256": "b4cc30b4aef55ad2ce1372dfe19567b33f205ea8b62c069664a3472ea2600e55",
+    "staged_tree": "737ccb35cb3bbb7ad1807427c3d77f7c64b3e773",
+    "staged_directory_bytes_before_final_small_publication": 200037100,
+    "existing_directory_limit_bytes": 200000000,
+    "within_existing_limit": false,
+    "numerical_recomputations": 0,
+    "source_manifest_bytes": 991716,
+    "source_manifest_original_values_preserved": true
+  }
+}
