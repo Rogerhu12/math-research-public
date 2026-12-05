@@ -53,7 +53,7 @@ def adapter_audit(worlds,folder):
             dT=(hi['T']-lo['T'])/(2*scale)
             errs.append(float(abs(dT-f['acc'][:,j]).max()))
         probes.append(errs)
-    return dict(frames=rows,central_difference=probes,finite_difference_within_2e5=max(probes[-1])<2e-5)
+    return dict(frames=rows,central_difference=probes,finite_difference_within_2e_minus5=max(probes[-1])<2e-5)
 
 
 def material_value(F,G):
@@ -96,7 +96,7 @@ def main():
         # The earlier .981 cap is replaced. The later accepted Cartesian field is applied only once.
         material.append((w.world.eval(x,u,True),G,x,u))
     lift=level.Lift(*op['lift_window'])
-    summaries=[]
+    summaries=[];saved_fine={}
     for num,(angle,az) in enumerate(op['poses']):
         model=tilt.Tilted(s,H,cut,w.world.yaw+az,op['cap_range'],op['max_angle'],op['shape_window'],op['lateral'],op['open_pad'])
         shape=check.WithCartesian(model,angle,w.field,w.controls)
@@ -131,7 +131,7 @@ def main():
         charts=[shape.bind(f) for f,g,x,u in material]
         baseforms=initial[1]['forms']
         for h,l,kind in tested:
-            R=fine.all_forms(h,l);Y=fine.actual(h,l)
+            R=fine.all_forms(h,l);saved_fine[(num,h,l)]=R;Y=fine.actual(h,l)
             ratio=base.previous.prior.compare(R['upper'],R['lower'],baseforms['upper'],baseforms['lower'])
             pole=tilt.marked_pole(model,h,angle,l);hc=hard_cloud(w,model,angle,h,l,lift)
             reads=[]
@@ -168,7 +168,7 @@ def main():
         for lev in (1,2):
             d,F,J=src[lev-1];ref=initial[lev-1]
             ls=level.AreaSlice(d,pack(d),F,J,shape,lift,ref['A'])
-            Y=ls.actual(h,l);R=ls.all_forms(h,l)
+            Y=ls.actual(h,l);R=saved_fine[(num,h,l)] if lev==2 else ls.all_forms(h,l)
             T=J@Y['T'];I=T@T.transpose(0,2,1);II=J@(-np.einsum('nijk,nk->nij',Y['acc'],Y['N']))@J.transpose(0,2,1)
             rr=base.previous.prior.compare(R['upper'],R['lower'],ref['forms']['upper'],ref['forms']['lower'])
             emit('two_meshes',dict(selection=name,level=lev,area=ls.area(h,l),area0=ref['A'],capacity=R['upper'][0,0],
