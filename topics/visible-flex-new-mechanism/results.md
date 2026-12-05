@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [任一内点到两条可自由落脚真硬圈的转向长度约束](results/R938-an-interior-point-and-two-free-hard-rim-distances-bound-every-rotational-registration-of-a-thick-annulus.md) 两个全闭面最短线各有朝向环侧的真端余法向；与一条跨圈弧长上界合用，可排全部旋转标尺及含指定内点的位置邻域。
+
 - [完整有界经线、两真开领与逐角长度容量](notes/R938-the-complete-bounded-meridians-have-insufficient-length-on-most-hard-rim-directions-and-move-the-curvature-peak-into-the-interior.md) 24个整冠保持直径预算；.82最小细网曲率5.036073，.66最低标误.606403对应曲率18.782619，固定参考未达。
 
 - [圆截面与轴长都真实改变的新整球](./results/R938-a-compact-initial-elbow-sphere-with-time-varying-radius-and-arclength-keeps-its-entire-two-sided-tube-and-both-end-displacements.md)给全连续时相 $D_0<7.052653$、reach $\ge .7315>.1D_0$，同末全刚体扣后的材料幅 $>3.011674$、无标 Hausdorff 像距 $>.960673$。精确保整面积，两个独立路径族长接近；共同物料度量仍欠。[三种真正闭球的27帧及两种登记](./notes/2026-12-05-47462784473-three-compact-initial-elbow-spheres-keep-the-sampled-normal-balls-and-expose-the-full-metric-error.md)的完整相对谱峰为 $.84575$ 至 $.92274$。全域管证明对应表中第一组和所列连续时钟，另外两组只有有限法球实读。
