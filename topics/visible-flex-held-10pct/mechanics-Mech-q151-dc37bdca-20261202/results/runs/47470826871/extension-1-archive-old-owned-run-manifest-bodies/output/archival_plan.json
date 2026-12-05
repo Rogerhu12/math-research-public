@@ -1,0 +1,119 @@
+{
+  "schema": "q151-old-owned-run-manifest-storage-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+  "task": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "root_README_git_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "created_at_UTC": "2026-12-05T03:39:26.958098+00:00",
+  "selection": {
+    "run_id_less_than": 47430000000,
+    "minimum_body_bytes": 150000,
+    "only_own_script_suffix": true,
+    "only_run_json": true
+  },
+  "tracked_total_before_bytes": 200962900,
+  "selected_body_bytes": 2787372,
+  "expected_total_without_registry_bytes": 198175528,
+  "selected_count": 12,
+  "eligible_count": 12,
+  "files": [
+    {
+      "path": "results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/run.json",
+      "bytes": 369825,
+      "sha256": "3523abc677f72c7eeed68ccf7b77742dd620d375bf0a8f0d18757bab5fa5dc3c",
+      "git_blob": "3979baf794c94eca07fd4d244fdd01a8a7980823",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "fold_a90_joint_h005_positive_force_minimum_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47319565190/extension-1-fold-a30-original48-K81-M9-continue-actual-G3-budget/run.json",
+      "bytes": 360595,
+      "sha256": "7cc2882d891c8d9752150cfa019930ddd5ee69e4c611d2c81424f0af059cacf0",
+      "git_blob": "3210c983e2160b0f41d2875ab594b24d210e43f5",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "fold_a30_actual_original48_K81_M7_to_M9_center_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/run.json",
+      "bytes": 327511,
+      "sha256": "dbfad8b3566c1c282605093dacf7aecb4483240004e473b47c1ba3de391aa2ab",
+      "git_blob": "ef2046e2086b64094b0f892e7b30b16af30e3ac6",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "amplitude_actual_iteration_cached_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/run.json",
+      "bytes": 283301,
+      "sha256": "df96348369b85c52a78d9ffd270ca7516d18c6c7a0ac6c87b97170680ff3db8a",
+      "git_blob": "deb29f02749f5423ac95954145a08c743f7c348c",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "amplitude_actual_iteration_cached_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/run.json",
+      "bytes": 236715,
+      "sha256": "bdb7775e5a71843f98cf1296db06cb72f19357cfdff439f410551d442ba9495c",
+      "git_blob": "5a59079600ef24ba7e445ca3cbe8d4b8780a5a23",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "amplitude_actual_zero_face_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-fold-a90-h005-K65-M9-plus24-two-actual-G3-stride-preserving-resume/run.json",
+      "bytes": 185881,
+      "sha256": "835229053f04c13c219fc4f7e1573888405c2b2b40e4e4bbf8e10591933d942d",
+      "git_blob": "60a5fda28c5c22f1610b659540716bea827d1bc6",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "fold_h005_joint_material_strided_resume_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47311366441/extension-1-fold-a90-h005-K65-M9-plus-24-measured-material-directions-actual-two-roots/run.json",
+      "bytes": 181363,
+      "sha256": "f14d575992e3fc49e4d0da0335ba878ce5d1bd9949783ea5862b9667594cd044",
+      "git_blob": "44e5882cb2a33490195b16c1fae031ee7910e298",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "fold_actual_h005_common_material_roots_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks/run.json",
+      "bytes": 178946,
+      "sha256": "2d529b955317c16b7c3d9bb2d3cd1a7b286a876f3c379a33fa321cdbbb3f74da",
+      "git_blob": "f8c284fa27c32d53a5e943d436d28e0b56f3cc6a",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "fold_a30_actual_wall_local_force_minimum_and_flanks_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/run.json",
+      "bytes": 173107,
+      "sha256": "251c8fbeb74f05e46b77702f5657f36c5bf72c6414fd419dbc73d8fe035bccd9",
+      "git_blob": "dadf6f4a4ac5381546a79fbdbfbb6897055cd894",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "amplitude_actual_zero_face_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47319565190/extension-1-fold-a45-original48-K65-M9-continue-actual-G3-budget/run.json",
+      "bytes": 166251,
+      "sha256": "555a9921cd23ee5f2a23dc40e6302a54e383f1fa263282ce3bcdbc2a4bba6cf2",
+      "git_blob": "d9a7c333990b1ea7fc1436907ec0dbc1d10c0bf1",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "fold_a45_actual_original48_K65_M7_to_shared_M9_center_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/run.json",
+      "bytes": 163575,
+      "sha256": "9d9699da8c9cb22880211549cf202be342596db992643fbc9ed3ca8b2f3c7265",
+      "git_blob": "e9d13d5c161c8a83872f73f15c10fee7a7ed7754",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "amplitude_H040_actual_zero_face_history_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/run.json",
+      "bytes": 160302,
+      "sha256": "76e12016264f24ee80c8119d66974a1e88106f0e17e20f78c72843513c891201",
+      "git_blob": "aa3f02bbeb2b3aec9b573e651ab58571f38d912a",
+      "source_commit": "471203afecc13bbbaf8ceb0d4688bc6eb170a931",
+      "producer_script": "amplitude_D150_actual_zero_face_history_4f20805d.py"
+    }
+  ],
+  "recovery": "Restore exact tracked bodies from source_commit; no shell calculation is repeated.",
+  "excluded": "All point results, numerical CSV files, figures, source scripts, parameter files, accepted report text and other sessions remain outside this selection."
+}
