@@ -22,7 +22,7 @@ class Height:
         mass=[(t[i+6]-t[i])/6 for i in range(self.n)]
         i=max(range(6,self.n-6),key=lambda j:float(mass[j])*min(c[j]-.54,2.65-c[j]))
         q[i]=1-sum(mass[j]*(q[j]-1) for j in range(self.n) if j!=i)/mass[i]
-        if not Fraction(53,100)<q[i]<Fraction(266,100):raise ArithmeticError('Positive clock correction exceeds its physical interval')
+        if not Fraction.from_float(.54)<=q[i]<=Fraction.from_float(2.65):raise ArithmeticError('Positive clock correction exceeds its physical interval')
         c=c.copy();c[i]=float(q[i]);self.exact_pivot=(i,str(q[i].numerator),str(q[i].denominator))
         return c
 
