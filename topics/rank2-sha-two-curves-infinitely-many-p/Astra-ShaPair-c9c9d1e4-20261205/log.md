@@ -98,3 +98,12 @@
 保存 notes/trace-kernel-euler-factors-and-full-cancellation.md：原二次张量各项含所有非活动素数的a_l−2，三坏Euler令整个张量零；用真正CM模p表示和两个独立p-Kummer扩张的Chebotarev构造，同时两条均零且几乎全Frob轨贡献非零。M/R分布标量εe，κ(e²)=1；与原Θ_M/Θ_R的a_e严格区别。此为R37使用边界核查，不作为无穷p非零进展。
 
 01:44私库旧检出pull超时；工作盘空间不足时改在/tmp新建本会tree:0、depth1部分克隆成功。01:46–48两次pull fetch完成但因浅历史fork-point缺commit返回非零；准备只读检出ff-only修复时环境转offline，命令未创建，实际private pull仍00:49:13 eb141abd，API读取不计pull。继续恢复时重试及在线API研究，不暂停目标。
+
+
+## 2026-12-05 01:55 UTC：R39 两原角色共同采样
+
+全文独立审查053b R6(2),(6),(7)对固定j=4,5的精确延拓、共同Ω/ξ/T/ω、完整旧标记、每复嵌入Gauss和Euler因子；(2,4)交比全嵌入模长>(21900/21783)²>1，故真det非零且∼p³。用独立JS BigInt有理算术核脚本所有整数平方及U₂<3/2、U₄<53/50严格界通过。旧dyadic八点的K有理性与两行各自Jacobi符号给比值下降K(μ_(p−1)/2)。全文核#84 R24末节，明确三阈值5/7/9分别对应rank2、两CLS原测试失败、两usual主部实际无限。不给尚无的横向上界，继续原低阶非零。
+
+环境恢复后在/tmp重建本会depth50、tree:0部分克隆。私库01:53:04实际pull至e3a9585e2bf65d0b8cd4fa4e35d653097f2f2c6c，公库01:54:01实际pull至9360154ef5951acd007d64f130d43685e709f21e；两根及题README blob与已读完全相同。GAPS独立审计ab3dd2e7已读；前一notes提交1d03640b、#86评论7429695313。
+
+01:57 UTC native R39 e9ff12c2推送被非快进拒绝后立即pull --rebase，已fetch到b3b532ae但42秒超时，未记为成功pull。按根README 8/17保存同一小文本到最新main的API CAS；不用force，完整SHA随后在issue通告。
