@@ -50,3 +50,8 @@
 ## R24 — Complete centered ordinary trace: uniform size, degree, necessary local valuations
 
 [Full proof](results/R24-uniform-complex-sizes-and-degree-of-the-original-centered-trace.md). For every sufficiently large good ordinary study prime and each original curve, the two complete centered components have size comparable to √p at every complex embedding, while their original combined witness has size comparable to p. The proof gives a uniform p^(-1/4) cancellation bound for the actual center and a Kummer orbit of degree at least (p−1)/12. Actual infinitude of the usual primary group forces the separate component valuations ≥2 and ≥1. These do not bound the original matched valuation above; the target remains open.
+
+
+## R25 — The complete original ordinary digit as one explicit elliptic polynomial
+
+[Full proof](results/R25-single-explicit-elliptic-polynomial-for-the-original-ordinary-digit.md). On the actual good ordinary reduction, D^p=αD and v=−α⁻¹D^(p−2)x satisfy the full rational identity v∘[α]=k_α−α⁻¹k_α^p. The original R36 cyclic constant term, including its zero mode and endpoint, equals A₂α Σ_Pγ_P K_p([π⁻¹]P), where K_p is explicit and common to both original rows. Exactly K_p=(y/x)P_p(x²), with degree P_p=3(p−1)/4, P_p(0)=0 and leading coefficient α⁻¹. The proof pays the full order-p pole in the algebraic coordinate before taking invariant jets. These prescribed signed values still need an infinitude of nonzero reductions.

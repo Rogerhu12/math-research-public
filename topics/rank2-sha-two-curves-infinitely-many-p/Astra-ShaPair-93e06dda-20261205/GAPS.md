@@ -112,3 +112,8 @@ R15把两原有限测试向量的全部local Gauss因素与固定尖点频率精
 **Proved:** the actual center is O(p^(-1/4)) at every complex embedding; S₂,S₃≍√p and C_d≍p for each original d, all large ordinary p. The exact μ_((p−1)/4) Kummer action gives degree ≥(p−1)/12. Under actual usual-primary infinitude, the original branch's order-four Mellin vanishing forces S₂∈π² and S₃∈π, and every Kummer translate of C_d is in π² at that same place.
 
 **Still missing:** infinitely many original matched valuations below the failure threshold. Neither a nonzero short representative nor the archimedean bounds nor the Kummer orbit norm supplies this: the remaining cyclotomic/abelian field grows, and the genuine branch conditions at the other character embeddings have not been identified. New #85 R18 supplies the actual first toric moment m₁(H_Q), not its infinitude of nonzero values.
+
+
+## R25 audit: original first digit versus an arbitrary elliptic polynomial
+
+The new equality uses the exact R36 normalization, all nonzero modes, the vanishing of the original signed zero mode, and the full B₂ endpoint. In the algebraic w=−x/y parameter, v has negative part −α⁻¹w^(−p)+w^(−1); this pth-power pole is never moved to an invalid additive logarithm coordinate. For the L coefficients, differentiation first removes that pole, and only an integral jet of order <p is then used. The precise pole of K_p is 3p−2, with leading coefficient −α⁻¹; this proves its global nonzero status but not either original signed value. An infinite supply of those values outside zero remains missing.

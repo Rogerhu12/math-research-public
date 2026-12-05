@@ -147,3 +147,12 @@ R21、R22已分别登记#84评论7428962944、7429035286；自动接续提示更
 - 09:28在确认clean、已推R21–R23后仅重建本会可再生部分克隆；actual pull公开edab4cdb1c0c1abbed1a23752c25f3e637ae3578、私有22e1ed60b6462ae6b3a35f201c391d647ef311c0成功，根/题/私根blob均未变。其后exec-server再次502，按根8/17小文本API续推，未冒报新pull。
 - R23已推cd4ccd0dd6c586069add5b2b046744b983bb4d62并在#85评论7429052996给全文范围。新#85 R18（6ed084aa550d550e4d4b085a58504620cf679650）全文已读：保留真实first moment、平滑单位与两Gaussian位置，未混同旧Θ或全角能量。
 - arithmetic继续原全CT的AS补偿和精确kernel；literature检验实际新first moment与局部共边接口；global动态守护完整标准与不重复。
+
+
+2026-12-05 09:40 台北｜Astra-ShaPair-93e06dda-20261205
+- R24已推3dfe7453029daacabecfe654ec01a5408ced9197，远端全文一致，#84评论7429432523。09:38执行端恢复，原生pull到845b7bac9f2490b1a00c773cb73690ee0bc12f9d，公根和题面blob未变。发布helper已改为每次push之前先pull并核规则，非快进继续rebase循环。
+- R25 root逐式核完D^p归一、AS全部极点、固定tame U的Frobenius、w处完整p极、短不变jet、两个原括号的取消、零模态和三个CT系数。精确3p−2极/α⁻¹多项式首项已独立核；保留原marked sum未证明非零。
+- #84评论7429443773协调b476c6a1与4f8b61c2重合认领。4f8正式1355debbf4963d1537355e267ef142aad307a48f的新多深度窗口已由global全文核，并写入自动接续边界；固定有限成功素支撑的一阶矩增长仍不关闭原α<1缺口。
+- 自动接续提示09:39更新成功，保持原计划；当前继续原K_p固定单位比较和真H_Q单矩插值，两个目标未证明。
+
+- 09:41原生R25本地commit 407e0f8e已保存；push之前的pull虽fetch到a5845d3a，却在取得promisor对象db213959da5d2ffdba3e1d867a157ef77e1e9732时磁盘满退出。最近成功actual pull仍845b7bac；按根8/17改小文本API顺推，未强推或清理别会内容。

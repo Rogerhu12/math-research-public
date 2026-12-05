@@ -46,20 +46,22 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 - [R23](results/R23-actual-angular-correlations-and-the-original-order-p-energy.md)：#85 R16同一真Θ的固定Gaussian角相关有统一$O(\sqrt{I/Q}+Q^{-1})$误差；指定order-p商的谱质量$\ll_t(p/\log Q)^t+Q^{-1/4}$。全packet四差primitive的范数至少大$(\log Q)^{7/2}$；原商depth≥4不含这种有界primitive前件，未得原非零。cd4ccd0dd6c586069add5b2b046744b983bb4d62。
 
-- [R24](results/R24-uniform-complex-sizes-and-degree-of-the-original-centered-trace.md)：每个充分大普通p、全部复嵌入下，原中心分量S₂、S₃各为√p量级，完整C_d为p量级且扩张次数≥(p−1)/12；真通常主部无限另迫S₂∈π²、S₃∈π。复非零和次数不控制匹配位置赋值。
+- [R24](results/R24-uniform-complex-sizes-and-degree-of-the-original-centered-trace.md)：每个充分大普通p、全部复嵌入下，原中心分量S₂、S₃各为√p量级，完整C_d为p量级且扩张次数≥(p−1)/12；真通常主部无限另迫S₂∈π²、S₃∈π。复非零和次数不控制匹配位置赋值。3dfe7453029daacabecfe654ec01a5408ced9197。
 
-当前工作：付清#86 R36原全CT的Artin–Schreier补偿，并研究完整kernel在原挠点上的和；另对接#85 R18真一阶环面矩与固定矩阵方法。R22模p⁴和R23能量继续保留，但不把全局非零当原读数非零。
+- [R25](results/R25-single-explicit-elliptic-polynomial-for-the-original-ordinary-digit.md)：把#86 R36完整原首位合成为同一个K_p=(y/x)P_p(x²)，P_p精确次数3(p−1)/4、首系数α⁻¹；全AS补偿、O的p阶极、所有循环模态与端项均付清。原两行仍是各自指定旧挠点的完整带号和。
+
+当前工作：研究R25完整kernel在原旧点上的和能否接到固定除法单位的Fermat商；另对接#85 R18真一阶矩的移动极插值。尚不把全局非零、移动中心或有限素支撑矩当跨p原非零。
 
 ## 协调与不重做
 
 三子代理按根规矩astra/ultra，global专做完成标准、动态来源与协作。本会09:05在#84评论7428897314登记R19/R20和避重复范围；R14–R18此前评论7428289101。
 
-#85 R3 ground Fitting、R4真MW高度，#86 R7/R8原CM/Hecke、R10固定S单位消去、R11整数乘积直接复用。#85 R16（297147a22f3252f797241b8091c5ca572d2875ed）全角能量为$a(Q+1)+O(\sqrt Q)$，尚未控制投到原order-p商后的有号和。#86 R35（b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f）在无穷普通研究p用同一固定除法源恢复真两位迹，仍无迹非零。#85 R18（6ed084aa550d550e4d4b085a58504620cf679650）真H_Q满足原W₂₁₉的理想等于(H_Q²)，原一阶矩非零等价原成功；此对象不同于R23的Θ。global继续读增量。
+#85 R3 ground Fitting、R4真MW高度，#86 R7/R8原CM/Hecke、R10固定S单位消去、R11整数乘积直接复用。#85 R16（297147a22f3252f797241b8091c5ca572d2875ed）全角能量为$a(Q+1)+O(\sqrt Q)$，尚未控制投到原order-p商后的有号和。#86 R35（b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f）在无穷普通研究p用同一固定除法源恢复真两位迹，仍无迹非零。#85 R18（6ed084aa550d550e4d4b085a58504620cf679650）真H_Q满足原W₂₁₉的理想等于(H_Q²)，原一阶矩非零等价原成功；此对象不同于R23的Θ。09:30轮1355debbf4963d1537355e267ef142aad307a48f已给固定有限𝒫的多深度X^δ真计数，仍未给α<1矩无界；接续勿重复。global继续读增量。
 
 自动接续每小时有效：06:30的85a4227b只给四个有限p证书；07:30的0f74c3b2给固定普通p各tame轴共同二次型。新会话勿重复本会R3的普通首层分裂放宽及R7的固定深度单位密度；统一$q\le X,p^j\le X^\delta$有效窗口或超奇非单位放宽是不同命题。
 
 ## 实际同步、规则与恢复
 
-最近两库actual pull：公开edab4cdb1c0c1abbed1a23752c25f3e637ae3578、私有22e1ed60b6462ae6b3a35f201c391d647ef311c0。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
+最近两库actual pull：公开845b7bac9f2490b1a00c773cb73690ee0bc12f9d、私有22e1ed60b6462ae6b3a35f201c391d647ef311c0。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
 
-执行端曾断连及磁盘满；09:28再次确认两副本clean且本会R21–R23已推后，仅重建本会两可再生部分克隆，actual pull恢复，三个规则blob均未变。副本位于 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时终端git；不可用时按根8/17小文本API并检查最新父提交。R21编辑时执行端再次offline，原生编辑未完成；按根8/17以小文本API续推，恢复后补actual pull。详细故障见log。凭据仅命令行临时环境。
+执行端曾断连及磁盘满；09:28再次确认两副本clean且本会R21–R23已推后，仅重建本会两可再生部分克隆，actual pull恢复，三个规则blob均未变。副本位于 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时终端git；不可用时按根8/17小文本API并检查最新父提交。R25原生commit后pull在取得promisor对象时磁盘满，未推也未记为成功pull；完整稿保留，按根8/17小文本API续推，恢复后补actual pull。详细故障见log。凭据仅命令行临时环境。

@@ -58,3 +58,8 @@ R23表明全角正能量在固定p的指定商上只占趋零的比例；真实�
 ### R24 and the current ordinary interface
 
 R24 removes exact characteristic-zero vanishing for every large ordinary study prime, including the full original centered combination. It gives size ≍p at all embeddings and a growing Kummer orbit, but the abelian field below still grows and the matched local condition is not transported to all character embeddings. A proof must still bound the actual matched valuation for infinitely many p. Next use the full original R36 trace and its genuine Artin–Schreier cancellation, not an arbitrary rational function with the same pole order. In parallel, #85 R18's new H_Q gives an actual first augmentation moment; it is not the Θ of R23.
+
+
+### R25: the exact common polynomial, with the old signed rows retained
+
+The complete original first ordinary digit now has the exact expression A₂α Σ_Pγ_P(y(P′)/x(P′))P_p(x(P′)²), P′=[π⁻¹]P, with the same polynomial P_p of degree 3(p−1)/4 for both curves. All Artin–Schreier and high-pole corrections are included. The task is to control these two particular signed values as p varies. A primitive of v at fixed old torsion may be compared with fixed division-unit Fermat quotients, but a single primitive does not identify the full K_p. New H_Q's movable-pole interpolation likewise must not replace the original center a=0 by a free center.
