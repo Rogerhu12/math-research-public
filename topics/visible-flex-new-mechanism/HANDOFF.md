@@ -4,8 +4,8 @@
 
 ## 同步、授权、完成标准
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 12:52:47 UTC / c609fcdebbeb7814ca7d78e75016b21ea44866aa**。
-私库最近实际终端 pull 为 **2026-12-05 12:52:47 UTC / bb9d2694904c27d1275cc46a645a3901564d0e43**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 13:17:24 UTC / d4ae6c781dea6039cfad3febffbf472965ffce53**。
+私库最近实际终端 pull 为 **2026-12-05 13:17:21 UTC / 5c6f11c2f551b25f932e1765fba7048535bfeba0**；QUEUE本会话/2026-12-02进行中。
 [Native109](notes/2026-12-05-native109-the-two-real-terminal-pulls-preserve-all-rules-during-positive-mass-and-whole-rolling-continuation.md)：47503243916 attempt9/J145680074388，四文件实际头同，推042943c6；先排13:20，绝限两库13:52:47。保以上两句接口。
 规则根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE e39961f09889a83457fdf1c71128ea43b7beed89。每pull/NFF查双README，变只读差异；NFF循环pull--rebase再push禁force。旧47338694090空jobs勿重。
 无电脑/attach，根§8小UTF8 API；科学仅Actions，数组仅工件。H<10KB/open<30KB/其余<100KB；ownlog≤5行/轮，不动根LOG。三Astra ultra守global/exact/cap，断则followup。
