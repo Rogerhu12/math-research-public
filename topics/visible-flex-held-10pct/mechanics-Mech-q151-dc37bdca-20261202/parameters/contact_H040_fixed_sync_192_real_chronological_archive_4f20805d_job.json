@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-fixed-sync-real-i7-from-original-192-to-first-return",
+  "script": "contact_H040_fixed_sync_from_measured_source_and_own_two_pad_rules_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+    "--registration-sha256",
+    "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_fixed_sync_192_real_chronological_archive_4f20805d.json",
+    "--resume-sha256",
+    "7e194dd0eea27acbd658f7a3df6540edb47245c7d5ab0e51fe66939636e29e5b"
+  ]
+}
