@@ -71,3 +71,32 @@ python computations/c9e73f4a_constructive_mixed_cone.py warm/source.json warm/sh
 严格倍率消费者`computations/c9e73f4a_ray_mark_bound.py`2467B，SHA256 `543459890cdec0d90761cd9b792cc36ec0f5657991351193e59e4070dee56353`。它把真实保存的z/lambda二进浮点作为精确有理数，经Chebyshev→Bernstein和四层dyadic细分，严格包住整域径向倍乘；奇经向权取11901/50000，平方严格大于6⁶/7⁷，偶权27/256。由原R1311的整中心球径和不变腰/帽标给新D上界与材料商下界。always步骤只取实际最高编号checkpoint并记其SHA，无保存明确报告；不足即保留失败，不猜通过。
 
 该界以真实射线q在整个肩部良好定义并有C²闭合为前提。需要独立严格验证原式分母Gξ_t−Fξ_u>0及镜缝/真帽接口；正倍乘和采样正Jac本身不支付这些条件。新世界reach亦未从R1311继承。正式返回后继续未付整域Gram、固定g真精化及完整共同材料网格。
+
+## 正式mixed五步真实返回（2026-12-05）
+
+[47450771987](https://github.com/Rogerhu12/math-research-public/actions/runs/47450771987)/job145451659404，提交88016400a9cdb8aecd5686fd64fe0bc4db6fbc04，success。根已实读全部科学行、实际lineage、精确标界及完整manifest。实际父是47433280165；47442378323当时仍in_progress。五次真实物理更新均接受；第2步以曲率改善付出小幅Gram上升，不能称每步Gram单调。末训练.0056684783962030775，独立219径/131角与401叶的冻结谱.0060859055866225，峰在叶.9775/角.2537440220；定向最小.9971638653、逆径最小.9991242145，独立两式差5.5173e−7。
+
+真实独立Dsample=2.567061459838477、数值κD=9.998088087087481；115522881有序近对、83478留点，有限法弦上界/D=.1000458235060926。这仍不是reach下界。严格有理倍率消费者对实际最高step5给整倍乘>.9950723684、整个D<2.57837301373、四标商>.20105882944；三条显示不等式已按实际大分数交叉相乘核验。射线全域C²/正向性须与下述独立证合用；全部候选仍远未过Gram/固定输入精化要求。
+
+工件15902443282，65777B，官方ZIP SHA256 `af269df5e0f976e9f99a0d336a841839b199cf3c26e565372ad1fe16f32e42ad`。Python3.12.16/numpy2.5.5/scipy1.18.1/osqp1.1.3/clarabel0.11.1；实际topic199979432B。完整成员：
+
+|成员|B|SHA256|
+|---|---:|---|
+|exact-mark.json|1080|724f128e661cc3079306f13c014852bfc21822122d542725eb7c1269c3a765fe|
+|input.json|288|a2c34b920bcfb5cb871f442c05959b324c4aaee178b2b1e9e1d6d07d763620fd|
+|maps/step0.npz|13272|4136a996475cc650a43fd94305c4feec7d5356c69d9747aca1cd5cc14fb2c23d|
+|maps/step1.npz|13272|ff4ad28c74ecea184e723fa89eb93d856a0989650d2fb82d5e06a51a892f4b57|
+|maps/step2.npz|13272|c8b822376f4854d4cb607e9eae92bab8244ab002cfbb92190340eb54d0545834|
+|maps/step3.npz|13272|7f76b9d028e05659e75a1e37cc5ca8735af0fbc6a57aeed350b32f864009b46e|
+|maps/step4.npz|13272|005fa2e3976648515aed350f3c04e720365b9246cc8d4d4eda9fbcb16bfa5db3|
+|maps/step5.npz|13272|c9cfd21b7e98c5e3d84849a149c7e5f7bcf892dc4241a3b4bbba5a9fd49012e3|
+|mixed.jsonl|8727|0d0da36b1c12eaebd876fdad5edf8906c90b8618b1e32a3b27c98d06a051a6ea|
+|physical-lineage.json|126|83b28779aecb1f00d6ebb230df5f08cc039a0d13a2aec10470d9fc9075073014|
+
+后继只能接实存step5的c9cfd21b…，把真实偏网峰纳入新完整世界/叶/自由参考锥，不重跑旧首步为新结果。
+
+## 原始全射线的独立有向证入口
+
+新增`computations/c9e73f4a_ray_flow_bound.py`3556B，SHA256 `04d84e198fa235a9567742acafeec766514f06fa4ba7e662d3c24d538045539e`；workflow `.github/workflows/visible-larger-c9e73f4a-ray-flow.yml`4788B，SHA256 `0474266b076c1f4ef9f435d850791dc8e40ce74152becfdf9bfc29d72f0575dc`。固定原2286/2228及真正1c357… Polar32/4场，所有原ZIP和成员逐项核验。分母D=Gξ_t−Fξ_u与G在全部原生/Polar/帽径缝、完整角域分盒；四次样条按精确二进有理输入de Boor→Bernstein，三角及世界区间复用R1311源，检查每个端点有限有序。先192角×3径子片，不足再384×6，实际完整stdout/错误/成员SHA存工件，公开结果待返回。
+
+若此D、G整域严格正，源码射线速度V及V_t,V_u连续、V_uu分片有界；变分式U_q=exp∫V_u>0，U_qq由含V_uu U_q²的线性积分给出，固定径缝由有界收敛处理，U_tt=V_t+V_uV与U_tq=V_uU_q连续。镜轴V=0，腰V(0,u)=0、真帽邻域截止V=0，故逆q在完整镜肩C²且与两帽闭合。正径倍乘随后继承R1311全局方向图嵌入；该论证不替代混合叶坐标的整域正Jac或新reach。

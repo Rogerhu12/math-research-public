@@ -19,6 +19,9 @@ ec3538c1e9bbb9ec405a1cd177c20f00c1a79d1c
 19256690fda0cff33c36f2b246100b55db41efd8
 e2c192780edbe3428c00cbdbf374ed690e432441
 83b7d2e6ba79046b1f31079285d62bc9478dd509
+286a4b437482d0f60f0eb30ffa18c5a6a17a2962
+95d75ee1ad396907cfce57dbf3a0e74e1ffcae36
+575810d1ec35a38f4d7598ba78d5cea880c1cf71
 
 
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
@@ -48,7 +51,7 @@ d57bd1647e5634849c822c2269684003c181a083,
 b9a0939d2f311f3147f9b5125a851acb6f289572,
 85b7e2079be5987d269de2f4f314a186d612325e。
 
-API规则核 fb1eb642e22e0b5f11295eeeb8f8441b69316cfe 两README无差异，不算pull；23:51UTC执行器仍502，恢复即真pull。NFF均实际pull --rebase后普通重推。执行器断连时按根8/17以expected-head普通快进保存，恢复即回CLI；最新CLI已成功发表fe7015c5136e731c337292e3b2b6e3e11d4bbaae；其后执行器offline，暂按根8/17以expected-head普通快进续存实际回执，恢复后立即回真pull/CLI。22:18UTC REST403已退避恢复。完整逐次断连/重建历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/8543d5c14278f9bfe2ba1e0272bab83144431be9/topics/visible-flex-larger-amplitude/HANDOFF.md)。
+API规则核 fb1eb642e22e0b5f11295eeeb8f8441b69316cfe 两README无差异，不算pull；00:02:28UTC已重建partial clone并真pull286a4b4374，两README无差异；00:10:50UTC又重建partial clone并真pull95d75ee1，两README仍不变，回CLI普通发布。NFF均实际pull --rebase后普通重推。执行器断连时按根8/17以expected-head普通快进保存，恢复即回CLI；最新CLI已成功发表fe7015c5136e731c337292e3b2b6e3e11d4bbaae；其后执行器offline，暂按根8/17以expected-head普通快进续存实际回执，恢复后立即回真pull/CLI。22:18UTC REST403已退避恢复。完整逐次断连/重建历史见[前H](https://github.com/Rogerhu12/math-research-public/blob/8543d5c14278f9bfe2ba1e0272bab83144431be9/topics/visible-flex-larger-amplitude/HANDOFF.md)。
 
 根15仅保源/参数/run/SHA，数据只工件；题<200000000B、H<10000B。历史容量明细见log：本次仅run32/34的重复观察JSON指向b658固定全行，所有源参/输入/非替换行逐字保留，直接净17830B。GLOBAL持续复核。[接手前H](https://github.com/Rogerhu12/math-research-public/blob/1a84cc4e1e384e3d191e58c03cc768e9bfa25905/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-c9e73f4a-20261205.md)、[open](open.md)、[实读记录](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)保完整旧科学责任；这里只压重复导航。
 
@@ -56,8 +59,8 @@ API规则核 fb1eb642e22e0b5f11295eeeb8f8441b69316cfe 两README无差异，不�
 
 主静态图仍是原design26的2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b（run47233290736/job144705685635/artifact15788110867）；底图2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d在artifact15776480436。两件真实恢复核SHA，不能错用其他step3。
 
-- **直接首Gram主线**：[完整实际回执/源](notes/2026-12-05-c9e73f4a-first-gram.md)。旧M32/3实际47441876220→真联合47448836317/job145445111152/artifact15900298637；5步预算只首步接受，真实joint1 SHA98554f3d…；独立2017×253峰.00743185434、24相位.00721926829、κD9.98707145、有限法弦/D .10022402，均非完成证。腰仍.00553055。继续该实存244系数世界+固定731站guide，完整SOC/真腰/固定g嵌套源在准备；新世界需重新证D/reach。
-- **等经长主线**：[完整父/源](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。实际47433280165 Gram.00870656、κD10.000433失败；父47442378323/job145423142051仍追踪。新完整mixed源联合36世界/22纬线/76角与参考系数，5真步预算及219×131/401冻结审核；实际父由lineage核定。严格倍乘/材料消费者同时入源，仍需全域射线分母/C²及新reach。
+- **直接首Gram主线**：[完整实际回执/源](notes/2026-12-05-c9e73f4a-first-gram.md)。旧M32/3实际47441876220→真联合47448836317/job145445111152/artifact15900298637；5步预算只首步接受，真实joint1 SHA98554f3d…；独立2017×253峰.00743185434、24相位.00721926829、κD9.98707145、有限法弦/D .10022402，均非完成证。腰仍.00553055。继续该实存244系数世界+固定731站guide，原拟冻结g发现腰相容性障碍，旧精化安排暂停，改真Γ正宽平带输入；新世界需重新证D/reach。
+- **等经长主线**：[完整实际回执/源](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed47450771987/job145451659404/artifact15902443282全5物理步接受；唯一step5 SHA c9cfd21b…，独立219×131/401峰.00608590559、数值κD9.99808809。有理倍乘/整D及四标商>.20105882944已实返，射线C²需新完整有向分母源的公开核。旧47442378323仍读实际末态；继续真step5的完整自由参考/世界。
 - [旧exchange](notes/2026-12-05-c9e73f4a-conformal-exchange.md)实际47423992518零接受，末κD10.043且法弦比.09980；[Hamiltonian](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)实际47424219834八步Gram.4744、κD10.3668；[移动腰](notes/2026-12-05-c9e73f4a-mobile-waist.md)实际47430561435八步κD11.1572、法弦比.09120，时钟导数负使真实流跳过。均失败；全状态、SHA与旧未决在各完整note，不将其结果再列待读。
 - [方向图嵌入](notes/2026-12-05-c9e73f4a-mobile-embedding.md)实际47438129889/job145408466296/artifact15895464283全384角/672径通过，覆盖真mobile8正倍乘；其厚度失败保持。
 

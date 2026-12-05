@@ -1,0 +1,90 @@
+name: Visible larger fixed material ray flow certificate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-c9e73f4a-ray-flow.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_ray_flow_bound.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TOPIC_CODE: topics/visible-flex-larger-amplitude/computations
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy mpmath osqp
+      - name: Verify the three actual archived inputs
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          root=Path('warm');root.mkdir();out=Path('output');out.mkdir();receipt=[]
+          rows=[
+            (47206025779,144610298046,15776480436,'step3.json','b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
+            (47233290736,144705685635,15788110867,'shape4.json','02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659','2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b'),
+            (47433280165,145391840973,15894905948,'field.npy','50b029660b463df5fb36ac2d7e4533e4d1ac806fc2c0104f7ce54814da8fe780','1c35704d2b1716241e0046c5b410c4f52c3b5e91420737151e6c02bdacad755c')]
+          for run,job,artifact,name,za,member in rows:
+              archive=root/(str(artifact)+'.zip')
+              for i in range(5):
+                  with archive.open('wb') as f:
+                      cp=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{artifact}/zip'],stdout=f)
+                  if cp.returncode==0 and hashlib.sha256(archive.read_bytes()).hexdigest()==za:break
+                  time.sleep(min(3*2**i,30))
+              else:raise RuntimeError('input archive unavailable or incorrect')
+              with zipfile.ZipFile(archive) as z:
+                  matches=[p for p in z.namelist() if Path(p).name==name]
+                  if len(matches)!=1:raise ValueError('ambiguous input member')
+                  data=z.read(matches[0])
+              if hashlib.sha256(data).hexdigest()!=member:raise ValueError('incorrect member digest')
+              (root/name).write_bytes(data)
+              receipt.append(dict(run=run,job=job,artifact=artifact,archive_sha256=za,path=matches[0],member_sha256=member,bytes=len(data)))
+              (out/'inputs.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt[-1]))
+          PY
+      - name: Check the full denominator with outward intervals
+        run: |
+          python - <<'PY'
+          import json,os,subprocess,sys
+          from pathlib import Path
+          out=Path('output');record=[]
+          for n,s in [(192,3),(384,6)]:
+              cmd=[sys.executable,str(Path(os.environ['TOPIC_CODE'])/'c9e73f4a_ray_flow_bound.py'),'warm/step3.json','warm/shape4.json','warm/field.npy','--angular',str(n),'--split',str(s)]
+              log=out/f'flow-{n}-{s}.txt'
+              with log.open('w') as f:
+                  cp=subprocess.run(cmd,stdout=f,stderr=subprocess.STDOUT)
+              print(log.read_text(),end='')
+              record.append(dict(angular=n,split=s,returncode=cp.returncode,log=log.name))
+              (out/'attempts.json').write_text(json.dumps(record,indent=2)+'\n')
+              if cp.returncode==0:break
+          else:raise SystemExit(1)
+          PY
+      - name: Hash all available certificate outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          p=Path('output');p.mkdir(exist_ok=True)
+          rows=[dict(path=str(q.relative_to(p)),bytes=q.stat().st_size,sha256=hashlib.sha256(q.read_bytes()).hexdigest()) for q in sorted(p.rglob('*')) if q.is_file()]
+          out=dict(commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),files=rows)
+          (p/'manifest.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-c9e73f4a-ray-flow-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30
