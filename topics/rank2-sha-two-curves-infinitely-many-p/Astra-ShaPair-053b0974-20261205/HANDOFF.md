@@ -59,13 +59,15 @@
 
 - [R43原整测度](results/R43-supplement-the-original-integral-sigma-measures-and-signed-moments.md)：固定P_d在普通形式参数中整，给W值有界μ_d，单位/非单位总质量均精确0。所有k的除p矩符号统一：P_(k(p−1))/p^(1+v_p(k))≡(k/p^v)a_p^(k−1)P_(p−1)/p。原s为unit等价单位Mellin线性系数为unit；横向非消失仍开。
 
-当前主攻R41同窗固定系数及实际rank/height比较，另继续R43两个固定单变量原源的移动导数浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
+- [R44](results/R44-one-reciprocal-mark-and-one-delannoy-reflection-table-at-all-primes.md)：全素同一个𝒥_d(1/y)=−y𝒥_d(y)，原H为Delannoy logarithm B_D的同一m=(p−1)/2读数。固定窗T_N六列覆盖全部反射高尾modp⁴，真实共同分母/height皆exp(O(N))；原三log及真正矩阵rank/height仍开。
+
+当前主攻R44同conic两端与实际rank/height比较，另继续R43两个固定单变量原源的移动导数浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 727b71ff9bb27d818fe9d53d792e206bdd6a8591
+- public_read_commit: ad0b4173139e10fbc16b06d15a9d19a7cbb1d269
 - private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

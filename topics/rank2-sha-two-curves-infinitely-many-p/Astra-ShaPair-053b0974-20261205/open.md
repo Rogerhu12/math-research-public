@@ -298,3 +298,7 @@ R42已将common CM vector换成同一个固定theta的raw整数坐标，且其p-
 ## R43：原整sigma测度、精确单位质量及全k符号
 
 完整证明：[原整测度](results/R43-supplement-the-original-integral-sigma-measures-and-signed-moments.md)。已刊Mazur–Stein–Tate Th1.3的唯一性配合[i]迫ordinary c=0，故原complex sigma在形式参数中就是整σ_p，U=σ_p/s为整unit。由完整J及不变导数得到原P_d的整形式级数，经已刊Bannai–Kobayashi §3.1的W上普通形式群同构得到真实有界测度μ_d，矩M_m=Ω^mP_m。R42全k深度经一致极限给μ_d(Z_p×)=μ_d(pZ_p)=0精确等式；并对t=v_p(k)、k₀=k/p^t给P_(k(p−1))/p^(1+t)≡k₀a_p^(k−1)P_(p−1)/p modp，包含p|k且符号统一。单位Mellin级数位于T W[[T]]，指定线性系数为unit当且仅当原s_d非零；该线性系数横向非消失尚开。还给真实形式p-torsion迹精确为零。
+
+## R44：全素同一原标记与Delannoy四位反射表
+
+完整证明：[全素自反坐标](results/R44-one-reciprocal-mark-and-one-delannoy-reflection-table-at-all-primes.md)。从两曲完整原u,γ列表，实际dyadic平移给F₊(1/X)=−F₋(X)。两次精确Landen代换统一ordinary/inert原H为(−1)^s2^(−m)[y^m]𝒥_d(y)B_D(y)^(−p)，m=(p−1)/2，B_D=ΣD_j y^j/(2j+1)，D_j为中央Delannoy整数。固定有理标记严格满足𝒥_d(1/y)=−y𝒥_d(y)、𝒥_d(0)=0；原p共振系数因此完全不参与原读数。反射多项式T_N(−1−x)=T_N(x)给N/2+2<p≤N全部1≤j≤m的同一六列展开modp⁴，含整个reciprocal upper correction；每列与共同分母的高度exp(O(N))。所有系数常数、gamma及平方根支已付。原三log卷积和迫多估值的同一共同非零minor仍须继续，未把该表当作非消失。
