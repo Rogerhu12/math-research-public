@@ -1,0 +1,176 @@
+{
+  "run_id": "47464909476",
+  "case": "H080-five-half-fields-original-iterations-mapped-source-axis-replay",
+  "manifest": {
+    "bytes": 21016,
+    "git_blob_sha1": "0829aca71caa04c01f2f9f132b7cb9db6b6f695f",
+    "sha256": "37db344b07556d6759a1982141d8725e60c07a7e5f097b778c8860426311e66f"
+  },
+  "archive": "47464909476/1/H080-five-half-fields-original-iterations-mapped-source-axis-replay/15917503836/7cfaee75412cbefc58ae73360e5d0d2be968cd72b6695c3b40621001d7f21380",
+  "physical_plan_sha256": "439b094b2e36526747c8a22e4a3d37e7222f9e8eee8ca8cfa2f329a8ae493ac5",
+  "axes": {
+    "current_equals_screen": false,
+    "source_axes": [
+      {
+        "original_nodes_and_weights": true,
+        "recovered_Gauss_scalars": false
+      },
+      {
+        "original_nodes_and_weights": true,
+        "recovered_Gauss_scalars": false
+      }
+    ],
+    "current_natural_checks": {
+      "exact_original_G3_layout": true,
+      "real_three_action_checks": {},
+      "source_squares_verified": true
+    },
+    "screen_natural_checks": {
+      "exact_original_G3_layout": false,
+      "real_three_action_checks": {
+        "0.1": [
+          6.959758232097905e-16,
+          9.335121299899472e-16,
+          1.0340087772766096e-15
+        ],
+        "0.8": [
+          5.546884831986743e-16,
+          6.707552167843898e-16,
+          5.985244506107436e-16
+        ]
+      },
+      "source_squares_verified": true
+    },
+    "current_native_six_jets": [
+      7.489711975616764e-14,
+      1.3714793190011676e-12,
+      1.1932308982033624e-12,
+      2.491282128508354e-10,
+      1.9454733195245748e-10,
+      1.2499758584964826e-10
+    ],
+    "reference_native_six_jets": [
+      7.490666073528551e-14,
+      1.3714931967889754e-12,
+      1.193240412077426e-12,
+      2.491284817329742e-10,
+      1.945473047118779e-10,
+      1.249976294345756e-10
+    ]
+  },
+  "geometry_cache": {
+    "calls": 1236488,
+    "hits": 1236156,
+    "read_seconds": 273.7821665800958
+  },
+  "fields": [
+    {
+      "degree": 0,
+      "iteration": 67,
+      "field_sha256": "9f692262ac59d65d28578e724ff09b2e568b75be37df700ef14ab35143271717",
+      "C_mm": 4.4887111029744435,
+      "S_mm": 4.584542575513788e-16,
+      "energy_J": 0.028917344522840782,
+      "G3_projected_inf": 0.0021526222550164228,
+      "G3_projected_l2": 0.009792020761352375,
+      "stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.002152621426814689,
+      "last_accepted_step": 0.00048828125,
+      "cache_sha256": "9fcffca87cdf0ed0b5a9e2d2ab3f7828f3054190a526c7a927d4466d452449f7",
+      "payloads": {
+        "energy_N_mm.npy": "b1309a09ce54a6ba40bfd5a3936626e72b9d08f9b7f0dd62753fd61336955d4e",
+        "gradient.npy": "a04844b1b810ef0380668446fb6ebc13c977bc09f591223a1b6178d9a403b5cc",
+        "inverse.npy": "9281a09088c26630110e3487efab3ee9a488817f087e180d0a87d0c834ad9997"
+      },
+      "stationary_at_G3": false,
+      "final_G5_available": false
+    },
+    {
+      "degree": 30,
+      "iteration": 68,
+      "field_sha256": "549088c59fb5c019b9cea68db479928b83c9bc20ac707a384e458912378d70be",
+      "C_mm": 4.488711102974401,
+      "S_mm": -6.128431095930864e-14,
+      "energy_J": 0.079262851588128,
+      "G3_projected_inf": 0.0027839720863631406,
+      "G3_projected_l2": 0.01566285982252333,
+      "stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.002783976724122968,
+      "last_accepted_step": 0.000244140625,
+      "cache_sha256": "cc3497227d85e732a94cb5f20f961d8386e1ce68348614d295763d53a274c63b",
+      "payloads": {
+        "energy_N_mm.npy": "cdd444b86b4c410ce0e9e3e0fc6b977d513eea11a6548bcc7db1cbc12011f765",
+        "gradient.npy": "04d8b20dd373f50ed84dfc3ef843576293269824c90ecb0bf827629a1206c6ed",
+        "inverse.npy": "49b6a1e6b583ef027502fe0ceb5fb17fb13e14e8441bd498d256e0abed4a3c3a"
+      },
+      "stationary_at_G3": false,
+      "final_G5_available": false
+    },
+    {
+      "degree": 45,
+      "iteration": 68,
+      "field_sha256": "87c71ab4db3bce9f86318be55673233652a4941548c895d4623cd7758ed16d13",
+      "C_mm": 4.488711102974429,
+      "S_mm": 9.947598300641403e-14,
+      "energy_J": 0.12606530054758563,
+      "G3_projected_inf": 0.0018624988971036823,
+      "G3_projected_l2": 0.009430379024814924,
+      "stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0018624990899067282,
+      "last_accepted_step": 0.00048828125,
+      "cache_sha256": "f470c77511a218a0ff2a403fc9c3a673f1a273206aeb2e0b68f7f502563fa325",
+      "payloads": {
+        "energy_N_mm.npy": "4d9f29b8483c05f3b5d7818ccfd6c1d1355b03f9471447fe72c5c952ff1ce4b6",
+        "gradient.npy": "e06259429b18cfc7218acd5ca9f169b714555b220af87c2c25d4c3f0052fe925",
+        "inverse.npy": "f4141305813806b15e750bde4572d8f5987aaa3ce526632a0b9b7501ca48cf39"
+      },
+      "stationary_at_G3": false,
+      "final_G5_available": false
+    },
+    {
+      "degree": 60,
+      "iteration": 68,
+      "field_sha256": "3352a05ef1a2f9f6d1140f937c428ea9ef1b88cea7a5e9b867cde85c26a50858",
+      "C_mm": 4.488711102974458,
+      "S_mm": 6.039613253960852e-14,
+      "energy_J": 0.17011852729552276,
+      "G3_projected_inf": 0.002197243984653387,
+      "G3_projected_l2": 0.011479710549977628,
+      "stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.002197244671859291,
+      "last_accepted_step": 0.000244140625,
+      "cache_sha256": "1f74a0dff1135e4254d2fcb95f08226fcdc8ab942c4de0b335924cdc0be58ae2",
+      "payloads": {
+        "energy_N_mm.npy": "34e9892a4d8c85d3f27806dcd5ef01bc274c414320d430fd3765c6bdcdf127d1",
+        "gradient.npy": "7bac8021f5f0498d9f7f8685bbcdb2b37a05f198c6cd16cf1e785507ce4a9fd8",
+        "inverse.npy": "8c776068e88bd766625ea714664b8f20b73eaceb1759401562e5560b7df2cf18"
+      },
+      "stationary_at_G3": false,
+      "final_G5_available": false
+    },
+    {
+      "degree": 90,
+      "iteration": 68,
+      "field_sha256": "3b8dc4b971bd6c029ce216d6e970b9f56d0bb86582c1af014ba5c8754b957d11",
+      "C_mm": 4.488711102974307,
+      "S_mm": -3.4884932442388e-15,
+      "energy_J": 0.2119296381970763,
+      "G3_projected_inf": 0.002767931170825609,
+      "G3_projected_l2": 0.01260853643281186,
+      "stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.002767930893506367,
+      "last_accepted_step": 0.00048828125,
+      "cache_sha256": "97ab9944eb0fabc7b73dfd49fe407da0036a5c1f62f91f9070958698614dec9d",
+      "payloads": {
+        "energy_N_mm.npy": "c99f414d909ca8e35db977537b178a0c0ec180adfe781736327a2bc566513d0a",
+        "gradient.npy": "91d88471e13e4a8845a3432f9c2805e9452fa1d6f4eb553f34b293a8cf3b7381",
+        "inverse.npy": "c98c43e8e6074a5a3d92a04c3e1150ef71095afd9994134116156818192880a1"
+      },
+      "stationary_at_G3": false,
+      "final_G5_available": false
+    }
+  ],
+  "stationary_fields": 0,
+  "comparison_with_prior_space_available": false,
+  "deformed_stability_assessed": false
+}
