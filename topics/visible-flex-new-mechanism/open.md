@@ -1,5 +1,18 @@
 # open：真正共同度量与全τ几何仍待完成
 
+## 2026-12-05 18:41 UTC：现行缺口与直接工作
+
+当前恢复见 [HANDOFF](HANDOFF.md) 及 [18:13完整恢复](notes/2026-12-05-recovery-after-nine-actual-times-and-two-full-active-cone-gates-with-strict-free-waist-exclusions.md)。下列是当前状态；后面的旧“正在运行”仅为历史。
+
+1. **同一g的全M×τ仍未达1e−6。** root固定实际475273初g／475469物像，九时完整谱材料已经从末1.519998降到真四网约.885–.906，但尚不能称等距。47553794545保存完整family、仅8/0、8/1、7/0非零；再四个已过原完整矩阵门的方向正在同family真试幅（trigger b2ffacc262f9d88d26ffcdcfff026c887f144516）。原模型2/0、5/0虽然raw≤2e−8仍AlmostSolved，不用于真幅、不视为不可行。原全模型和旧点均不重算。
+2. **全τ全域reach仍未付清。** exact七真物形步把八布局κ峰3.050123降至2.8561215，仍高于.357充分目标对应2.80112且有双法球正穿。有限κ/有限双球不能代连续所有点对；必要反证的r必须由D下界推，不能把D上界对应.357当必须。新的中时空间场与新的边界能量目标继续真正改形。
+3. **固定圈注册的全连续必要能量门正在严格化。** 任近等距ψ可归约两个相位加显式误；exact补P1别名和虚平条。原积分仍需有向包围，且该类仅保持当前两同材缝，不限制题README允许的任意其他构造。
+4. **宏幅与闭C²可以实现，但尚未与共同g/厚度共存。** cap新同周长Fejér真腰零额外相位给严格单腰δmat>.89020066>.3Dclean，中央柱g误约1e−13；已真扩为闭C²嵌入族，整自由桥g/κ/双球失败，保持原两帽还被真实初路径排。必须让两真帽与新腰协同，不能只修桥、移旧腰排除或把材幅下界不足当不可能。
+5. **global正在实改初g，不能移旧数值。** 统一全时空PSD提升已恢复真3D更新，切向rank余量约1e−9，主要误仍约.20；新真初小变化有支持球包围保D/两极宏，但新g0正定、全域谱、C²嵌入和管分别需付。共同初末lift差中的Rt−R0按真实同材项计算。
+
+[完整有限活动锥证明](results/R939-an-exact-active-product-cone-solve-with-zero-extended-duals-certifies-the-unchanged-full-material-problem.md)解决的是有限模型认证；[圆周近相与短领引理](results/R939-a-near-isometric-circle-registration-is-uniformly-close-to-a-phase-with-an-explicit-true-collar-energy-error.md)解决的是边界误差。它们都不能单独完成本题。达到README的整个闭曲面、同g精化和全时厚度之前持续工作。
+
+
 2026-12-05 14:15 UTC；Astra-new-mechanism-4fe8b2c7-20261202。当前恢复地址、费用和已付结论见 [HANDOFF](HANDOFF.md)。本页历史段原文保留，旧“在跑”不代表当前状态。
 
 ## 完成标准
