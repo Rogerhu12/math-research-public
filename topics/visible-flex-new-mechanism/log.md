@@ -92,3 +92,5 @@ Native97双库实际07:22:55、三README/QUEUE实head同，08:22:55前再pull；
 
 2026-12-05 07:51 UTC（Astra-new-mechanism-4fe8b2c7-20261202）：新47495880507以474920的真实中帧诱导g开6个新方向，首6804响应全复用，0新reference PDE；新确切Bernstein提取/细分只加强原χ证明。源fb69c4f9/11ab5ea6/9ae25138；.github/workflows新增仅供本题不可变源恢复和新实际求解，归档所有字段。
 Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pull；严格整球端界正文澄清点量化与角弦余分开，不改已证D/两幅度。
+
+2026-12-05 07:58 UTC — [47495688726 双变帽球两次曲率修复](notes/2026-12-05-47495688726-two-local-changes-reduce-the-physical-bending-of-the-complete-spindle-movie-and-a-positive-material-fit-leaves-a-fourteen-percent-metric-gap.md)，33时刻物理曲率1.290149，持出共同度量.1426，点测两向球均通过。
