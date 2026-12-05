@@ -322,7 +322,7 @@ jobs:
               compile(b,ref['path'],'exec')
           for k in ('basis_config','original_config'):
               pin=cfg[k];b=(base/pin['path']).read_bytes();assert sha(b)==pin['sha256'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==pin['blob']
-          slots={"relocated_return":["summary"],"native":["samples"],"pose_return":["0_state","1_state"],"displaced_return":["summary"],"carry_return":[k for k,v in cfg["carry_return"].items() if isinstance(v,dict) and k.endswith("_full0")]}
+          slots={"relocated_return":["summary"],"native":["samples"],"pose_return":["0_state","1_state"],"displaced_return":["summary"],"carry_return":["summary"]+[k for k,v in cfg["carry_return"].items() if isinstance(v,dict) and k.endswith("_full0")]}
           for name in slots:
               pin=cfg[name]
               folder=Path('returned')/name;folder.mkdir(parents=True)
