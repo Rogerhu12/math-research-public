@@ -1,0 +1,24 @@
+{
+  "name": "contact-H060-fixed-sync-actual-phase632-fine-pads-from-A-to-10",
+  "script": "contact_H060_fixed_sync_from_natural_A_phase632_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_fixed_sync_from_natural_A_phase632_4f20805d.json",
+    "--registration-sha256",
+    "0afaf323e312cb88a1ada74855d3e975afe82c5738b340b56dc57ad145f02f43",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "2",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
