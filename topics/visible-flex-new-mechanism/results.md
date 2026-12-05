@@ -207,3 +207,5 @@
 - [A full 25-station continuation against the actual initial spindle metric reduces strain at all four measured layouts and fails both curvature and contact.](notes/2026-12-05-47527698643-continuing-the-actual-initial-spindle-metric-through-the-prescribed-cap-motion-misses-the-full-time-strain-and-ball-budgets.md)
 
 - [The full $h=.91$–$1.14$ family of tilted complete spindle disks has injective signed normal layers through .36 and a uniform open gap from the hard waist.](./results/R939-a-global-triangular-deformation-of-space-replaces-a-complete-marked-spindle-disk-by-another-realization-of-the-same-spherical-metric.md#one-uniform-box-for-the-actual-tilted-spindle-disks)
+
+- [Disjoint narrow planar-cuff donors in arbitrary rigid networks have uniformly small total motion at fixed reach. Relative widths at most one millionth give displacement below .218 times the initial diameter, independently of genus and the number of joints.](results/R939-disjoint-narrow-planar-cuff-donors-in-arbitrary-rigid-networks-have-uniformly-small-total-motion-at-fixed-reach.md)
