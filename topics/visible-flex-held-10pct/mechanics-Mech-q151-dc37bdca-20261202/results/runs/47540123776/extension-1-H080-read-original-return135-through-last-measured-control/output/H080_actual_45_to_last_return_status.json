@@ -1,0 +1,133 @@
+{
+  "status": "source_stationary_history_complete",
+  "accepted_rows": 73,
+  "originally_received": 45,
+  "planned_rows": 73,
+  "cycle_complete": true,
+  "actual_last_control": {
+    "index": 72,
+    "degree": 0.0,
+    "field": {
+      "member": "points/cycle_072/states/19386bcd9deac809c91974495482771cf011e8a18b47a63e71cd3fda8f5a3265.npz",
+      "x_sha256": "19386bcd9deac809c91974495482771cf011e8a18b47a63e71cd3fda8f5a3265",
+      "npz_sha256": "9a77da34f363f9f579b75eca133206b6136b1df6f384965a465127361cc7c5d5",
+      "iteration": 6
+    },
+    "node_contract": "fbddd112efb12b0add75cb40019514a904f334138ae788326eea673b000ed9cf",
+    "document_sha256": "0bb458c2e89dea3a11e1f3b7f43f2b2e8b6cde888c7ad38d07aea710d179e013"
+  },
+  "source_stationarity_gate": 2e-05,
+  "source_identity": {
+    "member": "history_identity.json",
+    "bytes": 2106,
+    "sha256": "e8103d4da68d6930d6ce72e855a4ec74983d5b9ea392227b0c2b2390c476b807"
+  },
+  "source_csv": {
+    "member": "phase_history.csv",
+    "bytes": 24073,
+    "sha256": "20b5372fd308a17816283bf0eb7006c7fb2605dd75dad2b1c1aba78288e7f81d"
+  },
+  "source_summary": {
+    "member": "path_summary.json",
+    "bytes": 354467,
+    "sha256": "03c5a748ef786f0e629426a429cafd1a37672e03507b20fed475d31da07c78b0"
+  },
+  "producer": "3843076e4ba94aeea984daecf04b6f3c46cdca7b0c4389c380bfb3c54945b2cb",
+  "exceptions_on_new_sources": [
+    {
+      "index": 72,
+      "degree": 0.0,
+      "observable": "quadrature_exterior_abs",
+      "coarse": 1.2439059490797343e-09,
+      "fine": 1.3022902797646287e-09,
+      "absolute_difference": 5.83843306848944e-11,
+      "relative_to_abs_fine": 0.0448320405919382,
+      "passes_fine_2pct": false,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 0.0448320405919382
+    },
+    {
+      "index": 72,
+      "degree": 0.0,
+      "observable": "quadrature_interior_abs",
+      "coarse": 1.2484768238037827e-09,
+      "fine": 1.3080710880008214e-09,
+      "absolute_difference": 5.959426419703869e-11,
+      "relative_to_abs_fine": 0.045558888002118485,
+      "passes_fine_2pct": false,
+      "zero_fine_denominator": false,
+      "legacy_symmetric_difference": 0.045558888002118485
+    },
+    {
+      "index": 72,
+      "degree": 0.0,
+      "observable": "maximum_surface_abs",
+      "coarse": 1.2484768238037827e-09,
+      "fine": 1.3080710880008214e-09,
+      "absolute_difference": 5.959426419703869e-11,
+      "relative_to_abs_fine": 0.045558888002118485,
+      "passes_fine_2pct": false
+    },
+    {
+      "index": 72,
+      "degree": 0.0,
+      "observable": "torque_Nm",
+      "coarse": -5.612101153713089e-17,
+      "fine": -5.0126523137859035e-17,
+      "absolute_difference": 5.994488399271855e-18,
+      "relative_to_abs_fine": 0.11958715713806212,
+      "passes_fine_2pct": false
+    },
+    {
+      "index": 72,
+      "degree": 0.0,
+      "observable": "S_constraint_reaction_N",
+      "coarse": -3.125675397260589e-15,
+      "fine": -2.7918105318972146e-15,
+      "absolute_difference": 3.3386486536337436e-16,
+      "relative_to_abs_fine": 0.11958722182213838,
+      "passes_fine_2pct": false
+    }
+  ],
+  "compared_out_return": 324,
+  "within_2pct": 297,
+  "outgoing_work_J": -3.706970239537172e-08,
+  "actual_return_work_J": -2.0270212123998238e-07,
+  "cycle_work_J": -2.397718236310173e-07,
+  "measured_maximum_absolute": {
+    "C_mm": 8.977422205948898,
+    "total_J": 0.1019077919423415,
+    "membrane_J": 0.003907983037423309,
+    "bending_J": 0.09799980890491819,
+    "torque_Nm": 0.2023896409930296,
+    "membrane_peak_abs": 0.0013044883686680944,
+    "exterior_peak_abs": 0.006932521098512622,
+    "interior_peak_abs": 0.006018437628936222,
+    "maximum_surface_abs": 0.006932521098512622
+  },
+  "terminal": {
+    "angle": 0,
+    "C_mm": 8.977422201062248,
+    "C_over_C0": 0.9999999994556734,
+    "total_J": 1.0346609106639373e-17,
+    "terminal_minus_initial_total_J": 1.0346609106639373e-17
+  },
+  "next_control": null,
+  "other_originals": [
+    {
+      "member": "prior_return135_trial.json",
+      "bytes": 2543,
+      "sha256": "a0191a52dc4a3fb7e9319420f993dbe7071a99bb077b8b4c664e82a2156cacc9"
+    },
+    {
+      "member": "return_face_135/candidate_trials.json",
+      "bytes": 1108,
+      "sha256": "e61dae0ddcdd0108c8632050f627d98749c38c631a98cb294c6a0676ff7b549a"
+    },
+    {
+      "member": "return_face_135/returned_boundary_controls.json",
+      "bytes": 9971,
+      "sha256": "f162ceb5e9e386501fa18f749f7b8be88b858139af707d8fc93e12b6713fa6c5"
+    }
+  ]
+}
