@@ -50,3 +50,35 @@ The rotational defect \(L=(R_u-R\Omega_u)R^T\) obeys \(L_s=-R{\cal F}R^T\). The 
 The second formula follows by exchanging the order of the two radial integrals. It uses the actual spatial lever and the transported signed curvature vector. A direct upper bound replaces the cross product by the product of norms and integrates over this same radial interval. When the determinant is exact, the curvature density of the connection comes solely from the two Codazzi defects. With smooth time-dependent inputs the formulas apply for every time to the same \(G\).
 
 To pass from \(e\) to the relative metric, write \(\partial_u X_0=d_{12}t_{1,0}+d_{22}t_{2,0}\), \(d_{22}>0\), in the oriented reference frame. The two physical columns after multiplication by \(D_0^{-1}\) are \(R t_{1,0}\) and \(R t_{2,0}+e/d_{22}\). If \(w=e/d_{22}\), put \(A=2(Rt_{2,0})\cdot w+|w|^2\) and \(B=(Rt_{1,0})\cdot w\). The exact largest absolute relative Gram error is \((|A|+\sqrt{A^2+4B^2})/2\). This is the transposed two-column identity from the [unit-tangent development](R939-a-closed-unit-tangent-evolution-controls-the-complete-fixed-metric-by-one-periodic-primitive.md), now driven by the transported connection curvature moment. At the upper end a matching full frame and position are also required. If both connection equations hold on the whole cylinder and the upper-end forms agree on a connected common cap collar, checking one upper position and frame fixes the relative rigid placement on that collar. With residual curvature the separate upper matching conditions persist. Principal-curvature bounds, nonlocal rolling and recognition of the desired two displacements remain independent conditions on the actual developed map.
+
+## Recovering one true upper cap when its rigid pose can be selected
+
+Assume that on a fixed upper sleeve the form \(b\) agrees with the form of a known exactly isometric cap \(Y_+\), whose frame rotation relative to the reference is \(Q_+\). The pose of this cap in space is free. Along each fixed material angle both \(R\) and \(Q_+\) solve the same radial rotation equation. Thus \(A(u)=RQ_+^T\) is independent of \(s\) on the sleeve. Fix an arbitrary spatial pivot \(o\). The positional equation gives a vector \(d(u)=X-A(u)(Y_+-o)\) which also is independent of \(s\). At one sleeve cross section,
+\[
+ A_uA^T=L,\qquad d_u=e-A_u(Y_+-o).
+\]
+Here \(L,e\) are precisely the zeroth and first signed curvature moments above. The two identities require no estimate of a derivative of the connection curvature.
+
+Choose a base angle \(u_*\), \(\bar A=A(u_*)\), \(\bar d=d(u_*)\). Suppose \(\|L\|_{\rm op}\le M_0\), \(|e|\le M_1\) on that cross section, and \(|Y_+-o|\le P\) on the sleeve. With period \(2\pi\), the geodesic distance in \(SO(3)\) from \(A(u)\) to \(\bar A\) is at most \(\pi M_0\), integrating the shorter material arc. Likewise \(|d(u)-\bar d|\le\pi(M_1+PM_0)\). Require \(M_0<1\) so that the principal rotation logarithm \(W(u)=\log(\bar A^TA(u))\) has rotation angle \(<\pi\). Then
+\[
+ \|W\|_{\rm op}\le\pi M_0,\qquad
+ \|W_u\|_{\rm op}\le(\pi/2)M_0 .
+\]
+Indeed the body differential of the exponential at \(W\) averages conjugations by \(\exp(-vW)\), \(0\le v\le1\). In axial-vector coordinates it fixes the axis, and on its perpendicular plane its singular value is \(2\sin(\theta/2)/\theta\ge2/\pi\). This also proves the uniform bound when \(W=0\).
+
+Take a smooth scalar cutoff \(\zeta(s)\in[0,1]\) identically one on the inner open end of the sleeve and identically zero on its upper open end. Use the actual map
+\[
+ \widetilde X(s,u)
+ =\bar A\exp(\zeta(s)W(u))(Y_+(s,u)-o)
+       +\bar d+\zeta(s)(d(u)-\bar d).
+\]
+It agrees on open collars with the full radial development below and one fixed-rigidly-placed copy of the true cap above. The chosen rigid pose may vary continuously with physical time. Inside the sleeve differentiate this expression and remove the common rigid rotation from the two tangent columns. The difference from \(dY_+\) has operator norm, on unit \(G\)-tangent vectors, at most
+\[
+ \eta= \|ds\|_{G^{-1}}|\zeta'|
+          \{\pi P M_0+\pi(M_1+P M_0)\}
+       +\|du\|_{G^{-1}}\zeta
+          \{(\pi/2)P M_0+M_1+P M_0\}.
+\]
+The radial rotation derivative is \(\zeta' W\) in its body coordinates. The angular derivative of \(\exp(\zeta W)\) has norm at most \(\zeta\|W_u\|\), by the same conjugation average. The translation derivative has the displayed bounds from \(d-\bar d\) and \(d_u\). The relative metric error therefore is at most \(2\eta+\eta^2\) everywhere on the sleeve, with regular immersion wherever \(\eta<1\). The coordinate norms are finite on a fixed nonpolar compact sleeve. For a \(C^2\) sewn map use inputs making \(A,d\) twice continuously differentiable in \(u\), as holds for smooth radial data and a smooth connection. For an interface construction of lower regularity, that requirement must be checked for the actual developed traces.
+
+In particular, on one fixed \(G\), uniform decay of the first signed moment in the free annulus (relative to \(d_{22}\)) and of the zeroth and first moments on one upper sleeve cross section suffices for uniform decay of the complete metric error after this explicit sewing. The statement allows the upper endpoint pose dictated by the constructed field; a prescribed pose requires its own position and orientation comparison. Conditions on reach, diameter, endpoint displacement and any convergence required of the physical family still concern the resulting sewn maps. A fixed macroscopic end condition cannot be replaced by letting the time interval shrink.
