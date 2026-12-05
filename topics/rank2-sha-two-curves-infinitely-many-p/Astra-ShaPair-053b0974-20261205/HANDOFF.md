@@ -31,13 +31,13 @@
 - R85每个原signed cell在反轴除点域全整、全复嵌入一致有界；R87同一原截面的signed两轴互反含全部Gauss相位。R88唯一trace-zero X在反轴完全整，bad恰全局整，非零时π分母精确j−1−v_pM′。其house/能量界、Gaussian常数校准及固定circle分布仍与bad兼容；不能换任意整原像或取振荡radial值作普通点值。
 - R90同一负母完整Mellin P与实际负Heegner族同T阶；原old全split范围由R94以实际Qp connected线、两变量slope0 regulator和层相位刚性扩到所有充分大Gaussian split p。原usual有限恰P′(0)≠0，也恰存在e使v_p b^-_{(p−1)p^e−1}<2(e+1)。bad给P∈T²及所有j的2+2v_pj整除。固定锚只给同prime-index特征零相对密度一非零，未给moving-p浅赋值。新补篇证明所有充分大split p的每个原CM child像均非挠，因此裸Euler primitives的physical radius精确止于首壳；不外推到带nonprincipal可逆项的固定差分。
 
-- R91固定四Gaussian方向的真实负母二阶逆K：所有good位首壳、joint inert无条件第二壳、joint old-split ordinary bad第二壳；physical代数坐标共同分母含全部t_p与p>N的D(n)。K几何超越但scalar图非A-analytic；scalar和half-weight的size缺陷在全部大惰p发散，已严格排除A-analytic。全去权K/J′亦有真实四向Petersson谱超越；其首壳极恰由原Z₁决定。裸D的E-split prefix已≳HlogH；真scalar graph幂表/外幂分别有½HlogH、¼H²logH惰下界，两者对象不同。继续完整去权后的全位实际条件。
+- R91固定四Gaussian逆K保完整wild/nonunit。scalar/half-weight真实图无条件非A-analytic，全去权谱仍超越；裸D的Esplit prefix≳HlogH，实际scalar graph与外幂惰成本分别½HlogH、¼H²logH。对象不同，不能把这些下界混为单列或neutral图结论。
 
 - R92原full p-Hecke把同一Mellin阶传到每个annulus；R94补篇保真实old quartic ε相位，把它扩到所有大Gaussian split p。joint且t_p=0及原E-Frob条件下，usual Sha∞恰fixed物理K全盘bounded/全整；finite则A=dY₂在每个primitive p^k-root有非零simple pole，留数赋值v_pM′−(k−1)。反向bounded⇒bad无需joint/t。一差A_i却无条件全整；惰joint亦有真ρ‖h_i‖≤p^t、t=0 size≥ρ³。global minor须保原单A信息和全部其余位费用。惰首壳最低位现等价于fixed b^-_p、b^-_(2p+1)均恰v=2；原ordinary H_n有同一det递阶同余，浅位NV仍缺。
 
 - R93在原four方向允许选择中预设一个pure-wild锚；原individual CM非挠经d(uK)真实residue排有理变系数依赖，旧det修正U及四同sphere谱排常数依赖。两原block Hankel所有2n shifted行满秩。新补篇由CM高度、五点p进插值证individual两行log秩二，再以真实residue/Vandermonde得线性列窗J≤(ℓ+4)n+C；锚与C固定。两行共用first-shell m维空间，完整wild/Esplit/arch费用未闭合。
 
-- R95去掉quintic权，用同一十个δ_iδ_j：适配physical模型全位log像格指数O(H^(5/4))，保全wild及S位；full local generation的ordinary处usual无限恰全整germ像。全split范围用R94 ε。复Petersson像无条件不含原Ω；新补篇已构同一k系数兼容十tuple：G上全整、各arch完整Schwarz盘holomorphic、prefix logden O(H^(5/4))。仍未升Hilbert解或控制边界能量，arch固定缩放仍O(H²)。
+- R95去掉quintic权，用同一十个δ_iδ_j：适配physical模型全位log像格指数O(H^(5/4))，保全wild及S位；full local generation的ordinary处usual无限恰全整germ像。全split范围用R94 ε。复Petersson像无条件不含原Ω；新补篇已构同一k系数兼容十tuple：G上全整、各arch完整Schwarz盘holomorphic、prefix logden O(H^(5/4))。新boundary补篇无需前像automorphy即证同H最小归一energy及两行Gram λ_min→∞；兼容tuple可只多O(1/H)费用。仍缺原bad的能量上界/代数乘积公式，arch固定缩放仍O(H²)。
 
 - R96在R81进程加311独立负号，TYZ两个真Rédei rank与原old/split新p toric test给两负母quadratic分量非零。实际点degree有界、formal log估值O(p²)，任固定m方向的原H-jet共同integer denominator有logD_H≳(2^(-7-m)/3)HlogH。此为nonprincipal实际target费用，不是usual成功p。
 
@@ -51,9 +51,9 @@ R93已付两原同一minor的线性列窗；R95已付真实十列全位index及�
 
 ## 实际同步与规则
 
-20:32公库再次partial clone并实际pull成功，读bf3be2a3；私库正在恢复原生同步，最后已确认成功仍19:52 c7207498。两公规则blob已复核未变；离线区间仅API保存，不冒称pull。三个规则blob上次均未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
+公库20:35最后实际pull读f711d16d。20:43公push/私显式filtered pull均因终端重连取消；已核远端尚无本边界提交，API安全接续。私实际pull最后成功19:52 c7207498。三规则blob未变；API读main不称pull，恢复后继续真实同步。
 
-- public_read_commit: f711d16daa0d7831901e6c07f79229c255562212
+- public_read_commit: 03663f5006e80801f67d5708961655a588e6dc49
 - private_read_commit: c7207498e244e65d226812d1beb6a79f2b063196
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

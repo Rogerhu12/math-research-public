@@ -256,3 +256,8 @@ compatible tuple的构造保真实局部无限可延，不仅是graded equation�
 ## R96非主角色的真非零仍不是原principal
 
 TYZ只提供所用twists，本文另经全部原old test及split-p pairing把它们接回真实Φ⁻ quadratic值；故新结果不只是抽象L非零。但quadratic角权是惯性order2，原positive两曲的固定unram twist无法更换它。translate母点经weighted trace落E311dp，无权trace回原时消去。任同一原像的分母下界已经保原分子，和R95的O(H^(5/4))上界相容；并不排除principal bad。
+
+
+## R95 谱障碍已降至实际H-jet能量，但无上界
+
+fixed-k cover equidistribution只逐k使用，未假设同一有限cover容纳所有commensurators；sharp H从正measure矩逼近得到，未偷换radial和ordinary系数和。真实Gram商是positive arch对象，尚非可直接乘积公式的algebraic minor。发散无速率，和exp(O(H^(5/4)))共同分母兼容，不能把它改称原principal nonvanishing。

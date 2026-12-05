@@ -256,3 +256,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R96 — 两原负母的quadratic非消失与真实共同分母下界
 
 [完整证明](results/R96-negative-quadratic-components-and-the-true-joint-denominator.md)。在R81进程再加(311/p)=−1，以两个实际Rédei矩阵和已刊TYZ证明E_(311dp)两负twist均analytic rank1；逐old新向量及split p非轴球的真实CST pairing保证原完整Φ_d⁻的quadratic toric点非挠，未套正定对象。该点定义域次数有界、直接reduce0、ĥ≪p²logp，故v_p log≪p²。真同一H-jet原像的正整数clearing D_H被quadratic root和迫liminf logD_H/(HlogH)≥2^(-7-m)/3。对每行及任何含一个固定差分的word皆成立；这是实际非齐次target费用，非裸symbol。principal M′仍未付。
+
+
+### R95 补篇 — 真boundary能量、共同H窗及两行Gram
+
+[完整证明](results/R95-supplement-the-true-boundary-energy-and-two-row-gram.md)。各fixed commensurator频率用compact cover的Laplace圆均值ODE自证Petersson极限，再以正测度Stone–Weierstrass把径向界转成同一sharp H系数measure。对任何原十列H-jet解，真实最小归一能量E_H=Σ|b_n|²/(4HnD(γ^n))趋∞，无需前像automorphy；两原共同Gram的λ_min亦趋∞，包括H-dependent组合。给同一det(I₂+G_H)商。可兼容算术tuple取最小seed，额外energy仅O(1/H)，所以整性不另添发散arch罚；仍缺原bad可用的boundary上界和product-formula归一。

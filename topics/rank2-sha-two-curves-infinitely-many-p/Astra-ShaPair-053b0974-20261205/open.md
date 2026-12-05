@@ -376,3 +376,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R96 quadratic供给后的principal缺口
 
 两原negative quadratic tame值已有同p正密度非零，且真实joint原像有HlogH费用。把它写作p-conductor母点的translated principal值后，加权迹落新的quadratic twist，无权unit迹却为0；不能借此转入原trivial tame Selmer。两曲相差的固定χ_(137·219)在所有大p惯性上平凡，也不把quadratic tame角色改成principal。下一输入须克服这个实际角色/迹差，或给同一principal的新全局限制。
+
+
+### R95 真边界能量之后
+
+无需再先证明前像在finite cover下降：任全Schwarz盘解，乃至各H独立解的最小能量都发散，两行Gram的最低eigenvalue亦统一发散。现须真算术条件给其上界或足够强的同一代数det不等式；归一unit-disk period、sqrt(4Hn)与复共轭不可省略。兼容global tuple能贴近最小seed到O(1/H)，故不能期待兼容性额外给arch矛盾。
