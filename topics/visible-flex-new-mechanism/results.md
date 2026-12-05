@@ -234,3 +234,5 @@
 - [大肩整面分布法向形变与两个材料标](<notes/2026-12-05-47477104326-distributed-cartesian-normal-fields-and-both-material-coordinates-on-the-enclosed-polar-metric.md>)。在同一冻结度量上 48 个新方向取 45 个，容量平方降到 36.2375/35.3817，两向法球穿透亦降；最大度量误升至 .15832，峰曲率 3.28046。另选正共形径钟把同一实物的容量平方降至 35.5099/34.6343。
 
 - [三个真变宽腰和同一参考上的十个整面网](<notes/2026-12-05-47481342636-three-complete-polar-surfaces-on-one-metric-with-genuinely-different-waists.md>)。末腰半轴实值 1.55395 与 .77866，细肩上的三阶段完整桥误差 .857/.787/.778，峰曲率约 19.78/17.96/15.00。两真新肩按原标的角二阶差尚大，初图没有保持另一存在性构造的 .56 厚度条。
+
+- [由原材料角上的空间角加速度恢复一整张肩面](<results/R939-two-periodic-integrals-in-original-material-arclength-recover-one-complete-cartesian-shoulder-from-the-angular-acceleration-of-its-spatial-frame.md>)。对真实 $X_{uu}=P(-P'T+P\ell N)$ 及两次径迹作周期原函数和径向五次插值；整圈角二阶偏差恰为输入的向量均值，全部六迹具有明确的误差上界。
