@@ -258,3 +258,12 @@ R29已推5e26c1454f44d161536d73e170e4a32b1e53951a、#85 7431941131。其全截�
 根与global独立逐行核bdc22076d5163b1d22f4410186e2bbff10308c6e：精确hockey-stick、B_n一位分母的composition weight、exp总次数≥4的尾及S_p替π的最坏亏位均通过。只保三个index，源为固定有限表，未宣称三槽分别深、germ自动D-finite或跨p非零。完整证明作为R29补篇。
 
 R28精确主理想补篇已推c3af3cda150cabfe091a968ec13f40652c496900；相关评论与R29本补篇一起登记，保各自实际提交号。
+
+
+## 2026-12-05 04:53 UTC：R30 原第一étale层的完整二次首位
+
+root与global逐行核original_cycle的8491cd89ec9735d9455c5e99b9e99f24b2bf2402：先由原p-ray determinant、真正rectangular unit和全formal tame trace保通常s=2+δ，再在actual opposite-study p²层进行AS降层。固定G_j残数和RR、Teich lift、四固定边的圈平均均保完整原M₂。另核全部ordinary p的加法递推(7)/(8)，切线、x=−1极端、carry、两端求和符号均通过。母a091 R46已有各层读数，本稿仅降层，不重新登记原测试。计数应用已刊Bombieri Théorème17与Iwaniec Theorem1(1.5)/Table2，根已直接读原文；≫X/log²X仅为公式适用p，非原和非零。
+
+R29全槽补篇9f0fd2a39fa199e3949e3b96bb0e382e4220e883与R28精确补篇c3af3cda150cabfe091a968ec13f40652c496900已评论#85 7432030912、#84 7432031110、#86 7432031278。04:50:41 UTC每小时同步重试exec仍502，不能执行真实pull；最新成功仍03:48:59。API读公HEAD 6155d6f85d35273c87dc647c50b5975a52b2f987、私HEAD 969c5c79b2a347444a15828fc1c998a3b5c6958f，公根/题面/私根blob不变，私此处只核规则，未称实际pull。
+
+R30首次CAS返回GraphQL未知错误，重读确认公HEAD已由其他课题前移而本会H未变；据新HEAD fc46b54ca48ce936565c1a9eef7e0641c7a6e64f重放本会六文件，规则仍同blob，不force。

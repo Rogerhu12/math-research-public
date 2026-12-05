@@ -209,3 +209,8 @@ JLK v2的natural det-line相等在原Ω成立，不能只在normalization逐特�
 ## R29 全固定一变量表的精度边界
 
 原A=E−X^n/π的j槽精确有限binomial合并后，hockey-stick保im+k共振。以v_p(coeff)+degree/n计weight，Φ至少4+1/n；B_n虽有一位分母，其组成项仍足该界。G正阶使两个截尾误差在index in至少5−i，prefactor后保4位；S_p五位误差也明确扣fixed germ最坏1−i亏。该表在每p准确，不能把native坏条件擅自扩至其余Teich类或逐block重复计秩。
+
+
+## R30：原opposite-study第一层降层
+
+重新在完整p-ray Ω上特化，opposite conductor指数保持正，因此没有误删的study Euler项；formal Flach算子仍为单位，full old Jacobi数据和每条原frame保留。Artin–Schreier h=b_q/c给真实M₂的两个固定RR修正；h在old点的值由固定b_N的Laurent常数替换。四乘法边的圈平均只消同一Fermat quotient，生成p子族的筛只计适用性。全p加法边逐项保Teich carry，u₁=u_{−1}=0和ΣB_p=−1支付c/β=−Σslope。该完整CW(a)仍是一条原读数，不由其他浅值或图连通推出非零。

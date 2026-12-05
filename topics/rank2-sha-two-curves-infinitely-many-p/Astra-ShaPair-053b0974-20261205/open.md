@@ -182,3 +182,8 @@ raw(W)现等于真finite层loc-cone coker Y_A的Fitting理想。Y_A含原通常S
 ## R29 全槽合并后
 
 两原负矩已保全部权与四位，成为有限固定一变量germ表的三个系数。未来任何Gram/Padé方法须证明自己的矩阵是这同一完整表的实际读数，并控制同一个global minor；单p步长n的Cauchy/Hankel阵或其他Teich余类不能替代原native角。固定列表含logB及B逆，未改变R26已支付的真实分母成本。
+
+
+## R30：第一étale层的同一完整二次读数
+
+实际M₂已经以固定f_d、G₁、G₂及第一层所有p−1点表示。所有ordinary p均可用加法斜率和B_p的真实Teich进位递推u_x；四固定degree≤49的Miller函数亦在≫X/log²X的分裂研究p子族足够。需证明其中至少一条原完整带权二次和在无穷研究p上非零。节点非零、固定pole/graph连通、公式适用p的计数都不是这个结论。与已有CLS首位的具体measure归一继续核对，不把两种写法重复计为独立方向。

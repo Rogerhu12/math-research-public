@@ -86,3 +86,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R29[全槽固定germ补篇](results/R29-supplement-complete-original-moments-from-fixed-one-variable-germs.md)：将原j=1..3全部截断先精确binomial合并，hockey-stick系数保共振；E→B exp(pH)用真实weight计入B_n的p分母，最后只需固定G_{k,d}B^{i−k}(logB)^a H^b（i≤3、a+b≤3）的三个in系数。S_p替π时亦支付coeff最坏1−i亏，保modp⁴。无移动分点/反序/截断源，原完整两矩未变；未新增D-finite或Padé线性height断言，也无无限浅度。
+
+
+- [R30](results/R30-complete-first-ordinary-etale-quadratic-digit-on-one-layer.md)：原opposite-study层的JLK/局部整格另核，不把Q≠p定理直接外推。完整首étale二次读数由第二层降到第一层，保M₀=M₁=0、全部tame标记及两个固定old修正G₁/G₂。四个固定Miller函数在≫X/log²X的研究p上给完整递推；另以固定chord/tangent和有限对数进位多项式给所有充分大ordinary p的加法递推。所得仍是原pure CW(a)首位，未证明无限非零，也不把CLS首位当额外独立读数。

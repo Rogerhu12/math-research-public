@@ -42,17 +42,19 @@
 
 - R29[全槽固定germ补篇](results/R29-supplement-complete-original-moments-from-fixed-one-variable-germs.md)：两原矩完整合并为固定G_{k,d}B^{i−k}(logB)^aH^b（i≤3,a+b≤3）在in的系数，保共振和B_n的p分母。无moving截断源，但logB/B逆仍在，不自动给D-finiteness或跨p共同minor盈余。
 
+- [R30](results/R30-complete-first-ordinary-etale-quadratic-digit-on-one-layer.md)：原opposite-study层的JLK/局部整格另核，不把Q≠p定理直接外推。完整首étale二次读数由第二层降到第一层，保M₀=M₁=0、全部tame标记及两个固定old修正G₁/G₂。四个固定Miller函数在≫X/log²X的研究p上给完整递推；另以固定chord/tangent和有限对数进位多项式给所有充分大ordinary p的加法递推。所得仍是原pure CW(a)首位，未证明无限非零，也不把CLS首位当额外独立读数。
+
 本轮已核JLK已刊定理的v2完整Ω版本、Lim–Sharifi非flat derived change及原#53 R17全部raw标记比较；不以未刊加强作前件。正在研究固定超几何系数的完整原数字、étale层真实一/二次moment、全辅助first moment浅度与非flat多点权成本。主目标仍未证，持续研究。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:25重试仍502，API读取不记作pull；继续重试并以新HEAD的expected-SHA CAS保存。下次两库真实pull不晚于04:48:59 UTC尝试。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50:41在本轮每小时时点的重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 927304ef4b28a843e571b230bff1d5216b9584c5
-- private_read_commit: 0265e0919693b7a9337373b795da15cbed1c2c42
+- public_read_commit: 75bf4c2f567c9a1cbeede4b5de5fa9e445e7b4e1
+- private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。最近已推R28精确补篇c3af3cda150cabfe091a968ec13f40652c496900、R29主稿5e26c1454f44d161536d73e170e4a32b1e53951a、R28主稿932e83acafe31f0f035933059448ef245e994aef；主稿均已在#85登记，源#53也已登记R28。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。
+每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。最近R29全槽补篇9f0fd2a39fa199e3949e3b96bb0e382e4220e883与R28精确补篇c3af3cda150cabfe091a968ec13f40652c496900已在#85/#84/#86登记；R28主稿也已在源#53登记。令牌只在临时命令环境；单MD<100KB、HANDOFF<10KB。
