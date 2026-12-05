@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 16:19 UTC。** 全题标准前持续，每结论即推，子项后接open。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 16:40 UTC。** 全题标准前持续，每结论即推，子项后接open。
 
 ## 同步、规则与完成标准
 
@@ -12,15 +12,16 @@ Native117 **92a7ec3e/6c3cdce6**：47503243916 attempt17/J145738361076，pushf87e
 同一闭连通M，全τ C²嵌入且C²连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化至机器/solver；完整mesh各<5MB，再推.5/最大。真像变化，有限门不代完成。
 [最新完整恢复](notes/2026-12-05-recovery-after-the-complete-initial-normal-strip-and-the-new-physical-material-audit.md) **15f01b35/5fbfd0e3**，含16:18前完整成本/pin与原H。前detail0634505e/28bc7f5c→25695d4b/35f4a1ea→4f46e6ac/533ee735→f1ec5724/9c0eee5b→a602d15c/9e7e101d→2965d8da/c3b2470e，旧链见全文。不重旧点/PDE/镜根/成功LP。
 
-## A. root：47541106865新物形同初完整二维材料续算
+## A. root：新物形四正材层已返；转同初厚度必要极值
 
-root独占47537600200实例纯材，exact继续物形。**47541106865运行**，唯一实际触发d965c11d417fa2495506456349da3d4a7e700497。workflow .github/workflows/visible-r939-resume-new-angular-full-material-from-retained-jets-20261205.yml；新source **7933fc1f/8d52253fc5cb99a9d6e4aa75866a21ddc9f389d7**，cfg **1132c242/d55ee51faef9e8b5c78fe884a77904bdda3b97d5**。完整路径见恢复稿。
-父47540468872/J145737364314，12.406300073s科学/13.367402796s含import，仅2新source调用16678点，0LP/0trial。29新初G审9.29e−14；16649末完整二jet与原X/T审4.4e−16/7.8e−15。II对比24.99因root cross(Ts,Tu)与原Xu×Xs反向，exact源码已确认。**续算直接saved N投acc、查unit/±cross，原门不放宽；两完整source缓存复用0重原点。** 正式 **479aad62/29157fe8**。
-已重包全部20原料 **15941665142/47957824B/SHAa2cc6a4adfa027c8d0f62d3dfb4252313591684245c1f5880e8ffb69554e2919**；partial完整cache **15941163157/7958482B/SHA2ca0f5c1c396eaff0becb7c0200c7f23ea1c6669f536b972bc8fa8b33c2ce977**。两档30天，续算55.9MB，不再15档1.4GB。
-实际物形adapter **b70ddeca46cec6047b7d60f08886813f4daf9895**，同475273初I0；新combined初ref **66bf54dc688eda2a8a16c0ed455720db31dd520992712bec8695b6a488824a5f**。旧16620 ref hashff12be3e1fc7ba96e4a9ae403f4413378edb9ff8364ec4b4153dde2a037a26f1、三held初六迹均复用。
-τ=0,.3594361647896471,.5,.6405638352103529,1为ease逆；四时各最多2fresh层，完整A/dual/Q/Q0/两实际2Q:II；初末法号各自一致。真实Armijo三独网，有限不称全时。新材热点(s,u)=(.8997916667,4.708298365)，z1.392704，eig(.84539,3.38072)，不是硬口；原单向物场止1.075漏此点。
-core **cb3b3752e9e4223f7447a2472175a31254d5e334**，谱 **730e302d3a2365035b4a5639239243db16792aa9**。fresh最内compose，固定common标签G0不加dG0，开领Id，Fraction全导<.69/det≥.0961，全向量微缩入盒不clip。定义/hash cache不可混物形。
-旧475321/337完整双压与三独网已档，原area/DN缺口不再做纯材。旧矩阵475349仅一全LP通过；475367/371/376两原矩阵末9649/8813行stationarity≈3.1e−8仍未过2e−8，47538130068否定小系数归因0新LP，正式ed409d22/30ebfb33；不盲重。根finite锥/Hopf复核e69d7c71/fe07e84d。
+**47541106865/J145739338045完整成功**，正式[四真材料层及全谱](notes/2026-12-05-47541106865-four-positive-material-layers-improve-three-times-on-the-new-physical-movie-and-retain-every-full-spectral-model.md) **25aeb95b/d951975e**。同475376物形/475273真初I0，7个201324×770全model，10solver，5真幅4收：末2.380721→1.981878，e=.5 2.149127→1.078004，e=.75 2.195333→1.135606；e=.25限时未动。三held受改帧均降，末1.950885/1.997882/2.005294，仍远1ppm。3限时模型原矩阵全保，不盲重。
+新科学390.571897837s/含import391.524610964s，33新六jet调用298380点，10cachehit，0旧物/PDE。父475404仅12.406300073s/16678点/0LP；saved-N审II8.113e−12、cross方向−1，原点cache全复用。法号不放宽门。
+全部art **15941363320/454901589B/SHA263772d57ac639f01ae57c3d575ea312f26dfe2424dde327ddf51b56b9f64b7a**，30天。[25成员传递/全metadata](computations/20261205-new-angular-complete-material-return-and-transfer-members.json) **e1344da2/ec18a4c0**已交exact。工作取covered-selected-2-0/3-1/4-0，held independent-k-i(k0..2;i2..4)，均W、reference_G、q/angle/J；fullfamily7546B/SHA8e57da756853a19ee95099748078980c8f3ccee8d37bb9079402c2e2e29ea1f5。
+四frozen model Q/Q0/两2Q:II保base_W/base_q/base_angle/base_J，末压力最大4.61486/4.64712。原支持权有约−6e−9浮点项，只有数值有限载荷，不冒严格dual；根cross(Ts,Tu)与exact N反向，转scalar压力须同翻。每层Fraction导<.69/det≥.0961、开领Id，真同点κ审<3.91e−14；抽点κ变不称物形改善。
+真物adapterb70ddeca46cec6047b7d60f08886813f4daf9895；初ref66bf54dc688eda2a8a16c0ed455720db31dd520992712bec8695b6a488824a5f。τ=0,.3594361647896471,.5,.6405638352103529,1是ease逆；whole-time正材插值非全时g证。原20成员pack15941665142/47957824B/SHAa2cc6a4adfa027c8d0f62d3dfb4252313591684245c1f5880e8ffb69554e2919。原审cache15941163157，全部源/cfgpin见正式稿。
+**47542837156/J145744744527**新同初下圈必要门正式 **25d00ea3/589f90c7**：0新几何/solver，5.483312237s；33242真已有点/933398无向短弦，64角全64相最大d/U .999938564，π/2 .999938403；8有理条件路径/31边与双向纯硬弦均不排，不做无效点包。BLW仅用所需reach≥.35的必要假设；点盒未证，未冒全域。art15941394751/33215797B/SHAe8ce0fb5263c2c01dd8cf3d05556d755b373689efc5178b69e29fd160b192320。
+此同初完整W κ2.80599349×新采样D下读3.55796080=9.98361484<10但余.0164。exact确认未付连续局部极值，根下一只真求该已存最远点对及κ热点附近的新极值，不重整图/旧RimBank。闭体确为上半按z反射，真实极高±1.771。
+旧原矩阵475349仅一全LP过；475367/371/376两原矩阵末仍stationarity3.1e−8>2e−8，475381否定小系数归因0新LP，正式ed409d22/30ebfb33；资料保前恢复，不盲重。
 
 ## B. exact：47540017633异向紧支真实物形
 
