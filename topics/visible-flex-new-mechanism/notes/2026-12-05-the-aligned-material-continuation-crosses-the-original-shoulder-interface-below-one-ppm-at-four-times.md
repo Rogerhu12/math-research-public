@@ -1,0 +1,18 @@
+# The aligned material continuation crosses the original shoulder interface below one ppm at four times
+
+**Finite refinement on one fixed metric.** On the free annulus use the same exact-shared repaired initial surface, original ring 23, triangle Fejér waist and four screw-cap parameters as in [the first continuation](2026-12-05-crossing-the-ring-23-material-interface-and-solving-both-physical-rims-with-a-moving-initial-reference.md). Here \(x\) runs from zero at that material shoulder to one at the cap. The old reference, lower boundary shapes and radial velocity/acceleration of those shapes stay fixed as the angular and radial resolution increases. The reference used for all table entries is the unperturbed repaired initial surface in that previous note.
+
+At the incoming rim, subtract the angular antiderivative's represented position, radial first derivative and radial second derivative from the three supplied ones. Extend their difference by its quadratic radial Taylor polynomial throughout the continued packet. Use the two angular derivatives of that same polynomial when reading Cartesian position and the induced tensor. The earlier 320- and 640-angle control arrays and independently sampled surfaces were read from the prior artifact. Adding the represented correction on the seven old radial intervals cost zero new Gauss–Codazzi steps at these old orders. Their largest remaining four-time metric errors on the old interval were respectively 108.021 and 103.977 ppm.
+
+On a new 773-angle sign scan, eight bisections locate a working margin. At (x=.002315625) the sampled Gauss range was ([-0.659743,-0.0272674]) to displayed precision. The new continuation took 18 radial steps at 1280 angles and 25 steps at 1920 angles, both to (x=.0023125). On every actual step the reference midpoint and end were tested for negative Gauss curvature and nonzero angular second form. The test below reads all six Cartesian derivatives after radial Hermite and angular reconstruction. It includes the original material boundary, the new radial stations and interleaved test points.
+
+| Time | Upper absolute relative metric error, ppm, (xle .0017), 1280 | Same, 1920 | Error, ppm, entire new interval, 1920 | Entire interval principal curvature range, 1920 |
+|---:|---:|---:|---:|---:|
+| .25 | 4.890 | .950 | 1.328 | [−3.2190, 2.4917] |
+| .50 | 4.751 | .880 | 4.590 | [−3.2182, 1.7027] |
+| .75 | 4.904 | .885 | 9.622 | [−3.2165, 2.1667] |
+| 1 | 4.544 | .796 | 9.968 | [−3.2179, 2.8454] |
+
+Error means the largest (|mu-1|) over both generalized eigenvalues. The two finer complete-interval layouts have 58×757 and 65×1077 points. Their comparisons restricted to (0le xle .0017) have 42×757 and 47×1077 points. The values establish a sampled sub-ppm collar in the same four physical worlds that already carry the moving negative shoulder. The remaining annulus includes sign-changing Gauss curvature. Continuous radial/angular coverage, intervening times, closure to the cap, and a later whole-surface normal tube remain open.
+
+The source is `r939_align_the_entire_angular_primitive_with_the_true_two_jet_on_the_last_tapered_native_rim_before_entering_the_mixed_gauss_curvature_region.py`, blob `ba7a8945b4a5394419e983a6feaa635732fd14a6`. Run `47578366356`, job `145856874387`, used 311.519 scientific seconds at trigger `56ea9425a6c837bdc9d4a6feb2975d2be895fe44`. Artifact `15957642878`, 105727617 bytes, SHA-256 `29c312f633db6e7bfe98783310c0720b27983d835ddcd65e77163d53fab1d62a`, contains all sixteen aligned surfaces and control sets. The summary digest is `ff35a90476bc8c588f41cb7ce7cf35f6fe88c5f3a1edb6718de2d858bc29758b`.
