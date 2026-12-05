@@ -436,3 +436,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R81 补篇：实际出场方向的范数乘积下界
 
 [完整证明](results/R81-supplement-the-product-of-actually-contributing-hecke-norms.md)。对R77已构造、具有非稀例外ordinary逐位整性的实际相容解，令A_H为前H确已非零的方向，不计仅备选列。已刊Thorner–Zaman Th3.1在固定F=Q(ζ₈)上的真实多二次射线商给无条件degree-one素理想下界；最大角色导子Q≤C(∏ℓ)⁴、h≤16∏ℓ。若∏_{A_H}ℓ≤H^{1/3000}，所得原quadratic单位p远多于R77的O(H^.1)例外，和同H整jet矛盾。故∏ℓ>H^{1/3000}，r_H≫logH/loglogH，maxℓ≫logH；旧R77对角使实际首次非零系数根值≥c(logH)^4，loglogH的arch成本量级必要。未用GRH，亦未补principal读数。
+
+## R82 — 共盘 raw 解与物理原像必付的半范数因子
+
+[完整证明](results/R82-common-raw-disk-and-the-necessary-physical-half-norm-factor.md)。cofinite 双 bad 下，改用 $T_{\bar\alpha_i^3}\Delta_{1+\ell_i}^3$ 建同一全位兼容解：raw 系数统一 $C^n$，physical 系数 $C^n\ell_i^{3n/2}$，共同前 $H$ 分母仍 $e^{O(H)}$。在真实仿射超平面逐坐标取整处理旧低阶贡献；Mignotte–Waldschmidt Cor13.1 给方向比值的统一指数界。任意 exponential-denominator physical 解的每个首系数必须至少 $e^{-Cn}\ell_i^{3n/2}$；R81Support 再给 $K_H\ge c(\log H)^{3/2}$。raw/复缩放共盘不替代原等式未缩放的 physical 输入，主目标仍未证。

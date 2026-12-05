@@ -628,3 +628,7 @@ e86e0bc6证明的2s²log s来自实际完整ordinary moments及height-two parent
 ### R81 方向下界的前件
 
 Thorner–Zaman给的∏_{actual A_H}ℓ>H^{1/3000}使用同一H-jet与R77在非例外ordinary p处完全整的更强结论。它不是单由global denom exp(O(H))推出；所数皆实际非零源，未把整个可选polylog池当支撑。4次arch范数指数仅属R77旧双侧U，若更换U须重新算，不影响范数乘积结论。
+
+### R82：共盘原始输入与原方程的物理输入分清
+
+R82 的 one-sided $U_i$ 已把 raw arch 费用降为 $C^n$，并保持同一解的全位共同分母 $e^{O(H)}$。原 physical $Y_i$ 首项在 $v\mid\bar\alpha_i$ 必须支付 $\bar\alpha_i^{3n}$，所以其共盘界不可成立；R81Support 强制实际最大 norm 增长。对 $T_{\bar\alpha_i^{-3}}Y_i$ 的普通整性可独立验证，但惰 place 的 norm-one 恒等不再适用，不能直接搬用原 $H/[p(p+1)]$ 预算。

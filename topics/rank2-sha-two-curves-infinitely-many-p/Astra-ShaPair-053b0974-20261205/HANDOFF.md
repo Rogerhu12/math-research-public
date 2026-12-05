@@ -10,14 +10,8 @@
 
 先接读旧会已核版本，再做增量；完整版本、定理和限制在[文献记录](notes/literature-status-20261205.md)，另有[原根与Weil增量](notes/literature-increment-primitive-roots-and-weil-20261205.md)。
 
-- 已核 CLS I/II、Stein–Wuthrich、Banwait2609.08431v1、Chang–Xiao2611.38422v1、Kim2609.15328v2、Castella 作者稿；有限表、逐素判据及带非零前件的逆定理不补本题。Kim non-CM 条件不覆盖原曲线，Banwait Lean ClassicalInputs 无本题实例。
-- 增核2612.04472v1、2612.05177v1、Kriz–Nordentoft、Lee–Sun、Fuchs等Prop3.8；查 arXiv、已刊原文、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean 同源树与公理。所查范围未取到本题全证；R17只用实际普通 Dirichlet GRH。
-- Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7 三条真实终定理及同提交CI，axioms仅 propext、Classical.choice、Quot.sound。可用非Wolstenholme、底数2非Wieferich分别无限；不带共同/split子列或原Robert接口。Matsusaka、Lozano沿用既审。Calonge2611.09192v1仅条件范围。
-- 新核已刊BSW2026《A refined non-vanishing...》§2.3.2 Th2.11及末尾CM条：任ordinary/nonordinary p∤2N；BF2024 Cor8为CM rank0整BSD。实际moving系数域可用，整商同源转移保period/Reg/Tam，未对原rank2套该rank1定理。
-- 已刊 Bourgain–Ford–Konyagin–Shparlinski, Michigan Math.J.59(2010) Th1 给每个大p最小非Wieferich底对数幂界，R14接真实递推；不提供原CLS迹非零。
-- Hsieh JRAM688(2014) ThA/6.5及2021修订：原 ordinary 自对偶正号branch的μ为局部和；原2和219的3处均零。Prop4.9的实际Gauss/周期/old Euler已比较，未用BHKO预印本黑箱。
-- Chan Forum Math.Sigma8(2020)e25 §§3、5.3–5.5，尤其Lemma5.15(c)，仅按实际scope用于R42，2处符号另证。
-- Mazur–Stein–Tate Th1.3普通整sigma唯一性；Bannai–Kobayashi Duke153(2010) §3.1真实W上形式群同构/measure。R43另证i作用、固定P整性和单位质量。
+- 已核 CLS I/II、Stein–Wuthrich、Banwait2609.08431v1、Chang–Xiao2611.38422v1、Kim2609.15328v2、Castella、2612.04472v1、2612.05177v1及已刊CM整BSD、p进高度、sigma、toric μ定理；逐项scope、版本与原文在上述文献记录。它们没有提供本两原rank2曲线所缺的principal非消失。
+- arXiv、已刊原文、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean同源树及公理已核；原GRH仅按其实际陈述使用。Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7三条终定理/同提交CI的axioms仅propext、Classical.choice、Quot.sound；两个分别无穷结论不带共同split子列或原Robert接口。
 
 新公题20份HANDOFF、用户指定旧三会日志/open、旧#14/#16/#17/#52/#53/#55共462评论、新#84/#86已读；母题与私库19份BSD HANDOFF、路线REPORT（blob57da5ce4）已核。母R37/4ec5 R9的MW反对称高度已付，仍不提供通常Selmer余商。同行新5c9af817 R1真Robert平移保留，native净预算未闭。
 
@@ -59,17 +53,19 @@
 
 - R75–77在cofinite双bad下给相容解析原像、前H公共分母exp(O(H))。R79排有限代数源；R80每个非零物理源非Dfinite。R81用两原quadratic tame unit证任固定m方向的同一den至少exp((2^{-m−6}−o(1))HlogH)，故R77必无限非零且无共同盘正常收敛；Thorner–Zaman更给实际∏ℓ>H^{1/3000}、个数≫logH/loglogH。仍非principal导。
 
+- R82已付新的兼容同一解：raw全部系数C^n、physical系数C^nℓ^{3n/2}，全位共同分母仍exp(O(H))。任意此类physical解首系数必须≥e^{-Cn}ℓ^{3n/2}；配R81Support给实际根增长K_H≥c(log H)^{3/2}。不把缩放后复盘等同原方程physical盘。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界，仍不算principal M′。R77无限族确无共同盘正常收敛，不能再等待该性质；继续原AS–Witt/CM星首导与其它实际输入。R78各位基线须扣净。
+R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界，仍不算principal M′。R82改为单侧缩放后，raw原像可共盘正常收敛，physical原像仍必须付ℓ^{3n/2}；任何exp(O(H))分母解均不能有physical共盘正常收敛。继续原AS–Witt/CM星首导与其它实际输入。R78各位基线须扣净。
 
 ## 实际同步与规则
 
-公17:19重建真pull至51ccd052，根/题面未变；私最近真pull16:59至defa0354，根未变。17:06断线后旧scratch与shm均被清，本会已提交证明由Git恢复；已恢复native公clone。
+公17:23真pull/rebase至6cbbde7e，根/题面未变，R81Support已推4a670133；私最近真pull16:59至defa0354，根未变。重建后的native公clone可用。
 
-- public_read_commit: 6cbbde7eaf889b19d3f42834e681d0c38a5621e1
+- public_read_commit: 86e3a04238f4ce33161eb26ff9eeb1d2ad1d016a
 - private_read_commit: defa0354bc74d3cf34ad048415a5657436deadaa
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
