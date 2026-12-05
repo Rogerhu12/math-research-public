@@ -142,3 +142,4 @@
 - [两图重新定位真实边界荷载的12方向](notes/2026-12-05-47462848668-relocalized-boundary-forces-accept-four-small-physical-steps-but-the-curvature-guard-now-dominates.md)。66实际幅、4接受，最大边界量降至.223111，κ约2.76164和球+.03426仍失败；完整末体可直接续。
 
 - [首次完整宽盘实体及曲率拒绝门](notes/2026-12-05-47463194176-the-first-wider-polar-world-retains-its-thickness-but-its-new-boundary-steps-all-hit-curvature.md)。未变物体κ约2.000054/D下4.638885，边界量.320953；4互异方向/24独立幅均拒。循环另发生8重复方向/48重复幅，已如实付账并在后继修复，末世界仍原种子。
+- [47466759131 在同一完整空间曲面输送整圈径向坐标](notes/2026-12-05-47466759131-one-trial-radial-coordinate-transports-the-entire-lower-polar-rim-to-the-upper-rim-on-two-complete-spatial-layouts.md)。一个144列真空间与径标方向仅取0.012，整上口角偏约0.113而端角导约0.21至3.14，两布局原Gram和两侧球穿量略升。
