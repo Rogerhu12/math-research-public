@@ -16,7 +16,9 @@ def mask(x,c):
 def angular_basis(u,n):
     # The cubic B-spline cardinal is integrated panel by panel in the same physical angle.
     step=PER/n;y=u/step;k=np.floor(y).astype(int);v=y-k
-    idx,B,D,_=primitive.circle(u,n)
+    idx=(k[:,None]+np.arange(-1,3))%n;t=1-v
+    B=np.stack((t**3,3*v**3-6*v*v+4,-3*v**3+3*v*v+3*v+1,v**3),axis=1)/6
+    D=np.stack((-t*t/2,1.5*v*v-2*v,-1.5*v*v+v+.5,v*v/2),axis=1)/step
     part=np.stack(((1-(1-v)**4)/24,(.75*v**4-2*v**3+4*v)/6,
                    (-.75*v**4+v**3+1.5*v*v+v)/6,v**4/24),axis=1)*step
     H=np.zeros((len(v),n));rows=np.arange(len(v))
@@ -71,7 +73,9 @@ def ordered_root(target,guess,lo,hi,fn):
 class Shear:
     """A phase in normalized area latitude, identically zero in its two specified open collars."""
     def __init__(self,knots):
-        k=np.r_[np.zeros(5),knots,np.ones(5)];self.poly=BSpline(k,np.eye(len(k)-6),5)
+        q=np.asarray(knots);
+        if q[0]!=0 or q[-1]!=1 or np.any(np.diff(q)<=0):raise ValueError("Expected strictly increasing breakpoints including both endpoints")
+        k=np.r_[np.zeros(5),q,np.ones(5)];self.poly=BSpline(k,np.eye(len(k)-6),5)
         self.ids=np.arange(3,self.poly.c.shape[0]-3);self.c=np.zeros(len(self.ids))
         self.cuts=None
     def ready(self,left,right):
