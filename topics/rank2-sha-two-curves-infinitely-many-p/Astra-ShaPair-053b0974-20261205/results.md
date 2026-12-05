@@ -266,3 +266,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R94 补篇 — 原整connected线的首个非零系数
 
 [完整证明](results/R94-supplement-leading-coefficients-on-the-original-integral-line.md)。所有充分大Gaussian split p，在同一Néron/Igusa归一与原Qp local basis下，v_p([T^r]M)=v_p([T^r]B)。完整整Kummer像等于connected H1，primitive log恰v=1；regulator weight−1的Euler因子v=−1抵消，实际未平均Fourier式保同一de Rham标量。有限情形r=1给v_pM′=v_p log(loc(z/T)(0))−1。只校准首项，不宣称整商全为unit，也不产生新的principal非零素数。
+
+
+## R97 — 两原乘积的真实四次像与首壳初值
+
+[完整证明](results/R97-the-original-fourth-difference-image-and-the-actual-shell-centres.md)。R65实际disc6半权线取八个similitude α_i，中心归一作用为γ_i而非γ_i²。ordinary full generation时真330列四次像恰原M137 M219∈T⁴（doublebad仅作充分前件）；完整annuli和零点质量保留。惯s_p≥4时C_p=Z4(X*)可能不零，但v_p C_p≥4，且C_p/p⁴模p恰原h_(p+1)/p³乘明确单位。允许非零中心可越第二壳，所有预定原框初值满足一条必要充分式Σc_a∏logγ_i^a_i=−C_p；t>0保4t损。共同全局c尚未构成或排除。另以无限独立monodromy branches排任何固定有限阶代数线性算子杀同一水平constant 1/Y0，不能将dZ4直接冒充原Hodge源。

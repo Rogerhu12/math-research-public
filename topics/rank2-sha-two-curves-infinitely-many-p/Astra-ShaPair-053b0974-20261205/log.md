@@ -393,6 +393,15 @@ R96已native推c96c299be854a7b20bf59945bdbff21308869216，真实rebase读f711d16
 原生已形成边界补篇 d243afc1，但20:43 pull/rebase/push会话和私库filtered fetch/pull在执行环境reconnecting后取消；API读取确认远端main无该文件、own HANDOFF仍等于上一发布。按相同完整文本以expected_sha比较保存；不是git pull。私库前次pull另因index-pack失败。继续两原乘积八方向四次差分的真实首壳初值兼容性。
 
 
-### 2026-12-05 20:47 UTC — R94原整线首项校准
+### 2026-12-05 20:46 UTC — R94原整线首项校准
 
 original提出的校准已由root/global审定，现完整写出：nonanomalous rational pcompletion等于formal group，integral CM splitting及torsionfree Kummer cokernel证明connected H1被原点格全部占满；primitive e0之Néron log赋值1。LZ两公式的同一c与旧几何unit比较使C R(e)(0)为unit。范围限首个非零系数；无新的moving-p principal供给。终端仍offline，按main expected_sha安全保存，未冒称真实pull。
+
+
+### 2026-12-05 20:56 UTC — R97实际四次像与原首壳中心
+
+literature定本fb3a37e053df8f4d8938cc8b3c63747cdcbd9383已root/global完整独审。根实际重读R65 b54afc03、R72 3676d120、R75 b09a0ad2：选择正similitude并中心归一，不误用norm-one group平方；principal I⁴只由doublebad推出。强C估值用四个X盘的Euler积分与真Φ0 Gauss范数；n≥2尾统一p⁵，首项为真实h_(p+1)。所有330个原框初值的必要充分式、k_w下降、t>0价损逐付。另核reciprocal period的无穷monodromy branches，排固定线性代数differential shortcut。
+
+20:51公库partial clone及实际pull读5b8b8ada8113155eba5147569aa30b7652daaa28，root/topic blobs不变。私库depth2快照因活跃main祖先落出浅层而ff失败；随后filtered depth32+只读detach快照的实际pull成功，20:54确认为e8ea1ca32819d5369dda9a7e60a3a63313b946a9，私根blob不变。API读main从未称pull。
+
+R95兼容/边界、R96及R94首项已集中同步#85评论7445099004，交叉#84 7445101364、#86 7445101534。所有限制及新认领已注明。

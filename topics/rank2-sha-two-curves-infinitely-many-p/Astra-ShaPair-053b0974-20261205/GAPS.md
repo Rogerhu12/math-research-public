@@ -266,3 +266,8 @@ fixed-k cover equidistribution只逐k使用，未假设同一有限cover容纳�
 ### R94 首项与完整商的严格区别
 
 新的首项校准允许任意有限T阶r，包括bad时r≥2；仅证明C R(e)(0)为单位。R(e)(T)的其余系数是否全整不从此推出。不得把首项等式扩成未经证明的整幂级数unit，更不把finite前提下r=1用于bad。
+
+
+## R97 局部中心自由与全局固定初值
+
+四次joint image的ordinary条件是product Mellin阶≥4，不与doublebad冒称充要。惯s=4的Z4只水平解析，原Hodge还要除Φ0；中心修正已明确并且t=0整，但会随p变化。任同一k-tuple须满足原固定c的所有准确等式。有限个p有限精度CRT不能给无限p精确解；取导数或固定代数jet算子也不能免费杀水平constant，已由同一line无限monodromy证明。

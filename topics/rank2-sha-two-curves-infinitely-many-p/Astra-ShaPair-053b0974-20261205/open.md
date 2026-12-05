@@ -386,3 +386,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R94 首项整校准之后
 
 原Qp connected lattice、Euler因子和同一period的赋值抵消现已付；无需再把未知整常数作为跨p障碍。目标仍须原M′在无穷p非零（第二目标须几乎所有单位），首项等式本身不提供非零供给。
+
+
+### R97 四阶首壳的精确全局问题
+
+原八方向fourth ideal在local full generation ordinary处保两原乘积。惯处允许局部自由中心可跨壳，但同一global tuple的330个c须同时满足Σc_a∏logγ_i^a_i=−C_p，vC_p≥4和明确首位并不供应共同解。下一步在保原target的同一有限jet商中处理horizontal constant，逐项付kernel线的真实算术费用；不将dZ4视为原线上的代数线性算子。

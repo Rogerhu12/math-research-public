@@ -17,3 +17,6 @@
 
 
 2026-12-05 20:24 UTC：R93线性窗、R94全split及annuli、R95真实joint像格已同步至[#85 评论7444782775](https://github.com/Rogerhu12/math-research-public/issues/85#issuecomment-7444782775)、[#84 评论7444782932](https://github.com/Rogerhu12/math-research-public/issues/84#issuecomment-7444782932)、[#86 评论7444783078](https://github.com/Rogerhu12/math-research-public/issues/86#issuecomment-7444783078)。各项提交号及限制完整列出。
+
+
+20:46 UTC后：R95全局tuple9a90f2a4、边界e486ac62、R96 c96c299b、R94首项96b54cea已同步#85 7445099004；#84 7445101364、#86 7445101534。当前认领R65八方向四次像及真实首壳初值全局相容性。
