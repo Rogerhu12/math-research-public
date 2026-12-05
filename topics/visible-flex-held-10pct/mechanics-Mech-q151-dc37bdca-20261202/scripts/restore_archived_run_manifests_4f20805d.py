@@ -68,7 +68,11 @@ def main():
             old_record = name.parent.name == "output" and name.name in (
                 "cache_driver.json", "captured_native_replay.json", "fixed_sample_transport.json",
                 "material_registration.json", "source_phase_times.json", "fixed_geometry_cache.json",
-                "phase_sample_cache_stats.json")
+                "phase_sample_cache_stats.json", "anchor_mapped_samples.json",
+                "fixed_source_cache.json", "geometry_cache.json",
+                "immutable_sample_cache.json", "mapped_samples.json",
+                "mapped_source_cache.json", "material_sample_cache.json",
+                "new_wall_mapped_samples.json", "sample_cache.json")
             source_timing = (name.name == "source_phase_times.json" and name.parent.name == "G3"
                              and "/output/" in item["path"] and "/extension-1-" in item["path"])
             closed_point = (name.name == "progress.json" and name.parent.name.startswith("cycle_")

@@ -1004,6 +1004,405 @@
       "git_blob": "414f0a33e6b3312f25600c5f3dfaf07c7899512c",
       "sha256": "0a2ecdd44469ed31f9fc05a1dcfcdbb848adfb936f85f7856859e378cc47b2d4",
       "source_commit": "a67ad02019847a91f1c1b1a1f20c3a6f91aff99d"
+    },
+    {
+      "path": "results/runs/47329819390/extension-1-H060-five-half-fields-archived-material-frame-path/output/geometry_cache.json",
+      "bytes": 6244,
+      "git_blob": "3ca883efc655905f5b3ad3167e58cd837426f0c3",
+      "sha256": "07cebbdf2fdf65bc13a0d27cba34cf818e3e79cc7ad1dc9435effb5671fb12e8",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47335814193/extension-1-H060-five-half-fields-from-measured-natural-cross/output/geometry_cache.json",
+      "bytes": 6266,
+      "git_blob": "b06e215bf9b0c5ad09750b6f18ea0e763218825a",
+      "sha256": "d2a0f9adfb2f8cee17c5cb9e0b9afd4652c7e9de68926eaa702aaa09b1f92b32",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-contact-H040-fixed-free75-M12-signed-six-before-streamed-G5/output/fixed_source_cache.json",
+      "bytes": 7262,
+      "git_blob": "108b13efc0f5418b474d561ecc26a79850880553",
+      "sha256": "0c5bd330f2d4af33545e38099c27f4866830ca2062c00dd3eb64e72310783777",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47401285247/extension-1-contact-H080-soft-free270-actual-4096-pressure2999-plus-12-material-works/output/fixed_source_cache.json",
+      "bytes": 4511,
+      "git_blob": "35d04bd41fbb6eb00deaf21f17787676c76d1974",
+      "sha256": "c3d9509fe455419b2873f0314fa6b52dd26986e587a69819c10f82950b91ab61",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-contact-H040-fixed-sync-return105-actual-632-current-G5-Newton/output/fixed_source_cache.json",
+      "bytes": 5767,
+      "git_blob": "ed2ddc10b8333e0bec2af65728a88c04b2886356",
+      "sha256": "3ddfb288b3be0e83c5bfa6c09cfa808e32fe6d9ce8fab1fa6a380b0562439935",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47408445327/extension-1-contact-H060-soft-sync-return90-actual-634-current-G5-Newton/output/fixed_source_cache.json",
+      "bytes": 5764,
+      "git_blob": "848c66241e8437cf849ccdb44f58cf9cb4a12cf8",
+      "sha256": "975fcbfb40dc7ff1e42805c1f627d07416c1569fc1e2ee3a3afb892e6c455750",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-contact-H020-fixed-sync-out270-current-632-G5-Newton/output/fixed_source_cache.json",
+      "bytes": 5767,
+      "git_blob": "d132801cec4072f022fdeeb8ecdff41bac001d38",
+      "sha256": "e22adb38edb5eacde394b357bd9887cc459dbd4a58c92bf4750e0833dd339d59",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-contact-H020-soft-sync-out65-current-634-G5-Newton/output/fixed_source_cache.json",
+      "bytes": 5767,
+      "git_blob": "64460170558bba45124d3b582b04a44e60a83676",
+      "sha256": "13a5cd8d3e33c4015612d32e6b33602079863397b7af839a4e6825ac544927ba",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47417867513/extension-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases/output/fixed_source_cache.json",
+      "bytes": 4511,
+      "git_blob": "da3df343351c9a09b884317a15a230bec372457e",
+      "sha256": "c58edab11fa0b8c575d773831c3d73d92f3a60a75769bbf493f75db9a2610e25",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-contact-H020-soft-return295-actual-839-G5-budget-and-two-fingers/output/immutable_sample_cache.json",
+      "bytes": 6377,
+      "git_blob": "3d9ad73141f23e53467696d8662d7425cf1c0ab8",
+      "sha256": "c8a7f55338459077b68f4785ac1cf24179d34307f42cc5aaee49af4f20da059c",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47423309641/extension-1-contact-H040-soft-free270-2435-joined-actual-pressure-G5-newton/output/immutable_sample_cache.json",
+      "bytes": 6384,
+      "git_blob": "650fab7e83d623558202096d33c84fc1f576df98",
+      "sha256": "feeddb80bda8d77ad55c775bc268704e6a365db8ec66199dafc0d5a82052d697",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47442103031/extension-1-contact-H060-softfree270-captured-pad-weights-actual635-Newton/output/immutable_sample_cache.json",
+      "bytes": 6374,
+      "git_blob": "7fc0a0bc287c0d97a7d36f9658bcc736ec59afc9",
+      "sha256": "85fd7c02576c54dce190b189d108afea6b228f157e933ad3f39de9d46c522e38",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47444733136/extension-1-H060-five-actual-half-fields-private-mapped-G3-correction/output/geometry_cache.json",
+      "bytes": 15491,
+      "git_blob": "4747bd67b33e1eb0e354d8700d8023a6b82c9776",
+      "sha256": "1ab9186f331bf0cfb0d0da118f72394ca5d13d6bb3ad95562feb806c9854b85f",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47449425507/extension-1-contact-H080-fixed-free-out50-fine-pads-actual633-current-Newton/output/immutable_sample_cache.json",
+      "bytes": 6374,
+      "git_blob": "086b3e58d9f1b2f02b904d6ef86add3ad3fad696",
+      "sha256": "984d4509213511fe21ca44f35d00f5a5d45996ac07cc4d8b9ea622b4a13b6d72",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47449425507/extension-1-fold-a90-h00218-two-measured-sections-and-conditional-third/output/mapped_samples.json",
+      "bytes": 16861,
+      "git_blob": "65f2ed0fecd223bb013d5b7677d8560e99e8d4d6",
+      "sha256": "1f31be324fca677929dff4b64ffce0db15b191e9ee59727780cf614e838d2112",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-contact-H040-soft-sync-out115-current-634-G5-from-measured-budget/output/fixed_source_cache.json",
+      "bytes": 5767,
+      "git_blob": "a81df27b5b669b48a4d47cd932d749cd27daf6a2",
+      "sha256": "f3f4d5cbabeba98e061f7a875043d4b2840ad5623d3d3737e9bd250d66976346",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-contact-H080-soft-free270-phase3011-512-search-true4096-Newton/output/fixed_source_cache.json",
+      "bytes": 4752,
+      "git_blob": "2b1c84753b8a752641b741e7c83ebc20d39e385c",
+      "sha256": "893957d0b92066cbce70088b52e7508923bcd350c370a158064beb981022d502",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-fold-a45-h00285-two-measured-sections-and-conditional-third/output/mapped_samples.json",
+      "bytes": 16862,
+      "git_blob": "3a07eddc9cd8571e67318761d422074b5586383d",
+      "sha256": "e0487cbc5c206b892d8619285116d60d5d89b4fb05f6042682afaa629635c243",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47452515898/extension-1-contact-H040-fixed-sync-return105-current-632-after-measured-Newton-budget/output/fixed_source_cache.json",
+      "bytes": 6908,
+      "git_blob": "c1b4e90ca7f088508962dc79d9998809cf29b5d8",
+      "sha256": "d58544714e03cfc09b3218c90c36e920d126019fccc781412ec24f3e949dedb2",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-contact-H040-fixed-free-out75-M12-1821-current-tangent-from-actual-G5/output/fixed_source_cache.json",
+      "bytes": 8495,
+      "git_blob": "194674a1891330b39a96983c4e0ed30e03cfeafa",
+      "sha256": "e8adfd87a13d1a40df6f7683b4a8a20d64abdbb66c9e6633e655256c8d090c43",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-contact-H020-fixed270-sync-mapped-current-Newton-from-139-budget/output/fixed_source_cache.json",
+      "bytes": 11726,
+      "git_blob": "6c63ff3c891252452072486618985201fc2fecef",
+      "sha256": "15924da298b39e486b33b897aae6e604444770c46cfee6f26bc69d934f30fd9f",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-contact-H020-soft65-sync-mapped-current-Newton-from-139-budget/output/fixed_source_cache.json",
+      "bytes": 11724,
+      "git_blob": "6010439aeb9f4dcc52a9e9d3e8e02b486364dbd0",
+      "sha256": "020e38dce65726c851a137a498b4b7b7c52d3c9daae8eddd16edf014d0a75ab6",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47458606490/extension-1-contact-H060-fixed80-dual-pressure-4197-current512-search-real4096/output/fixed_source_cache.json",
+      "bytes": 4751,
+      "git_blob": "f9ffb668c68baa52f2205b09b7b88126212eb8ea",
+      "sha256": "f5a961860c38d3fad82a9305e802d8829548385e18168906ef816ee9b4ff2b5b",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47459571142/extension-1-D150-five-real-half-fields-private-mapped-source-iteration-resume/output/geometry_cache.json",
+      "bytes": 15497,
+      "git_blob": "5ee6fd352afa9db936abbf4e1deff24ab0c80d82",
+      "sha256": "97ef56fe69ef63572fa7aad801dc474b5ced1c31af149bb3deae3a3edbfe5443",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47464102611/extension-1-contact-H060-soft-free270-measured635-two-releases/output/sample_cache.json",
+      "bytes": 21161,
+      "git_blob": "b1984ee6079ced1ad68603a8a6415ae27b449b0e",
+      "sha256": "40b1386d57b2a726335c69b64a41968a3b22f23c7f79a0aff4776117cb99f49c",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/mapped_samples.json",
+      "bytes": 16865,
+      "git_blob": "4ece714c36c4140c960c41afda4a8bb5d61c7996",
+      "sha256": "a0f446e20be1b65e43e2b56a9ad9842972a87da6e7e68b926ba9726fe16022dd",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47464102611/extension-1-fold-a60-exact-chord-3745-common-material-fixed-wall-and-amplitude-relax/output/mapped_source_cache.json",
+      "bytes": 15729,
+      "git_blob": "5299e1a2a17cab71551c9f05d926d986681e94b1",
+      "sha256": "933d3f43af3b04cf6ece857f0b4753233553616b84142100d8836a1a4663cffa",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-contact-H060-fixed-sync-own-phase632-fine-pads-natural-A-to-10/output/fixed_geometry_cache.json",
+      "bytes": 20996,
+      "git_blob": "f3328900b8fab89c87e772742f5f0647566494db",
+      "sha256": "04d05ee5b57dc2c73e9f7fdd00159a098cc00980287d1be7f29d55e54794ce7c",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-H080-five-half-fields-original-iterations-mapped-source-axis-replay/output/geometry_cache.json",
+      "bytes": 15494,
+      "git_blob": "cdc2747dd3abdb8b47c737a1705139167d4c0e94",
+      "sha256": "f3e9e7b076b109a5aefa4a265b33ede172e76c9cbf206d53e02b2152eb9dcdce",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-minimum-from-actual-middle-negative-reaction/output/mapped_samples.json",
+      "bytes": 16853,
+      "git_blob": "e9ccdca7bb46da518ddeafbbef14f498d2732b87",
+      "sha256": "531afeaaa8e7002b5f4a17a78642fd9935768b241b873ccfbf52193c6da3253a",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-a90-h00218-connected-saddle-from-actual-middle-negative-reaction/output/mapped_samples.json",
+      "bytes": 16855,
+      "git_blob": "b15a0083bba22a4e82172afa4ead6f0a87d0e71c",
+      "sha256": "fc739df6cf37f66f55360f3c0c1751af964abe9794629d61e864a829a478e167",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/material_sample_cache.json",
+      "bytes": 11915,
+      "git_blob": "dc88c0371cab0d1463889a3d4dc4d3d30cc25fbe",
+      "sha256": "5e2d389e54778616ef7dc571d56a181614d903ee9dc8b321f49a1109a0b7db18",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume/output/geometry_cache.json",
+      "bytes": 15495,
+      "git_blob": "006147159639a7d8e235a1e5a7384b5fbbde44dc",
+      "sha256": "8a211be547b8440d06cb2cc80f032dde4c0559cd3526d940bbac9e0d74c68f45",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h020-five-actual-half-fields-mapped-source-trial-energy-resume/output/geometry_cache.json",
+      "bytes": 15494,
+      "git_blob": "4184f78faf5cdf431a7b0c321eaf7e8d6844f9b6",
+      "sha256": "8e1b425b9195d5a12d119e95f59eebc3245e23f1174ee4077f85cbaddbc4cb0d",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47468397611/extension-1-H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume/output/geometry_cache.json",
+      "bytes": 15496,
+      "git_blob": "53f18fdb4cdcafe8ba265d5c415d4ccf58789ede",
+      "sha256": "f06bbd4c72b0b739ed15954e9fb50a2d2621a3d6d84cd59cc87cfbe9f856b838",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-minimum-from-actual-middle-negative-reaction/output/mapped_samples.json",
+      "bytes": 16856,
+      "git_blob": "119439c873d28d74996d31a52e69ec1e1b5e771e",
+      "sha256": "6490fd1636b2576705781e78ae15c47e70dfa08aea0b80cf2f7a3334b2debc34",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47470335805/extension-1-a45-h00285-connected-saddle-from-actual-middle-negative-reaction/output/mapped_samples.json",
+      "bytes": 16856,
+      "git_blob": "337548c93f04c42bea8c804e199497fab44eae99",
+      "sha256": "f73cbb4e7444d90a3e8842baee0481c8ba88b4ba0500750ee07b0da46bafb049",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47470335805/extension-1-contact-H020-soft-sync-out65-actual634-finer-fingers/output/material_sample_cache.json",
+      "bytes": 11916,
+      "git_blob": "b7b08be1a6d38d88e7f9210409cb38706c5bb3e9",
+      "sha256": "9c7c449819cd3839d1e29e01e6347c53cf156c46ffb6f59a40d7d1a1f0798c14",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47472429506/extension-1-contact-H060-soft-sync-return90-fine-634-release-waist/output/sample_cache.json",
+      "bytes": 21155,
+      "git_blob": "8c5168186a67c12fbe2cf7f39aa5d6a42582f104",
+      "sha256": "6973f143bba0de8aec4f823dd12fc48cb6ec9a3150a9873ab46f6a2ab0780b1a",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/anchor_mapped_samples.json",
+      "bytes": 16877,
+      "git_blob": "fce4893279a785f9f971178712946f90169daf7a",
+      "sha256": "e3a8d34a86704d539ae4079a328663ac04e92cb1ba6d549a2aa00ae9576a974e",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks/output/new_wall_mapped_samples.json",
+      "bytes": 16896,
+      "git_blob": "3dcb5bed7527b05494acb05c3ab411f5bc78f7f6",
+      "sha256": "f21321f89961deb4222e37ff41ce6ee4c085d126506932d1f7786244840bc328",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47477744253/extension-1-contact-H020-fixed-sync-out270-actual632-finer-fingertips/output/material_sample_cache.json",
+      "bytes": 11919,
+      "git_blob": "1e0ad647d9a88af43424a05995f6ef2ef3723512",
+      "sha256": "e1335c18d575ed07abc8e2b92d73587fb8e85a78cf37c444ba8d5a24595e13c2",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47477744253/extension-1-contact-H040-soft-sync-out115-actual634-finer-fingers/output/material_sample_cache.json",
+      "bytes": 11911,
+      "git_blob": "5f60d351f2465114aa5528a68ee983f158bfd5f6",
+      "sha256": "25d0fabcf29aba79a95870a1e08604d09f72348e8c45c4098d1645d363d69ad8",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47480109520/extension-1-H060-first5-canonical-F2p5-3045-coordinate-fixed-phase-relaxation/output/mapped_samples.json",
+      "bytes": 22271,
+      "git_blob": "cc5c4b8c74c3aa82367e604270df356df5f1d1f2",
+      "sha256": "c64d96d7605efaae1d81f756d06d141088b09f5230f9239cbe3795ee9bf9013f",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47480342992/extension-1-contact-H080-soft-free270-3011-4096-real-shared-trials-from-155/output/fixed_source_cache.json",
+      "bytes": 4741,
+      "git_blob": "9fea3c4bf92dcf3ccf5b9bdf61131c8bbe4822e3",
+      "sha256": "cb97b29835c4d8b77de412726ef5b0ed6e9a70ec059f91eedcd1517432315500",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47482461623/extension-1-D150-five-half-fields-current-source-HVP-from-real-g-and-inverse/output/geometry_cache.json",
+      "bytes": 15502,
+      "git_blob": "7ee3372f5939376e889cf31c4456241524f4528d",
+      "sha256": "b69382044b1989b3020e67347cc881d5508bb650d9d9f3b76f521f2cde87d9e9",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47483578121/extension-1-contact-H060-fixed-sync632-from-real-i2-first-return144/output/fixed_geometry_cache.json",
+      "bytes": 20999,
+      "git_blob": "b99a6c3a7fb97b9b08c584ab151288e45e627895",
+      "sha256": "67159a2a4d00a05fc7746355769c49a1bc5d94258e6593be383ab6893be06723",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47483578121/extension-1-contact-H060-soft-free635-from-real-i0-first-return144/output/fixed_geometry_cache.json",
+      "bytes": 21042,
+      "git_blob": "b5c647679655b6ec9616a52274d705e8c3785fbf",
+      "sha256": "bc7dad31ba7eb302fc43a69ceb6edd63c5577be09a2869b4dafba3b8d5e96d9c",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/fixed_geometry_cache.json",
+      "bytes": 12209,
+      "git_blob": "76d5b08721d9106b628f8624f87b199524d17eb7",
+      "sha256": "cd32431706b44befdc34ccf0b7acd71ee060d5d101776e9290f04321bff45ed0",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47491015309/extension-1-H020-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/geometry_cache.json",
+      "bytes": 15498,
+      "git_blob": "579687ab2c6f0d4fcce57a22e0761ebd482f9d50",
+      "sha256": "0bf743461f43b3f75447581a4a3e70d523a8770dc2f976b8ce186d6ee00e77f7",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47494052375/extension-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights/output/fixed_geometry_cache.json",
+      "bytes": 12199,
+      "git_blob": "d4a2c18086506de39df11a5df7a74f7759411217",
+      "sha256": "b67da4efa5676295475401228cd719893afcaf45b3ecf61c41046628c67094a9",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/output/fixed_geometry_cache.json",
+      "bytes": 12197,
+      "git_blob": "cc21a497e70d24cdc361607cac13f4ab9c6f9b93",
+      "sha256": "8db78e547eb2db0ec11cadcce761d48fcf0b032db27a8ea37257955083af59ac",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/output/fixed_geometry_cache.json",
+      "bytes": 12196,
+      "git_blob": "d52f38de5a66f02d9ec816ae4a442c7af6f88750",
+      "sha256": "b41488b594d7f4907d3aaee4effc5e379ecb9c8ea18d6cb77b10978e4981a280",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/output/fixed_sample_transport.json",
+      "bytes": 8668,
+      "git_blob": "d22e0cd8f7247321b6fbec3412c430eea85ca497",
+      "sha256": "c24b75d3b3070660895d12c37a5ecba634f7820a12636fae010a016ed04b2582",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/output/mapped_samples.json",
+      "bytes": 22276,
+      "git_blob": "6b729d78a1a85c59066d31cbae458ec93cfafe78",
+      "sha256": "d28065ec166d83f96892025e91448a257b2dc84eb3f7e6121e6149b280be3004",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/fixed_sample_transport.json",
+      "bytes": 22252,
+      "git_blob": "7ba779374bcd1d1c8c1e7484c97708439f7840f9",
+      "sha256": "140897529db4e590b8a7189f5713db720b989d2a13feaa92a097b78aae7b805a",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
+    },
+    {
+      "path": "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/output/fixed_geometry_cache.json",
+      "bytes": 12207,
+      "git_blob": "c6a1e20779f2c835f78b59e32381db04fcde8d20",
+      "sha256": "a7000e96035f8e5bc0126673c9caba1a095d11b77a6ccec80b02cc80b25c8a25",
+      "source_commit": "2ea3c93a587d50987caa5c93d6968a8c0f0f85cf"
     }
   ]
 }
