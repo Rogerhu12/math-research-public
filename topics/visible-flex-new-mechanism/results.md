@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- [固定两硬领的全空间直径映射](results/R938-a-convex-barrier-fixes-both-hard-collars-and-controls-the-diameter-of-an-entire-spatial-immersion.md) 给出对称多面体直径、真实二形、正定 Jacobian 与全两点法管转移的显式界。
+
 - [Bishop双极真实末弦的有向证明及四个非圆截面方向](notes/2026-12-05-47469337657-the-continued-bishop-sphere-has-a-certified-endpoint-chord-and-rejects-all-four-noncircular-section-directions.md)；[四次真正改变九帧世界与材料的全幅结果](notes/2026-12-05-47470446835-four-actual-ambient-shape-and-material-changes-improve-the-whole-bishop-sphere-tensor-while-retaining-the-spatial-budgets.md)，新完整误差 $.25570/.25595$，曲率 $1.07419/1.07394$，两侧球未见实穿。
 
 - [四组非同心完整硬帽的凸包直径](notes/R938-four-complete-nonconcentric-hard-cap-hulls-meet-the-wide-diameter-limit-and-the-first-eight-interpolations-exceed-the-bending-budget.md) 真双肩、双帽和自由区合在一处仍有 D<3.057，独立八图的曲率和两法球均失败。
