@@ -1,5 +1,9 @@
 # results：最近结论与完整历史索引
 
+- [新初g的三个完整材料谱模型](notes/2026-12-05-47571408270-two-of-three-complete-material-spectrum-models-pass-on-the-genuinely-changed-initial-metric.md)：两个原门通过；仅读原6W/新2G。
+- [两次真实材料拉回和新暴露负焦点](notes/2026-12-05-47572160479-two-real-material-pullbacks-improve-the-changed-reference-metric-and-expose-a-new-negative-focal-point.md)：半/末两布局真实下降；半κ−3.12329已交真空间修正。
+- [中段六新完整锥子集](notes/2026-12-05-47572369124-new-exact-cone-subsets-pass-the-middle-model-residual-bound-but-retain-the-almostsolved-status.md)：全残差1.54e−8但仍AlmostSolved；保原状态与数据，另给严格有限primal证。
+
 - [475719 真无相移闭带及两向补件排除](results/R939-a-periodic-ruled-band-has-large-unmarked-diameter-motion-and-its-compact-endpoint-excludes-every-thick-closed-completion.md)。实体同弧长负曲率带的去标幅严格>.437665；四盒双内球与一个焦点排紧初端的所有闭厚补件。
 
 - [475687 双整负翼帽](results/R939-two-complete-helicoidal-polar-disks-carry-the-same-sign-changing-metric-throughout-the-motion-and-pass-the-directed-normal-ball-tests.md)。两个全盘穿过抛物线进入开负曲率翼，对全时0.723双侧球有向通过；四个完整桥的五布局仍失度量与曲率。
