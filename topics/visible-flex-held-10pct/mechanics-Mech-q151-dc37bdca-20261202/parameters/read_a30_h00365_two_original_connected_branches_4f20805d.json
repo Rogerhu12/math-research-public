@@ -1,0 +1,21 @@
+{
+  "reader": [
+    "scripts/receive_a30_measured_connected_branch_from_original_source_4f20805d.py",
+    "f7a3f6efab759ef5cca4bdc15854b15a29e0cf44d1ae25ca36f7d66a71ce03f8"
+  ],
+  "cases": {
+    "saddle": [
+      "parameters/read_a30_h00365_saddle_from_measured_G5_416_continuation_4f20805d.json",
+      "87ec22b7a133ea5a2888eeb42238ef92c4dea8e805bcedce8746f17728db8e8b"
+    ],
+    "minimum": [
+      "parameters/read_a30_h00365_minimum_from_fresh_measured_high_control_4f20805d.json",
+      "eb3f5207844a012657beefacfc5b347e4974fb30f81e6cf802ae276ebba8b9a1"
+    ]
+  },
+  "bending_reference": {
+    "path": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+    "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757",
+    "wall_mm": 0.6
+  }
+}
