@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_measure_the_two_complete_spindle_areas_on_the_registered_material_annulus_and_on_the_corresponding_closed_triangle_surfaces.py",
-  "source_git_blob": "be7b16d9fbc88d0e6b5de7705b16069645288ea3",
+  "source_git_blob": "54894cb9d1033c5fd758372d0be30c5ffebfdf97",
   "dependency_blobs": {},
   "restore": [
     {
@@ -171,6 +171,92 @@
           "name": "actual-material-pullback-7-0-1.npz"
         }
       ]
+    },
+    {
+      "id": 15957151822,
+      "bytes": 164797880,
+      "sha256": "1417ab12df8006c377c344a2b814a08bfaefba1d3e4f9114b6dbf843d9256a8b",
+      "files": [
+        {
+          "name": "physical-marked-world-4-0.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-4-0.npz"
+        },
+        {
+          "name": "physical-marked-world-4-1.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-4-1.npz"
+        },
+        {
+          "name": "physical-marked-world-4-2.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-4-2.npz"
+        },
+        {
+          "name": "physical-marked-world-4-3.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-4-3.npz"
+        },
+        {
+          "name": "physical-marked-world-8-0.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-8-0.npz"
+        },
+        {
+          "name": "physical-marked-world-8-1.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-8-1.npz"
+        },
+        {
+          "name": "physical-marked-world-8-2.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-8-2.npz"
+        },
+        {
+          "name": "physical-marked-world-8-3.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-8-3.npz"
+        }
+      ]
+    },
+    {
+      "id": 15955574729,
+      "bytes": 81634090,
+      "sha256": "614640197c6e7c51d30b6edd8e37cc4b1d9b1d4ddc3304e59a549c3e19548829",
+      "files": [
+        {
+          "name": "physical-marked-world-7-0.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-7-0.npz"
+        },
+        {
+          "name": "physical-marked-world-7-1.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-7-1.npz"
+        },
+        {
+          "name": "physical-marked-world-7-2.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-7-2.npz"
+        },
+        {
+          "name": "physical-marked-world-7-3.npz"
+        },
+        {
+          "name": "physical-marked-closed-mesh-7-3.npz"
+        }
+      ]
     }
   ],
   "area_read": {
@@ -330,6 +416,90 @@
         "world": "actual-material-pullback-8-1-1.npz",
         "index": 8,
         "layout": "registered-1"
+      },
+      {
+        "index": 4,
+        "layout": "after-21-physical-0",
+        "world": "physical-marked-world-4-0.npz",
+        "mesh": "physical-marked-closed-mesh-4-0.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-0.npz"
+      },
+      {
+        "index": 4,
+        "layout": "after-21-physical-1",
+        "world": "physical-marked-world-4-1.npz",
+        "mesh": "physical-marked-closed-mesh-4-1.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-1.npz"
+      },
+      {
+        "index": 4,
+        "layout": "after-21-physical-2",
+        "world": "physical-marked-world-4-2.npz",
+        "mesh": "physical-marked-closed-mesh-4-2.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-0.npz"
+      },
+      {
+        "index": 4,
+        "layout": "after-21-physical-3",
+        "world": "physical-marked-world-4-3.npz",
+        "mesh": "physical-marked-closed-mesh-4-3.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-1.npz"
+      },
+      {
+        "index": 7,
+        "layout": "after-21-physical-0",
+        "world": "physical-marked-world-7-0.npz",
+        "mesh": "physical-marked-closed-mesh-7-0.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-0.npz"
+      },
+      {
+        "index": 7,
+        "layout": "after-21-physical-1",
+        "world": "physical-marked-world-7-1.npz",
+        "mesh": "physical-marked-closed-mesh-7-1.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-1.npz"
+      },
+      {
+        "index": 7,
+        "layout": "after-21-physical-2",
+        "world": "physical-marked-world-7-2.npz",
+        "mesh": "physical-marked-closed-mesh-7-2.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-0.npz"
+      },
+      {
+        "index": 7,
+        "layout": "after-21-physical-3",
+        "world": "physical-marked-world-7-3.npz",
+        "mesh": "physical-marked-closed-mesh-7-3.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-1.npz"
+      },
+      {
+        "index": 8,
+        "layout": "after-21-physical-0",
+        "world": "physical-marked-world-8-0.npz",
+        "mesh": "physical-marked-closed-mesh-8-0.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-0.npz"
+      },
+      {
+        "index": 8,
+        "layout": "after-21-physical-1",
+        "world": "physical-marked-world-8-1.npz",
+        "mesh": "physical-marked-closed-mesh-8-1.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-1.npz"
+      },
+      {
+        "index": 8,
+        "layout": "after-21-physical-2",
+        "world": "physical-marked-world-8-2.npz",
+        "mesh": "physical-marked-closed-mesh-8-2.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-0.npz"
+      },
+      {
+        "index": 8,
+        "layout": "after-21-physical-3",
+        "world": "physical-marked-world-8-3.npz",
+        "mesh": "physical-marked-closed-mesh-8-3.npz",
+        "initial_mesh": "facewise-new-reference-closed-0-1.npz"
       }
     ]
   },

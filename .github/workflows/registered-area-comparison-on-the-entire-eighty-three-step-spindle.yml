@@ -61,13 +61,13 @@ jobs:
                       (root/'registered'/rec.get('destination',rec['name'])).write_bytes(data)
               out.unlink()
           PY
-      - name: Integrate the original Cartesian tangent area and the complete reflected polygonal surface
+      - name: Read the saved area rows and keep the periodic angular matrix axes
         run: |
           python - <<'PY'
           import hashlib,json,os,runpy,sys,time,traceback
           from pathlib import Path
           project=Path(os.environ['PROJECT']);cfg=project/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
-          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='a91876007e74de76b57ec3898b1e25c6912f05a8'
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='43806fa1e5388a8605eb3baf544bbfd147b9b9f5'
           for path,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
               data=(project/path).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path

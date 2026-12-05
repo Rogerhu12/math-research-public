@@ -13,7 +13,7 @@ def integrate(x,u,density):
         ids=np.flatnonzero(x==a);angles=np.mod(u[ids],2*np.pi);order=np.argsort(angles)
         az=angles[order];v=density[ids[order]]
         if len(az)<3 or np.min(np.diff(az))<1e-13:raise ValueError('A material latitude has repeated or insufficient angular nodes')
-        az=np.r_[az,az[0]+2*np.pi];v=np.r_[v,v[0]]
+        az=np.r_[az,az[0]+2*np.pi];v=np.concatenate((v,v[:1]),axis=0)
         values.append(np.trapezoid(v,x=az,axis=0))
     values=np.array(values)
     if radial[0]<-1e-12 or radial[-1]>1+1e-12:raise ValueError('Unknown annular material range')
