@@ -12,6 +12,8 @@
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1912](results/R1912-original-shallow-cubic-strict-CM-class-group-gate.md)：原浅三次的实际 MW 三维与真正 CM Selmer 奇偶性，经完整七阶 Tate 滤过及两种真扭，迫两个由 $p$ 指定的六 $p$ 射线角色之一有非零普通类群；同一显式 Robert 单位的该角色分量因此为全局 $p$ 次幂。未证这两个指定分量必非零，未扩大至全部异常曲线。 所需独立输入已固定为同一 Robert 单位在两角色上的非零；其它单位、另一导子或只在特征零非挠均不能代替。
+
 [R1910](results/R1910-original-norm-seven-unit-and-oriented-CM-collision-relation.md)：原七核给真全局单位；由同一个原 Hilbert 配对及二倍比较，得到两个 CM 域的同范数整数与两条 Lucas 同余。双碰撞还须满足同分母的第三短窗目标，所有 Wieferich/Lucas 零支保留；尚未证明全部原同余不能同时成立。 各列只用自身同指标素数，固定有限坏支撑明确列出；全大素数排零、独立 $(r,p)$ 与全部曲线覆盖仍缺。
 
 [R1911](results/R1911-original-oriented-denominator-inertia-and-upper-unit-residue-test.md)：原完整双深余循环在真实分母处的退出惯性已精确；浅单惰分母迫整个定向上层的指定单位剩余为p次幂。下层该型类群为零且p∥q+1时，上层普通类群恰O/p、射线类群恰O/p²，保实际G作用；尚未证明原数据必违反这些值。 指定N上一个真实非p幂剩余单位即可排除该候选；没有该见证的跨原数据存在定理，整支与所有其他分母类型仍需覆盖。
