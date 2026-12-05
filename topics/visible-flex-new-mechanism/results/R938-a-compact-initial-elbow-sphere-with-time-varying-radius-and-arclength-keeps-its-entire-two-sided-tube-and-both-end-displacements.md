@@ -1,0 +1,61 @@
+# A compact-initial elbow sphere with varying radius and arclength keeps its complete normal tube
+
+There is a continuous family of closed embedded $C^2$ spheres with one fixed pair of material poles, constant physical area, $\operatorname{reach}\ge .7315$, initial diameter $D_0<7.311404$, and, at the same final time, $\delta_{\rm mat}>3.00$ and $\delta_E>.831$. Its arms have genuinely changing cross sections and genuinely changing arclength. The two previously tested angular coordinates have substantial common-metric errors. A common first fundamental form for this family remains open.
+
+## The continuous family
+
+Use the two rigid caps and symmetric planar centerline bends in [the capped-elbow construction](R938-two-rolling-rigid-elbows-preserve-the-complete-local-intrinsic-geometry-of-a-thick-sphere-during-a-large-motion.md). Write $a=1.005$, $R=2.04$, $\theta=2.14$, $\eta=.0002$, $L=R\theta/(1-\eta)$, and take the same middle length $d$ and straight terminal extension $.30$. Time $t\in[0,1]$ is oriented from aligned to opposed elbow planes, with relative azimuth $\pi t$. On the baseline centerline arclength $s=Lx$, $0\le x\le1$, keep the old tangent angle $\beta(x)$. Add the nonnegative arclength density $E b(x)$ to $L\,dx$. Here $b(x)=140 y^3(1-y)^3/.41$ for $0<y=(x-x_c)/.41+1/2<1$, otherwise zero. Its center $x_c=\eta/2+(1-\eta)\pi/(2\theta)$ is the point where the old tangent is horizontal. It has unit integral. The vertical contribution of its left half is exactly canceled on its right half. Throughout that interval its cumulative vertical contribution is nonnegative.
+
+Let $f(x)$ decrease from $1$ to $0$ by the quintic $1-(10v^3-15v^4+6v^5)$ on $v=(x-.08)/.89\in[0,1]$, with constant extensions. Use the true radius $r=a-Df$ on the arm, $a-D$ on the middle and $a$ at the terminal section. Choose $E(t)$ by monotone quintic interpolation, with zero first and second derivatives at the nine equally spaced time nodes, of
+$$
+(.48129,.47482,.45526,.42214,.37458,.31121,.22998,.12780,0).
+$$
+Let $D$ be chosen by preservation of the complete physical area. In the area formula the caps and terminal sections have constant area. In baseline arclength units put $\lambda=1+Eb/L$, $k=\beta_s$ and $h=\lambda-rk\cos v$. The varying part is
+$$
+2\int_0^L\int_0^{2\pi} r\sqrt{h^2+D^2 f_s^2}\,dv\,ds+2\pi d(a-D).
+$$
+Here $h\ge m=1-a/R$. Write $F=L(.08+.97)/2$, $J=10/(7L\cdot.89)$, and $M=15/(8L\cdot.89)$, the exact integral of $f$, integral of $f_s^2$, and maximum of $|f_s|$. For $0\le D\le.185$ the derivative of area divided by $2\pi$ is bounded above by
+$$
+-2F-d+2a\left[\frac{F}{R}\frac{(.185M/m)^2}{2}+\frac{.185J}{m}\right]<-5.20108.
+$$
+Indeed the angular integral of $rkf\cos v$ vanishes before replacing the axial derivative by $h/\sqrt{h^2+D^2f_s^2}$; the cost of this replacement is at most $(DM/m)^2/2$. At $D=0$ the excess is $2aE$. At $D=.185$ it is at most $2a(.482)-.185(2F+d)+.185^2aJ/m<-.02476$. At the compact endpoint the excess at $D=.14$ is at least $2a(.48129)-.14(2F+d+2\cdot.48129)>.06186$. The root is unique and smooth, including at zero. Thus the full time interval lies in the boxes below and the initial drop lies between $.14$ and $.185$.
+
+## The normal projection for every signed offset
+
+The piecewise smooth open spine, including both endpoint normal cones, has reach at least $R_*=2.01$. On each single planar side, between two centerline tangents with turning difference $\omega\in(0,\pi)$ the center chord projected onto their middle direction is at least $2R\sin(\omega/2)$, by integrating $\cos(\beta-\beta_{\rm mid})$ and using $ds_{\rm actual}\ge R\,d\beta$. The two radius-$R_*$ normal disks have total projection at most $2R_*\sin(\omega/2)$. At an endpoint the forward tangential component of its cone has the separating sign. Equal tangent angles along a straight subinterval give disjoint normal sections by positive axial separation. The same arguments apply from points of the straight middle up the corresponding bend. For opposite sides the vertical clearance of a radius-$R_*$ disk is positive on each open half of the spine. Up to horizontal tangent the height exceeds $d/2+R\sin\beta$ prior to subtracting $R_*\sin\beta$. On the descending branch its height is bounded below by the terminal height, at least $a+1+.012-\eta L>2.01$, using the old bend error bound and the nonnegative cumulative contribution above. Terminal cone balls are therefore separated from the opposite side as well. This proves uniqueness of the nearest point in the stated tube, including the straight middle.
+
+Use the meridian/circle orthonormal basis on the surface. Put $e=r_s/h$, $Z=\sqrt{1+e^2}$, let $n$ denote the radial normal-plane direction on the centerline, and let $T$ be its unit tangent. The outward normal is $N=(n-eT)/Z$. Direct differentiation gives the independent entries of the curvature tensor, with the convention $dN=dX\,S$,
+$$
+\frac{e(\lambda_s-2r_sk\cos v-rk_s\cos v)-hk\cos v-r_{ss}}{h^2Z^3},
+\qquad \frac{ek\sin v}{hZ^2},\qquad \frac1{rZ}.
+$$
+The maximum absolute row sum bounds both principal curvatures.
+
+For the signed offset $Y=X+uN$, its distance to the originating centerline station is at most
+$$
+d_0=\sqrt{(r+u/Z)^2+(ue/Z)^2}.
+$$
+Join the normal-plane point $C+(r+u/Z)n$ to $Y$ by the straight axial correction. The nearest-point projection onto a set of reach $R_*$ on this segment is Lipschitz with constant at most $1/(1-d_0/R_*)$. Its image travels along the spine by arclength at most
+$$
+\ell=\frac{|ue/Z|}{1-d_0/R_*}.
+$$
+The tangential part of this center displacement is at most $\ell$, and its normal part is at most $\ell^2/(2R_*)$, by the centerline curvature bound. Consequently
+$$
+N\cdot(Y-\pi_{\rm spine}Y)\ \ge\ r/Z+u-|e/Z|\ell-\ell^2/(2R_*).
+$$
+The true original caps have nearest center the terminal endpoint since their signed offsets remain in its endpoint cone. In fact their meridian axial coordinate is the integral of $\cos\gamma$, while the axial normal component is $\sin\gamma$; the nonnegative meridian turning rate $\gamma_s<1/.99$ makes even the inward offset axial coordinate nonnegative for $|u|\le.7315$. Their signed radial support at the endpoint of the spine exceeds $.99-.7315$ using the meridian estimate in the original cap construction.
+
+[Run 47463760163, job 145495352947](https://github.com/Rogerhu12/math-research-public/actions/runs/47463760163) encloses the formulas in 1615 arclength intervals, 2,067,200 shape boxes and 16 signed offset intervals per box with complete controls $E\in[0,.482]$, $D\in[0,.185]$, $\cos v\in[-1,1]$. For every $|u|\le.72$ it gives
+$$
+h>.50735,\qquad \|S\|<1.258941,\qquad d_0<1.725074,\qquad
+N\cdot(Y-\pi_{\rm spine}Y)>.09999999 .
+$$
+Arb encloses the one-variable polynomials, their derivatives, centerline integral and the area inequalities. Vector box products and sums have outward-rounded endpoints. The compact initial surface lies in the ball about $(2.37,0,0)$ with doubled radius $<7.311404$. On an entire spatial circle the squared distance to this center is affine in $\cos v$; at the cap a full end-center ball suffices. The original machine test required the stronger bound $7.2$ at fixed $r=.72$, and reported its diameter flag false. Its directed enclosures prove the following extension. For $.72\le |u|\le .7315$ the extra displacement is at most $.0115$, giving distance to spine $<1.736574$, and a projection Lipschitz bound $<7.36$. The signed support changes by at most $.0115(1+7.36)<.09615$. It remains strictly positive for all offsets. The curvature bound also keeps all these offsets immersed.
+
+For any positive distance $b<R_*$ the level at distance $b$ from the open spine is a topological sphere, parameterized by the circle of normals at each interior point and the two endpoint hemispheres. Nearest-center rays give a local product of this sphere with a positive radial interval throughout the punctured tube. Radial projection from each signed offset to this sphere is a local homeomorphism: the radial direction $Y-\pi Y$ is continuous and transverse, with strictly positive scalar product against the oriented offset normal. More explicitly its locally Lipschitz flow follows the straight nearest-center ray, and a local defining function of the immersed sheet is strictly increasing on neighboring flow segments. Its single crossing varies continuously. Compactness and simple connectedness now make the local homeomorphism a one-sheeted covering. At fixed ray the signed offset radius has derivative $1/(N\cdot\widehat{Y-\pi Y})>0$, by differentiating the crossing equation. Distinct signed offsets therefore cannot meet. The complete closed normal bundle embeds up to this radius, giving $\operatorname{reach}\ge .7315>.1D_0$.
+
+## A single pair of end times
+
+The exact old polar caps have the same axial tip displacements. In the compact aligned stance, adding $E$ changes only the common horizontal tip coordinate, so the polar separation is still $<2.953$. In the opposed stance $E=D=0$ and the original polar separation is $>8.974$. The half-difference of the two marked chord lengths gives $\delta_{\rm mat}>3.0105>.3D_0$ after every rigid motion and translation. The terminal diameter is at least its polar separation; Hausdorff distance bounds the change of diameter by twice the distance. The unmarked rigid-motion quotient consequently has $\delta_E>(8.974-7.311404)/2>.831$ at the same end time.
+
+The [numerical three-family comparison](../notes/2026-12-05-47462784473-three-compact-initial-elbow-spheres-keep-the-sampled-normal-balls-and-expose-the-full-metric-error.md) uses nine numerical root-selected frame controls. The continuous proof uses the explicitly rounded $E(t)$ above and its exact implicit area root. The reported curvature and displacement bounds cover both sets of controls in the indicated ranges, with the initial diameter enclosure here using the displayed exact compact $E=.48129$. [Directed output, 618 bytes, SHA256 a7567f84eb9a33335d9259696b0ffe03ed5c08c54467f1955c600495e7b49fed](https://github.com/Rogerhu12/math-research-public/actions/runs/47463760163/artifacts/15907943536).
