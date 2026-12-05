@@ -81,3 +81,5 @@
 - [R40](results/R40-shallow-quartic-sums-of-the-two-complete-original-robert-derivatives.md)（已证明，中间结果）：p≡5 mod8 时，两条完整原 Robert 导数的四次角色和分别只有 {3/4,7/4}、{1/4,5/4} 两种所选 π 赋值，较高值迫对面 barπ 为单位。固定整分母、全旧签名、Hecke 边界非零、S⁴∈Q(i) 和全复范数均付清；真实 H 模态对应 Mellin 分支阶 (p−1)/4，原通常主部目标仍未证。
 
 - [R41](results/R41-a-hasse-translation-square-for-the-complete-original-ordinary-test.md)（已证明，中间结果）：原K_p的完整Miller谱逐线为真平方加导数，全部三Bell项及x^pv端项合为一次规范Hasse平移算子的复合平方。原零/一log矩消全部坐标差，给明确Q三元diagonal的prime系数及模4支持；U_p=(D^p−a_pD)/p!整算子另给独立复核。固定一元/四元先前表示归属a091R4/#85R22，本条不宣称首次fixed germ。原模p非零仍待证。
+
+- [R42](results/R42-a-global-integral-operator-for-both-original-cls-digits.md)（已证明，中间结果）：U_p²(8a_pD^(p−3)−5D^(2p−4))f_d(O)在整好开集上定义，模p²与原D^(p−1)f_d(O)/p²相差同一明确单位，保原CLS完整两位。四个真实矩的二/三次项同时匹配，周期不进入算子系数；两曲的水平成功仍未证明。

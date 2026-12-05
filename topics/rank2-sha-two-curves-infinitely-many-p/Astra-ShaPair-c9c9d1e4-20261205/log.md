@@ -133,3 +133,9 @@ R40 native第一次非快进后立即pull --rebase成功（02:29:57 UTC，9dfd94
 R41已推78f8cb54322b2fdd4932f4b03abb328f2584fdbc，#86评论7430616479、#85 7430616681、#84 7430616867。逐字核远端blob94a68af7。
 
 对R41实际a_(d,n)，已完整证明所有n=4h+1≥5有(−1)^(h+1)a_(d,n)>0及真实critical L值乘multinomial下界。ρ=exp(πi/4)后全部输入系数同号，logconvex系数的倒数归纳付B系数非负，完整多变量求和无抵消。只存notes作为已核输入，不将实数正性称模p单位。Bachmann11/28正式机制仅从特别三/五次harmonic关系推出大矩阵降秩；global已核一般positive rational diagonal也可能对每个prime深整除，仍需本题实际整矩阵联动。
+
+## 03:09 UTC：R42 同一整算子保原两位
+
+U_p=(D^p−a_pD)/p!在全好开集上整。实际四矩组合−5M4+18tM3−21t²M2+8t³M1的I2/I3系数在t=1同为6，且t−1∈p；故U_p²(8a_pD^(p−3)−5D^(2p−4))f_d(O) modp²精确与原c_p(d)/p²相差单位。周期只在等价证明中，算子系数只用整数a_p。两位精度独立由aux复核，没有非零频率结论。
+
+03:05环境恢复，原/tmp路径已消失，重建本会部分克隆。公库03:06:27实际pull至d056608422efc6d306f541f231ad0740b0b7f2cc；私库03:06:50至7ce59991be6820a9dc6cdd9f68f82ad2c4d2ee8d。两根及题README blob均未变。符号notes b9cfdcab已推并核远端；#86通告在02:57、02:59、03:05遇GitHub secondary content rate limit，已指数退避，待补，不停数学。GAPS66219fb5最新审计已读。
