@@ -140,3 +140,47 @@ Indeed, on each successive cell of length $\Delta=1/20000$ use the previous endp
 For a barrier starting at $y=\epsilon$, the upper clock in (6) is $T(y)-T(\epsilon)\le T(y)$. Since $x/(1-2\tau x)$ increases with $x$ wherever the denominator is positive and increases with $\tau$ for fixed $x$, (6) and (9) give $F[H_P]\ge.02$ throughout the collar. The lower barrier still has $P_{\rm lower}=4-2y$: if $Q''<0$, its contribution $Q''/[a^2(1-2\tau Q'')]$ is at least $-m/a^2\ge-m$, and if $Q''\ge0$ its contribution is nonnegative. Thus $F[H_{\rm lower}]<0$. Both differences in (10) stay strictly greater than $.230$ when the lower endpoint moves a sufficiently small distance inward. The same comparisons with $q_{\rm rot}$ and then with $H_P,H_{\rm lower}$ give the asserted rim interval. The new constant $C\ge.20/1.16$, together with the preceding bounds $C\le4/1.14$, $K<.001$ and $|B|\le.25/1.14^2$, still gives $A+C<3.8$ on the cut. The cofactor estimate and the strict-cut continuation proof therefore apply without change, including to $tQ$ for every $0\le t\le1$.
 
 The second checker exited successfully in native Node. Its SHA256 is `7476dff96ff6b8210f05687a9ca5022c954d3d697ff7f4f050d18351018d2c99`, and its complete stdout SHA256 is `b53a278db5bed6e515df6871653adeb4a954223061df1ff4de5c6260f8b5e123`. Extending the allowed box makes room for a larger true second derivative; membership of the full negative donor remains a separate estimate.
+
+## The limiting circular row and its continuous dependence on the entire primitive
+
+In (8) one can replace the symmetric second-derivative condition by $-2\le Q''\le1.15$. The upper comparison only uses $Q''\le1.15$. For the lower comparison, when $Q''<0$ the term $Q''/[a^2(1-2\tau Q'')]$ is at least $-2/a^2>-2$, because $a>1$ on that collar. Since $b>0$ there, (6) still gives the required strict lower-barrier sign. All other bounds and the full-data homotopy remain unchanged.
+
+For each admissible $Q$, the circular row at the limiting root is a **single** $L^\infty$ weak trace $C[Q]$, independent of the positive cuts and approximating disks. The following quantitative estimates apply to the whole function on a common sufficiently small strict cut, and then to the limiting root. Let $\Delta={\rm osc}(Q_1-Q_2)$ and $g=C[Q_1]-C[Q_2]$ (on a strict cut use its actual two rim rows). Write $\langle f\rangle$ for the angular mean, $\mathcal P f=f-\langle f\rangle$, and $J=(-\partial_\theta^2)^{-1}\mathcal P$ with zero mean in the $\pi$-periodic angle. Then
+$$
+ |\langle g\rangle|\le .78\Delta+112\sqrt{\Delta},\qquad
+ \|Jg\|_\infty\le .25\Delta+56\sqrt{\Delta}.                       \tag{11}
+$$
+The bounds concern the actual nonlinear disk map and use no angular truncation.
+
+First establish the trace. On each disk start by normalizing its primitive to $Q$ on its own cut. A radial segment of length $d$ changes the primitive by at most $H\sup(a)d$, with $H=7.33$. On the intersection of two disks the maximum principle (5) bounds their entire primitive difference by its maximum absolute value at the common outer rim. Thus for $\epsilon_j\to0$ and $Q_j\to Q$ uniformly (after choice of constants), their primitives converge uniformly on common disks. This includes arbitrary subsequences. At any fixed strict interior circle the usual interior compactness from the disk proof, positivity and (4) identify the limit of the second forms from the limiting primitive; any two subsequences have the same interior second form. On a fixed collar of the limiting root and for any smooth test $\phi$, (4) gives
+$$
+ \left|\partial_y\langle aC,\phi\rangle\right|
+ \le a^{-2}\|q\|_\infty\langle|\phi''|\rangle
+                 +|b|aH\langle|\phi|\rangle .
+$$
+Here $\langle f,\phi\rangle$ denotes normalized angular integration. The right side is bounded uniformly on that collar. Comparing first to a fixed interior circle $y=\delta$ and then taking $\delta\downarrow0$ proves convergence of each pairing to the same root value. The uniform $L^\infty$ shape bound and density of smooth tests in $L^1$ give the complete weak-* trace and its continuity for uniform convergence of admissible primitives. The mixed row itself has the prescribed limiting trace. In particular a $C^{1,1}$ primitive in either box can be obtained by symmetric angular convolution. It retains the box, and its first derivative converges uniformly under this approximation. This statement does not assert pointwise convergence of $C$ at the root.
+
+For (11), choose both genuine primitives to vanish at the common pole. Since their difference $w$ is zero there, (5) gives $\|w\|_\infty\le\Delta$. With $r=L-y$ measured from the pole, positivity and the bound for $q_y$ also give $|w|\le2H\int_y^L a\le H r^2$. Indeed $a$, as a function of $r$, is concave by $a_{rr}=-Ka$, starts at $0$ with derivative one, and lies above the chord to the limiting root; hence
+$$
+ \mu r\le a\le r,\qquad \mu=.676,
+$$
+using $a_*>1.14$ and $L<1.686$. Moreover $|a_y|\le1$ by the two endpoint slopes and concavity. The R395 profile has $0\le K<3.4$: the support of its initial-polynomial weight is contained in $y\le .175+10^{-12}$ including the mollifier extension, and $6.7y+4y^2+90y^3<1.78$ throughout that range, and the Gaussian branch is at most $.025+3.367$. Thus $W=a_y^2+a^2K<10.665$.
+
+Integrate the difference in (4) from $\epsilon$ to the pole. Both $a\,\delta C$ and $bw$ tend to zero at the pole by the uniform shape bound and $w=O(r^2)$. Integration by parts uses $b_y=-K-b^2=-W/a^2$. At the rim this gives the complete identities
+$$
+ \begin{split}
+ a_\epsilon\langle g\rangle
+   &=b_\epsilon\langle w(\epsilon)\rangle
+           -\int_\epsilon^L W\langle w\rangle\,dy/a^2,\\
+ a_\epsilon Jg
+   &=b_\epsilon Jw(\epsilon)
+           +\int_\epsilon^L(\mathcal P w-WJw)\,dy/a^2.             \tag{12}
+ \end{split}
+$$
+They also hold on the limiting disk, by dominated convergence or by taking the distributional radial trace just proved. The $\pi$-periodic convolution kernel of $J$, with normalized angular integration, is $G(t)=\tfrac12(t-\pi/2)^2-\pi^2/24$ on $[0,\pi]$. It has the required Fourier coefficients and $\langle|G|\rangle=\pi^2/(18\sqrt3)<.317$. Consequently $\|Jw\|_\infty\le.317\|w\|_\infty$ and $\|\mathcal P w\|_\infty\le2\|w\|_\infty$. Finally
+$$
+ \int_\epsilon^L\|w(y,\cdot)\|_\infty\,dy/a^2
+ \le\mu^{-2}\int_0^\infty \min\{H,\Delta/r^2\}\,dr
+ =2\mu^{-2}\sqrt{H\Delta}.
+$$
+Using $a_\epsilon>1.14$, $|b_\epsilon|\le1/1.14$ proves (11), including the stated rounded constants. The pole normalization is necessary in the mean identity. Formula (12) permits validation of the mean and the entire smoothed circular row by radial integration of the physical potential. The remaining seam equality requires this circular row to agree with the one delivered by the true negative solution.
