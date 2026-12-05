@@ -87,8 +87,8 @@ class Mesh:
         u=np.zeros(self.n);u[bd]=self.P[:,0]
         u[free]=spsolve(K[free][:,free],-K[free][:,bd]@u[bd])
         return float(u@(K@u))
-    def optimized(self,c):
-        if not np.any(c):return {k:self.base[k] for k in ('upper','lower','primal','stream','flux')}
+    def optimized(self,c,force=False):
+        if not force and not np.any(c):return {k:self.base[k] for k in ('upper','lower','primal','stream','flux')}
         K,A=self.assembly(c);v=np.zeros(self.n)
         np.add.at(v,self.tri.ravel(),(self.area[:,None]*np.einsum('tik,tk->ti',self.grad,A[:,:,1])).ravel())
         mass=self.area@A[:,1,1];U,L,pot,stream,flux,_=dn.solve(K,v,mass,self.P,self.na)
