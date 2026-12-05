@@ -160,7 +160,10 @@ class Layout:
         if 'normal_knots' in definition:
             from r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates import NormalBank,JointBank
             self.bank=JointBank(self.bank,NormalBank(self.Z,self.q,self.a,hard_end,definition))
-        if 'poisson_knots' in definition:
+        self.read_poisson='poisson_knots' in definition
+        if self.read_poisson:
+            global spatial_hopf
+            import r939_read_the_full_material_hopf_differential_and_its_tangential_poisson_source_in_the_fixed_polar_reference as spatial_hopf
             from r939_decompose_the_full_polar_strain_and_move_the_surface_by_a_smooth_normal_field_and_two_material_coordinates import JointBank
             from r939_correct_the_actual_cartesian_conductivity_residual_by_a_smooth_poisson_field_on_both_registered_material_layouts import PoissonBank
             self.bank=JointBank(self.bank,PoissonBank(self.Z,self.q,self.a,hard_end,definition))
@@ -194,6 +197,12 @@ class Layout:
                 minimum_new_jacobian=float(j.min()),sampled_points=len(self.q),
                 move=float(np.linalg.norm(W[0]-self.Z[0],axis=1).max()),
                 radial_move=float(abs(Q[0]-self.q).max()),angle_move=float(abs(A[0]-self.a).max()))
+        if self.read_poisson:
+            sampled=spatial_hopf.data(Z,Q[0],self.clock)
+            diagnostic=spatial_hopf.summary(sampled)
+            diagnostic['eigenvalue_identity_error']=float(abs(sampled['relative_eigenvalues']-e).max())
+            if diagnostic['eigenvalue_identity_error']>1e-7:raise ArithmeticError('Hopf/Gram frame mismatch')
+            rec['hopf']=diagnostic
         return dict(W=W,Q=Q,A=A,Z=Z,N=N,k=k,e=e,horizontal=horiz,hits=hits,values=values,rid=rid,
                     rec=rec,peak=peaks)
 
@@ -613,6 +622,11 @@ def main():
                     part=layout.bank.apply(np.r_[np.zeros(nb-poisson_size),proposal])
                     operators[name+'_unit_jet_change_'+str(i)]=np.linalg.norm(part-layout.Z,axis=2).max(axis=1)
                 trial=layout.bank.apply(distributed_step[:nb])
+                zero=spatial_hopf.data(layout.Z,layout.q,clock)
+                moved=spatial_hopf.data(trial,layout.q,clock)
+                for key in ('hopf','trace','tangential_source','area_density'):
+                    operators['start_'+key+'_'+str(i)]=zero[key]
+                    operators['unit_'+key+'_'+str(i)]=moved[key]
                 operators['unit_jet_change_'+str(i)]=np.linalg.norm(trial-layout.Z,axis=2).max(axis=1)
                 operators['unit_xyz_change_'+str(i)]=np.max(abs(trial[0]-layout.Z[0]),axis=0)
             group['poisson_operators']=write_obj('cartesian-poisson-projection-'+str(ib)+'.npz',**operators)
