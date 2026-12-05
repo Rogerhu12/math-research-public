@@ -1,0 +1,8 @@
+{
+  "source_commit": "7629e605f30f0578160e96c392fe9588598211ab",
+  "retained_current_manifest": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/run.json",
+  "selected_count": 7,
+  "removed_original_bytes": 74997,
+  "tracked_directory_before_bytes": 199257721,
+  "registry_sha256": "b0702940cfc975cfcd4ff21854f16da4c327937fc3e0b906ac4a790a2b5171f3"
+}
