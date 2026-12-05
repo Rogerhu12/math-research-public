@@ -1,0 +1,22 @@
+{
+  "name": "D150-five-half-fields-current-source-HVP-from-real-g-and-inverse",
+  "script": "amplitude_half_fields_measured_force_inverse_search_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/D150_five_actual_half_fields_current_source_search_4f20805d.json",
+    "--plan-sha",
+    "e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f",
+    "--minutes",
+    "269",
+    "--max-steps",
+    "120",
+    "--resume",
+    "47459571142/1/D150-five-real-half-fields-private-mapped-source-iteration-resume/15915877443/dfb661f67d8458a22e991fc8cde1863b0d26d8d084e53d5d36169fc68266bca4"
+  ]
+}
