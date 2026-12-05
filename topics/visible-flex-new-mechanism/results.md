@@ -2,6 +2,7 @@
 
 ## 新增结论
 
+- **数值** [A true midpoint immersion and three complete moving-sphere comparisons](notes/2026-12-05-47491871178-moving-the-true-midpoint-reference-and-all-other-spindle-spheres-reduces-the-independent-full-metric-error.md) reduce the independent error to 0.260901 in four spatial updates. The subsequent [fixed-reference partial run](notes/2026-12-05-47492415741-the-first-fixed-midpoint-projection-stops-at-two-isolated-pole-constraints-after-solving-the-first-spatial-system.md) records the loss of an unused projection when a product quadrature check rejected the two extra poles.
 - [Three moving spheres with opposite lateral polar translations and actual initial reference metrics](results/R939-three-five-frame-families-with-opposite-lateral-pole-motion-have-the-required-image-gap-but-their-marked-rim-paths-and-curvatures-do-not-match.md) 实读30张完整场，半径.2997下最小位移支仍出现.17342的负向穿深；两类短链分别给.32036/.17037的必要误差数值。
 
 - [Opposite moving poles release the vertical height while preserving the genuine image and marked displacement](results/R939-opposite-horizontal-polar-translations-release-the-vertical-circle-separation-while-retaining-a-quantified-genuine-change-of-the-closed-image.md) 全时三组真实姿态均维持硬领，末极半距1.68/1.76/1.82分别给未标位移下界 .1815/.2615/.3215。
