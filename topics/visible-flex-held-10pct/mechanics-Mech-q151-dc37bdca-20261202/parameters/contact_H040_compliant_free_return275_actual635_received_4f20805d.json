@@ -1,0 +1,39 @@
+{
+  "run": "47442103031",
+  "case": "contact-H040-soft-free-return275-actual635-at-finepads-after-source-work",
+  "source_sha": "66c4e7251355f8fc4ef2cd98118ab16a21e23a50",
+  "manifest_path": "results/runs/47442103031/extension-1-contact-H040-soft-free-return275-actual635-at-finepads-after-source-work/run.json",
+  "manifest_sha256": "c078af67aec3c3e63ad27f78e060b02e520134ca7a0f959851d70e9b3b7265d2",
+  "artifact": {
+    "id": 15913175338,
+    "bytes": 6290615,
+    "zip_sha256": "ebf58a08e9c366e6c19617339b4bc073a61c4a4ff33c801fea480009601b410d"
+  },
+  "members": [
+    {
+      "path": "results/runs/47442103031/extension-1-contact-H040-soft-free-return275-actual635-at-finepads-after-source-work/output/failure_small.json",
+      "member": "failure_small.json",
+      "sha256": "81b9e493db55bbdf50b1ffe0477da46cf3b8d7566937b0119b75850f119598df"
+    },
+    {
+      "path": "results/runs/47442103031/extension-1-contact-H040-soft-free-return275-actual635-at-finepads-after-source-work/output/fields/surface_candidate/terminal.json",
+      "member": "fields/surface_candidate/terminal.json",
+      "sha256": "cd2bfdd90c73d31ce095763e9507ec528e5935d730efbe3d9b1b9b062255dd1e"
+    },
+    {
+      "path": "results/runs/47442103031/extension-1-contact-H040-soft-free-return275-actual635-at-finepads-after-source-work/output/fields/surface_candidate/progress.json",
+      "member": "fields/surface_candidate/progress.json",
+      "sha256": "65026ce9282c3d8b53a55633c3f35221658ea2ffc181fa68444561c9d2a03e36"
+    },
+    {
+      "path": "results/runs/47442103031/extension-1-contact-H040-soft-free-return275-actual635-at-finepads-after-source-work/output/summary.json",
+      "member": "summary.json",
+      "sha256": "ab9db1e40cf25d3b2556c83854f36a2e6c9d8e9d9c53be7fd1109873b71be26b"
+    },
+    {
+      "path": "results/runs/47442103031/extension-1-contact-H040-soft-free-return275-actual635-at-finepads-after-source-work/output/fields/force_candidate/terminal.json",
+      "member": "fields/force_candidate/terminal.json",
+      "sha256": "adc532853ff5930e07e7127328ca8bb32eade22211339556aa8cf1dc5260d900"
+    }
+  ]
+}
