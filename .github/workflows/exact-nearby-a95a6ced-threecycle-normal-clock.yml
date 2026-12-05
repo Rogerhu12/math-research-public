@@ -1,4 +1,4 @@
-name: New physical mass Jacobian observables on saved guarded field slabs
+name: Strict-interval value reduction for the guarded second return derivative
 on:
   push:
     branches: [main]
@@ -28,7 +28,7 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-threecycle-clock-field.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-mass-derivative-feet.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-adjoint-derivative-feet.mjs
       - name: Read the existing first-field enclosure
         uses: actions/download-artifact@v4
         with:
@@ -36,7 +36,7 @@ jobs:
           run-id: 47473190218
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/guarded-first
-      - name: Integrate the new material-mass derivative
+      - name: Evaluate the strict-ray adjoints and their common derivative enclosure
         working-directory: topics/visible-flex-exact-nearby/notes
         env:
           GUARDED_P: ${{ matrix.p }}
@@ -46,5 +46,5 @@ jobs:
           FIRST_ROWS: ${{ runner.temp }}/guarded-first/first-rows.json
         run: |
           node --version
-          sha256sum "$FIRST_ROWS" 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,threecycle-clock-field,guarded-mass-derivative-feet}.mjs
-          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-mass-derivative-feet.mjs 2048 4096
+          sha256sum "$FIRST_ROWS" 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,threecycle-clock-field,guarded-adjoint-derivative-feet}.mjs
+          node --expose-gc --max-old-space-size=7000 2026-12-05-a95a6ced-guarded-adjoint-derivative-feet.mjs 2048 4096
