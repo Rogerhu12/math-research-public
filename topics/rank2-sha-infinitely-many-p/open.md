@@ -10,6 +10,8 @@ R1089：原权一一射线κ_ℓ≠0当且仅当整个usual Sha[p∞]有限。R1
 
 高权替代证书也保留：R1088同一k_B=1+(p²−1)p^(B−1)上的完整G_B满足length G_B[p^B]−length G_B[p^{B−1}]=2；或R1095同一ordinary division-field原coinvariant C_N第N层u_N≤2。B,N可依赖p。均须真正跨p存在，不以有限群本身代生成元界。
 
+**同一原分支的真正分歧单位格。** [R1142](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md) 已付一次形式 $\pi$ 阶点的完整 Teich 对数、Gauss 估值与原第四位的双向比较；$\mathcal M(-1)$ 每个好普通 $p$ 非零。令 $\mathcal U^{(2)}=1+\mathfrak m_{K_{\mathfrak p}(T)}^2$，仍须无穷 $p$ 有 $e_\omega U(T)\notin(e_\omega\mathcal U^{(2)})^{p^3}$。局部对数格为 $p\lambda\mathbf Z_p$、$v_p\lambda=1/(p-1)$，故这是同一个估值上界而非有限性的新假设。固定六阶中心的无限阶相对单位见 [R1141](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)；其非零不足以支付这个变 $p$ 的指数。原始跨 $p$ 门没有因更多等价表达自动关闭。
+
 ## 二、同一governing射线的完整忠实群已经算清
 
 [R1122](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)补上原解析族与原class/unit Artin测试的接合。对所有充分大惰p，R1121正密度辅助族全部忠实ψ137η解析秩一；原Hall类指数d_eta=h−1，Y_eta=k^{h−1}，e′_eta=1−ε，整个Sha(B∨/I)[p∞]=k^d，Sha(B₀∨/Q)[p∞]=(Z/p)^d，其中d=dim_Fp Sha(E137/Q)[p]、h=2+d−ε。B₀∨→B₀有实际Q-symmetric同构；相对群均有限，但d仍允许包含base Div。
@@ -48,28 +50,28 @@ R1120同一Euler primitive在第二Gaussian中心失算术性，不能以多中�
 
 [R1124](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)进一步给每固定k的所有moving节点支持，在每大λ下于同一K^ab模λ独立（允许先商tors），条件log²ℓ=o((Nλ)^(1/k))；ℓ=p或多项式辅助ℓ均涵盖。原整体residual relation最小支撑趋∞。[R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)已把真实点轨推进到每个大p至少(p+3)/2的长度。完整Gauss算子只在椭圆点的canonical height上给p倍范数；仍须付指定tame投影的非零和小高度，再连到完整原平均及Euler积分，不能把乘法单位的对数高度当二次配对。
 
-**原 CLS 第四位矩阵的新边界。** [R1136](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md) 保留 E17 的原 torsion trace，证明实际加权旧标量 \(B_J=\sum_{j\le J}(1/6)_j/(1/2)_j\,[z^j](g\log U)\) 满足 \(\log\operatorname{den}(B_J)/J\to\infty\)。每个固定 n≡1 mod6 的真实非中央 Hecke 值迫 q≈6J/n 上精确估值 −n；不能靠假设所有原 Sha 坏来省掉这些分母。高接触 μ6 构造确能把整个原值放入 Hilbert 矩阵并冻结四位，但任意 CRT 校正的粗大小/非零论证也适用于无条件重校准，尚非原跨 p 判据。有限平坦取值在第二位的高秩误差已找到；继续原同源映射迹、保实际校准的行列式消去及完整 C_q，不重复这些被排除的简化。
+**原 CLS 第四位矩阵的新边界。** [R1136](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md) 保留 E17 的原 torsion trace，证明实际加权旧标量 $B_J=\sum_{j\le J}(1/6)_j/(1/2)_j\,[z^j](g\log U)$ 满足 $\log\operatorname{den}(B_J)/J\to\infty$。每个固定 n≡1 mod6 的真实非中央 Hecke 值迫 q≈6J/n 上精确估值 −n；不能靠假设所有原 Sha 坏来省掉这些分母。高接触 μ6 构造确能把整个原值放入 Hilbert 矩阵并冻结四位，但任意 CRT 校正的粗大小/非零论证也适用于无条件重校准，尚非原跨 p 判据。有限平坦取值在第二位的高秩误差已找到；继续原同源映射迹、保实际校准的行列式消去及完整 C_q，不重复这些被排除的简化。
 
 
 **新的固定函数完整和。** [R1138](results/R1138-the-original-fourth-digit-as-a-self-dual-etale-torsion-sum.md) 已把原 E17 临界值完整写为单位乘
-\[
+$$
  \sum_{a\in(\mathbf Z/p^4)^\times}a^{p-1}g(aQ_4/f)\pmod{p^4},
-\]
+$$
 其中 g 就是原同一个有理 primitive，Q₄ 为另一 ordinary 轴的 étale p⁴-torsion generator。全 char-0 Fourier mass、固定 Gauss 符号及常数零已付；须证明任意 X 以上存在 p 使整个和非零。单位 summands 的数目、满 normal basis、Frobenius eigenline、非平凡有限 character 值均未证明指定 moment。已核一般 rank-four 的同 j=0 源可无条件有 p⁴ 整除，故后续必须利用 E17 本原导子等实际内容。
 
 [R1137](results/R1137-four-torsion-centers-carry-the-same-original-cls-value.md) 同时给原四个中心 z=0,∞,1,1/9 的精确值，以及六个真实字符函数。全 orbit 或固定递推消元可同时杀原值，坐标缩放须付有限处成本。新的多中心方法必须构造同一个真正非有理解析 germ 的全局算术展开，或在 R1138 的整体和上给新约束，不能只重置各中心的积分常数。
 
 
-**完整 prime-order 第四位。** [R1140](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md) 已在固定 \(K=\mathbf Q(\sqrt{-3})\) 上给
-\[
+**完整 prime-order 第四位。** [R1140](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md) 已在固定 $K=\mathbf Q(\sqrt{-3})$ 上给
+$$
 T_p=\sum_{u\in E[\bar\pi]\setminus O}\sum_{j=0}^3
  \binom{p-1}{j}p^j(-pE_1^*(u))^{p-1-j}H_j(u),
 \quad
 H_j=\sum_Ac_AE_1^*(A)^jE_1^*(z-A)\in\mathbf Q(E).
-\]
-原完整 \(\kappa_p=D^{p-2}S(O)\) 模 \(p^4\) 为明确单位乘 \(T_p\)。须在任意界以上找 \(p\) 使 \(v_{\mathfrak p}T_p<4\)；不必再引入 \(p^4\) 阶点、Teich 常数或 moving-degree source。R1140 亦付 rank-two 归一的 prime-order 两位式。char-0 六最近点优势和另一素理想 trace 的 \(m-1\) 下界见 [de Rham note](notes/2026-12-05-global-de-rham-lift-and-its-height-cost.md)，它们仍未控制所需普通处估值。
+$$
+原完整 $\kappa_p=D^{p-2}S(O)$ 模 $p^4$ 为明确单位乘 $T_p$。须在任意界以上找 $p$ 使 $v_{\mathfrak p}T_p<4$；不必再引入 $p^4$ 阶点、Teich 常数或 moving-degree source。R1140 亦付 rank-two 归一的 prime-order 两位式。char-0 六最近点优势和另一素理想 trace 的 $m-1$ 下界见 [de Rham note](notes/2026-12-05-global-de-rham-lift-and-its-height-cost.md)，它们仍未控制所需普通处估值。
 
-[R1139](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md) 给同一固定 \(U\in\mathbf Q(E)\)，\(D^p\log U=M\kappa_p\)，且 \(U-1\) 恰五阶、各极点至多二。新方向是其真正全部旧极点的 truncated-log/范数，而非新极点的替代 seed；总极重数1152不可省去。固定 torsion 值的 Fermat 非 Wieferich 是另一 tame 权，尚无转换。所有四中心 \(g\) 值为零已付，普通第一积分与 Euler 第二积分须区别。
+[R1139](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md) 给同一固定 $U\in\mathbf Q(E)$，$D^p\log U=M\kappa_p$，且 $U-1$ 恰五阶、各极点至多二。新方向是其真正全部旧极点的 truncated-log/范数，而非新极点的替代 seed；总极重数1152不可省去。固定 torsion 值的 Fermat 非 Wieferich 是另一 tame 权，尚无转换。所有四中心 $g$ 值为零已付，普通第一积分与 Euler 第二积分须区别。
 
 ## 五、原其它分支保持开启
 

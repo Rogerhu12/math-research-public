@@ -4,11 +4,15 @@
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
-- **R1140（已证明）**：[整个原第四位降至 prime-order torsion](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md)。同一原 \(g\) 的四个固定 \(H_j\in\mathbf Q(E)\) 与 \(\ell(u)=-pE_1^*(u)\) 给 \(T_p=\sum_{u,j}\binom{p-1}{j}p^j\ell(u)^{p-1-j}H_j(u)\in K\)，在所选 ordinary 处整；原 \(D^{p-2}S(O)\) 模 \(p^4\) 恰为已定单位乘 \(T_p\)。全 \(p^4\) 层沿 \(\bar\pi^3\) 真取迹，\(\mu_6\) 权消全额外极部/常数；另给 rank-two 归一的完整两位式及 scalar drift。无穷 \(p\) 的估值小于四仍未证。
+- **R1142（已证明）**：[原第四位恰为一次形式挠点的分歧椭圆单位对数](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md)。同一固定 $U$、真实 Teich 特征和估值 $1/(p-1)$ 的 Gauss 和给原 $\mathcal M(-1)$；完整 Green–Gauss/有限 Hecke $L(1)$ 与 Brumer 证明该整个投影每个大普通 $p$ 非零。秩二消失又给 $\mathcal M(p-1)\equiv(p-1)^2\mathcal M(-1)\pmod{p^4}$，故原门精确为此对数和估值小于 $4+1/(p-1)$。非零不控制该上界，无穷素数仍未证明。
 
-- **R1139（已证明）**：[固定有理椭圆单位承载原 CLS 导数](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md)。原本原导子给无额外指数的 principal 整除子；单一 \(U\in\mathbf Q(E)\) 的权一 \(d\log\) 恰 \(Mg\varpi\)，故 \(D^p\log U=M D^{p-2}S\)。真范数两分裂端成立，接触阶恰五、最大极阶二、总极重数1152；K 坐标单位单极重数576。四小中心原 \(g\) 常数全零。尚未把固定值 Fermat quotient 的 tame 权换成原导数。
+- **R1141（已证明）**：[六阶中心给固定无限阶相对单位](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)。原 $U(P_2+P_3)$ 是 $\mathbf Q(\sqrt[6]{17})$ 的整单位，其到实二次及实三次子域的范数均为一，生成此秩一无扭相对单位群的有限指数子群。完整 Green–Gauss 投影及两小模分布给严格非扭性，17 处惯性反演与其它地方的分离给整性；仍须原分歧特征的局部指数控制。
 
-- **R1138（已证明）**：[整个原第四位是自对偶普通扭点的完整加权和](results/R1138-the-original-fourth-digit-as-a-self-dual-etale-torsion-sum.md)。实际原 g 的每个非平凡 Amice mass 在特征零恰为固定符号乘 \(\bar\pi^{-m}g(aQ_m/f)\)；同源范数/Weil reciprocity、导子 Gauss 对偶及常数 \(L(E,1)=0\) 全付。m=4 给整个原 CLS 判据的 p-unit 比较，无 moving-degree source；无穷 p 的整体和非零仍未证。
+- **R1140（已证明）**：[整个原第四位降至 prime-order torsion](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md)。同一原 $g$ 的四个固定 $H_j\in\mathbf Q(E)$ 与 $\ell(u)=-pE_1^*(u)$ 给 $T_p=\sum_{u,j}\binom{p-1}{j}p^j\ell(u)^{p-1-j}H_j(u)\in K$，在所选 ordinary 处整；原 $D^{p-2}S(O)$ 模 $p^4$ 恰为已定单位乘 $T_p$。全 $p^4$ 层沿 $\bar\pi^3$ 真取迹，$\mu_6$ 权消全额外极部/常数；另给 rank-two 归一的完整两位式及 scalar drift。无穷 $p$ 的估值小于四仍未证。
+
+- **R1139（已证明）**：[固定有理椭圆单位承载原 CLS 导数](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md)。原本原导子给无额外指数的 principal 整除子；单一 $U\in\mathbf Q(E)$ 的权一 $d\log$ 恰 $Mg\varpi$，故 $D^p\log U=M D^{p-2}S$。真范数两分裂端成立，接触阶恰五、最大极阶二、总极重数1152；K 坐标单位单极重数576。四小中心原 $g$ 常数全零。尚未把固定值 Fermat quotient 的 tame 权换成原导数。
+
+- **R1138（已证明）**：[整个原第四位是自对偶普通扭点的完整加权和](results/R1138-the-original-fourth-digit-as-a-self-dual-etale-torsion-sum.md)。实际原 g 的每个非平凡 Amice mass 在特征零恰为固定符号乘 $\bar\pi^{-m}g(aQ_m/f)$；同源范数/Weil reciprocity、导子 Gauss 对偶及常数 $L(E,1)=0$ 全付。m=4 给整个原 CLS 判据的 p-unit 比较，无 moving-degree source；无穷 p 的整体和非零仍未证。
 
 - **R1137（已证明）**：[四个真实扭点中心读取同一个原 CLS 值](results/R1137-four-torsion-centers-carry-the-same-original-cls-value.md)。原导子在2、3处本原给全部平移迹零；z=0,∞,1,1/9 的6倍阶导数系数为1,−1/3,−1/2,1/6。六个字符函数、真实极点、扭线丛和缩放成本均已付；它们不自动给独立全局算术中心。
 

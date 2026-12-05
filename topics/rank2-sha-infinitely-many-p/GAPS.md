@@ -40,9 +40,27 @@ $$
 
 ## 2B. 原 CLS 第四位的分母与校准
 
-对 \(E:y^2=x^3+17\)，令 \(B_J=\sum_{j=0}^J\beta_j[z^j](g\log U)\)，其中 \(g\) 是原 CLS 权五挠点迹的有理原函数。每个固定 \(n\equiv1\pmod6\)、\(n\ge7\) 的非中央值 \(L_{\mathfrak f}(\bar\psi^n,n)\) 由绝对收敛的 Euler 乘积非零。在 \(q\equiv1\pmod6\)、两端分别为 \(6J/(n+1)+O_n(1)\) 和 \(6J/n+O_n(1)\) 的完整首块区间，它给 \(v_q(B_J)=-n\)。对不交素数区间求和得到 \(\log\operatorname{den}(B_J)/J\to\infty\)，无须任何 Sha 假设。因此该原标量的线性分母预算已经排除。完整混合行列式的余子式之间是否有足够抵消仍然开放。[R1136](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md)
+对 $E:y^2=x^3+17$，令 $B_J=\sum_{j=0}^J\beta_j[z^j](g\log U)$，其中 $g$ 是原 CLS 权五挠点迹的有理原函数。每个固定 $n\equiv1\pmod6$、$n\ge7$ 的非中央值 $L_{\mathfrak f}(\bar\psi^n,n)$ 由绝对收敛的 Euler 乘积非零。在 $q\equiv1\pmod6$、两端分别为 $6J/(n+1)+O_n(1)$ 和 $6J/n+O_n(1)$ 的完整首块区间，它给 $v_q(B_J)=-n$。对不交素数区间求和得到 $\log\operatorname{den}(B_J)/J\to\infty$，无须任何 Sha 假设。因此该原标量的线性分母预算已经排除。完整混合行列式的余子式之间是否有足够抵消仍然开放。[R1136](results/R1136-noncentral-hecke-values-force-superlinear-weighted-denominators.md)
 
-[原四位矩阵笔记](notes/2026-12-05-original-four-digit-matrices-and-the-calibration-barrier.md) 完整证明高接触多项式及 \(\sum_{v=0}^3p^vA_v=(\xi_p-t_p)C\bmod p^4\)。原坏 Sha 可用 \(\xi_p\) 校准，但无条件改用 \(\xi_p-t_p\) 也给相同整除。对总次数至多 s 的非零校准行列式，顺序 CRT 的 s+1 个候选逐位保非零，迫使其固定系数满足 \(d\|F\|_1\ge P^{3s}/(s+1)^s\)。因此任何对所有小 CRT 校准都成立的粗高度/非零论证无法给所需矛盾；必须利用原校准独有的算术约束，或直接估计保留原 g 的完整行列式。这一限制没有改变完成标准的存在量词。
+[原四位矩阵笔记](notes/2026-12-05-original-four-digit-matrices-and-the-calibration-barrier.md) 完整证明高接触多项式及 $\sum_{v=0}^3p^vA_v=(\xi_p-t_p)C\bmod p^4$。原坏 Sha 可用 $\xi_p$ 校准，但无条件改用 $\xi_p-t_p$ 也给相同整除。对总次数至多 s 的非零校准行列式，顺序 CRT 的 s+1 个候选逐位保非零，迫使其固定系数满足 $d\|F\|_1\ge P^{3s}/(s+1)^s$。因此任何对所有小 CRT 校准都成立的粗高度/非零论证无法给所需矛盾；必须利用原校准独有的算术约束，或直接估计保留原 g 的完整行列式。这一限制没有改变完成标准的存在量词。
+
+## 2C. 原第四位的对偶单位与一个局部格
+
+在固定秩二曲线 $E:y^2=x^3+17$ 上，R1138 给 étale $p^4$ 阶挠点的完整原和，R1140 将其降至 étale $p$ 阶点，R1142 在相反形式方向给同一第四位。若 $T$ 生成 $E[\pi]$、$\omega_p$ 为真实标量作用的 Teich 特征，则
+$$
+\mathcal M(p-1)\equiv(p-1)^2\mathcal M(-1)\pmod{p^4},\qquad
+\mathcal M(-1)=\frac{b}{M\tau(\omega_p^{-1})}
+\sum_{a\ne0}\omega_p(a)^{-1}\log_p U(aT).
+$$
+Gauss 和估值为 $1/(p-1)$。此完整投影对每个充分大好分裂 $p$ 非零，所需估值上界仍待证。[R1142 全文](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md)。这些结论增加同一门的精确实现；无穷 $p$ 的存在性尚未缩成已证明子命题。
+
+令 $L=K_{\mathfrak p}(T)$、$\mathcal U^{(2)}=1+\mathfrak m_L^2$，$e_\omega$ 为此特征的 $\mathbf Z_p$ 幂等元。驯扩张 $L/\mathbf Q_p$ 的次数为 $p-1$。将 $t(T)$ 投影给同估值 $1/(p-1)$ 的一致化元 $\lambda=e_\omega t(T)$，因为 $t([a]T)\equiv a t(T)\pmod{\mathfrak m_L^2}$。对数在 $\mathcal U^{(2)}$ 与 $\mathfrak m_L^2$ 间同构，故 $e_\omega\log\mathcal U^{(2)}=p\lambda\mathbf Z_p$。由 $\operatorname{ord}_O(U-1)=5$，$U(T)$ 属此群。原充分门于是精确等价于
+$$
+e_\omega U(T)\notin(e_\omega\mathcal U^{(2)})^{p^3}.
+$$
+须对每个有限排除集找一个新 $p$ 满足此式；现有非零仍容许对几乎所有 $p$ 落在右侧。R1141 的固定六阶无限阶相对单位，其全轨道范数为一，未控制上述分歧特征的局部格指数。[R1141](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)。
+
+Henrik Bachmann, *There are infinitely many non-Wolstenholme and non-Wieferich primes*（2026），§2–4，用整数、半整数调和端点差读取 $q_p(2)$，构造固定有理矩阵的坏素数秩降、独立 Vandermonde 检验与严格分母预算。这里的域、挠点和特征随 $p$ 变，尚无上述原子格条件导出同样固定矩阵秩降的证明；该来源不直接给新原 $\Sha$ 素数。[作者全文](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。
 
 ## 3. 平面路线：必须有独立约束，cap 不是矛盾
 
