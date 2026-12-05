@@ -80,6 +80,39 @@ $$
 $$
 By R1142 the original sufficient test is $v_{\mathfrak p}B_p<4$, now equivalently $v_p c(P_m)<3$. This holds at each prime separately as an equivalence of tests. The cost of the coefficient CRT alone has logarithm $3\sum_p\log p$, while failure at every prime in the window would require precisely the same prime product to divide the numerator of $c(P_m)$. The sign can be imposed even for source data giving zero in all the tested residues. It provides no surplus against that cost.
 
+## Denominators of the actual common origin germ
+
+Use the additive parameter $w(t)=\log_E(t)$ for $\varpi$, and put
+$
+ A(t)=\frac16\sum_{\epsilon\in\mu_6}\epsilon^{-1}\log U([\epsilon]t),
+ \qquad F(z)=A(t)/w(t)=\sum_{j\ge0} f_j z^j .
+$
+The expression is taken first as a formal series with zero integration constant in $A$. By R1139, $dA=Mg\varpi$ with $Mg$ rational over $\mathbf Q$ and $g(O)=0$. The weight of $A$ is one, so its order in $t$ is at least seven. The quotient by $w$ is invariant under $\mu_6$, giving the displayed rational coefficients in the Weber variable. This is the quotient by the **elliptic logarithm**, distinct from a numerator integral divided by a fixed rational function.
+
+It is genuinely the common initial origin germ in the interpolation above. The formal height-one group admits the scalar actions $[\omega_p(a)]$ over $\mathbf Z_p$ at a good split prime, obtained by the continuous integer multiplication action in each Taylor coefficient. On the first layer these actions equal $[a]$. Normalize the inverse-character kernel by the displayed $1/e$, and in its formal expansion replace $[a]$ by $[\omega_p(a)]$. In the $w$ parameter the sum keeps from $h$ only its terms of exponents $-1\bmod e$. The first term is $1/w$, and the next possible exponent is $e-1$. Multiplication by $A$ and division by $z(z-1)$ therefore preserve the coefficients of $F(z)/(z(z-1))$ through exponent $e/6-1$. These coefficients are integral at this $p$. In passing to the primitive integer order modulo $p$, the order relation is $z^{e/6}=0$. For the unit logarithm this reduction is legitimate even for its tail: in $\log U=\sum_{j\ge1}(-1)^{j+1}(U-1)^j/j$, any $j$ divisible by $p$ contributes at valuation at least $5j/e-v_p(j)$ before multiplication by the kernel and division by $z(z-1)$. The latter operations lose only $7/e$, so these terms have valuation greater than one for all sufficiently large $p$. The other terms have integral series, as does the inverse kernel after multiplication by $t$. This proves the common residue assertion on the origin window; it makes no uniform denominator assertion for the rational coefficients $f_j$.
+
+In fact, writing $D_J$ for the least positive common denominator of $f_0,\dots,f_J$, one has
+$
+ v_p(D_J)=\frac{6J}{p-1}+O_p(1)
+ \quad\text{for every fixed sufficiently large split }p,\qquad
+ \lim_{J\to\infty}\frac{\log D_J}{J}=+\infty .
+$
+Here $p$ is held fixed before $J$ grows in the first assertion.
+
+To prove it, on the open $p$-adic formal disk the integral model makes $U(t)-1$ topologically nilpotent at every point. Thus the logarithms defining $A(t)$ converge on every strictly smaller closed disk. The zeros of $w$ there are precisely the formal $p$-power torsion points: multiplication by sufficiently large powers of $p$ takes each point into a disk on which the logarithm is injective, and $w([p]t)=p\,w(t)$. Every zero is simple since $dw=\varpi$ never vanishes. For good split ordinary reduction the points of exact formal level $p^a$ have $v_p(t)=1/(p^{a-1}(p-1))$, by the height-one formal multiplication equation, equivalently by the integral multiplicative formal trivialization over the completed maximal unramified extension. In particular there is a strict gap between the first and second nonzero levels.
+
+The first-level poles do persist for the actual numerator. If $A(T)=0$, all $A([a]T)$ are zero by Galois covariance of $A$ and the transitive tame action. But reindexing its defining $\mu_6$ sum gives
+$
+ \sum_{a\ne0}\omega_p(a)^{-1}A([a]T)=\mathscr L_p(U)\ne0
+$
+by the nonvanishing part of R1142. Thus $A$ is nonzero at every first-level point. A high finite valuation of the specified complete character sum leaves this reasoning intact. The map to $z$ identifies precisely the six unit multiples, is unramified at nonzero points in this annulus and satisfies $v_p(z)=6v_p(t)$. Indeed $[\epsilon]t=\epsilon t$ and $z$ equals a fixed $p$-unit times $t^6$ times an invertible power series in $t^6$; at good $p$ it is an analytic coordinate on the quotient formal disk. Hence $F$ has $n=e/6$ actual simple poles $\xi_1,\ldots,\xi_n$ of valuation $1/n$ on its first polar circle, and no others up to a strictly larger radius.
+
+Choose a closed disk of radius $R$ strictly between the first and second circles, passing to a finite extension for the radius when necessary. Subtract the principal parts $d_i/(1-z/\xi_i)$ at its $n$ poles. The remainder is analytic on that disk, so its $j$th coefficient has absolute value at most $C_pR^{-j}$. The polar part has coefficients $r_j=\sum_i d_i\xi_i^{-j}$, where every $d_i$ is nonzero. The upper bound $|r_j|_p\le C'_p|\xi_1|_p^{-j}$ is immediate. For every $J\ge n-1$, the vector $(r_{J-h})_{0\le h<n}$ is the fixed Vandermonde matrix $(\xi_i^h)_{h,i}$ applied to $(d_i\xi_i^{-J})_i$. Its inverse has finite norm for this fixed $p$, giving
+$
+ \max_{0\le h<n}|r_{J-h}|_p\ge c_p|\xi_1|_p^{-J}
+$
+with $c_p>0$. The analytic remainder is strictly smaller for all sufficiently large $J$. Taking the maximum of the actual coefficients through $J$ proves the asserted formula for $v_p(D_J)$. Applying it to each member of an arbitrary fixed finite set of split primes, then enlarging the set, proves the limit since $\sum_{p\equiv1(6)}\log(p)/(p-1)$ diverges by the prime number theorem in this fixed progression. Division by $z(z-1)$, with the removable origin zero canceled, preserves all these first-level poles and the same conclusion. Thus the raw rational common prefix does not provide a linear total denominator bound as its length grows.
+
 ## Sources
 
 - [R1139, the fixed rational unit and its norm identities](../results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md).
