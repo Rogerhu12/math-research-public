@@ -7,6 +7,8 @@ import r939_advance_five_actual_polar_surfaces_with_two_controlled_physical_axes
 import r939_transport_the_true_sectional_metric_and_second_form_through_an_ordered_affine_deformation_of_physical_height as deformation
 import r939_exchange_two_finite_loewner_metric_bounds_while_moving_all_five_full_polar_surfaces_in_physical_space as joint
 
+import r939_test_the_movably_registered_polar_rims_by_the_actual_reference_metric_and_short_chords_through_the_five_spatial_bodies as paths
+
 old=prior.old;prev=prior.prev;arc=prior.parent.arc;flow=prior.flow
 
 def restore(cfg,folder):
@@ -155,6 +157,17 @@ def main():
                             height_domains=np.array([[b.lo,b.hi] for b in bodies])))
         record['updates'].append(row);emit('step',row);write()
         if best is None:break
-    held('final');record.update(status='completed',inner_ns=time.perf_counter_ns()-t0);write();emit('complete',dict(inner_ns=record['inner_ns']))
+    held('final')
+    callbacks=[]
+    for i,w in enumerate(world):
+        def read(x,u,w=w,b=bodies[i],layers=maps[i]):
+            return b.read(joint.inherited(w,layers,x,u))
+        callbacks.append((read,w.hardX))
+    def reference(x,u):return callbacks[0][0](x,u)['g']
+    arrays,tests,direct=paths.run(callbacks,*opt['donor_paths'],reference)
+    cross=dict(direct=direct,by_time=tests,matrices=file('all-hard-mark-reference-and-reach-paths.npz',**arrays))
+    record['original_donor_paths']=cross
+    emit('path',dict(direct=direct,peaks=[max((v for v in tests if v['eta']==eta),key=lambda a:a['relative_error']) for eta in opt['donor_paths'][-1]],matrices=cross['matrices']))
+    record.update(status='completed',inner_ns=time.perf_counter_ns()-t0);write();emit('complete',dict(inner_ns=record['inner_ns']))
 
 if __name__=='__main__':main()
