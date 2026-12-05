@@ -152,3 +152,9 @@
 - [R415. 固定整B的真实根圆曲率矩可微性](results/R415-true-rim-circular-moment-differentiability-under-interior-metric-control.md)：同一全Q下，有限紧支内部径向metric族的所有光滑根C矩为C¹；真实平均Codazzi能量、γ>1/2跨B零的边界截断、零迹唯一性及moving endpoints全付。不是严格cut图的直接极限，不含满射或像半径。
 
 - [R416. 平滑原函数弧上的真实正根全部光滑jets](results/R416-local-smooth-positive-root-jets-on-smooth-primitive-arcs.md)：实际R399 Q在开弧C∞即正侧同弧全部一侧C∞，含Q′=0；非增cutoff/Volterra和完整dyadic能量闭增阶。共同C^{l+6}输入给局部C^l输出及C^k响应≤C(oscδQ)^{(l−k)/(l+2)}；不含输入微分或完整边界算子逆。
+
+- [R417. 真正抛物根上任意有限圆曲率矩的开像](results/R417-open-finite-circular-images-at-the-true-parabolic-rim.md)：同完整Q*、非脐极及quarter下，极邻紧支径向metric对任意有限非恒定C矩满射；真根线性源/应力、唯一period及adjoint根能量全部付。还能精确保已配head并严格降整个加权tail；无全程预算或完整零解。
+
+- [R418. 完整物理原函数正帽图的真实微分](results/R418-differentiating-the-complete-positive-root-primitive-chart.md)：真实配对差分有共同period、负Sobolev线性底及全阶dyadic提升，给连续线性Hadamard导数、全部根jets和正则极。附局部版容许弧外只有原C¹,¹盒，先截未知再投影，全球有限能量/零迹唯一性识别同一个Jacobi态。完整Calderón符号及逆仍另证。
+
+- [R419. 三个有限前沿外的真实双脚和返回光滑性](results/R419-smooth-two-foot-coordinates-and-punctured-three-cycle-return.md)：真两脚几何精确消d1奇项，腰部有1/7的有界Fuchsian收缩；保front标签的重标参数全光滑，严格Goursat和末根局部全阶传播给非front接收片及F/G的C∞。不判G″符号；配[Abel平滑引理](notes/2026-12-05-a95a6ced-smooth-punctured-abel-clock.md)可在严格扫描间隙已付后用光滑相位。
