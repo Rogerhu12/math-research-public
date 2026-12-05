@@ -60,3 +60,8 @@ R49无上限补篇把固定p的精确零转换为同一J_(d,i,R)序列的线性�
 
 
 R50精确斜率补篇：L_d=lim logNorm(b_(N,M,d))/min(N,M)=2Σ_(ordinary usual finite p)logp/(p−1)。若成功支撑有限，则exp(L_d)是相应有限prime-power积；独立证明L无界或exp(L)不属任何这样的有限积均足够。当前只完成左右的精确等式，没有独立得出L的值。
+
+
+## O7：受控split研究p的同q原行及角非消失
+
+R51已无条件供给相对密度一split p、q≈p^(64/33)且同q两原MW有限行均非零；可固定一次unimodular basis令四原点在一个无限p子族都survive。通常local Kummer与vp(q+1)=1均已付。要与Sha目标相接还缺这个p≈q^.5156薄环类商的原角L′/原几何点非消失及原整下降；旧SA/R185 β>2/3短线误差不能搬到这里，也不能把MW本已存在的非零local row当Selmer余商界。

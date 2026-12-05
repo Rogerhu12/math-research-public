@@ -246,3 +246,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R50补篇：同一global理想的精确算术斜率
 
 完整证明：[真实全局斜率](results/R50-supplement-exact-arithmetic-slope-of-the-global-original-jet-ideal.md)。固定成功ordinary p的实际理想指数为m/(p−1)+O_p(logm)，任意长短比例矩形均成立；坏p恒0。真unit-log binomial的Mahler系数≥n/(p−1)−O_p(logn)，同一截断dual消去全部shared像且保原非零二次矩。由统一4/(p−1)上界，lim logNorm(b_(N,M,d))/m=2Σ_(usual finite p)logp/(p−1)，含∞；两原理想交给成功集合之并。有限成功支撑会令此指数极限的指数为有限个p^(2/(p−1))之积。尚无独立计算或下界，未把该恒等式当无限支撑证明。
+
+
+## R51：密度一的split研究p与同q两原有限Kummer行
+
+完整证明：[受控共同辅助素](results/R51-density-one-split-study-primes-with-both-original-finite-kummer-rows.md)。已刊Fouvry2013 Lem7给任1/2<β<17/32、P=X^β，除O(P/log²P+X/P)个split p∈(P,2P]外，每p有≫X/(PlogX)个同q∈(X,2X]，q≡−1 mod(8·137·219·p)、vp(q+1)=1，两原curve各自两固定独立点的usual有限Kummer行都非零。二维鸽笼+原短点分母高度把坏q总量压至O((X/P)²/logX)。进一步五个固定unimodular basis选择中有一组四真原有理点，在无穷split p的同q处全survive。β33/64给q≈p^(64/33)、cofactor²logq=o(p²)。未给原角导数、Heegner/Euler class或Sha NV；保留这条跨p正供给的准确量词。
