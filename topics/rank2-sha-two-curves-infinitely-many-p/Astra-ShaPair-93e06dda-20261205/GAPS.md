@@ -152,3 +152,7 @@ a₂是实际trivial-Teichmüller Mellin二阶系数。全H插值去掉了c_p中
 ## R32审计：共同参数与量词
 
 生成元必须同时primitive modp及non-Teich modp²；新distinct-products论证逐p排去后者坏素数，large sieve给前者的共同β双计数，不调用Artin猜想。加权版本在同一小素数集合上跨[X^ε,X]各dyadic块平均，只选出一个随X变化的β。全f整解由原norm和π收缩恢复，单β时才有固定char0唯一解；多个β各局部解不被虚构成同一全局对象。主目标需新增真实r3/r4坐标所提供的严格净预算，尚无。
+
+## R33审计：实际函数与定量性
+
+K含所有有限子格覆盖，避免仅在原椭圆域证明而遗漏isogeny逆。primitive lift残数证明针对实际两行不同odd annihilator极，不能替换为抽象独立函数假设。偏导与σ只在当层独立变量上交换，低层系数固定；每次Δg的Laurent常项为0排除新的常数c。最终只有char0代数独立，未获得任何模p minor单位声明。

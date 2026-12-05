@@ -232,3 +232,11 @@ R31初稿a39b33eb9260706cb4f53688ce66fc2ea56cf02a根全文主审。重读#16R20 
 R32初稿根逐项复核：同一ray小素数族的distinct-products野生成；加法large sieve+prime Gauss得到全部非平凡字符的2r0矩；C>18的单β tame生成异常计数；非Wieferich数逐p界；φ(p−1)/(p−1)正比例下界与逐块加权双计数。核对多生成元Iwasawa理想的各tame分支及单生成元固定char0唯一性。全文重读#17 R6 119d0638ea05bfd790c5c394cc003e88db9a684e，式(7)真norm给f×=f−(χ/barπ)f∘[π]，补f(O)=0的直接证明及全germ的整逆。复展开及固定简单极支撑完整保留。r2无条件、r4仅usual无限；β不能宣称固定跨所有X。R33的差分代数归纳已审，下一条独立提交。MST2006 Th1.3 p588原文核到唯一ordinary整σ与c，CM[i]给c=0，可用于正在写的固定σ清极。
 
 原生发布同步 2026-12-05 11:47:03 台北：actual pull f87e00593b28078c6e6d31e3a854bf4645997d40；根/题面规则blob逐一比较未变。
+
+## 2026-12-05 11:48–11:51 台北：R32回执与R33全塔独立
+
+R32原生46fab499cfa58a69cb87482e519ea0d18d93b64f，六文件远端核验，HANDOFF/log的自动actual-pull更新保留；#84回执7431352053。恢复阶段与发布阶段两次actual pull同为f87e00593b28078c6e6d31e3a854bf4645997d40，公根/题面blob均未变。私库83999仍在运行，未更新最近成功值。
+
+R33根完整复核：actual旧极的odd annihilator分离、非零D²f的绝对Euler积、b固定旧极后primitive lift不落b(P+Λ)、一阶逆的无限不同留数、所有有限子格域K的σ双向稳定。通用additive-extension引理的finite trace与偏导均在actual meromorphic germs内，常数域确为C；高层偏导取Laurent常系数排除新coboundary。给出两原行全部2r坐标独立，未用外部差分猜想或预印本。补R17/R6/R32固定提交版本。R34固定σ整清极及粗线性jet界已主审，global给独立全多项式显式消首，后续另条登记。
+
+原生发布同步 2026-12-05 11:50:42 台北：actual pull 3fb3bb9bfe280c8590685e7959bb420f104da8d4；根/题面规则blob逐一比较未变。

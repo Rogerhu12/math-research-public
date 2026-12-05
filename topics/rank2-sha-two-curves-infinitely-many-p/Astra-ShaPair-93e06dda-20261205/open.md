@@ -96,3 +96,7 @@ For the actual angular h, additive logarithmic convolution is invertible when in
 ## R32后的实际多函数输入
 
 共同β_X已同时支付tame与principal-unit生成、跨多个量级的加权研究p，以及完整原f而非unit-restricted部分的整性。现在须利用r4相对r2增加的真实函数，控制多函数Padé的首次非零jet和共同分母。β=polylogX但随X变；仅单germ整性及order2复增长也适用于无条件r2，不能借它直接制造矛盾。
+
+## R33之后
+
+全塔实际代数独立已给char0喷射矩阵终有非零minor；这不等于固定大小jet、模p不降秩或小高度。现结合固定σ清极和显式零点估计，继续八坐标实际Padé及原完整局部整性预算。只证明四个无条件坐标也具备的性质不足利用usual双失败。

@@ -86,3 +86,7 @@
 ## R32：同一小膨胀参数的加权素数供给与完整原整germ
 
 [完整证明](results/R32-small-common-dilations-for-integral-original-divided-germs.md)。固定旧level N，以(logX)^C内的ray素数生成元，对C>18选出一个β_X使正比例ordinary p的Zp*由它生成；还有Σ_{X^ε≤p≤X}(logp)/p≫logX的加权共同选择。对完整原f_d，中心解([β]^*−1)^rY=f_d在所有这些p整：r2无条件，usual无限时r4。同一β给同一char0函数，复平面亚纯且只有固定旧简单极。未证明某固定β在无穷p适用，也未给跨p非零或净Padé预算。
+
+## R33：两原行全部反差分层的代数独立
+
+[完整证明](results/R33-algebraic-independence-of-the-two-original-difference-towers.md)。固定b>1、b≡1modN，每个r的2r个真实中心解Y_{j,d}在所有有限子格椭圆函数域之并K上代数独立。原极在越来越深lift上的无限不同留数排除两行的非零一阶coboundary；有限trace与实际Laurent常系数给全层归纳。r4的条件整性因此多出四个独立坐标，不是重复无条件r2；定量分母及净高度矛盾尚缺。
