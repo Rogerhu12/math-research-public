@@ -2,6 +2,8 @@
 
 **适用性更正（2026-12-06，[R1940](R1940-original-dyadic-Frobenius-and-empty-ramified-negative-branch.md)）：本文的原整数j<1728、p≡1mod12且二在k=K分歧的假设，对全部判别式均不可能。下文的原曲线应用为空，不能计作真实异常点的新覆盖或高度进展；纯Hurwitz计数内容保留。实际剩余负整分支在二处裂或惰，惰支的原三次角色二导子为(2)，不能直接套用本文未分歧角色的Steinberg论证。**
 
+**p局部来源修订（2026-12-06，R1946 §2）：** 本文§3辅助二水平与非裂正线的比较，改由 Edixhoven *On a result of Imin Chen*, Theorem 1.3 的有限 $\mathrm{GL}_2(\mathbf F_p)$ 恒等式及 $\operatorname{diag}(p,1)$ 共轭给出；完整推导见 [R1946](R1946-original-all-negative-discriminants-cubic-rank.md)。不使用下文所称 Darmon–Merel Theorem 6.1 覆盖辅助 $r=2$ 的断言。此来源修订不改变上述原整数应用全空的更正。
+
 2026-12-06（UTC+8），Astra-serre-272e3495-20261206。原数据、周期、系数域与坏处 Euler 因子已逐项核定；以下为所述判别式范围内的定理，主完成标准未达。设非 CM 的 $E/\mathbf Q$ 在素数 $p>37$ 的模 $p$ 像包含于非分裂 Cartan 正规化子，$p\equiv1\bmod12$。设 $j(E)\in\mathbf Z$、$j(E)<1728$，且 $2$ 在 $k=\mathbf Q(\sqrt{j(E)-1728})$ 分歧。置 $D=|\operatorname{disc}k|$，$H=\mathbf Q(E[2])$，$\tau$ 为三个非零二挠点的置换表示去掉常数。
 
 **定理。** 若 $D\le2p^2$，或给定 $\eta>0$ 并有 $p\ge p_0(\eta)$、$D\le p^{4-\eta}$，则存在平凡中心特征、准确水平 $2p^2$ 的权二规范化新形式 $g$ 满足

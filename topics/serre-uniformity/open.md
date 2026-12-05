@@ -11,6 +11,8 @@
 
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
+[R1946](results/R1946-original-all-negative-discriminants-cubic-rank.md)：全部原有理j<1728、p≡1mod12真实异常的原S₃标准表示τ，都存在水平nt或ntp²的非CM权二g，使L(gτ,1)非零且A_g在原三次线域与Q同秩；不限制D、分母或高度。四元数在n的全部素因子处分歧使n|tr(M_iM_j)，合原p²同余得每个环类底纤维至多二；原三次权不消。新增Steinberg位的完整Euler及一般系数KLZ均付。辅助水平随j变化，原E的相应标记仍未付，不能据此宣布全D高度。
+
 [R1945](results/R1945-original-splitting-primes-and-distinct-cm-orders.md)：不限制原有理j的导子、分母和高度，R1944的实际奇数迹分解素数可选至少log p/(60·30^15)−3个，并与同样多互异的完整CM整序判别式d一一匹配；−p²<d<0、d≡1mod8、p在该序域惰。每条边是同一原满二/定向Cartan点的真实特化相遇，q整除H_d(j)分子。每阶至多十二个有标记绝对Galois轨、全部局部交数及原域赋值秩给任意顶点覆盖的下界；尚缺独立小顶点覆盖上界，未闭合主目标。
 
 [R1944](results/R1944-original-packet-unit-equations-and-odd-trace-splitting-primes.md)：全部原有理j、全部p>37真实非裂异常，不限制导子、判别式、分母或支撑：全原极化包的奇数迹Kani分解素数并集至少log p/(60·30^15)−O(1)。同一二挠标记的十个theta最低项使全部Tate分母相对赋值消去；四个边界单位的六项关系及固定闭集逃逸给全包比例结论。各见证在整个当地分解群上δε=1，Δα≡1mod8且p惰；正整p≡1mod4时q≡1mod4且K未歧。没有这些素数的独立统一上界，主目标仍开放。
