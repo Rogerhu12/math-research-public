@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-05 七波全时管与三个真实候选的独立全图读数
+
+[47471227516](./notes/2026-12-05-47471227516-eight-actual-seven-wave-changes-cut-the-common-tensor-error-and-certify-the-entire-moving-spheres-tube-and-two-displacements.md) 的八个新物形步皆接受，整时间法管、初径和两个首末位移已定向，九帧同张量两网 $.24399/.24469$。[47473113866](./notes/2026-12-05-47473113866-a-second-real-broad-section-update-preserves-every-material-circumference-and-reaches-the-transverse-curvature-budget.md) 从先前断点继续真实非圆纬，得 $.27623/.27613$。[47474716998](./notes/2026-12-05-47474716998-nine-complete-worlds-and-two-positive-material-labels-take-three-finite-steps-against-one-common-tensor.md) 的另一组九相实际物体五方向三次接受，终值 $.85552$。三式中的同一度量仍各有未付误差。
+
 ## 2026-12-05 从准确纬长到非平面整圈和真实体速度
 
 [有限谱的两个真空间旋转](results/R939-two-finite-rotations-give-nonplanar-closed-material-latitudes-and-reduce-one-complete-sphere-metric-to-six-spatial-velocities.md)在任何径、时处同时给正则闭合物料纬与完整二阶恢复。47472195005 的宽口平面非圆族首方向在日志写入前已有正式断点，47473113866 续余下八步。47473469551 的新空间族同时改变每截面和体架的三个平移、三个角速度，用 65 个源角和二阶弧余检整纬 28 次行列式。
