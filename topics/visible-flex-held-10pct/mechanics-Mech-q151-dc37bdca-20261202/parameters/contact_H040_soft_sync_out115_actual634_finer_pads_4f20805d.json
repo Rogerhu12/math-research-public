@@ -1,0 +1,94 @@
+{
+  "parent": {
+    "run": "47450905019",
+    "case": "contact-H040-soft-sync-out115-current-634-G5-from-measured-budget",
+    "source_sha": "3fdefb52b08df42d087d3f0f268051d6949c307a",
+    "receipt_path": "results/runs/47450905019/extension-1-contact-H040-soft-sync-out115-current-634-G5-from-measured-budget/run.json",
+    "receipt_sha256": "f23876d14cff7234a049cbdfb4e06738c559e6da9ea0a72b7cb99926df2baf9f",
+    "job_id": 145452213664,
+    "artifact_id": 15913462366,
+    "zip_bytes": 59454,
+    "zip_sha256": "3f51dc0b622ffb3837c0ab13e2848142a850131e9bd26716a27b550e00a3b2a7",
+    "producer_sha256": "7a6883f21a3dd30f6e1bd29543b3f9822318a3bb3dd4c35418f3681da7d897c3",
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.json",
+      "--plan-sha256",
+      "f864f5807d8efb50831dbb197aea852920683d4cc3efd5a6fac5eb3c2c787df8",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--tile-rings",
+      "4",
+      "--kernel-cache-mib",
+      "7500",
+      "--minutes",
+      "270"
+    ],
+    "members": {
+      "field/terminal.json": "74ad809d1679e47f9b3cdfe1a04537ba3521c26fe78ff9f92c3f1b6650b590d8",
+      "field/spectrum.json": "702213f01e9205030db53d2d090f52a1330dc0954384b6e97de567ad1f799a85",
+      "field/progress.json": "ff3bee027016aad99627f9f49e601a0cae880b70434981d7476f636169d061d5",
+      "sync_newton_progress.json": "2c3f0aaa9b1f4d181b1a518f46e4b2608a1c246ec201f9e17f58e962482ea6c2",
+      "received_actual_budget.json": "4df03b074488f07085730ecb36588030e180777679d4a70aa1f7987dbea09b39",
+      "W1_native_material_capture/capture.json": "405a2a76098f4b6832a62f826bde3de53ed17597fe4c7982919ee43600767472",
+      "field/states/525ca582bd9725657e6874aa85590a26f24bbb10b315b4fe31ab9b0cc3077533.npz": "525ca582bd9725657e6874aa85590a26f24bbb10b315b4fe31ab9b0cc3077533",
+      "field/reference_arrays/shell_gradient.npz": "428aeed5802b53c369a20d1773da7632ecd24b5f5319e79b336eba88cf04cf4a",
+      "field/reference_arrays/contact_gradient.npz": "047f46bbe3269c7500e483fcccdb007bf693be503e00c3ea279cc06c1ccdfba6",
+      "field/reference_arrays/contact_travel_gradient.npz": "5872dd13c6f4c9e4c3717976bbdf9b425a2c0bfb7e8be3c03d9ec1a678b1bb5c",
+      "field/reference_arrays/spring_gradient.npz": "3eb6057eb6cff3036a8bfd6a2b28d831007e12d20e401907ee2f528a6b65a726",
+      "field/reference_arrays/projected_total.npz": "e8362ae5afefe38b0526dd648adc4e2840a88632e31262a442d9c78c7797cb85"
+    }
+  },
+  "frame_plan": "parameters/contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.json",
+  "frame_plan_sha256": "f864f5807d8efb50831dbb197aea852920683d4cc3efd5a6fac5eb3c2c787df8",
+  "native_cycle": {
+    "run": "46926975423",
+    "case": "contact-h040-compliant-sync-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/run.json",
+    "receipt_sha256": "9b7c120705f82e9dd5dbaa25956f1156541e8334022c684b9360e380511f991a",
+    "artifact_id": 15711799302,
+    "zip_sha256": "8fa946932074ede63ffce2d88ae661b90f9c91ddfc983294df756ecca98d93f1",
+    "zip_bytes": 1370124
+  },
+  "native_cycle_sha256": "3f64e8267ba440a93601c9e1591b8cf179baa465c404a7c771fb405701509948",
+  "source_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "implementations": {
+    "contact_sync_budget_captured_state_4f20805d.py": "fc320e529ae7715dbbab1071d8250dd8f4d1365a90eab964b360cbab76251e0b",
+    "contact_two_sync_budget_measured_Newton_4f20805d.py": "6638d69352f4754997d454262906d53317c5a6ef455312647a89ef284e47306a",
+    "contact_material_family_source_field_4f20805d.py": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_F15_native_frame_replay_4f20805d.py": "2ad95f338e762dfc8ebd8e3cdf01616ebad7981c66a0cea9ef7c0b7289d87210",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_soft_same_field_finger_probes_4f20805d.py": "36defd5a9721d56285f399dd615fb21f6c47a356d3646d52857bba1f1ab287d8",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.py": "7a6883f21a3dd30f6e1bd29543b3f9822318a3bb3dd4c35418f3681da7d897c3",
+    "contact_H040_soft_sync_out115_actual634_finer_pads_4f20805d.py": "1e61d923f7737cf0a6eab99108758cdc5559fd576efd179740d8bb7df0f90366"
+  },
+  "scope": "At the accepted outgoing 115 degree H040 synchronized two-spring equilibrium, hold both springs, seven actuator rows, all 27 enrichment fields and penalty 128 fixed. Replay the complete G5 material derivative and original pressure, then read the 634-coordinate force using only the new moving pad quadrature. Correct only if the original allowed-source tolerance requires it. The terminal doubled-penalty read is a same-field diagnostic. The separate target report gives the local spectrum, the adjacent face grids and the laboratory hand vectors."
+}
