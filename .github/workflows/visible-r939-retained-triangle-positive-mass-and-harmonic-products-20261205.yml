@@ -1,0 +1,57 @@
+name: Reuse positive mass and harmonic product energies on retained annular triangles
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-retained-triangle-positive-mass-and-harmonic-products-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  variational:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_read_positive_mass_and_harmonic_product_forms_on_retained_annular_triangles_with_actual_metric_stresses.py
+      - name: Install the registered numerical dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Verify the pointwise metric derivatives and independent admissible fluxes
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time
+          from pathlib import Path
+          entry=Path('topics/visible-flex-new-mechanism/scripts/r939_read_positive_mass_and_harmonic_product_forms_on_retained_annular_triangles_with_actual_metric_stresses.py')
+          raw=entry.read_bytes()
+          blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+          if blob!='63662c40caaf75eeaaad4431c449f3604610afe4':raise RuntimeError('Registered source differs')
+          out=Path('retained-triangle-energy')
+          start=time.perf_counter_ns()
+          sys.argv=[str(entry),str(out)]
+          runpy.run_path(str(entry),run_name='__main__')
+          summary=out/'summary.json'
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              trigger=os.environ['GITHUB_SHA'],source_blob=blob,status='completed',
+              actual_physical_surface_reads=0,outer_wall_ns=time.perf_counter_ns()-start,
+              summary_sha256=hashlib.sha256(summary.read_bytes()).hexdigest())
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('SCREENED_RETAINED_RECEIPT '+json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: retained-triangle-positive-mass-${{ github.run_id }}-${{ github.run_attempt }}
+          path: retained-triangle-energy
+          retention-days: 30
+          if-no-files-found: warn
