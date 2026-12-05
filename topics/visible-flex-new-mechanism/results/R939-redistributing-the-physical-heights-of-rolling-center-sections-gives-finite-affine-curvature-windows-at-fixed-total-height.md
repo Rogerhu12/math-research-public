@@ -26,3 +26,25 @@ $$
 With $y=b/(l_*/\sqrt{l_*^2+p^2}+B\rho)$ the right hand side has the exact value and first variation at $l_*$. If (2) limits this choice, clipping $y$ to its permitted interval gives a sufficient bound. Taking $y=0$ gives the stronger scalar window without a mixed-angular contribution. These are finite sufficient controls at each specified point. Verifying (1) or (3) over the whole continuous height and angle range still requires a coverage argument.
 
 A positive B-spline for $l$ with coefficients in $[L,U]$ obeys that interval constraint globally. Its primitive, fixed at the lower end, preserves the second true height precisely when $\int(l-1)\,dZ=0$. This is a single linear equation in the coefficients. Choosing the speed equal to one on open terminal intervals retains both true collars and all their spatial derivatives. The resulting curve of center surfaces is a physical change of the shape in $\mathbb R^3$. Its outer support, outer immersion, tube, diameter and material metric follow from the new center. For $B=1/(r_0+r)$ and a height interval attached to a closed positive-flow center satisfying the same bound, (1) controls the signed tube of the outer surface $C+r_0N$ up to open radius $r$. The [registered orbit two-jet](R939-the-real-outer-surface-has-two-registered-spatial-derivatives-in-flow-coordinates-even-where-its-height-folds.md) recovers its material metric through physical height folds.
+
+## The whole outer area is convex in the physical height speed
+
+Consider an orientation-preserving regular outer parallel at fixed offset $r\ge0$. Write $\mathcal A(l)$ for its area on the above strip after the change $f$. Outside this strip the outer surface is fixed. Assume $l=1$ on the two hard end neighborhoods and $\int(l-1)\,dZ=0$. Substitution of $\widetilde p=p/l$, $\widetilde\rho=\rho$, $d\zeta=l\,dZ$ into the first-order rolling-area identity cancels the two genuine boundary terms. It gives
+$$
+ \mathcal A(l)-\mathcal A(1)=
+ \int\!\!\int\left[
+ \rho\big(\sqrt{l^2+p^2}-\sqrt{1+p^2}\big)
+ +r\big(l-1+p(\arctan(p/l)-\arctan p)\big)
+ \right]\,dZ\,d\phi.                                                  \tag{4}
+$$
+The integral of the $r(l-1)$ term vanishes. With that term included, the first and second derivatives of the integrand with respect to $l$ are
+$$
+ \frac{\rho l}{\sqrt{l^2+p^2}}+
+ r\frac{l^2}{l^2+p^2},
+ \qquad
+ \frac{\rho p^2}{(l^2+p^2)^{3/2}}+
+ \frac{2rlp^2}{(l^2+p^2)^2}\ \ge0 .
+$$
+These formulas require only the original first height derivative and horizontal radius. [Area identity and boundary terms](R939-the-area-of-an-outer-rolling-surface-between-two-constant-center-heights-has-a-first-order-bulk-integral-and-two-hard-boundary-terms.md)
+
+In particular every pointwise tangent gives a lower bound for the new area, and the chord across a fixed positive speed interval gives an upper bound. These integrate to affine bounds on the coefficients of a positive height-speed spline. They can be imposed along with (3) and the exact total-height moment. If the true outer metric is required to lie between $(1-\epsilon)g$ and $(1+\epsilon)g$, its area on any fixed material region lies between the same factors times the $g$-area there. This comparison applies to the full annulus by adding its fixed hard parts. For $g=I_0$ both compared bodies must use their own actual area, including any changed initial shape. Formula (4) represents area with multiplicity while the parallel map remains regular and has positive normal orientation. Its signed continuation through a focal fold cannot be used as an unqualified area measurement.
