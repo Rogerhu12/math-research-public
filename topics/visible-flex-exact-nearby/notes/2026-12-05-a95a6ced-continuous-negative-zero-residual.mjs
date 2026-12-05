@@ -171,3 +171,5 @@ function main(){
 if(typeof process!=='undefined'&&process.argv[1]?.endsWith('continuous-negative-zero-residual.mjs'))main();
 
 export {beginRun,rk,slope,hermite,metric,ivMetric,rootTable,rowNorm};
+
+export {radialData,ivTrig,addI,subI,negI,mulI,divI,sqrtI,widen,I};
