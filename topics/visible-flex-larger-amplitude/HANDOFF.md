@@ -38,6 +38,8 @@ ffbfd12d3dc3c281b9354d0d5206b63bd79f3d12
 495286132d80469550263550050d68cd4d586064
 77303a6e3175153b1df3f8b52489f66592be0934
 9ba6df7d6c310a2b1a01d66639743358964056a3
+6ed084aa550d550e4d4b085a58504620cf679650
+7eb62c20af3c0bbc05233cb81718c6e525ee5bc5
 
 
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
@@ -73,10 +75,9 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 主静态图仍是原design26的2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b（run47233290736/job144705685635/artifact15788110867）；底图2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d在artifact15776480436。两件真实恢复核SHA，不能错用其他step3。
 
-- **真实柱全肩主线**：[完整新源与入口](notes/2026-12-05-c9e73f4a-true-core-shoulder.md)。R1312原Γ柱及真帽固定，全部肩世界/材料/直接A、R联合；初始648945站谱.0082041500341，连续有理证|Kg|<14。正式47457643972/job145475038683在执行4设计+2冻结精化；真rΓ独立有向核已附新源，公开回执待收；真初始精化复制六jet/全部固定g已实核。旧joint1坏g严格Dκ>10.281967，完整[反证/原回执](notes/2026-12-05-c9e73f4a-first-gram.md)，已取消旧坏g路线。
+- **真实柱全肩主线**：[完整源、实际全回执](notes/2026-12-05-c9e73f4a-true-core-shoulder.md)。正式47457643972/job145475038683/art15906213433四设计把.00820415降至.00469665；冻结全部g后543→1305物理、318→739材料真延拓，两次非零接受降至.00439912809，错位.00439569799。唯一后继states/refined2.json SHA7addae3eecd1a0d6fa033758b23a2681160986cc4c9f67b028336207b2468243；固定g为design4/frozen-reference SHA58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686。Dsample2.5692094、κD9.9995462仍非连续管证。继续切向伴随坐标的真固定g求解，并重核连续D/κ/全图Jac。独立真弧长47459881105已成功，rΓ区间宽1.73e−19，采用值绝对差<2.026e−16。旧joint1坏g严格Dκ>10.281967，旧坏g路线已取消。
 - **等经长主线**：[完整实际回执/精确新排除](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed47450771987/job145451659404/artifact15902443282五物理步后独立峰.00608590559。原射线公开47452750690全114048盒已付D>0及C²；但原腰两轴精确K异号，所有从t³起的倍乘都保留该障碍，不能接以腰为一轨道的精确圆度量。取消旧step5自由A正式续算，改真柱/全部肩。旧47442378323仍须收实际末态。
-- [旧exchange](notes/2026-12-05-c9e73f4a-conformal-exchange.md)实际47423992518零接受，末κD10.043且法弦比.09980；[Hamiltonian](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)实际47424219834八步Gram.4744、κD10.3668；[移动腰](notes/2026-12-05-c9e73f4a-mobile-waist.md)实际47430561435八步κD11.1572、法弦比.09120，时钟导数负使真实流跳过。均失败；全状态、SHA与旧未决在各完整note，不将其结果再列待读。
-- [方向图嵌入](notes/2026-12-05-c9e73f4a-mobile-embedding.md)实际47438129889/job145408466296/artifact15895464283全384角/672径通过，覆盖真mobile8正倍乘；其厚度失败保持。
+- 旧[exchange](notes/2026-12-05-c9e73f4a-conformal-exchange.md)、[Hamiltonian](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)、[mobile](notes/2026-12-05-c9e73f4a-mobile-waist.md)实际失败及[mobile方向图嵌入](notes/2026-12-05-c9e73f4a-mobile-embedding.md)的通过范围，全run/状态/SHA/责任在各已读完整note；不再列为未读或重跑相同输入。
 
 ## 新已证内容
 
@@ -88,9 +89,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 - 旧R1305–R1308的严格排除及已付全域线性Codazzi见GAPS；非线性Gauss仍须求解。
 
-- **[R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)**：任意球面材料旋转的六维精确判据与最优固定g全时误差；三镜图的可能轴及曲率必要条件已证。原2228三个轴对K已精确为正、负、零，故裸面上无有效等距圆；这不是任意1e−6误差下界。可变真实世界仍须求解。
-
-- **[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)**：真实单位经速且焊缝正交时，面积密度跨C²缝为C²，给全极强C²材料圆作用；圆平均固定g的全时谱误差等于单时整面误差。实际肩的两余Gram仍须解；原2228几何已由R1311支付。
+- [R1309](results/R1309-spherical-material-circle-actions-and-the-exact-full-orbit-metric-error.md)已给球面圆作用全时谱的六维判据、三镜轴排除；[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)已给真实单位经速/正交焊缝下跨C²缝的面积圆作用。原2228无等距圆，不等于所有新世界有1e−6误差下界；新肩共同g仍须实际求解。
 
 ## 其余活跃断点与完整责任
 
@@ -98,7 +97,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 旧[固定g慢势/宽周期](notes/2026-12-04-bbc97128-actual-shape-and-slow-potential.md)、[bf5e非零母](notes/2026-12-04-bbc97128-bf5e-nonzero-mother-scope.md)、[全谱Gauss/交叉帽](notes/2026-12-04-bbc97128-world-gauss-belt-step.md)、[Bonnet真帽](notes/2026-12-05-c9e73f4a-bonnet-cap-and-physical-waist.md)全部实际失败/未决责任仍在各note及GAPS。47234232998真.20内带外肩失败（谱.99979、κ233080）详接手说明，不重跑同图；R1292–R1303旧责任未取消。
 
-01:05UTC执行器502；API核d37b95fc12c9cf3dbb401f95a637e6f8c33013d6根/本题README及整个topic树与c472ffe均无差异。按根8/17普通快进保存，不冒充pull，恢复立即回CLI。
+01:05–01:24UTC执行器502，44cd7618f726ccd3c7da8540e588783d769f95ad经根8/17普通API快进成功（不计pull）；01:24恢复后立即回CLI真pull、核规则并记录新读号。
 
 ## 接着实际解决
 
