@@ -1,0 +1,104 @@
+{
+  "run": "47501539093",
+  "case": "contact-H080-sync-return310-measured3584-1024-to-2048-source",
+  "source_sha": "75206bf3acbf4c3093140af24e9fc915ac34d7f5",
+  "job_id": 145616514895,
+  "receipt_path": "results/runs/47501539093/extension-1-contact-H080-sync-return310-measured3584-1024-to-2048-source/run.json",
+  "receipt_sha256": "7ff73612654bd41f4c08f49229a307e1f6a9863157fd427492252406ce032def",
+  "receipt_bytes": 5520,
+  "artifact_id": 15936160841,
+  "zip_bytes": 241654,
+  "zip_sha256": "6236fa6936ed590729299f824a5f4200eb55205e671106b07fb5ce99fc5a6c0c",
+  "producer_solver_step": "failure",
+  "original_script_sha256": "05e9bdcbafead6a8b082694476a90686d74b10dc95311e2c64e0a35af5dc0c1d",
+  "registered_stage": "accepted source, independent rules and peaks",
+  "operator": "c00f0217e6c731241ecc15908755f89892f1afda2d547b1c899dc171d4be41f6",
+  "current_field": {
+    "state_path": "field/states/90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb.npz",
+    "state_sha256": "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb",
+    "x_sha256": "848a22c95777f35a136de062c5d57f51f2a407843af7d31d1e7c1055f5919f53",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "projected_inf": 6.828237784223257e-10,
+    "allowed": 3584,
+    "rule": "g5t2048"
+  },
+  "archived_source_axes": {
+    "g3t2048": {
+      "stationary": true,
+      "projected_inf": 6.456351327738458e-7,
+      "gradient_npz_sha256": "eb0ec7f12158ae3150132e8313d477c746bbb45811b942ef6bfd317aba4e67d2"
+    },
+    "g5t4096": {
+      "stationary": true,
+      "projected_inf": 0.000007029772459791764,
+      "gradient_npz_sha256": "4acb3dc07f348f6e110f6e2a438a399537fd37db68a4882c98dcc82d6bacc24f"
+    }
+  },
+  "completed_face_grid": [
+    96,
+    512
+  ],
+  "missing": "field/spectrum.json",
+  "original_failure": {
+    "type": "TimeoutError",
+    "message": "Saved accepted state and any completed reference border are retained"
+  },
+  "registered_members": {
+    "angular_summary.json": [
+      6215,
+      "706d4661ee1b642a2ddfb8d70cb9fa1330ee8f44fbd8bc03a616af1ce6bcc4a1"
+    ],
+    "failure_small.json": [
+      3717,
+      "9e6d48efa5feea546583fc281ae2095051e7b8f6fa65aa46f0e3e74d3bfa3638"
+    ],
+    "field/independent/g3t2048/reference_arrays/shell_gradient.npz": [
+      28247,
+      "eb0ec7f12158ae3150132e8313d477c746bbb45811b942ef6bfd317aba4e67d2"
+    ],
+    "field/independent/g5t4096/reference_arrays/shell_gradient.npz": [
+      28238,
+      "4acb3dc07f348f6e110f6e2a438a399537fd37db68a4882c98dcc82d6bacc24f"
+    ],
+    "field/progress.json": [
+      7051,
+      "1241f3a73ec4d6198190998a257b956d160180782a29d49fc2499ecb91b8d8b4"
+    ],
+    "field/reference_arrays/contact_gradient.npz": [
+      20380,
+      "09dbc5333af812a21924ab7525db3b76e34681e4946d6ff7049e7c8e2bad4892"
+    ],
+    "field/reference_arrays/contact_travel_gradient.npz": [
+      217,
+      "2405e595b9ee0660426ff8d00bec767e1df269ea9456c9d24d6ad412adec2fa3"
+    ],
+    "field/reference_arrays/fixed_gap_travel.npz": [
+      209,
+      "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a"
+    ],
+    "field/reference_arrays/projected_total.npz": [
+      26633,
+      "9430082559e0f6039dac726ff2de1e55052d9326115a153d7ef587fa82d024b3"
+    ],
+    "field/reference_arrays/shell_gradient.npz": [
+      28220,
+      "00576cf69bd1eb7dedc975fe4f267c64f5859428f3c7eb282fea26e8115483ea"
+    ],
+    "field/states/90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb.npz": [
+      32334,
+      "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb"
+    ],
+    "field/terminal.json": [
+      38234,
+      "494493c9ad20783804e04722b1cda25ca3f22b1ca9354257e7dc92ab1eb561b7"
+    ],
+    "initial/reference_arrays/shell_gradient.npz": [
+      28244,
+      "885fc22f9ca1c46a053eb5f632c3b59deb8aacd8f83d3e35e06e823992eab1a4"
+    ],
+    "initial2048.json": [
+      4171,
+      "53c84392bd800b24fe7d877f8964b4862978d97e65570967078f6deeddcdf985"
+    ]
+  }
+}
