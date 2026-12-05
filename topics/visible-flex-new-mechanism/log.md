@@ -153,3 +153,4 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 - root 新47515427329恢复475127五实形+475117原标，固定真实I0，完整双材谱/精确全域逐层坐标证；仅科学Actions需求新增根外workflows，根§2授权，旧方程/面积/物步不重。
 - Native106真pull两库11:27:07、四文件同、push ddcbee4e，正式132b95d7；完整H前态29ad83a0/6ea4a4ad保后更新241cbb7e，open/results同步；三支新空间/九时/真实受体持续，未完成。
 - 475156 真整扇模型 1545 行/270 控，七幅实拒；新的独立终峰 1.400675，十云同固定度量 .110451，完整工件与正式记录 [7de29667](notes/2026-12-05-47515682205-a-sector-field-exposes-a-persistent-terminal-focal-peak-on-the-reference-patched-spindle.md)。
+- 475167 整球可积极分解方向实取，十云峰 .110121279、第十一 .110428094，北峰 1.398924；配置入口后缀已修，首预检0场。正式 [a066bcca](notes/2026-12-05-47516713727-integrable-matrix-projections-improve-the-fixed-metric-on-eleven-spindle-layouts-and-move-the-largest-bend-to-the-north.md)。
