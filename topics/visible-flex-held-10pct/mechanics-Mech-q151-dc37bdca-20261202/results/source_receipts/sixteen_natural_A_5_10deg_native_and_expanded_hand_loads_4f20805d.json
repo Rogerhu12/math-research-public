@@ -1,0 +1,644 @@
+{
+  "comparison": "Compare measured positive-finger opening-axis reaction (N), total driving torque (N m), and total potential (J) at the same outgoing 5 and 10 degree controls from natural A. Signed percentage is 100*(native-expanded)/abs(expanded).",
+  "scope": "The native K12/M8/F15 trajectories and the available expanded trajectories can differ in material phase directions, fingertip sampling, penalty stiffness and displacement space. H060 fixed/free uses K24/M28. Differences report the combined change between these measured calculations, without isolating a single refinement axis or extending to the rest of a cycle.",
+  "paired_fields": 32,
+  "scalar_comparisons": 96,
+  "coverage": {
+    "5": {
+      "case_count": 16,
+      "within_two_percent": {
+        "opening_N": 6,
+        "total_driving_torque_Nm": 6,
+        "total_potential_J": 6
+      },
+      "cases_with_all_three_within_two_percent": [
+        "h060-compliant-free",
+        "h060-compliant-sync",
+        "h080-compliant-free",
+        "h080-compliant-sync"
+      ]
+    },
+    "10": {
+      "case_count": 16,
+      "within_two_percent": {
+        "opening_N": 4,
+        "total_driving_torque_Nm": 4,
+        "total_potential_J": 4
+      },
+      "cases_with_all_three_within_two_percent": [
+        "h080-compliant-free",
+        "h080-compliant-sync"
+      ]
+    }
+  },
+  "records": [
+    {
+      "fixture": "h020-compliant-free",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.006081515142777348,
+        "total_driving_torque_Nm": 0.00001839444875461774,
+        "total_potential_J": 5.063552778027093e-7
+      },
+      "expanded": {
+        "opening_N": 0.005633775516312274,
+        "total_driving_torque_Nm": 0.000021410001576707518,
+        "total_potential_J": 4.7216135404083435e-7
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 7.947416881781494,
+        "total_driving_torque_Nm": -14.084785614263922,
+        "total_potential_J": 7.241999682785926
+      }
+    },
+    {
+      "fixture": "h020-compliant-sync",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.006081814021576509,
+        "total_driving_torque_Nm": 0.00001839546228480325,
+        "total_potential_J": 5.063555385698682e-7
+      },
+      "expanded": {
+        "opening_N": 0.005633779490579503,
+        "total_driving_torque_Nm": 0.000021410106492441164,
+        "total_potential_J": 4.721616905760264e-7
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 7.952645852507815,
+        "total_driving_torque_Nm": -14.080472737033013,
+        "total_potential_J": 7.241978473968546
+      }
+    },
+    {
+      "fixture": "h020-fixed-free",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.006573992482523189,
+        "total_driving_torque_Nm": 0.00002036212748334379,
+        "total_potential_J": 5.463269674235148e-7
+      },
+      "expanded": {
+        "opening_N": 0.006076288384891788,
+        "total_driving_torque_Nm": 0.000023193260168863385,
+        "total_potential_J": 5.093285315559876e-7
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 8.190922913877872,
+        "total_driving_torque_Nm": -12.206704296450525,
+        "total_potential_J": 7.264159295081657
+      }
+    },
+    {
+      "fixture": "h020-fixed-sync",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.006573596137435419,
+        "total_driving_torque_Nm": 0.00002036274867144252,
+        "total_potential_J": 5.46327287036605e-7
+      },
+      "expanded": {
+        "opening_N": 0.006051093407548225,
+        "total_driving_torque_Nm": 0.000022967052277836776,
+        "total_potential_J": 5.062434480556362e-7
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 8.634848195128116,
+        "total_driving_torque_Nm": -11.339302819053577,
+        "total_potential_J": 7.917897828588514
+      }
+    },
+    {
+      "fixture": "h040-compliant-free",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.020273591143353982,
+        "total_driving_torque_Nm": 0.00007753328203124348,
+        "total_potential_J": 0.0000016974999911263906
+      },
+      "expanded": {
+        "opening_N": 0.01967215469033039,
+        "total_driving_torque_Nm": 0.00007670172904254398,
+        "total_potential_J": 0.0000016516163781619642
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 3.057298310688966,
+        "total_driving_torque_Nm": 1.0841385182311418,
+        "total_potential_J": 2.7781035336721995
+      }
+    },
+    {
+      "fixture": "h040-compliant-sync",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.020273508237759072,
+        "total_driving_torque_Nm": 0.00007753618205070751,
+        "total_potential_J": 0.0000016975022416262477
+      },
+      "expanded": {
+        "opening_N": 0.01967218227476448,
+        "total_driving_torque_Nm": 0.000076701832756507,
+        "total_potential_J": 0.0000016516185877385206
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 3.056732367542039,
+        "total_driving_torque_Nm": 1.0877827350608225,
+        "total_potential_J": 2.7781022948254246
+      }
+    },
+    {
+      "fixture": "h040-fixed-free",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.02684291534943644,
+        "total_driving_torque_Nm": 0.00010445615749821663,
+        "total_potential_J": 0.000002241478376199941
+      },
+      "expanded": {
+        "opening_N": 0.026033542377259862,
+        "total_driving_torque_Nm": 0.00009940381315283264,
+        "total_potential_J": 0.0000021840832385335646
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 3.1089621245073444,
+        "total_driving_torque_Nm": 5.0826464147970425,
+        "total_potential_J": 2.6278823377131166
+      }
+    },
+    {
+      "fixture": "h040-fixed-sync",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.026843407327410387,
+        "total_driving_torque_Nm": 0.00010446367382294483,
+        "total_potential_J": 0.000002241482531822306
+      },
+      "expanded": {
+        "opening_N": 0.02579427470299705,
+        "total_driving_torque_Nm": 0.0001013407723077794,
+        "total_potential_J": 0.000002158932412713564
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 4.067308100318242,
+        "total_driving_torque_Nm": 3.0815844837662665,
+        "total_potential_J": 3.8236546277511594
+      }
+    },
+    {
+      "fixture": "h060-compliant-free",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.03867471624448546,
+        "total_driving_torque_Nm": 0.00015029408370083772,
+        "total_potential_J": 0.000003244789837218872
+      },
+      "expanded": {
+        "opening_N": 0.03823148996814679,
+        "total_driving_torque_Nm": 0.00015070844526091337,
+        "total_potential_J": 0.0000032104865897807
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 1.159322528909929,
+        "total_driving_torque_Nm": -0.2749424953314899,
+        "total_potential_J": 1.0684750264138396
+      }
+    },
+    {
+      "fixture": "h060-compliant-sync",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.038678844704371565,
+        "total_driving_torque_Nm": 0.00015030822228224628,
+        "total_potential_J": 0.000003244795539374907
+      },
+      "expanded": {
+        "opening_N": 0.038239378769429316,
+        "total_driving_torque_Nm": 0.00015073969997124478,
+        "total_potential_J": 0.000003210492296313645
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 1.1492496716332172,
+        "total_driving_torque_Nm": -0.28624024665088926,
+        "total_potential_J": 1.0684729909070214
+      }
+    },
+    {
+      "fixture": "h060-fixed-free",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.07302194415718778,
+        "total_driving_torque_Nm": 0.0002847158091115949,
+        "total_potential_J": 0.000006064717453316761
+      },
+      "expanded": {
+        "opening_N": 0.05761933782976908,
+        "total_driving_torque_Nm": 0.00022695112604958088,
+        "total_potential_J": 0.000004841346638960614
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 26.731661465677124,
+        "total_driving_torque_Nm": 25.45247695726103,
+        "total_potential_J": 25.269225808189432
+      }
+    },
+    {
+      "fixture": "h060-fixed-sync",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.07302190653786214,
+        "total_driving_torque_Nm": 0.00028471714358877594,
+        "total_potential_J": 0.000006064737986836508
+      },
+      "expanded": {
+        "opening_N": 0.07110276382853217,
+        "total_driving_torque_Nm": 0.0002732765638762453,
+        "total_potential_J": 0.000005924673165439667
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 2.699111266557902,
+        "total_driving_torque_Nm": 4.186447440004971,
+        "total_potential_J": 2.364093638344127
+      }
+    },
+    {
+      "fixture": "h080-compliant-free",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.05374751796934912,
+        "total_driving_torque_Nm": 0.0002075635078593462,
+        "total_potential_J": 0.0000044974076032748995
+      },
+      "expanded": {
+        "opening_N": 0.053414201429153374,
+        "total_driving_torque_Nm": 0.00020822959481677853,
+        "total_potential_J": 0.000004480058168491726
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 0.6240223222991514,
+        "total_driving_torque_Nm": -0.3198810226848001,
+        "total_potential_J": 0.38725914107973675
+      }
+    },
+    {
+      "fixture": "h080-compliant-sync",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.053747597817436925,
+        "total_driving_torque_Nm": 0.00020756499090144643,
+        "total_potential_J": 0.000004497415745247166
+      },
+      "expanded": {
+        "opening_N": 0.0534143023108401,
+        "total_driving_torque_Nm": 0.00020823018880561595,
+        "total_potential_J": 0.000004480066346749584
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 0.6239817655152337,
+        "total_driving_torque_Nm": -0.3194531532555446,
+        "total_potential_J": 0.38725762421286153
+      }
+    },
+    {
+      "fixture": "h080-fixed-free",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.15463854040416963,
+        "total_driving_torque_Nm": 0.0006133829117025299,
+        "total_potential_J": 0.000012799894850069475
+      },
+      "expanded": {
+        "opening_N": 0.15508764352072213,
+        "total_driving_torque_Nm": 0.0005976317622806948,
+        "total_potential_J": 0.00001292955429717403
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": -0.2895802053324054,
+        "total_driving_torque_Nm": 2.6355944271979825,
+        "total_potential_J": -1.002814514131351
+      }
+    },
+    {
+      "fixture": "h080-fixed-sync",
+      "angle_deg": 5,
+      "native": {
+        "opening_N": 0.15464202324434093,
+        "total_driving_torque_Nm": 0.0006133748800956516,
+        "total_potential_J": 0.000012799966096159974
+      },
+      "expanded": {
+        "opening_N": 0.15508840640482216,
+        "total_driving_torque_Nm": 0.0005976415021386709,
+        "total_potential_J": 0.000012929621580723866
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": -0.28782497082087155,
+        "total_driving_torque_Nm": 2.632577874976639,
+        "total_potential_J": -1.002778648658894
+      }
+    },
+    {
+      "fixture": "h020-compliant-free",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.02733322372319799,
+        "total_driving_torque_Nm": 0.0002250514966974159,
+        "total_potential_J": 0.000008891821781875017
+      },
+      "expanded": {
+        "opening_N": 0.023058369149423545,
+        "total_driving_torque_Nm": 0.00017271499286684484,
+        "total_potential_J": 0.000007567538766167731
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 18.539275462511696,
+        "total_driving_torque_Nm": 30.302235470038234,
+        "total_potential_J": 17.499520737545083
+      }
+    },
+    {
+      "fixture": "h020-compliant-sync",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.02733386572038727,
+        "total_driving_torque_Nm": 0.00022505097205685338,
+        "total_potential_J": 0.00000889186223609532
+      },
+      "expanded": {
+        "opening_N": 0.02305842909049337,
+        "total_driving_torque_Nm": 0.00017271540850807867,
+        "total_potential_J": 0.000007567559006393482
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 18.54175153526219,
+        "total_driving_torque_Nm": 30.301618136361434,
+        "total_potential_J": 17.499741047053536
+      }
+    },
+    {
+      "fixture": "h020-fixed-free",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.030100873779462023,
+        "total_driving_torque_Nm": 0.00024621395941145643,
+        "total_potential_J": 0.000009714292526849044
+      },
+      "expanded": {
+        "opening_N": 0.024995580772007198,
+        "total_driving_torque_Nm": 0.00018663229273003224,
+        "total_potential_J": 0.000008166458548862492
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 20.42478250064225,
+        "total_driving_torque_Nm": 31.924628803446353,
+        "total_potential_J": 18.953552126976152
+      }
+    },
+    {
+      "fixture": "h020-fixed-sync",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.03010208199071173,
+        "total_driving_torque_Nm": 0.0002462240028736362,
+        "total_potential_J": 0.000009714341194356282
+      },
+      "expanded": {
+        "opening_N": 0.024935311898306556,
+        "total_driving_torque_Nm": 0.00018616589544281792,
+        "total_potential_J": 0.000008142442599136988
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 20.720695668362858,
+        "total_driving_torque_Nm": 32.26053154793087,
+        "total_potential_J": 19.305000631946708
+      }
+    },
+    {
+      "fixture": "h040-compliant-free",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.08549807050564298,
+        "total_driving_torque_Nm": 0.0006510834100492601,
+        "total_potential_J": 0.000028485097988492255
+      },
+      "expanded": {
+        "opening_N": 0.08065289117779871,
+        "total_driving_torque_Nm": 0.00061872835319537,
+        "total_potential_J": 0.00002696293539381492
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 6.007446549142434,
+        "total_driving_torque_Nm": 5.2292830426786026,
+        "total_potential_J": 5.645389021799562
+      }
+    },
+    {
+      "fixture": "h040-compliant-sync",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.0854969666018935,
+        "total_driving_torque_Nm": 0.0006511118766637419,
+        "total_potential_J": 0.000028485263431172627
+      },
+      "expanded": {
+        "opening_N": 0.08065331716872716,
+        "total_driving_torque_Nm": 0.0006187381540895329,
+        "total_potential_J": 0.000026963076730107097
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 6.005517941727557,
+        "total_driving_torque_Nm": 5.232216949970811,
+        "total_potential_J": 5.645448834723855
+      }
+    },
+    {
+      "fixture": "h040-fixed-free",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.1170252343756743,
+        "total_driving_torque_Nm": 0.0008888882038025831,
+        "total_potential_J": 0.00003847191176235787
+      },
+      "expanded": {
+        "opening_N": 0.10817632290286408,
+        "total_driving_torque_Nm": 0.0008296596989833904,
+        "total_potential_J": 0.00003585946024279724
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 8.180081588423024,
+        "total_driving_torque_Nm": 7.138891390261251,
+        "total_potential_J": 7.285250536043336
+      }
+    },
+    {
+      "fixture": "h040-fixed-sync",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.11702767589366549,
+        "total_driving_torque_Nm": 0.0008889193555349237,
+        "total_potential_J": 0.00003847222404359302
+      },
+      "expanded": {
+        "opening_N": 0.10764625843333672,
+        "total_driving_torque_Nm": 0.0008224088537012221,
+        "total_potential_J": 0.00003563341419339131
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 8.715042767732143,
+        "total_driving_torque_Nm": 8.087279402984716,
+        "total_potential_J": 7.966707413426022
+      }
+    },
+    {
+      "fixture": "h060-compliant-free",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.15974795175477838,
+        "total_driving_torque_Nm": 0.0012308065197826324,
+        "total_potential_J": 0.00005371030949075192
+      },
+      "expanded": {
+        "opening_N": 0.15625583198356024,
+        "total_driving_torque_Nm": 0.001212852159897705,
+        "total_potential_J": 0.00005260214173636756
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 2.2348732376181264,
+        "total_driving_torque_Nm": 1.48034199703628,
+        "total_potential_J": 2.1066970237415403
+      }
+    },
+    {
+      "fixture": "h060-compliant-sync",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.15975279261771147,
+        "total_driving_torque_Nm": 0.0012308792677466378,
+        "total_potential_J": 0.000053710696227606924
+      },
+      "expanded": {
+        "opening_N": 0.1562559545977537,
+        "total_driving_torque_Nm": 0.0012128527184784002,
+        "total_potential_J": 0.00005260250939669662
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 2.237891048030517,
+        "total_driving_torque_Nm": 1.4862933473779965,
+        "total_potential_J": 2.1067185646088156
+      }
+    },
+    {
+      "fixture": "h060-fixed-free",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.31211327393009836,
+        "total_driving_torque_Nm": 0.002443608439494273,
+        "total_potential_J": 0.00010335927265962392
+      },
+      "expanded": {
+        "opening_N": 0.23611224110914691,
+        "total_driving_torque_Nm": 0.0018248169041541812,
+        "total_potential_J": 0.00007936263187356808
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 32.188518673971956,
+        "total_driving_torque_Nm": 33.909787548077716,
+        "total_potential_J": 30.236699841664375
+      }
+    },
+    {
+      "fixture": "h060-fixed-sync",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.3121186391748372,
+        "total_driving_torque_Nm": 0.0024436749305967553,
+        "total_potential_J": 0.00010336081747526008
+      },
+      "expanded": {
+        "opening_N": 0.29748533497450236,
+        "total_driving_torque_Nm": 0.0022894076260580897,
+        "total_potential_J": 0.00009891448011921731
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 4.919000192594047,
+        "total_driving_torque_Nm": 6.738306572529575,
+        "total_potential_J": 4.49513291753016
+      }
+    },
+    {
+      "fixture": "h080-compliant-free",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.2205494837737273,
+        "total_driving_torque_Nm": 0.0017136223688511323,
+        "total_potential_J": 0.00007434417950214959
+      },
+      "expanded": {
+        "opening_N": 0.21847027685473508,
+        "total_driving_torque_Nm": 0.001702327479379506,
+        "total_potential_J": 0.0000737137257887525
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 0.9517115778521756,
+        "total_driving_torque_Nm": 0.6634968658171059,
+        "total_potential_J": 0.8552731620211899
+      }
+    },
+    {
+      "fixture": "h080-compliant-sync",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.2205507962110944,
+        "total_driving_torque_Nm": 0.0017136717065926942,
+        "total_potential_J": 0.00007434473661324054
+      },
+      "expanded": {
+        "opening_N": 0.21847190962361018,
+        "total_driving_torque_Nm": 0.0017023258720161557,
+        "total_potential_J": 0.00007371427134831517
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 0.95155784149358,
+        "total_driving_torque_Nm": 0.6664901687184664,
+        "total_potential_J": 0.8552825028226746
+      }
+    },
+    {
+      "fixture": "h080-fixed-free",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.6587501752980849,
+        "total_driving_torque_Nm": 0.0051972996285214405,
+        "total_potential_J": 0.00021867588001482156
+      },
+      "expanded": {
+        "opening_N": 0.6465600464619776,
+        "total_driving_torque_Nm": 0.004995916689046056,
+        "total_potential_J": 0.00021574207712555266
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 1.8853823249383426,
+        "total_driving_torque_Nm": 4.030950714549197,
+        "total_potential_J": 1.3598658770498209
+      }
+    },
+    {
+      "fixture": "h080-fixed-sync",
+      "angle_deg": 10,
+      "native": {
+        "opening_N": 0.6587678665377108,
+        "total_driving_torque_Nm": 0.00519725309063156,
+        "total_potential_J": 0.000218681061238838
+      },
+      "expanded": {
+        "opening_N": 0.6465739851516374,
+        "total_driving_torque_Nm": 0.004996152620546064,
+        "total_potential_J": 0.00021574675340283527
+      },
+      "native_minus_expanded_percent_of_expanded": {
+        "opening_N": 1.8859220547225688,
+        "total_driving_torque_Nm": 4.025106624215097,
+        "total_potential_J": 1.3600704482091994
+      }
+    }
+  ]
+}
