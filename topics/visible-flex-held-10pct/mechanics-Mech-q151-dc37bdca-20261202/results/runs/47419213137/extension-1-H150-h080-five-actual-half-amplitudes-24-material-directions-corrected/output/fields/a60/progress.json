@@ -1,0 +1,99 @@
+{
+  "contract": "ce2e98d2a8800c0aed4824020bcda497dd0f75d5ecfd2ca2c02564636b2ccaf6",
+  "original": {
+    "field": {
+      "member": "points/H150_h080-a60-i12/states/ba8501ed8e91eed72850bb3468142db2a49c0f6875f702ff919e6cd96efd6584.npz",
+      "x_sha256": "ba8501ed8e91eed72850bb3468142db2a49c0f6875f702ff919e6cd96efd6584",
+      "npz_sha256": "daffd6914210594fc7d7c04aafcd00981da8c127a4dc558055c60a8834c50f7b",
+      "iteration": 34
+    },
+    "point_sha256": "16ed0811778d3269cef26837d5c19b84299820f979db77af1437a3dc30410829",
+    "producer": "47249054908/1/H150-h080-a60-a90-actual-i09-to23/15823978901/f4db2566d9904ef2c2560b7f662f0893c2e6fed55aa49f0e5c33c201af87e85e"
+  },
+  "actual_previous_parent": {
+    "member": "points/H150_h080-a60-i12/states/ba8501ed8e91eed72850bb3468142db2a49c0f6875f702ff919e6cd96efd6584.npz",
+    "x_sha256": "ba8501ed8e91eed72850bb3468142db2a49c0f6875f702ff919e6cd96efd6584",
+    "npz_sha256": "daffd6914210594fc7d7c04aafcd00981da8c127a4dc558055c60a8834c50f7b",
+    "iteration": 34
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "U_J": 0.17011933590957135,
+      "full_inf": 0.022574698745669863,
+      "retained_L1_inf": 1.0918825333877722e-06,
+      "accepted_step": 0.25
+    },
+    {
+      "iteration": 1,
+      "U_J": 0.1701191705215132,
+      "full_inf": 0.016822254130635136,
+      "retained_L1_inf": 0.006011330894797166,
+      "accepted_step": 0.000244140625
+    },
+    {
+      "iteration": 2,
+      "U_J": 0.17011906796245138,
+      "full_inf": 0.01082864017560078,
+      "retained_L1_inf": 0.010828666320629583,
+      "accepted_step": 0.000244140625
+    },
+    {
+      "iteration": 3,
+      "U_J": 0.1701190109476592,
+      "full_inf": 0.00800619067441077,
+      "retained_L1_inf": 0.008006190248594678,
+      "accepted_step": 0.000244140625
+    },
+    {
+      "iteration": 4,
+      "U_J": 0.1701189258747125,
+      "full_inf": 0.011378029782423651,
+      "retained_L1_inf": 0.011378029870613263,
+      "accepted_step": 0.000244140625
+    },
+    {
+      "iteration": 5,
+      "U_J": 0.17011889172480316,
+      "full_inf": 0.012388414890220068,
+      "retained_L1_inf": 0.012388415257760863,
+      "accepted_step": 0.000244140625
+    },
+    {
+      "iteration": 6,
+      "U_J": 0.1701188707353481,
+      "full_inf": 0.01322231847221164,
+      "retained_L1_inf": 0.013222319154276014,
+      "accepted_step": 0.0001220703125
+    },
+    {
+      "iteration": 7,
+      "U_J": 0.1701188579429155,
+      "full_inf": 0.012458632618214604,
+      "retained_L1_inf": 0.012458633371211981,
+      "accepted_step": 0.000244140625
+    },
+    {
+      "iteration": 8,
+      "U_J": 0.17011884509232963,
+      "full_inf": 0.012546890298892693,
+      "retained_L1_inf": 0.012546891113994502
+    }
+  ],
+  "sample_witness": {
+    "file": "fields/a60/states/f460fb1a06604c99d38b87629af9fd4be66769693919ef700e71f34702dd2871-witness.npz",
+    "sha256": "0b1566ea9057529952d547cf238dd02a40b4097f12680c17fc148ad740c70231",
+    "x_sha256": "f460fb1a06604c99d38b87629af9fd4be66769693919ef700e71f34702dd2871"
+  },
+  "field": {
+    "member": "fields/a60/states/f460fb1a06604c99d38b87629af9fd4be66769693919ef700e71f34702dd2871.npz",
+    "x_sha256": "f460fb1a06604c99d38b87629af9fd4be66769693919ef700e71f34702dd2871",
+    "npz_sha256": "73e776f2ca29fd6898aad642a22d1a190a94f728dbd0da0eea1967e582ef3d1a",
+    "iteration": 8
+  },
+  "status": "correcting",
+  "preconditioner_only_native_eigenvalue_range": [
+    -0.04457905043127818,
+    16.37714914762478
+  ]
+}
