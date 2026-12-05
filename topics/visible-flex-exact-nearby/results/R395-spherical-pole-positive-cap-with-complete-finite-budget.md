@@ -110,3 +110,28 @@ It exceeds \(.2236225\) on the frozen waist and \(.2235825\) on the finite-order
 The two pre-insertion root heights are separated by at least \(2(.87)(1.5)(.32)(1-.738^2/2)>.6\). With \(r=.135\) one has \(2r<.6\), \(r(7.33)=.98955<1\), and \(r>.13296=.03(4.432)\). The complete signed-level argument above therefore gives this radius before insertion, and R385 transfers it through the longer cylinder. The stationary-mark construction applies on the frozen matched body under the same germ conditions as above. For a changed finite-regularity waist its own germ conditions must also be verified if those marks are used.
 
 The standalone long-cylinder Python source was run once natively after executor recovery on 2026-12-05 at 00:01 UTC and exited zero. Its SHA-256 is `16ee904f73f362c2447717a41f7cc9d1dcdd8c4da4d50ac5af442aea7770edb2`, and its complete stdout SHA-256 is `36b041332bf21c16b4d3c8bde89b97f8de55d2a8e201ccdc270775b1302131f4`. No prior successful ODE or focal certificate was rerun. The finite-order waist note now also proves its strict negative interior is $C^4$, so its same conditional four-mark construction is justified.
+
+## The same geometry for a changed positive metric
+
+**Proved sufficient bounds.** Retain the exact frozen negative body and its entire root curve, and suppose a different positive polar metric has the same root metric two-jet and admits a complete $C^2$ match by a genuine positive disk of the preceding construction. Assume that this disk has inward meridian length $L<1.690$, a regular positive pole, the same two material reflections, and
+$$
+                 \|\mathrm{II}\|_{\mathrm{op}}<7.34.
+$$
+Then the unchanged long cylinder $h=.900$ and phase $.940$ still give
+$$
+ D\le4.432,\qquad \delta_{\mathrm{hold}}>.2236225,
+ \qquad \operatorname{diam}H_{\mathrm{grip}}\ge.900,
+ \qquad \operatorname{reach}\ge.135.
+$$
+These statements concern the resulting genuine matched object, not the existence of a match for the changed metric.
+
+Here the fixed negative root supplies the same inward height direction, horizontal winding and strict quarter bound as above. Positivity and the disk index again identify the unique height maximum with the pole. After the shorter cylinder insertion its height is at most $.804+\sqrt{1.690^2-1.151^2}$: use the guaranteed root point at horizontal radius at least $1.151$ and the meridian of length less than $1.690$ from that point to the pole. For every other cap point, its distances to its own root point and to the pole have sum at most $L$. The already proved 6400-cell focal comparison used exactly the upper length $1.690$, the stated pole-height bound, and the fixed root-radius interval $[1.036,1.250]$. Its lower bound $1.69024$ on the sphere of radius $2.091$ therefore still rules out a first crossing. No coefficient of the former positive curvature profile enters this comparison. It gives the same diameter $4.182$ before lengthening the cylinder, hence $4.432$ afterwards.
+
+The complete held-image support comparison and the circular grip use only the unchanged negative waist, circle width, support discrepancy and cylinder height. Their earlier lower bounds consequently remain literal. For the signed normal layers, the positive disk satisfies $|K/k_h|\le\|\mathrm{II}\|_{\mathrm{op}}<7.34$ by definiteness. The negative estimates and the root-height separation $>.6$ are unchanged, while
+$$
+ .135(7.34)=.9909<1,\qquad 2(.135)<.6,
+ \qquad .135>.03(4.432)=.13296.
+$$
+The same R364 signed-level proof and R385 cylinder insertion thus give the claimed full tube at every phase. The strict grip and held inequalities are $.900>.2(4.432)=.8864$ and $.2236225>.05(4.432)=.2216$.
+
+If the changed positive metric is smooth away from its root and its inward curvature derivative there stays strictly above the negative derivative, which is $<6.68$, the same entire-root failure of local $C^3$ distinguishes it from the four stationary isolated marking germs. The original arbitrarily small marking argument therefore retains all three strict ratios and gives $\delta_E>0$ including reflections. In particular a family with root derivative $6.7+8.3t$, $0\le t\le1$, satisfies this seam hypothesis. Its length, shape and complete match must still be proved for the very parameter selected; this paragraph does not transfer any circular-curvature response from one metric to another.

@@ -110,7 +110,7 @@
 
 - [R394. 全负非线性相对熵付实际根的完整quarter预算](results/R394-negative-relative-entropy-controls-the-original-quarter-turn.md)：两固定真实输入的E与均值守恒/不等式在同格整数传播，整角V分别<1.171240/1.171064<acos(1/3)，允许(l,h)点态.035插值扰动；同时核真腰方差及根u、uθ。非有限角采样，未提供正帽全B归零。
 
-- [R395. 同一冻结有限腰的真球极正帽与全部最终预算](results/R395-spherical-pole-positive-cap-with-complete-finite-budget.md)：明示C∞正K径向profile和A能量IVT给真光滑球极、L<1.6856及cofactor<53.69。若R393完整B收敛，则实际帽shape<7.33，插h=.650/α=.880后D≤4.182、held>.21061、H>.838529、reach≥.13及独立四标记全部付；仅这条真实整函数存在条件未证。BigInt全部ODE/极点/焦距/支撑检查已独立Node通过；长柱h=.900/α=.940另得D≤4.432、held>.22358、柱grip≥.900、reach≥.135，第三有限阶腰的四标记亦已补齐。
+- [R395. 同一冻结有限腰的真球极正帽与全部最终预算](results/R395-spherical-pole-positive-cap-with-complete-finite-budget.md)：明示C∞正K径向profile和A能量IVT给真光滑球极、L<1.6856及cofactor<53.69。若R393完整B收敛，则实际帽shape<7.33，插h=.650/α=.880后D≤4.182、held>.21061、H>.838529、reach≥.13及独立四标记全部付；仅这条真实整函数存在条件未证。BigInt全部ODE/极点/焦距/支撑检查已独立Node通过；长柱h=.900/α=.940另得D≤4.432、held>.22358、柱grip≥.900、reach≥.135，第三有限阶腰的四标记亦已补齐。同冻结负体上换任意正metric，只要真正匹配且L<1.690、II<7.34，亦保同一全部几何；此不转移旧C响应。
 
 - [R396. 真截帽的弱混合行收敛及一个单侧低行检验](results/R396-weak-mixed-row-convergence-and-one-scalar-upper-test.md)：统一全II界、每一固定物理B模趋真负根且limsup(α+|β|)≤0，即由PSD弱序、真实quarter lift和Le–Savin恢复完整C²接合；附同子列可变腰/正metric紧性版。实际全N候选和低单侧条件仍未取得。
 
