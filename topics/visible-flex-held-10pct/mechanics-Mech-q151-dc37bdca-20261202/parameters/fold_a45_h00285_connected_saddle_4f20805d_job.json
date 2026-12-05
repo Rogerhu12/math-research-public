@@ -1,0 +1,18 @@
+{
+  "name": "a45-h00285-connected-saddle-from-actual-middle-negative-reaction",
+  "script": "fold_a45_h00285_connected_fixed_wall_root_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_h00285_connected_saddle_4f20805d.json",
+    "--request-sha",
+    "ab52badcc43e3fbb3a5febf02108bee487f80305ee734e3882d2e0b3d2314d30",
+    "--minutes",
+    "269"
+  ]
+}
