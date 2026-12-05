@@ -44,7 +44,7 @@ class Layout:
         self.base=compose_prior(movie,from_w(d['W']),s)
         self.g0=d['reference_G'];self.L=np.linalg.inv(np.linalg.cholesky(self.g0))
         self.x,self.u=d['x'],d['u']
-        self.q=d.get('q');self.angle=d.get('angle')
+        self.q=d.get('q');self.angle=d.get('angle');self.orientation=1.
 
     def metrics(self,Y,ids=None):
         W=self.L if ids is None else self.L[ids]
@@ -76,7 +76,7 @@ def area(F,c,pose):
 def hard_contact(layout,Y,XN,c,pose,limit,seed):
     hard=spatial.hard(*XN,c,**pose)
     stage=SimpleNamespace(r=.357)
-    return np.array(earlier.previous.horizontal.sampled_contacts(stage,Y,hard,limit,seed))
+    return np.array(earlier.previous.horizontal.sampled_contacts(stage,dict(Y,N=layout.orientation*Y['N']),hard,limit,seed))
 
 
 def matrix_grads(fn,c,eps):
@@ -249,9 +249,10 @@ def main():
             orig=movie.eval(t,ld.q[ix],ld.angle[ix],True)
             pos=float(np.max(abs(orig['X']-ld.base['X'][ix])))
             ndot=np.einsum('ij,ij->i',orig['N'],ld.base['N'][ix])
-            if pos>5e-7 or ndot.min()<1-1e-6:
+            ld.orientation=float(np.sign(np.mean(ndot)))
+            if pos>5e-7 or np.min(ld.orientation*ndot)<1-1e-6:
                 raise ArithmeticError(('Registered mobile-image audit',pos,ndot.min(),ndot.max()))
-            transport=dict(X=pos,normal_min=float(ndot.min()))
+            transport=dict(X=pos,orientation=ld.orientation,normal_agreement=float(np.min(ld.orientation*ndot)))
         smooth_checks=pose_jet_check(ld.base,.017*np.cos(np.arange(width)),pose)
         tfast=spatial.tangents(recut(ld.base,probe),.014*np.sin(np.arange(width)),**pose)
         twhole=spatial.pose(recut(ld.base,probe),.014*np.sin(np.arange(width)),**pose)['T']
@@ -264,10 +265,11 @@ def main():
         optimize(i,op,ld,None,coarse,hard,pose,C,pressure,emit,out)
         for k in [-1,0,1,2]:
             l=ld if k<0 else Layout(read(folder/f'independent-{k}-{i}.npz'),movie,s)
+            l.orientation=ld.orientation
             zero,Y0=measures(i,l,np.zeros(width),pose,hard,op['ball_held'],6081+i)
             final,Y=measures(i,l,C[i],pose,hard,op['ball_held'],6081+i)
             np.savez_compressed(out/f'posed-original-material-{i}-{k}.npz',x=l.x,u=l.u,W=jets(Y),
-                                reference_G=l.g0,base_W=jets(Y0),q=l.x if l.q is None else l.q,
+                                reference_G=l.g0,base_W=jets(Y0),outward_normal=l.orientation*Y['N'],q=l.x if l.q is None else l.q,
                                 angle=l.u if l.angle is None else l.angle)
             emit('layout',dict(frame=i,layout=k,points=len(l.x),before=zero,after=final,
                      physical_displacement=float(np.linalg.norm(Y['X']-Y0['X'],axis=1).max())))
