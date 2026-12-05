@@ -187,3 +187,8 @@ raw(W)现等于真finite层loc-cone coker Y_A的Fitting理想。Y_A含原通常S
 ## R30：第一étale层的同一完整二次读数
 
 实际M₂已经以固定f_d、G₁、G₂及第一层所有p−1点表示。所有ordinary p均可用加法斜率和B_p的真实Teich进位递推u_x；四固定degree≤49的Miller函数亦在≫X/log²X的分裂研究p子族足够。需证明其中至少一条原完整带权二次和在无穷研究p上非零。节点非零、固定pole/graph连通、公式适用p的计数都不是这个结论。与已有CLS首位的具体measure归一继续核对，不把两种写法重复计为独立方向。
+
+
+## R31：精确相同的二次测度
+
+原pure CW系数已与CLS原测度二次ℓ矩整精度识别；finite layer比较不丢N、Gauss符号、ε^m或固定old归一。跨p问题仍是同一原二次矩/CLS后续第三位的浅度。不能把无周期étale表达与原formal Mellin表达合成两个横向独立条件；原Katz mixed b的独立研究仍须完整两个方向和Euler因子。

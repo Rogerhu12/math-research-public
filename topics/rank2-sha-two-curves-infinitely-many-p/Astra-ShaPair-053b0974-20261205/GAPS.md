@@ -214,3 +214,8 @@ JLK v2的natural det-line相等在原Ω成立，不能只在normalization逐特�
 ## R30：原opposite-study第一层降层
 
 重新在完整p-ray Ω上特化，opposite conductor指数保持正，因此没有误删的study Euler项；formal Flach算子仍为单位，full old Jacobi数据和每条原frame保留。Artin–Schreier h=b_q/c给真实M₂的两个固定RR修正；h在old点的值由固定b_N的Laurent常数替换。四乘法边的圈平均只消同一Fermat quotient，生成p子族的筛只计适用性。全p加法边逐项保Teich carry，u₁=u_{−1}=0和ΣB_p=−1支付c/β=−Σslope。该完整CW(a)仍是一条原读数，不由其他浅值或图连通推出非零。
+
+
+## R31：两个原表示没有额外一维
+
+Q*_m的compatibility用dual-isogeny Pic⁰ pullback逐层证明，不能逐层任选κ；真正ν_f的球值为(ε/barπ)^m f([a]P_m)。formal i push及étale i pull虽共轭不同，ℓ都为零。两精确低矩为零使κ平移在二次矩消失。CW(a)的formal tame factor是p−1，无mixed用的primitive Euler乘子；CLS周期只留在其本来U中。由此同一首digit不能重复用于rank/divisibility计数。

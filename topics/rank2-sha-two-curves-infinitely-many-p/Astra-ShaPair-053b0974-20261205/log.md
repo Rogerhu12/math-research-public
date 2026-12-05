@@ -267,3 +267,10 @@ root与global逐行核original_cycle的8491cd89ec9735d9455c5e99b9e99f24b2bf2402�
 R29全槽补篇9f0fd2a39fa199e3949e3b96bb0e382e4220e883与R28精确补篇c3af3cda150cabfe091a968ec13f40652c496900已评论#85 7432030912、#84 7432031110、#86 7432031278。04:50:41 UTC每小时同步重试exec仍502，不能执行真实pull；最新成功仍03:48:59。API读公HEAD 6155d6f85d35273c87dc647c50b5975a52b2f987、私HEAD 969c5c79b2a347444a15828fc1c998a3b5c6958f，公根/题面/私根blob不变，私此处只核规则，未称实际pull。
 
 R30首次CAS返回GraphQL未知错误，重读确认公HEAD已由其他课题前移而本会H未变；据新HEAD fc46b54ca48ce936565c1a9eef7e0641c7a6e64f重放本会六文件，规则仍同blob，不force。
+
+
+## 2026-12-05 04:56 UTC：R31 原CW与CLS二次矩精确比较
+
+root完整重读母R1138 blobd9e029c48384ce3dbbc7dd9b00432360c10d562c、#86 R46 blob0aef62ce75c8e8e24e37ef1fc83c1d5a957cea1d、a091 R46 (2)/(3)与本会R6 (1)/(4)/(5)。global独立逐行审334772a31d576cadc03105e75ebe746d792a2da4通过：normalized K/J的N与π^m、固定τ_f=−f、old ε^m、Q*各层compatibility、两侧μ₄投影、κ平移及真实CW tame因子均精确。R31给整p-adic等式，不只modp，保留CLS原U的Ω₁。
+
+R30已推1e6339bd4c5af20a77ffd8eb9ba070005361322c；#85 7432227024、#86 7432227221。04:55:59终端再次502，真实双库pull仍待恢复。global已完成私库9aaa48e3→227d2c2bcfb93186b64af2765f56793532fc52b0的19会tree增量API审计，仅4份H改：484的R484–491、834的R164–167、957的E39/E433、d05的trace-zero/binary cusp均未补原whole无限p；此为API读取，未称pull。

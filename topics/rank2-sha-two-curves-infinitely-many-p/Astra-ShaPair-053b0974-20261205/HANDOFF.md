@@ -44,13 +44,15 @@
 
 - [R30](results/R30-complete-first-ordinary-etale-quadratic-digit-on-one-layer.md)：原opposite-study层的JLK/局部整格另核，不把Q≠p定理直接外推。完整首étale二次读数由第二层降到第一层，保M₀=M₁=0、全部tame标记及两个固定old修正G₁/G₂。四个固定Miller函数在≫X/log²X的研究p上给完整递推；另以固定chord/tangent和有限对数进位多项式给所有充分大ordinary p的加法递推。所得仍是原pure CW(a)首位，未证明无限非零，也不把CLS首位当额外独立读数。
 
+- [R31](results/R31-exact-pure-katz-quadratic-coefficient-and-original-cls-moment.md)：每个finite cell的真实Weil–norm与固定old Gauss变换给同一compatible étale测度；两轴的μ₄投影和单一κ平移完全核清。原CW(a)=(p−1)∫ℓ²dμ_f/2为精确整等式，故U c_p/p²≡(p−1)CW(a) modp。CLS首位与R30纯首位不是两条独立约束；全四位仍有更高矩，非零性未证。
+
 本轮已核JLK已刊定理的v2完整Ω版本、Lim–Sharifi非flat derived change及原#53 R17全部raw标记比较；不以未刊加强作前件。正在研究固定超几何系数的完整原数字、étale层真实一/二次moment、全辅助first moment浅度与非flat多点权成本。主目标仍未证，持续研究。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50:41在本轮每小时时点的重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50:41及04:55:59重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 75bf4c2f567c9a1cbeede4b5de5fa9e445e7b4e1
+- public_read_commit: cff2b767b48699d6541093fab315d451f055a836
 - private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

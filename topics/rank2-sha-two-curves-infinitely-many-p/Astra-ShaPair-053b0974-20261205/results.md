@@ -89,3 +89,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R30](results/R30-complete-first-ordinary-etale-quadratic-digit-on-one-layer.md)：原opposite-study层的JLK/局部整格另核，不把Q≠p定理直接外推。完整首étale二次读数由第二层降到第一层，保M₀=M₁=0、全部tame标记及两个固定old修正G₁/G₂。四个固定Miller函数在≫X/log²X的研究p上给完整递推；另以固定chord/tangent和有限对数进位多项式给所有充分大ordinary p的加法递推。所得仍是原pure CW(a)首位，未证明无限非零，也不把CLS首位当额外独立读数。
+
+
+- [R31](results/R31-exact-pure-katz-quadratic-coefficient-and-original-cls-moment.md)：每个finite cell的真实Weil–norm与固定old Gauss变换给同一compatible étale测度；两轴的μ₄投影和单一κ平移完全核清。原CW(a)=(p−1)∫ℓ²dμ_f/2为精确整等式，故U c_p/p²≡(p−1)CW(a) modp。CLS首位与R30纯首位不是两条独立约束；全四位仍有更高矩，非零性未证。
