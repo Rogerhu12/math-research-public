@@ -1,0 +1,34 @@
+{
+  "run": "47466863228",
+  "case": "contact-H040-fixed-sync-return105-actual632-finer-fingertips",
+  "source_sha": "151fd715efa147fbc8f3c538fac0ae7d0bffd122",
+  "manifest_path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/run.json",
+  "manifest_sha256": "99b272d99947de817ee87ec035a70c5d47ba0934031823e01429d162662bdbdf",
+  "artifact": {
+    "id": 15912824799,
+    "bytes": 63749,
+    "zip_sha256": "96389e3fb2dc5ceb9885e35aebe40c826df206f3c6f22b62adb7b551eb4a6b93"
+  },
+  "members": [
+    {
+      "member": "fingertip_summary.json",
+      "path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/fingertip_summary.json",
+      "sha256": "95915f6c6473d0b8500d19ab4a479ae84c54d8e91545077114c35ce8160a0805"
+    },
+    {
+      "member": "field/terminal.json",
+      "path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/field/terminal.json",
+      "sha256": "93a3faf3c5ad2a02992e54230a10fe7e052fdb3f823e012fb00b4143d31ea80d"
+    },
+    {
+      "member": "field/spectrum.json",
+      "path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/field/spectrum.json",
+      "sha256": "1b03d7b4f3ae40362141f78c85df11addef1ce69a478ddafcbeeda4846f88f26"
+    },
+    {
+      "member": "field/progress.json",
+      "path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/field/progress.json",
+      "sha256": "ef81c191e1f7629351a42117650c4694669d285bbeb062435166951c029c9af1"
+    }
+  ]
+}

@@ -10,7 +10,8 @@ import subprocess
 SESSION = "Mech-q151-4f20805d-20261202"
 REGISTRY = "results/source_receipts/archived_run_manifest_bodies_4f20805d.json"
 SOURCE_KEY = "engineering_archived_run_manifests_4f20805d"
-CUTOFF = 47430000000
+CUTOFF = 47474000000
+MIN_BODY_BYTES = 50000
 PATTERN = re.compile(r"^results/runs/([0-9]+)/extension-[0-9]+-[A-Za-z0-9_.-]+/run\.json$")
 
 def git(root, *args):
@@ -36,6 +37,12 @@ def tree(root, revision, task_relative):
         records[full[len(task_relative)+1:]] = dict(mode=mode.decode(), git_blob=oid.decode(), bytes=int(count))
     return records
 
+def registry_document(records):
+    return dict(schema="q151-exact-git-manifest-recovery-v1", owner_session=SESSION,
+        restore_script="scripts/restore_archived_run_manifests_4f20805d.py",
+        scope="Only old large run-manifest bodies from this engineering session; immutable Git objects retain every original byte.",
+        files=[records[name] for name in sorted(records)])
+
 def select(task, root, out):
     relative = task.relative_to(root).as_posix()
     source = git(root, "rev-parse", "HEAD").decode().strip()
@@ -44,7 +51,7 @@ def select(task, root, out):
     candidates = []
     for name, record in all_files.items():
         match = PATTERN.fullmatch(name)
-        if not match or int(match.group(1)) >= CUTOFF or record["mode"] != "100644" or record["bytes"] < 150000:
+        if not match or int(match.group(1)) >= CUTOFF or record["mode"] != "100644" or record["bytes"] < MIN_BODY_BYTES:
             continue
         data = (task/name).read_bytes()
         oid = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
@@ -59,12 +66,18 @@ def select(task, root, out):
         candidates.append(dict(path=name, bytes=len(data), sha256=digest(data), git_blob=oid,
                                source_commit=source, producer_script=script))
     candidates.sort(key=lambda row: (-row["bytes"], row["path"]))
+    registry_path = task/REGISTRY
+    existing = json.loads(registry_path.read_bytes()) if registry_path.exists() else dict(files=[])
+    recovery_records = {row["path"]: row for row in existing["files"]}
     selected, removed = [], 0
     for item in candidates:
         trial = selected + [item]
-        if len(dump(dict(files=trial))) > 90000:
+        next_records = dict(recovery_records)
+        next_records.setdefault(item["path"], item)
+        if len(dump(dict(files=trial))) > 90000 or len(dump(registry_document(next_records))) >= 98000:
             break
         selected = trial
+        recovery_records = next_records
         removed += item["bytes"]
         if total - removed <= 170000000:
             break
@@ -72,7 +85,7 @@ def select(task, root, out):
         source_commit=source, task=relative,
         root_README_git_blob=git(root, "rev-parse", "HEAD:README.md").decode().strip(),
         created_at_UTC=datetime.now(timezone.utc).isoformat(),
-        selection=dict(run_id_less_than=CUTOFF, minimum_body_bytes=150000,
+        selection=dict(run_id_less_than=CUTOFF, minimum_body_bytes=MIN_BODY_BYTES,
                        only_own_script_suffix=True, only_run_json=True),
         tracked_total_before_bytes=total, selected_body_bytes=removed,
         expected_total_without_registry_bytes=total-removed,
@@ -107,7 +120,7 @@ def apply(task, root, plan_path, status):
     for item in plan["files"]:
         name = item["path"]
         match = PATTERN.fullmatch(name)
-        if (not match or int(match.group(1)) >= CUTOFF or item["bytes"] < 150000
+        if (not match or int(match.group(1)) >= CUTOFF or item["bytes"] < MIN_BODY_BYTES
             or item["source_commit"] != plan["source_commit"]
             or not item["producer_script"].endswith(("_4f20805d.py", "_4f20805d.mjs"))):
             raise ValueError("Out-of-scope manifest selection")
@@ -124,10 +137,7 @@ def apply(task, root, plan_path, status):
             remove.append(relative + "/" + name)
             removed += item["bytes"]
         records.setdefault(name, item)
-    registry = dict(schema="q151-exact-git-manifest-recovery-v1", owner_session=SESSION,
-        restore_script="scripts/restore_archived_run_manifests_4f20805d.py",
-        scope="Only old large run-manifest bodies from this engineering session; immutable Git objects retain every original byte.",
-        files=[records[name] for name in sorted(records)])
+    registry = registry_document(records)
     encoded = dump(registry)
     if len(encoded) >= 100000:
         raise ValueError("Recovery index exceeded the small-text bound")
@@ -152,8 +162,14 @@ def apply(task, root, plan_path, status):
     new_doc = json.loads(updated)
     if any(new_doc.get(key) != value for key, value in old_doc.items() if key != SOURCE_KEY):
         raise ValueError("Unrelated source metadata changed")
-    if len(updated.encode()) >= 1000000:
-        raise ValueError("Source manifest needs a separate size-preserving update")
+    if len(updated.encode("utf-8")) >= 1000000:
+        # Preserve one top-level key per line for the existing exact-key merger.
+        updated = "{\n" + ",\n".join(
+            "  " + json.dumps(key, ensure_ascii=False) + ": " +
+            json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+            for key, value in new_doc.items()) + "\n}\n"
+        if json.loads(updated) != new_doc or len(updated.encode("utf-8")) >= 1000000:
+            raise ValueError("Source metadata cannot fit without changing its values")
     if remove:
         subprocess.check_call(["git", "rm", "--", *remove], cwd=root)
     registry_path.parent.mkdir(parents=True, exist_ok=True)
@@ -170,7 +186,8 @@ def apply(task, root, plan_path, status):
         registered_original_bodies=len(records), registry_bytes=len(encoded), registry_sha256=digest(encoded),
         staged_tree=staged, staged_directory_bytes_before_final_small_publication=after,
         existing_directory_limit_bytes=200000000, within_existing_limit=after < 200000000,
-        numerical_recomputations=0, source_manifest_original_values_preserved=True)))
+        numerical_recomputations=0, source_manifest_bytes=len(updated.encode("utf-8")),
+        source_manifest_original_values_preserved=True)))
     print(json.dumps(dict(removed_now=len(remove), staged_bytes=after, exact_recovery_records=len(records))))
 
 def main():
