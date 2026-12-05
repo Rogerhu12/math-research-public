@@ -1,0 +1,19 @@
+# The constant-height sections recover both registered hard ends and expose a large transverse bend
+
+Run [47490875237](https://github.com/Rogerhu12/math-research-public/actions/runs/47490875237), job 145583070930, built five complete finite spatial representatives of [the constant-height construction](../results/R939-five-moving-analytic-waists-admit-a-closed-family-with-two-constant-height-convex-rims-and-certified-horizontal-support-through-the-whole-bridge.md). The lower shared material end was the original native shoulder at arclength .418, and the upper end was the intrinsic spherical circle of radius $S\alpha$. Both open collars used the same material arclength scale 1.18 at every phase. Inside them, the physical cuts were at .445 on the shoulder and $H-Sh[1-\cos(\alpha/h+.005)]$ on the spindle. The latter cuts give five different intrinsic sets.
+
+At three radial stations and 197 independent angular labels, radial Hermite and angular primitive evaluation gave discrepancies at most $3.34\,10^{-14}$ in position and $1.154\,10^{-9}$ across the six position derivatives. The two end positions and registered tangents agreed with their original XYZ definitions to $3.00\,10^{-13}$ and $3.74\,10^{-12}$. The support field supplied its true first fundamental form and both actual principal curvatures directly in height and horizontal normal angle.
+
+| Phase | Initial peak curvature, second grid | Relative common tensor error | Minimum sectional radius of curvature | Signed ball depth, first sign | Antipodal diameter |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 79.35087 | 2.682104 | 0.099239 | 0.150444 | 3.549780 |
+| 0.25 | 110.52286 | 1.630975 | 0.168388 | 0.169396 | 3.362746 |
+| 0.5 | 122.32046 | 1.171668 | 0.257242 | 0.186187 | 3.338171 |
+| 0.75 | 123.25753 | 1.346163 | 0.367879 | 0.179343 | 3.297538 |
+| 1 | 70.44449 | 1.358305 | 0.371421 | 0.175631 | 3.300000 |
+
+The first grid gave maximum relative tensor error 2.647452 and maximum curvature 127.41098. The second grid gave 2.682104 and 123.25754. The short transition between the two endpoint supports supplied a genuine globally defined spatial surface with poor curvature and positive ball penetrations. This agrees with the scope of the existence proof, which supplied strict sectional support and left the free-ring curvature as an explicit hypothesis.
+
+The scientific block made 15 accepted working-grid updates. All five final coefficient arrays were saved. At the first final held-grid evaluation the sampler encountered a nonpositive support, radius, or registration determinant. The original guard raised one combined exception, so the receipt does not identify the failed component. Final held metrics for those corrected surfaces remain unverified. The finite difference probe took the first 170 points, all in the hard collar for its active columns, and returned zero in each phase. This provides no validation of free-ring derivatives.
+
+The native operator is [the height and normal-angle evaluator](../scripts/r939_recover_native_negative_shoulders_and_complete_spherical_spindles_on_true_horizontal_normal_angle_sections.py) at `8288cec93517892940b93bcefb00ac7b22c06ff3`. The [whole physical and material operator](../scripts/r939_vary_the_constant_height_support_and_both_material_coordinates_of_five_analytically_joined_polar_spheres.py) is `1189b480e2803b710f13296b93619cd289f84ff5`. The configuration is `dc074c30f928c86ca5ab944bf89e43afb076df29`, trigger `62be35c03c21b1729a9e89955b3b2e8e54d56ef8`. The interrupted scientific block took 99.61 seconds including imports. Artifact 15920800298 contains the initial two full sets of fields, tensors, five current coefficient arrays and partial summary, 17,674,678 bytes with SHA-256 `7592eaba99bca16d753e0f32b0122eb71ae464fd7259cbd47fb814fad7a6538e`; summary SHA-256 `39c19be70b1d205f13e02e37c71ec6eb0e3a9a0f2a5b2df800fc4946303708ba`.
