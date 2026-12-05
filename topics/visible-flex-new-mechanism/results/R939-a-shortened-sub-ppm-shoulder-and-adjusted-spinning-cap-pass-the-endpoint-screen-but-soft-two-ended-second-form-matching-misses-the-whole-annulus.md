@@ -40,7 +40,7 @@ Run 47566525379 (job 145819420591) took 18.490 seconds. Artifact 15951773669 (14
 
 ## Projecting the restored endpoint frames onto one Cartesian annulus
 
-The physical reconstruction used the repaired initial embedding as the reference. It kept the lower shoulder and upper marked disk on open collars. At each of the two times it first projected both target derivatives and all three covariant Hessian components onto one Cartesian field. The squared fitting residual decreased from $100.868$ to $74.275$ at half time and from $104.895$ to $77.211$ at terminal time. Each field then took fourteen accepted updates using the realized logarithmic Gram matrix, principal curvatures and signed normal-ball distances.
+The physical reconstruction used the repaired initial embedding as the reference. It kept the lower shoulder and upper marked disk on open collars. At each of the two times it first projected both target derivatives and all three covariant Hessian components onto one Cartesian field. The Euclidean norm of the fitting residual decreased from $100.868$ to $74.275$ at half time and from $104.895$ to $77.211$ at terminal time. Each field then took fourteen accepted updates using the realized logarithmic Gram matrix, principal curvatures and signed normal-ball distances.
 
 | Time | Held Gram spectrum, two donors | Held Gram spectrum after physical updates | Held signed curvatures after updates | Inward and outward maximum penetration |
 |---:|---:|---:|---:|---:|
