@@ -1,0 +1,31 @@
+{
+  "producer": "47419595031/1/D150-own-actual-zero-face45-and-original-outgoing-return-history/15906266130/fdab2b2251fc680215622a77c3025d9fa4e329c53be4d5c1c7442fe45dc5efa6",
+  "zip_bytes": 487724272,
+  "root": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/",
+  "run": {
+    "bytes": 160302,
+    "git": "aa3f02bbeb2b3aec9b573e651ab58571f38d912a"
+  },
+  "prior_csv": {
+    "p": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+    "sha": "b4e29b7c8baf21487d9eb9ec76870de9fcb62b54a807a2670c97e2a02922ac1e"
+  },
+  "members": {
+    "csv": [
+      "phase_history.csv",
+      "f07a12e63646692c13a3797c59a8ad4ea68abd6a580c462e4f69be961aa5ab94"
+    ],
+    "stop": [
+      "incomplete.json",
+      "75f57eca394dc256da277fb847a1a37fafbf3c6ecd4942e56fdff7755d792536"
+    ],
+    "progress": [
+      "points/cycle_042/progress.json",
+      "ba3b8fea5b83595f6f05db3d19d554da89bafcdf07321fe5488c92e8ba47fb53"
+    ],
+    "cache": [
+      "points/cycle_042/corrector_resume_cache.json",
+      "1698e112edf3a04362943808aac3f96f2dbaf89e1406e82a352b1f7b7f3b580f"
+    ]
+  }
+}
