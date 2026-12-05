@@ -207,7 +207,8 @@ def main():
             composed_path=args.out/"accepted-composed-nine-time-material-family.npz"
             np.savez_compressed(composed_path,times=times,knots=knots,angular=angular,entry_bound=entry,
                 coeff=np.concatenate((parent_family,accepted),axis=1),
-                frozen_physical_definition=definition,fixed_reference_definition=cfg["fixed_reference_definition"],
+                frozen_physical_definition=cfg.get("bare_physical_definition",definition),
+                parent_parameterized_definition=definition,fixed_reference_definition=cfg["fixed_reference_definition"],
                 composition_order="physical movie after layer0 after layer1 ...; newest layer acts first on input",
                 actual_trial_completed=True)
         state=dict(status="in_progress",counts=counts,models=history,world_restore_ns=restore_ns)
