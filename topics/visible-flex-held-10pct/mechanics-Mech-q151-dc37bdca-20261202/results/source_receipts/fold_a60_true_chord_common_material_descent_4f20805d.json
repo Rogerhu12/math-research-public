@@ -1,0 +1,162 @@
+{
+  "source": {
+    "root": "results/runs/47455070554/extension-1-fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5",
+    "source_commit": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+    "run": 47455070554,
+    "job": 145466387625,
+    "artifact": 15904754821,
+    "zip_bytes": 165239,
+    "zip_sha256": "dd886d3befc17105975739e599a273ba9af1d270797ea6250a1863b1f0e8f137",
+    "inputs": {
+      "run.json": "0fa0bf73c0db0c7816e2d5569aa7c77e15c02ff1dd85a88493610d0f51674d52",
+      "output/registered_chord_field.json": "ab7340fcbe6db082534c6a4b2fd3aa5882e21459bbeec71902bbc12ca8287098",
+      "output/exact_field_source.json": "9bff1ef3d096b2818a3ab6b79efeb642339e0cfefcf1cd61da8171b680a334e8",
+      "output/exact_field_material_work.json": "0ee5760f953051bf9e24d7357b92f30bb7542699304a004046ae42fd75306f3e",
+      "output/selection_execution.json": "97567abb87dce530184782e281b61226f467438e4e6e459e32d2fd8812b2e88f"
+    }
+  },
+  "original_single_chord_state": {
+    "x_sha256": "8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d",
+    "member": "states/8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d-82d42c8b52f3b8c6-b274d69d76ae.npz",
+    "npz_sha256": "6c3c05153f67f63403ae8e934e7d919f2a2521cbfb1b9f088682af6297db4eee",
+    "accepted_steps": 4,
+    "chord_coordinate": 0.16821778205495375
+  },
+  "field_producer": {
+    "archive_bytes": 1076576,
+    "entry_sha256": "c3d20c0b835df8f5b9cd2dc3d1139c69220a0fc2ad9dcddf28cdb27ba637927e",
+    "job_id": 144874575995,
+    "manifest_sha256": "e0420d0be72ab43829bc553575f9f0a04bb7676c39385252df03d044a09b8bf0",
+    "producer": "47283505948/1/fold-a60-K65-M9-actual-single-chord-fixed-h-C-G3-G5/15816911357/c22bba7fd9b9b5100eecd1968922cdf3de88fdca4527b046078feedf30297f3d",
+    "source_revision": "c20e2750b4680fd639f66c25c42c95d979553f14"
+  },
+  "control": {
+    "C_mm": 8.444160952020571,
+    "S_mm": 0,
+    "angle_deg": 60,
+    "h_mm": 0.008178520245601341
+  },
+  "physical_scope": {
+    "retained": 3720,
+    "tested_common_section": 3736,
+    "old_single_chord_section": 3713,
+    "added_material_labels_deg": [
+      5,
+      10,
+      20,
+      25,
+      35,
+      40,
+      50,
+      55,
+      65,
+      70,
+      80,
+      85,
+      95,
+      100,
+      110,
+      115,
+      125,
+      130,
+      140,
+      145,
+      155,
+      160,
+      170,
+      175
+    ],
+    "old_seed_labels_deg": [
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165
+    ],
+    "all_35_pass_on_native_and_independent_samples": false,
+    "complete_3745_rank_or_spectrum_evaluated": false
+  },
+  "sources": {
+    "G3": {
+      "source_npz_sha256": "74264545542e380b9865797caefd49c2e80afaf3eb6fd894c03a4c8ff5c4b270",
+      "source_gradient_sha256": "fd5561f6f2e98d44f8d60fb0bc1ec0cc656453e3cc17ef2198428b175c30dacf",
+      "source_blocks": 328,
+      "restored_source_blocks": 328,
+      "energy_J": 3.1807723110179876e-7,
+      "components_J": [
+        9.17121404481697e-10,
+        3.1716010969731706e-7
+      ],
+      "common_section_inf": 0.00009477557024988395,
+      "common_section_l2": 0.000219700834696831,
+      "retained_single_chord_projected_inf": 1.568972689923592e-9,
+      "archived_gradient_replay_max_abs": 1.2015336895405822e-13,
+      "minimum_area_ratio": 0.9999939735937022
+    },
+    "G5": {
+      "source_npz_sha256": "7940fcec1e8a1b8876e14754d8e5ddc7f91dad1d19d2bdd459fd3f2675f352b8",
+      "source_gradient_sha256": "e6533bef356a67c29b2484ea8b0f53fd5874da80fe26f7772e013daab08f3741",
+      "source_blocks": 556,
+      "restored_source_blocks": 0,
+      "energy_J": 3.180772310812892e-7,
+      "components_J": [
+        9.171212574087584e-10,
+        3.171601098238804e-7
+      ],
+      "common_section_inf": 0.00009477557123330942,
+      "common_section_l2": 0.00021970083568229233,
+      "retained_single_chord_projected_inf": 1.5608561260470824e-9,
+      "archived_gradient_replay_max_abs": 1.186797102796854e-13,
+      "minimum_area_ratio": 0.9999939734444474
+    }
+  },
+  "trial": {
+    "original_npz_sha256": "9a8a2def8b706e8c34b61d3e10b5c674d71cc2cdaaba7cb6ea0d0d89eea5f9f3",
+    "raw_direction_sha256": "23d28bc7d8983422cf2b0cf832a5211344866cf4ff7f35bea7b5cccc919591bb",
+    "index": 3724,
+    "natural_norm_squared": 0.9999999991744551,
+    "control_error_mm": 3.397282455352979e-14,
+    "gauge_error": 8.050449196161935e-12,
+    "work_G3": -0.00009477557024988416,
+    "work_G5_direct": -0.00009477557123330306,
+    "work_G5_adjoint": -0.0000947755712333092,
+    "error_scale": 7.981023611089433e-14,
+    "stationarity_limit": 0.00002,
+    "multiple_of_limit": 4.738778512494208,
+    "centered_difference": [
+      -0.0000947755713396471,
+      -0.00009477557125983687
+    ],
+    "measured_steps": [
+      {
+        "step": 0.0001,
+        "delta_energy_J": -4.509796788515721e-12,
+        "minimum_area_ratio": 0.9999938427401451
+      },
+      {
+        "step": -0.0001,
+        "delta_energy_J": 1.44453174794137e-11,
+        "minimum_area_ratio": 0.9999940117383158
+      },
+      {
+        "step": 0.00005,
+        "delta_energy_J": -3.4968384766617128e-12,
+        "minimum_area_ratio": 0.9999939084116153
+      },
+      {
+        "step": -0.00005,
+        "delta_energy_J": 5.980718649321975e-12,
+        "minimum_area_ratio": 0.9999940384060476
+      }
+    ]
+  },
+  "settled_finding": "The existing field has a feasible descent direction at the measured angle, thickness and amplitudes in the enlarged material space.",
+  "new_equilibrium_solved": false,
+  "new_critical_thickness_measured": false
+}
