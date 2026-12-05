@@ -1,0 +1,101 @@
+name: Larger amplitude opposite true polar roll
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-199e704e-counterroll.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: topics/visible-flex-larger-amplitude/computations
+        filter: blob:none
+        persist-credentials: false
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy==2.3.5 scipy==1.17.0 osqp==1.1.3 clarabel==0.11.1 mpmath==1.3.0
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47206025779'
+        artifact-ids: '15776480436'
+        path: ${{ runner.temp }}/archives/15776480436
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47233290736'
+        artifact-ids: '15788110867'
+        path: ${{ runner.temp }}/archives/15788110867
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47441876220'
+        artifact-ids: '15896947387'
+        path: ${{ runner.temp }}/archives/15896947387
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47455340038'
+        artifact-ids: '15903418946'
+        path: ${{ runner.temp }}/archives/15903418946
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47457643972'
+        artifact-ids: '15906213433'
+        path: ${{ runner.temp }}/archives/15906213433
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47462135764'
+        artifact-ids: '15908965704'
+        path: ${{ runner.temp }}/archives/15908965704
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47467668839'
+        artifact-ids: '15910807668'
+        path: ${{ runner.temp }}/archives/15910807668
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47476797397'
+        artifact-ids: '15913589850'
+        path: ${{ runner.temp }}/archives/15913589850
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47479330098'
+        artifact-ids: '15915213652'
+        path: ${{ runner.temp }}/archives/15915213652
+        merge-multiple: true
+    - run: python -u topics/visible-flex-larger-amplitude/computations/199e704e_construction_counterroll.py "$RUNNER_TEMP/archives" "$RUNNER_TEMP/counterroll"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: opposite-polar-roll-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/counterroll/identities.json
+          ${{ runner.temp }}/counterroll/counterroll.cpp
+          ${{ runner.temp }}/counterroll/counterroll.log
+          ${{ runner.temp }}/counterroll/packet.log
+          ${{ runner.temp }}/counterroll/physical.packet
+          ${{ runner.temp }}/counterroll/material.packet
