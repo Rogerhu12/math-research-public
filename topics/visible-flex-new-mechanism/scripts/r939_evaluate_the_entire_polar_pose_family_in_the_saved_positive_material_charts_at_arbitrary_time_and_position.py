@@ -3,6 +3,7 @@ from pathlib import Path
 
 import numpy as np
 
+import r939_transport_all_physical_donor_cloud_points_through_the_recorded_ambient_fields_and_measure_the_registered_spherical_disk_separately as donor
 import r939_positive_cylindrical_material_maps_and_exact_spectral_chain_rules_on_any_retained_true_two_jet as material
 import r939_restore_either_fresh_or_archived_full_material_jets_of_the_timed_oblique_strain_repairs_on_the_same_bounded_initial_sphere as previous
 import r939_rotate_the_whole_marked_spindle_cap_in_three_dimensions_about_its_translated_true_pole_and_differentiate_the_complete_annulus as spatial
@@ -43,7 +44,8 @@ class Movie:
 
     def hard(self,t):
         c,pose=self.parameters(t)
-        return spatial.hard(*self.parent.hard(t),c,**pose)
+        s=t**3*(10+t*(-15+6*t))
+        return spatial.hard(*donor.recover(self.parent,t,s),c,**pose)
 
     def eval(self,t,x,u,second=True):
         x,u=np.broadcast_arrays(np.asarray(x,dtype=float),np.asarray(u,dtype=float))
