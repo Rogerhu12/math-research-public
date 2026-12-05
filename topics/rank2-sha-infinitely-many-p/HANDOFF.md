@@ -73,8 +73,10 @@ global继续原五行同一正Gram及紧height，integral继续上述明确非�
 根README全部已读；每小时至少真实pull，每次比较根/题README，有变只读差异并执行。新数学计算沿交接用公开Actions；美元分隔；每条结论即推；非快进立即pull/rebase再推，不force、不改根LOG。凭据仅命令行。子代理显式 gpt-6.2-astra / ultra；保持专职global子代理，维护GAPS与量词审视。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实pull：2026-12-05 17:17 UTC，已读4e2cb294641335d1c5a56c65cbcda1acf90b44d7；两README diff空。
+公开真实pull：2026-12-05 17:46:07 UTC，已读753427545ba92ea2ab9621ace954b2afac30d293；根/题规则无新变化（本会话状态登记已读）。
 私库真实pull：2026-12-05 17:17 UTC，已读80dbacc32c0a97207aac171f2f008635dc92e30f；根README diff空。
 <!-- END_NATIVE_RECEIPTS -->
 
-本会话接续分工：global维护主量词和有限族入口；projective预算核同一明确非零B6/B30矩阵的完整global成本；arithmetic推进完整C_q或固定有限族的独立算术输入；主代理推进原单factorial五行/双固定有理门的高度问题。主目标未完成。
+## 本会话新进展
+
+[R1147](results/R1147-the-full-height-and-ordinary-budget-of-the-original-projective-matrix.md) 给同一非零整数的完整高度：任意不等块 $r+e=s$，$\log|Q|=((B/2)\sum n+Bre)\log s+O(s^2)$。已证ordinary项仅 $C_Bre\log s+O(s^2)$，现有整格/标签族最优仍缺 $\tfrac32s^2\log s$，而whole坏增量是 $O(s\log s)$；不把它当整个方法不可能定理。继续实际primitive整格和原entire/Hankel；global保持主量词及来源核查，arithmetic从全$C_q$转真实Manin关系。私QUEUE本地登记已commit，首次同步timeout/进程−9后改sparse-index并重试；公开登记经过非快进rebase循环已成功2383b98339fc2238e47540272ecb5b986d36e6b1。

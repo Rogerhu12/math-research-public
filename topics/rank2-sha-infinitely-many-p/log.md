@@ -30,3 +30,5 @@
 2026-12-05（Asia/Taipei）｜同轮续：370cc0b正固定壳reference、b282746整数shift、d0ddca0双原Taylor块的same-matrix薄谱及最优分离清分母、0ae0a01纯二维完整原门均根全文核。157eaaa/显示修复8418f2a给B6/B30每连续窗真实非零，并在同一D上兼容双alternants、ordinary包差、whole坏T_n四位；根逐段核two-source period、Laplace正性、nested差幺模、nonunit两端及Newton损失，且直接核Montgomery–Vaughan Cor11.19。B6 ordinary3/4与conditional6的两主量已付，仍须全global费用。邻题新R28/R29、旧2611.09192范围已核对接续入口，未把其未证seed当结论。05:08两库真实pull仍502、API根/题README hashes不变；成功读点未伪造，持续重试。GAPS及H按大小规则先逐字归档。
 
 2026-12-06（Asia/Taipei；2026-12-05 17:17 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜部分克隆/实际pull两库，读两根README和本题README/HANDOFF/open/GAPS及最新log/notes入口；规则diff空。私库首次clone超时后浅fetch恢复。私库QUEUE与本题状态登记新会话，原交接逐字存档；专职global和两局部代理并行接续完整projective预算、C_q/有限族算术及原五行高度，不重做已登记门。
+
+2026-12-06（Asia/Taipei；17:35 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1147完整计算原同一非零projective整数的global高度、不等块ordinary预算与最优首阶差；根逐式核查，未把保底估值当实际值。公开登记在五次非快进后rebase/push成功2383b98339；private真实pull超时/−9后已改sparse-index，持续重试。继续真实原源和全C_q算术。

@@ -2,6 +2,10 @@
 
 [截至 R1099 的完整索引](results-before-R1100-20261204.md)，逐字保留全部相对链接和旧档链。
 
+## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
+
+- **R1147（已证明）**：[同一个原 projective 整数的完整高度与不等块预算](results/R1147-the-full-height-and-ordinary-budget-of-the-original-projective-matrix.md)。实际 inert-Hasse 清分母后，任意两块 $r+e=s$ 有 $\log|Q|=((B/2)\sum n+Bre)\log s+O(s^2)$；已证 ordinary 保底为 $C_Bre\log s+O(s^2)$，真坏额外仅 $2C_Bs\log s+O(s)$。在这些标签、分离格及既有有限处估计内最优仍缺 $\tfrac32s^2\log s$；不排其它真实整除。
+
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
 - **R1146（已证明）**：[原分支常数向量有精确 $71/35$ 共同分母增长率](results/R1146-the-original-branch-constant-vector-has-denominator-growth-71-over-35.md)。令 $W_j=(2j-1)(1/6)_j/(1/2)_j\,f_j$，实际 $-P_m/(1-z)$ 的常数为 $c_m=(3/4)\sum_{j\le m}W_j$；完整向量共同分母满足 $\log\operatorname{den}(c_0,\ldots,c_L)=(71/35)L+o(L)$。split 首分母和 inert 的两层贡献、短递推补偿及3处潜好半径的精确抵消均已付。未证明个别常数非零或无穷原成功素数。
