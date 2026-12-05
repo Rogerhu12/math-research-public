@@ -13,7 +13,7 @@ def smooth(t):return t**3*(10-15*t+6*t*t)
 
 
 class RuledEnd(prev.donor.straight.Taper):
-    def __init__(self,phase,saved):
+    def __init__(self,phase,saved,label_factor=1.):
         self.cp=prev.donor.donor(phase);self.width=.004;self.flat=.20
         if saved is None:
             sh=prev.donor.Shell(phase,384,24,self.width)
@@ -23,8 +23,8 @@ class RuledEnd(prev.donor.straight.Taper):
         ell=q[:,0]/p;m=q[:,1]/p**2;beta=m/ell
         S=prev.donor.straight.Series
         self.base=S(np.column_stack((q[:,2:14],beta,ell)));self.bspec=S(beta)
-        self.phase=phase*np.pi/2
-        cs,sn=np.cos(-self.phase),np.sin(-self.phase)
+        beta=phase*np.pi/2;self.phase=label_factor*beta
+        cs,sn=np.cos(-beta),np.sin(-beta)
         self.R=np.asarray(((cs,-sn,0.),(sn,cs,0.),(0.,0.,1.)))
         self.shift=.18-.38*smooth(phase)
 
