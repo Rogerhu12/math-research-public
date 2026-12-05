@@ -511,3 +511,11 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 完整证明及两套可执行证书：[233原实例](results/R43-supplement-the-two-actual-principal-digits-and-hankel-ranks-at-233.md)。原P232 mod233³分别9934887=233²·183、2497294=233²·46；P464余数2985895、7437593。两D_d与X⁵⁸−9的resultant模233为36、164，原233×233整数Hankel均rank232。独立全54056个unit words给θ模233恰阶4（未归一第4读数141、89），两原s都0；两权组合又给v233(M′)=1、特征零ord_Tθ=2。根端复跑全部多项式Hurwitz及原旧字遍历，original另从norm-d原字核P232。此例排除从模p首位0直接推普通Hankel额外亏秩；不反驳更强的M′=0特征零前件，不充当无限量词结论。
 
 根端两套实际运行结果与文件期望逐项相同。
+
+## 2026-12-05 09:06:05 UTC：R45原环带与整dilation全证
+
+## R45：全部原annuli与整函数dilation primitives
+
+完整证明：[原环带与整Y](results/R45-original-annular-measures-and-integral-entire-dilation-primitives.md)。μ_d|pZp=ε_d/barπ [π/barπ]_*μ_d，ε_d=(p/d)，每annulus是unit层的明确单位倍/缩放副本，所有中心球质量0。固定entire Y_(b,r,d)=Σ_(k≥r)binom(k−1,r−1)P_d(z/b^k)，第m导数P_d^(m)/(b^m−1)^r；若b真生成Zp×，则Y(z_E(t))∈Zp[[t]] iff原M_d∈T^r W[[T]]。r1无条件；usual primary无限的真实特征零前件给r2。环层商质量可非零，拼接Ση_j(f−f(0))与整体质量0完整付统一有界性。复增长≤C_d|z|⁴(b⁴−1)^−r exp(c_d|z|²/b^(2r))，无需清Robert极点；生成元条件及跨位b^m−1成本保留。
+
+根端全文核Gaussian水平任意clopen测试、old符号、外积消去、所有中心球、tame分解、商拼接、正矩唯一性及complex收敛；重读R32 integral regulator全稿确认δ=通常Sha余秩及原特征零比较。
