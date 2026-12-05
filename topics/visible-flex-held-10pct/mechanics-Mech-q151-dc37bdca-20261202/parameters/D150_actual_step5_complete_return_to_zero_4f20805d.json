@@ -1,0 +1,32 @@
+{
+  "h_mm": 0.6,
+  "step_deg": 5,
+  "scale": 0.8268001397202,
+  "root": "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/",
+  "producer": "47462810417/1/D150-return150-actual-iteration11-zero-face-history/15917962153/3bc03506b9a621fdb4a142052f9bcf18c26fc98534abab452f53249450553382",
+  "source_commit": "2b25ae5500b51091bf042d45358a9d6862747fe4",
+  "receipt_commit": "ce095959a45e2c84637e953d1b835453ee62eb93",
+  "zip_bytes": 421887025,
+  "manifest": {
+    "bytes": 272043,
+    "git_sha1": "180751ecc1394b8ec781238726c861d27c5d04d2"
+  },
+  "prior_csv": {
+    "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history.csv",
+    "sha256": "f07a12e63646692c13a3797c59a8ad4ea68abd6a580c462e4f69be961aa5ab94"
+  },
+  "members": {
+    "csv": {
+      "path": "phase_history.csv",
+      "sha256": "3b401b384825f3fbce1e706fc9df041762974bdb02ca6948c8804362ce20eb0b"
+    },
+    "identity": {
+      "path": "history_identity.json",
+      "sha256": "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b"
+    },
+    "progress": {
+      "path": "points/cycle_072/progress.json",
+      "sha256": "19ebfe3fd31c92c0427ac3450ac1acb238a88e9c0f03a90857240010a4194fee"
+    }
+  }
+}
