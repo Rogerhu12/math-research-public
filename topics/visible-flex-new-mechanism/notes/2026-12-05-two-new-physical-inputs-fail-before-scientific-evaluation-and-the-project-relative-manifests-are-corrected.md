@@ -1,0 +1,5 @@
+# 两个新输入在科学求值前的路径故障及修复
+
+47467750669/J145508658799于2026-12-05 02:37:55 UTC在源文件存在性/哈希检查阶段失败。依赖清单把完整仓库路径再次接到PROJECT，实际请求topics/visible-flex-new-mechanism/topics/visible-flex-new-mechanism/scripts/r939_control_actual_principal_bends_and_boundary_obstructions_with_complete_first_and_second_jet_world_steps.py。首新入口尚未运行，没有summary、科学回执或数值工件；源检查前已成功恢复父工件，但没有重解或新求值。
+
+47468608951使用同一错误基入口路径，故其原排队/启动不视为已付新物理输入。两份清单已统一为相对于PROJECT的scripts/...，两份sparse-checkout也去掉重复前缀。只修源定位，不改科学配置、既有物体或目标。修复后的配置单独推送触发新运行；不能把失败运行登记为新方向或新结论。后继运行仍逐一核24/23个源blob，真实计算回执另记。
