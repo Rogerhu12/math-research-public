@@ -7,7 +7,7 @@ if(!(guardRadius>=0&&guardP-guardRadius>=-.2&&guardP+guardRadius<=0))throw Error
 const angles=[.025787485927693726,-.01396476898176856,-.009436620122505223,-.004508596104744795,-.0004251855697270804,.002526516656604447,.0006175430231490779];
 const c0=2/3-.0000993993685275221;
 const pi=Math.PI,abs=Math.abs,max=Math.max,min=Math.min;
-function outward(x){return Math.abs(x)*(1+8*Number.EPSILON)+1e-300;}
+function outward(x){return Math.abs(x)*(1+5e-12)+1e-285;}
 function norm(a){let s=0;for(const x of a)s+=abs(x);return outward(s/(1-a.length*Number.EPSILON));}
 function maxabs(a){let s=0;for (const x of a)s=max(s,abs(x));return s;}
 const tw=new Map();
@@ -221,7 +221,7 @@ function checkFirst({L,R,P,Q,clock,N,M,t,h,c,fe1}){
  }
  const pair=(v,e)=>v.map((x,j)=>[x,e[j]]);
  const val=ledger(pair(W,zerr),pair(tw,terr),pair(fc,fc.map(a=>outward(150*eps*Math.log2(N)*a))),pair(rad,em));
- const pol=ledger(W.map(fixed),tw.map(fixed),fc.map(fixed),pair(rad,rad.map(()=>prodTail)));
+ const pol=ledger(W.map((v,i)=>fixed(outward(v+zerr[i]))),tw.map((v,i)=>fixed(outward(v+terr[i]))),fc.map(fixed),pair(rad,rad.map(()=>prodTail)));
  const factor=outward(1/((1-.5*(Math.PI*(4*M+7)/N+1e-12)**2)*(1-.5*(33*Math.PI/(2*nt)+1e-12)**2)));
  const geomfactor=outward(1/((1-.5*(Math.PI*M/N+1e-12)**2)*(1-.5*(3*Math.PI/(2*nt)+1e-12)**2)));
  const HH=H.map((x,i)=>outward(geomfactor*(x+zerr[i]))),f=.65,fm=f-clock.FErr;
@@ -229,7 +229,7 @@ function checkFirst({L,R,P,Q,clock,N,M,t,h,c,fe1}){
  const zeroResidual=[];
  const residual=raw.map((s,k)=>{
    const bb=s.map((v,i)=>outward(factor*(v+val[k][i][1]+pol[k][i][1])+pol[k][i][1]));
-   const lu=val[k][2][0],lur=val[k][3][0];zeroResidual.push(outward(bb[0]/fm+lu*ip0));
+   const lu=outward(val[k][2][0]+val[k][2][1]),lur=outward(val[k][3][0]+val[k][3][1]);zeroResidual.push(outward(bb[0]/fm+lu*ip0));
    return outward((bb[1]/fm+bb[0]*fc[1]/fm**2+lur*ip0+lu*ip1)/f);
  });
  const H0=[HH[0],HH[2]/f,HH[4]/f**2+HH[2]*(fc[1]+fe1)/f**3].map(outward);
