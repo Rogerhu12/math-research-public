@@ -33,7 +33,7 @@
 
 五个实际受持场已在同材料、同自然面积权重下直接比较规定相位 −θ 与最接近的等距相位。用解析位置代替原256角插值，原RMS变化至多2.23×10⁻¹⁵ mm。捏端旋转量与最接近的瓣相位可分别查表。[实际位置与相位](../../results/contact_five_actual_material_positions_direct_isometry_4f20805d.json)
 
-H150/.6 mm软指、下极自由去270°，从独立635维受持场分别松腰和松极。松腰的633维终态与近零最佳方位参考族位置RMS相差7.80×10⁻⁷ mm。松极后受压驻点含两个负方向；沿最低曲率的正负扰动均脱离双指，开口与压力积分归零，幅比恢复至1附近。受持峰的完整顺序履历仍按上表记录。[两个真实释放分支](../../results/H060_soft_free_270_actual635_waist_and_polar_releases_4f20805d.json)
+H150/.6 mm软指、下极自由去270°，从独立635维受持场分别松腰和松极。松腰的633维终态与近零最佳方位参考族位置RMS相差7.80×10⁻⁷ mm。松极后受压驻点含两个负方向；沿最低曲率的正负扰动均脱离双指，开口与压力积分归零，幅比恢复至1附近。受持峰的完整顺序履历仍按上表记录。[两个真实释放分支](../../results/H060_soft_free_270_actual635_waist_and_polar_releases_4f20805d.json) 同厚软指／同步返90°单独松腰也回到自然幅比.999999973，632维本点谱正；该握法松极仍须依据自身释放场。[同步松腰](../../results/H060_soft_sync_return90_actual634_waist_release_4f20805d.json)
 
 ## 1 自然A的固定方位缩瓣
 
@@ -69,7 +69,7 @@ H150规定等距族的参考弯垒为 $B=0.168745121242193(h/0.6\,{\rm mm})^3$ J
 
 30°、厚.00365 mm的三个4648维截面在幅5.41537、6.76198、8.10860 mm处分别得G5反力+0.10203、−0.16219、+0.19133 µN。两源反力与各场线性余力传播区间均保留三个符号。各点分别从其同幅原场降厚，左鞍和右井仍待沿同一支分别接出实际反力根。[实测三截面](../../results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/fixed_sections.json)
 
-45°、厚.00285 mm时，三个正定截面在幅5.03293、7.45684、8.26481 mm的G5放松反力为+.68560、−.13847、+.11976 µN。两源及余力传播估计均保留符号。各点从自己的同幅场降厚；两区间尚需在同厚度连续接出两根，才能求势垒。[实截面与余力估计](../../results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json)
+45°、厚.00285 mm时，三个正定截面在幅5.03293、7.45684、8.26481 mm的G5放松反力为+.68560、−.13847、+.11976 µN。两源及余力传播估计均保留符号。各点从自己的同幅场降厚。现从中间场实接右井至8.07642 mm，G5径向刚度+.49876 µN/mm，左鞍及势垒仍待测。[连接右井](../../results/source_receipts/a45_h00285_connected_near_full_minimum_4f20805d.json) [实截面与余力估计](../../results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json)
 
 ## 5 原报告的边界名称
 
