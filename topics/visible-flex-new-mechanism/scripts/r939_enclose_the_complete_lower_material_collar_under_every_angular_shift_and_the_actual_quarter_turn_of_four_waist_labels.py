@@ -122,7 +122,7 @@ def nodal_probe(w,i,stop,target):
     low=np.maximum(0,np.maximum(trace.l,-trace.h))
     upper=UP(trace.absup()+radial.h);lower=DOWN(low+radial.l)
     j=int(np.argmax(lower))
-    return dict(points=nn,radial_index=i,worst_material_angle=j,strict_lower=float(lower[j]),all_nodes_upper=float(upper.max()))
+    return dict(points=nn,radial_index=int(i),worst_material_angle=j,strict_lower=float(lower[j]),all_nodes_upper=float(upper.max()))
 
 
 def main():
@@ -133,6 +133,8 @@ def main():
         w=SimpleNamespace(table=table,grid=data['native_rad'],angle=data['native_grid'],count=table.shape[1])
     start=time.perf_counter();r=exact_waist(w);stop=float(m['domain_lower_material'])
     if abs(stop-.045)>1e-12:raise ValueError('Wrong retained lower material collar')
+    print('REGISTERED_LOWER_PHASE_WAIST',json.dumps(r),flush=True)
+    (out/'exact-four-waist-labels.json').write_text(json.dumps(r))
     targets=quarter_targets(w)
     data=[];nodes=[];area=I(0)
     for i in np.flatnonzero(w.grid[:-1]<stop):
@@ -161,6 +163,8 @@ def main():
         data.append(dict(interval=[float(w.grid[i]),min(stop,float(w.grid[i+1]))],
                          azimuth_cells=w.count,normalized_spectral_upper=upper,passes=upper<=1e-6))
         nodes.append(nodal_probe(w,i,stop,targets))
+        with (out/'native-phase-radial-cells.jsonl').open('a') as handle:
+            handle.write(json.dumps(dict(cell=data[-1],nodes=nodes[-1]))+'\n')
     report=dict(seconds=time.perf_counter()-start,native_shape=list(w.table.shape),material_upper=stop,
         exact_target_cells_evaluated=True,marked_waist=r,lower_native_half_collar_area=[float(area.l),float(area.h)],
         quarter_turn_node_checks=nodes,all_phase_whole_cells=data,whole_cells=sum(x['azimuth_cells'] for x in data),
