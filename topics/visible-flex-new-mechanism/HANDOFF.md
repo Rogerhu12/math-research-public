@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 13:18 UTC。** 全题标准前持续，每结论即推；子项后接open。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 13:28 UTC。** 全题标准前持续，每结论即推；子项后接open。
 
 ## 同步、授权、完成标准
 
@@ -14,9 +14,8 @@
 
 ## A. root：九实体完整材料在跑，质量场已正式
 
-**47522749133/J145682478738正在科学段**，trigger254d9eb820dadcf68c5170ca15ff9e86d474ac2d；源码 **e8d3b49a6230b5753c966b87112369b57d4c531f**（r939_register_nine_saved_actual_rolling_surfaces_by_full_positive_two_coordinate_spline_layers_without_changing_their_images.py），cfg **53e202a739360496cd138185dfba1b5e236c2d76**。固定475206 A实际初I0，9体、3全2D cubic层、每20轮；18原W6与9镜恢复，0旧54根/物LP。两工作17×25、23×32各加10端列；独31×47、41×59。8点/体只审新cached Body接口；全部新实际六迹按输入hash保存，禁止下一批重算。Fraction全域坐标证仅证地图，非物理reach/g。
-**后继最大谱误差LP核已提交、尚未运行**：r939_build_spectral_support_planes_for_true_full_material_refinement_on_retained_two_jets.py，19b264c1/**b7aadadf546cfb643f243b9a9971558415ba9691**。真实T/acc组两移动特征射线+四交叉射线，对新材料层线性Chebyshev支撑；仅实际完整Gram验收。capture保存整矩阵，求解失败不重几何。待475227实际返回后才定新输入/工件，不把线性模型当下降。
-旧475154完整材料证/12层已由exact复用(a928c11e/c18fb3ea)，旧351六迹不可重算；新A只沿用方法。
+**47522749133/J145682478738已完成但独网失败**，trigger254d9eb820dadcf68c5170ca15ff9e86d474ac2d；源码 **e8d3b49a6230b5753c966b87112369b57d4c531f**（r939_register_nine_saved_actual_rolling_surfaces_by_full_positive_two_coordinate_spline_layers_without_changing_their_images.py），cfg **53e202a739360496cd138185dfba1b5e236c2d76**。固定475206 A实际初I0，9体、3全2D cubic层、每20轮；18原W6与9镜恢复，0旧54根/物LP。两工作17×25、23×32各加10端列；独31×47、41×59。8点/体只审新cached Body接口；全部新实际六迹按输入hash保存，禁止下一批重算。Fraction全域坐标证仅证地图，非物理reach/g。
+**后继最大谱误差LP核已提交、尚未运行**：r939_build_spectral_support_planes_for_true_full_material_refinement_on_retained_two_jets.py，19b264c1/**b7aadadf546cfb643f243b9a9971558415ba9691**。真实T/acc组两移动特征射线+四交叉射线，对新材料层线性Chebyshev支撑；仅实际完整Gram验收。capture保存整矩阵，求解失败不重几何。47522724层/480迭代工作峰2.3885→.9397，但独网3.2742/4.9819（原2.3404/2.3648），不接受全域改善；575六迹/1004876点全保art15934722811，完整正式见results新增。不把线性模型当下降。
 
 [47521062019正质量与全应力](notes/2026-12-05-47521062019-positive-mass-and-harmonic-products-detect-the-area-density-gap-of-the-repaired-physical-spindles-and-retain-their-normal-stresses.md) **5e99afd4/639cfa75**：J145677301669，4新µ1原+4Hdiv对偶+4零迹Poisson，0重旧PDE/物点/物步。细10迹比 **1.05072328**，反1.03602912；上端任意重标不变6维 **1.03120890**；调和质量谱[.92120297,1.08716430]。
 科学10.749151603s；所有Q、2Q:II、height协向量及势/流/伴随art **15933221430/147375166B/SHA7591294f634a1aac63e039f7ccd733ee66820bb9132f68612f3f30fbf09c52f2**。入口ed42aa126692add5d4222a707828a20b9bd3f64e、core63662c40、cfg0a1f3092。只属475189初/末，无有向积分；条件ε .02473434/.04943843非已证排除。
