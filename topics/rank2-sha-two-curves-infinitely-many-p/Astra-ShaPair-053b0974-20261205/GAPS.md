@@ -191,3 +191,8 @@ $\mathcal P_d$ 是原固定负母微分的unit x⁻¹ Mellin，非任意Coleman�
 ## R91 scalar与半权图已经排除
 
 该图的A-analytic失败来自同一原forcing Φ₀²f（或半权Φ₀f）的实际首非整系数，不依赖Sha。全去权谱超越也是无条件，不能当成功。其惯首壳极由原Z₁决定；prime-dependent tame参数系数不可偷换成fixed Taylor行。后续真差分消残数需另核是否也消耗了ordinary bad原T²增益。
+
+
+## R91 的裸symbol已有真阶乘费用
+
+E-split处的实际symbol prefix max不能凭density或逐n heights压成exp(O(H))，已证总费用≳HlogH并可在p>H仍出现。完整K的分子b^-可能抵消；后续若用分母界，必须核原系数而非把裸symbol下界直接搬过去。

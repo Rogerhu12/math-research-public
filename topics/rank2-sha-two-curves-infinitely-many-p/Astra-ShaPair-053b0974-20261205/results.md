@@ -191,3 +191,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R91 补篇 — 真实图的算术障碍、全去权谱及原首壳留数
 
 [完整证明](results/R91-supplement-the-arithmetic-graph-and-full-weight-normalization.md)。Bost–Chambert-Loir的A-analytic图条件不能由radius替代：同一scalar K和half-weight图在每个大Gaussian惰p的size≤p^-1/(p+r)，无条件不满足。全去权K/J′仍超越：真实四prime spherical谱在零附近密度正，D^-2的L²范数发散。其首壳真留数为−Z₁/[(logg)²Q(0)²]，Z₁≡−(p+2)b²[y^(2p+2)]J/[2(p+1)] modp³；a₂跨p非零未知。给同一代数坐标的真实common-denominator Hankel充分阈值avg logR≤3C/2，当前未达矛盾。
+
+
+### R91 补篇 — 固定四向symbol自身的阶乘级分母
+
+[完整证明](results/R91-supplement-factorial-cost-of-the-fixed-four-direction-symbol.md)。在E完全split的places，A(H)=Σ max_{n≤H}vD(n)logNw满足HlogH≪A(H)≪H²。用Evertse fixed-place估计、Corvaja–Zannier真number-field gcd及五次出现的p₀-adic Vandermonde行列式，保同一prefix最大值；若p≤H费用仅O(HlogH)，p>H自身仍≳HlogH。只属1/D(n)，原b^-分子可抵消，绝未宣称K真实单列已有该下界。

@@ -294,3 +294,8 @@ R90完整稿native第一次push遇并发新main，立即pull --rebase后成功90
 ### 2026-12-05 19:30 UTC — R91真实图全文独核
 
 literature完整f5eed9956b4d8d96ac4b2f8dd941ae3c50d48eb8经根/global独立全文审核。根回核BCL Prop3.5/Def3.7及Th6.1/7.9的原前件；逐式查true四prime-local球函数、Petersson direct limit含noncongruence、全去权谱发散、tame y参数/G-unit壳界、Z₁精确harmonic式和原pole系数、Kronecker递推与同一Hankel各行真实分母。R91主篇已2900e7b2c40aba0ccb4cf7fc762e59482ddf91f4；#85评论7444005800，未把API读当native pull。
+
+
+### 2026-12-05 19:31 UTC — 固定symbol下界逐式独审
+
+根全文审global源53b80e79c3da887485f681f7224026bd612232fb；亲读CZ作者v2 Prop2(2.8)的number-field S-unit、全places及有限依赖子群例外，另核Evertse移除单个正线性项、p₀≥17双Vandermonde商的factorial界、五出现区间计数、真实prefix最大值和p>H补论。scope仅symbol，本来分子可能取消。真实图补篇已342d2af7c2239dbd24f11840946227cb83c51579。
