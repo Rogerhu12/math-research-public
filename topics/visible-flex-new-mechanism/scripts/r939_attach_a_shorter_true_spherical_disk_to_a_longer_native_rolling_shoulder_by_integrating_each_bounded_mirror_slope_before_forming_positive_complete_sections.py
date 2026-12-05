@@ -34,6 +34,23 @@ class MirrorPrimitive:
         self.prefix=np.vstack((np.zeros(2),np.cumsum(inc,axis=0)))
         self.closure=self.end-self.start-self.prefix[-1]
         if max(abs(self.closure))>3e-10:raise ArithmeticError('Two independent Gauss orders disagree on the total mirror displacement')
+    @classmethod
+    def from_archive(cls,p,archive):
+        # All controls and cell integrals come from the formally recorded mirror file.
+        self=cls.__new__(cls)
+        lo,hi=archive['z']
+        if max(abs(np.array([p.lo-lo,p.hi-hi])))>2e-13:
+            raise ValueError('Archived physical mirror cuts do not belong to these two donors')
+        self.lo=lo;self.length=hi-lo;self.co=archive['q'];self.theta=archive['t']
+        self.prefix=archive['moment'];self.closure=archive['correction'];self.cells=len(self.prefix)-1
+        if self.prefix.shape!=(97,2) or self.co.shape[1]!=2:raise ValueError('Invalid mirror coefficient archive')
+        u=np.array([0.,np.pi/2]);self.start=p.left.section(np.full(2,lo),u)[0]
+        self.end=p.right.section(np.full(2,hi),u)[0]
+        if np.max(abs(self.start+self.prefix[-1]+self.closure-self.end))>2e-12:
+            raise ValueError('Reconstructed displacement does not reach the archived true upper rim')
+        self.Q=BPoly(self.co[:,None,:],np.array([0.,1.]));self.dQ=self.Q.derivative()
+        self.nodes,self.weights=leggauss(18)
+        return self
     def eval(self,z):
         x=np.clip((z-self.lo)/self.length,0.,1.);i=np.minimum((x*self.cells).astype(int),self.cells-1)
         start=i/self.cells;span=x-start;T=start[:,None]+(.5*span[:,None])*(1+self.nodes)
@@ -51,15 +68,16 @@ def actual_disk(body,q):
     return body
 
 class Body(prior.Body):
-    def __init__(self,truebody,opts,time,setting,left):
+    def __init__(self,truebody,opts,time,setting,left,cached=None):
         r=setting['r'];self.r=r;self.time=time;self.settings=setting;self.body=truebody;self.left=left
         self.receiver=polar.Uniform(truebody.S,truebody.h,truebody.H,.83)
         self.right=polar.Uniform(truebody.S,truebody.h,truebody.H,.83,rolling=r)
         self.zl=setting['lower'];self.zr=self.receiver.O+(truebody.S*truebody.h-r)*np.cos(truebody.q/truebody.h+.006)-.003
         self.stop=[setting['left_stop'],min(setting['right_stop'],.52*(self.zr-self.right.O))]
         if self.zl+self.stop[0]/2>.211:raise ArithmeticError('Native donor would leave its certified inner-height interval')
-        self.axes_curve=MirrorPrimitive(SimpleNamespace(lo=self.zl,hi=self.zr,left=self.left,right=self.right),
-                      setting['degree'],setting['rate']/(2*r),setting['negative'],setting['limit'])
+        problem=SimpleNamespace(lo=self.zl,hi=self.zr,left=self.left,right=self.right)
+        self.axes_curve=(MirrorPrimitive(problem,setting['degree'],setting['rate']/(2*r),setting['negative'],setting['limit'])
+                         if cached is None else MirrorPrimitive.from_archive(problem,cached))
         self.disk=prior.Disk()
     def axes(self,z):
         zs,ind=np.unique(z,return_inverse=True);h,p,k=self.axes_curve.eval(zs)
