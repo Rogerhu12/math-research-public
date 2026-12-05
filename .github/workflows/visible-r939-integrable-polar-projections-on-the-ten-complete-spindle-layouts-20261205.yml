@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/visible-r939-integrable-polar-projections-on-the-ten-complete-spindle-layouts-20261205.yml'
-      - 'topics/visible-flex-new-mechanism/computations/registered-spindle-integrable-polar-differentials-and-opposed-ball-exchange-on-a-fixed-true-middle-metric-20261205'
+      - 'topics/visible-flex-new-mechanism/computations/registered-spindle-integrable-polar-differentials-and-opposed-ball-exchange-on-a-fixed-true-middle-metric-20261205.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 110
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/registered-spindle-integrable-polar-differentials-and-opposed-ball-exchange-on-a-fixed-true-middle-metric-20261205
+      CFG: computations/registered-spindle-integrable-polar-differentials-and-opposed-ball-exchange-on-a-fixed-true-middle-metric-20261205.json
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
@@ -36,7 +36,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r939_spread_the_physical_radial_curvature_correction_over_a_whole_spindle_sector_at_the_old_and_new_focal_witnesses.py
             /topics/visible-flex-new-mechanism/scripts/r939_fit_integrable_spatial_differentials_to_both_singular_value_bounds_of_the_true_middle_spindle_metric.py
             /topics/visible-flex-new-mechanism/scripts/r939_recover_ten_complete_spindle_worlds_and_test_integrable_polar_projections_with_the_actual_curvature_and_normal_balls.py
-            /topics/visible-flex-new-mechanism/computations/registered-spindle-integrable-polar-differentials-and-opposed-ball-exchange-on-a-fixed-true-middle-metric-20261205
+            /topics/visible-flex-new-mechanism/computations/registered-spindle-integrable-polar-differentials-and-opposed-ball-exchange-on-a-fixed-true-middle-metric-20261205.json
       - name: Check both complete archived inputs before assembling any physical direction
         env:
           GH_TOKEN: ${{ github.token }}
