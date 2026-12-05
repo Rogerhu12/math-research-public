@@ -1,0 +1,8 @@
+{
+  "source_commit": "b9350fd9a29f355b54b3e68e0ebaf27a3a89e38f",
+  "retained_current_manifest": "results/runs/47516201494/extension-1-contact-H060-fixed80-4197-resume-registered-G5-4096-trial-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 90253,
+  "tracked_directory_before_bytes": 199583876,
+  "registry_sha256": "7fc35309efe3aee98be04855b9f6f26460f4b4e54ce9751dbcb2fa2162fb84a0"
+}
