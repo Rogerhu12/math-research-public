@@ -59,3 +59,5 @@
 - [R29](results/R29-squarefree-horizontal-conductors-and-the-rank-one-quadratic-initial-form.md)（已证明，中间结果）：所有原regular辅助素数的squarefree水平完整二次初项为原单Q indices的线性组合平方乘共同单位；全部Euler删除、整old投影、复对偶和Frobenius下降付清。实际临界比值只能valuation=2或≥4，任一多Q的≤3 seed可回到至少一个原单Q。尚未证明无界study p的seed存在。
 
 - [R30](results/R30-the-original-character-row-as-two-eisenstein-product-coefficients.md)（已证明，中间结果）：原全奇模模符号行的精确四变量cu+dv=q公式，连同完整终端尖点校正，等于真正权一Eisenstein乘积的[q]−[1]；其有限群环版适用全部研究素数幂而不除群阶。仍需每个避S原进程的全二次类非零。
+
+- [R31](results/R31-the-dyadic-factor-on-the-full-tame-character-family.md)（已证明，中间结果）：原Hilbert open-orbit因子的完整unramified dyadic变形在z=1非零正则，Waldspurger局部扭精确抵消；多Q初项及局部格接口可去ν_i(2)=1。单Q中心值全深平方明确归属原371会R31(2)，不重作已登记结论。最低值seed仍缺。
