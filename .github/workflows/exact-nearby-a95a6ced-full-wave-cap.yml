@@ -1,4 +1,4 @@
-name: Exact nearby corrected whole negative rim
+name: Exact nearby physical weight and finite harmonic comparisons
 on:
   push:
     branches: [main]
@@ -26,6 +26,8 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-raw-angle-taylor-residual-diagnostic.py
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-raw-audit.cpp
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-slab-check.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-weighted.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-rim-dyadic-trials.py
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-compose.py
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-paired-roundoff.py
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-rim.py
@@ -63,7 +65,17 @@ jobs:
       - name: Full paired-error R400 and two independently enclosed whole traces
         working-directory: topics/visible-flex-exact-nearby/notes
         env:
+          ASTRO_WEIGHTED: '1'
           ASTRO_RIM48: ${{ runner.temp }}/compare48.so
         run: |
           sha256sum "$RUNNER_TEMP/strong/input.bin" "$RUNNER_TEMP"/rows/*.npz
-          "$RUNNER_TEMP/jetenv/bin/python" 2026-12-05-a95a6ced-negative-jet-rim.py "$RUNNER_TEMP/strong/input.bin" "$RUNNER_TEMP/strong/audit.so" "$RUNNER_TEMP/rows/part-7.npz.rim.npz" "$RUNNER_TEMP"/rows/part-?.npz
+          "$RUNNER_TEMP/jetenv/bin/python" 2026-12-05-a95a6ced-negative-jet-rim.py "$RUNNER_TEMP/strong/input.bin" "$RUNNER_TEMP/strong/audit.so" "$RUNNER_TEMP/rows/part-7.npz.rim.npz" "$RUNNER_TEMP"/rows/part-?.npz | tee "$RUNNER_TEMP/true-rim.json"
+          "$RUNNER_TEMP/jetenv/bin/python" 2026-12-05-a95a6ced-physical-rim-dyadic-trials.py "$RUNNER_TEMP/rows/part-7.npz.rim.npz" "$RUNNER_TEMP/true-rim.json" "$RUNNER_TEMP/compare48.so" "$RUNNER_TEMP/harmonics.json" 128 192 256 384
+          sha256sum "$RUNNER_TEMP/harmonics.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: negative-rim-harmonic-inputs
+          path: |
+            ${{ runner.temp }}/harmonics.json
+            ${{ runner.temp }}/true-rim.json
+          retention-days: 1
