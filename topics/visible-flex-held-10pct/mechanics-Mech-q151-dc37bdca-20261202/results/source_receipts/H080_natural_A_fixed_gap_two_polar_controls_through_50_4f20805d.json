@@ -1,0 +1,1105 @@
+{
+  "model": "H150",
+  "wall_mm": 0.8,
+  "sources": {
+    "free": {
+      "source_commit": "502d44615880e7d082c2705114432fc8abd4870e",
+      "path": "results/contact_H080_fixed_free_202_accepted_first_return_prefix_4f20805d.json",
+      "bytes": 30909,
+      "sha256": "b3673a91867120a7d095460bc61903ccea2252180ad677915dbeb624bc890c93"
+    },
+    "sync": {
+      "source_commit": "56e072480ca814883db793a80878496581a7e36c",
+      "path": "results/contact_H080_fixed_sync_192_actual_chronological_prefix_4f20805d.json",
+      "bytes": 36250,
+      "sha256": "bceac0e1d471aaf276847a5e3016f1b93c90351a8c94859f7e22d71f4b7cf7be"
+    }
+  },
+  "main_rule": "g5t512",
+  "pad_grid": [
+    96,
+    3072
+  ],
+  "penalty": 256,
+  "free_shell_directions": 633,
+  "sync_shell_directions": 632,
+  "same_centers_sha256": "034f266c212f344c47fa41b5f18aa89998e647c73f2ba7cec94049841bbbf064",
+  "geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "band_weights_same_hash": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "including_natural_start": 11,
+  "nonzero_control_points": 10,
+  "maxima_nonzero_controls": {
+    "open_first_N": {
+      "deg": 45,
+      "percent_of_abs_sync": 0.027319151800547937,
+      "free": 14.36585413378109,
+      "sync": 14.369779835747822
+    },
+    "open_second_N": {
+      "deg": 45,
+      "percent_of_abs_sync": 0.02731330031872811,
+      "free": 14.365854974628375,
+      "sync": 14.369779835750053
+    },
+    "drive_Nm": {
+      "deg": 40,
+      "percent_of_abs_sync": 0.04415516937841449,
+      "free": 0.2996010777503908,
+      "sync": 0.29973342555212706
+    },
+    "upper_Nm": {
+      "deg": 5,
+      "percent_of_abs_sync": 99.78537612455752,
+      "free": 0.0005976317622806948,
+      "sync": 0.00029913689073423336
+    },
+    "lower_Nm": {
+      "deg": 20,
+      "percent_of_abs_sync": 100.00000000000001,
+      "free": 0,
+      "sync": 0.020539376996956394
+    },
+    "amplitude_ratio": {
+      "deg": 35,
+      "percent_of_abs_sync": 0.0030755502042455747,
+      "free": 1.277542664634662,
+      "sync": 1.2775819573091594
+    },
+    "membrane_J": {
+      "deg": 50,
+      "percent_of_abs_sync": 0.3881097275364467,
+      "free": 0.009634557550805637,
+      "sync": 0.009597309459212658
+    },
+    "bending_J": {
+      "deg": 45,
+      "percent_of_abs_sync": 0.06427748125437582,
+      "free": 0.07735423823243086,
+      "sync": 0.0774039915686015
+    },
+    "shell_J": {
+      "deg": 45,
+      "percent_of_abs_sync": 0.02937778513555782,
+      "free": 0.08580988114018201,
+      "sync": 0.08583509759072311
+    },
+    "potential_J": {
+      "deg": 45,
+      "percent_of_abs_sync": 0.029599594309730123,
+      "free": 0.08622393245588585,
+      "sync": 0.0862494619467164
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "deg": 0,
+      "free_x": "ff8abbde529fe472a7a0835f4cd9bbd13e32b33f19e8e37506c07f2ea8ebdb2f",
+      "sync_x": "ff8abbde529fe472a7a0835f4cd9bbd13e32b33f19e8e37506c07f2ea8ebdb2f",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": true,
+        "sync": true
+      },
+      "values": {
+        "open_first_N": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        },
+        "open_second_N": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        },
+        "drive_Nm": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        },
+        "upper_Nm": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        },
+        "amplitude_ratio": {
+          "free": 1,
+          "sync": 1,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": 0
+        },
+        "membrane_J": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        },
+        "bending_J": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        },
+        "shell_J": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        },
+        "potential_J": {
+          "free": 0,
+          "sync": 0,
+          "free_minus_sync": 0,
+          "absolute_difference": 0,
+          "percent_of_abs_sync": null
+        }
+      }
+    },
+    {
+      "index": 1,
+      "deg": 5,
+      "free_x": "94254b9c10b83de6bb90ceb446b9848a6c8a0eb5afe8116c9da69341e3dc3c9b",
+      "sync_x": "dcef4c291137312b3df62afbad92407c41b41d7d0009a0dfbb98c1c6da670753",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": false,
+        "sync": false
+      },
+      "values": {
+        "open_first_N": {
+          "free": 0.15508764352072213,
+          "sync": 0.15508840640482216,
+          "free_minus_sync": -7.628841000306696e-7,
+          "absolute_difference": 7.628841000306696e-7,
+          "percent_of_abs_sync": 0.0004919027267836761
+        },
+        "open_second_N": {
+          "free": 0.15508764352063337,
+          "sync": 0.15508840640477273,
+          "free_minus_sync": -7.628841393603203e-7,
+          "absolute_difference": 7.628841393603203e-7,
+          "percent_of_abs_sync": 0.000491902752143337
+        },
+        "drive_Nm": {
+          "free": 0.0005976317622806948,
+          "sync": 0.0005976415021386709,
+          "free_minus_sync": -9.739857976132776e-9,
+          "absolute_difference": 9.739857976132776e-9,
+          "percent_of_abs_sync": 0.0016297157980626376
+        },
+        "upper_Nm": {
+          "free": 0.0005976317622806948,
+          "sync": 0.00029913689073423336,
+          "free_minus_sync": 0.0002984948715464614,
+          "absolute_difference": 0.0002984948715464614,
+          "percent_of_abs_sync": 99.78537612455752
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.00029850461140443755,
+          "free_minus_sync": -0.00029850461140443755,
+          "absolute_difference": 0.00029850461140443755,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.0084301365346446,
+          "sync": 1.0084301873091412,
+          "free_minus_sync": -5.077449660717548e-8,
+          "absolute_difference": 5.077449660717548e-8,
+          "percent_of_abs_sync": 0.000005035003636955803
+        },
+        "membrane_J": {
+          "free": 0.0000014902441342078017,
+          "sync": 0.0000014901930362497437,
+          "free_minus_sync": 5.1097958057962284e-11,
+          "absolute_difference": 5.1097958057962284e-11,
+          "percent_of_abs_sync": 0.003428948922386368
+        },
+        "bending_J": {
+          "free": 0.000010976336798456428,
+          "sync": 0.000010976452697271787,
+          "free_minus_sync": -1.1589881535907639e-10,
+          "absolute_difference": 1.1589881535907639e-10,
+          "percent_of_abs_sync": 0.0010558858909662427
+        },
+        "shell_J": {
+          "free": 0.00001246658093266423,
+          "sync": 0.00001246664573352153,
+          "free_minus_sync": -6.480085730026707e-11,
+          "absolute_difference": 6.480085730026707e-11,
+          "percent_of_abs_sync": 0.0005197938457978655
+        },
+        "potential_J": {
+          "free": 0.00001292955429717403,
+          "sync": 0.000012929621580723866,
+          "free_minus_sync": -6.728354983557313e-11,
+          "absolute_difference": 6.728354983557313e-11,
+          "percent_of_abs_sync": 0.0005203829780748019
+        }
+      }
+    },
+    {
+      "index": 2,
+      "deg": 10,
+      "free_x": "2d97000747ec51fe28d2d458b444d3b6d402d59486b6d126c58afb5c7e9e31c9",
+      "sync_x": "140f3f5b0bd5c93766a39e3c2af64ee76860ddf32d3b50a596beacb33a4d006e",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": false,
+        "sync": false
+      },
+      "values": {
+        "open_first_N": {
+          "free": 0.6465600464619776,
+          "sync": 0.6465739851516374,
+          "free_minus_sync": -0.000013938689659820369,
+          "absolute_difference": 0.000013938689659820369,
+          "percent_of_abs_sync": 0.002155776443209574
+        },
+        "open_second_N": {
+          "free": 0.6465600464623533,
+          "sync": 0.6465739851516554,
+          "free_minus_sync": -0.00001393868930210651,
+          "absolute_difference": 0.00001393868930210651,
+          "percent_of_abs_sync": 0.0021557763878850087
+        },
+        "drive_Nm": {
+          "free": 0.004995916689046056,
+          "sync": 0.004996152620546064,
+          "free_minus_sync": -2.3593150000854324e-7,
+          "absolute_difference": 2.3593150000854324e-7,
+          "percent_of_abs_sync": 0.004722263668213495
+        },
+        "upper_Nm": {
+          "free": 0.004995916689046056,
+          "sync": 0.0025085043444241415,
+          "free_minus_sync": 0.0024874123446219144,
+          "absolute_difference": 0.0024874123446219144,
+          "percent_of_abs_sync": 99.1591802561909
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.002487648276121923,
+          "free_minus_sync": -0.002487648276121923,
+          "absolute_difference": 0.002487648276121923,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.0337017713636898,
+          "sync": 1.0337024650779456,
+          "free_minus_sync": -6.937142558172127e-7,
+          "absolute_difference": 6.937142558172127e-7,
+          "percent_of_abs_sync": 0.00006710966445890246
+        },
+        "membrane_J": {
+          "free": 0.000026037904029589027,
+          "sync": 0.000026034322791783678,
+          "free_minus_sync": 3.5812378053494734e-9,
+          "absolute_difference": 3.5812378053494734e-9,
+          "percent_of_abs_sync": 0.013755832383240239
+        },
+        "bending_J": {
+          "free": 0.00018575032915420507,
+          "sync": 0.00018575850427530042,
+          "free_minus_sync": -8.175121095349699e-9,
+          "absolute_difference": 8.175121095349699e-9,
+          "percent_of_abs_sync": 0.004400940418444526
+        },
+        "shell_J": {
+          "free": 0.0002117882331837941,
+          "sync": 0.0002117928270670841,
+          "free_minus_sync": -4.593883289993449e-9,
+          "absolute_difference": 4.593883289993449e-9,
+          "percent_of_abs_sync": 0.0021690457385218076
+        },
+        "potential_J": {
+          "free": 0.00021574207712555266,
+          "sync": 0.00021574675340283527,
+          "free_minus_sync": -4.6762772826095325e-9,
+          "absolute_difference": 4.6762772826095325e-9,
+          "percent_of_abs_sync": 0.0021674844273916563
+        }
+      }
+    },
+    {
+      "index": 3,
+      "deg": 15,
+      "free_x": "9aab6a09183c4d42a6f2634db5b2dc835089953cb9658f421fd3b6e7c71f5fc0",
+      "sync_x": "c1971d2757b09241c8e1942df74b90b254999359a75e7d7607ae8cd9d23bf54c",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": false,
+        "sync": false
+      },
+      "values": {
+        "open_first_N": {
+          "free": 1.5021432488043085,
+          "sync": 1.5022223991354173,
+          "free_minus_sync": -0.00007915033110883485,
+          "absolute_difference": 0.00007915033110883485,
+          "percent_of_abs_sync": 0.00526888236751021
+        },
+        "open_second_N": {
+          "free": 1.5021432488043964,
+          "sync": 1.5022223991353973,
+          "free_minus_sync": -0.00007915033100092117,
+          "absolute_difference": 0.00007915033100092117,
+          "percent_of_abs_sync": 0.005268882360326678
+        },
+        "drive_Nm": {
+          "free": 0.017285015637650707,
+          "sync": 0.017286198803652893,
+          "free_minus_sync": -0.0000011831660021860424,
+          "absolute_difference": 0.0000011831660021860424,
+          "percent_of_abs_sync": 0.006844570143067066
+        },
+        "upper_Nm": {
+          "free": 0.017285015637650707,
+          "sync": 0.008720643583778838,
+          "free_minus_sync": 0.00856437205387187,
+          "absolute_difference": 0.00856437205387187,
+          "percent_of_abs_sync": 98.20802755661695
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.008565555219874055,
+          "free_minus_sync": -0.008565555219874055,
+          "absolute_difference": 0.008565555219874055,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.073097049504027,
+          "sync": 1.0731007696043497,
+          "free_minus_sync": -0.0000037201003226794427,
+          "absolute_difference": 0.0000037201003226794427,
+          "percent_of_abs_sync": 0.00034666831187261536
+        },
+        "membrane_J": {
+          "free": 0.0001408714244521902,
+          "sync": 0.0001408305585730029,
+          "free_minus_sync": 4.0865879187313185e-8,
+          "absolute_difference": 4.0865879187313185e-8,
+          "percent_of_abs_sync": 0.029017764043113823
+        },
+        "bending_J": {
+          "free": 0.0009605721125702269,
+          "sync": 0.0009606660384967867,
+          "free_minus_sync": -9.392592655976372e-8,
+          "absolute_difference": 9.392592655976372e-8,
+          "percent_of_abs_sync": 0.009777167381365474
+        },
+        "shell_J": {
+          "free": 0.0011014435370224171,
+          "sync": 0.0011014965970697896,
+          "free_minus_sync": -5.306004737253185e-8,
+          "absolute_difference": 5.306004737253185e-8,
+          "percent_of_abs_sync": 0.004817086817488372
+        },
+        "potential_J": {
+          "free": 0.0011155650612455611,
+          "sync": 0.0011156205703135276,
+          "free_minus_sync": -5.5509067966490536e-8,
+          "absolute_difference": 5.5509067966490536e-8,
+          "percent_of_abs_sync": 0.004975622487033435
+        }
+      }
+    },
+    {
+      "index": 4,
+      "deg": 20,
+      "free_x": "57f5782073c3cbf87af8be76b8e2e822f70225fa1b9583f8ea3a707d9cc381d0",
+      "sync_x": "3bd91ba3a4a1710bcce943c277b930e688af6565746e74a1d2a00f333dba402d",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": true,
+        "sync": true
+      },
+      "values": {
+        "open_first_N": {
+          "free": 2.763412749146589,
+          "sync": 2.763661771030197,
+          "free_minus_sync": -0.0002490218836079805,
+          "absolute_difference": 0.0002490218836079805,
+          "percent_of_abs_sync": 0.009010577423703835
+        },
+        "open_second_N": {
+          "free": 2.763412749146355,
+          "sync": 2.763661771021148,
+          "free_minus_sync": -0.00024902187479325377,
+          "absolute_difference": 0.00024902187479325377,
+          "percent_of_abs_sync": 0.009010577104782341
+        },
+        "drive_Nm": {
+          "free": 0.041708368286262044,
+          "sync": 0.041712795077451834,
+          "free_minus_sync": -0.000004426791189789114,
+          "absolute_difference": 0.000004426791189789114,
+          "percent_of_abs_sync": 0.010612549894030116
+        },
+        "upper_Nm": {
+          "free": 0.041708368286262044,
+          "sync": 0.02117341808049544,
+          "free_minus_sync": 0.020534950205766605,
+          "absolute_difference": 0.020534950205766605,
+          "percent_of_abs_sync": 96.98457815218329
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.020539376996956394,
+          "free_minus_sync": -0.020539376996956394,
+          "absolute_difference": 0.020539376996956394,
+          "percent_of_abs_sync": 100.00000000000001
+        },
+        "amplitude_ratio": {
+          "free": 1.122479310707703,
+          "sync": 1.1224885270931144,
+          "free_minus_sync": -0.000009216385411514594,
+          "absolute_difference": 0.000009216385411514594,
+          "percent_of_abs_sync": 0.0008210672259949132
+        },
+        "membrane_J": {
+          "free": 0.0004729814158117455,
+          "sync": 0.00047273971732016997,
+          "free_minus_sync": 2.4169849157556003e-7,
+          "absolute_difference": 2.4169849157556003e-7,
+          "percent_of_abs_sync": 0.051127181135886275
+        },
+        "bending_J": {
+          "free": 0.0030771226820642977,
+          "sync": 0.0030776770868827597,
+          "free_minus_sync": -5.544048184620044e-7,
+          "absolute_difference": 5.544048184620044e-7,
+          "percent_of_abs_sync": 0.018013742274162234
+        },
+        "shell_J": {
+          "free": 0.0035501040978760433,
+          "sync": 0.0035504168042029298,
+          "free_minus_sync": -3.127063268864444e-7,
+          "absolute_difference": 3.127063268864444e-7,
+          "percent_of_abs_sync": 0.008807594829887785
+        },
+        "potential_J": {
+          "free": 0.003585034053011998,
+          "sync": 0.003585353746370543,
+          "free_minus_sync": -3.1969335854498473e-7,
+          "absolute_difference": 3.1969335854498473e-7,
+          "percent_of_abs_sync": 0.008916647593521577
+        }
+      }
+    },
+    {
+      "index": 5,
+      "deg": 25,
+      "free_x": "3734e189ae538d67b421a4189c92813c6980e309ce352dc8fc74bcefc0203f08",
+      "sync_x": "a75fa966041391db4050662fc4e7a972a0805659eeb4ec73b25f02e2a47ddf03",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": false,
+        "sync": false
+      },
+      "values": {
+        "open_first_N": {
+          "free": 4.46528693998769,
+          "sync": 4.465929013067263,
+          "free_minus_sync": -0.000642073079572647,
+          "absolute_difference": 0.000642073079572647,
+          "percent_of_abs_sync": 0.014377144770862854
+        },
+        "open_second_N": {
+          "free": 4.4652869399876165,
+          "sync": 4.465929013066951,
+          "free_minus_sync": -0.0006420730793346152,
+          "absolute_difference": 0.0006420730793346152,
+          "percent_of_abs_sync": 0.014377144765533907
+        },
+        "drive_Nm": {
+          "free": 0.08219929386650825,
+          "sync": 0.0822115165673367,
+          "free_minus_sync": -0.000012222700828457,
+          "absolute_difference": 0.000012222700828457,
+          "percent_of_abs_sync": 0.014867382744905082
+        },
+        "upper_Nm": {
+          "free": 0.08219929386650825,
+          "sync": 0.04207172180582478,
+          "free_minus_sync": 0.040127572060683465,
+          "absolute_difference": 0.040127572060683465,
+          "percent_of_abs_sync": 95.37896320451485
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.04013979476151192,
+          "free_minus_sync": -0.04013979476151192,
+          "absolute_difference": 0.04013979476151192,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.1765058556072927,
+          "sync": 1.1765242456809515,
+          "free_minus_sync": -0.000018390073658780537,
+          "absolute_difference": 0.000018390073658780537,
+          "percent_of_abs_sync": 0.0015630849705215116
+        },
+        "membrane_J": {
+          "free": 0.0012038266281627738,
+          "sync": 0.0012028789103710926,
+          "free_minus_sync": 9.477177916811848e-7,
+          "absolute_difference": 9.477177916811848e-7,
+          "percent_of_abs_sync": 0.07878746426677398
+        },
+        "bending_J": {
+          "free": 0.007586437212226509,
+          "sync": 0.007588587420294964,
+          "free_minus_sync": -0.0000021502080684550687,
+          "absolute_difference": 0.0000021502080684550687,
+          "percent_of_abs_sync": 0.02833476046812796
+        },
+        "shell_J": {
+          "free": 0.008790263840389282,
+          "sync": 0.008791466330666057,
+          "free_minus_sync": -0.0000012024902767745344,
+          "absolute_difference": 0.0000012024902767745344,
+          "percent_of_abs_sync": 0.013677926201913028
+        },
+        "potential_J": {
+          "free": 0.008862150989631617,
+          "sync": 0.008863374329727811,
+          "free_minus_sync": -0.0000012233400961941115,
+          "absolute_difference": 0.0000012233400961941115,
+          "percent_of_abs_sync": 0.013802193732143541
+        }
+      }
+    },
+    {
+      "index": 6,
+      "deg": 30,
+      "free_x": "0c68da6a925ad61b8414767eaf07a6815a80f211c2a589c1d50e76cc770d022f",
+      "sync_x": "84d523f4c37bb994a84a759fcbf99ed55571c59ca537a18f338384e33a609ff2",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": false,
+        "sync": false
+      },
+      "values": {
+        "open_first_N": {
+          "free": 6.585954823995547,
+          "sync": 6.587214805930087,
+          "free_minus_sync": -0.0012599819345391339,
+          "absolute_difference": 0.0012599819345391339,
+          "percent_of_abs_sync": 0.0191276885855437
+        },
+        "open_second_N": {
+          "free": 6.585954837173775,
+          "sync": 6.587214806956279,
+          "free_minus_sync": -0.0012599697825042,
+          "absolute_difference": 0.0012599697825042,
+          "percent_of_abs_sync": 0.01912750410345868
+        },
+        "drive_Nm": {
+          "free": 0.1402400996543272,
+          "sync": 0.14028528484251054,
+          "free_minus_sync": -0.00004518518818333317,
+          "absolute_difference": 0.00004518518818333317,
+          "percent_of_abs_sync": 0.032209499545201574
+        },
+        "upper_Nm": {
+          "free": 0.1402400996543272,
+          "sync": 0.07250680597070266,
+          "free_minus_sync": 0.06773329368362455,
+          "absolute_difference": 0.06773329368362455,
+          "percent_of_abs_sync": 93.41646315380805
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.06777847887180788,
+          "free_minus_sync": -0.06777847887180788,
+          "absolute_difference": 0.06777847887180788,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.2294237721953587,
+          "sync": 1.2294537385440185,
+          "free_minus_sync": -0.000029966348659815623,
+          "absolute_difference": 0.000029966348659815623,
+          "percent_of_abs_sync": 0.0024373709819536025
+        },
+        "membrane_J": {
+          "free": 0.0024559772126975746,
+          "sync": 0.0024531305957165143,
+          "free_minus_sync": 0.0000028466169810603507,
+          "absolute_difference": 0.0000028466169810603507,
+          "percent_of_abs_sync": 0.1160401727503181
+        },
+        "bending_J": {
+          "free": 0.015864515348200554,
+          "sync": 0.01587078246213914,
+          "free_minus_sync": -0.000006267113938585034,
+          "absolute_difference": 0.000006267113938585034,
+          "percent_of_abs_sync": 0.03948837402022031
+        },
+        "shell_J": {
+          "free": 0.018320492560898127,
+          "sync": 0.018323913057855655,
+          "free_minus_sync": -0.000003420496957527719,
+          "absolute_difference": 0.000003420496957527719,
+          "percent_of_abs_sync": 0.018666847778244153
+        },
+        "potential_J": {
+          "free": 0.018449390073248525,
+          "sync": 0.018452884786293044,
+          "free_minus_sync": -0.0000034947130445189822,
+          "absolute_difference": 0.0000034947130445189822,
+          "percent_of_abs_sync": 0.018938572938551505
+        }
+      }
+    },
+    {
+      "index": 7,
+      "deg": 35,
+      "free_x": "4b25407538e1f2c3b647b806a6a1ecb355528253ffdf374d399291f7768bf8e9",
+      "sync_x": "1b32dc959af1db7a8f0e235b458d7e6aa203b70008eea6d01f46e59fde65c418",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": false,
+        "sync": false
+      },
+      "values": {
+        "open_first_N": {
+          "free": 9.094554626433302,
+          "sync": 9.096878527977642,
+          "free_minus_sync": -0.0023239015443401456,
+          "absolute_difference": 0.0023239015443401456,
+          "percent_of_abs_sync": 0.025546142417895736
+        },
+        "open_second_N": {
+          "free": 9.09455462643268,
+          "sync": 9.096878526340939,
+          "free_minus_sync": -0.002323899908258653,
+          "absolute_difference": 0.002323899908258653,
+          "percent_of_abs_sync": 0.025546124437405247
+        },
+        "drive_Nm": {
+          "free": 0.21650144486428308,
+          "sync": 0.21656099820739041,
+          "free_minus_sync": -0.000059553343107338064,
+          "absolute_difference": 0.000059553343107338064,
+          "percent_of_abs_sync": 0.027499569913464562
+        },
+        "upper_Nm": {
+          "free": 0.21650144486428308,
+          "sync": 0.11224963920332248,
+          "free_minus_sync": 0.1042518056609606,
+          "absolute_difference": 0.1042518056609606,
+          "percent_of_abs_sync": 92.8749583525386
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.10431135900406793,
+          "free_minus_sync": -0.10431135900406793,
+          "absolute_difference": 0.10431135900406793,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.277542664634662,
+          "sync": 1.2775819573091594,
+          "free_minus_sync": -0.00003929267449742646,
+          "absolute_difference": 0.00003929267449742646,
+          "percent_of_abs_sync": 0.0030755502042455747
+        },
+        "membrane_J": {
+          "free": 0.00430342253878795,
+          "sync": 0.004296474430167055,
+          "free_minus_sync": 0.000006948108620894941,
+          "absolute_difference": 0.000006948108620894941,
+          "percent_of_abs_sync": 0.16171651277870597
+        },
+        "bending_J": {
+          "free": 0.02937348196352919,
+          "sync": 0.02938861166367115,
+          "free_minus_sync": -0.000015129700141960911,
+          "absolute_difference": 0.000015129700141960911,
+          "percent_of_abs_sync": 0.05148150690174844
+        },
+        "shell_J": {
+          "free": 0.03367690450231714,
+          "sync": 0.033685086093838204,
+          "free_minus_sync": -0.000008181591521064235,
+          "absolute_difference": 0.000008181591521064235,
+          "percent_of_abs_sync": 0.02428846848801981
+        },
+        "potential_J": {
+          "free": 0.033885374306809025,
+          "sync": 0.033893669031930626,
+          "free_minus_sync": -0.000008294725121600621,
+          "absolute_difference": 0.000008294725121600621,
+          "percent_of_abs_sync": 0.024472786094023362
+        }
+      }
+    },
+    {
+      "index": 8,
+      "deg": 40,
+      "free_x": "4f132ac321c7d9e847903bd837d3ee6a6a9840182836ce2b48ea69b88b3c0be2",
+      "sync_x": "f2384aff215b4a9f2b3666da2ce39e05de92c8ca7826f380ee8c036d9e292a78",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": true,
+        "sync": true
+      },
+      "values": {
+        "open_first_N": {
+          "free": 11.754969473159779,
+          "sync": 11.757697243857914,
+          "free_minus_sync": -0.0027277706981347905,
+          "absolute_difference": 0.0027277706981347905,
+          "percent_of_abs_sync": 0.023199871892940146
+        },
+        "open_second_N": {
+          "free": 11.754969473159584,
+          "sync": 11.757697243767758,
+          "free_minus_sync": -0.002727770608174751,
+          "absolute_difference": 0.002727770608174751,
+          "percent_of_abs_sync": 0.023199871128001898
+        },
+        "drive_Nm": {
+          "free": 0.2996010777503908,
+          "sync": 0.29973342555212706,
+          "free_minus_sync": -0.0001323478017362656,
+          "absolute_difference": 0.0001323478017362656,
+          "percent_of_abs_sync": 0.04415516937841449
+        },
+        "upper_Nm": {
+          "free": 0.2996010777503908,
+          "sync": 0.1568017108075003,
+          "free_minus_sync": 0.1427993669428905,
+          "absolute_difference": 0.1427993669428905,
+          "percent_of_abs_sync": 91.07003119258057
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.14293171474462676,
+          "free_minus_sync": -0.14293171474462676,
+          "absolute_difference": 0.14293171474462676,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.3122057416675723,
+          "sync": 1.3122427020144907,
+          "free_minus_sync": -0.0000369603469183577,
+          "absolute_difference": 0.0000369603469183577,
+          "percent_of_abs_sync": 0.0028165785842525918
+        },
+        "membrane_J": {
+          "free": 0.006489161019308371,
+          "sync": 0.006474484439574379,
+          "free_minus_sync": 0.000014676579733992508,
+          "absolute_difference": 0.000014676579733992508,
+          "percent_of_abs_sync": 0.2266833733398751
+        },
+        "bending_J": {
+          "free": 0.049653146207111545,
+          "sync": 0.049683284987886496,
+          "free_minus_sync": -0.000030138780774950635,
+          "absolute_difference": 0.000030138780774950635,
+          "percent_of_abs_sync": 0.06066181167831174
+        },
+        "shell_J": {
+          "free": 0.05614230722641991,
+          "sync": 0.056157769427460875,
+          "free_minus_sync": -0.000015462201040962464,
+          "absolute_difference": 0.000015462201040962464,
+          "percent_of_abs_sync": 0.02753350284137447
+        },
+        "potential_J": {
+          "free": 0.056449250188639055,
+          "sync": 0.056464845632777386,
+          "free_minus_sync": -0.000015595444138330472,
+          "absolute_difference": 0.000015595444138330472,
+          "percent_of_abs_sync": 0.027619741032777114
+        }
+      }
+    },
+    {
+      "index": 9,
+      "deg": 45,
+      "free_x": "50d51c67d7ec87da866a86bb03ff10f9aeb7124787fb9dc98609b2079cab73a5",
+      "sync_x": "88db3109406dfc203fb22f66f3ca85e7feb583a4497703f2d2b4d23b5551c300",
+      "free_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": false,
+        "sync": false
+      },
+      "values": {
+        "open_first_N": {
+          "free": 14.36585413378109,
+          "sync": 14.369779835747822,
+          "free_minus_sync": -0.0039257019667324755,
+          "absolute_difference": 0.0039257019667324755,
+          "percent_of_abs_sync": 0.027319151800547937
+        },
+        "open_second_N": {
+          "free": 14.365854974628375,
+          "sync": 14.369779835750053,
+          "free_minus_sync": -0.003924861121678447,
+          "absolute_difference": 0.003924861121678447,
+          "percent_of_abs_sync": 0.02731330031872811
+        },
+        "drive_Nm": {
+          "free": 0.3837580555065051,
+          "sync": 0.38386890443760274,
+          "free_minus_sync": -0.00011084893109764016,
+          "absolute_difference": 0.00011084893109764016,
+          "percent_of_abs_sync": 0.028876767515212596
+        },
+        "upper_Nm": {
+          "free": 0.3837580555065051,
+          "sync": 0.20111691126213047,
+          "free_minus_sync": 0.18264114424437464,
+          "absolute_difference": 0.18264114424437464,
+          "percent_of_abs_sync": 90.81341946740868
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.18275199317547228,
+          "free_minus_sync": -0.18275199317547228,
+          "absolute_difference": 0.18275199317547228,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.337108362906435,
+          "sync": 1.3371421111486501,
+          "free_minus_sync": -0.000033748242215025925,
+          "absolute_difference": 0.000033748242215025925,
+          "percent_of_abs_sync": 0.0025239084113531543
+        },
+        "membrane_J": {
+          "free": 0.008455642907751157,
+          "sync": 0.008431106022121604,
+          "free_minus_sync": 0.000024536885629552682,
+          "absolute_difference": 0.000024536885629552682,
+          "percent_of_abs_sync": 0.29102807585591506
+        },
+        "bending_J": {
+          "free": 0.07735423823243086,
+          "sync": 0.0774039915686015,
+          "free_minus_sync": -0.00004975333617064648,
+          "absolute_difference": 0.00004975333617064648,
+          "percent_of_abs_sync": 0.06427748125437582
+        },
+        "shell_J": {
+          "free": 0.08580988114018201,
+          "sync": 0.08583509759072311,
+          "free_minus_sync": -0.000025216450541099,
+          "absolute_difference": 0.000025216450541099,
+          "percent_of_abs_sync": 0.02937778513555782
+        },
+        "potential_J": {
+          "free": 0.08622393245588585,
+          "sync": 0.0862494619467164,
+          "free_minus_sync": -0.000025529490830553114,
+          "absolute_difference": 0.000025529490830553114,
+          "percent_of_abs_sync": 0.029599594309730123
+        }
+      }
+    },
+    {
+      "index": 10,
+      "deg": 50,
+      "free_x": "bc4a27fe840c9c6ff56235a0a02be56c1268b687c0b68ab6a4f63e7c3b4df70d",
+      "sync_x": "682b3614358cdb16074627d37b44f26a468c411979e1826d06e1c27414677252",
+      "free_spectrum": "resolved_positive",
+      "sync_spectrum": "not_assessed_on_this_ordinary_stationary_field",
+      "readback_available": {
+        "free": true,
+        "sync": false
+      },
+      "values": {
+        "open_first_N": {
+          "free": 16.558762098463912,
+          "sync": 16.561887164121966,
+          "free_minus_sync": -0.003125065658053927,
+          "absolute_difference": 0.003125065658053927,
+          "percent_of_abs_sync": 0.018869019134629537
+        },
+        "open_second_N": {
+          "free": 16.55876663105704,
+          "sync": 16.561887164044926,
+          "free_minus_sync": -0.003120532987885838,
+          "absolute_difference": 0.003120532987885838,
+          "percent_of_abs_sync": 0.01884165105689385
+        },
+        "drive_Nm": {
+          "free": 0.4477263914898556,
+          "sync": 0.44776533636927934,
+          "free_minus_sync": -0.00003894487942374125,
+          "absolute_difference": 0.00003894487942374125,
+          "percent_of_abs_sync": 0.008697609274430921
+        },
+        "upper_Nm": {
+          "free": 0.4477263914898556,
+          "sync": 0.23634063612408168,
+          "free_minus_sync": 0.21138575536577392,
+          "absolute_difference": 0.21138575536577392,
+          "percent_of_abs_sync": 89.44113836386302
+        },
+        "lower_Nm": {
+          "free": 0,
+          "sync": 0.21142470024519766,
+          "free_minus_sync": -0.21142470024519766,
+          "absolute_difference": 0.21142470024519766,
+          "percent_of_abs_sync": 100
+        },
+        "amplitude_ratio": {
+          "free": 1.3425634986037183,
+          "sync": 1.3425767511012736,
+          "free_minus_sync": -0.000013252497555349407,
+          "absolute_difference": 0.000013252497555349407,
+          "percent_of_abs_sync": 0.0009870942234385333
+        },
+        "membrane_J": {
+          "free": 0.009634557550805637,
+          "sync": 0.009597309459212658,
+          "free_minus_sync": 0.00003724809159297987,
+          "absolute_difference": 0.00003724809159297987,
+          "percent_of_abs_sync": 0.3881097275364467
+        },
+        "bending_J": {
+          "free": 0.11256400139042,
+          "sync": 0.11263573229406343,
+          "free_minus_sync": -0.00007173090364342993,
+          "absolute_difference": 0.00007173090364342993,
+          "percent_of_abs_sync": 0.06368396794026134
+        },
+        "shell_J": {
+          "free": 0.12219855894122564,
+          "sync": 0.12223304175327608,
+          "free_minus_sync": -0.000034482812050443123,
+          "absolute_difference": 0.000034482812050443123,
+          "percent_of_abs_sync": 0.028210712550249463
+        },
+        "potential_J": {
+          "free": 0.12271017012495399,
+          "sync": 0.12274435215134794,
+          "free_minus_sync": -0.00003418202639395018,
+          "absolute_difference": 0.00003418202639395018,
+          "percent_of_abs_sync": 0.027848146000072238
+        }
+      }
+    }
+  ],
+  "terminal_free": {
+    "degree": 50,
+    "spectrum": "resolved_positive",
+    "g_inf": 0.0000043196914242369,
+    "independent_readback": {
+      "source_axes": {
+        "g3t512": {
+          "stationary": true,
+          "inf": 0.000004319432253527267
+        },
+        "g5t256": {
+          "stationary": true,
+          "inf": 0.000004319691332206783
+        }
+      },
+      "grid": [
+        48,
+        512
+      ],
+      "envelope": {
+        "membrane_J": 0.009634692631398078,
+        "bending_J": 0.11245065755539672,
+        "shell_J": 0.1220853501867948,
+        "middle_max_abs_strain": 0.0019605171964854977,
+        "exterior_max_abs_strain": 0.008698949127508192,
+        "interior_max_abs_strain": 0.010161992365071374,
+        "surface_most_compressive_strain": -0.010161992365071374,
+        "surface_most_tensile_strain": 0.008698949127508192,
+        "exterior_von_mises_MPa": 16.412218804568997,
+        "interior_von_mises_MPa": 16.96338193483225,
+        "surface_von_mises_MPa": 16.96338193483225
+      },
+      "shape": {
+        "projected_C_mm": 8.994516203127603,
+        "projected_S_mm": -8.022662756548725,
+        "projected_amplitude_ratio": 1.3425634986037183,
+        "material_harmonic_angle_deg": -20.865690310700582,
+        "radius_R2_mm": 12.041625680162214,
+        "radius_R2_ratio": 1.3420298459248972,
+        "fitted_alpha_mod180_deg": 159.1250957127249,
+        "fitted_alpha_plus_theta_wrapped_deg": 29.125095712724942,
+        "fitted_family_rms_mm": 1.5448270828520436,
+        "minus_theta_family_rms_mm": 4.406816022516704
+      }
+    },
+    "next_control_accepted": false
+  },
+  "terminal_sync": {
+    "degree": 50,
+    "spectrum": "not_assessed_on_this_ordinary_stationary_field",
+    "g_inf": 0.000003275864969523698,
+    "independent_readback": null,
+    "next_control_accepted": false
+  },
+  "scope": "Measured outgoing states of two separate first traversals on the same angular schedule. Force and moment comparisons retain their sign and both individual end moments. Percentages use the absolute synchronous value. A zero denominator is recorded as null with an absolute difference. Both series share the initial state, source geometry and nominal pad grid. Their registered frames and most band weight hashes differ. The 50-degree free endpoint has a positive spectrum and independent readbacks. The synchronous 50-degree endpoint has a primary equilibrium result only. Each 55-degree continuation remains outside these data."
+}

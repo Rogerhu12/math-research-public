@@ -1,0 +1,19 @@
+{
+  "model": "H150",
+  "wall_mm": 0.8,
+  "loading": "fixed gap from natural A, 0 to 50 degrees",
+  "sources": {
+    "free": {
+      "source_commit": "502d44615880e7d082c2705114432fc8abd4870e",
+      "path": "results/contact_H080_fixed_free_202_accepted_first_return_prefix_4f20805d.json",
+      "bytes": 30909,
+      "sha256": "b3673a91867120a7d095460bc61903ccea2252180ad677915dbeb624bc890c93"
+    },
+    "sync": {
+      "source_commit": "56e072480ca814883db793a80878496581a7e36c",
+      "path": "results/contact_H080_fixed_sync_192_actual_chronological_prefix_4f20805d.json",
+      "bytes": 36250,
+      "sha256": "bceac0e1d471aaf276847a5e3016f1b93c90351a8c94859f7e22d71f4b7cf7be"
+    }
+  }
+}
