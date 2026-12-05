@@ -961,3 +961,9 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 0.2 mm软指同步去65°的粗细指垫结果直接来自运行47470335805。正式小结果 `results/contact_H020_soft_sync_out65_actual634_finer_fingers_reception_4f20805d.json` SHA-256 `a3d98819bdf9b03b2a41175123233c3abdc751d1d01b78e68234c4a02d37bfb4`逐字段对应原summary、terminal、progress、spectrum及4852字节清单。
 
 两条罚128→256的精确命令分别保存在 `parameters/contact_H020_soft_sync_out65_fine_pad_two_spring_penalty256_exact_weights_job_4f20805d.json` 与 `parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_job_4f20805d.json`。每条恢复自己终态、控制矩阵、中心和真壳梯度；0.2 mm保留两根独立弹簧，0.4 mm保持固定指距。材料指垫的13+25个原权重先逐SHA复现并写入工件，然后才开始罚256的实际松弛；无原权重的运行不报告新平衡结果。已有真实权重工件可由 `--weight-source`、`--weight-source-sha256`显式登记恢复，仍核每带原q/u/side及权重，不共享别的工况的位形、接触中心或控制矩阵。其余物理参数、实际源积分与相邻2%响应门不变。
+
+### 重复元数据和旧运行清单的精确存储
+
+`parameters/exact_owned_replay_metadata_links_184_4f20805d.json`登记92个重复元数据JSON及20个保留的普通文件。两端原Git对象、原字节数与SHA-256相同；原路径改为仓内相对链接，解析后仍读取同一正文。根端已独立读回20个目标并核对全部92条相对路径；本次净减2524572字节，另计计划和日志。六类均为本会话可重建的坐标／自然矩阵／来源回放元数据。
+
+旧`run.json`归档仍用 `scripts/archive_old_owned_run_manifests_4f20805d.py --out <输出目录>`；原运行号截止47474000000与自己的脚本后缀筛选不变，单件下限改为10000字节。计划与恢复索引由Actions直接经普通Git写入，恢复索引的实现容量为1MB；小文本API仅传脚本、参数和小收据。原目录200MB及单件5MB限制保持。实际删除量、完整恢复索引的大小及应用后的目录大小，以新运行的`archival_applied_4f20805d.json`为准；已有 `restore_archived_run_manifests_4f20805d.py`按原路径和不可变提交恢复全部原字节。

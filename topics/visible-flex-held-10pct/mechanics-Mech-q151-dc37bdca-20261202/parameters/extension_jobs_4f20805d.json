@@ -1,71 +1,13 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 184: double only the contact penalty at the own measured H020 soft/synchronous65 and H040 fixed/synchronous return105 endpoints while retaining original pad-weight bytes and physical controls; continue H010 actual outgoing160 iteration65. Receive the complete H040 free-phase cycle, H020 fine pad result, and successful real rule-refresh attempt9.",
+  "purpose": "Extension 185: apply exact reversible storage maintenance after measured engineering-directory growth. Deduplicate only identical owned metadata copies by verified relative links; archive old owned run-manifest bodies through the original normal-Git workflow. No mechanical solve is requested.",
   "jobs": [
     {
-      "name": "contact-H020-soft-sync-out65-634-fine-pads-penalty128-to256-exact-weights",
-      "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
+      "name": "archive-old-owned-run-manifest-bodies",
+      "script": "archive_old_owned_run_manifests_4f20805d.py",
       "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_soft_sync_out65_fine_pad_two_spring_penalty256_exact_weights_4f20805d.json",
-        "--registration-sha256",
-        "e833a404a4a623a9a8a9b75aa566b8e4de65ca6d050d5626e5ce76efa4475121",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "contact-H040-fixed-sync-return105-632-penalty256-original-weight-capture",
-      "script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_fixed_sync_return105_actual632_penalty256_exact_weights_4f20805d.json",
-        "--registration-sha256",
-        "92d2d7459aaa26aff8621d767e47838b31f70050d57806c59a0a5ea7b16d5d69",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H010-out160-actual-iteration65-mapped-current-source",
-      "script": "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H010_actual_out160_iteration65_mapped_current_source_4f20805d.json",
-        "--plan-sha",
-        "52fe683fb9e1b83c7cbb7efda2d9ac6679eafeb3ae589b6d7cd6784c662eb584",
-        "--minutes",
-        "270",
-        "--max-steps",
-        "65",
-        "--resume",
-        "47462810417/1/H010-own-45-degree-zero-face-actual-outgoing-and-return-history/15916663798/8f14b2c3c0c84b38cb63459a48ef5b200015d2ec1a77bd16fd993bcfc39f5b15"
+        "{out}"
       ]
     }
   ]
