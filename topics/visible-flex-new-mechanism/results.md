@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Complete waist displacement at reduced lower-rim advances](results/R939-the-largest-tested-native-advance-that-survives-the-initial-path-test-cannot-supply-the-required-material-displacement-on-the-whole-waist.md) At 9/48 one explicit rigid rotation keeps the whole marked waist below .858217; at 10/48 the waist exceeds the amplitude threshold and the unchanged shoulder fails the initial path test.
+
 - [Nine perimeter-preserving physical waist changes and the retained marked paths](results/R939-nine-physical-perimeter-preserving-stretches-of-the-initial-shoulder-still-exclude-its-quarter-marked-endpoints.md) All nine changed row-23 geometries still exclude the full quarter advance against the certified initial metric.
 
 - [The exact diameter of the certified initial spindle](results/R939-the-exact-diameter-of-the-certified-initial-spindle-is-realized-by-an-antipodal-pair-on-the-retained-circular-receiver-meridian.md) The true retained circular meridian supplies an antipodal pair and the matching global upper bound, giving 2.962798186489914 ≤ D₀ ≤ 2.962798186489916.
