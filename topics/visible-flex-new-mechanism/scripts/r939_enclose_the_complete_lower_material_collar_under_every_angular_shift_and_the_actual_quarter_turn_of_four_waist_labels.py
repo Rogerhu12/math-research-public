@@ -1,5 +1,6 @@
 """Certify phase stability of the true native lower metric and the marked waist chord change."""
 from fractions import Fraction as Q
+from bisect import bisect_right
 from math import comb,isqrt
 from pathlib import Path
 from types import SimpleNamespace
@@ -18,16 +19,24 @@ def between(q,bits=128):
 def exact_waist(w):
     n=w.count;period=Q(float(w.angle[-1]))-Q(float(w.angle[0]))
     if n%4:raise ValueError('Four quarter-turn material labels must exist')
-    pts=[]
-    for j in (0,n//4,n//2,3*n//4):
-        if (Q(float(w.angle[j]))-Q(float(w.angle[0])))*n!=period*j:
-            raise ValueError('The dyadic angular nodes do not attain exact normalized quarter turns')
-        pts.append([Q(float(z)) for z in w.table[0,j,0,0]])
+    knots=[Q(float(z)) for z in w.angle]
+    pts=[];locations=[]
+    for i in range(4):
+        u=knots[0]+(i*period/4-knots[0])%period
+        j=bisect_right(knots,u)-1;d=knots[j+1]-knots[j];v=(u-knots[j])/d
+        def point(axis):
+            y,t,k=[Q(float(x)) for x in w.table[0,j,0,:,axis]]
+            z,b,h=[Q(float(x)) for x in w.table[0,(j+1)%n,0,:,axis]]
+            row=[y,y+d*t/5,y+2*d*t/5+d*d*k/20,z-2*d*b/5+d*d*h/20,z-d*b/5,z]
+            while len(row)>1:row=[(1-v)*x+v*y for x,y in zip(row,row[1:])]
+            return row[0]
+        pts.append([point(axis) for axis in range(3)])
+        locations.append(dict(cell=j,fraction=str(v)))
     chord=lambda i,j:sum((u-v)**2 for u,v in zip(pts[i],pts[j]))
     c,d=sorted([chord(0,2),chord(1,3)])
     lower=(between(d)[0]-between(c)[1])/2
     bound=Q(356055,100000)
-    return dict(every_component_dyadic=True,points=[[str(v) for v in p] for p in pts],
+    return dict(every_component_rational=True,actual_material_locations=locations,points=[[str(v) for v in p] for p in pts],
                 chord_squares=list(map(str,(c,d))),marked_quotient_lower=str(lower),lower_float=float(lower),
                 target=str(3*bound/10),strictly_exceeds_three_tenths_D_upper=lower>3*bound/10)
 
@@ -76,28 +85,33 @@ def partial(c,t):
     return stack(left)
 
 
-def nodal_probe(w,i,stop,frac,shift_error):
-    s=w.grid[i]
-    if s>stop:return None
-    T=w.table[i,:,1,0];U=w.table[i,:,0,1]
-    nn=w.count;b=(np.arange(nn)+frac)%nn
-    # Use a certified angular Lipschitz bound on the actual two tangent columns.
-    # Its value is calculated once from all angular patches incident on this radial node.
-    d=w.angle[1:]-w.angle[:-1]
-    ref=w.table[i,:,0,0]
+def quarter_targets(w):
+    knots=[Q(float(z)) for z in w.angle];p=knots[-1]-knots[0]
+    idx=[];ts=[]
+    for x in knots[:-1]:
+        y=knots[0]+(x-knots[0]+p/4)%p
+        j=bisect_right(knots,y)-1
+        idx.append(j);ts.append(float((y-knots[j])/(knots[j+1]-knots[j])))
+    t=np.array(ts)[:,None]
+    return np.array(idx,dtype=int),I(DOWN(t),UP(t))
+
+
+def nodal_probe(w,i,stop,target):
+    if w.grid[i]>stop:return None
+    T=w.table[i,:,1,0];U=w.table[i,:,0,1];nn=w.count
+    j,v=target;end=(j+1)%nn
     from r939_enclose_cartesian_shared_hermite_cells_in_their_actual_nonuniform_periodic_parameter import controls
-    def poly(kr):
-        vals=[I(w.table[i,:,kr,k]) for k in range(3)]
-        if kr==0:vals[0]=vals[0]-I(ref)
-        vals1=[I(w.table[i,b0,kr,k]) for k in range(3) for b0 in [np.roll(np.arange(nn),-1)]]
-        if kr==0:vals1[0]=vals1[0]-I(ref)
-        D=(I(w.angle[1:])-I(w.angle[:-1]))[:,None]
-        return controls(vals,vals1,D),D
-    c,L=poly(0);dv=5*(c[1:]-c[:-1])/L;dd=4*(dv[1:]-dv[:-1])/L
-    s0,L=poly(1);dt=5*(s0[1:]-s0[:-1])/L
-    eT=(I(dt.absup().max())*I(shift_error)).h
-    eU=(I(dd.absup().max())*I(shift_error)).h
-    nt=I(DOWN(T[b]-eT),UP(T[b]+eT));nu=I(DOWN(U[b]-eU),UP(U[b]+eU))
+    L=(I(w.angle[j+1])-I(w.angle[j]))[:,None]
+    def poly(k):
+        left=[I(w.table[i,j,k,a]) for a in range(3)]
+        right=[I(w.table[i,end,k,a]) for a in range(3)]
+        if k==0:
+            right[0]=right[0]-left[0];left[0]=I(np.zeros_like(left[0].l))
+        return controls(left,right,L)
+    def value(c):
+        while c.l.shape[0]>1:c=(I(1)-v)*c[:-1]+v*c[1:]
+        return c[0]
+    pos=poly(0);nu=value(5*(pos[1:]-pos[:-1])/L);nt=value(poly(1))
     def dot(a,c):return a[:,0]*c[:,0]+a[:,1]*c[:,1]+a[:,2]*c[:,2]
     t,u=I(T),I(U);g00,g01,g11=dot(t,t),dot(t,u),dot(u,u)
     d00=dot(nt,nt)-g00;d01=dot(nt,nu)-g01;d11=dot(nu,nu)-g11
@@ -119,9 +133,7 @@ def main():
         w=SimpleNamespace(table=table,grid=data['native_rad'],angle=data['native_grid'],count=table.shape[1])
     start=time.perf_counter();r=exact_waist(w);stop=float(m['domain_lower_material'])
     if abs(stop-.045)>1e-12:raise ValueError('Wrong retained lower material collar')
-    p=Q(float(w.angle[-1]))-Q(float(w.angle[0]));shift=w.count//4
-    e=max(abs(Q(float(w.angle[j]))+p/4-Q(float(w.angle[(j+shift)%w.count]))-(p if j+shift>=w.count else 0)) for j in range(w.count))
-    se=np.nextafter(float(e),np.inf)
+    targets=quarter_targets(w)
     data=[];nodes=[];area=I(0)
     for i in np.flatnonzero(w.grid[:-1]<stop):
         ss,st,tt=[(np.full(11,np.inf),np.full(11,-np.inf)) for _ in range(3)]
@@ -148,9 +160,9 @@ def main():
         area=area+dz*(I(w.angle[-1])-I(w.angle[0]))*(ga*gb-gc.sq()).sqrt()
         data.append(dict(interval=[float(w.grid[i]),min(stop,float(w.grid[i+1]))],
                          azimuth_cells=w.count,normalized_spectral_upper=upper,passes=upper<=1e-6))
-        nodes.append(nodal_probe(w,i,stop,shift,se))
+        nodes.append(nodal_probe(w,i,stop,targets))
     report=dict(seconds=time.perf_counter()-start,native_shape=list(w.table.shape),material_upper=stop,
-        true_normalized_quarter_turn_stored_angle_discrepancy=str(e),marked_waist=r,lower_native_half_collar_area=[float(area.l),float(area.h)],
+        exact_target_cells_evaluated=True,marked_waist=r,lower_native_half_collar_area=[float(area.l),float(area.h)],
         quarter_turn_node_checks=nodes,all_phase_whole_cells=data,whole_cells=sum(x['azimuth_cells'] for x in data),
         global_all_phase_upper=max(x['normalized_spectral_upper'] for x in data),maximum_quarter_turn_node_lower=max(x['strict_lower'] for x in nodes),
         maximum_quarter_turn_node_upper=max(x['all_nodes_upper'] for x in nodes))
