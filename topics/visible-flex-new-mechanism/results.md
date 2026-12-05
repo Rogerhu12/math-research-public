@@ -358,3 +358,5 @@
 - [47546716645 — 真正非线性材料层在工作集与三held均降](notes/2026-12-05-47546716645-one-actual-positive-material-layer-from-the-complete-spectral-cone-improves-all-four-retained-layouts.md)：0新求解，1真幅+3独布局，末实际谱1.981878→1.112401，三held1.0924–1.1174。完整family只改末第2层，真τ插值及初g不变。
 
 - [All-axis weak Darboux matrix](results/R939-all-spatial-heights-of-a-closed-isometric-surface-obey-one-symmetric-weak-darboux-matrix-measured-with-first-spatial-derivatives.md) and [47547453568, the initial quadrature audit and two physical steps](notes/2026-12-05-47547453568-the-full-weak-darboux-matrix-and-two-cartesian-updates-lower-all-five-spindle-metric-peaks.md). Five-layout fixed-reference peak .200071→.196602, with maximum principal curvature 1.88012.
+
+- [47547952186 — seven pairs of full-width invertible physical shears](notes/2026-12-05-47547952186-seven-full-width-spatial-shear-pairs-reduce-both-marked-boundary-energy-ratios-and-every-registered-terminal-curvature-peak.md) lowered both marked energy ratios, all four measured curvature peaks and all four full material spectra. The fine energy ratios remain 1.056369 and 1.063378 and the fine area ratio is 1.000082586.
