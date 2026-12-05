@@ -1,0 +1,20 @@
+{
+  "name": "fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5",
+  "script": "fold_a60_exact_field_selected_direction_resume_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/fold_a60_exact_field_selected_direction_resume_4f20805d.json",
+    "--plan-sha",
+    "410a644dab9af1f3db52317693a90c70b0b4eb5fb1c339d111894c2491b23b75",
+    "--minutes",
+    "267",
+    "--resume",
+    "47452515898/1/fold-a60-measured-chord-preserved-with-24-fixed-material-tests/15904196148/f0bfb147208f7f9e14c944af21c3b069a30ca746a7f191a94a22e2d27235b807"
+  ]
+}
