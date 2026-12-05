@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[极距7.30电影的三个有限物形步](notes/2026-12-05-47531319779-three-finite-spindle-changes-lower-the-four-layout-errors-against-the-moving-induced-initial-metric.md)已实际改变初体、初体诱导度量及各时自由域，各候选内部同用其真初度量。工作最大误差 .22190→.19258、两独网 .19128/.19272，四网曲率1.617–1.749、两球穿入 .01240–.01311。当前结果并非固定一个 $g$ 的精化序列。[闭曲面上必须改变真实材料水平叶](results/R939-a-continuous-isometric-motion-of-a-closed-embedded-surface-must-change-its-material-horizontal-levels.md)已证到任亏格和非凸截面，只需每个初水平连通分量全时仍水平；一条完整等距族在此前件下全刚。当前自由空间电影允许改变叶。
+
 [一根闭母线的完整光滑平移环带](results/R939-a-regular-translation-annulus-with-one-closed-generator-has-only-the-generalized-cylinder-flex-and-a-quantitative-planar-stability-bound.md)已经分类。两根真材料母线保持加法、其中一根闭时，另一根若有一时不直，则同一度量的连续形变只能刚动。直柱仍能弯动其平面截形。平面闭母线另有有限应变下的整环位移界。现有独立极帽和空间三场的电影不受此限制。
 
 [初体与初速度的实际联立试验](notes/2026-12-05-47530381381-a-new-separating-velocity-changes-the-early-spindle-motion-while-the-actual-initial-shape-remains-fixed.md)只取一个速度方向，初体全幅未获准，所以真实初体及 $I_0$ 仍是之前同一对象。真实初应变速率峰 .15542→.13204、RMS .01441→.01527；三独网初速峰 .13242–.13641。修改后的前时段保持双帽同一真球度量与终极距 7.30，但较晚原场仍使全时误差 .221–.222、两序球穿入。下一采取最坏方向的完整矩阵约束。
