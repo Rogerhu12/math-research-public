@@ -42,9 +42,11 @@ R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位�
 
 ## 当前接续
 
-global：固定E153同2/17的真E[9]平移参考、3处和严格L中心；区间脚本待公开提交。arithmetic：纯q唯一素位及同p多惰q中心稿待根审，原横向估值未付。projective：R1179固定2窗、R1180原17主投影primitive已登记；继续实际H3的17余核块间比较及同S相邻系数。终端持续502/offline；私库本小时实际pull已尝试但未成功，不改最后成功读点，继续重试。恢复先备份本地未推R1177，再核已发版本对齐。
+global：固定E153同2/17的真E[9]平移参考、3处和严格L中心；区间脚本已公开提交，等实际回执。arithmetic：纯q唯一素位及同p多惰q中心稿待根审，原横向估值未付。projective：R1179固定2窗、R1180原17主投影primitive已登记；继续实际H3的17余核块间比较及同S相邻系数。终端持续502/offline；私库本小时实际pull已尝试但未成功，不改最后成功读点，继续重试。恢复先备份本地未推R1177，再核已发版本对齐。
 
 ## 公共计算回执
+
+固定E153中心新作业：check-e153-original-central-value.py，N=280908、符号+1为独立地方字符稿的输入；前2048项独立整点数，Machin/指数有理区间及完整尾界，未运行结果不登记为非零证书。私库API于22:59:55 UTC读到965045fcb34e52e0525adbdd1303625423d72146，根README blob同旧且QUEUE仍本会话进行中；这不冒充实际pull。
 
 原两源异常处公开计算 run47578520860/job145857362272 成功，脚本check-theta-ratio-exceptional.py，--sixth768，独立raw jets至72，110个binary及7个charge见证通过。规范估值行SHA256 4897999b0e7c26e2fca3cc6801f2fea1971d37da41b7003cd3da64be8a97d8c5；完整stdout SHA256 f8a1e211c94abaeebfc243cb90ace5df75477a6a631f6c21ea7f4443d72578ea。此前47576084596仅YAML解析失败，已修复。
 
@@ -62,4 +64,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE确证仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64和实际ff-only pull接通，稀疏索引正常。
-- 本次API根/题规则核验：2026-12-05 22:59:51 UTC，读到b0906bfd94488c14e8d23e7f007ff09b12272314，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 23:02:08 UTC，读到cc2a74a376700a14159e2a8e60d10d11a67b62df，hash仍同上。
