@@ -28,3 +28,28 @@ The module accepts uniformly spaced optical samples and any finite sine vector, 
 With all 48 input harmonics, the floating positive-root values are approximately \(C(0)=.589398,\ C(\pi/2)=.810669\); the corresponding 48-harmonic negative target gives about \(.593261,.805666\). The 19th source update has maximum sampled Fourier coefficient change below \(2\times10^{-11}\). Using only the first 20 input harmonics changes the first-axis return to about \(.59442\). In particular the sign of that apparent axis defect depends on the cutoff. The full returned cosine coefficients are exposed by the exported routine. The compact seam cannot be inferred from the two axis numbers.
 
 At the simple root \(d\to0\) and \(U_\theta^2\) can remain nonzero. At a nonzero mixed datum the derivative of the quadratic source with respect to \(V\) contains \(-U_\theta^2/(d_0+V)^2\) there. The fixed finite iteration gives no frequency-independent bound on the Green map in this degenerating collar. Nor does the finite negative vector enclose the continuum data. A positive existence or sign certificate would need the appropriate full estimates and controlled data. The [R395](../results/R395-spherical-pole-positive-cap-with-complete-finite-budget.md) full geometric assertions continue to require true complete matching.
+
+
+## A finite refinement and an exact energy identity
+
+For the same 48 prescribed Fourier coefficients a separate native calculation used 1500 radial cells, optical cutoff \(5.4\), 160 positive response harmonics, 641 angular points and 23 damped passes. It returned \(C(0)=.58933804644,\ C(\pi/2)=.81067189726,\ \langle C\rangle=.71549297042\), with largest sampled source change \(4.56\times10^{-13}\). The largest individual coefficient among the added output frequencies beyond the default 108 positive harmonics was below \(4.92\times10^{-9}\), and their absolute sum was below \(2.31\times10^{-8}\). The first-axis change from the shorter mesh and cutoff is about \(5.95\times10^{-5}\). Both runs prescribe the same finite input, so this comparison does not enclose the omitted negative input frequencies.
+
+For two **actual** positive disks on the same strictly positive metric, use the inward mixed components \(B_i=-B_i^{\rm out}\), \(u_i=B_i/C_i\), \(w=q_1-q_2\) and \(p=a(C_1-C_2)\). Write \(\delta A=A_1-A_2\), and likewise for the other entries. Then
+\[
+ w_y=a\delta A,\qquad w_\theta=a^2\delta B,\qquad
+ p_y=w_{\theta\theta}/a^2+bw_y .
+\]
+The common positive determinant gives exactly
+\[
+ \delta A=(u_1+u_2)\delta B-
+          \left(u_1u_2+\frac{K}{C_1C_2}\right)\delta C .
+\]
+Thus \((\delta B)^2-\delta A\,\delta C\)
+is \(C_1C_2(u_1-u_2)^2+K(\delta C)^2/(C_1C_2)\). Indeed the first summand is the product \((\delta B-u_1\delta C)(\delta B-u_2\delta C)\). Integration by parts around the full material circle gives the nonlinear identity
+\[
+ \partial_y\left\{\int wp-\frac b2\int w^2\right\}
+ =-a^2\int\left[C_1C_2(\delta u)^2+
+                       \frac K{C_1C_2}(\delta C)^2\right]
+   -\frac{b_y}{2}\int w^2 .
+\]
+Here \(b_y=-K-b^2\), so the last term on the right is nonnegative. To integrate through the pole, normalize the two additive constants to give \(w=0\) there; then \(w=O(r^2)\) in the distance \(r\) to that regular pole, \(p=O(r)\), while \(b=O(r^{-1})\). This justifies integrability and vanishing endpoint terms. The elliptic comparison for the primitives bounds \(|w|\) by the oscillation of its rim value in this gauge. The identity controls the nonlinear difference of the two physical shear ratios and the curvature-weighted angular curvature difference; it gives no unweighted root derivative norm by itself.
