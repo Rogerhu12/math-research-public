@@ -1,0 +1,8 @@
+{
+  "source_commit": "ca6b2c2780596289144216be9a868635f9364c93",
+  "retained_current_manifest": "results/runs/47553641714/extension-1-a45-read-original-thinner-wall-minimum-and-connected-flanks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1808,
+  "tracked_directory_before_bytes": 199945618,
+  "registry_sha256": "fcd5c6145f12c7e61c5352ff3c8236977e64777cb20c90ab0ca4a23ed369e755"
+}
