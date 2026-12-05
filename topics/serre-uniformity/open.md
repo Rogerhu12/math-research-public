@@ -11,6 +11,8 @@
 
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
+[R1925](results/R1925-original-first-crossed-coefficient-and-exact-central-vanishing.md)：原正标签b_h,1对全大p恒零；负标签r₋>0⇔b_h,2=0⇔真实L(f₋χ₋p,2)=0，且b_h′,1随之自动零。真整数首位同余、同一端点、Wald同平方类的偶赋值及亚凸界支付系数等价；Burungale–Tian任意p的CM逆定理加原Selmer夹含支付类群反向。 原浅支必要条件现在为b_h′,2=0或负标签中央零；所得两个正密度素数集上b_h,2真非零。没有全大p中央非零或正标签剩余单系数非零，全部E覆盖仍缺。
+
 [R1924](results/R1924-original-CM-endpoint-and-Robert-two-layer-integral-elimination.md)：同一原非中央I₂精确等于原六p挠点纵坐标惯性槽乘单位，指定p位赋值相同；与同一Robert真单位p²整格联立，单位行列式给rε≥2⇒B_h∈p²、B_{h+e}∈p、B_{h+2e}整。正标签另有35B_h/p²+84B_{h+e}/p+40B_{h+2e}=0(modp)。 原最大raw格在R1922负标签消失时仍须满足此正标签条件；尚缺独立非零，不能把h′或另一p位当作同一端点重复计数。
 
 [R1923](results/R1923-original-even-and-p-ramified-conductors-and-two-fixed-sign-exclusions.md)：原实际χ=δ₂ε及互补δ₂覆盖，分别在准确共同正根数支上，非整异常都迫去p导子D₀>c p²/log⁴p，允许偶导和p分歧。取消到Steinberg时恢复全部p系数；互补偶主系列亦逐型支付。故δ₂=1或χ₋₄的全部原异常在大p时必j整，不限立方类或原分子支撑。 表中相反根数、变化超界D₀和所有整j仍需独立输入；互补δ₂=χ₋₃的原自动中央零也未改变。
