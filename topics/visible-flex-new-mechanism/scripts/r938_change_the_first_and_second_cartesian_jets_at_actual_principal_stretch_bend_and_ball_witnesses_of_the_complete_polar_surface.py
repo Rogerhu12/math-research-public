@@ -25,7 +25,7 @@ def geometry(W):
 
 def pick(layouts,clock,hard,r,hard_end,counts,widths):
     reflections=np.array([np.diag((i,j,1.)) for i in (-1.,1.) for j in (-1.,1.)])
-    candidates=[[] for _ in range(5)]
+    candidates=[[] for _ in range(6)]
     flip=np.array([1.,1.,-1.])
     for W,q in layouts:
         N,k,direction=geometry(W)
@@ -48,6 +48,12 @@ def pick(layouts,clock,hard,r,hard_end,counts,widths):
                     if i>=len(q) or not free[i]:continue
                     v=sg*ray*(flip if id0>=hit['base'] else 1.)
                     candidates[4].append((score,W[0,i],v,v))
+                    if id0==source:
+                        tangent=v-np.dot(v,N[i])*N[i]
+                        magnitude=np.linalg.norm(tangent)
+                        if magnitude>1e-4:
+                            # This tilts the true source normal while fixing the position and first fundamental form there.
+                            candidates[5].append((score*magnitude,W[0,i],tangent/magnitude,N[i]))
     centers=[];vectors=[];directions=[];radii=[];orders=[];types=[]
     for group,pool in enumerate(candidates):
         old=len(orders)
@@ -56,7 +62,7 @@ def pick(layouts,clock,hard,r,hard_end,counts,widths):
             copies=reflections@center
             if len(centers)>old and np.min(np.linalg.norm(np.asarray(centers[old:])[:,None,:]-copies[None,:,:],axis=2))<.67*width:continue
             centers.append(center.copy());vectors.append(vec.copy());directions.append(direction.copy())
-            radii.append(width);orders.append((1,1,2,2,0)[group]);types.append(group)
+            radii.append(width);orders.append((1,1,2,2,0,1)[group]);types.append(group)
             if len(orders)-old>=counts[group]:break
     if not orders:raise ValueError('All physical witness centers lie in the hard collars')
     return dict(centers=np.asarray(centers),vectors=np.asarray(vectors),directions=np.asarray(directions),
