@@ -29,7 +29,7 @@
 - R72–77原GH消零与同一finite jet全位预算保完整wild/old常数；cofinite双bad给兼容raw解析解。R79/80原physical解必须非代数且非D-finite。R81二次tame unit与finite方向分母下界、实际支持乘积下界已付，但非principal。R82同一raw共盘与physical必须付ℓ^(3n/2)、真正horizontal惰½HlogH费用已付。
 - R78同一622 old域的原negative jets、有效minor窗、Mellin节点/全部阶乘、坏head改号及原辅助q半径2q/(q²−1)已付；各位基线须扣净。R84dyadic真非挠余因子与半类差非零已付，半和仍是M′。
 - R85每个原signed cell在反轴除点域全整、全复嵌入一致有界；R87同一原截面的signed两轴互反含全部Gauss相位。R88唯一trace-zero X在反轴完全整，bad恰全局整，非零时π分母精确j−1−v_pM′。其house/能量界、Gaussian常数校准及固定circle分布仍与bad兼容；不能换任意整原像或取振荡radial值作普通点值。
-- R90同一负母完整Mellin P与实际负Heegner族同T阶；在old全split p上，原usual有限恰P′(0)≠0，也恰存在e使v_p b^-_{(p−1)p^e−1}<2(e+1)。bad给P∈T²及所有j的2+2v_pj整除。固定锚只给同prime-index特征零相对密度一非零，未给moving-p浅赋值。新补篇证明所有充分大split p的每个原CM child像均非挠，因此裸Euler primitives的physical radius精确止于首壳；不外推到带nonprincipal可逆项的固定差分。
+- R90同一负母完整Mellin P与实际负Heegner族同T阶；原old全split范围由R94以实际Qp connected线、两变量slope0 regulator和层相位刚性扩到所有充分大Gaussian split p。原usual有限恰P′(0)≠0，也恰存在e使v_p b^-_{(p−1)p^e−1}<2(e+1)。bad给P∈T²及所有j的2+2v_pj整除。固定锚只给同prime-index特征零相对密度一非零，未给moving-p浅赋值。新补篇证明所有充分大split p的每个原CM child像均非挠，因此裸Euler primitives的physical radius精确止于首壳；不外推到带nonprincipal可逆项的固定差分。
 
 - R91固定四Gaussian方向的真实负母二阶逆K：所有good位首壳、joint inert无条件第二壳、joint old-split ordinary bad第二壳；physical代数坐标共同分母含全部t_p与p>N的D(n)。K几何超越但scalar图非A-analytic；scalar和half-weight的size缺陷在全部大惰p发散，已严格排除A-analytic。全去权K/J′亦有真实四向Petersson谱超越；其首壳极恰由原Z₁决定。裸D的E-split prefix已≳HlogH；真scalar graph幂表/外幂分别有½HlogH、¼H²logH惰下界，两者对象不同。继续完整去权后的全位实际条件。
 
@@ -49,7 +49,7 @@ R88–90及finite阶数更正已在API恢复后补同步，实际评论号见[�
 
 20:10公库再次以blob:none/no-checkout/sparse-index恢复partial clone并真实pull，读5f733d36；19:52私库经显式blob:none浅fetch、只读snapshot checkout后真pull成功c7207498。三个规则blob仍未变。API限流与offline时仍保完整待提交文本，不把API读main称pull。
 
-- public_read_commit: b89336cb8707ed0f0a60cdea4b69ebd19c939a1a
+- public_read_commit: 7026bdca02c065c321301b6ac980d51895302bfa
 - private_read_commit: c7207498e244e65d226812d1beb6a79f2b063196
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

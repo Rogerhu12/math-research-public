@@ -231,3 +231,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R93 补篇 — 两原首壳对数秩与同一矩阵的线性列窗
 
 [完整证明](results/R93-supplement-a-linear-common-column-window-for-the-two-original-rows.md)。所有充分大old-split锚的两个原individual CM child对数行有秩二：CM高度发散使每个点对避开一切proper algebraic subgroup，有限Galois轨道和有界torsion给至少五个独立点；本文直接以五点插值、Bézout及乘积公式排除共同一维p进log线。再用R93真非零两列residue和单位confluent Vandermonde，任2n shifted行在0≤j≤(ℓ+4)n+C已满秩。C依固定锚，不宣称首2n列normal，也未给原complete tame和的跨p非零；完整wild/E-split/arch成本仍须付。
+
+
+## R94 — 原完整Mellin比较扩至全部充分大Gaussian split素数
+
+[完整证明](results/R94-the-original-mellin-comparison-at-all-gaussian-split-primes.md)。在实际E_(311d)/Q_p的单一connected原线，以residual H0/H2消去构造真实两变量自由lift，twist−1后Loeffler–Zerbes slope0 regulator有界且augmentation恰非零Euler比乘原log。完整old Frobenius周期的同层Fourier式保共同unit和未知幂相位；全文证明bounded幂级数的层相位刚性，故原Mellin与loc z同T阶。usual原positive primary有限恰M′(0)≠0现在覆盖所有充分大Gaussian split p，无须old全split；不把高unramified度H1错作一维，不插入假normal-basis常数或field-degree平均。尚未给跨p非零。

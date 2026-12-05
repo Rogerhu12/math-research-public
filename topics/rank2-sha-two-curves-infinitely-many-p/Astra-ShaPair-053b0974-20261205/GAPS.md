@@ -231,3 +231,8 @@ pure-wild锚是一种预先可选的固定four-tuple，不是假称每个已冻�
 ## R93 线性列窗已付，principal与全位仍缺
 
 新补篇以同一固定锚证明J=O_ℓ(n)，故最大列本身不再是缺口。两原individual CM点的log矩阵rank2与原principal sum是不同对象；证明前者没有排除两原usual primary同时无限。实际共同minor还须承担原全部分母及arch，不能把第一壳rank项O_ℓ(n²)当成全预算。高度比较的辅助固定cover和isogeny均有固定degree，未以变化degree吸收未知成本。
+
+
+## R94 新范围与整常数的边界
+
+old完全split已不再是原Mellin阶数比较的前件。canonical W-valued regulator保留实际Galois-equivariance，不能把character-dependent Yager值改成同层常数；本文先作真实Fourier比较，再以augmentation-one单位下降。层相位刚性只用固定valuation的u_v及bounded series，未将未知c_v预设为连续插值。尚未声称M/B整体为整unit，也未将新M′的赋值等同R89的Γ。

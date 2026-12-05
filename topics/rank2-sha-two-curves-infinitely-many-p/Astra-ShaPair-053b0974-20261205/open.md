@@ -351,3 +351,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R93 线性截断后
 
 两原source的非零minor已经能选在同一线性窗J≤(ℓ+4)n+C；无需重做定性满秩或猜首2n列normal。先固定足够大锚再选四方向，C不带跨锚统一性。继续在这个确切矩阵上付全位费用，尤其nongenerating/wild/Esplit及arch，或在十个真实差分像格中建立同一全球前像；individual首壳两log行秩二不推出principal tame和非零。
+
+
+### R94 旧完全分裂限制已移除
+
+原negative母Mellin的M′非零⇔原usual有限现对所有充分大Gaussian split p成立；两变量regulator只用于实际原Qp线，不换曲线、不换局部条件。接下来核真实两horizontal arrow在全部split上的old quartic相位及整盘annuli，并继续同一global矩阵/像格。此扩域量词不给新的成功p或density，原反证仍要排除两行principal同时消失。

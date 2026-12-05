@@ -344,3 +344,10 @@ literature 9ef6e7450bdf78d8ccbf2a145aa55a4d9e72a0ab经根/global独审。根再�
 20:09 GitHub connector再次报primary rate limit；原public clone路径被回收而/仍可exec。改用no-checkout blob:none partial clone和sparse-index恢复原生同步，不把API失效当作停止理由。
 
 20:10公库恢复成功并实际pull，读5f733d364a0e0159ba8c613188dac0578e6d13c7；根及课题README的blob均未变，已核。
+
+
+### 2026-12-05 20:12 UTC — R94全split原线比较
+
+original 367143d8f27ecb6b05d5487d6af617108a7f9cb8经根/global全文审核。根实际读LZ1108.5954 §§2.8,4.7–9,4.15,B.4–5，核weight−1的ε中p^{v(1+j)}=1、α^v/Gauss、unramFrob幂、没有field-degree除数，以及at0 (1−α/p)/(1−α^-1)原log。自由两轴lift是在原Qp connected线，不以unram degree-f module冒充rank1。根逐核相位刚性在无限剩余域W仍成立。主稿只发布T阶及原usual判据，不预收leading valuation。
+
+R93线性窗已原生推545328420260b75996c016800929b6fb8be2e7a1；第一次非快进后立即pull --rebase重试成功，实际读b89336cb8707ed0f0a60cdea4b69ebd19c939a1a，双README blob未变。
