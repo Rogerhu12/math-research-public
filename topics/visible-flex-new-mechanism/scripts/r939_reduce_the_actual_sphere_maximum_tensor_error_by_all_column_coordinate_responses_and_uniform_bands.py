@@ -9,6 +9,7 @@ import contextlib
 import hashlib
 import io
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -36,6 +37,8 @@ class UniformContinuation(previous.Experiment):
         self.new_response_scalar_rhs = 0
         self.response_factors_reused = 0
         self.geometry_bases_reused = []
+        for file in self.selected.glob("geometry-base-*.npz"):
+            shutil.copy2(file, self.out / file.name)
         self.save_summary()
 
     def point(self, I, coordinates, B):
