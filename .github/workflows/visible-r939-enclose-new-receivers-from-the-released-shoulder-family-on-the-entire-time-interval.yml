@@ -1,0 +1,31 @@
+name: Certify the actual new receivers and their extended open caps at every real time
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-enclose-new-receivers-from-the-released-shoulder-family-on-the-entire-time-interval.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hard:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_all_thirteen_new_isometric_polar_disk_schedules_and_their_moving_outer_and_inner_centers_over_the_entire_time_interval.mjs
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_the_entire_moving_enlarged_spindle_caps_including_both_true_hard_collars_at_every_real_time.mjs
+      - name: Verify both pins and bound the new caps at all real times
+        run: |
+          set -euo pipefail
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r939_enclose_all_thirteen_new_isometric_polar_disk_schedules_and_their_moving_outer_and_inner_centers_over_the_entire_time_interval.mjs)" = "1982adca0ba7bab6c6f812c7bc591cfda1e80008"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r939_enclose_the_entire_moving_enlarged_spindle_caps_including_both_true_hard_collars_at_every_real_time.mjs)" = "2b4f4c11cf715dbaacc0ad0adbbf85e2d06f9ebf"
+          node topics/visible-flex-new-mechanism/scripts/r939_enclose_all_thirteen_new_isometric_polar_disk_schedules_and_their_moving_outer_and_inner_centers_over_the_entire_time_interval.mjs | tee bounded.jsonl
+          test "$(wc -l < bounded.jsonl)" -eq 13
+          sha256sum bounded.jsonl
