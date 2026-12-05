@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H020-fixed-half0-complete-natural-midpoint-complement-and-source-response",
+      "script": "H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.json",
+        "--plan-sha",
+        "8ff66fb01d06e4f27d8f849e7bda32f743948ad1463a16c42098093df541881f",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}
