@@ -146,3 +146,9 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 - 47512115727 完成 18 个全方向有限谱模型，2 次真实接受，第八新全网揭示 .716 焦门失守。[八网结果及严格端界](notes/2026-12-05-47512115727-two-finite-physical-and-material-updates-reduce-the-fixed-spindle-metric-error-and-an-eighth-layout-exposes-a-curvature-peak.md)。
 - 47514090612 两次真实修弯后九个完整云均过有限 .716 焦/异号球门，固定度量峰 .110459843；极帽刚姿未入选。[正式结果](notes/2026-12-05-47514090612-two-compact-spatial-corrections-repair-the-eighth-spindle-focal-peak-and-a-ninth-layout-tests-the-same-fixed-metric.md)。
 - 47514795529、47514951918 完成真实十云参考贴片与另两真标邻域复核；分别登记不同物面的焦峰。[联合正式记录](notes/2026-12-05-47514795529-and-47514951918-the-two-earlier-focal-witnesses-are-repaired-but-a-neighbouring-bend-survives-and-five-reference-patches-change-the-ten-layout-world.md)。
+
+## 2026-12-05 11:42 UTC：完整联合谱与旧六迹真实峰之后换五固定物体
+- root 475121工作.107211/独.129792、475132三目标.111736/第三.114824分别正式ea0ae9f0/18e98dc1；9密源在475130入口失败前已付，修后恢复无重算，全部查询留工件。
+- root 475145纯读45旧场揭κ1.407859，正式d96756a8；475112七首次幅全拒旧r=.736门，正式1e7d3294；结论均直推，不能以纯改标修真实曲率。
+- root 新47515427329恢复475127五实形+475117原标，固定真实I0，完整双材谱/精确全域逐层坐标证；仅科学Actions需求新增根外workflows，根§2授权，旧方程/面积/物步不重。
+- Native106真pull两库11:27:07、四文件同、push ddcbee4e，正式132b95d7；完整H前态29ad83a0/6ea4a4ad保后更新241cbb7e，open/results同步；三支新空间/九时/真实受体持续，未完成。
