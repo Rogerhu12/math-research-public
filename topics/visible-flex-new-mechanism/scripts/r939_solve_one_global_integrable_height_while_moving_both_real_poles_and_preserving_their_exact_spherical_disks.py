@@ -88,6 +88,7 @@ class Sheet:
             mat[:,0,0]+=b[:,0];mat[:,1,1]+=b[:,1]
             lam,vec=np.linalg.eigh(mat)
             worst=max(worst,float(np.max(abs(lam-1))))
+            if cap==0:continue
             large=lam[:,1]-h
             for i in np.argsort(large)[-cap:]:
                 if large[i]<=1e-8:continue
