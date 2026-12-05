@@ -188,3 +188,5 @@
 [47525682984零新几何诊断](notes/2026-12-05-47525682984-the-independent-material-peaks-pass-through-empty-working-spline-cells-while-the-exact-pullback-and-curvature-identities-agree.md)（19a75d00/98e0b692）：48/48峰在三层路径中经过空工作样条格，16首峰每层皆空；完整Gram回拉误1.78e−15、同物理点曲率误1.20e−14，排掉这些实点的链式实现错误。全575源六迹只读，科学.736807s，工件15934937574。下一用真实A2和逐knot格覆盖新网，不把有限覆盖冒充全域误差证明。
 
 - [Seventy-two joint Cartesian and material steps reduce the working full tensor errors on four spindle bridges. Independent layouts resolve errors through .27568 and terminal curvature 3.15783.](notes/2026-12-05-47524091265-seventy-two-coupled-spatial-and-material-updates-reduce-the-marked-metric-error-on-four-real-spindle-bridges.md)
+
+- [Four interior material positions on the sixteen-layout spindle require physical motion in every one-ppm thick realization. The six-position radius exceeds .00433 and the hard-pole four-position radius exceeds .00155.](results/R939-four-interior-material-positions-force-a-positive-physical-change-in-any-thick-realization-of-the-sixteen-layout-spindle.md)
