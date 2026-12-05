@@ -2,6 +2,8 @@
 
 ## 最新完整实物与精度范围
 
+- 12月5日 [全球面内在球面积阻断](results/R938-intrinsic-ball-areas-exclude-every-registration-of-the-balanced-bent-sphere-movie-at-one-part-per-million.md)：原两端固定物像在任何重标/参考下误差 $>.00039$。[474524 的逐点等面积球面与联合真步](notes/2026-12-05-47452429078-a-grounded-area-map-matches-the-full-sphere-density-and-the-first-joint-world-step-is-rejected.md)：九时相两个独立物料网 $.45005/.45009$，首次实步六幅全拒。
+
 - [474506 整个转角区间的厚闭球、两真极度量及三个整体不变量](results/R938-a-closed-bent-sphere-preserves-two-polar-metrics-area-and-the-complete-minimizing-pole-distance-through-a-thick-large-motion.md)。1536/1536 有向格给全部时刻 reach $\geq .68$、初径小于 $6.64843$；同一末态 $\delta_{\rm mat}>2.17958,\ \delta_E>.56946$。原材料外经线长仍变，故需要新的全形/标修正。
 - [474497 的闭球全时间实物与共同度量搜寻](notes/2026-12-04-47449710055-two-fixed-polar-metrics-survive-the-full-sphere-motion-while-the-common-metric-error-remains-large.md)：固定两个单位球极片、同一对极的完整最短路、总面积及 $\int K_+$；初末极弦 $6.39831\to2.00937$。三个新方向18幅、接受两步，两个独立全场的同度量误差为 $.69591/.69631$。
 
