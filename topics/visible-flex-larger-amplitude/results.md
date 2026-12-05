@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)**：同一7e1修正整世界的152+152片有向核给2.56996<D<2.57000、reach≥.257002>.1D，完整非零材料图805×256核det>.6291411及两端/镜腰/极点C²给全周期作用。配原腰/固定标付宏材料商和像差，稠密Gram仍.00391116850，未达1e−6；完整源码、实际本地输出及公开复核入口在正文。
+
 - **[R1314](results/R1314-rolled-cap-endpoint-signed-work-and-actual-shoulder-audits.md)**：承接相邻R938的通用面积式，证明本题真rolled帽辅助面积恒零、真实椭圆缺额>.22438、同一单调半径上的精确闭环局部正负输运及真柱四次起始符号。两真实父的GL6/10完整分片重积和端矩修正仍有平均Gauss余量.05866053/.17161157，非精确全肩或完成证。
 
 - **[R1313](results/R1313-scalar-gauss-residual-controls-a-closed-cartesian-shoulder.md)**：给两端真矩满足后的全Cartesian闭肩重建及Gauss残量到Gram/曲率的转移；端焊接和有限角截断不替代同一世界的小Gauss残量、全谱与全reach。补入已发表正文的根索引入口。

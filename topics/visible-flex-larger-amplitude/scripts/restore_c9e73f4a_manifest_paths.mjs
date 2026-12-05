@@ -10,7 +10,7 @@ table.values = table.values.map(row => {
   if (!Array.isArray(path) || path.length !== 2 || !Number.isInteger(path[0]) ||
       path[0] < 0 || path[0] >= spec.prefixes.length || typeof path[1] !== 'string')
     throw Error('Invalid path');
-  return [spec.prefixes[path[0]] + path[1], ...row.slice(1)];
+  return [spec.prefixes[path[0]] + path[1] + (spec.suffix || ''), ...row.slice(1)];
 });
 delete table.path_prefixes_v1;
 const out = Buffer.from(JSON.stringify(d) + '\n');

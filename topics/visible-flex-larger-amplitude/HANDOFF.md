@@ -5,6 +5,7 @@
 ## 同步和保存
 
 后续真pull/rebase读入（两README逐次无差异）：
+237bd73d3a6c195d67941311f5b3fab253c31f56
 c2dc7ce0e73a3863183c0c87f0cc5d31c2219221
 ad9f116131bd0c7ee4d8d714f374a4963c11861e
 c7ea265692dde9987ff36f44c264c80a3033a086
@@ -60,6 +61,8 @@ af114c8a27244e12ffd2833dcb5ad027a7e0dfb2
 06c9a218e7ccad9d910c05da45548ca917593e87
 63f709f63e20e7bdd16defec81ccf8f1bb816966
 721e9a14b2ef1e22c65aaa52e3e3fc46e16d9492
+c55904595a9b9d7859c536874d182cb100b2ae76
+4c9207b444f89acc3f2e6601faa9dabe47a6e4f9
 
 
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
@@ -95,7 +98,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 基础真物理输入2228/2286的完整run/job/artifact与SHA在[接手实读](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)及各消费者；所有新世界须独立核验。
 
-- **固定g真实柱全肩主线**：[伴随实返、严格失败和宽肩续源](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。47462135764/job145489990687/art15908965704八步非零接受.00439913→.00390975629，错位.00391116301；唯一末世界414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49。全g仍58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686，原7add锚/完整carrier/guide必须一起继承。该414c严格内结曲率反证Dκ>10+108736943/2500000000000，厚度不合格，只作中间父；新宽肩4+2已增全真结角峰防护并保全部g。前7add的[152片全管](notes/2026-12-05-c9e73f4a-refined-thickness.md)仍有效：2.56920<D<2.56923、reach≥.2569235>.1D，不能转给414c。目标材料全Jac和1e−6仍欠；独立真rΓ回执在[真肩](notes/2026-12-05-c9e73f4a-true-core-shoulder.md)，旧joint1坏g排除不变。
+- **固定g真柱全肩**：完整58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686、原7add锚/14845非零carrier/guide全部继承。旧414c有严格Dκ>10的内结反证，见[实返](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。[R1315](results/R1315-repaired-normal-tube-and-global-material-chart.md)的7e1a20f8742f45c6d6c69ab9486a6ae104bcd2c71393f8eb96f82f951d286904全152+152片实核2.56996<D<2.57000、reach≥.257002>.1D，完整805×256材料核det>.6291411；稠审Gram仍.00391116850。新宽肩47467668839/job145508392626/art15910807668六接受末2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f两网.00388128036，根已读35科学行/11SHA；新世界全几何/P另核，正接独立纵向世界自由。R1315本地最终1296B全图回执已付；58e帽缘K斜率−27.8338，不触发R1306正斜率条件。公开全复核随本批发布，正式回执待收，不借旧证。
 - **原射线和保持旧腰二jet的路线已封存**：[全部实际回执/精确排除](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed峰约.006086；原射线47452750690的全114048盒及C²已付，但旧腰两轴精确K异号，所有从t³起的倍乘仍不能把腰当精确圆轨道，已取消此族自由A后继。旧47442378323仍在step9，必须收真实末态。
 - 旧exchange/Hamiltonian/mobile各真实失败、通过边界和全部run/SHA仍由[压短前完整H](https://github.com/Rogerhu12/math-research-public/blob/28073537d908bf87be980322532bf77ad2a09fec/topics/visible-flex-larger-amplitude/HANDOFF.md)及所链完整notes保留，均已读，不重跑相同输入。
 
