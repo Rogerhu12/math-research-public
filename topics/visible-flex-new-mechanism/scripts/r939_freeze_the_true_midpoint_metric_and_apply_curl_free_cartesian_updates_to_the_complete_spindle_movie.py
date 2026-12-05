@@ -26,6 +26,7 @@ class Pieces:
                 for k in range(3):
                     l=6*i+3*j+k
                     self.D[:,:,l,k]=coef[:,:,k]*tem[:,j,None]*radial[None,:,i]
+        self.phi=[np.array([(sg*s>=bound).astype(float)]) for sg in [-1,1]]
         self.tref=tref;self.n_time=plan['temporal'];self.m=30
         if np.max(abs(self.D.sum(axis=2)-coef))>1e-10:raise ValueError('whole Hodge direction split')
         self.tau=0.;self.current=None
