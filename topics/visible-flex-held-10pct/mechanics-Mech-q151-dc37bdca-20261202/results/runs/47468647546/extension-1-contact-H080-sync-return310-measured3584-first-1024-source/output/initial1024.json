@@ -1,0 +1,118 @@
+{
+  "owner": {
+    "physical_parent": {
+      "origin": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+      "original_operator": "36482cde45eeeb04acbd204d148cf72181163f873dc618cdd82be5eca3786596",
+      "A": "dbfd21d50c4a25dfc67ef25687d0f5a7cca795777df5a3c7ec4dd1c257e4ae31",
+      "W": "d499946dac780e8aa34261476f3ebe6fe63e29eeb351d04d48909d18609ec9ad",
+      "H0": "1adebd24cc706f7eae8b1d3a47f8c191a973319b0227dffa734cbb75c96b2fb3",
+      "patches": [
+        {
+          "label": "plus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": -1,
+            "q": 0.01164959169458124,
+            "u": 2.382783490515696
+          },
+          "sigma0": -0.01164959169458124,
+          "u0": 2.382783490515696,
+          "radius_mm": 4.764919065995629,
+          "radius_to_equivalent_active_disk": 5.0,
+          "g_sigma_sigma": 3706.4568629180762,
+          "g_sigma_u": -1.3878043024748912e-08,
+          "g_u_u": 3706.5768545268415,
+          "sigma_bound": 0.07826652529024908
+        },
+        {
+          "label": "minus",
+          "source_peak": {
+            "chart": "shoulder",
+            "side": -1,
+            "q": 0.01164959169458124,
+            "u": 5.524376144105489
+          },
+          "sigma0": -0.01164959169458124,
+          "u0": 5.524376144105489,
+          "radius_mm": 4.764919065995629,
+          "radius_to_equivalent_active_disk": 5.0,
+          "g_sigma_sigma": 3706.456862918076,
+          "g_sigma_u": -1.3808977630096652e-08,
+          "g_u_u": 3706.5768545268434,
+          "sigma_bound": 0.07826652529024908
+        }
+      ],
+      "physical": 3591,
+      "allowed_shell": 3584,
+      "spring_coordinates": 0,
+      "source": "g5t512",
+      "common_face": [
+        96,
+        512
+      ],
+      "plan": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988"
+    },
+    "endpoint": "94b4507baf082a58e709151a740687aba32eac8d1506e236e542a1b2e4f795a2",
+    "source": "g5t1024",
+    "registration": "dbdf5e2140eecd92dc147cc5f0bdcff71de582e34de91a7d7db77029aeef3690",
+    "old_operator": "968b77ea3530a5dce7075dde6e8e8a7b66628a63a9aa50c06d329abe5b88a5a5",
+    "source_axes": [
+      "g3t1024",
+      "g5t2048"
+    ]
+  },
+  "measured": {
+    "membrane_J": 0.009948564542483246,
+    "bending_J": 0.09248061038111159,
+    "shell_J": 0.10242917492359482,
+    "min_area_ratio": 0.9988209517774886,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0013757852328052523,
+      "middle_max": 0.002755440011170285,
+      "exterior_min": -0.011725846090101154,
+      "exterior_max": 0.007583264366703519,
+      "interior_min": -0.008668904127774308,
+      "interior_max": 0.016273016681129033
+    },
+    "source_rule": "g5t1024",
+    "x_sha256": "c445bec8f1f651642ff11e4b5f2f38756a30364b88a844e2053efcfae38eab0b",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "total_potential_J": 0.10273369270932285,
+    "contact_J": 0.00030451778572803057,
+    "finger_J": 0.0,
+    "drive_torque_Nm": -0.4047327717210766,
+    "upper_drive_torque_Nm": -0.1990908050423796,
+    "lower_drive_torque_Nm": -0.20564196667869697,
+    "finger_N": [
+      13.271721866972925,
+      13.27172186697718
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "finger_area_mm2": [
+      3.190481126436852,
+      3.190481126436852
+    ],
+    "C_over_C0": 1.1248136749839661,
+    "projected_C_mm": 10.097768466190274,
+    "projected_S_mm": 7.423054584309617,
+    "amplitude_ratio": 1.3960378515254486,
+    "projected_inf": 0.0010993911936839147,
+    "projected_l2": 0.0017363306089779355,
+    "constraint_residual": 2.7755575615628914e-16,
+    "operator_identity": "69ab96725ecf7838ad8d9e206fd6101a8729d23b47dd9924fb4c4852ad448077",
+    "upper_pose_min_correlation": 0.9998935464588937,
+    "lower_yaw_correlation": 0.9999843634004526,
+    "proper_pose": true
+  },
+  "material_gradient": {
+    "path": "reference_arrays/shell_gradient.npz",
+    "npz_sha256": "6afd04a13a9d886c7c85abb8a1f0f8737fd91be70eb3ad8683034794b165ddfb",
+    "raw_sha256": "56412d2ac4739b7bcb7b43f9cfc1397ef3f2544060f817e7ec4d49e5253c2bfd",
+    "shape": [
+      3591
+    ]
+  }
+}
