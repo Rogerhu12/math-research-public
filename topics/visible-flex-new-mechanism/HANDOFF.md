@@ -1,12 +1,12 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 02:21 UTC。** 全标准前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 02:45 UTC。** 全标准前持续，每条结论即推。
 
 ## 同步、授权与恢复
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 02:44:08 UTC / f44e77ef12271ab2fe2ef16803ec967cfcf0223e**。
 私库最近实际终端 pull 为 **2026-12-05 02:44:08 UTC / 92fca95197820c398b7fbde583d7204637fa68e5**；QUEUE本会话/2026-12-02进行中。
-[Native85实际回执](notes/2026-12-05-native85-actual-terminal-pulls-and-unchanged-research-instructions.md)，attempt35/J145505392388；push5e933f03，工件15909626741。实际heads三README同、QUEUE e39961f0本行同。**下一02:40，绝限03:19:25 UTC，rerun145505392388；保上两句自动接口。**
+[Native86实际回执](notes/2026-12-05-native86-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)56e36f19/0e825131，attempt36/J145511868240；push5cbc8807，工件15910394259。真实heads三README同、QUEUE e39961f0本行同。**下一03:05，绝限03:44:08 UTC，rerun145511868240；保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF立即真实pull--rebase重推。
 无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久GLOBAL/GAPS、exact真大肩、cap真wide体；断则followup。旧3430未导anchor损失保留。
 
