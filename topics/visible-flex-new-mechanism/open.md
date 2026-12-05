@@ -1,5 +1,7 @@
 # open：共同度量、全τ真实厚度及同一宏幅物体仍未完成
 
+- **2026-12-05 09:48 UTC：** [475040 四个真实提升布局步骤及新曲率失败](notes/2026-12-05-47504002325-four-actual-steps-repair-the-promoted-geometry-clouds-and-reduce-their-joint-tensor-peak-but-a-new-layout-finds-a-smaller-curvature-spike.md)（8bc45365/e62633e1）：联合峰.448401→.363329，原及两提升组实际几何门过；新21时held g.371004/κ1.406650仍坏。36forward/27216新RHS、72QP及全部数组art15926203330。继47505529012将三组64云/82区全约束，局部bending半径.725与目标球.716分列；新25时独立。不得转成连续reach或固定g精化。
+
 - **2026-12-05 09:28 UTC：** [475013 六次真实共同参考步及独立几何失败](notes/2026-12-05-47501354746-six-joint-actual-anchor-steps-lower-the-working-tensor-error-but-fail-the-denser-curvature-and-normal-ball-reads.md)（53d9efd3/a5745979）：工作峰.422254→.358359，但两17时held峰.373149/.448401、κ1.40937/1.41226，首球+1.2193e−5，未成几何候选；54forward/40824新RHS全部art15925190703。继47504002325把两held提升为实际约束，联合输入峰.448401；[同一时间样条响应与真法向球导](results/R939-the-same-time-spline-interpolates-every-complete-coordinate-response-and-the-actual-normal-ball-derivative-controls-the-new-contact-rows.md)（36061e04/6c3aa9e9），不重时间PDE/旧FD/已付参考queries，另留21时新布局。
 
 - **2026-12-05 08:57 UTC：** [475002 真实中帧与全体共同动的完整χ响应](notes/2026-12-05-47500202661-a-moving-actual-anchor-passes-the-complete-response-difference-and-takes-three-joint-physical-steps.md)（1dfe307a/9e4cb308）：新输入.440192三取→.422254，动δG差分2.012e−8，27区域配对0差；45新forward/13608新RHS/6804复用/0adjoint。每候选一真实g、候选间g同动，非此前固定g进展。47501354746恢复全部已付参考queries续6方向，辅助r=.716/Dgate7.16，仍待连续证明及ppm精化。
