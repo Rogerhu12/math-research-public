@@ -28,3 +28,21 @@ In particular, when \(B\ge0\) and \(0<l\le wT\le L\) with \(L>l\), the negative 
 
 The full [proof with the geometry and transition estimates](../notes/2026-12-06-e68bc6c3-negative-first-moment-feedback.md) and [integer certificate](../notes/2026-12-06-e68bc6c3-negative-first-moment-feedback.mjs) give the three retained time boxes, the complete true angular enclosure, and the shape calculation. They use the R436 nonlinear certificate and R440's isolated actual zero.
 
+## The second shear moment initially decreases during exact first-moment tracking
+
+Use \(B_j=[P^2/Q]_{\cos j}\), \(T_j=[1/Q]_{\cos j}\), \(Y=w[P]_{\sin4}\), \(Z=w[P]_{\sin8}\) and \(R=T_8/T_4\). Integration of the full Codazzi equation gives
+\[
+ Z'-2R\,Y'=-8w H,\qquad H=B_8-RB_4 .
+\]
+This identity holds for arbitrary radial control while \(T_4\ne0\). The [additional integer observer](../notes/2026-12-06-e68bc6c3-second-moment-feedback-balance.mjs) uses the complete true R436 error and exactly the three time boxes containing the R440 zero candidates. The new interval test on the fixed trial polynomials gives
+\[
+ .01077<B_8<.02015,\quad 1.4961<T_8<1.6876,\quad
+ .1335<R<.1508,\quad .00269<H<.01542,\quad [P]_{\sin8}>.22128.
+\]
+For the last inequality the unshortened lower endpoint is \(0.22128252454580752\). The sides are strict, so the actual R435 perturbation and the sufficiently short R442 matching transition can be selected to retain \(H>0\), \(Z>0\) and \(w'>0\) on a short true tracking interval. On \(Y\equiv0\) there \(Z'<0\) and the positive physical coefficient \(M_8=Z/w^2\) strictly decreases. The interval does not exhaust its remaining positive value.
+
+If a subsequent continuation ends with \(Z=0\) and starts and ends with \(Y=0\), and \(T_4\) stays separated from zero, it must satisfy the full balance
+\[
+ Z_{\rm in}=8\int wH\,d\tau+2\int Y\,dR .
+\]
+Both the independent higher angular modes and the separate radial waist requirement remain in the closing problem.
