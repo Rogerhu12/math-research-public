@@ -80,7 +80,7 @@ def registration(X,Y):
             new=[int(i) for i in np.argsort(dist)[-12:][::-1] if i not in ids][:4]
             if not new or upper-lower<5e-6:break
             keep=p>1e-7;ids=list(np.asarray(ids)[keep])+new;p=np.r_[p[keep],np.zeros(len(new))];p/=p.sum()
-        result.append(dict(parity=int(parity),weighted_lower=lower,grid_upper=upper,sites=chosen,
+        result.append(dict(parity=int(parity),weighted_lower=lower,grid_upper=upper,sites=[int(i) for i in chosen],
                            weights=weights.tolist(),Q=bestQ.tolist(),b=bestb.tolist()))
     return dict(lower=min(q['weighted_lower'] for q in result),upper=min(q['grid_upper'] for q in result),parities=result)
 
@@ -99,10 +99,12 @@ def anchor_diameter(X,s,u,pole,delta=.001):
     de=diffs.max(axis=0);arc=S*np.sin(theta[i])*TAU/na;d=max(float(de.max()),arc)+2*delta
     dv=float(pdist(verts[ConvexHull(verts).vertices]).max());R=(dv-2*delta)/10
     sep=float(np.min(np.linalg.norm(faces-pole[0],axis=2).max(axis=1)-de))-2*delta
+    rim_sep=float(np.linalg.norm(X.reshape(ns,na,3)[i]-pole[0],axis=1).min()-arc-2*delta)
+    sep=min(sep,rim_sep)
     if d>=R or sep<=d:return dict(conditional=False,d=d,r=R,sep=sep)
     e=R-np.sqrt(R*R-d*d/3)
     cap_cover=.5*np.diff(np.r_[-mod.native.b.POLE,rr[:i+1]]).max()+np.pi*S*np.sin(theta[i])/na
     # Between each boundary arc and its chord are segments with endpoints on the same known cap;
     # equivalently use the cone from an arc endpoint onto that full arc, in the preceding criterion.
-    return dict(conditional=True,upper=float(dv+2*max(e,arc/2,cap_cover)+2*delta),
+    return dict(conditional=True,upper=float(dv+2*max(e,e+arc/2,cap_cover)+2*delta),
                 d=d,r=R,sep=sep,face_height=float(e),cap_cover=float(cap_cover),vertex_diameter=dv,vertex_window=delta)
