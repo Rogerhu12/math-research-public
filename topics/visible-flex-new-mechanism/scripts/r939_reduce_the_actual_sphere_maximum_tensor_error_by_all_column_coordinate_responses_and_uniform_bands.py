@@ -282,7 +282,8 @@ class UniformContinuation(previous.Experiment):
         self.initial_read["geometry"] = geo
         self.initial_read["working_geometry_restored_without_repeating_all_pairs"] = True
         self.save_summary()
-        fd_done, accepted_count = False, 0
+        fd_done = not self.cfg.get("check_response_difference", True)
+        accepted_count = 0
         for iteration in range(self.cfg["physical_iterations"]):
             groups = self.complete_responses(state, iteration)
             direction, model = self.uniform_direction(state, groups, iteration)
@@ -320,6 +321,17 @@ class UniformContinuation(previous.Experiment):
                 if (candidate["read"]["maximum_sampled_metric_error"]
                     < old_error - self.cfg["required_metric_decrease"]
                     and candidate["read"]["minimum_sampled_jacobian"] > .04):
+                    charts = []
+                    for frame in candidate["fields"]:
+                        chart = green.Chart(self.R.reg, frame["chart"])
+                        chart.constant = frame["shift"]
+                        charts.append(chart)
+                    certificate = orientation.certify(charts, self.R.reg, self.cfg["orientation_sectors"])
+                    trial["all_time_material_chart_certificate"] = certificate
+                    if not certificate["regular_everywhere"]:
+                        trial["rejection"] = "complete_time_material_chart"
+                        trials.append(trial); continue
+                    candidate["all_time_certificate"] = certificate
                     trial["accepted"] = True
                     trials.append(trial); selected = (candidate, g); break
                 trial["rejection"] = "actual_uniform_tensor_merit"
@@ -338,11 +350,7 @@ class UniformContinuation(previous.Experiment):
                 physical_coefficients=state["physical_coeff"], charts=np.stack([f["chart"] for f in state["fields"]]),
                 shifts=np.stack([f["shift"] for f in state["fields"]]), times=self.times)
         if accepted_count:
-            charts = []
-            for f in state["fields"]:
-                ch = green.Chart(self.R.reg, f["chart"]); ch.constant = f["shift"]
-                charts.append(ch)
-            self.certificate = orientation.certify(charts, self.R.reg, self.cfg["orientation_sectors"])
+            self.certificate = state["all_time_certificate"]
             previous.emit("UNIFORM_CHART_CERTIFICATE", self.certificate)
             for i, description in enumerate(self.cfg["held"]):
                 lay = self.geometry_layout(np.linspace(0, 1, 17), description, "held-%d" % i)
