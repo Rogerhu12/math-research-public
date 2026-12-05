@@ -31,5 +31,53 @@
     "sha256": "bad67a37314e4daf72279466a87a1bc53cdc77ef3c32b03e977b10e2ab431f26"
   },
   "output": "results/runs/47458606490/extension-1-H060-actual-step2p5-return142p5-source-iterate32-to-original-zero/output/",
-  "contract": "3ddc0cf3763678ec9ed1c69b0cd4640ebb9f9ecb49caae9f04b16aeaebeff4e7"
+  "contract": "3ddc0cf3763678ec9ed1c69b0cd4640ebb9f9ecb49caae9f04b16aeaebeff4e7",
+  "zero_face_sources": [
+    {
+      "body": "H150",
+      "h_mm": 0.1,
+      "x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8",
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "sha256": "bccf13960be26790e2c3a94418c1876a4e695b58480af93c918cf0010dfabd5b"
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.2,
+      "x_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a",
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/boundary_event.json",
+      "sha256": "7e38a8b09fd41731d8d987d9755fe6b6281bbfba15ee3831b5d2240f97cb3504"
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.4,
+      "x_sha256": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+      "path": "results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "sha256": "3f47faf60a05dbe531032e0eff0941ee4f7683b6018019ed588cd5fcefaa261a"
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.6,
+      "x_sha256": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+      "path": "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "sha256": "f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f"
+    },
+    {
+      "body": "H150",
+      "h_mm": 0.8,
+      "x_sha256": "186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c",
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+      "sha256": "32ab536da4a12c93b868cc8ea7ed51db3edd1344a8dfc6b2a53b48d50c654130"
+    },
+    {
+      "body": "D150",
+      "h_mm": 0.6,
+      "x_sha256": "2640876cfa5f1a6cf53aca6708ad12a7706e63ece3776adfa008910b581b53fa",
+      "path": "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/boundary_event.json",
+      "sha256": "5248d01fb046627241fcec278be85a03d79b27f931efea371b684e80e9e34053"
+    }
+  ],
+  "D_accepted_42p5": {
+    "path": "results/source_receipts/D150_measured_42p5_and_stopped_fine45_4f20805d.json",
+    "sha256": "d78b12e2d58e170ae3a927a057fd7aa0009a75469d7490451b75f7d6a0f4ece7"
+  }
 }

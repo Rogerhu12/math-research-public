@@ -30,13 +30,66 @@ function receive(p,read,hash) {
       if(rel===null)undefinedCount++;if(rel===null?d!==0:rel>.02){failures++;const m=byQuantity[k]||{count:0,max_abs:0};m.count++;m.max_abs=Math.max(m.max_abs,d);byQuantity[k]=m;}else if(rel!==null)maxRegular=Math.max(maxRegular,rel);}
     return {control_pairs:list.length,observations:list.length*columns.length,outside_original_2pct:failures,
       zero_reference:undefinedCount,largest_defined_relative_among_passing:maxRegular,exceptions_by_quantity:byQuantity};}
+  function largestDifferences(list){
+    const result={};
+    for(const key of columns){
+      let largest;
+      for(const [out,back] of list){
+        const difference=Math.abs(back[key]-out[key]);
+        if(!largest||difference>largest.absolute_difference){
+          largest={degree:out.degree,loading_value:out[key],return_value:back[key],absolute_difference:difference};
+        }
+      }
+      result[key]=largest;
+    }
+    return result;
+  }
+
+  function edgeResponse(){
+    const zeroFields=p.zero_face_sources.map(spec=>{
+      const event=JSON.parse(signed(spec));
+      must(event.body_size===spec.body&&event.h_mm===spec.h_mm&&event.degree===45&&
+           event.corrected_field.x_sha256===spec.x_sha256&&event.both_source_sections_positive,
+           'Wrong zero field or tangent classification');
+      const rules={};
+      for(const rule of ['G3','G5']){
+        const source=event.source[rule], tangent=event.tangents[rule];
+        must(source.face_pass&&source.gradient.x_sha256===spec.x_sha256&&tangent.dimension===3002&&tangent.classification==='positive','Different measured zero-face section');
+        const [rC,rS]=source.fixed.canonical_two_reactions_N;
+        const k=tangent.released_C.relaxed_stiffness_N_per_mm;
+        must(Number.isFinite(rC)&&Number.isFinite(rS)&&k>0,'Invalid physical reaction or stiffness');
+        rules[rule]={canonical_R_C_N:rC,canonical_R_S_N:rS,relaxed_k_45_N_per_mm:k,
+          gradient_sha256:source.gradient.g_payload_sha256,tangent_document_sha256:tangent.sha256,
+          edge_slope_magnitude_mm_per_degree:2*Math.hypot(rC,rS)/k*Math.PI/180};
+      }
+      return {body:spec.body,h_mm:spec.h_mm,x_sha256:spec.x_sha256,source:spec.path,source_sha256:spec.sha256,rules};
+    });
+    const fineD=JSON.parse(signed(p.D_accepted_42p5)).accepted_42p5;
+    must(fineD.size==='D150'&&fineD.h_mm===.6&&fineD.degree===42.5&&fineD.source_stationarity_both,'Wrong measured D field');
+    const observed=f.filter(t=>t.degree===42.5||t.degree===137.5)
+      .map(t=>({body:'H150',h_mm:.6,degree:t.degree,leg:t.leg,measured_C_mm:t.C_mm,source_document_sha256:t.document_sha256}));
+    observed.push({body:'D150',h_mm:.6,degree:fineD.degree,leg:'out',measured_C_mm:fineD.G5.C_mm,
+      source_document_sha256:p.D_accepted_42p5.sha256,x_sha256:fineD.field.x_sha256});
+    const checks=observed.map(t=>{
+      const row=zeroFields.find(v=>v.body===t.body&&v.h_mm===t.h_mm);
+      const delta=Math.min(Math.abs(t.degree-45),Math.abs(t.degree-135));
+      const predicted=row.rules.G5.edge_slope_magnitude_mm_per_degree*delta;
+      return {...t,offset_from_nominal_edge_degrees:delta,linear_C_mm:predicted,
+        relative_difference_to_measured:Math.abs(predicted-t.measured_C_mm)/Math.abs(t.measured_C_mm)};
+    });
+    return {condition:'For a smooth positive-amplitude branch meeting its measured zero face. Angles are in radians in the reduction; the reported slopes are per physical degree.',
+      equation:'E=E0+C*(R_C*cos(2*alpha)+R_S*sin(2*alpha))+k*C^2/2+...; |dC/dalpha| about the numerical switching orientation is approximately 2*norm(R)/k_45.',
+      zero_fields:zeroFields,measured_positive_fields:checks};
+  }
   function work(r){return r.slice(1).reduce((v,t,i)=>v+(t.degree-r[i].degree)*Math.PI/180*(t.torque_Nm+r[i].torque_Nm)/2,0);}
   const turn=f.findIndex(x=>x.degree===180),ref=f.find(x=>x.leg==='out'&&x.degree===135),source=JSON.parse(signed({path:p.output+ref.document,sha256:ref.document_sha256}));
   return {schema:'q151-h060-fine-return137p5-and-stopped135-v1',producer:p.producer,publication:p.publication,source_manifest:p.manifest,
     complete_coarse_steps:72,fine_accepted_controls_including_original_A:f.length,previous_identical_rows:previous.length,new_fine_return:additions,
+    coarse_return_vs_loading_largest_absolute_differences:largestDifferences(pairs(c.filter(x=>x.leg==='return'),x=>c.find(y=>y.leg==='out'&&y.degree===x.degree)).map(([back,out])=>[out,back])),
     coarse_fine_shared:compare(pairs(c,x=>f.find(y=>y.leg===x.leg&&y.degree===x.degree))),
     fine_return_vs_same_angle_loading:compare(pairs(f.filter(x=>x.leg==='return'),x=>f.find(y=>y.leg==='out'&&y.degree===x.degree))),
     signed_G5_torque_trapezoid_J:{loading_to_180:work(f.slice(0,turn+1)),partial_return_from_180_to_137p5:work(f.slice(turn)),signed_open_prefix:work(f),full_fine_cycle_complete:false},
+    local_amplitude_response_at_zero_face:edgeResponse(),
     stopped_fine_return135:{status:stopped.G3_status,iteration:stopped.field.iteration,field:stopped.field,actual_parent:stopped.actual_previous_parent,C_mm:stopped.G5.C_mm,sources:Object.fromEntries(['G3','G5'].map(k=>[k,{projected_inf:stopped[k].projected_inf,retained_inf:stopped[k].old_L1_reference_projected_inf,total_J:stopped[k].total_J,C_reaction_N:stopped[k].C_reaction_N,force:stopped[k+'_force']}]))},
     available_fine_loading135_candidate:{field:source.field,source_document:ref.document_sha256,energy_difference_candidate_minus_stopped_J:Object.fromEntries(['G3','G5'].map(k=>[k,source[k].total_J-stopped[k].total_J])),candidate_not_yet_accepted_on_return:true},
     scope:'Same free-shell canonical F5 material space, H150 at 0.6 mm. At 5-degree steps the true closed cycle shows no resolved hysteresis. The fine branch comparisons cover only the measured return through 137.5 degrees. The 135-degree stop is numerical.'};}

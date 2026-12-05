@@ -69,6 +69,62 @@
       "source_2pct_exceptions": []
     }
   ],
+  "coarse_return_vs_loading_largest_absolute_differences": {
+    "C_mm": {
+      "degree": 165,
+      "loading_value": 7.6216888414909585,
+      "return_value": 7.621690306240252,
+      "absolute_difference": 0.0000014647492934116713
+    },
+    "total_J": {
+      "degree": 30,
+      "loading_value": 0.034129463264671256,
+      "return_value": 0.03412946326463913,
+      "absolute_difference": 3.212707877509047e-14
+    },
+    "membrane_J": {
+      "degree": 155,
+      "loading_value": 0.000927245283653759,
+      "return_value": 0.0009272460012334024,
+      "absolute_difference": 7.175796433835438e-10
+    },
+    "bending_J": {
+      "degree": 155,
+      "loading_value": 0.02651958725444931,
+      "return_value": 0.026519586536874563,
+      "absolute_difference": 7.175747461507509e-10
+    },
+    "torque_Nm": {
+      "degree": 155,
+      "loading_value": -0.08245463803660907,
+      "return_value": -0.082454836604781,
+      "absolute_difference": 1.9856817193297793e-7
+    },
+    "membrane_peak_abs": {
+      "degree": 155,
+      "loading_value": 0.0007325160033928189,
+      "return_value": 0.000732517000855867,
+      "absolute_difference": 9.974630481388719e-10
+    },
+    "exterior_peak_abs": {
+      "degree": 140,
+      "loading_value": 0.005177415966305492,
+      "return_value": 0.00517741758530256,
+      "absolute_difference": 1.618997068353334e-9
+    },
+    "interior_peak_abs": {
+      "degree": 25,
+      "loading_value": 0.003985798278270151,
+      "return_value": 0.003985796641788993,
+      "absolute_difference": 1.636481158050207e-9
+    },
+    "maximum_surface_abs": {
+      "degree": 140,
+      "loading_value": 0.005177415966305492,
+      "return_value": 0.00517741758530256,
+      "absolute_difference": 1.618997068353334e-9
+    }
+  },
   "coarse_fine_shared": {
     "control_pairs": 45,
     "observations": 405,
@@ -127,6 +183,209 @@
     "partial_return_from_180_to_137p5": 0.0434777903419859,
     "signed_open_prefix": 0.04347779802593658,
     "full_fine_cycle_complete": false
+  },
+  "local_amplitude_response_at_zero_face": {
+    "condition": "For a smooth positive-amplitude branch meeting its measured zero face. Angles are in radians in the reduction; the reported slopes are per physical degree.",
+    "equation": "E=E0+C*(R_C*cos(2*alpha)+R_S*sin(2*alpha))+k*C^2/2+...; |dC/dalpha| about the numerical switching orientation is approximately 2*norm(R)/k_45.",
+    "zero_fields": [
+      {
+        "body": "H150",
+        "h_mm": 0.1,
+        "x_sha256": "79d4cbdca9e3b053d4f62275041962f20e36fcc3098c06e7d350a6dc95f81bd8",
+        "source": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+        "source_sha256": "bccf13960be26790e2c3a94418c1876a4e695b58480af93c918cf0010dfabd5b",
+        "rules": {
+          "G3": {
+            "canonical_R_C_N": -0.042551398053605846,
+            "canonical_R_S_N": 1.8430641684161483e-7,
+            "relaxed_k_45_N_per_mm": 0.004886612971366798,
+            "gradient_sha256": "9b688afed7b1f21c0417417e7541a0b22db78b2437b1aacc286b81a3f395ea97",
+            "tangent_document_sha256": "21c229722f56fbf65b68c902018d1ffefa6f61431d1610ac8152aec6613b2c4f",
+            "edge_slope_magnitude_mm_per_degree": 0.30395777268252555
+          },
+          "G5": {
+            "canonical_R_C_N": -0.04255139811644134,
+            "canonical_R_S_N": 1.8430641995983886e-7,
+            "relaxed_k_45_N_per_mm": 0.004886612972182855,
+            "gradient_sha256": "cbdfa7e02552f1201a7b0658f49107437b8d2aac5c0b33b323900abc7359c9cd",
+            "tangent_document_sha256": "124a960b58d39b626bf15ea45b15a513e952dd24562a8d6976264a3fcf7f5c76",
+            "edge_slope_magnitude_mm_per_degree": 0.30395777308061844
+          }
+        }
+      },
+      {
+        "body": "H150",
+        "h_mm": 0.2,
+        "x_sha256": "6cab813f4a45a21047799873d307b1286c08ffe094757e432215c6434732082a",
+        "source": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/boundary_event.json",
+        "source_sha256": "7e38a8b09fd41731d8d987d9755fe6b6281bbfba15ee3831b5d2240f97cb3504",
+        "rules": {
+          "G3": {
+            "canonical_R_C_N": -0.33665258470498843,
+            "canonical_R_S_N": 0.000005840302811668894,
+            "relaxed_k_45_N_per_mm": 0.038643834977361,
+            "gradient_sha256": "177e2893c6537705f9df453cbb573e4b224e35d6af6f723c9be2ccaf866c7450",
+            "tangent_document_sha256": "0f978363185f640082daba5875549f3baf8d9094ec61e2967b5e677522765fa5",
+            "edge_slope_magnitude_mm_per_degree": 0.3040948727152739
+          },
+          "G5": {
+            "canonical_R_C_N": -0.33665258522510544,
+            "canonical_R_S_N": 0.000005840302812799634,
+            "relaxed_k_45_N_per_mm": 0.038643834984495556,
+            "gradient_sha256": "b4cd39eba111bbfb3e3e44bebffa4f1619e48e4eb494f92317ec115fa40e51f0",
+            "tangent_document_sha256": "4f41a7b569a2531fa2f64a3e2386a67dfb5bb2a9ccb357305abccfdfe47cc8d2",
+            "edge_slope_magnitude_mm_per_degree": 0.3040948731289473
+          }
+        }
+      },
+      {
+        "body": "H150",
+        "h_mm": 0.4,
+        "x_sha256": "cc0a29e1af5e0a5dbcdd3cf48028d0e9b0f48961dbaa1fa591e12d811bb14772",
+        "source": "results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+        "source_sha256": "3f47faf60a05dbe531032e0eff0941ee4f7683b6018019ed588cd5fcefaa261a",
+        "rules": {
+          "G3": {
+            "canonical_R_C_N": -2.6431518989641782,
+            "canonical_R_S_N": -0.0000014469301405911372,
+            "relaxed_k_45_N_per_mm": 0.30386342342315853,
+            "gradient_sha256": "d6d2ffc6d9726a70f285d78f83e5b756c165c12c2f1971bf4de052d971c49742",
+            "tangent_document_sha256": "7f7fd44fa2c78784dbd81a47f53ff65de8bd7210cda982c81ce8a600bcfdf721",
+            "edge_slope_magnitude_mm_per_degree": 0.3036344601635687
+          },
+          "G5": {
+            "canonical_R_C_N": -2.6431519023254513,
+            "canonical_R_S_N": -0.0000014469301343276873,
+            "relaxed_k_45_N_per_mm": 0.3038634234684436,
+            "gradient_sha256": "64ed366e2e16fea0e4c0523636c48e0a8ccf5aed0d636bb0c80dbc7cfbbef4e5",
+            "tangent_document_sha256": "d5fd0c1418928490c111527f22e56b0a6453ab6b2bb3a3032da527c961daddee",
+            "edge_slope_magnitude_mm_per_degree": 0.30363446050444703
+          }
+        }
+      },
+      {
+        "body": "H150",
+        "h_mm": 0.6,
+        "x_sha256": "67f7d5bffe9afa41cba17bf031c69447e7241563f8b7fd0dc06b3afa576c0adf",
+        "source": "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json",
+        "source_sha256": "f891d0e8a6e735a52bbdb08add216e157b2f67a66abc0db0430042af046edc0f",
+        "rules": {
+          "G3": {
+            "canonical_R_C_N": -8.757370412776774,
+            "canonical_R_S_N": -0.0000013908540399239066,
+            "relaxed_k_45_N_per_mm": 1.0084491577094026,
+            "gradient_sha256": "fdc37453bef79c9d01f4b2499348b97dbc746cef3e368027902e2f7830e56e09",
+            "tangent_document_sha256": "0294e4564276f9f4f55c2184d87b587e6f4661aa034c7332f5eb5d44d1faa645",
+            "edge_slope_magnitude_mm_per_degree": 0.30312871273920133
+          },
+          "G5": {
+            "canonical_R_C_N": -8.757370422068304,
+            "canonical_R_S_N": -0.0000013908540363630576,
+            "relaxed_k_45_N_per_mm": 1.008449157835274,
+            "gradient_sha256": "3353e5b51ce8258d31176d1b7ecc4e9355b09542589b02a37371862be518791a",
+            "tangent_document_sha256": "d6baf2c8a6dc7ae9bad1777b4357ca4b69ed1cb9138a16dec5de85e209e97c5b",
+            "edge_slope_magnitude_mm_per_degree": 0.30312871302298394
+          }
+        }
+      },
+      {
+        "body": "H150",
+        "h_mm": 0.8,
+        "x_sha256": "186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c",
+        "source": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json",
+        "source_sha256": "32ab536da4a12c93b868cc8ea7ed51db3edd1344a8dfc6b2a53b48d50c654130",
+        "rules": {
+          "G3": {
+            "canonical_R_C_N": -20.408471073427975,
+            "canonical_R_S_N": 0.0000016641884627163334,
+            "relaxed_k_45_N_per_mm": 2.354961751320855,
+            "gradient_sha256": "6a823e1e6d4b6b836dd2c2c2e4eb12139f0c5359d72ad539db2435511b0d2f96",
+            "tangent_document_sha256": "16dab38be5b7422398c132ebad20e828018c6f7a243e0d42e293cd60ec349f6d",
+            "edge_slope_magnitude_mm_per_degree": 0.30250598790367406
+          },
+          "G5": {
+            "canonical_R_C_N": -20.40847109162351,
+            "canonical_R_S_N": 0.0000016641884712425973,
+            "relaxed_k_45_N_per_mm": 2.354961751576261,
+            "gradient_sha256": "ffbfcc588f54a8a84f6353dc5bf742d29761554a1053716ebb525c9f6505495e",
+            "tangent_document_sha256": "71436cbfefe3d85de3fbc8f11858dc9c91563c766e975c249ab46da34b1761ff",
+            "edge_slope_magnitude_mm_per_degree": 0.3025059881405705
+          }
+        }
+      },
+      {
+        "body": "D150",
+        "h_mm": 0.6,
+        "x_sha256": "2640876cfa5f1a6cf53aca6708ad12a7706e63ece3776adfa008910b581b53fa",
+        "source": "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/boundary_event.json",
+        "source_sha256": "5248d01fb046627241fcec278be85a03d79b27f931efea371b684e80e9e34053",
+        "rules": {
+          "G3": {
+            "canonical_R_C_N": -10.476964259358006,
+            "canonical_R_S_N": 0.0000010998205143340005,
+            "relaxed_k_45_N_per_mm": 1.46104364361905,
+            "gradient_sha256": "66dd5e49fc811b92bdcff32cc158af9079e6a8126cfb338238a00375919b8f22",
+            "tangent_document_sha256": "33d85bef69759423dda7d9c804f62847c7faca0f668ef230342c624ba6c4bb96",
+            "edge_slope_magnitude_mm_per_degree": 0.25031082779515557
+          },
+          "G5": {
+            "canonical_R_C_N": -10.476964269321183,
+            "canonical_R_S_N": 0.0000010998205227936071,
+            "relaxed_k_45_N_per_mm": 1.4610436437869818,
+            "gradient_sha256": "191ba1e49e5f4d01a5f3def8f27b7648f11ecbe50047d97464dd51065d9558ae",
+            "tangent_document_sha256": "037c2545630d5e75bd1ad0fa41fc696d7af86b517bba35911ded692fadaf6efc",
+            "edge_slope_magnitude_mm_per_degree": 0.2503108280044206
+          }
+        }
+      }
+    ],
+    "measured_positive_fields": [
+      {
+        "body": "H150",
+        "h_mm": 0.6,
+        "degree": 42.5,
+        "leg": "out",
+        "measured_C_mm": 0.7567819376231539,
+        "source_document_sha256": "fabb51d75ab069ba3eb33a8143cc988352a8134548b5700799750014c093d5ea",
+        "offset_from_nominal_edge_degrees": 2.5,
+        "linear_C_mm": 0.7578217825574598,
+        "relative_difference_to_measured": 0.0013740350854193704
+      },
+      {
+        "body": "H150",
+        "h_mm": 0.6,
+        "degree": 137.5,
+        "leg": "out",
+        "measured_C_mm": 0.7567834695099308,
+        "source_document_sha256": "ac4164606df77022f44f5205a17f3f2cdce4838c738907280ead45332bac6db2",
+        "offset_from_nominal_edge_degrees": 2.5,
+        "linear_C_mm": 0.7578217825574598,
+        "relative_difference_to_measured": 0.0013720080965845787
+      },
+      {
+        "body": "H150",
+        "h_mm": 0.6,
+        "degree": 137.5,
+        "leg": "return",
+        "measured_C_mm": 0.7567819347982921,
+        "source_document_sha256": "857a1e9909793ea5d27b494dc8c52b2faa2b60700224809f10ce9e5791dc2bcb",
+        "offset_from_nominal_edge_degrees": 2.5,
+        "linear_C_mm": 0.7578217825574598,
+        "relative_difference_to_measured": 0.0013740388232771573
+      },
+      {
+        "body": "D150",
+        "h_mm": 0.6,
+        "degree": 42.5,
+        "leg": "out",
+        "measured_C_mm": 0.6249186953640846,
+        "source_document_sha256": "d78b12e2d58e170ae3a927a057fd7aa0009a75469d7490451b75f7d6a0f4ece7",
+        "x_sha256": "f5da62a480fee4a4260d02a298112aead2e5fdf0221259bb2567aa13646fef65",
+        "offset_from_nominal_edge_degrees": 2.5,
+        "linear_C_mm": 0.6257770700110515,
+        "relative_difference_to_measured": 0.001373578120377437
+      }
+    ]
   },
   "stopped_fine_return135": {
     "status": "G3_line_search_stalled",
