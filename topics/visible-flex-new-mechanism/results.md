@@ -82,3 +82,4 @@
 - [固定真中帧上的相对椭圆坐标试验](notes/2026-12-05-47511104283-the-relative-elliptic-gauge-keeps-every-image-and-hard-pole-label-but-worsens-the-actual-fixed-tensor-peak.md)：八新双RHS和全τ正图证已付，但四正幅全劣原.113417，全部拒。保持所有物像及两pole材标，保存两新完整字段与67参考查询，直接谱后继不重方程。
 
 - [475117 五帧正经速累积改标和十一个实际外支撑、双标更新](notes/2026-12-05-47511735711-positive-meridian-transports-and-eleven-physical-updates-lower-the-five-frame-metric-error-while-the-area-and-one-curvature-peak-still-fail.md)。两独立网全帧最大相对度量误差降至 1.17448/1.17903，初径 3.55802、四分之三时曲率 2.823306 仍失守，初末完整接环面积差 2.83513%。两种原角回放和求精反解分开归档。
+- [原显式球两侧混合纬带的全时曲率证书](results/R939-two-entire-spindle-transition-rings-of-positive-width-have-a-directed-curvature-bound-for-the-whole-movie.md)。475123 与 475127 合并后 29,149 个叶盒完整覆盖两侧 $[.7538,.7542]$、全部时间与角度，两主率皆小于 1.38749。
