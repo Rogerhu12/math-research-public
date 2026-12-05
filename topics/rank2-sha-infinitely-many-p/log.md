@@ -19,3 +19,6 @@
 
 
 2026-12-05（Asia/Taipei）｜同轮续：871b4fe同窗双固定有理原门在暂存commit先根全文核，再更新main并逐字回读；实际z单位质量、指定ell的−2阶、Mellin r₂/r₃的p²/p精度、原κ全阈值及真实C非零均已付。继续源与低band边界预算，不停在此等价式。04:27终端重试仍502，API确认根/课题README blob均未变；每小时真实pull期限保留。
+
+
+2026-12-05（Asia/Taipei）｜共享workflow登记：新增 .github/workflows/rank2-sha-signed-2125-central-values.yml（3a75d472951672af350be74074873fe76754239a），仅push本workflow/本脚本或手动触发、contents:read、5分钟上限。对应公开计算脚本 scripts/verify-2125-signed-central-values.py（75d5a25fc7f3823e45fd800c9a6440ea226d1030）。run 47479209933、job 145545871982 成功；根直接全文审脚本并读实际job日志，未作本地数学运行。Machin π、指数9/10项交错区间、逐步整数外舍入及Deligne尾界完整严格，得到 L(+2125,1)∈(4.69,4.70)、L(−2125,1)∈(2.70,2.72)。输出SHA256 c9b67ea83fbf961f45056f0fb068b345c91181e5f9622b5dee6534c2c518516a。两导子510²/1020²与root sign由原±17的互素5扭公式，根直接核Radziwiłł–Soundararajan原§1 p2。继续固定第二Euler-unit因子的真实费用，数值证书本身不解决主目标。
