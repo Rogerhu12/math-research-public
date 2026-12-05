@@ -6,3 +6,8 @@
 文献增量：Banwait arXiv:2609.08431v1原文HTML逐素判据，未见本题跨素数非消失；Chang–Xiao arXiv:2611.38422v1摘要为其他曲线有限范围，全文HTML未取得；openai/math及2026-10-07更新涉及秩/余秩至多1，不自动推秩2；Hexagon、Zenodo仅检索，未全面审计；作者仓库/Lean本轮未独立核全。不调用这些新外论或RH档案作p进估值输入。Morgan–Smith arXiv:2103.08530 自然性沿用R36已明确版本及页码；Burungale–Flach 2024只用R35/R36 supplement中已登记真实CM determinant specialization及relative length证明。
 
 研究：以有限平坦群概形 pullback/pushout 证明 actual usual Selmer connecting 的 Baer 加法相容，保全旧地方不分裂及完整原对象；全局仍缺跨p非消失。
+
+## 本轮已提交
+- R1 06ed73a84ba95cc94f2d13ef7a0a67b7a8002a89，main blob 3a0c98390ce15c720cf0ae10cf84c1eaa6e0c81a：非分裂首层 usual finite-flat Selmer exact sequence 的 Baer 加法及实际 connecting map 与 R7 obstruction 比较；固定 p、j>A_p 的最优原阶充分事件全惰进程概率≥1−2/(p−1)，不需旧处分裂。全深原定理只取原有限主部为前提，尚无新成功 p。
+- R2 371287952bac022992f09ce7ebd52c27c5c498bd，main blob 09167d7885779873c76fe41e4b7eebb2b9390364：真实 C_q 阶的 reciprocal 加权 α 矩（0<α<1）有界 iff Σ_{p∈Z}p^{α−1}<∞，发散则实际矩趋∞；细化上下乘积保真实 A_p，比例有统一正下界。不能从无限稀疏成功集推出发散。原两目标均未完成。
+- results.md/open.md/log.md 已补。下轮把主力转回原横向非零；不要重复本会 Baer 比较或矩上界。未改旧文件或 QUEUE，未强推。首次 HANDOFF API 409 后重新顺推成功，两结果及索引已写入 main。
