@@ -1,0 +1,14 @@
+{
+  "name": "contact-H060-read-both-real-out45-releases-and-original-stopping-fields",
+  "script": "read_H060_two_out45_release_archives_and_actual_stop_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_215_two_original_out45_releases_and_column_cursors_4f20805d.json",
+    "--plan-sha256",
+    "1ef5a73b73c97f2168b88508f7212f97bef49797ed314f0675e76fe0da5f65c8",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
