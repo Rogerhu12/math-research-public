@@ -394,7 +394,7 @@ H150/.1去程5°，1.875°材料字典的K57→W1虽总能与矩差<.9%，膜能
 | .4 | 固定同步 | 4.173 | 8.115 | 16.505 | [两点](../results/contact_H040_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) |
 | .4 | 固定自由 | 4.155 | 8.346 | 16.419 | [两点](../results/contact_H040_fixed_free_actual_first_return_measured_prefix_4f20805d.json) |
 | .6 | 固定同步 | 4.184 | 8.378 | 16.695 | [两点](../results/contact_H060_fixed_sync_and_soft_free_actual_natural_A_prefixes_4f20805d.json) |
-| .6 | 固定自由 | 4.098 | 8.041 | 16.393 | [5°](../results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/e2a58652e70660f456dcbf433471644d69031ae0d94917e9c1412840b484cb40.json)、[10°](../results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/9b3ddc26037d6526569a2cfbe7747fac87d47bb33dcd50254e27af1a4c1d42dd.json) |
+| .6 | 固定自由 | 4.098 | 8.041 | 16.393 | [5°](../results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/9b3ddc26037d6526569a2cfbe7747fac87d47bb33dcd50254e27af1a4c1d42dd.json)、[10°](../results/runs/47416840103/extension-1-contact-H060-fixed-free-from-measured-10deg-iterate-through-return/output/path_objects/f0455420d9fe1262fe1d70914dddce35cc14c8952537034bdad799a139cccd4d.json) |
 | .6 | 软同步 | 4.086 | 8.046 | 16.385 | [两点](../results/contact_H060_soft_sync_natural_A_actual10_unfinished15_4f20805d.json) |
 | .8 | 固定自由 | 4.169 | 8.360 | 16.686 | [两点](../results/contact_H080_fixed_free_natural_A_actual25_unfinished30_4f20805d.json) |
 | .8 | 软同步 | 4.090 | 8.175 | 16.454 | [两点](../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
