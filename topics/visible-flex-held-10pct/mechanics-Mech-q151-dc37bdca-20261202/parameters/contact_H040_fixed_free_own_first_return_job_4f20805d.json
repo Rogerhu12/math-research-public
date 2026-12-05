@@ -1,0 +1,24 @@
+{
+  "name": "contact-H040-fixed-free-natural-A-phase633-fine-pads-out360-return0",
+  "script": "contact_H040_lower_free_histories_from_A_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
