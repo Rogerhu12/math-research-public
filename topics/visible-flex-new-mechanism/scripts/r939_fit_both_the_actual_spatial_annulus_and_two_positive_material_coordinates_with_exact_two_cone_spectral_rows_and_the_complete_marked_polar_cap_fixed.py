@@ -95,6 +95,19 @@ def main():
         np.savez_compressed(out/f'joint-conic-solution-{it}.npz',**sol,H=H,x=x,u=u,base_W=base.jets(F),reference_G=data['reference_G'],regions_index=ids,centers=regions[0],radii=regions[1],axes=regions[2],first=regions[3],second=regions[4],shape=v,material=J)
         report('conic',iteration=it,physical_controls=len(v),material_controls=J.size,kkt=check,model_peak=sol['model_peak'],model_bend=sol['model_bend'],before=before,ball_before=ball0)
         if check['gate']>2e-8:break
+        probe=np.unique(np.r_[ids,np.linspace(0,len(x)-1,18,dtype=int),np.flatnonzero((x>.84)&(x<.94))[::103]])
+        sample=dict(x=x[probe],u=u[probe],W=data['W'][:,probe],reference_G=data['reference_G'][probe])
+        wL=np.linalg.inv(np.linalg.cholesky(sample['reference_G']))
+        test=np.sin(.37+np.arange(len(sol['z']))*.821);test[-2:]=0
+        fd=[]
+        for eps in (-.00004,.00004):
+            layer.c[:]=eps*test[mod.size:-2].reshape(2,layer.size).T*layer.box
+            y,_=material_trial(M,sample,layers+[layer],fields+[(regions,eps*test[:mod.size]*sol['units'])],cap,op)
+            fd.append(wL@y['G']@wL.transpose(0,2,1))
+        derivative=(fd[1]-fd[0])/.00008
+        errors=[float(np.max(abs(derivative[:,i,j]-(B@test)[probe]))) for B,(i,j) in zip(D,((0,0),(0,1),(1,1)))]
+        report('joint_derivative',iteration=it,component_errors=errors,points=len(probe))
+        if max(errors)>4e-5:raise ArithmeticError(('Joint metric cotangent failure',errors))
         accepted=False
         for a in op['amplitudes']:
             layer.c[:]=a*J;certificate=layer.certificate()
