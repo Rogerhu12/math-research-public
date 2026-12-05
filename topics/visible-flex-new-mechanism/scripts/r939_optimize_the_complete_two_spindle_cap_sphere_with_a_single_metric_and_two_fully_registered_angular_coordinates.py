@@ -66,7 +66,7 @@ def tip_volume(factors,t,poses,theta_max=.05):
     total=0.
     for i,side in enumerate([-1,1]):
         h=(1-t)*factors[i,0]+t*factors[i,1];yaw=factors[i,2]
-        j=new.caps.cap_six(S,h,0.,theta[:,None],u-yaw)
+        j=new.spindle_six(S,h,theta[:,None],u-yaw)
         j[...,2]*=side
         ang=np.array([[np.cos(yaw),-np.sin(yaw),0],[np.sin(yaw),np.cos(yaw),0],[0,0,1]])
         O=poses[i,:3,:3]@ang
