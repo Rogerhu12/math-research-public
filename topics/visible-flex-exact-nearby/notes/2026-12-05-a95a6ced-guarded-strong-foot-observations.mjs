@@ -169,7 +169,7 @@ function curve(data,start,forward,branch,initialError=3e-13,clockIntegral=false)
  }
  let p=getPoly(data,forward?J-1:0),y=values(p,clock.F,forward?1:0,r,true)[3],ye=up(Math.abs(r)*clock.FErr+1e-13*(M+8)*(1+Math.abs(r))*rowNorm(clock.F,0));
  const wr=forward?start:r,wei=forward?initialError:trackError,wp=getPoly(data,0);
- const ev=values(wp,clock.F,0,wr),re=up(clock.rhoErr+4.2*wei+3e-12*(M+8)*(1+rowNorm(wp[1][0],0)));
+ const ev=values(wp,clock.F,0,wr),re=up(data.rows[0][0]+clock.rhoErr+4.2*wei+3e-12*(M+8)*(1+rowNorm(wp[1][0],0)));
  const wrho=int(-ev[1]-re,-ev[1]+re);
  const hderiv=times(forward?wrho:quot(wrho,jac),thetaIntegral);
  const mh=forward?massIntegral:times(expClock(negative(massClock)),massIntegral);
