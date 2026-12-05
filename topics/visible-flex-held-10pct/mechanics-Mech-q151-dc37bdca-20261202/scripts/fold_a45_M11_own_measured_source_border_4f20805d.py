@@ -153,7 +153,7 @@ def source_border():
         ("result['retained_first_variation'][i]-data[k]","result['retained_first_variation'][i]-data[k][witness_ids]"),
         ("err_g=[","witness_ids=old_witness_ids()\n        err_g=["),
         ("proof.update(original_source=", "proof.update(retained_force_witness_indices=witness_ids.tolist(),original_source=")
-    ],incremental_basis=nested.incremental_basis,
+    ],require=require,incremental_basis=nested.incremental_basis,
       old_witness_ids=lambda: np.array([3705+i for i in (0,14,15,38)]+[
           (m*65+k)*3+j for m,k,j in ((0,0,0),(9,32,1),(18,64,2))]))
 
