@@ -171,3 +171,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1183 后的原门
 
 [纯环类唯一素位邻与原通常剩余Sha的精确秩](results/R1183-pure-ring-class-neighbours-with-a-unique-coefficient-prime.md) 已登记。唯一λ消除了在别的系数素位藏入剩余群的可能，但邻曲面的有限λ群仍可有无界秩；仍须该真实群的横向秩或估值上界。继续同p多q秩零邻和其混合log系数。
+
+
+## R1184 后的原门
+
+[同一p的任意多惰性导子与真实秩零唯一素位邻](results/R1184-many-inert-conductors-at-one-prime-and-the-rank-zero-neighbour.md) 已登记。双q中心非零与rank0 BSD提供了可读的实际有限群，但原r是否零仍需混合log系数的横向非零；固定MW读数满秩只排r+2项，不能支付r本身。继续该原生剩余矩及固定水平Eisenstein表示。

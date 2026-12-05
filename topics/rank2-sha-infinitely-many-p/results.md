@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1184（已证明）**　[同一p的任意多惰性导子与真实秩零唯一素位邻](results/R1184-many-inert-conductors-at-one-prime-and-the-rank-zero-neighbour.md)。在无界研究p上取幂数个真实q，完整全支撑角色首矩对每个固定s及每组导子一致非零，包含所有CRT格尾和负Ramanujan项。双q给真实rank0邻，其唯一λ的通常Sha剩余秩精确为r或r+2，取决原两处局部化秩。
+
 - **R1183（已证明）**　[纯环类唯一素位邻与原通常剩余Sha的精确秩](results/R1183-pure-ring-class-neighbours-with-a-unique-coefficient-prime.md)。Fouvry原定理的正密度惰q池中，完整原CM导数首矩及固定MW检测同时成立；p=P⁺(q+1)>q^(2/3)，真实阶p邻曲面在唯一全分歧λ有有限通常Sha，其λ秩恰等于原E17的Sha[p]维数。有限平坦p条件、q处显式Frobenius和纯奇异线均逐项核清。
 
 - **R1182（已证明）**　[同一真实2/17向量的E153参考与全权三进单位](results/R1182-the-original-e153-reference-and-the-full-ternary-unit.md)。固定E153的完整地方字符、真正9挠Heisenberg算子与原[3]*S同框架；扭点单轨给几何中心非零，公开严格区间独立验证。全部六倍权参考系数满足明确三进单位式，实际2/17共同解析窗有同半径有界逆；同物理高度比较精确保留参考成本。

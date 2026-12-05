@@ -22,19 +22,7 @@ R1147–R1163 的全部已付预算、原样本窗口、普通与惰性精确 co
 
 R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位及 Miller 范数门逐字保存在 [截至R1176的交接](notes/2026-12-06-handoff-through-r1176.md) 与原结果文件。不得以复非零、邻素位或有限层比值代原导数。
 
-- [R1173](results/R1173-the-original-fourth-harmonic-toric-measure-and-one-sided-katz-square.md)：原四次谐 N=M×整单位；固定 L(ψ⁹,5) 非零使 F₄ 单位；真实全层 HT/Waldspurger 给 (F₀)=(M²)、vD=2vX₁−2。F₄ 的权二全大 p 非零已证，原需无穷 p 的 vX₁=1。
-
-- [R1174](results/R1174-two-inert-primes-and-the-prescribed-cm-heegner-descent.md)：真两惰素下降保同一 η 并交换 CM 槽；指定 Heegner mod p 类非零则原 usual Sha[p∞]=0。密度一 p 上至少半数邻 λ 的 Sha[λ]=0，未指定 λ₁。
-
-- [R1175](results/R1175-the-actual-heegner-limit-and-the-characteristic-zero-usual-sha-test.md)：真 Heegner 逆极限给同一 E137 的双严格 Zp，mod p 为指定原点类。保所有 p^M 层、固定类饱和及 q 惯性成本，Zp≠0 即原 usual Sha[p∞] 有限；横向 Zp 非零未付。
-
-[原比值短注](notes/2026-12-06-projective-budget-prescribed-orders-of-the-original-ratio.md)：Mahler给任意固定阶及完全分裂新素数；原Φ₁₅值还可两两互素，所有旧素数在后来样本中央。新素数首次样本必非中央，未付原导数门。
-
-- [R1176](results/R1176-fixed-critical-centers-and-the-unique-auxiliary-selmer-line.md)：固定权四消去正侧剩余Selmer；单惰q的真实BK线唯一且无有限项，Y₊的(σ−1)本原性等价原z的q检测。固定权十在3/4输入给同一邻λ₅的Sha零，原λ₁仍未付。
-
-- [R1177](results/R1177-two-conductor-moments-and-fixed-mordell-weil-detection.md)：q≤p^(2−ε) 双导子首矩对全部q一致；真辅助点全忠实轨非挠、原生辅助簇 usual Sha[ϖ∞]=0。大量小q中1−o(1)检测固定MW，原 σ−1 指数尚欠。
-
-- [R1178](results/R1178-four-mixed-central-values-and-the-fixed-axis-correction.md)：D=48X₁−36X₂+16X₃−3X₄≡12λ⁵log(1+p)N′ modπ⁵；D≡24L₁+π⁴C₁₃₇，v₁₀₁C=−4。全深2(Lⱼ−π⁵Lⱼ₋₁)+π⁴ʲC/12读取同一导数；零迫vLⱼ=4j。
+R1173–R1178 的一侧Katz平方、指定Heegner全深极限、唯一辅助BK线、双导子真首矩和四混合值的固定轴校正，逐字归档于 [截至R1183的交接](notes/2026-12-06-handoff-through-r1183.md)。原λ₁与辅助λ₅不得互换，固定批临界L单位不付原导数，σ−1指数仍是实际缺口。
 
 - [R1179](results/R1179-analytic-interpolation-of-the-original-binary-ratio.md)：固定2^a窗有原r_m=A(m)，A(0)=0且收敛，v₂r_m≥v₂m−C；同R的临界∇向后逆、真实Q8 fiber及D−s扰动已付，非仅逐m余核。原H3在17仍不同块。
 
@@ -46,9 +34,11 @@ R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位�
 
 - [R1183](results/R1183-pure-ring-class-neighbours-with-a-unique-coefficient-prime.md)：纯q阶p邻唯一λ，p可split/inert；主轨解析秩1、whole Sha有限且 dim Sha(A)[λ]=dim Sha(E17)[p]。固定P检测与q的pure transverse局部线已付；有限邻群未给原群上界。
 
+- [R1184](results/R1184-many-inert-conductors-at-one-prime-and-the-rank-zero-neighbour.md)：同p有幂数个可用惰q；固定任意s与任意组有全支撑真中心/导数非零。双q rank0邻的 dim Sha(A)[λ]=r+2(2−d)，d为原Selmer两处像秩；无指定原r上界。
+
 ## 当前接续
 
-arithmetic：R1183纯q唯一λ与原剩余Sha精确相等已付；根已审同p多q完整首矩，接着登记其秩零邻，再登记BF周期全校准的真实混合log公式。固定水平权1截面端点非零仍不能代加权总和非零。global：E153已付全归一成本，追H3的primitive flex简单切向；projective：固定Fourier投影和所有深度Euler原始分母已消大非中央素，攻真实lcm增长下界。终端已恢复，公开23:45轮pull超时但origin/main已前移且两README diff空；保留旧成功读点，正重试。
+arithmetic：R1183/R1184已付唯一λ及所有实际多q首矩；根全文审BF全周期与混合log公式，准备原生λ²系数登记。新固定水平weight1 Eisenstein表示转为带log Hecke端点，尚缺其加权总和水平非零。global：固定E44217的简单flex与真rank2稿待根审，追原weight切向或新的可用文献输入。projective：各深筛后Euler primitive已除所有大非中央素，当前追精确代数theta结构可强迫的lcm增长。两库23:50实际pull均因ENOSPC失败，两README hash仍同旧；已备份并核去本地重复R1177，恢复浅稀疏检出继续pull。
 
 ## 公共计算回执
 
@@ -72,4 +62,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE确证仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64和实际ff-only pull接通，稀疏索引正常。
-- 本次API根/题规则核验：2026-12-05 23:47:08 UTC，读到4a84095c7faadf66d7cd30ae31ac489d0ef22a57，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 23:55:29 UTC，读到5ba778e93c0e65cb4b3f0de1af472cef13625faf，hash仍同上。
