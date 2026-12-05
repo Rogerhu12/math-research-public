@@ -1,0 +1,96 @@
+name: Visible larger nested Cartesian world at the frozen physical shoulder metric
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-c9e73f4a-cartesian-shoulder.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_cartesian_weld.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_cartesian_patch.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_cartesian_full.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_ring_audit.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  world:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        waist: [original]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WAIST: ${{ matrix.waist }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      CODE: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.5.5 scipy==1.18.1 osqp==1.1.3 clarabel==0.11.1
+      - name: Verify tracked topic byte budget
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          tree=subprocess.check_output(['git','rev-parse','HEAD:topics/visible-flex-larger-amplitude'],text=True).strip()
+          d=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1'],text=True))
+          if d.get('truncated'):raise RuntimeError('incomplete topic tree')
+          total=sum(x.get('size',0) for x in d['tree'] if x['type']=='blob')
+          print(json.dumps(dict(topic_tree=tree,tracked_topic_bytes=total,limit=200000000)))
+          if total>=200000000:raise RuntimeError('topic byte budget exceeded')
+          PY
+      - name: Verify all archived sources
+        run: |
+          set -euo pipefail
+          mkdir -p warm output
+          python - <<'PY'
+          import hashlib,io,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          inputs=[["47206025779","144610298046","15776480436","maps/step3.json","b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd","2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d","source.json"],["47233290736","144705685635","15788110867","maps/shape4.json","02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659","2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b","shape.json"],["47450771987","145451659404","15902443282","maps/step5.npz","af269df5e0f976e9f99a0d336a841839b199cf3c26e565372ad1fe16f32e42ad","c9cfd21b7e98c5e3d84849a149c7e5f7bcf892dc4241a3b4bbba5a9fd49012e3","mixed.npz"]]
+          inputs.append(['47466672013','145505074883','15909443200','maps/level1-field.npz','e57b74bd4ecc33e6a4f9041060b569e28f2b7c94eb4138cf14340acf7cbcf915','8f79b90b77fc33ce35650dd72d63c644f5053a0bea13d060268823b5e7f6d62d','parent.npz'])
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          for run,job,art,member,archive_hash,member_hash,out in inputs:
+              for i in range(6):
+                  r=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{art}/zip'],capture_output=True)
+                  if r.returncode==0 and sha(r.stdout)==archive_hash:break
+                  time.sleep(min(3*2**i,45))
+              else:raise RuntimeError('archive verification failed: '+art)
+              with zipfile.ZipFile(io.BytesIO(r.stdout)) as z:
+                  names=[n for n in z.namelist() if n==member or n.endswith('/'+member)]
+                  if len(names)!=1:raise RuntimeError('nonunique archive member')
+                  content=z.read(names[0])
+              if sha(content)!=member_hash:raise RuntimeError('member verification failed: '+art)
+              Path('warm',out).write_bytes(content)
+              print(json.dumps(dict(run=run,job=job,artifact=art,archive=archive_hash,path=names[0],member=member_hash,bytes=len(content))))
+          Path('output/parents.json').write_text(json.dumps(inputs,indent=2))
+          PY
+      - name: Solve in two nested Cartesian spline spaces at one fixed 417-angle physical world
+        run: |
+          set -euo pipefail
+          python -u "$CODE/c9e73f4a_cartesian_full.py" warm/source.json warm/shape.json warm/mixed.npz warm/parent.npz output/maps | tee output/science.jsonl
+      - name: Hash scientific outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          root=Path('output');root.mkdir(exist_ok=True)
+          files={str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*') if p.is_file()}
+          m=dict(commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],waist=os.environ['WAIST'],python=platform.python_version(),files=files)
+          (root/'manifest.json').write_text(json.dumps(m,indent=2));print(json.dumps(m))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-c9e73f4a-cartesian-fixed-${{ matrix.waist }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30

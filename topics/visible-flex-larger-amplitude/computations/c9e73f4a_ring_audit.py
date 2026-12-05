@@ -5,7 +5,26 @@ from scipy.spatial.transform import Rotation
 from scipy.signal import resample
 from numpy.polynomial import Polynomial
 from c9e73f4a_true_volterra import dot,box,base_cap
-def audit_world(m,z,angles=369,outangles=519,sub=3,mesh=None):
+def angular_jets(val,nq):
+    """Evaluate one real source trigonometric interpolant and its first two derivatives on any uniform output grid."""
+    ns=val.shape[2]
+    if nq>=ns:
+        out=resample(val,nq,axis=2);fc=np.fft.rfft(out,axis=2);k=np.fft.rfftfreq(nq,d=1/nq)[:,None]
+        return np.stack([out,np.fft.irfft(1j*k*fc,n=nq,axis=2),np.fft.irfft(-k*k*fc,n=nq,axis=2)])
+    modes=np.arange(-(ns//2),(ns+1)//2)
+    fc=np.fft.fftshift(np.fft.fft(val,axis=2),axes=2)
+    if ns%2==0:
+        # The real source interpolant has a cosine at Nyquist, split equally between its signed frequencies.
+        fc[:,:,0]*=.5;fc=np.concatenate([fc,fc[:,:,:1]],axis=2);modes=np.r_[modes,ns//2]
+    out=[]
+    for derivative in range(3):
+        folded=np.zeros((*val.shape[:2],nq,val.shape[3]),dtype=complex)
+        for start in range(0,len(modes),nq):
+            freq=modes[start:start+nq]
+            folded[:,:,freq%nq,:]+=fc[:,:,start:start+nq,:]*((1j*freq)**derivative)[:,None]
+        out.append((nq/ns)*np.fft.ifft(folded,axis=2).real)
+    return np.stack(out)
+def audit_world(m,z,angles=369,outangles=519,sub=3,mesh=None,coeff=None,weights=None,collector=None,cart=None):
     b=m.body;s=m.s;r=m.r;q=np.arange(angles)*2*np.pi/angles;u=np.arange(outangles)*2*np.pi/outangles
     p0,ce,left,right=b.ends(q);H,B,_=m.values(m.fields(z),q)
     H+=box((s[:,None]-.8*s[-1])/(.2*s[-1]))*(ce[0]-H[-1])[None,:]
@@ -23,10 +42,13 @@ def audit_world(m,z,angles=369,outangles=519,sub=3,mesh=None):
     O,X=left
     for i in range(len(d)):O,X=step(i,O,X)
     G=O[0]@right[0][0].T;c=X[0]-G@right[1][0]
+    if coeff is not None:
+        from c9e73f4a_cartesian_weld import pose
+        twist,tr=pose(coeff);G=twist@G;c=twist@c+tr
     # Raw right relative to left is constant along each material ray. Compose its full spatial frame/translation with the one fixed seam alignment.
     Q=(G@right[0])@O.transpose(0,2,1);V=right[1]@G.T+c-(Q@X[...,None])[:,:,0]
     ex=np.array([1.,0,0]);wl=b.w.base(angles)[0];wq=b.w.base(outangles);ez=np.broadcast_to(ex,wq[0].shape);zero=0*ez
-    k=np.fft.rfftfreq(outangles,d=1/outangles)[:,None];poly=Polynomial([0,1])
+    poly=Polynomial([0,1])
     cards=[1-10*poly**3+15*poly**4-6*poly**5,poly-6*poly**3+8*poly**4-3*poly**5,.5*poly**2*(1-poly)**3]
     ts=np.linspace(0,1,sub);basis=np.array([[[p.deriv(i)(t) for p in cards] for i in range(3)] for t in ts]);hi=.72*s[-1];lo=.32*s[-1]
     def jets(i,O,X):
@@ -35,8 +57,7 @@ def audit_world(m,z,angles=369,outangles=519,sub=3,mesh=None):
         cr=np.stack([xo-cc[0]@G.T-c,oo[...,0]-cc[1]@G.T,A[i,:,None]*oo[...,2]-cc[3]@G.T],axis=0)
         if i in (0,len(s)-1):
             e=cl if i==0 else cr;weld.append(float(abs(e).max()));e[:]=0.
-        val=np.stack([cl,cr]);val=resample(val,outangles,axis=2);fc=np.fft.rfft(val,axis=2)
-        return np.stack([val,np.fft.irfft(1j*k*fc,n=outangles,axis=2),np.fft.irfft(-k*k*fc,n=outangles,axis=2)]),float(np.linalg.norm(xo-X,axis=1).max())
+        return angular_jets(np.stack([cl,cr]),outangles),float(np.linalg.norm(xo-X,axis=1).max())
     O,X=left;weld=[];prev,ret=jets(0,O,X);peak=curv=diam=0.;mind=np.inf;support=[np.inf,-np.inf];rings=[]
     for i in range(len(d)):
         O,X=step(i,O,X);nex,ray=jets(i+1,O,X);ret=max(ret,ray)
@@ -46,8 +67,17 @@ def audit_world(m,z,angles=369,outangles=519,sub=3,mesh=None):
             for k1,(ds,du) in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):
                 p=d[i]**(np.arange(3)-ds)*basis[j,ds];qq=d[i]**(np.arange(3)-ds)*basis[-1-j,ds]*(-1.)**(np.arange(3)+ds)
                 a=np.einsum('k,mkuv->muv',p,prev[du])+np.einsum('k,mkuv->muv',qq,nex[du]);l[k1]=l[k1]+a[0];rr[k1]=rr[k1]+a[1]
-            XX,T,U,P,Y,Z=[a+w*(h-a) for a,h in zip(l,rr)]
-            T+=dw*(rr[0]-l[0]);P+=2*dw*(rr[1]-l[1])+dd*(rr[0]-l[0]);Y+=dw*(rr[2]-l[2])
+            if coeff is not None:
+                ww=[v[0] for v in weights(np.array([x]),u,coeff)];D=[h-a for a,h in zip(l,rr)];vals=[h.copy() for h in l]
+                for k0,terms in enumerate([[(0,0,1)],[(0,1,1),(1,0,1)],[(0,2,1),(2,0,1)],[(0,3,1),(1,1,2),(3,0,1)],[(0,4,1),(1,2,1),(2,1,1),(4,0,1)],[(0,5,1),(2,2,2),(5,0,1)]]):
+                    for ew,ewd,ee in terms:vals[k0]+=ee*(ww[ew]@D[ewd][...,None])[:,:,0]
+                XX,T,U,P,Y,Z=vals
+            else:
+                XX,T,U,P,Y,Z=[a+w*(h-a) for a,h in zip(l,rr)]
+                T+=dw*(rr[0]-l[0]);P+=2*dw*(rr[1]-l[1])+dd*(rr[0]-l[0]);Y+=dw*(rr[2]-l[2])
+            if cart is not None:
+                vv=cart(x,u);XX,T,U,P,Y,Z=[h+v for h,v in zip((XX,T,U,P,Y,Z),vv)]
+            if collector is not None and (j<len(ts)-1 or i==len(d)-1):collector(x,XX,T,U,P,Y,Z)
             E,F,H=dot(T,T),dot(T,U),dot(U,U);n=np.cross(T,U);d0=dot(n,n)
             if np.any(d0<=0) or not np.all(np.isfinite(d0)):raise ArithmeticError('world rank')
             n/=np.sqrt(d0[...,None]);h0,bb,h1=dot(P,n),dot(Y,n),dot(Z,n);me=(H*h0-2*F*bb+E*h1)/(2*d0)
