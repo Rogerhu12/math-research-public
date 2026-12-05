@@ -198,6 +198,9 @@ class PostChartConstants(parent.ObservedActualAnchor):
         state=self.evaluate(self.start_coeff.copy(),"unchanged-world-for-post-chart-constants",
                             restore=True,with_adjoint=False)
         self.initial_read=state["read"]
+        self.initial_read["geometry"]=self.initial_geometry()
+        self.promoted_final_geometry=[self.retained_geometry_by_name[v["name"]]
+                                      for v in self.observation_specs]
         self.anchor=int(self.cfg["true_reference_frame"])
         self.free=np.delete(np.arange(len(self.times)),self.anchor)
         base=self.regions(state)
@@ -283,6 +286,9 @@ class PostChartConstants(parent.ObservedActualAnchor):
             np.savez_compressed(self.out/name,**arrays)
             final_fields.append(name)
         self.shift_final["field_pattern"]="field-post-chart-final-time-{it:02d}.npz"
+        self.shift_final["unchanged_working_geometry"]=self.initial_read["geometry"]
+        self.shift_final["unchanged_promoted_geometry"]=self.promoted_final_geometry
+        self.shift_final["resumption_must_keep_canonical_zero_shifts_false"]=True
 
         # The independent layout has never entered a constant model. Its
         # physical geometry is the same world, so no old pair test is repeated.
