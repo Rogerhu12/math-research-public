@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [A shared tensor and three physical radii improve the periods and fail the compact tube](results/R939-changing-three-physical-radius-fields-and-the-common-tensor-reduces-the-registered-period-errors-but-worsens-the-compact-surface.md) Five accepted changes retain the true pole positions and both registered rims. Independent physical fields discriminate the period and curvature objectives.
+
 - [Two moving poles, global integrable height, and the normal-ball penetration](notes/2026-12-05-47487004676-moving-the-two-actual-poles-improves-the-common-metric-and-marked-displacement-but-creates-a-normal-ball-penetration.md).
 - [Three physical height-period corrections conflict with the polar amplitude](results/R939-the-polar-height-shifts-needed-for-the-cylindrical-angle-period-remove-the-macroscopic-endpoint-motion-in-three-tested-reference-designs.md) Hard heights and angular lifts are nonconstant and are kept in the full three-frame Dirichlet reconstruction.
 
