@@ -56,6 +56,42 @@ def registered_density(clock):
                                              curvature_times_squared_radius=kp)
 
 
+def curvature_load_centers(layouts,forms,reference,hard_end,counts,radii):
+    """Select second-jet directions from the *prescribed* signed curvature residual of the actual world.
+    At an isolated center, a normal quadratic changes K in proportion to the other principal curvature.
+    """
+    import r938_measure_the_signed_gauss_area_in_intrinsic_capacity_coordinates_and_differentiate_its_complete_shape_and_trial_fields as gauss
+    import r938_measure_the_entire_intrinsic_metric_defect_from_one_capacity_potential_and_project_the_signed_gauss_density_onto_radial_functions as one
+    pool=[];energies=[];ready=[]
+    for st,form in zip(layouts,forms):
+        Z,Q,A=st[:3];ids=form.ids;W=Z[:,ids]
+        physical=np.stack([maps.compose(W[:,:,k],Q[:,ids],A[:,ids]) for k in range(3)],axis=2)
+        sol=form.solve(physical);geo=gauss.geometry(physical,form.mass)
+        info,state=one.measure(sol,geo,reference=reference)
+        info['unconstrained_radial_variance']=one.measure(sol,geo)[0]['signed_square_residual']
+        ready.append((sol,form.strongest_rotation(sol),geo,gauss.moments(geo,sol['capacity_trial'],sol['angle']),info,state))
+        free=(Q[0,ids]>hard_end+.003)&(Q[0,ids]<.996)&(W[0,:,2]>.502)
+        N,k,dirs=patches.geometry(W)
+        other=np.argmax(abs(k),axis=1);weak=1-other
+        score=abs(state['delta']*k[np.arange(len(ids)),other])
+        mass=sol['measure']*state['b']*state['delta']**2
+        hot=np.flatnonzero(free)
+        for i in hot[np.argsort(score[hot])[-min(950,len(hot)):]]:
+            pool.append((float(score[i]),W[0,i],dirs[i,weak[i]],N[i]))
+        energies.append(dict(free_fraction=float(mass[free].sum()/max(float(mass.sum()),1e-16)),
+                             maximum_local_weight=float(score.max()),minimum_squared_speed=info['minimum_squared_speed']))
+    R=np.array([np.diag((i,j,1.)) for i in (-1.,1.) for j in (-1.,1.)])
+    ctr=[];axis=[];normal=[];size=[]
+    for score,C,v,n in sorted(pool,key=lambda item:-item[0]):
+        width=radii[len(ctr)%len(radii)]
+        if ctr and np.min(np.linalg.norm(np.array(ctr)[:,None,:]-(R@C)[None,:,:],axis=2))<.64*width:continue
+        ctr.append(C);axis.append(v);normal.append(n);size.append(width)
+        if len(ctr)>=counts:break
+    return dict(centers=np.array(ctr).reshape(-1,3),vectors=np.array(axis).reshape(-1,3),
+                directions=np.array(normal).reshape(-1,3),radii=np.array(size),
+                orders=np.full(len(ctr),2,int),groups=np.full(len(ctr),6,int)),energies,ready
+
+
 class Layout:
     def __init__(self,st,definition,basis,clock,hard,r,hard_end,boundary,reference):
         self.Z,self.Q,self.A,self.x,self.u=st
@@ -260,17 +296,20 @@ def main():
     eps=1e-5;den=None
     for ib,iterations in enumerate(op['principal_iterations']):
         definition=patches.pick([(st[0],st[1][0]) for st in sites],clock,hard,r,world.xh,counts,widths)
+        extra,force_reports,energies=curvature_load_centers(sites,retained_forms,reference,world.xh,16,(.14,.21,.3,.41))
+        for key,values in extra.items():definition[key]=np.concatenate((definition[key],values),axis=0)
         model=[Layout(st,definition,basis,clock,hard,r,world.xh,form,reference) for st,form in zip(sites,retained_forms)]
         nb=model[0].nb;n=model[0].n;c=np.zeros(n)
         read=[m.read(c) for m in model]
-        for m,w in zip(model,read):m.boundary_read(w,True)
+        for m,w,energy in zip(model,read,energies):
+            w['_energy']=energy;m.boundary_read(w,True)
         p=maxima(read)
         if ib==0:
             if max(max(abs(z['rec']['gram']-a[0]),abs(z['rec']['curvature']-a[1])) for z,a in zip(read,parents))>2e-7:
                 raise ArithmeticError('The selected registered parent was not reproduced')
             den=np.maximum(p,[.05,.06,.014,.005,.006,.008,.012,.02,.03]);doc['initial']=[z['rec'] for z in read]
         ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
-        group=dict(centers=ws,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
+        group=dict(centers=ws,initial_curvature_loads=force_reports,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
         doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],initial=[z['rec'] for z in read]));record()
         orders=definition['orders']
         scale=np.r_[np.choose(orders,[.035,.22,.7]),np.full(basis.count[0],.00065),np.full(basis.count[1],.00175)]
