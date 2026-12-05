@@ -1,0 +1,218 @@
+{
+  "schema": "q151-six-wall-low-30-to-zero-measured-two-space-v1",
+  "output": "results/source_receipts/six_actual_30deg_low_fields_to_zero_4f20805d.json",
+  "cells": [
+    {
+      "key": "h010",
+      "body": "H150",
+      "h_mm": 0.1,
+      "legacy_C0_mm": 8.977422205948898,
+      "forms": {
+        "lp": [
+          "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h010-well30/point_result.json",
+          "57274814cc0df8b3f5d047ab1c81a073369b98086af8476d1d05753f92fcf708"
+        ],
+        "lz": [
+          "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h010-zero90/point_result.json",
+          "59da90c9aa0b822543ae86d5c3e32bc258cad7e42d6207fb542cb0664e2b51ae"
+        ],
+        "cp": [
+          "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/points/cycle_006/point_result.json",
+          "fa654cde74c6a4b33dabcb204ec6ba07b221081641753227f5e65fcd9ff86080"
+        ],
+        "cz": [
+          "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/points/cycle_009/point_result.json",
+          "ad3d18ee49b60259e8f745e8718d53af0bfb28bc0d3616fbdd6319df785a6d62"
+        ]
+      },
+      "legacy_rule_contract": [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/source.json",
+        "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f"
+      ],
+      "canonical_rule_contract": [
+        "results/runs/47387579401/extension-1-H010-actual-30deg-iteration65-signed-G3-force-continue/output/source.json",
+        "05900026907e683714d00b390e77b1a8d349c30c9e996d88c4a06d130dfa004e"
+      ]
+    },
+    {
+      "key": "h020",
+      "body": "H150",
+      "h_mm": 0.2,
+      "legacy_C0_mm": 8.977422205948898,
+      "forms": {
+        "lp": [
+          "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h020-well30/point_result.json",
+          "abe7e73d3dd4763edd902dd0c82c38134fdd38fbe9361a1c84cd622ad2d1a2c4"
+        ],
+        "lz": [
+          "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h020-zero90/point_result.json",
+          "41ca7a71d09461a6228707ab4c0d4427ce02ab1cad54f8213a9da227e646dec9"
+        ],
+        "cp": [
+          "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/cycle_006/point_result.json",
+          "7eeea5263504886b988435e1ea51aaccd5b80d218dcf36fffed32a0004a1af15"
+        ],
+        "cz": [
+          "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/points/cycle_009/point_result.json",
+          "ccf05c557d75081f3cb8f7f7940b061efd54db44e0e82daf5468cf20333af2e0"
+        ]
+      },
+      "legacy_rule_contract": [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/source.json",
+        "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f"
+      ],
+      "canonical_rule_contract": [
+        "results/runs/47481123765/extension-1-H020-return155-actual-iteration3-mapped-current-source/output/source.json",
+        "2a6cfcb43d101e2e86333011f82757eb3aafeec3be9f036875cec05d6803440e"
+      ]
+    },
+    {
+      "key": "h040",
+      "body": "H150",
+      "h_mm": 0.4,
+      "legacy_C0_mm": 8.977422205948898,
+      "forms": {
+        "lp": [
+          "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h040-well30/point_result.json",
+          "d6660a895b6dbfcbeee071426ce892a051414418ef5d203b57f6e944d23bef5f"
+        ],
+        "lz": [
+          "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h040-zero90/point_result.json",
+          "536a7a45c254bcadd9ed5d048dc326b3d04fdc55b66bd2ed9dd06d11127968ff"
+        ],
+        "cp": [
+          "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/points/cycle_006/point_result.json",
+          "cdb18e2c146944d6a6b3528ec4099c1e06c3a1dcef5402566534e0fc83acf262"
+        ],
+        "cz": [
+          "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/points/cycle_009/point_result.json",
+          "054d20318fa15a842cf764c4bc37c7b4d156cf1df3de9374ac1872937e5c59dc"
+        ]
+      },
+      "legacy_rule_contract": [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/source.json",
+        "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f"
+      ],
+      "canonical_rule_contract": [
+        "results/runs/47457971285/extension-1-H040-actual-return145-iteration12-zero-face-history-continue/output/source.json",
+        "8991953284e85e23fe69a4b181b4f9c5971cfd7f782f3eb8767fff6b76288f69"
+      ]
+    },
+    {
+      "key": "h060",
+      "body": "H150",
+      "h_mm": 0.6,
+      "legacy_C0_mm": 8.977422205948898,
+      "forms": {
+        "lp": [
+          "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/output/points/phase_forward_from_A_a30/source_result.json",
+          "6bc6bec0d5c33680405a7fa944b9e0dc499b7730445921959a24cf3fc18db0ff"
+        ],
+        "lz": [
+          "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/zero90_local_result.json",
+          "36424a5299556c6e1a00dbd766bc6a81c96255de451397b8f8e06ea014881737"
+        ],
+        "cp": [
+          "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/points/cycle_006/point_result.json",
+          "6c257a7109fccff4efebe057e58a6baee0f8411e7ee6aaef4463f29a9d293fd4"
+        ],
+        "cz": [
+          "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/points/cycle_009/point_result.json",
+          "bdece86196db6ae95a89bcaf624a50e0c79e1482cc20e0b378ef3de281404a34"
+        ]
+      },
+      "legacy_rule_contract": [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/source.json",
+        "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f"
+      ],
+      "canonical_rule_contract": [
+        "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/source.json",
+        "0a24b741925d03a871eb1278fcd8e360977fa8eadc35b7419dbe42ea78c48514"
+      ]
+    },
+    {
+      "key": "h080",
+      "body": "H150",
+      "h_mm": 0.8,
+      "legacy_C0_mm": 8.977422205948898,
+      "forms": {
+        "lp": [
+          "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h080-well30/point_result.json",
+          "0b0e3f84bac12cbdf17dba1d9715226de881d0d7549523c8cfc2d0f009fee63f"
+        ],
+        "lz": [
+          "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/points/H150_h080-zero90/point_result.json",
+          "a2fca410ee6022b277d9e3ad74701b11d865b3224468dea0b63ecfca6596c061"
+        ],
+        "cp": [
+          "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/points/cycle_006/point_result.json",
+          "a6e15e19dba78e75bc2bcc1723e9413001ceaafe8939ee471981c6356c772cb4"
+        ],
+        "cz": [
+          "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/points/cycle_009/point_result.json",
+          "8c54e4597b5b3a1f16242eb253ba0597460346f292a95ff6c719052bd2c2f2c1"
+        ]
+      },
+      "legacy_rule_contract": [
+        "results/runs/47122671430/extension-1-H150-four-thicknesses-actual-zero-well-L2-source/output/source.json",
+        "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f"
+      ],
+      "canonical_rule_contract": [
+        "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/source.json",
+        "20a4b4a1775e3ef7016c969f1085187572f6fffeb403706aa953fa8b9e3c4c25"
+      ]
+    },
+    {
+      "key": "d060",
+      "body": "D150",
+      "h_mm": 0.6,
+      "legacy_C0_mm": 7.422533934205775,
+      "forms": {
+        "lp": [
+          "results/runs/47122671430/extension-1-D150-h060-actual-zero-well-L2-source/output/points/D150_h060-well30/point_result.json",
+          "e9dfc0536b1830a8cb4b28b5003fea17624ecd654d19aa282497f06713cb319c"
+        ],
+        "lz": [
+          "results/runs/47122671430/extension-1-D150-h060-actual-zero-well-L2-source/output/points/D150_h060-zero90/point_result.json",
+          "59c3ed6eb00d31655e735895e67bf1fc5af868848ea70cb8d4625934e4fe45f0"
+        ],
+        "cp": [
+          "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/points/cycle_006/point_result.json",
+          "e8e261a44398a8e39b7997e175c0958a9ed8a5f9617ab97d1066107fb2d0c060"
+        ],
+        "cz": [
+          "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/points/cycle_009/point_result.json",
+          "757541be5c70fe5762cc63c9a97896d092d6b9575da8909099a23ac5b8b95d36"
+        ]
+      },
+      "legacy_rule_contract": [
+        "results/runs/47122671430/extension-1-D150-h060-actual-zero-well-L2-source/output/source.json",
+        "e5b1da12423d63e449ba49272116771c48d780035183dcd1ad27e73064e731b2"
+      ],
+      "canonical_rule_contract": [
+        "results/runs/47462810417/extension-1-D150-return150-actual-iteration11-zero-face-history/output/source.json",
+        "f878a34aa3446cac033803f994abf6ec2654cb9026df9b14161d9c17edae0156"
+      ]
+    }
+  ],
+  "zero_force_tables": [
+    [
+      "results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json",
+      "d2daf7437591969b92a8c4e843a96d9e7b3c470d76eb9d471789b2e56c0bc624"
+    ],
+    [
+      "results/source_receipts/H020_static_at_zero_and_H010_H020_fixed_angle_release_4f20805d.json",
+      "47420381a2d34dcd23e7004fbd6c4dad3ff213dbc3b600897907b903a02d95dc"
+    ]
+  ],
+  "H060_geometry_evidence": [
+    [
+      "results/H060_L2_fixed_125_summary_4f20805d.json",
+      "dd6b9bf2898c152de0e84beb783df05fc3f99d1244ebf353f35ea1506f3a7e48"
+    ],
+    [
+      "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/output/path_source.json",
+      "c568b2630f39e90707cf09fdd6de6977e620010249116f7a550760595bd44343"
+    ]
+  ]
+}
