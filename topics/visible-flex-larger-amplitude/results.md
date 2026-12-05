@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1326](results/R1326-pointwise-preservation-of-height-forces-rigidity-on-a-closed-surface.md)**：连通紧闭浸入面上，若强C²精确等距族可经连续刚体规约让每材料点世界高度固定，则全族刚性。无凸性/有限秩分界假设；只限等高前提，不排当前纬圈高度变化的路线。
+
 - **[R1324](results/R1324-an-exact-extended-flat-polar-collar-on-a-certified-macroscopic-thick-movie.md)**：明确固定新8bb度量及真正正宽平领，指定物体全时D/reach、δmat>.20177D与δE>0均有证；两帽和延长平领严格等距。主肩仍约.0038685，新目标全肩和原容差精化继续。
 
 - **[R1323](results/R1323-certified-thick-descendant-and-a-full-phase-one-ppm-polar-collar.md)**：新315片实体自身全时D/reach与宏材料商/像差已证；同58e/49b7目标的两帽及两肩材料v≥.999全角全相位达1ppm，256闭角胞实际全正。主肩约.003827，整体未完成。

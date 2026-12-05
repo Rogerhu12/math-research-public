@@ -45,3 +45,7 @@ R1325证明已公开5176f0144a80f99913adb79341222611985fbe68；R1323证明已公
 [R1324](results/R1324-an-exact-extended-flat-polar-collar-on-a-certified-macroscopic-thick-movie.md)现已补完整构造源、严格有向领核与证明。指定8bb种子原未改区承接R1320，新域977–984全部闭胞过6行、11534盒/6791叶；主肩仍未解。源SHA和原包身份在正文，实际结果不是公开CI运行。构造代理隔离工作树也真实pull读0e613927b7020b37caca317d80e6a1bd34203e98，根/题README无变化。
 
 真实pull/rebase读号：a6a1007d620eac263385700ac3e1b5586dfb864a；根与本题README无差异。
+
+[R1326](results/R1326-pointwise-preservation-of-height-forces-rigidity-on-a-closed-surface.md)已证纯C²闭面逐点等高族刚性；不排新8bb的真正非等高肩。另启一次母题bf5e原6955场的实际带约束延拓：真实完整128肩端口/腰导数、旧134列空间/帽模型只作预测，ΔG=.0200409222；四腿分别真实肩/帽及1、1/4步回代，必须以新全六jet与实际Gram判断，不把预测称精确共同解。公开Actions入口larger-199e704e-bf5e-waist此次随源提交触发，运行号待实际读取。
+
+真实pull/rebase读号：d64a28f375a947dca23fa962c1b95961007f68f8；根与本题README无差异。
