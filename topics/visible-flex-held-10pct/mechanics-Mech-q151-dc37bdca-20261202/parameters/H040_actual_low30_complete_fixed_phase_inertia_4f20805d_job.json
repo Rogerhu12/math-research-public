@@ -1,0 +1,18 @@
+{
+  "name": "H040-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+  "script": "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H040_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+    "--plan-sha",
+    "5048e0fc5e9261d152515994c5e3c3042925db8d64da69e5efed3cc89e88799b",
+    "--minutes",
+    "266"
+  ]
+}

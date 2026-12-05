@@ -1,0 +1,33 @@
+{
+  "run_id": 47498768423,
+  "job_id": 145607815000,
+  "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+  "numerical_receipts_commit": "6769fff9f9ee1a3c2bba242313ce63bd8e50d37e",
+  "artifact": {
+    "id": 15928749438,
+    "bytes": 215113920,
+    "sha256": "1a19dd1f674127be27c01de022f44014fea883be9dac31b9421ea27c739b4a59"
+  },
+  "files": [
+    {
+      "path": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/output/material_near_A_summary.json",
+      "bytes": 1646,
+      "sha256": "65f33ae4da31b4a53297817ef75d9199d33d4d79a50e81784627b4eb8cf497a0"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/output/phases/10.0/response.json",
+      "bytes": 13957,
+      "sha256": "2e9baf457f368496bb470944b714c23f9b6f41ad4ad4b6be259a1d56e1f841c2"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/output/phases/15.0/response.json",
+      "bytes": 12133,
+      "sha256": "5a38043e147b773992fb2ec788a80af0ce010f536704797a04c9982a64697f64"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/output/phases/20.0/response.json",
+      "bytes": 12231,
+      "sha256": "14a076ce9c744532838601fe5aa19eb4533f65bbf7dd5710e93fb26c7ebd4d79"
+    }
+  ]
+}

@@ -1,10 +1,82 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 195: locate the45-degree local fold from its actually measured same-branch well/saddle pair and original48-ring middle field; independently read the completed90-degree coupled-fold archive without further numerical integration. Preserve original physical operators and distinguish source agreement, local rank, positive-thickness side validation and adjacent displacement-space convergence. Receive the measured sixteen-grip5/10-degree native-versus-expanded engineering responses without new physics.",
+  "purpose": "Extension 196: verify the two neighboring physical thicknesses around the measured 90-degree local fold, retaining original fields and source blocks; classify four existing positive-amplitude 30-degree equilibria on their complete fixed-phase tangents without re-solving accepted equilibria or natural reference matrices. Keep two-source agreement, local side evidence and adjacent displacement-space convergence distinct.",
   "jobs": [
     {
-      "name": "a45-coupled-positive-wall-fold-from-measured-connected-pair",
-      "script": "fold_a45_connected_pair_actual_center_4f20805d.py",
+      "name": "H020-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+      "script": "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H020_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+        "--plan-sha",
+        "474bc74c5e375d11c33710eff9dd59a705c62c1e2bab741bf5e96e149535cd13",
+        "--minutes",
+        "266"
+      ]
+    },
+    {
+      "name": "H040-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+      "script": "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H040_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+        "--plan-sha",
+        "5048e0fc5e9261d152515994c5e3c3042925db8d64da69e5efed3cc89e88799b",
+        "--minutes",
+        "266"
+      ]
+    },
+    {
+      "name": "H080-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+      "script": "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H080_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+        "--plan-sha",
+        "1921ecfed7c237b1fa763a0f15da9724a45c9d4fa61671d0d2f19e893175d3d8",
+        "--minutes",
+        "266"
+      ]
+    },
+    {
+      "name": "D060-actual-30deg-low-field-fixed-phase-3002-source-inertia",
+      "script": "amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/D060_actual_low30_complete_fixed_phase_inertia_4f20805d.json",
+        "--plan-sha",
+        "7e614698163ef3a92e996a33f473ae104ad02f1a1bae8be48546d393114ed469",
+        "--minutes",
+        "266"
+      ]
+    },
+    {
+      "name": "a90-coupled-fold-measured-local-minimum-099-wall-and-two-flanks",
+      "script": "fold_a90_measured_neighbor_wall_sides_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,25 +85,29 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_a45_connected_pair_actual_center_4f20805d.json",
+        "parameters/fold_a90_measured_neighbor_wall_thinner_4f20805d.json",
         "--request-sha",
-        "4202960857366e06d0f137b100e55aa2999de31a38a11c157c08fef87c818718",
+        "f4156e41f7986f504f833ab61bbedf9e0f8bae82fcb8b9185d4628db764a475d",
         "--minutes",
-        "267"
+        "264"
       ]
     },
     {
-      "name": "a90-read-original-G3-G5-coupled-fold-centers-and-resolution",
-      "script": "receive_a90_measured_coupled_fold_source_4f20805d.py",
+      "name": "a90-coupled-fold-measured-local-minimum-101-wall",
+      "script": "fold_a90_measured_neighbor_wall_sides_4f20805d.py",
       "args": [
-        "--registration",
-        "parameters/a90_measured_coupled_fold_source_read_4f20805d.json",
-        "--sha256",
-        "63568942d591c25e5aee86dc2821f09a8d8e30390ab3a6afc206cbe180ccd470",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--request",
+        "parameters/fold_a90_measured_neighbor_wall_thicker_4f20805d.json",
+        "--request-sha",
+        "54900447bb83d13f8d3e919969a567dfd2e4711e1cb86c155a75fea9d7099e06",
+        "--minutes",
+        "264"
       ]
     }
   ]
