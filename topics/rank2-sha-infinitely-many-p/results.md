@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1182（已证明）**　[同一真实2/17向量的E153参考与全权三进单位](results/R1182-the-original-e153-reference-and-the-full-ternary-unit.md)。固定E153的完整地方字符、真正9挠Heisenberg算子与原[3]*S同框架；扭点单轨给几何中心非零，公开严格区间独立验证。全部六倍权参考系数满足明确三进单位式，实际2/17共同解析窗有同半径有界逆；同物理高度比较精确保留参考成本。
+
 - **R1181（已证明）**　[原联合相位在每个平方根长度窗口的局部分布](results/R1181-the-original-joint-phase-law-in-every-square-root-window.md)。原S/H3/H5的平面Gram精确提升为圆周Poisson均值；同一磁相关与均匀线段平均给每个大中心的结论。固定同余和有限resonator保全部规范，进一步由真实Poisson倾斜得到任意固定K√M短窗的联合相位与同权小比值。
 
 - **R1180（已证明）**　[原十七处临界覆盖上的主投影对数原函数](results/R1180-the-original-charge-prime-logarithmic-primitive.md)。原单位模型主投影的全部18倍权系数，除已知base289 digit预算外再得完整v₁₇(m)增益。真实17挠theta提升、对称刚化、μ18单重有限来源共同使全轴残数消去；在角商仿射直线上积分，再回到原系数格。

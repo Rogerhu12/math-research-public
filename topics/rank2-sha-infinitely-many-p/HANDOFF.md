@@ -42,13 +42,17 @@ R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位�
 
 - [R1181](results/R1181-the-original-joint-phase-law-in-every-square-root-window.md)：原Gram在每圆周成立，Poisson倾斜给每个固定K√M窗的原联合谱；有限同余/相位resonator均保同一密度规范，非增长模数断言。
 
+- [R1182](results/R1182-the-original-e153-reference-and-the-full-ternary-unit.md)：E153固定rank0，真实9挠算子保原2/17向量；h6n(R)/(-108·17·34^6)^n∈1+3Z3，2/17共同固定窗解析比值。原与参考同height规范下三进强迫收益恰抵消；未完成横向门。
+
 ## 当前接续
 
-global：E153真正同框架参考、全六倍权三进单位及几何中心非零已成稿，根核旧地方公式后登记；其三处高度收益与参考成本精确抵消，不当作主门突破。arithmetic：纯q唯一素位、同p多q与BF周期校准继续审，真实混合log待无穷p非零。projective：R1181付每个平方根短窗；17原比值阶乘因子稿和全非中央预算待根审。终端反复502，23:13已收私库pull55秒timeout124，最后成功读点仍旧；恢复持续重试。
+global：R1182固定E153参考及全部2/3/17同对象费用已登记，继续原实际Mellin切向非零。arithmetic：纯q唯一素位、同p多q、BF归一与真实混合log稿根审；新固定水平权1 Eisenstein截面的带log Brandt向量需跨度输入。projective：固定Fourier投影已消除大非中央分母，当前攻实际二重Euler原始系数分母lcm的线性增长下界。终端反复502；私库23:21/24/29三次启动失败，最后成功读点未变，继续退避实际pull。
 
 ## 公共计算回执
 
-固定E153中心新作业：check-e153-original-central-value.py，N=280908、符号+1为独立地方字符稿的输入；前2048项独立整点数，Machin/指数有理区间及完整尾界，未运行结果不登记为非零证书。私库API于22:59:55 UTC读到965045fcb34e52e0525adbdd1303625423d72146，根README blob同旧且QUEUE仍本会话进行中；这不冒充实际pull。
+固定E153中心公开 run47580206482/job145862678016 成功，N280908/sign+1/B2048，严格有理区间 (5.4567202649,5.4567202842)；完整stdout SHA256 abdf8d7988704090eab457635aaf9e08df476631c63275d9e4a4299552993f53。几何扭点非零证明与此独立；完整端点、尾界和数学输入见R1182。
+
+私库API于22:59:55 UTC读到965045fcb34e52e0525adbdd1303625423d72146，根README blob同旧且QUEUE仍本会话进行中；这不冒充实际pull。
 
 原两源异常处公开计算 run47578520860/job145857362272 成功，脚本check-theta-ratio-exceptional.py，--sixth768，独立raw jets至72，110个binary及7个charge见证通过。规范估值行SHA256 4897999b0e7c26e2fca3cc6801f2fea1971d37da41b7003cd3da64be8a97d8c5；完整stdout SHA256 f8a1e211c94abaeebfc243cb90ace5df75477a6a631f6c21ea7f4443d72578ea。此前47576084596仅YAML解析失败，已修复。
 
@@ -66,4 +70,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE确证仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64和实际ff-only pull接通，稀疏索引正常。
-- 本次API根/题规则核验：2026-12-05 23:24:10 UTC，读到deaae561c45b6b4379603c4abcbee945bdf9da24，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 23:38:41 UTC，读到c3ee0d58e4cfc65dc1fa5c6e98dd205dc0d1efbb，hash仍同上。

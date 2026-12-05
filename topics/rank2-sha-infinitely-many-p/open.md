@@ -106,85 +106,9 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 [R1156](results/R1156-the-actual-fixed-manin-sector-at-every-large-study-prime.md) 已从原双坐标证书固定 $ut\le60538$ 的全部真实链，利用抛物周期及实际 Kummer 向量，在每个充分大的研究 $p$ 上给出双非零的前段，并证明单一固定辅助级数内其平均对数阶无界。完整类另含 $ut>60538$ 的原尾项；whole 失败会迫两段相反。下一步须在同一完整和内排除这种抵消，或把原完整类的阶下界直接做出来；不能将前段代替完整 $C_q$。
 
 
-## R1157 后的同对象缺口
+## R1157–R1172 的完整接续
 
-[同一列约分后分子的分裂与惰性中央整除](results/R1157-the-same-reduced-numerators-at-split-and-inert-primes.md) 已登记。原 $B_n=[z^{6n}]S/[z^{6n}]H_3$ 全部非零；两种约化的门落在同一约分后分子。保底权积的对数为 $(6+o(1))N\log N$，whole 失败再付同阶权积。尚缺该同一分子的严格高度节省。 主目标仍要求无穷多个不同研究素数上整个通常初级群有限。
-
-
-## R1158 后的同对象缺口
-
-[每个偶数进位长度上的原惰性精确内容](results/R1158-the-exact-inert-content-at-every-even-digit-length.md) 已登记。对每个惰性 $q>17$，在 $N=q^{2a}$ 精确得到 $v_q(\operatorname{cont}A_N)=N((N-1)/(q^2-1)-a)$ 及同一非零剩余多项式。完整 torsion 翻译、两变量进位配对和所有纤维均已支付；没有 whole 假设。 主目标仍要求无穷多个不同研究素数上整个通常初级群有限。
-
-
-## R1159 后的同对象缺口
-
-[实际 Hankel 子式的二进与三进精确值](results/R1159-exact-binary-and-ternary-physical-minors-and-common-content.md) 已登记。原三来源在两组无穷阶数上有实际物理主子式的精确估值；由 Toda 凸性及 $\log4/\log3$ 的无理性，在同一阶数序列上有 $c_2/N^2\to1$、$c_3/N^2\to1/4$。全部反对角和 carry 费用都来自原系数。 主目标仍要求无穷多个不同研究素数上整个通常初级群有限。
-
-
-## R1160 后的同对象缺口
-
-[17 处的精确临界半径和完整交替阶乘整格](results/R1160-the-exact-charge-prime-radius-and-alternate-factorial-lattice.md) 已登记。单位模型的真实半径降到 $1/288$；完整 $289$ 进位整格给 raw 导数、每个物理主子式及全多项式内容的有限阶下界。泛点内容至少为 $2\sum_{i<N}L(i)$。17 齐次因子只计一次，原高度上界的乐观二次常数仍严格为正。 主目标仍要求无穷多个不同研究素数上整个通常初级群有限。
-
-
-## R1161 后的同对象缺口
-
-[每个阶数的原惰性内容精确公式](results/R1161-the-exact-inert-content-at-every-size.md) 已登记。对全部惰性 $q>17$ 和每个 $N$，精确内容为 $2\sum_{i<N}\sum_{a\ge1}\lfloor i/q^{2a}\rfloor$。新的交替阶乘格保全部高位项，两个进位的单位三角消元复现同一个核，原 Toda 完成整块归纳。whole 特有的额外收益仍须在指定特化取得。 主目标仍要求无穷多个不同研究素数上整个通常初级群有限。
-
-
-## R1162 后的原指定特化
-
-[17 处的有限饱和见证与无穷阶精确增长率](results/R1162-the-charge-prime-saturation-at-arbitrarily-large-orders.md) 已完整支付17单位模型的泛点内容。独立公开 Actions 以原 Abel raw jets 和有限环 Smith 消元核有限见证，证明不依赖测试。原 whole-primary 的额外收益仍需在指定物理中央读数上取得；一般内容饱和不决定它。
-
-
-## R1163 后的完整有限处预算
-
-[所有移动好素数在同一 Toda 多项式上的完整内容](results/R1163-the-total-content-from-all-moving-good-primes.md) 已统一支付全部好素数，包括5、7、11、13；移动惰性首误差也有精确符号。现在不能从漏计移动尾部取得二次节省。仍须在同一真实中央值上证明whole特有额外整除，或进一步降低它自己的复杂绝对值；泛点内容公式不决定中央值。
-
-
-## R1164 后的原门
-
-[首个固定低权的实际 Katz 值与指定素位两位门](results/R1164-the-first-fixed-low-weight-katz-value-and-its-marked-prime.md) 已登记。完整导子、两Galois轨、周期和Gauss因子已支付；下一步需在无穷研究p的具名素位证明 $vD<2$，或同一原中心的非零主项。密度一的全部复值非零本身不足。
-
-
-## R1165 后的原门
-
-[原带符号对数在两 Gaussian 素位的精度及固定驯分歧域中的 wild 迹](results/R1165-the-original-signed-logarithm-and-its-wild-trace.md) 已登记。须在无穷多个不同 p 上排除原类的饱和消失，或证明同一实际整数的几何均值足以击穿双素位下界。平方均值发散、固定 p 的有限字母和存在某个非零有限层本身均不够；不把新参考源与原主导数混同。
-
-
-## R1166 后的原门
-
-[负权相邻权二形式及真实剩余通常 Selmer 群的反射](results/R1166-negative-neighbour-selmer.md) 已登记。必须在无穷多个不同 p 上控制这个指定相邻素位的实际 Sha 阶或找到它的原生 Heegner 剩余 primitive；逐 p 已知其整个邻群有限，以及换深野字符后的解析秩一，均不给原指定 p-除性界。
-
-
-## R1167 后的原门
-
-[原始截面的十六个 coherent 轨与固定代数求积](results/R1167-sixteen-coherent-orbits-and-the-original-algebraic-quadrature.md) 已登记。新的固定四项转置需在原 principal 中央赋值或两临界坏素位的逐项比值上提供算术增益。轨数、非挠性、独立源与严格但有限的 archimedean 改进，均未越过原无限素数门。
-
-
-## R1168 后的原门
-
-[固定曲线上的真实环类 Heegner 点及忠实剩余字符的至少一半支撑](results/R1168-fixed-curve-heegner-points-and-faithful-residual-support.md) 已登记。必须选中原生标记 χ̄p 的指定 CM 分量，或给出覆盖它的无穷 p 算术论证。忠实字符的正比例非零未指定该标签；整数 p 倍高度比例 p² 亦不能直接用于只有 π 整除的信息。
-
-
-## R1169 后的原门
-
-[固定扭点平移的原 Jacobi 参考与两普通标记中的真实射线字](results/R1169-fixed-torsion-translations-and-opposite-ordinary-ray-words.md) 已登记。固定数域、共同有限字母和原主导数的双标记同余仍需一条排除无穷多个 p 同时饱和消失的算术论证。先固定扭点的阈值可依赖扭点，不能交换为对所有扭点同一 p 的断言；后者另审全截面稿。
-
-
-## R1170 后的原门
-
-[原主导数在整 theta 截面上的全层作用与固定四次整数](results/R1170-the-original-whole-theta-section-and-fixed-quartic-integer.md) 已登记。须证明由同一真实射线字给出的这个有理四次整数在无穷多个 p 的某层不满足所列 p^(j−1) 整除，或等价地证明原主导数非零。固定次数、全截面强整除和两个标记相容本身仍不能提供这条横向非零。
-
-
-## R1171 后的原门
-
-[完整原 ordinary Gram、联合 Frobenius 相位及实际三源系数的分离](results/R1171-principal-gram-and-joint-frobenius-phases.md) 已登记。需把实际系数比的同指标分离接到 2、17 两处的逐项相对估值或原中央普通精度。固定同余窗口已有定性分离，但 growing conductor 的额外同余不能无证明套用定量估计。
-
-
-## R1172 后的原门
-
-[指定 Heegner 剩余分量的单侧 CM Miller 范数](results/R1172-the-prescribed-heegner-component-as-a-miller-norm.md) 已登记。须独立证明指定 ordinary Miller 范数在无穷多个研究 p 上不是 p 次幂，或得到一个真实辅助 q 的非平凡检验。范数的理想除性和条件 Chebotarev 比例不能自给原类非零。
-
+这一段的逐条原公式、全部限制与未闭缺口逐字保存在 [截至R1181的完整open](notes/2026-12-06-open-through-r1181.md)，各结果证明仍在 results 中。实际 split/inert 中央分子、2/3/17 内容及 Smith 原层已付；有限阶深除、新分母、复忠实投影与相邻 Selmer 条件均不得替代原指定标量。剩余问题继续为：同一个非零原数的净高度上界，或无穷不同p上指定原Heegner/混合导数非零。所有旧分支仍开启。
 
 ## R1173 后的原门
 
@@ -237,3 +161,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1181 后的原门
 
 [原联合相位在每个平方根长度窗口的局部分布](results/R1181-the-original-joint-phase-law-in-every-square-root-window.md) 已登记。已付局部digit窗口所需的arch分布，但没有给全非中央分母上界，也不把新分母素送入自己的中央权。继续原全高度预算和混合log的实际算术非零。
+
+
+## R1182 后的原门
+
+[同一真实2/17向量的E153参考与全权三进单位](results/R1182-the-original-e153-reference-and-the-full-ternary-unit.md) 已登记。该参考给全权3m/4·log3的新分母质量，但同归一高度成本恰抵消，不作为净主门突破。继续指定原中央大素的分母增长下界，以及双导子混合log的真正水平非零。
