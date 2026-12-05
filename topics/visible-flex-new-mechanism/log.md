@@ -1,5 +1,9 @@
 # 研究日志
 
+## 2026-12-05 从准确纬长到非平面整圈和真实体速度
+
+[有限谱的两个真空间旋转](results/R939-two-finite-rotations-give-nonplanar-closed-material-latitudes-and-reduce-one-complete-sphere-metric-to-six-spatial-velocities.md)在任何径、时处同时给正则闭合物料纬与完整二阶恢复。47472195005 的宽口平面非圆族首方向在日志写入前已有正式断点，47473113866 续余下八步。47473469551 的新空间族同时改变每截面和体架的三个平移、三个角速度，用 65 个源角和二阶弧余检整纬 28 次行列式。
+
 ## 2026-12-05 从已证的弯臂空间预算到真实多帧改善
 
 [极端弦已证](notes/2026-12-05-47469337657-the-continued-bishop-sphere-has-a-certified-endpoint-chord-and-rejects-all-four-noncircular-section-directions.md)，原纯管收在同一空间球后初径 $<7.03$，同末 $\delta_E>.5974$。[47470446835 的八个新方向和四个接受](notes/2026-12-05-47470446835-four-actual-ambient-shape-and-material-changes-improve-the-whole-bishop-sphere-tensor-while-retaining-the-spatial-budgets.md)同一物理位置的全张量误差实降至 $.25570/.25595$；记录包括八个方向和40个幅度。47471227516从原件升阶后在拟合中显式加入完整空间和两类幅度门，同时以每个真实导矩阵盒角验证过去与新系数的全时管；没有重跑原方向。
