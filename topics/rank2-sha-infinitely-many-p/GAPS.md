@@ -136,3 +136,11 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 [raw 原导数矩阵](notes/2026-12-05-raw-original-hankel-operations-and-their-conditional-blocks.md) 的 arch 上界和 split/inert 已证整除均明确，$6s^2\log s$ 的领先量恰相配。实际规范化 Gram 分解成各 tame 残余类的 conditional blocks；原中央只约束块的总和，且第一层在密度一素数满秩。须继续次级预算或真正保中央端点的行列消去，不能把总矩抵消当各块奇异。
 
 [有限 Hermite 边界](notes/2026-12-05-the-finite-hermite-boundary-in-the-two-honda-modes.md) 已独立恢复同一四样本门，正向 quotient 的全部头尾修正已付。四样本原文也新增固定有理 $d_n$ 的精确阈值 $v_pd_h<4\iff v_p\kappa_p<4$，其实际共同分母的 quartic 成本仍按已证 $12$ 下界支付。
+
+## 固定二曲线与共同加边矩阵的新输入
+
+[线性列窗口](notes/2026-12-05-a-linear-column-window-for-the-five-original-hankel-rows.md) 已完整证明原五导数行的 $5m$ 行在前 $10dm+1$ 列满秩；$E\times\mathbf P^1$ 的真实接触估计给特征零非零，不自动适合每个 $p$ 的短窗口。[共同 prefix](notes/2026-12-05-integral-full-minors-for-a-common-five-row-window.md) 给同一固定行列集的全行方形子式在整个素数窗口同时整，并读四个负粗中心的条件收益。[固定校准及最小加边](notes/2026-12-05-a-fixed-one-sided-calibration-and-the-minimal-central-border.md) 用 $w^4D^4t^{24}$ 和 $(2s-1)$ 阶实际边框，完整模 $p$ 行列式只读原中央值。当前须统一其按 $p$ 的对齐、不同列权与高度；原允许全列矩阵有固定三角单位子式，故不能要求所有最大子式额外整除。
+
+[真正固定二曲线](notes/2026-12-05-a-rank-two-quadratic-pair-with-complementary-primitive-poles.md) 为 $y^2=x^3+1680$ 与 $y^2=x^3+210000$，均秩二，实际CM导子同为 $(315)$。原数据、留数下降、无imprimitive残留和同一未分歧整环的 Mellin 同步均根核；所有split $K$ 的两whole群同时坏，都迫两个共轭半极包四阶零，不损失到需5分裂的素数子集。两嵌入的估值最小保持原双行，5惰时各半包单独等距。相对于同导子全包，节点半密度精确节省 $12\log2\,s(s-1)+O(s^{3/2})$，尚未给正的全部预算。
+
+同文的实际有理双行 $d_{a,k}(n)$ 在真同坏时有 $v_p d_{a,k}(h)\ge11-a-k$，无条件基线 $7-a-k$；共同周期的四阶首项共线产生额外一位。加/减包最近极分别在Norm1、Norm13，每个大 $n$ 的 $d_{1,3}(n),d_{2,3}(n)$ 至少一个非零，有全谱两侧界。继续把这两原行与指定共同minor接合，不能将移动 $n=h$ 的非零本身当已证明无穷成功。
