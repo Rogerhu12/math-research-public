@@ -256,3 +256,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R52：相容全局原像与保原障碍类的整entire代表
 
 完整证明：[原类的整代表](results/R52-compatible-global-preimages-and-an-entire-representative-of-the-original-class.md)。固定所有惯素加2及旧例外的dilation池，真图像格有相容整数HNF，pivot精确w_n^s、offdiag<w_n^s，其中w_n=∏_(good ordinary p−1|n)p^(1+vp(n))。列在真实mixed-DP格中是order≤2整函数。有限成功S时先付global lattice local membership，再用整syzygy逐行remainder及有限选项compact，给一套跨全部矩形的真Gaussian原像；S饱和的相对指数log为O_S(N)，可全取整coeff，未用2^(NM)假界。无条件的coordinatewise Bézout消元给同一原类的fixed entire R，|r_ij|<√2 gcd(w_i³,w_j²)，全部矩形理想与J相同，非zero格仅在某good ordinary p−1|gcd(i,j)。因此真原极点及product-image subtraction单独都不迫NV；剩余在这个source-specific R的无限支撑/独立size下界。
+
+
+## R51补篇：同一受控q的固定负扭点池
+
+完整证明：[固定负扭点池](results/R51-supplement-fixed-negative-twist-pools-at-the-same-controlled-primes.md)。BFH已刊主定理给两原各两个固定负rank1扭、old全部split，Zhang/GZ–Kolyvagin给其通常Sha有限。把每曲线两点放入同一biquadratic field的不同character空间，q处同落原E的Frob−1群（阶ph）；两点全灭则有O(√h)短关系，数域denominator norm全窗计数仍O(h²)。故R51同一相对密度一split p、同q同时保两原正行及各一负扭实际Kummer类。20种固定选择中一组在无限p保四正两负个别点；正负E[p]特征线的Weil pairing真非零，并给所选rank1负扭的通常Sel_p strict kernel=0。原全局类/比较标量及移动角λ首层仍另付，不以局部配对当Sha结论。

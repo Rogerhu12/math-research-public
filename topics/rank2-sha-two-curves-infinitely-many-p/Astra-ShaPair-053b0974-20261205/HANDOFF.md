@@ -23,13 +23,11 @@
 ## 当前已证接口
 
 - R1–R35保完整Robert/CLS和通常条件；R32原F阶≥2+δ、δ为偶数，Hsieh给μ(F)=0，未供首位NV。
-- R36–R38全层原θ与循环势/reflection；首邻energy unit及底数2非Wieferich密度不补原principal接口。
 - [全素来源](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4同一 $\Phi_3$ 检测全素两原 $c_p$ 第四整除；母R1082/R1087与4ec5 R3/R2已付惰p通常比较。未解的是跨p非消失。
 - R43 $J_d=e_dP_d\otimes P_d$，$e=(1,-1)$，$P_d^{(4)}(0)=e_db_d$，$b=(32640,23040)$；所有导数整数。原s为 $-e_d(P_{d,p-1}/p)^2/(2a_p\bar\pi)$。
 - R43两原固定整数多项式与完整UD共同零除子已重算；gcd为X(X²−2X+5)，余因子互素不替代移动读数NV。
 - R43普通原整measure $\mu_d$，单位/非单位总质量均精确0。全k除p矩为原首矩unit倍。完整原toric恒等 $\theta_d=(e_d/2)M_dM_d^\#$，故 $\operatorname{ord}_TF=2\operatorname{ord}_TM$；第一目标只需inf p某 $M'_d(0)\ne0$，unit更强。
 - R43实际233：两s均0但普通Hankel均rank232；principal θ模233阶4、特征零阶2，$v_{233}(M'_d)=1$。两套完整证书已运行。
-- R44全素原reciprocal/Delannoy同窗六列保reflection modp⁴，den/height exp(O(N))。
 - R45真实annuli为单位measure的明确缩放副本。固定entire $Y_{b,r,d}$ 在native参数整当且仅当 $M_d\in T^r$（b真生成）。r1无条件，usual∞给r2；全部移动分母与复增长已付。
 - R45 exact radius：ordinary eligible b，r≤ord M时≥1，否则 $p^{-1/(p-1)}$；惰p原P与固定Y的radius恰 $p^{-p/(p^2-1)}$。没有把固定p渐近冒充统一height。
 - R45全深独立：任意有限素b>357、全部有限深度、两原d及(a,b)=1的整数缩放Y在含logz和全部整数缩放theta/elliptic的共同域上代数独立；差分引理与real-period证明完整。联合平移首jet界保type gap/双尺度，arch省旧清极项；原整数缩放有联合O(r) cutoff且den不移，polylog小窗对更大研究p无principal收益。
@@ -43,14 +41,14 @@
 
 - R44 exact zero深resultant：两原共用周期给 $F_{d,h,r}(U+pY)\in p^rW[Y]$，binary resultant估值≥$(r-2)^2+4(r-2)$；正矩阵容许resultant本身零。只留实际研究行后成本O(r²N²)、保证收益O(r²N)，未补净差。
 
-- R47有界正模板：真实两phase在Fp⁶上的trace方程以Weil界和满rank Hensel同时解任意兼容目标；q7/q8固定正有理模型保两原读数任意精度。tagged真实整行的收益 $8\log\Pi$ 恰由CRT分母 $8\log\Pi+O(1)$ 支付；未提供NV。
+- R47有界正模板可匹配任意兼容目标；tagged整除收益恰由CRT成本支付，未供NV。
 
 - R48原有限微分环自证2进周期，p≡5 mod2^64原两列Δ非零。R49进一步证全部i有v2(Pd,4i)=i+(6或8)+v2(i)，正深resultant和Z扩至所有4|h。
 - R49同一整数G_(d,i,R)全部非零，v2精确；用原U同权消去Ω，p−1|4i时读取k(p−1)log(1+p)M′，exact bad给p^((R+1)(1+vp(k)))。全R shift版取消R<p限制，fixedp赋值在线性/对数间精确二分；高度O(Ri log(Ri))，仍缺跨p净盈余。
 
 - R50同一原二维shared格在固定有限S环，ordinary支撑准确是usual有限；各成功p指数m/(p−1)+O_p(logm)。精确lim logNorm/m=2Σ_success logp/(p−1)，有限支撑的指数极限为有限prime-power积。仍缺独立值/下界，惰DP的½nlogn成本保留。
 
-- R51 Fouvry2013 Lem7：密度一split p有q≈p^(64/33)，同q两原MW通常有限行均非零；一次固定basis可令四点在无限p全survive。cofactor²logq=o(p²)，但原order-p角L′和整下降未付。
+- R51 Fouvry2013 Lem7：密度一split p有q≈p^(64/33)，同q两原MW有限行非零；五种basis之一保四点于无限p。新负点池补各原一个rank1负扭非零Kummer类，20种固定选择保四正两负于无限p，真Weil pairing及负扭Sel_p strict kernel=0已证。BFH/Zhang原文已核；移动λ∞条件转移、原角L′与Γ仍待付。
 
 - R52固定惯素池的相容HNF与整syzygy付全球原像；无条件canonical entire R保每个原矩形理想，coeff≤√2 gcd(w_i³,w_j²)。有限S饱和指数log O_S(N)。仍须同类R无限支持，completion列不可当代数列。
 
@@ -62,10 +60,10 @@
 
 ## 实际同步与规则
 
-09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39重试仍502；两库API核规则未变，不记作pull。
+09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或11f18dcc补篇。10:39及11:04重试仍502；两库API核规则未变，不记作pull。
 
-- public_read_commit: 0d64e447ecae5d934de92973cad2794f302c114a
-- private_read_commit: 036d2a38c35198675ff182d5534b3b56aedbec62
+- public_read_commit: 3b3b42aca21ed148beb08f4d17921ee255548b07
+- private_read_commit: 5edb72d8a36700aa1a26cc6d6782abcc0e30f416
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

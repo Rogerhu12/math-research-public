@@ -70,3 +70,6 @@ R51已无条件供给相对密度一split p、q≈p^(64/33)且同q两原MW有限
 ## O8：同类整代表的无限支撑
 
 R52的无条件fixed entire R_d完全保R50的每个原矩形理想，coeff是真Gaussian整数且由gcd(w_i³,w_j²)界住；可以在它上面求真正全局支持。有限成功S另给相容小height原像和一轴S饱和相对指数O_S(N)，整个原像选择已付。仍不能从小entire subtraction保原极点或修正后X³Y²整除推出矛盾：任一整germ都有较粗product remainder。可用差异必须保同一original类，或实际控制代数原像及其旧torsion求值，不能把HNF completion当有限代数dilation和。
+
+
+R51负点池补篇已在同一q补各原曲线一个固定rank1负扭的非零通常Kummer类，并得该负扭Sel_p到q的strict kernel为0；20种固定选择保四正两负于无限p。接下来复核conductor-q Gaussian eigenfactor的整local-condition转移，尤其旧additive惯性、q transverse和p connected，再处理原正侧未知Sha余商/Γ标量。局部Weil pairing非零不自动支付这些全局接口。

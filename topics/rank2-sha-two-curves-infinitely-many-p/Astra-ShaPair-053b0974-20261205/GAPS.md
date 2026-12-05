@@ -438,3 +438,6 @@ R51缩短了辅助素供给缺口：split p可预先固定，几乎每个p有同
 
 
 R52把‘逐p可解是否能选一套全球相容原像’在有限成功假设下完整付清；S-saturated整数HNF的真实相对指数仅O_S(N)，整syzygy避免任意Bézout的大height。无条件canonical entire R保全部原矩形障碍，coeff稀且有界，但其无限支持仍未证。所有原germ都能减一小entire使差落product image，因此保极+product/entire order不是单独的NV理由。需要真实source-specific算术类或代数求值约束；completion列不能擅当代数函数列。
+
+
+R51负点池把同q的真实rank1 donor局部输入付清：不同负扭在同一原曲线上的Frob−群形成固定独立pair，全窗短关系预算与原正pair相同。固定个别negative twist只在经有限选择的无限p子族保非零；density-one陈述属于两点pool，不偷换量词。原usual strict kernel=0已证，deformed λ∞ donor以及原Γ比较仍须完整转移核验。
