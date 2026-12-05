@@ -10,6 +10,11 @@ on:
         description: Standard base64 of the original da28 physical.npz
         required: true
         type: string
+      verify_opposite:
+        description: Also test the opposite transverse roll on the same authenticated body
+        required: false
+        default: false
+        type: boolean
 permissions:
   contents: read
   actions: read
@@ -152,6 +157,25 @@ jobs:
               rec['sha256']=hashlib.sha256((out/name).read_bytes()).hexdigest()
           (out/'verified-receipts.json').write_text(json.dumps(checks,indent=2)+'\n')
           print(json.dumps(checks))
+          PY
+      - name: Check the opposite transverse roll on the authenticated da28 body
+        if: inputs.verify_opposite
+        shell: bash
+        run: |
+          set -euo pipefail
+          python "$TOPIC/199e704e_normal_opposite.py" negative | tee out/opposite-design.json
+          ./negative dual.packet material.packet gram | tee out/opposite-gram.log
+          cmp out/earlier-gram.log out/opposite-gram.log
+          ./negative dual.packet material.packet geometry | tee out/opposite-geometry.log
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          p=Path('out/opposite-geometry.log')
+          rows=[l.split() for l in p.read_text().splitlines() if l.startswith('earlier_developed_piece ')]
+          if [(int(r[1]),int(r[2])) for r in rows]!=[(i,256) for i in range(1062,1072)]:
+              raise ValueError('incomplete opposite transverse geometry')
+          print(json.dumps(dict(covered=len(rows),tested=sum(int(r[3]) for r in rows),
+                                leaves=sum(int(r[4]) for r in rows),sha256=hashlib.sha256(p.read_bytes()).hexdigest())))
           PY
       - uses: actions/upload-artifact@v4
         if: always()
