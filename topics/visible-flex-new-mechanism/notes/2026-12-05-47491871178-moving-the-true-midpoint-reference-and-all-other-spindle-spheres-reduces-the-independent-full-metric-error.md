@@ -1,0 +1,25 @@
+# Moving the true midpoint reference and all other spindle spheres reduces the independent full metric error
+
+The common reference for each candidate is the actual first fundamental form of its middle frame, in the original native material coordinates $s,u$. Four finite Cartesian updates move that frame and the rest of the movie. On the independent 25-time layout the relative Gram peak falls from 0.33625787 to 0.26090122. The largest measured principal curvature is 1.27131355 and the two ordered ball defects at radius 0.743 remain negative on all three layouts. The exact metric changes between accepted candidates. The last midpoint immersion now specifies one particular target that can be frozen for subsequent refinement.
+
+The [preceding independent tensors](../results/R939-the-two-fitted-material-tensors-of-the-registered-spindle-sphere-cannot-be-limits-of-uniformly-thick-isometric-approximations.md) have a rigorously incompatible intrinsic curvature at thick exact limits. The present reference is an induced form of an actual movie frame. The new calculation deliberately uses the original common $s,u$ correspondence and rechecks every time under it. All original endpoint marks at the two poles retain their identities. The candidate reference times were selected using two complete layouts.
+
+| Actual reference time | Largest initial relative Gram error on the two layouts |
+| ---: | ---: |
+| 0 | 0.450089 |
+| 0.25 | 0.357766 |
+| 0.50 | 0.337336 |
+| 0.75 | 0.429750 |
+| 1 | 0.466573 |
+
+During the fit, every moving frame $P_t=dX_t$ is compared to the actual reference frame $P_*$. On a generalized eigenvector normalized by $|P_*v|=1$, its eigenvalue derivative is $2P_tv\cdot\delta P_tv-2\lambda P_*v\cdot\delta P_*v$. At native site 5914 and $t=0$, a central difference through actual finite spatial updates agreed with this two-frame derivative to $4.26\,10^{-11}$. When $t=t_*$ the comparison cancels exactly for any finite perturbation. Nine physical centers are selected per stage, and the same time splines for their three world coordinates are used when evaluating the other layouts. Symmetric spatial affine changes and physical translations have compact supports at the centers, with a separate $C^2$ cutoff on the open polar disks. Cubic time controls also carry whole-arm directions, independent rigid rotations about the two hard poles, and a rotation of the pole chord at fixed length. Each stage used 3434 linearized geometric and metric rows and six distinct nonlinear amplitudes. The accepted amplitudes were 1, 0.32, 0.17 and 0.32.
+
+| Final grid | Relative Gram peak | Largest absolute principal curvature | Initial and final sampled diameters | Signed defects at radius 0.743 |
+| --- | ---: | ---: | --- | --- |
+| First | 0.26179433 | 1.23578713 | 7.22563869, 8.43058403 | −4.36e−7, −1.38e−7 |
+| Second | 0.25995911 | 1.23625113 | 7.22723353, 8.43184798 | −3.47e−8, −3.29e−9 |
+| Independent, 25 times | 0.26090122 | 1.27131355 | 7.22804486, 8.43105247 | −3.84e−7, −3.70e−8 |
+
+The independent relative eigenvalues range from 0.76623835 to 1.26090123. The position change against the parent reaches 0.03817910, and the two original polar cap metric entries and mixed term agree with the shared spherical metric to $4.30\,10^{-14}$. On the independent layout, the peak against the same midpoint target is 0.26090122 at the initial time, essentially zero at the midpoint, and 0.24007351 at the final time. The signed samples do not prove the continuous normal tube. With the original hard-cap anchor, per-vertex position tolerance 0.001, and true initial reach at least $D_0/10$, the directed transfer on that layout gives $D_0<7.264183$, $\delta_E>0.582434$ and $\delta_{\rm mat}>2.2869029$, so the material margin above $0.3D_0$ exceeds 0.107647 at the same endpoints. No millionth-level common metric has been attained.
+
+Run 47491871178, job 145586216217, attempt 1, trigger `63ee8f1b789067634094931bc8912666cb39a1b6`. The [two-frame and physical-neighborhood kernel](../scripts/r939_move_a_real_reference_frame_and_all_other_spindle_sphere_frames_with_one_integrable_spatial_field.py) is blob `62648a265bb525dbfe52afd1b49d9b451a8aa561`. The [driver](../scripts/r939_choose_a_true_induced_reference_and_couple_both_cartesian_frames_on_the_complete_two_pole_sphere_family.py) is `8f245c1dbb6ae5a856c633af56cc08f24d9b90af` and the [configuration](../computations/registered-the-actual-reference-frame-and-full-movie-with-moving-world-neighborhoods-20261205.json) has SHA-256 `f04230a4aee6f0f45610b9a3ce88c467c7917f82bc315aa0b39010a92424cece`. The input source was artifact 15920387732. Output artifact 15921081793 is 85746148 bytes with SHA-256 `42824ea9b904256018988dfc3170ca9b4d23ccd6dc995bedef2e8d326c04a813`. Its 66119-byte summary has SHA-256 `395af55cf53b75776f6ddf04ef75096df6743a027d609ea314b865b34372f0b3`. It contains all three complete Cartesian two-jet arrays, the true reference on each layout, time-dependent physical centers, their original labels, widths, all accepted shape controls and finite trials. Total driver time including imports was 169.862940113 seconds.
