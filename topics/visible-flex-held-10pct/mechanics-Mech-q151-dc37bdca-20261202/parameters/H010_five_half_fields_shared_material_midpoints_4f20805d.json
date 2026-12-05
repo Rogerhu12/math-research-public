@@ -1,0 +1,154 @@
+{
+  "h_mm": 0.1,
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "fixed_C_mm": 4.488711102974449,
+  "peak": {
+    "0": "middle",
+    "30": "middle",
+    "45": "middle",
+    "60": "middle",
+    "90": "middle"
+  },
+  "original_contract": "c57db86b5cc8e277ac34b776ebcc90499a179fbe415cc56292820c63b54cd3ed",
+  "half_physical_plan": [
+    "parameters/amplitude_H150_h010_five_actual_half_material_verified_axes_4f20805d.json",
+    "34e597e8ee423cdaba978494bb39c14493fc8453ec981e605d25d89ff5e31e67"
+  ],
+  "accepted_joint_matrix_sha256": "a7ae625102157474ff03cedb89e2632bd57003ceedea593a6f0efd1e3ac73ad1",
+  "midpoint_measurement": [
+    "parameters/H060_first5_F2p5_actual_fixed_phase_correction_4f20805d.json",
+    "67c4116ccea925c19b04c5d25beabbdbf26cfc1443b817e045c800e02038d1d6"
+  ],
+  "frame_members": {
+    "material_midpoint_arrays/native_chart.npz": "da56271a9d57887c8a842c79bcbf6b4666c742834bb1f2494227a404f198efa9",
+    "refinement_identity.json": "68f4bd025a3d401d4795435736aa2ab9ba7f5b0453c2438758928c1a8371b163"
+  },
+  "groups": [
+    {
+      "archive": {
+        "run_id": 47529887235,
+        "job_id": 145704516258,
+        "source_commit": "bf6c97ec1fee9c271c4503ba522e81166c7a973f",
+        "case": "H010-five-fixed-half-fields-current-five-G5-source-checkpoints",
+        "archive_id": 15938442366,
+        "archive_name": "q151-extension-47529887235-1-H010-five-fixed-half-fields-current-five-G5-source-checkpoints",
+        "archive_bytes": 215628768,
+        "archive_sha256": "e9ff93de57ea124c407193325be74d5bccf3ec496156afdefdaa62cece4e9aeb"
+      },
+      "fields": [
+        {
+          "degree": 0,
+          "document_sha256": "41959d64b3726450a482eb0fe9ecef839cbe323c6ea82e2792acf663f17b68c8",
+          "x_sha256": "48a32c81675466ed6107a0f1880f428c7eb2e6e6b26496bde80edfe35c2f7a62",
+          "previous_x_sha256": "451b3b357288179efc1434dc1ac9e12be054405ac65480626b391d0107897acc",
+          "gradient_sha256": {
+            "G3": "10609f3db32ad805484aeeb8e0cf8ed4ff0f69da8b9f73dd5877d48215fa03d9",
+            "G5": "3b48e168f9fd91aa1ca57640247f5e69f01d496ee00ca3c108aba39f8cbbd8ed"
+          }
+        },
+        {
+          "degree": 30,
+          "document_sha256": "388b09375bc6223bcf46889baddaabd821f34de626c8ee489420e9cde000bda5",
+          "x_sha256": "b2817bd3a8ff313583ca72113fb5ea71bfccab57af148e29b4fed2eeae45e5a5",
+          "previous_x_sha256": "ecc8078440fe1ef99a0b42e9a3708678884b46fb87a48915ef442606be15d517",
+          "gradient_sha256": {
+            "G3": "e2b75b27bf35b42783529b790214e0d6f0a684e3e6217bc762db966a9847f936",
+            "G5": "0d1cb2a5b87b860935f93ead35a34115058d73a7552d7888e33dc6f8a45bf62e"
+          }
+        },
+        {
+          "degree": 45,
+          "document_sha256": "643855a21ad4e8d9720c89b19b14cc132293eb166a56a3731a4ade748d58531e",
+          "x_sha256": "e34b4e32cb55b9cbb8b83f401b8f132033bfdb9d5f7da6fe92e5244968a71ade",
+          "previous_x_sha256": "435c3bb6b748ff2b83291de68fba424aa354ea29fda71817ee9d569749160c2a",
+          "gradient_sha256": {
+            "G3": "9ce978d5291d965aa02ec6828e31bf4e7e7a68b329d14fe0464ffba988a7adb5",
+            "G5": "5714908877d223ef1cfc0766f679e3b7444dc2e5be1cef3c2188320bef199413"
+          }
+        },
+        {
+          "degree": 60,
+          "document_sha256": "698a7a7024a2b61503ae2be451658d21e2c7ee7f9cd02bb59979876a3fe0ca38",
+          "x_sha256": "dd4b64e024dd3e313e044727eb955592daf7cb9bdd686fcad1b6297705e66844",
+          "previous_x_sha256": "1c96729ead27230d38d18c39441aa975dea26ee4e7a82afa2bac275d10e5ba7b",
+          "gradient_sha256": {
+            "G3": "4fff5d52bfde8ff890e797066b955cdd39e0ae82b6f30a0f4f55ad73b35dca12",
+            "G5": "527fd617fa0abc3fe01a959158101bac6bf773da89584bed5a5aee8a1f1e4a81"
+          }
+        },
+        {
+          "degree": 90,
+          "document_sha256": "0557dd1b7031596a34c7fe8bd552122122ba65a18d812aaa79271d4b98094da5",
+          "x_sha256": "ddf689aa40ed1589c3f7b0cb634a4c73b9d0961b259d238305e1c5414245c275",
+          "previous_x_sha256": "6502937aeb0769f10da8f0d27cc5a03fb6a80d31b75c2cfa3699209a59aa5e73",
+          "gradient_sha256": {
+            "G3": "96d89120c1181543597989eccc61a498ee60fc1045755ac411fb8c2da0667258",
+            "G5": "76ac96b94c323bf372435ff3fcbe0c03f1cb534c96c0096168a00b31828337a1"
+          }
+        }
+      ]
+    }
+  ],
+  "operators": {
+    "scripts/H020_fixed_half_zero_complete_phase_midpoint_section_4f20805d.py": "817141a5c46b9512f65c5b41e9f40bc0f82c771635202d723a1b342be20d92f9",
+    "scripts/H020_fixed_half_at_zero_degrees_midpoint_material_sources_4f20805d.py": "64b532c14e041b304b4316bdce4f73af1d4aeaa30b51a9eef2108382a851f090",
+    "scripts/amplitude_H060_first5_material_angle_refinement_4f20805d.py": "4869484e37eb62ba6cc663b4ea7961890e8700f1f244298f4c887574dde90990",
+    "scripts/amplitude_H060_first5_F2p5_measured_coordinates_4f20805d.py": "09f67d8d8b3bf51a2854f5fb5ac0421bc8dbb80cbae03b57e50dab3ef38f9dbd",
+    "scripts/amplitude_H060_first5_F2p5_fixed_phase_correction_4f20805d.py": "f8946300c2e2f3fe0b0edaf35b21a61ee73c2026bfa7228deb39c9f6f19c8e52",
+    "scripts/amplitude_H060_joint_half_from_measured_natural_cross_4f20805d.py": "6864edcf4b273b3e10bcc71fe25d0383d08edb5bca98204f1efd99dc2a94e078",
+    "scripts/amplitude_H060_five_half_fields_from_signed_material_frame_4f20805d.py": "0019ebdda41a66c2f37e6a3d2bbc764d12e5cadecfe47b6706823551d42c4a7c",
+    "scripts/amplitude_half_material_reconstructed_cross_4f20805d.py": "2c85036b735f73dcb93627388ed8e15409d06c804f8e34777941298c7ab3f9bd",
+    "scripts/amplitude_joint_material_half_read_4f20805d.py": "1e2ddae915d0a9655d5f676f4b3d7492e68c2f87a728e5744df94ddd0bc284de",
+    "scripts/amplitude_H060_five_joint_half_material_corrections_4f20805d.py": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+    "scripts/amplitude_actual_source_short_krylov_search_4f20805d.py": "16750f91b382b8fdcd244b91505131a24d020ffe1f1fb4be4bf0042403313995",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+    "scripts/amplitude_canonical_first5_intermediate_material_angles_4f20805d.py": "469ee1e6219ed1601d5799e8070ca58a7fad7f08e738473b2f9caa78efa9fa22",
+    "scripts/receive_original_low30_and_fixed_half_source_results_4f20805d.py": "733800d22093056846fe7641b87615178f18fe9c45870f9b97bc48dc88bf46c1",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9",
+    "scripts/fold_wall_complete_material_virtual_work_4f20805d.py": "ef1f9430fe26efba1d045b9dda82937ce27a4cc1d7dccb6b61c892481e807070",
+    "scripts/koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/amplitude_fixed_half_material_screen_inputs_4f20805d.py": "54d47115391fea37dbba1c86da8153d107bbdd125da20c48c523c58e6f96c249",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_joint_material_half_space_4f20805d.py": "ca7e078eab4897a85d8cddb1659293ebc6d846ca222d6e2a89f31457867d747f",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/amplitude_H150_actual_half_material_source_axes_4f20805d.py": "b0b00396b18f0fb202e44a240fbf6dcbb813a19aa1c6cd9dae0bf88f039bc5a9",
+    "scripts/amplitude_H150_actual_half_material_corrections_4f20805d.py": "04ed0085ed95e762fb8203984b9b5543ae037ff25e04496e920253ac46f02e45",
+    "scripts/amplitude_actual_i12_measured_material_corrections_4f20805d.py": "7857fbfc9cb0c295de48e9c9720b180bca31975b3ec3eb585c8c0f0514326f3b",
+    "scripts/amplitude_joint_material_half_metric_4f20805d.py": "d772c41b0805ee4c5a0f3a52044f762576e6d2e42fee63b035768b75bf5ae827",
+    "scripts/amplitude_measured_natural_frame_extension_4f20805d.py": "56b841d5fd1a50d9bae2b3015885a854901295746c1675896db8f5ea78447351",
+    "scripts/amplitude_stride_preserving_samples_4f20805d.py": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py": "67acafa10d019f2aea8328daafed9e1701268579f07aec51b69ee35bcf1d77e6",
+    "scripts/amplitude_H010_five_half_fields_shared_material_midpoints_4f20805d.py": "d1596624c64b1bdaf09982c1f4bdfcc7161f2b0a0e8bfb14ea909e0af685cef1"
+  },
+  "original_geometric_registration": {
+    "explicit_native_coordinate_frame.json": {
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/explicit_native_coordinate_frame.json",
+      "ref": "f588b7bef2b7b79b2698950f5476ab5257bbcb60",
+      "bytes": 19891,
+      "sha256": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+    },
+    "archived_frame_replay.json": {
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/output/archived_frame_replay.json",
+      "ref": "f588b7bef2b7b79b2698950f5476ab5257bbcb60",
+      "bytes": 35393,
+      "sha256": "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098"
+    }
+  },
+  "original_five_fields": {
+    "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+    "path": "results/runs/47556082584/extension-1-H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses/output/H010_five_actual_half_fields_and_source_comparisons.json",
+    "bytes": 62030,
+    "sha256": "c557495701aa4fa0fc5c63b69fa57b4c5d2a698198e790f8ccabce004d3b91ff"
+  }
+}
