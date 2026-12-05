@@ -52,11 +52,13 @@
 
 [R439](results/R439-uniform-macroscopic-dirichlet-and-curvature-data-on-the-gripped-fourfold-disk.md) 给独立孔径的完整宏观 Dirichlet 球与真实非均值物理 \(C\) 端，值/一阶导与填盘相差 \(O(\rho^3)\)。当前用其真实正端方向，经过实际重标平肩和同一负带，再加入上面的完整 Gauss 求解。它不授负出口任意独立的 \(Q,P\) 两函数，也不自动授穿负带的全逆。两真实正端的高频 Schur 判据只有在第二端及全部传输确已成立时才可用。
 
-[R444](results/R444-a-quantified-all-harmonic-dirichlet-neighborhood-on-the-original-positive-fourfold-disk.md) 已把实际所选边界扰动的存在半径量化：对原R433正metric，任何光滑偶四重 \(h\) 满足 \(\sum j^2|h_j|\le.006\)，都有唯一真实严格凸嵌入填盘、\(|\nabla z|<.992\)，并可在固定该输入后重接R435握孔。包括 \(-10^{-5}\cos20\theta\) 与 \(-1.5\cdot10^{-5}\cos20\theta\)。原极点已证 \(r^2\) 解析；全域严格双障碍和Guan5.1支付存在。其末节给完整试解残差到真实外圈径导、\(C\) 与弱 \(M\) 的量化传递。当前仍须认证所选输入自己的DN/强混合迹和全后续几何；不能从旧R439未量化高Sobolev球直接借这些数。
+[R444](results/R444-a-quantified-all-harmonic-dirichlet-neighborhood-on-the-original-positive-fourfold-disk.md) 已把实际所选边界扰动的存在半径量化：对原R433正metric，任何光滑偶四重 \(h\) 满足 \(\sum j^2|h_j|\le.006\)，都有唯一真实严格凸嵌入填盘、\(|\nabla z|<.992\)，并可在固定该输入后重接R435握孔。包括 \(-10^{-5}\cos20\theta\) 与 \(-1.5\cdot10^{-5}\cos20\theta\)。原极点已证 \(r^2\) 解析；全域严格双障碍和Guan5.1支付存在。其末节给完整试解残差到真实外圈径导、\(C\) 与弱 \(M\) 的量化传递。所选七模输入自己的强口现由R454支付；后续新带和全几何仍须使用该同一输入，不能从旧R439未量化高Sobolev球借数。
 
-[R446](results/R446-the-true-rim-response-of-the-selected-minus-cosine-twenty-positive-filling.md) 已用完整残差和径向障碍付所选负cos20输入的真实外圈径导、C和混合迹原函数误差；不能微分这个C0误差来宣称强M。七模输入和强混合迹继续。
+[R446](results/R446-the-true-rim-response-of-the-selected-minus-cosine-twenty-positive-filling.md) 已用完整残差和径向障碍付所选负cos20输入的真实外圈径导、C和混合迹原函数误差；不能微分这个C0误差来宣称强M。七模输入先得到径导<4.103e−7、C<6.57e−6和混合原函数<2.56e−6。[R449](results/R449-a-uniform-curvature-bound-on-the-entire-positive-seven-harmonic-dirichlet-path.md) 对整λ路径证明真实全盘tr II<5.553。[R454](results/R454-the-complete-pointwise-cauchy-port-of-the-selected-seven-harmonic-positive-filling.md) 以新固定高精度试场、1093全径层和1106闭微叶取得真正逐点U误差<2.501e−14；再由985单侧半凸付Uθ<9.93e−6、M<2.55e−5、C<4.01e−13及Cθ<1.60e−4。38项新端口完整保留；Mθ和新后续带尚未付。
 
-[R448](results/R448-a-genuine-nonplanar-twisted-waist-and-full-spectrum-terminal-elimination.md) 另给实际非平错相腰及双侧精确平肩，自身全点对法球.185。对完整桥的Z参数化可逐全部谐波精确消去终端Q奇/P偶行，放开其余合法终迹；两Codazzi仍自动满足。该有限实端尚未接到握宏盘，完整Gauss及所有跨桥点对继续。
+[R448](results/R448-a-genuine-nonplanar-twisted-waist-and-full-spectrum-terminal-elimination.md) 另给实际非平错相腰及双侧精确平肩，自身全点对法球.185。对完整桥的Z参数化可逐全部谐波精确消去终端Q奇/P偶行，放开其余合法终迹；两Codazzi仍自动满足。该有限实端尚未接到握宏盘。[R453](results/R453-actual-support-and-size-of-the-twisted-waist-with-a-closed-surface-window.md) 新证它整个双侧肩中心支撑>.8967、包围球半径<2.811。复用R342的全局支撑引理：完整闭静态旋转metric成员若有支撑>.175、k*<5.553、D≤5.74、held>.2874和两实际平极盘，则四新标记后reach≥4/23并过全部比例。这个完整成员仍须构造，不能把开放片的局部估计合并成闭面。
+
+[R450](results/R450-a-genuine-sign-changing-angular-curvature-band-on-the-gripped-disk.md) 已从旧同一真实负盘在有理时间14901177/5e8截入无1/Q的双特征系统。最终overflow-guard整数核完整exit0，χ≤.030整带sinΔ>.0854623、全shape<4.29739且Q实际变号；独立全χ框给U_z>.777869、Nz>.426464。真实小握接仍有U_z>.777、Nz>.425，故保R441低高程门，取腰高h≥1.78时中心支撑>.474。跨Q=0本身已解决。**从变号口任意指定新的径向k却不合法**：Gauss微分在全部零点强制共同k′，解析共享口还锁住径向jets。因此完整桥的自由控制在Q>0时介入，或须给真正相容的非解析边值求解。
 
 ### 该路线最后必须完成的项
 
@@ -73,7 +75,9 @@ R411 已严格排除**原 R395 正 metric 与冻结 p0**这一个组合，不能
 
 当前连续参数条由 [R445](results/R445-a-true-fourth-cosine-sign-on-a-closed-interval-of-genuine-positive-caps.md) 完整闭合：\(t=0,0\le s\le1/16\) 的3663内环叶、两号各436根格和R438外环/正规极共同给实际全盘夹逼，两号净交叉余量分别 \(>3.3436452\cdot10^{-7}\)、\(>3.3518468\cdot10^{-7}\)。原rim压力不变，R427真实输入费全条统一，真 \(d_2(0,s)>3.9461\cdot10^{-6}\)。
 
-继续同一R422二维族的 \((t,s)=(1,0)\) 对面真负号，再付能够包住两矩同零的实际参数区域。单个矩分别过零仍不等于同一点两矩零；最后还须全 \(C\) 函数。
+[R447](results/R447-a-genuine-fourth-cosine-zero-on-the-regular-double-pulse-family.md) 已在真正高端(1,0)完成全根、3953内外叶、正规极及交叉，d2<−7.90609108014e−6；因此s=0纵支有真d2零。[R451](results/R451-a-genuine-first-cosine-zero-on-the-transverse-double-pulse-slice.md) 又在t=.5横支真证d1(.5,−1)>.00037006775与d1(.5,1)<−.00012830659，给真d1零。两个零点尚未合一。两条s侧的全t真实射幅已由128闭参数格证明；接下来支付这些侧面的实际首矩号以及低/高t的d1零集上的d2号。新的比较势弱积分费用已有显著收紧，仍须完整根端与数值代理合并。
+
+[R452](results/R452-a-positive-holonomy-weight-controls-the-complete-frozen-mean.md) 在整个实际族上建立正holonomy权W：〈W(Cg−C*)〉=0、.382<W<1.720、||W′||<1.041、TV W″<12.53。因此所有非恒定C矩同时归零即可自动消mean；这是全局恒等式，无须假定两C已近。有限两个矩仍不等于全部非恒定矩。
 
 R415–418 的有限真实开像及保已配头降整个加权尾、R420/421 的真实正 Airy 与跨轴算子都已存在。尚无包含当前完整残差的非线性球、同一几何紧类下的逐 \(N\) 零列，或排除坏边界的真实极小化论证。R417 的局部可行方向不能替代这些全局费用。守端三前沿路线使用自身输入；完整负传播、全函数硬端约束和有限边框仍须在一个自洽成员上支付。
 

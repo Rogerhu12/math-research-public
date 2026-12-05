@@ -213,6 +213,20 @@
 
 - [R445. 真正正帽闭参数条的严格第四余弦号](results/R445-a-true-fourth-cosine-sign-on-a-closed-interval-of-genuine-positive-caps.md)：\(t=0,s\in[0,1/16]\)的全根/3663内环/外环/极及真交叉闭合，统一真实输入费后整条\(d_2>3.9461e-6\)；仍需对面、两矩同零和完整C。
 
-- [R446. 所选正填盘的真实完整外圈响应](results/R446-the-true-rim-response-of-the-selected-minus-cosine-twenty-positive-filling.md)：全径全角残差及累积径障碍给负cos20真实径导误差<2.54e−7、C误差<4.07e−6、混合迹原函数误差<1.61e−6；强M和外桥另付。
+- [R446. 所选正填盘的真实完整外圈响应](results/R446-the-true-rim-response-of-the-selected-minus-cosine-twenty-positive-filling.md)：全径全角残差及累积径障碍给负cos20真实径导误差<2.54e−7、C<4.07e−6、混合迹原函数<1.61e−6；七模输入另给径导<4.103e−7、C<6.57e−6、原函数<2.56e−6，强M后由R454支付。
+
+- [R447. 同一两脉冲真支的第四余弦零](results/R447-a-genuine-fourth-cosine-zero-on-the-regular-double-pulse-family.md)：真实高端全根/3953内外叶/极及交叉给d2(1,0)<−7.906091e−6，与R445低端合成同一s=0支上的真零；不与其他首矩零混作同点。
 
 - [R448. 真非平错相腰与完整终端消元](results/R448-a-genuine-nonplanar-twisted-waist-and-full-spectrum-terminal-elimination.md)：真实period根和显式发展给w=2.4、双侧宽.144的精确平肩，自己全点对.185球；全谱Z使错相腰Q奇/P偶行严格消去，仍须整个Gauss零与全桥点对。
+
+- [R449. 所选七谐波整正填盘路径的统一真曲率](results/R449-a-uniform-curvature-bound-on-the-entire-positive-seven-harmonic-dirichlet-path.md)：全λ二次试场残差、内禀Simons和单侧半凸关闭H6首次逃逸，实际全盘tr II<5.553、rim<2.216；新外桥仍须存在。
+
+- [R450. 真实握盘上跨角曲率零的有限负带](results/R450-a-genuine-sign-changing-angular-curvature-band-on-the-gripped-disk.md)：最终整数双特征核与全时帧证χ≤.030整带sinΔ>.0854623、k*<4.29739及Q真正变号；U_z>.777869、Nz>.426464，实际握接保低处见证门/中心支撑>.474。尚非闭桥。
+
+- [R451. 同一两脉冲横截上的真实首余弦零](results/R451-a-genuine-first-cosine-zero-on-the-transverse-double-pulse-slice.md)：t=.5两端真完整比较给d1早>.00037006775、晚<−.00012830659；故真实首矩零存在，和R447零点尚未合一。
+
+- [R452. 正holonomy权精确控制完整冻结接缝均值](results/R452-a-positive-holonomy-weight-controls-the-complete-frozen-mean.md)：全真族W满足〈WD〉=0、.382<W<1.720及导数/变差界；非恒定头尾给mean定量费，全部非恒定矩零即整C零，不需先假设两行很近。
+
+- [R453. 真实错相腰的支撑和尺寸及闭面几何窗](results/R453-actual-support-and-size-of-the-twisted-waist-with-a-closed-surface-window.md)：实际R448整双侧肩中心支撑>.8967、包围球半径<2.811；复用R342得支撑>.175/k*<5.553/D≤5.74/held>.2874的完整静态条件窗，新四峰reach≥4/23。完整闭成员仍未构造。
+
+- [R454. 所选七模正填盘的真正逐点完整Cauchy口](results/R454-the-complete-pointwise-cauchy-port-of-the-selected-seven-harmonic-positive-filling.md)：1093全径层/1106闭微叶及全频残差给U误差<2.501e−14；985半凸给Uθ<9.93e−6、M<2.55e−5，并有C<4.01e−13/Cθ<1.60e−4。固定38项真端口可供新带，不冒领Mθ。
