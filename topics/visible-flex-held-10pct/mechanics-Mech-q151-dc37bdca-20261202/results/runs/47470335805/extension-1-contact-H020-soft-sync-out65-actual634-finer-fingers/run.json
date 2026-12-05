@@ -1,0 +1,57 @@
+{
+  "attempt": "1",
+  "case": "contact-H020-soft-sync-out65-actual634-finer-fingers",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.json",
+      "--plan-sha256",
+      "e6b9a11125c42354822c8679ed12421a724c3065af5e315f3ee35d8faae1b57a",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--kernel-cache-mib",
+      "14000",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270"
+    ],
+    "name": "contact-H020-soft-sync-out65-actual634-finer-fingers",
+    "script": "contact_H020_soft_sync_out65_actual634_finer_pads_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1758, "sha256": "7cf9e4848f7cdc17b2ff59f70f938aa11e54446b8cd60eb113e057a232221d67"},
+    "captured_native_replay.json": {"bytes": 514, "sha256": "5423b2ff52bd03269173adc943f4daa7f4a0f53887a2703071a3dec178f6b4e5"},
+    "field/fine_trials.jsonl": {"bytes": 963, "sha256": "f1b3147a4d41b3e47f8b8c9022c514064f3343345bb4e26965eb2b673bb67e9c"},
+    "field/progress.json": {"bytes": 9812, "sha256": "4007b4a88a0801735f1c3f7c244c0cff70dec56b3aebdd09a4c1a2c4bbfee75e"},
+    "field/reference_arrays/contact_gradient.npz": {"bytes": 3887, "npy_raw_payload_sha256": {"values.npy": "8a079c7cb4b4a7e89607f6059625a6937c7cca6fe8ffcc67b7ac513ac0a7ff32"}, "sha256": "41f00f8212b0c034586b92b6ba3727277790dae2260fc1b1ced2b04517df325f"},
+    "field/reference_arrays/contact_travel_gradient.npz": {"bytes": 218, "npy_raw_payload_sha256": {"values.npy": "041e66abbae1192237a328d9b5524fa199cae1b8c8b98615cb21abf607efd568"}, "sha256": "54051fbaa451bb13564ff9507e0289d6039fc56a8110604d1b4e0423dc804963"},
+    "field/reference_arrays/projected_total.npz": {"bytes": 5200, "npy_raw_payload_sha256": {"values.npy": "8c1f7c8430bab774e611d78119def8d40ceda9cb6c73f8a6a6f2e7c749e294fa"}, "sha256": "60700ae4085df895688f33c33235dd4415f7286fdff8464150b13e8dd053d4f4"},
+    "field/reference_arrays/shell_gradient.npz": {"bytes": 5223, "npy_raw_payload_sha256": {"values.npy": "027faaa082d75d4a4e150e8f57a29f1e3fd1956817ef51e22bc580eef26e6d12"}, "sha256": "f58734c49ac7ffe9d74776a161419a2a9b7d892fd3ed64d6559816f4fb40adc0"},
+    "field/reference_arrays/spring_gradient.npz": {"bytes": 217, "npy_raw_payload_sha256": {"values.npy": "9eca4a172f505dc3cb7b022a2506af4e4e5746400168bd1622468482f66bf59d"}, "sha256": "b6c08ea21f6c7c3f0dab7ce3827144e3c6294c3546ecd44cc97203f0db00194f"},
+    "field/saved_g5_e8a60c0f8c1430971be8fccfd60cd7684cb124498ab7b7768290525e87e9096f.npz": {"bytes": 6033, "npy_raw_payload_sha256": {"gradient.npy": "027faaa082d75d4a4e150e8f57a29f1e3fd1956817ef51e22bc580eef26e6d12", "metadata.npy": "287c11a0e0edfe8d43f5bcaad3494c8fd8f8842e78c55d1ff35ab3dfb05503bf"}, "sha256": "40c2ecb18fb57fa411ca364cb12cf568b69243befa99d6d04712392a20b58b4c"},
+    "field/spectrum.json": {"bytes": 34679, "sha256": "cff902c4e32c40d2364a965bfd4eb3dc569376f8f94ef74896949721bef79441"},
+    "field/states/5c75953059ed8c8d28b178ff547215e33012ba853cffeb81792cf42ecb3890ab.npz": {"bytes": 10786, "npy_raw_payload_sha256": {"d.npy": "9eca4a172f505dc3cb7b022a2506af4e4e5746400168bd1622468482f66bf59d", "metadata.npy": "93fe4819c80e0c34f6e26d4b9048b6dadd8ba49fe1d300de22322fd2347cc650", "x.npy": "e8a60c0f8c1430971be8fccfd60cd7684cb124498ab7b7768290525e87e9096f"}, "sha256": "5c75953059ed8c8d28b178ff547215e33012ba853cffeb81792cf42ecb3890ab"},
+    "field/terminal.json": {"bytes": 25345, "sha256": "ce30fe1cccff2807bc3e41ad9dc1406df954aa0b20b3f40655c4e665d671f489"},
+    "fingertip_summary.json": {"bytes": 52028, "sha256": "acf61cbb70591c97f1f7e90eaaec8e3c0f253264be64fa2fe203ffa874480cab"},
+    "fingertip_trials.jsonl": {"bytes": 4421, "sha256": "bedc5fefafa06b4f5bc4d2e191ce637f4ae955c52398035e59b8d86b0533e13d"},
+    "material_sample_cache.json": {"bytes": 11916, "sha256": "9c7c449819cd3839d1e29e01e6347c53cf156c46ffb6f59a40d7d1a1f0798c14"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "d3deccdd6b61af015e9eccb7900d60c8d8ebedbb0b5bc839576057a4947fc96d",
+  "run_id": "47470335805",
+  "script_sha256": "a4107e15e07f5f19d60c7f49cb31104b77cdb347a45f680541229e291474dce5",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "cf20993a0c4bc9bd6092518dbaf9891ddb92bcad"
+}
