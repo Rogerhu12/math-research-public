@@ -12,6 +12,8 @@
 
 ## 新增结论
 
+- [Hard size and normal-tube budgets for the 1.39 to 1.27 pole motion](results/R939-the-translated-initial-spindle-and-the-lower-terminal-pole-meet-the-hard-size-width-material-motion-and-signed-tube-budgets.md) The two genuine moving caps and the protected extended shoulders fit their strict hard budgets. Width and initial size of the remaining annuli would give simultaneous material and unmarked displacement.
+
 - [Two signed physical turns exclude the lowered wide pose](results/R939-both-physical-curvature-signs-bound-every-upward-weak-mirror-and-exclude-the-lowered-wide-pole-even-with-a-free-two-dimensional-metric.md) Directed width and turn bounds give $H_1<1.186966$ for $H_0=1.30$ and quantify four newly translated initial disks.
 
 - [Finite sharp-curvature, area and ball changes on the lowered-pole family](results/R939-the-coupled-sharp-curvature-and-area-correction-improves-four-intermediate-surfaces-while-the-terminal-contact-persists.md) Four intermediate surfaces changed. All five trial amplitudes retain the original terminal peak and external contact.
