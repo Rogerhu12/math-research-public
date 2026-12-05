@@ -563,6 +563,8 @@ H150/.4 mm固定 $C=4.4887111$ mm、$S=0$，逐角保留原五个不同父场。
 
 ### 五个半幅截面的材料加密
 
+H150/.2 mm五个相位各在同一固定半幅 $C=4.4887111$ mm 复核。由3009增至3045坐标后，30°、45°、60°、90°的原驻点在3037个允许方向均无须校正；G5余力最大值依次为9.639e-6、1.948e-6、5.788e-6、5.479e-6，均小于 $2\times10^{-5}$。四角各12项G3与G5响应对照、G5相邻材料空间对照分别48/48通过。90°已控近零正交幅的相对差1.932%，绝差1.540×10⁻¹⁶ mm。0°先前相邻对照11/12，近零正交幅绝差2.182×10⁻¹⁶ mm。两个维度相邻等级分别报告，原2985→3009的五角中面峰仍超门。[四个非零角的原场、余力与逐项比较](../results/source_receipts/H020_four_fixed_half_fields_actual_36_material_midpoint_directions_4f20805d.json)
+
 H150/.4 mm、0°固定半幅 $C=4.4887111$ mm，3009→3045坐标增加36个可分辨方向。前一驻点嵌入后，G3／G5在3037个允许方向上的最大余力分别为2.945997／2.946074×10⁻⁶，无需校正。G5的中／外／内绝峰分别为.0366910%／.2249404%／.1833622%。两源互比12项全过，G3与G5各自的12项材料空间比较也全过。此前2985→3009的外／内面绝峰相差3.116%／2.348%；再次加密才达到此点的相邻空间要求，变形谱尚未测。[原端场、余力与两种积分](../results/source_receipts/H040_half0_full_midpoint_stationarity_and_two_face_peaks_4f20805d.json)
 
 新增的H150/.1 mm五场均沿本角半幅控制 $C=4.4887111$ mm 驻定。0°、30°、45°、60°、90°的两源响应各12项均通过2%；同次序在两材料空间之间，膜能差11.635／6.168／5.048／3.727／2.981%，中面绝应变峰差32.153／9.295／11.293／10.467／17.866%。0°外／内面峰差9.166／9.515%，30°幅反力差10.736%。二阶稳定性未在本次测量。[两种积分及相邻材料空间的逐场读数](../results/source_receipts/H010_five_fixed_half_fields_joint_source_and_spatial_responses_4f20805d.json)
@@ -584,3 +586,6 @@ H150/.4 mm、0°固定半幅 $C=4.4887111$ mm，3009→3045坐标增加36个可�
 H150五个壁厚在五个方位的半幅场均已双源驻定。.1 mm两种积分下60项响应均通过2%，材料空间加密后仅37项通过；五角膜能差2.98%–11.64%，中面应变峰差9.30%–32.15%。[.1 mm五角实场](../results/source_receipts/H010_five_fixed_half_fields_joint_source_and_spatial_responses_4f20805d.json) .2 mm五角中面峰均超过2%，其中0°进一步加36个材料方向后应变峰、能量与反力均通过。在中／外／内三面中，.4 mm原0°外／内面峰差3.116%／2.348%，再加36个材料方向后，两源各12项相邻差全过2%。[.4 mm半幅0°加密](../results/source_receipts/H040_half0_full_midpoint_stationarity_and_two_face_peaks_4f20805d.json) .6 mm仅0°外面峰未过（2.403%）；.8 mm的0°外面及90°中面峰仍分别差2.025%和2.215%。[逐方位材料加密及分面峰值](section11_sources_4f20805d.md#五个半幅截面的材料加密)
 
 H150/.1去5°的W1→W2经向最大差.559%。沿两原场连线扩维后，双源驻点九项响应较W2差<.469%，较原F5的膜能差4.627%。30°固定方位放松幅值，在3735坐标联合空间得到正幅驻点 $C=4.31526$ mm。G3、G5余力均约1.884×10⁻⁶；原3009坐标与新场的膜能、内面峰分别差5.764%、4.110%，固定方位放松幅值时，两源3728维切线全正（最低均约.000374072）；撤去方位约束后，+.03892787 N的相位反力给出一阶降能方向。[完整谱](../results/source_receipts/H010_actual_low30_joint_fixed_phase_full_inertia_4f20805d.json) [30°实场与两种位移空间](../results/source_receipts/H010_thirty_degree_positive_low_field_material_and_source_comparisons_4f20805d.json) [原场和余力](../results/source_receipts/H010_first5_chord_and_low30_checkpoint_H020_five_half_fields_4f20805d.json)
+
+
+固定原弦的60°仿射支以六个G3截面追踪折点。第六个截面厚.00227943532 mm、幅7.79011418 mm，放松幅反力−.159327 µN、径向刚度+.130458 µN/mm。第七个G3全截面矩阵已有192/328块；折点厚度和相邻位移空间校验均待后续实场。[实际截面、原弦和矩阵进度](../results/runs/47561527976/extension-1-a60-original-affine-fold-source-centers-and-cursors-read/output/a60_original_affine_fold_source_read.json)
