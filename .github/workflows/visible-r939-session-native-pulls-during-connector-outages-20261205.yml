@@ -1,0 +1,55 @@
+name: Active session actual git pulls during connector outages
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-session-native-pulls-during-connector-outages-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  session-native-pulls:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 360
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py
+      - name: Check the two exact authorized native synchronization sources
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          from pathlib import Path
+          pairs=[
+            ('topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py','71af95ff3f55f15e1747d076ec49794e77f6cf5d'),
+            ('topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py','2470ecfeb89d2d37fe985e4e705282ea178fe999')]
+          for name,want in pairs:
+              data=Path(name).read_bytes()
+              got=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              if got!=want:raise ValueError('Pinned native source changed: '+name)
+              compile(data,name,'exec')
+          PY
+      - name: Maintain actual pulls while this session owns the ongoing topic
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          python3 topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py \
+            topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py \
+            native-session-pull-receipts
+      - name: Preserve each actual pull receipt and the finite task summary
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-session-pull-receipts
+          path: native-session-pull-receipts/
+          if-no-files-found: warn
+          retention-days: 30
