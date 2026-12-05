@@ -113,3 +113,7 @@ R15自相关已由固定level32 Hamilton向量的真整数Gram支付：投到G�
 ## 原ordinary minor的低角条件
 
 本会notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md已核原raw cylinder、真实Mahler窗口与七角条件。高层同七个modp测试整行拉回r=2，不能重复计入determinant；真实pivot与初始窗口仅O(√n)秩差。还需同一实际minor的新增独立估值或精度供给。
+
+## R18：原219的一阶definite读数
+
+固定Π的高斯整数向量H_Q及完整交叉平方已付，E3参考在所有p^a原regular商为单位。原index成功⇔m₁,p≠0；usual primary无限⇒所有辅助深度v(m₁,p^a)≥ceil(a/2)。这些均保留原raw coset及通常局部条件。缺口现在可以直接表述为实际一次moment的无穷研究p非零，尚无供给；不以full角能量或单个系数非零顶替。

@@ -63,3 +63,7 @@ R16使用Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, A
 LLS采用修正稿arXiv:1309.3595v3（2016-12-08提交），p.2 Th1.1(2)：q≥3000且无小于log²q的素因子时，每真子群遗漏一个≤log²q的素数。q=p素数自动满足额外前件，因此短素底生成Fp×。已刊Math.Comp.84(2015)2391–2412，DOI10.1090/S0025-5718-2015-02925-1；corrigendum10.1090/mcom/3261。不用旧稿其他定理的旧常数。
 
 R17正文提供精确固定提交链接、公理记录与推导。这里只调用普通DirichletGRH，不调用一般数域/Artin/椭圆曲线GRH；LLS亦不提供原CLS非零。#86 R34/R35已直接引用。
+
+## R18的已刊精确输入
+
+重新亲读Cai–Shu–Tian ANT8(2014) §2(2-1)，其任意中心特征版本的条件ωΠ·χ|A×=1满足；其β_v归一完整保留primitive central factor。Schmidt Some remarks on local newforms for GL(2), §2.4 (51)给一支分歧一支不分歧的Kirillov新向量1_{v(y)≥0}μ_unr(y)|y|^(1/2)；73局部取消在R18内直接积分证明。Tunnell Invent.Math.72(1983) Th3 pp328–329给L(E_d,1)=a(d)²β/(4√d)、β=∫₁∞dx/√(x³−x)、a(3)=2，故√3L(E3,1)/Ω=1。未以BSD秩零猜想求此数。原#53 R17固定b1a09ed1的raw积分坐标与所有p^a条件逐段核对；只是原I³包含，不给非零。精确网址、群环证明和所有固定例外在R18正文。

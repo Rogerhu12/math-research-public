@@ -95,3 +95,9 @@ R16原生在真实pull bf39f69ea4e8efbe323568f2460779edec1fe58b、核规则后�
 ## 2026-12-05：保存已核原ordinary minor比较
 
 R17正式main f556f1456a39f00bcce49dfaf0738619e7c213ae，已同步#85/7429104689、#86/7429105013。保存此前完成、主代理已逐源核对的same-minor note：#16 R46原cylinder，#14 R68完整grid，#52 R2 raw measure与R4真实pivot位移预算，#53 R1 factorial归一。只给原初始窗口的node-by-jet比较与O(√n)秩差，不偷换行列式；正通常余秩的七个modp低角条件在所有高层整行拉回r=2，不重复收费。R18混合固定definite向量及73局部因子正在独立审查，尚未作为证明登记。
+
+## 2026-12-05 01:18–01:25 UTC：R18原交叉平方与一次moment
+
+主代理完整审读三段稿及补充证明；亲读Cai–Shu–Tian §2(2-1)、Schmidt §2.4(51)、Tunnell Th3 pp328–329的β及a(3)=2，并重新读#86 R26/R23完整原文及#53 R17 fixed commit b1a09ed1c47aeba100ac62cf1a4073cccaa13b1e raw I³段。73 Kirillov Mellin积分取消全部primitive Euler因子；同角共轭由内twist和实际j,w73推导，不假定split p位受共轭固定。明确2处j保η线及±1标量、Φ的K有理模型和全角八项。Q1321仅作特征零常数校准，未套大split p定理到11。
+
+前次same-minor note正式902d9bdd35285276f68c95acab533d5120a2f277，评论#85/7429155260、#53/7429155491。本次顺手澄清R17一句：共同平移时保留同一J_r并重新计算完整混合多项式，不数值更换J_r；等式及结论不变。01:21终端仍502，三规则blob经API核未变，API不记实际pull。公开实际pull最后00:55 ac1ee8bc，私库00:34 6c7763d3；持续恢复重试。R18未证明一次原读数跨p非零。

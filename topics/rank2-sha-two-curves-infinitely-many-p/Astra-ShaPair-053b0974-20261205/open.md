@@ -81,3 +81,9 @@ R15自相关已由固定level32 Hamilton向量的真整数Gram支付：投到G�
 ## 同一ordinary minor：七个低角条件的高层拉回
 
 [已核对的原cylinder比较](notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md) 将原raw Mahler初始窗口识别为固定两变量有理核的node-by-jet矩阵；与真实后移pivot集只得O(√n)的秩差，未把两行列式等同。正通常余秩才给I⁴的七个额外低角条件；所有高r的这些modp行作为整个形式级数拉回r=2的同一行，且行自身非零。因此未产生所需n²/p额外估值。不能以单个CLS深消失代替正余秩前件，亦不能把同七条件每层重复收费。
+
+## R18：固定混合Gaussian形式的一次原读数
+
+R18已将原219测试降为固定level32·9·73 Gaussian definite形式的真实一次moment；全角每系数八项、参考E3整群环单位、非平凡中心特征下同角共轭相位、完整交叉平方均已核。full p^a群环中的原raw I³包含直接引#53 R17，得坏通常主部⇒v(m₁,p^a)≥ceil(a/2)。
+
+还需证明无穷研究p存在原regular辅助使m₁,p非零，或在某高a违背上述不等式。固定alphabet、全角向量非零、复周期正性以及#84 R23能量界均不控制这一次加权余数；不能以其替代。可继续追求此实际一阶toric对象的全局恒等式或精确非零，而不再扩局部比较。

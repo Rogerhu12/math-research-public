@@ -33,13 +33,13 @@
 
 - R7–R10 已登记：真实off-diagonal非幂与两原mixed零可共存；原CLS的单个一级Robert Kummer对象及非挠性；Hilbert原残余局部化1+U_Q可逆；完整高斯换权误差和整滤器p²成本。准确证明与界限见[结果目录](results.md)，不重做，均未付原水平非零。
 
-- [R11](results/R11-period-free-etale-formula-for-original-cls-digits.md) 已把 R6 两个可能非零数字合写为原相反 étale 一级除法代数的有限迹：四个固定有理核、除法多项式及一个有限二项式校正。利用两个 Mellin 零点整体换周期，模 p⁴ 精度保留；最终(9)不含周期、框架或 Teichmüller 选择。R49/R51 的坐标单位性直接引用。所需无穷 p 的完整迹非零仍未证明。
+- [R11](results/R11-period-free-etale-formula-for-original-cls-digits.md) 已给原两数字的无周期étale有限迹，四固定真核和有限二项校正齐备；两个Mellin零点只允许整体换周期。完整迹跨p非零未付。
 
-- [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md) 已将原两数字化为中心高斯区的完整调和和：恰(p−1)/4行，每行真CM除法核极阶<p/2；总核共极数为Θ(p²)，不能合并按p/2收费。原零矩消去共同Fermat商，首位只需特殊纤维；第二位仍用实际étale点modπ²。保留旧标记加权修正与原dyadic f_d，尚无跨p完整迹非零。
+- [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md) 已给原高斯完整调和和：每行极阶<p/2，但总共极Θ(p²)；首位为特殊纤维，第二位保留真节点modπ²，所有旧权均保留。
 
-- [R13](results/R13-full-generic-ray-dyadic-periods.md) 已在原Hilbert/real-torus比较中去掉 #86 R20/R23 的额外 ν(2)=1：原Hilbert两dyadic角色导子均为4，实际Whittaker归一 D_X=X⁻⁶D₁；原开轨因子为固定Laurent多项式且在1非零，所有p阶X处为单位。完整generic(219,3)射线仍有 vϖ(C)=vϖ(Pν)、原index非零⇔vϖ(L比)=2；未付无穷p最小估值。
+- [R13](results/R13-full-generic-ray-dyadic-periods.md) 精确dyadic D_X=X⁻⁶D₁及开轨单位因子，去掉原Hilbert/real-torus比较的ν(2)=1限制；原index成功⇔vϖ(L比)=2，失败≥4，未付无限供给。
 
-- [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md) 已给原两数字的共同dyadic变量及完整混合迹；全轨道递推只含一个全局常数，故可跨轨道锚定。已刊BFKS定理为每个大split p提供最小非Wieferich素底b≤log(p)^(463/252+o(1))，用一个真除法核R_b即可重建原读数，恰损一位精度。窗口内源行共享degree/logheight O(log(X)^(463/84+o(1)))的有理分母。仍保留原标记J_r、移动节点与轨道，不据此声称完整迹非零。
+- [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md) 已给共同dyadic原混合迹、跨cycles唯一常数和BFKS短非Wieferich源（恰损一位）；原框架、标记和长轨道保留。R17进一步付全部split p的零损失源。
 
 - [R15](results/R15-fixed-integral-autocorrelation-for-original-angular-sums.md) 已给原219 angular blocks固定D₀全局整性，含所有坏素数及两移动Q处；真自相关可除完整有理Q而在Z[C_p]，原成功深度I⁴\I⁵、失败I⁸。先于p的唯一Z[G_Q]元投到每个p恰为同一B，无倍数。不从整性推出正性，仍缺无穷p低深度。
 
@@ -47,7 +47,9 @@
 
 - [R17](results/R17-full-precision-polylogarithmic-source-generators.md) 已用核验后的正式Dirichlet GRH及修正LLS，为每个大split p给≤log₂((p−1)/4)个素底b≤log²p生成节点群；接#86 R34单位逆，在任意深度零损失重建原共同中心化L。真源分母degree/logheight逐p O(log⁵p)、整窗口O(log⁶X)。#86 R35固定源稀子族直接引用；原长轨道完整迹非零仍缺。
 
-- 已核并保存[原ordinary minor低角比较](notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md)：初始Mahler窗口为固定node-by-jet阵，与真pivot只得O(√n)秩差；正余秩给的七个低角modp条件在高层整行拉回r=2，不得重复收取估值。R18混合周期一阶读数仍在审查。
+- 已核并保存[原ordinary minor低角比较](notes/same-minor-ordinary-cylinders-and-fixed-augmentation-corner.md)：初始Mahler窗口为固定node-by-jet阵，与真pivot只得O(√n)秩差；正余秩给的七个低角modp条件在高层整行拉回r=2，不得重复收取估值。不得将同七条件逐层重复收费。
+
+- [R18](results/R18-fixed-gaussian-definite-form-and-original-first-toric-residue.md) 已将原219与E3参考的完整cross resolvent写成固定高斯整数向量H_Q的平方乘单位与平移。固定level32·9·73，每全角系数八项；73局部原因子、同角相位、E3在所有p^a商的整单位已付。原成功⇔一次moment非零；usual坏主部迫v(m₁,p^a)≥ceil(a/2)。仍缺无穷研究p的一次非零。
 
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
@@ -63,4 +65,4 @@
 
 00:00–00:01两库、00:09/00:13/00:27/00:31公开实际pull成功；三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。断线时按规则8/17用API只写本会小文本，恢复后真实pull。原生先pull再写；非快进立即pull --rebase，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae。更早见results.md。#85至7429104689、#86至7429105013已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae。更早见results.md。#85至7429155260、#53至7429155491、#86至7429105013已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。

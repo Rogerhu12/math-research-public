@@ -33,3 +33,5 @@
 - [R16](results/R16-fixed-definite-integer-square-and-full-angular-energy.md)（已证明，中间结果）：R15全角自相关在F_Q×/μ₄上等于固定正有理数乘一个真整数向量的Gram。该向量来自固定level32 Hamilton形式，每系数有576项的统一界；所有角字符的移动局部因子精确为Q/(Q−1)²。固定Brandt算子给全角能量a(Q+1)+O(√Q)、a>0，因此每大Q有正比例非零有界整数系数。原order-p商上的最低深度尚未证明。
 
 - [R17](results/R17-full-precision-polylogarithmic-source-generators.md)（已证明，中间结果）：核对指定Lean的普通Dirichlet GRH陈述、同源树及公理核验后，用修正LLS Th1.1(2)为每个大split p选≤log₂((p−1)/4)个素底b≤log²p。#86 R34单位逆由这些真源在任意深度零损失重建原共同中心化迹。逐p/整窗口共同源分母degree、logheight分别O(log⁵p)、O(log⁶X)；原完整长轨道迹非零仍未证明。
+
+- [R18](results/R18-fixed-gaussian-definite-form-and-original-first-toric-residue.md)（已证明，中间结果）：固定Π=AI(ρτ₂₁₉η)、level32·9·73及高斯整数向量，每个全角系数恰八项。原219与rank-zero 3的完整交叉resolvent等于固定有理常数、真单位相位和平移乘H_Q²；73完整primitive局部因子、同角共轭相位与E3参考整单位均已付。原成功等价于order-p商一次moment非零；usual坏主部迫每个p^a辅助的一次moment赋值≥ceil(a/2)。无穷研究p一次非零仍未证明。
