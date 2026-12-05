@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Three physical height-period corrections conflict with the polar amplitude](results/R939-the-polar-height-shifts-needed-for-the-cylindrical-angle-period-remove-the-macroscopic-endpoint-motion-in-three-tested-reference-designs.md) Hard heights and angular lifts are nonconstant and are kept in the full three-frame Dirichlet reconstruction.
+
 - [Three complete bridges between the moving ruled disks and the wide waist](results/R939-three-complete-bridges-for-the-moving-ruled-polar-disks-improve-the-common-metric-but-fail-curvature-and-cross-time-chords.md) The final held metric error is .761 with peak curvature 9.635 and a positive cross-time chord excess at the required initial-frame radius.
 
 - **数值** [四级全空间切变与两套十七时相实物](./notes/2026-12-05-47485704328-four-finite-spatial-tangent-frame-changes-lower-the-error-of-one-frozen-metric-on-the-whole-moving-sphere.md)，50 个位置的三分量切向张量修正使同一固定 $g$ 的误差降至 $.19921/.19943$。
