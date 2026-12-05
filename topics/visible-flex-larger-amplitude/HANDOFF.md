@@ -114,10 +114,14 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 沿R1312真Γ柱联合整肩世界和新g，冻结全部物理输入后真精化。原Γ主值正式47466672013/job145505074883/art15909443200：625→1441、两层较密Gram .09965862889→.08463196662；末8f79b90b77fc33ce35650dd72d63c644f5053a0bea13d060268823b5e7f6d62d与同一全参考接真实Cartesian后继，完整回执见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。主线58e g仍接非零carrier，宽肩47467668839实际返回另逐条收验；不得借旧厚度。必须同一闭解付齐宏材料商、全时reach、像差、1e−6固定g精化和全材料网格；径向有限D/κ/法弦仅数值读数。
 
-## 本次全肩有符号核
+## 全肩有符号核与同步补记
 
-[真实两肩有符号输运](results/R1314-rolled-cap-endpoint-signed-work-and-actual-shoulder-audits.md)补齐真rolled帽的面积端值、严格椭圆缺额>.22438、精确闭环局部正负例；四份完整GL6/10实际输出已读，连续端矩修正后W为.3697381441/.2434796228，平均Gauss余量仍.0586605272/.1716115717。不是全肩解。执行器offline，根8/17 API核717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929两README blob未变；这是API读号，不计真pull。
+[R1314](results/R1314-rolled-cap-endpoint-signed-work-and-actual-shoulder-audits.md)付真帽面积端值、椭圆缺额>.22438及局部正负例；两实际场平均Gauss余量仍.0586605/.171612，未解全肩。完整四输出、原证明及全部身份见正文。
 
-API同步读号（执行器offline；非pull）：de05e3114664b763efdd1bd18f78073d5e9f8309，两README blob逐次核无变。
+执行器曾offline的API核（非pull，两README无变）：717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929、de05e3114664b763efdd1bd18f78073d5e9f8309、5c0494706d3f86e13732e5a580c6aacbc3fb4a45。
 
-API只读同步（非pull），两README未变：5c0494706d3f86e13732e5a580c6aacbc3fb4a45。
+03:08 UTC终端恢复后的全部真pull/rebase号已入上方；R1315由CLI推51410fca486895ec84325e50447fc7c582f91b78，正式47471877628/job145522124967正在跑。03:18 UTC再次offline，根8/17 API保存，恢复继续真pull。
+
+根15仅移走run48的00–09可再生中间报告145151B；全源码/参数/最终两阶段/原结论不变，十整份历史身份和完整重算命令见[保存清单](notes/2026-12-05-c9e73f4a-retired-run48-intermediate-outputs.md)。
+
+API同步读号（非pull）：4fc1ad62dc33f3145477aeb8b69655ed7f62f18b；两README无变。
