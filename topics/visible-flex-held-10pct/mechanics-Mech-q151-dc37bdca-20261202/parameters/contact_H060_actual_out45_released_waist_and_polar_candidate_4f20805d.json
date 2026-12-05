@@ -1,0 +1,41 @@
+{
+  "case": "H060_out45_release",
+  "archive": {
+    "run_id": 47574088671,
+    "job_id": 145843383589,
+    "source_commit": "c55b20ba8781fb9e2a035fe89b0d00f2c8eed030",
+    "case": "contact-H060-read-both-real-out45-releases-and-original-stopping-fields",
+    "archive_id": 15956181247,
+    "archive_bytes": 14679,
+    "archive_sha256": "f7bfd81f09a23c2350c703ef15df2858c41a74d90ae20fe0a768ae0fdffcac7c"
+  },
+  "originals": {
+    "manifest": {
+      "path": "results/runs/47574088671/extension-1-contact-H060-read-both-real-out45-releases-and-original-stopping-fields/run.json",
+      "publication": "85b960222af159b15d11f174c80934457faa13a4",
+      "bytes": 2364,
+      "sha256": "aacc09c39e38644550307e1084a28f63d6a2d42074ee7aca9895e04ad32a9a89"
+    },
+    "waist": {
+      "path": "results/runs/47574088671/extension-1-contact-H060-read-both-real-out45-releases-and-original-stopping-fields/output/waist/actual_H060_one_hand_release_at_45.json",
+      "publication": "85b960222af159b15d11f174c80934457faa13a4",
+      "bytes": 21685,
+      "sha256": "82729584467f4a62895f579f9932114d240557dc7042a8ff98ac1f98f7e0abf7",
+      "output": "waist/actual_H060_one_hand_release_at_45.json"
+    },
+    "polar": {
+      "path": "results/runs/47574088671/extension-1-contact-H060-read-both-real-out45-releases-and-original-stopping-fields/output/polar/actual_H060_one_hand_release_at_45.json",
+      "publication": "85b960222af159b15d11f174c80934457faa13a4",
+      "bytes": 6646,
+      "sha256": "52a0da61cf57494e8f2b6404e13e0a79470ab5037294245885dade6509b95177",
+      "output": "polar/actual_H060_one_hand_release_at_45.json"
+    },
+    "pair": {
+      "path": "results/runs/47574088671/extension-1-contact-H060-read-both-real-out45-releases-and-original-stopping-fields/output/actual_out45_two_release_status.json",
+      "publication": "85b960222af159b15d11f174c80934457faa13a4",
+      "bytes": 11826,
+      "sha256": "b3313659de5d531c5836c6300e6e1b1cde61c0fdaf43bb67fc2587d5c3d13fbb",
+      "output": "actual_out45_two_release_status.json"
+    }
+  }
+}
