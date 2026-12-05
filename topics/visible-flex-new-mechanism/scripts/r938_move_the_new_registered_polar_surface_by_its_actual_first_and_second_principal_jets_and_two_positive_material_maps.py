@@ -394,10 +394,10 @@ def finite_supports(blocks,step,n,threshold=2e-7):
     return row,rhs,gaps
 
 
-def direction(groups,peak,den,trust,variant,extra=()):
+def direction(groups,peak,den,trust,variant,extra=(),row_cap=42,bounded=False):
     n=len(trust);ng=len(peak);rows=[];rhs=[];group_ids=[];selected_vectors=[];selected_values=[]
     for g,v,J in groups:
-        ids=np.argsort(v)[-42:]
+        ids=np.argsort(v)[-row_cap:]
         sl=np.zeros((len(ids),ng));sl[:,g]=-1
         rows.append(hstack((csr_matrix(J[ids]*trust/den[g]),csr_matrix(sl),csr_matrix((len(ids),n))),format='csr'))
         rhs.extend(-v[ids]/den[g]);group_ids.extend([g]*len(ids))
@@ -413,11 +413,19 @@ def direction(groups,peak,den,trust,variant,extra=()):
     weight=(.14+importance)*strength
     upper=(np.maximum(0.,peak)+np.array([.0015,.002,.001,.0007,.0003,.0003,.00002,.002,.007]))/den
     res=linprog(np.r_[np.zeros(n),weight,np.full(n,.015/n)],A_ub=vstack(rows,format='csr'),
-                b_ub=np.r_[rhs,np.zeros(2*n)],bounds=[(-1,1)]*n+[(0,float(v)) for v in upper]+[(0,1)]*n,method='highs')
-    if not res.success:raise ArithmeticError(res.message)
+                b_ub=np.r_[rhs,np.zeros(2*n)],bounds=[(-1,1)]*n+[(0,float(v)) for v in upper]+[(0,1)]*n,
+                method='highs-ipm' if bounded else 'highs',options={'time_limit':45.} if bounded else None)
+    if not res.success:
+        if bounded and row_cap>15:
+            step,ep,rec=direction(groups,peak,den,trust,variant,extra,15,True)
+            rec['larger_master_failure']={'status':int(res.status),'message':str(res.message),'rows':core_count}
+            return step,ep,rec
+        if bounded:
+            return np.zeros(n),np.asarray(peak),dict(solver_failure=dict(status=int(res.status),message=str(res.message),row_cap=row_cap))
+        raise ArithmeticError(res.message)
     dual=np.asarray(res.ineqlin.marginals[:core_count])
     which=np.asarray(group_ids);v=np.asarray(selected_values);D=np.asarray(selected_vectors)
-    pos=np.r_[0,np.cumsum([min(42,len(g[1])) for g in groups])[:-1]]
+    pos=np.r_[0,np.cumsum([min(row_cap,len(g[1])) for g in groups])[:-1]]
     family=which[pos];active=[]
     for j in range(ng):
         ids=np.flatnonzero(family==j)
@@ -657,8 +665,8 @@ def main():
                     finite_reports.append(dict(pass_index=0,maximum_excess=gap))
             else:
                 for ex in range(5 if blocks else 1):
-                    step,ep,lp=direction(groups,p,den,trust*scale,stale%2,cuts)
-                    if not blocks:break
+                    step,ep,lp=direction(groups,p,den,trust*scale,stale%2,cuts,bounded=bool(blocks))
+                    if not blocks or 'solver_failure' in lp:break
                     ar,br,gap=finite_supports(blocks,step,n)
                     finite_reports.append(dict(pass_index=ex,maximum_excess=gap,new_rows=sum(len(z) for z in br)))
                     if not ar:break
@@ -667,6 +675,8 @@ def main():
             lp['finite_physical_cones']=finite_reports
             key=hashlib.sha256(c.tobytes()+step.tobytes()).hexdigest()
             if key in used or np.max(abs(step)/scale)<1e-9:
+                group['stopped_direction']=dict(index=it,duplicate=key in used,linearization=lp)
+                emit('stopped',dict(stage=ib,index=it,linearization=lp));record()
                 if it==0 and distributed_step is not None:
                     group['zero_distributed_direction']=True
                     continue
@@ -706,6 +716,18 @@ def main():
             group['iterations'].append(dict(index=it,accepted=accepted,trust=trust,definition=f,linearization=lp,trials=trials))
             emit('step',dict(stage=ib,index=it,accepted=accepted,read=[z['rec'] for z in read],
                              rejected=[t['rejected'] for t in trials]));record()
+            if accepted is not None and distributed:
+                count=sum(v['accepted'] is not None for v in group['iterations'])
+                # Coefficients of every accepted step already have individual immutable files.
+                # Also retain a rolling pair of all six spatial and material jets.
+                if count==1 or count%4==0:
+                    cp=write_obj('distributed-latest-stage-'+str(ib)+'.npz',**definition,coeff=c,
+                         label_modes=op['principal_label_modes'],label_knots=basis.knots,
+                         parent_files=[st['name'] for st in op['last_surfaces']],stage=ib,metric_definition=active_reference)
+                    fields=[write_obj('distributed-latest-field-'+str(ib)+'-'+str(k)+'.npz',**m.saved(result),
+                                      definition=cp['sha256']) for k,(m,result) in enumerate(zip(model,read))]
+                    group['last_full_checkpoint']=dict(accepted=count,iteration=it,definition=cp,fields=fields)
+                    record()
             if accepted is None:stale+=1;trust*=.47
             else:stale=0;trust=min(1.9,trust*(1.2 if accepted>=.5 else .85))
             if stale>=3:break
