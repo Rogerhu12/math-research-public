@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 219: receive the H060 compliant/synchronous first outgoing prefix through 40 degrees and H080 fixed/free prefix through 50 degrees from their own run202 archives, and continue only their actual next candidates with the original physical controls and acceptance gates. Add measured timing and restricted search reuse. Compare both H080 end-control histories at equal outgoing angles while retaining differing registered frames and band weights. Receive the H010 positive low-amplitude 30-degree stationary field with failed adjacent-space quantities and deformed stability still open. Complete only missing midpoint directions at H020's four remaining half fields and H080's two unresolved half fields with each thickness's own natural matrix. Save an exact independent-source tile checkpoint at the original H040 compliant/free 270-degree field. Read the already produced D150 five-half-field and a45 thinner-wall archives without new mechanics. Link the byte-identical recovered H010 complete-cycle plots. No completed hand cycle or converged critical thickness is claimed.",
+  "purpose": "Extension 220: continue only the actual run205 H020 compliant/synchronous 40-degree prefix and its unaccepted 45-degree successor, and restore the original run205 H080 compliant/free archive before accepting or extending any new node. Preserve each fixture's own physical frame, contacts, two finger displacements, true G5 energy/gradient and original acceptance. Read original H010 five-half-field checkpoints without new integration; evaluate the full deformed fixed-phase tangent at the measured H010 low30 state; recover H060 half0 physical equatorial rows with the original geometric tolerance before computing missing material directions. Receive actual same-parent a30 well/saddle, both M9 a90 neighboring walls, and the M11 a90 fold with thickness-axis 2-percent pass separated from amplitude, membrane, strain, barrier and own-side gaps. Preserve exact repeated results through relative links and retain recoverable obsolete plots in Git. No completed hand cycle, final critical thickness or thin-limit theorem is claimed.",
   "jobs": [
     {
-      "name": "contact-H060-soft-sync-actual-40-and-next-field-to-first-return",
-      "script": "contact_H060_soft_sync_H080_fixed_free_actual_639_search_first_return_4f20805d.py",
+      "name": "contact-H020-soft-sync-actual-40-and-next-field-to-first-return",
+      "script": "contact_H020_soft_sync_H080_soft_free_actual_639_search_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
         "--registration-sha256",
-        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,19 +25,19 @@
         "--minutes",
         "270",
         "--resume",
-        "parameters/contact_H060_soft_sync_202_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_sync_205_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "36d670ed00a3d6029690af188ffee3e18913b8f5108bf8e330a5fa7cb7afeb5f"
+        "8fd4d6a57ae6fe464f2c0d0de6d2016ef0cf69bccefa412ee1c76403a583f88c"
       ]
     },
     {
-      "name": "contact-H080-fixed-free-actual-50-and-next-field-to-first-return",
-      "script": "contact_H060_soft_sync_H080_fixed_free_actual_639_search_first_return_4f20805d.py",
+      "name": "contact-H080-soft-free-original-205-prefix-to-first-return",
+      "script": "contact_H020_soft_sync_H080_soft_free_actual_639_search_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
+        "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
         "--registration-sha256",
-        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
+        "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -53,40 +53,14 @@
         "--minutes",
         "270",
         "--resume",
-        "parameters/contact_H080_fixed_free_202_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_free_205_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "da100c5b2385a12997c92594dfe39d1534281cfb37602cc3f51916986f9def2b"
+        "e384fdd3e24d2ba1b7d722d05e642e122f74a6e16893218c003e5e83382ae403"
       ]
     },
     {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_pressure_2435_source4096_4f20805d.json",
-        "--plan-sha256",
-        "573d0ae295f467b786cf436acd09eecddedcccbf899aab6fafbcc786f17da6ac",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.json",
-        "--resume-sha256",
-        "863d1632512d0db5e3a0f7e86d5a7441063953a88a6392a5c2526416cdd9b276"
-      ],
-      "name": "contact-H040-soft-free270-2435-actual-8192-independent-source-tiles",
-      "script": "contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py"
-    },
-    {
-      "name": "H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints",
-      "script": "amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py",
+      "name": "H010-actual-30-low-amplitude-joint3735-static-full-phase-section",
+      "script": "amplitude_H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -95,43 +69,21 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H020_remaining_fixed_half_fields_shared_midpoint_sources_4f20805d.json",
+        "parameters/H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.json",
         "--plan-sha",
-        "8b0801e4902bbc8bf16fb70608d346f67c1d75a660f37194f9872f16d438943f",
-        "--max-steps",
-        "80",
+        "9ad041ebed0eb02b007e729ea81491f4fe003658305ccd2511e2cb67ff23148b",
         "--minutes",
         "265"
       ]
     },
     {
-      "name": "H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints",
-      "script": "amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H080_remaining_fixed_half_fields_shared_midpoint_sources_4f20805d.json",
-        "--plan-sha",
-        "8f47b1f2ea93c9fc19bdd1fd64d47802fac63e236839b29a4846076028d62940",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "D150-read-five-original-half-fields-after-45-degree-source-block531",
-      "script": "read_D150_five_fixed_half_fields_from_actual_531_block_continuation_4f20805d.py",
+      "name": "H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses",
+      "script": "read_H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.py",
       "args": [
         "--registration",
-        "parameters/D150_five_fixed_half_fields_from_actual_531_block_continuation_4f20805d.json",
+        "parameters/H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.json",
         "--sha256",
-        "082412c49b247d7ccb078754ea5c9be177c71357ab664271864109e56b45ff56",
+        "589f73db78df28a8bedd1b8a7f703ddd9ddd7791d927aa290e8be6b3c22bb71f",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -139,17 +91,23 @@
       ]
     },
     {
-      "name": "a45-read-original-thinner-wall-minimum-and-connected-flanks",
-      "script": "read_a45_original_thinner_neighbor_wall_minimum_and_conditional_flanks_4f20805d.py",
+      "name": "H060-half0-original-native-equator-and-36-material-sources",
+      "script": "amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py",
       "args": [
-        "--registration",
-        "parameters/a45_original_thinner_neighbor_wall_minimum_and_conditional_flanks_4f20805d.json",
-        "--sha256",
-        "74c7c733ef268bd2b64154e5f46f0b40a75ff3ac5e20a5ffb28ecec06f801f97",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--plan",
+        "parameters/H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.json",
+        "--plan-sha",
+        "897f1770fb95865ac1d63da31902cd6c0a605a058da4a07d1615da01f8708a71",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "80"
       ]
     }
   ]

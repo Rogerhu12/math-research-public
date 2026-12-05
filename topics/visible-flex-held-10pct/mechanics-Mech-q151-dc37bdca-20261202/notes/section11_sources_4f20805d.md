@@ -345,7 +345,7 @@ H150/.6软指同步去25°的幅比1.09175，壳能.00106039 J、总势.00205345
 
 ### 30°同支鞍与60°原弦的可分辨范围
 
-H150在30°、厚.00365 mm时，从原中间场接到低幅鞍 $C=5.7704671901$ mm，局部位置分辨量.00349754 mm。G5的4648维固定截面最低特征值+.000432405，消去截面自由度后径向刚度−.267425 µN/mm，鞍点能量1.113568789×10⁻⁸ J。高幅支的第三次截面校正已完成G3，G5保有480/556个积分块，本厚势差尚无数值。
+H150在30°、厚.00365 mm时，从原中间场接到低幅鞍 $C=5.7704671901$ mm，局部位置分辨量.00349754 mm。G5的4648维固定截面最低特征值+.000432405，消去截面自由度后径向刚度−.267425 µN/mm，鞍点能量1.113568789×10⁻⁸ J。同母高幅支从先前G5的480/556块继续，实井幅7.7505382906 mm，局部位置分辨.001049 mm、径向刚度+.400095 µN/mm，G5井能1.092150054×10⁻⁸ J。G5鞍减井2.14187348×10⁻¹⁰ J，G3为2.14187412×10⁻¹⁰ J。鞍减井的膜、弯分量为+1.63658721、−1.42239986 nJ；按同厚全族峰值归一为.563816%，按30°规定弯能归一为1.851063%。两种归一下的局部 $\mathrm dR/\mathrm d\ln h$ 分别为−.0861615、−.282876。位移空间加密及本角临界厚度仍待核。[同母双根与分能](../results/source_receipts/a30_connected_pair_and_a90_both_neighbor_walls_4f20805d.json)
 
 60°、厚.00190899119 mm的原仿射井固定末弦系数.1682177821。释放该坐标时，单向功G3/G5为−4.69960/−4.75068×10⁻¹⁸ N·mm，按本方向约6.08×10⁻¹⁴ mm的面积加权位移RMS归一后分别为−7.7249/−7.8043×10⁻⁵。G3/G5规则在盖冠上各用16/32段，首个正权节点 $q=.00207793695543/.000432452272626$。辨出二阶导数的三个北极探针均在 $q<10^{-9}$，两规则均未在这些半径采样。仅凭探针不能判定求积所采材料点上的弦独立性，全空间下降方向与近满幅井仍待分辨。[同支鞍、放弦功与探针数据](../results/source_receipts/a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.json) · [原仿射支两源切线](../results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json) · [60°三截面](../results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
 
@@ -381,11 +381,11 @@ H150、.8 mm软指与两极同步，从自然态起步每5°到60°的13个点�
 
 ### 同厚近满瓣折点的局部厚侧
 
-增广K65/M9的90°局部折点中心为.002263613375 mm。沿该近满支把厚度增加1%至.002286249509 mm，实测局部幅反力最小处 $C=7.552466998$ mm。G3/G5反力的联合线性余量区间为[+1.7827072,+1.9352735]×10⁻⁸ N，因采样位置偏离 $k=0$ 带来的局部修正约−1.91×10⁻¹⁶ N。该控制附近厚侧反力同号；.99倍邻厚及M11空间的相邻验证仍在进行。[90°厚侧实测](../results/source_receipts/a90_actual_positive_reaction_minimum_above_local_fold_4f20805d.json) · [45°同场折点](../results/source_receipts/a45_measured_coupled_finite_space_fold_center_4f20805d.json) [中心和误差估计](../results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json)
+增广K65/M9的90°局部折点中心为.002263613375 mm。沿该近满支把厚度增加1%至.002286249509 mm，实测局部幅反力最小处 $C=7.552466998$ mm。G3/G5反力的联合线性余量区间为[+1.7827072,+1.9352735]×10⁻⁸ N，因采样位置偏离 $k=0$ 带来的局部修正约−1.91×10⁻¹⁶ N。该局部厚侧的反力最小值为正；.99倍厚度的三个实截面见同章薄侧读数。M11在同角同支的局部折点为 $h=.002279990445$ mm、$C=7.386437436$ mm，G3/G5在同一候选的厚度线性分辨包络为.002279338141–.002280642749 mm。G5固定截面最低特征值+6.94128×10⁻⁵，径向刚度残量+9.47×10⁻¹³ N/mm。相对M11，M9与M11的折点厚度差.71830%，幅值差2.29348%。按M11作分母，两级各自折点的总能、膜能、弯能分别差1.056%、7.544%、.155%，中、外、内面应变绝峰分别差6.032%、4.550%、.242%。本级厚度两侧尚缺实测，原记录保留 `side_validation_complete=false`、`converged_critical_h_mm=null`。[M11实际折点和同支空间比较](../results/source_receipts/a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.json) [90°厚侧实测](../results/source_receipts/a90_actual_positive_reaction_minimum_above_local_fold_4f20805d.json) · [45°同场折点](../results/source_receipts/a45_measured_coupled_finite_space_fold_center_4f20805d.json) [中心和误差估计](../results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json)
 
 45°沿同一有限空间支从折点厚.00304748972 mm增厚1%至.00307796462 mm。在幅值7.36163922 mm处，双源反力估计区间为[+2.34865,+2.48573]×10⁻⁸ N，局部最小反力仍为正。45°的薄侧0.99倍及两角相邻位移空间仍需各自实场作答。[45°厚侧的双源反力与截面](../results/source_receipts/a45_actual_positive_reaction_minimum_above_local_fold_4f20805d.json)
 
-90°在同一3736维定幅截面中减薄1%至 .00224097724 mm，局部最小反力在 $C=7.55922113$ mm，G3/G5所给范围[−1.84565,−1.69610]×10⁻⁸ N。在实测低幅侧 $C=7.18526830$ mm，两源反力转正，区间[1.06106,1.16301]×10⁻⁸ N，斜率约−1.46386×10⁻⁷ N/mm；高幅侧 $C=7.82854389$ mm 的 G3 已完328块，G5为93/556。该厚度的低幅侧换号已测，高幅侧仍待取得双源反力。[减薄1%的两个实截面和高幅侧进度](../results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/output/actual_90_degree_thinner_wall_and_conditional_flanks.json) · [薄侧与材料功的原件汇总](../results/source_receipts/a90_actual_thinner_wall_and_H020_half0_new_material_work_4f20805d.json)
+90°在同一3736维定幅截面中减薄1%至 .00224097724 mm，局部最小反力在 $C=7.55922113$ mm，G3/G5所给范围[−1.84565,−1.69610]×10⁻⁸ N。在实测低幅侧 $C=7.18526830$ mm，两源反力转正，区间[1.06106,1.16301]×10⁻⁸ N，斜率约−1.46386×10⁻⁷ N/mm。高幅侧 $C=7.82854389$ mm也已接得完整双源反力，区间[+.26109,+1.31706]×10⁻⁹ N，刚度约+.144828 µN/mm。两侧反力均正、中央为负，与厚侧正极小值合在一起，支持这一有限空间的局部折点。[薄侧两翼与原中场](../results/source_receipts/a30_connected_pair_and_a90_both_neighbor_walls_4f20805d.json) [减薄1%的两个实截面和高幅侧进度](../results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/output/actual_90_degree_thinner_wall_and_conditional_flanks.json) · [薄侧与材料功的原件汇总](../results/source_receipts/a90_actual_thinner_wall_and_H020_half0_new_material_work_4f20805d.json)
 
 ### 三种壁厚的去返原表
 
@@ -548,3 +548,5 @@ H150/.4 mm固定 $C=4.4887111$ mm、$S=0$，逐角保留原五个不同父场。
 ### 0.1 mm固定30°的正幅驻点
 
 原3009坐标与宽经向3711坐标的材料位移方向一并用于3735坐标场，固定相位的正交谐波和六个刚体条件，保留3728个允许方向。第160步得到 $C=4.31526421$ mm、$S=2.665\times10^{-15}$ mm、相位反力+.03892787 N。G3与G5全角余力分别为1.88399×10⁻⁶、1.88397×10⁻⁶。两组同场积分比较各9项通过2%；原3009坐标与联合场的膜能和内面绝峰差5.764%、4.110%，宽经向3711坐标与联合场的膜能和中面绝峰差4.319%、5.868%。本场的变形切线惯性和对应稳定性未测。[原场、两源与完整响应](../results/source_receipts/H010_thirty_degree_positive_low_field_material_and_source_comparisons_4f20805d.json)
+
+0.2 mm软指／同步从自然A去0°–40°，每5°一个驻点。40°两指各退.28646035 mm，开口反力各.28646035 N，上／下矩+.003728225／+.001752046 N·m，二谐波幅比1.165847。G3×512与G5×256的余力为1.78847／1.78852×10⁻⁵；48×512网的中、外、内面最大绝对应变为.050953%、.160593%、.161877%。本节点未测谱，45°保留壳场、双指行程和梯度，尚未驻定。[九个受理点及45°候选](../results/contact_H020_soft_sync_205_accepted_first_return_prefix_4f20805d.json)

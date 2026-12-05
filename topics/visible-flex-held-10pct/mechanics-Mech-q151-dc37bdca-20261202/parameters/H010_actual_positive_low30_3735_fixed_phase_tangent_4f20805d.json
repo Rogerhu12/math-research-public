@@ -1,0 +1,58 @@
+{
+  "h_mm": 0.1,
+  "degree": 30,
+  "physical_dimension": 3735,
+  "fixed_S_dimension": 3728,
+  "physical_parent": {
+    "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+    "path": "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+    "bytes": 2726,
+    "sha256": "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647"
+  },
+  "formal_receipt": [
+    "results/source_receipts/H010_thirty_degree_positive_low_field_material_and_source_comparisons_4f20805d.json",
+    "89ddce62b5b3477584cdfbf04409453c8d8f642dbf56ac6c96bd1583dd8b675b"
+  ],
+  "producer": "47527596385/1/H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/15939025639/11bd0eac92d10ef339f1f96a57b50219f54f02b97bab5e6df88ee90de85d2b97",
+  "producer_head": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+  "producer_manifest": {
+    "ref": "7eb252ff9b50a7a9b0c3f006dd68e9187a5ac2e4",
+    "path": "results/runs/47527596385/extension-1-H010-30deg-joint-wide-low-well-G3-at-95-with-own-current-gradient/run.json",
+    "bytes": 14570,
+    "sha256": "b3a6b8c98877164311af9c469c2cf17f39c5f2c556fb1d8f228f80b46a2c805f"
+  },
+  "producer_script_sha256": "d1a36d8b750d45819e9cb1c4c40894509badbb13c1a017f8a157a32df2ad3f7b",
+  "source_field": {
+    "iteration": 160,
+    "member": "point/states/d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd.npz",
+    "npz_sha256": "e57b55c3aa372376fb2d90c491a0ef8442710a1cd3c32c5ca4d7a76c6930ee6a",
+    "x_sha256": "d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd"
+  },
+  "archive_members": {
+    "low_well_joint_results.json": "4146df6b8c542b86558c2f77fde3c698bfed2fad32fccd990cbd23eca8185145",
+    "joint_identity.json": "48cd51b656e3268dfe86c65dd761c46ddbc0308642f8b380f1cb66a6ffb47726",
+    "point/progress.json": "a97ba85b4ed37eeed487d3f8713f2a4155780b683aec31d941eec867b9d4996c",
+    "point/states/d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd.npz": "e57b55c3aa372376fb2d90c491a0ef8442710a1cd3c32c5ca4d7a76c6930ee6a",
+    "point/states/d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd-witness.npz": "e1201a6979f9cdf36dc708fb1c2409a2aecd1ffeb63c6e1ca64f974f386bcfe5",
+    "border.npz": "5fed91075eaca0f317ed3b5722f89a4291986b4bad85238fa91b9d49d883915c",
+    "initial_field.json": "a8026ee29ae4a051c92ce9507abbe4da09d5b2f3453278e1f13921ce6cf2d870",
+    "original_low30_iteration_95.json": "8777e41e1f536b043e87457ed24cdd445637282824b0964ac733045e9af661bc",
+    "work/G3/d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd.npz": "5a85636312f3b7deb349c4089dda2ffd16f6b56b04cd954eac2461154498f538",
+    "work/G5_even/d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd.npz": "b6c4103faf7859e05303259ae050ca0c1e81671f00104323f70e77d7f2e19ed3"
+  },
+  "source_tags": [
+    "G3",
+    "G5_even"
+  ],
+  "operators": {
+    "scripts/amplitude_four_actual_low30_fixed_phase_inertia_4f20805d.py": "41ed6456b6d2eb19b439f01003366da3a97746be5dec4e365c38eff1b02e45ec",
+    "scripts/amplitude_H060_outgoing45_actual_zero_face_4f20805d.py": "a9df640e9397e30fb973710733275257d61fa5c44d91003e5a234c5445a471eb",
+    "scripts/amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "scripts/amplitude_saved_section_coordinates_4f20805d.py": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+    "scripts/koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_private_mapped_samples_4f20805d.py": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a"
+  }
+}

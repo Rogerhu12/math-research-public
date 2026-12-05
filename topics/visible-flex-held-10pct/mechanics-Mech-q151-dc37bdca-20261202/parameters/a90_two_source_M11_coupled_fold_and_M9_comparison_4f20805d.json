@@ -1,0 +1,71 @@
+{
+  "source": {
+    "run_id": 47536379766,
+    "job_id": 145724694830,
+    "source_commit": "9cd494095475836ccf72bd3ae19d259ac6ac0c6f",
+    "case": "a90-M11-coupled-fold-from-actual-4524-column-same-branch-section",
+    "archive_name": "q151-extension-47536379766-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section",
+    "archive_id": 15947415259,
+    "archive_bytes": 1624343388,
+    "archive_sha256": "ee50be776fae1913a08c0c8dc30556e616de9e54f52bd1edd772a4e366b86638",
+    "manifest_publication": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+    "manifest_git_blob_sha1": "d9daa4e0a9ecc61f011be4ef28543423cb613c53",
+    "manifest_bytes": 523356
+  },
+  "sources": {
+    "fold": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/connected_fold.json",
+      "bytes": 45372,
+      "sha256": "1e964e64b7d01fb60a8b5d9c2cac29037807047456beb81b3f1be897369b1e54"
+    },
+    "M9": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/output/measured_90deg_coupled_fold.json",
+      "bytes": 20498,
+      "sha256": "3cb938de0ec2ae0d09e9e53f02e1ce809735bb3d1f51f29307e57466e9c5147b"
+    },
+    "M11_middle": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json",
+      "bytes": 32484,
+      "sha256": "6fc3eb2f256e9ce14feb258a3ff9da3084426e0764ea3e57d04980d44db93078"
+    },
+    "G3_progress": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G3-03/G3/progress.json",
+      "bytes": 17114,
+      "sha256": "da5e0520d5b3c4f41d87c62d85b845669f6a844a8e1db2f7e1f1e8a0fdf53511"
+    },
+    "G5_progress": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G5-01/G5/progress.json",
+      "bytes": 15903,
+      "sha256": "697c4e5a01c4e177c3fea2e345d770b2a08e7544acc3c6f9673e550b80fc9bc6"
+    },
+    "G3_full": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G3-03/G3/states/blocks/full_section/index.json",
+      "bytes": 69096,
+      "sha256": "00289f81607f826ee46bec2a4df5b724ad473739bb83f63370942457daa3436b"
+    },
+    "G5_full": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G5-01/G5/states/blocks/full_section/index.json",
+      "bytes": 69096,
+      "sha256": "98174d87224ddffd11fda6a7ea3d19d02033fa97157b98a19e9fb00e54819779"
+    },
+    "G3_derivatives": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G3-03/G3/states/blocks/directional_derivatives/index.json",
+      "bytes": 1773,
+      "sha256": "36ee06fef638c14fea8ce26dd11678eea760bf00feea174a01fec402365451e8"
+    },
+    "G5_derivatives": {
+      "ref": "e22edf7cdfe6f3b62cb7eb70b28849bc03d7343e",
+      "path": "results/runs/47536379766/extension-1-a90-M11-coupled-fold-from-actual-4524-column-same-branch-section/output/points/center-G5-01/G5/states/blocks/directional_derivatives/index.json",
+      "bytes": 1773,
+      "sha256": "8594d49d2e31af686d9c2a1dfe0ce37e1bf98016141a14399a690bef655ee8ff"
+    }
+  }
+}

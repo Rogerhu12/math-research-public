@@ -1,0 +1,20 @@
+{
+  "name": "H060-half0-original-native-equator-and-36-material-sources",
+  "script": "amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.json",
+    "--plan-sha",
+    "897f1770fb95865ac1d63da31902cd6c0a605a058da4a07d1615da01f8708a71",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}
