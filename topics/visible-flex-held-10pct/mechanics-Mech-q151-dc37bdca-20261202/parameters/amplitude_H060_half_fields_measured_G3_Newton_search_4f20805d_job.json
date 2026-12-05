@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_half_fields_measured_G3_Newton_search_4f20805d.json",
+    "--plan-sha",
+    "b2ac78d5c59136adcff0d01bec068daf9f8f0e5d6152f60d1d3c167e14c30de9",
+    "--minutes",
+    "190",
+    "--max-steps",
+    "120",
+    "--resume",
+    "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67"
+  ],
+  "name": "H060-five-half-fields-own-physical-G3-search-matrices",
+  "script": "amplitude_H060_half_fields_measured_G3_Newton_search_4f20805d.py"
+}
