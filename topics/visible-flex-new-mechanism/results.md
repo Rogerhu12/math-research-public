@@ -185,6 +185,8 @@
 
 ## 2026-12-05 13:49 UTC：48个独立材料峰的原位诊断
 
+- [Complete directed native shoulder window in physical height and normal angle](results/R939-the-actual-finite-wide-shoulder-gives-directed-six-trace-enclosures-on-the-entire-center-height-and-normal-angle-window-of-the-initial-bridge.md) All 49×960 native rectangles give a degree-one positive chart and enclose the original six true support traces in 128×4096 physical cells.
+
 - [Eight new times of the genuinely moving wide-spindle family](notes/R939-eight-intermediate-wide-spindle-worlds-expose-signed-focal-and-rolling-ball-failures-between-the-positive-center-controls.md) Four returned true focal witnesses below .298 and positive normal-ball penetration on the actual world.
 
 - [Four positive-density corrections reduce late ball penetrations and uncover a hidden radial curvature peak](notes/R939-positive-angular-center-densities-and-a-moving-cap-reduce-the-late-signed-ball-penetration-while-additional-radial-knots-reveal-a-missed-focal-peak.md) The additional knots locate −1.81921 on the preceding five-eighths body and −1.68014 after its physical update.
