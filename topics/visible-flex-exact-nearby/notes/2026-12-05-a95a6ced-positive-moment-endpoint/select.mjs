@@ -53,8 +53,8 @@ if(mode==="amplitude"){
  process.exit(0);
 }
 for(const [file,want] of [["root.json",rootHash],["annulus.json",annulusHash]]){
- const got=sha256(fs.readFileSync(path.join(out,file)));if(got!==want)throw Error("Selected bytes differ for "+file);
- console.log(file,got);
+ const got=sha256(fs.readFileSync(path.join(out,file)));console.log(file,got);
+ if(got!==want)throw Error("Selected bytes differ for "+file+" on "+process.version);
 }
 if(mode==="root")run("root1.cjs",["root.json","annulus.json"]);
 else if(mode==="polar")run("annulus1.cjs",["annulus.json","polar"]);
