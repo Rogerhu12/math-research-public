@@ -1,0 +1,62 @@
+{
+  "parent": {
+    "run": "47455070554",
+    "case": "contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen",
+    "source_sha": "aaa990a4637cbcfbe0b35d52d1a3b3dd806a67f5",
+    "producer_sha256": "305fed5a07d6cf84d219852d7319ea7cf30d9362c5a3f086097dce816c3d06a4",
+    "producer_solver_step": "success",
+    "artifact_id": 15909118458,
+    "zip_sha256": "747d43c90da0e66eedc5580c902cafe8a8bdf4d3e7dfca5a99362adef8800dad",
+    "zip_bytes": 2012313,
+    "receipt_path": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/run.json",
+    "receipt_sha256": "5be0da780ed405e0e93577e94b623960218048f0ffcee6841fa9f2132cf46d1a",
+    "args": [
+      "--registration",
+      "{task}/parameters/contact_H080_sync_return310_actual3584_screen_4f20805d.json",
+      "--registration-sha256",
+      "8b4deadcc860234774818e949e66572d1f68d14502c788d28f08f3c51b0ad985",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--kernel-cache-mib",
+      "7500",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270"
+    ],
+    "x_sha256": "c445bec8f1f651642ff11e4b5f2f38756a30364b88a844e2053efcfae38eab0b",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "projected_sha256": "1a1b089684c1e21e2d7b106d59ca32bce414b1b21e08eb1e2e1fac3c73868c87",
+    "members": {
+      "field/independent/g3t512/reference_arrays/shell_gradient.npz": "efbe75f2001c21326b061beb3804e1a5167060d30b36fc3567eb80edb78bfde6",
+      "field/independent/g5t256/reference_arrays/shell_gradient.npz": "2f1f8d577f6f16d153a198900b5d1d940d74ccddf5884a33e60d5ab695450326",
+      "field/progress.json": "90edf05ff0e7ec6dea37662ba1fd4465433cb810125fb7f3ef931214723357a2",
+      "field/reference_arrays/contact_gradient.npz": "90ab4d75396ccba3103b454109f25c4a87b94f57646f1c4f2294a8c2fe8ae8fb",
+      "field/reference_arrays/contact_travel_gradient.npz": "f68f2bb756654ff7cc4e25a38a184514c6c626871c31516ca9fe17e5a7461e16",
+      "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+      "field/reference_arrays/projected_total.npz": "481070e8d4934db044dfdedec127a64a53d594699a22bebfe1e2123d48f8e1a6",
+      "field/reference_arrays/shell_gradient.npz": "165fe36dd3b5b7a2c2b7919c999e36658cce6e35942dea723e547880406df9f2",
+      "field/spectrum.json": "8c2bebd1c2195332230b02b1c216c21f7b1ec18e9545dc3db23258206bb978fb",
+      "field/states/94b4507baf082a58e709151a740687aba32eac8d1506e236e542a1b2e4f795a2.npz": "94b4507baf082a58e709151a740687aba32eac8d1506e236e542a1b2e4f795a2",
+      "field/terminal.json": "b4b13c85ed875a0b8edee20f7fb4d9d5ea81cbaf824d05618734fcb22f5275d9",
+      "pressure_summary.json": "dc79952f103c7bceb600d243d7f44fd25aedd3c84d368c2f7b7efcb14825dadb",
+      "reference/identity.json": "803b00cc115fcf333dcb3a3b5e8770468fd0b4ffe3ec570ae264d8bc9ad55d9b",
+      "screen/identity.json": "86ae5e47ede5258f67725453ea8cd31c53b75b8add2573728e3a4c234b2031cd"
+    }
+  },
+  "assembly_plan": "parameters/contact_H080_sync_return310_M24_pressure36_4f20805d.json",
+  "assembly_plan_sha256": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988",
+  "implementations": {
+    "contact_H080_sync3584_pressure_angular1024_4f20805d.py": "2b445ad8b849519a5a5387be50b872aa8510293481629a77fd1e546d4f9fecff",
+    "contact_H080_sync3584_pressure_angular_correct_4f20805d.py": "1957e9d9ffed8d4d0e2b7237fd7f068af66f17a4b4f67a173588f4bdda3a3fde",
+    "contact_H080_sync3584_pressure_measured_4f20805d.py": "8cd3071da69a6a46865889e3a9be04171b2d724fae4e44acd7303126848fcb27",
+    "contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159",
+    "contact_H080_sync_pressure36_stationary_4f20805d.py": "20822ec71df27726c03bd0a3e8c477b42a859787c6bd6d91327b24149811ccff",
+    "contact_source_fixed_tile_cache_4f20805d.py": "e999347445af026206499d663fe9b42f78f64e1ad6b5d12eed2f52ecd5a2aa8b"
+  },
+  "scope": "The measured low-side 256-angle residual is 0.013151987471627524. The 1024-angle source has not yet been evaluated at these 3584-coordinate displacements. It is evaluated first, followed by correction only if its own full residual fails. The 3548-to-3584 displacement-space peak differences and angular source checks are reported separately."
+}

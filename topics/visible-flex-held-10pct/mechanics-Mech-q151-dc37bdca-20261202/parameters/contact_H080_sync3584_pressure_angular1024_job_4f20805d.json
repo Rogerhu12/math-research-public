@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-sync-return310-measured3584-first-1024-source",
+  "script": "contact_H080_sync3584_pressure_angular1024_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_sync3584_pressure_angular1024_4f20805d.json",
+    "--plan-sha256",
+    "dbdf5e2140eecd92dc147cc5f0bdcff71de582e34de91a7d7db77029aeef3690",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "14000"
+  ]
+}
