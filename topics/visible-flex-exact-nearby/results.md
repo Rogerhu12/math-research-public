@@ -182,3 +182,13 @@
 - [R429. 可见精确整盘的固定宽度真平肩](results/R429-finite-flat-collar-on-the-visible-exact-polar-disk.md)：同R425截于r=.60，完整解析Darboux薄层接全K=0直母线至r=.83；4096全角盒付无焦、整嵌入与全点对.16法球，实际四分转支持差>.315。已选固定正层宽；第二极开放握区与完整闭合仍待。
 
 - [R430. 四重真握盘及浅壳统一小源域](results/R430-fourfold-gripped-disks-with-a-uniform-shallow-source-neighborhood.md)：Hu全模逆去二模border后给真正π/2对称平握内盘；discarded source有非零第四谐波响应，除浅坡平方后的精确方程使同一小源域贯穿零浅度。固定轮廓缩孔有统一物理形界；完整外Cauchy匹配及宏观闭合仍须另证。
+
+- [R431. 低频边中心的真实第二圆矩严格正号](results/R431-a-strict-second-circular-moment-at-the-low-frequency-face-center.md)：同R422(t,s)=(0,0)完整根/环/球极/重叠及真Q费用后cos4差>0.0000039461；全边、两矩同零及完整C仍待。
+
+- [R432. 旧二模整盘的斜可见性及.1812法球](results/R432-oblique-visibility-and-larger-normal-balls-on-the-same-exact-disk.md)：同R429真盘完整像四分转位移>.405，改进极尾矩阵估计给所有有序点对半径.1812；闭帽与跨帽点对仍待。
+
+- [R433. 严格有限幅四模脐极盘](results/R433-an-exact-macroscopic-fourfold-polar-disk-with-an-umbilic-pole.md)：同E3.4/f=.022/b=.121真period及整核/正规脐极点/平肩r=1.55，整像π/4斜位移>.3208、全点对.16球；小孔非轴迹为r⁴p cos4。
+
+- [R434. 有限真负领的三个独立腰条件](results/R434-three-independent-true-waist-conditions-on-a-finite-negative-collar.md)：原完整Gauss–Codazzi全模端图对u、M4、M8真局部满秩，16384角盒det严格非零；未证明邻域达到全腰零。
+
+- [R435. 同一有限幅精确整盘的真正开放握区](results/R435-a-macroscopic-exact-polar-disk-with-a-genuine-fixed-open-grip.md)：尺度一致孔外非线性响应、温和正套和全模Hu接缝/标量period给真平握；固定正圈解析缓冲保留原有限平肩，整像>.3208及全盘.16法球。仍须真实非凸闭肩、含新片法球和闭族定标。
