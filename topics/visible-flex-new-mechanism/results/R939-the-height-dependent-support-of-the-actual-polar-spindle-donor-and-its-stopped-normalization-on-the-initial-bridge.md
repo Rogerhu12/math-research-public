@@ -32,3 +32,19 @@ The first and second derivatives of the compact resealing switch then act on the
 ## Directed evaluation on the size-bounded initial sphere
 
 Run 47580418730, job 145863354145, enclosed 266,240 angular-height boxes and verified the two signed curvature pencils and the inner-offset flow on 29,756 of them. The test radius is exactly 356055/1000000. The height domain is [191880781896272533/144115188075855872, 3085957409862983/2251799813685248]; the number of unresolved boxes is 236,484. The full-circle passing intervals and every unresolved angular index are in the retained partition. Scientific wall time was 26.798230806000007 seconds. Artifact 15956824928 contains 25384 bytes with SHA-256 `59568e7fa59b49e8e96363364a4eaf3b30235f4da693fb138e056e86fc56349b`.
+
+## Coverage of the upper donor through its final stopped station
+
+Put \(m=g(s(z))^2\), \(c=\cos u\), and write \(F(x)=SxR(x^2)\). In the same normalizing coordinates the horizontal curve has components
+\[
+ A(z)c\,\frac{R(mc^2)}{R(m)},\qquad B(z)\sin u .
+\]
+The ratio absorbs the common factor \(g\) before differentiating in \(z\). This matters in the last four millimeters of the stopping clock, where separate numerator and denominator bounds on their second derivatives lose the cancellation. The angular maximizer still uses the stationarity and strict-concavity tests above. The stopped station, its two mirror radii, their literal end collars, the angular correction, and the outer radial gauge remain the physical ones.
+
+The coefficients of \(R\) are \(d_n/(2n+1)\). For its \(k\)-th derivative the positive tail after index \(N-1\) is bounded by replacing \(d_n\) by one. Beyond \(N\), consecutive terms of that upper series have ratio at most \(m(N+1)/(N+1-k)\). The actual argument interval is intersected with its known range \(m\ge0\) before evaluating the series. Strict interval lower bounds on \(R(m)\) justify division. Directed squaring of a real interval that straddles zero is intersected with the nonnegative half-line for the same reason.
+
+Run 47583017282 tested 945,936 children of the previously unresolved boxes. It passed 839,440 and localized the remaining 106,496 to the upper normalized station transition. Run 47583730077, job 145873835286, then passed each of its 212,992 new angular children and accounted for another 1,916,928 equivalent boxes by inheritance. The unresolved count is zero over the full circle and the exact height interval printed in the preceding section. The second run took 29.657586696 scientific seconds. Its source blob is `f8c35931b0e6ea0c0eb4ef1a5ae3b7e3a6367352` and artifact 15959717501 contains 10,303 bytes with SHA-256 `e7cb19a171b8a7a36899d323bb2daaa5d440f48d172deea3f54e41d86e73831a`.
+
+The completed adjacent bands start at height 1.035 and meet this upper transition at exactly the same rational endpoint. Together with the analytic upper hard disk this verifies both signed curvature inequalities at radius 0.356055 and the positive quadratic inner-offset flow all the way from height 1.035 to the upper pole. Reflecting gives the corresponding lower half. These results remain local to the stated parts of the fixed initial sphere. The central free bridge below height 1.035 still enters the global reach test.
+
+On the separate height interval [0.6,1.035], run 47583337401 first passed 72,802 of 543,744 boxes. On its outstanding cells, run 47584112365, job 145875040240, used the cofactor of the ambient differential to enclose the oriented transformed normal. It passed another 848,916 of 1,883,768 children; 291,208 equivalent children pass by inheritance and 1,034,852 remain unresolved. Scientific time was 154.1903077 seconds. Artifact 15959836958, 115,328 bytes, SHA-256 `e308d35bff5760e3f5fe483bbfd8f2cf9e27c273ac6ba4e19bc3822701fca16c`, contains the remaining indices. An unresolved interval is available for a sharper test and gives no curvature counterexample by itself.
