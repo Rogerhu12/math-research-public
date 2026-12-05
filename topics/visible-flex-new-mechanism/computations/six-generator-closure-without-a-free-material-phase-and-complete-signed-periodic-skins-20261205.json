@@ -127,5 +127,12 @@
     0.12
   ],
   "notes": "All coordinates are decimal real parameters. Numerical rank-conditioned six sites were selected before this run. Zero material phase throughout. Each resulting closed skin is a separate geometric carrier. Its metric has not been matched to any annulus.",
-  "source_git_blob": "f6bed330447a5064eb3834ac32b377f4f39de2a8"
+  "source_git_blob": "656d919f6030a7a68f514b31611b3a4b26b5bc89",
+  "first_run": {
+    "id": 47577186856,
+    "job": 145853112273,
+    "art": 15956369686,
+    "sha256": "1d1c164366f637f859a375c6a6894c2b32ea9b5a0b2688cf983dfc03850304b7",
+    "completed": "First interval rank and one spline were computed before an incorrect numpy axis stopped the physical load. The 173-byte legacy artifact contained no arrays or certificate. The corrected run checkpoints each directed block before handling field layouts."
+  }
 }
