@@ -1,0 +1,17 @@
+# Sub-ppm agreement of five annular areas on an independent quadrature and a focal obstruction in the polar-ball cut
+
+Five complete annular surfaces were rebuilt from the physical area roots of [47512733808](2026-12-05-47512733808-five-moving-spatial-sections-share-a-working-area-and-their-area-coordinates-expose-residual-shear.md). The two complete mirror arcs were moved and solved back to their original lengths. The calculation then varied the true support near several distinct high-curvature sites, solved the actual physical area again, and evaluated the previous free two-coordinate material registration on the resulting new surfaces. The area here is the area between the two marked hard circles.
+
+| Time | Independent area | Sampled full diameter | Maximum absolute principal curvature on geometry or material layouts | Maximum relative Gram error on second layout |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | 12.90156747936 | 3.5420 | 8.90818 | 0 |
+| .25 | 12.90157093567 | 3.5545 | 5.50385 | .939365 |
+| .50 | 12.90157481215 | 3.5670 | 4.38103 | 1.167001 |
+| .75 | 12.90157549166 | 3.5795 | 3.94809 | 1.021982 |
+| 1 | 12.90156975157 | 3.5920 | 3.50927 | .777722 |
+
+Each surface used a compact smooth maximum of its polar gauge and that of the horizontal slice of the polar ball. There were seven candidate combinations of physical precontraction and smoothing. The selected combination at all five times was zero precontraction and smoothing width $.008$. Solving a scalar physical mirror equation on each axis accounted for its actual slope and physical height. Off-mirror support perturbations then left these lengths fixed. A first area equation used 57 angles per quadrant and four Gauss points per radial cell. A second used 135 and six. The third full-circle rule in the table used 653 angles, a distinct offset and nine Gauss points per physical radial cell. The independently observed spread is $.00000801230$, or $.62104$ ppm of the common target $12.90157549161417$. The three quadratures do not enclose the continuous integration error.
+
+The maxima of the relative tensor error on the two held material layouts were $1.164305$ and $1.167000$. The two-jet evaluation at material points found a sharper initial bend than the geometric sampling in the original section-normal angle. The largest sampled positive ordered-ball depth was $.04056$ at $t=0$. Thus these size-constrained surfaces fail the required reach by a substantial margin. This is a failure of the selected spatial cut and finite repairs. The [continuous hard-collar construction](../results/R939-the-enlarged-round-receiver-and-its-moving-nonround-isometric-caps-preserve-both-hard-normal-orders-and-a-strict-diameter-budget.md) admits the stated diameters with the same hard pieces.
+
+Run [47514379388, job 145656525670](https://github.com/Rogerhu12/math-research-public/actions/runs/47514379388/job/145656525670) completed all five frames in 269.35 seconds. Trigger `d5b3f6ee245c055393d54636d4cc017e8fb6ad69`, source blob `96d6809eb0b4737f9cf9a549127c61cb9ff1abad`, input SHA-256 `35493fefb8d4f4e030502f5505df29ecad4cf4170a4d3c2f3fdd535294555891`. Artifact 15929939256 has 8,546,295 bytes and SHA-256 `5e8586dcf464b4e3983cdddff7d9b3f654a6d52331160a8d18f8e6ca3ebf41f4`. It records five complete shape and material definitions, the ten independent arrays of positions and both derivatives through second order, and the official summary with SHA-256 `bd151c98ceb821f8416b90a4e490a629caa35e0ab2cd628e5cbe588608b4b8b0`.
