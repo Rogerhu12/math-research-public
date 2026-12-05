@@ -87,6 +87,22 @@ def solve(frames,cfg,report,out,save):
             np.savez_compressed(out/f'moving-schur-solution-{number}.npz',x=x)
             save()
     report['recovered_matrix']=dict(shape=matrix.shape,nonzero=matrix.nnz,models=records)
+    report['independent_candidate_reads']=[]
+    benchmark=max(v['e'] for v in report['before'])
+    for item in report['models']:
+        with np.load(out/f"moving-schur-solution-{item['cycle']}.npz") as z:
+            direction=z['x']
+        for amp in cfg['moving_scales']:
+            x=amp*direction
+            vals=[f.read(x,cfg['radius']) for f in frames]
+            e=max(v['e'] for v in vals);k=max(v['k'] for v in vals)
+            test=dict(tag=item['tag'],scale=amp,e=e,k=k)
+            report['independent_candidate_reads'].append(test);save()
+            if e>=benchmark-1e-7 or k>cfg['verify_k']:continue
+            gaps=[f.read(x,cfg['radius'],True)['ball'] for f in frames if f.p is not None]
+            test['ball']=max(gaps);save()
+            if max(gaps)<=0:break
+    save();print('INDEPENDENT_FIXED_AND_MOVING_NESTED_TRIALS',json.dumps(report['independent_candidate_reads']),flush=True)
     save();print('RECOVERED_SCHUR_EXCHANGES',json.dumps(records),flush=True)
 
 
