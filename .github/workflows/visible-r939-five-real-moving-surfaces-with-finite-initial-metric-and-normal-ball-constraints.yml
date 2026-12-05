@@ -1,0 +1,116 @@
+name: Move all five real polar surfaces under both finite metric inequalities and normal constraints
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-five-real-moving-surfaces-with-finite-initial-metric-and-normal-ball-constraints.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-move-all-five-actual-polar-spheres-and-their-reference-by-finite-paired-schur-constraints.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  entire:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 240
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261205-move-all-five-actual-polar-spheres-and-their-reference-by-finite-paired-schur-constraints.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_move_the_complete_polar_reference_and_four_moving_support_bodies_through_finite_spatial_height_layers.py
+            /topics/visible-flex-new-mechanism/scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_a_registered_negative_shoulder_and_positive_spindle_as_one_closed_trial_position.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_both_complete_native_resolutions_of_the_larger_relief_waist_and_save_all_registered_shoulder_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r939_develop_two_genuinely_widened_negative_shoulders_and_join_them_to_the_same_polar_caps_by_one_complete_spatial_field.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_all_six_cartesian_derivatives_of_the_widened_shoulders_by_two_exact_periodic_integrals_in_original_material_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_the_entire_registered_annulus_and_both_polar_disks_through_three_genuinely_different_waists.py
+            /topics/visible-flex-new-mechanism/scripts/r939_develop_the_analytic_support_waist_and_bending_spherical_caps_and_read_all_original_material_derivatives_on_the_entire_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_native_negative_shoulders_and_complete_spherical_spindles_on_true_horizontal_normal_angle_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r939_vary_the_constant_height_support_and_both_material_coordinates_of_five_analytically_joined_polar_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_the_support_displacement_at_every_horizontal_normal_and_keep_every_radial_control_strictly_convex.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_five_convex_sectional_radius_fields_and_their_true_material_maps_to_the_induced_metric_of_the_first_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_preserve_the_rim_support_modes_and_control_the_true_narrow_axis_by_a_bounded_terminal_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_register_the_actual_positive_normal_angle_supports_by_the_arclength_of_each_spatial_level_without_moving_either_true_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_the_complete_polar_spheres_with_resolved_rim_modes_true_sectional_arclength_and_registered_gauss_area.py
+            /topics/visible-flex-new-mechanism/scripts/r939_close_the_actual_long_axis_of_a_horizontal_support_by_a_bounded_turn_and_restore_both_spatial_axis_profiles.py
+            /topics/visible-flex-new-mechanism/scripts/r939_register_a_complete_spatial_metric_to_a_fixed_induced_metric_by_positive_sparse_two_dimensional_spline_flows.py
+            /topics/visible-flex-new-mechanism/scripts/r939_advance_five_actual_polar_surfaces_with_two_controlled_physical_axes_and_positive_two_dimensional_material_maps.py
+            /topics/visible-flex-new-mechanism/scripts/r939_transport_the_true_sectional_metric_and_second_form_through_an_ordered_affine_deformation_of_physical_height.py
+            /topics/visible-flex-new-mechanism/scripts/r939_exchange_two_finite_loewner_metric_bounds_while_moving_all_five_full_polar_surfaces_in_physical_space.py
+            /topics/visible-flex-new-mechanism/scripts/r939_test_the_movably_registered_polar_rims_by_the_actual_reference_metric_and_short_chords_through_the_five_spatial_bodies.py
+            /topics/visible-flex-new-mechanism/computations/20261205-move-all-five-actual-polar-spheres-and-their-reference-by-finite-paired-schur-constraints.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the exact array and interpolation dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Restore all five final biaxial supports and their actual three-sweep material states
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/registered"
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
+          root=Path(os.environ['RUNNER_TEMP'])
+          for meta in cfg['restore']:
+              out=root/(str(meta['id'])+'.zip')
+              for delay in (0,2,5,9,18):
+                  time.sleep(delay)
+                  with out.open('wb') as dest:
+                      code=subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=dest)
+                  if code.returncode==0:break
+              with out.open('rb') as stream:
+                  assert out.stat().st_size==meta['bytes'] and hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(out) as handle:
+                  look={Path(a).name:a for a in handle.namelist()}
+                  for rec in meta['files']:
+                      data=handle.read(look[rec['name']]);assert ('bytes' not in rec or len(data)==rec['bytes']) and hashlib.sha256(data).hexdigest()==rec['sha256']
+                      (root/'registered'/rec.get('destination',rec['name'])).write_bytes(data)
+          PY
+      - name: Advance the actual five physical immersions by finite Schur exchange, measure donor distances and both normal orders
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=project/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='177fbee7e257c32dd37378132926b5f87606ff48'
+          for path,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              data=(project/path).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
+              compile(data,path,'exec')
+          s=project/c['source_script'];out=Path('result');out.mkdir()
+          sys.path.insert(0,str(s.parent));sys.argv=[str(s),str(cfg),str(Path(os.environ['RUNNER_TEMP'])/'registered'),str(out)]
+          start=time.perf_counter_ns();rec=dict(source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],run=os.environ['GITHUB_RUN_ID'])
+          try:
+              runpy.run_path(str(s),run_name='__main__');rec['status']='completed'
+          except BaseException as error:
+              rec.update(status='partial',error=repr(error));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-start
+              p=out/'summary.json'
+              if p.exists():rec['summary_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n');print('MOVING_REFERENCE_SECTIONS receipt',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: finite-reference-height-sections-and-five-actual-immersions-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 7
+          if-no-files-found: warn
