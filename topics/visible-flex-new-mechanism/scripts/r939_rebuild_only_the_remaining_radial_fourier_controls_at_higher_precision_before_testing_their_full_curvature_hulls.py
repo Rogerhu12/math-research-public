@@ -95,7 +95,7 @@ def corner(q,er,p,tables,n,ids):
         m=abs(part).max(axis=0)
         if int((m*deg[None,:,None]).sum(axis=(1,2)).max())*(T+2)>=1<<62:raise OverflowError('split Fourier dot')
         med=(part*deg[None,None,:,None]).reshape(-1,2*k)@tables[p][:,taps]
-        meds.append(med.reshape(len(vec),3,len(taps)).transpose(0,2,1)/(Q*T))
+        meds.append(med.reshape(len(vec),3,len(taps)).transpose(0,2,1)/float(Q*T))
     y=meds[0]*SPLIT+meds[1]
     m=abs(vec).max(axis=0);ee=er.transpose(1,0,2)
     # No frequency-weighted integer sum is evaluated before checking its range.
@@ -103,7 +103,7 @@ def corner(q,er,p,tables,n,ids):
     if np.max(m+ee)*float(dc.max())*2*k>=2**62:
         m=m.astype(float);ee=ee.astype(float)
     error=(ee*deg[None,:,None]).sum(axis=(1,2))/Q
-    error+=2*((m+ee)*deg[None,:,None]).sum(axis=(1,2))/(Q*T)
+    error+=2*((m+ee)*deg[None,:,None]).sum(axis=(1,2))/float(Q*T)
     deriv=((m+ee)*dc[None,:,None]).sum(axis=(1,2))/Q
     assert np.max(deriv)<1e8 and max(abs(meds[0]*SPLIT).max(),abs(meds[1]).max())<2000
     w=c.up(np.pi/n+2e-15);error=c.up((error+.5*w*w*deriv)*1.0000000000001+5e-12)
