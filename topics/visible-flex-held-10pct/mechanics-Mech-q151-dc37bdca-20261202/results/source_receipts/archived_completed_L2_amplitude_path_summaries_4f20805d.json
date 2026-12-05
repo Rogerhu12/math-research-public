@@ -260,7 +260,10 @@
         {
           "point": "points/H150_h010-a0-i01/point_result.json",
           "bytes": 7707,
-          "git_blob": "22ea74bb7585b45dbe0b4f70e4dbdc9af6c13174",
+          "body_git_blob": "22ea74bb7585b45dbe0b4f70e4dbdc9af6c13174",
+          "path_mode": "120000",
+          "path_git_blob": "806e6f7f63a51aa422c5584ab971a0346d3236d5",
+          "path_bytes": 136,
           "sha256": "a0bbf29b823ab324416e3520f1716f3d19833a6722a6b96236964bfe41286568",
           "x_sha256": "aaf28212d8518d144fcf0b1e69c723f713201cecfb6b326a42dbf4c51e24516c"
         },
