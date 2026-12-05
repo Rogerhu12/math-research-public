@@ -1,0 +1,150 @@
+name: Enlarged bf5e cone constrained actual returns
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-199e704e-bf5e-cone.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  S: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+  D: topics/visible-flex-larger-amplitude/computations
+  C: controls/1/keep-shared-cap/joint-full72-axis-return-cap.json
+  J: controls/1/keep-shared-shoulder/joint-full72-axis-return.json
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  feasible:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: python -m pip install numpy scipy clarabel
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47554927281'
+        artifact-ids: '15947301504'
+        merge-multiple: true
+        path: controls
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47554927281'
+        artifact-ids: '15947641902'
+        merge-multiple: true
+        path: shoulder
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47557976540'
+        artifact-ids: '15949215167'
+        merge-multiple: true
+        path: prior
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47557976540'
+        artifact-ids: '15947989362'
+        merge-multiple: true
+        path: spatial
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47557976540'
+        pattern: bf5e-joint-col-*-47557976540
+        merge-multiple: true
+        path: cap-columns
+    - run: |
+        node --max-old-space-size=2200 "$D/199e704e_construction_bf5e_cone.cjs" "$S" "$C" shoulder/shoulder-1/edge.json prior/model.json cone-rows.json
+        python -u "$D/199e704e_construction_bf5e_cone_fit.py" .
+        for variant in strict balanced gain; do
+          for f in 1 0.5 0.25 0.125 0.0625 0.03125 0.015625 0.0078125; do
+            folder="repair-plan/$variant/$f"
+            python "$S/materialize_common_shape_step.py" --raw "$S/parameters/keep-shared-cap/raw-100.json" --shared "$J" --cap "$C" --model "repair-plan/$variant/model.json" --candidate 0 --fraction "$f" --out "$folder"
+            if node "$D/199e704e_construction_bf5e_cone.cjs" "$S" "$folder/keep-shared-cap/joint-full72-axis-return-cap.json" shoulder/shoulder-1/edge.json check "$folder/nonlinear-cone.json"; then
+              cp -R "$folder" "repair-plan/$variant/selected"
+              echo "$f" >"repair-plan/$variant/selected/fraction"
+              cat "$folder/nonlinear-cone.json"
+              break
+            fi
+          done
+          test -f "repair-plan/$variant/selected/nonlinear-cone.json"
+        done
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: bf5e-cone-feasible-${{ github.run_id }}
+        path: |
+          repair-plan
+          cone-rows.json
+  actual:
+    needs: feasible
+    runs-on: ubuntu-24.04
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [cap,shoulder]
+        variant: [strict,balanced,gain]
+    env:
+      V: ${{ matrix.variant }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-larger-amplitude/computations
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47554927281'
+        artifact-ids: '15947242080'
+        merge-multiple: true
+        path: cap
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47554927281'
+        artifact-ids: '15947641902'
+        merge-multiple: true
+        path: shoulder
+    - uses: actions/download-artifact@v4
+      with:
+        name: bf5e-cone-feasible-${{ github.run_id }}
+        path: packed
+    - run: mkdir -p actual
+    - if: matrix.side == 'shoulder'
+      run: |
+        common=(--support "$S/parameters/keep-shared-shoulder/equator-support.json" --raw "$S/parameters/keep-shared-cap/raw-100.json" --fixed "$S/parameters/keep-shoulder/fixed-target.json" --physical "$S/parameters/keep-shoulder/physical.json" --joint "packed/repair-plan/$V/selected/keep-shared-shoulder/joint-full72-axis-return.json")
+        node --max-old-space-size=4900 "$S/shared_raw_shoulder.cjs" "${common[@]}" --order 48 --radial 290 --equator free --linear-solver structured --radial-rule lobatto6 --rays 1024 --sub 6 --warm-field shoulder/shoulder-1/field.json --field actual/field.json --checkpoint actual/checkpoint.json --edge-jets actual/edge.json --out actual/audit.json
+        field=$(sha256sum actual/field.json | cut -d' ' -f1)
+        node --max-old-space-size=4900 "$S/read_analytic_shoulder_terminal_jets.cjs" "${common[@]}" --field actual/field.json --field-sha256 "$field" --rays 1024 --step .0005 --sub 6 --out actual/direct.json --jets-out actual/direct-jets.json
+    - if: matrix.side == 'cap'
+      run: npm install --prefix "$RUNNER_TEMP/bfdeno" deno@2.9.6
+    - if: matrix.side == 'cap'
+      continue-on-error: true
+      run: "$RUNNER_TEMP/bfdeno/node_modules/deno/deno run --allow-all --v8-flags=--max-old-space-size=4900 $D/199e704e_construction_bf5e_cap_reseed.cjs $S packed/repair-plan/$V/selected/keep-shared-cap/joint-full72-axis-return-cap.json cap/cap-1/quintic.json actual"
+    - if: matrix.side == 'cap'
+      run: |
+        test -s actual/cartesian.json
+        node "$D/199e704e_construction_bf5e_true_gradient.cjs" "$S" actual "packed/repair-plan/$V/selected/keep-shared-cap/joint-full72-axis-return-cap.json" | tee actual/direct-gram.json
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: bf5e-cone-actual-${{ matrix.side }}-${{ matrix.variant }}-${{ github.run_id }}
+        path: actual
