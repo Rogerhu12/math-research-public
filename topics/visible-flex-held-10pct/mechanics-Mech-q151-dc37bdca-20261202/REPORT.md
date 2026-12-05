@@ -644,12 +644,12 @@ K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN
 
 同为90°、.00218 mm，周向从M9加至M11后，旧鞍、中间场、井在780个新增方向上的余力均超过原驻点门槛。在旧井的同一幅值8.052866 mm重新松弛，M9→M11总能差.877%，膜能差15.01%，中／外／内绝峰差15.49%／4.96%／2.51%。M11两实截面在幅7.571155–8.052866 mm夹住由负转正的幅反力，本级井鞍能差仍待两根。[相邻周向空间的实场](results/runs/47517057903/extension-1-a90-read-original-M11-material-force-sections-and-matrix-checkpoints/output/M11_original_pair_and_checkpoint_readback.json)
 
-90°和45°各从本方位的负反力中间场向两侧连续校正，分别接到一对实际井、鞍。下表按鞍／井排列。$R$ 为鞍减井势差占同厚规定等距族弯垒的比值。
+90°和45°各从本方位的负反力中间场向两侧连续校正，分别接到一对实际井、鞍。下表按鞍／井排列。将鞍减井势差除以同厚规定等距族的峰值弯能（90°），得到全族占比 $R$。以本角规定弯能为分母的占比另列。两列均按“占比，$\mathrm dR/\mathrm d\ln h$”给出，导数对应各自的分母。[规定等距族各角弯能](results/runs/46709564962/phase-fine/direct_q151_n512_g4.json)
 
-| 方位、壁厚/mm | 幅值/mm | 径向刚度/µN·mm⁻¹ | 鞍减井/J | $R$ | $\mathrm dR/\mathrm d\ln h$ |
+| 方位、壁厚/mm | 幅值/mm | 径向刚度/µN·mm⁻¹ | 鞍减井/J | 全族峰值归一 | 本角弯能归一 |
 |---|---:|---:|---:|---:|---:|
-| [90°，.00218](results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) | 6.99249／8.05287 | −.20474／+.29751 | 4.44863×10⁻¹¹ | .54964% | −.22287 |
-| [45°，.00285](results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) | 6.60627／8.07642 | −.31214／+.49876 | 1.35542×10⁻¹⁰ | 1.33434% | −.30531 |
+| [90°，.00218](results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json) | 6.99249／8.05287 | −.20474／+.29751 | 4.44863×10⁻¹¹ | .54964%，−.22287 | .54964%，−.22287 |
+| [45°，.00285](results/source_receipts/a45_h00285_connected_well_saddle_and_barrier_4f20805d.json) | 6.60627／8.07642 | −.31214／+.49876 | 1.35542×10⁻¹⁰ | .74948%，−.17149 | 1.33434%，−.30531 |
 
 两处定幅截面均正定，局部减薄均使 $R$ 上升。60°、.001909 mm，保持原弦系数.1682177821的仿射支接得受限近满幅井，$C=8.594315$ mm，径向刚度+.88497 μN/mm。固定$C,S$的3736维截面正定；第3745个弦方向在自然度量下的独立分量尚未辨清，解除弦约束后的局部稳定性与本厚势垒待测。[定厚仿射支与两源切线](results/source_receipts/a60_actual_connected_minimum_with_original_chord_4f20805d.json) · [60°三截面](results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json)
 
