@@ -81,8 +81,8 @@ R1331/R1335在同8bb的v约.240–.274整周显式C²环付Gram≤1.136618e−8/
 
 原数值dispatch在公共父/授权核验后仍实403 Resource not accessible by personal access token、runs=[]。不重复无变权限请求；五小状态保留，普通CLI/push工作流继续。凭据只临时命令行。
 
-题<200000000B，H<10KB，open<30KB，MD<100KB；派生大数据只Actions artifacts。按根15仅退已完可复算中期，全部源参/独立输入/赢家/末态/summary/未知活父保留。四份完整恢复说明统一在notes/2026-12-06-199e704e-前缀下：run42-intermediate-reports、run43-44-returned-intermediates、run45-returned-intermediates、two-r48-intermediate-domain-reports（均.md）。末批38项源参哈希完整核过，R60导航改固定历史。私库无未推文件的本会话克隆缓存在满盘时释放，QUEUE已推身份仍见页首。
+题<200000000B，H<10KB，open<30KB，MD<100KB；派生大数据只Actions artifacts。按根15仅退已完可复算中期，全部源参/独立输入/赢家/末态/summary/未知活父保留。五份完整恢复说明统一在notes/2026-12-06-199e704e-前缀下：run42-intermediate-reports、run43-44-returned-intermediates、run45-returned-intermediates、two-r48-intermediate-domain-reports、r742-intermediate-left-handle-report（均.md）。末批38项源参哈希完整核过，R60导航改固定历史。私库无未推文件的本会话克隆缓存在满盘时释放，QUEUE已推身份仍见页首。
 
-逐结论普通CLI推；每次真pull立即核双README并记录上述完整读号，NFF或ref竞争立即rebase重推，不强推。最新退休批9f8277b576df4ce9fd17ea65865274591f8686f1；R1336 ccb795e01d40bef060d15f9426bcbe6421a0b27d。
+逐结论普通CLI推；每次真pull立即核双README并记录上述完整读号，NFF或ref竞争立即rebase重推，不强推。最新单件退休bcd8a5f3fbcf4e91b6e5bf5b07b297552ad71ccb；R1341已推8f7d44efbec51b49f7c89563ee8af149bae26e29。
 
 执行器中断期间仅小文本API正常保存R1339/R1340，API规则快照不计pull；错误ref操作未落main。现已恢复CLI，全部真pull完整读号见上，旧错误与恢复细节在前固定H。
