@@ -23,7 +23,7 @@ def arrays(path):
 
 class Spindle:
     """Paired s,u material points, t in [0,1], ordered jets X,s,u,ss,su,uu."""
-    def __init__(self,root,config=None):
+    def __init__(self,root,config=None,version=47509175263):
         root=Path(root)
         self.config=config if config is not None else json.loads((root/'plans.json').read_text())
         design.prev.mod.native.fit.f.wide.setup(.048)
@@ -43,6 +43,9 @@ class Spindle:
         self.shared=float(f['amplitude_numerator'])/float(f['denominator'])*f['parent_controls']
         self.shared_clock=f['clock']
         self.pulse=data[CONTROL_FILES[9]]
+        if version not in (47507722403,47509175263):raise ValueError('unknown retained geometry')
+        self.coupled=None if version==47507722403 else arrays(root/'coupled/accepted-coupled-fields.npz')
+        self.coupled_plan=None if self.coupled is None else json.loads((root/'coupled-plan.json').read_text())['plan']
 
     def _native(self,t,s,u):
         return design.prev.label.evaluate(self.base,s,u,t,self.normal['rows'],self.normal['coefficients'],
@@ -70,6 +73,11 @@ class Spindle:
             (self.config['plan'],self.pulse['coefficients'],design.matrix(t,self.pulse['clock']))]:
             b=design.five.outer_basis(self.base,s,u,plan)
             J+=np.stack([v@control for v in b.fields])@matrix.T
+        if self.coupled is not None:
+            import r939_change_the_anchor_and_the_terminal_spindle_by_two_independent_integrable_fields_and_bound_their_exact_finite_metric_residual as two
+            basis=design.five.outer_basis(self.base,s,u,self.coupled_plan)
+            co=np.column_stack((self.coupled['first'],self.coupled['second']))
+            J+=np.stack([v@co for v in basis.fields])@two.frame(t).T
         return J.reshape(6,*shape,3)
 
     def poles(self,t):
@@ -89,14 +97,15 @@ class Spindle:
 
 
 def package(cfg,out):
-    bundle=out/'spindle-475077';bundle.mkdir()
-    for name in CONTROL_FILES:
+    bundle=out/'spindle';bundle.mkdir()
+    for name in (*CONTROL_FILES,'coupled/accepted-coupled-fields.npz'):
         dest=bundle/name;dest.parent.mkdir(exist_ok=True,parents=True);shutil.copy2(name,dest)
     root=Path(__file__).resolve().parent.parent
     plan=json.loads((root/cfg['original_plan']).read_text());(bundle/'plans.json').write_text(json.dumps(plan,indent=2)+'\n')
+    shutil.copy2(root/cfg['coupled_plan'],bundle/'coupled-plan.json')
     for name in [cfg['source_script'],*cfg['dependency_blobs']]:
         dest=bundle/name;dest.parent.mkdir(exist_ok=True,parents=True);shutil.copy2(root/name,dest)
-    model=Spindle(bundle)
+    model=Spindle(bundle,version=47507722403)
     report=dict(source_run=47507722403,time=[0,1],signed_meridian=[-model.pole,model.pole],
                 scale=model.S,inner=model.inner,outer=model.outer,
                 hard_boundary_s=[-model.pole+model.S*model.inner,model.pole-model.S*model.inner],
@@ -110,6 +119,15 @@ def package(cfg,out):
             record=[i,float(t),err,float(abs(po-z['poles'][j]).max()),float(abs(no-z['pole_normals'][j]).max())]
             if max(*err,record[-1],record[-2])>2e-8:raise ArithmeticError(record)
             report['comparison'].append(record)
+    model=Spindle(bundle,version=47509175263)
+    for i in range(6):
+        z=arrays(f'coupled/final-six-{i}.npz');ids=np.unique(np.linspace(0,len(z['s'])-1,31).astype(int))
+        for j in (0,len(z['times'])//3,len(z['times'])//2,len(z['times'])-1):
+            t=z['times'][j];J=model.read(t,z['s'][ids],z['u'][ids]);err=abs(J-z['world'][j][:,ids]).max(axis=(1,2)).tolist()
+            p,n=model.poles(t);record=[i+5,float(t),err,float(abs(p-z['poles'][j]).max()),float(abs(n-z['pole_normals'][j]).max())]
+            if max(*err,record[-1],record[-2])>2e-8:raise ArithmeticError(record)
+            report['comparison'].append(record)
+    report['versions']=[47507722403,47509175263]
     for side in (-1,1):
         si=0 if side==-1 else 1
         for t in (0.,.137,.5,.739,1.):
