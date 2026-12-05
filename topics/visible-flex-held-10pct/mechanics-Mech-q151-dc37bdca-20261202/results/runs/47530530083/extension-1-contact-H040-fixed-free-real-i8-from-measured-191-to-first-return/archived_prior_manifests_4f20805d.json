@@ -1,0 +1,8 @@
+{
+  "source_commit": "f3210bf98d99ed1a0acb2b630f5d02aa7722cc07",
+  "retained_current_manifest": "results/runs/47530530083/extension-1-contact-H040-fixed-free-real-i8-from-measured-191-to-first-return/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1854,
+  "tracked_directory_before_bytes": 199430070,
+  "registry_sha256": "523ea04956d1a3cd6667fba2edb47127a36221220195bdb9ebc9d2aad0f985bd"
+}
