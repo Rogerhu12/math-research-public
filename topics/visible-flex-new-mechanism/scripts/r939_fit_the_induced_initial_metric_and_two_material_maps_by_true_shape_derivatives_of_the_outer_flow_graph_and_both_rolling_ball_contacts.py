@@ -87,7 +87,7 @@ class Frame:
             for indices,sign in ((ii,-1),(jj,1)):
                 index=indices%count;use=index<len(X);ik=index[use];raw=dX[ik].copy()
                 if sign==-1:raw+=sg*r*dN[ik]
-                raw[:,:, :]*=np.where(indices[use]>=count,-1.,1.)[:,None,None]**np.array([0.,0.,1.])[None,:,None]
+                raw[indices[use]>=count,2,:]*=-1.
                 J[use]+=sign*raw
             cv.append(-np.einsum('ni,nij->nj',e,J));rhs.append(v)
         return H,D,K,contacts,np.vstack(cv),np.concatenate(rhs)
@@ -101,7 +101,7 @@ def fit(frames,material):
     def add(parts,limit,slack,weight=1.):
         n=len(next(iter(parts.values())))
         places=[sparse.csr_matrix(parts[j]) if j in parts else sparse.csr_matrix((n,size)) for j in range(nf)]
-        C=np.zeros((n,4))
+        C=np.zeros((n,3))
         if slack>=0:C[:,slack]=-1.
         rows.append(sparse.hstack([weight*p for p in places]+[sparse.csr_matrix(C)],format='csr'))
         rhs.append(weight*np.broadcast_to(limit,(n,)))
@@ -132,7 +132,7 @@ def fit(frames,material):
     for f in frames:
         co=f.coef();bb=f.var.bounds-co[:ns,None];bounds.extend(bb.tolist())
         bounds.extend([(-.006,.006)]*(size-ns))
-    sol=linprog(np.r_[np.zeros(tot),1.,.25,.75,.0001],A_ub=sparse.vstack(rows),b_ub=np.concatenate(rhs),
-                bounds=bounds+[(0.,None)]*4,method='highs-ipm')
+    sol=linprog(np.r_[np.zeros(tot),1.,.25,.75],A_ub=sparse.vstack(rows),b_ub=np.concatenate(rhs),
+                bounds=bounds+[(0.,None)]*3,method='highs-ipm')
     if not sol.success:raise ArithmeticError(sol.message)
     return sol.x[:tot].reshape(nf,size),sol.x[tot:].tolist()
