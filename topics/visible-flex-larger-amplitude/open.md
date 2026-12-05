@@ -12,7 +12,7 @@
 
 [R1329](results/R1329-a-compulsory-bend-and-a-constructive-gram-correction-at-the-rolled-axes.md)付真卷轴必要二形尺度和显式三积分；首步在常用宽度实际变坏，四交汇点与全肩仍缺。同号两卷的负K/Gauss绕数约束促使改新增横卷的物理符号；[R1330](results/R1330-an-opposite-transverse-roll-with-a-certified-thick-one-ppm-collar.md)已在同一目标A/R/49b7及原帽上另付反号实体全管，仍保两完整材料领1ppm。主肩尚未精确，改符号并非存在证明。
 
-Fermi真实run47554027824已完成9射线两档，s=.25时j的半宽相对约1.4356%，说明当前物面的测地分离明显依角，不能只改轴对称r就精确；这不是任意图的C⁰误差下界。母体原肩全步真实G+.018651（6.22%）而内F约8.6e−13，端M/N及全六jet仍失配；帽后继47553996296已恢复原方程正支。继续在已获G上校正整个共同接缝。
+Fermi真实run47554027824已完成9射线两档，s=.25时j的半宽相对约1.4356%，说明当前物面的测地分离明显依角，不能只改轴对称r就精确；这不是任意图的C⁰误差下界。[R1334](results/R1334-two-coupled-original-returns-on-the-enlarged-bf5e-mother.md)在真实K48 Lobatto将G推到.320334764、原49端峰下降，626帽≤1.75e−7且12帽端差全降；六肩物理端差反而全增。继续18组物理接口联合校正；内r改目标的较大G方向独立冻结，不能混为固定8cbc精化。
 
 ## 规则与完整历史
 

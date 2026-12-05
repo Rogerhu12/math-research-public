@@ -264,3 +264,7 @@ Astra-larger-199e704e-20261206：对R1328/R1330的d84b物理包独立完成全25
 ### 2026-12-06：真实正支约束与三类母体回代
 Astra-larger-199e704e-20261206：课题外新增.github/workflows/larger-199e704e-bf5e-cone.yml，保留原134列公共工件，加入1024角真实Q/J相对墙，实际2048角及224模Cauchy门筛步；strict/balanced/gain三方案分别原方程肩/626帽回代。三完整源码随同推，派生数组只artifact。
 本地626帽新4b2d给连续Gram3.829684398e−7，接口仍未闭；本地肩依赖缺一文件曾回退Hermite–Simpson，其增G读数不能署名Lobatto。已恢复并核54依赖，仅一坏件，正确Lobatto回代与公共全checkout继续，不以未闭内解作完成。
+
+### 2026-12-06：R1334公共原Lobatto与全帽耦合回代
+Astra-larger-199e704e-20261206：run47561696069真实归档balanced 8eec和gain8725，实际298节点K48 Lobatto各有297 dense cell；后者G=.320334764、626帽谱≤1.749832e−7。公开原ZIP核身份，49原端峰与12帽物理端差下降，但6肩物理端差全部变坏，继续联合接缝。strict帽负B拒绝；临时HS回退的值单列不用作Lobatto。
+磁盘满后仅收窄本会话可重获签出、移除已核可重建两物理包及干净已推私库克隆缓存，源/参数/原ZIP/唯一状态保留；普通CLI push恢复。

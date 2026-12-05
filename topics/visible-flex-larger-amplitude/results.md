@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1334](results/R1334-two-coupled-original-returns-on-the-enlarged-bf5e-mother.md)**：原K48 Lobatto肩/626帽在公开8725共用新曲线实回，G=.320334764、49原端峰下降，两帽端与全域谱1.75e−7改善；六肩几何接口反而全增，闭接缝与宏20%未付。原run/工件/精确字段身份齐备，strict负支拒绝。
+
 - **[R1333](results/R1333-the-da28-core-preserves-a-sixty-five-ppm-whole-area-excess.md)**：R1328/R1330真实da28 core独立全256角积分给全闭半面积>8.612849928819，对同8bb及任意材料图误差>65.62ppm；包括同物面的68c材料后继。与R1332共同要求实际改变主肩空间，不能用纯重参数完成。
 
 - **[R1332](results/R1332-the-total-area-of-the-0280-core-excludes-one-ppm-for-every-material-map.md)**：0280固定主肩加任意保持原界圈的极帽，整闭面面积有向下界给任意材料图相对Gram>67.53ppm；包括R1324及其仅横卷反号体，不覆盖不同的da28 core。目标/全256角严格积分源及16段精确回执齐备。
