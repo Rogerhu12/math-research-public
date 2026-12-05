@@ -6661,6 +6661,14 @@
       "producer_script": "contact_H080_return310_2048_measured_seven_control_realization_4f20805d.py"
     },
     {
+      "path": "results/runs/47548385341/extension-1-H060-half0-actual-exterior-peak-and-36-source-midpoints/run.json",
+      "bytes": 1848,
+      "sha256": "d4c39325d30e0533da54dfe6d9ee7137d4005f8d5cdbadd5a5b35b4b03934731",
+      "git_blob": "b0a01196c715bc13fffebd6efc04d5d3d736c184",
+      "source_commit": "c4edcbdb3318ffeab1d1ffa99cc8afd0b46ce767",
+      "producer_script": "amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py"
+    },
+    {
       "path": "results/runs/47548385341/extension-1-contact-H060-fixed80-4197-actual-second-trial-group-from-accepted-7a7edd/run.json",
       "bytes": 2114,
       "sha256": "85c3a7080c1ee1c38e240805738497736b4693db99ac28494c861fe53537a9a4",
