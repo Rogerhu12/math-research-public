@@ -194,8 +194,10 @@ def main(args,cfg):
                         np.minimum.at(low,indices,h.l[keep]);np.maximum.at(high,indices,h.h[keep])
                         np.add.at(count,indices,1)
         summary['processed_cells']+=wide.count;summary['ring_enclosure'].append([float(wide.grid[i]),float(wide.grid[i+1]),zlo,zhi])
+        if i in (0,len(wide.grid)-2):
+            summary.setdefault('two_true_grid_boundaries',[]).append([endlo,endhi])
         write()
-    if np.any(count==0) or not (summary['ring_enclosure'][0][3]<ze[0] and summary['ring_enclosure'][-1][2]>ze[-1]):
+    if np.any(count==0) or not (summary['two_true_grid_boundaries'][0][1]<ze[0] and summary['two_true_grid_boundaries'][1][0]>ze[-1]):
         raise ArithmeticError('Source does not enclose both ends of all requested physical cuts')
     f=args.out/'directed-native-center-support.npz';np.savez_compressed(f,z_edges=ze,lower=low,upper=high,count=count)
     summary.update(status='complete',native_file=digest(f),positive_height_speed=min_speed,
