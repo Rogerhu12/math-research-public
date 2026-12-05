@@ -8,7 +8,9 @@ import r939_move_material_points_inside_the_polar_shell_by_a_spatial_displacemen
 
 class Flow(generic.Displacement):
     def __init__(self,theta,tilt,cap,op):
-        self.r=old.Shear(theta,cap,op);self.cap=cap;self.op=op
+        self.r=old.Shear(theta,cap,dict(op,lower=.095));self.cap=cap;self.op=op
+        self.r.low=op['lower']
+        if op['top']-self.r.low<.15:raise ValueError('The upper and lower field supports overlap incorrectly')
         self.r.high=op['top'];self.n=self.r.n
         self.e=np.r_[np.cos(tilt)*self.r.e[:2],np.sin(tilt)]
         self.size=self.r.size-1
