@@ -574,6 +574,9 @@ def main():
             distributed_step=np.r_[np.zeros(len(definition['orders'])),weighted['actual_shape_and_label_direction']]
             group['strain']=decomposition
             group['normal_fit']=normal_fit
+            for index,layout in enumerate(model):
+                weighted['physical_hard_gate_'+str(index)]=layout.bank.normal.gate_values
+                weighted['ungated_normal_fit_error_'+str(index)]=layout.bank.normal.ungated_normal_error
             group['strain_fields']=write_obj('distributed-whole-strain-'+str(ib)+'.npz',**weighted)
         doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],strain=decomposition,initial=[z['rec'] for z in read]));record()
         orders=definition['orders']
