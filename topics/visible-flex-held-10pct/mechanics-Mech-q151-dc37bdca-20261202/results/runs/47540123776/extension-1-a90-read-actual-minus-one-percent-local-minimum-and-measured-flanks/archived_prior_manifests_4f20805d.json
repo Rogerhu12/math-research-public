@@ -1,0 +1,8 @@
+{
+  "source_commit": "e15d49487b61b5bab8a677d5aa7211d6779dfd4d",
+  "retained_current_manifest": "results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2192,
+  "tracked_directory_before_bytes": 198658924,
+  "registry_sha256": "6170318f990e86266642abf4953002b160dc2bb6df84dff9dc94f8bd70b6e046"
+}
