@@ -1,4 +1,4 @@
-"""Restore archived run-manifest bodies exactly from their immutable Git commits."""
+"""Restore original run manifests and completed optimizer records from immutable Git commits."""
 from collections import defaultdict
 import hashlib
 import json
@@ -10,19 +10,28 @@ def git(root, *args):
 
 def main():
     task = Path(__file__).resolve().parents[1]
-    registry = task/"results/source_receipts/archived_run_manifest_bodies_4f20805d.json"
-    if not registry.exists():
-        print("No additional archived run manifests to restore.")
-        return
-    data = json.loads(registry.read_bytes())
-    if data["schema"] != "q151-exact-git-manifest-recovery-v1" or data["owner_session"] != "Mech-q151-4f20805d-20261202":
-        raise ValueError("Different recovery owner")
+    receipts = task / "results" / "source_receipts"
+    catalogs = (
+        ("archived_run_manifest_bodies_4f20805d.json", "q151-exact-git-manifest-recovery-v1", "run.json"),
+        ("archived_completed_progress_bodies_4f20805d.json", "q151-exact-git-progress-recovery-v1", "progress.json"),
+    )
+    records = []
+    for filename, schema, member in catalogs:
+        registry = receipts / filename
+        if not registry.exists():
+            continue
+        data = json.loads(registry.read_bytes())
+        if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
+            raise ValueError("Different recovery schema or owner")
+        for item in data["files"]:
+            source = data["source_commit"] if member == "progress.json" else item["source_commit"]
+            records.append((source, item, member))
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
     relative = task.relative_to(root).as_posix()
     pending = defaultdict(list)
-    def verify(item):
+    def verify(item, member):
         name = Path(item["path"])
-        if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or name.name != "run.json":
+        if name.is_absolute() or ".." in name.parts or not item["path"].startswith("results/runs/") or name.name != member:
             raise ValueError("Out-of-scope recovery path")
         path = task/name
         if not path.exists():
@@ -30,12 +39,13 @@ def main():
         raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
         if len(raw) != item["bytes"] or hashlib.sha256(raw).hexdigest() != item["sha256"] or blob != item["git_blob"]:
-            raise ValueError("Existing local manifest is not the archived original: " + item["path"])
+            raise ValueError("Existing local body differs from the archived original: " + item["path"])
         return True
-    for item in data["files"]:
-        if not verify(item):
-            pending[item["source_commit"]].append(item)
+    for source, item, member in records:
+        if not verify(item, member):
+            pending[source].append((item, member))
     restored = 0
+    restored_progress = 0
     for source, items in pending.items():
         if len(source) != 40 or any(c not in "0123456789abcdef" for c in source):
             raise ValueError("Invalid immutable source commit")
@@ -43,14 +53,16 @@ def main():
                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if probe.returncode:
             subprocess.check_call(["git", "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", source], cwd=root)
-        paths = [relative+"/"+item["path"] for item in items]
+        paths = [relative+"/"+item["path"] for item, _ in items]
         subprocess.check_call(["git", "restore", "--source="+source, "--worktree", "--", *paths], cwd=root)
-        for item in items:
-            if not verify(item):
+        for item, member in items:
+            if not verify(item, member):
                 raise ValueError("Restoration did not produce the original body")
         restored += len(items)
-    print(json.dumps(dict(restored_original_manifest_bodies=restored,
-                          verified_registered_bodies=len(data["files"]), numerical_recomputations=0)))
+        restored_progress += sum(member == "progress.json" for _, member in items)
+    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress,
+                          restored_original_progress_bodies=restored_progress,
+                          verified_registered_bodies=len(records), numerical_recomputations=0)))
 
 if __name__ == "__main__":
     main()
