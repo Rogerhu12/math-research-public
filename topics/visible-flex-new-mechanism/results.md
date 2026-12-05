@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [两种真实上帽刚转后的整面积与穿球实测](results/R939-two-rigid-yaws-of-the-true-upper-spindle-give-twenty-area-matched-wide-trials-and-produce-new-signed-ball-violations.md) 二十张完整外表工作面积都有根，独立积分最大差 .005123。初态整体直径严格界继续成立，终态两种旋转均出现穿球。
+
 - [全连续初态直径小于2.98，真实强弱镜弧长严格不同](results/R939-the-enlarged-wide-rolling-sphere-has-an-initial-diameter-below-2-point-98-and-its-two-initial-material-mirror-arcs-have-different-lengths.md) 第三个扩大极帽族有向证明 $D_0\le2.97908560508$。二十六时刻的五十二条完整自由镜线满足一个方向的曲率界。初态两条硬端之间的实际镜弧长相差 $>.04$，排除该双镜固定族按原双口标志实现同一精确度量。
 
 - [Eight later wide surfaces after joint physical and material changes](results/R939-changing-the-positive-horizontal-sections-and-both-material-labels-repairs-the-sampled-ball-contacts-of-eight-later-wide-surfaces.md) All eight independent two-sided ball clouds pass. The worst refined center curvature is −2.21909. The terminal area ratio decreased to 1.020086 and its largest relative eigenvalue to 2.370648.
