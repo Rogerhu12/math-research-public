@@ -57,3 +57,5 @@
 2026-12-06（Asia/Taipei；2026-12-05 20:25:55 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1157 原 $B_n=[z^{6n}]S/[z^{6n}]H_3$ 全部非零；两种约化的门落在同一约分后分子。保底权积的对数为 $(6+o(1))N\log N$，whole 失败再付同阶权积。尚缺该同一分子的严格高度节省。 根已完整核查；终端离线时经API逐条提交，保最后真实pull读点及expected-head保护，不将API读数记作pull。
 
 2026-12-06（Asia/Taipei；2026-12-05 20:26:01 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1158 对每个惰性 $q>17$，在 $N=q^{2a}$ 精确得到 $v_q(\operatorname{cont}A_N)=N((N-1)/(q^2-1)-a)$ 及同一非零剩余多项式。完整 torsion 翻译、两变量进位配对和所有纤维均已支付；没有 whole 假设。 根已完整核查；终端离线时经API逐条提交，保最后真实pull读点及expected-head保护，不将API读数记作pull。
+
+2026-12-06（Asia/Taipei；2026-12-05 20:26:13 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1159 原三来源在两组无穷阶数上有实际物理主子式的精确估值；由 Toda 凸性及 $\log4/\log3$ 的无理性，在同一阶数序列上有 $c_2/N^2\to1$、$c_3/N^2\to1/4$。全部反对角和 carry 费用都来自原系数。 根已完整核查；终端离线时经API逐条提交，保最后真实pull读点及expected-head保护，不将API读数记作pull。
