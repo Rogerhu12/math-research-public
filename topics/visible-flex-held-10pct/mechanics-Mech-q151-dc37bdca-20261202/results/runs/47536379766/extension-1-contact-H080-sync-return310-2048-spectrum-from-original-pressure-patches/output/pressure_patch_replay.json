@@ -1,0 +1,225 @@
+{
+  "failed_run": {
+    "run_id": "47529887235",
+    "case": "contact-H080-fixed-sync-return310-3584-actual2048-terminal-spectrum",
+    "publication": "1b5569c330ce5e2556fd42d5a1ee43f4793bcc63",
+    "manifest_sha256": "60b8ac40b12e957693f2480e4fae8f292957a3c54ef448e9c9007af9ec6c8306",
+    "failure_sha256": "c2b62c61f32dee72fbc8ff05f57efb9a291651bc48e63195eba3b5dc0ba49cf0",
+    "archive_id": 15937426885,
+    "archive_bytes": 240029,
+    "archive_sha256": "99c3a675caa00eb4b369529dda246e6033cd8387548dcccf04fa7bf0a5c7a3a9",
+    "observed_message": "Changed mathematical field or rule",
+    "saved_current_owner": false,
+    "failed_before_material_tangent": true
+  },
+  "accepted_2048_endpoint": "90314dc3194272ad07ce953d8f59e4ed2f2d616dae207f79b5a53e3402924fdb",
+  "expected_owner": {
+    "origin": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+    "x": "2fd1580644b3136de384be231f895b3e7c80f65ff225d01c9a96a1e3679b5047",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "plan": "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988",
+    "patches": [
+      {
+        "label": "plus",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.01164959169458124,
+          "u": 2.382783490515696
+        },
+        "sigma0": -0.01164959169458124,
+        "u0": 2.382783490515696,
+        "radius_mm": 4.764919065995629,
+        "radius_to_equivalent_active_disk": 5,
+        "g_sigma_sigma": 3706.4568629180762,
+        "g_sigma_u": -1.3878043024748912e-08,
+        "g_u_u": 3706.5768545268415,
+        "sigma_bound": 0.07826652529024908
+      },
+      {
+        "label": "minus",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.01164959169458124,
+          "u": 5.524376144105489
+        },
+        "sigma0": -0.01164959169458124,
+        "u0": 5.524376144105489,
+        "radius_mm": 4.764919065995629,
+        "radius_to_equivalent_active_disk": 5,
+        "g_sigma_sigma": 3706.456862918076,
+        "g_sigma_u": -1.3808977630096652e-08,
+        "g_u_u": 3706.5768545268434,
+        "sigma_bound": 0.07826652529024908
+      }
+    ],
+    "source": "g5t512"
+  },
+  "owner_checks": {
+    "screen": [],
+    "reference": []
+  },
+  "stage": "using exact archived coefficients",
+  "fresh_patches": [
+    {
+      "label": "plus",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.01164959169458124,
+        "u": 2.382783490515696
+      },
+      "sigma0": -0.01164959169458124,
+      "u0": 2.382783490515696,
+      "radius_mm": 4.764919065995629,
+      "radius_to_equivalent_active_disk": 5.0,
+      "g_sigma_sigma": 3706.456862918076,
+      "g_sigma_u": -1.3885508803640652e-08,
+      "g_u_u": 3706.5768545268415,
+      "sigma_bound": 0.07826652529024908
+    },
+    {
+      "label": "minus",
+      "source_peak": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.01164959169458124,
+        "u": 5.524376144105489
+      },
+      "sigma0": -0.01164959169458124,
+      "u0": 5.524376144105489,
+      "radius_mm": 4.764919065995629,
+      "radius_to_equivalent_active_disk": 5.0,
+      "g_sigma_sigma": 3706.456862918076,
+      "g_sigma_u": -1.3827269168304075e-08,
+      "g_u_u": 3706.5768545268434,
+      "sigma_bound": 0.07826652529024908
+    }
+  ],
+  "patch_differences": [
+    {
+      "field": "patches[0].g_sigma_sigma",
+      "old": 3706.4568629180762,
+      "new": 3706.456862918076
+    },
+    {
+      "field": "patches[0].g_sigma_u",
+      "old": -1.3878043024748912e-08,
+      "new": -1.3885508803640652e-08
+    },
+    {
+      "field": "patches[0].radius_to_equivalent_active_disk",
+      "old": 5,
+      "new": 5.0
+    },
+    {
+      "field": "patches[1].g_sigma_u",
+      "old": -1.3808977630096652e-08,
+      "new": -1.3827269168304075e-08
+    },
+    {
+      "field": "patches[1].radius_to_equivalent_active_disk",
+      "old": 5,
+      "new": 5.0
+    }
+  ],
+  "six_jet_checks": [
+    {
+      "label": "plus",
+      "side": -1,
+      "grid": [
+        9,
+        9
+      ],
+      "maximum_by_derivative": [
+        7.216449660063518e-16,
+        4.3423161561956626e-14,
+        4.342940723374899e-14,
+        2.5011104298755527e-12,
+        2.6305953848820556e-12,
+        2.4726887204451486e-12
+      ],
+      "scales": [
+        1.0,
+        21.560941842530468,
+        21.558539025839632,
+        1305.9840720226846,
+        489.68944778632914,
+        1306.026351519147
+      ]
+    },
+    {
+      "label": "plus",
+      "side": 1,
+      "grid": [
+        9,
+        9
+      ],
+      "maximum_by_derivative": [
+        7.216449660063518e-16,
+        4.3423161561956626e-14,
+        4.342940723374899e-14,
+        2.5011104298755527e-12,
+        2.6305953848820556e-12,
+        2.4726887204451486e-12
+      ],
+      "scales": [
+        1.0,
+        21.560941842530468,
+        21.558539025839632,
+        1305.9840720226846,
+        489.68944778632914,
+        1306.026351519147
+      ]
+    },
+    {
+      "label": "minus",
+      "side": -1,
+      "grid": [
+        9,
+        9
+      ],
+      "maximum_by_derivative": [
+        1.582067810090848e-15,
+        1.0638895556846166e-13,
+        1.0640425778224815e-13,
+        5.9969806898152456e-12,
+        6.445092560144634e-12,
+        6.0538241086760536e-12
+      ],
+      "scales": [
+        1.0,
+        21.56094184253046,
+        21.558539025839647,
+        1305.9840720226844,
+        489.6894477863263,
+        1306.0263515191475
+      ]
+    },
+    {
+      "label": "minus",
+      "side": 1,
+      "grid": [
+        9,
+        9
+      ],
+      "maximum_by_derivative": [
+        1.582067810090848e-15,
+        1.0638895556846166e-13,
+        1.0640425778224815e-13,
+        5.9969806898152456e-12,
+        6.445092560144634e-12,
+        6.0538241086760536e-12
+      ],
+      "scales": [
+        1.0,
+        21.56094184253046,
+        21.558539025839647,
+        1305.9840720226844,
+        489.6894477863263,
+        1306.0263515191475
+      ]
+    }
+  ]
+}
