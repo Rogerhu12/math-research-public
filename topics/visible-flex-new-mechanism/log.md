@@ -400,3 +400,9 @@ native82实际公开/私pull01:09:33，规则均同、QUEUE e39961f0本行仍进
 ### 2026-12-05 · 取紧凑体为真正初态的三种全臂纬圆修形
 
 固定初态为两肘对齐的紧凑实体，逐个重新包初径，再以其十分之一贯穿九时相；旧9.92宽体上界不移用。真圆半径的空间缩窄在整个中央开带及弯臂伸展，保持整极帽；补进真实水平脊长，23/34控双极路各独立，按全面积积分约束，两个材料标布局各用一个共同真张量。登记 [完整输入](./computations/registered-reversed-time-whole-circular-elbows-and-compact-initial-diameter-with-independent-polar-paths-20261205.json)，0旧LP/旧参数筛重算。
+
+## 2026-12-05 01:37:53 UTC — 474610真实新物体及parity范围
+
+**47461004042完成：6新方向/14幅、6步接受**，[唯一档](notes/2026-12-05-47461004042-six-boundary-constrained-normal-steps-change-the-complete-world-and-reduce-both-curvature-and-incompatibility.md)45426a48/f4891caf。88真normal方向，含24归一e荷载/16κ峰新中心；每布局top2完整de≤−.01e入QP。四图κ3.075→2.76175，e .228580→.224915，D下4.78590仍超4.71、node球最高+.03131。真移.08250/硬六0，OBJ改变。FD全目标1.35e−8/归一e2.93e−8；6κ拒/2merit拒；每新方向与已求试幅系数独存，current同名缓存仅最后。art15907985870/468918488/8f5c4998d6db506d4ed85c33ea8032de91f53555d31be3cb79bfb38f6444835e；最后定义668427ce、form52f221c7/6ccc5d25、nodee3c972cb/ac8ba598、OBJ0fa31ccb，完整hash见档。仍r.48/D4.71；从新物体重选真实方向，同时准备更大原始几何余量的宽盘种子，不重旧6步。
+
+异parity两真圆[正式引理](results/R939-two-coaxial-circles-with-opposite-relative-parities-give-a-centre-separation-sensitive-rigid-motion-lower-bound.md)ba4937b3/4db81d72：H1≥a时δmat≥2^(3/4)a，只限真实两端相反相对定向，不适用此U的±J。
