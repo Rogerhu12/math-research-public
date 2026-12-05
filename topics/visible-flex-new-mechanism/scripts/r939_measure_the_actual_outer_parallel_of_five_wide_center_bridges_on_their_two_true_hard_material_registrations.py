@@ -84,7 +84,10 @@ def main():
             C,stats=net.fit(B,left,rgt,r,radius,slab,o['port_directions'])
             rec=dict(time=t,center_heights=[lo,hi],net=stats,layouts=[],controls=save(f'center-net-{i}.npz',C=C,knots=B.t,heights=[lo,hi]))
             doc['worlds'].append(rec);write()
-            hard=earlier.cloud(wide,body,data)
+            hx,hn=earlier.cloud(wide,body,data)
+            hard_height=hx[:,2]-r*hn[:,2]
+            retained=(hard_height<=lo)|(hard_height>=hi)
+            hard=hx[retained],hn[retained]
             for il,(nx,nu) in enumerate(o['layouts']):
                 x,u=np.meshgrid(np.unique(np.r_[np.linspace(0,1,nx),.0045,.012,.023,.043,.96,.978,.989,.997]),2*np.pi*(np.arange(nu)+.19+.12*il)/nu,indexing='ij')
                 dims=x.shape;x=x.ravel();u=u.ravel()
