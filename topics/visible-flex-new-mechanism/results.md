@@ -426,3 +426,9 @@
 - [选中 $S=1.49$ 极帽可直接按物理高度切取真开领](results/R939-the-enlarged-round-receiver-and-its-moving-nonround-isometric-caps-preserve-both-hard-normal-orders-and-a-strict-diameter-budget.md)。全时物理扩帽的最大原点半径恰为极高，两序 .36 法球与真短肩严格分离；此结论允许直接在外表拟合完整支撑。
 
 - [475102 双镜真实换形后继续严格匹配两端，五张外表的直径、球和共同张量](notes/2026-12-05-47510244146-two-released-outer-meridians-match-at-smaller-diameter-and-five-complete-positive-surfaces-pass-the-sampled-ball-orders-as-their-metrics-move.md)。初径读数 3.55802，两网二十项有向球读数全负；$t=.75$ 的局部曲率和末态约 2.24 的度量误差仍未过。
+
+- [六个新物步从旧扩矩阵的有效证接续](notes/2026-12-05-47506795581-six-physical-steps-use-the-retained-expanded-certificate-and-reduce-four-actual-tensor-fields.md)；四布局联合.371004→.285870，新独网.313132/κ1.382516/点球负。16旧QP/6804响应不重；43新QP、54新forward/34020新RHS。真实g随候选动，连续管与1e−6仍未付。
+
+- [同一真实g与同一物像上的16图后常数](notes/2026-12-05-47508949820-three-post-chart-constant-steps-improve-one-fixed-actual-tensor-without-changing-any-physical-image.md)三步将.371004降到.362663，新held.365279；0新PDE/213新目标查询。必须保post_chart_final中的非零材料常数，不能重置原标签。
+
+- [旧第16号二次模型的实际拒绝原因](notes/2026-12-05-47509505410-the-retained-rejection-is-a-metric-primal-residual-after-the-original-iteration-limit.md)是原metric primal1.945e−7，非raw负dual；只读保留文本，零新科学。另[475080原生求解超时](notes/2026-12-05-47508043822-the-pending-native-solve-does-not-return-and-the-last-checked-direction-is-preserved-for-actual-physical-trials.md)没有完成新QP或物步，500文件均保；接续原已验方向的首次真实物理门。
