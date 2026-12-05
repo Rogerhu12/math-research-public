@@ -1,0 +1,22 @@
+# The physical upper-collar arclength restores both hard jets and exposes distinct interior failures
+
+**Computed on eight new complete spatial fields.** On the $h=.66$ cap with the same displaced pole $\eta=-.29$, the same yaw $+.78$ and the same guide strength $.46$ as in the [previous experiment](../notes/R938-sixteen-displaced-intrinsic-poles-fit-the-hard-radius-budget-but-their-wide-annuli-bend-too-sharply-at-the-upper-collar.md), restoring the true cap radius throughout the physical junction reduced the observed upper-collar peak from $44.719904$ to $10.436601$. The independent annulus still reaches $16.217405$ in the interior. Both registered metric tests and both ordered normal-ball tests remain necessary. The best new small-tilt $.82$ field has a finite diameter of $3.047512$ and normalized ball penetration $+.027847$ at radius $.30976$.
+
+| $h$ | Pole tilt | Yaw | Recipe | Relative metric error | Annular peak | Upper-collar peak | Finite diameter | Normalized penetration | Short chain | Sampled sum to rims |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0.820000 | -0.490000 | -0.680000 | 0 | 71.019834 | 3547.658125 | 9.443744 | 3.089229 | 0.887400 | 1.317622 | 1.523901 |
+| 0.820000 | -0.490000 | -0.680000 | 1 | 9.086476 | 912.994920 | 8.030963 | 3.085156 | 0.981702 | 1.331436 | 1.519058 |
+| 0.820000 | 0.220000 | 0 | 0 | 1.379480 | 9.724529 | 6.565607 | 3.047512 | 0.027847 | 1.412731 | 1.512923 |
+| 0.820000 | 0.490000 | 0.680000 | 2 | 0.902996 | 17.957997 | 6.499301 | 2.908055 | 0.295865 | 1.336576 | 1.474191 |
+| 0.660000 | -0.290000 | 0.780000 | 0 | 0.920352 | 21.486105 | 8.776055 | 2.951660 | 0.586186 | 0.902013 | 1.301841 |
+| 0.660000 | -0.290000 | 0.780000 | 1 | 0.905732 | 16.217405 | 10.436600 | 2.916774 | 0.499846 | 0.918375 | 1.263681 |
+| 0.660000 | 0.180000 | 0 | 0 | 0.722320 | 15.022725 | 7.193676 | 3.049582 | 0.199748 | 0.962981 | 1.342006 |
+| 0.660000 | 0.395000 | 0.720000 | 2 | 0.939030 | 57.205000 | 13.967130 | 2.940455 | 0.956943 | 0.939169 | 1.298591 |
+
+Each row uses the independent full layout and its two independent physical collar arrays. All eight fields reproduce both prescribed six-jets with zero change on both full layouts. The original material interval ends at $1.609$ and $1.408$, respectively. The two frozen reference lengths are $1.6072336061$ and $1.3902555268$. Each upper-collar table contains 3,749 distinct rounded material distances from its own upper boundary.
+
+The parent lies in $B(c,R)$ with $R=1.5488$. For a proposed donor difference $D$ at $X$ write $s=R^2-|X-c|^2$, $g=2(X-c)\cdot D+|D|^2$, $q=(g+\sqrt{g^2+\sigma^2})/2$, and $\alpha=s/(s+q)$. Since $\alpha g\le s$ and $\alpha^2|D|^2+2\alpha(X-c)\cdot D\le\alpha g$, the contracted displacement stays in the same closed ball. When $s-g\ge0$, the full displacement also lies in the ball. A quintic cutoff there blends the two allowed points and restores the full displacement when $s-g$ reaches its positive threshold. The terminal blend uses the actual cap arclength throughout its support. Both the shoulder and the displaced cap are inside the identity region on their respective hard openings.
+
+The independent grid detects a separate failure for the $.82$ negative tilt $-.49$. The two bounded displacement factors reach $.2612$ and $.3503$ in recipes 0 and 1, and the observed interior bend rises to $3547.66$ and $912.99$. In recipe 1 the relative metric error is $.888108$ on the first grid and $9.086476$ on the second. The other six retained fields have displacement factor one on the independent full grid. A fixed physical radius bound controls positions while allowing large derivatives through a transition.
+
+[Official run 47468176910, job 145510035521](https://github.com/Rogerhu12/math-research-public/actions/runs/47468176910/job/145510035521). Scientific runtime $12.585473178$ seconds. Summary 152679 bytes, SHA-256 `a3cd49f6e3c02643e5c9e263446a0f845482c1021b610d7160b0da559de0bd2d`. Artifact 15910726978, 20976856 bytes, ZIP SHA-256 `fdb641e8fa8267b9b3475523cdf7f5cec715f44122caba17800f854e8c7b4642`. [Spatial formula](../scripts/r938_preserve_the_true_polar_collar_speed_and_the_original_diameter_ball_when_transporting_a_displaced_hard_donor.py) · [physical readings](../scripts/r938_measure_the_complete_displaced_polar_worlds_after_restoring_the_true_boundary_speed_and_preserving_the_diameter_ball.py) · [inputs](../computations/restore-the-physical-collar-speed-of-the-displaced-polar-worlds-and-transport-only-the-ball-admissible-donor-difference-20261205.json).
