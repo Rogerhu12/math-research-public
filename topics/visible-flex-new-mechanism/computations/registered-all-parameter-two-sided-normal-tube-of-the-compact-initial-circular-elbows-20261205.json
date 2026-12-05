@@ -1,0 +1,14 @@
+{
+  "source_script": "scripts/r938_certify_every_signed_normal_offset_and_the_compact_diameter_of_the_reversed_circular_elbow_sphere.py",
+  "source_git_blob": "ac2613279e0ea764f0eae9fb254e189810cbc959",
+  "dependency_blobs": {},
+  "x_per_unit": 1550,
+  "drop_length_cos": [
+    8,
+    5,
+    32
+  ],
+  "offset_bins": 16,
+  "batch": 17,
+  "scope": "Outward 112-bit Arb enclosure for the material curves, area and compact diameter, followed by outward nextafter interval arithmetic for every continuous degree of freedom. Certify the first complete circular taper on extension [0,.482] and drop [0,.185], including all intermediate motions and normal offsets within .72. Record the raw worst numbers even if any argument is too coarse. This is new exhaustive certification, not a repeated finite shape solve."
+}
