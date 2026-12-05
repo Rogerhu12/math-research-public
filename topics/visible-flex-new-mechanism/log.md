@@ -351,3 +351,7 @@ native76实际稀疏pull：公23:08:28/39 c7ea2656，私23:08:39 72ec2108；push
 ### 2026-12-05 · 固定整个极盘的新空间族预登记
 
 输入 [六个连续控制的有限测试](computations/registered-fixed-entire-polar-caps-and-contracting-signed-spine-corridors-20261205.json) 与完整新源 `266a252184df8939b3336f8fe4c294f095e7f4b0` 已定。对每一族的同一对极帽保持完整硬几何，两侧接有正宽、变半径、有正负曲率的过渡区。候选选择于17时相；另三亲体读13时相的真正空间二阶量、两序法球、直径中心估计与末两极差。旧场不重复。全域管、全角跨时度量和任意登记另需验证。本计算仅本题公开 Actions。
+
+### 2026-12-05 · 两个完整刚性弯肘和真直圆柱构成的新运动球面
+
+[全新输入](../visible-flex-new-mechanism/computations/registered-two-complete-rolling-elbows-with-true-polar-caps-and-their-whole-straight-connector-20261205.json) 在已登记的整帽数据上构造另一空间运动。两臂真实绕中央直轴转动，所有时相局部度量全相同。独立查整连接带的两端真相位差、全估计与十三时相两主率、两序法球、真材料Gram。数值选择三个输入；同材料圆柱的全域剪切门另证。源 `4e5a61512280ec1d2f552c3c48b502c19f5ff1b7`，0旧筛选或求解重复。本题公开Actions。
