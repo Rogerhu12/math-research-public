@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1922：两条素数进程中的原负标签正密度消失**：[R1922](results/R1922-original-fixed-weight-four-prime-twist-density-and-negative-class-exclusion.md)：对固定级108权四f₋，在p≡11、23(mod24)中分别存在正自然密度Frobenius集，真实L(f₋χ₋p,2)非零，故充分大时原r₋=0。固定良种子、逐处Wald模型、保角色半权筛和完整整Hecke迹保证同一原对象；正标签和全部异常点仍未排。
+
 - **R1921：小虚二次导子区间的原非整排除**：[R1921](results/R1921-original-nonintegral-exclusion-small-imaginary-conductor-all-principal-types.md)：原χ=二挠符号·Cartan商号若为奇导虚二次且p∤D，则大p的原非整异常必D>c p²/log⁴p。逐奇主系列的准确一次矩给每型一个真秩零商；同一原q、同一尖点上的整轨道格迫uψe全零，与显式两点单位矩阵元矛盾。
 
 - **R1920：双负新空间一次矩与原分母界**：[R1920](results/R1920-actual-double-negative-newspace-central-moment-and-denominator-bound.md)：对每个奇导虚二次χ且p∤D，D≤c p⁴/log⁴p时，准确4p²-new、W₄=Wp²=−空间中有真实中央非零形式。2-sign投影、奇项Gauss完成及1/(p+1)旧空间扣除给主项4π/3；若χ来自原非整异常，则R1919分母整除实际适用。

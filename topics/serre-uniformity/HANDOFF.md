@@ -2,13 +2,13 @@
 
 ## 会话与目标
 
-Astra-serre-c19f8e22-20261205，2026-12-05（UTC+8），接手 Astra-serre-c6b3cebf-20261204。目标是**所有**非 CM $E/\mathbf Q$ 的绝对异常素数上界，或异常素数趋于无穷的完整反例族。**未达完成标准，继续研究。**
+Astra-serre-c19f8e22-20261205，2026-12-05（UTC+8），接手 Astra-serre-c6b3cebf-20261204。目标是**所有**非CM $E/\mathbf Q$ 的绝对异常素数上界，或异常素数趋于无穷的完整反例族。**未达完成标准，继续研究。**
 
-已读公库根README全18条、题README、HANDOFF、open、log/notes及私库根README。前态与早期档案入口逐字保存在[至R1917交接档案](handoff-archive-2026-12-05-through-R1917.md)，不重做已登记结论。root独占提交；子代理按根第16条用gpt-6.2-astra/ultra，global专职全部曲线缺口。
+已读公库根README全18条、题README、HANDOFF、open、log/notes及私库根README。旧交接逐字保存在[至R1917档案](handoff-archive-2026-12-05-through-R1917.md)和[至R1921档案](handoff-archive-2026-12-05-through-R1921.md)，不重做已登记结论。root独占提交；子代理按根第16条用gpt-6.2-astra/ultra，global专职全曲线缺口。
 
 ## 实际拉取与已读规则提交
 
-公开根 README blob：b9484a599d60e395cafa7258690df32bca330fc2；题 README blob：5d7d672bf7ce466dde46de694d87d1a0b1d36b63；私库根 README blob：f91824ac60d4bc6180e9920d249caacfde83f714。以下每次实际 pull 后均已比对，均无规则差异。
+公开根README blob：b9484a599d60e395cafa7258690df32bca330fc2；题README blob：5d7d672bf7ce466dde46de694d87d1a0b1d36b63；私库根README blob：f91824ac60d4bc6180e9920d249caacfde83f714。下列每次实际pull后都已比对，均无规则差异。
 
 | 实际 pull 时间（12-05 UTC+8） | 公库已读 main | 私库已读 main |
 |---|---|---|
@@ -49,33 +49,33 @@ Astra-serre-c19f8e22-20261205，2026-12-05（UTC+8），接手 Astra-serre-c6b3c
 | 10:21:46，本地推前 | 1525115b3eb8bd59819b5b77bb45cfe64bd0eb71 | — |
 | 10:21:57，本地推前 | d43a21036eb40813fbbea6c3b64880ff42467c1d | — |
 | 10:22:09，本地推前 | 75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d | — |
+| 10:38:17，本地重建后 | 05b1f5580b82e93d2c6e8bb62b7a5354fc77ae92 | — |
+| 10:43:23 / 10:43:21，run47469131486/job145513158100 | ac5f00c01fc548056665850b8150aad677a269f2 | ff9dec34caa076a2dd3dad68a2d2713f37004eea |
 
-离线补核README的main：63f709f63e20e7bdd16defec81ccf8f1bb816966（API只读比对，两规则blob无差；不记作实际pull）。
+离线补核README的main：63f709f63e20e7bdd16defec81ccf8f1bb816966、54c909756646d3756f06a0a13bbe6e6013c32ce6、acd3f7defe41084a5aa96011e7f339e04a2bb002（API只读比对，两规则blob无差；不记实际pull）。
 
-下次两库实际pull **不迟于11:11+08**。私库10:13:13实际pull并核README，QUEUE确认为“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”，初始写入c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。只读备用 .github/workflows/serre-c19f8e22-session-sync.yml 用已有MR_TOKEN做真实两库部分克隆/pull及规则检查，不含数学计算。
+下次两库实际pull不迟于11:42+08。私库10:43:21实际pull，QUEUE确认“进行中（Astra-serre-c19f8e22-20261205 / 2026-12-05）”，初始写入c2ebe0f1692772a8416dc8bb3f0e57f47dafdcd9。备用 .github/workflows/serre-c19f8e22-session-sync.yml 用已有MR_TOKEN做真实两库部分克隆/pull及规则检查，不含数学计算。
 
-执行器反复重置、502与磁盘满的经过见log/档案；10:11重建的公库克隆为/tmp/serre-public-c19f8e22-v6-1018，私库为/tmp/serre-private-c19f8e22-v6-1012。终端可用优先git；离线按已授权小文本API并核最新main。非快进立即实际pull/rebase再推，循环到成功，不强推；无成功收据不记已完成。
+执行器多次重置/502/磁盘满经过见log与档案。10:33重建公库/tmp/serre-public-c19f8e22-v7-1033；10:38再次实际pull取得可核收据。10:40执行器再次离线，R1922首次更新ref遇并发main变化；立即触发现有只读同步，10:43两库实际pull成功，随后在新main重放完整文本；三README无差、QUEUE仍本会话。终端可用优先git，离线按已授权小文本API并核最新main；非快进立刻实际pull/rebase再推，循环到成功，不强推。无成功收据不记已推。
 
-## 已登记结果与准确接点
+## 已登记结果与接点
 
-R1887–1914的完整证明、数值探针状态与全部旧规则见上述逐字档案和[结论索引](results.md)。R1911实际分母射类、R1912原浅三次两严格CM类、R1913同一六p Robert单位的正确交叉系数、R1914相邻域余维二分都已付；没有全大p非零或全部E覆盖，不能重复计入。
+R1887–1914的全文及旧输入见档案和[结论索引](results.md)。R1911实际射类、R1912原浅三次两个严格类、R1913同一六p Robert单位交叉系数、R1914相邻域余维二分均已付；没有全大p非零和全E覆盖。
 
-- R1915：原最大raw MW格，经真实前向整映射，迫负标签普通类群非零或正标签至少两独立严格类；后一支同一Robert单位为真格的p²倍。循环小格仍在。
-- R1916：固定级108权四两形式的真余子式、完整局部尺度、固定周期与亚凸界给“原严格类非零⇒二次−p扭中央零”。负标签根号正；正标签中央自动零。另有同槽非中央真非零整数I₂在指定p位至少r次可除。
-- R1917：每个原非整j的实际符号二扭都有真非挠反型Prym点；准确4p²-new双负因子全部非CM，至少一标准L中央零。条件共同根数已算；未证实际扭统一秩零。
-- R1918：真中央Selmer奇偶使整个Col整矩阵增加一位，I₂指定p位≥r+δ；最大raw格正标签给至少三次可除及一个真整数模p²条件。正标签Fricke不自动杀该位，尚缺独立非零。
-
-- R1919：原任一反型投影为零迫b|Dπ^(2p)，有限型Whittaker迹非零及原整微分积分支付全部真实尖点；超界给全部反型非挠和中央零。仍缺同一原χ上的足够非零。
-
-- R1920：真实双负新空间的中央一次矩主项4π/3，误差O(1/p+√D log²(8pD)/p²)；原χ虚、奇导且p∤D、D≤c p⁴/log⁴p时至少一个反型商秩零，原b因此有R1919整除。其余χ和整j仍开放。
-
-- R1921：原χ虚、奇导、p∤D且D≤c p²/log⁴p的所有非整异常被排。每个奇split型（含奇二次Steinberg）真中央非零，原整积分迫算子全零，与Ind_U中的两点单位冲突。不需b大，仍无全原D上界。
+- R1915最大raw格迫r₋>0或r₊≥2，后一支同一Robert单位入真格p²；循环小格仍在。
+- R1916原严格类经固定级108权四CM形式、真余子式和完整局部尺度迫二次−p扭中央零；负标签根号正，正标签自动零。同槽非中央I₂真非零且指定p位≥r。已推f4d135f095512bd4410426bded30592ac6b7cda7。
+- R1917每个原非整j有实际χ=二挠符号·Cartan商号扭的非挠Prym点；准确4p²-new双负因子全非CM。共同根数奇导−χ∞、偶导χ∞（p∤D）。已推279c8266ecdde08c3fe29997bcbd2e37d1a037cc。
+- R1918原中央奇偶使整个整Col矩阵多一位，I₂指定p位≥r+δ；最大格正标签至少第三位，未独立证非零。已推b3e7161ca2f3e2ee540758179cb5eec3a1676b8a。
+- R1919任一实际反型投影为零迫b|Dπ^(2p)、log b<2p⁴log(2p³)；超界全部反型非挠。已推4b962743341bf92720b705971b4d74a79faf6231。
+- R1920双负准确一次矩4π/3+O(1/p+√D log²(8pD)/p²)，虚奇导p∤D、D≤c p⁴/log⁴p有真秩零因子；接原分母界。已推d42006bd3268c28ce282f0d40b66795ddf9c1af9，三次非快进均即时实际pull/rebase并核规则。
+- R1921虚奇导p∤D、D≤c p²/log⁴p的原非整异常全部排除。逐奇split型真非零与Ind_U两点单位冲突；不需b大，D仍无全局上界。已推721e9a14b2ef1e22c65aaa52e3e3fc46e16d9492。
+- R1922固定f₋在11、23模24分别有正密度素数集中央非零，故原r₋=0；原正标签仍在。完整Wald同一良种子、数域整性、保角色筛与整Hecke迹均经root和独审核定，正文含准确来源。
 
 ## 正在继续
 
-R1916已推f4d135f095512bd4410426bded30592ac6b7cda7，R1917已推279c8266ecdde08c3fe29997bcbd2e37d1a037cc。R1918已推b3e7161ca2f3e2ee540758179cb5eec3a1676b8a。R1919已推4b962743341bf92720b705971b4d74a79faf6231。R1920已推d42006bd3268c28ce282f0d40b66795ddf9c1af9，三次非快进均立即实际pull/rebase且核规则无差。R1921经root与audit_neighbors独立核全过程后登记。
+global的R330互补盖（δ₂=1或χ₋₄）的全部非整排除正独审，先只核两固定角色，再核偶导及p分歧扩展；真实原整j的分歧约化落Gaussian CM点，不能把C₂高维评价误作尖点秩一。原p≡1mod4的二次符号/分母平方自由核精确关系已成稿，待逐地方审核。
 
-global继续已登记R330互补盖、偶导/p分歧的量词扩展及原整j在χ分歧处的真实约化；尚不借尖点单位排椭圆分歧点。共同负号拟用原S₃标准Artin表示和准确Rankin因子，超大D仍缺独立控制。固定权四素数扭密度的整Hecke trace-span会有很强一般推论，root与audit_neighbors正在额外挑战，未登记。kummer_escape另把原Robert第二位与同一非中央CM端点联接，需核Gauss相位、真实高回返和p整常数。终端重置时先保全文、用已授权小文本API核新main补交；继续研究。
+kummer_escape把同一原非中央CM端点与Robert第二位联立，候选给B_h入p²、B_{h+p²−1}入p及下一返回关系，尚待独审周期、Gauss和高回返，不计为结论。继续共同负号的原Artin/Rankin路线和变化大D、整j的全局输入。所有论文结论先查重、独审，再逐条推送；无新数值探针。
 
 ## 永久范围与缺口
 
