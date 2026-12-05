@@ -1,0 +1,28 @@
+{
+  "name": "contact-H020-fixed-free-from-9-archived-actual-states-to-first-return",
+  "script": "contact_H020_free_H080_fixed_sync_639_archive_search_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+    "--registration-sha256",
+    "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H020_fixed_free_208_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "c13af7624d829e09bac45c2389b59fa0f3298fafae7c1142bf66b9f597ffe195"
+  ]
+}
