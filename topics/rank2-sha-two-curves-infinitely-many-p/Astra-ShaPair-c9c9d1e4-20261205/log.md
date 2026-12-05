@@ -107,3 +107,15 @@
 环境恢复后在/tmp重建本会depth50、tree:0部分克隆。私库01:53:04实际pull至e3a9585e2bf65d0b8cd4fa4e35d653097f2f2c6c，公库01:54:01实际pull至9360154ef5951acd007d64f130d43685e709f21e；两根及题README blob与已读完全相同。GAPS独立审计ab3dd2e7已读；前一notes提交1d03640b、#86评论7429695313。
 
 01:57 UTC native R39 e9ff12c2推送被非快进拒绝后立即pull --rebase，已fetch到b3b532ae但42秒超时，未记为成功pull。按根README 8/17保存同一小文本到最新main的API CAS；不用force，完整SHA随后在issue通告。
+
+## 02:28 UTC：R40 完整四次和与文献接合
+
+核完两条原 Robert 导数的完整四次角色和：非零、固定整分母、四次幂下降 Q(i)、全复 O(p log p) 及惯性分数部分合给两种相邻可能赋值；取高值则对面必须单位。有限 jet 证明不在非零扭点代入无限形式对数。选择真实 H 模态时分支阶精确为 (p−1)/4；没有误换原中心分支。
+
+直接查 Ônishi 2010 正式刊本及作者稿：Asai 系数为非零整数乘单位，格点简单极界给 |Aλ|≪p^(5/8)<p，故相应 Hurwitz/lemniscatic 单模态单位；其 Sha 识别另依赖 BSD 且不是固定两条曲线。Lozano-Robledo 2010 的 D_K≠−3,−4 前件排除 Q(i)，不作输入。详细页码、原文链接和实际原系数映射存 notes。
+
+02:21 native公库部分clone成功，checkout因磁盘满失败；私库clone亦磁盘满，均未计为pull。02:28重置后自有路径消失，空间恢复，继续重建；此前成功pull仍为01:54/01:53。GAPS 9629ca5c、同行R19/R20/R22增量已接上。
+
+02:28:27 UTC 公库实际pull至e8f06b7c400ba80fc343a405d4752e331f4803af；02:28:50 UTC 私库实际pull至0a09497645f1791c3c102328358683210d5aef41；三README blob均未变。新建本会/tmp部分克隆可用。
+
+R40 native第一次非快进后立即pull --rebase成功（02:29:57 UTC，9dfd949dc7c08f43e8cb9bf06481af6a54717828），根及题README未变并更新H；第二次推送非快进后立即pull --rebase，fetch至b5526d268后42秒超时，未计该次pull成功。按根8/17改用最新main API CAS保留完全相同小文本，不用force。

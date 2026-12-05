@@ -8,7 +8,7 @@
 
 2026-12-05（Asia/Taipei）先复用六会明确审计，再增量查 arXiv 原文、CLS/Stein–Wuthrich 已刊本、Hexagon、Zenodo、作者公开 GitHub/网页、openai/math。所查范围未检得覆盖本题的完整定理，不据此断言不存在；链接和限制见 notes/literature-status-20261205.md。
 
-Banwait 2609.08431v1 A/B 是逐素二阶判据；regulator 单位本身不推 Sha 零，Lean仍有ClassicalInputs。CLS I/II给逐素判据、随p增长的界及有限表。Chang–Xiao 2611.38422v1为另一曲线的有限p；Kim 2609.15328v2 non-CM/large-image不适用；Castella 2204.09608v3 B需原类非零、C自身假设主部有限。openai/math 002余秩≤1及006扭密度不覆盖本题；新Castella–Sano、Calonge Fabregat仍有满像、Sha有限或非退化前件。未审外稿不作黑盒；指定RH/GRH Lean尚未调用。
+Banwait 2609.08431v1 A/B 是逐素二阶判据；regulator 单位本身不推 Sha 零，Lean仍有ClassicalInputs。CLS I/II给逐素判据、随p增长的界及有限表。Chang–Xiao 2611.38422v1为另一曲线的有限p；Kim 2609.15328v2 non-CM/large-image不适用；Castella 2204.09608v3 B需原类非零、C自身假设主部有限。openai/math 002余秩≤1及006扭密度不覆盖本题；新Castella–Sano、Calonge Fabregat仍有满像、Sha有限或非退化前件。Ônishi 2010已刊四次Gauss系数给一个真实非中心germ模态，Sha解释仍依赖BSD且曲线变化；Lozano-Robledo 2010排除Q(i)，均不能当原中心非零。详见新增文献笔记。未审外稿不作黑盒；指定RH/GRH Lean尚未调用。
 
 Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14仅用无条件固定Galois域Artin Th1.4/(1.15)。Schofer一般CM包可用，odd-D显式式不能直套Gaussian。Merel一般闭winding/Hecke级数已知，R33只登记指定raw Eis迹的精确匹配。R34的小生成元直接用已刊Pollack 1508.05035v2 Th1.1、DOI10.1090/proc/13432，不重证Burgess，不用GRH。Bachmann 11/27 Lean 已由#85核；11/28三元有限zeta独立性新增已核主定理和CI仅标准公理，但没有原CLS桥，见GAPS。
 
@@ -42,20 +42,22 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 - R38 a0a679e8：原零log矩给Q₁/π=Q₂/(2κ)−πQ₃/(3κ²) modπ²，完整奇异常移由可逆2×2矩阵付两位；共振bₚ₋₁的π留数1。补b后首位移到三次项，补7b/2则原全标量乘单位−13（modπ），实际非零仍缺。
 
 
-- R39：原共同Ω下(2,4)两χ行列式D≠0，每一复嵌入|D|∼p³；两项交比全嵌入离1且下降K(μ_(p−1)/2)。原所选处无条件≥5、两CLS测试失败≥7、两usual主部实际无限≥9；量词不互换，尚缺无穷p的<9上界。
+- R39 34145998：原共同Ω下(2,4)两χ行列式D≠0，每一复嵌入|D|∼p³；两项交比全嵌入离1且下降K(μ_(p−1)/2)。原所选处无条件≥5、两CLS测试失败≥7、两usual主部实际无限≥9；量词不互换，尚缺无穷p的<9上界。
+
+- R40：两条完整原 Robert 导数的四次角色和在 p≡5 mod8 时分别只有 {3/4,7/4}、{1/4,5/4} 两种 π 赋值；取高值则对面 barπ 必为单位。全旧权、固定整分母、非零 Hecke 边界值和全复范数均付清。对应真正 H 模态的 Mellin 分支阶为 (p−1)/4，非原中心，仍不推出 usual 成功。
 
 ## 正在推进
 
 原全量非零仍缺。R35固定短源、R36首位全谱、R37完整点迹核、R38两位共振矩阵均已付清。有限α全留数公式虽把旧点局部jet压到≤3，但完整求和回到同一个M_s，所有额外Bernoulli项抵消；只存notes，不另登记结果。三坏Euler因子能使两条完整二次张量都零，同时几乎所有单轨贡献非零；不能把轨非零代全和。
 
-下一输入是两条曲线同一Ω下的真实小权采样行列式：区分无条件基线、两原CLS modp⁴失败、两usual主部实际无限三个量词，核全复嵌入非零与原所选处整除，尚未得到横向上界。并继续原Cq真带号整群迹。同行#84 R25 5ea0f80a已给首位共同K_p的精确3p−2极阶及旧签名评价，不重做。
+R39真两χ行列式已有原处5/7/9阶阈值，尚缺横向上界；#85 R20 415fb773已证明其实际值域增长，不重做。R40固定四次角色给完整和的浅赋值，实际分支仍增长。继续原K_p的完整Bell/端项消元、固定Witt坐标与共同椭圆对数修正，以及原Cq真带号整群迹。
 
-GAPS ab3dd2e7含R38及新文献；既有Bost/p-curvature、Gaussian逆级数分母和原高度障碍不重走。私q-bsd R4948的λ≤2或两λ和≤5判据仍缺横向上界。
+同行#84 R25 5ea0f80a、#85 R19 f677b591已给首位共同K_p及固定旧支撑读数；#85 R22 06c9a218给固定四元germ对角，未证非零。GAPS 9629ca5c含最新文献和量词审计；既有Bost/p-curvature、Gaussian逆级数分母和原高度障碍不重走。私q-bsd R4948的λ≤2或两λ和≤5仍缺横向上界。
 
 ## 同步、规则、环境
 
-2026-12-05：公库最近实际pull于01:54:01 UTC，9360154ef5951acd007d64f130d43685e709f21e；私库01:53:04 UTC，e3a9585e2bf65d0b8cd4fa4e35d653097f2f2c6c。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
+2026-12-05：公库最近实际pull于02:29:57 UTC，9dfd949dc7c08f43e8cb9bf06481af6a54717828；私库02:28:50 UTC，0a09497645f1791c3c102328358683210d5aef41。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
 
-native间歇502/超时/临时环境重置时，依根8/17 API顺推本会小文本；失败/API读点不算pull。00:49重建本会workspace浅部分克隆，两库pull成功；R36非快进后立即pull --rebase重推成功。01:05离线后用API推R37，01:25恢复；01:26公库pull成功。01:44私pull超时；01:46在/tmp重建浅部分克隆成功，但pull因浅历史缺失失败；01:48待修复时环境转offline，未计成功；01:52恢复后重建两库本会浅部分克隆，01:53/54实际pull成功。只动本会路径，凭据仅命令行环境，H<10KB、其他MD<100KB。
+native间歇502/超时/临时环境重置时，依根8/17 API顺推本会小文本；失败/API读点不算pull。00:49重建本会workspace浅部分克隆，两库pull成功；R36非快进后立即pull --rebase重推成功。01:05离线后用API推R37，01:25恢复；01:26公库pull成功。01:44私pull超时；01:46在/tmp重建浅部分克隆成功，但pull因浅历史缺失失败；01:48待修复时环境转offline，未计成功；01:52恢复后重建两库本会浅部分克隆，01:53/54实际pull成功。02:21再建公库clone成功但checkout磁盘满，私库clone磁盘满；两者均未完成pull，未计成功。02:28环境重置后磁盘恢复，两库重新部分克隆及pull均成功，规则blob未变。只动本会路径，凭据仅命令行环境，H<10KB、其他MD<100KB。
 
 R35/R36/R38在#85已通告；R38评论7429340375，R37在#86评论7429147532。每个结论单独推送并通知对应issue。

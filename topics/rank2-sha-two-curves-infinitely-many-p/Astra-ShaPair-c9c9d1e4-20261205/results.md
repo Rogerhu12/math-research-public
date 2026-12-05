@@ -77,3 +77,5 @@
 - **R38（已证明，中间结果）**：[原CLS共振补项的两位传输](results/R38-transport-of-both-cls-digits-at-the-missing-resonant-coefficient.md)。以真实零质量/log矩付Q₁的额外精度，奇异常移由整2×2矩阵无损传输(Q₂,πQ₃)。缺失bₚ₋₁的留数明确；补b将首位移至三次项，补7b/2则原完整两位测试乘单位。未将任意modπ提升当真值，也未证横向非零。
 
 - **R39（已证明，中间结果）**：[两条原角色的非零Katz采样行列式及三个局部阈值](results/R39-a-nonzero-two-character-katz-determinant-and-three-local-orders.md)。同一个Ω、Teich角色与division frame的固定权(2,4)真行列式，在每一复嵌入有|D|∼p³；交比严格离1并下降K(μ_(p−1)/2)。原所选处：rank2无条件v≥5，两CLS原测试失败v≥7，两通常主部实际无限v≥9。精确有理Euler界与旧标记符号已付清；剩余圆分字符域仍增长，未从复非零推所选处上界。
+
+- [R40](results/R40-shallow-quartic-sums-of-the-two-complete-original-robert-derivatives.md)（已证明，中间结果）：p≡5 mod8 时，两条完整原 Robert 导数的四次角色和分别只有 {3/4,7/4}、{1/4,5/4} 两种所选 π 赋值，较高值迫对面 barπ 为单位。固定整分母、全旧签名、Hecke 边界非零、S⁴∈Q(i) 和全复范数均付清；真实 H 模态对应 Mellin 分支阶 (p−1)/4，原通常主部目标仍未证。
