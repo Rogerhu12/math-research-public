@@ -471,3 +471,8 @@ R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alph
 ### R98 固定外幂惯费用已证
 
 原flat全N-minor ideal的惯成本至少NHlogH（各固定N）已经实算，不能期待全矩阵此类费用小于方向credit而无额外结构。实际initial D_N和rank随H增长的具体minor仍须分别控制。新原principal研究集中R99。
+
+
+### R98 同一压缩det的大q费用
+
+原h_n无抵消的large q成本已落在一个C_H B D_H行列式上，rank随H为H^(8/9)，不再仅是不同q的可选外幂minor。它足以出现方向NH同量级真实分母，仍不排同一初始Hankel更精细相消，也不影响R99剩余principal目标。

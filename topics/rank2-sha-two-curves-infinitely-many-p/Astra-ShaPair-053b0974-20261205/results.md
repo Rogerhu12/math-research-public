@@ -351,3 +351,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R98 补篇 — 同一flat矩阵每个固定外幂的惯母数
 
 [完整证明](results/R98-supplement-inert-denominators-of-every-fixed-exterior-rank.md)。同一B_H=(binomial(i+j,i)k_(i+j))所有N-minors的denominator ideal，N固定，惯位归一lognorm的liminf/(HlogH)≥N。原4-sector的exact Lagrange/Lucas矩阵在高corner每固定N可选满秩块，k≥2、k1、k0逐数字给proof；损失prime bands只Oε(loglogH)。单flat列另继承½HlogH。并未给随H增N、同一initial minor，或原physical Taylor同界。
+
+
+### R98 补篇 — 一个真正全局压缩det的大素数母数
+
+[完整证明](results/R98-supplement-one-compressed-hankel-with-actual-large-prime-denominators.md)。选一次固定新marker b；对每大H，N=⌊cH^(8/9)⌋，从同一真corner B[I,I]取整数entries≤16H的C_H,D_H，使同一非零Z_H=det(C_H B D_H)在q∈(2.1H,2.5H)的归一logden≳H^(17/9)。R81原m=(q−1)/2 target unit与marker inert给真反对角；八独立directions的小群例外Y^(9/8)/logH、one-shot Schwartz–Zippel保正比例q，不换q-dependent最后minor。arch O(NH)，direction≥(2−1/(ℓ−1))NH。该批p为quadratic nongenerator，未给principal或split-marker净矛盾。

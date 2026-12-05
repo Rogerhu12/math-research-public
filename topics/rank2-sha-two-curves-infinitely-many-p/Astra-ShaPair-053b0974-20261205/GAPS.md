@@ -351,3 +351,8 @@ Mahler pairing先在每一strict weight disk选h，再用ST开盘半径作连续
 ### R98 固定rank与同一minor
 
 每个p可用不同局部minor实现全局外幂ideal，故ideal下界真实；它不转移到一个预先初始minor。Lucas固定Gram determinant只排依N的有限素，不能把N固定证明外推N=N(H)。flat coefficient分母和physical frame分母严格区分。
+
+
+### R98 压缩后仍是原quadratic费用
+
+小群例外乘积界先对所有split q成立，再从固定正密度AP扣除；未假GRH/Artin或Wieferich普遍性。整数压缩同时保留多数q，SZ系数可在Fp²而变量在Fp。p>2H使h_n及全部阶乘整，原m层单位另用R81。C_H,D_H可随H但不能随q；此仍非principal成功供给。
