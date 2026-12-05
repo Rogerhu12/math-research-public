@@ -1,0 +1,72 @@
+{
+  "readers": {
+    "a30": {
+      "job": 145767533760,
+      "artifact": 15945804493,
+      "archive_bytes": 6475,
+      "archive_sha256": "849ca2f52789f25d22f0656882ecc1d0c4c275510347fbeaead20a14e0f86b5c"
+    },
+    "a90": {
+      "job": 145767533833,
+      "artifact": 15945797879,
+      "archive_bytes": 5805,
+      "archive_sha256": "25d3c9038cb4dde54278b94d761f6e8b3486ac637b0fae38d2649dab95947d40"
+    }
+  },
+  "sources": {
+    "a30": {
+      "ref": "ce552a2bd26e4b93b4504d031c05d75e718f225b",
+      "path": "results/runs/47550075227/extension-1-a30-read-measured-continued-high-minimum-and-common-parent-barrier/output/actual_a30_continued_high_root_and_connected_barrier.json",
+      "bytes": 20934,
+      "sha256": "d7e1fb031ef9c30a39404225a3cd325d06ba5cad951ec5b7c2773f004847ed1d"
+    },
+    "a90": {
+      "ref": "43e42e7cd061a17dedbea71e761efa6c0c85c4fd",
+      "path": "results/runs/47550075227/extension-1-a90-read-continued-upper-flank-of-negative-thinner-wall-minimum/output/actual_thinner_wall_continued_upper_flank.json",
+      "bytes": 17433,
+      "sha256": "8868dbc0a4a3ff1291c8085e8058d6f75ea26112512e3301b5583f28b24b454d"
+    },
+    "a30_manifest": {
+      "ref": "ce552a2bd26e4b93b4504d031c05d75e718f225b",
+      "path": "results/runs/47550075227/extension-1-a30-read-measured-continued-high-minimum-and-common-parent-barrier/run.json",
+      "bytes": 1773,
+      "sha256": "3cd354c0e0438f29b0a0ea55cbf98dfb45669b82b2d37256e5c5380814234e10"
+    },
+    "a90_manifest": {
+      "ref": "43e42e7cd061a17dedbea71e761efa6c0c85c4fd",
+      "path": "results/runs/47550075227/extension-1-a90-read-continued-upper-flank-of-negative-thinner-wall-minimum/run.json",
+      "bytes": 1758,
+      "sha256": "909047c38a03c35daad70611b98d3b760a83b9cd86f3070f7043e0fcf8f4b4df"
+    },
+    "saddle": {
+      "ref": "906c1e492c1adbbb8b94ab15071d87c4b9bb9cc5",
+      "path": "results/runs/47524046145/extension-1-a30-read-same-middle-measured-well-and-saddle-from-both-original-archives/output/actual_30deg_connected_saddle.json",
+      "bytes": 15211,
+      "sha256": "db5f5ed8ea29b3b16e9e2fae395fce8c0be8590ad3772496de0bc698480fba88"
+    },
+    "brackets": {
+      "ref": "906c1e492c1adbbb8b94ab15071d87c4b9bb9cc5",
+      "path": "results/source_receipts/a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.json",
+      "bytes": 16657,
+      "sha256": "6830a116e2747f813b68da0ff09049c2aba737856221a9567b6b3ef0cd47c991"
+    },
+    "thin": {
+      "ref": "906c1e492c1adbbb8b94ab15071d87c4b9bb9cc5",
+      "path": "results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/output/actual_90_degree_thinner_wall_and_conditional_flanks.json",
+      "bytes": 23655,
+      "sha256": "9c8d1eee6bdc5374df47eed3326c16c88b05193fb853dec217a01d7ecb7ed7a3"
+    },
+    "thick": {
+      "ref": "906c1e492c1adbbb8b94ab15071d87c4b9bb9cc5",
+      "path": "results/source_receipts/a90_actual_positive_reaction_minimum_above_local_fold_4f20805d.json",
+      "bytes": 6374,
+      "sha256": "3460daff5b768318b481558e0a75893b5d2c2192d9e1bce5e657f5d023e04d00"
+    },
+    "curve": {
+      "ref": "906c1e492c1adbbb8b94ab15071d87c4b9bb9cc5",
+      "path": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+      "bytes": 15524,
+      "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757"
+    }
+  }
+}
