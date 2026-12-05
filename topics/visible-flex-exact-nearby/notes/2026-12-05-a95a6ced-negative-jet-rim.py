@@ -10,7 +10,7 @@ aud=load_module('slabs','negative-jet-slab-check.py')
 cmp=load_module('comparison','negative-jet-compose.py')
 packed=load_module('cross_fft','negative-jet-paired-roundoff.py')
 def run(inp,lib,rim,parts):
-    M,J,N,d,h,rt,re,fe,rho,F,_=aud.read(inp)
+    M,J,N,d,h,rt,re,fe,rho,F,raw=aud.read(inp)
     fj=aud.W(F,3)+fe;H=aud.mat(re,.65,fj)[:3];rows=[];header=None
     digest=hashlib.sha256(Path(inp).read_bytes()).hexdigest()
     files=sorted((np.load(file) for file in parts),key=lambda a:int(a['rows'][0,0]))
