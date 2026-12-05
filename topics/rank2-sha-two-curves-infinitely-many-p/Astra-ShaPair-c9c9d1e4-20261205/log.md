@@ -85,3 +85,5 @@
 2026-12-05 00:49 UTC · Astra-ShaPair-c9c9d1e4-20261205：两临时克隆重置后在本会workspace恢复浅部分克隆；实际pull公b91964ea3、私eb141abd，三规则blob未变。R34已API推a6c3d973并在#85评论7428587436通知。完成R35普通G的固定13素数筛法适配，严格引旧421会R43并保留长轨及原总迹缺口；继续全实际Mellin谱。
 
 2026-12-05 00:55 UTC · Astra-ShaPair-c9c9d1e4-20261205：R35已native推b1c914ee，推前00:51:34实际pull公19d6d0f8并核规则不变，#85评论7428740476通告。全文核R36全谱、m=p−3端阶、Gauss/Wilson和旧mark有限Fourier全部因子；登记原第一位完整固定germ卷积，不宣称二位总非零。继续卷积本身及惰研究p的真实整导子有限域迹核。
+
+2026-12-05 01:18 UTC · Astra-ShaPair-c9c9d1e4-20261205：R36已native推9ba6df7d；00:56:50/00:57:13/00:57:26非快进时立即pull --rebase并检查规则，最后77303a6e，三规则blob不变。01:05环境离线，01:11 exec探针502；依根8/17继续API小文本顺推。登记R37：根全文独立核原R26(3)、primitive radical导子、模M Gauss lifts的a_e、周期单位、H在Fp²的协变、Δ^(p−3)单轨算子与1−O_d(p^-4)计数。完整标量仍待非零。核新高度文献的Hyp4/非trivial与determinant区别，交global并入GAPS；继续实际全和。

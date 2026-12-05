@@ -71,3 +71,5 @@
 - **R35（已证明，中间结果）**：[无穷分裂素数处固定一个原除法源](results/R35-a-fixed-division-source-at-infinitely-many-split-primes.md)。准确适配旧421会R43：十三固定有理素数中某一b在加权和发散的普通G上生成；结合R34原迹只需一个固定degree≤420源，或定量族上的四固定源共同degree21。保留实际完整迹缺口。
 
 - **R36（已证明，中间结果）**：[原CLS完整二次位的Taylor系数与全卷积](results/R36-the-complete-original-quadratic-cls-digit-from-taylor-coefficients.md)。逐模态计算实际centered L、J0、J1及J2整个端均值；原第一位精确为固定CM germ系数的循环卷积，旧pole Fourier再压回原带号P/P′。m=p−3精度及所有端项付清；首低模态单位不代替总迹非零，第二位谱未宣称。
+
+- **R37（已证明，中间结果）**：[完整点迹核上的原primitive二次读数](results/R37-the-original-primitive-quadratic-reading-on-a-complete-point-trace-kernel.md)。对充分大惰p取M=Φ₂p(p)，所有E₁[M]恰为Fp²p/Fp²点迹核；原norm角色、rad(M)导子和全部Gauss/Euler/period归一给真Θ首二次位。真Frob轨中1−O_d(p⁻⁴)各自贡献非零，整和仍可能抵消，未得usual成功。
