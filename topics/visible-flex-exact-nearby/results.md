@@ -148,3 +148,7 @@
 
 - [R414. 完整弱圆曲率的内环能量传递](results/R414-interior-energy-transfer-of-the-full-weak-circular-response.md)：精确平均Codazzi散度、对偶范数和Caccioppoli从固定正内环传到根，给Δ=oscδQ的mean/J/cos2/cos4费分别<328/121/232/236倍；原R395实际盘及C¹,¹输入无条件成立，BigInt源原生通过。变metric须先付自身chart/shape及同径向盒。
 
+
+- [R415. 固定整B的真实根圆曲率矩可微性](results/R415-true-rim-circular-moment-differentiability-under-interior-metric-control.md)：同一全Q下，有限紧支内部径向metric族的所有光滑根C矩为C¹；真实平均Codazzi能量、γ>1/2跨B零的边界截断、零迹唯一性及moving endpoints全付。不是严格cut图的直接极限，不含满射或像半径。
+
+- [R416. 平滑原函数弧上的真实正根全部光滑jets](results/R416-local-smooth-positive-root-jets-on-smooth-primitive-arcs.md)：实际R399 Q在开弧C∞即正侧同弧全部一侧C∞，含Q′=0；非增cutoff/Volterra和完整dyadic能量闭增阶。共同C^{l+6}输入给局部C^l输出及C^k响应≤C(oscδQ)^{(l−k)/(l+2)}；不含输入微分或完整边界算子逆。
