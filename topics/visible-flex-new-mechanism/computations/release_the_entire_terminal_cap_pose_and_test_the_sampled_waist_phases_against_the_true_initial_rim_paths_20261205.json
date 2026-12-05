@@ -1,0 +1,32 @@
+{
+  "source": "scripts/r939_test_every_sampled_waist_phase_and_arbitrary_rigid_terminal_round_cap_poses_against_the_verified_initial_hard_rim_paths.py",
+  "source_blob": "9435db9117170853efefd912e1a4089815df491e",
+  "graph_return": {
+    "artifact": 15940583936,
+    "zip_bytes": 163508,
+    "zip_sha256": "1eeddb33625667340c3d0f17e53c7d9d2bf7d8325099ca07a3676d176d22b169",
+    "vertices": {
+      "name": "certified-initial-hard-and-interior-vertices.npz",
+      "bytes": 96224,
+      "sha256": "436f719e3e30cb5a1237a43d86949c6b2e862605b115e60869c88ddf46e68580"
+    },
+    "paths": {
+      "name": "exact-integer-marked-path-upper-costs.npz",
+      "bytes": 96299,
+      "sha256": "d43a19ebed8317403417983b90a4ec37cdf464e2b965ae4d3e857e32e0bef926"
+    }
+  },
+  "pose_release": {
+    "near": 6,
+    "test_rigid_phases": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      18,
+      24,
+      36
+    ]
+  }
+}
