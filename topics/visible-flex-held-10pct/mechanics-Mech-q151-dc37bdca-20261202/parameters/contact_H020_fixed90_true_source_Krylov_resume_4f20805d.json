@@ -1,0 +1,102 @@
+{
+  "run": "47428554747",
+  "case": "contact-H020-fixed-free-out90-actual1245-current-Koiter-contact-Newton",
+  "source_sha": "f65b7b86ba56f12cfad7b3986b0a7fe4969a4743",
+  "job_id": 145375494850,
+  "receipt_path": "results/runs/47428554747/extension-1-contact-H020-fixed-free-out90-actual1245-current-Koiter-contact-Newton/run.json",
+  "receipt_sha256": "416d30d72fe9e645af83c2ec837280b3b74ff06778d43e398bfda7c47a9a1726",
+  "artifact_id": 15908767915,
+  "zip_bytes": 332826,
+  "zip_sha256": "517e2ed2a6aeb44c3629551dcfceb6605915af7dede47c24647b48253d09b36e",
+  "producer_solver_step": "failure",
+  "producer_sha256": "f3074cc0c9ba416f96b0efee116248a3673f76f53b48d45ee6df8f250153ccf7",
+  "endpoint_sha256": "fcf90b32cdf0caba632411bb3745aca168b906e8d386a3cbf8b5c199463accd3",
+  "x_sha256": "a54754879036272613e0513db9e522c3742238e27aa85a3e5ebb6b3dd3ba5c58",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "shell_gradient_sha256": "1a13622d2d674facded782195274c329ed546e7841db6798d6d86d5fe4b67eed",
+  "actual": {
+    "membrane_J": 0.00005491667689377637,
+    "bending_J": 0.006142867932427061,
+    "shell_J": 0.006197784609320836,
+    "min_area_ratio": 0.9998222966673459,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0002941764139550104,
+      "middle_max": 0.00028840586309926983,
+      "exterior_min": -0.003024789780267707,
+      "exterior_max": 0.0031645702958978013,
+      "interior_min": -0.0031106988600059235,
+      "interior_max": 0.0031005407203980716
+    },
+    "source_rule": "g5t512",
+    "x_sha256": "a54754879036272613e0513db9e522c3742238e27aa85a3e5ebb6b3dd3ba5c58",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "total_potential_J": 0.006199173734034542,
+    "contact_J": 0.0000013891247137043589,
+    "finger_J": 0,
+    "drive_torque_Nm": 0.0008908552417915886,
+    "upper_drive_torque_Nm": 0.0008908552417915886,
+    "lower_drive_torque_Nm": 0,
+    "finger_N": [
+      0.3222176357238752,
+      0.32221763572366885
+    ],
+    "finger_travel_mm": [
+      0,
+      0
+    ],
+    "finger_area_mm2": [
+      0.3893278347247786,
+      0.38932783472477855
+    ],
+    "C_over_C0": -0.9932121814321245,
+    "projected_C_mm": -8.91634487466942,
+    "projected_S_mm": -1.1191063290893284,
+    "amplitude_ratio": 1.0010047505475266,
+    "projected_inf": 1.8335952897450758,
+    "projected_l2": 3.0140862661352146,
+    "constraint_residual": 6.025340812327088e-15,
+    "operator_identity": "cc5cb848fd6fb3c740028038ef674d2f6c7f1b2b68d35bc6eb2e949b352e525f",
+    "upper_pose_min_correlation": 0.999499249013437,
+    "lower_yaw_correlation": 1.00004303613463,
+    "proper_pose": true
+  },
+  "rank": {
+    "physical_shell": 1251,
+    "allowed_shell": 1245,
+    "spring_coordinates": 0,
+    "phase_directions_added": 12
+  },
+  "members": {
+    "field/progress.json": "0482f178b43c67f3e885a23e1427624030a50c7d8c60be7a79ab049f4523a03b",
+    "field/states/fcf90b32cdf0caba632411bb3745aca168b906e8d386a3cbf8b5c199463accd3.npz": "fcf90b32cdf0caba632411bb3745aca168b906e8d386a3cbf8b5c199463accd3",
+    "field/optimizer_a54754879036272613e0513db9e522c3742238e27aa85a3e5ebb6b3dd3ba5c58_374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb.npz": "d8b15c71ea3c3c15c7965e9ad6163f988dfb36c7d550bf73afeea8f1e09a5915",
+    "phase_frame.json": "5584fca71920cd214e5fde3a2997581e65f19bb581ca1c38be6dd1ab790edd77",
+    "material_work.npz": "01c7ee5cb5e5fddd7ae89d4252242a768b96d8823c1ec1506d5b5263905aaa6f",
+    "current_tangent_entry.json": "ee98b0ea0fd8021cabee9894ff3a781f68af6a617df1b0233944012bc6bb8f27",
+    "newton_fixed_sample_stats.json": "cc95e97e43674f60be787cfa0357997001ec53bb9cdbf6634d419b489c109df3",
+    "failure_small.json": "0afb5ca7ee53371a71dd6a246495cf239113691281e6c543e32cb9dc10298ae3"
+  },
+  "implementations": {
+    "contact_H020_fixed90_true_source_Krylov_resume_4f20805d.py": "93f433ca96d6285ae655183d04776266da309cfad5a404e8220b52c811a08f3d",
+    "contact_H020_true_source_Krylov_direction_4f20805d.py": "8cc3cb24175e3aa73ae9760866d12a4362fc975e56556409b6a90572de1ec531",
+    "contact_H020_fixed90_actual1245_current_tangent_4f20805d.py": "f3074cc0c9ba416f96b0efee116248a3673f76f53b48d45ee6df8f250153ccf7",
+    "contact_H020_fixed90_last_G5_secants_4f20805d.py": "83573a262f4f7e0ac45306a7802c85efa84d45cf131216424f48314bf8bb4f66",
+    "contact_held_private_tile_transport_4f20805d.py": "79586ccbe6a657de07e3f136fa43eac46849de46e0a744b96ecf3c4e466299ac",
+    "contact_parent_stream_rule_4f20805d.py": "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_saved_secant_source_1245_4f20805d.py": "6ed4e3a20cb7b24645074e0421ae2721679307cb1ab547f5022768b33fd3076a"
+  },
+  "method": {
+    "objective": "G5x512",
+    "shell_hessian_product": "all source tiles, current physical x, analytic block Hessian actions in the original admitted space",
+    "search": "max 3 true products per trust step, up to 10 accepted steps, natural Hessian plus current contact and positive secant preconditioning",
+    "fallback": "original current G5 tangent and physical Armijo, original final independent rules and spectrum"
+  },
+  "prior_compressed_transport": {
+    "hits": 292660,
+    "compressed_bytes_read": 1427754699663,
+    "source_bytes": 18861272448,
+    "unique_tiles": 2218
+  },
+  "prior_state_classification": "budget iterate, not stationary"
+}
