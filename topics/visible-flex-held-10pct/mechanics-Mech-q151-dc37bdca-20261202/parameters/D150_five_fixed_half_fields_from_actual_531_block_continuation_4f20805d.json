@@ -1,0 +1,94 @@
+{
+  "archive": {
+    "run_id": 47506555501,
+    "job_id": 145632074351,
+    "source_commit": "8dafc9b6258746beb42c2b450e5bab35f2511a99",
+    "case": "D150-45-source531-and-four-real-half-fields-189-190-current-curvature",
+    "archive_id": 15944055450,
+    "archive_name": "q151-extension-47506555501-1-D150-45-source531-and-four-real-half-fields-189-190-current-curvature",
+    "archive_bytes": 215747983,
+    "archive_sha256": "4c22f2f0368ac1c3e63e38b9b7b68141ca6cb21ebe99d0ac6820d58fecef7778"
+  },
+  "source_entry": [
+    "scripts/amplitude_D150_half_fields_current_force_and_45_source_531_4f20805d.py",
+    "b7ffcc2750df77f1e258e37a3b549c01a69c184b3ddfdee550e1d99b663114b6"
+  ],
+  "source_job": [
+    "parameters/D150_half_fields_actual_189_190_and_45_source_531_4f20805d_job.json",
+    "03b4cd94b2f2ba296dd1985338d5060238ebbe69e7f00154bc6ea3a541b1b25e"
+  ],
+  "actual_starting_fields": [
+    "parameters/D150_half_fields_actual_189_190_and_45_source_531_4f20805d.json",
+    "ae3da29f96b9f04c098798aa9c14c87c97cbac4708fe60c0b421f910cdd10f0e"
+  ],
+  "source_schedule": [
+    "parameters/D150_five_actual_half_fields_current_source_search_4f20805d.json",
+    "e33ee8ed48bc3adf5e9d1433703b31d7009a45994dbf24e1f1baaa8f865bd26f"
+  ],
+  "physical_plan": [
+    "parameters/amplitude_D150_actual_five_half_material_corrections_4f20805d.json",
+    "8edb0842af3f572be65a8bfbf7f19b552ab5d9c5d4f34e15bcccc2dc7bc32e85"
+  ],
+  "original_D150_parents": {
+    "0": {
+      "field": {
+        "member": "points/D150_h060-a0-i12/states/a4b78eae6935875fb46f9edd8c3a410c04fb4b63224d3041f127a6077383035e.npz",
+        "x_sha256": "a4b78eae6935875fb46f9edd8c3a410c04fb4b63224d3041f127a6077383035e",
+        "npz_sha256": "d8410547535773d81473243989d319137da7d981667f9d6290d53adc4053c2bc",
+        "iteration": 13
+      },
+      "point_sha256": "6054b26f137fe7d68a503c50feee9a5052ea33c027713bce605ab5725c8efd79",
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a"
+    },
+    "30": {
+      "field": {
+        "member": "points/D150_h060-a30-i12/states/572b94a8aa552baca2e0096a1d092c63a68577b31d0317d507e033bea76cb4b6.npz",
+        "x_sha256": "572b94a8aa552baca2e0096a1d092c63a68577b31d0317d507e033bea76cb4b6",
+        "npz_sha256": "d0afb3e84e2ab5d08833faecfbd1b2bedf94141ec716adb6df2192cbc75a21b2",
+        "iteration": 26
+      },
+      "point_sha256": "149e81dd20855c0e72f826ca84c3124c43b46b5b18a4ac010a21920e8f2bbb54",
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a"
+    },
+    "45": {
+      "field": {
+        "member": "points/D150_h060-a45-i12/states/080b22954309151537427f260eae797c4f000063355ea43259ba7f6c1f7ae215.npz",
+        "x_sha256": "080b22954309151537427f260eae797c4f000063355ea43259ba7f6c1f7ae215",
+        "npz_sha256": "c0f33d737a5d4d9a7d8add7905f14fde1e11547c9568d591ed1ecc0a5eb5db3c",
+        "iteration": 34
+      },
+      "point_sha256": "d23aa94e58ebd65f2ce578e61ebdba52121a4109c68358a5379bb8df177a6769",
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a"
+    },
+    "60": {
+      "field": {
+        "member": "points/D150_h060-a60-i12/states/5711eebb01441e6b8bb3082e050bbfb45f7304941a653f4b85dff08de83c15e9.npz",
+        "x_sha256": "5711eebb01441e6b8bb3082e050bbfb45f7304941a653f4b85dff08de83c15e9",
+        "npz_sha256": "05402398f87e2197a4a0857530e31392bd9f2c43f6ecf5bf5df44714265357a9",
+        "iteration": 30
+      },
+      "point_sha256": "e65ac39d8ea83a281f9ba4cc08111ec9cdfbfc8a22d7503354d6da98e213997d",
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a60-a90/15778940489/5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce"
+    },
+    "90": {
+      "field": {
+        "member": "points/D150_h060-a90-i12/states/48232ca7a12df2f2621e01812b6b9418f9cd47289f74aca025d02119115537cc.npz",
+        "x_sha256": "48232ca7a12df2f2621e01812b6b9418f9cd47289f74aca025d02119115537cc",
+        "npz_sha256": "d2ec5be176632674f8e658b21fc67a9f70badb190556823896ba1cfd6a72ee1b",
+        "iteration": 37
+      },
+      "point_sha256": "97667bbfcbe0e74f886e460071ae863bfdf2e9486015e6349f75443f267c61f9",
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a60-a90/15778940489/5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce"
+    }
+  },
+  "readers": [
+    [
+      "scripts/receive_original_low30_and_fixed_half_source_results_4f20805d.py",
+      "733800d22093056846fe7641b87615178f18fe9c45870f9b97bc48dc88bf46c1"
+    ],
+    [
+      "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+      "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+    ]
+  ]
+}

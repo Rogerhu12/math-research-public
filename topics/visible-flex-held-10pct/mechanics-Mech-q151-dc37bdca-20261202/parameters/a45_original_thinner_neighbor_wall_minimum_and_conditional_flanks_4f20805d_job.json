@@ -1,0 +1,14 @@
+{
+  "name": "a45-read-original-thinner-wall-minimum-and-connected-flanks",
+  "script": "read_a45_original_thinner_neighbor_wall_minimum_and_conditional_flanks_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/a45_original_thinner_neighbor_wall_minimum_and_conditional_flanks_4f20805d.json",
+    "--sha256",
+    "74c7c733ef268bd2b64154e5f46f0b40a75ff3ac5e20a5ffb28ecec06f801f97",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
