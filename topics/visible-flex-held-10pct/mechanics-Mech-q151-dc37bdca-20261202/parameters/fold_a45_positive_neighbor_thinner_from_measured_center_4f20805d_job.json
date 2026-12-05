@@ -1,0 +1,18 @@
+{
+  "name": "a45-measured-fold-099-wall-minimum-and-conditional-flanks",
+  "script": "fold_a45_measured_local_fold_positive_neighbor_walls_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_positive_neighbor_thinner_from_measured_center_4f20805d.json",
+    "--request-sha",
+    "05b06e3f49452f3eee4c58132986c14cec280249fa9f87b779136de1a174e91a",
+    "--minutes",
+    "264"
+  ]
+}
