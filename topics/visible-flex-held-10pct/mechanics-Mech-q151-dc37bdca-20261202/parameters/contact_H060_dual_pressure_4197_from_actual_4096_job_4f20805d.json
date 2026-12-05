@@ -1,0 +1,30 @@
+{
+  "jobs": [
+    {
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+        "--plan-sha256",
+        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.json",
+        "--resume-sha256",
+        "94ad9224dcb63555bb4fc69751c710f08a21fb03914d2dbdcf2253b7436c9c03"
+      ],
+      "name": "contact-H060-fixed80-dual-pressure-4197-current512-search-real4096",
+      "script": "contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.py"
+    }
+  ]
+}
