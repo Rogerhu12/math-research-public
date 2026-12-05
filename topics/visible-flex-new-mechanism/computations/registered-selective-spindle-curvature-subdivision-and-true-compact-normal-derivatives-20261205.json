@@ -1,0 +1,15 @@
+{
+  "source_script": "scripts/r939_refine_only_the_unresolved_spindle_curvature_boxes_and_include_the_exact_compact_normal_fields.py",
+  "source_git_blob": "29c9bbdba3918bb2b4e526f9245aa74b813611aa",
+  "dependency_blobs": {
+    "scripts/r939_check_both_signs_of_the_principal_curvature_tensor_on_whole_spindle_parameter_boxes.py": "0bb6afea5aef7fc9a10a942f587cac18fa263fe3",
+    "scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py": "760bf4210a60f982f381d41ec85fb7b80ccc34cd"
+  },
+  "source_run": 47498993428,
+  "source_boxes_artifact": 15923931374,
+  "source_boxes_hash": "b9d179719ffba56c271b433e1c18136ae4e175b72fd37007ec7ec052255cae63",
+  "target_reach": 0.716,
+  "curvature_threshold": 1.3875,
+  "depth": 2,
+  "scope": "Bisect the time, radius and angle of only previously unresolved pure-core boxes. Evaluate all first and second true derivatives of every active compact normal change. Prove both matrix signs together, save the remaining spacetime addresses after each level, and preserve all 379275 already certified parent cells. This is the 474956 physical family; disjoint hard caps retain their independent proof."
+}
