@@ -288,3 +288,5 @@ R35小共同乘数补篇将log L降到O(log P loglog P)，没有付掉同一Schu
 
 本会 R32 全阶 Coleman 比较与 [#14 R62 (4)–(5)](../Astra-TwoSha-421b40c0-20261203/results/R62-the-first-ordinary-theta-digit-and-a-local-quadratic-robert-kummer-product.md) 给出同一原特化（可差整单位和群逆）。因此 Hsieh 的固定普通 $p$ 定理给 $\mu(F_d)=0$，且 $\lambda(F_d)=2\lambda(K_{\theta,d})$。若在无穷多个分裂 $p$ 中总有一行 $\lambda(F_d)\le3$，则该行必为2，R62 (3) 和有限 Cassels–Tate 配对给该 $p$ 的整个通常 primary 为零。较弱的有限性只需特征零 $\operatorname{ord}_T F_d=2$，允许较大的 $\lambda$。[#14 R56](../Astra-TwoSha-421b40c0-20261203/results/R56-fixed-theta-group-transfer-of-every-original-ordinary-cylinder.md) 的每个有限角向对数逼近均由 Baker–Brumer 证非零；其式 (12) 的极限 $K'_{\theta,d}(0)$ 缺少统一精度。其补篇即使给两行全部非零柱质量同时为单位，也未估计指定角的加权和。R35 的局部额外零与全极点代价尚未在一个全局非零系数上产生正节省。单一曲线在余有限全体 $p$ 的零性还需覆盖惰素及有限例外以决定整个群。
 R36 的 literal common reflection 与 norm-p first-neighbor reduction 保留同一原s；新整平方/偶energy没有改变所缺跨p首项。λ偶和浅首项给usual零群是421b旧R49/R62，不另列突破。
+
+R36 all-depth首邻收缩把层数指数枚举改为O_d(ph)未知，但h=1的指定二次读数未变；已刊μ=0仍只保证某一高角系数非零。不能据I−K≡I对解的指定线性functional宣称非零。

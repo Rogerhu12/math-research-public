@@ -128,3 +128,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - [R36](results/R36-fixed-definite-form-and-integer-potentials-for-the-original-series.md)（已证明，中间结果）：原split study的central谱来自固定definite整数class sums Θ_j，普通稳定θ与原F有fixed rational square的完整autocorrelation等式。Θ_j有真整数循环势，原t_j是child差平方和，势的mean准确读原二次系数全部p-adic数字。未给无穷p原非零。
 
 - R36 [共同反射与首邻 jets 补篇](results/R36-supplement-common-reflection-and-native-first-neighbor-jets.md)：两原integer packets同一Hamilton reflection，半平移后字面symmetric，真实central实范数为整数平方、primitive energy/b_d²为偶数。原二次首位仅用p+1个norm-p Hurwitz generators及有限old states的插值多项式一二阶jets；primary adjoint将评价点识别为真实backtracking根。未得跨p非零，λ偶不重新登记。
+
+- R36 [全数字首邻递推补篇](results/R36-supplement-all-digits-from-norm-p-neighbors.md)：原完整P¹边界ordinary measure的true branch contraction，r阶矩列可除p^r；用p+1个norm-p Hurwitz generators、固定有限old states和O_d(ph)维可逆整系统，计算同一原s modp^h。保两axis、parent subtraction、4s和log²全精度；未证明任何跨p非零精度上界。

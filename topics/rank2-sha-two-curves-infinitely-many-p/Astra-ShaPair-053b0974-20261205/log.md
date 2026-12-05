@@ -368,3 +368,8 @@ R35小池已推0bae57e7f37307d9abbf8454e5f5f5a4104af012。global新私库API增�
 root全读4ded5c94d00b2d1faff0a53485b5fabd56dd771c，核dyadic/old J-sign用同local reference E1/E3、真实群环reflection、global norm square、energy偶、child ℓ权、finite rational interpolation及primary Hurwitz adjoint角。特别审V(g)=ΣτΦ(g t_old g_d)的乘法次序，作者确认left transport c→α⁻¹c，稿中加明示句；只在真正unweighted period处使用rank2中央零。没有把任意finite V_c评价叫toric period。λ偶复用旧421b R49/R62。
 
 R36核心bc3f9351a4fa8230a42b5ecd36cfd0b813183397及R35小池0bae57e7f37307d9abbf8454e5f5f5a4104af012已合报#85 7433323981、#84 7433324242、#86 7433324476。
+
+
+## 2026-12-05 06:25:52 UTC：R36 原全数字的首邻收缩
+
+root完整核813270536ad4ec70a72f95fa904de643c2419f21。完整P¹的两axes、μ球mass及root、α的kernel/image及全部非backtracking分支、old state左次序、Möbius chart矩阵与每个r列p^r、bounded-moment唯一解、h=1空block及log²尾精度全部通过。仅保留算法与真原等式；没有从unit inverse给输出非零。全精度无新norm-p^j数域。首邻jets补篇已推b34bed312d5e903b3676473eaefae35a737b5086。

@@ -44,13 +44,15 @@
 
 - R36[共同反射与首邻jets补篇](results/R36-supplement-common-reflection-and-native-first-neighbor-jets.md)：两行Θ_j有同一整群环reflection，原central整范数为真平方、child energy为偶整数。原s modp仅用固定old states的norm-p首邻插值P_c的一二阶导数；primary adjoint对给实际backtracking零点和完整角权。非零仍待证，λ偶沿用旧R62。
 
+- R36[全精度首邻递推](results/R36-supplement-all-digits-from-norm-p-neighbors.md)：在完整P¹边界取真ordinary整数测度，同一p+1个norm-p generators与有限old states给所有球矩；第r列属p^r，故任精度p^h只解O_d(ph)个未知的I−K≡I整系统。准确读原4s，无指数深层枚举；尚无跨p有效非零精度。
+
 当前主攻同一全局整矩阵的新增行格指数及固定旧Φ的真加权角和。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: e43b0470607542b0bc1a82a2ce93b91d45866d5f
+- public_read_commit: 32fcaf4d6e517856c9746bd255f0d1b177960921
 - private_read_commit: f62d9305d938ac83b508e4a81c9d418dbdf52603
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
