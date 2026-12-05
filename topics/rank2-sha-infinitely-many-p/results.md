@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1173（已证明）**　[原四次谐 toric 测度、固定权十标定与单侧 Katz 完整平方](results/R1173-the-original-fourth-harmonic-toric-measure-and-one-sided-katz-square.md)。实际四次射线测度等于原 M 乘已知整单位；固定八次旧 period 非零证明 L(ψ⁹,5)≠0，使对侧 Katz 分支为单位。逐层完整 toric/HT 归一给 (F₀)=(M²) 及 vD=2vX₁−2；另得对侧权二指定角色在全部充分大分裂 p 上的真中心非零。
+
 - **R1172（已证明）**　[指定 Heegner 剩余分量的单侧 CM Miller 范数](results/R1172-the-prescribed-heegner-component-as-a-miller-norm.md)。把原标记 χ̄p⁻¹ 与指定 CM 槽的实际点类精确写成 K(E[p])/K(E[p̄]) 的普通域范数；其所有有限理想估值均为 p 倍。实际惰性辅助射线上标量检验等价于该类局部非零，并在原类非零的条件下有准确比例 1−1/p。
 
 - **R1171（已证明）**　[完整原 ordinary Gram、联合 Frobenius 相位及实际三源系数的分离](results/R1171-principal-gram-and-joint-frobenius-phases.md)。真实 p-depletion 在每条固定角同余上给完整 Gram，principal 的六维来源全都注入实际 Mellin。原 S/H3/H5 的共同系数相位遵守各自精确乘积 Poisson 律，由此得能量分离和每个大 dyadic 区间上的增长系数比；没有从 archimedean 极值跳到指定 p 赋值。

@@ -18,14 +18,7 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 
 ## 最近已付输入
 
-- R1147–R1148完整原projective高度与分离整清分母首项；R1149短Newton–CRT矩阵、全长窗满秩和精确Toda。中央非零整数仍只得 $|I|\le32760T^2$ 与真坏 $T^2\mid I$。
-- 同一 $A_N=7^N\sigma^{-34N}\det(U^{(i+j)})\in\mathbf Z[x]$、degree至多17N。R1153完整Gaussian/Fock上界为 $K^N(4\gamma)^H\prod_{j<N}j!$，$H=N(N-1)/2$；R1160修正17费用后的乐观二次常数仍正。原点值是最高系数，不是泛点content。
-- R1150普通q>17精确双阶乘content；R1151原惰性Smith、Stein全q²层和保原样本的中央窗。R1152付固定2/3与17齐次因子。R1158/R1161给每个好惰性q>17、每个N精确 $2\sum_{i<N}\sum_{a\ge1}\lfloor i/q^{2a}\rfloor$，保原torsion翻译和全部高位项。
-- R1159原2/3物理子式精确，且有同一N序列令 $c_2/N^2\to1,c_3/N^2\to1/4$；没有追加未付的其它近似条件。
-- R1160–R1162：17单位模型半径1/288，$L(i)=\sum_{a\ge0}\lfloor i/17^{2a+1}\rfloor$。全content下界 $2\sum L(i)$；有限真实见证 $N_0=17(17-r)\le289$ 沿 $N_0\,289^a$ 精确饱和，故liminf为17/288。物理原b=17的齐次只计一次。
-- [R1163](results/R1163-the-total-content-from-all-moving-good-primes.md)：全部好惰性素数 $q\ge5$（除17）均有精确内容公式；统一求和为 $N(N-1)C_{\mathcal I}+\frac23\zeta(1/2)N^{3/2}+o(N^{3/2})$。普通7、13的内容也精确支付，未将系数公因子当指定中央值的全部整除。
-- R1155真实忠实模符号一次矩与完整二次权整数提升均方；R1156所有大研究p上的固定Manin前段非零供应。完整尾项相消及模n原余数非零仍待证。
-- R1157同一非零约分后分子 $B_n=[z^{6n}]S/[z^{6n}]H_3$ 同保split/inert原门；保底和真坏各贡献 $(6+o(1))N\log N$，原分子高度节省尚欠。
+R1147–R1163 的全部已付预算、原样本窗口、普通与惰性精确 content、2/3/17 临界量及公共计算已归档于 [完整交接](notes/2026-12-06-handoff-through-r1172.md)。净高度预算仍有正缺口；原点指定系数不得当作泛点 content。全部原公式仍以原结果文件为准。
 
 - [R1164](results/R1164-the-first-fixed-low-weight-katz-value-and-its-marked-prime.md)：实际权六忠实首矩给密度一的复非零；原Katz插值Gauss赋值精确，$vF^-(t_2)=2+vD$。原whole失败仍只迫具名素位 $vD\ge2$；相邻共轭素位不重复计收益。
 
@@ -45,9 +38,11 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 
 - [R1172](results/R1172-the-prescribed-heegner-component-as-a-miller-norm.md)：原生 χ̄p⁻¹ 的指定 CM 槽等价于单侧 Miller 普通范数非 p 次幂；所有有限估值皆 p 倍，剩真实单位/类群。惰性 q 检验在该类非零时比例 1−1/p。
 
+- [R1173](results/R1173-the-original-fourth-harmonic-toric-measure-and-one-sided-katz-square.md)：原四次谐 N=M×整单位；固定 L(ψ⁹,5) 非零使 F₄ 单位；真实全层 HT/Waldspurger 给 (F₀)=(M²)、vD=2vX₁−2。F₄ 的权二全大 p 非零已证，原需无穷 p 的 vX₁=1。
+
 ## 当前接续
 
-global：原四次加权 toric 测度、固定权十的对侧 Katz 单位与单侧完整平方，继续追真实四次整数的横向首位。arithmetic：指定 Miller 范数、两惰辅助素的真实 CM 换槽下降，以及全深几何字符特化的非零。projective：原三源系数分离与 2/17 两临界位的相对估值。待审 R1172–R1175，逐条根审后即推；所有已发表结论见上，主目标仍未完成。
+global：已得真实四次射线整数与单侧 Katz 平方，继续解指定首位或原 M′ 的横向非零。arithmetic：根审两惰辅助素的 CM 换槽下降及全深 Zp；新增固定正号消失、可控大小惰 q 的双导子真实 Heegner 点。projective：原三源系数分离与 2/17 相对估值，有限精度 p-kernel 尚未支付相对赋值。待审 R1174、R1175 及新稿，逐条审后即推。
 
 ## 公共计算回执
 
@@ -63,6 +58,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开最后成功实际 pull：2026-12-05 21:21:27 UTC，读到 69c83ad2a557cdbeb5fbeefd645037d92454ea15；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 公开最后成功实际 pull：2026-12-05 21:44:31 UTC，读到 c7e200fba2d48c250d593f1274f5ed576bec9e73；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull仍19:06 UTC，9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7；根README f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE已推d45895e97fa402276ce9c45b12c2aa352bdac6b5，状态进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06），20:43API再核正确。稀疏索引转换中断留下空index.lock且index缺失；20:56已查无本库Git进程，正修复后再实际pull。
-- 本次API根/题规则核验：2026-12-05 21:29:07 UTC，读到4c83e6b59e8d142e10c3e0fd5cca6e5ca207b307，hash仍同上。
+- 本次API根/题规则核验：2026-12-05 21:53:58 UTC，读到fac47e18c4d82028b62c2234e6f66a8cc6c9722a，hash仍同上。

@@ -184,3 +184,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1172 后的原门
 
 [指定 Heegner 剩余分量的单侧 CM Miller 范数](results/R1172-the-prescribed-heegner-component-as-a-miller-norm.md) 已登记。须独立证明指定 ordinary Miller 范数在无穷多个研究 p 上不是 p 次幂，或得到一个真实辅助 q 的非平凡检验。范数的理想除性和条件 Chebotarev 比例不能自给原类非零。
+
+
+## R1173 后的原门
+
+[原四次谐 toric 测度、固定权十标定与单侧 Katz 完整平方](results/R1173-the-original-fourth-harmonic-toric-measure-and-one-sided-katz-square.md) 已登记。原门仍需无穷多个不同 p 满足真实 conductor-one 四次整数 X₁(ω⁻²) 的具名赋值恰一，或直接原 M′ 非零。对侧整个单位分支、任意深野角色与其 Galois 轨的非零均不是原 rank-two 主支的中央非零。
