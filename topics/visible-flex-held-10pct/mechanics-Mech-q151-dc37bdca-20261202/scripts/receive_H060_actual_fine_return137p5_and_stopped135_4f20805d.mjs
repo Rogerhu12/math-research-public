@@ -30,10 +30,25 @@ function receive(p,read,hash) {
       if(rel===null)undefinedCount++;if(rel===null?d!==0:rel>.02){failures++;const m=byQuantity[k]||{count:0,max_abs:0};m.count++;m.max_abs=Math.max(m.max_abs,d);byQuantity[k]=m;}else if(rel!==null)maxRegular=Math.max(maxRegular,rel);}
     return {control_pairs:list.length,observations:list.length*columns.length,outside_original_2pct:failures,
       zero_reference:undefinedCount,largest_defined_relative_among_passing:maxRegular,exceptions_by_quantity:byQuantity};}
+  function largestDifferences(list){
+    const result={};
+    for(const key of columns){
+      let largest;
+      for(const [out,back] of list){
+        const difference=Math.abs(back[key]-out[key]);
+        if(!largest||difference>largest.absolute_difference){
+          largest={degree:out.degree,loading_value:out[key],return_value:back[key],absolute_difference:difference};
+        }
+      }
+      result[key]=largest;
+    }
+    return result;
+  }
   function work(r){return r.slice(1).reduce((v,t,i)=>v+(t.degree-r[i].degree)*Math.PI/180*(t.torque_Nm+r[i].torque_Nm)/2,0);}
   const turn=f.findIndex(x=>x.degree===180),ref=f.find(x=>x.leg==='out'&&x.degree===135),source=JSON.parse(signed({path:p.output+ref.document,sha256:ref.document_sha256}));
   return {schema:'q151-h060-fine-return137p5-and-stopped135-v1',producer:p.producer,publication:p.publication,source_manifest:p.manifest,
     complete_coarse_steps:72,fine_accepted_controls_including_original_A:f.length,previous_identical_rows:previous.length,new_fine_return:additions,
+    coarse_return_vs_loading_largest_absolute_differences:largestDifferences(pairs(c.filter(x=>x.leg==='return'),x=>c.find(y=>y.leg==='out'&&y.degree===x.degree)).map(([back,out])=>[out,back])),
     coarse_fine_shared:compare(pairs(c,x=>f.find(y=>y.leg===x.leg&&y.degree===x.degree))),
     fine_return_vs_same_angle_loading:compare(pairs(f.filter(x=>x.leg==='return'),x=>f.find(y=>y.leg==='out'&&y.degree===x.degree))),
     signed_G5_torque_trapezoid_J:{loading_to_180:work(f.slice(0,turn+1)),partial_return_from_180_to_137p5:work(f.slice(turn)),signed_open_prefix:work(f),full_fine_cycle_complete:false},
