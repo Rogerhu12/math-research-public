@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Mirror-normalized wide center bridges preserve positive planar radii](results/R939-mirror-normalized-sections-remove-the-negative-horizontal-radii-of-eighteen-wide-center-bridges-but-their-outer-heights-fold.md) Eighteen actual time/pose fields closed the two real mirrors. All eighteen had a height fold, with .015088 terminal positive-ball penetration in the third held layout.
+
 - [Both true mirror displacement windows stay open](results/R939-the-two-true-material-mirrors-of-the-wide-shoulder-and-the-rounded-polar-disk-pass-eleven-all-time-one-sided-turn-displacement-windows.md) Eleven pole-height schedules pass the two real one-sided center-turn endpoint tests over 512 time cells per schedule.
 
 - [Thirteen outer parallels expose sectional-radius and height failures](results/R939-thirteen-outer-parallels-of-the-rounded-wide-centers-expose-negative-sectional-radii-and-late-height-folds-between-the-optimization-stations.md) Eight times have a negative horizontal radius, and nine times have a negative height derivative. The two regular quarter-time material reads retain the original hard jets.
