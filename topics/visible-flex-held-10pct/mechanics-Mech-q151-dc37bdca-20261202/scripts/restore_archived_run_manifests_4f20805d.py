@@ -26,6 +26,7 @@ def main():
         ("archived_retired_work_diagnostics_4f20805d.json", "q151-exact-git-retired-work-diagnostics-v1", "retired_working_check"),
         ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
         ("archived_superseded_partial_sweep_plots_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
+        ("archived_positive_amplitude_plots_and_first_33_controls_after_complete_curves_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_free_orientation_prefix_plots_after_complete_returns_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_completed_grip_replays_and_phase_plot_records_4f20805d.json", "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1", "completed_output_record"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
@@ -98,6 +99,20 @@ def main():
                            and len(parts) == 7 and parts[5] == "phase_history_figures"
                            and parts[6] in ("amplitude_vs_orientation.png", "energies_vs_orientation.png",
                                             "torque_and_strains_vs_orientation.png"))
+            elif item["kind"] == "superseded_complete_curve_png":
+                closed_amplitude = (
+                    run_id == 47267791095
+                    and parts[3] == "extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables"
+                    and len(parts) == 7 and parts[5] == "H150_positive_240"
+                    and parts[6] in ("H150_h010_L2_120_positive_fixed_amplitudes.png",
+                                     "H150_h020_L2_120_positive_fixed_amplitudes.png"))
+                closed_phase = (
+                    run_id == 47484218549
+                    and parts[3] == "extension-1-H010-out160-actual-iteration65-mapped-current-source"
+                    and len(parts) == 7 and parts[5] == "phase_history_figures"
+                    and parts[6] in ("amplitude_vs_orientation.png", "energies_vs_orientation.png",
+                                     "torque_and_strains_vs_orientation.png"))
+                matches = own_output and (closed_amplitude or closed_phase)
             elif item["kind"] == "applied_storage_plan":
                 matches = (own_output and run_id in (47461397725, 47470826871, 47475712151,
                                                      47485623108, 47487654057)

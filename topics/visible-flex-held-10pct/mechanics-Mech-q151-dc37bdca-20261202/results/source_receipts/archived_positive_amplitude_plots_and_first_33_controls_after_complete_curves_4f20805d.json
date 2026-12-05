@@ -1,0 +1,164 @@
+{
+  "schema": "q151-exact-git-retired-prefix-render-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "e6f52f97893d07fe4aebe1b16edda18532cdedea",
+  "project_tree": "74f871f2ff86e9d6e26262a5e2f3c5d3449d0068",
+  "scope": "Two partial fixed-amplitude plots and one earlier 33-control free-phase triplet. In each fixed-amplitude table, the full header and all 120 original rows occur literally in the 125-row table. The original 33-point history remains available as a measured prefix alongside the complete 73-control measured history.",
+  "evidence": "Original plot SHA-256 and length come from the original rendering record. The immutable tree supplies each regular-file Git blob and length. No binary image was transferred in the review. The ordinary Git restorer verifies complete original length, SHA-256 and blob ID when a job checks out these paths.",
+  "render_sources": {
+    "h010": {
+      "old_plot_metadata": {
+        "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes_figure_source.json",
+        "bytes": 569,
+        "sha256": "47a866db7da3599148afc376a3c6cb6f7d3d2317cf9694c9443e480e52571571",
+        "git_blob": "fbb668e0d6dffa6a156fb8e1a5ef3a9ee30461a9"
+      },
+      "old_summary": {
+        "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes.json",
+        "bytes": 4234,
+        "sha256": "733ed3bc0b83fa781c8bdd0f6217ff6afd77149c018a7334be9015a3075140c0"
+      },
+      "old_csv": {
+        "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes.csv",
+        "bytes": 63748,
+        "sha256": "6737d1f371a7cf7db49a351a475d0ee33f3a9cc87aace5a7b1fdb87b5068d7bd"
+      },
+      "complete_csv": {
+        "path": "results/H150_h010_L2_125_actual_zero_connections_4f20805d.csv",
+        "bytes": 66302,
+        "sha256": "43b2fea587012011591f285f89917d6da712e6885f58d94836887e1ce1b3ff28",
+        "cols": 23,
+        "old_positive_rows": 120,
+        "actual_complete_rows": 125,
+        "literal_row_matches": 120
+      },
+      "complete_png": {
+        "path": "results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png",
+        "bytes": 203660,
+        "git_blob": "40578fd4860ba9ec4e7ea33b0d278181079dbb20",
+        "metadata_path": "results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d_figure_source.json",
+        "metadata_bytes": 1266,
+        "metadata_git_blob": "46a37b5953afe9025f99d3b004dd901b561a17ab"
+      }
+    },
+    "h020": {
+      "old_plot_metadata": {
+        "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h020_L2_120_positive_fixed_amplitudes_figure_source.json",
+        "bytes": 569,
+        "sha256": "9b05c7f4befc66912b25a6087d46f3126b166a705583006eaeb17956ba1d6696",
+        "git_blob": "476a8aa6d18fd801639506e6b8ac27dff77689db"
+      },
+      "old_summary": {
+        "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h020_L2_120_positive_fixed_amplitudes.json",
+        "bytes": 4216,
+        "sha256": "a94900b844f9779a64431cb73e3330bf283e0d95ff6b537bb6d8549455fc4af6"
+      },
+      "old_csv": {
+        "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h020_L2_120_positive_fixed_amplitudes.csv",
+        "bytes": 63357,
+        "sha256": "08e5a4277e80768c87a507690e72ec59f39e36a8a8b5f407085260d653c94d67"
+      },
+      "complete_csv": {
+        "path": "results/H150_h020_L2_125_actual_zero_connections_4f20805d.csv",
+        "bytes": 65881,
+        "sha256": "eb21773f1239f0d897b13cad9931f04fc465e17fb9049219f344358dd522712e",
+        "cols": 23,
+        "old_positive_rows": 120,
+        "actual_complete_rows": 125,
+        "literal_row_matches": 120
+      },
+      "complete_png": {
+        "path": "figures/H150_h020_L2_125_actual_zero_connections_4f20805d.png",
+        "bytes": 202661,
+        "git_blob": "943385e123422aeb3035ce113659c19b5ce4e92d",
+        "metadata_path": "figures/H150_h020_L2_125_actual_zero_connections_4f20805d_figure_source.json",
+        "metadata_bytes": 1269,
+        "metadata_git_blob": "92e2d50445e3485a99ee3d396d7c0dda7a5874d5"
+      }
+    },
+    "H010_phase": {
+      "old_plot_metadata": {
+        "path": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history_figures/figures.json",
+        "bytes": 14972,
+        "git_blob": "84a886ec9329680a8d665961a2d18615b1493466",
+        "sha256": "7cfd01a325e13b5803ba789139bba3e5bedaab2e1a5a9204e68670e6e772cb89"
+      },
+      "old_csv": {
+        "path": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history.csv",
+        "bytes": 11149,
+        "git_blob": "22e4d29b3096b53a79dc962f6bb47f113219d358",
+        "sha256": "b59101975618f2c0dc91e8f938b46433ed463835f737bea905117394c2bdad6d"
+      },
+      "actual_old_prefix": {
+        "controls": 33,
+        "last_degree": 160,
+        "leg": "out"
+      },
+      "complete_plot_record": {
+        "commit": "93ef3b246fb40a5b993511a6d1d1616715c3a537",
+        "path": "results/runs/47550075227/extension-1-H010-copy-three-registered-complete-control-plots-from-small-archive/output/phase_history_figures/figures.json",
+        "bytes": 31875,
+        "sha256": "e19fc83226127b8b807faf9e159b6711024bd12e6c696fbd6d03f983e1411ff8",
+        "git_blob": "7aa5d3de7d3b64936a9a1fdb54e404f5cc71f197",
+        "controls": 73
+      },
+      "complete_csv_sha256": "1c93068241aa367733c5e6a7a61e5eaaddc69d366ea669e2827ade145ab3cfe4",
+      "registered_png_sha256": {
+        "phase_history_figures/amplitude_vs_orientation.png": "3072fe131b8db0bbb94235086ead0bb44a985362bb7fd8bfa0ba5b25d37aba84",
+        "phase_history_figures/energies_vs_orientation.png": "755cad91c15f36e21ed69ba6be41c5ab2dfd4b76fb0074ea3f546d104ae4d043",
+        "phase_history_figures/torque_and_strains_vs_orientation.png": "9f3343ebdfa5fc3f25790b743292c58478e6a1e4923b8d63168b8437eaaa970c"
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes.png",
+      "bytes": 192779,
+      "git_blob": "1c0fcb5f24fe2330f75b578189ed9dbac6e9eca8",
+      "sha256": "af319af0e723b15755871e3eeff2fe3d48bf282549201be47a7eb9a197c69117",
+      "kind": "superseded_complete_curve_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/e6f52f97893d07fe4aebe1b16edda18532cdedea/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h010_L2_120_positive_fixed_amplitudes.png"
+    },
+    {
+      "path": "results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h020_L2_120_positive_fixed_amplitudes.png",
+      "bytes": 195621,
+      "git_blob": "b7794c69d81f6a4e40164a48e8ca8f52ecdb4cde",
+      "sha256": "ce8d4c82111db2f4f0827dcc16b1ba33ecd3b17212c0f7541fc3b8c3d88cf67b",
+      "kind": "superseded_complete_curve_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/e6f52f97893d07fe4aebe1b16edda18532cdedea/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47267791095/extension-1-H150-h010-a60-seven-actual-material-peaks-and-two-thickness-E-C-tables/output/H150_positive_240/H150_h020_L2_120_positive_fixed_amplitudes.png"
+    },
+    {
+      "path": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 85578,
+      "git_blob": "3b82592346a09d33e9b6742dcde0201f2b224a96",
+      "sha256": "804cdd1d87bfe7f54687e4361b2f793abe06efd715676c5dbba5ecf4d249344d",
+      "kind": "superseded_complete_curve_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/e6f52f97893d07fe4aebe1b16edda18532cdedea/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 90054,
+      "git_blob": "8a1799390034c6238e32aac8278fd53f4c7a7f0d",
+      "sha256": "0d0e59d42f40722a8cf77d01252067e1439d6d7e4d23bc1e72bdd2b50434e4ae",
+      "kind": "superseded_complete_curve_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/e6f52f97893d07fe4aebe1b16edda18532cdedea/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 154418,
+      "git_blob": "35295d1ce94808aa29c78fcf9856af03d7471398",
+      "sha256": "d2cc9bfb17aa8462f3b1934f344222d36ec48976fedafd332451af5f86d40aaf",
+      "kind": "superseded_complete_curve_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/e6f52f97893d07fe4aebe1b16edda18532cdedea/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    }
+  ],
+  "reference_check": {
+    "source_commit": "e6f52f97893d07fe4aebe1b16edda18532cdedea",
+    "project_tree": "74f871f2ff86e9d6e26262a5e2f3c5d3449d0068",
+    "whole_markdown_files": 308,
+    "links_examined": 3359,
+    "existing_symlinks": 5926,
+    "direct_markdown_to_these_files": 0,
+    "existing_symlinks_to_these_files": 0
+  }
+}
