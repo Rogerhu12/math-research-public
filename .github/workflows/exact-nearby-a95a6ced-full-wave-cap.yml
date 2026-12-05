@@ -1,4 +1,4 @@
-name: Exact nearby continuous positive moment metric
+name: Exact nearby positive second-moment endpoint
 on:
   push:
     branches: [main]
@@ -8,14 +8,9 @@ on:
 permissions:
   contents: read
 jobs:
-  meridians:
+  select:
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
-    strategy:
-      fail-fast: false
-      max-parallel: 4
-      matrix:
-        residue: [0, 1, 2, 3, 4, 5, 6, 7]
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -24,11 +19,58 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-moment-metric-family.mjs
-      - name: Positive meridian, global shape, full boundary data and amplitude derivative
-        working-directory: topics/visible-flex-exact-nearby/notes
-        env:
-          RESIDUE: ${{ matrix.residue }}
+            /topics/visible-flex-exact-nearby/results/R399-physical-mixed-disk-check.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-moment-endpoint/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-mixed-potential.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+      - name: Select exact Q384 trial and check altered metric amplitude
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-moment-endpoint
         run: |
-          sha256sum 2026-12-05-a95a6ced-positive-moment-metric-family.mjs
-          node 2026-12-05-a95a6ced-positive-moment-metric-family.mjs "$RESIDUE" 8
+          node select.mjs "$RUNNER_TEMP/positive-end" design
+          node select.mjs "$RUNNER_TEMP/positive-end" amplitude
+      - uses: actions/upload-artifact@v4
+        with:
+          name: positive-Q384-endpoint
+          path: |
+            ${{ runner.temp }}/positive-end/root.json
+            ${{ runner.temp }}/positive-end/annulus.json
+          retention-days: 1
+  comparisons:
+    needs: select
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        test: [root, polar, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/results/R399-physical-mixed-disk-check.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-moment-endpoint/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-mixed-potential.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+      - uses: actions/download-artifact@v4
+        with:
+          name: positive-Q384-endpoint
+          path: ${{ runner.temp }}/positive-end
+      - name: Verify true signed positive comparisons
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-moment-endpoint
+        env:
+          TEST_NAME: ${{ matrix.test }}
+        run: |
+          node select.mjs "$RUNNER_TEMP/positive-end" prepare
+          case "$TEST_NAME" in
+            root|polar) node select.mjs "$RUNNER_TEMP/positive-end" "$TEST_NAME" ;;
+            *) node select.mjs "$RUNNER_TEMP/positive-end" shard "$TEST_NAME" 12 ;;
+          esac
