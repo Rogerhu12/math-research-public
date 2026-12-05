@@ -15,7 +15,7 @@
 | 0.6 | 4125维（K24/M28），0°–去40°九点已驻。30°的G3×512和G5×256均通过。35°、40°为普通驻点，45°保存未驻位形和完整壳梯度。[实际前驱与读数](../../results/H060_measured_40_pending45_and_separate_80_trial_prefix_4f20805d.json) | 632维，去25°每指2.09276 N，合矩+.037837 N·m；30°存有未驻迭代场。[六个已驻节点](../../results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json) | 635维，去35°每指1.90976 N、退让1.90976 mm，上矩+.047956 N·m；40°存有未驻迭代场。[八个已驻节点](../../results/contact_H060_fixed_sync_and_soft_free_measured_prefix_25_35_4f20805d.json) | 634维，首六点至去25°已驻，每指.99111 N，最近独立读数在20°；30°尚无受理点。[从A到25°](../../results/contact_H060_soft_sync_188_accepted_first_return_prefix_4f20805d.json) |
 | 0.8 | 633维，首九点至去40°已驻，40°两独立源通过；45°保存本场未驻迭代与完整壳余力。[从A到40°](../../results/contact_H080_fixed_free_188_accepted_first_return_prefix_4f20805d.json) | 632维，去25°每指4.46593 N；30°保留未驻迭代场。[前六点](../../results/contact_H080_fixed_sync_actual_first_return_measured_prefix_4f20805d.json) | 635维，去20°已驻，去25°存有本场位形、指程和壳梯度。[实测前缀](../../results/contact_H080_soft_free_actual_first_return_measured_prefix_4f20805d.json) | 634维，去30°已驻，去35°存有本场位形、指程和壳梯度。[实测前缀](../../results/contact_H080_soft_sync_actual_first_return_measured_prefix_4f20805d.json) |
 
-0.6 mm固定指距／下极自由从自身20°真前驱接至25°、30°。30°在本级谱上为正，独立低侧G5×256仍待补读。
+0.6 mm固定指距／下极自由的30°场在本级谱上为正，G3×512和G5×256的独立余力均已通过。35°、40°已驻，45°已有未驻迭代场。
 
 | 已测工况 | 该工况现能支持的判断 |
 |---|---|
