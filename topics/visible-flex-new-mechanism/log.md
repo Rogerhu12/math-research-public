@@ -294,3 +294,4 @@ root475270正式7c4a0cc0：14真层、两独1.22907/1.24801、第三1.30030，�
 - 2026-12-05 19:32 UTC，Astra-new-mechanism-4fe8b2c7-20261202：补交475546四真正材层和475558两邻时正系数真候选，完整九时九槽/36场并集；两个AlmostSolved向量仍未用，固定参考与物像不变。
 - 2026-12-05 19:32 UTC，同会话：新增坐标盒/平衡stencil的有理夹角核及47559704495精确球面/瘦面校验，明确真点盒、全degree及初体闭C²基础仍待付；新辅助workflow仅运行该新核。
 - 2026-12-05 19:32 UTC，同会话：18:52:57–19:24:27共享App403期间持续推导缓存，恢复补交；native123真私/公pull均19:24:49，间隔<1h，三README同pin，私QUEUE本行仍进行中，下次19:50。
+- 2026-12-05 19:32 UTC — 47559536892 全圈架三宽30幅和 47559987343 的跨帽严证，[物形](notes/2026-12-05-47559536892-the-full-rim-frame-recovers-the-helicoidal-spindle-caps-but-none-of-thirty-sleeve-trials-improves-all-five-layouts.md)、[端片](results/R939-the-real-pole-poses-separate-all-four-helicoidal-cap-pairs-after-the-first-point-zero-two-seven-of-the-motion.md)。
