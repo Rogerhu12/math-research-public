@@ -6,6 +6,12 @@
 
 ## 新增结论
 
+- **[R1314](results/R1314-rolled-cap-endpoint-signed-work-and-actual-shoulder-audits.md)**：承接相邻R938的通用面积式，证明本题真rolled帽辅助面积恒零、真实椭圆缺额>.22438、同一单调半径上的精确闭环局部正负输运及真柱四次起始符号。两真实父的GL6/10完整分片重积和端矩修正仍有平均Gauss余量.05866053/.17161157，非精确全肩或完成证。
+
+- **[R1313](results/R1313-scalar-gauss-residual-controls-a-closed-cartesian-shoulder.md)**：给两端真矩满足后的全Cartesian闭肩重建及Gauss残量到Gram/曲率的转移；端焊接和有限角截断不替代同一世界的小Gauss残量、全谱与全reach。补入已发表正文的根索引入口。
+
+- **[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)**：原真实Γ上给H=1/256、原参数宽2⁻²²的准确正宽直柱及七段C²接回；实际47455340038整90696盒通过。两真帽和原腰保留，整肩共同g仍欠。补入已发表正文的根索引入口。
+
 - **[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)**：原2228整球及固定三标的强C²全族严格有D<2.566299、含反射材料商>.51840466>.202D、像商>0、全时reach≥100000/389666>.1D。59段有向二主曲率/直径和完整内倾支持覆盖近远全部点对。像差由固定10⁻⁸标高给出；共同g误差及真正冻结输入精化仍未解。完整源与公开47445703598全域通过的实际回执见正文。
 
 - **[R1310](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)**：真实单位弧长肩的C²帽/镜缝上，面积钟及全时材料作用为C²；一个圆平均固定g的全时谱误差恰等单时整面误差。明确实际纬线表示仍须解混合/角向度量行，纯滑移像差为零。
