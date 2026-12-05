@@ -1,0 +1,36 @@
+# Restoring the true polar arclength and moving both arms clears the sampled normal balls on three whole-sphere grids
+
+Five finite changes move both polar disks and the bridge, rotate the line of the two poles at fixed length, and compose two positive material coordinates. The independent 25-time comparison against one fixed full material tensor gives relative metric error 0.220198215. The largest sampled principal curvature is 1.268325527. The two ordered normal-ball defects at radius 0.743 are both negative on each of three complete grids. Continuous reach and the common metric at one part per million remain open.
+
+## Restoring the donor and its common tensor
+
+The previous [attempt with an uninitialized material pole](2026-12-05-47488928572-the-uninitialized-material-pole-breaks-the-common-cap-reference-before-any-whole-arm-or-label-displacement.md) gave a frozen reference inconsistent with the original cap. This computation initializes the actual Bishop front at 0.048, then calls the original donor before reading any original metric, shape basis or certificate. The material pole is 6.925201382626209 and the spherical scale is 1.004999958124994. All three archived grids independently retain the spherical cap first form to absolute component error below $6.29\,10^{-14}$. The grid counts are 8910, 10608 and 11448 spatial nodes, including 450, 510 and 530 hard-cap nodes respectively.
+
+Interpolating only the middle grid's tensor would change the other two original targets by relative errors 0.062681 and 0.066861. The adopted single target pools the three **existing reference tensors** in logarithmic Cholesky coordinates on the common material domain. It is positive everywhere and spherical on the open caps. The respective largest discrepancies from the original reference samples are 0.002962, 0.002045 and 0.000129. This same target is frozen during the following five nonlinear steps. Each actual update uses finite rigid rotations about the two poles and a rotation of the pole chord, a three-component bridge displacement and two material-coordinate changes. A rational bound on the product of the two triangular-coordinate Jacobians for every parameter and time gives determinant $>0.90070$ for their composition. Pole positions remain the two distinguished material marks throughout.
+
+The five linear programs supplied 25 distinct finite trials. One amplitude per stage was accepted, in order 0.40, 0.22, 0.22, 0.095 and 0.095. The two training grids initially had ball defects as high as +0.0499172 and +0.0447999 at radius 0.743. The chords between the two arms, the two signed ball constraints, the sampled initial diameter, the principal curvatures and both relative Gram eigenvalues were included in selecting changes. The third grid was held out from the choice of these five directions.
+
+| Grid | Relative Gram error | Largest absolute curvature | Initial and final sampled diameters | Negative and positive signed ball defects, radius 0.743 |
+| --- | ---: | ---: | --- | --- |
+| First | 0.198813765 | 1.23606948 | 7.21009303, 8.43169274 | −4.35e−7, −1.39e−7 |
+| Second | 0.201497599 | 1.23593675 | 7.21205603, 8.43284495 | −3.47e−8, −2.80e−9 |
+| Independent, 25 times | 0.220198215 | 1.26832553 | 7.21221386, 8.43209132 | −3.84e−7, −3.11e−8 |
+
+The independent extremes of the two relative Gram eigenvalues are 0.7798017853 and 1.2016121737. The independent sampled coordinate determinant is at least 0.98429862. The hard-cap component residual after the final step is below $6.29\,10^{-14}$ on each grid.
+
+## Directed endpoint transfer after correcting the polar coordinate
+
+For this statement assume a closed embedded sphere with the retained negative-pole disk and initial reach at least its initial diameter divided by ten. Each marked physical vertex at each endpoint, including the poles, must be within 0.001 of the corresponding archived vertex. The two pole labels stay fixed. The conclusion concerns **every** sphere in that neighborhood satisfying these hypotheses. It also applies if one has independently supplied reach 0.743 and uses 0.743 in the projection estimate, since that radius exceeds the lower radius 0.721021 used here and the resulting diameter is below 7.43. The signed sampled defects above do not supply either global reach hypothesis.
+
+The directed arclength computation uses the actual dyadic 0.048 front and checks the operational pole against its interval enclosure before selecting the anchor. On the last grid the hard cap's largest radial gap is below 0.125093. Its spherical radial and circular chord-interpolation errors together are below 0.003259, using $|X_{ss}|\le 1/r$ and $|X_{uu}|\le P\sqrt{P'^2+(P/r)^2}$. In the complement, the largest triangular facet has diameter below 0.272101. Its maximum projection distance is below 0.017323. The pole is separated by more than 0.27880 from all such facets and by more than 0.25503 from the ruled rim strip. The retained cap therefore anchors the degree-one filling. Convexity of the diameter of the vertex hull and projection give the directed bounds below. The difference of the endpoint diameters bounds the rigid-motion Hausdorff quotient. The difference of the two pole-chord lengths bounds the material displacement even after independent full orthogonal registration.
+
+| Physical endpoint pair, independent grid | Initial diameter upper bound | Hausdorff displacement lower bound | Two-pole material lower bound | Margin over $0.3D_0$ |
+| --- | ---: | ---: | ---: | ---: |
+| Input from run 47487935762 | 7.302452 | 0.567196 | 2.2869029 | 0.096167 |
+| Newly moved state | 7.249950 | 0.590070 | 2.2869030 | 0.111917 |
+
+The earlier [polar-rotation report](2026-12-05-47487935762-the-two-real-polar-rotations-reduce-contact-and-the-anchored-vertex-neighborhood-forces-both-endpoint-displacements.md) records why its old continuous estimates were withdrawn. The source geometry of run 47487004676 is a different pair of endpoints. This new directed calculation covers the input 47487935762 and the five-step output only.
+
+## Reproduction
+
+Run 47489669550, job 145579280232, attempt 1, trigger commit `8bd30de18ee8eec3e94bfdd3976e050ac16e2d00`. The [driver](../scripts/r939_jointly_move_the_actual_pole_chord_and_the_two_material_labels_after_restoring_full_polar_arclength_and_reference_grid_consistency.py) is blob `a8509c0f3d595c1ca1c3a9f448075731f538e5cb`. The [configuration](../computations/registered-verified-original-front-full-first-form-and-two-material-coordinate-whole-arm-continuation-20261205.json) has SHA-256 `e5e81284e36fa34ab8bddb6d8274f7d75e3608af00bdfe36a93b7e16735967fa`. The previous shape is restored from artifact 15919581391. The report is 72958 bytes, SHA-256 `e769f4ebb6f8c60ecf69345b319f9ea57a84cd329be56c6278478cc4a9bda684`. The entire artifact 15920196207 is 128875331 bytes, SHA-256 `e6f59099d1eccc520d00c116c861c74d92c8e23a9429ab4a0813bacef170aeef`. The archived files contain the fixed positive reference, all accepted spatial and material controls, three arrays of complete Cartesian two-jets and poles, registries and their Jacobians, pulled-back reference tensors, audit, interval endpoint bounds and per-trial checks. Total driver time including imports was 171.036627106 s.
