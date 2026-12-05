@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-sync-out300-632-fine-pads-penalty128-to256",
+  "script": "contact_H060_fixedsync300_phase632_penalty256_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_fixedsync300_phase632_penalty256_4f20805d.json",
+    "--registration-sha256",
+    "e2cfecc1e7e6326430b8aa29b46b2bb93d254c961a634c84207419bafcd1297c",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
