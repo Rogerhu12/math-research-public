@@ -1,0 +1,51 @@
+{
+  "schema": "q151-H080-outgoing45-actual-zero-face-source-registration-v1",
+  "output": "results/source_receipts/H080_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json",
+  "input_root": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+  "public_results_commit": "290330c73d26b8fbf7181b751717a9114d48ed8d",
+  "run_id": 47398014025,
+  "attempt": 1,
+  "case": "H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+  "source_commit": "8dc5ec215b9ac143c56f1e433ee298979b56e26b",
+  "job_id": 145268681037,
+  "input_files": {
+    "run.json": {
+      "bytes": 92312,
+      "sha256": "a13e07f5dba38bf71c1b969d2cb1494678624aad6d25a58ac5dcd84cb4d2a042"
+    },
+    "output/boundary_event.json": {
+      "bytes": 21926,
+      "sha256": "32ab536da4a12c93b868cc8ea7ed51db3edd1344a8dfc6b2a53b48d50c654130"
+    },
+    "output/boundary_identity.json": {
+      "bytes": 4622,
+      "sha256": "46d6a572c0da5fdbb85690bd43c23fedd1d2815a35620f9c032f6e180f7b0f0d"
+    },
+    "output/event_source.json": {
+      "bytes": 9884,
+      "sha256": "cc2a7d9fca55ca2b65b6d816b0d0ca29fbad6ae3c8bcf4ef60e4f1e7f7a26048"
+    },
+    "output/tangents/G3/tangent.json": {
+      "bytes": 5067,
+      "sha256": "16dab38be5b7422398c132ebad20e828018c6f7a243e0d42e293cd60ec349f6d"
+    },
+    "output/tangents/G5/tangent.json": {
+      "bytes": 5094,
+      "sha256": "71436cbfefe3d85de3fbc8f11858dc9c91563c766e975c249ab46da34b1761ff"
+    }
+  },
+  "artifact": {
+    "id": 15902472850,
+    "bytes": 645461703,
+    "sha256": "67c0a484e1451ee6eb6c25686dc4d0df37c00aa77a8e1524ccbb5b4b0896a314"
+  },
+  "execution": {
+    "entry": "amplitude_H080_outgoing45_actual_zero_face_4f20805d.py",
+    "entry_sha256": "b072d157c2774d63515341820a13406e85ef93d68a256b5fdd0017a9720d8182",
+    "parameter": "parameters/amplitude_H080_outgoing45_actual_zero_face_4f20805d.json",
+    "parameter_sha256": "681fb33bc952b4c9b3379bddaf17191dd245f3230cb197751bfef51a74ed0e18"
+  },
+  "history_contract": "e0fe20533252fada1581c16f4fd782f67ef5041acc7f58a02b5a01854b0bb9cc",
+  "event_contract": "48314f836cfae942c7aea5e40c8805cf1c053b8869f36c368457d89e111aa64e",
+  "corrected_x_sha256": "186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c"
+}
