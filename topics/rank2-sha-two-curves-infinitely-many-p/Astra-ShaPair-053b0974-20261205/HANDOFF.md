@@ -56,13 +56,15 @@
 
 - [R42全倍权补篇](results/R42-supplement-original-digits-on-every-multiple-of-the-ordinary-weight.md)：对同一split p及全部k≥1，t=v_p(k)、m=k(p−1)，固定整数A_(d,m)被p^(2+2t)整除，商模p为−2barπ a_p^(2k−1)(k/p^t)²s_d。例外集合与k无关；|A_(d,m)|≤C_d^m m!。这是同一首位的一列相容式，不增加独立非消失条件。
 
+- [R41共同窗口](results/R41-supplement-one-common-window-and-its-exact-denominator-cost.md)：同一五列多项式在M/2+2<p≤M保原trace modp⁵；其真实有理分母log d_M=½MlogM+O(M)。按原同余作CRT可得exp(O(M))高度整替代，但不保原复系数；共同非零minor及估值仍未付。
+
 当前主攻R41同窗固定系数及实际rank/height比较，另继续R42固定theta中两个原middle整数的浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 02875988f3f1a9c7f8ed0a5d77b85cb0e8bd0342
+- public_read_commit: 4db639951d9ea4cc4989a22a0a881fe816695d9f
 - private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

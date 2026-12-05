@@ -449,3 +449,12 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 完整证明：[全倍权公式](results/R42-supplement-original-digits-on-every-multiple-of-the-ordinary-weight.md)。对每个允许的split p、每个正整数k（包括p|k），令t=v_p(k)、k₀=k/p^t、m=k(p−1)。实际固定整数满足p^(2+2t)|A_(d,m)，且A_(d,m)/p^(2+2t)≡−2barπ a_p^(2k−1)k₀²s_d (modp)。原全CM格、四extreme消失、full binomial各项估值及基点归一一起核；例外p不依赖k。另从固定theta的二次指数增长证明|A_(d,m)|≤C_d^m m!。尚未证明任一s_d在无穷p非零。
 
 根端与original均完整检查p|k的高项、双反向轴、λ−2e_dp^m的unit及theta归一；数学没有数值非消失前提。08:09:38终端仍exec-server 502，继续按fresh main读取规则并用expected-SHA CAS保存，未记作pull。
+
+## 2026-12-05 08:24 UTC：R41共同窗口复核
+
+
+## R41共同窗口及准确的有理分母成本
+
+完整证明：[共同窗口补篇](results/R41-supplement-one-common-window-and-its-exact-denominator-cost.md)。对M/2+2<p≤M，一张跨p的五列多项式EΣT^j[L^j/(j!E)]_≤M（L=logW，0≤j≤4）保留两原trace差modp⁵；原H只需前四列。实际有理系数共同分母d_M满足log d_M=½MlogM+O(M)，上下界均给完整证明，split ℓ的精确log系数估值为−k−v_ℓ(k)。另可按每系数所需的原始模p^(4−j)同余作CRT，得到高度exp(O(M))的整系数替代，旧端零点和两原读数均保留。CRT改变原来的复系数，因此不提供非零共同minor，也不宣称所需rank/height矛盾已成立。
+
+根端逐项核对共振唯一性、L^j每系数最多一位p分母、尾j≥5、split/inert全素分母上下界及CRT中央系数范围；global独立同结论。该补篇保持原两曲全部old标记及通常读数。

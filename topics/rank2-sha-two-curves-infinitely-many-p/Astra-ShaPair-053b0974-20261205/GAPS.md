@@ -338,3 +338,7 @@ Hurwitz环中D^pR=a_pDR、扇区去常数、V^p=0和Bell式给D^pU=a_pDU；有�
 ## R42 全倍权补篇：同一个原读数在所有 k(p−1) 的精确深度
 
 完整证明：[全倍权公式](results/R42-supplement-original-digits-on-every-multiple-of-the-ordinary-weight.md)。对每个允许的split p、每个正整数k（包括p|k），令t=v_p(k)、k₀=k/p^t、m=k(p−1)。实际固定整数满足p^(2+2t)|A_(d,m)，且A_(d,m)/p^(2+2t)≡−2barπ a_p^(2k−1)k₀²s_d (modp)。原全CM格、四extreme消失、full binomial各项估值及基点归一一起核；例外p不依赖k。另从固定theta的二次指数增长证明|A_(d,m)|≤C_d^m m!。尚未证明任一s_d在无穷p非零。
+
+## R41共同窗口及准确的有理分母成本
+
+完整证明：[共同窗口补篇](results/R41-supplement-one-common-window-and-its-exact-denominator-cost.md)。对M/2+2<p≤M，一张跨p的五列多项式EΣT^j[L^j/(j!E)]_≤M（L=logW，0≤j≤4）保留两原trace差modp⁵；原H只需前四列。实际有理系数共同分母d_M满足log d_M=½MlogM+O(M)，上下界均给完整证明，split ℓ的精确log系数估值为−k−v_ℓ(k)。另可按每系数所需的原始模p^(4−j)同余作CRT，得到高度exp(O(M))的整系数替代，旧端零点和两原读数均保留。CRT改变原来的复系数，因此不提供非零共同minor，也不宣称所需rank/height矛盾已成立。
