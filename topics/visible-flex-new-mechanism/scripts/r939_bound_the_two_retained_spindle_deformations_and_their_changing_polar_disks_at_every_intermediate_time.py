@@ -56,7 +56,7 @@ def radius_upper(x,idx,pole):
         values.append(b)
     p=[list(map(f,x[f'C_{k}'][idx])) for k in (0,1)]
     h=ar(f(x['S'])*f(x['outer']))
-    values.extend(norm(np.subtract(v,pole))+h for v in p)
+    values.extend(norm([x-y for x,y in zip(v,pole)])+h for v in p)
     return maximum(values)
 
 def spindle_shift(alpha,hmin,hmax,S):
@@ -88,7 +88,7 @@ def solve(out):
     # 474956 shifts from the 474946 source are smaller than the above endpoint bounds.
     for side in (0,1):
         rvec=np.array(c[side*12:(side+1)*12],dtype=object).reshape(3,4)
-        hmin=F('.9655')+min(rvec[:,3]);hmax=F('1.0335')+max(rvec[:,3])
+        hmin=F('.9655')+min(F(0),*rvec[:,3]);hmax=F('1.0335')+max(F(0),*rvec[:,3])
         delta_h=max(abs(rvec[:,3]))
         wmax=maximum(norm(v[:3]) for v in rvec)
         cmax=ar(S*f(X['inner'])*wmax)+spindle_shift(f(X['inner']),hmin,hmax,S)*ar(delta_h)
