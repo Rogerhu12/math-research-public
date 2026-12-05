@@ -288,3 +288,22 @@ Matsusaka–Seki 的定理 4.1 对所有固定有理椭圆曲线（含 CM）给�
 另查一份 Figshare 稿《The Iwasawa Main Conjecture and the Birch and …》 v3.1 第 81 页：其核心断言是 CM 曲线上任意 $\mathbf Z$-线性独立代数点的所有椭圆对数代数独立。取非挠 $P$ 与 $[i]P$ 即与该断言直接矛盾：非零 Gaussian 整数是同源，故两点 $\mathbf Z$-独立，但 $\log_\omega([i]P)=i\log_\omega(P)$。该页另由实正调节子推 $p$ 进调节子的同一多项式非零，也未给所需的系数及周期比较。没有得到本题两个有理秩二字符块的联合秩下界。[作者稿，第 81 页](https://ndownloader.figshare.com/files/64926633)
 
 从 11 月 27 日 Bachmann 的 Lean 引理还能抽出一个仅关于有理底数 $2$ 的计数推论。对每个 Wieferich 素数 $q=24m+1$，其真正非零的 $\det K^{(1)}_m$ 在 $(6m+6,24m)$ 的 Wieferich 素数处各获得 $\big(2m-\lfloor p/4\rfloor+\lfloor p/6\rfloor\big)\log p$ 的下界，其余大素处无分母。全体大素的下界为 $(27/2-o(1))m^2$，小素分母与复值的上界为 $(13+o(1))m^2$。故非 Wieferich 素数必须补足至少 $(1/2-o(1))m^2$ 的加权差，区间内有 $\gg m/\log m$ 个。在 $(12X,24X]$ 中若有这样的 $q$ 就用该结论；若没有，固定类 $1\bmod24$ 中的 $\gg X/\log X$ 个素数已全非 Wieferich。故可推底数 $2$ 非 Wieferich 素数在**全体素数**中有正下相对密度。作者的 Lean 主声明本身仅为无限性；此推论未指定出现于哪一 CM 分解类，更未求与 R35 薄筛的交。[形式化主证明与秩引理](https://github.com/henrik3141/NonWolstenholmeWieferichLean/blob/f4299ce9096c29d65393aec86c31cfbd94ba0ac7/NonWolstenholme/Wieferich/Main1.lean) · [两个加权渐近](https://github.com/henrik3141/NonWolstenholmeWieferichLean/blob/f4299ce9096c29d65393aec86c31cfbd94ba0ac7/NonWolstenholme/Wieferich/Asymp1.lean)
+
+
+### 共同 sigma 截面与无条件独立坐标的比较
+
+#84 R34（621a72a75e63）用一个只依赖两个固定原极除子的整截面 $S_D$ 同时消去全部 $Y_{j,d}$ 的复极。在每一充分大的普通处它是原代数局部参数中的单位。对有界 $j$，清极后的整函数有统一的二阶 Nevanlinna 增长，且给出了对**同一个**底数 $b$ 的线性 Padé 检验的有效首非零阶上界。$r=2$ 与 $r=4$ 的区别能否产生正的算术净增益仍取决于同底数差分塔的结构。[R34](../Astra-ShaPair-93e06dda-20261205/results/R34-fixed-integral-sigma-clearing-and-effective-original-linear-jets.md)
+
+这里有两个无条件比较。第一，固定素数 $c\nmid N$ 与任意预定的 $M$，把 R32 的旧模取成 $Nc^M$。原函数 $f_d([c]^kP)$（$0\le k\le M$）的非零线性组合在最大 $k$ 的一个原像仍有真单极：选该原像有精确的 $c^k$ 分量，并以旧奇部区分两曲。共同底数 $\beta$ 固定所有这些极，所以 R33 的残数论证与加法扩张引理给出所有 $Y_{1,d}(c^kz),Y_{2,d}(c^kz)$ 在有限椭圆覆盖函数域并 $K$ 上代数独立。它们在同一批普通研究素上已经因 rank two 而整，因为 $[c]^k$ 是整形式自同态。这一比较保留同一底数，极集合随 $M$ 扩大。[#84 首次核对](https://github.com/Rogerhu12/math-research-public/issues/84#issuecomment-7431589195)
+
+第二，固定任意 $M\ge1$，在 R32 相同区间取**不同**的素数底数 $\beta_1,\ldots,\beta_M$。其证明给 $\gg X/\log X$ 个普通 $p$，每个 $p$ 在候选素数集 $\mathcal B$ 中有 $\gg|\mathcal B|$ 个独立可用的单底数。对 $M$ 元子集双计数，可选一组底数同时在 $\gg_M X/\log X$ 个 $p$ 生成 $\mathbf Z_p^\times$。对任一固定原行 $f_d$，这些素数已使全部 $2M$ 个 $Y_{1,\beta_i},Y_{2,\beta_i}$ 在原形式盘整；由 R34，同一个 $S_D$ 清除全部极，得到同一个统一复增长阶和有界固定深度的系数估计。选定的底数组合可以随区间改变，$M$ 先固定。
+
+这些 $2M$ 个真正的函数仍在 $K$ 上代数独立。取 $f_d$ 的真极 $P$、其残数 $R\ne0$。在 $P+\Lambda$ 选择 $t$，使 $Nt$ 在原周期格的分子不被任何 $\beta_i$ 整除；这由 $\beta_i$ 互素且均与 $N$ 互素的 CRT 给出。在 $z_{\mathbf n}=(\prod_i\beta_i^{n_i})t$，$Y_{j,\beta_i}$ 的残数为
+$$
+ R\sum_{k=j}^{n_i}\binom{k-1}{j-1}\beta_i^k .
+$$
+对 $k\le n_i$ 相应项来自同一 $P$，其余底数也固定此点。若 $k>n_i$ 仍有极，则因所有旧极都被 $N$ 杀死，$N z_{\mathbf n}$ 的分子会被 $\beta_i^k$ 整除，与 $t$ 的选择矛盾。$j=1,2$ 的两个残数因此具有形式 $a_i\beta_i^{n_i}+b_i$ 与 $\beta_i^{n_i}(c_i n_i+d_i)+e_i$，其中 $a_i c_i\ne0$。
+
+任一假多项式关系的系数都在某个有限椭圆覆盖上亚纯。限制每个充分大的 $n_i$ 到固定等差类，能使 $z_{\mathbf n}$ 在这同一个覆盖上恒为一点：$t$ 是挠点在平面上的提升，各整数乘法在该有限挠群的作用最终周期。故每一非零系数在该点的阶与首 Laurent 系数固定。取各项的最大极权，所得关系为这些 $2M$ 个残数所满足的**非零**常系数多项式。每个 $(n_i,\beta_i^{n_i})$ 即使限制于此等差数列仍在 $\mathbf A^2$ 上 Zariski 稠密，因任何 $\sum_h P_h(n_i)\beta_i^{h n_i}$ 恒零均可用最大指数项先消尽各个多项式。两个残数与这对变量双有理等价，各 $n_i$ 可独立变化，其直积亦稠密。这与所取首 Laurent 多项式矛盾。全部复增长估计同时用原固定 $S_D$；上述代数独立与 R33 一样表述于清除极点前的原函数。
+
+由此，单凭任意多个代数独立的整原函数、共用的 $S_D$、同一正比例研究素及统一复阶，尚不能辨出通常群无限额外给出的第三级、第四级。这个比较跨不同底数，并未取得 R34 原同底数差分系统的复杂度或 Padé 首项估计；后者及其分母预算仍是可区分的算术数据。
