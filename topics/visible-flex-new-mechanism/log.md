@@ -396,3 +396,7 @@ native82实际公开/私pull01:09:33，规则均同、QUEUE e39961f0本行仍进
 主会话按上述实际 heads 读回三 README：公开根 b9484a599d60e395cafa7258690df32bca330fc2、课题54ea7190110fd3437ef032ea4d51363d401ac264、私库根f91824ac60d4bc6180e9920d249caacfde83f714，均与已读规则相同，没有新差异。私库 QUEUE blob e39961f09889a83457fdf1c71128ea43b7beed89，本题仍本会话/2026-12-02进行中；其他行不改。
 
 完整实际回执工件15907381006，748B，zip SHA256 94af36e49acdf411741fc55760faff880eddc459be5c945518f02462e69e8b2f。H两句终端记录已由本次实际push更新。下一次计划01:55 UTC，绝限02:32:55 UTC，rerun本job；继续科学构造，不等待同步周期。
+
+### 2026-12-05 · 取紧凑体为真正初态的三种全臂纬圆修形
+
+固定初态为两肘对齐的紧凑实体，逐个重新包初径，再以其十分之一贯穿九时相；旧9.92宽体上界不移用。真圆半径的空间缩窄在整个中央开带及弯臂伸展，保持整极帽；补进真实水平脊长，23/34控双极路各独立，按全面积积分约束，两个材料标布局各用一个共同真张量。登记 [完整输入](./computations/registered-reversed-time-whole-circular-elbows-and-compact-initial-diameter-with-independent-polar-paths-20261205.json)，0旧LP/旧参数筛重算。
