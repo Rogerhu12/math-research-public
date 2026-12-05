@@ -54,7 +54,7 @@ A denominator in a product contributing to \(c_{a,k}\) consists of \(2k\) positi
  [\xi^n]W_k=\binom{2n+2k}{2k}
        \frac{[\xi^{n+k}]f_d}{(b^{2(n+k)}-1)^j}.
 \]
-Here \(f_d\) in the coefficient notation denotes its even invariant germ. The old dilation denominators remain.
+This displayed quotient is for \(n+k>0\); the entry at \(n=k=0\) is zero by the original centering \(Y(O)=0\). Here \(f_d\) in the coefficient notation denotes its even invariant germ. The old dilation denominators remain.
 
 ## Proof of the joint zero bound
 
