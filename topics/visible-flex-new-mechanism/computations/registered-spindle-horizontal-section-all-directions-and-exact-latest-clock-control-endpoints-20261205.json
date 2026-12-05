@@ -1,0 +1,12 @@
+{
+  "source_script": "scripts/r939_test_every_possible_height_direction_against_the_sectional_curvature_of_three_retained_spindle_spheres.py",
+  "source_git_blob": "57e4bec2e7c8d3be24e0d91cd0cd320875582d9a",
+  "dependency_blobs": {},
+  "max_depth": 5,
+  "inputs": [
+    47495688726,
+    47507312233,
+    47507722403
+  ],
+  "scope": "For each requested archived frame test both orientations of the convex-height-section necessity for every possible real height axis, using exact dyadic two-jets at finitely many real stored sites and quadratic projective cube cells. No frozen midpoint metric or world is reoptimized. Also certify the new 475077 endpoint bounds from its actual three-component amplitude."
+}
