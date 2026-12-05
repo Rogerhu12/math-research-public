@@ -55,23 +55,21 @@
 
 - R71固定负P_-的full division tag保原正类全阶；原full星给Q有理h_q及J中norm-one c_q（只依q），[D_qc_q]=原cleared类。端点新分母与diagonal赋值自动配平，仍须真实unit/Frobenius非幂。
 
-- R72–73原signed阶给 $v_p(p^jh_{(p+1)j})\ge s_pv_pj-O_p(1)$；真实GH角平均逐次留数迫首壳零。双bad时三次γ差分原Hodge截面穿壳；旧421b R43供同一γ的加权无限惰p，四真实方向又合成同一三阶算子，联合生成由旧筛短推论给加权无限；全位算术成本未闭。
+- R72–74原signed阶给真实GH逐次首壳消零；双bad时三次真γ差分的完整Hodge截面越壳。四向固定算子及ordinary完整第二壳已付，wild常数保留；全位兼容预算续见R75–77。
 
-- R74同一个三阶差分在选定ordinary/inert两族均过完整首壳；普通谱半径证明保真实wild深常数，亦有Q系数变体。仍须全位共同native整格净预算。
-
-- R75–77同一全位native格在cofinite双bad下有指数分母；固定CRT列与逐χ固定pivot给一套全阶兼容原像，每个固定源真complex正半径，全部前H分母exp(O(H))。无限族无共同盘/已知Dfinite，独立下界仍缺。
+- R75–77同一全位native格在cofinite双bad下有全阶兼容原像，逐源真complex正半径、全部前H分母exp(O(H))。R79独立排任有限个代数物理源；当前无限解析族尚无共同盘/代数性，未得矛盾。
 
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
 
-R77已给一套全阶相容真原像；逐i正半径不等于无限和共同盘，也不自动Dfinite。现在求针对同一原对象的独立下界/有限支持强化；R66真CM角读数非零仍继续。
+R77相容原像与R79有限代数源障碍均已付；缺把真实无限解析族约束到可排范围的桥梁。R78固定域全角读数仍须非零，继续其真非对称部分及净height。
 
 ## 实际同步与规则
 
-15:27重建公部分克隆，R72–74已native pull/rebase推送；私最近真pull14:54。15:46起终端离线，16:15重试仍502；按新main校规则CAS补交，不记pull，恢复即补私小时同步。评论限流已解除。
+15:27重建公部分克隆，R72–74已native pull/rebase推送；私最近真pull14:54。15:46起终端离线，16:20重试仍502；按新main校规则CAS补交，不记pull，恢复即补私小时同步。评论限流已解除。
 
-- public_read_commit: 15f01b359971c1d8e885610a7ba8de185ef89d80
+- public_read_commit: 1c3c1329874cfc3ba046eff663a69b183e5f3406
 - private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

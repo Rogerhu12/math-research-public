@@ -401,3 +401,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R78：两个原全角导数共用固定 old 数域
 
 [完整证明](results/R78-a-fixed-old-field-for-both-full-original-angular-derivatives.md)。用同一两原Ω_d的整Gauss–Manin迭代及CM投影，定义全部真实q邻点的代数b_{d,q,v,k}，特征零完整边际为0，且同一parent Igusa period比较ST高导数。同步Gaussian q-lines上的固定5-torsion trace marker把完整J(v/a)卷积装为一个old域数C_{d,q,k}，无q+1域范数/除法；同一C同时读所有φ(pⁿ)|k+1的原首导。Vélu把marker化为先于q的固定X₁(5) Eisenstein行h=x(T)−x(2T)，实际总质量q(1−q)h是研究p单位；归一可去额外5-splitting。搬回parent CM投影消moving q分母并给v_q C≥ceil((k+2)/(q+1))，但arch q^{k+1}k!仍保。p-unit读数给usual primary零，一般modpⁿ非零给有限。自相关定号部分恰有q+1因子，不能冒称所需非零。
+
+
+## R79：原 compact 截面没有有限个代数物理差分原像
+
+[完整证明](results/R79-no-finite-algebraic-sources-for-the-original-gaussian-differences.md)。任有限个不同split ray-prime真方向γ_i及任正次数r_i，不存在代数Hodge germs Y_i使 $f=\sum_i(T_{\gamma_i}-1)^{r_i}Y_i$。归一域迹先将任意代数cover下降同余塔；真双曲小球principal-value Petersson投影处理所有内部极点并与Hecke相容。对全部有限层holomorphic v，原Petersson相关系数的Z^m和绝对收敛且逐T_i不变，在f上是正球谱密度乘积；故分开整个有限image之和。旧421b R46的单方向方法已归先。若R77所有物理源代数，则必有无限非零源且cover degree+polar degree至少随激活阶k_i增长，不能全为ℓ_i的统一多项式。未证明R77原像具有所需代数性或复杂度界。

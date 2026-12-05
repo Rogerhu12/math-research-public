@@ -141,3 +141,8 @@ root全文读5e84093bad20c841d97622d24e97431556488db4，global独审通过。核
 ### R78 原全角固定域装配（2026-12-05 16:17 UTC）
 
 root全文核0f2a028fc9d6eee00d77fcd0dc0ed01a6e839de7（前版604695），global独审通过。逐核真polarization/KS的q^{k+1}、所有子点共同Igusa母period、Galois同步Morita lines、Vélu完整Eisenstein质量、moving q处parent投影与height2 Newton斜率。补5-axis归一、R60 unit/非unit区别及实际角阵对称恒等；保旧83a R30先例。Brooks书目信息核作者机构及已刊DOI，PDF端点不可用；所需ST作用已有本稿完整局部计算，不假称读取未取得的全文。16:15 native仍502；R66/R77已在#85评论7441134424协调。
+
+
+### R79 有限代数源独立障碍（2026-12-05 16:22 UTC）
+
+root全文核ed9e474983195669039ab298fe9ce7b22fc414de，global独审通过。核Puiseux相对代数闭包上的归一迹兼容、真weighted pullback、hyperbolic disk frame的精确径向weight1密度及各极项角频率；固定层投影后的绝对球系数和、connected B¹平均、距离|n|和正W_ℓ均核。Voight作者版28.5.3全文定理通过检索取到，直接PDF端点失败未伪称下载；旧421b R46已归先。root补真实cover/polar degree下界，不将R77增长当代数性。R78经main前进重试两轮CAS推b258f5cf4609d06f82d3c7d85026658ebf6aa4e4；16:20 native仍502。
