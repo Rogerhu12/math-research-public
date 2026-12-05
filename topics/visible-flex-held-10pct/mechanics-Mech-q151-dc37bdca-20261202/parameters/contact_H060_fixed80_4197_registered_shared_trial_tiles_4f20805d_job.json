@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+    "--plan-sha256",
+    "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_fixed80_4197_registered_shared_trial_tiles_4f20805d.json",
+    "--resume-sha256",
+    "440c3ba6223fe49f1090289453ebaee7f71de8b074e2d0bdff8f42257470b1b0"
+  ],
+  "name": "contact-H060-fixed80-4197-resume-registered-G5-4096-trial-tiles",
+  "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
+}

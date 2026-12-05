@@ -1,0 +1,96 @@
+[
+  {
+    "directory": "results/runs/47491015309/extension-1-contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products",
+    "published": "84a98c9e9e90456bf1342a8a86ced9def80b545e",
+    "manifest_bytes": 32570,
+    "manifest_sha256": "92452be7ce2c1fb62879c71a75a0da7e372777f202fe8c67d44c71881220872f",
+    "producer": "b962abbf6fbe0129c05badd5d9c3d9c24ea0b0462f6bd0c735f6c9f5e3ca0d03",
+    "run": "47491015309",
+    "case": "contact-H060-fixed-free-actual30-through-first-return-with-current-G5-products",
+    "source": "de9835e304b541554d8b51a51a0aca0935e3c899",
+    "archive": {
+      "id": 15930481378,
+      "bytes": 134083585,
+      "sha256": "6d85afaf89275e45da8329a1aece69f1f6a3f3fa4e4290552bbad9942f470b67"
+    },
+    "members": {
+      "phase_history_status.json": {
+        "bytes": 2149,
+        "sha256": "beb08ad95dcbf3aadb9c8b1f6e802065c9c8ad65f7f84a08a1fb59806a000fde"
+      },
+      "source_path_progress.json": {
+        "bytes": 13942,
+        "sha256": "555fafefe5bc268bfb8a4496bac35401db643b4f56585d6c06da791a465cc929"
+      },
+      "phase_sample_cache_stats.json": {
+        "bytes": 16835,
+        "sha256": "3418d02af7266abbf050e2b80248aeefbed4774957c4cafae7cab3b07783b47c"
+      },
+      "source_transport_actual_pending_gradient.json": {
+        "bytes": 686,
+        "sha256": "9ec26c27c26c9f1e4ae6d604a69f367d4f3a198f61dee08346f0f483862c300d"
+      },
+      "failure_small.json": {
+        "bytes": 2664,
+        "sha256": "6b0695798beee947a446385ea09c91a509f19fc485bad5953d2d78d31929db00"
+      },
+      "previous_material_H/selected_endpoint.json": {
+        "bytes": 527,
+        "sha256": "db26dd1348a6d2f50b51161e2182ee23b9ccdd84c2fea609795c4320b26356cc"
+      },
+      "source_step_007.json": {
+        "bytes": 4569,
+        "sha256": "eed85067ddb8eacc798150fe3b12eee3eae983a23bd11baf944bb29430f59be0"
+      },
+      "source_step_008.json": {
+        "bytes": 4566,
+        "sha256": "0866078f9d0b2e0d9fc79f181f03cf4b761c63f06bd07eb4849dfdc0c3ef5c07"
+      },
+      "source_faces_006_source_predecessor.json": {
+        "bytes": 24578,
+        "sha256": "1cb8ee3b8f4207e720767aacd358188e3ab806b7571dc7d5e559db4d882b7396"
+      }
+    }
+  },
+  {
+    "directory": "results/runs/47491015309/extension-1-contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget",
+    "published": "41147aff6bf11e948d6bfad3e7e121b3476a42cb",
+    "manifest_bytes": 7232,
+    "manifest_sha256": "78f29c37b828286db687d00feafd2171b0b4d72aad08548e63ffce3cbd758f23",
+    "producer": "ac2e9c9d518aed0ebd6cbdd6533290ef7af7768aa97340e446a55e973636a344",
+    "run": "47491015309",
+    "case": "contact-H060-fixed80-two-pressure-radii-4197-shared-G5-from-real-budget",
+    "source": "de9835e304b541554d8b51a51a0aca0935e3c899",
+    "archive": {
+      "id": 15930660868,
+      "bytes": 4844869,
+      "sha256": "f2f0d2a6d47d59eb2636c620faa03b76d8131360aa4d40473ba960dd625f1b7f"
+    },
+    "members": {
+      "field/progress.json": {
+        "bytes": 3232,
+        "sha256": "8a151744a648eeb3ccd290445899e0b70f0280a329284f2d5b52698134a39679"
+      },
+      "field/search_rule_timing.json": {
+        "bytes": 273,
+        "sha256": "b071b3da45ac23886992dae4f96652699cc1fd0990efc2e77fc931d1edd2eb47"
+      },
+      "failure_small.json": {
+        "bytes": 2358,
+        "sha256": "bde642cc63d0fcf58df51fbc7a9ef291482b9547fef48ab3702268a7c7e1efa3"
+      },
+      "phase_comparison.json": {
+        "bytes": 10179,
+        "sha256": "e090bb125149e93ee1f10dc74d6e3cc49b742c04d7169fa924d7d226c3ec9302"
+      },
+      "fixed_source_cache.json": {
+        "bytes": 4741,
+        "sha256": "f48c1ce9b96d815a221ad4c7cd6941cc76ef9c0c2f23373d2bd03021174a53d0"
+      },
+      "received_search_start.json": {
+        "bytes": 740,
+        "sha256": "6ca46c422a470efd6f602c04493b8779beb7dff72040f7b586e7a8c550f1a099"
+      }
+    }
+  }
+]

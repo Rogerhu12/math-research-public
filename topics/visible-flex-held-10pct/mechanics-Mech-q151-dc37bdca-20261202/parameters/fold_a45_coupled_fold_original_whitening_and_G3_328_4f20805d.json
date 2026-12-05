@@ -1,0 +1,71 @@
+{
+  "run_id": 47510675329,
+  "job_id": 145645002933,
+  "attempt": 1,
+  "case": "a45-coupled-positive-wall-fold-from-measured-connected-pair",
+  "source_commit": "45387f2c890680f534142240405d447142c54e7b",
+  "numerical_publication": "183583c4d0281ad0394b90fbf668ca5866d2bdbd",
+  "archive_id": 15930454197,
+  "archive_name": "q151-extension-47510675329-1-a45-coupled-positive-wall-fold-from-measured-connected-pair",
+  "archive_bytes": 223242808,
+  "archive_sha256": "4649181bcf49c15d5cf1db2e4f75e6477b6f99cef22119bb745fc744810668a5",
+  "producer": "47510675329/1/a45-coupled-positive-wall-fold-from-measured-connected-pair/15930454197/4649181bcf49c15d5cf1db2e4f75e6477b6f99cef22119bb745fc744810668a5",
+  "manifest": {
+    "path": "results/runs/47510675329/extension-1-a45-coupled-positive-wall-fold-from-measured-connected-pair/run.json",
+    "bytes": 78062,
+    "sha256": "5fe95d64dfdc176126debe4d5ea15920974fad8fbd06575187cd025cfcfbb905",
+    "git_blob": "b902f069d74b67efa21563a97b0cd3f3418698e6"
+  },
+  "entry": [
+    "scripts/fold_a45_connected_pair_actual_center_4f20805d.py",
+    "1a1dfa2292e384ed1edf75d8d0789578d01db3eb466b0b78ce8a0686b2eb6c3e"
+  ],
+  "physical_request": [
+    "parameters/fold_a45_connected_pair_actual_center_4f20805d.json",
+    "4202960857366e06d0f137b100e55aa2999de31a38a11c157c08fef87c818718"
+  ],
+  "physical_contract": "d2aa75384d9bf492a2ca480e5446243181047219f104e59c09706f2b1835b438",
+  "registered_whitening_inf": 3.596228400234286e-7,
+  "source_files": {
+    "identity.json": {
+      "bytes": 173,
+      "sha256": "6f1479c2b1d98f939972541b939a891e53b5aca24702b3d4a3f2d6a7e7f42edd"
+    },
+    "incomplete.json": {
+      "bytes": 137,
+      "sha256": "a3690001ddd05b83ae050397ba1572ea6046a5095564beaabe8dad79a81247ad"
+    },
+    "material_registration.json": {
+      "bytes": 20734,
+      "sha256": "9193d22898f1fffe01c208f756abddd85310a9a8ee55c104523b15155a908c94"
+    },
+    "connected_fold.json": {
+      "bytes": 7788,
+      "sha256": "8215a5f4a47f5e5041e02e3a079983377a62aa2103976556ca4815bcb7f740bd"
+    },
+    "connected_seed.json": {
+      "bytes": 2171,
+      "sha256": "8afae0d29996806fe5d34a31145465e8f52244cf812f5f3142e57d3ce820e911"
+    },
+    "paired_source_replay.json": {
+      "bytes": 3879,
+      "sha256": "44ce49d0dd329051ede3cd85573301993d5a4ee3deb4ff77443837332b75701f"
+    },
+    "points/center-G3-01/G3/progress.json": {
+      "bytes": 11673,
+      "sha256": "bc65db43d3bd919afdfe58105eb403cff9c2d34b4bec0ccc37a24a08bf3136b9"
+    },
+    "points/center-G3-01/G3/states/blocks/fast_inner_eg_8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076/index.json": {
+      "bytes": 1858,
+      "sha256": "ab810c91852b2009f01ce646d7e6331a2e2482c8489cfa2f72d4740a43423f60"
+    },
+    "points/center-G3-01/G3/states/blocks/full_section/index.json": {
+      "bytes": 48198,
+      "sha256": "46af9dd18cd41b047c86bc2bbd28a33f89c48797dc9ee9703907532b6f4513ce"
+    },
+    "points/original_interior/G5/states/blocks/directional_derivatives/index.json": {
+      "bytes": 1773,
+      "sha256": "e41920077222ded89a35098857a6561ec170fc3464ce2401e32162b43f238476"
+    }
+  }
+}

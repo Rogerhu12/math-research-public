@@ -12,6 +12,12 @@ START = "contact_source_path_from_actual_penalty_4f20805d.py"
 HANDOFF = "contact_H060_actual_5deg_source_path_4f20805d.py"
 PHASE = "contact_H060_phase_event_history_4f20805d.py"
 SUCCESSOR = "contact_H060_first_cycle_from_measured_candidate_4f20805d.py"
+MEASURED_CONTINUATIONS = (
+    "contact_H060_phase_chronology_from_true_25_current_4f20805d.py",
+    "contact_H060_first_return_after_30_current_products_4f20805d.py",
+    "contact_H060_first_return_current_products_disk_4f20805d.py",
+)
+REGISTERED_SUCCESSORS = (SUCCESSOR, *MEASURED_CONTINUATIONS)
 POINTER = "source_path_progress.json"
 HASH = re.compile(r"[0-9a-f]{64}")
 MEMBER = re.compile(r"[0-9a-f]{64}[.]json")
@@ -73,7 +79,7 @@ def prior_manifest(task, dest, job, args, current):
         driver = registration["original_driver_sha256"]
     else:
         registration, _ = parameter(task, args, "--resume")
-        if ((script == SUCCESSOR and (registration["physical_plan_sha256"] != current["request_sha256"]
+        if ((script in REGISTERED_SUCCESSORS and (registration["physical_plan_sha256"] != current["request_sha256"]
                                       or registration["physical_model"] != current["physical_model"]))
                 or not HASH.fullmatch(registration["zip_sha256"]) or int(registration["artifact_id"]) < 1):
             raise ValueError("Different prior physical model, plan or archive")
@@ -81,7 +87,7 @@ def prior_manifest(task, dest, job, args, current):
         receipt_hash = registration["receipt_sha256"]
         pointer_hash = registration["pointer_sha256"]
         source = registration["source_sha"]
-        driver = (registration["previous_driver_sha256"] if script == SUCCESSOR else
+        driver = (registration["previous_driver_sha256"] if script in REGISTERED_SUCCESSORS else
                   hashlib.sha256((task / "scripts" / script).read_bytes()).hexdigest())
     relative = Path(path)
     if (len(relative.parts) != 5 or relative.parts[:2] != ("results", "runs")
@@ -97,6 +103,8 @@ def prior_manifest(task, dest, job, args, current):
     identity = (run, attempt, case, source, driver)
     if tuple(old[k] for k in ("run_id", "attempt", "case", "source_sha", "script_sha256")) != identity:
         raise ValueError("Different producer identity")
+    if script in MEASURED_CONTINUATIONS and old["job"]["script"] != registration["previous_driver"]:
+        raise ValueError("Different registered predecessor driver")
     old_plan_flag = "--path-plan-sha256" if script == HANDOFF else "--plan-sha256"
     if argument(old["job"]["args"], old_plan_flag) != current["request_sha256"]:
         raise ValueError("Different prior job plan")
@@ -117,7 +125,7 @@ def held_replay_candidates(task, output, dest, job, archive_id):
     """Map eligible future mirror paths to an existing copy in the same signed history."""
     try:
         script, args = job["script"], job["args"]
-        if (script not in (START, HANDOFF, PHASE, SUCCESSOR) or not archive_id.isdigit()
+        if (script not in (START, HANDOFF, PHASE, *REGISTERED_SUCCESSORS) or not archive_id.isdigit()
                 or int(archive_id) <= 0 or not (output / POINTER).is_file()):
             return {}
         current = json.loads((output / POINTER).read_bytes())
@@ -133,6 +141,15 @@ def held_replay_candidates(task, output, dest, job, archive_id):
             step = "source_step_%03d.json" % int(key)
             obj = node["summary"]
             candidates[step] = (dest / "output" / "path_objects" / obj, obj[:-5], None)
+            if script in MEASURED_CONTINUATIONS:
+                candidate = current["candidates"].get(key + "/source_predecessor")
+                if (candidate and candidate["completed"] and candidate["index"] == int(key)
+                        and candidate["name"] == "source_predecessor"):
+                    field = "-".join(candidate[k] for k in ("operator_identity", "x_sha256", "d_sha256"))
+                    face = current.get("physical_field_reads", {}).get(field)
+                    if face and MEMBER.fullmatch(face):
+                        name = "source_faces_%03d_source_predecessor.json" % int(key)
+                        candidates[name] = (dest / "output" / "path_objects" / face, face[:-5], None)
         if script == START or (script == PHASE and "--resume" not in args):
             return candidates
         old_out, inventory, previous = prior_manifest(task, dest, job, args, current)
