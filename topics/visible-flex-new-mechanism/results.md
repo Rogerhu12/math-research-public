@@ -48,6 +48,8 @@
 
 ## 历史索引
 
+- [Twelve full surfaces with a single rigid positive disk at four times](notes/2026-12-05-rigidly-moving-the-entire-positive-disk-leaves-a-narrower-mixed-annulus-and-exposes-late-hard-distance-shortfalls.md) The actual disk metric is exact and the refined lower collar is within one ppm. The later four-parameter poses fail hard distance requirements.
+
 - [Four complete polar disk solves on the fixed repaired metric](notes/2026-12-05-the-first-height-solve-on-the-entire-positive-polar-disk-improves-the-real-metric-but-loses-ellipticity-in-the-free-collar.md) Changing the height and both planar coordinates improves the independent squared-stretch range. Ellipticity and full-tube tests fail on the actual positive free collar and bridge.
 
 - [Two actual joint position and normal Gram patches after thirty separations](notes/2026-12-05-two-position-and-normal-gram-patches-of-the-tapered-spindle-remain-indefinite-after-thirty-separations.md) Sixty zero-slack linear solves leave both terminal Gram matrices indefinite. The partial result gives no exclusion.
