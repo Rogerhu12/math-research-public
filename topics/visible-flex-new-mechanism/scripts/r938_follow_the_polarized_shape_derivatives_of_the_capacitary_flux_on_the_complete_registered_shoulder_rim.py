@@ -11,11 +11,14 @@ def pair_stress(sol,grad,a,b):
             -av[:,:,None]*bT[:,None,:]-bv[:,:,None]*aT[:,None,:])*sol['measure'][:,None,None]
 
 
-def reports(sol):
+def reports(sol,partners=None):
     L=sol['low'];U=sol['high'];m=(len(L)-1)//4;a=np.eye(len(L))[0];ans=[]
     for name,ids in (('lower_k2',np.arange(3,5)),('lower_k4',np.arange(7,9)),
                      ('upper_k2',np.arange(2*m+3,2*m+5)),('lower_all',np.arange(1,1+2*m))):
-        b,lb=strongest_partner(a,ids,L,U)
+        if partners is None:
+            b,lb=strongest_partner(a,ids,L,U)
+        else:
+            b=np.asarray(partners[name])
         if np.linalg.norm(b)<=1e-12:
             b=np.zeros(len(L));b[ids[0]]=1
         den=np.sqrt((a@U@a)*(b@U@b));da=a@(U-L)@a;db=b@(U-L)@b
