@@ -20,18 +20,24 @@ function values(p,F,z,r,theta=false){
 function normPoly(p,R){
  let total=0;for(let j=0;j<p.length;j++)total+=rowNorm(p[j],0)*R**j;return up(total);}
 function prep(M,J,c){
- let w=calculate(17),g=beginRun(M,J,c,w),state=g.state,h=g.h,clock=g.clock,states=[state],slopes=[null];
- for(let i=0;i<J;i++){
-  if(i)state=rk(state,clock.grid,i*h,h,c);
-  states.push(state);
-  slopes.push(slope(state,clock.grid,(i+1)*h,c));
- }return {states,slopes,clock,h,M,J,c};}
+ let w=calculate(17),g=beginRun(M,J,c,w),state=g.state,h=g.h,clock=g.clock,block=16;
+ let anchors=[state];
+ for(let i=0;i<J;i++){if(i)state=rk(state,clock.grid,i*h,h,c);if((i+1)%block===0)anchors.push(state);}
+ return {anchors,clock,h,M,J,c,block,active:-1};}
 function getPoly(data,i){
- const {states,slopes,h}=data;
- if(i===0){let p=states[0].map(r=>[r,...Array.from({length:3},()=>new Float64Array(r.length))]);return p;}
- return hermite(states[i],states[i+1],slopes[i],slopes[i+1],h);}
+ const {block,h,clock,c,anchors}=data,base=Math.floor(i/block)*block;
+ if(data.active!==base){
+   let state=anchors[base/block],states=[state],slopes=[base?slope(state,clock.grid,base*h,c):null];
+   for(let j=base;j<Math.min(data.J,base+block);j++){
+    if(j)state=rk(state,clock.grid,j*h,h,c);states.push(state);slopes.push(slope(state,clock.grid,(j+1)*h,c));
+   }
+   data.active=base;data.states=states;data.slopes=slopes;
+ }
+ const j=i-base,{states,slopes}=data;
+ if(i===0){return states[0].map(r=>[r,...Array.from({length:3},()=>new Float64Array(r.length))]);}
+ return hermite(states[j],states[j+1],slopes[j],slopes[j+1],h);}
 function curve(data,start,forward,branch){
- const {states,clock,h,M,J,c}=data;
+ const {clock,h,M,J,c}=data;
  let r=start,Dint=0,peak=0,w45=0;
  for(let k=0;k<J;k++){
   const j=forward?k:J-1-k,t=j*h,p=getPoly(data,j),F=clock.F,dir=forward?1:-1,step=h*dir,z0=forward?0:1,z1=1-z0;
