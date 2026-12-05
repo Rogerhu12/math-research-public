@@ -1,0 +1,12 @@
+{
+  "name": "read-a30-fixed-positive-wall-twelve-actual-G3-sections",
+  "script": "receive_a30_actual_fixed_wall_G3_sections_before_time_budget_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/receive_a30_actual_fixed_wall_G3_sections_before_time_budget_4f20805d.json",
+    "--plan-sha",
+    "bc3bdaf9c926a5e31fc93102933dab9d181e4d3b0ba52d8a2d9d4f7a53e08475"
+  ]
+}

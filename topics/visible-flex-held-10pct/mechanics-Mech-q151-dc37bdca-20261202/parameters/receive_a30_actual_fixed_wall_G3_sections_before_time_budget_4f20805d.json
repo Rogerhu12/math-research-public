@@ -1,0 +1,68 @@
+{
+  "schema": "q151-receive-K81-M9-plus24-30-degree-fixed-wall-actual-prefix-v1",
+  "source_directory": "results/runs/47414895521/extension-1-fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks",
+  "run_id": 47414895521,
+  "attempt": 1,
+  "case": "fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks",
+  "source_commit": "423702e5b054d3e9f2cc1841034c21c266355224",
+  "entry_sha256": "7d1ab5921316ee66c9be8b120cf21ad519d12f99f154e35ff2615e1c22253968",
+  "producer": "47414895521/1/fold-a30-fixed-positive-wall-actual-local-force-minimum-and-flanks/15904687516/2e0fa18685ed5ee14bec90105a3f358ae9e8a478b9c056ba8da9e52dfb132702",
+  "run": {
+    "bytes": 178946,
+    "git_blob_sha1": "f8c284fa27c32d53a5e943d436d28e0b56f3cc6a"
+  },
+  "physical_request_sha256": "398ce948c6cabd2639116172772f65b55bb0d2f5fe14c1fdc949983e0654eed3",
+  "wall_mm": 0.011558767283154324,
+  "original_output": {
+    "incomplete.json": {
+      "bytes": 100,
+      "sha256": "c2bbd164b5101c69409d3550d05a3e05daeb0e4b3f6d17246f4684374b0aa982"
+    },
+    "identity.json": {
+      "bytes": 1148,
+      "sha256": "7b4a2f48f21fcd1020b32e5cb8f6787e51a4635131af71b45354dec50f61f296"
+    },
+    "fixed_wall_force_profile.json": {
+      "bytes": 1491,
+      "sha256": "c23880e0ab2d7665ac6b022659289a0e1bbc81683421559bd616eddead5a461b"
+    },
+    "actual_parent.json": {
+      "bytes": 3475,
+      "sha256": "0f7fbd4136b572372cc2683a072e0efca807b243ef1c0c2622fd279d2f2cd120"
+    },
+    "initial_same_wall_section.json": {
+      "bytes": 1948,
+      "sha256": "eb67ca92770bbd333e9e8e89ecb5bfb2af24a43f6d35d1704435e1bbdcc9f609"
+    },
+    "points/minimum_force/G3/source_phase_times.json": {
+      "bytes": 45933,
+      "sha256": "ec95a5dacdafee222b682e0bda2e0e5b0d369f8660764e35e3228f9547ea20e6"
+    },
+    "points/minimum_force/G3/source_block_receipts.json": {
+      "bytes": 691,
+      "sha256": "a64e18bca9c0859ff76d75978bb4e84850ecd9a0b7e9e9acd05cd675d3df61a9"
+    },
+    "points/minimum_force/G3/reframed_prefix.json": {
+      "bytes": 680,
+      "sha256": "869d6830cd0e349fba09d9baa15469761bc597b3d2a006c19730998500dec583"
+    },
+    "points/minimum_force/G3/progress.json": {
+      "bytes": 130949,
+      "git_blob_sha1": "255f35cd146c995e487459059f6f95724b4b10d4"
+    }
+  },
+  "completed_H_fields": [
+    "bd70355b3100782a51b73b498f42699f2df5b20c77637e0de8b8e51fb06e7671",
+    "262d04d989c6e406738d59b11cba2b46d0c1495f596617db2c4f9e1a68765535",
+    "70bcc3a42d92df47612e89893573488aa429bf1a9e38cad52a1ad43af729933f",
+    "a46c6c325e74919d5e3ba5d32e963a19dc21c5fc84a21c416b0e88eaf19aa370",
+    "6efd080080b3c365d7be8a46a3a8125c4706de7ba16bd3debffc6cb1528beda5",
+    "3c07517a4a8a37d924a135362081c3ac70677b780232136768832a0b46ed328a",
+    "bc9e047754e6c1b095470753507071de8208ee706673b60f6514eb309a75b75f",
+    "5ff3bacc94c6b37244aa892407aa6afad346c1e7ec042e5dd206ad185c5cbde4",
+    "c7a92da0dbebc13a75e27f0f08abf18e62b480fe49c32fecf958ed3a503b0ae6",
+    "429c3de34fa12bb9ffae6fcc3e1a690ad2a338a5de093d1f540ddc1808ed50d0",
+    "1c3a164f92374bdc7f2770219c331d64e55d6989197ef0c8073038a99bb6b276",
+    "1df5b9321e51c9b92112453a0547b78208701afa73daf9930b9e4ddc5f970cb5"
+  ]
+}
