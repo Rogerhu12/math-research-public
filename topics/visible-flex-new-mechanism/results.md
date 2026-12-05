@@ -414,3 +414,5 @@
 - [475078 的五帧实外镜弧长和整面二阶读数](notes/2026-12-05-47507833988-the-true-outer-mirror-length-control-increases-both-weak-arcs-but-the-two-registered-length-windows-remain-disjoint.md) 记录三组受限转向、两套整图及弱镜长度的实际改善。最宽的两个五帧长度窗仍差 .08696/.13297，五张图均发生折叠。
 
 - [十三组新受口的连续硬片法管、初末半径与四个短肩开领](results/R939-the-enlarged-round-receiver-and-its-moving-nonround-isometric-caps-preserve-both-hard-normal-orders-and-a-strict-diameter-budget.md) 的末节给出 266,240 个有向闭盒的证明和 47509271407 回执。全时最低物理帽高大于 1.1678、最小主曲率半径大于 .8893，硬件间距大于 .7878，两序 .36 法球均成立。
+
+- [475088 两组对调外镜弧长同时匹配，五张正截面实物完成联合更新](notes/2026-12-05-47508873271-both-crossed-physical-mirror-lengths-close-and-five-complete-spindle-worlds-retain-positive-height-and-bearing-through-five-joint-updates.md)。肩切在 .045，$S=1.49$，初末长度在两套持出网均相差不到 $7\times10^{-7}$，五次联合更新全取。直径、全曲率、实法球和相对共同度量仍超标。
