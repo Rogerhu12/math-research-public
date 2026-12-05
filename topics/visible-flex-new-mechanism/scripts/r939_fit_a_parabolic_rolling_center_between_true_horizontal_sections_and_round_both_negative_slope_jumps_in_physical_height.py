@@ -14,13 +14,19 @@ def windows(left,right,L,r):
     ce=(np.sqrt(left[5])+np.sqrt(right[5]))**2
     return lower,lo,ce
 
-def fit(left,right,lo,hi,r,n,ngrid,ndense):
-    L=hi-lo;A=donor.Basis(lo,hi,6,n)
+class HalfTurnBasis(donor.Basis):
+    def __init__(self,lo,hi,spans,n):
+        super().__init__(lo,hi,spans,n);self.na=n//2
+    def mirror(self,j):return j%(self.n//2)
+
+def fit(left,right,lo,hi,r,n,ngrid,ndense,half_turn=False):
+    L=hi-lo;period=np.pi if half_turn else np.pi/2
+    A=(HalfTurnBasis if half_turn else donor.Basis)(lo,hi,6,n)
     def layout(u):
         P=left.section(np.full_like(u,lo),u);Q=right.section(np.full_like(u,hi),u)
         l,h,c=windows(P,Q,L,r)
         return P,Q,l,h,c
-    u=np.linspace(0,np.pi/2,ngrid);P,Q,l,h,c=layout(u)
+    u=np.linspace(0,period,ngrid);P,Q,l,h,c=layout(u)
     j=np.argmin(h-l);data=dict(pointwise_window=float((h-l)[j]),angle=float(u[j]),
                                lower_at_worst=float(l[j]),upper_at_worst=float(h[j]))
     if h[j]-l[j]<=0:return None,data
@@ -29,7 +35,7 @@ def fit(left,right,lo,hi,r,n,ngrid,ndense):
     y=np.r_[-l,h,c]
     s=linprog(np.r_[np.zeros(A.na),-1.],A_ub=X,b_ub=y,bounds=[(None,None)]*(A.na+1),method='highs')
     if not s.success:raise ArithmeticError(s.message)
-    b=s.x[:-1];v=np.linspace(0,np.pi/2,ndense)
+    b=s.x[:-1];v=np.linspace(0,period,ndense)
     P,Q,l,h,c=layout(v);Y=A.angle(v,0)@b;rad=Y+A.angle(v,2)@b
     d=Q[0]-P[0];qz=(2*Y/L**2)/np.hypot(1.,np.maximum(0.,abs(d)-Y)/L)**3
     sl=np.stack((Y-l,h-Y,c-rad))
@@ -50,7 +56,8 @@ class Bow:
             for mask,name in ((l,'left'),(r,'right'),(i,'bridge')):
                 if mask.any():H[:,mask]=self.section(z[mask],u[mask],name)
             return H
-        P=self.left.section(np.full_like(z,self.z0),u);Q=self.right.section(np.full_like(z,self.z1),u)
+        angle,idx=np.unique(u,return_inverse=True)
+        P=self.left.section(np.full_like(angle,self.z0),angle)[:,idx];Q=self.right.section(np.full_like(angle,self.z1),angle)[:,idx]
         x=(z-self.z0)/L;w=x*(1-x);D=Q-P
         b,bp,bpp=[self.A.angle(u,j)@self.c for j in range(3)]
         return np.stack((P[0]+x*D[0]-w*b,(D[0]-(1-2*x)*b)/L,2*b/L**2,
