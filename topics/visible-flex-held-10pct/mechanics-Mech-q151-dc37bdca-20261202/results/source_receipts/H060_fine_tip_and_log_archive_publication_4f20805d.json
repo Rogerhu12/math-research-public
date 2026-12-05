@@ -1,0 +1,31 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "jobs": [],
+  "measured_source": {
+    "checkpoint": "1cf6af76ce5331f33e0255b9fd748439cf12cd1b",
+    "run": 47442103031,
+    "job": 145422249480,
+    "artifact": 15903222336,
+    "receipt": "results/contact_H060_soft_free270_phase635_fingertips_received_4f20805d.json",
+    "bytes": 28584,
+    "sha256": "0bd2bae99e366b5a47f7cf866b5549c70e7333157c7cfedcf0c8285c54c8e7f9"
+  },
+  "archive": {
+    "checkpoint": "134f08e7900008999b06b339f4d9985bdf5a14d4",
+    "path": "notes/RUN_LOG_batches_149_to_157_4f20805d.md",
+    "bytes": 11259,
+    "sha256": "f6bcc215bc60debabf93a9bdef1b5741b39bd77d601d4bdb2e9a225e41167f4c",
+    "index_bytes": 363,
+    "original_158_log_bytes": 96951,
+    "original_158_log_sha256": "568b355ba7301432ba2357232b5537fc791beba32b044f197efb0aeb4c458ad0",
+    "compacted_before_new_receipt_bytes": 86055,
+    "compacted_before_new_receipt_sha256": "153bba0b68ac46ba0f95c59d0823342ec4724ded730cf2f68c816205fef4b3c9",
+    "restoration": "Remove the appended H060 fine-tip receipt section; replace the 363-byte 149-to-157 index section with the archived 11259 literal bytes to reconstruct the complete 158 RUN_LOG.",
+    "literal_restoration_verified": true
+  },
+  "publication_scope": "Receipt and lossless own-session log compaction only; the active request, report, physical inputs and accepted numbers are not changed.",
+  "written_log": {
+    "bytes": 87166,
+    "sha256": "23460abf6df4d3d42aa8eed34f41a4ebb4233e0981c879ea6559599560283454"
+  }
+}
