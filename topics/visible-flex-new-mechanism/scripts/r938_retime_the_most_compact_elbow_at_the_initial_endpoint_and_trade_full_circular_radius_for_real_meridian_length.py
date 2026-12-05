@@ -1,5 +1,8 @@
 """Start from the aligned compact sphere, balance true area and tune the physical meridian length using circular radii."""
 import json
+import os
+from urllib.request import Request, build_opener, HTTPRedirectHandler, urlopen
+from urllib.error import HTTPError
 import sys
 from pathlib import Path
 import numpy as np
@@ -139,13 +142,38 @@ def compact_bound(c,length,drop,mesh):
     return float(2*(f(out.x)+speed*RAD/(2*(mesh-1))+.000015)),float(out.x)
 
 
+def prior_families(job):
+    class NoRedirect(HTTPRedirectHandler):
+        def redirect_request(self,req,fp,code,msg,headers,newurl):
+            return None
+    url=f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/jobs/{job}/logs"
+    hdr={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'r938-restore-complete-frames','Accept':'application/vnd.github+json'}
+    try:
+        data=build_opener(NoRedirect).open(Request(url,headers=hdr)).read()
+    except HTTPError as e:
+        if e.code not in (301,302,303,307,308):raise
+        data=urlopen(Request(e.headers['Location'],headers={'User-Agent':'r938-restore-readonly'})).read()
+    marker='REVERSED_CIRCULAR_MOVIE {'
+    rows=[json.loads(line[line.index(marker)+len(marker)-1:]) for line in data.decode('utf-8-sig').splitlines() if marker in line]
+    if len(rows)!=2 or any(len(row['frames'])!=9 for row in rows):raise ValueError('incomplete two-family recovery')
+    return rows
+
+
 def main():
-    cfg=json.load(open(sys.argv[1]));out=Path(sys.argv[2]);families=[]
+    cfg=json.load(open(sys.argv[1]));out=Path(sys.argv[2]);families=prior_families(cfg['recovery_job']) if cfg.get('recovery_job') else []
+    if families:
+        (out/'restored_two_complete_families.json').write_text(json.dumps(families,indent=2)+'\n')
+        print('RESTORED_PRIOR',len(families),[v['taper'] for v in families],flush=True)
     for first,last in cfg['tapers']:
         c=Circular(first,last);path=Paths(c,*cfg['path']);fine=Paths(c,*cfg['fine_path'])
-        target=path.minimize(np.pi,0,0)
+        target=families[0]['target'] if families else path.minimize(np.pi,0,0)
         def dist(ext):return c.aligned_distance(ext,c.radius_drop(ext))-target
-        max_ext=brentq(dist,0,1.2,xtol=3e-13)
+        hi=.30
+        for bound in [.30,.45,.60,.75,.90,1.05,1.20]:
+            if c.area(bound,.47)>c.target:break
+            hi=bound
+            if dist(hi)>0:break
+        max_ext=brentq(dist,0,hi,xtol=3e-13)
         capbound,cen=compact_bound(c,max_ext,c.radius_drop(max_ext),cfg['diam_mesh'])
         radius=.1*capbound
         rows=[];refG={k:[] for k in cfg['tags']}
@@ -193,5 +221,5 @@ def main():
         families.append(fam);print('REVERSED_CIRCULAR_MOVIE',json.dumps(fam),flush=True)
     (out/'summary.json').write_text(json.dumps(families,indent=2)+'\n')
     np.savez_compressed(out/'compact_initial_closed_spheres.npz',base=ref.A0,controls=np.array(
-        [[[q['t'],q['length'],q['drop']] for q in f['frames']] for f in families]),tapers=cfg['tapers'])
+        [[[q['t'],q['length'],q['drop']] for q in f['frames']] for f in families]),tapers=[f['taper'] for f in families])
 if __name__=='__main__':main()
