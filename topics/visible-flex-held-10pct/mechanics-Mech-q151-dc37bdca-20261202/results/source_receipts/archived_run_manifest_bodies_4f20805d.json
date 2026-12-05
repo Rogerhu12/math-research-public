@@ -5885,6 +5885,14 @@
       "producer_script": "contact_measured_synchronous_pad_penalty_exact_weights_4f20805d.py"
     },
     {
+      "path": "results/runs/47494052375/extension-1-contact-H040-soft-sync-out115-634-fine-pads-actual-penalty128-to256/run.json",
+      "bytes": 23612,
+      "sha256": "14a49bdb8891b13fc20828bef63d14a9c787004a4557702d10fa64739dace01f",
+      "git_blob": "9bb323fc60887b1e3b79ebc8b8e138e0085884eb",
+      "source_commit": "74d22dfd07027c74c843e6ec6837941d8b7a0dd4",
+      "producer_script": "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py"
+    },
+    {
       "path": "results/runs/47494052375/extension-1-contact-H060-soft-sync-first-return-after-actual10-own15-low-search/run.json",
       "bytes": 2296,
       "sha256": "0315f7763dc08a8d497cb0f502f123849256280cee3ea9a5ceef8ff0b9f60554",
