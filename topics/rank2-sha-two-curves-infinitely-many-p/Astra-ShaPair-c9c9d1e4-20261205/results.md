@@ -88,3 +88,6 @@
 
 
 - [R44](results/R44-fixed-miller-kernels-and-linear-pade-rank-for-the-original-ordinary-rows.md)（已证明，中间结果）：两条原普通加法Miller谱在同一固定[N]覆盖上由H_d∈Q(E)逐项实现；whole-period实际Hankel在density-one split p均满秩，且两条原L列在8deg(H137/H219)(L−1)<p−2B时联合满秩。固定函数先行归a091R7、trace计数归母58b；完整CLS的三核移动log权未消，仍需原总量横向非零。
+
+
+- [R45](results/R45-the-exact-second-smith-layer-of-each-original-ordinary-hankel-matrix.md)（已证明，中间结果）：对两条实际g_d及每个u≥1，2m×2m原ordinary Hankel在relative-density-one split p具有精确Smith (1^m,(p²)^m)。全部二层谱节点det为固定非零F_d∈Q(E)读数的p次幂乘单位；真极、primitive FFT、全部Hasse交叉项、整p!操作及整数Schur均已证明。逐块unit不控制原中心的指定全和，通常Ш目标仍未完成。

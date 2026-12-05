@@ -25,16 +25,10 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 - R1 e1b840d4、R2 4f8ee8d9：全部奇p、全深原Cq非零兑现usual有限；失败迫原阶的0<α<1分数矩有界。真正水平非零及矩下界未证。
 - R3–R33：已付原219的固定Borcherds/Hecke对象、全部Gaussian与CM乘积、原Hilbert torus/属周期、全辅助二次初项、共同局部格及固定旧级全Farey/Eisenstein迹；一般Hecke级数归Merel，单Q全深平方归旧371 R31。完整证明、提交和逐项边界保留在results.md。局部/单轨/特征零非零不能代替完整原量的横向非零。
 
-- R34 a6c3d973：由#85 R14真差分式，在各循环零均值空间只除单位，若干小素数生成G后精确重构L−全局均值，不损失一位；原二位判据只需真Z_b modπ²。Pollack给逐p O(p^(5/16)logp)、整区间O(X^(15/32))的短行源分母度/高，绝不把这界移到完整输出。
-
-- R35 b1c914ee：旧十三Gaussian筛法准确适配普通G=Fp×/μ4，固定13有理素数中某一b在加权和发散的split p族生成G；R34给完全固定degree≤420源的无精度损失重构。固定2/3/5/7共同源degree21也适用定量筛族；真实全迹仍待非零。
-
-- R36 9ba6df7d：原CLS第一位全部非恒L/J0/J1模态及J2端均值化为固定CM germ的Taylor系数，给完整循环卷积；再按旧有限Fourier变换压回真实P与P′=[π⁻¹]P。Ω、移动除法多项式消去，原总量仍未知；只算第一位谱，不宣称第二位已完成。
-
-- R37 84ba83af：惰p取M=Φ₂p(p)、R=rad M，整个E₁[M]为Fp²p/Fp²点迹核；完整primitive权二次和精确等于原Θ_d,R首二次位。Gauss/Euler/period及非primitive零mask付清。1−O_d(p⁻⁴)真Frob轨各自贡献非零，所有轨总和仍未知。
-
-- R38 a0a679e8：原零log矩给Q₁/π=Q₂/(2κ)−πQ₃/(3κ²) modπ²，完整奇异常移由可逆2×2矩阵付两位；共振bₚ₋₁的π留数1。补b后首位移到三次项，补7b/2则原全标量乘单位−13（modπ），实际非零仍缺。
-
+- R34 a6c3d973、R35 b1c914ee：原Gaussian迹在零均值循环只除单位重构；Pollack短源界不移到完整输出。准确适配旧421 R43后，十三固定小素数之一在加权发散split族生成Fp×/μ4，固定degree≤420源已付；完整迹非零仍缺。
+- R36 9ba6df7d：原CLS首位全部L/J0/J1模态及J2端均值给固定CM germ完整卷积，旧pole Fourier压回真实P/P′；第二位谱未宣称。
+- R37 84ba83af：惰p的整个E₁[Φ₂p(p)]精确为点迹核，完整primitive二次读数含全Gauss/Euler/period及零mask；几乎全部单轨非零不代全和。
+- R38 a0a679e8：真实零log矩和共振bₚ₋₁留数给原两位整可逆传输；补b移首位到三次，补7b/2使完整量乘单位−13，横向非零仍缺。
 
 - R39 34145998：原共同Ω下(2,4)两χ行列式D≠0，每一复嵌入|D|∼p³；两项交比全嵌入离1且下降K(μ_(p−1)/2)。原所选处无条件≥5、两CLS测试失败≥7、两usual主部实际无限≥9；量词不互换，尚缺无穷p的<9上界。
 
@@ -46,13 +40,15 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 
 - R43 392ed0a8：惰p上四个真高坐标a=3/7/11/15以整插值恢复原h_p modp⁴；同一四行的两曲det经固定h₃归一为非零有理数，基线v≥5、双坏v≥7。全窗口坐标整性、高anchor单位和Euler正性主指数均付；每p非零不供统一上界。
 
-- R44（本次提交）：普通加法Miller谱逐项等于固定素于p的[N]覆盖上H_d∈Q(E)的p次幂；两完整原行的whole-period Hankel在density-one split p均满秩，且8deg(H137/H219)(L−1)<p−2B时两条L列合并真满秩。保留a091R7固定dual函数及母58b的计数优先权；完整CLS仍含全部B0/B1/B2权与移动log，未证非零。
+- R44 e06d6a04：普通加法Miller谱逐项等于固定素于p的[N]覆盖上H_d∈Q(E)的p次幂；两完整原行的whole-period Hankel在density-one split p均满秩，且8deg(H137/H219)(L−1)<p−2B时两条L列合并真满秩。保留a091R7固定dual函数及母58b的计数优先权；完整CLS仍含全部B0/B1/B2权与移动log，未证非零。
+
+- R45（本次提交）：对两条真实g_d、每个u≥1，在density-one split p上2m原Hankel的Smith恰(1^m,(p²)^m)，m=(p−1)/4。完整二层谱det=unit·F_d(Z)^p，F=B0B2−B1²∈Q(E)有真单极；primitive旧FFT与y权的共同非零给证明。真p!行列差商整性和原首块unit后Schur已付；非线性逐块unit不推出原中心总和非零。
 
 ## 正在推进
 
 原全量非零仍缺。R35固定短源、R36首位全谱、R37完整点迹核、R38两位共振矩阵均已付清。有限α全留数公式虽把旧点局部jet压到≤3，但完整求和回到同一个M_s，所有额外Bernoulli项抵消；只存notes，不另登记结果。三坏Euler因子能使两条完整二次张量都零，同时几乎所有单轨贡献非零；不能把轨非零代全和。
 
-R39真两χ行列式已有原处5/7/9阶阈值，尚缺横向上界；#85 R20 415fb773已证明其实际值域增长，不重做。R40固定四次角色给完整和的浅赋值，实际分支仍增长。R41已完成原K_p全部Bell/端项消元；notes已证两真实a_(d,4h+1)全体严格交替号及显式完整标量下界，但正性不排模p整除。继续其两真实有理系数序列的水平非零、固定Witt/椭圆对数补偿及原Cq全群迹。惰性旧137 R1082、219 4ec5 R3已给更强usual残余界，不重做私新稿较弱桥。
+R39真两χ行列式已有原处5/7/9阶阈值，尚缺横向上界；#85 R20 415fb773已证明其实际值域增长，不重做。R40固定四次角色给完整和的浅赋值，实际分支仍增长。R41已完成原K_p全部Bell/端项消元；notes已证两真实a_(d,4h+1)全体严格交替号及显式完整标量下界，但正性不排模p整除。R44/R45已付真实第一、二层rank/Smith；继续原中心约束与这些完整块的关系及原Cq全群迹。惰性旧137 R1082、219 4ec5 R3已给更强usual残余界，不重做私新稿较弱桥。
 
 同行#84 R25 5ea0f80a、#85 R19 f677b591已给首位共同K_p及固定旧支撑读数；#85 R22 06c9a218给固定四元germ对角，未证非零。GAPS c06b428b含最新文献和量词审计；既有Bost/p-curvature、Gaussian逆级数分母和原高度障碍不重走。私q-bsd R4948的λ≤2或两λ和≤5仍缺横向上界。
 
@@ -60,7 +56,7 @@ BFKS已刊Th1/4加R35五候选构造已给同一个polylog小b同时生成tame�
 
 ## 同步、规则、环境
 
-2026-12-05：公库最近实际pull于03:55:44 UTC，11539aa81aa604c01376093cca02b6719590b6a4；私库03:32:00 UTC，51c34dabd477da4f9e9ff79c48dafa526befc47f。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
+2026-12-05：公库最近实际pull于03:59:26 UTC，6ca14fd5dedd9c34cb5c18855293328d614a86e3；私库03:32:00 UTC，51c34dabd477da4f9e9ff79c48dafa526befc47f。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
 
 native失效时按根8/17用fresh-head API CAS顺推本会小文本，不用force；失败/API读点不算pull。03:31恢复后两库新tree:0 depth50部分clone/pull均成功，三README未变。凭据仅命令行环境，H<10KB、其他MD<100KB。
-R41及符号notes、R42、R43均已推并核远端；先前issue secondary限流已于03:38:29 UTC恢复，#86合并评论7431222741通告b9、R42、R43、c06b及7207，无未发通告。R42本地aedbf83b及03:35本地462d76a4非快进后立即pull --rebase超时，不记成功pull；重复small-generator稿不推，采用global c06b。03:49公库新blob:none depth50 sparse-index clone/pull成功，README未变。每条结论单独推并通知issue，数学持续。
+R41及符号notes、R42、R43均已推并核远端；先前issue secondary限流已于03:38:29 UTC恢复，#86合并评论7431222741通告b9、R42、R43、c06b及7207，无未发通告。R42本地aedbf83b及03:35本地462d76a4非快进后立即pull --rebase超时，不记成功pull；重复small-generator稿不推，采用global c06b。03:49公库新blob:none depth50 sparse-index clone/pull成功，README未变。R44 e06d6a04 native rebase后推成功、远端逐字核，#86评论7431466002。每条结论单独推并通知issue，数学持续。

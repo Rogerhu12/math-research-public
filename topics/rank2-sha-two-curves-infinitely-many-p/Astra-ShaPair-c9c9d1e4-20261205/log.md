@@ -168,3 +168,12 @@ root亲读BFKS作者PDF Th1/4与R35全文，复核global五候选构造：tame�
 公库03:49:34 UTC在/tmp/c9c9d1e4-public-0350以blob:none/depth50/sparse-index实际clone+pull，读取97e891cb16d8239c0869b3e0d3b879c6c68fa10c；根与题README blob仍b9484a59/4efd0d91。私库上次实际pull03:32:00 UTC，51c34dab，未把API读取算pull。03:38:29 #86合并评论7431222741成功，先前限流通告已清。
 
 继续由局部代理核查两层真实Smith形及完整Miller乘子的交叉项；global独立审计并追踪#84 R32/R33、#85 R26和新会7e39，不将reference unit或别的Mellin分支当原中心成功。
+
+
+## 2026-12-05 03:59 UTC — 两条原ordinary Hankel的精确第二Smith层
+
+R44已在e06d6a0499a169eae22f021285e6988e30d4c2c7推送，结果blob ae2eee4436b42036fdbfae59c93ffa8772d48e2a逐字核，#86评论7431466002。首次push非快进，立即pull --rebase于03:55:44 UTC成功读取11539aa81aa604c01376093cca02b6719590b6a4；公根/题README无变，更新HANDOFF后amend再push成功。
+
+R45局部整稿98333d52由root与global分别逐式审完。真特征零算子U=(D^p−a_pD)/p!先作用后减模；U不是导子，Miller乘子的(Dh)^p项保留，完整2×2det才消去cλ−ℓ。共同K_X在S∈E[N]的leading −e_X(S)/(Nz)、h的−y(X)w²项给F真单极。primitive旧FFT皆非零，odd删零Fourier可逆与dyadic T0反对称证明y权在至少同一primitive频率非零。归一大矩阵unit之外，原首块unit单独付清，最后真整数Schur给Smith=(1^m,p²^m)。所有u≥1及两曲同时，除O(√X)split例外。
+
+主目标仍未完成。二层的固定谱det非零是非线性约束；原usual∞的零log矩是全节点指定和，不能逐项分配。继续检查中心三行与真Schur余项，局部代理不扩成仅添reference单位的系列。另已全文读#84 R32 46fab499的共同polylog β、完整annulus norm及同char0 Δ⁻⁴ germs；其跨区间高度预算未付，正在与真实原矩阵对接。
