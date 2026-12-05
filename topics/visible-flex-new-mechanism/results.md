@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Local focal tests of a new physical-height fit](results/R939-a-physical-center-height-redistribution-reduces-the-quarter-time-contact-but-local-optimization-finds-a-lower-shoulder-focal-fold-at-half-time.md) The true quarter-time contact decreases; the half-time offset still folds near the lower shoulder.
+
 - [Physical redistribution of center-section heights](results/R939-redistributing-the-physical-heights-of-rolling-center-sections-gives-finite-affine-curvature-windows-at-fixed-total-height.md) A single positive speed with one linear height moment controls the exact mixed-angle center curvature through finite affine sufficient bounds.
 
 - [Three physical wide-center repairs and a half-time focal fold](results/R939-six-real-section-changes-improve-three-wide-center-curvature-fits-but-an-independent-layout-rejects-the-half-time-outer-immersion.md) Six finite changes improved the preparatory curvature readings. The dense final half-time minimum focal factor is −0.447678; four common-metric line-search fractions were rejected.
