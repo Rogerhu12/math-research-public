@@ -101,3 +101,5 @@
 - [The lower shoulder's second harmonic](notes/2026-12-05-47453311962-the-lower-shoulder-second-harmonic-carries-the-leading-capacitary-flux-mismatch-on-the-saved-polar-forms.md) accounts for a .024746 tolerance discrepancy on both stored polar energy pairs. Exact dyadic witnesses isolate the rim's second harmonic from the previously measured all-clock conflict; continuous-surface transfer remains open.
 
 - [两张有号宽环的真实空间改形与跨界距离势](results/R938-a-spatial-separation-potential-lengthens-the-two-signed-wide-bodies-while-retaining-every-hard-endpoint-jet.md)。两张固定参考的跨界短链增至1.408989和.968822，仍短于所需经长。
+
+- [The complete polar surface after 29 accepted spatial and material updates](notes/2026-12-05-47452158160-two-harmonic-area-fields-and-a-radial-conformal-search-on-the-complete-polar-surface.md) reached relative Gram errors .14910/.14884 and peak curvatures 3.3270/3.3331 on two layouts. The selected radial conformal factor was one. The two finite boundary forms gave an all-clock discrepancy above .0314.
