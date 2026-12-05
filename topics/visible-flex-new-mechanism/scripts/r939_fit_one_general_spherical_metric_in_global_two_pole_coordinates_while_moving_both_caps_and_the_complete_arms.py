@@ -8,6 +8,7 @@ from scipy.optimize import linprog
 from scipy.spatial import ConvexHull,cKDTree
 from scipy.spatial.distance import pdist
 
+import r939_certify_every_time_and_both_poles_of_the_complete_spherical_material_chart_from_its_finite_spline_controls as orientation
 import r939_read_the_two_physical_polar_jets_and_all_cartesian_material_derivatives_in_the_same_global_sphere_chart as fields
 import r939_optimize_the_complete_two_spindle_cap_sphere_with_a_single_metric_and_two_fully_registered_angular_coordinates as physical
 
@@ -169,11 +170,11 @@ def run(cfg,out):
     coef,fit=fit_scalar(pairs,coef)
     prev,_=evaluation(y,base,guard,ts,charts,scalar,coef);score=worst(prev)
     start=dict(raw_polar_chart=first,common_scalar=prev,fit=fit,energy_linear_residual=err)
-    stages=[];held=[];tip_error=[];geometry=[]
+    stages=[];held=[];tip_error=[];geometry=[];chart_certificate={}
     def save():
         (out/'summary.json').write_text(json.dumps(dict(initial=start,steps=stages,held=held,geometry=geometry,
              six_derivative_closure=tip_error,chart_basis=cfg['chart_basis'],scalar_basis=cfg['scalar_basis'],
-             cut=cyl.end,statistic='physical I relative to one general positive spherical tensor'),indent=2)+'\n')
+             cut=cyl.end,orientation_certificate=chart_certificate,statistic='physical I relative to one general positive spherical tensor'),indent=2)+'\n')
         np.savez_compressed(out/'recover.npz',shape=y,reference=base,chart=np.stack([ch.coeff for ch in charts]),
                             shift=np.stack([ch.constant for ch in charts]),scalar=coef,times=ts)
     save();print('GLOBAL_SPHERE_INITIAL',worst(first),score,flush=True)
@@ -192,6 +193,8 @@ def run(cfg,out):
         stages.append(dict(directions=columns,linear_minimum=minimum,physical_step_norm=float(np.linalg.norm(dy)),
                            accepted=keep is not None,trials=trials,kept_error=score))
         save();print('GLOBAL_SPHERE_REAL_STEP',stage,stages[-1],flush=True)
+    chart_certificate=orientation.certify(charts,spaces,cfg['orientation_sectors'])
+    save();print('GLOBAL_SPHERE_DETERMINANT',json.dumps(chart_certificate),flush=True)
     for n,m,phase,roff,ang in cfg['held']:
         grid=Grid(cyl,p,n,m,phase,roff,ang)
         tset=np.linspace(0,1,17);test_ch=interpolate_charts(ts,charts,tset)
