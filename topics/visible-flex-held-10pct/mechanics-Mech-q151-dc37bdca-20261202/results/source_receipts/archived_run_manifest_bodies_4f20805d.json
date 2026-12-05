@@ -6083,6 +6083,14 @@
       "git_blob": "37581409316a53bd60893294dcddc198736629a5",
       "source_commit": "454affd822f8455fddc39fea65d4364eea94edc1",
       "producer_script": "contact_639_remaining_first_return_actual_resume_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47510675329/extension-1-a90-read-original-G3-G5-coupled-fold-centers-and-resolution/run.json",
+      "bytes": 1718,
+      "sha256": "b3f59818877fc8deb0f31cec3722f2cc635ae96ed7771254020cd20449e1230d",
+      "git_blob": "1801b719350bfd7b23279590baaeb2c232c022f9",
+      "source_commit": "88016b927c88b5c37310353013be37049734d6e1",
+      "producer_script": "receive_a90_measured_coupled_fold_source_4f20805d.py"
     }
   ]
 }
