@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Nine yawed wide rolling centers and six positive-side contacts](notes/R939-nine-rotated-wide-rolling-center-surfaces-retain-their-two-hard-collars-and-six-later-frames-have-a-positive-side-ball-penetration.md) Six later frames contain a measured free-to-free ball violation. The terminal half-area gap is −0.03556.
+
 - [两种真实上帽刚转后的整面积与穿球实测](results/R939-two-rigid-yaws-of-the-true-upper-spindle-give-twenty-area-matched-wide-trials-and-produce-new-signed-ball-violations.md) 二十张完整外表工作面积都有根，独立积分最大差 .005123。初态整体直径严格界继续成立，终态两种旋转均出现穿球。
 
 - [全连续初态直径小于2.98，真实强弱镜弧长严格不同](results/R939-the-enlarged-wide-rolling-sphere-has-an-initial-diameter-below-2-point-98-and-its-two-initial-material-mirror-arcs-have-different-lengths.md) 第三个扩大极帽族有向证明 $D_0\le2.97908560508$。二十六时刻的五十二条完整自由镜线满足一个方向的曲率界。初态两条硬端之间的实际镜弧长相差 $>.04$，排除该双镜固定族按原双口标志实现同一精确度量。
