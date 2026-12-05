@@ -1,0 +1,22 @@
+{
+  "run": "47494052375",
+  "source_sha": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+  "case": "contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback",
+  "receipt_path": "results/runs/47494052375/extension-1-contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback/run.json",
+  "receipt_bytes": 3012,
+  "receipt_sha256": "ba8ad90e93e91d516f192a54cd3b3a7b12ed95c746ee5033c22f22fc56dbb429",
+  "artifact_id": 15923582086,
+  "zip_bytes": 45559,
+  "zip_sha256": "0cbc1f58f0471c8edc49f0683008eb443a410cea3b0f3fb2b4069c07f484e44d",
+  "producer_sha256": "158f74891ac035cf039b2e78b8024ed674df68bf9483ec05f1ae03515690cb25",
+  "members": {
+    "mapped_polar_release.json": {
+      "bytes": 32101,
+      "sha256": "00727535df18fab9167e58eb78d4802b5329e7d898ccc1c270667dedc34f9847"
+    },
+    "both_native_outer_bands.json": {
+      "bytes": 9686,
+      "sha256": "c3ecf3428a5efdbef13135f8f30c06e13380df3118df642aaa7b62fdf98b6a7f"
+    }
+  }
+}
