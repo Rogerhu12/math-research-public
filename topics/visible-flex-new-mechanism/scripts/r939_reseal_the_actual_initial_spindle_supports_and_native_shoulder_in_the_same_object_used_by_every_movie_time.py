@@ -88,10 +88,25 @@ def attach(initial,definition):
         if arm.freeze[1] is not inner.freeze[1] or arm.base is not base:raise ArithmeticError('Shared actual donor lost')
     return w,shoulder
 
+def hard_samples(initial,support,na=192,nr=29):
+    """Reevaluate the two true hard material disks; every reported point belongs to its physical disk."""
+    p=support.p;u=TAU*np.arange(na)/na;cap=p.raw.right
+    z0,a0=np.meshgrid(np.linspace(0,p.lower_material,nr),u,indexing='ij')
+    z1,a1=np.meshgrid(np.linspace(0,cap.S*cap.alpha,nr,endpoint=False),u,indexing='ij')
+    X=[];N=[]
+    for v in (p.raw.left.raw(z0.ravel(),a0.ravel()),cap.intrinsic(z1.ravel(),a1.ravel())):
+        norm=np.cross(v[2],v[1]);norm/=np.linalg.norm(norm,axis=1)[:,None]
+        X.append(v[0]);N.append(norm)
+    X=np.vstack((*X,[0.,0.,cap.H]));N=np.vstack((*N,[0.,0.,1.]))
+    layer=initial.world.body
+    prior=original.movie.restored.prior
+    rigid=prior.phys.hard_transform(X,N,layer.height,layer.post,layer.phase)
+    return prior.hard_change(rigid,layer.profile,layer.cap['controls'])
+
 class Movie(physical.Movie):
     def __init__(self,cfg,folder):
         super().__init__(cfg,folder)
         self.definition_path=Path(folder)/cfg['shared_actual_spindle_definition']
         self.support,self.shoulder=attach(self.initial,json.loads(self.definition_path.read_text()))
-    def hard(self,t):
-        raise ValueError('The clean physical hard cloud requires regeneration at actual material coordinates')
+        H=hard_samples(self.initial,self.support)
+        self.initial.hard=H;self.initial.world.hard=H;self.initial.world.body.hard=H
