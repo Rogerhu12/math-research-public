@@ -41,3 +41,10 @@ Bachmann 的 *There are infinitely many non-Wolstenholme and non-Wieferich prime
 该 CI run 46077929353、job 140769938642 构建通过。已读 2026-11-27 22:41:46 UTC 的实际日志，两条单独定理和合取终定理的三行 Lean 公理输出均为 `[propext, Classical.choice, Quot.sound]`。本次未另行本地构建。[验证脚本](https://github.com/henrik3141/NonWolstenholmeWieferichLean/blob/f4299ce9096c29d65393aec86c31cfbd94ba0ac7/Check.lean) · [构建记录](https://github.com/henrik3141/NonWolstenholmeWieferichLean/actions/runs/46077929353/job/140769938642)
 
 该形式化没有保证共同子列或 $p\equiv1\bmod4$，也没有将 Fermat 商送到原两曲线的 Robert 局部 Kummer 类。Matsusaka 的有限节点法与 Lozano-Robledo 的判据沿用既有审计，后者排除高斯 CM 判别式 $-4$。[#14 既有审计](../../Astra-TwoSha-421b40c0-20261203/GAPS.md) · [母题既有审计](../../../rank2-sha-infinitely-many-p/notes/2026-11-12-inert-deformation-scope.md)
+
+
+## 2026-12-05：BFKS小底数的精确原式接口
+
+Bourgain, Ford, Konyagin, Shparlinski, *On the divisibility of Fermat quotients*, Michigan Math. J.59 (2010),313–328，DOI 10.1307/mmj/1281531459；[作者原文](https://ford126.web.illinois.edu/wwwpapers/FermatQuot.pdf)，Theorem1、第2–3页。最小正整数b使b^(p−1)≠1 mod p²，有b≤(log p)^(463/252+o(1))，对每个大p成立，不限密度子列，也不需要RH。根与文献代理均已读原文。
+
+本会R14给该已刊输入的实际接口：同一个k_b与原Y、τ满足精确全轨道递推，公共κ保证跨不同cycle可以锚定；b的非Wieferich性质把求解分母赋值固定为1。由此用一个polylog次数除法核读取原CLS两数字。需要保留原J_r和实际节点，单独此定理仍不支付原迹的非零。选择较简BFKS指数，未重复登记后来小幅改进的同类指数。

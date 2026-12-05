@@ -25,3 +25,5 @@
 - [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md)（已证明，中间结果）：原CLS两数字的完整中心高斯调和式保留全部原标记与dyadic核。首位仅特殊纤维；第二位只需实际étale点modπ²，无点式Witt商除法损失。恰(p−1)/4行各极阶<p/2，但共极Θ(p²)；跨研究p的完整迹非零未证。
 
 - [R13](results/R13-full-generic-ray-dyadic-periods.md)（已证明，中间结果）：以固定紧模型和精确Jacquet单壳积分得原dyadic归一D_X=X⁻⁶D₁、开轨比为固定Laurent多项式且在1非零，故取消#86 R20/R23的ν(2)=1仍保留完整generic射线上的原估值等式与index⇔vϖ=2判据。无穷研究p的最小估值未证。
+
+- [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md)（已证明，中间结果）：原CLS完整迹可在共同dyadic变量保留两块及其所有混合项。全轨道递推跨不同cycles共享唯一常数；BFKS最小非Wieferich底使每个大split p只需一个polylog次数的真除法核并恰补一位精度。整个素数窗口的源行有polylog共同有理分母及高度预算；原移动节点、原J_r与完整迹仍须控制，未证明水平非零。

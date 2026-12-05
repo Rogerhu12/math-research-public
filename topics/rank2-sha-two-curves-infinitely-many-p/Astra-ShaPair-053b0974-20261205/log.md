@@ -54,3 +54,12 @@ R12 API发布基准 0b40410275c8c36ba1f73769f8138dfd68776248，根/题面blob与
 ## 2026-12-05 00:13 UTC：R13完整generic射线的原周期比较
 
 R12正式main e245b4dd，#85评论7427870524已补R11/R12；#86评论7427905358认领dyadic补篇。R13独立核Schmidt已刊原文(20)(21)(28)(33)、两角色conductor4与D_X=X⁻⁶D₁，固定紧支给Laurent开轨比并保留两p位归一，取消ν(2)=1但未声称原最小估值无限非零。00:09公开库在workspace部分克隆并实际pull至495e2b14，根/题blob未变；私库实际pull仍为00:01 cea3edcc。采用干净工作树先pull再写本会文本，非快进仍立即rebase；继续原整体非消失及共同dyadic坐标。
+
+
+## 2026-12-05 00:21–00:29 UTC：R14与原单核重建
+
+根代理逐式审查R14，独立读BFKS作者PDF Theorem1（每个大p，指数463/252），核共同常数、各cycle同长度、π进分母恰一位、共同平移只对完整零判据有效；检查µ4与dyadic商的极阶、真实分支单位迹和所有混合项。另补最小b必素、R_b精确log-derivative、固定duplication/resultant的torsion height界及窗口共同有理分母。未取得原迹的跨p非零。
+
+workspace满盘；本会public-live-0010以 --no-optional-locks 验为干净，再逐文件SHA256核对复制到/tmp/sha-pair-053b0974-public-0024，释放且只移走本会已推clone，原路径改为链接。旧未推recovery不动。原生提交前重新真实pull及核README；读取提交号由发布脚本记入HANDOFF。
+
+协调新#86 R31 5d9c2b0b已引用本会R13且保留原dyadic unrestricted比较；其旧#53 definite公式已有同类估值结论，本会准确新增为原Hilbert/real-torus局部和D_X=X⁻⁶D₁。#86 R30/R32与#84 R16仍为准确原对象的化归，未给跨p非零，不重复。

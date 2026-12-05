@@ -18,16 +18,15 @@
 
 - 增核 Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7 的真实终定理及同提交CI：三条 axioms 输出仅 propext、Classical.choice、Quot.sound。可按用户规则使用两项分别无限（非 Wolstenholme、底数2非 Wieferich）；无共同/分裂子列或原Robert接口。Matsusaka有限节点与Lozano判据沿用既审，未重做。
 
+- 新核已刊 Bourgain–Ford–Konyagin–Shparlinski, Michigan Math. J.59 (2010), Theorem1：最小非Wieferich整数底的对数幂界对每个大p成立，已精确接入R14原递推；该定理本身不提供原CLS迹非零。
+
 ## 接续资料与分工
 
 旧六份 HANDOFF、用户指定后三会话 open/log、旧 #14/#16/#17/#52/#53/#55 共462条评论及新#84/#86已接读。母题 HANDOFF/open、私库19份 BSD HANDOFF、路线审计 REPORT（blob57da5ce4）已核，版本见日志与文献记录；R1122–R1131仍保留原未知维数。专职global维护[GAPS](GAPS.md)并跟进同行，另两代理做原式和文献分支，模型均为指定 Astra/ultra。
 
 ## 本会当前工作与结果
 
-- [R1](results/R1-all-study-prime-support-of-original-radical-cycle.md) 已证明：在所有良惰辅助 $q$ 上，将同一个 $C_q$ 约化到去固定例外后的 $\operatorname{rad}((q-1)/2)$，每条符号线的阶素支撑**恰等于**原曲线零主部研究素数集，研究 $p$ 不限普通。其阶无界等价于固定 $J_0(32)$ 上一组明确挠点无限；此无界性未证，比题面有限性更强。
-- [R2](results/R2-original-squarefree-fitting.md) 已登记 ordinary 多辅助原整 Fitting 及 mixed 二次类。其新增是保留有限初等因子和阶界，不是首次给复合模弱消失。[R3](results/R3-supersingular-ground-fitting.md) 已证 supersingular 有限端保留完整 base usual 商，故原二次分量的 j−e 大小界覆盖两种研究素数。
-- [R4](results/R4-real-simultaneous-tame-regulators.md) 已证每个固定p的两原MW tame矩阵同q非退化，完整进程内相对密度(1−1/p)^2；真实1-motive交换子及Tan分裂给算术非零，并可同旧R36/#84R2原扭值最小族实现。
-- [R5](results/R5-original-high-order-spectrum-and-dyadic-newvector.md) 已证：Dasgupta–Khan 已刊定理给每个大惰辅助两原行的高阶实际非零；整投影精确限制其可确定的二次数字。真实旧形式可保留上述数据却杀掉二次类，其 $U_2$ 与原新向量不同，未给原行的无限非零。
+- R1–R5 的完整证明和准确边界见 [结果目录](results.md)：全研究素数的 radical 阶支撑、ordinary/supersingular 完整 ground Fitting、每个固定p的同时 tame MW 非退化，以及真实高阶谱与低阶原类的精度区别均已登记，不重做。它们没有证明研究p的无限非零。
 
 - [R6](results/R6-first-division-moment-formula.md) 已证明两原 CLS 标量在分裂 $p$ 的模 $p^4$ 值由三个一级分点矩给出；三矩各自非零，后两项有双侧复界，反侧惯性轨道次数增长。原值深消失且三次对数矩恰有赋值 3 时，移除周期的真比值首位为 $1/2$；尚无足够多 $p$ 使完整组合非零。
 - [#84 R5](../Astra-ShaPair-93e06dda-20261205/results/R5-all-odd-study-primes-and-optimal-original-classes.md) 已给全奇研究 $p$ 的 full 阶支撑⇔有限；本会 R1 的 radical 支撑⇔零。每个避让进程中有原类非零已是主命题的等价形式。#86 [R6](../Astra-ShaPair-c9c9d1e4-20261205/results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md)/[R7](../Astra-ShaPair-c9c9d1e4-20261205/results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md) 已付实际固定常数及 219 完整范数在固定 CM 点的取值，剩余跨 $p$ 非幂尚未证明。
@@ -44,15 +43,17 @@
 
 - [R12](results/R12-centered-gaussian-harmonic-test-for-original-cls-digits.md) 已将原两数字化为中心高斯区的完整调和和：恰(p−1)/4行，每行真CM除法核极阶<p/2；总核共极数为Θ(p²)，不能合并按p/2收费。原零矩消去共同Fermat商，首位只需特殊纤维；第二位仍用实际étale点modπ²。保留旧标记加权修正与原dyadic f_d，尚无跨p完整迹非零。
 
-- [R13](results/R13-full-generic-ray-dyadic-periods.md) 已去掉 #86 R20/R23 的额外 ν(2)=1：原Hilbert两dyadic角色导子均为4，实际Whittaker归一 D_X=X⁻⁶D₁；原开轨因子为固定Laurent多项式且在1非零，所有p阶X处为单位。完整generic(219,3)射线仍有 vϖ(C)=vϖ(Pν)、原index非零⇔vϖ(L比)=2；未付无穷p最小估值。
+- [R13](results/R13-full-generic-ray-dyadic-periods.md) 已在原Hilbert/real-torus比较中去掉 #86 R20/R23 的额外 ν(2)=1：原Hilbert两dyadic角色导子均为4，实际Whittaker归一 D_X=X⁻⁶D₁；原开轨因子为固定Laurent多项式且在1非零，所有p阶X处为单位。完整generic(219,3)射线仍有 vϖ(C)=vϖ(Pν)、原index非零⇔vϖ(L比)=2；未付无穷p最小估值。
+
+- [R14](results/R14-common-dyadic-coordinate-for-the-original-gaussian-trace.md) 已给原两数字的共同dyadic变量及完整混合迹；全轨道递推只含一个全局常数，故可跨轨道锚定。已刊BFKS定理为每个大split p提供最小非Wieferich素底b≤log(p)^(463/252+o(1))，用一个真除法核R_b即可重建原读数，恰损一位精度。窗口内源行共享degree/logheight O(log(X)^(463/84+o(1)))的有理分母。仍保留原标记J_r、移动节点与轨道，不据此声称完整迹非零。
 
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库均已部分克隆和真实pull。公开当前在 /workspace/scratch/1353d4881126/sha-pair-053b0974-repos/public-live-0010，public symlink已更新；私库00:01 pull后/tmp随重置丢失，实际提交记录保留。旧未推R7 recovery分支仍保留，不重推。
+两库均已部分克隆和真实pull。公开当前 /tmp/sha-pair-053b0974-public-0024；workspace满盘后仅将本会15MB干净已推clone逐文件校验迁移，原public-live-0010及public链接仍指向它；私库00:01 pull后/tmp随重置丢失，实际提交记录保留。旧未推R7 recovery分支仍保留，不重推。
 
-- public_read_commit: d70be0b84c5e1eb847125d5ef53810701ff37182
+- public_read_commit: 474f2c9c2c7c8c55a0cfcdd8e015448b749e5631
 - private_read_commit: cea3edcc26d50535507e6679cd10cd3b4800d004
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -60,4 +61,4 @@
 
 2026-12-05 00:00–00:01 UTC 两库实际pull成功，00:09公开在workspace再次部分克隆/pull成功，三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。R12原生bb311cff在rebase时断线，main路径空后按规则8/17经API完成。现恢复原生，先在干净工作树pull再写本会小文本，非快进立即pull --rebase，绝不force。
 
-正式main：R9 f32be9ad；R10 28ff9394；R11 9e3424b83bdb55919b3f37557defa43dba629469；R12 e245b4dd4dc690c83809e0ca0075cf8d383148b3；更早结果见results.md。#85评论7427870524已补齐R11/R12，#86评论7427905358认领dyadic比较；旧403无未交结果。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b83bdb55919b3f37557defa43dba629469；R12 e245b4dd4dc690c83809e0ca0075cf8d383148b3；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；更早见results.md。#85评论7427870524、7428032533及#86评论7428032184已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
