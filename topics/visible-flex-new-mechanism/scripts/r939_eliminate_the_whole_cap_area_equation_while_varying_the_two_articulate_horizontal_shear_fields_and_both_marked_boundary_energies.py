@@ -17,10 +17,14 @@ class Stage:
         self.sh=(2,len(op['z_grid'])-2,len(op['horizontal_grid'])-2)
         self.nphys=int(np.prod(self.sh))
 
-    def read(self,controls,derivatives=False,old=False):
+    def read(self,controls,derivatives=False,old=False,fixed_d=None):
         C=np.tensordot(self.band,controls,axes=1);F=self.F;m=self.m
         V=shape.Shear(F,C[:self.nphys].reshape(self.sh),self.op['z_grid'],self.op['horizontal_grid']);base=V.Y
-        d,positive=self.speed.coefficients(base,C[self.nphys:],m.w,m.area0)
+        if fixed_d is None:
+            d,positive=self.speed.coefficients(base,C[self.nphys:],m.w,m.area0)
+        else:
+            if derivatives:raise ValueError('Eliminated derivatives require the exact area root')
+            d=float(fixed_d);positive=np.exp(C[self.nphys:]+d)
         Y=self.speed.apply(base,positive);den=np.sqrt(np.linalg.det(Y['G']))
         mu,e=np.linalg.eigh(self.white@Y['G']@self.white.transpose(0,2,1))
         vr=self.white.transpose(0,2,1)@e
