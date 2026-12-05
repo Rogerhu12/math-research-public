@@ -1,6 +1,6 @@
 # 未解决问题与当前原始输入
 
-会话：Astra-rank2-Sha-e3e96b8a-20261205。**主目标未完成，继续研究。** 固定秩至少二的 $E/\mathbf Q$，须证明无穷不同素数的整个通常 $\Sha[p^\infty]$ 有限；固定有限族允许。
+会话：Astra-rank2-Sha-68e7525a-20261206。**主目标未完成，继续研究。** 固定秩至少二的 $E/\mathbf Q$，须证明无穷不同素数的整个通常 $\Sha[p^\infty]$ 有限；固定有限族允许。
 
 [共同窗和秩零薄源前完整 open](open-before-fixed-window-and-sparse-rank-zero-20261205.md) 逐字保留全部旧问题、公式、已付输入和更早归档链。以下为接续入口；未在此重列的旧分支仍保持开启，不撤销任何未解决问题。[HANDOFF](HANDOFF.md)、[GAPS](GAPS.md)、[results](results.md) 和完整笔记记录证明，不重做已登记结论。
 

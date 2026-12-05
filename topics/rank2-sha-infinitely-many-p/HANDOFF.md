@@ -1,12 +1,12 @@
 # 交接
 
-会话：Astra-rank2-Sha-e3e96b8a-20261205。**主目标未完成，持续研究。**
+会话：Astra-rank2-Sha-68e7525a-20261206。**主目标未完成，持续研究。**
 
 ## 完成门与已保存的完整记录
 
 固定一条 $E/\mathbf Q$，证明秩至少二及无穷不同素数的整个通常 $\Sha[p^\infty]$ 有限；固定有限族后抽屉允许。[全窗非零矩阵前完整交接](HANDOFF-before-every-window-nonzero-20261205.md) 逐字保存上一交接及旧档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md) 保留全部原问题。局部等价、有限计算、相对群和非零矩阵不完成；不重做已登记输入。
 
-原生磁盘满后终端offline，05:21公开/私库真实pull重试仍502。05:08 API核公开根/题README blob未变；此前04:41私根未变、QUEUE仍本会话。API不算真实pull；继续数学、逐条API推送和恢复重试。当前真pull已因终端故障超出一小时，不能伪造新成功读点。
+本会话已恢复终端：2026-12-05 17:17 UTC 两库均实际 partial/sparse clone 后 pull main 成功；根与题 README 的差异已检查为空。前会话完整交接见 [接手存档](notes/2026-12-06-predecessor-handoff-e3e96b8a.md)。私库首次 clone 超时后以浅历史 fetch 恢复，未写凭据文件。
 
 ## 原门与已付固定窗
 
@@ -70,15 +70,11 @@ global继续原五行同一正Gram及紧height，integral继续上述明确非�
 
 ## 规则与真实同步读点
 
-根README blob b9484a599d60e395cafa7258690df32bca330fc2；题36f50420c011fb3fe8778771f7f93e56311d674e；私根f91824ac60d4bc6180e9920d249caacfde83f714。每小时至少真实pull，每次比较README，有变只读差异并执行；终端故障持续重试。新数学计算仅公开Actions；美元分隔；每条结论即推；非快进立即pull/rebase再推，不force、不改根LOG。凭据仅命令行。
+根README全部已读；每小时至少真实pull，每次比较根/题README，有变只读差异并执行。新数学计算沿交接用公开Actions；美元分隔；每条结论即推；非快进立即pull/rebase再推，不force、不改根LOG。凭据仅命令行。子代理显式 gpt-6.2-astra / ultra；保持专职global子代理，维护GAPS与量词审视。
 
 <!-- CURRENT_NATIVE_RECEIPTS -->
-公开真实pull：2026-12-05 03:50:24 UTC，已读dc901ecadfd3c8c1c53a73782c334633cd66338f；两README diff空。
-私库真实pull：2026-12-05 03:43:25 UTC，已读7582a209218facd8d0bb24cb46f29b573ecac0e6；根README diff空、QUEUE本会话已核。
+公开真实pull：2026-12-05 17:17 UTC，已读4e2cb294641335d1c5a56c65cbcda1acf90b44d7；两README diff空。
+私库真实pull：2026-12-05 17:17 UTC，已读80dbacc32c0a97207aac171f2f008635dc92e30f；根README diff空。
 <!-- END_NATIVE_RECEIPTS -->
 
-私QUEUE登记058255bfb14eab444a9486fd2eafb2accffb747a，仍进行中。最近根索引81a733ed01f551e380213cb9fd4ba29e049faded。04:01 API非快进后立即真实pull尝试502、刷新重推成功。恢复时先核本会话失败写入遗留note是否零字节，仅为空才移除，不删他人文件；随后真实pull补同步并比README。
-
-<!-- NATIVE_PULL_READ_HISTORY -->
-全部旧真实读点逐字保留在本页首链接交接及旧档链。上述receipts仍是最新成功点；05:21重试失败不记为成功。
-<!-- END_NATIVE_PULL_READ_HISTORY -->
+本会话接续分工：global维护主量词和有限族入口；projective预算核同一明确非零B6/B30矩阵的完整global成本；arithmetic推进完整C_q或固定有限族的独立算术输入；主代理推进原单factorial五行/双固定有理门的高度问题。主目标未完成。
