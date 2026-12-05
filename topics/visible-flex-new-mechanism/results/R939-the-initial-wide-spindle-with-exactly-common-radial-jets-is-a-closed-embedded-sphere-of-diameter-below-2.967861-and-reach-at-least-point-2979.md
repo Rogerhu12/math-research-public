@@ -48,3 +48,21 @@ $$ \frac{dt}{dd}=\frac{1}{N\cdot AX_d}>0. $$
 Indeed the derivative of its represented point has normal component $1$, since the remaining motion comes from changing the foot on the same parallel. Hence distinct parallels are disjoint. The outer surface $X_0$ in the statement is the parallel $C+r_0N$. Its signed normal strip of distances $|s|<.2979$ consists of the distinct regular parallels with $d=r_0+s$. Every Euclidean nearest point at positive distance less than $.2979$ must lie on one of these normals. Injectivity therefore proves the stated global reach.
 
 Workflow 47537520753 / job 145728172877 used 14.347 scientific seconds for the analytic receiver transfer. Archive 15940470346 has 9,562 bytes and SHA-256 `3de550f2156c415dfe3d81c6390dcd29f7fad23068b8b4e0ddb7bf8f93dca3f9`. The first attempt at that transfer, run 47537406697, stopped on a scalar division before the first parameter piece and supplied no certificate. Workflow 47538127488 / job 145730062798 used .135 seconds to close all radial jets and to enclose the entire analytic cap on 1,536 material latitude intervals and its added meridian. Archive 15940590776 has 11,882 bytes and SHA-256 `0baf050c34d932663297015a2cc0cac03547f90ba3d49a042f668cffdfcbd208`. Its 35,056-byte rational-width file has SHA-256 `fdc73895ef15f5694c0883261283f4237a45e2adf38ce3a9959a92bd702fa9f0`. [Exact width and full-size verifier](../scripts/r939_make_all_two_jet_interfaces_of_the_initial_rolling_widths_exactly_common_and_bound_the_new_complete_closed_sphere.py) · [Configuration](../computations/close_every_internal_quintic_jet_of_the_initial_wide_spindle_and_compare_its_complete_directed_tube_with_its_diameter_20261205.json)
+
+## Directed scalar export and exact recombination
+
+The binary interval routine `arbI` takes the Arb lower and upper endpoints, converts each to binary64 and applies `nextafter` toward the corresponding infinity. The subsequent `float(I.h)` and `float(I.l)` calls read those binary64 values exactly. The JSON summaries use round-trip binary64 representations. This applies to the receiver-radius bound, the endpoint log-width jets, and the bounds on the support change and center curvature. [Directed interval implementation](../scripts/r938_enclose_the_actual_wide_waist_normal_strip_in_six_material_body_fields.py)
+
+A second verifier reads the two hash-pinned summaries from runs 47537520753 and 47538127488. It moves every imported upper or lower endpoint one additional binary64 ulp outward, converts the result to an exact rational, and recombines the analytic transfer and the shared-jet transfer. For the exponential it uses $e^x\le(1-x)^{-1}$ on $0\le x<1$. Decimal output uses integer ceiling for upper bounds and integer floor for lower bounds.
+
+| Quantity | New directed bound |
+| --- | ---: |
+| Analytic cap origin radius | $\le1.483930154756254$ |
+| Free outer origin radius | $\le1.473357350923773$ |
+| Complete diameter | $\le2.967860309512508$ |
+| One tenth of the diameter | $\le.296786030951251$ |
+| Free focal radius | $\ge.297985352545052$ |
+| Cleaned free center curvature | $\ge-1.672281763665207$ |
+| Receiver meridian radius | $\ge.588551741271853$ |
+
+The claimed tube radius is the exact rational $2979/10000$. Run 47539215683, job 145733457294, reran only the scalar recombination; its 413-byte summary has SHA-256 `b7e461d81c4d74307e40d34a499252f6589b91672a253bfaf7c965de0dc6aebb`. Archive 15939999082 has 908 bytes and SHA-256 `213c679484d4656a4cb40a837f80461fcb3811e15eae75dc7d09964befb2ed08`. [Rational recombination](../scripts/r939_recombine_the_saved_initial_spindle_certificates_with_one_extra_outward_float_and_exact_rational_arithmetic.py) · [Pinned input summaries](../computations/recombine_the_two_saved_spindle_certificates_with_exact_scalar_fractions_and_an_extra_outward_ulp_20261205.json)
