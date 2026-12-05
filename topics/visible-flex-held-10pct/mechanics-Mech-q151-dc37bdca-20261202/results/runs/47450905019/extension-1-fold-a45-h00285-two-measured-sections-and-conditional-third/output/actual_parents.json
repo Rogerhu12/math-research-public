@@ -1,0 +1,103 @@
+{
+  "source": "47398254849/1/fold-a45-fixed-positive-wall-actual-force-minimum-and-flanks-at-M9-plus24/15894944271/6d30f9031c6ac8b4f5e9d450bd4b552547df6311ec3a5af9d5526966a9ff2a31",
+  "manifest_sha256": "77b5a11072f7284e99bec1bf5467afe3ae6229b513a8275ee6f97ff6d499d5f9",
+  "prior_h_mm": 0.008486144113888278,
+  "target_h_mm": 0.00285,
+  "native_reference_h_mm": 0.034,
+  "fields": {
+    "middle": {
+      "C_mm": 7.456838297830067,
+      "x_sha256": "a9ca1e7b6321f483690cc4ddcb64cb1271aba69287ce80202509b4178470a36b",
+      "member": "points/minimum_force/G3/states/fa3580fc7a49d2aaccae362e933e45c53c38b0d00f924d4bfe269cd8f8085b1a.npz",
+      "sha256": "fa3580fc7a49d2aaccae362e933e45c53c38b0d00f924d4bfe269cd8f8085b1a",
+      "witness": {
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_grid_raw_equal": true,
+        "different_native_arrays": [],
+        "native_four_point_rule": {
+          "q_max_abs": 2.220446049250313e-16,
+          "w_max_abs": 7.632783294297951e-17,
+          "side_equal": true,
+          "angular_max_abs": 0.0
+        },
+        "reference_three_actions_relative": 0.0,
+        "ring_error_mm": 0.0,
+        "control_rows_relative": 0.0,
+        "gauge_rows_relative": 0.0,
+        "actual_control_error_mm": 0.0,
+        "pose_inf": 9.126033262418787e-14
+      },
+      "frozen_field_and_lift_work_N": -1.3753965458610129e-07
+    },
+    "upper": {
+      "C_mm": 8.264806296365467,
+      "x_sha256": "82fa7086f8e9f0913525262b8a0becac3c2314040830f38cb46b0477cf1e5bde",
+      "member": "points/minimum_force/G3/states/dbd2b4307e4fb5a11a88d103fa09ab7dd12bf3af91e21e4cb108940b8c52daee.npz",
+      "sha256": "dbd2b4307e4fb5a11a88d103fa09ab7dd12bf3af91e21e4cb108940b8c52daee",
+      "witness": {
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_grid_raw_equal": true,
+        "different_native_arrays": [],
+        "native_four_point_rule": {
+          "q_max_abs": 2.220446049250313e-16,
+          "w_max_abs": 7.632783294297951e-17,
+          "side_equal": true,
+          "angular_max_abs": 0.0
+        },
+        "reference_three_actions_relative": 0.0,
+        "ring_error_mm": 0.0,
+        "control_rows_relative": 0.0,
+        "gauge_rows_relative": 0.0,
+        "actual_control_error_mm": 1.7763568394002505e-15,
+        "pose_inf": 1.4210854715202004e-14
+      },
+      "frozen_field_and_lift_work_N": 1.209945461839477e-07
+    },
+    "lower": {
+      "C_mm": 5.032934302223865,
+      "x_sha256": "f297c8710e7bd7c6c22830d7edcb44eb22edde6c0ee88f0bd5214519e8e88e6f",
+      "member": "points/minimum_force/G3/states/e98a67cbe52483fb2304e1ce078633f25b3e3bec81ffed6d8fd578e976612ff1.npz",
+      "sha256": "e98a67cbe52483fb2304e1ce078633f25b3e3bec81ffed6d8fd578e976612ff1",
+      "witness": {
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native_grid_raw_equal": true,
+        "different_native_arrays": [],
+        "native_four_point_rule": {
+          "q_max_abs": 2.220446049250313e-16,
+          "w_max_abs": 7.632783294297951e-17,
+          "side_equal": true,
+          "angular_max_abs": 0.0
+        },
+        "reference_three_actions_relative": 0.0,
+        "ring_error_mm": 0.0,
+        "control_rows_relative": 0.0,
+        "gauge_rows_relative": 0.0,
+        "actual_control_error_mm": 3.552713678800501e-15,
+        "pose_inf": 3.013145288832675e-13
+      },
+      "frozen_field_and_lift_work_N": 6.859965646919205e-07
+    }
+  },
+  "scope": "Frozen-field work selects numerical seeds. The new physical source is measured after fixed-control relaxation."
+}
