@@ -1,0 +1,87 @@
+name: Replay the q122 missing-two source preparation
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/larger-199e704e-missing-two-replay.yml'
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 60321451c058c6a51da58c37ae5ec6f2d1145f74
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-larger-amplitude/computations/
+            /topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-anchor-missing-two-source-prepare-r1*.json
+            /topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q122-m28-completed-six-recovery-r1*
+            /topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q122-m28-frontload-eight-control-response-r1-external-*.npy.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recreate the original output from its pinned independent inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install 'numpy==2.1.3' 'scipy==1.14.1'
+          topic=topics/visible-flex-larger-amplitude
+          oldbase=/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime
+          sudo install -d -o "$(id -u)" -g "$(id -g)" "$oldbase"
+          mkdir -p "$oldbase/$topic/notes" "$GITHUB_WORKSPACE/receipt"
+          cp -a "$topic/computations" "$oldbase/$topic/"
+          export ORIGINAL="$GITHUB_WORKSPACE/$topic" OUT="$GITHUB_WORKSPACE/receipt"
+          cd "$oldbase/$topic"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, os, subprocess
+          orig, out = Path(os.environ['ORIGINAL']), Path(os.environ['OUT'])
+          def sha(b):
+              return hashlib.sha256(b).hexdigest()
+          name = 'notes/2026-11-13-strong-anchor-missing-two-source-prepare-r1'
+          report = Path(name + '.json')
+          reference = (orig / report).read_bytes()
+          assert len(reference) == 30629 and sha(reference) == '6e9ce4d3b15f0c0824ae5c199228c946eed7f052ecae6062f2a1549a4f402ac0'
+          old = json.loads(reference)
+          pins = old['provenance']['source_sha256']
+          assert len(pins) == 10
+          for path, expected in pins.items():
+              assert sha(Path(path).read_bytes()) == expected, path
+          resource = json.loads((orig / (name + '-resource.json')).read_bytes())
+          partial = 'notes/2026-11-13-strong-q122-m28-completed-six-recovery-r1.json'
+          command = ['python','-u','computations/strong_samechart_initial_laws_anchor_response.py','--only-missing-from',partial,'--anchor-source-record',str(report)]
+          assert resource['command'] == command and resource['exitcode'] == 0 and resource['wait4_observed']
+          packet = (orig / partial).read_bytes()
+          assert len(packet) == 50013 and sha(packet) == '2e848e2b59507a4bec44546a4916fb54e461b59713c0b37a968313669dc97f30'
+          Path(partial).write_bytes(packet)
+          arrays = json.loads(packet)['tangent_arrays']
+          assert len(arrays) == len({a['file'] for a in arrays}) == 12
+          assert sum(a['bytes'] for a in arrays) == 20338662
+          for a in arrays:
+              p = Path(a['file'])
+              assert not p.is_absolute() and p.parent == Path('notes')
+              data = (orig / p).read_bytes()
+              assert len(data) == a['bytes'] and sha(data) == a['sha256'], p
+              p.write_bytes(data)
+          job = subprocess.run(command, check=True, stdout=subprocess.PIPE)
+          (out / 'stdout.txt').write_bytes(job.stdout)
+          assert json.loads(job.stdout) == dict(prepared=True, actual_response_executed=False, transformed_source_sha256='dd26ef8749f5988241d2ef00905ebf347f0701868772fd74b5e1a947ffae560f')
+          actual = report.read_bytes()
+          assert actual == reference and json.loads(actual)['source_bytes'] == 22897
+          compact = (json.dumps(json.loads(actual), separators=(',',':'))+'\n').encode()
+          assert len(compact) == 27597 and sha(compact) == 'a94eb9611ba33ad8c83e91bd703242af382a0623fab0b90ef5262e15c1aeeb46'
+          (out / 'original.json').write_bytes(actual)
+          (out / 'compact.json').write_bytes(compact)
+          (out / 'replay.json').write_text(json.dumps(dict(command=command, sources=pins, arrays=arrays, packet_sha256=sha(packet), original_sha256=sha(actual), compact_sha256=sha(compact)), indent=2)+'\n')
+          print('Verified 10 sources and 12 arrays (20,338,662 bytes), original 30,629 bytes, compact 27,597 bytes')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: q122-missing-two-source-replay
+          path: receipt/
+          if-no-files-found: error
