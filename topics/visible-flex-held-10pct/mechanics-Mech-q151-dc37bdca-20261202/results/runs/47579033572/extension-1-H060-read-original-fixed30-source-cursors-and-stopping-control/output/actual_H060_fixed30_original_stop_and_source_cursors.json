@@ -1,0 +1,123 @@
+{
+  "source": {
+    "run_id": 47574088671,
+    "job_id": 145843383560,
+    "source_commit": "c55b20ba8781fb9e2a035fe89b0d00f2c8eed030",
+    "archive_id": 15955443541,
+    "archive_name": "q151-extension-47574088671-1-H060-fixed30-actual-25-controls-shared-material-sources-and-corrections",
+    "archive_bytes": 214905877,
+    "archive_sha256": "d84a1f5a25ec1eb8f69795a6495643f2f543971a5448b27613f103dcab26be45",
+    "case": "H060-fixed30-actual-25-controls-shared-material-sources-and-corrections"
+  },
+  "controls": {
+    "h_mm": 0.6,
+    "degree": 30,
+    "positive_or_full_fixed_controls": [
+      13,
+      11,
+      1,
+      23,
+      6,
+      18,
+      0,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22
+    ]
+  },
+  "original_stop": {
+    "incomplete.json": {
+      "bytes": 169,
+      "sha256": "7572b17ccd7a53c6e779abe9776b6f5188fbe28c65566562bca6a161a4314ac1",
+      "record": {
+        "plan_sha256": "90f3baed308fabe620c22967d8edcd1a05579936165c97a59ae48cbd9beff1dc",
+        "kind": "ValueError",
+        "reason": "Changed actual pre-embedding source field"
+      }
+    }
+  },
+  "completed_setup": {
+    "archived_frame_replay.json": {
+      "bytes": 31513,
+      "sha256": "bd6d9dae709dedac55cdcc1fb25102e9a7d7a620978fa95baacd639a2c127f58",
+      "keys": [
+        "transport",
+        "current_restorer_sha256",
+        "stages",
+        "accepted_history_coordinate_fields_are_historical_identifiers",
+        "independent_native_and_source_audit",
+        "independent_39_column_probe_maxima",
+        "all_original_natural_component_and_whitening_gates_returned",
+        "target_h_mm"
+      ]
+    },
+    "explicit_native_coordinate_frame.json": {
+      "bytes": 19943,
+      "sha256": "4c9f8decfac58ba0c6cb16871d1bb076c7ee1740a20b5c65ac9e31ab5986bc3f",
+      "keys": [
+        "schema",
+        "frozen_parameter",
+        "measured_source",
+        "geometry_contract",
+        "helper_sha256",
+        "native_canonical_extra_sha256",
+        "triangular_rows_sha256",
+        "centroid_mm",
+        "original_geometry_native_columns",
+        "original_byte_coordinate_identity",
+        "same_analytic_raw_material_span",
+        "bulk_columns",
+        "triangular_diagonal",
+        "triangular_condition_number",
+        "constant_translation_coefficient",
+        "constant_translation_native_error",
+        "accepted_geometry_source_groups_repeated",
+        "accepted_bulk_natural_block_reused",
+        "old_extra_natural_blocks_reused",
+        "old_equilibrium_coordinates_reused",
+        "candidate_origin",
+        "current_normalized_source_columns_require_measurement",
+        "native_values_acquired_from",
+        "frame_adapter_sha256",
+        "independently_rebuilt_current_native_byte_identity",
+        "fixed_chart_sha256",
+        "phase_chart_inverse_max_error",
+        "complete_raw_labels_deg",
+        "actual_native_seed_controls",
+        "maximum_native_constraint_error"
+      ]
+    }
+  },
+  "source_cursors": {},
+  "field_records": {},
+  "archive_member_count": 22,
+  "top_level": [
+    "W1_native_material_capture",
+    "archived_frame_replay.json",
+    "canonical_natural_border",
+    "canonical_natural_components.json",
+    "explicit_native_coordinate_frame.json",
+    "incomplete.json",
+    "initial",
+    "native_runtime_selection.json",
+    "natural_references.json",
+    "points",
+    "reference_cache",
+    "retained_material_reference_replay.json",
+    "survey_native_grid.json"
+  ],
+  "material_integrations_in_this_read": 0
+}
