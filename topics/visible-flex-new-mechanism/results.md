@@ -262,3 +262,11 @@
 - [Joint three-time fits and a physical chart reversal on the narrower initial spindle.](notes/2026-12-05-47485483708-a-narrower-initial-spindle-clears-the-hard-slab-obstruction-but-the-mixed-cartesian-bridge-reverses-its-height-and-bearing-chart.md)
 
 - [The two additional interior-time analytic waists and their complete hard spatial fields.](notes/2026-12-05-47485790029-the-quarter-and-three-quarter-moving-waists-have-independent-complete-native-shoulders-and-registered-polar-disks.md)
+
+- [Eighteen spatial Poisson fields and both material coordinates on the static polar bridge](notes/2026-12-05-47482081604-eighteen-spatial-poisson-fields-and-both-material-coordinates-do-not-close-the-static-polar-bridge-on-its-fixed-reference.md).
+
+- [An embedded common-bearing transition between two complete moving hard regions](results/R939-interpolating-two-continued-real-sections-at-a-common-world-bearing-gives-an-embedded-five-phase-seed-and-a-continuous-family-with-its-original-hard-two-jets.md).
+
+- [Five moving azimuthal worlds restore the hard mouths and expose a small eigenvalue gap](notes/2026-12-05-47486620843-five-full-common-bearing-worlds-close-their-hard-mouths-and-the-first-sorted-eigenvalue-gradient-check-stops-before-any-update.md).
+
+- [Fifty-nine true coupled updates on five moving surfaces leave curvature, contact and common-metric defects](notes/2026-12-05-47487008488-fifty-nine-physical-and-material-updates-on-five-complete-moving-polar-spheres-leave-two-sided-contact-and-common-metric-errors.md).
