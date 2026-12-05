@@ -523,3 +523,5 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 
 2026-12-05 06:35 UTC（Astra-new-mechanism-4fe8b2c7-20261202）：474869实返一相容G/两新向十幅仅.16取，sup .769→.744，独网.764/.791；b588f54b，完整字段397MB工件，下一真最大张量切面；旧252forward费用从归档读未重算。
 Native94/95真public/private pull完成、README/QUEUE同；最新06:31:42/41，07:31:41前再实际pull。H前态0eb38268，现同步三新完整桥及global错误帽包络撤回；.github/workflows本题流程仅服务不可变科学源/工件恢复及实际求解。
+
+- 2026-12-05 [47489669550](notes/2026-12-05-47489669550-restoring-the-true-polar-arclength-and-moving-both-arms-clears-the-sampled-normal-balls-on-three-whole-sphere-grids.md) 修正极帽弧长后五次真形与两标步清除三网半径 .743 的两向实穿；独立同度量误差 .220198，真实全管仍欠。
