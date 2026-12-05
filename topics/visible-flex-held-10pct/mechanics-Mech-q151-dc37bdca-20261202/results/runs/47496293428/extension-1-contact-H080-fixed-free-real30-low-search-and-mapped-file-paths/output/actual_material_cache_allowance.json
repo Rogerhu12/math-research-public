@@ -1,0 +1,17 @@
+{
+  "current_output_bytes": 337587,
+  "producer_output_bytes": 416051,
+  "free_bytes_after_restore": 91493830656,
+  "projected_first_return_output_bytes": 10054566,
+  "upload_checkpoint_reserve_bytes": 536870912,
+  "total_free_reserve_bytes": 2684354560,
+  "fd_count": 4,
+  "fd_soft": 65536,
+  "reserved_descriptors": 64,
+  "high_rule_fraction": 0.8,
+  "low_rule_fraction": 0.2,
+  "requested_mib": 22500.0,
+  "selected_mib": 22500.0,
+  "high_rule_raw_payload_bytes_on_original_schedule": 18817844928,
+  "larger_allowance_used": true
+}
