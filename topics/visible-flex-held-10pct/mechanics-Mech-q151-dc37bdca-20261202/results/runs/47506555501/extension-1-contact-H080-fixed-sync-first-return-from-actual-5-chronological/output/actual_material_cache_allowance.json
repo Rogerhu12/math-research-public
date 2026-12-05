@@ -1,0 +1,40 @@
+{
+  "available_bytes": 95044231168,
+  "retain_free_bytes": 2684354560,
+  "physical_output_bytes": 328786,
+  "spendable_disk_bytes": 92359876608,
+  "fd_limit": 65536,
+  "open_descriptors": 4,
+  "reserved_descriptors": 64,
+  "rules": {
+    "g5t512": {
+      "tiles": 2218,
+      "upper_mapped_bytes": 18818403864,
+      "requested_disk_bytes": 18826955668,
+      "assigned_disk_bytes": 18826955668,
+      "assigned_mapping_descriptors": 2218,
+      "remaining_disk_bytes": 73532920940
+    },
+    "g3t256": {
+      "tiles": 1308,
+      "upper_mapped_bytes": 5556769488,
+      "requested_disk_bytes": 5561088076,
+      "assigned_disk_bytes": 5561088076,
+      "assigned_mapping_descriptors": 1308,
+      "remaining_disk_bytes": 67971832864
+    }
+  },
+  "independent_spare_bytes": 20531688416,
+  "independent_quotas": {
+    "g3t512": {
+      "disk_bytes": 11096174668,
+      "fd_max": 1308,
+      "actual_source_tiles": 1308
+    },
+    "g5t256": {
+      "disk_bytes": 9435513748,
+      "fd_max": 2218,
+      "actual_source_tiles": 2218
+    }
+  }
+}
