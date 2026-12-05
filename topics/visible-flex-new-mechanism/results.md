@@ -35,6 +35,8 @@
 
 ## 历史索引
 
+- [Four moving shoulders extend into a sampled sub-ppm free collar](notes/2026-12-05-the-aligned-material-continuation-crosses-the-original-shoulder-interface-below-one-ppm-at-four-times.md) The same fixed metric gives 0.796–0.950 ppm on a 47×1077 layout through free x=.0017. The next region still contains a mixed Gauss-curvature transition.
+
 - [The physical hard pieces force a whole-image displacement after every rigid motion](results/R939-the-complete-moving-screw-caps-and-equal-perimeter-waist-force-a-uniform-unmarked-hausdorff-displacement-in-every-rigid-frame.md) The terminal closed image is separated by more than .04196324 and the half-time image by more than .14196324. Both bounds hold for every completion of the prescribed hard pieces.
 
 - [The first free Cauchy strip and four two-ended physical annuli](notes/2026-12-05-crossing-the-ring-23-material-interface-and-solving-both-physical-rims-with-a-moving-initial-reference.md) The original material changes curvature sign within .0025 of ring 23. Twenty spatial steps and one changed common initial embedding have independent metric, curvature and ordered-ball returns.
