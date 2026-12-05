@@ -1,0 +1,83 @@
+{
+  "checked_utc": "2026-12-05T04:23Z",
+  "repository": "Rogerhu12/math-research-public",
+  "receipt_scope": "GitHub Actions artifact metadata at the stated time. The SHA-256 values are the archive digests declared by the source runs.",
+  "local_recovery": [
+    "scripts/recover_inputs.py",
+    "notes/geometry.md"
+  ],
+  "artifacts": [
+    {
+      "source": "unjoined-fit-data.npz",
+      "run_id": 46447447763,
+      "id": 15390973981,
+      "bytes": 1619350,
+      "sha256": "1f4f6677b90d608b2d100aae7a8202b5bbfcec34f23459e55a030442e9b9d10f",
+      "expires_at": "2026-12-14T15:12:00Z",
+      "expired": false
+    },
+    {
+      "source": "tensor.npz",
+      "run_id": 46446943906,
+      "id": 15391484434,
+      "bytes": 3408167,
+      "sha256": "b5997cb3f2c0419ea33d4ef2c00e68b107d474284a0a023cfff90aaa8c009e02",
+      "expires_at": "2027-02-28T15:09:03Z",
+      "expired": false
+    },
+    {
+      "source": "cap-field.npz",
+      "run_id": 46445950602,
+      "id": 15391678210,
+      "bytes": 2883421,
+      "sha256": "0f9c787abcf06f5961522d07114b4d9905a601b12d6e3170cd09ea6f88106ed4",
+      "expires_at": "2026-12-14T15:06:16Z",
+      "expired": false
+    },
+    {
+      "source": "joined/cartesian-cap-basis.npz",
+      "run_id": 46635492522,
+      "id": 15480168552,
+      "bytes": 7247299,
+      "sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735",
+      "expires_at": "2027-03-01T11:20:34Z",
+      "expired": false
+    },
+    {
+      "source": "design-012 upstream seed",
+      "run_id": 46438971886,
+      "id": 15387699461,
+      "bytes": 1943211,
+      "sha256": "529181bb8409ad856cee553f21f1e4b461a90ca41a0c5327d4db63e94df30118",
+      "expires_at": "2026-12-14T14:36:38Z",
+      "expired": false
+    },
+    {
+      "source": "H040 fixed/synchronous native 145-point history",
+      "run_id": 47094511658,
+      "id": 15726823904,
+      "bytes": 1416413,
+      "sha256": "6cd1e97ca8205f1bc652634491757389c9ff83d725efc241eee709f74e794c34",
+      "expires_at": "2026-12-08T13:45:07Z",
+      "expired": false
+    },
+    {
+      "source": "H020 compliant/synchronous native 145-point history",
+      "run_id": 47050351115,
+      "id": 15693880404,
+      "bytes": 1429460,
+      "sha256": "92b9efcc2e4acb88cd59d534a33a9c53788cb0333d03ddb1d8748f97c7d8ed8d",
+      "expires_at": "2026-12-08T06:47:32Z",
+      "expired": false
+    },
+    {
+      "source": "a90 h=.005 measured force minimum and flanks",
+      "run_id": 47422392463,
+      "id": 15899582065,
+      "bytes": 1074682456,
+      "sha256": "a9de01177450b7b0710fd0dc94d5bfcd278f7ef120e6f8c501e7f7c88925b0e2",
+      "expires_at": "2026-12-09T23:19:12Z",
+      "expired": false
+    }
+  ]
+}
