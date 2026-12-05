@@ -1,0 +1,8 @@
+{
+  "source_commit": "773cbc62e909cd1339cb0a70c5e9d894b3888cfe",
+  "retained_current_manifest": "results/runs/47522775808/extension-1-a30-read-same-middle-measured-well-and-saddle-from-both-original-archives/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 13118,
+  "tracked_directory_before_bytes": 199786821,
+  "registry_sha256": "3bc3596c5d949dacdb6cd31155bfee321b97e171b9677d6d042a5879daf8c499"
+}

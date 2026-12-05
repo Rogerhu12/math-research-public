@@ -5069,6 +5069,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-25-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "720068ae3b470d7170d4868bb5b04af44c2632d8f2a30ea22137d5b923fca10e",
+      "git_blob": "8062ddf366559afb2dbbfb45d72a79a900f08393",
+      "source_commit": "773cbc62e909cd1339cb0a70c5e9d894b3888cfe",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-3-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "c3f93d30e07e82070d567a71128be9d7abbe9baad3755cda36cc3585f8ab5cc6",
@@ -6275,6 +6283,14 @@
       "git_blob": "b3a45d0e1e5be1301947959cd2ec6e75ae3f6291",
       "source_commit": "c08c42c1c1ef8cb5955294db2aba008778b94dd2",
       "producer_script": "receive_H020_D060_actual_low30_source_spectra_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47522775808/extension-1-a60-existing-minimum-original-chord-geometric-rank-and-source-work/run.json",
+      "bytes": 11689,
+      "sha256": "6dd3403bf36ca2dd4304634f88bb6f51a7153073a9bb32613d807e1081353b79",
+      "git_blob": "c19a9e6a4e6fa1c90f563e134398779aa448eb41",
+      "source_commit": "773cbc62e909cd1339cb0a70c5e9d894b3888cfe",
+      "producer_script": "fold_a60_one_chord_at_measured_minimum_4f20805d.py"
     },
     {
       "path": "results/runs/47524046145/extension-1-H010-original-chord225-and-low30-and-H020-two-half-field-readbacks/run.json",
