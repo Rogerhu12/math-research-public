@@ -1,0 +1,151 @@
+name: Fit the three changing polar worlds and both complete polar disks on one common radial metric
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-vary-both-polar-disks-and-the-complete-spatial-world-through-the-three-widened-waists-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-vary-three-complete-annuli-and-their-two-polar-disks-with-a-material-arclength-shoulder-on-one-common-metric.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  entire:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 125
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261205-vary-three-complete-annuli-and-their-two-polar-disks-with-a-material-arclength-shoulder-on-one-common-metric.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_develop_two_genuinely_widened_negative_shoulders_and_join_them_to_the_same_polar_caps_by_one_complete_spatial_field.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_the_entire_registered_annulus_and_both_polar_disks_through_three_genuinely_different_waists.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_all_six_cartesian_derivatives_of_the_widened_shoulders_by_two_exact_periodic_integrals_in_original_material_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_a_registered_negative_shoulder_and_positive_spindle_as_one_closed_trial_position.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_both_complete_native_resolutions_of_the_larger_relief_waist_and_save_all_registered_shoulder_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/computations/20261205-vary-three-complete-annuli-and-their-two-polar-disks-with-a-material-arclength-shoulder-on-one-common-metric.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the exact array and interpolation dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Verify both earlier physical archives and recover the original shoulder without evolution
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INNER_ID: '15861700079'
+          OUTER_ID: '15883454149'
+        run: |
+          mkdir -p "$RUNNER_TEMP/registered"
+          for origin in INNER OUTER; do
+            key="${origin}_ID"
+            for delay in 1 3 8 16 24; do
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${!key}/zip" > "$RUNNER_TEMP/$origin.zip"; then break; fi
+              sleep "$delay"
+            done
+          done
+          python - <<'PY'
+          import hashlib,io,json,os,zipfile
+          from pathlib import Path
+          import numpy as np
+          tmp=Path(os.environ['RUNNER_TEMP']);out=tmp/'registered'
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          def archived(name,meta):
+              path=tmp/(name+'.zip')
+              with path.open('rb') as f:assert path.stat().st_size==meta['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==meta['sha256']
+              return zipfile.ZipFile(path)
+          def read(z,lookup,rec):
+              b=z.read(lookup[rec['name']]);assert len(b)==rec['bytes'] and hashlib.sha256(b).hexdigest()==rec['sha256'];return b
+          with archived('OUTER',cfg['archived_join']) as z:
+              lookup={Path(x).name:x for x in z.namelist()};rec=cfg['operator']['base_rim']
+              (out/rec['name']).write_bytes(read(z,lookup,rec))
+          with archived('INNER',cfg['archived_inlet']) as z:
+              lookup={Path(x).name:x for x in z.namelist()};s=json.loads(z.read(lookup['summary.json']))
+              level=next(r for r in s['levels'] if r['angles']==16384);X=[];N=[];used=[]
+              for i in sorted(set(range(0,len(level['stations']),2))|{len(level['stations'])-1}):
+                  rec=level['stations'][i]['object']
+                  with np.load(io.BytesIO(read(z,lookup,rec))) as d:
+                      X.append(d['frame'][0,::21]);N.append(d['native_outward_normal'][::21]);used.append(rec['sha256'])
+              np.savez_compressed(out/'restored-early-shoulder-cloud.npz',X=np.concatenate(X),N=np.concatenate(N),sources=used)
+          PY
+      - name: Restore every widened hard source and all three complete field definitions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 1 3 8 16; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15916133969/zip" > "$RUNNER_TEMP/widened.zip"; then break; fi
+            sleep "$delay"
+          done
+          python - <<'PY'
+          import hashlib,io,json,os,zipfile
+          import numpy as np
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);out=tmp/'registered';path=tmp/'widened.zip'
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes());m=cfg['widened_archive']
+          with path.open('rb') as f:assert path.stat().st_size==m['bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==m['sha256']
+          with zipfile.ZipFile(path) as z:
+              look={Path(a).name:a for a in z.namelist()}
+              data=z.read(look['summary.json']);(out/'widened-source-summary.json').write_bytes(data);book=json.loads(data)
+              def extract(v):
+                  d=z.read(look[v['name']]);assert len(d)==v['bytes'] and hashlib.sha256(d).hexdigest()==v['sha256']
+                  (out/v['name']).write_bytes(d)
+              for ph in book['phase']:
+                  for lv in ph['levels']:
+                      if ph['beta']>0:
+                          for v in [lv['restart'],*lv['stations']]:extract(v)
+              for v in cfg['parent_definitions']:extract(v)
+          with np.load(out/cfg['operator']['base_rim']['name']) as z:
+              full=z['radial_position_velocity_acceleration'];u=z['u'];r=z['rho'];rt=z['rhot'];L=float(z['L'])
+          with np.load(out/'restored-early-shoulder-cloud.npz') as z:X=[z['X']];N=[z['N']]
+          ik=1j*np.arange(len(u)//2+1);ik[-1]=0.
+          for row in full[::max(1,len(full)//24)]:
+              du=np.fft.irfft(np.fft.rfft(row[0],axis=0)*ik[:,None],n=len(u),axis=0)/r[:,None]
+              n=np.cross(du,row[1]/L);n/=np.linalg.norm(n,axis=1)[:,None]
+              stride=max(1,len(u)//617);X.append(row[0,::stride]);N.append(n[::stride])
+          np.savez_compressed(out/'whole-parent-hard-0.000.npz',u=u,rho=r,rhot=rt,
+               primary=full[-1]/np.array([1.,L,L*L])[:,None,None],X=np.concatenate(X),N=np.concatenate(N))
+          PY
+      - name: Restore the native arclength shoulders and solve for the entire moving Cartesian world and its two material maps
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=project/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='f205c39bce212ce5facab6cd73d72c0cd7628542'
+          for path,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              data=(project/path).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
+              compile(data,path,'exec')
+          s=project/c['source_script'];out=Path('result');out.mkdir()
+          sys.path.insert(0,str(s.parent));sys.argv=[str(s),str(cfg),str(Path(os.environ['RUNNER_TEMP'])/'registered'),str(out)]
+          start=time.perf_counter_ns();rec=dict(source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],run=os.environ['GITHUB_RUN_ID'])
+          try:
+              runpy.run_path(str(s),run_name='__main__');rec['status']='completed'
+          except BaseException as error:
+              rec.update(status='partial',error=repr(error));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-start
+              p=out/'summary.json'
+              if p.exists():rec['summary_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n');print('VARYING_CAP_AND_WAIST receipt',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: three-varying-waist-and-cap-registered-spatial-worlds-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 7
+          if-no-files-found: warn
