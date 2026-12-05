@@ -180,3 +180,5 @@
 - [完整固定度量的闭单位切场兼容证](results/R939-a-closed-unit-tangent-evolution-controls-the-complete-fixed-metric-by-one-periodic-primitive.md)：固定a,S,L，真实闭截形X=C+a Iu e；r=(ae)s−(Se+LT)u给Xs=Se+LT+Iu r，η=|Iu r|/L使全部相对Gram误≤2η+η²，周期primitive范≤π/2。含另一端真实中心约束，不给缺失的非线性解/硬口/管；0重旧数值。
 
 - [完整极带径向速度与未完成的第一组角锥](notes/2026-12-05-47458030618-the-transverse-speed-of-the-polar-material-foliation-and-the-interrupted-first-angular-cone.md)。七个新径向提案三取，原两网任意角标的径向误差下界为 .151058/.151073。150 分钟到限时只存标量检查点，本次没有新的完整角标或旋转度量。
+
+- [47471895280局部径向诊断](notes/2026-12-05-47471895280-new-local-radial-fits-do-not-remove-the-large-retained-capacity-density-defect.md)：新增64/128/256区间三次样条满秩投影，256后仍保原R的98.97%/99.22%；首sin²容量权m4试探矩.9112/.9131。0旧PDE/几何/拟合重算，不称完整径函数下确界或严格真角矩；接新的有限真曲率锥下空间变化。
