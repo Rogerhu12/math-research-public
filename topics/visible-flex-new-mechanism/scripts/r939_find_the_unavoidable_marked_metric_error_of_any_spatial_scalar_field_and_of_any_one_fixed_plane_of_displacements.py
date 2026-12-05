@@ -91,6 +91,53 @@ def plane(A,depth=5):
                 selected=live.tolist(),weights=bestw[live].tolist())
 
 
+def rational_certificate(A,weights,built):
+    from fractions import Fraction as Q
+    w=[Q.from_float(float(x)) for x in weights];sw=sum(w);w=[x/sw for x in w]
+    M=[[sum(ww*m[i][j] for ww,m in zip(w,A)) for j in range(3)] for i in range(3)]
+    def good(L):
+        a,b,c=M[0];d,e=M[1][1:];f=M[2][2]
+        a-=L;d-=L;f-=L
+        return a>0 and a*d>b*b and a*d*f+2*b*c*e-a*e*e-d*c*c-f*b*b>0
+    left=Q(-1);right=Q(1+int(max(1.,np.ceil(built))))
+    for _ in range(42):
+        m=(left+right)/2
+        if good(m):left=m
+        else:right=m
+    return dict(lower_rational=str(left),epsilon_lower=float(left-1),weight_mass_rational=str(sum(w)),
+                matrix=[[str(x) for x in row] for row in M])
+
+
+def exact_witnesses(T,G,P,idx):
+    from fractions import Fraction as Q
+    H=P@P.transpose(0,2,1);h,V=np.linalg.eigh(H)
+    L=np.linalg.inv(np.linalg.cholesky(G));ray=(L.transpose(0,2,1)@V)[:,:,1]
+    # Use a dyadic ray at each point, then divide its exact tensor by its exact reference length squared.
+    t=np.einsum('ni,nij->nj',ray,T);mass=np.einsum('ni,nij,nj->n',ray,G,ray)
+    pp=t[:,:,None]*t[:,None,:]/mass[:,None,None]
+    one=np.trace(pp,axis1=1,axis2=2)[:,None,None]*np.eye(3)-pp
+    two=P.transpose(0,2,1)@P
+    out={}
+    for label,mat in (('one',one),('two',two)):
+        w=plane(mat);ids=w['selected'];mats=[]
+        for k in ids:
+            qi=Q.from_float
+            A=[[qi(float(T[k,i,j])) for j in range(3)] for i in range(2)]
+            a,b,d=(qi(float(G[k,0,0])),qi(float(G[k,0,1])),qi(float(G[k,1,1])))
+            if G[k,0,1]!=G[k,1,0] or a<=0 or a*d<=b*b:raise ArithmeticError('Reference rational Gram not symmetric positive')
+            if label=='two':
+                mats.append([[(d*A[0][i]*A[0][j]-b*(A[1][i]*A[0][j]+A[0][i]*A[1][j])+a*A[1][i]*A[1][j])/(a*d-b*b)
+                               for j in range(3)] for i in range(3)])
+            else:
+                v0,v1=map(lambda t:qi(float(t)),ray[k])
+                den=a*v0*v0+2*b*v0*v1+d*v1*v1
+                c=[v0*A[0][i]+v1*A[1][i] for i in range(3)];tr=sum(t*t for t in c)
+                mats.append([[((tr if i==j else 0)-c[i]*c[j])/den for j in range(3)] for i in range(3)])
+        exact=rational_certificate(mats,w['weights'],w['mean_eigenvalues'][0])
+        out[label]=dict(indices=idx[ids].tolist(),weights=w['weights'],rays=ray[ids].tolist(),**exact)
+    return out
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());folder=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True)
     op=cfg['physical_plane'];rows=[];clock=time.perf_counter()
@@ -110,6 +157,10 @@ def main():
                     idx.update(np.argsort(q)[-12:].tolist())
             idx=np.asarray(sorted(idx));a=plane(A[idx]);b=cover(P[idx],None,op['depth'])
             a['selected']=idx[np.asarray(a['selected'])].tolist()
+            with np.load(folder/f'angular-scalar-world-{lev}-{j}.npz') as zz:Tex=zz['T'][idx];Gex=zz['reference_G'][idx]
+            rat=exact_witnesses(Tex,Gex,P[idx],idx)
+            (out/f'exact-stress-{lev}-{j}.json').write_text(json.dumps(rat))
+            emit('rational',dict(level=lev,step=j,**{tag:dict(epsilon_lower=d['epsilon_lower'],lower_rational=d['lower_rational'],terms=len(d['weights'])) for tag,d in rat.items()}))
             emit('per_frame',dict(level=lev,step=j,n=len(x),sites=len(idx),direction=e.tolist(),native_peak=float(peak[source]),
                      current_direction_floor=float(E.max()),native_worst_zfree_floor=float(E[source]),current_direction_worst=dict(
                      x=float(x[E.argmax()]),u=float((u[E.argmax()]-j*np.pi/32)%(2*np.pi))),plane=a,all_one_direction=b))
