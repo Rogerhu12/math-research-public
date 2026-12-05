@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- **已证** [All points of the explicit spindle endpoints give $D_0<7.126512$, $\delta_E>0.660049$ and $\delta_{\rm mat}>2.288903$](results/R939-the-entire-explicit-spindle-movie-has-a-rigorous-initial-diameter-and-simultaneous-material-and-unmarked-endpoint-motion-without-a-tube-assumption.md). The [new 33-frame check](notes/2026-12-05-47494659686-a-single-twice-differentiable-spindle-movie-keeps-two-analytic-moving-caps-and-reveals-an-off-grid-bending-peak.md) reads the same saved $C^2$ spatial function between the original radial nodes.
+
 - **数值与有向离散证** [The common-material endpoint witness, opposed normal balls and the unchanged reference curvature](notes/2026-12-05-47493724435-opposed-normal-balls-a-common-material-rigid-quotient-witness-and-the-unchanged-reference-curvature.md)：474904旧物面34完整点云强双法球采过.736；841同材新点、精确权/6×6 LDL给全O3平移商>2.2743254430112654，仅二进制坐标；解析位置及D前件仍开。原p1400G三步K差分约−5.1616，非严格排除。
 - **数值** [Six further uniform tensor steps and the first unaccepted chart certificate](notes/2026-12-05-47492079995-six-more-complete-uniform-tensor-steps-and-the-first-unaccepted-chart-certificate.md)：同一G七新方向/六取，sup .610356→.502621，独网.519932/.549548；47628新响应RHS/162forward/9复用。末全τχdet>.0001491563；12已付候选因整图证未取，不能断言折叠，所有场保留。
 
