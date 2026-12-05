@@ -290,3 +290,7 @@ R35小共同乘数补篇将log L降到O(log P loglog P)，没有付掉同一Schu
 R36 的 literal common reflection 与 norm-p first-neighbor reduction 保留同一原s；新整平方/偶energy没有改变所缺跨p首项。λ偶和浅首项给usual零群是421b旧R49/R62，不另列突破。
 
 R36 all-depth首邻收缩把层数指数枚举改为O_d(ph)未知，但h=1的指定二次读数未变；已刊μ=0仍只保证某一高角系数非零。不能据I−K≡I对解的指定线性functional宣称非零。
+
+### 新全素密度输入的限度
+
+R37在同一已核Lean定量余量27/2−13上证明base2非Wieferich下密度≥1/54及倍8窗供给。真原finite-support矩阵桥仍缺；只在split一半p照搬Bachmann原rank估计，下界减半而13的全分母费用不变，不能声称正盈余。若日后给两行共分母矩阵或全素桥，须重新付该项。

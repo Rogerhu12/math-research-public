@@ -373,3 +373,10 @@ R36核心bc3f9351a4fa8230a42b5ecd36cfd0b813183397及R35小池0bae57e7f37307d9abb
 ## 2026-12-05 06:25:52 UTC：R36 原全数字的首邻收缩
 
 root完整核813270536ad4ec70a72f95fa904de643c2419f21。完整P¹的两axes、μ球mass及root、α的kernel/image及全部非backtracking分支、old state左次序、Möbius chart矩阵与每个r列p^r、bounded-moment唯一解、h=1空block及log²尾精度全部通过。仅保留算法与真原等式；没有从unit inverse给输出非零。全精度无新norm-p^j数域。首邻jets补篇已推b34bed312d5e903b3676473eaefae35a737b5086。
+
+
+## 2026-12-05 06:42 UTC：R37 已核底2行列式的真正正密度推论
+
+root完整读源commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7 的Defs、Main1、Interp1、Asymp1及Bounds1全prime/arch定理，独立核global 8b338a999c21c5b7ec9dcc6a0752a35d1d860871：局部bad-q非零、不对good primes假冒rank亏、13.5−13、最大bad 1mod24的uniform AP PNT及lower-limit bootstrap都通过，得到1/54。补入倍8窗和cyclotomic/anticyclotomic dyadic区分。未称density结论已被Lean形式化，未补原Robert NV。
+
+R36两补篇b34bed312d5e903b3676473eaefae35a737b5086和1a0f657bcfd5228ede69a99b8e39c55baec00bf3已合报#85 7433380068、#86 7433380237。06:41终端仍502；私根blob f91824ac不变。global读私58ac777c的484/R500及834/R176均是其他curve且未给uniform原whole上界，route不变，非真实pull。

@@ -250,3 +250,5 @@ N_(2,d,p)是真原central-product范数，v_pN_2≤3等价λ(F)≤3。原F经R32
 R36 首邻 jet 公式在实际零点P_{c_a}(a*)=0取导数，权为真实principal角h_a和l_a；应利用fixed old-state之间的完整关系，不能把这些加权导数换成unweighted Hecke trace。共同反射、norm-square和even energy仅是已付结构约束。
 
 R36 全深transfer已把原s任意精度交给首p+1 generators和I−K单位逆。h=1仍是完整未知首角和；算法可逆不等于输出非零。须从真实fixed Φ/两个old projections和p变动得出不能永久消失的算术制约。
+
+R37给真实全素正密度供给并可避小池exception，但仍缺它与原读数的等式。不得由全素正密度推split交集。底2的cyclotomic生成性与反圆分dyadic Artin=1分清；研究可移植的是Bachmann完整partial-fraction/short-support rank恒等式，而非终结论套名。
