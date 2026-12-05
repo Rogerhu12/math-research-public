@@ -1,12 +1,12 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 05:39 UTC。** 全标准前持续，每条结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-05 05:49 UTC。** 全标准前持续，每条结论即推。
 
 ## 同步与授权
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 05:30:02 UTC / cfa918bc4c704719184c47f97c9cd7852e537f80**。
 私库最近实际终端 pull 为 **2026-12-05 05:30:01 UTC / 9e6c427c9befc8c7d0d186dffe8761a808b65d42**；QUEUE本会话/2026-12-02进行中。
-[Native92](notes/2026-12-05-native92-real-terminal-pulls-across-two-public-heads-and-the-unchanged-private-queue.md)2b7bed8d/8602d74b，attempt42/J145561557007，push67963448/art15917034994；两public实际head/私root和QUEUE均核同，0科学重复。下次实际pull绝限06:30:01 UTC，提前排队。保上两句自动接口。
+[Native92](notes/2026-12-05-native92-real-terminal-pulls-across-two-public-heads-and-the-unchanged-private-queue.md)2b7bed8d/8602d74b，attempt42/J145561557007，push67963448/art15917034994；两public实际head/私root和QUEUE均核同，0科学重复。Native93于05:49:13请求，实际pull待核；绝限06:30:01 UTC。保上两句自动接口。
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异；NFF立刻真pull--rebase重推，禁force。
 无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其他<100KB。三Astra ultra各守global/exact/cap，断则followup，不重启。
 
@@ -16,15 +16,18 @@
 
 [完整前态](notes/2026-12-05-state-before-the-first-actual-whole-sphere-tensor-adjoints-and-the-new-genuinely-changing-waists.md)89ff7146/c5dc7236→78e6bbb6/01927b14→e6c1901a/6aacef1d→6412586b/9a304dba→11539aa8/66dce647→5ffa536a/24673ccd及旧链。保所有科学源、已付字段/hash/费用/失败；旧3430及474819未保存的实算损失明记。[GAPS](GAPS.md)global维护，不拼不同world的g/管/幅。
 
-## A. 根：实际全张量双伴随与378个真空间分量
+## A. 根：完整球面全张量伴随已实付，下一改一般G与最大谱误目标
 
-**新run47484578519，trigger8ca7c1b9，排队**。[参数](computations/registered-whole-sphere-full-tensor-adjoints-and-compact-cartesian-steps-20261205.json)3c761353；入口90d353e8/5edb0ca7，workflow86e5fc8d/33aaee33。从474825末完整world与其M/I/χ/原quad接，先读末图椭圆残差；真正已解就复用，否则仅补“新末world”方程。每个新forward在首次非线性评价前即独立存，2 RHS adjoint含整个两帽尾q=e^−distance无截断；两新FD幅核真实物形导。9径片/3角谐/3时间×3轴=378列，C²接帽0/1/2迹为零；真XYZ核07df96c8/31e5f90c。3新Riesz方向、全保存core点4×4负特征分离+白化QP，再完整球面点对/曲率试幅，接受后只补2adjoint不重forward。最后17时两独网与全τ有理chart证；这轮固定旧共同λ，尚待实返，不冒最优g。
+**47484578519/J145563138898官返**：[唯一实返](notes/2026-12-05-47484578519-two-full-tensor-adjoints-pass-physical-differences-but-uniform-metric-error-blocks-the-large-cartesian-steps.md)0043c230/2801b6bc。从474825末world读其残差并解实际末方程；378真XYZ列（6径×7角×3时×3轴），两整个无限尾纳入2 RHS adjoint；实际FD相对7.91e−9/2.01e−9。3新方向23真幅全部过密集4×4弯门、完整样球/κ，但全幅虽降积分.3141→.2921却把sup .9214推到1.4293。仅1/64、1/128接受，末J.313419106、core sup.920961；第三向0取。**不续这三方向或用L²下降冒sup进展。**
 
-输入 **47482528878/J145556557443** art15917207166/7297152/SHA1d9baa8b89e92f1f0f7f70a7af428bba166cdb49e3483df955968ffe46eaf04b，summary224170e31de842b4085b6b0c9b28106fc925bc4b4624ee0bb3731d40f7d8269e。根目录recover/initial_coordinate_solutions/final_galerkin_operators/complete_worlds_and_jets NPZ；完整18依赖pin在新参数，恢复adapter68e5d3e/7b42957d。未重前两真形步。
+28次完整9时张量读、27个两RHS adjoint；末evaluation19，field-019-iteration-01-amplitude-0.0078125-time-*与adjoint-accepted-01-time-*严格同world。final_cartesian_world_and_two_global_charts.npz有全部378系数/9map/shift/原shape/reference/common scalar及basis。每次新forward先存再评价，独立名无滚动覆盖。artifact **15917459149/614215635/fbaa661f36866d4c20306419fc1bbc3de1588aa6233cdad1115c23d46d67fbab**；summary13738e87a3e7c99421c524680857f6ea8af4fb171a67f86a33de9fbde6d35680。源90d353e8/5edb0ca7、参数3c761353、含import70.1776s。
+末17时两独网g .913991/.943234、κ1.32895/1.33299，r.736两号球负；初D仅采7.16712/7.16486。新9图有理/Arb7296盒det>.0459467962836，全τ图已付、物理reach/D上界仍未付，新标不偷旧δmat。
 
-[全张量双伴随](results/R939-two-exact-cylinder-adjoints-give-the-whole-spherical-scale-mismatch-a-cartesian-shape-gradient.md)3e80a3b1/6a7bf900；核29622c8f/eb289dbd。K=(Dχ)^−T I(Dχ)^−1/ρ*，S=R0−.5(T:A)I⁻¹+dI⁻¹TI⁻¹；δJ=2∫DXS:DδX，含尾/共同目标移动评价。下一扩展真正一般G及dG，不把mean/logarea代全谱。
+输入474825 art15917207166/7297152/1d9baa8b89e92f1f0f7f70a7af428bba166cdb49e3483df955968ffe46eaf04b、summary224170e31de842b4085b6b0c9b28106fc925bc4b4624ee0bb3731d40f7d8269e；recover/全Galerkin/world6jet在art根。新轮仍需这个小源+474845被选缓存。
 
-[全点有限弯](results/R939-a-fixed-four-by-four-spinor-block-gives-dense-spatial-bending-cuts-without-auxiliary-unknowns.md)7a6da939/5e7403a8；核6580a143/ddf3184d，M_ij=Lhat_ij Id+rσ(Ahat_ij)，PSD且L正⇒实际|κ|≤1/r；base四谱1±rκ。变后更强充分门，失败非真曲率反证。白化QP418049db/f4dad00e。旧474773六微步最终R188.82780/188.74342、DN.32092778；选点锥全过仍漏κ5.30687，末measure14/15没有adjoint，12/13 stress属前实体。唯一实返392fd8ad/ab61eafc与全恢复hash见前态；不续同6向47幅。滚动旧raw只保最后，未来源85550e72/348774bc已改独立路径。
+[全tensor双伴随](results/R939-two-exact-cylinder-adjoints-give-the-whole-spherical-scale-mismatch-a-cartesian-shape-gradient.md)现1e808739/331e80e8；一般G核87a15d7d/22685be9：H=CᵀIC,R=G^-1,DH=.5(RHR−R),DG=.5(RHR−RHRHR)，F=jω C(ΨId−2DH H),h=j(Ψ∇ω+ω DG:∇G)。同DtN两adjoint后S=R0−.5(T:A)I^-1+dI^-1TI^-1；exact已核顺序。**下一从被选末物体冻结一次normalize=True的一般G，换强谱尾目标，实际核新G导与真正新方向。** 全点有限弯7a6da939/5e7403a8、核6580a143/ddf3184d；白化QP418049db/f4dad00e，真XYZ07df96c8/31e5f90c。
+
+旧宽盘474773的6微步、未配末adjoint与滚动raw限制完整在前态和392fd8ad/ab61eafc，不再重算。
 
 ## B. global：两变帽的全球坐标、一般共同张量与真仿射补丁
 
