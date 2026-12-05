@@ -31,20 +31,27 @@ def oval(c,j,m,sign):
 
 
 def kin(c,X,Y,m,r):
+    from scipy.spatial import cKDTree
+    count=12
     u=np.arange(m)*2*np.pi/m
-    xs=c.jets(np.full(m,c.s0),u)[0];ys=c.jets(np.full(m,c.s1),u)[0]
-    d0=cdist(X,xs);d1=cdist(ys,Y)
-    l=np.argmin(d0,axis=0);h=np.argmin(d1,axis=1)
-    dl=d0[l,np.arange(m)];dr=d1[np.arange(m),h]
-    diff=abs(np.angle(np.exp(1j*(u[:,None]-u))))
-    dmid=np.hypot(c.v*(c.s1-c.s0),c.P*diff)
+    centers=c.jets(np.full(m,c.mid),u)[0]
+    axial=c.v*(c.s1-c.s0)
+    marks=np.arange(count+1)
+    heights=axial*(marks/count-.5)
+    points=centers[None]+heights[:,None,None]*c.R[:,2]
+    dl,l=cKDTree(X).query(points);dr,h=cKDTree(Y).query(points)
+    diff=c.P*abs(np.angle(np.exp(1j*(u[:,None]-u))))
     def blw(d):
         return np.where(d<2*r,2*r*np.arcsin(np.minimum(1.,d/(2*r))),np.inf)
-    sums=blw(dl)[:,None]+dmid+blw(dr)[None,:]
-    finite=np.flatnonzero(np.isfinite(sums))
-    if not len(finite):return []
-    picked=finite[np.argsort(sums.ravel()[finite])[:12]]
-    return [(int(l[i]),int(i),int(j),int(h[j])) for i,j in zip(*np.unravel_index(picked,sums.shape))]
+    left,right=blw(dl),blw(dr);proposals=[]
+    for a in marks:
+        for b in marks:
+            sums=left[a,:,None]+np.hypot(heights[a]-heights[b],diff)+right[b,None,:]
+            pick=int(sums.argmin());value=float(sums.flat[pick])
+            if not np.isfinite(value):continue
+            i,j=np.unravel_index(pick,sums.shape)
+            proposals.append((value,(int(l[a,i]),int(i),int(j),int(h[b,j]),int(a),int(b),count)))
+    return [representative for _,representative in sorted(proposals)[:18]]
 
 
 def evaluate(c,lo,up,r,cover,certificate,metric_length):
@@ -54,12 +61,12 @@ def evaluate(c,lo,up,r,cover,certificate,metric_length):
     def chord(p,q):
         return sum((x-y)**2 for x,y in zip(p,q)).sqrt().upper()
     candidates=[]
-    for k,i,j,l in kin(c,X,Y,cover,r):
+    for k,i,j,l,sa,sb,N in kin(c,X,Y,cover,r):
         d=min(abs(j-i),cover-abs(j-i))
-        m=(ell**2+(a(float(c.P))*2*arb.pi()*d/cover)**2).sqrt().upper()
-        ds=[chord(lo[k],oval(c,i,cover,-1)),chord(oval(c,j,cover,1),up[l])]
+        m=((ell*a(F(sa-sb,N)))**2+(a(float(c.P))*2*arb.pi()*d/cover)**2).sqrt().upper()
+        ds=[chord(lo[k],oval(c,i,cover,a(F(2*sa-N,N)))),chord(oval(c,j,cover,a(F(2*sb-N,N))),up[l])]
         if all(v<2*rr for v in ds):
-            candidates.append((m+sum(2*rr*(v/(2*rr)).asin() for v in ds),ds,m,(k,i,j,l)))
+            candidates.append((m+sum(2*rr*(v/(2*rr)).asin() for v in ds),ds,m,(k,i,j,l,sa,sb,N)))
     if not candidates:return dict(has_upper=False)
     U,ds,m,ids=min(candidates,key=lambda q:float(q[0].upper()));U=U.upper()
     low=a(F(certificate['best_registration_lower']));eps=arb(1)/1000000
