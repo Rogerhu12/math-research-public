@@ -1,0 +1,10 @@
+{
+  "parent_A_raw": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+  "current_A_raw": "39ebe3f1284e12fa2cf95f71c180b1e7707886f9ed32293440a42386b0cb28f2",
+  "original_A_reproduced": false,
+  "measured_kept_rows_relative": 8.731254905336893e-17,
+  "added_rows_relative_to_signed_nullspace": 4.8578609769185683e-14,
+  "normalized_rows_times_W": 1.787420646241185e-15,
+  "retained_W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+  "retained_H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+}
