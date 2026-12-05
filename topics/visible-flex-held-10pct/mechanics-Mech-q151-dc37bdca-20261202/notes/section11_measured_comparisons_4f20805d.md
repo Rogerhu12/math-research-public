@@ -356,7 +356,7 @@ F5保留2970个原位移及39个材料相位方向，首5°的定方位自由幅
 
 **位移空间。** 5°整圈，两套材料相位空间的九项路径峰值相差<.492%，峰矩在20°（.087031、.087127 N·m）。25°–40°和140°–155°去返的九量、近零平台的三项能量与四项应变峰均差<.823%。近自然形的16个去返点中面峰均差>2%；5°的总能、膜能、矩、跨面峰差18.60%、499.43%、7.92%、31.16%。[同角和峰值比较](../results/source_receipts/H060_full_cycle_F15_and_canonical_F5_same_control_4f20805d.json)
 
-H150/.6 mm去程首5°的材料相位间距从5°减至2.5°，新增36个独立方向使原场余力升至8.08×10⁻⁵。3038维场校正一步后，G3、G5余力均为3.57×10⁻⁶。两规则下九项响应的相邻差全部小于2%，最大差为外面及跨面绝峰的0.03089%。该空间比较覆盖首5°，全圈量仍取F5的73个实点。[同场虚功](../results/source_receipts/H060_first5_F2p5_actual_material_work_4f20805d.json) · [两空间的驻定响应](../results/source_receipts/H060_first5_measured_F2p5_stationary_response_4f20805d.json)
+H150/.6 mm去程首5°的材料相位间距从5°减至2.5°，新增36个独立方向使原场余力升至8.08×10⁻⁵。3038维场校正一步后，G3、G5余力均为3.57×10⁻⁶。两规则下九项响应的相邻差全部小于2%，最大差为外面及跨面绝峰的0.03089%。在去程10°，校正一步后两源余力均为3.35×10⁻⁶；15°、20°的原场零嵌入即满足两源门。三个角各九项在两种积分下均相差<2%，G5最大.00444%出现在10°的外面及跨面峰。四个近A角已核材料相位间距，整圈角步对照仍使用F5。[10°、15°、20°三场](../results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/output/material_near_A_summary.json) [同场虚功](../results/source_receipts/H060_first5_F2p5_actual_material_work_4f20805d.json) · [两空间的驻定响应](../results/source_receipts/H060_first5_measured_F2p5_stationary_response_4f20805d.json)
 
 在.4 mm的完整5°步循环中，36对同角的幅、总能与驱动矩最大绝对差分别为3.99×10⁻⁶ mm、2.66×10⁻¹⁴ J与3.14×10⁻⁷ N·m。离散力矩圈功3.28×10⁻⁸ J，为峰值弹能的2.47×10⁻⁶；本空间和步长下未分辨出滞回。[.4 mm完整去返](../results/source_receipts/H040_actual_step5_complete_return_to_zero_4f20805d.json) · [.1 mm去程与断点](../results/source_receipts/H010_outgoing_through155_and_actual160_step65_4f20805d.json)
 
