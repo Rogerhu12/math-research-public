@@ -92,3 +92,4 @@
 - [两张早肩宽环的两个有号径向度量因子](results/R938-two-signed-radial-metric-factors-pass-the-complete-hard-shift-and-mean-tests-on-the-two-transported-wide-worlds.md)。两种新径钟通过全部256相移、全径曲率和两端均值筛查。独立实体曲率仍为5.3680及6.1687。
 
 - [每个硬圈角标的有罚最短横穿测地线](results/R938-penalizing-the-starting-angle-gives-an-almost-normal-geodesic-from-every-mark-on-one-hard-rim-to-the-other.md)。在单次有限度量容差下，一端真实法向正交，另一端切向误差可控，两端落脚相位有显式全局上界。
+- [Two true boundary response matrices and physical capacity-area distributions](notes/2026-12-05-47449811738-physical-capacity-area-and-the-two-multimode-boundary-responses-of-the-updated-polar-surface.md) were optimized together with the complete polar surface. The independent finite matrices give tolerances .03615/.03608 for every rotational reference, with full-surface Gram error .15156; transfer to the continuous energy needs directed quadrature.
