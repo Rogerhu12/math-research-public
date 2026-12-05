@@ -1,0 +1,52 @@
+{
+  "source": "47450905019/1/fold-a45-h00285-two-measured-sections-and-conditional-third/15910512904/acbf2b49eb508fd71edf31aa463b734a2793203db0636fecbe6f4823e368c4d9",
+  "same_middle_field_for_both_branches": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+  "prior_h_C": {
+    "G3": {
+      "x_sha256": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+      "state": "points/middle/G3/states/0b49f02535808a4e05f79f3cef30954eadca57149f4b53ee2f7ad9962bdb729b.npz",
+      "state_sha256": "0b49f02535808a4e05f79f3cef30954eadca57149f4b53ee2f7ad9962bdb729b",
+      "C_mm": 7.456838297830067
+    },
+    "G5": {
+      "x_sha256": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+      "state": "points/middle/G5/states/e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108.npz",
+      "state_sha256": "e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108",
+      "C_mm": 7.456838297830067
+    }
+  },
+  "witness": {
+    "x_sha256": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+    "reference_actions_relative": 0.0,
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "original_grid_raw_equal": true,
+    "changed_native_keys": [],
+    "control_error_mm": 1.7763568394002505e-15,
+    "pose_inf": 8.93729534823251e-14
+  },
+  "actual_G5_full_tangent": {
+    "replay": {
+      "k_N_per_mm": 2.013946591466306e-08,
+      "force_N": -1.3853642414242935e-07,
+      "relaxed_radial_force_N": -1.3847210927618928e-07,
+      "dr_dh_N_per_mm": 0.0006395958230515855,
+      "projected_inf": 2.010498444313293e-09,
+      "energy_J": 9.797888989411429e-09
+    },
+    "H_sha256": "6b43b0cf497ea8a6c640f16a0271dd9de7571861229b8e92c10848beb30e17d6",
+    "radial_tangent_sha256": "af639b1f6f89072554a1c70c08bfd58ef32fa06f432384d903869b0917f8ac59",
+    "wall_tangent_sha256": "46b49cdc7748bb46de705c5ebb22551bcf66cb45188924f62e35784abfe7fdaa",
+    "original_full_tangent_reassembled": false
+  },
+  "old_fixed_frame_exact": true,
+  "old_radial_lift_exact": true,
+  "distant_flank_role": "upper",
+  "distant_flank_used_as_field_parent": false
+}

@@ -1,0 +1,9 @@
+{
+  "producer": "47510675329/1/a45-coupled-positive-wall-fold-from-measured-connected-pair/15930454197/4649181bcf49c15d5cf1db2e4f75e6477b6f99cef22119bb745fc744810668a5",
+  "original_run_sha256": "5fe95d64dfdc176126debe4d5ea15920974fad8fbd06575187cd025cfcfbb905",
+  "physical_contract": "d2aa75384d9bf492a2ca480e5446243181047219f104e59c09706f2b1835b438",
+  "physical_request_sha256": "4202960857366e06d0f137b100e55aa2999de31a38a11c157c08fef87c818718",
+  "original_entry_sha256": "1a1dfa2292e384ed1edf75d8d0789578d01db3eb466b0b78ce8a0686b2eb6c3e",
+  "current_entry_sha256": "5a8e0635f4e0fd26fa877f9a64e9f1f78219851d9dccbdd8e6478f011d83c6d6",
+  "original_whitening_inf": 3.596228400234286e-07
+}
