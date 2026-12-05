@@ -72,6 +72,7 @@
 - 074415f55fff5f164f9a72b90a6847f77930a226
 - 88fc4aec1cbb6e4dfc6f73e38ccaf37578d9fe73
 - 5605d4d2686ad6e85574c5dc19cbff0c790eedda
+- 5ba778e93c0e65cb4b3f0de1af472cef13625faf
 
 继续每次pull只读规则差异并记号，至少每小时一次；API不算pull。隔离public-publish实际pull --rebase、普通push，NFF立即循环。代理mother-publish另真pull读0e613927b7020b37caca317d80e6a1bd34203e98且双README无变；旧3处交接冲突双方记录全保。
 
