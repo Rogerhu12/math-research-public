@@ -4,6 +4,7 @@ No old spatial/area direction or meridian equation is solved.  Every new layer
 has a global derivative certificate in (x,u/(2*pi)), independent of the mesh.
 """
 import hashlib,json,sys,time
+from fractions import Fraction
 from pathlib import Path
 import numpy as np
 from scipy import sparse
@@ -55,10 +56,26 @@ class Layer(old.graded.GradedField):
     def certificate(self):
         bound=self.norm_bound()
         if np.any(abs(self.c)>self.box*(1+2e-14)):raise ArithmeticError('Control escaped the global coefficient box')
-        limit=2*self.entry_bound
-        if bound>limit+3e-13 or limit>=1:raise ArithmeticError('Global derivative certificate failed')
-        return dict(normalized_derivative_bound=bound,uniform_box_bound=limit,
-                    determinant_lower=(1-limit)**2,hard_identity=[float(self.k[3]),float(self.k[-4])])
+        C=np.zeros((self.nr,self.na,2));C[3:-3]=self.c.reshape(self.nr-6,self.na,2)
+        exact=np.empty(C.shape,dtype=object)
+        for ix in np.ndindex(C.shape):exact[ix]=Fraction.from_float(float(C[ix]))
+        knots=[Fraction.from_float(float(v)) for v in self.k]
+        maxima=[]
+        for axis in (0,1):
+            maxima.append(max(abs(3*(exact[j+1,k,axis]-exact[j,k,axis])/(knots[j+4]-knots[j+1]))
+                              for j in range(self.nr-1) for k in range(self.na)))
+        for axis in (0,1):
+            maxima.append(max(self.na*abs(exact[j,k,axis]-exact[j,(k-1)%self.na,axis])
+                              for j in range(self.nr) for k in range(self.na)))
+        square=sum(v*v for v in maxima)
+        ceiling=Fraction(69,100)
+        if square>=ceiling*ceiling:raise ArithmeticError('Exact global derivative bound failed')
+        return dict(normalized_derivative_bound=bound,
+                    exact_squared_bound_numerator=str(square.numerator),
+                    exact_squared_bound_denominator=str(square.denominator),
+                    norm_ceiling_numerator=69,norm_ceiling_denominator=100,
+                    determinant_lower_numerator=961,determinant_lower_denominator=10000,
+                    hard_identity=[float(self.k[3]),float(self.k[-4])])
 
 def compose(surface,layers,x,u,second=True):
     q=x.copy();a=u.copy()
@@ -148,11 +165,11 @@ def main():
         for stage,beta in enumerate(op['inverse_temperatures']):
             layer=Layer(op['knots'],op['angular'],op['derivative_entry_bound'])
             B,Bx,Bu,*_=layer.tensor_basis(x,u)
-            original=actual(i,all_layers[i],x,u);baseline=measurements(original)
+            original=native if stage==0 else actual(i,all_layers[i],x,u);baseline=measurements(original)
             best={'peak':max(m['gram'] for m in baseline),'z':np.zeros(layer.c.size),
                   'evaluation':-1,'metrics':baseline}
             serial=0
-            def objective(z):
+            def objective(z,track=True):
                 nonlocal serial
                 layer.c[:]=z.reshape(layer.c.shape)*layer.box
                 shift=B@(layer.c*np.array([1.,PER]))
@@ -174,18 +191,18 @@ def main():
                 grad*=np.array([1.,PER]);grad*=layer.box
                 metrics=[model.measure(G[a:b],I[a:b]) for a,b in zip(boundaries[:-1],boundaries[1:])]
                 peak=max(m['gram'] for m in metrics)
-                if peak<best['peak']:
+                if track and peak<best['peak']:
                     best.update(peak=peak,z=z.copy(),evaluation=serial,metrics=metrics)
                     np.savez_compressed(out/f'best-layer-{i}-{stage}.npz',coeff=layer.c,knots=layer.k,
                          angular=layer.na,entry_bound=layer.entry_bound,reference=refhash)
                 if serial%5==0:emit('objective',dict(frame=i,stage=stage,evaluation=serial,peak=peak,
-                    smooth=float((logZ-np.log(len(v)))/beta),best=best['peak'],gradient_norm=np.linalg.norm(grad)))
+                    smooth=float((logZ-np.log(len(v)))/beta),best=best['peak'],gradient_norm=np.linalg.norm(grad),purpose='optimization' if track else 'gradient_check'))
                 serial+=1
                 return float((logZ-np.log(len(v)))/beta),grad.ravel()
             if i==2 and stage==0:
-                z=.07*np.sin(np.arange(layer.c.size)*.173+.41);value,g=objective(z)
+                z=.07*np.sin(np.arange(layer.c.size)*.173+.41);value,g=objective(z,False)
                 d=g/np.linalg.norm(g);h=op['gradient_step']
-                fp,_=objective(z+h*d);fm,_=objective(z-h*d)
+                fp,_=objective(z+h*d,False);fm,_=objective(z-h*d,False)
                 fd=(fp-fm)/(2*h);an=float(g@d);relative=abs(fd-an)/max(1e-12,abs(fd),abs(an))
                 emit('gradient',dict(step=h,analytic=an,finite_difference=fd,relative=relative))
                 if abs(fd-an)>1e-7 and relative>1e-4:raise ArithmeticError('Actual complete material derivative fails')
