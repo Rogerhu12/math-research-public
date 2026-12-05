@@ -283,3 +283,5 @@
 - [Five complete bounded-turn worlds close both true rims and reduce the sampled curvature and ball defects at all four positive times.](notes/2026-12-05-47488122658-bounded-physical-turns-close-all-five-moving-rims-and-substantially-reduce-four-curvature-and-rolling-ball-defects.md)
 
 - [A complete moving family with two true horizontal convex rims, uniform support above .36, and a global signed-normal criterion.](results/R939-five-moving-analytic-waists-admit-a-closed-family-with-two-constant-height-convex-rims-and-certified-horizontal-support-through-the-whole-bridge.md)
+
+- 2026-12-05：[474869相容固定一般张量与实际强谱双伴随](notes/2026-12-05-47486947049-a-cap-compatible-fixed-tensor-allows-one-actual-spectral-step-but-still-blocks-the-second-uniform-metric-change.md)：两新向十幅仅一取，sup .768975→.744212，独网.763513/.790651；完整图有理det>.0494，物理全管/共g尚未付；不重旧方向。
