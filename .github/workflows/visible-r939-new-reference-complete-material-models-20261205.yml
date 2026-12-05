@@ -1,0 +1,128 @@
+name: New complete material models on the changed true initial spindle metric
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-new-reference-complete-material-models-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  new-initial-material-models:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 25
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-three-new-complete-material-models-on-the-forty-eight-step-physical-movie-and-the-new-true-initial-metric.json
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_three_new_complete_material_spectrum_models_against_the_genuinely_changed_initial_spindle_without_new_geometry.py
+            /topics/visible-flex-new-mechanism/computations/20261205-three-new-complete-material-models-on-the-forty-eight-step-physical-movie-and-the-new-true-initial-metric.json
+            /topics/visible-flex-new-mechanism/scripts/r939_positive_cylindrical_material_maps_and_exact_spectral_chain_rules_on_any_retained_true_two_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r939_exact_finite_two_by_two_spectral_epigraph_and_complete_conic_dual_loads.py
+      - name: Read six retained physical fields and two genuinely new reference metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=Path(os.environ['CONFIG']).read_bytes()
+          def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert gitsha(raw)=='ebe6b4423091659d97a02256569adfe73346497b'
+          cfg=json.loads(raw);repo=os.environ['GITHUB_REPOSITORY']
+          counts=dict(checkout_sources=0,retrieved_pinned_blobs=0,retained_members=0)
+          for name,expected in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              path=project/name;data=path.read_bytes() if path.exists() else b''
+              if gitsha(data)!=expected:
+                  for attempt in range(6):
+                      response=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+expected],capture_output=True)
+                      if response.returncode==0:
+                          data=base64.b64decode(json.loads(response.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed: '+name)
+                      time.sleep(min(32,2**attempt))
+                  path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+                  counts['retrieved_pinned_blobs']+=1
+              else:counts['checkout_sources']+=1
+              assert gitsha(data)==expected,name
+              compile(data,name,'exec')
+          folder=Path(os.environ['RUNNER_TEMP'])/'new-reference-material-input';folder.mkdir(exist_ok=True)
+          manifest=[]
+          for meta in cfg['restore']:
+              archive=folder.parent/(str(meta['id'])+'-new-reference-material.zip')
+              for attempt in range(6):
+                  with archive.open('wb') as dest:
+                      response=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=dest)
+                  if response.returncode==0:break
+                  if attempt==5:raise RuntimeError('Pinned artifact retrieval failed: '+str(meta['id']))
+                  time.sleep(min(32,2**attempt))
+              with archive.open('rb') as stream:
+                  assert archive.stat().st_size==meta['bytes']
+                  assert hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(archive) as z:
+                  members={}
+                  for item in z.infolist():
+                      if not item.is_dir():members.setdefault(Path(item.filename).name,[]).append(item)
+                  for rec in meta['files']:
+                      matches=members.get(rec['name'],[]);assert len(matches)==1,rec['name']
+                      data=z.read(matches[0]);digest=hashlib.sha256(data).hexdigest()
+                      assert ('bytes' not in rec or len(data)==rec['bytes']) and ('sha256' not in rec or digest==rec['sha256']),rec['name']
+                      target=folder/rec.get('destination',rec['name']);target.write_bytes(data)
+                      counts['retained_members']+=1
+                      item=dict(name=target.name,bytes=len(data),sha256=digest,source_archive=meta['id'])
+                      manifest.append(item);print('NEW_REFERENCE_RETAINED_MEMBER',json.dumps(item),flush=True)
+              archive.unlink()
+          assert counts['retained_members']==9
+          out=Path('new-reference-material-models');out.mkdir(exist_ok=True)
+          text=json.dumps(manifest,indent=2)+'\n'
+          (folder/'input-manifest.json').write_text(text)
+          (out/'input-manifest.json').write_text(text)
+          print('NEW_REFERENCE_MATERIAL_RESTORED',json.dumps(counts),flush=True)
+          PY
+      - name: Install the pinned sparse finite-cone runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/new-reference-material-runtime"
+          "$RUNNER_TEMP/new-reference-material-runtime/bin/pip" install numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - name: Solve three new complete finite two-by-two spectrum models
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,resource,subprocess,time
+          from pathlib import Path
+          start=time.perf_counter_ns();project=Path(os.environ['PROJECT'])
+          inp=Path(os.environ['RUNNER_TEMP'])/'new-reference-material-input'
+          runtime=Path(os.environ['RUNNER_TEMP'])/'new-reference-material-runtime/bin/python'
+          out=Path('new-reference-material-models')
+          answer=subprocess.run([str(runtime),str(project/'scripts/r939_solve_three_new_complete_material_spectrum_models_against_the_genuinely_changed_initial_spindle_without_new_geometry.py'),
+              '--config',os.environ['CONFIG'],'--input',str(inp),'--out',str(out)])
+          report=out/'summary.json'
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              trigger=os.environ['GITHUB_SHA'],source_blob='e125a1e70f0ec5d03e91a71259b51f291c4631b8',
+              configuration_blob='ebe6b4423091659d97a02256569adfe73346497b',status=answer.returncode,
+              outer_wall_ns=time.perf_counter_ns()-start,
+              maximum_child_rss_kib=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+          if report.exists():
+              data=report.read_bytes();saved=json.loads(data)
+              receipt.update(report_sha256=hashlib.sha256(data).hexdigest(),report_bytes=len(data),
+                  scientific_status=saved['status'],counts=saved['counts'])
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('NEW_REFERENCE_MATERIAL_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(answer.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: new-reference-material-models
+          path: new-reference-material-models/
+          if-no-files-found: warn
+          retention-days: 30
