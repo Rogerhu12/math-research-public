@@ -24,6 +24,7 @@ e2c192780edbe3428c00cbdbf374ed690e432441
 575810d1ec35a38f4d7598ba78d5cea880c1cf71
 99a01056f09ac9d79720cd5b4796fb3b355c7083
 e884397621f9d442caaf19d19af2999ed93d7b11
+ab2dd5f6a4b0b6e38ac980163fcef6c4118c5f86
 
 
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
@@ -70,6 +71,8 @@ API规则核 fb1eb642e22e0b5f11295eeeb8f8441b69316cfe 两README无差异，不�
 
 - **[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)**：同一原2228带标强C²族，D<2.566299、δmat>.51840466>.202D、δE>0、全时reach≥100000/389666>.1D。公开47445703598/job145434493591/artifact15899736976全部59片和完整支持已实读通过。像差只由固定10⁻⁸标高给正性，主缺口仍整域共同g、固定输入真精化及最终网格。新世界必须重新证管，换作用须核真极旋转/腰对径交换。
 
+- **[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)**：保持原Γ/真帽/旧外肩，以有限有理两矩造精确正宽柱；H=1/256、w=2⁻²²七片，本地90696盒/79807叶全过，真半宽>6.3284260e−7，原宏幅/全管/小标均保。完整源及独立公开核已发；全肩共同g仍须解。
+
 - R1305/R1306：原wide g配真腰或真卷帽已被严格排除；不能在该原g上只换初值继续。
 - R1307：共同无限平权遗漏法向势响应，仅排指定有界C²表达。
 - R1308：真强腰/两交叉帽的整球连续Codazzi张量及统一高模逆；Gauss未解。
@@ -79,7 +82,7 @@ API规则核 fb1eb642e22e0b5f11295eeeb8f8441b69316cfe 两README无差异，不�
 
 ## 已读真实.20内带，外肩仍坏
 
-run47234232998/job144708959891/artifact15788006257，ZIP SHA1e1395aeacd81de16a64d70c0d401f8bb8d3f07ca7f8fb905cff816ad170fa0c。1024角真内带Gram2.81920133e−8、κ3.84689572，但512/1024的Xuu差.01072388，未付强C²精化。外肩18eval后细全尾Gram.9997910372、Gauss5.82259611、真实κ233080.65、帽六jet2.50945735，一侧Hy差40.21819。两端矩3.64e−16不消Gauss及世界闭合。源码/完整SHA见接手说明；不重跑.15或.20同图作“新结果”。
+47234232998的真内带虽Gram2.8192e−8，Xuu跨网差.01072且完整外肩谱.99979、真曲率233080，失败。完整原工件、SHA、六jet与全部责任见[接手说明](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)及固定前H；不再重跑同图。
 
 ## 其余活跃断点与完整责任
 
