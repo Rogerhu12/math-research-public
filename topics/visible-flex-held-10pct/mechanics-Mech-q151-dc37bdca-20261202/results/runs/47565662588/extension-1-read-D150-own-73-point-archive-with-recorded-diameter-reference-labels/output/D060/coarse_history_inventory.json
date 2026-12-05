@@ -1,0 +1,91 @@
+{
+  "size": "D150",
+  "h_mm": 0.6,
+  "producer": {
+    "run_id": 47462810417,
+    "archive_id": 15917962153,
+    "archive_name": "q151-extension-47462810417-1-D150-return150-actual-iteration11-zero-face-history",
+    "archive_sha256": "3bc03506b9a621fdb4a142052f9bcf18c26fc98534abab452f53249450553382",
+    "archive_bytes": 421887025,
+    "source_commit": "2b25ae5500b51091bf042d45358a9d6862747fe4"
+  },
+  "accepted_rows": 73,
+  "cycle_complete": true,
+  "history_contract": "a2a5eea7553d1232b836895b5380dbe38dbfa6284bc18bc90e76d2346b708855",
+  "source_identity": {
+    "member": "history_identity.json",
+    "bytes": 2152,
+    "sha256": "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b",
+    "whole_small_original_saved": true
+  },
+  "source_material": {
+    "member": "source.json",
+    "bytes": 26573,
+    "sha256": "f878a34aa3446cac033803f994abf6ec2654cb9026df9b14161d9c17edae0156",
+    "whole_small_original_saved": true
+  },
+  "source_csv": {
+    "member": "phase_history.csv",
+    "bytes": 23939,
+    "sha256": "3b401b384825f3fbce1e706fc9df041762974bdb02ca6948c8804362ce20eb0b"
+  },
+  "source_summary": {
+    "member": "path_summary.json",
+    "bytes": 353755,
+    "sha256": "bb4ed0a9dcb69412b1fe13dfcd47bbd40c8edf5477fbef60b632c05491c33b61",
+    "whole_small_original_saved": false
+  },
+  "fields_with_two_gradients": 72,
+  "reference_document_count": 4,
+  "new_source_integrals": 0,
+  "new_equilibria": 0,
+  "new_control_points": 0,
+  "scope": "This is an inventory of already accepted own-wall coarse fields and matrices. No fine-history equilibrium or convergence result is inferred.",
+  "local_originals": {
+    "receipt": {
+      "path": "results/source_receipts/D150_actual_step5_complete_return_to_zero_4f20805d.json",
+      "bytes": 27139,
+      "git_blob_sha1": "3545e827e8005fb814a6ad8df315e64c903fd2e4",
+      "sha256": "457dd3a6dc290f2648e10d3628162e140f75495aa1c70803f5a20b35adcfc4f1"
+    },
+    "job": {
+      "path": "parameters/D150_actual_return150_iteration11_zero_face_history_4f20805d_job.json",
+      "bytes": 765,
+      "git_blob_sha1": "ceb959f6b14b7a51cc069f588d293a1d96ea8b45",
+      "sha256": "c868d6e5fc32f8099c72bab19951729bf391a257ae227e111146d9283af508d9"
+    },
+    "execution": {
+      "path": "parameters/amplitude_D150_actual_zero_face_history_step5_4f20805d.json",
+      "bytes": 15679,
+      "git_blob_sha1": "e120c9a1b5e7f8e106a6ca25ca252c23b9ac1aeb",
+      "sha256": "4a791e3ee0e2a1fb89b0792dd6c0133029ec0e3785365e59b3b0a83dc52fee5b"
+    },
+    "physical": {
+      "path": "parameters/amplitude_D150_actual_canonical_F5_history_step5_4f20805d.json",
+      "bytes": 5967,
+      "git_blob_sha1": "27269a3cdfe632fa71eed4b471b2ff09e3f8fcbb",
+      "sha256": "45de07a25d9095259b77d7464510102f5ca3f76a89407d0a22a91e6c86c8ca0e"
+    }
+  },
+  "original_cli": {
+    "script": "amplitude_D150_actual_zero_face_history_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/amplitude_D150_actual_zero_face_history_step5_4f20805d.json",
+      "--plan-sha",
+      "4a791e3ee0e2a1fb89b0792dd6c0133029ec0e3785365e59b3b0a83dc52fee5b",
+      "--minutes",
+      "270",
+      "--max-steps",
+      "65",
+      "--resume",
+      "47419595031/1/D150-own-actual-zero-face45-and-original-outgoing-return-history/15906266130/fdab2b2251fc680215622a77c3025d9fa4e329c53be4d5c1c7442fe45dc5efa6"
+    ]
+  }
+}

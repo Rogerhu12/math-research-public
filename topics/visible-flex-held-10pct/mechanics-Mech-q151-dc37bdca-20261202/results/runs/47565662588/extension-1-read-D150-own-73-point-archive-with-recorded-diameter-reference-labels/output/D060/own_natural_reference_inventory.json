@@ -1,0 +1,160 @@
+{
+  "D150_native/reference_cache/native_preconditioner/reference.json": {
+    "member": "D150_native/reference_cache/native_preconditioner/reference.json",
+    "bytes": 350,
+    "sha256": "2fd63b754ef51bfdeb30a86911383ffdd537a75c424944c28d59c52da8122e32",
+    "whole_small_original_saved": true,
+    "document": {
+      "contract": "e9735bc065aa517956405d9b16e96327627183f697a6c44a0958230b9a2600f8",
+      "npz_sha256": "e6c962990df402d93070d507f0e8cf4afcabd738b8f4bbc5ca2d0625d695816b",
+      "H_sha256": "d1ec30f7e4f12449b7eb0b2ad73dcdd2faf417a2d4f883cae24c60fc9bc69070",
+      "role": "Correction preconditioner only; never a source Hessian or a stability classification."
+    },
+    "verified_original_array": {
+      "member": "D150_native/reference_cache/native_preconditioner/natural_native.npz",
+      "bytes": 57247654,
+      "sha256": "e6c962990df402d93070d507f0e8cf4afcabd738b8f4bbc5ca2d0625d695816b"
+    }
+  },
+  "reference_cache/native_preconditioner/reference.json": {
+    "member": "reference_cache/native_preconditioner/reference.json",
+    "bytes": 350,
+    "sha256": "5f3f93cd8a2a4fe287a470985215ce43b400b7482aebad9def01cbb299f80e24",
+    "whole_small_original_saved": true,
+    "document": {
+      "contract": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+      "npz_sha256": "65f0913d6cb2de6177db10c35636be844159229f09a5c9f71c443c24d920cfec",
+      "H_sha256": "b5a43029f174c6fc49a617b658ac7838b23f55c233a567e854002f34ea54286f",
+      "role": "Correction preconditioner only; never a source Hessian or a stability classification."
+    },
+    "verified_original_array": {
+      "member": "reference_cache/native_preconditioner/natural_native.npz",
+      "bytes": 57350049,
+      "sha256": "65f0913d6cb2de6177db10c35636be844159229f09a5c9f71c443c24d920cfec"
+    }
+  },
+  "thickness_reference_cache/full_F5_D150/reference.json": {
+    "member": "thickness_reference_cache/full_F5_D150/reference.json",
+    "bytes": 2374,
+    "sha256": "90adee9dea58fee7310bbee1820e5d7345712ded8674c441dcd0597b76e605ac",
+    "whole_small_original_saved": true,
+    "document": {
+      "contract": "b1ef74291576cdff3a5ef895bd5a172d76c6c4a580127be5b574d212f5a0774e",
+      "identity": {
+        "task": "e9735bc065aa517956405d9b16e96327627183f697a6c44a0958230b9a2600f8",
+        "label": "full_F5_D150",
+        "h_mm": 0.6,
+        "dimension": 3009,
+        "operator_sha256": "07365ecbed1aaf5dc5407279742c6d343bc8ec4cf501bec2940f7bf82fe8f7f5",
+        "H_sha256": "706ef61b1cbbf1ad24fffe2f5383228f73e1676bab13f7e9c89b3228ef3a66a7",
+        "gauge_sha256": "4476a993b0313206eecb027dfbda2d602742cb62e7621499d3cb31261b9403cf",
+        "source_reference_contract": "57ca27b72ade24b7bbbb2ff533d2eab31b6eb6af30901d295931e610becc4ed2",
+        "source_reference_identity": {
+          "task": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+          "label": "full_F5",
+          "dimension": 3009,
+          "h_mm": 0.6,
+          "H_sha256": "b452bf55a6ff612efc8713be585f94a39b747febf63b2547fcf37e01fe119474",
+          "gauge_sha256": "196b2266b7467c66e00852aaf948b59e57331f36f72dc4659f415524cda43b74",
+          "border_operator_sha256": "bce79db867492334e814bdac87377de26077152de2f3b27c064a1ad773c0b9cb"
+        },
+        "source_whitening_sha256": "d49ee411a6be36a1f315fb2b0dcf41707d965d4bbbba5a7985d966ac6275863d"
+      },
+      "assessment": {
+        "h_mm": 0.6,
+        "identified": true,
+        "rigid_gauge_rank": 6,
+        "allowed_dimension": 3003,
+        "complete_natural_reference_sha256": "706ef61b1cbbf1ad24fffe2f5383228f73e1676bab13f7e9c89b3228ef3a66a7",
+        "natural_eigenvalue_range_in_source_coordinates": [
+          1.0000000001442568,
+          1.4628469533144388
+        ],
+        "eigenvalues_sha256": "32c706ad1c9d9eca6bc6920923381be2d9f71385aa12e539a563b8e67ac4d81e",
+        "all_natural_eigenvalues_positive": true,
+        "eigenvalues_clipped": false,
+        "source_coordinates_cover_complete_allowed_space": true,
+        "new_physical_source_integrals": 0,
+        "deformed_stability_assessed": false,
+        "maximum_entry_whitening_error": 2.6712088097013975e-10,
+        "whitening_error_gate": 1e-05,
+        "whitened_rigid_gauge_inf": 8.526512829121202e-14,
+        "rigid_gauge_gate": 1e-08,
+        "actual_whitened_natural_eigenvalue_range": [
+          0.9999999996665921,
+          1.000000000242836
+        ],
+        "actual_whitening_sha256": "eb7fe5501cd6899c61191d64e2802f0f724e1ff232a0b3458974b0e2e9c59711"
+      },
+      "accepted_reference_factorizations_repeated": false,
+      "npz_sha256": "78d7edd9ce36e809ae91561b9313e5d63882a7548a30df323a00a3a92f98abe8"
+    },
+    "verified_original_array": {
+      "member": "thickness_reference_cache/full_F5_D150/whitening.npz",
+      "bytes": 70365975,
+      "sha256": "78d7edd9ce36e809ae91561b9313e5d63882a7548a30df323a00a3a92f98abe8"
+    }
+  },
+  "thickness_reference_cache/retained_canonical_F15_D150/reference.json": {
+    "member": "thickness_reference_cache/retained_canonical_F15_D150/reference.json",
+    "bytes": 2403,
+    "sha256": "1e40d11f2637c05461477c6ea8d05171f8d5da792797e37d19e45af75bfa3148",
+    "whole_small_original_saved": true,
+    "document": {
+      "contract": "f8cf652852572eaec5a834a226973c75182333c35a8fadf5ec1831d32552ee03",
+      "identity": {
+        "task": "e9735bc065aa517956405d9b16e96327627183f697a6c44a0958230b9a2600f8",
+        "label": "retained_canonical_F15_D150",
+        "h_mm": 0.6,
+        "dimension": 2985,
+        "operator_sha256": "07365ecbed1aaf5dc5407279742c6d343bc8ec4cf501bec2940f7bf82fe8f7f5",
+        "H_sha256": "3054a047db25ec36b283cd70c784c495b6dfd50fdd14808efc440c41ff1d67c6",
+        "gauge_sha256": "f23f136b3ec081bea2c3c9ef6b867861490f1704a34e05bb31ed2fae3b777ded",
+        "source_reference_contract": "baacaf1ae404a75cb5f38d9de7e559d7967bf335afbb13f044a03da1b8755546",
+        "source_reference_identity": {
+          "task": "8f0f2ed026e3db122b9710dbcacb47ff6a10541881ae98712af2320ea4ab1772",
+          "label": "retained_canonical_F15",
+          "dimension": 2985,
+          "h_mm": 0.6,
+          "H_sha256": "3b945840b88ae1fd0f656b33bbe20b9b83f0ad891d3aa32c21fa499144c196cb",
+          "gauge_sha256": "271d82b99e113082e6a01a1c6bf6d85bbd74e11ffcaaed8a3120f5165b87c9b8",
+          "border_operator_sha256": "bce79db867492334e814bdac87377de26077152de2f3b27c064a1ad773c0b9cb"
+        },
+        "source_whitening_sha256": "554f2e68e7c8486d56cd3e47f90f6fdd07ac47e379a7300e7bb81e7a49312dc0"
+      },
+      "assessment": {
+        "h_mm": 0.6,
+        "identified": true,
+        "rigid_gauge_rank": 6,
+        "allowed_dimension": 2979,
+        "complete_natural_reference_sha256": "3054a047db25ec36b283cd70c784c495b6dfd50fdd14808efc440c41ff1d67c6",
+        "natural_eigenvalue_range_in_source_coordinates": [
+          1.000000000144282,
+          1.4628469533144184
+        ],
+        "eigenvalues_sha256": "b2ae1eef32c646f115d2ab596f49824f2d13328a7b447a0bdb742479229a515f",
+        "all_natural_eigenvalues_positive": true,
+        "eigenvalues_clipped": false,
+        "source_coordinates_cover_complete_allowed_space": true,
+        "new_physical_source_integrals": 0,
+        "deformed_stability_assessed": false,
+        "maximum_entry_whitening_error": 5.01683805609332e-10,
+        "whitening_error_gate": 1e-05,
+        "whitened_rigid_gauge_inf": 1.4504233279747064e-13,
+        "rigid_gauge_gate": 1e-08,
+        "actual_whitened_natural_eigenvalue_range": [
+          0.9999999996599486,
+          1.0000000005835357
+        ],
+        "actual_whitening_sha256": "3a7511bb5f82b7d58f009632b2025bb489629e213eb6b8782824c6fa040815ee"
+      },
+      "accepted_reference_factorizations_repeated": false,
+      "npz_sha256": "11effede5f82ce82851ca5c3be69872bf4b3c42e6210edd54f67beaa44537ea1"
+    },
+    "verified_original_array": {
+      "member": "thickness_reference_cache/retained_canonical_F15_D150/whitening.npz",
+      "bytes": 69244470,
+      "sha256": "11effede5f82ce82851ca5c3be69872bf4b3c42e6210edd54f67beaa44537ea1"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "label": "D060",
+    "size": "D150",
+    "h_mm": 0.6,
+    "accepted_rows": 73,
+    "fields_with_two_gradients": 72,
+    "result_sha256": "65a79f7b2416c872bcde54d3bd563997ddee230466b8bd0cba0827f49f4469a5"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "attempt": "1",
+  "case": "read-D150-own-73-point-archive-with-recorded-diameter-reference-labels",
+  "job": {
+    "args": [
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--registration",
+      "parameters/read_D150_own_full_and_retained_coarse_references_for_fine_controls_4f20805d.json",
+      "--sha256",
+      "a2d20378a4fb77735902ccda7a0ee8826082631df1b0c6d44c0db40ef1352e38"
+    ],
+    "name": "read-D150-own-73-point-archive-with-recorded-diameter-reference-labels",
+    "script": "read_D150_own_full_and_retained_coarse_references_for_fine_controls_4f20805d.py"
+  },
+  "outputs": {
+    "D060/available_actual_coarse_fields.json": {"bytes": 59673, "sha256": "990cbc2b57b03761afbdd82357a7a101e9bcbf1b215feadc6d85045f41acbafa"},
+    "D060/coarse_history_inventory.json": {"bytes": 3447, "sha256": "65a79f7b2416c872bcde54d3bd563997ddee230466b8bd0cba0827f49f4469a5"},
+    "D060/originals/D150_native/reference_cache/native_preconditioner/reference.json": {"bytes": 350, "sha256": "2fd63b754ef51bfdeb30a86911383ffdd537a75c424944c28d59c52da8122e32"},
+    "D060/originals/history_identity.json": {"bytes": 2152, "sha256": "d5adf85dc930522502cdd5d55aac667db0e8a694141d46bdcb2948686373212b"},
+    "D060/originals/phase_history.csv": {"bytes": 23939, "sha256": "3b401b384825f3fbce1e706fc9df041762974bdb02ca6948c8804362ce20eb0b"},
+    "D060/originals/reference_cache/native_preconditioner/reference.json": {"bytes": 350, "sha256": "5f3f93cd8a2a4fe287a470985215ce43b400b7482aebad9def01cbb299f80e24"},
+    "D060/originals/source.json": {"bytes": 26573, "sha256": "f878a34aa3446cac033803f994abf6ec2654cb9026df9b14161d9c17edae0156"},
+    "D060/originals/thickness_reference_cache/full_F5_D150/reference.json": {"bytes": 2374, "sha256": "90adee9dea58fee7310bbee1820e5d7345712ded8674c441dcd0597b76e605ac"},
+    "D060/originals/thickness_reference_cache/retained_canonical_F15_D150/reference.json": {"bytes": 2403, "sha256": "1e40d11f2637c05461477c6ea8d05171f8d5da792797e37d19e45af75bfa3148"},
+    "D060/own_natural_reference_inventory.json": {"bytes": 8059, "sha256": "3eb5c0faf7800b0039434001abe8c467fa2435896668aadc82dbd7353f891b3b"},
+    "W1_native_material_capture/capture.json": {"bytes": 1449, "sha256": "5728f8e4a5a021961078ea7797f5ba99a174232f2145ac81e4f7cf93495dcf39"},
+    "completed_inventory_cases.json": {"bytes": 220, "sha256": "7bcfa00bf3125699c711f20a451ee7cda6bbf8fbd8dfc861e58049242e1a1503"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "f12e2e50c32cec84f250d8d95e69c1f356c5c4c2c8ba48c7494ba47372ffab3c",
+  "run_id": "47565662588",
+  "script_sha256": "89622344c62026ee39c090574573e870a126c1e0a45339357b90ccf002995d53",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed"
+}
