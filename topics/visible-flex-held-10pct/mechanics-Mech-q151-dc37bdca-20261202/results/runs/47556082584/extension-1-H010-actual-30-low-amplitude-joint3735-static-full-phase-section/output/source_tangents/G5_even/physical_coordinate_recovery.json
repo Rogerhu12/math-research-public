@@ -1,0 +1,35 @@
+{
+  "events": [
+    {
+      "method": "Complete column-scaled pivoted QR with unscaled physical residual refinement",
+      "D_sha256": "3d1bb35aeb60ccb2b641ec46ae83999ddb6cffac1ab4290d1b4394f5b9be47e1",
+      "physical_sha256": "3636601db8fb18d2ddf23b65c2f2b9eb0a361a79e8394682d87e80bff0449e56",
+      "shape": [
+        3735
+      ],
+      "columns": 3728,
+      "physical_norm": 0.6976413143689835,
+      "original_absolute_gate": 1e-09,
+      "recovered_absolute_error": 3.4291751721136904e-15,
+      "recovered_coefficients_sha256": "8e7c06e533165b4898b35a5f41ced4d6756b601c89a995fe8bb790e6aef1de7b",
+      "source_metric_dual_map_absolute_error": 7.581039506336337e-07,
+      "source_metric_dual_map_exception": null,
+      "pivot_sha256": "ab148b12bca4591ad84ae4e648c3556ca5dcdd7231ea00cf5863072c6bb93847",
+      "column_scale_sha256": "2ed1ca820ddd5bafa75fcaaf99f2697cba9a9d215551a92222ab39ffcdb1154c",
+      "minimum_scaled_QR_diagonal_abs": 1.9394901249572e-05,
+      "maximum_scaled_QR_diagonal_abs": 1.000000000000005,
+      "retained_columns": 3728,
+      "columns_truncated": 0,
+      "reused_QR": true,
+      "refinement": [
+        {
+          "before": 1.2673263022905077e-14,
+          "after": 3.4291751721136904e-15
+        }
+      ]
+    }
+  ],
+  "no_new_shell_integrals": true,
+  "no_new_complete_diagonalization": true,
+  "original_unscaled_physical_reconstruction_gate_unchanged": true
+}
