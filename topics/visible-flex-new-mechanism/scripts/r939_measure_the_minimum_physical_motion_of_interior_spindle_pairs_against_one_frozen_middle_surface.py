@@ -36,7 +36,7 @@ def certified(pair,initial,eps,hard_only=False):
         return a-2*h-k*cap*((b+2*h)/cap).asin()
     m=margin(arb(0))
     if m is None or not m>0:return None
-    lo=0;hi=2**22
+    lo=0;hi=2**26
     while hi-lo>1:
         mid=(lo+hi)//2;v=margin(arb(mid)/2**30)
         if v is not None and v>0:lo=mid
