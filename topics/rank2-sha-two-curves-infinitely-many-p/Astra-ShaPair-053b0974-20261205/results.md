@@ -292,3 +292,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - R53 [惰研究素数补篇](results/R53-supplement-the-inert-study-prime-cartan-coefficient-lattice.md)：完整系数环由真Galois trace给出，ϖ=i(ζ−ζ⁻¹)；局部表示与原Tate模块标量扩张一致，残余局部绝对不可约给actual lattice唯一性。p处通常有限条件、q处有限/横截两线与full matrix Galois algebra均整比较。未供原点首ϖ非零。
 
 - R57 [共同大素因子包](results/R57-supplement-the-simultaneous-original-large-factor-cartan-packet.md)：每大X有≫X/logX个q≡−1(mod1244)，p>X^.667，六固定点同q活跃；两原全部order-p Gaussian角均L′≠0且共同−311 companion L≠0。实际full Cartan trace非扭，普通/惰研究p均可；正socle仍1+dim原Sha[p]，未收E39专属第二GZ/index。
+
+- R57 [同p多真标记与对数密度](results/R57-supplement-many-actual-cartan-marks-at-logarithmically-many-study-primes.md)：手证variable-cofactor二线性筛，再用真模Mp的Brun–Titchmarsh，得每X的p窗内Σ1/p≥c′且每p有≥cX^δ个通过R57全部测试的q。累积给研究p正下对数密度及≥cp^δ真标记；未指定split，不把ramification独立当原κ非消失独立。

@@ -468,3 +468,7 @@ p惰时F=Qp²(ζp)^{c}全分歧degree p−1，ϖ=i(ζ−ζ⁻¹)为uniformizer�
 ### R57 simultaneous transfer
 
 全族fixed-modulus sieve、six-point denominator height、四均值同short-line误差、Galois orbit、J旧split与q full Cartan order逐项付清。第一目标不再依赖ordinary强制thin中段，未指定p split类型。generic residual比较保usual类，positive socle1+w、negative0；这不是w=0。不同q的κ首位可能经同一Γ控制，不许把多q当概率独立。
+
+### R57 logarithmic supply vs original production
+
+筛已得Σ_{X^.667<p≤X^(1−δ),m(p)≥cX^δ}1/p≥c′，无ordinary限定。多个ringclass方向在Galois层独立，但modλ各为同一E[p]。同一个Γ可控制全部q的原κ首位；不能把m(p)变成独立试验或独立原Selmer类。

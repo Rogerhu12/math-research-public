@@ -98,3 +98,5 @@ $D=-311$ 的全部旧处分裂及两负扭rank1、通常Sha有限已由完整整
 ### R57 packet 已付，下一义务是原指数
 
 共同−311、同六固定点、全部真正/负Gaussian角与full class trace非扭已在每大X的≫X/logX个q上同时成立。positive coefficient Sha[λ]维数仍等原Sha[p]维数。要补的是原producer的first λ/精确Γ；private E39/J−23第二GZ和quartic fibre指数公式尚不可直接套E137/E219/D−311。
+
+- R57已给同p polynomial many actual q、研究p正下对数密度；不再缺无穷研究p或任意有限个q的特征零供给。剩余原Γ/首λ不能由独立ramification或计数直接推出。
