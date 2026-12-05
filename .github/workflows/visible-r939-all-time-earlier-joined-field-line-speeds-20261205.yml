@@ -1,0 +1,132 @@
+name: Directed all-time line speeds of the fifteen earlier joined spindle groups
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-all-time-earlier-joined-field-line-speeds-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-parameter-line-speed-certificate:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-directed-whole-time-line-speeds-of-the-fifteen-earlier-joined-spindle-groups.json
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261205-directed-whole-time-line-speeds-of-the-fifteen-earlier-joined-spindle-groups.json
+            /topics/visible-flex-new-mechanism/computations/registered-entire-shared-spindle-with-new-real-midtime-area-levels-and-the-earlier-late-time-spatial-maps-20261205.json
+            /topics/visible-flex-new-mechanism/scripts/r939_bend_separate_high_curvature_points_of_the_actual_spindle_by_cap_fixed_normal_quadratics_in_their_measured_principal_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r939_certify_the_older_joined_spindle_line_maps_with_the_actual_signed_implicit_cap_gate_and_strain_substeps.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_actual_horizontal_section_widths_and_vertical_material_heights_by_globally_invertible_conditional_dilations_and_two_fixed_plane_flows.py
+            /topics/visible-flex-new-mechanism/scripts/r939_develop_the_three_new_local_curvature_and_stretch_repairs_on_the_shared_spindle_initial_surface_at_arbitrary_material_points_and_times.py
+            /topics/visible-flex-new-mechanism/scripts/r939_integrate_distributed_angular_spatial_fields_across_the_whole_upper_annulus_while_fixing_the_exact_implicit_spindle_disk_at_every_substep.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_material_points_inside_the_polar_shell_by_a_spatial_displacement_that_vanishes_exactly_on_the_complete_spindle_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_one_actual_bounded_spindle_for_the_whole_time_interval_and_screen_both_hard_rims_before_selecting_the_cap_lift.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_true_intermediate_spindle_frames_with_cap_fixed_tangential_stretch_fields_and_focal_corrections_that_vanish_at_both_endpoint_times.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_both_whole_time_spindle_corrections_in_their_true_common_material_coordinates_against_the_same_bounded_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_rotate_the_whole_marked_spindle_cap_in_three_dimensions_about_its_translated_true_pole_and_differentiate_the_complete_annulus.py
+      - name: Read the fifteen joined groups and the actual selected polar parameter
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);repo=os.environ['GITHUB_REPOSITORY']
+          def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          raw=Path(os.environ['CONFIG']).read_bytes();assert gitsha(raw)=='b19939a85143f70b3c742d7baa07c39dc1c8ca06'
+          cfg=json.loads(raw)
+          pins={**cfg['required_source_blobs'],cfg['source_script']:cfg['source_git_blob'],
+                cfg['definition_configuration']:cfg['definition_configuration_git_blob']}
+          for name,expected in pins.items():
+              path=project/name;data=path.read_bytes() if path.exists() else b''
+              if gitsha(data)!=expected:
+                  for attempt in range(6):
+                      ans=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+expected],capture_output=True)
+                      if ans.returncode==0:
+                          data=base64.b64decode(json.loads(ans.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source unavailable: '+name)
+                      time.sleep(min(32,2**attempt))
+                  path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+              assert gitsha(data)==expected,name
+              if name.endswith('.py'):compile(data,name,'exec')
+          parent=json.loads((project/cfg['definition_configuration']).read_text())
+          assert cfg['joined_groups']==parent['joined_shape_definitions']
+          assert cfg['initial_h']==parent['single_movie']['initial_h'] and cfg['cap_radius']==parent['single_movie']['S']
+          folder=Path(os.environ['RUNNER_TEMP'])/'actual-line-speed-input';folder.mkdir(exist_ok=True)
+          out=Path('actual-earlier-joined-line-speeds');out.mkdir(exist_ok=True);manifest=[]
+          for meta in cfg['restore']:
+              archive=folder.parent/(str(meta['id'])+'-actual-line-speeds.zip')
+              for attempt in range(6):
+                  with archive.open('wb') as stream:
+                      ans=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=stream)
+                  if ans.returncode==0:break
+                  if attempt==5:raise RuntimeError('Pinned parameter archive unavailable')
+                  time.sleep(min(32,2**attempt))
+              assert archive.stat().st_size==meta['bytes']
+              with archive.open('rb') as stream:assert hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(archive) as z:
+                  lookup={}
+                  for item in z.infolist():
+                      if not item.is_dir():lookup.setdefault(Path(item.filename).name,[]).append(item)
+                  for rec in meta['files']:
+                      matches=lookup.get(rec['name'],[]);assert len(matches)==1,rec['name']
+                      data=z.read(matches[0]);digest=hashlib.sha256(data).hexdigest()
+                      assert ('bytes' not in rec or len(data)==rec['bytes']) and ('sha256' not in rec or digest==rec['sha256'])
+                      (folder/rec['name']).write_bytes(data)
+                      manifest.append(dict(name=rec['name'],bytes=len(data),sha256=digest,source_archive=meta['id']))
+              archive.unlink()
+          assert len(manifest)==len(cfg['joined_groups'])+1==16
+          data=json.dumps(manifest,indent=2)+'\n'
+          (folder/'input-manifest.json').write_text(data);(out/'input-manifest.json').write_text(data)
+          print('JOINED_LINE_SPEED_RESTORE',json.dumps(dict(parameter_definitions=len(manifest),source_pins=len(pins),
+              new_geometry_evaluations=0)),flush=True)
+          PY
+      - name: Install exact-input interval arithmetic
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-line-speed-runtime"
+          "$RUNNER_TEMP/actual-line-speed-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+      - name: Certify every active directional speed for the whole time interval
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,resource,subprocess,time
+          from pathlib import Path
+          start=time.perf_counter_ns();project=Path(os.environ['PROJECT'])
+          cfg=json.loads(Path(os.environ['CONFIG']).read_text())
+          out=Path('actual-earlier-joined-line-speeds')
+          ans=subprocess.run([str(Path(os.environ['RUNNER_TEMP'])/'actual-line-speed-runtime/bin/python'),
+              str(project/cfg['source_script']),'--config',os.environ['CONFIG'],
+              '--input',str(Path(os.environ['RUNNER_TEMP'])/'actual-line-speed-input'),'--out',str(out)])
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              trigger=os.environ['GITHUB_SHA'],source_blob='e458c9af946db2befcab0985dab7d9fadfae613c',configuration_blob='b19939a85143f70b3c742d7baa07c39dc1c8ca06',
+              process_status=ans.returncode,outer_wall_ns=time.perf_counter_ns()-start,
+              maximum_child_rss_kib=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+          report=out/'summary.json'
+          if report.exists():
+              data=report.read_bytes();saved=json.loads(data)
+              receipt.update(scientific_status=saved['status'],counts=saved['counts'],report_bytes=len(data),
+                  report_sha256=hashlib.sha256(data).hexdigest())
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('JOINED_LINE_SPEED_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(ans.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-earlier-joined-line-speeds
+          path: actual-earlier-joined-line-speeds/
+          if-no-files-found: warn
+          retention-days: 30
