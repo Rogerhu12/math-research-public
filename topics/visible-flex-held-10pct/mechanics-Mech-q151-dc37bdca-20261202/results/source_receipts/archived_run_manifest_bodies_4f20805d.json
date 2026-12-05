@@ -5053,6 +5053,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-23-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "fd789135883cbe42ceb48e955adff50611d7a07b9d339b6041caf976b1737ea8",
+      "git_blob": "be38e0f9b3023c893bab2e0475bebfbd932d9644",
+      "source_commit": "4b5038af0a74a0a2dc9b298db219c2a83d03dcd0",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-3-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "c3f93d30e07e82070d567a71128be9d7abbe9baad3755cda36cc3585f8ab5cc6",
@@ -6091,6 +6099,14 @@
       "git_blob": "ab773a90b48ef921c4f18341f2c004cb8bf551c2",
       "source_commit": "d91ecf037fac362021cbb8db801ed0a632780a05",
       "producer_script": "contact_H040_pressure_2435_source4096_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47496293428/extension-1-contact-H060-soft-sync-real15-low-material-search-typed-file-paths/run.json",
+      "bytes": 12848,
+      "sha256": "db08263cf18402c9d56ed7eeda23e889f7663afca1a28755f35e6a38a31c18b6",
+      "git_blob": "aed1502b36e19891a870b768a2f25423875a1a3e",
+      "source_commit": "4b5038af0a74a0a2dc9b298db219c2a83d03dcd0",
+      "producer_script": "contact_H060_soft_sync_15_low_search_typed_paths_4f20805d.py"
     },
     {
       "path": "results/runs/47498768423/extension-1-H060-outgoing-10-15-20-measured-F2p5-material-responses/run.json",

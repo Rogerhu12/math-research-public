@@ -1,0 +1,8 @@
+{
+  "source_commit": "4b5038af0a74a0a2dc9b298db219c2a83d03dcd0",
+  "retained_current_manifest": "results/runs/47519050884/extension-1-H020-and-D060-read-own-completed-low30-source-tangents-and-spectra/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 14277,
+  "tracked_directory_before_bytes": 200005296,
+  "registry_sha256": "8bf3a961ff32d1d1f94de0bf30221434c6c8011275215eddd52abc52bb1e3ca4"
+}
