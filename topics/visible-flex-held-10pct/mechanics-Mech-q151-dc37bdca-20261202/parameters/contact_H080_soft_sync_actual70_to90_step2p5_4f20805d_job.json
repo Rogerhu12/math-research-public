@@ -1,0 +1,32 @@
+{
+  "name": "contact-H080-soft-sync-real-held-70-to90-by-2p5-compare-own-coarse-equilibria",
+  "script": "contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_sync_206_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+    "--segment",
+    "{task}/parameters/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.json",
+    "--segment-sha256",
+    "97e286158ad07716620fc00a7f86ef27dae9c69a48ff138849696a6ea1e96933"
+  ]
+}

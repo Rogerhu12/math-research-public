@@ -1,0 +1,45 @@
+{
+  "schema": "q151-H080-ordered-local-held-angle-refinement-v1",
+  "original_request": "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+  "original_206_resume": "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+  "coarse_formal": [
+    "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+    "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3"
+  ],
+  "root70": {
+    "x": "3d499a73a6e0fdcb65a1794607453d67696f859f53c4d90d0fda6ca147b1f899",
+    "d": "c398cefaac807e74da680289f1796817f9d310d38b59ae553b3f8791371775df",
+    "endpoint": "path_objects/ca730aaf4509723d6f727d0f9495103fd2acf49a71f058beeb2f292907b68727.npz"
+  },
+  "degrees": [
+    72.5,
+    75,
+    77.5,
+    80,
+    82.5,
+    85,
+    87.5,
+    90
+  ],
+  "operators": {
+    "contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py": "0c9c34cf9d9147e39c68b77e942f751ff2871411892e331cecd1d1abe68f32d5",
+    "contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py": "18a484e73b41ff00d60da960733e010dce0394c464f250d43b832000fc127c9e",
+    "contact_H080_actual_path_resume_original_band_values_4f20805d.py": "9391d90e08a044cd91524e0f0de7f40996cce987303284e17b8059e08bbc0dc1",
+    "contact_H080_compliant_natural_A_first_return_4f20805d.py": "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058",
+    "contact_639_chronological_chord_and_halfturn_4f20805d.py": "0103ea71ddfa5fe64203ed480f4fa98e0b86305c3b91620d1f9e5749bbad4ada",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+  },
+  "comparison": {
+    "common_angles_deg": [
+      75,
+      80,
+      85,
+      90
+    ],
+    "fine_primary": "Begin each genuine refined equilibrium at the previous actual refined field, with zero traversal replay of the original 70-degree root.",
+    "peak": "actual per-finger force, upper/lower and total moments, six signed strain extrema and amplitude; independent rule and faces at the shared angles",
+    "spectrum": "only observed open/closed finger changes during the path, then one full deformed spectrum at the sampled end of its largest measured amplitude drop",
+    "coarse_fallback": "same physical angle plus a true negative directional derivative and actual descent from the individually accepted refined predecessor; any selected alternate is exposed as a restart and stops the connected comparison"
+  }
+}
