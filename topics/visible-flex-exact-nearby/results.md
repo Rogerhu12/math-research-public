@@ -164,3 +164,17 @@
 - [R420. 真正物理Jacobi空间上的正端Airy Calderón主行](results/R420-positive-airy-calderon-symbol-on-the-genuine-physical-jacobi-space.md)：前会话已登记的真实正侧边界符号及低阶余项；补入遗漏的索引。
 
 - [R421. 跨混合曲率零轴的真实正侧参数子](results/R421-cross-axis-parametrix-for-the-true-positive-mixed-response.md)：前会话已登记的显式q(x,n)、2/3阶余项增益及同B双侧输入估计；补入遗漏的索引，仍须完整负传播与非线性零。
+
+- [R422. 两脉冲正度量的共同全帽预算](results/R422-two-pulse-positive-metrics-with-common-whole-cap-budgets.md)：整个二维矩形上同一真Q*均有真实正帽；192×32参数盒给L<1.658139、shape<7.27和完整比较增益。尚未取得四面真实C矩符号或整C零。
+
+- [R423. 完整匹配的旋转极值同序必要条件](results/R423-rotation-order-necessary-test-for-complete-matching.md)：任意正径向metric在Q的旋转差极值处须满足对应C差同序；包括B=0时的根展开。冻结负体诊断无违例，必要条件不作存在结论。
+
+- [R424. 精确有限幅解析环带与完整像支撑差](results/R424-exact-finite-amplitude-analytic-annulus-with-complete-image-gap.md)：三行Darboux方程精确降为径向ODE；全角period、平面发展和严格嵌入已付，四分转完整像Hausdorff>.30157028。环带本身不构成闭族。
+
+- [R425. 同一有限幅环带的正规非脐极点](results/R425-the-finite-amplitude-annulus-extends-to-its-regular-pole.md)：精确区间延拓到r=.01，再由稳定正规化尾和真实period填为嵌入C²整盘；同一支持差保留、全盘shape<6。外补帽与开放固定H仍待。
+
+- [R426. 精确整盘全部点对的双侧法球](results/R426-two-sided-normal-balls-on-the-entire-exact-polar-disk.md)：同一全盘kmax/Nz<6.25，凸投影上的每条竖直截线与同切圆比较，给全部有序点对|Q−P|²≥.32|N(P)·(Q−P)|。半径.16含盘边界，跨未来补帽点对仍待。
+
+- [R427. 两脉冲矩形的曲率加权真实矩传递](results/R427-curvature-weighted-moment-transfer-on-the-two-pulse-rectangle.md)：实际能量权使cos2/cos4输入费用降为92/97倍oscδQ；精确192/208/240代理及真metric振幅jets给完整比较所需输入。四面输出符号仍须证明。
+
+- [R428. 完整匹配后的短柱曲率预算](results/R428-short-cylinder-curvature-budgets-for-a-fully-matched-frozen-body.md)：同冻结负体下L<1.690/shape<7.93或L<1.659/shape<8.12分别给D≤4.182/4.100及reach≥.126/.1231，保同一held>.21061、H≥.838529和标记余量；实际整C匹配是明确前提。
