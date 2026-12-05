@@ -2,7 +2,7 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
-[最新单式球上的真实曲率修复](notes/2026-12-05-47495688726-two-local-changes-reduce-the-physical-bending-of-the-complete-spindle-movie-and-a-positive-material-fit-leaves-a-fourteen-percent-metric-gap.md)把原33时刻物理峰1.390612降到1.290149，另一张网1.292272；四张网的.716双向球/异号球心均通过。改后真实中帧作为统一参照，两个正标量坐标的持出相对误差.14266/.14256。跨全角、全时的曲率/管与1ppm共同度量仍待完成。原单式体严格双端证到此修复的转移尚需两端改位误差的有向包。
+[最新单式球上的真实曲率修复](notes/2026-12-05-47495688726-two-local-changes-reduce-the-physical-bending-of-the-complete-spindle-movie-and-a-positive-material-fit-leaves-a-fourteen-percent-metric-gap.md)把原33时刻物理峰1.390612降到1.290149，另一张网1.292272；四张网的.716双向球/异号球心均通过。改后真实中帧作为统一参照，两个正标量坐标的持出相对误差.14266/.14256。跨全角、全时的曲率/管与1ppm共同度量仍待完成。[修后有向端点证明](results/R939-the-corrected-spindle-sphere-retains-certified-endpoint-motion-and-every-close-pair-on-nineteen-meshes-has-a-short-material-path.md)严格给出 $D_0<7.127096816$、同末 $\delta_E>.659034848$、$\delta_{mat}>2.288903163$ 及全时 Jacobian $>.940193838$。新19网上弦长至1.497的8840937对均有数值材路径≤1.85170；r=.716、B=1.325的近对阈为2.85659，全部时空曲率及位置/路径有向填充均未付。
 
 [全时单式 $C^2$ 笛卡尔曲面与两个解析变帽](notes/2026-12-05-47494659686-a-single-twice-differentiable-spindle-movie-keeps-two-analytic-moving-caps-and-reveals-an-off-grid-bending-peak.md)已可离网复原。新 33 帧谱峰 $0.141905$、曲率 $1.390612$，半径 $0.743$ 的点对球和相对球心各有约 $1.2\,10^{-5}$ 实穿。[同一明确物形的无条件连续端点证明](results/R939-the-entire-explicit-spindle-movie-has-a-rigorous-initial-diameter-and-simultaneous-material-and-unmarked-endpoint-motion-without-a-tube-assumption.md)给出 $D_0<7.126511247$、$D_1>8.446609430$、同末 $\delta_E>0.660049091$、$\delta_{\rm mat}>2.288903164$；不依赖法管。对此物形，若全时 reach 至少 $0.713$ 即够。此半径的连续法管与百万分之一共同诱导度量尚缺。
 
