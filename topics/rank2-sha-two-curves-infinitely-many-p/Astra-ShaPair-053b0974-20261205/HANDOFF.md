@@ -24,11 +24,7 @@
 - R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
 - R50–59保同一native预算、usual/q横截、largefactor packet与CM整BSD rank1 index桥（详results）。R57给无穷实际study p与负donor；R59 length Sha(A′)=2d<e且d=0恰motherprimary零。原类的非零/primitive供给仍缺，未用母秩二套rank1公式。
 
-- R60任实际local varpi非零⇒母wholeprimary零，保全q与真E[p] Weil字；固定packet密度以该零性为前件。同父短星及两种薄池字非常数已付，moving-q首矩NV仍缺。
-
-- R61两真V的Gevrey type、heat首圈及DA独立已付；一次Mellin平滑可全整，原未平滑首pole仍缺NV。
-
-- R62真双星global Z₁₂=ΣabY(a,b)∈E_d^(−311)(L₁L₂)/p已付；非零⇒母Sha[p∞]=0。任意双eligible q的全部mixed方向len双Sha=2d−2；bad母使全Z为0，非零Z给全d=1与混角L/L′非零。仍缺Z的NV。
+- R60任原local varpi非零⇒母wholeprimary零；R62任真双星类非零亦然，保全q/深度/old系数。R61已付原Gevrey/heat与DA独立。原未平滑principal与CM星供给仍缺，详results。
 
 - R63原physical finite–singular与真MW两行已付。R83全深补篇在有限primary（允许非零）下把每个b_{q,a}送回原W_a，给相容Γ_p∈p^s Z_p（p^s为Sha指数）；无限primary时Γ=0。原固定母点在足够深可达赋值e_p+v_pΓ，去掉局部首位Wieferich附条件；R86现已补有限（允许非零）⇒Γ≠0；固定p三者等价；原几何归一的精确式v_pΓ=k_t−s_t已付(t≫1)，R89已另校准为2v_pΓ=len通常Sha（有限前提），跨p供给仍缺。
 
@@ -40,13 +36,9 @@
 
 - R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
 
-- R69同一fixed B中的virtual-unit ξ_q及真CM children的diagonal Miller norm完整检测原global b_{q,n}，非M²次幂即usual有限；所有q可用，保R66地方阶。原ξ为everywhere virtual unit；固定Q补篇用degree M的diagonal/baseline双norm比保全阶，相对支撑高度ĥ(Q)/M；非幂供给仍缺。
+- R69固定virtual-unit/Miller diagonal norm检测原global类；R71固定负点division tag保全阶，norm-one端点预算自动配平，仍缺非幂。R70真实inert盘及Euler积分付惰分母½HlogH；不能以改局部条件消成本。详results。
 
-- R70真QM变形盘/Hodge multiplier给Euler I₁的inert radius p^{-1/[p(p+1)]}，ordinary仍p^{-1/(p−1)}；r≥2惯成本恢复。固定global jet分母½NlogN+O(N)已证，故该积分不替代原Mellin检测。
-
-- R71固定负P_-的full division tag保原正类全阶；原full星给Q有理h_q及J中norm-one c_q（只依q），[D_qc_q]=原cleared类。端点新分母与diagonal赋值自动配平，仍须真实unit/Frobenius非幂。
-
-- R72–74原signed阶给真实GH逐次首壳消零；双bad时三次真γ差分的完整Hodge截面越壳。四向固定算子及ordinary完整第二壳已付，wild常数保留；全位兼容预算续见R75–77。
+- R72–74原signed GH首壳、真Gaussian差分与普通第二壳已付，保全部old与wild常数；全位预算续R75–77。
 
 - R75–77在cofinite双bad下给相容解析原像及前H分母exp(O(H))；R79/80排有限代数源及非零Dfinite物理源。R81二次tame unit给固定m方向分母exp((2^{-m−6}−o(1))HlogH)，故必无限支撑且无physical共盘正常和；实际∏ℓ>H^{1/3000}。233半阶(209,225)均unit而principal首位均0，不能混同。详results。
 
@@ -58,6 +50,8 @@
 
 - R88原X_{r,j}=p^{1−j}ΣsA_{r+s,j}是真Trace0 primitive，跨层迹乘barπ。除π处无条件全整，反轴成本已全消；M′=0恰所有X全局整，非零时π分母指数j−1−v_pM′精确。任意加常数原像不能替代。新谱补篇给全复嵌入house≪√j p^{3j/4}log(2p^j)，固定p的平均平方≥c_{p,d}j；两者与bad下全整兼容。
 
+- R90同一固定负母Ω^-在原parent的b^-_{d,p−2}总被p整除；其赋值1恰检测真实首T导类的connected局部原始性，足推正母通常primary有限。坏则真全局类含T²、该系数含p²；所有j的重复槽不当独立条件。限固定old全split p，供给未付。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -66,10 +60,10 @@ R81首次付原quadratic tame unit跨p正密度及有限方向真实全局下界
 
 ## 实际同步与规则
 
-18:10恢复后公/私均重新部分克隆并完成真pull；私1a9c6a4b。公随后逐次rebase，最近18:19读6ff90d37并推R87，三个规则blob未变。环境再次offline时用Git API续存，API读取不称pull。
+18:45公、18:46私重新部分克隆并完成真pull；公610a2970，私f3a60662，三个规则blob未变。此前offline时API续存不称pull；每次native rebase后继续记实际读head。
 
-- public_read_commit: 76cd0ff1b54bb14a3eb7ab0339651e017ec19706
-- private_read_commit: 1a9c6a4b06847c50e6457e7ce94bc4d959331961
+- public_read_commit: 7d3f67cbdbf8e59285b2eb9c9fd62266dc28cfa0
+- private_read_commit: f3a60662b805c09383c9568c1055380dcb635bf0
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

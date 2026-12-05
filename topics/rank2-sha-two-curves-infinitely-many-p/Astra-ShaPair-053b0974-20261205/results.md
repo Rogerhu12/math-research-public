@@ -507,3 +507,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ### R88 补篇 — 同一原迹零原像的双向复谱预算
 
 [完整证明](results/R88-supplement-the-two-sided-archimedean-spectral-budget-of-the-original-primitive.md)。对原 $X_{r,j}$，全部复嵌入统一有 $\max|X|\ll_d\sqrt j\,p^{3j/4}\log(2p^j)$；对每个固定充分大split p，平均平方 $p^{1-j}\sum_r|X_{r,j}|^2\ge c_{p,d}j$。上界使用原chirp的全乘法角色短频二次Gauss平均，处理奇深度退化驻点；下界在同一Gaussian除点塔估真实相关，仅四个Gaussian单位为对角，再用原差分式。常数下界不宣称跨p统一；增长本身与R88 bad时的全局整性相容，未提供principal非消失。
+
+
+## R90 — 原负母点首个分歧层的固定代数系数
+
+[完整证明](results/R90-the-actual-negative-mother-jet-at-the-first-ramified-anticyclotomic-layer.md)。在同一disc622旧场完全分裂的充分大p，固定负母差分 $\Omega^-$ 在原parent的系数 $b^-_{d,p-2}$ 被p整除；其赋值恰1，当且仅当真正unmarked负Heegner类除一次T后的augmentation在connected本地Kummer格原始。因此一次该赋值即可推出正母usual primary有限。若usual primary无限，则R64/R86与整饱和迫该全局类含T²；实际degree-p层的break1、局部群环自由格和完整tame norm给系数被p²整除。所有 $b^-_{d,j(p-1)-1}$ 的extra因子是同一测试，未当独立条件，也未等同R89的Γ或原CLS首位；跨p赋值1仍缺。
