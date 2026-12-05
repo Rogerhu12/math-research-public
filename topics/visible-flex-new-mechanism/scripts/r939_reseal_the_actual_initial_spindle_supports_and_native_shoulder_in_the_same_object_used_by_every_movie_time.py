@@ -15,6 +15,16 @@ def hermite(t,k):
     # HERMITE columns correspond to value, first and second derivative at each endpoint.
     return original.root.model.parent.native.hard.HERMITE(t,k)
 
+def quintic(left,right,t,h,order):
+    """Endpoint-relative evaluation avoids cancellation between equal large endpoint positions in angular derivatives."""
+    t=t.reshape((len(t),)+(1,)*(left[0].ndim-1));h=h.reshape(t.shape)
+    f,m,n=left[0],h*left[1],h*h*left[2]
+    d=(right[0]-f)-m-n/2;e=h*right[1]-m-n;k=h*h*right[2]-n
+    a=10*d-4*e+k/2;b=-15*d+7*e-k;c=6*d-3*e+k/2
+    if order==0:return f+t*(m+t*(n/2+t*(a+t*(b+t*c))))
+    if order==1:return (m+t*(n+t*(3*a+t*(4*b+t*5*c))))/h
+    return (n+t*(6*a+t*(12*b+t*20*c)))/(h*h)
+
 class Native:
     """Biquintic Hermite shoulder. One 3 by 3 array at each physical station/periodic angular knot."""
     def __init__(self,source):
@@ -33,16 +43,13 @@ class Native:
         j=np.clip(np.searchsorted(self.grid,u,side='right')-1,0,len(self.grid)-2)
         j1=(j+1)%(len(self.grid)-1);hs=self.rad[i+1]-self.rad[i];hu=self.grid[j+1]-self.grid[j]
         ts=(s-self.rad[i])/hs;tu=(u-self.grid[j])/hu
-        def values(t,d,k):
-            H=hermite(t,k).reshape(len(t),2,3)
-            return H*np.stack((np.ones_like(d),d,d*d),axis=1)[:,None,:]/d[:,None,None]**k
-        def evaluate(m,k):
-            H=values(ts,hs,m);K=values(tu,hu,k);res=np.zeros((len(s),3))
-            for l,ii in enumerate((i,i+1)):
-                for r,jj in enumerate((j,j1)):
-                    res+=np.einsum('ni,nj,njid->nd',H[:,l],K[:,r],self.nodes[ii-self.first,jj],optimize=True)
-            return res
-        return np.stack([evaluate(m,k) for m,k in ORDERS])
+        def block(ii,jj):return np.moveaxis(self.nodes[ii-self.first,jj],1,0)
+        left=[block(ii,j) for ii in (i,i+1)]
+        right=[block(ii,j1) for ii in (i,i+1)]
+        def angular(k):
+            return [np.moveaxis(quintic(l,r,tu,hu,k),1,0) for l,r in zip(left,right)]
+        parts=[angular(k) for k in range(3)]
+        return np.stack([quintic(*parts[k],ts,hs,m) for m,k in ORDERS])
 
 class Periodic:
     """One common normalized angular Hermite jet per knot, copied from the right endpoint values."""
@@ -53,8 +60,8 @@ class Periodic:
     def __call__(self,u,nu=0):
         u=np.mod(np.asarray(u),TAU);j=np.clip(np.searchsorted(self.grid,u,side='right')-1,0,len(self.grid)-2)
         d=self.grid[j+1]-self.grid[j];t=(u-self.grid[j])/d;scale=np.stack((1+0*d,d,d*d),axis=-1)
-        H=hermite(t.ravel(),nu).reshape(t.shape+(2,3))
-        return np.sum((H[...,0,:]*self.nodes[j]+H[...,1,:]*self.nodes[(j+1)%len(self.nodes)])*scale,axis=-1)/d**nu
+        a=self.nodes[j].reshape(-1,3).T;b=self.nodes[(j+1)%len(self.nodes)].reshape(-1,3).T
+        return quintic(a,b,t.ravel(),d.ravel(),nu).reshape(t.shape)
 
 def attach(initial,definition):
     outer=initial.world.body
