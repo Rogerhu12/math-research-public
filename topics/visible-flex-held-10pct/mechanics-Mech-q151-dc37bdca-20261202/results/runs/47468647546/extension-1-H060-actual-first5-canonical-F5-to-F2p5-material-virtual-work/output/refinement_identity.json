@@ -1,0 +1,179 @@
+{
+  "contract": "c967fea95f587a9f71236096afbac70be515acef1e2177c07b0f87cdddf9b0b8",
+  "source": {
+    "native_gauge": "196b2266b7467c66e00852aaf948b59e57331f36f72dc4659f415524cda43b74",
+    "native_harmonic_rows": "f7b5bf8acca8567a69cc201d7c6752d1190aaf9f4665a07348ff3aef4c4e89d8",
+    "registration": [
+      "parameters/amplitude_H060_canonical_first5_complete_phase_tangent_4f20805d.json",
+      "6f183f1f56f54c80d93dffcac548b697c8d0322501c4bc1bda9189d04b27e882"
+    ],
+    "native_frame": [
+      "parameters/amplitude_observed_canonical_material_frame_4f20805d.json",
+      "44dd5a8f1714c6cd0339c844c9fe32eea9eac9ede39ac0f77bfb1935b9b1b153"
+    ],
+    "x": "a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542",
+    "force_payloads": {
+      "G3": "48435b34969f6d0073f828f65fff8095b320f45cf1c77fb4dd6a9b66b971ce3c",
+      "G5": "b206e132fbf0453f4833d1212898d09c19172e9544d965ab72864d87b09f32f0"
+    },
+    "rule_meta": [
+      {
+        "order": 3,
+        "nt": 128,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 16,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 2565,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+            "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+            "q_first": 0.0003599334840320824,
+            "q_last": 1.9161652940499445
+          },
+          "cap": {
+            "panels": 16,
+            "nodes": 48,
+            "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+            "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+            "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+            "q_first": 0.0020779369554300747,
+            "q_last": 0.2929220630445699
+          }
+        },
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+      },
+      {
+        "order": 5,
+        "nt": 128,
+        "source_aligned": true,
+        "original_shoulder_knots": 856,
+        "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap_panels": 32,
+        "axes": {
+          "shoulder": {
+            "panels": 855,
+            "nodes": 4275,
+            "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+            "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+            "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+            "q_first": 0.00014981595351801376,
+            "q_last": 1.9161915587412588
+          },
+          "cap": {
+            "panels": 32,
+            "nodes": 160,
+            "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+            "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+            "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+            "q_first": 0.00043245227262647077,
+            "q_last": 0.29456754772737354
+          }
+        },
+        "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+      }
+    ],
+    "reference": "b452bf55a6ff612efc8713be585f94a39b747febf63b2547fcf37e01fe119474",
+    "chart": {
+      "identified": true,
+      "old_dimension": 2985,
+      "new_dimension": 3009,
+      "added_columns": 24,
+      "representation_rank": 24,
+      "representation_floor": 1.2390586154647764e-11,
+      "singular_values": [
+        1.2390586154647765,
+        0.9323872053110079,
+        0.9323863026434983,
+        0.5509048924936062,
+        0.5509047114622329,
+        0.31972423264455774,
+        0.31972420049566996,
+        0.18775175229376487,
+        0.1877517481330945,
+        0.11291258544426909,
+        0.1129125853413041,
+        0.08115742197074703,
+        0.04685634158326484,
+        0.03391106666902684,
+        0.0339110666282288,
+        0.020829180413592073,
+        0.02082917908956286,
+        0.012695873158423234,
+        0.012695873157624526,
+        0.007816077428879875,
+        0.007816077428190002,
+        0.005065306601112376,
+        0.005065306601091332,
+        0.004115467469367678
+      ],
+      "retained_marker_Gram_eigen_range": [
+        0.9999999999997291,
+        1.000000000000169
+      ],
+      "normalized_native_Gram_max_error": 1.340483279932414e-12,
+      "inverse_max_error": 3.6755069923978033e-14,
+      "retained_physical_row_replay_error": 0.0,
+      "full_chart_restored": true,
+      "chart_sha256": {
+        "degrees": "c76da95f94dd621346c8fccd43ce43bf5ad7b8dfae1495117088bb075efac7c8",
+        "marker_indices": "834648ceae9c31873542b1adbc0668fb21039ad43c50a7d45318910db18c1dce",
+        "marker_projection": "70ea5d0dd48012bc9e09b9bc3706c65e8bdd5b118a97ec2daffd93e4a52513d7",
+        "transform": "262d40d44b8ade9a3f2cfa1ff8dc982f4db8db24521302e19614117d141a97a2",
+        "inverse": "540ad281e8d1724c9d77a3c9808d5eadd5d3700938c4ae4f69740e72f7b6dcf4",
+        "singular_values": "09cd737d1492afc7e2c1806cf81d99621cfa11d4163a0799d4acf7ddb3a0f7b7"
+      },
+      "physical_basis_independent_of_thickness": true,
+      "canonical_physical_columns_retained": true,
+      "legacy_physical_columns_retained": false,
+      "complete_natural_Schur_identified": false,
+      "canonical_F15_labels_are_direct_material_F": true
+    },
+    "new_material_angles_degree": [
+      2.5,
+      7.5,
+      12.5,
+      17.5,
+      22.5,
+      27.5,
+      32.5,
+      37.5,
+      42.5,
+      47.5,
+      52.5,
+      57.5,
+      62.5,
+      67.5,
+      72.5,
+      77.5,
+      82.5,
+      87.5,
+      92.5,
+      97.5,
+      102.5,
+      107.5,
+      112.5,
+      117.5,
+      122.5,
+      127.5,
+      132.5,
+      137.5,
+      142.5,
+      147.5,
+      152.5,
+      157.5,
+      162.5,
+      167.5,
+      172.5,
+      177.5
+    ],
+    "entry": "4869484e37eb62ba6cc663b4ea7961890e8700f1f244298f4c887574dde90990",
+    "parameters": "b94e1e83be185ef84791ac1ca92cada742aa4cd001063a6632c24e67dca05b46",
+    "accepted_potential": 0.0016033441001156784
+  }
+}
