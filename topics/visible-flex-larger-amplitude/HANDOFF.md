@@ -73,6 +73,8 @@
 - 88fc4aec1cbb6e4dfc6f73e38ccaf37578d9fe73
 - 5605d4d2686ad6e85574c5dc19cbff0c790eedda
 - 5ba778e93c0e65cb4b3f0de1af472cef13625faf
+- 069f1e8d125de5d31b75d965f330c3e1c4955ee8
+- c064f135b22c976ff20a77b311c2962faa792772
 
 继续每次pull只读规则差异并记号，至少每小时一次；API不算pull。隔离public-publish实际pull --rebase、普通push，NFF立即循环。代理mother-publish另真pull读0e613927b7020b37caca317d80e6a1bd34203e98且双README无变；旧3处交接冲突双方记录全保。
 
@@ -100,4 +102,4 @@ R1338母体肩/帽未闭。完整727帽源已推98065352762fe1ff346a3a085df065f4
 
 终端再次offline时，小文本已保存R1347 a483ff6e8fcd38744332434c2199b937058438b4，R1348源码a13beb3d5fac944a5682e1823dec1eae2392fd6d/证d2efb5c8b1843437d01c49d96b71303dfca3b4b2。真pull读号074415f55fff5f164f9a72b90a6847f77930a226双README无变；其后API快照7b42347d18d0b7d8590668316122b0c83912cb7b规则亦无变，不计pull。
 
-R1350正则极盘的三份源码及push工作流已公开；实际run47583648821全成功，工件15959756718的ZIP为cbad00d0630f8fdaed6f979192ff4a5e10a26eee0ffa72e756198075076e2105；只付完整嵌入帽，整闭接缝仍欠。两份已完source-only输出分别由run47582917578、47583871778逐字重生后退役；完整源、输入、命令、原字节与压缩字节身份在notes/2026-12-06-q122-missing-two-preparation-recovery.md及notes/2026-12-06-frontload-source-preparation-recovery.md。均非数值独立输入或活父。
+R1350证明已公开：两完整C²极盘连续Gram≤3.16e−9、水平DP−I<.091给整盘嵌入。三份源码及push工作流已公开；实际run47583648821全成功，工件15959756718的ZIP为cbad00d0630f8fdaed6f979192ff4a5e10a26eee0ffa72e756198075076e2105；只付完整嵌入帽，整闭接缝仍欠。两份已完source-only输出分别由run47582917578、47583871778逐字重生后退役；完整源、输入、命令、原字节与压缩字节身份在notes/2026-12-06-q122-missing-two-preparation-recovery.md及notes/2026-12-06-frontload-source-preparation-recovery.md。均非数值独立输入或活父。
