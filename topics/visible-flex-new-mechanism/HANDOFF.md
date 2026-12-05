@@ -4,8 +4,8 @@
 
 ## 同步、规则与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 22:18:27 UTC / c2841b7779ae891ff3e5e40be882708da1e45e24**。
-私库最近实际终端 pull 为 **2026-12-05 22:18:27 UTC / f01f143fe9a109069027a9fedd2894ce8f67abc7**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 22:38:30 UTC / debbc5cd239bff1705e36b499fb18409bc02d7f5**。
+私库最近实际终端 pull 为 **2026-12-05 22:38:29 UTC / 69b8607d6c5f930a243e3d8778c76e05e002ade6**；QUEUE本会话/2026-12-02进行中。
 根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE6dc78266908fc5c2509dd3e8dc5dc921b9735278；22:18持久SHA四件重核皆同。每pull含NFF比README，变化只读diff；禁force。
 实际git维护47566553512/J145819509814（trigger47b0f87b，worker8ae463c0/supervisor2470ecfe）20:38起每20min有限320min，job360min；真partial clone/pull、NFF即rebase推，H只改两同步句，用FETCH_HEAD持久远端SHA。约01:58前接替；README/QUEUE归属变则交主审。
 第五共享App403首次22:00:31，22:12:24仍403，22:26中央探测恢复；三agent停独立探针，原Actions/native维护继续，不重科学。无电脑/attach，根§8小UTF8 API＋授权Actions，数组仅工件。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮。
