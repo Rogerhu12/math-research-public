@@ -15,7 +15,7 @@ class Prior:
         f=folder/ref['name'];raw=f.read_bytes()
         assert len(raw)==ref['bytes'] and hashlib.sha256(raw).hexdigest()==ref['sha256']
         with np.load(f,allow_pickle=False) as a:
-            self.controls=a['C'];lo,hi=a['heights']
+            self.controls=a['C'];lo,hi=a['cuts']
         self.B=p.Basis(lo,hi,10,96);self.C=self.controls;self.basis=self.B
     def evaluate(self,z,t):
         B=self.basis
@@ -80,7 +80,7 @@ def main():
                     rec['layouts'].append(row);write()
                 rec['world_status']='complete finite two-layout physical field'
                 px=np.array([.36,.47,.61]);pu=np.array([.27,.54,1.02]);Y,check=bridge.field(px,pu)
-                col=actual.radial_controls(B)[:,:,len(actual.radial_controls(B)[0,0])//2]
+                col=actual.radial_controls(B)[:,:,(5*(B.nr-4))//2]
                 V=actual.support_variations(Y,r,bridge,col[:,:,None])[:,:,:,0];eps=1.e-5
                 baseC=bridge.C
                 try:
