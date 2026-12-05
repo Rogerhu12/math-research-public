@@ -1,0 +1,349 @@
+{
+  "source": "47450905019/1/fold-a45-h00285-two-measured-sections-and-conditional-third/15910512904/acbf2b49eb508fd71edf31aa463b734a2793203db0636fecbe6f4823e368c4d9",
+  "source_sha": "3fdefb52b08df42d087d3f0f268051d6949c307a",
+  "manifest": {
+    "bytes": 437065,
+    "git_blob_sha1": "4a4c62b9bf750b327d914435611d19f1e4d840b9"
+  },
+  "source_document_sha256": "46f2534c117bcca4d8d6269155bef9f49bf94df02baf304e073ef310f12ca6f2",
+  "angle_deg": 45,
+  "h_mm": 0.00285,
+  "K": 65,
+  "M": 9,
+  "native_grid": [
+    48,
+    128
+  ],
+  "physical_coordinates": 3744,
+  "fixed_section_coordinates": 3736,
+  "old_label_count": 11,
+  "added_true_directions": 24,
+  "old_label_maximum_by_jet": [
+    2.1500575293950227e-15,
+    7.53241898534728e-14,
+    2.7874634902241132e-14,
+    2.121348666562279e-12,
+    5.465254371071398e-12,
+    1.2481442373935409e-12
+  ],
+  "all35_native_independent": false,
+  "sections": [
+    {
+      "label": "adaptive",
+      "C_mm": 5.032934302223865,
+      "force_sign": 1,
+      "force_interval_N": [
+        6.768476953251601e-7,
+        6.943487090495124e-7
+      ],
+      "slope_interval_N_per_mm": [
+        -4.58863745600278e-7,
+        -4.5886365737571554e-7
+      ],
+      "by_rule": {
+        "G3": {
+          "field": "28f0ea18ae9985080f4885fd39838625c79ab40dfcdc620b1048aaa21687a123",
+          "state": "points/adaptive/G3/states/574dfacf1234c05b182455bff6b2f9875fe0a40217cc80478b5ac3d3a559e717.npz",
+          "state_sha256": "574dfacf1234c05b182455bff6b2f9875fe0a40217cc80478b5ac3d3a559e717",
+          "progress": "points/adaptive/G3/progress.json",
+          "force_N": 6.855919941009303e-7,
+          "relaxed_force_N": 6.85604410273742e-7,
+          "k_N_per_mm": -4.588636922898411e-7,
+          "dr_dh_N_per_mm": 0.0006681463053131156,
+          "section_g_inf": 9.919847259451791e-10,
+          "projected_l2": 2.219658654011886e-9,
+          "minimum_fixed_eigenvalue": 0.00021729381858150458,
+          "source_blocks": 328,
+          "linear_force_uncertainty_N": 8.744271558804198e-9,
+          "observables": {
+            "energy_J": 9.367281491901883e-9,
+            "membrane_J": 2.8242498144791866e-9,
+            "bending_J": 6.543031677422696e-9,
+            "mid_abs": 0.000018663787935487717,
+            "exterior_abs": 0.0000370749204808336,
+            "interior_abs": 0.00003482304311851537,
+            "actual_C_S_mm": [
+              5.0329343022238655,
+              1.7763568394002505e-15
+            ],
+            "gauge_inf": 2.9909408283401717e-13,
+            "min_area_ratio": 0.9999825404530136
+          },
+          "full_section": {
+            "completed_blocks": 328,
+            "contract_sha256": "a8d52e157d3d40f57986968624808e673d8f43f6f1ec4af95f5109b94b90ec9c",
+            "index_sha256": "c9d0171091f245f6ef75954c75950c0f8c4f69a26f56e046349d57ee2d89f1e0",
+            "resumed_blocks": 0
+          },
+          "predecessor": {
+            "C_mm": 5.032934302223865,
+            "incoming_h_mm": 0.008486144113888278,
+            "predicted_C_mm": 5.032934302223865,
+            "state": "47398254849/1/fold-a45-fixed-positive-wall-actual-force-minimum-and-flanks-at-M9-plus24/15894944271/6d30f9031c6ac8b4f5e9d450bd4b552547df6311ec3a5af9d5526966a9ff2a31/points/minimum_force/G3/states/e98a67cbe52483fb2304e1ce078633f25b3e3bec81ffed6d8fd578e976612ff1.npz",
+            "state_sha256": "e98a67cbe52483fb2304e1ce078633f25b3e3bec81ffed6d8fd578e976612ff1",
+            "x_sha256": "f297c8710e7bd7c6c22830d7edcb44eb22edde6c0ee88f0bd5214519e8e88e6f"
+          }
+        },
+        "G5": {
+          "field": "28f0ea18ae9985080f4885fd39838625c79ab40dfcdc620b1048aaa21687a123",
+          "state": "points/adaptive/G5/states/752ec1bbed5fb31a4a0fd23662daf89321bb61a8acf3eca721cc4009a2bb1587.npz",
+          "state_sha256": "752ec1bbed5fb31a4a0fd23662daf89321bb61a8acf3eca721cc4009a2bb1587",
+          "progress": "points/adaptive/G5/progress.json",
+          "force_N": 6.855919381276144e-7,
+          "relaxed_force_N": 6.856044374907082e-7,
+          "k_N_per_mm": -4.5886371068615246e-7,
+          "dr_dh_N_per_mm": 0.000668146314696994,
+          "section_g_inf": 9.92411033945225e-10,
+          "projected_l2": 2.2178087890112747e-9,
+          "minimum_fixed_eigenvalue": 0.0002172938185925661,
+          "source_blocks": 556,
+          "linear_force_uncertainty_N": 8.736984077078315e-9,
+          "observables": {
+            "energy_J": 9.367281402666874e-9,
+            "membrane_J": 2.824249721590577e-9,
+            "bending_J": 6.543031681076297e-9,
+            "mid_abs": 0.00001866396459710939,
+            "exterior_abs": 0.00003707501559701977,
+            "interior_abs": 0.000034828849998641736,
+            "actual_C_S_mm": [
+              5.0329343022238655,
+              1.7763568394002505e-15
+            ],
+            "gauge_inf": 2.9909408283401717e-13,
+            "min_area_ratio": 0.9999825399491654
+          },
+          "full_section": {
+            "completed_blocks": 556,
+            "contract_sha256": "d2f47550ecfdae6979c020166aa981f019b88773bfb1608d9b7d3864b77806ae",
+            "index_sha256": "3bbcbce7f89f35f35246854b3332491b76a4cbc31b740c021d08bceebbdb8f6e",
+            "resumed_blocks": 0
+          },
+          "predecessor": {
+            "C_mm": 5.032934302223865,
+            "incoming_h_mm": 0.00285,
+            "predicted_C_mm": 5.032934302223865,
+            "state": "points/adaptive/G3/states/574dfacf1234c05b182455bff6b2f9875fe0a40217cc80478b5ac3d3a559e717.npz",
+            "state_sha256": "574dfacf1234c05b182455bff6b2f9875fe0a40217cc80478b5ac3d3a559e717",
+            "x_sha256": "28f0ea18ae9985080f4885fd39838625c79ab40dfcdc620b1048aaa21687a123"
+          }
+        }
+      }
+    },
+    {
+      "label": "middle",
+      "C_mm": 7.456838297830067,
+      "force_sign": -1,
+      "force_interval_N": [
+        -1.7156758663559452e-7,
+        -1.054409030170029e-7
+      ],
+      "slope_interval_N_per_mm": [
+        2.0139393398416524e-8,
+        2.0139559003523275e-8
+      ],
+      "by_rule": {
+        "G3": {
+          "field": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+          "state": "points/middle/G3/states/0b49f02535808a4e05f79f3cef30954eadca57149f4b53ee2f7ad9962bdb729b.npz",
+          "state_sha256": "0b49f02535808a4e05f79f3cef30954eadca57149f4b53ee2f7ad9962bdb729b",
+          "progress": "points/middle/G3/progress.json",
+          "force_N": -1.385363682456802e-7,
+          "relaxed_force_N": -1.3847212140691723e-7,
+          "k_N_per_mm": 2.0139486993651844e-8,
+          "dr_dh_N_per_mm": 0.0006395958187129436,
+          "section_g_inf": 2.0102670074507642e-9,
+          "projected_l2": 6.185524815712514e-9,
+          "minimum_fixed_eigenvalue": 0.00027868608053606436,
+          "source_blocks": 328,
+          "linear_force_uncertainty_N": 3.30312062591869e-8,
+          "observables": {
+            "energy_J": 9.797889023388395e-9,
+            "membrane_J": 1.345735949844831e-9,
+            "bending_J": 8.452153073543564e-9,
+            "mid_abs": 0.000014717900105908914,
+            "exterior_abs": 0.00003571995207854867,
+            "interior_abs": 0.00003780046681713827,
+            "actual_C_S_mm": [
+              7.456838297830067,
+              -1.7763568394002505e-15
+            ],
+            "gauge_inf": 8.93729534823251e-14,
+            "min_area_ratio": 0.9999844301268381
+          },
+          "full_section": {
+            "completed_blocks": 328,
+            "contract_sha256": "6b5f1a0d00f32e5c6785fea05e203fb03ea9567f6642f212c415f13e701614b2",
+            "index_sha256": "789676e94af98f655bffce0e294bcc762454409a2207fab7f25ebd05796720a7",
+            "resumed_blocks": 0
+          },
+          "predecessor": {
+            "C_mm": 7.456838297830067,
+            "incoming_h_mm": 0.008486144113888278,
+            "predicted_C_mm": 7.456838297830067,
+            "state": "47398254849/1/fold-a45-fixed-positive-wall-actual-force-minimum-and-flanks-at-M9-plus24/15894944271/6d30f9031c6ac8b4f5e9d450bd4b552547df6311ec3a5af9d5526966a9ff2a31/points/minimum_force/G3/states/fa3580fc7a49d2aaccae362e933e45c53c38b0d00f924d4bfe269cd8f8085b1a.npz",
+            "state_sha256": "fa3580fc7a49d2aaccae362e933e45c53c38b0d00f924d4bfe269cd8f8085b1a",
+            "x_sha256": "a9ca1e7b6321f483690cc4ddcb64cb1271aba69287ce80202509b4178470a36b"
+          }
+        },
+        "G5": {
+          "field": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513",
+          "state": "points/middle/G5/states/e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108.npz",
+          "state_sha256": "e744e5d2abc928014d8392cb84db6ac40899484b31644d6cf2cd0681ffe8a108",
+          "progress": "points/middle/G5/progress.json",
+          "force_N": -1.3853642414242935e-7,
+          "relaxed_force_N": -1.384721092761898e-7,
+          "k_N_per_mm": 2.0139465408287955e-8,
+          "dr_dh_N_per_mm": 0.0006395958230515427,
+          "section_g_inf": 2.010498444313293e-9,
+          "projected_l2": 6.184226459660031e-9,
+          "minimum_fixed_eigenvalue": 0.0002786860814003705,
+          "source_blocks": 556,
+          "linear_force_uncertainty_N": 3.302427293220417e-8,
+          "observables": {
+            "energy_J": 9.797888989411429e-9,
+            "membrane_J": 1.3457359125087486e-9,
+            "bending_J": 8.45215307690268e-9,
+            "mid_abs": 0.000014717900105908914,
+            "exterior_abs": 0.000035722195933034406,
+            "interior_abs": 0.00003780392538575974,
+            "actual_C_S_mm": [
+              7.456838297830067,
+              -1.7763568394002505e-15
+            ],
+            "gauge_inf": 8.93729534823251e-14,
+            "min_area_ratio": 0.9999844308439618
+          },
+          "full_section": {
+            "completed_blocks": 556,
+            "contract_sha256": "bfadce99db5288ea5a92b8039640ebf17df6154c5b7b95daca60b3e55dff731e",
+            "index_sha256": "33bb83d915e7a2368676cdd5233e4aa8e5763e673badba42ad6fa82700b53a79",
+            "resumed_blocks": 0
+          },
+          "predecessor": {
+            "C_mm": 7.456838297830067,
+            "incoming_h_mm": 0.00285,
+            "predicted_C_mm": 7.456838297830067,
+            "state": "points/middle/G3/states/0b49f02535808a4e05f79f3cef30954eadca57149f4b53ee2f7ad9962bdb729b.npz",
+            "state_sha256": "0b49f02535808a4e05f79f3cef30954eadca57149f4b53ee2f7ad9962bdb729b",
+            "x_sha256": "84c2b2a8ab28ad4f4c35f630029ba635705052e62c837f2e0014324373936513"
+          }
+        }
+      }
+    },
+    {
+      "label": "upper",
+      "C_mm": 8.264806296365467,
+      "force_sign": 1,
+      "force_interval_N": [
+        6.521174790117415e-8,
+        1.7420166047919954e-7
+      ],
+      "slope_interval_N_per_mm": [
+        7.487703947957876e-7,
+        7.487705353161273e-7
+      ],
+      "by_rule": {
+        "G3": {
+          "field": "fe9e1150d5065e10aa78b13462993ec51483ee95d9732fe893bb781754adc662",
+          "state": "points/upper/G3/states/82ceeb512b353e705926993bc60e471ecfcbad6458b015af7860c1b5a888c47d.npz",
+          "state_sha256": "82ceeb512b353e705926993bc60e471ecfcbad6458b015af7860c1b5a888c47d",
+          "progress": "points/upper/G3/progress.json",
+          "force_N": 1.1964843052755675e-7,
+          "relaxed_force_N": 1.1976497785281695e-7,
+          "k_N_per_mm": 7.48770475659233e-7,
+          "dr_dh_N_per_mm": 0.0008338203039663072,
+          "section_g_inf": 2.760787988744085e-9,
+          "projected_l2": 9.249999354167447e-9,
+          "minimum_fixed_eigenvalue": 0.00026754004907299174,
+          "source_blocks": 328,
+          "linear_force_uncertainty_N": 5.4436679723184376e-8,
+          "observables": {
+            "energy_J": 9.751863467386333e-9,
+            "membrane_J": 4.487469231309501e-10,
+            "bending_J": 9.303116544255382e-9,
+            "mid_abs": 0.000008905924485029261,
+            "exterior_abs": 0.000034988858473402796,
+            "interior_abs": 0.0000368698876546718,
+            "actual_C_S_mm": [
+              8.264806296365467,
+              -7.105427357601002e-15
+            ],
+            "gauge_inf": 1.0436096431476471e-14,
+            "min_area_ratio": 0.9999903600460133
+          },
+          "full_section": {
+            "completed_blocks": 328,
+            "contract_sha256": "0ff22fec3b87743c2dffc3fee4a45cdefca83f735e736f3122f8ebf89512df88",
+            "index_sha256": "362266e39e97ff2e38e0aefa2ee0df23aa9212c05f32946124d04e5cc0dfb3cc",
+            "resumed_blocks": 0
+          },
+          "predecessor": {
+            "C_mm": 8.264806296365467,
+            "incoming_h_mm": 0.008486144113888278,
+            "predicted_C_mm": 8.264806296365467,
+            "state": "47398254849/1/fold-a45-fixed-positive-wall-actual-force-minimum-and-flanks-at-M9-plus24/15894944271/6d30f9031c6ac8b4f5e9d450bd4b552547df6311ec3a5af9d5526966a9ff2a31/points/minimum_force/G3/states/dbd2b4307e4fb5a11a88d103fa09ab7dd12bf3af91e21e4cb108940b8c52daee.npz",
+            "state_sha256": "dbd2b4307e4fb5a11a88d103fa09ab7dd12bf3af91e21e4cb108940b8c52daee",
+            "x_sha256": "82fa7086f8e9f0913525262b8a0becac3c2314040830f38cb46b0477cf1e5bde"
+          }
+        },
+        "G5": {
+          "field": "fe9e1150d5065e10aa78b13462993ec51483ee95d9732fe893bb781754adc662",
+          "state": "points/upper/G5/states/a1076dd938d2bfdb4680605b9ef321236c7db88627be2d7440cd6f23306f7fe4.npz",
+          "state_sha256": "a1076dd938d2bfdb4680605b9ef321236c7db88627be2d7440cd6f23306f7fe4",
+          "progress": "points/upper/G5/progress.json",
+          "force_N": 1.1964837957763868e-7,
+          "relaxed_force_N": 1.1976497494961872e-7,
+          "k_N_per_mm": 7.487704544526818e-7,
+          "dr_dh_N_per_mm": 0.0008338203032415988,
+          "section_g_inf": 2.7608082673405015e-9,
+          "projected_l2": 9.248986086793753e-9,
+          "minimum_fixed_eigenvalue": 0.00026754005033370067,
+          "source_blocks": 556,
+          "linear_force_uncertainty_N": 5.4430716597320754e-8,
+          "observables": {
+            "energy_J": 9.751863437538528e-9,
+            "membrane_J": 4.48746889747464e-10,
+            "bending_J": 9.303116547791063e-9,
+            "mid_abs": 0.000008905924485029261,
+            "exterior_abs": 0.000034988925526190875,
+            "interior_abs": 0.00003687132107912185,
+            "actual_C_S_mm": [
+              8.264806296365467,
+              -7.105427357601002e-15
+            ],
+            "gauge_inf": 1.0436096431476471e-14,
+            "min_area_ratio": 0.9999903600014969
+          },
+          "full_section": {
+            "completed_blocks": 556,
+            "contract_sha256": "5e3172a65c3067318d2c73d9e0bde97cabbace5b535856f3ec19aae4ae8df229",
+            "index_sha256": "8a2bbe2b689e7201fd3c302fde0f339dc0989acc2298cdc48a204bdfbb3d49f9",
+            "resumed_blocks": 0
+          },
+          "predecessor": {
+            "C_mm": 8.264806296365467,
+            "incoming_h_mm": 0.00285,
+            "predicted_C_mm": 8.264806296365467,
+            "state": "points/upper/G3/states/82ceeb512b353e705926993bc60e471ecfcbad6458b015af7860c1b5a888c47d.npz",
+            "state_sha256": "82ceeb512b353e705926993bc60e471ecfcbad6458b015af7860c1b5a888c47d",
+            "x_sha256": "fe9e1150d5065e10aa78b13462993ec51483ee95d9732fe893bb781754adc662"
+          }
+        }
+      }
+    }
+  ],
+  "opposite_sign_intervals_mm": [
+    [
+      5.032934302223865,
+      7.456838297830067
+    ],
+    [
+      7.456838297830067,
+      8.264806296365467
+    ]
+  ],
+  "scope": "The three fixed-C sections were reached separately from their respective C values at 0.008486144113888278 mm. The measured sign changes bracket two candidate roots if the sections connect on the same relaxed branch. The new fixed-wall measurements alone do not locate their stationary roots or the critical wall.",
+  "measured_stationary_root_pair": false,
+  "measured_barrier_J": null,
+  "critical_h_mm": null
+}
