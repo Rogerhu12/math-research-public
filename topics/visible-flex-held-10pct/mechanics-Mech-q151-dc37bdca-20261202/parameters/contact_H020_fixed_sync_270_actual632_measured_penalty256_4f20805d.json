@@ -1,0 +1,137 @@
+{
+  "frame_plan": "parameters/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.json",
+  "frame_plan_sha256": "a78be2a89d173400f7e5e32659180efbb6d5c0036bb4b9fc20cdfb3c31f5bb79",
+  "parent": {
+    "run": "47477744253",
+    "case": "contact-H020-fixed-sync-out270-actual632-finer-fingertips",
+    "source_sha": "e35bc67bb26103686eef9f94c2f23d02196c42f8",
+    "receipt_path": "results/runs/47477744253/extension-1-contact-H020-fixed-sync-out270-actual632-finer-fingertips/run.json",
+    "receipt_sha256": "367091ab2665d15a19ccf8b417950e638dff884f05d4baf6ac61e7b70598f188",
+    "artifact_id": 15919556544,
+    "zip_bytes": 64387,
+    "zip_sha256": "a855c42db4394803a4a99a6ffb9b8164ce8dc6576e2ab91be63ba30c84772ac2",
+    "producer_solver_step": "success",
+    "script_sha256": "d609dea4fb57fc503aab14b7fb2449774c5a8070754daa3cf1537a1f978887d6",
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.json",
+      "--plan-sha256",
+      "a78be2a89d173400f7e5e32659180efbb6d5c0036bb4b9fc20cdfb3c31f5bb79",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "14000",
+      "--tile-rings",
+      "4"
+    ]
+  },
+  "members": {
+    "fingertip_summary.json": "893997fb765261789f525724db53909fa0a49f47470a56bbf0c27774ffa69f22",
+    "field/terminal.json": "5454d4231efc10231d26e9acd9bd70617e2fe0a4d725b749e5f22ee3779d9dfb",
+    "field/progress.json": "5ff8ba9582a355125b2196c634a911f76084567cda206475e33c1cecb6ac533b",
+    "field/spectrum.json": "abe2f74b01303ff4f899981d123925d6492facd53a15f4cd9b21ad05953a0cb3",
+    "field/states/e6d5562ef6a106d9a1c8d3cd90e3a89d65610923300dec3fd4cf30ba02db8739.npz": "e6d5562ef6a106d9a1c8d3cd90e3a89d65610923300dec3fd4cf30ba02db8739",
+    "field/reference_arrays/shell_gradient.npz": "39a87414041db8a80f62a39abc871eed3784368874a6ac7948ed853110d99b02",
+    "field/reference_arrays/contact_gradient.npz": "6c3831f29d0b5e3db73ebed51da90eba7e82711e31cece6d1d24a088231381bd",
+    "field/reference_arrays/contact_travel_gradient.npz": "9d0d678ea8ca4718a2e84886f139eb3d6d29fb62e2a0388a05668d22306c97df",
+    "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+    "field/reference_arrays/projected_total.npz": "620b9e05cff85e5d8013eddc8d303beb9c7da3dd7f7a082d49a4534db7cf8cb9"
+  },
+  "penalty_N_per_mm3": [
+    128,
+    256
+  ],
+  "physical_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "old_weights": [
+    "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+    "f958c80d1ea1a4283b9133627d09b7ce121bc956ea1fd61cd986131560fbe106",
+    "149b3d6fd5ca3447c4c5667177b614a3bf0f985b208f61181abf7137db265ccd",
+    "02b5b68de6ff5c534d5d6c106c85aab5b266015e23af045dad15c7cf8ec51344",
+    "77dc18d19640d2a06aa21e387924dc9a703ab1d672c7d6c5c38ef5e7e285b139",
+    "379626dc0c89e54c6d3dce62ab1fee9e909e135d77a717696d85dfa6c9948bfb",
+    "3a472f67658340c210b106b7719ffea0a5eaf183b265259602a4ce1935881f5f",
+    "f958c80d1ea1a4283b9133627d09b7ce121bc956ea1fd61cd986131560fbe106",
+    "149b3d6fd5ca3447c4c5667177b614a3bf0f985b208f61181abf7137db265ccd",
+    "02b5b68de6ff5c534d5d6c106c85aab5b266015e23af045dad15c7cf8ec51344",
+    "77dc18d19640d2a06aa21e387924dc9a703ab1d672c7d6c5c38ef5e7e285b139",
+    "379626dc0c89e54c6d3dce62ab1fee9e909e135d77a717696d85dfa6c9948bfb",
+    "3a472f67658340c210b106b7719ffea0a5eaf183b265259602a4ce1935881f5f"
+  ],
+  "fine_weights": [
+    "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+    "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+    "371a186a278bc63b58066bba0e4aeda121ca592ab178470c769a4f471984dd8c",
+    "242f3ec0c6a9d0c69ccc3603b4ad0d7616b5abd66a4505e7e06ac12d93a997f5",
+    "21f739db034456bffceb8e2b20b97017ab8d0669e55a3e15cf41af7caf9cbe34",
+    "bc7d086a093c91631a0071c9b067178ebe500a9368577e07ce139f531caae016",
+    "51ca846ef37439c465c33b4356af9b6aa9b96a64f0f8f544abb3c6a8410eb928",
+    "d2d1b40278ce5a33e4e4326e963199958a2ec13919d8be3e0d210fa10f1ce434",
+    "02c426f150a746f35b113eb734b0ae4aa666f1428a653f1fc2fa76fbfe097005",
+    "e90604818c7ad6a2f3c0143e62163609668f6166e9e6c1442ce2177f07ff2e40",
+    "b0e7906ffa001d5a5f067a296562c14662dad39c14c26050c48d2fc456c5df95",
+    "e8d724c375a9b98faa8c8fcde3c1889049520ccb80680a0656716fb7457b4eaa",
+    "0335e656cdb7735e7156773696db03f500b5dc81442e607a6a93134024f6e019",
+    "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+    "371a186a278bc63b58066bba0e4aeda121ca592ab178470c769a4f471984dd8c",
+    "242f3ec0c6a9d0c69ccc3603b4ad0d7616b5abd66a4505e7e06ac12d93a997f5",
+    "21f739db034456bffceb8e2b20b97017ab8d0669e55a3e15cf41af7caf9cbe34",
+    "bc7d086a093c91631a0071c9b067178ebe500a9368577e07ce139f531caae016",
+    "51ca846ef37439c465c33b4356af9b6aa9b96a64f0f8f544abb3c6a8410eb928",
+    "d2d1b40278ce5a33e4e4326e963199958a2ec13919d8be3e0d210fa10f1ce434",
+    "02c426f150a746f35b113eb734b0ae4aa666f1428a653f1fc2fa76fbfe097005",
+    "e90604818c7ad6a2f3c0143e62163609668f6166e9e6c1442ce2177f07ff2e40",
+    "b0e7906ffa001d5a5f067a296562c14662dad39c14c26050c48d2fc456c5df95",
+    "e8d724c375a9b98faa8c8fcde3c1889049520ccb80680a0656716fb7457b4eaa",
+    "0335e656cdb7735e7156773696db03f500b5dc81442e607a6a93134024f6e019"
+  ],
+  "numeric_profile_sha256": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+  "terminal_x": "aa9d6c76a768f130d35e8aaeae9f0b57cb4d5a8604bc3443bf54398290baecfc",
+  "terminal_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "shell_gradient": "c54735c67a3e82079abe7605320ecdca69b82514ff2aa31e9feecfe4681f2528",
+  "doubled_probe": {
+    "x": "aa9d6c76a768f130d35e8aaeae9f0b57cb4d5a8604bc3443bf54398290baecfc",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "penalty": 256,
+    "projected_inf": 1.698305985208258,
+    "complete_projected_sha256": "1a2f1d156be7dec6014d92b038a95627add19740b96ebbdeda4666a67c3e0abe",
+    "opening_forces_N": [
+      0.672137615082646,
+      0.672137615082542
+    ],
+    "contact_J": 0.000004205408246324096,
+    "total_torque_Nm": -7.351685649137352e-13,
+    "upper_torque_Nm": -1.233084267419196e-13,
+    "lower_torque_Nm": -6.118601381718156e-13
+  },
+  "geometry_checks": {
+    "H0": "7b1f3cffbce4717a2a9d77ed7a2132f34d6c61f7e165c36a3d0cad69a2d6b9e5",
+    "A_sync": "dfc81819ff392796f4e3ce9e9a28ff94c9298407deaddc0b939dcf309792018e",
+    "W_sync": "0d7b9985a8b7a0c42e9a8b6e4b3feb2cdb4c577c3b4c8e59b4597bdc8d9576d1"
+  },
+  "fixture": "H020-fixed-sync",
+  "own_centers_sha256": "c8f92a0969a7e004107510bb964b3943068d207fd9f63cb8e59b5c4ef831b4f9",
+  "source_profile_witness": [],
+  "quadrature_transfer_sha256": "010bc1f18499f2a1a3d5c0ef8f97fcc111d55abe1a99f1b9650879bcce374dee",
+  "implementations": {
+    "contact_original_synchronous_pad_quadrature_4f20805d.py": "010bc1f18499f2a1a3d5c0ef8f97fcc111d55abe1a99f1b9650879bcce374dee",
+    "contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py": "d020b2ac4791a861b3d2d7a1062df9f7459c3ff76cd61dc93dfe48dfc2451b52",
+    "contact_H020_fixed_sync_out270_actual632_finer_pads_4f20805d.py": "d609dea4fb57fc503aab14b7fb2449774c5a8070754daa3cf1537a1f978887d6"
+  },
+  "reference_profile_at_original_material_grid": {
+    "path": "results/runs/47449425507/extension-1-contact-H080-fixed-free-out50-fine-pads-actual633-current-Newton/output/numeric_profiles/native.json",
+    "sha256": "a6fdd722f5eca5bb5c53bb3c8e1af43a2ff47e7c68298f8f56d4494fe526680c"
+  },
+  "scope": "The actual fine-pad terminal, its own shape, travels, five derivative arrays, controls and contact centers supply this penalty change. Only material integration weights may be transferred from an independently registered original quadrature archive.",
+  "weight_archive_required": true
+}
