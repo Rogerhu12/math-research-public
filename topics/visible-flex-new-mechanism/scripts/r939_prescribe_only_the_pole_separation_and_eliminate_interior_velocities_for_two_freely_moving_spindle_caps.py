@@ -10,11 +10,26 @@ from scipy.sparse.linalg import lsmr
 from scipy.spatial.transform import Rotation,RotationSpline
 
 import r939_continue_the_actual_initial_spindle_metric_through_both_moving_polar_caps_with_registered_interior_chords as path
-from r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder import cap_six
+from scipy.special import ellipeinc,ellipkinc
+from r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder import Jet,cap_six
 
 lib,ORD,tr=path.lib,path.ORD,path.tr
 PRODUCT=(((0,0,1),),((0,1,1),(1,0,1)),((0,2,1),(2,0,1)),
          ((0,3,1),(1,1,2),(3,0,1)),((0,4,1),(1,2,1),(2,1,1),(4,0,1)),((0,5,1),(2,2,2),(5,0,1)))
+
+
+def real_cap_six(S,h,theta,u):
+    if h<=1:
+        return cap_six(S,h,0.,theta,u)
+    # The incomplete real branch exists when h|sin eta|<1 even for parameter m>1.
+    a=Jet(theta,-1/S);v=Jet(u,0,1)
+    ca,sa=a.cos(),a.sin();eta=(sa*v.cos()).asin()
+    phi=(sa*v.sin()/ca).atan()/h
+    sn=np.sin(eta.a[0]);cs=np.cos(eta.a[0]);m=h*h
+    den=np.sqrt(1-m*sn*sn);beta=np.arcsin(h*sn)
+    E=h*ellipeinc(beta,1/m)+(1-m)/h*ellipkinc(beta,1/m)
+    length=eta.chain(E,den,-m*sn*cs/den)
+    return np.stack(((S*length).a,(S*h*eta.cos()*phi.sin()).a,(S*h*(eta.cos()*phi.cos()-1)).a),axis=-1)
 
 
 def multiply(w,y):
@@ -57,7 +72,8 @@ class CapData:
         theta=(self.pole-side*s)/self.S
         if h<=0 or not np.max(theta)<np.pi/2 or h*np.sin(np.max(theta))>=.995:
             raise ValueError('spindle parameter outside the regular donor extension')
-        y=cap_six(self.S,h,0.,theta,side*u-self.phase[i])@self.spin[i].T
+        y=real_cap_six(self.S,h,theta,side*u-self.phase[i])@self.spin[i].T
+        if not np.isfinite(y).all():raise ValueError(f'nonfinite real spindle jet at h={h}')
         y[1:3]*=side
         return y
 
@@ -130,7 +146,7 @@ class Body:
         allhard=(self.cap.pole-abs(s))/self.cap.S<self.cap.inner
         bdef=max((abs(b[allhard]).max() for b in self.system.B),default=0.)
         if bdef>1e-12:raise ValueError(f'an interior trial field reached a true hard cap: {bdef}')
-        if np.max(discrepancy)>5e-7:raise ValueError(f'physical hard-cap six-jet mismatch {discrepancy}')
+        if not np.isfinite(discrepancy).all() or np.max(discrepancy)>5e-7:raise ValueError(f'physical hard-cap six-jet mismatch {discrepancy}')
 
     def raw(self,it,p,ell=None):
         z=self.z;s,u=self.system.s,self.system.u;t=float(z['times'][it])
