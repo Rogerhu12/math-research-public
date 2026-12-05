@@ -1,0 +1,38 @@
+{
+  "attempt": "1",
+  "case": "H010-read-original-out165-through-last-measured-control",
+  "job": {
+    "args": [
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--registration",
+      "parameters/read_H010_actual_out165_through_last_original_control_4f20805d.json",
+      "--sha256",
+      "66c82b7166302e4a45a92885cbc7b422f4618578973248745a7dd35105e80bd5"
+    ],
+    "name": "H010-read-original-out165-through-last-measured-control",
+    "script": "read_H010_actual_out165_through_last_original_control_4f20805d.py"
+  },
+  "outputs": {
+    "H010_actual_160_to_last_control.json": {"bytes": 2423, "sha256": "bb72627eee2b77065d7b72c07688b324b984ac4b77484834f57069da68784eb2"},
+    "H010_actual_outgoing_return_comparisons.csv": {"bytes": 36564, "sha256": "184a559e3cb016e8c137ca4c62fb77d0c7b4a3137d6f8a740e9d6ba99f60e4e3"},
+    "H010_new_return_field_sources.json": {"bytes": 62075, "sha256": "f4191556465e215eabe36b3eb88b9a56e1b40c7c2e791881ed0d05e41ed02117"},
+    "H010_original_measured_phase_history.csv": {"bytes": 24766, "sha256": "1c93068241aa367733c5e6a7a61e5eaaddc69d366ea669e2827ade145ab3cfe4"},
+    "W1_native_material_capture/capture.json": {"bytes": 1761, "sha256": "3dd9e39816cd7971e5c92e338d5a800112b8a32b121dbb075af3fe9c5e169fff"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "19e2598cd48e5f4230d368be3af27a7721cfe74916984d26c1eb41b4bd318335",
+  "run_id": "47543295868",
+  "script_sha256": "ce9dd1fd69f988a1f27f52af8cc0e49fa4c3ff5ed73fb2389ae12ece45498559",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "fa57aeba72e509e129053ecd2c0a9d32c04363b8"
+}
