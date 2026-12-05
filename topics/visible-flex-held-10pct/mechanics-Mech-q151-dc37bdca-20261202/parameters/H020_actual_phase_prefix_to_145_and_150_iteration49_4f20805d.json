@@ -1,0 +1,44 @@
+{
+  "schema": "q151-H020-finite-outgoing-145-prefix-and-150-actual-iterate-v1",
+  "output": "results/source_receipts/H020_actual_phase_prefix_to_145_and_150_iteration49_4f20805d.json",
+  "source_commit": "8dc5ec215b9ac143c56f1e433ee298979b56e26b",
+  "results_commit": "d21fe1fe9a14c1d8da01fa63348523450a735770",
+  "input_root": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue",
+  "run_id": 47398014025,
+  "job_id": 145268680813,
+  "case": "H020-actual-40deg-iteration29-material-history-continue",
+  "attempt": 1,
+  "run_git_object": {
+    "bytes": 118932,
+    "sha1": "6c8667d8ddd6a99176c1381742fb0ddc96305461"
+  },
+  "summary_git_object": {
+    "bytes": 144191,
+    "sha1": "a315bb2cfbeac8be740e97dd164b28e5929c6b91"
+  },
+  "artifact": {
+    "id": 15902589174,
+    "bytes": 486239815,
+    "sha256": "657cb1db6a14a2e3ee330a30c2524fc7263c6ed42f81574b243668b0e2e4de15"
+  },
+  "entry_sha256": "73abdadc6320b58be38832b705b2141c06cb8089a16d031b6c473cdafd8f6b49",
+  "parameter": "parameters/amplitude_H020_actual_history_from_40deg_iteration29_4f20805d.json",
+  "parameter_sha256": "b3aa0734b0538c00aa920124a50ff472b00ee165ee9759ea1016933fa564dafb",
+  "controls": [
+    0,
+    145,
+    5
+  ],
+  "accepted_count": 30,
+  "unfinished_index": 30,
+  "unfinished_degree": 150,
+  "unfinished_iteration": 49,
+  "original_inputs_sha256": {
+    "output/phase_history.csv": "76a4541b4c5a535db8ab777c5c1e9a8e573ad43c97b80ba32efdf6385eb24f83",
+    "output/incomplete.json": "b9676fb1bafcead7aaf39630a1b6a3c0f57123ed396d4e752b4dce6cd5b14957",
+    "output/history_identity.json": "8b91449797e4189fac0d7068d989c7e1e9a9aa0736200c078c72abf26cdc035b",
+    "output/cache_driver.json": "8a82aab0514e7fe2620757ebe40dfa6728f183e4c4ec751dfa2906eefbe17393",
+    "output/points/cycle_030/progress.json": "6bb565299672d72939e8398ffc2d072fe13d874cf004874362a0831df30b61c0",
+    "output/points/cycle_030/corrector_resume_cache.json": "31f829c809b0175c6168ab3e79f21b30f138c7c531bab144835a1f6cfd9979ca"
+  }
+}
