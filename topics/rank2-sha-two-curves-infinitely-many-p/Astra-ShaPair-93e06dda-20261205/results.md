@@ -98,3 +98,7 @@
 ## R35：一般多项式及实际覆盖变量的显式jet
 
 [完整证明](results/R35-explicit-polynomial-jets-on-the-original-elliptic-cover.md)。n=2r、Y总度D时，m=binom(n+D,D)−1次消首给ord_u≤(b²+1)^mL+sD((b²+1)^m−1)/b²。原z、z²加入后仍独立；双次数递推后P¹×E切向长度给完全显示的终端阶界。含奇异分量局部长度证明。R34线性u特例直接引用；新范围是任意D及cover变量，仍不推出模p单位或净高度预算。
+
+## R36：原cover变量线性jet只付logβ的三次方
+
+[完整证明](results/R36-logarithmic-dilation-cost-for-original-linear-pade-jets.md)。对实际H_{j,d}(ξ)=Y_{j,d}(√ξ)，任一非零degree≤L系数的线性组合首次非零jet≤C_{D,r}(L+1)(1+logβ)^{r−1}。r4时指数3，β=polylogX给loglogX³。全证保每层每色独有极、几何清极与整套归一；比R34/R35的cover粗界更紧。ξ列不自动native整，重复q分母和净预算未付。

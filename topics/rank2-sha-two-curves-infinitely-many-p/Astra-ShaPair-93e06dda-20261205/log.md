@@ -264,3 +264,11 @@ R35由global草稿64af7420ed48c65261453c3aa0415debee62be80根全文审并重组�
 12:00执行端再次502，12:04仍离线，完整R35稿保存在会话中。按根8/17用小文本API保全；API父6b0af1ff747111ea2efe77a605b723941809ec9d的根/题面blob分别b9484a599d60e395cafa7258690df32bca330fc2、4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变，本会HANDOFF仍是R34版本，无他人修改。未把API读取记actual pull，最近成功私库值为ee77d6e5、公开92127103。
 
 12:08首轮API ref返回GraphQL错误；重读main为66be5f8fdf57975c47a3216b26bab92ea4359f8c且R35路径无发布历史，未记成功。以当前父625cb0e7290c2f7f376382702498c41eb639421c重建，规则blob及本会R34 HANDOFF再次核同。
+
+## 2026-12-05 12:10–12:13 台北：R35回执与R36 logβ喷射强界
+
+R35 API顺推70c80be88eb76f3aa503fff0b67fe45b74f92eff，六文件远端精确核验，#84回执7431638958。12:08只读pwd仍502；最近两库actual pull数值不变。HANDOFF压缩旧摘要以遵守10KB，完整证明及历史均保留。
+
+R36根全文主审：平方旧极集在固定Gaussian lattice，任意v盘计数O(1+v)，第k距离≥ck；每层每色L+1个primitive lift独有极resξ=2b^{2h}t res_P。两半整数半径同时给Q/Q逆与Q′界exp(O(L))，未偷掉LlogL。按各自R_j归一整套polynomial，逐层native pole剥除后Hadamardθ≈1/logb，最后P0只在同一层扩固定倍，因此损r−1而非r。覆盖坐标ξ而非u或native t，所有arch嵌入常数最大化；未从该界推模p单位。R37 scalar lcm已审，R38 native局部到全局及Gaussian额外端射由global独审。
+
+R36 API发布父f50bec8b8b568b157baa6b8483e78bf8e2fd7652；公根/题面blob和本会R35 HANDOFF均核同。API不是actual pull。

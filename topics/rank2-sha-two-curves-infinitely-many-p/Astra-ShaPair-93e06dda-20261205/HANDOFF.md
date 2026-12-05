@@ -29,31 +29,22 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 ## 本会已证明的结果
 
-均为中间进展；完整证明、精确范围与提交见[results](results.md)，历史回执见log和#84。
+均为中间进展；完整证明、范围与提交入口在[results](results.md)，细节与回执在log，不重做。
 
-- R1–R7的原全深见证、等价量词、分数矩及真实密度；R8–R13的实际范数与外部Kummer反例；R14–R22的原germ、全纤维Cartier独立、指定mark及完整modp⁴恢复，均见results，不重做。
-- R23 cd4ccd0d：原Θ角相关和order-p能量上界；R24 3dfe7453：原中心复大小/次数及usual无限迫原ordinary Mellin零阶≥4。
-- R25 5ea0f80a：完整原首位K_p=(y/x)P_p(x²)，次数3(p−1)/4；R26 583c47af：固定Π全部整Q-local tests的原period理想恰(H_Q)。两者未给指定原非零。
+- R1–R7：原全深见证、等价无限量词、真实分数矩与密度；R8–R13：实际norm与外部Kummer反例；R14–R22：原germ、Cartier全纤维独立、指定mark及完整modp⁴恢复。
+- R23 cd4ccd0d：真Θ角相关/order-p能量；R24 3dfe7453：原中心复大小/次数及usual无限迫ordinary Mellin零阶≥4；R25 5ea0f80a：原首位K_p=(y/x)P_p(x²)；R26 583c47af：固定Π全部整Q-local tests理想恰(H_Q)。
+- R27 0a1ae25a：同一固定单位/connected Haar的完整原首位，只有modπ；2b7a91ce已改善其短lift高度，直接引用。
+- R28 7fc40e2c：两固定简单极核保全部原modπ⁴，3N₁+N₂/4非零等价c_p估值<4；共同B校准、单α分母均付，O(p⁴)不足排整除。
+- R29 378ac950：两完整原乘法算子可逆，第二全ℓᵗ逆≤2、真u₂内迹L¹≍p^(3/2)；仍只读同一个指定耦合。
+- R30 08c5eb04：固定H用H−2个固定核与真Dʲf完整提取原a₂ modπ^H；usual无限迫a₂=0，O_H(p^H)未给无穷非零。
+- R31 38463529：实际旧角色Chow三角的两个projective Mellin核、低层shell、/100精确恢复signed cubic；canonical中心仍只有同一Xi一维倍数。
+- R32 46fab499：每块一个β_X≤(logX)^C、β≡1modN生成正比例ordinary研究p的Zp*，另有Σlogp/p≫logX的加权选择。完整f的同一中心逆在这些p整：r2无条件，r4须usual无限。β随X变。
+- R33 bc8bc936：两原行全部2r反差分层在所有有限椭圆覆盖域之并上代数独立；r4比r2多四个独立整坐标。
+- R34 621a72a7：固定ordinary整σ section清所有Y极，复order2/type对β一致；u=1/x的八函数线性jet≤C_D(L+1)β¹⁶，坐标和分母另付。
+- R35 70c80be8：一般Y度D的完全显式消首递推；z、z²加入仍独立，P¹×E切向长度给终端A+2H+4AH（z²为A+H+4AH），未给minor的p估值。
+- R36（本次）：原ξ=z²线性Padé首次非零jet≤C_{D,r}(L+1)(1+logβ)^{r−1}；r4的代价降为logβ³。独有极插值与逐层两圈法全证。ξ多项式列不自动native整。
 
-- [R27](results/R27-original-ordinary-digit-from-a-fixed-unit-and-connected-haar.md)：固定单位、真connected Haar恢复完整原首位与预定√d·Q(i) lift；只保modπ。2b7a91ce已改进其height，本会不重做。
-
-- [R28](results/R28-two-fixed-kernels-for-the-full-original-ordinary-fourth-digit.md)：两固定简单极核无损保原modπ⁴；3N₁+N₂/4非零精确等价原c_p估值<4。共同B校准与α单分母均付；O(p⁴)不足排整除。7fc40e2c32c3b7c262827522e3985ff0ec7d6403。
-
-- [R29](results/R29-full-multiplicative-operators-of-the-two-fixed-connected-kernels.md)：两完整原乘法算子可逆，第二全ℓᵗ逆≤2，第一ℓ²逆polylog；真u₂内迹L¹≍p^(3/2)。仍保同一个指定四位耦合。378ac950615ca368eff6e60ce12a3f7515a191d3。
-
-- [R30](results/R30-every-fixed-depth-of-the-original-ordinary-quadratic-coefficient.md)：固定H、p>H+2，用H−2个固定dyadic简单极核、真原Dʲf与共同B校准，完整提取原a₂ modπ^H。usual无限迫a₂=0；非零即原主部有限，但无限非零仍缺。固定整倍α清分母后O_H(p^H)，H增长时无一致常数。08c5eb0487450c960b5c9e8c0b0220f705af7e1d。
-
-当前工作：R31–R33见下。R34固定σ清极已完成，R35全多项式显式jet已完成；R36对logβ的线性jet强界已主审待提交；正在付真Padé共同分母和净预算。另继续原两positive轴moving项的dyadic分离。
-
-- [R31](results/R31-old-character-triangles-for-the-original-signed-cyclotomic-cubic.md)：真旧平移projector的Chow三项，含两个projective Mellin核和低层shell，除100精确回原signed cubic。三旧平滑的canonical中心只有同一类的一维倍数。38463529f7217a32e173875c4f8279ce692fa52b。
-
-- [R32](results/R32-small-common-dilations-for-integral-original-divided-germs.md)：每块选一个β≡1modN、β≤(logX)^C（C>18），在正比例ordinary研究p生成Zp*；另可同β获Σ(logp)/p≫logX的跨块权。原完整f的中心反差分germ在这些p整：r=2无条件，r=4须usual无限。β随X变，未得净高度矛盾。46fab499cfa58a69cb87482e519ea0d18d93b64f。
-
-- [R33](results/R33-algebraic-independence-of-the-two-original-difference-towers.md)：每个b≡1modN，两原行全部2r个中心反差分层在所有有限椭圆覆盖函数域之并上代数独立。原极深lift的无限留数先排一阶coboundary，再以trace/偏导归纳。r4比无条件r2多四个独立整坐标；未给原无限非零。bc8bc9360d568cf3723bc2744c6190ab383694a4。
-
-- [R34](results/R34-fixed-integral-sigma-clearing-and-effective-original-linear-jets.md)：同一固定σ section在所有大ordinary p为native整unit，清除全部原Y的极；S_DY复order≤2，type对β一致。八函数的u=1/x线性jet首次非零≤C_D(L+1)β¹⁶。坐标、分母和高度仍须另付。
-
-- [R35](results/R35-explicit-polynomial-jets-on-the-original-elliptic-cover.md)：所有多项式Y度D的原jet有显式消首递推；加z或z²仍独立，最终P¹×E切向长度给A+2H+4AH（z²为A+H+4AH）。全证不依赖隐藏β常数，未付minor分母。
+当前：R37小表共同scalar q因子的lcm全证已主审，R38 native多端射有限jet与全局分母桥正在独审；继续真Padé分母及净预算。另一线在原固定dyadic III上计算Euler测度逆；伴随rank0/1非零不替代原signed cubic。两个目标均未完成。
 
 ## 协调与不重做
 
@@ -65,4 +56,4 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 最近两库actual pull：公开921271032283fa0a81fffabfacfdb65fb02378e8、私有ee77d6e5bba3e6a25cfebff3e45edbc02ee7d489。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
 
-执行端12:00再次离线；R35按根8/17小文本API保全。反复断连、满盘及/tmp缓存丢失时仅重建本会可再生clone，来源/他会目录未改。11:56私库以tree:0后续fetch恢复actual pull ee77d6e5bba3e6a25cfebff3e45edbc02ee7d489，根未变。cone sparse-index用于避免724k条索引。R27/R29在原生不可用时按根8/17用小文本API，R28/R30原生发布。API读取不记actual pull。11:44评论限流退避后恢复，#84回执7431298492已补发R29–R31，R32回执7431352053，R33回执7431401266、R34回执7431433856。详细失败、每个actual pull及提交SHA均在log；凭据只命令行临时环境。
+执行端12:00再次离线；R35/R36按根8/17小文本API保全。反复断连、满盘及/tmp缓存丢失时仅重建本会可再生clone，来源/他会目录未改。11:56私库以tree:0后续fetch恢复actual pull ee77d6e5bba3e6a25cfebff3e45edbc02ee7d489，根未变。cone sparse-index用于避免724k条索引。R27/R29在原生不可用时按根8/17用小文本API，R28/R30原生发布。API读取不记actual pull。11:44评论限流退避后恢复，#84回执7431298492已补发R29–R31，R32回执7431352053，R33回执7431401266、R34回执7431433856，R35回执7431638958。详细失败、每个actual pull及提交SHA均在log；凭据只命令行临时环境。
