@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [The true lowest contracted disk point and two folded center bridges](results/R939-the-lowest-point-of-every-contracted-widening-disk-is-on-a-material-mirror-but-the-first-two-center-bridges-fold-at-their-physical-joints.md) The whole hard disk admits a certified center cutoff. Two grids detect actual focal and both signed ball failures at the original grafts.
+
 - **数值及连续坐标证** [Six new steps against an actual frozen frame and exact Bernstein restriction of the global chart](notes/2026-12-05-47495880507-six-actual-uniform-tensor-steps-at-one-frozen-physical-frame-and-a-refined-global-chart-certificate.md)：换到一个真实midG后，同G六取 .567663→.440689；34,020新/6,804复用scalar响应、72forward。原图不改而det证 .000149→.477117，末全τ>.359453；两独网.460596/.480724，r.736采球负，连续物理管与固定g ppm精化仍开。
 
 - [修后显式闭球的严格端径、材料幅与近点路径](results/R939-the-corrected-spindle-sphere-retains-certified-endpoint-motion-and-every-close-pair-on-nineteen-meshes-has-a-short-material-path.md)。无管前件的同末 $D_0<7.127096816$、Hausdorff 商距 $>.659034848$、材料商距 $>2.288903163$；全时间正材料图。19网近路仍非全管证。
