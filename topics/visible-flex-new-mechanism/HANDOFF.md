@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 03:07:26 UTC / f0226d1164b9ca13cc0b05357c348d8a166b3972**。
 私库最近实际终端 pull 为 **2026-12-05 03:07:26 UTC / 00ae845a2ff17e8d0b63470edc7d58504beada00**；QUEUE本会话/2026-12-02进行中。
-[Native87实际回执](notes/2026-12-05-native87-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)a850c551/c78e43bb，attempt37/J145519358039；push921b297a，工件15912137204。实际heads三README同、QUEUE本行同。**下一03:30，绝限04:07:26 UTC，rerun145519358039；保上两句自动接口。**
+[Native87实际回执](notes/2026-12-05-native87-real-terminal-pulls-and-the-unchanged-public-and-private-rules.md)a850c551/c78e43bb，attempt37/J145519358039；push921b297a，工件15912137204。实际heads三README同、QUEUE本行同。**Native88已于03:25:19请求，J145526283727排队；实际pull尚未发生，绝限04:07:26 UTC。保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF立即真实pull--rebase重推。
 无电脑，根§8小UTF8 API；科学仅公开Actions/数组仅工件。H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久GLOBAL/GAPS、exact真大肩、cap真wide体；断则followup。旧3430未导anchor损失保留。
 
@@ -32,7 +32,7 @@
 
 **分散Bishop弯平面真族**a1.005/R2.04/Θ2.14，k固定，β(s,t)变；I=H²ds²+a²(dθ+β_sds)²。整τ法盘证明已主审，原圆截族reach≥1、D0<7.03、末chord>8.2248287，δmat>2.636914、δE>.5974；最新正式609d7872/9b1760f4，首审2e059686/dbaa05b6，端严读47469337657。ONE中点g整M×τ误<.321（有限.320151）。纯圆族面积/K可同但∫|∇K|²变，仅排精确同圆管，不直接排1ppm。
 
-**47470446835**真ambient四斜波/3时相+穿极角钟/径标，8新LP40幅4取，两布局同g .255697/.255950、κ1.074185/1.073935、有限球负；agent整τ预算r>.78465/D0<7.46712/δmat>2.25037/δE>.08406，宏幅余仅.01024。不能把母体reach1直接套新空间。现47471227516七波八步运行；另真实加宽k过渡e=.04–.06避原.0002窄锋的二导代价，之后按非圆真纬长/真弧均剪切登记，继续读全张量而非只改标。GLOBAL/GAPS永久继续。
+**47470446835**真ambient四斜波/3时相+穿极角钟/径标，8新LP40幅4取，两布局同g .255697/.255950、κ1.074185/1.073935、有限球负；agent整τ预算r>.78465/D0<7.46712/δmat>2.25037/δE>.08406，宏幅余仅.01024。不能把母体reach1直接套新空间。现47471227516七波八步运行；另真实加宽k过渡e=.04–.06避原.0002窄锋的二导代价，之后按非圆真纬长/真弧均剪切登记，继续读全张量而非只改标。GLOBAL/GAPS永久继续。新完整g单位切兼容证29390460/ba86b846（R939 closed-unit-tangent-evolution）：固定a/S/L，w=Iu r/L给全部Gram精确误(|A|+√(A²+4B²))/2，A=2T·w+|w|²/B=e·w；ε门等价B²+ε|A|≤ε²，含真实另一口中心闭合，独审通过，不供缺失全族/管。
 
 ## C. exact：大肩全体与一容量严格工具
 
