@@ -1,0 +1,138 @@
+name: Solve two material maps and an actual normal field on the complete midpoint-anchored spindle
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-true-normal-spindle-bundle-and-two-moving-material-coordinates-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/registered-restored-spindle-two-positive-material-maps-and-normal-bundle-at-the-unchanged-physical-midpoint-20261205.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/registered-restored-spindle-two-positive-material-maps-and-normal-bundle-at-the-unchanged-physical-midpoint-20261205.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_couple_two_material_coordinates_to_normal_displacements_of_the_actual_capped_spindle_with_one_unchanged_induced_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r939_apply_full_tensor_regularization_and_a_centred_bundle_to_both_labels_and_three_world_coordinates_of_the_explicit_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_stabilize_the_five_true_spindle_strain_components_with_all_metric_entries_and_an_extremal_bundle.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_a_partition_of_local_cartesian_affine_fields_on_the_actual_midpoint_anchored_spindle_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_both_exact_spindle_cap_shapes_and_poses_together_with_spatial_stretch_fields_on_the_retained_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_form_all_five_integrable_strain_components_and_separate_extremal_bands_on_the_explicit_spindle_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_the_two_labels_and_all_three_world_components_together_on_the_curvature_repaired_spindle_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_the_true_offgrid_principal_bending_and_both_angular_and_radial_labels_of_the_complete_explicit_spindle_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_and_compose_two_positive_native_material_coordinates_on_the_exact_two_cap_spindle_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r939_evaluate_the_explicit_spindle_movie_at_paired_material_coordinates_and_move_its_true_principal_bending_peaks.py
+            /topics/visible-flex-new-mechanism/scripts/r939_read_an_explicit_whole_spindle_movie_on_three_independent_meshes_and_check_every_recovered_spatial_derivative.py
+            /topics/visible-flex-new-mechanism/scripts/r939_rebuild_a_single_twice_differentiable_spindle_movie_from_radial_acceleration_primitives_and_two_analytic_polar_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r939_refine_all_registered_spindle_spheres_against_their_frozen_midpoint_with_finite_strain_cones_and_opposite_rolling_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_the_full_symmetric_strain_of_the_frozen_spindle_sphere_and_separate_both_finite_metric_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r939_read_the_opposite_rolling_ball_pairs_and_their_finite_spatial_directions_on_a_complete_registered_spindle_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_project_all_saved_spindle_frames_at_the_frozen_midpoint_and_evaluate_separate_pole_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r939_project_the_true_rotated_differentials_of_a_thick_spindle_movie_onto_integrable_cartesian_sphere_changes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_choose_a_true_induced_reference_and_couple_both_cartesian_frames_on_the_complete_two_pole_sphere_family.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_a_real_reference_frame_and_all_other_spindle_sphere_frames_with_one_integrable_spatial_field.py
+            /topics/visible-flex-new-mechanism/scripts/r939_move_both_material_coordinates_and_the_actual_spindle_sphere_after_selecting_one_tensor_from_all_registered_times.py
+            /topics/visible-flex-new-mechanism/scripts/r939_fit_one_positive_full_material_tensor_to_every_time_of_an_already_registered_moving_sphere_by_finite_loewner_inequalities.py
+            /topics/visible-flex-new-mechanism/scripts/r939_jointly_move_the_actual_pole_chord_and_the_two_material_labels_after_restoring_full_polar_arclength_and_reference_grid_consistency.py
+            /topics/visible-flex-new-mechanism/scripts/r938_distribute_the_true_bishop_bend_through_both_arms_and_move_nonround_sections_on_the_entire_sphere_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r938_deform_bent_spheres_with_a_fixed_polar_metric_area_and_distance_and_a_balanced_positive_gauss_measure.py
+            /topics/visible-flex-new-mechanism/scripts/r938_roll_two_rigid_capped_elbows_about_their_common_axis_and_measure_the_entire_connecting_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_both_true_spines_and_noncircular_sections_while_preserving_the_entire_material_latitude_length_at_every_time.py
+            /topics/visible-flex-new-mechanism/scripts/r939_integrate_two_finite_rotations_of_every_latitude_tangent_and_change_the_six_spatial_frame_velocities_of_the_entire_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_reduce_all_center_velocities_of_a_family_of_true_material_latitudes_to_three_scalar_unknowns.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_the_mean_free_center_velocities_of_the_nonplanar_material_latitudes_and_integrate_the_actual_enclosed_volumes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_continue_both_exact_nonround_polar_disks_through_every_moving_latitude_of_a_closed_spatial_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r939_optimize_the_complete_two_spindle_cap_sphere_with_a_single_metric_and_two_fully_registered_angular_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r939_register_the_true_two_spindle_world_by_one_fixed_polar_arclength_gauge_before_spatial_metric_installation.py
+            /topics/visible-flex-new-mechanism/scripts/r939_select_and_move_true_spatial_tangent_frames_against_a_single_fixed_metric_on_the_entire_two_cap_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_install_a_full_target_metric_with_compact_spatial_affine_maps_and_transfer_the_true_surface_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r939_recover_a_single_tensor_and_both_true_material_derivatives_from_all_nine_world_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r939_define_one_periodic_positive_material_tensor_and_compose_two_capped_positive_labels_on_the_moving_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_change_the_full_arm_pose_at_fixed_pole_distance_and_fit_the_true_metric_after_two_material_coordinate_changes.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_the_actual_bishop_front_and_audit_every_original_material_tensor_before_continuing_the_two_pole_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r939_repair_ordered_ball_contacts_by_independent_finite_polar_rotations_and_all_three_cartesian_bridge_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r939_transfer_a_dyadic_three_dimensional_diameter_and_two_marked_endpoint_bounds_from_an_anchored_polar_triangle_net.py
+            /topics/visible-flex-new-mechanism/scripts/r939_restore_all_four_physical_tangent_layers_and_bound_the_rigid_registration_of_their_actual_endpoint_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r939_solve_one_global_integrable_height_while_moving_both_real_poles_and_preserving_their_exact_spherical_disks.py
+            /topics/visible-flex-new-mechanism/scripts/r939_certify_the_two_orthogonal_marked_endpoint_fits_on_the_archived_spindle_sphere_vertex_clouds.py
+            /topics/visible-flex-new-mechanism/computations/registered-restored-spindle-two-positive-material-maps-and-normal-bundle-at-the-unchanged-physical-midpoint-20261205.json
+            /topics/visible-flex-new-mechanism/computations/registered-disjoint-spatial-tangent-frame-installations-on-the-complete-two-spindle-sphere-20261205.json
+      - name: Restore the completed two-pole charts and original worlds without solving their coordinate equations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15922350606/zip > input.zip
+          echo '86e2f2a1b2fecd9753ddb1069eca715d50587bd906099821aa185522f4fca24e  input.zip' | sha256sum -c -
+          unzip -q input.zip movie-0.npz summary.json -d input
+          echo 'b4168ba65d817fee31b8c3bc5f3e5c57caf465bb61597c1cf42ad71e7808ca06  input/summary.json' | sha256sum -c -
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15923618777/zip > retained.zip
+          echo '58c24333f885c026db8aca97f4c0cb44e178aa97f1ca104a8eae66b44b770467  retained.zip' | sha256sum -c -
+          unzip -q retained.zip family-0-controls.npz summary.json -d new
+          echo '9c781175ef7b933489a0aebcb9ef9cf364266b3d34a9dceefa3cecc0d958e8b8  new/summary.json' | sha256sum -c -
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15922961998/zip > repaired.zip
+          echo 'f40d322328d75a77eb00558091c3f6112f301adc5539356a2a954742364bfb66  repaired.zip' | sha256sum -c -
+          unzip -q repaired.zip used-labels.npz normal-fields.npz -d repaired
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15924280231/zip > five.zip
+          echo 'b4e04393b3d0be92ed0dda1b64522518ac0a77995fb6732b2fee49fa78488552  five.zip' | sha256sum -c -
+          unzip -q five.zip used-1.npz -d retained
+          gh api repos/${GITHUB_REPOSITORY}/actions/artifacts/15924304181/zip > partitions.zip
+          echo '343131fb9cd776e0d22d3ac318c01a2608e8cad1b42f258bb2d8b1945d5b26f3  partitions.zip' | sha256sum -c -
+          unzip -q partitions.zip 'used-?.npz' 'final-six-*.npz' summary.json -d part
+          echo '611036d87d0a9db180e7323779125332b9d412cd2a93050184ef12127980e9a9  part/summary.json' | sha256sum -c -
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Fit the new spatial normal splines and two material coordinates against the complete true midpoint
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=root/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          for k,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              src=(root/k).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest()==sha,k
+              compile(src,k,'exec')
+          script=root/c['source_script'];out=Path('result');out.mkdir()
+          sys.argv=[str(script),str(cfg),str(out)]
+          sys.path.insert(0,str(script.parent));t=time.perf_counter_ns()
+          rec=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],trigger=os.environ['GITHUB_SHA'],
+              source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest())
+          try:
+              runpy.run_path(str(script),run_name='__main__');rec['status']='complete'
+          except BaseException as err:
+              rec.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-t
+              f=out/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();rec.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('SPINDLE_CAP_POSE_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-normal-spindle-spline-and-two-material-coordinates-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
