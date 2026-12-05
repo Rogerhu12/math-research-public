@@ -58,6 +58,23 @@ def all_fields(y,base,W,ts):
     return np.stack([rows(y,base,W,t)[1] for t in ts])
 
 
+def tip_volume(factors,t,poses,theta_max=.05):
+    """Close both omitted pole disks in the same physical poses with outward orientation."""
+    nodes,weights=np.polynomial.legendre.leggauss(8)
+    theta=theta_max*(nodes+1)/2;weights=theta_max*weights/2
+    S=b.A/b.el.CAP_RAD;u=TAU*np.arange(49)[None,:]/49
+    total=0.
+    for i,side in enumerate([-1,1]):
+        h=(1-t)*factors[i,0]+t*factors[i,1];yaw=factors[i,2]
+        j=new.caps.cap_six(S,h,0.,theta[:,None],u-yaw)
+        j[...,2]*=side
+        ang=np.array([[np.cos(yaw),-np.sin(yaw),0],[np.sin(yaw),np.cos(yaw),0],[0,0,1]])
+        O=poses[i,:3,:3]@ang
+        X=j[0]@O.T+poses[i,:3,3]
+        flux=side*np.cross(-S*j[1]@O.T,j[2]@O.T)
+        total+=TAU*np.dot(weights,np.sum(X*flux,axis=-1).mean(axis=1))/3
+    return float(total)
+
 def verify(y,base,W,ts,dh,diam_floor):
     z,fac,gauge=parameters(y,base)
     Is=[];states=[];ar=[];vol=[];poses=[];kmax=0.;hard=0.;den=9.;iu=0.;iv=0.
@@ -88,8 +105,7 @@ def verify(y,base,W,ts,dh,diam_floor):
         ar.append(float(area))
         integrand=np.sum(X*n,axis=-1)*dens/3
         vr=TAU*np.trapezoid(integrand.mean(axis=1),W.s)
-        # The printed volume is for the truncated physical shell. Analytic tip corrections are separate.
-        vol.append(float(vr))
+        vol.append(float(vr)+tip_volume(fac,t,ep))
     I=np.stack(Is);_,eig,_=b.comparison(I)
     pts0=poses[0][0];hull=ConvexHull(pts0);diam=float(pdist(pts0[hull.vertices]).max())
     ref=max(diam_floor,diam);rad=ref/10;worst=[-np.inf,-np.inf];where=[None,None]
@@ -109,7 +125,7 @@ def verify(y,base,W,ts,dh,diam_floor):
     return dict(g=float(np.max(abs(eig-1))),minimum_eigenvalue=float(eig.min()),cap_error=hard,
                 curvature=kmax,ordered_balls=worst,pairs=where,D0_sample=diam,D_ball_test=ref,
                 marks=float(marked),pole_chords=[float(x) for x in chord],areas=ar,
-                tip_truncated_volumes=vol,area_span=float(np.ptp(ar)/np.mean(ar)),minimum_angular_ratio=den,
+                signed_volumes=vol,area_span=float(np.ptp(ar)/np.mean(ar)),minimum_angular_ratio=den,
                 true_length_numerical_error=iu,angular_inverse_error=iv,factors=fac.tolist(),gauge=float(gauge))
 
 
