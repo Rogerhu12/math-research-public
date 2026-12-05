@@ -57,3 +57,8 @@ $$
  \langle(C[Q_*]-C_*)\cos(2\theta)\rangle>.0000667763041 .
 $$
 The [scalar checker](weak-fees.mjs) performs this arithmetic on the selected root pressure coefficient. At the time of source publication the complete set of 512 radial bands, 120 root cells and 2,607 annular segments was still being validated. The stated lower bound depends on those checks. A change of sign against the original endpoint would fix one independent circular moment along the path. Equality of every circular moment is still required at a single parameter before the seam closes.
+
+
+## Improved transfer on the fixed interior annulus
+
+[R414](../../results/R414-interior-energy-transfer-of-the-full-weak-circular-response.md) bounds the normalized second-moment difference for the two genuine fixed-metric disks by $232\,\operatorname{osc}(Q_{384}-Q_*)$. Its interval $[.18,.43]$ lies inside the altered disk's regular Gaussian core and has $K>1.97346$. With the family's certified shape bound, this gives a transfer cost below $.00000423077288$ (allowing equality at the product of the published rounded bounds). The pressure and donor terms of the selected trial calculation are unchanged. Replacing its spherical transfer fee by this independently proved interior bound increases the conditional true endpoint lower sign margin to $.0001839234473$. The selector uses Node 24.22.3 to reproduce the two declared trial files. A first public run on the runner's Node 22.23.5 stopped at the root hash check before any signed comparison.
