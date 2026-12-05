@@ -35,6 +35,8 @@
 
 ## 历史索引
 
+- [The first free Cauchy strip and four two-ended physical annuli](notes/2026-12-05-crossing-the-ring-23-material-interface-and-solving-both-physical-rims-with-a-moving-initial-reference.md) The original material changes curvature sign within .0025 of ring 23. Twenty spatial steps and one changed common initial embedding have independent metric, curvature and ordered-ball returns.
+
 - [The eleven-parameter cap on the tapered full shoulder and twelve actual finite bridge fields](notes/2026-12-05-first-physical-velocities-and-discrete-hard-edge-chains-on-the-fully-tapered-native-shoulder.md) The new hardware passes 17,280 sampled material chains. The free bridge still violates both the metric and curvature bounds at amplitude 1/64.
 
 - [Finite-tolerance propagation of hard chord directions through free material points](results/R939-discrete-turns-propagate-the-directions-of-two-hard-chords-through-an-arbitrary-material-chain-at-finite-metric-tolerance.md) A four-corner length bound propagates both terminal directions through an arbitrary initial material chain.
