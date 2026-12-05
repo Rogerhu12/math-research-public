@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[47549407570的两真扩大球帽](notes/2026-12-05-47549407570-two-larger-exact-spindle-disks-meet-the-new-initial-diameter-budget-but-their-connecting-sleeves-bend-too-sharply.md)在新初体的两个完整材帽上精确同g，初D仍<7.15645、两极同末位移保留。4新实体中选(.68,.70)，两次真步把五网最大相对谱误.321967降至.313560，最大κ4.86694、两球+.10606。自由接带仍失败；下个全族可改变两侧第二基本形式的混项。
+
 [47547453568整三维Darboux弱矩阵与真实空间步](notes/2026-12-05-47547453568-the-full-weak-darboux-matrix-and-two-cartesian-updates-lower-all-five-spindle-metric-peaks.md)同时推进同一初g五网谱峰 .200071→.197814→.196602，原初面矩阵求积误 .00490–.01553，不能充连续证。最大曲率1.880119与.716两球穿入 .025598仍不足。下一改变初体及全时两个实际极盘的开口/接袖，再以新的真初g独立读取与求解。
 
 [47546445343的高度及两个水平位置](notes/2026-12-05-47546445343-a-signed-darboux-height-and-two-integrable-horizontal-coordinates-lower-the-metric-error-on-each-spindle-layout.md)复用3个已存正规解，再解6组，21实幅中收1。相同初g五网峰 .199326/.199228/.199609/.199622/.200071，最高曲率1.880168、.716异向球仍穿 .026310。下一在该五末场上对所有空间轴弱Darboux矩阵联立，以真初态及两套异网量化求积偏差。
