@@ -1,0 +1,8 @@
+{
+  "source_commit": "50ff955237b40c45be318b66e4f4683d66222896",
+  "retained_current_manifest": "results/runs/47522775808/extension-1-a60-existing-minimum-original-chord-geometric-rank-and-source-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2050,
+  "tracked_directory_before_bytes": 199752472,
+  "registry_sha256": "8706b5569f1b86a5e3b41d903fb75521f1f45b0f08b6ec73cee4e632eb8781e8"
+}
