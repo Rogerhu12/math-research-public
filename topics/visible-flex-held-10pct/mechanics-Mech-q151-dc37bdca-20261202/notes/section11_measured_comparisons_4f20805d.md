@@ -68,3 +68,18 @@ H150 的 .4/.6/.8 mm 和 D150 的 .6 mm 各自有45°双零谐波场。旋转同
 | D150 | 0.6 | 1.4610436436 | 1.4610436438 | 6.764091 | — |
 
 薄壁两场的零幅径向刚度仍为正。各自45°的直接径向反力及经线性放松估算的余力均很小，严格零与微小正幅仍在本次分辨量内。表中五个厚度的斜率描述这个局部响应。[H150/.1双源切线](../results/source_receipts/H010_actual_outgoing45_zero_face_and_positive_phase_section_4f20805d.json) · [H150/.2双源切线](../results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/boundary_event.json) · [其余四场的放松刚度](../results/source_receipts/four_actual_zero_amplitude_faces_legacy_and_canonical_45deg_4f20805d.json)
+
+## 近零幅场与参考形B的距离
+
+两条控制环的径向二次谐波接近零时，其他形状自由度仍可运动。下表取六个45°实际场的G5固定双谐波读数。用自然形A的面积权重逐材料点与B比较，允许整体平移和正旋转。六个场中，配准前后的RMS之差均不超过1.13×10⁻¹⁴ mm。每行链接给出实际系数场身份、分项能量和配准定义。
+
+| 工况与实测来源 | 壁厚（mm） | 到B的RMS（µm） | RMS/壁厚 | 总能（mJ） | 弯能占比 | 本点总能对数斜率 | 相邻H150总能对数斜率 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [H150](../results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json) | 0.1 | 4.94164 | 4.942% | 0.2156482 | 99.3245% | 2.98649 | — |
+| [H150](../results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/boundary_event.json) | 0.2 | 11.31456 | 5.657% | 1.7029854 | 98.7567% | 2.97513 | 2.98131 |
+| [H150](../results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json) | 0.4 | 23.25233 | 5.813% | 13.3010276 | 97.6552% | 2.95310 | 2.96540 |
+| [H150](../results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/boundary_event.json) | 0.6 | 34.73179 | 5.789% | 43.8827677 | 96.7361% | 2.93472 | 2.94398 |
+| [H150](../results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/boundary_event.json) | 0.8 | 45.30187 | 5.663% | 101.9077919 | 96.1652% | 2.92330 | 2.92874 |
+| [D150](../results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/boundary_event.json) | 0.6 | 34.33895 | 5.723% | 43.3078047 | 96.3397% | 2.92679 | — |
+
+本点总能斜率由 $1+2E_b/E$ 计算。相邻斜率由两个实测能量的对数差除以壁厚对数差获得。若随厚度改换支路或出现跳变，跨越该段的差商不能解释为同一驻定场的导数。各零端场本身的弯能占比也不同于沿逃逸路径的鞍、井能量差与规定弯垒之比。
