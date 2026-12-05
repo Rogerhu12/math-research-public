@@ -1,6 +1,7 @@
 """Two genuinely varying isometric polar disks, with their changes carried into the complete moving bridge."""
 import numpy as np
 from scipy.integrate import cumulative_trapezoid
+from scipy.special import ellipeinc,ellipkinc
 
 import r938_construct_one_complete_positive_radius_height_graph_between_the_true_nonround_polar_disk_and_larger_shoulder as caps
 import r939_solve_the_mean_free_center_velocities_of_the_nonplanar_material_latitudes_and_integrate_the_actual_enclosed_volumes as center
@@ -44,6 +45,20 @@ def radial_product(fac,first,second,j):
     return np.array([a*x,b*x+a*s,a*u,c*x+2*b*s+a*ss,b*u+a*su,a*uu])
 
 
+def spindle_six(S,h,theta,u):
+    """Evaluate the real incomplete elliptic integral on either side of h=1."""
+    if h<=1:
+        return caps.cap_six(S,h,0.,theta,u)
+    # Reciprocal-parameter form keeps both quadrature functions inside their real domain.
+    a=caps.Jet(np.zeros_like(u)+theta,-1/S);v=caps.Jet(u,0,1)
+    ca,sa=a.cos(),a.sin();eta=(sa*v.cos()).asin();phi=(sa*v.sin()/ca).atan()/h
+    sn,cs=np.sin(eta.a[0]),np.cos(eta.a[0]);den=np.sqrt(1-h*h*sn*sn)
+    beta=np.arcsin(h*sn)
+    value=h*ellipeinc(beta,1/h**2)+(1/h-h)*ellipkinc(beta,1/h**2)
+    q=eta.chain(value,den,-h*h*sn*cs/den)
+    return np.stack([(S*q).a,(S*h*eta.cos()*phi.sin()).a,(S*h*(eta.cos()*phi.cos()-1.)).a],axis=-1)
+
+
 def polar_difference(s,angles,side,h,yaw):
     # The old rounded receiver agrees with a sphere of radius S near the pole.
     # After the exact patch the source spherical angle levels off at 1.16; it never reaches pi/2.
@@ -67,7 +82,7 @@ def polar_difference(s,angles,side,h,yaw):
     md*=side/(2*width);mdd/=4*width**2
     aa=mix*fact;ab=md*fact+mix*first;ac=mdd*fact+2*md*first+mix*second
     u=angles[None,:]-yaw
-    j=caps.cap_six(S,h,0.,theta[:,None],u)-caps.cap_six(S,1.,0.,theta[:,None],u)
+    j=spindle_six(S,h,theta[:,None],u)-spindle_six(S,1.,theta[:,None],u)
     j[...,2]*=side
     R=np.array([[np.cos(yaw),-np.sin(yaw),0],[np.sin(yaw),np.cos(yaw),0],[0,0,1]])
     j=j@R.T
