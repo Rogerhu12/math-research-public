@@ -424,3 +424,5 @@
 - [475088 两组对调外镜弧长同时匹配，五张正截面实物完成联合更新](notes/2026-12-05-47508873271-both-crossed-physical-mirror-lengths-close-and-five-complete-spindle-worlds-retain-positive-height-and-bearing-through-five-joint-updates.md)。肩切在 .045，$S=1.49$，初末长度在两套持出网均相差不到 $7\times10^{-7}$，五次联合更新全取。直径、全曲率、实法球和相对共同度量仍超标。
 
 - [选中 $S=1.49$ 极帽可直接按物理高度切取真开领](results/R939-the-enlarged-round-receiver-and-its-moving-nonround-isometric-caps-preserve-both-hard-normal-orders-and-a-strict-diameter-budget.md)。全时物理扩帽的最大原点半径恰为极高，两序 .36 法球与真短肩严格分离；此结论允许直接在外表拟合完整支撑。
+
+- [475102 双镜真实换形后继续严格匹配两端，五张外表的直径、球和共同张量](notes/2026-12-05-47510244146-two-released-outer-meridians-match-at-smaller-diameter-and-five-complete-positive-surfaces-pass-the-sampled-ball-orders-as-their-metrics-move.md)。初径读数 3.55802，两网二十项有向球读数全负；$t=.75$ 的局部曲率和末态约 2.24 的度量误差仍未过。
