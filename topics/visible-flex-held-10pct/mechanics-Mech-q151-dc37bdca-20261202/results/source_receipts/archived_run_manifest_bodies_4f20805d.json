@@ -6221,6 +6221,14 @@
       "producer_script": "contact_639_remaining_first_return_readback_cache_4f20805d.py"
     },
     {
+      "path": "results/runs/47506555501/extension-1-contact-H080-fixed-sync-first-return-from-actual-5-chronological/run.json",
+      "bytes": 21120,
+      "sha256": "4b826441fe2f616a9402ac15c6a2a1dab5b6dbafe3619ce780a66c916b228556",
+      "git_blob": "347b20253c8af4e86330ebc9c31dc14798713f42",
+      "source_commit": "91922b104d9c562a75b1698210f2bf6a1c12a448",
+      "producer_script": "contact_639_remaining_first_return_readback_cache_4f20805d.py"
+    },
+    {
       "path": "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/run.json",
       "bytes": 7253,
       "sha256": "c7c4e4e745f05e1f5aa5c2597c07ae1b1527566e41beea1e63d5484504516fef",
