@@ -44,7 +44,8 @@ def window(z,lo,hi):
     return ramp((x-.009)/.36)*ramp((.991-x)/.36)
 
 def clamp(R,z,H,lo,hi,level):
-    shrink,width=level
+    shrink,width=level[:2]
+    if len(level)>2:H+=level[2]
     # Caller treats the two polar points directly; all bridge chart points have |z|<H.
     if (np.abs(z.a[0])>=H).any():raise ValueError('Point outside the open ball-height interval')
     rr=R*(1-shrink*window(z,lo,hi))
