@@ -137,3 +137,5 @@
 
 - [47517587202：同一个旋转能量原/对偶见证的两新求积](notes/2026-12-05-47517587202-two-new-quadrature-rules-preserve-the-gap-of-one-retained-rotational-energy-witness-without-resolving-any-system.md)（fc35aaaf）：0新系统、2129920新实际点；4/6阶比1.077001315/1.077001579，全部原场保存。有向积分仍缺，非连续严格排除；旧初体窄峰修复后不得搬用其值。
 - [Positive whole-section curvature changes from six horizontal support traces](results/R939-positive-changes-of-the-whole-horizontal-curvature-density-require-only-the-six-original-support-traces-and-have-a-direct-boundary-stress.md) give physical angular modes with a strictly positive curvature density, preserve the two donor collars, and supply their true derivative for both marked boundary energies.
+
+- [47519668879：复用R894/R890的三角场正质量/调和乘积实现](notes/2026-12-05-47519668879-the-existing-positive-mass-and-harmonic-product-tests-now-use-retained-annular-triangles-and-three-checked-metric-stresses.md)：两组非恒正张量上三类metric stress三尺度FD通过；共常数、真H(div)通量与Poisson伴随保留。只是新实现检查，0物面读，不重发旧定理；随后接新真实初体缓存。
