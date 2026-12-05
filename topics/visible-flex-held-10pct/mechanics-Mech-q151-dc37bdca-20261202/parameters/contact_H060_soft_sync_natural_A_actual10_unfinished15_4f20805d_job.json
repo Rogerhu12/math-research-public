@@ -1,0 +1,28 @@
+{
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+    "--registration-sha256",
+    "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H060_soft_sync_natural_A_actual10_unfinished15_resume_4f20805d.json",
+    "--resume-sha256",
+    "5888d262cf0b778c710bf8c9e09857d3e100bb43e46feb502ca48fbc1db2d33d"
+  ],
+  "name": "contact-H060-soft-sync-first-return-after-actual10-from-own15-iterate",
+  "script": "contact_H060_soft_sync_natural_A_first_return_4f20805d.py"
+}
