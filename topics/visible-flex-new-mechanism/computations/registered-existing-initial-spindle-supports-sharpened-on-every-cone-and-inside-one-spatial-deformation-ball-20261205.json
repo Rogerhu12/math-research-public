@@ -1,0 +1,22 @@
+{
+  "source_script": "scripts/r939_sharpen_the_initial_spindle_diameter_from_its_retained_directional_supports_and_certify_an_interior_region_for_large_spatial_changes.py",
+  "source_git_blob": "9cc11ee1fbd7b7c9dfc8f7b41dc1eb3c598386ca",
+  "dependency_blobs": {},
+  "source": 47502187220,
+  "artifact": 15924873874,
+  "artifact_sha256": "fc2b7261a47ed0b2e694baf1397737733c0a66108e852978c66d7f43aef599dc",
+  "later_initial_motion": [
+    ".002136725",
+    ".002451254",
+    ".000060003",
+    ".000500965"
+  ],
+  "motion_sources": [
+    47505094706,
+    47507312233,
+    47514795529,
+    47516713727
+  ],
+  "design_diameter": "7.15",
+  "scope": "Use the previously certified support of every point on the continuous original initial frame. Refine its complete spherical directional cover, transfer through the four nonzero subsequent initial moves, and certify a common spatial ball permitting a new initial deformation under a specified diameter ceiling."
+}
