@@ -348,3 +348,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R70：同一原截面在真实普通/超奇异盘的 Euler 积分及全有限jet成本
 
 [完整证明](results/R70-euler-primitives-on-the-actual-ordinary-and-supersingular-disks.md)。对固定代数参数 z 与原 Schwarz u(z)，$I_r=\sum_{n>0}h_nu^n/n^r$。大ordinary p的所有r≥1半径恰p^{-1/(p−1)}；大inert p的I₁半径恰p^{-1/[p(p+1)]}，r≥2又为p^{-1/(p+1)}。用真Morita–Lubin–Tate盘与absolute Hodge multiplier $I_0=\Phi_0 f$，保原四阶单位首项，首Φ₁/Φ₀壳非零留数均证。对同一global N-jet，I₁系数公共分母准确为(1/2)NlogN+O(N)，故超越且非G-function。ordinary成本对双bad仍存在，Euler积分不检测原principal Mellin阶；inert一次省费不足以推出主目标。Yu/Gross–Hopkins原刊scope及公式已核，global全文审。
+
+
+R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原usual local group为0，研究𝔭处有限平坦CM/Weil pairing把整Kummer像送到整单位，另一轴处已strict。故所有有限位 valuation≡0 modM，原类分解为unit与Cl(B)[M]的真实障碍；两者非零性均未自动得到。

@@ -51,7 +51,7 @@
 
 - R67同一交叉截面属固定 $\mathrm{AI}_K\tau_D$ Artin包；左右torus已分清，真左第n角色为 $\psi_{137}^{2n+1}\mathrm{Nm}^{-n}\tau_D^{-1}$，两原L因子含old处一致。R68用同一fixed selftwist和全split-place depletion消尽额外genus，原jet=2倍单一full toric period。原Mellin低阶仍缺；adjoint/Stark单位不能代替。
 
-- R69同一fixed B中的virtual-unit ξ_q及真CM children的diagonal Miller norm完整检测原global b_{q,n}，非M²次幂即usual有限；所有q可用，保R66地方阶。固定Q补篇用degree M的diagonal/baseline双norm比保全阶，相对支撑高度ĥ(Q)/M；非幂供给仍缺。
+- R69同一fixed B中的virtual-unit ξ_q及真CM children的diagonal Miller norm完整检测原global b_{q,n}，非M²次幂即usual有限；所有q可用，保R66地方阶。原ξ为everywhere virtual unit；固定Q补篇用degree M的diagonal/baseline双norm比保全阶，相对支撑高度ĥ(Q)/M；非幂供给仍缺。
 
 - R70真QM变形盘/Hodge multiplier给Euler I₁的inert radius p^{-1/[p(p+1)]}，ordinary仍p^{-1/(p−1)}；r≥2惯成本恢复。固定global jet分母½NlogN+O(N)已证，故该积分不替代原Mellin检测。
 
@@ -63,10 +63,10 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 ## 实际同步与规则
 
-13:01 UTC重建两库部分克隆。公库每推前pull --rebase并核双README；私库13:54首次pull signal9，确认无进程后清遗留锁、收根文件sparse-index重试，14:02已核真实pull成功，私根规则同。14:31终端再报HTTP502，改读新main并CAS；恢复即pull。API读取不记pull。
+13:01重建两库部分克隆；14:31再遇HTTP502，期间CAS不记pull。14:53终端恢复，14:54两库真实pull成功，双公README及私根均未变。磁盘14:55余408M，仅写本会；旧故障与重试见log。
 
-- public_read_commit: b2d7883160cdb16c8e64f6f67f0933d7e67bd92d
-- private_read_commit: e3dbe51453a977daa3d0a0894018a191cf6b630d
+- public_read_commit: 389376a018f39d218dcd9a7611a646b1c2a39f19
+- private_read_commit: 390dcdc2733d5a16e73f0f016a21c89729ce0da5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

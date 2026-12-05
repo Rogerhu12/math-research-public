@@ -79,3 +79,8 @@ literature 稿09329d全文经 root/global 独核。固定双层étale torsion �
 ### R70 原真实盘与有限jet（2026-12-05 14:48 UTC）
 
 original稿2a8a3d、global独审；root复核真Hodge scalar、Newton边、非零留数、参数改变与同一N-jet分母。直接读Yu §11 Prop8/9、§13 Example1及Gross–Hopkins §1.1，逐项核首Newton长度p+1、p(p+1)。更正稿内R66误指：此处用R65 disc6 arithmetic-Schwarz/Igusa supplement，绝非R66 disc622 BP曲线。普通Euler极点由同一四阶单位首项必然出现；未声称主Mellin NV。AKS新增检索完整归旧421b/4ec文献记录，不重做。
+
+
+### 终端恢复、真实同步与 R69 整单位（2026-12-05 14:55 UTC）
+
+14:53 native恢复，14:54两库ff-only真实pull完成；公3f189e83f79fb2505815db1de4ce055b0e1e0f04，私390dcdc2733d5a16e73f0f016a21c89729ce0da5，三README blob均同。当前磁盘408M，未删他人文件。global补核R69 everywhere virtual-unit strengthening：旧处p-completion=0、𝔭处connected finite-flat Kummer/Weil pairing给整单位、对侧strict，证明已补；unit/class分量NV仍缺。恢复后改回native commit/pull --rebase/push流程。
