@@ -23,10 +23,7 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 完整证明和提交见 results.md；以下全部为中间进展。
 
 - R1 e1b840d4、R2 4f8ee8d9：全部奇p、全深原Cq非零兑现usual有限；失败迫原阶的0<α<1分数矩有界。真正水平非零及矩下界未证。
-- R3–R16：原219全部Gaussian/四平方/CM乘积、固定Borcherds输入和真实Hecke范数、方向分母与原Petersson首留数均已付。R12的大高度方向lift非R7全CM范数；单项非零不代全乘积，完整指定标量的横向非零仍缺。
-- R17–R23：原Q√−30003属周期、全Hurwitz/carry修正、真实Hilbert torus及精确Waldspurger比均已付；两study嵌入只读一个对称约束，实际最低valuation未证。
-- R24–R29：真stabilizer投影非零仍可能落不可见二维空间；R25原Robert整数lifts高度下界不控制局部深度；原辅助双轴、共同局部格、theta变形及全squarefree二次初项已付，所有单Q失败时无新seed。
-- R30–R33：原全Farey/Eis及Fricke迹精确为−Θ_f(χ)f，坏旧系数齐全；一般Hecke级数归Merel。R31仅去dyadic额外限制，单Q全深平方归旧371 R31。全部R1–33证明、提交和边界在results.md及对应文件保留。
+- R3–R33：已付原219的固定Borcherds/Hecke对象、全部Gaussian与CM乘积、原Hilbert torus/属周期、全辅助二次初项、共同局部格及固定旧级全Farey/Eisenstein迹；一般Hecke级数归Merel，单Q全深平方归旧371 R31。完整证明、提交和逐项边界保留在results.md。局部/单轨/特征零非零不能代替完整原量的横向非零。
 
 - R34 a6c3d973：由#85 R14真差分式，在各循环零均值空间只除单位，若干小素数生成G后精确重构L−全局均值，不损失一位；原二位判据只需真Z_b modπ²。Pollack给逐p O(p^(5/16)logp)、整区间O(X^(15/32))的短行源分母度/高，绝不把这界移到完整输出。
 
@@ -49,6 +46,8 @@ Frei–Tinková已刊Mathematika（2026-11-26，DOI10.1112/mtk.70142），R12/14
 
 - R43 392ed0a8：惰p上四个真高坐标a=3/7/11/15以整插值恢复原h_p modp⁴；同一四行的两曲det经固定h₃归一为非零有理数，基线v≥5、双坏v≥7。全窗口坐标整性、高anchor单位和Euler正性主指数均付；每p非零不供统一上界。
 
+- R44（本次提交）：普通加法Miller谱逐项等于固定素于p的[N]覆盖上H_d∈Q(E)的p次幂；两完整原行的whole-period Hankel在density-one split p均满秩，且8deg(H137/H219)(L−1)<p−2B时两条L列合并真满秩。保留a091R7固定dual函数及母58b的计数优先权；完整CLS仍含全部B0/B1/B2权与移动log，未证非零。
+
 ## 正在推进
 
 原全量非零仍缺。R35固定短源、R36首位全谱、R37完整点迹核、R38两位共振矩阵均已付清。有限α全留数公式虽把旧点局部jet压到≤3，但完整求和回到同一个M_s，所有额外Bernoulli项抵消；只存notes，不另登记结果。三坏Euler因子能使两条完整二次张量都零，同时几乎所有单轨贡献非零；不能把轨非零代全和。
@@ -57,11 +56,11 @@ R39真两χ行列式已有原处5/7/9阶阈值，尚缺横向上界；#85 R20 41
 
 同行#84 R25 5ea0f80a、#85 R19 f677b591已给首位共同K_p及固定旧支撑读数；#85 R22 06c9a218给固定四元germ对角，未证非零。GAPS c06b428b含最新文献和量词审计；既有Bost/p-curvature、Gaussian逆级数分母和原高度障碍不重走。私q-bsd R4948的λ≤2或两λ和≤5仍缺横向上界。
 
-BFKS已刊Th1/4加R35五候选构造已给同一个polylog小b同时生成tame及principal units；原usual∞时单位measure可整除(1−[b])⁴，见c06b428b的simultaneous-generator笔记。固定b及全det分母仍缺。
+BFKS已刊Th1/4加R35五候选构造已给同一个polylog小b同时生成tame及principal units；原usual∞时单位measure可整除(1−[b])⁴，见c06b428b的simultaneous-generator笔记。随后#84 R32 46fab499给整dyadic区间共同polylog小β和完整annulus整除，正在核对原输入；全det分母/横向非零仍缺。
 
 ## 同步、规则、环境
 
-2026-12-05：公库最近实际pull于03:31:55 UTC，f27bd8c12f99b3d18b1175ea369d99b57a8e549d；私库03:32:00 UTC，51c34dabd477da4f9e9ff79c48dafa526befc47f。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
+2026-12-05：公库最近实际pull于03:55:44 UTC，11539aa81aa604c01376093cca02b6719590b6a4；私库03:32:00 UTC，51c34dabd477da4f9e9ff79c48dafa526befc47f。规则blob均未变：公根b9484a599d60e395cafa7258690df32bca330fc2、题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。每次pull查差异，至少每小时一次；失败/API读点不算pull，QUEUE原条目正确。
 
 native失效时按根8/17用fresh-head API CAS顺推本会小文本，不用force；失败/API读点不算pull。03:31恢复后两库新tree:0 depth50部分clone/pull均成功，三README未变。凭据仅命令行环境，H<10KB、其他MD<100KB。
-R41及符号notes、R42、R43均已推并核远端；02:57/02:59/03:05/03:17 issue通告遇secondary限流，保存合并稿，退避至03:38再试。R42本地aedbf83b及03:35本地462d76a4 push非快进后均立即pull --rebase超时，不记成功pull。simultaneous-generator证明由global c06b428b先保存，root另一重复版本不推；03:37仅CAS补同步记录。每个结论推送并通知issue，数学持续。
+R41及符号notes、R42、R43均已推并核远端；先前issue secondary限流已于03:38:29 UTC恢复，#86合并评论7431222741通告b9、R42、R43、c06b及7207，无未发通告。R42本地aedbf83b及03:35本地462d76a4非快进后立即pull --rebase超时，不记成功pull；重复small-generator稿不推，采用global c06b。03:49公库新blob:none depth50 sparse-index clone/pull成功，README未变。每条结论单独推并通知issue，数学持续。

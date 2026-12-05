@@ -159,3 +159,12 @@ root亲读BFKS作者PDF Th1/4与R35全文，复核global五候选构造：tame�
 完整正文已由global c06b428b7a81b628a5937cf33623bbb5e43ec7ef先存notes/a-simultaneous-tame-and-principal-generator-and-the-rational-difference-budget.md，root逐字核。root本地另一同题正文462d76a4首次push非快进即pull --rebase，42秒超时；重复正文不另发布，仅按根8/17 CAS补H/log同步。03:37运行态重置后回读远端确认此前metadata操作未发生，才重试。
 
 亲读Bachmann frozen Main1.lean/README：base2无限性只对总素集，各分别无限不是共同子列。aux的α=−1+2i双基点式已命中旧421 R14 679112b9，不登记新几何。toric把R43高坐标的中心与参考之差算至p⁴，有限Li₂/Li₃项合回原中心时抵消，剩完整elliptic inverse-log B；没有从参考单位推出原非零。
+
+
+## 2026-12-05 03:56 UTC — 固定普通 Miller 核与两条原行的线性 Padé 秩
+
+完成R44逐式复核：变量Miller的竖除子、Weil reciprocity符号、[N]覆盖恒等、simple-pole projector、Q下降、整四次轨及两行fiber-product交数均付清。每个原additive分量为固定H_d在étale p点的p次幂；两个H_d独立，degree-one map不可能，低degree Padé反证保留所有共同零和gcd例外。密度计数沿用母58b，a091R7早已有完整格固定dual函数；不重复登记先行结果。完整CLS的三项B0/B1/B2均保留，秩结论不等于移动log加权总和非零。
+
+公库03:49:34 UTC在/tmp/c9c9d1e4-public-0350以blob:none/depth50/sparse-index实际clone+pull，读取97e891cb16d8239c0869b3e0d3b879c6c68fa10c；根与题README blob仍b9484a59/4efd0d91。私库上次实际pull03:32:00 UTC，51c34dab，未把API读取算pull。03:38:29 #86合并评论7431222741成功，先前限流通告已清。
+
+继续由局部代理核查两层真实Smith形及完整Miller乘子的交叉项；global独立审计并追踪#84 R32/R33、#85 R26和新会7e39，不将reference unit或别的Mellin分支当原中心成功。
