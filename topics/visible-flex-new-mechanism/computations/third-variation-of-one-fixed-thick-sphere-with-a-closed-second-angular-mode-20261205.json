@@ -1,0 +1,29 @@
+{
+  "source_git_blob": "3f9ce0a24420ea8c50965828303bddbd7136cbe7",
+  "half_width": ".018",
+  "root_bracket": [
+    ".42",
+    ".52"
+  ],
+  "directed_half_box": ".00000020",
+  "degree": 5,
+  "fit_order": 9,
+  "held_order": 16,
+  "grids": [
+    [
+      8,
+      7,
+      14
+    ],
+    [
+      16,
+      12,
+      28
+    ],
+    [
+      28,
+      20,
+      48
+    ]
+  ]
+}
