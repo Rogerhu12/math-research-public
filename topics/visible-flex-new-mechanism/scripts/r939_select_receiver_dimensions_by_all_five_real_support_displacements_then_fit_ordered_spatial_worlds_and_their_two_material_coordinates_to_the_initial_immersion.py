@@ -92,7 +92,10 @@ def main():
             w=ws[i];s=sur[i];f=fields[i]
             if s is None:continue
             try:
-                fd=previous.verify(s,f);emit('physical_fd',dict(time=i/4,**fd))
+                before_fd=w.extra.copy()
+                try:fd=previous.verify(s,f)
+                finally:w.extra=before_fd
+                emit('physical_fd',dict(time=i/4,**fd))
                 for iteration in range(opt['steps']):
                     V=bearing.material(s,f,x,u);mu=flow.measure(base,V['g']);geo=compare.geometry(w,opt['guard'])
                     dl,ds,row=bearing.increment(s,f,base,x,u,opt['flow'])
