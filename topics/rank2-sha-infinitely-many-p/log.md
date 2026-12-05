@@ -66,3 +66,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-05 20:46 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1162 同一单位模型有全阶下界 $c_N\ge2\sum_{i<N}L(i)$，且在 $N=N_0\,289^a$ 上精确取等；$17\le N_0\le289$ 来自原 seed 的微分阶。由保全部高位项的实际核消元得 $\liminf c_N/N^2=17/288$，不依赖预先计算的见证。 根完整核查证明和独立raw-jet/Smith脚本；三源公共Actions随本次push启动，不把验证预记成功。公开20:32实际pull成功，9bcc17899b99c52d762eab02e126a3981bec1095两README无变；私库20:39改稀疏索引后的pull回执随离线丢失，仍待确认。远端未含R1162，故API带expected-head补交，恢复后只处置本会话未发表的重复提交。
+
+
+2026-12-06（Asia/Taipei；2026-12-05 20:58 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1163 全部好惰性素数 $q\ge5$（除17）均有精确内容公式；统一求和为 $N(N-1)C_{\mathcal I}+\frac23\zeta(1/2)N^{3/2}+o(N^{3/2})$。普通7、13的内容也精确支付，未将系数公因子当指定中央值的全部整除。 根完整核小素数、两次一致求和、PNT误差及Mazur–Stein–Tate Th1.3原ordinary sigma唯一性。R1162公共run47567378144三job成功，独立Smith首见证51/153/255，回执及规范JSON哈希记HANDOFF。公开20:55实际pull成功读2f31d3513585f9c47e7acc01a0567a6a327d0d76且两README无变，未发表重复commit已安全保存在恢复branch。原交接逐字归档后压缩，继续指定非零而不阶段收尾。

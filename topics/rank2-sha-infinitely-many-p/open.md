@@ -134,3 +134,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1162 后的原指定特化
 
 [17 处的有限饱和见证与无穷阶精确增长率](results/R1162-the-charge-prime-saturation-at-arbitrarily-large-orders.md) 已完整支付17单位模型的泛点内容。独立公开 Actions 以原 Abel raw jets 和有限环 Smith 消元核有限见证，证明不依赖测试。原 whole-primary 的额外收益仍需在指定物理中央读数上取得；一般内容饱和不决定它。
+
+
+## R1163 后的完整有限处预算
+
+[所有移动好素数在同一 Toda 多项式上的完整内容](results/R1163-the-total-content-from-all-moving-good-primes.md) 已统一支付全部好素数，包括5、7、11、13；移动惰性首误差也有精确符号。现在不能从漏计移动尾部取得二次节省。仍须在同一真实中央值上证明whole特有额外整除，或进一步降低它自己的复杂绝对值；泛点内容公式不决定中央值。

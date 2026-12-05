@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1163（已证明）**　[所有移动好素数在同一 Toda 多项式上的完整内容](results/R1163-the-total-content-from-all-moving-good-primes.md)。全部好惰性素数 $q\ge5$（除17）均有精确内容公式；统一求和为 $N(N-1)C_{\mathcal I}+\frac23\zeta(1/2)N^{3/2}+o(N^{3/2})$。普通7、13的内容也精确支付，未将系数公因子当指定中央值的全部整除。
+
 - **R1162（已证明）**　[17 处的有限饱和见证与无穷阶精确增长率](results/R1162-the-charge-prime-saturation-at-arbitrarily-large-orders.md)。同一单位模型有全阶下界 $c_N\ge2\sum_{i<N}L(i)$，且在 $N=N_0\,289^a$ 上精确取等；$17\le N_0\le289$ 来自原 seed 的微分阶。由保全部高位项的实际核消元得 $\liminf c_N/N^2=17/288$，不依赖预先计算的见证。
 
 - **R1161（已证明）**　[每个阶数的原惰性内容精确公式](results/R1161-the-exact-inert-content-at-every-size.md)。对全部惰性 $q>17$ 和每个 $N$，精确内容为 $2\sum_{i<N}\sum_{a\ge1}\lfloor i/q^{2a}\rfloor$。新的交替阶乘格保全部高位项，两个进位的单位三角消元复现同一个核，原 Toda 完成整块归纳。whole 特有的额外收益仍须在指定特化取得。
