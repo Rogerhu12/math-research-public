@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [Three rounded wide joins have initial diameter below 2.879905](results/R939-the-three-rounded-wide-sphere-joins-have-true-initial-diameter-below-2-point-879905.md) The complete initial surfaces require thickness below .287991. All three measured free middles still cross an inward normal ball.
+
 - [Three complete rounded-receiver joins lower the sampled diameter and expose a central inward contact](results/R939-three-complete-wide-sphere-joins-with-the-rounded-true-polar-receivers-fit-a-smaller-initial-diameter-but-their-free-middle-still-penetrates-an-inward-ball.md) Continuous receiver radii at least .32, complete actual free surfaces, two material grids and distinct inward-ball failures.
 
 - [The actual polar material disks extend to shorter convex receivers with reach at least .32](results/R939-the-true-wide-polar-disks-extend-to-complete-convex-receivers-with-radius-at-least-point-three-two-and-a-shorter-horizontal-axis.md) The retained disk extends across its true collar, a positive meridian-radius moment closes each receiver, and its initial upper size fits the required budget.
