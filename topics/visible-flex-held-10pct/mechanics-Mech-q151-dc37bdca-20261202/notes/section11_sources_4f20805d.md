@@ -385,7 +385,7 @@ H150、.8 mm软指与两极同步，从自然态起步每5°到60°的13个点�
 
 45°沿同一有限空间支从折点厚.00304748972 mm增厚1%至.00307796462 mm。在幅值7.36163922 mm处，双源反力估计区间为[+2.34865,+2.48573]×10⁻⁸ N，局部最小反力仍为正。45°的薄侧0.99倍及两角相邻位移空间仍需各自实场作答。[45°厚侧的双源反力与截面](../results/source_receipts/a45_actual_positive_reaction_minimum_above_local_fold_4f20805d.json)
 
-90°在同一3736维定幅截面中减薄1%至 .00224097724 mm，局部最小反力在 $C=7.55922113$ mm，G3/G5所给范围[−1.84565,−1.69610]×10⁻⁸ N。在实测低幅侧 $C=7.18526830$ mm，两源反力转正，区间[1.06106,1.16301]×10⁻⁸ N，斜率约−1.46386×10⁻⁷ N/mm；高幅侧 $C=7.82854389$ mm 的 G3 已完328块，G5为93/556。该厚度的低幅侧换号已测，高幅侧仍待取得双源反力。[减薄1%的两个实截面和高幅侧进度](../results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/output/actual_90_degree_thinner_wall_and_conditional_flanks.json)
+90°在同一3736维定幅截面中减薄1%至 .00224097724 mm，局部最小反力在 $C=7.55922113$ mm，G3/G5所给范围[−1.84565,−1.69610]×10⁻⁸ N。在实测低幅侧 $C=7.18526830$ mm，两源反力转正，区间[1.06106,1.16301]×10⁻⁸ N，斜率约−1.46386×10⁻⁷ N/mm；高幅侧 $C=7.82854389$ mm 的 G3 已完328块，G5为93/556。该厚度的低幅侧换号已测，高幅侧仍待取得双源反力。[减薄1%的两个实截面和高幅侧进度](../results/runs/47540123776/extension-1-a90-read-actual-minus-one-percent-local-minimum-and-measured-flanks/output/actual_90_degree_thinner_wall_and_conditional_flanks.json) · [薄侧与材料功的原件汇总](../results/source_receipts/a90_actual_thinner_wall_and_H020_half0_new_material_work_4f20805d.json)
 
 ### 三种壁厚的去返原表
 
