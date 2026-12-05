@@ -52,18 +52,20 @@
 
 - [R23](results/R23-original-angular-order-from-two-fixed-old-cm-evaluations.md) 已将原order-p角深度等同于同一one-sided CM包Πθ在两个固定old测试点的比值Z：E73为整单位参考、共用新Q归一、共轭共享标量已付，O[Cp]粘合得(Z)=(H_Q)。旧点固定但eigenpacket随Q、θ变；尚无原一阶非零，无全p^a兼容断言。
 
+- R23[首位补篇](results/R23-supplement-the-two-point-first-coefficient-and-opposite-branch.md) 在r不等于±1、±i的子射线，双数companion恒零分支消去全部旧Hecke输运项，精确得到[h]Z=m₁(H_Q)/((a_Q(Π))Φ₃(1))。真实两星核只留下原完整矩，无另一个固定Kummer项。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-本轮两库再次恢复depth1/tree:0/sparse克隆并真实pull成功（02:06 UTC核记，后缀0220），三规则blob均未变。随后执行端再次重连/key changed，按规则8/17只用API保存本会小文本；API不记pull。旧未推R7 recovery不重推。
+两库03:05:55 UTC再次depth1/tree:0/sparse克隆并真实pull成功（后缀0305），三规则blob未变。此前02:49至03:02执行端502导致本次略过一小时，恢复即同步；API不记pull。评论因secondary limit退避待补，原生流程已恢复。旧未推R7 recovery不重推。
 
-- public_read_commit: 7eedd547399812580361ba8e66dbdc1b9255c44a
-- private_read_commit: 8a12800dedc31ab85d61f05f3a52733ccf2bc5dc
+- public_read_commit: 3c8d5d5553d624086bd55feea037ed303936387c
+- private_read_commit: a4c0fa423f01d2cdb0cdf28d40d3330200de8617
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
 历次实际pull见log。每次pull核规则，至少每小时同步；原生非快进立即pull --rebase再推，API用新HEAD的expected-SHA CAS，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；R17 f556f1456a39f00bcce49dfaf0738619e7c213ae；R18 6ed084aa550d550e4d4b085a58504620cf679650。R19 f677b5910c253ccb46b0fb355ff48e03365cee93；R20 415fb773d400dbe063124efea509144e54405dda；R21 b714e83a596198ac22813b989865430447a2c5d2；R22 06c9a218e7ccad9d910c05da45548ca917593e87；更早见results.md。#85至7430498440、#84至7430498684、#86至7430498907已同步。R23 c3149a37543e7c655c39865824cc2c490d7936ce。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+最近正式main：R23 c3149a37543e7c655c39865824cc2c490d7936ce；R22双极槽补篇007c66d019ed0a7959b919341669bf924835e616；较早完整提交及边界见results.md/log.md。#85至7430498440、#84至7430498684、#86至7430498907已同步；007c66d的追加评论03:02仍受secondary限流，正文已保留待补。令牌仅临时命令环境，单MD<100KB，不提交可重算大数据。

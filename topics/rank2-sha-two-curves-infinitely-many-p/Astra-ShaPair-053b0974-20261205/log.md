@@ -174,3 +174,12 @@ R23已推c3149a37543e7c655c39865824cc2c490d7936ce。三项补充统一评论#85/
 根独立核R22(15)的两槽顺序、唯一有极T₃B₁、Ta+Tb合并与Jacobi因子，核(16)的Dᵏ相等差多项式被非平凡disk character杀去，以及g₁,g₂的真实fractional valuations。CLS v1(31)(32)(37)及parity沿已登记R6接口；追加n_k取值的一阶最低系数论证，精确分清单判据坏与usual无限的不同阈值。正负矩固定换基手算det=-1、平方I；未拿F₂使用只适用unit log的Brumer非零。非Dfinite由good p处leading derivative polynomial的最低项支配与实际shell真极严格证明，只针对此截面及全germ，不针对complete diagonal。
 
 已全读同行R28/R40，GAPS明确其各自真实对象及剩余缺口。新搜索Agboola正式发表于2026-05-21的版本，global查明旧会与母题已审，直接复用，不重做。Sczech固定old-level jets的完整互反与整性正在审，未预先登记候选结论。
+
+
+## 2026-12-05：03:05 UTC实际恢复同步与R23首位补篇
+
+执行端02:42、02:46、02:49、03:01连续502；恢复后立即两库重新部分克隆、sparse checkout并真实pull，03:05:55 UTC完成。public 4ef7a100236f0ee68b5d863a97dfa30b72204698，private a4c0fa423f01d2cdb0cdf28d40d3330200de8617；三规则blob分别b9484a599d60e395cafa7258690df32bca330fc2、4efd0d91f756df1546b584bfcb5a0b57dd2a821b、f91824ac60d4bc6180e9920d249caacfde83f714，均未改。API读未冒记pull。下次两库同步至迟04:05 UTC。
+
+02:55及03:02 GitHub评论因secondary content-creation rate limit返回403；不是用户审批，007c66d的追加说明保留待补，退避期间继续证明与审阅。原生执行已恢复，继续正常git提交流程。
+
+R23补篇根全文核：严格same-center balanced半行列式、companion的实际同Ω primitive factor恒零、固定old selector、F²−χ像old排新层干扰、projector三个导数全保留。全star的κ乘积=det、stabilizer平均和0以及s†e′s=0逐条核；两分支相减只清共同off-eigenline项。两入轴的真实核ν(det(t_v,t_w))给log(w)，包括全局frame导数抵消与两端点各自0。最后B_a=εm/(2(a−ε))及ratio的factor2与ab=−1代数已重算。ε是原η二次符号，两个old lines在DΦ₃=Φ下标定。原usual目标尚未证明。

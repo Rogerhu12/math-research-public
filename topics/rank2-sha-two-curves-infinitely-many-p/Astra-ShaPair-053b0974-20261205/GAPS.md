@@ -155,3 +155,8 @@ R23的固定old点入口保留实际原角深度：one-sided包Πθ的两个test
 R22 补篇两槽真正极点的原 inverse-character 和给 \(M(-2)\)，usual 无限迫 \(4+2/(p-1)\)；单 CLS bad 仅迫 \(3+2/(p-1)\)。在第四位与 #84 R28 两正矩是可逆线性变换，不能重复计算独立输入。根已全文读 #84 R28 7fc40e2c、#86 R40 8f5512a1：前者 Gaussian 代表迹特征零非零未付且 O(p⁴) 与 π⁴ 整除兼容；后者 quartic 完整和浅，但真实 Mellin 分支阶随 p 长，非原 trivial branch。
 
 根增查 Agboola 正式 DOI 10.1007/s40316-026-00273-2；母题 notes/2026-11-12-ordinary-katz-functional-equation-and-derived-units.md（blob 1afceb3e52c0f79b185c15699072c38dec3f73ca）与旧 371d 会文献记录已覆盖，不重复登记。Th A/B 保留 regulator/loc 前件，Th D/E 保留非零/简单零前件，未提供原无限研究素数非消失。
+
+
+## R23实际双数输运
+
+非标量条件必须额外排r=±i；R18原regular只排±1。补篇的单位分母逐个核过，两个old lines以DΦ₃=Φ共同定标。原两入轴差核log(w)直接计算，不把U′套进固定Π local-test理想。所有共同输运项消去后仅为原moment的显式单位倍数，未引入新的可控制非零项。

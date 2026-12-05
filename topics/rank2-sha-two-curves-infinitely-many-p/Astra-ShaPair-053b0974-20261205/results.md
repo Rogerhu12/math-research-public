@@ -54,3 +54,6 @@
 
 
 R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi unit 乘原第二负矩；单 CLS bad 必须深至 \(3+2/(p-1)\)，通常主部无限则必须深至 \(4+2/(p-1)\)。给出投影/primitive 交换的完整证明；正、负两矩的第四位关系为行列式 \(-1\) 的固定矩阵，无新增第三读数。首层真极另排除该截面及全四变量 germ 的 D-finiteness；不涉及完整对角的 D-finiteness，不证明负二矩非零。
+
+
+- R23 [首位补篇](results/R23-supplement-the-two-point-first-coefficient-and-opposite-branch.md)：在非标量regular子射线的同一双数空间，companion包在同一old numerator点恒零。balanced全star输运总导数零、旧Hecke投影的完整off-eigenline项相消、两入轴差核精确等于原log(w)。原标定下[h]Z=m₁(H_Q)/(a_Q(Π)Φ₃(1))；没有独立Kummer对数留在公式中，也未外推到标量射线。
