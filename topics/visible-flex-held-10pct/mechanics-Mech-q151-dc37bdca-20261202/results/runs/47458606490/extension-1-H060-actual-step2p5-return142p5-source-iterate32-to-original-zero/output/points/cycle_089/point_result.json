@@ -1,0 +1,215 @@
+{
+  "schema": "q151-canonical-F5-thickness-actual-phase-history-v1",
+  "contract": "3ddc0cf3763678ec9ed1c69b0cd4640ebb9f9ecb49caae9f04b16aeaebeff4e7",
+  "node_contract": "a425049ef9fa41a2dd3ab951e7050da17f426960080a7e14646acfb812de7a5b",
+  "index": 89,
+  "degree": 137.5,
+  "size": "H150",
+  "scale": 1.0,
+  "h_mm": 0.6,
+  "n_coeff": 3009,
+  "C0_mm": 8.977422205948898,
+  "material_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "control": {
+    "degree": 137.5,
+    "target_mm": null
+  },
+  "actual_previous_parent": {
+    "index": 88,
+    "degree": 140.0,
+    "field": {
+      "member": "points/cycle_088/states/f0e9423170e1fbd90b690c40e4597dee2176d22b332825ec96fccc1b8679bb98.npz",
+      "x_sha256": "f0e9423170e1fbd90b690c40e4597dee2176d22b332825ec96fccc1b8679bb98",
+      "npz_sha256": "a177e3f4225dd944aac204c0e5b364682d556bb4093233ebfea38bfdd21b9217",
+      "iteration": 36
+    },
+    "node_contract": "10999fdc367ec2dca56a8b18ad69b501abc262ffe3ddc3a8bf9572244c41ffb5",
+    "document_sha256": "d7e6678d1360697101a07d3c066af8dc47719a796849a59467e319e0a1c4b6b8"
+  },
+  "field": {
+    "member": "points/cycle_089/states/9b390dea2fbfbee517811a46e64f01868970eecf0800770a315c59c26c8ac36f.npz",
+    "x_sha256": "9b390dea2fbfbee517811a46e64f01868970eecf0800770a315c59c26c8ac36f",
+    "npz_sha256": "f88050129b78f36665a17f216fc221e555b192892a685b8732c62dc9b8c1c8d7",
+    "iteration": 36
+  },
+  "G3": {
+    "membrane_J": 0.0014237019283114374,
+    "bending_J": 0.04217002031665729,
+    "total_J": 0.043593722244968734,
+    "quadrature_mid_abs": 0.0009757707442618689,
+    "quadrature_exterior_abs": 0.005223090272617938,
+    "quadrature_interior_abs": 0.004578605118554324,
+    "min_area_ratio": 0.9993203578593391,
+    "projected_inf": 1.298568341508349e-06,
+    "projected_l2": 5.9222697669527925e-06,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 0.7567819347982921,
+    "S_mm": 0.0,
+    "C_over_C0": 0.08429835619146996,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 0.0,
+    "pose_error": 2.4505654511812416e-13,
+    "constraint_pose_pass": true,
+    "C_reaction_N": null,
+    "torque_Nm": -0.013224706637935405,
+    "S_constraint_reaction_N": -8.737461896114269,
+    "canonical_two_reactions_N": null,
+    "registration_min_eigen_mm2": 1929.6256110203944,
+    "old_L1_reference_projected_inf": 1.125700950281583e-06,
+    "old_L1_affine_lift_reactions_N": [
+      -8.737461855667009
+    ]
+  },
+  "G5": {
+    "membrane_J": 0.0014237019291477035,
+    "bending_J": 0.042170020346084455,
+    "total_J": 0.04359372227523216,
+    "quadrature_mid_abs": 0.0009758082787546343,
+    "quadrature_exterior_abs": 0.005223129150658819,
+    "quadrature_interior_abs": 0.004580860385493495,
+    "maximum_surface_abs": 0.005223129150658819,
+    "min_area_ratio": 0.999320341330739,
+    "B_registered_rms_mm": 0.30135881536069786,
+    "B_rms_roundoff_scale_mm": 1.197971243809762e-06,
+    "B_unregistered_rms_mm": 0.30135881536069636,
+    "B_alignment_rotation_det": 1.0000000000000002,
+    "B_registration_area_A_mm2": 85842.52356074261,
+    "projected_inf": 1.2979558990993723e-06,
+    "projected_l2": 5.922560498664202e-06,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 0.7567819347982921,
+    "S_mm": 0.0,
+    "C_over_C0": 0.08429835619146996,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 0.0,
+    "pose_error": 2.4505654511812416e-13,
+    "constraint_pose_pass": true,
+    "C_reaction_N": null,
+    "torque_Nm": -0.013224706651877914,
+    "S_constraint_reaction_N": -8.73746190532598,
+    "canonical_two_reactions_N": null,
+    "registration_min_eigen_mm2": 1929.6256110203944,
+    "old_L1_reference_projected_inf": 1.1251739115277978e-06,
+    "old_L1_affine_lift_reactions_N": [
+      -8.73746186499672
+    ]
+  },
+  "G3_force": {
+    "member": "points/cycle_089/forces/G3/9b390dea2fbfbee517811a46e64f01868970eecf0800770a315c59c26c8ac36f/G3_force.npz",
+    "npz_sha256": "7cc3a4e00ca836e1eac6ab955b9a7faeb94f20a2128321e34d902418e250c1fd",
+    "g_payload_sha256": "a40585146f1b59c1182969adf5db50f855e24e50485b820a7a5fa8570bebaa39",
+    "x_sha256": "9b390dea2fbfbee517811a46e64f01868970eecf0800770a315c59c26c8ac36f",
+    "contract": "a425049ef9fa41a2dd3ab951e7050da17f426960080a7e14646acfb812de7a5b"
+  },
+  "G5_force": {
+    "member": "points/cycle_089/forces/G5/9b390dea2fbfbee517811a46e64f01868970eecf0800770a315c59c26c8ac36f/G5_force.npz",
+    "npz_sha256": "1bcbed5bf1b176c5c2fb30686214406b41fd7506785fa529657d01e6cc504f03",
+    "g_payload_sha256": "d246c29bfed05b6ece1a8f28dee1c90b63e2ff6e0e91f91fd5435212af68cf8b",
+    "x_sha256": "9b390dea2fbfbee517811a46e64f01868970eecf0800770a315c59c26c8ac36f",
+    "contract": "a425049ef9fa41a2dd3ab951e7050da17f426960080a7e14646acfb812de7a5b"
+  },
+  "G3_status": "G3_assessed",
+  "source_stationarity_both": true,
+  "source_quadrature": {
+    "all_observables": {
+      "membrane_J": {
+        "coarse": 0.0014237019283114374,
+        "fine": 0.0014237019291477035,
+        "absolute_difference": 8.362661691602158e-13,
+        "relative_to_abs_fine": 5.873885200540853e-10,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 5.873885200540853e-10
+      },
+      "bending_J": {
+        "coarse": 0.04217002031665729,
+        "fine": 0.042170020346084455,
+        "absolute_difference": 2.942716209597407e-11,
+        "relative_to_abs_fine": 6.978218614662447e-10,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 6.978218614662447e-10
+      },
+      "total_J": {
+        "coarse": 0.043593722244968734,
+        "fine": 0.04359372227523216,
+        "absolute_difference": 3.026342371148516e-11,
+        "relative_to_abs_fine": 6.942151789749638e-10,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 6.942151789749638e-10
+      },
+      "quadrature_mid_abs": {
+        "coarse": 0.0009757707442618689,
+        "fine": 0.0009758082787546343,
+        "absolute_difference": 3.7534492765408864e-08,
+        "relative_to_abs_fine": 3.846502800049195e-05,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 3.846502800049195e-05
+      },
+      "quadrature_exterior_abs": {
+        "coarse": 0.005223090272617938,
+        "fine": 0.005223129150658819,
+        "absolute_difference": 3.8878040880402365e-08,
+        "relative_to_abs_fine": 7.443438551677108e-06,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 7.443438551677108e-06
+      },
+      "quadrature_interior_abs": {
+        "coarse": 0.004578605118554324,
+        "fine": 0.004580860385493495,
+        "absolute_difference": 2.2552669391709065e-06,
+        "relative_to_abs_fine": 0.0004923238757314686,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 0.0004923238757314686
+      },
+      "maximum_surface_abs": {
+        "coarse": 0.005223090272617938,
+        "fine": 0.005223129150658819,
+        "absolute_difference": 3.8878040880402365e-08,
+        "relative_to_abs_fine": 7.443438551677108e-06,
+        "passes_fine_2pct": true
+      },
+      "C_mm": {
+        "coarse": 0.7567819347982921,
+        "fine": 0.7567819347982921,
+        "absolute_difference": 0.0,
+        "relative_to_abs_fine": 0.0,
+        "passes_fine_2pct": true
+      },
+      "torque_Nm": {
+        "coarse": -0.013224706637935405,
+        "fine": -0.013224706651877914,
+        "absolute_difference": 1.3942508605979675e-11,
+        "relative_to_abs_fine": 1.0542773441405472e-09,
+        "passes_fine_2pct": true
+      },
+      "S_constraint_reaction_N": {
+        "coarse": -8.737461896114269,
+        "fine": -8.73746190532598,
+        "absolute_difference": 9.21171050549674e-09,
+        "relative_to_abs_fine": 1.0542776157778358e-09,
+        "passes_fine_2pct": true
+      }
+    },
+    "energy_force_amplitude_2pct": true,
+    "membrane_and_cross_surface_peak_2pct": true,
+    "each_physical_face_2pct": {
+      "quadrature_exterior_abs": true,
+      "quadrature_interior_abs": true
+    }
+  },
+  "same_fixed_material_dictionary_for_every_control": true,
+  "uncomputed_tail_reused": false,
+  "complete_deformed_stability_classification": false
+}
