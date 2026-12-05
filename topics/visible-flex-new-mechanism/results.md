@@ -35,6 +35,8 @@
 
 ## 历史索引
 
+- [A finite metric and bending test on the entire positive Darboux disk](results/R939-two-planar-affine-coordinates-for-a-darboux-height-give-a-finite-metric-and-bending-test-on-an-entire-positive-disk.md) The two affine coordinates of the planar metric give a pathwise singular-value bound and the exact normal second form of the reconstructed surface.
+
 - [Full form development and two-rim flux on the real tapered spindle](notes/2026-12-05-developing-all-three-second-form-components-between-the-true-rims-and-testing-their-two-dimensional-boundary-flux.md) The two-boundary reconstruction retained large actual curvature after 48 steps. The numerical signed-flux test reached 0.8502 of its available support.
 
 - [The full weak Codazzi boundary flux for a fixed two-dimensional metric](results/R939-the-full-two-dimensional-weak-codazzi-boundary-flux-characterizes-the-gauss-and-focal-convex-relaxation-on-a-fixed-metric-annulus.md) A sharp Gauss and focal convex hull, with a signed option on positive-curvature components, gives necessary and sufficient tests for the relaxed two-boundary second-form problem.
