@@ -1,0 +1,20 @@
+{
+  "four_completed": {
+    "path": "results/source_receipts/H150_four_completed_73_control_thickness_response_4f20805d.json",
+    "source_commit": "63343a0f242c6dd29360be8352c9ce5834635694",
+    "bytes": 32810,
+    "sha256": "ca291103a6d4b12327229ebf501cedae81fe31bf9c8824e48eeb2baf8cf417f4"
+  },
+  "thin_completed": {
+    "path": "results/source_receipts/H010_actual_step5_complete_return_to_zero_4f20805d.json",
+    "source_commit": "97e86636cd5e0fe0eddc45562a0275f69bf5c20b",
+    "bytes": 7890,
+    "sha256": "9b111c163d1b50a5c9a416ed18a9265439c7252bc70c81003e70c85c894237da"
+  },
+  "thin_csv": {
+    "path": "results/runs/47543295868/extension-1-H010-read-original-out165-through-last-measured-control/output/H010_original_measured_phase_history.csv",
+    "bytes": 24766,
+    "sha256": "1c93068241aa367733c5e6a7a61e5eaaddc69d366ea669e2827ade145ab3cfe4",
+    "source_commit": "dd1b6994bb69e33f3ed9ea525da80129b26f97ce"
+  }
+}
