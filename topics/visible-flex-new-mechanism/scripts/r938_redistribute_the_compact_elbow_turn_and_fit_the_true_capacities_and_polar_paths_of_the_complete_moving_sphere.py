@@ -63,7 +63,8 @@ class Capacities:
         self.body=body;lo=-src.CUT;hi=src.CUT
         b=h.source_breaks()*A
         u=np.linspace(lo,hi,nr+1)
-        nodes=np.unique(np.r_[u,b]);kn=np.r_[[lo]*3,nodes,[hi]*3]
+        nodes=np.sort(np.r_[u,b[(b>lo+1e-11)&(b<hi-1e-11)]])
+        nodes=nodes[np.r_[True,np.diff(nodes)>1.e-11]];kn=np.r_[[lo]*3,nodes,[hi]*3]
         bf=BSpline(kn,np.eye(len(kn)-4),3)
         x,ws=h.gauss(nodes,nq);v=np.arange(nu)*2*np.pi/nu
         S,V=np.meshgrid(x,v,indexing='ij');self.x=S.ravel();self.u=V.ravel()
@@ -105,17 +106,26 @@ class Paths:
         return float(sol.fun+2*(src.RAD-src.CUT))
 
 
-def geometric(body,t,ext,drop,ns,nu):
+def geometric(body,t,ext,drop,ns,nu,rtest=None,offset=0.):
     s=np.unique(np.r_[np.linspace(-src.RAD,src.RAD,ns+2)[1:-1],A*h.source_breaks(),0])
-    v=(np.arange(nu)+.019)*2*np.pi/nu
+    v=(np.arange(nu)+.019+offset)*2*np.pi/nu
     S,V=np.meshgrid(s,v,indexing='ij');X,T,U,TT,TU,UU=body.true_jets(S,V,t,ext,drop,'symmetric')
     n=np.cross(T,U);n/=np.linalg.norm(n,axis=1)[:,None]
     dot=lambda x,y:np.einsum('ni,ni->n',x,y)
     I=np.stack([dot(T,T),dot(T,U),dot(U,U)],axis=1);II=np.stack([dot(TT,n),dot(TU,n),dot(UU,n)],axis=1)
     lo,hi=src.el.profiles.eigen(II,I);K=lo*hi
     P=body.true_jets(np.array([-src.RAD,src.RAD]),np.zeros(2),t,ext,drop,'symmetric')[0]
-    return dict(max_k=float(max(np.abs(lo).max(),np.abs(hi).max())),min_K=float(K.min()),max_K=float(K.max()),
-        polar_chord=float(np.linalg.norm(P[0]-P[1])),height_shift=float(body.shift),center=src.compact_bound(body,ext,drop,8001)[0] if t==0 else None,
+    diam=None
+    if t==0:
+        extra=abs(delta(drop))*R*(1/R+TH*2.1875/(src.ref.WIDTH*L))+1.875*abs(body.shift)/D0
+        diam=src.compact_bound(body,ext,drop,8001)[0]+extra*src.RAD/8000
+    if rtest is None:rtest=diam/10 if diam else .72
+    tree=cKDTree(X);ball=[]
+    for sign in [-1,1]:
+        di,ix=tree.query(X+sign*rtest*n,k=2)
+        ball.append(float(rtest-np.min(np.where(ix[:,0]==np.arange(len(X)),di[:,1],di[:,0]))))
+    return dict(rolling_radius=rtest,balls=ball,max_k=float(max(np.abs(lo).max(),np.abs(hi).max())),min_K=float(K.min()),max_K=float(K.max()),
+        polar_chord=float(np.linalg.norm(P[0]-P[1])),height_shift=float(body.shift),center=diam,
         old_inner_rectangle_K=(-1/((A-drop)*(R*(1+delta(drop))-(A-drop)))))
 
 
@@ -126,7 +136,7 @@ def main():
     target=[cp.solve(1,0,0),path.read(1,0,0)]
     summary=dict(target=target);raw={}
     for tag in ['changed','coupled']:
-        fields=[];controls=[]
+        fields=[];controls=[];rtest=None
         for i,t in enumerate(cfg['times']):
             ext=h.CONTROLS[i]
             def area_eq(d):return 2*b.arm_area(ext,d)+2*np.pi*D0*(A-d)-b.target
@@ -139,7 +149,10 @@ def main():
                 sol=least_squares(residual,[max(ext,1e-8),max(drop,1e-8)],bounds=([0,0],[.95,.32]),max_nfev=cfg['max_nfev'],
                     xtol=5e-8,ftol=2e-10,gtol=5e-9,diff_step=2e-5)
                 ext,drop=sol.x
-            b.set_values(ext,drop);n=geometric(b,t,ext,drop,*cfg['geometry'])
+            b.set_values(ext,drop);n=geometric(b,t,ext,drop,*cfg['geometry'],rtest)
+            if t==0:rtest=.1*n['center']
+            finegeom=geometric(b,t,ext,drop,*cfg['fine_geometry'],rtest,.27)
+            n.update(independent_rolling_balls=finegeom['balls'],independent_max_k=finegeom['max_k'],independent_min_K=finegeom['min_K'])
             n.update(t=t,extent=float(ext),drop=float(drop),capacity_work=cp.solve(t,ext,drop),cap_lower=fine.solve(t,ext,drop),
                 cap_upper=fine.solve(t,ext,drop,True),path_work=path.read(t,ext,drop),path_held=pp.read(t,ext,drop),
                 area_residual=2*b.arm_area(ext,drop)+2*np.pi*(D0+b.shift)*(A-drop)-b.target)
