@@ -1,4 +1,4 @@
-name: Exact nearby finite cap full-wave fit
+name: Exact nearby continuous negative residual
 on:
   push:
     branches: [main]
@@ -8,13 +8,17 @@ on:
 permissions:
   contents: read
 jobs:
-  fit:
+  physical:
     runs-on: ubuntu-24.04
-    timeout-minutes: 200
-    env:
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      PYTHONUNBUFFERED: '1'
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - modes: 1024
+            slabs: 2048
+          - modes: 2048
+            slabs: 4096
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -22,17 +26,11 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.mjs
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.py
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-80-seed.json
-            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-physical-mixed-potential.mjs
-      - name: Install the two numerical dependencies
-        run: |
-          python3 -m venv "$RUNNER_TEMP/capenv"
-          "$RUNNER_TEMP/capenv/bin/python" -m pip install --disable-pip-version-check 'numpy==2.3.5' 'scipy==1.17.0'
-      - name: Continue with 80 physical rows and test 96 independently
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-frozen-waist-integer-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs
+      - name: Check every reconstructed time slab and the R400 zeroth majorant
+        working-directory: topics/visible-flex-exact-nearby/notes
         run: |
           node --version
-          "$RUNNER_TEMP/capenv/bin/python" --version
-          sha256sum topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.{mjs,py}
-          "$RUNNER_TEMP/capenv/bin/python" topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-full-wave.py --iterations 5 --seed topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-optical-phase-80-seed.json
+          sha256sum 2026-12-05-a95a6ced-{frozen-waist-integer-fourier,continuous-negative-zero-residual}.mjs
+          node 2026-12-05-a95a6ced-continuous-negative-zero-residual.mjs ${{ matrix.modes }} ${{ matrix.slabs }}
