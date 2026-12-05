@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931",
+  "script": "contact_H020_K36_membrane_extrema_72_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_out295_K36_membrane_peak_windows_4f20805d.json",
+    "--plan-sha256",
+    "7b1519b3dd33aac7cc5b0a55a5ac0b7832bfe5dec64bea4ab4050c3c632c300b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "14000",
+    "--tile-rings",
+    "4"
+  ]
+}
