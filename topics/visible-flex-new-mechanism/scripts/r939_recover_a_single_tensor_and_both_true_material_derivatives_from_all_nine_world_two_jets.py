@@ -3,11 +3,13 @@ import numpy as np
 from scipy.special import logsumexp
 
 
-def tensor_and_gradient(jets, power=1400.):
+def tensor_and_gradient(jets, power=1400., normalize=False):
     """Use jets shaped (time, 6, ..., 3). Return G[...,i,j], dG[...,i,j,k].
 
     All anchors must use identical local material coordinates. At a pole pass the Cartesian
-    polar jets for all anchors. The return value uses those same coordinates.
+    polar jets for all anchors. The return value uses those same coordinates. Set normalize=True
+    for a new reference that returns any identically repeated tensor exactly. False reproduces
+    the registered 47484035094 finite reference.
     """
     a = np.asarray(jets)
     if a.ndim < 3 or a.shape[1] != 6 or a.shape[-1] != 3 or power <= 0:
@@ -33,8 +35,9 @@ def tensor_and_gradient(jets, power=1400.):
     score = power * np.log(mu)
     plus = logsumexp(score, axis=(0, -1), keepdims=True)
     minus = logsumexp(-score, axis=(0, -1), keepdims=True)
-    upper = np.squeeze(plus, axis=(0, -1)) / power
-    lower = -np.squeeze(minus, axis=(0, -1)) / power
+    offset = np.log(2*len(a)) if normalize else 0.
+    upper = (np.squeeze(plus, axis=(0, -1))-offset) / power
+    lower = -(np.squeeze(minus, axis=(0, -1))-offset) / power
     dupper = np.sum(np.exp(score-plus)[..., None] * dlog, axis=(0, -2))
     dlower = np.sum(np.exp(-score-minus)[..., None] * dlog, axis=(0, -2))
     hi, lo = np.exp(upper), np.exp(lower)
@@ -45,7 +48,7 @@ def tensor_and_gradient(jets, power=1400.):
             + average[..., None]*dscale[..., None, None, :])
 
 
-def from_recovered_movie(movie, U, angle, power=1400., chunk=240):
+def from_recovered_movie(movie, U, angle, power=1400., chunk=240, normalize=False):
     """Evaluate the actual nine anchor worlds in the inverse material chart, then freeze the tensor."""
     U, angle = np.broadcast_arrays(U, angle)
     if not U.size or chunk < 1:
@@ -54,7 +57,7 @@ def from_recovered_movie(movie, U, angle, power=1400., chunk=240):
     for start in range(0, U.size, chunk):
         part = slice(start, start+chunk)
         jets = np.stack([movie.jets(t, U.ravel()[part], angle.ravel()[part], True) for t in movie.times])
-        g, dg = tensor_and_gradient(jets, power)
+        g, dg = tensor_and_gradient(jets, power, normalize)
         target.append(g)
         gradient.append(dg)
     return (np.concatenate(target).reshape(U.shape+(2, 2)),
