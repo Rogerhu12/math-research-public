@@ -70,3 +70,7 @@
 ## R28：两个固定简单极核的完整原四位判据
 
 全文：[R28](results/R28-two-fixed-kernels-for-the-full-original-ordinary-fourth-digit.md)。所有充分大普通研究p，固定u₁=w与u₂=w·w∘[2]/2，对原Robert的一、二阶导数作一次有限平坦Haar，得到√d·Q(i)的N_{j,h}，模π^h无精度损失。3N₁,₄+N₂,₄/4非零modπ⁴当且仅当vπ(c_p(d))<4；可再用独立于两原行的ρ二位校准，得到共同unit下完整π⁴等式。固定整倍α清分母，h=4的特定Gaussian整数O(p⁴)，原跨p估值上界仍未证。原Teich值非零不推出其Gaussian近似trace复非零。
+
+## R29：两个固定connected核的完整乘法算子
+
+[完整证明](results/R29-full-multiplicative-operators-of-the-two-fixed-connected-kernels.md)。同一原Robert行的第二内算子在全部计数ℓᵗ上有(1/2,3/2)|c₂|界，归一后逆范数≤2；第一奇算子有统一polylog ℓ²逆界。真第二内迹的L¹范数≍p^(3/2)，为绝对内和方法的尖锐尺度。所有实际Gaussian外系数保留后，s²/s家族的modπ⁴值仍只是同一个原四位判据乘单位；p≡5mod8时两项还有同一字面外数组。单独族的复非零和可逆性没有证明原耦合的非零模π⁴。Euler点态公式引用#85R6，常数引用#86R39，未重复列为本会新输入。

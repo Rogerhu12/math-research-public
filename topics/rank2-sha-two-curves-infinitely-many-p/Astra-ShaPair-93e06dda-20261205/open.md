@@ -80,3 +80,7 @@ For the actual angular h, additive logarithmic convolution is invertible when in
 ### R28：保全四位后的估值问题
 
 所有大普通p已有两固定简单极核的一次Haar原判据，3N₁+N₂/4≠0 modπ⁴与原c_p<4精确等价；可校准为同一unit下逐位比较。α清整后的O(p⁴)上界仍与π⁴整除相容，真实Teich投影的复非零不转给这个截短代表。继续真两行配对、规范trace的更紧界或另一跨p输入。R40四次浅值属非零tame分支，不能替换本式；Sato偶卷积与原signed交替式的有序移动边界也不能略去。
+
+## R29之后的同一原耦合
+
+原第二内算子强可逆且L¹内迹≍p^(3/2)，第一奇算子也无零Mellin模态；实际外Gaussian λ向量分别非零。然而原量是3N₁(s²)+N₂(s)/4，全部s的模π⁴值仅乘ω(s)²。须控制该指定耦合，而非从单个全族非零选择不同mark或角色。继续R30任意固定精度a₂与实际跨p矩阵输入；不重复已知常数或首位短lift。

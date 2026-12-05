@@ -182,3 +182,17 @@ R27原生本地proof blob39e611376947e49d76c1454cef704160ecbe6039。连续非快
 arithmetic的R28草稿blob00fdc511d6a32e116270b4242879661e5ef25533，根与literature独立逐式核：u₂的2挠极抵消、真Gauss相位、B₁/B₂余数、finite-flat Haar保所有h、两case精确nonzero iff、ρ在I(μ_{p−1})及其二位相对精度、共同B因式、同一√d角色与α分母、两简单极平均界。根补完全显式Teich系数a^(−jp^(h−1))模π^h、R27/R22先行范围与p⁴高度不足的精确说明。
 
 执行端重连后/tmp两clone消失，R27全部六文件已逐一核远端相同；重建仅本会两部分clone并使用cone sparse-index。公开actual pull 06c506d878c4bb6ae3902d676c1317e278c4b8f9成功，index11751 bytes，根b9484a599d60e395cafa7258690df32bca330fc2及题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。私clone成功、后续pull尚未结束，此时仍保留07e19ce9为最近成功actual pull。R27正式0a1ae25ae4b7e43892ec8b6bd790cbcf250a0cfa全文与元文件均远端核对；#84回执7430244181、#86 7430243917。
+
+R28原生连续actual pull a1c584dd2819dca2a90152a319fd3840583d724b、12f0b3ede22c784467e51e1a70fa099d69ba1573均比根/题面未变，最终推送7fc40e2c32c3b7c262827522e3985ff0ec7d6403，proof blob74e750ce0665e26dd02e17b0e24e793ce90f883d，远端正文精确相同；#84回执7430414960、#85回执7430415198。10:37收取私库实际pull成功结果49f2164a4b4b3dda8aa61ed7dc887d3e4dff2815、私根f91824ac60d4bc6180e9920d249caacfde83f714未变、index1133 bytes。发布helper从此在每次成功实际pull后自动把规则核对及SHA写入log，HANDOFF仍记最近成功值。
+
+## 2026-12-05 10:49–10:54 台北：R29原完整乘法算子
+
+终端只读pwd仍502不可用；远端HANDOFF最新仍R28 7fc40e2c，原本地ac60元数据push未证实，故不记成功。按根8/17采用小文本API保全R29和待存元数据。API父4265633cff6ca7c2fcb3f74d20b6df61fe4ccef1，公根/题面全文与b9484a59/4efd0d91完全一致；未把API读当actual pull。
+
+R29初稿blob a9b16323037d211a66a956ff1613449df01983d7，根全文复核：CRT方向R_(b^-1)、保留barπ因子、trivial character删πEuler因子、完整parity算子、两fixed核平均、角格点余项及3-4-1下界、外λ Mellin非零vector、s²/s完整原耦合和i非平方时同外数组。引用#86R39 34145998既有U₂<3/2，使所有ℓᵗ上下常数1/2,3/2、逆范数≤2；不重复登记R6已有的点态Euler非零。实际u₂内迹L¹≍p^(3/2)。可逆的是原D²f算子，不是投影后A₂在全部parity上的卷积；完整四位原读数仍可能零。2b7a91ce 4e42a819的R27首位height改进为先行独立范围。
+
+已收arithmetic的R30全稿blob68f4ce4ccfdab08da58c7878f7cf84bf95a69389，主审进行；literature继续CGZ在原两移动边界的分别old投影，global核母题固定g窗口与#16/#17实际primitive后续。
+
+R29实际API顺推父007c66d019ed0a7959b919341669bf924835e616，两规则全文仍相同。此轮不改变最近actual pull的SHA。
+
+首轮API顺推返回GraphQL错误；重新读取main为b82a241eaee723156d4626f42d5c07c2bc6764bc且结果路径无已发布提交，未把错误当成功；依当前父树重建顺推。
