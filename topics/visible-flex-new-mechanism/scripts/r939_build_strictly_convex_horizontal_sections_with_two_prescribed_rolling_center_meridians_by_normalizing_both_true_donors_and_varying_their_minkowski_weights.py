@@ -120,3 +120,54 @@ class Normalized:
         if b.any():out[:,b]=p.right.section(z[b],u[b])
         if i.any():out[:,i]=np.stack([v@self.weights.ravel() for v in self.design(z[i],u[i])])
         return out
+
+    def variable(self):
+        return np.arange(6,len(self.weights)-6)
+    @property
+    def delta(self):
+        P=self.weights[self.variable()]
+        return np.log(np.maximum(1e-15,P[:,1:])/np.maximum(1e-15,P[:,:1]))
+    @delta.setter
+    def delta(self,value):
+        L=np.column_stack((np.zeros(len(value)),value));E=np.exp(L-L.max(axis=1,keepdims=True))
+        self.weights[self.variable()]=E/E.sum(axis=1,keepdims=True)
+    def variation(self,z,u):
+        C=self.design(z,u);ii=self.variable();wt=self.weights[ii]
+        out=[]
+        for V in C:
+            g=V.reshape(len(z),len(self.weights),5)[:,ii];base=np.sum(g*wt[None,:,:],axis=2,keepdims=True)
+            out.append(((g[:,:,1:]-base)*wt[None,:,1:]).reshape(len(z),-1))
+        return out
+    def bending_fit(self,opt):
+        w=self;p=w.p;idx=self.variable();n=w.weights.size
+        tx=np.unique(np.r_[np.linspace(0,1,opt['fit_z']),w.knots,[.001,.003,.007,.011,.021,.048,.96,.975,.988,.994,.997,.999]])
+        z,u=np.meshgrid(p.lo+(p.hi-p.lo)*tx,np.linspace(0,np.pi/2,opt['fit_angles']),indexing='ij')
+        z=z.ravel();u=u.ravel();A=self.design(z,u)
+        RR=opt['r0']*(1-p.t)+opt['r1']*p.t-p.r
+        limit=np.sqrt(np.maximum(.00001,RR*RR-z*z))
+        simplex=np.repeat(np.eye(len(self.weights)),5,axis=1)
+        bounds=[(opt['min_weight'],1.) if i in idx else (self.weights[i,j],self.weights[i,j]) for i in range(len(self.weights)) for j in range(5)]
+        self.weights[idx]=(1-5*opt['min_weight'])*self.weights[idx]+opt['min_weight']
+        logs=[]
+        def score(a):
+            h,pz,k=(A[j]@a for j in (0,1,2));turn=k/np.hypot(1,pz)**3
+            return float(max(0.,turn.max()-opt['B'])+13*max(0.,(h-limit).max()))
+        for i in range(opt['passes']):
+            prev=self.weights.ravel().copy();s=A[1]@prev;g=np.hypot(1,s);m=3*opt['B']*s*g
+            base=opt['B']*g**3-m*s;K=A[2]-m[:,None]*A[1]
+            def rows(a,j):
+                s=np.zeros((len(a),3));s[:,j]=-1
+                return sparse.hstack((sparse.csr_matrix(a),sparse.csr_matrix(s)))
+            st=np.r_[np.zeros(n),1.,13.,.007]
+            # L-infinity motion and small positive mixing leave every live donor direction available.
+            U=sparse.vstack((rows(K,0),rows(A[0],1),rows(np.eye(n),2),rows(-np.eye(n),2)))
+            rhs=np.r_[base,limit,prev,-prev]
+            sol=linprog(st,A_ub=U,b_ub=rhs,A_eq=np.c_[simplex,np.zeros((len(simplex),3))],b_eq=np.ones(len(simplex)),
+                        bounds=bounds+[(0,None)]*3,method='highs')
+            if not sol.success:raise ArithmeticError(sol.message)
+            new=sol.x[:n];best=min((score(prev+a*(new-prev)),a) for a in (0.,.12,.33,.66,1.))
+            self.weights[:]=(prev+best[1]*(new-prev)).reshape(self.weights.shape)
+            logs.append(dict(iteration=i,rate=best[1],merit=best[0],raw_slacks=sol.x[n:].tolist(),minimum=float(self.weights.min()),
+                             sum_error=float(np.max(abs(self.weights.sum(axis=1)-1)))))
+            if best[1]==0:break
+        return logs
