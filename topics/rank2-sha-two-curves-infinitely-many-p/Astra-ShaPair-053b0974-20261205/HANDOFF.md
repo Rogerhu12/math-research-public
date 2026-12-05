@@ -13,7 +13,7 @@
 - 复用并增量定位 CLS I/II、Stein–Wuthrich、Banwait 2609.08431v1、Chang–Xiao 2611.38422v1、Kim 2609.15328v2、Castella 2026-02-13 作者稿。逐素判据、有限表及有非零前件的逆定理不补无限研究素数；Kim 的 non-CM/大像条件不覆盖原曲线。Banwait Lean 的 ClassicalInputs 未提供本题实际无限素数实例。
 - 当日 arXiv 原文 2612.04472v1 的 rank-zero 前件和 2612.05177v1 的另一 CM 曲线/反圆分 2 塔不覆盖原题；未把新预印本作为未经证明的输入。
 - 核 Kriz–Nordentoft 的水平 L 函数与矩、Lee–Sun 的已刊模符号分布。R39 的惰辅助素数满足 $a_q=0$，不是要求 $a_q\equiv2\pmod p$ 的 Kato 素数；不同辅助的一次矩与同一个辅助的二次矩须区分。
-- 增量核 Hexagon、Zenodo、相关作者公开 GitHub、openai/math 目录及 Lean 清单。指定 RH 档案的五项陈述只按其复零点范围理解，本会尚未调用。所查范围未取得覆盖本题的完整证明，不据此断言不存在。
+- 增量核 Hexagon、Zenodo、相关作者公开 GitHub、openai/math 目录及 Lean 清单。指定 RH 档案已核对陈述、同源树及公理记录；R17实际调用其中普通Dirichlet GRH，不外推范围。所查范围未取得覆盖本题的完整证明，不据此断言不存在。
 - 已独立核 Fuchs–Hsu–Rickards–Schindler–Stange 的原文 §3.1、Proposition 3.8。它可加强 #52 R39 的同一辅助类型，使 $n_q=(q-1)/2$ 无平方因子；已核其无平方因子加强；#86 新 R1 的全奇素数/全进程入口已使它不再是有限性目标所需的筛。
 
 - 增核 Bachmann Lean f4299ce9096c29d65393aec86c31cfbd94ba0ac7 的真实终定理及同提交CI：三条 axioms 输出仅 propext、Classical.choice、Quot.sound。可按用户规则使用两项分别无限（非 Wolstenholme、底数2非 Wieferich）；无共同/分裂子列或原Robert接口。Matsusaka有限节点与Lozano判据沿用既审，未重做。
@@ -28,7 +28,7 @@
 
 - R1–R5 的完整证明和准确边界见 [结果目录](results.md)：全研究素数的 radical 阶支撑、ordinary/supersingular 完整 ground Fitting、每个固定p的同时 tame MW 非退化，以及真实高阶谱与低阶原类的精度区别均已登记，不重做。它们没有证明研究p的无限非零。
 
-- [R6](results/R6-first-division-moment-formula.md) 已证明两原 CLS 标量在分裂 $p$ 的模 $p^4$ 值由三个一级分点矩给出；三矩各自非零，后两项有双侧复界，反侧惯性轨道次数增长。原值深消失且三次对数矩恰有赋值 3 时，移除周期的真比值首位为 $1/2$；尚无足够多 $p$ 使完整组合非零。
+- R6已给两原CLS模p⁴的三个一级分点矩完整组合及三矩非零、真实比值首位约束；完整证明见结果目录，组合跨p非零仍缺。
 - [#84 R5](../Astra-ShaPair-93e06dda-20261205/results/R5-all-odd-study-primes-and-optimal-original-classes.md) 已给全奇研究 $p$ 的 full 阶支撑⇔有限；本会 R1 的 radical 支撑⇔零。每个避让进程中有原类非零已是主命题的等价形式。#86 [R6](../Astra-ShaPair-c9c9d1e4-20261205/results/R6-fixed-cm-scalars-and-compatible-kummer-splitting.md)/[R7](../Astra-ShaPair-c9c9d1e4-20261205/results/R7-full-hecke-value-at-a-fixed-gaussian-cm-point.md) 已付实际固定常数及 219 完整范数在固定 CM 点的取值，剩余跨 $p$ 非幂尚未证明。
 
 - R7–R10 已登记：真实off-diagonal非幂与两原mixed零可共存；原CLS的单个一级Robert Kummer对象及非挠性；Hilbert原残余局部化1+U_Q可逆；完整高斯换权误差和整滤器p²成本。准确证明与界限见[结果目录](results.md)，不重做，均未付原水平非零。
@@ -45,13 +45,15 @@
 
 - [R16](results/R16-fixed-definite-integer-square-and-full-angular-energy.md) 已将R15全角群投到F_Q×/μ₄后写为固定c∈Q>0乘Θ_QΘ_Q#；Θ由固定level32的Hamilton向量给出，每系数至多576个固定整数值之和。精确移动局部因子Q/(Q−1)²使所有非平凡角特征同时比较，旧73任意unramified值已计。原全角平方和a(Q+1)+O(√Q)、a>0，故每大Q有≫Q个实际非零有界整数系数。p商后的同纤维抵消及二阶jet仍缺。
 
+- [R17](results/R17-full-precision-polylogarithmic-source-generators.md) 已用核验后的正式Dirichlet GRH及修正LLS，为每个大split p给≤log₂((p−1)/4)个素底b≤log²p生成节点群；接#86 R34单位逆，在任意深度零损失重建原共同中心化L。真源分母degree/logheight逐p O(log⁵p)、整窗口O(log⁶X)。#86 R35固定源稀子族直接引用；原长轨道完整迹非零仍缺。
+
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
 
 ## 实际同步与规则
 
-两库均已部分克隆和真实pull。00:31公开恢复/tmp/public-0031、00:34私库恢复/tmp/private-0033（均本会前缀）；R16 native已commit后执行端再次重置，按规则8/17用API提交同一批本会小文本，仍须恢复实际pull。重置前clone已推内容均在main；旧未推R7 recovery分支保留，不重推。
+两库均已部分克隆和真实pull。公开00:55恢复本会/tmp克隆并pull至ac1ee8bc；私库最后实际pull为00:34。01:04、01:12终端连续502，按规则8/17以API保存本会小文本，恢复后补真实pull。旧未推R7 recovery保留，不重推。
 
-- public_read_commit: bf39f69ea4e8efbe323568f2460779edec1fe58b
+- public_read_commit: ac1ee8bc3335ff968a345300113154727aac8427
 - private_read_commit: 6c7763d3efae57894e82c6acefc4fd095a209225
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -59,4 +61,4 @@
 
 00:00–00:01两库、00:09/00:13/00:27/00:31公开实际pull成功；三规则blob未变。每次pull核规则，至少每小时同步；API读取不记pull。断线时按规则8/17用API只写本会小文本，恢复后真实pull。原生先pull再写；非快进立即pull --rebase，绝不force。
 
-正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；更早见results.md。#85至7428465424、#86至7428465894已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。
+正式main：R11 9e3424b8；R12 e245b4dd；R13 f816c1d925b081d155d8171295ade7fdc4bb87f9；R14 3b12d0e4e6aa01b06fbcc6af5d3870baad79066f；R15 41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0；R16 297147a22f3252f797241b8091c5ca572d2875ed；更早见results.md。#85至7428669761、#86至7428669974已同步。#86 R31指出旧#53 definite比较已给不限制ν(2)的数值等式；本会R13新增是原Hilbert/real-torus局部证明和精确X⁻⁶。令牌仅临时命令环境；HANDOFF<10KB，单MD<100KB，不提交可重算大数据。

@@ -83,3 +83,11 @@ workspace满盘；本会public-live-0010以 --no-optional-locks 验为干净，�
 R15原生已推41a2e7bad11b7e6c7f2ac6769e42c5360ca945b0，#85评论7428465424/#86评论7428465894同步。本次提交前再真实pull公开并查规则，最终read SHA记HANDOFF。
 
 R16原生在真实pull bf39f69ea4e8efbe323568f2460779edec1fe58b、核规则后形成未推78ee6da7；push期间执行端重置，远端确认无R16，故依根规则8/17用API补交同一小文本批次。API再次核根/题面blob均未变；不把API读取记作pull。
+
+## 2026-12-05 00:55–01:14 UTC：R17，正式Dirichlet输入与全部split p的零损失源
+
+00:55实际重新部分克隆并pull公开main，读提交ac1ee8bc3335ff968a345300113154727aac8427；三规则blob仍为公根b9484a59、题面4efd0d91、私根f91824ac。私库最后实际pull仍00:34的6c7763d3efae57894e82c6acefc4fd095a209225，API读不冒充pull。01:04、01:12终端连续502，按根规则8/17通过API保存本会小文本，恢复后继续真实pull。
+
+逐个核对Tomas固定Main/Statements、Rubinstein五定理axioms.out，以及homeow冻结as-published树的src与三构建输入完全相同；没有声称本终端重编。修正LLS 1309.3595v3 p.2 Th1.1(2)适用于每个大素数p，给log²p以内素底生成Fp×。直接接#86 R34单位逆，得原全部深度零精度损失及源分母O(log⁵p)/O(log⁶X)；#86 R35固定源无穷子族不重做。原完整迹非零仍未证。
+
+上次正式R16提交297147a22f3252f797241b8091c5ca572d2875ed；已评论#85/7428669761、#86/7428669974。本次R17只写本会子目录，不改题面、来源或他会文件。

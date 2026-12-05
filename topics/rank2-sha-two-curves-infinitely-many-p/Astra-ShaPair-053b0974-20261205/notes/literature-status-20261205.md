@@ -55,3 +55,11 @@ Bourgain, Ford, Konyagin, Shparlinski, *On the divisibility of Fermat quotients*
 R16使用Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, Algebra & Number Theory 8 (2014), §2 (2-1) 的一般Waldspurger product公式与局部测度，不套用有额外Heegner条件的简介特例。根已独立读[原刊PDF](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf) pp.2542–2543。移动Q与旧73的球面树积分在R16完整推导。BHKО 2408.13932v3 (3.9)之后的raw式仅作一致性核对；其水平非消失定理未使用。
 
 另核Lapid–Rallis, Annals of Mathematics157(2003),891–917, Theorem1与p.892的GL2特例，[原刊PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n3-p05.pdf)。单位化平凡中心角色的cuspidal GL2中心值非负，直接适用原两个CM Hecke因子，故给R15 faithful谱非负；它不提供整数平方根或目标估值上界。
+
+## R17 的实际外部输入核验（2026-12-05 01:14 UTC）
+
+正式Dirichlet GRH这次已调用，不再是仅列书目。指定Tomas a6ac91a412dcbaab31801355ec5707024a71bf65的extracted/lean/src/Main.lean与Statements.lean，blob dbd5db70bc11b35f18fa5751216ab335321e7bfc、1cd1bce93344065936b2b392b23306254e0785ef，给任意复Dirichlet角色临界带零点及配套半平面非零陈述。Rubinstein 3f4ae74ead6ece45cc34693d6e8158d3d9bafc9b的axioms.out五项均仅标准propext/Classical.choice/Quot.sound。homeowmorphism原发布树40e56bab026552e089d7afcfeff08d2defb9c005与Tomas指定目录的src、lake-manifest、lakefile、lean-toolchain四对象完全相同；其dfb571ff830b527224f1af09b00c7cccfc3b7ab3的verification/RESULTS.md明确核验冻结树。本会亲读和逐对象比对，未冒称当前环境重编。
+
+LLS采用修正稿arXiv:1309.3595v3（2016-12-08提交），p.2 Th1.1(2)：q≥3000且无小于log²q的素因子时，每真子群遗漏一个≤log²q的素数。q=p素数自动满足额外前件，因此短素底生成Fp×。已刊Math.Comp.84(2015)2391–2412，DOI10.1090/S0025-5718-2015-02925-1；corrigendum10.1090/mcom/3261。不用旧稿其他定理的旧常数。
+
+R17正文提供精确固定提交链接、公理记录与推导。这里只调用普通DirichletGRH，不调用一般数域/Artin/椭圆曲线GRH；LLS亦不提供原CLS非零。#86 R34/R35已直接引用。

@@ -31,3 +31,5 @@
 - [R15](results/R15-fixed-integral-autocorrelation-for-original-angular-sums.md)（已证明，中间结果）：原219全部angular blocks由固定整数D₀统一整化；在两移动Q处全分歧与零迹使完整自相关可除有理Q而得Z[C_p]元。成功落I⁴\I⁵，失败落I⁸；无p-place Frobenius附加条件。更有先于研究p定义的统一Z[G_Q]元，向每个p商的推送无倍数。尚无无穷研究p的最低深度，也未从整性单独声称正性。
 
 - [R16](results/R16-fixed-definite-integer-square-and-full-angular-energy.md)（已证明，中间结果）：R15全角自相关在F_Q×/μ₄上等于固定正有理数乘一个真整数向量的Gram。该向量来自固定level32 Hamilton形式，每系数有576项的统一界；所有角字符的移动局部因子精确为Q/(Q−1)²。固定Brandt算子给全角能量a(Q+1)+O(√Q)、a>0，因此每大Q有正比例非零有界整数系数。原order-p商上的最低深度尚未证明。
+
+- [R17](results/R17-full-precision-polylogarithmic-source-generators.md)（已证明，中间结果）：核对指定Lean的普通Dirichlet GRH陈述、同源树及公理核验后，用修正LLS Th1.1(2)为每个大split p选≤log₂((p−1)/4)个素底b≤log²p。#86 R34单位逆由这些真源在任意深度零损失重建原共同中心化迹。逐p/整窗口共同源分母degree、logheight分别O(log⁵p)、O(log⁶X)；原完整长轨道迹非零仍未证明。
