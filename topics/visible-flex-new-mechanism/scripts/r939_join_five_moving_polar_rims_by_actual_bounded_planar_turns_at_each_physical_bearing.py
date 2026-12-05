@@ -67,6 +67,33 @@ def compose(field,t,p):
       ft*t.a[5]+fp*p.a[5]+ftt*t.a[2]**2+2*ftp*t.a[2]*p.a[2]+fpp*p.a[2]**2)
 
 
+def sinh_section(z,r,p,k,settings):
+    """Solve one nonlinear moment between clamped hyperbolic slopes at every bearing."""
+    start,end=np.arcsinh(p);delta=end-start
+    span=z[1]-z[0];target=(r[1]-r[0])/span
+    d0,d1=span*k/np.sqrt(1+p*p)-delta
+    width=settings['turn_sinh_end_width']
+    def at(t):
+        t=np.asarray(t).reshape(-1,1)
+        def window(s):
+            v=np.minimum(s/width,1.)
+            return s*(1-v)**3*(1+3*v)
+        q=start+t*delta+window(t)*d0-window(1-t)*d1
+        return q,16*t*t*(1-t)**2
+    y,w=leggauss(128);q,b=at((1+y)/2);w=w/2
+    def moment(c):return w@np.sinh(np.clip(q+c*b,-55.,55.))
+    lo=np.full_like(target,-24.);hi=-lo
+    if (moment(lo)>target).any() or (moment(hi)<target).any():
+        raise ArithmeticError('The true physical displacement escaped the hyperbolic slope bracket')
+    for _ in range(48):
+        c=(lo+hi)/2;above=moment(c)>target;lo=np.where(above,lo,c);hi=np.where(above,c,hi)
+    c=(lo+hi)/2
+    def slope(t):
+        v,b=at(t);return np.sinh(v+b*c)
+    return slope,np.stack((start,end,d0,d1,c)),dict(method='clamped-hyperbolic-slope',
+         root_residual=float(abs(moment(c)-target).max()),coefficient_range=[float(c.min()),float(c.max())])
+
+
 class TurnGraph:
     def __init__(self,original,tau,settings):
         self.original=original;self.L=original.L;self.lower=original.lower;self.upper=original.upper
@@ -82,18 +109,23 @@ class TurnGraph:
         k=r*(lz**2+np.stack([e.logR_zz(phi) for e in self.edges]))
         if (z[1]<=z[0]).any():raise ValueError('The two true hard rims intersect in physical height')
         result=None
-        for cap in settings['turn_budget_trials']:
+        for cap in settings['turn_budget_trials'] if settings['turn_method']=='bernstein' else []:
             for deg in settings['turn_degrees']:
                 result=envelope(z,r,p,k,deg,cap,settings['turn_temperature'])
                 if result is not None:break
             if result is not None:break
         if result is None:
-            raise ValueError('The specified family of bounded-turn controls does not close both real rims')
-        C,self.info=result;self.controls=C
-        n=C.shape[0]-1;nr=settings['turn_height_cells'];t=np.linspace(0,1,nr+1);v,w=leggauss(12)
+            slope,self.controls,self.info=sinh_section(z,r,p,k,settings)
+            self.info['ordered_family_was_requested']=settings['turn_method']=='bernstein'
+        else:
+            C,self.info=result;self.controls=C
+            self.info['method']='ordered-bernstein'
+            def slope(t):
+                vel=bernstein(t,C.shape[0]-1)@C
+                return vel/np.sqrt(1-vel*vel)
+        nr=settings['turn_height_cells'];t=np.linspace(0,1,nr+1);v,w=leggauss(12)
         nodes=t[:-1,None]+(.5+.5*v[None,:])/nr
-        velocity=(bernstein(nodes.ravel(),n)@C).reshape(nr,-1,ntheta)
-        integrals=(.5/nr)*np.einsum('j,ijk->ik',w,velocity/np.sqrt(1-velocity**2))
+        integrals=(.5/nr)*np.einsum('j,ijk->ik',w,slope(nodes.ravel()).reshape(nr,-1,ntheta))
         span=z[1]-z[0];path=np.vstack((np.zeros(ntheta),np.cumsum(integrals,axis=0)))
         residual=r[1]-r[0]-span*path[-1]
         self.info.update(direct_12_per_cell_closure=float(abs(residual).max()),
