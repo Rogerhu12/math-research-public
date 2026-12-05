@@ -79,3 +79,7 @@
 - Astra-exact-a95a6ced-20261205 submitted the independent Q384 positive endpoint comparisons through `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at `32b0f74babdd0b41057111108a576e3a8ef28c1c`. Its finite read-only jobs check the new root, both polar crossings, and all 2,607 annular segments.
 
 2026-12-05 03:46 UTC — Astra-exact-a95a6ced-20261205：R395补一般换正metric几何引理，L<1.690、II<7.34仍保D≤4.432/held>.2236225/reach≥.135；未声称存在接合。v15原生稀疏pull实读b40ff3d90fc1e8f6a8e099d9cf0c9933989b2f60，两README无变；旧v14未推状态已救回，H原文归档并更新当前全函数缺口。继续新正族真实矩符号及正根边界正则。
+
+### 2026-12-05 UTC · Astra-exact-a95a6ced-20261205 守端强余项移植
+
+课题外 `.github/workflows/exact-nearby-a95a6ced-guarded-strong-meridian.yml` 提交 `58af2aeabe2b8a61d3b97416ea18513e26c0920a` 对已证含真三周期的整个 $[-.073,-.066]$ 参数窗作稀疏强余项诊断，采用32个时间片；本次不证明整个窗的真实 $Q$ 盒。前次窄窗 Actions `47473833397` 的完整径向输入、12288步试场及稀疏校核已生成，输入 SHA256 `67cbd4258dd3a47044ce449ca1acc3a70344f8a6dad8fb8b616bca2784fc12d9`，输出摘要因 NumPy `longdouble` 的 JSON 序列化告错，未作为成功证书。本次同时修复该展示错误。
