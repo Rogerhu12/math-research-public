@@ -152,7 +152,7 @@ def main(a,c):
             moving=MovingDisk(t,fit,layout['quad'])
             pos,left,right,X=stage(W,wa,x,u,base,moving)
             for mode,v in enumerate(c['blends']):
-                coordinate=(1-v[0])*(pos[2]-.022)/(.945-.022)+v[0]*(X-x[1])/(1.-x[1])
+                coordinate=(1-v[0])*(pos[2]-.022)/(.945-.022)+v[0]*(X-x[1]-.004)/(.985-x[1]-.004)
                 weight=mean_speed_ramp(coordinate,v[1]);Y=pack([l+weight*(r-l) for r,l in zip(right,left)])
                 # Restrict to the genuine cap, where both the height and material
                 # blend already reach one. The endpoint norm cap is a separate map.
