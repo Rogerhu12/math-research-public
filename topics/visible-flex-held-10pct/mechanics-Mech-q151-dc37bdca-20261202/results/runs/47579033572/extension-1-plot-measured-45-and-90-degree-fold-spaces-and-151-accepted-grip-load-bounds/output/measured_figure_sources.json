@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "148": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_after_four_replayed_chronological_prefixes_4f20805d.json",
+      "bytes": 35911,
+      "sha256": "6e5736c8dbf7b5b15ddf161f4d1f3090f67533265dfb6c0a6192db92071cc6ae",
+      "git_blob": "b35e1e9ab9bf5d003bb4f05c7779e89ce816990b"
+    },
+    "a45": {
+      "path": "results/source_receipts/a45_M11_actual_fold_and_a30_three_K81_trials_before_fourth_source_4f20805d.json",
+      "bytes": 16372,
+      "sha256": "1fd0ae910da22dd3335fb0f1d13481abbb9f81594aa611f32e5accef583aa8c6",
+      "git_blob": "4439119a8c3c42ede4672c5efd3ace212bef00d2"
+    },
+    "a90": {
+      "path": "results/source_receipts/a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.json",
+      "bytes": 16718,
+      "sha256": "179f398a4c0af5616254fc7a1cb7aef7c6acf1bfa0e57afe186a8f3e55e76661",
+      "git_blob": "294c07291262513608711e9598d184f5c9f54592"
+    },
+    "H6FF": {
+      "path": "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+      "bytes": 29757,
+      "sha256": "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6",
+      "git_blob": "91da71781b9984e942f2729a5ae27344c3a0cde1"
+    }
+  },
+  "images": [
+    {
+      "path": "measured_fold_centers_M9_M11_and_adjacent_responses.png",
+      "bytes": 92130,
+      "sha256": "018c523d8c9c39b24e1e4df7750ab83f726a860015f0f5baf53179d38331a431"
+    },
+    {
+      "path": "grip_first_return_measured_151_load_bounds_and_coverage.png",
+      "bytes": 115233,
+      "sha256": "ea071bc03b2e314aef156311ca198aa06fcf8c2adb210d36f6c0c293d24408a8"
+    }
+  ],
+  "numerical_evaluations": 0,
+  "measured_grip_case_controls": 151,
+  "complete_grip_return_paths": 0
+}

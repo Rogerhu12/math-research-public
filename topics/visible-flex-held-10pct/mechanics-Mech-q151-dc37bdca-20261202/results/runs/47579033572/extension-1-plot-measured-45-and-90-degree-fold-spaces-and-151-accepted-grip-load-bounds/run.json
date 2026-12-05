@@ -1,0 +1,35 @@
+{
+  "attempt": "1",
+  "case": "plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds",
+  "job": {
+    "args": [
+      "--out",
+      "{out}",
+      "--registration",
+      "parameters/plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d.json",
+      "--sha256",
+      "77477366d88e6212d8d9b180ed184b819246904bcb66cfc3c2d0ccd9f221a996"
+    ],
+    "name": "plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds",
+    "script": "plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1782, "sha256": "bb995fba36ba394d695dfe26d01372ba5f49ff526656074c2d3b83b0db2787ec"},
+    "grip_first_return_measured_151_load_bounds_and_coverage.png": {"bytes": 115233, "sha256": "ea071bc03b2e314aef156311ca198aa06fcf8c2adb210d36f6c0c293d24408a8"},
+    "measured_figure_sources.json": {"bytes": 1727, "sha256": "93d4136e84d08872f5f2e170f6be54ec429cf54371a60981b8ed9e8713c919f3"},
+    "measured_fold_centers_M9_M11_and_adjacent_responses.png": {"bytes": 92130, "sha256": "018c523d8c9c39b24e1e4df7750ab83f726a860015f0f5baf53179d38331a431"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "8c10fb05ca40f5b68194a937fbcea7c45e1782c1c1b612324f1fc1befe09fb5b",
+  "run_id": "47579033572",
+  "script_sha256": "71f4ed084f964f032f859e8e28fb18531c232cff7fbbb09e6ae4b1caafd85f1f",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "2263f74c1bd13ad645905155b733be204de394b2"
+}
