@@ -1,0 +1,47 @@
+{
+  "degree": 60,
+  "h_mm": 0.0019089911941051888,
+  "chord": 0.16821778205495375,
+  "archives": {
+    "middle": {
+      "run_id": 47473411933,
+      "archive_id": 15919805973,
+      "archive_name": "q151-extension-47473411933-1-fold-a60-own-3745-wall-derivative-and-relaxed-force-flanks",
+      "archive_bytes": 1687744943,
+      "archive_sha256": "e59094cbe01912a30b994fe6cab0eec11f2c27838e4a08ce650ece75ae1827ce",
+      "source_commit": "52553fd7bbf4b7357bdf04de90d0fc969d2a1b3b"
+    },
+    "saddle": {
+      "archive_id": 15943137009,
+      "archive_name": "q151-extension-47541350997-1-a60-connected-affine-saddle-from-four-accepted-sections-and-G5-block124",
+      "archive_bytes": 2097893589,
+      "archive_sha256": "6e4be4e7a3465cf035ab25b7dd63ee5f79188a0f801c6c9d3cb05bd9650a2654",
+      "run_id": 47541350997,
+      "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+      "root_sha256": "c29da1830b0315ea90cb9059982828efcf866b087db6e1127ccc6726427cd287",
+      "root_bytes": 52802
+    }
+  },
+  "records": {
+    "branch": [
+      "results/source_receipts/a60_actual_3745_wall_reaction_and_three_positive_thickness_sections_4f20805d.json",
+      "6102c366f2fe65229e4e1d32bbff5128496ee0598c628deeed0805cc2d954552"
+    ],
+    "pair": [
+      "results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json",
+      "28bb8c92794c6b92c4d2256dbbf3aa2a96d9084ac63e0765eb8b325fbe632c4e"
+    ],
+    "physical": [
+      "parameters/fold_a60_physical_wall_sections_from_3745_actual_field_4f20805d.json",
+      "95a3998ca7f6dbdfc6a95e419fdfc5e8f797acce965a5d883003c0cfc555fad2"
+    ],
+    "released_well": [
+      "results/source_receipts/a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.json",
+      "d2ce7d156ce904922d0d5ff58aa0aa330e79c0e10e44da45663425039078eaa6"
+    ]
+  },
+  "operators": {
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py": "ab1e5493320b098e307dcb00841bae546b9a3880873b2528ce854e9964434e77"
+  }
+}

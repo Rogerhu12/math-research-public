@@ -1,0 +1,40 @@
+{
+  "archive": 15947977907,
+  "archive_bytes": 11887,
+  "archive_sha256": "7fc6f40e8bc30e325259c046e4d5df53ad8fbd4145e1b78eb0420638e88a5e10",
+  "run_id": 47556082584,
+  "job_id": 145786558147,
+  "publication": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+  "sources": {
+    "report": {
+      "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+      "path": "results/runs/47556082584/extension-1-H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses/output/H010_five_actual_half_fields_and_source_comparisons.json",
+      "bytes": 62030,
+      "sha256": "c557495701aa4fa0fc5c63b69fa57b4c5d2a698198e790f8ccabce004d3b91ff"
+    },
+    "manifest": {
+      "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+      "path": "results/runs/47556082584/extension-1-H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses/run.json",
+      "bytes": 1854,
+      "sha256": "1822ed96e313d63c0dcf0a0c1f4689e41b86e050ac598a5e8b2eebf8aa3ce2bf"
+    },
+    "registration": {
+      "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+      "path": "parameters/H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.json",
+      "bytes": 12561,
+      "sha256": "589f73db78df28a8bedd1b8a7f703ddd9ddd7791d927aa290e8be6b3c22bb71f"
+    },
+    "physical_plan": {
+      "ref": "b2baa135d268a9d2b964073b2a22e2f085ebc003",
+      "path": "parameters/amplitude_H150_h010_five_actual_half_material_verified_axes_4f20805d.json",
+      "bytes": 2938,
+      "sha256": "34e597e8ee423cdaba978494bb39c14493fc8453ec981e605d25d89ff5e31e67"
+    },
+    "original_G3_manifest": {
+      "ref": "f588b7bef2b7b79b2698950f5476ab5257bbcb60",
+      "path": "results/runs/47504220341/extension-1-H010-five-half-fields-short-G3-search-from-measured-force-and-inverse/run.json",
+      "bytes": 27366,
+      "sha256": "5ad48041d0871b7ecceb131d135dbb60a4b6626ee9b15116b58be95c9d75e1a8"
+    }
+  }
+}

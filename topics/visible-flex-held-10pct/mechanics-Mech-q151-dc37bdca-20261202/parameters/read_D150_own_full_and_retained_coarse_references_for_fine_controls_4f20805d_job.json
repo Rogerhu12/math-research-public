@@ -1,0 +1,14 @@
+{
+  "name": "read-D150-own-73-point-archive-with-recorded-diameter-reference-labels",
+  "script": "read_D150_own_full_and_retained_coarse_references_for_fine_controls_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_D150_own_full_and_retained_coarse_references_for_fine_controls_4f20805d.json",
+    "--sha256",
+    "a2d20378a4fb77735902ccda7a0ee8826082631df1b0c6d44c0db40ef1352e38"
+  ]
+}

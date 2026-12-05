@@ -1,0 +1,14 @@
+{
+  "name": "a60-release-last-chord-from-actual-middle-well-and-saddle-physical-operators",
+  "script": "a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.json",
+    "--sha256",
+    "eb43745f2f53b9412c473671d808ff5676213fcfe8232bdba7892a1766be5645",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
