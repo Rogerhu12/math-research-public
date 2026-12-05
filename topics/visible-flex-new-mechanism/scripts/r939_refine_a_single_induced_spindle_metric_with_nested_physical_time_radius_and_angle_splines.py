@@ -111,6 +111,20 @@ class Site:
                     kpoint=[self.t,self.s[a],self.u[a]],ball=gap)
 
 
+def cells(groups,grid,end):
+    nt,nr,na=grid
+    counts=np.zeros((nt,nr,na),dtype=np.int64)
+    for group in groups:
+        for f in group:
+            ok=abs(f.s)<end
+            ir=np.clip(np.floor((f.s[ok]+end)*nr/(2*end)).astype(int),0,nr-1)
+            ia=np.floor((f.u[ok]%(2*np.pi))*na/(2*np.pi)).astype(int)%na
+            it=min(nt-1,int(np.floor(f.t*nt)))
+            np.add.at(counts[it],(ir,ia),1)
+    return dict(grid=grid,empty=int(np.count_nonzero(counts==0)),min=int(counts.min()),
+                max=int(counts.max()),total=int(counts.sum()),cells=int(counts.size))
+
+
 def scores(groups,x,balls):
     rows=[]
     for group in groups:
@@ -176,6 +190,8 @@ def run(cfg,out):
         level=Level(cfg,grid);setup(groups,level);zero=np.zeros(level.num)
         before=scores(groups,zero,False);peak=max(a['e'] for a in before)
         r=dict(grid=grid,dim=level.num,before=before,solves=[],trials=[],chosen=None)
+        r['training_cells']=cells(groups,grid,cfg['deform_end'])
+        r['octants']=cells(groups,[2*j for j in grid],cfg['deform_end'])
         report['levels'].append(r);save()
         parts=[item for group in groups for f in group for item in f.assemble(peak-cfg['refine_requested'],cfg)]
         A=sparse.vstack([a[0] for a in parts],format='csr');b=np.concatenate([a[1] for a in parts])
@@ -239,7 +255,8 @@ def run(cfg,out):
         with np.load(out/f'nested-selected-{ix}.npz') as a:v=a['x']
         before=scores([new],np.zeros_like(v),True)[0]
         after=scores([new],v,True)[0]
-        report['held'].append(dict(grid=grid,before=before,after=after))
+        report['held'].append(dict(grid=grid,before=before,after=after,cells=cells([new],grid,cfg['deform_end']),
+                                   octants=cells([new],[2*j for j in grid],cfg['deform_end'])))
         for f in new:f.Y=f.jets(v)
         save()
     z['physical_world']=np.stack([f.Y for f in new])
