@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[跨帽条带每个截面的实际转动和平移](notes/2026-12-05-47536563077-three-interior-strip-corrections-improve-the-transverse-returns-and-a-finite-physical-step-lowers-the-two-held-spindle-errors.md)在固定初始度量上降了三步，实际空间取一个1/8步。两盲网度量误差降至 .184948/.185441，最坏主曲率仍为1.573769/1.538290，半径 .716 的相反法球仍穿 .007200/.007531。末圈逐角恢复的上帽极点散度为5.12–5.93，整帽换一个刚姿不能消去这些角差；下一求解需让全域材料梯度可积，或直接求真正近等距的空间梯度。
+
 [八条整路径的旋转与位置联合控制](notes/2026-12-05-47535230662-two-global-spindle-tensor-steps-shorten-the-cap-return-error-and-a-constrained-physical-step-has-mixed-held-results.md)在固定初度量上取两个Gauss形步，最大末位置差 6.2554→5.9349，最大转角仍2.7049弧度。原39600行的实际空间导原样复用，新增869几何行后取1/32真物步；三独网误差 .18555/.18531/.18578，两网反升，最坏球穿 .00822。当前需要的是整环所有中间站的一致曲率矩及真物形/单度量精化。[任意Möbius像的球面Hopf环面](results/R939-a-fixed-marked-torus-metric-has-at-most-two-euclidean-classes-of-mobius-images-of-spherical-hopf-tori.md)对一个给定标记欧氏度量至多有两个全刚配类，因此在这一代数族内不能取非刚连续精确电影；不排一般环面。
 
 [固定真初度量上的Gauss形与八条跨帽空间架路径](notes/2026-12-05-47534442839-exact-gauss-shape-targets-match-the-two-spindle-caps-but-develop-to-different-poses-along-eight-crossing-paths.md)已实际求值。五个末帧的行列式及真帽形误差均低于 $5\times10^{-15}$，单三角回转RMS约 .005–.008，但跨两硬帽路径的末姿误差仍可达2.6705弧度、位置误达6.5953。一条完整990系数真物形方向降连接残而坏固定度量与球，六幅全未取。已有[有号连接矩与真实上帽回接公式](results/R939-the-two-material-frame-connections-and-one-radial-curvature-moment-control-a-developed-surface-on-the-fixed-spindle-metric.md)，下一须实际降低相距完整两端的姿态分歧和材料域内度量残；秩与惯性限制、连续全管尚在。
