@@ -15,6 +15,21 @@ on:
         required: false
         default: false
         type: boolean
+      material_57b2_b64:
+        description: Optional exact 57b2 numerical material state
+        required: false
+        default: ''
+        type: string
+      material_8f0f_b64:
+        description: Optional exact 8f0f numerical material state
+        required: false
+        default: ''
+        type: string
+      material_68c0_b64:
+        description: Optional exact 68c0 joint physical-material state
+        required: false
+        default: ''
+        type: string
 permissions:
   contents: read
   actions: read
@@ -63,6 +78,12 @@ jobs:
           ids = dict(seed_5a0b_b64=('state-1.npz','5a0b3460266142847bbe9c305cf4dfffd52483106a28aff718c24a4e292646ff'),
                      dual_da28_b64=('physical.npz','da28d692e102e939ff0e6f91b24a28fd03e4912e4b338ebd67e063b7ecb189ab'))
           supplied = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())['inputs']
+          for key, name, digest in (
+              ('material_57b2_b64','material-57b2.npz','57b2b44a8caeec1f171baa547dfda6216ce65e9b5bd84a6980d51321e8b7a1f8'),
+              ('material_8f0f_b64','material-8f0f.npz','8f0f80c33e72738a33150c3dc8ad5d242c846910d9d9a31d1fa3174c9bf0203f'),
+              ('material_68c0_b64','material-68c0.npz','68c025a84a0f4e6890bc198ed9c8583215755dca079582fa94a1c6fcf9d151c1')):
+              if supplied.get(key):
+                  ids[key] = (name,digest)
           out = Path('out')
           (out/'states').mkdir()
           for field,(name,expected) in ids.items():
@@ -177,6 +198,15 @@ jobs:
           print(json.dumps(dict(covered=len(rows),tested=sum(int(r[3]) for r in rows),
                                 leaves=sum(int(r[4]) for r in rows),sha256=hashlib.sha256(p.read_bytes()).hexdigest())))
           PY
+      - name: Re-evaluate the exact saved joint material state on the complete R1328 body
+        if: inputs.material_68c0_b64 != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -u "$TOPIC/199e704e_material_dual.py" . out/material-joint \
+            --resume out/states/material-68c0.npz \
+            --physical-seed out/states/state-1.npz --physical-state out/states/physical.npz \
+            --rounds 0 | tee out/material-joint.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
