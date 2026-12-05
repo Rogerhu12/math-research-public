@@ -209,3 +209,5 @@ Native111双真实pull13:42:32，四文件同、QUEUE本会话进行中，push57
 
 2026-12-05 14:15 UTC — root：47527065421真A2逐格全谱仍科学中；新的有限dual→Q/2Q:II核3629d8d6/efe3f4b6及独立材core28f01318/cb3b3752已备，未称实返。
 完整恢复detail 2965d8da/c3b2470e接前H c711fda1/801664c5；下一固定475273新实际初g。cap父峰−1.81921纠正已记，真初D允许r=.298但仍需全域认证；Native112已触发。
+
+- 2026-12-05 14:21 UTC — [47528844342 and 47529311571, free hard caps](notes/2026-12-05-47529311571-two-free-spindle-caps-reach-the-prescribed-pole-separation-while-the-complete-initial-metric-and-rolling-balls-still-fail.md). Corrected the superunit elliptic integral, then solved eight polar velocity columns and forty finite spatial updates. The terminal pole distance is 7.30. Four complete layouts retain strain above .221 and positive ball penetration.
