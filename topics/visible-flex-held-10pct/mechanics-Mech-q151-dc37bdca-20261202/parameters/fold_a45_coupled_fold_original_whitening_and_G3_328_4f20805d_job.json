@@ -1,0 +1,20 @@
+{
+  "name": "a45-positive-fold-measured-whitening-from-own-complete-G3-328",
+  "script": "fold_a45_coupled_fold_original_whitening_and_G3_328_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_connected_pair_actual_center_4f20805d.json",
+    "--request-sha",
+    "4202960857366e06d0f137b100e55aa2999de31a38a11c157c08fef87c818718",
+    "--minutes",
+    "267",
+    "--resume",
+    "47510675329/1/a45-coupled-positive-wall-fold-from-measured-connected-pair/15930454197/4649181bcf49c15d5cf1db2e4f75e6477b6f99cef22119bb745fc744810668a5"
+  ]
+}
