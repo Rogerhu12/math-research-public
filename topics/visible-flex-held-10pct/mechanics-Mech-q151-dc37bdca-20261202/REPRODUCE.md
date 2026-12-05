@@ -906,3 +906,7 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 批次212：自身原块与原始回程
 
 [复现212](notes/reproduction_batch212_4f20805d.md)列三个任务：45°自身两原场的M11增广折点，H.8方位回程原档，90°薄1%原档。M11近满井正式JSON由同名JS接收器按四完整原件逐字重放。原受理点/矩阵复用，读档无新物理积分；639内核候选尚未启用，不当作已验证加速。
+
+### 批次212a：旧完成记录原样恢复
+
+[归档说明](notes/reproduction_batch212a_capacity_4f20805d.md)列37份完整原件、不可变Git来源与保留数据的核验范围。既有恢复器新增同名目录，在原计算读文件前按字节、Git对象和SHA恢复；本批无数值重算。

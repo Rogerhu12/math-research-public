@@ -25,6 +25,7 @@ def main():
         ("archived_completed_L2_amplitude_path_summaries_4f20805d.json", "q151-exact-git-finished-L2-path-summaries-v1", "finished_L2_path_summary"),
         ("archived_retired_work_diagnostics_4f20805d.json", "q151-exact-git-retired-work-diagnostics-v1", "retired_working_check"),
         ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
+        ("archived_completed_grip_replays_and_phase_plot_records_4f20805d.json", "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1", "completed_output_record"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
     )
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
@@ -68,6 +69,28 @@ def main():
     def verify(item, member):
         name = Path(item["path"])
         matches = name.name == member
+        if member == "completed_output_record":
+            parts = name.parts
+            own_output = (len(parts) >= 6 and parts[:2] == ("results", "runs")
+                          and parts[2].isdigit() and parts[3].startswith("extension-1-")
+                          and parts[4] == "output")
+            run_id = int(parts[2]) if own_output else 0
+            if item["kind"] == "native_grip_resume":
+                matches = (own_output and 46978155586 <= run_id <= 47149935428
+                           and parts[3].startswith(("extension-1-contact-", "extension-1-resume-contact-"))
+                           and parts[5:] == ("contact_resume.json",))
+            elif item["kind"] == "retired_radial_detail":
+                matches = (own_output and 47453163981 <= run_id <= 47498768423
+                           and parts[3].startswith("extension-1-contact-H020-soft-free-out295-")
+                           and parts[5:] == ("ritz_result.json",))
+            elif item["kind"] == "superseded_plot_metadata":
+                matches = (own_output and 47270394616 <= run_id <= 47453163981
+                           and parts[5:] == ("phase_history_figures", "figures.json"))
+            elif item["kind"] == "applied_storage_plan":
+                matches = (own_output and run_id in (47461397725, 47470826871, 47475712151,
+                                                     47485623108, 47487654057)
+                           and parts[3] == "extension-1-archive-old-owned-run-manifest-bodies"
+                           and parts[5:] == ("archival_plan.json",))
         if member == "retired_working_check":
             parts = name.parts
             old_case = (len(parts) >= 5 and parts[:2] == ("results", "runs")
@@ -181,6 +204,7 @@ def main():
     restored_phase_summaries = 0
     restored_contact_details = 0
     restored_held_spectra = 0
+    restored_old_output_records = 0
     sources = sorted(pending)
     if any(len(s) != 40 or any(c not in "0123456789abcdef" for c in s) for s in sources):
         raise ValueError("Invalid immutable source commit")
@@ -220,7 +244,9 @@ def main():
         restored_phase_summaries += sum(member in ("path_summary.json", "finished_L2_path_summary") for _, member in items)
         restored_held_spectra += sum(member in ("retired_held_spectrum", "earlier_positive_spectrum") for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
-    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra,
+        restored_old_output_records += sum(member == "completed_output_record" for _, member in items)
+    print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_progress - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra - restored_old_output_records,
+                          restored_old_output_records=restored_old_output_records,
                           restored_retired_held_point_spectra=restored_held_spectra,
                           restored_completed_contact_details=restored_contact_details,
                           restored_prior_phase_summaries=restored_phase_summaries,

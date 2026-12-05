@@ -1,0 +1,765 @@
+{
+  "schema": "q151-engineering-extension-publication-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": "212a",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "changed_regular_files": [
+    {
+      "path": "results/source_receipts/archived_completed_grip_replays_and_phase_plot_records_4f20805d.json",
+      "ref": "d4be78bbcf412ea41dda49ad528e5e8767c5a76d",
+      "bytes": 56162,
+      "sha256": "0d7f9bac676633e663c2a7d9394b9ca7b0625a23dd2ef405b4bf1e1d977fb1e5",
+      "git_blob": "74a351a4431b05328f4b9efa5dcb2f0eea4bee0e"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "ref": "bf37c330ed121e55cbd738acaecc753fed993d01",
+      "bytes": 18861,
+      "sha256": "0b5b2e41617488812a94d0c602cecfb024d71c01edb2ac91f800d9bc2fe6749e",
+      "git_blob": "33732cde9f72ceade7f6580be66737f00e07e744"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "ref": null,
+      "bytes": 90573,
+      "sha256": "29e1538c87f34c8170267e5e438bd31df301d010d70ab679977620d423651fa6",
+      "git_blob": "779cf56e33b36bc40b5deba19826ec90e11f6f7b"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "ref": null,
+      "bytes": 98377,
+      "sha256": "452793129569db0b8b40c6bf7b56d1ec670c87ac18457ebc07a33b955cf7cdcb",
+      "git_blob": "98003d360f1a83839c8526f9a2c8d1d23c9809ab"
+    },
+    {
+      "path": "notes/reproduction_batch212a_capacity_4f20805d.md",
+      "ref": null,
+      "bytes": 2244,
+      "sha256": "f8084afd035c7d26a7cfc1e80789ea70649fcb3d396ee8e76cfee2a96f502178",
+      "git_blob": "f2bf8e17558763a4538a0765a6e45a24058b4253"
+    }
+  ],
+  "original_sources": [
+    {
+      "path": "results/runs/46978155586/extension-1-resume-contact-h060-fixed-sync-L2/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 44096,
+      "sha256": "dc609ff2f65654d7b3fede4c06cc4bb1307bf7ca008bc4fa5f873b9f6605957e",
+      "git_blob": "5cf5855626e4fd5a7a01f37ef3eebe37d9d6b185"
+    },
+    {
+      "path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 45007,
+      "sha256": "67b1829f972b69735e2f82259a8dd2c36d210978d2afebed53733ee72c6ae2ba",
+      "git_blob": "032034b4e6458ddc616064c67d3889c07a7be681"
+    },
+    {
+      "path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 44406,
+      "sha256": "030bae918d9403e263feba077de26b25057758219aa902bf3200e70bd168c5e6",
+      "git_blob": "ff8a650b4d503746e74b02cb6782a8f3891beb55"
+    },
+    {
+      "path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 40934,
+      "sha256": "545cb0b366e1a0ae5a02e5f7d62ae57cb9178eb273b2495a374f2c5acceadcb3",
+      "git_blob": "531829a2769dd9d0f6720b6002ac2f6b8a747276"
+    },
+    {
+      "path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 12165,
+      "sha256": "6b20e97669945b947f0ecbdb6a8bc01852d293dcc535c39389071a5b1389f8ad",
+      "git_blob": "ae41e661a6405ff2edd7aa74fed54281ed2c5f4f"
+    },
+    {
+      "path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 20709,
+      "sha256": "4f26f3fdde2efd306ee5d3f1b0c3e76ceb1a2f769edce6541b9bcb639d8ad4f6",
+      "git_blob": "0922921aa6c2f477c695cc529fb5308cafb5a0ac"
+    },
+    {
+      "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 42910,
+      "sha256": "eb8a2c5d6231598b2001b59b262a92b5ca0a16c3c696c75e08365c0e6e19addc",
+      "git_blob": "9b221b1b813f05bd65ea3e8050b13cb6e4119952"
+    },
+    {
+      "path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 21134,
+      "sha256": "d9278fa1033cc73587009e1e21e77ec435862d227fc0f9c04cf48739996d08a9",
+      "git_blob": "b15a3862dbab0e98c957478aadba8a51fea8991c"
+    },
+    {
+      "path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/output/contact_resume.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 45052,
+      "sha256": "065c2c5a955b58a71f8d7af09b188e3d509a64aed3057725a37abf90e67606d7",
+      "git_blob": "2a80c2dc15412b23c3f7d6659958c2be7256c7b5"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2986,
+      "sha256": "de2689a9184ed0a5db71c155b4e9394f32fde4b30887fd91cb825fc0613a41ba",
+      "git_blob": "8d07c88da1ecd2e6cbbc8330fdf6e0ccd5bbe12f"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-H020-exact-runtime-canonical-F5-actual-history-step5/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2595,
+      "sha256": "1a9f67a16124ddc117616dbcc869ff84edea609a583a73a793eb143bd4f5f37c",
+      "git_blob": "3d2ac0f6938604c8c87100117cbee3a7cf532657"
+    },
+    {
+      "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 5380,
+      "sha256": "2487ad58537af2be569cb4c3fd4917e78395069cb5e075613148e3016cde178e",
+      "git_blob": "d76a182e53b32cc7da81bb7233e9f2aa5e25467c"
+    },
+    {
+      "path": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 3018,
+      "sha256": "a7ba270528a1977690c7365828b2c82bcdef11f91f94e32bf8f77d45a5a80bc2",
+      "git_blob": "445d06e45dbe7abbbe40320bc7eb9c405351a90f"
+    },
+    {
+      "path": "results/runs/47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2619,
+      "sha256": "348d3668b9a52023e4e7a675e2059232b2a7aa04ee2eb23b5229342df8ce9b83",
+      "git_blob": "689e6fa1578bcdc8ac3c4c3fa9338056bfb263ee"
+    },
+    {
+      "path": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2989,
+      "sha256": "96e473f15069fed15c290514109ac4c6c28f48bc62e52d77cbde8364eccf23e5",
+      "git_blob": "3273e1d61f556d98a09abc789157c8476845ede7"
+    },
+    {
+      "path": "results/runs/47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2590,
+      "sha256": "c4d8f020d8c8482d90e39d9fa73657c6e73081d61922054c0617df916925976d",
+      "git_blob": "156d3a2642411df3a183699406eac706c72b3736"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 5387,
+      "sha256": "25c65e8117d6ca34dd5ca3c161b62ccc661cff75a6c1221561f7361877f9841c",
+      "git_blob": "7c3b1bbabfe3e40102320a49a1de6b6a591861b0"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 4989,
+      "sha256": "312c724c2eacdeebb71576dde15724693765189c3b552a3c1b5baf9ad4cce3a1",
+      "git_blob": "b7ebde778c745da37d6503b6be9aa541f44ef354"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 5381,
+      "sha256": "fdc805678818f8658882b390e04108ea50955c455b640688b7f15f41acdfb5da",
+      "git_blob": "0f3b42b57c1b43b9cc45092c225f73cbe6dbdfd5"
+    },
+    {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 30157,
+      "sha256": "f8d6cbf1cf99eb2af73966043b93343269206adf166826227aa6b2bbca869da0",
+      "git_blob": "5fb3165235ba212ca1e40760aa367d7ed90a8dbd"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 19060,
+      "sha256": "4809f74ee2d24316cdb47f86f6ecd01d375e8efc84129d9534e5083e01c8348f",
+      "git_blob": "0abe23534642acbc2939ba34539f66f7d6a0244f"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 13775,
+      "sha256": "ab78e341b8897b50e2c17c02b22f71db0df2cc80cbd5b63c183288060bd375f1",
+      "git_blob": "a8bf06b4166b9e334323c31fdd8e1c4ed7da1915"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 19075,
+      "sha256": "478112ae84ad98531b7aa8de9ffc703b011febdd4ceaf54cb5738cc98dc9aed9",
+      "git_blob": "b76fab71b0736dcaf88ec09b4eb6e2a369d63b8b"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 36667,
+      "sha256": "1cc450aa8c270a84b2c1c10b3715feaf46680f09f45ae24cd364a610dfdc06d0",
+      "git_blob": "f722565201b9bdc35cb949b0834daf1b0a3926ad"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 29106,
+      "sha256": "058936c5b0467f8ec0cb6077af69f19ff3636b707cd46f19fbd1bb8cf3805617",
+      "git_blob": "436a65fa15286f38c1d6ed90b664ee00c072cc65"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 18673,
+      "sha256": "c24725f9f2b90f800df6c20a80490ca4b99e746b87922bff5e2bd30196287ead",
+      "git_blob": "d0f7cdc79d32172f277507cb2b62a55ea5aabd4b"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/output/ritz_result.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 82671,
+      "sha256": "97bd17ca4f80ce216389e31b9e28c15fd793ae57fffd3ec08e0c330feba88503",
+      "git_blob": "2306753fa464cdfe5b3fe5c5498c0ec3cc0b97f3"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/figures.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 18260,
+      "sha256": "f3ad000221de48b0c9476f6335c9f97e00e371cdf045dfb70c47f126d8cac751",
+      "git_blob": "190cfadc15f2b6ed47fc5535f3b0d0a256db729e"
+    },
+    {
+      "path": "results/runs/47461397725/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 24291,
+      "sha256": "4d7fb5cb695c08da2cc176431a0d2495819a0409a38aeeffa71fded54c5c6c96",
+      "git_blob": "58184980075475ecaab5bc49e7988009ba358cda"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/output/ritz_result.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 85581,
+      "sha256": "ab128ae2f23756aa6b1429d7372755161f42bddbfedc60447c674541b433ba3c",
+      "git_blob": "91f212c682b92d30f30009cfbed595ff69a42e83"
+    },
+    {
+      "path": "results/runs/47470826871/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 6439,
+      "sha256": "18842b3080d85218697016f3a0b95bdc36db421115263dccedd511458dba140c",
+      "git_blob": "448cbe2a1db708cda0a64265309109db0c3ef286"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-contact-H020-soft-free-out295-actual-K24-to-K28-phase-fine-1451/output/ritz_result.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 88260,
+      "sha256": "097a61f7473ab3c9a8e09c894e2a5d7d05e18c1cb27fd33eb779d499768c9cc2",
+      "git_blob": "772816b28dca38e600fb59b4b0de268bd14c2670"
+    },
+    {
+      "path": "results/runs/47475712151/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 41272,
+      "sha256": "2455953075d67fc4f59c7d4aa20fe05a5636ef40ecf166beb63fc1bb40bcca1f",
+      "git_blob": "da8cdd56a70f6312eb63367bc6c2d1b2f39d11f0"
+    },
+    {
+      "path": "results/runs/47483578121/extension-1-contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655/output/ritz_result.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 89651,
+      "sha256": "a8a62f33be03bfcaf62d7ae95c57128e5bdc4fc39b5f36315003d2609935b8a6",
+      "git_blob": "56da45ccd0d54f5530c23a82739db79e3917658f"
+    },
+    {
+      "path": "results/runs/47485623108/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 58854,
+      "sha256": "9c825e0ab082c9b1e6514d1c0dc7c8a12aa21f71129adb6be78c183ad43b12a3",
+      "git_blob": "c44da96bc70ecfe3e053411918ed889ac6679480"
+    },
+    {
+      "path": "results/runs/47487654057/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 90909,
+      "sha256": "5daa2049682473be780e0e82dca6f773ebc63ce80c170abc70684b81a8db7bf5",
+      "git_blob": "76cfc3e371916b34630c22ea484c8a651ce2cb16"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/output/ritz_result.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 91036,
+      "sha256": "f7659b8ee5e21cff3a843dd7077aa9ea055ad286603f672e0827828fa8f024c2",
+      "git_blob": "1fb4aab57065572d1a260be9f15e958cf85d5ef0"
+    },
+    {
+      "path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3449,
+      "sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d",
+      "git_blob": "0e510e1d8bc51c1de1c6fdc2ffb4f17879ebc431"
+    },
+    {
+      "path": "results/runs/46978155586/extension-1-resume-contact-h060-fixed-sync-L2/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3448,
+      "sha256": "78ba2bf2bc3dc0734d202be148b5165fb27282e86385d122ee4db6cf0850578d",
+      "git_blob": "b5eaa28c1144d39c3cfb74a6ff0711c1b419b207"
+    },
+    {
+      "path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3453,
+      "sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162",
+      "git_blob": "af41aab56c1f0b8fe89c32c5282559aacb81c3da"
+    },
+    {
+      "path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3466,
+      "sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+      "git_blob": "1b90543e0aa314ffc5e37ea287ebbb7e95ad862a"
+    },
+    {
+      "path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 4455,
+      "sha256": "640824145ebf703f6944ac4e763b7e322934a70229de9ef88b1be78f795ee4ea",
+      "git_blob": "836a6e8278400c75b78cbe99d29b3bc97ed45fa2"
+    },
+    {
+      "path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3797,
+      "sha256": "2d502ba30fa0d6f62d42b86551dc1beeddf3eead06b3f9d89bd3a6fd4d2221a3",
+      "git_blob": "33b7b5690bb2b01c3e39b4907128603af0141672"
+    },
+    {
+      "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 4455,
+      "sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f",
+      "git_blob": "c78cec8ba09be8062ff13f640d716e181a7ebe89"
+    },
+    {
+      "path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 4630,
+      "sha256": "d0144c827b3d7d9e4944d92317831dc66003f6c9634bbcfc99d876de7d25e733",
+      "git_blob": "ba424b699f55cfe82b41bff1dae3dfb8865f3629"
+    },
+    {
+      "path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 4455,
+      "sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+      "git_blob": "4c894ebcf1508ee5c4fb52b8dd736eb58b38a42b"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/run.json",
+      "ref": "88eff0ee72779f45f0ce45b374fc5ac87ae63b93",
+      "bytes": 7552,
+      "sha256": "028cc46ab27f3dca514005aea8085b6c336e075b4cb98525a78db8d53ad74c23",
+      "git_blob": "42efe5a8b51733a69259e3feff37f7ad8963e656"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-contact-H020-soft-free-out295-actual-K24-to-K28-phase-fine-1451/run.json",
+      "ref": "39acd50531ba01c39d67eb118b3ff8072d7b74e2",
+      "bytes": 8370,
+      "sha256": "1a0fc1d286846b5733a3957b9047690f71c6b53c3da938e605a8eb64db8d8180",
+      "git_blob": "1f7390a2307f4dfbe963f8d466fe6986e603cf29"
+    },
+    {
+      "path": "results/runs/47483578121/extension-1-contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655/run.json",
+      "ref": "d51406c972933ab8b045b1a90640b089ec293e82",
+      "bytes": 8867,
+      "sha256": "9be0cb4e758ad36a2f845d7ed05104b84658d16507183e9b6d72aee5770092c9",
+      "git_blob": "2db25ec502fb7c55b33fc8e679d1d563ff71414c"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/run.json",
+      "ref": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 8240,
+      "sha256": "1ee9278a657c4716d9d02386abc5c339e1a60d3dd67d5e964f8630e31ef9b676",
+      "git_blob": "3350e06b28ece3f3be5565a3a22c8d32176d7c26"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/run.json",
+      "ref": "29d4c1c62dfc70fc8fb4461f06dc31c80dc41f64",
+      "bytes": 9364,
+      "sha256": "91ce3f83d3ea65d0c392b60aebe0cfd383be6931de63b13886279312e3207d72",
+      "git_blob": "ba06a9599d9066ed084e378296d3232175166083"
+    },
+    {
+      "path": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 73917,
+      "sha256": "48bdd26e1c92e649a2eca8b282bd73f3aea699e85763649da734f05d328eeaa8",
+      "git_blob": "686ac59d67c87423f92d8e647bcf42a9cd998788"
+    },
+    {
+      "path": "results/contact_H020_soft_free_out295_phase_K20_received_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 41696,
+      "sha256": "60e078d1127f7aa7ae2ee6949c2892f0a31b0d4defa342196eeb3c8b2d1c60ab",
+      "git_blob": "8bd389d61cb46b6bea2c465521ad9ee207c6f05b"
+    },
+    {
+      "path": "results/contact_H020_soft_free_out295_phase_K24_received_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 41945,
+      "sha256": "35aa1336e6e4e0b124f91e811aa635a4379c8451e7e709e34b8867d66623f565",
+      "git_blob": "21aadc785b8575176b9dbe500b602a7cb5e389ab"
+    },
+    {
+      "path": "results/contact_H020_out295_actual_K28_phase_finer_pad_reception_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 50516,
+      "sha256": "13661af4fc6ed6240960b096d80398b1e027d99e774a099740942f99b4366bc1",
+      "git_blob": "92a2c5699dce7630ebf8cb19a9a2c6ebcb6178f2"
+    },
+    {
+      "path": "results/contact_H020_actual_out295_K32_adjacent_fine_pads_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 50703,
+      "sha256": "02bdd79fb9e10bb592bb6156850e0c2ecd54ffc8d336b3757eab0a8fab0c2fcf",
+      "git_blob": "c739ed2192ba86004dfecc23e35210b00888f0d7"
+    },
+    {
+      "path": "results/contact_H020_actual_out295_K36_adjacent_fine_pads_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 50852,
+      "sha256": "c06c27f9ddd3097c3bb818512aac5c9ef567f8ca68c5d894eda1d99e38019d75",
+      "git_blob": "3c3ac444570163ae65c25adfe085870859f2d821"
+    },
+    {
+      "path": "results/runs/47461397725/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 776,
+      "sha256": "19e99876625f667f0cad96012c318bd8cf353faed116d243185f8cace83d4649",
+      "git_blob": "15969bf815bb92e3d3f3f732e55a3c90c38a0efe"
+    },
+    {
+      "path": "results/runs/47470826871/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 775,
+      "sha256": "5f8b6a7737ac4cba1494fbf3967e4acb1121bea44b43ea21dd9cee369e71ff8c",
+      "git_blob": "46b195975d34b4b480e710941f2b176fd3817533"
+    },
+    {
+      "path": "results/runs/47475712151/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 812,
+      "sha256": "065c64f32a271d3c923f7b0e61b94047bed3fb3fab0fee10c4846cdc21bca8f9",
+      "git_blob": "81987d4eeb9cd0a685347beca2d369606a6c0857"
+    },
+    {
+      "path": "results/runs/47485623108/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 814,
+      "sha256": "66a8f064fe8137f46f028afd00c9a967375d9785996871ed626056321703ba69",
+      "git_blob": "d183c87954a94c8ccf31833bfc66dfaaec67cc9e"
+    },
+    {
+      "path": "results/runs/47487654057/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 813,
+      "sha256": "a84175d15ea78553cb280b4ac49628af8e52b4f3c59d568f18e3b607cfb8a4a7",
+      "git_blob": "6c57d8022c9c32d31dc7df4e736a68911f7cf872"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 919,
+      "sha256": "eb2a6f05dada48c962bb8d3b6974d2eb4682337d9663a8cdcbb393ba92c7c864",
+      "git_blob": "cc9d3a6c3f5b6326789db953ff3d7b6e36a481a8"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-H020-exact-runtime-canonical-F5-actual-history-step5/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 596,
+      "sha256": "00c7e36689198d3bad8162fa78caecfadf67222efbfc9e12fc8b993c8ded640d",
+      "git_blob": "e7d69a687f081398dd339b42a0789fd55e048593"
+    },
+    {
+      "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2850,
+      "sha256": "613afa84be88833f627fef386ef9d5f9607346345328594208e2d1cbd6b440b0",
+      "git_blob": "94e7adb908550160afe2f8010dbc4276bd107eb4"
+    },
+    {
+      "path": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 919,
+      "sha256": "eb2a6f05dada48c962bb8d3b6974d2eb4682337d9663a8cdcbb393ba92c7c864",
+      "git_blob": "cc9d3a6c3f5b6326789db953ff3d7b6e36a481a8"
+    },
+    {
+      "path": "results/runs/47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 596,
+      "sha256": "00c7e36689198d3bad8162fa78caecfadf67222efbfc9e12fc8b993c8ded640d",
+      "git_blob": "e7d69a687f081398dd339b42a0789fd55e048593"
+    },
+    {
+      "path": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 919,
+      "sha256": "eb2a6f05dada48c962bb8d3b6974d2eb4682337d9663a8cdcbb393ba92c7c864",
+      "git_blob": "cc9d3a6c3f5b6326789db953ff3d7b6e36a481a8"
+    },
+    {
+      "path": "results/runs/47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 596,
+      "sha256": "00c7e36689198d3bad8162fa78caecfadf67222efbfc9e12fc8b993c8ded640d",
+      "git_blob": "e7d69a687f081398dd339b42a0789fd55e048593"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2861,
+      "sha256": "b4e29b7c8baf21487d9eb9ec76870de9fcb62b54a807a2670c97e2a02922ac1e",
+      "git_blob": "0b48d842029a7ef96f4439730ef4f4fabefda292"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2576,
+      "sha256": "8c3d43dbc25630a1304f0e90b7824273324e77a23d5e44037dce794ddb16e8f9",
+      "git_blob": "444326cbd4b84990eebb1c3b4b6dcb7892db6f94"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 2885,
+      "sha256": "b055050d7ff076259cae9019711b52e760a006ce846161769bce0165ea4ce8b2",
+      "git_blob": "02a97c8d26c6904ba0995ebf867f57b58893684d"
+    },
+    {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 23205,
+      "sha256": "79478193050aec588af7045e9f6f754de25061c3fadd82754fd8da57e0fe7d4f",
+      "git_blob": "3f3cff2824ad4b5076172b01d84c7228e5301701"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 14118,
+      "sha256": "5f0228f035e87284d3666d4ea67ac41b1004da5a68acf2eb14dc528c4a7b40f0",
+      "git_blob": "f2785764df36b7b9c26465152f694f4e99855c44"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 9764,
+      "sha256": "76a4541b4c5a535db8ab777c5c1e9a8e573ad43c97b80ba32efdf6385eb24f83",
+      "git_blob": "81e11dbb38914d9401a11d7856ac14c5598cc51f"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 14258,
+      "sha256": "2615ec0809f913f58f2c456a5fc19814c9c81ee608b8108e50d2135df041306e",
+      "git_blob": "7403e28bacaa8aa652ce26217b23d963e5b31be0"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 28490,
+      "sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265",
+      "git_blob": "975014c8293236043da7e7d685d2a7d9ea821c1a"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 22448,
+      "sha256": "7fc4421eabc5d681a086e448215f42a483751e19080b5a9d967362e342c4f157",
+      "git_blob": "1dfea9ff4b0e335b2bf5765ff1e6acbebb5b2cd3"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 13796,
+      "sha256": "f07a12e63646692c13a3797c59a8ad4ea68abd6a580c462e4f69be961aa5ab94",
+      "git_blob": "88f3276528bf8d12b388aff7441aef75126bec6d"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history.csv",
+      "ref": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "bytes": 13445,
+      "sha256": "a07eced98a43ad810881b06559542ad471cbf0261def466e58977ba3fdd3dda2",
+      "git_blob": "28b1a9660b5b556af7688e9c02d0377f742a0cc6"
+    }
+  ],
+  "validation": {
+    "counts": {
+      "native": 9,
+      "radial": 5,
+      "plots": 18,
+      "plot_nodes": 475,
+      "applied": 5,
+      "producer_manifests": 14
+    },
+    "errors": [],
+    "whole_originals": 80,
+    "whole_original_bytes": 1744945,
+    "removed_body_bytes": 1198084,
+    "native_final_fields": [
+      {
+        "run": "46978155586",
+        "final_x": "e7b11877c33f78a4ad52a1ace1d824db2ada3045890ef642179a8a362a1802f7",
+        "retained_x": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f",
+        "distinct_final": true
+      },
+      {
+        "run": "46979218720",
+        "final_x": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f",
+        "retained_x": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f",
+        "distinct_final": false
+      },
+      {
+        "run": "47024586442",
+        "final_x": "d8ba13c686d15e8c04a4945371123b2e3dfffb94cccca4662360552564a48bf2",
+        "retained_x": "d8ba13c686d15e8c04a4945371123b2e3dfffb94cccca4662360552564a48bf2",
+        "distinct_final": false
+      },
+      {
+        "run": "47044728558",
+        "final_x": "068c4ac2465bb3b99d1fdd89a285310531e8179fa772398f62acd7db8988cc2f",
+        "retained_x": "068c4ac2465bb3b99d1fdd89a285310531e8179fa772398f62acd7db8988cc2f",
+        "distinct_final": false
+      },
+      {
+        "run": "47050351115",
+        "final_x": "bf0eb7eacdbe7cfab8ce28a4a4d85a7cadaa27a3f50bb346559011e9669bb193",
+        "retained_x": "bf0eb7eacdbe7cfab8ce28a4a4d85a7cadaa27a3f50bb346559011e9669bb193",
+        "distinct_final": false
+      },
+      {
+        "run": "47078461543",
+        "final_x": "27295abcc5cef8d42ba308c5611d54b95ca9f7dfd50f0bb2ed05b344ffd32032",
+        "retained_x": "27295abcc5cef8d42ba308c5611d54b95ca9f7dfd50f0bb2ed05b344ffd32032",
+        "distinct_final": false
+      },
+      {
+        "run": "47094511658",
+        "final_x": "839452f905352b28d0ee60ae4c9f66a9dfe4b868dc2677f97a413f59ed5d5e50",
+        "retained_x": "839452f905352b28d0ee60ae4c9f66a9dfe4b868dc2677f97a413f59ed5d5e50",
+        "distinct_final": false
+      },
+      {
+        "run": "47098040898",
+        "final_x": "77aaab5192c603ca5b3aafddde27e6d526c137daa434856ed4388943ed609a06",
+        "retained_x": "77aaab5192c603ca5b3aafddde27e6d526c137daa434856ed4388943ed609a06",
+        "distinct_final": false
+      },
+      {
+        "run": "47149935428",
+        "final_x": "eeab60cf3aa5ca132919a5faa5b55781892c6abdaa8e600a1f026ca3beadcbaa",
+        "retained_x": "eeab60cf3aa5ca132919a5faa5b55781892c6abdaa8e600a1f026ca3beadcbaa",
+        "distinct_final": false
+      }
+    ],
+    "all_five_retained_28_quantity_fields_equal": true,
+    "figure_original_body_metadata_count": 54,
+    "figure_links_whole_original_count": 12,
+    "correction": "Earlier native run shares original input payloads and the 87-node input prefix, but has its own distinct final field; both field hashes are retained."
+  },
+  "restorer": {
+    "only_new_scope_and_counter": true,
+    "old": {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "ref": "0361b0deeb759b19d861f3e7e63316296e7f1c1c",
+      "bytes": 16844,
+      "sha256": "a275fecc4a400c27adfa00be494789aacb286d481d0c6b42c6420c1807e82cdb",
+      "git_blob": "9c389f85e24df08aa94a780588e6bf79fd4b041b"
+    },
+    "new": {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "ref": "bf37c330ed121e55cbd738acaecc753fed993d01",
+      "bytes": 18861,
+      "sha256": "0b5b2e41617488812a94d0c602cecfb024d71c01edb2ac91f800d9bc2fe6749e",
+      "git_blob": "33732cde9f72ceade7f6580be66737f00e07e744"
+    },
+    "all_existing_recovery_and_SHA_checks_unchanged": true
+  },
+  "link_graph": {
+    "reviewed_commit": "0361b0deeb759b19d861f3e7e63316296e7f1c1c",
+    "engineering_tree": "4bdd4d3d9b95cb37cef735084e7c304f078c87aa",
+    "whole_markdown_files": 299,
+    "whole_symlink_edges": 5531,
+    "candidates": 37,
+    "candidate_paths_sha256": "e0a53306e8a1b4ccaf0975b1458e34a4d7539b0452ab6be95db5fe740e833941",
+    "original_211_markdown_target_map_sha256": "76c09960bb03bf58553b29344e00526ca1e75f11f122c32617d7b2940ba0ef73",
+    "original_211_symlink_target_map_sha256": "bd16f7639672e6dfa61f08b7846cde675f60cda46ef71f9f86827092ccbcd2ee",
+    "whole_changed_markdown_since_211": 6,
+    "changed_symlinks_since_211": 2,
+    "candidate_incoming_edges": 0,
+    "fresh_links": [
+      {
+        "path": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/output/canonical_natural_components.json",
+        "resolved": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json",
+        "links": [
+          {
+            "path": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/output/canonical_natural_components.json",
+            "git_blob": "b2789ad938101c4d3730fe8a4c0c7512f4a0be6b",
+            "bytes": 126,
+            "target": "../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/canonical_natural_components.json"
+          }
+        ]
+      },
+      {
+        "path": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/output/initial/source.json",
+        "resolved": "results/runs/47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json",
+        "links": [
+          {
+            "path": "results/runs/47530530083/extension-1-H020-fixed-half-at-zero-degrees-36-midpoint-material-source-work/output/initial/source.json",
+            "git_blob": "a5815670353d322fce1c5ad65ae4fdb7f1b7e141",
+            "bytes": 107,
+            "target": "../../../../47256585748/extension-1-H060-explicit-native-canonical-F5-natural-and-first5/output/source.json"
+          }
+        ]
+      }
+    ],
+    "fresh_tree_delta": {
+      "delta": 110872,
+      "fetched": 8,
+      "before": "4bdd4d3d9b95cb37cef735084e7c304f078c87aa",
+      "after": "679989544cbea73bd5b7b6a8c3fd813fcb8f03ea"
+    }
+  },
+  "publication_check": {
+    "baseline": "0361b0deeb759b19d861f3e7e63316296e7f1c1c",
+    "reviewed_head": "56a8bb4a6f52fc99b86f154e4c4314d0eb541ab1",
+    "reviewed_engineering_tree": "679989544cbea73bd5b7b6a8c3fd813fcb8f03ea",
+    "engineering_tracked_bytes_before": 199630247,
+    "write_delta_excluding_this_receipt": -1136942,
+    "write_delta_including_this_receipt": -1098293,
+    "engineering_tracked_bytes_after": 198531954,
+    "capacity_limit": 200000000,
+    "all_targets_match_reviewed_baseline": true,
+    "all_new_regular_files_below_100000_bytes": true,
+    "all_writes_within_engineering_directory": true,
+    "new_jobs": 0,
+    "deleted_working_copies": 37,
+    "deleted_bytes": 1198084
+  },
+  "qualifications": [
+    "Eight retained native terminal fields match eight original completion records. The earlier H060 fixed/synchronous run has its own different terminal field and is explicitly distinguished from the later run sharing its original input payloads.",
+    "The five retired radial endpoint fields match every one of their 28 retained actual quantities, and keep their original spectrum classifications, including K28 inconclusive.",
+    "All 475 old plotted node identities match the retained CSVs. The 54 original figure body Git objects remain at their paths; 12 symlink bodies are separately checked. No large figure body was tool-read.",
+    "The 37 complete originals remain recoverable byte for byte at the fixed source commit. No active physical state, matrix, incomplete cursor, load curve or figure is deleted.",
+    "No numerical recomputation or new job is requested by this capacity publication."
+  ]
+}
