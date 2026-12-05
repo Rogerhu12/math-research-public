@@ -50,13 +50,15 @@
 
 - [全素来源核对](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4的同一固定Φ₃已在所有大p检测两原c_p的第四整除；母R1082/R1087及4ec5 R3/R2给惰p的same weight-p usual Selmer比较。因此Φ₃的跨p非零足以完成目标，不再缺惰p算术接口。ordinary Jπ与CM模型仍只在split p使用。
 
+- [R40](results/R40-native-quadratic-digit-in-the-ordinary-cm-weight-two-p-lattice.md)：用full polynomial dual整格，原4barπ²s精确接到weight2p CM primitive vector的middle period P_m/p²；A5/A13固定有限矩阵核验选出原old line，两个extreme toric periods因原L(E_d,1)=0精确消失。P_m估值恰2⇔原s为unit；跨p估值上界未证。
+
 当前主攻上述真实差商的新端点和同一CM整格的指定middle period浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: 883e6e52bec2ca6e286f71ba1a3c1ef539508b9b
+- public_read_commit: bcee1705d812bc7c5bb92bab45d3626925382ea4
 - private_read_commit: 2d9516cfeed922cee6b01486bf4a583da87fca58
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

@@ -137,3 +137,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R39](results/R39-reciprocal-completion-and-the-original-scalar-cauchy-term.md)（已证明，中间结果）：完整原ordinary H经reciprocal polynomial保所有四位槽，又经实际Frobenius差A(U)−U^p进入中央残数；Cauchy项的full-rank系数精确为πH。未以局部恒等式冒充跨p固定矩阵，未省实际新端点。另[全素原Φ₃来源核对](notes/all-prime-fixed-third-digit-source-closure.md)直接引用已登记inert weight-p Selmer界，不重复登记旧证明。
+
+
+- [R40](results/R40-native-quadratic-digit-in-the-ordinary-cm-weight-two-p-lattice.md)（已证明，中间结果）：原first-neighbor二次读数变成weight2p CM vector在full polynomial dual内的middle old toric period；两extreme period精确为零，primitive reduction唯一为原ordinary line。完整整functional的1/p²已在每nonaxis polynomial系数支付；p-independent finite rank与exact eigen核验均通过。得到vπ(P_m)=2⇔原s unit，尚无无限p赋值上界。

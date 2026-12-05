@@ -305,3 +305,10 @@ R39的中央Cauchy残数为πH/[a_i²(b_j−a_i)] modπ⁵，H是unit倍原c_p�
 [全素Φ₃来源](notes/all-prime-fixed-third-digit-source-closure.md)已关掉原fixed-series判据的惰p算术缺口：a091 R4检测两c_p，母R1082/R1087与4ec5 R3对same weight p给通常Sel_p维数界。所缺的是同一Φ₃的无限系数非零；不是未付的inert comparison。R37的base2密度仍无此原矩阵桥；ordinary Jπ方法仍限split。
 
 共同polygon support的计数不能单独给严格rank亏：A非空、U为互异商类平移时，内区连同所有边沿误差支撑包含A+U，而任取x∈A即有|U|个不同x+U节点。每shift仅一行、将边沿看作任意rank项的策略需真正weighted cancellation或每shift多jets才能再推进。
+
+
+## R40：真实高权CM坐标及剩余赋值问题
+
+在S*=Hom_Zp(Zp[X,Y]_(2p−2),Zp)的full dual中，p⁻²(v⊗(X^(p−1)−Y^(p−1))²)(A_p−Rπ−Rbarπ)整，且读原4barπ²s。其primitive ordinary CM vector Z的残余由两个固定小Hecke矩阵和A_p唯一选定；root已独立跑完整有限秩及四项整数本征核验。原同一old toric integral的两极端P₀、P_(2p−2)精确零，middle P_(p−1)可除p²，并有unit倍P_m/p²≡unit倍s modp。
+
+此处使用Qi系数及选定split embedding；不以ramified系数扩张中的“modp”偷换residue field。完整Z按该full dual primitive，未声称此归一有global height上界。缺口是指定P_m的上赋值；已刊/已登记高权central nonvanishing只给非零，不给v=2，原near-central Katz特化也不是新增独立标量。

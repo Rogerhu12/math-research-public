@@ -257,3 +257,6 @@ R38真正coarse首邻energy的unit是跨p已付约束。若用父值再加权chi
 
 
 R39已把同一个原H接入full-rank中央Cauchy项。下一步须支付两个真实pushforward的新评价端点并取得一个跨p固定的非零矩阵；moving local Toeplitz本身不足。全素固定Φ₃的usual算术入口已按来源笔记付清，所缺仍是其无限非零。
+
+
+R40给primitive Qi-CM vector的实际middle period，两个extreme坐标精确为0。需证明两行中至少一条在无穷split p有vπ(P_m)=2，或从同一整格得到更弱的特征零原二次非零。CM vector存在、primitive整体有unit、普通残余line唯一与high-weight L值特征零非零，都不保证指定middle period浅度；不可改变primitive normalization规避此点。
