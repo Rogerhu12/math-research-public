@@ -1,0 +1,146 @@
+name: Larger 199e704e waist tube area on 65 real geodesics
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/larger-199e704e-fermi-area.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geodesics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      TOPIC: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 osqp==1.1.3 clarabel==0.11.1 mpmath==1.3.0
+      - name: Authenticate all physical, material and polynomial sources
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          topic='topics/visible-flex-larger-amplitude'
+          repo='repos/Rogerhu12/math-research-public'
+          tree=subprocess.check_output(['git','rev-parse','HEAD:'+topic],text=True).strip()
+          rows=json.loads(subprocess.check_output(['gh','api',f'{repo}/git/trees/{tree}?recursive=1']))
+          count=sum(r.get('size',0) for r in rows['tree'] if r['type']=='blob')
+          if rows['truncated'] or count>=200000000:raise ValueError('invalid tracked topic size')
+          print('tracked_topic_bytes',count)
+          receipts=[]
+          Path('out').mkdir()
+          sources=[
+            (47206025779,144610298046,15776480436,'b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','step3.json','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
+            (47233290736,144705685635,15788110867,'02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659','shape4.json','2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b')]
+          parent=(47441876220,145421407058,15896947387,'ae768af35b1b3dde567f1dff5f242323b971d8bc1b39a41b8d6a3fee08b9d18d')
+          sources.extend([(*parent,'guide.json','72206cc453efa3319af6d50e36f9c0928f3ea53037768d6f85e72cf5ac680d3d')])
+          sources.extend([
+            (47455340038,145467260240,15903418946,'0bc14a8690c06e77ce203243201b4ba1a5e33598e64da4bb702fdbb521e5737f','collar.json','10f7c47a9aa767fee2e32ff3d6d15bbb9ca6daa513f2af03a38dff38cdfc136f')])
+          solved=(47457643972,145475038683,15906213433,'7f90f683191b496537bdc3c4b8e43f1821acd84336a45d8a611fc47cee314ba0')
+          sources.extend([(*solved,'refined-final.json','7addae3eecd1a0d6fa033758b23a2681160986cc4c9f67b028336207b2468243'),
+                          (*solved,'frozen-reference.json','58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686'),
+                          (*solved,'mixed-guide.json','79edbbb4a39de7a1e30e97d2848c128320d2c204fd62a207ee672eefd12bb532')])
+          transport=(47462135764,145489990687,15908965704,'371e3667e505634bbac64da83bd062443a3529ae55bf5f5c8a7f9a0882239cda')
+          sources.extend([(*transport,'transport-final.json','414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49'),
+                          (*transport,'material-transport.json','14845cc8b23487bfa6d81c200343b61fd450377dca737b59e6fd8939ea0652d7'),
+                          (*transport,'state-model.json','3f64e99b4daeb7a21111dbb6e5ee0817c8f65648a9ee190d9790925d33fb0727')])
+          sources.append((47467668839,145508392626,15910807668,'1224aebc7c500bf89ccc515ab16fbf524764901399ade03a40b4820f44b0fa35','wide-final.json','2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f'))
+          axial=(47476797397,145538058410,15913589850,'c259756ccfd7e0d98062e027b49af3270f140c2d3dd114aee7d30a2598cf80d5')
+          sources.extend([(*axial,'axial-local.npz','36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4'),
+                          (*axial,'axial-cartesian.npz','8b3392ada77bbd309ac270aa874a21efb2e6cbfa4e01d9d8b62a540aa7d5f09e')])
+          cart=(47479330098,145546267236,15915213652,'209d66a51f255ffab19882ff6dd3596d04e68834b2a8d6db3da74d659765bd34')
+          sources.extend([(*cart,'state-2.npz','0280b060a24e08457ed1b9dcb129e7791fa39b459c2550345577cced77e84c0a'),
+                          (*cart,'physics-2.npz','cd517016b12b48997ade7f3e7f61c99afb2f023669c59b82f5ce536b509a43a3')])
+          cap_git='81b25294abf8b3b86a6d680936b59706e2881630';cap_sha='49b7f20feb2d6590a7084072ea05f770ce52e5bab3240f3195099c52e906dbb9'
+          matches=[r['path'] for r in rows['tree'] if r.get('type')=='blob' and r['sha']==cap_git]
+          if not matches:raise ArithmeticError('frozen positive cap is absent from this public topic tree')
+          import base64
+          cap=json.loads(subprocess.check_output(['gh','api',f'{repo}/git/blobs/{cap_git}']))
+          payload=base64.b64decode(cap['content'])
+          if hashlib.sha256(payload).hexdigest()!=cap_sha:raise ArithmeticError('wrong cap coefficient field')
+          Path('cap-frozen.json').write_bytes(payload);receipts.append(dict(name=matches[0],blob=cap_git,sha256=cap_sha))
+          cache={}
+          for run,job,artifact,zipsha,name,member in sources:
+              src=Path(f'{artifact}.zip')
+              for retry in range(6):
+                  if artifact in cache:break
+                  with src.open('wb') as f:r=subprocess.run(['gh','api',f'{repo}/actions/artifacts/{artifact}/zip'],stdout=f)
+                  if r.returncode==0 and hashlib.sha256(src.read_bytes()).hexdigest()==zipsha:break
+                  time.sleep(min(2**retry*3,40))
+              else:raise ValueError('unexpected original geometry artifact')
+              cache[artifact]=True
+              with zipfile.ZipFile(src) as z:
+                  options=[n for n in z.namelist() if Path(n).name==name]
+                  if len(options)!=1:raise ValueError('ambiguous geometry')
+                  payload=z.read(options[0])
+              if hashlib.sha256(payload).hexdigest()!=member:raise ValueError('unexpected geometry member')
+              Path(name).write_bytes(payload)
+              receipts.append(dict(run=run,job=job,artifact=artifact,zip_sha256=zipsha,name=options[0],bytes=len(payload),sha256=member))
+          Path('out/inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
+          PY
+      - name: Trace actual rays and integrate the circumferences on 250 common intervals
+        run: |
+          set -euo pipefail
+          PYTHONPATH="$TOPIC" python -u - <<'PY' | tee out/area.log
+          import importlib,json
+          from pathlib import Path
+          import numpy as np
+          from scipy.integrate import solve_ivp,trapezoid,simpson,cumulative_simpson
+          f=importlib.import_module("199e704e_fermi_rays")
+          m=f.collar.Collar(Path("."))
+          u=np.linspace(0.,np.pi/2,65)
+          s=np.linspace(0.,.25,251)
+          old,x,_,w,P=m.evaluate(np.array([0.,.025,.1,.22,.23]),u)
+          for i,t in enumerate([0.,.025,.1,.22,.23]):
+              if max(abs(f.spatial_jet(m,t,u)-x[:,i]).flat)>2.e-10: raise ValueError("six-jet check")
+          q=P[0,:,1];R0=float(m.ch.fixed_radius)
+          if min(np.diff(q))<=0 or abs(q[-1]-q[0]-np.pi/2)>1.e-10:raise ValueError("waist angle")
+          if max(abs(np.sqrt(f.dot(x[2,0],x[2,0]))/abs(np.linalg.inv(w[0])[:,1,1]/R0)-R0))>1.e-8:raise ValueError("waist speed")
+          def ref_rhs(arclength,v):
+              return 1./f.profiles(m.f,v)[0]
+          ref=solve_ivp(ref_rhs,(0.,s[-1]),[0.],method="DOP853",t_eval=s,
+                        max_step=.0005,rtol=1.e-11,atol=1.e-13)
+          if not ref.success:raise RuntimeError(ref.message)
+          r=f.profiles(m.f,ref.y[0])[1]
+          rr=cumulative_simpson(r,x=s,initial=0.)
+          for level,step,tol in [(0,.003,3.e-7),(1,.0015,7.5e-8)]:
+              rows,nfev=f.trace(m,u,s[1:],step,tol)
+              j=np.vstack([np.full(len(q),R0),[row["j"] for row in rows]])
+              if np.min(j)<=0:raise ValueError("sampled focal crossing")
+              np.savez_compressed(f"out/fermi-area-{level}.npz",s=s,q=q,j=j,
+                                  v=ref.y[0],r=r,t=np.array([row["t"] for row in rows]),
+                                  u=np.array([row["u"] for row in rows]),dj=np.array([row["dj_ds"] for row in rows]))
+              records=[]
+              for stride in (8,4,2,1):
+                  for rule in (simpson,trapezoid):
+                      av=rule(j[:,::stride],x=q[::stride],axis=1)/(q[-1]-q[0])
+                      aa=cumulative_simpson(av,x=s,initial=0.)
+                      def fmt(arr):
+                          return list(np.round(arr[25::25],9))
+                      row=dict(level=level,rays=64//stride+1,angular=rule.__name__,nfev=nfev,
+                               station=fmt(s),area_relative_ppm=fmt(1e6*(aa-rr)/np.maximum(rr,1.e-300)),
+                               jmean=fmt(av),r=fmt(r))
+                      records.append(row);print(json.dumps(row,separators=(",",":")),flush=True)
+              Path(f"out/area-{level}.json").write_text(json.dumps(records,indent=1)+"\n")
+          a=np.load("out/fermi-area-0.npz");b=np.load("out/fermi-area-1.npz")
+          print("two_resolution_max",json.dumps({k:float(np.max(abs(a[k]-b[k]))) for k in ("t","u","j","dj")}))
+          PY
+          sha256sum out/fermi-area-*.npz out/area-*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-199e704e-fermi-area
+          path: out/
+          if-no-files-found: error
