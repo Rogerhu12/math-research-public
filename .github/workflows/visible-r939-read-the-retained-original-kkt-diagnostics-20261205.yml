@@ -1,0 +1,62 @@
+name: Read retained original KKT diagnostics without repeating a numerical model
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-read-the-retained-original-kkt-diagnostics-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect_retained_text:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Read only the retained diagnostic texts from the verified numerical artifact
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15926946474/zip > retained.zip
+          echo '1ee4ff4d6dd00be3ce96b5f79938852a6152e7c56dfe125c6c5b59a41805f102  retained.zip' | sha256sum -c -
+          python - <<'PY'
+          import hashlib,json,os,time,zipfile
+          from pathlib import Path
+          started=time.perf_counter_ns()
+          out=Path('diagnostics');out.mkdir()
+          records=[]
+          with zipfile.ZipFile('retained.zip') as z:
+              for index in [0,5,15,16]:
+                  name='uniform-master-00-%02d.txt'%index
+                  raw=z.read(name);text=raw.decode()
+                  (out/name).write_bytes(raw)
+                  prefix='SPLITTING_QP_ORIGINAL_KKT '
+                  kkt=[json.loads(line[len(prefix):]) for line in text.splitlines() if line.startswith(prefix)]
+                  item=dict(name=name,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest(),
+                      records=len(kkt))
+                  if kkt:
+                      item.update({k:kkt[-1].get(k) for k in [
+                          'solver_success','solver_message','minimum_common_curvature_shortfall',
+                          'maximum_inequality_violation','maximum_hard_boundary_violation',
+                          'stationarity_relative_error','complementarity_relative_error',
+                          'original_dual_nonnegativity_error','solver_attempts','solver_iterations','wall_ns']})
+                      item['minimum_returned_multiplier']=min(kkt[-1].get('multipliers') or [0.])
+                  records.append(item)
+                  print('RETAINED_ORIGINAL_KKT_DIAGNOSTIC',json.dumps(item),flush=True)
+          receipt=dict(source_run=47505529012,source_artifact=15926946474,
+              source_archive_sha256='1ee4ff4d6dd00be3ce96b5f79938852a6152e7c56dfe125c6c5b59a41805f102',
+              run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              trigger=os.environ['GITHUB_SHA'],new_numerical_models=0,new_equations=0,
+              only_retained_text_read=True,read_wall_ns=time.perf_counter_ns()-started,
+              diagnostics=records)
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('RETAINED_TEXT_READ_RECEIPT',json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: retained-original-kkt-text-${{ github.run_id }}-${{ github.run_attempt }}
+          path: diagnostics/
+          retention-days: 30
+          if-no-files-found: warn
