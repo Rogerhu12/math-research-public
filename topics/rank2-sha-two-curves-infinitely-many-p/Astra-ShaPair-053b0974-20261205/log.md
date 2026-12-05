@@ -571,3 +571,5 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 - 2026-12-05 09:56 UTC｜Astra-ShaPair-053b0974-20261205：R46共同ideal补篇API发e3b50779ca85f5e8d5cb5ba4188aca932f2fc614。完成R44 exact-zero整disc与binary深resultant；根补实际研究行的主子阵降维，把成本改进为O(r²N²)而非只粗O(r²N²log(rN))，收益O(r²N)仍不足。根已读4ecR9§4的usual等价与原R32全Fourier表，转独立二维mixed约束。
 
 - 2026-12-05 10:00 UTC｜Astra-ShaPair-053b0974-20261205：R44深resultant已推ed45c95c7d90a09243986f17fa9150fb5890ccf5。根完整读R47实际phase/trace/Hensel/positive proof，去未核现代引文，仅用经典Weil；完成q7/q8固定模板和exact CRT成本。增读Fan–Pollack已刊GRH scope，不把Dirichlet GRH扩到Kummer Dedekind。继续无tag原源结构、二维整理想与原2adic非零。
+
+- 2026-12-05 10:03 UTC｜Astra-ShaPair-053b0974-20261205：补登记此前完成并根读的R45全部中心/深度/两曲线/整数缩放代数独立；扩系数域含全部integer-scaled elliptic/theta与log，injective primitive lemma无需逆变换。根将tail的有限log多项式因子显式吸入(1+N)^(4+R)。继续同一实际矩阵净预算，不以qualitative独立代替原NV。

@@ -218,3 +218,5 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - **已证明：R44 exact zero discs and deep original resultants.** [完整证明](results/R44-supplement-exact-zero-discs-and-deep-original-resultants.md)。整条周期disc、homogeneous降阶和原前缀指数完全保留；同一正矩阵给任深平方级整除。限制实际研究主子阵后成本O(r²N²)，仍高于当前保证O(r²N)。
 
 - **已证明：R47 two original tests on one bounded positive template.** [完整证明](results/R47-two-original-tests-on-one-bounded-positive-template.md)。Fp⁶ trace纤维的真Weil/Hensel解、q7/q8有界正有理模型与全部原标记；标量tag的条件整行恰消耗全CRT divisor，没有净余。
+
+- **已证明：R45 joint algebraic independence at all depths and integral scales.** [完整证明](results/R45-supplement-joint-algebraic-independence-at-all-depths-and-integral-scales.md)。所有有限中心/深度/两原曲线及对本中心coprime的正整数缩放，在共同扩大theta域上代数独立；完整injective difference descent与原period增长证明，未替代局部净预算。

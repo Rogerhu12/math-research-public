@@ -42,3 +42,5 @@ R47已把同时匹配两原scalar的正有理模型维数降至固定7/8；它�
 ## 协调与正在用的文件
 
 #85为本会，#84/#86同步。global专职缺口和文献/同行监控；original处理真native平移、局部极点与共同外幂；literature处理原标记正矩阵与截断log深度。主要文件是R43全自相关、R45annuli/精确radius/joint jets、R46及R44beta正模型/整行补篇。每条完成证明即提交推送，研究持续。
+
+R45全深全尺度代数独立已排除这些真实primitive间的代数关系，但eligible整性仍仅到已支付的Mellin阶；没有从独立性推ord M≥更高或跨p非消失。
