@@ -47,3 +47,14 @@
 **原其它分支。** E137 proper中央 $v_pR_{p+1}=1$ 的无穷门、E389 R1096–R1097反向轴、D4/两圈/纯轴完整范数cap、K=−7旧射线与所有计算入口均保留在完整归档。辅助变簇的通常群有限不等于固定base有限。R1110–R1117长轨、标记运输角、有限坐标独立与R1109固定塔的新角色，也不能替代原完整平均。新数学计算只用公开GitHub Actions。
 
 每个子问题完成就接着上述尚未闭合输入，达到本题 README 的真正完成标准前继续工作。
+
+
+## 指定尾端、任意行组和两原块的新入口
+
+[四原列16位](notes/2026-12-05-a-common-nonzero-minor-with-four-original-columns-and-sixteen-local-factors.md) 的同一非零minor有普适8位、whole坏16位，标签lcm使额外height为线性。[指定最高四列](notes/2026-12-05-the-four-highest-auxiliary-columns-in-the-original-sixteen-factor-matrix.md) 更给明确删列选择、真实最近极Vandermonde非零、arch $O(M)$及分母 $O(M\log M)$。末band可恢复原离散谱，但前面三band的全部边界分母仍在，不能丢。
+
+[任意固定行组](notes/2026-12-05-arbitrary-fixed-packets-with-a-fifth-power-tag.md) 已完整推广到所有普通 $p=6h+1$：任意固定 $r\ge2$ 仍只需标签五次，真实非零common minor普适 $2r$、whole坏 $4r$。负侧全阶nonunit误差与 $r>5$ 的行归一已严格证明。常数不对增长 $r$ 统一；仅增大 $r$ 不付净预算。
+
+[真实单位tame分支](notes/2026-12-05-many-actual-tame-branches-have-a-unit-rank-zero-denominator.md) 给每大split $q$ 至少 $c_dq/\log q$ 个实际访问单位类，任固定 $6\mid d$、含24。非trivial两处精确Gauss关系给非零support上总 $v_\mathfrak q\le(1/4+o(1))M$，因此至少 $(3/4-o(1))M$单位；适用时还有逆角色双单位对。尚不能把此数量当所有秩零分母整或全Iwasawa lambda界。
+
+[真实projective两块](notes/2026-12-05-a-projective-euler-matrix-for-the-original-rank-two-curve.md) 用 $R_nx_a^n,P_nx_a^n$ 从有限处完全避开逐项商的moving分子。指定谱minor和固定标签的连续平移有界缺口非零已付；一份薄Vandermonde有 $-6s^2\log s-3s^2\log\log s$。当前必须同时付显式列节点分母、选择随标签增长的非零起点、坏中央条件在同一矩阵的真实额外整除。双alternants不能在两种归一中重复记收益。global与integral在此同一矩阵接合单位角色；horizontal继续指定尾端的实际边界与低阶标量。

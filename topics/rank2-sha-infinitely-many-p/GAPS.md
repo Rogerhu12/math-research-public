@@ -151,3 +151,10 @@ R1134 的 $uJ$ 与 $uJ^2$ 模型具有相同全部循环点格、共同 cyclic c
 [同一非零边框](notes/2026-12-05-one-common-nonzero-border-for-a-window-of-actual-bad-primes.md) 已把所有 tagged 真坏素数的一位放进同一个非零有理 determinant；因此“没有共同非零数”不再是此构造的缺口。但标签成本 $10(s-1)\log n_0+O(s)$ 明确存在，尚无净预算。
 
 [秩零分母](notes/2026-12-05-a-rank-zero-denominator-and-a-sparse-euler-product-for-e17.md) 的 exact Euler 比保原 $\kappa$ 阈值及所有 $lh$ 的四位，principal 分母在非异常普通素数确为单位；其薄节点额外节省 $6s^2\log\log s$。缺口是**其它 tame 分支 rank0 导数分子造成的真实 denominator**。逐项商、additive有理函数比、multiplicative测度逆不能混淆；必须在上述同一非零 Hankel 或实际两源块矩阵上付整格与高度。粗略逐项清分母可能远超现有 arch 收益，尚未建立可用上界。
+
+
+## 任意固定行组及projective接口的剩余问题
+
+[固定五次tag的任意r](notes/2026-12-05-arbitrary-fixed-packets-with-a-fifth-power-tag.md) 已给所有普通窗的同一非零minor、普适2r和whole坏4r；[明确顶端minor](notes/2026-12-05-the-four-highest-auxiliary-columns-in-the-original-sixteen-factor-matrix.md) 的非零与单factorial列成本也已证明。剩余是实际factorial/低band边界与arch预算，而非再找抽象nonzero completion。任意completion可能自动含更多普适整除，r增长的常数不能省略。
+
+[两原块projective矩阵](notes/2026-12-05-a-projective-euler-matrix-for-the-original-rank-two-curve.md) 不再逐项除rank0导数分子。其明确谱minor、连续非零平移和薄Vandermonde均成立；但列标的CM分母、双alternant同一归一及真中央条件的矩阵位置仍须付。[大量单位分支](notes/2026-12-05-many-actual-tame-branches-have-a-unit-rank-zero-denominator.md) 和精确两处Gauss估值是新的实际整格输入，不自动控制未访问分支、大分子素数或全Lambda零数。
