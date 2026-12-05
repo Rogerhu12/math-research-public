@@ -1,0 +1,10 @@
+{
+  "source_script": "scripts/r939_test_the_true_circular_normal_curvatures_at_every_analytic_front_of_the_retained_nonplanar_sphere.py",
+  "source_git_blob": "69395bda9ce3010d33c8d62b044376411feec468",
+  "dependency_blobs": {
+    "scripts/r939_bound_the_full_endpoint_areas_and_spatial_volumes_of_the_actual_nonplanar_spheres_from_rectangular_vector_moments.py": "ef5eccbc24506b84cedd9d8808c18c3d88ecd659"
+  },
+  "previous_archive_sha256": "aca1de615bef2bb2dfb1421c773cec1953d6904aa4601864f7a0f544524f3611",
+  "previous_summary_sha256": "c52500b571c7245ba30306d6792549f6b52e372c5206eb4392a5f02f73763a9c",
+  "scope": "Read the exact archived dyadic 171 coefficients at t=0 and the true analytic Bishop phase. At every actual radial polynomial interface, including both true cap junctions, compute 17 physical normal curvatures at exact material angles and retain the largest certified absolute witness. This only uses piecewise analytic field germs and complete finite Fourier primitives. No radial integration, previous global-area test, or old material optimization is repeated."
+}
