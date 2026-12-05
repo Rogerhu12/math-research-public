@@ -130,3 +130,31 @@ $$
  \frac{f h\{-2S(V,T)+s k[S(V,V)-S(T,T)]\}}{A(w)}\bigg|_{(w,U_s(w))}\,dw .     \tag{8}
 $$
 It follows by differentiating the scalar flow and using its positive integrating factor $A$. The density in (8) vanishes at an umbilic; it gives a shape derivative supported on the characteristic, using the first two spatial jets. A general Cartesian variation can instead use $\delta c=-(\delta F+c\delta G)/G$ and $\delta h=h[(G\delta E+E\delta G-2F\delta F)/(2D)-\delta G/G]$. An interior arclength trace in (7) also varies with its true arclength element and total circumference. The endpoint-only derivative is sufficient for the hard trace form (6) when both openings are fixed.
+
+## Eliminating the lapse at a point and recovering a single radial lapse
+
+For a given $(d\theta,z)$, temporarily allow a separate positive $\lambda$ at each point of the annulus. If $m z^2<\eta^2<M z^2$, the admissible interval is exactly
+$$
+ m+\frac{m\xi^2}{\eta^2-mz^2}
+ \ \le (\lambda b)^2\le\
+ M-\frac{M\xi^2}{Mz^2-\eta^2}.                                      \tag{9}
+$$
+If $\eta=\sqrt m\,z$ or $\sqrt M\,z$, one needs $\xi=0$ and then $(\lambda b)^2\in[m,M]$. This follows from the same two determinants as (2). Nonemptiness of (9), including its endpoint cases, is equivalent to existence of a positive auxiliary scalar $v$ with
+$$
+ \| (\xi,\eta,v)\|_2\le\sqrt{m+M}\,z,\qquad
+ \eta v\ge\sqrt{mM}\,z^2,\quad \eta>0 .                            \tag{10}
+$$
+Indeed the least permitted $v$ is $\sqrt{mM}\,z^2/\eta$; squaring the first inequality and substituting it gives the nonempty-interval condition in (9). The second is a rotated second-order cone. Thus (10) is one convex problem in all angular labels and a shared positive reciprocal radius, without choosing a lapse. It is necessary for all rotational metrics on the specified foliation and sufficient for the relaxed angle-dependent lapse. For a strictly rotational lapse the intervals (9), divided by $b^2$, must have a common value at every point of each whole leaf. Smoothness, the boundary values and the curvature of that one radial choice remain part of reconstruction.
+
+For fixed $\theta,z$ the recovery of a radial function also has a convex expression independent of divisions by the endpoints in (9). Set $j=(\lambda_0/\lambda)^2$ for any specified positive base lapse $\lambda_0$ and $s_0=\lambda_0 b$. The squared inverse singular-value matrix can be taken as
+$$
+ \frac j{s_0^2}
+ \begin{pmatrix}1\\-\xi/\eta\end{pmatrix}
+ \begin{pmatrix}1&-\xi/\eta\end{pmatrix}
+ +\begin{pmatrix}0&0\\0&z^2/\eta^2\end{pmatrix}.                \tag{11}
+$$
+Its eigenvalues must lie in $[1-\varepsilon,1+\varepsilon]$. These are two affine matrix inequalities in the same scalar $j(w)$ at each station. For this now fixed $p=1/z$ the exact Gauss curvature of the recovered rotational metric is
+$$
+ K=j K_0-\frac{p'j'}{2p\lambda_0^2},
+$$
+where $K_0$ is computed for $(p,\lambda_0)$. Both Gauss bounds are affine in this recovery step. The combination of (10) and (11) gives a way to test spatial and radial-foliation changes. Failure to recover a common lapse for one solution of (10) excludes only that particular angle and radius.
