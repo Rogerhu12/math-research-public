@@ -407,6 +407,258 @@
       "git_blob": "dd8aca4ec1d65ea71fff09a394b13388ba7bec60",
       "sha256": "8a2bbe2b689e7201fd3c302fde0f339dc0989acc2298cdc48a204bdfbb3d49f9",
       "source_commit": "32090bdf981a2b12dab32fe9e3555da49c88950e"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K49-true-saddle-well-h0p010/output/points/minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 11456,
+      "git_blob": "177c2ca3d6a5959047ee87d84e9612977bf06245",
+      "sha256": "207d1065d8b94f52e26aee8fe7f886be911db4c9f921ea6f9e26e7ec85af8f8d",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K49-true-saddle-well-h0p010/output/points/minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 11456,
+      "git_blob": "8234f8809c7892eb581176c432ef01ac45a5e699",
+      "sha256": "4a544f891afbe6f1c4affd28bd466c34f2c7aae3e4e2ae8c93049c4eac928bfc",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K49-true-saddle-well-h0p010/output/points/saddle/G3/states/blocks/full_section/index.json",
+      "bytes": 11456,
+      "git_blob": "c67902ec7efbcb091687c1d80bc17ea5431829cf",
+      "sha256": "0a6a2b21eac2ca87dae5d9da614e13fc5d85f1875f70d63dd09b21b03b4dd358",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K49-true-saddle-well-h0p010/output/points/saddle/G5/states/blocks/full_section/index.json",
+      "bytes": 11456,
+      "git_blob": "a3e03c7b950bfe8807ea4878c74cfb4e82491444",
+      "sha256": "541241cdf4b78d83c57913c0c7d8324f2070abf782966ce33a9923a6af81e854",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K65-true-saddle-well-h0p010/output/points/minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "b451f551683b68e7fd12ef7ddb709e06696d95ba",
+      "sha256": "619c7396bfa6300bb30d0427faff6c08fc751c0479a7d50025582526b2b24671",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K65-true-saddle-well-h0p010/output/points/minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "a91e63204f11bd653466c2b4e995009aeb3e0e8b",
+      "sha256": "83b0ed7947d772106a621e19377be752dc421a87a89969440ef7e44ee8f01b2e",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K65-true-saddle-well-h0p010/output/points/saddle/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "2b83c75cf7d9a32aedb4fa80cea0193763e2835c",
+      "sha256": "7c3242e17c5c0e4fa8720cd35010fa28ac0e36a97ddceb5480f4cc8753877001",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47161130215/extension-1-escape-a90-original64-K65-true-saddle-well-h0p010/output/points/saddle/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "7fabd54f79aa11311835dc614b609790b82eee6c",
+      "sha256": "5cf29905d59ef365839e1ea9b8e7c71921b44bb6f05e0929db07e556f83ee6e0",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-escape-a90-original64-actual-h010-K65-to-K81/output/points/minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 26398,
+      "git_blob": "195ebb7bf25ae5503136ce8d21e662284eeac66d",
+      "sha256": "5030723186f3b18c6ba1aa56092c594652e30ec9815a9e111e8cf10b674e97e1",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-escape-a90-original64-actual-h010-K65-to-K81/output/points/saddle/G5/states/blocks/full_section/index.json",
+      "bytes": 26398,
+      "git_blob": "c1b14821d804a675bd61a948eac632b058fedb1a",
+      "sha256": "054b352fab8c25c95491720a3d05bb22b61edf9bb140a79497214660318094e1",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation/output/points/minimum-h0.005000000000-from-cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "7b0abd6d6c743cb19f8e24c1dcc56cb26e2cb780",
+      "sha256": "61c85e5a937a459c45f8db970ee77c12eeca90c0a5be71dd888fca77f107807f",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation/output/points/minimum-h0.005000000000-from-cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "8e8c8c7c9bfb6d27e65e8a0afec6710ef2bc01b5",
+      "sha256": "789dd57fd3f941b7ac290e98e98ce360c0db13dea26e2f5a11156eb1e98ddfcc",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation/output/points/saddle-h0.005000000000-from-3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66/G3/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "f9b5b52ecab708f6d08e4fc9dbf3fc8bfd702513",
+      "sha256": "ecab5f4a582ef014e46357960f4cad5af4eda59148a5edc6edb713e52c8dda11",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47180386168/extension-1-escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation/output/points/saddle-h0.005000000000-from-3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66/G5/states/blocks/full_section/index.json",
+      "bytes": 18204,
+      "git_blob": "14145564ae0d5a87f63b8d5c2dddc5ff28833b7a",
+      "sha256": "48d240ec9df9aad06bb1e860edc138754a87f18bb63b6b1ff6bc4b51487ad779",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47228614340/extension-1-escape-a90-original64-h005-actual-K65-to-K81-stored-reference/output/points/minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 26398,
+      "git_blob": "f0fcab89cebd396403b328d374b637b9c772a5d0",
+      "sha256": "74e57baaea4360c4cd03dd21563a6b2bdf3696f2f04d7e1743362ca20f6185db",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47228614340/extension-1-escape-a90-original64-h005-actual-K65-to-K81-stored-reference/output/points/saddle/G5/states/blocks/full_section/index.json",
+      "bytes": 26398,
+      "git_blob": "b7aa226b13d12057cc3c152c8b0788b657bb6339",
+      "sha256": "15ab997b4a95bb21600974818126cd5e4b2f238232685c9da931134e25be971f",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-escape-a90-h005-original64-K65-actual-M5-to-M7/output/points/minimum/G3/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "d67d1222c666fd6e6e6d717f6cda983792ba8186",
+      "sha256": "dff4a0f8a0c32d6bc2e1250a1714252762b8b81abaf19815ed0ced60886282b9",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-escape-a90-h005-original64-K65-actual-M5-to-M7/output/points/minimum/G5/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "b3cbe6cae1957f242c421da804a76065f31084d7",
+      "sha256": "9d7a43649099724647d8390ff48d0ec4fa1f7c79561fae4c10b2d14294bd098a",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-escape-a90-h005-original64-K65-actual-M5-to-M7/output/points/saddle/G3/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "5567db03ccbfbf521dfddab154bbef1101aafcc2",
+      "sha256": "80452d17f27e9da10455e30c769d7d2eaf70e154c721219f727c9d5e8a6de01e",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47238973475/extension-1-escape-a90-h005-original64-K65-actual-M5-to-M7/output/points/saddle/G5/states/blocks/full_section/index.json",
+      "bytes": 30736,
+      "git_blob": "70b36db1e6b5491d90e2d76082e0c9dfbaa51511",
+      "sha256": "c911691f4edf8f7ab258934d608820be6c7d6640b7cdb50679bf345efeedf893",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/tangents/G3/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "a0d6dc4f2f27d8de764248bf0f6fce10a067e530",
+      "sha256": "0e171fc01010016d8909029794bcbe1fad8872edfec9009d24758e134989a8f2",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47350839421/extension-1-H060-outgoing45-actual-zero-face-and-one-sided-KKT/output/tangents/G5/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "a51914090f14b944033ad7909ff32958f8f99479",
+      "sha256": "27550c9bfcc94e5aa240053fab9f406f2ddc3c29a8aea35e0a205c7fe7dca81b",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/tangents/G3/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "5afa2d70390afb8c2c23acf0eb0eaab2f032f0cb",
+      "sha256": "e944d7941c8815e06e8412fc17bd4cf1672dd8a7d246a41a1494084ec3e97c79",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47391155818/extension-1-H040-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/tangents/G5/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "93fb72a73616d2e102937d01fa61107189d995d4",
+      "sha256": "6ae70865b36da5f42633a1c682c79ee5b65d7a6631e6775549f726d6b7395317",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/tangents/G3/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "b4f707ceb091e463f64b095193b0afd3b89f4494",
+      "sha256": "8e0c57288f059957242d48a24768944fc2c17fbf8fa9391aa6f035fa7390ecdd",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47394422287/extension-1-D150-actual45-own-zero-face-complete-material-control-replay/output/tangents/G5/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "731b5d20e2d4f6a76fb5121e9c7ffdbb7377d5dc",
+      "sha256": "072c0d00a05ee499414b457e69514c385e86aa27958545a5504e58addb04f833",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/tangents/G3/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "bc9a675a4ab90d20fc0667cd54bb42eb19d3dab7",
+      "sha256": "0d5f6d6ce7a25c344ddb4b30d2ca39906357392f84bce56442e41aa6ce058a3a",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/tangents/G5/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "95c992786ce29a5187c0747694e29e5c91b0c519",
+      "sha256": "8885853c2a3bfbc0cb1fb12a86b3061153cdc3881ec142b5d838ccff4643b8a5",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/tangents/G3/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "8bcc778d7b30120c91d08f5dfb7484e959f07ec4",
+      "sha256": "d52e4efceffa1de5e111806834b01cf246265b2ad4475fae4a0ab2df04ba9165",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47450905019/extension-1-H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT/output/tangents/G5/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "c5f6050851b05bc244c207c4051d9f1c6daf08ca",
+      "sha256": "0ae6ad167bde8994a97e8696b50e3277f5fd6b1edcc23656abf9de5e0852c5eb",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/tangents/G3/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "82ad490340d9233e99f149f9e708604f0fd1a5b6",
+      "sha256": "ee6af5d3432564c2f5b4e52498d0a4648b4c4fc5a1792960b1830a952e26c1f2",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47457971285/extension-1-H020-actual-outgoing45-stationary-zero-static-tangent/output/tangents/G5/states/blocks/full_section/index.json",
+      "bytes": 31666,
+      "git_blob": "e05aa0bcc439c30f1c47b9d179995fe804e1ec67",
+      "sha256": "09c4552a1eb236d88eb510d7477ac1bb979bea34b996dde5bbd4b178911e30a5",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/points/adaptive/G3/states/blocks/full_section/index.json",
+      "bytes": 72984,
+      "git_blob": "22bea591c2f53c64f8df5f4c26a2581d35c807be",
+      "sha256": "dd677d20b6f89268c693f64fb505abc7c8599a6ff567a58a27c9cddca07097b6",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/points/adaptive/G5/states/blocks/full_section/index.json",
+      "bytes": 72984,
+      "git_blob": "cf550fb8c664544f6567e6c7980f51828e97f094",
+      "sha256": "b0a331ade7a29e34200642bf2d9fd07d196fe2b8ef5814b27a3ce688626c7847",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/points/upper/G3/states/blocks/full_section/index.json",
+      "bytes": 72984,
+      "git_blob": "cb577f5db6c85c6920284fa6929684b184d0f7dd",
+      "sha256": "7ff80431fdb55e43453cd1464701224f4ee1c6bdffbead557ddf7dcd0083bb09",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
+    },
+    {
+      "path": "results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/points/upper/G5/states/blocks/full_section/index.json",
+      "bytes": 72984,
+      "git_blob": "e996c6216f8745cb2ee39f26fc21b4883f00f77a",
+      "sha256": "bf958da01185d32d715230cf954c40735e39093fed3485e59b7d8fa164ba2833",
+      "source_commit": "d8a003822ce441b7847ffc0341f9052dd4730c49"
     }
   ]
 }
