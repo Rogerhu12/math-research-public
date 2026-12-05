@@ -2,6 +2,8 @@
 
 ## 非平面纬线的共同度量与真实可变极帽，2026-12-05
 
+[475147 五个实参考贴片与 475149 邻域核](notes/2026-12-05-47514795529-and-47514951918-the-two-earlier-focal-witnesses-are-repaired-but-a-neighbouring-bend-survives-and-five-reference-patches-change-the-ten-layout-world.md)。475140 先前两材料点修至 1.38367431/1.38074776，但在邻域离网实读 1.40366982。后续475147五片部分变形的九工作云度量 .110364903，第十新云 .110450830、曲率 1.397111200，略过 .716 门。五片保两极，$D_0<7.151915029$、$\delta_E>.52000149$、$\delta_{mat}>2.288903162$。正将整片邻域和第十云纳入同一实际空间场，不把九云当整面。
+
 [475140 九完整云的真实局部修形](notes/2026-12-05-47514090612-two-compact-spatial-corrections-repair-the-eighth-spindle-focal-peak-and-a-ninth-layout-tests-the-same-fixed-metric.md)在已揭示的第八云终帧焦峰处加入两步紧支物理法向二次项，九网最大绝对主曲率 1.379412149、同一真中帧度量误差 .110459843、.716 异号球均负。全初径仍小于 7.151795023，同末材料幅大于 2.288903162、去标 Hausdorff 幅大于 .521261549。额外两硬帽刚姿未获谱改进。更早物体在邻近的另两实标已有失守，当前修后物另读。另有[真实参考开片的局部同度量替换](results/R939-rigid-copies-of-one-actual-reference-patch-can-be-inserted-throughout-a-moving-sphere-with-explicit-diameter-and-material-metric-errors.md)，袖区和全管仍需实际验证。
 
 [475121 两次真物理与材料更新](notes/2026-12-05-47512115727-two-finite-physical-and-material-updates-reduce-the-fixed-spindle-metric-error-and-an-eighth-layout-exposes-a-curvature-peak.md)保同一 475091 实中帧，七工作网峰 .111707723→.110459843；第八新 22 时刻整网为 .110191426，但实主曲率达 1.410745478，已超 .716 的焦半径门。八网异号法球仍负。全初径与同末两位移有向为 $D_0<7.151795023$、$D_1>8.194377905$、$\delta_{mat}>2.288903162$、$\delta_E>.521291441$。已提升新云作真实修弯；八个有限网及原物两真纬带各有自己的适用域。
