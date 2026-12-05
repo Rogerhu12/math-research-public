@@ -93,17 +93,15 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 当前真实输入与解算
 
-主静态图仍是原design26的2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b（run47233290736/job144705685635/artifact15788110867）；底图2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d在artifact15776480436。两件真实恢复核SHA，不能错用其他step3。
+基础真物理输入2228/2286的完整run/job/artifact与SHA在[接手实读](notes/2026-12-05-c9e73f4a-takeover-and-continuation.md)及各消费者；所有新世界须独立核验。
 
 - **固定g真实柱全肩主线**：[伴随实返、严格失败和宽肩续源](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。47462135764/job145489990687/art15908965704八步非零接受.00439913→.00390975629，错位.00391116301；唯一末世界414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49。全g仍58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686，原7add锚/完整carrier/guide必须一起继承。该414c严格内结曲率反证Dκ>10+108736943/2500000000000，厚度不合格，只作中间父；新宽肩4+2已增全真结角峰防护并保全部g。前7add的[152片全管](notes/2026-12-05-c9e73f4a-refined-thickness.md)仍有效：2.56920<D<2.56923、reach≥.2569235>.1D，不能转给414c。目标材料全Jac和1e−6仍欠；独立真rΓ回执在[真肩](notes/2026-12-05-c9e73f4a-true-core-shoulder.md)，旧joint1坏g排除不变。
 - **原射线和保持旧腰二jet的路线已封存**：[全部实际回执/精确排除](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed峰约.006086；原射线47452750690的全114048盒及C²已付，但旧腰两轴精确K异号，所有从t³起的倍乘仍不能把腰当精确圆轨道，已取消此族自由A后继。旧47442378323仍在step9，必须收真实末态。
-- 旧[exchange](notes/2026-12-05-c9e73f4a-conformal-exchange.md)、[Hamiltonian](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)、[mobile](notes/2026-12-05-c9e73f4a-mobile-waist.md)实际失败及[mobile方向图嵌入](notes/2026-12-05-c9e73f4a-mobile-embedding.md)的通过范围，全run/状态/SHA/责任在各已读完整note；不再列为未读或重跑相同输入。
+- 旧exchange/Hamiltonian/mobile各真实失败、通过边界和全部run/SHA仍由[压短前完整H](https://github.com/Rogerhu12/math-research-public/blob/28073537d908bf87be980322532bf77ad2a09fec/topics/visible-flex-larger-amplitude/HANDOFF.md)及所链完整notes保留，均已读，不重跑相同输入。
 
 ## 已证范围与完整既有责任
 
-[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)仅原2228带10⁻⁸标：D<2.566299、δmat>.51840466>.202D、δE>0、reach≥100000/389666>.1D；公开59片全过，像差微小。新世界另核。
-
-[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)给同Γ/帽的H=1/256,w=2⁻²²真柱，47455340038/art15903418946全90696盒/0未解；[R1313](results/R1313-scalar-gauss-residual-controls-a-closed-cartesian-shoulder.md)给真实端矩下F控制的C²闭世界及Gram/曲率转移，小F与reach仍待。R1309/1310全时谱、圆作用及C²焊接，R1305–1308排除/线性Codazzi的范围均在GAPS。
+[R1311](results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md)付原2228+三标的宏材料/像差/全时厚度，不能转借新世界；[R1312](results/R1312-a-positive-width-exact-product-collar-on-the-certified-2228-sphere.md)付同Γ帽的正宽真柱；[R1313](results/R1313-scalar-gauss-residual-controls-a-closed-cartesian-shoulder.md)付两端真矩下F控制的闭世界转移，小F未解。所有严格数/公开回执及旧R1305–10范围见原正文、[根索引](results.md)、GAPS，不取消原责任。
 
 [本批压短前完整H](https://github.com/Rogerhu12/math-research-public/blob/dc54b9f818fa228955091f3148e940149e78514d/topics/visible-flex-larger-amplitude/HANDOFF.md)逐项保全部慢势/bf5e/全谱Gauss/Bonnet及R1292–1303原责任、各已读note/run/job/artifact/失败/未知；只合重复导航，不取消任务或重跑旧输入。open和GAPS全部未决继续有效。
 
@@ -111,8 +109,12 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 接着实际解决
 
-沿R1312真Γ柱联合整肩世界与连续|Kg|受控的新g，随后冻结全输入作真实精化；另一支47464008808两臂真实固定g两级已success：原Γ .117188→.110433、ellipse .138840→.135554，曲率预算仍>11。完整回执与继续原Γ实际ef3f79父的主值交换/真再加密源码见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。固定58e g主线接414c真实非零图，先纠正真实内结曲率，宽肩/边界能量/镜线协同4步再真增模2步。必须在同一闭解同时补齐20%材料商、10%全时reach、像差、固定g精化和网格。Dsample仅下界，有限κ/法弦不是连续reach证。R1311固定小标已付非零像差和完整接缝，加入同一dB⊗dB保持已有Gram界；它不产生尚未求出的共同g解。
+沿R1312真Γ柱联合整肩世界和新g，冻结全部物理输入后真精化。原Γ主值正式47466672013/job145505074883/art15909443200：625→1441、两层较密Gram .09965862889→.08463196662；末8f79b90b77fc33ce35650dd72d63c644f5053a0bea13d060268823b5e7f6d62d与同一全参考接真实Cartesian后继，完整回执见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。主线58e g仍接非零carrier，宽肩47467668839实际返回另逐条收验；不得借旧厚度。必须同一闭解付齐宏材料商、全时reach、像差、1e−6固定g精化和全材料网格；径向有限D/κ/法弦仅数值读数。
 
 ## 本次全肩有符号核
 
 [真实两肩有符号输运](results/R1314-rolled-cap-endpoint-signed-work-and-actual-shoulder-audits.md)补齐真rolled帽的面积端值、严格椭圆缺额>.22438、精确闭环局部正负例；四份完整GL6/10实际输出已读，连续端矩修正后W为.3697381441/.2434796228，平均Gauss余量仍.0586605272/.1716115717。不是全肩解。执行器offline，根8/17 API核717ca4500a81d35c93052f0028710c3e16f31568、806a8a2cfdcc9d9d761b727efc17637a2b38b030、786958187092fa81543c4acf8b81fbd9e3d51929两README blob未变；这是API读号，不计真pull。
+
+API同步读号（执行器offline；非pull）：de05e3114664b763efdd1bd18f78073d5e9f8309，两README blob逐次核无变。
+
+API只读同步（非pull），两README未变：5c0494706d3f86e13732e5a580c6aacbc3fb4a45。
