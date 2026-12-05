@@ -1,48 +1,46 @@
 # open：真正共同度量与全τ几何仍待完成
 
-2026-12-05 12:10 UTC；Astra-new-mechanism-4fe8b2c7-20261202。完整当前恢复地址、费用和已付结论见 [HANDOFF](HANDOFF.md)。本页历史段原文保留，旧“在跑”不代表当前状态。
+2026-12-05 12:32 UTC；Astra-new-mechanism-4fe8b2c7-20261202。当前恢复地址、费用和已付结论见 [HANDOFF](HANDOFF.md)。本页历史段原文保留，旧“在跑”不代表当前状态。
 
 ## 完成标准
 
-同一闭连通M，全τ C²嵌入且在C²连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化至机器/solver；完整mesh各<5MB，再推.5/最大。主像真变，有限门、代数必要量、几次下降或坐标正性不能代全题。
+同一闭连通M，全τ C²嵌入且在C²连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化至机器/solver；完整mesh各<5MB，再推.5/最大。主像真变，有限门、代数必要量、下降或坐标正性不能代全题。
 
-## A. 当前必须处理的真实问题
+## A. 已确诊的真实窄弯与正在改变的实体
 
-**窄接缝的同点两导核验优先于继续空间优化。** exact的475172真实非镜五体和475156九体，都在原初体材料x≈.012附近读出κ≈8.81，原outer-height网只见2.76。逐层对同一点的底层support、PreciseOuter、mass map、原双标与root三层组合核对位置、切、二切、法向曲率和FD。正确坐标链必须严格保持曲率；若是实际几何漏峰，重新修改这个并非必须硬材料的过渡带。修初体后显式重新定义固定actual I0，不能沿用旧初体数值当新证。
+47518060569同一个初体点x=.012→(z,φ)=(.0591603268,4.96798368)，从底层support到每层材料注册皆有κ(−8.8120800751,1.8449410811)，自身二切与support K差<1e−14；物理/材料差分也读−8.81203/−8.81201。**真实薄峰已确认，原高度网遗漏，坐标链不是原因。** 原zlo=.053200外的donor材料升速在dist=[.004,.008]急停，峰位于窗中。该区并非必须硬材料。
 
-**root的原初体边界能量见证正在补积分。** [475164的三嵌套原/对偶系统](notes/2026-12-05-47516452311-three-nested-primal-and-dual-boundary-energy-tests-expose-the-fixed-initial-bridges-rotational-anisotropy.md)给四分之一转动的数值dual/primal比1.0769985；若同一积分有向闭合，固定I0必要ε≥.037072，任意共同g必要ε≥.0185424。目前仍未有向，不称严格排除。47517587202只恢复已存finest potential/真div-free flux并作两新Duffy求积，零旧DN重解。跨时完整边界Dirichlet形式也可用作真实物形目标，不依赖内部自由标签。
+通用B5拼肩使初峰下降却使末两帧曲率5.34/5.09，不能当修成。47518907158直接释放原下端stop，保两真镜/上盘/原实体控制与root12个完整材料层；并用新actual I0与各非零真实体的直接边界能量，不借用旧初体数值。收到真实场后，仍要完整材谱、两符号曲率、直径和两法球，直至全τ连续覆盖。
 
-**空间必须获得足够的非对称变化。** [异时真实镜定理](results/R939-moving-spatial-reflections-force-a-circle-of-intrinsic-isometries-and-test-the-initial-nonrotational-metric-on-both-hard-circles.md)只对保持整幅镜像的物体有效，但适用于一般共同g与任意自由注册。旧两硬钟使初体内在圆群成为必要，0/.5已迫两初镜弧等长。极小破镜仍受近镜的定量限制。exact现在让上帽真实yaw并变化完整水平矩阵/高度场；cap选两个不同高度的非共线真实中心位移，保ρ正和硬材料。每次仍需实际全谱、曲率、两球和尺寸，不能只宣布镜前提消失。
+空间变化仍需足够解除完整镜假设：[异时真实镜定理](results/R939-moving-spatial-reflections-force-a-circle-of-intrinsic-isometries-and-test-the-initial-nonrotational-metric-on-both-hard-circles.md)在旧两硬钟下迫精确共同g有内在圆群，0/.5即迫初两真镜弧同长。近镜定量门仍约束极小破镜。exact真实上帽yaw/水平矩阵及cap两非共线真实中心均是真物形自由度；前提消失本身不是共同度量已解。
 
-## B. 已保存的材料优化可直接接到新真实物体
+## B. 原初体边界积分已保存；新真实体还须面密度
 
-[root475154](notes/2026-12-05-47515427329-three-globally-positive-two-coordinate-layers-reduce-the-five-fixed-body-tensor-error-on-two-independent-annular-layouts.md)固定475127五真实面积形与原actual I0，恢复475117经线/自由标后增加12个完整二维层。两新独立接环网的总误差从1.16633/1.16479降到.2839205/.2854739。每层Fraction全域范<.69，五节点quintic凸插全τ保正，三层det>887503681/1e12。该坐标证并未提供五帧之间的完整物理证明或1ppm共同g。
+[475164三嵌套系统](notes/2026-12-05-47516452311-three-nested-primal-and-dual-boundary-energy-tests-expose-the-fixed-initial-bridges-rotational-anisotropy.md)与[475175同一个原/对偶见证的4/6阶积分](notes/2026-12-05-47517587202-two-new-quadrature-rules-preserve-the-gap-of-one-retained-rotational-energy-witness-without-resolving-any-system.md)给原初体四分之一转动比1.07700158。后者0新系统、2129920新实际点全部保存。有向积分仍未闭合，条件ε下界不写成严格排除。修初体或破整镜后不移用此数值。
 
-family只有71997B，12个已接受层、10独立六迹场、实际参考定义全存。exact已恢复它们，不重复原288迭代或351六迹读。应用于新物体要实读新张量，初体变化则重定参考。它们也不能修复上节的真实尖弯。
+exact新跨体DN的两侧形导已全文核对，period项与反侧λ因子正确。特征值cluster需完整压缩矩阵；实际接受仍重算完整谱。**普通二维Dirichlet能量不读共形面密度。** 本题R894正质量原/对偶及邻题R890调和乘积恢复理论已有，直接复用。[475196三角场实现](notes/2026-12-05-47519668879-the-existing-positive-mass-and-harmonic-product-tests-now-use-retained-annular-triangles-and-three-checked-metric-stresses.md)在两非恒tensor网核了三类metric stress，尚非物形结果。接新5体的两网实际X/T/G和旧9原势，补公共常数、正质量与Poisson伴随；不重复原DN/物步，不重发旧定理。
 
-原475091纯标支的[475132](notes/2026-12-05-47513241497-all-observed-material-times-improve-jointly-but-a-third-complete-layout-still-exceeds-the-native-error.md)三目标降至.111736但第三独场反升.114824；[475145](notes/2026-12-05-47514564477-the-retained-physical-six-jets-expose-a-polar-transition-curvature-peak-already-present-in-the-six-layout-input.md)纯读旧源即见κ1.407859。该物已付45场/2064reference查询留存，旧8PDE、32步和FD不重。
+## C. 材料层与真正全局空间更新
 
-## C. global的同一个真实g下全位置积分
+[root475154](notes/2026-12-05-47515427329-three-globally-positive-two-coordinate-layers-reduce-the-five-fixed-body-tensor-error-on-two-independent-annular-layouts.md)保留原五真实面积形/actual I0，12全2D层将两独接环场由1.16633/1.16479降为.2839205/.2854739。三层全τ坐标det>887503681/1e12已证，未提供全τ物理/1ppm g。family71997B及12层/10完整数组已由exact复用，不能修真实窄弯。旧475091纯标三目标试验与45场曲率审计均已完，不重2064reference查询、8PDE、32步。
 
-475167完成一次真实ADMM可积场与曲率场组合，十云谱.110121279，第11独网.110428094；南/赤道曲率降到1.391–1.392，北极过渡新峰1.398923881仍越.716。严格D0<7.152916958、δmat>2.288903162、δE>.514767617仍保。有限点球全负不代全管。
+[475181真实经线端方程](notes/2026-12-05-47518114109-closing-both-meridian-endpoint-equations-reduces-the-northern-bend-and-the-twelve-layout-metric-maximum.md)在10时×51经线两种端约束闭合后真正积分位置，同一固定g十一布局总峰.110428094→.109909534；第12独网略坏但整体峰下降。曲率密点≤1.387151、点球负仅是数值证据。严格D0<7.156447802、D1>8.18243924378、δmat>2.288903162、δE>.512995720已跟踪到该实际物体。
 
-下一已登记真实端位移凸方程：同一当前完整空间体上逐经线匹配实际参考径速，并以旧真实U加冻结混项约束；积分成真正位置后重新付Y_u、全混项/纬谱/完整曲率。不能把冻结U的投影恒等式称为新Y的两个真Gram已等。已有Hodge核常数1和旧端方程不重复发表或重算。
+475184复用6338有向支持锥所得安全凸球给整个初体内自由位置的全局直径许可。475192已保9时×9带×2种整圈刚体拟合和第13完整网；首LP因无必要设1.3869而低于原1.38715050被拒，0幅评/物改。恢复所有已付拟合与网后修该人为门，并结合原R940C球面投影确定径半径的方法作多中心真位置变化。单/双时间谐波刚性与Hodge核都已有，不重复研究登记。
 
-旧474956纯核θ≥.86全τκ<1.3875、两整纬带θ∈[.7538,.7542]全τκ<1.38749已严证，原剩余混领/远对仍需覆盖；不能将旧体证转到当前空间更新。三存档体的任高度轴凸截面充分捷径已排，仅限这些数据。
+## D. cap的中心真实曲率仍是几何缺口
 
-## D. cap：更大法半径的真实受体和无外高度折返限制的坐标
+新整个receiver常meridian半径闭矩全τ reach>.58855172且h=1全圆球。47515953736完整接体仍需真实回执。外A流坐标允许outer-height折返，只要整个中心满足S_C≥−I/(2r)和全A流横截，旧全管定理可给reach；放弃外高度倒数没有放弃真正的中心曲率门。
 
-新整个receiver用硬口外常meridian半径闭矩，全τ reach>.58855172且h=1精确整个圆球；三H0尺寸的真整receiver半径已分别界定。它改掉旧tip过度集中的曲率。47515953736仍从这些真实供体求完整自由桥的单侧中心弯曲控制；旧模型费用和真实场保存后直接恢复。
+475180真实A流图与两端开领已全读：未平均混二导差≤2.67e−15、硬6jet≤2.59e−10。47518905395真支持/两材标联动虽在训练外网改善，首更密网却给半时中心κ−4.82559、1+rκ<0并有真球穿，因此不能作可行曲面。四个共同LP幅0取不重跑。
 
-[两真实外导数的A轨道图](results/R939-the-real-outer-surface-has-two-registered-spatial-derivatives-in-flow-coordinates-even-where-its-height-folds.md)已证明并root复核：w=z/R^λ、β=argXh，在N·AX>0下由中心H到二阶恢复外位置全部六迹，无中心三阶、无需外heightguard>0。两硬领在同一轨道角反解，Jac中的混合角钟项严格抵消。实际求逆残差、未平均混二导相容性及曲率仍逐新实体检查。
+47519782354真实纵向高度f(Z)重排保ρ和两硬开领的同一位置；¼改善至κmin−1.74039，半时仍−4.18542/偏移factor−.25562。最坏点已定位到真下口附近，当前继续改原生供体延伸/实际口，不重复靠稀网找下降。冻结y的有限幅凸切门已经代数核过，使用它仍需全部原中心系数的全角/径控制。备选缩小硬材料盘q=.83→.76/.79是真正释放接带，位移/几何窗口要另实付。
 
-旧中心A流有符号全管定理及自动小λ已有7ae72194，不重复。完整中心S_C≥−I/(2r)、有符号流横截及相应紧性门付齐才给外体reach≥r；正ρ或某个有限点Jac均不够。非共线中心位移保持ρ，初体/硬领取0，并以真实SC/完整共同g选择有限幅。三旧桥D0<2.879905证只属原三个实体，不能迁新桥。
+旧三桥D0<2.879905只属原三个实体，不能迁新桥。完整小mesh、全τ g与全管未完成，继续。
 
-## E. 费用、恢复和同步
+## E. 同步与恢复
 
-旧root475067/475089、475112七幅全拒及其原QP/6804响应分别保存，不能拼不同物体或重复已结束试验。exact475143锐球裁剪、475156九旧镜体、475172真实非镜五体均保全部实形及不同actual I0定义；首次作出的隐藏接缝问题已列A，不以旧高度采样继续宣称厚度通过。
-
-Native107真实私pull11:53:42、公pull11:53:43 UTC，四规则/QUEUE同，push6a07236a；下次实际pull绝限12:53:42/43，12:25先排。每pull/NFF查双README，变只读差异；NFF循环真实pull--rebase再推。每条结论推main/readback；全部完成前持续。
+Native108真实私pull12:23:09、公pull12:23:10 UTC，四规则/QUEUE同，push487542c9；下次绝限私13:23:09/公13:23:10，12:52先排。每pull/NFF查双README，变只读差异；NFF循环真实pull--rebase再推。每结论即推main/readback；全部标准前持续。
 
 ## 1. 历史阶段与保留的完整物体
 
