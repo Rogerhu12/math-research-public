@@ -121,6 +121,9 @@ class Normalized:
         if i.any():out[:,i]=np.stack([v@self.weights.ravel() for v in self.design(z[i],u[i])])
         return out
 
+    def bump(self,z,u,k):
+        # The inherited bearing evaluator exposes legacy shape columns, which this field does not use.
+        return np.zeros((6,len(z),9))
     def variable(self):
         return np.arange(6,len(self.weights)-6)
     @property
