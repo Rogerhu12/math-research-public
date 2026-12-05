@@ -86,7 +86,10 @@ def run(worlds,nr,na,steps,eta_values,metric):
                 output.append(dict(eta=eta,source=source,target=target,mark_indices=[int(i),int(j)],
                       conditional_upper=float(upper0[i,j]),hard_lower=float(lower[i,j]),
                       relative_error=(q-1)/(q+1),route=route,source_reach_lower=radii[source],target_reach_lower=radii[target]))
-    L=arrays['lower_0']
+    # For a redesigned target with the same hard donors, the available diameter lower
+    # bound may use only fixed hard points and their fixed physical antipodes.
+    L=np.array([mark_lower(F['X'][ids],F['N'][ids],np.linalg.norm(hard,axis=1).max()/5)
+                for F,(_,hard) in zip(sample,worlds)])
     ratio=np.divide(L[1:],upper[None,:,:],out=np.zeros_like(L[1:]),where=upper[None,:,:]>0)
     j,i,k=np.unravel_index(ratio.argmax(),ratio.shape);route=path(pred,i,k,ids);a,b=np.array(route[:-1]),np.array(route[1:])
     p=[price(metric,x,u,a,b,n).sum() for n in (6,12)] if len(a) else [0.,0.]
