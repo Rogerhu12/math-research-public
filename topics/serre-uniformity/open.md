@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1949 已付每个指定主系列。** [证明](results/R1949-all-negative-original-rank-with-prescribed-principal-types.md)：全部原有理 j<1728、p≡1mod12、p>676 的实际异常点，对每个指定非二次偶主系列 μ，均有准确 ntp²、W_{p²}=+ 的非CM g，使同一原三次表示中央值非零、原三次线域与Q同秩。固定底纤维至多十四个有向轴，四点Kummer的Weil界使每个指定型的Gram矩阵正定；大阶 μ 还迫系数域次数近线性于p。新增水平仍随原j变化，未支付原E的相应标记，不能据此给全D高度或排全部首层。
+
 - **R1948 已排固定四九退化分支。** [证明](results/R1948-original-four-nine-finiteness-and-anti-invariant-cubic-class.md)：原模四不满且模九入非裂正规化子的全部有理 j 落在固定亏格五纤积，跨 p 投影有限；另一最大模九退化层为 t=u³+9u−6，与四层的纤积亏格一。因而原整立方，或 p≡1mod12 且 3|t 的原有理立方，模四不满时充分大 p 迫完整九核。负侧 k=K₃ 重合支的 LT 惯性进一步强制原混合四次数域 F 的反不变射线类群有三商；整数或九次幂分母给普通类群三商。原八维 U₃、同一循环三次扩张的精确相对秩、Selmer 条件及全高度接口均付；未证明变化数域的一致 Selmer 上界或排全部首层。
 
 - **R1947 已更新高度门槛。** [R1947](results/R1947-short-integral-hecke-operators-and-near-linear-original-height.md)：R1923 的真实两覆盖、准确奇偶根数与去 p 导子 D₀≤c p²/log⁴p 内，整性及 h(j)≪p log p·min{p,(1+D₀)log p log(2pD₀)}；两固定二挠符号得 p log³p。同一尖点的大阶主系列均方、完整共轭补谱的短整对应、真实一二次矩与 HR/HL 范数下界均已支付。D₀≤p^{1−η} 时全部 q≥p 异常深度至多一，未排跨曲线无界首层。
