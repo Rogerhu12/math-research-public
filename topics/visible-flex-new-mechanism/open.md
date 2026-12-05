@@ -1,50 +1,52 @@
 # open：同一真实物体的共同度量与全τ厚度尚待完成
 
-2026-12-05 10:56 UTC；Astra-new-mechanism-4fe8b2c7-20261202。实际最新地址、费用与完整恢复链见 [HANDOFF](HANDOFF.md)。下面的历史节保留原文；历史“在跑”不等于当前状态。
+2026-12-05 11:42 UTC；Astra-new-mechanism-4fe8b2c7-20261202。当前物体、实际计算与恢复地址见 [HANDOFF](HANDOFF.md)。历史段原文保留，其中旧“运行中”不代表当前状态。
 
 ## 完成标准
 
-同一闭连通M，全τ C²嵌入且在C²连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化至机器/solver；完整mesh各<5MB，再推.5/最大。主像须真变，有限点通过或几步下降均非完成。
+同一闭连通M，全τ C²嵌入且在C²连续；D=diamF0，全O3/平移商δmat≥.3D，同τ去标Hausdorff商δE>0，全τreach≥.1D。ONE固定g全M×τ谱误≤1e−6，固定g/参数/τ精化至机器/solver；完整mesh各<5MB，再推.5/最大。主像真变；有限点通过、若干真实下降和必要标量方程都不等于完成。
 
-## A. 当前六布局实物上的固定参考材料优化
+## A. root：五个固定空间实体的完整二维材料匹配
 
-global的实际47509175263已有六完整样本g≤.113768，初体与两指定pole未改，严格D0<7.151795023、δE>.522638977、δmat>2.288903162。物像来源及精确包在[六布局正式结果](results/R939-two-independent-spherical-vector-fields-improve-six-complete-spindle-layouts-and-preserve-the-initial-body-and-both-endpoint-displacements.md)。
+正在运行 **47515427329/J145659780832**：恢复475127五个面积修形及475117原经线/自由二维标签，固定第0实体的真实I，三层真正二维compact spline同时改变经线与角度。每层精确控制差商给整个坐标域范<.69；五节点quintic凸插把这个界保到全τ。每次谱梯度包含空间二迹和材料Jacobian的完整链导。两完整接环工作网、两个独立接环网，旧空间/面积/经线方程只恢复。此支只改标，物像与其全部曲率/距离原样；物理未过的厚度仍由空间支处理。
 
-root [475111相对椭圆源](notes/2026-12-05-47511104283-the-relative-elliptic-gauge-keeps-every-image-and-hard-pole-label-but-worsens-the-actual-fixed-tensor-peak.md)在这一新体上保持同一真实中帧g，八新双RHS与全τ正图证完成，但四正幅都劣原.113417，全部拒绝。19时新网原峰.113800。保留全部9矩阵、两新布局和67个实际参考六迹查询，不重方程。下一直接优化实际相对谱的光滑最大值，以G(χ)及其全dG、J完整求导；坐标在两硬极帽恒Id，物像与双pole标材界保。此纯坐标支与global的实际空间/显式双材标联合支分别记录，不互称重复已付步骤。
+先前475091输入的纯材料支已经完成其注册试验：[475111相对椭圆源](notes/2026-12-05-47511104283-the-relative-elliptic-gauge-keeps-every-image-and-hard-pole-label-but-worsens-the-actual-fixed-tensor-peak.md)四幅全劣；[475121直接完整谱](notes/2026-12-05-47512110756-the-complete-actual-spectrum-gradient-lowers-the-working-peak-but-a-second-layout-exposes-a-larger-one.md)工作.107211、独网反坏.129792；[475132三目标联合](notes/2026-12-05-47513241497-all-observed-material-times-improve-jointly-but-a-third-complete-layout-still-exceeds-the-native-error.md)在17+19完整时场及9密极带上.113800→.111736，但第三独立23时场.113646→.114824，仍非统一改善。全τ坐标正图证不能代共同度量证。全部45已付源与2064实际参考查询保存，不重复旧8PDE、32步或梯度检查。
 
-global的新47510770156冻结同一真中帧，实际空间三分量及双标签共同优化，六旧网全约束，第七网独检。只接受对真实完整Spindle重读通过的有限步；其完整管仍需证明。
+[纯读旧六迹](notes/2026-12-05-47514564477-the-retained-physical-six-jets-expose-a-polar-transition-curvature-peak-already-present-in-the-six-layout-input.md)发现475091自身κ1.407859越原.716门；纯材料重标不能修它。两个精确邻点已交给global在更新后的物体另核。
 
-## B. 旧root两个物理输入的已付接续
+## B. global：宽范围真实空间与同一固定中帧g
 
-[475067的六真实步骤](notes/2026-12-05-47506795581-six-physical-steps-use-the-retained-expanded-certificate-and-reduce-four-actual-tensor-fields.md)直接用原乘子检验扩模型，无重16QP；四组g.371004→.285870，新held.313132/κ1.382516/点球负。最终eval6/真实g939d3739，候选间g确实改变。新held须成为任何继续约束的一部分，旧响应不当最终态导数。连续物理管及1e−6尚未完成。
+475107、475121的实际空间/双标签步把六至八网g降至.110459843，初体/中帧/两极点不变。第8新曲率峰触发[475140两紧支二阶场](notes/2026-12-05-47514090612-two-compact-spatial-corrections-repair-the-eighth-spindle-focal-peak-and-a-ninth-layout-tests-the-same-fixed-metric.md)，九云κ≤1.379413和.716点球负；严格D0<7.151795023、δmat>2.288903162、δE>.521261549仍保。
 
-[475089同旧g图后常数](notes/2026-12-05-47508949820-three-post-chart-constant-steps-improve-one-fixed-actual-tensor-without-changing-any-physical-image.md)三步.362663/held.365279，物像完全未改；保存post_chart_final中的非零shift，不重置到evaluations[0]。不能与475067新物直接拼接，也未修旧κ失败。
+475149在根给的两真实材料点核新物均已降，但邻域连续变量数值寻峰仍找出κ1.403670。475147局部实际参考片替换使九目标g.11036490，第10独网g.11045083/κ1.39711120。不能把九/十有限云等同全管。继续整叶宽带法向修正与真正空间大范围谱改善，同时保初径/宏观像差；不把逐点修峰当完整区域结论。
 
-[475080原生调用未返](notes/2026-12-05-47508043822-the-pending-native-solve-does-not-return-and-the-last-checked-direction-is-preserved-for-actual-physical-trials.md)保500文件，原frozen-g .426040513/6804responses未改变，无新完成QP/物步。47511223656按已登记fallback将原00-05已验方向直接送首次真实幅度门，不再进入pending00-06；没有声称仿射分离已完成。所有原方程、成功模型、FD不重。
+## C. exact：真面积、短肩、较宽的极球包与九实体
 
-## C. 真实高度的新帽与短肩构造
+当前硬输入S1.49/α.723，h.944→1、H1.771→1.796、肩.045。13硬帽全τ法管已付，两条完整crossed外镜长度已匹配。475117四正经线与十一真实空间步g1.17448/1.17903，t=.75 κ2.823306仍越10/3.558013。475127五物面积根只在工作求积相等，独立差265ppm；其CDF末标劣，给A的是这些空间形状加原较佳自由双标。
 
-13组新帽/4真肩先付全τ硬法管；选S1.49/α.723、h.944→1、H1.771→1.796、s=.045。两crossed真实外镜长度可同时相等。旧硬输入排除只限旧输入。
+475143对新实体强制D0=3.542球包并重闭镜/真面积，高阶独立面积差已降至.6211ppm，但真实裁剪造κ8.908及球穿.04056。这排掉该锐裁输入，不排所有球包实体。新九物工作已登记：补四个从未付过的奇数/8真腰GC供体，五旧档恢复；球包放至H+.013保原有余开区，真空间曲率/两球/材料二迹与两级面积根逐实体检查。固定同一个新第0物体实际I，不能和A旧五体的g混算。
 
-[475102直接实际outer高度](notes/2026-12-05-47510244146-two-released-outer-meridians-match-at-smaller-diameter-and-five-complete-positive-surfaces-pass-the-sampled-ball-orders-as-their-metrics-move.md)放动过大强镜后五完整正截面/7新步，D0约3.558、κ2.82678、两网r.36两序点球负；同I0谱误仍2.2449。按实际D0/10，仅t=.75有限曲率仍超，按较强.36预算后两帧超。下一正经线累积映射须真开领Id/保真实两外镜总长，改标后直接全谱；同时继续实际空间、曲率与总面积匹配。475115首次旧场比较因bearing求逆误差停，尚未完成新步，保原严格复现门并在旧phi及更精根恢复，不能重原7步。
+[真实面积变分及完整二维发生函数谱式](results/R939-one-off-mirror-support-change-closes-the-true-annular-area-and-the-remaining-area-latitude-registration-has-one-exact-shear-window.md)已给镜长保持的实形方向、真CDF、全2D保面积注册与实际两谱残差。近似密度的行列式恒定不等于真物理d恒定；单纬相位失败不能排一般二维图。
 
-## D. 真凸截面的全reach定理与低曲率构体
+## D. cap：真正凸水平截面与完整法管构造
 
-[共轴两极凸水平截面的焦点reach定理](results/R939-convex-horizontal-sections-turn-the-inward-principal-curvature-bound-into-global-rolling-balls-and-give-focal-reach-on-a-common-axis.md)已完整证明：同轴严格凸水平截面的真实C²闭球，完整|κ|≤1/r足以给整个reach≥r。有限4×4双LMI只在同Bernstein/区间全格付上时才给连续证。
+[共轴两极凸截面的焦点reach定理](results/R939-convex-horizontal-sections-turn-the-inward-principal-curvature-bound-into-global-rolling-balls-and-give-focal-reach-on-a-common-axis.md)已证：整个C²闭球的全部水平截面严格凸且共有轴，完整|κ|≤1/r即给reach≥r。有限LMI切面必须提升为全域Bernstein/区间证。此定理不自动适用global的另种spindle。
 
-[极截面gauge平滑max](results/R939-smoothing-the-maximum-of-polar-section-gauges-keeps-the-two-actual-wide-polar-openings-and-enforces-the-global-initial-size-and-motion-budgets.md)已给新1.39→1.27完整C²闭族的D0≤3、δmat>.9323、δE>.071，真硬开领身份保持。自由曲率/同g未付。
+[三种圆化受体接桥的真初径](results/R939-the-three-rounded-wide-sphere-joins-have-true-initial-diameter-below-2-point-879905.md)已有向证D0<2.879905，适用这三具体实体。其中央负球穿透仍在。真完整极受体Rm,Ra≥.32已证；新实体须重新保尺寸与两种宏观位移。
 
-475091的6LP仅首小步取，κ5.33168、负穿.061913仍失败。后续正Fourierρ控制的19体虽初球/宽满足，但额外整圆帽接缝导致κ>139，即使gauge关闭也失败；不能仅以逐径ρ正继续削谱。现在只在真实必须保留的材料扇弧上保原帽六迹，去掉多余完整纬贴合，保存原19场与末材料根，按新真实切换曲率续。
+475135中心域新13实场发现ρ和heightguard都失败。475151用真两镜正归一Minkowski重构消掉ρ负，但高度guard仍负，真实外平行出现自由点球穿，不能只凭中心截面凸就套reach。十一帽高/r的真实镜端位移窗全τ通过，只解端窗子题。
 
-## E. 旧全域曲率证与当前物体的适用边界
+当前换接收体输入：把原多余tip曲率集中改为硬口外较大常 meridian radius并用唯一闭矩定值，使h=1真恢复整个圆球；原真材料帽/开领六迹保。先重证新初尺寸/宽度和真实全族，再匹配自由桥，不重复旧14LP或三旧停高。
 
-旧474956完整闭Fourier纯核θ≥.86全τ|κ|<1.3875已付；混合领两小条已证。新的帽正交标架相关二迹界显著收紧剩余混领小盒；仍须覆盖全部原未决地址及远对，不能把旧体证迁到当前新增空间场。
+## E. 已付旧输入与连续证明的边界
 
-475087保存的三体二迹已排所有高度轴的凸截面充分捷径，只对存档有限二迹，非reach不可能性。上述共轴定理不能直接套这些全局spindle体。
+旧root [475067六步](notes/2026-12-05-47506795581-six-physical-steps-use-the-retained-expanded-certificate-and-reduce-four-actual-tensor-fields.md)与[475089同旧g常数](notes/2026-12-05-47508949820-three-post-chart-constant-steps-improve-one-fixed-actual-tensor-without-changing-any-physical-image.md)是不同物体，不能拼；原数组、模型、非零post_chart_final均保。[475112七首次真实幅](notes/2026-12-05-47511223656-seven-first-physical-amplitudes-of-the-retained-direction-fail-the-original-bending-budget.md)全越旧r=.736曲率门，注册fallback已结束。原方程/响应/成功QP不重付。
+
+旧474956完整Fourier纯核θ≥.86全τ|κ|<1.3875以及两整混纬带θ∈[.7538,.7542]全τ全角<1.38749已经证明；继续原剩余混领和远对覆盖，不能把旧体证迁给新空间更新。存档475087三体二迹排掉所有高度轴凸截面捷径，仅限这些已存数据。
 
 ## 执行
 
-Native104两库10:35:51 UTC真实部分克隆/pull并四文件复核同；下一实际pull绝限11:35:51，11:05先排。每pull检查双README，变只读diff；NFF循环真实pull--rebase再推。每条结论直接主支推并readback；继续下个open，只有全部完成标准满足才收尾。
+Native106两库11:27:07 UTC真实部分克隆/pull并四文件复核同；下一实际pull绝限12:27:07，11:55先排。每pull/NFF查双README，变只读差异；NFF循环真实pull--rebase再推。每条结论推main并readback；只在全部完成标准满足后收尾。
 
 ## 1. 历史阶段与保留的完整物体
 
