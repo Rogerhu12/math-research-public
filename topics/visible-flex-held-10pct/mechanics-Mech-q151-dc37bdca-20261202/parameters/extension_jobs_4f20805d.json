@@ -1,32 +1,50 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 180: continue the actual H080 compliant/free outgoing270 3011-coordinate G5x4096 budget endpoint, sharing one exact material geometry tile across candidate states while preserving separate true energies/gradients and original Armijo/source/strain gates.",
+  "purpose": "Extension 181: continue the actually saved H020 return155 iteration3 and H080 return165 iteration2 fields, retaining each complete own physical history, true gradient and numerical inverse; publish the original measured prefixes and same-control return comparisons.",
   "jobs": [
     {
+      "name": "H020-return155-actual-iteration3-mapped-current-source",
+      "script": "amplitude_actual_H020_H080_return_registered_source_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
-        "--plan-sha256",
-        "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "2",
+        "--plan",
+        "parameters/H020_actual_return155_mapped_current_source_4f20805d.json",
+        "--plan-sha",
+        "318c7ef89f4da8ade13ef798ae6043f8814f2f81ff1e20dd35e1811f7ab9a111",
         "--minutes",
         "270",
+        "--max-steps",
+        "65",
         "--resume",
-        "{task}/parameters/contact_H080_soft_3011_actual4096_shared_trial_resume_4f20805d.json",
-        "--resume-sha256",
-        "6235adb33162d885cedf4b75fe2b6157235b24f823c0226a2fd53fc0554c8f72"
-      ],
-      "name": "contact-H080-soft-free270-3011-4096-real-shared-trials-from-155",
-      "script": "contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py"
+        "47453163981/1/H020-actual-150deg-iteration49-material-history-continue/15915871932/578f5c0e6072cd78f4732d167834ad9941bba4036fa2dc11fa15cf5c5322e803"
+      ]
+    },
+    {
+      "name": "H080-return165-actual-iteration2-mapped-current-source",
+      "script": "amplitude_actual_H020_H080_return_registered_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H080_actual_return165_mapped_current_source_4f20805d.json",
+        "--plan-sha",
+        "5d9fe6d61b1f93f9b356288c7531679c80b045e61668cd6890f264d774c714dc",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47453163981/1/H080-own-45-degree-zero-face-actual-outgoing-and-return-history/15916395642/e91f6b9ba400577c18957a59b40af8b672a2c3dcea47bace32c3401aea3e82e2"
+      ]
     }
   ]
 }

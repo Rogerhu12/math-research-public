@@ -1,0 +1,22 @@
+{
+  "name": "H020-return155-actual-iteration3-mapped-current-source",
+  "script": "amplitude_actual_H020_H080_return_registered_source_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H020_actual_return155_mapped_current_source_4f20805d.json",
+    "--plan-sha",
+    "318c7ef89f4da8ade13ef798ae6043f8814f2f81ff1e20dd35e1811f7ab9a111",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65",
+    "--resume",
+    "47453163981/1/H020-actual-150deg-iteration49-material-history-continue/15915871932/578f5c0e6072cd78f4732d167834ad9941bba4036fa2dc11fa15cf5c5322e803"
+  ]
+}

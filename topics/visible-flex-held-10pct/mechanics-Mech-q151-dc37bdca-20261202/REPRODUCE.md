@@ -942,42 +942,12 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 
 新求解的入口、原父场工件与参数SHA见[第172批两项请求](results/source_receipts/public_batch_172_inputs_4f20805d.json)。其中松腰保留同步极片的七行控制，去掉两个指垫与两根弹簧；K16加密从原50°的实际633维父场嵌入837维，恢复已经计算的自然矩阵后继续。它们的实际后续数值以各自运行回件为准。
 
-### 第177批实际受持点和30°薄壁截面的接收
+### 第177至180批已接收原件与实际续算复现
 
-从本工程目录运行下面三条只读接收程序。它们核对已保存数值与原运行清单，不重新求解壳；已移出当前树的旧清单先按上节恢复。
+完整命令、参数和SHA-256逐字保存在[第177至180批复现原文](REPRODUCE_177_180_4f20805d.md)，含0.2/0.6 mm受持实场、30°三截面、0.4 mm软指同步115°、首5°材料方向、90°连接井和0.8 mm真实4096角积分续算。归档原段4952字节，SHA-256 `6ca149fe43f5e3b4b4ac43388775ea1950a94fd1d84b4b868c082bd8858822ed`；原文来源提交 `f4a734b607c69ccba0adc0adbb9c34388d64ee95`。既有结果不重算，未收敛状态的限制保持不变。
 
-```bash
-node scripts/contact_H020_fixed_sync_out270_actual632_phase_received_4f20805d.mjs . /tmp/q151-H020-fixed-sync270.json
-node scripts/contact_H060_fixed_sync_out300_actual632_penalty256_received_4f20805d.mjs . /tmp/q151-H060-fixed-sync300-penalty256.json
-node scripts/receive_a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.mjs
-```
+### 0.2 mm与0.8 mm实际自由返程的只读接收
 
-前两输出SHA-256分别为`c4b38dabb08e00f7a9bcb16f9f999f41a0aa2e04539c126794338fc62a6e9098`、`fe5878f51d3c69f45f10fc1840229ae213e0c55ebf174de8b724497841f877d7`。第三条写回`results/source_receipts/a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.json`，SHA-256为`6830a116e2747f813b68da0ff09049c2aba737856221a9567b6b3ef0cd47c991`。三份参数各给不可变源运行、成员路径和完整摘要；受持场的谱与位移空间适用范围、30°三截面尚待连成同支根对的限制保留在输出中。
+从本工程目录运行 `node scripts/receive_H020_H080_actual_return_progress_157_4f20805d.mjs`，重建 `results/source_receipts/H020_H080_actual_return_progress_157_4f20805d.json`，SHA-256应为 `9cc79713860ee485a8f40f17a7f16e0a7fa87044be32116d092a28b28425855f`。接收程序逐项核对原CSV、末个驻点、下一控制的实际进度、梯度及迭代矩阵元数据、执行入口和完整物理历程；不重新求解任何已接受的点。根端已用原14份小文件重建为完全相同的10599字节结果。
 
-新物理后续的四项精确命令与原父工件见[第177批输入](results/source_receipts/public_batch_177_inputs_4f20805d.json)；从已保存的实际场、梯度及源累计块续算，原驻定和相邻2%门不变。
-
-### 0.4 mm软指同步去115°实场
-
-从本工程目录执行 `node scripts/contact_H040_soft_sync_out115_actual634_phase_received_4f20805d.mjs . /tmp/q151-H040-soft-sync115.json`。只读重建的JSON应有SHA-256 `ec444cdb8d12ccfa15ec43305399d062a49d20f8c3cb6826e6ad33c9255b989a`。参数绑定运行47450905019、59454字节工件及原634维终场、已存材料与接触梯度、指行程、七行极片条件和两根1 N/mm弹簧。原48×1536指垫的实测结果与96×3072的下一项请求分开记录；后者只有实际回件通过对应核对后才更新数值。
-
-### 首5°更密材料方向与90°极薄壁连接井的接收
-
-从本工程目录执行：
-
-```bash
-node scripts/receive_H060_first5_F2p5_actual_material_work_4f20805d.mjs
-node scripts/receive_a90_h00218_connected_near_full_minimum_4f20805d.mjs
-```
-
-两条均只读取已保存原件。第一条写回`results/source_receipts/H060_first5_F2p5_actual_material_work_4f20805d.json`，SHA-256为`712f1366985067a820944360f7218ea3b2396cdc987d61ad1a09b6c32ac8b292`；包含同一原5°物理场新增36方向的两套真实虚功，未把同场读数记为新平衡。第二条写回`results/source_receipts/a90_h00218_connected_near_full_minimum_4f20805d.json`，SHA-256为`d2e3d70a275e901e894265458c7be5ce744999e25340a7c8c93421a1b806399c`；列出90°、.00218 mm从共同中间截面连续到高幅井侧的两个实步、两源截面刚度、剩余幅反力和局部位置／能量分辨，未写入尚待测的鞍能与临界厚度。
-
-第179批的唯一首5°物理修正复用已存3009维G3完整切线、原源梯度和36方向自然交叉块，具体请求及每个不可变父见`results/source_receipts/public_batch_179_inputs_4f20805d.json`。旧切线只作搜索预条件，新位形仍经自身原模型能量、梯度与相邻响应核对。
-
-
-### Extension 180: actual H080 compliant/free outgoing 270-degree 3011-coordinate continuation
-
-The source budget receipt `results/contact_H080_soft270_3011_4096_search_budget_47450905019_4f20805d.json` binds run 47450905019, artifact 15915481954 and all original small documents/array hashes. Its current projected residual is 0.004735006704620912 N mm, above the unchanged 2e-5 threshold. It is not a converged terminal field. The accepted endpoint archive SHA-256 is `0b0bba9b2f6ec9a17efbc632096ee5aa1c4bdd65a16db911c64a3685f48f5aed`; the displacement raw-array hash is separately registered.
-
-Run the single job in `parameters/contact_H080_3011_true_trials_job_4f20805d.json` through the existing extension workflow. It restores that endpoint, its true G5×4096 material gradient and the already complete 4436-block material-direction screen. The original physical plan SHA-256 remains `b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb`; the continuation registration is `6235adb33162d885cedf4b75fe2b6157235b24f823c0226a2fd53fc0554c8f72`.
-
-The 512-angle tangent supplies search directions only. For each 4096-angle material tile, the original scalar Koiter evaluator computes complete energy, coefficient gradient and surface extrema separately at every candidate. Every candidate edge uses the actual accepted parent's 4096-angle energy and gradient in the original Armijo condition. A second step can be accepted only after its own parent. Every 32 tiles the signed cumulative arrays are saved atomically; an interruption resumes only after candidate, source rule, physical state, operator and payload checks. The two independent source axes, surface sampling, stationarity and adjacent-response gates remain unchanged.
+续算分别从0.2 mm返155°第3步、0.8 mm返165°第2步出发，精确命令和全部原工件在 `parameters/H020_actual_return155_mapped_current_source_4f20805d_job.json` 与 `parameters/H080_actual_return165_mapped_current_source_4f20805d_job.json`。原完整run.json分别169393/146811字节，只登记其Git对象与大小；Actions读取完整原件核对Git对象后另记SHA-256。实际原位形、真源梯度、数值逆矩阵和已完成父链各自复用。原物理程序、方位步长、驻值和相邻2%门不变；同厚度已有去程只给尚未启动的返程控制提供候选，仍逐点通过原模型检查。
