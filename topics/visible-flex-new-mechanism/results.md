@@ -107,3 +107,5 @@
 - [Two exact convex cones for the full angular label and reciprocal latitude radius](results/R938-one-fixed-material-foliation-admits-two-exact-convex-cones-for-the-entire-angular-registration-and-the-free-latitude-radius.md) characterize finite-amplitude registration on any prescribed regular material foliation and radial lapse. The conformal modulus is an affine constraint, and an explicit positive angular lift reduces the remaining error to a single shear and a scale.
 
 - [整硬边无标距离排除短宽环附近任意旋转度量](results/R938-the-two-unlabelled-hard-rim-distances-exclude-every-rotational-metric-near-the-shorter-separation-optimized-wide-body.md)。h=.66的相对误差至少.22311886，七个内锚逐点可动.0169554仍排百万分之一；h=.82的反向相位亦全排。
+
+- [两整极帽倾斜与跨环短链](results/R938-tilting-the-two-whole-nonround-polar-caps-lengthens-one-crossing-but-increases-the-curvature-of-the-central-wide-annuli.md)。246个真姿形、55次新径钟，两个入选新g过全256相移，独立空间主曲率11.936/10.294，跨环短链1.51432/.87169。
