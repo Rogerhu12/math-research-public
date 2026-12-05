@@ -16,6 +16,14 @@ def solve_guarded_quadratic(H,g,C,b,hard_rows,blocks,maximum_rounds=8,
     A curvature block's rays are orthonormal for the frozen base first form.
     """
     H=np.asarray(H);g=np.asarray(g);C=np.asarray(C);b=np.asarray(b);n=len(g)
+    padded=[]
+    for A,D,L,dL,kind in blocks:
+        A=np.asarray(A);D=np.asarray(D);L=np.asarray(L);dL=np.asarray(dL);nb=D.shape[-1]
+        if nb>n or dL.shape!=(len(A),nb):raise ValueError('Finite block and quadratic variable dimensions differ')
+        if nb<n:
+            D=np.pad(D,((0,0),(0,0),(0,n-nb)));dL=np.pad(dL,((0,0),(0,n-nb)))
+        padded.append((A,D,L,dL,kind))
+    blocks=padded
     hardC=[C[:hard_rows]];hardb=[b[:hard_rows]]
     softC=[C[hard_rows:]];softb=[b[hard_rows:]]
     report=dict(rounds=[],shortfall_units='additive normalized finite curvature cone radius',
