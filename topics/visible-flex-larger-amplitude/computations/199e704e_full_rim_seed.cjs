@@ -1,0 +1,10 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto"),{createRequire}=require("node:module");
+const [control,previous,output,mArg="32"]=process.argv.slice(2),M=Number(mArg),src=path.resolve(process.env.BF5E_SOURCE||"scripts"),filename=path.join(src,"raw100_inward_height.cjs"),req=createRequire(filename),core=req("./common_cap_quintic_trial.cjs"),p=path.join(src,"parameters"),data=core.load(path.join(p,"keep-shared-cap/raw-100.json"),path.join(p,"null-original-returns/keep/annulus-final.json"),path.resolve(control));
+const bytes=fs.readFileSync(previous),prior=JSON.parse(bytes),raw=data.raw,R=req("./raw100_inward_height.cjs").hex(raw.R_hex),prog=fs.readFileSync(filename,"utf8"),marker="let breaks=[R,.285,.280,.27,.265,.26,.257,stop].filter(r=>r>=stop);";
+if(prior.radial.length!==627||prior.radial.at(-1)[0]/prior.radial.at(-1)[1]!==.2566||R!==.295||prog.split(marker).length!==2)throw Error("Wrong common cap or native edge source");
+const code=prog.replace(marker,"return {rim:snapshot(R)}; "+marker),mod={exports:{}};new Function("require","module","__filename","__dirname",code)(req,mod,filename,src);
+const outer=mod.exports.solve(raw,data.geo,{nodes:1024,modes:224,step:.000035,stop:.2566,orders:2*M}).rim,inner=req("./keep_extended_taylor_port.cjs").inner(data.control.polar_delta_hex.map(req("./raw100_inward_height.cjs").hex)),cuts=[256600,257000,260000,265000,270000,280000,285000,295000],radial=prior.radial.slice();
+for(let j=0;j<cuts.length-1;j++){const d=cuts[j+1]-cuts[j],n=Math.ceil(d/390);for(let k=1;k<=n;k++)radial.push(k===n?[cuts[j+1],1000000]:[cuts[j]*n+d*k,n*1000000]);}
+if(radial.length!==728||!outer.height.every(Number.isFinite))throw Error("Incomplete true common-rim data");
+const w={...data.identity,radial,inner,outer,base:inner[0][0],whole_rim:true,source_cap_sha256:crypto.createHash("sha256").update(bytes).digest("hex")};fs.mkdirSync(path.dirname(output),{recursive:true});fs.writeFileSync(output,JSON.stringify(w)+"\n");console.log(JSON.stringify({raw:w.canonical,cells:radial.length-1}));
