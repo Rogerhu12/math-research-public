@@ -1,0 +1,134 @@
+{
+  "contract": "d2257ce6f143ac80728066db6a1ff3cafe7b1a11e1db2d309d181ac97accef37",
+  "field_source": "47408445327/1/D150-own-actual-i12-fixed-amplitude-joint-material-work/15883066895/3fcbe274cb7f1aa9ed354f643b80bb14fcb8b6c4da335faf9e5e8716289ac680",
+  "screen_contract": "14abd1d51c8cd45ff5875d9da99f395e0a781826562d8da007e840de95cb5e5a",
+  "roster": [
+    "D150_h060-a0-i12",
+    "D150_h060-a30-i12",
+    "D150_h060-a45-i12",
+    "D150_h060-a60-i12",
+    "D150_h060-a90-i12"
+  ],
+  "rules": [
+    {
+      "order": 3,
+      "nt": 128,
+      "source_aligned": true,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "cap_panels": 16,
+      "axes": {
+        "shoulder": {
+          "panels": 855,
+          "nodes": 2565,
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+          "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+          "q_first": 0.0003599334840320824,
+          "q_last": 1.9161652940499445
+        },
+        "cap": {
+          "panels": 16,
+          "nodes": 48,
+          "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+          "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+          "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+          "q_first": 0.0020779369554300747,
+          "q_last": 0.2929220630445699
+        }
+      },
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+    },
+    {
+      "order": 5,
+      "nt": 128,
+      "source_aligned": true,
+      "original_shoulder_knots": 856,
+      "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "cap_panels": 32,
+      "axes": {
+        "shoulder": {
+          "panels": 855,
+          "nodes": 4275,
+          "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+          "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+          "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+          "q_first": 0.00014981595351801376,
+          "q_last": 1.9161915587412588
+        },
+        "cap": {
+          "panels": 32,
+          "nodes": 160,
+          "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+          "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+          "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+          "q_first": 0.00043245227262647077,
+          "q_last": 0.29456754772737354
+        }
+      },
+      "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+    }
+  ],
+  "old_matrix": "1931df62f03dd12bc6930def1dd389232c3be81b19a067c31092e92d76997e1b",
+  "assembled_matrix": "337ec97bea067625798c09a0bb05ec334cf8c79c981b968b24cafc4810906ad0",
+  "canonical_matrix": "706ef61b1cbbf1ad24fffe2f5383228f73e1676bab13f7e9c89b3228ef3a66a7",
+  "actions": {
+    "shared_bulk_relative": 5.332808341127543e-16,
+    "cross_skew": 2.880029415483034e-16,
+    "HVP_relative": [
+      6.143000141190526e-16,
+      9.501026191906513e-16,
+      3.5187513228202077e-15
+    ]
+  },
+  "joint_gauge_frame": {
+    "whitened_gram_inf": [
+      7.225386913774681e-09
+    ],
+    "gauge_inf": 2.4620097627270354e-12,
+    "tangent_directions": 3003,
+    "eliminated_material_directions": 0,
+    "old_dimension": 2985,
+    "added_dimension": 24,
+    "physical_complement_eigenvalues": [
+      2.0776918671901794,
+      2.236132734735531,
+      2.340509907739798,
+      2.6071836781713515,
+      2.61093439577137,
+      2.9405682219744196,
+      2.9596173016294416,
+      3.3186864494210915,
+      3.339308011067592,
+      3.7395829393889146,
+      3.8358811325505404,
+      3.9473144113421124,
+      4.261817549001613,
+      4.587167310882032,
+      4.633341310732714,
+      4.729809859731911,
+      5.241158660312445,
+      5.474822713006757,
+      7.648651736787898,
+      7.993144749015366,
+      9.58689682238224,
+      10.466162834125313,
+      13.077165412968357,
+      15.047599584363184
+    ]
+  },
+  "canonical_gauge_frame": {
+    "whitened_gram_inf": [
+      2.141871650497497,
+      8.352077985360562e-10
+    ],
+    "gauge_inf": 8.526512829121202e-14,
+    "tangent_directions": 3003,
+    "eliminated_material_directions": 0
+  },
+  "total": 3009,
+  "fixed_amplitude_directions": 3001,
+  "old_measured_source_blocks_reintegrated": 0
+}
