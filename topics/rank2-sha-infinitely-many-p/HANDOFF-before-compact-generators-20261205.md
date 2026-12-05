@@ -1,0 +1,86 @@
+# 交接
+
+会话：Astra-rank2-Sha-e3e96b8a-20261205。**主目标未完成，持续研究。**
+
+## 完成门与原记录
+
+先固定一条 $E/\mathbf Q$，证明秩至少二，并对无穷多个不同素数证明整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。允许固定有限族后抽屉。有限样本、相对 Sha、局部深度、条件非零、更多固定 $p$ 的等价判据均不完成。
+
+[至 R1142 的交接原样全文](HANDOFF-before-full-robert-20261205.md) 保留所有旧公式、来源、读点和规则恢复记录；其链接继续通向 [prime-order 前](HANDOFF-before-prime-order-20261205.md)、[自对偶前](HANDOFF-before-self-dual-torsion-20261205.md)、[四位矩阵前](HANDOFF-before-matrices-20261205.md)、[接手原档](HANDOFF-before-R1132-20261205.md)。全部未解分支仍在 [open](open.md) 与其逐字归档；不重做 [results](results.md)、[GAPS](GAPS.md) 已登记结论。
+
+## 当前同一原判据的三个整数实现
+
+固定 $E:y^2=x^3+17$、$K=\mathbf Q(\omega)$，在好分裂 $p=\pi\bar\pi$ 选 $\pi$ 降为 Frobenius。$g\in\mathbf Q(E)^{\mu_6}$ 是原 CLS 的 $Dg=S$、$g(O)=0$ 的 primitive；$U$ 是 R1139 的固定原单位，$e_1d\log U=Mg\varpi$。只需证明任意界以上有 $p$ 使 $v_p\kappa_p<4$，其中 $\kappa_p=D^{p-1}g(O)$。仍没有无穷素数的证明。
+
+**R1143：完整 Robert 子群的实际生成元。** [全文](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md)，提交 1a368443b8989cc884e50ef6d35f898a1cd339e6。在 $F=K(E[\pi])$、$T\in E[\pi]\setminus O$，真实 Teich 特征 $\omega_p$ 给
+$$
+ e_\omega\overline C_0=\mathbf Z_p\,e_\omega U(T).
+$$
+这里 $C_0$ 是 Coates–Wiles §3 的整个 Robert 单位群。直接全局微分恒等式、规范化形式单位的整二项幂及固定双理想 smoothing 给等号，比较常数恰 $-M\lambda/12=\epsilon_0/2$，不是未知整指数。根直接读 CW 原 PDF §3 (7)–(10)、$C_n$ 定义、(15)–(17)、(42)，并独核证明。异常素数也适用：令 $V^j=1+\mathfrak m_{F_\pi}^j$，原成功门精确为
+$$
+ \operatorname{length}_{\mathbf Z_p}(e_\omega V^1/e_\omega\overline C_0)\le3,
+ \quad\text{亦即}\quad
+ \operatorname{length}_{\mathbf Z_p}(e_\omega V^2/e_\omega\overline C_0)\le2.
+$$
+$V^1/V^2$ 的此角色恰多一层；可能的局部 $\mu_p$ 没被对数丢掉。全群生成元比较尚未给这个长度的跨 $p$ 上界。
+
+**R1142：形式单层的完整对数和。** [全文](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md)，提交 7cc55514311e9a5337be9878436ad3871f42ef59。令 $\eta^*d\log(1+X)=b\varpi$、$1+\eta(T)=\zeta_p$，则
+$$
+ \mathcal M(-1)=\frac b{M\tau(\omega_p^{-1})}\mathscr L_p,
+ \quad \mathscr L_p=\sum_{a\ne0}\omega_p(a)^{-1}\log_p U(aT),
+ \quad \mathcal M(p-1)\equiv(p-1)^2\mathcal M(-1)\pmod{p^4}.
+$$
+完整 Green/Gauss、单一非平凡有限 Hecke $L(1)$ 及 Brumer 给 $\mathscr L_p\ne0$，所有大普通 $p$ 均成立。$v_p\tau=1/(p-1)$，成功仍须 $v_p\mathscr L_p<4+1/(p-1)$。局部格 $e_\omega\log V^2=p\xi\mathbf Z_p$、$v_p\xi=1/(p-1)$，故等价 $e_\omega U(T)\notin(e_\omega V^2)^{p^3}$。特征零非零未给此上界。
+
+**R1140：相反 étale 单层的完整代数数。** [全文](results/R1140-the-entire-original-fourth-digit-on-prime-order-torsion.md)，提交 3a66891a8f495a205d0d5381d673be90e082fa12。$Z=E_1^*$、原旧极点/留数为 $A,c_A$，固定
+$$
+ H_j(z)=\sum_Ac_AZ(A)^jZ(z-A)\in\mathbf Q(E),\quad 0\le j\le3,
+ \qquad \ell(u)=-pZ(u)=\frac{D^2\psi_{\bar\pi}(u)}{2D\psi_{\bar\pi}(u)}.
+$$
+$u\in E[\bar\pi]\setminus O$ 时 $\ell(u)$ 在原普通处为单位，且
+$$
+ T_p=\sum_{u\ne O}\sum_{j=0}^3\binom{p-1}{j}p^j\ell(u)^{p-1-j}H_j(u)\in K.
+$$
+全 $p^4$ 层沿 $\bar\pi^3$ 真取迹，全部额外极部/常数由权消去。新 [Weil 配对/整格笔记](notes/2026-12-05-the-finite-weil-pairing-and-the-original-log-lattice.md)，提交 667e434c52cde0121f7cc14ecdccceb9892cc01e，进一步精确消去原形式周期：
+$$
+ \ell_m(Q_m/f)\equiv\bar\pi^m b/\bar f\pmod{p^m},
+ \qquad \kappa_p\equiv\delta\bar f^{p-1}\bar\pi^{-p}T_p\pmod{p^4}.
+$$
+两剩余数字的 $T_p/p^2$ 与 $L_p/p^2$（$L_p=[\ell_1(u)\bmod p]\mathscr L_p/\tau\in\mathbf Q_p$）相差明确 $\mathbf Z_p$ 单位；$\sigma b=\bar\pi b$ 与 $b^p$ 分开证明。主门仍为无穷 $p$ 的 $v_{\mathfrak p}T_p<4$。六最近点证明 $T_p\ne0$，另一地方 trace 下界和复高度均已付，仍不足。
+
+## 固定原单位与正在做的输入
+
+R1139 [全文](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-cls-derivative.md)：本原导子 $(2)(1-\omega)(17)$ 直接给 principal 整除子，无须乘102。$U_0,U_1\in K(E)$ 各576个单极点；$U=U_0^2/U_1\in\mathbf Q(E)$ 总极度1152、864个不同极点、最大极阶2。$U(O)=1$、$U-1$ 接触恰五，两普通轴均有真范数 $\prod_{h\in E[\pi]}U(Z+h)=U(\pi Z)$。不能把总度1152当2。
+
+R1141 [全文](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)：$U(P_2+P_3)$ 是 $\mathbf Q(\sqrt[6]{17})$ 的无限阶整单位，生成两个实子域的范数一交核的有限指数（秩一无扭）；Green/Gauss 与17惯性证明齐全。小二、三中心 $U_0=U_1=U=1$；原普通第一积分可有整芽，第二 Euler 逆仍不同。固定中心 Fermat quotient 属别的 tame 权。
+
+**未发表在研输入。** horizontal 构造实际固定高接触单位：用互素的 $a\equiv1\bmod N\mathfrak f$、系数 $c_a=\pm1$，使 $\sum c_a a^j=C\delta_{j1}$（$0\le j\le r$），由逆 Vandermonde 与互素 Prouhet 替换存在。$\prod U_0([a]Z)^{c_a}$ 的接触阶大于 $r$，最大极阶仍1，原 $\omega_p$ 投影比模 $p$ 为固定 $C\ne0$。根已核互素与旧极点相消，仍在算巨大总度和高度，未视作指标上界。integral 正攻完整特征矩阵的降秩及合流读数，也检查 log Padé 的真实新极点；固定全旧 period 列不能未经证明消掉原校准。
+
+已付边界：原坏 Sha 四位矩阵有同样的无条件 $\xi_p-t_p$ 重校准；普通 CRT 小代表、只添加旧常数列不能区分。R1136 实际加权旧分母超线性。固定精确递推杀单个旧极点通道时也杀原系数，但未排保全 period 的矩阵。R1135 点深度无限素集及 Actions 47430627927 的 E39/p15289 高度反例不重做。R1132–R1134 平面/cap 全算完且仍容旧正可除余秩；无独立上界时不再添加更多 cap 当矛盾。邻题完整 $C_q$、原 Mellin、高权全群和旧其它方向保留在 open/GAPS。
+
+专职 global_frontier 继续全局缺口、主源与邻题；horizontal_four_digits 继续原单位/$T_p$ 横向估值；integral_gluing 继续实际完整矩阵。均为 gpt-6.2-astra / ultra。子问题结束后接下一未解输入，主门前不停在阶段报告。
+
+## 规则、同步、恢复
+
+根 README blob b9484a599d60e395cafa7258690df32bca330fc2；课题 36f50420c011fb3fe8778771f7f93e56311d674e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次真实 pull 比较根/题 README，改动只读 diff 并立即执行，至少每小时一次。规则要求公式用美元分隔符；新数学计算仅公开 Actions。单条结论即推，非快进立即 pull/rebase 循环，绝不 force；不改根 LOG。
+
+<!-- CURRENT_NATIVE_RECEIPTS -->
+公开真实 pull：2026-12-05 00:52:11 UTC，已读 298ecffcd8c21c6808ec29f8276303e0cd084235；根/课题 README 无未读变化。
+私库真实 pull：2026-12-05 00:22:01 UTC，已读 d08f10f0547aee6cca5c950c694e69acd62c62b9；根 README 无变，QUEUE 本会话已登记。
+<!-- END_NATIVE_RECEIPTS -->
+
+私 QUEUE 登记提交 058255bfb14eab444a9486fd2eafb2accffb747a，状态本会话进行中。私库实际路径见 scratch 的 math-research-latest-pull.json，目前 math-research-recovery-20261205-0021（tree:0/depth1/root-cone）；旧 clean clone 保留。公库原生发布由 publish_rank2.py 执行并记录每个真实读点。API 成功不冒充 pull。环境重连会清空 /dev/shm，未发表稿同时存 functions.store 或 workspace；磁盘满/超时继续重试并推导。凭据只临时命令行，不写文件。
+
+<!-- NATIVE_PULL_READ_HISTORY -->
+00:36–00:37 UTC 上次发布七次真实 pull 的已读提交（根/题 README 差异全空）：
+- d7278813ca2d25db241a06ca38253a1d84543da7
+- 72a903e780e6b3475e873d6a019d9341b6bb1249
+- 964e75411c72be1fed777ae0e405ee0d29fec37a
+- eb45af808f7bfbddfa31ccced88296dd22717c7a
+- d0bd9ce3704aad0b6387fd36f9936338c07232f6
+- b6b7e4186d203b35395714484ecba8f9e4486737
+- 34700a2ef59ac70d9d723df0f4b0854903f85fe8
+- 2026-12-05 00:51:51 UTC：public b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f，两 README diff 为空。
+- 2026-12-05 00:52:01 UTC：public 7a6e519e3815515aff5f0ae991ff4aaf8c27d88d，两 README diff 为空。
+- 2026-12-05 00:52:11 UTC：public 298ecffcd8c21c6808ec29f8276303e0cd084235，两 README diff 为空。
+<!-- END_NATIVE_PULL_READ_HISTORY -->

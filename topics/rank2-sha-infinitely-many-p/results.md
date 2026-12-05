@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e3e96b8a-20261205）
 
+- **R1144（已证明）**：[原单位角色有任意高接触、单极点生成元](results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md)。互素 Prouhet 乘法输运保同一完整角色的单位比，旧纤相消给最大极阶1及精确总度；显式缓增接触使保四位的全球整对数近似在每个复嵌入下为 $o(p\log p)$。固定接触另用 BDG/素数碰撞计数得到至多 $r(r+1)$ 支持。完整域度与实际矩阵预算尚须处理，未给无穷成功素数。
+
 - **R1143（已证明）**：[原固定单位生成完整 Robert 特征子群](results/R1143-the-fixed-original-unit-generates-the-full-robert-eigenlattice.md)。CW 原生成元与 $U$ 的全局微分恒等式、整规范化形式幂及固定双理想 smoothing 给 $e_\omega\overline C_0=\mathbf Z_p e_\omega U(T)$，比较常数 $\epsilon_0/2$ 为单位。原四位充分门精确为整个 $e_\omega V^1/e_\omega\overline C_0$ 长度至多3，异常素数同样成立；未给无穷 $p$ 的长度上界。
 
 - **R1142（已证明）**：[原第四位恰为一次形式挠点的分歧椭圆单位对数](results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md)。同一固定 $U$、真实 Teich 特征和估值 $1/(p-1)$ 的 Gauss 和给原 $\mathcal M(-1)$；完整 Green–Gauss/有限 Hecke $L(1)$ 与 Brumer 证明该整个投影每个大普通 $p$ 非零。秩二消失又给 $\mathcal M(p-1)\equiv(p-1)^2\mathcal M(-1)\pmod{p^4}$，故原门精确为此对数和估值小于 $4+1/(p-1)$。非零不控制该上界，无穷素数仍未证明。

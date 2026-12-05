@@ -54,7 +54,9 @@ R1139 [全文](results/R1139-one-fixed-rational-elliptic-unit-has-the-original-c
 
 R1141 [全文](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)：$U(P_2+P_3)$ 是 $\mathbf Q(\sqrt[6]{17})$ 的无限阶整单位，生成两个实子域的范数一交核的有限指数（秩一无扭）；Green/Gauss 与17惯性证明齐全。小二、三中心 $U_0=U_1=U=1$；原普通第一积分可有整芽，第二 Euler 逆仍不同。固定中心 Fermat quotient 属别的 tame 权。
 
-**未发表在研输入。** horizontal 构造实际固定高接触单位：用互素的 $a\equiv1\bmod N\mathfrak f$、系数 $c_a=\pm1$，使 $\sum c_a a^j=C\delta_{j1}$（$0\le j\le r$），由逆 Vandermonde 与互素 Prouhet 替换存在。$\prod U_0([a]Z)^{c_a}$ 的接触阶大于 $r$，最大极阶仍1，原 $\omega_p$ 投影比模 $p$ 为固定 $C\ne0$。根已核互素与旧极点相消，仍在算巨大总度和高度，未视作指标上界。integral 正攻完整特征矩阵的降秩及合流读数，也检查 log Padé 的真实新极点；固定全旧 period 列不能未经证明消掉原校准。
+**R1144：有界极阶的原高接触生成元。** [全文](results/R1144-the-original-elliptic-unit-line-has-high-contact-generators-with-simple-poles.md)，提交 36c137168ce5a5808cc39dccf3cff418344467d3。互素 $a\equiv1\bmod N\mathfrak f$、$c_a=\pm1$ 满足 $\sum c_a a^j=C\delta_{j1}$（$j\le r$）；$\prod U_0([a]Z)^{c_a}$ 的接触大于 $r$，最大极阶1、总度恰 $576\sum(a^2-1)$，原角色比为单位。全批 Prouhet 给显式 $r=\lfloor(\log\log p)^{1/4}\rfloor$，$a_{\max},\deg V_r=p^{o(1)}$，$N=\lfloor(3(p-1)+1)/(r+1)\rfloor$ 的完整对数截断仍保四位，所有复嵌入的对数大小为 $o(p\log p)$。另用 BDG 正式 Th1.1、PNT 与完整碰撞计数将固定 $r$ 的支持降到至多 $r(r+1)$ 个素数；不冒称其对 $r$ 一致。根全审了两个构造、逐点最大值估计及精确驯角色取整。
+
+**正在做：** horizontal 已把短对数用 $h=-y/x$ 的逆角色核压进 $K$，再以两核 Weil 配对校准原数值；整个素数区间可用同一 CRT 核成为真实无权同源迹。完整稿已根审，发表中。integral 用原第一原函数 $A/B$ 的线性高度 Taylor 芽，构造仅少量固定挠点极纤的实际有理近似，继续真矩阵降秩与全部高度。单个变 $p$ 的小数值代理不足；最终非零须用 E17 实际内容，不能与同 $j=0$ 秩四的 $p^4$ 校准矛盾。
 
 已付边界：原坏 Sha 四位矩阵有同样的无条件 $\xi_p-t_p$ 重校准；普通 CRT 小代表、只添加旧常数列不能区分。R1136 实际加权旧分母超线性。固定精确递推杀单个旧极点通道时也杀原系数，但未排保全 period 的矩阵。R1135 点深度无限素集及 Actions 47430627927 的 E39/p15289 高度反例不重做。R1132–R1134 平面/cap 全算完且仍容旧正可除余秩；无独立上界时不再添加更多 cap 当矛盾。邻题完整 $C_q$、原 Mellin、高权全群和旧其它方向保留在 open/GAPS。
 
@@ -69,18 +71,8 @@ R1141 [全文](results/R1141-the-sixth-centre-is-a-nontorsion-relative-unit.md)�
 私库真实 pull：2026-12-05 00:22:01 UTC，已读 d08f10f0547aee6cca5c950c694e69acd62c62b9；根 README 无变，QUEUE 本会话已登记。
 <!-- END_NATIVE_RECEIPTS -->
 
-私 QUEUE 登记提交 058255bfb14eab444a9486fd2eafb2accffb747a，状态本会话进行中。私库实际路径见 scratch 的 math-research-latest-pull.json，目前 math-research-recovery-20261205-0021（tree:0/depth1/root-cone）；旧 clean clone 保留。公库原生发布由 publish_rank2.py 执行并记录每个真实读点。API 成功不冒充 pull。环境重连会清空 /dev/shm，未发表稿同时存 functions.store 或 workspace；磁盘满/超时继续重试并推导。凭据只临时命令行，不写文件。
+私 QUEUE 登记提交 058255bfb14eab444a9486fd2eafb2accffb747a，状态本会话进行中。私库实际路径见 scratch 的 math-research-latest-pull.json，目前 math-research-recovery-20261205-0021（tree:0/depth1/root-cone）；旧 clean clone 保留。公库原生发布由 publish_rank2.py 执行并记录每个真实读点。API 成功不冒充 pull。环境重连会清空 /dev/shm，未发表稿同时存 functions.store 或 workspace；磁盘满/超时继续重试并推导。凭据只临时命令行，不写文件。01:01起私库真实 pull 两次在环境 reset/offline 中丢失会话，回执尚未更新；持续重试。01:07 API 再核三份 README blobs 无变、QUEUE仍本会话，不冒充 pull。
 
 <!-- NATIVE_PULL_READ_HISTORY -->
-00:36–00:37 UTC 上次发布七次真实 pull 的已读提交（根/题 README 差异全空）：
-- d7278813ca2d25db241a06ca38253a1d84543da7
-- 72a903e780e6b3475e873d6a019d9341b6bb1249
-- 964e75411c72be1fed777ae0e405ee0d29fec37a
-- eb45af808f7bfbddfa31ccced88296dd22717c7a
-- d0bd9ce3704aad0b6387fd36f9936338c07232f6
-- b6b7e4186d203b35395714484ecba8f9e4486737
-- 34700a2ef59ac70d9d723df0f4b0854903f85fe8
-- 2026-12-05 00:51:51 UTC：public b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f，两 README diff 为空。
-- 2026-12-05 00:52:01 UTC：public 7a6e519e3815515aff5f0ae991ff4aaf8c27d88d，两 README diff 为空。
-- 2026-12-05 00:52:11 UTC：public 298ecffcd8c21c6808ec29f8276303e0cd084235，两 README diff 为空。
+之前所有真实读点完整保留于 [高接触生成元前交接](HANDOFF-before-compact-generators-20261205.md)。
 <!-- END_NATIVE_PULL_READ_HISTORY -->
