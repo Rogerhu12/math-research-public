@@ -16,6 +16,10 @@ def squared(v):
     return np.einsum('...k,...k->...',v,v)
 
 
+def amax(x,y):
+    return (x+y+abs(x-y))/2
+
+
 def upper_root(n):
     i=isqrt(int(n))
     return i+int(i*i<int(n))
@@ -35,7 +39,7 @@ def transfer(X,Y,s,u,poles,reglower):
     """Assumptions are the retained negative disk, 0.001 true marked vertex radii, reach >= D0/10 and sphere topology."""
     from r939_register_the_true_two_spindle_world_by_one_fixed_polar_arclength_gauge_before_spatial_metric_installation import b
     ns=len(np.unique(s));na=len(np.unique(u));rr=np.unique(s)
-    # S=a/CAP_RAD; 1.004<S<1.007, 6.39<POLE<6.53 follow from the original elementary cap and elbow integrals.
+    # S=a/CAP_RAD; 1.003<S<1.008, 6<POLE<7 follow from the original elementary cap and elbow integrals.
     # Use the actual dyadic grids; generous errors in S or POLE cannot enter the directed arc bounds below.
     if not np.array_equal(s,np.repeat(rr,na)):raise ValueError('different grid topology')
     S=b.A/b.el.CAP_RAD
@@ -62,7 +66,7 @@ def transfer(X,Y,s,u,poles,reglower):
     arc=2*arb.pi()*St*(rho/St).sin()/na
     gaps=np.diff(rr[:i+1])
     mx=er(np.max(gaps))+arb('1e-13') if len(gaps) else arb(0)
-    cover=(arb.max(mx,er(rr[0])+pole)+arc)/2
+    cover=(amax(mx,er(rr[0])+pole)+arc)/2
     # True coordinates move by <=.001 from each archived binary64 point; dyadic rounding adds <1/UNIT.
     err=arb(1)/1000+arb(1)/UNIT
     z=cloud(np.vstack([X,poles[0][1],poles[0][0]]))
@@ -75,7 +79,7 @@ def transfer(X,Y,s,u,poles,reglower):
                         np.stack([ids[-1],cyc[-1],np.full(na,len(X))],-1)])
     face=z[tri];squares=np.stack([squared(face[:,(k+1)%3]-face[:,k]) for k in range(3)])
     dd=max(upper_root(squares.max()),0)
-    d=arb.max(arb(dd)/UNIT+2*err,arc)
+    d=amax(arb(dd)/UNIT+2*err,arc)
     if not d<ray:raise ValueError(('face diameter',d,ray))
     e=ray-(ray*ray-d*d/3).sqrt()
     # The distance from the hard pole to every point of a triangle is at least
@@ -91,7 +95,7 @@ def transfer(X,Y,s,u,poles,reglower):
     # within arc of an endpoint, and the complete cap lies within cover of a stored native vertex.
     # An upper diameter from all retained vertices follows by convexity. The spherical arc itself
     # lies within arc/2 of a stored endpoint, as does any point on a ruling to its chord up to convexification.
-    up=arb(dhi)/UNIT+2*err+2*arb.max(cover,e+arc/2)
+    up=arb(dhi)/UNIT+2*err+2*amax(cover,e+arc/2)
     he=(arb(endlo)/UNIT-2*err-up)/2
     mark=arb(str(reglower))-2*arb('.001')-arb('1e-8')
     return dict(ok=True,face_sep=str(sep),rim_sep=str(rim),reach_lower=str(ray),edge=str(d),face_projection=str(e),
