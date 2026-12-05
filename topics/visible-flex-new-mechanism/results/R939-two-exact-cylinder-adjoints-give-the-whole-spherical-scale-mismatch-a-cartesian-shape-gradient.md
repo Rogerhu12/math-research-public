@@ -164,3 +164,121 @@ quadratic in $\ell_*$, so the earlier log-mean elimination is specific to the
 log-area quadratic objective. For the finite implementation, the actual
 $K$, common reference and full response operator must be used consistently
 in both the adjoint and any directional check.
+
+
+## 10. A fixed general tensor on the common sphere
+
+The common reference need not be a scalar multiple of the standard
+cylindrical metric. Let \(G(y)\) be one positive \(C^1\) tensor, fixed
+throughout the physical variation and at every time. Write
+\[
+ C=(D\chi)^{-1},\qquad H=C^TIC,\qquad R=G(\chi)^{-1},
+ \qquad
+ \Psi(H,G)=\frac14\operatorname{tr}\bigl((RH-\mathrm{Id})^2\bigr).
+\]
+Although \(RH\) need not be symmetric in the displayed coordinates, it
+is similar to the positive symmetric relative tensor. Thus \(\Psi\)
+is the sum of the squared relative spectral errors divided by four.
+It is invariant under simultaneous changes of the material tangent
+basis. The integration density \(\omega(y)\,dy\) is fixed independently,
+as before.
+
+The two symmetric derivatives, in the original common coordinates, are
+\[
+ D_H=\frac12(RHR-R),\qquad
+ D_G=\frac12(RHR-RHRHR).
+\]
+Indeed, differentiating \(R=G^{-1}\) gives \(\delta R=-R\,\delta G\,R\);
+cyclic invariance of the trace then gives
+\(\delta\Psi=D_H:\delta H+D_G:\delta G\).
+No derivative of an eigenvector or matrix square root is required.
+
+For an actual coordinate variation, set \(Z=\delta(D\chi)C\). Then
+\[
+ \delta H=C^T\delta I\,C-Z^TH-HZ,\qquad
+ \delta[G(\chi)]=G_{,a}(\chi)\,\delta\chi^a .
+\]
+The first identity separates the physical metric variation from the
+coordinate-gradient variation. The second is the evaluation of the
+same frozen field at the moved coordinate. In particular it is present
+even when there are no optimization variables for the reference.
+
+The two chart loads are now obtained from
+\[
+ \boxed{\quad
+ F=j\omega\,C\bigl(\Psi\,\mathrm{Id}-2D_HH\bigr),\qquad
+ h_a=j\bigl(\Psi\,\omega_{,a}
+                    +\omega\,D_G:G_{,a}\bigr).
+ \quad}                                                   \tag{26}
+\]
+Here \(F_{ia}\) pairs with \(\partial_i\delta\chi^a\); in general
+\(D_HH\) must retain this order. The direct physical metric stress is
+\[
+ R_0=j\omega\,C D_H C^T.                                    \tag{27}
+\]
+Using (26) in the same two whole-cylinder adjoint equations, including
+both exact harmonic tails, and eliminating the conductivity variation
+gives exactly
+\[
+ \boxed{\quad
+ S=R_0-\frac12(T:A)I^{-1}+d\,I^{-1}TI^{-1},\qquad
+ \delta J=2\int_\Omega (DXS):D\delta X .
+ \quad}                                                   \tag{28}
+\]
+The boundary operator, gauge, number of adjoint right sides and
+physical support assumptions are unchanged. This is a general
+two-component coordinate adjoint, not a claim that a nonconformal
+finite map has become conformal.
+
+As a check, take \(G=\rho_*\mathrm{Id}\). Then
+\(D_H=(K-\mathrm{Id})/(2\rho_*)\) and
+\(D_G:G_{,a}=-\tfrac12(K-\mathrm{Id}):K\,(\log\rho_*)_{,a}\).
+Equations (26)--(28) reduce to the complete scalar-reference tensor
+formulas above, including their sign.
+
+A simultaneous change of the *one* reference by a symmetric field
+\(\dot G(y)\) has the separate variation
+\[
+ \delta_G J=\int j\omega\,D_G:\dot G(\chi)\,dp.
+\]
+A field obtained once by combining the nine saved anchor tensors is a
+legitimate fixed reference after it has been selected. Recomputing it
+independently for each candidate would be a different optimization
+problem and would require its reference variation or an applicable
+envelope argument. A separate tensor at each time would not satisfy
+the task.
+
+One useful globally defined choice is an arithmetic mean \(H_0\) of
+the anchor tensors, multiplied by a positive scalar constructed from
+the eigenvalues of their pairs with \(H_0\). With \(n\) anchors and
+\(p>0\), the normalized choice
+\[
+ G=\frac12\left[
+ \left(\frac1{2n}\sum_{i=1}^n
+       \operatorname{tr}(H_0^{-1}I_i)^p\right)^{1/p}
+ +
+ \left(\frac1{2n}\sum_{i=1}^n
+       \operatorname{tr}(H_0^{-1}I_i)^{-p}\right)^{-1/p}
+ \right]H_0
+\]
+uses the trace of each indicated matrix power. For clarity,
+\(\operatorname{tr}(H_0^{-1}I_i)^p\) in this display means
+\(\operatorname{tr}[(H_0^{-1}I_i)^p]\), and similarly for the negative
+power; it does not mean the \(p\)-th power of the trace. Positive
+eigenvalues make this smooth as a function of the positive tensors,
+including at repeated eigenvalues. The same expression in every
+coordinate chart defines one tensor on the entire sphere. Identical
+anchors return their common tensor exactly. The unnormalized
+\(p=1400,n=9\) expression used in the earlier numerical comparison
+instead multiplies identical anchors by
+\(\cosh(\log(18)/1400)\); it must not be carried as an unexplained
+nonzero error floor into a machine-precision claim.
+
+The actual two spatial derivatives of the reference above can be
+formed from the first and second Cartesian derivatives of the
+anchor maps. The independent implementation
+[r939_recover_a_single_tensor_and_both_true_material_derivatives_from_all_nine_world_two_jets.py](../scripts/r939_recover_a_single_tensor_and_both_true_material_derivatives_from_all_nine_world_two_jets.py)
+provides both the original and normalized conventions. These
+formulas establish the derivative and a legal fixed-target choice;
+they do not establish a small uniform common-metric error, global
+reach or a completed flex.
