@@ -1,0 +1,14 @@
+{
+  "name": "a90-read-original-M11-material-force-sections-and-matrix-checkpoints",
+  "script": "receive_a90_M11_original_material_work_and_connected_sections_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a90_M11_original_pair_and_source_checkpoints_4f20805d.json",
+    "--sha256",
+    "5ac3d3001433319b7aa62806f82c8fb8ed317507b0bcd7f270a7a24c4252745c"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "run_id": 47498768423,
+  "job_id": 145607815051,
+  "attempt": 1,
+  "case": "a90-h00218-M9-M11-linked-well-and-saddle-actual-material-sections",
+  "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+  "archive_id": 15930078665,
+  "archive_name": "q151-extension-47498768423-1-a90-h00218-M9-M11-linked-well-and-saddle-actual-material-sections",
+  "archive_bytes": 2104549463,
+  "archive_sha256": "939fba1cd33392a22b36b57d9144dd51b55d82922dc3f30aa6c22b4ba7513a98",
+  "h_mm": 0.00218,
+  "degree": 90,
+  "old_native_columns": 3744,
+  "added_columns": 780,
+  "fixed_section_dimension": 4516,
+  "source_blocks": {
+    "G3": 328,
+    "G5": 556
+  },
+  "producer_entry": [
+    "scripts/fold_a90_actual_pair_M9_M11_shared_material_4f20805d.py",
+    "5615c15eb48557a1f8b92fdc8c3f99b91057c10badead929dbd7b1a68500daf7"
+  ],
+  "producer_request": [
+    "parameters/fold_a90_actual_pair_M9_M11_shared_material_4f20805d.json",
+    "c68739b476b97f371c3fa4e062ead4e524701286092cb61a2b0923996c5f7616"
+  ],
+  "archive_reader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ]
+}

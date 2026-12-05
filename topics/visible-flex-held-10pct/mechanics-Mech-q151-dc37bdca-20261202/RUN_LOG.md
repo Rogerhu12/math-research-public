@@ -528,59 +528,9 @@ The exact original continuation and source-verification records are retained in 
 第187至191批的真实作业、井鞍及完整细角圈收件见[五批运行原文](RUN_LOG_187_191_4f20805d.md)。原文14352字节，SHA-256 `33e145822fc4e259ffb5f65468f56c455e472a4094e4dbf98d4a29925cd3464b`，来源提交 `5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f`。
 
 
-### Extension 192 — four measured hand prefixes and two distinct releases
+### 第192至197批手持历程、位移加密与薄壳折点
 
-Seven received outputs were reproduced exactly from78 small original texts: four176 natural-A gripping histories, two187 penalty comparisons, and the182 H080 synchronous45 release pair. The prefixes reach10,15,25,15 degrees; their own saved15,20,30,20-degree successors are continued. H080 fixed/sync25 has4.465929013 N per finger, total torque.08221151657 N m and amplitude ratio1.176524246. No refined full contact circle is completed by these prefixes.
-
-Fourteen real5-to10-degree pairs and four same-thickness synchronous10-degree fixed/spring pairs were recalculated. The first three thickness comparisons have matching128 penalty, material frame and source rules. H080 uses256 fixed versus128 compliant, so its difference is explicitly a two-condition comparison. The H080 fixed-pole comparison covers only five actual5-to25-degree fields.
-
-The two local128-to256 penalty comparisons retain their small nonzero engineering changes, contact-area/penalty-energy/penetration changes and near-zero denominator exceptions separately. H020270 drive-moment relative changes are not counted as passes. Original unresolved or active-set curvature labels remain. H080 polar release returns near natural A with small nonzero contact forces and four curvature values inside the original tolerance; its previously completed waist release is reused.
-
-8 jobs preserve original physical acceptance. Four contact histories share only their independently checked immutable material arrays across readbacks. H040 fixed/sync records the actual earlier model difference and conditionally restores only identical registered quadrature bytes; the original full history-identity check remains. H080135 keeps archived progress immutable during witness replay; H010165 creates the missing receipt directory and uses the actual184 numerical checkpoint. Their original failures accepted no new equilibrium. The eighth job completes the saved D15045 independent source from531/556 blocks and continues four original nonstationary fields, preserving their force/inverse states and angle indices.
-
-[Reproduction and source limits](notes/reproduction_batch_192_4f20805d.md);[immutable request](results/source_receipts/public_batch_192_inputs_4f20805d.json). Request SHA256 `646a23697c30ca89d0d6b2699fb9c1957ef1c176a2a9ddf1dac6141f88688fd1`. 335 ordinary old search diagnostics and8 superseded phase summaries are exactly recoverable through the original Git identities. Existing116 relative links remain; net tracked reduction1,308,781 bytes. Rules attempt17 completed actual pulls09:34:40.704738/09:34:46.642812 UTC with READMEs unchanged. No local Python execution is claimed. Outstanding Q0–Q4 convergence continues.
-
-### Extension 193 — one measured natural-A prefix and four original-source continuations
-
-The H040 compliant/free first-return prefix was reproduced exactly from 18 original small texts. It contains six accepted controls through 25 degrees, with a measured 30-degree iterate still unfinished. At 25 degrees the force is .5271370038 N per finger, the upper moment is .00946903596 N m and the amplitude ratio is 1.121205725. Its 20-degree independent reads and finite-space family-fit deviation are retained separately.
-
-Four jobs continue the actual H020 fixed/synchronous 15-degree field, the H040 compliant/free 30-degree field with its own quadrature, retrieve the completed original 45-degree connected-root archive, and resume the H080 compliant/free 270-degree true-source trial sum. Their original physical identity checks, source stationarity and 2% engineering-response comparisons remain. The 45-degree root has not been classified merely from the producer's successful solver step. No new equilibrium is claimed for either startup recovery.
-
-The 187–191 log archive is verbatim and reversible; the previous 192 log remains unchanged. The original 6829-byte H080 run manifest is retained at its original path. [Reproduction](notes/reproduction_batch_193_4f20805d.md) and [source receipt](results/source_receipts/public_batch_193_inputs_4f20805d.json) record the four-job request SHA-256 `6aeab6f21b9b84a5c1f157a19933d629539422e08f9d416d1f801962ecab2e56`. Local execution was unavailable on the 09:56:29 UTC retry. Q0–Q4 remain open.
-
-### Extension 194 — measured K36 membrane peaks and two H060 chronological prefixes
-
-The original K36 295-degree compliant/free result was reproduced from four original small JSONs. Its current1859-coordinate spectrum is resolved positive. Adjacent force, moment, total energy and surface strains pass2%; the common-grid maximum membrane strain changes11.99048% and does not. The next registered1931-coordinate job adds72 independent local shell directions at the actual signed membrane extrema and their opposite material regions.
-
-Both original H060 histories were reproduced byte-for-byte from38 original small JSONs. Fixed/synchronous accepts0 through25 degrees and compliant/free0 through35 degrees; their30/40-degree candidates remain unfinished. Sixteen distinct grip/thickness combinations now have actual5/10-degree observations; no refined full cycle is reported complete. The four requests continue these two candidates, refine K36, and resume the actual H040 compliant/synchronous15-degree candidate with its own original38 pad bands and unchanged history identity gate.
-
-The15 closed regular block indexes were checked against original size, Git object, SHA-256 and completed totals. Their reversible catalog and restorer retain old50 records; the net tracked reduction is741281 bytes, with no state, gradient or current middle index removed. The18th actual public/private pulls completed at10:04:45.894312/10:04:49.791671 UTC with unchanged root and topic README hashes. See [reproduction](notes/reproduction_batch_194_4f20805d.md) and [input receipt](results/source_receipts/public_batch_194_inputs_4f20805d.json); request SHA-256 `1105fc87b7ea9acd1066c2acc879d143cdbeb918c4105193e93d492eea5f5fb7`. Q0–Q4 remain open.
-
-### Extension 195 — measured connected45-degree barrier, fold input and native/expanded hand-load comparison
-
-The actual193 readback of the original189 connected45-degree saddle was checked against its71014-byte official job log. The2312-byte printed JSON line matches the formal paired-energy table byte-for-byte in its reported fields. G5 saddle-minus-well energy is1.3554214463115693e-10 J, with membrane/bending differences+1.550655852631805e-9/-1.4151137080006493e-9 J. Source agreement does not establish displacement-space convergence or the critical thickness.
-
-The original15 hand CSVs, native specification and16 expanded JSONs reproduce32 paired5/10-degree fields and96 scalar comparisons exactly. At5/10 degrees only4/2 of16 grip combinations pass2% simultaneously for opening force, total torque and total potential. These comparisons preserve their mixed discretization changes.
-
-Two requests locate the45-degree fold from its own actual middle state and read the completed original90-degree fold archive. Existing accepted roots and matrices are retained. [Batch195](notes/reproduction_batch_195_4f20805d.md) and its [source receipt](results/source_receipts/public_batch_195_inputs_4f20805d.json) record request SHA-256 `93f57606d10396301b4fce5be4c8ab206bc656bba8f15ee1718e55fe0bdcf6d6`, source identities and reversible capacity maintenance. The19th actual public/private pulls completed at10:34:42.688402/10:34:49.275423 UTC with unchanged root and topic README hashes. No converged new critical thickness or completed refined hand cycle is claimed.
-
-### Extension 196 — measured90-degree fold sides and four existing positive-amplitude full tangents
-
-The original195 readback is now available: the current K65/M9+24 local fold candidate is at h=.0022636133749746315 mm and C=7.555844063556434 mm. The reported local linear thickness envelope is [.002262589729398156,.0022646370205511067] mm. The identical G3/G5 control values are not independent displacement-space convergence. Two new jobs evaluate the actual neighboring walls .99h and1.01h, restore the measured original G5 center and assemble new physical sections at the changed thickness.
-
-Four other jobs retain the accepted H150/.2,.4,.8 and D150/.6 positive-amplitude30-degree fields and source gradients, then assemble both full3002-dimensional fixed-phase tangents. Existing natural matrices, equilibria, the ongoing H150/.1 job and accepted H150/.6 M11 spectrum are not recomputed. The root checked30 original JSONs,4 manifest Git identities and all bound operators. [Batch196](notes/reproduction_batch_196_4f20805d.md) and its [input receipt](results/source_receipts/public_batch_196_inputs_4f20805d.json) record request SHA-256 `f01610b480b23ee21456d7553683eaa35366f5443aadb271721a03b32897d246`, source identities, limitations and the verbatim relocation of earlier reproduction chapters.
-
-The selected local terminal remained unavailable at10:57:23 UTC; numerical work continues in Actions. No complete refined grip circle or converged critical thickness is claimed.
-
-The twentieth actual rule pulls completed at11:04:40.798130/11:04:43.619712 UTC, respectively1798.109728/1794.344289 seconds after the preceding pulls. Both root READMEs and the public topic README are unchanged. The latest-attempt job listing also carries two old executions with December4 timestamps; only the rule job has the new11:04 execution interval.
-
-### Extension 197 — measured K24 hand load, next radial space and two remaining half-amplitude fields
-
-The H080 fixed/free50-degree K24 result is reproduced byte-for-byte from the original190 manifest, terminal, full spectrum and radial comparison. The1251-coordinate shell has1245 admissible directions; its minimum full eigenvalue is+.008402410585453025, above the.0002 sign resolution. Each opening reaction is13.76640052885277 N and upper torque.4129537998466503 N m. Relative to K20, force, torque and shell energy differ8.38217504%,4.33949684%,6.87813231%; they fail2%. The matched surface-grid membrane and inner-face peaks also fail. The next job preserves that actual field and the38 original pad bands, then adds204 genuine K28 directions at the same physical thickness.
-
-The H020 half-amplitude receiver exactly reproduces the three completed30/60/90-degree fields. Their membrane-peak spatial comparisons remain above2%. The next job restores the original0-degree G5 cursor244/556 and45-degree iteration190 with its own gradient/inverse; no completed field is reintegrated. The third job repeats only the H080196 spectrum request: its archive restore failed and the solver step was skipped. The cause remains unclassified. The direct one-job retry was rejected because that workflow was still running; a new request preserves the original numerical contract.
-
-[Batch197](notes/reproduction_batch_197_4f20805d.md) and its [input receipt](results/source_receipts/public_batch_197_inputs_4f20805d.json) bind request SHA-256 `21027e1ba1642a7fb52384da1398c05f77b274207a92ab276a83de1a47692b43`, original inputs, exact receiver replays, reversible historical-body maintenance and small restore-failure diagnostics. No refined full contact cycle, converged critical thickness or complete answer to Q0–Q4 is claimed.
+这六批记录了从自然态起步的手持路径、两种松手响应、45°井鞍势差、90°局部折点、半幅场和指垫加密的逐项结果。[六批原文及各批输入、复现入口](RUN_LOG_192_197_held_histories_and_measured_fold_branches_4f20805d.md)。原段来自提交 `1c5af2f2f493b9d80c8263340dd3db9d5fcb93d2`，共11301字节，SHA-256 为 `7fc84b11e33aa02644225ff9f43833971e09b52f3696d0ed2e7a0450777492e4`。
 
 ### Extension 198 — true H06040-degree chronology, retained80-degree source and original fold recovery
 
@@ -591,3 +541,11 @@ The60-degree minimum-search numerical step succeeded and its original archive up
 [Batch198](notes/reproduction_batch_198_4f20805d.md) and the [input receipt](results/source_receipts/public_batch_198_inputs_4f20805d.json) bind all four requests, request SHA-256 `cbbd9432235456e1ddccfba9cf602cf03b9b45b4847c3adf870e92300140ce7b`, original archive identities, source hashes and limitations. A signed same-history publication helper preserves equal old bodies as relative links only after byte comparison. No array or collection rule is removed.
 
 The21st actual public/private pulls completed at11:34:41.641334/11:34:45.828321 UTC with unchanged root and topic README objects. At11:40:48 UTC the other15 grip histories were actually computing;68 nonzero refined transitions are received across16 combinations and0 complete refined circles. Q0–Q4 remain open.
+
+### Extension199 — original M11 numerical archive and actual spatial-convergence evidence
+
+The original189 M11 job145607815051 completed its numerical and array-upload steps but failed its small-result publication. Its2104549463-byte official artifact15930078665 is registered by complete digest and producer identity. This batch only reads its actual reference matrices,780 additional virtual works,full source cursors,states and connected-section ancestry. Both actual roots must be present before reporting an M9/M11 barrier comparison; unfinished work remains a cursor. There are no new physical solves.
+
+[Batch199](notes/reproduction_batch_199_4f20805d.md) and its [source receipt](results/source_receipts/public_batch_199_inputs_4f20805d.json) bind request SHA-256 `8cf24c9d03ed4ff1d132030d40bf051991dd72a6c27be4380902b5f32580673a`, the source/operator identities and the limits of the recovery. The192–197 log chapters are preserved verbatim in the linked archive; no numerical result or original link changed. The local terminal retry at11:48:07 UTC again reported the selected environment unavailable. Q0–Q4 remain unfinished.
+
+Sixteen same-content H060 history mirrors now reference their unchanged in-project canonical bodies. Fourteen whole small bodies were checked; two larger bodies were verified by regular Git identities and both original manifests. The signed plan gives a net461926-byte reduction while retaining all original paths and data.

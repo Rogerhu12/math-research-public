@@ -1,95 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 198: continue the actual H060 fixed/free chronology from40 degrees and its own45-degree x/g/H, retain the separate80-degree five-field partial source traversal, recover the original completed60-degree minimum-search archive without new solves, and repair the45-degree missing whitening parameter using its own measured natural frame and complete328-block G3 section. Keep every physical control and2% gate, and preserve accepted states and original source blocks.",
+  "purpose": "Extension 199: read the original90-degree M11 numerical archive whose physical step completed but small-result publication failed. Retain actual natural matrices,780 added virtual works,source cursors,fields and connected-root ancestry; report an adjacent-space barrier only if the original archive contains both qualified roots. Perform no new integrals or equilibrium solves.",
   "jobs": [
     {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
-        "--plan-sha256",
-        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--release-action",
-        "register",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_fixed_free_measured40_pending45_to_first_return_4f20805d.json",
-        "--resume-sha256",
-        "8c9609be3ac0db8d546a35ee6ba0ab7e08e67202e56ddde4e013e0b5b82a5d15"
-      ],
-      "name": "contact-H060-fixed-free-actual40-pending45-through-first-return-G5-disk",
-      "script": "contact_H060_first_return_current_products_disk_4f20805d.py"
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
-        "--plan-sha256",
-        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_fixed80_4197_registered_shared_trial_tiles_4f20805d.json",
-        "--resume-sha256",
-        "440c3ba6223fe49f1090289453ebaee7f71de8b074e2d0bdff8f42257470b1b0"
-      ],
-      "name": "contact-H060-fixed80-4197-resume-registered-G5-4096-trial-tiles",
-      "script": "contact_H060_fixed80_4197_shared_trials_4f20805d.py"
-    },
-    {
-      "name": "a60-read-original-measured-minimum-trace-and-both-source-tangents",
-      "script": "receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py",
+      "name": "a90-read-original-M11-material-force-sections-and-matrix-checkpoints",
+      "script": "receive_a90_M11_original_material_work_and_connected_sections_4f20805d.py",
       "args": [
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--registration",
-        "parameters/read_a60_measured_minimum_from_original_affine_sections_4f20805d.json",
+        "parameters/read_a90_M11_original_pair_and_source_checkpoints_4f20805d.json",
         "--sha256",
-        "ee92d467e359b7863000bb337dfa61ab5b235a397d08a2b083c06c0383d8cf4b"
-      ]
-    },
-    {
-      "name": "a45-positive-fold-measured-whitening-from-own-complete-G3-328",
-      "script": "fold_a45_coupled_fold_original_whitening_and_G3_328_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a45_connected_pair_actual_center_4f20805d.json",
-        "--request-sha",
-        "4202960857366e06d0f137b100e55aa2999de31a38a11c157c08fef87c818718",
-        "--minutes",
-        "267",
-        "--resume",
-        "47510675329/1/a45-coupled-positive-wall-fold-from-measured-connected-pair/15930454197/4649181bcf49c15d5cf1db2e4f75e6477b6f99cef22119bb745fc744810668a5"
+        "5ac3d3001433319b7aa62806f82c8fb8ed317507b0bcd7f270a7a24c4252745c"
       ]
     }
   ]
