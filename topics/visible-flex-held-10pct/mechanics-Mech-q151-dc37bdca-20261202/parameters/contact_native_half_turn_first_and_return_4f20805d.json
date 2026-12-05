@@ -1,0 +1,199 @@
+{
+  "scope": "Native K12/M8/F15 first 0→360→0, 5-degree control increment. Differences are computed within each sweep after exchanging the two finger labels. Fields at 180 degrees are compared with the natural initial field in the co-rotating material frame. Positive work or strain relative to the initial zero records an actual difference. Distinct hashes identify stored states and do not set a physical convergence threshold. Empty columns denote quantities unavailable in that source table. A vanishing penalty energy means that no positive-weight contact node contributes. No new equilibrium, shell quadrature, or spectrum is used.",
+  "curve_indices": {
+    "increasing": "i=0…36 versus i+36 (37 pairs)",
+    "decreasing": "i=73…108 versus i+36 (36 pairs). The turning point i72 is registered on the increasing sweep."
+  },
+  "cases": [
+    {
+      "fixture": "h020-compliant-free",
+      "path": "results/contact_h020_compliant_free_held_curve_4f20805d.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+      "original_receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34"
+    },
+    {
+      "fixture": "h020-compliant-sync",
+      "path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/output/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/run.json",
+      "original_receipt_sha256": "2d502ba30fa0d6f62d42b86551dc1beeddf3eead06b3f9d89bd3a6fd4d2221a3"
+    },
+    {
+      "fixture": "h020-fixed-free",
+      "path": "results/runs/47078461543/extension-1-H010-alpha5-one-true-F5-plus-returned-originals/output/held_h020ff/resume-contact-h020-fixed-free-L2/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+      "original_receipt_sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162"
+    },
+    {
+      "fixture": "h020-fixed-sync",
+      "path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/output/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/run.json",
+      "original_receipt_sha256": "d0144c827b3d7d9e4944d92317831dc66003f6c9634bbcfc99d876de7d25e733"
+    },
+    {
+      "fixture": "h040-compliant-free",
+      "path": "results/runs/47077499725/extension-1-fold-source-a30-K21-actual-native-G3-G5/output/originals/held_h040_compliant_free/contact-h040-compliant-free-L2/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+      "original_receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2"
+    },
+    {
+      "fixture": "h040-compliant-sync",
+      "path": "results/runs/47096280639/extension-1-contact-h020-fixed-sync-after130-and-h040-compliant-sync-archive/output/held_h040cs/contact-h040-compliant-sync-L2/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/run.json",
+      "original_receipt_sha256": "9b7c120705f82e9dd5dbaa25956f1156541e8334022c684b9360e380511f991a"
+    },
+    {
+      "fixture": "h040-fixed-free",
+      "path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/output/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/run.json",
+      "original_receipt_sha256": "640824145ebf703f6944ac4e763b7e322934a70229de9ef88b1be78f795ee4ea"
+    },
+    {
+      "fixture": "h040-fixed-sync",
+      "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+      "original_receipt_sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f"
+    },
+    {
+      "fixture": "h060-compliant-free",
+      "path": "results/contact_L2_end_control_4f20805d.csv",
+      "schema": "compliant_pair",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/run.json",
+      "original_receipt_sha256": "d7d426229911f68315d7ee829b142cf5e5ee2db4d123f42ca3cc4f82b860f40b"
+    },
+    {
+      "fixture": "h060-compliant-sync",
+      "path": "results/contact_L2_end_control_4f20805d.csv",
+      "schema": "compliant_pair",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/run.json",
+      "original_receipt_sha256": "780ee237afa96dcb57c06ce375d2de45fe742f48f5e85491b0977ffb320182f0"
+    },
+    {
+      "fixture": "h060-fixed-free",
+      "path": "results/contact_fixed_free_sync_completed_4f20805d_free_loaded.csv",
+      "schema": "fixed_pair",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+      "original_receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea"
+    },
+    {
+      "fixture": "h060-fixed-sync",
+      "path": "results/contact_fixed_free_sync_completed_4f20805d_sync_loaded.csv",
+      "schema": "fixed_pair",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/run.json",
+      "original_receipt_sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d"
+    },
+    {
+      "fixture": "h080-compliant-free",
+      "path": "results/runs/47122671430/extension-1-H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/output/held_h080cf/contact-h080-compliant-free-L2/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+      "original_receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591"
+    },
+    {
+      "fixture": "h080-compliant-sync",
+      "path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/held_h080cs/contact-h080-compliant-sync-L2/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+      "original_receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d"
+    },
+    {
+      "fixture": "h080-fixed-free",
+      "path": "results/runs/47116264978/extension-1-contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive/output/held_h080ff/contact-h080-fixed-free-L2/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/run.json",
+      "original_receipt_sha256": "3c11715b4c6ebeb92d3a08228b7bb814cc463c1d6668b38e73fc15ea7572f57d"
+    },
+    {
+      "fixture": "h080-fixed-sync",
+      "path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/output/contact_held_complete_curve_small.csv",
+      "schema": "curve",
+      "zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+      "original_receipt_path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+      "original_receipt_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d"
+    }
+  ],
+  "files": {
+    "results/contact_h020_compliant_free_held_curve_4f20805d.csv": {
+      "bytes": 70464,
+      "sha256": "933f5020456c41466d33cd3710c15581fc03c88c8c76d1bb5350ca48d4373382"
+    },
+    "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/output/contact_held_complete_curve_small.csv": {
+      "bytes": 72424,
+      "sha256": "a4cdd1b422618b4039a3ca9203f00b0f228167574618524a368c0d333c31f4b3"
+    },
+    "results/runs/47078461543/extension-1-H010-alpha5-one-true-F5-plus-returned-originals/output/held_h020ff/resume-contact-h020-fixed-free-L2/contact_held_complete_curve_small.csv": {
+      "bytes": 62705,
+      "sha256": "3cf4af895adb2c48fb755e8139922009f4ccd67527e5a41ec0f367eb4596f893"
+    },
+    "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/output/contact_held_complete_curve_small.csv": {
+      "bytes": 65383,
+      "sha256": "81f3f7a07f7266d32354b1d6025ef66606550031feab0d499ee779d80d6e5a9d"
+    },
+    "results/runs/47077499725/extension-1-fold-source-a30-K21-actual-native-G3-G5/output/originals/held_h040_compliant_free/contact-h040-compliant-free-L2/contact_held_complete_curve_small.csv": {
+      "bytes": 69432,
+      "sha256": "87c54b9083244a0511da9edd5a3e2a04f160e8ed8b6cb4e62f71bf7683be8266"
+    },
+    "results/runs/47096280639/extension-1-contact-h020-fixed-sync-after130-and-h040-compliant-sync-archive/output/held_h040cs/contact-h040-compliant-sync-L2/contact_held_complete_curve_small.csv": {
+      "bytes": 72145,
+      "sha256": "8f6dda233eb01e46dca964bed41456cf7d8e20488afb5d6f665941e4cc132e27"
+    },
+    "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/output/contact_held_complete_curve_small.csv": {
+      "bytes": 62200,
+      "sha256": "df6b76cafffef1f0417b73e45f602555aa3c06fd2061f3751641f64c78eada5d"
+    },
+    "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/contact_held_complete_curve_small.csv": {
+      "bytes": 64174,
+      "sha256": "47017adfa4407f84dcc86c3046ebe69678b83747d4814069a2ad2a5079da1ca2"
+    },
+    "results/contact_L2_end_control_4f20805d.csv": {
+      "bytes": 91353,
+      "sha256": "d2632547466162561278a68f5e0b08dcfde77513cabc3266277dd8955c58b4d2"
+    },
+    "results/contact_fixed_free_sync_completed_4f20805d_free_loaded.csv": {
+      "bytes": 79721,
+      "sha256": "9399fcdbaf66199e4e0a665f1e628aa59df76b1163b891b6ba5b1eef647c8f20"
+    },
+    "results/contact_fixed_free_sync_completed_4f20805d_sync_loaded.csv": {
+      "bytes": 82615,
+      "sha256": "db8bbf285de55e7e40041cd7dde871211a093b63c3cccb7731fb40c134c8d2ea"
+    },
+    "results/runs/47122671430/extension-1-H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/output/held_h080cf/contact-h080-compliant-free-L2/contact_held_complete_curve_small.csv": {
+      "bytes": 68079,
+      "sha256": "192162c8e6ac5afa76ff124b1f31c1656c5af2038359cbbe469ff7a21718f547"
+    },
+    "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/output/held_h080cs/contact-h080-compliant-sync-L2/contact_held_complete_curve_small.csv": {
+      "bytes": 70560,
+      "sha256": "5a9246ba74b492157d6b2ecfaf905f5e3c0bb69ba4e1575499f9d26b0c0cf18b"
+    },
+    "results/runs/47116264978/extension-1-contact-F15-outgoing80-kp256-K20-to-K24-plus-h080-archive/output/held_h080ff/contact-h080-fixed-free-L2/contact_held_complete_curve_small.csv": {
+      "bytes": 60734,
+      "sha256": "91347aefb7eec3b8e5bf78fc55eb90413da80cbeda7626d2deb5e324498ba341"
+    },
+    "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/output/contact_held_complete_curve_small.csv": {
+      "bytes": 63956,
+      "sha256": "97bdbf9ce743e6e387540bbd76d2478ddf348d35bd74e540e913aa3fd0211e64"
+    }
+  }
+}
