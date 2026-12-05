@@ -3,8 +3,8 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/visible-r939-resume-new-angular-resumed-full-material-from-retained-jets-20261205.yml'
-      - 'topics/visible-flex-new-mechanism/computations/20261205-resume-new-angular-resumed-full-material-after-comparing-in-the-saved-normal-orientation.json'
+      - '.github/workflows/visible-r939-resume-new-angular-full-material-from-retained-jets-20261205.yml'
+      - 'topics/visible-flex-new-mechanism/computations/20261205-resume-new-angular-full-material-after-comparing-in-the-saved-normal-orientation.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 115
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-resume-new-angular-resumed-full-material-after-comparing-in-the-saved-normal-orientation.json
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-resume-new-angular-full-material-after-comparing-in-the-saved-normal-orientation.json
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
@@ -122,7 +122,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r939_positive_cylindrical_material_maps_and_exact_spectral_chain_rules_on_any_retained_true_two_jet.py
             /topics/visible-flex-new-mechanism/scripts/r939_build_spectral_support_planes_for_true_full_material_refinement_on_retained_two_jets.py
             /topics/visible-flex-new-mechanism/scripts/r939_solve_and_retain_complete_spectral_material_models_and_both_physical_normal_loads_on_one_fixed_initial_whole_time_spindle.py
-            /topics/visible-flex-new-mechanism/computations/20261205-resume-new-angular-resumed-full-material-after-comparing-in-the-saved-normal-orientation.json
+            /topics/visible-flex-new-mechanism/computations/20261205-resume-new-angular-full-material-after-comparing-in-the-saved-normal-orientation.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -193,7 +193,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,os,subprocess,sys,time
           from pathlib import Path
-          cfg=Path(os.environ['CONFIG']);doc=json.loads(cfg.read_bytes());out=Path('new-angular-resumed-full-material');out.mkdir(exist_ok=True)
+          cfg=Path(os.environ['CONFIG']);doc=json.loads(cfg.read_bytes());out=Path('new-angular-full-material');out.mkdir(exist_ok=True)
           start=time.perf_counter_ns()
           command=[sys.executable,str(Path(os.environ['PROJECT'])/doc['source_script']),
               '--config',str(cfg),'--input',str(Path(os.environ['RUNNER_TEMP'])/'new-angular-retained'),'--out',str(out)]
@@ -214,7 +214,7 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: new-angular-resumed-full-material-full-spectral-loads-${{ github.run_id }}-${{ github.run_attempt }}
-          path: new-angular-resumed-full-material/
+          name: new-angular-full-material-full-spectral-loads-${{ github.run_id }}-${{ github.run_attempt }}
+          path: new-angular-full-material/
           if-no-files-found: warn
           retention-days: 30
