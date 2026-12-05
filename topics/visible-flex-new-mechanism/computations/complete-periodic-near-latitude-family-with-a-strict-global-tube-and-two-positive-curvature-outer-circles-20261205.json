@@ -1,0 +1,31 @@
+{
+  "source_git_blob": "baad1232747a6bf249cbb38569d57ac1f0e54a84",
+  "quadrature": 320,
+  "angular_cells": 384,
+  "time_cells": 64,
+  "initial": [
+    ".78",
+    ".022",
+    ".004"
+  ],
+  "last": "-.006",
+  "width": ".48",
+  "ball": ".32",
+  "support": ".40",
+  "box_radius": [
+    ".00018",
+    ".0008"
+  ],
+  "physical_times": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "angular_modes": [
+    96,
+    144
+  ],
+  "collar_width": ".025"
+}
