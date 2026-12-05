@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.optimize import linprog
+from scipy.interpolate import PchipInterpolator
 from scipy.sparse import csr_matrix,eye,hstack,vstack
 
 import r938_change_the_first_and_second_cartesian_jets_at_actual_principal_stretch_bend_and_ball_witnesses_of_the_complete_polar_surface as patches
@@ -27,11 +28,39 @@ def load_npz(src,record):
     return np.load(f,allow_pickle=False)
 
 
+def registered_density(clock):
+    """A finite interpolation of K_* P_*² in normalized conformal latitude of this stored reference."""
+    mesh=np.unique(np.r_[np.linspace(0.,1.,1537),clock.rk])
+    q=mesh[(mesh>=0.)&(mesh<=1.)];left,right=q[:-1],q[1:]
+    def integral(left,right,k):
+        t,w=np.polynomial.legendre.leggauss(k)
+        x=(left[:,None]*(1-t)+right[:,None]*(1+t))/2
+        P,lam,*_=clock.first(x.ravel())
+        return (right-left)*((lam/P).reshape(x.shape)@w)/2
+    cells=integral(left,right,6)
+    t=np.r_[0.,np.cumsum(cells)];total=float(t[-1])
+    v=t/total
+    P=clock.first(q)[0];kp=clock.curvature(q)*P**2
+    interp=PchipInterpolator(v,kp)
+    d=interp.derivative()
+    def density(v):
+        u=np.clip(v,0.,1.)
+        return interp(u)+(v-u)*d(u),d(u)
+    mid=.5*(left+right);Pmid=clock.first(mid)[0]
+    exact=clock.curvature(mid)*Pmid**2
+    direct=(t[:-1]+integral(left,mid,6))/total
+    report=dict(conformal_length=total,target_modulus_order_difference=abs(total-float(integral(left,right,9).sum())),
+                target_density_midpoint_error=float(abs(interp(direct)-exact).max()),
+                knot_count=len(q))
+    return (total,density,(1.,1.)),report,dict(source_radius=q,normalized_conformal_radius=v,
+                                             curvature_times_squared_radius=kp)
+
+
 class Layout:
-    def __init__(self,st,definition,basis,clock,hard,r,hard_end,boundary):
+    def __init__(self,st,definition,basis,clock,hard,r,hard_end,boundary,reference):
         self.Z,self.Q,self.A,self.x,self.u=st
         self.q,self.a=self.Q[0],self.A[0]
-        self.hard=hard;self.r=r;self.clock=clock;self.basis=basis;self.boundary=boundary
+        self.hard=hard;self.r=r;self.clock=clock;self.basis=basis;self.boundary=boundary;self.reference=reference
         self.bank=patches.CartesianBank(self.Z,self.q,hard_end,definition)
         self.nb=self.bank.size;self.n=self.nb+basis.size
 
@@ -68,7 +97,9 @@ class Layout:
             sol=form.solve(physical);rot=form.strongest_rotation(sol)
             geo=gauss.geometry(physical,form.mass)
             moments=gauss.moments(geo,sol['capacity_trial'],sol['angle'])
-            one_info,one_data=one.measure(sol,geo)
+            radial_free,_=one.measure(sol,geo)
+            one_info,one_data=one.measure(sol,geo,reference=self.reference)
+            one_info['unconstrained_radial_variance']=radial_free['signed_square_residual']
             out['_energy']=(sol,rot,geo,moments,one_info,one_data)
         sol,(ratio,phase,S,f),geo,moments,one_info,one_data=out['_energy']
         value=float((ratio-1)/(ratio+1))
@@ -77,6 +108,8 @@ class Layout:
         leading=max(moments['moments'],key=lambda z:z['amplitude'])
         out['peak']=np.r_[out['peak'][:6],value,leading['amplitude'],np.log1p(one_data['R'])]
         out['rec']['one_capacity_variance']=one_info['signed_square_residual']
+        out['rec']['unconstrained_radial_variance']=one_info['unconstrained_radial_variance']
+        out['rec']['conditional_fixed_log_gram']=one_info['conditional_log_gram_upper']
         out['rec']['one_capacity_minimum_speed_squared']=one_info['minimum_squared_speed']
         out['rec']['signed_gauss_area']=moments['signed_total']
         out['rec']['leading_intrinsic_gauss_moment']=leading
@@ -217,6 +250,9 @@ def main():
             if str(f['definition'])!=op['cone_definition']['sha256']:raise ValueError('Source chart identity')
             sites.append([f[key] for key in ('material_six','material_x_jet','material_u_jet','working_x','working_u')])
             parents.append([float(abs(f['metric_eigenvalues']-1).max()),float(abs(f['principal_curvatures']).max())])
+    reference,ref_report,ref_values=registered_density(clock)
+    ref_report['object']=write_obj('principal-fixed-conformal-density.npz',**ref_values)
+    ref_report['selected_modulus_discrepancy']=abs(op['cone_modulus']-reference[0]);doc['reference_density']=ref_report
     r=op['tube_radius']
     basis=maps.CoordinateBasis(op['new_label_knots'],op['principal_label_modes'])
     widths=op['principal_widths'];counts=op['principal_counts']
@@ -224,7 +260,7 @@ def main():
     eps=1e-5;den=None
     for ib,iterations in enumerate(op['principal_iterations']):
         definition=patches.pick([(st[0],st[1][0]) for st in sites],clock,hard,r,world.xh,counts,widths)
-        model=[Layout(st,definition,basis,clock,hard,r,world.xh,form) for st,form in zip(sites,retained_forms)]
+        model=[Layout(st,definition,basis,clock,hard,r,world.xh,form,reference) for st,form in zip(sites,retained_forms)]
         nb=model[0].nb;n=model[0].n;c=np.zeros(n)
         read=[m.read(c) for m in model]
         for m,w in zip(model,read):m.boundary_read(w,True)
@@ -278,7 +314,7 @@ def main():
                 physical=np.stack([maps.compose(W[:,:,j],qs,az) for j in range(3)],axis=2)
                 geo=gauss.geometry(physical,m.boundary.mass)
                 h=gauss.test(bank['capacity_trial'],bank['angle'],lead['mode'],lead['profile'])[0]
-                return np.array([value(bank),geo['gauss_weights']@h@co/gauss.TAU,np.log1p(one.measure(bank,geo)[1]['R'])])
+                return np.array([value(bank),geo['gauss_weights']@h@co/gauss.TAU,np.log1p(one.measure(bank,geo,reference=reference)[1]['R'])])
             delta,gauss_delta,one_delta=(two(W0+eps*dW)-two(W0-eps*dW))/(2*eps)
             group['difference']['one_capacity_complete']=abs(float(one_delta-read[0]['scalar_row'][2][0]@vec))
             if group['difference']['one_capacity_complete']>2e-6*max(1.,abs(one_delta)):raise ArithmeticError('The one-capacity physical or adjoint derivative failed')
@@ -348,7 +384,7 @@ def main():
                       fixed_reference=bf.reference(total_T,0.),capacity=sol['capacity_trial'],angle=sol['angle'],weights=sol['measure'],
                       signed_gauss_weights=gauss.geometry(working[:,bf.ids],bf.mass)['gauss_weights'])
         doc['boundary'].append(dict(area=float(sol['measure'].sum()),one_capacity=one.measure(
-                              sol,gauss.geometry(working[:,bf.ids],bf.mass))[0],gaussian_moments=gauss.moments(
+                              sol,gauss.geometry(working[:,bf.ids],bf.mass),reference=reference)[0],gaussian_moments=gauss.moments(
                               gauss.geometry(working[:,bf.ids],bf.mass),sol['capacity_trial'],sol['angle']),all_reference_lower=optimum['all_clocks_epsilon_lower'],
                               single_boundary_lower=optimum['single_rim_phase_lower_epsilon'],object=obj))
     record();emit('complete',dict(stages=[dict(held=g['held'],fields=g['fields'],definition=g['definition'],
