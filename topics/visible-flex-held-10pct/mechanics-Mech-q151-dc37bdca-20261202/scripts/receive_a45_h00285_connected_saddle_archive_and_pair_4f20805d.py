@@ -180,7 +180,10 @@ def read_pair(plan, archive, output, well, reference):
         paired["by_rule"][source] = dict(
             minimum_J=minimum["energy_J"], saddle_J=sadd["energy_J"], delta_U_J=delta,
             delta_U_over_reference=delta / denominator, percent=100 * delta / denominator,
-            delta_membrane_J=dm, d_ratio_d_log_h_at_stationary_fields=-2 * dm / denominator,
+            minimum_membrane_J=minimum["membrane_J"], saddle_membrane_J=sadd["membrane_J"],
+            minimum_bending_J=minimum["bending_J"], saddle_bending_J=sadd["bending_J"],
+            delta_membrane_J=dm, delta_bending_J=sadd["bending_J"] - minimum["bending_J"],
+            d_ratio_d_log_h_at_stationary_fields=-2 * dm / denominator,
             minimum_k_N_per_mm=w["k_N_per_mm"], saddle_k_N_per_mm=r["k_N_per_mm"],
             saddle_r_N=r["relaxed_force_N"], saddle_fixed_gradient_inf=r["section_g_inf"],
             minimum_local_energy_correction_scales_J=well["local_resolution"]["local_energy_correction_scales"][source],
