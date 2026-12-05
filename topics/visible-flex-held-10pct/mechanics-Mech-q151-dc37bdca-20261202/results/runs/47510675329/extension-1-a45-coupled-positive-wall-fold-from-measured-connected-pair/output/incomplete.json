@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "exception": "AttributeError",
+  "reason": "'Namespace' object has no attribute 'reference_whitening_error'"
+}
