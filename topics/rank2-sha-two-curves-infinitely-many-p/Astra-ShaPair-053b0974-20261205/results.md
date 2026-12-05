@@ -512,3 +512,8 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R90 — 原负母点首个分歧层的固定代数系数
 
 [完整证明](results/R90-the-actual-negative-mother-jet-at-the-first-ramified-anticyclotomic-layer.md)。在同一disc622旧场完全分裂的充分大p，固定负母差分 $\Omega^-$ 在原parent的系数 $b^-_{d,p-2}$ 被p整除；其赋值恰1，当且仅当真正unmarked负Heegner类除一次T后的augmentation在connected本地Kummer格原始。因此一次该赋值即可推出正母usual primary有限。若usual primary无限，则R64/R86与整饱和迫该全局类含T²；实际degree-p层的break1、局部群环自由格和完整tame norm给系数被p²整除。所有 $b^-_{d,j(p-1)-1}$ 的extra因子是同一测试，未当独立条件，也未等同R89的Γ或原CLS首位；跨p赋值1仍缺。
+
+
+### R88 补篇 — 原差分的Gaussian常数与所有整解
+
+[完整证明](results/R88-supplement-gaussian-constants-and-the-exact-integral-solutions-of-the-original-difference.md)。每层 $E=\pi^{j-1}X$ 的全π位共同residue降至 $\mathbf Z[i]/\pi^{j-1}$，其相容极限恰 $C\bar\pi M'_d(0)\in\mathbf Z_p$。取Gaussian最近lift，总可得到实际全整原像 $Y=X-t/\pi^{j-1}$，每个复嵌入距X至多 $1/\sqrt2$。无限精确trace相容要求所有t为单一Gaussian整数，原zero-trace进一步迫t=0。故逐层加有界常数不敏感的house/energy估计不能辨别本题；并未推出principal非消失。
