@@ -1,0 +1,63 @@
+{
+  "schema": "q151-unstarted-control-material-increment-v1",
+  "owner": {
+    "physical_contract": "5283f150716d7db7a47e27c5cb665f5efadaabdc36475d0ac10d00de94162b11",
+    "node_contract": "bb127cee1cbb07a8a69596a519c1c506df4429ae63c85b0cd42466c95179ae28",
+    "index": 6,
+    "degree": 30.0,
+    "phase_step_degrees": 5.0,
+    "actual_previous_parent": {
+      "index": 5,
+      "degree": 25.0,
+      "field": {
+        "member": "points/cycle_005/states/b0a8d1ae6e0ab5939439f1db65affa5989662fe5911c0446965218d2127382fe.npz",
+        "x_sha256": "b0a8d1ae6e0ab5939439f1db65affa5989662fe5911c0446965218d2127382fe",
+        "npz_sha256": "71314780729a84f49c48b9a46feff939677414fff93158325eb3ef09ed4fd74b",
+        "iteration": 65
+      },
+      "node_contract": "4cbab45eed85704f42db657d4a58cc5de6c428920f0eb433aa9a37f7b727de89",
+      "document_sha256": "7f99d0d553c346410d4756cf51ece4c1a45bf2746aed6015767b11ed4e4e3235"
+    },
+    "parent_x_sha256": "b0a8d1ae6e0ab5939439f1db65affa5989662fe5911c0446965218d2127382fe",
+    "physical_parameter_sha256": "1870bec8b8aa23a40dfbe3cda20b05f1d660ff781307a302e1fd038c1ff672a4",
+    "h_mm": 0.1,
+    "scale": 1.0,
+    "n_coeff": 3009,
+    "adapter_sha256": "fdd0c9368e8e663d6393b98f033eca84fcd6fb21333b1de5ed84f4da40dbe8c3"
+  },
+  "execution": {
+    "adapter_sha256": "fdd0c9368e8e663d6393b98f033eca84fcd6fb21333b1de5ed84f4da40dbe8c3",
+    "execution_entry_sha256": "44fb7020304e61b6f91eeb3058f8981958a05326fd0b9ed5063e09996b026c1e",
+    "execution_parameter_sha256": "1cd25dcb3b29c7f4bdb3db5042a5e6a5713664c198d04bbd6e00df995f5e254f",
+    "underlying_entry": {
+      "file": "amplitude_canonical_F5_recovered_history_4f20805d.py",
+      "sha256": "529356b3ed08a2215cd08c9008a66357548611e350cc3b8cd39b3ccbdbe304e4"
+    },
+    "original_work_ast_sha256": "5b4d33558954f10baf7e456bf6a48382e5401436de659934eed005306933cbbe",
+    "adapted_work_ast_sha256": "c3e31b3e1f4091b8f9c3c8566a329750887d5631e72420f4f671ed2ecd23d6a6",
+    "replaced_statements": 2,
+    "controls_corrector_source_gates_unchanged": true
+  },
+  "method": "measured_amplitude_times_material_seed_increment",
+  "parent_C_S_mm": [
+    5.547119351646823,
+    0.0
+  ],
+  "parent_C_over_C0": 0.6178966772857156,
+  "previous_degree": 25.0,
+  "next_degree": 30.0,
+  "prior_model_seed_sha256": "e650b9994c6e9373e57767c59a4c6e1d49264ddd4b9fb4fe7123e4fffb95bb30",
+  "next_model_seed_sha256": "2258abdebe33448b40ed9249c06251035b243d09087a296ea38e121a2b21d211",
+  "array": {
+    "name": "material_increment_predictor.npz",
+    "sha256": "c702dacf4d41cd52a1526604265d8165f70daa02be07a54321fd20558b47a141",
+    "predictor_sha256": "417c118e53a81f08c1b4556bacc2cf9f8455d3c48f2540d66acbbf8a3cac518a",
+    "projected_start_sha256": "417c118e53a81f08c1b4556bacc2cf9f8455d3c48f2540d66acbbf8a3cac518a"
+  },
+  "original_corrector_and_physical_gates_unchanged": true,
+  "newly_evaluated_source_integrals": 0,
+  "newly_solved_equilibria": 0,
+  "source_energy_and_residual_record": "progress.json:projected_predictor_G3",
+  "degree_history_not_reduced_modulo_period": true,
+  "phase_seed_is_an_initial_prediction_not_an_equilibrium": true
+}

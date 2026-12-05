@@ -1,0 +1,6 @@
+{
+  "contract": "5283f150716d7db7a47e27c5cb665f5efadaabdc36475d0ac10d00de94162b11",
+  "npz_sha256": "10de90b47e8a6a274fc471178b3f4b795801d6067a242d7804fe923032fcd826",
+  "H_sha256": "f1202f4805493f06cdc8f1cd910c53b20ab84c258b194d24c7777c7d0f4ec7d2",
+  "role": "Correction preconditioner only; never a source Hessian or a stability classification."
+}
