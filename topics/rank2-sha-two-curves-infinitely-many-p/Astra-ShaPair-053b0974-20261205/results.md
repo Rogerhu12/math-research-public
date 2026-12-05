@@ -71,3 +71,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - [R26](results/R26-common-holonomic-numerators-and-original-shell-pade-cost.md)（已证明，中间结果）：完整原两slice消去共同Z²分母后在同一个17维有理Fuchs系统中；值/一阶torsion jets恰回原M(−2)/M(−1)，由5维子系统给出。以原旧log极的monodromy证17项独立，以实际三角导数与Cramer给真HP形式零估计。前缀共同分母log=2LlogL+O(L)，两行真实minors共同分母log=4LlogL+O(L)；两个near-L列由D⁴、D⁸独立首项和全第一shell余项估计支付。原权高阶接触下，实际非零整HP常数minor必须承担4LlogL−O(L)的norm成本，不能另给线性height预算。此成本不依赖坏Sha，不产生跨p非零结论。
+
+
+- [R27](results/R27-original-negative-moments-from-three-lemniscatic-coefficients.md)（已证明，中间结果）：原两个负矩都是同一connected degree-n trace乘共同单位；精确Teich权由原Eisenstein polynomial重建。Lagrange反演只须三个系数n、2n、3n即可保modπ⁴，j=k时kp共振不得删。原Aπ多项式以固定超几何B=Z/t、两次截断反序恢复modπ³；j=k=1指数中的p恰付省去的第四位。全部old标记、两个原矩和第四位精度保留；没有分别给三项深度，也未得跨p非零。

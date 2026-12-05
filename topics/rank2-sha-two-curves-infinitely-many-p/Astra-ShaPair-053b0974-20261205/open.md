@@ -157,3 +157,8 @@ nonsplit torus的kernel只留odd角特征，固定73-unit常数在全原和中�
 原两slice完整endpoint在17维固定Fuchs系统中，真实shell两probe在5维子系统；R42四高导数有同J_d表达，但primitive模块p-curvature一般非零，不能直接除p。已付真实HP形式线性零估计，未由它得到新的p整除。
 
 同一两行prefix所有2minors之共同denominator确为exp(4LlogL+O(L))；高阶flat numerator权保持原probe时，真实非零整常数minor承担同一下界。它来自n≡4、8 mod(p−1)的非目标角，原R25幅度在n≡0；这是无条件成本，不是坏Sha的额外收益。非flat多点权、inert共同高坐标等仍须逐个支付同一原minor的真高度与额外估值。
+
+
+## R27：原负矩的三个系数与固定反序
+
+现有原M(−1)、M(−2)的完整modπ⁴三系数式，两个源分别为固定有理r_d与aV_d，原分点多项式由B=Z/t的两次截断反序恢复。Cox–Hyde的primary归一、原字符与共振分母均已支付。n=(p−1)/4仍随p增长，指数j+k/(p−1)及全原卷积尚需水平控制；不能把总和深消失分给各列。此等价表达不增加第三个独立moment，也不完成无限素数目标。

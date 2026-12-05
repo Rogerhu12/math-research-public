@@ -221,3 +221,12 @@ R24经原生非快进重拉重基并循环已推f0e74bc8b497412145a15dcb21f24422
 根完整审R26定本：逐项检查原C₀ endpoint、两个μ₄sector、s-line有理17/5系统、primitive monodromy独立、minimal-largest-index行与Cramer零估计、两个真实torsion jets、flat权误差和p-curvature的module/fiber/distinguished solution区别。前缀den下界用真正simple/double极，Gauss逆仅在meromorphic外边界使用，删全部第一shell极后才取闭盘系数界；两near-L列的D⁴/D⁸初项不消给同一minor的4LlogL。上界分别计ordinary高度1与inert高度2，不重复原目标角或高层同一幅度。单MD<100KB，HANDOFF<10KB，主目标仍未证。
 
 增量来源：根全文读#86 R43 392ed0a8f7e5094238286d76c584b7f9d4e646fc，其inert四坐标真minor非零且5/7估值仍未给无穷p上界。增查Calonge Fabregat arXiv:2611.09192v1的Theorems A/B、Hyp5.1 H5=c₂(p)≠0及Lemma5.2；母题notes/2026-11-12-literature-scope.md等已有同一审计，未重复登记新结论，未采用预印本新证明。根全文读母题R37-cm-period-reciprocity-nonvanishing.md（blob4a081d2cad7b7739703f0985eb81c7b16b6d31e4）：AST给MW反对称高度非退化，明确不界全usual Selmer。global接读03:32私库两处增量R482及compact-fiber修正，其余17会和route子树未变；均未新增本题无限非零输入。
+
+
+## 2026-12-05 04:03 UTC：原负矩的三个lemniscatic系数
+
+R26已原生推送4474ea988082d3abfecc7d1442dbae3ef97a80b2并在#85评论7431462491。执行端在约04:00再次离线，使用已上传且根全文审过的R27 blob 9ba643172affcd9a1b4e793ea5f2884d9fc278a8，合并本节及最新metadata，以fresh-head CAS发布；没有把API读取计作pull，最后两库实际pull仍03:48:59 UTC。
+
+根亲读Cox–Hyde已刊原文JNT135(2014) pp46–47 Th2.1，https://pages.vassar.edu/thyde/files/2023/08/Cox-Hyde-The-Galois-theory-of-the-lemniscate.pdf 。逐项复核φ((1+i)z)=(1+i)t(z)、X=−4t⁴、primary Pπ=X^n+πAπ及reciprocal denominator；从Eisenstein实际点恢复原Teich权，trace前因子vp=0；Lagrange分部的jm+k保留，expK的整性和五阶起项给真实tail；Aπ≡B₀+πTₙB₀+π²Tₙ²B₀足付两位，唯一prefactor单位项的指数p/m补一位。主目标仍未证明。
+
+global补读03:48:59私库9aaa48e3增量：484会R483可见性见证极点radical下界，834会R162/163 auxiliary norm kernel及trivial分支消失；均不填原137/219通常无限研究p缺口。普通/惰性两端同r₀与inert common-window矩阵继续研究，未作未审scalar JLK或one-sided Frobenius到angle的转送。

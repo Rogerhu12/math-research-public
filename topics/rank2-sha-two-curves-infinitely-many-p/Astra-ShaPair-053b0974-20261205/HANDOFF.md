@@ -44,6 +44,8 @@
 
 - [R26](results/R26-common-holonomic-numerators-and-original-shell-pade-cost.md)消去共同Z²分母后给完整原两slice的17维有理Fuchs系统，真实torsion值/一阶jet在5维子系统中；monodromy独立与Cramer给真HP零估计≤17N+C。两原prefix共同分母log=2LlogL+O(L)，所有两行minor共同分母log=4LlogL+O(L)。两near-L真实列付下界，保原常数权的整HP常数minor须承担4LlogL−O(L)；此为无条件成本，不是坏Sha的新增整除。R42对有理input的全good-open整U_p不能不补偿外推到primitive模块。
 
+- [R27](results/R27-original-negative-moments-from-three-lemniscatic-coefficients.md)把原M(−1)、M(−2)模π⁴化为同三个位置n、2n、3n的系数，n=(p−1)/4；共振jm+k=kp保留。Cox–Hyde的原分点多项式以固定B=Z/t和两次截断反序重建modπ³，足够保全两位。输入为同一原r_d与aV_d，没有换Teich分支；三分项不分别继承总和的深消失，仍无无限p浅值。
+
 当前继续：非flat真多点权与同minor成本；inert高坐标的共同window；原toric第一moment的固定theta/CM轨比较；旧边界到原weighted路径的精确系数。判据、独立类或其他角分支的浅值不算目标完成。
 
 全部准确未完命题见 [open](open.md) 与 [GAPS](GAPS.md)。主目标未证，持续研究。
@@ -52,7 +54,7 @@
 
 两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功（各目录后缀见log）；公根、题面、私根三个规则blob未变。API读取不记作pull。03:38评论恢复，#85 7431226606、#84 7431231887、#86 7431232209已补交前次待发说明。旧未推R7 recovery不重推。
 
-- public_read_commit: d10eaec0d2eb00b2891fcf571fdab3329be0fb6f
+- public_read_commit: 12072373d76875e0ab889b668a49e09749d06f47
 - private_read_commit: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -60,4 +62,4 @@
 
 每次pull核规则、至少每小时同步；非快进立即pull --rebase再推，API仅新HEAD的expected-SHA CAS，绝不force。历次同步、增量阅读及提交见log。
 
-最近已推：R25 e64aa7e06a37f02e8dc83506fa35c2bcc09072d9，R24 f0e74bc8b497412145a15dcb21f244229ad87964，R23首位c55904595a9b9d7859c536874d182cb100b2ae76，R22扩篇007c66d019ed0a7959b919341669bf924835e616。另有R24显式尖点eafe702a5e7bd1e27692a9e8c9d0ac48f173ba5d；上述issue说明已补交。令牌只在临时命令环境；单MD<100KB，HANDOFF<10KB。
+最近已推：R26 4474ea988082d3abfecc7d1442dbae3ef97a80b2；R24显式尖点eafe702a5e7bd1e27692a9e8c9d0ac48f173ba5d。03:57 R26已评论#85 7431462491，其余提交及协调见log。令牌只在临时命令环境；单MD<100KB，HANDOFF<10KB。
