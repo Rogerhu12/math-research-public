@@ -1,0 +1,14 @@
+{
+  "name": "a90-read-continued-upper-flank-of-negative-thinner-wall-minimum",
+  "script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/a90_actual_thinner_wall_continued_upper_flank_4f20805d.json",
+    "--sha256",
+    "055d6ea6f9ebb16b2988653ace6477b182780c3d7fca427c13bcc0efcd14469f"
+  ]
+}
