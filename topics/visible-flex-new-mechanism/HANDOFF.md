@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 23:38:29 UTC / 65d81be3bfbf92673bfa86ef8706f17a14916783**。
 私库最近实际终端 pull 为 **2026-12-05 23:38:29 UTC / 93b564e20dff8a94f0f9673e3da10c3d880566f1**；QUEUE本会话/2026-12-02进行中。
-根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE72f9d98c489ce11e283686575f037460767364b0；23:30持久SHA重核三README同；QUEUE仅他题差异，本行同。每pull含NFF比README，变更只读diff；禁force。
+根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714／QUEUE72f9d98c489ce11e283686575f037460767364b0；23:38持久SHA重核三README/QUEUE同；此前QUEUE只他题日期差。每pull含NFF比README，变更只读diff；禁force。
 git worker47566553512/J145819509814（47b0f87b/8ae463c0/2470ecfe）20:38起每20min、有限320min；partial clone/pull、NFF即rebase推，两同步句用FETCH_HEAD远端SHA。约12-06 01:58前接替；规则/归属变交主审。
 第五App403 22:00–22:26已恢复。第六共享403于23:04:45首次，三agent停独立探针，中央23:17/必要23:30退避；23:30已恢复。原Actions/native继续；不重科学。无电脑/attach，根§8小UTF8 API＋授权Actions，数组仅工件。H<10KB/open<30KB/MD<100KB，ownlog≤5行。
 [完整前态](notes/2026-12-05-handoff-before-the-complete-first-material-family-and-the-two-layer-middle-pullbacks.md)保此前科学/恢复链；results/archive-20261205-2005/INDEX.md保完整历史。三agent exact_jet_extension/cap_metric_completion/constructive_global_route持续，global管GAPS。
@@ -22,10 +22,10 @@ git worker47566553512/J145819509814（47b0f87b/8ae463c0/2470ecfe）20:38起每20
 47574181990四中原模型后，**47577414605**严格i2 T270049/1e6、旧>963/1000，四中2/3/5/6真α1全接，峰.412978/.465853/.685644/.789276。正式29dd5c5b/55d04a4c。数据art15956807062/18217680/SHAf88ff56d3beff49472eef04aaad87482adbc7984544d0d19aeeada9e0ea75a1b。
 **47576978993早51826点完整模型**仅读原布局0/2（37297+14529），原热点1略去不抽稀。**47577979669/J145855639166**全部103652SOC/51826 H/E严格T95231/1e6、旧>29/250，随后真α1，两全图g .107330864/.106822460、κ≤2.80267735；50504新点/1322复用、23.9224s。首层8正锚均接，初时全零，正式02ce715f/55a8a9df。
 **首层完整族** accepted-new-reference-nine-time-material-family.npz **47834B/SHA db3c21d6a75bb14a0a002bfedb0051d939cec5b2a884d74b977dde0a3b9a3b53**，art15957172638（完整hash见02ce715f）。
-**47578393526四中二层新模型**（不是原模型复跑）→**47579174724/J145859425474**真二层4/4 α1接。i2/3/5/6细峰 **.339033871/.371905892/.637303608/.664917274**；两图κmaxabs2.8646153/2.8349687/2.9110767/2.8772152。i5既存co全Arb T504921/1e6、旧>137/200。实际95.8535s，48新批34260点/4648复用，0旧物/PDE。
+**47578393526四中二层新模型**（不是原模型复跑）→**47579174724/J145859425474**真二层4/4 α1接。i2/3/5/6细峰 **.339033871/.371905892/.637303608/.664917274**；两图κmaxabs≤2.9110767。i5既存co全Arb T504921/1e6、旧>137/200。实际95.8535s，48新批34260点/4648复用，0旧物/PDE。
 **完整有序两层** accepted-composed-nine-time-material-family.npz **71890B/SHA1a5b78ddb26a28e7403baef4184601df8ecf9932bcb3f2e54ec15bc0f62f7927**；art**15957424116/18281614/SHAe30622db302320573fda3c65f10e198a8ec2d88f333cdfaad6af2cbba4bde598**。八W=actual-material-pullback-{2,3,5,6}-0-{0,1}.npz；source_x/u为第一层父标签，W完整两阶。第二层单独family25877B/SHA3b2cfd610b636d10b93a404f58c97c7119a89f6b255edb6e49268e38c6eac6db，不可当完整族。源**8b05e87898ede54c78d69c78a00cace020b7377a**的MaterialMovie用mat.compose倒序输入，M∘φ1∘φ2；初g不变，零槽1ulp已单记。
 **47582819855/J145870966801全时空间证**：105 closed+4初+3早，13719活项160bit Arb全过，每步线速>979023685413/10^12；原.94门亦过，科学1.937927634s、0几何。正式2a9f7777/09719fb1，源bfd6980d/cfg30f2ef66。全空间逆/反射及径规保持输入嵌入和C²拓扑连续；15更早joined与后面积场另列，不冒父物/reach。初时gate=1复用cc03d6d。
-所有当前材料峰仍远高于1ppm；面积不变量须物形修正。两图均参加优化。新bare9b44d97b/dcbb63f1经47582855132真44点回放≤5.709e−11；第三新模型trigger08373e9f直接施原四面积场于二层八W，transform83744019/cfg4f0d1e46，不重裸物点。
+所有当前材料峰仍远高于1ppm；面积不变量须物形修正。两图均参加优化。新bare9b44d97b/dcbb63f1经47582855132真44点回放≤5.709e−11；47583352390新四模型三原门过，i6续全锥证；唯一真第三层trigger6b6e6b04接9b44物源+完整两层。
 
 ## B. exact：同τ两幅门已严付，全初/全时管与真实面积
 
