@@ -1,41 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 209: continue the actual H020 fixed/synchronous and H040 compliant/free histories from their own original 193 archives, including the next saved candidate and its actual G5 derivative. Enlarge the measured H080 fixed/free outward-50 field from K28 to K32 while retaining all old physical columns, reference blocks and six controls. Finish only the remaining G5-8192, surface and spectrum work at the stationary H080 compliant/free 270-degree 3011 field. Receive its actual 4096 source field and the measured a90 one-percent-above-fold local reaction minimum without recomputing them.",
+  "purpose": "Extension 210: resume the actual H040 fixed/synchronous first cycle from its original 192 archive; restore the exact registered physical patch coefficients for the already stationary H080 synchronous return-310 field and compute only its missing spectrum. Continue the five H040 half-amplitude fields at their saved G3/G5 cursors. Locate the coupled amplitude/thickness fold on the measured a30 K81 and a90 M11 branches using their own complete tangent checkpoints. Receive the observed loads at 107 accepted controls on sixteen true first-cycle prefixes without new mechanics or a complete-cycle claim.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-free-out50-actual1449-to1653-K28-K32-fine-kp256",
-      "script": "contact_H080_fixed_free50_measured_phase_K28_K32_4f20805d.py",
+      "name": "contact-H040-fixed-sync-real-i7-from-original-192-to-first-return",
+      "script": "contact_H040_fixed_sync_from_measured_source_and_own_two_pad_rules_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K28_K32_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
         "--registration-sha256",
-        "09749724fad5caf39059635558a9f8f60eb9c6d2acefdd604e4020e31bd5dabd",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--weight-source",
-        "{task}/parameters/contact_H080_K28_fixed_free_source_38_pad_bands_4f20805d.json",
-        "--weight-source-sha256",
-        "08cdc22bcfd16b766543b4670bf1699c04ab7f6c27b655aac771c1b83729d23b"
-      ]
-    },
-    {
-      "name": "contact-H020-fixed-sync-real-i5-from-original-193-to-first-return",
-      "script": "contact_H020_fixed_sync_H040_soft_free_measured_first_return_after_own_weights_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
-        "--registration-sha256",
-        "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -51,64 +25,98 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H020_fixed_sync_193_real_chronological_archive_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_192_real_chronological_archive_4f20805d.json",
         "--resume-sha256",
-        "491ba6b76835e719e77f8e0aaba9ee51c69c69d0a0c482da8ac36d964c0cf8b8"
-      ]
-    },
-    {
-      "name": "contact-H040-soft-free-real-i8-from-original-193-to-first-return",
-      "script": "contact_H020_fixed_sync_H040_soft_free_measured_first_return_after_own_weights_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
-        "--registration-sha256",
-        "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_free_193_real_chronological_archive_4f20805d.json",
-        "--resume-sha256",
-        "7acdc39182553698b19960e88ce563eafefea827632eeb7300a3e9347478bb62"
+        "7e194dd0eea27acbd658f7a3df6540edb47245c7d5ab0e51fe66939636e29e5b"
       ]
     },
     {
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+        "{task}/parameters/contact_H080_sync3584_pressure_angular2048_4f20805d.json",
         "--plan-sha256",
-        "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
+        "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "2",
         "--minutes",
         "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "14000",
         "--resume",
-        "{task}/parameters/contact_H080_softfree_270_actual3011_G5_4096_stationary_upper_read_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_sync_return310_3584_actual2048_terminal_spectrum_4f20805d.json",
         "--resume-sha256",
-        "5663055c5ceeffd6fdea34ccd50724d44da79d4d26848484da5922d9b3fbc747"
+        "0ba02f50ed57f8f55b0a3e1bd6a23bbf5f1dcfb58b419f3cbb97fda6b4891d84",
+        "--patch-registration",
+        "{task}/parameters/contact_H080_sync_return310_original_patch_coefficients_for_terminal_spectrum_4f20805d.json",
+        "--patch-registration-sha256",
+        "c7b19e689265298c6d03115d4b5546d1ae47ec992c78a2f4b610e944d014d44f"
       ],
-      "name": "contact-H080-soft-free270-3011-actual4096-terminal-remaining8192-faces-spectrum",
-      "script": "contact_H080_soft_3011_shared_true_trial_resume_4f20805d.py"
+      "name": "contact-H080-sync-return310-2048-spectrum-from-original-pressure-patches",
+      "script": "contact_H080_sync_return310_original_patch_coefficients_for_terminal_spectrum_4f20805d.py"
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H040_five_measured_half_fields_next_current_source_search_4f20805d.json",
+        "--plan-sha",
+        "75bc486b12279a93b6307e80ac9802c26cf84b97e9cf9ae54d8b0996b7f29290",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "120",
+        "--resume",
+        "47504220341/1/H040-five-half-fields-short-G3-search-from-measured-force-and-inverse/15937900324/d2cce55dd9d77a3dc031dd3774f8d9d36e4f5288a1e5e8496b6ad7ba2fabf44f"
+      ],
+      "name": "H040-five-half-fields-four-G5-and-current-zero-degree-G3-readback",
+      "script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py"
+    },
+    {
+      "name": "a30-K81-local-coupled-fold-from-measured-common-middle-and-own-saddle",
+      "script": "fold_a30_measured_middle_and_connected_saddle_coupled_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_measured_middle_and_connected_saddle_coupled_center_4f20805d.json",
+        "--request-sha",
+        "4c9e85e257ce203b4c45ec0e98e52e413a185c00c54480fcfd1a79058cc1e630",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a90-M11-coupled-fold-from-actual-4524-column-same-branch-section",
+      "script": "fold_a90_M11_actual_shared_section_coupled_fold_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M11_actual_shared_section_coupled_fold_4f20805d.json",
+        "--request-sha",
+        "1750ba42224a512ce5d96e839d914f76fcf08a04afac319e72d5da8f0660485a",
+        "--minutes",
+        "265"
+      ]
     }
   ]
 }

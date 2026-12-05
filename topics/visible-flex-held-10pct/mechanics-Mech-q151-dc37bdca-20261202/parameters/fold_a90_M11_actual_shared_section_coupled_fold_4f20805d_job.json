@@ -1,0 +1,18 @@
+{
+  "name": "a90-M11-coupled-fold-from-actual-4524-column-same-branch-section",
+  "script": "fold_a90_M11_actual_shared_section_coupled_fold_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M11_actual_shared_section_coupled_fold_4f20805d.json",
+    "--request-sha",
+    "1750ba42224a512ce5d96e839d914f76fcf08a04afac319e72d5da8f0660485a",
+    "--minutes",
+    "265"
+  ]
+}

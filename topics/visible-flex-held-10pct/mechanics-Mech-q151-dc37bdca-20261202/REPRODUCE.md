@@ -894,3 +894,7 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 批次209a：旧谱与L2段原件
 
 恢复器新增`archived_superseded_positive_contact_spectra_4f20805d.json`与`archived_completed_L2_amplitude_path_summaries_4f20805d.json`两登记。原32正文按Git对象及SHA恢复后再计算；正谱分类与520个逐点身份不变。运行记录与规则R28见本批源收据。
+
+### 批次210：原场、矩阵与积分游标
+
+[复现210](notes/reproduction_batch210_4f20805d.md)列五个精确入口及16路载荷只读接收器。恢复原ZIP必须校验大小、摘要、控制与本场矩阵；H8接触片保留原物理系数和严格所有者匹配；四已核G3半幅只续G5，零相位续当前完整G3再按结果推进。两折点各用自己的完整源与空间。各验收轴独立记录，不由游标或离散谱宣称空间收敛。
