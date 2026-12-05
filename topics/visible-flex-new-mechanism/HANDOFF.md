@@ -6,8 +6,8 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-05 00:06:44 UTC / e245b4dd4dc690c83809e0ca0075cf8d383148b3**。
 私库最近实际终端 pull 为 **2026-12-05 00:06:44 UTC / 73dd8c9f3739d6bc47406c00a660ab6ef6e095ea**；QUEUE为本会话/2026-12-02进行中。
-[Native77–78实际回执](notes/2026-12-04-native77-and-native78-the-actual-non-fast-forward-rebase-and-successful-push.md)8017c30a/ea39eb13。78为47338694090/attempt28/J145447717173；public23:48:21/29/30、private23:48:28，NFF立即真pull--rebase。12ec为amend前临时头；远程最终23:48:32 push **ca83cd0db1319662d5dbd3b680869e25da2504be**，主agent于该头重读双README，private于a28b实际头重读根/QUEUE。art15901499633/1165/9986b2d0c469d492a1b7a7c65256bb01b40200fedba2635bd76456db13a4bd1a。
-**下一2026-12-05 00:10，绝限00:48:28 UTC，rerun145447717173；保上两句自动接口。**
+[Native77–78回执](notes/2026-12-04-native77-and-native78-the-actual-non-fast-forward-rebase-and-successful-push.md)8017c30a/ea39eb13。**native79** 47338694090/attempt29/J145455552542：public00:06:33/44主e245b4dd4dc690c83809e0ca0075cf8d383148b3，private00:06:44主73dd8c9f3739d6bc47406c00a660ab6ef6e095ea，push00:06:46 **78bf5db558c93b84d625217df4118ea2a817d352**。主agent按actual heads重读3README+QUEUE均同。art15902474557/750/d39424ac174cbae466798e6e1d00d516a281b05aace28ced857c82c33788014e。
+**下一2026-12-05 00:30，绝限01:06:44 UTC，rerun145455552542；保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE53455522。每pull及NFF后立查双README，变则只读差异。禁force；NFF即真实pull--rebase重推。
 无电脑，根§8小UTF8 API，科学仅公开Actions/数组仅工件；H<10KB/open<30KB/其余<100KB。三Astra ultra：global永久GLOBAL/GAPS，exact真大肩与全球，cap原wide/新实体。断则followup恢复。旧3430未导出anchor损失保留。
 
