@@ -1,4 +1,4 @@
-"""Publish the three complete H150/0.8 mm orientation plots from the accepted 73-point path."""
+"""Publish the three complete H150 orientation plots from the accepted 73-point path."""
 import argparse
 import csv
 import io
@@ -16,9 +16,9 @@ FOLDER = "phase_history_figures"
 INDEX = FOLDER + "/figures.json"
 
 
-def check_plot_index(index, rows, status, contract, plotter_sha):
+def check_plot_index(index, rows, status, contract, plotter_sha, wall_mm):
     archive.require(index["schema"] == "q151-actual-phase-history-figures-v1"
-                    and index["h_mm"] == 0.8 and index["size"] == "H150"
+                    and index["h_mm"] == wall_mm and index["size"] == "H150"
                     and index["contract"] == contract and index["script_sha256"] == plotter_sha
                     and index["actual_controls"] == index["requested_controls"] == len(rows) == 73
                     and index["last_actual_degree"] == 0 and index["last_actual_leg"] == "return"
@@ -46,7 +46,7 @@ def put_png(folder, name, data, identity):
     (folder/name).write_bytes(data)
 
 
-def receive(z, registration, status, raw_csv, out, temporary, plotter_sha):
+def receive(z, registration, status, raw_csv, out, temporary, plotter_sha, wall_mm=0.8):
     names = set(z.namelist())
     archive.require(len(names) == len(z.namelist()), "Duplicate member name")
     rows = list(csv.DictReader(io.StringIO(raw_csv.decode("utf-8"), newline="")))
@@ -61,7 +61,7 @@ def receive(z, registration, status, raw_csv, out, temporary, plotter_sha):
     complete = original is not None and original["full_control_history_complete"]
     copied = []
     if complete:
-        check_plot_index(original, rows, status, contract, plotter_sha)
+        check_plot_index(original, rows, status, contract, plotter_sha, wall_mm)
         for name in NAMES:
             key = FOLDER + "/" + name
             if key in names:
@@ -90,7 +90,7 @@ def receive(z, registration, status, raw_csv, out, temporary, plotter_sha):
             path.write_bytes(data)
         plotter.render(temporary)
         result_index = json.loads((temporary/INDEX).read_bytes())
-        check_plot_index(result_index, rows, status, contract, plotter_sha)
+        check_plot_index(result_index, rows, status, contract, plotter_sha, wall_mm)
         for name in missing:
             key = FOLDER + "/" + name
             put_png(folder, name, (temporary/key).read_bytes(), result_index["figures"][key])
@@ -129,13 +129,15 @@ def main():
     input_bytes("original_plotter")
     args.grid_dir.mkdir(parents=True, exist_ok=True)
     args.out.mkdir(parents=True, exist_ok=True)
+    wall_mm = plan.get("wall_mm", 0.8)
+    output_name = {0.1: "H010", 0.8: "H080"}[wall_mm] + "_complete_phase_plot_sources.json"
     with TemporaryDirectory(dir=args.grid_dir) as directory:
         temporary = Path(directory)
         zip_path = temporary/"archive.zip"
         archive.archive_download(registration, zip_path)
         with ZipFile(zip_path) as z:
-            result = receive(z, registration, status, raw_csv, args.out, temporary, plan["original_plotter"][1])
-    archive.save(args.out/"H080_complete_phase_plot_sources.json", result)
+            result = receive(z, registration, status, raw_csv, args.out, temporary, plan["original_plotter"][1], wall_mm)
+    archive.save(args.out/output_name, result)
 
 
 if __name__ == "__main__":
