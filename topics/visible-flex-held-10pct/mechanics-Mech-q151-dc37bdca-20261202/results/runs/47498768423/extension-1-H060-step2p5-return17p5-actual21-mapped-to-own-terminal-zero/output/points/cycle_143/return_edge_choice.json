@@ -1,0 +1,56 @@
+{
+  "owner": {
+    "adapter_sha256": "bb89a00fc5a615c05da0a94aa05a55310d3fd76de97ab6721db5579556beef99",
+    "physical_contract": "3ddc0cf3763678ec9ed1c69b0cd4640ebb9f9ecb49caae9f04b16aeaebeff4e7",
+    "node_contract": "69f1823cbe884dd182eaf4a1eb3058b276b104f3b050979f1067dbb9be8957a1",
+    "plan_sha256": "663f74412b3a30b0f7c5f3410ee19a081ffa8ee7b0113ff12387ddad28ad6a4a",
+    "h_mm": 0.6,
+    "scale": 1.0,
+    "degree": 2.5,
+    "index": 143,
+    "previous_return": {
+      "index": 142,
+      "degree": 5.0,
+      "field": {
+        "member": "points/cycle_142/states/64e8013d6e56f60296956f1e5015616ca211dd7bc65e5962addcf347f4b8c0e5.npz",
+        "x_sha256": "64e8013d6e56f60296956f1e5015616ca211dd7bc65e5962addcf347f4b8c0e5",
+        "npz_sha256": "9fc9e9e1b59a4aea00500c5bc69993fc76fb5bc59bc89956ec91a2bf0926b5fe",
+        "iteration": 0
+      },
+      "node_contract": "404b9f241ad4e049e1f049dfed838dc73b4626a6300d3cc3cc95397ee7612cb4",
+      "document_sha256": "e7308924edd8d288b6dd6e2123dc85aa6693b36a3115c33260574694051ad343"
+    },
+    "outgoing_start": "820411812f16a7c2c6b897a8c2225334367106b616e733789b908586924f59bb",
+    "outgoing_target": "2f7b7d4ff63c4f3c389a5789a51117dac2fecd351d9d79927b36973b18305a4a"
+  },
+  "proposal_sha256": "8281f6fd075b49d6e8c225979112dd94ec176aec263460caf7369524b839d3f0",
+  "selected": true,
+  "baseline": "actual_return_parent_projected_to_current_target",
+  "energy_Nmm": {
+    "baseline": 3.692180254320849,
+    "candidate": 0.4066765879054486
+  },
+  "slope_Nmm": -6.495554755570083,
+  "armijo_coefficient": 0.0001,
+  "roundoff_margin_Nmm": 2.6234518588245584e-14,
+  "source": {
+    "baseline": {
+      "accumulator": "82b227e77c525429b242d879e028668e6070f3b4edadf6b528e5031311f43101",
+      "field": "ce639699127ca079a56d4c82f8bc9c23d7d277bd77588258ba1316597d007485",
+      "gradient_sha256": "d09acb0abb5caec359e5a322635ab8459a46a5c8ed8eed64a854e5c80bcf488c",
+      "blocks": 328,
+      "resumed_blocks": 0,
+      "source_document_sha256": null,
+      "source_force_sha256": null
+    },
+    "candidate": {
+      "accumulator": "779ac685cffdc811102984d3039f7dffc16fe664bb679cea45d3ad2833bb12f7",
+      "field": "41301a143c14acc86563a06acbdd2fea3eaba92415ada2e4ae90d7fb8bae5232",
+      "gradient_sha256": "5eb409634206bcee4500b2e3ddc433902678adbc649183505ba728234e624aec",
+      "blocks": 328,
+      "resumed_blocks": 0,
+      "source_document_sha256": null,
+      "source_force_sha256": null
+    }
+  }
+}
