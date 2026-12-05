@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "name": "H040-actual-return145-iteration12-zero-face-history-continue",
+      "script": "amplitude_H040_actual_zero_face_history_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H040_actual_zero_face_history_step5_4f20805d.json",
+        "--plan-sha",
+        "2e5b5d3d2ff65e6b99699f720540f8f0c4dc438354b0c519f40534eb4f0de006",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65",
+        "--resume",
+        "47414895521/1/H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/15904766023/6fae39af66ec10246c3dd305427b527fb2f2050b41a7307ea201c52e2d58d1a5"
+      ]
+    }
+  ]
+}
