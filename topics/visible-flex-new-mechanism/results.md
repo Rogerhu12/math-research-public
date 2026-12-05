@@ -422,3 +422,5 @@
 - [Independent potentials and streams on the complete filled disk](notes/2026-12-05-47560292470-full-nodal-independent-flux-and-potential-systems-after-filling-the-spindle-disk.md). All upper seam values are free, with first-harmonic ratio 1.02404 on the finer current pair.
 - [Exact initial spindle seam audit and a new rational source](notes/2026-12-05-47560407765-and-47560810021-exact-seams-and-a-new-common-physical-spindle-reference.md). Nine one-ulp-scale radial cells motivated a separate initial surface; its two scalar widths change by less than 3.79e−13 uniformly.
 - [Closed Laplace spectral bounds from a projected surface mesh](results/R939-conforming-and-edge-mean-trials-on-a-closed-inscribed-mesh-bracket-the-physical-spectrum-without-fixing-any-material-circle.md). Conforming potentials and edge-mean trials transfer upper and lower spectral bounds without any material circle correspondence.
+
+- [两张真实螺旋帽的域依点切架与五个完整物形](results/R939-two-spatially-varying-helicoidal-cap-frames-improve-the-five-measured-spindle-metric-and-curvature-peaks.md)。47561066773，固定真初度量，八个实幅中 .42 给五网峰 .19916245、曲率1.65310002、对向球心缺陷+.02327318。
