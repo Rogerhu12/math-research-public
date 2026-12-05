@@ -139,3 +139,12 @@ R41已推78f8cb54322b2fdd4932f4b03abb328f2584fdbc，#86评论7430616479、#85 74
 U_p=(D^p−a_pD)/p!在全好开集上整。实际四矩组合−5M4+18tM3−21t²M2+8t³M1的I2/I3系数在t=1同为6，且t−1∈p；故U_p²(8a_pD^(p−3)−5D^(2p−4))f_d(O) modp²精确与原c_p(d)/p²相差单位。周期只在等价证明中，算子系数只用整数a_p。两位精度独立由aux复核，没有非零频率结论。
 
 03:05环境恢复，原/tmp路径已消失，重建本会部分克隆。公库03:06:27实际pull至d056608422efc6d306f541f231ad0740b0b7f2cc；私库03:06:50至7ce59991be6820a9dc6cdd9f68f82ad2c4d2ee8d。两根及题README blob均未变。符号notes b9cfdcab已推并核远端；#86通告在02:57、02:59、03:05遇GitHub secondary content rate limit，已指数退避，待补，不停数学。GAPS66219fb5最新审计已读。
+
+
+## 03:23 UTC：R43 惰性四个真高坐标与有理非零det
+
+独立全文核toric稿02747704，并读母题固定Cartier系数393b3f8c和混合临界值a9375526。Z_M的特征零接触式给完整高系数差，四个a=3/7/11/15以三次Lagrange外插恢复同一原h_p modp⁴；V三阶差∈p³。两个d的正Euler级数有不同严格指数，指定交叉项唯一主导，det≠0；共同旧Galois标量与实性使除固定h₃后落Q。基线5阶、双原CLS失败7阶，均为通常v_p；未把逐p非零偷换为统一水平上界。母题单极char-p primitive是既有输入，本条只登记新高行与两位组合。
+
+高anchor h_((a+1)p−1)的单位也在完整最小除子验证：Cartier固定a项为一个绝对收敛的原混合Hecke值，全旧符号和dyadic因子均保留。四个工作高项本身同样单位，但其精确差保留原两位；单位本身不完成usual目标。
+
+R42已按fresh-head CAS推63e91ff5c89dce6cbe67ff24488e588cea0871d4，远端blobd3a0cdb4290f53dedc85a99c90223a4d4c186fc1逐字核。native aedbf83b首次push非快进后立即pull --rebase超时，仅fetch至c5590459，未记成功pull。03:17合并sign-note/R42评论仍secondary403，保存完整草稿，下一次至少03:38重试。环境再次offline，数学/API读继续；R43使用根8/17允许的小文本CAS。J_L带(4k+1)^−4的真实矩阵会破普通低秩，正在核完整预算，尚不作成功输入。

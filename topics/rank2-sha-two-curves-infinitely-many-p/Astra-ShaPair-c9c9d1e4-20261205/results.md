@@ -83,3 +83,5 @@
 - [R41](results/R41-a-hasse-translation-square-for-the-complete-original-ordinary-test.md)（已证明，中间结果）：原K_p的完整Miller谱逐线为真平方加导数，全部三Bell项及x^pv端项合为一次规范Hasse平移算子的复合平方。原零/一log矩消全部坐标差，给明确Q三元diagonal的prime系数及模4支持；U_p=(D^p−a_pD)/p!整算子另给独立复核。固定一元/四元先前表示归属a091R4/#85R22，本条不宣称首次fixed germ。原模p非零仍待证。
 
 - [R42](results/R42-a-global-integral-operator-for-both-original-cls-digits.md)（已证明，中间结果）：U_p²(8a_pD^(p−3)−5D^(2p−4))f_d(O)在整好开集上定义，模p²与原D^(p−1)f_d(O)/p²相差同一明确单位，保原CLS完整两位。四个真实矩的二/三次项同时匹配，周期不进入算子系数；两曲的水平成功仍未证明。
+
+- [R43](results/R43-four-high-coordinates-and-a-nonzero-rational-inert-minor.md)（已证明，中间结果）：同一固定窗口的四个真正不同高代数坐标恢复两条原惰性h_p modp⁴；由完整Euler正性及严格不同主指数，指定2×2行列式在每个充分大惰p均非零，除固定h₃乘积后属于Q×。其无条件v_p≥5，双原坏迫≥7，高anchor及工作项单位另付。全局每p对象仍不同，尚未控制它们的共同估价上界。
