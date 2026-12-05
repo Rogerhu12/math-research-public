@@ -133,10 +133,10 @@ def certify(cfg,out):
         previous=Y
         allv=[values([*Y,Bc],bb,True) for bb in good]
         lim=lambda z:max(absmax(a) for a in z)
-        err=max(( (alpha*h*si-si*co+1)**2+p**2).sqrt().upper() for co,si,p,pp,h in allv)
+        err=max((absmax(alpha*h*si-si*co+1)**2+absmax(p)**2).sqrt().upper() for co,si,p,pp,h in allv)
         eta=2*arb.pi()*err/(3*arb(3).sqrt())
         A=around(arb(0),eta);Bg=around(arb(1),eta)
-        assert Bg>0
+        if not Bg>0:raise ValueError('radial primitive enclosure '+str((jt,err,eta,Bg)))
         k=[];bvv=[];nvert=[];sd=[]
         for co,si,p,pp,h in allv:
             kval=(si*(si*co-pp)+2*p*p*co)/h**3
