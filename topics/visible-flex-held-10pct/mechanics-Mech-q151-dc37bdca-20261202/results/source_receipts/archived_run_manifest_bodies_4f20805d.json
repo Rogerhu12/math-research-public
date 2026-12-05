@@ -6493,6 +6493,14 @@
       "producer_script": "contact_H040_pressure_2435_source4096_4f20805d.py"
     },
     {
+      "path": "results/runs/47522775808/extension-1-contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return/run.json",
+      "bytes": 19302,
+      "sha256": "1032f22fbb675dcb0d716b82fbc91522c547be8d07280cfacd4d62a3b49fa537",
+      "git_blob": "067656a09dc517bfd8d86585c76014ab220f3ef2",
+      "source_commit": "9cdc1f9d6d52226682cb12bb070bce9dec05c9e9",
+      "producer_script": "contact_H060_soft_sync_H080_fixed_free_chronological_resume_4f20805d.py"
+    },
+    {
       "path": "results/runs/47522775808/extension-1-contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return/run.json",
       "bytes": 20741,
       "sha256": "d28fa3d1562780a76f7283e46456dc9762fb28b5d0bc32582ad7a68f905d861e",

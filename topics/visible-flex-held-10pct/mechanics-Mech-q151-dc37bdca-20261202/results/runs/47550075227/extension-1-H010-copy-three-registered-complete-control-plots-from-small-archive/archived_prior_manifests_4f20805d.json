@@ -1,0 +1,8 @@
+{
+  "source_commit": "9cdc1f9d6d52226682cb12bb070bce9dec05c9e9",
+  "retained_current_manifest": "results/runs/47550075227/extension-1-H010-copy-three-registered-complete-control-plots-from-small-archive/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 19302,
+  "tracked_directory_before_bytes": 197197745,
+  "registry_sha256": "f4265fd1dc9bc386b707b9b19313bff01a4a3596c5a0baf89f16f73d157ce85c"
+}
