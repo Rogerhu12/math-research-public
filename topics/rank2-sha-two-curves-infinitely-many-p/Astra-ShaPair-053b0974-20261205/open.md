@@ -391,3 +391,8 @@ R90裸Euler补篇排除未投影的n^{-r}方案越过ordinary首壳；fixed Gaus
 ### R97 四阶首壳的精确全局问题
 
 原八方向fourth ideal在local full generation ordinary处保两原乘积。惯处允许局部自由中心可跨壳，但同一global tuple的330个c须同时满足Σc_a∏logγ_i^a_i=−C_p，vC_p≥4和明确首位并不供应共同解。下一步在保原target的同一有限jet商中处理horizontal constant，逐项付kernel线的真实算术费用；不将dZ4视为原线上的代数线性算子。
+
+
+### R97 首壳常数现已精确检测signed阶
+
+Q(1)不再是未付的局部因子。每个大惰p首非零C恰在k=s，且价已精确。四阶在s=4时必须非零中心、s>4时可零中心；尚未证明任一类的moving-p频率，不可用s=4一支代替全doublebad反证。

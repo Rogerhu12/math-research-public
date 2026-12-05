@@ -88,7 +88,7 @@ Every finite-index subgroup of this compact Fuchsian lattice is non-elementary. 
 
 Suppose a nonzero finite-order algebraic linear differential operator from the original line into a fixed finite-rank algebraic bundle killed the above germ. On that finite algebraic cover choose local meromorphic algebraic frames and a point away from all singularities, at which one scalar component is a nonzero differential operator of its stated order. All continuations along loops on the cover would solve this same scalar homogeneous linear equation. Its space of local solutions is finite-dimensional (zero-dimensional for a nonzero operator of order zero). This contradicts the independent branches. In particular the local identity $dZ_4=Z_3\,d\log v$ cannot remove (5) by such a fixed algebraic operator on the original source line. The assertion leaves open constructions with extra period data in the domain, as well as nonlinear constructions.
 
-All shell statements above use the full R72 principal signed orders. The ordinary calculation uses R65's original annuli and usual local conditions. The joint local result decides neither the value of $C_p$ at the boundary $s_p=4$ nor the horizontal nonvanishing of $M_dM_e$.
+All shell statements above use the full R72 principal signed orders. The ordinary calculation uses R65's original annuli and usual local conditions. The local calculation here does not supply horizontal nonvanishing of $M_dM_e$. The separate [exact-shell supplement](R97-supplement-the-exact-first-nonzero-shell-value.md) now proves $C_{4,p}\ne0$ when $s_p=4$, and gives the first nonzero shell value for every signed order. No frequency of those orders is inferred.
 
 ## Provenance and independent review
 

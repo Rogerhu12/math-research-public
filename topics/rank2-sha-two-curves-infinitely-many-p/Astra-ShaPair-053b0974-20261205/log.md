@@ -405,3 +405,10 @@ literature定本fb3a37e053df8f4d8938cc8b3c63747cdcbd9383已root/global完整独�
 20:51公库partial clone及实际pull读5b8b8ada8113155eba5147569aa30b7652daaa28，root/topic blobs不变。私库depth2快照因活跃main祖先落出浅层而ff失败；随后filtered depth32+只读detach快照的实际pull成功，20:54确认为e8ea1ca32819d5369dda9a7e60a3a63313b946a9，私根blob不变。API读main从未称pull。
 
 R95兼容/边界、R96及R94首项已集中同步#85评论7445099004，交叉#84 7445101364、#86 7445101534。所有限制及新认领已注明。
+
+
+### 2026-12-05 21:01 UTC — 原首壳首次非零的精确signed阶
+
+original immutable draft11a4770d7d84b4f319e192330908f81c93ab0b1e经global全文独审。根实际读取R43原全measure1563136a、4ec5 R9 4ca59135、421b R33 dfa04941，核对double不是quadruple order、共同CM period、参考两个m!及实际C_dℓ单位。ordinary anchor不需Sha有限；校准扩到全部真实惰行与该ordinary行，取任一惰completion的极限证明Q(1)独立旧有限系统选择。R72(7)只用B_j单位与error趋0给精确价，下一级residue为−C_s。新结论仍不提供signed阶的moving-p上界。
+
+R97主文已native推a2077e3267cb97ce26d9224e174412ade4a74dbe；一次非快进后立即真实pull --rebase重试成功，末次读fd2d45bf1aab34670bd09f7f80257aa9cb80ea96（20:59），两公规则blob未变。

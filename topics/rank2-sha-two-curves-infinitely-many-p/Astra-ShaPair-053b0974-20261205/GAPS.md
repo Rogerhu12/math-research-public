@@ -271,3 +271,8 @@ fixed-k cover equidistribution只逐k使用，未假设同一有限cover容纳�
 ## R97 局部中心自由与全局固定初值
 
 四次joint image的ordinary条件是product Mellin阶≥4，不与doublebad冒称充要。惯s=4的Z4只水平解析，原Hodge还要除Φ0；中心修正已明确并且t=0整，但会随p变化。任同一k-tuple须满足原固定c的所有准确等式。有限个p有限精度CRT不能给无限p精确解；取导数或固定代数jet算子也不能免费杀水平constant，已由同一line无限monodromy证明。
+
+
+### R97 精确首非零阶不替代阶数上界
+
+普通锚仅用于消除同一旧有理因子在identity的零，并未先挑一个已成功锚。新C_s非零跟随原signed series首项本来非零；它精确定位边界，但没有迫s≤3或给任何usual成功p。所有s>4情形须保留；B_(p^ν)单位足够，未假设其有p进极限。

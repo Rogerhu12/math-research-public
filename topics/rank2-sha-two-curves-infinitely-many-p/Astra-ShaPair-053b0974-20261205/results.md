@@ -271,3 +271,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ## R97 — 两原乘积的真实四次像与首壳初值
 
 [完整证明](results/R97-the-original-fourth-difference-image-and-the-actual-shell-centres.md)。R65实际disc6半权线取八个similitude α_i，中心归一作用为γ_i而非γ_i²。ordinary full generation时真330列四次像恰原M137 M219∈T⁴（doublebad仅作充分前件）；完整annuli和零点质量保留。惯s_p≥4时C_p=Z4(X*)可能不零，但v_p C_p≥4，且C_p/p⁴模p恰原h_(p+1)/p³乘明确单位。允许非零中心可越第二壳，所有预定原框初值满足一条必要充分式Σc_a∏logγ_i^a_i=−C_p；t>0保4t损。共同全局c尚未构成或排除。另以无限独立monodromy branches排任何固定有限阶代数线性算子杀同一水平constant 1/Y0，不能将dZ4直接冒充原Hodge源。
+
+
+### R97 补篇 — 首个非零首壳值的精确位置及赋值
+
+[完整证明](results/R97-supplement-the-exact-first-nonzero-shell-value.md)。在一个固定ordinary split锚用原R43的ordF=2ordM和实际参考m!κ单位，证明R72共同旧因子Q(1)≠0；全部cross terms及有限代数校准保留，不要求锚处usual有限。对每个充分大惰p，s=(r137+r219)/2，原C_k在k<s全零，C_s非零且v(C_s)=s+½v(a137 a219)。下一Euler微分残数恰−C_s。故doublebad时s=4恰C4非零，s>4时C4=0；没有证明两类频率，也没有跨p principal供给。
