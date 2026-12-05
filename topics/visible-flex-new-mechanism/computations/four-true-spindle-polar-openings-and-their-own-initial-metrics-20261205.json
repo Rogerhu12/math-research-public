@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r939_enlarge_both_true_spherical_metric_polar_openings_and_refit_the_complete_spindle_to_its_new_induced_reference.py",
-  "source_git_blob": "9fd82d74a7a05d4590cff9ede989cfb69b02e3f7",
+  "source_git_blob": "b5bda86f21f07ab5b6e89e560cb50467456efcef",
   "dependency_blobs": {
     "scripts/r939_reconstruct_the_scalar_radius_at_every_material_point_about_three_distinct_spatial_centers_on_the_full_meridian_spindle.py": "b836f87426c99d325889acbb14451981ddcbc93e",
     "scripts/r939_solve_for_whole_reference_band_replacements_with_the_measured_twelve_spindle_worlds_and_one_frozen_metric.py": "9bfbf31f08beb2f4ee46d6e7d1c1b3e41b1e3054",
@@ -1371,5 +1371,6 @@
   ],
   "expanded_cells": 17,
   "expanded_angles": 12,
-  "expanded_steps": 2
+  "expanded_steps": 2,
+  "failed_before_first_world": 47549224323
 }
