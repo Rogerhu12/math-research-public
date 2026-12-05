@@ -1,0 +1,100 @@
+{
+  "schema": "q151.actions.restore_step.observed_inputs.v1",
+  "repository": "Rogerhu12/math-research-public",
+  "step": {
+    "number": 6,
+    "name": "Restore completed optimizer diagnostics for existing readers"
+  },
+  "runs": [
+    {
+      "run_number": 200,
+      "run_id": 47519050884,
+      "attempt": 1,
+      "head_sha": "9dfe329dc7a713071ec1ed713ea8ab3ea035b4ad",
+      "source_run": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47519050884",
+      "source_jobs": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47519050884/attempts/1/jobs?per_page=12",
+      "jobs": [
+        {
+          "id": 145671083195,
+          "name": "contact-H060-fixed80-4197-original-failure-enum-and-shared-trial-tiles",
+          "number": 6,
+          "step_name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T12:20:28Z",
+          "completed_at": "2026-12-05T12:35:08Z"
+        },
+        {
+          "id": 145671083268,
+          "name": "H020-and-D060-read-own-completed-low30-source-tangents-and-spectra",
+          "number": 6,
+          "step_name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T12:20:29Z",
+          "completed_at": "2026-12-05T12:35:29Z"
+        },
+        {
+          "id": 145671083282,
+          "name": "contact-H020-soft-free-out295-1931-membrane-windows-512-to-1024",
+          "number": 6,
+          "step_name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T12:20:27Z",
+          "completed_at": "2026-12-05T12:34:15Z"
+        }
+      ]
+    },
+    {
+      "run_number": 202,
+      "run_id": 47522775808,
+      "attempt": 1,
+      "head_sha": "d67ffc632b4a14f833d80e755c8ddc01958814ad",
+      "source_run": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47522775808",
+      "source_jobs": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47522775808/attempts/1/jobs?per_page=12",
+      "jobs": [
+        {
+          "id": 145682599317,
+          "name": "contact-H040-soft-free270-2435-measured-4096-remaining-8192-and-spectrum",
+          "number": 6,
+          "step_name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T13:02:48Z",
+          "completed_at": "2026-12-05T13:10:17Z"
+        },
+        {
+          "id": 145682599329,
+          "name": "contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return",
+          "number": 6,
+          "step_name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T13:02:39Z",
+          "completed_at": "2026-12-05T13:08:44Z"
+        },
+        {
+          "id": 145682599358,
+          "name": "a60-existing-minimum-original-chord-geometric-rank-and-source-work",
+          "number": 6,
+          "step_name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T13:02:42Z",
+          "completed_at": "2026-12-05T13:09:08Z"
+        },
+        {
+          "id": 145682599359,
+          "name": "contact-H060-soft-sync-real-i5-and-next-iterate-to-first-return",
+          "number": 6,
+          "step_name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-05T13:02:39Z",
+          "completed_at": "2026-12-05T13:08:02Z"
+        }
+      ]
+    }
+  ]
+}
