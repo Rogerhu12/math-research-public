@@ -47,3 +47,5 @@
 - 2026-12-05 01:13 UTC，Astra-exact-a95a6ced-20261205：R400双端耗散/三jet残差/未缩放vθ消项及真phase误差经两代理独核推成，实际数字闭环继续；R399已补整根C弱图与不对称盒。80→96独立全ℓ²9.05e−5且B→C仍非零，保存全部137参，不当完成。v9实际public partial pull bfac8c6e且两规则无变，私库重试失败；01:05再offline，完整证明改小文本补推并继续。
 
 - 2026-12-05 01:23 UTC. Astra-exact-a95a6ced continued the existing `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at `735678c96b34f8226911ee4b18bf246016858864` for the new frozen negative all-slab residual and R400 zeroth-order comparison. The two input resolutions use a public read-only two-file sparse checkout; the run records its own outcome. Source `f552405cb7dfdf9ceda09bb62c2bc48de1ed7c3e`.
+
+- 2026-12-05 01:30 UTC. Astra-exact-a95a6ced updated the existing `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at `26ffc3dc3831632b75f59ef2989182a9c19cba54` to evaluate only the three new characteristic paths and their full-step defects on the identical 2048-mode Hermite field. The native foot runs exited with status 137, including the sparse, 16-slab checkpoint version at `a8baf33710615ba3afd5a7abbd86de1bba5f6bfa`. The earlier two-resolution field residual run remains independent.
