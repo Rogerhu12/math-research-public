@@ -1,0 +1,41 @@
+{
+  "run": "47484218549",
+  "case": "contact-H020-soft-sync-out65-634-fine-pads-penalty128-to256-exact-weights",
+  "source_sha": "c1f5c5077c5cb6a1dbeb627e75f7c22077c9d932",
+  "job_id": 145563711319,
+  "receipt_path": "results/runs/47484218549/extension-1-contact-H020-soft-sync-out65-634-fine-pads-penalty128-to256-exact-weights/run.json",
+  "receipt_sha256": "640828aa11940f0788f4dbefeccb31841edacfd1f95fea3351866cbcd94cff95",
+  "artifact_id": 15920243646,
+  "zip_bytes": 5313568,
+  "zip_sha256": "d3c6e48b84512737f09e912abf27133c2136ac4918e67fb4bd27e6e025c07ced",
+  "producer_solver_step": "success",
+  "index_sha256": "fd282c69d7d6d5be9347b024c917b461cef69989cb2e6fba53b65affc5e745ed",
+  "source_geometry": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "registered_band_counts": {
+    "48x1536": 13,
+    "96x3072": 25
+  },
+  "registered_outputs": {
+    "penalty_summary.json": {
+      "bytes": 43223,
+      "sha256": "efcfb6a503e82c9f45239556b186d553e1b8f41e41e13f290e7df14b9e0d691f"
+    },
+    "field/terminal.json": {
+      "bytes": 25283,
+      "sha256": "9ef64ee1fe2d587ea9e2002f01d202b1e087c65313a8adabbab92c139367df65"
+    },
+    "field/spectrum.json": {
+      "bytes": 34750,
+      "sha256": "3863c3f718edf5305500d7399aabf47f7b188e6047ea6b29e0d8b28d8b93a038"
+    },
+    "captured_pad_weights/index.json": {
+      "bytes": 29429,
+      "sha256": "fd282c69d7d6d5be9347b024c917b461cef69989cb2e6fba53b65affc5e745ed"
+    }
+  }
+}
