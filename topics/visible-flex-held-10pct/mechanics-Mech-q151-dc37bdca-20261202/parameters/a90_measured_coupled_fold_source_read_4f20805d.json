@@ -1,0 +1,26 @@
+{
+  "run_id": 47494052375,
+  "job_id": 145593060905,
+  "attempt": 1,
+  "case": "a90-local-positive-wall-fold-from-linked-actual-well-and-saddle",
+  "source_commit": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+  "archive_id": 15927837771,
+  "archive_name": "q151-extension-47494052375-1-a90-local-positive-wall-fold-from-linked-actual-well-and-saddle",
+  "archive_bytes": 644509027,
+  "archive_sha256": "94fec7d357a4d4e0e3910b0ac3faa545bbc80e2681a77928268b3c4084b3e4a7",
+  "degree": 90,
+  "model_size": 3744,
+  "fixed_dimension": 3736,
+  "producer_entry": "scripts/fold_a90_connected_pair_actual_center_4f20805d.py",
+  "producer_sha256": "8de2c293f4703475dda7f252a8987bc07794e4f79477a9bd1a0a453f7b5e9dc2",
+  "producer_request": "parameters/fold_a90_connected_pair_actual_center_4f20805d.json",
+  "producer_request_sha256": "f7cbe3d12a3259c9fcdc203d72d5b8f2881d1f56b074af8a2162be95d6d382eb",
+  "archive_reader": "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+  "archive_reader_sha256": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+  "source_pair": [
+    "results/source_receipts/a90_h00218_connected_internal_well_saddle_and_barrier_4f20805d.json",
+    "45ef7f1a0f069014f92a1860809dcdf4049ddf13e07b957263c61a3617b6bb3e"
+  ],
+  "initial_G5_checkpoint": "c353bd50973e3feb46a5c84d8404fec91a18466c71dc5566e3169e38e36de295",
+  "original_pair_wall_mm": 0.00218
+}
