@@ -500,12 +500,28 @@ def main():
             clock=fol.Radius(parent,z['radius_knots']);clock.c[:]=z['reciprocal_coefficients']
             if str(z['previous_metric'])!=op['continued_conformal_clock']['sha256']:raise ValueError('Reference identity')
         active_reference=op['cone_definition']['sha256'];parent_definition=active_reference
+    raw_clock=clock;raw_reference=active_reference;starting_sigma=None
+    if 'accepted_common_conformal_reference' in op:
+        with load_npz(src,op['accepted_common_conformal_reference']) as record_metric:
+            if str(record_metric['previous_reference'])!=raw_reference:raise ValueError('Conformal reference chain changed')
+            sides=record_metric['hard_open_interval_sides']
+            knots=record_metric['spline_knots']
+            clock=radialfit.Metric(raw_clock,*sides,intervals=len(np.unique(knots))-1)
+            if not np.array_equal(clock.basis.t,knots):raise ValueError('Different conformal support knots')
+            clock.c[:]=record_metric['interior_coefficients']
+            starting_sigma=clock
+            clock.rk=np.unique(np.r_[raw_clock.rk,knots]);clock.L=raw_clock.L;clock.xh=raw_clock.xh
+            active_reference=op['accepted_common_conformal_reference']['sha256']
     sites=[];parents=[]
     for file in op['last_surfaces']:
         with load_npz(src,file) as f:
             if str(f['definition'])!=parent_definition:raise ValueError('Source chart identity')
             sites.append([f[key] for key in ('material_six','material_x_jet','material_u_jet','working_x','working_u')])
-            parents.append([float(abs(f['metric_eigenvalues']-1).max()),float(abs(f['principal_curvatures']).max())])
+            inherited=f['metric_eigenvalues']
+            if starting_sigma is not None:
+                sigma=starting_sigma.B(f['material_x_jet'][0])@starting_sigma.c
+                inherited=inherited*np.exp(-2*sigma)[:,None]
+            parents.append([float(abs(inherited-1).max()),float(abs(f['principal_curvatures']).max())])
     reference,ref_report,ref_values=registered_density(clock)
     ref_report['object']=write_obj('principal-fixed-conformal-density.npz',**ref_values)
     ref_report['selected_modulus_discrepancy']=abs(op['cone_modulus']-reference[0]);doc['reference_density']=ref_report
@@ -680,12 +696,19 @@ def main():
     # This new reference is evaluated separately; the two complete physical stages above kept their original metric.
     new_metric,new_report=radialfit.select(clock,ref_values,reference,capacities,original_material,
                                           (max(world.xh+.006,.115),.989),1/.36**2)
+    certified_metric=new_metric
+    if starting_sigma is not None:
+        if not np.array_equal(starting_sigma.basis.t,new_metric.basis.t):raise ValueError('The two conformal spline bases differ')
+        certified_metric=radialfit.Metric(raw_clock,*[new_metric.basis.t[0],new_metric.basis.t[-1]],intervals=len(np.unique(new_metric.basis.t))-1)
+        certified_metric.c[:]=starting_sigma.c+new_metric.c
+        new_report['increment_relative_to_metric']=active_reference
+        new_report['cumulative_reference_coefficient_max']=float(abs(certified_metric.c).max())
     with load_npz(src,op['parent_world']) as z:
         new_report['whole_reference_enclosure']=radialfit.enclose_selected_polar_reference(
-            new_metric,z['parameters'][:3],op.get('conformal_proof_depth',3))
+            certified_metric,z['parameters'][:3],op.get('conformal_proof_depth',3))
     new_report['definition']=write_obj('one-alternative-common-positive-radial-polar-metric.npz',
-        spline_knots=new_metric.basis.t,spline_degree=new_metric.basis.k,interior_coefficients=new_metric.c,
-        previous_reference=active_reference,hard_open_interval_sides=[max(world.xh+.006,.115),.989])
+        spline_knots=new_metric.basis.t,spline_degree=new_metric.basis.k,interior_coefficients=certified_metric.c,
+        previous_reference=raw_reference,hard_open_interval_sides=[max(world.xh+.006,.115),.989])
     doc['alternative_reference']=new_report
     record();emit('complete',dict(alternative_reference=new_report,stages=[dict(held=g['held'],fields=g['fields'],definition=g['definition'],
                                       accepted=sum(v['accepted'] is not None for v in g['iterations'])) for g in doc['stages']],
