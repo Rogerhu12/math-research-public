@@ -1,0 +1,53 @@
+{
+  "release_run": "47482461623",
+  "release_job": 145561747115,
+  "release_case": "contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete",
+  "artifact_id": 15925395636,
+  "archive_bytes": 58336,
+  "archive_sha256": "a34f9ab351846f548decb8433273e996f530ce8d98c00a02213a273771f8f745",
+  "waist_history_publication": "08f4c686e9bf0b2e955fad0d7d45224224f9736e",
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete//run.json",
+      "bytes": 4403,
+      "sha256": "3961472da9dc1a96909370e9e33e80c6a3fc437670a91487212304ad11032069",
+      "commit": "e5bb79cc8dc9a9a6edf5c3af4128ef204c9f9448"
+    },
+    "releases": {
+      "path": "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete//output/releases.json",
+      "bytes": 27943,
+      "sha256": "5ee5d8fa3520271ac197755ef30f1b41d188036082209a309572f659446de918",
+      "commit": "e5bb79cc8dc9a9a6edf5c3af4128ef204c9f9448"
+    },
+    "waist": {
+      "path": "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete//output/release_source/009-waist/progress.json",
+      "bytes": 41567,
+      "sha256": "f9e0ded3e9404e5542b5b735fca73f21fa5ef51a855799e107b4e47be1f4e737",
+      "commit": "e5bb79cc8dc9a9a6edf5c3af4128ef204c9f9448"
+    },
+    "polar": {
+      "path": "results/runs/47482461623/extension-1-contact-H080-soft-sync45-actual641-polar-from-progress-waist-complete//output/release_source/009-polar/progress.json",
+      "bytes": 53133,
+      "sha256": "2d270a9e53e57f3ac4f694ef945d63a792e53b2195e1cca38189d774e94f721c",
+      "commit": "e5bb79cc8dc9a9a6edf5c3af4128ef204c9f9448"
+    },
+    "old_plan": {
+      "path": "parameters/contact_H080_soft_sync45_from_actual634_two_releases_4f20805d.json",
+      "bytes": 3276,
+      "sha256": "6dab8459042c8341277a6d6af19b3568ec08b50e4452c72f2b1e9617f1cd75e8",
+      "commit": "ca29989738b9e3fe7947311ef2a5d3bc13634e9f"
+    },
+    "resume": {
+      "path": "parameters/contact_H080_sync45_resume_actual_641_polar_release_4f20805d.json",
+      "bytes": 2870,
+      "sha256": "fb5daf5eaa2ce26407729390afa5fd3c9fb243c8a5719c231861b7a19f3a31f4",
+      "commit": "ca29989738b9e3fe7947311ef2a5d3bc13634e9f"
+    },
+    "held": {
+      "path": "results/runs/47398254849/extension-1-contact-H080-soft-sync-actual-held45-from-final-measured-G5-state/output/field/terminal.json",
+      "bytes": 24136,
+      "sha256": "c173fc6d3b0a820bd8d0e1e6938c5dbf88cd6d3309d0956a48747c1162f15f46",
+      "commit": "2bd54d52f7f5a8f520e078731e31c283c33922c4"
+    }
+  }
+}
