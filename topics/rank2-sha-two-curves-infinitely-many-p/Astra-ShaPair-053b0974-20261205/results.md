@@ -336,3 +336,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R98 补篇 — 真ordinary全盘解析恰原整Mellin除法
 
 [完整证明](results/R98-supplement-the-full-ordinary-disk-and-marked-mellin-divisibility.md)。任大普通p，不需marker/joint/t条件，原V_j全ST开盘解析⇔所有实际Wχ的distinguished多项式整除Eχ,j M137χM219χ⇔完整原V有界整measure。以局部解析test的Mahler系数指数衰减，先构真analytic Mellin，逐重根除法后才得bounded；全annuli及mass0消原点。实际D≤D时跨p^-1/(4Dp)已够，D48门槛只给真degree≤48者。hidden χ及所有ξ^(p^t)=1的primitive shell给原乘积至少3重；marker inert时这些测试充分，split仍保额外根。
+
+
+## R99 — 两原principal商卷积的固定Gaussian字母集
+
+[完整证明](results/R99-a-fixed-gaussian-alphabet-for-the-original-principal-cross-correlation.md)。V_j,c=Σ_unit a m137,a,j m219,ca,j是真unit商y/x推前，其principal Mellin恰M137((1+T)^−1−1)M219(T)。无Sha前件，所有大split p、全j及unit c，真完整迹U_j=C0Σ_all B137,a B219,ca满足U_j/barπ^j∈同一固定有限Z[i]集合。完整证明保不同D_d的两generator：两元Weyl chirp构固定covolume的integral Gaussian Hermitian格；finite theta Heisenberg intertwining给N(U_j)/p^j有限种；LT trace different及任意lift capture迫barπ取向。原units式C0barπ^j V=W_j−εbarπ^−1 W_(j−1)及exact树ΣW_child=(barπ+επ)W_parent−εW_grandparent，首层sum0。有限alphabet不等于finite-state，尚未迫principal阶<4。

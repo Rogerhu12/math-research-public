@@ -37,9 +37,9 @@
 
 - R93：预选固定pure-wild锚，原CM residue及旧det修正U证两行独立；CM高度和五点p进插值给individual log秩二。相同2n行在J≤(ℓ+4)n+C满秩。首壳两行共用m维空间，未给principal完整和非零。
 
-- R95：同一十个δ_iδ_j的physical像格log index O(H^(5/4))，保wild/S；full generation ordinary处检测usual∞。已构兼容k-tuple，G处整、各arch完整Schwarz盘全纯，prefix den同阶。任H原像最小能量及两行Gram λ_min→∞；兼容tuple额外仅O(1/H)。缺bad给出的边界上界/代数乘积公式，固定arch缩放O(H²)仍在。
+- R95同一十列physical像格及兼容global tuple的prefix den O(H^(5/4))，保wild/S及完整arch盘。原最小能量、两行Gram λ_min→∞但无速率；兼容仅O(1/H)额外。未付边界上界及固定arch O(H²)。
 
-- R96在R81进程加311独立负号，TYZ两个真Rédei rank与原old/split新p toric test给两负母quadratic分量非零。实际点degree有界、formal log估值O(p²)，任固定m方向的原H-jet共同integer denominator有logD_H≳(2^(-7-m)/3)HlogH。此为nonprincipal实际target费用，不是usual成功p。
+- R96原两负母quadratic分量NV给任固定m方向真H-jet den≳(2^(-7-m)/3)HlogH，保原test。此nonprincipal费用不是usual成功p。
 
 - R97：同一正乘积八方向四次像保ordinary乘积T⁴与全annuli；惯初值恰Σc_a(logγ)^a=−C4。Q(1)、首非零C_s、signed首项平方均精确，未给moving阶界。固定一线商付½HlogH；八角能量与joint格O(H^(9/8))保2^-14真target下界。fixed scalar的marker-split determinant非单列费用；原母数gQ/gcd(U,gQ)、native单列max、deep principal U-unit已付。八方向素K measure真支持ℓ²，整体index不当单列credit；L(Y0K)消常数后仍有全惯首Newton图费用。
 
@@ -49,19 +49,21 @@
 
 - R98全χ原W均μ=0，principal λ∈[4,48]（wild乘p^t）；异常角数界不供应principal NV。任大ordinary原V全ST盘解析⇔全χ真W整除E·M137M219⇔全annuli整measure。实际D≤48可用p^-1/(192p)门槛；hidden深wild根须原乘积≥3重，marker-split另有根。
 
+- R99新原principal对象：两原单位商卷积V_j,c对应M137(ιT)M219(T)。无条件全大split p/全j/c，完整trace U_j/barπ^j取同一固定有限Gaussian集。二元integral Hermitian格、finite Heisenberg intertwiner、LT trace capture全证；exact树ΣW_child=(barπ+επ)W_j−εW_(j−1)，首层sum0。还须排除原product阶≥4；有限alphabet不当finite-state。
+
 ## 当前路线与未付处
 
 R64原single/double支持及R86–94给固定p的usual有限双向判据；需无穷moving p排除两原principal M′同时消失。共同AP上的1244U_q全角张量、完整负母principal及trace-zero X都是原接口，尚无独立水平非零下界。
 
-R93已付两原同一minor的线性列窗；R95已付真实十列全位index及兼容k系数整/复全盘tuple。继续原边界能量和净算术预算。R96给真实nonprincipal HlogH费用，不能删掉该支或把它移成principal。全部wild、nongenerating、Esplit及固定arch坐标费用保留。
+当前优先研究R99实际principal固定alphabet树及高阶wild primitive；原Hankel/Padé预算仍保wild、nongenerator、marker-split与固定arch费用，已证nonprincipal下界不移作principal。
 
 #85/#84/#86同步及提交号见[协调记录](notes/coordination-backlog-20261205-1902.md)。较早路线和已排除的桥均保存在结果/open/GAPS，不重做。
 
 ## 实际同步与规则
 
-22:10公私partial clone真pull成功；22:18磁盘满后只复制本会public clone至内存卷，22:19真实pull/rebase及push恢复，读75a8dada；三规则blob未变。API不称pull。
+22:10公私partial clone真pull；22:29公库non-FF循环真pull/rebase五次后推送成功，末读dce4e565。三规则blob未变。R99首次原生校验遇环境重置；API恢复后核对保存，不称新pull。
 
-- public_read_commit: dce4e56551b86fad6330e8eb987427ee35639a37
+- public_read_commit: 8b59e5ab6b625f4a11c24f0ffa8aa427e4202ca8
 - private_read_commit: 99491433ae3fa2b0fdcfa5d2a5e7a21e24ef5159
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

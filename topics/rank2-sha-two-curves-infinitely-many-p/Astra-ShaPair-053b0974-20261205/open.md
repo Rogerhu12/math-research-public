@@ -456,3 +456,8 @@ V_j已经有有限cover非代数性和原ordinary3/惯4判据；eligible/t0的su
 ### R98 ordinary解析与整除已完全比较
 
 无需再补全ST解析到bounded measure的缺桥；原所有χ、nonunit annuli和深wild根已付。剩余为如何让一个固定global对象在全部地方满足这些真实除法，或直接迫原principal首导数在无穷p非零。原principal低degree界不计算其分子，local联合像也不是固定一个全局scalar的全角色好性。
+
+
+## O99：原principal固定alphabet树的剩余命题
+
+R99已给两原signed rows的同一商卷积及固定跨p、跨j的Gaussian alphabet，exact Hecke树和全部annuli均付。需从这张**实际**树取得排除无穷p上product原阶≥4的新限制；不能将finite alphabet当finite automaton、不能用任意满足树递推的代替分布。候选下一对象是保原符号的高阶wild累计primitive或相同finite Heisenberg模型的周期结构。
