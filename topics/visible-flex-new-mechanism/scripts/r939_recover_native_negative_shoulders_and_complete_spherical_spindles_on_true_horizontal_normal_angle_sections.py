@@ -145,7 +145,7 @@ class Sections:
 
     def chart(self,x,u):
         # Interior maps agree with the originally registered shoulder and spherical disk on open collars.
-        L=self.hi-self.lo+.08
+        L=1.18  # Same original radial arclength scale on both hard collars at every time.
         dl,lp,_=stopped(x,.014);dr,rp,_=stopped(1-x,.014)
         l=dl;r=1-dr
         w=(x-l)/(r-l);wp=(1-lp-w*(rp-lp))/(r-l)
