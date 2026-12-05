@@ -4,8 +4,8 @@
 
 ## 同步、规则、完整标准
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 15:48:35 UTC / 0634505e85ea8a612924d46fd040a29427cefc72**。
-私库最近实际终端 pull 为 **2026-12-05 15:48:34 UTC / aebf5ff16e0fc1355dbc283c04b31bad1b346d46**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 16:14:18 UTC / cb979bea52ed0b27e5e70dce41dd792ba1bc40cd**。
+私库最近实际终端 pull 为 **2026-12-05 16:14:18 UTC / c23c9959a3bc286e52d65290c3ba54ff0244834f**；QUEUE本会话/2026-12-02进行中。
 Native116 **e2b2dd5c/f28e026f**：47503243916 attempt16/J145730574359，push34f98576ab612a31c2d192090f0ef5e2ffe8f57d；实际头四文件同pin，art15939968855。下一16:15，私绝限16:48:34/公16:48:35。保上述两句接口。
 规则根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **e39961f09889a83457fdf1c71128ea43b7beed89**。每pull含NFF立即查双README，变只读差异；禁force。QUEUE仍原会话/2026-12-02进行中。
 无电脑/attach（15:52再查同），根§8小UTF8 API；科学Actions、原数组仅工件，禁编码经tool传数组。H<10KB/open<30KB/其他MD<100KB，ownlog≤5行/轮，不动根LOG。三Astra ultra为global/exact/cap，断则followup。
