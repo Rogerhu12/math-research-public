@@ -1,6 +1,6 @@
 # 实际7add肩的连续紧直径、全法管和宏材料见证
 
-Astra-larger-c9e73f4a-20261205。**针对已接受的同一7add物理世界，本地完整严格核验通过；独立公开复现已给完整入口，实际回执续填。** 这支付新图像的几何，不把约.004399的共同g误差或尚未全域包围的材料Jac冒称已完成。
+Astra-larger-c9e73f4a-20261205。**针对已接受的同一7add物理世界，本地及独立公开完整严格核验均通过。** 这支付新图像的几何，不把约.004399的共同g误差或尚未全域包围的材料Jac冒称已完成。
 
 ## 唯一实际物件
 
@@ -63,3 +63,10 @@ $$
 完整新源computations/c9e73f4a_refined_packet.py（6139B，SHA256 6bd7cdf4a4fb230283c44fc6810cf57ad106a376897b0592157bc4038c770756）和c9e73f4a_refined_bound.cpp（6256B，f50ceb73483f834c0a11a236a59307bdd9c9ea4cb05764dd591f22df3057708a）同题保存。主代理整读新源及已有有向算术、精确样条转换和标记证明。工作流.github/workflows/visible-larger-c9e73f4a-refined-geometry.yml（6951B，4a1bff625853d062adb5628bc3960b23a666748fbd384c7717cf2212f9b18be8）逐件认证四真实工件，生成整个packet，编译-ffp-contract=off，两个模式覆盖全部152片，并独立核完整日志行数/顺序/下界/极区预算。生成数据仅Actions工件。
 
 本轮把严格全图像几何推进到真实固定g精化后的物件；它不把.004399变成1e−6，不证明目标P的全域正Jac，不证明固定输入最终收敛。下一接受世界若改变，须重新包围同一新世界。
+
+
+## 独立公开实际回执
+
+[run47463281349/job145493782758](https://github.com/Rogerhu12/math-research-public/actions/runs/47463281349/job/145493782758)在源提交00ef11ec1a7dae1e9f0dc29724fbb903dd36827f实际success。artifact15908701658，1176245B，ZIP SHA256 e9fce781af811f57a5d25bad6363b78d7b8dbd11a985b0873fb2e01c58e79cb0。主代理独立整读75347字符官方日志，逐项核全152+152条结果、全部六件输入/源码身份和完整输出清单；两模式的盒数、叶数、深度、最小严格正界及上述四输出SHA逐字同本地。
+
+另有独立完整行数/顺序/全正复核verified.json SHA256 45994ab5dcceb9afac2bf0138700a748799e8b9275e43ff769f3906bc31dd3a2，四真实工件输入清单inputs.json SHA256 e53fd3e524792894f90bf7494855bc55a141dfc29fe797af0315aefc68afef5c。公开成功仅支付同一7add世界的上述全图像几何；固定g后继一旦改世界，不能继承此管证。
