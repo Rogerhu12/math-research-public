@@ -154,3 +154,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1166 后的原门
 
 [负权相邻权二形式及真实剩余通常 Selmer 群的反射](results/R1166-negative-neighbour-selmer.md) 已登记。必须在无穷多个不同 p 上控制这个指定相邻素位的实际 Sha 阶或找到它的原生 Heegner 剩余 primitive；逐 p 已知其整个邻群有限，以及换深野字符后的解析秩一，均不给原指定 p-除性界。
+
+
+## R1167 后的原门
+
+[原始截面的十六个 coherent 轨与固定代数求积](results/R1167-sixteen-coherent-orbits-and-the-original-algebraic-quadrature.md) 已登记。新的固定四项转置需在原 principal 中央赋值或两临界坏素位的逐项比值上提供算术增益。轨数、非挠性、独立源与严格但有限的 archimedean 改进，均未越过原无限素数门。

@@ -78,3 +78,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-05 21:29:51 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1166 指定 Teichmüller 邻支在密度一的分裂素数上解析秩一，通常 Sha 有限；原曲与该邻曲的真实剩余普通局部条件相反，Poitou–Tate 给 s′∈{s,s+2}。邻群的指定素位 Sha[p] 维数至多一即可强迫原 usual Sha[p∞]=0。 根逐项核过真实残余同构、p 外惯性、p 处 de Rham 条件、无异常 Frobenius 及自对偶局部平面；已直接读 Skinner 2020 引言所述一般正向 Gross–Zagier–Kolyvagin–Logachev 定理和 Mazur–Rubin 2007 的局部对偶框架。没有把后来用于逆向定理的半稳定假设混入正向输入。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-05 21:31:05 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1167 原 S 的 Hermitian 投影由恰十六个点核给出；其中十二点非挠，真正四项代数求积精确恢复原源。按这些实际频率的密度得严格 Gaussian 预算改进，但完整高度预算的净常数仍为正。 根已完整审读 R348 的真实源投影与 R297 的有限 Heisenberg 正规性；手核四个 catalecticant、五次多项式求积矩、坏素位五处的分歧非挠证明及 packing/Fock 常数。未新增数学计算。 主目标仍未完成，继续原指定门。
