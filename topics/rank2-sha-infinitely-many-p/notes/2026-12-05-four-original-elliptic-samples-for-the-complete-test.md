@@ -70,3 +70,31 @@ $$
  v_p(b_{lh})\ge 5-l\quad(1\le l\le4).
 $$
 In particular, $v_p(b_{4h})<1$ alone suffices for finiteness of the whole usual primary group. Establishing this inequality at infinitely many split primes would suffice for the original question.
+
+## A fixed rational sequence retaining the same threshold
+
+There is also a fixed rational sequence, with no choice of a CM prime in its definition, that retains (1). Put
+$$
+\gamma_n=3[w^{6n}]z(w),\qquad P=6n+1,\qquad
+d_n=\sum_{l=1}^4 P^{l-1}\gamma_n^{\,4-l}C_l(P)b_{ln}
+\quad(n\ge1).
+$$
+Then at every sufficiently large good split prime $p=6h+1$,
+$$
+v_p(\kappa_p)<4\quad\Longleftrightarrow\quad v_p(d_h)<4.
+\tag{4}
+$$
+This statement does not provide a small denominator bound for $d_n$.
+
+To check the normalization, the equation of the curve gives $Dt=1-3z$. Thus $\gamma_h=-p[w^p]t(w)$. Let $w_p=[t^p]w(t)$ and $c_p=[w^p]t(w)$. The invariant differential is integral, so all coefficients of $w(t)$ below degree $p$ are integral and $v_p(w_p)\ge-1$. Formal inversion gives $c_p+w_p\in\mathbb Z_p$, with the same integrality below degree $p$. The chosen $[\pi]$ reduces to Frobenius, so $[\pi](t)\equiv t^p\bmod\pi$. In the identity $[\pi](t)=t(\pi w(t))$, its degree-$p$ coefficient is $\pi w_p$ modulo $\pi$: all intermediate inverse coefficients use only the integral lower coefficients and contain at least $\pi^2$, while $c_p\pi^p$ is also divisible by $\pi$. Hence
+$$
+\pi w_p\equiv1\pmod\pi,\qquad
+\gamma_h=-pc_p\equiv pw_p\equiv\bar\pi\pmod p.
+$$
+In particular $\gamma_h$ is a $p$-adic unit. Set $\pi'=p/\gamma_h$, so $\pi'/\pi=\bar\pi/\gamma_h\in1+p\mathbb Z_p$.
+
+Use the same $s=3$ or $4$ as in the finite-difference proof. Each $\pi^{l-1}C_l(p)b_{lh}$ has valuation at least $s-1$. Replacing $\pi$ by $\pi'$ therefore changes their sum only by an element of $p^s$. Its value before replacement is the left side of (3), while after replacement it is $d_h/\gamma_h^3$. When $s=3$ both sums have valuation two; when $s=4$ they have the same image modulo $p^4$. Multiplication by the unit $\gamma_h^3$ proves (4).
+
+The [actual denominator calculation](2026-12-05-factorial-denominators-of-the-combined-four-mode-source.md) proves
+$\log\operatorname{LCD}(d_1,\ldots,d_J)\ge(12-o(1))J\log J$.
+Thus elimination of the moving scalar has a real arithmetic cost for this particular representative. A determinant could have further cancellation, which is a separate question.
