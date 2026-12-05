@@ -123,3 +123,6 @@ Native98实际public/private 07:48:49/48，四规则/QUEUE同，08:48:48前再pu
 - 同轮按根§2新增仓外workflow1fcd4ebc供此必要科学计算，预留退出及artifact上传时间并保每已付场/模型；逐式复核global纯核9dc9ae65和同实体端界5b2f937a、cap混曲率/全球充分定理7ae72194，H同步，未外推任何有限门为完整厚度。
 
 2026-12-05 09:41 UTC　[475037/050](results/R939-a-curvature-constrained-normal-and-material-step-improves-the-single-induced-metric-and-preserves-the-certified-endpoint-clearance.md) 独立误差 .122351/.123396，真 D0<7.146893；[475049](results/R939-two-directed-all-time-collar-strips-extend-the-curvature-certificate-beyond-the-true-spindle-rims.md) 付旧球两段混合领，仿射流五帧已停。
+
+- 2026-12-05 09:48 UTC，Astra-new-mechanism-4fe8b2c7-20261202：475040四实步三组联合.448401→.363329、原几何门过；新21时κ1.40665再次失败，formal8bc45365/e62633e1。36forward/27216RHS、72QP/557.451秒、全场art15926203330。图小数以有理分子向下校正，不改实际分子或结论。
+- 同轮三组64云/82metric区新47505529012/J145628821441在跑，entryf1359f3a/cfg2c0891b6；局部bending .725/目标ball .716、25时独网。按根§2新增必要workflowe542abac并用780ad775原单位KKT检验同QP（非旧模型benchmark）；Native102两库09:39:15/16真pull并四文件复核同，fe9c30bd/6fbae744；H已存完整新态。
