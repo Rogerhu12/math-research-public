@@ -281,3 +281,5 @@
 - [Horizontal level inclination, signed planar curvature and the complete admissible radial curvature interval on nonconvex sections.](results/R939-the-inclination-and-planar-curvature-of-every-horizontal-section-give-the-complete-admissible-interval-for-the-next-normal-turn.md)
 
 - [Five complete bounded-turn worlds close both true rims and reduce the sampled curvature and ball defects at all four positive times.](notes/2026-12-05-47488122658-bounded-physical-turns-close-all-five-moving-rims-and-substantially-reduce-four-curvature-and-rolling-ball-defects.md)
+
+- [A complete moving family with two true horizontal convex rims, uniform support above .36, and a global signed-normal criterion.](results/R939-five-moving-analytic-waists-admit-a-closed-family-with-two-constant-height-convex-rims-and-certified-horizontal-support-through-the-whole-bridge.md)
