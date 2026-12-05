@@ -99,7 +99,7 @@ def gap(U,L):
     scale=np.divide(L,U,out=np.zeros_like(L),where=U>0)
     i=np.unravel_index(np.argmax(scale),scale.shape)
     q=scale[i]**2
-    return dict(relative_error=float((q-1)/(q+1)),indices=list(map(int,i)),upper=float(U[i]),lower=float(L[i]))
+    return dict(relative_error=float((q-1)/(q+1)),indices=list(map(int,i)),upper=float(U[i]) if np.isfinite(U[i]) else None,lower=float(L[i]))
 
 
 def ball_and_curvature(W,hard,r):
