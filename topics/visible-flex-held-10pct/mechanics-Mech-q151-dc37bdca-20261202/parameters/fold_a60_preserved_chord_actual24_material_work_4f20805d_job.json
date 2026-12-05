@@ -1,0 +1,18 @@
+{
+  "name": "fold-a60-measured-chord-preserved-with-24-fixed-material-tests",
+  "script": "fold_a60_exact_field_common_material_work_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/fold_a60_preserved_chord_actual24_material_work_4f20805d.json",
+    "--plan-sha",
+    "37b81e326c3719193fec7c02516ef7d45d68d70abc1dd59e43fcf7e0ae48d09b",
+    "--minutes",
+    "267"
+  ]
+}

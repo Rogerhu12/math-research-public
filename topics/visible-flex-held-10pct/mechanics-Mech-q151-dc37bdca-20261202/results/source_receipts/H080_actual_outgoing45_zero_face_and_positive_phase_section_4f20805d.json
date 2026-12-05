@@ -1,0 +1,225 @@
+{
+  "schema": "q151-H080-outgoing45-measured-boundary-receipt-v1",
+  "source": {
+    "run": 47398014025,
+    "job": 145268681037,
+    "case": "H080-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
+    "source_commit": "8dc5ec215b9ac143c56f1e433ee298979b56e26b",
+    "public_results_commit": "290330c73d26b8fbf7181b751717a9114d48ed8d",
+    "artifact": {
+      "id": 15902472850,
+      "bytes": 645461703,
+      "sha256": "67c0a484e1451ee6eb6c25686dc4d0df37c00aa77a8e1524ccbb5b4b0896a314"
+    },
+    "run_document": {
+      "bytes": 92312,
+      "sha256": "a13e07f5dba38bf71c1b969d2cb1494678624aad6d25a58ac5dcd84cb4d2a042"
+    },
+    "event_document": {
+      "bytes": 21926,
+      "sha256": "32ab536da4a12c93b868cc8ea7ed51db3edd1344a8dfc6b2a53b48d50c654130"
+    }
+  },
+  "thickness_mm": 0.8,
+  "angle_deg": 45,
+  "body": "H150",
+  "original_material_dictionary": "canonical_F5",
+  "original_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "accepted_40_degree_parent": {
+    "degree": 40,
+    "document_sha256": "cbc25205f775d6c5b4c09d0ee179489f9d440c06ff72c5184622f6d7b00b2bdb",
+    "field": {
+      "iteration": 45,
+      "member": "points/cycle_008/states/e630b753d2ec16814b3f0170509269f6db65910d66576d59b3052048a1fdae40.npz",
+      "npz_sha256": "1a816cf3c0fbd01e1e16f43c715a62ce9a472b8e603e1a2d81a6b627d3c07737",
+      "x_sha256": "e630b753d2ec16814b3f0170509269f6db65910d66576d59b3052048a1fdae40"
+    },
+    "index": 8,
+    "node_contract": "482c03a47d1c8c50a45761879471bc7c9ccd67f571079d5584f047a5097295bf"
+  },
+  "incoming_stopped_45_degree_field": {
+    "iteration": 18,
+    "member": "points/cycle_009/states/965a07ee32c0274a11dc06a3f0916bd6c8c66157627e6c049859f7f94ae6bf99.npz",
+    "npz_sha256": "9db30da22dd667e9bcbc505001fba92fff902ca057634ac71ecd1cab9f536baf",
+    "x_sha256": "965a07ee32c0274a11dc06a3f0916bd6c8c66157627e6c049859f7f94ae6bf99"
+  },
+  "corrected_field": {
+    "path": "event/states/186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c.npz",
+    "bytes": 24102,
+    "npy_raw_payload_sha256": {
+      "contract.npy": "0b0ec351c1538d5965b0a051d9cef4c4869ecb2ca0485676e4526435019228db",
+      "iteration.npy": "9d4ac218fb54041e3a70a8e14db1ea1af9f570f4842b4702ef9323f1ad8f0ec4",
+      "x.npy": "186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c"
+    },
+    "sha256": "f75d648fab2b42ebb9f378416d0ea0dd78bb68c8e23d04eb9679f7b70e8ce2f3",
+    "x_sha256": "186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c",
+    "iteration": 32
+  },
+  "original_witness": {
+    "path": "event/states/186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c-witness.npz",
+    "bytes": 10221,
+    "npy_raw_payload_sha256": {
+      "cs.npy": "2ef94ca92d103b85712850f2b19f0401f0902b80467d8fd02b16203981ba409b",
+      "jets.npy": "ee10f8b9a1071a6a7555956814c1b0cbd6dc15668eb705ff8ce03c6af4605be4",
+      "pose.npy": "09a5ed827202fcf4193de44be57dfe05074c6b2319d8260e31180d12c0543e4f"
+    },
+    "sha256": "81c3bfa5aff5282ba75749a7b34c8f0985ab176ce317decf014d909d9c6235d1"
+  },
+  "history_contract": "e0fe20533252fada1581c16f4fd782f67ef5041acc7f58a02b5a01854b0bb9cc",
+  "event_contract": "48314f836cfae942c7aea5e40c8805cf1c053b8869f36c368457d89e111aa64e",
+  "source_levels": {
+    "G3": {
+      "C_mm": -2.83405335436261e-16,
+      "S_mm": -1.0658141036401503e-14,
+      "minimum_area_ratio": 0.9990664112333774,
+      "pose_error": 1.7222416254874148e-13,
+      "total_J": 0.10190779187951132,
+      "membrane_J": 0.0039079830364081285,
+      "bending_J": 0.09799980884310319,
+      "mid_peak": 0.0013044474663439906,
+      "exterior_peak": 0.006932479426724828,
+      "interior_peak": 0.006016880033345575,
+      "surface_peak": 0.006932479426724828,
+      "torque_Nm": -1.1567703706301521e-17,
+      "phase_S_reaction_N": 20.40847107342797,
+      "fixed_pose_and_CS_projected_inf": 0.0000015546860214112452,
+      "fixed_pose_and_CS_projected_l2": 0.00000708149151883793,
+      "radial": {
+        "fixed_CS_component_l2": 0.000007081491519619275,
+        "mm_per_natural_unit": 0.5697891170854779,
+        "normalized_radial_derivative": 9.482364744407802e-7,
+        "phase_projected_KKT_inf": 0.0000015546840773958868,
+        "positive_radial_is_feasible": true,
+        "radial_force_N": 0.0000016641884620245019,
+        "retained_normalized_radial_derivative": 8.611623356479664e-7,
+        "retained_radial_force_N": 0.000001639715255160792
+      },
+      "gradient": {
+        "path": "event/forces/G3/186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c/G3_force.npz",
+        "bytes": 23090,
+        "npy_raw_payload_sha256": {
+          "g.npy": "6a823e1e6d4b6b836dd2c2c2e4eb12139f0c5359d72ad539db2435511b0d2f96"
+        },
+        "sha256": "0ddd4e986ebd0438fad00c57f189097d2254f26cf3a1728e1d74f21206bb3e96",
+        "payload_sha256": "6a823e1e6d4b6b836dd2c2c2e4eb12139f0c5359d72ad539db2435511b0d2f96"
+      },
+      "tangent": {
+        "source": {
+          "path": "tangents/G3/tangent.json",
+          "bytes": 5067,
+          "sha256": "16dab38be5b7422398c132ebad20e828018c6f7a243e0d42e293cd60ec349f6d"
+        },
+        "fixed_S_dimension": 3002,
+        "source_blocks": 328,
+        "lambda_min": 0.016979835649866094,
+        "lowest_eigenpair_relative_residual": 8.884898559901164e-12,
+        "HVP_relative": 3.952528818345219e-13,
+        "unresolved_count": 0,
+        "negative_count": 0,
+        "measured_released_C": {
+          "estimated_minimum_positive_C_mm": 0,
+          "face_projection_l2": 0.000007081491519619275,
+          "fixed_face_residual_force_allowance_N": 0.00008130932896060294,
+          "linearized_force_and_quadratic_estimates": true,
+          "local_quadratic_energy_change_J": 0,
+          "relaxed_force_N": 1.3497536419556538e-13,
+          "relaxed_stiffness_N_per_mm": 2.354961751320855,
+          "section_solve_residual": 1.1846349894129257e-10,
+          "unrelaxed_force_N": 0.000001664188462036087
+        }
+      }
+    },
+    "G5": {
+      "C_mm": -2.83405335436261e-16,
+      "S_mm": -1.0658141036401503e-14,
+      "minimum_area_ratio": 0.9990664008553628,
+      "pose_error": 1.7222416254874148e-13,
+      "total_J": 0.1019077919423415,
+      "membrane_J": 0.003907983037423309,
+      "bending_J": 0.09799980890491819,
+      "mid_peak": 0.0013044883686680944,
+      "exterior_peak": 0.006932521098512622,
+      "interior_peak": 0.006018437628936222,
+      "surface_peak": 0.006932521098512622,
+      "torque_Nm": -1.1567703716614736e-17,
+      "phase_S_reaction_N": 20.40847109162351,
+      "fixed_pose_and_CS_projected_inf": 0.000001554686045955417,
+      "fixed_pose_and_CS_projected_l2": 0.000007082644001688575,
+      "radial": {
+        "fixed_CS_component_l2": 0.000007082644003020265,
+        "mm_per_natural_unit": 0.5697891170854779,
+        "normalized_radial_derivative": 9.482364792808616e-7,
+        "phase_projected_KKT_inf": 0.0000015546846982103391,
+        "positive_radial_is_feasible": true,
+        "radial_force_N": 0.0000016641884705190154,
+        "retained_normalized_radial_derivative": 8.611623454543582e-7,
+        "retained_radial_force_N": 0.00000163971527383287
+      },
+      "gradient": {
+        "path": "event/forces/G5/186730be14b468e2c9f82f731c8bda052bd068c78c5fd76d60643300ddbfc10c/G5_force.npz",
+        "bytes": 23137,
+        "npy_raw_payload_sha256": {
+          "g.npy": "ffbfcc588f54a8a84f6353dc5bf742d29761554a1053716ebb525c9f6505495e"
+        },
+        "sha256": "84b46cb86f16af75bdf33951b3e532a51ee2842d1464520c5f2062a0846ac28f",
+        "payload_sha256": "ffbfcc588f54a8a84f6353dc5bf742d29761554a1053716ebb525c9f6505495e"
+      },
+      "tangent": {
+        "source": {
+          "path": "tangents/G5/tangent.json",
+          "bytes": 5094,
+          "sha256": "71436cbfefe3d85de3fbc8f11858dc9c91563c766e975c249ab46da34b1761ff"
+        },
+        "fixed_S_dimension": 3002,
+        "source_blocks": 556,
+        "lambda_min": 0.01697983565170964,
+        "lowest_eigenpair_relative_residual": 8.704777206473124e-12,
+        "HVP_relative": 4.129420418738749e-13,
+        "unresolved_count": 0,
+        "negative_count": 0,
+        "measured_released_C": {
+          "estimated_minimum_positive_C_mm": 0,
+          "face_projection_l2": 0.0000070826440042873675,
+          "fixed_face_residual_force_allowance_N": 0.00008132256173139307,
+          "linearized_force_and_quadratic_estimates": true,
+          "local_quadratic_energy_change_J": 0,
+          "relaxed_force_N": 1.2659318036278413e-13,
+          "relaxed_stiffness_N_per_mm": 2.354961751576261,
+          "section_solve_residual": 8.38271685237079e-11,
+          "unrelaxed_force_N": 0.0000016641884704876597
+        }
+      }
+    }
+  },
+  "phase_and_fixed_CS_G3_to_G5_relative_to_G5": {
+    "fixed": {
+      "C_reaction_N": 5.022290087542164e-9,
+      "bending_J": 6.307665112393626e-10,
+      "maximum_surface_abs": 0.000006011058199713282,
+      "membrane_J": 2.597708633175006e-10,
+      "quadrature_exterior_abs": 0.000006011058199713282,
+      "quadrature_interior_abs": 0.00025880397649357117,
+      "quadrature_mid_abs": 0.00003135506999240735,
+      "total_J": 6.165394267060329e-10
+    },
+    "phase": {
+      "C_mm": 0,
+      "S_constraint_reaction_N": 8.915679776209394e-10,
+      "bending_J": 6.307665112393626e-10,
+      "maximum_surface_abs": 0.000006011058199713282,
+      "membrane_J": 2.597708633175006e-10,
+      "quadrature_exterior_abs": 0.000006011058199713282,
+      "quadrature_interior_abs": 0.00025880397649357117,
+      "quadrature_mid_abs": 0.00003135506999240735,
+      "torque_Nm": 8.915524547608172e-10,
+      "total_J": 6.165394267060329e-10
+    }
+  },
+  "interpretation": "A stable near-zero neighborhood at the original finite angular and displacement resolution. The fitted radial force after relaxing the face is smaller than the numerical force allowance.",
+  "exact_zero_amplitude_certified": false,
+  "later_history_points_inferred": 0,
+  "new_shell_integrations": 0
+}

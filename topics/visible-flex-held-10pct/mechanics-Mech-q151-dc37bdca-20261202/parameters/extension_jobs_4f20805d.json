@@ -1,15 +1,89 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 155: continue the actual 3011-coordinate compliant H080 pressure-patch field using 512-angle shell tangents only for search and true 4096-angle acceptance; continue the actual 634-coordinate H040 synchronous 115-degree force-peak iterate with its own G5 gradient; correct the actual H010 outgoing 45-degree boundary stop from its own 40-degree parent; and measure at most three fixed amplitudes at 45 degrees and h=0.00285 mm. No accepted history or older thickness is solved again.",
+  "purpose": "Extension 156: continue the actual H060 synchronous 300-degree field with finer fingertip quadrature, preserve the exact measured 60-degree chord while testing 24 fixed-control material directions, enrich only unresolved H080 return-310 pressure-region strain peaks, and resume the actual H040 synchronous return-105 Newton field. A short receipt job lets the existing ordinary-Git publisher add the measured-source pointers. Accepted equilibria are reused; no completed physical case is repeated.",
   "jobs": [
     {
-      "name": "contact-H080-soft-free270-phase3011-512-search-true4096-Newton",
-      "script": "contact_H080_soft_pressure_3011_4096_current_continuation_4f20805d.py",
+      "name": "verify-two-measured-receipts-and-batch154-155-manifest-pointers",
+      "script": "check_measured_manifest_sources_4f20805d.py",
+      "args": [
+        "--receipt",
+        "{task}/results/extension_measured_returns_and_batch154_155_manifest_4f20805d.json",
+        "--receipt-sha256",
+        "9333757c7f0ebd5edd72d5086318518b07ebbf0ee7a55e6223238b0eeff7b53c",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "contact-H060-fixed-sync-out300-phase632-same-state-finer-fingertips",
+      "script": "contact_H060_fixedsync300_fine_fingertips_current_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
+        "{task}/parameters/contact_H060_fixedsync300_fine_fingertips_current_4f20805d.json",
         "--plan-sha256",
-        "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
+        "e2cef4e8db303744bfd61bb6f55859410f211a77e800376be6ba77561ce02628",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "7500",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-a60-measured-chord-preserved-with-24-fixed-material-tests",
+      "script": "fold_a60_exact_field_common_material_work_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_a60_preserved_chord_actual24_material_work_4f20805d.json",
+        "--plan-sha",
+        "37b81e326c3719193fec7c02516ef7d45d68d70abc1dd59e43fcf7e0ae48d09b",
+        "--minutes",
+        "267"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-sync-return310-M24-phase3548-plus36-pressure-fields",
+      "script": "contact_H080_sync_return310_M24_pressure36_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_sync_return310_M24_pressure36_4f20805d.json",
+        "--plan-sha256",
+        "34b9f283e8c22923d654857f7966878e31477553e153fafd0453a748c746c988",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "7500",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-return105-current-632-after-measured-Newton-budget",
+      "script": "contact_two_sync_budget_measured_Newton_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_sync_return105_actual_639_G5_Newton_4f20805d.json",
+        "--plan-sha256",
+        "51d95cccc401ccceb48096fc56d4872450692f91deafd8c1f89b20647350f832",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -19,73 +93,13 @@
         "--kernel-cache-mib",
         "14000",
         "--tile-rings",
-        "2",
+        "4",
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H080_soft_pressure_3011_4096_current_continuation_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_return105_latest_G5_Newton_4f20805d.json",
         "--resume-sha256",
-        "17a8e91dcac6c26e90eabde63afb76e466437174d445028b9e7949ce5cae3409"
-      ]
-    },
-    {
-      "name": "contact-H040-soft-sync-out115-current-634-G5-from-measured-budget",
-      "script": "contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_softsync115_G5_current_tangent_recovery_4f20805d.json",
-        "--plan-sha256",
-        "f864f5807d8efb50831dbb197aea852920683d4cc3efd5a6fac5eb3c2c787df8",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "7500",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H010-outgoing45-from-actual-40-parent-zero-face-and-one-sided-KKT",
-      "script": "amplitude_H010_outgoing45_actual_zero_face_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H010_outgoing45_actual_zero_face_4f20805d.json",
-        "--plan-sha",
-        "6e2da677e4a4e37f0340ccd4261f412e6467c4d8a3b38247989a2782c8bf0103",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "65"
-      ]
-    },
-    {
-      "name": "fold-a45-h00285-two-measured-sections-and-conditional-third",
-      "script": "fold_a45_joint_h00285_adaptive_sections_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a45_joint_h00285_adaptive_sections_4f20805d.json",
-        "--request-sha",
-        "b6dc5c86147a4b96024538513fef968246bb4205b74f8382d1da0fe7b60a0df7",
-        "--minutes",
-        "270"
+        "3e3d73b6c5bcf221748f4eda0570d0c7a362cef450afa2523844542e17449416"
       ]
     }
   ]

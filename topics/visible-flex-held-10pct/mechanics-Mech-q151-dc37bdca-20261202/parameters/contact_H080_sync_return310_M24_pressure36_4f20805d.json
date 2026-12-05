@@ -1,0 +1,229 @@
+{
+  "schema": "q151-H080-return310-measured-M24-enriched-pressure-windows",
+  "anchor": {
+    "run": "47416840103",
+    "case": "contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget",
+    "source_sha": "f2463861550a992c94d01f20223921b5bbec8d84",
+    "receipt_path": "results/runs/47416840103/extension-1-contact-H080-fixed-sync-return310-M24-3548-measured-G5-budget/run.json",
+    "receipt_sha256": "9863c1b9e00b7307443e5c8ee2e450a6da7bd6e580347a1aef7b86aecd744de6",
+    "producer_solver_step": "success",
+    "producer_sha256": "b09966994b0bce6319bdd9e3fd821530e910e20f0a6a49f5a6023c9cb287df49",
+    "artifact_id": 15899993198,
+    "zip_bytes": 32199165,
+    "zip_sha256": "dd952bbd3e5dae5d63e7f9a40e8e127643a005d5c80bbee7d2c945ccbf3043b6",
+    "index": 82,
+    "theta_deg": 310,
+    "direction": "decreasing",
+    "endpoint": "field/states/a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4.npz",
+    "endpoint_sha256": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+    "x_sha256": "2fd1580644b3136de384be231f895b3e7c80f65ff225d01c9a96a1e3679b5047",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "spectrum_dimension": 3548,
+    "members": {
+      "field/terminal.json": "df5b979707084e117f605e3a360eb5e255f51095a59ff13ac214d45016b1a3e2",
+      "field/progress.json": "6f6b109414da538677a586e6f9d4dd158b8806dc03201cf9c3e6f8318f7890fa",
+      "field/spectrum.json": "4661e0916174d4b0f0907b2726d73e23583713e1767c34f9408bd8e1d7d5a700",
+      "comparison.json": "cc004b3c5cd2858d10ad061579fb96c25ac9e00f555c39026b044f3024cd256e",
+      "field/states/a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4.npz": "a94cc46769efa46044fab4433df983f104415d3f3c7874905c567b68332479c4",
+      "reference_arrays/retained_7row_A.npz": "b34267d5fc492ad70d5d0ef3295216ca021f40dcca26803bafb1468f75850de8",
+      "natural_frame/frame.json": "dfa436170fe066c7ac0f1def8befce220f6a59c484c8d01c559183b0ebd2422e",
+      "field/reference_arrays/shell_gradient.npz": "453e7679992f265d413c42a58e0097408234c24b904d757f479b2d8bc794b996",
+      "field/reference_arrays/contact_gradient.npz": "095b879ef7b7a5a731ed28668f6550dd610b31e15888b875ca4ad868723f29a9",
+      "field/reference_arrays/contact_travel_gradient.npz": "4750322e0aa3baa63eb84206ca222518b8b747a26eed9ca87b741655b7d035f1",
+      "field/reference_arrays/fixed_gap_travel.npz": "265fda8cbd5367c1a5c00c73cb307ec68cd7b67a92c51757ada4825b6108db3a",
+      "field/reference_arrays/projected_total.npz": "a59b8baa473ada344af1e47e3f172fcac4670bb8f43320bf327c47127214d14c"
+    }
+  },
+  "material_capture": {
+    "run": "47350839421",
+    "case": "contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum",
+    "source_sha": "eee8f81fe52866a9e148b4eec0503c0db5d3f720",
+    "receipt_path": "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/run.json",
+    "receipt_sha256": "f82be3e59fa4cfe1379461080cd19019fd591d6dd7dfb1d43afef007f3b25f5c",
+    "producer_solver_step": "success",
+    "artifact_id": 15857421710,
+    "zip_bytes": 86712983,
+    "zip_sha256": "fdad838b95a34c68aa7b7a922cb8f649d7bca7b0f72657b79013bda49b171ef6",
+    "capture_sha256": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  },
+  "pressure_centers": [
+    {
+      "label": "plus",
+      "pressure_peak_material": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.01164959169458124,
+        "u": 2.382783490515696
+      },
+      "area_mm2": 2.853125798597309
+    },
+    {
+      "label": "minus",
+      "pressure_peak_material": {
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.01164959169458124,
+        "u": 5.524376144105489
+      },
+      "area_mm2": 2.853125798597309
+    }
+  ],
+  "radius_factors": [
+    5
+  ],
+  "original_field": {
+    "controls": "six upper mean rows and one lower yaw",
+    "fingers": "two fixed opposing spheres with zero travel",
+    "contact": [
+      96,
+      3072,
+      256
+    ],
+    "shell_source": "g5t512",
+    "common_surface": [
+      96,
+      512
+    ],
+    "physical_coordinates": 3555,
+    "complete_allowed": 3548
+  },
+  "target": {
+    "added": 36,
+    "physical_coordinates": 3591,
+    "complete_allowed": 3584,
+    "angle_deg": 310,
+    "branch": "return",
+    "source_axes": [
+      "g3t512",
+      "g5t256"
+    ]
+  },
+  "selection": {
+    "prior_common_grid": [
+      96,
+      512
+    ],
+    "prior_adjacent_peaks": {
+      "exterior_max_abs_strain": {
+        "coarse": 0.007508729922655039,
+        "fine": 0.0076219931234102175,
+        "absolute_difference": 0.0001132632007551787,
+        "relative_to_fine": 0.01486005024162272,
+        "within_two_percent": true
+      },
+      "interior_max_abs_strain": {
+        "coarse": 0.009182461008859881,
+        "fine": 0.00959871234458122,
+        "absolute_difference": 0.00041625133572133904,
+        "relative_to_fine": 0.043365330762966996,
+        "within_two_percent": false
+      },
+      "middle_max_abs_strain": {
+        "coarse": 0.0018695752972706535,
+        "fine": 0.002107369258303366,
+        "absolute_difference": 0.00023779396103271264,
+        "relative_to_fine": 0.11283924736766804,
+        "within_two_percent": false
+      },
+      "surface_most_compressive_strain": {
+        "coarse": -0.008646597959238412,
+        "fine": -0.008724058453322222,
+        "absolute_difference": 0.00007746049408381,
+        "relative_to_fine": 0.008878951751442262,
+        "within_two_percent": true
+      },
+      "surface_most_tensile_strain": {
+        "coarse": 0.009182461008859881,
+        "fine": 0.00959871234458122,
+        "absolute_difference": 0.00041625133572133904,
+        "relative_to_fine": 0.043365330762966996,
+        "within_two_percent": false
+      }
+    },
+    "material_extrema": {
+      "middle_min": {
+        "strain": -0.0014015198103702147,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.23543418914594558,
+        "u_rad": 5.128097773901699,
+        "sample": "hotspot zoom 2"
+      },
+      "middle_max": {
+        "strain": 0.002107369258303366,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.003522124432690262,
+        "u_rad": 2.377812256480881,
+        "sample": "hotspot zoom 2"
+      },
+      "exterior_min": {
+        "strain": -0.007091204477674331,
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.037287618902011585,
+        "u_rad": 5.629709491540303,
+        "sample": "hotspot zoom 2"
+      },
+      "exterior_max": {
+        "strain": 0.0076219931234102175,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.01337336176254074,
+        "u_rad": 0.342077715698498,
+        "sample": "hotspot zoom 2"
+      },
+      "interior_min": {
+        "strain": -0.008724058453322222,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.03478121273847937,
+        "u_rad": 0.3351748021530126,
+        "sample": "hotspot zoom 2"
+      },
+      "interior_max": {
+        "strain": 0.00959871234458122,
+        "chart": "shoulder",
+        "side": -1,
+        "q": 0.008333518690568227,
+        "u_rad": 5.524631807570137,
+        "sample": "hotspot zoom 2"
+      }
+    }
+  },
+  "implementations": {
+    "contact_measured_finer_pad_field_4f20805d.py": "a6abc1f00d4c2716b803d5faa2406ad0a34490c7e3b5054d57d6efaf2a949817",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_measured_force_phase_continue_4f20805d.py": "cafa342dc05d64fe677984abc0b57e8ae1cab14470b9900eacd410b03ab4e4a7",
+    "contact_H080_sync_M20_phase_chart_4f20805d.py": "653be2995e98ff1951470a5356f2200a16ec690c30a9aff7f7130221ede27ab7",
+    "contact_F15_append_direct_midphases_4f20805d.py": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
+    "contact_F15_nested_ritz_4f20805d.py": "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f",
+    "contact_phase_shoulder_moments_4f20805d.py": "50930d9da3b1f35b86a305aad4bd0ff66a04c77b51df7b0a3d2eb0aaa6b8e6c5",
+    "contact_held_finger_vector_4f20805d.py": "a4e91b32945435141b21f69dc957304c4c817afbaa631c8b7e1a0101ad514fba",
+    "contact_F15_held_face_peaks_4f20805d.py": "5aa0ed89f1d89fc341b12ded058c06cfc4ac077dcced4364560c5091dd9d2091",
+    "contact_loaded_tangent_4f20805d.py": "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f",
+    "contact_H080_measured_M20_phase_parent_4f20805d.py": "bf2f00e6b5e0ff3202fa7d6f4b39246e03ae551cc0765873a6bc1a1a22fac41a",
+    "contact_H080_phase_fixed_M20_to_M24_frame_4f20805d.py": "0987f30570b7f516b69f9a789013108ad555ce1cd8c346e9ed6154c3551e3fac",
+    "contact_H080_phase_fixed_M24_equilibrium_4f20805d.py": "b7398de2d2c5b501e763c3948676768a3d719cee6b61d3b5493f238a126d4c10",
+    "contact_H080_sync_return310_measured_phase_M20_to_M24_4f20805d.py": "a67c8500998c2a8dba65e9769010fca017cedecdfd9cab9301c16a38a69d683b",
+    "contact_common_phase_carrier_fields_4f20805d.py": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
+    "contact_footprint_shell_embedding_4f20805d.py": "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2",
+    "contact_material_footprint_ritz_4f20805d.py": "5d30576c8f63d93b647ea86f4b7fbabb5c5021dc810534a1048d01b7ad0828d6",
+    "contact_footprint_source_tangent_4f20805d.py": "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a",
+    "contact_grouped_material_tangent_4f20805d.py": "5172811775928fb5e81e8afad8ae77defd81a506dfc06358870945a0a241e8f5",
+    "contact_multiple_source_tiles_4f20805d.py": "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd",
+    "koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "contact_held_grid_from_terminal_4f20805d.py": "63a37e2eaca93f3afbae041cdefc038cabf96330ef80a6f542f2b18cc958143c",
+    "contact_F15_ritz_source_correct_4f20805d.py": "9a90f58efca6a252d7a2dca1b9b44407252e817d352d6df274bad6f9d91b1cfa",
+    "contact_phase_fine_trust_4f20805d.py": "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a",
+    "contact_material_phase_on_pressure_footprints_4f20805d.py": "f2de63bcf5509350f95e25f211dcaee7c44e7f6c441da32da348a106f6268622",
+    "contact_pressure_retained_phase_frame_4f20805d.py": "95288be801c8f2ebab807b1b6a1d5a2f9cfc6f94f245ff90bbf16822690e909f",
+    "contact_footprint_source_work_4f20805d.py": "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918",
+    "contact_H080_sync_M24_pressure_parent_4f20805d.py": "a083453d74dc704f56793a6be574daa8327b836169685db59444785f53478abb",
+    "contact_H080_sync_pressure36_stationary_4f20805d.py": "20822ec71df27726c03bd0a3e8c477b42a859787c6bd6d91327b24149811ccff",
+    "contact_H080_sync_return310_M24_pressure36_4f20805d.py": "20103470ed38ca9e830c835e7a7352ac561071744903beba8d424ad0e89e9159"
+  },
+  "scope": "At the actual M24 field, retain all 3548 allowed directions and add 36 compact displacements at the two measured pressure peaks. Read their virtual work before moving the shell. Reassess global extrema on the same 96 by 512 grid at a changed state, including both signs far from the contacts. The original positive spectrum belongs to its own field and transform."
+}
