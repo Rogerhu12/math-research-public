@@ -267,3 +267,6 @@ Gaussian A球在全窗p为unit且覆盖每个μ₄类；取B=L/A使每个partial
 
 
 R34级数的t_j整性由primitive trace=p^(j−2)B_d²barπ^(2j)(p b_j−b_(j−1))，p外由δχ仅支撑p，逐项皆实际原谱。多层telescope严格保α^(j−2)与barπ⁴。双行原平方的无相消仅把同时零编码为一值，未证明该值非零。
+
+
+孤立Gauss phase：first-wild inverse Fourier的系数差分子在ϖ^(2p−2)首次非零，valuation2/p，除p后−1+2/p。trivial谱可任选而差不变；只可在此scope排integral phase multiplier，不能扩大为完整原对象的non-PSD结论。

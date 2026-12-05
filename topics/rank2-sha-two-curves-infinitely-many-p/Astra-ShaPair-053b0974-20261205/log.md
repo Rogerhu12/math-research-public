@@ -327,8 +327,13 @@ root全读并核lit 2001c2ede5f06ce99d5bce4979194867cb238d7a；global亦独立�
 R34已推f47965d8bdd948b30e82a563fb97851da8cfcf48，CAS首轮因并发前移重建父提交后成功；与R32整桥38f157d54a19797a6679535e6db4ed14c56d3432合报#85 7432894494、#86 7432894660。持续攻原跨p供给，未扩有限数值表。
 
 
-## 2026-12-05 05:56 UTC：R34 双行原正整数级数
+## 2026-12-05 05:54 UTC：R34 双行原正整数级数
 
 root全审global 2e0c18800366d3a4c691a272bfd10dad9d88e7f5，补以已推Hsieh精确比较证明高层正，改H(0)下降为原Galois平移直接证明。primitive trace整除、telescope精度、双行非剩余权和specific α的反例逐项核；原CW值未改变。global准确缺口3a258c3955e099dc07051a19e0fea42e8356b5c2加到GAPS前部；新私API15df9bc1只作阅读，四会新H仍未给本题原NV。
 
 R35已推8f5372094832171cf06ffc9a766fb140a5dbba0c。lit继续同一窗口labels的实际共同L预算，original继续固定旧Φ的真实primitive spectra；不停止于等价判据。
+
+
+## 2026-12-05 05:56 UTC：R32 原wild Gauss单因子成本
+
+root全核global 2e7f90e33d44750d9177d4c71514f3164ffb6b65。finite Gauss精确算式、ϖ-adic首非零次数和任意trivial值下的sharp denominator全保留；scope只为孤立phase，不作完整central period的相消推断。R34双行级数已推071cff6e61618a245428a32d9f6e5c0a8c564736。

@@ -116,3 +116,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R34[双行正整数级数补篇](results/R34-supplement-positive-integer-series-for-both-original-rows.md)：H=F/T²、D=HιH给t_(d,p,j)=16B_d²p²Σ_(condχ=p^j)JχJχ⁻¹/δχ²∈Z_≥0，固定p高层严格正。真Fourier正交得B_d²barπ⁴H(0)²=−Σ_(j≥2)(π/barπ)^(j−2)t_j，截到m误差p^(m−1)，没有任意q_j。H(0)∈Qp；p≡5 mod8以t137+2t219合并，估值恰2min v(BH)。真实高层系数≪p^(5j−2)；给同α下正整数线性增长级数为零的准确例子，故仍需这些specific central-products的额外算术。
+
+
+- R32[孤立wild Gauss相位补篇](results/R32-supplement-exact-cost-of-the-isolated-wild-gauss-phase.md)：τ_(p²)(χ_b)=pζ_(p²)^(Teich(−b))精确。为全非平凡χ实现该normalized phase的任意U=Σu_j[j]，允许任意trivial值及ramified系数扩张，仍有v_p(u_j−u_0)=−1+2/p（j≠0）；选择u0=0达最小分母1−2/p。Fourier反演保低阶binomial和，第2p−2阶首次非零。该结果仅算孤立phase成本，不声称完整正化或原矩非零不可能。
