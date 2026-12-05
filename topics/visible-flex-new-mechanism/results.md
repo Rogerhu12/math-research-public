@@ -308,3 +308,5 @@
 - 2026-12-05｜[47540468872新物形完整二jet及法号审计](notes/2026-12-05-47540468872-retains-the-new-physical-movie-complete-jets-and-stops-before-solving-at-an-oriented-second-form-audit.md)：16678新源点已全留，13.3674s含import，0LP。X/T吻合，II审比较了相反法向；47541106865复用两完整cache按保存N重新核验再解新同初材料。完整原料压为47.96MB，禁重1.4GB恢复及旧source点。
 
 - [47541443205 — two complete upper-cap poses and forty new vector-flow certificates](notes/2026-12-05-47541443205-two-rigid-motions-of-the-whole-upper-spindle-cap-lower-the-anchored-vector-period-and-miss-the-physical-metric-gate.md). The working vector peak falls from .087782 to .087771. Three of five physical metric peaks increase.
+
+- [Finite curvature and rolling-ball conditions for overlapping physical fields](results/R939-one-fixed-spatial-direction-gives-affine-finite-curvature-and-two-sided-ball-cones-for-an-entire-changing-surface.md) use six local scalar components for planar changes and nine for full Cartesian changes. The actual normal numerators are quadratic on a plane. A nested second-order cone bounds the remaining determinant in three dimensions. (`d0cb1c32`)
