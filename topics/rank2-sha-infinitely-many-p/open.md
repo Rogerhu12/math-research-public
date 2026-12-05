@@ -207,3 +207,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 
 
 [二进制首层短注](notes/2026-12-06-exact-first-binary-digit-of-the-original-coefficients.md) 精确筛出交替奇偶bit串，在含bit1时原比值v₂=−1；不含则≥0。首层全支撑是零密度，尚不能与R1171正密度角结论相交。公开新脚本同时观察同一权的2/17窗口，只用于检验候选固定窗界。
+
+
+## R1176 后的原门
+
+[固定临界中心、唯一辅助 Selmer 直线与同一邻簇的另一指定素位](results/R1176-fixed-critical-centers-and-the-unique-auxiliary-selmer-line.md) 已登记。原 λ₁ 与 λ₅ 相差非平凡反圆分角色，后者的本原生成元不能选择前者。辅助 Y₊≠0 也不能替代 Y₊∉(σ−1)L；须证明无穷 p 的真实原标记非零，或其完整 Zp 特化非零。

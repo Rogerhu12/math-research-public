@@ -46,6 +46,8 @@ R1147–R1163 的全部已付预算、原样本窗口、普通与惰性精确 co
 
 [原比值短注](notes/2026-12-06-projective-budget-prescribed-orders-of-the-original-ratio.md)：Mahler给任意固定阶及完全分裂新素数；原Φ₁₅值还可两两互素，所有旧素数在后来样本中央。新素数首次样本必非中央，未付原导数门。
 
+- [R1176](results/R1176-fixed-critical-centers-and-the-unique-auxiliary-selmer-line.md)：固定权四消去正侧剩余Selmer；单惰q的真实BK线唯一且无有限项，Y₊的(σ−1)本原性等价原z的q检测。固定权十在3/4输入给同一邻λ₅的Sha零，原λ₁仍未付。
+
 ## 当前接续
 
 global：真实四次射线整数、单侧 Katz 平方与 small Gaussian ratio 的 Fermat 商加权读数；继续横向非零。arithmetic：R1174/R1175 的原生 mod p/特征零桥已付；审固定正号消失、大小可控惰 q 的双导子点及原始指数，不能以其他角色非零代指定 Zp。projective：原比值与 2/17 临界相对估值；有限精度自动性及 Thue–Mahler 非中央读数尚不能付主门。
@@ -66,6 +68,6 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
-- 公开最后成功实际 pull：2026-12-05 22:17:27 UTC，读到 5a817767bd8b9c1c4d5006e6a36e51477df2ef73；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
+- 公开最后成功实际 pull：2026-12-05 22:25:40 UTC，读到 d545c9085a392c224fe1e8ef6431273348b9db7d；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
 - 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64与实际ff-only pull接通，稀疏索引正常。
 - 本次API根/题规则核验：2026-12-05 22:00:01 UTC，读到a71454b4b2c059a2363d0625e363f39289bdd363，hash仍同上。
