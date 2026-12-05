@@ -1,0 +1,1068 @@
+{
+  "schema": "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+  "scope": "Eight completed original native grip cycles and one previous run with identical cycle, states and trace payloads, five completed radial refinements with separate accepted field reports, superseded phase plot metadata with their CSV and all three PNG bodies retained, and five already-applied storage plans. Each original body can be recovered byte for byte from source_commit. No nodal records, figures, load CSVs, matrices, active progress states or currently published formal results are removed.",
+  "retained_native_closure": {
+    "path": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+    "git_blob": "686ac59d67c87423f92d8e647bcf42a9cd998788",
+    "bytes": 73917,
+    "sha256": "48bdd26e1c92e649a2eca8b282bd73f3aea699e85763649da734f05d328eeaa8"
+  },
+  "producer_manifests": {
+    "46979218720": {
+      "path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3449,
+      "git_blob": "0e510e1d8bc51c1de1c6fdc2ffb4f17879ebc431",
+      "sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d"
+    },
+    "46978155586": {
+      "path": "results/runs/46978155586/extension-1-resume-contact-h060-fixed-sync-L2/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3448,
+      "git_blob": "b5eaa28c1144d39c3cfb74a6ff0711c1b419b207",
+      "sha256": "78ba2bf2bc3dc0734d202be148b5165fb27282e86385d122ee4db6cf0850578d"
+    },
+    "47024586442": {
+      "path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3453,
+      "git_blob": "af41aab56c1f0b8fe89c32c5282559aacb81c3da",
+      "sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162"
+    },
+    "47044728558": {
+      "path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3466,
+      "git_blob": "1b90543e0aa314ffc5e37ea287ebbb7e95ad862a",
+      "sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34"
+    },
+    "47078461543": {
+      "path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 4455,
+      "git_blob": "836a6e8278400c75b78cbe99d29b3bc97ed45fa2",
+      "sha256": "640824145ebf703f6944ac4e763b7e322934a70229de9ef88b1be78f795ee4ea"
+    },
+    "47050351115": {
+      "path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 3797,
+      "git_blob": "33b7b5690bb2b01c3e39b4907128603af0141672",
+      "sha256": "2d502ba30fa0d6f62d42b86551dc1beeddf3eead06b3f9d89bd3a6fd4d2221a3"
+    },
+    "47094511658": {
+      "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 4455,
+      "git_blob": "c78cec8ba09be8062ff13f640d716e181a7ebe89",
+      "sha256": "cee7c76722845f935c3ad34e1cde2754565de424b1fd160797d477d2209f032f"
+    },
+    "47098040898": {
+      "path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 4630,
+      "git_blob": "ba424b699f55cfe82b41bff1dae3dfb8865f3629",
+      "sha256": "d0144c827b3d7d9e4944d92317831dc66003f6c9634bbcfc99d876de7d25e733"
+    },
+    "47149935428": {
+      "path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 4455,
+      "git_blob": "4c894ebcf1508ee5c4fb52b8dd736eb58b38a42b",
+      "sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d"
+    },
+    "47464909476": {
+      "path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/run.json",
+      "source_commit": "88eff0ee72779f45f0ce45b374fc5ac87ae63b93",
+      "bytes": 7552,
+      "git_blob": "42efe5a8b51733a69259e3feff37f7ad8963e656",
+      "sha256": "028cc46ab27f3dca514005aea8085b6c336e075b4cb98525a78db8d53ad74c23"
+    },
+    "47473411933": {
+      "path": "results/runs/47473411933/extension-1-contact-H020-soft-free-out295-actual-K24-to-K28-phase-fine-1451/run.json",
+      "source_commit": "39acd50531ba01c39d67eb118b3ff8072d7b74e2",
+      "bytes": 8370,
+      "git_blob": "1f7390a2307f4dfbe963f8d466fe6986e603cf29",
+      "sha256": "1a0fc1d286846b5733a3957b9047690f71c6b53c3da938e605a8eb64db8d8180"
+    },
+    "47483578121": {
+      "path": "results/runs/47483578121/extension-1-contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655/run.json",
+      "source_commit": "d51406c972933ab8b045b1a90640b089ec293e82",
+      "bytes": 8867,
+      "git_blob": "2db25ec502fb7c55b33fc8e679d1d563ff71414c",
+      "sha256": "9be0cb4e758ad36a2f845d7ed05104b84658d16507183e9b6d72aee5770092c9"
+    },
+    "47453163981": {
+      "path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/run.json",
+      "source_commit": "2f33f2a00a4253b5d1105185a248523ea8d9815e",
+      "bytes": 8240,
+      "git_blob": "3350e06b28ece3f3be5565a3a22c8d32176d7c26",
+      "sha256": "1ee9278a657c4716d9d02386abc5c339e1a60d3dd67d5e964f8630e31ef9b676"
+    },
+    "47498768423": {
+      "path": "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/run.json",
+      "source_commit": "29d4c1c62dfc70fc8fb4461f06dc31c80dc41f64",
+      "bytes": 9364,
+      "git_blob": "ba06a9599d9066ed084e378296d3232175166083",
+      "sha256": "91ce3f83d3ea65d0c392b60aebe0cfd383be6931de63b13886279312e3207d72"
+    }
+  },
+  "files": [
+    {
+      "path": "results/runs/46978155586/extension-1-resume-contact-h060-fixed-sync-L2/output/contact_resume.json",
+      "bytes": 44096,
+      "git_blob": "5cf5855626e4fd5a7a01f37ef3eebe37d9d6b185",
+      "sha256": "dc609ff2f65654d7b3fede4c06cc4bb1307bf7ca008bc4fa5f873b9f6605957e",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h060-fixed-sync",
+      "case_source_run": "46979218720",
+      "actual_rows": 145,
+      "actual_releases": 8,
+      "retained_i144_x_sha256": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f",
+      "cycle_sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
+      "states_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
+      "trace_sha256": "f3f09ad0e489384b5ef5a09d93732e9b9ab1520c5d300ca9ef4b7daf9885bf90",
+      "repeated_same_original_outputs": {
+        "run": "46979218720",
+        "matched_original_outputs": [
+          "contact_run.json",
+          "cycle.json",
+          "states.npz",
+          "trace.csv"
+        ]
+      }
+    },
+    {
+      "path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/output/contact_resume.json",
+      "bytes": 45007,
+      "git_blob": "032034b4e6458ddc616064c67d3889c07a7be681",
+      "sha256": "67b1829f972b69735e2f82259a8dd2c36d210978d2afebed53733ee72c6ae2ba",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h060-fixed-sync",
+      "case_source_run": "46979218720",
+      "actual_rows": 145,
+      "actual_releases": 10,
+      "retained_i144_x_sha256": "2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f",
+      "cycle_sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
+      "states_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
+      "trace_sha256": "f3f09ad0e489384b5ef5a09d93732e9b9ab1520c5d300ca9ef4b7daf9885bf90"
+    },
+    {
+      "path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/output/contact_resume.json",
+      "bytes": 44406,
+      "git_blob": "ff8a650b4d503746e74b02cb6782a8f3891beb55",
+      "sha256": "030bae918d9403e263feba077de26b25057758219aa902bf3200e70bd168c5e6",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h020-fixed-free",
+      "case_source_run": "47024586442",
+      "actual_rows": 145,
+      "actual_releases": 10,
+      "retained_i144_x_sha256": "d8ba13c686d15e8c04a4945371123b2e3dfffb94cccca4662360552564a48bf2",
+      "cycle_sha256": "eb6dd5d4b3bec3e06e6fc5f32c12442e46827285d5ddc6eb66031041ef2495b3",
+      "states_sha256": "3309e31f9e99b86d33340f58c623c0694e52b91c8b745324eb32e4b030003464",
+      "trace_sha256": "9cea83b35ad8c0a3f2610aff658876af14d93e0212876d3a62751a472f5ce32e"
+    },
+    {
+      "path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/output/contact_resume.json",
+      "bytes": 40934,
+      "git_blob": "531829a2769dd9d0f6720b6002ac2f6b8a747276",
+      "sha256": "545cb0b366e1a0ae5a02e5f7d62ae57cb9178eb273b2495a374f2c5acceadcb3",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h020-compliant-free",
+      "case_source_run": "47044728558",
+      "actual_rows": 145,
+      "actual_releases": 10,
+      "retained_i144_x_sha256": "068c4ac2465bb3b99d1fdd89a285310531e8179fa772398f62acd7db8988cc2f",
+      "cycle_sha256": "b8d65bccfd93ffdfe3820161909e9b3d91e101444334b9444f0a285dc3de2c40",
+      "states_sha256": "901a099b55f6efb8cdc6a82299e8d2f5987c6dc8c4879263dd2903d98fa490e9",
+      "trace_sha256": "12ecece4edea1b58bee530b2f09fc9be9712b0d8ca56404827e7351ab0021750"
+    },
+    {
+      "path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/output/contact_resume.json",
+      "bytes": 12165,
+      "git_blob": "ae41e661a6405ff2edd7aa74fed54281ed2c5f4f",
+      "sha256": "6b20e97669945b947f0ecbdb6a8bc01852d293dcc535c39389071a5b1389f8ad",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h020-compliant-sync",
+      "case_source_run": "47050351115",
+      "actual_rows": 145,
+      "actual_releases": 8,
+      "retained_i144_x_sha256": "bf0eb7eacdbe7cfab8ce28a4a4d85a7cadaa27a3f50bb346559011e9669bb193",
+      "cycle_sha256": "25eb2e64b6b7c6752a710019993138fb4bda1aff24d8388407c4536d86cae90d",
+      "states_sha256": "f1ecc922f4bc67c209f3d10d05e165388c5bfa4b042129fb7987ec265e342904",
+      "trace_sha256": "2d1df4693988403c7affc5d505acca87b1f82cb07bdc2b14e086cc661dc988a3"
+    },
+    {
+      "path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/output/contact_resume.json",
+      "bytes": 20709,
+      "git_blob": "0922921aa6c2f477c695cc529fb5308cafb5a0ac",
+      "sha256": "4f26f3fdde2efd306ee5d3f1b0c3e76ceb1a2f769edce6541b9bcb639d8ad4f6",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h040-fixed-free",
+      "case_source_run": "47078461543",
+      "actual_rows": 145,
+      "actual_releases": 10,
+      "retained_i144_x_sha256": "27295abcc5cef8d42ba308c5611d54b95ca9f7dfd50f0bb2ed05b344ffd32032",
+      "cycle_sha256": "9a483c0b70d2f76af719834926f3c1811e0bae357316193e18dcdc8fa2c670ac",
+      "states_sha256": "81528b6437d49f51e8ec525769afa5f9a1c4a6b51d5a2d10e981be72bfe03f37",
+      "trace_sha256": "d0ad08b9a026f4923e1a89d769eb38c036756174c87563ec3f5bc1b9193b40d7"
+    },
+    {
+      "path": "results/runs/47094511658/extension-1-contact-h040-fixed-sync-L2-actual90-resume/output/contact_resume.json",
+      "bytes": 42910,
+      "git_blob": "9b221b1b813f05bd65ea3e8050b13cb6e4119952",
+      "sha256": "eb8a2c5d6231598b2001b59b262a92b5ca0a16c3c696c75e08365c0e6e19addc",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h040-fixed-sync",
+      "case_source_run": "47094511658",
+      "actual_rows": 145,
+      "actual_releases": 8,
+      "retained_i144_x_sha256": "839452f905352b28d0ee60ae4c9f66a9dfe4b868dc2677f97a413f59ed5d5e50",
+      "cycle_sha256": "9ded4a07ee1c6ad0f4913f5f1ff6bac90b65e276500e0d795eb750cfeaec516f",
+      "states_sha256": "fb62c6c493d4674ccf11f4344fc26ee3b7a2867d199ca483b6d58135f27c0616",
+      "trace_sha256": "1162857ae3ec8c1cefcf8f70f25e00a345460b40cf9568e23bd17a4b1d11567b"
+    },
+    {
+      "path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/output/contact_resume.json",
+      "bytes": 21134,
+      "git_blob": "b15a3862dbab0e98c957478aadba8a51fea8991c",
+      "sha256": "d9278fa1033cc73587009e1e21e77ec435862d227fc0f9c04cf48739996d08a9",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h020-fixed-sync",
+      "case_source_run": "47098040898",
+      "actual_rows": 145,
+      "actual_releases": 10,
+      "retained_i144_x_sha256": "77aaab5192c603ca5b3aafddde27e6d526c137daa434856ed4388943ed609a06",
+      "cycle_sha256": "70e404d192e459b47da53704f62f94b8856700ff16e762d747e6381a81a79a96",
+      "states_sha256": "d60bbcf94e4deecbc913fdd3228dfb1a91bb81a3f986a6c4bae81aebe09ad30c",
+      "trace_sha256": "2cbe23e811ea4b0d91328d7722fc11c9fcc1e64f25a022346cf8d1b4adcbf75c"
+    },
+    {
+      "path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/output/contact_resume.json",
+      "bytes": 45052,
+      "git_blob": "2a80c2dc15412b23c3f7d6659958c2be7256c7b5",
+      "sha256": "065c2c5a955b58a71f8d7af09b188e3d509a64aed3057725a37abf90e67606d7",
+      "kind": "native_grip_resume",
+      "retained_native_case": "h080-fixed-sync",
+      "case_source_run": "47149935428",
+      "actual_rows": 145,
+      "actual_releases": 10,
+      "retained_i144_x_sha256": "eeab60cf3aa5ca132919a5faa5b55781892c6abdaa8e600a1f026ca3beadcbaa",
+      "cycle_sha256": "4ecd56c725b8c3f01bb65ebdb67137a5ea57d6dc8f66f778fcec71bfc2fcde9f",
+      "states_sha256": "c9f555659389baadf6303c0598739e26fbae5b456090f90f3edd7a29ba668d96",
+      "trace_sha256": "03f0ab0560f183ecfa9fc2ecb5f2341ff2fb54c3c52411cfaea0cf01ed8944b8"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/phase_history_figures/figures.json",
+      "bytes": 2986,
+      "git_blob": "8d07c88da1ecd2e6cbbc8330fdf6e0ccd5bbe12f",
+      "sha256": "de2689a9184ed0a5db71c155b4e9394f32fde4b30887fd91cb825fc0613a41ba",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 3,
+      "through_deg": 10,
+      "leg": "out",
+      "original_summary_sha256": "b0c91d0676983daa729b1e227f84c02706192b7bb860c0ff65f35ffa64c28c77",
+      "retained_curve": {
+        "path": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/phase_history.csv",
+        "bytes": 919,
+        "body_git_blob": "cc9d3a6c3f5b6326789db953ff3d7b6e36a481a8",
+        "sha256": "eb2a6f05dada48c962bb8d3b6974d2eb4682337d9663a8cdcbb393ba92c7c864"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 76566,
+          "sha256": "66285e8eb2a11c4a12ccf78e56b6b18f8733a3adc4ade32408aff5fd84cd2c7c",
+          "body_git_blob": "b556c05812fe579231afd6d3682263b4d5fb417e"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 76546,
+          "sha256": "7f6bcc3d16de3c08f6ee2bf3d93f4acf44275ac0c13a756425a67e1034b46ed4",
+          "body_git_blob": "1fbd36db864e7a19965791822cbb84ccfd4b0687"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 129819,
+          "sha256": "652350aea17e9efeb8692783dfa2c1fc21c8727e5e7d2d300b22b3aabee5d5fd",
+          "body_git_blob": "efb63186142fd81580b36b8f6e759b804919cbc8"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-H020-exact-runtime-canonical-F5-actual-history-step5/output/phase_history_figures/figures.json",
+      "bytes": 2595,
+      "git_blob": "3d2ac0f6938604c8c87100117cbee3a7cf532657",
+      "sha256": "1a9f67a16124ddc117616dbcc869ff84edea609a583a73a793eb143bd4f5f37c",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 2,
+      "through_deg": 5,
+      "leg": "out",
+      "original_summary_sha256": "273a388453ade109a512a9ac2672cedd287109000b7b872c4b8e5b2236ddfaeb",
+      "retained_curve": {
+        "path": "results/runs/47280244657/extension-1-H020-exact-runtime-canonical-F5-actual-history-step5/output/phase_history.csv",
+        "bytes": 596,
+        "body_git_blob": "e7d69a687f081398dd339b42a0789fd55e048593",
+        "sha256": "00c7e36689198d3bad8162fa78caecfadf67222efbfc9e12fc8b993c8ded640d"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 83279,
+          "sha256": "cca21c56d1281d9a403ef4f053b8286942dffd92dda62d93b39b038b7515d16c",
+          "body_git_blob": "204cf85435f7dee803ae947d888724ed3bd1559e"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 74225,
+          "sha256": "80f81f77975ada8f950465b0f473bdb083830a8d4e485b465673e6aa33213ec6",
+          "body_git_blob": "f956f2f5a79e10c5d1a6a659362afd6be2e8fba2"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 131471,
+          "sha256": "1a84a2973f1c6a8643872601ebf34aa31fa7c887ef2540675d9bbbb47a7bb4e1",
+          "body_git_blob": "11d73bfe92ac1d9eccca9812065a7ad8197ed831"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/figures.json",
+      "bytes": 5380,
+      "git_blob": "d76a182e53b32cc7da81bb7233e9f2aa5e25467c",
+      "sha256": "2487ad58537af2be569cb4c3fd4917e78395069cb5e075613148e3016cde178e",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 9,
+      "through_deg": 40,
+      "leg": "out",
+      "original_summary_sha256": "0f804f0e2dadca10c10acb9934fed5f66a425caa703620f1bbe897a2556ccf38",
+      "retained_curve": {
+        "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history.csv",
+        "bytes": 2850,
+        "body_git_blob": "94e7adb908550160afe2f8010dbc4276bd107eb4",
+        "sha256": "613afa84be88833f627fef386ef9d5f9607346345328594208e2d1cbd6b440b0"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 80012,
+          "sha256": "44874d940ad26b177cbd0e8a48913a2418b0a3f6e7c4d28f325cecbc402ec6e0",
+          "body_git_blob": "8ca4c937b0f8667f71ec5139d963e260e5648b49"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 86648,
+          "sha256": "11a4560fa7aab138a42a1e37fb07e8e9a3e5c062dfbceba4a76fc3d6e13bb27d",
+          "body_git_blob": "119896a34f8bde2e322ee4836d51a53a0deaa125"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 139098,
+          "sha256": "af770fc2982a58580d4af5e4335ae2313118040c0bfb5de3882cdf8389303676",
+          "body_git_blob": "bb236c2f71546dad30be9a6fbf6261632f484bab"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/phase_history_figures/figures.json",
+      "bytes": 3018,
+      "git_blob": "445d06e45dbe7abbbe40320bc7eb9c405351a90f",
+      "sha256": "a7ba270528a1977690c7365828b2c82bcdef11f91f94e32bf8f77d45a5a80bc2",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 3,
+      "through_deg": 10,
+      "leg": "out",
+      "original_summary_sha256": "b0c91d0676983daa729b1e227f84c02706192b7bb860c0ff65f35ffa64c28c77",
+      "retained_curve": {
+        "path": "results/runs/47329819390/extension-1-D150-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/phase_history.csv",
+        "bytes": 919,
+        "body_git_blob": "cc9d3a6c3f5b6326789db953ff3d7b6e36a481a8",
+        "sha256": "eb2a6f05dada48c962bb8d3b6974d2eb4682337d9663a8cdcbb393ba92c7c864"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 76566,
+          "sha256": "66285e8eb2a11c4a12ccf78e56b6b18f8733a3adc4ade32408aff5fd84cd2c7c",
+          "body_git_blob": "b556c05812fe579231afd6d3682263b4d5fb417e"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 76546,
+          "sha256": "7f6bcc3d16de3c08f6ee2bf3d93f4acf44275ac0c13a756425a67e1034b46ed4",
+          "body_git_blob": "1fbd36db864e7a19965791822cbb84ccfd4b0687"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 129819,
+          "sha256": "652350aea17e9efeb8692783dfa2c1fc21c8727e5e7d2d300b22b3aabee5d5fd",
+          "body_git_blob": "efb63186142fd81580b36b8f6e759b804919cbc8"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/phase_history_figures/figures.json",
+      "bytes": 2619,
+      "git_blob": "689e6fa1578bcdc8ac3c4c3fa9338056bfb263ee",
+      "sha256": "348d3668b9a52023e4e7a675e2059232b2a7aa04ee2eb23b5229342df8ce9b83",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 2,
+      "through_deg": 5,
+      "leg": "out",
+      "original_summary_sha256": "273a388453ade109a512a9ac2672cedd287109000b7b872c4b8e5b2236ddfaeb",
+      "retained_curve": {
+        "path": "results/runs/47329819390/extension-1-H020-archived-material-frame-cached-actual-step5-prefix-resume-manifest-path/output/phase_history.csv",
+        "bytes": 596,
+        "body_git_blob": "e7d69a687f081398dd339b42a0789fd55e048593",
+        "sha256": "00c7e36689198d3bad8162fa78caecfadf67222efbfc9e12fc8b993c8ded640d"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 83279,
+          "sha256": "cca21c56d1281d9a403ef4f053b8286942dffd92dda62d93b39b038b7515d16c",
+          "body_git_blob": "204cf85435f7dee803ae947d888724ed3bd1559e"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 74225,
+          "sha256": "80f81f77975ada8f950465b0f473bdb083830a8d4e485b465673e6aa33213ec6",
+          "body_git_blob": "f956f2f5a79e10c5d1a6a659362afd6be2e8fba2"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 131471,
+          "sha256": "1a84a2973f1c6a8643872601ebf34aa31fa7c887ef2540675d9bbbb47a7bb4e1",
+          "body_git_blob": "11d73bfe92ac1d9eccca9812065a7ad8197ed831"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/phase_history_figures/figures.json",
+      "bytes": 2989,
+      "git_blob": "3273e1d61f556d98a09abc789157c8476845ede7",
+      "sha256": "96e473f15069fed15c290514109ac4c6c28f48bc62e52d77cbde8364eccf23e5",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 3,
+      "through_deg": 10,
+      "leg": "out",
+      "original_summary_sha256": "b0c91d0676983daa729b1e227f84c02706192b7bb860c0ff65f35ffa64c28c77",
+      "retained_curve": {
+        "path": "results/runs/47335232192/extension-1-D150-archived-frame-control-replay-resume-step5/output/phase_history.csv",
+        "bytes": 919,
+        "body_git_blob": "cc9d3a6c3f5b6326789db953ff3d7b6e36a481a8",
+        "sha256": "eb2a6f05dada48c962bb8d3b6974d2eb4682337d9663a8cdcbb393ba92c7c864"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 76566,
+          "sha256": "66285e8eb2a11c4a12ccf78e56b6b18f8733a3adc4ade32408aff5fd84cd2c7c",
+          "body_git_blob": "b556c05812fe579231afd6d3682263b4d5fb417e"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 76546,
+          "sha256": "7f6bcc3d16de3c08f6ee2bf3d93f4acf44275ac0c13a756425a67e1034b46ed4",
+          "body_git_blob": "1fbd36db864e7a19965791822cbb84ccfd4b0687"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 129819,
+          "sha256": "652350aea17e9efeb8692783dfa2c1fc21c8727e5e7d2d300b22b3aabee5d5fd",
+          "body_git_blob": "efb63186142fd81580b36b8f6e759b804919cbc8"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/phase_history_figures/figures.json",
+      "bytes": 2590,
+      "git_blob": "156d3a2642411df3a183699406eac706c72b3736",
+      "sha256": "c4d8f020d8c8482d90e39d9fa73657c6e73081d61922054c0617df916925976d",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 2,
+      "through_deg": 5,
+      "leg": "out",
+      "original_summary_sha256": "273a388453ade109a512a9ac2672cedd287109000b7b872c4b8e5b2236ddfaeb",
+      "retained_curve": {
+        "path": "results/runs/47335232192/extension-1-H020-archived-frame-control-replay-resume-step5/output/phase_history.csv",
+        "bytes": 596,
+        "body_git_blob": "e7d69a687f081398dd339b42a0789fd55e048593",
+        "sha256": "00c7e36689198d3bad8162fa78caecfadf67222efbfc9e12fc8b993c8ded640d"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 83279,
+          "sha256": "cca21c56d1281d9a403ef4f053b8286942dffd92dda62d93b39b038b7515d16c",
+          "body_git_blob": "204cf85435f7dee803ae947d888724ed3bd1559e"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 74225,
+          "sha256": "80f81f77975ada8f950465b0f473bdb083830a8d4e485b465673e6aa33213ec6",
+          "body_git_blob": "f956f2f5a79e10c5d1a6a659362afd6be2e8fba2"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 131471,
+          "sha256": "1a84a2973f1c6a8643872601ebf34aa31fa7c887ef2540675d9bbbb47a7bb4e1",
+          "body_git_blob": "11d73bfe92ac1d9eccca9812065a7ad8197ed831"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/figures.json",
+      "bytes": 5387,
+      "git_blob": "7c3b1bbabfe3e40102320a49a1de6b6a591861b0",
+      "sha256": "25c65e8117d6ca34dd5ca3c161b62ccc661cff75a6c1221561f7361877f9841c",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 9,
+      "through_deg": 40,
+      "leg": "out",
+      "original_summary_sha256": "4b9bfdc4148c864b077729f819bfa297f99f782796dd8f970688c9e5edbb5ff2",
+      "retained_curve": {
+        "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+        "bytes": 2861,
+        "body_git_blob": "0b48d842029a7ef96f4439730ef4f4fabefda292",
+        "sha256": "b4e29b7c8baf21487d9eb9ec76870de9fcb62b54a807a2670c97e2a02922ac1e"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 78624,
+          "sha256": "0864ad67aa86d0f26bbc7bc2c2e5159942905c9d1ae2ccb4f0ffcc933b9c6ab6",
+          "body_git_blob": "53469c14f11c86973a7d61f7406dc845f8b32d0f"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 87293,
+          "sha256": "dc12cad5827ee37dcc2687f0ff7020053547012c2a08b9ad15066d411598340a",
+          "body_git_blob": "3b223e834f948292ee71b55f7f442d46ab78a776"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 140012,
+          "sha256": "64ad23ce2f7bb215e2c92894fd0d982c2c216397565814921dec31e9a739bf9d",
+          "body_git_blob": "af1fbfec37a2d5b0b62238d34ebaec127858cd24"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/figures.json",
+      "bytes": 4989,
+      "git_blob": "b7ebde778c745da37d6503b6be9aa541f44ef354",
+      "sha256": "312c724c2eacdeebb71576dde15724693765189c3b552a3c1b5baf9ad4cce3a1",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 8,
+      "through_deg": 35,
+      "leg": "out",
+      "original_summary_sha256": "56dd10e350b005c738956d27467bc63e70868d12170d6b61375d71ed6ff4ee5c",
+      "retained_curve": {
+        "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+        "bytes": 2576,
+        "body_git_blob": "444326cbd4b84990eebb1c3b4b6dcb7892db6f94",
+        "sha256": "8c3d43dbc25630a1304f0e90b7824273324e77a23d5e44037dce794ddb16e8f9"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 79434,
+          "sha256": "853d20ddd8e02ab6e8a0694a1a711ec0766e83db3365af1d6f5391d094311131",
+          "body_git_blob": "1376d044c150d6fabd5d54833d546df5f90f0547"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 85577,
+          "sha256": "3bcf904240ceed7c827c6780ef1cc484d8a786a07f4e2902d22a3b3b00253f59",
+          "body_git_blob": "dba3c91cc25ec7645fce29eb2d01589bc7ed82cf"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 154693,
+          "sha256": "b58cb1eb4f448f6243f0c5bd26e5c2fa3d0c1ff7cc37a64eac0ee7bb2fbdfb58",
+          "body_git_blob": "518d108b8086bc23f552f8c058a508a93df99946"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/figures.json",
+      "bytes": 5381,
+      "git_blob": "0f3b42b57c1b43b9cc45092c225f73cbe6dbdfd5",
+      "sha256": "fdc805678818f8658882b390e04108ea50955c455b640688b7f15f41acdfb5da",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 9,
+      "through_deg": 40,
+      "leg": "out",
+      "original_summary_sha256": "46ea7df22e4285dd5853ea9ec13428acf15428e82d49547351b13175bdaf7d07",
+      "retained_curve": {
+        "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history.csv",
+        "bytes": 2885,
+        "body_git_blob": "02a97c8d26c6904ba0995ebf867f57b58893684d",
+        "sha256": "b055050d7ff076259cae9019711b52e760a006ce846161769bce0165ea4ce8b2"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 79981,
+          "sha256": "dcb84e60ee496390c5914395eb09813fb4cfd15fd8f78b03ade75ac894f46ba2",
+          "body_git_blob": "dd920a9ea0d61015100e9de5b30033091c95a9f7"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 91308,
+          "sha256": "55a6137af3404ca5e739242ebe9be043eca0c3613cd7b83516965da7cd787b50",
+          "body_git_blob": "69fcf269c818af2b73dcc4481ff35a69a895650d"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 147389,
+          "sha256": "97d28a8d697ad6fe49aae21da74a6a3d08362463bfff6434e69619c228c131df",
+          "body_git_blob": "4c13d5e4dd4f846a099ffe9496f970af78171d9f"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/figures.json",
+      "bytes": 30157,
+      "git_blob": "5fb3165235ba212ca1e40760aa367d7ed90a8dbd",
+      "sha256": "f8d6cbf1cf99eb2af73966043b93343269206adf166826227aa6b2bbca869da0",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 71,
+      "through_deg": 175,
+      "leg": "out",
+      "original_summary_sha256": "984d44381e0fd042200b46c06f958eae692186ebb7d5fe37a13e674fda506ddd",
+      "retained_curve": {
+        "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history.csv",
+        "bytes": 23205,
+        "body_git_blob": "3f3cff2824ad4b5076172b01d84c7228e5301701",
+        "sha256": "79478193050aec588af7045e9f6f754de25061c3fadd82754fd8da57e0fe7d4f"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 88200,
+          "sha256": "4ad172e1eeef0a4d140b1e30725eaf01ed4941ef55eca9470e5d6c5bc6969841",
+          "body_git_blob": "73d42c7d821aa59ea663dd3b7ee8d6ab605abcea"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 104686,
+          "sha256": "9cea4b23ee716fd9fc7e9d9f1bdfd522b6422c56b67f627293edfcc7f3880b5d",
+          "body_git_blob": "78a39dc2534ac1d5b336f59b5334c58138480364"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 166230,
+          "sha256": "c134db75aa91c5e6b5db90e6736555e3e8276ab1e2ba0bfeec3e513518fde36e",
+          "body_git_blob": "2b1a10e0edc8679163d597a0bd2d67dc17d531a2"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/figures.json",
+      "bytes": 19060,
+      "git_blob": "0abe23534642acbc2939ba34539f66f7d6a0244f",
+      "sha256": "4809f74ee2d24316cdb47f86f6ecd01d375e8efc84129d9534e5083e01c8348f",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 43,
+      "through_deg": 150,
+      "leg": "return",
+      "original_summary_sha256": "9ef19b8e2a0a4fae6985eddcd8a34e9b07f1d117a7a6b5d81af47826d7ffed3c",
+      "retained_curve": {
+        "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history.csv",
+        "bytes": 14118,
+        "body_git_blob": "f2785764df36b7b9c26465152f694f4e99855c44",
+        "sha256": "5f0228f035e87284d3666d4ea67ac41b1004da5a68acf2eb14dc528c4a7b40f0"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 91044,
+          "sha256": "6691f040b37764d42daff892cfc985da8d9a20eefccf2bb486288e5c095c4351",
+          "body_git_blob": "6f0a36573974bd5ffce6ee22366890f5c45a119c"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 114555,
+          "sha256": "5fdf13aeaa45b9cb983ad36866e9c087698162060d869b679d752d551e5cede4",
+          "body_git_blob": "a3a70fc7c6d1875f161f41493b964c82c6efc5b0"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 180683,
+          "sha256": "6e063d404cf91a4109e05cac540a1b54c24a95a79ef1a3c6a80c08b4ca02db79",
+          "body_git_blob": "d694bcf444d87656f0b6b5c1b876df85184d10e4"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/figures.json",
+      "bytes": 13775,
+      "git_blob": "a8bf06b4166b9e334323c31fdd8e1c4ed7da1915",
+      "sha256": "ab78e341b8897b50e2c17c02b22f71db0df2cc80cbd5b63c183288060bd375f1",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 30,
+      "through_deg": 145,
+      "leg": "out",
+      "original_summary_sha256": "ccd611540b0e7d674f3f434e7214c2e36937aa9cdcd48d6569f2e444d356e011",
+      "retained_curve": {
+        "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history.csv",
+        "bytes": 9764,
+        "body_git_blob": "81e11dbb38914d9401a11d7856ac14c5598cc51f",
+        "sha256": "76a4541b4c5a535db8ab777c5c1e9a8e573ad43c97b80ba32efdf6385eb24f83"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 82341,
+          "sha256": "4b48bc3404147fd7a316cd143912a9bd9156102dc26344d96bf3f04b5ebbd7a0",
+          "body_git_blob": "b9987db2bfb644d9fce576527d77eb5979b274e3"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 90503,
+          "sha256": "c788db128dc61b7ff1f6366c8471c5fec0ba7127d4226158a40e5fa2517859ce",
+          "body_git_blob": "c66fba8bd822379ee09b3ba4ece9e82cffc5148f"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 147415,
+          "sha256": "63310fd51018cdf2f11ea38a7980c0ef4e9ac3099c88166e4b0b7b5a8b2e3650",
+          "body_git_blob": "b6696383975ebeb82ae3dacb43a24debe46dea99"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/figures.json",
+      "bytes": 19075,
+      "git_blob": "b76fab71b0736dcaf88ec09b4eb6e2a369d63b8b",
+      "sha256": "478112ae84ad98531b7aa8de9ffc703b011febdd4ceaf54cb5738cc98dc9aed9",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 43,
+      "through_deg": 150,
+      "leg": "return",
+      "original_summary_sha256": "c16d27ea8382dd6772611fd7ef29fd19278bd0a6d492a289f64f7ad32c9ebcc3",
+      "retained_curve": {
+        "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history.csv",
+        "bytes": 14258,
+        "body_git_blob": "7403e28bacaa8aa652ce26217b23d963e5b31be0",
+        "sha256": "2615ec0809f913f58f2c456a5fc19814c9c81ee608b8108e50d2135df041306e"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 91043,
+          "sha256": "c845e707bae8058489e7662da180d18c01d0fd51a3bcf48592dc5d77b6bf2f9c",
+          "body_git_blob": "b96182237a6eeb6bfad24e2445022918ba329d81"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 117941,
+          "sha256": "bcaef8dda6a076e99232b5cb0163c2eb1f498c508c3dd1efed471afcf885fd27",
+          "body_git_blob": "e9ea5cb14bac74c38a1130389219e7abfa8579e5"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 179724,
+          "sha256": "34a6eda04b8fed4d03b632b3e6700d7e65267846a8a5bf616cf96639b6af0ad9",
+          "body_git_blob": "3b43bed0c92bb33f292b7802fc2bd682c8c8b4a6"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/figures.json",
+      "bytes": 36667,
+      "git_blob": "f722565201b9bdc35cb949b0834daf1b0a3926ad",
+      "sha256": "1cc450aa8c270a84b2c1c10b3715feaf46680f09f45ae24cd364a610dfdc06d0",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 87,
+      "through_deg": 145,
+      "leg": "return",
+      "original_summary_sha256": "2d1ca41c95356a5a457edae37ce71546c701050cbed0fbbceffbcebb2798e1fd",
+      "retained_curve": {
+        "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history.csv",
+        "bytes": 28490,
+        "body_git_blob": "975014c8293236043da7e7d685d2a7d9ea821c1a",
+        "sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 92149,
+          "sha256": "098ce65cf4bb58d0f9ccfe0d3281077c5e8b1630e3e1358c0e2d02bee993b8ab",
+          "body_git_blob": "73eb848c2b6918b64470dcdcf5359904729418d6"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 115360,
+          "sha256": "62ea5896806de7c7e4c02f16f29402dba7c1b670ebd1c33d70a8354b02c43e70",
+          "body_git_blob": "e98b6c2a73eab25fb672431ba4a2283c2354da18"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 180977,
+          "sha256": "3a295c443bb28f5726718bdb19a01ac2fb7bdccd911070e5622cba1b5522590d",
+          "body_git_blob": "c2ec64c96b0c79bd025e6b92cd6e2d9a647140e2"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/figures.json",
+      "bytes": 29106,
+      "git_blob": "436a65fa15286f38c1d6ed90b664ee00c072cc65",
+      "sha256": "058936c5b0467f8ec0cb6077af69f19ff3636b707cd46f19fbd1bb8cf3805617",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 68,
+      "through_deg": 25,
+      "leg": "return",
+      "original_summary_sha256": "180a555b27835e370df59608f2f0d81dca0a35718a1f7361b1e6733283249f25",
+      "retained_curve": {
+        "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history.csv",
+        "bytes": 22448,
+        "body_git_blob": "1dfea9ff4b0e335b2bf5765ff1e6acbebb5b2cd3",
+        "sha256": "7fc4421eabc5d681a086e448215f42a483751e19080b5a9d967362e342c4f157"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 92981,
+          "sha256": "e6e7c69f8536ed2570a0c4446707ced8d813ba1c3bf066daf3e7093882ae6650",
+          "body_git_blob": "490b9c0b51598cc4c11143da5752bd119c766e68"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 117973,
+          "sha256": "e0b0312e4a5a6ea810103dce35eaafff7a782c11f4476787d3a7a7cf71e0c79a",
+          "body_git_blob": "08a48a9e71b0f60c684e41c031afd68bcfc8ed05"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 185921,
+          "sha256": "ba82a77c6ac41bb09a64f116ac9d464f48a586b920dfb1f395c15769071234bf",
+          "body_git_blob": "6385eb1c90fd8dd487f314fb2f48113ff38b405b"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/figures.json",
+      "bytes": 18673,
+      "git_blob": "d0f7cdc79d32172f277507cb2b62a55ea5aabd4b",
+      "sha256": "c24725f9f2b90f800df6c20a80490ca4b99e746b87922bff5e2bd30196287ead",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 42,
+      "through_deg": 155,
+      "leg": "return",
+      "original_summary_sha256": "adf5ecb64e44bc349116ad205ff223a640fff1e2c239220d3fbe0b3ee41c1af2",
+      "retained_curve": {
+        "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history.csv",
+        "bytes": 13796,
+        "body_git_blob": "88f3276528bf8d12b388aff7441aef75126bec6d",
+        "sha256": "f07a12e63646692c13a3797c59a8ad4ea68abd6a580c462e4f69be961aa5ab94"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 93362,
+          "sha256": "a18c37d252139811347193ef173a1318de0db7915f747f7de2276dd69e678fc7",
+          "body_git_blob": "264fadb689bc465a763888701ce085fe80482501"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 116040,
+          "sha256": "0c0bdb411c5dcb51708d6c110d920ebb38a776b3ad2097aa1e5719d20ef23881",
+          "body_git_blob": "43fed392362d588d61168a4a6bed73388d3da9ce"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 181223,
+          "sha256": "8066cd63996f54fa084f2bb3181ee92ff64c5949691ca86f0478f86a6ae77250",
+          "body_git_blob": "8c484495c865fda0d90dcb5703564df81bb17732"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-contact-H020-soft-free-out295-K20-1043-current-G5-from-last-field/output/ritz_result.json",
+      "bytes": 82671,
+      "git_blob": "2306753fa464cdfe5b3fe5c5498c0ec3cc0b97f3",
+      "sha256": "97bd17ca4f80ce216389e31b9e28c15fd793ae57fffd3ec08e0c330feba88503",
+      "kind": "retired_radial_detail",
+      "retained_formal": {
+        "path": "results/contact_H020_soft_free_out295_phase_K20_received_4f20805d.json",
+        "bytes": 41696,
+        "sha256": "60e078d1127f7aa7ae2ee6949c2892f0a31b0d4defa342196eeb3c8b2d1c60ab",
+        "git_blob": "8bd389d61cb46b6bea2c465521ad9ee207c6f05b"
+      },
+      "K": 20,
+      "endpoint": "completed/a9c26dae126a3235c647bcf130cc85343e76024d11e479b2c1ad30502e00db1f.npz",
+      "x_sha256": "0722fac6b5626ddbf46e9c24a2f58fdc9b9122b305681b19e8f45905133e6a7d",
+      "d_sha256": "7d9a36bb3d381e8c9c3971544c0d1e7434b6bb6ce0ec91d65a27a7dba51339c2",
+      "retained_spectrum_classification": "resolved_positive",
+      "allowed_directions": 1043,
+      "shell_J": 0.003887443418104754
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/figures.json",
+      "bytes": 18260,
+      "git_blob": "190cfadc15f2b6ed47fc5535f3b0d0a256db729e",
+      "sha256": "f3ad000221de48b0c9476f6335c9f97e00e371cdf045dfb70c47f126d8cac751",
+      "kind": "superseded_plot_metadata",
+      "actual_controls": 41,
+      "through_deg": 160,
+      "leg": "return",
+      "original_summary_sha256": "70956825c833e94fca9d00c8a05b37b7f017105f1f15a8ce0170e82b529a9138",
+      "retained_curve": {
+        "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history.csv",
+        "bytes": 13445,
+        "body_git_blob": "28b1a9660b5b556af7688e9c02d0377f742a0cc6",
+        "sha256": "a07eced98a43ad810881b06559542ad471cbf0261def466e58977ba3fdd3dda2"
+      },
+      "retained_figures": {
+        "amplitude_vs_orientation.png": {
+          "bytes": 91990,
+          "sha256": "66abaefa37a4100f728de05d4fab9ea230efe6cff2be6c5a38e0e0b2f3084088",
+          "body_git_blob": "0782058ed48019408ae4d988b9eaaaa5658b5fa2"
+        },
+        "energies_vs_orientation.png": {
+          "bytes": 110749,
+          "sha256": "af71d0d5928784566b74c62715cf4326a53cb4d5d168ceabebb442d2726540f7",
+          "body_git_blob": "069968d7cc70f2e7316cd9736f1a24104c6afbe6"
+        },
+        "torque_and_strains_vs_orientation.png": {
+          "bytes": 181599,
+          "sha256": "7d9d993438b95d35dd1d34cb58a550c76134229b1575c05d64d3b2c17348f958",
+          "body_git_blob": "ad45da6362e66cabb6c59a724966555c875c6915"
+        }
+      },
+      "csv_matches_all_plotted_node_registrations": true
+    },
+    {
+      "path": "results/runs/47461397725/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "bytes": 24291,
+      "git_blob": "58184980075475ecaab5bc49e7988009ba358cda",
+      "sha256": "4d7fb5cb695c08da2cc176431a0d2495819a0409a38aeeffa71fded54c5c6c96",
+      "retained_applied": {
+        "path": "results/runs/47461397725/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+        "git_blob": "15969bf815bb92e3d3f3f732e55a3c90c38a0efe",
+        "bytes": 776,
+        "sha256": "19e99876625f667f0cad96012c318bd8cf353faed116d243185f8cace83d4649"
+      },
+      "prior_manifest_bodies": 55,
+      "prior_manifest_bytes": 15989900,
+      "prior_registry_sha256": "60756c0065213ad719149ca736ff2a8e58bc4383f9787ef6c4b931647a38ad60",
+      "kind": "applied_storage_plan"
+    },
+    {
+      "path": "results/runs/47464909476/extension-1-contact-H020-soft-free-out295-actual-K20-to-K24-phase-fine-1247/output/ritz_result.json",
+      "bytes": 85581,
+      "git_blob": "91f212c682b92d30f30009cfbed595ff69a42e83",
+      "sha256": "ab128ae2f23756aa6b1429d7372755161f42bddbfedc60447c674541b433ba3c",
+      "kind": "retired_radial_detail",
+      "retained_formal": {
+        "path": "results/contact_H020_soft_free_out295_phase_K24_received_4f20805d.json",
+        "bytes": 41945,
+        "sha256": "35aa1336e6e4e0b124f91e811aa635a4379c8451e7e709e34b8867d66623f565",
+        "git_blob": "21aadc785b8575176b9dbe500b602a7cb5e389ab"
+      },
+      "K": 24,
+      "endpoint": "completed/b770a6b2fc3e3fbd4b9762f532a58bff6119534b5ef9bf017379efdbd95862a6.npz",
+      "x_sha256": "bf8386788d368cc37285ddd3f1ccdaef2e64a339bb12d2a9a4efd7c5092d6a99",
+      "d_sha256": "e9d95f778e183e32522ee60cbb1df734a2487066ce8a82f66b2a9bc6d2c09f25",
+      "retained_spectrum_classification": "resolved_positive",
+      "allowed_directions": 1247,
+      "shell_J": 0.0038286899280574205
+    },
+    {
+      "path": "results/runs/47470826871/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "bytes": 6439,
+      "git_blob": "448cbe2a1db708cda0a64265309109db0c3ef286",
+      "sha256": "18842b3080d85218697016f3a0b95bdc36db421115263dccedd511458dba140c",
+      "retained_applied": {
+        "path": "results/runs/47470826871/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+        "git_blob": "46b195975d34b4b480e710941f2b176fd3817533",
+        "bytes": 775,
+        "sha256": "5f8b6a7737ac4cba1494fbf3967e4acb1121bea44b43ea21dd9cee369e71ff8c"
+      },
+      "prior_manifest_bodies": 12,
+      "prior_manifest_bytes": 2787372,
+      "prior_registry_sha256": "81a23589ab9472f14bdbc35d19aa44e8ca000f66ffd92b9777f6617477824633",
+      "kind": "applied_storage_plan"
+    },
+    {
+      "path": "results/runs/47473411933/extension-1-contact-H020-soft-free-out295-actual-K24-to-K28-phase-fine-1451/output/ritz_result.json",
+      "bytes": 88260,
+      "git_blob": "772816b28dca38e600fb59b4b0de268bd14c2670",
+      "sha256": "097a61f7473ab3c9a8e09c894e2a5d7d05e18c1cb27fd33eb779d499768c9cc2",
+      "kind": "retired_radial_detail",
+      "retained_formal": {
+        "path": "results/contact_H020_out295_actual_K28_phase_finer_pad_reception_4f20805d.json",
+        "bytes": 50516,
+        "sha256": "13661af4fc6ed6240960b096d80398b1e027d99e774a099740942f99b4366bc1",
+        "git_blob": "92a2c5699dce7630ebf8cb19a9a2c6ebcb6178f2"
+      },
+      "K": 28,
+      "endpoint": "completed/f47e54b9d4e3eaa5dc8c145009a0afb9e9c99b385035015ba2180a50f2003e94.npz",
+      "x_sha256": "1e7a0647896c3a5553313e99d638b34a419dc1a903658fce7512476e13503cd1",
+      "d_sha256": "dabf1714559b62324fe9d8aeaa4d7d3e98cb316a2fc76c23d75f1e87def8a7b8",
+      "retained_spectrum_classification": "inconclusive_contact_tangent_calibration",
+      "allowed_directions": 1451,
+      "shell_J": 0.0037866540283804213
+    },
+    {
+      "path": "results/runs/47475712151/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "bytes": 41272,
+      "git_blob": "da8cdd56a70f6312eb63367bc6c2d1b2f39d11f0",
+      "sha256": "2455953075d67fc4f59c7d4aa20fe05a5636ef40ecf166beb63fc1bb40bcca1f",
+      "retained_applied": {
+        "path": "results/runs/47475712151/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+        "git_blob": "81987d4eeb9cd0a685347beca2d369606a6c0857",
+        "bytes": 812,
+        "sha256": "065c64f32a271d3c923f7b0e61b94047bed3fb3fab0fee10c4846cdc21bca8f9"
+      },
+      "prior_manifest_bodies": 91,
+      "prior_manifest_bytes": 10073273,
+      "prior_registry_sha256": "e62a412870d468e0f4af633d66885265d8deec7ab34862fe47b35e7727327d0c",
+      "kind": "applied_storage_plan"
+    },
+    {
+      "path": "results/runs/47483578121/extension-1-contact-H020-soft-free-out295-actual-K28-to-K32-phase-fine-1655/output/ritz_result.json",
+      "bytes": 89651,
+      "git_blob": "56da45ccd0d54f5530c23a82739db79e3917658f",
+      "sha256": "a8a62f33be03bfcaf62d7ae95c57128e5bdc4fc39b5f36315003d2609935b8a6",
+      "kind": "retired_radial_detail",
+      "retained_formal": {
+        "path": "results/contact_H020_actual_out295_K32_adjacent_fine_pads_4f20805d.json",
+        "bytes": 50703,
+        "sha256": "02bdd79fb9e10bb592bb6156850e0c2ecd54ffc8d336b3757eab0a8fab0c2fcf",
+        "git_blob": "c739ed2192ba86004dfecc23e35210b00888f0d7"
+      },
+      "K": 32,
+      "endpoint": "completed/2f746c1b907305658223200c1b7a53cf52494f70040ec396e4e02edcca8b7c97.npz",
+      "x_sha256": "4f4cda0fb557715c99ff853b32bc9636f67520a74c5f1905322b8969a25c253e",
+      "d_sha256": "567ef368cb70ce2fc1572d7f5a0208bcbdaee865a0d004666e726a4cce9e75a0",
+      "retained_spectrum_classification": "resolved_positive",
+      "allowed_directions": 1655,
+      "shell_J": 0.0037589739531039535
+    },
+    {
+      "path": "results/runs/47485623108/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "bytes": 58854,
+      "git_blob": "c44da96bc70ecfe3e053411918ed889ac6679480",
+      "sha256": "9c825e0ab082c9b1e6514d1c0dc7c8a12aa21f71129adb6be78c183ad43b12a3",
+      "retained_applied": {
+        "path": "results/runs/47485623108/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+        "git_blob": "d183c87954a94c8ccf31833bfc66dfaaec67cc9e",
+        "bytes": 814,
+        "sha256": "66a8f064fe8137f46f028afd00c9a967375d9785996871ed626056321703ba69"
+      },
+      "prior_manifest_bodies": 130,
+      "prior_manifest_bytes": 4063950,
+      "prior_registry_sha256": "b4cc30b4aef55ad2ce1372dfe19567b33f205ea8b62c069664a3472ea2600e55",
+      "kind": "applied_storage_plan"
+    },
+    {
+      "path": "results/runs/47487654057/extension-1-archive-old-owned-run-manifest-bodies/output/archival_plan.json",
+      "bytes": 90909,
+      "git_blob": "76cfc3e371916b34630c22ea484c8a651ce2cb16",
+      "sha256": "5daa2049682473be780e0e82dca6f773ebc63ce80c170abc70684b81a8db7bf5",
+      "retained_applied": {
+        "path": "results/runs/47487654057/extension-1-archive-old-owned-run-manifest-bodies/archival_applied_4f20805d.json",
+        "git_blob": "6c57d8022c9c32d31dc7df4e736a68911f7cf872",
+        "bytes": 813,
+        "sha256": "a84175d15ea78553cb280b4ac49628af8e52b4f3c59d568f18e3b607cfb8a4a7"
+      },
+      "prior_manifest_bodies": 202,
+      "prior_manifest_bytes": 2088888,
+      "prior_registry_sha256": "30bfd23a96290451085d7279b153aee7c6ca4da79ccf36fa003a5ba080f4e59b",
+      "kind": "applied_storage_plan"
+    },
+    {
+      "path": "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/output/ritz_result.json",
+      "bytes": 91036,
+      "git_blob": "1fb4aab57065572d1a260be9f15e958cf85d5ef0",
+      "sha256": "f7659b8ee5e21cff3a843dd7077aa9ea055ad286603f672e0827828fa8f024c2",
+      "kind": "retired_radial_detail",
+      "retained_formal": {
+        "path": "results/contact_H020_actual_out295_K36_adjacent_fine_pads_4f20805d.json",
+        "bytes": 50852,
+        "sha256": "c06c27f9ddd3097c3bb818512aac5c9ef567f8ca68c5d894eda1d99e38019d75",
+        "git_blob": "3c3ac444570163ae65c25adfe085870859f2d821"
+      },
+      "K": 36,
+      "endpoint": "completed/987fe1f4b39a85540b757a747b7cdd1c00efe3b71d855f2c31b58252a461a0b4.npz",
+      "x_sha256": "3d669111e3ac625a309dae72bc490ead47405f75bceac034170647f707a08d37",
+      "d_sha256": "0d60b59b148a40627e05c9bffcd7a18d9d1f3c73c7d37629973cef71fc08a363",
+      "retained_spectrum_classification": "resolved_positive",
+      "allowed_directions": 1859,
+      "shell_J": 0.003749782481211018
+    }
+  ]
+}
