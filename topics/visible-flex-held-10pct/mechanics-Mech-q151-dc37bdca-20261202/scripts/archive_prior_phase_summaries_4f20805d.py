@@ -36,6 +36,12 @@ ALLOWED = {
         (353755, "b6c52e311ccaaeb44d64ce9fc4b68f9d18236ac6", "amplitude_D150_actual_zero_face_history_4f20805d.py"),
     "results/runs/47462810417/extension-1-H010-own-45-degree-zero-face-actual-outgoing-and-return-history/output/path_summary.json":
         (155239, "c492019664c988977ffcb106337dbd59c2b29cdd", "amplitude_H010_actual_zero_face_history_4f20805d.py"),
+    "results/runs/47404844908/extension-1-H010-actual-35deg-iteration65-cached-G3-inverse-continue/output/path_summary.json":
+        (41427, "3622f97b81cf337da88866abaf992df45a519899", "amplitude_actual_history_from_archived_force_4f20805d.py"),
+    "results/runs/47481123765/extension-1-H080-return165-actual-iteration2-mapped-current-source/output/path_summary.json":
+        (217446, "999b856bb45089a8e6c2dc44d2ccc45088a24b54", "amplitude_actual_H020_H080_return_registered_source_4f20805d.py"),
+    "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/path_summary.json":
+        (160172, "ab71f75ad31c055ff586f11c107d4de0d3f3be25", "amplitude_H010_actual_phase_history_from_mapped_checkpoint_4f20805d.py"),
 }
 
 def git(root, *args):
