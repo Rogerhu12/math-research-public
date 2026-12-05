@@ -1,8 +1,38 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–397。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+下段为本会话最新全局核对，较早 R340–397 的记录保留于其后。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
-## 当前直接缺口（不同对象分别验收）
+## 2026-12-05 05:11 UTC，全局核对至 R421
+
+设 $\xi$ 是一次完整选择，包括腰半径与材料角钟、负侧和正侧径向度量，以及需要时三个前沿的位置和系数。对这同一个选择，令 $Q_-(\xi)$ 是真负盘外圈混合二形的原函数，按 R399 的匹配法向定号并固定加法常数。令 $C_-(\xi)$ 为同一外圈的圆向二形，$C_+(\xi,Q_-)$ 为规定该完整混合行、闭至正规极点的真正正帽的圆向二形。当前宏幅路线的充分命题只有一条
+$
+ \exists\xi\in\mathcal A_{\rm geom}\quad
+ Q_-(\xi)\text{ 落在该正帽真实定义域},\qquad
+ C_+(\xi,Q_-(\xi))=C_-(\xi)\quad\hbox{在整圈上}.                 \tag{*}
+$
+这里 $\mathcal A_{\rm geom}$ 要求原有向反射、材料与标架周期、保留足宽的精确圆弧、负带存在嵌入、正帽主曲率及极长等**同一成员**的预算。R385 的插柱、固定标记和反射随后给连通闭面、固定 $g$ 的精确 $C^2$ 连续嵌入族以及含反射的 $\delta_E>0$。R395 的冻结窗有 $D\le4.432$，R401/R404 的守端窗有 $D\le4.445$；在各自适用的共同形状预算下，$H$ 含内点、直径至少 $.900$，$\delta_{\rm hold}>.22358$，reach 至少 $.135$。后两个常数分别严格高于 $.05\cdot4.445$ 与 $.03\cdot4.445$。证明 (*) 就完成题目；选择某一种求零技术不是验收条件。
+
+**哪些门确实已消去。** [R399](results/R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md)、[R407](open.md)、[R413](results/R413-classical-root-curvature-and-strong-continuity-of-the-complete-mixed-chart.md) 已给冻结七角 $p=0$ 原负体一张同完整 $B$ 的真实正帽，且真实 $C_+$ 至根连续、全盒有共同 $C^{2/3}$ 界；寻找第二侧全 $B$ 不能再列作这一输入的未知。[R415](results/R415-true-rim-circular-moment-differentiability-under-interior-metric-control.md) 给固定 $Q$ 的正度量变分对真实根矩的导数。[R417](results/R417-open-finite-circular-images-at-the-true-parabolic-rim.md) 在该同一基点及其已证正度量族，给任意有限非恒定 $C$ 矩真局部开像，并给保持已配有限头、下降整个加权尾的实际方向。它的对偶证明还排除了除原四分之一周期泛函以外的光滑湮灭子。[R416](results/R416-local-smooth-positive-root-jets-on-smooth-primitive-arcs.md)、[R418](results/R418-differentiating-the-complete-positive-root-primitive-chart.md)、[R420](results/R420-positive-airy-calderon-symbol-on-the-genuine-physical-jacobi-space.md) 给光滑接收弧的真正正端根 jets、完整 $Q$ 方向的 Hadamard 导数、该 Jacobi 态上的 $-1/3$ 阶 Airy 主行及严格更低阶余项。[R421](results/R421-cross-axis-parametrix-for-the-true-positive-mixed-response.md) 随后给跨 $B=0$ 的正侧参数子和无损的同 $B$ 双侧输入估计，使用实际 $C_+$、$C_-$ 各自的值。[R419](results/R419-smooth-two-foot-coordinates-and-punctured-three-cycle-return.md) 证明 R404 自身三个前沿外的真实双脚及返回图光滑。上述结果消除了真实单侧算子和根正则的存在门。它们没有把零放入一张已证明大小的非线性像。
+
+**不用全逆的存在命题。** 从冻结 $p=0$、同一个 $Q_-$ 出发，找一个保正帽/几何的可容许正度量族，其中
+$
+ \mathcal E=\tfrac12\sum_{n\ge1}(1+n^2)^{-4}
+       |\langle(C_+-C_-)\cos(2n\theta)\rangle|^2
+$
+有一个可以实施 R417 极部双向变化的局部极小点。R417 的完整尾下降排除 $\mathcal E>0$，而真周期和单号比较排除剩余非零常数。等价的充分方案是取**同一个**几何可容许紧类，在对每一 $N$ 的真实帽上消前 $N$ 个非恒定矩，或使这些矩各自趋零，并保持穿过弱根极限所需的全域同度量控制；由 R396/R413 的同子列紧性和周期再得 (*)。在固定 $N$ 的局部开像不能推出这样的公共紧类；置入任意有界控制球只保证在闭球上取得最小值，还须排除激活边界上的非零最小值。正度量族中第一矩的严格过零即使完成，也只支付 $N=1$。按这条路线，三周期、折点和高频逆都不是必要条件。其核心剩余命题是公共可行域、边界或总步长的控制。
+
+**若采用守端三前沿控制，需合并的命题如下。**
+
+1. 在某一 R404/R409 的真实自洽成员上，先付 $Q_-$ 的整个 R399 盒或另一真正物理正帽图。把守端参数改变后的真实 $C_-$、正度量、两端斜率和几何一起冻结。$p=0$ 的 Q 盒及其正帽数值不能移给 $p_*$；平滑守端腰与另加三前沿的腰也必须区分。自洽三周期及 $ .939<d<.956$ 已证。真实 $G=(F^\phi)^3-\pi$ 的曲率符号、实际需要的翼和扫描范围仅在采用相应 Abel 方案时需要；有限轨道本身不蕴含 $G$ 在整翼恒等。R419 付了去掉前沿后的高阶光滑性。
+2. 对这一成员的**完整**几何匹配导数，证明实际腰端到严格负带、径向变分产生的两类特征换支、再到末端简单根的双支传播公式。须给每支相位、非零系数、正负根实际背景、与正侧 R420/R421 同一范数中低阶紧余项。R398 已付特定单侧前沿的首值与首角导；R419 的坐标光滑性也已付。它们均未提供该完整负传播。三个双侧前沿在同一真实周期的兼容需逐支证明，包括反射给的实条件、其主系数的全周乘积和可能的剩余共振。三个独立可选腰系数并不保证三个接收约束在匹配方程中同时消失。
+3. 在保硬圆弧的真实控制空间证明整个高频行可解。若消元得到 $u\circ G-u=f$ 且 $u=0$ 于固定弧 $I$，则 $f=0$ 须在 $I\cap G^{-1}I$ **逐点**成立。在无固定点的开翼另有 Abel 钟中双边轨道和的整周期函数条件。须证明实际径向和弧外腰自由度同时支付它们，含两函数块互相反馈、所有符号和两端正则。抽象慢支 Fredholm 引理、有限三脚、冻结共振或单个周期条件均不能单独替代此命题。
+4. 对同一完整算子给有限边框（含独立周期/标量及任何前沿相位条件），随后证明可达真实全函数零。可用含当前全残差的有效 Newton 邻域，或有同一几何紧性的延拓/度。若以随控制变化的自洽前沿为坐标，需实际 $S_p\ne0$ 的局部选支或将有限配位一并放入真实的度。小邻域的满射、形式上 Fredholm 指数零、或不同对象上分别很小的残差都不提供此非线性存在。
+
+**换对象的核对（03:10 至 05:10 UTC）。** R351 已有同一精确非同余闭族、固定握区和足够 reach；在它自己的分支证明 $\delta_{\rm hold}\ge.05D$ 仍是最短独立替代命题。[Hu 的原定理 A](https://hexagonmath.org/2611.00534v1) 给精确光滑闭球面周期族及两个逐点固定区，未给本题两个无量纲几何下界。此次原文/新文献复核未见已给这些比例的后续定理。邻题 [larger/R1320](../visible-flex-larger-amplitude/results/R1320-a-certified-cartesian-descendant-of-the-fixed-3675-chart.md) 在新 552 坐标后继上严付 $D<2.56925$、全时 reach $>.1 D$ 和材料位移 $>.20177D$，其固定目标独立网误差仍约 $.00386$ 且不是整域上界；材料位移本身也不是本题的整像握持位移。[larger/R1317](../visible-flex-larger-amplitude/results/R1317-exact-positive-widened-shoulder-radius.md) 给精确正肩半径，缺该度量的空间实现。[new-mechanism 的两球极盘与全桥回执](../visible-flex-new-mechanism/notes/2026-12-05-47481100143-two-noncongruent-spindle-polar-disks-retain-their-entire-shared-metric-while-the-moving-bridge-misses-the-full-tensor.md) 给两个真等距活动极盘，但同一整桥独立数值误差约 $.159$。held-10pct 的新回执继续各自材料相位，母题本时段没有路径提交。上述对象没有取代 (*)。
+
+因此这次的实质收缩是从缺真实正侧导数/边界符号变为只须构造相容的另一侧、整体控制和真实零。对具体同一候选，最短验收链一直是 (*)。考察负端、三前沿、Abel 和有限头，是一条求零方法的分解，不是已完成多个构造完整闭体的独立步骤。
+
+## 截至 R397 的各路线历史接口（按各自对象）
 
 1. R351的同一已标闭族已付精确性、闭嵌入、全时reach、固定有内点H及含反射非同余；尚须证明该族有满足held≥.05D的实际参数，不能把其他有限腰的位移界移给它。
 2. 原宏幅R347已给同一真半解到周期负腰；R370在实际非零残差d*附近给完整非线性局部section。须证明零属于此实际像，或构造度量/嵌入有合适C²紧性且保几何余量的趋零真解列。R384付首条原物理腰行真零；R386给同一有限切口的真平终肩且整接合等价于一条完整odd函数相等，所有独立period/scale均已计。单个或有限多个观测归零仍不消该函数，也不付薄停肩的reach。
