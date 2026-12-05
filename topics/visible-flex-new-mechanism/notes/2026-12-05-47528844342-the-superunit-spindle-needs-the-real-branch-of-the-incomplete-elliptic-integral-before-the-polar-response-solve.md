@@ -1,0 +1,11 @@
+# The superunit spindle needs the real branch of the incomplete elliptic integral before the polar response solve
+
+Run 47528844342, job 145701314833, recovered the actual initial spindle data $S=1.004999958124994$, $s_{\rm pole}=6.925201382626209$, $\theta_{\rm inner}=.62$, $h_-=.9726054037889741$, $h_+=1.017394482397184$. The true hard collar boundary is $|s|=6.3021014085887135$, and the recorded initial pole chord is 2.5459983572962868. The southern cap matched all six initial physical traces within $8.89\times10^{-16}$. On the northern cap all five derivative traces matched within $3.34\times10^{-16}$, but its position trace contained a NaN. The first finiteness test used an ordinary maximum and missed that NaN. The right-hand side of the first eight-column reduction then failed the finite-array check. No reduced linear system was solved and no finite continuation station was selected.
+
+The positive spindle profile involves the incomplete elliptic integral $E(\eta\mid h^2)$, with real domain $|h\sin\eta|<1$. The original direct real-valued library call returned NaN for $h>1$. With $\beta=\arcsin(h\sin\eta)$ and $|\eta|<\pi/2$, the real profile can instead be evaluated as
+$$E(\eta\mid h^2)=h E(\beta\mid h^{-2})+(h^{-1}-h)F(\beta\mid h^{-2}).$$
+Both sides vanish at zero. Differentiation using $\cos\beta=\sqrt{1-h^2\sin^2\eta}$ verifies that their derivatives are $\sqrt{1-h^2\sin^2\eta}$. The two material derivatives in the recovered evaluator use this integrand and its derivative directly.
+
+The revised evaluator explicitly checks all six traces for finiteness. Its main commit is `7450ed358ecc90a265a3653dd44baa29908a14a6`, source blob `94b7353df6d32d18b6a3fd21f88930241bb635d8`. This restores the previously unpaid numerical solve on the same analytic cap input. The failed attempt had 1.114192567 s of scientific runtime including imports. Artifact 15935833579 holds the 784-byte partial summary and receipt, compressed to 909 bytes, SHA-256 `14e4a170ec9116896f39e814838644840b940313f46c0a52f10173da281873e0`.
+
+[Initial attempt](https://github.com/Rogerhu12/math-research-public/actions/runs/47528844342) · [Corrected continuation](https://github.com/Rogerhu12/math-research-public/actions/runs/47529311571)
