@@ -10,8 +10,8 @@ permissions:
 env:
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
-  GUARDED_P: '-.0697'
-  GUARDED_RADIUS: '.000015000001'
+  GUARDED_P: '-.0695'
+  GUARDED_RADIUS: '.003500000001'
 jobs:
   inspect:
     runs-on: ubuntu-24.04
@@ -32,7 +32,7 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-negative-jet-slab-check.py
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-interval-input.mjs
             /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-guarded-strong-slab-check.py
-      - name: Construct the complete guarded input and inspect every 1024th slab
+      - name: Construct the complete guarded input and inspect every 384th slab
         working-directory: topics/visible-flex-exact-nearby/notes
         run: |
           python3 -m venv "$RUNNER_TEMP/jetenv"
@@ -42,7 +42,7 @@ jobs:
           g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -shared -fPIC 2026-12-05-a95a6ced-negative-jet-raw-audit.cpp -o "$RUNNER_TEMP/strong-guard.so"
           node 2026-12-05-a95a6ced-guarded-strong-interval-input.mjs "$RUNNER_TEMP/strong-guard.bin" 8184 12288 131072 12
           sha256sum "$RUNNER_TEMP/strong-guard.bin"
-          "$py" 2026-12-05-a95a6ced-guarded-strong-slab-check.py "$RUNNER_TEMP/strong-guard.bin" "$RUNNER_TEMP/strong-guard.so" "$RUNNER_TEMP/guarded-strong.npz" --start 0 --stop 12288 --stride 1024
+          "$py" 2026-12-05-a95a6ced-guarded-strong-slab-check.py "$RUNNER_TEMP/strong-guard.bin" "$RUNNER_TEMP/strong-guard.so" "$RUNNER_TEMP/guarded-strong.npz" --start 0 --stop 12288 --stride 384
           sha256sum "$RUNNER_TEMP"/guarded-strong.npz*
           "$py" - <<'PY'
           import os, json, numpy as np
@@ -56,5 +56,5 @@ jobs:
           a2=1.323
           print(json.dumps(dict(sampledFullPhysicalB=float(max(abs(B))), sampledSlope=[float(min(Bt)),float(max(Bt))],
              sampledQ1=float(max(abs(a2*B))),sampledQ2=[float(min(-a2*Bt)),float(max(-a2*Bt))],
-             sampledRows=part['rows'][:,0].tolist(),allTaylorSteps=len(range(12288)),continuousComparison=False)))
+             sampledRows=part['rows'][:,0].astype(int).tolist(), sampledResidualPeaks=part['rows'][:,8:14].max(axis=0).astype(float).tolist(),allTaylorSteps=len(range(12288)),continuousComparison=False),default=float))
           PY
