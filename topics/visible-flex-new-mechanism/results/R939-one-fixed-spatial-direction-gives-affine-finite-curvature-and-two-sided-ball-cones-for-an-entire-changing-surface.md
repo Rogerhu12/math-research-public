@@ -6,7 +6,7 @@ In one positively oriented chart put \(P_0=dX\), \(P=dY\) (three rows, two colum
 \[
  n=n_0+f_1(e\times X_2)+f_2(X_1\times e),\qquad n\cdot e=n_0\cdot e
 \]
-gives exact affine expressions for the unnormalized signed form \(D_{ij}=-n\cdot X_{ij}-(n_0\cdot e)f_{ij}\) and squared-area support \(a_\ell\) (a lower bound for the area density \(|n|\)). In particular, the second form of the actual new map is \(D/|n|\).
+gives exact affine expressions for the unnormalized signed form \(D_{ij}=-n\cdot X_{ij}-(n_0\cdot e)f_{ij}\) and area support \(a_\ell\) (a lower bound for the area density \(|n|\)). In particular, the second form of the actual new map is \(D/|n|\).
 
 ## Every principal direction and every ordered chord
 
@@ -47,3 +47,17 @@ For vertical \(e\), one class of such material fields is furnished by an ambient
  z_{\rm new}=z+\sum_{ij}W_j(x,y)c_{ij}J_i(z)
 \]
 has vertical derivative at least \(\min(1,1+\min c_{ij})\). If \(\sum_i m_i c_{ij}=d\) for every \(j\), it is the identity below the free region and the same rigid translation by \(d e\) above it. Two different horizontal weights can change the physical height of different points of one old horizontal section. All ambient jets of this field, and hence (1) and (2), remain affine in its coefficients. This construction supplies genuine spatial variables whenever the shape and auxiliary tests for the resulting common-reference movie require them.
+
+## A height speed common to all angles
+
+For a purely vertical map \(z_{\rm new}=F(z)\), write \(y=1/F'(z)^2>0\), \(t=P_0^Te,\ b=(N_0\cdot e)^2,\ a=1-b,\ s(y)=\sqrt{a+b y}\), with \(N_0=n_0/a_0\), and let \(I=P_0^TP_0,\ II=-N_0\cdot d^2X\). The exact curvature conditions become
+\[
+ \pm\left[y\,II+\tfrac12(N_0\cdot e)y' tt^T\right]
+ \preceq B\left[y s(y)(I-tt^T)+s(y)tt^T\right].
+ \tag{3}
+\]
+Indeed the new unit normal is the normalized inverse-transpose image of \(N_0\), with normalization \(s(y)\). The pulled-back second form is \((II-(N_0\cdot e)\,(\log F')'tt^T)/s(y)\). Multiplying the resulting form inequalities by \(y s(y)>0\) proves (3). For any fixed height speed, (3) is a pair of two-dimensional rank-one pencils in \(y'\); it includes points with vanishing vertical normal or vanishing tangential height gradient.
+
+For \(y\ge y_{\min}>0\), \(y s(y)\) is convex, its second derivative being \(b(4a+3by)/(4s(y)^3)\). Use its affine tangent \(\ell_1\) at the parent value \(y_0\). The tangent \(\ell_2\) of \(s(y)\), reduced by \(w(y-y_0)^2\) with \(w=b^2/[8(a+b y_{\min})^{3/2}]\), is a valid lower bound by Taylor's formula. Since \(I-tt^T\) and \(tt^T\) are positive semidefinite, two affine three-by-three matrices impose sufficient entire finite curvature conditions. Their upper-left blocks are \(B[\ell_1(I-tt^T)+\ell_2tt^T]\) plus and minus the left matrix from (3), their off-diagonal vectors are \(\sqrt{Bw}(y-y_0)t\), and their lower-right entry is 1. At \(y_0\) the lower bound and its derivative coincide with the true right-hand side. A \(C^1\) positive function \(y(z)\) determines the actual height through the integral of \(y^{-1/2}\).
+
+In the same variables the two metric bounds are the affine matrices \(yL\preceq y(I-tt^T)+tt^T\preceq yU\). The actual area scale is \(k=\sqrt{b+(1-b)/y}\), a convex nonincreasing function of \(y\), while its reciprocal is concave nondecreasing. For instance \(k\) is the Euclidean norm of \((\sqrt b,\sqrt{1-b}/\sqrt y)\), and \(1/k\) is the square root of the nonnegative concave function \(y/(by+1-b)\). In the orthonormal material frame along a constant height and its steepest-ascent orthogonal, the Dirichlet energy scales by \(k\) and \(1/k\). Horizontal tangencies have the same unit scale in both directions. These facts apply to fixed test functions; optimizing the true boundary energy still requires its Dirichlet or complementary variational problem.
