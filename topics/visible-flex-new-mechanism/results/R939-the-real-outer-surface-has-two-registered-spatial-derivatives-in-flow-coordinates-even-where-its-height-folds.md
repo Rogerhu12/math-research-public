@@ -34,3 +34,20 @@ $$
 All the terms involving $\Phi_x$ cancel. One sufficient choice has nonnegative $l',v',t'$, both donor derivatives $(W_i)_s>0$, positive separation at the same angle, and at each radius at least one of $(1-t)l',tv',t'$ strictly positive. This proviso includes the ends of the stopping intervals. With (2) positive the map is one-to-one onto the orbit annulus between the two true boundary graphs. In fact along every fixed $\Phi$ solve uniquely for $u(x,\Phi)$ and then $w$ is strictly increasing in $x$, including through the two strips. Composition with (1) yields the true material six-jet and exactly the original two complete collars. This construction does not choose a common metric for distinct times. Its metric comparison requires both columns of the resulting actual spatial derivative, including their mixed Gram coefficient and their prescribed hard labels.
 
 The pure [outer two-jet routine](../scripts/r939_develop_the_true_outer_two_jet_in_anisotropic_orbit_coordinates_from_a_center_support_without_inverting_outer_height.py) and [two-collar routine](../scripts/r939_match_two_true_material_openings_in_an_ordered_orbit_chart_and_pull_back_the_same_outer_surface_with_both_spatial_derivatives.py) express (1) and (2). Their finite inverse residuals and sampled ranks require independent validation for each concrete surface.
+
+## Variation at fixed orbit coordinates
+
+**已证明。** Hold $A$ and $r$ fixed and vary the center support by a smooth field $\dot H$ that vanishes on both true hard open collars. Their material maps in (2) then stay fixed. The following formula also permits independently varying interior material labels. Set $\eta=n-p e_z$, $D=\eta\cdot AX>0$. At fixed $(w,\beta)$ one has
+$$
+ \dot X=AX f,\qquad f=\frac{\dot H}{D}.                                   \tag{3}
+$$
+Indeed the velocity at fixed flow coordinates is parallel to $AX$. Changes in the center foot add tangent vectors. At that foot the normal component of the velocity is $N\cdot(\dot C+r\dot N)=\dot H/a$ since $\dot C=\dot H n+\dot H_\phi e$ and $\dot N\perp N$. Dividing by $N\cdot AX=D/a$ proves (3). No derivative of the unknown varied inverse map is required.
+
+For either coordinate $i$ on the reference chart, differentiate the actual center foot $(Z,\phi)$ along the unperturbed material or orbit column. Then
+$$
+ \dot X_i=A X_i f+
+ AX\frac{\dot H_Z Z_i+\dot H_\phi\phi_i-fD_i}{D},\qquad
+ D_i=(e\phi_i-p_i e_z)\cdot AX+\eta\cdot A X_i,\quad
+ p_i=H_{ZZ}Z_i+H_{Z\phi}\phi_i.                                             \tag{4}
+$$
+Here (4) uses the fixed-label variation. If $w,\beta$ also vary, add $X_w\dot w+X_\beta\dot\beta$ to (3) and the ordinary material derivative of this addition to (4). Those terms use (1). The true metric variation is $\dot I_{ij}=X_i\cdot\dot X_j+X_j\cdot\dot X_i$. This works without differentiating the center support a third time. The [shape and material derivative routine](../scripts/r939_vary_the_true_outer_position_and_both_material_metric_columns_at_fixed_orbit_coordinates_of_the_moving_center_support.py) returns both physical columns and $\dot I$, including independent material variations. The geometric exclusions and global injectivity hypotheses above still apply.
