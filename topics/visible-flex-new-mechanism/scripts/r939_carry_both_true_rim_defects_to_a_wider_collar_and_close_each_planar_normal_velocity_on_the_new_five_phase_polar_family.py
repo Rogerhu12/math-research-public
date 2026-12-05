@@ -3,7 +3,7 @@ import numpy as np
 from numpy.polynomial.legendre import leggauss
 from scipy.interpolate import make_interp_spline,NdBSpline
 import r939_join_the_quarter_shifted_wide_waists_to_counterrotated_nonround_ruled_caps_by_closed_physical_turns_at_each_world_bearing as old
-from r939_join_the_quarter_shifted_wide_waists_to_counterrotated_nonround_ruled_caps_by_closed_physical_turns_at_each_world_bearing import g,binom,smooth
+from r939_join_the_quarter_shifted_wide_waists_to_counterrotated_nonround_ruled_caps_by_closed_physical_turns_at_each_world_bearing import g,binom,smooth,order
 
 
 def bounded_velocity(z,R,p,acc,phi,degree,extra,harmonics):
