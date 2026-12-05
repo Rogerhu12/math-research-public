@@ -1,0 +1,72 @@
+{
+  "sources": {
+    "registration": {
+      "path": "parameters/a60_released_chord_two_control_response_at_middle_and_saddle_4f20805d.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 2170,
+      "sha256": "eb43745f2f53b9412c473671d808ff5676213fcfe8232bdba7892a1766be5645"
+    },
+    "rank": {
+      "path": "parameters/a60_released_chord_existing_cartesian_rows_and_eight_control_rank_4f20805d.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 903,
+      "sha256": "e6084a1c76601f266db710b47d037dcd4721438e51e4026dfbaf298fc1cc9c93"
+    },
+    "well": {
+      "path": "results/source_receipts/a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 15010,
+      "sha256": "d2ce7d156ce904922d0d5ff58aa0aa330e79c0e10e44da45663425039078eaa6"
+    },
+    "pair": {
+      "path": "results/source_receipts/a90_M11_and_a60_affine_connected_wells_saddles_and_barriers_4f20805d.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 25041,
+      "sha256": "28bb8c92794c6b92c4d2256dbbf3aa2a96d9084ac63e0765eb8b325fbe632c4e"
+    },
+    "run": {
+      "path": "results/runs/47579033572/extension-1-a60-released-chord-two-true-sources-with-eight-constraint-rank/run.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 2520,
+      "sha256": "5e94d48a56d4fd194eb01dfab7315264ef8e2a3a0d30c3813c4893b58806cb02"
+    },
+    "measured": {
+      "path": "results/runs/47579033572/extension-1-a60-released-chord-two-true-sources-with-eight-constraint-rank/output/a60_eight_constraint_released_chord_responses.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 26737,
+      "sha256": "93b2ffc3aa2d1c01a4d4c7a6c18c45162d4d76695aa0c6ee93b3f1b5cb8369c0"
+    },
+    "middle_G3": {
+      "path": "results/runs/47579033572/extension-1-a60-released-chord-two-true-sources-with-eight-constraint-rank/output/complete_middle_G3.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 4626,
+      "sha256": "8408d388d5aec607877fa4e8978cf060359665f8fdb427370ec25974268270b5"
+    },
+    "middle_G5": {
+      "path": "results/runs/47579033572/extension-1-a60-released-chord-two-true-sources-with-eight-constraint-rank/output/complete_middle_G5.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 4447,
+      "sha256": "ed768db58729c8842d9f5a1fb280117f5187f6b893fd40508fd3b2e72964e531"
+    },
+    "saddle_G3": {
+      "path": "results/runs/47579033572/extension-1-a60-released-chord-two-true-sources-with-eight-constraint-rank/output/complete_saddle_G3.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 4453,
+      "sha256": "ea89030f199695a7a4b9b260c8f6ffd177ca66b20eb24a4419b36888fd8df496"
+    },
+    "saddle_G5": {
+      "path": "results/runs/47579033572/extension-1-a60-released-chord-two-true-sources-with-eight-constraint-rank/output/complete_saddle_G5.json",
+      "ref": "deaae561c45b6b4379603c4abcbee945bdf9da24",
+      "bytes": 4453,
+      "sha256": "a5fdebd21461cd02be6f938c5f229519e22c01b3ebde9df528db23151459a7d1"
+    }
+  },
+  "archive": {
+    "run": 47579033572,
+    "job": 145859045124,
+    "id": 15958201177,
+    "bytes": 15899,
+    "sha256": "87b431ebacd853e501929541997e357e2d5563149d12cc5366d6df50cb744ba5",
+    "head": "2263f74c1bd13ad645905155b733be204de394b2"
+  }
+}

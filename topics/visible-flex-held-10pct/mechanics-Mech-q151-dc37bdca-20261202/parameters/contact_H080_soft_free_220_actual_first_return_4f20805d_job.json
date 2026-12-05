@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-soft-free-measured-100-and-next-field-to-first-return",
+  "script": "contact_H020_soft_sync_H080_soft_free_saved_current_material_after_220_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_free_220_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "c659c002b59796d739f261c891ed95d3f64456b3591cb0b9728ae20aa647aec0"
+  ]
+}

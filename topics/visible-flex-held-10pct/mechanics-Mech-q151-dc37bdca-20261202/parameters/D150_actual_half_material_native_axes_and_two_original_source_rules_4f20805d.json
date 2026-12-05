@@ -1,0 +1,26 @@
+{
+  "physical": [
+    "parameters/D150_actual_half_fields_at_zero_and_ninety_native_phase_midpoints_4f20805d.json",
+    "af2e3ec6e3d6e91cebbdeb68b9b3344d4454b413fe8657aec64b8470a72bf4d6"
+  ],
+  "failed_archive": {
+    "run_id": 47579033572,
+    "source_commit": "2263f74c1bd13ad645905155b733be204de394b2",
+    "archive_id": 15958451018,
+    "archive_name": "q151-extension-47579033572-1-D150-own-zero-and-ninety-fixed-half-material-midpoints",
+    "archive_bytes": 214907752,
+    "archive_sha256": "622d7f4fd1307105c33e0c0d6c37bb8d8c5423dc8d4761ff7921484a31348fa3"
+  },
+  "actual_stop_sha256": "417727b6c94c4e0c7fdacb0bb72c8c4ff02e6900de576d82eaf635171c57f767",
+  "reference_captures": {
+    "archived_frame_replay.json": "1e2109659637efd6650650183fe8d9df4b292bfe48a7d30147dc314d5ad32098",
+    "explicit_native_coordinate_frame.json": "b2ba4517210659f611b168e9032e623cacaa61e6f01c00637f6276ab066b22be"
+  },
+  "operators": {
+    "scripts/amplitude_canonical_D150_homothety_4f20805d.py": "780be81229d157d5f7f15d2985ca2a6d1212b50494c564ff851d86c890ff09da",
+    "scripts/amplitude_fixed_half_material_screen_inputs_4f20805d.py": "54d47115391fea37dbba1c86da8153d107bbdd125da20c48c523c58e6f96c249",
+    "scripts/amplitude_multithickness_fixed_path_inputs_4f20805d.py": "57cb2e69727e11ddaf151e58d3eb8b4da220b660eacdb87dbb827a007b205e8f",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/amplitude_D150_actual_half_fields_at_zero_and_ninety_native_phase_midpoints_4f20805d.py": "63525138e4e9e1341a9343267616ea15267867dff3acfb351597a996e154cbc3"
+  }
+}

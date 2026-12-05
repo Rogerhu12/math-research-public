@@ -71,3 +71,7 @@ python scripts/restore_archived_run_manifests_4f20805d.py
 [各作业的准确入口及原数组身份](notes/reproduction_batch228_4f20805d.md)：只读十个真实连续档中的49个新增载荷，复用已完成的884块当前场材料积分，修正自身自然态矩阵的实际不一致行。原始历史全文与第227批Git blob一致；[来源收据](results/source_receipts/public_batch_228_sources_4f20805d.json)记录输入、规则和本批范围。
 
 同批还含[159点载荷接收与625原场保存](notes/reproduction_batch228_4f20805d.md)、原细方位圈和本场手持接续。各job入口及其源哈希均列在本批记录，旧接受数值直接复用。
+
+### 第230批
+
+[八个软指新增实控、原弦响应与五个接续命令](notes/reproduction_batch230_4f20805d.md)。第228批入口失败已由名称更正解决；其八任务实际运行号47584571911，与本批五项分开。每条原作业JSON是稳定复现入口，当前总请求文件仅表示最近一次调度。
