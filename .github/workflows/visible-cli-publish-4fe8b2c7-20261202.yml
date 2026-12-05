@@ -202,3 +202,5 @@ jobs:
 # 2026-12-03: synchronize public main before private retries; disable automatic maintenance in disposable partial clones.
 
 # Fresh native synchronization request 2026-12-04 12:56 UTC after an empty-job startup_failure; zero scientific evaluations.
+
+# Fresh native synchronization request 2026-12-05 09:14:43 UTC after the preceding request returned startup_failure before any job; zero scientific evaluations.
