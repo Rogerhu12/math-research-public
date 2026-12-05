@@ -15,7 +15,7 @@ def run(rim,lib,K):
     R.argtypes=[pd,pd,ctypes.c_int,ctypes.c_int,ctypes.c_int,pd];R.restype=ctypes.c_int
     out=np.zeros(K+1)
     if R(ptr(s),ptr(F),M,N,K,ptr(out)):raise ArithmeticError('evaluation failed')
-    wv=a.W(s[1],2);Fjet=a.W(F,2)+fe;f0,f1,f2=Fjet
+    wv=a.W(s[1],2);Fjet=a.W(F,2)+fe[:3];f0,f1,f2=Fjet
     # R407's final true lower bound is 1.24047084. Pay the separate
     # unscaled donor/finite discrepancy to bound the finite quotient.
     ve=8.807e-7;vmin=1.24047084-ve
