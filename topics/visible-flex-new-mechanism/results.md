@@ -244,3 +244,7 @@
 - [两个新肩角二阶差的来源及全周期标架修复](<notes/2026-12-05-47482633014-the-widened-shoulder-two-jet-error-is-at-the-shifted-transition-and-decreases-under-periodic-frame-reconstruction.md>)。固定真材料标后，最大差落在旋转后的陡变角带；原位置的角二导跨网约 32，标架模型只差 .00505/.00656。8192 角的周期切向重建把同网对框误差降到 .01096/.01331。
 
 - [An analytic finite-spectrum waist, its two complete negative shoulders and a changing pair of nonround polar disks](results/R939-a-finite-trigonometric-waist-widens-through-a-complete-negative-shoulder-and-bending-polar-disks-with-a-strict-space-and-material-displacement.md) give a fixed positive material displacement and a whole-image separation for every completion obeying the stated initial slab and pole conditions.
+
+- [Three complete varying bridges expose a rigorous initial-spindle width obstruction at the required reach.](notes/2026-12-05-47483486425-three-moving-complete-bridges-resolve-their-two-native-mouths-but-the-first-spindle-forces-the-image-outside-the-selected-slab-at-the-required-reach.md)
+
+- [Six independent analytic shoulder evolutions resolve the registered angular two-jets of the entire moving hard family.](notes/2026-12-05-47484500906-three-analytic-moving-waists-develop-to-the-complete-registered-negative-shoulders-with-sub-micrometre-angular-second-derivative-agreement.md)
