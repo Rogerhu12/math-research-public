@@ -114,3 +114,29 @@ The checker reuses only the pinned outward-arithmetic prelude and actual smoothe
 For the actual frozen negative solution, the finite approximation to $B_*$ is not an enclosure of that entire function. If its true primitive satisfies (1), the existence theorem applies to its own full $B_*$. Its resulting positive angular row $C$ must still be matched to the same donor; equality of the mixed row alone does not determine that equality across a change of sign of $K$. The numerical [physical mixed-potential diagnostic](../notes/2026-12-05-a95a6ced-physical-mixed-potential.md) remains separate from this proof.
 
 The native Node check exited successfully. The checker SHA256 is `cd29ea19f53692793f579ce818d22e736e178e759b40ec599d1f8fe2d59388b2`, and its complete stdout SHA256 is `df865876b907cfc31d32c5e0fd8c5f5e9f04af3f1f71c0df0472cbf2849a6e54`.
+
+## A second complete boundary-data box
+
+On the same fixed positive metric the conclusion (2), uniqueness, the uniform shape bound $7.33$, and the limiting $C^{1,1}$ conclusion also hold throughout
+$$
+ \|Q'\|_\infty\le .25,\qquad \|Q''\|_\infty\le1.15,\qquad
+                    {\rm osc}\,Q\le .230.                         \tag{8}
+$$
+Here the rim satisfies $P(\epsilon)\le a_\epsilon C\le4-2\epsilon$ for the increasing function $P$ below. The normalized shape estimates and the strict-cut threshold are uniform throughout this second box.
+
+Set $m=1.15$, $M=.25$, $Y=.21$, and solve from the true root with $P(0)=.20$ and $T(0)=0$,
+$$
+ T'=\frac1{a^2P},\qquad
+ P'=\frac m{a^2(1-2mT)}
+        +\frac bP\left(a^2K+\frac{M^2}{a^2}\right)+.02 .          \tag{9}
+$$
+The [second interval checker](R399-second-physical-mixed-box.mjs) proves existence of this solution on $[0,Y]$, $a>1$, $0<a_y<1$, $P'>0$, $T(Y)<.377$ and $\tau_{\rm lower}(Y)<.039$. For integrals starting at zero it proves
+$$
+ I_P(Y)-I_{\rm rot}(Y)>.23178,\qquad
+ I_{\rm rot}(Y)-I_{\rm lower}(Y)>.31209.                          \tag{10}
+$$
+Indeed, on each successive cell of length $\Delta=1/20000$ use the previous endpoint intervals for $P,T$ with upper ends enlarged by $30\Delta$ and $5\Delta$, respectively. The integer checker tests that the rational denominator stays positive and the entire right sides in (9) belong to $(0,30)$ and $(0,5)$ for $P',T'$. Local ODE existence and a first-exit argument validate the whole-cell enclosure. Integrating the resulting interval derivatives encloses the next endpoints. The radial metric cells and the outward interval integration of the gains use the actual profile as above. The numerical conclusions hold simultaneously over the R395 amplitude interval.
+
+For a barrier starting at $y=\epsilon$, the upper clock in (6) is $T(y)-T(\epsilon)\le T(y)$. Since $x/(1-2\tau x)$ increases with $x$ wherever the denominator is positive and increases with $\tau$ for fixed $x$, (6) and (9) give $F[H_P]\ge.02$ throughout the collar. The lower barrier still has $P_{\rm lower}=4-2y$: if $Q''<0$, its contribution $Q''/[a^2(1-2\tau Q'')]$ is at least $-m/a^2\ge-m$, and if $Q''\ge0$ its contribution is nonnegative. Thus $F[H_{\rm lower}]<0$. Both differences in (10) stay strictly greater than $.230$ when the lower endpoint moves a sufficiently small distance inward. The same comparisons with $q_{\rm rot}$ and then with $H_P,H_{\rm lower}$ give the asserted rim interval. The new constant $C\ge.20/1.16$, together with the preceding bounds $C\le4/1.14$, $K<.001$ and $|B|\le.25/1.14^2$, still gives $A+C<3.8$ on the cut. The cofactor estimate and the strict-cut continuation proof therefore apply without change, including to $tQ$ for every $0\le t\le1$.
+
+The second checker exited successfully in native Node. Its SHA256 is `7476dff96ff6b8210f05687a9ca5022c954d3d697ff7f4f050d18351018d2c99`, and its complete stdout SHA256 is `b53a278db5bed6e515df6871653adeb4a954223061df1ff4de5c6260f8b5e123`. Extending the allowed box makes room for a larger true second derivative; membership of the full negative donor remains a separate estimate.
