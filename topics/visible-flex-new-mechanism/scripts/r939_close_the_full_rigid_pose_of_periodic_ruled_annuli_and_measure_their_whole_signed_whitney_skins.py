@@ -185,7 +185,7 @@ def shoot(base,L,centers,bw,kick,extra):
     return dict(kick=kick,bump_centers=centers.tolist(),extra=extra,width=bw,c=c.tolist(),iterations=hist,closed=solved),z[:,9:12],q,kg
 
 def read_band(gamma,Q,k,w):
-    d,e,f=Q.transpose(0,2,1)
+    d,e,f=Q.transpose(2,0,1)
     radii=np.asarray([-w,0.,w]);a=radii[None,:,None]
     X=gamma[:,None,:]+a*d[:,None,:];N=(-e[:,None,:]+a*f[:,None,:])/np.sqrt(1+a*a)
     pos=X.reshape(-1,3);norm=N.reshape(-1,3)
@@ -231,13 +231,15 @@ def run(cfg,out):
         time=exact(ref['t'])
         pars=[(1-time)*exact(a)+time*exact(b)+4*time*(1-time)*exact(c) for a,b,c in zip(cfg['base'],cfg['terminal'],cfg['mid'])]
         cert=interval_rank(pars,ref,cfg)
+        rec=dict(t=ref['t'],directed=cert)
+        report['frames'].append(rec);save()
+        print('DIRECTED_FULL_SIX_BUMP_INVERSE',j,cert['det'],cert['integrated_inverse_2_to_1_upper'],cert['extra_control_l1_positive_window'],flush=True)
         savepars=[float(x.mid()) for x in pars]
         spline,v,rawerr,Lerr,lam=state(savepars,L);anchors[j]=(spline,v)
         f=spline(np.linspace(0,L,240,endpoint=False))
         Q=f[:,3:12].reshape(-1,3,3).transpose(0,2,1)
         measured,X,N=read_band(f[:,:3],Q,f[:,12],w)
-        rec=dict(t=ref['t'],directed=cert,scale=lam,raw_error=rawerr,length_error=Lerr,band=measured)
-        report['frames'].append(rec)
+        rec.update(scale=lam,raw_error=rawerr,length_error=Lerr,band=measured)
         np.savez_compressed(out/f'band-{j}.npz',X=X,N=N,frames=f,initial_parameters=savepars,scale=lam)
         save();print('DIRECTED_TRUE_SIX_GENERATORS',j,cert['det'],measured,flush=True)
         vlist=[];nlist=[];labels=[]
