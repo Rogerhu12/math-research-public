@@ -1,0 +1,36 @@
+{
+  "roots": {
+    "saddle": {
+      "member": "actual_30deg_connected_saddle.json",
+      "sha256": "db5f5ed8ea29b3b16e9e2fae395fce8c0be8590ad3772496de0bc698480fba88",
+      "status": "solved_on_traced_finite_material_branch",
+      "archive_id": 15932604429,
+      "archive_sha256": "34ae6182f743f6d0011a835202d51cbe8425ac4d06eeab873b63a1e75c37dee1",
+      "field_qualified": true
+    },
+    "minimum": {
+      "member": "actual_30deg_connected_minimum.json",
+      "sha256": "c3a91c9a31add6931867f0d578842893ebbf8a2c9105193eb581dc7f6225139d",
+      "status": "tracing_from_common_middle",
+      "archive_id": 15933811817,
+      "archive_sha256": "bc6876889d58f1edbb412ef3160af10a8407d8c55f39b56a4dae5cf38cf7e985",
+      "field_qualified": false
+    }
+  },
+  "paired_barrier": null,
+  "space_convergence_assessed": false,
+  "critical_thickness": null,
+  "common_parent": {
+    "h_mm": 0.00365,
+    "degree": 30,
+    "common_middle_C_mm": 6.76198212952455,
+    "common_middle_x": "170cb4b0357b72c050cdd5ae1a3441bbb129a961a27b5b563544e448fc46f1a4",
+    "common_middle_state": "e8c6791a6ab3b7a83bbf4fa9d6d5c5d5d26dbae4323c448aa72bcf0723744282",
+    "original_wall_receipt": [
+      "results/source_receipts/a30_h00365_joint_three_measured_sections_and_reaction_brackets_4f20805d.json",
+      "6830a116e2747f813b68da0ff09049c2aba737856221a9567b6b3ef0cd47c991"
+    ],
+    "physical_dimension": 4656,
+    "fixed_section_dimension": 4648
+  }
+}
