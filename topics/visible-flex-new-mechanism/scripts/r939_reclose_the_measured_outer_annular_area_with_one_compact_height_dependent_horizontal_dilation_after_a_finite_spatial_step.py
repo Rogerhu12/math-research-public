@@ -11,6 +11,14 @@ class Axis(general.Displacement):
     def profile(self,X):
         L=self.hi-self.lo;y=np.clip((X[:,2]-self.lo)/L,0,1);u=y*(1-y)
         return 64*u**3,192*u**2*(1-2*y)/L,384*u*((1-2*y)**2-u)/L**2
+    def linear(self,X,order):
+        b,b1,b2=self.profile(X);x=X@self.e
+        value=x*b;g=b[:,None]*self.e;g[:,2]+=x*b1
+        if order<2:return value[:,None],g[:,None,:],None
+        H=np.zeros((len(X),3,3));H[:,:,2]=b1[:,None]*self.e;H[:,2,:]=H[:,:,2]
+        H[:,2,2]=x*b2
+        return value[:,None],g[:,None,:],H[:,None,:,:]
+
     def finite(self,X,c):
         b,b1,b2=self.profile(X);p=X@self.e;t=float(np.ravel(c)[0]);f=np.expm1(t*b);E=np.exp(t*b)
         g=f[:,None]*self.e;g[:,2]+=p*E*t*b1;h=np.zeros((len(X),3,3))
