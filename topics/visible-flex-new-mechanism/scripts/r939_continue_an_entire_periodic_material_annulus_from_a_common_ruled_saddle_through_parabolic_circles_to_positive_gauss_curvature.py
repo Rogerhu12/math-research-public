@@ -126,6 +126,8 @@ def certify(cfg,out):
         contraction=max(sum(absmax(E[i][j])*radx[j]/radx[i] for j in range(2)) for i in range(2))
         if not contraction<1 or not all(y.lower()>x.lower() and y.upper()<x.upper() for x,y in zip(X,Y)):
             raise ValueError('root-enclosure failure '+str((jt,quote(X),quote(Y),contraction)))
+        if jt==0 and not all(v.lower()>box.lower() and v.upper()<box.upper() for v,box in zip(z0[:2],X)):
+            raise ValueError("initial root not identified")
         if previous and not all(y.lower()>x.lower() and y.upper()<x.upper() for x,y in zip(X,previous)):
             raise ValueError('the adjacent root image missed the next uniqueness box')
         previous=Y
@@ -151,14 +153,14 @@ def certify(cfg,out):
         # |tr S|=sqrt(u)*|k+alpha*u|, u=(1+r²)^(-1)
         T=max(max(absmax(v),absmax(v+alpha)) for v in k)
         Bmax=(T+(T*T+4).sqrt())/2
-        if not (min(bvv)>0 and min(nvert)>0 and r0*Bmax<1 and support>r0):
+        if not (all(v>0 for v in bvv) and all(v>0 for v in nvert) and r0*Bmax<1 and support>r0):
             raise ValueError('uniform real tube condition failed')
         entry=dict(tcell=jt,param=quote(Y),cos6=str(Bc),radial_primitive_error=str(eta.upper()),
              jacobian_determinant=str(ja[0][0]*ja[1][1]-ja[0][1]*ja[1][0]),contraction=str(contraction.upper()),
-             kmax_upper=str(max(kv.upper() for kv in k)),normal_component=str(min(nvert).lower()),
-             edge_II=str(min(bvv).lower()),curvature_bound=str(Bmax.upper()),support_discriminant=str(min(sd).lower()))
+             kmax_upper=str(max(kv.upper() for kv in k)),normal_component=str(min(v.lower() for v in nvert)),
+             edge_II=str(min(v.lower() for v in bvv)),curvature_bound=str(Bmax.upper()),support_discriminant=str(min(sd).lower()))
         rec['boxes'].append(entry);save()
-        hmin.append(min(bvv).lower());smin.append(min(nvert).lower());kmax.append(Bmax.upper())
+        hmin.append(min(v.lower() for v in bvv));smin.append(min(v.lower() for v in nvert));kmax.append(Bmax.upper())
         ep=max(ki.upper() for ki in k)
     co,si,p,pp,h=values(z0,waves(arb(0),True),True)
     first=(si*(si*co-pp)+2*p*p*co)/h**3
