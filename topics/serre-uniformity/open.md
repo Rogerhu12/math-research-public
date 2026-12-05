@@ -11,6 +11,8 @@
 
 前会话 R1811–R1886 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
+[R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)：同一个原八面体投影的两中央值 $L(f\chi_{-4},1)L(f\otimes W,1)\ne0$，通过 BSV 严格 Selmer、单普通系数位及真实点的解析子群定理，给任意系数域的实际 Mordell–Weil 分量为挠；满模四时继而完整 $h(j)\ll p^2\log p$，允许 $j<1728$。另一方面 $p\equiv1\pmod4$ 的原模四非满支有 $B=C^4$、$\varepsilon_4=\delta_2=\varepsilon_p$，其一维偶扭迫上述第二值恒零。一般奇三维八面体表示的同型秩零引理亦已付；同一原点所需非零仍开放。
+
 [R1932](results/R1932-original-four-isogeny-monomial-full-height.md)：对全部原 $p\equiv1\pmod{12}$、$j>1728$ 有理点，四阶六线减三线的实际不可约表示 $\sigma_E$ 有正中央号；一个 $p^2$ 新、$W_{p^2}=+$ 的 $L(g\otimes\sigma_E,1)\ne0$ 即给完整 $h(j)\ll p^2\log p$。原全实三次域的实际二次扭经 Zhang 得秩零，不需 $L^\prime(g,1)$；六次点域消挠与长尖 $1/2$ 首槽同时支付非整分母。尚未证明每个变化的原点都有所需非零项。
 
 [R1931](results/R1931-original-three-torsion-cover-and-full-height.md)：对原有理立方 j=t³，实际实角色 η=χ_(t²+12t+144) 的导子满足 (D,3p)=1、√D(1+log D)³log²p≤cp² 时，原9p²反型确有挠投影，完整 h(j)≪p²logp。非固定尖点的尖点差与次数O(p)的Hecke消子已付；共同负号、超大变化导子和非立方非整点继续保留。 p≡1mod12 的原整 t≡3mod9 仍强制该反型全中央值为零，二次高度界也不排首层异常。
