@@ -881,3 +881,7 @@ node scripts/contact_H060_soft_sync_return90_fine_and_free270_comparison_4f20805
 ### 批次213：四截面夹区与原型控制
 
 [复现213](notes/reproduction_batch213_4f20805d.md)给两项原场续算、60°纯接收器及H8控制哈希复演入口。60°复用四双源完整截面和第五G3，只续G5剩余432块；H8仅修四处数字字面类型，原物理量与验收不变，稳定性仍由实际终谱判定。R30及两原档登记见本批收据。
+
+### 批次213a：旧部分历程PNG
+
+[归档范围](notes/reproduction_batch213a_capacity_4f20805d.md)列36张旧图的原路径和对象登记。原恢复脚本在执行端按完整字节、Git对象及SHA256恢复；二进制图体不通过对话工具读取。全部数值与当前图保留。

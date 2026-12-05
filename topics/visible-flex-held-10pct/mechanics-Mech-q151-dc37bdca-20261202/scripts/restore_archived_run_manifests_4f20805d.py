@@ -25,6 +25,7 @@ def main():
         ("archived_completed_L2_amplitude_path_summaries_4f20805d.json", "q151-exact-git-finished-L2-path-summaries-v1", "finished_L2_path_summary"),
         ("archived_retired_work_diagnostics_4f20805d.json", "q151-exact-git-retired-work-diagnostics-v1", "retired_working_check"),
         ("archived_retired_held_point_spectra_4f20805d.json", "q151-exact-git-retired-contact-spectra-v1", "retired_held_spectrum"),
+        ("archived_superseded_partial_sweep_plots_4f20805d.json", "q151-exact-git-retired-prefix-render-v1", "completed_output_record"),
         ("archived_completed_grip_replays_and_phase_plot_records_4f20805d.json", "q151-exact-git-completed-grip-replay-render-and-storage-metadata-v1", "completed_output_record"),
         ("archived_prior_phase_summaries_4f20805d.json", "q151-exact-git-prior-measured-phase-summaries-v1", "path_summary.json"),
     )
@@ -86,6 +87,11 @@ def main():
             elif item["kind"] == "superseded_plot_metadata":
                 matches = (own_output and 47270394616 <= run_id <= 47453163981
                            and parts[5:] == ("phase_history_figures", "figures.json"))
+            elif item["kind"] == "superseded_prefix_png":
+                matches = (own_output and 47270394616 <= run_id <= 47453163981
+                           and len(parts) == 7 and parts[5] == "phase_history_figures"
+                           and parts[6] in ("amplitude_vs_orientation.png", "energies_vs_orientation.png",
+                                            "torque_and_strains_vs_orientation.png"))
             elif item["kind"] == "applied_storage_plan":
                 matches = (own_output and run_id in (47461397725, 47470826871, 47475712151,
                                                      47485623108, 47487654057)

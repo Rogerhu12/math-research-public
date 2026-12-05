@@ -1,0 +1,444 @@
+{
+  "schema": "q151-exact-git-retired-prefix-render-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "d1561ae68ae768e01f457bf2451ac2891250cc75",
+  "project_tree": "1127730b4cc3598b4e16a02f05b000d8eb37a69e",
+  "scope": "Superseded partial free-orientation sweep plots. Each original PNG can be opened in the immutable source commit and restored at its original working-tree path. The CSV, plotter, full measured field records, linked plots and latest result plots are retained.",
+  "evidence": "For every regular path the saved figure registration gives the PNG byte count and SHA-256. The original Git tree gives the blob ID and byte count. PNG bodies were not transferred to the conversational tool. The ordinary Git restorer checks the full original bytes and both hashes.",
+  "render_sources": {
+    "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume": {
+      "metadata_path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "2487ad58537af2be569cb4c3fd4917e78395069cb5e075613148e3016cde178e",
+      "metadata_git_blob": "d76a182e53b32cc7da81bb7233e9f2aa5e25467c",
+      "retained_csv": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history.csv",
+      "csv_sha256": "613afa84be88833f627fef386ef9d5f9607346345328594208e2d1cbd6b440b0",
+      "actual_controls": 9,
+      "requested_controls": 73,
+      "last_degree": 40,
+      "last_leg": "out"
+    },
+    "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment": {
+      "metadata_path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "25c65e8117d6ca34dd5ca3c161b62ccc661cff75a6c1221561f7361877f9841c",
+      "metadata_git_blob": "7c3b1bbabfe3e40102320a49a1de6b6a591861b0",
+      "retained_csv": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+      "csv_sha256": "b4e29b7c8baf21487d9eb9ec76870de9fcb62b54a807a2670c97e2a02922ac1e",
+      "actual_controls": 9,
+      "requested_controls": 73,
+      "last_degree": 40,
+      "last_leg": "out"
+    },
+    "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment": {
+      "metadata_path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "312c724c2eacdeebb71576dde15724693765189c3b552a3c1b5baf9ad4cce3a1",
+      "metadata_git_blob": "b7ebde778c745da37d6503b6be9aa541f44ef354",
+      "retained_csv": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history.csv",
+      "csv_sha256": "8c3d43dbc25630a1304f0e90b7824273324e77a23d5e44037dce794ddb16e8f9",
+      "actual_controls": 8,
+      "requested_controls": 73,
+      "last_degree": 35,
+      "last_leg": "out"
+    },
+    "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment": {
+      "metadata_path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "fdc805678818f8658882b390e04108ea50955c455b640688b7f15f41acdfb5da",
+      "metadata_git_blob": "0f3b42b57c1b43b9cc45092c225f73cbe6dbdfd5",
+      "retained_csv": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history.csv",
+      "csv_sha256": "b055050d7ff076259cae9019711b52e760a006ce846161769bce0165ea4ce8b2",
+      "actual_controls": 9,
+      "requested_controls": 73,
+      "last_degree": 40,
+      "last_leg": "out"
+    },
+    "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume": {
+      "metadata_path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "f8d6cbf1cf99eb2af73966043b93343269206adf166826227aa6b2bbca869da0",
+      "metadata_git_blob": "5fb3165235ba212ca1e40760aa367d7ed90a8dbd",
+      "retained_csv": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history.csv",
+      "csv_sha256": "79478193050aec588af7045e9f6f754de25061c3fadd82754fd8da57e0fe7d4f",
+      "actual_controls": 71,
+      "requested_controls": 145,
+      "last_degree": 175,
+      "last_leg": "out"
+    },
+    "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation": {
+      "metadata_path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "4809f74ee2d24316cdb47f86f6ecd01d375e8efc84129d9534e5083e01c8348f",
+      "metadata_git_blob": "0abe23534642acbc2939ba34539f66f7d6a0244f",
+      "retained_csv": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history.csv",
+      "csv_sha256": "5f0228f035e87284d3666d4ea67ac41b1004da5a68acf2eb14dc528c4a7b40f0",
+      "actual_controls": 43,
+      "requested_controls": 73,
+      "last_degree": 150,
+      "last_leg": "return"
+    },
+    "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue": {
+      "metadata_path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "ab78e341b8897b50e2c17c02b22f71db0df2cc80cbd5b63c183288060bd375f1",
+      "metadata_git_blob": "a8bf06b4166b9e334323c31fdd8e1c4ed7da1915",
+      "retained_csv": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history.csv",
+      "csv_sha256": "76a4541b4c5a535db8ab777c5c1e9a8e573ad43c97b80ba32efdf6385eb24f83",
+      "actual_controls": 30,
+      "requested_controls": 73,
+      "last_degree": 145,
+      "last_leg": "out"
+    },
+    "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail": {
+      "metadata_path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "478112ae84ad98531b7aa8de9ffc703b011febdd4ceaf54cb5738cc98dc9aed9",
+      "metadata_git_blob": "b76fab71b0736dcaf88ec09b4eb6e2a369d63b8b",
+      "retained_csv": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history.csv",
+      "csv_sha256": "2615ec0809f913f58f2c456a5fc19814c9c81ee608b8108e50d2135df041306e",
+      "actual_controls": 43,
+      "requested_controls": 73,
+      "last_degree": 150,
+      "last_leg": "return"
+    },
+    "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1": {
+      "metadata_path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "1cc450aa8c270a84b2c1c10b3715feaf46680f09f45ae24cd364a610dfdc06d0",
+      "metadata_git_blob": "f722565201b9bdc35cb949b0834daf1b0a3926ad",
+      "retained_csv": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history.csv",
+      "csv_sha256": "2fb2a975c3485698ddafb8dbfa99cecada116046743a3856bd61d33e427c5265",
+      "actual_controls": 87,
+      "requested_controls": 145,
+      "last_degree": 145,
+      "last_leg": "return"
+    },
+    "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1": {
+      "metadata_path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "058936c5b0467f8ec0cb6077af69f19ff3636b707cd46f19fbd1bb8cf3805617",
+      "metadata_git_blob": "436a65fa15286f38c1d6ed90b664ee00c072cc65",
+      "retained_csv": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history.csv",
+      "csv_sha256": "7fc4421eabc5d681a086e448215f42a483751e19080b5a9d967362e342c4f157",
+      "actual_controls": 68,
+      "requested_controls": 73,
+      "last_degree": 25,
+      "last_leg": "return"
+    },
+    "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history": {
+      "metadata_path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "c24725f9f2b90f800df6c20a80490ca4b99e746b87922bff5e2bd30196287ead",
+      "metadata_git_blob": "d0f7cdc79d32172f277507cb2b62a55ea5aabd4b",
+      "retained_csv": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history.csv",
+      "csv_sha256": "f07a12e63646692c13a3797c59a8ad4ea68abd6a580c462e4f69be961aa5ab94",
+      "actual_controls": 42,
+      "requested_controls": 73,
+      "last_degree": 155,
+      "last_leg": "return"
+    },
+    "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue": {
+      "metadata_path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/figures.json",
+      "metadata_source_commit": "14c228d3a0b60d645dbc00eba002be96ce3a7e04",
+      "metadata_sha256": "f3ad000221de48b0c9476f6335c9f97e00e371cdf045dfb70c47f126d8cac751",
+      "metadata_git_blob": "190cfadc15f2b6ed47fc5535f3b0d0a256db729e",
+      "retained_csv": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history.csv",
+      "csv_sha256": "a07eced98a43ad810881b06559542ad471cbf0261def466e58977ba3fdd3dda2",
+      "actual_controls": 41,
+      "requested_controls": 73,
+      "last_degree": 160,
+      "last_leg": "return"
+    }
+  },
+  "files": [
+    {
+      "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 80012,
+      "git_blob": "8ca4c937b0f8667f71ec5139d963e260e5648b49",
+      "sha256": "44874d940ad26b177cbd0e8a48913a2418b0a3f6e7c4d28f325cecbc402ec6e0",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 86648,
+      "git_blob": "119896a34f8bde2e322ee4836d51a53a0deaa125",
+      "sha256": "11a4560fa7aab138a42a1e37fb07e8e9a3e5c062dfbceba4a76fc3d6e13bb27d",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 139098,
+      "git_blob": "bb236c2f71546dad30be9a6fbf6261632f484bab",
+      "sha256": "af770fc2982a58580d4af5e4335ae2313118040c0bfb5de3882cdf8389303676",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47317152853/extension-1-H060-restored-native-grid-cached-actual-step5-prefix-resume/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 78624,
+      "git_blob": "53469c14f11c86973a7d61f7406dc845f8b32d0f",
+      "sha256": "0864ad67aa86d0f26bbc7bc2c2e5159942905c9d1ae2ccb4f0ffcc933b9c6ab6",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 87293,
+      "git_blob": "3b223e834f948292ee71b55f7f442d46ab78a776",
+      "sha256": "dc12cad5827ee37dcc2687f0ff7020053547012c2a08b9ad15066d411598340a",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 140012,
+      "git_blob": "af1fbfec37a2d5b0b62238d34ebaec127858cd24",
+      "sha256": "64ad23ce2f7bb215e2c92894fd0d982c2c216397565814921dec31e9a739bf9d",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 79434,
+      "git_blob": "1376d044c150d6fabd5d54833d546df5f90f0547",
+      "sha256": "853d20ddd8e02ab6e8a0694a1a711ec0766e83db3365af1d6f5391d094311131",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 85577,
+      "git_blob": "dba3c91cc25ec7645fce29eb2d01589bc7ed82cf",
+      "sha256": "3bcf904240ceed7c827c6780ef1cc484d8a786a07f4e2902d22a3b3b00253f59",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 154693,
+      "git_blob": "518d108b8086bc23f552f8c058a508a93df99946",
+      "sha256": "b58cb1eb4f448f6243f0c5bd26e5c2fa3d0c1ff7cc37a64eac0ee7bb2fbdfb58",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 79981,
+      "git_blob": "dd920a9ea0d61015100e9de5b30033091c95a9f7",
+      "sha256": "dcb84e60ee496390c5914395eb09813fb4cfd15fd8f78b03ade75ac894f46ba2",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 91308,
+      "git_blob": "69fcf269c818af2b73dcc4481ff35a69a895650d",
+      "sha256": "55a6137af3404ca5e739242ebe9be043eca0c3613cd7b83516965da7cd787b50",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 147389,
+      "git_blob": "4c13d5e4dd4f846a099ffe9496f970af78171d9f",
+      "sha256": "97d28a8d697ad6fe49aae21da74a6a3d08362463bfff6434e69619c228c131df",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47341293163/extension-1-H040-actual-history-from-saved20-material-increment/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 88200,
+      "git_blob": "73d42c7d821aa59ea663dd3b7ee8d6ab605abcea",
+      "sha256": "4ad172e1eeef0a4d140b1e30725eaf01ed4941ef55eca9470e5d6c5bc6969841",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 104686,
+      "git_blob": "78a39dc2534ac1d5b336f59b5334c58138480364",
+      "sha256": "9cea4b23ee716fd9fc7e9d9f1bdfd522b6422c56b67f627293edfcc7f3880b5d",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 166230,
+      "git_blob": "2b1a10e0edc8679163d597a0bd2d67dc17d531a2",
+      "sha256": "c134db75aa91c5e6b5db90e6736555e3e8276ab1e2ba0bfeec3e513518fde36e",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47360470464/extension-1-H060-actual-step2p5-prefix-and42p5-iterate-numeric-resume/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 91044,
+      "git_blob": "6f0a36573974bd5ffce6ee22366890f5c45a119c",
+      "sha256": "6691f040b37764d42daff892cfc985da8d9a20eefccf2bb486288e5c095c4351",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 114555,
+      "git_blob": "a3a70fc7c6d1875f161f41493b964c82c6efc5b0",
+      "sha256": "5fdf13aeaa45b9cb983ad36866e9c087698162060d869b679d752d551e5cede4",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 180683,
+      "git_blob": "d694bcf444d87656f0b6b5c1b876df85184d10e4",
+      "sha256": "6e063d404cf91a4109e05cac540a1b54c24a95a79ef1a3c6a80c08b4ca02db79",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47363289643/extension-1-H060-actual-zero-face-original-step5-history-continuation/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 82341,
+      "git_blob": "b9987db2bfb644d9fce576527d77eb5979b274e3",
+      "sha256": "4b48bc3404147fd7a316cd143912a9bd9156102dc26344d96bf3f04b5ebbd7a0",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 90503,
+      "git_blob": "c66fba8bd822379ee09b3ba4ece9e82cffc5148f",
+      "sha256": "c788db128dc61b7ff1f6366c8471c5fec0ba7127d4226158a40e5fa2517859ce",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 147415,
+      "git_blob": "b6696383975ebeb82ae3dacb43a24debe46dea99",
+      "sha256": "63310fd51018cdf2f11ea38a7980c0ef4e9ac3099c88166e4b0b7b5a8b2e3650",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47398014025/extension-1-H020-actual-40deg-iteration29-material-history-continue/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 91043,
+      "git_blob": "b96182237a6eeb6bfad24e2445022918ba329d81",
+      "sha256": "c845e707bae8058489e7662da180d18c01d0fd51a3bcf48592dc5d77b6bf2f9c",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 117941,
+      "git_blob": "e9ea5cb14bac74c38a1130389219e7abfa8579e5",
+      "sha256": "bcaef8dda6a076e99232b5cb0163c2eb1f498c508c3dd1efed471afcf885fd27",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 179724,
+      "git_blob": "3b43bed0c92bb33f292b7802fc2bd682c8c8b4a6",
+      "sha256": "34a6eda04b8fed4d03b632b3e6700d7e65267846a8a5bf616cf96639b6af0ad9",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47414895521/extension-1-H040-own-actual-zero-face45-accepted-prefix-and-original-phase-tail/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 92149,
+      "git_blob": "73eb848c2b6918b64470dcdcf5359904729418d6",
+      "sha256": "098ce65cf4bb58d0f9ccfe0d3281077c5e8b1630e3e1358c0e2d02bee993b8ab",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 115360,
+      "git_blob": "e98b6c2a73eab25fb672431ba4a2283c2354da18",
+      "sha256": "62ea5896806de7c7e4c02f16f29402dba7c1b670ebd1c33d70a8354b02c43e70",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 180977,
+      "git_blob": "c2ec64c96b0c79bd025e6b92cd6e2d9a647140e2",
+      "sha256": "3a295c443bb28f5726718bdb19a01ac2fb7bdccd911070e5622cba1b5522590d",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47416840103/extension-1-H060-actual-step2p5-out177p5-from-saved-iteration1/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 92981,
+      "git_blob": "490b9c0b51598cc4c11143da5752bd119c766e68",
+      "sha256": "e6e7c69f8536ed2570a0c4446707ced8d813ba1c3bf066daf3e7093882ae6650",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 117973,
+      "git_blob": "08a48a9e71b0f60c684e41c031afd68bcfc8ed05",
+      "sha256": "e0b0312e4a5a6ea810103dce35eaafff7a782c11f4476787d3a7a7cf71e0c79a",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 185921,
+      "git_blob": "6385eb1c90fd8dd487f314fb2f48113ff38b405b",
+      "sha256": "ba82a77c6ac41bb09a64f116ac9d464f48a586b920dfb1f395c15769071234bf",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47416840103/extension-1-H060-step5-return145-from-actual-iteration1/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 93362,
+      "git_blob": "264fadb689bc465a763888701ce085fe80482501",
+      "sha256": "a18c37d252139811347193ef173a1318de0db7915f747f7de2276dd69e678fc7",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 116040,
+      "git_blob": "43fed392362d588d61168a4a6bed73388d3da9ce",
+      "sha256": "0c0bdb411c5dcb51708d6c110d920ebb38a776b3ad2097aa1e5719d20ef23881",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 181223,
+      "git_blob": "8c484495c865fda0d90dcb5703564df81bb17732",
+      "sha256": "8066cd63996f54fa084f2bb3181ee92ff64c5949691ca86f0478f86a6ae77250",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47419595031/extension-1-D150-own-actual-zero-face45-and-original-outgoing-return-history/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/amplitude_vs_orientation.png",
+      "bytes": 91990,
+      "git_blob": "0782058ed48019408ae4d988b9eaaaa5658b5fa2",
+      "sha256": "66abaefa37a4100f728de05d4fab9ea230efe6cff2be6c5a38e0e0b2f3084088",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/amplitude_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/energies_vs_orientation.png",
+      "bytes": 110749,
+      "git_blob": "069968d7cc70f2e7316cd9736f1a24104c6afbe6",
+      "sha256": "af71d0d5928784566b74c62715cf4326a53cb4d5d168ceabebb442d2726540f7",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/energies_vs_orientation.png"
+    },
+    {
+      "path": "results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/torque_and_strains_vs_orientation.png",
+      "bytes": 181599,
+      "git_blob": "ad45da6362e66cabb6c59a724966555c875c6915",
+      "sha256": "7d9d993438b95d35dd1d34cb58a550c76134229b1575c05d64d3b2c17348f958",
+      "kind": "superseded_prefix_png",
+      "original_url": "https://github.com/Rogerhu12/math-research-public/blob/d1561ae68ae768e01f457bf2451ac2891250cc75/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47453163981/extension-1-H020-actual-150deg-iteration49-material-history-continue/output/phase_history_figures/torque_and_strains_vs_orientation.png"
+    }
+  ]
+}
