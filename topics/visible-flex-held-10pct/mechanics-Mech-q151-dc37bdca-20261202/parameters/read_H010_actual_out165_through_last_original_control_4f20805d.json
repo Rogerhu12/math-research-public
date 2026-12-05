@@ -1,0 +1,42 @@
+{
+  "run_id": 47506555501,
+  "job_id": 145632074425,
+  "source_commit": "8dafc9b6258746beb42c2b450e5bab35f2511a99",
+  "case": "H010-out165-actual65-boundary-receipt-directory",
+  "archive_id": 15941578769,
+  "archive_name": "q151-extension-47506555501-1-H010-out165-actual65-boundary-receipt-directory",
+  "archive_bytes": 423903948,
+  "archive_sha256": "74e3bdaabd5f5eeedbfb63ace1b7bfe873387576d876bc361388639ebedae01d",
+  "producer_request": [
+    "parameters/H010_out165_boundary_receipt_directory_4f20805d.json",
+    "9e0ebee0bc53c522b4b11fe37b2593b7fe75c6292b8d2146c680b750683c2f69"
+  ],
+  "producer_entry": [
+    "scripts/amplitude_H010_out165_boundary_receipt_directory_4f20805d.py",
+    "9c4e7bed200f2ceb8000be9133ceace76b3863773a367668502471904940b659"
+  ],
+  "incoming_registration": [
+    "parameters/H010_outgoing160_and_actual_165_iteration65_4f20805d.json",
+    "0976ef3b8874e9c871b2174f8d721d515ec2cb703f86f95860b3411095b4cb2a"
+  ],
+  "incoming_result": [
+    "results/source_receipts/H010_outgoing160_and_actual_165_iteration65_4f20805d.json",
+    "c2f8705ac3094efffefaee971a1c55f95d617d8301d1d8355120cd16622b2793"
+  ],
+  "incoming_history": [
+    "results/runs/47484218549/extension-1-H010-out160-actual-iteration65-mapped-current-source/output/phase_history.csv",
+    "b59101975618f2c0dc91e8f938b46433ed463835f737bea905117394c2bdad6d"
+  ],
+  "history_identity_sha256": "e9d31d69151a525811532fd6babf945fb216a3bcfa8bd03b86cb42608d84da4a",
+  "history_contract": "5283f150716d7db7a47e27c5cb665f5efadaabdc36475d0ac10d00de94162b11",
+  "last_original_sha256": "bd2d32e417baa7c5706edc0933795bd9bf47db6d300dafd02b21f3d35bfea5ae",
+  "original_stopped_sha256": "fd97d3467d1154d433a6ef2de4436e25a970c92147ba254c8ad84765cfb62833",
+  "base_reader": [
+    "scripts/read_H080_measured_return135_through_last_original_control_4f20805d.py",
+    "2264335917fdb09a17e535d97bc9ec1424a1c63e188e1b43101bfc5a6c2beb7f"
+  ],
+  "archive_reader": [
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py",
+    "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  ]
+}
