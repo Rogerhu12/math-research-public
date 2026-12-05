@@ -215,6 +215,18 @@
     {
       "path": "scripts/r939_eliminate_the_free_cartesian_velocity_of_the_whole_repaired_annulus_before_choosing_each_true_polar_disk_velocity_and_taking_a_finite_step.py",
       "blob": "b9440c86233340263e888e5d0024c6d10ebed7ca"
+    },
+    {
+      "path": "scripts/r939_build_and_measure_the_whole_spinning_cap_and_equal_perimeter_waist_bridge_with_its_true_material_frame_over_the_complete_closed_spindle.py",
+      "blob": "d842b18766a3f82a9c8a506da4568a8e8d8aad98"
+    },
+    {
+      "path": "scripts/r939_extend_the_equal_perimeter_waist_to_the_two_moving_screw_disks_by_an_ambient_flow_in_their_actual_material_tubes.py",
+      "blob": "16b013ef8d1e0a0fa61130dc89d82c337aa8d6c8"
+    },
+    {
+      "path": "scripts/r939_measure_the_closed_sphere_after_transporting_both_true_pitched_caps_and_their_full_collars_over_the_changed_waist.py",
+      "blob": "9b5d8fab820d4ffca1cd96abdee976eb61653695"
     }
   ],
   "native_directed": {
