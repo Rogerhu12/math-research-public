@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [475719 真无相移闭带及两向补件排除](results/R939-a-periodic-ruled-band-has-large-unmarked-diameter-motion-and-its-compact-endpoint-excludes-every-thick-closed-completion.md)。实体同弧长负曲率带的去标幅严格>.437665；四盒双内球与一个焦点排紧初端的所有闭厚补件。
+
 - [475687 双整负翼帽](results/R939-two-complete-helicoidal-polar-disks-carry-the-same-sign-changing-metric-throughout-the-motion-and-pass-the-directed-normal-ball-tests.md)。两个全盘穿过抛物线进入开负曲率翼，对全时0.723双侧球有向通过；四个完整桥的五布局仍失度量与曲率。
 
 - [四Released冻臂及真实面积场整域有理界](results/R939-all-four-released-frozen-supports-are-strictly-convex-and-the-actual-additive-area-field-has-exact-whole-angle-bounds.md)：全ρ与17径格、完整矢量半径上包；0新几何，不代整个混合桥。
