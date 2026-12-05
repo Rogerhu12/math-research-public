@@ -1,0 +1,26 @@
+{
+  "physical_scope": "Measured local high-amplitude branch at one positive wall at 30 degrees, K81/M9/F15 plus 24 original-ring material directions.",
+  "contract": "c40b0dd88bb8e5edc03b4aee89794c381e319d7d97e4493cd9106f110fd27967",
+  "h_mm": 0.011558767283154324,
+  "source_parent": {
+    "producer": "47356776583/1/fold-a30-original48-K81-M9-actual-center-24-measured-material-directions/15879988122/3c00eebc6a2a5b006b3d3e7565fc5c2c2089eb47635ea545dbc3e4d4bcfbfa5e",
+    "entry_sha256": "9ab21d0791a47ffa3f8230af40641aba64acbd27d6fde955d5b6ef87a0704a9b",
+    "source_sha": "8a942e81a2ce86a69a89aa8c5113bceae9bda244",
+    "manifest_sha256": "c3427e80839f453ae1ae619471ad04ce5890bc8acf785cf84caf3753dda3ac7b",
+    "physical_contract": "f5386f531d951a5313c0e685227dc5aad08fd433fe14a10f45211f26497314c8",
+    "checkpoint": "states/b50759d7e6a219008133386986e793b09cf1bd676c9cc3ce569096549d8ad0bc.npz",
+    "checkpoint_sha256": "b50759d7e6a219008133386986e793b09cf1bd676c9cc3ce569096549d8ad0bc",
+    "x_sha256": "bd70355b3100782a51b73b498f42699f2df5b20c77637e0de8b8e51fb06e7671",
+    "h_mm": 0.011558767283154324,
+    "C_mm": 8.108595460416884,
+    "full_section_index_sha256": "f07191f196f8e0b97f71b27305ea4f0cd6c44b9eda0f19ba98fd9607dccb44ad"
+  },
+  "original_G3_pre_relax_and_partial_tangent": {
+    "g_inf": 6.167202289760094e-10,
+    "full_hessian_blocks": 88,
+    "full_source_blocks": 328
+  },
+  "by_rule": {},
+  "positive_wall_fold_solved": false,
+  "well_saddle_pair_solved": false
+}

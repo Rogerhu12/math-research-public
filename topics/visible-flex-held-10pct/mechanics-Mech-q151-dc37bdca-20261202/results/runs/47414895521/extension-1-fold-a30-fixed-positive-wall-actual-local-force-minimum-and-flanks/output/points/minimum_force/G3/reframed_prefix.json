@@ -1,0 +1,17 @@
+{
+  "parent_index": "f07191f196f8e0b97f71b27305ea4f0cd6c44b9eda0f19ba98fd9607dccb44ad",
+  "original_contract": "6beafeb65709677ee49456d6e4efe29b36c0e5c09177f5420717bd02af954705",
+  "physical_array_cross_checks": {
+    "energy": 1.2846175908765667e-15,
+    "gradient": 2.7639579083397203e-11,
+    "bending_gradient": 5.810115256457454e-16,
+    "HVP": [
+      5.288834054527114e-14,
+      3.2350032594004786e-14
+    ]
+  },
+  "existing_blocks": 88,
+  "FD_on_new_frame_source_index": "a87439f293377df7ed315033ca02dc9a3719aa154a7ba1b656e5136190f1f22c",
+  "new_index": "3ddc275acce90aa5f3a2c19ec7c02b5e5fe0f238d7264c0650fb3431e2d48f96",
+  "native_physical_tangent_reassembled": false
+}
