@@ -1,16 +1,28 @@
 # q151 薄壳工程验收缺口
 
-2026-12-05 02:58 UTC。H150固定高度150 mm，D150固定直径150 mm；PA12壳取 $E=1300$ MPa、$\nu=0.38$。本表分别说明原六个问题在哪个边界条件、离散空间和角度范围内得到实算支持。[工程报告](../../REPORT.md#11-瓣幅路径与厚度依赖) · [此前逐工况结果与未通过项原文](GAPS_before_batch152_measured_paths_4f20805d.md)
+2026-12-05 04:06 UTC。H150固定高度150 mm，D150固定直径150 mm；PA12壳取 $E=1300$ MPa、$\nu=0.38$。本表分别说明原六个问题在哪个边界条件、离散空间和角度范围内得到实算支持。[工程报告](../../REPORT.md#11-瓣幅路径与厚度依赖) · [此前逐工况结果与未通过项原文](GAPS_before_batch152_measured_paths_4f20805d.md)
 
 ## 0 捏端手的整圈、两种松手与手力
 
 捏端手保持上极片的平均质心及倾角并改变平均绕轴角。两腰指对称作用，固定指距与含两根独立弹簧的软指各自求解。原K12/M8、15°材料相位、5°加载步在16个工况得到2320个加载状态和146个去重释放。0.2 mm四种握法首圈末对起点的材料位置RMS相差1.641–1.696 mm，其余12圈小于1.33×10⁻⁶ mm。给出反复玩法、整圈最大手力和局部应变，仍需高阶空间的同一条加载、返程与两种释放历史。[16圈端态](../../results/contact_16_native_endpoint_closure_received_4f20805d.json) · [主要手持边界](../HAND_BOUNDARY_STATUS_0615_4f20805d.md) · [只控轴角的可行零能解](../HAND_YAW_ONLY_BOUNDARY_4f20805d.md)
 
+**从自然 A 出发的高阶手持历史。** 截至04:06 UTC，四种壁厚与四种握法的16项均已派算。14项目标为去360°再返0°，另两项先到去10°。下表按已发布的逐点物理结果填写。目前已收完整高阶首圈0/16。“待节点”表示尚无正式逐点回件。各工况单独校正过的受持场列于下一表。
+
+| 壁厚/mm | 固定指距／下极自由 | 固定指距／两极同步 | 软指／下极自由 | 软指／两极同步 |
+|---:|---|---|---|---|
+| 0.2 | 633维，待节点 [第176批](https://github.com/Rogerhu12/math-research-public/actions/runs/47476804447) | 632维，待节点 [第175批](https://github.com/Rogerhu12/math-research-public/actions/runs/47475712151/job/145538143081) | 635维，待节点 [第176批](https://github.com/Rogerhu12/math-research-public/actions/runs/47476804447) | 634维，待节点 [第174批](https://github.com/Rogerhu12/math-research-public/actions/runs/47474448774/job/145532586858) |
+| 0.4 | 633维，待节点 [第175批](https://github.com/Rogerhu12/math-research-public/actions/runs/47475712151/job/145538143101) | 632维，待节点 [第174批](https://github.com/Rogerhu12/math-research-public/actions/runs/47474448774/job/145532586875) | 635维，待节点 [第175批](https://github.com/Rogerhu12/math-research-public/actions/runs/47475712151/job/145538143129) | 634维，待节点 [第176批](https://github.com/Rogerhu12/math-research-public/actions/runs/47476804447) |
+| 0.6 | 4125维（K24/M28），已收0°–去20°五点，去25°待驻 [第160批](https://github.com/Rogerhu12/math-research-public/actions/runs/47458606490/job/145478291837) | 632维，待节点，本次至10° [第165批](https://github.com/Rogerhu12/math-research-public/actions/runs/47464909476/job/145499236053) | 635维，待节点，本次至10° [第158批](https://github.com/Rogerhu12/math-research-public/actions/runs/47455070554/job/145466387621) | 634维，待节点 [第166批](https://github.com/Rogerhu12/math-research-public/actions/runs/47466863228/job/145505746539) |
+| 0.8 | 633维，待节点 [第168批](https://github.com/Rogerhu12/math-research-public/actions/runs/47468647546/job/145512045360) | 632维，待节点 [第176批](https://github.com/Rogerhu12/math-research-public/actions/runs/47476804447) | 635维，待节点 [第174批](https://github.com/Rogerhu12/math-research-public/actions/runs/47474448774/job/145532586844) | 634维，待节点 [第174批](https://github.com/Rogerhu12/math-research-public/actions/runs/47474448774/job/145532586894) |
+
+0.6 mm固定指距／下极自由的去25°迭代保有其自身去20°前驱、当前位形与完整源余力。[最后受理节点和下一控制的断点](../../parameters/contact_H060_measured_25deg_current_material_140_4f20805d.json)。
+
 | 已测工况 | 该工况现能支持的判断 |
 |---|---|
+| 0.2 mm固定指距、同步，去270° | 原生场的单指开口1.5654 N、总矩.040150 N·m，在632维实场分别为.33609 N和4.83×10⁻⁹ N·m。二维幅比.998540，规定方位与最佳方位的材料RMS均为.005907 mm。双源驻定、三面峰读网通过，最低曲率+.0001103在±.0002判别带内，局部稳定性未定。[该控制的实场与拟合](../../results/contact_H020_fixed_sync_out270_actual632_phase_received_4f20805d.json) |
 | 0.2 mm软指、同步，去65° | 634维每指开口.38048 N、双端合矩.0068732 N·m。二维幅比1.13417，其中有符号投影 $C/C_0=.05527$。双源驻定与三层峰值采样通过，位移空间及指垫尚待核对。[受持实场](../../results/contact_H020_soft_sync_out65_actual_phase634_4f20805d.json) |
 | 0.2 mm软指、下极自由，去／返295° | K16去、返的独立前驱在同角的839维场几乎重合。去程K20→24后，壳能、势、矩、幅比和外峰相差<2%，每指开口.327797 N，膜能及中／内峰仍差8.96%、20.12%、4.09%。[去程1247维与相邻读数](../../results/contact_H020_soft_free_out295_phase_K24_received_4f20805d.json) · [K16去返](../../results/contact_H020_soft_return295_actual839_phase_received_4f20805d.json) |
-| 0.4 mm固定指距，返105°同步／去75°下极自由 | 返105°增12材料相位后，单指开口由5.05659降至2.84618 N，合矩由−.128115变为−.047975 N·m。去75°由M8增至M12，开口与上端矩差.454%与.083%，膜能、中面及内面峰差6.28%、17.22%、3.41%；M12中面峰的经向读点仍差5.55%。[两个真实场](../../results/contact_H040_actual_fixed_105_sync_and_75_free_4f20805d.json) |
+| 0.4 mm固定指距，返105°同步／去75°下极自由 | 返105°增12材料相位后，单指开口由5.05659降至2.84618 N，合矩由−.128115变为−.047975 N·m。同场细垫各为2.84591 N、−.047773 N·m，三面峰的指垫差均<.068%，接触面积仍差3.61%。[细指垫](../../results/contact_H040_fixed_sync_return105_actual632_fine_pad_received_4f20805d.json) 去75°由M8增至M12，开口与上端矩差.454%与.083%，膜能、中面及内面峰差6.28%、17.22%、3.41%；M12中面峰的经向读点仍差5.55%。[两个真实场](../../results/contact_H040_actual_fixed_105_sync_and_75_free_4f20805d.json) |
 | 0.4 mm软指、下极自由，去270° | 在M16加36个局部压区方向的2435维场，G5×512余力6.76×10⁻⁶，G3×512通过，G5×256余力0.01730。开口分力2.20128 N、合力模2.20134 N、压力积分2.20347 N。中、外、内面峰空间差41.46%、45.25%、36.83%。同2435空间由512增至1024积分后，各面峰差<.90%，但新场G5×2048余力2.91×10⁻⁴仍超门。[两处新实测](../../results/contact_H040_out75_M8_M12_and_out270_source1024_4f20805d.json) [2435维终态](../../results/contact_H040_pressure2435_stationary_received_4f20805d.json) |
 | 0.6 mm固定指距、下极自由 | 从自然A出发的K24/M28高阶历史在增12相位后已逐点到20°；25°的实际前驱正在校正。[已受理的历史与25°断点](../../parameters/contact_H060_measured_25deg_current_material_140_4f20805d.json) 去80°的双压区场在G5×4096、G3×4096驻定，开口分力8.33614 N；低侧G5×2048同场余力1.0041×10⁻⁴。单压区至双压区的中、外、内面峰差8.63%、14.16%、12.01%。再加12材料方向，同场4197维余力.18637 N·mm。[去80°逐源核对](../../results/contact_H060_80_two_radii_G5_4096_terminal_4f20805d.json) |
 | 0.6 mm其余三种握法 | 固定指距／同步去300°在632维驻定，每指开口8.77705 N，较旧场差20.67%。软指／自由去270°及软指／同步返90°各自驻定，每指开口均约5.96283 N；后一工况的单指合力模5.96291 N，压力法向积分5.97070 N。软指／自由在635维加密指垫后，三面峰差均≤.00556%，接触面积仍差5.66%。[细垫原场](../../results/contact_H060_soft_free270_phase635_fingertips_received_4f20805d.json) [返90°的力向量](../../results/contact_H060_soft_sync_return90_actual634_received_4f20805d.json) |
@@ -49,6 +61,8 @@ H150规定等距族的参考弯垒为 $B=0.168745121242193(h/0.6\,{\rm mm})^3$ J
 同一0.005 mm、M9加24个材料方向，$C=6.75935793$ mm处的局部松弛反力极小为+7.53033×10⁻⁶ N。左右实际测点的反力也为正，G5径向刚度分别为−1.29704×10⁻⁷和+2.22367×10⁻⁷ N/mm，两个独立积分规则的六个3736维定幅截面全部正定。此厚度的三个点未夹住反力根。[同厚度极小及两翼的实际两源结果](../../results/runs/47422392463/extension-1-fold-a90-h005-joint-24-measured-reaction-minimum-and-flanks/output/fixed_wall_force_profile.json)
 
 把厚度减至.00218 mm，三个3736维正定截面在幅6.80218、7.84048、8.37912 mm的G5放松反力为+.04411、−.04464、+.15199 µN。两套积分规则及本点余力传播估计均保留三个符号。若三点位于同一连续稳定截面支，前一对夹住幅向鞍，后一对夹住井。三处各从.005 mm同幅场降厚得到，两根与鞍减井的能差仍待实测。[两区间与六个实截面](../../results/runs/47449425507/extension-1-fold-a90-h00218-two-measured-sections-and-conditional-third/output/fixed_sections.json)
+
+30°、厚.00365 mm的三个4648维截面在幅5.41537、6.76198、8.10860 mm处分别得G5反力+0.10203、−0.16219、+0.19133 µN。两源反力与各场线性余力传播区间均保留三个符号。各点分别从其同幅原场降厚，左鞍和右井仍待沿同一支分别接出实际反力根。[实测三截面](../../results/runs/47464102611/extension-1-fold-a30-K81-M9-plus24-h00365-two-real-sections-and-conditional-third/output/fixed_sections.json)
 
 45°、厚.00285 mm时，三个正定截面在幅5.03293、7.45684、8.26481 mm的G5放松反力为+.68560、−.13847、+.11976 µN。两源及余力传播估计均保留符号。各点从自己的同幅场降厚；两区间尚需在同厚度连续接出两根，才能求势垒。[实截面与余力估计](../../results/source_receipts/a45_h00285_joint_three_measured_sections_and_reaction_brackets_4f20805d.json)
 
