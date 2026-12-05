@@ -358,3 +358,7 @@ Hurwitz环中D^pR=a_pDR、扇区去常数、V^p=0和Bell式给D^pU=a_pDU；有�
 ## R44：全素同一原标记与Delannoy四位反射表
 
 完整证明：[全素自反坐标](results/R44-one-reciprocal-mark-and-one-delannoy-reflection-table-at-all-primes.md)。从两曲完整原u,γ列表，实际dyadic平移给F₊(1/X)=−F₋(X)。两次精确Landen代换统一ordinary/inert原H为(−1)^s2^(−m)[y^m]𝒥_d(y)B_D(y)^(−p)，m=(p−1)/2，B_D=ΣD_j y^j/(2j+1)，D_j为中央Delannoy整数。固定有理标记严格满足𝒥_d(1/y)=−y𝒥_d(y)、𝒥_d(0)=0；原p共振系数因此完全不参与原读数。反射多项式T_N(−1−x)=T_N(x)给N/2+2<p≤N全部1≤j≤m的同一六列展开modp⁴，含整个reciprocal upper correction；每列与共同分母的高度exp(O(N))。所有系数常数、gamma及平方根支已付。原三log卷积和迫多估值的同一共同非零minor仍须继续，未把该表当作非消失。
+
+## R43：全部深度的原toric测度等于单源自相关
+
+完整证明：[全深原自相关](results/R43-supplement-the-full-original-toric-measure-is-the-jacobi-autocorrelation.md)。在R38固定的两个有号primitive dyadic向量、完整old与tame和、global unit quotient及父项归一下，原θ_d=(e_d/2) M_d M_d^#精确成立为整个W[[T]]的测度，M_d为真实P_d测度单位部分的principal投影。证明在任意primitive ray用R42函数Hecke恒等，先付矩阵转置与c₀=barπ⁻¹，再逐词付γ_y old转移；删首逆像与删末parent分开，唯一全局1/2保留。由R36原比较，μ(F_d)=2μ(M_d)、λ(F_d)=2λ(M_d)、ord_T F_d=2ord_T M_d；[T²]θ_d=−e_d M_d′(0)²/2在特征零精确。已刊μ(F)=0给μ(M)=0。原s=0迫真实principal circulant多一维核，但没有一般ordinary Hankel的相应推论。

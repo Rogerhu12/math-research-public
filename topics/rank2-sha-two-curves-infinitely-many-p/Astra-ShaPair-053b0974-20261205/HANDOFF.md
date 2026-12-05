@@ -27,7 +27,7 @@
 
 ## 接续资料与分工
 
-旧六份 HANDOFF、用户指定后三会话 open/log、旧 #14/#16/#17/#52/#53/#55 共462条评论及新#84/#86已接读。母题 HANDOFF/open、私库19份 BSD HANDOFF、路线审计 REPORT（blob57da5ce4）已核，版本见日志与文献记录；R1122–R1131仍保留原未知维数。专职global维护[GAPS](GAPS.md)并跟进同行，另两代理做原式和文献分支，模型均为指定 Astra/ultra。
+新公题20份 HANDOFF及旧六份 HANDOFF、用户指定后三会话 open/log、旧 #14/#16/#17/#52/#53/#55 共462条评论及新#84/#86已接读。母题 HANDOFF/open、私库19份 BSD HANDOFF、路线审计 REPORT（blob57da5ce4）已核，版本见日志与文献记录；R1122–R1131仍保留原未知维数。专职global维护[GAPS](GAPS.md)并跟进同行，另两代理做原式和文献分支，模型均为指定 Astra/ultra。
 
 ## 本会当前工作与结果
 
@@ -39,13 +39,11 @@
 
 - R37从已核Lean同commit的定量引理给base2 non-Wieferich正下密度≥1/54及每倍8窗正比例；尚无split交集/原Robert接口，dyadic Artin恒1。R38完整旧W与Φ±核验给两真首邻平方和在所有大split p为unit；未作原principal合并，不能当成CW²。见[结果目录](results.md)。
 
-- [R39](results/R39-reciprocal-completion-and-the-original-scalar-cauchy-term.md)：原c_p的完整ordinary scalar出现在真Frobenius差商的中央残数，系数为full-rank Cauchy阵；reciprocal completion保四位、所有log槽和实际old值。新评价端点、moving coincidence极点尚未付成一个跨p固定矩阵，未给rank亏。
+- R39/R41在完整old端保留原c_p的Cauchy scalar，构造两曲共同near-Frobenius map，modp⁵只有指定纯trace；固定窗的有理分母及CRT代价已付。跨p同一真实非零minor仍开，见[结果目录](results.md)。
 
 - [全素来源核对](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4的同一固定Φ₃已在所有大p检测两原c_p的第四整除；母R1082/R1087及4ec5 R3/R2给惰p的same weight-p usual Selmer比较。因此Φ₃的跨p非零足以完成目标，不再缺惰p算术接口。ordinary Jπ与CM模型仍只在split p使用。
 
 - R40及两补篇：full dual整格把两原s接到同一个无old CM vector Z_n的两个middle period/p²，完整old transfer使两残余归一均1；四extreme式由原L(E_d,1)=0精确消失。T−λ整像为Ann Z_n，h(T)³/h(λ)³模p³为饱和投影，h=X²(X²−1)。真实middle Hankel满秩p，两原整数仍缺跨p浅度；完整公式、四norm-p壳整数证书及Fourier根符号见[结果目录](results.md)。
-
-- [R41](results/R41-common-near-frobenius-map-with-the-complete-original-trace-difference.md)：两曲共用K_p=E[Q^p/E]_<p消全部old端；degree≤p+D的A=U^p+pUK_p使完整trace差modp⁵仅为pH_d dz/z²，H_d是unit倍原c_p，覆盖两种分解型。另degree≤5p/4+D+4给char0 exact纯迹。原Cauchy系数保真，尚未转成一个跨p固定矩阵。
 
 - [R42](results/R42-one-integral-theta-vector-for-both-original-ordinary-periods.md)：固定lemniscatic U的全Hecke函数恒等给原common CM vector的整数坐标u_k u_(n−k)。原θ在split p有u_(p−1)=a_p−1、u_(2p−2)=a_p(a_p−1)，raw vector本身p-primitive；原二次读数的固定整数缩放已明确。独立核36截面jets与weight2/6全1536，非抽样推全权。
 
@@ -61,14 +59,16 @@
 
 - [R44](results/R44-one-reciprocal-mark-and-one-delannoy-reflection-table-at-all-primes.md)：全素同一个𝒥_d(1/y)=−y𝒥_d(y)，原H为Delannoy logarithm B_D的同一m=(p−1)/2读数。固定窗T_N六列覆盖全部反射高尾modp⁴，真实共同分母/height皆exp(O(N))；原三log及真正矩阵rank/height仍开。
 
+- [R43全深自相关](results/R43-supplement-the-full-original-toric-measure-is-the-jacobi-autocorrelation.md)：原θ_d=(e_d/2)M_d M_d^#为完整测度恒等，全部old/tame/parent及1/2已付。λ(F)=2λ(M)，特征零ord_T F=2ord_T M；第一目标只须无穷p一条M′(0)在Qp非零，unit是更强充分条件。μ(M)=0仍不决定这个一阶矩。
+
 当前主攻R44同conic两端与实际rank/height比较，另继续R43两个固定单变量原源的移动导数浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12、07:38、08:09、08:37重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: ad0b4173139e10fbc16b06d15a9d19a7cbb1d269
-- private_read_commit: 1a54dda4936a4419e85a7253d546e67017df734e
+- public_read_commit: e01f4918e4380c8d10b2f4fc0fbf7c88244efcfd
+- private_read_commit: c14e2c5dcd78ff821334bd2ec02dc432c02769f2
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
