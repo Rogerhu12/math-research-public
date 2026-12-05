@@ -519,3 +519,11 @@ R41 38263a24c0021dde6bd7f1521992d7903c2585c2已报#85 7434565776、#84 743456607
 完整证明：[原环带与整Y](results/R45-original-annular-measures-and-integral-entire-dilation-primitives.md)。μ_d|pZp=ε_d/barπ [π/barπ]_*μ_d，ε_d=(p/d)，每annulus是unit层的明确单位倍/缩放副本，所有中心球质量0。固定entire Y_(b,r,d)=Σ_(k≥r)binom(k−1,r−1)P_d(z/b^k)，第m导数P_d^(m)/(b^m−1)^r；若b真生成Zp×，则Y(z_E(t))∈Zp[[t]] iff原M_d∈T^r W[[T]]。r1无条件；usual primary无限的真实特征零前件给r2。环层商质量可非零，拼接Ση_j(f−f(0))与整体质量0完整付统一有界性。复增长≤C_d|z|⁴(b⁴−1)^−r exp(c_d|z|²/b^(2r))，无需清Robert极点；生成元条件及跨位b^m−1成本保留。
 
 根端全文核Gaussian水平任意clopen测试、old符号、外积消去、所有中心球、tame分解、商拼接、正矩唯一性及complex收敛；重读R32 integral regulator全稿确认δ=通常Sha余秩及原特征零比较。
+
+## 2026-12-05 09:10:24 UTC：R45精确逐位收敛半径
+
+## R45：原整函数精确逐位radius
+
+完整证明：[普通跃变与惰位radius](results/R45-supplement-exact-ordinary-and-inert-radii-of-the-fixed-primitives.md)。原elliptic参数s=Σ/U（或t）下，ordinary eligible b且h=ord_T M_d时，r≤h的Y_r整且radius≥1；r>h的exact radius为p^(−1/(p−1))。上界由真formal p-torsion trace及Y_h的非零unit mass，不用模p首位。所有充分大inert p，两原P及每固定b,r的Y_r的exact radius均为p^(−p/(p²−1))；主障碍是logU的s^(p+1)项，原P首非整项在s^(p+5)。全tail、单位旧因子、较大盘log同构及LTE均付。此为固定p后m→∞的逐位结论，不是b^m−1的跨位统一高度预算。
+
+根端逐项核ordinary torsion置换、formal frame、inert唯一临界log项及tail正margin、旧polynomial unit、log(s)较大盘反函数和LTE不改Cauchy-Hadamard极限。09:08:57 native exec仍502，API保存不记pull。

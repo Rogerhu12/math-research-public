@@ -370,3 +370,7 @@ Hurwitz环中D^pR=a_pDR、扇区去常数、V^p=0和Bell式给D^pU=a_pDU；有�
 ## R45：全部原annuli与整函数dilation primitives
 
 完整证明：[原环带与整Y](results/R45-original-annular-measures-and-integral-entire-dilation-primitives.md)。μ_d|pZp=ε_d/barπ [π/barπ]_*μ_d，ε_d=(p/d)，每annulus是unit层的明确单位倍/缩放副本，所有中心球质量0。固定entire Y_(b,r,d)=Σ_(k≥r)binom(k−1,r−1)P_d(z/b^k)，第m导数P_d^(m)/(b^m−1)^r；若b真生成Zp×，则Y(z_E(t))∈Zp[[t]] iff原M_d∈T^r W[[T]]。r1无条件；usual primary无限的真实特征零前件给r2。环层商质量可非零，拼接Ση_j(f−f(0))与整体质量0完整付统一有界性。复增长≤C_d|z|⁴(b⁴−1)^−r exp(c_d|z|²/b^(2r))，无需清Robert极点；生成元条件及跨位b^m−1成本保留。
+
+## R45：原整函数精确逐位radius
+
+完整证明：[普通跃变与惰位radius](results/R45-supplement-exact-ordinary-and-inert-radii-of-the-fixed-primitives.md)。原elliptic参数s=Σ/U（或t）下，ordinary eligible b且h=ord_T M_d时，r≤h的Y_r整且radius≥1；r>h的exact radius为p^(−1/(p−1))。上界由真formal p-torsion trace及Y_h的非零unit mass，不用模p首位。所有充分大inert p，两原P及每固定b,r的Y_r的exact radius均为p^(−p/(p²−1))；主障碍是logU的s^(p+1)项，原P首非整项在s^(p+5)。全tail、单位旧因子、较大盘log同构及LTE均付。此为固定p后m→∞的逐位结论，不是b^m−1的跨位统一高度预算。
