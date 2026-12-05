@@ -209,6 +209,8 @@ class Cache:
 
 
 def warm_start(rims,sites,n,W,Y,x,u):
+    inside=(x>=0.)&(x<=1.)
+    x=x[inside];W=W[:,inside];Y=Y[:,inside]
     old=flatten(W);new=flatten(Y)
     G=np.linalg.cholesky(old['G']);C=np.linalg.inv(np.linalg.cholesky(new['G']))
     def sym(z):
@@ -234,8 +236,11 @@ def finite_development(dev,c,body,fields):
     D[0]=0;D[-1]=0
     P=arc.poly(grid,D.swapaxes(0,1));rows=[]
     for x,u,W,B in fields:
-        V=arc.project(np.stack([P(x,j) for j in range(3)]),angles,u)
-        Y=B+V
+        inside=(x>0.)&(x<1.)
+        Y=B.copy()
+        if np.any(inside):
+            V=arc.project(np.stack([P(x[inside],j) for j in range(3)]),angles,u)
+            Y[:,inside]+=V
         report=transport.graph.full(Y,W,x,u);rows.append((Y,report))
     return rows,D,mismatch
 
