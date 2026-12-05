@@ -70,9 +70,13 @@ The right side must be nonnegative, with the regularity and angular chart condit
 
 ## A two-sided rolling bound on the whole intrinsic disk
 
-**已证明。** There is also a direct two-signed rolling test throughout the cap, useful when the intrinsic disk is small enough. Suppose its geodesic diameter is $D_g$, $B D_g\le\pi$, and $rB\le1/\sqrt2$. Join any two cap points by a minimizing unit-speed geodesic of length $L\le D_g$ inside the disk. A spherical disk of angular radius $a<\pi/2$ has this property with $D_g=2Sa$. Write $T$ for the spatial tangent and $D=\int_0^L T$. Its turning bound is $|T'|\le B$, so
+**已证明。** Let the magnitude of each principal curvature be at most \(B>0\) on a closed spherical disk of material angular radius \(a<\pi/2\). If \(2SaB\le\pi\), every ordered pair in the disk satisfies the two supporting-ball inequalities at every \(r\le1/B\). This uses the curvature bound only on the given disk, including its boundary.
+
+Indeed the marked spherical disk is geodesically convex. Any two of its points can be joined inside it by a unit-speed minimizing geodesic of length \(L\le2Sa\). Its spatial image \(\gamma\) satisfies \(|\gamma''|\le B\). For either choice of starting normal \(N\) put \(C=\gamma(0)+rN\) and \(f(s)=(|\gamma(s)-C|^2-r^2)/2\). Then \(f(0)=f'(0)=0\) and
 \[
- |D|^2\ge\int_0^L\!\int_0^L\cos(B|s-u|)\,ds\,du
-       =\frac{2(1-\cos(BL))}{B^2}.
+ f''+B^2f
+ \ \ge\ \tfrac12(1-B^2r^2)+\tfrac12(B|\gamma-C|-1)^2\ \ge\ 0 .
 \]
-If $BL\le\pi/2$, either unit surface normal $N$ at the start satisfies $|N\cdot T(s)|\le\sin(Bs)$. Hence $2r|N\cdot D|\le2r(1-\cos(BL))/B\le|D|^2$. If $BL\ge\pi/2$, the chord bound gives $|D|\ge\sqrt2/B\ge2r$ and the same ordered inequality follows. This applies to every ordered pair of the continuous disk, including its boundary. It does not involve a neighboring shoulder or a second disk. For the wide-spindle trials with $S=1.10$, $a=.832$, $B=1.68$, $r=.29628$, both scalar hypotheses hold strictly.
+Integration against \(\sin(B(s-t))/B\) gives \(f(s)\ge0\) throughout \(0\le s\le L\). The center at either signed normal is therefore at distance at least \(r\) from every point of this disk.
+
+This is the existing short-geodesic normal-ball comparison applied on one geodesically convex piece. The cap-to-neighbor and cross-cap pairs still require global estimates. The wide-spindle values \(S=1.10,\ a=.832,\ B=1.68,\ r=.29628\) satisfy the two scalar hypotheses. The helicoidal spindle histories can use the same comparison up to their individual reciprocal focal bounds.
