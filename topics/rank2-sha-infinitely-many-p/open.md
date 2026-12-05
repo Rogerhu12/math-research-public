@@ -8,7 +8,7 @@
 
 R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项。R1149 转到原 $S=\sigma^{34}x^2P_4(x^3)$，得到同一个双侧短整数矩阵、每阶 $35m\times m$ 满秩窗及 $\exp(O(m^2))$ 正 Gram。精确整数 Toda 已把所有普通内容因子与原点标量分开，可与同框架 $H_3,H_5$ 作实际比较。R1150 现证明每个 $N$ 的普通全系数公因子精确为双 factorial；其外的普通整除只能留在 primitive 多项式的指定特化中，不能继续期待未计的普通全系数公因子。
 
-尚需把 true whole-primary 无限强迫的 principal 二阶消失转成同一非零整数上的额外整除，并证明净高度优于该收益。完整 prime 窗口的标量 $I$ 已保实际 $h_{q-1}\bmod q^2$ 且 $0<|I|\le32760(\prod q)^2$；全坏给的 $(\prod q)^2\mid I$ 与此界仍相容。惰性具体 Smith 层和中央连续窗正在完整审核；不可把非中央原点亏秩或 polynomial content 当作 whole-specific 收益。
+尚需把 true whole-primary 无限强迫的 principal 二阶消失转成同一非零整数上的额外整除，并证明净高度优于该收益。完整 prime 窗口的标量 $I$ 已保实际 $h_{q-1}\bmod q^2$ 且 $0<|I|\le32760(\prod q)^2$；全坏给的 $(\prod q)^2\mid I$ 与此界仍相容。R1151 已完整证明惰性具体 Smith 层及真正中央连续窗：前两层全由原来源决定；移动窗才读到 $s_{q+1}$ 的 whole-specific 额外整除。有限兼容素数集可对齐同一非零整数，CRT 中心至少为 $\prod q^2$，其高度仍待压低。不能把非中央亏秩或 polynomial content 当作 whole-specific 收益。
 
 ## 一、当前固定原源的横向门
 

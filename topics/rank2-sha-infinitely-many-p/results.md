@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1151（已证明）**：[原 theta Toda 的惰性退化、两层 Smith 因子及真正中央连续窗](results/R1151-the-inert-smith-layers-and-actual-central-minors-of-theta-toda.md)。普通基线、每个惰性 $q>17$ 的 $A_{q^2}\equiv-f^{q^2}\bmod q$ 及前 $q^2$ 阶的 content 单位均完整证明。原第六子序列的模 $q,q^2$ 最后非零位置给所有大 Hankel 方阵的前两 Smith 层；另一个移动连续窗保真正 $[z^{q+1}]S$，真实 whole 失败额外给一或两位。兼容素数集的同一非零窗口也已构造，但 CRT 中心的高度费用仍在。
+
 - **R1150（已证明）**：[每个原 Toda 多项式的 ordinary content 精确值](results/R1150-exact-ordinary-content-of-every-complete-theta-toda-polynomial.md)。对三条实际来源、每个普通 $q>17$ 及每个 $N$，全系数的公因子恰有 $v_q(\operatorname{cont}A_N)=2\sum_{i<N}v_q(i!)$。CM étale 拉回的原除子迫全部 $\mu_{q^a}$ 字符出现，Lucas–Schur 与任意特征 Wronskian 证明每个首方阵非零；不把一般位置替代原点标量。进一步收益须在 primitive 多项式或其指定原点评值上取得。
 
 - **R1149（已证明）**：[原整 theta 的短整数矩阵、逐阶正 Gram 与精确 Toda](results/R1149-short-integral-moments-and-exact-toda-for-the-original-entire-theta.md)。两侧同一三角 CRT 基给 $K_{ij}\in\mathbf Z$、$|K_{ij}|\le\exp(O(i+j))$；前 $35m$ 行、$m$ 列恒满秩，正 Gram 高度 $O(m^2)$。原全部 $q^2$ 中央测试可同时保在一个非零线性高度整数，但其界尚容许全坏。另证 $A_N=7^NF_N\in\mathbf Z[x]$ 的 exact Toda 与原点六块分解；原始常数、Hurwitz 与周期均保留。

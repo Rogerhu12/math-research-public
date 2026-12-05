@@ -38,3 +38,8 @@
 2026-12-06（Asia/Taipei；18:21 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1149 完整证明原 entire 的短两侧整数矩阵、每阶35m满秩正Gram、保全部中央测试的非零整数及精确整数Toda；根直接核2018已出版Hurwitz定理、三真实source系数及每个证明。新增共享 .github/workflows/rank2-sha-entire-theta-toda.yml，仅本workflow/脚本push及手动触发，contents:read、45分钟上限、稀疏检出一个脚本，目的为以独立Abel jets核Toda并追查实际content；不提交可重算输出。两库18:08–18:11真实pull超时，18:20终端再次离线；18:21 API读5aca1f8260be两README无变化，非实际pull。R1148此前已推df0ee8d27b7b52cfddea9e428f1bcc84df838d74，继续实际中央与净高度。
 
 2026-12-06（Asia/Taipei；18:35 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1150 从原CM étale拉回除子及非约化μ_n权支撑，完整证明每个N的exact ordinary polynomial content；根逐段核其整模型、Lucas–Schur和任意特征Wronskian。R1149公开计算 run47553507568、job145778298957 成功，N≤24三源递推每项与独立Abel jets行列式一致；stdout SHA256 2495bbbd973f2a65e9ca8871c3d1d52d81d222f15a25704e0ffb96e9d80d3883。代码/参数见R1149与workflow，未保存可重算数据。实际原点普通leading仍可能有额外因子，继续同一primitive整数的全处净估计；终端离线期间保留最后真实pull读点，API只作受租约保护的小文本提交。
+
+
+2026-12-06（Asia/Taipei；18:54 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1151完整证明惰性generic首退化、原第六子序列两层Smith及实际中央移动窗，保全Taylor/raw区别和两端项；根全文核。新增共享 .github/workflows/rank2-sha-inert-theta-smith.yml，仅本workflow/脚本push或手动触发、contents:read、45分钟上限，以独立Abel展开和模q²消元核q23/29，专门检查高卷积端点及中央额外整除，不提交可重算输出。18:45终端恢复、18:50两库pull超时；公开fetch已到94285c2d且两README差异空，checkout未完成，不伪报pull。已备份全部草稿并处理本轮失败fetch临时pack，继续同步及净高度研究。
+
+2026-12-06（Asia/Taipei；19:06 UTC）｜同轮：公开真实pull成功4a837a0c2cbcd12a8936837172fd97c88e5d0718，根/题README diff空；私库新的浅层部分克隆真实pull成功9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7，根README hash与已读相同。系统磁盘再满，保全部草稿并尝试清本轮可重建旧克隆缓存，未修改其它会话工作树；终端19:09再次中断，继续退避恢复。
