@@ -83,3 +83,6 @@
 
 - [475117 五帧正经速累积改标和十一个实际外支撑、双标更新](notes/2026-12-05-47511735711-positive-meridian-transports-and-eleven-physical-updates-lower-the-five-frame-metric-error-while-the-area-and-one-curvature-peak-still-fail.md)。两独立网全帧最大相对度量误差降至 1.17448/1.17903，初径 3.55802、四分之三时曲率 2.823306 仍失守，初末完整接环面积差 2.83513%。两种原角回放和求精反解分开归档。
 - [原显式球两侧混合纬带的全时曲率证书](results/R939-two-entire-spindle-transition-rings-of-positive-width-have-a-directed-curvature-bound-for-the-whole-movie.md)。475123 与 475127 合并后 29,149 个叶盒完整覆盖两侧 $[.7538,.7542]$、全部时间与角度，两主率皆小于 1.38749。
+
+- [Five physical area roots and independent integration on the full moving bridges](notes/2026-12-05-47512733808-five-moving-spatial-sections-share-a-working-area-and-their-area-coordinates-expose-residual-shear.md) give an independent annular spread of 265 ppm. The two fitted area coordinates have held relative Gram errors 3.497 and 3.527.
+- [A complete height-section construction with diameter determined by its two poles](results/R939-the-enlarged-round-receiver-and-its-moving-nonround-isometric-caps-preserve-both-hard-normal-orders-and-a-strict-diameter-budget.md) realizes $D(t)=2H(t)$, $D(0)=3.542$ and an endpoint Hausdorff gap of at least $.025$ while preserving the given moving hard pieces. Curvature and the common first form on its free annulus remain open.
