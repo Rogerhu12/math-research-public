@@ -67,3 +67,5 @@
 - [R33](results/R33-the-full-old-trace-and-all-bad-coefficients-of-the-original-eigenform.md)（已证明，中间结果）：R32的指定raw Eisenstein迹精确等于−Θ_f(χ)f，所有坏旧指数和常数均由真实尖点弧与Hecke双射付清，无纯bad退化残项。一般universal Hecke级数明确归属Merel既有定理；实际同一标量的二次项仍待非零。
 
 - **R34（已证明，中间结果）**：[原Gaussian迹的单位分母零均值重构](results/R34-unit-denominator-reconstruction-of-the-original-gaussian-trace.md)。几个小素数乘法循环的增广逆式精确给L−全局均值；不丢精度，原二位式只需源modπ²。Pollack给逐p及整区间共同源分母界，完整输出与实际非零仍未控制。
+
+- **R35（已证明，中间结果）**：[无穷分裂素数处固定一个原除法源](results/R35-a-fixed-division-source-at-infinitely-many-split-primes.md)。准确适配旧421会R43：十三固定有理素数中某一b在加权和发散的普通G上生成；结合R34原迹只需一个固定degree≤420源，或定量族上的四固定源共同degree21。保留实际完整迹缺口。
