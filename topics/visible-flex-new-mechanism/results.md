@@ -227,3 +227,5 @@
 - [整腰变宽的实运动及两个终态位移](<results/R939-two-oppositely-rotated-supports-widen-the-entire-waist-and-preserve-a-common-negative-shoulder-metric-and-two-visible-endpoint-gaps.md>)。同一负肩度量延续到半长 0.50，末腰横宽增加大于 0.538。两完整球面在任意刚配准下的像距大于 0.097，同一末时材料差大于 1.085。两真极帽可在同一球面度量上同时改变极点主曲率；两侧自由接环的共同度量和峰曲率仍待求。
 
 - [大肩整面分布法向形变与两个材料标](<notes/2026-12-05-47477104326-distributed-cartesian-normal-fields-and-both-material-coordinates-on-the-enclosed-polar-metric.md>)。在同一冻结度量上 48 个新方向取 45 个，容量平方降到 36.2375/35.3817，两向法球穿透亦降；最大度量误升至 .15832，峰曲率 3.28046。另选正共形径钟把同一实物的容量平方降至 35.5099/34.6343。
+
+- [三个真变宽腰和同一参考上的十个整面网](<notes/2026-12-05-47481342636-three-complete-polar-surfaces-on-one-metric-with-genuinely-different-waists.md>)。末腰半轴实值 1.55395 与 .77866，细肩上的三阶段完整桥误差 .857/.787/.778，峰曲率约 19.78/17.96/15.00。两真新肩按原标的角二阶差尚大，初图没有保持另一存在性构造的 .56 厚度条。
