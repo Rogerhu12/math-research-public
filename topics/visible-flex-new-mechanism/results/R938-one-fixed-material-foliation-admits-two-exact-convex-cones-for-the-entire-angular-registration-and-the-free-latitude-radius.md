@@ -107,3 +107,26 @@ $$
 It is strictly positive at the terminal end. Condition (6) therefore determines a periodic $s(u_0)$ taking the terminal solution to $f(u_0)$. The implicit function theorem applies also at $s=\pm1$ by extending the parameter slightly for the proof. Along the chosen family the actual initial-value derivative is $A[1+s'(u_0)\int d/A]$. The bracket is monotone for each fixed $u_0$ and has positive end values $1$ and $f'(u_0)/A(w_R)$. Each interior circle is a degree-one diffeomorphism. Its inverse transports $\theta_L$ and gives (5). At zero tolerance $d=0$ and the unique transport by $c$ must match the required terminal registration.
 
 This equivalence concerns shear. Given both complete radial profiles, (2) still checks both absolute stretches. Conditions (5) and (6) identify a radial foliation whose shear fails even when the two profiles, full angular lift and common terminal phase are all free. A read on sampled or interpolated geometry needs an enclosure on the true characteristic transport before it yields an exclusion for the continuous surface.
+
+## Arc fractions at interior circles and a normal variation of the shear transport
+
+Let $\alpha_i(u)$ be the true arclength angle on any interior latitude $w_i$, increasing from zero to $2\pi$. Inequality (1) on the angular tangent gives $\max(d\theta/d\alpha_i)/\min(d\theta/d\alpha_i)\le K_*=\sqrt{(1+\varepsilon)/(1-\varepsilon)}$. Since the mean of this derivative in $\alpha_i$ is one, an arc taking up a physical fraction $l$ of the latitude must take up a material angular fraction in
+$$
+ \left[\frac{l}{l+K_*(1-l)},\frac{K_*l}{1-l+K_*l}\right].
+$$
+Indeed, bound the ratio of the mean densities on the arc and its complement between $1/K_*$ and $K_*$. Optimizing the two differences from $l$ gives the bound $e=2\pi(\sqrt{K_*}-1)/(\sqrt{K_*}+1)$ for the deviation of any angular increment from its arclength increment. The oscillation of $\theta-\alpha_i$ is at most $e$, so one can choose a constant $c_i$ with $|\theta-\alpha_i-c_i|\le e/2$ everywhere on the circle.
+
+Let $U_\pm^{ij}$ be the two flows (6) between any ordered stations $i,j$. Monotonicity along them bounds the true labels there. For the same choices of all constants one must have
+$$
+ \sup_u[\alpha_i(u)-\alpha_j(U_+^{ij}(u))]-e
+ \ \le c_j-c_i\le\
+ \inf_u[\alpha_i(u)-\alpha_j(U_-^{ij}(u))]+e .                       \tag{7}
+$$
+At a circle whose labels are prescribed one may instead insert the true angular labels with zero approximation error there. Use consistent lifts. All upper and lower bounds in (7) are linear difference inequalities on one set of constants; summing them around any directed cycle yields a necessary nonnegative cycle sum. The use of two different intermediate latitudes can therefore expose a registered shear mismatch even when the free terminal phase alone is compatible. This is a necessary condition for (1) on the proposed foliation. The terminal construction for (5) alone does not establish the arc fraction bounds.
+
+For a geometric direction violating an active inequality, the endpoint of each characteristic has a simple spatial variation. Let $T=X_u/\sqrt G$, $V=(X_w+cX_u)/\sqrt{D/G}$, $h=\sqrt D/G$, $k=\varepsilon/\sqrt{1-\varepsilon^2}$, and use $S=dN$ in the induced orthonormal frame. A normal variation $fN$ at fixed material parameters has $\delta I=2f S^\flat$, hence $\delta c=-2f h S(V,T)$ and $\delta h=fh[S(V,V)-S(T,T)]$. For the flow at fixed $s$, fixed starting point and fixed coefficients of the coordinate labeling,
+$$
+ \delta U_s(w_R)=A(w_R)\int_{w_L}^{w_R}
+ \frac{f h\{-2S(V,T)+s k[S(V,V)-S(T,T)]\}}{A(w)}\bigg|_{(w,U_s(w))}\,dw .     \tag{8}
+$$
+It follows by differentiating the scalar flow and using its positive integrating factor $A$. The density in (8) vanishes at an umbilic; it gives a shape derivative supported on the characteristic, using the first two spatial jets. A general Cartesian variation can instead use $\delta c=-(\delta F+c\delta G)/G$ and $\delta h=h[(G\delta E+E\delta G-2F\delta F)/(2D)-\delta G/G]$. An interior arclength trace in (7) also varies with its true arclength element and total circumference. The endpoint-only derivative is sufficient for the hard trace form (6) when both openings are fixed.
