@@ -34,3 +34,14 @@
 R1321已真实CLI推至fb63139f81e4219d3f8333c091ee5989e99320a9；其前实际pull读号d3182cf5328b6260526e7a94df4004ae8ff01c77，两README无差异。发布使用隔离worktree，避免打断其他子代理正在写的源码。
 
 真实pull/rebase读号：2383b98339fc2238e47540272ecb5b986d36e6b1；两README无差异。
+
+
+## R1325后的主链更换与终端断线保存
+
+[R1325](results/R1325-a-flat-cap-arc-excludes-a-linear-curvature-onset-for-the-frozen-metric.md)已完整证明：58e的负一阶K启动与原卷帽的平弧不容许强C²精确等距肩领。Gauss图重数由填帽紧圆盘上的度数控制，不能以无界角振荡绕过。原58e有限容差仍可改进，但不再当精确收敛目标。
+
+主链已实际换到8bb6da01458089261021c35f78fbfdc18a8f4dc8ad5a19db40aa565eb49a356a新固定设计：正宽平领精确等距，指定种子自身几何已证；其余主肩约.0038685，正在做新目标的真实空间与双材料变量求解。R1324完整证明/源已在本地准备。R1323旧目标新实体及全相位闭帽缘带1ppm完整证已做成独立本地CLI提交d7eba91bfa，执行器随后offline、push命令无法创建进程；没有称已推。
+
+2026-12-06本次通过现有连接普通Contents API文件版本校验保存R1325；API读取main ca90d4a57b480ba3f2f2db31fe05820fdd47a9db，根/题README仍分别为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e。此记录不是git pull。终端恢复即实际pull --rebase、核规则、补推R1323和R1324；保留本地已成证书。大内存锥优化准备迁公开Actions，离线期间继续解析可解性工作。
+
+R1325证明已通过普通文件创建提交5176f0144a80f99913adb79341222611985fbe68公开；两次update_ref服务返回GQL错误，没有force，改用文件接口完成保存。
