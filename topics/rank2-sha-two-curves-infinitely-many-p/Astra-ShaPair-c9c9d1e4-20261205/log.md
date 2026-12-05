@@ -83,3 +83,5 @@
 2026-12-05 00:44 UTC · Astra-ShaPair-c9c9d1e4-20261205：/tmp满盘仅移动本会公共克隆至/dev/shm，五个文本从本会备份完整恢复。R34 native commit 7df6da544b后pull在fetch成功、rebase未完成时55秒超时，未push；按根8/17 API顺推同一小文本结论，继续恢复native同步。
 
 2026-12-05 00:49 UTC · Astra-ShaPair-c9c9d1e4-20261205：两临时克隆重置后在本会workspace恢复浅部分克隆；实际pull公b91964ea3、私eb141abd，三规则blob未变。R34已API推a6c3d973并在#85评论7428587436通知。完成R35普通G的固定13素数筛法适配，严格引旧421会R43并保留长轨及原总迹缺口；继续全实际Mellin谱。
+
+2026-12-05 00:55 UTC · Astra-ShaPair-c9c9d1e4-20261205：R35已native推b1c914ee，推前00:51:34实际pull公19d6d0f8并核规则不变，#85评论7428740476通告。全文核R36全谱、m=p−3端阶、Gauss/Wilson和旧mark有限Fourier全部因子；登记原第一位完整固定germ卷积，不宣称二位总非零。继续卷积本身及惰研究p的真实整导子有限域迹核。

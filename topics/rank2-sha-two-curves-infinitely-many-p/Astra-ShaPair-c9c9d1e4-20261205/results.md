@@ -69,3 +69,5 @@
 - **R34（已证明，中间结果）**：[原Gaussian迹的单位分母零均值重构](results/R34-unit-denominator-reconstruction-of-the-original-gaussian-trace.md)。几个小素数乘法循环的增广逆式精确给L−全局均值；不丢精度，原二位式只需源modπ²。Pollack给逐p及整区间共同源分母界，完整输出与实际非零仍未控制。
 
 - **R35（已证明，中间结果）**：[无穷分裂素数处固定一个原除法源](results/R35-a-fixed-division-source-at-infinitely-many-split-primes.md)。准确适配旧421会R43：十三固定有理素数中某一b在加权和发散的普通G上生成；结合R34原迹只需一个固定degree≤420源，或定量族上的四固定源共同degree21。保留实际完整迹缺口。
+
+- **R36（已证明，中间结果）**：[原CLS完整二次位的Taylor系数与全卷积](results/R36-the-complete-original-quadratic-cls-digit-from-taylor-coefficients.md)。逐模态计算实际centered L、J0、J1及J2整个端均值；原第一位精确为固定CM germ系数的循环卷积，旧pole Fourier再压回原带号P/P′。m=p−3精度及所有端项付清；首低模态单位不代替总迹非零，第二位谱未宣称。
