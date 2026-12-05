@@ -52,13 +52,15 @@
 
 - R32[Gauss相位补篇](results/R32-supplement-exact-cost-of-the-isolated-wild-gauss-phase.md)：第一wild层τχ/p=ζ_(p²)^(Teich(−b))的任意群环实现，其非零系数差估值恰−1+2/p，最小孤立phase分母已算；不排完整central式中其他因子的补偿。
 
+- R34[原central整范数补篇](results/R34-supplement-integer-norms-of-the-native-primitive-central-products.md)：原C经整Lang单位写DιD、D∈Zp[[T]]；真实primitive正谱的实圆分整范数N_j满足去p部≡1 modp^(j−1)，高层N_j→p^λ。N_2的估值≤3等价λ≤3；旧421b R62再给λ偶及此时通常p主部全零，仍无无限p供给。
+
 当前沿原F的真正整正autocorrelation与固定旧Φ输入、同一窗口全角rational determinant的真实分母继续；不将μ=0或高层central NV算成底层二次NV。母R37已付MW反对称高度，所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: bb66f25a6198c18e4439bef2937c1c1d1c9f396a
+- public_read_commit: a3558b517de151782719d498f7addb3a2d2ea95f
 - private_read_commit: 969c5c79b2a347444a15828fc1c998a3b5c6958f
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2

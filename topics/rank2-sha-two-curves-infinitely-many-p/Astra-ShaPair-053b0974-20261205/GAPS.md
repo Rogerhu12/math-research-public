@@ -270,3 +270,6 @@ R34级数的t_j整性由primitive trace=p^(j−2)B_d²barπ^(2j)(p b_j−b_(j−
 
 
 孤立Gauss phase：first-wild inverse Fourier的系数差分子在ϖ^(2p−2)首次非零，valuation2/p，除p后−1+2/p。trivial谱可任选而差不变；只可在此scope排integral phase multiplier，不能扩大为完整原对象的non-PSD结论。
+
+
+R34原范数：σ−1在W逐p层为Artin–Schreier满射，整V的反向norm可由唯一平方根归一；D下降Zp使实半范数真等完整圆分Norm(D)。非p素在全圆分norm的指数为ord_(p^n)(q)倍数，给去p部1 modp^n，不是未经证明的±号选择。root已全读421b R62 blobf70e575ed6817f6b9ff1fb5660c1d693455248e9：其(4)原integral Coleman与(5)unit-square经本R32传到F，故λ偶和λ≤3⇒通常全零是旧结论直接应用，未重登记其证明。

@@ -119,3 +119,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 
 
 - R32[孤立wild Gauss相位补篇](results/R32-supplement-exact-cost-of-the-isolated-wild-gauss-phase.md)：τ_(p²)(χ_b)=pζ_(p²)^(Teich(−b))精确。为全非平凡χ实现该normalized phase的任意U=Σu_j[j]，允许任意trivial值及ramified系数扩张，仍有v_p(u_j−u_0)=−1+2/p（j≠0）；选择u0=0达最小分母1−2/p。Fourier反演保低阶binomial和，第2p−2阶首次非零。该结果仅算孤立phase成本，不声称完整正化或原矩非零不可能。
+
+
+- R34[原central整数范数补篇](results/R34-supplement-integer-norms-of-the-native-primitive-central-products.md)：F的Frobenius平移经逐系数Lang方程得到V∈1+TW[[T]]、VιV=1，使D=F/V∈Zp[[T]]且C=DιD。真实Z_j=16B_d²p^jJχJχ⁻¹的实圆分范数N_j为非负整数；完整当地圆分范数群的直接证明给去p部≡1 modp^(j−1)。高层v_pN_j=λ(F)、N_j≡p^λ modp^(λ+j−1)，首层v_pN_2≤3⇔λ≤3。旧421b R62的平方比较和residual通常cochain已给λ偶、λ2⇒通常p主部零，直接引用；未证无穷p该norm浅。
