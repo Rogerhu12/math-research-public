@@ -591,3 +591,7 @@ Three archive-only jobs recover the two original M11 stops, both 30-degree conne
 ### 接续补算205：两条真实握持历程与两处本场断点
 
 204已推送32d05eaf87e0da736dbe789a7d2fcccbedc63323，运行47526690887。205优先从原#190官方ZIP继续.2软指同步端及.8软指自由端，先核自己的受理序列再推进；原发布因容量失败不抹去已算节点。30°高井恢复第三截面G5第480/556块；H150/.1低幅30°恢复原迭代95、梯度与逆。30°实鞍读数和60°微小弦方向的积分域限制入报告；后者尚不能判定可分辨下降。[复现205](notes/reproduction_batch_205_4f20805d.md)与[全部输入](results/source_receipts/public_batch_205_inputs_4f20805d.json)记录来源，所有未过空间门槛的量继续明标。
+
+### 205来源范围更正
+
+核对60°原完整源记录和实际RadialRule后，盖冠16/32段均覆盖从0到R的名义区间；首个正权节点分别为.00207793695543/.000432452272626，并非通用phase_mechanics入口。将“积分域外／从1e−9起算”更正为“实际节点未采极小标记支撑”。全部力、能、谱及未定分类逐键不变，汇集器重新逐字重放。[完整更正及原源码](notes/a60_actual_cap_quadrature_scope_correction_4f20805d.md)。205四续算的请求、源场与作业均不变。

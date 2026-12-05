@@ -865,3 +865,5 @@ The [batch reproduction note](notes/reproduction_batch_202_4f20805d.md) lists th
 ### 批次205：实际前缀和积分游标的继续
 
 [复现205](notes/reproduction_batch_205_4f20805d.md)给出两握持原ZIP、30°高井480/556块、.1低幅30°迭代95的继续命令。原位形、模型、梯度及接触序列均校验后才推进；不复算已接受节点。另有只读汇集器重放30°已测鞍及60°原场的单向功，不把未分辨方向称为已发生失稳。[输入清单205](results/source_receipts/public_batch_205_inputs_4f20805d.json)含参数、源文件与原数值校验。
+
+205的60°源范围更正见[实际盖冠求积](notes/a60_actual_cap_quadrature_scope_correction_4f20805d.md)。同一只读命令现输出15010字节、SHA-256 d2ce7d156ce904922d0d5ff58aa0aa330e79c0e10e44da45663425039078eaa6；只改来源解释，原数值与分类不变，不启动新求解。

@@ -1,0 +1,160 @@
+{
+  "schema": "q151-original-source-scope-correction-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/",
+  "parent_publication": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+  "original_batch_receipt_sha256": "34c421b038f0d859a682d7fcbc8aaa2590ba002223f295a11f075a0e0e9d9e0f",
+  "changed_inputs": [
+    {
+      "path": "scripts/receive_a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.mjs",
+      "source_commit": "4391ea0a3273b993fa9dc66f27da0ecb5c1cdf61",
+      "bytes": 6759,
+      "sha256": "be90445345b8fb43ca01646f25b15645945bb5f0701f8c427b3dcf9d44f28a10",
+      "git_blob": "9ec9d33875ad70f1b9eea57492db66327cc8b2ec"
+    },
+    {
+      "path": "results/source_receipts/a30_connected_saddle_and_a60_released_chord_at_affine_minimum_4f20805d.json",
+      "source_commit": "4391ea0a3273b993fa9dc66f27da0ecb5c1cdf61",
+      "bytes": 15010,
+      "sha256": "d2ce7d156ce904922d0d5ff58aa0aa330e79c0e10e44da45663425039078eaa6",
+      "git_blob": "229c959fa3d77ceed27f746f21e49cd1ce4777f6"
+    },
+    {
+      "path": "REPORT.md",
+      "source_commit": "1391fc1821fa75db2250930bfe17641f11138f77",
+      "bytes": 99306,
+      "sha256": "6d79c6752bbceba516b936178d9efad1744b54b0bae654bfbc22cbeaeacedc55",
+      "git_blob": "72ff0b25d37449ec3c6c60867c543d1f1d67c8ed"
+    },
+    {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "source_commit": "1391fc1821fa75db2250930bfe17641f11138f77",
+      "bytes": 35393,
+      "sha256": "59f82223280c0be03bca7e8857f9a8adedb57b0190876f12e72e45c11db64568",
+      "git_blob": "7a7c6ffe0c286ba10b1a36bf6cc8388f35e05732"
+    },
+    {
+      "path": "notes/section11_sources_4f20805d.md",
+      "source_commit": "1391fc1821fa75db2250930bfe17641f11138f77",
+      "bytes": 40970,
+      "sha256": "e11ae9c034fe744cbe2f7b90d30465eee3f6e890ba58e10c516996d169dc4f47",
+      "git_blob": "c7cadc07b89d7c7f77411e4eb3d85cfcf0449354"
+    }
+  ],
+  "bound_actual_sources": [
+    {
+      "path": "results/runs/47455070554/extension-1-fold-a60-complete-328-G3-selected-fixed-material-and-actual-G5/output/exact_field_material_work.json",
+      "source_commit": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+      "bytes": 39615,
+      "sha256": "0ee5760f953051bf9e24d7357b92f30bb7542699304a004046ae42fd75306f3e",
+      "git_blob": "e942eaf774bfaab363732cc81a0a3975e44c648c"
+    },
+    {
+      "path": "scripts/fold_a60_actual_material_chord_center_4f20805d.py",
+      "source_commit": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+      "bytes": 18576,
+      "sha256": "5a238cf4fa8610caf98637cbf543572bc59cbb43cbd33eee46b4aed89cb27567",
+      "git_blob": "ce6ebcec7939a1c176c6f37c3c9e57c07c804db2"
+    },
+    {
+      "path": "scripts/amplitude_radial_equilibrium_4f20805d.py",
+      "source_commit": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+      "bytes": 19275,
+      "sha256": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+      "git_blob": "1f40d116d3a20b719706d81e9bb911a329a515b0"
+    },
+    {
+      "path": "scripts/amplitude_source_section_4f20805d.py",
+      "source_commit": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+      "bytes": 14567,
+      "sha256": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542",
+      "git_blob": "8ac63e0323684e3fdcc4ed9a4970388c677e59a0"
+    }
+  ],
+  "validation": {
+    "exact_replay": true,
+    "all_numerical_values_unchanged": true,
+    "classification_flags_unchanged": true,
+    "original_cap_rule_sha256": "0ee5760f953051bf9e24d7357b92f30bb7542699304a004046ae42fd75306f3e",
+    "actual_source_cap_rules": {
+      "G3": {
+        "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+        "nodes": 48,
+        "panels": 16,
+        "q_first": 0.0020779369554300747,
+        "q_last": 0.2929220630445699,
+        "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+        "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115"
+      },
+      "G5": {
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "nodes": 160,
+        "panels": 32,
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354,
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      }
+    },
+    "new_receipt_sha256": "d2ce7d156ce904922d0d5ff58aa0aa330e79c0e10e44da45663425039078eaa6"
+  },
+  "correction": {
+    "former_statement": "The cap integrals start at radius 1e-9 and the material-marker probes are outside the integration domain.",
+    "actual_rule": "The original RadialRule cap edges are linspace(0,R,cap_panels+1), with R=.295, 16/32 panels and 3/5-point open Gauss rules. The first positive-weight nodes are .0020779369554300747/.00043245227262647077. Neither rule samples the marker support, but that is not an exclusion of this positive-area region from the continuum domain.",
+    "scope": "Only wording and source attribution change. All original energies, work, tangent values and unresolved classification flags are bytewise/numerically unchanged; no equilibrium or energy integral repeated.",
+    "source_chain": [
+      "fold_a60_actual_material_chord_center_4f20805d.setup",
+      "amplitude_radial_equilibrium_4f20805d.RadialRule",
+      "amplitude_source_section_4f20805d.OriginalSpans.blocks"
+    ]
+  },
+  "generated_documents": [
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 95978,
+      "sha256": "16d37627ee924a5bc6cb42b1b58a1588ad93a7a300a63ce40b664f1988bd5c26",
+      "git_blob": "82151c700e8d3a1746bf589e97770bef432226d3"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 94877,
+      "sha256": "ac2b1319b377bafee7b8c443e9d4b2a0a8426ede32d7e4043927377a8bc464ad",
+      "git_blob": "cd4208d731a223870ce4ae652f01abd9dcd37e53"
+    },
+    {
+      "path": "notes/reproduction_batch_205_4f20805d.md",
+      "bytes": 7235,
+      "sha256": "2375b668ef494130b45d92d3bdd3a36e35d8a03b39a80095becde9473bd991ce",
+      "git_blob": "29436e122b5283287039fe68feecd285d5fe2be1"
+    },
+    {
+      "path": "notes/a60_actual_cap_quadrature_scope_correction_4f20805d.md",
+      "bytes": 2071,
+      "sha256": "40062a2eafef4648401fd9c414b87063b4db743fb9dea232233a021349f44bb3",
+      "git_blob": "33dec80489bd3f95ae1b2fda062170d34a5ec070"
+    }
+  ],
+  "jobs_changed": false,
+  "new_numerical_jobs": 0,
+  "workflow_trigger": {
+    "path": ".github/workflows/mechanics-q151-extension-4f20805d.yml",
+    "sha256": "f355044e92e4a9476b66c92d2295126e0e7e520bfc24534f1fe8892847f88d2e",
+    "push_trigger_path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+    "trigger_path_changed": false
+  },
+  "root_publication_check": {
+    "reviewed_head": "fb4172c20ed96088ed328a837de270c30eecc0f9",
+    "reviewed_root_tree": "f0253cc53cfa4144e22ac53b41795ee71acd9335",
+    "reviewed_engineering_tree": "6e5487cce22540316a52b96349ab2e95dcbe31ac",
+    "public_root_unchanged": true,
+    "topic_root_unchanged": true,
+    "baseline": "c8b97248b063b8aa0b2a3ed051024bd993ea3bfb",
+    "engineering_tracked_bytes_before": 198529740,
+    "regular_files_written": 10,
+    "deleted_files": 0,
+    "git_tracked_cap_bytes": 200000000,
+    "write_delta_including_this_receipt": 11258,
+    "engineering_tracked_bytes_after": 198540998,
+    "publication_method": "Ordinary fast-forward using fresh main lease, preserving all unrelated outputs."
+  }
+}
