@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[固定真初度量上的Gauss形与八条跨帽空间架路径](notes/2026-12-05-47534442839-exact-gauss-shape-targets-match-the-two-spindle-caps-but-develop-to-different-poses-along-eight-crossing-paths.md)已实际求值。五个末帧的行列式及真帽形误差均低于 $5\times10^{-15}$，单三角回转RMS约 .005–.008，但跨两硬帽路径的末姿误差仍可达2.6705弧度、位置误达6.5953。一条完整990系数真物形方向降连接残而坏固定度量与球，六幅全未取。已有[有号连接矩与真实上帽回接公式](results/R939-the-two-material-frame-connections-and-one-radial-curvature-moment-control-a-developed-surface-on-the-fixed-spindle-metric.md)，下一须实际降低相距完整两端的姿态分歧和材料域内度量残；秩与惯性限制、连续全管尚在。
+
 [固定真初度量的四个局部物形步](notes/2026-12-05-47533301168-four-local-spindle-changes-reduce-the-focal-and-opposed-ball-excesses-on-two-held-layouts-at-one-fixed-initial-metric.md)在原极距 7.30 闭族上将两个独网的误差降至 .185913/.184515、曲率降至 1.591515/1.543425、半径 .716 的相反法球穿入降至 .007848/.008124。三工作网共用原真初体、原初速及真实开帽；另一独网用其原材料坐标重新构造。连续全管与单度量精化仍缺，下一直接检验该固定度量上的Gauss–Codazzi空间架闭合。
 
 [极距7.30电影的三个有限物形步](notes/2026-12-05-47531319779-three-finite-spindle-changes-lower-the-four-layout-errors-against-the-moving-induced-initial-metric.md)已实际改变初体、初体诱导度量及各时自由域，各候选内部同用其真初度量。工作最大误差 .22190→.19258、两独网 .19128/.19272，四网曲率1.617–1.749、两球穿入 .01240–.01311。当前结果并非固定一个 $g$ 的精化序列。[闭曲面上必须改变真实材料水平叶](results/R939-a-continuous-isometric-motion-of-a-closed-embedded-surface-must-change-its-material-horizontal-levels.md)已证到任亏格和非凸截面，只需每个初水平连通分量全时仍水平；一条完整等距族在此前件下全刚。当前自由空间电影允许改变叶。
