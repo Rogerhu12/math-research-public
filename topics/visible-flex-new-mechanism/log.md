@@ -518,3 +518,5 @@ Native87在03:07:14/03:07:26真实公开pull、03:07:26私pull，真实三README
 - [47487004676](notes/2026-12-05-47487004676-moving-the-two-actual-poles-improves-the-common-metric-and-marked-displacement-but-creates-a-normal-ball-penetration.md)：两帽有向三维刚移与同一真桥轴高、全部六迹归档。新25帧共同 $g$ 误差 .192570，同标位移下 2.297295，半径 .72 法球实穿 .067410。
 
 - [47487935762](notes/2026-12-05-47487935762-the-two-real-polar-rotations-reduce-contact-and-the-anchored-vertex-neighborhood-forces-both-endpoint-displacements.md)：四次两帽真旋转与三轴全桥，25帧 $g$ 误差 .209705、法球穿 .019546；初厚和顶点 .001 窗推出同末 $D_0<7.40175,\delta_{mat}>2.29066719,\delta_E>.51754$。
+
+- 更正 474879：极帽覆盖误用默认 `.0002` 而真前锋为 `.048`；同末连续直径与两种位移的联合数值已撤回，点云标下界及实形曲率、接触数据保留。见已更正的[原记录](notes/2026-12-05-47487935762-the-two-real-polar-rotations-reduce-contact-and-the-anchored-vertex-neighborhood-forces-both-endpoint-displacements.md)。
