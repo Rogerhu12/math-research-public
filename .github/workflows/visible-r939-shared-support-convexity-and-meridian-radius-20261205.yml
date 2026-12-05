@@ -1,0 +1,118 @@
+name: Exact whole-cell bounds for the repaired physical support definition
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r939-shared-support-convexity-and-meridian-radius-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  shared-support-certificates:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261205-shared-physical-support-convexity-and-complete-meridian-radius-certificates.json
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_certify_the_new_shared_angular_supports_and_both_complete_scalar_meridians_by_exact_bernstein_bounds.py
+            /topics/visible-flex-new-mechanism/computations/20261205-shared-physical-support-convexity-and-complete-meridian-radius-certificates.json
+      - name: Restore the single retained exact common-jet definition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=Path(os.environ['CONFIG']).read_bytes()
+          def gitsha(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert gitsha(raw)=='135d608cbc4d53c4e8810f99d663bc7621a3f63e'
+          cfg=json.loads(raw);repo=os.environ['GITHUB_REPOSITORY']
+          counts=dict(checkout_sources=0,retrieved_pinned_blobs=0,retained_members=0)
+          for name,expected in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              p=project/name;data=p.read_bytes() if p.exists() else b''
+              if gitsha(data)!=expected:
+                  for attempt in range(6):
+                      response=subprocess.run(['gh','api','repos/'+repo+'/git/blobs/'+expected],capture_output=True)
+                      if response.returncode==0:
+                          data=base64.b64decode(json.loads(response.stdout)['content']);break
+                      if attempt==5:raise RuntimeError('Pinned source retrieval failed: '+name)
+                      time.sleep(min(32,2**attempt))
+                  p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+                  counts['retrieved_pinned_blobs']+=1
+              else:counts['checkout_sources']+=1
+              assert gitsha(data)==expected,name
+              compile(data,name,'exec')
+          folder=Path(os.environ['RUNNER_TEMP'])/'shared-support-certificates-retained';folder.mkdir(exist_ok=True)
+          manifest=[]
+          for meta in cfg['restore']:
+              archive=folder.parent/(str(meta['id'])+'-initial-definition.zip')
+              for attempt in range(6):
+                  with archive.open('wb') as dest:
+                      response=subprocess.run(['gh','api','repos/'+repo+'/actions/artifacts/'+str(meta['id'])+'/zip'],stdout=dest)
+                  if response.returncode==0:break
+                  if attempt==5:raise RuntimeError('Pinned artifact retrieval failed: '+str(meta['id']))
+                  time.sleep(min(32,2**attempt))
+              with archive.open('rb') as stream:
+                  assert archive.stat().st_size==meta['bytes']
+                  assert hashlib.file_digest(stream,'sha256').hexdigest()==meta['sha256']
+              with zipfile.ZipFile(archive) as z:
+                  members={}
+                  for m in z.infolist():
+                      if not m.is_dir():members.setdefault(Path(m.filename).name,[]).append(m)
+                  for rec in meta['files']:
+                      matches=members.get(rec['name'],[]);assert len(matches)==1,rec['name']
+                      data=z.read(matches[0]);digest=hashlib.sha256(data).hexdigest()
+                      assert len(data)==rec['bytes'] and digest==rec['sha256'],rec['name']
+                      target=folder/rec.get('destination',rec['name']);target.write_bytes(data);counts['retained_members']+=1
+                      manifest.append(dict(name=target.name,bytes=len(data),sha256=digest,source_archive=meta['id']))
+              archive.unlink()
+          assert counts['retained_members']==1
+          out=Path('shared-support-certificates');out.mkdir(exist_ok=True)
+          (out/'input-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+          print('SHARED_SUPPORT_RESTORED',json.dumps(counts),flush=True)
+          PY
+      - name: Certify complete angular cells and complete scalar meridians
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,subprocess,time
+          from pathlib import Path
+          start=time.perf_counter_ns();project=Path(os.environ['PROJECT'])
+          inp=Path(os.environ['RUNNER_TEMP'])/'shared-support-certificates-retained'
+          runtime=Path('/usr/bin/python3')
+          out=Path('shared-support-certificates')
+          answer=subprocess.run([str(runtime),str(project/'scripts/r939_certify_the_new_shared_angular_supports_and_both_complete_scalar_meridians_by_exact_bernstein_bounds.py'),
+              '--config',os.environ['CONFIG'],'--input',str(inp),'--out',str(out)])
+          report=out/'shared-support-certificates.json'
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              trigger=os.environ['GITHUB_SHA'],source_blob='2ef18bcac71ac7be93f4a14b25df1a442a472159',
+              configuration_blob='135d608cbc4d53c4e8810f99d663bc7621a3f63e',status=answer.returncode,
+              outer_wall_ns=time.perf_counter_ns()-start)
+          if report.exists():
+              data=report.read_bytes();saved=json.loads(data)
+              receipt.update(report_sha256=hashlib.sha256(data).hexdigest(),
+                  report_bytes=len(data),scientific_status=saved['status'],counts=saved['counts'])
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('SHARED_SUPPORT_RECEIPT',json.dumps(receipt),flush=True)
+          raise SystemExit(answer.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: shared-support-certificates
+          path: shared-support-certificates/
+          if-no-files-found: warn
+          retention-days: 30
