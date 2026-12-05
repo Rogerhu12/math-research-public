@@ -1,0 +1,8 @@
+{
+  "source_commit": "5b172801ef3d16d612e211a2427a7bfa20eefbfb",
+  "retained_current_manifest": "results/runs/47496293428/extension-1-H080-return135-from-actual-return140-and-stopped33-with-own-zero-face/run.json",
+  "selected_count": 5,
+  "removed_original_bytes": 1088375,
+  "tracked_directory_before_bytes": 200194865,
+  "registry_sha256": "230b306ca267cc6973a7e8ce86ea25194e24538cc766708f77cc133e2dcbe5db"
+}
