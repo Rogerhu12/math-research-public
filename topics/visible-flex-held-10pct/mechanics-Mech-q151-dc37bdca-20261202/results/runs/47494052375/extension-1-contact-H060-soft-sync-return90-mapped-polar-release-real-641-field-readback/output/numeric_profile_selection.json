@@ -1,0 +1,9 @@
+{
+  "attempts": [
+    {
+      "profile": "source_avx2",
+      "screen_passed": true
+    }
+  ],
+  "criterion": "First interior band on each grid is a prefilter. Both fine-pad models independently replay all 25 bands and their sphere centers."
+}

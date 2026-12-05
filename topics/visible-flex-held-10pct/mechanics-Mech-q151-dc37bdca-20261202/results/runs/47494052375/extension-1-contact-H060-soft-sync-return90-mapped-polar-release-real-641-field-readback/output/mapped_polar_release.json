@@ -1,0 +1,729 @@
+{
+  "source_run": {
+    "run": "47464102611",
+    "case": "contact-H060-soft-free270-measured635-two-releases",
+    "source_sha": "c5ca487f78a847cfd1ffa19e4bb521f94c71d904",
+    "receipt_path": "results/runs/47464102611/extension-1-contact-H060-soft-free270-measured635-two-releases/run.json",
+    "receipt_sha256": "d2cf2f078452bbbc2a6082465733705dfa59bd2b44ea0b886acd0da310fc1da4",
+    "artifact_id": 15917373197,
+    "zip_bytes": 80369,
+    "zip_sha256": "902e8510109b5f0393f5984aa3cffb074c4341732b941438792100a94507e637",
+    "producer_solver_step": "success",
+    "producer_sha256": "4f097dc59f28e807bfa5469f8f50d6b3f9fb4f826a991e7ab05c8d53ccaa0eca",
+    "members": {
+      "release_source/054-polar/90b16ec9ea904f32dade77aceda47e28ea76fce6074ae269ac553c798e656124.npz": "90b16ec9ea904f32dade77aceda47e28ea76fce6074ae269ac553c798e656124",
+      "release_source/054-polar/b10064b2cc668f2253b088ec99b55d550614b72682d1973665205a8b7ba77243.npz": "b10064b2cc668f2253b088ec99b55d550614b72682d1973665205a8b7ba77243",
+      "release_source/054-polar/b8c3d961ca125d070d2607d802f45ccf8deca7de0ee6523d4ee6353cdfc6f923.npz": "b8c3d961ca125d070d2607d802f45ccf8deca7de0ee6523d4ee6353cdfc6f923",
+      "release_source/054-polar/c3c0753168cb3dac6c19ee2ce16cd1753385c6aa7432ca03b6ab059d2df9e448.npz": "c3c0753168cb3dac6c19ee2ce16cd1753385c6aa7432ca03b6ab059d2df9e448",
+      "release_source/054-polar/progress.json": "1c26c356b3ff264505cf4666608f3a22770960a53ca4ee30cc289502bfa2b144",
+      "releases.json": "7b8712202ee2c20f1eb1dce6a086c3e9d0c9b8a89fcf4a22fc388993456a3e7a"
+    }
+  },
+  "target_held": {
+    "run": "47462810417",
+    "case": "contact-H060-soft-sync-return90-real-634-fine-pads-and-mapped-free270",
+    "source_sha": "2b25ae5500b51091bf042d45358a9d6862747fe4",
+    "artifact_id": 15910719306,
+    "zip_bytes": 75096,
+    "zip_sha256": "dfbef3b799722905b4818db3d02f41d8364cc8da1a243adbb9bd2a7b99a528f1",
+    "receipt_path": "results/runs/47462810417/extension-1-contact-H060-soft-sync-return90-real-634-fine-pads-and-mapped-free270/run.json",
+    "receipt_sha256": "eb132d3eed803a44c23390ddf3178003f4c7ff42abfd41601fa75a45597aa283",
+    "producer_solver_step": "success",
+    "producer_sha256": "3ac6a4ee29e64bffc4cffcd062525fd6ed8d1c2b04a5c6f6f1bccd3bec56408f",
+    "members": {
+      "field/terminal.json": "834d0ca1f5e61251a2f69da7c821684b219a425ffb7984ed9313f0510650af1f",
+      "field/progress.json": "5eef207cc9809a3689b49f6277a63671dfbdf3d38a7ae9b533189dc4854162d2",
+      "field/spectrum.json": "3b26e981db9d21cd8786e5f242851590814df3b367873e1fcc321fa9d2a782e6",
+      "field/states/a8b83b30332985ec9bb9ec0f8a44e3b1449526558ee7fd327e8c1249d0768949.npz": "a8b83b30332985ec9bb9ec0f8a44e3b1449526558ee7fd327e8c1249d0768949",
+      "field/reference_arrays/shell_gradient.npz": "65e1d8c00bfe6797048e866516332f8fc02805c2381afb7add2a4aa6c7db86c9",
+      "field/reference_arrays/contact_gradient.npz": "5cf11924aa6f1c7d2c16f118193359b0594abb6e0b2b649b3fd3c700cee9a7fd",
+      "field/reference_arrays/contact_travel_gradient.npz": "94be8484a57643b2f8e3d211dc8d68dea071b2b96bcfbc91bebc82a2a26584dc",
+      "field/reference_arrays/spring_gradient.npz": "0c5989167375df9975e0b82ee50e03cc2e126fb0da31b33cb597b01522b908be",
+      "field/reference_arrays/projected_total.npz": "f539a45fb03b0754269cbfe6624b6d6f554813cb954c7ea9b0855290652c8690",
+      "numeric_profile_selection.json": "808956d3e852c63537278a8322b486f38b8b66649a6c9aba351cade0bfa031f4",
+      "sync_fine_pad_summary.json": "f9be25f40f5199112ea5dd5c5d5d800cbdf0f5702a0eda68250afc186f4699b8"
+    }
+  },
+  "source_held": {
+    "run": "47442103031",
+    "case": "contact-H060-softfree270-captured-pad-weights-actual635-Newton",
+    "source_sha": "66c4e7251355f8fc4ef2cd98118ab16a21e23a50",
+    "artifact_id": 15903222336,
+    "zip_bytes": 5316433,
+    "zip_sha256": "b727c20197b54bff53e5848871b680c8527d81071f735ab8e5e7111b2703d1b4",
+    "receipt_path": "results/runs/47442103031/extension-1-contact-H060-softfree270-captured-pad-weights-actual635-Newton/run.json",
+    "receipt_sha256": "64a5364e2795416e985bd2208ace373159c434d224bc41a937d68152f5fcdd94",
+    "producer_solver_step": "success",
+    "producer_sha256": "28dc9922c074390cc8058a9cabb3735f0bacf7383d1d08bb6ddb478da4ba14b6",
+    "members": {
+      "field/terminal.json": "3f2e26df8de7461b96edf76ad86bf2896bcc8c80ff62ba0ca988853264304e9f",
+      "field/progress.json": "35d1449cd10a8f2698faea1f3b79f7b65b349ba6bc2230c6a3c1c53012c58099",
+      "field/spectrum.json": "7b4d5aba895af0f7b838298f62805ec99333db99c8fd190acca92605262598f3",
+      "field/states/a6b82478e80349dd85907e93ac3dd306d86df5481694bf136972494481736f4c.npz": "a6b82478e80349dd85907e93ac3dd306d86df5481694bf136972494481736f4c",
+      "field/reference_arrays/shell_gradient.npz": "a0a2cdfe0bb989209490b69936227edfbb58e0ddd7ea55b4d0eea0f1ffe3b67d",
+      "field/reference_arrays/contact_gradient.npz": "1108a3b7a50cff59f22ed56f4a4b3bfa73bed39e7d7956c013e311f37023151e",
+      "field/reference_arrays/contact_travel_gradient.npz": "a34691030759b6e2210eac0fb9e6bd2e8e63aa9189a708dd86312ff0ca0cd5c5",
+      "field/reference_arrays/spring_gradient.npz": "2486368e7b804835a3b7258a5b6f76a5fe3d25eafcd3069ee6cfa84328e96ae8",
+      "field/reference_arrays/projected_total.npz": "09f038b6ad5ddfba73d12b849c6aec9539afd2083031254364283d9b1e7d99f3",
+      "fingertip_summary.json": "eecd9450f9f079fc2f925c22f9526cb95ae48e0dcbb17f7151e3305b9f253612"
+    }
+  },
+  "operator": "55fa033f45b2628462a50dc8ff1d864024a4c39445fc860edc419cd88f0cc3d4",
+  "source_operator": "085cfe1e1f83ae9b0241858e7e4cc3937bb12b0d3a02faa55beef58b17fe67c4",
+  "source_bank": {
+    "tiles_total": 2218,
+    "restored": 0,
+    "newly_built": 2218,
+    "trial_fields": 7
+  },
+  "shape_coordinates": 633,
+  "independent_springs": 2,
+  "world_pose_coordinates": 6,
+  "states": {
+    "from_loaded": {
+      "source_x": "00c37015a988675db267e80bb94f0e68624f9be3c46e8985cdcfcdc481bcfe72",
+      "target_x": "00c37015a988675db267e80bb94f0e68624f9be3c46e8985cdcfcdc481bcfe72",
+      "source_extra": "b5f4fc9eb058d3ca4e13bea091673a6ef08a2bd4953deecedbfd06d293818155",
+      "mapped_extra": "c36e57e565bb1ac4cb358f5ab0985df12d6174ed2389282fb0d6bc1fd1e40db6",
+      "source_pose_translation_mm": [
+        3.177937664038328e-05,
+        -8.471396110890018e-08,
+        0.5676627112291901
+      ],
+      "mapped_pose_translation_mm": [
+        -3.177937664038328e-05,
+        8.471396110890018e-08,
+        0.5676627112291901
+      ],
+      "material_six_jet_rms": [
+        2.2762795156301934e-14,
+        9.24843400755292e-15,
+        2.1136208174269143e-14,
+        2.9387114393619425e-14,
+        1.0700456464904499e-14,
+        3.3611150287769304e-14
+      ],
+      "material_six_jet_max": [
+        9.95395014194429e-14,
+        4.3944641265813476e-14,
+        9.949239957040966e-14,
+        1.8532093343630118e-13,
+        7.105427357601002e-14,
+        1.7767120752480973e-13
+      ],
+      "source_active": "acf610c0f287ad2049e69bfd383c4c4f1f10ed72f4807bcb48c513f3b8f1cbfd",
+      "swapped_active": "906ef34a051094841aa8840f9d590e86fe2af4053fa8d9a3405b8c791ca63201",
+      "mapped_active": "906ef34a051094841aa8840f9d590e86fe2af4053fa8d9a3405b8c791ca63201",
+      "active_symmetric_difference": 0,
+      "active_nodes": 504,
+      "source_minimum_gap_band": {
+        "active_material_nodes": 504,
+        "active_set_sha256": "acf610c0f287ad2049e69bfd383c4c4f1f10ed72f4807bcb48c513f3b8f1cbfd",
+        "nodes_within_contact_boundary_band": 0,
+        "boundary_band_mm": 1e-08,
+        "min_abs_overlap_among_screened_candidates_mm": 0.0008032049565525057
+      },
+      "mapped_minimum_gap_band": {
+        "active_material_nodes": 504,
+        "active_set_sha256": "906ef34a051094841aa8840f9d590e86fe2af4053fa8d9a3405b8c791ca63201",
+        "nodes_within_contact_boundary_band": 0,
+        "boundary_band_mm": 1e-08,
+        "min_abs_overlap_among_screened_candidates_mm": 0.0008032049565525057
+      },
+      "energy_difference_J": 0.0,
+      "opening_force_difference_N": [
+        1.9095836023552692e-13,
+        1.8918200339612667e-13
+      ],
+      "source_projected_inf": 4.788863525716929e-06,
+      "mapped_observed": {
+        "membrane_J": 0.0006533582187180286,
+        "bending_J": 0.07892858227894982,
+        "shell_J": 0.07958194049766784,
+        "min_area_ratio": 0.999686459951975,
+        "quadrature_strain_extrema": {
+          "middle_min": -0.00039330724423337145,
+          "middle_max": 0.00037914662858716097,
+          "exterior_min": -0.006397382786097552,
+          "exterior_max": 0.00685882752067482,
+          "interior_min": -0.006695273373603384,
+          "interior_max": 0.006027587012972739
+        },
+        "contact_J": 0.00015603243114320045,
+        "finger_J": 0.03555883185078363,
+        "fingers": [
+          {
+            "active_area_mm2": 2.40218179031758,
+            "active_nodes": 252,
+            "peak_overlap_mm": 0.03935726906476056,
+            "pressure_normal_force_N": 5.970748649591142,
+            "peak_material": {
+              "chart": "shoulder",
+              "side": -1,
+              "q": 0.0004217970516000966,
+              "u": 0.0
+            },
+            "current_skin_body_mm": [
+              58.09612401312294,
+              2.59139571858037e-07,
+              -0.5933243787661718
+            ],
+            "outward_center_force_N": 5.963124594253322,
+            "center_travel_mm": 5.963122623681665
+          },
+          {
+            "active_area_mm2": 2.40218179031758,
+            "active_nodes": 252,
+            "peak_overlap_mm": 0.039357257099768006,
+            "pressure_normal_force_N": 5.970745051467117,
+            "peak_material": {
+              "chart": "shoulder",
+              "side": -1,
+              "q": 0.0004217970516000966,
+              "u": 3.141592653589793
+            },
+            "current_skin_body_mm": [
+              -58.09612424506983,
+              2.12861738606783e-07,
+              -0.5933242295526445
+            ],
+            "outward_center_force_N": 5.96312100309138,
+            "center_travel_mm": 5.963122695073712
+          }
+        ],
+        "finger_N": [
+          5.963124594253322,
+          5.96312100309138
+        ],
+        "finger_travel_mm": [
+          5.963122623681665,
+          5.963122695073712
+        ],
+        "pose_rotation_rad": [
+          2.34067669236547e-09,
+          2.0083796313773658e-08,
+          4.532934380954612e-09
+        ],
+        "pose_translation_mm": [
+          -3.177937664038328e-05,
+          8.471396110890018e-08,
+          0.5676627112291901
+        ],
+        "upper_pose_min_correlation": 0.9995694633205441,
+        "lower_yaw_correlation": 1.0000679093519012,
+        "proper_pose": true,
+        "source_rule": "g5t512",
+        "x_sha256": "00c37015a988675db267e80bb94f0e68624f9be3c46e8985cdcfcdc481bcfe72",
+        "extra_sha256": "c36e57e565bb1ac4cb358f5ab0985df12d6174ed2389282fb0d6bc1fd1e40db6",
+        "operator_identity": "55fa033f45b2628462a50dc8ff1d864024a4c39445fc860edc419cd88f0cc3d4",
+        "projected_inf": 4.788863530404874e-06,
+        "projected_l2": 1.328408206960819e-05,
+        "constraint_residual": 4.3331833889277693e-16,
+        "total_potential_J": 0.11529680477959468,
+        "drive_torque_Nm": null,
+        "projected_C_mm": -3.053488553485657,
+        "projected_S_mm": 4.627889615218804e-08,
+        "C_over_C0": -0.3401351192461534,
+        "amplitude_ratio": 0.3401351192461535
+      },
+      "allowed": true,
+      "replayed": true
+    },
+    "negative_0_+1": {
+      "source_x": "76d56046acacd35f1742e40b352915b8a0a95f23921274183c3221d200980059",
+      "target_x": "76d56046acacd35f1742e40b352915b8a0a95f23921274183c3221d200980059",
+      "source_extra": "4d825ba2dd4fc1c4191d432314185a0b361eaee7f36b18e1c33da349c6b51822",
+      "mapped_extra": "8dd170d2cf02be331f4e18b80ab51ec07a15162faa16f566691252e4a51a9ffc",
+      "source_pose_translation_mm": [
+        -133.15422125401022,
+        -6.729519269308569,
+        0.5477111137055799
+      ],
+      "mapped_pose_translation_mm": [
+        133.15422125401022,
+        6.729519269308569,
+        0.5477111137055799
+      ],
+      "material_six_jet_rms": [
+        3.2505642530852e-16,
+        6.079827324347197e-16,
+        5.136228760197807e-16,
+        1.422911920072014e-15,
+        9.172174993712118e-16,
+        1.1446846411753312e-15
+      ],
+      "material_six_jet_max": [
+        2.07157025572446e-14,
+        4.5531598466568455e-14,
+        2.930399971231995e-14,
+        8.683285586720084e-14,
+        4.766672447591526e-14,
+        7.792848300600785e-14
+      ],
+      "source_active": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "swapped_active": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mapped_active": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "active_symmetric_difference": 0,
+      "active_nodes": 0,
+      "source_minimum_gap_band": {
+        "active_material_nodes": 0,
+        "active_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "nodes_within_contact_boundary_band": 0,
+        "boundary_band_mm": 1e-08,
+        "min_abs_overlap_among_screened_candidates_mm": null
+      },
+      "mapped_minimum_gap_band": {
+        "active_material_nodes": 0,
+        "active_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "nodes_within_contact_boundary_band": 0,
+        "boundary_band_mm": 1e-08,
+        "min_abs_overlap_among_screened_candidates_mm": null
+      },
+      "energy_difference_J": 0.0,
+      "opening_force_difference_N": [
+        0.0,
+        0.0
+      ],
+      "source_projected_inf": 9.867634648349948e-07,
+      "mapped_observed": {
+        "membrane_J": 2.981279191938471e-15,
+        "bending_J": 4.0553109452758015e-16,
+        "shell_J": 3.3868102864660513e-15,
+        "min_area_ratio": 0.9999999994611802,
+        "quadrature_strain_extrema": {
+          "middle_min": -5.797810067189225e-10,
+          "middle_max": 7.632629911863594e-10,
+          "exterior_min": -8.146601121141031e-10,
+          "exterior_max": 1.0813020865156993e-09,
+          "interior_min": -8.47617086696422e-10,
+          "interior_max": 9.126395500709776e-10
+        },
+        "contact_J": 0.0,
+        "finger_J": 4.680225245580082e-16,
+        "fingers": [
+          {
+            "active_area_mm2": 0.0,
+            "active_nodes": 0,
+            "peak_overlap_mm": 0.0,
+            "pressure_normal_force_N": 0.0,
+            "outward_center_force_N": -0.0,
+            "center_travel_mm": 1.1150449896746295e-07
+          },
+          {
+            "active_area_mm2": 0.0,
+            "active_nodes": 0,
+            "peak_overlap_mm": 0.0,
+            "pressure_normal_force_N": 0.0,
+            "outward_center_force_N": -0.0,
+            "center_travel_mm": 9.610472391230473e-07
+          }
+        ],
+        "finger_N": [
+          -0.0,
+          -0.0
+        ],
+        "finger_travel_mm": [
+          1.1150449896746295e-07,
+          9.610472391230473e-07
+        ],
+        "pose_rotation_rad": [
+          0.003890014269496999,
+          -0.08399239185742753,
+          -0.020702122163980426
+        ],
+        "pose_translation_mm": [
+          133.15422125401022,
+          6.729519269308569,
+          0.5477111137055799
+        ],
+        "upper_pose_min_correlation": 0.9999999999375732,
+        "lower_yaw_correlation": 1.000000000122192,
+        "proper_pose": true,
+        "source_rule": "g5t512",
+        "x_sha256": "76d56046acacd35f1742e40b352915b8a0a95f23921274183c3221d200980059",
+        "extra_sha256": "8dd170d2cf02be331f4e18b80ab51ec07a15162faa16f566691252e4a51a9ffc",
+        "operator_identity": "55fa033f45b2628462a50dc8ff1d864024a4c39445fc860edc419cd88f0cc3d4",
+        "projected_inf": 9.867634648349948e-07,
+        "projected_l2": 2.7760047313792176e-06,
+        "constraint_residual": 4.8256548889565024e-17,
+        "total_potential_J": 3.85483281102406e-15,
+        "drive_torque_Nm": null,
+        "projected_C_mm": 8.977280398395834,
+        "projected_S_mm": 1.9664231728627885e-07,
+        "C_over_C0": 0.9999999296964338,
+        "amplitude_ratio": 0.999999929696434
+      },
+      "allowed": true,
+      "replayed": true
+    },
+    "negative_0_-1": {
+      "source_x": "db4641493132abdc54b6a09454bec68329bfdce1eca1ffaed6a71ca0af180375",
+      "target_x": "db4641493132abdc54b6a09454bec68329bfdce1eca1ffaed6a71ca0af180375",
+      "source_extra": "695513653fdd3a7cd7b0aa4a8477ae88b97df0106ba2fe17e8e48dd01986a82a",
+      "mapped_extra": "78d22c3c1552d5856c48961ea5225c34020edb536a16e96e0d60bdf54feda6c6",
+      "source_pose_translation_mm": [
+        44.243352313539106,
+        -1.3558925478190706,
+        0.5888929026547929
+      ],
+      "mapped_pose_translation_mm": [
+        -44.243352313539106,
+        1.3558925478190706,
+        0.5888929026547929
+      ],
+      "material_six_jet_rms": [
+        3.250564253092025e-16,
+        6.079827324347906e-16,
+        5.136228760204145e-16,
+        1.4229119200724185e-15,
+        9.172174993713234e-16,
+        1.1446846411810619e-15
+      ],
+      "material_six_jet_max": [
+        2.07157025572446e-14,
+        4.5531598466568455e-14,
+        2.930399971231995e-14,
+        8.683285586720084e-14,
+        4.766672447591526e-14,
+        7.792848300600785e-14
+      ],
+      "source_active": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "swapped_active": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mapped_active": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "active_symmetric_difference": 0,
+      "active_nodes": 0,
+      "source_minimum_gap_band": {
+        "active_material_nodes": 0,
+        "active_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "nodes_within_contact_boundary_band": 0,
+        "boundary_band_mm": 1e-08,
+        "min_abs_overlap_among_screened_candidates_mm": null
+      },
+      "mapped_minimum_gap_band": {
+        "active_material_nodes": 0,
+        "active_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "nodes_within_contact_boundary_band": 0,
+        "boundary_band_mm": 1e-08,
+        "min_abs_overlap_among_screened_candidates_mm": null
+      },
+      "energy_difference_J": 1.3252863207712998e-28,
+      "opening_force_difference_N": [
+        0.0,
+        0.0
+      ],
+      "source_projected_inf": 2.238869099080765e-06,
+      "mapped_observed": {
+        "membrane_J": 2.886659558928593e-14,
+        "bending_J": 2.019813224719932e-15,
+        "shell_J": 3.0886408814005864e-14,
+        "min_area_ratio": 0.9999999964626705,
+        "quadrature_strain_extrema": {
+          "middle_min": -3.950869244695368e-09,
+          "middle_max": 1.9874515080365657e-09,
+          "exterior_min": -3.970453664616968e-09,
+          "exterior_max": 2.7574955069712845e-09,
+          "interior_min": -4.7481386009955235e-09,
+          "interior_max": 1.8045143029296964e-09
+        },
+        "contact_J": 0.0,
+        "finger_J": 5.799926130485331e-16,
+        "fingers": [
+          {
+            "active_area_mm2": 0.0,
+            "active_nodes": 0,
+            "peak_overlap_mm": 0.0,
+            "pressure_normal_force_N": 0.0,
+            "outward_center_force_N": -0.0,
+            "center_travel_mm": -1.020674519125464e-06
+          },
+          {
+            "active_area_mm2": 0.0,
+            "active_nodes": 0,
+            "peak_overlap_mm": 0.0,
+            "pressure_normal_force_N": 0.0,
+            "outward_center_force_N": -0.0,
+            "center_travel_mm": -3.4381499691704676e-07
+          }
+        ],
+        "finger_N": [
+          -0.0,
+          -0.0
+        ],
+        "finger_travel_mm": [
+          -1.020674519125464e-06,
+          -3.4381499691704676e-07
+        ],
+        "pose_rotation_rad": [
+          0.0025501705508629477,
+          0.02690268667020656,
+          -0.008638564172848745
+        ],
+        "pose_translation_mm": [
+          -44.243352313539106,
+          1.3558925478190706,
+          0.5888929026547929
+        ],
+        "upper_pose_min_correlation": 0.9999999997585134,
+        "lower_yaw_correlation": 1.0000000002034164,
+        "proper_pose": true,
+        "source_rule": "g5t512",
+        "x_sha256": "db4641493132abdc54b6a09454bec68329bfdce1eca1ffaed6a71ca0af180375",
+        "extra_sha256": "78d22c3c1552d5856c48961ea5225c34020edb536a16e96e0d60bdf54feda6c6",
+        "operator_identity": "55fa033f45b2628462a50dc8ff1d864024a4c39445fc860edc419cd88f0cc3d4",
+        "projected_inf": 2.2388690990808015e-06,
+        "projected_l2": 7.933247136460954e-06,
+        "constraint_residual": 1.3459249027778635e-16,
+        "total_potential_J": 3.1466401427054397e-14,
+        "drive_torque_Nm": null,
+        "projected_C_mm": 8.977281297607878,
+        "projected_S_mm": 1.3786109519832986e-06,
+        "C_over_C0": 1.0000000298617333,
+        "amplitude_ratio": 1.0000000298617453
+      },
+      "allowed": true,
+      "replayed": true
+    }
+  },
+  "native_outer_band_check": {
+    "source": {
+      "held": {
+        "minimum_gap_mm": [
+          9.825142658506493,
+          9.825142658493132
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+        "strictly_open": true
+      },
+      "from_loaded": {
+        "minimum_gap_mm": [
+          10.382928866438963,
+          10.382928715741294
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+        "strictly_open": true
+      },
+      "negative_0_+1": {
+        "minimum_gap_mm": [
+          71.50770991292032,
+          66.66254767620084
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+        "strictly_open": true
+      },
+      "negative_0_-1": {
+        "minimum_gap_mm": [
+          11.537128258464271,
+          11.13986925855518
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+        "strictly_open": true
+      },
+      "probe_0_1": {
+        "minimum_gap_mm": [
+          10.382928866424479,
+          10.382928715726319
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+        "strictly_open": true
+      },
+      "probe_0_-1": {
+        "minimum_gap_mm": [
+          10.382928866473769,
+          10.382928715776586
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+        "strictly_open": true
+      },
+      "probe_1_1": {
+        "minimum_gap_mm": [
+          10.382928866429179,
+          10.382928715731257
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+        "strictly_open": true
+      },
+      "probe_1_-1": {
+        "minimum_gap_mm": [
+          10.382928866453828,
+          10.382928715756396
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+        "strictly_open": true
+      }
+    },
+    "target": {
+      "held": {
+        "minimum_gap_mm": [
+          9.825142658493128,
+          9.82514265850649
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+        "strictly_open": true
+      },
+      "from_loaded": {
+        "minimum_gap_mm": [
+          10.382928715741286,
+          10.38292886643896
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+        "strictly_open": true
+      },
+      "negative_0_+1": {
+        "minimum_gap_mm": [
+          66.66254767620087,
+          71.50770991292036
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+        "strictly_open": true
+      },
+      "negative_0_-1": {
+        "minimum_gap_mm": [
+          11.13986925855518,
+          11.537128258464268
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+        "strictly_open": true
+      },
+      "probe_0_1": {
+        "minimum_gap_mm": [
+          10.382928715726312,
+          10.382928866424471
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+        "strictly_open": true
+      },
+      "probe_0_-1": {
+        "minimum_gap_mm": [
+          10.382928715776583,
+          10.382928866473762
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+        "strictly_open": true
+      },
+      "probe_1_1": {
+        "minimum_gap_mm": [
+          10.382928715731254,
+          10.382928866429175
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+        "strictly_open": true
+      },
+      "probe_1_-1": {
+        "minimum_gap_mm": [
+          10.382928715756393,
+          10.38292886645382
+        ],
+        "all_off_waist_nodes": 18432,
+        "material_rows": "8ee48cfa4c0c1044f983579a89e52bbb940223b186376ac9829435c600463c95",
+        "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+        "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+        "weights": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+        "strictly_open": true
+      }
+    },
+    "same_outer_nodes": true,
+    "all_checked_positions_open": true,
+    "other_24_weight_arrays_identical": true
+  },
+  "source_chosen": "negative_0_+1",
+  "scope": "Readback of the mapped compressed state and both observed descent endpoints.",
+  "compressed_negative_direction": {
+    "mode_source": "90b16ec9ea904f32dade77aceda47e28ea76fce6074ae269ac553c798e656124.npz",
+    "source_tolerance": 0.0002,
+    "checks": [
+      {
+        "step": 2e-05,
+        "rayleigh": -0.1295290493137195,
+        "source_rayleigh": -0.1295290492848883,
+        "eigen_residual": 1.2115180887802315e-07,
+        "active_nodes_changed": 0
+      },
+      {
+        "step": 1e-05,
+        "rayleigh": -0.12952905000084086,
+        "source_rayleigh": -0.12952905016223473,
+        "eigen_residual": 1.9964479854049164e-07,
+        "active_nodes_changed": 0
+      }
+    ],
+    "resolved": true
+  },
+  "all_three_replayed": true,
+  "computed_target_spectrum": false
+}
