@@ -1,0 +1,14 @@
+{
+  "name": "a90-M11-read-two-original-continuation-stops-and-recovered-source-cursors",
+  "script": "receive_M11_material_continuation_start_and_source_cursors_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_a90_M11_both_201_original_stops_and_saved_sources_4f20805d.json",
+    "--sha256",
+    "02fac6c228d75b52557ac351da21731d4c8974f9ef7f26628dc18f648cfdc91d",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
