@@ -57,4 +57,6 @@ R1–R7 已证明原增广类的全深重建、同步最优见证、全奇研究
 
 R14的#84回执于07:36、07:52被GitHub secondary content限流拒绝，退避至08:23后补，不冒称已发。后续新结果继续各自单独提交、推送并报告提交号。
 
-- [R17](results/R17-full-original-determinant-at-one-cusp-with-common-gaussian-coefficients.md)以同一尖点、同一Gaussian序列的完整有限卷积计算原W模p⁴；第二列共同剪切保留，误差阶3/4精确。范围内每个Fourier输入恰零或p单位，未知整除集中于实际有权求和。
+- [R17](results/R17-full-original-determinant-at-one-cusp-with-common-gaussian-coefficients.md)以同一尖点、同一Gaussian序列的完整有限卷积计算原W模p⁴；第二列共同剪切保留，误差阶3/4精确。范围内每个Fourier输入恰零或p单位，未知整除集中于实际有权求和。6b90a6d1ddd5454e617b08febb212751424b93f5。
+
+- [R18](results/R18-four-independent-cartier-images-and-nonzero-original-gaussian-convolutions.md)：两原行两个真主部的四个Cartier像在全部CM纤维上线性独立；固定有限jp频率内实际Gaussian卷积秩4，对每个充分大惰p成立。原separator给定的线性和仍可为零。

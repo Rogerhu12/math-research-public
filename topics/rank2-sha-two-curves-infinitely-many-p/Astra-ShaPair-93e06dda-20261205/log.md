@@ -108,3 +108,8 @@
 - R16已按根8/17顺推f796f7e5d2d459a9af91fd731de9600c85d8d0a3；原生重复候选bfaae4d48尚未推，恢复时先比对证明blob，避免重复或覆盖新元数据。
 - R17完整核过两个真主部、全p⁴单尖点残数、共同2向量和准确3投影、Whittaker权二归一以及固定Gaussian系数式。Schmidt原文§1.2导数表和§2.4 Kirillov核读，conductor2指数5与trivial central排除principal/special。m≤Cp和CM系数界付清每项非零即p单位。
 - 明确保留d_p的可能p分母、高精度全部频率和完整实际权重；主问题仍缺无穷p不相消。
+
+2026-12-05 台北 / R18
+- R17已顺推6b90a6d1ddd5454e617b08febb212751424b93f5。完整证明所有真实Fourier输入的unit/zero界，不把单项单位作无相消。
+- R18 root全文核全纤维值、Serre导数两注入；负权−4/−2、f⁶/Δ常数及排除1/6频率分别适用于原/修改两对。核Cartier双极/三极的准确指数、J有限jet界和原分母支撑后登记四列满秩。
+- 跟读#86 R28/R29、#85 R13；无新的指定原坐标跨p非零。旧#14 R63/R64已登记raw全局曲率每个惰p非零而原点可零，不重复将原minor当全p-curvature。
