@@ -1,0 +1,59 @@
+{
+  "source_sha": "2b25ae5500b51091bf042d45358a9d6862747fe4",
+  "run": "47462810417",
+  "case": "contact-H060-soft-sync-return90-real-634-fine-pads-and-mapped-free270",
+  "job": {
+    "args": [
+      "--registration",
+      "{task}/parameters/contact_H060_soft_sync_return90_fine_pads_and_halfturn_4f20805d.json",
+      "--registration-sha256",
+      "168bd4993ee86af0f518e025edc738e33256a197b5e925b42266e0060e5b4ca9",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--kernel-cache-mib",
+      "14000",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270"
+    ],
+    "name": "contact-H060-soft-sync-return90-real-634-fine-pads-and-mapped-free270",
+    "script": "contact_H060_soft_sync_return90_fine_pads_and_halfturn_4f20805d.py"
+  },
+  "archive": {
+    "id": 15910719306,
+    "bytes": 75096,
+    "sha256": "dfbef3b799722905b4818db3d02f41d8364cc8da1a243adbb9bd2a7b99a528f1"
+  },
+  "manifest": {
+    "path": "results/runs/47462810417/extension-1-contact-H060-soft-sync-return90-real-634-fine-pads-and-mapped-free270/run.json",
+    "bytes": 5443,
+    "sha256": "eb132d3eed803a44c23390ddf3178003f4c7ff42abfd41601fa75a45597aa283"
+  },
+  "members": {
+    "field/terminal.json": {
+      "bytes": 24465,
+      "sha256": "834d0ca1f5e61251a2f69da7c821684b219a425ffb7984ed9313f0510650af1f"
+    },
+    "field/spectrum.json": {
+      "bytes": 34797,
+      "sha256": "3b26e981db9d21cd8786e5f242851590814df3b367873e1fcc321fa9d2a782e6"
+    },
+    "sync_fine_pad_summary.json": {
+      "bytes": 59024,
+      "sha256": "f9be25f40f5199112ea5dd5c5d5d800cbdf0f5702a0eda68250afc186f4699b8"
+    },
+    "field/progress.json": {
+      "bytes": 7909,
+      "sha256": "5eef207cc9809a3689b49f6277a63671dfbdf3d38a7ae9b533189dc4854162d2"
+    },
+    "free_native_replay.json": {
+      "bytes": 5565,
+      "sha256": "fa8471fde0ba648a6d55b9fc3e897821634e8e4f7e4535bed2cec3f0b89554cd"
+    }
+  }
+}
