@@ -1,0 +1,20 @@
+{
+  "name": "H150-h040-five-actual-half-fields-from-own-source-metric-iterations",
+  "script": "amplitude_actual_half_fields_mapped_material_resume_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H150_h040_five_half_fields_mapped_actual_source_axes_4f20805d.json",
+    "--plan-sha",
+    "8240f62f808fbdf652266503a00b443c23d883fa5427dabb5ae8952b79f0c464",
+    "--minutes",
+    "267",
+    "--resume",
+    "47428008708/1/H150-h040-five-actual-half-fields-physical-source-metric-replay/15907503064/8d011318508e9ba2e53ef1b32dfcff24709282dd4db396b520e8f903cd4d05bd"
+  ]
+}
