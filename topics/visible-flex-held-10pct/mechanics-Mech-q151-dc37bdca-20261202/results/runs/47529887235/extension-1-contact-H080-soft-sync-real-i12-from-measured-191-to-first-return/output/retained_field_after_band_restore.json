@@ -1,0 +1,125 @@
+{
+  "index": 12,
+  "x": "50ed3b95a2693ce07eae1c1dabf8dd616a5e45f419b2f4d68b14ae84bde69a63",
+  "d": "2feb23e549532215212f211adab0083b6472362841f95fcf8cd9ec6be62f3334",
+  "original": {
+    "C_over_C0": 0.951529451316674,
+    "amplitude_ratio": 1.0644469276430353,
+    "bending_J": 0.030183293277594444,
+    "constraint_residual": 1.195114360664877e-15,
+    "contact_J": 0.00020305198208305888,
+    "d_sha256": "2feb23e549532215212f211adab0083b6472362841f95fcf8cd9ec6be62f3334",
+    "drive_torque_Nm": 0.24742188390991604,
+    "finger_J": 0.04733491227313643,
+    "finger_N": [
+      6.880037225388474,
+      6.880037225390478
+    ],
+    "finger_area_mm2": [
+      2.6149775858557165,
+      2.6149775858557165
+    ],
+    "finger_travel_mm": [
+      6.880037229051631,
+      6.88003722905163
+    ],
+    "lower_drive_torque_Nm": 0.12240960495555055,
+    "lower_yaw_correlation": 0.9999947857243161,
+    "membrane_J": 0.0009474408154450172,
+    "min_area_ratio": 0.9995202348117823,
+    "operator_identity": "5ea52f7075dc59a695d2a3b36071ad44750bd3b586e19daaf3281f1e38409a4b",
+    "projected_C_mm": 8.542147292344938,
+    "projected_S_mm": -4.283197713423862,
+    "projected_inf": 1.8914536629717932e-05,
+    "projected_l2": 3.657825693259684e-05,
+    "proper_pose": true,
+    "quadrature_strain_extrema": {
+      "exterior_max": 0.0036784300764296646,
+      "exterior_min": -0.0036913748209560005,
+      "interior_max": 0.003585465783656111,
+      "interior_min": -0.004058984167662776,
+      "middle_max": 0.0005193121700279226,
+      "middle_min": -0.0005762926704899636
+    },
+    "shell_J": 0.031130734093039462,
+    "source_rule": "g5t512",
+    "total_potential_J": 0.07866869834825896,
+    "upper_drive_torque_Nm": 0.1250122789543655,
+    "upper_pose_min_correlation": 0.9998622209109727,
+    "x_sha256": "50ed3b95a2693ce07eae1c1dabf8dd616a5e45f419b2f4d68b14ae84bde69a63"
+  },
+  "current": {
+    "bending_J": 0.030183293277594444,
+    "membrane_J": 0.0009474408154450172,
+    "min_area_ratio": 0.9995202348117823,
+    "quadrature_strain_extrema": {
+      "exterior_max": 0.0036784300764296646,
+      "exterior_min": -0.0036913748209560005,
+      "interior_max": 0.003585465783656111,
+      "interior_min": -0.004058984167662776,
+      "middle_max": 0.0005193121700279226,
+      "middle_min": -0.0005762926704899636
+    },
+    "shell_J": 0.031130734093039462,
+    "source_rule": "g5t512",
+    "x_sha256": "50ed3b95a2693ce07eae1c1dabf8dd616a5e45f419b2f4d68b14ae84bde69a63",
+    "d_sha256": "2feb23e549532215212f211adab0083b6472362841f95fcf8cd9ec6be62f3334",
+    "total_potential_J": 0.07866869834825896,
+    "contact_J": 0.00020305198208305888,
+    "finger_J": 0.04733491227313643,
+    "drive_torque_Nm": 0.24742188390991604,
+    "upper_drive_torque_Nm": 0.1250122789543655,
+    "lower_drive_torque_Nm": 0.12240960495555055,
+    "finger_N": [
+      6.880037225388474,
+      6.880037225390478
+    ],
+    "finger_travel_mm": [
+      6.880037229051631,
+      6.88003722905163
+    ],
+    "finger_area_mm2": [
+      2.6149775858557165,
+      2.6149775858557165
+    ],
+    "C_over_C0": 0.951529451316674,
+    "projected_C_mm": 8.542147292344938,
+    "projected_S_mm": -4.283197713423862,
+    "amplitude_ratio": 1.0644469276430353,
+    "projected_inf": 1.8914536628744563e-05,
+    "projected_l2": 3.657825693116912e-05,
+    "constraint_residual": 1.195114360664877e-15,
+    "operator_identity": "5ea52f7075dc59a695d2a3b36071ad44750bd3b586e19daaf3281f1e38409a4b",
+    "upper_pose_min_correlation": 0.9998622209109727,
+    "lower_yaw_correlation": 0.9999947857243161,
+    "proper_pose": true
+  },
+  "extra_shell_traversals": 0,
+  "registered_bands": [
+    "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+    "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+    "371a186a278bc63b58066bba0e4aeda121ca592ab178470c769a4f471984dd8c",
+    "242f3ec0c6a9d0c69ccc3603b4ad0d7616b5abd66a4505e7e06ac12d93a997f5",
+    "21f739db034456bffceb8e2b20b97017ab8d0669e55a3e15cf41af7caf9cbe34",
+    "bc7d086a093c91631a0071c9b067178ebe500a9368577e07ce139f531caae016",
+    "51ca846ef37439c465c33b4356af9b6aa9b96a64f0f8f544abb3c6a8410eb928",
+    "d2d1b40278ce5a33e4e4326e963199958a2ec13919d8be3e0d210fa10f1ce434",
+    "02c426f150a746f35b113eb734b0ae4aa666f1428a653f1fc2fa76fbfe097005",
+    "e90604818c7ad6a2f3c0143e62163609668f6166e9e6c1442ce2177f07ff2e40",
+    "b0e7906ffa001d5a5f067a296562c14662dad39c14c26050c48d2fc456c5df95",
+    "e8d724c375a9b98faa8c8fcde3c1889049520ccb80680a0656716fb7457b4eaa",
+    "0335e656cdb7735e7156773696db03f500b5dc81442e607a6a93134024f6e019",
+    "d3b9eaf30417befcf6904b53126f5eea175f8d7bdf5983d20399f7c2400f7c54",
+    "371a186a278bc63b58066bba0e4aeda121ca592ab178470c769a4f471984dd8c",
+    "242f3ec0c6a9d0c69ccc3603b4ad0d7616b5abd66a4505e7e06ac12d93a997f5",
+    "21f739db034456bffceb8e2b20b97017ab8d0669e55a3e15cf41af7caf9cbe34",
+    "bc7d086a093c91631a0071c9b067178ebe500a9368577e07ce139f531caae016",
+    "51ca846ef37439c465c33b4356af9b6aa9b96a64f0f8f544abb3c6a8410eb928",
+    "d2d1b40278ce5a33e4e4326e963199958a2ec13919d8be3e0d210fa10f1ce434",
+    "02c426f150a746f35b113eb734b0ae4aa666f1428a653f1fc2fa76fbfe097005",
+    "e90604818c7ad6a2f3c0143e62163609668f6166e9e6c1442ce2177f07ff2e40",
+    "b0e7906ffa001d5a5f067a296562c14662dad39c14c26050c48d2fc456c5df95",
+    "e8d724c375a9b98faa8c8fcde3c1889049520ccb80680a0656716fb7457b4eaa",
+    "0335e656cdb7735e7156773696db03f500b5dc81442e607a6a93134024f6e019"
+  ]
+}
