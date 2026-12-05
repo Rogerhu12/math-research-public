@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-M11-972-added-works-at-connected-well-and-saddle",
+  "script": "fold_a30_K81_M11_virtual_work_at_connected_roots_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_M11_virtual_work_at_connected_roots_4f20805d.json",
+    "--request-sha",
+    "6b00e88240127aed7d4e1a6925e38809a2f2d36202ddfc4f8fe49ac5075bd1fa",
+    "--minutes",
+    "265"
+  ]
+}
