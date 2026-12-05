@@ -5173,6 +5173,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-37-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "688993a41c487156212ffe53ba99a945df6c6f9e3c62fdb0f32a882878513f79",
+      "git_blob": "7003def8e625128637192a9ff17b02fbed4294d7",
+      "source_commit": "2ab43f7b541335fee7b111263bd8085b4f96a86f",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-4-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "3ce8497cdfb5389d6b7636e1b573ed7db660d71161931bf02052f947e652ba35",
@@ -6835,6 +6843,14 @@
       "git_blob": "8ff940cdbf146f6e3ebf22cb4a562319e1a17c6d",
       "source_commit": "b516a8b753ac736811fcf88883e13f6fe6ba3ac4",
       "producer_script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47556082584/extension-1-H010-actual-30-low-amplitude-joint3735-static-full-phase-section/run.json",
+      "bytes": 118494,
+      "sha256": "1b0754bbf93b078287aad06450442e8a8735554b61dedf74fc045520f119b1f6",
+      "git_blob": "e8ae1ad2a36380b272e054854a45d1ba8d436542",
+      "source_commit": "2ab43f7b541335fee7b111263bd8085b4f96a86f",
+      "producer_script": "amplitude_H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.py"
     },
     {
       "path": "results/runs/47556082584/extension-1-H010-read-original-five-fixed-half-field-G5-checkpoints-and-material-responses/run.json",

@@ -1,0 +1,8 @@
+{
+  "source_commit": "2ab43f7b541335fee7b111263bd8085b4f96a86f",
+  "retained_current_manifest": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 119923,
+  "tracked_directory_before_bytes": 199571210,
+  "registry_sha256": "8c7eb05eeac4721f06930306fb56d44caa86a685a9e1f416d0b018f430f2ca76"
+}
