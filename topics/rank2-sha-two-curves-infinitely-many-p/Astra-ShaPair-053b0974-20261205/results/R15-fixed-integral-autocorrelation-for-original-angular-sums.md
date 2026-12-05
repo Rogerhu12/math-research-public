@@ -4,7 +4,7 @@ Let $K=\mathbf Q(i)$, $E=E_1:y^2=x^3-x$, $d=219$, $\delta=-1+i$, and use the fix
 $$
  F=\delta\,(\partial\log R_{219})/\sqrt d\in K(E).
 $$
-Here $\partial$ is dual to $dx/(2y)$. All sums in this note use the complete original old marking. We work on the generic single-$Q$ ray of #86 R23, with the removal of $\nu(2)=1$ supplied by [our R13](R13-full-generic-ray-dyadic-periods.md) and #86 R31. Write $p\ge7$ for the split study prime, $Q\equiv1mod8$ for the auxiliary prime, $Q\nmid 2d$, $p\mid Q-1$, $H=(O_K/Q)^\times$, $d_Q(u)=\operatorname{ind}_Q((u/\bar u)\bmod\pi_Q)\in\mathbf F_p$, and $P_u=[\Omega u/Q]\in E[Q]$. We do not impose a Frobenius condition on either place of $K$ above $p$.
+Here $\partial$ is dual to $dx/(2y)$. All sums in this note use the complete original old marking. We work on the generic single-$Q$ ray of #86 R23, with the removal of $\nu(2)=1$ supplied by [our R13](R13-full-generic-ray-dyadic-periods.md) and #86 R31. Write $p\ge7$ for the split study prime, $Q\equiv1\bmod 8$ for the auxiliary prime, $Q\nmid 2d$, $p\mid Q-1$, $H=(O_K/Q)^\times$, $d_Q(u)=\operatorname{ind}_Q((u/\bar u)\bmod\pi_Q)\in\mathbf F_p$, and $P_u=[\Omega u/Q]\in E[Q]$. We do not impose a Frobenius condition on either place of $K$ above $p$.
 
 Use the angular blocks and their primitive resolvents
 $$

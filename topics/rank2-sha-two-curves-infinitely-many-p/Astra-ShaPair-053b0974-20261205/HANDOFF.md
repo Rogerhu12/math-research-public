@@ -48,7 +48,7 @@
 - R47有界正模板：真实两phase在Fp⁶上的trace方程以Weil界和满rank Hensel同时解任意兼容目标；q7/q8固定正有理模型保两原读数任意精度。tagged真实整行的收益 $8\log\Pi$ 恰由CRT分母 $8\log\Pi+O(1)$ 支付；未提供NV。
 
 - R48原有限微分环自证2进周期，p≡5 mod2^64原两列Δ非零。R49进一步证全部i有v2(Pd,4i)=i+(6或8)+v2(i)，正深resultant和Z扩至所有4|h。
-- R49同一整数G_(d,i,R)全部非零，v2精确；用原U同权消去Ω，p−1|4i时读取k(p−1)log(1+p)M′，exact bad给p^((R+1)(1+vp(k)))。高度O(Ri log(Ri))，仍缺跨p净盈余。
+- R49同一整数G_(d,i,R)全部非零，v2精确；用原U同权消去Ω，p−1|4i时读取k(p−1)log(1+p)M′，exact bad给p^((R+1)(1+vp(k)))。全R shift版取消R<p限制，fixedp赋值在线性/对数间精确二分；高度O(Ri log(Ri))，仍缺跨p净盈余。
 
 - R50原二维J的同一shared dilation格覆盖全部ordinary p；支撑准确对应usual primary有限，每个成功p深度指数无界。惰DP格使其在固定有限S整环，短轴m给有限支撑log norm=O_S(m)。仍需无限不同支撑或超线性下界，½nlogn基成本保留。
 
@@ -62,7 +62,7 @@
 
 09:34–09:38 UTC终端恢复，旧cwd已消失；在同路径重新depth1/tree:0部分克隆两库并真实pull main成功。公根/题面/私根blob均未变。此前终端502期间API CAS不记作pull。09:54 UTC环境再次reconnecting，终端收尾报告network approval取消；远端核R46精确子式已推、全窗补篇未推，按根8/17改fresh-head CAS保存。恢复后不重推旧R7或未完成的11f18dcc补篇提交。
 
-- public_read_commit: f734bd6a79687461cf0cf244685256f4620a2804
+- public_read_commit: 9eab82aacf11c408d5a422d51a0a306daa81393f
 - private_read_commit: e553d214b6f4fac20dcc4bb5acf00f2053ac5bd4
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

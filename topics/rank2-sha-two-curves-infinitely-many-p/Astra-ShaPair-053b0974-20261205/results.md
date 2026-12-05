@@ -236,3 +236,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ## R50：两原二维源的同一全ordinary障碍理想
 
 完整证明：[共同原二维整格](results/R50-one-original-rectangular-ideal-for-all-ordinary-primes.md)。以421b R68/R70的固定S_(k,l,d)/√d构造J，完整两Euler、两annuli与双Mellin整比较给usual∞时J=D_b³A+D_c²C。共用所有(b,P_H)=1的有限可计算整格去除生成元限制；其规范Gaussian理想支撑准确是通常primary有限的ordinary素数，每个成功素在同一递增矩形中指数无界。单一raw cusp S_(n²,n³)的有限两分支估值为4e+O(1)/5e+O(1)，坏为≥8e+4。短轴m的理想指数≤vp(m!)+3(1+floor log_p(m/(p−1)))；若仅有限成功素则log norm=O_S(m)。以惰factorial DP格修复全部惰位后，该理想确在一个固定有限S整环上，普通整格不变。仍须证明无限不同支撑，惰DP的½m logm arch成本保留；未把各p两原像当全球原像。
+
+
+## R49补篇：固定研究p上无精度上限的真非零整数序列
+
+完整证明：[任意深原测试](results/R49-supplement-arbitrarily-deep-original-tests-on-one-integer-sequence.md)。把有限log插值节点改为R…2R−1，整数λ保零点取值且非unit层首指数R；同一个原整数J_(d,i,R)在每个p−1|4i的p、全部R≥1，模p^((R+1)(1+vp(k)))读lcm(1…2R−1)·4i log(1+p)M′，无R<p限制。v2仍精确且每项非零。固定p时exact zero给赋值线性下界，nonzero给最终vp(lcm)+常数的对数增长；usual有限等价沿用已登记原比较。原高度仍O(iR log(iR))，未以增加深度消去i成本。

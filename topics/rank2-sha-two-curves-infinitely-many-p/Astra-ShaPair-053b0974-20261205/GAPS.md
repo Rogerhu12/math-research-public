@@ -426,3 +426,6 @@ Hurwitz环中D^pR=a_pDR、扇区去常数、V^p=0和Bell式给D^pU=a_pDU；有�
 ## R50：支撑问题已统一到真实有限S整环上的原二维格
 
 原fixed-b的nongenerator额外素支已消除，全部普通研究p进入同一b^diamond_(N,M,d)。其每个出现的p即通常primary有限，每个这样的p随矩形深度有无界指数；惰位用实际DP格而不是无限局部化。故第一目标的一个充分命题是：两列b^diamond_(N,M,137)、b^diamond_(N,M,219)的ordinary支撑并集无限。一个更强可用的形态是其log norm对短轴m的比值无界；有限支撑只允许O_S(m)。仍没有此下界。固定b,c的CZ只控short integral-log区，不能套growing pool；native/DP基的arch损失½nlogn必须一起支付。
+
+
+R49全R补篇已去掉原滤子R<p限制，保所有lcm位和非单位域。它区分固定p的线性/对数赋值增长，但同一个i仍只合法测试p−1|4i的p。当前height O(iR log(iR))，不能以任意精度单独推出NV。
