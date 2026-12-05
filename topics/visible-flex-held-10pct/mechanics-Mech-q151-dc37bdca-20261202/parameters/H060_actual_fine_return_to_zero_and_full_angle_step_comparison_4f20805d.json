@@ -1,0 +1,98 @@
+{
+  "run_id": 47498768423,
+  "job_id": 145607814996,
+  "source_commit": "a401e240c8df2316cc9ea8902ca8b57e98620a81",
+  "receipt_commit": "05b976d59c3908bab7ab1879964367e9f8676d0a",
+  "archive": 15925225844,
+  "archive_bytes": 234605563,
+  "archive_sha256": "467ad29fca8894398cad4787d66eaa5c2d2e3aaf78a198458a2433f56d0798ae",
+  "output": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/",
+  "manifest": {
+    "path": "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/run.json",
+    "bytes": 514937,
+    "git_oid": "f7474cf3ede64ac6c2d450f2d7473d99b8bbe7fe"
+  },
+  "prior": "results/source_receipts/H060_actual_fine_return20_and_positive_amplitude_history_4f20805d.json",
+  "inputs": {
+    "results/source_receipts/H060_actual_fine_return20_and_positive_amplitude_history_4f20805d.json": {
+      "bytes": 31694,
+      "sha256": "b7441c11da2d23efcdd5e4105baebc595af3e670be9c8b95527f515b329ddbe2"
+    },
+    "results/runs/47470335805/extension-1-H060-fine-return135-from-measured-137p5-and-stopped30-to-original-zero/output/phase_history.csv": {
+      "bytes": 44694,
+      "sha256": "1f2bb07b0ba793fd426c08071bceb29a0c06e69e261509e00054afdeb6082eee"
+    },
+    "results/runs/47458606490/extension-1-H060-actual-step5-return20-source-iterate0-to-original-zero/output/phase_history.csv": {
+      "bytes": 24106,
+      "sha256": "216083cb426cb57d618d28402ebda5636456c2db444de60eeb17a48994db92ff"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history.csv": {
+      "bytes": 47343,
+      "sha256": "7d9620ddabb5a042b46839d1ee0bdd7ee7b47b64390acff7f4a2336781802948"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/phase_history_figures/figures.json": {
+      "bytes": 60801,
+      "sha256": "b9625469e79485c657b643da60f716e13eed31dac2bc2676bf9caf2ea1d43af3"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_137/corrector_resume_cache_use.json": {
+      "bytes": 3295,
+      "sha256": "9e913caecd859d7f1f29a75af916c2d267c10c94dff5e4177943bfbfcf3ef75b"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_137/point_result.json": {
+      "bytes": 8526,
+      "sha256": "c87bd96919c32eda7b5ae80b6fd27e5048f47155214d86a446d5c6d3e6df13dc"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_138/point_result.json": {
+      "bytes": 8476,
+      "sha256": "6fe4a437baa381ffc32a5bdcd1af66433dbaea2fe20ce2191a8bdcf135c5477b"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_139/point_result.json": {
+      "bytes": 8473,
+      "sha256": "fe4109d7f2da9e9cf3da36eae4bfb621e06a2c465090fd503b6b74b1549415f1"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_140/point_result.json": {
+      "bytes": 8411,
+      "sha256": "d77f1fcaf29d84332c03860179eeb14eb49c382b7ba3818b3a6710ed00713595"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_141/point_result.json": {
+      "bytes": 8459,
+      "sha256": "04145fe7e55e20631ecab50000d1dfb570b8531e10b212501dda2a8013db62e3"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_142/point_result.json": {
+      "bytes": 8555,
+      "sha256": "e7308924edd8d288b6dd6e2123dc85aa6693b36a3115c33260574694051ad343"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_143/point_result.json": {
+      "bytes": 8568,
+      "sha256": "4ac6241290ff19e64ef1020a17131f771069ab8fe4bbb9eb5335a5c790eb9986"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_144/point_result.json": {
+      "bytes": 8455,
+      "sha256": "16757019b74cbac3a6aeb1bddbf2fa655df1388a316fb5c557b62353d330c766"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_138/return_edge_result.json": {
+      "bytes": 4737,
+      "sha256": "c670635e53e46e86789b6fc38ddd15789d83e19c6ff0c1d1ce9eb97bb980d40d"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_139/return_edge_result.json": {
+      "bytes": 4794,
+      "sha256": "27e8393e57964d91a521262631c7f437da08139bb05200a01c58ced9a9dc4c5d"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_140/return_edge_result.json": {
+      "bytes": 4747,
+      "sha256": "c3b3b74147a2f9300d9d3d9f8fc3e8e3033e3bfef8ce04935b84984e93ee319e"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_141/return_edge_result.json": {
+      "bytes": 4796,
+      "sha256": "7c95be763a94b0785a3bbe3004d7547f069377e5b1ee10db09a8ea43e47c2dc6"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_142/return_edge_result.json": {
+      "bytes": 4795,
+      "sha256": "6be633650709dfd4ffdac79e9ce97e585045a557df53b4754520dea8e927d7dc"
+    },
+    "results/runs/47498768423/extension-1-H060-step2p5-return17p5-actual21-mapped-to-own-terminal-zero/output/points/cycle_143/return_edge_result.json": {
+      "bytes": 4806,
+      "sha256": "d363d25bc305cd23436ec3ea6ff46aaf273c4a1a33e8e3ddc27a6520032513a8"
+    }
+  }
+}

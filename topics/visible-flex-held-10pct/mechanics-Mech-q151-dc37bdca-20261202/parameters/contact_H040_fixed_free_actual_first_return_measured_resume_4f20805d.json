@@ -1,0 +1,102 @@
+{
+  "run": "47475712151",
+  "case": "contact-H040-fixed-free-natural-A-phase633-fine-pads-out360-return0",
+  "source_sha": "921271032283fa0a81fffabfacfdb65fb02378e8",
+  "job_id": 145538143101,
+  "receipt_path": "results/runs/47475712151/extension-1-contact-H040-fixed-free-natural-A-phase633-fine-pads-out360-return0/run.json",
+  "receipt_sha256": "b3bdd7c1219b953e06177823f68d0370c6ab1f4a4337aa1c77d4443008bb8132",
+  "receipt_bytes": 14295,
+  "artifact_id": 15924935582,
+  "zip_bytes": 179096,
+  "zip_sha256": "8b6bc23efb399f14311369f458135173b9c90f0cf8821c93e41cc6da51590471",
+  "producer_solver_step": "failure",
+  "pointer_sha256": "5bba154ed8b498e31c0fd4d225f2d83b1cb6d04780e9caa021c211cd3f031b0e",
+  "source_registration_sha256": "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+  "owner_module": "contact_H040_lower_free_histories_from_A_4f20805d",
+  "original_script_sha256": "5e703e8e81496ca17306d9c1bb409679ae17641daed97858134a239f20773b79",
+  "accepted_count": 7,
+  "allowed_shell": 633,
+  "control_rows_sha256": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+  "allowed_frame_sha256": "efe429bcc9bff85b37a21bba7d75f6e7cfc55f5e890823544db00a7147dbca00",
+  "springs": 0,
+  "producer_output_bytes": 541127,
+  "registered_outputs": {
+    "failure_small.json": {
+      "bytes": 5423,
+      "sha256": "b5234fee37252100264c4d8fc3a78dc6328e8faf41ed31480e339e9307d095ee"
+    },
+    "fixed_geometry_cache.json": {
+      "bytes": 21036,
+      "sha256": "c3ba3521f5315ab1f276151b08ad7767273d0b104f678d9d933c7d26ede118d8"
+    },
+    "node_time_000.json": {
+      "bytes": 407,
+      "sha256": "88cf050894e1699923294c6ea7aeca876e3829e915d2bf4d58968cda2c90b62f"
+    },
+    "node_time_001.json": {
+      "bytes": 415,
+      "sha256": "724c00bf992f1e06d3c94fd0a8a13b306c89e1c09c28f68362342f8d52086d9d"
+    },
+    "node_time_002.json": {
+      "bytes": 416,
+      "sha256": "083df45ff4963e9b996611d07a4f493769e01d092ab8f18e541d6666b515f34e"
+    },
+    "node_time_003.json": {
+      "bytes": 427,
+      "sha256": "875e28f984857d4efa39b1f27c08f07c6ab7a09c124c42a0a3f32a9c5d666f0a"
+    },
+    "node_time_004.json": {
+      "bytes": 412,
+      "sha256": "8ce74adccdcc767aaa5289a83054a9fbb354c0f9df6b4a1cc8d48503f6a6535a"
+    },
+    "node_time_005.json": {
+      "bytes": 417,
+      "sha256": "674104b39bf8d4c79f9d7bd5d0ba75439c821a04cc373cfe1b93fb7897888331"
+    },
+    "node_time_006.json": {
+      "bytes": 429,
+      "sha256": "d8441c58bc5de6c2c7ffbd3c651c3160eab5c90a1cdaaa86579a0a5ed33a9352"
+    },
+    "physical_000.json": {
+      "bytes": 11507,
+      "sha256": "e63dd75e008871438cd9e82101cfae8f04a5ad125cb89402cb64bb09664bfc62"
+    },
+    "physical_004.json": {
+      "bytes": 18057,
+      "sha256": "072aea046bb8771b40eeeb45d8155975b9faf3fa8812a75f5b462247840e2ea2"
+    },
+    "source_path_progress.json": {
+      "bytes": 10853,
+      "sha256": "5bba154ed8b498e31c0fd4d225f2d83b1cb6d04780e9caa021c211cd3f031b0e"
+    },
+    "source_step_000.json": {
+      "bytes": 3921,
+      "sha256": "5f59098491886c70b74fe0c62bf35044a60237a164a395a91415de7659ed90df"
+    },
+    "source_step_001.json": {
+      "bytes": 4576,
+      "sha256": "74d9c0c275a005a6a3e00f3dc823c9e110f354bdb85b76d10c248609bd0046d4"
+    },
+    "source_step_002.json": {
+      "bytes": 4574,
+      "sha256": "2e8916882967dc66d7b8f053a1aa56a414d8031c63fa54cb0c09db5438cc1165"
+    },
+    "source_step_003.json": {
+      "bytes": 4585,
+      "sha256": "86eebd2d47cd8eb558f00a18417fdd10115ea28407489abc347337fa96565199"
+    },
+    "source_step_004.json": {
+      "bytes": 4560,
+      "sha256": "43c2c8c666eeeeb08505e19b29a78987fa19d7a14e2e00a7169352429bbdad1d"
+    },
+    "source_step_005.json": {
+      "bytes": 4559,
+      "sha256": "3ef490bac2bca93d796099461b0057a17620a058aa4c9836d29d676ad3b2d93e"
+    },
+    "source_step_006.json": {
+      "bytes": 4580,
+      "sha256": "409a9f91816a570ff4dc8df6925796a322fce16ad36d217e80f6de0e93186fd4"
+    }
+  },
+  "failure_member": "failure_small.json"
+}

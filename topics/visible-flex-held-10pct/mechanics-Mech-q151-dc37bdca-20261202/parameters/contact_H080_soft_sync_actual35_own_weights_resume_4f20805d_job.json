@@ -1,0 +1,32 @@
+{
+  "name": "contact-H080-soft-sync-actual35-original-36-and-own-outer-to-first-return",
+  "script": "contact_H080_actual_path_resume_original_band_values_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+    "--resume-sha256",
+    "6dc4e843e662a366c41d95cfaa8f33283d1416c9b86e45a8155238ca29922a9d",
+    "--weight-plan",
+    "{task}/parameters/contact_H080_soft_sync_actual35_own_weights_resume_4f20805d.json",
+    "--weight-plan-sha256",
+    "2ec3e86dd39029aeae7b235c32f01b6179133c3f465074001ed024656ee597b2"
+  ]
+}

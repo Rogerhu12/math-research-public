@@ -1,0 +1,138 @@
+{
+  "run_id": "47468397611",
+  "case": "H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume",
+  "archive": "47468397611/1/H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume/15918230369/7a099255072203df42fabe7f56394f8414af8ac373355ef4e0ccde4105b96daa",
+  "manifest": {
+    "bytes": 21140,
+    "git_blob_sha1": "3092fd436ddfbfe771cb9ea2c129ff0a6cb4c731",
+    "sha256": "b4d67ff9e45a0fe46624da7b0d4995e94b38eed51b6d22e510d5950df4c7ccf7"
+  },
+  "physical_family": "H150_source_replay",
+  "wall_mm": 0.4,
+  "scale": 1,
+  "measured_source_trials": {
+    "energy_only_sweeps": 3655,
+    "rejected_full_gradients_avoided": 3350,
+    "evaluated_trial_gradients": 305,
+    "scalar_seconds": 7026.173259136042,
+    "evaluated_trial_seconds": 884.6324563629989,
+    "matching_scalar_reads": 305
+  },
+  "geometry_cache": {
+    "calls": 1303400,
+    "hits": 1303068,
+    "actual_samples": 332,
+    "read_seconds": 298.66486245802747
+  },
+  "measured_field_count": 5,
+  "stationary_fields": 0,
+  "comparison_with_prior_space_available": false,
+  "deformed_stability_assessed": false,
+  "fields": [
+    {
+      "degree": 0,
+      "iteration": 73,
+      "field_sha256": "b9ec4cf091be30471d5573129f48257ff147f093553f23ecb5ae0456db0e2d87",
+      "source_degree": 3,
+      "C_mm": 4.48871110297445,
+      "S_mm": 3.5117999080237145e-16,
+      "energy_J": 0.003811907810207681,
+      "full_projected_inf": 0.0014264664045329624,
+      "full_projected_l2": 0.0037579093651097075,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.000584103325113945,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "dd58ac96a6053a95d68e3316cf9004d0d3c0be181b4b59e2cf120d91275e6257",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "46993acaa3c42cda2cc721610abf50691ad8c7731a74c0deac4af4308fb8d87e",
+        "gradient.npy": "b44756acd318c08d4bce5cedd7839a7f8f5fa3400a0bb76c8a5c5cfbe326c381",
+        "inverse.npy": "dcbc662ebc6d7d34bbe045b7ef31df97582c89bd2ef0a72ae6870c38f27b07b2"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 30,
+      "iteration": 75,
+      "field_sha256": "030efad38cef0bf80d66ed7454e31592de1151b23dd4f30b1c69531ea525fec0",
+      "source_degree": 3,
+      "C_mm": 4.488711102974432,
+      "S_mm": 1.0658141036401503e-14,
+      "energy_J": 0.010353563831591774,
+      "full_projected_inf": 0.002087150869155254,
+      "full_projected_l2": 0.00753606671353353,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.001494194605920237,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "8931041643b2b88921465970fa90a0e7e5f9a207c77718696789699f9c211475",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "1b24e82a9f426f2a9ab60dc2bf36cc5a4646005fb6d22bb63d3c502a529cd2af",
+        "gradient.npy": "08539e0e367a8d8e587ff46c130f55cc412a2ae7df0261a90a41c3483c42eada",
+        "inverse.npy": "819e99e32a3fbddc03d07bec12bea6270a3d99d555f0890fa439e1f68d287b17"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 45,
+      "iteration": 74,
+      "field_sha256": "a8975170c5986feb3fa5569044f9be1c303b29f9e4afccdb3d0e009e0833dc8a",
+      "source_degree": 3,
+      "C_mm": 4.488711102974402,
+      "S_mm": -1.7763568394002505e-15,
+      "energy_J": 0.016424483604761758,
+      "full_projected_inf": 0.0031517138598305366,
+      "full_projected_l2": 0.008988131271048246,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0010820231684755355,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "b89dc0e3d8529cb64fc086186bebdd27d9d8df9b148ee0649c82351b8e651d4a",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "17365948ee3c59c6c11988fdfa1217ff54b00d15a10b4ffba9f63a739454f856",
+        "gradient.npy": "444c8daa317a0dc384b843aafcc19729599107112d836618257ec1845e51cb06",
+        "inverse.npy": "e64be54ad555b0e93dd7e8ffebdeb41d796c6a5a1763093ea2c3e2d8d99a74bd"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 60,
+      "iteration": 74,
+      "field_sha256": "99174985ea32d30e9558980d68e44b3a898a3fae877159f56a165da78cef650d",
+      "source_degree": 3,
+      "C_mm": 4.4887111029744275,
+      "S_mm": 1.2789769243681803e-13,
+      "energy_J": 0.02213137419837133,
+      "full_projected_inf": 0.0017372140196816484,
+      "full_projected_l2": 0.005818188887302874,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0016886167364578689,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "c0a77b3510243ab64442b85e93056000341feb2fe79e94d94675a0c732292d96",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "a175fa5f33dd5c4ec34df932c13fa98b9292b639c971cc3caee90aef81486c1c",
+        "gradient.npy": "b2a76d428c2349fa427df6ccaac002577be4b0c85a94fe1e4de778d1f8c5a04c",
+        "inverse.npy": "b405d1accad6a683fbb8cfd9a1efdd02546bec856c919efc3246f045bcaaac1b"
+      },
+      "final_G5_available": false
+    },
+    {
+      "degree": 90,
+      "iteration": 74,
+      "field_sha256": "2857310fb135ec5e5dd73786fe0add48cddcc1fafc5fa4b5090cf1d4946f3ba6",
+      "source_degree": 3,
+      "C_mm": 4.488711102974719,
+      "S_mm": 2.0242167708325293e-15,
+      "energy_J": 0.02754204920844066,
+      "full_projected_inf": 0.0016411184704938366,
+      "full_projected_l2": 0.004383387271635262,
+      "full_stationarity_gate": 0.00002,
+      "retained_projected_inf": 0.0008345117587813329,
+      "latest_accepted_step": 0.00048828125,
+      "numerical_cache_npz_sha256": "96eef5f0409aa91589bb8d4181000ad33690ac2b82e32ef04f57941fc51ce587",
+      "numerical_payloads": {
+        "energy_N_mm.npy": "f0c660e01c8db52749b5023b52b91b54339f2f8da3e4c1797670e518b93e2353",
+        "gradient.npy": "3902142f284ae65f98313cf220b1172b4c8b60802676da9ccc7db1033b20e4d2",
+        "inverse.npy": "a82dc506db7a9bc6c04ae89c4fe5e036e2bee6d6c332b07327c1ed9e32de8374"
+      },
+      "final_G5_available": false
+    }
+  ]
+}

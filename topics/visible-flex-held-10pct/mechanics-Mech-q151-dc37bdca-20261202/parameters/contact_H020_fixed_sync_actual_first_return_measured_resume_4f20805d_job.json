@@ -1,0 +1,28 @@
+{
+  "name": "contact-H020-fixed-sync-first-return-from-actual-2-chronological",
+  "script": "contact_639_remaining_first_return_actual_resume_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+    "--registration-sha256",
+    "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H020_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
+    "--resume-sha256",
+    "b876b842395aaf203cc84c469666e37437e184804ffe5076c7a086e10a980d10"
+  ]
+}

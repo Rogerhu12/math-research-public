@@ -1,0 +1,63 @@
+{
+  "angles": [
+    45,
+    60,
+    90
+  ],
+  "original_execution_plan": "parameters/amplitude_H060_half_fields_current_HVP_from_measured_states_4f20805d.json",
+  "original_execution_plan_sha256": "a7294f8412f2afe55f293a87bafba7b8e96e6f49c218ea8de5c30f8386c6c808",
+  "original_execution_entry_sha256": "8622b928fdad088efd7242b37080c82ae51b3f55d7674462c973614f7901fb84",
+  "original_joint_processor_sha256": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+  "observation_run": "47477186826/1/H060-five-half-fields-continue-from-current-force-and-inverse",
+  "recovery_scope": "Run 47477186826 retained progress JSON. The coefficient artifact upload failed. The listed 45/60/90 fields match the previous numerical archive; the 0/30 fields exist there only at its earlier iterations. All five observed projected forces were above the original gate.",
+  "observed_fields": {
+    "45": {
+      "progress_path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a45/progress.json",
+      "progress_sha256": "ee8da03a1bafcdbff3db63f18f47048b6d2b1497f6de133094d555b326522d97",
+      "field": {
+        "member": "fields/a45/states/2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686.npz",
+        "x_sha256": "2bf14fcdb44535042d7443656745137a9fe20b5161f5dca1f362518a0f507686",
+        "npz_sha256": "9cc0a11199767b344d43abde049044c850daec930e0154f5863aa2eaae65ea61",
+        "iteration": 74
+      },
+      "observed_last_iteration": {
+        "iteration": 74,
+        "U_J": 0.05423586433604735,
+        "full_inf": 0.0031651957470645586,
+        "retained_L1_inf": 0.0022259756325917588
+      }
+    },
+    "60": {
+      "progress_path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a60/progress.json",
+      "progress_sha256": "474f033d7251948f63b3a32ea7f473ff765acf21bfc79a4c7e616bb8b4a2e9c2",
+      "field": {
+        "member": "fields/a60/states/fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3.npz",
+        "x_sha256": "fe9f4fbe7330e121b6514b48fbbf9e201c4990efd4e06e9476503242fa4484a3",
+        "npz_sha256": "e3bdbabe5c9d538d2f95ae2443845a02e9a109fab5402680607226c61f7dde3b",
+        "iteration": 74
+      },
+      "observed_last_iteration": {
+        "iteration": 74,
+        "U_J": 0.07313583738839956,
+        "full_inf": 0.00489327264302246,
+        "retained_L1_inf": 0.0019150656266970622
+      }
+    },
+    "90": {
+      "progress_path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a90/progress.json",
+      "progress_sha256": "0a067a63cfdbbafface81611086ac4e82f27b804386ff6699c35034d365f87e5",
+      "field": {
+        "member": "fields/a90/states/e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d.npz",
+        "x_sha256": "e880ba9f89d2093790384183117fc90da4c8f72d56668161f1b86025a058b45d",
+        "npz_sha256": "c99ec5f6e2f8a09371bd8cd92bee6b9697c9e3fa3ce3cc89405d79d40cdb6ff5",
+        "iteration": 74
+      },
+      "observed_last_iteration": {
+        "iteration": 74,
+        "U_J": 0.09106438776275524,
+        "full_inf": 0.004286477372243283,
+        "retained_L1_inf": 0.003630355136071116
+      }
+    }
+  }
+}

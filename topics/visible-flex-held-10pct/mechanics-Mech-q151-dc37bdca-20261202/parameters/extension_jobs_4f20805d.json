@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Extension 190: continue four actual natural-A gripping histories from their measured chronological fields; correct H080 return135 using its original typed predecessor and previously accepted downhill trial; refine the actual H080 fixed/sync return310 angular rule and fixed/free outgoing50 material space; resolve H010 low30 in the combined radial/material space; read the original 225th-iterate H010 first5 force pair in its stored constraint frame. Existing accepted physical fields, controls, actual-source acceptance and engineering 2% comparisons are retained. The four gripping histories prioritize measured available disk for immutable G5 arrays without changing physical values.",
+  "purpose": "Extension 191: continue the actual H020 fixed/synchronous and H040 fixed/free gripping histories and H080 compliant/synchronous history with its original archived material weights; complete necessary half-amplitude comparisons for H010, H040 and H080 and two disjoint groups of H060 angles using available coefficient checkpoints. The physical model, source fields and 2% engineering-response comparisons are unchanged. Original BFGS step memory is kept separate from successful current-source Krylov steps.",
   "jobs": [
     {
-      "name": "contact-H080-soft-free-first-return-from-actual-4-chronological",
-      "script": "contact_639_first_return_primary_source_disk_4f20805d.py",
+      "name": "contact-H020-fixed-sync-first-return-from-actual-2-chronological",
+      "script": "contact_639_remaining_first_return_actual_resume_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
         "--registration-sha256",
-        "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
+        "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,19 +25,19 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H080_soft_free_actual_first_return_measured_resume_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
         "--resume-sha256",
-        "6bb7a082abcabcd7aa604a3cf0dcf1666a066176065547878ded47855b160b01"
+        "b876b842395aaf203cc84c469666e37437e184804ffe5076c7a086e10a980d10"
       ]
     },
     {
-      "name": "contact-H020-soft-sync-first-return-from-actual-2-chronological",
-      "script": "contact_639_first_return_primary_source_disk_4f20805d.py",
+      "name": "contact-H040-fixed-free-first-return-from-actual-6-chronological",
+      "script": "contact_639_remaining_first_return_actual_resume_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
+        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -53,42 +53,14 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H020_soft_sync_actual_first_return_measured_resume_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_free_actual_first_return_measured_resume_4f20805d.json",
         "--resume-sha256",
-        "996543ca0b82727ace506aa35d193e56f6e23ec5ea6c79e9ccee1207c71ef724"
+        "f5e317ff149e745cc0ceee5d198c915d636723280246c782ac363ae88e0141a4"
       ]
     },
     {
-      "name": "contact-H040-fixed-sync-first-return-from-actual-3-chronological",
-      "script": "contact_639_first_return_primary_source_disk_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
-        "--registration-sha256",
-        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_fixed_sync_actual_first_return_measured_resume_4f20805d.json",
-        "--resume-sha256",
-        "c94c985aaaf9a11d86b61994670c52aed08de8bf3963e073db7bf84086039b58"
-      ]
-    },
-    {
-      "name": "contact-H080-soft-sync-first-return-from-actual-6-chronological",
-      "script": "contact_639_first_return_primary_source_disk_4f20805d.py",
+      "name": "contact-H080-soft-sync-actual35-original-36-and-own-outer-to-first-return",
+      "script": "contact_H080_actual_path_resume_original_band_values_4f20805d.py",
       "args": [
         "--registration",
         "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
@@ -111,12 +83,16 @@
         "--resume",
         "{task}/parameters/contact_H080_soft_sync_actual_first_return_measured_resume_4f20805d.json",
         "--resume-sha256",
-        "6dc4e843e662a366c41d95cfaa8f33283d1416c9b86e45a8155238ca29922a9d"
+        "6dc4e843e662a366c41d95cfaa8f33283d1416c9b86e45a8155238ca29922a9d",
+        "--weight-plan",
+        "{task}/parameters/contact_H080_soft_sync_actual35_own_weights_resume_4f20805d.json",
+        "--weight-plan-sha256",
+        "2ec3e86dd39029aeae7b235c32f01b6179133c3f465074001ed024656ee597b2"
       ]
     },
     {
-      "name": "H080-return135-actual-stopped-parent-and-measured-trial",
-      "script": "amplitude_H080_measured_return135_native_parent_4f20805d.py",
+      "name": "H010-five-half-fields-short-G3-search-from-measured-force-and-inverse",
+      "script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -125,64 +101,20 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H080_measured_return135_native_parent_4f20805d.json",
+        "parameters/H010_five_measured_half_fields_next_current_source_search_4f20805d.json",
         "--plan-sha",
-        "2befadf920ba752d2fe3f82aba51fcde50f02ab684491fff951cd76bea6465be",
+        "59ab285a0ba20d621947454a09a98f740f718c20596ecfae0cd3b9e5ed823573",
         "--minutes",
-        "270",
+        "269",
         "--max-steps",
-        "65",
+        "120",
         "--resume",
-        "47481123765/1/H080-return165-actual-iteration2-mapped-current-source/15919215243/878ded6965bcbdec0deb824e8b94501704de46ac57db8607e73b9fd86f82487e"
+        "47468397611/1/H150-h010-five-actual-half-fields-mapped-source-trial-energy-resume/15916884421/fa0b9f613e3930ed6d2205b8a968a33485f4c983cb994505967b79edc192e2ce"
       ]
     },
     {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_sync3584_pressure_angular2048_4f20805d.json",
-        "--plan-sha256",
-        "8f8835afe7964df5012a6491a67feac1c480a3667368ba4497457175836b3d94",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "14000"
-      ],
-      "name": "contact-H080-sync-return310-measured3584-1024-to-2048-source",
-      "script": "contact_H080_sync3584_pressure_angular2048_4f20805d.py"
-    },
-    {
-      "name": "contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256",
-      "script": "contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free50_measured_phase_K20_K24_4f20805d.json",
-        "--registration-sha256",
-        "ff1cbd0413988db5c9ab0cda84dfb31288dbbda2f39166f8f6be7011aa8bf75b",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kernel-cache-mib",
-        "14000",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H010-30deg-actual-wide-low-well-with-resolved-material-directions",
-      "script": "amplitude_H010_low30_joint_material_relaxation_4f20805d.py",
+      "name": "H040-five-half-fields-short-G3-search-from-measured-force-and-inverse",
+      "script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -191,18 +123,20 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_low30_joint_material_relaxation_4f20805d.json",
+        "parameters/H040_five_measured_half_fields_next_current_source_search_4f20805d.json",
         "--plan-sha",
-        "ce86aeeb09d73f60178e74ebafb0c6ab4cbe5176be96a221a0a2b13618649647",
+        "75bc486b12279a93b6307e80ac9802c26cf84b97e9cf9ae54d8b0996b7f29290",
         "--minutes",
-        "266",
+        "269",
         "--max-steps",
-        "95"
+        "120",
+        "--resume",
+        "47468397611/1/H150-h040-five-actual-half-fields-mapped-source-trial-energy-resume/15918230369/7a099255072203df42fabe7f56394f8414af8ac373355ef4e0ccde4105b96daa"
       ]
     },
     {
-      "name": "H010-first5-chord225-original-eight-controls-saved-source-readback",
-      "script": "amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.py",
+      "name": "H080-five-half-fields-short-G3-search-on-actual-material-axes",
+      "script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -211,11 +145,59 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_chord225_original_constraint_frame_readback_4f20805d.json",
+        "parameters/H080_five_measured_half_fields_next_current_source_search_4f20805d.json",
         "--plan-sha",
-        "a052464ef15185f79a10844e18cc3988e4c70cd768b3454b80062bd1622308d6",
+        "101033e266ee126ee6c050c8264aa5f99901dd378abfcf9f1a93f05daaec1353",
         "--minutes",
-        "85"
+        "269",
+        "--max-steps",
+        "120",
+        "--resume",
+        "47464909476/1/H080-five-half-fields-original-iterations-mapped-source-axis-replay/15917503836/7cfaee75412cbefc58ae73360e5d0d2be968cd72b6695c3b40621001d7f21380"
+      ]
+    },
+    {
+      "name": "H060-a45-a60-a90-half-fields-actual-coefficient-checkpoint",
+      "script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H060_a45_a60_a90_half_from_available_numerical_checkpoints_4f20805d.json",
+        "--plan-sha",
+        "60e8cedebddc894be93379285312dcb809d76147b93d3966e46a1f50c934cb91",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "120",
+        "--resume",
+        "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67"
+      ]
+    },
+    {
+      "name": "H060-a0-a30-half-fields-actual-coefficient-checkpoint",
+      "script": "amplitude_half_fields_original_BFGS_step_memory_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H060_a0_a30_half_from_available_numerical_checkpoints_4f20805d.json",
+        "--plan-sha",
+        "83d81ab30711f495d689a15e82e69b175b32193e83748b2654fc266b35b2c99b",
+        "--minutes",
+        "269",
+        "--max-steps",
+        "120",
+        "--resume",
+        "47444733136/1/H060-five-actual-half-fields-private-mapped-G3-correction/15913805114/a0f268b3955f756a7e2909e6bcaa2ef3322eb385848dadc5882747e425cd8b67"
       ]
     }
   ]

@@ -1,0 +1,46 @@
+{
+  "angles": [
+    0,
+    30
+  ],
+  "original_execution_plan": "parameters/amplitude_H060_half_fields_current_HVP_from_measured_states_4f20805d.json",
+  "original_execution_plan_sha256": "a7294f8412f2afe55f293a87bafba7b8e96e6f49c218ea8de5c30f8386c6c808",
+  "original_execution_entry_sha256": "8622b928fdad088efd7242b37080c82ae51b3f55d7674462c973614f7901fb84",
+  "original_joint_processor_sha256": "beb5124161d1a7879924b5c10b7fa2b73d6fb72300e258085d363f622c6be2a7",
+  "observation_run": "47477186826/1/H060-five-half-fields-continue-from-current-force-and-inverse",
+  "recovery_scope": "Run 47477186826 retained progress JSON. The coefficient artifact upload failed. The listed 45/60/90 fields match the previous numerical archive; the 0/30 fields exist there only at its earlier iterations. All five observed projected forces were above the original gate.",
+  "observed_fields": {
+    "0": {
+      "progress_path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a0/progress.json",
+      "progress_sha256": "5524342a52f5c8430de9f627e66205fc5eeaa01e5514067c8a74cb758452ce59",
+      "field": {
+        "member": "fields/a0/states/0c34fbc7ae0b18d97bc4244f5752cebbd139c645f604c63c12be529fc71078c5.npz",
+        "x_sha256": "0c34fbc7ae0b18d97bc4244f5752cebbd139c645f604c63c12be529fc71078c5",
+        "npz_sha256": "4f0926d9548e66a27e101fe97f9e1ef6d288b05e2ac7a95709de469e6f28019c",
+        "iteration": 150
+      },
+      "observed_last_iteration": {
+        "iteration": 150,
+        "U_J": 0.01250685395544337,
+        "full_inf": 0.00007724902910411208,
+        "retained_L1_inf": 0.00007725555608653823
+      }
+    },
+    "30": {
+      "progress_path": "results/runs/47477186826/extension-1-H060-five-half-fields-continue-from-current-force-and-inverse/output/fields/a30/progress.json",
+      "progress_sha256": "83b9f2fcea53bab7e33a460ebe9fc4807cbe073f39584279f416d1672738930a",
+      "field": {
+        "member": "fields/a30/states/b81166f9456cd84d38f71089cf0e43685bbf0b99cd71d396b926fc2813a7ba2c.npz",
+        "x_sha256": "b81166f9456cd84d38f71089cf0e43685bbf0b99cd71d396b926fc2813a7ba2c",
+        "npz_sha256": "7a6400eeac033ef03b35058fbbeba589998900e7777ab0e92832bfc1450bb6f8",
+        "iteration": 131
+      },
+      "observed_last_iteration": {
+        "iteration": 131,
+        "U_J": 0.034142378149142796,
+        "full_inf": 0.000263653151987476,
+        "retained_L1_inf": 0.00026365315348008084
+      }
+    }
+  }
+}

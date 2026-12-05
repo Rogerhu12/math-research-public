@@ -1,0 +1,75 @@
+{
+  "run": "47494052375",
+  "case": "contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights",
+  "source_sha": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+  "manifest_path": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/run.json",
+  "manifest_sha256": "99965fd6a17eeb2ac4b7ac2e45b7515cd95391019c9c5222295f1cb22a6df02d",
+  "artifact": {
+    "id": 15923469630,
+    "bytes": 5313180,
+    "zip_sha256": "651b632308ea4ae8d991909c1be14ebec8d647992b8372f99e3e336131c25827"
+  },
+  "members": [
+    {
+      "member": "penalty_summary.json",
+      "path": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/output/penalty_summary.json",
+      "bytes": 41561,
+      "sha256": "db7c5960fb2ca588c7b237ee1dbef9075fb542d531623447279eca5bb5f4799f"
+    },
+    {
+      "member": "field/terminal.json",
+      "path": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/output/field/terminal.json",
+      "bytes": 25408,
+      "sha256": "e430b181dfdf7ee9213677ad6f897d3f7f8b3e18618b6d5e336e1e8a3f67685f"
+    },
+    {
+      "member": "field/spectrum.json",
+      "path": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/output/field/spectrum.json",
+      "bytes": 29067,
+      "sha256": "9219f535aacc5a24f9cacca180e2bda4bc3ee52a47b3e6a1f99fcdaca755b01f"
+    },
+    {
+      "member": "field/progress.json",
+      "path": "results/runs/47494052375/extension-1-contact-H040-fixed-sync-return105-632-penalty256-registered-38-weights/output/field/progress.json",
+      "bytes": 10487,
+      "sha256": "16eb45bf3e290458550c2b483e30dcc5d23f678da607a0fbad7c8b769e2ede19"
+    }
+  ],
+  "parent": {
+    "run": "47466863228",
+    "case": "contact-H040-fixed-sync-return105-actual632-finer-fingertips",
+    "source_sha": "151fd715efa147fbc8f3c538fac0ae7d0bffd122",
+    "receipt_path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/run.json",
+    "receipt_sha256": "99b272d99947de817ee87ec035a70c5d47ba0934031823e01429d162662bdbdf",
+    "artifact_id": 15912824799,
+    "zip_bytes": 63749,
+    "zip_sha256": "96389e3fb2dc5ceb9885e35aebe40c826df206f3c6f22b62adb7b551eb4a6b93",
+    "producer_solver_step": "success",
+    "script_sha256": "822a71c27383520efa37fe955759c90cb61494378b7a0f17c26c575b38276077",
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H040_fixed_sync_return105_actual632_finer_pads_4f20805d.json",
+      "--plan-sha256",
+      "b5472b4cb086563e9a9c4ae0547cf6990281985df1a57e3eb411eb33e7b3bd04",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "14000",
+      "--tile-rings",
+      "4"
+    ]
+  },
+  "parent_terminal_path": "results/runs/47466863228/extension-1-contact-H040-fixed-sync-return105-actual632-finer-fingertips/output/field/terminal.json",
+  "parent_terminal_sha256": "93a3faf3c5ad2a02992e54230a10fe7e052fdb3f823e012fb00b4143d31ea80d",
+  "parent_manifest_original_bytes_source": "6f560432c93dbf0a65b4ef4f9cedbb82c16f8b0c",
+  "same_band_receipt": {
+    "bytes": 52618,
+    "sha256": "0999b0f8e163d705a9390a51973852c9870d96ba6f050c99fe3cb74ed767284f"
+  }
+}
