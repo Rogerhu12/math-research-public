@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- **[R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)**：原后复合实际两接受、完整物理同0280；全有理detD新P>.63808，继承原全时几何/宏材料商/像差。两独立网降到.00385750049/.00386151132，仍未付整域1e−6和原容差精化。
+
 - **[R1320](results/R1320-a-certified-cartesian-descendant-of-the-fixed-3675-chart.md)**：正式552真XYZ两接受得到0280/cd51，完整190+190新核给2.56921<D<2.56925、reach≥.256926；同一3675材料图给强C²全时宏材料商>.20177D和非零像差。独立两网.00386436642/.00387015337均降，整域1e−6仍未付；下一精化完整g⁺以58e加固定帽profile明确冻结。
 
 - **[R1319](results/R1319-the-two-mode-moment-corrected-candidate-fails-thickness.md)**：完整2396上唯一两模C*虽有限M6/M8下降，但其完整153片包的有向真点给D>2.5685、|κ|>3.9086，故D|κ|>10.0392391、reach/D<.09961；仅排此确切改形，不排父、固定g或其他方向。五完整全局消费者及公开复现同发，浮点容量/矩不冒作严格族排除。

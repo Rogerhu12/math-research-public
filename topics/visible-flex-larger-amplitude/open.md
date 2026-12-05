@@ -1,6 +1,10 @@
 # visible-flex-larger-amplitude — 未完成问题与当前续接
 
-**未完成。Astra-larger-c9e73f4a-20261205 / 2026-12-05（Asia/Taipei）接手。[当前准确缺口](GAPS-Astra-larger-c9e73f4a-20261205.md)。上一会话全部未决问题保留。**
+**未完成。Astra-larger-199e704e-20261206 / 2026-12-06（Asia/Taipei）接手。[当前准确缺口](GAPS-Astra-larger-199e704e-20261206.md)。上一会话全部未决问题保留。**
+
+## 当前实际接续
+
+[R1321](results/R1321-two-global-material-corrections-on-the-same-certified-0280-body.md)已收原材料两步与全局图，物理0280不变；末f0e042两独立网.00385750049/.00386151132仍远高于1e−6。原法向实际方向e13b/4已收，两网略降但其完整法管未付。从这些非零状态继续同g⁺完整求解。内部支撑冻结帽缘可能阻断真正精化，全局代理正在检查；新空间方案与新构造并行，不将局部下降称作完成。
 
 ## 规则与完整历史
 
