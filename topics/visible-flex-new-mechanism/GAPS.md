@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[20图的整三维位置周期](results/R939-one-balanced-vector-flow-encloses-the-joint-three-dimensional-spindle-position-error-on-each-of-twenty-anchored-graphs.md)以整流和有向原始解夹住最优量，全宽<3.32e−9；[十二个有限空间模型](notes/2026-12-05-47540045443-two-finite-physical-spindle-steps-reduce-the-fixed-metric-error-on-all-five-layouts-and-increase-both-held-bending-peaks.md)两取，五网真实固定g误 .182910/.182811/.183500/.184174/.183790，两独网弯曲/球穿反升。下一改上帽实际刚姿与真实接带。
+
 [用真实闭路载荷改变整张旋转场](notes/2026-12-05-47539107317-changing-the-whole-spindle-rotation-by-its-binding-circulations-halves-the-position-obstruction-on-the-working-graphs.md)，47539107317四步把工作图最坏分量 .133492 降到 .068781，两独立图降到 .061118/.078509。实际闭面的同一度量误差仍约 .185，两号法球和主曲率尚未通过。
 
 [双硬帽全部循环的精确势判据](results/R939-the-circulation-of-a-prescribed-isometric-position-form-measures-its-uniform-distance-from-one-physical-primitive-on-both-hard-caps.md)与[47538533565 全图实物](notes/2026-12-05-47538533565-sixty-anchored-circulations-detect-position-incompatibility-and-a-single-physical-step-reduces-the-edge-error-on-five-spindle-layouts.md)。20图60个势，末三分量最优量合长 .17340–.19804。五网真边误全降，独网固定度量误差 .185302/.184422，最大主曲率1.56928，半径 .716 相反球仍穿。相同旋转场的闭路费用在真实硬端固定的空间修补下不变，下一要据实对偶流改变旋转场并回接同一真空间图。
