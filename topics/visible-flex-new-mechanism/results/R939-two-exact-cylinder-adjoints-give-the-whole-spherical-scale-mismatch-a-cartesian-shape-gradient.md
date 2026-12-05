@@ -279,3 +279,66 @@ provides both the original and normalized conventions. These
 formulas establish the derivative and a legal fixed-target choice;
 they do not establish a small uniform common-metric error, global
 reach or a completed flex.
+
+
+## 11. An exact spectral merit that emphasizes the largest tensor errors
+
+The full quadratic objective in the first physical experiment had
+accurate derivatives but allowed a large pointwise error to increase.
+It is legitimate to change the scalar spectral function while retaining
+the same physical world, target and two-coordinate operator. For a
+positive relative tensor \(K\), set
+\[
+ \Psi_{\alpha,s}(K)=
+ \frac{e^{-s}}{\alpha}
+ \operatorname{tr}\!\left[
+   \exp\!\left(\frac{\alpha}{2}(K-\mathrm{Id})^2\right)
+   -\mathrm{Id}\right],\qquad \alpha>0 .
+\]
+The shift \(s\) is one fixed numerical scaling, not a candidate-dependent
+quantity. This function is nonnegative and vanishes exactly at
+\(K=\mathrm{Id}\). Its matrix derivative is the entire spectral function
+\[
+ D_K=e^{-s}(K-\mathrm{Id})
+            \exp\!\left(\frac{\alpha}{2}(K-\mathrm{Id})^2\right).
+\]
+Repeated eigenvalues cause no singularity. If \(WGW^T=\mathrm{Id}\) and
+\(K=WHW^T\), the physical and reference derivatives are
+\[
+ D_H=W^TD_KW,\qquad
+ D_G=-RHD_H=-D_HHR.
+\]
+The two expressions for \(D_G\) agree and are symmetric. This follows
+either from differentiating the invariant trace function of \(RH\), or
+from the spectral representation in a \(G\)-orthonormal basis. Substituting
+these derivatives and this \(\Psi\) in (26)--(28) gives exactly two
+adjoints again. The code uses the symmetric average of the two displayed
+forms of \(D_G\) solely to remove floating-point asymmetry, and uses
+\(\operatorname{expm1}\) for the value near zero error.
+
+This merit does not by itself turn quadrature samples into a uniform
+certificate. There is, however, a precise route from a certified
+integral and a certified spatial-time modulus to a uniform bound.
+On a compact domain with positive measure \(\mu\), let
+\(e(z)=\max_i|\lambda_i(K(z))-1|\), let its modulus be \(m_e(r)\), and
+suppose every radius-\(r\) ball in that domain has measure at least
+\(v(r)>0\). For \(E=\max e\), a ball around a maximizing point satisfies
+\(e\ge E-m_e(r)\). Nonnegativity elsewhere and the contribution of
+the one largest-error eigenvalue imply
+\[
+ J_{\alpha,s}\ \ge\
+ \frac{e^{-s}v(r)}{\alpha}
+ \left\{\exp\!\left[
+ \frac{\alpha}{2}(E-m_e(r))_+^2\right]-1\right\}.
+\]
+Consequently
+\[
+ E\le m_e(r)+
+ \sqrt{\frac{2}{\alpha}
+ \log\!\left(1+\frac{\alpha e^s J_{\alpha,s}}{v(r)}\right)} .
+\]
+The domain may be the sphere times the full time interval if the
+measure and modulus include time. A finite nine-time quadrature
+does not supply that hypothesis. In the immediate computation the
+new function is used to choose better physical directions, and the
+independent uniform metric and geometric gates remain mandatory.
