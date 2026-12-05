@@ -14,6 +14,11 @@
 - 0e613927b7020b37caca317d80e6a1bd34203e98
 - a6a1007d620eac263385700ac3e1b5586dfb864a
 - d64a28f375a947dca23fa962c1b95961007f68f8
+- 08b83a158262bf6f43981a3f93e99982fcf3dd27
+- ea87c264740655b3b65e85cae2509fef6b144e94
+- 7419ec67b59e5301af4b3671832267b1c092cb01
+- 788befa4b6417dfb117d992ac631f3107bdc5f4b
+- 90d90f3cc48093eb975e5fde60414705ed4fa48f
 
 继续每次pull只读规则差异、立即遵从并记号，至少每小时一次；API快照不算pull。公开提交使用隔离public-publish实际pull --rebase与普通push，NFF立即循环；代理独立mother-publish也真实pull读0e613927…且双README无变。已处理本地R1323与离线API记录的3处交接冲突，双方记录全保。
 
@@ -48,16 +53,15 @@ R1327证明已推c8885adc698b30e76361ad34735f342c042bd12a；R1328证明b2823545e
 
 题体积<200000000B，H<10KB、open<30KB、MD<100KB；生成数据只工件。已按[8件已完中期恢复说明](notes/2026-12-06-199e704e-run42-intermediate-reports.md)净省131267B，源参/独立输入/最终态/未知与Run42不匹配06/07全部保留。R1327/8净增39092B。继续每条真结论立即普通推，不等阶段总结。
 
-真实pull/rebase读号：08b83a158262bf6f43981a3f93e99982fcf3dd27；根与本题README无差异。
 
 状态上传曾被自动审批以“未确认非公开输入的公开授权”拒绝；随即核实两NPZ只含本任务数值系数及公开SHA，13公共父逐件认证，并据根18–21明确状态授权同路径再试。后次已执行但GitHub REST返回限流403，尚无dispatch成功；不冒作公有工件。原本地状态与源码保留，待限流恢复继续。
 
-真实pull/rebase读号：ea87c264740655b3b65e85cae2509fef6b144e94；根与本题README无差异。
 
-真实pull/rebase读号：7419ec67b59e5301af4b3671832267b1c092cb01；根与本题README无差异。
 
 按根15另退10份已完整返回中期报告，原43/44两个任务虽取消但这些阶段有逐全文SHA核实；winner/最终返回/summary/status/源参/未知全保。[完整恢复](notes/2026-12-06-199e704e-run43-44-returned-intermediates.md)。报告105429B、恢复说明2996B，净省102433B。
 
-真实pull/rebase读号：788befa4b6417dfb117d992ac631f3107bdc5f4b；根与本题README无差异。
 
-真实pull/rebase读号：90d90f3cc48093eb975e5fde60414705ed4fa48f；根与本题README无差异。
+
+母体6749真帽另以原quintic逐格直接梯度证明替代不适用守卫，626格连续Gram≤1.0172455991e−5；外DN仍未匹配。真实12模Galerkin诊断显示六极参数盒只能改外k1缺陷的0.675%，故新joint工作流在6749上重算128共享raw+6polar完整DtN/Cartan/肩六jet，共同修两端，不借旧Jacobian。源与真实回执见construction note。
+
+真实pull/rebase读号：eccde1f4a364fedca17832bcf6c71a6c39ab6e6b；根与本题README无差异。

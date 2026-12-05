@@ -1,0 +1,23 @@
+"use strict";
+// Galerkin projection of the current 97-mode linearized cap, with a fixed inner polar control.
+const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto"),{createRequire}=require("node:module");
+const [dir,control,annulus,index,out,order="12"]=process.argv.slice(2),src=path.resolve(dir),j=Number(index),K=Number(order);
+const req=createRequire(path.join(src,"common_cap_quintic_tangent.cjs")),read=p=>JSON.parse(fs.readFileSync(p)),sha=b=>crypto.createHash("sha256").update(b).digest("hex");
+const where=n=>path.join(src,"parameters",n),core=req("./common_cap_quintic_trial.cjs"),data=core.load(where("keep-shared-cap/raw-100.json"),where("null-original-returns/keep/annulus-final.json"),path.resolve(control)),file=path.join(annulus,"quintic.json"),w=read(file);
+core.validate(w,data.identity);if(!Number.isInteger(j)||j<0||j>=6||!Number.isInteger(K)||K<6||2*K>96)throw Error("Unsupported mode or coordinate");
+const input=fs.readFileSync(req.resolve("./common_cap_quintic_tangent.cjs"),"utf8");
+if(sha(input)!=="6c1190f6c8f3f76e8b8894630999056f2a918c80596d1d5ec1c01e80d09ca9af")throw Error("Unknown native tangent");
+const from="base=evaluate(J,true),coeff=[];",to=from+"const hi=original({rat:v.rat,jets:v.trueJets},raw,geo,angles);";
+const first=input.indexOf("  const [z,sf,af]"),last=input.indexOf("  const c=Array",first);
+if(input.split(from).length!==2||first<0||last<0)throw Error("Unknown native coefficient observer");
+const coeff="  const [z,sf,af]=hi.jacobi(hi.J[P.cell],hi.J[P.cell+1],P.h,P.x),s=hi.inv(sf),a=hi.inv(af),t=hi.inv(z.map((v,k)=>-hi.wave[k]*v),true),tt=hi.inv(z.map((v,k)=>-(hi.wave[k]**2)*v)),mm=hi.inv(sf.map((v,k)=>-hi.wave[k]*v),true);\n";
+const source=(input.slice(0,first)+coeff+input.slice(last)).replace(from,to),m={exports:{}};
+new Function("require","module",source)(req,m);
+const truncate=n=>w.jets.map(node=>node.map(a=>a.slice(0,n+1))),angles=2**Math.ceil(Math.log2(4*K+1));
+const model=m.exports.prepare({rat:w.radial,jets:truncate(K),trueJets:truncate(2*K)},data.raw,data.geo,{angles});
+const step=data.control.polar_delta_hex.map(req("./raw100_inward_height.cjs").hex),scale=[.03,.008,.008,.008,.008,.00015][j],p=req("./common_cap_polar_tangent.cjs").polarTangent(step,j,scale);
+if(JSON.stringify(p.base)!==JSON.stringify(w.inner))throw Error("Different polar chart");
+const h=model.solve(p.derivative[0],Array(K+1).fill(0),{restart:12,cycles:8,tolerance:2e-10});
+if(h.relative>1e-7)throw Error("Unresolved projected solve");
+const v={raw:w.canonical,field:sha(fs.readFileSync(file)),K,angles,scale,index:j,projected_relative:h.relative,inner:h.jets[0][1].map((x,k)=>x-(p.derivative[1][k]||0)),outer:h.jets.at(-1)[1]};
+fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(v)+"\n");console.log(JSON.stringify(v));
