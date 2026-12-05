@@ -1,0 +1,317 @@
+"""Continue three physical components and two material labels on one complete, frozen-metric polar world."""
+import hashlib,json,sys,time
+from pathlib import Path
+import numpy as np
+import r938_recover_the_multimode_dirichlet_form_and_its_spatial_derivative_on_both_complete_registered_polar_rims as forms
+import r938_measure_joint_displacement_and_parallel_tangent_moments_on_the_whole_material_grid_of_a_polar_surface as net
+import r938_control_the_entire_covariant_hessian_of_one_cartesian_material_map_while_varying_all_three_true_position_fields as cov
+import r938_fit_three_global_cylindrical_displacements_and_both_material_maps_to_actual_bending_and_contact_of_the_lowered_polar_surface as ring
+import r938_fit_two_material_coordinates_and_the_physical_height_support_to_one_rotational_metric_on_the_lowered_polar_surface as maps
+
+
+import r938_reconstruct_a_radial_conformal_metric_from_the_full_polar_capacity_area_profile_and_both_principal_stretches as conformal
+import r938_measure_the_mixed_physical_area_modes_of_the_capacity_potential_and_the_free_winding_angle_on_the_whole_polar_annulus as mixed
+
+
+def main():
+    cfg,src,out=map(Path,sys.argv[1:4]);op=json.loads(cfg.read_text())['operator'];t0=time.perf_counter_ns();r=op['tube_radius']
+    world,_,hard,*_=ring.previous.reconstruct(src,op);metric=world.selected
+    pos=net.Position(op['material_position_knots'],op['actual_mode_count'])
+    lab=maps.CoordinateBasis(op['new_label_knots'],op['new_label_modes'])
+    if lab.knots[0]<=world.xh:raise ValueError('The original hard material collar is required')
+    c=np.zeros(pos.size+lab.size);report=dict(batches=[],held=[])
+    def emit(k,v):print('POLAR_CONFORMAL_METRIC_AND_PHYSICAL_AREA_MODES',k,json.dumps(v,allow_nan=False),flush=True)
+    def write(name,**kw):
+        p=out/name;np.savez_compressed(p,**kw)
+        with p.open('rb') as f:return dict(name=name,bytes=p.stat().st_size,sha256=hashlib.file_digest(f,'sha256').hexdigest())
+    def save():
+        report['inner_ns']=time.perf_counter_ns()-t0;p=out/'pending.json';p.write_text(json.dumps(report,allow_nan=False)+'\n');p.replace(out/'summary.json')
+    def field(st,y,columns=False):
+        Y0,q,a=st[0],st[1][0],st[2][0]
+        W=pos.move(Y0,q,a,y[:pos.size],columns)
+        Q,A=lab.evaluate(q,a,y[pos.size:])
+        if columns:W,D=W
+        Z,j=ring.shared.material_jets(W,Q,A)
+        if columns:return W,Q,A,Z,j,D
+        return W,Q,A,Z,j
+    sites=[]
+    for obj in op['last_surfaces']:
+        p=src/obj['name']
+        with p.open('rb') as f:
+            if p.stat().st_size!=obj['bytes'] or hashlib.file_digest(f,'sha256').hexdigest()!=obj['sha256']:raise ValueError(p)
+        with np.load(p) as z:sites.append([z['material_six'],z['material_x_jet'],z['material_u_jet'],z['working_x'],z['working_u']])
+    metric,change=conformal.select_and_save(metric,sites,op,src,out)
+    report["clock_change"]=change
+    emit("clock_change",dict(initial=change["initial"],selected=change["selected"],changed=change["changed"],definition=change["selected_definition"],
+          conformal_rate_error=change["conformal_rate_error"],gauss_direction_error=change["gauss_direction_error"],
+          hard_open_P_error=change["hard_open_P_error"],hard_open_lapse_error=change["hard_open_lapse_error"]))
+    save()
+    # The mixed physical area rows and the free angular field are new even when the selected clock stays fixed.
+    # Neither the current cap pose nor an arbitrary interior coordinate change is inserted into the physical form.
+    # The material angles of both physical hard circles are the original saved angles in each form's lifts.
+    fitting=[forms.BoundaryForms(st,41+4*i,73+8*i,9,8,4) for i,st in enumerate(sites)]
+    checking=[forms.BoundaryForms(st,57+8*i,101+8*i,13,12,4) for i,st in enumerate(sites)]
+    t,w=np.polynomial.legendre.leggauss(10)
+    ends=np.unique(np.r_[np.linspace(0,1,1025),world.xh])
+    h=.5*np.diff(ends);mid=(ends[1:]+ends[:-1])/2
+    nodes=(mid[:,None]+h[:,None]*t).ravel();P,L,_,_=metric.first(nodes)
+    target_T=float(np.sum(h*((L/P).reshape(-1,10)@w)))
+    target_area=float(2*np.pi*np.sum(h*((L*P).reshape(-1,10)@w)))
+    capacity_area=forms.CapacityArea(metric,ends,t,w)
+    if max(abs(capacity_area.T-target_T),abs(capacity_area.area-target_area))>1e-8:raise ArithmeticError("Reference measure changed")
+    chosen=[]
+    def response(form,y,tf=None):
+        blocks=[]
+        for j in range(0,len(form.mass),194):
+            ids=np.arange(j,min(j+194,len(form.mass)));st=ring.subset(form.st,ids)
+            q,a=st[1:3];W=pos.move(st[0],q[0],a[0],y[:pos.size])
+            blocks.append(np.stack([maps.compose(W[:,:,i],q,a) for i in range(3)],axis=2))
+        sol=form.solve(np.concatenate(blocks,axis=1))
+        obj=form.fit_phase_modulus(sol,target_T) if tf is None else form.report(sol,*tf)
+        obj['fixed']=form.report(sol,target_T,0.)
+        obj['finite_area']=float(sol['measure'].sum())
+        obj['area_error']=abs(obj['finite_area']/target_area-1.)
+        obj['capacity_area']=capacity_area.read(sol)
+        obj['angular_area']=mixed.read(sol)
+        return obj,sol
+    for i,form in enumerate(fitting):
+        obj,sol=response(form,c)
+        chosen.append((obj['modulus'],obj['relative_phase']))
+    def response_rows(form,y,tf):
+        obj,sol=response(form,y,tf);v,ss=form.linear(sol,*tf)
+        area=sol['measure'].sum()/target_area
+        astress=(sol['inverse']@sol['tangent'])*sol['measure'][:,None,None]/target_area
+        moment,ms=capacity_area.rows(form,sol)
+        angular_moments,angular_stresses=mixed.linear(form,sol)
+        covectors=np.concatenate((ss,astress[None],ms,angular_stresses),axis=0)
+        nresponse=len(ss)
+        J=np.zeros((len(covectors),len(c)))
+        for j in range(0,len(form.ids),64):
+            sl=slice(j,min(j+64,len(form.ids)));q=form.Q[:,sl];a=form.A[:,sl]
+            _,D=pos.move(form.st[0][:,sl],q[0],a[0],y[:pos.size],True)
+            tang=np.stack([q[i,:,None,None]*D[1]+a[i,:,None,None]*D[2] for i in (1,2)],axis=1)
+            J[:,:pos.size]+=np.einsum('knic,nicp->kp',covectors[:,sl],tang,optimize=True)
+        return [(6,v,J[:nresponse]),(7,np.array([area-1,1-area]),np.array([J[nresponse],-J[nresponse]])),
+                (8,np.r_[moment,-moment],np.concatenate((J[nresponse+1:nresponse+1+len(moment)],
+                    -J[nresponse+1:nresponse+1+len(moment)]),axis=0)),
+                (9,angular_moments,J[nresponse+1+len(moment):])],obj
+    def complete(i,st,y,form=None):
+        wk=full(st,y,True);form=fitting[i] if form is None else form
+        obj,sol=response(form,y,chosen[i])
+        wk[0]['response']=obj
+        return wk
+    report['boundary_parameters']=dict(fixed_modulus=target_T,fixed_area=target_area,relative_moduli_and_phases=chosen,
+            input_layouts=[len(g.ids) for g in fitting],held_layouts=[len(g.ids) for g in checking],
+            boundary_frequencies=[1,2,3,4],boundary_traces=17)
+    emit('boundary_parameters',report['boundary_parameters']);save()
+    def full(st,y,details=False):
+        chunks=[]
+        for j in range(0,len(st[3]),512):
+            part=ring.subset(st,np.arange(j,min(j+512,len(st[3]))))
+            W,Q,A,Z,jac=field(part,y);k,N=ring.physical.curvature(W)
+            _,(_,e,_)=maps.metric_read(Z,metric,Q[0])
+            hor=np.einsum('ni,ni->n',W[0,:,:2],N[:,:2])-r*np.sum(N[:,:2]**2,axis=1)
+            chunks.append((W,Q,A,Z,jac,k,N,e,hor))
+        W,Q,A,Z,jac,k,N,e,hor=[np.concatenate(q,axis=j) for q,j in zip(zip(*chunks),(1,1,1,1,0,0,0,0,0))]
+        hit=ring.contacts(W,N,hard,r,78);rad=np.linalg.norm(W[0],axis=1);pk=np.max(abs(k),axis=1)
+        gm=np.max(abs(e-1),axis=1);ge=np.log(e);g=max(abs(ge.ravel()));normcurve=pk.argmax();gi=gm.argmax()
+        dmove=np.linalg.norm(W[0]-st[0][0],axis=1)
+        rec=dict(gram=float(gm.max()),log_error=float(g),eigen=[float(e.min()),float(e.max())],k=float(pk.max()),
+                 gram_site=[Q[0,gi],A[0,gi]],k_site=[Q[0,normcurve],A[0,normcurve]],min_jac=float(jac.min()),
+                 horizontal=float(min(hor)),radius=float(max(rad)),balls=[float(h['depth'][0]) for h in hit],
+                 position_move=float(max(dmove)),radial_label_move=float(max(abs(Q[0]-st[1][0]))),
+                 angular_label_move=float(max(abs(A[0]-st[2][0]))),points=len(st[3]))
+        if details:return rec,(W,Q,A,Z,k,N,e,hor),hit,(abs(ge[:,0]),abs(ge[:,1]),pk,-hor,rad)
+        return rec
+    def choose(st,det,num):
+        rec,fields,hits,values=det;ids=[]
+        for v in values:ids+=list(ring.diverse(v,fields[0],num));ids+=list(np.argsort(v)[-30:])
+        for h in hits:
+            for nm in ('i','j'):
+                v=h[nm]%h['base'];ids+=list(v[v<len(st[3])])
+        return np.unique(ids).astype(int)
+    def zero(J):
+        return np.pad(J,((0,0),(0,lab.size)))
+    def rows(st,y):
+        W,Q,A,Z,j,D=field(st,y,True);q,a=st[1][0],st[2][0]
+        # W and its shape columns are already differentiated in the old material (q,a) coordinates.
+        # The base-coordinate Jacobian in gram_rows is consequently the identity.
+        base_q=np.zeros_like(Q);base_a=np.zeros_like(A)
+        base_q[0]=q;base_q[1]=1.;base_a[0]=a;base_a[2]=1.
+        der=ring.physical.gram_rows(Z,metric,Q,A,base_q,base_a,D,lab.design(q,a,0),lab.design(q,a,1))
+        k,N,dk,dn=ring.physical.curvature(W,D);res=[]
+        for value,slopes in der:
+            for sign in (-1,1):res.append((0,sign*value,sign*slopes))
+        for i in (0,1):
+            for sg in (-1,1):res.append((1,sg*r*k[:,i]-1,zero(sg*r*dk[:,i])))
+        h=np.sum(W[0,:,:2]*N[:,:2],axis=1)-r*np.sum(N[:,:2]**2,axis=1)
+        slope=np.einsum('ni,nij->nj',N[:,:2],D[0,:,:2])+np.einsum('ni,nij->nj',W[0,:,:2]-2*r*N[:,:2],dn[:,:2])
+        z=np.linalg.norm(W[0],axis=1)
+        res.extend(((4,-h/r,zero(-slope/r)),(5,z/r-5,zero(np.einsum('ni,nij->nj',W[0],D[0])/z[:,None]/r))))
+        return res
+    def contacts(st,y,det):
+        out=[]
+        for hnum,hs in enumerate(det[2]):
+            allids=np.unique(np.r_[hs['i']%hs['base'],hs['j']%hs['base']])
+            ids=allids[allids<len(st[3])]
+            if len(ids)==0:continue
+            sub=ring.subset(st,ids);W,D=pos.move(sub[0],sub[1][0],sub[2][0],y[:pos.size],True);_,_,_,dn=ring.physical.curvature(W,D)
+            h=dict(hs)
+            for nm in ('i','j'):
+                i=hs[nm]%hs['base'];loc=np.searchsorted(ids,i)
+                h[nm]=np.where(i<len(st[3]),loc,len(ids))+(hs[nm]>=hs['base'])*(len(ids)+1)
+            h['base']=len(ids)+1
+            out.append((2+hnum,h['depth']/r,zero(ring.hit_columns(h,D,dn,r)/r)))
+        return out
+    def components(read):
+        return np.maximum(0.,np.array([max(v['log_error'] for v in read),r*max(v['k'] for v in read)-1,
+            max(v['balls'][0] for v in read)/r,max(v['balls'][1] for v in read)/r,
+            -min(v['horizontal'] for v in read)/r,max(v['radius'] for v in read)/r-5]))
+    base=[complete(i,st,c) for i,st in enumerate(sites)];initial=[v[0] for v in base]
+    report['initial']=initial;emit('initial',initial);save()
+    baseline_response=[initial[i]['response'] for i in range(2)]
+    def all_components(read,extra=None):
+        if extra is None:
+            extra=[v.get('response',b) for v,b in zip(read,baseline_response)]
+        return np.r_[components(read),max(0.,max(v['excess'] for v in extra)),max(v['area_error'] for v in extra),
+                 max(v['capacity_area']['moment_max'] for v in extra),
+                 max(v['angular_area']['largest_amplitude'] for v in extra)]
+    den=np.maximum(all_components(initial),[.12,.16,.045,.014,.04,.02,.015,.012,.004,.012])
+    rng=np.random.default_rng(197514)
+    # Distinct geometric families share one dimensionless objective. The original true quantities
+    # are also absolute acceptance guards, including physical geometry, labels and the metric.
+    def grade(read):
+        v=all_components(read)/den
+        head=v.max();return float(head+np.log(np.sum(np.exp(4.5*(v-head))))/4.5+.055*v.sum())
+    score=grade(initial)
+    max0=np.zeros(pos.size);labscale=np.zeros(lab.size)
+    for st,det in zip(sites,base):
+        ids=np.unique(np.r_[choose(st,det,105),rng.choice(len(st[3]),2000,False)])
+        for j in range(0,len(ids),110):
+            ii=ids[j:j+110];q=st[1][0,ii];a=st[2][0,ii]
+            _,D=pos.move(st[0][:,ii],q,a,c[:pos.size],True)
+            H=cov.acceleration(D,metric,q);max0=np.maximum(max0,np.linalg.norm(H,axis=2).max(axis=(0,1)))
+            rb,ab=lab.design(q,a,0),lab.design(q,a,1)
+            labscale=np.maximum(labscale,np.r_[np.max(abs(rb[1:3]),axis=(0,1)),np.max(abs(ab[1:3]),axis=(0,1))])
+    scale=np.r_[np.minimum(.003,.42/np.maximum(max0,1.)),np.minimum(.006,.024/np.maximum(labscale,1.))]
+    # Derivative audit at active points uses a single nonzero variation in all five field groups.
+    checks=ring.subset(sites[0],np.linspace(180,len(sites[0][3])-210,151,dtype=int))
+    y=np.cos(np.arange(len(c))*.681+.27)*scale;eps=2e-5
+    rw=rows(checks,c);wp,qp,ap,zp,_=field(checks,c+eps*y);wm,qm,am,zm,_=field(checks,c-eps*y)
+    ep=maps.metric_read(zp,metric,qp[0])[1][1];em=maps.metric_read(zm,metric,qm[0])[1][1]
+    fd=(np.log(ep)-np.log(em))/(2*eps)
+    diag=dict(actual_log_eigen_change=float(abs(fd).max()),log_eigen_error=float(max(abs(fd[:,0]-rw[1][2]@y).max(),
+         abs(fd[:,1]-rw[3][2]@y).max())),physical_position_change=float(abs((wp[0]-wm[0])/(2*eps)).max()),
+         radial_label_change=float(abs((qp[0]-qm[0])/(2*eps)).max()),angular_label_change=float(abs((ap[0]-am[0])/(2*eps)).max()))
+    report['derivative']=diag;emit('derivative',diag);save()
+    # Audit the true spatial derivative of the entire matrix extremum and of area on one nonzero direction.
+    base_rows,_=response_rows(fitting[0],c,chosen[0])
+    plus,ps=response(fitting[0],c+eps*y,chosen[0]);minus,ms=response(fitting[0],c-eps*y,chosen[0])
+    baseD=response(fitting[0],c,chosen[0])[1]
+    low,vl,high,vh=fitting[0].extremes(baseD,*chosen[0])
+    vectors=np.c_[vl[:,-4:],vh[:,:4]]
+    dlow=(ps['low']-ms['low'])/(2*eps);dhigh=(ps['high']-ms['high'])/(2*eps)
+    direct=np.r_[[a@dlow@a for a in vl[:,-4:].T],[-a@dhigh@a/e**2 for a,e in zip(vh[:,:4].T,high[:4])]]
+    # The linear() routine stores the four greatest dual then the four least primal rays.
+    ratio,angles,S,f=fitting[0].strongest_rotation(baseD)
+    g=S@f
+    direct=np.r_[direct,(f@dlow@f-ratio*(g@dhigh@g))/(2*np.sqrt(ratio))]
+    audit=dict(response_error=float(abs(direct-base_rows[0][2]@y).max()),
+          response_change=float(abs(direct).max()),area_derivative_error=float(abs((plus['finite_area']-minus['finite_area'])/(2*eps*target_area)-base_rows[1][2][0]@y)))
+    moment_delta=(np.asarray(plus['capacity_area']['moment_residual'])-np.asarray(minus['capacity_area']['moment_residual']))/(2*eps)
+    audit['capacitary_moment_derivative_error']=float(abs(moment_delta-base_rows[2][2][:len(moment_delta)]@y).max())
+    audit['capacitary_moment_change']=float(abs(moment_delta).max())
+    angular_delta=(np.asarray(plus['angular_area']['mixed_amplitudes']).ravel()-np.asarray(minus['angular_area']['mixed_amplitudes']).ravel())/(2*eps)
+    audit['mixed_area_derivative_error']=float(abs(angular_delta-base_rows[3][2]@y).max())
+    audit['mixed_area_direction_change']=float(abs(angular_delta).max())
+    emit('response_derivative',audit);report['response_derivative']=audit;save()
+    extra=[np.array([],int) for _ in sites];trust=.78;stale=0;seen=set()
+    for step in range(op['continued_steps']):
+        cells=[];work=[]
+        for i,(st,v) in enumerate(zip(sites,base)):
+            ix=np.unique(np.r_[choose(st,v,70),extra[i]])
+            cells.append(ix)
+            for ix0 in np.array_split(ix,max(1,int(np.ceil(len(ix)/170)))):
+                work.extend(rows(ring.subset(st,ix0),c))
+            work.extend(contacts(st,c,v))
+        group_reads=[]
+        for form,tf in zip(fitting,chosen):
+            rs,obj=response_rows(form,c,tf);work.extend(rs);group_reads.append(obj)
+        measured=all_components([v[0] for v in base],group_reads);relative=measured/den
+        prob=np.exp(4.5*(relative-relative.max()));weights=(prob/prob.sum()+.055)/den
+        weights[4:6]=np.maximum(weights[4:6],[5.,9.])
+        dx,ep=ring.physical.linear_step(work,trust*scale,weights,80)
+        h=hashlib.sha256(c.tobytes()+dx.tobytes()).hexdigest()
+        if h in seen:break
+        seen.add(h)
+        props=[]
+        probe=[ring.subset(st,np.unique(np.r_[ids,rng.choice(len(st[3]),330,False)])) for st,ids in zip(sites,cells)]
+        for amp in (1.,.5,.25,.10,.04,.016):
+            y=c+amp*dx;bound=lab.global_bound(y[pos.size:])
+            if bound>=.94:
+                props.append(dict(amplitude=amp,gate='global coordinate derivative norm',value=bound));continue
+            reps=[full(st,y) for st in probe];props.append(dict(amplitude=amp,probe=grade(reps),chart_bound=bound))
+        valid=sorted([v for v in props if 'probe' in v],key=lambda v:v['probe'])[:2]
+        oldscore=score;accept=None;trials=[];bad=[list() for _ in sites]
+        for v in valid:
+            amp=v['amplitude'];y=c+amp*dx;actual=[complete(i,st,y) for i,st in enumerate(sites)];R=[v[0] for v in actual]
+            raw=all_components(R);cost=grade(R)
+            # Each of the originally failed readings may move by at most 2.5 percent of its
+            # previous absolute excess. Preserve the entire radius and horizontal margin gates.
+            rejected=[]
+            for i,key in enumerate(('metric','physical_curvature','inward_ball','outward_ball')):
+                if raw[i]>den[i]*1.025:rejected.append(key)
+            if raw[6]>den[6]*1.06:rejected.append('multimode_rim_energy')
+            if raw[7]>den[7]*1.06:rejected.append('physical_area')
+            if raw[8]>den[8]*1.06:rejected.append('physical_capacity_area_moments')
+            if raw[9]>den[9]*1.06:rejected.append('angular_capacity_area_moments')
+            if min(v['horizontal'] for v in R)<0:rejected.append('horizontal_support')
+            if max(v['radius'] for v in R)>5*r:rejected.append('diameter_radius')
+            if cost>=score-3e-7:rejected.append('joint_merit')
+            trials.append(dict(amplitude=amp,read=R,score=cost,rejected_by=rejected))
+            for j,(st,d) in enumerate(zip(sites,actual)):bad[j].extend(choose(st,d,53))
+            if not rejected:
+                c=y;base=actual;score=cost;accept=amp
+                trust=min(2.5,trust*(1.26 if amp>=.5 else .85 if amp<=.1 else 1.))
+                break
+        for i in range(len(sites)):
+            arr=np.unique(np.r_[extra[i],np.asarray(bad[i],int)]);extra[i]=arr if len(arr)<1140 else rng.choice(arr,1140,False)
+        if accept is None:stale+=1;trust*=.51
+        else:stale=0
+        item=dict(index=step,id=h,old=oldscore,new=score,accepted=accept,trust=trust,epigraph=ep.tolist(),probe=props,full=trials)
+        report['batches'].append(item)
+        emit('batch',dict(index=step,accepted=accept,trust=trust,score=score,actual=[v[0] for v in base],
+             rejected=[z['rejected_by'] for z in trials],physical_range=float(np.max(abs(c[:pos.size]))),
+             material_range=float(np.max(abs(c[pos.size:])))))
+        if accept is not None:
+            report['checkpoint']=write('accepted-multimode-polar-physical-position-and-material-labels.npz',coef=c,step=step,objective=score)
+        save()
+        if stale>=4 or trust<.002:break
+    report['definition']=write('complete-world-on-the-polar-capacity-area-metric.npz',coef=c,spatial_knots=pos.knots,
+        label_knots=lab.knots,label_modes=op['new_label_modes'],spatial_modes=op['actual_mode_count'],
+        parent_files=[v['name'] for v in op['last_surfaces']],parent_hashes=[v['sha256'] for v in op['last_surfaces']],
+        old_clock_sha256=op['clock']['sha256'],clock_sha256=change['selected_definition']['sha256'],gate_height=[.5005,.516])
+    for i,(st,det) in enumerate(zip(sites,base)):
+        info,data,*_=det;W,Q,A,Z,ks,N,e,H=data
+        outW=np.stack([maps.compose(W[:,:,j],st[1],st[2]) for j in range(3)],axis=2)
+        fq=maps.compose(Q,st[1],st[2]);fa=maps.compose(A,st[1],st[2])
+        info=dict(info)
+        obj,sol=response(checking[i],c,chosen[i]);info['held_boundary_response']=obj
+        info['held_phase_refit']=checking[i].fit_phase_modulus(sol,target_T)
+        info['response_matrices']=write('mixed-physical-capacity-areas-and-two-rim-matrices-'+str(i)+'.npz',upper=sol['high'],lower=sol['low'],
+            fixed_reference=checking[i].reference(target_T,0.),fitted_reference=checking[i].reference(*chosen[i]),
+            actual_area=obj['finite_area'],target_area=target_area,terminal_angles=chosen[i],target_modulus=target_T,
+            working_indices=checking[i].ids,physical_weights=sol['measure'],capacity_trial=sol['capacity_trial'],
+            free_degree_one_angle=sol['angle'],free_angle_energy=sol['angle_energy'],actual_mixed_amplitudes=obj['angular_area']['mixed_amplitudes'],
+            reference_levels=capacity_area.f,reference_weights=capacity_area.mass)
+        newst=[Z,fq,fa,st[3],st[4]]
+        # The material nodes moved. Recompute transport integrals from their new labels at both full mesh scales.
+        g=net.Net(newst,metric,r,(40,52)[i],(65,97)[i]);fr,tr,*_=g.metrics(g.work)
+        info['frame_max']=float(fr.max());info['triple_max']=float(tr.max())
+        info['object']=write('conformal-polar-capacity-shape-and-registered-labels-'+str(i)+'.npz',material_six=Z,
+            working_six=outW,working_x=st[3],working_u=st[4],material_x_jet=fq,material_u_jet=fa,actual_normal=N,
+            principal_curvatures=ks,metric_eigenvalues=e,horizontal=H,definition=report['definition']['sha256'])
+        report['held'].append(info);emit('held',info);save()
+    emit('complete',dict(held=report['held'],definition=report['definition'],inner_ns=report['inner_ns']))
+
+if __name__=='__main__':main()
