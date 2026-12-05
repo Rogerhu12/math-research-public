@@ -1,0 +1,8 @@
+{
+  "source_commit": "fba673b50785545de0dc921309a3d25ca914e556",
+  "retained_current_manifest": "results/runs/47494052375/extension-1-contact-H060-soft-sync-return90-mapped-polar-release-real-641-field-readback/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1793,
+  "tracked_directory_before_bytes": 199344672,
+  "registry_sha256": "014f086388601a5d0693c523f08d4185ec163b01051cdee0e0d741269355bea0"
+}
