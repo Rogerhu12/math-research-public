@@ -296,3 +296,12 @@ R36 all-depth首邻收缩把层数指数枚举改为O_d(ph)未知，但h=1的指
 R37在同一已核Lean定量余量27/2−13上证明base2非Wieferich下密度≥1/54及倍8窗供给。真原finite-support矩阵桥仍缺；只在split一半p照搬Bachmann原rank估计，下界减半而13的全分母费用不变，不能声称正盈余。若日后给两行共分母矩阵或全素桥，须重新付该项。
 
 R38对原fixed old函数的coarse首邻值已给∀大split p的unit能量，较仅高层μ=0具体；但未并tame与已合并principal θ的对象不同。实际第一principal增广恒零，额外插父权会成为顶点值乘积，不是同一原局部test的toric周期。
+
+
+## R39 与全素固定级数的准确缺口
+
+R39的中央Cauchy残数为πH/[a_i²(b_j−a_i)] modπ⁵，H是unit倍原c_p；bad时该中央阵全消。但A(U)=a_i、U^p=b_j、moving coincidence和无穷处是同一global residue的真实端点，均须支付后才能谈固定矩阵的rank/height。Cartier将pole order降到小常数不自动降低full bilinear jet rank，原reciprocal weighted Gram也非正定。
+
+[全素Φ₃来源](notes/all-prime-fixed-third-digit-source-closure.md)已关掉原fixed-series判据的惰p算术缺口：a091 R4检测两c_p，母R1082/R1087与4ec5 R3对same weight p给通常Sel_p维数界。所缺的是同一Φ₃的无限系数非零；不是未付的inert comparison。R37的base2密度仍无此原矩阵桥；ordinary Jπ方法仍限split。
+
+共同polygon support的计数不能单独给严格rank亏：A非空、U为互异商类平移时，内区连同所有边沿误差支撑包含A+U，而任取x∈A即有|U|个不同x+U节点。每shift仅一行、将边沿看作任意rank项的策略需真正weighted cancellation或每shift多jets才能再推进。

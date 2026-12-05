@@ -32,14 +32,10 @@
 
 全部完整证明见[结果目录](results.md)，准确剩余命题见[open](open.md)与[GAPS](GAPS.md)。已登记结论直接引用，以下保留当前接口。
 
-- R1–R23：原usual Fitting、完整Robert/CLS标记、两行固定旧向量及full angular输入已对齐；原读数跨p浅度仍缺。R24原Sczech functional的其他cusp单位不能替代原两端全和；R25/R26已付真同minor的Fuchs/HP分母。
-- R27/R29及补篇：原两negative moments完整三槽及fixed germs精确到modπ⁴，保唯一共振、B_n分母及完整composition；三槽不分别继承总和深度。R28及补篇：所有split辅助raw(W)=Fitt⁰(Y_A)，通常余秩及有限Fitting因子保留，aux商只有regular时消失。
-- R30/R31及补篇：原pure首二次读数降第一étale层，固定f,G₁,G₂、全p加法carry与无frame全迹准确；CW(a)=(p−1)∫ℓ²dμ_f/2整等式，CLS首位是同一读数，higher moments不丢。
-- R32及环类谱补篇：实际二维ρ_g的product push F精确读原ν⁻；primitive Mellin值保完整Gauss、H_j、central L/Ω。已刊Lapid–Rallis给central谱非负，孤立wild phase的最小分母另已算，不能丢phase或推完整式无相消。
-- R32[全阶整桥与已刊μ](results/R32-supplement-integral-anticyclotomic-regulator-and-published-mu-zero.md)：F=unit×原Robert反圆分特化；通常余秩δ给ord_T F≥2+δ，有限时恰2。Hsieh已刊ThA经全部local epsilon/Gauss/old period比较给μ(F)=0；无跨p λ≤3供给。
-- R33：全三槽σ卷积、完整Fay积分端点及两个primitive族全角det已证。固定Taylor阵含原Hankel阶乘；母题正Gram虽含真CLS h_p，尚无失败p迫同一全矩阵Smith亏量的桥。
-- R34及三补篇：原F autocorrelation有真整正循环阵，指定T⁴读CW²；去Laplacian后的primitive central traces给正整数t_j及特定α处完整级数。原real-cyclotomic整范数N_j去p部≡1 modp^(j−1)，高层估值λ；N₂浅度≤3等价λ≤3。旧421b R62已付λ偶和此时usual整个p主部零，不重做；一般正谱/高层unit仍不付首二次NV。
-- R35及[小池补篇](results/R35-supplement-a-small-common-multiple-on-most-prime-windows.md)：同窗一个固定非零rational det，full/partial angular minors及邻jets都保真native；多数p可同用近等长labels，log L=O(log P loglog P)且共同除子阶最优。Vande/Schur有限分母与O端二次高度均付，原p⁴不重复算；所有max-population/factorial条件保留。
+- R1–R31及补篇：通常Fitting、完整Robert/CLS标记、全角矩阵、fixed germs与第一étale层二次矩已整对齐。原CLS首位与pure CW是同一读数，不计两份独立约束；已付proof、分母和共振见结果索引。
+- R32及补篇：原product-push F为Robert反圆分特化的整unit倍，通常余秩δ给ord F≥2+δ；完整Gauss/old period比较后已刊Hsieh给μ=0。缺无穷p的原二次系数非零或λ≤3。
+- R33–R35及补篇：全三槽σ卷积与角det、真实positive integral spectra与norm、共同全局elliptic det及多数p最优阶小共同乘数均已付。N₂浅度≤3⇔λ≤3，λ偶及此时usual零是旧421b R62；全高层unit/正性不控指定首位。所有native整除、极点、分母及height不重复计费。
+
 - [R36](results/R36-fixed-definite-form-and-integer-potentials-for-the-original-series.md)：同一个固定definite整数Φ产生每层Θ_j，ordinary θ与原F有fixed rational square的完整autocorrelation等式。真整数循环势Y_j的child energy就是t_j/b_d²，其mean modp^(j−1)读原s=[T²]θ的全部数字。未证跨p s非零。
 
 - R36[共同反射与首邻jets补篇](results/R36-supplement-common-reflection-and-native-first-neighbor-jets.md)：两行Θ_j有同一整群环reflection，原central整范数为真平方、child energy为偶整数。原s modp仅用固定old states的norm-p首邻插值P_c的一二阶导数；primary adjoint对给实际backtracking零点和完整角权。非零仍待证，λ偶沿用旧R62。
@@ -50,14 +46,18 @@
 
 - [R38](results/R38-unit-first-neighbor-energies-of-both-original-old-projections.md)：固定Φ±四类与完整旧W表自足核；真首邻平方和E_d(p)=(p+1)c_d+O(√p)，两非整数均值1262080/9453、1044480/2701给每个大split p的E_d为p-unit。coset theta/Deligne保全部det cells；此数尚未作原principal合并，不等于CW²。
 
-当前主攻同一全局整矩阵的新增行格指数及固定旧Φ的真加权角和。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
+- [R39](results/R39-reciprocal-completion-and-the-original-scalar-cauchy-term.md)：原c_p的完整ordinary scalar出现在真Frobenius差商的中央残数，系数为full-rank Cauchy阵；reciprocal completion保四位、所有log槽和实际old值。新评价端点、moving coincidence极点尚未付成一个跨p固定矩阵，未给rank亏。
+
+- [全素来源核对](notes/all-prime-fixed-third-digit-source-closure.md)：a091 R3/R4的同一固定Φ₃已在所有大p检测两原c_p的第四整除；母R1082/R1087及4ec5 R3/R2给惰p的same weight-p usual Selmer比较。因此Φ₃的跨p非零足以完成目标，不再缺惰p算术接口。ordinary Jπ与CM模型仍只在split p使用。
+
+当前主攻上述真实差商的新端点和同一CM整格的指定middle period浅度。母R37已付MW反对称高度；所缺仍是原全通常Selmer余商/原读数的跨p非消失。
 
 ## 实际同步与规则
 
-两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
+两库03:48:59 UTC再次depth1/tree:0/sparse克隆并真实pull成功；公根、题面、私根规则blob未变。之后终端再次离线，04:50、04:55、05:10、05:24及05:32、05:44、05:56、06:18、06:41、07:12重试仍502，真实双库pull待环境恢复继续；API读取不记作pull，以新HEAD的expected-SHA CAS保存。旧未推R7 recovery不重推。
 
-- public_read_commit: de9835e304b541554d8b51a51a0aca0935e3c899
-- private_read_commit: 58ac777cd0779a46e3685ede9930ac7f312de322
+- public_read_commit: 883e6e52bec2ca6e286f71ba1a3c1ef539508b9b
+- private_read_commit: 2d9516cfeed922cee6b01486bf4a583da87fca58
 - 最近真实pull private: 9aaa48e3e9ed51362bb1fd9d2a45765518131349
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

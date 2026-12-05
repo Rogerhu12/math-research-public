@@ -387,3 +387,12 @@ R36两补篇b34bed312d5e903b3676473eaefae35a737b5086和1a0f657bcfd5228ede69a99b8
 root完整审3d2021eca6ed8423d6a9ddccaae565922db90e7f，独立运行其中精确有限代码：192 dyadic units四orbit各48，T3/T5/w、两Φprimary action、138/296完整W、root零、−22及四行6/−6/−6/6/零列全吻合。固定表以所有norm3、5、137、219的整quaternion和八单位轨道穷尽，非研究素数抽样。另逐项核coset theta每cusp常项、norm-one CRT等距、Γ1 fixed-level展开、specified-det PSL-product Schur与noninteger mean⇒p-unit。
 
 根亲读Martin作者稿§2.2 conductor定义（AMS核已刊373(2020)4523–4559）、Scheithauer原文Introduction/Prop4.3及Deligne Weil I原刊Th8.2，未用未刊黑箱。保粗energy和原principal s区别。R37 0a07012298564f8708f1ba88e992facbb7a0cade已报#85 7433602328、#84 7433602550、#86 7433602719。
+
+
+## 2026-12-05 07:12–07:19 UTC：R39、全素来源与CM有限核验
+
+root完整读lit ab333bfbc4c8be44dabe3891191e1e19c6b3b302，核reciprocal completion中央项/shifted四位、B_n极项、log高位只出现一次、实际Lπ/Jπ、μ₄投影与Cauchy modπ⁵。显式将Gram称为weighted bilinear，未断言正定；新端点未支付部分继续标开。
+
+root全读a091 R3/R4、母R1082/R1087及4ec5 R3/R2，记录同一fixed Φ₃对所有大p的usual有限性入口；惰p weight-p界已登记，直接引用不重做。global增量公18份H与私19份H，私最新2d9516cfeed922cee6b01486bf4a583da87fca58：834 R179是E:y²=x³+39x的moving wild weight2 donor，未给本题固定导子weight2p period或Φ₃ NV；route REPORT未变。07:12执行端仍502，真实pull未恢复，API读取不记pull。
+
+另root在V8独立执行待R40的完整固定秩码，137两维数[1,1]、219[3,1]；将Weff分别乘138/74后整数检查A5+2、A13−6，四项maxError全0。这验证固定old eigenspace，未给研究p非零数值证据。R38 2fa27d0ce40620553cf318b3dd047c84efe0d259已报#85 7433693181、#86 7433693365。

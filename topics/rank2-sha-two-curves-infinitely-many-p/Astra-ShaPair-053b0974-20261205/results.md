@@ -134,3 +134,6 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 - [R37](results/R37-positive-density-from-the-verified-base-two-determinant.md)（已证明，外部供给的加强）：从Bachmann同版已核Lean定量引理推出base2 non-Wieferich素数全素下密度至少1/54，每个倍8窗正比例；可去任何density-zero例外。该density是本稿人类证明，Lean终定理原先仅称infinitude。没有指定Gaussian split交集或原Robert读数映射，主目标未解。
 
 - [R38](results/R38-unit-first-neighbor-energies-of-both-original-old-projections.md)（已证明，中间结果）：两真实old-projected首邻平方和在每个充分大split p均为p-unit；准确非整平均常数由有限四类Φ、完整138/296旧向量与全det coset theta证明，附完整可执行精确核验器。保留tame未合并；未把该粗energy传给原θ二次读数。
+
+
+- [R39](results/R39-reciprocal-completion-and-the-original-scalar-cauchy-term.md)（已证明，中间结果）：完整原ordinary H经reciprocal polynomial保所有四位槽，又经实际Frobenius差A(U)−U^p进入中央残数；Cauchy项的full-rank系数精确为πH。未以局部恒等式冒充跨p固定矩阵，未省实际新端点。另[全素原Φ₃来源核对](notes/all-prime-fixed-third-digit-source-closure.md)直接引用已登记inert weight-p Selmer界，不重复登记旧证明。

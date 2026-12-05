@@ -254,3 +254,6 @@ R36 全深transfer已把原s任意精度交给首p+1 generators和I−K单位逆
 R37给真实全素正密度供给并可避小池exception，但仍缺它与原读数的等式。不得由全素正密度推split交集。底2的cyclotomic生成性与反圆分dyadic Artin=1分清；研究可移植的是Bachmann完整partial-fraction/short-support rank恒等式，而非终结论套名。
 
 R38真正coarse首邻energy的unit是跨p已付约束。若用父值再加权child以造增广unit，会改变单一原π₁,p的toric period（原trivial toric functional在所有test上恒零）；须证明保原读数的桥，不能靠额外父权直接命名为原s。
+
+
+R39已把同一个原H接入full-rank中央Cauchy项。下一步须支付两个真实pushforward的新评价端点并取得一个跨p固定的非零矩阵；moving local Toeplitz本身不足。全素固定Φ₃的usual算术入口已按来源笔记付清，所缺仍是其无限非零。
