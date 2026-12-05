@@ -432,3 +432,5 @@
 - [同一真实g与同一物像上的16图后常数](notes/2026-12-05-47508949820-three-post-chart-constant-steps-improve-one-fixed-actual-tensor-without-changing-any-physical-image.md)三步将.371004降到.362663，新held.365279；0新PDE/213新目标查询。必须保post_chart_final中的非零材料常数，不能重置原标签。
 
 - [旧第16号二次模型的实际拒绝原因](notes/2026-12-05-47509505410-the-retained-rejection-is-a-metric-primal-residual-after-the-original-iteration-limit.md)是原metric primal1.945e−7，非raw负dual；只读保留文本，零新科学。另[475080原生求解超时](notes/2026-12-05-47508043822-the-pending-native-solve-does-not-return-and-the-last-checked-direction-is-preserved-for-actual-physical-trials.md)没有完成新QP或物步，500文件均保；接续原已验方向的首次真实物理门。
+
+- [475112 原显式球两侧混领十四真峰邻域](results/R939-correlated-cap-and-body-jets-certify-fourteen-positive-volume-neighborhoods-in-the-two-moving-spindle-transition-belts.md)。全部十四个时空盒在半宽 .0004 下严证主曲率绝对值 <1.328156，两侧实测最大处扩至 .001 后分别 <1.357819、1.355713。
