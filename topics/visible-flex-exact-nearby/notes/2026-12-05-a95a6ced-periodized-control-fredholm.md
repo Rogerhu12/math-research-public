@@ -41,7 +41,7 @@ There is a constant $C$ independent of $s$, and constants $C_s$, such that
 $$
  \|Tg\|_{H^s}\le C r^{s-1/2}\|g\|_{H^s}+C_s\|g\|_{H^{s-1}}.                 \tag{1}
 $$
-One can use the norm $(\|g\|_2^2+\|\partial_t^s g\|_2^2)^{1/2}$; all lower derivatives are absorbed into the second term. In the top derivative of a branch, the only term containing $g^{(s)}$ is $w(\sigma')^s(g^{(s)}\circ\sigma)$. Changing variables on that branch gives
+Use the standard Fourier norm with weight $(1+4\pi^2n^2)^s$. Its top-derivative term has coefficient one; all remaining derivatives, with their grade-dependent constants, are absorbed into the second term. In the top derivative of a branch, the only term containing $g^{(s)}$ is $w(\sigma')^s(g^{(s)}\circ\sigma)$. Changing variables on that branch gives
 $$
  \int |w|^2|\sigma'|^{2s}|g^{(s)}(\sigma(t))|^2dt
  \le \|w\|_\infty^2r^{2s-1}\|g^{(s)}\|_2^2.
@@ -63,7 +63,7 @@ If all coefficients are smooth and $K$ has a fixed positive Sobolev gain at ever
 
 ## Parameters, symmetry and the actual outstanding hypotheses
 
-On a parameter neighborhood with the same compact windows, the same finite number of branch pieces, a common $r<1$, and bounded required coefficient norms, the high inverse at a fixed baseline can be chosen uniformly. The pullback part need only vary strongly on the baseline Sobolev space; translations are not being claimed norm-continuous there. Smooth dependence on a fixed finite Fourier input gives norm continuity of the high-to-finite and finite-to-high blocks, using the smooth adjoint of each localized branch for the former. The uniformly convergent high-block Neumann series then gives continuity of the finite Schur matrix. Consequently an already invertible finite bordering remains invertible on such a neighborhood. This observation does not select that bordering or bound the nonlinear image radius.
+On a parameter neighborhood with the same compact windows, the same finite number of branch pieces, a common $r<1$, and bounded required coefficient norms, the high inverse at a fixed baseline can be chosen uniformly. Any added compact remainder is assumed norm-continuous at that baseline, with the analogous continuity on the finitely many smooth columns and adjoint columns used below. The pullback part need only vary strongly on the baseline Sobolev space; translations are not being claimed norm-continuous there. Smooth dependence on a fixed finite Fourier input gives norm continuity of the high-to-finite and finite-to-high blocks, using the smooth adjoint of each localized branch for the former. The uniformly convergent high-block Neumann series then gives continuity of the finite Schur matrix. Consequently an already invertible finite bordering remains invertible on such a neighborhood. This observation does not select that bordering or bound the nonlinear image radius.
 
 A reflection constraint may reduce the two formal wing equations to one independent real equation. Applying this note on that real subspace requires proving that the actual normalized operator preserves its real structure. For a normalized constraint such as $g(t)=\pm\overline{g(-t)}$, Fourier projections commute with it, so the same proof restricts to that subspace. One cannot discard a second equation before proving its exact reflection identity, including transport weights and phases.
 
