@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+2026-12-05 21:45 UTC，[475719 真无相移闭带及两向补件排除](results/R939-a-periodic-ruled-band-has-large-unmarked-diameter-motion-and-its-compact-endpoint-excludes-every-thick-closed-completion.md)：两真端D初≤1.163516、末≥2.038845，在任刚配下均移>.437665。475725对任闭实心两向分别迫r≥.1870279/.1902995，同一原带单点迫r≤.1621353；停该紧端所有闭返回，下一真实输入须先过双内球及焦点。Bour负翼的真直母线已另启动。
+
 2026-12-05 21:32 UTC，[475687 双整负翼帽](results/R939-two-complete-helicoidal-polar-disks-carry-the-same-sign-changing-metric-throughout-the-motion-and-pass-the-directed-normal-ball-tests.md)。两个真硬件的每一点已共用同一非恒K度量且全时过.723两序，包括负翼；新初D0<7.221842998、终两极及未标幅已证。四整接体中最好五网g .229055、κ7.0663、初κ4.0148、球+.041928，自由桥仍缺。另在固定弧长无相移的实际恒挠率带上找到实幅，闭返回件正在检验。
 
 2026-12-05 20:55 UTC，[475677 真变初体](results/R939-moving-the-true-initial-spindle-at-its-observed-focal-points-changes-the-induced-metric-and-preserves-the-strict-diameter-and-both-displacements.md)。两轮共42个峰试、8次全接触，首真实初体κ1.624966→1.572623，新的实际I0得到五布局e=.200256154、κ2.639992与r=.71875球+.031231924。受控初点动<.000197596566266，D0<7.179842998；δE>.060078501、δmat>2.377。完整连接面仍欠全度量/曲率/法管。下一换同一真非恒K的Bour全盘，让真负K翼进入共同g开部件。
