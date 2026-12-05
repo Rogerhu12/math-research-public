@@ -1,0 +1,19 @@
+{
+  "schema": "q151-measured-60-chord-with-24-original-material-columns-v2",
+  "measured_parent_request": [
+    "parameters/fold_a60_actual_signed_chord_in_24_materials_4f20805d.json",
+    "67d7ef50ba1e0df0fe60079252155b6f4df2ca7cfa2a401dc3d6b2e04793e48f"
+  ],
+  "registered_original_field": "8803f68c37442c9a7d62c360db96e98c1fe3f580f1140de02a17f73c146ded8d",
+  "original_coordinate_sizes": [
+    3720,
+    3721,
+    3744,
+    3745
+  ],
+  "all_new_work_uses_the_original_field": true,
+  "source_sha256": {
+    "scripts/fold_a60_preserve_actual_chord_frame_4f20805d.py": "f5b50b7d888b24fcd688e5be4e891e4149fa5ad23c62aa847268df1d861436e1",
+    "scripts/fold_a60_exact_field_common_material_work_4f20805d.py": "5dd4169e81866cf52cbf883ca1905d274a726b8350d79058dff4dfa28704d5de"
+  }
+}
