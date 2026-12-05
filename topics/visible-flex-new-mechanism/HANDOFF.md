@@ -4,8 +4,8 @@
 
 ## 同步、授权与恢复
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 01:54:15 UTC / 9360154ef5951acd007d64f130d43685e709f21e**。
-私库最近实际终端 pull 为 **2026-12-05 01:54:14 UTC / a4c11ce87e3008ec667a676ea2e9cce943a519b0**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 02:19:26 UTC / 41fdf7bacf35f820e47675feb14cf0377da501bc**。
+私库最近实际终端 pull 为 **2026-12-05 02:19:25 UTC / dba31edb14bb5424c85257610602bd87bc938067**；QUEUE本会话/2026-12-02进行中。
 [Native84实际回执](notes/2026-12-05-native84-actual-terminal-pulls-and-unchanged-research-rules.md)b22151d1/b5fb16ab，attempt34/J145496926575。实际heads三README同，QUEUE e39961f0本行同。push d7bb68f3/工件15907484406，完整时间/hash见档。
 **下一02:15，绝限02:54:15 UTC，rerun145496926575；保上两句自动接口。**
 根b9484a599d60e395cafa7258690df32bca330fc2；题54ea7190110fd3437ef032ea4d51363d401ac264；私f91824ac60d4bc6180e9920d249caacfde83f714。每pull/NFF即查双README，变只读差异。禁force；NFF即真实pull--rebase重推。
