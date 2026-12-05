@@ -36,8 +36,8 @@ def modes(out,arr):
         out.write(f'{k} {len(arr)-1}\n');emit(out,arr[:,k])
 
 
-def packet(src,warm,collar,final,output):
-    s,raw,mult,edges,_,_=inputs(src,warm);d=read(final,STATE)
+def packet(src,warm,collar,final,output,profile=None):
+    s,raw,mult,edges,_,_=inputs(src,warm);d=read(final,STATE if profile is None else profile.state_sha)
     blocks=read(collar,HARD)['pieces'];fq=np.vectorize(Q,otypes=[object])
     blocks=[(Q(b['left']),Q(b['right']),fq(b['coefficients'])) for b in blocks]
     W,H=blocks[0][1],blocks[-1][1]
@@ -62,6 +62,10 @@ def packet(src,warm,collar,final,output):
     # Unchanged developed cap and three transported graphs on its true plane.
     # The analytic angle bound is .031, and the marker slope is <.0000271.
     Rlim=Q('.2569235');Dlim=Q('2.56923');Clim=Q('3.8922');p=Q(s['pole_x'])
+    if profile is not None:
+        Dlim,Clim,Rlim=map(Q,(profile.diameter,profile.curvature,profile.reach))
+        Dlo=Q(profile.lower_diameter);cell=Q(profile.witness_cell)
+        if not 0<Dlo<Dlim or not 0<cell<256:raise ValueError('diameter witness or geometry budgets')
     beta=Q('.031');ax=Q(float.fromhex('0x1.398cfc3eb92fcp-2'));tau=Q('.0000271')
     height=Q(1,10**8)
     if not Q('.3062')<ax<Q('.3063'):raise ValueError('unexpected support matrix')
@@ -75,7 +79,7 @@ def packet(src,warm,collar,final,output):
     edges=sorted(set(edges+q+[b for a,b,_ in blocks]+[roll,1-Q(cap['width'])/(4*L),1-rho/(8*L)]))
     N=256;K=26;M=11;maxfreq=max(2*(fc.shape[1]-1),blocks[0][2].shape[-1]-1)
     assert maxfreq==128 and K==s['angular_order'] and M==mult.tables[0][1].shape[-1]-1
-    sample=Q('.3694848783204563')
+    sample=Q('.3694848783204563') if profile is None else Q(profile.witness_t)
     wi=next(i for i,(l,r) in enumerate(zip(edges,edges[1:])) if l<=sample<r)
     with output.open('w') as out:
         out.write(f'{len(edges)-1} {K} {M} {N} {maxfreq} {wi}\n')
@@ -104,7 +108,13 @@ def packet(src,warm,collar,final,output):
             for k in range(maxfreq+1):
                 for v in (mp.iv.cos(k*u),mp.iv.sin(k*u)):
                     out.write(f'{np.nextafter(float(v.a),-np.inf):.17g} {np.nextafter(float(v.b),np.inf):.17g}\n')
-    print(json.dumps(dict(pieces=len(edges)-1,angular=N,frequency=maxfreq,applied_scales=len(gain),
+        if profile is not None:
+            out.write('GEOMETRY1\n')
+            emit(out,[Dlo,Dlim,Clim,Rlim,cell])
+    extra={} if profile is None else dict(state_sha256=profile.state_sha,
+        lower_diameter=profile.lower_diameter,diameter=profile.diameter,curvature=profile.curvature,
+        reach=profile.reach,witness_t=profile.witness_t,witness_cell=profile.witness_cell)
+    print(json.dumps(dict(**extra,pieces=len(edges)-1,angular=N,frequency=maxfreq,applied_scales=len(gain),
                           cap_support_lower=str(cap_support),marker_support_lower=str(mark_support),reach_over_tenth_margin=str(Rlim-Dlim/10),
                           packet_bytes=output.stat().st_size,sha256=hashlib.sha256(output.read_bytes()).hexdigest())))
 
@@ -112,4 +122,8 @@ def packet(src,warm,collar,final,output):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('source','warm','collar','state','packet'):p.add_argument(k,type=Path)
-    a=p.parse_args();packet(a.source,a.warm,a.collar,a.state,a.packet)
+    for k in ('state-sha','lower-diameter','diameter','curvature','reach','witness-t','witness-cell'):
+        p.add_argument('--'+k)
+    a=p.parse_args();values=[a.state_sha,a.lower_diameter,a.diameter,a.curvature,a.reach,a.witness_t,a.witness_cell]
+    if any(values) and not all(values):p.error('custom geometry requires a complete source, budget and witness')
+    packet(a.source,a.warm,a.collar,a.state,a.packet,a if all(values) else None)

@@ -1,0 +1,127 @@
+name: Visible larger strict curvature obstruction on the 414c transported shoulder
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-c9e73f4a-transport-geometry.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_refined_packet.py'
+      - 'topics/visible-flex-larger-amplitude/computations/c9e73f4a_refined_bound.cpp'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      TOPIC: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.18.1 mpmath==1.3.0
+      - name: Authenticate both donors, hard collar and accepted fixed-metric shoulder
+        run: |
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          topic='topics/visible-flex-larger-amplitude'
+          repo='repos/Rogerhu12/math-research-public'
+          tree=subprocess.check_output(['git','rev-parse','HEAD:'+topic],text=True).strip()
+          rows=json.loads(subprocess.check_output(['gh','api',f'{repo}/git/trees/{tree}?recursive=1']))
+          count=sum(r.get('size',0) for r in rows['tree'] if r['type']=='blob')
+          if rows['truncated'] or count>=200000000:raise ValueError('invalid tracked topic size')
+          print('tracked_topic_bytes',count)
+          receipts=[]
+          Path('out').mkdir()
+          sources=[
+            (47206025779,144610298046,15776480436,'b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','step3.json','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d'),
+            (47233290736,144705685635,15788110867,'02b922f82ea5255ce6aa8e46cd144b523a80607f4c52d7a93e908ef537cd6659','shape4.json','2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b')]
+          sources.extend([
+            (47455340038,145467260240,15903418946,'0bc14a8690c06e77ce203243201b4ba1a5e33598e64da4bb702fdbb521e5737f','collar.json','10f7c47a9aa767fee2e32ff3d6d15bbb9ca6daa513f2af03a38dff38cdfc136f'),
+            (47462135764,145489990687,15908965704,'371e3667e505634bbac64da83bd062443a3529ae55bf5f5c8a7f9a0882239cda','transport-final.json','414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49')])
+          cache={}
+          for run,job,artifact,zipsha,name,member in sources:
+              src=Path(f'{artifact}.zip')
+              for retry in range(6):
+                  if artifact in cache:break
+                  with src.open('wb') as f:r=subprocess.run(['gh','api',f'{repo}/actions/artifacts/{artifact}/zip'],stdout=f)
+                  if r.returncode==0 and hashlib.sha256(src.read_bytes()).hexdigest()==zipsha:break
+                  time.sleep(min(2**retry*3,40))
+              else:raise ValueError('unexpected original geometry artifact')
+              cache[artifact]=True
+              with zipfile.ZipFile(src) as z:
+                  options=[n for n in z.namelist() if Path(n).name==name]
+                  if len(options)!=1:raise ValueError('ambiguous geometry')
+                  payload=z.read(options[0])
+              if hashlib.sha256(payload).hexdigest()!=member:raise ValueError('unexpected geometry member')
+              Path(name).write_bytes(payload)
+              receipts.append(dict(run=run,job=job,artifact=artifact,zip_sha256=zipsha,name=options[0],bytes=len(payload),sha256=member))
+          Path('out/inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
+          PY
+      - name: Generate the complete exact radial partition and test every box
+        run: |
+          set -euo pipefail
+          python -u "$TOPIC/c9e73f4a_refined_packet.py" step3.json shape4.json collar.json transport-final.json out/physical.packet --state-sha 414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49 --lower-diameter 2.56996 --diameter 2.57000 --curvature 3.8909 --reach .257002 --witness-t .374931376096 --witness-cell 11.5 | tee out/packet.json
+          g++ -std=c++17 -O2 -ffp-contract=off "$TOPIC/c9e73f4a_refined_bound.cpp" -o refined-bound
+          ./refined-bound out/physical.packet diameter 0 1 | tee out/diameter.log
+          ./refined-bound out/physical.packet point 48 1 19.765625 389112807 | tee out/point.log
+      - name: Verify complete coverage and collect certified margins
+        run: |
+          python - <<'PY'
+          import hashlib,json,math
+          from fractions import Fraction as Q
+          from pathlib import Path
+          out=Path('out');packet=json.loads((out/'packet.json').read_text())
+          digest=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          if (packet['pieces'],packet['angular'],packet['frequency'])!=(152,256,128):raise ValueError('unexpected packet partition')
+          if packet['sha256']!=digest(out/'physical.packet'):raise ValueError('truncated packet')
+          if [packet[k] for k in ['lower_diameter','diameter','curvature','reach','witness_cell']]!=['2.56996','2.57000','3.8909','.257002','11.5']:raise ValueError('different geometry profile')
+          summary={'packet':packet}
+          for name in ['diameter']:
+              path=out/(name+'.log');rows=path.read_text().splitlines()
+              if len(rows)!=153 or rows[0].split()[0]!='D_lower_verified' or float(rows[0].split()[-1])<=0:raise ValueError('missing lower diameter witness')
+              tested=leaves=depth=0;lower=float('inf')
+              for i,row in enumerate(rows[1:]):
+                  q=row.split()
+                  if q[:7]!=['piece',str(i),'of','152',name,'ok','1'] or q[7::2]!=['tested','leaves','depth','lower']:raise ValueError(row)
+                  a,b,c=map(int,q[8:13:2]);h=float(q[14])
+                  if not(a>=b>=256 and 0<=c<=32 and math.isfinite(h) and h>0):raise ValueError(row)
+                  tested+=a;leaves+=b;depth=max(depth,c);lower=min(lower,h)
+              summary[name]=dict(tested=tested,leaves=leaves,depth=depth,lower=lower,sha256=digest(path),bytes=path.stat().st_size)
+          for key in ['cap_support_lower','marker_support_lower','reach_over_tenth_margin']:
+              if Q(packet[key])<=0:raise ValueError(key)
+          point=(out/'point.log').read_text().splitlines()
+          if len(point)!=4 or not point[0].startswith('D_lower_verified '):raise ValueError('missing point witness')
+          for ln in point[1:3]:
+              q=ln.split()
+              if q[:1]!=['negative_curvature_pencil'] or q[2]!='upper' or not float(q[3])<0:raise ValueError('missing strict negative pencil')
+          q=point[-1].split()
+          if q[:-1]!=['point_verified','piece','48','local_s','1','angle_coordinate','19.765625','curvature_numerator','389112807','product_minus_ten_lower'] or not float(q[-1])>0:raise ValueError('incorrect point geometry')
+          gap=Q('2.56996')*Q('3.89112807')-10
+          if gap<=0:raise ValueError('no strict global reach obstruction')
+          summary.update(diameter_interval=['2.56996','2.57000'],absolute_curvature_lower='3.89112807',curvature_times_diameter_minus_10_lower=str(gap),
+                         reach_strictly_below_one_tenth_diameter=True,point_log_sha256=digest(out/'point.log'))
+          print(json.dumps(summary,sort_keys=True))
+          (out/'verified.json').write_text(json.dumps(summary,indent=2,sort_keys=True)+'\n')
+          PY
+      - name: Record source and product identities
+        if: always()
+        run: |
+          sha256sum "$TOPIC"/c9e73f4a_{refined_packet.py,refined_bound.cpp,curvature_bound.cpp,curvature_packet.py,mobile_embedding.py,native_collar.py}
+          find out -type f -exec sha256sum {} + | sort
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-c9e73f4a-transport-geometry-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          retention-days: 30

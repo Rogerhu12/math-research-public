@@ -45,10 +45,12 @@ array<J,3> body(const Block& p,int a,H s,H u){
     return X;
 }
 enum class Test{Diameter,Tube};
-H Dupper(){return frac(256923,100000);}
-H Ctest(){return frac(38922,10000);}
-H Rtest(){return frac(2569235,10000000);}
-H Dlower(){return frac(256920,100000);}
+H fixed_upper=frac(256923,100000),fixed_curvature=frac(38922,10000);
+H fixed_reach=frac(2569235,10000000),fixed_lower=frac(256920,100000);
+H Dupper(){return fixed_upper;}
+H Ctest(){return fixed_curvature;}
+H Rtest(){return fixed_reach;}
+H Dlower(){return fixed_lower;}
 vector<D> rows7(const array<J,3>& x,Test which,H C){
     D zero{H(0),H(0),H(0)};V X=diff(x,0,0);
     if(which==Test::Diameter)return {D{sq(Dupper()/2),H(0),H(0)}-dot(X,X)};
@@ -93,7 +95,7 @@ bool tile7(const Block& p,int a,double sl,double sh,double ul,double uh,Test t,i
     return tile7(p,a,sl,sh,ul,um,t,depth+1,z)&&tile7(p,a,sl,sh,um,uh,t,depth+1,z);
 }
 int main(int argc,char** argv){try{
-    if(argc!=5)throw runtime_error("packet diameter|tube shard shard_count");
+    if(argc!=5&&argc!=7)throw runtime_error("packet with geometry mode and arguments");
     ifstream f(argv[1]);int P,wi;f>>P>>K>>M>>N>>KM>>wi;
     if(K!=26||M!=11||N!=256||KM!=128||P<80||P>400||wi<0||wi>=P)throw runtime_error("unexpected dimensions");
     H center=input(f);for(auto& x:cap)x=input(f);
@@ -109,11 +111,38 @@ int main(int argc,char** argv){try{
         p.factor=modes_in(f);data7.push_back(p);
     }
     trig.assign(N,Trig(KM+1));for(auto& t:trig)for(auto& v:t)for(auto& h:v)h=input(f);
-    V X=diff(body(data7[wi],0,center,H(0)),0,0);H dd=sq(Dlower()/2);
+    H coord(0);int cell=0;string tag;
+    if(f>>tag){
+        if(tag!="GEOMETRY1")throw runtime_error("unknown geometry profile");
+        fixed_lower=input(f);fixed_upper=input(f);fixed_curvature=input(f);fixed_reach=input(f);coord=input(f);
+        if(fixed_lower.a<=0||fixed_lower.b>=fixed_upper.a||fixed_curvature.a<=0||
+           (fixed_curvature*fixed_reach).b>=1||(10*fixed_reach-fixed_upper).a<=0)
+            throw runtime_error("incompatible geometry profile");
+        cell=static_cast<int>(floor(.5*(coord.a+coord.b)));
+        if(cell<0||cell>=N||coord.a<cell||coord.b>cell+1||f>>tag)throw runtime_error("invalid witness cell or trailing data");
+    }
+    V X=diff(body(data7[wi],cell,center,coord),0,0);H dd=sq(Dlower()/2);
     H wr=sq(X[0].x)+sq(X[1].x)+sq(X[2].x)-dd;
     if(wr.a<=0)throw runtime_error("lower diameter witness inconclusive");
     cout<<setprecision(17)<<"D_lower_verified "<<Dlower().a<<" squared_radius_margin "<<wr.a<<"\n";
-    const string task=argv[2];if(task!="diameter"&&task!="tube")return 2;
+    const string task=argv[2];
+    if(task=="point"){
+        if(argc!=7)throw runtime_error("packet point piece local_s angle_cell_coordinate curvature_numerator_1e8");
+        int piece=stoi(argv[3]),numer=stoi(argv[6]);double s=stod(argv[4]),u=stod(argv[5]);int a=(int)floor(u);
+        if(piece<0||piece>=P||s<0||s>1||a<0||a>=N||numer<=0)throw runtime_error("invalid point witness");
+        auto q=body(data7[piece],a,H(s),H(u));H low=frac(numer,100000000);
+        auto probe=[&](H k){
+            auto v=rows7(q,Test::Tube,k);double worst=INFINITY;int at=-1;
+            for(int i=0;i<4;i++)if(v[i].x.b<worst){worst=v[i].x.b;at=i;}
+            if(worst>=0)throw runtime_error("point curvature lower bound inconclusive");
+            cout<<"negative_curvature_pencil "<<at<<" upper "<<worst<<" cutoff_upper "<<k.b<<"\n";
+        };
+        probe(low);probe(H(10)/Dlower());H margin=Dlower()*low-10;
+        if(margin.a<=0)throw runtime_error("strict curvature-diameter gap inconclusive");
+        cout<<"point_verified piece "<<piece<<" local_s "<<s<<" angle_coordinate "<<u
+            <<" curvature_numerator "<<numer<<" product_minus_ten_lower "<<margin.a<<"\n";return 0;
+    }
+    if(argc!=5||(task!="diameter"&&task!="tube"))return 2;
     Test t=task=="diameter"?Test::Diameter:Test::Tube;
     int shard=stoi(argv[3]),count=stoi(argv[4]);if(shard<0||count<1||shard>=count)return 2;
     bool all=true;

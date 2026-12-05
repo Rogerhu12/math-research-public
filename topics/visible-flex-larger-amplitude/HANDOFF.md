@@ -57,6 +57,9 @@ c10197d91a9927e219ccfce1e5e4a8afdb756ea3
 d900dfa2d9be67be1ea6c36c093ea27885ed17cf
 9629ca5c0601a7f0f2ee4e6e55d7086aadf625d9
 af114c8a27244e12ffd2833dcb5ad027a7e0dfb2
+06c9a218e7ccad9d910c05da45548ca917593e87
+63f709f63e20e7bdd16defec81ccf8f1bb816966
+721e9a14b2ef1e22c65aaa52e3e3fc46e16d9492
 
 
 根/本题/定义README、原HANDOFF/log/open和活跃notes已整读。根/topic规则blob b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；私根 f91824ac60d4bc6180e9920d249caacfde83f714。私库2026-12-05 04:50真partial clone/pull到 dd8c51b52303140083b35fc9aabf1ec94a94a351，QUEUE仍本会话进行中。
@@ -92,7 +95,7 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 主静态图仍是原design26的2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b（run47233290736/job144705685635/artifact15788110867）；底图2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d在artifact15776480436。两件真实恢复核SHA，不能错用其他step3。
 
-- **真实柱全肩主线**：[完整源、实际全回执](notes/2026-12-05-c9e73f4a-true-core-shoulder.md)。47457643972四设计.00820415→.00469665；固定全部g真延拓后两步至.00439912809，错位.00439569799。世界7addae3eecd1a0d6fa033758b23a2681160986cc4c9f67b028336207b2468243；g为58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686。其152片[完整法管](notes/2026-12-05-c9e73f4a-refined-thickness.md)已本地/公开47463281349全过：2.56920<D<2.56923、reach≥.2569235>.1D。固定g伴随47462135764接此父；新世界另核管、目标材料全Jac仍欠。独立47459881105真rΓ区间宽1.73e−19、采用值误差<2.026e−16；旧joint1坏g严格Dκ>10.281967已取消。
+- **固定g真实柱全肩主线**：[伴随实返、严格失败和宽肩续源](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)。47462135764/job145489990687/art15908965704八步非零接受.00439913→.00390975629，错位.00391116301；唯一末世界414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49。全g仍58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686，原7add锚/完整carrier/guide必须一起继承。该414c严格内结曲率反证Dκ>10+108736943/2500000000000，厚度不合格，只作中间父；新宽肩4+2已增全真结角峰防护并保全部g。前7add的[152片全管](notes/2026-12-05-c9e73f4a-refined-thickness.md)仍有效：2.56920<D<2.56923、reach≥.2569235>.1D，不能转给414c。目标材料全Jac和1e−6仍欠；独立真rΓ回执在[真肩](notes/2026-12-05-c9e73f4a-true-core-shoulder.md)，旧joint1坏g排除不变。
 - **原射线和保持旧腰二jet的路线已封存**：[全部实际回执/精确排除](notes/2026-12-05-c9e73f4a-equal-material-rays.md)。mixed峰约.006086；原射线47452750690的全114048盒及C²已付，但旧腰两轴精确K异号，所有从t³起的倍乘仍不能把腰当精确圆轨道，已取消此族自由A后继。旧47442378323仍在step9，必须收真实末态。
 - 旧[exchange](notes/2026-12-05-c9e73f4a-conformal-exchange.md)、[Hamiltonian](notes/2026-12-05-c9e73f4a-hamiltonian-world.md)、[mobile](notes/2026-12-05-c9e73f4a-mobile-waist.md)实际失败及[mobile方向图嵌入](notes/2026-12-05-c9e73f4a-mobile-embedding.md)的通过范围，全run/状态/SHA/责任在各已读完整note；不再列为未读或重跑相同输入。
 
@@ -108,4 +111,4 @@ b9a0939d2f311f3147f9b5125a851acb6f289572,
 
 ## 接着实际解决
 
-沿R1312真Γ柱联合整肩世界与连续|Kg|受控的新g，随后冻结全输入作真实精化；另一支47464008808两臂真实固定g两级已success：原Γ .117188→.110433、ellipse .138840→.135554，曲率预算仍>11。完整回执与继续原Γ实际ef3f79父的主值交换/真再加密源码见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。固定58e g主线的完整[切向伴随](notes/2026-12-05-c9e73f4a-fixed-metric-transport.md)入口直接续7add父，5步后材料增模再3步。必须在同一闭解同时补齐20%材料商、10%全时reach、像差、固定g精化和网格。Dsample仅下界，有限κ/法弦不是连续reach证。R1311固定小标已付非零像差和完整接缝，加入同一dB⊗dB保持已有Gram界；它不产生尚未求出的共同g解。
+沿R1312真Γ柱联合整肩世界与连续|Kg|受控的新g，随后冻结全输入作真实精化；另一支47464008808两臂真实固定g两级已success：原Γ .117188→.110433、ellipse .138840→.135554，曲率预算仍>11。完整回执与继续原Γ实际ef3f79父的主值交换/真再加密源码见[两端肩](notes/2026-12-05-c9e73f4a-whole-volterra.md)。固定58e g主线接414c真实非零图，先纠正真实内结曲率，宽肩/边界能量/镜线协同4步再真增模2步。必须在同一闭解同时补齐20%材料商、10%全时reach、像差、固定g精化和网格。Dsample仅下界，有限κ/法弦不是连续reach证。R1311固定小标已付非零像差和完整接缝，加入同一dB⊗dB保持已有Gram界；它不产生尚未求出的共同g解。

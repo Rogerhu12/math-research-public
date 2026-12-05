@@ -17,6 +17,7 @@ permissions:
   actions: read
 jobs:
   joint:
+    if: ${{ github.event_name != 'push' || !contains(github.event.head_commit.message, '[wide shoulder]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:

@@ -108,7 +108,11 @@ def iterate(g,ch,c,m,geo,pairs,rad,steps,out,guide_hash,label,fixed=False):
         accepted=False
         for retry in range(3):
             pending=set()
-            p,hist=program(r,J,guard,trust*.55**retry,chart_limit=.006*.65**retry,
+            if hasattr(ch,'shape_strategy'):
+                from functools import partial
+                solve=partial(ch.shape_strategy,g,ch,c,retry)
+            else:solve=program
+            p,hist=solve(r,J,guard,trust*.55**retry,chart_limit=.006*.65**retry,
                 frozen_from=at if fixed else None,profile_walls=None if fixed else (n+1+at,P,h))
             emit('whole_tensor_conic',stage_name=label,step=step,retry=retry,model=hist,unknowns=J[0].shape[1])
             if p is None:continue
@@ -120,6 +124,9 @@ def iterate(g,ch,c,m,geo,pairs,rad,steps,out,guide_hash,label,fixed=False):
                 radius=trial.radial_bound()
                 if radius>=1:continue
                 sg=geometry(trial)
+                if hasattr(ch,'shape_strategy'):
+                    from c9e73f4a_hierarchical_step import knot_geometry
+                    sg=knot_geometry(trial,sg)
                 if sg['kD']>target+.0003:guard.exchange(trial,sg,zz-g.z)
                 if sg['kD']>9.99996 or sg['delta_over_D']<.200001:continue
                 sm,add=survey(trial,ch,cc)
