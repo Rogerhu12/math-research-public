@@ -163,7 +163,7 @@ def main():
                 raise ArithmeticError('The selected registered parent was not reproduced')
             den=np.maximum(p,[.05,.06,.014,.005,.006,.008]);doc['initial']=[z['rec'] for z in read]
         ws=write_obj('principal-centers-'+str(ib)+'.npz',**definition)
-        group=dict(centers=ws,rows=np.bincount(definition['groups'],minlength=5).tolist(),iterations=[])
+        group=dict(centers=ws,rows=np.bincount(definition['groups'],minlength=6).tolist(),iterations=[])
         doc['stages'].append(group);emit('start',dict(stage=ib,groups=group['rows'],initial=[z['rec'] for z in read]));record()
         orders=definition['orders']
         scale=np.r_[np.choose(orders,[.035,.22,.7]),np.full(basis.count[0],.00065),np.full(basis.count[1],.00175)]
@@ -174,6 +174,7 @@ def main():
         ch=labels.Coordinates(basis,c[nb:]);Q,A,dQ,dA=ch.jets(q,a,True)
         z,_=ring.shared.material_jets(w,Q,A)
         deriv=np.array([v[1]@vec for v in labels.gram_rows(z,clock,Q,A,dQ,dA,u)])
+        eig=maps.metric_read(z,clock,Q[0])[1][1];separated=abs(eig[:,1]-eig[:,0])>1e-6
         kk,_,kgrad,_=ring.physical.curvature(w,u)
         vals=[];ks=[]
         for sign in (-1,1):
@@ -181,10 +182,10 @@ def main():
             W=w+sign*eps*dw;z,_=ring.shared.material_jets(W,Q,A)
             vals.append(np.log(maps.metric_read(z,clock,Q[0])[1][1]).T)
             ks.append(ring.physical.curvature(W)[0])
-        de=float(abs((vals[1]-vals[0])/(2*eps)-deriv).max())
+        de=float(abs(((vals[1]-vals[0])/(2*eps)-deriv)[:,separated]).max(initial=0.))
         dist=abs(kk[:,0]-kk[:,1]);good=dist>1e-5
         dk=float(abs(((ks[1]-ks[0])/(2*eps)-kgrad@vec[:nb])[good]).max())
-        group['difference']=dict(log_eigen=de,curvature=dk,nonumbilic=int(good.sum()))
+        group['difference']=dict(log_eigen=de,curvature=dk,separated_stretches=int(separated.sum()),nonumbilic=int(good.sum()))
         if max(de,dk)>1e-5:raise ArithmeticError('Principal shape or triangular-label derivative failed')
         trust=.8;stale=0;used=set()
         for it in range(iterations):
