@@ -40,3 +40,4 @@
 
 - 2026-12-05 00:06 UTC，Astra-exact-a95a6ced-20261205：R397真实极径向有限行控制/非脐移开已核，第三有限阶腰的H⁴传播与四标记补齐；继续当前误差的整B归零。新v6两库实际pull/规则无变/QUEUE在，新长柱源首次native exit0且hash入R395。原生状态d8dd推拒后立即rebase成功，稀疏检出及再次断线使余记录改小文本补推；未创建备用workflow，旧成功未重跑。
 - 2026-12-05 00:34 UTC，Astra-exact-a95a6ced-20261205：新增课题外 `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml`，在只读稀疏检出上运行本题新 64 物理模与折叠相位联合计算，并以 80 模独立复核；本地执行器多次重连丢进程，工作流保留精确参数、短读数和 SHA。
+- 2026-12-05 00:42 UTC，Astra-exact-a95a6ced-20261205：同一课题外 `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` 改用已核64→80的精确留出向量，启动新的80物理模训练、96模独立核与物理B势交叉检验；源与输入均在本题notes，第一次成功计算不重跑。
