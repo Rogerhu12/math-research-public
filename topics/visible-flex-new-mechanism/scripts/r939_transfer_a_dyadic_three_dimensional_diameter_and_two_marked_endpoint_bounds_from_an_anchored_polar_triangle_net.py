@@ -53,7 +53,7 @@ def transfer(X,Y,s,u,poles,reglower):
     # The posed material radius is independent of all Cartesian changes on the retained cap.
     from flint import arb,ctx
     ctx.prec=140
-    A=arb(1005)/1000;R=arb(204)/100;beta=arb(214)/100;E=arb(2)/10000
+    A=arb(1005)/1000;R=arb(204)/100;beta=arb(214)/100;E=arb(48)/1000
     eps=arb(1)/1000
     capR=arb(1,arb('0.000001'))
     St=A/capR
@@ -61,12 +61,14 @@ def transfer(X,Y,s,u,poles,reglower):
     Q=arb.pi()/2+eps/2
     pole=A+1+arb(12)/1000-R*beta.sin()-arb(3)/10*beta.cos()+R*beta/(1-E)+arb(3)/10+St*Q
     er=lambda a:arb(float(a))
+    if not (abs(er(b.el.E)-E)<arb('1e-13') and abs(pole-er(b.POLE))<arb('0.000005') and abs(St-er(S))<arb('0.000002')):
+        raise ValueError(('uninitialized or different true donor',b.el.E,b.POLE,str(pole),S,str(St)))
     rho=er(rr[i])+pole
     if not (rho>0 and rho<arb('.60') and rho/St<arb('.69')):raise ValueError(('hard cap cut',rho))
     arc=2*arb.pi()*St*(rho/St).sin()/na
     gaps=np.diff(rr[:i+1])
     mx=er(np.max(gaps))+arb('1e-13') if len(gaps) else arb(0)
-    cover=(amax(mx,er(rr[0])+pole)+arc)/2
+    radial_gap=amax(mx,er(rr[0])+pole)
     # True coordinates move by <=.001 from each archived binary64 point; dyadic rounding adds <1/UNIT.
     err=arb(1)/1000+arb(1)/UNIT
     z=cloud(np.vstack([X,poles[0][1],poles[0][0]]))
@@ -82,6 +84,12 @@ def transfer(X,Y,s,u,poles,reglower):
     d=amax(arb(dd)/UNIT+2*err,arc)
     if not d<ray:raise ValueError(('face diameter',d,ray))
     e=ray-(ray*ray-d*d/3).sqrt()
+    pmax=St*(rho/St).sin();da=2*arb.pi()/na
+    # On every hard parallel, |X_uu| <= P sqrt(P'^2+(P/r)^2). On a true radial
+    # geodesic |X_ss| <= 1/r. For a C2 curve with second derivative <= K,
+    # its linear chord interpolant differs by at most K*length_parameter^2/8.
+    circle_sag=da*da*pmax*(1+(pmax/ray)**2).sqrt()/8
+    cover=circle_sag+radial_gap**2/(8*ray)
     # The distance from the hard pole to every point of a triangle is at least
     # the farthest vertex-to-pole distance minus its diameter. Local normalization keeps the anchor wide.
     norm=squared(face-z[-1]);d2=squares.max(axis=0)
@@ -95,10 +103,10 @@ def transfer(X,Y,s,u,poles,reglower):
     # within arc of an endpoint, and the complete cap lies within cover of a stored native vertex.
     # An upper diameter from all retained vertices follows by convexity. The spherical arc itself
     # lies within arc/2 of a stored endpoint, as does any point on a ruling to its chord up to convexification.
-    up=arb(dhi)/UNIT+2*err+2*amax(cover,e+arc/2)
+    up=arb(dhi)/UNIT+2*err+2*amax(cover,e+circle_sag)
     he=(arb(endlo)/UNIT-2*err-up)/2
     mark=arb(str(reglower))-2*arb('.001')-arb('1e-8')
     return dict(ok=True,face_sep=str(sep),rim_sep=str(rim),reach_lower=str(ray),edge=str(d),face_projection=str(e),
-                cap_cover=str(cover),boundary_arc=str(arc),initial_upper=str(up),hausdorff_lower=str(he),
+                cap_cover=str(cover),cap_sag=str(circle_sag),radial_gap=str(radial_gap),analytic_POLE=str(pole),operational_POLE=float(b.POLE),boundary_arc=str(arc),initial_upper=str(up),hausdorff_lower=str(he),
                 material_lower=str(mark),thirty_percent_margin=str(mark-3*up/10),
                 vertex_diameter_units=[dlo,dhi,endlo],unit=UNIT,per_vertex_true_error='.001')
