@@ -32,6 +32,7 @@ def chart2(p,x,u):
     return V
 
 class Outer:
+    outer_geometry=staticmethod(cm.center.outer)
     def __init__(self,w):
         self.w=w;self.p=w.p;self.r=w.p.r
         self.lo=w.z[0]-w.smooth[1];self.hi=w.z[-1]+w.smooth[1]
@@ -108,7 +109,7 @@ class Outer:
         er=np.c_[np.cos(beta),np.sin(beta),0*beta];et=np.c_[-er[:,1],er[:,0],0*beta]
         X=R[:,None]*er;X[:,2]=t
         T=R[:,None,None]*(l1[:,:,None]*er[:,None,:]+U[:,:,None]*et[:,None,:]);T[:,:,2]=Z
-        F=cm.center.outer(Cent,zc,uu,self.r)
+        F=self.outer_geometry(Cent,zc,uu,self.r)
         if np.max(np.linalg.norm(F['X']-X,axis=1))>2e-6:raise ArithmeticError('The recovered position misses its true center parallel')
         F.update(X=X,frame=T,chart=J,Z=zc,phi=uu,H=Out,C=Cent,R=R)
         if not second:return F
