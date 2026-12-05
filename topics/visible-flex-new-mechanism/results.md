@@ -17,6 +17,8 @@
 
 ## 历史索引
 
+- [A compact radial expansion removes the positive first native cells](results/R939-a-compact-radial-expansion-removes-the-positive-gauss-curvature-next-to-the-native-waist-and-preserves-a-certified-thick-initial-sphere.md) The altered closed initial sphere has reach above .29788780244, diameter below 2.962799032 and a strictly negative Gauss curvature through the whole open native shoulder. A directed cover checked all 960 first-cell angles with 9,404 accepted boxes.
+
 - [New waist propagated through the actual original shoulder metric](results/R939-the-new-equal-perimeter-fejer-waist-continues-across-the-actual-finite-native-shoulder-metric-by-its-relative-second-form.md) The 768-angle true-position audit reaches the full ring 23 with terminal sampled tensor error 3.645 ppm and terminal bend 3.51615; intermediate 3/4 time has 90.61 ppm. The free bridge remains open.
 
 - [本次移出的完整历史中段](results/archive-20261205-2005/INDEX.md)。保留所有原结论及更早归档入口；当前页列最近推导和计算。
