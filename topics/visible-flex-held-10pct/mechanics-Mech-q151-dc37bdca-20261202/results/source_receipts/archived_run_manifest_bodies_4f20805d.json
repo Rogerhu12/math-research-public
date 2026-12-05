@@ -5141,6 +5141,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47435091859/extension-33-rules-refresh/run.json",
+      "bytes": 1429,
+      "sha256": "d34257fba151410facd0280e6775f6f220fcef262765f79901506a3a17233640",
+      "git_blob": "74f5a611b0dda6dc410de2ddac718e7c1bea92e2",
+      "source_commit": "86fb6719ff77aaa6f456d0a9cda52a351bb3f63c",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47435091859/extension-4-rules-refresh/run.json",
       "bytes": 1428,
       "sha256": "3ce8497cdfb5389d6b7636e1b573ed7db660d71161931bf02052f947e652ba35",
@@ -6667,6 +6675,14 @@
       "git_blob": "b0a01196c715bc13fffebd6efc04d5d3d736c184",
       "source_commit": "c4edcbdb3318ffeab1d1ffa99cc8afd0b46ce767",
       "producer_script": "amplitude_H060_fixed_half0_measured_exterior_peak_and_phase_midpoints_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47548385341/extension-1-a90-read-continued-upper-flank-of-negative-thinner-wall-minimum/run.json",
+      "bytes": 1738,
+      "sha256": "a555d03e621a1bb53153825d39dabb7c07063cca9ec8b7161ca8f8c32e98f40e",
+      "git_blob": "a698952f350a7482115c13ca7b1451e199295671",
+      "source_commit": "86fb6719ff77aaa6f456d0a9cda52a351bb3f63c",
+      "producer_script": "read_a90_actual_thinner_wall_continued_upper_flank_4f20805d.py"
     },
     {
       "path": "results/runs/47548385341/extension-1-contact-H060-fixed80-4197-actual-second-trial-group-from-accepted-7a7edd/run.json",

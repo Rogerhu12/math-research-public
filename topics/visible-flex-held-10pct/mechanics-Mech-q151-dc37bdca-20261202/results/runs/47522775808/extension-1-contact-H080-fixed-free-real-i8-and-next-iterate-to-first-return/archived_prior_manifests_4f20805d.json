@@ -1,0 +1,8 @@
+{
+  "source_commit": "86fb6719ff77aaa6f456d0a9cda52a351bb3f63c",
+  "retained_current_manifest": "results/runs/47522775808/extension-1-contact-H080-fixed-free-real-i8-and-next-iterate-to-first-return/run.json",
+  "selected_count": 2,
+  "removed_original_bytes": 3167,
+  "tracked_directory_before_bytes": 198451554,
+  "registry_sha256": "6a28e4024218a4be349f73b525e5863388cabf7b797a4b0777a0a099d44e18b8"
+}
