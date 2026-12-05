@@ -28,8 +28,6 @@
 详证与准确限制均在 [results](results.md)；旧结论不重做。
 
 - R43同一真原行 $J_d=e_dP_d\otimes P_d$，e=(1,−1)，四阶导e·(32640,23040)，全导数整数。普通原整measure单位/非单位总质量均0；完整toric恒等θ=(e/2)MM♯，故F阶=2M阶。首目标只需inf p某M′≠0。233两原s=0而M′赋值1，完整证书已跑。
-- R45全annuli/finite-depth原生整性和joint jets、R47–48同一正矩阵已付；全部非principal分母及高度成本保留，不给NV。
-- R49两原全P₄ᵢ及同权整数G非零，exact bad给全R线性赋值，成功只对数；跨p净height仍缺。
 - R50同一二维native/惰DP格支撑恰ordinary usual有限；净斜率2Σ_success logp/(p−1)，未独立求其无限，保惰成本。
 - R53–54全系数格、usual/q横截及负donor Selmer已付（含惰p）；正残socle=1+dim原Sha[p]，mixed rank1不代替原producer。
 - R57共同largefactor包已付：每X≫X/logX个q、p>X^.667，同六固定点、两原全角L′/负L非零及actual full Cartan非扭。普通/惰p均可；正残socle仍1+dim原Sha[p]，不收R186第二GZ/index。
@@ -55,6 +53,8 @@
 
 - R69同一fixed B中的virtual-unit ξ_q及真CM children的diagonal Miller norm完整检测原global b_{q,n}，非M²次幂即usual有限；所有q可用，保R66地方阶。固定Q补篇用degree M的diagonal/baseline双norm比保全阶，相对支撑高度ĥ(Q)/M；非幂供给仍缺。
 
+- R70真QM变形盘/Hodge multiplier给Euler I₁的inert radius p^{-1/[p(p+1)]}，ordinary仍p^{-1/(p−1)}；r≥2惯成本恢复。固定global jet分母½NlogN+O(N)已证，故该积分不替代原Mellin检测。
+
 ## 当前路线与未付处
 
 R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通常primary有限。联合目标失败使某有限S对应同一AP的两原U_q全轨道tensor都被1244杀。剩余只需每S在该AP找一个q、某原行1244T≠0；尚未证明。同p诸q共享原Γ，不能按独立试验计数。
@@ -65,7 +65,7 @@ R64直接面向最初的有限性目标：模p^n原首/双类任一非零即通�
 
 13:01 UTC重建两库部分克隆。公库每推前pull --rebase并核双README；私库13:54首次pull signal9，确认无进程后清遗留锁、收根文件sparse-index重试，14:02已核真实pull成功，私根规则同。14:31终端再报HTTP502，改读新main并CAS；恢复即pull。API读取不记pull。
 
-- public_read_commit: 4e64ae10cdd376b05eed4b723bb436d42f29cca5
+- public_read_commit: b2d7883160cdb16c8e64f6f67f0933d7e67bd92d
 - private_read_commit: e3dbe51453a977daa3d0a0894018a191cf6b630d
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

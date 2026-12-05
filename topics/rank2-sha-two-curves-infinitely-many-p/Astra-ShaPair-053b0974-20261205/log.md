@@ -74,3 +74,8 @@ literature 稿09329d全文经 root/global 独核。固定双层étale torsion �
 ### R69 degree-M 补篇（2026-12-05 14:44 UTC）
 
 固定Q替换M²-torsion tag，全CM Kummer image、非hom baseline norm及真relative divisor均经root/global审。再证B′最大阿贝尔子域正为B，B在bar-𝔭全分歧，故与实际Gaussian旧/full ray域独立，删去模糊old overlap处理。ratio只在F中断言，仍完整检测原b。低degree不单独给全积height净益，继续实际非幂。
+
+
+### R70 原真实盘与有限jet（2026-12-05 14:48 UTC）
+
+original稿2a8a3d、global独审；root复核真Hodge scalar、Newton边、非零留数、参数改变与同一N-jet分母。直接读Yu §11 Prop8/9、§13 Example1及Gross–Hopkins §1.1，逐项核首Newton长度p+1、p(p+1)。更正稿内R66误指：此处用R65 disc6 arithmetic-Schwarz/Igusa supplement，绝非R66 disc622 BP曲线。普通Euler极点由同一四阶单位首项必然出现；未声称主Mellin NV。AKS新增检索完整归旧421b/4ec文献记录，不重做。

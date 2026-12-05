@@ -343,3 +343,8 @@ R22 补篇续至 (18)：两真正极槽的完整 inverse-Teich 投影是 Jacobi 
 ### R69 补篇：固定 Mordell–Weil tag，把实际 Miller degree 降到 M
 
 [完整证明](results/R69-supplement-a-fixed-mordell-weil-tag-reduces-the-miller-degree-to-m.md)。固定原曲线非挠 Q，取 $[\bar\pi^n]R=Q$、$B=K(E[\bar{\mathfrak p}^n])$，真实 Kummer full image 给 $\sigma R=R+T$。一个 degree M 函数 $\operatorname{div}f_R=M(R)-(\pi^nQ)-(M-1)(O)$ 的 diagonal norm 与 baseline norm 的比在 F 的 M 幂商中恰为原 ξ_q，全阶保留。baseline 不可删，ratio只断言在 F。相对 divisor 的高高度点 $\pi^nQ$ 真消去，剩余两支撑点高度皆 $\hat h(Q)/M$；完整 q+1 children 及双范数仍付。最大阿贝尔子域/单边全分歧证 tag 与实际旧/full CM 域独立，非幂值仍待。
+
+
+## R70：同一原截面在真实普通/超奇异盘的 Euler 积分及全有限jet成本
+
+[完整证明](results/R70-euler-primitives-on-the-actual-ordinary-and-supersingular-disks.md)。对固定代数参数 z 与原 Schwarz u(z)，$I_r=\sum_{n>0}h_nu^n/n^r$。大ordinary p的所有r≥1半径恰p^{-1/(p−1)}；大inert p的I₁半径恰p^{-1/[p(p+1)]}，r≥2又为p^{-1/(p+1)}。用真Morita–Lubin–Tate盘与absolute Hodge multiplier $I_0=\Phi_0 f$，保原四阶单位首项，首Φ₁/Φ₀壳非零留数均证。对同一global N-jet，I₁系数公共分母准确为(1/2)NlogN+O(N)，故超越且非G-function。ordinary成本对双bad仍存在，Euler积分不检测原principal Mellin阶；inert一次省费不足以推出主目标。Yu/Gross–Hopkins原刊scope及公式已核，global全文审。

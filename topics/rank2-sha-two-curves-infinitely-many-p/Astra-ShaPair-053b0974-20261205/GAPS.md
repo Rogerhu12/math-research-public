@@ -538,3 +538,8 @@ R67 后的 genus 障碍现已在同一固定原向量上消去：原第 n jet �
 
 
 R69 degree-M 补篇已减少单slot函数次数，并使相对divisor两支撑点高度为 ĥ(Q)/M。完整的两个无权norm比、全部q+1真子点尚在，不能仅按单slot degree宣称跨p净高度节省。实际非M次幂仍是目标。
+
+
+### R70 的真实盘边界
+
+I₁在惰处把原线性radius成本降至可和的1/[p(p+1)]，但所有ordinary处仍有1/(p−1)极点，完全不依赖usual双bad。r≥2惰成本也恢复1/(p+1)。该固定global系数的½NlogN公共分母已实际算出，故不能用一次Euler积分的惰节省宣称跨p矛盾。下一项为真正保原torus/Hodge multiplier的γ-difference，不把degree-n division当principal Mellin division。

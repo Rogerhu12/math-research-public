@@ -157,3 +157,8 @@ R64迹零补篇进一步固定真正几何义务：free Mordell–Weil格中的�
 ### R69 后继续
 
 寻同一固定 Miller function 在原 CM children 的 diagonal norm 的非幂值。该 norm 完整检测原 global b；不要求研究 p 在部分星域满 residue degree。优先研究真实 divisor/高度或 fixed cover 上的原 CM 轨道，而不把原 q 的分布换成无根据的任意 cover equidistribution。
+
+
+### R70 后继续
+
+真实inert变形盘与原水平scalar比较已付；Euler一次/多次积分的准确半径和global分母已定。继续真norm-one γ差分的共振分量、完整Hodge multiplier及原Mellin阶。R69固定函数的真实全norm height亦继续，不能用单slot或单place成本代全部。
