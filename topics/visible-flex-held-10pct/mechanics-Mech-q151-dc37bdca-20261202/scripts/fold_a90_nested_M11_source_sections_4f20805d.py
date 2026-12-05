@@ -150,10 +150,40 @@ def stored_gradient(index,n):
     return out
 
 
+def incremental_basis(basis):
+    """Project physical jet forces onto M10/11 only, plus seven retained witnesses."""
+    from copy import copy
+    from q151_ritz import ORD
+    require(basis.shape==(23,65,3) and len(basis.extra)==39, 'Wrong M11 source basis')
+    new=copy(basis)
+    new.B=[v[:,19:23,:] for v in basis.B]
+    new.H=[v[:,19:23] for v in basis.H]
+    new.shape=(4,65,3)
+    new.size=780
+    extras=(0,14,15,38)
+    new.extra=[basis.extra[i] for i in extras]
+    original=new.adj
+    bulk=((0,0,0),(9,32,1),(18,64,2))
+    def adj(forces):
+        new_and_extras=original(forces)
+        tests=np.zeros(len(bulk))
+        for j,(m,k,comp) in enumerate(bulk):
+            for n,(bi,hi) in enumerate(ORD[1:]):
+                tests[j]+=np.einsum('ru,r,u->',forces[n,:,:,comp],
+                    basis.B[bi][:,m,k],basis.H[hi][:,m],optimize=True)
+        return np.r_[new_and_extras,tests]
+    new.adj=adj
+    old_ids=[19*65*3+i for i in extras]+[(m*65+k)*3+j for m,k,j in bulk]
+    return new,np.asarray(old_ids,dtype=int)
+
+
 def first_work(a,setup,kept,parents,source,guard):
     from copy import copy
     from fold_source_blocks_4f20805d import tiles
     model,off,A,L,D,_,rules=setup
+    added=np.arange(19*65*3,23*65*3)
+    require(len(kept)==3744 and np.array_equal(np.sort(np.r_[kept,added]),np.arange(4524)),
+            'Original and additional Cartesian coordinates must partition the enlarged space')
     delta={}
     labels=('saddle','middle','minimum')
     for order in (3,5):
@@ -163,35 +193,51 @@ def first_work(a,setup,kept,parents,source,guard):
         q.fold_source_contract=source
         q.fold_external,q.fold_coverage,q.fold_skipped_indices,q.fold_cost_log={},{},[],[]
         ys=[parents[l,order][0]['x'] for l in labels]
+        _,witness_ids=incremental_basis(model.basis)
+        require(all(not np.any(y[added]) for y in ys),'Partial-force reuse requires the unmodified M9 embedding')
         def update(acc,b,j0,side,i):
+            projection,ids=incremental_basis(b.basis)
+            require(np.array_equal(ids,witness_ids),'Changed retained force witnesses')
             for j,y in enumerate(ys):
                 jets=b.jets(y)
-                v=copy(b);v.jets=lambda unused:jets
+                v=copy(b);v.basis=projection;v.jets=lambda unused:jets
                 en,g=v.energy_gradient(y)
-                _,jac,e,k=v.forms_at(jets)
-                acc['energy'][j]+=en
-                acc['g'][j]+=g
+                _,jac,_,_=v.forms_at(jets)
+                acc['energy_witness'][j]+=en
+                acc['new_and_witness'][j]+=g
                 acc['area'][j]=min(acc['area'][j],float(np.min(jac/j0)))
-        out,done=tiles(q,'embedded_first_variations',ys[0],(*ys[1:],L,D),dict(
-            energy=np.zeros(3),g=np.zeros((3,model.size)),area=np.full(3,np.inf)),guard,update)
+        phase='embedded_incremental_material_work'
+        out,done=tiles(q,phase,ys[0],(*ys[1:],L,D),dict(energy_witness=np.zeros(3),
+            new_and_witness=np.zeros((3,len(added)+len(witness_ids))),area=np.full(3,np.inf)),guard,update)
         axes={}
         for j,label in enumerate(labels):
             st,idx=parents[label,order]
             ob=st['m']['latest_observation']
+            require(st['m']['axes']==q.rule.meta and st['m']['h_mm']==q.shell.h and
+                    st['receipt']['M11_x']==radial.digest(ys[j]),'Changed force parent at unchanged field')
             oldforce=stored_gradient(idx,len(kept))
-            g=out['g'][j]
-            err=float(np.max(abs(g[kept]-oldforce)))
-            require(done==(328 if order==3 else 556) and out['area'][j]>0 and err<=2e-9*max(1.,np.max(abs(oldforce)))
-                    and abs(out['energy'][j]/1000.-ob['energy_J'])<=max(1e-18,1e-7*abs(ob['energy_J'])),
-                    'M11 embedding changed actual source energy or first variation')
+            val=out['new_and_witness'][j]
+            err=float(np.max(abs(val[len(added):]-oldforce[witness_ids])))
+            energy=ob['energy_J']
+            energy_error=float(abs(out['energy_witness'][j]/1000.-energy))
+            require(done==(328 if order==3 else 556) and out['area'][j]>0 and
+                    err<=2e-9*max(1.,np.max(abs(oldforce[witness_ids]))) and
+                    energy_error<=max(1e-18,1e-7*abs(energy)),
+                    'Embedded M11 field changed the original energy or retained physical work witnesses')
+            g=np.empty(model.size)
+            g[kept]=oldforce
+            g[added]=val[:len(added)]
             p=D.T@g
-            axes[label]=dict(parent=st['receipt'],energy_J=float(out['energy'][j]/1000.),
-                gradient_sha256=radial.digest(g),original_cartesian_gradient_max_difference_N=err,
+            axes[label]=dict(parent=st['receipt'],energy_J=energy,
+                source_energy_witness_error_J=energy_error,gradient_sha256=radial.digest(g),
+                original_gradient_sha256=radial.digest(oldforce),reused_gradient_count=len(kept),
+                new_virtual_works=len(added),original_force_witness_indices=witness_ids.tolist(),
+                original_force_witness_max_difference_N=err,
                 retained_fixed_inf=float(np.max(abs(p[:3736]))),added_fixed_inf=float(np.max(abs(p[3736:]))),
                 full_fixed_inf=float(np.max(abs(p))),full_fixed_l2=float(np.linalg.norm(p)),
                 actual_rigid_and_harmonic_constraint_max=float(max(np.max(abs(model.gauge@ys[j])),
                     np.max(abs(off+A@ys[j]-[ob['C_mm'],0.])))),
                 minimum_area_ratio=float(out['area'][j]))
-        delta['G'+str(order)]=dict(fields=axes,source=q.fold_coverage['embedded_first_variations'])
+        delta['G'+str(order)]=dict(fields=axes,source=q.fold_coverage[phase])
         radial.save(a.out/'M9_fields_in_M11.json',delta)
     return delta
