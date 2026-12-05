@@ -1,0 +1,26 @@
+{
+  "degrees": [
+    0,
+    30
+  ],
+  "current_source_results": {
+    "0": {
+      "x_sha256": "24ba120524e9c10c44e8c921c542dee43d3020a6f361b5f6a00316d1a3b285e8",
+      "source_stationarity_pass": true,
+      "G3_correction_iterations": 166,
+      "same_original_x": false,
+      "result_sha256": "f25edab4c7dd0399da3604039b8ce0af9bad5a1ffe7b99a446b03c7da6346ec9"
+    },
+    "30": {
+      "x_sha256": "9dbd4dc98d731a9598c13cb6cea6998647124a836c3b96fbfa06f7514376cd1c",
+      "source_stationarity_pass": true,
+      "G3_correction_iterations": 194,
+      "same_original_x": false,
+      "result_sha256": "4c46f84837d3362a71afa06af1bfa89669a8175141aa3c9d35eba9b0008bc570"
+    }
+  },
+  "pending": [],
+  "all_selected_assessed": true,
+  "all_selected_stationary": true,
+  "joint_results_sha256": "1d53f80114c6fc0576fb127f28f5bb690c84eccb595849a5c2e3f65483c1a066"
+}
