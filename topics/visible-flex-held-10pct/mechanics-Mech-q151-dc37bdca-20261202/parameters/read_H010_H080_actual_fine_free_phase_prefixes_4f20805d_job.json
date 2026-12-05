@@ -1,0 +1,14 @@
+{
+  "name": "H010-H080-actual-fine-phase-histories-with-own-coarse-comparisons",
+  "script": "read_H010_H080_actual_fine_free_phase_prefixes_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H010_H080_actual_fine_free_phase_prefixes_4f20805d.json",
+    "--plan-sha",
+    "17b20e99c1a5223748f53572bcc2d95a6bc01075df309035ba19d46125254ca1",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
