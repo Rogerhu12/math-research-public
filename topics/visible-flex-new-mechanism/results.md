@@ -17,6 +17,8 @@
 
 ## 历史索引
 
+- [A shortened Fejér shoulder passes its new cap-pose screen](results/R939-a-shortened-sub-ppm-shoulder-and-adjusted-spinning-cap-pass-the-endpoint-screen-but-soft-two-ended-second-form-matching-misses-the-whole-annulus.md) The old fixed-g terminal shoulder can end at s=.0229941553 with sampled curvature below 3.225804. Two whole-annulus form fits to its repriced cap fail the full XYZ metric and both rolling-ball checks near the cap join.
+
 - [A compact radial expansion removes the positive first native cells](results/R939-a-compact-radial-expansion-removes-the-positive-gauss-curvature-next-to-the-native-waist-and-preserves-a-certified-thick-initial-sphere.md) The altered closed initial sphere has reach above .29788780244, diameter below 2.962799032 and a strictly negative Gauss curvature through the whole open native shoulder. A directed cover checked all 960 first-cell angles with 9,404 accepted boxes.
 
 - [New waist propagated through the actual original shoulder metric](results/R939-the-new-equal-perimeter-fejer-waist-continues-across-the-actual-finite-native-shoulder-metric-by-its-relative-second-form.md) The 768-angle true-position audit reaches the full ring 23 with terminal sampled tensor error 3.645 ppm and terminal bend 3.51615; intermediate 3/4 time has 90.61 ppm. The free bridge remains open.
