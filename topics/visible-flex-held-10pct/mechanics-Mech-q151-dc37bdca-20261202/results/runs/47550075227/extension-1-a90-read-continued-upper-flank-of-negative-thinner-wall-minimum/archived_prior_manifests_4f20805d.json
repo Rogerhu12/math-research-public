@@ -1,0 +1,8 @@
+{
+  "source_commit": "df0ee8d27b7b52cfddea9e428f1bcc84df838d74",
+  "retained_current_manifest": "results/runs/47550075227/extension-1-a90-read-continued-upper-flank-of-negative-thinner-wall-minimum/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2536,
+  "tracked_directory_before_bytes": 197201003,
+  "registry_sha256": "6b9b35e426bdfb5de1d28ebe57e308091d5bfbc2549ece9f9b9977aa39579796"
+}

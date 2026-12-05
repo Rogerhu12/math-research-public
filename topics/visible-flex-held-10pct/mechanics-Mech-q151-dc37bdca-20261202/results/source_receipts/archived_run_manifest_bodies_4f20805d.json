@@ -6723,6 +6723,14 @@
       "git_blob": "9d0f447bc227bf221f1c178968cc640a125c0473",
       "source_commit": "a2fec27f0ede986041647e1edc0df24742c69665",
       "producer_script": "contact_H080_return310_seven_row_archive_size_and_terminal_spectrum_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47550075227/extension-1-H010-copy-three-registered-complete-control-plots-from-small-archive/run.json",
+      "bytes": 2536,
+      "sha256": "27b5ffef2b574f7ed2235b754d6b46e983a7b3a403c9df4fddf50f4faaeb7587",
+      "git_blob": "5f5ae2966a327e7d907a55d7d155eaffd410237f",
+      "source_commit": "df0ee8d27b7b52cfddea9e428f1bcc84df838d74",
+      "producer_script": "read_H010_registered_73_control_plots_from_small_archive_4f20805d.py"
     }
   ]
 }
