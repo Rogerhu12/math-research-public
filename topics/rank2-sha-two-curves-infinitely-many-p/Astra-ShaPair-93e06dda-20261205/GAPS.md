@@ -131,3 +131,8 @@ The new equality uses the exact R36 normalization, all nonzero modes, the vanish
 ## R27：固定三输入 Haar 的精度边界
 
 R27 (7)是两原CLS首位的完整公式；(10)中预定有理trace只同余一次，(11)–(12)固定特征线及分母/高度都不使这次同余升阶。普通格点最近代表已给任意残值O(√p)短lift，所以‘有小固定域代表’不是非零供给。R68处理另一原anticyclotomic读数、各深组合的强整除不可转给R27。剩余是真有号值的无穷研究p非消失或一个实际高精度比较与足够紧的大小预算，二者均未完成。
+
+
+## R28：完整原四位的固定两核迹
+
+(4)中近似Teich系数后归一1/p平均不丢精度，因实际finite-flat Haar整；(6)的case split只作nonzero等价，(7)经ρ校准才是共同unit的π⁴逐位式。两原行同一校准，固定域√d Q(i)。h=4清分母Gaussian整数O(p⁴)，非零π⁴倍数可有大小p²，故无矛盾。不能借真实M_j的复非零证明任取模π⁴系数lift非零。#86R40浅四次分支、#85R22形式平均都不提供这个缺的上界。原两目标未完成。

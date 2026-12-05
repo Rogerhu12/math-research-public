@@ -13,7 +13,7 @@
 - Banwait 2609.08431v1 Theorems A/B 为逐素归一二阶判据，Lean ClassicalInputs未供应本题无限实例；CLS I/II、Stein–Wuthrich 2013、Chang–Xiao 2611.38422的已核结果未关闭无限量词；Kim 2609.15328v2 non-CM/残余满像条件不覆盖原曲线；Castella原类的无限非零未证。
 - arXiv、已刊本、Hexagon、Zenodo、作者公开GitHub及openai/math的本轮原文、版本与范围见[首轮核查](notes/literature-status-20261205.md)及[固定Gaussian留数增量](notes/literature-update-fixed-gaussian-residue-20261205.md)。Taylor全次数、超奇U_p整除、高阶Kolyvagin导数、秩零扩域均未给原跨p非零；仅见作者摘要的条目已另标，未当黑盒。
 - 指定RH/Dirichlet GRH Lean五主定理按其实际复零点陈述可用；不把它们当$p$进估值结论。本会R1–R5未调用。
-- FiniteMZVLinearIndependenceLean@3eba70f1的Main和全文已读；已登记的标准公理核查可复用。它只给固定有理组合1、B_(p−3)/3、B_(p−5)/5的无限非零，未给原CM矩比较。未用未公认外论作无证明黑盒。
+- FiniteMZVLinearIndependenceLean@3eba70f1的Main和全文已读；已登记的标准公理核查可复用。它只给固定有理组合1、B_(p−3)/3、B_(p−5)/5的无限非零，未给原CM矩比较。未用未公认外论作无证明黑盒。有限period、Dedekind互反和Sato偶CM收缩的新范围见[本轮核查](notes/literature-update-connected-traces-20261205.md)，尚无原四位配对的跨p非零。
 
 ## 两个精确未解入口
 
@@ -47,7 +47,9 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 - [R27](results/R27-original-ordinary-digit-from-a-fixed-unit-and-connected-haar.md)：在一族Σ(logp)/p发散的普通p上，用同一个固定椭圆单位和真connected μp Haar恢复完整原首位；三固定有理输入给预定√d·Q(i)提升，固定分母×α²清整、复界O(p¹⁰log³p)。只保modπ，未证跨p非零，不能继承其他全深表达式的估值。
 
-当前工作：继续原指定读数的跨p非消失；固定域和高度仅针对预定trace，不声称任意短lift有此检测能力。
+- [R28](results/R28-two-fixed-kernels-for-the-full-original-ordinary-fourth-digit.md)：所有大普通p，固定两个简单极核、原Df与D²f的一次connected Haar无损保任意精度；3N₁+N₂/4≠0 modπ⁴精确等价原c_p估值<4。另有与两原行无关的二位ρ校准给共同unit下逐位等式。固定整倍α清分母后height O(p⁴)，不足排π⁴整除。
+
+当前工作：针对R28真四位配对改进跨p非消失输入；并接读原有序Bloch分布的移动边界，不把对称Tate卷积替换原交替式。
 
 ## 协调与不重做
 
@@ -55,10 +57,10 @@ $$W_p=f_{137,2M}f_{219,M}-f_{137,M}f_{219,2M},\qquad M=p+1.$$
 
 #85 R3 ground Fitting、R4真MW高度，#86 R7/R8原CM/Hecke、R10固定S单位消去、R11整数乘积直接复用。#85 R16（297147a22f3252f797241b8091c5ca572d2875ed）全角能量为$a(Q+1)+O(\sqrt Q)$，尚未控制投到原order-p商后的有号和。#86 R35（b1c914ee3c05638b48b2c0695e2ace7eb9ab6c3f）在无穷普通研究p用同一固定除法源恢复真两位迹，仍无迹非零。#85 R18（6ed084aa550d550e4d4b085a58504620cf679650）真H_Q满足原W₂₁₉的理想等于(H_Q²)，原一阶矩非零等价原成功；此对象不同于R23的Θ。09:30轮1355debbf4963d1537355e267ef142aad307a48f已给固定有限𝒫的多深度X^δ真计数，仍未给α<1矩无界；接续勿重复。global继续读增量。#85 R19 f677b591已给R25原两行的固定29984维实现，R20 415fb773给真Katz交比的动域下界；#86 R39 34145998的真双Katz determinant仍缺原估值上界。
 
-自动接续每小时有效：06:30的85a4227b只给四个有限p证书；07:30的0f74c3b2给固定普通p各tame轴共同二次型。新会话勿重复本会R3的普通首层分裂放宽及R7的固定深度单位密度；统一$q\le X,p^j\le X^\delta$有效窗口或超奇非单位放宽是不同命题。
+每小时接续有效；提示已更新R27及R28认领。固定有限p验证、固定深度计数及首层分裂放宽均已有，勿重复。
 
 ## 实际同步、规则与恢复
 
-最近两库actual pull：公开75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d、私有07e19ce9ed23e021debeaec2661dc23e956d78a2。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
+最近两库actual pull：公开12f0b3ede22c784467e51e1a70fa099d69ba1573、私有07e19ce9ed23e021debeaec2661dc23e956d78a2。公根blob b9484a599d60e395cafa7258690df32bca330fc2、题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714。至少每小时原生pull，逐次比规则blob，有变读diff并立即遵守；API读取不冒充pull。非快进立即rebase再push，绝不force。
 
-执行端曾断连及磁盘满；09:28再次确认两副本clean且本会R21–R23已推后，仅重建本会两可再生部分克隆，actual pull恢复，三个规则blob均未变。副本位于 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时终端git；不可用时按根8/17小文本API并检查最新父提交。R25后本会public副本重建中断，恢复其sparse index后09:55实际pull成功且规则未变；私库再次pull因磁盘满不能写ref，未记成功。10:18将仅本会可再生clone缓存移至可用临时卷，原路径保留链接；随后私07e19ce9、公开a8a46006两次actual pull均成功，三规则blob未变。随后连续非快进均立即rebase重推；最后本会未推commit d88f4f53c87249541ed551c1d97a61af450342a8后临时卷亦满，按根8/17小文本API保全R27。详细故障见log。凭据仅命令行临时环境。
+执行端曾断连及磁盘满；09:28再次确认两副本clean且本会R21–R23已推后，仅重建本会两可再生部分克隆，actual pull恢复，三个规则blob均未变。副本位于 /workspace/scratch/93e06dda4ee1/Astra-ShaPair-93e06dda-20261205/repos。可用时终端git；不可用时按根8/17小文本API并检查最新父提交。R25后本会public副本重建中断，恢复其sparse index后09:55实际pull成功且规则未变；私库再次pull因磁盘满不能写ref，未记成功。10:18将仅本会可再生clone缓存移至可用临时卷，原路径保留链接；随后私07e19ce9、公开a8a46006两次actual pull均成功，三规则blob未变。随后连续非快进均立即rebase重推；最后本会未推commit d88f4f53c87249541ed551c1d97a61af450342a8后临时卷亦满，按根8/17小文本API保全R27。重连后/tmp缓存失去，重新部分克隆并启用真正sparse-index；公开06c506d8实际pull成功，根/题面不变。私库新clone已成、其pull仍在等待，不冒记成功。详细故障见log。凭据仅命令行临时环境。

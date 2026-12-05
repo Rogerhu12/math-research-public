@@ -65,3 +65,8 @@
 ## R27：一个固定椭圆单位的完整 connected Haar 原首位
 
 全文：[R27](results/R27-original-ordinary-digit-from-a-fixed-unit-and-connected-haar.md)。在Σ(logp)/p发散的一族普通研究p上，一个固定整数A生成Fp*；以固定regular elliptic unit e_A及一次primitive恢复整个R25 K_p的三个真群概形Haar积分。只用固定w、Dlog e_A、x及Dx即可作预定特征零群迹；保原旧点与符号，落√d·Q(i)，固定分母×α²清整，复界O_A(p¹⁰(1+logp)³)。这是对该预定trace的界，任意modπ读数的固定域短代表本来平凡存在。只匹配原CLS一位；未证其非零或在无穷p不被π整除，未转移旧R68另一原读数的全深估值。
+
+
+## R28：两个固定简单极核的完整原四位判据
+
+全文：[R28](results/R28-two-fixed-kernels-for-the-full-original-ordinary-fourth-digit.md)。所有充分大普通研究p，固定u₁=w与u₂=w·w∘[2]/2，对原Robert的一、二阶导数作一次有限平坦Haar，得到√d·Q(i)的N_{j,h}，模π^h无精度损失。3N₁,₄+N₂,₄/4非零modπ⁴当且仅当vπ(c_p(d))<4；可再用独立于两原行的ρ二位校准，得到共同unit下完整π⁴等式。固定整倍α清分母，h=4的特定Gaussian整数O(p⁴)，原跨p估值上界仍未证。原Teich值非零不推出其Gaussian近似trace复非零。

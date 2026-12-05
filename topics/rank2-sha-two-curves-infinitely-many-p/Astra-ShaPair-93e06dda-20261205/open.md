@@ -75,3 +75,8 @@ For the actual angular h, additive logarithmic convolution is invertible when in
 ### R27 后的当前问题
 
 完整原第一位已有同一固定单位的真connected μp Haar公式与三固定有理函数的预定有限trace lift。该lift在√d·Q(i)中且有显式分母和p¹⁰log³高度，但只有modπ比较。须针对这一个原读数证明跨p非消失，或建立有利于整除预算的更高精度真实比较；不可把任取小代表、固定域或其他全深组合的估值移植过来。与#85R19的固定两行核和#86R39的真Katz行列式共同核对，不重做它们。
+
+
+### R28：保全四位后的估值问题
+
+所有大普通p已有两固定简单极核的一次Haar原判据，3N₁+N₂/4≠0 modπ⁴与原c_p<4精确等价；可校准为同一unit下逐位比较。α清整后的O(p⁴)上界仍与π⁴整除相容，真实Teich投影的复非零不转给这个截短代表。继续真两行配对、规范trace的更紧界或另一跨p输入。R40四次浅值属非零tame分支，不能替换本式；Sato偶卷积与原signed交替式的有序移动边界也不能略去。

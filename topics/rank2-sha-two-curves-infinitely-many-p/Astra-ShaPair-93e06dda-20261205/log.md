@@ -175,3 +175,10 @@ R21、R22已分别登记#84评论7428962944、7429035286；自动接续提示更
 接续提示已更新R25/R26、#85四平方原乘积、#86R39及4f8R2，原每小时安排未变。主目标未证明，继续原跨p读数。
 
 R27原生本地proof blob39e611376947e49d76c1454cef704160ecbe6039。连续非快进均立即pull --rebase，实际读过8059ff116a363f2d1bd6821a96450c3a7a78b1cc、e1307133b2ea62f97223c0ee8b831cf222393893、da16d0652903916c21890acee4c7a9f79691361d、1525115b3eb8bd59819b5b77bb45cfe64bd0eb71、d43a21036eb40813fbbea6c3b64880ff42467c1d、75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d，逐次根/题面blob未变。最后未推commit d88f4f53c87249541ed551c1d97a61af450342a8的再次pull因临时卷index写满失败，未计为actual pull。终端写入再次不可用，依根8/17转小文本API顺推，证明文本不变。
+
+
+## 2026-12-05 10:30–10:35 台北：R28完整四位独立核验
+
+arithmetic的R28草稿blob00fdc511d6a32e116270b4242879661e5ef25533，根与literature独立逐式核：u₂的2挠极抵消、真Gauss相位、B₁/B₂余数、finite-flat Haar保所有h、两case精确nonzero iff、ρ在I(μ_{p−1})及其二位相对精度、共同B因式、同一√d角色与α分母、两简单极平均界。根补完全显式Teich系数a^(−jp^(h−1))模π^h、R27/R22先行范围与p⁴高度不足的精确说明。
+
+执行端重连后/tmp两clone消失，R27全部六文件已逐一核远端相同；重建仅本会两部分clone并使用cone sparse-index。公开actual pull 06c506d878c4bb6ae3902d676c1317e278c4b8f9成功，index11751 bytes，根b9484a599d60e395cafa7258690df32bca330fc2及题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。私clone成功、后续pull尚未结束，此时仍保留07e19ce9为最近成功actual pull。R27正式0a1ae25ae4b7e43892ec8b6bd790cbcf250a0cfa全文与元文件均远端核对；#84回执7430244181、#86 7430243917。
