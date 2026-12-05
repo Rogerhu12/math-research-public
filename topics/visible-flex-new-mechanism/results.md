@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Four material latitudes on two displaced caps](results/R939-four-material-latitudes-exclude-six-previous-cylindrical-placements-and-three-of-four-new-placements-fail-the-opposite-normal-balls.md) Six retained bands fail their separate leg windows. One newly moved band retains its aligned-normal window.
+
 - [Three moving spindle and cone sections exclude a thick completion at the original pole height](results/R939-all-three-spindle-and-cone-sections-at-the-original-pole-height-exclude-a-thick-completion-in-either-global-normal-orientation.md) Run 47481497143 builds both complete curved joins at each time, then excludes both possible global normal orientations from hard witnesses alone.
 
 - **已证明** [两整球scale伴随及Cartesian形导](results/R939-two-exact-cylinder-adjoints-give-the-whole-spherical-scale-mismatch-a-cartesian-shape-gradient.md)（fbf6fdc2/11422132）：两个同一精确DtN算子的adjoint纳入全部极尾和共同参考的移动评价；得到固定物料stress S及任意多真实XYZ列的导数。真正同g帽的δI=0不等于共同图的帽scale不变；有限图须另付两谱畸变、全域chart与sup误差。
