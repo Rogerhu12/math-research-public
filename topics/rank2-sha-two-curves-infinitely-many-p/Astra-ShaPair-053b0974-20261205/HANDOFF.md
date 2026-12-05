@@ -41,7 +41,7 @@
 
 - R96在R81进程加311独立负号，TYZ两个真Rédei rank与原old/split新p toric test给两负母quadratic分量非零。实际点degree有界、formal log估值O(p²)，任固定m方向的原H-jet共同integer denominator有logD_H≳(2^(-7-m)/3)HlogH。此为nonprincipal实际target费用，不是usual成功p。
 
-- R97：真实两原乘积八方向四次像已付。惯首壳C4∈p⁴，第一位为原fixed h_(p+1)/p³；ordinary anchor证明旧Q(1)非零，故首个非零C_k恰k=s，v(C_s)=s+½v(a137a219)；任预定330个初值的越壳条件恰Σc_a(logγ)^a=−C4。可逐p取整中心，不可据此声称共同k中心。固定代数线性微分算子不能杀水平constant。八维真同窗能量临界发散，physical像格log index O(H^(9/8))，保原positive target的2^-14 HlogH下界；固定各向异性v给全惯处同一条kernel商线，积分格恰付½HlogH。新精确平方C_s²=固定代数因子·ω_p·a137a219·logϑ(g)^(2s)，ω_p∈μ_(p−1)；两独立单方向所需中心至少一个超越。固定四阶scalar在(−b/p)=−1精确读4 min v(γ_i^n−1)，其quadratic determinant主项在marker split，非target母数。真分子新增母数=gQ/gcd(U,gQ)，高于H的同一native单列成本是max；深principal U无条件p-unit，区别仍在V的次阶。八方向素真逆格A_b^-1V=T_i²V，原K_b measure支持ℓ_i²Zℓ_i；单列收益须另证。未给全局class或预算矛盾。
+- R97：真实两原乘积八方向四次像已付。惯首壳C4∈p⁴，第一位为原fixed h_(p+1)/p³；ordinary anchor证明旧Q(1)非零，故首个非零C_k恰k=s，v(C_s)=s+½v(a137a219)；任预定330个初值的越壳条件恰Σc_a(logγ)^a=−C4。可逐p取整中心，不可据此声称共同k中心。固定代数线性微分算子不能杀水平constant。八维真同窗能量临界发散，physical像格log index O(H^(9/8))，保原positive target的2^-14 HlogH下界；固定各向异性v给全惯处同一条kernel商线，积分格恰付½HlogH。新精确平方C_s²=固定代数因子·ω_p·a137a219·logϑ(g)^(2s)，ω_p∈μ_(p−1)；两独立单方向所需中心至少一个超越。固定四阶scalar在(−b/p)=−1精确读4 min v(γ_i^n−1)，其quadratic determinant主项在marker split，非target母数。真分子新增母数=gQ/gcd(U,gQ)，高于H的同一native单列成本是max；深principal U无条件p-unit，区别仍在V的次阶。八方向素真逆格A_b^-1V=T_i²V，原K_b measure支持ℓ_i²Zℓ_i；单列收益须另证。L(Y0K)虽杀壳常数，每个大惯p仍有首非整位，真实图powers付½HlogH。未给全局class或预算矛盾。
 
 ## 当前路线与未付处
 
@@ -55,7 +55,7 @@ R93已付两原同一minor的线性列窗；R95已付真实十列全位index及�
 
 21:44执行环境恢复，公私库重建partial clone并真实pull，分别读c7e200fb、17d830ad；三规则blob未变。此前离线API保存不称pull。
 
-- public_read_commit: c5a29e7b08bb3d373b729b49edf5e7ef024a2816
+- public_read_commit: 2dfa87e3440deb342cf93900b889bc752eae219b
 - private_read_commit: 17d830ad3c89a6300cb9e37fa74254a48cccd4e7
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

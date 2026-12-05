@@ -306,3 +306,8 @@ R1–R70及此前补篇完整记录见[前段结果目录](notes/results-through
 ### R97 补篇 — 八个方向素的真native逆格
 
 [完整证明](results/R97-supplement-the-native-inverse-at-the-eight-direction-primes.md)。每个方向ℓ_i按place选vγ=1，由原Igusa/flat全盘整比较，T²A_b=c(1+TE)，TE在positive finite jet模ℓ幂零。故同一真格A_b^-1V_H=T²V_H，指数2Σ_(4|n≤H)n；原K_b的bounded Amice measure确支持ℓ_i²Zℓ_i。normalized半权标量、unramified descent及完整jets均保留。这是实际support和整体格，不直接给单列同样index收益。
+
+
+### R97 补篇 — 恢复两Hodge因子后的真Picard–Fuchs输出
+
+[完整证明](results/R97-supplement-the-restored-picard-fuchs-operator-and-its-first-integral-loss.md)。固定U=L(Y0K_b)=W²K_b''/Y0³确消水平常数，保eligible惯首壳解析及真ordinary bounded前件。但每个充分大惯p，在首非零固定r-tame扇，Φ0²f_r的r+p+1系数首败为2c k_r/p，真monic L输出p+r−1位仍价−1。故实际U图的共同power-jet分母≥½HlogH−O(H)，BCL size不可加；不声称U单列已有该下界。杀meromorphic中心并未去掉真实首Newton费用。

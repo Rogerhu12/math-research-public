@@ -454,3 +454,13 @@ root实际读R49 blob471a7a76真v2公式及Grieve–Wang2020作者版Th4.3(i)定
 root/global全文核ff1f61ac706d0ca07962822b9197fea829dd9ada，根重读R65 arithmetic-Schwarz blob52f5fb26和R75原算子，确认对非unit同源的中心归一不是额外半权norm。T²A=c(1+TE)，positive模ℓ收缩给各H兼容整逆；faithfully-flat Igusa比较下降原格。所得index不当单列credit，交由original在实际Hankel重算。
 
 21:44公私两库重新partial clone并实际pull成功，读c7e200fba2d48c250d593f1274f5ed576bec9e73、17d830ad3c89a6300cb9e37fa74254a48cccd4e7；三规则blob均与已读版本相同。原分子/一列cokernel已API推e14900cd3009b5ea0a34e6730e7392ee57ad7ee3，未冒称其为git pull。全题peer32H、私bsd19H在21:32增量无137/219新principal供给。
+
+
+### 2026-12-05 21:51 UTC — 真PF消常数对象的首Newton成本
+
+root/global全文核6d08035378f63bec405e6afd2fc9cd203012f8a2。L(Y0K)=W²/Y0³ K''由W'/W=−a直接算；几何KS pivot保障good integral monic。固定r扇A_b(r)单位使原physical inverse在该扇整，Φ0²再经二阶项留下精确价−1。根分别记录局部size、共同graph powers与单列的不同范围。此为被完整费用阻止的具体新对象；转向一次真正CM差分及同一Hankel。
+
+方向素逆格已native推0bf2265eb39dfa805fe4b4895b08011c5d207c81，末次真实pull读c5a29e7b08bb3d373b729b49edf5e7ef024a2816（21:50），两公规则blob未变。
+
+
+2026-12-05 21:56:01 UTC：原生已形成PF补篇10e3a4e9；发起push时exec CreateProcess返回No such file or directory，未启动push进程。保留相同完整稿，按远端own HANDOFF与expected_sha核对后API同步；不是新的git pull。

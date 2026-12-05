@@ -306,3 +306,8 @@ gcd公式无需(V_n,Q_n)=1，按p|V或p∤V两支由(U,V)=1给出。GW只控制�
 ### R97 方向处收缩只在正确支上
 
 D_i对γ↔γ^-1不变，因此可为标量格选择vγ=1；其它方向norm互素保证真unit substitutions。它不授权把全局u缩放成u/∏ℓ²，后者在其它惯处不保原native整模型。长度按原positive 4-sector计数，一列收益另证。
+
+
+### R97 PF输出不能混同无极与整性
+
+L的整monic性来自好GM模型和KS cyclic pivot，不能只以Wronskian非零代替。首非整检测取固定r-tame部分、所有p足够大，无需joint/marker条件。全图powers才给½HlogH费用；单列系数、小图及外幂各为不同量。
