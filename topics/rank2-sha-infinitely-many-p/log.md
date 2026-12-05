@@ -117,3 +117,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-05 22:37:44 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜公开run47576084596在工作流解析阶段失败、无jobs；将包含`--only-binary=:all:`的pip命令改为YAML block scalar，静态解析通过，推送重新触发。数学脚本及参数未改。
+
+
+2026-12-06（Asia/Taipei；2026-12-05 22:51:26 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1177 双导子真实首矩对 q≤p^(2−ε) 一致，给密度一 p 上每个可用惰 q 的所有忠实实际 Heegner 投影非挠；原生辅助秩一簇的指定 primary 通常 Sha 为零。Fouvry 完整例外界给同一小 q 池，二点短关系计数使其中1−o(1)比例检测原固定 Mordell–Weil 子群。 根逐项审双模射线格 primitive 计数、Ramanujan核负项、完整模四轨、导数不作临界值等变、真实q toric测试、复合导子高度与Baker全点界；复核Fouvry原文Lemma7完整例外量及二点短关系分母预算。无新本地数学计算。 主目标仍未完成，继续原指定门。

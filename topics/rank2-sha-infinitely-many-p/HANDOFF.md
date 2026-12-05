@@ -20,23 +20,7 @@ R295/R297原entire $S=\sigma^{34}x^2P_4(x^3)$、$P_4(X)=(X+17)(X-136)(X^2-68X/7+
 
 R1147–R1163 的全部已付预算、原样本窗口、普通与惰性精确 content、2/3/17 临界量及公共计算已归档于 [完整交接](notes/2026-12-06-handoff-through-r1172.md)。净高度预算仍有正缺口；原点指定系数不得当作泛点 content。全部原公式仍以原结果文件为准。
 
-- [R1164](results/R1164-the-first-fixed-low-weight-katz-value-and-its-marked-prime.md)：实际权六忠实首矩给密度一的复非零；原Katz插值Gauss赋值精确，$vF^-(t_2)=2+vD$。原whole失败仍只迫具名素位 $vD\ge2$；相邻共轭素位不重复计收益。
-
-- [R1165](results/R1165-the-original-signed-logarithm-and-its-wild-trace.md)：原带符号对数双素位精度及非零 wild 迹；去共同尺度后固定 p 的有限字母饱和类精确读原 M′。实际 Heisenberg 相关排除有界 L² 余边界，尚无跨 p 非零。
-
-- [R1166](results/R1166-negative-neighbour-selmer.md)：真实负号权二邻曲在密度一 p 上秩一、通常 Sha 有限；原/邻实际剩余条件互补，s′∈{s,s+2}。指定邻 Sha[λ]≤1 则原 usual Sha[p∞]=0，所需横向界仍待证。
-
-- [R1167](results/R1167-sixteen-coherent-orbits-and-the-original-algebraic-quadrature.md)：原 S 恰有十六个 coherent 点轨，十二点非挠；固定四项求积含 O、二挠与两共轭 √5 轨，给严格但不足的 Gaussian 预算增益。
-
-- [R1168](results/R1168-fixed-curve-heegner-points-and-faithful-residual-support.md)：固定 E137 真 H₂p-Heegner 点高度 O(log p)，全部忠实复投影非挠；Baker 高度下界给至少半数忠实 mod p 支撑。原 χ̄p 及指定 CM 槽尚待选中。
-
-- [R1169](results/R1169-fixed-torsion-translations-and-opposite-ordinary-ray-words.md)：固定扭点参考保留原 Jacobi 标记；同一固定域两边读取未稳定射线字，真实质量校准与固定饱和格给原 M′ 的相容同余。无穷 p 非零尚缺。
-
-- [R1170](results/R1170-the-original-whole-theta-section-and-fixed-quartic-integer.md)：同一 p 统一所有 prime-to-p 扭点，原 M′ 消失迫整 theta 截面 p^(j−1) 整除；四次射线整数的截断赋值精确读 M′。横向非零待证。
-
-- [R1171](results/R1171-principal-gram-and-joint-frobenius-phases.md)：全普通角 Gram 给 principal 六维注入；真 S/H3/H5 的联合相位为不同 Poisson 乘积，系数能量分离且每个大 dyadic 区间有增长比值。尚缺 2/17 逐项分母控制。
-
-- [R1172](results/R1172-the-prescribed-heegner-component-as-a-miller-norm.md)：原生 χ̄p⁻¹ 的指定 CM 槽等价于单侧 Miller 普通范数非 p 次幂；所有有限估值皆 p 倍，剩真实单位/类群。惰性 q 检验在该类非零时比例 1−1/p。
+R1164–R1172 的原标记、实际 Selmer 条件、整点支撑、联合相位及 Miller 范数门逐字保存在 [截至R1176的交接](notes/2026-12-06-handoff-through-r1176.md) 与原结果文件。不得以复非零、邻素位或有限层比值代原导数。
 
 - [R1173](results/R1173-the-original-fourth-harmonic-toric-measure-and-one-sided-katz-square.md)：原四次谐 N=M×整单位；固定 L(ψ⁹,5) 非零使 F₄ 单位；真实全层 HT/Waldspurger 给 (F₀)=(M²)、vD=2vX₁−2。F₄ 的权二全大 p 非零已证，原需无穷 p 的 vX₁=1。
 
@@ -48,13 +32,15 @@ R1147–R1163 的全部已付预算、原样本窗口、普通与惰性精确 co
 
 - [R1176](results/R1176-fixed-critical-centers-and-the-unique-auxiliary-selmer-line.md)：固定权四消去正侧剩余Selmer；单惰q的真实BK线唯一且无有限项，Y₊的(σ−1)本原性等价原z的q检测。固定权十在3/4输入给同一邻λ₅的Sha零，原λ₁仍未付。
 
+- [R1177](results/R1177-two-conductor-moments-and-fixed-mordell-weil-detection.md)：q≤p^(2−ε) 双导子首矩对全部q一致；真辅助点全忠实轨非挠、原生辅助簇 usual Sha[ϖ∞]=0。大量小q中1−o(1)检测固定MW，原 σ−1 指数尚欠。
+
 ## 当前接续
 
-global：真实四次射线整数、单侧 Katz 平方与 small Gaussian ratio 的 Fermat 商加权读数；继续横向非零。arithmetic：R1174/R1175 的原生 mod p/特征零桥已付；审固定正号消失、大小可控惰 q 的双导子点及原始指数，不能以其他角色非零代指定 Zp。projective：原比值与 2/17 临界相对估值；有限精度自动性及 Thue–Mahler 非中央读数尚不能付主门。
-
-二进制首层的[完整逐项比较](notes/2026-12-06-exact-first-binary-digit-of-the-original-coefficients.md) 已审：交替奇偶bit串且含bit1给v₂(S/H3)=−1；不含则≥0。该族零密度。已提交同时观察原两源v₂/v₁₇的公开Actions脚本，首run47576084596因YAML plain scalar内`:all:`后的冒号解析失败，jobs=[]；现将pip命令改为block scalar并重新触发。仅语法静态检查在本地，新数学计算均在公开作业。
+global：已审全深四次轴修正稿待独立推送；继续原投影与固定3次扭参考。arithmetic：纯q唯一剩余素位及真实σ−1指数，不能用辅助秩一有限性代原门。projective：2处同一Gauss半径逆已独审，固定窗比值解析稿待独立推送；17处原投影primitive及同一S的第6导数校准继续根审。22:48 UTC终端因磁盘满后离线，实际pull恢复持续重试；已审结论改用可用连接器提交，本地未推R1177须恢复后核对再对齐。
 
 ## 公共计算回执
+
+原两源异常处公开计算 run47578520860/job145857362272 成功，脚本check-theta-ratio-exceptional.py，--sixth768，独立raw jets至72，110个binary及7个charge见证通过。规范估值行SHA256 4897999b0e7c26e2fca3cc6801f2fea1971d37da41b7003cd3da64be8a97d8c5；完整stdout SHA256 f8a1e211c94abaeebfc243cb90ace5df75477a6a631f6c21ea7f4443d72578ea。此前47576084596仅YAML解析失败，已修复。
 
 新数学计算只在公共Actions。R1149 run47553507568/job145778298957（max-n24,prime-bound97）成功，三源Toda对独立Abel jets；stdout SHA256 2495bbbd973f2a65e9ca8871c3d1d52d81d222f15a25704e0ffb96e9d80d3883。R1151 run47559172980/job145796195756（primes23,29）成功，stdout SHA256 757e6fec9cff4b5b14388bef80094b2a2ee6a389a41111678dd016b3f9ba5f4d。
 
@@ -69,5 +55,5 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 根及题README完整已读；每小时至少实际pull，每次比较两README，有变只读差异并立即执行。每条结论即推，非快进立即pull/rebase再推，不force；不改根LOG；凭据仅命令行。显式Astra/ultra子代理，专职global。单md≤100KB，HANDOFF≤10KB，open尽量≤30KB。断连仍推导、保存稿和退避恢复；API不冒充实际pull。
 
 - 公开最后成功实际 pull：2026-12-05 22:43:28 UTC，读到 17a1fc8e6c225b11a77bde894bb15ef30a7104dc；根/题README相对上一读点diff空，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。
-- 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64与实际ff-only pull接通，稀疏索引正常。
-- 本次API根/题规则核验：2026-12-05 22:00:01 UTC，读到a71454b4b2c059a2363d0625e363f39289bdd363，hash仍同上。
+- 私库最后确证实际pull：2026-12-05 21:59:43 UTC，77f45177ee1efb61040a6e3b3f7101d6a43441f8；根README相对已读9a3bfba1b4f78adcb1da7499d96d1265c9f1e5a7的diff空，blob仍 f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE确证仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）；多浅边界经局部deepen64和实际ff-only pull接通，稀疏索引正常。
+- 本次API根/题规则核验：2026-12-05 22:51:26 UTC，读到d2efb5c8b1843437d01c49d96b71303dfca3b4b2，hash仍同上。

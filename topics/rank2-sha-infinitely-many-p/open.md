@@ -212,3 +212,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1176 后的原门
 
 [固定临界中心、唯一辅助 Selmer 直线与同一邻簇的另一指定素位](results/R1176-fixed-critical-centers-and-the-unique-auxiliary-selmer-line.md) 已登记。原 λ₁ 与 λ₅ 相差非平凡反圆分角色，后者的本原生成元不能选择前者。辅助 Y₊≠0 也不能替代 Y₊∉(σ−1)L；须证明无穷 p 的真实原标记非零，或其完整 Zp 特化非零。
+
+
+## R1177 后的原门
+
+[双导子整轨首矩、小辅助素数与固定有理点检测](results/R1177-two-conductor-moments-and-fixed-mordell-weil-detection.md) 已登记。高度排除全点 p 整除，固定有理点也被大量 q 检测；两者仍未支付原指定字符的 σ−1 指数，不能替代 R1174/R1175 所需原 z 或 Zp 非零。继续指定指数及纯 q 唯一素位输入。

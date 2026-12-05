@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1177（已证明）**　[双导子整轨首矩、小辅助素数与固定有理点检测](results/R1177-two-conductor-moments-and-fixed-mordell-weil-detection.md)。双导子真实首矩对 q≤p^(2−ε) 一致，给密度一 p 上每个可用惰 q 的所有忠实实际 Heegner 投影非挠；原生辅助秩一簇的指定 primary 通常 Sha 为零。Fouvry 完整例外界给同一小 q 池，二点短关系计数使其中1−o(1)比例检测原固定 Mordell–Weil 子群。
+
 - **R1176（已证明）**　[固定临界中心、唯一辅助 Selmer 直线与同一邻簇的另一指定素位](results/R1176-fixed-critical-centers-and-the-unique-auxiliary-selmer-line.md)。固定权四中心使原生正号剩余 Selmer 在所有充分大分裂 p 消失；任一 vₚ(q+1)=1 的惰辅助素上，两份真 CM 形式的离散 Selmer 同为一条无额外有限项的线，实际辅助点的统一元本原性恰检测原标记点类。固定权十还给同一负号邻簇的 λ₅-primary Sha 在相对密度3/4输入上为零。
 
 - **R1175（已证明）**　[真实 Heegner 逆极限及固定原曲线的特征零通常 Sha 判据](results/R1175-the-actual-heegner-limit-and-the-characteristic-zero-usual-sha-test.md)。同一环类点经普通单位根稳定、真实几何字符扭转和 corestriction 构造 Zp∈H¹(K,TπE)，其在两个 p 位均严格零。完整 p^M 层两惰素下降给 Zp≠0 ⇒ 原通常 Sha[p∞] 有限，允许 Zp 模 p 为零；其剩余类仍精确对应原指定 Heegner 分量。
