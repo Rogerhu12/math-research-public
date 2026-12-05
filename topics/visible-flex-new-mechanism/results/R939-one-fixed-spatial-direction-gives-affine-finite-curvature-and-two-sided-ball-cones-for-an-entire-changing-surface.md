@@ -102,3 +102,42 @@ There is a unique physical \(w\) with \(P_0^Tw=\xi\) and \(w\cdot e=0\), since \
 Use the convention \(II=-N\cdot D^2X\). At the center the new unnormalized unit-area normal is \(n=N-(N\cdot e)w\), its length is \(a=c/(s_1s_2)\), and a scalar ambient Hessian \(H\) gives new second form \([II-(N\cdot e)P_0^THP_0]/a\). For any specified form \(B_*\), choose \(H e=0\) and \(P_0^THP_0=(II-aB_*)/(N\cdot e)\). This determines a unique symmetric form on \(e^\perp\) since orthogonal projection along \(e\) is invertible from the tangent plane onto \(e^\perp\). Choosing \(B_*=0\) makes the new two principal curvatures zero at that point. Choosing the actual reference \(II_0\) when \(c=1\) matches its full second form there.
 
 For an explicit compact extension write \(x-X_0=y+ze\), \(y\perp e\). Multiply \(w\cdot y+y^THy/2\) by smooth cutoffs \(\beta(|y|^2/b^2)\gamma(z/d)\), each equal to one near zero, with \(0\le\beta,\gamma\le1\) and supports \(|y|<b,\ |z|<d\). The absolute longitudinal derivative is at most \((b|w|+b^2\|H\|/2)\|\gamma'\|_\infty/d\). Each prescribed ball admits positive \(d\) followed by small enough \(b\) to keep the support strictly inside it and this bound below \(1/2\). The map \(x\mapsto x+e f(x)\) is then a global diffeomorphism fixing the center and the entire exterior. Any finite set of distinct spatial centers away from the marked hard region permits the same simultaneous construction in disjoint balls. On compact parameter intervals with continuously chosen frames and bounded data, uniform dimensions and cutoffs give a continuous \(C^2\) family. Matching finitely many centers leaves the metric, curvature and nonlocal chords between them to be tested on the actual surface.
+
+## Finite full-vector steps with overlapping supports
+
+At one source point choose oriented orthonormal material coordinates for the current first form. Let \(T_1,T_2\) be the parent tangent columns and \(N=T_1\times T_2\). Write \(U_i=\partial_i(Y-X)\), \(n_1=U_1\times T_2+T_1\times U_2\), \(n_2=U_1\times U_2\), \(n=N+n_1+n_2\), and \(\ell=N\cdot n\). The two vectors \(U_i\) are independent three-dimensional increments. No disjointness of the fields contributing to them is required.
+
+For a unit material ray \(v\), set \(V=(\nabla^0)^2(Y-X)[v,v]\), using the parent metric's connection, and \(b=II_0[v,v]\). With the outward convention \(II_0=-N\cdot\nabla^2X\), the new signed numerator is exactly
+\[
+ D=-n\cdot(\nabla^0)^2Y[v,v]=b\ell-(N+n_1)\cdot V-n_2\cdot V .
+ \tag{7}
+\]
+For a source and target chord with parent displacement \(d_0\) and increment \(V=\delta d\), the corresponding identity is
+\[
+ n\cdot(d_0+V)=n\cdot d_0+(N+n_1)\cdot V+n_2\cdot V .
+ \tag{8}
+\]
+The terms preceding \(n_2\cdot V\) are polynomials of degree at most two in the actual coefficient increments if the spatial map and both its material derivatives depend affinely on the coefficients. If all displacements take values in one fixed spatial plane, \(U_i\) and \(V\) are in that plane, so the last term vanishes identically. For (8) this requires the chord displacement increment to lie in the source plane as well.
+
+Here is a constructive concave lower bound for each signed numerator. For any quadratic \(Q(z)=q_0+q_1(z)+z^TWz\) in the linear increment data, use the symmetric part of \(W\) and put \(Q_{\rm lo}=q_0+q_1(z)-z^TW_-z\), where \(W_-\succeq0\) is the negative part (\(W=W_+-W_-\)). Apply this prescription to \(\ell\), giving \(\ell_{\rm lo}\), and require \(\ell_{\rm lo}>0\). Apply it separately to the quadratic part of each of the two signed numerators, including its sign before forming \(W_-\). On a fixed plane each curvature ray or ordered chord needs only four scalar slope changes and two scalar components of \(V\). For arbitrary spatial changes there are at most nine scalar inputs. All of these pointwise quadratic forms can equivalently be pulled back through the known affine physical basis.
+
+For general three-dimensional increments subtract the following convex allowance for the omitted signed cubic, multiplied by the absolute coefficient of \(n_2\cdot V\):
+\[
+ R_\eta(U,V)=\frac{\|V\|^2}{2\eta}
+          +\frac{\eta}{8}\big(\|U_1\|^2+\|U_2\|^2\big)^2,\qquad \eta>0.
+ \tag{9}
+\]
+The bound follows from \(\|n_2\|\le(\|U_1\|^2+\|U_2\|^2)/2\) and Young's inequality. A supplied constraint \(\|V\|\le b_*\) permits the alternative allowance \(b_*(\|U_1\|^2+\|U_2\|^2)/2\). The quartic epigraph in (9) uses two nested rotated second-order cones for the squared norm and its square. The signed quadratics need only squared norms of the negative spectral factors. In the plane case take \(R=0\). Denote the resulting concave lower estimates by \(d^\sigma_{\rm lo}\) for \(\sigma D\) and \(p^\sigma_{\rm lo}\) for \(\sigma\,2r\, n\cdot(d_0+\delta d)\), where \(\sigma=\pm1\). The cubic allowances for these two quantities carry factors 1 and \(2r\), respectively.
+
+With \(P_v=T_1v_1+T_2v_2\) and \(\delta P_v=U_1v_1+U_2v_2\), sufficient finite tests are
+\[
+ 2B P_v\cdot(P_v+\delta P_v)+d^\sigma_{\rm lo}
+                       - B\|P_v\|^2/\ell_{\rm lo}\ \ge0 ,
+ \qquad
+ 2d_0\cdot(d_0+\delta d)+p^\sigma_{\rm lo}
+                       -\|d_0\|^2/\ell_{\rm lo}\ \ge0 .
+ \tag{10}
+\]
+Each is a superlevel set of a concave, conically representable function. In the first inequality \(\|n\|\|P_v+\delta P_v\|^2\) dominates \(2 P_v\cdot(P_v+\delta P_v)-\|P_v\|^2/\ell_{\rm lo}\) by a completed square and \(\|n\|\ge\ell_{\rm lo}\). The same square with \(d_0+\delta d\) proves the chord comparison. Testing both signs at every ray gives the actual principal curvature bound. Testing both signs at every ordered pair gives the rolling-ball exclusions of (2). The convex replacements, the area reciprocal and the two square comparisons have the exact values and first variations of the original inequalities at zero. These tests allow fully overlapping Cartesian spatial fields and also apply to the real increment of a nonlinear candidate measured at a specified amplitude. Convexity in the proposed coefficients requires that their induced increments be affine. Global embedding, and the continuous coverage of points, rays, pairs and time, are separate hypotheses in using these pointwise tests for a full tube.
+
+Two successively chosen one-direction maps suffice for exact local metric and second-form interpolation at any of the finite centers of the preceding section. In the original \(G\)-orthonormal principal frame use \(\operatorname{diag}(1,s_2^2)\) as the intermediate metric. Each of the two successive comparisons has one relative eigenvalue equal to one. The compact shear construction therefore attains both metrics exactly, and the last shear can prescribe the desired second form in the final material frame. Compositions of the two ball-preserving maps still fix their centers and ball exteriors.
