@@ -632,3 +632,7 @@ Thorner–Zaman给的∏_{actual A_H}ℓ>H^{1/3000}使用同一H-jet与R77在非
 ### R82：共盘原始输入与原方程的物理输入分清
 
 R82 的 one-sided $U_i$ 已把 raw arch 费用降为 $C^n$，并保持同一解的全位共同分母 $e^{O(H)}$。原 physical $Y_i$ 首项在 $v\mid\bar\alpha_i$ 必须支付 $\bar\alpha_i^{3n}$，所以其共盘界不可成立；R81Support 强制实际最大 norm 增长。对 $T_{\bar\alpha_i^{-3}}Y_i$ 的普通整性可独立验证，但惰 place 的 norm-one 恒等不再适用，不能直接搬用原 $H/[p(p+1)]$ 预算。
+
+### R78 列符号：新增坏素数因子必须扣除保留行数的变化
+
+$rational\ \pm1$ 不另生有限位分母，允许细进程非零证明仍有效。但 cofactor 展开只留下 $h=s-b+1$ 行的原未改号行列式。固定 $b$ 的基线损失是已证公式的 $O_m((b-1)s\log s)$，不是对真实 valuation 的上界；$b=s$ 的全首项增益不保原二次阶乘项。

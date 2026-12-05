@@ -179,6 +179,10 @@ root全文核5cc8e05c3258a28c2748ebf262460819519a5039，global独审通过。Ouy
 
 root全文核3425b01ec50cd9dab7f4389b58f23fce425d0de3；global提供最终版，弃未登记LO/GRH粗版本。Thorner–Zaman原刊Th3.1的Q^{521}阈值、degree-one、(DQn^n)^{-5}下界及modulus无额外素因子已核；固定F的C和h≤16B、Q≤C B⁴给2084/3000与21/3000，压R77稀例外并保同一实际jet。17:19新公clone已真pull51ccd05228979cf9ef7c196e5a4de12f786fb5a5，根/题面未变；原scratch路径被环境回收，公证明均由已推Git恢复。R81主篇#85评论7442028862。
 
-### 2026-12-05 17:29 UTC — R82 通过与登记
+### 2026-12-05 17:27 UTC — R82 通过与登记
 
 original 给出 cfe274a06d2ed897b7e10d2ccd71c4af69af7e64 的完整同一仿射解；根逐节全文复核，global 独审通过。根另从 Numdam 原文 Cor13.1 核得 degree/height/root-of-unity 参数，加入已提交 R81Support 4a670133 的实际支持后果。新结论只改善 raw 盘并精确界定必要 physical 费用，未宣称原 usual 非消失。
+
+### 2026-12-05 17:28 UTC — R78 有理列符号
+
+根与 global 分别全文复核 literature 的 e41a9ba022d6cca3d8249108e1f8d6c39ab5d48e。登记同一原 minor 的 sign 改号、精确 quotient 模公式和保留下来的全位 factorial；未混合不相容的两个预算。R82 已实际推至 963d6344，原登记时间更正为 native 提交的17:27。

@@ -440,3 +440,7 @@ R69 的 ξ_q 在删固定有限p后实为 everywhere virtual unit：旧坏处原
 ## R82 — 共盘 raw 解与物理原像必付的半范数因子
 
 [完整证明](results/R82-common-raw-disk-and-the-necessary-physical-half-norm-factor.md)。cofinite 双 bad 下，改用 $T_{\bar\alpha_i^3}\Delta_{1+\ell_i}^3$ 建同一全位兼容解：raw 系数统一 $C^n$，physical 系数 $C^n\ell_i^{3n/2}$，共同前 $H$ 分母仍 $e^{O(H)}$。在真实仿射超平面逐坐标取整处理旧低阶贡献；Mignotte–Waldschmidt Cor13.1 给方向比值的统一指数界。任意 exponential-denominator physical 解的每个首系数必须至少 $e^{-Cn}\ell_i^{3n/2}$；R81Support 再给 $K_H\ge c(\log H)^{3/2}$。raw/复缩放共盘不替代原等式未缩放的 physical 输入，主目标仍未证。
+
+### R78 补篇 — 有理列符号与严格扣净的部分首项增益
+
+[完整证明](results/R78-supplement-rational-column-signs-and-the-exact-partial-head-gain.md)。对同一原矩阵，在 $b-1$ 个指定行的细进程上仅乘 $\pm1$，保留非零及有效阶数窗口；除去 $h=s-b+1$ 个 bulk 列的真实 Mellin Vandermonde 后，all-bad 给恰 $b$ 个首项因子。Laplace 展开仍保 $h$ 行原 minor 的普通/惰全位阶乘基线；固定 $b$ 保首项，$b=s$ 则只留一行基线。此为同一实际 determinant 的精确交易，并没有独立的新原非消失。
