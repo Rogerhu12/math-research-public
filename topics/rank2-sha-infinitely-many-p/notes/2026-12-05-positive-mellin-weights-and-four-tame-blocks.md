@@ -54,6 +54,24 @@ $$
 $$
 For $a=O(p)$ the window still has a bounded number of columns after a fixed ray partition; for the five raw digits the possible nonsuppressed terms have $j\le4+\lfloor(a-1)/(p-1)\rfloor$. The term $p c_m$ in the trace remains separate. This observation permits wider windows, at the cost of a larger fixed number of columns.
 
+## A single trace for the exact valuation inequality
+
+Put $Y_k=B_k/p$ and $u_k=b^k\tau_k W_p(T)^k/p$, units for $k=1,2$. The congruences above give $Y_k\equiv u_k\mathcal M(k)\bmod p^4$. In the residue field, $bW_p(T)/(\zeta_p-1)=1$ since the linear terms of $W_p(t)$ and $\eta(t)$ are $t$ and $bt$. Write $\lambda=\zeta_p-1$. Then $p/\lambda^e=\prod_{a=1}^{e}(1-\zeta_p^a)/\lambda^e$ reduces to $\prod_a(-a)=-1$. The leading-coefficient calculation for $\tau_k$ above gives $\tau_k/\lambda^{e-k}\equiv e/(e-k)!$ in the residue field. Wilson's theorem yields $u_1\equiv1$ and $u_2\equiv-2$. These residues hold modulo $p$ in the completed unramified coefficient ring: inertia acts on $W_p(T)^k$ by $\omega_p^k$ and on $\tau_k$ by $\omega_p^{-k}$, and $b$ is unramified.
+
+Since $\mathcal M(2)/4-\mathcal M(1)\in p^3W$, if $v_p\mathcal M(1)=2$ then $3Y_1+Y_2/4\equiv\mathcal M(1)\bmod p^3$ and both this quantity and the original moment have valuation two. If $v_p\mathcal M(1)\ge3$, then also $v_p\mathcal M(2)\ge3$, so
+$$
+ 3Y_1+Y_2/4\equiv3\mathcal M(1)-\mathcal M(2)/2
+ \equiv\mathcal M(e)/e^2\pmod{p^4}.
+$$
+The double zero exhausts these two cases. We obtain a single fixed-field inequality equivalent to the complete original sufficient test,
+$$
+ v_{\mathfrak p}D_\varpi^{p-2}S(O)<4
+ \quad\Longleftrightarrow\quad
+ v_{\mathfrak p}\left(\sum_{0\ne P\in E[\pi]}
+ \big(12\widetilde W(P)Dg(P)+\widetilde W(P)^2D^2g(P)\big)\right)<5.
+$$
+The equivalence concerns the threshold. When the first normalized moment has valuation two, its higher numerical digit may still depend on the units $u_k$.
+
 ## Sources
 
 - [R1142, The original fourth digit is a ramified elliptic-unit logarithm](../results/R1142-the-original-fourth-digit-is-a-ramified-elliptic-unit-logarithm.md), for the original measure, the rank-two Mellin cancellation and the formal-period normalization.
