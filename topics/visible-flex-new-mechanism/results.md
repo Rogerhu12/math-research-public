@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [Two fixed poles and a widening spindle force a positive image displacement](results/R939-two-fixed-poles-and-a-spindle-opening-from-a-narrow-section-to-a-spherical-disk-pay-a-registration-independent-image-displacement.md) 全时S1.10/q.83/h.45→1的硬盘真法管、起末同标差>.9323、限定初接带后任刚姿未标差>.2566。
+
 - [Two opposite marked waist points enclose any final material pole](results/R939-two-antipodal-marks-of-the-true-waist-bound-all-final-polar-poses-from-the-actual-compact-and-quarter-time-worlds.md) 四个不同的先前实物均在1ppm逼末极范数<1.497，独立于任何末帽刚姿、纬面或材料相位。
 
 - **数值** [Three integrable Cartesian updates against one frozen midpoint immersion](notes/2026-12-05-47492608690-integrable-cartesian-projections-reduce-the-full-movie-error-against-its-frozen-midpoint-metric.md) give a 25-frame relative Gram peak of 0.165198, measured curvature 1.273163 and negative ordered normal-ball defects at radius 0.743 on three layouts.
