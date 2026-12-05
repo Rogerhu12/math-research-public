@@ -92,16 +92,6 @@
       "sha256": "483194561cace7422140cb5d790a39acfeae685719078733213f61e8b7c6a037",
       "files": [
         {
-          "name": "outer-held-0-0.npz",
-          "bytes": 464337,
-          "sha256": "e76a7d417110aac48d8934a825c1975c2c58407756eee8e97b59a1dc976e9175"
-        },
-        {
-          "name": "outer-held-1-0.npz",
-          "bytes": 734949,
-          "sha256": "7f6fb426675bb6da91ca7a59bedf01970f829d6a8c3c1a103c2fc651dd39f5fe"
-        },
-        {
           "name": "outer-positive-field-0.npz",
           "bytes": 103162,
           "sha256": "b38de7db35b432ff1421e5a21a9ab10fc60dede21a278b738348adb1d7046f28"
@@ -110,28 +100,6 @@
           "name": "outer-real-meridians-0.npz",
           "bytes": 24340,
           "sha256": "004a87a0b36ce1070d93be2510ffdd3a099e2e109f633a62b29c3bd76feec42f"
-        }
-      ]
-    },
-    {
-      "id": 15929178933,
-      "bytes": 12171049,
-      "sha256": "9d3d139e742ae519043d28af8f15655cecc9f8abf1e3c4a65536d0a6d456e01b",
-      "files": [
-        {
-          "name": "cumulative-held-1-0.npz",
-          "bytes": 1057567,
-          "sha256": "bbcaa89fdd7f154e68517a9a2dc917ce9d9230a5647cfe89f40346a8815f5f08"
-        },
-        {
-          "name": "meridian-map-0.npz",
-          "bytes": 21814,
-          "sha256": "cacd2b78f48f4e0cd6342001463620c4a73f6824af6b599658bf3a9c3ad9d24f"
-        },
-        {
-          "name": "new-outer-and-material-0.npz",
-          "bytes": 2988,
-          "sha256": "605e459e78ebc487f8d448a35fdfd71cacc05cf70854af534cfcb87127ebc6b7"
         }
       ]
     },
