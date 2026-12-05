@@ -17,7 +17,7 @@ def hardcloud(S,n,wide,r):
     zz=zb[None,:]+np.r_[0.,np.linspace(.025,.95,17),.99,.998][:,None]*(S.body.H-zb[None,:])
     uu=np.broadcast_to(u,zz.shape).ravel();zz=zz.ravel()
     xc,nc,_,_=op.physical.normal_data(S.receiver.section(zz,uu),zz,uu)
-    return np.vstack((P[:-1],xs,xc,[[0.,0.,S.body.H]])),np.vstack((PN[:-1],ns,nc,[[0.,0.,1.]]))
+    return np.vstack((P[:-1],xs,xc,[[0.,0.,S.body.H]])),np.vstack((PN,ns,nc,[[0.,0.,1.]]))
 
 def layout(n,m,ph):
     x=np.unique(np.r_[0.,.0006,.0018,.004,.008,.989,.996,.9981,.9995,1.,(np.arange(n)+.327)/n])
