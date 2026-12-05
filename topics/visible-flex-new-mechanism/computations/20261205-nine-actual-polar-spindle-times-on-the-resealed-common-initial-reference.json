@@ -134,7 +134,7 @@
     "scripts/r939_compare_every_continuous_pair_of_rim_phases_by_weighted_ordered_fourier_eigenvalues_and_explicit_polygon_collar_errors.py": "c0698ed836630249f502e2b19d9c7ae69849127a",
     "scripts/r939_recover_the_full_phase_independent_spindle_shape_model_and_exchange_active_lorentz_cones_under_the_actual_area_constraint.py": "150654c86c810254e1c1f2a7feff55f49b5bdbf2",
     "scripts/r939_replay_every_accepted_ordered_energy_change_on_the_entire_spindle_together_with_both_true_interior_time_deformations.py": "921d358f90dad35be8c1f50923810189e1ab4f00",
-    "scripts/r939_reseal_the_actual_initial_spindle_supports_and_native_shoulder_in_the_same_object_used_by_every_movie_time.py": "356634db979651ed56eef1e2b7c71c0ea0652390",
+    "scripts/r939_reseal_the_actual_initial_spindle_supports_and_native_shoulder_in_the_same_object_used_by_every_movie_time.py": "6f0e2d568694bb03fc9fd3f53a94fd4c9c80d0a9",
     "scripts/r939_merge_numerically_coincident_spindle_stations_and_rebuild_single_valued_exact_rational_hermite_traces.py": "fcebd17991fdfe97d5e2ead5f7eb1d2cc9ff9f2e",
     "scripts/r939_audit_the_exact_dyadic_second_order_joins_and_both_true_reflection_traces_of_the_fixed_spindle_reference.py": "528aece65a844dbafdd1685b2a2de402bc2d0dc9",
     "scripts/r939_recover_both_time_compact_spindle_shape_changes_and_all_their_actual_spatial_derivatives_on_a_registered_family.py": "1391953d9e1103f63e0bb0a0399b3edc9e13758d"
@@ -3320,5 +3320,11 @@
       ]
     ],
     "radius": 0.357
+  },
+  "previous_read": {
+    "run": 47561231314,
+    "job": 145802740421,
+    "completed_layouts": 0,
+    "minimum_reported_inverse_accuracy": "2.22e-12 absolute angular residual exceeded the retained 1e-12 threshold; all stored shared jets unchanged, now evaluate quintic derivatives from increments before division."
   }
 }
