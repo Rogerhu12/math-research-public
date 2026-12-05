@@ -1,0 +1,14 @@
+{
+  "name": "a60-read-original-measured-minimum-trace-and-both-source-tangents",
+  "script": "receive_a60_measured_minimum_from_original_affine_sections_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/read_a60_measured_minimum_from_original_affine_sections_4f20805d.json",
+    "--sha256",
+    "ee92d467e359b7863000bb337dfa61ab5b235a397d08a2b083c06c0383d8cf4b"
+  ]
+}
