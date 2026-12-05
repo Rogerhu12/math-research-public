@@ -7,7 +7,7 @@
   "extra": [
     {
       "path": "scripts/r938_recover_two_nonround_cylinders_and_relocate_their_complete_rigid_bands_using_hard_cap_contact_and_distance_constraints.py",
-      "blob": "536caaf11eee1c0486347297a639d52fce237ab4"
+      "blob": "544f7c40dc86745a92dfdd1dd216326ba162e99f"
     },
     {
       "path": "scripts/r938_test_all_rotational_metrics_against_two_direct_short_hard_rim_routes_through_the_prescribed_nonround_cylinder.py",
@@ -35,7 +35,7 @@
     },
     {
       "path": "scripts/r938_bound_the_distances_between_all_marked_hard_rim_pairs_through_an_exact_nonround_cylindrical_band.py",
-      "blob": "9be5f1abd5a89678f1e4d02ef4471e187ae027f6"
+      "blob": "4decf613a6741257ac00dfbb32e7d5e614aea14c"
     },
     {
       "path": "scripts/r938_fit_a_smooth_ambient_barrier_inside_the_complete_diameter_slabs_of_two_reflected_nonround_polar_caps.py",
