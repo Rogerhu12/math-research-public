@@ -1,0 +1,82 @@
+{
+  "contract": "f079dd3a60147b5d6d1f361fb856d13d8086b8e86c9c2a32bf64fd2c69c2f92d",
+  "field_source": "47408445327/1/H150-own-actual-i12-fixed-amplitude-joint-material-work/15883107870/002744cb826cdabbcda475ffc8d2c96fcc6ee264fbb69a658443662dbd3a6e9d",
+  "source_contract": "65de265435fd7197ab620ab634ffedce4dd37fcaf99e819dc79e4a7da3a86c1c",
+  "roster": [
+    "H150_h040-a0-i12",
+    "H150_h040-a30-i12",
+    "H150_h040-a45-i12",
+    "H150_h040-a60-i12",
+    "H150_h040-a90-i12"
+  ],
+  "h_mm": 0.4,
+  "physical_dimension": 3009,
+  "fixed_amplitude_directions": 3001,
+  "membrane_actions": {
+    "shared_bulk_relative": 0.0,
+    "cross_skew": 2.3581609251997703e-16,
+    "HVP_relative": [
+      7.771926564967261e-16,
+      3.693703188268361e-15,
+      7.774134329617116e-12
+    ]
+  },
+  "bending_actions": {
+    "shared_bulk_relative": 0.0,
+    "cross_skew": 3.673111190237972e-17,
+    "HVP_relative": [
+      4.3232826236797775e-16,
+      5.4155580058417915e-15,
+      5.0454026563115076e-14
+    ]
+  },
+  "old_matrix_sha256": "d9a5ed643754d0a852e387afa352a4dab5b811151c28163c39fa52acf3f0bf6a",
+  "joint_matrix_sha256": "f6e72a3d2c2cedec06bc516ec5635d051280242f9fab303447493f45a276adc8",
+  "canonical_matrix_sha256": "413587d137b821861fca53f06e5a81f46ae87b5dbc4553d0614bb93b4aa34834",
+  "joint_frame": {
+    "whitened_gram_inf": [
+      2.8686335345492875e-09
+    ],
+    "gauge_inf": 1.410514432575831e-12,
+    "tangent_directions": 3003,
+    "eliminated_material_directions": 0,
+    "old_dimension": 2985,
+    "added_dimension": 24,
+    "physical_complement_eigenvalues": [
+      1.2805799314385957,
+      1.3857591596140324,
+      1.45630088427144,
+      1.6336179765793994,
+      1.6338026799828425,
+      1.7872624951674543,
+      1.868962109231135,
+      1.8804241528227041,
+      2.0895539064245625,
+      2.1199369124279186,
+      2.439949337041841,
+      2.4708305388796465,
+      2.5782402575730488,
+      2.6275637114388526,
+      2.925362168713486,
+      2.9563180247700145,
+      3.3811052153587537,
+      3.460820747610731,
+      4.969087535391378,
+      5.191674047803924,
+      6.2336721771914645,
+      6.831389825315525,
+      8.559554493160991,
+      9.883682125142183
+    ]
+  },
+  "canonical_frame": {
+    "whitened_gram_inf": [
+      2.047259809431859,
+      7.45685253232499e-10
+    ],
+    "gauge_inf": 2.2737367544323206e-13,
+    "tangent_directions": 3003,
+    "eliminated_material_directions": 0
+  },
+  "old_source_traversals_repeated": 0
+}
