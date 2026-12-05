@@ -1,0 +1,25 @@
+name: Enclose all seven families of complete moving polar caps and hard donor collars
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-r939-all-time-replacement-spindle-collars-and-normal-radii.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_every_azimuth_of_seven_replacement_isometric_spindle_families_and_their_extended_true_caps_over_all_real_times.mjs
+            /topics/visible-flex-new-mechanism/scripts/r939_enclose_the_entire_moving_enlarged_spindle_caps_including_both_true_hard_collars_at_every_real_time.mjs
+      - name: Enclose every time and azimuth of the enlarged rolling-center cuts
+        run: |
+          test "$(git hash-object 'topics/visible-flex-new-mechanism/scripts/r939_enclose_every_azimuth_of_seven_replacement_isometric_spindle_families_and_their_extended_true_caps_over_all_real_times.mjs')" = '9fa34957bc617a8b0ecdd2cff75836f0241149fa'
+          test "$(git hash-object 'topics/visible-flex-new-mechanism/scripts/r939_enclose_the_entire_moving_enlarged_spindle_caps_including_both_true_hard_collars_at_every_real_time.mjs')" = '2b4f4c11cf715dbaacc0ad0adbbf85e2d06f9ebf'
+          node 'topics/visible-flex-new-mechanism/scripts/r939_enclose_every_azimuth_of_seven_replacement_isometric_spindle_families_and_their_extended_true_caps_over_all_real_times.mjs'
