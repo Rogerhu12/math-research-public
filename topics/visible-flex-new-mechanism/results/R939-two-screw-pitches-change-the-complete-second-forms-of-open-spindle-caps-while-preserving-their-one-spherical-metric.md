@@ -41,3 +41,22 @@ A bound strictly below \(\pi\) certifies the required azimuth branch.
 The result covers the two actual open disks and their prescribed material fields. The free region joining the disks must separately meet the metric and global thickness requirements. The nonzero pitch formula uses a single branch of \(v\) through each disk; on a parameter annulus wrapping the screw axis a complete turn would advance the axial position.
 
 The local two-parameter helicoidal isometry is Bour's classical family in Euclidean space. The specialization above chooses the spherical coefficient, keeps the physical material poles fixed, and provides the signed second form and direct whole-disk tests needed for the two-ended computation. [Bour's theorem, Theorem 2 in the Euclidean specialization](https://doi.org/10.1007/s10231-021-01143-0)
+
+## Two endpoint tests for a full parameter box
+
+There is a sharper closed form for the cap curvature. Write \(H=h^2\), \(l=p/S\), \(I(d)=Hd^2+(1-H)d-l^2\). On the regular component \(I(d)>0,\ d>0\), the derivative \(I'(d)>0\). Indeed \(I(0)\le0\), \(I\) is strictly convex and a positive value at positive \(d\) occurs to the right of its largest nonnegative zero (with the same conclusion if the only zero is 0). The trace numerator above is \(I'(d)\), and
+\[
+ I'(d)^2-4H I(d)=(1-H)^2+4Hl^2.
+\]
+If \(\lambda_+\ge\lambda_->0\) denote the two absolute principal curvatures then
+\[
+ S^2(\lambda_+-\lambda_-)^2
+ =\frac{H+H^{-1}+4l^2-2}{d-l^2-Hd(1-d)} .
+\]
+This expression decreases as \(d\) increases on its regular branch and increases with \(l^2\). Thus take \(d\) at its minimum and \(|l|\) at its maximum. For any curvature budget \(B\ge1/S\) put \(C=SB-1/(SB)\). Requiring \(\lambda_+\le B\) is equivalent to requiring the displayed quotient to be at most \(C^2\). At fixed \(d,l\) its sublevel in \(H\) satisfies
+\[
+ H+H^{-1}+4l^2-2-C^2[d-l^2-Hd(1-d)]\le0 .
+\]
+The left side is convex for \(H>0\). It suffices, and for a rectangular parameter box is necessary, to check both endpoints of \(H\). Positivity of the denominator must also hold throughout the tested box. For a rotated true spherical disk of angular radius \(\beta\) centered at material latitude \(x_c\), \(\max|x|=|x_c|+\beta\) provided this is less than \(\pi/2\). The cap contribution is then one evaluation at that latitude for each of two endpoint parameters. A correlated time path can have more slack than the containing box.
+
+The discriminant simplification and its use for the wide moving cap were supplied by the parallel cap construction. The endpoint test in \(H\) follows from the convex sublevel above. The previously archived finite-interval estimates remain sufficient bounds for their original five-layout experiment.
