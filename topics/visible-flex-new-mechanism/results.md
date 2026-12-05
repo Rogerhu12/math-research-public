@@ -329,3 +329,5 @@
 - [全部下硬圈相位的必要短弦检查](notes/2026-12-05-47542837156-the-new-all-lower-rim-short-chord-screen-does-not-exclude-the-retained-initial-spindle.md)：复用同475273初体全部旧真点，64相均无d/U>1，不能以此排除该初体。
 - [315新实际点的初体局部极值](notes/2026-12-05-47543700984-new-actual-initial-extrema-retain-a-positive-numerical-thickness-margin-without-proving-the-full-tube.md)：真点对距离3.558004823、新曲率2.806575859，乘积9.985810443<10。局部样本未给全局曲率或reach证明。
 - [17:00完整恢复](notes/2026-12-05-recovery-after-the-new-material-return-and-the-initial-thickness-extrema.md)保上述全部成本、工件、精确源pin与三并行分支新实际输入；root开始复用已付线性化的完整2×2双SOC模型。
+
+- [47544387677 — three physical scalar displacements along selected directions](notes/2026-12-05-47544387677-three-integrable-directional-changes-of-the-anisotropic-spindle-reduce-the-largest-fixed-metric-error-and-leave-a-focal-excess.md) reduce the five-layout maximum from .202514 to .20161746. Further [regular-branch compatibility along an anisotropic spatial line field](results/R939-an-anisotropic-spatial-line-field-forces-the-scalar-position-and-its-entire-first-derivative-on-each-regular-metric-branch.md) fixes the scalar gradient using the full spatial second jet.
