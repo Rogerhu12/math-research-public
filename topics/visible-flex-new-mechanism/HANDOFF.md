@@ -4,8 +4,8 @@
 
 ## 同步、规则与完成标准
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-05 17:25:27 UTC / ac643171df89501de11e9e525796d895fdd5b61a**。
-私库最近实际终端 pull 为 **2026-12-05 17:25:26 UTC / 0981ca3e09904211d70ec9c85553217773b7e76c**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-05 17:52:29 UTC / fcc861f79e649ee3c15d6405d16398045f36c10f**。
+私库最近实际终端 pull 为 **2026-12-05 17:52:28 UTC / 6cfc3cf5bd1e6f146156eb40f3b45281a5bd4f71**；QUEUE本会话/2026-12-02进行中。
 Native120 [实同步](notes/2026-12-05-native120-actual-pulls-and-rule-checks-before-the-nine-time-full-spectral-continuation.md)：attempt20/J145760062574，push2b07bb8c2926832b78f1a552d88a3c6aa7673156，art15944347534/751B；三README同pin，QUEUE仅他项改、本行同。下一17:52，私绝限18:25:26/公18:25:27。保上述两句接口。
 规则根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714**／QUEUE **90f9e9153ff63d3fc8b82f4517914082be90cbbd**。每pull含NFF立即查双README，变只读差异；禁force。
 无电脑/attach（16:59再查同），根§8 UTF8 API；数值Actions，原数组仅工件，禁经tool编码传。H<10KB/open<30KB/其余MD<100KB，ownlog≤5行/轮，不动根LOG。三持续agent：exact_jet_extension/cap_metric_completion/constructive_global_route。
