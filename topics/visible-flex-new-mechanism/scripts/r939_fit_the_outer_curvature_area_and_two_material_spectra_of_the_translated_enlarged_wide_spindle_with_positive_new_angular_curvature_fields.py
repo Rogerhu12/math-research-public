@@ -183,7 +183,12 @@ def validate(law,lab,work,wide):
 
 def run(a,cfg):
     make,wide,n=fetch_inputs(a,cfg)
-    data=[yaw.nodes(19,31,.174),yaw.nodes(27,49,.704)]
+    def layout(order,angles,phase):
+        knots=np.array([0.,.001,.0027,.004,.02,.036,.055,.08,.23,.42,.62,.81,.95,.976,.988,.996,.9973,.999,1.])
+        pts=np.polynomial.legendre.leggauss(order)[0]
+        x=np.unique(np.r_[knots,(knots[:-1,None]+.5*np.diff(knots)[:,None]*(pts+1)).ravel()])
+        return np.meshgrid(x,yaw.PER*(np.arange(angles)+phase)/angles,indexing='ij')
+    data=[layout(2,37,.174),layout(3,53,.704)]
     base,labels,_=make(0.)
     refs=[mix.material(base,wide,labels,x,u)[1] for x,u in data]
     target=[]
@@ -207,7 +212,9 @@ def run(a,cfg):
             co=s.co.copy();l=law.c.copy();u=lab.co.copy();q['steps'].append(rec);rec['line']=[]
             success=False
             for amp in (1.,.65,.36,.19,.09):
-                s.co=co+amp*dc.reshape(co.shape);lab.co=u+amp*du.reshape(u.shape)
+                s.co=np.maximum(0.,co+amp*dc.reshape(co.shape))
+                s.co/=np.maximum(1.,s.co.sum(axis=1,keepdims=True)/.689999999)
+                lab.co=u+amp*du.reshape(u.shape)
                 if lab.jac_bound(lab.co).max()>=.85:continue
                 seed=l.copy();seed[law.free]+=amp*dl
                 for pool in (w,h):pool.update(law)
@@ -229,7 +236,7 @@ def run(a,cfg):
         q['accepted']=orig;q['upper_translation']=float(law.shift());q['per_control_sums']=s.co.sum(axis=1).tolist()
         final=p.Surface(law);q['independent_contacts'],phys=yaw.outer.paid.measures(final,n,wide,t,.3,71,127,.729)
         q['physical']=save('independent-joint-outer-'+str(j)+'.npz',**phys)
-        xx,uu=yaw.nodes(34,65,.325);y,G,info=mix.material(law,wide,lab,xx,uu);_,G0,_=mix.material(base,wide,labels,xx,uu)
+        xx,uu=layout(4,67,.325);y,G,info=mix.material(law,wide,lab,xx,uu);_,G0,_=mix.material(base,wide,labels,xx,uu)
         q['independent_metric']=error_spectrum(G0,G)[0];q['independent_material']=save('independent-joint-material-'+str(j)+'.npz',W=y,G=G,x=xx,u=uu)
         q['material_diagnostics']=info;write()
     doc['status']='complete';write()
