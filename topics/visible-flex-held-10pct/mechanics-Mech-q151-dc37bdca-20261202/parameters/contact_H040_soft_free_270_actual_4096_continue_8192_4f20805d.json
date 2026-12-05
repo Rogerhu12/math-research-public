@@ -1,0 +1,32 @@
+{
+  "run": "47496293428",
+  "case": "contact-H040-soft-free270-2435-pressure-2048-to-4096-source",
+  "source_sha": "a35a169df4c10e382e81eb7672bb473b37399255",
+  "job_id": 145600096671,
+  "receipt_path": "results/runs/47496293428/extension-1-contact-H040-soft-free270-2435-pressure-2048-to-4096-source/run.json",
+  "receipt_sha256": "b35c15c18fee76f92d36756f29944b4c141cec59b0f2648e96011840de5ecb70",
+  "producer_solver_step": "failure",
+  "artifact_id": 15931953517,
+  "zip_bytes": 127377,
+  "zip_sha256": "399140512e8a9c8df44ba37c225c1175e5c98bfaaa7565de0f1998066c4667b8",
+  "registered_script": "80780f5bde25536eb2fc014da15c2c7f49a6bbda82b2db665f7d98f55a02b26e",
+  "endpoint": "field/states/7e44e42fad81cb8fcafe3a670ea27930600c07a3df3896dfc4137e0738896ae9.npz",
+  "endpoint_sha256": "7e44e42fad81cb8fcafe3a670ea27930600c07a3df3896dfc4137e0738896ae9",
+  "physical_x": "08506fc43af175c56bdce65ac2fde5ae51182c1e25835a08021760c05c3f5a06",
+  "travel": "81d6b4cd8f0b0bf09bd15eddb11dafd474add134a6944158aa6c297d5792e1e6",
+  "terminal_stage": "real source field",
+  "members": {
+    "angular_summary.json": "b9e65791e4c995fd595e3ecfe3acbb3677d1b1afc051c8783955b4fbefd51bfb",
+    "failure_small.json": "5be9c30d798b29c919c24d8a5b736d0656cb594b7267eb95af31b37fe4783ea0",
+    "field/independent/g3t4096/reference_arrays/shell_gradient.npz": "acfa791799eddd6181707c917a796665187ab1e3494cc5664e742133b529e74d",
+    "field/progress.json": "40759d27b593869a1b97260954c5ca6a7709e5938d4c86ca9063f077cf9c1686",
+    "field/reference_arrays/contact_gradient.npz": "bf223474c3185b9e8406b1148de02fd3e82b0c169c55384e0d4172b171c18904",
+    "field/reference_arrays/contact_travel_gradient.npz": "beadaf621eb47086707dba8ecfb6b8769d4e28e3ba6c4e22742f93fb7eea7070",
+    "field/reference_arrays/projected_total.npz": "6ff54c789807e07ed1a13d854be24581c5248315cc628a9176bd3022f9d556ee",
+    "field/reference_arrays/shell_gradient.npz": "6d1963f7e01c9248a8fded0179d338b3a38200f0a882c793d7ee4497c1339b7a",
+    "field/reference_arrays/spring_gradient.npz": "8ecace4f4dd12dce7758670e5d2807b9f2c5739896e87155b4bd54f02e52c5e9",
+    "field/saved_g5_08506fc43af175c56bdce65ac2fde5ae51182c1e25835a08021760c05c3f5a06.npz": "a29a788cd8cff53b95cd769e3cd306501478eac2b9805cecdab3e4e8b4f9ea42",
+    "field/states/7e44e42fad81cb8fcafe3a670ea27930600c07a3df3896dfc4137e0738896ae9.npz": "7e44e42fad81cb8fcafe3a670ea27930600c07a3df3896dfc4137e0738896ae9",
+    "field/terminal.json": "293aa80482d8244c9a058e008737f2fff6864d23daaa0478b7c7f9199627d4b6"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_pressure_2435_source4096_4f20805d.json",
+    "--plan-sha256",
+    "573d0ae295f467b786cf436acd09eecddedcccbf899aab6fafbcc786f17da6ac",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "14000",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_free_270_actual_4096_continue_8192_4f20805d.json",
+    "--resume-sha256",
+    "a805fc547a4612b8c9aa8a85ab236877406b97d5f2bda05415b5035635c8eeb4"
+  ],
+  "name": "contact-H040-soft-free270-2435-measured-4096-remaining-8192-and-spectrum",
+  "script": "contact_H040_pressure_2435_source4096_4f20805d.py"
+}
