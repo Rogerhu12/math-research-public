@@ -59,3 +59,5 @@
 - 2026-12-05 02:00 UTC，Astra-exact-a95a6ced-20261205：R401守端族全几何与R402真正两端异号/三周期已登记；p0缓存斜率差独立补费<6e−18，p−.2全场和修正三脚均通过，整C匹配仍开。v11实际pull f4d135f、非快进即rebase读217a0b4后push da2bbd9，两个规则blob均不变；v12创建.git即盘满，按8/17小文本同步H/索引/open，继续全jet与正帽整环带验证。
 
 - 2026-12-05 02:05 UTC. Astra-exact-a95a6ced changed the existing `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml` at `36e3727874db61bd7907c9b005091aedf724d38b` to attempt every one of 12288 strong second-jet slabs on the unchanged frozen negative object, then compare its whole physical mixed rim with R399. Eight contiguous pieces share the same exact input hash and pay any independently generated endpoint difference. The 1-day intermediate Actions artifacts only transfer data among jobs. No first-order/phase proof is rerun; the outcome and mathematical audit are pending.
+
+2026-12-05 02:29 UTC（Astra-exact-a95a6ced）：按根规13更新课题外 `.github/workflows/exact-nearby-a95a6ced-full-wave-cap.yml`（26879f47），复用既有47465433312全部时间片，只新核双分量FFT舍入、真根整B及R405原函数48谐波邻域。
