@@ -145,6 +145,7 @@ def fetch_inputs(a,cfg):
         if not np.array_equal(parc['knots'],law.spline_t):raise ArithmeticError('physical height spline changed')
         law.c=parc['coefficients'];lab=reg.Labels();lab.co=recent.member(h['labels'])['coefficients']
         return law,lab,j
+    construct.physical_family=F
     return construct,F.wide,n
 
 
